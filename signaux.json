@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T20:20:36.701711+00:00",
+ "mis_a_jour": "2026-11-28T20:30:35.674680+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54251.93,
+   "prix": 54230.48,
    "devise": "EUR",
-   "jour_pct": -0.88,
-   "mois_pct": -25.53,
-   "volume": 86.19349982,
+   "jour_pct": -0.92,
+   "mois_pct": -25.56,
+   "volume": 87.0486627,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Ethereum : La chute de 45 % cache-t-elle une opportunité historique ? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUVkFmTmtobmVySXAzdzdaLTRIeWFlM0hFZ25uU2dvNUVPb3VXN0lJX0tma20teUVXRHVJOEQwTXJDUWxRREticFdkSXRLWllIRmR5MU5JanZRRjhyTWNQM1NiWE5SU2lHMEozNA?oc=5",
+   "date": "Sat, 28 Nov 2026 19:00:00 GMT",
+   "vu_le": "2026-11-28T20:30:35.674680+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Bitcoin et stablecoins : Le prochain patron de la BCE affiche ses préférences - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mQmlCU2Y5eHVRR1A3Sm9IRUVpNkRMSEpRak1xUGlCbmZzNnotY2JhZXhOMTZLMzVLTVkxSVhRN213NmxXNVpxdGRQa0pmTHdQOTA1REJtNDlTSzFBcURHUjdjVEYwdEstTU9Wcw?oc=5",
+   "date": "Sat, 28 Nov 2026 17:00:00 GMT",
+   "vu_le": "2026-11-28T20:30:35.674680+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Big Caring Group Bhd (5358.KL) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBydVFGNWtfMVdqTmhKWnZjSFZHdUd3TDQxWHBjNWFVWDhCNWx3bEplZjdzNm8taWVNRkY5UzNJb0c2NUljajFsMWFUbDB2Rzc2cFZMc21MQTJJMC1n?oc=5",
+   "date": "Sat, 28 Nov 2026 18:16:03 GMT",
+   "vu_le": "2026-11-28T20:30:35.674680+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Renk Climbs 2.5% as Rheinmetall's Capital Markets Day Lifts Defence Stocks, Brokers Trim Targets - ad-hoc-news.de",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONTBBNjRQYnVpNDRGdUpPVjBoNnM2RHYzVTBSaWVyM2VES19qWHdKWFVBbUduQ2lBTGtodi1uak5ZSnIzU1N3UXBzdlRBbjEzdF9uTml1ZWVidjFUcVFJcVJGQkQtY3JxLUExbDRwRlJFZG1vN2VaYjU2Z1BYSUpyYVRHNWdicWVUaXV0eF9wZzdrWGZmZ1Q0MnZIVFJPeGM1YTJVSnhSMEZ4cUQyVFJPWU9BM2lPVFRNNVdmSEhrbzlpVGRKeDliazRiSnpIV3RPNFN6aDlyLS1CS1dQblNRNkpueTR1WmlCNWNGd0NHeER1SGZwMzhyZmR3?oc=5",
+   "date": "Sat, 28 Nov 2026 14:22:44 GMT",
+   "vu_le": "2026-11-28T20:30:35.674680+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "US Stocks Rise Nov. 27 - JournalArta",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjhlS3ZlTFpaZ1paZEYwUHl1WjU0VWpQSnZWTWV0R1IxQUlwY2dOYzBsb0tWbDVuZnpVM0ltZlNJLTBvdWxfN240SVlhMVVqQlR3QlZlQmNhOXppWV9OUjQ1cGlqWWhtWVdQaER5S3Y2dkZ1LXJHRkU2blBzVm80V2x0V29ZVW5GbVVxTEtFNlpsVnpHZ29WakFzSlRhdTdnX1lBbHU5SHduOXMybm5sUGpUQlFKNWVrRk16OU5B?oc=5",
    "date": "Fri, 27 Nov 2026 13:17:46 GMT",
    "vu_le": "2026-11-28T11:10:36.508149+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Alaska Air Group (ALK) Stock Still Looks Undervalued As Shares Stay Down 27% - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeGxlSHVhX19pSUs2cEhJUGx0SWZPQ0VaMDlLRzBXa0UwZVhRX0dveUduLTQ0eXM3UklxcTgxTU9QZTBPeWRXTDJBbXV5bDNpZXJUWWVEVUw1aWVydkhSZGo4aW1UUE5EV0VTQ05WTW5RakE2SFd3RjVydTVpejVuZjZIenZaVWZHUzM5OWVrWU5yMFFnaEE?oc=5",
-   "date": "Sat, 28 Nov 2026 08:10:44 GMT",
-   "vu_le": "2026-11-28T11:10:36.508149+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesia’s capital market reform mustn’t stop at MSCI demands - East Asia Forum",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTFBWUHUwQmdQb1lDb2V1R0RYcDlsNS1RSHh0bDN4dVY2Q043eUhnc0J3NUtVM2hPRFdEakNJdEF2VGo1cWY5WDc2dzFaVExrbWc3cGZOZDdNVHJkWnR0ZC1LM2ZtNnA2MDhNWkt2alZTbjhJYjdaVnBud2tjNlhkZVdyeWFZNmwxZ3h4emhrcE80OHlUTkN3SFVfbzdzdVU?oc=5",
-   "date": "Sat, 28 Nov 2026 11:04:55 GMT",
-   "vu_le": "2026-11-28T11:10:36.508149+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Ondas Inc. (ONDS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zendhMThzTUVoSlNIQlgzcUxjQ0hhUVZ0eDJpRFVZNXNjVng0UXhtRk1zQ1phcVM5TmY5SEdqd1BFSzZWc1N2R2JWb2EtTWNFNlE?oc=5",
-   "date": "Fri, 27 Nov 2026 12:57:51 GMT",
-   "vu_le": "2026-11-28T11:10:36.508149+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian Markets Today: China Chip Index Jumps 19.5%, KOSPI Gains 4.34% - NiftyTrader",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFl4R2VVdV9Kd3lVa0thZXViMnRRSXZxMEFSNlpNMWxER29RX1R1R0RmcDdYTnkwX3hpd2lmRVh0WGJPMkNpYldyaGR1azFzZW05U2RFb252U1VZN1pBSktoUV9ORXE4b2RlYWt0dktuWU85bnIxY0UyS0pXWlhGeFJn?oc=5",
-   "date": "Sat, 28 Nov 2026 03:07:43 GMT",
-   "vu_le": "2026-11-28T11:00:36.598653+00:00"
   }
  ],
  "erreurs": []
