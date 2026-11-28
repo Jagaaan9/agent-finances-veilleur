@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T19:50:36.214663+00:00",
+ "mis_a_jour": "2026-11-28T20:00:36.535420+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54269.11,
+   "prix": 54275.1,
    "devise": "EUR",
-   "jour_pct": -0.85,
-   "mois_pct": -25.51,
-   "volume": 85.70839942,
+   "jour_pct": -0.84,
+   "mois_pct": -25.5,
+   "volume": 85.78991602,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's Best Customers Spend 20 Times More Than the Rest. That's Why I'm Buying the Stock. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjV5WkRzR0kwVTkyWlhaM2plMFZqU2ZVMzVOdTk1MVpCU05rX2pGQlJpVEVkZmszbEJFYzFsclVCZWNpT0poVmpfRFJvSmFMQjdDT1U0RXhnUmFpLWRoNVlEYU4tcHYzbFFXNzVTRjBWVlBmV2k4Tm1qRkwwUS1iVHE3UzZ0V0N1UmZkelhSWWNXZEpBV0pScTJxUzkxRUk?oc=5",
+   "date": "Sat, 28 Nov 2026 00:29:00 GMT",
+   "vu_le": "2026-11-28T20:00:36.535420+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "SemiAnalysis’s Dylan Patel Thinks Anthropic Could “Beat the $300 Billion” Run Rate by 2027’s End. Here’s What That’s Worth - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOVAxNnZkLUlWZmV5OUNNUEdkb0I2NW9kQXdDNTFDdGVKVmNqbDYzY00zcjF5dUVQbE04SjR0RmowMjBRUmVNVVVOS3l4QUtnLWFIS1Y0R2JnMWxPVUYySGRKR0N1Y2YxVFFJT1pPUTJyNEpKTlhUX1JxaTVNTzlwRWRuajZOQWJ1VFU0OFh2WWdpbl95dlFvUmJmUWdITDBOenQxWDBTWlc5RGp5bnhLSC1GcnRCQUNaLUwwLTNUUTBDaU5VVUwyVVpXU2drSkN6SUtQekNhYzRQLXc?oc=5",
+   "date": "Sat, 28 Nov 2026 18:56:48 GMT",
+   "vu_le": "2026-11-28T20:00:36.535420+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Pakistan PM thanks China for landmark space mission with first Pakistani astronaut - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVpfUUZQZTRDRlo1eFQxNUJxUG1zeHcwTmdfRjRPZ0RXcnJ4elo3MVFBZzhmbC16VXB5Zi1xazdzdkY4MTMxUG8wMS1tRnlwNXNXV255Uk9DUDNiYlAxejdhaFRrY1F6OGhMZGMtb0IwTUNwa0FCUFJKbjMwb0tWX0Y2azhCNnBrSnJJMDNrVVdyODE5eE5FRGFZQQ?oc=5",
+   "date": "Sat, 28 Nov 2026 16:47:25 GMT",
+   "vu_le": "2026-11-28T20:00:36.535420+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "WLFI Futures: Binance Closures and Trader Losses - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ0ppWDRyMmZhX3hlOHBIT1k0U3F4TU5MY2hubDJ0eU9udkkxQ1JTd1dnd2c2RU9XekN1bjFnUUVRaHByd1FobllPd3kwd2lIVHB5NHgwZ2VTZkd0NnlmRVVkT3ptMjl3R3kwU1JTVVlGekZqa043TG5BNTZQWDh5QnBNWF9PWERJV2FSWk1iWk80bHAyS1B6aU9UaTNvN1VZZW5iZjFfcUtOY0tP?oc=5",
+   "date": "Sat, 28 Nov 2026 19:56:33 GMT",
+   "vu_le": "2026-11-28T20:00:36.535420+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Is COMMON Crypto? Price, Uses, and Liquidity Risks - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzM2RFMwV0Rfd1JsdEEwckhfTExTa19ONDJBWFhuTlMzSWtUSDNvYjdHd3JDSEJtUWpPUGR3U2Q4NE1rcXJKQkZTamg4V3ZOVnczc0tONTAyX2dTcDBHeUZLUVpJUWxCUEs4aW1HMk1MbVpJT0lIbVhLV0NoRlJ5WjVyU0JYMmQzM2dETGRLU0ozVnBkcUpCTXkwRDdBMUZlbE0tRg?oc=5",
+   "date": "Sat, 28 Nov 2026 19:56:33 GMT",
+   "vu_le": "2026-11-28T20:00:36.535420+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "US Stock Market Enters Correction as Technology Stocks Fall - JournalArta",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUHU1ZmtFWnIyLUY1ekxXamZnUy1rcVlQYzRtZXlhbWpOcTJzSHB5U3lmLU9PT1cwbTZkQUk0WXlFN0YxQTU1RDhicENHR2ZYcGlQVTZSQWZ3TU11M3ZzX0c5V2szZUdVSWZKZzdzMldpbVBKSTJsNFlCd05nSEhHSWp4cDZQa09YQ3dub2U5ZzRfalRLaXRzREtBT0VOVGl2cjdRRy1FZ0RLNlNVR0xuWHNzVXUwcHJsZXhhdHBHSXJqankya084?oc=5",
    "date": "Fri, 27 Nov 2026 13:08:00 GMT",
    "vu_le": "2026-11-28T10:50:35.139020+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "META_TITLE_SECTORS - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KOFBhX0cwcURCekpUS0tkVExiSFRVeXdtWF9qWnNuN1ZUU3A0eE80VGd0cVdDS2pNN0lpU1JncU1kSkp2UFd6R1JqYzJ5NjY3M2syZkphVQ?oc=5",
-   "date": "Sat, 28 Nov 2026 01:41:42 GMT",
-   "vu_le": "2026-11-28T10:50:35.139020+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "10 Best Undervalued Stocks To Buy Now - Insider Monkey",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEdLY2tuOFo2aFBKTU5xck00Sng0SE4zT29sbG1ZZDhpTk1wUlZ6Y3UwTUdabzFjMTZ0V2twNlhIcXRwUGVVaWFGNEFOUTA0MUVFcXBsZHJjLWZ6YlZGWWx6ZUFlZjk2YktnQzhjWXZ1MlQzZFdUWXFpM1NKTFYyRVF1VUd4NlBLVVpr0gGTAUFVX3lxTE5RZzFWejdmVkM2a3NPX1RKOHp4TFBKOHV4WHlOdTVsOVBwMVlTYVh0MDkwM3RWbzVEdk9RUlhHbWszRldiQ3cyYkhjdlZOdUJocWdNUnllV001dGtRTzNoOUZUOHR1Si1VMExWOWd5RkNSMDZkTGFOcGlRRHNNbEp0bTFtbU9nd0JmRUhTZDJwWHgxbw?oc=5",
-   "date": "Fri, 27 Nov 2026 16:43:26 GMT",
-   "vu_le": "2026-11-28T10:40:35.296842+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Police Detain Three Suspects in Rp 16 Trillion DSSA Stock Manipulation Probe as Prabowo Condemns Share Pumping - InvestorTrust",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ3VfY2gxbjdmMjNRN2NyYUhMVUl6UGNUVTVCVkVwRk1XaGt4Wjd5OVVKYlpEempza3pzR3pRVTRZUWZLQ3dWWHdZOGh0WS1vbWc4OWtNSXJMRjVuamZSVVAtVUVSZlFUVHpnaFM3ZkhUYnZUNXR3Q1JiSDFGZFkzVGxRcy03U05qMFpvS1V3Slo2UlJCcy1YSmpZZ3hSbWRkSV9CdDcxYU5MaG9NWXpWcjE1MVA4dnVpTVhKMVd1elozOFJ5T0E4T3ppSTlub1oxVFNvYWpVS0JsQkc0bGd0Qm5mcmJHdjBQZ3dPYUNhVHRzREdJY3VhQzlPbXFZWGM?oc=5",
-   "date": "Sat, 28 Nov 2026 02:41:00 GMT",
-   "vu_le": "2026-11-28T10:40:35.296842+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesia Links DSSA Stock Probe to Market Credibility - streamlinefeed.co.ke",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQXBlYzEzekJuY3NNWEZfUkUyVDU2emZ1Yy1DaHFMR2ZPbzc5VFhrbEowSE5NUXpSazJ6a2Y0T2RCcFEwcHJVbUJKdlBqaGo5ZG5ROUR4aUs3WjNaSDdHbEoyT3JMeDBwaGU4dF9OcVNRaXpNM0tuN2R5YXV4V29Mam0xX1J3eTVCaVVJeFMteEhSUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 10:19:00 GMT",
-   "vu_le": "2026-11-28T10:40:35.296842+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Kratos Defense & Security Solutions Inc (NASDAQ:KTOS) Share Price, Forecast & Analysis - Stocks Down Under",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CN2R6VG5UakIxMzhrazlDRkt0ck92WGlNSkNtekJodldfUVUtVlp2MExKdkJHYjdEamt3aEYyWDZfcWRQSzVaUFVfX0RPM3lnV3cw?oc=5",
-   "date": "Fri, 27 Nov 2026 21:00:00 GMT",
-   "vu_le": "2026-11-28T10:40:35.296842+00:00"
   }
  ],
  "erreurs": []
