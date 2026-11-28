@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T22:20:35.818136+00:00",
+ "mis_a_jour": "2026-11-28T22:30:41.604505+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54239.81,
+   "prix": 54271.21,
    "devise": "EUR",
-   "jour_pct": -0.9,
-   "mois_pct": -25.55,
-   "volume": 90.3057261,
+   "jour_pct": -0.85,
+   "mois_pct": -25.51,
+   "volume": 90.33703268,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Shares Rebound Above IPO Price After Nasdaq Debut - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QbnhCY2VZb3pKekgyMGNDRzVOdFc5TEVQMTRBNnJCQXkwM05fM1d5VFRlblM0SUVjRDJxMGZDNDNGNEhhM3NMUmVmR01peFBuc25PVVFidjBUMk5vSTBFM3VTb3pCeGtw?oc=5",
+   "date": "Sat, 28 Nov 2026 00:01:21 GMT",
+   "vu_le": "2026-11-28T22:30:41.604505+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Bitcoin falls to $58,700 as stocks rally and $6.8B in options expire - MLQ.ai",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdXhzdGFHLUZpZXRza1BWTEUybHlQYVBEejlBM3lXX01yY0dudzZmMUEyQk1uV1NSbXVZZGJ5UWxqVzNfZGRDbXpDY25WRmViUFFOT3RFN0JFYk1DOEVQNE1CU05ZbmlTSHpUc1V1bF9nNjVRQ0ozLVBQMU4tN01MSTJtWTlJOVRZYzNQVFRB?oc=5",
+   "date": "Sat, 28 Nov 2026 05:05:31 GMT",
+   "vu_le": "2026-11-28T22:30:41.604505+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZUlXNDh2blEwS0dWc3dkRUFiQkR5U0tKTHBKb2tXWnI2OEVwUUxtbENxRkZ4b0NITUF6ZlhUTzNCWDNHUnRtZHhaWXpTbVpCRGZtQmx3czFHMmtfWUZoRUpkc3NhclBseFFDd0dXX2VUclpEWmc5V1ZqQmQ1Y0tXWHc5N3E2bjhxODkxc3ZjNDBfemxJR19Eek94V0Q3V2hOMlRZRkprR0xTMVhiT0lYMHpJLXVkTU5ValFicUtqd2ZLY2hEX2ZpR0xNNDdXbjJJXzlaNzF0UC1SajVCbXY0ODZsX2VmbmdYS2lVTGtkU3Y5cHVWNDV0TjVnd1pmcFAtZTJNZ19R?oc=5",
+   "date": "Sat, 28 Nov 2026 16:43:20 GMT",
+   "vu_le": "2026-11-28T22:30:41.604505+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Figma stock could rally as AI adoption drives s... - Pluang",
@@ -6433,28 +6454,9 @@
    "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CYVhhUE5YVGJFcWlkWnNrR1lmQmVxREV1b3VrMHdHRW5lZTVzSXNNRVRFeURSTzBVQ1B6Ml85ZlRfNzFhb09fQlZzc0wyRXZNRzdENFkyUWpjYm5rVlp3ODJZbkVJRUpaOVFfblhjc25rSHc?oc=5",
    "date": "Sat, 28 Nov 2026 10:38:54 GMT",
    "vu_le": "2026-11-28T12:55:30.942452+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Crashes Below $60K Again: Why Is BTC Struggling to Sustain Its Recovery? - Coinpedia",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVzl5bDJkM1ZpbDlNbmVQRzUzYU5lc0dBeHYxTTlLOW16SVFfZ0JlVHFJRTRfaWhuQkVxMUlxY1ZZM1VLLXhNZmhPYjluWHRsQmktbDJqZW1rdGRWbjVjSEgtUjNVUFFYRWVBOEIwdGk3VmE2WHNZb0xSTUNoVUJUanBEOFVfelQxUERNWktOeEhoQXVFSG02ZFNFUUF5VFBQR0NoWW5aZW9obVlkT2FRWlU5Q0trSkNIY2VnSzFn0gHDAUFVX3lxTE5Rc3VaMzZha19aei1UTW5xdlRzMjlvMEZvWk4xMDdUM201dUx1YUFDX0RkM3dqT2I5elh5RE9nWWY4bkVlZWs3SFFSRkhTa1V2WWlWaFFzQkh6ZDlTalhHYWJzQnQ4MzNYRHhMTGU1Ql9pa0o5aDNTQTU4Y180bTBFNDlrcURMeEFNWHNFdkR5RnhQU29pejROQ3RheDU0N3BxZ1VSa1drb1hkQ21pbnJZUTFxNzRLa3lzYXFaSFRQT0dwYw?oc=5",
-   "date": "Sat, 28 Nov 2026 12:45:47 GMT",
-   "vu_le": "2026-11-28T12:55:30.942452+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le Point J - Anthropic: pourquoi ce géant de l’IA agite-t-il la Bourse? - rts.ch",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb2VKUEVpdHRVZjIzX3pPRTBfekNHOVAyMXdRdW1YYXZXRWdGZERwYkw0UDRsRVFjSm00RVN2LXg2UWZyd21MMl9zd3NpWHR2VjRNbXNoQ1ZkSUExR2RsQWJlV2ctMEpud0FQVWotWFpJRENZU1FWeGZROXJxRWZ3SVl0Q2tPaTExRDNzX0hNY2ZTT00xa1JjeTc2MktSU09RNUE0SlRlZ0dXUUdVWTk4VkhycU5QMi1CLTZYQU1FdlR3MDg?oc=5",
-   "date": "Sat, 28 Nov 2026 12:44:31 GMT",
-   "vu_le": "2026-11-28T12:50:36.249198+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les anticipations d’inflation repartent à la hausse dans la zone euro (enquête BCE) - Agefi Luxembourg",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVW9wQkNoMHd6bUFqTXRSemw5c25KTWxjcEExZGdsY3Y5NjROQXd2aV9LVEU4SFV4SzBzR2kyM09mcUl4SVNRLVBqZG0zUFk0SXpLWFkxaXo3VWRjOF9iZU0wM3JJX2QwNU11aUJJT0xpVUNNUFNBa0poZ0Y1VUNpTnlGQ1c?oc=5",
-   "date": "Fri, 27 Nov 2026 19:52:30 GMT",
-   "vu_le": "2026-11-28T12:50:36.249198+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
+ ]
 }
