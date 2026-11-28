@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T20:10:35.349089+00:00",
+ "mis_a_jour": "2026-11-28T20:20:36.701711+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54249.03,
+   "prix": 54251.93,
    "devise": "EUR",
-   "jour_pct": -0.89,
-   "mois_pct": -25.54,
-   "volume": 85.85540279,
+   "jour_pct": -0.88,
+   "mois_pct": -25.53,
+   "volume": 86.19349982,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
@@ -3385,20 +3385,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Stocks Rise Nov. 27 - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlVCS3JLdGtrRDgyTTE3YUpNNmhCTERxdGVHOXpvTU5PV3liTGhpbTdiR0VPZWJFaDN1ZFNaRWFMMlY3UVlaLVhaZk1XWUNZTHprbUYwa290YmlnalRvSmoyOS1IYjR2QW56MWxfWmIwMXJvOHo0dUFyQjBPbHVnZnNiSDNsZHpBMURQemlnME5KMkZmMlFzcQ?oc=5",
+   "date": "Fri, 27 Nov 2026 23:36:12 GMT",
+   "vu_le": "2026-11-28T20:20:36.701711+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Chip Stocks Swung Wildly—While Warren Buffett’s Apple Climbed 26% - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3RQZ0lwX3YtN3U4VmtXQnJSYTZTS2NwOGQ0cS1FQmNlTlpYTmd1ZEhoTWlVZGpCTlJrM0dqT2tPYUUxUWpwS3owalJfbERtZVU5Wm13VHVvRk14c19FQi1tMElSenpvRVBaaWpVSWJxX2hib2ZQSjRGS0JkdzFNa2JhWloyb09ZMFJSYm5ySVdwX1RLYXZr?oc=5",
+   "date": "Fri, 27 Nov 2026 20:41:29 GMT",
+   "vu_le": "2026-11-28T20:20:36.701711+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 28, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUpab0VETHZiMWpUUjBLZkRZZC00VGNIQXFndXQ4bTBLaW5ZVFVvRXJEVFZ5ckxEMkZULTYyQlBXRnpWeXdpNDltQlg2dFNiaG9TWjJKMjFoX3pIVkJJWmFVRWFZSjJaNTdNZHl6WjRZTDlvRG83aW04UGFqLUl1X01TYjQ1MFk1ZFpxazlKam5iMWEzZHdsdG1FaEE3Und4NlU2NXBTSjAyV1htRWc?oc=5",
+   "date": "Sat, 28 Nov 2026 20:10:32 GMT",
+   "vu_le": "2026-11-28T20:20:36.701711+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Graphique interactif du cours des capital-actions M3-Brigade Acquisition Vi Corp. (MBVIU) - Yahoo Finance France",
@@ -6432,27 +6453,6 @@
    "titre": "Asian Markets Today: China Chip Index Jumps 19.5%, KOSPI Gains 4.34% - NiftyTrader",
    "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFl4R2VVdV9Kd3lVa0thZXViMnRRSXZxMEFSNlpNMWxER29RX1R1R0RmcDdYTnkwX3hpd2lmRVh0WGJPMkNpYldyaGR1azFzZW05U2RFb252U1VZN1pBSktoUV9ORXE4b2RlYWt0dktuWU85bnIxY0UyS0pXWlhGeFJn?oc=5",
    "date": "Sat, 28 Nov 2026 03:07:43 GMT",
-   "vu_le": "2026-11-28T11:00:36.598653+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Axos Financial (AX) Stock May Still Have Room To Run On Earnings - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWDJkLTVBV1hjYmJsMkN5YVllV2dDdFNPb242S0FhcmRReTFkemRCbkNmbjFPLWtYM3FfNkZpRWdLYmhZLWJMTzktaGVxQWh6UmJ0dVRyWGJKMnNoVVZWUzR6MThsNExrZmJtSVV5aE1wWGlZWmduQnRWenhPZXNrOEg0blkySTJXQTRRVTAtVThRbmdURXZZ?oc=5",
-   "date": "Sat, 28 Nov 2026 09:09:28 GMT",
-   "vu_le": "2026-11-28T11:00:36.598653+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Stocks Close Higher as Realty and Banking Gains Lift Sensex, Nifty - INDIA New England News",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSGFCTzJ0UzBpdmVNcE9GMmhjaWQzZ1I0Y0NfWmRnRFdxNFhRaFFOR2RCZF9haWxrQ05aTXBLdkNRMjhCMTVYNE1mV1p6LWdqd1gtNVpuVWxhUFVkTEpnVGtjYmZGTXo1VTVSSWd3TEJmcFNRZGNWdXphUUY4cVBTWGVTMUJnaFI1WmQ1NDdLQWc2bW05OFQyNC13b3JxZGlVWW00?oc=5",
-   "date": "Sat, 28 Nov 2026 02:44:30 GMT",
-   "vu_le": "2026-11-28T11:00:36.598653+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India's National Stock Exchange (NSE) became the world's third-largest listed stock exchange operator by market capitalization on November 26, 2026, reaching a valuation of $64.1 billion (approximately Rs 5.92 lakh crore). NSE has surpassed US-based Na - Instagram",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rSnBabDVUZTlYcHlVc0Rjdm9nZzNNaUZ0WTE5NmF2bm1wMExwX0Naa20taV9fbHktelExcjdsM0twSjlrb1duMXp0V19sT2VsQ0E?oc=5",
-   "date": "Sat, 28 Nov 2026 09:44:29 GMT",
    "vu_le": "2026-11-28T11:00:36.598653+00:00"
   }
  ],
