@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T21:30:35.707381+00:00",
+ "mis_a_jour": "2026-11-28T21:40:36.183712+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54220.81,
+   "prix": 54141.36,
    "devise": "EUR",
-   "jour_pct": -0.94,
-   "mois_pct": -25.58,
-   "volume": 88.3015548,
+   "jour_pct": -1.08,
+   "mois_pct": -25.68,
+   "volume": 88.474842,
    "volume_relatif": 0.41,
    "capitalisation": null,
    "per": null,
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3385,14 +3399,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls - Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXhBYnBEVUY4cXdmOWtsSXlUbktvN1dkYUJkU1dRc2Mya0JFakRzMDZMVnpyTHJ2amxfdHF4S0w3VUFwdFl4YjRFaXhXZ3h2WXFOODdLTFRZUEREOEVfXy1BT2ZMTXpEXzhsb19hakpSbG9Oc1VQejY0Rlg3ckZHS29zNWxhQThiZ0Fjem1xRGdldw?oc=5",
+   "date": "Sat, 28 Nov 2026 15:00:00 GMT",
+   "vu_le": "2026-11-28T21:40:36.183712+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic worker claims to have solved Holy Grail of math problems with help of AI - The North State Journal",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PejQ0YUxtbGhZVHR0ZmVQa2s5bWZiTHVBMDdSaFpGSk1TZGU3X0FwR1NQRHR6TEo2UE1HX0lnVzdZX1lDWkxNbGswWnVpVzJQXzQ0djlSa2N1RVNneWlUSWJ3VVFuQWNsUWYzZlk0eVBmZ0dRZndJN3N6QXFyUQ?oc=5",
+   "date": "Sat, 28 Nov 2026 14:55:00 GMT",
+   "vu_le": "2026-11-28T21:40:36.183712+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "DPC Dash - Domino's Pizza China Wins Sixth Seven-Star Award, Underscoring Its Quality Control Advantage and Sustainable Operating Efficiency as It Expands - PR Newswire",
+   "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSWFGZ1BJUW5oYWZiN2dRNUNDdTgzTFNGNFlsSnpXanhDVGxhUzlkWW5DQVZCb1VZVEZmT2lvNHlZRTh4MmJyNWRvMERmZ054N2djMElBQmwxd3NFV3Bkby02ck5HTU5DcjM1SVdWYnFIaWwydnlmM0NOVDRHNERpVTc1eDJUREwtVmJrTEdZaGs3dVJ3MUh5ZW44b2xYaG0yaTBrc3lVdHpxU3UtMzBWUk1OVjRUU095X2hNaXlUVUREN21Qd3pZTEFFUWZIVmtoWlloMDRIREhkSmlpRFBsc244UG9LSlUzN1dnNnJ3TURaWDhRZ2thNlYyZ1I5cldmWER5SmlUWWp2U0RBZGJhNjI1Nkc2VDZJWm5HQ2lGZDgtellIZ1lac1dEdjdhWlpqakV1WS1hTQ?oc=5",
+   "date": "Sat, 28 Nov 2026 03:06:35 GMT",
+   "vu_le": "2026-11-28T21:40:36.183712+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Sterling Infrastructure And 2 Fast Growing Stocks To Watch - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFlOS3pqSHdwYmNNMmpzUmtkQUJiNy1DMmQ5SUlldVhsUktiaUhzSHV0SDhRVkNETm5VU1FYTFUxdzZ5M2NITE9Ld0lSaVFXY2xSLXkzRmVLdHlNazBnVlFFclZWNDBOOFg5QTduVWhZY2d4RGlPZmJrMUd1VjFaX2xHLXp1SU1WN09FQVk4bm84OVhkZ2pCbFctZzVUc21XZ25aeXJn?oc=5",
+   "date": "Sat, 28 Nov 2026 21:09:30 GMT",
+   "vu_le": "2026-11-28T21:40:36.183712+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "3 Undervalued Stocks Trading Up To 40% Below Cash Flow Value - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeElPMEhBV05oUjBQeFRhV0tNN3lONG5HM2NETnB3OTFEQ1p0SC1DdjB5NWwtNmRIVHV1ano3V2dBY3BNLTNvZlF1bmtuVFEwZHJQOFdsOFV3WkVLMWJlQVZ1Vy1rQmpQc1FHcXQ3X2VqajJPZ1FKOTZGR0R6MTBBNG85cksxMnZmRlR0RlJyaklmVXBLa3Z2RkNjaVo?oc=5",
+   "date": "Fri, 27 Nov 2026 22:13:48 GMT",
+   "vu_le": "2026-11-28T21:40:36.183712+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic's IPO raises $100B, but growth expected to slow with valuation pressure ahead. - Pluang",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWxEMmRodHlRZFhfU3ZGV2lYR0tkeDVDbEkzanZFUTRPeUJBMzJHdnpCM3MwTDZ5MlQwRU1neE5SX2RPZ1ZjS01BYUQ4bkl4R0FrYldBOTUyNC1nOUdnTFhrZjEzLXdNTXVxMGx6cmVoRGo3cU9lQm5hS2J5WGhTZE1OUGNEeWFkNGx2NkRzMHJmYmhWdHhVc3R3MjlNNld3OFBLdG53ZUlZTk9mb2Nmcw?oc=5",
    "date": "Fri, 27 Nov 2026 21:56:32 GMT",
    "vu_le": "2026-11-28T12:10:35.383088+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Best Tech Stocks To Buy Now For 2026 - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YcEp4TnVsdUxfUEw0ZWxKX01tc0k0cUwwR3JQcGtaYXIwVXltOUdDMTQ1WE9ZbXZveFhHbXdBZVlvckpoUWlnd1hsTzRpMmhqVXpudzdKcHRCS2didTR5QWlidVhLVDFBb3c?oc=5",
-   "date": "Fri, 27 Nov 2026 13:40:00 GMT",
-   "vu_le": "2026-11-28T12:10:35.383088+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Denso (DNZOY) Stock Undervalued Right Now? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcURSOGZDY2VnaGlmMnNUazRIZWlBOHNrNE1URmR0cDVTajJ3ZTNfaTZPbm9VenpHT01IVWpTV1JOdy1qZXlsRWJaaVVvWFQ3WEhXM1g1SkxRd3R5YVNUN0tOTHlTSnlUdzlObXljaFo5XzJmaEJiZ002M0MwQkVES2FQWW52eVFhREN6Z3VnLWJ1Rnp6aTJFZ0F2UGplZ2s?oc=5",
-   "date": "Fri, 27 Nov 2026 13:40:02 GMT",
-   "vu_le": "2026-11-28T12:10:35.383088+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Keel Infrastructure sells entire Bitcoin treasury worth $192M - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sUFA2RUJaZnRQZkhBVy1TUm1rVVNZSEFNakhmSDRscjMwYU9TMUhLd2JJNmtOeF93Q3JzYU9FeWYyaklGaWtkLVJPQ0tvdWRvLWxCMjRZb3BQbW9NOGY2dUlUcnlud1gwaHJJYjQ3TEV3b1FwbHFMYTNn?oc=5",
-   "date": "Sat, 28 Nov 2026 11:37:01 GMT",
-   "vu_le": "2026-11-28T12:10:35.383088+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "DOGE Drops 3.5% Amid Broad Crypto Selloff, Derivatives Pressure - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aVkgycUs1c01jY3FiTV81YnFIQ3RLMVJ6ZlNYQzVDa3NhVk9jUGFRUzhtTW02WW54Q2NKOUwtemtCb0RDWWV0STl4eUkzVEl6REszQXdPTFg3UGJSVlR1VkdYa09HeHNaRnFuSHNTLU4?oc=5",
-   "date": "Sat, 28 Nov 2026 11:04:33 GMT",
-   "vu_le": "2026-11-28T12:10:35.383088+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Chip, cybersecurity stocks attractive post-selloff, market expert says - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UQi1IaHEyb1FpWk1fZmRHUFgzN2NMU01RZVFzVXlqcGROLXlIQXVNVmRFWEtqVFIteHptTW16aDBlZ0cxZVdJOWJwNGE3MGtxT19xdzFIb2FST0pLa1dPWWhlVno5aEk?oc=5",
-   "date": "Fri, 27 Nov 2026 19:32:00 GMT",
-   "vu_le": "2026-11-28T12:00:36.100364+00:00"
   }
  ],
  "erreurs": []

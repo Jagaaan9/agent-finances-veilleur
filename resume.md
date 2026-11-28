@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54220.81 EUR, jour -0.94 %, mois -25.58 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54141.36 EUR, jour -1.08 %, mois -25.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,10 +286,10 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls - Fortune
+- [Anthropic] Anthropic worker claims to have solved Holy Grail of math problems with help of AI - The North State Journal
+- [Chine et Asie] DPC Dash - Domino's Pizza China Wins Sixth Seven-Star Award, Underscoring Its Quality Control Advantage and Sustainable Operating Efficiency as It Expands - PR Newswire
+- [Petites valeurs en croissance] Sterling Infrastructure And 2 Fast Growing Stocks To Watch - Yahoo Finance
+- [Petites valeurs en croissance] 3 Undervalued Stocks Trading Up To 40% Below Cash Flow Value - Yahoo Finance
 - [Anthropic] Anthropic's IPO raises $100B, but growth expected to slow with valuation pressure ahead. - Pluang
 - [Chine et Asie] MASK: SEC Form POS AM filed by 3 E Network Technology Group Ltd - Quantisnow
 - [Petites valeurs en croissance] RBI OETrackX2 s MDAX (AT0000A35RL2.VI) latest stock news and headlines - Yahoo Finance UK
@@ -454,9 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] China stocks surge as Beijing vows stronger market support - Business Recorder
 - [Défense, énergie, matières premières] 4 Defence Stocks with Robust Revenue Growth - Equitymaster
 - [Anthropic (FR)] Hypothèse de Riemann : un chercheur d'Anthropic dit l'avoir démontrée avec Claude, Elon Musk salue « la superintelligence - SpaceX France
-- [Marchés mondiaux] Wall Street ends a chaotic week on high as AI remains in focus - CNBC TV18
-- [Bourse de Paris et Europe] AMUNDI Cours Action AMUN, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] La Bourse de Paris termine la semaine dans le vert - Yahoo Actualités
-- [Bourse de Paris et Europe] S&P n'abaisse pas la note de la France mais revoit sa perspective à "négative" - ABC Bourse
-- [Intelligence artificielle] 2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years - The Motley Fool
-- [Défense, énergie, matières premières] Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the G
+- [Marchés mondiau
