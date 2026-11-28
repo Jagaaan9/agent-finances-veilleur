@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T19:40:35.805822+00:00",
+ "mis_a_jour": "2026-11-28T19:50:36.214663+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54254.12,
+   "prix": 54269.11,
    "devise": "EUR",
-   "jour_pct": -0.88,
-   "mois_pct": -25.53,
-   "volume": 85.60354824,
+   "jour_pct": -0.85,
+   "mois_pct": -25.51,
+   "volume": 85.70839942,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3393,6 +3379,34 @@
     "mois_pct": -12.14,
     "volume": 447055,
     "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Stock Market Enters Correction as Technology Stocks Fall - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcEF0MElWSS04Y0ZvQ1h3MDlmUjdHTm5RN2N3M1RDWlhjdjVXcUxraVhjblZmTW9wX3JzdzU2c19LVEdqQ3I5RG5FWUp4d01VUzRJLVJrQnBPaEt5OUJ3czVXMzRGTXBzOS1Zc3VURjhzV0hIWFA5d3RZVmNMWVc0STQ2SjRJelk?oc=5",
+   "date": "Sat, 28 Nov 2026 03:31:11 GMT",
+   "vu_le": "2026-11-28T19:50:36.214663+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Rises as Tech Rebound Caps Choppy Week - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNE1sWEQ0XzhoUXFlc3pTbGdvaVlQU3lYcVlsNUZxV0hNYzlISlVxbFV1UWt6NWRiSnRnRFRKa1lqX2dHYnowYWgzeUxYVU5YbktlVlVsLVByU2JCbGdudC1PLU1UVEhZRUZNbjIwSVdvcHZ6MWN3M1dlZzNGMGNSYWgyWlhyV1YxNDN0RkJoaEVYTWc?oc=5",
+   "date": "Sat, 28 Nov 2026 06:25:00 GMT",
+   "vu_le": "2026-11-28T19:50:36.214663+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Forbes analysis puts Meta’s AI-chip and server spending at $54 billion–$81 billion - Superpower Daily",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmFYbmRYX2g3blV1OVFTMWxzaHd0UTU5NDdYSXVZMTE0dng2OUZjYm5YRFZJdFF4T0t1WGcwdFlWTFRwejZ6Rk9Ga19RSWNHS0xoTFVVdDMwR1lvR2g4V3NHc1hHaDFZamM3dzhSWXNBR2NwaUt0czVVVmtsMmFZTmc1aGI1b2lYWlVvUElLTGZteWlfNnFrUXVEY1E1WkhJeG1GeWZrWkFoaWplV3N1Tk82Tms?oc=5",
+   "date": "Sat, 28 Nov 2026 19:43:11 GMT",
+   "vu_le": "2026-11-28T19:50:36.214663+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Dishwasher Safe Stock Pot Market Forecast to 2035: Premiumization and Replacement Demand Drive Growth - IndexBox",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZnVfMHdZR2ZNTFhqSHRneEZVWWJGenN3SUdzdzlCMVU0QUN2SUVGMm1kWTZLU2RTWW5WX2hxUG9PUlRLMHNBU0RtTUJkMXlKeXFNLVZxOU13cE9rM3JUZWZoWXNFM0U4bDlzX1cxbTJXS2doYWtPNGw1QWMxTk44ci13SUVXZ0JwRnZOSGlPOXk3TW5BdW95MWxvTjFWVmNnWEFZVDBsdG1BbnFyT0tucHFRdHBhdXM4MzNMRkViR2VCUC1pSjgxRXB3?oc=5",
+   "date": "Sat, 28 Nov 2026 19:36:04 GMT",
+   "vu_le": "2026-11-28T19:50:36.214663+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Multibagger defence stock to buy: 200% YTD returns! Why is share rising? Experts explain with 4 reasons | Target, SL - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNnh6NmNrdE01X21uNGN1TjV6WnQxSlBNaFVBdk1OV1lmRmc1Zk5RNVdEY2dGWHVqUFVTSVk2R002Q3RPRzNsSU9QVkh3QzRqTGNGN1dzdUVuYTBOUDJUdDhqMGZDYkJOSUx0cTNPaUZiajdvVzhDTnh0aGRkSEs3SkZMclZ3UFJvampvYTlDWDRFOWdod1JWZXdzczB6QjlwV1JXTE5UamhHdVg5MGlld0pJOTdrZzdlSmNabC1YTkdiYkczRnBtSm12cGpULVpXTU51bTlsY0YyX1p0bjF6VUU2OTFuWE1Wc0E5RmFpUllYRU9JT3g3cFVmakswQTcyRXV2UHhBQzlTNURwOUkw0gGUAkFVX3lxTE9Ba0Voay1JWkRYY1JHTWpOZ1BSTnFpRHk0VHdOUkU4YXlsZkFzbzlFWFAxeldxVUpvM1V5dm1RQlBQNE1lYmlQNnZEb0RUV3dGOUl2c3MxRnVybEM1WHFKaGJINEYtd0l1ckhKQjh5d29veFBlY2FaTFVtd29ZRU5nTzhmRU50anB4OXBRYTJmMzZXY29UbGFsd3ZrNzd6aktpbktyeVRTYTZWTVpGZXpvMjdka3ZvTDc5eEc0WTRRV3ZsVlBiendDSTFZaVJLUlZvYjRkVDg1YmFXeE9YVVFGWWRoQXN1NUgxS2dUZGI1Tk41RXJ6ZUp0WWZBY2lsNUhia0FBT21zSEhxUFZqSGpENU53dQ?oc=5",
+   "date": "Sat, 28 Nov 2026 04:18:23 GMT",
+   "vu_le": "2026-11-28T19:50:36.214663+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors. - Yahoo Finance",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CN2R6VG5UakIxMzhrazlDRkt0ck92WGlNSkNtekJodldfUVUtVlp2MExKdkJHYjdEamt3aEYyWDZfcWRQSzVaUFVfX0RPM3lnV3cw?oc=5",
    "date": "Fri, 27 Nov 2026 21:00:00 GMT",
    "vu_le": "2026-11-28T10:40:35.296842+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Google souhaite louer davantage de capacité de calcul auprès de SpaceX, selon Musk - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbUhER2tRUTZOUHNkY2FIR1FKQnhkQzhKSjZYWXZCQlhiODkzYmxJS3d5dVdPTnI2ZUNyclh5VTRFWGY0dFFWdzRYNjBhWVFvZ3Z4d01Qdkt3X0M5RHRoQ3dFbEVLRU1RUGQwN0tBNEhnWTBrajJBbVBsMWNkdXNXZlNnUjZsaExVN2NVa3BXaVFQbzdVdHVGak5yQWUxenM1UEtnLUoxbWszSXpHWmxDVmVpYVB6aHEwcEJ5U3ZSNkRGSEthUkhYd3daVURuT3VWOHVYNGNtQUZFa29YODVpaDROa0dxZmtOQ09ScVc3Uk9PYklhY0HSAfYBQVVfeXFMTW1IREdrUVE2TlBzZGNhSEdRSkJ4ZEM4Sko2WFl2QkJYYjg5M2JsSUt3eXVXT05yNmVDcnJYeVU0RVhmNHRRVnc0WDYwYVlRb2d2eHdNUHZLd19DOUR0aEN3RWxFS0VNUVBkMDdLQTRIZ1kwa2oyQW1QbDFjZHVzV2ZTZ1I2bGhMVTdjVWtwV2lRUG83VXR1RmpOckFlMXpzNVBLZy1KMW1rM0l6R1psQ1ZlaWFQemhxMHBCeVN2UjZERkhLYVJIWHd3WlVEbk91Vjh1WDRjbUFGRWtvWDg1aWg0TmtHcWZrTkNPUnFXN1JPT2JJYWNB?oc=5",
-   "date": "Sat, 28 Nov 2026 09:25:05 GMT",
-   "vu_le": "2026-11-28T10:30:35.328248+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Coherent Jumps 12% as Optical Stocks Rebound From Wednesday's AI Selloff; Applied Optoelectronics and Lumentum Rise 7% - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbDZfQ0sxOGU4MmlOVnZXc05SNmo2SEkydDJ5ckR5aWV4c0twUUhKU2hIMnhBczRMTnBRMThTS2ZYQUdCblpPWG9SRWRMTGRuS2NrQVNPNnZoM2x6c1QyTms5RXFHdGotOG1laURsSGI5dmp4WHlmNnZSd0NXbEZHMURDeDVvblN1V1hIYlFTcHNqRGxheHBxRWNxTFA3bTZsOU41OWw5dXlwd2dtUUlpUllOUHljcjR3SlJpTmQ2eW9kRllSdUFZOWlaaGQ3c3JBVndud2FUYTJORFVOTDhpaGRhOXRLSXVJN1V6bHRTYw?oc=5",
-   "date": "Fri, 27 Nov 2026 17:06:00 GMT",
-   "vu_le": "2026-11-28T10:30:35.328248+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "JD.com Stocks Climb 4.34% as Beijing Presses Listed Firms to Reward Shareholders - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObWNWd3RReHoxZTJuNEpqUlJyaDNhQVJCTjlUd0loN3ZyMThnMG8xbDA2dk9OVEV4ZURrMW0yNzhaOWVkcFdkWWRyd0hTdFo4cjNTaDZrTk9xMnVtMkJPTXBlS3RFV09INV9jT2RpZ01PRW9YbVdBRkRkQVRUX0g1TUw3Qi0yMUIyc2dtLVdBbjItQjA2aUtESW1Ja2h4eHdDM0JKeHh2XzZqTHRXMUNBRmk1MjExT1lKaUNMTVc2TDZmeWo0cVNJbWRWSXVYZU5OenRkTjFB?oc=5",
-   "date": "Fri, 27 Nov 2026 18:07:09 GMT",
-   "vu_le": "2026-11-28T10:30:35.328248+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Wix (WIX) Stock May Be Undervalued As Sales Stay In Focus - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQUgxYnFrWXlZTTJZWFZQUE55UTBfbUNpdG1VcVprQ292RmRrZF9BUjBKVHBKQkZoR1pOeEJrTWJnVEJkck5qN2tGaXVfeHd1VUpVYXVtU1FpWnZER005TkV2Q1VJRk9NQ3BBejZ0QWRTZXJ1NDcySHZzdkNBWFBuNUtqV1VkWXZDdHJqbnowWkJvZWVQNU1TU01n?oc=5",
-   "date": "Sat, 28 Nov 2026 06:08:00 GMT",
-   "vu_le": "2026-11-28T10:30:35.328248+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Service Corporation International (SCI) Stock Still Appears Undervalued On Its 25% Three Year Run - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd0RUdzNEaGJmbEYzRV9GX0x3TXFYeDdIWHZ5S0ZLcU9OTkIzOHA4cll4a2x0bHRDa2hMVTFYWXZRcjl5bG1jcDRER0VNYTJvaXhLSFhtNjNDd2Y2TF9SUGlVRnNla2Q2elFoTzJoS3Q3bk1uc2FBbTl5MWtSbkRQRlY0ODlpZ0UwcndSYXNJMXRmNkNOQ2FFZldnQktRNnRDaXdBajVNZ0JTZw?oc=5",
-   "date": "Fri, 27 Nov 2026 14:10:11 GMT",
-   "vu_le": "2026-11-28T10:30:35.328248+00:00"
   }
  ],
  "erreurs": []
