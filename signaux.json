@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T22:30:41.604505+00:00",
+ "mis_a_jour": "2026-11-28T22:40:41.590496+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54271.21,
+   "prix": 54286.81,
    "devise": "EUR",
-   "jour_pct": -0.85,
-   "mois_pct": -25.51,
-   "volume": 90.33703268,
+   "jour_pct": -0.82,
+   "mois_pct": -25.49,
+   "volume": 90.4010057,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3379,6 +3393,20 @@
     "mois_pct": -12.26,
     "volume": 692191,
     "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3395,34 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "What The Anthropic IPO Says Verbatim In Prospectus Under 'Risks' on Controversial Nature of Data Centres - The Macdonald Notebook",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZGZua3pXeDMzR3dUS2pSdG5pMXo4WkpudzhRLVp0dWk3RTRoMURTNzFVX2VKTG1hUk5VQkNIeDl5MUZFSXU4RnRKc1RNbF9TMmptcUpFa0xvR1U3T2Y5NHZIRlRqUWRZRXo5dE8yVS1neEJSYWM4T05wMUVsSGZxMHNNQnYweU02OG5NXzh5LXM3cDI3dTdfZm92T05DNWd1QjRWemIwdF9sWXQ1emNVNUhQNFpTQjZ4cjBNTGREeU1Td2EzeVVjWDBJSk5NR05DZDM0Sw?oc=5",
+   "date": "Sat, 28 Nov 2026 07:49:19 GMT",
+   "vu_le": "2026-11-28T22:40:41.590496+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Forbes Belgium 30 Under 30 2026 : une troisième édition qui célèbre bien plus qu’une question d’âge - Forbes Belgique",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMjZaTHp6Qi1NZXp1aWEtTERzYVNDRURkbkFvQnBVb1RGRHRoWUF2V1BXQnpwLUtMc2NSa0FaYzhPN3RhN040Q0dHQUFJWkRZSXNrQ1l2VHoyc2VSUWc1VGY3bXI1ZXo1NnFoN3U4T2NJa3BzZHB2bi0zWmZRY1YxVWRWbC11OU1UOVl2dlNHQnJKeDVROWpaM2pMeHcteWp6Ym15NVBmbmwtMTFKRTh0TmFtVndGV3NCRDVPZW5B?oc=5",
+   "date": "Sat, 28 Nov 2026 22:15:34 GMT",
+   "vu_le": "2026-11-28T22:40:41.590496+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Crypto Market Today, Nov. 27: Bitcoin Falls Below $60,000 as Crypto Markets Struggle Despite Wall Street's Biggest Rally in Over a Year - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPbXdLV2E2cFI3N0xZS1JBLUg4Z1FBaXFUMlNVbm95UjQwaEhzUWgtcERJN1B2b19GQ3lBSURTeTNQcFktR2ZPMTBPQ19uZXVHN29qX3NsQjFRXzRFZjJvcEF5ZzBtM2ZMdkNLOTVwYlhqcE5Kc0ZPZERqYXdTRUZGQzB2N3h2cExFeU9OVnV1Q0xQQUludDRuZnFnMXJpNDJPRWlqR1I0Sjh4TERrWlhZRFVqQ2pKeWt5bVRWRjFZdnRxemdGeV9CaC13bllIcmpsdHg3aVpPTVM2WDBlUzZDQjhhbHUwNVE1dU1nZjg0MmFxUnF3MjB3WlZJR2tTNGxUQ2ZTcEUwelVMVlpSdUs2dHRXdUpESWJrQktILTROOVpwWFJJamdqd2REY0ZBV0hkazd4dF8wSG9oSjl3Wlo0?oc=5",
+   "date": "Fri, 27 Nov 2026 22:52:06 GMT",
+   "vu_le": "2026-11-28T22:40:41.590496+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "South Korea monitors reports of possible Kim Jong-un China visit - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPckhOd3FWcmx0LVE0Um5rOVg0R3N3RjZzNTlxUU1QSVlpZVpMeE9kaktraWVVYW96LUR0TzRWd0d6Yk5mN2VycnRMWjFHSVk3cWxEdjROYkdmMmhUVGhOcTRHTlYzNUFGZFAyNnpabE9lMHVYcHpVQ05QMmdabHNmdmh5enAyRjd1Nnd3dnZ4SFI4VWpjSVJDN0RRUQ?oc=5",
+   "date": "Sat, 28 Nov 2026 04:54:04 GMT",
+   "vu_le": "2026-11-28T22:40:41.590496+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "What are AI chips, and what's so special about Nvidia's? - PBS",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX3cyQ19jUmtWNnZoVGVtMkV6WWlIZXU0c0RIZVlLQ0RxZGNuaUk0ZUFIUEFFVHkwaDB3U25vcG40MGoxbDJySVg4UnZ2bS0tWXNGdkdpR01QU0RCYVdrbnpiYjFMeVlnYVFYdS1NaV95cFgycllXU2RtWHhRQXFDUXFVZDRSQ0RDNHJQTTZRcUhtTkRxZU13UNIBmAFBVV95cUxQX3cyQ19jUmtWNnZoVGVtMkV6WWlIZXU0c0RIZVlLQ0RxZGNuaUk0ZUFIUEFFVHkwaDB3U25vcG40MGoxbDJySVg4UnZ2bS0tWXNGdkdpR01QU0RCYVdrbnpiYjFMeVlnYVFYdS1NaV95cFgycllXU2RtWHhRQXFDUXFVZDRSQ0RDNHJQTTZRcUhtTkRxZU13UA?oc=5",
+   "date": "Sat, 28 Nov 2026 21:27:08 GMT",
+   "vu_le": "2026-11-28T22:40:41.590496+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang - Tom's Hardware",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnN1Qkh4anJiLTlnS2huakZXUWFsU05xYUU2aWZQejA1NTY0SWQ5RUZvNFJvQnhicndFbUVXN1NUaWFxQ25TRFBiR3B1eG5tdXYyTWdYcHdxT0JVZWxqeTA5c0UtcGpRSE9yUVYzTmdLbGI2TzY4SWF1YzctOUxVcUh3TlRTNURycHZXeUlPNTd4U3JHSXVDUHR2NEs3YUVYNjVfRm5YTkFLNVNackhwQjh1TkRPZlQyMjFtZDV2c1BVRWNHU2pWdHZOOWZ1MjhaOEg2Z3MzNWRfdDNhckxqaHhLcm1jQTRfbEFIZW5UQ2h4YkkzU1V4S1RWTjM0Y1U4NE9yWjl3OA?oc=5",
+   "date": "Sat, 28 Nov 2026 15:22:32 GMT",
+   "vu_le": "2026-11-28T22:40:41.590496+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nelco aims to launch direct-to-device satellite services in India by 2028 - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0dmVjNKQ2ZGNEZXMWZueUhodEVlVWxWLUlZcEJvOC1PZUR3bTFLVDk4cGhRUzJnV1l6aHl6dEFEb1RFWkg1bS1sblYtamVkZnFuanY4YVVHMVNBbkd6UWNHSndUcUYyNFR0TFhRMW94TzZhMUJpNjNScUw2NHNBVG5aUnJBMXhsNGxfSWF3em5jajY0cXhMV0haNktsUVJIejF5TlRQaFgtci16WHdLS1BaSkl2MThwdG1yWE93?oc=5",
+   "date": "Sat, 28 Nov 2026 05:46:35 GMT",
+   "vu_le": "2026-11-28T22:40:41.590496+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Trump-backed crypto token plunges by more than 50 percent overnight - The Washington Post",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdU96THdybEJpRXJYeDZrZHpsOUMzSW1EQ19FdEFXdlIwZ0hkRFY5RHllM0ZHOEh1Zk1OQXdfNDNEZWZoSVJERUdvWGdqdFNuX2Z4Uzc3dUFJSVlZRm5kamYwUFEyWUo5VEhhWXk3Q1dCdl9qd2JLeDFZRG5xdzFPUkxFWjM5bS1SVTY4dU5JX2M0b2xkdkFVZTdPSHd1OE1ZYXZHTGFjNlp6Ni1GNEM5MTFMT3hpdk9LTkVJ?oc=5",
+   "date": "Sat, 28 Nov 2026 22:31:19 GMT",
+   "vu_le": "2026-11-28T22:40:41.590496+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Shares Rebound Above IPO Price After Nasdaq Debut - cwibc.co.id",
@@ -6398,65 +6454,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdF9aSXRMbEFuY2pUVW8xZUFiVEdVeUtFLW8weHF2Y18zQzFEbW05VlNiUTVqdjQtRjhwcHY3d2h4ekNXUmhwZVZqMFI1Um1JSjROdnhTSFN1NDN1d3BZMjY0OHdzNm54TmNNdEMwWDJXNFJXMkxDclJwNEdzcTBzdkROaWNQLUdNQVdmRmdqbmNiNVNocVlXR3ZnclFWb3JRc014a2V1cFU5S2dLYjc5WnpvVGJSTElGcC1HZTlzWDNRQ0Z4NjdsQU9paGhsXzhoTDdXVQ?oc=5",
    "date": "Sat, 28 Nov 2026 13:00:00 GMT",
    "vu_le": "2026-11-28T13:10:41.502089+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Haleon in talks to acquire controlling stake in HealthKart - Exchange4Media",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSnNucG9YQUF4cXc1ZlhVSHFwdUg0QW1zV25MY2ZIOHdORUdkSGtyLTIxaXZRUXJFVUtZNHI3N3RGejdQTEhQMkFsVW9oWUM4Y205Y2hzTTgtdW9JUmdrNVprV2pfNGV6dURMakI3b0JNZlNBNDhHbEtBdWoza3N3cy1hQVpidUNlcy1RS0xrOEZOZ3AtNVBRNDN1VFBhV0diSS1iUzhWRTR0RG83MWk3dGV6X1p3a24zeG9N?oc=5",
-   "date": "Sat, 28 Nov 2026 02:49:43 GMT",
-   "vu_le": "2026-11-28T13:10:41.502089+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin (BTC) sentiment is plumbing a new low for longtime digital asset investor - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS0VJQWZCcS1McUJjZFhVTWxGcnBYUXBkWHMtLVpqVm0tZFhIUjRBV0hzQ3REdGFoS2o5Vjl6cU90YTY1RnpCSU1INHpTM0diOERRdmJCYTM5bzFiLTVFQlQtZUhGdEI2dmZBTVdlSkxkaHFXWlJzV280WW9fdUdTOThqMlFhcU9IUUdmTVR3cEM1UVBPSTN1TWNObDYwdFRobjd6dk5SMDdEQ1Q5aGZOMk11MllmZDlIdFNTa3hBR3dtN2dRUUIwcDJENFk?oc=5",
-   "date": "Sat, 28 Nov 2026 13:03:56 GMT",
-   "vu_le": "2026-11-28T13:10:41.502089+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "DeepSeek is China’s latest developer to worry about losing control of AI - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbVpnQmMzaHJ2RFhTV2VWTUZITlB4TGhLN2NfcGNnSzFSTk0ycjZGYnpWaDljOVU4b0xoOGZBMXRmZGNyWU13TC1tRmxmZTJvVUd5dVBiczFBam42UXJKaHh5V2EyRUliUEZkTGN1enpmeDRPNHNHTWY4ZHk0eVphSlk2eEtqX3B0Qk9xSE1kdFZHdk5lWnVqYUtrVGNNSkZoUHk5eVdyMNIBpwFBVV95cUxNbVpnQmMzaHJ2RFhTV2VWTUZITlB4TGhLN2NfcGNnSzFSTk0ycjZGYnpWaDljOVU4b0xoOGZBMXRmZGNyWU13TC1tRmxmZTJvVUd5dVBiczFBam42UXJKaHh5V2EyRUliUEZkTGN1enpmeDRPNHNHTWY4ZHk0eVphSlk2eEtqX3B0Qk9xSE1kdFZHdk5lWnVqYUtrVGNNSkZoUHk5eVdyMA?oc=5",
-   "date": "Sat, 28 Nov 2026 02:00:11 GMT",
-   "vu_le": "2026-11-28T13:00:37.363988+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Terex (TEX) Below Fair Value On Its Earnings Beat And Backlog Growth? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZjNMb1doRVNnVERlYWVnV3NueWVlbXppODBmeFRsXzdYdk5VbE1UWHhlRE9pYkc2Z2lQMmZialAxYXdkc3M1TzRBU1JVYWJoLW14WHpWbjRBM1dMLUF2bzVPSzFra3VrX253bWJLLWNnZ2lLdWEyNFU4dy1PYmxwWFVfUGxsT2tudFRaZ3YyZ3R5VW10RXc?oc=5",
-   "date": "Sat, 28 Nov 2026 00:24:00 GMT",
-   "vu_le": "2026-11-28T13:00:37.363988+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Could Hit $400K by 2030, Coinbase CEO Brian Armstrong Says - Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PMHpRaWp5RHFTOGtkRzVsWVFKUmNyNkl6Z254dHNHZGI3UlR5Y2VCVXhsSWRoR3l6Y25fcmhadzkwN1VpWEdLLW9mcHJXa01yMFFFSlg1bmo?oc=5",
-   "date": "Sat, 28 Nov 2026 12:56:42 GMT",
-   "vu_le": "2026-11-28T13:00:37.363988+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "AMD Shares Just Got Crushed on a Short Report. Why the Drop Is a Golden Buying Opportunity. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOakxtZEd4YjlkVm5iekRXalUzVml0aENZclo4UG5neGd6dEhseXE4Q1YzOVdJWlBJZWxLX0JVc2F4elFZczloN2p2NkNkSmtvakhlQlBfX0lMams5amtKZU55LU9XUk40TWlHQVcwLWdhYUlzamZjSjVMVnROVXE0Vi1XYVpyc2tsQlBybGlSZlg1UmNnWXo4?oc=5",
-   "date": "Fri, 27 Nov 2026 21:04:02 GMT",
-   "vu_le": "2026-11-28T12:55:30.942452+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Sports Weekly (11.22-11.28) - www.indiagazette.com",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yX2tNVV91cTlOaXFQMXMxU1VKWDcxNno5NlJjQ29GWk8tLWpGNmJzQUdSS3F1YS1VYklld21pR3dISmVHQ3ZVRWJVTk1ETHlaeV81QW03NDd3SjVrblpTUzBVWC1jXzJIMnlFVW1FMlZlM3ZlRGpQTHhEcllYUQ?oc=5",
-   "date": "Fri, 27 Nov 2026 21:50:00 GMT",
-   "vu_le": "2026-11-28T12:55:30.942452+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "J Sainsbury PLC Share Price - SBRY, RNS News, Articles, Quotes, & Charts (LON:SBRY) - Proactive financial news",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CYVhhUE5YVGJFcWlkWnNrR1lmQmVxREV1b3VrMHdHRW5lZTVzSXNNRVRFeURSTzBVQ1B6Ml85ZlRfNzFhb09fQlZzc0wyRXZNRzdENFkyUWpjYm5rVlp3ODJZbkVJRUpaOVFfblhjc25rSHc?oc=5",
-   "date": "Sat, 28 Nov 2026 10:38:54 GMT",
-   "vu_le": "2026-11-28T12:55:30.942452+00:00"
   }
  ],
- "erreurs": [
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
