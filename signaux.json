@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T23:20:41.654392+00:00",
+ "mis_a_jour": "2026-11-28T23:30:35.221485+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54322.98,
+   "prix": 54287.04,
    "devise": "EUR",
-   "jour_pct": -0.75,
-   "mois_pct": -25.44,
-   "volume": 90.83648978,
+   "jour_pct": -0.82,
+   "mois_pct": -25.48,
+   "volume": 91.06577169,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3393,6 +3379,34 @@
     "mois_pct": -12.26,
     "volume": 692191,
     "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "NIO Soars 16% in a Week as Chinese Stocks Rally Off the Lows. Now the Margin Has to Hold - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQTRkdzY2cm5kUEh1NEt5TzdFbmU1MllENmhpRkRvX3c5WWxtS1BXSjVkSVRjVlZVM3gyS25zd0FkaEx4TXl4M0NuVHBFb1ViLTZjOEpscHdCYTVmZ3ROeDlkWV9PYUdiUHU3Z0pKNjk3SGg2MTJPOURiQm5pNndsb2Q5bjlGRXp0ZjF2ZXlkWjhGMmdMR2FMR0NhWHRVbE85NFJhN0x1NV9XeXRGWTNxX2o3NU5rQldoZ1B2Q2JtY3FVc0JpMkNyb0RocURNZzJCS040aEVydVpPdEd6RTRQcEt4SGF2cjYy?oc=5",
+   "date": "Sat, 28 Nov 2026 22:50:53 GMT",
+   "vu_le": "2026-11-28T23:30:35.221485+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Global stocks rally on AI rebound after bruising month - Michael West Media",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hM0R1SzZRTWJPbDk3NkRIbGd1NGpFYVloeFg0MEdxejVJdFVJRWlPNE1BVjhZeXNYdGl4T2ticnk3ZGMzQVhOdVo3VmZzU3pvVExmd1hfNlhBWWttOGlDQWtVaG9yY3dGQVNIZDBKUlhSdWQ3SHZtM1BVU3R0dw?oc=5",
+   "date": "Sat, 28 Nov 2026 02:30:01 GMT",
+   "vu_le": "2026-11-28T23:30:35.221485+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Itau Unibanco (ITUB) Is Catching Fire on Wall Street - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZV9wTjhRVDdOQkk0RkR3dXIySXMxa3BaRjdQNUlpZ283dDRaZ3hKM2lMdTA0YjRrdFpzRVlKNVNVZlJranNndGpMUWRTekxGaG1oRW1uMXE3N0VDdmozM2NhRXpHU3FtR3pGLV9nZ29jRW00dmoyZ2hhV0xXb3F0TEFHbkd3LUczRFIwY3duSEZLSmllZ1puQlZKUDdIZw?oc=5",
+   "date": "Sat, 28 Nov 2026 06:31:00 GMT",
+   "vu_le": "2026-11-28T23:30:35.221485+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong trades data center megawatts for AI capital power - Asia Times",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWQ4U2FKMU1CSlhJSU5MNVU4YkhDZXgzRDBSZDVvUWQ2VlVMSHRqVlNOWFlhN2dvQW1kcGYwVVFzNE9kZjNvaHpsRkdmbGZfZzM3QzYzQ0tNeXFMZ25VbVBzdTVOSDVZOXBmU2ZRM2oyRHp2cURvUElIZEFCNC1UcVVTZHMxdEQ3UzY2c1dpMHFnUk96?oc=5",
+   "date": "Sat, 28 Nov 2026 23:22:21 GMT",
+   "vu_le": "2026-11-28T23:30:35.221485+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Patent Settlement Could Change The Case For Credo Stock - Simply Wall St",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTmNFT1dPc0oxMTFIMU9Zel8yRDFSS0Rzakk1dzRsWEprYzVxTThmTGJYaTJISzd4RDF3YmxLak5hUlVHWDBlUkFITUt1UHdQdmlzY2RNQnp2NFdadWxIbFY5c0tTcWp3cmVodldJRi13enNkbDJDNlhxSG1OWDkxa0RhYzkxUi1xYkdpVDBJX1IxLVF4X0RySWVqQ2RRY2VmdVlHRjZkSzFlTjBYZnY1QWFwbzRpRlNQTmRsa0RvNTB6MXRXZWRJYVFmUERUdDdFV0dBY0VUX3lTY3BUWmfSAeMBQVVfeXFMTTB2MHRFVTBuUkhlSDJsZTYyQXFyQkpoS1J2MkVYdXpKTUlBSXc1ZDBWRm1iZDJtUnJWVFRVYlpPZmRRYzNlam9LaTlPTzBtTm9JZ3djTTJrWVpSZkxXdE5UcENxVURlZVFNZGNydVdkR1lvMWhEOGdzbklXSzdPajMzcmtycUVzR09SQVB1NVJtN3U4T3JTMjJWRGx5WnZxVTN0bkctVktidU9KYmN2MTgtWkl3Mktqc2ZqclRYUThwa3BacnBuQ20zeEZDOTZkVmR2c3FMSDI1QjNnc1BTS01ReWs?oc=5",
    "date": "Sat, 28 Nov 2026 11:30:05 GMT",
    "vu_le": "2026-11-28T13:50:35.109335+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Insiders of Compass Diversified Getting Good Value On Their US$2.60m Investment - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQkdIQUhiMFdMdVo1UGhYUVZvV1MyWmFmOUxpNlJtUVFrRnlBQ1ZmUG1TLWR2ZUE4ODRyc0RUZUN5alI1NjJ4eHA2RWRjSFo1VHA5bW1fQXh2OG5uSGNZN2pYYWRuOEIyeTJMdXdxR1RtRkJGc2hWNE8xTzFEN25NUnM5X1E4NjdtdnpaNlZxTXBRdk5SbXdaQlRsdF96TDcyWFZRQWdDczlRWnR2WEdNQWRoazN1UUtVNkJpUVBoMndpN0VlY0FNeFl5Z0twakNhWVp2WUV0TlhaVlNPcnA0VWxJTdIB6AFBVV95cUxPbngwZmxHXy1XcWNwazd1QmphdU5wWXcwVXVILVFuSUtRTndMUXgtcmpvYW5BbktyaDNZSnhESVd4VVBweEtpZGlhalVCVjZrNFdWb2c0NUNGRGt4VThPT1BUblczNG1FLXhXZU90Wk11cTRlWjRMUjBqVjRreW5YcFJ4VFBhODBJY2hvTUhWLVZvY3l5NEN0TXZIazhocWJBYTBUc01LM1BSRXgtbDNmeWRrS0JBSVhmVHRCb3YycnZGY2ZXRkp2Zl9VMW5UVi0zVEc0RXFRSjJiVUlEemtPWjByRHduMkVI?oc=5",
-   "date": "Sat, 28 Nov 2026 13:27:12 GMT",
-   "vu_le": "2026-11-28T13:50:35.109335+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Could Bitcoin Reach Brian Armstrong’s $400,000 Target by 2030? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVQ2bkY5dEhxWXBfRU9EaG9HNHRHZk45ZEdDdjE2NzJveXZkdGcxRlNVN0hvNGZmNFFCMHgyaGVVdFdyN1Ezd1pWZG5iM3YydHlzdU5CYjM4VEJwR1FpMHlnMnFWVVhvUTVPcENoNkotbHJYTy1jX3FyTVB5UkQzWDIwRFgxb2tXOGM5bDJhaFB6MGp5a1VXeHl4eGUxYXFGRXc?oc=5",
-   "date": "Sat, 28 Nov 2026 13:27:21 GMT",
-   "vu_le": "2026-11-28T13:50:35.109335+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Today, Nov. 27: Bitcoin Falls Below $60,000 as Crypto Markets Struggle Despite Wall Street's Biggest Rally in Over a Year - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3g3SXZyY2R5VEw0TnU2bVlrR21HV19pbmpiOWVKRTFBUFpDOHpnUGx2Vzl1UHlSU0FqdGYxQnFSaXo2MDRxZWl4TWJ0TDI5SDlvZ0t1emNqWGVBa1NwNjFjOTBmTmdETC1tbWNWSWNMdGZtUVNaZll3cHBydFM0clJXRFZwV0ZkQmpPSThRX2l0TGRaZ1E?oc=5",
-   "date": "Fri, 27 Nov 2026 22:33:09 GMT",
-   "vu_le": "2026-11-28T13:50:35.109335+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's Dario and Daniela Amodei may have just made a $560 million misstep - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMEVyQjJDbk9hZFRvdVlWQ3pIZmdRNTJtVzdOMnBpY0ZQMlB6aS1mZmtBNU1VaUFqbmhQYV91SVZUU2Q2SldWWXRYaFVIdGllRWJXZkZENGtmNmhLaVQ2Q01Db3dPblMyUHNZTTdFaHhvMlVJUWgyZUpoemJDbVJkeVRoYnozN2kycWI1RHdOX21qSjVHdldjYWtwbU10cjNLU0xDQVB6SUZZemE3V2Y1RFBMN2sxbWFGbVFNTWVFQU9xbmdlNm5tUlpHZUJKUQ?oc=5",
-   "date": "Fri, 27 Nov 2026 14:13:38 GMT",
-   "vu_le": "2026-11-28T13:40:36.760900+00:00"
   }
  ],
  "erreurs": []
