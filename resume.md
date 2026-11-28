@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54269.84 EUR, jour -0.85 %, mois -25.51 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54220.8 EUR, jour -0.94 %, mois -25.58 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,16 +286,16 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour 0.26 %, mois -1.95 %, prix 19.1 USD, capi 338593252758, PER 4.6, volume x0.77 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,17 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Prediction: This Will Be Anthropic Stock's Price in 1 Year - Yahoo Finance
+- [Marchés mondiaux] Nvidia Rally Raises Stakes for Retirement Fund Investors - bsinews.id
+- [Banques centrales et taux] Le prix de l'or mondial augmente de plus de 2%, l'argent augmente de près de 5,6% - Laodong.vn
+- [Chine et Asie] Chiang Wan-an re-elected Taipei mayor in tight race - China Labour Bulletin
+- [Intelligence artificielle] Shanghai data center holding Nvidia’s top chips linked to Alice Huang - Crypto Briefing
+- [Résultats d'entreprises] What Royal Caribbean Cruises Stock Earnings Guidance Raise Means For Shareholders - Simply Wall St
+- [Résultats d'entreprises] Nvidia Rival Cerebras Jumps Over 19% in Overnight Trading as Microsoft Reportedly Becomes New Customer, Raises Full-Year Revenue Guidance Cap to $960 Million - TradingKey
+- [Petites valeurs en croissance] CVB Financial (CVBF) Stock Could Be 20% Undervalued As Excess Returns Hold Up - Yahoo Finance
+- [Crypto] Bitcoin is Predicted to Reach $ 71,394 By Dec 03, 2026 - Cryptonews.net
+- [Crypto] Latvia's central bank cools talk of national bitcoin reserve, 2027 tokenized bonds - CoinDesk
+- [Crypto] ChatGPT sets Bitcoin price for Q1 2027 - Cryptonews.net
 - [Marchés mondiaux] Stocks jump to close out erratic week; Wall Street's best in more than a year - Hays Post
 - [Marchés mondiaux] Bitcoin slips back below $60,000, missing out on Wall Street rally from Thanksgiving break - Livemint
 - [Marchés mondiaux] Stock market today: Wall Street rallies as S&P 500 jumps 5.6%, records best week in over a year - News24Online
@@ -449,14 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Wall Street : le S&P 500 peut-il rebondir de 45 % après sa correction ? - Le Revenu
 - [Intelligence artificielle] Indonesia answers US AI chip export rules with three-part plan - PrimeXBT
 - [Petites valeurs en croissance] Albany International (AIN) Stock Could Be 28% Undervalued On Cash Flow - Yahoo Finance
-- [Défense, énergie, matières premières] Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail
-- [Anthropic (FR)] Bad News for Anthropic: OpenAI Nearly Matches Claude Opus 5.5 at “Under a Fifth of the Cost,” per SemiAnalysis - TIKR.com
-- [Marchés mondiaux] Wall Street Review: Stocks Rebound in Holiday Week as AI Trade Revives - NTD News
-- [Bourse de Paris et Europe] FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Mythes boursiers – Perspectives placements de Raiffeisen - allnews.ch
-- [Banques centrales et taux] Les responsables de la BCE défendent la résilience de la zone euro, l’euro numérique et une intégration bancaire plus poussée - Traders Union
-- [Défense, énergie, matières premières] State Street SPDR S&P Aerospace & Defense ETF (XAR) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] XRP price at Nov 28, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP price at Nov 28, 2026 at 9am EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] actualites CAC40 8948TPIOPENS (1B59S) - Turbo | DE000SQ7X9C5 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
-- [Bourse de Pa

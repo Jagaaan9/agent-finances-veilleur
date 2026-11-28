@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T19:10:35.547360+00:00",
+ "mis_a_jour": "2026-11-28T19:20:35.782507+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54269.84,
+   "prix": 54220.8,
    "devise": "EUR",
-   "jour_pct": -0.85,
-   "mois_pct": -25.51,
-   "volume": 85.25925905,
-   "volume_relatif": 0.39,
+   "jour_pct": -0.94,
+   "mois_pct": -25.58,
+   "volume": 85.3910885,
+   "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3381,20 +3395,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Prediction: This Will Be Anthropic Stock's Price in 1 Year - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTm5iaGEzcFZVb2hNZnJjOXJ3OVJ4SDAyRXFsZnJjejJWTU5saWNEczNXM2syUUdidkNCZ0dnTkI3VUJjTDVreDUwbk9yT21nVDRfTFNjSTZ6NXdTYjF0VVlwczVRRjNsRUVSTU5XQjd6YUpVWkVVNFp6MWhQTG5mWUNzMXNtYXllbW92MUtQcko2cC0yUEZDc2R2dFk3OGduN3c?oc=5",
+   "date": "Sat, 28 Nov 2026 18:50:02 GMT",
+   "vu_le": "2026-11-28T19:20:35.782507+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nvidia Rally Raises Stakes for Retirement Fund Investors - bsinews.id",
+   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSc2dUQUU4OV90WWRmLUVWSmZnQk1iVW1YU0xwOG1Hc2RtdC03S0tYSXNrdjBRdzNyd0VSdWYwWFZtbWk5cTc2LVFIRVJCOFdvd2g5Ykh4VDBVQ0I3bXJXY21yLVFKNEEyNVhj?oc=5",
+   "date": "Sat, 28 Nov 2026 19:10:00 GMT",
+   "vu_le": "2026-11-28T19:20:35.782507+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le prix de l'or mondial augmente de plus de 2%, l'argent augmente de près de 5,6% - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWnBxZHYyS0JMUmhkMTV5ZllEN1FUMHJFYnNQbVQ4WFNDZ3FWbFBFSjFIRFhnYXh0c0VScEdqQ1lleW5mUXRMS1lpenlSNDhpOE8tdTdEdlU3TDl3S2daSFlpbGc2V0NxMXFadUZTSm5MbmtNS2xtS0wtNjFrdzFmM1JXVUlMNUVFVEpPc29mRUh5YWxURURKQg?oc=5",
+   "date": "Fri, 27 Nov 2026 23:27:22 GMT",
+   "vu_le": "2026-11-28T19:20:35.782507+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chiang Wan-an re-elected Taipei mayor in tight race - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVJjRUtURVR1ODFDdE1qUGtmUVJDbDBhMGgxa3FtdjgzRlJhanJDRzZWbU1veWc1QnB5d09RVVQtQXZSZXBpUV85SzBCWmhzaE05SnZiYnZGWmRpdURwdTBCQVI4ZnlnRXoyZGloRmhwbExYV3hZTjhWX3dMejZFQmo2TWRJdWJaTUVIWU9DbTlXdkpGMnc?oc=5",
+   "date": "Sat, 28 Nov 2026 16:09:07 GMT",
+   "vu_le": "2026-11-28T19:20:35.782507+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Shanghai data center holding Nvidia’s top chips linked to Alice Huang - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jZ1IzZ2VTNk5seXhqTnlDUXBHd2QyenJMUVEyTFB6SkxXLWtXRTN4ckJwQS1WM0pmVXNKVjhZX1dGbGRUamtuVDcxMzJDYVpybXEtdFMtdW4tcW56SEpxSFM3UnAzNmJMWVZNMDRYYTMteU9SY0NRQXk2R0Zrdw?oc=5",
+   "date": "Sat, 28 Nov 2026 07:01:29 GMT",
+   "vu_le": "2026-11-28T19:20:35.782507+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "What Royal Caribbean Cruises Stock Earnings Guidance Raise Means For Shareholders - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDZpckttaU0wenNhZEFSY0YtT1dkNmhjMVZ5RWIxT09idnl1Y3NnYnh4eUk0M0gtVzBPNVhJLTlJd2lvN0J4SGNBQnU5MUlzcE45YlJrRVlwSXVaUVVGMlhfd1NjOVNOQzhZWU9UaWRJME1nLXBjbjVpb0ZGbHVBLUk2UzE0UWMtWFltQTBwZ2h2cENhaEhuRk5VTTBxWHFRXy1HbGJjMENoTUgtS3N5c1pVT3FnRjdLM2V3ZnkwaW44LUc3dUE3STRDOWNGWTJFRkNZaGxTbm9wcHh3ZU5vRl930gHnAUFVX3lxTE5rbmpULTl4X1Q5blBjRDlZNHRmMzRFc0szcGhlRk5IRGNXQkh0V3pKcTI5Xy01STFKOUVLdk4xZkV5MWE4cHRCdU5FdHpRZ3R2Y096ajdlU3F5SmZWZ1drLU5ydExDaGJwSl9YNUdYUmNDMVk1UEpsZFpJS09vR2I0VlVzSTdBalVWQno1TTJWTFpQWmFWc1hvVkJNVnBPLXJQSGRwT3hXaGxqVkkyc2RTZUtkOUhScWc5VTZoaHBwTmtlMV9vWkx0eEtaS2hsTlZ0ZFJVTXVYeWh6Rk4tNS0zLUZ4bkxkOA?oc=5",
+   "date": "Sat, 28 Nov 2026 19:09:50 GMT",
+   "vu_le": "2026-11-28T19:20:35.782507+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Nvidia Rival Cerebras Jumps Over 19% in Overnight Trading as Microsoft Reportedly Becomes New Customer, Raises Full-Year Revenue Guidance Cap to $960 Million - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd2Iyek9KSjkyZGtCUmxSY1ZRMUNfYVMyNHlCdW9YV1ZIbi1LeHc3ZTh2YkhKNEdNNlFXbFpURkJvVGNlMXVvM3F2T0Z1b1lOcVBVNWh1YjJqVUNEY1JCbmZwQnUtTDNlbkxZVnVsbGEzVHQyYlZYWHNDTnZHN1AyY2YwVEtoLUhTeTVGVjVuemlLdlpIVmF2ZUNBUkdlSU5uVGI0dEhIUVNCemRJSm9EaUZOdUN4VnZUc0dNS0JaYjFNUjAydllCYUFkeWdjNXM?oc=5",
+   "date": "Fri, 27 Nov 2026 20:13:29 GMT",
+   "vu_le": "2026-11-28T19:20:35.782507+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "CVB Financial (CVBF) Stock Could Be 20% Undervalued As Excess Returns Hold Up - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1RRNWZVSUV1TXhXMTIzTTFGY01sYlZEaWZaYVpxOWRBQlBoNk9oTWJGa3BpbzBJVGVwN2pLNW1rM2hHZjV5b3JzY3pkeUkxWWR1ajJNMnQtTGlNRGdteUg1bjRiZ29XUjRVaGQwQ1duYVdLV1Z2V0x5NlpKX3lfQjQwNER0T0ZZbmE4Z0d5azVjMUVJaEtCOGtDQQ?oc=5",
+   "date": "Sat, 28 Nov 2026 18:08:05 GMT",
+   "vu_le": "2026-11-28T19:20:35.782507+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin is Predicted to Reach $ 71,394 By Dec 03, 2026 - Cryptonews.net",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrNndzZnFMRUg1UV9Da2pTZkFRMWFhdE0xb3JWZkIybHFZOGQ2X1dGdzhfU0RnYzc5OEU4NVNTY2gyUzNQQXFxLUtCLXJoZ3pzZHRSVnRCbFg?oc=5",
+   "date": "Sat, 28 Nov 2026 19:11:07 GMT",
+   "vu_le": "2026-11-28T19:20:35.782507+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Latvia's central bank cools talk of national bitcoin reserve, 2027 tokenized bonds - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOEdRbmNKVkU0Mm1WQTR5SEVYaDBfTUR1NDJVd0Vha25tQ1JNY3RyWXlJYnN4M1NsMFhLelliTG9zQURfNmxtejV0b21Dd2d6X09naE4yUk13Q2VVTzdIUTFBOGVXTzF4dUZzVUs0QUtTZkxfMHlsVDl0M3RZYTRxTjJTTGJLX3B2U1cyMzducWVWSHRNc3VPTGt3UjZRYmpjV0hGNTRCNHhaeDVDMHdrbHh4azlzS05MLUxxWHBIQ3prV2JtV18xN0xMbDhMeWM3cUxBZEJR?oc=5",
+   "date": "Sat, 28 Nov 2026 19:06:11 GMT",
+   "vu_le": "2026-11-28T19:20:35.782507+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "ChatGPT sets Bitcoin price for Q1 2027 - Cryptonews.net",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01NjgyVjEtdC1CUHpZbnlvREFHRnFWdHBzb0tabEhER0RoNkItaWltYkQtN2ZLcXIxTk8tNlZYRHlWZ3RFWkRRSmM3dkY1OGxzbmVIMUJIdlU?oc=5",
+   "date": "Sat, 28 Nov 2026 19:12:10 GMT",
+   "vu_le": "2026-11-28T19:20:35.782507+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Stocks jump to close out erratic week; Wall Street's best in more than a year - Hays Post",
@@ -6377,83 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVVVBWkxLVWVjbFdhM3hVZGE5Vm9pSUFON19ZWW1pZTltcGlnWmZUMlZxWmdZTUV5cDY1bERKaTVlYVBIME5YemFpTThnWmRqT01KZWxXT2phSnhJU2FkXzVFY3Q2WmdVZ2E5dGlQZU5nZGJpOVdNT3ZjdmJlRU1KbXNsOUphaXhYanRWZWNOM0lRSkh5YjZmU0RPcGt3di0tWmdoendZTVEwaWptRHZvVXRRM21GeTg5UUhXek1yRjJVWWJBOWtxaFZiRzZVdm5EODcwa3lqY0xoR0lBU2xxd0xWbzNrNENzalpTRm83N1pET1U?oc=5",
    "date": "Fri, 27 Nov 2026 22:33:03 GMT",
    "vu_le": "2026-11-28T10:00:34.497632+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin price at $59,600: eighth day of ETF outflows - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb1FwWVRIZnlRSU8yV284bzZldFQtM2NZNG9Ddy1sT1E4endaRXl4ZnlyeUQxRXpSbGhpdWZDOEZpbGFWRGxKTllrVVVIRnJrWk92RnJjN0E1akhVUjctRS1LSEZPU3dXdXFXYXVsc1R4bllGZzVVT0tfZWxtdjhuU0R2YjlmalhDalpR?oc=5",
-   "date": "Sat, 28 Nov 2026 09:19:17 GMT",
-   "vu_le": "2026-11-28T10:00:34.497632+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto news: Ether -4% to $1,659, Fear & Greed at 10 - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzTnEwUThydi1kMVF5VGVaVDZCU3hfa3g2WXVGeVVLZDV6UU90S2tMNUZudWJWODhVMDJhSi1fdE0zTExTX254T1RtTFBVWDhNS0VxMHB0UEY3YUVEVFZTaHJmLXJkU3FOYzBLbDZGZWN4MDJfSTQzQQ?oc=5",
-   "date": "Sat, 28 Nov 2026 07:01:27 GMT",
-   "vu_le": "2026-11-28T10:00:34.497632+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
-   "date": "Sat, 28 Nov 2026 08:22:39 GMT",
-   "vu_le": "2026-11-28T09:50:35.014580+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Wall St Week Ahead Volatile stock market confronts jobs data, rate view as next tests - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQWRTQ0tlUW54X0tjS2R6bWdzblVkUnZ5VnBCa2NjWkd5Q2xIWUh0MUFWVW4weVlRTTBpbDhFWTFsbmYwc2NqOERDdGxTZmpHTzdHRVk2b2o5U0RZYm1WMXZhaEJMRXFrQmxKaUViQXNNdE1XZ3RTT05VbmxqX3BYOXNONGFkMVFTU1VLVVRjTzdfUTloYnhJaVpsWS1YMV9FVGlmeUdYRmk0clkzM3FhQjZuUnRfYXdZRnVHdTE2Smo1V2M?oc=5",
-   "date": "Fri, 27 Nov 2026 11:02:00 GMT",
-   "vu_le": "2026-11-28T09:50:35.014580+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesia arrests three over alleged ‘deep fried’ market manipulation - Financial Times",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkgxbUVVbGVSSWdqRUUzUW51T3hlRGlmMjhfcEVSVGJGbEp0aWFyc2RGci1OM1RlbG03eGdIZy03ajFVWUxNZUw5YXB1OWNjTFl6alBhb3VxMUdZV0w0YnZnTkpxWjNJUjB4T21oMlphemNiZEN2YmtXWW85N0RZM2c2S0k?oc=5",
-   "date": "Fri, 27 Nov 2026 10:54:42 GMT",
-   "vu_le": "2026-11-28T09:50:35.014580+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Mint Money Festival | Gold is less volatile than other asset classes despite the correction: WGC's Sachin Jain - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSnVEWWhhTEgxUHJ6em9qMjRaY19iWEcwRjFCb29zUDFlUmloWUNqeU9iVjhmZ2phNjBXSkI0Z3MwUXh1VEctMVJSQ2xJaVYwZUMxbWRKSWVaNnJIVS14OGljRFBlbklGSEsxbTRON01kNFBvbmVvTExucGpzcTdfc2pHYnExWkV2WDlrNDAzdW12dHo1UjRMdWNmUngxNVpydlpQWTY5R1lvMWdEakFQVWhuUTNUUGxod1BjNE00VzZSWXg3aUpNcHEySC1NQdIB0wFBVV95cUxPaU1xZDF6Y1hWejVUbUFMMHZkeWdIbldMdG5JbWVaMHg5SGZ3ek5uQnozX1hmRlc5a1hiNkk3Y1M0RUVPNG5qaEhvZHVQY3p4NVF4SDQtNjZmelF5R3czNTF2NkR2cFJXaUtNUTZ5X2dDRzY4YlRXSjJQQUR4UFM2X2hCMEZSMEhmRGgzUXQxRU1xbXEyYnppY1Vnelh2Ykw4QXdoaEhuS3VLeU5SM1hVMFpaZF8tcW1VU180QUNJQVVrT2NwVU5CQi1qaFI3QTFVbWlF?oc=5",
-   "date": "Sat, 28 Nov 2026 09:32:22 GMT",
-   "vu_le": "2026-11-28T09:50:35.014580+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "AI STOCK SELLOFF PUSHES WALL STREET INTO CORRECTION BEFORE A SHARP REBOUND - Magzter",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSEhBWUJubDg5MHlob2hyQUlhcmp3Q05IbWZpTU4teU1WSmdxWGZJWG8xRHAwQnNtUFZBa2JLeHNMNGktdFVqRmxseEZ1aUtaV2pBSE56VFU5a0ZGOEJBNzFYYUl4c3pfcE5wcWN2V3VMUmxtRl9jUWJkeEY1Mkh5eGgta1U4TkZZMEJBWG5wcXpjaGVLNXdrbllVd0VuYXNyU0lMcEQ5TlhVeFcxVjBvSHNPRXFWazg5dS1IdDdQc00xNGN0cUtMYnZWWQ?oc=5",
-   "date": "Sat, 28 Nov 2026 08:26:55 GMT",
-   "vu_le": "2026-11-28T09:40:35.339468+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or rebondit après une série de jours de baisse, la Fed devient soudainement le centre d'attention - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcWtZZWxwVDE2SVVPa2xCdWx3bU5PMzh1WUxUdnJNXzFycXVsbTdNcmpCblB0SEJLeF9idHVaOE83S25ZalVGMk1XNk5PY1JDN0t3OU5qakdTSk10anF5dm1zRVVZZ3FvT0VCcWdlTUFtUGpreFRvLUE1TkR5U0FxT2dFcGNHTlJyanY3UHdhTDNHcmtCeG56N2lSRXhZZjNkMXhsTEF5d3RPLWpYNjF3YkVlRXJUYXMwOEIyeQ?oc=5",
-   "date": "Fri, 27 Nov 2026 09:46:40 GMT",
-   "vu_le": "2026-11-28T09:40:35.339468+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Crucial role of China’s capital market emphasized - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VNklUVW1IelJxY2lRc2RNWGRON3V2bHdyb1U1M0IyRTNQd3FDZnhweElNczdrV0JyUnFnWjhuODh2NWEtWlE4MS1xakxzbm9KdVFWcjdURjFtZw?oc=5",
-   "date": "Fri, 27 Nov 2026 09:45:00 GMT",
-   "vu_le": "2026-11-28T09:40:35.339468+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Trump-linked crypto token WLFI plunges 50% to record lows - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDJXelFqU09tbFZlLXlaNXJZSDJ0NjY1NHRCVm04WjBROVJDaFdoRjlXdkl2WWc5UW9DQ3JRVGFHeGVFbG93VTFqMUpnZHl4aWxJRmlXRGNFbTZlYVdEeGRINVRpQk5fQllkRlB4cGRsTEFYX19xaUU0NzZfTF9fd1dFOElmTmVGZzR5OUxaamV0aml0?oc=5",
-   "date": "Sat, 28 Nov 2026 09:32:51 GMT",
-   "vu_le": "2026-11-28T09:40:35.339468+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "AI Tools for Clothing Brands: 7 Platforms Compared - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPamw0aXF1ZWxZdVlGOTR3Y0xUOTg2aDIzamxlNHRkT3dxcjg0UDZNR3FsV05McFBkYnFpUDFaalRLNW5VTXlhemgwTmVoa3BnLVJkdnB2SnJBNXlRS3pxUlcyMGd2Y3hmbVc1dEgzNThqYi1rTmZ4Sk9aYldURTNkQkRNbnJwRjBTTlVyODlZWjlyVXlKQ19KUzF6ZjVMNUo0WmFnZTJEcjh3WjQ?oc=5",
-   "date": "Sat, 28 Nov 2026 09:31:37 GMT",
-   "vu_le": "2026-11-28T09:40:35.339468+00:00"
   }
  ],
  "erreurs": []
