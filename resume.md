@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54275.1 EUR, jour -0.84 %, mois -25.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54249.03 EUR, jour -0.89 %, mois -25.54 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -226,8 +226,8 @@ POSITIONS ET INDICES :
 - IX Knowledge Incorporated (TSE:9753, secteur Commercial Services) jour 0.9 %, mois -5.09 %, prix 1342 JPY, capi 12727808559, PER 7.4, volume x8.8 la normale
 
 ÉCRAN Inde : plus fortes hausses :
-- Solarworld Energy Solutions Limited (NSE:SOLARWORLD, secteur Industrial Services) jour 20.0 %, mois 10.5 %, prix 121.56 INR, capi 10535061261, PER 9.4, volume x39.13 la normale
 - Goyal Aluminiums Limited (NSE:GOYALALUM, secteur Distribution Services) jour 20.0 %, mois 23.43 %, prix 6.9 INR, capi 1001984170, PER 28.6, volume x17.7 la normale
+- Solarworld Energy Solutions Limited (NSE:SOLARWORLD, secteur Industrial Services) jour 20.0 %, mois 10.5 %, prix 121.56 INR, capi 10535061261, PER 9.4, volume x39.13 la normale
 - Goyal Aluminiums Limited (BSE:GOYALALUM, secteur Distribution Services) jour 20 %, mois 26.49 %, prix 7.02 INR, capi 1001984170, PER 29.1, volume x52.33 la normale
 - Waaree Renewable Technologies Ltd (NSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 23.4 %, prix 825.7 INR, capi 86154609956, PER 18.5, volume x233.67 la normale
 - Waaree Renewable Technologies Ltd (BSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 22.52 %, prix 825.4 INR, capi 86154609956, PER 18.5, volume x128.17 la normale
@@ -286,16 +286,16 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
+- Bank of America Corp (NYSE:BAC, secteur Finance) jour 1.09 %, mois -3.6 %, prix 49.07 USD, capi 338593252758, PER 11.7, volume x0.57 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,16 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Graphique interactif du cours des capital-actions M3-Brigade Acquisition Vi Corp. (MBVIU) - Yahoo Finance France
+- [Marchés mondiaux] Analysts Flag Caution Signals Behind Weekly Wall Street Rally - Dosya Haber
+- [Banques centrales et taux] L'euro plonge de plus de 11 % face au yuan, mais le déficit commercial européen ne recule pas - Challenges TN
+- [Banques centrales et taux] Les actions liées à l'IA rebondissent, Wall Street enregistre ses plus fortes hausses depuis avril 2025. - Vietnam.vn
+- [Chine et Asie] Tech firms back in crosshairs as Huang rally reverses - The Daily Star
+- [Intelligence artificielle] PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth - digitimes
+- [Pays émergents] Dangote oil refinery prepares for stock market debut at $47 billion valuation - BGNES
+- [Crypto] Best Crypto to Buy With $1,000 After Bitcoin’s Worst Month Since 2022 - 24/7 Wall St.
+- [Crypto] SOL price on Nov 28, 2026 at 1pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin, Ethereum and Solana Face Grim Year-End Prediction Market Odds - Cryptonews.net
 - [Anthropic] Anthropic's Best Customers Spend 20 Times More Than the Rest. That's Why I'm Buying the Stock. - Yahoo Finance
 - [Anthropic (FR)] SemiAnalysis’s Dylan Patel Thinks Anthropic Could “Beat the $300 Billion” Run Rate by 2027’s End. Here’s What That’s Worth - TIKR.com
 - [Chine et Asie] Pakistan PM thanks China for landmark space mission with first Pakistani astronaut - China Labour Bulletin
@@ -450,13 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] actualites SAFRN 138.TCIOPENS (4Y31S) - Turbo | DE000SQ4P183 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
 - [Bourse de Paris et Europe] actualites DANON47.45TCIOPENS (18W9S) - Turbo | DE000SQ1W4V3 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
 - [Bourse de Paris et Europe] actualites LVMH 349.9TCIOPENS (3H55Z) - Turbo | DE000CJ8ZZF2 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
-- [Bourse de Paris et Europe] actualites AIRLQ94.53TCIOPENS (7K11S) - Turbo | DE000SB0HN76 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
-- [Bourse de Paris et Europe] La Bourse de Paris termine la semaine dans le vert - Boursorama
-- [Banques centrales et taux] Le dollar canadien soutenu par les anticipations de hausse des taux de la Banque du Canada, les chiffres de l’emploi en ligne de mire - www.tmgm.com
-- [Banques centrales et taux] L’or résiste à la flambée du dollar américain et des rendements des bons du Trésor, les haussiers visant 3 700 $ - www.tmgm.com
-- [Chine et Asie] Chinese Stocks To Keep An Eye On - November 28th - MarketBeat
-- [Intelligence artificielle] Gene Munster Admits Focusing On AI Fundamentals Was A Mistake, But Believes Investors Buying NVDA Stock Now Could Be Rewarded - TradingView
-- [Rachats et fusions] European commission approves Lavazza’s full acquisition of IVS Group - Food Business Middle East & Africa
-- [Petites valeurs en croissance] HubSpot (HUBS) Stock Looks Undervalued On Its 72% Five Year Slump - Simply Wall St
-- [Défense, énergie, matières premières] Defense Stocks To Follow Now - November 28th - MarketBeat
-- [Défense, énergie, matières premières] Top Applied Aerospace & Defense (AADX) Competitors 2026 - MarketBeat
