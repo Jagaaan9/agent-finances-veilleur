@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54394.23 EUR, jour -0.62 %, mois -25.34 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54269.84 EUR, jour -0.85 %, mois -25.51 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,16 +286,16 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour 0.26 %, mois -1.95 %, prix 19.1 USD, capi 338593252758, PER 4.6, volume x0.77 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,18 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stocks jump to close out erratic week; Wall Street's best in more than a year - Hays Post
+- [Marchés mondiaux] Bitcoin slips back below $60,000, missing out on Wall Street rally from Thanksgiving break - Livemint
+- [Marchés mondiaux] Stock market today: Wall Street rallies as S&P 500 jumps 5.6%, records best week in over a year - News24Online
+- [Marchés mondiaux] Dow Futures Rise 1.18% to 50,821 in Four-Day Winning Streak - JournalArta
+- [Marchés mondiaux] Intel Stock Jumps Over 5% to $57.40 as Chipmakers Rally - JournalArta
+- [Banques centrales et taux] L'euro et bien plus encore, entre les mains de Hernández de Cos - Atalayar
+- [Banques centrales et taux] Le dollar profite de l'appétit pour les actions américaines - Le Figaro
+- [Banques centrales et taux] Le dollar profite de l'appétit pour les actions américaines - TradingView
+- [Chine et Asie] China Resources Gas Group (SEHK:1193) Stock Seems Fully Valued Despite A 52% Five Year Slide - Yahoo Finance
+- [Pays émergents] Brazilian markets rally after Lula taps Bradesco chairman for finance chief - Reuters
+- [Défense, énergie, matières premières] TJX Companies And 2 Other Best In Class Defensive Stocks - Yahoo Finance
+- [Crypto] More Americans own Bitcoin than ETFs, says Bloomberg’s Eric Balchunas - Crypto Briefing
 - [Anthropic] Anthropic IPO employee millionaires: why counts differ - NeoTeo
 - [Anthropic (FR)] Graphique interactif du cours des capital-actions (E2MYB.NX) - Yahoo Finance France
 - [Marchés mondiaux] Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - Reporter-Herald
@@ -447,16 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Nov 28, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Crypto] XRP price at Nov 28, 2026 at 9am EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] actualites CAC40 8948TPIOPENS (1B59S) - Turbo | DE000SQ7X9C5 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
-- [Bourse de Paris et Europe] SPIE Cours Action SPIE, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Le dollar profite de l'appétit pour les actions américaines - Zonebourse
-- [Résultats d'entreprises] FIG Stock Could Surprise Wall Street as Figma Pushes Deeper Into AI and Code - 24/7 Wall St.
-- [Résultats d'entreprises] Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn - 24/7 Wall St.
-- [Défense, énergie, matières premières] Why Did Redwire Stock Pop on Friday - AOL.com
-- [Crypto] HYPE price on Nov 28, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Nov 28, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic IPO, shareholder rights and board control - Longbridge
-- [Chine et Asie] Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests - The Economic Times
-- [Chine et Asie] China stocks surge as Beijing vows stronger market support - Business Recorder
-- [Chine et Asie] European shares log strong weekly gains; markets await Spanish election - The Economic Times
-- [Chine et Asie] Stock Market Today - JournalArta
-- [Chine et Asie] Dow soars 600 points, Nasdaq over 2% as battered AI stocks gain after Thanksgiving - The Economic Times
+- [Bourse de Pa
