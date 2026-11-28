@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T22:40:41.590496+00:00",
+ "mis_a_jour": "2026-11-28T22:50:37.150344+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54286.81,
+   "prix": 54261.38,
    "devise": "EUR",
-   "jour_pct": -0.82,
-   "mois_pct": -25.49,
-   "volume": 90.4010057,
+   "jour_pct": -0.86,
+   "mois_pct": -25.52,
+   "volume": 90.47436251,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,34 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3395,34 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Graphique interactif du cours des capital-actions World Chess PLC (QZ9.SG) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hRmNSOHNidlQzdlZXY2tGM1NuVndkNDRtYmVIdkJ2a0hhelFOWTlmUkEtSVV2ZzBtUnZRdF9US3pzalNud2QxNHVmaFFxNkpUSzlXYk9XZVBaaFNL?oc=5",
+   "date": "Sat, 28 Nov 2026 09:54:52 GMT",
+   "vu_le": "2026-11-28T22:50:37.150344+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - KSL News",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNEZ4RjR1dUlEVXdSakp6NmxmMEZ2ZXVlck5WeTJDV0d0WTkzQ1Y2SS1mTTRSOGpwQlZ5RnVvOGpvaEtNelY1QV9kRE9LZy1BNG9Lck8zZGY4VFc3YWFmdTQwVWFpX2s1aUdMMXpRQWlhTmlXTTVDa0pTR2dVVDIwRmVDRDQxTVJ3eU8wYUNTV2hQSVBucmU2TTdleG0tVmdHendPNThTM09LMDYxbzA2SU50ZG1MdXZJLTl2QkxKYl9md21lcVZYXw?oc=5",
+   "date": "Sat, 28 Nov 2026 02:11:00 GMT",
+   "vu_le": "2026-11-28T22:50:37.150344+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Mobile Limited (0941.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ST2RvdHRsZDVWamxCMUx5RXRCV1VQTnhsTmVNbU8zMlluVXYzbk9GdGUyRHVyRDBSRGJxeVJsRTRuWjJrTW5obkJJZDNUM2piZ3BmeHFR?oc=5",
+   "date": "Sat, 28 Nov 2026 21:25:21 GMT",
+   "vu_le": "2026-11-28T22:50:37.150344+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "META_TITLE_SECTORS - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lQ0FHQUVPQTd3ZEV5R1pXZVZqWl9PNEdMX2ZYenh1MUJNNjVVZmQySFBUZE1SQ2dLVldubVlKWHRQRWRCTER1Mk9aRk5ha0VaODFCWjZvb29PUnhtMTZsT0dMMA?oc=5",
+   "date": "Sat, 28 Nov 2026 15:09:11 GMT",
+   "vu_le": "2026-11-28T22:50:37.150344+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Cullen Frost Bankers (CFR) Stock May Be 43% Undervalued On Equity Returns - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTFKOEVpUE42VkpnaHcyUUhhNGhMNm56bUdHaTFXdUdkbzFaTEpCa1RyUDBTeDBTYWxjVUktMENSemUzcHljS0VleWd1ajRJOWVua3NTZ2piRXV6M0VvbFpLUDJsTVFMNE1SM2VVZ2dKZWNxVk5kQ2E5NUxtc1ZKTjJ6czZzSkxYZVU1VmU4Z3BiTXNXRkdlTTFJRQ?oc=5",
+   "date": "Sat, 28 Nov 2026 20:07:33 GMT",
+   "vu_le": "2026-11-28T22:50:37.150344+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian equities among most exposed to FPI mood swings - BusinessLine",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMmZsOXJOa2UtQU9xNEl6WTl3V2VRQzJpMkNuWVp6MTlIbGZ4NmNLZV96VVQyc1gtYTFhd3puRTNMdktSQmZodmdZWVh6TFhlbkFwbXE0UU9URVJCNHlrdnpFczF2M3daaHB5QjJOYnBFdXhYNGdrOHdGbEx3MHFwN2JuZXVaZWlNM29nN1FENW9qbWxrd3BqcURZWlIybG9iTXdlTmxNZmhVN2MwQWhWc2NxbHk2YWFqbDl4M2J0Vm9oa2vSAcMBQVVfeXFMUDJmbDlyTmtlLUFPcTRJelk5d1dlUUMyaTJDbllaejE5SGxmeDZjS2VfelVUMnNYLWExYXd6bkUzTHZLUkJmaHZnWVlYekxYZW5BcG1xNFFPVEVSQjR5a3Z6RXMxdjN3WmhweUIyTmJwRXV4WDRnazh3RmxMdzBxcDdibmV1WmVpTTNvZzdRRDVvam1sa3dwanFEWVpSMmxvYk13ZU5sTWZoVTdjMEFoVnNjcWx5NmFhamw5eDNidFZvaGtr?oc=5",
+   "date": "Sat, 28 Nov 2026 16:45:00 GMT",
+   "vu_le": "2026-11-28T22:50:37.150344+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "What The Anthropic IPO Says Verbatim In Prospectus Under 'Risks' on Controversial Nature of Data Centres - The Macdonald Notebook",
@@ -6412,48 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFdCV01zbGpGTkJzUXB5Qmd1RFl6ZTJHUXpaQl8xUEZxMm93U3l5Vnk1NWZHMkQ2RUVrMmpvUHZ0a19xR3RHWTRpMWpyQ3F6VzQzX1d3UlJDNVFrbW93R25rMzNPTV9nT3E4UklGbHNGU2JVczZRX3NLS2FrUy1ZX1pEek5IYkRtLVh3UEZWVTI0dVFmUkNjUmkyM2lBUFk3ZTBBSzNwOENpVHZtN0F6RG1zc3VQTi0xd1l3cWdPbVM1SDducTlTTGt0cHI2dw?oc=5",
    "date": "Sat, 28 Nov 2026 10:52:56 GMT",
    "vu_le": "2026-11-28T13:20:35.067773+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China National Building Material (SEHK:3323) Stock Looks Undervalued On Current Pricing - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVVJWT3RxSnZuUjJiM3NaMEJLQkxpTVZBblAyZFRvYTFQRnFmTjFsb18zX0lMbC1JS2VhcWtmTWhzaUZLMUExbzlaSXVkOE5ZUzROdi04QV9LZjROM0N2UGd4LXJIaFhhYkZQMFJzWnFBcTVUOVptYnoxQ2dMZzYxYS00bC1LZ09BTHdMN0dsMDBzYnJJZ0c3amFIMmN6RzRyQUx2TQ?oc=5",
-   "date": "Sat, 28 Nov 2026 09:12:24 GMT",
-   "vu_le": "2026-11-28T13:20:35.067773+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Stock Rally Puts US AI Chip Leaders Back On Investor Watchlists - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOalZDa2JOMnVEYkRyWUxpYnhGdHF3NzE2M0ZnTDZPYnBfcFRHeG1CWEFfVDg3dEhEWGxWN3dxZm1ZTUhUcVBDZmotWDdkemI2WnJpR0hyT3psVTNpZGFVVE9uOV9oQVlyS3Y4Z05DczJCYXhXMmlJYTVRMXBnNDVTUnVVbjZPWmgzc2pQd0FsQTZLc05YM2p2MUVBX3ZJbk56X2RWN0FkVlB3MjR2WU8wenpkQklRczlLUExXZDdBY3dLZlpOQkpkVXBoZk5SbnJvU0V6LdIB2gFBVV95cUxQT3BJQndkcS1fNWVKNVd1US05VFhkZ1ZNNldlRmZJRXNZX1hubGlBRmJXQkJUcmMtelZpNXRLSjN4UWV3ZXVDUWt1UGVpbjMxRHBuZEh3MXRfZmxaYS11UDFMb1d1bUsxb09BVDV4R3U1V0V4SkwtLVNTNHl5TG5YVk5wcHV1UEZwOFhzYVpROFZJUThGb1VWNXFJT1kxT0JubnpoQ2FPcS1oWXRoUkVzQk1LUTkwZzRabGtZcnJiLUF1amc3THhCeHBFenpRZzIzWEZRTHFURUFqUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 13:11:12 GMT",
-   "vu_le": "2026-11-28T13:20:35.067773+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is Uncertainty Still Holding Back the Market? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYkNvUXJvU0RGaTJHdDgtSVc4eXc0eVJwTTdsZ1ViRUFxWU1yUm91Umd0TVB0X3RKTldld181TjRwazJOdGRiTE9lMjJhNDg0RGpVT0Z0TzN5V0hiNnNtaGZOdHNqOUJkanhrMGg1YVN5Q1dQa1hkdlVsRm9IWkw3Mk5XNnFVNl8wcDVvNzVRcXdpYzRjcnVRaFlJUDVLTVFDczNReVRn0gGyAUFVX3lxTFA3TXFXTkdWMlZ6MXo5cmw4M2RzbjFCMUI5UldFdFVlOWw0Uk9wY1RuZWFQckR5blR0SnRhLVoxNzVITXpVTHdaN2ZhYTBqcHo5emRLWTBmZzZJVFViQXlyeGpOQ19iVVVuanZnejRzdC03WTUtcHgtdkJ3ZVFVUDd2Nmx5TlRocWN2NzRUV0h3ZTJTR2lUbndTSVEwRWdXNmIzWGItbjBNM043Qm1ydXk3aXc?oc=5",
-   "date": "Sat, 28 Nov 2026 13:19:06 GMT",
-   "vu_le": "2026-11-28T13:20:35.067773+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin sentiment hits new low as Jeff Park calls this cycle his toughest yet - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhOWs3aU5wN2Jsc3BKUF8wTndHSWJ2bGhmZFZ3SzlCeUVoc3FNVnZrTko2Y0RDWVhCcDRuRmQ0UVBpYmZvRndKbXhSSGpUSTNDUWZ0VkRYQTZ3THozVUd4TVl5S0tQcEFJMWFnd0ItWFA?oc=5",
-   "date": "Sat, 28 Nov 2026 13:13:50 GMT",
-   "vu_le": "2026-11-28T13:20:35.067773+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin (BTC) sentiment is plumbing a new low for longtime digital asset investor - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZHVxYkJvcjBaVk9EbFhKMlJqazl1YktGNTIxcThUVXhmai1FWU9ITExtREYzaXdycUEzX0ZFS0VrOGN5aGVqc01IMVF5TW8yNFRHQ0E5cDBDRGVpX2FJbllUaWUzMUluVHdmemtRMjJ4SUNRVm41Zkl2X3FUWTdqMjVHUlpScmMzb2xTbUtSSFV5Q2lzRnUxUmttX0lPWlRMTFVPUy1Ucm5vdEptV0VhY0FUNFpFSEo0SWFzcXJRT19yQUhrd3ZSdGdTTWV4ZUFD?oc=5",
-   "date": "Sat, 28 Nov 2026 13:03:56 GMT",
-   "vu_le": "2026-11-28T13:20:35.067773+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Démystifier l’économie | Quel est l’impact de l’arrivée d’Anthropic sur les marchés ? - La Presse",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdF9aSXRMbEFuY2pUVW8xZUFiVEdVeUtFLW8weHF2Y18zQzFEbW05VlNiUTVqdjQtRjhwcHY3d2h4ekNXUmhwZVZqMFI1Um1JSjROdnhTSFN1NDN1d3BZMjY0OHdzNm54TmNNdEMwWDJXNFJXMkxDclJwNEdzcTBzdkROaWNQLUdNQVdmRmdqbmNiNVNocVlXR3ZnclFWb3JRc014a2V1cFU5S2dLYjc5WnpvVGJSTElGcC1HZTlzWDNRQ0Z4NjdsQU9paGhsXzhoTDdXVQ?oc=5",
-   "date": "Sat, 28 Nov 2026 13:00:00 GMT",
-   "vu_le": "2026-11-28T13:10:41.502089+00:00"
   }
  ],
  "erreurs": []
