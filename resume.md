@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54332.5 EUR, jour -0.73 %, mois -25.42 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54381.05 EUR, jour -0.65 %, mois -25.36 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,8 +287,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
@@ -310,6 +310,14 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Prediction: This Will Be Anthropic Stock's Price in 1 Year - The Motley Fool
+- [Anthropic] Is Anthropic Stock a Buy Before Its Dec. 15 Share Unlock? - The Globe and Mail
+- [Anthropic (FR)] SemiAnalysis’s Dylan Patel Thinks Anthropic Could “Beat the $300 Billion” Run Rate by 2027’s End. Here’s What That’s Worth - TIKR.com
+- [Marchés mondiaux] Weekly Business News: Everything From Wall Street’s 6% Rally to Tata Sons’ Boardroom Battle - TechStory
+- [Intelligence artificielle] 2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years - Yahoo Finance
+- [Intelligence artificielle] Nvidia (NASDAQ:NVDA) Chip Sellers Steer Clouds Away From Chinese Renters - kalkine.com
+- [Rachats et fusions] MBK Partners Launches Tender Offer for Wacom - Wisevoter
+- [Crypto] Three Altcoins Rally Amid Broader Crypto Market Decline - KuCoin
 - [Anthropic] Anthropic Surges 11% In Best Day Since IPO Boom - Yahoo Finance
 - [Anthropic (FR)] Paul Mackenzie est reconnu coupable de terrorisme au Kenya - fr.qz.com
 - [Anthropic (FR)] Shiba Inu : Shibarium donne un nouveau souffle à son écosystème gaming - TradingView
@@ -452,11 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Thanksgiving Leftovers? Wall Street Feasts On A 500-Point Dow Rally, Nasdaq Locks AI-Dip Buying - NDTV Profit
 - [Bourse de Paris et Europe] +0,58% pour le CAC 40, OPA, IA... Le journal de la Bourse du vendredi 27 novembre 2026 - MoneyVox
 - [Bourse de Paris et Europe] EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] VALNEVA Cours Action VLA, Cotation Bourse Euronext Paris - Boursorama
-- [Rachats et fusions] Puig to Acquire 75% of Parfums de Marly, Initio in €1.2 Billion Deal - Modaes
-- [Résultats d'entreprises] Elia raises 2026 net income guidance across all divisions - Investing.com
-- [Pays émergents] India markets regulator considering platform for trading pre-IPO shares - Reuters
-- [Défense, énergie, matières premières] 3 French Dividend Stocks Built For Defensive Income - Yahoo Finance
-- [Défense, énergie, matières premières] Honeywell Aerospace And 2 Other Top Space Stocks - Yahoo Finance
-- [Crypto] The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027. - Yahoo Finance
-- [Crypto] Peter Brandt Says BTC's Four-Year Cycle Is 'Out The Window,' Warns A Slide To The Low $30,000s Would Be 'The Doom Of Bitcoin' - Yahoo Finance
