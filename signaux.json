@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T21:10:35.281495+00:00",
+ "mis_a_jour": "2026-11-28T21:20:36.217556+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54235.44,
+   "prix": 54221.2,
    "devise": "EUR",
-   "jour_pct": -0.91,
-   "mois_pct": -25.56,
-   "volume": 87.49261339,
+   "jour_pct": -0.94,
+   "mois_pct": -25.58,
+   "volume": 87.66881144,
    "volume_relatif": 0.41,
    "capitalisation": null,
    "per": null,
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3381,20 +3395,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Forget Nvidia? Jefferies Names 5 Other Tech Stocks to Watch After November's Selloff - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHVLOUxWeWxkNEJhdmJqTkE1YXF3cEEzbXdoZW9GbXRXaGpJU0haZGxGZVFCRGtfM3k0ZUluYUFnSF9rOW1UM3V4Rm5paGhieGN0X1IwSDYwLTQwdUEwX2t2QV9zUWlub05IUlFTWWZyV0I0Wm1jNWgycG5ibVNCeHc5QTVCUm5pbDZzU0lZRC15Tm1Hbmk3Yi1DbHVYQzdKT2pjRHVpY1BmWVltRDVNSA?oc=5",
+   "date": "Sat, 28 Nov 2026 19:27:13 GMT",
+   "vu_le": "2026-11-28T21:20:36.217556+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prévision bitcoin : novembre en baisse de 23,5 %, le pire mois depuis juin 2022 - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSklfREo5ckRzUWFwaHI0eHdSeDRfLVAzMHpPNVFXRjl1T2ZVNzNTdlpOSXRUbjFwZ3JRYVB3UUJLSDBrQ3MxYmJfTEQycnNqTHk2VzJpZ0RNWVlUMFk5WTB2Uy1FY2RoOVVMT003Zk8xSjItaWFKa0tuajdSdjdHcm0wMHVXdGpK?oc=5",
+   "date": "Sat, 28 Nov 2026 21:18:18 GMT",
+   "vu_le": "2026-11-28T21:20:36.217556+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNVF2SU5sZzdTLXdEMjBfR01WVzJkaG5zZEthZVJlNEc4MWNXSkhqbnYyQmdDdkhKbEtleUZMSXhLMHdjOWJUU28teWY4SWFnSHBVQzl0UWp6QlFOTVhKYXlfMFBFMUs0TkpZZHVLZHR6RGhkYTlQVFlHQml0cTR0WXVJNjMzNVo0YjhuV3VwYjJlelo4Wm0wQXFickdva1NLSm5SZUpBd1UyUXp4di1pb3FaMlp1b0VPb2ctMFpia1pOVlI5TlBBbkxHek9UNFV2cUR1U0hROEVnaV92ZlRRb2RiZEFwMHJNT0tfdUtIZU1KLWxnWUlFdERXS010NkpmZHBZ?oc=5",
+   "date": "Sat, 28 Nov 2026 16:43:19 GMT",
+   "vu_le": "2026-11-28T21:20:36.217556+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "NIO Inc. (9866.HK) stock price, news, quote and history - Yahoo Finance Singapore",
@@ -6432,27 +6453,6 @@
    "titre": "Indonesia outlines three-part response to US AI chip export controls - Crypto Briefing",
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9uOUNETjM3RkJ5elFqTERVTWxUY3FTbTg4M0hkWVdodkZTbGZBQ3VUazBfLXJidXZCN2xrTmlZOC1NTmVVTmtCYkZPRm1FZFljQUtEaE0wZEh4MmxJT18wT0xEa2VfeXhzQkpHMjlqaVJ0TFE3ZTZwWUI2cHlZZw?oc=5",
    "date": "Sat, 28 Nov 2026 11:35:09 GMT",
-   "vu_le": "2026-11-28T11:50:35.888010+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Nvidia Stock Price Forecast: Seven-Day Drop Ahead of Earnings, Can $200 Support Hold? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOenhfM1gwc2toSmhETE9vbHZUMVpUQnZnVWxzTDl5SWdDSm1IalRVSF9OZmJ6eXZuRThyU0VVYXNwZVg5NUxiUnNuX09qUlZ6cVBBTUdtWlZ6cjN5cEtNQUQ0MW1EQ2lIU1BPVDNfVmtlUkZJckhFbmFhdk9kc3NxcGtRMGtpdDQzbkQwUWlyYThjbkVjOU5yU0tOSEotNTA4V2dfNTJzaGx1NnpBTmR6Z1hn?oc=5",
-   "date": "Sat, 28 Nov 2026 05:53:14 GMT",
-   "vu_le": "2026-11-28T11:50:35.888010+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "World Kinect (WKC) Stock May Be Undervalued As Margin Recovery Takes Shape - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVhEN2pHcGlDS3JRc0tYUU83dG1keTBlLUc0aTNWc3llUGhvOEYxT1lsX1Rmdi1BVl92S0pXcl8ydEs4bGpHS1FDcW1NcVp3bi02VktSdHd0Q1dpWk9oNFJOLXR0S0szR3oyX3JhSE5ITW1mV0gyQ05YZnF2V0hFLXE0Yl81Z0pOcWRxZ08tdElmaUN1c3c?oc=5",
-   "date": "Sat, 28 Nov 2026 11:08:37 GMT",
-   "vu_le": "2026-11-28T11:50:35.888010+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Nu Holdings: Why Brazil's Banking License Is A Game Changer - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ2M5d0ViWXJnRWJQT05wbGRNbzdjWmo0ZjBuQnZtMWdhbU1FSi1yY1B4MVlKSHJieFRIWk92UXVPOGlFNTBMcGlsaUt3VlhGNHpIbURBcjB4RU1YUzZCdFpKbnNhLVZpSEx4czJJVXRiVmw5ZHczYmJleHFPX1JQZ1VWZDFIdEVrY01La0pLeGVOaU5jNTdDNG13eFpZejh2Y2k5TlVVMG5jWjFmbUNjUGtjOA?oc=5",
-   "date": "Sat, 28 Nov 2026 03:17:12 GMT",
    "vu_le": "2026-11-28T11:50:35.888010+00:00"
   }
  ],
