@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T21:00:34.980380+00:00",
+ "mis_a_jour": "2026-11-28T21:10:35.281495+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54227.75,
+   "prix": 54235.44,
    "devise": "EUR",
-   "jour_pct": -0.93,
-   "mois_pct": -25.57,
-   "volume": 87.34458244,
-   "volume_relatif": 0.4,
+   "jour_pct": -0.91,
+   "mois_pct": -25.56,
+   "volume": 87.49261339,
+   "volume_relatif": 0.41,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3409,6 +3395,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "NIO Inc. (9866.HK) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OajhEMnZkQU5GTnlRd1JHVlphM0ltTGc5a2tkX3R6N0dqTThMal9TTWdCeGFhc2ZxTnI2aW11bV9wOFNXV01WaGxxdVdJelFuZTVqQWJn?oc=5",
+   "date": "Sat, 28 Nov 2026 07:25:38 GMT",
+   "vu_le": "2026-11-28T21:10:35.281495+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Giant panda 'Ranran' departs for Belgium under conservation research deal - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWlvN1EtSjVpY2ZKNXJWQzhXZVRreWR2aS1OVWdDVlN4dF9wZUstWHl3T3pQX3pPUXNteU4wamZQbldoU2ZvTnA5T3BpSmlxdTlVTjJHWENoVU0xeWZSSkNVR2NndHJ4ZFhabUhHZXd0aXowU3JRQ1Nyb05LY19QYTdXUU9iTDhVcWQyQ0NvdUdIOUdYTjJMbk1vWQ?oc=5",
+   "date": "Sat, 28 Nov 2026 01:41:41 GMT",
+   "vu_le": "2026-11-28T21:10:35.281495+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs - New York Post",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdXVEZzUzN1pHdG82YnhFZnlQUDVXUGtUcHRiU3JjUTRkcngyT19qNnh6QURWZGhHNXVWcFU0NnlKNGt6dUlqSzBJbmozVVYxMnhaMUVZdU5OaEdfNzAweGpuOHl2eUJUc0xsR2FGVkl0clI0eUVuTjJibVpDanVpenJqalhhWURDU3lWM2hsajcwNXEzODNQYUx1M3pQVjhSQWVXbkxWbXE3endpWFBqRlhhQ09FSE5mZ1oxYURJbXJtejdfWXhKdkQxbG1VdG8?oc=5",
+   "date": "Sat, 28 Nov 2026 19:57:00 GMT",
+   "vu_le": "2026-11-28T21:10:35.281495+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Keong Hong’s FY2026 net profit down 87.7% y-o-y to $1.3 mil, construction order book at $196 mil - The Edge Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSkpnUENuSVZWU3djdEdKa2thNWdpNXE3V1FjZDBQSXlZNXQ1RTdrRGNtc1NENjcwUjFGOFB1c1hwZldVR0JoWEQweXJpYzNINmNuMW5ZVWNCMEtyZGtPSkdpR3J0ckFxSTE3Y2hHVjB3RG9udWk1ZWlQTWF4dmdKY2R3Y1NxV1BpTEZLVHpEdWR6OVZHZi1xZF8td0RYdVdsd3pMcVRTd2NkcHhzRnJrWUp4d1BBbDR0djFtRUVZUjNLMVhBLXJIdS1IeVM?oc=5",
+   "date": "Sat, 28 Nov 2026 13:05:48 GMT",
+   "vu_le": "2026-11-28T21:10:35.281495+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Dangote oil refinery prepares for stock market debut at $47 billion valuation - BGNES",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHZrMlVReVlLVGI1ZzhVZHQtS21Bc2t6QWY3TmhxVXJFcDhUN01hLTZOTFlHcEtCT19vcExaVS1jczZsTHVjRzR2NXV6WHRIc0N5cGNtV1k3aXd5STlqUHZ2Rno0X3VWcmRnM1VmdnJuR2ktbkUtelJXUVlZbVl1Z0ZhcVV2Ui11UDZxNXNlTkNWSjJZYUpSZUFmbl9WOW5oMkVVY3ZPencxdw?oc=5",
+   "date": "Sat, 28 Nov 2026 19:58:27 GMT",
+   "vu_le": "2026-11-28T21:10:35.281495+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2dZaEt4ZWZnMGtRSXpldm5oNDhKVG9qY29jUUVuZHU5R1FhWEJxZDF1d0ZuNk5fRE9nbUcxZUU1UlU5cHNpd3RzVkM4RWVXR1BLMVpPNnZlSG9jOG1oTmNJeGw1X2stalhWbndwb3E1enFlTjByN19wLUFVdHcwLWRRa1ZYbnlQNU5XeWNoLVdOQllvOFZXWTY4dmVPTER4R0tZRk8xUXpjVkNSYnc?oc=5",
+   "date": "Sat, 28 Nov 2026 21:08:38 GMT",
+   "vu_le": "2026-11-28T21:10:35.281495+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic's IPO Is Big, but Its Index Footprint Starts Small - Briefs Finance",
@@ -6412,48 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ2M5d0ViWXJnRWJQT05wbGRNbzdjWmo0ZjBuQnZtMWdhbU1FSi1yY1B4MVlKSHJieFRIWk92UXVPOGlFNTBMcGlsaUt3VlhGNHpIbURBcjB4RU1YUzZCdFpKbnNhLVZpSEx4czJJVXRiVmw5ZHczYmJleHFPX1JQZ1VWZDFIdEVrY01La0pLeGVOaU5jNTdDNG13eFpZejh2Y2k5TlVVMG5jWjFmbUNjUGtjOA?oc=5",
    "date": "Sat, 28 Nov 2026 03:17:12 GMT",
    "vu_le": "2026-11-28T11:50:35.888010+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Lupin Announces U.S. FDA Approval and Launch of Sitagliptin Tablets, USP in the United States - Morningstar",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNN1VZTWZ1cnNKbGtFZ0F3eVp2Z015YXF4SE1ZMTd5amJZTUVOaW5MZW4yWGRVeTFKTkZPc0pzdDJBbXV3akV4SElfcU1pOWphN1dRZGVObFdjc0Z6SC1LSGNWVmJoRXRZNFdzRDk1Rm9McTBUaTY5WjNVWVo1VnNZR1ppdEh5MDRFZDJveXB6X2xJaE9ibGtJcmtWOTlSQ3FHM1JKRDU0Ujl5SmZ2WGxGLWN5aHRzYW16MXYyUmZzNDNVZXk3VTNzdHljckdfc0ItTXFZY2dZMmNQTGVhT2dDQ3FFTjY3QQ?oc=5",
-   "date": "Fri, 27 Nov 2026 16:34:00 GMT",
-   "vu_le": "2026-11-28T11:50:35.888010+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why Is Palantir Technologies (PLTR) Signing A Defense Software Deal In Poland? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSlZyRXl5T1k0cUJZY2w4QTJ2aTBIcTlLd3hXN2tobWlOYi16X1VycndMX0l6eXBnX3oxVm1WX0VqTEhmUTZZNUJYek5scEJ4c0NEWnpLdGU5QmlLRTY0UlRLVEV2NWxkTXV4UUlFeDRDeE05T04zNVpVUHZQRkxlQ21hRDYwaTZVWWxNdWpjaXBsVFRiaVlfY0FxLThMaXFvSXN2MVN0Nk9XSnFFTDRtTFZsTjlFNDFYVGhJbHl3bXhSV2x1dlBrUUFrR3QxUUktaUVZYXlBRdIB3AFBVV95cUxPRGUyd3NpWk9QdzBwcHdEYkxQWEtsUi1qSFNrNzVxZkx1cXg5d0hVTWlfR05mQjF5M3FJSEdORUQ1QkZBcndCZ2h3RkxrMXlSYlBtSnpjbDEwWnFYNy1jdExmQjduWEFxbTNoakFKVTAyVmItUEtteWtUNS1jVDJWenJMSEdZZXdOQmxwXzRoeTk3QnZuUThVN0JheVZYVWFfQ0hIYUUxQk9FSVhDT1ppbUVxRUtXSkdPdFh0ZjBFTkk5SVkyY3kxXzN5NjJ3VURTM1ZSQXA1XzUzX0hD?oc=5",
-   "date": "Sat, 28 Nov 2026 11:10:25 GMT",
-   "vu_le": "2026-11-28T11:50:35.888010+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "4 Defence Stocks with Robust Revenue Growth - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVHBQd2x3anVnRGxXcXBMTTZVSHd6MzBldGgwQ01JZ0xiTThZYkdxUkZ0aHFqYWk2d0s0VzROZHM5QzJra2Fkd2JxU01jNUdyLUtxTmVpamlEOC1pRXdLTE1lS3hwYkJtSXVYNFdlS1EtbjFiWFNiYm9xbm0yd2N4d0JFY0pYV3BLX0Y5Y09sM24tUXJXby1SOWwzamZfZzc1R1JZcWZGZ256SUtpdFZ4azJkNnRSQ21OWHM2RzZBc3UxYTdrd0lrQXpzTmVabG1OQjBwMmNMSHBSeGFYdGNScFVhT2xuVEJ3YlJLVFR5RFVSeTVSV293V1pDUFlYaDdvNGQ2ZVpKUnk4d0hzcnU2aHNJTTVjRFZaenBRVENxYTI?oc=5",
-   "date": "Sat, 28 Nov 2026 09:46:28 GMT",
-   "vu_le": "2026-11-28T11:50:35.888010+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Kratos Defense & Security Solutions (NASDAQ:KTOS) Stock Jumps 4.8% - What's Next? - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSlpKdl85MUxFNjlKZkN2QUNPT0xsZVQ0SzFnYmxkc01HUkVQV1l5OEhrMVZOa21teGxaajB4a29FWkd1QmFJa1ZRWFNDZGhlbkJVWVI0UHZOTEZsVUJfZVZWdVNYbno5bjB2c1pVaERwcXFJd0xBSVVzczNHdXBsbFJuWjBjT1ZHUWVUNGJHbFE2OVFOYTl5aGY4U1VJc0RKcXBtQzREWWZ0RXk5eHRSOTlTa2VicWQwQWtKX05DeE4zYjRYV0JQaGFMYw?oc=5",
-   "date": "Fri, 27 Nov 2026 22:34:29 GMT",
-   "vu_le": "2026-11-28T11:50:35.888010+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Happiest Minds Technologies Ltd: Valuation Shifts Signal Renewed Price Attractiveness - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMGI5WkRZbDRCTHRLVUNBcnZLU3F3ZGd1QW94b3M4VS04Rlp6Qkh3MjJJSGNNQU5pSWR0Y1IxTE55Q0YwdGtfdjA0QXB2YnZHWDFDZFhVMllCNkZsbm5selJORXhWaEpYOXFBenJxMXpjZ0Q2aWw4UTFlMmZWLWhQaGotbjBMa3VXaFRpMnRyQ0I1emhGRmJCTUw2YnZSQzJQcUZXQnVienhNOEk1RVBWdjJwNUQ1N2FPLUxNWkttT3ljcFZkSDlJcDhfdFdMVzh6dE5KbnQxTXVrZw?oc=5",
-   "date": "Fri, 27 Nov 2026 21:02:31 GMT",
-   "vu_le": "2026-11-28T11:40:35.851229+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic IPO, shareholder rights and board control - Longbridge",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GSmpwZ1NEakNIZVlPbjlwX3Vxd1RVRjdlRks0Z0pCUkR2S2tQRjNBRnNFRWJmMkRfemp2RHdXVnFTU2VTN2NLNFhWRDhtOE5TcjNRRXFtOGZOdFBYZUpobUh3?oc=5",
-   "date": "Sat, 28 Nov 2026 11:27:47 GMT",
-   "vu_le": "2026-11-28T11:30:35.976727+00:00"
   }
  ],
  "erreurs": []
