@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T20:30:35.674680+00:00",
+ "mis_a_jour": "2026-11-28T20:40:35.734209+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54230.48,
+   "prix": 54217.64,
    "devise": "EUR",
-   "jour_pct": -0.92,
-   "mois_pct": -25.56,
-   "volume": 87.0486627,
+   "jour_pct": -0.94,
+   "mois_pct": -25.58,
+   "volume": 87.05997931,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Here's Why Anthropic Stock Rallied on Friday -- and Why W... - London School of Business and Research (LSBR)",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMDJWOThUVHJBcUdONlA5VHBGYzZjQWZ4WXI2dGg1eGhpWE5tVDZ0S0ROTHY4TEpiY1pFUzdVWk9KamFkeG9Mak1mZVVZcVNFdWhZbFoxdDJlZ2RIdV96X0xFOEVrZU04dXpYTFR2Q0NFOUJWVzF4OWJ5U2k5VE9VS2dZWUJOd2UwM3NseFpsRWxXZlFFWU9ibGFMQVFzTWd5clVUNWJxaVJMQmNFX1E2d2FoOHRBQV9LMHZfWFA3QzdFZnFxdjdEOQ?oc=5",
+   "date": "Sat, 28 Nov 2026 02:15:00 GMT",
+   "vu_le": "2026-11-28T20:40:35.734209+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La livre sterling vise un gain hebdomadaire alors que les paris sur des hausses de taux de la Fed et de la Banque d’Angleterre maintiennent la volatilité du GBP/USD - VT Markets",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY0JaaHRsRWRUUk9iQkhzbzd6SWtrQjBWaTh4eHUySF8tTDdvNWphRndfaXVvN0xnTHJGRHNxMDB5NzkyUUgzVG1tNUpnZDh2ZHFSMzBnU1dBakFocGg0b3FpQjEyRWVLaWRqMl92WHlDdE5PdHpELVhXT0Vjb0p0MlY2LVBIYkVRSWdkTl9OZjE0TWtQNnNaLUJ0ZXJsU3U5R1BCWlRaM2NhUGNnR1ZYTm40dXlIbklHQWhz?oc=5",
+   "date": "Sat, 28 Nov 2026 20:34:29 GMT",
+   "vu_le": "2026-11-28T20:40:35.734209+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La livre sterling progresse légèrement, le ton plus ferme de la Banque d’Angleterre compensant le raffermissement des anticipations de hausses de taux aux États-Unis - VT Markets",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQVRySE5BaEtzd0V4MHFGMVBpRnhjRVIxdUFVLWpmbVItNVNEOEJPcFJFOEVRY1JrRnpKZG5BMGIxRDNWMnI0Tkx3c2ROTW5QODdnaGdKa3ZFOERGLWdpSXJiTHNLdWNsZXlESnlRSnRaTWxKeFRmRjZjWi1fZ05xNVJMYUtVSmgtcldQX2dvRUkzOGlWUF90SHg3VjRQbWxoUzlXamZRZVVoclhKbE1FUVptMzFkX1VaUEhxUS1GUFJPUGE0R2hOUzhqcVBFdUhRWjVLRXJ3?oc=5",
+   "date": "Sat, 28 Nov 2026 20:34:35 GMT",
+   "vu_le": "2026-11-28T20:40:35.734209+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le NZD/USD progresse légèrement, tandis que les négociations de coalition et le ton restrictif de la Fed maintiennent le kiwi sous pression - VT Markets",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOUt2NXlUaGdrVWFkMmxkZ3NlWlI5WjZRZkJsWDBiQ1dnbmM3T0tvS3pSWTRCNjVoWUhOWmE1U2dfeTl0LUFWbkxPekd1Y3R3TS1aMnh5U3Z0WnRNQkc3aWVmd0pmejdwamJoRlFYV2ZoV0p1blVac1M3Y3pqOGNtdFpUZUhsNXkxOS0zUWdmSjhla29HanM5U0lhQy1LM0kwYWJsVVdQWnJ5NVktanRuQl9fR3RyRzJFOWZhMVFaNGctMzlSLUE?oc=5",
+   "date": "Sat, 28 Nov 2026 20:34:43 GMT",
+   "vu_le": "2026-11-28T20:40:35.734209+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Top Large Cap Stocks To Follow Now - November 28th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQXBIckU1XzhMakZYc1JGYnFncWNsTXMzaGNYbklNdWVqQzVSbEh6MmV1LWU3V3hrWHM5N0NBUGRRVG9MZ0ZIZTVhaER1enRwM0dLMTBlOXBOTlpuODFoMTdIQ1haWFl4TUVxODZuenpWRFJodFByVFAwS2FWTHdMSlNYeS0zTF9qMTBHajNSTk1xbG81Zm0tMTN1SjU3RVFPZ21vb3RYcXpmMDQ?oc=5",
+   "date": "Sat, 28 Nov 2026 20:15:52 GMT",
+   "vu_le": "2026-11-28T20:40:35.734209+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "BlueFlare (Nasdaq:BFLR) Aktie: Kurs, Prognose & Analyse - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE52SHFJZnRaaVlCN0pmWXlIS0VKalFpaTU1bmMwbEh3d1dxcDBRa2xmU0J6UERVNTNacmpKZVFmODNkd3hFb1BRWGhsVjBYbnRvamVubFNPLXctbW85VVAwNzRKUHNabE1lajdKY1JuMWViUQ?oc=5",
+   "date": "Sat, 28 Nov 2026 12:38:02 GMT",
+   "vu_le": "2026-11-28T20:40:35.734209+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Ethereum : La chute de 45 % cache-t-elle une opportunité historique ? - TradingView",
@@ -6412,48 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSm5Uc2Y1amJ3dTRBQnItTkphX0JySmJoUE45bXZsQmlrVzkyaV8zaHdzR3dYMG40TDhaWXhWSHMyRkd1Y2ZJbG01RnlCTEhrbFV0blBrbXlFVGxLbF9pR0IzWDA1RTVpRW9Fc2ZWZnhvWm4tWUYtUll0eUpCZm4yTzZXZG1UNHd2cWpabw?oc=5",
    "date": "Fri, 27 Nov 2026 16:12:00 GMT",
    "vu_le": "2026-11-28T11:30:35.976727+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "'Big Short' Investor Michael Burry Thinks This Chinese Stock Is Worth About 60% More Than Its Price. Should You Buy? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZW1RTndjZjVqc2w3bmFQYkhaNm1Qd214Zi05TlJrVjlUM3BxdXVHZ2VaS0tScXZ2R244bHYtTFdQWTJDWVAxZlY3UnhlLW1BbmdQNDA1b1JsU0Z0SEYtbkNiaENmMmtwZHRTVHZVXzFoUmxiRDBQcnMtclg3MjBTM2xyNTg1NkpIc1RldWdIS1JLSlB0dlFRc1V5NnUwM29QdUx4cGJ3SGx4UmN0YmViOXUyWlJIdWN5WDlXVjVMQm1xMWpiSV9oYWpIbXc4QTM0U3pYWklXRHdrWHhhbm1fal9PLTYtUHpRY1RNRVFxWGNHREl3dDB3RG1qUFdKakZJYVdYaG1pOWdPaTBTUW9JWHJnMjBlVklsdzNrNU95NnlLNG8?oc=5",
-   "date": "Sat, 28 Nov 2026 05:08:52 GMT",
-   "vu_le": "2026-11-28T11:20:34.908629+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Bangladesh trails regional peers in market cap-to-GDP ratio - New Age BD",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUUVBSEszSFdQbTNaSGRKSEFyc01ad21GSzNXWXpUWm5uU1BETjUwVzBrcE9HVmNPYkpPTmI1THpZaElMRDZiRldNUE1OcFI2TklmV0xodFJzQzlnNWltb21nMmxyWDRORGFaSlJqczNZTUlnOE1OY0ZfSDV4a0V5YXlCMmFZeUhWbl9xQWp4XzgwQklfSXVyejk5QzVzTE9JR1pKQ2N3?oc=5",
-   "date": "Sat, 28 Nov 2026 04:57:40 GMT",
-   "vu_le": "2026-11-28T11:20:34.908629+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 28, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUpGMzVKVmZsWlpFNHJ6SmNtLVpvZ2NZemQ3blVmQlo1cmtCTlNGOVlXOVhQTTFlWER0dldIQXNtazRQVTE0TW5ZaXBwYlhHVW9zbnJ1OE1CNC1yRXROaHpTelA3d1lkVWZYRXR0ZnJ2WlhWQ096M0dlZm40Qi1seXZ2T0Ztd0pPeWJRYXdXMFhPaWRUZlZIMWdfeGFqZUs1dlM1ZFZWYWdObmdvLWc?oc=5",
-   "date": "Sat, 28 Nov 2026 11:05:16 GMT",
-   "vu_le": "2026-11-28T11:20:34.908629+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "US Dollar: Fed seen hiking twice as labor market holds – Commerzbank - tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcndEMHNWazRnUUtZb0Rvbjh3S0FFQzBhZEJMVjdPdmRvM0JpUUtIOUJYM2dFWkNiTnA0OHZ1MzBrektBaUxqWWxrSF9mYVAzbWwySmlUbHdTQTV3dFpnQ2pTRVJhOEl4NGNRcnZFaDFZTGtLNEVEWG8zbVo1MkNVeXlIRkw2TEtlOExXY2FaMUhGT3dXQ182TkxjWmxPM2pQVzFETFdIckNGbDZKZk9GOUdKYjNZQ09ydExNQ0dPajNPRGJTOEgtaFdGdw?oc=5",
-   "date": "Fri, 27 Nov 2026 12:46:09 GMT",
-   "vu_le": "2026-11-28T11:10:36.508149+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L'inflation recule à 2,9 %, mais la Fed et la BCE devraient quand même monter leurs taux : ce que cela change pour votre or - Le Courrier des Stratèges",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYmJLdmNNeVRuRVVycTFoSG5jeS1hMGhBd3YtTVBBQy1zZFMxMS1wdFdRbVBCUGtYMW9KNVV1V3BxeUMyNXF6bkxIMl8wbEk4aEpibmh6NURrUldSZ1RHbWR2WlRqbE53MFVvWmFWUXVoYThnQXU5clVWZkdsODJ6OTNrallBaUpWb096SE5wRmRjVWxUYlVBcUJVVHl0dThmaWprR0xsTkRmVnEzQzIzVWZ3NnFSdjBIMXZxMVlIV1pDSXlpaEk3dHJpbzRHQ2JqSW5CN2xaTld5bU9lS2NRLVNWNEJfRFNqYk9IZg?oc=5",
-   "date": "Fri, 27 Nov 2026 17:22:08 GMT",
-   "vu_le": "2026-11-28T11:10:36.508149+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "What is China's 'national team' and can it stop the stock market slide? - The Standard (HK)",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVjhlS3ZlTFpaZ1paZEYwUHl1WjU0VWpQSnZWTWV0R1IxQUlwY2dOYzBsb0tWbDVuZnpVM0ltZlNJLTBvdWxfN240SVlhMVVqQlR3QlZlQmNhOXppWV9OUjQ1cGlqWWhtWVdQaER5S3Y2dkZ1LXJHRkU2blBzVm80V2x0V29ZVW5GbVVxTEtFNlpsVnpHZ29WakFzSlRhdTdnX1lBbHU5SHduOXMybm5sUGpUQlFKNWVrRk16OU5B?oc=5",
-   "date": "Fri, 27 Nov 2026 13:17:46 GMT",
-   "vu_le": "2026-11-28T11:10:36.508149+00:00"
   }
  ],
  "erreurs": []
