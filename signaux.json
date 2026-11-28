@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T16:50:38.786033+00:00",
+ "mis_a_jour": "2026-11-28T17:00:36.739153+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54511.48,
+   "prix": 54490.11,
    "devise": "EUR",
-   "jour_pct": -0.41,
-   "mois_pct": -25.18,
-   "volume": 71.90103414,
+   "jour_pct": -0.45,
+   "mois_pct": -25.21,
+   "volume": 71.92416121,
    "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3385,14 +3399,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,111 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Wall Street termine en hausse alors que les valeurs de l'IA, qui avaient été malmenées, se redressent au cours - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNenllcmp2TlRzNXZkNHJ1UFZGSXpOZ0lIbzJ0Zm9xMDcxcXpSTHNoMU5sSHBmVzFKM1k3OGROX2JTUTkzZFh6cGktbG1nNnk3QV9YaW8yc2t2WTU1N24xalJHLUwtQ3ltYUFNRDZJclVrWVEzVzEta2RfOWVNTDkyUXBPZmFRV3hhS3ExUEZHZWhZLXlLQ1RXcDE0LUhCWjlkOHVOTlRjbkVxa2hMVHllRmtoTjRXRGFXcFN1bjk4M2lJWm1pZXV3c2RXM3JIWlF5TGxZUG5VNkpBUUY1ZWpQcnZHVVY2aklhenNBclBLM0NKbFhCYlVuN1RnOWJPa1RYUGxkTVpyYTFjTklWUkktT0E1cFVjUzY3dEpuRk8xSmlNZi0tcGFiVjNxS2Y2eTFfa2tBVkx6RmVmcHBLb3Y0VE9mNkc2T0UzQnNkRDRTVdIBzwJBVV95cUxNenllcmp2TlRzNXZkNHJ1UFZGSXpOZ0lIbzJ0Zm9xMDcxcXpSTHNoMU5sSHBmVzFKM1k3OGROX2JTUTkzZFh6cGktbG1nNnk3QV9YaW8yc2t2WTU1N24xalJHLUwtQ3ltYUFNRDZJclVrWVEzVzEta2RfOWVNTDkyUXBPZmFRV3hhS3ExUEZHZWhZLXlLQ1RXcDE0LUhCWjlkOHVOTlRjbkVxa2hMVHllRmtoTjRXRGFXcFN1bjk4M2lJWm1pZXV3c2RXM3JIWlF5TGxZUG5VNkpBUUY1ZWpQcnZHVVY2aklhenNBclBLM0NKbFhCYlVuN1RnOWJPa1RYUGxkTVpyYTFjTklWUkktT0E1cFVjUzY3dEpuRk8xSmlNZi0tcGFiVjNxS2Y2eTFfa2tBVkx6RmVmcHBLb3Y0VE9mNkc2T0UzQnNkRDRTVQ?oc=5",
+   "date": "Fri, 27 Nov 2026 18:02:50 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Wall Street clôture en hausse une semaine particulièrement nerveuse - Le Figaro",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWFtbFctcXlyNVZOSkptUF9FSGRwakxLME5jMW9IREJFNVJyb3IzbFFLekpscUc5TWcwUjdLd2pnMWZCb211THotQ2lPY0Z3QkY4OEQ4Vm9DQUk2WEs1RW1nNDMzZXhwUVMwN2NZYVpNZml4Zm1fNTRCZHVLaXNhYnhfNm1Ja1owQ2FVSTlzWWplRUtlT2tWcU9PZWkzZ1lpeDA1T2l5N3JRWE9RX19V?oc=5",
+   "date": "Fri, 27 Nov 2026 18:11:49 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Des amateurs dénichent des exoplanètes et des planètes naines grâce à Claude - Génération NT",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcms5V1UycE9YbW5iUmNuU3JMeFphU0xNUlktdGhqblVKME83RER2eUZObkhkZW9aVGZIQ2ZtM0dlblhmejZtRXN1SWE3ZmRFLUw4UTdNMzRnbTlRRF95dHlWeWN1MEpvOEJqMmpsSEhUTDM1WklNQ0pGc2hhWVhOUEhaSmVhU0xqNHhFSGxnUnFEREI3QjM40gGcAUFVX3lxTE8xU0FqSGpyWUZScFBFbFRramt4SS15ZnFZazFjeVFoMmM1Y2tOVXNsZW4zODJaQWdyb3BxZ1g1S2l6RG5DUlFfLUs2VXhUTm1zVDhTbE00STZRWUZHNXZxRmhzT2ZjSHlkYWUxTW9TdlFjYTZWaTdFbzdYSUJENHJVd09iaXB2S3RrczAzR1BHZi1Ob2tLZkl4SUhOQw?oc=5",
+   "date": "Sat, 28 Nov 2026 08:05:01 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nvidia Rebound Drives Wall Street Rally Amid Investor Caution - bsinews.id",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBSTExOHhKSlhCUVFUU2tMaC1xOEdhMWtlTnJTZEZ6U2IxUTJMZnJCaWIwWXNEeGZ1SDg1WFMtMVJxOEZMaVVQV3RST1pyOXRoblBwNklZWEJCVWhUQm5BRWZvQ3o?oc=5",
+   "date": "Fri, 27 Nov 2026 19:02:00 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites CAC40 9385TPIOPENS (R57ZS) - Turbo | DE000FD6T834 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcndQb09JSWVLZ1FLZ1loNEJvS0dISlBES1dTckhVX1hUd0F1VjVSaGp0Z1g1R29GcWUwcFR0V193dXN0bU9scG8xUlc0Y21GY2ZuT0xXWWp4WWhGLXo1QkxUTE1OaHFQY050V095MVFwSEZubktrRGFVMGJrWkg2QTFQckY0dVZZbjBULVIwczBjVTdfUUFmMVFFOTBuYzFqakdzRW5lb2dVZ0FBR2RvUEN5RXdoajdx?oc=5",
+   "date": "Sat, 28 Nov 2026 14:33:58 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris termine la semaine dans le vert - tv5monde",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbU1VLXh2Um5jS2FTakFwNXpDZm9kd0ZyaWVuTFQyUy1JZ0d6R3RJQlpXZzEwUS1hTDk2WXdyOHVMOEFBMUxWb2ZWSk55RnBPcjJHaHlYa1RNM1BXVGRTTDJadzEtTWdDSUs5ZnlqcGNsMWNmVHcyWnEtSUtCcWw1VnBhcm95M294LXNxY09YSHlDMndja0RHd0dyX1lDTWVKeXU1VE1fRQ?oc=5",
+   "date": "Fri, 27 Nov 2026 17:11:00 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le dollar termine la semaine en forme - Les Affaires",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNS1DQVFzSm8xZVlmbEVvQ2tnSDdiOW9tamhZaTRVbTdIYjAtNzBRY3dlUnNuczV1dDZ0QXV6MlRSRWh4dktVMm8zdlVvbTBPZF9neU10b01LNjFiU1R5cVV5UTJFYldlRDJNeUpJV1VvSldxTDdjdmsyRTBNRE9fNWRmcnNvV0UwU1E?oc=5",
+   "date": "Fri, 27 Nov 2026 22:51:51 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le dollar américain s'est apprécié pour la quatrième semaine consécutive en raison des anticipations de hausse des taux d'intérêt. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNemVKR2JjY3dwdDBRXzZVRWs0RmY1UlB2enFvYmp4LTh6dUpETXlyNENKekc4dzRqbTFUTmlqeURQMm9HU2hocW4wWnlWal8xUnRCYnFjeE5ZZEJxNWhNQWtnaWRtRHFvOHowX0VFUnJSeXZ4RmpaTVBWRXZzOVkzWGVtYTdmRXVEMDFidTBR?oc=5",
+   "date": "Sat, 28 Nov 2026 04:57:56 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Local AI GPU Ranking: 10 Setups, RTX 5090 at $6,133 - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZy0wNWZBdmJjVFV5Y0pjc2pKNVpOTDFSMEFETVZBcGRfNDd1ZWtlSmZveUtBRGtUejFzVV9wVjVTQnRWcTNtR29GM1FTTDhEejlyRHY0ei0wT1dQVVY5N1RxVHAtaGVHWFBTUWUwOEZ4NDJ1SHZuZkhlN0dHenZaT1IyOVNJZlE?oc=5",
+   "date": "Sat, 28 Nov 2026 16:30:08 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia, CoreWeave Face New U.S. Restrictions on China AI Chip Access - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlpyVHBvTk0yalB0QWtYSmV4amRwM25sOVlJT0VDbzg3cmp3d3FGeTRVRXpQTzJSYV9EMlFzbUIydGFEeWlJU0ZidmwzY1lzcldwVGdDWXg3QW9iMVNpdDczODVrQ2Q5VzdqOUFEc0hPSTB1ajdrRW5jZkd3Q0lFeFVpNV93bUxmZ2xvRUQ0Z2pLYndWNGdXeURJTEtyVmUyWXc?oc=5",
+   "date": "Fri, 27 Nov 2026 17:23:27 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Gjensidige Forsikring (OB:GJF) Stock Could Be 36% Undervalued On Equity Returns - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONDBSM19PSFprcXlZekh1OVphQlZMdmw2NVBEbWt6MFhJeEhTZnV1YUN0eXpLNmZEeVJLYTRMN3MxZ2taUFRSSTROaUdxR3k5WGNyWHJ4M1Z6a0pkT3ZCWHRaV2EtWENoRlpGeFBvQ2hBSlIxeEhwVHZiSnNwU1lFRWljQ3VJSExhWlZuMHROSGNacGQ0SHYwNk9TcEU5RVRQ?oc=5",
+   "date": "Sat, 28 Nov 2026 16:10:35 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Datang International Power Generation (SEHK:991) Stock Could Be 34% Undervalued On Cash Flow - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcDY3eWNlM19hVFVTTG1GdHY1ZGhPZjRnNm5TYVItZ1VTYldxQ2Q0d0Q1SlBfc185ZzhiVkxqOEtwZ3hjZkdMYURmUVNpSS1lS2cxZWhKeTZrZExBdEJ0MGtBdmdVenZ2RlhncXptNmJPTkhSVkt1dHU5cWEyVW1TMGUzb1R4eVU2SktWd0loR1NzUTcwX3lhaG5kOXh6a0pPVXJ1U1k2eEZLb0E?oc=5",
+   "date": "Sat, 28 Nov 2026 16:10:28 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "COPT Defense Properties (CDP) Stock May Be 42% Undervalued On Cash Flow - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzBjM2EwUU00cDc0bGlFXzEzUGg5S1VielJBZUpkUmdPeXR1U2Y3VGhZNTVUQlpXb1pWMUFxbXdkcDZrREhmLWo1WEszeFJoU3UwWDNWUUpZcmZzQkVmVXBlTUwxYlZHQWdYT3pDV25Ndk5xVjBHYlhXMV9xVDYtYlQ0elExQVpyVVlOZldpdkdzNDNBSHoxekdFMA?oc=5",
+   "date": "Sat, 28 Nov 2026 16:09:17 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNS0pwSHp3YlI4OVZtM2Q2ZXl2M05pTU5KVTNOQ3hzSVBtR3gxWHh4UVMzSDE4Z2xsbEtYUHNRODR5eHhhMHJORzJwdGotZHB0S1dqWFpyQTlrcXVuOXctR1E4MXBHSkdIOGZTc2ZDbTZKencyQ2x5aHgwaDFPS25FRVE0T05jZTAyU2g0RVRkNUpwVmRQSDVfS0VYclo0NXRxSkxqWEZFLUtMd1ZGWEVkMXlHTXJxNl9tVTdCazIyZGVBUWl4dXhPcTdMZTN0b3UwLUlMeUNjZlRzYWRvalFFWHpmOFJna0hnSnVSSm1WUGh2dEJ6SmxROUliSXA1SFozUVZwdG1TUQ?oc=5",
+   "date": "Sat, 28 Nov 2026 16:10:21 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Monster Beverage Corporation (MNST) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzRnM3YlVNVnctckg4WHdETTROQmQwWWYzNW9WcFdKTnBTeUx4Z1FrM3RRTmZzekVYT2ZzbUltZHJXUGkxNlIwLXVBTERBYUg2M3c?oc=5",
+   "date": "Sat, 28 Nov 2026 07:41:59 GMT",
+   "vu_le": "2026-11-28T17:00:36.739153+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "NEXANS Cours Action NEX, Cotation Bourse Euronext Paris - Boursorama",
@@ -6349,127 +6454,7 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUjlCUkt2QUw2ZUU4R2lRQnU5TmVsTEd5ZTZUY0JrU3RCYU5mc0x4c0N6SXZBMWdJQVgtbENwcU50RjZHbWNMdGVtYzMzU2NJekpJa3Bqa0ZncG8yNjF4S2xxM3ZDMnhJVmlZNGNMZUFHMlhCOC1uSmtGZ3BrQzdCWG9JdmEwd091bS1qS201T0V6YjRkbHNBTGJhS1Jjb25DdDVZN2dZNGVCN1hFYzJB?oc=5",
    "date": "Sat, 28 Nov 2026 00:03:21 GMT",
    "vu_le": "2026-11-28T04:06:15.336493+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "How Earnings Beat At Otis Worldwide (OTIS) Has Changed Its Investment Story - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSlg0ampwX3Y3QXpJNmYxOEF2a21ZMTlRRkVDVm9zdDdHQlVsazFHSXFqcWNDc0NjcHdQRVkwcHluTjFEYWhobFJKdVc0VVlTeFRwa0N3TGc1dGFmeUw5ZVFyYXM1SDJabjJfSHBKNVJLaDFDemp1eDRlNnRjaVlwM0J3LTlTTWV2aEdDTHlhVmVSZDMwQTQ0Ti1jSHBSNlYyTlotVk9EZm1PS2s4eEE2MDk4UWF6UVlFc3o3M0R3QXFVOHNpcmpDeGpiUGxwVm5jRkFuTmtEUdIB1wFBVV95cUxNSlg0ampwX3Y3QXpJNmYxOEF2a21ZMTlRRkVDVm9zdDdHQlVsazFHSXFqcWNDc0NjcHdQRVkwcHluTjFEYWhobFJKdVc0VVlTeFRwa0N3TGc1dGFmeUw5ZVFyYXM1SDJabjJfSHBKNVJLaDFDemp1eDRlNnRjaVlwM0J3LTlTTWV2aEdDTHlhVmVSZDMwQTQ0Ti1jSHBSNlYyTlotVk9EZm1PS2s4eEE2MDk4UWF6UVlFc3o3M0R3QXFVOHNpcmpDeGpiUGxwVm5jRkFuTmtEUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 02:12:58 GMT",
-   "vu_le": "2026-11-28T03:50:35.244827+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Did ES|QL Data Federation Just Shift Elastic's (ESTC) Investment Narrative? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnF3QXM2TldFbWdRSkpLMVh4LThhbzdBTkEwRENuZG1STGRfX21CeWlYMlpXZmNQTVJ0N21iamxJTzFxdUhuSmJNRm1HWnNSMEpFdnd2aGVTU21KdTR6Vk5BZU43cXpGdzdMbW5MOFhnTEt2d1MzdGgwYm93Q2lxeTV0MzYxeEtaaTBGVjE0MFVhVHFW?oc=5",
-   "date": "Sat, 28 Nov 2026 01:16:00 GMT",
-   "vu_le": "2026-11-28T03:50:35.244827+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Petrobras shares rise 11% on Lula finance minister appointment - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTjRsbEctamhfMlRkYzN4Wkg0LVVMOF9pRUsydkpZOE1XTXp6Q05xQm5TQ0ZDMVJKbXY4ZldhY1VReUFPUE9VRW1MejNkTTU1Nm1RaGZqTDdfelg3U25ueUxHNVNKUk1wYzV4Rm1pQzJzZkhDdXoxOHB6ZnFrNnJrVkE1VmVJeTlYMEhlZE5tSEJ5dlF6MkQ4UkYwOG9LRTl6ZUJSUHZUQUgyYl9oYU9EUzd3?oc=5",
-   "date": "Sat, 28 Nov 2026 03:46:02 GMT",
-   "vu_le": "2026-11-28T03:50:35.244827+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Tata Steel-Apollo Deal Tests Power of India’s Minority Investors - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTEpmMmwySUNyVnNxRENMVE9XQzdhRXV5bjVHWXFJdWk0RUpqek9RUnFDLXVDSm1INFktZDBvSWVpWm5zNG1HWlBDUFlzVFhBY1RCZXBqN05YSmRJQUY3YnZWd19DdlptVXpRTVJOUTdNOFlRaGR3eGt2VEtCb2Z3Rl9iZUpzc1hqZ1V2YWxfcmgtU0UzNFE2X3BjcXQwYjJkVXM5a2NBVlUtY0k0MWVsbURJMTdQdw?oc=5",
-   "date": "Fri, 27 Nov 2026 09:13:54 GMT",
-   "vu_le": "2026-11-28T03:50:35.244827+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar profite de l'appétit pour les actions américaines... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTkk3MXZUR2ZCbmFtNzVxTkthaUlkT2hfa3VjanhPZTdmdS1mTS00VDJLOVF0Q3BoLXVjWDNVakJpTU90N2VrYnA4Wl9FdmJYLXNTQXhsUkJzQnhwZURwaDNQX0lLQ1puV29ZVlZoRTE2aEQxMnZBZ0dVbVpTVjNsaWpIMGU2VVRfeFBwTV9VQlQ4UkM3aTlQN1VYWjNieEN4VWdGeExzNDMzOHpzVHfSAa4BQVVfeXFMTk5JNzF2VEdmQm5hbTc1cU5LYWlJZE9oX2t1Y2p4T2U3ZnUtZk0tNFQySzlRdENwaC11Y1gzVWpCaU1PdDdla2JwOFpfRXZiWC1zU0F4bFJCc0J4cGVEcGgzUF9JS0NabldvWVZWaEUxNmhEMTJ2QWdHVW1aU1YzbGlqSDBlNlVUX3hQcE1fVUJUOFJDN2k5UDdVWFozYnhDeFVnRnhMczQzMzh6c1R3?oc=5",
-   "date": "Fri, 27 Nov 2026 18:28:00 GMT",
-   "vu_le": "2026-11-28T03:40:35.578108+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "VEEE: Twin Vee and USFM post merger-related social media notice - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjBiYjJJTTBMbU1BZlYtUDdTR29rODU4T1I1S3JVTFk0Tkd4TVl6RXdqTDRJVTJFX2pnRXpZMFZMLXQ3TU1kZ3JLaUZwRGFBeXhRektNb3JTNnhzX05jV2NVYWJ2XzQ5TWRHaTB0NTAtV0pxSWd4WFFKdUxCeXM1RWx6M0ozeTdmcW16NS0wdw?oc=5",
-   "date": "Fri, 27 Nov 2026 21:30:45 GMT",
-   "vu_le": "2026-11-28T03:40:35.578108+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0VlZmNJZExFaWs4T1g0QWNvcldtNVdpUTNjR09ZZktMNlItUnhYT0NtZ2RyZl9HajR2emd3SUhpOVY5NUVqQ0U0Y3J6X01JWFk5T2JCczlJRHN0ZlVZVGk1OFNXMWNGS1JnSV9HMUVET0hCNTZ6dUh6RTBYVXEtZHlRV2ZCTlY5RjM1RW9UejZ6QjNDbGhnWkFWaw?oc=5",
-   "date": "Fri, 27 Nov 2026 19:46:02 GMT",
-   "vu_le": "2026-11-28T03:40:35.578108+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Today, Nov. 27: Bitcoin Falls Below $60,000 as Crypto Markets Struggle Despite Wall Street's Biggest Rally in Over a Year - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOaFY4aWlJXy1yN080VUsxUzNlV1diMDFqYmFCN0xydVlmYWVEY0tDMXBZMzVYcktFa3pGR2loX2xOQVhRQnNBWHotRGJfQkpWQVZRMUtuVFZkd0VfUWtsUVpiSFRBT3l0TnNfeXZ1MC1NNTROaWc1WXViVkwwYjk1RThuZ2kzaWRWZW5hNi1aWEdhcVZfcmpoZjFncU1Xa3ZZdHBIc3VmcVZ5dzc4ZEdHckNsV3RPTkU4YWUwVGQxYnE1dDg2eTdZb2VyWXdrbEpwTlFUUHlvMEUwZmkxWUhPUTNUcE1lVmV1TWwzOGZGdXRqXzktOEY5UVlPRzJiLTlCNG9WN2NNZXBKdmZBQ29mWFMwaDdXcFVHOEZWZU9sa1poRlFkQnNKbGtoNDVWTW1uUlBuYTBVUnVfRTRocXc?oc=5",
-   "date": "Fri, 27 Nov 2026 22:33:37 GMT",
-   "vu_le": "2026-11-28T03:30:39.906330+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Sweco (OM:SWEC B) Stock May Be 30% Undervalued On Cash Flow - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHh0a3psZHYzYUNwU0xJZjNxZGZHbU5PeGpVT1BxNEtLNEdkbzlZME8zVEdZSmp5dUNMMk5LY2hWcldzVlZERXA2SGs4Y053MFhWR0d2MlhVbUxWdEI3Z1VZTlgtN1NUSXV3MGtVNEVPNllVYXZzb0JLUzJyV25vZ2o1LVNJd0NBcE1idi1XOA?oc=5",
-   "date": "Fri, 27 Nov 2026 23:13:20 GMT",
-   "vu_le": "2026-11-28T03:20:36.398739+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 27, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkRKbTZfbmt4WjlqNGV3RDhLTVJ1R05Ia196MVhmenU5YmtmeERoQkc2YmZzN01IVDBXUXZ1U1RDMFFXZHZCNGlRSU9kQ2xCUE5TOGhWbUZ4bXAteXctbTJacHIwX1RaSF9BYmVPWHhMb185M0w2cnM0WFNHQ090b2pTczlBR1F0MjJ1X29oYlFsd0VLTENyVWNYSEFaYUJ1dXNUcFFlR3B1YWxmQW53?oc=5",
-   "date": "Sat, 28 Nov 2026 03:09:47 GMT",
-   "vu_le": "2026-11-28T03:20:36.398739+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Nov 27, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2pQT2lySHhQZ1ZUNmtfWFRwWmpaMWJCY1JMZVdrZkNFV0JEdkxZRTUzeWZURlI2TFg4aTFkSFhKMFBjWUdLV2dnaE4zaFh2M2JxOFM1eFRvYTgzYkZVcERXWDZDQ21CZ2FxM09mbEpRMXBzM0pqT0VEdThOQ1JIQ2tWN0NjYU8yTVY3RmlyanB3cDNJWnlfVXVlUXplQ2ZJZU5rU0VPWC0zX2prRlRnVGs5RHU?oc=5",
-   "date": "Fri, 27 Nov 2026 18:03:46 GMT",
-   "vu_le": "2026-11-28T03:20:36.398739+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bitcoin glisse au milieu des nerfs tarifaires américains alors qu’Anthropic tombe en dessous du prix d’introduction en bourse - Journal Du Token",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTmM2NEx1WmhXQndxdHd4OXhKRkFiZ2t3elJvUTdNb1ltSmI5cG4yeDEyS0d6UExaRDVsY1lGd1YxeE5OaXVUazBnbklOYnZmR2l3ZVBPTXJGR1J4YkM2Qm00NkZ5bW9jWFA5MWJjMlNYMlZCTnJPZWJmNU5qbk9mSWlRRm1vZUxTel9XVW9NMTQ1S1JtVzJwWUVJeGY5dF9LUERBa0RFS0FhNjJIalNtSVhkV0FVeWFkb2ZYaXQtTENUakowOWdZcklSekdJTmdkMWlRZXM1c0cwVEJZTUlKVGtYRVFtblN4dVhCTlEzVm9OZUhXalE?oc=5",
-   "date": "Fri, 27 Nov 2026 14:22:29 GMT",
-   "vu_le": "2026-11-28T03:10:36.509900+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "How Earnings Beat At Otis Worldwide (OTIS) Has Changed Its Investment Story - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZkZmWXFQUG85QWwteHVBNV9jVkRid3JLTDFUNEVJZGVEd0hYV2ZMcHBZNkZLNk5feXdZWWoyRi03Y1ROUVAyVlFUZm52S2RzdTJnQ2dOaFlwd0V6RFhnY0x5bUhBUFFFUEtFbWJzNlFGSUxzbmNkczgtWjlYQUR6LU1QU0J1TTJ6NEtHaEo1N05PY3JOVXRlX2FXLWJqeHJEanZHZ2xJLUJjaGcxdGxaQ0hJeldqRmtoT1ozSnlDVG5vUktjRTR0aXFOWGtwVU5jcFHSAdcBQVVfeXFMTUpYNGpqcF92N0F6STZmMThBdmttWTE5UUZFQ1Zvc3Q3R0JVbGsxR0lxanFjQ3NDY3B3UEVZMHB5bk4xRGFoaGxSSnVXNFVZU3hUcGtDd0xnNXRhZnlMOWVRcmFzNUgyWm4yX0hwSjVSS2gxQ3pqdXg0ZTZ0Y2lZcDNCdy05U01ldmhHQ0x5YVZlUmQzMEE0NE4tY0hwUjZWMk5aLVZPRGZtT0trOHhBNjA5OFFhelFZRXN6NzNEd0FxVThzaXJqQ3hqYlBscFZuY0ZBbk5rRFE?oc=5",
-   "date": "Sat, 28 Nov 2026 02:12:58 GMT",
-   "vu_le": "2026-11-28T03:10:36.509900+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's Why Anthropic Stock Rallied on Friday -- and Why Wall Street Analysts Say It's Still a Buy Right Now - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0tBaVVMMEhVcW8xV0hHZkMtTHdtcmd6QXBGTnhnd1NobXRYa0hwcThnR3hjTGFoWHZRaDhYeVIzc0RacTN2WExzVHQ5MWFidmtRbkNwQkNCMDYwcnZsTE9ka01uMG1XMVA3NTRZcUIwT2hiWkczRVJnNG50NDlPOGo0VllVUGpCM0ZxQzNZZS15Q0VIOEVFbWhQeTF6cW8?oc=5",
-   "date": "Sat, 28 Nov 2026 02:15:00 GMT",
-   "vu_le": "2026-11-28T03:00:38.564323+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SAFRAN Cours Action SAF, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tNVF0MmJpSmROaGUzdDJ5Ym1yeVdNSHo4Nm91TzdZNDdWQjhIb1FqcG9yY0dxSDNDejh4VUlydFNEa1FWSm5OclY2MlIwQmplTUE?oc=5",
-   "date": "Sat, 28 Nov 2026 00:55:08 GMT",
-   "vu_le": "2026-11-28T03:00:38.564323+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }

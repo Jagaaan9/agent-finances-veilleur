@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54511.48 EUR, jour -0.41 %, mois -25.18 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54490.11 EUR, jour -0.45 %, mois -25.21 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,16 +286,16 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp (NYSE:BAC, secteur Finance) jour 1.09 %, mois -3.6 %, prix 49.07 USD, capi 338593252758, PER 11.7, volume x0.57 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,21 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Wall Street termine en hausse alors que les valeurs de l'IA, qui avaient été malmenées, se redressent au cours - Boursorama
+- [Anthropic (FR)] Wall Street clôture en hausse une semaine particulièrement nerveuse - Le Figaro
+- [Anthropic (FR)] Des amateurs dénichent des exoplanètes et des planètes naines grâce à Claude - Génération NT
+- [Marchés mondiaux] Nvidia Rebound Drives Wall Street Rally Amid Investor Caution - bsinews.id
+- [Bourse de Paris et Europe] actualites CAC40 9385TPIOPENS (R57ZS) - Turbo | DE000FD6T834 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
+- [Bourse de Paris et Europe] La Bourse de Paris termine la semaine dans le vert - tv5monde
+- [Banques centrales et taux] Le dollar termine la semaine en forme - Les Affaires
+- [Banques centrales et taux] Le dollar américain s'est apprécié pour la quatrième semaine consécutive en raison des anticipations de hausse des taux d'intérêt. - Vietnam.vn
+- [Intelligence artificielle] Local AI GPU Ranking: 10 Setups, RTX 5090 at $6,133 - shattered.io
+- [Intelligence artificielle] Nvidia, CoreWeave Face New U.S. Restrictions on China AI Chip Access - Yahoo Finance
+- [Petites valeurs en croissance] Gjensidige Forsikring (OB:GJF) Stock Could Be 36% Undervalued On Equity Returns - Yahoo Finance
+- [Petites valeurs en croissance] Datang International Power Generation (SEHK:991) Stock Could Be 34% Undervalued On Cash Flow - Yahoo Finance
+- [Petites valeurs en croissance] COPT Defense Properties (CDP) Stock May Be 42% Undervalued On Cash Flow - Yahoo Finance
+- [Défense, énergie, matières premières] Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail
+- [Défense, énergie, matières premières] Monster Beverage Corporation (MNST) stock price, news, quote and history - Yahoo Finance UK
 - [Bourse de Paris et Europe] NEXANS Cours Action NEX, Cotation Bourse Euronext Paris - Boursorama
 - [Bourse de Paris et Europe] Les Bourses européennes terminent dans le vert - Bourse Direct
 - [Rachats et fusions] Gareth Bale Sevilla Takeover: €150 Million Bid Falls Short As Former Real Madrid Star Seeks Investors | Report - The Sunday Guardian
@@ -445,20 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] BCE – Pablo Hernández de Cos en passe de monter à bord - News Asset Pro
 - [Chine et Asie] Automakers showcase smarter EV technology at Guangzhou auto show - Chosunbiz
 - [Petites valeurs en croissance] Interpump Group (BIT:IP) Stock Trades At A Premium To Cash Flow - Yahoo Finance
-- [Crypto] Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic - Forbes
-- [Crypto] Could Bitcoin Reach Brian Armstrong’s $400,000 Target by 2030? - 24/7 Wall St.
-- [Banques centrales et taux] Cours de l'or aujourd'hui, 28 novembre : Ils ont enregistré leur premier gain hebdomadaire en trois semaines malgré la pression de la Fed. - Vietnam.vn
-- [Chine et Asie] 'Big Short' Investor Michael Burry Thinks This Chinese Stock Is Worth About 60% More Than Its Price. Should You Buy? - The Motley Fool
-- [Chine et Asie] China stimulus lifts global stocks as rising us yields threaten rally - FXStreet
-- [Pays émergents] Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More - Inc42
-- [Crypto] Bitcoin sentiment hits new low as Jeff Park calls this cycle his toughest yet - TradingView
-- [Banques centrales et taux] Faibles échanges de fin d’année : les devises du G8 stables, sur fond de risque d’intervention sur le yen et de publications d’inflation attendues - VT Markets
-- [Chine et Asie] China National Building Material (SEHK:3323) Stock Looks Undervalued On Current Pricing - Yahoo Finance
-- [Intelligence artificielle] Nvidia Stock Rally Puts US AI Chip Leaders Back On Investor Watchlists - Simply Wall St
-- [Crypto] Crypto Outlook: Is Uncertainty Still Holding Back the Market? - FOREX.com
-- [Crypto] Bitcoin sentiment hits new low as Jeff Park calls this cycle his toughest yet - Crypto Briefing
-- [Crypto] Bitcoin (BTC) sentiment is plumbing a new low for longtime digital asset investor - CoinDesk
-- [Anthropic (FR)] Démystifier l’économie | Quel est l’impact de l’arrivée d’Anthropic sur les marchés ? - La Presse
-- [Rachats et fusions] Haleon in talks to acquire controlling stake in HealthKart - Exchange4Media
-
-Sources indisponibles ce passage : 14 (exemple : actu Anthropic: HTTP Error 503: Service Unavailable)
