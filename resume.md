@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54330 EUR, jour -0.74 %, mois -25.43 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54332.5 EUR, jour -0.73 %, mois -25.42 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,8 +287,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
@@ -310,6 +310,16 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Surges 11% In Best Day Since IPO Boom - Yahoo Finance
+- [Anthropic (FR)] Paul Mackenzie est reconnu coupable de terrorisme au Kenya - fr.qz.com
+- [Anthropic (FR)] Shiba Inu : Shibarium donne un nouveau souffle à son écosystème gaming - TradingView
+- [Marchés mondiaux] Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - The Globe and Mail
+- [Banques centrales et taux] Le Coin des Epargnants du 28 novembre 2026 – les marchés au rythme du Black Friday - Cercle de l'Epargne
+- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui, 28 novembre 2026 : en hausse pour la troisième semaine consécutive. - Vietnam.vn
+- [Rachats et fusions] Puig Buys 75% of Artessence for EUR 1.2 Billion - Wisevoter
+- [Rachats et fusions] MDA Space (TSX: MDA) targets year-end close on Blue Canyon deal - Rich Picks Daily
+- [Pays émergents] AI to disrupt traditional IT services, but open new growth opportunities for Indian tech firms: Nasscom - Moneycontrol.com
+- [Défense, énergie, matières premières] PepsiCo, Inc. (PEP) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Anthropic (FR)] Les actions américaines progressent vendredi, Anthropic bondit de 10,98 % - KuCoin
 - [Anthropic (FR)] Crypto : Vitalik Buterin alerte contre un risque majeur avant Ethereum Glamsterdam - TradingView
 - [Marchés mondiaux] FTSE 100 Records Biggest Weekly Gain in Eight Months as Banks and Mining Stocks Rally - Share Talk
@@ -450,13 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Honeywell Aerospace And 2 Other Top Space Stocks - Yahoo Finance
 - [Crypto] The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027. - Yahoo Finance
 - [Crypto] Peter Brandt Says BTC's Four-Year Cycle Is 'Out The Window,' Warns A Slide To The Low $30,000s Would Be 'The Doom Of Bitcoin' - Yahoo Finance
-- [Chine et Asie] Best Large Cap Stocks To Keep An Eye On - November 27th - MarketBeat
-- [Rachats et fusions] CrowdStrike (CRWD) Stock Jumps to $217.20 on Zscaler Deal - JournalArta
-- [Petites valeurs en croissance] US Stock Market Weekly: Nasdaq Jumps 6.7% - HDFC Sky
-- [Défense, énergie, matières premières] 3 US Defense Dividend Stocks With Strong Balance Sheets For Safer Income - Simply Wall St
-- [Crypto] The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027. - The Globe and Mail
-- [Crypto] Ethereum Classic Drop Explained by Broad Crypto Pullback - CoinMarketCap
-- [Crypto] APT Declines 3.95% Amid Broad Crypto Market Downturn - CoinMarketCap
-- [Chine et Asie] China Sports Weekly (11.22-11.28) - Xinhua
-- [Chine et Asie] US Congress releases list of Chinese firms seeking Nvidia chips - The Star
-- [Chine et Asie] China semiconductor stocks post record one-day rise as State Council signals market support - 디지털투데이

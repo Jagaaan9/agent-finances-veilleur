@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T18:20:35.822053+00:00",
+ "mis_a_jour": "2026-11-28T18:30:35.684709+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54330,
+   "prix": 54332.5,
    "devise": "EUR",
-   "jour_pct": -0.74,
-   "mois_pct": -25.43,
-   "volume": 79.82469595,
+   "jour_pct": -0.73,
+   "mois_pct": -25.42,
+   "volume": 80.86910836,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
@@ -3385,20 +3385,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3409,6 +3395,20 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Surges 11% In Best Day Since IPO Boom - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMlEtTEdoNGhvaGcyZEVHYi1VQ21VWXI5Z1Zid1owbGxHOGlWaTR0YzVwSzJ2S21tUXEtRHVLQWpKdkNKUjdzMlBtN0I4SFoyM1dQX3RfTWtpX3E2azhXd0tVZFdsblA3SHZQckh1MDB2Z3YxV01MaVlGMEVHQWhLanhCY2lDNEtMS3oxSWdjazNPejVHTTBsbQ?oc=5",
+   "date": "Fri, 27 Nov 2026 18:44:57 GMT",
+   "vu_le": "2026-11-28T18:30:35.684709+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Paul Mackenzie est reconnu coupable de terrorisme au Kenya - fr.qz.com",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQjV5emFxRHFTRGRhY1M3aWNweWpXNzgxdnhDN1RFSnlzdDhKM29SbllQRzNjV2ZhTnYxUHhaUkVIbHVrRUVLUjhXNGtLdU1XQ1hsVTZSdXNzb09hcDBpOURvaTA5TlNDSzc0amdpSVRYUFBFTTQ5Y3hZSWxqVUdrZTZ1b2JaOE15MzFF?oc=5",
+   "date": "Sat, 28 Nov 2026 01:58:35 GMT",
+   "vu_le": "2026-11-28T18:30:35.684709+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Shiba Inu : Shibarium donne un nouveau souffle à son écosystème gaming - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1emNISUpwVTI5bXJjYXpzWUUtcWtRNFpNY1FvVDNDdmw1Zzh5QW5UUGZ3NGRfa2ZZRk5KNlVhWk1lVkZvaTRrMUNUSEFTQTF6eHhWQ0pEQjBRclJ6Zlcya0IxbmViZUE2c1U3Tw?oc=5",
+   "date": "Sat, 28 Nov 2026 14:00:00 GMT",
+   "vu_le": "2026-11-28T18:30:35.684709+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQOVhIakphZ2YzZkg0STZOUHlJQmNxYUE1dWFmOERydmJVNmV1NDNFNFZpUkVCZ3o4eEZMWGZCYXJxYUNmNDY3UnZDV2JhWDNmUWdYakxuVjBuUkpfLUZBQXF2dmdWSVZyZmY4TTBWLU1yeng1NTJzd0QwWGRweHF4c2Z3dHNKZlYtNmJlQUdsQnhGb0picjdiODVjQUFKQ2s3QU5uY2NPWElJVUk5YWlKcmo1NmNqOWhlSFUwQzhPX0hKamR4MWZwdWtBXzRtdmlpS1BWa1JqSTQwZjh4N0xBa1hjT19COUFLenZfVVFLYndncDdscnhNT2hFMnlKcmQ5REVpQjZXOGhGTVk?oc=5",
+   "date": "Fri, 27 Nov 2026 18:41:37 GMT",
+   "vu_le": "2026-11-28T18:30:35.684709+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le Coin des Epargnants du 28 novembre 2026 – les marchés au rythme du Black Friday - Cercle de l'Epargne",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHNoR2U0WTVtMU0zVDE2OWtGeE53cFhJNmltMGo5aXdteU1hZGFLXzZHOWRGNldtLTI3VFJmU3pQdzUyeGtQMl9lOXRjT3RqQVY0Um1sVFgtek0wYU1jYmxpaWdyVlZ5b2ZDMHVyTzdaamprekY3NzJyTENzNERpdmY1V0lubjcyZmd4MHNZY2JPbUZMc3NNWEtXeW9Cb2x2M0dDOHFTNlRKOVlhNkE?oc=5",
+   "date": "Sat, 28 Nov 2026 08:27:43 GMT",
+   "vu_le": "2026-11-28T18:30:35.684709+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui, 28 novembre 2026 : en hausse pour la troisième semaine consécutive. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM2taZHlsOVlMWTVvSWRoM0ZEbXRpRUxWS2NDbDlqMFcwWERvLUFTZXo5dzctV1dhbUdKYUp3a0MtbzdMOXZFbzZXUzN0WWU3Y18wSVE0RWZyakdCVVRfSm96NVJ3LWs2MzNvSXV0U2FoV2FhTnQydXRlWDkta3lsOWhZNXQ?oc=5",
+   "date": "Sat, 28 Nov 2026 02:39:36 GMT",
+   "vu_le": "2026-11-28T18:30:35.684709+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Puig Buys 75% of Artessence for EUR 1.2 Billion - Wisevoter",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjdWa093V0NpS0pFdWJhRFZaSTJadmxLb1FFRkN5X211XzNYY3V2NjRPaW5NUk1TRVRIcV9BN1F1MzRMQkxZaFBOWDFsSHJYckVUYU03cmtIXzVRQ1htNE5jZEZNcjRVRkFmS0txdjFYSGtKcGFyVjNsdnJ4eFZtaC1XclZlMENWNmdDNmlCaw?oc=5",
+   "date": "Sat, 28 Nov 2026 13:52:37 GMT",
+   "vu_le": "2026-11-28T18:30:35.684709+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "MDA Space (TSX: MDA) targets year-end close on Blue Canyon deal - Rich Picks Daily",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVHNYSkpNT3FyNEtKNndLRVBuSkhNbVFyUDFDckJrc3ZYQVV5ZzZYRE1UOTcwbUxWWnczQzZvZkZubVlUVlE5YmNwREhGOEJVNjcxVEdFbWZBbndFTExjaHFoU0p3UGhac1pYRkZDSWtOTF9MM0NIUC03a0tvTGdzUHdGUzZyNzJiVUtF?oc=5",
+   "date": "Fri, 27 Nov 2026 22:00:00 GMT",
+   "vu_le": "2026-11-28T18:30:35.684709+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "AI to disrupt traditional IT services, but open new growth opportunities for Indian tech firms: Nasscom - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkhvbGJockxHOU5KdXR0ODlfaTdmZDV6Mm15akJFQS15akNKZW50ZXdUTFNpUjdocF92b2lFbTIzenF3bVFYNi1naTBWcG12ZzVXR2w3NGcyTDM1N3ZkUndIODF4QV9hLUFhaGVORWFOR2trQzV2bTlrWGZ3TjNwelJHSWJ4c1J1NEZubF9uTEV6REVRMWVwNmZLWjJnSHNVSUtXNUU0cHk2blVadVR5T2J3eVh1aEtEdDlzNkFsR19qcUgxNlMtZ0dfbVdPT0d3bFV5c2x6Ul9XLWF3Ti1ieWFfcEMyOEoxc1lxQXpOWUF2OWptMTA0cjg0UDdmaV9ocF9aSFBicW80eXVmM2k4MHd6NA?oc=5",
+   "date": "Sat, 28 Nov 2026 13:29:23 GMT",
+   "vu_le": "2026-11-28T18:30:35.684709+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "PepsiCo, Inc. (PEP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80TUVSQ2RRNktVVnFEVU9TOG1wbTl1LUxyU29xN0t3US1kZEpmQUhtZV9WdVh2RTRWS1Z6eURJQWhRMkFEOV9nX0VWSTZrUFdk?oc=5",
+   "date": "Sat, 28 Nov 2026 05:31:08 GMT",
+   "vu_le": "2026-11-28T18:30:35.684709+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Les actions américaines progressent vendredi, Anthropic bondit de 10,98 % - KuCoin",
@@ -6384,76 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPODBYZTQ0U3BvUERxeC1JTElfSGIwQ2NVTDZ4bmVBMFlRZGRTMDl5QWJjbFNiMG53VEdmN3d2TGxKRFdIT3hnM3B2bmo0aUtobGhnYTZQVEZwYTNhWTdyM08xbk4takRoYlV2UklzX2thck5ZTC12OWc2cnQyQk9GeHZMRVJ1S3RrSTZwVm9TTFU5Zmxyck11aDlqck1LNDdU?oc=5",
    "date": "Sat, 28 Nov 2026 07:09:00 GMT",
    "vu_le": "2026-11-28T07:50:37.175313+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin's Slide Is a Stock-Market Story, Not a Crypto One, Analyst Says, With $100,000 Seen by Early 2027 - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1lX0hDSW9WbFBJTmZ5cTQwMnF5Rlg0dDRTTmsxcDdkYWhvVDZfaUUwekJCc1p0ejQxSURXUmhHbElUZFhoTzVHM3hndmVXVHBCRF96RGFFNlJrNFRMTnRqR0tKZFIweTBUV0U3d2ljWHh4WVlHMWc?oc=5",
-   "date": "Sat, 28 Nov 2026 07:35:00 GMT",
-   "vu_le": "2026-11-28T07:50:37.175313+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Binance to add 500 million USDC to SAFU, move 7,500 BTC - Crypto News",
-   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hdVVReXRMa0o4TGRJeUNlYjN2Q29EVmxIYXk2YVhxb3ktQlJVUFRkRUFGcFk2VlZPbGEyRkE2NnpIRXFHVVFEZTBuZDB1QnpYM0cyRGJkMlZMUkdQcFJndkhQakhodi1GT1Nv?oc=5",
-   "date": "Sat, 28 Nov 2026 07:28:00 GMT",
-   "vu_le": "2026-11-28T07:50:37.175313+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "VTB Opens Bitcoin Trading to Qualified Investors as Russia Builds Regulated Crypto Market - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHRHVRT05RUGJ6TGEtWURuYm1ZX2p6R0VmRGJ3Z0xTSG9ORkxLaFJ5VlpsOHpCaFM2Z3BUbE5tYTZZTDlIU1lpTldjdG91SVlhVkxRbGJHTlhZdW5nZDc4aE5RNlY1dktidVVMMzRPVUs4azNxS1E?oc=5",
-   "date": "Sat, 28 Nov 2026 06:55:00 GMT",
-   "vu_le": "2026-11-28T07:50:37.175313+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Whales Snatched 121,000 Bitcoins Amid 30% Drop - Cointribune",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQUFuLWVyVnlLTnRkd2pfaWhJLWx5WVczSUxxWDRjMUdTcHF5QkRiU1FsWmN5Vm5FaE9TdnZMcjhaS2FCZWVNYkF0S0JWRFEwVEJNbUFZWGJJeGp0bTZxbTN3QWlabjRNZHYzNTlJZ1cxdFpZLUgyVktmaDJjNkR6RHM4MmpWYm9YWUE?oc=5",
-   "date": "Sat, 28 Nov 2026 07:05:00 GMT",
-   "vu_le": "2026-11-28T07:40:34.989072+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "World Liberty Financial’s WLFI token plunges 59% in 24 hours - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdEZaTkM3MnFVeFpHcGk3cVRFV0dPWXNwQXljRFZUUGlSMC1XTmNwbUdsdGNUdXpCb1FOLWdubUhqbnNHN2pCSkxJdDl6dl9mblNtUjEzcEFHc3U5ODh3d0RsS0lXUzVkVV9vUTMtaDYzRFNtMThiaS01a2JNN2x3WDdrZnN3SWxM?oc=5",
-   "date": "Sat, 28 Nov 2026 06:21:14 GMT",
-   "vu_le": "2026-11-28T07:40:34.989072+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYzJ1aFdoTmJMblVXMF9fR3pMaXBqbjBzMkFmNTVuMTFzcnlhaGpQRk1VdVRtQXQ4djVsWGxOMTVMTFBiR3U4dV8tZ3NQN19xbmE1Tlczb1pJOWNOZmY1dVI5Z3ZNejhqOUtTcEVUdjRqbzY3NVVPU0VxWUJSekwzOXVJdDdoX3NtWDBF0gGQAUFVX3lxTE5IV1ZJamZyaVZDR2lTREJiQkt4N0tfMnlIUUNVclBDUG9BUmZLTmtpWXB3NUtRVjRzSlRZRmVOQjBiamtUNEU3eWY1WW1kSms2S2tvbzREcEJnMFlTMEIwUnFCTExUU0tYXzMzZnpNN3lSeWxWc29jRG9XcXVGeE5tT2pDaFBadXRCSWhiMnFZaA?oc=5",
-   "date": "Sat, 28 Nov 2026 06:00:01 GMT",
-   "vu_le": "2026-11-28T07:30:36.609106+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "5 Growth Stocks with a Competitive Advantage to Watch Before 2027 - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR0hLcFBiM0drdm54SExZUDdPeHFSZU1lVV9uSXZhS3dCRWNBT0t3emhWX2paQU5BaXJWSkJrTVBxbUc5eWNZTi1FVi1FbkNneUh4cVpycWtSS21fU1lNOTdaMjU0WTJNdVVJTmc1UVU4VnpYdFpTZm9pNEc1MG1yYUNyMDNEVjhoeGtNT1BIcmZpWlV3S3NsMEdabDZFR2dhMzdDZDIwV05HNE1TTXBVR210X3NrNF9vUW9LYnBKMklmSXBhRmNfWU9VR1ZSSEJX?oc=5",
-   "date": "Sat, 28 Nov 2026 00:30:00 GMT",
-   "vu_le": "2026-11-28T07:30:36.609106+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why Defence Stocks Are Rising Today - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblYyRkpkdnRZNTBOXy13US1WTHo5RlQ0S2Z6dWhneVAxeG80bjkya1laLXVxanpJSFpGaXJURFZxb0htRkg1bjNnM0x2Y3NacV9fUnFBMjJ5VS1RX1ZKSGM2M2g5cVFCdHluWW9vNjFPcHZ1TTZ1Qm9wMHQ5aHoxcTJsbHAwQ3Y1QU1mbGNGZkg5LXBoSGY1NWJHNkFQbmRBRkp4eF9mZGc?oc=5",
-   "date": "Fri, 27 Nov 2026 10:06:58 GMT",
-   "vu_le": "2026-11-28T07:30:36.609106+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Michaël van de Poppe Says Bitcoin Could Hit $100,000 In First Quarter Of 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRWFrcWd1Zm1OazN4V3RJSDBQcDVKNUROTVBncnVKUWlxSXBHX1VIcGxwYjRmc0hsMkpVeXZaREZfd215d0pmMUowVnZqT0hIWWZZQWtET1hpSE4weGFXU3ltX0lFTWtzNlp1UEE3UWNGTHY1aXMtQ3BqOGY2Vy1zeXo1Ulp0eFAyT3pBODYtTG4?oc=5",
-   "date": "Sat, 28 Nov 2026 07:03:00 GMT",
-   "vu_le": "2026-11-28T07:30:36.609106+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bourse : qui a acheté Anthropic le jour de son introduction, et qui a tenu ? - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM3BrZkNObjg5TVVoT1ZlYVRwcXdjOWx3X1JwQThLVThvazhIM0hJSlBHS2dWc2VGa1RpakpiMk1Dc1R1THhIQWF4MDN1Sy1nZFNEaDY4dkhDODF4a01mWHlKRlNhNWxTX3VWd3NLdjEyaW15TjhsQktXelQ4SlB6WDk3azNaeFIwMjJTeXVFcVAzdGxvVGwxYkw1M0pkdlZqX2FNUlZoWXpiQ2xvVURkNGVSa3U1R2RsR25pbW54OVktUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 07:15:11 GMT",
-   "vu_le": "2026-11-28T07:20:36.364155+00:00"
   }
  ],
  "erreurs": []
