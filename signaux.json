@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T20:50:36.570851+00:00",
+ "mis_a_jour": "2026-11-28T21:00:34.980380+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54234.08,
+   "prix": 54227.75,
    "devise": "EUR",
-   "jour_pct": -0.91,
-   "mois_pct": -25.56,
-   "volume": 87.1224632,
+   "jour_pct": -0.93,
+   "mois_pct": -25.57,
+   "volume": 87.34458244,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's IPO Is Big, but Its Index Footprint Starts Small - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTZ0TzJvd0NsYk9zRlVtV2ZJcUtFMnV1cWxiZUp3bEVKazZnVU5tbE80Umc4WEZqMmxtVlJIX2g0czNtZmZDRU80Y1ZpTkdhYVVLRmxfYTRQVnAzbEhiNk1vUFFnejNFc1lBX0hHQzJPNGs3VnR3Mm9rMTB4anUzT2ZfYjhITlN4MXc5YkhQemc?oc=5",
+   "date": "Sat, 28 Nov 2026 15:45:00 GMT",
+   "vu_le": "2026-11-28T21:00:34.980380+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nasdaq 100 Futures Surge 2.5% as Thanksgiving Rally Lifts S&P 500 Above 7,300 - Tekedia",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQU5lMVVydVg5aTF3Z1hJWUtNT184WmQwcHVGcG5tWlRzRG1rMXY3dWJ3OXdDQUEtOVlxbUx2akgyeUlEZERDTy12RkxtYzYzLWZrWFdNZWlzRTlRd3RPaDl5OFJza0FwS2tlZHJVQUV3bHFlckZ2M3hrc3dCR3dFa05JczFwcy1lU1M3VDlPZEN4YkFyWmQycFlGUVgzdUVE?oc=5",
+   "date": "Sat, 28 Nov 2026 05:08:06 GMT",
+   "vu_le": "2026-11-28T21:00:34.980380+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "AI stocks bounce back: Nvidia, Micron and Sandisk lead stock market rebound - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSzU0RHN3aklYOHloWjVqWmhWX0Q1T2swSEg1R1hEWERVMnhlZTF2LTl4RlRXeGhqaVZGY2FaVWlkc3ltUm83Z1hGTjMwYU5GakVTVDFNeTJwcHMwRzdCWkV1TU9reXJPSWVWWDQxcTI5bjljSnpXVDNrUGRYTVJJdFRCdVIyU3Iwd2s2THNYbTJNbDktY1N5dDVPbWQxWkxEZmxlcHNEUG8tNldNeF9jRHFNOGs1R3Azek1FNGRFZlpTblc4ZTVTeDBuRXJhU0tnd19N0gHaAUFVX3lxTE4zdXpFUjRJRmZtWmo4bW1TWF9KTnNzN0hueW9LWElreW5naDVpVGc5MHVBTDduMUlJdWltNHhOWF9KRV95ajJjRTFJcEkwNExfVXQ3UlBFaDJ6NGx3c0NRUjU2Rm9vQmN3TmYzdnEtdlZJZUVmbmhXWFZBWmd1emYxZ0hnRUhjWndUWEhLd3RCZVU3WUJDS0tzWGVmZ2k2Z1VRdzZQRldhcWN6dEdjbklHaG9rUGg0ekQ5V1ZYekdPaVhJdU43c3JlVVo2YWFKR0x4MjNtMU9ZSTlB?oc=5",
+   "date": "Sat, 28 Nov 2026 02:12:43 GMT",
+   "vu_le": "2026-11-28T21:00:34.980380+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Taux de change du dollar américain aujourd'hui (28 novembre) : Le dollar américain maintient sa tendance haussière. - Vietnam.vn",
@@ -6432,27 +6453,6 @@
    "titre": "Anthropic IPO, shareholder rights and board control - Longbridge",
    "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GSmpwZ1NEakNIZVlPbjlwX3Vxd1RVRjdlRks0Z0pCUkR2S2tQRjNBRnNFRWJmMkRfemp2RHdXVnFTU2VTN2NLNFhWRDhtOE5TcjNRRXFtOGZOdFBYZUpobUh3?oc=5",
    "date": "Sat, 28 Nov 2026 11:27:47 GMT",
-   "vu_le": "2026-11-28T11:30:35.976727+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - Spectrum News",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc1pmOWlDa0VFQkU4RGhSUzhzdmZFeDlzRTVFOXpzMUpEWG5mdXZ1R1htQmQ3SmRwaThnaVZqaTlKUlhkZkpFX05DVm9VQWFweTNuQV83cEd0ZDlwOW9VTFhoV0o1WS1Zc0NKREdfYzhiaXQxcU15TUZwSl9TWVZTTjVXc3lieXJkY1NRWmhaLXNmTjJ1Y01kX18ycVRZWEdBX0p4YmFhWUxPTjcwSmc?oc=5",
-   "date": "Fri, 27 Nov 2026 18:59:00 GMT",
-   "vu_le": "2026-11-28T11:30:35.976727+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stock selloffs trigger a new kind of dollar bounce - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRktLREJBLW80d2FNTk5BYW5JUUMyRVhlZktOeHhqMS1BZE9hV1BDYndCb2xiclhJLVQ2MDhjWlQtNVRhUHZoRWIxOXVGS1V6aVo1TEtXa0RaUWR0anlvVXFMSFB0WDNaQTlwa0NROFF5MFNLcUVUZ2g3YjZTSXhYdndJZWJmOElrMUNYT1ZGSF9uSVFYZHBESnRYVld5dXNX?oc=5",
-   "date": "Fri, 27 Nov 2026 13:16:50 GMT",
-   "vu_le": "2026-11-28T11:30:35.976727+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street bounces back as AI stocks rally after Thanksgiving break - Business Post",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSm83aENDVF9SX0Y1ZTI0OWJwQjZTdHR6T0YxdWpzNmlGWlllcEVzeDdfOVV2X0FaMGNUdWltNlVUZkpYeExGRHdPVGJ0M0dHVjVENXVBWU9BNXRBZVNtUmdEcDVBOVJvd2JORFNOczV4cHk0LWdSX1VROS0zZ1BHU3BZbGxueWNaRnE5OXRSMUlpclpJWFVCQjA0dlVQYm1lMzdmc3JDNmI?oc=5",
-   "date": "Fri, 27 Nov 2026 19:00:37 GMT",
    "vu_le": "2026-11-28T11:30:35.976727+00:00"
   }
  ],
