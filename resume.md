@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54502.11 EUR, jour -0.42 %, mois -25.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54503.94 EUR, jour -0.42 %, mois -25.19 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -226,8 +226,8 @@ POSITIONS ET INDICES :
 - IX Knowledge Incorporated (TSE:9753, secteur Commercial Services) jour 0.9 %, mois -5.09 %, prix 1342 JPY, capi 12727808559, PER 7.4, volume x8.8 la normale
 
 ÉCRAN Inde : plus fortes hausses :
-- Solarworld Energy Solutions Limited (NSE:SOLARWORLD, secteur Industrial Services) jour 20.0 %, mois 10.5 %, prix 121.56 INR, capi 10535061261, PER 9.4, volume x39.13 la normale
 - Goyal Aluminiums Limited (NSE:GOYALALUM, secteur Distribution Services) jour 20.0 %, mois 23.43 %, prix 6.9 INR, capi 1001984170, PER 28.6, volume x17.7 la normale
+- Solarworld Energy Solutions Limited (NSE:SOLARWORLD, secteur Industrial Services) jour 20.0 %, mois 10.5 %, prix 121.56 INR, capi 10535061261, PER 9.4, volume x39.13 la normale
 - Goyal Aluminiums Limited (BSE:GOYALALUM, secteur Distribution Services) jour 20 %, mois 26.49 %, prix 7.02 INR, capi 1001984170, PER 29.1, volume x52.33 la normale
 - Waaree Renewable Technologies Ltd (NSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 23.4 %, prix 825.7 INR, capi 86154609956, PER 18.5, volume x233.67 la normale
 - Waaree Renewable Technologies Ltd (BSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 22.52 %, prix 825.4 INR, capi 86154609956, PER 18.5, volume x128.17 la normale
@@ -286,16 +286,16 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour 0.26 %, mois -1.95 %, prix 19.1 USD, capi 338593252758, PER 4.6, volume x0.77 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,21 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Wall Street s'offre sa meilleure semaine de Thanksgiving depuis 2008 - Boursorama
+- [Marchés mondiaux] Bitcoin Slips Below $60,000 As Wall Street Rally Fails To Lift Crypto - Forbes Middle East
+- [Bourse de Paris et Europe] actualites SAFRN 138.TCIOPENS (4Y31S) - Turbo | DE000SQ4P183 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
+- [Bourse de Paris et Europe] actualites DANON47.45TCIOPENS (18W9S) - Turbo | DE000SQ1W4V3 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
+- [Bourse de Paris et Europe] actualites LVMH 349.9TCIOPENS (3H55Z) - Turbo | DE000CJ8ZZF2 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
+- [Bourse de Paris et Europe] actualites AIRLQ94.53TCIOPENS (7K11S) - Turbo | DE000SB0HN76 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
+- [Bourse de Paris et Europe] La Bourse de Paris termine la semaine dans le vert - Boursorama
+- [Banques centrales et taux] Le dollar canadien soutenu par les anticipations de hausse des taux de la Banque du Canada, les chiffres de l’emploi en ligne de mire - www.tmgm.com
+- [Banques centrales et taux] L’or résiste à la flambée du dollar américain et des rendements des bons du Trésor, les haussiers visant 3 700 $ - www.tmgm.com
+- [Chine et Asie] Chinese Stocks To Keep An Eye On - November 28th - MarketBeat
+- [Intelligence artificielle] Gene Munster Admits Focusing On AI Fundamentals Was A Mistake, But Believes Investors Buying NVDA Stock Now Could Be Rewarded - TradingView
+- [Rachats et fusions] European commission approves Lavazza’s full acquisition of IVS Group - Food Business Middle East & Africa
+- [Petites valeurs en croissance] HubSpot (HUBS) Stock Looks Undervalued On Its 72% Five Year Slump - Simply Wall St
+- [Défense, énergie, matières premières] Defense Stocks To Follow Now - November 28th - MarketBeat
+- [Défense, énergie, matières premières] Top Applied Aerospace & Defense (AADX) Competitors 2026 - MarketBeat
 - [Anthropic (FR)] Wall Street termine en hausse alors que les valeurs de l'IA, qui avaient été malmenées, se redressent au cours - Boursorama
 - [Anthropic (FR)] Wall Street clôture en hausse une semaine particulièrement nerveuse - Le Figaro
 - [Anthropic (FR)] Des amateurs dénichent des exoplanètes et des planètes naines grâce à Claude - Génération NT
@@ -445,20 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] GoPro stock: Revised proxy advances Starman Optical merger vote - ad-hoc-news.de
 - [Pays émergents] Where to make money even as a tech sell-off grips markets - The Telegraph
 - [Pays émergents] JCI Rallies 3.73% as MSCI Reform Hopes Lift Indonesia Stocks - Jakarta Globe
-- [Crypto] Crypto Outlook: Is Uncertainty Still Holding Back the Market? - FOREX.com
-- [Crypto] Crypto exchange Bybit declines to publish full report into $1.4 billion hack - CoinDesk
-- [Marchés mondiaux] Crypto Market Today, Nov. 27: Bitcoin Falls Below $60,000 as Crypto Markets Struggle Despite Wall Street's Biggest Rally in Over a Year - The Globe and Mail
-- [Marchés mondiaux] Wall Street’s Great Escape: 3 Rescue Squads Fuel a Thanksgiving Rally - Investing.com UK
-- [Chine et Asie] Hong Kong top 50 Today — PRIMEXBT:HKHSI Index Chart - TradingView
-- [Défense, énergie, matières premières] S&P 500 Investors Make Surprising Shift as Tech Stocks Sink - Yahoo Finance
-- [Banques centrales et taux] États-Unis : les salaires repartent à la hausse, le spectre d'une inflation durable inquiète les marchés - FranceTransactions.com
-- [Rachats et fusions] Gareth Bale Sevilla Takeover: €150 Million Bid Falls Short As Former Real Madrid Star Seeks Investors | Report - The Sunday Guardian
-- [Petites valeurs en croissance] Insiders of Compass Diversified Getting Good Value On Their US$2.60m Investment - Simply Wall St
-- [Crypto] Could Bitcoin Reach Brian Armstrong’s $400,000 Target by 2030? - Yahoo Finance
-- [Crypto] Crypto Market Today, Nov. 27: Bitcoin Falls Below $60,000 as Crypto Markets Struggle Despite Wall Street's Biggest Rally in Over a Year - Yahoo Finance
-- [Anthropic] Anthropic's Dario and Daniela Amodei may have just made a $560 million misstep - Yahoo Finance
-- [Banques centrales et taux] BCE – Pablo Hernández de Cos en passe de monter à bord - News Asset Pro
-- [Chine et Asie] Automakers showcase smarter EV technology at Guangzhou auto show - Chosunbiz
-- [Petites valeurs en croissance] Interpump Group (BIT:IP) Stock Trades At A Premium To Cash Flow - Yahoo Finance
-
-Sources indisponibles ce passage : 14 (exemple : actu Anthropic: HTTP Error 503: Service Unavailable)
