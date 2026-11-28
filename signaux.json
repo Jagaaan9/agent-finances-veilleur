@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T23:00:36.292588+00:00",
+ "mis_a_jour": "2026-11-28T23:10:34.910890+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54328.46,
+   "prix": 54319.43,
    "devise": "EUR",
-   "jour_pct": -0.74,
-   "mois_pct": -25.43,
-   "volume": 90.66988102,
+   "jour_pct": -0.76,
+   "mois_pct": -25.44,
+   "volume": 90.71163044,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3409,6 +3395,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Decline Threatens Silicon Valley Startups - Demokratis.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRczRJcDQ3VTZtRzB2eHVjU0FJN0ZLN3dsRWtXVXRDOGZWVFhHX2pVODU5YnFYWm9JbnFpRi1JTTUwWlhVQ0cxdVZHZzdpM3ppWWVyS2d5VGpVYTJLOEUtOTZCbzN1UUk4TVNuN3lPdTlYaE44?oc=5",
+   "date": "Fri, 27 Nov 2026 23:41:00 GMT",
+   "vu_le": "2026-11-28T23:10:34.910890+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Revue mensuelle des marchés : bilan de novembre et perspectives pour décembre - VT Markets",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeEpFNUJfNEdmOU5PZTg0WHlSazdoN0xkbDlaQl9XMmhLcGtOMzZQMXBrYlZ0d3E0bUZvY3QyeEdpTkluZUM4VWlMOGNTS3ljT242UnprakZqckhibHNSYV83dFZON1lWMWxWb05EV3Q2UTg1OFFOSXBMS0N4SWl5Sk53bHd5Yms5b1Z5eDR5ZXZaMGdCdUtlS2g1RC1USzhWNmloOTV6bmI1UjA?oc=5",
+   "date": "Sat, 28 Nov 2026 05:59:52 GMT",
+   "vu_le": "2026-11-28T23:10:34.910890+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "MTN eyes all of Telkom, but don’t call it a deal yet - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xY2QtckFkOFRTSjNxTG8ybER5RUdLUml2UzVWeHp0Ylp5dkNCSzQ0ZUdsVk90S0FjMkV5WXEySWllclA1cXNwR2w3UnB2ZWR3Tnc?oc=5",
+   "date": "Sat, 28 Nov 2026 23:09:08 GMT",
+   "vu_le": "2026-11-28T23:10:34.910890+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "S&P 500 Has Best Week Since April 2025 On AI Rally: Markets Wrap - NDTV Profit",
@@ -6433,27 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVJWUFpoU1lqclpxc1QweWo3RHJuelZrNl82bEFoZzJ6dWtqMDAwa1BBOHUxcHFkbkRZNF9CVnp6WjNJSHp2azd3Q0lIZU9SZ3hEcWF0bFFrbFRTYm1ONmgwWEtQT2V6WFRZdnhuVVYwbWU1TG42eWxJU3FaR3Jqb1p4T0JLaElxQWRrN3FubHBRa0xUaEZYLQ?oc=5",
    "date": "Sat, 28 Nov 2026 12:12:55 GMT",
    "vu_le": "2026-11-28T13:40:36.760900+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Donald Trump’s Crypto Empire Is Suddenly Crashing Down—Adding To Bitcoin Price Crash Panic - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkQ2bFBwRmw5eHpGWEJVZXR6VWlTR0pRZkxLM3VrRm9kMTVBMFVJVGRlWnJQNXJzYnBrcjV1VW9RelFvUk1BSVJtY3NqNEU0ckpOU2MtMnFGWHB0WmNVaWJudVYtM2tkODhkTnZDelR1b3lGVFJrY1g4Ny1DQnBEaDNrTHVycHR3TUNDRndIYV9mOWIxWHdXd0hZZVA1bFBMQkwxZ3J3V2pKWUNoWjB2UFM4QmQtMUlaNWUxaVhlQThMbGFCcTBnM1V0YjloZmE0QTdaMFk5S284ZGFDZlE?oc=5",
-   "date": "Sat, 28 Nov 2026 13:23:36 GMT",
-   "vu_le": "2026-11-28T13:40:36.760900+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Could Bitcoin Reach Brian Armstrong’s $400,000 Target by 2030? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc1ZlVGsxQWpOVDJrcmZkTVpFcElNQkp5d05RdUE0U0lhNUV5a0FQY3d2bmluWndmZzZTc0J1Z05hSXpFT1Nnb2NzdjBfS05JZ2NiaHBUZE1Bak9xaWg0a19zQ3UwYzhWdDdMTDZ5MWU1a3RhS2c1dXV1NWg0N2FyUTJYWG4xWkszWUU4T3RNYWtTM3hFNlJETXJ2djNHV1FVbFRGX1BKbl9lZFROd2RXcTF2NkpfUDNU?oc=5",
-   "date": "Sat, 28 Nov 2026 13:27:00 GMT",
-   "vu_le": "2026-11-28T13:40:36.760900+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours de l'or aujourd'hui, 28 novembre : Ils ont enregistré leur premier gain hebdomadaire en trois semaines malgré la pression de la Fed. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWl9Cdk1zR21GaldfVTlMekdJNFZoMHBFNFpQQ0x2aUdXcTFSbWFmLS1yUDNsYm9YMTVhdGdXTmQ3djBxYUZMV2dMRllJNnFxblY4N0pxbXZIQWxaUElqYzZjMTFudENwSVd1SkM4Uk5RME04aUg2T1hFeVBETms0RTFRT0FNWFNCdEprSjJqTjVvOWt3cXRGbEM5VHhVMDlLYW85YkJGdkVhYldSZlZpMTlvaw?oc=5",
-   "date": "Sat, 28 Nov 2026 00:31:13 GMT",
-   "vu_le": "2026-11-28T13:30:35.202294+00:00"
   }
  ],
  "erreurs": []
