@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T20:40:35.734209+00:00",
+ "mis_a_jour": "2026-11-28T20:47:08.499232+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54217.64,
+   "prix": 54204.53,
    "devise": "EUR",
-   "jour_pct": -0.94,
-   "mois_pct": -25.58,
-   "volume": 87.05997931,
+   "jour_pct": -0.97,
+   "mois_pct": -25.6,
+   "volume": 87.10798442,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3399,20 +3385,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui (28 novembre) : Le dollar américain maintient sa tendance haussière. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lMC1RRzRrS2lNV2RNNDkwNWlIb25SdXRPU1c0ZFBUWnFDUjRVNjFYU2JqNG9wRjU1MDlVZ1BWZDVEVUFUcmFTUVVHOEk0dW00OFVaUndVZFktMEFYMnBwNzBmWHJDWUNsZjl3eWFWTjh2U1M4dFZ4enRYOA?oc=5",
+   "date": "Sat, 28 Nov 2026 00:07:17 GMT",
+   "vu_le": "2026-11-28T20:47:08.499232+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Can patriotism fix Indonesia’s underlying problems? - The Jakarta Post",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1JfVWlrYVdsa1JKS1BRVl9vRHdVb21kV203NE0wNXJmRkdBWnhULXI0a1o3MmpybTlKOXFLYkw0OWdOMGp0b2ZWTXZPTkNybEJTOURhcWNGbTA0Q3ItT1pYaUNKSkI4Ylc1S0VKOVhJdEY1X3BoVnYyaWxPemFjQUplV05iZEFXUUNKS0tmYjBqVERsWU1LMFNOcGhSU0ZB?oc=5",
+   "date": "Sat, 28 Nov 2026 09:33:45 GMT",
+   "vu_le": "2026-11-28T20:47:08.499232+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defense Stocks With Record Backlogs as Military Stockpiles Grow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY0hoQml4MkNHOEw4RzdFazhfXzlwdDNuYW0wN2dTSVlLRGM3VkdjOGFTRHhvUkc1VkVadjc4YTl2QzVzb05uSkp1bkpLVTFZUnlSOHZXcTNueTlVZlh2d1J2MEJXYWxvZjZDN20zR25qT3o2RkdJcE4ySWxxN0szMl9EMFU3OEVwdkhtaW5HYVF0clpMZ1U3aE9idndpOUFtMUV5WW1ua1RTZFQ2bmNPVFFMbVdwV2VuT0tMRjFrRWxCeHpHNjd3a0l1LTdpaDRKNzJUMmZPaTVkZ9IB3wFBVV95cUxPV0FNWV83Z0dtY0Rvc2tGRC14ZUR4cWw5S1FTTXFwZGNWUkZmS29FYjVZRThRaUxSakE4MnI5ZE04cnh6MzdBY2o0TkptX0tVdXV2WEhwaHFCQWJXZ3FHNHR3Tk1scXp4eUpCTDBvTXdfT0dFSG5ObjRaQ3YzRlczRjRaaG5kTlNlZFQyc0phblhRcWljdkVtcEhUbzlUTUNGS0VjSEI0UzFjSW5jSXRtS0NGQkk5VHF1SjRKeXNzc0UxNlF2RHJZVk9ZN2ZvZW9UclItdXVEWTVDY1Bmb2hn?oc=5",
+   "date": "Sat, 28 Nov 2026 17:12:32 GMT",
+   "vu_le": "2026-11-28T20:47:08.499232+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Exosens (EXENS.PA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2QS1kaUJJVk1zMF9jUEV5bVRZNnhFSVRoUm50U2tjRzIyTDZkVTFHR001UVRMcm5qRmY3cW55MzFXMlVjWWxYLXJvZEptaWdRVjFXdE1faw?oc=5",
+   "date": "Sat, 28 Nov 2026 02:30:11 GMT",
+   "vu_le": "2026-11-28T20:47:08.499232+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Here's Why Anthropic Stock Rallied on Friday -- and Why W... - London School of Business and Research (LSBR)",
@@ -6425,34 +6453,6 @@
    "titre": "Wall Street bounces back as AI stocks rally after Thanksgiving break - Business Post",
    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSm83aENDVF9SX0Y1ZTI0OWJwQjZTdHR6T0YxdWpzNmlGWlllcEVzeDdfOVV2X0FaMGNUdWltNlVUZkpYeExGRHdPVGJ0M0dHVjVENXVBWU9BNXRBZVNtUmdEcDVBOVJvd2JORFNOczV4cHk0LWdSX1VROS0zZ1BHU3BZbGxueWNaRnE5OXRSMUlpclpJWFVCQjA0dlVQYm1lMzdmc3JDNmI?oc=5",
    "date": "Fri, 27 Nov 2026 19:00:37 GMT",
-   "vu_le": "2026-11-28T11:30:35.976727+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Ce que dit le casting de la nouvelle BCE de sa future politique monétaire - Atlantico",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQelZFU0M0Wjg2UHhoTE4yeUNfSTYwYl8wUDhUTFdMb0w0YVpaSzE5Z09LdnJ6MnRZZENCUEszcjI4QzhCdS1LcDVOSjg2d1lXbUE1RHhza2xUREhaOGhxMllvLXo5SFZUejY3TEVlc2NVd19QNzBOVEdxMGR3QXAyYlI4WW92WlZwU2VQMF95T2l2ZXE5MkNib0paWUk5YTAxOHN5OU9wNS15YXpuazJOQlh1MEYyQ3JzUnc?oc=5",
-   "date": "Sat, 28 Nov 2026 11:05:43 GMT",
-   "vu_le": "2026-11-28T11:30:35.976727+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "'Big Short' Investor Michael Burry Thinks This Chinese Stock Is Worth About 60% More Than Its Price. Should You Buy? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPQTJFWWgxb3c1a0wxc3d2NGVFa2h6eGQycTUwS1VSSkhwM0dUcmtaSGFKcERPTU9yWFNGRHpuLTltN3hCNllNSzN3T19OTVRtTjdtZHlYaTZSdGEta1pJc1ZfLUMycmEyaHkzV0tPRDNLSzBrVjMwb3lFc2IwTnlkQXFWUThDRGRwM200ZE1CUFZvVHd1dXh0amdfUFdXdmt6TnJFNEx3OFl3cFQ5TjhfZUVPODc5TFU1UHNfZFE3ZXdSQkZyS1JSUlo4Z25QOFlDZGR2dXg5SkdVbmZndTRwN2lzTk03XzMzTEp6b2hORzhWTFhwUF9nalNXZ29Eb0twWWFQUUFLWnFpSFVIU0hsbEJCUWNtaDB0aGNwYlkycW0wUQ?oc=5",
-   "date": "Fri, 27 Nov 2026 19:17:17 GMT",
-   "vu_le": "2026-11-28T11:30:35.976727+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Dollar Climbs to Six-month High as Funding Costs Jump - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlZsdU1LQm1lWkxtMklMVFczY1NReEpuU21tXzdIWXN2b1czbDN1TXZJYTU1WXhYbkFObHM0d0dFV3hILVNwTTgxUjRUSm9KemxhUEJwMVIzTHZUcTBqVzU1cHNBUHhiR2hoOE4wUVlrb2tqZFk0MGNSWXd5ZGRyc1JPVXVfd015ck4zZUFzMTRZdw?oc=5",
-   "date": "Fri, 27 Nov 2026 13:30:00 GMT",
-   "vu_le": "2026-11-28T11:30:35.976727+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Can TTM Technologies $2B Defense Backlog Drive Sustainable Growth Ahead? - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSm5Uc2Y1amJ3dTRBQnItTkphX0JySmJoUE45bXZsQmlrVzkyaV8zaHdzR3dYMG40TDhaWXhWSHMyRkd1Y2ZJbG01RnlCTEhrbFV0blBrbXlFVGxLbF9pR0IzWDA1RTVpRW9Fc2ZWZnhvWm4tWUYtUll0eUpCZm4yTzZXZG1UNHd2cWpabw?oc=5",
-   "date": "Fri, 27 Nov 2026 16:12:00 GMT",
    "vu_le": "2026-11-28T11:30:35.976727+00:00"
   }
  ],
