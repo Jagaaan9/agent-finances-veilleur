@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T17:30:34.782495+00:00",
+ "mis_a_jour": "2026-11-28T17:40:35.310531+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54404.01,
+   "prix": 54394.55,
    "devise": "EUR",
-   "jour_pct": -0.6,
-   "mois_pct": -25.32,
-   "volume": 78.89079957,
+   "jour_pct": -0.62,
+   "mois_pct": -25.34,
+   "volume": 79.37194971,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3395,6 +3381,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,14 +3413,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDhNbGhqbnE3Q1NsejRMaFhmbHkyYWZwdnc3c0hTRU9EWmg1NUJ2Rl9tcmE3Z3JlLWFWd09KXzRkTzhnWVVfaXM2djJOY05TX0VlUjg3NzBSOUU5UjRhNTZMdjFVZjlKMTZuOUdhaGxZS1ljUGVaX1dSbHQ4ZmtyNnVkUWJQS184UTEycEJ1ck9iUzBxREQyNTZJVGdnZ1ZnNHJLNTJn?oc=5",
+   "date": "Sat, 28 Nov 2026 17:33:00 GMT",
+   "vu_le": "2026-11-28T17:40:35.310531+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris termine la semaine dans le vert - France 24",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQjBycEo1eTBVdTdVSm40MlI3Ni11NkozRjRzQU1nWl90WFRmVl9xZWg5MHJXalBBc1dOU1Yyc0xzQ3QyOWg4LTdKLW1VUHd1YXNQREpySGJybDBxWkFKbldVVXFzMEVLTXFvdUZiWmxhZ09rbGpGZ3ZhbGlNYU84OU5xanY4YV9UOUk5akVNVHBoc3c0aGdoeVk5TnRUNVlFQVhpbllB?oc=5",
+   "date": "Fri, 27 Nov 2026 18:01:30 GMT",
+   "vu_le": "2026-11-28T17:40:35.310531+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Wall Street : les hedge funds réduisent le risque et réorientent leurs paris sur l’IA - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdXJTa2hodE5Kam9uTmhJdGQ0S2s4dUJXTDlwdmd5RDRFMVE4Z2N4NWgtVXJWYzVNczRwTWZVNDlrWmdoZ1hlY01lWnRjV1FaZ1JER0ZmSjFTUXo1eXBmZjJQTldSLWVoaWxzT21yVGhyMFZjMHlyTElKVkVIdVRtSzh6bjk4cDNuSW1GLWtxTjFzd1l2LXVJdl9nZHJTTUtvc0QwYW1pUnVNYU1YV2hSeUFmYU5vSkduZEFlN0JCRXczOWh3OGNDVXlGaW4zWmJIaXF2TA?oc=5",
+   "date": "Fri, 27 Nov 2026 17:43:00 GMT",
+   "vu_le": "2026-11-28T17:40:35.310531+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Quantum leap: computing’s next frontier takes shape - Taipei Times",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LZGhyT2djUXc1MUVNcUhRQkNJekd1TG9KcUt2aFljdWp5ZVNmRk9HWUFRaXJ5M0JDb0RQVXVJeDlUbFRGNWloM281Z1FVS3hueEFGVEpVaWpiTXhGRldaOFpodjJULXdyOUFVbGVrcUhfclJhR1E?oc=5",
+   "date": "Sat, 28 Nov 2026 16:00:00 GMT",
+   "vu_le": "2026-11-28T17:40:35.310531+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Univest Financial (UVSP) Stock Could Be 25% Undervalued As Excess Returns Hold - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbEVkc3lVckxmNGVmbDZBaURNVGlpeG5ELUhhZGVVMHBScFJBaGlrb1pia1RGZ0NQVlFNUVAyWkwtOVEyS1pFTnhTVzJ0cDFWdFpmZ2ZFZXM0SFB2WjBENTE1OGkwN1REVUVfeVB0ZDJBV2h5VmxGUlU1aUcxTUZFMnRXNElxZ0w5Z2lCcHJ0WG4yUmtuVV9CUFZreWJabUZH?oc=5",
+   "date": "Sat, 28 Nov 2026 17:08:23 GMT",
+   "vu_le": "2026-11-28T17:40:35.310531+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "CRH (CRH) Stock May Be 27% Undervalued Following Arcosa Deal - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUN6SHdCTFd0aEE0T1VLU0NRNjRJYnFBQmItVy1MN0FrNlZubzh6WGpZUl9zWVNJSF8zdDQzcFZteUJCYzJFODR2N0VJTE9EX09fdnUxd0hqTEV6cjFXTk5DZ2JFSmlzY0JWeUJFS3U5eEZycy1vU09rcktxb0lOWWRLMktDWnVnTGtsWUx3?oc=5",
+   "date": "Sat, 28 Nov 2026 14:06:27 GMT",
+   "vu_le": "2026-11-28T17:40:35.310531+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Our Pick Of The Best Drone Defense Stocks In November 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRlpzUmRIa1hhbkRpSERNb29wa1JGZWZlMFA1WUpUa0diaWw4emJiNzJnV3pPQVViblFTcFBiU21QcFRTZFRsMktXeVV3OEhsQlFmT0htU1pOOHpnTmkwMUtlejJqbGNhZ0EwcFEzbFZ6MGp0Y1l2eDQycjNqZHoyOUk5OTdpOTBWYl82VENUTDRmcDlVTnJXNWZpZw?oc=5",
+   "date": "Sat, 28 Nov 2026 17:09:58 GMT",
+   "vu_le": "2026-11-28T17:40:35.310531+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Is Uncertainty Still Holding Back the Market? - StoneX",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXBkdERDZ25la1lzdnhXRVJ1djNReGhBa0lIbmltU3p0eG5oQXNTWFl0UUdCTW1rcXljbFlMV2xJWEVOS2l2V2hUcU5lNlp3ZFRkTkZhbXFZQlVidVJPd2RObnJxY01GTEZUWFVlOFlLMmZpQ3VsMVNtSnRLR3F5aTVXMTg3ZkdMakZjLXNLUXZiZ0lKMndGRjhWVldYSVVlVmY1cnlyOFBENWM?oc=5",
+   "date": "Sat, 28 Nov 2026 16:29:48 GMT",
+   "vu_le": "2026-11-28T17:40:35.310531+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Salesforce Crypto Investments: What Crypto Investors Should Know Before December 2 Earnings - Coinpedia",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdVlYdmhXdEZHSGxrOUR5Wl81WGRHV3Jac0FrT2U1QjhTbnFaSU12eWVPMzFpQkxRWVdsclBTSUFtWlgyYWRLS1BmeFlLRDZqZFZZelo2RDMyX21YR1JWZGxUUXhiRW40VHVkUWtiS0Z3Z1dEdFhXWmk5bnNRdXZiWGM3QmR1VWRnaVZPZmRwQmdjakg5WDRUYmZnODdBam9sMHZnV0xpR3FOSjJvTXY5WEE0eVMwc2pNZkHSAb8BQVVfeXFMT3NIZHpXN1hOU3NxR1k3SE04dWFwUWNfMDd1a3hqbVg3WkpxWFlGdHNnU01ObVdHRURnb01fNVZrQUt5Y3QyOHJwT012VTFLSmwwVmtUUkZiaXRCTS0yLUNaeUVDN3VjR0V1NV9wSWhPOTBQbXNOaE1uYkdmOXBfZ3NrYTZjTE5KQ2E3Mk1vZzRWeVEtWHJfb1IyR0oxZUxpOHJtYlRqbXRXQWx4cUFXYzQtRWRLYzVYTVhvQ0pYVkE?oc=5",
+   "date": "Sat, 28 Nov 2026 17:15:50 GMT",
+   "vu_le": "2026-11-28T17:40:35.310531+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "S&P 500 - Les actions en vue vendredi: Sandisk, Coherent, Lumentum, Nvidia, Marvell, Super Micro, Altria - ABC Bourse",
@@ -6391,69 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zWE1MMVhoQnR1WmlkZ1NiVF8yVUQzNEJ5Y05sM1NXQzFCZVA0QVA3WlV3cHA5NG0xRkFKaWl4VlR1bHNOdWNLNWk0aXRYS0oyM2NhRXg4VGtVN05ncHJaR0owclNObk5Xa1VCVmk3QkVKTE96d0dja2tB?oc=5",
    "date": "Fri, 27 Nov 2026 22:50:00 GMT",
    "vu_le": "2026-11-28T06:00:40.611876+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "GOOGL Stock Price Today: Alphabet Closes at $274.96 - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdlRoOS10MTBLT25jaGREdG0xVDRodE5FRi1zX1RJZlBRYy1wRU5RVng3eVloWnRKbDVpWlV2UnREMFo4Z2VMQmJIU2FJNjU1MVRyZDQwQXhRVnk3LUVlYlBnV0lFV3hlc3ZTQTFBc1puVFJPZl83Tk9iWGtiT3BqemJWMnd3Vy1zakN0SnNMRFBOdGJSOFQxRG53?oc=5",
-   "date": "Sat, 28 Nov 2026 05:34:10 GMT",
-   "vu_le": "2026-11-28T06:00:40.611876+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bourse : gains potentiels et risques à connaître - Actualité Financiere.fr",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVEE2WEtCTzlJa0pDSVg1UXR0WGczRW01U1JuTFJ2b0JJaGp2TlozOGhObjVrMW90bWMtcmduWkdLYXEzdE5jU2ZtZmR0Y2c3MUo4WXNyX1V2eC1hRUJyd2NKelR5N0pMWkNZem9TU0dOTktPV005Z0FRWTdXS1RqUS1OMA?oc=5",
-   "date": "Fri, 27 Nov 2026 07:10:45 GMT",
-   "vu_le": "2026-11-28T05:50:35.317612+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Defence stocks like BEML, Data Patterns surge; Choice analysts share views - FlipItMoney",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaGd0U3Z2TVhXN1d2cXhTUVNWekUtaFNmZWpmeVEyaEdYaFFySktXVGFNQ0xwazdtRkhBWVpHR0xibzhwM2JUdl9wYVRuLUU4UlJPOWp4OUtTUUk2NTFwMEFEbm5DcFktMW83U1lRN3dqa1hNRUNBRzg0TEp0UWZTMmlRZFRyNURPcUJKaW9fbm0tVEY1TVI4RUdQTU9VbTVx?oc=5",
-   "date": "Fri, 27 Nov 2026 09:03:33 GMT",
-   "vu_le": "2026-11-28T05:50:35.317612+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Chinese Open Models Are “on the Permanent Decline,” Predicts Top VC. That’s Good News for Anthropic - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV05haUxsNzVla2NXZmFZT3BFMVU5Nmx1WUZJX1hoa3lLRHpRMFNQd19WeFlRZ3ZMM2xybHhrNEU1VmtRTWl6emxlQnQtd2Q1Uk1UMVd4MDFJeVZWaTB2cmtoaXBTSHZQMUg1VG5fY2VZdDVHaktLdXp1dzBheE1fYmo3RWN6SWlSbEVHYXhzZ3EtVFFjWmJwQXdNU0gwYUxZZE44WFAwcTU2WGFzNnNGYkVvZURYRVk2MzlncWZMMEg?oc=5",
-   "date": "Sat, 28 Nov 2026 00:10:20 GMT",
-   "vu_le": "2026-11-28T05:40:36.580246+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street termine en hausse alors que les valeurs de l'IA, qui avaient été malmenées, se redressent au cours - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQdkVRZFJPUDJMekF3UHZlaWdXR1kyQVlvUWVBRFRDdUN1Z3QxMXJSMFZYbUp5QzYtcTNRZW9LdjZobHphZjBZMERHbUt5b2hDcHlkUTljblZyeHlCY05oOUtHY2YzUm9OV2ZFREJ3X0ZDZFhndlYtWGdXNVZCT05lbDF3Q2pOdE9PSFBIbmZzV0RlT1J0UlVRWDYtckxjVlNqd0hWTmZrVkJZNWFJWHRkOFl0N0FudjkwOHQzaFNZTlo4Yy11eWdMbjFKazdQd0k0NDBVT2hfUXprV3g2TE9HOXZHM05jMi1MajRrYnF3aHVtX1hSN2c0RTlDTUFjZVVaVDdRN044YnEyZmZzOWtyaDBTVTk3OGpoQkZCenRQNVMxVUJiQktGdE9fVE9qb00wQm4xN3lPME9Sc0ZDUFBjWmtvR0dTc0RsVWc4MXNXb9IBzwJBVV95cUxQdkVRZFJPUDJMekF3UHZlaWdXR1kyQVlvUWVBRFRDdUN1Z3QxMXJSMFZYbUp5QzYtcTNRZW9LdjZobHphZjBZMERHbUt5b2hDcHlkUTljblZyeHlCY05oOUtHY2YzUm9OV2ZFREJ3X0ZDZFhndlYtWGdXNVZCT05lbDF3Q2pOdE9PSFBIbmZzV0RlT1J0UlVRWDYtckxjVlNqd0hWTmZrVkJZNWFJWHRkOFl0N0FudjkwOHQzaFNZTlo4Yy11eWdMbjFKazdQd0k0NDBVT2hfUXprV3g2TE9HOXZHM05jMi1MajRrYnF3aHVtX1hSN2c0RTlDTUFjZVVaVDdRN044YnEyZmZzOWtyaDBTVTk3OGpoQkZCenRQNVMxVUJiQktGdE9fVE9qb00wQm4xN3lPME9Sc0ZDUFBjWmtvR0dTc0RsVWc4MXNXbw?oc=5",
-   "date": "Fri, 27 Nov 2026 18:38:25 GMT",
-   "vu_le": "2026-11-28T05:40:36.580246+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Alliance Resource Partners (ARLP) Stock Still Looks Reasonable Given Its Earnings Power - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3QxSGVXUDdDRU1uSFNxT0FJSG1GT0IzcHQwSW13R3VoOFh2VkpaemZlUnVaMVdZTmxZLTdMQTVhN29UNUZ0YjYtU05YNVN6X1F1bnVmUlhfaUIwUGVPSjFFakNEMzBJNzVWdGlZTTM5RF9xZGRSZjUtV3hESjFDclc4Q3R6enEtQU0yX3VCR1YtNmFKZzJOVWktUjZ1ZDJr?oc=5",
-   "date": "Sat, 28 Nov 2026 04:09:00 GMT",
-   "vu_le": "2026-11-28T05:40:36.580246+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "CNA Financial (CNA) Stock Could Be 41% Undervalued As Excess Returns Hold Up - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV1QyOXRFTW40VUpsWkxTT3lCeF9WVFdJWVdRMm5PNGh0ZXhqR05mNWNRX0lKdTgxWHl0aHRHTjZrUzByRVd6bG9lbWpoT2FvRnd0bkowN1RUZlMwa3pnQWxFU214MHFSMnltSnVLUGctNnRzalcwU0tkcHV5a2wyTExReXJ1T3NtQnI0T3RETDloZkxYZE14a3d3?oc=5",
-   "date": "Fri, 27 Nov 2026 10:07:02 GMT",
-   "vu_le": "2026-11-28T05:40:36.580246+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "BlackRock leads $389M Bitcoin ETF exodus as November outflows hit a record - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHdrUHBDVkZzVkt3STVFQTV3OUtjWTRaeDYzLVFRaV9mYmpYLUpWR29sOHBQejdwMzRaRE5iU2dFdGZzbWNPMDRUcW16Yndsc19OdnJ6Sk5jSEpKNkxYVnZQMGRhbU5nQmoxbjdDZDVxYTZOU0ZQTHNxMC03ZUp0ZEZB?oc=5",
-   "date": "Sat, 28 Nov 2026 05:27:38 GMT",
-   "vu_le": "2026-11-28T05:30:35.812184+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "The Roadmap Ahead - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EWFB4WlRTcG9ybWpzdFNTaEZZbHpUaFp6emFXWGMzVE5jdHFfUlo5ZERRUmQ0a0UybU1jRERYNExCeFlIc0lKVG1LRnhVY09jbVQxSFQyMnl1SUVqQVRtb0NFTlE?oc=5",
-   "date": "Sat, 28 Nov 2026 05:05:00 GMT",
-   "vu_le": "2026-11-28T05:20:35.865220+00:00"
   }
  ],
  "erreurs": []
