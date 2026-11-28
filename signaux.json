@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T23:30:35.221485+00:00",
+ "mis_a_jour": "2026-11-28T23:40:35.248746+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54287.04,
+   "prix": 54271.52,
    "devise": "EUR",
-   "jour_pct": -0.82,
-   "mois_pct": -25.48,
-   "volume": 91.06577169,
+   "jour_pct": -0.85,
+   "mois_pct": -25.51,
+   "volume": 91.30572574,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Financial Advisers Say Recent Market Swings Offer a Big Lesson - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUtucUppcU5ZOTRpVzNQYmZuWGJNc0paMWVlSDg5VmdtOVpGSFlnZnk4WThPdkxlamx2NnV6d0xwMHNhSHBGNjR0TEd1Nk9tRUFwdm9jdGNnMGxJaEFDMTd3Z3pZc2JodzlCam9WQWpremQwOHVlUWM4VzBkWVVQR3RoVmdKbFVjbG9wbWZrZlFVZTZ1MWpXVEhORlZUdS1kREgtXzlUVkNTMFFlVFE1eVBMczB3ZDlyWWdUcWtoOGJqOG5wTE9pbjdpSTc?oc=5",
+   "date": "Sat, 28 Nov 2026 13:01:01 GMT",
+   "vu_le": "2026-11-28T23:40:35.248746+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Anheuser Busch InBev (ENXTBR:ABI) Could Be 14% Undervalued After Its Strong Run - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQnBuRFpvR1lBZ19EM0ZDOXJVV0lOcXRUWXFiazVxY1FmTDAtV2dwdVF0ZEY1THhmR1paVFhySG1zS3p1OEJNUE11cExqTDgxcTUxZTJtMWFFeU5jZGlYemdGQklTeC1jYnY1NDFvZ2RaaUxjTHpIWHNSYVM2bzVMSWpYelBqQVF1Q2JDQTFOSkZ0UHViLVZ2eTdyaGE?oc=5",
+   "date": "Sat, 28 Nov 2026 13:08:55 GMT",
+   "vu_le": "2026-11-28T23:40:35.248746+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Our Pick Of The Best Drone Defense Stocks In November 2026 - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeUk2di1QV1N0OWYwZ3ZoOHlFNnNvMHpfLXlfSUR4X01RaGZEQmtSbDliX3ExN3lyX2txa1pES1dMck1lN2I5MElMdjBCQ0pmWklJcWNQQ0lTWl9ob3VWbWdBMkZLV3V1Q2g5SDRYc2lpbzRxTXBKUVRrVWxmdGNMcGJtdUNxZw?oc=5",
+   "date": "Sat, 28 Nov 2026 17:09:58 GMT",
+   "vu_le": "2026-11-28T23:40:35.248746+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "NIO Soars 16% in a Week as Chinese Stocks Rally Off the Lows. Now the Margin Has to Hold - TIKR.com",
@@ -6433,27 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PdmdUWlp1ZmxqSGJpYmhjUWFqZE1JZ3NBMlBFNmZGQ1d6U3ZzUVo3ZkUwc1FwLVluclFtcW9KVTZGQ0pEZXpGSGZvbmhTcVVHMzF5MldrOU5Xa3JCd3JadQ?oc=5",
    "date": "Sat, 28 Nov 2026 12:31:00 GMT",
    "vu_le": "2026-11-28T14:00:36.840925+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "S&P 500 Investors Make Surprising Shift as Tech Stocks Sink - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOGtuZ09pVV83eGRlYnRZeWd3NVhNcFNLeWlnTmFYYXhfOTk1YUVnYjFZWUZFcEhsckZuN3puVl9rWEFYbndYdHZRYldKazg2TVZ6S1ZaQWxXOXFRRUc1c0xUNTNEbE9vNG5IMlNpQklXamVKREYzcFRFUHQwcWVvMVM4bFA4Q3VHcHRDb1BXd2RfR3pCN1RIdmxqYXBvdw?oc=5",
-   "date": "Fri, 27 Nov 2026 14:23:53 GMT",
-   "vu_le": "2026-11-28T14:00:36.840925+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "États-Unis : les salaires repartent à la hausse, le spectre d'une inflation durable inquiète les marchés - FranceTransactions.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkVPRTR1RHBsZ2tSM2xST05XOTdBaVB1YjNkY2dDeUVFZm9sT1ZqRThiUTNibDBJbURWdGFFNjEycmtjQk8wM0Q1d3hQbTFJNUlISXcydUpHZUtQVlB6U2RXOEJnNEtPdGlWUmkzZmVSWEE1WmpOX1BaelVDZE9nektzQTRCTi1QOXV4R0JMZDFYdnVGZWxCdmItaGxZbTBOS2ktcWR4blhLUG95c1MxQlMzUGM?oc=5",
-   "date": "Sat, 28 Nov 2026 11:18:30 GMT",
-   "vu_le": "2026-11-28T13:50:35.109335+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Gareth Bale Sevilla Takeover: €150 Million Bid Falls Short As Former Real Madrid Star Seeks Investors | Report - The Sunday Guardian",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTmNFT1dPc0oxMTFIMU9Zel8yRDFSS0Rzakk1dzRsWEprYzVxTThmTGJYaTJISzd4RDF3YmxLak5hUlVHWDBlUkFITUt1UHdQdmlzY2RNQnp2NFdadWxIbFY5c0tTcWp3cmVodldJRi13enNkbDJDNlhxSG1OWDkxa0RhYzkxUi1xYkdpVDBJX1IxLVF4X0RySWVqQ2RRY2VmdVlHRjZkSzFlTjBYZnY1QWFwbzRpRlNQTmRsa0RvNTB6MXRXZWRJYVFmUERUdDdFV0dBY0VUX3lTY3BUWmfSAeMBQVVfeXFMTTB2MHRFVTBuUkhlSDJsZTYyQXFyQkpoS1J2MkVYdXpKTUlBSXc1ZDBWRm1iZDJtUnJWVFRVYlpPZmRRYzNlam9LaTlPTzBtTm9JZ3djTTJrWVpSZkxXdE5UcENxVURlZVFNZGNydVdkR1lvMWhEOGdzbklXSzdPajMzcmtycUVzR09SQVB1NVJtN3U4T3JTMjJWRGx5WnZxVTN0bkctVktidU9KYmN2MTgtWkl3Mktqc2ZqclRYUThwa3BacnBuQ20zeEZDOTZkVmR2c3FMSDI1QjNnc1BTS01ReWs?oc=5",
-   "date": "Sat, 28 Nov 2026 11:30:05 GMT",
-   "vu_le": "2026-11-28T13:50:35.109335+00:00"
   }
  ],
  "erreurs": []
