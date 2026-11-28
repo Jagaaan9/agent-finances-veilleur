@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T17:20:35.572485+00:00",
+ "mis_a_jour": "2026-11-28T17:30:34.782495+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54503.94,
+   "prix": 54404.01,
    "devise": "EUR",
-   "jour_pct": -0.42,
-   "mois_pct": -25.19,
-   "volume": 72.53537022,
-   "volume_relatif": 0.34,
+   "jour_pct": -0.6,
+   "mois_pct": -25.32,
+   "volume": 78.89079957,
+   "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,6 +3371,34 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3393,34 +3421,6 @@
     "mois_pct": -12.26,
     "volume": 692191,
     "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "S&P 500 - Les actions en vue vendredi: Sandisk, Coherent, Lumentum, Nvidia, Marvell, Super Micro, Altria - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGwwV0xrN3RwNFJxbmZwbXNIVHktSU9ERE5DTjZKbDVMcTBQSEVFWEZEWTJYdjROUlZNVDdTYkRwMzYtQ19FMW1Td3FsX1g2cXMxcEpjRmR0MjdXUTN6VEdmcGFuTVN2LUR4NFhlY0FiV3MweUctN19UWjVwTUlHZHNLTkRhU1Q2a1dvZFVjSGg2U1JZUTItYUIzOWk1NEtZNFpHWUVqNHVjLXhlZjJlSjg3Tjc?oc=5",
+   "date": "Fri, 27 Nov 2026 18:43:08 GMT",
+   "vu_le": "2026-11-28T17:30:34.782495+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Thailand shifts China and Hong Kong ties from trade to investment - Pattaya Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNlRRb2taNzVaVFhTcEpSeElrWnpiR05JRjFHQmlIazJZNDlpOERDWEcyand6dWotMldJOEJuOG1ndTlsU05pOTZqeEpKVEtEZ1dfTlA4VGlxRXRURDJYTGJUejVHMEc4aXYyN0QtSklfZ3p5NlF6VkU1emEwQ0dlY0FuS2pENGxKWWdQVVNRVmowZ0dXMGpoWHZwdGpUZlM4ZlJTWjBSczlpeFBlcnZ2LTd0SQ?oc=5",
+   "date": "Fri, 27 Nov 2026 18:31:06 GMT",
+   "vu_le": "2026-11-28T17:30:34.782495+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "FIG Stock Could Surprise Wall Street as Figma Pushes Deeper Into AI and Code - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdnVxVU9UQzE3Z2lHQ0VyQlVWMnFkTmYtdnZoTTkzMnRkdERYS1dnQUsyYVF4YmRRV29LQkMxVlVGUTVZY2cteGhFRU14SGpEN0tsMGptNnp1MFRpN2pRdTBVXzdqWW1USnRGamVKUm5rdXQtVEdHQ3NMakZQS2dZSWpXOW9kUjI4a0pUZVRJQWFpd01XcTBCRldCWDVzRjZKWkRWR2oySkQ0RmlRaURNakpNaTBKNm12UXQ2VXZIZm5qTlU5ak9wanJOeURoZnllS2NpcmRQWnJzd25Hay1jb0YxOXZ6X1BaaWZJ?oc=5",
+   "date": "Sat, 28 Nov 2026 16:03:00 GMT",
+   "vu_le": "2026-11-28T17:30:34.782495+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR216Q0l0LWVPSmd5eHZNZGtkWkNSSWg3NHhxT1FHM2NNVHlKZW11VFBRM2FXZTdnZWVjN2hDUjJCZ2VrWlQ3c3RENUFzOElhcUowMjJyeFI1MExaM3FDU1U1X2dqMk8tV0ZDTmY2R1dNVmNXdHFkVXJ5SXZlbWVIU0gzVGE5VnFLYks2aVZTUXVuU05wY2kwSXUwZDJqQXZpTlE?oc=5",
+   "date": "Sat, 28 Nov 2026 15:28:29 GMT",
+   "vu_le": "2026-11-28T17:30:34.782495+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Trump-backed World Liberty crypto token falls around 50% overnight - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5",
+   "date": "Sat, 28 Nov 2026 16:46:13 GMT",
+   "vu_le": "2026-11-28T17:30:34.782495+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd3ZhZW9vN0o4S3hTcElyX0NCLUMyX0ZPVU11NmVtWTdtNm1oRWt4X0thQW1ySlBZR05xVXJ1c0l0bDRvX0FVWUVaekpZSHNxVkxJcGdEWDEydXR2cV9SVUIzMElEZHRlQ19LY29iS2RTOVpIbkJmbl9pR3daZXFqbzd2c0pvODM2VmhnODZldlNVYWxXQ0ZKX1EyeUtjN0xHVk9xMlNoZTh6anh2Nnc3cjFwYUg2cUx2Z2NQOA?oc=5",
+   "date": "Sat, 28 Nov 2026 16:01:54 GMT",
+   "vu_le": "2026-11-28T17:30:34.782495+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Wall Street s'offre sa meilleure semaine de Thanksgiving depuis 2008 - Boursorama",
@@ -6412,48 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EWFB4WlRTcG9ybWpzdFNTaEZZbHpUaFp6emFXWGMzVE5jdHFfUlo5ZERRUmQ0a0UybU1jRERYNExCeFlIc0lKVG1LRnhVY09jbVQxSFQyMnl1SUVqQVRtb0NFTlE?oc=5",
    "date": "Sat, 28 Nov 2026 05:05:00 GMT",
    "vu_le": "2026-11-28T05:20:35.865220+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Defence stocks set for fresh rally? BEL, Solar Industries, HAL - Motilal Oswal names 3 shares to buy as big orders loom - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNWlvbWNXWTRFajJ4ekNEc05aSEZ0MmhvT2d0WFJxb0phMVl2SEFwWTFaXzBpMHVuenFiQzVHQWZtUlAzangta25wTmZXcnlMYXBxamdWOGNLU1JrdnNNT3ZTS1JRcWdDNlhQQkxHY1hUMzBMNDlOZGREcDU2bE5uS0JWSGZjNERIZEtGZG10eVNvbXZpdGdCdDBGOWxzNFhoVjhfZDJLazhmenJLeDlUZlNxQkpucFlMRk9VOEdrc21Obm0tYzBaVGxMSVZVZ1BndzNYN2ZIZkR0M3lFN0N0OU9iR3ZpdEF1TzVsclZVWG9TOXdqeWxxNS1kZkRTcUN0dUkxMW5kYVNRY1JVMVpQNTNB0gGXAkFVX3lxTE5lVWJWNlZfbHZnV2FCUE9KZ2hTQUVRMXIzcmMwVHRsSUg3R195WnVGdDZFLU5zX2FqNUs5M1puMUFQbmpoNDZTUjF1eDkxVWRKWE9MY19SOTZTeDFZMENsazBJbDI2YlJMak8ydzlMQ19DNkZ1YzkyOVBlbUo0Q0tSMnZxSnlEX3VaeDNHQUw5YzE2NXFuZnVkNkZPR29zS0ZnR1VhSDNBMHJYWkloSGVYRGIyQnI3VFpKSVZyU2FNN3lDeFNRQU9tZWM0Sm5qTDRjSnRVU3RHSFJtT1pPMm9ZUVBhbVdSaW9KeG1JcWhnQVpCenFkRjhFU2JJOHVucFAyejc3LWZwWlp0WUFSTFh1bUV0Uk9LZw?oc=5",
-   "date": "Sat, 28 Nov 2026 05:00:46 GMT",
-   "vu_le": "2026-11-28T05:20:35.865220+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Ruchir Sharma: Why the World Is Betting on America | Podcast | In Good Company - finance.biggo.com",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HcWoyQ01fNzVPWmNSWExfdUoyMUw0bVdITkJtVnlETzlsSVlwblZZWXRhWVg1RDdWWW5mbnFONU0zWlJiajNpcVNRWGktZEVEeWNFM0JDbUkwNlJXWERn?oc=5",
-   "date": "Fri, 27 Nov 2026 11:19:13 GMT",
-   "vu_le": "2026-11-28T05:10:35.584469+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia's Huang Return Puts Five Indian AI Stocks in Focus - Industry Odisha",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaVJaVlZwOWQ5ZnY4bXFDZmwxaUN4OGtLT3VEajlCYzAxdEJKOVpwaGQyQ09XdnJMYXoxMk45VHNlVnhYWEFxZ2EtLTNYdzJHLWtGMUhEVFV1dlY4akR6TXA1cVJIeFFCckpOU2FkUjRLc0NHb1hVRjl0X3d4SWdUQllIQzJSSEFYb0NiUXRJa2MtMlpjT3lKVTVSc1Fhdw?oc=5",
-   "date": "Sat, 28 Nov 2026 03:41:19 GMT",
-   "vu_le": "2026-11-28T05:00:36.814970+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Peak Credit Union Announces Agreement to Acquire Southwest Heritage Bank - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOGRVRkFkcThINk9xbTlFM3FIUVdNMTZiX2dERG0yTTlvc0dHX001NVVQcW12cHVHQTNMLVQtWXVDM0RqVDhtZWZHTFlCSGpRNmg5QnBVN3VvRnhoNGlKY0RlT0pPTzdQWnNIYS1rOFhKa2lJOGZlaml3bVM5cFY5X1NiZS0xekJTZ1o3T2h3OFJSS21UVC1lYXJzVXp5Q0NoYVNMQnZPVzcxNWEzYjFlak82RnFJdw?oc=5",
-   "date": "Fri, 27 Nov 2026 22:45:45 GMT",
-   "vu_le": "2026-11-28T04:40:36.642103+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Today: Major Indexes Surge, on Track for Big Weekly Gains as AI Stocks Rally; Anthropic Jumps 8% - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb250QWJXR3B6cVo3bVFSNFpjVzF1TUxMRmdLVUtZWG5YSk5ZaHMyZS1seG9zWWExR1VKRFNoTjlCZ3ZWTnJGNGgxT0lZdXhJT3o4OEh3TnhVd3NRcXlwRFk2OGNKRktxbHY0VkhyM2JQNnBpUEtrUWhhQmJuZVJ1QmZBdjIxU0JKZlFLTG5uSlp0MjUzVDlKUXZSWnlHQQ?oc=5",
-   "date": "Fri, 27 Nov 2026 14:04:50 GMT",
-   "vu_le": "2026-11-28T04:30:35.043097+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Believe Hackett Group (HCKT) Could Rally 30.11%: Here's is How to Trade - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY1pKNF8xLVQxTEZWZFBVb0R0VU8wT0VjUy0xV1Z6U29OWF9PTUNNY0x2cnJUZHIwVUZzYnBJUzAwUGRlWW5mbHVfUlVOOG1JNlFsOHhhbXlOVTFUcnhZRF9yMkJQa0lTRXJlbkMzRmFCYmZqeHBNRW5IYk9hUTZPWVA2SndlRkJnbEtNb3hnMm9uVkxmdzBjSGdtZGNnbE9FWEZB?oc=5",
-   "date": "Fri, 27 Nov 2026 13:55:02 GMT",
-   "vu_le": "2026-11-28T04:30:35.043097+00:00"
   }
  ],
  "erreurs": []

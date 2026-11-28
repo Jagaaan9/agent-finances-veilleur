@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54503.94 EUR, jour -0.42 %, mois -25.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54404.01 EUR, jour -0.6 %, mois -25.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,10 +286,10 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
@@ -310,6 +310,12 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] S&P 500 - Les actions en vue vendredi: Sandisk, Coherent, Lumentum, Nvidia, Marvell, Super Micro, Altria - ABC Bourse
+- [Chine et Asie] Thailand shifts China and Hong Kong ties from trade to investment - Pattaya Mail
+- [Résultats d'entreprises] FIG Stock Could Surprise Wall Street as Figma Pushes Deeper Into AI and Code - 24/7 Wall St.
+- [Pays émergents] Indian Stocks Rally as Sensex Jumps 773 Points, Nifty Closes Above 25,250 - INDIA New England News
+- [Crypto] Trump-backed World Liberty crypto token falls around 50% overnight - Reuters
+- [Crypto] Tether adds $10 million in Bitdeer stock after holding through an 87% drop - CoinDesk
 - [Anthropic (FR)] Wall Street s'offre sa meilleure semaine de Thanksgiving depuis 2008 - Boursorama
 - [Marchés mondiaux] Bitcoin Slips Below $60,000 As Wall Street Rally Fails To Lift Crypto - Forbes Middle East
 - [Bourse de Paris et Europe] actualites SAFRN 138.TCIOPENS (4Y31S) - Turbo | DE000SQ4P183 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
@@ -454,9 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto market maker Auros is reportedly winding down - Yahoo Finance
 - [Crypto] HYPE price on Nov 28, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Nov 28, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Precious Metals Rally as AI Trade Revives Risk Appetite - WSJ
-- [Banques centrales et taux] Le président de la Bundesbank prévoit que la BCE pourrait continuer à relever ses taux d'intérêt. - Vietnam.vn
-- [Chine et Asie] Meituan (3690.HK) stock price, news, quote and history - Yahoo Finance Singapore
-- [Rachats et fusions] GoPro stock: Revised proxy advances Starman Optical merger vote - ad-hoc-news.de
-- [Pays émergents] Where to make money even as a tech sell-off grips markets - The Telegraph
-- [Pays émergents] JCI Rallies 3.73% as MSCI Reform Hopes Lift Indonesia Stocks - Jakarta Globe
