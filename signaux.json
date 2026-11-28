@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T22:10:34.882296+00:00",
+ "mis_a_jour": "2026-11-28T22:20:35.818136+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54257.78,
+   "prix": 54239.81,
    "devise": "EUR",
-   "jour_pct": -0.87,
-   "mois_pct": -25.52,
-   "volume": 90.14980543,
+   "jour_pct": -0.9,
+   "mois_pct": -25.55,
+   "volume": 90.3057261,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3385,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Figma stock could rally as AI adoption drives s... - Pluang",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzlMdVd4TmpOX3hRb0dfSXNIRU5qeDRMWURPQzdaaGh4SjBZVzZnanMwMTFLQW94ZkdOWUMzc2pDczNiWDNSZWg5S2NBejBtWURtb0J5SFprT0UzQXR5MHNISkhVU1F3ZEZranB3eFpiaVlVUlAtUWYxQVkzRnlTV3ExdHozXzljQWxjdXFjSEkxM0VRVl83WnNiZnNqVnVubVJiMGkxaktJWXZyZzJWWQ?oc=5",
+   "date": "Sat, 28 Nov 2026 16:25:30 GMT",
+   "vu_le": "2026-11-28T22:20:35.818136+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Big Pharma's Biotech Shopping Spree Tops $444 Billion as Patent Cliff Looms - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vSjZJMWJNS0tBc0wxQnFWbEhiUkpGc2VNajJxbW5udzdlWDJhQk5NczdCRTh4TklEeTY5NUI4Nm1lVldRNTNtcl9rTk9EQnNEV0hYdDUwdHplb3VBZEw0bU51Q1RSZUM3dVA2U0NVeEpzMjhFRnc?oc=5",
+   "date": "Sat, 28 Nov 2026 22:05:00 GMT",
+   "vu_le": "2026-11-28T22:20:35.818136+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Blue Bird (BLBD) Stock Still Looks Undervalued After Its 207% Run - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMXRjUUVVSTVmQjhOSTZieGdSdDBTaFB2N2x3Nk9pMVZPazc0U0JSVnpsaWlUYTVSNnV4UTQ2RGhKR0RtMW1jemlGS1M5QWFnU1F0VWYxVzhOeHdJU1hmazVvd2VQdnRCajZjWXg2U1NWWkNoZE5NUEVmMnQ5ckFLS1A2SE1yZXBxSnNydnZrd1JjdXNmLWc?oc=5",
+   "date": "Sat, 28 Nov 2026 14:07:23 GMT",
+   "vu_le": "2026-11-28T22:20:35.818136+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Saronic - Company Level (SROCZZX) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TQ1BtcV91QUxxTldVM3kwODBSYmg3VFBRcEVaZzBORHQ3WVdpSXhRdGRWWmdDanhjZU9KeVFmd1Mtc2VoMmE0cmxSX0FmSkNhaWRDdzln?oc=5",
+   "date": "Sat, 28 Nov 2026 07:10:46 GMT",
+   "vu_le": "2026-11-28T22:20:35.818136+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 28, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObGRoUzY3TVNNY0luRzYwUlo3RlRoYXhwRGNXNTdKdFhVdXBadnZ1OG5ibzZkWmRvSVAzYTNWdmJ3SG5TM3piTVIxSTIyMXQ0dEhfbGNWRHhJTXl2MGRzN3AybVV3TjdacC1kWEdrSDhKeVBvZjRHT1JOaVYtUXFKZmhFbThCaHpHWXoyUGN0Mmc0ZE1jRkYtX1lZU0xDWlE0ZjlBQk5aNUViYjhGbWc?oc=5",
+   "date": "Sat, 28 Nov 2026 22:10:43 GMT",
+   "vu_le": "2026-11-28T22:20:35.818136+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Aschenbrenner prédit le recul de Nvidia et mise sur Anthropic - Brief IA",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVW9wQkNoMHd6bUFqTXRSemw5c25KTWxjcEExZGdsY3Y5NjROQXd2aV9LVEU4SFV4SzBzR2kyM09mcUl4SVNRLVBqZG0zUFk0SXpLWFkxaXo3VWRjOF9iZU0wM3JJX2QwNU11aUJJT0xpVUNNUFNBa0poZ0Y1VUNpTnlGQ1c?oc=5",
    "date": "Fri, 27 Nov 2026 19:52:30 GMT",
    "vu_le": "2026-11-28T12:50:36.249198+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "META_TITLE_SECTORS - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fNmprZVo0cnM2Qi10UVQ0X3BHRDNMQ1pZZ0NjTVYyNWRyZll2ZTVNUUxmWTlybzVhaS1NTTY3aTdqMU5SSUx3RlpodnRMeVBRdDhj?oc=5",
-   "date": "Sat, 28 Nov 2026 04:18:43 GMT",
-   "vu_le": "2026-11-28T12:50:36.249198+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Trade Desk (TTD) Stock May Be 28% Undervalued Despite Kokai Lawsuit Pressure - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSzhDZl80T0g1WjZjSVBDZWhpWWNGaVRPNHZoMm9PTFdKWTJiMmdVOUdmSWRWa1p6YXZPS2Q2a29uZEYtZnBkdkdwN19MWGJSMjlZa0hCcHdWOFg3V0p0ZVplLU1FakRRVTNJYTkxeEE1YVZ4NWIxWkJFMjBhYzZ2ZHZPVkVtcjByQzlnQm1uRHVaT2c?oc=5",
-   "date": "Sat, 28 Nov 2026 01:08:00 GMT",
-   "vu_le": "2026-11-28T12:50:36.249198+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Today, November 28, 2026: Bitcoin Near $59,500 as Friday’s Rebound Fades - Eurasia Business News",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT2RpNU1qVUpJWnV5RGFtcGxqbG1mMUxnSE5JZWxOUXBYTld0YjVlTmJJaGhwWjNnclFjenhEUW9INm9MdE1qcGlxWDVyNUhMSHA3SEZSSlk2WjhuM2IyZTdWaDFSbXNDUDJMVnBWNFRoTmsxVnpTRFRDanNZb2NpVG5NMS11QnY3WU9EWW5BbkdZSHdaeUVsU3o4Yy1xMTc1UmNLLU9faGJzWkhlZHVoQWpYb3FPenJfLXhaT2dmclRvQQ?oc=5",
-   "date": "Sat, 28 Nov 2026 12:46:21 GMT",
-   "vu_le": "2026-11-28T12:50:36.249198+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Monero vs Bitcoin: Which Crypto Is Better? - Phemex",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nMzJTbkZQTGc3MTBFSmVPUHM3bVZFTFU3QzVYRDBQQ1VWaDhDS00wWjJiN0EySG05U2plX19LZ0twdFE3MVFLWElyZmdxOGFvU0p1VDBqWUJuTHdCNGl0cTNLRkZxSFhRbzg0LUgtUmhOSms?oc=5",
-   "date": "Sat, 28 Nov 2026 12:39:59 GMT",
-   "vu_le": "2026-11-28T12:50:36.249198+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les anticipations d’inflation repartent à la hausse dans la zone euro (enquête BCE) - Agefi Luxembourg",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWtOekc0Skp4MGtCQzhMRkNMRmI1T0dVRGU1ZGxGZkNFbWlGcEhObDVOeG9FV1k3Vjc1cDNFb2p6WmkzVUdiTVczbjlleERnVE5RWWtTbnVEbFdFQWJGUl9XQ3M1WU9pMDFrSHh4akZldVJ3YU52aU5JT0xTSWwwQ1V2Y2o?oc=5",
-   "date": "Fri, 27 Nov 2026 18:48:43 GMT",
-   "vu_le": "2026-11-28T12:40:38.286093+00:00"
   }
  ],
  "erreurs": []
