@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T22:50:37.150344+00:00",
+ "mis_a_jour": "2026-11-28T23:00:36.292588+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54261.38,
+   "prix": 54328.46,
    "devise": "EUR",
-   "jour_pct": -0.86,
-   "mois_pct": -25.52,
-   "volume": 90.47436251,
+   "jour_pct": -0.74,
+   "mois_pct": -25.43,
+   "volume": 90.66988102,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500 Has Best Week Since April 2025 On AI Rally: Markets Wrap - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOGdGbFNXN1l1YldKNkViejlhQnVBTU96c0hxQ0E3X2xoVkpWQXpydnhTMlVrakFnb0VOeUlNMllyTGZMd3V5RWJ2QUtFaWJQWGdsdC1MUTBaZ09IRXFmOVFaU2NrWHFROHRsTE53ZloySFJPYXFBNkgycGhiR0lmRDR6aUtqdkhrU0l6dExXYjBVczRIUU91dTVxaHBGV1IyUGRaQ2l1aWd5T3fSAbMBQVVfeXFMT3dTbzZ0R2MzQWd3UEhZQlo3MlpGMVByMm52NElxVjFSRWxVN09hZzhHODJ0TGlvNXg0U1hnTlFBNjdNMFJyckJ1U2tPZmw1dGNLU3dJVmRIZi1WY3BzNU1Id0txeHZRMS1TbHRaNGExTG10SGlUekE4dE0xQ3MwSldRbWJucWNabUpxa012d05uLTY4cTVhX01qUkh5UnNMSWJuWExQMnhuWWViVGwzUElqWms?oc=5",
+   "date": "Sat, 28 Nov 2026 01:44:39 GMT",
+   "vu_le": "2026-11-28T23:00:36.292588+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Trade, gold and culture: Russian envoy pushes for closer ties with Hong Kong - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd3lrVFltQ1phX1JzRmpocFltX1FiSlJJcGE2VzRsODNxZUp5MHJkM21GNEZzMlJ5QTRVc1ZCdmlMRzIzdGNWaXctajFTel9rZF9IcEJCdmwxbG5wY0xFa3VfZXo5aWdsQ0l2cTF2dDJ2Tzh6aDNBdzZvVFQ3QnpJaHhSclJOTzBRUlIwQlVBVTVoSjVJY0ZpTHpVOXpvOExka012WUFXWnRhMjR4b0x4eFZnci1yWThPQU4zQWxXVFc3elV2RDEzU0VKZGtQc0ND0gHQAUFVX3lxTE13eWtUWW1DWmFfUnNGamhwWW1fUWJKUklwYTZXNGw4M3FlSnkwcmQzbUY0RnMyUnlBNFVzVkJ2aUxHMjN0Y1Zpdy1qMVN6X2tkX0hwQkJ2bDFsbnBjTEVrdV9lejlpZ2xDSXZxMXZ0MnZPOHpoM0F3Nm9UVDdCekloeFJyUk5PMFFSUjBCVUFVNWhKNUljRmlMelU5em84TGRrTXZZQVdadGEyNHhvTHh4VmdyLXJZOE9BTjNBbFdUVzd6VXZEMTNTRUpka1BzQ0M?oc=5",
+   "date": "Sat, 28 Nov 2026 01:00:11 GMT",
+   "vu_le": "2026-11-28T23:00:36.292588+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Copper price sweeps higher as China offers stock market support - Mining.com.au",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSkZRTGF4LWt6Vll0RmNtOURiMXpKNUt4aklKQkVnVk1SRWVmQ3NERjhYbC00dnQ3WHVkVGFwdFhIWXRfazg1R1g3c0d3bGtndk8xVzV6Q0UwTkd4ZHl6T0dMRE8wSUhMeWZrMTNnUEhDWkFrcXVyWERZcGZGMkpGTkgzUlpIQ0N6VHNVYl90MA?oc=5",
+   "date": "Sat, 28 Nov 2026 02:57:10 GMT",
+   "vu_le": "2026-11-28T23:00:36.292588+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "FIBI Holdings (TASE:FIBIH) Stock Could Be 15% Undervalued On Excess Returns - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDM4WURaYjdXdXM3TkNSam5KQ2FnbzNDeWxPUHZlbWxxT2Y4Yy1ZT0ZoUXZGNlIzMmpCbnR5S1hYOTdKR2JpNW1aUlVDQ1FlQTZhZ05XWW5ZVHlpMVNfTy1OU1dkbm1tYl92TzAtNko4T2theTYzQkVndzd5emp5T2VobUdNdHZkbm52OFBWcndXai1KaFFJblBObw?oc=5",
+   "date": "Sat, 28 Nov 2026 22:10:34 GMT",
+   "vu_le": "2026-11-28T23:00:36.292588+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India's bottled-water crackdown widens as new Bisleri sample found with bacteria - marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMURMalRoNUVOZl9LanpsZjNsNmhBQ01sdVpHbURaVVRFMnpXZElGZlVrUWNLaDBENWtjUEhLMGhzeEQtOU1nRk9sU2VOaDkwX3dRWU1nelp6UzE0VmU4RlRqb05kYzdxWXVWTFVfLXJtTmEwc2g5ZDdsVGNpQVlJZ01mbGs4eW1xNkZFbkk3RmVkdjNKQ1NxRUh0MDJuWU1xYjQxejd1YWcwbm5CZkVDVGttcFR0VnhSQUVNTXh6R21nMlBQSno2Si1qUFVwZw?oc=5",
+   "date": "Sat, 28 Nov 2026 05:53:14 GMT",
+   "vu_le": "2026-11-28T23:00:36.292588+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Graphique interactif du cours des capital-actions World Chess PLC (QZ9.SG) - Yahoo Finance France",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWl9Cdk1zR21GaldfVTlMekdJNFZoMHBFNFpQQ0x2aUdXcTFSbWFmLS1yUDNsYm9YMTVhdGdXTmQ3djBxYUZMV2dMRllJNnFxblY4N0pxbXZIQWxaUElqYzZjMTFudENwSVd1SkM4Uk5RME04aUg2T1hFeVBETms0RTFRT0FNWFNCdEprSjJqTjVvOWt3cXRGbEM5VHhVMDlLYW85YkJGdkVhYldSZlZpMTlvaw?oc=5",
    "date": "Sat, 28 Nov 2026 00:31:13 GMT",
    "vu_le": "2026-11-28T13:30:35.202294+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "'Big Short' Investor Michael Burry Thinks This Chinese Stock Is Worth About 60% More Than Its Price. Should You Buy? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbURuZUlaandXQ0FCbl9tYVgtVEcyRGhWeWc1YjRva19DcVIxQUVhcHFyR09DVm1qeHV5R21oaWJtOGtQZ0E1UG1NRUlIbFNtbWlQR29fbGFOR0VvU0dWR0tabFpIY0txdGJWV05aS3NuNi01TFJlVkhoNzVkSFQwMnlPX05DZnljQ0JYdlJqMnpkcmFZR1dzWS1tTkJPcWJSV2RtLTBiS2tJN2xHdU9xcklfVGNPakxsM2Z3eWFrci0xdXR4ZVJMVHNrZWRBc1l5Wk9JRlo1VGJVRkFRSVRJYUszQmFSam1iQ2c?oc=5",
-   "date": "Fri, 27 Nov 2026 18:33:03 GMT",
-   "vu_le": "2026-11-28T13:30:35.202294+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China stimulus lifts global stocks as rising us yields threaten rally - FXStreet",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNFZDUVdjTmU2OUV1RHItazBzdWlwU09kTmdwX21rc216YWJBNkJzYUpqZHMydUlhZjQ5M0NUUm0yS2o4QUR4UDRTTTA5eTYxTFpfcWVJb3otNzhydVJNcWQ1NjNoaWVWNjlqVDFkNmhUQktNb2tub3pKVzVZZkhEbkVhQWw4VkhMQjRUeU1rbmJyeWdTT1BaTk9MSjNjd0JmYzhkSkc2WjVKdzFqclJMVlhsMFNjYUE?oc=5",
-   "date": "Fri, 27 Nov 2026 13:33:50 GMT",
-   "vu_le": "2026-11-28T13:30:35.202294+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More - Inc42",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVU94dFhyMVNPZFBOeklEbER6NHMwNzZpZDdzamhwdXpTYWZjWkh1cVN6WFhGV2UxZWlyVEZrOUlRak5NSFQ5UWstcjFjMHNzWFNuTzZaRUFVWXVhM0YzU0F6clJYMWp1VlBSOTV2SEdTYlVFbTZkYTJQMzYyNzRZWllNaWhDWFduSmhKcmxicm51d1JuMGVjR3R3?oc=5",
-   "date": "Sat, 28 Nov 2026 11:25:51 GMT",
-   "vu_le": "2026-11-28T13:30:35.202294+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin sentiment hits new low as Jeff Park calls this cycle his toughest yet - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeFUwZVpLcXd5bjZpRWRDc0lCMFNfVXNYRXF2UjFhMUk5RmtGUGxtNmxsc1VHRUQ5WlNQN0dHY25UcVRjSlhOUjBaVDV0cDRteUNQNlptVEZCZGVrRi1tdjNkMHY5NTZkc3M0Z1pIRk9jZDZ1OU83MnJMYV84Q2U1Q3p1bUZUaXZxSU5PUGVGYVVzOW5zb2xDMk0wRm5KaHdQTVRBZWh3akV1aXBKWk85ZFZ0eGdaM3NQcElRbG5MSnBhSzB3SDZwR29nMTdOZHVaWVRIdzZSVEJCUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 13:13:50 GMT",
-   "vu_le": "2026-11-28T13:30:35.202294+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Faibles échanges de fin d’année : les devises du G8 stables, sur fond de risque d’intervention sur le yen et de publications d’inflation attendues - VT Markets",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeFdCV01zbGpGTkJzUXB5Qmd1RFl6ZTJHUXpaQl8xUEZxMm93U3l5Vnk1NWZHMkQ2RUVrMmpvUHZ0a19xR3RHWTRpMWpyQ3F6VzQzX1d3UlJDNVFrbW93R25rMzNPTV9nT3E4UklGbHNGU2JVczZRX3NLS2FrUy1ZX1pEek5IYkRtLVh3UEZWVTI0dVFmUkNjUmkyM2lBUFk3ZTBBSzNwOENpVHZtN0F6RG1zc3VQTi0xd1l3cWdPbVM1SDducTlTTGt0cHI2dw?oc=5",
-   "date": "Sat, 28 Nov 2026 10:52:56 GMT",
-   "vu_le": "2026-11-28T13:20:35.067773+00:00"
   }
  ],
  "erreurs": []
