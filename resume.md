@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54389.19 EUR, jour -0.63 %, mois -25.34 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54394.23 EUR, jour -0.62 %, mois -25.34 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -226,8 +226,8 @@ POSITIONS ET INDICES :
 - IX Knowledge Incorporated (TSE:9753, secteur Commercial Services) jour 0.9 %, mois -5.09 %, prix 1342 JPY, capi 12727808559, PER 7.4, volume x8.8 la normale
 
 ÉCRAN Inde : plus fortes hausses :
-- Solarworld Energy Solutions Limited (NSE:SOLARWORLD, secteur Industrial Services) jour 20.0 %, mois 10.5 %, prix 121.56 INR, capi 10535061261, PER 9.4, volume x39.13 la normale
 - Goyal Aluminiums Limited (NSE:GOYALALUM, secteur Distribution Services) jour 20.0 %, mois 23.43 %, prix 6.9 INR, capi 1001984170, PER 28.6, volume x17.7 la normale
+- Solarworld Energy Solutions Limited (NSE:SOLARWORLD, secteur Industrial Services) jour 20.0 %, mois 10.5 %, prix 121.56 INR, capi 10535061261, PER 9.4, volume x39.13 la normale
 - Goyal Aluminiums Limited (BSE:GOYALALUM, secteur Distribution Services) jour 20 %, mois 26.49 %, prix 7.02 INR, capi 1001984170, PER 29.1, volume x52.33 la normale
 - Waaree Renewable Technologies Ltd (NSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 23.4 %, prix 825.7 INR, capi 86154609956, PER 18.5, volume x233.67 la normale
 - Waaree Renewable Technologies Ltd (BSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 22.52 %, prix 825.4 INR, capi 86154609956, PER 18.5, volume x128.17 la normale
@@ -295,7 +295,7 @@ POSITIONS ET INDICES :
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,20 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO employee millionaires: why counts differ - NeoTeo
+- [Anthropic (FR)] Graphique interactif du cours des capital-actions (E2MYB.NX) - Yahoo Finance France
+- [Marchés mondiaux] Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - Reporter-Herald
+- [Marchés mondiaux] The Warnings Behind This Week's Stock-Market Rally - RealClearMarkets
+- [Marchés mondiaux] Wall Street Closes Higher Friday as Tech Stocks Rebound - JournalArta
+- [Marchés mondiaux] Wall Street Notches Best Week Since April 2025 as Tech Rebounds - JournalArta
+- [Bourse de Paris et Europe] Wall Street vue sur un rebond après Thanksgiving, l'Europe poursuit son redressement - ECONOMIE- - Journal Chrétien
+- [Chine et Asie] Nasdaq 100 forecast: Stocks rebound, but have markets found a floor? - FOREX.com
+- [Chine et Asie] Legend Robot Expands Global Construction Robotics Footprint to 500+ Projects and 10 Million m² - markets.businessinsider.com
+- [Chine et Asie] Apple, Amazon called out for 'incorrect' Taiwan, Hong Kong references - Yeni Safak English
+- [Chine et Asie] Seres factory makes China's highest-tier smart factory cultivation list - China Daily
+- [Intelligence artificielle] Himax posts $246.8 million Q3 revenue as AI chips gain ground - Crypto Briefing
+- [Crypto] Bitcoin price is on pace for its worst month since 2022, down 23% - Opening Bell Daily
+- [Crypto] The World Liberty crypto token backed by Trump plunged by approximately 50% overnight - Українські Національні Новини (УНН)
 - [Anthropic] This Anthropic Collar Options Strategy Wins Whether the Stock Goes Up or Down - Yahoo Finance
 - [Anthropic (FR)] SpaceX Is “a CoreWeave With Some Rockets,” per Patrick Boyle. Its AI Unit Is Now Over Half of Sales - TIKR.com
 - [Banques centrales et taux] Prix de l'or et des devises étrangères le 28 novembre: Le prix de l'or mondial a bondi pour dépasser les 3 650 USD/once - Laodong.vn
@@ -446,17 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] European shares log strong weekly gains; markets await Spanish election - The Economic Times
 - [Chine et Asie] Stock Market Today - JournalArta
 - [Chine et Asie] Dow soars 600 points, Nasdaq over 2% as battered AI stocks gain after Thanksgiving - The Economic Times
-- [Chine et Asie] FPIs buy some more, but D-St slips 1% on tech, consumer drag - The Economic Times
-- [Chine et Asie] Nifty IT Live | NSE Nifty IT Index Today - S&P CNX Nifty IT - The Economic Times
-- [Chine et Asie] Corporate Europe’s China Pain Spreads Beyond Autos and Luxury - Bloomberg.com
-- [Intelligence artificielle] What Could New China Chip Curbs Mean For Applied Digital (APLD)? - Yahoo Finance
-- [Bourse de Paris et Europe] actualites CAC40 7111TCIOPENS (F21VS) - Turbo | DE000FE1RC02 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
-- [Bourse de Paris et Europe] CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] ADP Cours Action ADP, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Taux immobilier 2026 : Barème, évolution et simulateur - MySweetImmo
-- [Banques centrales et taux] Mythes boursiers – Perspectives placements de Raiffeisen - allnews.ch
-- [Chine et Asie] SSE Composite Soars to 3,606.49 Amid US-Iran Negotiations and Russia-Ukraine Talks - BBN Times
-- [Rachats et fusions] Elon Musk’s SpaceX-Tesla merger push just got a new twist - TheStreet
-- [Défense, énergie, matières premières] General Electric (GE) Names Darin DiTommaso Interim Head Of Defense And Systems - Yahoo Finance
-- [Crypto] Is Solana a Good Investment After Falling 44% This Year? - 24/7 Wall St.
-- [Anthropic] Anthropic stock rises 11%, climbs above $83 IPO price - Tech in Asia

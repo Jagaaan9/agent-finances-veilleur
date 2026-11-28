@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T18:50:35.872790+00:00",
+ "mis_a_jour": "2026-11-28T19:00:36.149531+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54389.19,
+   "prix": 54394.23,
    "devise": "EUR",
-   "jour_pct": -0.63,
+   "jour_pct": -0.62,
    "mois_pct": -25.34,
-   "volume": 85.01792939,
+   "volume": 85.05257592,
    "volume_relatif": 0.39,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,104 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic IPO employee millionaires: why counts differ - NeoTeo",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTnk5Zi1aRFFKVnp4amZ5NlJ4RW5MTDRxNng5WWNJRzVodUNWNkpqNUNiMlRMTEdadTlHbzlmeHUzN2liejIxQzdmZWplOEZHVF9obnBQY3dSdlMyYTZ5bnVqQ3ZjODVxRjJyYTFXZzF6c21oZ1BHWm5UVUlCc2ktWm5iMjRXbFBFNHlwN0FB?oc=5",
+   "date": "Sat, 28 Nov 2026 02:40:29 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Graphique interactif du cours des capital-actions (E2MYB.NX) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zYnR5ejVyTy0xQUtKUDBXRDAzS2diMUdWVTBhRUVMY25IQXl2OE1VdklQdDNUcjVrUWZiTUptTGpMRmdDRGw1ZlRUV2tod25qQmlycDNfaVRXOUFDZGJ3?oc=5",
+   "date": "Sat, 28 Nov 2026 13:54:38 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - Reporter-Herald",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKR2FWYnd4LXZuR0xpMjRIQ2duNnh0amhWdDZGRmNQUWpqMkZJbHRtMHoxWV8tcmRyWTRCdHNIaFBQVXRuY2lsYXI0eFh5dVZWLU53OHU0anVaM1pkUjQyVnQ5UFl3ekFIZFhMR0EwdGpJQzZqa2VwQjlWQVlEbzA?oc=5",
+   "date": "Sat, 28 Nov 2026 02:45:12 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "The Warnings Behind This Week's Stock-Market Rally - RealClearMarkets",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdk9JcHdPX1NPUVRmT2ROYVgtUVl6ZmkwbWhWUUp5dm5wa1NzSng3bUxBa08zalJ3U2VQRFBEc0xuR1UtZEhVNElLNEw5aDNjaGF5bEd5UENKN19PRllTMVp5Z25sY3JhbGRDTlc1UFpuM2hBTWFXdzlJaE9JMVQtdlI4dUFVcXFoSFF0R1EybVNXNzJMTDBwRUFNMl9OeUV6cW55d09tOGxjdw?oc=5",
+   "date": "Sat, 28 Nov 2026 09:06:51 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Closes Higher Friday as Tech Stocks Rebound - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZTkyTjJjR3prb3JIdWtZeVRJc1NHOFk1SU41WXlxcl92ckJqVTdiUEU3Z1ZWNlUwSEJDeVBOSHVaUWxfbE9JM05yVWhqQm9HZkdTWTdDeEZJVDRULUU1YU54U0VyR1ItQ0lMX21wZlJYU3FjQkppaUZ4c2NjTU01Yk1GLVk1Z1FMeEtHb1NxbzQ4SkFIWVFPZnRXV3Y1YjI0OTc0WFNSbWpRMU5TV09GOG1jZjRzUWtTUm9J?oc=5",
+   "date": "Sat, 28 Nov 2026 05:12:32 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Notches Best Week Since April 2025 as Tech Rebounds - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMUZDYkpSelM0dWJibDFZWjdraVJ2YUlXZVFLNkNIRDRFVmhFMGhPYmhaSXJLMDF4eF9nMGhGanY2YWVrNjVidE83ZEJ4eEVaMzM2dWNIcjZnUjBYQXFaM3ZNZXVoc1Vudm5OOVNreHVSTllqZXJhRHpPcng0MFdEVVgzeHNGQXJ5MFJzWV9MXzZaNHFOVFpIMXNVWlltaU44eVZuSw?oc=5",
+   "date": "Sat, 28 Nov 2026 03:07:01 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Wall Street vue sur un rebond après Thanksgiving, l'Europe poursuit son redressement - ECONOMIE- - Journal Chrétien",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rZ0pGVGpDY0xFbjB1ZDk5SmxMajlxdk5wV3psRk5md2NZMHp6eG1BbmxVZzlMampVNGNURlVqQ00xeW80bTVmQVpVc1lLVUYzZHNhRWx0cXNySWZncDFzekNlQ25tQXZKejluemdNZjVKMlYxVWthYnNR?oc=5",
+   "date": "Fri, 27 Nov 2026 20:12:34 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nasdaq 100 forecast: Stocks rebound, but have markets found a floor? - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGFaeGdfWUItclpPYnNFNWhQR1ZWTWpRTUl6LVF2dDFHX1NvRk5Vdks3cjc5LW1YQjR3VW9lNVNqa0Rwd1hIWmt4U2czUkttM1dlM3l6bWRETlNDaUswRWp5SXo1VmRHcnJpT3FNeERwWVE1QzJGZVY2U1BQeTQ0bjB1NVgtdWxvT0Jnd0s2NFc4MGpEWHFrYUw0anFaYkNEQWZPYnpkUEhJQUxQeW5ZMTlR?oc=5",
+   "date": "Fri, 27 Nov 2026 21:43:46 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Legend Robot Expands Global Construction Robotics Footprint to 500+ Projects and 10 Million m² - markets.businessinsider.com",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVGxPajRXQ1lzR1BVdDUzcS1vbTdDbEd4N2RKZUVQbWpmWnE3d0ljTDIzY0l2ZlVLd3ZUSDVhZXBiQVZrcTd5UndiN2lYQThUVmhtOWhvaFVmQjY1eDYtY19Xc2ZNMk5YcVAycG1NeUoxeXhlZWdheHNkcWRZdk5pcnRuMWFRSFdLR1haR25OanJFZnVBQXZDTjV2M21qSGZPM0E1MlQ2Q2tuV3pBeVB2ZnNfSTd4Y1RLWkU2Q1lUMGEyeGFiM252eFI3VkdoM2dNQXVESVp5WGJOR0pnSERWa1VmMk9VZw?oc=5",
+   "date": "Fri, 27 Nov 2026 20:41:39 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Apple, Amazon called out for 'incorrect' Taiwan, Hong Kong references - Yeni Safak English",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemxWQTJOVGtfMmxMSE1MYk9jZzdJLUxRYm02UUl0aTJXV3FlY2cyMW1HdGJEUlo1cjJWbWJoWTFxMHZGLUtteDBBOXBUSEloSFpsdWZLbk1RS0NFRWlHMXVHRmZLSnBxS08yc2FUTzFiRFBvVjR2R2w0YmhwSzVZdWtrcnQtcnFGUEx0bEhfWjlqUkpXYmdzZHBTTEVTOUNrTjhTNHBDSk9oTG4wSEE?oc=5",
+   "date": "Fri, 27 Nov 2026 22:44:14 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Seres factory makes China's highest-tier smart factory cultivation list - China Daily",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16SWJqSTZRcWxPcGZUOE43LUUxYUEzVnpVanJESHp1ZkdEUVRGSHFtODJ2cmJONlpiakZ5YWo1RFJuSEtoSlJ4cUFjY1k1engyUC0zSFNjMDd4WUNvSnBrVnVwTUZZRXlSQVExcW9ReUdXQ1g5dXRNaTdBVzJoQQ?oc=5",
+   "date": "Sat, 28 Nov 2026 05:42:58 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Himax posts $246.8 million Q3 revenue as AI chips gain ground - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XUUR0Vm1yVmlkaFN0dlJxOE9pSzlza3FTMGlxSWMwVjlsc3VRVDZxRkVXZU02Z0hWZUtiSGQySU42Ymo1YjBUMDQtaEFpT203d3VCOFl4elpBR25xRUlQdzlQRFBoM2s1S3dXUw?oc=5",
+   "date": "Sat, 28 Nov 2026 18:24:53 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin price is on pace for its worst month since 2022, down 23% - Opening Bell Daily",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ic0NnZ1VTUWwzZWl6RU1UN084MFFhazNGc3pUNXZ4RUZ1NXRySGdKTl9PSDFzOE02clhGREt5OWFXYUl6ZVVIX1hWWTFtM3dKZk1xN3ltUXpZYkNyVW9lcFphcjdVLUs5bWVyMDVILXBaUQ?oc=5",
+   "date": "Sat, 28 Nov 2026 18:13:34 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "The World Liberty crypto token backed by Trump plunged by approximately 50% overnight - Українські Національні Новини (УНН)",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUFFWFZGX0ZoREx2SHd6NUlOd1JGMGZ1YW5nV0VBai1hQ202M29zeE9mcERIejB2QnptQ3FzSmZzaTZhM0tvcVp6OVVlc0NqVDE3a1k2aFV3NnF3NkhwUXVOZjFaQW5RSzdPektSdWlBSVlwRDN2MmI1MWR0QzFBc2NJX1JXenhFZFhEZGNXZmZTcFlLdFJ2Z3FGTE55SGpabmwzMldCZnRTZkduclNIOFlrdVfSAbMBQVVfeXFMTkliTzc1RlFhd0FMakl5dXRVS0l0MzhoMG9VRjNSUlhvMmlDVXYyODAxUjA1bWVjTE5JQ3FRRHU2aXZoQy11X3gwZkRZV2xxSjgtUnFobGJDbkF4bzJwdjVRbko5NGxnQXc4LUtPR0lHLS1nOHE2ZXZXWGE1bTJLZV9yTWJDZDBoYjQwWjJzMmVlZV9qV0RHa0MwSFdBLVRwSGhmZ1FOZmVVb0dXZ0NlRmQwZFE?oc=5",
+   "date": "Sat, 28 Nov 2026 18:45:47 GMT",
+   "vu_le": "2026-11-28T19:00:36.149531+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "This Anthropic Collar Options Strategy Wins Whether the Stock Goes Up or Down - Yahoo Finance",
@@ -6356,104 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95NWR0cWk0aUtqeW9weGNXYkFmSkFka3pGYjRsTFVralBXLWttdEs3SkM5U0JxSWhod2RRbFNfbm5QcFNucHd3cHZUdHRtRDRRVW42Qnk5ekpjenJuTldFbWRqY1pDQThKZkU2MQ?oc=5",
    "date": "Sat, 28 Nov 2026 08:30:00 GMT",
    "vu_le": "2026-11-28T09:10:35.421672+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "First Majestic (AG) Breaks Into the Market’s Winners’ Circle. Here’s What Propelled The Rally - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnJVNTVIOFV4S04yeFJ0enlacnYtWG1MTFp3VldrR3Mwc1B1QnVnM0w0bkZaQm04LWhuVnJYSllUQzhFQkxvZnR0b0RFU21HemZoMHhPV1Z2UjhSMHdPbEdHYk9oTlNOdlVxSXB0LWJ1Rl85SFlUZEh2SjgtNFNUa3dTZGhzSG9EWk9KX0FqYVVkQ3FkQUtUZ0hCWi0?oc=5",
-   "date": "Sat, 28 Nov 2026 06:34:00 GMT",
-   "vu_le": "2026-11-28T09:10:35.421672+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian stocks mostly rise as markets calm after tech rout - IraqiNews",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZVhqeThTYmo1RzBueXhsejM5YUlkR3A3QmVubFFaS01WelBiVTNKZXVtSUx2S09Qem1XUjlDa1BZNkZTNzJNUDJBVnNnOFYxN0J4LTFZUk9fSUxRN3ZubXNaZU1Hb25udXlfdW9uLUJxaTBlR0xGaWRXTk5QZXFJSjNGMDI1eFBfZjBnN1ptYlRYRkpsaXJ3?oc=5",
-   "date": "Fri, 27 Nov 2026 11:48:41 GMT",
-   "vu_le": "2026-11-28T09:10:35.421672+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Prabowo says Indonesias market reforms are not about foreign pressure - ANTARA News",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNnd0SjhYNGtfRDN0VUVtV2JMRWMxMUREc2hnYUVIUzJCLUYyaVk3SGtJaGFkVHhhajVUa2ZmMXNYVlZ1NXRBWThJQ2txczE2N2RqY28ycmRuaW5WRUpGM21JQnpFRkk2eGl2czhfdlJMal9CMTZZZlMzc2EwUWRSUkU2OXo4M0l0MDAzM0FpX0YyTnBnSXI0c042TWE5aTlSUXQ4dUdPcVNoREnSAbABQVVfeXFMTUZNVTdDZFdyOXdSemU3a2I0SzNoUi1mVC1MdkFSRkkwZVJCeGQzY1hsV3p4OERJR0JIR2RVUEk4ZjVLLWRhRDUyYXd3MUdGb0NJYWVTQkhCZUdQUlJ4bEVKZXZneW9UVzBVeEVMMXVEM3IxOGhocXZ4bTBBS2RaTFJoV1pwR1FpbFAxYXdRVFFwa3RFMk5tOUFyREJSY1hYOS1yRlRnWHlaWEJYdWlSQXo?oc=5",
-   "date": "Fri, 27 Nov 2026 22:37:47 GMT",
-   "vu_le": "2026-11-28T09:10:35.421672+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "ASML Stocks Edge Higher 0.07% as Dutch Government Pushes Back on U.S. Export Curbs - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTFhFb1pidFA2RFliMVJQN1RfaGFMQWtFS09qd3BCOUMwcUVIZy1kbTA3eEtQakVYeTQwTEliMkFUeEszQnY5dkpCUHpxSFFtNXVpdklEbzN5NkxsNUk0N3ZCeXlCbzJPLVJNZ1BVSlpPQndzSEtLbmwtclVPeFY2b2pjc2l3UUwzMnlRbkFFdXBYOGFOMmplcV85MWFaLXdtVVBvbkludWhDWG4wckhRSXBfNktFOTVIbU1CZUhWdmlTZHFnUWlpd25IbTN2UWZkcVBDbTlfMA?oc=5",
-   "date": "Fri, 27 Nov 2026 18:14:52 GMT",
-   "vu_le": "2026-11-28T09:10:35.421672+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "USD1 Peg Slips Across Three Exchanges After WLFI Selloff - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVjJrZ2hoV19NLXVQMzB1eHZSVzZxNV9JZU1mN0hpMWlBdjc0eVVSRWN2aXlJUWpBUzZrb0VjOWJzaGFTVU9YMkowczN2NlNlazBpLWFVOHVtSHRrZGQ2Q201dmJPYnNZbHlZWENNeVhvajZIMHU1R2lTQWdSa2Q5a1lpSkVWTDFvRWhicDdwaEJoSDBPQXBQRjRfNXBBVV92M2dKSQ?oc=5",
-   "date": "Sat, 28 Nov 2026 06:26:34 GMT",
-   "vu_le": "2026-11-28T09:10:35.421672+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Is Emma AI? Black Avatar Stirs Representation Debate - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ3JmOC0wWEt4cDVTcnhlaUM0UGU4MUstSUJTMlJiRjlSZU9rYm5XVHk2bTliOV9Cdk5LZF9hQmx6NGRIVVYwS284cGdtckdGamhOamlVU2l4N0xGX01LcW50cmk4eXNLSktqdDdlSTg4V3hQcEN3RVRjalZHWVVUV2RSU1NucDJSWDhoOWFJSFNzbDdSaHBGU1lOVnpYcHdvVzF1bE8wZEtfSGpXT3c?oc=5",
-   "date": "Sat, 28 Nov 2026 09:00:04 GMT",
-   "vu_le": "2026-11-28T09:10:35.421672+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stock selloffs trigger a new kind of dollar bounce - WKZO",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUDVXelMtUUxpVF8tb0w4VTJHdWt0WktHdU1VNnhpa2hrY2lqTHZ2NllxbXpkbURfaUl1ZHgybUtwY2J5S3JHdDhVbkVjYV9FbjVmbHRQQ0pOcDF2MS1aaTZQVkhHS0tOYmFnSHpybUwzXzJTQUtTM0s4THBSM2NNQUUtaHJGQVFHSmc?oc=5",
-   "date": "Fri, 27 Nov 2026 13:35:29 GMT",
-   "vu_le": "2026-11-28T08:50:38.618500+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "TradFi News | Hang Seng Tech Jumps 6.45% and KOSPI 4.34% as Chip and AI Stocks Lead Asian Rally - Binance",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSE5IMDlvU2R1NzBYSFlPMDZwcFZIYzZMcS12eG5DRFktR2t2cmRlRnVUemQ4aURyMVdGZnZ1YjFiNG1pQXVIel9xbzA5ZmVKdkVMN0txdXBISkxpQ09EOHo3a2l1emNXN2Vad2RyLWhUbUc5d0k4d2hxdkxVemlfaFJlSTZVcFhObzRpTjQyWUFLM1NNVUFLQ05DZ3Z0TFhWUTBvMGtiaTQxbjl4T0c4SEE2bHZ6bElMZmZ2RW5kWERYNG9BaVV0WlBTVldQUjNPN2E2WUJWbnh1bDZqUGUxRFluMzFKc0pQOWc?oc=5",
-   "date": "Fri, 27 Nov 2026 13:08:41 GMT",
-   "vu_le": "2026-11-28T08:50:38.618500+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Sagility Ltd Upgraded to Buy on Strong Fundamentals and Bullish Technicals - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV2dvUjZSNGVDdHpLVnUzbDE2XzBrZ3JxZktveHFrNWJERThSa1AxSEN4RVhyZGNKQjhKYWhxVExDb2FYblU4Vi1OeS0wZjhKdFBscGVRc2ZYeENhX2U1aFBuczEtQ3ZtZlp5ZmN2NW1IcDc5VDFIZ1pacU1zX3BrTzlCQndjcnZsRG5qVmt2UjEtVktBYWttSTR0aEtTX0hYRGoyZmFrSVhKNzVtZnpyUksyYWNiQXVjN3pzb3VLendBNlpaMWJMd1pVazhONXVSaWc?oc=5",
-   "date": "Fri, 27 Nov 2026 21:32:44 GMT",
-   "vu_le": "2026-11-28T08:50:38.618500+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China’s rare midday vow jolts stocks higher - NAI500",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRGJ4RVh1aFBhNUE1MEtlSFR0Qk9iUUk1dkF4dlR0Y1VubXR2NEIxWkRmd1ptU045UHJQSDdlMXZHZ2pXTzVreW4xU0doN0YyRElnX0ZDa2NjMXdYNHFxSG9XTTFmbFFKbFd4NWpDeEFGYW8ySUZZXzVzZ2VuNW5jNHJR?oc=5",
-   "date": "Fri, 27 Nov 2026 14:15:02 GMT",
-   "vu_le": "2026-11-28T08:30:35.848496+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Wall Street Tiptoed Back Into Beaten-Down AI Stocks - Finimize",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSmJXeHBWVXJIZlVtanpjSmM4TExuWDR3eTJELWVPcEN2R016OVJwZHlFLUI3TklhMFpxaUtQd1RYZEpIc0lpeU5YRW9hMnh1UkNPaDI1OEJ3SmZxRmhHU0s4bFhJU1VjaXNhUTV0TlRCMkRUdVZRMVdrSmN6UHZoaWd0NmJCUms?oc=5",
-   "date": "Sat, 28 Nov 2026 00:11:37 GMT",
-   "vu_le": "2026-11-28T08:30:35.848496+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India markets rebound in November; domestic growth drivers key to 2027 rally: HSBC - BusinessLine",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVjNDelpFRGNDekktRWI5dlc1dkl2Ymw1MjdPQ0d2dlcxdEtLdURHQnU0eHpPY0kydDJnVmZ0TzhTRTQyWUJCTVBYRUVscTNoQ1B3aVF6MGpyRVJoWVNaOFhxN1dQU0E5WGdUM1RkNHlVdUl5bFRwejlTUlBjaXJsUlcydWNiUmsxZ28wY0VQa1FEckR1eUZHV08xLUdRMThaLXdwLWJ4Z0hnYnRuaVI5TEZfUlVJMHNBN1ZtWG05aUxIdGlyRmdldExuZUdQQXhnWFpUV0IwZkczTVdmLU43cXpwcHjSAeQBQVVfeXFMTlYzQ3paRURjQ3pJLUViOXZXNXZJdmJsNTI3T0NHdnZXMXRLS3VER0J1NHh6T2NJMnQyZ1ZmdE84U0U0MllCQk1QWEVFbHEzaENQd2lRejBqckVSaFlTWjhYcTdXUFNBOVhnVDNUZDR5VXVJeWxUcHo5U1JQY2lybFJXMnVjYlJrMWdvMGNFUGtRRHJEdXlGR1dPMS1HUTE4Wi13cC1ieGdIZ2J0bmlSOUxGX1JVSTBzQTdWbVhtOWlMSHRpckZnZXRMbmVHUEF4Z1haVFdCMGZHM01XZi1ON3F6cHB4?oc=5",
-   "date": "Sat, 28 Nov 2026 07:07:29 GMT",
-   "vu_le": "2026-11-28T08:30:35.848496+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Rheinmetall cuts 2030 sales goal to €33-37 billion, wins Romania Lynx order - MLQ.ai",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaHN4ck9TRW1aVGlKZmUxOTRmNzNNVXYtTTRjUkZaUmw3OWtaLU5EMzlOM0d6UVo3cTNOUk83YjFPb01sVVNaaWhkcExUN0dhcVZkOXh6VEhOenBia1VNVGRIUkt2cUtOQVMybl8zME5USHdrVk1UMzVBNHZQNEV5SFVfR2lhRWhCSEhBR09PRlZmODJfWE8yVzhB?oc=5",
-   "date": "Fri, 27 Nov 2026 10:34:46 GMT",
-   "vu_le": "2026-11-28T08:30:35.848496+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Nov 28, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcTNoR2NZWnJPUVdYdTdvSHBVOVVwdEg4aDBXZGxBX0dQN044UUg3YUxkYUZqNk16TUFpaDAycjBwMU1BTjFISW9BSG13djlqR2EyVUVZeTFHVTlkRjlaeTJ4NFRMMXdGbDBxN3R5ZW92WWFmWm1YaU5NM2ZueHR5TkFqX3czSXgwZGpOVmx4alZmVURjdUZKbldSVERBUW10R3dFQ1M4MndoS21uczk4?oc=5",
-   "date": "Sat, 28 Nov 2026 08:04:49 GMT",
-   "vu_le": "2026-11-28T08:30:35.848496+00:00"
   }
  ],
  "erreurs": []
