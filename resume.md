@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54394.55 EUR, jour -0.62 %, mois -25.34 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54283.22 EUR, jour -0.82 %, mois -25.49 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,9 +286,9 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
@@ -310,6 +310,15 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Nasdaq 100 Forecast: Anthropic IPO fails to calm AI worries - StoneX
+- [Bourse de Paris et Europe] Le bitcoin repasse sous les 60.000 dollars - ABC Bourse
+- [Bourse de Paris et Europe] L'Europe finit dans le vert, se redresse après des jours agités - ECONOMIE- - Journal Chrétien
+- [Chine et Asie] Chinese consumers turn to budget down jackets as premium brands face resistance - China Labour Bulletin
+- [Intelligence artificielle] Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound - Yahoo Finance
+- [Rachats et fusions] Cross-border energy and infrastructure deal costs - Global Advisory Experts
+- [Rachats et fusions] Altria's Cash-Offer Ambitions Put Imperial Brands on the Clock Until 24 December - ad-hoc-news.de
+- [Défense, énergie, matières premières] 3 US Defense Dividend Stocks With Strong Balance Sheets For Safer Income - Simply Wall St
+- [Défense, énergie, matières premières] Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail
 - [Marchés mondiaux] Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027? - 24/7 Wall St.
 - [Bourse de Paris et Europe] La Bourse de Paris termine la semaine dans le vert - France 24
 - [Bourse de Paris et Europe] Wall Street : les hedge funds réduisent le risque et réorientent leurs paris sur l’IA - Le Revenu
@@ -451,12 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] I left New York after getting laid off from my tech job and moved to China at 29. I no longer want my old life back. - Business Insider
 - [Petites valeurs en croissance] Redington posts record Q1FY27 revenue; PAT surges 77% to ₹486 crore - scanx.trade
 - [Défense, énergie, matières premières] The Vita Coco Company, Inc. (COCO) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] XRP price at Nov 28, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP Escrow Burn: Schwartz Rejects Validator Power - Bitcoin Foundation
-- [Crypto] What Bitcoin Did After Every Death Cross Since 2018 - 24/7 Wall St.
-- [Anthropic (FR)] Anthropic s'installe à Zurich, et l'arc lémanique cherche sa riposte - 24 Heures
-- [Marchés mondiaux] Stock Market Today - JournalArta
-- [Bourse de Paris et Europe] CAC 40, SBF 120 : la France en crise, la Bourse en fête - Le Revenu
-- [Bourse de Paris et Europe] Retour au vert pour le Cac 40 dans un marché toujours très volatil - Investir Les Echos
-- [Bourse de Paris et Europe] Les investisseurs profitent des soldes sur les actions à Paris avant le verdict de l'agence S&P sur la France - Investir Les Echos
-- [Bourse de Paris et Europe] LEGRAND Cours Action LR, Cotation Bourse Euronext Paris - Boursorama

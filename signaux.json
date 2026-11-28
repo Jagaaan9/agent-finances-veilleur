@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T17:40:35.310531+00:00",
+ "mis_a_jour": "2026-11-28T17:50:36.493344+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54394.55,
+   "prix": 54283.22,
    "devise": "EUR",
-   "jour_pct": -0.62,
-   "mois_pct": -25.34,
-   "volume": 79.37194971,
+   "jour_pct": -0.82,
+   "mois_pct": -25.49,
+   "volume": 79.41173083,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3395,20 +3409,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Nasdaq 100 Forecast: Anthropic IPO fails to calm AI worries - StoneX",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWU8ybzlxdUlpQzh6R1hNU0hOTDF6SllWeHhHWW1FZFI3Vkx4UXpMRjZfZjVrOFNVcUdZbEM2cmQxX1BaZVJmal9waTFFV2JZcHlYUXIteUhyQmdwVUJGRGJyQ3RZN2xxa210SUhUUGV2b2dOR1pCX0ZEcG1obXdGbFZzVkNWSV9pLWNCajF4V0FVUjZNek93dEczRWxpRUFNNFp1dmN0WlEydw?oc=5",
+   "date": "Sat, 28 Nov 2026 10:07:15 GMT",
+   "vu_le": "2026-11-28T17:50:36.493344+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le bitcoin repasse sous les 60.000 dollars - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS0IwX3RxVEhNMHpid2lWLUpaR1VYSmNHTWlxVFNZZnc3anJELUl6em1BUXBFdWVueTQtVDIyakEySTZJa3FrQ3R2WDVmUk42M1lIaFQxUmF0cktabjdvbWs4NjlTNzNveG1mSlFSczkwYmJXeUtfQ1V4a3FjNUxJeWlFeWZURi1yMUE?oc=5",
+   "date": "Fri, 27 Nov 2026 19:06:09 GMT",
+   "vu_le": "2026-11-28T17:50:36.493344+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L'Europe finit dans le vert, se redresse après des jours agités - ECONOMIE- - Journal Chrétien",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSVhvc3AyYXFiLXJSMWpOZmhQYS1SMGNwejhudG9tM1cwa0VhWWhGWmlYRWpubUZTeXRTSXFUSEEwTzZfTEtpSWYyOVdRMnhGZDFkQUNBM1hIYzFrS3BZcDVERl9NUjZtR1ZkX0RPMnVWeENTNUJZNkthRmY3YW5oLXJR?oc=5",
+   "date": "Sat, 28 Nov 2026 03:44:46 GMT",
+   "vu_le": "2026-11-28T17:50:36.493344+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese consumers turn to budget down jackets as premium brands face resistance - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQTNpM2RTS3VKbThoQzMxdi1kZHV2ZlYxNkhwSnFxM0pwMk9xVDc2SXhBSVdYWE5DdkZ0YTFGeEhFRC1oOVRCdUNrQnN4QUdFLWs4aUNQMDZjenQzc1lUQTFNSzVpUDRfdFR5dzc5V1gxZkN6Q3I1MWk3bVRJbjZTbUE2S210RzI4cl9IWVZEOTNzYkVZNGtmalh2blFMd1U?oc=5",
+   "date": "Sat, 28 Nov 2026 03:23:36 GMT",
+   "vu_le": "2026-11-28T17:50:36.493344+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbDZBZGpzZjRlUjBiejNzazFTdEFqUmRxV0QtMW11MEdYampNcUs3QVYzOGN1RlZrNF9VbURDRUZuM05jdW4xXzVIS1IyS29QMU1ZTHZVcHJjLW9IMjZmYzhXRW1YeGhvam5nRkJkVlFZdmIzNXBuZWxrbWthOXVpQk5QT1RSMkNKUTlvREQtcHJRUQ?oc=5",
+   "date": "Sat, 28 Nov 2026 17:29:43 GMT",
+   "vu_le": "2026-11-28T17:50:36.493344+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Cross-border energy and infrastructure deal costs - Global Advisory Experts",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNWxXUzh3R0Q4UW03S1RkZmpINkhpcEFVSDhubzUxM2dCRnMxV29CX1pNSTRSRjJhS25LSTRFeGlqN2E3UWNuV1hBNkowWjlLOEZnZEl4NTBmNWJQYkxzTkJieWQwb0dqMzFWdkNqZ2JCNEd5TG8wb1g0WXZjRWY0NUoxck0zUlVyV0x5WVgtZ0tNcERKd2lnSzdTc2ctdjJmYzVVaUFR?oc=5",
+   "date": "Sat, 28 Nov 2026 16:34:13 GMT",
+   "vu_le": "2026-11-28T17:50:36.493344+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Altria's Cash-Offer Ambitions Put Imperial Brands on the Clock Until 24 December - ad-hoc-news.de",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWmhuOFZEcndkYmFDLWVWQllkYlNGU2l3aUdBR3U1cnB5RDVoWnk1RjRSUi1wUnQ5bThoNTg4ekNwT29Ic19DeUI5TEhfRTZwdHRzUTFUQkdySTZMcDdnU1JrWUk5ZU1oUGh6RU1mZE1iZ2c0c2xhOXBLQWlpWmhfckRETXZsQkNHWFVDS0tadHEyUVo0RzRsMTFSYTJLTHBqYXBKRkpkaWJCQV80ZWxwV1REdHduZGo5Zms2WXRxV0NIMkNPUUd6MUozVGNzUm9mZTBEODRsTTBRZ3J2N0VSc2g0Z3l6N0k?oc=5",
+   "date": "Sat, 28 Nov 2026 16:03:55 GMT",
+   "vu_le": "2026-11-28T17:50:36.493344+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 US Defense Dividend Stocks With Strong Balance Sheets For Safer Income - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd2J6OU9qLVNvbDJEUG9zSGhnMkQ4OWtHZHRSMFJxU3hNY0NPdXlGMk42cS0wX3NTakI5ZVc4cDY3bmpzUGFnWmNTMGFSQU9hQTlDUUtYRkpHVEQweWt5WUtaMDJ3cEd4SHBNZ0htWDBMOWlNN3pLQTd3UkNyNHF2NUx0aG9pZXNhZkVrZUk3dWV3eWlFMWtPY281Rm9VOWNfMHYzQmwxZGQ2YjBtXzVwSm1SSkVESVNMOHlQUGE0MFREeHlTeGJ0OHdDUGl3MnVCMnQ1MUF30gHWAUFVX3lxTE13Yno5T2otU29sMkRQb3NIaGcyRDg5a0dkdFIwUnFTeE1jQ091eUYyTjZxLTBfc1NqQjllVzhwNjduanNQYWdaY1MwYVJBT2FBOUNRS1hGSkdURDB5a3lZS1owMndwR3hIcE1nSG1YMEw5aU03ektBN3dSQ3I0cXY1THRob2llc2FmRWtlSTd1ZXd5aUUxa09jbzVGb1U5Y18wdjNCbDFkZDZiMG1fNXBKbVJKRURJU0w4eVBQYTQwVER4eVN4YnQ4d0NQaXcydUIydDUxQXc?oc=5",
+   "date": "Sat, 28 Nov 2026 15:10:23 GMT",
+   "vu_le": "2026-11-28T17:50:36.493344+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQYTVsUjhxdDVoX1dhLXBnMHJNbGxHS1I4NGxfamtralh2TERyY3FzS015emI3VUFZb1lfN1R5dWxZV0NWNmxMOTBUSHgxZnJsQUtud3RwRVFqWkF4Z0FlZHZwXy0tajFnWS1HWU1kWHJrbzlfWkdwbXVLR09tdVpaWV85ckdPOWdidEUyR0lzVmQ0dTBRUTkzTWtZSGhRNHN6ejE1OUxWckZFSFdNRjR6UEFtOVYwd3ExWFRyNkkwcm5uNlBTQ0R1Q2FFRGR2blJHUFdRX0dXYzVrRXdPU3ZCUlNUN3YzOUxHNHJfMkpqUTBuQV9QTmg0SVhOVkF3Q0JCWE9SMQ?oc=5",
+   "date": "Sat, 28 Nov 2026 16:10:21 GMT",
+   "vu_le": "2026-11-28T17:50:36.493344+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027? - 24/7 Wall St.",
@@ -6391,69 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNzdQOXpVakpha0NXS29Wc3pJNXRoT0tQci12WlJMbFZyZ3VlUWt5Q2duZWxEMTlLQzBPZGhndHY3TU9qbVdydU50MXBBSjFOdTNMcFhCQzhfb09VMlhoRUJmSWlwai1iTGNHQzVTd0UtMVhQN2NDRWRzVWlZdW9RUTVwYWl4Y21aVGZfbFcyWHZqck1RVnc?oc=5",
    "date": "Sat, 28 Nov 2026 06:11:00 GMT",
    "vu_le": "2026-11-28T06:40:36.701330+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China signals strong support for stocks to stabilise expectations; Shanghai index returns to 3,600 - 联合早报",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdVlJY0V4TVNNMGIwdVVFVG9neGlNSmg4VWlJeUx2czNzVmNfeENKSC1QakpDUGxuNjVsc093b18wcmJDYnpOcl83b1hLd05ZOWJUYUg0S0dtai1KUW5OOFpEYWlJaUJTNnVFbzVOUTJmZTQ3U1ZpMjNpQk0xbFRLdG1OLUlIYkdTZ0tVd1lLUm1TVHM5ZllLNEF2bnZiMmQ5aWRQQkh5QTk?oc=5",
-   "date": "Fri, 27 Nov 2026 07:17:42 GMT",
-   "vu_le": "2026-11-28T06:30:35.823784+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Stock Market: Major Chinese Indices Post Largest Gain in Two Years Following Beijing's Announcements - Idéal Investisseur",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLUFEbVVZRmpUQno3SGw4RmFUZmxPdG9sMnZiMlE5eGZmMHl4T3ZMUTZTMEhQLUpETTc3VGRTZ01COEJRLXhsLXdjRmNaa3RDa3hQMHJmclNCOVY4blE2RkxEOTlNT3pmTXgzeUxpaHpEQ2VtbU5JRERHcm1RWUoxOGJ2VHQ2OXRqMVFtbklJc1RZV2Y0MjJwUFZVNUJkd2ZXd21nakNoam55aEZxcVlhMDVvNjExMkhkTkg2VEoyOTdXRnJqZVRtSWlscFoxQUdiQzRHbVM4UnhlTzRfRjhKNXpUMGRNVUItV0xJUjQ0N0phVmJKSUxqN3dGVktGdi1m?oc=5",
-   "date": "Fri, 27 Nov 2026 11:44:00 GMT",
-   "vu_le": "2026-11-28T06:30:35.823784+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Himax Stock In Focus After Summit Raises Questions About AI Growth Plans - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNakJRZlp3dGFIcm50VnZpV0dQVm4yZ3FObFlRc3M1aUV4QjRFY2w2Y3NLUmltMml6eVpDUGpEdG5LS01OSUtMa0lZaW5BU0c1RWFWWTBNanM3ZXMyb1RXSGNQUnNaSC1MTWRDNnM3dEpKWVFQUlR2dHVSTXlwYTR5QWRXNzFralF5c0JiMGl4RkYtUTVZRXZ1MmhHWldLZW9PMjZpaThmYkIwTVp6LVZmWTBCaUlJUTlqal9vbGhYU1RUVHJUcTgtOXdPNFBlTVowd1JNakJrdUZ5UdIB3wFBVV95cUxPRmVSWkowMk5TQktqczllaTQtNjBlaFJKNnJObmJHWG1PTzB3elVZM3JKYmlSMmpyaWFUTFd6UExGb1E4cXd6YVdhcFNDM2Q1dGJzY2poU2dQZktSUjdNZFZxek1DUUdYSGdqZjVFX3RmSVJiN0FUNl83Vkd1NV9aNVd1X0dPVzJLVmQwbUM2N1pOX2R0eTlVeWY2Ri1HOVZtRzhBQlQzMmJVb205SFMwdVBsQkkxR0pGUWlmc1pfZnFmSFhOcWk5OFFFUTA4MFo0ZUgwdmZ5RWxHOHpUWWc0?oc=5",
-   "date": "Sat, 28 Nov 2026 06:12:30 GMT",
-   "vu_le": "2026-11-28T06:30:35.823784+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Swarmer (SWMR) Stock Fair Value Moves Lower As Analysts Weigh Ratel And Sector Reset - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWkxjcHdrLWZXeVdnLWtpYXRkOTZZeThLZnM4R3lzT1R0MjhQSTkxNnh1WVhUY0hZMHZrMTZEREhGVXdjclBwUGpsT2l1T0pvNHNpQy0wS2gzY3lvdXlwV2RNaEhBM05zejg3cENlYzNZZGc3T0UyZW1zZlJ4QVkxRFZ0WnZVNFBiZnROa1IxUHUyakNXSUZhUzhB?oc=5",
-   "date": "Sat, 28 Nov 2026 04:11:00 GMT",
-   "vu_le": "2026-11-28T06:30:35.823784+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Over $407M in crypto positions liquidated in 24 hours as longs take the hit - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rTFR0cVBCM0VGX2RXMVM0V3Q4ZWViUHpsOWd0aEtTRUZKY1E3RkZkUXJLSjc5THlYSzk3aXhFSThDd19DN2ZMTEgwX3llcUhSbVQ5OWd4ZU5jQXNDaWRYQVozNjNmUTY0UFg5czVZZkFDcUVILUxrLQ?oc=5",
-   "date": "Sat, 28 Nov 2026 06:05:03 GMT",
-   "vu_le": "2026-11-28T06:30:35.823784+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Dernière danse de Christine Lagarde à Bruxelles ce lundi - Investir Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQejY2V0QzNWttQ0thTFdZRExETEs3MHlLVXByVmNteWI1Q1U0S2JHbVo1bHhOSDFmTDFpbG9WVXlnX1pacm9YSk9ia2JnSjROYVhZLTVDY3NoelEyY2F2alROX0w1WGZEZGtvd094c3JXRlM2STJpNkY3UHJKWENJeExGSjhRVjdnNlJ2NXl5NHZUUG8xR1h6Tnd6TUd3VDJfY1Uza2dSbWlIMnlxMlp2cEZUNFV1djZKOXY2Z25hU0d1SDdlVnc?oc=5",
-   "date": "Fri, 27 Nov 2026 14:55:08 GMT",
-   "vu_le": "2026-11-28T06:20:35.278170+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The First AI Stock I Plan to Buy in 2027 - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsMmVCOE5fOU9tYlNwaldrMnpiZVlKVUhlR1h1RDBTLTJnWmNLWHBlUkRIdmNSQ0c2WGhnVUhyQlZfbXFKM0pLVF9FalZOcS1TRTcycHo2a25aeV82eE9aeVZfMm4yUldibWFaSWxIZDRBYjMyNUE?oc=5",
-   "date": "Sat, 28 Nov 2026 05:20:00 GMT",
-   "vu_le": "2026-11-28T06:20:35.278170+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin price today falls below $60k as whales buy dip, ETF outflows mount - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVG5RbV9WdldtMjdNQUg3YlpJeHNjYmEzeVFyLXVQV1NkSW84TFRKMXQ0LVM3cG42WkZsYWtpRHMxZ0lnQ2RnRFAwc0NuU01FZmdSZ2dhNklrQzNLMkFjM2dzTU94MGlOMnVXczl6SVBsU1hwZmpEZEJlVXk3ZzBDZXVkSFg4cXhLem9lNFBrRWtNR0x3Y3pTRzZGODdxQTFuWWZpVi1peEdGdGhQZy0zNVJOSmRtaGVhS21qNERFTlhESHNMc3lIZWowYw?oc=5",
-   "date": "Sat, 28 Nov 2026 06:03:09 GMT",
-   "vu_le": "2026-11-28T06:20:35.278170+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "[Weekend Money] AI Regulations and Weak Domestic Demand... Q1 to Be a Turning Point for Chinese Tech Stocks Next Year - 아시아경제",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zWE1MMVhoQnR1WmlkZ1NiVF8yVUQzNEJ5Y05sM1NXQzFCZVA0QVA3WlV3cHA5NG0xRkFKaWl4VlR1bHNOdWNLNWk0aXRYS0oyM2NhRXg4VGtVN05ncHJaR0owclNObk5Xa1VCVmk3QkVKTE96d0dja2tB?oc=5",
-   "date": "Fri, 27 Nov 2026 22:50:00 GMT",
-   "vu_le": "2026-11-28T06:00:40.611876+00:00"
   }
  ],
  "erreurs": []
