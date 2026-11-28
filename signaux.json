@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T23:10:34.910890+00:00",
+ "mis_a_jour": "2026-11-28T23:20:41.654392+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54319.43,
+   "prix": 54322.98,
    "devise": "EUR",
-   "jour_pct": -0.76,
+   "jour_pct": -0.75,
    "mois_pct": -25.44,
-   "volume": 90.71163044,
+   "volume": 90.83648978,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3385,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Patent Settlement Could Change The Case For Credo Stock - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObzl2X21sbDUxMjhiTWRSZ3l3aUt2aFVxd0tVN2dpMzRZaHFYbXZmRkI3Zm05cTVBakFUMzZwejA2M0Z3d1Jfa2lwQzZQN2dPTHAtdlRiWUxXTFM4VFJiZkJWYzJvOEJrMXNhcFRJaEJaSWt2VEVvaHduMm9QSmc3MHBWeURtSTl2YzhYaHB4VlJUSlVINUYwQlU5N1cxVDdQbkRaNmNSX2dJTVE4R1BveVkwekdHZXBVOEMwVUkwMFlsdzdGNEVWblZnLTBQSTFlU0s5Q0VVblJJSW54RF9qaUhXVG5OQmVzdGfSAeoBQVVfeXFMTm85dl9tbGw1MTI4Yk1kUmd5d2lLdmhVcXdLVTdnaTM0WWhxWG12ZkZCN2ZtOXE1QWpBVDM2cHowNjNGd3dSX2tpcEM2UDdnT0xwLXZUYllMV0xTOFRSYmZCVmMybzhCazFzYXBUSWhCWklrdlRFb2h3bjJvUEpnNzBwVnlEbUk5dmM4WGhweFZSVEpVSDVGMEJVOTdXMVQ3UG5EWjZjUl9nSU1ROEdQb3lZMHpHR2VwVThDMFVJMDBZbHc3RjRFVm5WZy0wUEkxZVNLOUNFVW5SSUlueERfamlIV1RuTkJlc3Rn?oc=5",
+   "date": "Sat, 28 Nov 2026 12:13:32 GMT",
+   "vu_le": "2026-11-28T23:20:41.654392+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The AI GPU Paradox: Nvidia, AMD and Intel Diverge on Supercomputing Strategy - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMVnVYaU1zcWJqWnRETjdrVEkzT3lwTDJpamU0MW5ySTI4MTI1ZjlwUDZuYjRiOUlZZlNtajE5My0tdENvY0d4TTd5MlBIMmlneWJRaGZtbTJydzN1NDk4WENWNno1VHZsdW1Kd2hZTl9HQTQ0T2c?oc=5",
+   "date": "Sat, 28 Nov 2026 22:35:00 GMT",
+   "vu_le": "2026-11-28T23:20:41.654392+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Aave Drops 3.16% Amid Broad Crypto Risk-Off Sentiment - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TRmRBUG4yVjFpR2tENS1FcnRZZGVOWXp5NDFzTjJKdTRxUDJ6M2NFTl9pU2l1QW5fX1JwRm55UDdnSnpXM0NaUWZmcjB5czFuNGhrMlMxVUJkcHB1SGl4SjFOX0xxT0RaQ2ZCXzlTSFU?oc=5",
+   "date": "Sat, 28 Nov 2026 22:04:30 GMT",
+   "vu_le": "2026-11-28T23:20:41.654392+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Decline Threatens Silicon Valley Startups - Demokratis.co.id",
@@ -6432,27 +6453,6 @@
    "titre": "Anthropic's Dario and Daniela Amodei may have just made a $560 million misstep - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMEVyQjJDbk9hZFRvdVlWQ3pIZmdRNTJtVzdOMnBpY0ZQMlB6aS1mZmtBNU1VaUFqbmhQYV91SVZUU2Q2SldWWXRYaFVIdGllRWJXZkZENGtmNmhLaVQ2Q01Db3dPblMyUHNZTTdFaHhvMlVJUWgyZUpoemJDbVJkeVRoYnozN2kycWI1RHdOX21qSjVHdldjYWtwbU10cjNLU0xDQVB6SUZZemE3V2Y1RFBMN2sxbWFGbVFNTWVFQU9xbmdlNm5tUlpHZUJKUQ?oc=5",
    "date": "Fri, 27 Nov 2026 14:13:38 GMT",
-   "vu_le": "2026-11-28T13:40:36.760900+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "BCE – Pablo Hernández de Cos en passe de monter à bord - News Asset Pro",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMTRhVFcxODdiekV4RUZ0X044V0pYdC1DLWJmemphRjdIT0NHclBnSlhCcHdHWHdFS2JVUThQdU9jSFFGc2FpeFR2bUtnYkFBb3RGOW1fcVNvZGNRQS1pNFB2TGQzbWNWZUQ3WjhVR3J5VGtQamdybDVfeDQ4WmtuQ05xS2VHS0hPbG9GbEZZOWlPQQ?oc=5",
-   "date": "Fri, 27 Nov 2026 14:22:00 GMT",
-   "vu_le": "2026-11-28T13:40:36.760900+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Automakers showcase smarter EV technology at Guangzhou auto show - Chosunbiz",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS0k1NGl0WUk5aXBUYXpIVWhSMF8zcVhxTG5KOVMzbjVaamp6VG1hQzVWQXdVV0NzZnQzenI4d2dMaXNMM081V3pKX1gwMnNHMGZpMDB1T1o4T2pjWW5MbGEwbW1PX2ZLWWlzcXlWMjdxdmRFQ0x2YlhQOU91eWdFZ29R0gGWAUFVX3lxTE1OSVFDOEt1dmktRmJHQ2ZtbTlqRmpZZEh0UHlIaDRCXy1hTE9oUkYtcUN0VS0tZnlaaFdCSUtRUmdGZGFmQVo0bkVNRXcyS1BaX3RaNmFQZlRMNnlGWldKTWd3S2pycVk4Q2NXYkRabDY0di1WVVhnQmxNOGRaay1KTGNaWEtmdGRTZVdMdXdpMFJpTnlVUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 04:45:00 GMT",
-   "vu_le": "2026-11-28T13:40:36.760900+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Interpump Group (BIT:IP) Stock Trades At A Premium To Cash Flow - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQVJWUFpoU1lqclpxc1QweWo3RHJuelZrNl82bEFoZzJ6dWtqMDAwa1BBOHUxcHFkbkRZNF9CVnp6WjNJSHp2azd3Q0lIZU9SZ3hEcWF0bFFrbFRTYm1ONmgwWEtQT2V6WFRZdnhuVVYwbWU1TG42eWxJU3FaR3Jqb1p4T0JLaElxQWRrN3FubHBRa0xUaEZYLQ?oc=5",
-   "date": "Sat, 28 Nov 2026 12:12:55 GMT",
    "vu_le": "2026-11-28T13:40:36.760900+00:00"
   }
  ],
