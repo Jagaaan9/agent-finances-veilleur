@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T07:40:36.160120+00:00",
+ "mis_a_jour": "2026-11-29T07:50:38.960950+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54437.76,
+   "prix": 54361.76,
    "devise": "EUR",
-   "jour_pct": 0.31,
-   "mois_pct": -21.8,
-   "volume": 24.32394271,
+   "jour_pct": 0.17,
+   "mois_pct": -21.91,
+   "volume": 25.43916862,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3399,16 +3385,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Graphique interactif du cours des capital-actions Flow Capital Corp. (FLOW.CN) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsQkU4LVExbkdUXy1KY3ZLbFd4bG51N2JyUnhNdjdmdExIOE5oTFdCWWhQWXVJNlVROFpQMWVkZ1JiQ3FGN0Vwc2VZbzM0YWNFRFNMZUo0WlY0RDk5SVE?oc=5",
+   "date": "Sat, 28 Nov 2026 22:43:53 GMT",
+   "vu_le": "2026-11-29T07:50:38.960950+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - TribLIVE.com",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94SDZVdzFWcjdnaEM1WFN2QW1kVG13OHp6akQ2aFB6d1ZFalRLeVVYcEhndEVMaEJ2LUpEd015bl9TZ0xjcUZJbVFlT2lPNTc3bFZFbjdn?oc=5",
+   "date": "Sat, 28 Nov 2026 20:45:42 GMT",
+   "vu_le": "2026-11-29T07:50:38.960950+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Des experts révèlent deux scénarios opposés pour le prix de l'or la semaine prochaine - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmU0WjVZS1YyWkFFOC1rRWN2VjNWTmhmVnFNcTNpMVoxWjNqS2RlUkpwemNRVkNUTy01eTNkdnlNZDQ4SVMxYmtENE9NR01DRVRmRy1MNWplU2dkdl95UXRyeXhxQThsa3pZekpxbG94U2JNd2pkUVhVY1NoanNZQnFLR081QkdiWG9WdGxTUFlZS0tQcmx3YkFlMUhkbVp3aUtLZjNnY3Y3aG53eExaYQ?oc=5",
+   "date": "Sun, 29 Nov 2026 07:42:58 GMT",
+   "vu_le": "2026-11-29T07:50:38.960950+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India has world's most vibrant capital market after US, says Jefferies report - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYU1DaXFoVW5EendyU0xEdTdLRWlQNmlfU28zbVpraFJ2M0R6cjJiUFh3WnFsSXF3TTBxVUdvTndmMzlpNkVlRDdPaC1KM0Z1ZS1OY0o4RDlMLXNVMndoemlmMW5YVy1JUzBRdUpBX1FEZWVpSlJTaVh2YWNSb0Z2NzNVSlVqeWpJMlpCZzB0bEFyalU5d0dyOFE3Slpobi1nWGE1N0R3MXZOTmt0czVZNjdIR3lrRmhUWVY3WUdOMDFlcElXTXlOTlNZY1VfbjViaS1GV2lNMlBhZVdpTUNVREJBRVpyS1pXTW10Z0ZUX3VJMlHSAfgBQVVfeXFMUC1OZ201M0FPRE96dEViZVEzdnJMMGxMRTRQVUlHb0lXNjRMUXVLT3JCbXVBeVY5VV9EeENPb2NGU3FDeEpGN2oyUVIwaUFmdzEyRlZoaVU1WU9EMVBMWGxMTjVDM3FIRzh0RGM2aV9kQmJOT0txTjlMRFI5Q0Jtd05YZzBTMXZpWXRUejlYVHdQUEdQMXY5MEpRQkYtSlVSWURZa1hTSC13ZHdPTnNhUmZEeTIwSTBYYklLVjl3UHBmWUtfekpmenlfaVVyTnRuMllKb1k2YXExejZxVi1tM01aSzlrVlk0QjhLa0M4SlNVM29lblhnSEk?oc=5",
+   "date": "Sun, 29 Nov 2026 07:43:00 GMT",
+   "vu_le": "2026-11-29T07:50:38.960950+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India says VW's claim rivals import car parts the same way is 'misleading' - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd182djZhaFA2MWVpRUFITnZuUlBvZldRT0RzZXhpZ1hhMHRVOHB1Zy1tSkgxZDNHcVhHYzJTamZKM2dsV1JvSmQ2MmZseTl4NkZ6WG5GX2MxZUNhUDMwRGtDQVJWN3MyM2FYQzFKX3RERGNqSnBiU0RDNThjQmVvRW5WdTZUU001bGlHNTFVUUcyMTgtcmtjNXlwWWhyaHRRSlg3QzlaQm5iQ2c0RndCelpvNWV4Zw?oc=5",
+   "date": "Sun, 29 Nov 2026 07:29:00 GMT",
+   "vu_le": "2026-11-29T07:50:38.960950+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Tokenized Anthropic Stock Holders Double to 4,335 in Three Days - www.tokenpost.com",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01NjgyVjEtdC1CUHpZbnlvREFHRnFWdHBzb0tabEhER0RoNkItaWltYkQtN2ZLcXIxTk8tNlZYRHlWZ3RFWkRRSmM3dkY1OGxzbmVIMUJIdlU?oc=5",
    "date": "Sat, 28 Nov 2026 19:12:10 GMT",
    "vu_le": "2026-11-28T19:20:35.782507+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks jump to close out erratic week; Wall Street's best in more than a year - Hays Post",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wWTdNV0RqdmdaRkJRZlZDTnd5X1ZkbjZZRzhsSl9uNDdrajRqVnNLSEwxUFRtZnNDdlhyRzVMbE9rcTU0aF9BSlpZTVhxUGhLWHpFdkZfZWpneDYxX2lPTUtIVDkwRU04dkUtR2ZyazI?oc=5",
-   "date": "Fri, 27 Nov 2026 22:46:26 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Bitcoin slips back below $60,000, missing out on Wall Street rally from Thanksgiving break - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPb0M0a2duUnhxSTZ0aVRmVWF0SkhhNWxGMm9GRjh1RWtBUXd0MUlzeUtZNC1mMjZTbXZNOGpyUFM1TFl6SUdKQU1FZC1ISDdRRnVZMlNDMXI4SnYyQmRldE1VcS1oYVduaVdrRzhuVUZ1bExRR0JRaVlGSW1JNHlUc3dBNFdPN3dieXAxSDFBdkZHazJvT1lLdExpNXRENE53TWltX0tiQV9XdzZzNFlHbWRSRDNseXdRMGJhaUZxN19QSDZUYk1mRUFwbnRMdE12b0xNYUlVOWNDWGdqOVdNV204M00taUtOd3hB0gHwAUFVX3lxTFBtQThVbHk4MGJrOUlGR0JFMXlYS19wbU5aMGMyRE1KYkI2M1RSNDh3d2Njbjl5UThheWV4WDhVQWxrc1h1MWhiZGxTMjBHNnlUbEY1ejRBOFB0Ml9mQzhBRk9STUhPd0NrWjgzZDBkZm9wVnFWcXQtWm8wUjk4aGtGZGZvTkV4ZXZEYU5CR0xzTC1vcDVqOElIU2t1dDk0ZG1ZQk5BbGhBaldHdTR0a2QtVmtkQmRwdjVaRmpadjNGbWpxY3Jaaml6b09sMUxCNjhoTUhSSVhZcUNqRkNlc0ZxY255SUt4YVQ2U1JGSGtHTg?oc=5",
-   "date": "Sat, 28 Nov 2026 01:45:41 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock market today: Wall Street rallies as S&P 500 jumps 5.6%, records best week in over a year - News24Online",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSHNQVFZDdUx3Zk4yTUJfRmdaTXlmaFZLdHlOb1NIWkdIQzY0by1Fcm9vV3g3WW9wcElCZG5qdHNQZGhPYnBRekJCdE5GeWhMVVh5Yjh1bGRtVW9nTG55SHhMUXlVTmllYzJHQl9SaHhMQUQ2UnFkTzdPYi1UZm1vZGlSa3FoOXlURVZKVWZqemZFcjBoWFNfVDQ3aHk1RmlwdzdqU3RndENlWHNjZldIODU5UE04R3lKZDloRzZDUHF4Z05hR2QtNFZNN3pZZ9IB0gFBVV95cUxNZ1U3VWpCakJmQlNTYzJYOGw1UDQ4eUxvQ2E2OUI3QjJCcFQxLXdvY2ktMXU3dlQ2cGZmWGdJalh3VEF0NlkydW1ZTkV1Tjk4cDBWME1NMVJpSDdYY29aVlAyY0R5UjYxSVpaNFowUnhvc1B1cGlNX3hYUkstV25qaXZZVy0xTXZUaTFEamZnWjFBZjFSQWo5eE0tbEI4TFdQTVdEbFVpdzlTLVZIVGRpZVJJSHZ6d3N3dTNQVC03c053M1RONE03RGpXRzFHOGlnUnc?oc=5",
-   "date": "Sat, 28 Nov 2026 01:39:15 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Dow Futures Rise 1.18% to 50,821 in Four-Day Winning Streak - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVFA3SHNWZ3FpVTd6T25pYUNBaDlhUEpIaXF3aFlUOEVBYUFGdXVDNU1mSmV5cm41czZaVUFnbnpBTEJfczdRbzdiaHNReE5Ca3JJeFM3eXYxVE1ZR3BZNlpzMmRiNEpDOS1IZHpKT1pKdXBxZ1VfTWpYSU10VllkRG9UQlVVVnlDdjF0WnQ4WTlGUlZOZlJGeWJFN1VnLWtFa1lzdWxnSWdPdUhQbHhuSGZJUEp3ODRfY2c?oc=5",
-   "date": "Fri, 27 Nov 2026 19:23:27 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Intel Stock Jumps Over 5% to $57.40 as Chipmakers Rally - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTB4YmQ1eFYzb19pYjBXVm9wTTNadTlkc2tDM1NWNlVRUVcya3hTRGZGcHRCOFJ6bnAyQXVoR1FfeWxHQVQxTWpkeVBOU1ZVSkZmU05wQ1NuNUQtYWoxTEo1bTVsWFBkTmZwWGM4ZkVub3ZlTGlxcTVKMW1lcEtKa1hsN3I3RDdVYVA3bkZKUF9TTEp5dXJOSzgzYXlpbTItanVUTDc2X3B1Mmt1cVM1VWRn?oc=5",
-   "date": "Fri, 27 Nov 2026 20:20:32 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
   }
  ],
  "erreurs": []
