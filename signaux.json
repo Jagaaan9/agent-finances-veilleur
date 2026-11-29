@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T19:20:35.015345+00:00",
+ "mis_a_jour": "2026-11-29T19:30:36.642061+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55367.11,
+   "prix": 55172.12,
    "devise": "EUR",
-   "jour_pct": 2.02,
-   "mois_pct": -20.46,
-   "volume": 113.74279331,
-   "volume_relatif": 0.55,
+   "jour_pct": 1.66,
+   "mois_pct": -20.74,
+   "volume": 115.08162587,
+   "volume_relatif": 0.56,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nasdaq and NYSE Arca prepare for 23-hour stock trading starting December 6, 2026 - Business Upturn",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONmwxRUFCYzZlTk1TN2NKNjFGNlZtN3VNaHFwREgxUGlhZG9LTWw0LUlZRUVDNDhadDE3QVVDaXRkaDJSWEI0bnRya0k5eGMwOFZNQ2lpaEhlVGlaejhqREl3d185akhXVW1OOXFCOW9ENnhGZ2p5SzQ3WVhXU2k2NDFPRmFMWTlKX2RMclBDRGZISDJDWU1Hd0VzN3YtX21aSU5wQzdtc2F5ekFPUXZOM240R2hnSEsydHd5cXBEZDhpRTlPejhJ?oc=5",
+   "date": "Sun, 29 Nov 2026 18:57:00 GMT",
+   "vu_le": "2026-11-29T19:30:36.642061+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Wallet Wakes Up After 16 Years, Fueling Quantum Attack Fears - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5uLUVUUDF5SG00cXRtaHVHV0x3NDZJM2NaN0lnS2lOcnBrOFByS2ZNaXhaOWNDUllndmU4S215RVdKSmt3cl9fSHVtX0xwaUxHd0NnSl9ST1F2MHJ5RXJ0VC1DR2t1VklOUHdITkZkcExzbDYyYkNtM1VUdw?oc=5",
+   "date": "Sun, 29 Nov 2026 17:56:16 GMT",
+   "vu_le": "2026-11-29T19:30:36.642061+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic: The AI Model Moat Is Here - UncoverAlpha",
@@ -6439,20 +6453,6 @@
    "titre": "Nvidia CEO Jensen Huang has returned, but not all suspicions have been resolved. Appear at the open - 매일경제",
    "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZOFREQzNqYzhTUnlJekhpMkpBb2F6WTFOQ0E4LVZ0SDBudWtxMjc1bWg4RlpOMlM0R1daZ2JwODFxcEk5c0VQRHFSUVFpVFE?oc=5",
    "date": "Sun, 29 Nov 2026 07:52:27 GMT",
-   "vu_le": "2026-11-29T08:10:38.317229+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "SpaceX Stock Jumps 19% on Day One — What Happens Next After the Historic IPO? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONUc2dEV1V0hHS0hXV3pZc1dyc0Zza1otNXl2QnIwX3F6bTF3M2JLZk5aUFVxUE91YV9lX3B6dHllX19hel9jSEYtMnpaY0NVZ2s5OWJMSUt4U09ZMGE1Z0lIZ0RoQUtKQUZwOUFJb0hBVHIyMkh6NWE1N3I5QzMwcnFvQ244b3FGNHQ1TDVTZ2tQb3ZhQWRDMlZfdUNmU3hQVDBWX0ROb3JnaExnRVRiYl9ycm9wYUFuUHhJTkpwRWlCckswT1R3S0JvNVZlRG1ENks1QTA4UGVKd09lcm5JczR3?oc=5",
-   "date": "Sat, 28 Nov 2026 19:41:20 GMT",
-   "vu_le": "2026-11-29T08:10:38.317229+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "EU merger control foreign subsidies new: a deal readiness plan for budgets and timing - Global Advisory Experts",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTl6b3FmcEpvWk90UXREYllZMGNGMVAwOTFELXhPbUlxM0RLclV5NjYzLTgwc2g0NWlxemdCcjNaTWlhcmY5TkVfTURBRzNCaWRzTHZ1cU96a0lubzBSSjZsdmQ1R0JxVWZLVV9zRFRWekFNYzRJcS1PQTJKcUd6dlZLR1NCSUV1RjFROURQbUhFcl9VZlNhZXVWcm5rT3c?oc=5",
-   "date": "Sun, 29 Nov 2026 07:14:25 GMT",
    "vu_le": "2026-11-29T08:10:38.317229+00:00"
   }
  ],
