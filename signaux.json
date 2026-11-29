@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T19:50:36.241071+00:00",
+ "mis_a_jour": "2026-11-29T20:00:41.253044+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55226.69,
+   "prix": 55260.36,
    "devise": "EUR",
-   "jour_pct": 1.76,
-   "mois_pct": -20.66,
-   "volume": 117.58353521,
+   "jour_pct": 1.82,
+   "mois_pct": -20.62,
+   "volume": 118.04945238,
    "volume_relatif": 0.57,
    "capitalisation": null,
    "per": null,
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3395,6 +3381,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic shares face typical post-IPO volatili... - Pluang",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSUtFV3EwX1o4ZXdlZzdmRzJnOWs5ejFPRFRXUW9Oc0kzb0pwWkVhMjhxY05Da2EtRTROUGRUZnBhQzllRENzR1FDUTIwZkMwTnRJNVQwSFRUbXVTUU83N204UGVkWXlncmdWSDVQY05hUlF2NEhfWENYT0Zwb1p2dGFYemY0c3otMlBNS2R4SllmaEk3ODhHOHB3cXJuekQ0SktLbUJtd2FGR1hw?oc=5",
+   "date": "Sun, 29 Nov 2026 14:56:07 GMT",
+   "vu_le": "2026-11-29T20:00:41.253044+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Top Technology Stocks To Follow Now - November 29th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNODhxc2d2cHRxS3pBWlFZN3NndVF4dk53bXgzWUU0TGV6aWZkTDU4TkVIZDhkeFQ0Rnk2SEdVY1FwUGw1Um1lZnlPeEFTRUxZTm5fOXVFNmpxQ1Yyd3o1MFFvX0xUcHhGT0FCam5RUE82NXV5bEFNelpwNWlIanZNMXZEWWNLbVVPNnlmRS1sN3lkWVJMdjRhSUFkcjVjVzQwcnF6SG9CVHhpNGFE?oc=5",
+   "date": "Sun, 29 Nov 2026 19:22:13 GMT",
+   "vu_le": "2026-11-29T20:00:41.253044+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUWZCbU0wWnQxdWwyR19VeURsMHl1VkRTa3JMcU9iOFB1aWM4S1ZfVmJCRzBYdXhCakdScC1mLUhrb3dzU21yTFNqZjdISGwtRHFpb2VGdXFhQklnUFl2TWV6WmhjS1dsd3hPV3VQNzlnNElfWXhyeUVmeVZTclhJTGhRTEotaXNSMGh2ZDZWcUlaX2tBdGtyZjViYXBoTjNVVFg3eld0WEEyaFotZTdxV0lBMkNZQVRoRkxWV0hreE1uN3dueElxRFZJRURYN3JGRmhUMTVGYW9FOUYwM0JjTA?oc=5",
+   "date": "Sun, 29 Nov 2026 19:51:21 GMT",
+   "vu_le": "2026-11-29T20:00:41.253044+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVWNKRTNxdmY3S0RKM1I5MjZ3eFdVV2RaY2xWa3FSMVZEUDF5WFVBSnpIVmZRY0RtbzhDNDJaS1RYZmNlazhBTGJ1cUQycExtejhaUk55OXJ2aXNGN0tfUjVZeWRKUEYxdHAzU0ZaVjdELVhoa29tOW51aVp1Ymx6dk1pZmlhYW5KWFJfbFRxckdPNTZkNUxVTEdFQjJzdkhuV19wcC1zbUg3bk9XMWZDOUdrU2hDX1lpaUVFdFQ0TE10ZEFWYnlKR0x4Z2NvUjRrdk5hRlZZTTl3ZTZqV3lQNUE1UUNwOTFuT1FTM3JXY3RRWmd2YVJjOQ?oc=5",
+   "date": "Sun, 29 Nov 2026 18:26:32 GMT",
+   "vu_le": "2026-11-29T20:00:41.253044+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "EWZ: The Trabuco Call (NYSEARCA:EWZ) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NMlVGZXcwUkhQUWN2RmpYMWlqUlVNWEwyOG0zMlI3Qzl3bXplMVhUNXphT213eE1CUzdwNC1tRTFkQ0pVdDJFX2pzZGpzcC1MQlpROXM0bGNSWC1DcE9aQlQ2eXNvNF9qMVBMUjdR?oc=5",
+   "date": "Sun, 29 Nov 2026 19:48:32 GMT",
+   "vu_le": "2026-11-29T20:00:41.253044+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "L'introduction en bourse de Yext a placé ses actions à 11 dollars ; elles se négocient désormais 30 % moins cher. - FourWeekMBA",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQX3JueDRnR18xNUlvRGhOaElpTFBIM21nMGNRZzBzTVdsTUlwR0gyX0NPUDNpSDhOVVFxbHZ2WWNiNmMycklpaHd0cTRVeE1iV3ZCZXdNaUxSRXRhb09YaGFraTl4NXB3TE5LLXB2XzJtUFpkUGNJWmdQNkw3X05oeXh5T2NNYmotcHgzeWRvOXhOSWJVVkptVGhGVTJ4bEh5UlJ2N3hhakNZMllZSnM4WEZpZmpHQUFETEhhejVFcXdLcTBWU1l2ZzBOS08zaWhkQXF1RlJqSHliZHJ2dC1ZaDRMRVA1UVZPYzZaZDRXQ3djSWRHMGp5eVdvSzhkZnBYWGRwVW81aFJLejg?oc=5",
    "date": "Sun, 29 Nov 2026 08:10:00 GMT",
    "vu_le": "2026-11-29T08:30:40.532345+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Everpure Stock Earnings Beat Has The Bull Case Changed? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVpkWnlMcExOcVNjOXZtb1dITGJYTGxmZkozRVc5VlNWM3dEZ3ZVV2VLbWpmMTdGNnB3SVNGbFVUS0ZMakh2RzNDNkhmRGtyZmNzUm1xajJNUllMdldEOWxlVnFzMUhWRjg0QnNWVVhOWWJqbEtWRjJxUUR0M0FseUtLMzVnSVJoYW5LbjVzTUx1aG5GZWF2NUpYZDYyaFBSNExLemxtN2FRc2ZpaW5JX2Fn0gG3AUFVX3lxTE9DY3JGLVVNNkpoTzEzcjFKT1JXalU5S214TU5XUVh0SWUyeUJ4aWdwWVMtdkZLZ2VaOEtLV2hZUHoybC1QbWJDRGR3QkgyakxMS0d5V1p1UmF2LWxmaG1OVUw3VThtdXZNQi1YV3F2VVRRMzhXX2N4c1lDWHhEVXUyNy1Dc3EycUozaFJrd0gtLXBzUzdRaW05TGxnVFk5UkwxWXFzYi0yOWRzaEhmbVFrYU1DVWlwYw?oc=5",
-   "date": "Sun, 29 Nov 2026 08:09:15 GMT",
-   "vu_le": "2026-11-29T08:20:35.158779+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "UnitedHealth Beats Q1 2026 and Raises Guidance - Is UNH Stock a Buy After Jumping 8%? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVh0WFN6TXVzUmhmdTNvWGdpOXJxdmFLUml1V09vZi1zSHZTMDduOUhZUXdWc2h1d3U5QnJUZDl4aHJqZXplcndqZnlIYmlvb0x0eVdSaHFEN1FrcENkV0s3N3BYM0g2NndDUmtJeVZnZnlOcDh6NXJXLVB0ZE1UVjZYLXBXRUt1WXAxQ1FMY1YwbmVpMWhkaV8wb2swaGs2VFVKekkySHVyT2hKYzNrcnJ2X3UwZEE?oc=5",
-   "date": "Sat, 28 Nov 2026 16:46:40 GMT",
-   "vu_le": "2026-11-29T08:20:35.158779+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Aquatic Capital Management LLC Buys 169,450 Shares of Old Dominion Freight Line, Inc. $ODFL - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRUF5TGxUZVBreC01WFY5UFVLMm4wNjk1SjA0bE1hRE9iSlpIQ0otSjIzNmxzbDdndzdwVFV5LVg4SDRfVFI5Y3N0cFdFS0RHVmhtQ3J6X1Ztbk5SSmV3ZVhiNEk0ekVPT3A1aTlCNDktVmZ4dWxPc0s3TzBsa2l1SjI5bG5rU3BlX3pGZ2UwUXJVSVJNdUhzYVRfNkxXT1hMcU1hdGloZ1pIRmtjanR5a2NZY21wR05hLWhsYkZKRndpSXRBYXExTnJ5UVFIeFlHTnJkYWJsUUxiQkNtbG9kcjFR?oc=5",
-   "date": "Sun, 29 Nov 2026 08:16:56 GMT",
-   "vu_le": "2026-11-29T08:20:35.158779+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "IIFL Finance Ltd is Rated Buy by MarketsMOJO - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNXRITGIxVUJzMVVqZXBBdmJPNFNDeG44VzN0Mk5STUtrcnVsNlVaeDgtaHpLRldpbkpTSXBreEhLajloNmZYcEVIWXA0aEpSSXRzcTg2M0dBN3ZwZndKbjd1QmV0SmlzRGhIRndTLUUwMURDeExWLVB2Y2pRWURqSmNhZ1VsTHlIOUphUGtSSmt1Tjh0QTFUbjZTOXlnbUNBRjVrdm9Udzd5QQ?oc=5",
-   "date": "Sun, 29 Nov 2026 04:53:05 GMT",
-   "vu_le": "2026-11-29T08:20:35.158779+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Is the P Versus NP Problem? AI Claims and Bitcoin Risk - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd282cTNzWHNQbFNiVWFicmRXQjlDTDZES2tLdXRHaHVwcklNU2JpSG9QSDZiSVRfSks3S1B0dEpuRkFJbGxOVEpFV2hWX0pFMVAtckpBbVpzaGNWaWZrWmZ1emRQRGhQUGhMOHMyRjBDVENTcTZaUlhlTnAwQVhvVGFNdmRXZlZQMmFBd0pLM1JYZW8zT1lUdElwUkVGRFd3M0RERFpwUEU?oc=5",
-   "date": "Sun, 29 Nov 2026 08:19:16 GMT",
-   "vu_le": "2026-11-29T08:20:35.158779+00:00"
   }
  ],
  "erreurs": []
