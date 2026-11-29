@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T19:10:36.294243+00:00",
+ "mis_a_jour": "2026-11-29T19:20:35.015345+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55433.82,
+   "prix": 55367.11,
    "devise": "EUR",
-   "jour_pct": 2.14,
-   "mois_pct": -20.37,
-   "volume": 113.56280638,
+   "jour_pct": 2.02,
+   "mois_pct": -20.46,
+   "volume": 113.74279331,
    "volume_relatif": 0.55,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3399,16 +3399,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,97 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic: The AI Model Moat Is Here - UncoverAlpha",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5",
+   "date": "Sun, 29 Nov 2026 12:36:14 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Upwork a fait son entrée en bourse à 15 dollars l'action ; son cours a depuis baissé de 44 %. - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPYlg1S1YzeXlTZnJacExlbnBRS2hEa1QyQWdrRFQ3VFRHcEhQX2dIRWdINXZSeFo4aXpUZzU3eVpycE9wVkJ0WjJ4bXliOTYzZ0xyMTlhY3YxNDRwanpMdXVRT3FjMnJjY0FwRnd6dzNJOFlTWlo5NmNBc1BaR1FfdVczZW9FX3VPc1NGeGhadzMxTVp2UlNKWU9xTERaWXJDU25rVFAzN3NUUXd6R0dyeFFIU3FyUnpxRXZOUVZIZm55UWY3em9kX1dwemE2ZUdqSFJjMDBqWVZNRWp5eUNfRm5zY0xlMUZUUEZiVjREbHBNdjZoUUJKMzM5VlMyUEUyWG1EcTd5eEpSMHA1bFRfZmQwYWIxbDRiUDJMM3VBd09GVDJjSDZxRGx0b0ZYZ2U0VmZ1UHBxdVdRZDNCb0VJLVpSVGFId0w2dENGaFl6VjRSNkxJWGlrbmVRaDlaQjQtZlp6QkdPOEtJVzV3cW50UllOMTU?oc=5",
+   "date": "Sun, 29 Nov 2026 16:20:47 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L'introduction en bourse de Workiva a permis de vendre des actions à 14 $ ; 1 000 $ valent maintenant 4 980 $. - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNUXB3ZWd5Y24tRXJnU0I5V002a3hvdmVjQ0VHTF9wc2pWQVBuLV9BcW9sd0RNNGtwS0I5dHlrNzhfNGJ6SWxLTFl1S1NKLXBtVWd0dUdqdEVwRjY5N24zRTlwYzBZNWlPVDRnaldmVXg5SzNlSFprMkJicXlxWnR4ZlV3LTlGdENLMEpicDh5MDBZSnNhRGV1ckhKaG5uU3RrU1BaTGdWVC10UHlTQVY4UDZhakJvbU1PaXlZTnhFTVA4VzZDWkJVMy1OWUh3aVJVWFFQbTVjeXFZaS00Mlk2LWFXSDVtcm9nRGZmYndMNU5RRHFna0NkRDMyLXpIOFhsRHBFY2ctVFgxcXNpNHc0dHVn?oc=5",
+   "date": "Sun, 29 Nov 2026 13:07:30 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock Market Rally May Not Last, Warns Wall Street Strategist, Sees S&P 500 Retesting 7,000 — ‘I Don’t Think We’re Out Of The Woods’ - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPYnN4UldhUnd3Ym1kWDNWMy05c2xfalRCWTl6c00zbGZfTGtjMk1QcE42akFFekpTRmZFa1JTaTg3dDRaM0JYLUhwajZyVV9tSEIxM1V4V1k5MnFqUlMweTBJMWl4b1FIUnI0bmZYUTRNbnZpWmpRSUpWamlWdDdWcDYyRnB6b1pjTEdWM19lS0RpRTlENXFFdUNuWVJhQTc5MFNPcy1ZbjZPYmhyd0JVN2F2VHJUX2RONDdqaDhxeUREb2Q1Tjl6b3dHS21pR1VHaTlsQXQxNE9zQmc2OEFGeUNUUk1MYk9zSFROcGR4UFBJMHlTWmdFQlNyU21KUnRrdDE5TkVZSTJGSm1QZjlSTmdhNFVIdm5nTnBfdVVWVjB2Mjk5aENBR1NJVmk2Zw?oc=5",
+   "date": "Sun, 29 Nov 2026 08:18:54 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le départ de Christine Lagarde risque d'aggraver encore l'écart entre les sexes au sommet de la BCE - Business AM",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSi1iY3VPaDZNVzZQX2JZNjdKV3ZGU2VsWGY4M29sUEhiNEVTYlBnOFFFYlVKZGNqNVlMYUZicjJFanlUTWJxVTJqOUJrS3VlaXZrVXhEN2lJa0lhTlNxM2JUN1IzWEk1UEVjWHk5X0NNZFhzekRmQVJra1daMVdOY1Vnb2RJQVFEaGJ4Zk9ZdWpWOWV2SkpEUmEwVlJuWkZFWk0yZWFLbzJQUURYVVBNdmJvSF96RjFtNW92eUZwbWNhQWc1eWxLaDFjZDU2WjlrZlp4T01Kc1JfU3J1bHdXZGc4TEdvaVd5S1ZkLVBaUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 19:14:00 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Roubini Says AI Will Lift US Growth to 4%, and 10-Year Yields Can Stay Near 5% Without Hurting Stocks - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02MU5NUjAxYkFuaTZzTjNBMVV6a0VEZjc3ZzhTUWhIejFYcWF0VTdaQ2ZFZEc5V1IyMjdKME9Rdy1iZWVXVlV2Y2dmempTWGhwNzhvakNlTnMweWc?oc=5",
+   "date": "Sun, 29 Nov 2026 16:08:00 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Sell-Off: Here Are the 4 Best Stocks to Buy With $10,000 Right Now - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWExTT0lMM2RPMkxfTWRZNVNrSW9EeXJvNjFUSFpDQzRseWtsSzNGT01HYW9lbmNNVjBTbFNwUy1IWEV1aFZ5T2w5Z1RZcnViUkxOOFNSWVVMQ05GZktEc3VPUWtYZHU5NjJ0TDVQSDE0RVpfeGJkRi0xMHJyT2JHd3RRZG9IUUpQTXl3?oc=5",
+   "date": "Sun, 29 Nov 2026 14:43:02 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Hassett urges tighter AI-chip controls if China has gained access through overseas data centers - Superpower Daily",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOam1YUWFPemh5N0RzNlhvbXVFbnNfQVdFMFBqV2htaEpJMkNZWTZyRWliTnBIaW93NXpOVTZydFpaN25IMGlOaE85YkFQUENUNGRQVTl5TVNDSWluU1Z1MlNidFBtNzQwUE1UZXZfZnByWm5OSVE5aGhrUFlwR2t3b09LOGtlS3BmYzFNYm40ZW9acF9hMkoxd0J4TGNpY3JTbGlvY1N6dHhoekFGOTd5UUVORm52WGpaNnA1NHJxZm56a3JfU1pDcQ?oc=5",
+   "date": "Sun, 29 Nov 2026 19:08:41 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US may tighten export controls on Nvidia, AMD AI chips to China - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWpwWkZLT09PVUJJRlB0SnlEeTNuaXdteTdTVzdpZzdNVXVYSDdnYWpFRFU1ek9SNEp0c2ljdFprTExhVDY4ZHNBd2VHU1hOaHRHUWpYSU52TVZzX3ZoUHpwVFMwRFNLSFFLbGIyamJUcUh3V0EtblUza1ljT2ZsTm42UHQ2dzFEcDNsWUY2Y2p0WjJE?oc=5",
+   "date": "Sun, 29 Nov 2026 18:34:13 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Multi-million-euro deals, investment in GymBeam, and Engie’s exit: These deals shaped Slovakia - The Slovak Spectator",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVhQVTRSdmp2S0VZSUpuYTJuY2dZQmdhcHEzei1jNzQ0V1dBeEJfVmhFTVhJSWgyalVfMVhEdWkxOUhmLVB1R1FIdDdzVVlBS1h6MXBsTTlFREUzdldwYzRTOWFXUWxhLS16MjUxcVVyNVNIVnM4ZlNRazdvSDc5SXlkc2hCdG52Y1YwaXZLQ0F1dHlGWW1rVTVfRQ?oc=5",
+   "date": "Sun, 29 Nov 2026 19:03:00 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Cochin Shipyard signs pact to acquire 23% stake in Conoship - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbHhSRW5YRUluMll6ZWxBaEFvamRxM2hDSWUwZ05sSWRmMkFXMFl2Y1BwdDB2dm1zSjYwOXJyQWVQSkFuSUF6LXZ4ejcyNTNBWXhYcFZ3RzM1aXVwXzBONHBoN2J3R2Y3Qkt2MEM1Tk9EcklQZ3lnZlRkRnJEOG14VGZwMWtYbi1xZHBINmpvM1BMSEJtNkxTTFNBQnVWV2tfak9aclpGaEZ4eXlJS3c?oc=5",
+   "date": "Sun, 29 Nov 2026 07:23:13 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Here's How Much You Need in Dividend Stocks to Cover $5,000 or $10,000 in Annual Property Taxes - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZWZZMUM0dVIwWGNnWm1jMzJHRjlCdkZyMDctUS1jRGl1elREOEhmYXVBRVRBV2taX2htU1lKcHJ3empaTklDcWlRZmtadkJHV1pfSm1NSTZCTVhpQUd3enVUWkUtS3VKMGktR3ZKY0NHcVdURmg5cW14a1FXU016Wk1UVExLeVlfVUVaZVpxSXBJV1RRZHB5cnRPbWpFQVZPTENCYUIyVUhNTWNhcnNGZXdic0tEcHVrY1dPd0xjRTJnRGs2Vm9ud3NJYWlvdjQ?oc=5",
+   "date": "Sun, 29 Nov 2026 19:17:00 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Kalshi faces mounting state lawsuits as governments chase prediction market tax revenue - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ST2NGLUlpMzg0T2tSN2ZWMXEzdy1PdTA3THRiMnpOUmFjRFdacTVqNWtTN3JNVlJvV3JZOTkweEJ5dDNKY3JlZlBLYWlUcUFTUzFhSVN3WjEyc3J4cnNTajBsWmdUeHhvcVd0QVZ3cVk0STFHUDBoVHc5eHNyZw?oc=5",
+   "date": "Sun, 29 Nov 2026 17:33:27 GMT",
+   "vu_le": "2026-11-29T19:20:35.015345+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "S&P 500 and Dow Jones Bounced Back After a Steep Selloff: Can the Gains Hold? - Benzinga",
@@ -6363,97 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTl6b3FmcEpvWk90UXREYllZMGNGMVAwOTFELXhPbUlxM0RLclV5NjYzLTgwc2g0NWlxemdCcjNaTWlhcmY5TkVfTURBRzNCaWRzTHZ1cU96a0lubzBSSjZsdmQ1R0JxVWZLVV9zRFRWekFNYzRJcS1PQTJKcUd6dlZLR1NCSUV1RjFROURQbUhFcl9VZlNhZXVWcm5rT3c?oc=5",
    "date": "Sun, 29 Nov 2026 07:14:25 GMT",
    "vu_le": "2026-11-29T08:10:38.317229+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "(EOY5B.NX) latest stock news and headlines - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wWnFEeDYwMS1DQjFiOFBldzIxWEFiVk4tT2xDNjZGemxOSmtNVWFacnNuSGdjQzBnckRBcnhTYkRXQTBPMHVmTWdKTkJ3Tk1KYkZGZHp6MEFNaGhHbVE?oc=5",
-   "date": "Sun, 29 Nov 2026 05:00:30 GMT",
-   "vu_le": "2026-11-29T08:10:38.317229+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Narmada Gelatines Ltd is Rated Buy by MarketsMOJO - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGR4SFVlRDZ2OEt5cTdNM0RwbnlWOUgwbzlsbS1ETmFCWEJrcUQzNVhuamZ0d3BkUm1zZ0I4MFpYV3d6YTRFTktJLUpzWlJlT2hGTV9WVl93ZnQ3SVhBblhPOFhiUTl5WXBOeTVuWUJPbEo3bnRYZ00xUHExaHdldjM4NEJGOEF0QU5tZnRacGVfTUMxbDl5Wmk3MlVtVGJrMXNmUzNFWFJwODFRdlQzRQ?oc=5",
-   "date": "Sun, 29 Nov 2026 04:53:01 GMT",
-   "vu_le": "2026-11-29T08:10:38.317229+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 British Penny Stocks To Watch In November 2026 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX1YtRkJVR3ZIUDFRRGZDQUVqNnJnaDFjOW0tcHE5cm43WkZqS3BuY29tUmg2dnBDTmE5enlyY0VTMlZiS0xITm1tRFZPNTczT0gweVpNUVh5MmlIV1EyMW5xT1FBSkYxNHcySDRIS3J1aTRWU1N5ZmQ1b24xc0EtOHFIVmNUWjZIeTNxemV4eWZQV1VnR211Sw?oc=5",
-   "date": "Sun, 29 Nov 2026 07:10:00 GMT",
-   "vu_le": "2026-11-29T08:10:38.317229+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSmRRcWZHV1pOUXVmYm1KZ0hVaHE2ZGpaYW85UWFWN1QyTV9RdkZUbldMckwtTVNXMmdFYlRBdGlQcjdlZGN3Rk1FeHZkVWJoMWRhcDNISW1QSEt5T2lRSGoya2VUdXJnbDdQOUZ5VTd0dlNrd0xyNUE1eGJxTnNWbWtXeXdodC1GbjBJRk43MW9lVnA3MkZPTTdnRzRLejVjNVdmNXcyRjI4aTZoTS15ZkFFXzJ0SWxRUGFSMThOcjJSa0lxSjFmSERidWFxU3lxT2VvM25zSFRaN1hWcXlVa9IB5gFBVV95cUxONENJV0pWVGlITVdEWkpFZnFvNGk0Y2RGdHRISnQ0TlNxOEMtNkJjNlJkbjFaS1VHemdqMHF4V3BxdDVFZmQteVJXYnlxZDB1WDlFNmJlcmhnZkQzWktmZUl5VHFGbEtSd2hRbks1bnVFZlJ2U0hjYl9tU2lQRnkxZDhTNjNRNUc5cndFaUN3QTNqTmw0M3JtMWRvdDBEYkp1N01ENGNjamtDYlQwNG9kWFR5QXFYSVJDaU90TUdPb3ZSQlRlN3ktRTdURmQtRkJ1UTlaT2dtNkRUclZwMlp0TUc2TWkwZw?oc=5",
-   "date": "Sun, 29 Nov 2026 07:29:53 GMT",
-   "vu_le": "2026-11-29T08:10:38.317229+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 29, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORzVFeGVTZlpLS1MtNEdGWFoyeUVtWV9fT3ROT2Q1eHpETGFIdV9OUWtHNlBLTjc5NTE2bS1nMllIZENrb1VveDNTbzYxVUtRaDEtZmw2SjZVdjlxWTNBazRRWFBuSUFtdzlwYmJqRDZ0ck1TTUNZX3RNMWtidjMtdmNRMF9CWG8xcE80X283bVNQWnVxelJEdnJsSEw0a3YyOEhvY01BVUJ4akRxb0E?oc=5",
-   "date": "Sun, 29 Nov 2026 08:07:22 GMT",
-   "vu_le": "2026-11-29T08:10:38.317229+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique interactif du cours des capital-actions Flow Capital Corp. (FLOW.CN) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsQkU4LVExbkdUXy1KY3ZLbFd4bG51N2JyUnhNdjdmdExIOE5oTFdCWWhQWXVJNlVROFpQMWVkZ1JiQ3FGN0Vwc2VZbzM0YWNFRFNMZUo0WlY0RDk5SVE?oc=5",
-   "date": "Sat, 28 Nov 2026 22:43:53 GMT",
-   "vu_le": "2026-11-29T07:50:38.960950+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - TribLIVE.com",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94SDZVdzFWcjdnaEM1WFN2QW1kVG13OHp6akQ2aFB6d1ZFalRLeVVYcEhndEVMaEJ2LUpEd015bl9TZ0xjcUZJbVFlT2lPNTc3bFZFbjdn?oc=5",
-   "date": "Sat, 28 Nov 2026 20:45:42 GMT",
-   "vu_le": "2026-11-29T07:50:38.960950+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Des experts révèlent deux scénarios opposés pour le prix de l'or la semaine prochaine - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmU0WjVZS1YyWkFFOC1rRWN2VjNWTmhmVnFNcTNpMVoxWjNqS2RlUkpwemNRVkNUTy01eTNkdnlNZDQ4SVMxYmtENE9NR01DRVRmRy1MNWplU2dkdl95UXRyeXhxQThsa3pZekpxbG94U2JNd2pkUVhVY1NoanNZQnFLR081QkdiWG9WdGxTUFlZS0tQcmx3YkFlMUhkbVp3aUtLZjNnY3Y3aG53eExaYQ?oc=5",
-   "date": "Sun, 29 Nov 2026 07:42:58 GMT",
-   "vu_le": "2026-11-29T07:50:38.960950+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India has world's most vibrant capital market after US, says Jefferies report - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYU1DaXFoVW5EendyU0xEdTdLRWlQNmlfU28zbVpraFJ2M0R6cjJiUFh3WnFsSXF3TTBxVUdvTndmMzlpNkVlRDdPaC1KM0Z1ZS1OY0o4RDlMLXNVMndoemlmMW5YVy1JUzBRdUpBX1FEZWVpSlJTaVh2YWNSb0Z2NzNVSlVqeWpJMlpCZzB0bEFyalU5d0dyOFE3Slpobi1nWGE1N0R3MXZOTmt0czVZNjdIR3lrRmhUWVY3WUdOMDFlcElXTXlOTlNZY1VfbjViaS1GV2lNMlBhZVdpTUNVREJBRVpyS1pXTW10Z0ZUX3VJMlHSAfgBQVVfeXFMUC1OZ201M0FPRE96dEViZVEzdnJMMGxMRTRQVUlHb0lXNjRMUXVLT3JCbXVBeVY5VV9EeENPb2NGU3FDeEpGN2oyUVIwaUFmdzEyRlZoaVU1WU9EMVBMWGxMTjVDM3FIRzh0RGM2aV9kQmJOT0txTjlMRFI5Q0Jtd05YZzBTMXZpWXRUejlYVHdQUEdQMXY5MEpRQkYtSlVSWURZa1hTSC13ZHdPTnNhUmZEeTIwSTBYYklLVjl3UHBmWUtfekpmenlfaVVyTnRuMllKb1k2YXExejZxVi1tM01aSzlrVlk0QjhLa0M4SlNVM29lblhnSEk?oc=5",
-   "date": "Sun, 29 Nov 2026 07:43:00 GMT",
-   "vu_le": "2026-11-29T07:50:38.960950+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India says VW's claim rivals import car parts the same way is 'misleading' - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd182djZhaFA2MWVpRUFITnZuUlBvZldRT0RzZXhpZ1hhMHRVOHB1Zy1tSkgxZDNHcVhHYzJTamZKM2dsV1JvSmQ2MmZseTl4NkZ6WG5GX2MxZUNhUDMwRGtDQVJWN3MyM2FYQzFKX3RERGNqSnBiU0RDNThjQmVvRW5WdTZUU001bGlHNTFVUUcyMTgtcmtjNXlwWWhyaHRRSlg3QzlaQm5iQ2c0RndCelpvNWV4Zw?oc=5",
-   "date": "Sun, 29 Nov 2026 07:29:00 GMT",
-   "vu_le": "2026-11-29T07:50:38.960950+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Tokenized Anthropic Stock Holders Double to 4,335 in Three Days - www.tokenpost.com",
-   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KQW43VS1DMEpCVGdiOFBRUFJHaVdjeC0zVDFqTVJleENNS3A2ejF3enpQNTk2QVFOeGdPYzFVbjBfOFVkZWJ0Y3V4dW00LUZ4VXoxWGJ6dnVsUQ?oc=5",
-   "date": "Sun, 29 Nov 2026 07:29:01 GMT",
-   "vu_le": "2026-11-29T07:40:36.160120+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week - Tripuratimes",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUnRjR0J1cnI5TlFFZFhPR2NsdkNUWmR6Sm1JaXBIdjJBM2VPTDhhNlo0NWFiWmFWMkpsTjdvM0lkZE5CYUNUN2IxTWJYZFVYdFhKRzQ4dk0wSzE3ZTFBMmxzOXVxVnQwdHZSalVaTjZHNUhBVlNncTVkaHNDUy1FaERmTWgwczN5UERuU3VfWGtHZXV2VGc4ek55anN6aW9iY2d1cHVhdV84NTVOT0F0cmdoN1JuaXEyYldDdWxNUW1CR1BsS1lJVURXTjI3SVh0VmZv?oc=5",
-   "date": "Sun, 29 Nov 2026 06:51:40 GMT",
-   "vu_le": "2026-11-29T07:40:36.160120+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Japan, India among three Asian markets with potential to emerge as digital asset hubs: SB Seker of Binance - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQ2NiNTJpb0szalFXY01DTERPWi1ic0tDdm9EbENKdkpkN2FVejBOZmJxOVVfNWVUa2lYZlZ5SUQxaGJNckZLMmxMcDN6clNidVRVMmUtbTJ5YmtQUWdleTIxSFFiS1E3N1dMMUlVYURROGlYb1p2YTRDSnJHTkR6bW5GR0U3RG1lSzQtQnZZMGZrekVpcnd1eUxHc1pma3U0TlRpc3EwSFZmaEgzNm9xcUw3MzNnUTBGYVpReHE1THBoMThkYTdTMXNnc3BON1JvaUdNT1RPVFhVOG80TWd2TVNQQ012YTdqalpYODVTTFZnOVE2eGlTX3Fqa3pLM0thT1RCUFZRUUdsd9IBjwJBVV95cUxPSzlUT2p0RV9CSElta0NjbElWdWozcFJiOW5NVm5MZFhjSGxkNlRBM0VMcklOY2ZUTlJCNHR0NjMxc3l3Zk5scExSQmo4T3lBR29nSkxVcmp4eHlMYjhnSmUxMW5BeHVPYkFRdTJCWjluUVBUMDlTd0wxRG5Mc2M0SmNOeGVxYXpEWU5ZaVRNNEw2MHBncExxYWl5Z3liS2R1R2F6WnE1SkdGcGpuUktRaVNWUlAwQl9udlV3ZzlMaEFFZlpkNlRDUWRVXzQ0d0tIeGsyWkxCYkZKX1dwYlpUV1Q4S0hFTE8zbE1EV2Z3QWhDU1c5cUIyc1A5V2pKNnNBOHYwcUNFTTV2TzN4Nnpv?oc=5",
-   "date": "Sun, 29 Nov 2026 07:15:21 GMT",
-   "vu_le": "2026-11-29T07:40:36.160120+00:00"
   }
  ],
  "erreurs": []
