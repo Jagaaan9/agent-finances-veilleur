@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T14:30:36.136890+00:00",
+ "mis_a_jour": "2026-11-29T14:40:35.478654+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54560.07,
+   "prix": 54860.27,
    "devise": "EUR",
-   "jour_pct": 0.53,
-   "mois_pct": -21.62,
-   "volume": 72.35938646,
+   "jour_pct": 1.09,
+   "mois_pct": -21.19,
+   "volume": 73.23295107,
    "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3399,16 +3385,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3421,6 +3407,20 @@
     "mois_pct": -12.26,
     "volume": 692191,
     "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3655,6 +3655,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Trump says AI leaders signed a 'constitution' to police themselves - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanlhb3luTWNPUUpYbzhHV2tQdUF1dEVhN3d5VDJZdGwzRU1fT1Nsb2ZrNjRNeHNiem1HNTZaSzdQcU80MTVwSE44a0pvR1J3eTZIRG0yRjhnSWdVVjJuek1qTDVIOVAwTDZRRXlPR25xUU83NWkyd2swVWFsbE5ELVYyNzFCU1RETWY2S21pVlNBYVEw0gGaAUFVX3lxTE5qYlFleHFIUHFxbnkxTDVvZmx5RmI5SHRCY1Bnc0wxejY5emRkd2RsWDA4WUNndklFbG1qVzBBRkdreUtGZ0VLc3hlNWVHc3d1NHdiUzRKZkhNczhTZTBBSXdzZlZGM2ZTbndUaFlob0R4Q2pQT0t0aXlUTnhfYnJPQkRNWlVGOG80U240NHR1U3hnSVpCN0Y4QVE?oc=5",
+   "date": "Sun, 29 Nov 2026 10:41:53 GMT",
+   "vu_le": "2026-11-29T14:40:35.478654+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic climbs back above its $83 IPO price as MSCI, Russell and Nasdaq-100 additions and a first lockup step near - CEO Economy",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc3pPa1BxWUNYQnBhV2t1SnQ3LUZjcF9pU1NnbkduaGJMMGNmUGNfbTNfZkF6UGxsTXp1Z3JKRHNIVkY2YUlhWFM4V3doMnVxQjBGNnBwUjlQZ2hRSnpmck9QX2dLSFdoaWVGSW1ac2VDV3dORnd2eDdBNEs5TU5XNnZtamh3Q21EaUszamhDUVB2XzFH?oc=5",
+   "date": "Sun, 29 Nov 2026 11:07:00 GMT",
+   "vu_le": "2026-11-29T14:40:35.478654+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Guidewire a fait son entrée en bourse à 13 $ l'action ; 1 000 $ valent désormais 12 000 $. - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNekc5bXdhdW1QNTdCTVoyWWFTbUVUZW1TWnR3X1RSOE1HVzRrb3YyM2czRksxeUo1UWlxUnNCZlkycU9teXMtTUYtOFdxdjcyU2JRWHlVT3NWV053aEV4Y0Q1VWNiaGNkeEtVdjVhTHJ3Nk4tbFVpY3NRbGZUR2ttRFdnME1iLWVwejFURU9B?oc=5",
+   "date": "Sun, 29 Nov 2026 06:56:28 GMT",
+   "vu_le": "2026-11-29T14:40:35.478654+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Indian Stock Markets Surge as Sensex Jumps 2,009 Points, Nifty Closes Above 24,500 - INDIA New England News",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUR6S1h6dUlLemFfbXByQ3JtUUtrelNkdmlqWjRaQUdWN3d1cVUwY3ltdjNvRnVubFVpMkowUlhadFQ1cVdBYnVtQWM3RmVBeU4tS01mZ0hOZGg1RTMwTHBPSjNaODVnYTJsdDJBSVoyYm9SWVp5QklELXBrZzJSR0RZblRVT2dYZHZZajhqTGJOYm1haHpWVE5lUEp5YlYtdXQ5MmU2Vm1vVE1K?oc=5",
+   "date": "Sun, 29 Nov 2026 10:00:55 GMT",
+   "vu_le": "2026-11-29T14:40:35.478654+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPdWhlMlZ4M3VFT0QxaTktTE1senN2VDM1a3hwTFh3a3I4Vk50M3BjQVA0Yk1odDBuTjFXb2FHTTI4QWhGQ25LYWpJMUJYQ21pQUhURDlPZy1hQVBDYU9PUWprRGpUaFc3M1JubTZCazdYTVEwSlVpS1VtMkRJTm1PeHc0ZkhGemxtSEtFcDlPWmt1YURnYVFlMkdfSTZDQlUwVmVVRHdUdmpQZUJLX25kRVhLMk5UT2VnNUpYaVByUVIybG9QSUpISFY5Nl9DTE9uSHMybTAyaG5EMzg4VHZJTGVwR19VaWJyeXlxM2hlbkxxOVJBYXAzSjNZTHZfUURyaXFpcHRwcw?oc=5",
+   "date": "Sun, 29 Nov 2026 14:33:38 GMT",
+   "vu_le": "2026-11-29T14:40:35.478654+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "MercadoLibre (MELI) Stock Could Be 49% Undervalued As Brazil Policy News Lifts Sentiment - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNlZsQlE4Y0ZWbWVSOFVwak90ZVZBa1B5dm9SM0VnSWdyaGdLRURxa0RNVlhEQzVaYVpjX0V5aXNYaUtMMW8wZVh3dW1XZUpCTlFpeW1YX3dFQlltREpEa2RUYjhSd2NQLU1TNGQyMUNkelh1Y05hQnFUTkl1bDZfRVJsd28xTXJyNmFhWjI2OEVsajdQY202dEdzQzFqdw?oc=5",
+   "date": "Sun, 29 Nov 2026 14:06:48 GMT",
+   "vu_le": "2026-11-29T14:40:35.478654+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Global Payments (GPN) Stock May Be Undervalued After Its 30% Rise - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUS05RDJmT0V6Vng0aEtlZjNzbEJnb1NvY0t4UFRXbGJSRHFyWDBPRVlQbndRczZwVDd4OGZOMVAwd0FaeWJGTzBzanpwRmI5TW81S3VMOUg2NnBCc0FPR3c2bDc4dDJMZkxwbjByOWp1WVN0bnBwb2hhejhUWTg4UXlxZVl4SnNSOHJ3b01LSzhoRVdzbzR4cjFB?oc=5",
+   "date": "Sun, 29 Nov 2026 14:05:49 GMT",
+   "vu_le": "2026-11-29T14:40:35.478654+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Prediction: 11.1 Million BTC Are Now Held at a Loss - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcjFqWGJxV1ptWlZjTlhSamNtMDBqS2V4SmVKMnF0QTZDaV9CUVVfeGF1OE5KNG54bkRBSmxfLXo5ZTlIV18wb2xrMnRyTFFPQUl5S0ViMEUwTHR1OU52SnpQYWExcXdjejc3ZjdKMTRqSVVSei1MVjVZai1ObEEwcmdQQ2Y1SlRhZVN2NXpNTXp5VkxFUF84?oc=5",
+   "date": "Sun, 29 Nov 2026 13:51:53 GMT",
+   "vu_le": "2026-11-29T14:40:35.478654+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "HKUST Marks 35th Anniversary With Victoria Harbour Drone Show - Mirage News",
@@ -6398,62 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHdkeE90TFFhS2ljeGFFTXh4cDlIcklSQ3JKc3VKOGVpNXpIMlkzVkZTeVBHMzZFQzcyNkZWbTdDYlhRbks2YjhkTEpvWi1TbnNtTXNSN21nUGViRDBFVGpBMy00LXFsSEtCdEM0T2tjY2JCUTVBNnVjLW9fTXRsa29XbnQwbElTcXBscnJoUjhQVXFGemo2XzV6SjE?oc=5",
    "date": "Sat, 28 Nov 2026 18:42:32 GMT",
    "vu_le": "2026-11-29T03:20:34.436631+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Quatre ans après le lancement de ChatGPT : la plateforme compte 1,2 milliard d’utilisateurs, mais elle est en train d’être dépassée par Claude. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEJ1QS14ZFFpRjJ0cVBucjlzTXF3MEhnYWdiallhQ1dDQm1WUFBrTkpGQmVicWp2bUptOHpiSHl5Y3pzSlVtNFNVU1hCcHpqN2llTzhIeDRLY2s2Rl9nQXUyMDBWT0NBcFpmT1c3b2NrT29GZER2RUJRaEZTZ0xIcFdNdXF6MnB3MkRsaHdJMmZVd01MSU9YVW96X1hidmItRENkSw?oc=5",
-   "date": "Sun, 29 Nov 2026 02:25:47 GMT",
-   "vu_le": "2026-11-29T03:20:34.436631+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
-   "date": "Sun, 29 Nov 2026 01:01:56 GMT",
-   "vu_le": "2026-11-29T03:20:34.436631+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China's logistics sector maintains steady growth with demand upgrades - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkVFZkM3hPZ0dxMXNXZGhhdnNBOGl6SUc1YzFEbHBfNTJoM1FzaHpyNUhJQ1AzYUR5MFhqamV2ZkFLYnRGS1ZfOHBONEY2N25OMExRVFB3?oc=5",
-   "date": "Sat, 28 Nov 2026 09:53:00 GMT",
-   "vu_le": "2026-11-29T03:20:34.436631+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Dangote Refinery Set to Debut in Lagos at $47 Billion Valuation, Africa's Largest-Ever Listing - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HV3hQU1ltcXY2VXBGM19xMHZaLUFpbEhsamlMaEs5QnNBT2VxOUp4QU1IZVNtaUtTNjJBUUtBSlQ0Q3JjSGxaV1Y1azBhZU5rT3BETXR0M1hoVEs2cXV0R3lnVmtmajBRVmR0RVlkM1dSdUdVeFE?oc=5",
-   "date": "Sun, 29 Nov 2026 03:05:00 GMT",
-   "vu_le": "2026-11-29T03:20:34.436631+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "WIZARDS OF THE COAST TO GIVE ANTHROPIC SETTLEMENT TO D&D AUTHORS - ICv2",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzMzS3N3MGRDX1BVSGJUZGN0QXpWUzBuZm5HU1hwYVRnZ2dROENRMlZUa3RKb2VpZ1ZHOW1xb1ZZR3c3YUZOMmhNMWo3T3RmYVRTcGJhM3BmbzAxakxnOWgtYjVOSFFHTUx1RkNIY0xLeGkwWlV5VURTOU5QanQ1UTY4YkNPS3BqRjJ1eHF0N2hUdV9fSUVubg?oc=5",
-   "date": "Sat, 28 Nov 2026 07:32:17 GMT",
-   "vu_le": "2026-11-29T03:10:36.493720+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hang Seng Jumps 2.1% On Friday To Cap Weekly Gain - BusinessToday Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTzVhQVlwcWxzRFdTYmNPZ0JQdDJkeDg1RW9SZ3dsSXVJaVZxajhncFFJcC1QcldzNGRGbjNSVFlGUGZFZUNVY090YlVpVW5FTjY0eUxwcFdhOEVEREl0SVV5cEhvdnZ1cW5lakMtQjJvN0pjLUJkRU12QVFZYWZ3NDdMdnhtSl9lcjNoZkZabUFicnFzZlY1VDJ3SHlZSFdfUXJrY3NKZDZ5clRDc2xkN2pXa19ZYndLQ3QtWlFQQzF1N3doclIzTmJ4Vk84cnV5Uy1EMzFwMnIyV2xnbERISDB5QkRST1kySGtGUkNtTlF0XzNXaXMwRDVXeHRjcHZHclpoaGpMU2E0RllidklQNzJRTQ?oc=5",
-   "date": "Sun, 29 Nov 2026 01:45:00 GMT",
-   "vu_le": "2026-11-29T03:10:36.493720+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Peak Credit Union Acquires Southwest Heritage Bank - Wisevoter",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSnhjRlRUQ2J0MEY0Mk8xMnRhLXpDM0FiUDVEZDBVYUJqNjNBRmtjemRtMmtRaEt6S3JhYlpWWVlDdDBZT3ZxaktCdFh2TUg3RG5hcUtWWkxlekpGbDVfQWNEc1ZpMFlQa01MVjZaRVhPSVc5OVhrRFQtMUdfQjBoQ2I5R1dFZlk5TEltcGd5bTBBTmNlOVVr?oc=5",
-   "date": "Sun, 29 Nov 2026 03:09:16 GMT",
-   "vu_le": "2026-11-29T03:10:36.493720+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 28, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT3dqandIWjVwblZRX0F6RUluSUNqdGhDXzQxeExjaHU0M3VfX0VyVXBZenpwNDdyNjF4SGhQMHpIbVpLVS1hQlZudzhxbGtldy1ZbjNqWkpOeS1GSU5lMEd5S2tnempaTElzRzdzRkFVanh1ZG9oTmw3MDV4NjNEZThNMEY2a29jSzBIQzlsQmZNTDdSNzB0Qm84SHJOMEI3d2VQU01ZbWdLRXlEaW44?oc=5",
-   "date": "Sun, 29 Nov 2026 03:06:14 GMT",
-   "vu_le": "2026-11-29T03:10:36.493720+00:00"
   }
  ],
  "erreurs": []
