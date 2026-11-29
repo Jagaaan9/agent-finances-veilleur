@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T06:40:35.090891+00:00",
+ "mis_a_jour": "2026-11-29T06:50:34.758445+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54445.44,
+   "prix": 54400.83,
    "devise": "EUR",
-   "jour_pct": 0.32,
-   "mois_pct": -21.79,
-   "volume": 23.50166714,
+   "jour_pct": 0.24,
+   "mois_pct": -21.85,
+   "volume": 23.57895006,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3409,6 +3395,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Graphique interactif du cours des capital-actions Walhalla Gold Corp. (WAU.CN) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VV2U0NFR1MUp3dGRvekhpbXl0cVJOQzNzdEhnRTBQUXNlMVlkeUxEbnJIb1lGQTY4Q3E1R1VzTVRXbU1pcEgxd2daenBILWgwanhLeEJ6cl9vN3VM?oc=5",
+   "date": "Sat, 28 Nov 2026 21:09:51 GMT",
+   "vu_le": "2026-11-29T06:50:34.758445+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India stands as world's most vibrant capital market after US: Jefferies - www.indiagazette.com",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3p4b2NPTVpLLVBmbTdid2t5R3RRbWVaWlVheHl0bmhnVjNyeGdPczR2U2hlelBFZTl3ZVRHSmo1MW9QVFJjN3lyWjdMUjVpbE5xdWVHODVLcjMwdHBZM194TGt5bS1KSFlqdlJObUxzNWZqUmtHaWtHZndSZ1NvaWdVbG1aWW5PelIwT2oxQmxTVHZTNVU4bVg1TjZTaTVqYS03Y1dWMGE5TDJSNU1qR0pB?oc=5",
+   "date": "Sun, 29 Nov 2026 02:03:00 GMT",
+   "vu_le": "2026-11-29T06:50:34.758445+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Benzinga's 'Stock Whisper' Index: Five Stocks Investors Secretly Monitor But Don't Talk About Yet - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTVJIV2pueXNvaG5iSThhbWQwbTF3R3N0UlNKRDUtd3FOVklJQWwyaHFrV1ZMTzdKOWVwdGozbGozeEN6S05XelVYSWpMd3RzamZjVDlJYjBMTTdya3BqMTQxMjJ2WDItcFQ5MlFYS1l1aldMbl92X2tQTV9QOFdScjRGMmJ5UTl3UlIzaHpHU2JzSTM5cjBKNGlOTFUzUi0xSWVReDRyUHVaMlhQV0V0Y3V2bHQ1OWtWcW4yTmROQ2FtUC0wbWtOMC15ZnZRN1h0OFhfQTh3YUxpZ3ZBb1g3emV3dl90TzZv?oc=5",
+   "date": "Sat, 28 Nov 2026 19:49:02 GMT",
+   "vu_le": "2026-11-29T06:50:34.758445+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Galaxy Research head questions Crypto.com’s reserve transparency - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTN1BHczBId2VFTnBRSkhUU0xkeUJ0VEVJS1AxZVh5STJENFIteXktY2pkTnRUVzJWUGpQRi1qbGNpbVV6ajZtcWZhUnQ0bkx6OXY4SUJrOXNFc2pzWmEtMGtWLUlncnV4bTkzQnYwenR3ZG16SGlXbw?oc=5",
+   "date": "Sun, 29 Nov 2026 06:46:52 GMT",
+   "vu_le": "2026-11-29T06:50:34.758445+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - Jamaica Gleaner",
@@ -6425,34 +6453,6 @@
    "titre": "Prix de l'or et des devises étrangères le 28 novembre: Le prix de l'or mondial a bondi pour dépasser les 3 650 USD/once - Laodong.vn",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdDBrM3NrU3VPczdsdHRHRVRIeGQ5X2hMOV9xTnJZV2pSY0w4LUVyNVc1MzUtczdsV1VTWUpHczk2YndnV2FMcFMyYVhaNTNnT3RzR1RmbUxCQWNWV3ZEemRMLWo0NzdkOHIwTk9GLTdmc25VY09vYjZFcWFhQndmemN1ajZSWG90dTZwZ1l5eFBCTThLZndDSGxkMExCOERlLURGWF9raWxHV3lJUDFhdA?oc=5",
    "date": "Sat, 28 Nov 2026 02:30:00 GMT",
-   "vu_le": "2026-11-28T18:50:35.872790+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Taiwan opposition party wins re-election in Taipei mayoral race - Al Jazeera",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbWtxY0xzeFZUYi1CaTR4ajJHalY2ZTRjYlU3c01yLVNQVFdkMkJ5RXJqYi1rSXJvM05KeDM3N0V0OUdRTm15TDh1X2JKbGVPUVVKLVFYV2ktamJUdWdwWkJqbm1SazRPaG5DSWpjZ3A2Rk9TdHZnb2lxWFRRWFNLeHEtdHpYMUZ6d0xUbVJVaTh0Z1cwLWszQWpROUpSQVdycWEzS2YxQUjSAa4BQVVfeXFMTUtISzhUbEprTGxfcWJkbEJzbC1Hd2JsOXh4MGcwUzhkMGhsMXdfTVZ5d3hPcGNYSkNsZ3BzLWxDaFAtc0hIUHpaak9NVVM0Y3BzeGM4NFpJTGpEU21YcklmTkFkeWtqQ0ljU3RQVXBaWmJCR3BQcnlLUngxVWlNS3I3cEJpbFJqVjhYZE41NllMUW1qY0NJa21pUG50VHBZQi0xTG9GNU5wTktqUzN3?oc=5",
-   "date": "Sat, 28 Nov 2026 12:53:19 GMT",
-   "vu_le": "2026-11-28T18:50:35.872790+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "DPC Dash - Domino's Pizza China Wins Sixth Seven-Star Award, Underscoring Its Quality Control Advantage and Sustainable Operating Efficiency as It Expands - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNelhzWGs0TkExN1FCUThkYThOeUlVdGFMc1ptTXVXQ3p1UXFNeXdIc2taSU42RnVQSGYtcUVyQ2FEclNCZkN5aXR2SnR1ME83MXY0c3FoenNDcEdsdmVySU1IUUFzVWJtVjkyRDVrdDB1aXdZUDNHNGExQmdVbU9EVUZGRTVCS1p1c2JkdUExbWJjLTJLbEpmU3FwYXJvLWFnNVhnTVlGRGUyVWNMQU9XdTVLMVoyWEpTaUNmZ2Nrb3dWMGpMVDdvOWtJUGktLUJtQldOdkZnbnFEWUhPY3QxR2VXNjJPTS1kNjFJM3pTN1hSSFpxUVNFYzNuUDBORFRrZS0xdU05Y1lCOGx2MXZtWi1RdWNqYmdwWV9zeGxZM2NtWHhkSG1rRDFIc3V6UUVPdFhoR0oyQQ?oc=5",
-   "date": "Sat, 28 Nov 2026 03:00:00 GMT",
-   "vu_le": "2026-11-28T18:50:35.872790+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Meta’s AI Chips Need A Fleet Table Investors Can Audit - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWEzMFVUbVU5WUl3dWNRanZOZDIxNkRaSUxjSmJHV29wS0d0SS1ZR0tNWVRFM2xiUnBnN1otVkNyNGUyY3J6THNCYnl5bWttdUttTUJySnZ5VUtUNnFCOUR3ekJ2X3NsLWRUcURkcWs4OEozei1LOHVHbk0tQTBhTGhRMk9aVXd6b0JmUHppOEQtTzNjc19XR0o1X3dkRU82SUxqOGdfc2EwbWlPY2VnUA?oc=5",
-   "date": "Sat, 28 Nov 2026 18:41:36 GMT",
-   "vu_le": "2026-11-28T18:50:35.872790+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeU5ha0NOU1Rmc2lPTHhBQ19ISXg5UE82MWFTVXZnUnN2VFFydk83VGdiMmRRY3JBbTg3anVsLWVGbldyZ1FSUVdTemNmZnM5OWtpZ0pEZEJmcDlOaW1xdk11Rlc5Wkp5Vk81VlUtYURqcXNhanNWNGJXdVk1dzNIVWtjVGwyTVJJQ3hnS3VYWmJzLWUxRG9qZUp0ZkQzcEFSUmVwR3UxMHVibnJrUkEtU2s5V3hIcmh4a2FLMnhyNkVKYVB2OUFEYmlORVJxeHE3SmM0TUdiZUN2NkFCQWFTR01rUlY2dGVBbGdOQ0J2bmVfYWRiQk9jZEFxSm5TZnIxWFlleGZZZFo?oc=5",
-   "date": "Sat, 28 Nov 2026 18:26:39 GMT",
    "vu_le": "2026-11-28T18:50:35.872790+00:00"
   }
  ],
