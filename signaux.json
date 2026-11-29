@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T03:10:36.493720+00:00",
+ "mis_a_jour": "2026-11-29T03:20:34.436631+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54270.34,
+   "prix": 54300.08,
    "devise": "EUR",
-   "jour_pct": -0.0,
-   "mois_pct": -22.04,
-   "volume": 2.25152221,
+   "jour_pct": 0.05,
+   "mois_pct": -22.0,
+   "volume": 2.38944866,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3371,14 +3371,14 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Groww Says Anthropic's IPO Drew Over 1 Lakh Users In Hours, And That's Changed Its Plans - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNFBjQXpLTlFOM2N3TTVyXzI2dDNGMWtBUjRtUnFkTXUtQ1hpcDZlOUxJVDJLemFLeEZxek9fazJwZkpGV0xPSDhyMkJuUS02YVk1S0dLNWE4d3hxaVZVczRZVHZ6VE9Nd25ITVAySEh5VFdpTDFib3djb0F2UllramtGZXFjWFh2S3ZPaDB0aFh0UU43NWIzc0RUSXhUNlExSFhXZHp5N05US2xHZzA4dzdrci0zTC1leURpaHV0WDE0MlR3a1lTcNIB0AFBVV95cUxORU5rRURfem1jTEViNWtsaW9QM1QyZGVVRUE2cVlDQkJMcGg0VThKeWdSVU5rLWZaZTFGMUcwRzZ6MnM1eDBYX0t0QVdyejVMYUhZVWZvYTNUeWxzblNFQ1FyaUwwSHZoX0hYcm4zV0stQmJ6NUtzOGp4ODhheXpGRzR3VEtGbzRoaGlDbnRZTkRGV3B2Uk82XzY4S1JrcnRXWnNLcGZIOTY2YWJUTTF6d2ROeDhQUFRqaGlMdTIyeTBVS2ZrQUpORWJScHNIcmcw?oc=5",
+   "date": "Sat, 28 Nov 2026 15:21:14 GMT",
+   "vu_le": "2026-11-29T03:20:34.436631+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic prépare son introduction en Bourse malgré les turbulences du marché - BlogNT",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHdkeE90TFFhS2ljeGFFTXh4cDlIcklSQ3JKc3VKOGVpNXpIMlkzVkZTeVBHMzZFQzcyNkZWbTdDYlhRbks2YjhkTEpvWi1TbnNtTXNSN21nUGViRDBFVGpBMy00LXFsSEtCdEM0T2tjY2JCUTVBNnVjLW9fTXRsa29XbnQwbElTcXBscnJoUjhQVXFGemo2XzV6SjE?oc=5",
+   "date": "Sat, 28 Nov 2026 18:42:32 GMT",
+   "vu_le": "2026-11-29T03:20:34.436631+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Quatre ans après le lancement de ChatGPT : la plateforme compte 1,2 milliard d’utilisateurs, mais elle est en train d’être dépassée par Claude. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEJ1QS14ZFFpRjJ0cVBucjlzTXF3MEhnYWdiallhQ1dDQm1WUFBrTkpGQmVicWp2bUptOHpiSHl5Y3pzSlVtNFNVU1hCcHpqN2llTzhIeDRLY2s2Rl9nQXUyMDBWT0NBcFpmT1c3b2NrT29GZER2RUJRaEZTZ0xIcFdNdXF6MnB3MkRsaHdJMmZVd01MSU9YVW96X1hidmItRENkSw?oc=5",
+   "date": "Sun, 29 Nov 2026 02:25:47 GMT",
+   "vu_le": "2026-11-29T03:20:34.436631+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
+   "date": "Sun, 29 Nov 2026 01:01:56 GMT",
+   "vu_le": "2026-11-29T03:20:34.436631+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China's logistics sector maintains steady growth with demand upgrades - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkVFZkM3hPZ0dxMXNXZGhhdnNBOGl6SUc1YzFEbHBfNTJoM1FzaHpyNUhJQ1AzYUR5MFhqamV2ZkFLYnRGS1ZfOHBONEY2N25OMExRVFB3?oc=5",
+   "date": "Sat, 28 Nov 2026 09:53:00 GMT",
+   "vu_le": "2026-11-29T03:20:34.436631+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Dangote Refinery Set to Debut in Lagos at $47 Billion Valuation, Africa's Largest-Ever Listing - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HV3hQU1ltcXY2VXBGM19xMHZaLUFpbEhsamlMaEs5QnNBT2VxOUp4QU1IZVNtaUtTNjJBUUtBSlQ0Q3JjSGxaV1Y1azBhZU5rT3BETXR0M1hoVEs2cXV0R3lnVmtmajBRVmR0RVlkM1dSdUdVeFE?oc=5",
+   "date": "Sun, 29 Nov 2026 03:05:00 GMT",
+   "vu_le": "2026-11-29T03:20:34.436631+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "WIZARDS OF THE COAST TO GIVE ANTHROPIC SETTLEMENT TO D&D AUTHORS - ICv2",
@@ -6412,48 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS29QZEpPZlFfVjhNTFNrc251VDRvWnBES25UbHBrQUdxSGRldFZEZkw3eVNTVldyMnZaaVZQZ1dBR3VjX296RUZtcVFBNmt0Q05IWnlQNG1WeVNyYkpKMm45R1A0MVR4cl8tX0k1elZwQ0JVdlZydkt5OXFYa2tlaFFlR1ctQTNFTFM2RnFFUFFNRFRFcmVyOGd5dHR5dTcxenBPdkJxWVR1RG5GY1VubElVbE1zVGhySWhJNQ?oc=5",
    "date": "Fri, 27 Nov 2026 19:34:21 GMT",
    "vu_le": "2026-11-28T16:10:34.706362+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "FIG Stock Could Surprise Wall Street as Figma Pushes Deeper Into AI and Code - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdnVxZG44c3RLMWlSWnJ6TGtPR3EycUswV0pvSHhBVXN1bFgxejJoZjMtdWlPTmN1emhzdkpnMmIxT25uQVN6R1VfTFl5ZkZGSzl0RzB0UHkxWG1ZSk9jRkpMU0ZXMlY3Q0NpYzFaN0lrUUt2QjNKRVdGV05fLUZBd2VfZFlhMUMxTjJxY0JjZEhGSmZvcEJLZmpkeUpSYW9TZ3Qxa1Z4T0tFVkpiVGt0ZEtMRENZODV4Vm9wdA?oc=5",
-   "date": "Sat, 28 Nov 2026 16:03:00 GMT",
-   "vu_le": "2026-11-28T16:10:34.706362+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ0p0Zjh5MlQwQnNvLUFlSlRwRDNDY0duaDlxWkhScmQtRTljb250b0p4ZFQtWWd6dXdqRFc2ZHp2Tk0zQ2VlWEtkblhFVDlGMzRYTWhTSURFY01aU2M2T09jYTdoWVQ4elRTU0RuQUl2NGpJXzlzVThaYkk0R0FyYU84MHpaMnlpb0Zfd2R6WlRoMnJuSjBWRmgxSUVMX2NkR1dSOGFzWUpIcVdvN1NxcGM4OXBMS0p2YWtBQkRzdm04TUZSQmRR?oc=5",
-   "date": "Sat, 28 Nov 2026 16:01:00 GMT",
-   "vu_le": "2026-11-28T16:10:34.706362+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why Did Redwire Stock Pop on Friday - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNQVBPV3A5aXZGRmlMdVlYb0thZEh3Y2NwcVJCS1A4aXQ2ZmJ1eHJTNDFqUFNfUlN6RW1LdjlmSFNtMEplMm1SOXhRWVNPUXNucng5bzZvdVoyMk5OVFEyb2Y1QlJ1REVabEpfclZYU3Y1RFVYTnNtbQ?oc=5",
-   "date": "Fri, 27 Nov 2026 19:09:46 GMT",
-   "vu_le": "2026-11-28T16:10:34.706362+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Nov 28, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTlFQendGeVpFeFNkX2V3cnNuN3dsTk9FUEwzNFBDTVVwR1ZoRGwtZzhjcm9iWTlDYzhBQ1R0cGtfZW1YMkIyZ1BJS3hSdUZUVEZrdmdDRHdZZlZUZmF6dmtWcU5DWVA4U3dFcHNCRHdxYTNSRjc2QWdtSVZUN0JWM0owR1pUNDA5VDRwQTRZUE1rMTAzYjJtV2hldlZFckZDaWZialp6cHdMNjVheW1kNw?oc=5",
-   "date": "Sat, 28 Nov 2026 16:07:29 GMT",
-   "vu_le": "2026-11-28T16:10:34.706362+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Nov 28, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1UyekMwR1otRzZvZzlZek9VWVBrNDhoLU4tZmdVUUN4ejNGZU5Ib1UtczhrUWJKcjIzUUVCNDItRW1ua054OWEyMkJ6UWFnSHdKdmNHUzlWSnFVcEtmX0ZRUFpxS0lDck1vWTJPVGtxcTNWNUZxcUlPbkpqbnBmTC1rTGtqcXlHU05NVHpKa2I5LVRJUVRPR0pHVndNd3RKWTZYbTdMWVlhM1NYdjEw?oc=5",
-   "date": "Sat, 28 Nov 2026 12:03:28 GMT",
-   "vu_le": "2026-11-28T16:10:34.706362+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic IPO, shareholder rights and board control - Longbridge",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWk5zajRETndsMWVya3lBU3V6SXNwTFAyWHgyQm0xcHhtaGVTMS1IdFBnNmpkRmczSDlTeEIzY3NyUkV4Mkl5WUFiQTJpU3ZCN3hJV0N4QnFxTkdzV0NUOVJmUzFKampRdmNiblUwb0pBa0JxTjhNbm96bEJodC1rdmh3OU4zX0wwSDREZWNGLXdJSVhqdGNBTzBZWDJ4eUpSRTNQbGQzR1BtdFg4ZllQbkhjRmpxOEk3dVlxSmpNR0xCVUZCUFNIa196UXU3d1g1OE1DUWZ2cnFhOHN6cm1qVVFYWmpvT0N4WTd3dFJ5d1cxRlZS?oc=5",
-   "date": "Sat, 28 Nov 2026 09:54:36 GMT",
-   "vu_le": "2026-11-28T16:00:34.683959+00:00"
   }
  ],
  "erreurs": []
