@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T01:42:17.108759+00:00",
+ "mis_a_jour": "2026-11-29T01:50:34.898443+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54116.51,
+   "prix": 54168.09,
    "devise": "EUR",
-   "jour_pct": -0.28,
-   "mois_pct": -22.26,
-   "volume": 1.22340035,
+   "jour_pct": -0.19,
+   "mois_pct": -22.18,
+   "volume": 1.2333684,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3395,6 +3381,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd3B1N19lUTBaQmU5Zk1OTlpidFdzM2o4b09ZRVdjRGxnaVdZa0podVdZNzBYYmRrNmdMQzdGSGUzYlJLdVZHdkJCSzJRSzFuUkRTV01FRG1FSVVWNTlpdWdiMmgxR2hHSEg2SmljaEF4ODFRLU5jbnUxUEZpeE51N1ltZGlIcU9mZDhWay1RckkyM0dwSmstU0QybHV2VjlIYVE1dklVRHlKX2E1RGFTekdSdHBocHBYV3RTc3FDTHhkTGs0UlNlZFRLMnlKTDFrcEhDTWRlVQ?oc=5",
+   "date": "Sun, 29 Nov 2026 01:22:41 GMT",
+   "vu_le": "2026-11-29T01:50:34.898443+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Toy Stocks To Watch Now - November 28th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZHNNQUE3UGZnenFnYVVqT3RPclViSjUxd3JJMW1COGRfTDIxelpfY3I3dlZ3RGlqS1h3R01LdU9oYzkwTVc0UHZyU2daVHRCNjNxRldkVXM3azRuV2IySDRNdVBWdy0zMFBGX3lEX1VJMDZiaFBvY3ZBNmZpMTBtNEk5eGJRSXZCeDUtTlliUURwVnhIM3Y5enQ5bUI?oc=5",
+   "date": "Sat, 28 Nov 2026 19:15:37 GMT",
+   "vu_le": "2026-11-29T01:50:34.898443+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Tsubakimoto Chain (TSE:6371) Stock Stays Undervalued On Its 208% Five Year Run - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMm8ybWF3NGE0dTdSY3dKSUJxVmRmaVhveWEtdC1GLVJ3MW9TWkFkVUJ0LTlaQzlXVGt1M21oM0w3a2NkdFdVZFg1U3lXWl9hS2xNY3VhUG4wTS05eTlsOGVQTlpEM2pXVFJRZHl6U2d6UWdQWEhwUEpTQlMzY2RabDF4TGl1UC1XSURWQ1NLSHBpVUh2MUZOZ29aWmczdw?oc=5",
+   "date": "Sat, 28 Nov 2026 22:11:04 GMT",
+   "vu_le": "2026-11-29T01:50:34.898443+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Weekly Review| Indian equities: Consolidation, profit booking and cautious sentiment - The New Indian Express",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVAtTndvZS1BRE80cjdBME8xRFJka1o5SUc0QVpsdERtNXBsUnNzYmFPenhIaXBscEZQTTBHR0xNOFFCa1pkSnJNMzNQYXNUT3d3cV9QVGhjNlhfbW15TF9Yc3V5a2JwSC1jSW1LU3pKUnN6b1o4UWVqZThqWmRFYmtmV0dzQkY1MFRYMFliRzBPUGs0R1BYNkoyN1FjeEVMSmpGZG5WOENHeHY5SEZxWWF5aU1TdmhXaUFLa01oWkRSVV9Kckc1ZG82cWx5YzTSAdwBQVVfeXFMUERrSkt6TE5pWUI3NmxnWXZkRkpWUWE3VGdpMTR3enhEZjF1eExJcFdTQVd3NzBneEhpdEhmTkZ4d1JmNWRmUEp6SXRrV0doVzdzN1VaRWpRTnIzRlBubEJ4V2xUbHpRTGpNTHV2V3otQmlrdGJNeWF2MjFnYWlyZmFFMFNsaGZ6ZlVfSDB4bElqRmxEWUdtQ1Vfd3hwWDhxZEp1OEVhTjVlYWYzTkxnQk9Hc1NURDRPdWVoWHQtS2sxOXVSdXZYT0ViMk10cTdsQU5HT2FKTXUzNDBhcA?oc=5",
+   "date": "Sat, 28 Nov 2026 13:43:41 GMT",
+   "vu_le": "2026-11-29T01:50:34.898443+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Cours, actualités, cotation et historique des capital-actions BETAPRO 3X NASDAQ-100 DAILY LEV (TQQQ.NE) - Yahoo Finance France",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQbXY0MzI2ZmlhNHJSMUt3TFhuX0hrbHY2WTUtTVRWbzFGWU4wUEM3Z3d4aEtwc19oaHluNVpwTFNQMFFDN2ZlSV8xWjRHZXZzdkJnbGt3N0V2RV9CMDE4cjNzX2RROC1LYXR3SmU2bXJQeU51Y0lYZ3FxMW55alkwR25ua09Pa1RRMGNST0ZscEJiRlYtVmV2dzVwYzVhWHNCaFA0eGZNMXZTUzJhZVphSTRGcXRRdWVWZzB3WFc0WGJ4aWIzLW9MeFRpcC1uRC1HWjliSFpVakl2S21mdFY1c2VZLU91dlRsekF1SWlGY1BJRExrYWZlTTJjMEluSlItLTRvaDV2VHp2d1R5MkJ5R21RbHkxdw?oc=5",
    "date": "Sat, 28 Nov 2026 15:06:00 GMT",
    "vu_le": "2026-11-28T15:20:35.458905+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Ethereum Classic Drop Explained by Broad Crypto Pullback - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nTHdmcjVFd3FIRlZBRFpXSDJlM1F5c2diZUV1bFp4Skg3RVFGMEo4N1Q1b0ZiWnV4UUFuYzhjY1ZFNGhjWktmWk9Nb3RLRU5xd2ZSX2xNRTZ2c0tRM3o0QWJJOGhocXBNcUJmWWliVUU?oc=5",
-   "date": "Sat, 28 Nov 2026 14:06:30 GMT",
-   "vu_le": "2026-11-28T15:20:35.458905+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "APT Declines 3.95% Amid Broad Crypto Market Downturn - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TNkt5S3hLa2ZXeUhhY0lweG9kdGFKRElKRWNoN25RdkxxWEtYY0FESUNyeEpLcUxWa3lNM0IwbGFZc2hVLXJkdTEyeVdiLUNBS084aFc0RjVfQkFFS3ZYX3dGUGxfbmpYS0JEUDBSVWI?oc=5",
-   "date": "Sat, 28 Nov 2026 14:07:30 GMT",
-   "vu_le": "2026-11-28T15:20:35.458905+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Sports Weekly (11.22-11.28) - Xinhua",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44M1ozYi1PTmt2R3UxMHVwZ0FCZ3BYYVZ2QV9FWk9NWlptMWlTN255T293U05tUFRNWXZqekxQclBMQWlDaWJKMUk2NHlrdWVTa0hmb0ZjR25uTTJValprLTRjWElMZTZvMDlFbWdOQ09iR3MwNFR2cUJpOWM?oc=5",
-   "date": "Sat, 28 Nov 2026 01:34:17 GMT",
-   "vu_le": "2026-11-28T15:10:36.137413+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "US Congress releases list of Chinese firms seeking Nvidia chips - The Star",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWEpLMUFOa1pRUm1qd0JPNzE5cUZycjY4VWdqSnR0US05Ujd3Q1NnNU5PT1VGQzFaeEhGX1A1U2hnNFV3RnhkUlJTRFA2Q1M1TWVDd1pXdnY1VUwxenFWRGFoeFFvNEpqUURISlFoUDFLZHZkZkFXUFdZNmZ1RjBtVndyTlI0MFVTYWVDWk4zYnhSb1k3dy1Idi1ZbVU0WTVHQ3lQeElLa1hqRnFMWXdpWUZQdGJqaDVwMDlHdkMyZzZXM2Z6?oc=5",
-   "date": "Sat, 28 Nov 2026 11:56:00 GMT",
-   "vu_le": "2026-11-28T15:10:36.137413+00:00"
   }
  ],
  "erreurs": []
