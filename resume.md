@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53462.43 EUR, jour -1.49 %, mois -23.2 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53418.66 EUR, jour -1.57 %, mois -23.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,15 +287,15 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour 0.26 %, mois -1.95 %, prix 19.1 USD, capi 338593252758, PER 4.6, volume x0.77 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,12 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Indian Stock Markets Extend Winning Streak to Seven Sessions as Sensex Surges 1,718 Points - INDIA New England News
+- [Chine et Asie] Paul Chan urges closer ties with UK, Netherlands amid innovation push - South China Morning Post
+- [Intelligence artificielle] AMD Aims to Challenge Nvidia's AI Dominance by 2027, Analyst Says - BigGo Finance
+- [Petites valeurs en croissance] (P3RW03.MI) latest stock news and headlines - Yahoo Finance UK
+- [Petites valeurs en croissance] Insiders of Compass Diversified Getting Good Value On Their US$2.60m Investment - Simply Wall St
+- [Petites valeurs en croissance] Hinge Health (HNGE) Stock Is Drawing High Growth Momentum Attention - Yahoo Finance
 - [Anthropic (FR)] Des chercheurs accusent Claude de sabotage, voici la réponse d’Anthropic - Journal du Geek
 - [Marchés mondiaux] Market rally shows staying invested beats timin... - Pluang
 - [Petites valeurs en croissance] ASR Nederland (ENXTAM:ASRNL) Stock Could Be 43% Undervalued As Excess Returns Stand Out - Yahoo Finance
@@ -452,9 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Galaxy Research head questions Crypto.com’s reserve transparency - Crypto Briefing
 - [Marchés mondiaux] Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - Jamaica Gleaner
 - [Marchés mondiaux] Wall Street Rally Lifts ASX 200 Outlook for Monday - www.suaralandak.co.id
-- [Marchés mondiaux] South Korean stocks face uncertain 2027 as AI-driven rally unravels - Yahoo Finance
-- [Marchés mondiaux] Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists - Yahoo Finance
-- [Bourse de Paris et Europe] actualites CAC40 8500FLO0627B (F857B) - Certificat | FRBNPP12KHB8 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
-- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui, 29 novembre : le dollar reste stable aussi bien dans les banques que sur le marché noir. Faut-il acheter des dollars américains maintenant ? - Vietnam.vn
-- [Banques centrales et taux] Que réserve l'avenir au dollar américain la semaine prochaine ? - Vietnam.vn
-- [Petites valeurs en croissance] Exor (ENXTAM:EXO) Stock Still Loo
+- [Marchés mondiaux] South Korean stocks face uncertain 2027 as AI

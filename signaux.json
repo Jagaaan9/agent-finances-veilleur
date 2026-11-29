@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T10:40:35.088334+00:00",
+ "mis_a_jour": "2026-11-29T10:50:36.512276+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53462.43,
+   "prix": 53418.66,
    "devise": "EUR",
-   "jour_pct": -1.49,
-   "mois_pct": -23.2,
-   "volume": 49.60363856,
+   "jour_pct": -1.57,
+   "mois_pct": -23.26,
+   "volume": 49.83626256,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3385,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Indian Stock Markets Extend Winning Streak to Seven Sessions as Sensex Surges 1,718 Points - INDIA New England News",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHJDT0hWamk1V0lZRGpKUzBNZmtlZlpKYnc3MlNyU0FGUk5FWXpYTVBoRjluUGN2dTJQdVhDMnR2enFDZUFCU2lHNnVOREdWV3JaOEdfY19CMG81Qm81SkIyeHVsbktMUDNrSGEzR1g3cXpYV0tEdGNWZmxoMklkYUN0REhQNEQyUFJ0NmV5MF84cUNDa1lGR0ZwSmpVSlo4VUUybjJYMzZSclBSZlltX0hvQ0pEd2NRWWc?oc=5",
+   "date": "Sun, 29 Nov 2026 09:13:03 GMT",
+   "vu_le": "2026-11-29T10:50:36.512276+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Paul Chan urges closer ties with UK, Netherlands amid innovation push - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmRmU05QSDU2akJrZ3djTGpzUU85R3dnUmFIYnFyZEpmYzJGejFjb05SZ0RoczREOHhFYVhYYVduZUNhM3FBTUlMYWVINFRyQjRtX2JNRmJlN0RaRmtuTWw5V1dFTldlRkZZazFZQlhxeVoxTkR4cGRiOE1HUGFnYnE2dkQ0UktVdll4UndZbGE2akZKT3RsUzF3dmN0Mnc4cE4yQi1xbXVoV19lcDJITDNCUDJpVE5EcE5jZGhFZlRRbVY5eHBldkVGS3pocnVyLVRLLdIB1AFBVV95cUxPRFZaVGR3WmtuNHplLU1lMHJhTEJVd0Z3M3MwVkZ4bnRiTEd0N0E1SmZ6V1lKT3FFQk9meTg3cHpZa2hEaTRxTHhuYlVHSUdvV1J5N1BXVlExZGgwQWNpRnZnS2hWNzRfMF94R09PdHEzVG1TQXNzOG9qdUNhZS12UG8zNUx5ZlpVXzRKYnE0bGVnYlBGX0VpWjlSVWtxQjZoeVAwMUk4UG1SeXNlUUUxWllqemZYMnZ1eWJGdDBPRGRxN2dlRGhFSmF2MFZoQ19mSmk5Sw?oc=5",
+   "date": "Sun, 29 Nov 2026 09:20:12 GMT",
+   "vu_le": "2026-11-29T10:50:36.512276+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AMD Aims to Challenge Nvidia's AI Dominance by 2027, Analyst Says - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BX2NCdW5QR0tpX2pZeUp5Zi1IM0lxRFhzamZ2Y1ZvSTlBbEtPOTlFWUNjeld3WDdtbWN1ZHVGSGpZVE90R2F6dHNKZTBydDUxZFFfMUxaeUpUb20tVTk1TmN4TFdIck9VWlpNZENqeFd0cmFVMWc?oc=5",
+   "date": "Sun, 29 Nov 2026 08:05:00 GMT",
+   "vu_le": "2026-11-29T10:50:36.512276+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "(P3RW03.MI) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SZVhJM3FJV1NLNkdoQ1hmMk9HS2JZMkhuRkFTM0xxWGZqYXJZX0piYl9oaEItTjdJZF8zLXFWeDBlRE9WaHNtN1pXckhCcHZXYl9ZYVN3YmJxbUJfZTFn?oc=5",
+   "date": "Sun, 29 Nov 2026 07:07:55 GMT",
+   "vu_le": "2026-11-29T10:50:36.512276+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Insiders of Compass Diversified Getting Good Value On Their US$2.60m Investment - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbngwZmxHXy1XcWNwazd1QmphdU5wWXcwVXVILVFuSUtRTndMUXgtcmpvYW5BbktyaDNZSnhESVd4VVBweEtpZGlhalVCVjZrNFdWb2c0NUNGRGt4VThPT1BUblczNG1FLXhXZU90Wk11cTRlWjRMUjBqVjRreW5YcFJ4VFBhODBJY2hvTUhWLVZvY3l5NEN0TXZIazhocWJBYTBUc01LM1BSRXgtbDNmeWRrS0JBSVhmVHRCb3YycnZGY2ZXRkp2Zl9VMW5UVi0zVEc0RXFRSjJiVUlEemtPWjByRHduMkVI0gHoAUFVX3lxTE9ueDBmbEdfLVdxY3BrN3VCamF1TnBZdzBVdUgtUW5JS1FOd0xReC1yam9hbkFuS3JoM1lKeERJV3hVUHB4S2lkaWFqVUJWNms0V1ZvZzQ1Q0ZEa3hVOE9PUFRuVzM0bUUteFdlT3RaTXVxNGVaNExSMGpWNGt5blhwUnhUUGE4MEljaG9NSFYtVm9jeXk0Q3RNdkhrOGhxYkFhMFRzTUszUFJFeC1sM2Z5ZGtLQkFJWGZUdEJvdjJydkZjZldGSnZmX1UxblRWLTNURzRFcVFKMmJVSUR6a09aMHJEd24yRUg?oc=5",
+   "date": "Sat, 28 Nov 2026 13:27:12 GMT",
+   "vu_le": "2026-11-29T10:50:36.512276+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Hinge Health (HNGE) Stock Is Drawing High Growth Momentum Attention - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY0J6TXhSdVBsSzNvVDJiQWpTNWgtM0lwSU8xNjB4cGlwOHd6LTZtQjdrVk5tbWN3UGp2cEVuVjdCSXBtOHJoaGxWSHQydEpFa0xjbWZUTl9EZ1pUbDJvUU05UWlvV25uVVlHelhiSVNYT0p6ZEJkZlBPRDdDY3dmck00aWZDVkJxOXNsTE1oOVNsUW9KTGZIS1I5Uy0?oc=5",
+   "date": "Sun, 29 Nov 2026 01:10:00 GMT",
+   "vu_le": "2026-11-29T10:50:36.512276+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Des chercheurs accusent Claude de sabotage, voici la réponse d’Anthropic - Journal du Geek",
@@ -6412,49 +6454,9 @@
    "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZUlXNDh2blEwS0dWc3dkRUFiQkR5U0tKTHBKb2tXWnI2OEVwUUxtbENxRkZ4b0NITUF6ZlhUTzNCWDNHUnRtZHhaWXpTbVpCRGZtQmx3czFHMmtfWUZoRUpkc3NhclBseFFDd0dXX2VUclpEWmc5V1ZqQmQ1Y0tXWHc5N3E2bjhxODkxc3ZjNDBfemxJR19Eek94V0Q3V2hOMlRZRkprR0xTMVhiT0lYMHpJLXVkTU5ValFicUtqd2ZLY2hEX2ZpR0xNNDdXbjJJXzlaNzF0UC1SajVCbXY0ODZsX2VmbmdYS2lVTGtkU3Y5cHVWNDV0TjVnd1pmcFAtZTJNZ19R?oc=5",
    "date": "Sat, 28 Nov 2026 16:43:20 GMT",
    "vu_le": "2026-11-28T22:30:41.604505+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Figma stock could rally as AI adoption drives s... - Pluang",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNzlMdVd4TmpOX3hRb0dfSXNIRU5qeDRMWURPQzdaaGh4SjBZVzZnanMwMTFLQW94ZkdOWUMzc2pDczNiWDNSZWg5S2NBejBtWURtb0J5SFprT0UzQXR5MHNISkhVU1F3ZEZranB3eFpiaVlVUlAtUWYxQVkzRnlTV3ExdHozXzljQWxjdXFjSEkxM0VRVl83WnNiZnNqVnVubVJiMGkxaktJWXZyZzJWWQ?oc=5",
-   "date": "Sat, 28 Nov 2026 16:25:30 GMT",
-   "vu_le": "2026-11-28T22:20:35.818136+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Big Pharma's Biotech Shopping Spree Tops $444 Billion as Patent Cliff Looms - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vSjZJMWJNS0tBc0wxQnFWbEhiUkpGc2VNajJxbW5udzdlWDJhQk5NczdCRTh4TklEeTY5NUI4Nm1lVldRNTNtcl9rTk9EQnNEV0hYdDUwdHplb3VBZEw0bU51Q1RSZUM3dVA2U0NVeEpzMjhFRnc?oc=5",
-   "date": "Sat, 28 Nov 2026 22:05:00 GMT",
-   "vu_le": "2026-11-28T22:20:35.818136+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Blue Bird (BLBD) Stock Still Looks Undervalued After Its 207% Run - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMXRjUUVVSTVmQjhOSTZieGdSdDBTaFB2N2x3Nk9pMVZPazc0U0JSVnpsaWlUYTVSNnV4UTQ2RGhKR0RtMW1jemlGS1M5QWFnU1F0VWYxVzhOeHdJU1hmazVvd2VQdnRCajZjWXg2U1NWWkNoZE5NUEVmMnQ5ckFLS1A2SE1yZXBxSnNydnZrd1JjdXNmLWc?oc=5",
-   "date": "Sat, 28 Nov 2026 14:07:23 GMT",
-   "vu_le": "2026-11-28T22:20:35.818136+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Saronic - Company Level (SROCZZX) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TQ1BtcV91QUxxTldVM3kwODBSYmg3VFBRcEVaZzBORHQ3WVdpSXhRdGRWWmdDanhjZU9KeVFmd1Mtc2VoMmE0cmxSX0FmSkNhaWRDdzln?oc=5",
-   "date": "Sat, 28 Nov 2026 07:10:46 GMT",
-   "vu_le": "2026-11-28T22:20:35.818136+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Nov 28, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObGRoUzY3TVNNY0luRzYwUlo3RlRoYXhwRGNXNTdKdFhVdXBadnZ1OG5ibzZkWmRvSVAzYTNWdmJ3SG5TM3piTVIxSTIyMXQ0dEhfbGNWRHhJTXl2MGRzN3AybVV3TjdacC1kWEdrSDhKeVBvZjRHT1JOaVYtUXFKZmhFbThCaHpHWXoyUGN0Mmc0ZE1jRkYtX1lZU0xDWlE0ZjlBQk5aNUViYjhGbWc?oc=5",
-   "date": "Sat, 28 Nov 2026 22:10:43 GMT",
-   "vu_le": "2026-11-28T22:20:35.818136+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Aschenbrenner prédit le recul de Nvidia et mise sur Anthropic - Brief IA",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOank5eXRqRDVRM3FMNGMxbGhFWEpqLXhvYUlZdUhTNHUwaTZlMEVvU2FvYlFTeXpKaC1Ta2xSV3M2bGxDMUdXRm5QcWNHMFQ5NHFpcVhjejQ3aTBnWi1KOTJCYWQ4Q18xaUFKQ0NtcVktdUNRa0tIYnNsbkJLWm5OaldBQWtHYzVfbnhvb1RXcDBpSHlTX1NF?oc=5",
-   "date": "Sat, 28 Nov 2026 22:05:00 GMT",
-   "vu_le": "2026-11-28T22:10:34.882296+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
