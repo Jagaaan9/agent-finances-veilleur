@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T04:20:38.786456+00:00",
+ "mis_a_jour": "2026-11-29T04:30:34.626648+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54220.47,
+   "prix": 54209.68,
    "devise": "EUR",
-   "jour_pct": -0.09,
-   "mois_pct": -22.11,
-   "volume": 8.1574269,
+   "jour_pct": -0.11,
+   "mois_pct": -22.13,
+   "volume": 8.90820393,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress - Arab News",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOUdUZmN1dkk1VVgxQV9SbUxWVmtPcVpXeVo4cWRtUEpqOUJ3X2dzekZWMk9kbjNsaW9uZjE3LVhMUXZZQklBM1JaWWl1eTU5dk1QaW8xSHpPS1JrdWhGd3NSbllWa0JudC1wZ1ZWOUlNdm0wYXJEN1dqZUtsa0ZhcXQxNzVacHpxMllveWtCc1QxZkJBTkM1M2dIZ2dhLUIwQTdTZ00wRnZTZw?oc=5",
+   "date": "Sun, 29 Nov 2026 03:16:39 GMT",
+   "vu_le": "2026-11-29T04:30:34.626648+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia Stock Rally Puts US AI Chip Leaders Back On Investor Watchlists - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3BJQndkcS1fNWVKNVd1US05VFhkZ1ZNNldlRmZJRXNZX1hubGlBRmJXQkJUcmMtelZpNXRLSjN4UWV3ZXVDUWt1UGVpbjMxRHBuZEh3MXRfZmxaYS11UDFMb1d1bUsxb09BVDV4R3U1V0V4SkwtLVNTNHl5TG5YVk5wcHV1UEZwOFhzYVpROFZJUThGb1VWNXFJT1kxT0JubnpoQ2FPcS1oWXRoUkVzQk1LUTkwZzRabGtZcnJiLUF1amc3THhCeHBFenpRZzIzWEZRTHFURUFqUdIB2gFBVV95cUxQT3BJQndkcS1fNWVKNVd1US05VFhkZ1ZNNldlRmZJRXNZX1hubGlBRmJXQkJUcmMtelZpNXRLSjN4UWV3ZXVDUWt1UGVpbjMxRHBuZEh3MXRfZmxaYS11UDFMb1d1bUsxb09BVDV4R3U1V0V4SkwtLVNTNHl5TG5YVk5wcHV1UEZwOFhzYVpROFZJUThGb1VWNXFJT1kxT0JubnpoQ2FPcS1oWXRoUkVzQk1LUTkwZzRabGtZcnJiLUF1amc3THhCeHBFenpRZzIzWEZRTHFURUFqUQ?oc=5",
+   "date": "Sat, 28 Nov 2026 13:11:12 GMT",
+   "vu_le": "2026-11-29T04:30:34.626648+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "What Does Coca Cola (KO) Gain From Its 75% Africa Bottling Deal? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEtyS0hXWkxrYU5xMmRYd0hoNTd4ejMtUS1VMi01OWxLZFdKMmxTWlNqeHNPaU93dV80WWxNSmZFTnFDZTBqM1NqMjdKLWdHWlFoNnVWUnZ1V0VONlp3aG9tS2xoMU9HdkdESnlIMXVDZWk3bDdQd0RPREdZbjZienpVSmFnWEpBMDhFWGc3VV9SZ0xKQTBOdEdiSUdFclFPSmRJeUdka1I4UjdSNE5Fb1czTXM2ejJGX1pnRlpDRjRIRWYzM1VBYUZncUkyVkdreVhB0gHYAUFVX3lxTE1CRUZhS0UtbTZBTVBtak9nYjY2Q3hGUGU1NG5PRkVrYUEyRUphWWtVUmlZQkMwbjc4YjBLcDQ4RHBxZExYbXlsRDZhcDFxdFVUcFZGdTNqLTA2alZYdUsxUDF4Ym9JMkRvTFZRR014M3p0MEtWYVN5dThrUHlNdnB6dC1HZXNzeW82VHZhUWNZaWxlRTFacTVvUVFzSS1fV18wd1c1cjNQWFI5bUZ0S0kyajhGYmhMajktMmFNcUkyR3p4U1FmeGhETFg5bVNSWUF0SWk2cHJCeQ?oc=5",
+   "date": "Sun, 29 Nov 2026 04:12:25 GMT",
+   "vu_le": "2026-11-29T04:30:34.626648+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama",
@@ -6432,27 +6453,6 @@
    "titre": "actualites CAC40 9385TPIOPENS (R57ZS) - Turbo | DE000FD6T834 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcndQb09JSWVLZ1FLZ1loNEJvS0dISlBES1dTckhVX1hUd0F1VjVSaGp0Z1g1R29GcWUwcFR0V193dXN0bU9scG8xUlc0Y21GY2ZuT0xXWWp4WWhGLXo1QkxUTE1OaHFQY050V095MVFwSEZubktrRGFVMGJrWkg2QTFQckY0dVZZbjBULVIwczBjVTdfUUFmMVFFOTBuYzFqakdzRW5lb2dVZ0FBR2RvUEN5RXdoajdx?oc=5",
    "date": "Sat, 28 Nov 2026 14:33:58 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine la semaine dans le vert - tv5monde",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbU1VLXh2Um5jS2FTakFwNXpDZm9kd0ZyaWVuTFQyUy1JZ0d6R3RJQlpXZzEwUS1hTDk2WXdyOHVMOEFBMUxWb2ZWSk55RnBPcjJHaHlYa1RNM1BXVGRTTDJadzEtTWdDSUs5ZnlqcGNsMWNmVHcyWnEtSUtCcWw1VnBhcm95M294LXNxY09YSHlDMndja0RHd0dyX1lDTWVKeXU1VE1fRQ?oc=5",
-   "date": "Fri, 27 Nov 2026 17:11:00 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar termine la semaine en forme - Les Affaires",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNS1DQVFzSm8xZVlmbEVvQ2tnSDdiOW9tamhZaTRVbTdIYjAtNzBRY3dlUnNuczV1dDZ0QXV6MlRSRWh4dktVMm8zdlVvbTBPZF9neU10b01LNjFiU1R5cVV5UTJFYldlRDJNeUpJV1VvSldxTDdjdmsyRTBNRE9fNWRmcnNvV0UwU1E?oc=5",
-   "date": "Fri, 27 Nov 2026 22:51:51 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar américain s'est apprécié pour la quatrième semaine consécutive en raison des anticipations de hausse des taux d'intérêt. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNemVKR2JjY3dwdDBRXzZVRWs0RmY1UlB2enFvYmp4LTh6dUpETXlyNENKekc4dzRqbTFUTmlqeURQMm9HU2hocW4wWnlWal8xUnRCYnFjeE5ZZEJxNWhNQWtnaWRtRHFvOHowX0VFUnJSeXZ4RmpaTVBWRXZzOVkzWGVtYTdmRXVEMDFidTBR?oc=5",
-   "date": "Sat, 28 Nov 2026 04:57:56 GMT",
    "vu_le": "2026-11-28T17:00:36.739153+00:00"
   }
  ],
