@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T18:50:39.359414+00:00",
+ "mis_a_jour": "2026-11-29T19:00:36.051739+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55419.43,
+   "prix": 55409.07,
    "devise": "EUR",
-   "jour_pct": 2.12,
-   "mois_pct": -20.39,
-   "volume": 113.07912589,
+   "jour_pct": 2.1,
+   "mois_pct": -20.4,
+   "volume": 113.37869775,
    "volume_relatif": 0.55,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Prediction: This Will Be Anthropic Stock's Price in 1 Year - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaFJYQm5xYVl3WkdkODFDSGVQYU9SNWVKLVdFXy02VmtjWGwzSmhkWUgtWnZWbWJ2T2Y5VXZlNEFJSXJET2cxNjJiU2VVY1lqa2VaZzdYZHlwdjA5dHZxY3RpOGdzd1ZWaGJuMENrNGg0QU50SVpsQk10NEFiaEhudER3VW51UDIwX2lvbXNhdHdLUVM5VHBDUG1Pc0xhbEFCMl9Vd2V1blJmZ2MydHFiWVh1YmpKV0lZREFienFZTDhoZXVhd29JQ1NqTHZPQUF6Q3VOUTQ4eFE4U0U?oc=5",
+   "date": "Sat, 28 Nov 2026 19:13:40 GMT",
+   "vu_le": "2026-11-29T19:00:36.051739+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSURVTWNrTm9QQmo3S2YzQ0J0UEVkMmpEVW9IZU1WQkZ3N1NFdE1wMjhaOFhMaGtaTHJTS24xa3EyR1NUd2w3Ri1xZGs3RWstS2d3cklZUDhQc3FpYVlvSjBNRkNZTV9SYkJMSmtkSm5UQVhmYi1rbUVYM0ZtbFZmX2drRndZN0JpRVZGNjRpejQ5OXItNHU2aXV2YlUxTy1qSU1Zbk9HS3JVY1lMc1hqWUZ1Yw?oc=5",
+   "date": "Sun, 29 Nov 2026 12:29:57 GMT",
+   "vu_le": "2026-11-29T19:00:36.051739+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Former staff and safety critics say Anthropic has drifted since its IPO - MLQ.ai",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUU5BUVlpZU1PRVl0VjZnYjJhWWtOODNNUjQtQi1RYkFmT0pGN195WjdqSVhnZ2ZQTWVMMjhuNWczcEhDM0ItN1VZMEUtYVVWQW9Icy1URGpkVGQ2VVV0dUhJeFpKelJZbEdkRE40Ty1aMlRObExMTXN4bVBGcHlTZW5CbU5SRl9ETWlqVXhUbkVVQk9RU0Uw?oc=5",
+   "date": "Sun, 29 Nov 2026 05:06:22 GMT",
+   "vu_le": "2026-11-29T19:00:36.051739+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPM0RZLWg1XzhDVkY3NHZsUDhNb1d0ZDdnTFBITS01b3o5aVFJNXBHX2pFSjdOeE1iMmRyVWVtcWFiYWFKc2dxSl9jTnZyNXRUS1RGSlJhd3BmVTZudjBCTVhUNWprenRKVG1KX0szazhCMFAwV2lUOEV3eGFwMGxRN0VmWEJuMzhKUVNKOVA1MUlqdkI3NlFxWGdqc0loNHhBQktfN2hsTkRYWWxUVTVLVy11X3EybElyZzBtTEJHWlRYaVlLUmpMMXFSLVpaYWhsel92dnd5NWhUaDJucjR3MVM3MGhoanZjclZvNTJBZXRhWVVZ?oc=5",
+   "date": "Sun, 29 Nov 2026 18:20:36 GMT",
+   "vu_le": "2026-11-29T19:00:36.051739+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "'India's broad-based earnings growth has become an oasis in the storm' - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdGR5MEJzelJzRXdwMmVVOGhNcGhmQUUtWnloWjh5QThmQUxObUhhWHMyQUE1SG04eHRUbll3OTU5aFZYNnlnNEk3NDJ4eFNjNUxhTktuSFRLR2Jzcy1BTDVTdUR2ZUxNT0RWOFVNOGF3RzU5OXloNXdDblBiVFhiS3ExNjZrUm9PQXFwTm9IWGFtZWFqbnZ3ODRfZWw1R3h5YmdQemtCUzdLZVBhZXFHR280NzlWOXBfb3NkWjRpTWRyd1oyTndJbWhseEtQaXVRYmhnLUVSRHJrclB1YlHSAd4BQVVfeXFMT3RkeTBCc3pSc0V3cDJlVThoTXBoZkFFLVp5aFo4eUE4ZkFMTm1IYVhzMkFBNUhtOHh0VG5Zdzk1OWhWWDZ5ZzRJNzQyeHhTYzVMYU5LbkhUS0dic3MtQUw1U3VEdmVMTU9EVjhVTThhd0c1OTl5aDV3Q25QYlRYYktxMTY2a1JvT0FxcE5vSFhhbWVham52dzg0X2VsNUd4eWJnUHprQlM3S2VQYWVxR0dvNDc5VjlwX29zZFo0aU1kcndaMk53SW1obHhLUGl1UWJoZy1FUkRya3JQdWJR?oc=5",
+   "date": "Sun, 29 Nov 2026 16:41:21 GMT",
+   "vu_le": "2026-11-29T19:00:36.051739+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdnhkTGxqcWJrQW1NMFFjU2JRSmhBVnZqb0R2bHNZRnRnQjJic1RLOUl3UTFxaTFJZUwzbERncGVuZ2poZkkwTkVzRGhhNzRZMlB1UXQtTFJVekQ2NFhnb1NmSWowUl8xRTJ5YTFwejhGc3p1bmVwaGgzbHpfRjNHZHFMSUtadUg1ckdpNDlUWmlMc3FUajZCbF82VlU5cl9Mc0lxSVJ5NWMwVVdNRFE?oc=5",
+   "date": "Sun, 29 Nov 2026 17:12:02 GMT",
+   "vu_le": "2026-11-29T19:00:36.051739+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Amazon Stock And AI Infrastructure Names Investors Should Watch Now - Yahoo Finance",
@@ -6411,48 +6453,6 @@
    "titre": "Anthropic Plans to List on Nov. 19: Historical Data Shows Buying on First Day Is Not a Good Decision, With Average 60-Trading-Day Return of -6% - TradingKey",
    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQc1I5aDM1NEZBVkwyb1AzZ2hKUWp1RGJ2Vk12Vkx0cWF4U3ZxX0pIV1dCTlhqVy1mUU9DSUpaSVFfMjhmZTVBb05qV2ZyZ1lBUG9wajJhSzN0cW5OdXRSOXFkeU94VVZ0NmRHM2VvZF9zVmVRWUNGM3Y2TnFRd2EzOEVqWTVhZGcxSXJycWtlOURYYk0tZVBjSFlxd0VRclV6eUtNTnNfVmlaYlJqMXIwMVZDbUFTNVF3QkdFY3FvQ0lldUJTYmJZTkU0Q2lUYnlNVGdsbkU4VV8zUkFySGRmWGxYWnVZcG4xamc?oc=5",
    "date": "Sat, 28 Nov 2026 19:06:01 GMT",
-   "vu_le": "2026-11-29T07:20:41.598963+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Dans le Limbourg, Maasmechelen s’inscrit dans une économie du séjour - Forbes Belgique",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeC0ybkhLWmw4bEJ4dHlCbnF4YVdfanZEZGV4eHF3WUI3MGdQUEdBYWRyelA0SllJQUVSNGFibG5GM2s3R0RKN0FZcG1FSnU2ZHJPTUptNXNTLWNCSWs1UmtqY1BQQkdOUVZBQ1FCZHRtemdxQk12QUh1QUtyeEhjN2VXMElXZFdWamJRaFdveG5wN3NBYi1N?oc=5",
-   "date": "Sat, 28 Nov 2026 17:01:54 GMT",
-   "vu_le": "2026-11-29T07:20:41.598963+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - Jamaica Gleaner",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWkItVzlhUld2cVVRRGdtUE82a2VyLWdKelBhT3VFbjAyVnUxU0FQVE1EdlNDV2VQaUdmMHhDdVRKdElmMC1BblV2UjRqRE5WQml4Zi1EWXMyY2NVaDlxVUo2N3BEMkNIYW11NGVWdlhtMVhhMG1VRWtvcGo2NFN1TEM5cTRVcUFHYk1zSFBVZWZwMkNtVlZObmJWSERDM3FCa2Mzb0tVRUpkWFpwZVh5YWUwenVaSDNVcnF1ZlhPV2FIZw?oc=5",
-   "date": "Sun, 29 Nov 2026 06:07:04 GMT",
-   "vu_le": "2026-11-29T07:20:41.598963+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chan: HK’s connector role to grow as mainland firms go global - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ETmxIY3B5S2VKbWFYaXFueFhTY0NxbXFra0lqTlRuWDYwcUM1QzlJVXRaTTFDcDZjUkhIMHlFZ05pWU1IZzNpWUdpY2RSbU10eUZMNEtPUFc?oc=5",
-   "date": "Sun, 29 Nov 2026 07:18:48 GMT",
-   "vu_le": "2026-11-29T07:20:41.598963+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "CLEAR SECURED SERVICES L (CSSL-SM.NS) latest stock news and headlines - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1MHNyTkoyNEltTWYyZE5qMTdva19KaHBXdkY4TEF5M2hhVEZwbHhpVzh4WmVLR1JoVmhXZWphMS1RLVNVQ2doMi1UaGxsLVdDb01UMTNfNGEzYWpXS1Rrcg?oc=5",
-   "date": "Sun, 29 Nov 2026 01:41:45 GMT",
-   "vu_le": "2026-11-29T07:20:41.598963+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "GLOBAL MARKETS CALL: New Highs For Globalization - Yardeni QuickTakes",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVElWNWs5bGJMaFFaVGxMN1N0OEh3OFhRVi1DOVNBZjZhcjRVd3dHWUlUWFhZYVVOM0lZVGNvLS1sd2t4ZmN1OW94cGlJT2ZtQ1ZSeVdfeGFGQWpialhfdzFLT1liS2owZW5RRUlxd2dIeENTRFYxaV9fWGF6MUVxcU9MMmNwU2V2WHc?oc=5",
-   "date": "Sun, 29 Nov 2026 05:01:25 GMT",
-   "vu_le": "2026-11-29T07:20:41.598963+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSUJsZWVIVFlJRS1xMHc5MlNqalBFdTBOaVBEV3VXdzFncjF2WGRoYmxYa3g2RW1iZThaZkVEa3lHSk0wY2E4VHBSb2t3MXRQdW5Rd1BXeFpUVzJKRGpLa3hGbFhPZlZyOEJPNEhkVVdNd2FLc3Z0U1BTZW1Rcmh2dXN6cTdyQkltYUh0WjBuem9EMnpnQVd2bVphTlk1N2pSaS14R05pdXRJVnNYcUZsUmlqOERtZVBnQzdzam5tMUUtNjhMczZrTXA0RWpEWXgzSFRhbkROZDN6UHBoQXY4ZDMtaDNBejg3ZmxmZW5fUG93RDE4Q2FYZlBWNEJIb2pER093?oc=5",
-   "date": "Sat, 28 Nov 2026 16:55:27 GMT",
    "vu_le": "2026-11-29T07:20:41.598963+00:00"
   }
  ],
