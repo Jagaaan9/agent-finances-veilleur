@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54149.96 EUR, jour -0.22 %, mois -22.21 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54106.99 EUR, jour -0.3 %, mois -22.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,10 +286,10 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
@@ -310,6 +310,12 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] actualites CAC40 8125TS 0127S (96E7S) - Warrant | DE000FH1BM92 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
+- [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama
+- [Chine et Asie] Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels - Bloomberg
+- [Petites valeurs en croissance] Altria Group (MO) Stock Could Be 46% Undervalued Following Bid Talks - Yahoo Finance
+- [Défense, énergie, matières premières] Bernstein Remains a Buy on Union Pacific (UNP) - The Globe and Mail
 - [Banques centrales et taux] L’EUR/USD sous pression, la Fed au ton restrictif, les à-coups des actions et la politique en zone euro renforçant le soutien au dollar - VT Markets
 - [Anthropic] Anthropic pre-IPO trading: Price, date and how to trade - www.equiti.com
 - [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (29 novembre) : Le dollar américain continue de se maintenir. - Vietnam.vn
@@ -454,9 +460,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Dette française : le N.2 de la BCE écarte un scénario à la grecque - Bourse Direct
 - [Chine et Asie] Best Technology Stocks To Watch Today - November 28th - MarketBeat
 - [Défense, énergie, matières premières] Disney’s Beat Expectations, Home Depot's New CEO, and the Defense Company Behind the Grounding - The Globe and Mail
-- [Crypto] HYPE price on Nov 28, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP price at Nov 28, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Nov 28, 2026 at 7am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Prediction: This Will Be Anthropic Stock's Price in 1 Year - Yahoo Finance
-- [Marchés mondiaux] Nvidia Rally Raises Stakes for Retirement Fund Investors - bsinews.id
-- [Banques centrales et taux] Le prix de l'or mondial augmente de plus de 2%, l'argent augmente de près de 5,6% - Laodong.vn
+
+Sources indisponibles ce passage : 1 (exemple : actu Crypto: H

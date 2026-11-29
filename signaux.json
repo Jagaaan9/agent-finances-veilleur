@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T00:20:36.252412+00:00",
+ "mis_a_jour": "2026-11-29T00:30:35.089348+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54149.96,
+   "prix": 54106.99,
    "devise": "EUR",
-   "jour_pct": -0.22,
-   "mois_pct": -22.21,
-   "volume": 0.28736145,
+   "jour_pct": -0.3,
+   "mois_pct": -22.27,
+   "volume": 0.43733943,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites CAC40 8125TS 0127S (96E7S) - Warrant | DE000FH1BM92 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUZEU3JIOENVVmtEanNQbTlTbWhPR01IeVp6UzJPUnlrcTdNOVZOajA1Q19hUU5ESWJHcHQwUVhnRmJjcFVJVUo2Q0Y5eFdtakZWNWF5SDRRMDk4SUJTaTFjR1ZfSVJEUDRZWkFCdGtSMWtDRkJkbGQ5T19INzY2NDZWSGtHQW1CMGtBc1NwaTc1czhHcm1YaGlndDdyMGVyaXhhbTFsNncxaWRPNDZGZW8xM3RqNjZv?oc=5",
+   "date": "Sat, 28 Nov 2026 23:29:38 GMT",
+   "vu_le": "2026-11-29T00:30:35.089348+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
+   "date": "Sat, 28 Nov 2026 23:40:30 GMT",
+   "vu_le": "2026-11-29T00:30:35.089348+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vcmRTeE9nVWlNRVMtRTlucjdHZnVSZF9jbGllNUE4NlllQVJhaW53VW8wZURSWjJ1VU00WFJPc1phdEphdEpuQksxaVZGTlZOeVZr?oc=5",
+   "date": "Sat, 28 Nov 2026 23:45:40 GMT",
+   "vu_le": "2026-11-29T00:30:35.089348+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHZZYTVLR3B2WE1oVXJ5VXFDc1lPZzhvTzktOUpGa2ktTENxZVd2REU3ZGduUHJ5M2pmaGZQMzFOQUxYMV9iQ2tfT3g0aHlJQW1MS2Z2bEphQnhiTjlfNHVxWktZXzBiTWdMOTFIU0ZYMm82M21XU2tJU1dnR2NvcDJLU3luUGF6N19tYnRBSTFfRVdFQTVvdlJiWWFubzB4b184NDAxNENGM2FoMWozRg?oc=5",
+   "date": "Sun, 29 Nov 2026 00:00:00 GMT",
+   "vu_le": "2026-11-29T00:30:35.089348+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Altria Group (MO) Stock Could Be 46% Undervalued Following Bid Talks - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHZvWVFsWUsyYTBBZjcydjNES2plM0E4VXNJcndXbHZsbXlEYy1rZEdZbzh5WnhkODNNR3llM0VZSXBOT2lRQUltTGxNZ09TQXhlSzEzaGhjQ0JWV2pnaDM4SzNZRm9FdXcySFVJd01KMVNfeGZMTE9DRVlnMXBfT29CaW5oemtEQzlpX0ZYbG0tamJVSEkw?oc=5",
+   "date": "Sat, 28 Nov 2026 14:06:16 GMT",
+   "vu_le": "2026-11-29T00:30:35.089348+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Bernstein Remains a Buy on Union Pacific (UNP) - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMUwtdHNkVHFPakZhQmpWcngwMGFNOW01SU5GdHQ2cS15R2NkTzJDMHlwLVFvMEp0d3pBNlJqNmg0R2RSa1AzRXNUOGtaSHRjS21nZ29wNzJLVE01bkE3cmFBTzk1S3dMTkxIV3NkYnFUSW9KVXdYamhYOWttMXRzSEhDQk5pODExLUVEQlJyR3NwVDYtUFlSR2JaYW8xUlFkSDA4TXQ1UGtrR29rTlJJVTZMRTdkS0JRN3lWQUNaYXdqX3dPZFlxQTh3?oc=5",
+   "date": "Sat, 28 Nov 2026 22:27:32 GMT",
+   "vu_le": "2026-11-29T00:30:35.089348+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "L’EUR/USD sous pression, la Fed au ton restrictif, les à-coups des actions et la politique en zone euro renforçant le soutien au dollar - VT Markets",
@@ -6412,49 +6454,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaTlpTDNPb08ySV9RU3RVUmlPNlZ0U0tUbnRPblNUSVQ5cFF2aXY1aXNHWTBjZzdZU2RQR2M4aHhsY0V6OVBXUkNtSnRMcDk3cDNVUjFSU0hxNWV6cWlNSFE5ckV2cmJVT1paeXdfQU1wVjlKQVhUWEQ4ZWVlMXpXSFhYQjRuRXpzeS0zQkRXVTJBNUwyYTBHblh0d3Zodi1GOHRLanQ3dm5rTUgxZTJSTW5pTWFrenNWZXQtLTRLcUVuSFplcF9aMmlqX2lrYlhmMEdlWmZmSXBCUkJtQkd6QQ?oc=5",
    "date": "Fri, 27 Nov 2026 16:22:01 GMT",
    "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "BigBear.ai vs. Cerebras Systems: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOYlM5SUJqMEFvU1F3aVFfTlFWZVRFV0MyVDhHWWlRWjZ6MFNkai1DRVpLV29FajJFNWtxT3FxSjh3dDc5WkZSYTdQNEFlWW9wU096a0pYbTRMWmxvc09GODUzamtFLTloVVZVUW56WWI2T2N6S1lJZXdGUDkyanNQZHYwbGtHS0UzMTlrQ0JhV2dxTWZ5cDlxeFRXRTFZdXZ0WVRabW95OEZHVTAyTWJtMk1kdVpVN2JJUklqN1V0eGVIY1FVMFJOa0FrRUdfQnl2ZlNQb0NxcGxZZmpBMnZWOXNRNGpyN05iaFd6cEx3ZXppMlhIVS14a0M4cjJTaXRjbnpEeGhpbjQ?oc=5",
-   "date": "Fri, 27 Nov 2026 19:26:33 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is Uncertainty Still Holding Back the Market? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0ZQSlRYTEZDT3NrdXdodnRDYjA2dFh4S0Y2RjQ4X09SQkxuOVhwZjdRZDA0QlBYaXA3TG1sNW8yb1JnY21uWkVQX1F2SzVkN1MyQl82RmJFTUhUR3BNa2FUNUN6MWRCMGdXOGhuRlJjSks4bjNxdjlHNWU0U090V2h3bG1jd1ZpeGZsdXdyeUo4ZTRfN2txY2dJc0phd3laeEFVSjNXLTRkbmptNEF5QmtEMnJFUdIBtgFBVV95cUxNb0ZQSlRYTEZDT3NrdXdodnRDYjA2dFh4S0Y2RjQ4X09SQkxuOVhwZjdRZDA0QlBYaXA3TG1sNW8yb1JnY21uWkVQX1F2SzVkN1MyQl82RmJFTUhUR3BNa2FUNUN6MWRCMGdXOGhuRlJjSks4bjNxdjlHNWU0U090V2h3bG1jd1ZpeGZsdXdyeUo4ZTRfN2txY2dJc0phd3laeEFVSjNXLTRkbmptNEF5QmtEMnJFUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 13:10:08 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto market maker Auros is reportedly winding down - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYUpOUExXX3lnMEVyd1FqZG9BY0lqRWsxdlY5a1g2MjFnME5zbU9tZlZxT1k4akNLdldVbTBVZ19pbHJwaWlyd1RYVXdKb2NNN3NzWURuUkFnNVp5bWJZbGVzZWZoOWs0eGllQkFPV0I0d3IzNGpzQVZjaG4xYW15QWJhNDNxeFJiTnY3OFV6REhJUnBqNmdlaEhwQ2c1WVVCdktz?oc=5",
-   "date": "Sat, 28 Nov 2026 09:02:58 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Nov 28, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZjV5YkVpaXd5ckxWdVY1V2xIRDdCaVRHZXFwcVJPaVRTbW55ZkQwZElKeldXSXpSOXh1NmJEUjRFeEdBRWRsQU0tTm03MTFQUGhzRkMxUGUyaldJWER3ZW1XUktjR2xvODFpV1lMLWRWNEpNSldkUnlULWtJdk4wNFZjTGttY0F1ZjJIaXlCcC1YQ2ZLeG1uU2dHSlBfZlIzWTlKamh3YWxCWldKTktQOQ?oc=5",
-   "date": "Sat, 28 Nov 2026 14:10:09 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Nov 28, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2Y3ai1ydDJGX0ZfcXdNTl9POWZCSXBnZDY1X0lCX01GeWQ3MFVBX05BUk1pOUdUeDR3TkFZS1lGLWFUc3Y4aVNXaE1QVDZqUko3cmdmUkJHemtIM3NLMFczeEI2YXpUYjloRFlSV0pIZkI5aWhGRjd2OHY4Nl9Ba1VDbHpNZTk3R3JLb1dfLXhubXJYX2prbUlBTUJLQi1QQXB3QTVNME84Yy01cW5HUW1ad0c?oc=5",
-   "date": "Sat, 28 Nov 2026 10:03:03 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Precious Metals Rally as AI Trade Revives Risk Appetite - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmhUS2hfSENsVnNTc1FUcmFiYjZPSndvTnpmQzVsTDktbVEtTUpPZE9oTGFhdFRkckd4Y3VUMURSeThfSVU5NGtnc2tRbzVsVmotNlVoVUhBc0ZRZ1ZsNHhaelFXbFNxRy1lTjgxbmEzQTNwVFNMT2hldC1jejN0c0VWM0NZZ3d4Vmx6RHJUdFNwTlpmUU9qT083NkVGbTBZMW0xa0hmbG1kMlBwSDRSQm13?oc=5",
-   "date": "Fri, 27 Nov 2026 20:20:00 GMT",
-   "vu_le": "2026-11-28T14:10:36.589164+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
