@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T12:50:35.910461+00:00",
+ "mis_a_jour": "2026-11-29T13:00:35.014749+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53827.09,
+   "prix": 53929.77,
    "devise": "EUR",
-   "jour_pct": -0.82,
-   "mois_pct": -22.67,
-   "volume": 58.62718322,
+   "jour_pct": -0.63,
+   "mois_pct": -22.56,
+   "volume": 58.8734014,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3395,6 +3381,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Trump welcomes Xi to White House for state dinner - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLTNrUzJTVEpkRndLRnFSRGxkNEFpdkFDWGdiU1hRUWk2endubGNXVUdsYVVKYzRYbzkzUjk0cHVYRDRTM1pSbEwtajl6TEdnd19JaGdFUmdmdGVGZ21LejhXOGMxT3BYX3FIb1NpeE13VUpLM0JMQWFPVDlfNUl5ZmNZMklRRXlNMnE5TS1FRnBoUGZvZzJDNNIBngFBVV95cUxNeDZHdFhHemNiZnp2Q3RkdFN0RzQ1aHk5ZmdERFlLZm53aUxYWUdwVHNnZm9ZdmZHOW5wS01BUWNNb2JrSEN3cEhVcnZXR1M0RWROMThMaXM1bGZvNjY5QUhfdU80RDFWZ1Nnc3pXNlZvajJWMG9DMmR2aWQ4RllRYThneWlSQUNJZTlTVVowUTNiejVOT2JUcjM4UUs5dw?oc=5",
+   "date": "Sun, 29 Nov 2026 11:03:24 GMT",
+   "vu_le": "2026-11-29T13:00:35.014749+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Arm Q1 FY2027 Earnings: Record Revenue and a Guidance Beat, but the Stock Sold Off - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0VHdW9ZVVg1MmFPaWlyX1lxdUpCN2VuZlVwUzJldE5HNHUwVXU1QjB5UU50cVJTSFl5MTJqYWhxWVRmQklVcWE4US1IZFdfMVhqNGpFN2w5MFU5cFMyVzBYdVdjTUpTRXBMRURPT3UxSHRuQnlOWjNWNWNOMVd0MGNaby1Cdzhzd1ZKSnZkQjBJRF9wVW5QejdEZE1VNkRkTTU0QTk1Q2xicnZLR2NjRHY3SUhNeWRaSW9r?oc=5",
+   "date": "Sat, 28 Nov 2026 20:50:52 GMT",
+   "vu_le": "2026-11-29T13:00:35.014749+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "(UR1FCY.MI) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tTTY0cDRIZjBlT1FTQllDNkdHTzVrOWlWM0V1MkpCMHQ4a3FsYVZPQUt5S3BtcjNidVJiUkd1bHpqM0RlX2laX1JVWXdkaWxMWlkyQmdlbElnV3RoR0gw?oc=5",
+   "date": "Sat, 28 Nov 2026 22:05:29 GMT",
+   "vu_le": "2026-11-29T13:00:35.014749+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Analysis: Is Confidence Still Struggling to Return? - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbDVJSDJwY0VGMjRVUWtQbHJLdGRsdU16REgwSC1paDZnTEJCTFFacURZVkhFMWxORkFrenNoMG1kanUwM0ZxT0czTEhva0pFNTZrckRaN3FsX01hMTNWMzZYYWxXOGFpUUttLVhhRXN2MUN5S2x0dnJVZHpzbG80ZEZaR25QYTBhdlZxTm1mcWRBTWV5a3lycnd5OUVBY1JGM2c?oc=5",
+   "date": "Sun, 29 Nov 2026 11:28:44 GMT",
+   "vu_le": "2026-11-29T13:00:35.014749+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic, PBC (1ANT.SG) interactive stock chart - Yahoo Finance UK",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONl9oMXJWVHJGUnlwNTJSODZkM0ZtYTZEU2JDRlZ0a0RWTmlJUFBicVdpelJSQXZoelUtR1RxeWdtVmdvS2ZkU2FDcWd6LWRfU21PRW9DUkJZejlfaDRDRmJ1RWR6eURxdEEtb0lfOFNRYUxwWGh0ajBUS0ZlNmN6THpYbXFnM2lLeEs2bmlKa1RyT0NOZ2xpNlE2dXlyYVlwSnlTSVRwSTVOMDZ5S196dFpIa3pKZDZG?oc=5",
    "date": "Sat, 28 Nov 2026 06:20:45 GMT",
    "vu_le": "2026-11-29T01:42:17.108759+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Options Show Skepticism in World’s Best Stock Market This Month - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1BnbXdsa0tWQmtrd19rdE5fYUtTWVJ2NUpDYWR6UUIxeWZ1Y1I4bFBJZHR3dmZEUC11U2FiXzRSZVJZd0U4cjBXTENDdUhHRFFrT0ZNQi1EZHNYS1NweFRxUEdaNGVYbnNrZlhLS2VKVjdfUjhyUXBOaVZSbURVUmxyM3BRMUtCcjIzR2QxVVhHZ2otVWtiUWdta19OQm1fbDhHSGlhOEplOC02eXd4aGZNY1c?oc=5",
-   "date": "Sun, 29 Nov 2026 01:00:00 GMT",
-   "vu_le": "2026-11-29T01:40:36.168547+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSWxvTnIwRU9Gb1VMZlB0bGRZeHJ5eTQyY2lJWTZmNWNvWGl2bVZmelNLbXRaU042MEE0aGhrNmdTdmFMbWJTUktFOWt6MUJhYThkR2dsa3JtTU9USDJ1NERENzBRalpjaVN2VzJWMTBzZmE1ZTk0MEhOellqNnpuV2FNUzlnLV9mclhSeURNT0pYUFRCcW44SHVDVXVYcF9qVEI0TzBIY3lwUEg2ajVfamRIaTNzdmJvUHk4ZGwzOXVRR0IzYmowLU13N0pYWmZYM1ljTy1yN18?oc=5",
-   "date": "Sun, 29 Nov 2026 01:28:15 GMT",
-   "vu_le": "2026-11-29T01:40:36.168547+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Can the Nasdaq and S&P 500 Recover in December? Here's What History Suggests - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSDB1VGxrbzN2UEJ2Y0pKT1VPOU1rZmxxQmhYUkd1R3BQMU9xUXo2RDlqcC1Ba0VMZXk4Q3M2d1ROSXUtTkZxVU44TXNzbXlIQWZIVU5LcFpPVjdKRFd6ZUs2Q1ZzYXV4WG91MGhKMXQwVExaV3JYbkstalA4LXZ3cGJzSXZoOTRsSGtReE9sTFd5TzhXZTJMXzh6V3BLZU5wN1Z3eTlwdUd6RkE?oc=5",
-   "date": "Sat, 28 Nov 2026 18:01:26 GMT",
-   "vu_le": "2026-11-29T01:40:36.168547+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Mid-America Lowers 2026 FFO Guidance on Oversupply - Wisevoter",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnlqd090T0x6WnN5UlcwdTlnVWdZSWJBTlBHR21GaUJ6REcwcG9ZY3lvWG1EU28xajI5NmNfbG5wN2pBTE8wR09aMW1ldmlvSjVWVHlneTNCNGYycDUzb3E5cF9CVTFtbl93SzE0UDJXZEFFaUE3QktTY2gwQ0YyRkhHLUNCYjEtakJXcFh1cXBGWExfTFcwZjVETUc3WHlk?oc=5",
-   "date": "Sat, 28 Nov 2026 21:03:50 GMT",
-   "vu_le": "2026-11-29T01:40:36.168547+00:00"
   }
  ],
  "erreurs": []

@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53827.09 EUR, jour -0.82 %, mois -22.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53929.77 EUR, jour -0.63 %, mois -22.56 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,8 +286,8 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Trump welcomes Xi to White House for state dinner - ABC News - Breaking News, Latest News and Videos
+- [Résultats d'entreprises] Arm Q1 FY2027 Earnings: Record Revenue and a Guidance Beat, but the Stock Sold Off - TradingKey
+- [Petites valeurs en croissance] (UR1FCY.MI) latest stock news and headlines - Yahoo Finance UK
+- [Crypto] Crypto Analysis: Is Confidence Still Struggling to Return? - FOREX.com
 - [Anthropic] Anthropic, PBC (1ANT.SG) interactive stock chart - Yahoo Finance UK
 - [Chine et Asie] China’s Bargain Stores Are Getting Into Groceries. 2 Surprising Stocks to Play. - Barron's
 - [Chine et Asie] Asian Markets Stumble as US Tech Rout Sparks AI Bubble Fears; Bargain Hunters Step In to Limit China’s Losses - Vocal
@@ -455,8 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] South Korea's Stock Slump Leaves Just Four 'Emperor Stocks' Above 1 Million Won; SK Hynix's Grip on 1 Million Won Line Slips - BigGo Finance
 - [Banques centrales et taux] Prévision du moment où le prix de l'or atteindra 4 600 USD/once malgré la pression à court terme - Laodong.vn
 - [Chine et Asie] Shing-Tung Yau says Hong Kong students lack perspectives on China and the world - 联合早报
-- [Intelligence artificielle] China's Yingwei Innovation raises $150M Series C for edge AI chips - Dealroom
-- [Défense, énergie, matières premières] 3 French Dividend Stocks for Steady Income as Budget Risks Hit Paris - Simply Wall St
-- [Crypto] XRP price at Nov 29, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Nov 29, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Dim sum - Britannica
+- [Intelligence artificielle] China's Yingwei Innovation raises $150M Series C for edge
