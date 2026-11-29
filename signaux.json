@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T04:50:35.816898+00:00",
+ "mis_a_jour": "2026-11-29T05:00:35.720718+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54208.8,
+   "prix": 54213.52,
    "devise": "EUR",
    "jour_pct": -0.11,
-   "mois_pct": -22.13,
-   "volume": 9.06327885,
-   "volume_relatif": 0.04,
+   "mois_pct": -22.12,
+   "volume": 9.40926148,
+   "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,34 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3395,34 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les actions liées à l'IA rebondissent, Wall Street enregistre sa plus forte hausse hebdomadaire depuis avril 2025. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZTJOdUQ3ampSSk1vM1hLODhuUEFXZ2xuT1F5SC14VXExdHVVODdXZEd4bHJ4WTg1UV9iREo1b3JYcTV3emQ1SE55cXgyVUZvLXh3MDRwbnZzTlJsc3RXTDJ6Nzc2RFVSb3lWWEVqa2U0SFNOWHBJcHEwODVHSTUteVpGNEtmRE45SEh2bzZzcExHYUNYWE1uN3FjaE9Cdw?oc=5",
+   "date": "Sat, 28 Nov 2026 06:13:06 GMT",
+   "vu_le": "2026-11-29T05:00:35.720718+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Play RTS - rts.ch",
@@ -6446,13 +6453,6 @@
    "titre": "actualites SAFRN 138.TCIOPENS (4Y31S) - Turbo | DE000SQ4P183 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQODBsZlJpXzdWRmpwYmRLX1cxRFpweEFjZ3BJUEp1WTJ1bFNnRVFLTTltVHpHLXE2YnR0UTNMSVQ4al92Q1RHb0ZMOUR2S0RCR0hZbk9valBvNHlheHdoVFBrLTdlUk1RRFl3djlVWmFMQ2daY2pYc1pCcXFET3d0dVVhODFWOUZXMGVXWmhON1lLVDNBRXlMTVYxRldnd3NfcjV1QUY3eUpEOG9TZUd1UmNONnVQTkVr?oc=5",
    "date": "Sat, 28 Nov 2026 13:07:49 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "actualites DANON47.45TCIOPENS (18W9S) - Turbo | DE000SQ1W4V3 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0NCY3pDVGZBQW9lTE13NXgzeUFqdUExdzFqNFkzWTlkQ3lRV2hXajZkODgxdDZGNHhjVTJmT2t3b3J3N3owcE9CWUdxZWM1T3VJVlB6b2Uwa2NvRDF5MnFyRHN1alBNZEs0cHJNcEV5R08weXB5a0NvQjZJMFc0cDFLeFNiYnJYTlg1by1kd1lyc0xfcmJJeHh6STNEUWZSWmlQYW1SNnVsaXlKUjNyZ2pLOGlnYXh5?oc=5",
-   "date": "Sat, 28 Nov 2026 11:02:18 GMT",
    "vu_le": "2026-11-28T17:20:35.572485+00:00"
   }
  ],
