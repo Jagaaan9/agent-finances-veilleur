@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T09:00:36.322282+00:00",
+ "mis_a_jour": "2026-11-29T09:10:34.910562+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53703,
+   "prix": 53708.45,
    "devise": "EUR",
-   "jour_pct": -1.05,
+   "jour_pct": -1.04,
    "mois_pct": -22.85,
-   "volume": 36.94801708,
-   "volume_relatif": 0.18,
+   "volume": 38.43059284,
+   "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Freedom Capital's Jay Woods Says S&P 500 Rally Is a Countertrend Bounce, Sees Retest of 7,000-7,100 - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kYXRYNEpfUlRLTDkwR1YtTzFMOHo2WjV3OU1pZ2dxdnhXbmpGenVzcWZhYjU4VjZhR3hFcnRiZEkwZ0pPWjRnMnh0YnBDTlhzWUZHX0dRMElNRThFdEFWRnotVnZvT014WHdkalprdzA5bnotQ1E?oc=5",
+   "date": "Sun, 29 Nov 2026 08:35:00 GMT",
+   "vu_le": "2026-11-29T09:10:34.910562+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "South Korea's Stock Slump Leaves Just Four 'Emperor Stocks' Above 1 Million Won; SK Hynix's Grip on 1 Million Won Line Slips - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zcmthcHJ1bHJ1aFNZWFNkMThTeWVqc3RvU0dFMS00a1ZkSEl0Q2lERTI0WkJnMUFmbVdsRUh6OW8zZzhGVDQtYS1nWFVwUVF2enFfTEtpMkxFLTlUUEVZTVktU1Z4QUluWVpQRmVzRjRtYzRueHc?oc=5",
+   "date": "Sun, 29 Nov 2026 07:25:00 GMT",
+   "vu_le": "2026-11-29T09:10:34.910562+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prévision du moment où le prix de l'or atteindra 4 600 USD/once malgré la pression à court terme - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWo2YzMxOUUtZlZzYkNsbDctaVFPSGJLNXA3RFd3V215SkcxZEpxeVlXZHVVZnBOT1JWRER2bzdrNVVFd0t6bWtISTlJc0pzc0hfZVdNbElVQlJiR1p3akREN2pVRkdxTlFXd09HakJlOExwT2lsU0c5U0diWjdkUlNzei1OYVdsczZJOEM5cXhUdFhtLUliNHMwMmJyaGwzeVlnOTVjZTA3N1ZuWFZrUA?oc=5",
+   "date": "Sun, 29 Nov 2026 08:46:44 GMT",
+   "vu_le": "2026-11-29T09:10:34.910562+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shing-Tung Yau says Hong Kong students lack perspectives on China and the world - 联合早报",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVhVQzJ3LV9pbW5TMXo1T1N3LURacm9ONzl2c3J0RVRFTWFMckFMbnY1dDNEVk1GX0ZzampuVXRIVElYemtoRHhMWGpCbVRtVkdoT2labGFpZXhTb0NEcGswaTJPdWlKYURJaXBoVnpudl9JZ1VPdGd2R2pSOXFYMzBYcm52OHFwOGRmZDc1V0VmbHc2NzRHRGpkRUJ3cFhPN1J5YTJsNUZxWHhfNDdDbHBn?oc=5",
+   "date": "Sun, 29 Nov 2026 08:55:58 GMT",
+   "vu_le": "2026-11-29T09:10:34.910562+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China's Yingwei Innovation raises $150M Series C for edge AI chips - Dealroom",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeklWR05XUXo5WGhDWXhLRFlMa0dQa2xhMFZpTHJ5NFdpWUd1bVUtZS1pWVNER2ZhYmN6WjRfcGJ1emRQV2NxV29UbHVMajlaVHd5WjZhQXo4bGpuMU8yenNzbVFkZWx4SVZSU1Fja0xDaHdxTUFYZk9JOERmSF9JejZoaXFWZ3hUc3pBLUhhOFc4WjRObVRheWNzNG56eU1I?oc=5",
+   "date": "Sun, 29 Nov 2026 08:59:04 GMT",
+   "vu_le": "2026-11-29T09:10:34.910562+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 French Dividend Stocks for Steady Income as Budget Risks Hit Paris - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPT2Q3UzZOT3VlbERJTktZTFY2MVhJTnl6Z3JZVDgyYnJJSDRnWFVGYi13SWRrQV9xUHVibWVQUURFWnBNdlhuTExiOFpOVjY3a1Y5Y0FxRElFaWE2cEUtT0NGSEhyRlRlV0xvUHdsVU1mQjBVVkZEUHROeGluLVU3OHhOQ2pibjVZb2Izbl9CWHFsMURVUDRNNnRBZ1dsNnZFdVR4WE8zR0E1Rldlb3JYcmc1aXRnVUVxSFBDWG1IVDdfNm96dF9BYV9tbWc3RVgwQ3RMU3BpWWE5enJrb3VSYtIB4AFBVV95cUxPT2Q3UzZOT3VlbERJTktZTFY2MVhJTnl6Z3JZVDgyYnJJSDRnWFVGYi13SWRrQV9xUHVibWVQUURFWnBNdlhuTExiOFpOVjY3a1Y5Y0FxRElFaWE2cEUtT0NGSEhyRlRlV0xvUHdsVU1mQjBVVkZEUHROeGluLVU3OHhOQ2pibjVZb2Izbl9CWHFsMURVUDRNNnRBZ1dsNnZFdVR4WE8zR0E1Rldlb3JYcmc1aXRnVUVxSFBDWG1IVDdfNm96dF9BYV9tbWc3RVgwQ3RMU3BpWWE5enJrb3VSYg?oc=5",
+   "date": "Sun, 29 Nov 2026 00:14:47 GMT",
+   "vu_le": "2026-11-29T09:10:34.910562+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWEVSVkpGOVJldGRiNVZiaWRKUHY4UW9fcW5zdGg1eTBZVS1LYmxqSEZpVTFuT1RZZHJDZm4xbVcwVmUwM2dRSTZxeHJvTkJ3TVEtUHU1NnVydDlrSG1JNjQzczhicTNPeFJ6QmV3MnNIRWVqTC1VVzI2QmFRNENKUE9qWjdxdGJSMWxOek5mX1A4WGJFeXVFajBLOVQyTkhZWHNrUVhhb1hFdkdlWmc?oc=5",
+   "date": "Sun, 29 Nov 2026 09:05:34 GMT",
+   "vu_le": "2026-11-29T09:10:34.910562+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Nov 29, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcl9vSjRyckFtdGowVWQ0VzhibFFKdkc0bkRoXzVfUzlMeTFyVGwtd1luV29fSXJJV1BwOEtlWUpJanp4dnpqQUw4cnV5M2RaZnpDM0J1YXNtX0dKMTBBQ2V0anZ2dmxpYTdmMHd0aTZIZVZuTUNFM0QzRWdvaW9aaWs1YmNHSkJpRHBUSWlLMTBTS2ROYTFiODlTR3Iwb2kwU0Y1UEI3T2hRdTZwcHVN?oc=5",
+   "date": "Sun, 29 Nov 2026 09:03:32 GMT",
+   "vu_le": "2026-11-29T09:10:34.910562+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Dim sum - Britannica",
@@ -6398,62 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxONTBBNjRQYnVpNDRGdUpPVjBoNnM2RHYzVTBSaWVyM2VES19qWHdKWFVBbUduQ2lBTGtodi1uak5ZSnIzU1N3UXBzdlRBbjEzdF9uTml1ZWVidjFUcVFJcVJGQkQtY3JxLUExbDRwRlJFZG1vN2VaYjU2Z1BYSUpyYVRHNWdicWVUaXV0eF9wZzdrWGZmZ1Q0MnZIVFJPeGM1YTJVSnhSMEZ4cUQyVFJPWU9BM2lPVFRNNVdmSEhrbzlpVGRKeDliazRiSnpIV3RPNFN6aDlyLS1CS1dQblNRNkpueTR1WmlCNWNGd0NHeER1SGZwMzhyZmR3?oc=5",
    "date": "Sat, 28 Nov 2026 14:22:44 GMT",
    "vu_le": "2026-11-28T20:30:35.674680+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stocks Rise Nov. 27 - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQlVCS3JLdGtrRDgyTTE3YUpNNmhCTERxdGVHOXpvTU5PV3liTGhpbTdiR0VPZWJFaDN1ZFNaRWFMMlY3UVlaLVhaZk1XWUNZTHprbUYwa290YmlnalRvSmoyOS1IYjR2QW56MWxfWmIwMXJvOHo0dUFyQjBPbHVnZnNiSDNsZHpBMURQemlnME5KMkZmMlFzcQ?oc=5",
-   "date": "Fri, 27 Nov 2026 23:36:12 GMT",
-   "vu_le": "2026-11-28T20:20:36.701711+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI Chip Stocks Swung Wildly—While Warren Buffett’s Apple Climbed 26% - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV3RQZ0lwX3YtN3U4VmtXQnJSYTZTS2NwOGQ0cS1FQmNlTlpYTmd1ZEhoTWlVZGpCTlJrM0dqT2tPYUUxUWpwS3owalJfbERtZVU5Wm13VHVvRk14c19FQi1tMElSenpvRVBaaWpVSWJxX2hib2ZQSjRGS0JkdzFNa2JhWloyb09ZMFJSYm5ySVdwX1RLYXZr?oc=5",
-   "date": "Fri, 27 Nov 2026 20:41:29 GMT",
-   "vu_le": "2026-11-28T20:20:36.701711+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 28, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZUpab0VETHZiMWpUUjBLZkRZZC00VGNIQXFndXQ4bTBLaW5ZVFVvRXJEVFZ5ckxEMkZULTYyQlBXRnpWeXdpNDltQlg2dFNiaG9TWjJKMjFoX3pIVkJJWmFVRWFZSjJaNTdNZHl6WjRZTDlvRG83aW04UGFqLUl1X01TYjQ1MFk1ZFpxazlKam5iMWEzZHdsdG1FaEE3Und4NlU2NXBTSjAyV1htRWc?oc=5",
-   "date": "Sat, 28 Nov 2026 20:10:32 GMT",
-   "vu_le": "2026-11-28T20:20:36.701711+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique interactif du cours des capital-actions M3-Brigade Acquisition Vi Corp. (MBVIU) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fYkxYTEtubmxwX1JLMkFINmhVR2FNSWZMaTdsX2tnT1BxUkt2SC1MQXF3YXEybm0yVUwwWnZSY1h1aC1CSk1FZzB0ZXBmOVp4XzJBREFfU3Q0NHc?oc=5",
-   "date": "Sat, 28 Nov 2026 09:11:15 GMT",
-   "vu_le": "2026-11-28T20:10:35.349089+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Analysts Flag Caution Signals Behind Weekly Wall Street Rally - Dosya Haber",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaUlLcGJ4R0NscGkyOUZrLUNhcW91VjU4dDhDZERyY3ZNLTM2WUVNWXNReXA5Z0lob2UzT2pyOE5MTTNybmJiMGVJUjlvQjlQZGVmT3FlYmJHSzRqM0hwekN5NmhqYmctX01ER2FIUTdJMEZSbGRVOHE2dGFYNTlXWUNTdk4xbVFfSnd5Y3RhU21IUjY3Y1V4cUdNYkh4RDI5VlllZzFCTQ?oc=5",
-   "date": "Fri, 27 Nov 2026 23:32:45 GMT",
-   "vu_le": "2026-11-28T20:10:35.349089+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L'euro plonge de plus de 11 % face au yuan, mais le déficit commercial européen ne recule pas - Challenges TN",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUFY5N0RocUVyMjBqejlHMVh5dHRQVWhpOFlRSG9kbE02cGJQYzNBd3d3MzNEQ2dGVkZvX0xabmhSMXJnNTNnRTY3UkdWNFFjS19VLWRPei1aTnI1UF9ac1d5TU9ZU2l6ZWJYVHN6aFloYkVka1hpVnJhNkg5T01TTzRPWTNzU1J4clBrbVVWX1poSldtVi01ZjhRNjBOUVFNeUJjdDJBa1RNelZiLUh4dURwdEhwaV9lREc1cWJHcDRVQXBTaEE?oc=5",
-   "date": "Fri, 27 Nov 2026 20:36:05 GMT",
-   "vu_le": "2026-11-28T20:10:35.349089+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les actions liées à l'IA rebondissent, Wall Street enregistre ses plus fortes hausses depuis avril 2025. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1hWSWE4QXQ3N0k3VG9nT0lUMXA0UWJvSEZpeWh5dXR5bTU0eFl2VXlTUlRMWHZJLUdmWi1uYXJKckNiNDAyeEt4d3RqMEtVRi1mUk5jTjE5WnRzYUtLdFZZOHlSZTFBU1VicEZkSFQxYmt4SWpQa1BfaEhMSkd4cFJRNDJ0UVQzWjBIeFluMlI4ekU?oc=5",
-   "date": "Sat, 28 Nov 2026 04:57:55 GMT",
-   "vu_le": "2026-11-28T20:10:35.349089+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Tech firms back in crosshairs as Huang rally reverses - The Daily Star",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPejZWUGV1YkV2OHJiQzdXeE5CSVJpdnNtQzJXdW16eHdXcG5GYWJSWVRGMll1TXNYbHhFQ3lvdVpLLUJaa04xOHJ2VDUzYnNxTEdNNlNZeWI5a3poam8tWXF1UHVSeDVKd29vZlV5cndFOVhqYmh6THpuSGtpR0tZblVxbDBSM3JFdmpYcDkyUThwd05ZNWhNZVkyU2tDNVU?oc=5",
-   "date": "Sat, 28 Nov 2026 18:00:00 GMT",
-   "vu_le": "2026-11-28T20:10:35.349089+00:00"
   }
  ],
  "erreurs": []
