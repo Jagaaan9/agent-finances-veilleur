@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T06:10:35.265027+00:00",
+ "mis_a_jour": "2026-11-29T06:20:35.530479+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54445.56,
+   "prix": 54391.94,
    "devise": "EUR",
-   "jour_pct": 0.32,
-   "mois_pct": -21.79,
-   "volume": 21.11521859,
-   "volume_relatif": 0.1,
+   "jour_pct": 0.22,
+   "mois_pct": -21.86,
+   "volume": 21.81633607,
+   "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSFJxWWdNN2l1M1IyOXRMNWx2WEFFd2dQbmdwUjBwbWV4bkt0empKS3duQWYyb3V6MUZvYlZ5NUxHVHVFa2JTYkZqYWxyeGdxUnQzVzd0ZEU2bDRLZHRwWWg2ZXBMa3NDcWJ4Vkd1YUV6RGJJWjdtWkh4ZnFmTmNzdElLRmxVQ09wdWJ0Yy1DenBjTXlFWG9MRmlUZVJpQ3ByMlpZMjZDY21ENVJPYWFma1dKdnFPM2R6VUxRb3J3VlAzcGhDMXpQY010dUx3bld6TUlXVjBtdw?oc=5",
+   "date": "Sun, 29 Nov 2026 04:11:16 GMT",
+   "vu_le": "2026-11-29T06:20:35.530479+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Zone euro : la confiance économique tombe à 95,8, son plus bas niveau depuis juin - Challenges TN",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUkybHZkV3UxTzQycFlXY2wzSjJaczhobUhfMktCVHM0d0VtR2psYldFMGpCQkJZdmozUGpvWTMyRTVQcnJfSTdJeWpCaFhXR0x5RVlzR3NaS0cwaWQ4enJjd0tWOEN5dms1WHRZcDVKQjljQXdYeFhNUnIxX21uUWx2d205NFNxQVRzb0lxZl9aQzZPOGdicXh3bHdPS29NSHlIYUNwNEhjQUpmaGhHLTVwWUlwdw?oc=5",
+   "date": "Sat, 28 Nov 2026 11:20:30 GMT",
+   "vu_le": "2026-11-29T06:20:35.530479+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La divergence inter-actifs s’accentue alors que l’or rebondit, que l’Asie se redresse et que les investisseurs se préparent aux décisions de la Fed et de l’OPEP+ - VT Markets",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVDY4WHZjckI4YTlIUU9YX2NTMUJFX2tiT1Y5MGk1QlI0YlpvRmdUY242Uk5JakROT2ZJelBXeDdMWGhuNjNydHc1QTkzUy1ZNVRITWNpaUxFcG9fdndhRHNZVUdwcnVEOGFoRnB1YWdoTHE4c2V2MHdvcjB3Ri1haTZzb0M5WllfQ3g2aC1VTlgzbWpqTTZjVVFGZExQLUdQTWNydmhPaDJIMTJwRkFPWDFiUXZNOS1VRG1BMnNETE52bXoxTGdxcC1oSnRzVnJNQ1lVYXZxbXBBNWJCa3BfZHgwbVIwdW8?oc=5",
+   "date": "Sat, 28 Nov 2026 20:34:33 GMT",
+   "vu_le": "2026-11-29T06:20:35.530479+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Why Alta Equipment Group Stock Surged 46.4% This Week - AOL.ca",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NZWVQTlotbGhBQTlhSXJjQWhod3FGQ3hrTGUydUoydWRqRV9BdnlvS19IMW95RHkzdnpzVFRtc2hiMHVXWnlLU0t4Q3FRNkQ4a3d1VTVKTWZYTE9hM21hUUJpcm8xY2hreUhtdGZMR05aOXlfZGl2azJEWlRQdw?oc=5",
+   "date": "Sat, 28 Nov 2026 20:10:41 GMT",
+   "vu_le": "2026-11-29T06:20:35.530479+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India stands as world’s most vibrant capital market after US: Jefferies - ANI News",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaEVLY0I1eHhwLUJDc2R0ZFNSSUhLekpGcXdKaGlwSi1tYXpGSEZTSEwtVTZMdDBZbXpBRVJHZUI1STRwNC0tNmNVTGkzRGk3dkJwaElWc1Z0MDF4RkxvRU5UR0JPOU9TLVF4TXJydE5Bbm9GLTA0ekRKdnd1ckNBbzFxY05zYnY0dnhlVEtzbjUtczBmQmFLU3U4NUY3ZEk5RF9yS0xseHMteHFPQUloOUg4STUtWl90QWI3Y2pSZUdkd3dhQ3c?oc=5",
+   "date": "Sun, 29 Nov 2026 06:00:00 GMT",
+   "vu_le": "2026-11-29T06:20:35.530479+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 28, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNWkySUc5VVJBUWpLTy1xaDg2YXFEdWJjRzZzbXExVUIxY0xJaVNyUHZfNUxNb3d5RFBJNHQyUXFBd213Y3BjTzhJVzNwZGFTZXhnQVpfVmFsRENlX3VyeDVwVWl2YWRCYWktNml4dEpOaWhuVWRSRk9QbHlkZVVzeVIybXNLdkU1NGNYbWh2azczVHYxZ3c4amlLRGVCaUF5Y0ItTk5TTnFtM1lnalE?oc=5",
+   "date": "Sun, 29 Nov 2026 01:05:38 GMT",
+   "vu_le": "2026-11-29T06:20:35.530479+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Économie et marché de l'IA - ActuIA",
@@ -6411,48 +6453,6 @@
    "titre": "Paul Mackenzie est reconnu coupable de terrorisme au Kenya - fr.qz.com",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQjV5emFxRHFTRGRhY1M3aWNweWpXNzgxdnhDN1RFSnlzdDhKM29SbllQRzNjV2ZhTnYxUHhaUkVIbHVrRUVLUjhXNGtLdU1XQ1hsVTZSdXNzb09hcDBpOURvaTA5TlNDSzc0amdpSVRYUFBFTTQ5Y3hZSWxqVUdrZTZ1b2JaOE15MzFF?oc=5",
    "date": "Sat, 28 Nov 2026 01:58:35 GMT",
-   "vu_le": "2026-11-28T18:30:35.684709+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Shiba Inu : Shibarium donne un nouveau souffle à son écosystème gaming - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1emNISUpwVTI5bXJjYXpzWUUtcWtRNFpNY1FvVDNDdmw1Zzh5QW5UUGZ3NGRfa2ZZRk5KNlVhWk1lVkZvaTRrMUNUSEFTQTF6eHhWQ0pEQjBRclJ6Zlcya0IxbmViZUE2c1U3Tw?oc=5",
-   "date": "Sat, 28 Nov 2026 14:00:00 GMT",
-   "vu_le": "2026-11-28T18:30:35.684709+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQOVhIakphZ2YzZkg0STZOUHlJQmNxYUE1dWFmOERydmJVNmV1NDNFNFZpUkVCZ3o4eEZMWGZCYXJxYUNmNDY3UnZDV2JhWDNmUWdYakxuVjBuUkpfLUZBQXF2dmdWSVZyZmY4TTBWLU1yeng1NTJzd0QwWGRweHF4c2Z3dHNKZlYtNmJlQUdsQnhGb0picjdiODVjQUFKQ2s3QU5uY2NPWElJVUk5YWlKcmo1NmNqOWhlSFUwQzhPX0hKamR4MWZwdWtBXzRtdmlpS1BWa1JqSTQwZjh4N0xBa1hjT19COUFLenZfVVFLYndncDdscnhNT2hFMnlKcmQ5REVpQjZXOGhGTVk?oc=5",
-   "date": "Fri, 27 Nov 2026 18:41:37 GMT",
-   "vu_le": "2026-11-28T18:30:35.684709+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le Coin des Epargnants du 28 novembre 2026 – les marchés au rythme du Black Friday - Cercle de l'Epargne",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHNoR2U0WTVtMU0zVDE2OWtGeE53cFhJNmltMGo5aXdteU1hZGFLXzZHOWRGNldtLTI3VFJmU3pQdzUyeGtQMl9lOXRjT3RqQVY0Um1sVFgtek0wYU1jYmxpaWdyVlZ5b2ZDMHVyTzdaamprekY3NzJyTENzNERpdmY1V0lubjcyZmd4MHNZY2JPbUZMc3NNWEtXeW9Cb2x2M0dDOHFTNlRKOVlhNkE?oc=5",
-   "date": "Sat, 28 Nov 2026 08:27:43 GMT",
-   "vu_le": "2026-11-28T18:30:35.684709+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux de change du dollar américain aujourd'hui, 28 novembre 2026 : en hausse pour la troisième semaine consécutive. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM2taZHlsOVlMWTVvSWRoM0ZEbXRpRUxWS2NDbDlqMFcwWERvLUFTZXo5dzctV1dhbUdKYUp3a0MtbzdMOXZFbzZXUzN0WWU3Y18wSVE0RWZyakdCVVRfSm96NVJ3LWs2MzNvSXV0U2FoV2FhTnQydXRlWDkta3lsOWhZNXQ?oc=5",
-   "date": "Sat, 28 Nov 2026 02:39:36 GMT",
-   "vu_le": "2026-11-28T18:30:35.684709+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Puig Buys 75% of Artessence for EUR 1.2 Billion - Wisevoter",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWjdWa093V0NpS0pFdWJhRFZaSTJadmxLb1FFRkN5X211XzNYY3V2NjRPaW5NUk1TRVRIcV9BN1F1MzRMQkxZaFBOWDFsSHJYckVUYU03cmtIXzVRQ1htNE5jZEZNcjRVRkFmS0txdjFYSGtKcGFyVjNsdnJ4eFZtaC1XclZlMENWNmdDNmlCaw?oc=5",
-   "date": "Sat, 28 Nov 2026 13:52:37 GMT",
-   "vu_le": "2026-11-28T18:30:35.684709+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "MDA Space (TSX: MDA) targets year-end close on Blue Canyon deal - Rich Picks Daily",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVHNYSkpNT3FyNEtKNndLRVBuSkhNbVFyUDFDckJrc3ZYQVV5ZzZYRE1UOTcwbUxWWnczQzZvZkZubVlUVlE5YmNwREhGOEJVNjcxVEdFbWZBbndFTExjaHFoU0p3UGhac1pYRkZDSWtOTF9MM0NIUC03a0tvTGdzUHdGUzZyNzJiVUtF?oc=5",
-   "date": "Fri, 27 Nov 2026 22:00:00 GMT",
    "vu_le": "2026-11-28T18:30:35.684709+00:00"
   }
  ],
