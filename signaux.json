@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T13:30:35.802809+00:00",
+ "mis_a_jour": "2026-11-29T13:40:35.595192+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54839.98,
+   "prix": 54539.67,
    "devise": "EUR",
-   "jour_pct": 1.05,
-   "mois_pct": -21.22,
-   "volume": 64.87940778,
-   "volume_relatif": 0.31,
+   "jour_pct": 0.49,
+   "mois_pct": -21.65,
+   "volume": 67.04161773,
+   "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "SharpLink CEO Links Ether Liquidity to Anthropic IPO Timing - www.tokenpost.com",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XdjVaeDhvWl9ya1BSVDVHVXVUNGt0U0VaVVlMckk5eWlGQ1ljdjVtMHAycDhMUjV2aUtKMldMS0JyOEhEUWU3azBUdjVweFI5aTlVRzFR?oc=5",
+   "date": "Sun, 29 Nov 2026 13:06:41 GMT",
+   "vu_le": "2026-11-29T13:40:35.595192+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les cotes de Polymarket sur une hausse des taux de la Fed de 25 points de base en décembre atteignent 95 - KuCoin",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3pkSGpoeUpLa0lPMmt4cUZDUDc4VGpuVTBGRTdwU2NmSUFmUU05em1wT0Jpb2xyLXB2WGRTMmdrU09DS3gydlhvbkdnTlFDSmNGcjYzLWxoSDA2MzlmUUdaTW5XY2lyLWZNSVdkLU4tSzY5MkNGdHh6Z04xdXBkbDJUcjF4OHg0Rm1xc2tjSzJfcU5YOEswbUN0TVpjdXhCZmI5VEdpZmI?oc=5",
+   "date": "Sun, 29 Nov 2026 11:23:00 GMT",
+   "vu_le": "2026-11-29T13:40:35.595192+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Western Digital Corporation (NASDAQ:WDC): Strong AI Storage Demand Meets an Attractive Valuation - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYktpenJVcFI2aktZVWdIaWhHa0lSZHU2bzRmVEhPb1IxRGNDdERGQnJIWlhiVDJHMGJyM3FrdUZJMnhxUFJaRnNoYXdzVmhtZk1PZUx0Nm93TU5RNnlmSDUzRzJCZExqWUZMZnhkbElFeFFPNzdzN1BhVWZvMUh5elRMUy1NZ0JWVGNSXzBtWkpOS1JCQlVMWWdaY1Yxa2ZBLWFRb1lR?oc=5",
+   "date": "Sun, 29 Nov 2026 13:17:44 GMT",
+   "vu_le": "2026-11-29T13:40:35.595192+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Aldeyra Therapeutics CEO, President & Director Acquires 18% More Stock - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQN1pNU2NTRmVGcGZtcVB5MVNjZmdqUFg2SzRpV1hvNThwUFlpRGpMR21tb2JHc1U0emR0TGRrd2ludVN4UE5FWEc3c3VSQTh6UlVHSWw5eE5VeGpMTUZHUGdpLW1iYWJnNEE4WkgySno3dDBuMTVhYkdKVlNUaEUxNkt2TUtnYzdDVExXc21XdUtxTUhDY1FvVDZ6dGhwRFBoZlIwSVZrdmVrTURxRGtNS21jcG52Qm9wYWlyTmRVc18zRFJYalhOTVRObTk4Zk5raEpHSEJmT29acS10RUhJUUJtYXNoT0c3dV9OeNIB8gFBVV95cUxNbi0xQjE5MUwyNFNJYk53SVR1UWxHbDJ3OXdoMzVJYlM2WnlFX0JjRGZzeE5MVTFXajVqQ2Q3clVpTGNTckp5Nkg0WHZwbklvOHVjVmR3YWdYdy00MWlCZU40Q0lsNW5RVXRIN2NJNUpzdEVVcktYVm1BYnFvNG52NUkxNldOWl8wNHFaZ3VuSjlSU1huRENTdXJ4MXFYOGJnVFFIT2YzUUhpWF9fQUtOM3NxSlN6TUlNYTZLelJDNHNGcGdVekJESDV6d2YweGExMUpHWFV6UUp5QnBOVnNOSHlPZzhhalFkTE1Hd0RCVGlaUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 13:24:01 GMT",
+   "vu_le": "2026-11-29T13:40:35.595192+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "‘FTX Moment’—Donald Trump’s Crypto Empire Is Suddenly Crashing Down As ‘Death Spiral’ Fears Spark Bitcoin Price Crash Panic - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQN0RyRVpjdkc0X1ZiSXVnMmRKUHpLNXZOQUFISG4wOVBtRFRONFFLempDMkJSZjBxMmx5dG8yWkJMMS10QVlDVmpEVVlWSlRTdTVqR0tLUU5xOTBBcTE5YmxYdDVKUWVVeDIydmJlYktSSW0yRXhfWmVNeVhaLXBpTEN6SlFtSzExenFNcnNTNzRvcjdjRlFDME14R0FHSE04bmhFaDZkYlJkNm9RSDNnODA5d1hGZGJ6WWJSTjdKNkJkVG9JLTJ2ajZHRFZhVFZhQ3lsQlMxbXNPaHF3N1E?oc=5",
+   "date": "Sun, 29 Nov 2026 13:37:00 GMT",
+   "vu_le": "2026-11-29T13:40:35.595192+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "TRADERS ALERT! A VOLATILE WEEK AHEAD FOR CRYPTO WITH NFP! - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSGVrMUtubk40LXYyQjFJOUMxUm1vMTA1NUJUN0xTbkRPb0hZYnZiSGxWaFdZVkxneHJudVlzbXZ0NzVpVmJoa3Q5WnI0LXdXUTNTNUtKdUlKNHhBMUZHR1c5akowY2dyb2FXT0dmRlJXd2RSVmVMUHJPb1RLRmZiakV6bTJKbFg4VkZyTkpzRjlNOFB3RHRoTFJmdTBTUU9CZGJXM2JObGh4MWc?oc=5",
+   "date": "Sun, 29 Nov 2026 12:51:51 GMT",
+   "vu_le": "2026-11-29T13:40:35.595192+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Politique monétaire : qui gagne, qui paie ? - AgoraVox le média citoyen",
@@ -6412,48 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaFVKSkpMRUp3LU0wQVlleWd4ZU5WU0ZQWjl5cTI4TzJBbVgyd3JKZ0xkMXZKcHAyOUpodFJldVotY0V0WDFheGJ4VENQOHRkNFF5MXI5WC0ybDY2YXd0eWRZOFRvTHpCR1VZNmdLSlhQUVREWXRyVXkzOTRSeE1lTVNuczI0XzJ4YnhwU05DNk1OMHJmVmtGcmFsUXVLeEpGeUxxMmU4bjZtZw?oc=5",
    "date": "Sat, 28 Nov 2026 22:31:39 GMT",
    "vu_le": "2026-11-29T02:10:35.675984+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Nov 28, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOHFRMnc2aUtEVHJVS25Xc3hwZzIxWkJCdTRTOFQ5aW0wOE5ZRXhSR3RxLTJVd1Vac2d1MjI1WEp1RVV1X21KMUtJQW9rMFhrTUtWVk05b0lYZE9fN01wWmI0blpMZXBYQkZzdnpmWTMxMG0yT2dwS0ZSdXo1MjdHRHlCVWV5MThNeEctMFZQbXA3TG9IR1NzQ1BfcEl5NGxLeXYyVFgzUTBWczFJMHpN?oc=5",
-   "date": "Sun, 29 Nov 2026 02:04:03 GMT",
-   "vu_le": "2026-11-29T02:10:35.675984+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 28, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTJLUFJ2Mjd4eEJtazRrVFVwLURneUxpZDM1Y1NoVVRkbDVEVng5UWRJTzA0V3BGZGc4N1R4ZlY1V0h4UHdiWHpsLW1mYzl4aU9tNUI3Z0MzcGhvYVZYT1RrMl9Ia0V4amtvMEhyeVduMDlaUWZTWnZtUEVvb29PQ1BBSDFLazY4enh2OEp5eUVEcHNZX0pJME0zdFB0TnhnMmJreC05dkN1QjVnbC1B?oc=5",
-   "date": "Sun, 29 Nov 2026 02:04:01 GMT",
-   "vu_le": "2026-11-29T02:10:35.675984+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin slips back below $60,000 ahead of the Dec. 4 US jobs report - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYmRtNS12MGdQd1R1VnBCN2YzaGZSdzY3X0pNMnJmbFVmREFRNkg1M25PcklmRXFGemg5R2lVXzBsd3M1UTU5TW5KcGVieDRDWE5LS2VZWEUxajR1QWdwTTNjcU5FREtMQUpvSFAwVVZKeUlxc3RCV09vNmwxTjNsMUVTcmotWldOWXpRbFpmeW5zSmd4YkE?oc=5",
-   "date": "Sat, 28 Nov 2026 21:01:59 GMT",
-   "vu_le": "2026-11-29T02:10:35.675984+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Acheteurs à creux : Nvidia et Anthropic — qu’ont-ils vendu ? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR2xWRXZQRGl6UU5xRnNaRDV3UkhhdDRhNVlvSkNyQkJSZUpacG1mT19Idnlwd0RZemVBbGVEMDVzTjU5WGpidWZ5Um5sTzZ0X193OHQ1YlZhRk5ZTWVVZFhvZUJ4ZE9GZVBhQ2N6R0VaNkVLdVBSYU4wWXBGV283YlNnc1ppT0NPcEhkakJqRW5fdUUxQ2ZtN1A0R08zd0E?oc=5",
-   "date": "Sat, 28 Nov 2026 10:22:00 GMT",
-   "vu_le": "2026-11-29T02:00:35.814997+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Real Yield Curve Hints A Dollar Top Is Nearing - The Dark Side Of The Boom",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVVVoanFVeC1Ta2hLZEZzOGtUeEN5dVZvYlBsUllJLURmcWZFRzV4c1ppRWg4Qy1wWEFXUXR4b3U3R25VY2hSWXBLVWllUV9EelA0Mng5OEJXeWVxbFk1eFpCaC13LWV4Mkg4c3lwajdwTmlacTF3X1JIRVFvamhkLWcyMWNmZw?oc=5",
-   "date": "Sat, 28 Nov 2026 08:30:55 GMT",
-   "vu_le": "2026-11-29T02:00:35.814997+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nvidia's $3 Trillion Rally Raises New Questions About Wall Street - The Financial Exchange Show - iHeart",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzNBbFZIRG5Wd3l3YVlVNVVuVExIeURmcXpleGVCNDNGMEpnYTNad3FRRnZiRTV2VnJzUHc3b0FaaGhuR3BHUHVmUk1DaW1neXNzXzdyRmhPMENYNDdxVnF6V2Z1dnBWOVNtZUlNZlVBRHd1MGRWOEY1aDhYZ2ZOMXA3N0N1OUdHc2tFdVBsbUozMHZCalRlRktaakZ3cmRxX0RnUDUwWDFYazl4VUE?oc=5",
-   "date": "Sat, 28 Nov 2026 09:33:20 GMT",
-   "vu_le": "2026-11-29T02:00:35.814997+00:00"
   }
  ],
  "erreurs": []
