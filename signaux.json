@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T00:10:41.957062+00:00",
+ "mis_a_jour": "2026-11-29T00:20:36.252412+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54259.92,
+   "prix": 54149.96,
    "devise": "EUR",
-   "jour_pct": -0.02,
-   "mois_pct": -22.05,
-   "volume": 0.01767361,
+   "jour_pct": -0.22,
+   "mois_pct": -22.21,
+   "volume": 0.28736145,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "L’EUR/USD sous pression, la Fed au ton restrictif, les à-coups des actions et la politique en zone euro renforçant le soutien au dollar - VT Markets",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX3BKYVJsZlgxNkktNUZid0tWNDlia29DQVNod1FlZ2FKbmF6Y1kyUndNYXY5RVZYbWt5RWFqUEp2YlhrVnNWM19pOHVhYWJneXBwb0JpRUZ3NHFsWHRXRUt5TDlCaTBQYTdZM0RydkVEaWJDNUVIZ0pXc3JzVUxHRlpxUWNWQnhaM2R1MjFmamFFQWRxVkxYTTdsNHdtUTk1b2g5TV8xMENnTFZRNkZaeHJxVFFaQ0QzamloQUJ1SVlyVzRkcVhYUjBBSmgwVWJoZlF3Wg?oc=5",
+   "date": "Sat, 28 Nov 2026 23:05:04 GMT",
+   "vu_le": "2026-11-29T00:20:36.252412+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic pre-IPO trading: Price, date and how to trade - www.equiti.com",
@@ -6446,13 +6453,6 @@
    "titre": "Precious Metals Rally as AI Trade Revives Risk Appetite - WSJ",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmhUS2hfSENsVnNTc1FUcmFiYjZPSndvTnpmQzVsTDktbVEtTUpPZE9oTGFhdFRkckd4Y3VUMURSeThfSVU5NGtnc2tRbzVsVmotNlVoVUhBc0ZRZ1ZsNHhaelFXbFNxRy1lTjgxbmEzQTNwVFNMT2hldC1jejN0c0VWM0NZZ3d4Vmx6RHJUdFNwTlpmUU9qT083NkVGbTBZMW0xa0hmbG1kMlBwSDRSQm13?oc=5",
    "date": "Fri, 27 Nov 2026 20:20:00 GMT",
-   "vu_le": "2026-11-28T14:10:36.589164+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le président de la Bundesbank prévoit que la BCE pourrait continuer à relever ses taux d'intérêt. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3E4UU15TTUzWmZJckNUMjBiWG9Sd0JJUEV0ejZESF9OOUtFUkF1clo2Q3UyMDM3RlRCeGJ0YWxpX2lyNTQ4czluR2ZKd0owdTZSbzNFNW4yMnpvT05BYTJDdDRLbVdVQWp6S1hyUXg5VW5yby1IOG12XzVBRy1HWjhXU2stSU4zeWhNRUllWQ?oc=5",
-   "date": "Sat, 28 Nov 2026 13:54:30 GMT",
    "vu_le": "2026-11-28T14:10:36.589164+00:00"
   }
  ],
