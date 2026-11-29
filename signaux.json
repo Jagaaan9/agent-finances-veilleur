@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T23:30:35.796384+00:00",
+ "mis_a_jour": "2026-11-29T23:40:35.237916+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3698.131,
+   "prix": 3695.256,
    "devise": "USD",
-   "jour_pct": 1.22,
-   "mois_pct": -8.04,
+   "jour_pct": 1.14,
+   "mois_pct": -8.11,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,12 +160,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.09322,
+   "prix": 1.09311,
    "devise": "USD",
-   "jour_pct": -0.0,
-   "mois_pct": -2.21,
-   "volume": 4116,
-   "volume_relatif": 0.02,
+   "jour_pct": -0.01,
+   "mois_pct": -2.22,
+   "volume": 4566,
+   "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54424.69,
+   "prix": 54698.61,
    "devise": "EUR",
-   "jour_pct": 0.28,
-   "mois_pct": -21.82,
-   "volume": 136.51337952,
+   "jour_pct": 0.79,
+   "mois_pct": -21.42,
+   "volume": 137.50373099,
    "volume_relatif": 0.66,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3399,20 +3385,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Nasdaq 100 Forecast: Anthropic Weighs on NDX Sentiment - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVm9ubWdGUjBmak13V3l2TElCRzVpZzZDRUJTeGF3dm9tZmdfLUpld3R1d3VYV3Jxb1VyVG1UVXNfNHhRWHd4NVF2Q3ZuVGpzS0FmZ3dhUjlUNWhQVzlLOF9nU25TMzYtZ0xoTFJzR3RHbDlJN2JRWnRiYmZzLS11a0EyX3h5dnVMWlZXYm9BV28yVUVEcjdNMFM2YVQ0YTNsZkE?oc=5",
+   "date": "Sun, 29 Nov 2026 22:00:15 GMT",
+   "vu_le": "2026-11-29T23:40:35.237916+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les cours de l'or ont grimpé en flèche aujourd'hui, 30 novembre, frôlant les 3 660 dollars l'once avant le début de la semaine. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMW0xcWxUbWVaaXBwQ2ZNSHRNc0ZIYzdPdVlmWEU0LUlscS02TmFUcGRBV01BN3JRT3A5dnBXUTFGSmFTQUNFVXpCa3NiVldNckpUYmVfdWRnbkNTdU5CTmJFekNkRWpHSDhGTmR5NGZIdU0weGhhak5NZHUzSk9mUTBlODlwS0kxMlVRb2NGdko4aGJHVVBnNDlGalA5Yk9Wd0s4?oc=5",
+   "date": "Sun, 29 Nov 2026 19:01:02 GMT",
+   "vu_le": "2026-11-29T23:40:35.237916+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands - Reuters",
@@ -6439,20 +6453,6 @@
    "titre": "Bitcoin Price Prediction: Can BTC Catch Up With the Nasdaq Before December? - CryptoRank",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmRDMGVSLVRLVFRiTmR1SzBlc3NyQVY4c1dSUDJVOTViSUZlSUtTVG5yZzFBR3dfRDE3cHBUYWk5Nk1iVU9nUTNpTU5QQlFJY3g3Z0FNSTNjakpRMlpaX0U4djJOZTRQbENwQlpNcklQY0h4ZWs0Q0c0RWJZQkhnTGhVNnhIZXNwZWJFVjFVV0FsSVJjdGo3NVZPRXllZkFwaUJLT1QtRUpuR0N6VExidg?oc=5",
    "date": "Sun, 29 Nov 2026 01:50:15 GMT",
-   "vu_le": "2026-11-29T11:10:36.070039+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Des cortèges à Paris et ailleurs en France contre les violences faites aux femmes - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPLWZfM1BKN3N6cl92d0d1TUMyZVhmQ21xalFoemJlRk9jSGl4SUhLeElxd01aUnJEWkIwMW5QdktPMEp3WFFBZGtXSEo2UFVNUjFqbDUyTHhyMjlXRi1KN3FLZ0FBUWZRUkk1eFpGNmx0Z3VHTmRXTzBxeXVreVpiQkxtQm5qRTA5NXRsaXE1Vm9Sa0NIdmdCZG5Vb3k5MHNGYnZDZV92dGVOcnp3bnVlM1dEVjNDc2VxblFkYWVGb2gycWcyaFpYZGF2eGF2U1k2MW5zNERmOFZZcHNqSUtBbVp2dEk4dkF5SVlLbEg0NjdtNU1IMXA1WEtPb0NDRUZqd2hOeG5LbW02UQ?oc=5",
-   "date": "Sat, 28 Nov 2026 17:31:00 GMT",
-   "vu_le": "2026-11-29T11:10:36.070039+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Des cortèges à Paris et ailleurs en France contre les violences faites aux femmes - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVjVIZDJwblAzVnVjZFlxVy1tZkpVTi1DS2MteUI0V3ZXN3pKdGo5T3MxOFZ4YWtjTDdvZmVPdElfZDNra3k5U0E4R09qa0ttcXNYdmlVVTg3MDczMnl6dWtYN0xMUGRtVTFMYmpoVzh1TkRsUEtCODBoUmZXbjZjdlU1bzdITzBreXoydXY3ZWpRaTJLZ0l5NWttT0JxU1VNRjN5QzVzRUZYX1RJR1lPUS1RVFl6VDNRVTNBSW9wT1NTT0RFTGRDc28wU1kzN3JEejRNTWdPZEpwRVVyT0ZFbTN0OGhERG9VSG1BbXBlX3ZzOWlRaUl6SDh2ZkN0RWdJbE9BbHU5LXY?oc=5",
-   "date": "Sat, 28 Nov 2026 14:43:00 GMT",
    "vu_le": "2026-11-29T11:10:36.070039+00:00"
   }
  ],
