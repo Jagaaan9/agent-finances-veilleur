@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T10:20:39.332607+00:00",
+ "mis_a_jour": "2026-11-29T10:30:35.637878+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53350.68,
+   "prix": 53446.65,
    "devise": "EUR",
-   "jour_pct": -1.7,
-   "mois_pct": -23.36,
-   "volume": 48.47031888,
-   "volume_relatif": 0.23,
+   "jour_pct": -1.52,
+   "mois_pct": -23.22,
+   "volume": 49.07676463,
+   "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3385,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "NEAR Heads For Its Worst Month Since 2022 After Giving Back Its September Rally - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNRlBNUUF1OUVoVDFjQTBES0lxWGtnX19MMF8tNmhFR2lLMDlnVjdIXzV6dTFGZ0hMeFprU0dLWk82NFhtMkhXeXMxb2FSVnh1WUQ3cjE0bzluN2pqNk01UEc3LUlmWjlGdkVqTDVMdlh1d3lDc1ZRX3I2VlVCX3k2Q3prQXpfdDBSNGJCMEZVQ05YWklYSHAydjVGc3BSM093bmF4eGp4RUVKUXdlcXp1T1k0QmJNSjFrUnJ0Y25tUjRLdUFiX2ZRT3hvQzN2c2VrV2tKVkx3VkN0cVlnOWVock9MbEd0VHo4SU1jQlBEQ3lIQWxiZUVDSDRENFcxWkhlVDZTcTlYNGoxS1AxZkJ1amFlNl9OWDQ?oc=5",
+   "date": "Sun, 29 Nov 2026 09:08:14 GMT",
+   "vu_le": "2026-11-29T10:30:35.637878+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin mining electricity costs exceed market price for second time - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wVTR6bnFVOXo0eUxzTk91Y3Z3MTY4Q1U4bGc5QU5MZkZPUVczeTBnWmJWcW9pYWRSZ1RtdXkya2JxZV9YcU5sSXRFOF9MLVRGZE1TT0RUSzA5U2FoYm1HUk9NT3ZOb29VNjNTMTlZSjlGbC0yUjNVVzAwcEhUUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 10:20:37 GMT",
+   "vu_le": "2026-11-29T10:30:35.637878+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Fed : probabilité de hausse des taux à 99 % | 28 nov. 2026 - www.tmgm.com",
@@ -6439,20 +6453,6 @@
    "titre": "XRP price at Nov 28, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3JYTEF4Mk1EVF9hOXBrMmpMLXQ0Y2liZ0UxT2JYMlRvVThDR080TWxaaHVYUnB1QVU4VjVqa1ZkYTNtSGpkQkNvX2p0OG45ZXlPU3J6Ujd5c2ZxNHhxUVAwQnFXd0tscVNjRUNPaFZOWjV3WHgxUzN3MUhQUkdxRHlNVXJsVTJfdnlZZ3MtcjdpbndzLUx0cGJCQm5YMXZCWTFBaFNsZlV1djNPOWc?oc=5",
    "date": "Sat, 28 Nov 2026 22:06:44 GMT",
-   "vu_le": "2026-11-28T22:10:34.882296+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50% - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 21:25:53 GMT",
-   "vu_le": "2026-11-28T22:10:34.882296+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Nov 28, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjdfNjRKeEtDc0tNRmJ5Y1l6Rk9tbVpXX0x3U3BTUkgyeWs0TWZyX0xFZVJIYzF4bEdqTDhULWZvRTJpeFFmX1dYTm4yelZXSE8xRFdjWUZYbm9heHF0cHlBdFc1TFBqZzhlU1BZakZNZWtGSVFqUEhxRDh4cjhreXZiNm5zRWZUXzVuRGNFZGVUS3RfbWRCcm1PSmVhVjk1ZTk0empEQVJ3b0p5QzVR?oc=5",
-   "date": "Sat, 28 Nov 2026 22:06:43 GMT",
    "vu_le": "2026-11-28T22:10:34.882296+00:00"
   }
  ],
