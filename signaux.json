@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T20:40:35.738966+00:00",
+ "mis_a_jour": "2026-11-29T20:50:35.434725+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55086.77,
+   "prix": 55053.52,
    "devise": "EUR",
-   "jour_pct": 1.5,
-   "mois_pct": -20.87,
-   "volume": 119.17180504,
+   "jour_pct": 1.44,
+   "mois_pct": -20.91,
+   "volume": 119.25823759,
    "volume_relatif": 0.58,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic IPO prompts San Francisco real estate agents to rethink traditional home-selling calendar - The Business Journals",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemRCUXlpeHdFVzMtOEhhUi1lY2J3dENaeFFqX1d2aWw2RHlEci1ac2dMN09USU9TV3FsZkNPQnVSUTVrb3hjbjhnUHhGNndtZ1hMU0NZdkRSbGh0TlZLN0tXLVZQaU9SWVJ0SkliTllPUFF6cmpOLVNyZ1Z2SnZ0b2VQdHMwMnpaZVA3dGt4cFk5emh2Rlc0QTluYzFZaEpsS2lqWEEzQzg?oc=5",
+   "date": "Sun, 29 Nov 2026 20:41:00 GMT",
+   "vu_le": "2026-11-29T20:50:35.434725+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Khanna Says He Will Press Huang On AI Chips - 720 the voice",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnR6V1NoaUFobFBMOHRQb1llanByWU9pNWd1WXoycmFlVVEtcEZ3YTJoR0ZIdmZwM0JXR1RyMFBNSXV0UF9VZ3RRRC1mY0puUnVEa0Q4XzlhTlBkLUV4eGwybkFUTnlhZk9laDhBUUNoSnRCQmRPaVd0VHNuQi1RSEpobFBfaThZeUFBdzB2SjRTMVA2Njh3NV9n?oc=5",
+   "date": "Sun, 29 Nov 2026 20:16:00 GMT",
+   "vu_le": "2026-11-29T20:50:35.434725+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk - TIKR.com",
@@ -6439,20 +6453,6 @@
    "titre": "South Korea's Stock Slump Leaves Just Four 'Emperor Stocks' Above 1 Million Won; SK Hynix's Grip on 1 Million Won Line Slips - BigGo Finance",
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zcmthcHJ1bHJ1aFNZWFNkMThTeWVqc3RvU0dFMS00a1ZkSEl0Q2lERTI0WkJnMUFmbVdsRUh6OW8zZzhGVDQtYS1nWFVwUVF2enFfTEtpMkxFLTlUUEVZTVktU1Z4QUluWVpQRmVzRjRtYzRueHc?oc=5",
    "date": "Sun, 29 Nov 2026 07:25:00 GMT",
-   "vu_le": "2026-11-29T09:10:34.910562+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Prévision du moment où le prix de l'or atteindra 4 600 USD/once malgré la pression à court terme - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWo2YzMxOUUtZlZzYkNsbDctaVFPSGJLNXA3RFd3V215SkcxZEpxeVlXZHVVZnBOT1JWRER2bzdrNVVFd0t6bWtISTlJc0pzc0hfZVdNbElVQlJiR1p3akREN2pVRkdxTlFXd09HakJlOExwT2lsU0c5U0diWjdkUlNzei1OYVdsczZJOEM5cXhUdFhtLUliNHMwMmJyaGwzeVlnOTVjZTA3N1ZuWFZrUA?oc=5",
-   "date": "Sun, 29 Nov 2026 08:46:44 GMT",
-   "vu_le": "2026-11-29T09:10:34.910562+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shing-Tung Yau says Hong Kong students lack perspectives on China and the world - 联合早报",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVhVQzJ3LV9pbW5TMXo1T1N3LURacm9ONzl2c3J0RVRFTWFMckFMbnY1dDNEVk1GX0ZzampuVXRIVElYemtoRHhMWGpCbVRtVkdoT2labGFpZXhTb0NEcGswaTJPdWlKYURJaXBoVnpudl9JZ1VPdGd2R2pSOXFYMzBYcm52OHFwOGRmZDc1V0VmbHc2NzRHRGpkRUJ3cFhPN1J5YTJsNUZxWHhfNDdDbHBn?oc=5",
-   "date": "Sun, 29 Nov 2026 08:55:58 GMT",
    "vu_le": "2026-11-29T09:10:34.910562+00:00"
   }
  ],
