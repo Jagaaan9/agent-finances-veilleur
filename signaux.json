@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T06:00:36.349516+00:00",
+ "mis_a_jour": "2026-11-29T06:10:35.265027+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -51,7 +51,7 @@
    "prix": 24129.5005,
    "devise": "",
    "jour_pct": 2.31,
-   "mois_pct": -9.09,
+   "mois_pct": -7.91,
    "volume": 4943342163,
    "volume_relatif": 0.57,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54440.57,
+   "prix": 54445.56,
    "devise": "EUR",
-   "jour_pct": 0.31,
+   "jour_pct": 0.32,
    "mois_pct": -21.79,
-   "volume": 20.47741184,
+   "volume": 21.11521859,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3385,14 +3385,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3413,14 +3413,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Économie et marché de l'IA - ActuIA",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5",
+   "date": "Sun, 29 Nov 2026 05:21:53 GMT",
+   "vu_le": "2026-11-29T06:10:35.265027+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La divergence entre classes d’actifs s’accentue, l’or rebondit, l’Asie repart à la hausse et les investisseurs se préparent aux décisions de la Fed et de l’OPEP+ - VT Markets",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMEpRdlAwckozRG5rdGxnQWM1UmhQUkNaT01vdkFVaVF4c2ZzaFJWY3FOZ0stOEJaVVN2TjNDS18xeHpyWVMwOXpJTklET3pFTEFHQ1o5Wm9vZUdrR3hfRmpPaTh3Q2xwWHpiSTFGTFJXWXdrVVBUc29sSktHT0xSOHFWSzF6R09sTEZPNi1OQkFuNUJzZDhHOEtzams3NFFCRU9IRkJrbzZsemdTa2NnZ1lXTkhLVUNyNUVTdTQzOG9ENnFCY0lNamQ2eUtSdldyN1pxV0FqamUzNWNmSnFWcFJxdlowazQ?oc=5",
+   "date": "Sat, 28 Nov 2026 10:53:06 GMT",
+   "vu_le": "2026-11-29T06:10:35.265027+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI agents take on coordination work in chip development - WFTV",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcTY0YmpQM09NQ2ZrQWRGdTZjeDRaT2JQSDVZT2tIZmlFaXhDSTFTVFpoMl8xTW9hWkp5RjFvUDVRSHBFbEY2VEdqRVZvZUFTVkhfNUFQdmtzZ0JxN2tTcE5fVFAwNkVOX2ZaYTRCN2lWMFNLUUNPbDdQMDU1YlNtbm9RWG5jU1JWbzc5SE15QWs4c1RJVlJLSVdjRzJyNjJfT0R5MVFMMm9sXzJGS3fSAcIBQVVfeXFMT1ppQ1JYOXVic3ppaXFOcGowektoaU14ZW95WGVOQ3dnZ0p6cEdWZUZESENLODNmeFo3OFI0el9BYVA2UGxrUkl2b3kySHYyeFY5SW5jNUY2cHNNb2dzRGhrRTROR0ZxZ1dOY0k2Q3ppM2c2UERMSGhQaGg4UjdGVzJTSEdIX1RRM1B2NmpIbHlxcjhaYk8wSDIwOVNSVHlxbEc2RTUwd2l6U3NvdktJRmlETVRCTUdoVGNLdS1oSWQxdVE?oc=5",
+   "date": "Sun, 29 Nov 2026 04:32:00 GMT",
+   "vu_le": "2026-11-29T06:10:35.265027+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI: China’s Growing US Tech Eclipse, Huawei at the Lead. AI-RTZ #1285 - AI: Reset to Zero",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCemlweTNrcDBtVUY2WkNiNlRYLUJyR1Vkb2R1M29yaFJUczMzdVU0MWFJUHRyaTB0SHhBR2FNc09hcFdzYnhfNEJTVnFuUGs4U1hydU5ITVprSjVMV1VjeHVJRFAydWNNQnluMFBXN3pzaWhnUlVsdk9n?oc=5",
+   "date": "Sun, 29 Nov 2026 06:02:33 GMT",
+   "vu_le": "2026-11-29T06:10:35.265027+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "MSCI Rejig Alert: Adani Green, Coforge, Groww, NTPC, LIC among stocks to see action on Monday, November 30 | Check list - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOSHFSWlZoNk4xSF9vc1lVVlNMLTNRT3V0RTZIajJaanljeDdRd0xFVWtFYWhHakRJQ3B1Z1AyQ3dNcUw0aW9XSlBDNTdMblQzQnk0aFp2eTlfbHczOU1ac0F6MzdzYUNHZU1reVlBYTdPbjJpZHhmNjgtLTZOWUpZODJpTU94eFJvajZQenc4TkNPWnZoUUxWVzFtUzJkN21keGtEdGY3T0I5SWxIYkVJMTNaQjVPZDl4Nm9hc1dQZmpTZUpJa3F0UzF0ZlpfbEtMQUN1bUZ5RTZUVkpFaElucFQ2anpxc0dGUWlxYy1LaTREUnNDQ1dxc2I5ZXMtR1VBdlJMNTFxa0lNeFliQnfSAZMCQVVfeXFMTzM4c1RxVkdvdTVDbW1QM0c4SHhlMmRoT1RUNUxsUnFzNEVfcVFONmloMk1ZeXhHWk1tWFNLWDhkLWwwT2Y0Q0ZVOGh1aUVlQS1PcTFVVWllNjFWUGJHeWRiNzdhRzNSSDhPQlZxU2pJS0MwRjJFS3RHYktESGozakxBa09uWkhSb0UzdDg1SVg0ejNxUXZrRVUzQjZQVkdBT1lpdjBKQ2hUSC1PTENXWUNTMmFXeHJ2NjZ1RmJwX0ZUNW1DNDB5bFd6T283QW9ITmVyeFlSNnhWZVNDdkRiRi1adXlyLVJnNmZGeDlXdXNScHFyYUVDN2l6UmhvTmFYZkpnN3pLQUpXVThQSmNRVHRxeVE?oc=5",
+   "date": "Sun, 29 Nov 2026 05:48:09 GMT",
+   "vu_le": "2026-11-29T06:10:35.265027+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZks5RU5NcGRyX3M3SGtyMU9kel9UVmxWNnNfODNPRXdXSVF3N2YzOS1Uc1ExNnJMcUkyUEc0aV83VVMyTVEzc1hiOG9sN3ZMeFh3eW5Qblp6QVU0SjhBZkJnZ3JzOVBoYXhHY0p2REVuTm9BRlV4YVBPWndUVGhtMTFQRnZPRXFzUk5oY1FVN1M4OWtiMlpzLVBGdzQ4T3BlVXZJM3B6WjR1RzhuNWc?oc=5",
+   "date": "Sun, 29 Nov 2026 06:04:46 GMT",
+   "vu_le": "2026-11-29T06:10:35.265027+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Markets, Calls It A Bitcoin ‘Opportunity’ - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGFMWUhqazZLV181eGtlUUwxZ0ZpdkFsMmVjaUlBeEV6RVBwNGVhWmVBTE11SkRzZnlBcElCVF9ldUZkUHhhc2JEVS01dG9XSkNMeG00MGhzMTFzZ0F6ZTRCd1dER1V3TDUySkI2ZUpRTC1nV0E0a09PYmYtWFZfUDQ4UG5HQ3FaSXNvVVFHV3NyME1j?oc=5",
+   "date": "Sun, 29 Nov 2026 05:47:00 GMT",
+   "vu_le": "2026-11-29T06:10:35.265027+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic stock gets Canaccord Buy rating at 135 US dollar target - ad-hoc-news.de",
@@ -6405,55 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVHNYSkpNT3FyNEtKNndLRVBuSkhNbVFyUDFDckJrc3ZYQVV5ZzZYRE1UOTcwbUxWWnczQzZvZkZubVlUVlE5YmNwREhGOEJVNjcxVEdFbWZBbndFTExjaHFoU0p3UGhac1pYRkZDSWtOTF9MM0NIUC03a0tvTGdzUHdGUzZyNzJiVUtF?oc=5",
    "date": "Fri, 27 Nov 2026 22:00:00 GMT",
    "vu_le": "2026-11-28T18:30:35.684709+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "AI to disrupt traditional IT services, but open new growth opportunities for Indian tech firms: Nasscom - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNMkhvbGJockxHOU5KdXR0ODlfaTdmZDV6Mm15akJFQS15akNKZW50ZXdUTFNpUjdocF92b2lFbTIzenF3bVFYNi1naTBWcG12ZzVXR2w3NGcyTDM1N3ZkUndIODF4QV9hLUFhaGVORWFOR2trQzV2bTlrWGZ3TjNwelJHSWJ4c1J1NEZubF9uTEV6REVRMWVwNmZLWjJnSHNVSUtXNUU0cHk2blVadVR5T2J3eVh1aEtEdDlzNkFsR19qcUgxNlMtZ0dfbVdPT0d3bFV5c2x6Ul9XLWF3Ti1ieWFfcEMyOEoxc1lxQXpOWUF2OWptMTA0cjg0UDdmaV9ocF9aSFBicW80eXVmM2k4MHd6NA?oc=5",
-   "date": "Sat, 28 Nov 2026 13:29:23 GMT",
-   "vu_le": "2026-11-28T18:30:35.684709+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "PepsiCo, Inc. (PEP) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80TUVSQ2RRNktVVnFEVU9TOG1wbTl1LUxyU29xN0t3US1kZEpmQUhtZV9WdVh2RTRWS1Z6eURJQWhRMkFEOV9nX0VWSTZrUFdk?oc=5",
-   "date": "Sat, 28 Nov 2026 05:31:08 GMT",
-   "vu_le": "2026-11-28T18:30:35.684709+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les actions américaines progressent vendredi, Anthropic bondit de 10,98 % - KuCoin",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMzFGdjZjUjBQUzkyM2NUU3ZjYU9OZzBUb01sdVVpa29RWGRvSEdCS3dMWkZ4OEdzRks5c21YNnhUUGNlQVF3czBDNFFkWmwxdEVYX0thX0VKTEJFVGE3TXpZTVJuaFo2elVYRGhpWDZtTEUzcWMwMlZ2U2tQQnl0V29PQmRYbExfUXZjVA?oc=5",
-   "date": "Sat, 28 Nov 2026 00:54:17 GMT",
-   "vu_le": "2026-11-28T18:20:35.822053+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Crypto : Vitalik Buterin alerte contre un risque majeur avant Ethereum Glamsterdam - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNGQwNTJ2ZEI0UWw5aTdWd1RFVy1iLV9UeGlVemV2RkYtTmdQaHptY0pnWmZ0R3ZHbGtPek5LS1FYQmptZXhKV2VaUE5qSjdBZGpVdDE5S1dFbFFmOC1FWHdVVGFJOVJwRndhYQ?oc=5",
-   "date": "Sat, 28 Nov 2026 12:00:00 GMT",
-   "vu_le": "2026-11-28T18:20:35.822053+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "FTSE 100 Records Biggest Weekly Gain in Eight Months as Banks and Mining Stocks Rally - Share Talk",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTdBMWRMcGNobzZZU3A3bWZjQ0RjaFc4MWs1ZFYyc25fZy1NWUdtVklHaXhYbXg1SEQtdFRwS0hfeE1lUVd4UW8zb2RTYmt1UFhGZndxXzRyYl92NEl5OGxNRzNLSmZmWkh6N1hQRnl5eWp2UU1IYWU5aFY3SWJwLW1oR3doNmxWUlJhSmZJZTRPdDZwclYyN1BPZ1JEcVlNTHFxTndHNkc5cUFNd2tXamZpUQ?oc=5",
-   "date": "Fri, 27 Nov 2026 18:32:18 GMT",
-   "vu_le": "2026-11-28T18:20:35.822053+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nvidia Rally Lifts US Stocks After 6 Trillion Dollar Selloff - Demokratis.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJZnc1bUVFSzlCSWVIUkJtQURKSEd1czI5N1liZlVJc0tHZFVOSkJ6R2YxZVBEbUpQdDJhWHZHeDlZSWd6VE90cDZQZzdqcDVNNVRsaXJlRzZZY1dISC1WTGNaenVEWG8?oc=5",
-   "date": "Fri, 27 Nov 2026 19:06:00 GMT",
-   "vu_le": "2026-11-28T18:20:35.822053+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or clôture la semaine avec une reprise, la dynamique de reprise est confrontée à un test majeur - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFRnRWF2VHlrNUtIVTJmZ01CVldTN1pRalA3Z3pSSnlhOHdkeWw5bkJTUUdLN201ZG1wRlBPZk4wYjh1eFBDVGZDRjg5aWEyNE1DLW9LdVBKZjBIVFVCV3gzX0ZkVTd4c3FQclNxOHQ5T1R3Z1NOQkNrMXVRTmk2ZTlqcGlYRHdDM2psSkp0Rng4UWZ1Ul9NYXZDU1M0ZWJDNnhxUTJJTzlocHkyckN0RDBR?oc=5",
-   "date": "Sat, 28 Nov 2026 04:18:24 GMT",
-   "vu_le": "2026-11-28T18:20:35.822053+00:00"
   }
  ],
  "erreurs": []

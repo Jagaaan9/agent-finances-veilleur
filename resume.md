@@ -4,7 +4,7 @@ POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 91.88 USD, jour 10.98 %, mois -17.6 %
 - iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 127.23 EUR, jour 1.12 %, mois -3.48 %
 - S&P 500 (SP:SPX) : 7297.49 , jour 1.6 %, mois -5.66 %
-- NASDAQ Composite Index (NASDAQ:IXIC) : 24129.5005 , jour 2.31 %, mois -9.09 %
+- NASDAQ Composite Index (NASDAQ:IXIC) : 24129.5005 , jour 2.31 %, mois -7.91 %
 - CAC 40 Index (EURONEXT:PX1) : 8156.09 , jour 0.58 %, mois 3.03 %
 - STOXX 50 (TVC:SX5E) : 6089.21 EUR, jour 1.24 %, mois -1.43 %
 - Japan 225 Index (TVC:NI225) : 58710.89 JPY, jour 2.11 %, mois -7.89 %
@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54440.57 EUR, jour 0.31 %, mois -21.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54445.56 EUR, jour 0.32 %, mois -21.79 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,15 +287,15 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
+- Bank of America Corp (NYSE:BAC, secteur Finance) jour 1.09 %, mois -3.6 %, prix 49.07 USD, capi 338593252758, PER 11.7, volume x0.57 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,13 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Économie et marché de l'IA - ActuIA
+- [Banques centrales et taux] La divergence entre classes d’actifs s’accentue, l’or rebondit, l’Asie repart à la hausse et les investisseurs se préparent aux décisions de la Fed et de l’OPEP+ - VT Markets
+- [Intelligence artificielle] AI agents take on coordination work in chip development - WFTV
+- [Intelligence artificielle] AI: China’s Growing US Tech Eclipse, Huawei at the Lead. AI-RTZ #1285 - AI: Reset to Zero
+- [Pays émergents] MSCI Rejig Alert: Adani Green, Coforge, Groww, NTPC, LIC among stocks to see action on Monday, November 30 | Check list - Livemint
+- [Crypto] XRP price at Nov 29, 2026 at 2am EST Crypto Prediction Market - Robinhood
+- [Crypto] Jordi Visser Sees 3 Years Of Deflation Ahead As AI Superintelligence Reshapes Markets, Calls It A Bitcoin ‘Opportunity’ - Yahoo Finance
 - [Anthropic] Anthropic stock gets Canaccord Buy rating at 135 US dollar target - ad-hoc-news.de
 - [Marchés mondiaux] India Markets Rebound: HSBC Predicts 2027 Rally on Domestic Growth - Rediff MoneyWiz
 - [Banques centrales et taux] Les conditions météorologiques et les incertitudes sur l’approvisionnement pourraient accélérer l’inflation en Inde, selon un rapport - Zonebourse
@@ -453,10 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail
 - [Chine et Asie] Toy Stocks To Watch Now - November 28th - MarketBeat
 - [Petites valeurs en croissance] Tsubakimoto Chain (TSE:6371) Stock Stays Undervalued On Its 208% Five Year Run - Yahoo Finance
-- [Pays émergents] Weekly Review| Indian equities: Consolidation, profit booking and cautious sentiment - The New Indian Express
-- [Anthropic (FR)] Cours, actualités, cotation et historique des capital-actions BETAPRO 3X NASDAQ-100 DAILY LEV (TQQQ.NE) - Yahoo Finance France
-- [Chine et Asie] DPC Dash - Domino's Pizza China Wins Sixth Seven-Star Award, Underscoring Its Quality Control Advantage and Sustainable Operating Efficiency as It Expands - Morningstar
-- [Chine et Asie] China Spurs Biggest Stock Gain Since 2024 on Rare Midday Vow - Livemint
-- [Petites valeurs en croissance] Jyoti Structures FY26 profit surges 56.5% on strong execution - scanx.trade
-- [Marchés mondiaux] Options Show Skepticism in World’s Best Stock Market This Month - Bloomberg.com
-- [Marchés mondiaux] Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail
