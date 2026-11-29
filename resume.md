@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53793.29 EUR, jour -0.88 %, mois -22.72 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54087.76 EUR, jour -0.34 %, mois -22.3 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,16 +286,16 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour 0.26 %, mois -1.95 %, prix 19.1 USD, capi 338593252758, PER 4.6, volume x0.77 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,15 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - Yahoo Finance
+- [Anthropic] Groww plans pre-orders for more global IPOs after 1 lakh users showed interest in Anthropic shares; Here's what we know - Livemint
+- [Bourse de Paris et Europe] Heurts entre opposants et participants à un banquet du "Canon français" à Biarritz - Bourse Direct
+- [Bourse de Paris et Europe] Refoulée par le Costa Rica, la rapporteure de l'ONU pour les Palestiniens part pour le Mexique - Bourse Direct
+- [Petites valeurs en croissance] REF: Customer Growth Supports A Firmer Case, Execution Still Sets The Limit - Simply Wall St
+- [Petites valeurs en croissance] Kuraray (TSE:3405) Stock May Be 37% Undervalued On Cash Flow - Yahoo Finance
+- [Défense, énergie, matières premières] Our Pick Of The Best Canadian Rare Earth Stocks In November 2026 - Yahoo Finance
+- [Crypto] Bitcoin SV Drops 3.3% Amid Weak Crypto Market Sentiment - CoinMarketCap
+- [Crypto] Bitcoin Cash Volatility: 3% Swing Amid Market Downturn - CoinMarketCap
 - [Anthropic] SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - TradingView
 - [Anthropic] SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Citing SpaceX Precedent - Stocktwits
 - [Chine et Asie] Global stocks rise and tech shares rebound as US closes for Thanksgiving - ABC News - Breaking News, Latest News and Videos
@@ -449,13 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] IIFL Finance Ltd is Rated Buy by MarketsMOJO - MarketsMojo
 - [Crypto] What Is the P Versus NP Problem? AI Claims and Bitcoin Risk - Bitcoin Foundation
 - [Anthropic (FR)] « Nous avions déconseillé cette opération SpaceX » : comment investir en Bourse sans payer le prix fort face au risque de bulle IA - Challenges
-- [Anthropic (FR)] Michel Levy Provençal: "Les entreprises ont trois ans pour adopter les agents IA" - Trends-Tendances
-- [Intelligence artificielle] AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown - Yahoo Finance
-- [Intelligence artificielle] Nvidia CEO Jensen Huang has returned, but not all suspicions have been resolved. Appear at the open - 매일경제
-- [Introductions en bourse] SpaceX Stock Jumps 19% on Day One — What Happens Next After the Historic IPO? - TradingKey
-- [Rachats et fusions] EU merger control foreign subsidies new: a deal readiness plan for budgets and timing - Global Advisory Experts
-- [Petites valeurs en croissance] (EOY5B.NX) latest stock news and headlines - Yahoo Finance UK
-- [Petites valeurs en croissance] Narmada Gelatines Ltd is Rated Buy by MarketsMOJO - MarketsMojo
-- [Petites valeurs en croissance] 3 British Penny Stocks To Watch In November 2026 - Yahoo Finance
-- [Pays émergents] Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public - Business Standard
-- [Crypto] XRP price at Nov 29, 2026 at 4am EST
+- [Anthropic (FR)] Michel Levy Provençal: "Les entreprises

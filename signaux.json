@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T11:30:35.653544+00:00",
+ "mis_a_jour": "2026-11-29T11:40:36.299977+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53793.29,
+   "prix": 54087.76,
    "devise": "EUR",
-   "jour_pct": -0.88,
-   "mois_pct": -22.72,
-   "volume": 53.69894284,
-   "volume_relatif": 0.26,
+   "jour_pct": -0.34,
+   "mois_pct": -22.3,
+   "volume": 56.88610666,
+   "volume_relatif": 0.27,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
-    "per": 14.2,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSDdfTVdoNVRMd3liZlNQV2pHZmIyWHJ2MG9Mc3dqd3ZMNVhqRHMtbUtfR293ODg0T0ZuMDBXTlp0VThVODlNVHV2X3NLYVAxMXJCalRvY0plbDB4UHV1SUE5M0t2ZE82QVZDY1M4cUFZSF9YR3JlWFJTVEl3LXJJMW1WdmdCbExSaWRHd3FLTFBLSXRYOFR4eUVvREo2MmppOXNIX0pR?oc=5",
+   "date": "Sun, 29 Nov 2026 11:10:56 GMT",
+   "vu_le": "2026-11-29T11:40:36.299977+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Groww plans pre-orders for more global IPOs after 1 lakh users showed interest in Anthropic shares; Here's what we know - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZmNGNDE2SFdXeDZqdkNNWW5qVVN6aXdjYk1VUmxQVG5HQmF1VUJrb2lkWWNtUFM3aGVzcEJ3NHV1cHFSQ0h4dlB0SVFLdEQwNGItZ19sUUx0RWV0SGdtOW42WmE5Mk5Xc1dORGNsbHFLaVhrdDA5Ny1fLUVoS1Q5MncxX2pnNFRPRW9aaklJcTJHYmZyWmlGbDB1d3lLOTN2QVotS0pfSnBrektCbEt4ZlhTamhQX0g4VHZzVUlzSDZOV3RZZWJyWV8xaS1oR0tSNDhCTWJyYWthN1VxanV0XzBaQU1MRUNCUkYwZU5hWmdIc3dRM1hDZ2ZlbXF1UdIBgwJBVV95cUxNMDJKYlpoYXlZTXhHS2dES0J5NDVHdTNOSndTTDBkNEp0SExhcXBnT0pQYnBWc2c0MmxJbC1jUFgtZHdGQUxXaW5qWGdRdVpnbVhVWThRU25pdm1yZERYSGtmNGltQmtxTlhFWEJTa0I4dUFBMUJHemhaVHlBOEF2dVU3OGZ5VEVHNVVOX28xMXUtaFRKa0YxWnlENjNIM3hSZ0lqX2pVcDFUdm1JdUpUVXdXOTBxUmNjdVlqWXNnN19NRWVhNmtEbWdwcW9GcGgyVndNSENsYU1PbHJiZmRGX21uMVVndDVSLVNLbmxHN1Flalc3TUN5S2VTNjlITmNCdUJR?oc=5",
+   "date": "Sat, 28 Nov 2026 18:27:48 GMT",
+   "vu_le": "2026-11-29T11:40:36.299977+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Heurts entre opposants et participants à un banquet du \"Canon français\" à Biarritz - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaWtoT2lYdGNhdjNFcXlQeUZWNHdnV2dzUTE3WFJuMmNadkxBMzNjY3RldldMVm1SdzZoVnZEc0g4YWZLVG0yeWxxNnU3YWI2RDFEOWRJWWlsUDhJVUVqNjhFVTkwbG5WVXZxVTl3N3poaGpyd1p3UDNST01tck1CWVpTNDVsaGZYLV94MGxrc0VCZXNzV0xDU0ZJLUw1Z1IxcHIxNEhGdDdBUXlzeFVKUG9EWjBWazdvTXBaYTh5Yk85bDUzS0Rpc1N6WllaaTk5X3A2azNlOXBuY1k0N0paUDZJYzh2cXpWdmQ3NDduaGZCZVNKeHJSNlZCeDdJakI3TkJzNmZETWFJVlFD?oc=5",
+   "date": "Sat, 28 Nov 2026 13:18:00 GMT",
+   "vu_le": "2026-11-29T11:40:36.299977+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Refoulée par le Costa Rica, la rapporteure de l'ONU pour les Palestiniens part pour le Mexique - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNRXR5MVJaU1J2MGh0S3RPU1dhRWhQbVEtTWpTNGZHR01vX2U1VFl0MEJDNnEyeEl5Qk1QZ0FnUGJNc0hQUkgwTjBQRXV0dGYtOTZWN0NxdkJKQVozWWg5M1FtdzQ1ZS1ZYXdMUndMTVptbmhZUEZLakRodFV1N29DbjVlS1NwbVlSSmphSVNHRlhCcnFKNW1CXzZidDdCSnNMN3JhNDNUcjB0WGtjN2tFRWtPWkpLbFlPYUppcVNoN1dqWTU4Z2JJQ2dncXJzeWlObk41ekQwTDUzcS1WS3pvRzMxT1plbVdnRUJidE9HSDNxeXZDd2pGUXhlS0NwUFFEWlRybEVuNWkwbURqeHd0UWJlUTNyWENVOWtOUQ?oc=5",
+   "date": "Sat, 28 Nov 2026 14:34:00 GMT",
+   "vu_le": "2026-11-29T11:40:36.299977+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "REF: Customer Growth Supports A Firmer Case, Execution Still Sets The Limit - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOYnRtVlYyVzlSSXpxU3d4eF9fcVFPZXdUYmxzY1BpV2x2OXBwWGFQRjljUUFyQmZDTHl3UUw2OVBuUjMtV0pmRlk3bVFHb2x2cTFxSndXZHhOdFloTVdnMnVIeGNYVzNrWVN4VjZrTHVTVDVsaTd2V2huLXdSME52RTlvNFBVTjB3dUJaQnQtS2F6Ukp0Sl8wZU9KUmQ1NE1udF9kaElHbi1lSF9wZDRBYVBtQmc2eGZoY0pFaDJhZmZmOE9fbUd5QngtSVpLNVNMVjJNYmk2elBNVDUwRHhLbWlNdEQ0VnExaVkyUUw5MHR3X25ud1pYWDdtd3h5VVhNYWRmV0Y4V3BoV3ZBTWd3X0k0UXJvVDNPcmpwa2NHRzdvZVpGNnh4U2o1a3k2U3B0XzBSUE5HNEY4dWYxX0x3cUdQenlwWjMtQXJrUU5HRTdIOTUycW42QlhyTGV3a1hX?oc=5",
+   "date": "Sun, 29 Nov 2026 06:39:43 GMT",
+   "vu_le": "2026-11-29T11:40:36.299977+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Kuraray (TSE:3405) Stock May Be 37% Undervalued On Cash Flow - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTkdJYVR6U0FuZ1ExSW5wX05JTUJoZnA3d2M1UkVKd1VsX25rTjVaRGNWODNlaDltT2pMRVdhVXlmWl9iQ29OU1NGOFJqbnZac3pJSWtVbWItTWlIbHNPNmhWM0h5YXFKdFRQdk9zUVJfYXBVT2xIaklUYmJPdVQ5VTQtaGhIVVlWcFZZMHgzOTdvaDMxNnc?oc=5",
+   "date": "Sun, 29 Nov 2026 11:11:29 GMT",
+   "vu_le": "2026-11-29T11:40:36.299977+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Our Pick Of The Best Canadian Rare Earth Stocks In November 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaGZIdTZCOFN2enBucVJMc282ZEVrMGgyQ0RpNE9fekJ3Z3ZGM0dsSDVEUnNzWXRkWDZsd2dHbVlFY1EzdmRNTTRiNkplS3dqQ1MtV3hldFFURGlOTFVXb1QwVGotT21oTDItTmRGczRZcFdaTnMxdm1VTnhRUEpqU3ZQQjZPM3BUTVpNQTlmWk15Z05rQmFpUHJn?oc=5",
+   "date": "Sun, 29 Nov 2026 05:11:00 GMT",
+   "vu_le": "2026-11-29T11:40:36.299977+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin SV Drops 3.3% Amid Weak Crypto Market Sentiment - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IcWV1WXlOWUNUZVo3eFlYdUNFX0tuU1o2VlYzbXc4ajhhdkZfQVF3bkMySjNjMmdhUTQwMEhsZkRPNW5uS284RHBheExNbTYzMlBSbHJkQ0x1aFhNRHlrdE13Z1laRmNESmVrZ0Nod3M?oc=5",
+   "date": "Sun, 29 Nov 2026 11:05:04 GMT",
+   "vu_le": "2026-11-29T11:40:36.299977+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Cash Volatility: 3% Swing Amid Market Downturn - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nZzlMejVJUVFmNUIyakNwV1I5clZQN2QwZnNtbzFwdWVUa1BwQ2ZqYnlkQXJzS1VXdmVpT2hrQzdpUUlhTDBFaHN5TmRJNjUyTWRtRFNfb3dMaEYzOFRSRDlhcmx2c3VwSEVZdWJHTDI?oc=5",
+   "date": "Sun, 29 Nov 2026 11:05:04 GMT",
+   "vu_le": "2026-11-29T11:40:36.299977+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing - TradingView",
@@ -6391,69 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMUwtdHNkVHFPakZhQmpWcngwMGFNOW01SU5GdHQ2cS15R2NkTzJDMHlwLVFvMEp0d3pBNlJqNmg0R2RSa1AzRXNUOGtaSHRjS21nZ29wNzJLVE01bkE3cmFBTzk1S3dMTkxIV3NkYnFUSW9KVXdYamhYOWttMXRzSEhDQk5pODExLUVEQlJyR3NwVDYtUFlSR2JaYW8xUlFkSDA4TXQ1UGtrR29rTlJJVTZMRTdkS0JRN3lWQUNaYXdqX3dPZFlxQTh3?oc=5",
    "date": "Sat, 28 Nov 2026 22:27:32 GMT",
    "vu_le": "2026-11-29T00:30:35.089348+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L’EUR/USD sous pression, la Fed au ton restrictif, les à-coups des actions et la politique en zone euro renforçant le soutien au dollar - VT Markets",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX3BKYVJsZlgxNkktNUZid0tWNDlia29DQVNod1FlZ2FKbmF6Y1kyUndNYXY5RVZYbWt5RWFqUEp2YlhrVnNWM19pOHVhYWJneXBwb0JpRUZ3NHFsWHRXRUt5TDlCaTBQYTdZM0RydkVEaWJDNUVIZ0pXc3JzVUxHRlpxUWNWQnhaM2R1MjFmamFFQWRxVkxYTTdsNHdtUTk1b2g5TV8xMENnTFZRNkZaeHJxVFFaQ0QzamloQUJ1SVlyVzRkcVhYUjBBSmgwVWJoZlF3Wg?oc=5",
-   "date": "Sat, 28 Nov 2026 23:05:04 GMT",
-   "vu_le": "2026-11-29T00:20:36.252412+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic pre-IPO trading: Price, date and how to trade - www.equiti.com",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LaUpiZjZPLXo4THRrNG9fZlpJR1hsR3ZOQXNYaFQ4OFFzdGJ1WUdRa1prblFJVi1hYTQxQUwySFg1Vnk5RGtpU2dkMWlkd3JKd214T1ROcERwNUVGbmNWakpQbGtBT2lJSHF3MnlJUUJidjA5ekxvcGxhSmxJMDg?oc=5",
-   "date": "Sat, 28 Nov 2026 02:06:40 GMT",
-   "vu_le": "2026-11-29T00:10:41.957062+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux de change du dollar américain aujourd'hui (29 novembre) : Le dollar américain continue de se maintenir. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFRIZzlWaTR0bmljVWFrSUtZa3NERlo2RnFLY2EtaEF5ZklWUW80Y3doVDRBNGhHaWlPZDdnN2pSUkZUT0loTV9kcTlCby1IVmYyOEFsTjRpdWVuWC14TU1KQ2hXdDBHc2ZHYUVRLTNCMmVreGhmTGx3T2ZUZWh3cFRoOXhZN3B5Rnc4SmRR?oc=5",
-   "date": "Sat, 28 Nov 2026 23:54:32 GMT",
-   "vu_le": "2026-11-29T00:10:41.957062+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdHVmaFNZT3J2dzVtZTJUT2VKV0RPVXVQOXdPTFZEckxaSnhTNEJ0UWxYSjRQRi03NklkZktpZTdOOHVJZ2k4cjVYcXFWUWMtX0tZWjVpVkVueFlGTHFOOUpMOFFBc2E5WGp3M0F3R0VMQjA3R3pJQ3NJcVNJaWxMc1RnRlo2SnhHYWktZ2ZYdXZhdWRtQWZRQ2tMUFRvclVVSzVmbGU4N05qMWVlci1VSnZfX0ZZVDRLaGNGMEprUUZGVnZ0YkpRWkZjWE42MV9IVWxQREYxN2EtTWpGcUo3WHpfZ1RoUWRtT2NNQ01rdVlEeHp3eXN4OUo1YTRtTGNRQWFvZ2NNSmlMV19BWlhxTGkyTnppY19HMTZB?oc=5",
-   "date": "Sat, 28 Nov 2026 22:31:01 GMT",
-   "vu_le": "2026-11-29T00:10:41.957062+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision - Around Prague",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb3duaER2LWpUZVVhNGZJRC11VzR4Q0VCYmduWVFPMFg5VVBhcDVtUVBhelRhd0stVlp0ZDg3YlBTdXBBYXloeC04QWM1RG9oUTltb190djlXWjN4Y1luNXMtaHlMSlQ4dE94N1o0eU45ZlpXaThidjdaT20zRjZNRl8tSUdzd21fS09VcHlSdjBuaXkxSlYwZUJkRUttWEY1NEZ5dUcyY1NadEdxRmxTbFVn?oc=5",
-   "date": "Sat, 28 Nov 2026 06:11:32 GMT",
-   "vu_le": "2026-11-29T00:00:38.209951+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "XP Inc. (XP) Goes on a Monster Rally. Here’s What You Need to Know - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbUdpRjN3U2JLSUNNalZJbVRaQi1KTTBycnZwQlloblJGNlE3azN3OThNd3loT2JlTUZOdURrRnFUQ2JTZjFCWkJSTnphZXhxVEtzMjNIVVF6Tks1Y3VCY3E3WUhxenFjZXFqVm5GYi00ZDFCejFVdFEtTFgzTk82cnExcG8xeV9qa0xBdHJYd1E?oc=5",
-   "date": "Sat, 28 Nov 2026 06:05:00 GMT",
-   "vu_le": "2026-11-29T00:00:38.209951+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SEB Cours Action SK, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
-   "date": "Sat, 28 Nov 2026 23:51:37 GMT",
-   "vu_le": "2026-11-29T00:00:38.209951+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Meituan (3690.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RdHpLOHVVMkFMSGtZOHRrOHB1NHRkSEF5Znk3cTFlblhfTmFPalM5YXhsSzhlc09OaVdQMExmd0toQl90OGxpRzdpOEE1WHdIeURKN1l3?oc=5",
-   "date": "Sat, 28 Nov 2026 16:54:55 GMT",
-   "vu_le": "2026-11-29T00:00:38.209951+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "iFAST (SGX:AIY) Stock Still Appears Undervalued Despite Its 23% Slide - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVRyVHR3RDhjRmxXSzJLZzJacm0weFBzMVE3UTMyTW9Xa1ZRNnk2U1hxdW0xZkxVQ2ltSzBrV2FkMGdaNE11MnFhXzFocDdzRFdueVh2RW9RLXpWMS01aC1RQWtDaTZROHFiejNMUk10c05MWldNeXMyS3JhYmEyMmJCR0hQQzRqaTF5YTBtbTM1aURR?oc=5",
-   "date": "Sat, 28 Nov 2026 22:10:07 GMT",
-   "vu_le": "2026-11-29T00:00:38.209951+00:00"
   }
  ],
  "erreurs": []
