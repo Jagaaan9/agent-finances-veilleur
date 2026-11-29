@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T12:30:36.937279+00:00",
+ "mis_a_jour": "2026-11-29T12:40:35.907190+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53898.93,
+   "prix": 53877.41,
    "devise": "EUR",
-   "jour_pct": -0.69,
-   "mois_pct": -22.57,
-   "volume": 58.05349682,
+   "jour_pct": -0.73,
+   "mois_pct": -22.6,
+   "volume": 58.1461284,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3385,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Qualys a fait son entrée en bourse à 12 $ l'action ; 1 000 $ valent désormais 17 000 $. - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN2tMNDhzdXBWV1llUkNlUUc3WGNLUjJVTHY2bk4tdVJhTEk5RjdCU0RiOTdTeExJT0FnMGlEVlltSXRnSWtKUy1TTFZNSVZRMVR1UGxzX0RoNnljVE80OEg5aW5QbUVxZWVPQ3lMV0pwejk3aE94RXF6d01qM2wyUE55WDZmd3ds?oc=5",
+   "date": "Sun, 29 Nov 2026 07:49:51 GMT",
+   "vu_le": "2026-11-29T12:40:35.907190+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Musk: Super Intelligent AI “Eliminates Any Company’s Software Advantage.” That’s a Warning for Nvidia’s CUDA Moat - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOWmZ1N2JXNDFFMndIaUdhNVNMRm9ZeHhVYndoY0RURGEwOVZ6X09DNm9Zc25oZUtBREFVdXpnR0czU3RDeklBYVZFbndfVy1TSWpKWi1CX1hfWVRwNHVSQ2NoUEYwWmt5SXl2V05TY3NKN1lhQWl1WktLcl9jTG5YZ0VZQkkxTW5mR1o5a3UtT21jam1qQnB3WUdTLS1pdGptY0RGX1N1RkhwbHVhLTdKT3IxYjlsZ0lQQXJqTm9QWFhOMFpSWVc5VndRaDhyYkwtQmhyZDRCVy15N21tV3NoVUhKdncxa3BEdW5FSjBSMjZSYmZJUEFyOWM1WDVkaUI1bGNv?oc=5",
+   "date": "Sun, 29 Nov 2026 11:51:08 GMT",
+   "vu_le": "2026-11-29T12:40:35.907190+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Binance Widens Stock Trading in Push Into Traditional Finance - Yahoo Finance",
@@ -6440,20 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUjgxYkQ5a2xxSDhZb0w5SExqYndxQjB0T0I2bzJ5d3ZydW9aSlBmUDdVSlVNdlZfWXpsV3ViSzdkb211RTVaUFFPRVJHNU85VllVcEJpNzNNbUtCMFNsSTRaWlRuTTR3THkzTng5NGhOSTlkRTI4YTgtNmxTSlg2Y0VmTlZmaVhGUUo3ZzM0c1Nfay1vRGRIcE5ZWE1qam9WNHc?oc=5",
    "date": "Sun, 29 Nov 2026 01:26:44 GMT",
    "vu_le": "2026-11-29T01:30:35.450834+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Can You Buy Anthropic Stock Before the IPO? Three Routes Compared - MEXC",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjJ1SzFPdU8tQS02RGxCWHB5WlA0dzFuY3FrN09KUllMN1pZTFo2OVFZV0NfMFNNMlJUQmxuQU5sMWFsYkhTWTlNQmNTMXhuanM2SHF4aEJoOERQSms1anJGVkVkTG40QWxQMFFCVjl3WTJTWUV3R2Z6a0ZGQkZhTjVlRDZMbkFzN1V1YmN6SU9TOVpfWWpqLWpuUU9nYXJ2bW5j?oc=5",
-   "date": "Sat, 28 Nov 2026 16:10:48 GMT",
-   "vu_le": "2026-11-29T01:20:34.956472+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese enterprises carve lab-grown diamonds into cultural icons - Xinhua",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvZzhLRGFCWm4xS0pTemc4cnFBUFVIYmVhMnQxRk1pck81QmljZ3llam50TmhmeHhVeEJ5LWtUdEFFRUF1VnZyblF5UmI3NVRCQnhRUk4tYkJwdW1aekQwN3p0ZWtFQWNDaHItaWM2R2ZXQ3k3WklzcGRzRzY?oc=5",
-   "date": "Sat, 28 Nov 2026 11:01:15 GMT",
-   "vu_le": "2026-11-29T01:20:34.956472+00:00"
   }
  ],
  "erreurs": []
