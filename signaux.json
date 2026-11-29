@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T23:20:35.131028+00:00",
+ "mis_a_jour": "2026-11-29T23:30:35.796384+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3679.23,
+   "prix": 3698.131,
    "devise": "USD",
-   "jour_pct": 0.7,
-   "mois_pct": -8.51,
+   "jour_pct": 1.22,
+   "mois_pct": -8.04,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.09365,
+   "prix": 1.09322,
    "devise": "USD",
-   "jour_pct": 0.04,
-   "mois_pct": -2.17,
-   "volume": 3654,
+   "jour_pct": -0.0,
+   "mois_pct": -2.21,
+   "volume": 4116,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54100.09,
+   "prix": 54424.69,
    "devise": "EUR",
-   "jour_pct": -0.32,
-   "mois_pct": -22.28,
-   "volume": 134.85853227,
-   "volume_relatif": 0.65,
+   "jour_pct": 0.28,
+   "mois_pct": -21.82,
+   "volume": 136.51337952,
+   "volume_relatif": 0.66,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+   "date": "Sun, 29 Nov 2026 21:47:27 GMT",
+   "vu_le": "2026-11-29T23:30:35.796384+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump Says Nvidia to Unveil Two New AI Chips, Warns Blackwell Will Be 'Obsolete' - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yUjhoVkQzSDBCVlJTQzl5bm40ZkFKa0RDb2ZJcl8tN2Y3Z2JqbzVyNU5pdld0YXlLMFRlWXBFS1FrNlZqM2Y3bUE3ZWFsc0JiamFPdVJFWEJYZElUUWpET1gycWIyckdQeHdMbW9LUUFfZlhJSUE?oc=5",
+   "date": "Sun, 29 Nov 2026 22:55:00 GMT",
+   "vu_le": "2026-11-29T23:30:35.796384+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "MicroStrategy Faces $1 Billion Sell-Off, But Saylor Eyes More Bitcoin - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkp1c212WjhnYzJTUEF2QkhGTjlxcTVlSVF0TGc0SDhNSXhaTlBfVnpXQThUOXNzMVphY01lZU5rVV9rSmpWSWd0OC10TEdJejVHeTBVanBmSG1iSTRlcGo4dWJFaDFNVXRrS1N3YWtZT1BfV2ZYblRVLVc4WVZ5Yg?oc=5",
+   "date": "Sun, 29 Nov 2026 23:14:46 GMT",
+   "vu_le": "2026-11-29T23:30:35.796384+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Where Will Bitcoin and Cardano Be in 3 Years? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNd3ZFTDhDeTI0VDF3NFN3dlY0V1FBRFowS1ItNFRnNjJLdllBTmJIaWpoSlNqS2ZvYXA3VW1yVGlUR0VVR19lb3ZnbFdEU0E5QUtBbHVsQ19tUzJ2VUpJaVh1ZWRhLXl0b0RYUFE5SG9lUERJalFhelZ5N3dTZG9DWG9LbHNubVBPVEFBNWpLMTJHQmZ6UjdHaEdB?oc=5",
+   "date": "Sun, 29 Nov 2026 23:09:35 GMT",
+   "vu_le": "2026-11-29T23:30:35.796384+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "L'introduction en bourse d'Ultra Clean a permis de vendre des actions à 7 $ ; 1 000 $ valent maintenant 5 180 - FourWeekMBA",
@@ -6425,34 +6453,6 @@
    "titre": "Des cortèges à Paris et ailleurs en France contre les violences faites aux femmes - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVjVIZDJwblAzVnVjZFlxVy1tZkpVTi1DS2MteUI0V3ZXN3pKdGo5T3MxOFZ4YWtjTDdvZmVPdElfZDNra3k5U0E4R09qa0ttcXNYdmlVVTg3MDczMnl6dWtYN0xMUGRtVTFMYmpoVzh1TkRsUEtCODBoUmZXbjZjdlU1bzdITzBreXoydXY3ZWpRaTJLZ0l5NWttT0JxU1VNRjN5QzVzRUZYX1RJR1lPUS1RVFl6VDNRVTNBSW9wT1NTT0RFTGRDc28wU1kzN3JEejRNTWdPZEpwRVVyT0ZFbTN0OGhERG9VSG1BbXBlX3ZzOWlRaUl6SDh2ZkN0RWdJbE9BbHU5LXY?oc=5",
    "date": "Sat, 28 Nov 2026 14:43:00 GMT",
-   "vu_le": "2026-11-29T11:10:36.070039+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Deux syndicats d'Aéroports de Paris menacent d'une grève pour les vacances de Noël - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOMHpucWpOclhlU1ZpTFd1M3AxZ0NJNmR2UVkwZ1J2d2YwUm5Wbk4wWWpsUTY1bjM2M1NjOUQ4bEVHMFNoTkNHekpEOHYzak8tVTNGbFJxQU5pQl85VkEtTnh0dHcyNW85MjBXRFdVekkzb3ZWaVdyTENIUWJEeDl6WFJ1NDllYTR0R0hXN1lFTU1YY0hqZ3dJWWQ3ak5OTkpoMWlIU3pzMm5XMExJY1RTb202Mjdvb2tMSTFLUEc2WlhJclVXWWgtalN0SHU0UWJvbnJscTF5cDNRUzRpTk02VFdOaVRMNVVvM0xSSlVkaEpobWlxZU5Wa3NpdTRFM3dET1hJOERBVjl6SjJ5bnc?oc=5",
-   "date": "Sat, 28 Nov 2026 11:24:00 GMT",
-   "vu_le": "2026-11-29T11:10:36.070039+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China’s Bargain Stores Are Getting Into Groceries. 2 Surprising Stocks to Play. - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWjZEMUxFd1FTOEczakMwR3N1TEg5SzBoR2FSNDdPdXA2anRqYUF1VWRieTd4VHRWdE1vS2xieWhiMVJfb1VvUDVKeXgyaUZlSGFmRFBqUGdkTWZuNU5wZ0VQSVhzSXJqZEkwY2NidmxKcXA4V2dBYVJ5QXlNMHFaX18yeFlKZw?oc=5",
-   "date": "Sat, 28 Nov 2026 22:00:55 GMT",
-   "vu_le": "2026-11-29T11:10:36.070039+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Fei-Fei Li says keeping AI out of warfare is not realistic - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01ZVhkS29GcmhoSC1CZXRDV0F6bl9OZXFwa2ZHQm1UQjlKclJVM2tzaTV3NDJjSTAwOHA2UlV3Mmc1M1dDdm1FMlZHbUpqZkVic0psNzd3dTUyWE0xZFN0LUY3Vnh1RHJkTlhreA?oc=5",
-   "date": "Sun, 29 Nov 2026 10:53:43 GMT",
-   "vu_le": "2026-11-29T11:10:36.070039+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOd1lLcjZreGRlelhWRXNBRzA3Q0RNT3AycFpuTW12U1BocHlQOEthcVpKSHVia0NKU2owczBiWkM1OVlNVkdiUXdQemNHX2JRMWVoNnlWWGNqdjVOd1lpNEExd3NDQ1dDVTBVZ1Bfa0M5d2xiR08tQUJMOGtwU29ZaFhVdUItTDlhNTlWb3FkWkdNeTNwcGNRQV9Yb2MzVVpDZ3FJWEJ2cnBQbUlmdkFPd2ZPUHdBU0lRR3hKN1VKdFlHRzFjZHB0ZHAxV2tQX1BNMTNVU0g1RWI5RUR1SVo3dV9RZkxQWjdRb0kyU3NsMXdZTkdxZlBJem5NMDZJYjBseHJ6RjZ6d1pfUTl0TGszMnRFSktyODhCR0d3Vmc1TW9wZ3c?oc=5",
-   "date": "Sun, 29 Nov 2026 10:43:54 GMT",
    "vu_le": "2026-11-29T11:10:36.070039+00:00"
   }
  ],

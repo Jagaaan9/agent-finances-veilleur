@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22694.78 HKD, jour 2.11 %, mois -1.69 %
 - SSE Composite Index (SSE:000001) : 3606.4868 , jour 3.73 %, mois -1.92 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
-- Gold (TVC:GOLD) : 3679.23 USD, jour 0.7 %, mois -8.51 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.09365 USD, jour 0.04 %, mois -2.17 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54100.09 EUR, jour -0.32 %, mois -22.28 %
+- Gold (TVC:GOLD) : 3698.131 USD, jour 1.22 %, mois -8.04 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.09322 USD, jour -0.0 %, mois -2.21 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54424.69 EUR, jour 0.28 %, mois -21.82 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,15 +287,15 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] China's Shenzhou-23 spacecraft carrying Pakistani astronaut lands - Reuters
+- [Intelligence artificielle] Trump Says Nvidia to Unveil Two New AI Chips, Warns Blackwell Will Be 'Obsolete' - BigGo Finance
+- [Crypto] MicroStrategy Faces $1 Billion Sell-Off, But Saylor Eyes More Bitcoin - BeInCrypto
+- [Crypto] Where Will Bitcoin and Cardano Be in 3 Years? - Yahoo Finance
 - [Anthropic (FR)] L'introduction en bourse d'Ultra Clean a permis de vendre des actions à 7 $ ; 1 000 $ valent maintenant 5 180 - FourWeekMBA
 - [Anthropic (FR)] L'introduction en bourse de Box a permis de vendre des actions à 14 $ ; 1 000 $ valent maintenant 3 340 - FourWeekMBA
 - [Chine et Asie] Hong Kong’s Bear Turn Leaves Mega Stock Listings Under Water - Bloomberg.com
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Binance Opens 7,000 U.S. Stocks and ETFs to Stablecoin Buyers, Adds Hong Kong Listings for Dec. 1 - BigGo Finance
 - [Rachats et fusions] Imperial Brands Stock Climbs as Altria and Japan Tobacco Circles Converge on a December Deadline - ad-hoc-news.de
 - [Petites valeurs en croissance] Cousins Properties (CUZ) Stock May Be 33% Undervalued On Cash Flow - Yahoo Finance
-- [Crypto] SOL price on Nov 29, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Prediction: This Will Be Anthropic Stock's Price in 1 Year - The Globe and Mail
-- [Anthropic] Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk - TIKR.com
-- [Anthropic] Former staff and safety critics say Anthropic has drifted since its IPO - MLQ.ai
