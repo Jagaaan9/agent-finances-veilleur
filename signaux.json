@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T13:10:40.588425+00:00",
+ "mis_a_jour": "2026-11-29T13:20:34.939603+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53911.48,
+   "prix": 53929.52,
    "devise": "EUR",
-   "jour_pct": -0.66,
-   "mois_pct": -22.55,
-   "volume": 59.48284272,
+   "jour_pct": -0.63,
+   "mois_pct": -22.53,
+   "volume": 60.69474941,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3395,6 +3381,20 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "SharpLink CEO Sees an ETH Rally After Anthropic's IPO, Citing Ethereum's 40% SpaceX Run - CryptoDaily",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd01IbXhMRUpCUVdBR3o2cTVjdE5taXVWSUpCS0NjTDV4Q3NFV09oRUczZ2M1Q05jUEhvcVdfREk4STJsMk1UNldsSDlOVUxIMk14MEpESEFoYWJBdEhUSk51V05qa1A0cFJKdzFlZ2Q1UXVpVS1MWXJ0b2paR2ZFNk1xTl8tMXdvY1U5V2N3dXFfYVhraHVWQmhDLW1Yd3dzb3k2c2ZsZWl1cXpOQ3NZMjJlS2JpcXRs?oc=5",
+   "date": "Sun, 29 Nov 2026 13:00:00 GMT",
+   "vu_le": "2026-11-29T13:20:34.939603+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "actualites AMAZO175.1TCIOPENB (IB4NB) - Turbo | NLBNPNL2NL16 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVWFRWmZIMGJoZTBaazJjanYtckdOSVhNOEdpLWpLYlAtNUNKVkpGUFZJSjVLSnplMldhSEI1MllSUnpWWkM0ek9Hajhkb2IxM2FGcklhMzdWUDRQNGxFX3BGZ05YT0g0ZWFCQjhLanB1Z21zbjhSZ2sxR1UyczZ2YzZxSURoZy1vNXpOWTMzclVJS3RMdkJrUUJLQXp5cTlsNlNjMThyM2wwdTU2eGY0cU13bU1ER2VZ?oc=5",
+   "date": "Sun, 29 Nov 2026 09:52:42 GMT",
+   "vu_le": "2026-11-29T13:20:34.939603+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India stands as world's most vibrant capital market after US: Jefferies - Big News Network.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGtUSE5hUWFfWHY5VUhnR18zWEs4TUVLeW9WVVNMWURkcklZVVVMeU9yR3phWFBZanMtTUJ1cEQzcWR2bGp6M2Zsd0dYaWhreFRFbmlVV2hkUkkxajVOZmZUMjdmazQzM3VpSkxVa3hNZ0pDeGp1WF9VMDJyVEhWdS1rbEZ1RlRmbmZpRGZTXy1FeXBGTW8xMGRkU0NjMWdzdGkzMDVMXzEya0ZhdlpnSGJHeXo?oc=5",
+   "date": "Sun, 29 Nov 2026 06:33:00 GMT",
+   "vu_le": "2026-11-29T13:20:34.939603+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Ethereum Whale Exits 11,106 ETH Stake Amid Loss Questions - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNlVKTHFVWnozbWNUekM0Sm9MVlpaM0QyV1ZoalRaNjEtQkp6cjRiM1NNNGpya09UeVhBbWFjYWlERmdiRjVwMjZRZVo1YnUyVVB5WU02eG8tQ09IQjdqbGhkU1VMcjNMWGJQdDFsTFJuRWNiRUtDcDNKRE1JN3ZseGJvcm1lZFczR3lybk9ET095VHVlVG9lZEhkMjd0aTJfaUQ2Q2I4NVJJNjlvNGE2cmhsLXA0bk9IaFow?oc=5",
+   "date": "Sun, 29 Nov 2026 13:10:21 GMT",
+   "vu_le": "2026-11-29T13:20:34.939603+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap - South China Morning Post",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0xSeVhtTHJSYl9rTDRncnZfa0g1NVpJb3d2Njl1djZONkN5UXhVMUZRSXVyeGZRaWc3bFRtRmZrbi1PMEZEalRqWFB6SEQ1SWwzTHZHUU85NGNuaWZTYVBGVkNpU1JoSmZjaXc0ZGRWOHQxQndMNlhCRWFJaVQzY0JQb25qZEFvQUM3dXY2b3VuaExlS3VJaXM0N0FBN0dxa0E?oc=5",
    "date": "Sat, 28 Nov 2026 19:06:46 GMT",
    "vu_le": "2026-11-29T02:00:35.814997+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd3B1N19lUTBaQmU5Zk1OTlpidFdzM2o4b09ZRVdjRGxnaVdZa0podVdZNzBYYmRrNmdMQzdGSGUzYlJLdVZHdkJCSzJRSzFuUkRTV01FRG1FSVVWNTlpdWdiMmgxR2hHSEg2SmljaEF4ODFRLU5jbnUxUEZpeE51N1ltZGlIcU9mZDhWay1RckkyM0dwSmstU0QybHV2VjlIYVE1dklVRHlKX2E1RGFTekdSdHBocHBYV3RTc3FDTHhkTGs0UlNlZFRLMnlKTDFrcEhDTWRlVQ?oc=5",
-   "date": "Sun, 29 Nov 2026 01:22:41 GMT",
-   "vu_le": "2026-11-29T01:50:34.898443+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Toy Stocks To Watch Now - November 28th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZHNNQUE3UGZnenFnYVVqT3RPclViSjUxd3JJMW1COGRfTDIxelpfY3I3dlZ3RGlqS1h3R01LdU9oYzkwTVc0UHZyU2daVHRCNjNxRldkVXM3azRuV2IySDRNdVBWdy0zMFBGX3lEX1VJMDZiaFBvY3ZBNmZpMTBtNEk5eGJRSXZCeDUtTlliUURwVnhIM3Y5enQ5bUI?oc=5",
-   "date": "Sat, 28 Nov 2026 19:15:37 GMT",
-   "vu_le": "2026-11-29T01:50:34.898443+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Tsubakimoto Chain (TSE:6371) Stock Stays Undervalued On Its 208% Five Year Run - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMm8ybWF3NGE0dTdSY3dKSUJxVmRmaVhveWEtdC1GLVJ3MW9TWkFkVUJ0LTlaQzlXVGt1M21oM0w3a2NkdFdVZFg1U3lXWl9hS2xNY3VhUG4wTS05eTlsOGVQTlpEM2pXVFJRZHl6U2d6UWdQWEhwUEpTQlMzY2RabDF4TGl1UC1XSURWQ1NLSHBpVUh2MUZOZ29aWmczdw?oc=5",
-   "date": "Sat, 28 Nov 2026 22:11:04 GMT",
-   "vu_le": "2026-11-29T01:50:34.898443+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Weekly Review| Indian equities: Consolidation, profit booking and cautious sentiment - The New Indian Express",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVAtTndvZS1BRE80cjdBME8xRFJka1o5SUc0QVpsdERtNXBsUnNzYmFPenhIaXBscEZQTTBHR0xNOFFCa1pkSnJNMzNQYXNUT3d3cV9QVGhjNlhfbW15TF9Yc3V5a2JwSC1jSW1LU3pKUnN6b1o4UWVqZThqWmRFYmtmV0dzQkY1MFRYMFliRzBPUGs0R1BYNkoyN1FjeEVMSmpGZG5WOENHeHY5SEZxWWF5aU1TdmhXaUFLa01oWkRSVV9Kckc1ZG82cWx5YzTSAdwBQVVfeXFMUERrSkt6TE5pWUI3NmxnWXZkRkpWUWE3VGdpMTR3enhEZjF1eExJcFdTQVd3NzBneEhpdEhmTkZ4d1JmNWRmUEp6SXRrV0doVzdzN1VaRWpRTnIzRlBubEJ4V2xUbHpRTGpNTHV2V3otQmlrdGJNeWF2MjFnYWlyZmFFMFNsaGZ6ZlVfSDB4bElqRmxEWUdtQ1Vfd3hwWDhxZEp1OEVhTjVlYWYzTkxnQk9Hc1NURDRPdWVoWHQtS2sxOXVSdXZYT0ViMk10cTdsQU5HT2FKTXUzNDBhcA?oc=5",
-   "date": "Sat, 28 Nov 2026 13:43:41 GMT",
-   "vu_le": "2026-11-29T01:50:34.898443+00:00"
   }
  ],
  "erreurs": []
