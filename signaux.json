@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T07:20:41.598963+00:00",
+ "mis_a_jour": "2026-11-29T07:30:37.144269+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54393.23,
+   "prix": 54483.08,
    "devise": "EUR",
-   "jour_pct": 0.22,
-   "mois_pct": -21.86,
-   "volume": 23.85892975,
+   "jour_pct": 0.39,
+   "mois_pct": -21.73,
+   "volume": 24.14310738,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3371,30 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3399,30 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.2,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "India markets rebound in November; domestic growth drivers key to 2027 rally: HSBC - bfsi.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckNHeldBLXk0dmhoT0MtRUZJdlM0b3JjUDFyOEt3YzVyTmtUWEZOZUZHdlhsUWQxaGgwcmNPWkRnNE1LNEZYRjNZcGVWaXBqa2tySklpZEV4QldBWjNUOFdyX0lmLXRZRWM4WXRiTWF6QVpnUEdvNUs5dXNFLVlOQTBFaXdpellsZlNsZm1qeXRJUjZFZDA1cGhMa1ZBOG1HVGZQV0w2Z3pQTmJVZnJfRjNiOWxadXZBWU0wSzdzUnJtVW10QWxLTmk0djE0dkQ0cHM0cTlxZlnSAd4BQVVfeXFMT1FKeTJ5QUE5eDdJVllOYzMtMzJrNWtDVDBUaVc4dzZHMjd5QkwwOGFBYXJfZ29hc3hOLWVfLVdfNndQRm1tMWt0NFp1bFIySWNzalFCTmtqaVc2ZDBZRG03SmdsczlmR1puT0tMSmZoQXF1bXJ1VVJlSXAwaUpudnNkMnBjd3VSM0dHVkZWWHh4Yk81NU0xMTNwSDdxa0NreXFkWXRVVVJ6T1lZUkxvYnM0V1Q5ZUY4UDY1aXM5ZlF6aGthYVNQei0xMHpYSWFDTFU2cXRsRWtZRDlxVUhB?oc=5",
+   "date": "Sat, 28 Nov 2026 10:30:00 GMT",
+   "vu_le": "2026-11-29T07:30:37.144269+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India stands as world’s most vibrant capital market after US: Jefferies - BusinessLine",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX0pwVzdDQjlUem00V0pIdndvdFFUXzZnTS05NXNqMUUtUWJJZHQxZXpLYms1YlZ4b1Jtd2l6eGg0djlyb09vYjdLOXJxZ0w3aml6RWJIdTAxVFFuS0NEejlZUzgycHEzWU4zYUJlTEtIYm9DeHIzdW51QlNKQ092aGZXdXhwMjcxQUlvNHdjeHZ1MkUtelBlbVJUVUNTeGphdW1WVDBuN2NwdkxHaUs5MXZwNmZVZEViZzVTclJxWXV4akp5SDlja3lmdDBFUDTSAdYBQVVfeXFMUGpXVjVpSlN3QnhIcWJLZklWbFN4TnRldU9Jb2FwblhZRm9kV19MMHJQYzZGcFF6eXdkeHhxRTNPR2ttLThqVG5OckJkVWUyQW83dEFFUTdYSzFMRFctRDY0ak53Y2NtOHlhNzFSZXIxSmt1T2MwYnlTeGRYcXRjdVBsNE1jX1FRZDR1VVJlOVZsZF9uV0VZbldRajMyQThNY3VNTXNBR21BR3k4Sy1GN2JYSUJRYXozSm1WcE9lT0h3b19GNnNxLTAwV1VYNTRzU0hDa1dDUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 07:03:50 GMT",
+   "vu_le": "2026-11-29T07:30:37.144269+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Plans to List on Nov. 19: Historical Data Shows Buying on First Day Is Not a Good Decision, With Average 60-Trading-Day Return of -6% - TradingKey",
@@ -6440,20 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYV9MQUhuNTdXUXpmNmt5anJVa2JwTHhheW5mX3BTeGZBem1GRzZ6enZVZTR0clhxX2tjcjBGNmQ5RFpjTHJ5ZGJuZzJzUFhpSG85dXU5Z3pYa25YaGk3Nk5DbV90UG15dE9pYlhDa19zQVNhQWlTUEkwWVMwVHNJY2VIX190X2hzWDZRNU9YYnBiVC02U1E?oc=5",
    "date": "Sat, 28 Nov 2026 18:08:43 GMT",
    "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "More Americans own Bitcoin than ETFs, says Bloomberg’s Eric Balchunas - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqSDdMN1NyTU9sVkt6NDFOSjV3M2NfRzV0VHdVUE9FMk1YREl6c1BRc0hMSW1XelJfX2dwUjBPenY4VmdpTEFrUnVlZllUZTZhVWU0am9JLUhSY0xkQTQtR3NlZXdFdFk4SVk3YTB2MS1Odw?oc=5",
-   "date": "Sat, 28 Nov 2026 18:23:57 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic IPO employee millionaires: why counts differ - NeoTeo",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTnk5Zi1aRFFKVnp4amZ5NlJ4RW5MTDRxNng5WWNJRzVodUNWNkpqNUNiMlRMTEdadTlHbzlmeHUzN2liejIxQzdmZWplOEZHVF9obnBQY3dSdlMyYTZ5bnVqQ3ZjODVxRjJyYTFXZzF6c21oZ1BHWm5UVUlCc2ktWm5iMjRXbFBFNHlwN0FB?oc=5",
-   "date": "Sat, 28 Nov 2026 02:40:29 GMT",
-   "vu_le": "2026-11-28T19:00:36.149531+00:00"
   }
  ],
  "erreurs": []
