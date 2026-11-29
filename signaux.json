@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T16:40:35.500052+00:00",
+ "mis_a_jour": "2026-11-29T16:50:35.668202+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54879.83,
+   "prix": 54874.46,
    "devise": "EUR",
-   "jour_pct": 1.12,
-   "mois_pct": -21.16,
-   "volume": 86.81219076,
+   "jour_pct": 1.11,
+   "mois_pct": -21.17,
+   "volume": 87.27327705,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3385,20 +3385,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3407,6 +3393,20 @@
     "mois_pct": -12.14,
     "volume": 447055,
     "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Gulf Markets Rise As Saudi Stocks Gain, Egypt Advances - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSldGOVIwNjZ4Z3pDMTEybHNISzBvdHItVXBBNjVNbFFFWFVidG5BZ2d2S3dkNHpiSjhsYXVkdUhHOHl3RkZ1aFNNdl9YTWxGb01HdUlfeWZSMFA4enNIa0ZnWmhGcU5xWGdjYUFWRXU0bHVLTGhVNVhOdjFyYzNGZDNEci1VdWNFNFlLMTZVanQxSkNvSk5xalh0VXdjVjVGOU1LcHRVQnd1Zzl5VHN4cTAwZU9xVmlPSFBv?oc=5",
+   "date": "Sun, 29 Nov 2026 16:11:34 GMT",
+   "vu_le": "2026-11-29T16:50:35.668202+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR3B1SVJhZzRMdjY4U3FUVkVfb2U3ZmlrRWZfVWhkSkhWQ0ozdlRHTzdFWWk1VWgtYnVYamhCU3R1TEloc0VXWllBSXNZaGJSSFRTeXB4UnJiWUlnS1ljcVlrc3NISDdpOUx4U1ZMNnFSbUN3MGlsamo1M2tBZHBpeV9XQkIxeEVkaHFGR2pWa2wtZURKcTI5T3ZYb09nY0hubnA0aDdISWNLX1otZ3E3SA?oc=5",
+   "date": "Sun, 29 Nov 2026 16:13:02 GMT",
+   "vu_le": "2026-11-29T16:50:35.668202+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Nov 29, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFVGR0NfalFWS21nUDdLS0FoV3otSjg4UlNEcmNsb2hoV1llMG1oME4tNWtpc1lMYXY2SHpyeGZxVExVS0NJempKS1RUVjhHSlB1ak1mMjQ2SHE0RFBScUJqQlBQaF9UNGNzLTdpa2drajNOcFc4NEYzZzRrclY3cHJhb3BnQnE4UVBIV1dOclhHaXFLYkxGSmFMbmRIUVJOeTJGREx3VjB2SUxjTThB?oc=5",
+   "date": "Sun, 29 Nov 2026 07:03:01 GMT",
+   "vu_le": "2026-11-29T16:50:35.668202+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "L'introduction en bourse de Rapid7 a permis de vendre des actions à 16 $ ; 1 000 $ valent maintenant 1 070 $. - FourWeekMBA",
@@ -6433,27 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLXFuN19NUlJfX29aRVVkQnJWTVJuLXdjMWJNV3g5cTZ1ek5ndUpvRDgwSHF6aUYweEpILTdWX2kwUXBwcXlKenJWRXVaWExtcVA4RzZTMUFGMml1YUtlX09XNkh0ZUZnbm52V2JibzNxZ3pGNHV6SnV1a3Z1Y2xDdnptcW5mZWozcjZobk4tNnpOUWt3RENTZTdWUXUyWnpmWExfUmtEZkJPSzNrWDNncGdFQTI5VHYxck0wd1p0Z08?oc=5",
    "date": "Sun, 29 Nov 2026 05:11:48 GMT",
    "vu_le": "2026-11-29T05:30:36.586620+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Nov 28, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVl8yNTljM1VGSDZldkw2TVljUjFucFZuYTYtNnhiMVdUbnJFbzR6SGJHWDQ4Y3lpVC1tdVM5M1pfWDVCSnVYZmE3aGluR1NxUXdUV09wRmU4RXdfWnpuSi1EWWtrdVJkWXpGaEEzYkFQazVxSS1lcjlxdzNpeTJQUDF2c2tLY3BORGR6UDJWVmxlYjNvTW1ISHFETlhLT3dwVm1tWGNENjQ2MnVRUDZXMzBqSjI?oc=5",
-   "date": "Sat, 28 Nov 2026 23:05:00 GMT",
-   "vu_le": "2026-11-29T05:30:36.586620+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "South Korea spy agency denies offering China intel on Taiwan - The New Indian Express",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkV1SWNWT0VJOE8zMG45cjdrVXdPYUd3NUlmNy1ZdUVuTThMX1B3Y0J2cEUzYV9WU3JCWHNJWGtId1p5RzFvMV95bFhMVllfbDJHUUoxVEF1UjlhN2V0ZFZ2cm1zcDJ3WTZlVnVDRUlQN0l3WkJvVE9VaUdkalFDQm5EQVp3S1lWdHROMjRxVWVnUUF3TVJCR05IRnFpTzFVOVNrdFpoLXR5UG1fUWJCZ9IBvgFBVV95cUxQb1VFZWRSUUxoRDduV3EtM0stS3BuRVlKWUdrM212Q0ZNcF9velBMbFNHNl9iV0dMX3VCZVpESTIxSlU2TDNNVXZ4U2Zwa0V0dWhwX0FBS29qRV9aalhMTjJMWnBQY1RUd0pjVlBDNnVsM01CNGtYVERhM3BQZVd5MGw3endtQXE3eUo5aVlNa2N5czhiakE1Nk15blB1NnVpaG1fRXY1UGZCdTItWGd4T3d1SFpKd2MxVWVUTVZn?oc=5",
-   "date": "Sun, 29 Nov 2026 03:52:12 GMT",
-   "vu_le": "2026-11-29T05:20:35.173678+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Amplifon (BIT:AMP) Stock Looks Above Fair Value On Current Earnings - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnBJLUxYRW5aTjFMLV9nS3IwX2ppQk5sX3FYcUpMRlFadFhkelB0SThYbjZ5TXY3TU1VX2c1YTM0aW8wS1NBeW84UGxRazJwbDNNU3MtYzJ5TWM0RDh5S2RTSUVFWU5OWi0xd0s4X0dYbEtfOTVmVi1LbS1DT1dqcC1kZG52VnU0MXdxVjl0OTRNYmlaTVJVdw?oc=5",
-   "date": "Sun, 29 Nov 2026 03:18:00 GMT",
-   "vu_le": "2026-11-29T05:20:35.173678+00:00"
   }
  ],
  "erreurs": []
