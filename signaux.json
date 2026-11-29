@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T09:30:31.539560+00:00",
+ "mis_a_jour": "2026-11-29T09:40:40.342232+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53703.88,
+   "prix": 53641.12,
    "devise": "EUR",
-   "jour_pct": -1.05,
-   "mois_pct": -22.85,
-   "volume": 40.34412575,
-   "volume_relatif": 0.19,
+   "jour_pct": -1.16,
+   "mois_pct": -22.94,
+   "volume": 40.93715461,
+   "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Prediction: Anthropic and SpaceX shares will grow 63% and 87% by December 2027! - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWW1uTHdDLTFJVmU2Y2NRWjdWZ3pBTEdCSnlhRVFmdDlWbTZFZWtXUG5BbTh5OHduNUV2MjZOYW5nZERKRjkxOENpYkNtYnNxUTV4S1I2Qjl6OC13ZFhMQjNheXdIUkU4QlloOFlLeWt0RE9ELXgtQW9JMXIzaFhVeHFfRkpPN0hjVnA2TnU4NDBOQQ?oc=5",
+   "date": "Sun, 29 Nov 2026 08:37:00 GMT",
+   "vu_le": "2026-11-29T09:40:40.342232+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Une 32e édition de la Bourse aux armes à Lausanne - Radio Lac",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZXpPT1IxQWtoaVlmTW5LbzdjZmx1OGRZLThrakpfckR2VUNHdEVpWHJHUktrd1pZWU1oUGlIWmVLWGlaZzFYUlBlRFRJR3R4YTNEN0NrRVFKM2R1a1U3Y3NhdkpvYjl1bGwxcmdLaXNtN3JFQlNJenR4TjdMMUxWR25oY0F4MzE5Zmg4VXJhYjZWUkh3QWc?oc=5",
+   "date": "Sun, 29 Nov 2026 09:31:01 GMT",
+   "vu_le": "2026-11-29T09:40:40.342232+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTBtX0EwS3habWlXLUx0RzBubThCbWswanM4U0FEU2xTV2ZOeFZnd0MxN0NuX01oUW5ZUFBPME1jWGYyZVNvazJCTkNyYkdOSzA0S3ROMXhmR05RVnUxNi1wYXcwcm1XTk0xanQwWDF4LWZsaVBsYktFZ0NhMU1GdW9XUkI0SzBmNTRpblBLUGRZQ0lhSUF6SkFNQ2Y?oc=5",
+   "date": "Sun, 29 Nov 2026 09:06:31 GMT",
+   "vu_le": "2026-11-29T09:40:40.342232+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Everpure Stock Earnings Beat Has The Bull Case Changed? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2NyRi1VTTZKaE8xM3IxSk9SV2pVOUtteE1OV1FYdEllMnlCeGlncFlTLXZGS2dlWjhLS1doWVB6MmwtUG1iQ0Rkd0JIMmpMTEtHeVdadVJhdi1sZmhtTlVMN1U4bXV2TUItWFdxdlVUUTM4V19jeHNZQ1h4RFV1MjctQ3NxMnFKM2hSa3dILS1wc1M3UWltOUxsZ1RZOVJMMVlxc2ItMjlkc2hIZm1Ra2FNQ1VpcGPSAbcBQVVfeXFMT0NjckYtVU02SmhPMTNyMUpPUldqVTlLbXhNTldRWHRJZTJ5QnhpZ3BZUy12RktnZVo4S0tXaFlQejJsLVBtYkNEZHdCSDJqTExLR3lXWnVSYXYtbGZobU5VTDdVOG11dk1CLVhXcXZVVFEzOFdfY3hzWUNYeERVdTI3LUNzcTJxSjNoUmt3SC0tcHNTN1FpbTlMbGdUWTlSTDFZcXNiLTI5ZHNoSGZtUWthTUNVaXBj?oc=5",
+   "date": "Sun, 29 Nov 2026 08:09:15 GMT",
+   "vu_le": "2026-11-29T09:40:40.342232+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Advanced Energy Industries posts 50% revenue jump to $696 million on chip and data center demand - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYm50Sm9Ea1JPWWZQd3RrREU0aEVaQlF6aWoxLUU4LTM4ZDI4b2Q5QmdRVnBSUlZBTTh3UExHSHZzNVVObUF2SC1LWHdodTNHdFlrSjJpZmxBdEx2d2NtN1FBemlXOGNYdzBlbV9ReTBFX0l2QlNPcU1FVC1BZWZ6NksyYU1uVVk2?oc=5",
+   "date": "Sun, 29 Nov 2026 09:27:24 GMT",
+   "vu_le": "2026-11-29T09:40:40.342232+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100 - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTRQZEVBYzJNekhNS2NEYThtTnBoNEJCcWRZTS1SSFVXYnVfNjdpNndfd2xrWklfM2JvakdWTUdQNjdWaVFDaHl3bEo5WnpwUWZZQWlwdUpfUTZqbUR4R1hHdDhhLVowZU5IYnllc3ZkVTBHcDhGbzg0SERudlh6TVlNc3JPb2FjdkNjNFo1SmkzMFZHcmk0d1A5OERwMlFFeVhrQ1RuSVJVMmd1U3E1Z0toZWN6RWE2c1NkeU9ZejM5cGhJV0pxSg?oc=5",
+   "date": "Sat, 28 Nov 2026 21:43:22 GMT",
+   "vu_le": "2026-11-29T09:40:40.342232+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Foreign investors, crude oil, RBI policy likely to drive market this week - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRF9tRDJjNE9ZalhTcWZOaUQ1UEZrTUkwRXRsYTNnTEtNQmp4SkhhaVFPYTBqRG1GQTFiQU1UOEltcXJYSEMtdS1pakdFVkNTN2czRTlJLVpTYnItczNMSVd5VXJuVkZfUTduUDBBdDJlWjN0U1lfN3BWUUxJZFVfYnFubl84YjRoZ3ptSHRnUWtVLTZ3bTlzQ1B1Z3lIXzJ4ZHl5dmxmTjA0Wm5lSW1DMVRoNVE5bUZxZ3pVWGc0cm1sS0dJcUxEdXQ3cTdNQ2R6cXRIbdIB2gFBVV95cUxNMHNJdEQ1VXVISU5sUTkyUW1lZUNtZTFKa2hTZzRhNm9PNUdrRVdEcVh5QkpCd1dSaEk0TGs0QWllZUxuYWwtSDlTY3BQaU1sX01YTFREdjR5OHFfSi1zbk9oOXNNVUZoMFV2WXdGdjJDQ3pzYldhQTNNR2pwYnN6Zmc4M2pYaDAwY3RNaC0xbHk5cGgwR3gwd0VqYkFyeVV3bnB2Rl9YNHhwa2JrcWpCTjRSRUNlS0lUYnhRRFZuNVRwQjNDUGpaal8tOVY4bE82MDg5OGlPSVdrZw?oc=5",
+   "date": "Sun, 29 Nov 2026 09:22:53 GMT",
+   "vu_le": "2026-11-29T09:40:40.342232+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Analysis: Is Confidence Still Struggling to Return? - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM1BTa1pfVXVrQ0M2c3lvUHVVZWtSdW1BZWNlOWt0VUZIakVDRWY1cUU5NXdpclVOT0RTdkh3MjZ1Q01LN280V0RxdzJiTFhPSTlBanZ6RmIwdmluam5KdnZEbEVobS1OMEFiN0huM3A1VGtYZFQ4RTA4WlpVV0NKb2doQWI3cnBPYmx4cE94U0VYaHk2YzdrRmFJdWJKYU1YNkHSAa4BQVVfeXFMTkFLNzJxUjNXWmxTaXFtX1RvTm9lNlFrNkx6R0xvYlVqR3g5cmNySWhId21TUDZodG9ENGh6TFBsT3Z5dnpnXzRRYkdaQmxnemVJZG0wZWE2eVU1LVlOUktpX3V4WE94cjJrVlY4aUJvYjgzNHhNcTAzWllpc3FENTJaajJyM0g5Y0ppdHRMdTZWa0ZiLUpENUZCNmJVTV9KS2Q5WGFFUnlFb1Q0UGVn?oc=5",
+   "date": "Sun, 29 Nov 2026 09:33:00 GMT",
+   "vu_le": "2026-11-29T09:40:40.342232+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Hedera HBAR Drops 3.4% Amid Weak Crypto Market Conditions - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1McnpiVFdnYkllTWFPaGZIdkRMRDltM1FzMjNfQ0dNQi1Hbk1DbHBUSGo2QVFBLTNpX3JVZi1fVVVqNlZKX29NZENKc1RhRGlvVGZ5X2o3cnptdmRUc18xSl9ITlpmQTUtSEQ4aXVjbDk?oc=5",
+   "date": "Sun, 29 Nov 2026 09:04:30 GMT",
+   "vu_le": "2026-11-29T09:40:40.342232+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail",
@@ -6391,69 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSklfREo5ckRzUWFwaHI0eHdSeDRfLVAzMHpPNVFXRjl1T2ZVNzNTdlpOSXRUbjFwZ3JRYVB3UUJLSDBrQ3MxYmJfTEQycnNqTHk2VzJpZ0RNWVlUMFk5WTB2Uy1FY2RoOVVMT003Zk8xSjItaWFKa0tuajdSdjdHcm0wMHVXdGpK?oc=5",
    "date": "Sat, 28 Nov 2026 21:18:18 GMT",
    "vu_le": "2026-11-28T21:20:36.217556+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNVF2SU5sZzdTLXdEMjBfR01WVzJkaG5zZEthZVJlNEc4MWNXSkhqbnYyQmdDdkhKbEtleUZMSXhLMHdjOWJUU28teWY4SWFnSHBVQzl0UWp6QlFOTVhKYXlfMFBFMUs0TkpZZHVLZHR6RGhkYTlQVFlHQml0cTR0WXVJNjMzNVo0YjhuV3VwYjJlelo4Wm0wQXFickdva1NLSm5SZUpBd1UyUXp4di1pb3FaMlp1b0VPb2ctMFpia1pOVlI5TlBBbkxHek9UNFV2cUR1U0hROEVnaV92ZlRRb2RiZEFwMHJNT0tfdUtIZU1KLWxnWUlFdERXS010NkpmZHBZ?oc=5",
-   "date": "Sat, 28 Nov 2026 16:43:19 GMT",
-   "vu_le": "2026-11-28T21:20:36.217556+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "NIO Inc. (9866.HK) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OajhEMnZkQU5GTnlRd1JHVlphM0ltTGc5a2tkX3R6N0dqTThMal9TTWdCeGFhc2ZxTnI2aW11bV9wOFNXV01WaGxxdVdJelFuZTVqQWJn?oc=5",
-   "date": "Sat, 28 Nov 2026 07:25:38 GMT",
-   "vu_le": "2026-11-28T21:10:35.281495+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Giant panda 'Ranran' departs for Belgium under conservation research deal - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYWlvN1EtSjVpY2ZKNXJWQzhXZVRreWR2aS1OVWdDVlN4dF9wZUstWHl3T3pQX3pPUXNteU4wamZQbldoU2ZvTnA5T3BpSmlxdTlVTjJHWENoVU0xeWZSSkNVR2NndHJ4ZFhabUhHZXd0aXowU3JRQ1Nyb05LY19QYTdXUU9iTDhVcWQyQ0NvdUdIOUdYTjJMbk1vWQ?oc=5",
-   "date": "Sat, 28 Nov 2026 01:41:41 GMT",
-   "vu_le": "2026-11-28T21:10:35.281495+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs - New York Post",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdXVEZzUzN1pHdG82YnhFZnlQUDVXUGtUcHRiU3JjUTRkcngyT19qNnh6QURWZGhHNXVWcFU0NnlKNGt6dUlqSzBJbmozVVYxMnhaMUVZdU5OaEdfNzAweGpuOHl2eUJUc0xsR2FGVkl0clI0eUVuTjJibVpDanVpenJqalhhWURDU3lWM2hsajcwNXEzODNQYUx1M3pQVjhSQWVXbkxWbXE3endpWFBqRlhhQ09FSE5mZ1oxYURJbXJtejdfWXhKdkQxbG1VdG8?oc=5",
-   "date": "Sat, 28 Nov 2026 19:57:00 GMT",
-   "vu_le": "2026-11-28T21:10:35.281495+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Keong Hong’s FY2026 net profit down 87.7% y-o-y to $1.3 mil, construction order book at $196 mil - The Edge Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSkpnUENuSVZWU3djdEdKa2thNWdpNXE3V1FjZDBQSXlZNXQ1RTdrRGNtc1NENjcwUjFGOFB1c1hwZldVR0JoWEQweXJpYzNINmNuMW5ZVWNCMEtyZGtPSkdpR3J0ckFxSTE3Y2hHVjB3RG9udWk1ZWlQTWF4dmdKY2R3Y1NxV1BpTEZLVHpEdWR6OVZHZi1xZF8td0RYdVdsd3pMcVRTd2NkcHhzRnJrWUp4d1BBbDR0djFtRUVZUjNLMVhBLXJIdS1IeVM?oc=5",
-   "date": "Sat, 28 Nov 2026 13:05:48 GMT",
-   "vu_le": "2026-11-28T21:10:35.281495+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Dangote oil refinery prepares for stock market debut at $47 billion valuation - BGNES",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHZrMlVReVlLVGI1ZzhVZHQtS21Bc2t6QWY3TmhxVXJFcDhUN01hLTZOTFlHcEtCT19vcExaVS1jczZsTHVjRzR2NXV6WHRIc0N5cGNtV1k3aXd5STlqUHZ2Rno0X3VWcmRnM1VmdnJuR2ktbkUtelJXUVlZbVl1Z0ZhcVV2Ui11UDZxNXNlTkNWSjJZYUpSZUFmbl9WOW5oMkVVY3ZPencxdw?oc=5",
-   "date": "Sat, 28 Nov 2026 19:58:27 GMT",
-   "vu_le": "2026-11-28T21:10:35.281495+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 29, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM2dZaEt4ZWZnMGtRSXpldm5oNDhKVG9qY29jUUVuZHU5R1FhWEJxZDF1d0ZuNk5fRE9nbUcxZUU1UlU5cHNpd3RzVkM4RWVXR1BLMVpPNnZlSG9jOG1oTmNJeGw1X2stalhWbndwb3E1enFlTjByN19wLUFVdHcwLWRRa1ZYbnlQNU5XeWNoLVdOQllvOFZXWTY4dmVPTER4R0tZRk8xUXpjVkNSYnc?oc=5",
-   "date": "Sat, 28 Nov 2026 21:08:38 GMT",
-   "vu_le": "2026-11-28T21:10:35.281495+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's IPO Is Big, but Its Index Footprint Starts Small - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTZ0TzJvd0NsYk9zRlVtV2ZJcUtFMnV1cWxiZUp3bEVKazZnVU5tbE80Umc4WEZqMmxtVlJIX2g0czNtZmZDRU80Y1ZpTkdhYVVLRmxfYTRQVnAzbEhiNk1vUFFnejNFc1lBX0hHQzJPNGs3VnR3Mm9rMTB4anUzT2ZfYjhITlN4MXc5YkhQemc?oc=5",
-   "date": "Sat, 28 Nov 2026 15:45:00 GMT",
-   "vu_le": "2026-11-28T21:00:34.980380+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nasdaq 100 Futures Surge 2.5% as Thanksgiving Rally Lifts S&P 500 Above 7,300 - Tekedia",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQU5lMVVydVg5aTF3Z1hJWUtNT184WmQwcHVGcG5tWlRzRG1rMXY3dWJ3OXdDQUEtOVlxbUx2akgyeUlEZERDTy12RkxtYzYzLWZrWFdNZWlzRTlRd3RPaDl5OFJza0FwS2tlZHJVQUV3bHFlckZ2M3hrc3dCR3dFa05JczFwcy1lU1M3VDlPZEN4YkFyWmQycFlGUVgzdUVE?oc=5",
-   "date": "Sat, 28 Nov 2026 05:08:06 GMT",
-   "vu_le": "2026-11-28T21:00:34.980380+00:00"
   }
  ],
  "erreurs": []
