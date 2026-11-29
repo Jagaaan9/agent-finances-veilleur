@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54272.77 EUR, jour 0.0 %, mois -22.03 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54206.44 EUR, jour -0.12 %, mois -22.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,10 +286,10 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
@@ -310,6 +310,13 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic, PBC - Class A Common Stock (Nasdaq:ANT) Stock Quote - The Chronicle-Journal
+- [Anthropic] Anthropic Surges 11% In Best Day Since IPO Boom - Forbes Middle East
+- [Marchés mondiaux] Stocks jump to close out strong but erratic week - The Arkansas Democrat-Gazette
+- [Chine et Asie] 110 Teams Compete in the 2026 Robotics Skills Competition - USA Today
+- [Petites valeurs en croissance] Vita Coco Company (COCO) Has The Market Watching, What Is Behind The Attention? - Simply Wall St
+- [Pays émergents] Wasatch Emerging India Fund Q3 2026 Commentary (WAINX) - Seeking Alpha
+- [Crypto] Peter Schiff: "Plenty of Reasons to Sell Bitcoin and Ethereum"... 8-9 Straight Days of ETF Outflows - BigGo Finance
 - [Anthropic] As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion - Forbes
 - [Marchés mondiaux] AI Stocks Fuel Wall Street Rally, S&P 500 Ends Week 5.6% Higher - BusinessToday Malaysia
 - [Chine et Asie] Hang Seng Jumps 2.1% On Friday To Cap Weekly Gain - BusinessToday Malaysia
@@ -453,10 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Motley Fool
 - [Crypto] How Much Could 10 Million Shiba Inu (SHIB) Be Worth in 2028? - 24/7 Wall St.
 - [Crypto] Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink - CryptoSlate
-- [Marchés mondiaux] Forget Nvidia? Jefferies Names 5 Other Tech Stocks to Watch After November's Selloff - Coinpaper
-- [Banques centrales et taux] Prévision bitcoin : novembre en baisse de 23,5 %, le pire mois depuis juin 2022 - CryptoTicker.io
-- [Défense, énergie, matières premières] Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail
-- [Chine et Asie] NIO Inc. (9866.HK) stock price, news, quote and history - Yahoo Finance Singapore
-- [Chine et Asie] Giant panda 'Ranran' departs for Belgium under conservation research deal - China Labour Bulletin
-- [Intelligence artificielle] Trump to break ground on massive Arizona chip plant expansion projected to generate 21,000 jobs - New York Post
-- [Résultats d'entreprises] Keong Hong’s FY2026 net profit down 87.7% y-o-y to $1.3 mil, construction order book at $196 mil - The Edge Singapore

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T02:10:35.675984+00:00",
+ "mis_a_jour": "2026-11-29T02:20:35.694176+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54272.77,
+   "prix": 54206.44,
    "devise": "EUR",
-   "jour_pct": 0.0,
-   "mois_pct": -22.03,
-   "volume": 1.312693,
+   "jour_pct": -0.12,
+   "mois_pct": -22.13,
+   "volume": 1.74856378,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3371,28 +3371,14 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3413,16 +3399,30 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic, PBC - Class A Common Stock (Nasdaq:ANT) Stock Quote - The Chronicle-Journal",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yeWxVaklDdWdYZXRyVkhmUUtjd3Y0NGUxLVl0dF8zdW85c3JoZHdka3FzVm1WU2d1QzhzdkliYl9LS1FDWEk3QWN6aW5GUkEtZ2tsRmdSR0pNYnlpdklfM0xoak1pM1NnMWxza21DYXprZGc?oc=5",
+   "date": "Sat, 28 Nov 2026 05:37:10 GMT",
+   "vu_le": "2026-11-29T02:20:35.694176+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Surges 11% In Best Day Since IPO Boom - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXl4b1FsX1o2eDdzSnlWZ280QXl1NWJ2M0JoTDFBVHI3bnJFNjdGTTBqYjlOQzNGQXlUUU1rYW8xQTFodDVYYmxNZUpPVURmaWRwaFphMUVWX3dyTWstZGdXdEJMR2phbnRyVXpBdlo2MElOYU55ZGp0dXlBcG11c0ozbnF3UXRYNkUyMDZLUmJTcHc?oc=5",
+   "date": "Sat, 28 Nov 2026 06:31:57 GMT",
+   "vu_le": "2026-11-29T02:20:35.694176+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks jump to close out strong but erratic week - The Arkansas Democrat-Gazette",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVGJkd1k4UWg5bHpPRTQ0TkxxSlpNdFAxZlA5dVlGZTlXZjJYRG9DVGc1MHZHYTEyZ05SalMyd1FVSlowZ21lXzQwTnE1cnZtNWtKRDBlekxWcXdUYW45MmdUY0p1LTRmQXBZUHM1SUNCVklkUWt5ODgwellTdDZ1aUxIS2NuS0s2TDJ5TThtbXFRbXFkVmF1MHNGemt1QQ?oc=5",
+   "date": "Sat, 28 Nov 2026 07:45:00 GMT",
+   "vu_le": "2026-11-29T02:20:35.694176+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "110 Teams Compete in the 2026 Robotics Skills Competition - USA Today",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVUJSdE5xODh5RVg5dzNOVVdWMXB1N3NmZTBsS2VnSUFiY3lHdlhEX1VvdUFXb0lNRUp3bVBWbEtlYUtJNVl3OGxSQ2l5eGxBVzFLYkkwWi1oemFVSm1HWEZWSC1Lc1U3MkxKS0s0aDRCdmFHZ1h3VVU0eHA0MTZja2hoUlVVbGFTRUJJR2NzWVVnSjdlTnZKdWZkbmM4QmNHTXlPVUdLZ0t4SUJMTHc?oc=5",
+   "date": "Sat, 28 Nov 2026 14:49:02 GMT",
+   "vu_le": "2026-11-29T02:20:35.694176+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Vita Coco Company (COCO) Has The Market Watching, What Is Behind The Attention? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeWJ4Q2gtRE54anZMM2NreWp5UjdsVVE3UEdKX01aQU00ckt4bVZCVjdnNFJGdGIwQzRGaEVYT010YjZmSEg2VXJvQjRMVWM5enNLb3Z1bEdRMWkzSFVTY1ZZbHhBa3NXR1lGdDUybTJDREM4R1NjZ05ucnNjLUVJODJHaFlZNmJPanRlMGxIdGdtSDM4Sm1FajlmaHV0SWhUei1uaTA3RnFTM3NRUnFmbDEtNkN5SGpPZm5rbXRHT1IzTHlyamtQOHhqaXNNWXFzQklnOWFKNzbSAd4BQVVfeXFMUHprcUJFb01lbVpRSWdPaWhVcWZQR2ZoSU11UkZPYTQ3eVNud2t5VDd3YUcydEQzOEF4TDdrYVNGb0I0WnV5R3JIaG4zOUx4dFM4OTlnTGtDQ3lEejJkVmdDTUJaUU44WXZ2dTRHbi1IRE82REU5c3dLRUNCVDJ6VkY5cjNHdldaWXFCQUFkMDhXdmg2YlA3dHZINmR1WDhpYzNsMk1iNGlEUVF6Nnp4cEtnaGI1NnJZMnpFRU03Mk1vcDlwNkRMNzV5YlluM19UQk1ZT200ODlIazVmcmtB?oc=5",
+   "date": "Sun, 29 Nov 2026 02:07:41 GMT",
+   "vu_le": "2026-11-29T02:20:35.694176+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Wasatch Emerging India Fund Q3 2026 Commentary (WAINX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDNUblIwSVQtNS1wMjRHMlN5TEJ1RUZrNllHenBBbElNRTBWRF9Bd2dYTENBTnkzd2praUdQXzhuNHFHQ3JuZUFxWXRRNmNJcEpSbW5SS3NSZUd3UnRYQUNDcXZvVDNqdEFFU3VweTdOWk5sSDFrWkMxdzdzbFdqbnl6WGxEZVBWcG9GUEpwdWo?oc=5",
+   "date": "Sun, 29 Nov 2026 01:05:00 GMT",
+   "vu_le": "2026-11-29T02:20:35.694176+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Peter Schiff: \"Plenty of Reasons to Sell Bitcoin and Ethereum\"... 8-9 Straight Days of ETF Outflows - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91ZkVQazJUc08wWWlLdHFyVUwtTHN4UjJpUnhpelNjRjdpOUg2NUc5NE1LUWh1d2xGQ045bVNXN09RMGszTmtvZldSeDBKRERYeWxSREVXS1pYeGdKckNnZVZjRmxTVUszOUpPOUN1aXhYRW1jMkE?oc=5",
+   "date": "Sun, 29 Nov 2026 02:05:00 GMT",
+   "vu_le": "2026-11-29T02:20:35.694176+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion - Forbes",
@@ -6405,55 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWGh3UjJwSjZfZ3pydVlKYkhQeEpKdm5VRlNCSnpkNFFNeDVldkZzdHYxMDQ1aUhaOFhGT3FWUWc3SjNvZUpiMnA2SlJhczY0ZFBqUXRoRXh4V3dJeFNnNWcyVGljZUJVRHZJX0RlRWxIaG5WQmxMX3Bha3NXR1ZMV1dPR1FwRE9RWWFNRmNjU3YtbUdJNE96aw?oc=5",
    "date": "Fri, 27 Nov 2026 22:03:00 GMT",
    "vu_le": "2026-11-28T15:50:35.539998+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "General Electric (GE) Names Darin DiTommaso Interim Head Of Defense And Systems - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLV9rRDh3ZW14UnlRVzRTYThqMnN2ZGJsUEVjZDRfZU9UTm5Sc0VFcTg2YzFGVEs0WGZGcVljeE54bVJHekFFRWNYWi1PQURPNVdycU1va3NYamVOSUJmckR4NUVkWmlQdlRxeWhtSGRKLVNNdUtqMTRHcHcwTFltVFh4b3NqMVRkUS1LbDZmYVhXR1lPekZwWFNad2s?oc=5",
-   "date": "Sat, 28 Nov 2026 14:08:10 GMT",
-   "vu_le": "2026-11-28T15:50:35.539998+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Is Solana a Good Investment After Falling 44% This Year? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRFktRFBiUldBSVpaWHJzZkVtai16ZDFRcGhnSW9CYzYtM0RaOEhQUnRxQ1dGaEROSFFGdVZUbFdCUjNNZ2FPV2NNWEV1aDZoS3lrLUFETVkyNm9lLWZBWEo4OVo5Rml5aU9jM2hJUlotdWhHMlFFSkpUNHN4R3NJVkMwdnV5RTRtd3AyMzhRVTNWWkF0VG12d05TMTBfYW9QVjk3SlN0SDd0bEs1ekFKR25YWQ?oc=5",
-   "date": "Sat, 28 Nov 2026 15:07:00 GMT",
-   "vu_le": "2026-11-28T15:50:35.539998+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock rises 11%, climbs above $83 IPO price - Tech in Asia",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOR18yeTNDODVmSVhyc3R3X0s1cmhYZWtwbFRxR1hTUjVwdHVsUF9KOWlzNHRvQkVjXzhXZFdlY0xpQ3NsNV9BaG5ES0pRT1NvWkEwY1hvR0hMU2FCYmMzRFRSc1dHaW9XSmxPVWRMcmJLbmo0bDNsdHJXb18xdW5FQ1Vrbw?oc=5",
-   "date": "Sat, 28 Nov 2026 02:11:00 GMT",
-   "vu_le": "2026-11-28T15:40:36.265148+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why is Anthropic stock climbing today? By Investing.com - Investing.com Australia",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbWZjVG1QelU3aEdQSGJBR0FJUk5JZXRlSTViYThHeWY0X1FCVnk2RTZWNUhHN0RkczdjU214bFdwSHVOenBSQ3p6NDg4VUhVNHEwM1J0bjdRRzRnMFMyaFdseHdWN1M4R3Juay1TdjBkRktRRlQzNEFIX3FhbG5WZTFsejBPTG9lY09aS2NvU2tOM2VfSmdEU3ZxdUp5RG8?oc=5",
-   "date": "Sat, 28 Nov 2026 14:15:00 GMT",
-   "vu_le": "2026-11-28T15:40:36.265148+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Asia and Europe stocks rally after volatile week - France 24",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdndiSF9SVWJjWTYyZS1qWVkyRHhjQ3I5REF1UElpNnVmU0hCSU40N1Exa0Y3NkJVNjV1MEtoQUR2TmlFZkdNWVNUbGJ1Ni1mdzZaM1FVZ3lENGVaNl9mN0ZjekZzTTlhT3dKWjJ6R1lZZnltS2xUQWVscHdNaHpNaXIyTGU0U2xqeWUtVmFEU2tNU01KNEE?oc=5",
-   "date": "Fri, 27 Nov 2026 16:26:14 GMT",
-   "vu_le": "2026-11-28T15:40:36.265148+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Zone euro : les anticipations d’inflation repartent à la hausse, la BCE sous pression - Leconomiste Maghrebin",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTUloWm1maVBlUnEwa1MwXzBtNFNaa0o2NHJSTm56cGVDSklFeUhLOGFUZi1rVnhHS1hibGN4THl3cUJFbGUxRVQydmRmMlhHdVN6VG41dVF5VXpRaUZFczNHanVpYzkyS3dhSHBUb1RCSTF3T3ZoaTZzSTNkLVJfYmRpNldYLV90TlJ5c0ZHWkZkOGJYT3czTjhRSlgyRFZjTWlab1VKYnYtT0JjbHVFemZMNlRmQnltZ2pqZmlscW5oWTFzVGljSGtn?oc=5",
-   "date": "Sat, 28 Nov 2026 15:35:07 GMT",
-   "vu_le": "2026-11-28T15:40:36.265148+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Gemini Neon Names the Year Bitcoin Could Reclaim Its $126,000 All-Time High - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZWNiQUVZR3FRZUFmNjlVYWdReVpLbjE3dUlPZng2QnlLZEVDUnFJRnZVdkxacnk5dnF2RERmRnpCVlVNcXJHLVFqS0RFc1o5eE50S0ZGNmJ5QzZMY0M0Mm8tYjJRV2IydGpsTkFMeTZ2c1VaTWJwY3dIakNobmZncEktenJSQ0J1bnBqWl9hdnU4ZHlXMGlyOFZFR2FBTmNST1lPWmVYYnhLR2ZOaTFtUndLY2ttOGlEbm8yT1NYeWdHLUcxYjJickhkQmI?oc=5",
-   "date": "Sat, 28 Nov 2026 15:27:00 GMT",
-   "vu_le": "2026-11-28T15:40:36.265148+00:00"
   }
  ],
  "erreurs": []
