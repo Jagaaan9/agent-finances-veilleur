@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T00:50:35.508852+00:00",
+ "mis_a_jour": "2026-11-29T01:00:40.624616+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54120.35,
+   "prix": 54136.6,
    "devise": "EUR",
-   "jour_pct": -0.28,
-   "mois_pct": -22.25,
-   "volume": 0.52660746,
+   "jour_pct": -0.25,
+   "mois_pct": -22.23,
+   "volume": 0.52761557,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3381,20 +3395,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,14 +3413,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "We May Be Witnessing Wall Street's 2 Biggest Bubbles Bursting Simultaneously - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWFQzR0hnampkRFpKQi1ZQ0ZLRlFBQ2JHVFVrWHBkdmNjcTFobzhrU3Q1d1habFNBR2tuMndSeGFoOVdSOTFaTmZ2cUtMRERCeU9BMzhpODl2Z29OSjZ4ZWwtRGM5aVJhWW9FVWtTMExzdUVJaEtrVHRhMk0tc20zb2Ruc0o2NU5pY0gzeU1BOUcxdDNiR09KMjA4eU5EeVZYTHFWQ0Y3NERQRl9KRXY2M3FnczluVGp3LXZFVTF3TDI4YXZWTDV0cG9IN0tQaktacGxLRFd2XzFMTDVsVHBPWTdVOURpZG5Kc0lPOFMwZUZWZw?oc=5",
+   "date": "Sat, 28 Nov 2026 14:35:21 GMT",
+   "vu_le": "2026-11-29T01:00:40.624616+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les mots (un peu) rassurants de la BCE malgré les craintes de crise de la dette en France - Le HuffPost",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMGpCX1hqcDVuTXItU2hPaEs4bC1rYTJobEJHcUZESDlMRXpzVUJfcE1WUjROeTI3T0YzQWZOQUs3a01HTl9tTV9Db3BqaFh2ZGRHVnhUdWNKZkRZTFh3LU9fakxVNEJIM0RRVXF5QzZObFZ6dUhjTG9pVndwdTk1UldQUjJSeUpuM1ZpejdVRDk2SGdtbV8xWDhYUVVWeGlubjF6N0U5SHdTTVg2VUVna0wyQnpfa3JYOGtiTzF1M19vTVBFZGdHRGtnVUhXNnpGNlhkMV9NbXhsZnliODRv?oc=5",
+   "date": "Sat, 28 Nov 2026 21:58:40 GMT",
+   "vu_le": "2026-11-29T01:00:40.624616+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "PANW Stock Forecast: Plunges 9% Despite Earnings Beat, Can It Break $400? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOS2xkeEZ4cVptZ1RKU1NZQ2Y1WHhDc05zekhpVXkxbVU5RFhEYVowb3Z6UUZKSUdCWkNSaDlkTTBKYnM3ejZmdVlIOFVhTFdaVGo3d2ozcWpBQXV2UE9kRWZjemJEOFBkZXNBWjJQd1Y0S1Z5M0FzMWlXb2hkQ3N2MWJ4bFYtRm9rN3BjeTZaWGpBSG92UTgydnRkQ1RuOVZuYTgyUjZXaGJjMGM1bnNfbThPTXEtS1dTUlE0eExWZTVJcklhT05FcHVmckFYcVpQcWkwZGxfS0I5dXF2X0haWUhFeno5QWpNSmJyeA?oc=5",
+   "date": "Sat, 28 Nov 2026 13:10:29 GMT",
+   "vu_le": "2026-11-29T01:00:40.624616+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "HubSpot (HUBS) Stock Looks Undervalued On Its 72% Five Year Slump - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZXIyNmtRSjJrVGtGTW93ekcwNTZEXzVvdEd0cEl5WFJmdjFkTFJuMWFJQy16X1ZlNGFINzIzMmtMZkRsV0p5Q28zYnFrQnVvSFlmbzE1MzFKc0pUMjFmY3BfX0piVmt3RG52bS1BNV95cm9SbTMxV1AybTc3bXc0T21Gbmdjejdrb0tMSkRncU0xTUotelFTUWZuTnRIQ1NfMndqSWFjRWwtQTNRdkZoMlpSMDdSay1reHRnRS1kZThaRXRDb1Rn0gHHAUFVX3lxTE9lcjI2a1FKMmtUa0ZNb3d6RzA1NkRfNW90R3RwSXlYUmZ2MWRMUm4xYUlDLXpfVmU0YUg3MjMya0xmRGxXSnlDbzNicWtCdW9IWWZvMTUzMUpzSlQyMWZjcF9fSmJWa3dEbnZtLUE1X3lyb1JtMzFXUDJtNzdtdzRPbUZuZ2N6N2tvS0xKRGdxTTFNSi16UVNRZm5OdEhDU18yd2pJYWNFbC1BM1F2RmgyWlIwN1JrLWt4dGdFLWRlOFpFdENvVGc?oc=5",
+   "date": "Sat, 28 Nov 2026 17:12:03 GMT",
+   "vu_le": "2026-11-29T01:00:40.624616+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "CZ warns crypto could face 5 to 10 hacks a day within a year - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93M19qS2JSU0tQUmhURGZFeTlXQXpTakhvQlBvRkFyZUNpR0dCcGV3M1ZMeFdQci1EMk1WV3lSaVZBVGswOGdmZGFiQ1pobDhHWkF3RVVDSGZYY0JhUWxvRGRodXRMU3Nj?oc=5",
+   "date": "Sun, 29 Nov 2026 00:06:05 GMT",
+   "vu_le": "2026-11-29T01:00:40.624616+00:00"
+  },
   {
    "sujet": "Petites valeurs en croissance",
    "titre": "Can Tikehau Capital (ENXTPA:TKO) Justify A Reasonable Price After Sigma Components? - Yahoo Finance",
@@ -6419,42 +6454,9 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdVd6dm5wbF9CdWI1OTVpSzZRcUxzMWxJNVJhdEJCVFFkVUJ3LUNKcXBNVmVHdjRHcnl5dnVnS1QxeHJZRVZnRVBiaHRfZS05UUlqakpPM1kwbXZaZGtESmFWcEMweHNQNVdLTmpSVkJ5QWZqVFdWdGVhWlAyRjhSSUxhT2RjT2YxbXpOdmFTNHNKZWFKY280bEptWXRyV3BBVWRRNE15ZnRwYll2RDBqam5xMk8?oc=5",
    "date": "Sat, 28 Nov 2026 14:21:31 GMT",
    "vu_le": "2026-11-28T14:30:41.768480+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Bitcoin Did After Every Death Cross Since 2018 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNGVfV3drcGlfam52alRPNHNaamZLZTUzQUM1NVQ2RzUzVnhhNVozcGFPWnBzTDlrdURlYTBOa0UzM1hCRzNLTktnalo1bUEzNHVnSGY5YUY0dkdtb2JrT1BjNDNJZ2syWnBpeHhiRXJ1NnJ5ZlRKaDhBT0N6M1l3bkFMeDBtb3Z3Tlo3Y0pyd1puOE5TOUlfREMyZFRvVzB0SDhEWFFuWFBQdVdpUkg0?oc=5",
-   "date": "Sat, 28 Nov 2026 14:21:00 GMT",
-   "vu_le": "2026-11-28T14:30:41.768480+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic s'installe à Zurich, et l'arc lémanique cherche sa riposte - 24 Heures",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTG5rdVlFM25DTmY1bFBFYWhTUmVkcHFsSW9BdTN2OVhqQ1JrVjRRSWptNlBuZFVCd2N3Q3V2UTZxOU9SMmdoUkdoVVh0ZXBFTlE5R3YzUFlET2xTTmtmNmItZF9kWHZsR1J0LWlCV1NVNlhFb1N5a24tRklvQ1pWODFmTmVfSF8zM3pmRmdROXdNQllW?oc=5",
-   "date": "Sat, 28 Nov 2026 11:44:51 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Today - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR0xGSlFSZ0VHem5ZWElmN0M4WUQtblZkRDZMY1Rzc0NlM0NuREtSTzZwenhvUnF4TkV0MFRHTTNhc3hadkVxQzhydzFzWmg1R041RFJBMzdDOHFkYTZneGVaT1o2TV9PVjZGdDlnZnBBUERDRTlJZG1oUEhhRzhvR2ktaDNwaDEwczFVR2R6RmpaTFNFTFA0eGRhaFIzQ1dDVkZPWDBrdjBrcUJLdlZOd1FrckVmZjg?oc=5",
-   "date": "Fri, 27 Nov 2026 21:17:43 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40, SBF 120 : la France en crise, la Bourse en fête - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWV94NmtZUEdLbnpDaXpNb2VQcUJEd0dzamFlLVM5aWJyWTdvamJvb1VjalZVcDVWZUVURkR6SjNKUE9VSVg4OUx1UEIxT3VuX3ZDM29KUk9sVGFDTHdZQTBfYW1EcXRaUDJUdFRLMVFnYXFVREJtRS04OGZzakZ3aU1yQjdlVDJYWURTSUdsVXllTm9JQUE?oc=5",
-   "date": "Sat, 28 Nov 2026 08:13:00 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Retour au vert pour le Cac 40 dans un marché toujours très volatil - Investir Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNTJVcnhTT0RxdHFoVmxIYTRYU1otdzQ1UmlDcmRGSUhzdHVpSEk0QkxMY3Vyam5CSzliajNhazlnVnFxU1ZVLUZwenpaZVFXS3hhb2dFazJjTzZkZndZZVpWMTJNR0w2VzVqMFNPRXpJYjU5N0xvb1g1RnkycXRoeXd3cXJzeTVRWlpuWG1YQkVZZi12czlHZHZIRmUwWjhiVTJZWjA2NXhKWHhMQUk5VkF6QkhtbXpSR0Q2MUxDQ0NZeElFTVFRZlZUdm9JZ3NBaUpj?oc=5",
-   "date": "Fri, 27 Nov 2026 17:35:09 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
+ ]
 }
