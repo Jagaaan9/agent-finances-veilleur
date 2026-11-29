@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T17:00:35.314573+00:00",
+ "mis_a_jour": "2026-11-29T17:10:35.273366+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54945.7,
+   "prix": 54900.78,
    "devise": "EUR",
-   "jour_pct": 1.24,
-   "mois_pct": -21.07,
-   "volume": 88.08969156,
+   "jour_pct": 1.16,
+   "mois_pct": -21.13,
+   "volume": 88.41368025,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3385,14 +3399,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Get set for a Santa Claus rally in Sensex, Nifty this week - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTJ5eHk5OUtrTzlEMENLMG5BVGdTUC02Mk04cGZKSlctRzBQQVdWT0pzb3RvZkRTclVabG5vMWR0QmdJellJTHZpdkpmN3JxVEhuNmhaaXNSajlMYUl4SGplRzZkd1RGSXhQS21IUjNFeGFSdmhxU2ZfYndsTUFKUElGY3VVRzgxTlRkaDc0NXh4OE5DWmR0SWx4dnNXd29rUzZDZ2NEMU7SAa4BQVVfeXFMTlNFTnNQRGFldzlPTUttSmRxNXhadjdITnhBWWNXcW5IY29oRjVVMjJRcUtDUjlNTmVFMEZ0eHNVNV9JbldLaWYzMkppLW1ncFJORlh4NlNkX3NqWkhlUmZucEJqX2UxOUFRX3phenoydlE4YzlOQXZNZHAyYThPeXBUVDMzMmJQQ1RuMnByZVJBbnh1N0hoNVo2anVQb2RCSzNIVlhOaEpFZmFqRW1R?oc=5",
+   "date": "Sun, 29 Nov 2026 16:28:26 GMT",
+   "vu_le": "2026-11-29T17:10:35.273366+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Survivors mourn victims of deadly 2025 Hong Kong tower fire - Malaysia Sun",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZG9DaEhFVC1zTzB3MzRWdFFfdkJacFppeU9yZTZhUlpHcGkyMVk3THkxZEZyRWN6VF83MVF6MnhVWVh6bmRCS0NZMkhDZUpkVXNjRUhkd0hFLVVZUzZaYVc4eTJTTnBKUHdfUExEQjdkRWk2UVhrVFVHWmNqNXJublBwQV9ib1psb2VkR19VMjRQUHU4aGpJTkhNVllZNk5DSE40?oc=5",
+   "date": "Sat, 28 Nov 2026 18:07:00 GMT",
+   "vu_le": "2026-11-29T17:10:35.273366+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "SpaceX IPO Ignites Space Stocks, Which Stock Is Most Worth Investing In? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMGczeW11ZEpmWTFjejJ2VjdHM1FGdzNnZUY1WWh1NThJd0NVTnB0dnRGUVVwUUJFcW1TSU5xM3ZiR2JCWGhXbHdXdlBGYmNhTVRLb1BjR21fVVQwNVFsaThKQndGVTlvU3hFZ2N2bVlNTEk3N0NGeG5iVm9JWnhQN2treTdKaTAwclpJZ3lUb1JrUVpKdUhHNG9PU1BKRkY3dUtuSi1aRmE4R2NDckswYVJGZEQ0R0JHQXRSNUlkMTZjZw?oc=5",
+   "date": "Sat, 28 Nov 2026 22:13:43 GMT",
+   "vu_le": "2026-11-29T17:10:35.273366+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 29, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEpnanE4bmNaSFo5d3BOLTl6Tno4VWJDdzAtZ3BRWHdKZk9aNXNFRFZhMXpCYmpIQjJxU3JtREdHVnRCTnQtYVh0QWd5dWF6VkpsMVpMY3RrNVdxWXF4bzY2aUdJcmhRR0ZyUkZfMy1SOHpTMVVIbEwzTHpJVzFYM1Nsa0txVnFxU25nT3hzR3RRSzlxZTdkWldEcmUtcjdwRC1hOGF3MktWNEJJdGc?oc=5",
+   "date": "Sun, 29 Nov 2026 17:08:02 GMT",
+   "vu_le": "2026-11-29T17:10:35.273366+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "World Liberty Crypto Token Crashes 50% In Fresh Blow to Trump Venture - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVTU1NjM2c0RSWG44X2ZNNU0xaDVHZVZPWW9WNFUzNW03cU1nVzE1eWtDMG1xVHdwcW9ua25MeEp2SWo0bm5nSHFhMTIxTmUyaTFkelZORHFLSXNWempOTnB6azJySXo4VkY4N3R5VmpyNHBRNjYwRk5WWnF6UVptLUJzclRmWkx4NExUOFBwc3NMc0VqSkxReWh3M001ZE1JZDFhQWt2Zm03SF9CVjFTZ0xLU1hLc3c?oc=5",
+   "date": "Sun, 29 Nov 2026 17:09:04 GMT",
+   "vu_le": "2026-11-29T17:10:35.273366+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November - Decrypt",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajNmVElVS2VZSFF2R3RDeE9wTmJJSWc3UzEtV2gycFVIeU1aNE5YdFZXdmFSYzF6RU84ZHBzdEZMUnU4SG9yVF83TWdtRUE1ZXpSM3hCb3Q2RG9JYW5pVW9FZFpzOFRhS3BYUF8tUEZyMUREWVcxV3htb3JMNGZfM0tQdUU?oc=5",
+   "date": "Sun, 29 Nov 2026 17:01:02 GMT",
+   "vu_le": "2026-11-29T17:10:35.273366+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Binance Adds Hong Kong Stocks & ETFs Dec 1 - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcVVFR1Y1RnJzLWVCdW5YOFVsLTFBM3o5eFBOWGxiRU01OU1GV05qZkppZ1BrcHpZV045T0NIYkR1UUNRanhfZTI0UnlwcXkySEpuY1dsSlBZdXJuRkRxbTh6VlB2WVVDeWczODJWWkwyZEJOeWIzcGxLSVZtZE5sTTJDY2dpQzNCS0puVEdRTzYtUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 16:57:15 GMT",
+   "vu_le": "2026-11-29T17:10:35.273366+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Closes at $91.88 as Musk Says Anthropic May Want More SpaceX Compute - Around Prague",
@@ -6404,55 +6453,6 @@
    "titre": "Graphique interactif du cours des capital-actions SPI Energy Co., Ltd. (SPIEQ) - Yahoo Finance France",
    "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VcTNWS0Z0ZjhjUTJtT2NDa0dXNXBoRUFsZTlDQlFCRTdKQV9KcWpjTDFOQXpac2tTNVpZaTJoVnNHbWU1dnJLSWQyVGp0STR4Szh5M1lTTlp2X3M?oc=5",
    "date": "Sun, 29 Nov 2026 02:23:50 GMT",
-   "vu_le": "2026-11-29T05:40:36.819905+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique interactif du cours des capital-actions (JX05V.NX) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hZ3NZSHlwRHJYYVc5ZmRxUmxFT0JvYnQ4VnJxSzV3M0ZidE42ZWo3dElmSG45TVVXZFNQRjhET0FWNERWVFZSMlRxd3FhNDliaU1IRUR6Nmc0YUtKc05V?oc=5",
-   "date": "Sat, 28 Nov 2026 22:02:38 GMT",
-   "vu_le": "2026-11-29T05:40:36.819905+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic migre son API en Rust et annonce 70% de CPU en moins - Brief IA",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjg4d3U5eTF4NlB5UUF4QjFKQ0E0bjQyZlZFRjI5M0VfZDJmVnlULTRWM1BJWXd3cVhYakVBQkJ2bkNyME1aZ3ZGQmxnU2FaQVJqRV9GSVNBOEpSWDJzMTUtUTFLNFVDMTFvSkZreGUwS3ZzMHhsb0ZYQUxsWlVjTmFOME1wNk1PRDhpR2dLd2s4NVM5WmJF?oc=5",
-   "date": "Sat, 28 Nov 2026 23:05:10 GMT",
-   "vu_le": "2026-11-29T05:40:36.819905+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "What are AI chips, and what's so special about Nvidia's? - PBS",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZHdNZHc1d1JRR0NZZkJCMUpnT3ZyWi1rM1VlRjZqUFFHRm4tX3lsdHZscmkxZllvWl9uSUFwNGdIY3ZoX2lpaGt1OXBGeHpIMV9ucUlZdUJKVTdjOFNXT1dEcGh3QjR1c2xSQUVuOUo1b0QxZWdXMTBqMlg5MnZ6UWlMTzZVOWdqbXZvbFlHbDBZYjTSAZgBQVVfeXFMUF93MkNfY1JrVjZ2aFRlbTJFellpSGV1NHNESGVZS0NEcWRjbmlJNGVBSFBBRVR5MGgwd1Nub3BuNDBqMWwycklYOFJ2dm0tLVlzRnZHaUdNUFNEQmFXa256YmIxTHlZZ2FRWHUtTWlfeXBYMnJZV1NkbVh4UUFxQ1FxVWQ0UkNEQzRyUE02UXFIbU5EcWVNd1A?oc=5",
-   "date": "Sat, 28 Nov 2026 21:27:08 GMT",
-   "vu_le": "2026-11-29T05:40:36.819905+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Microsoft (MSFT) Surged 8% After Earnings - Azure Hit 43%, Copilot 30M Seats, Capex Steady - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaF9pM0tpSHRxU3cyUjR3cng0bElLN09DQlR0QmJLZkptZ3FSUDQwZG9BR3lCdGtyckdjenRQYjR3V2pFdFZsSjJ5aldIM1RiTXFDZjlzTy1XckdramlEZ0pSSmpNdG1jbktESU9JR25wVWQycHNWVnIxY183blRURzU2Q0l0SHlwcXRQNW9xdmcwRkJWWFlzeVBNVUpIcFYyVWVWQWxUc0lWTVpGVE5LejExUjJfcUVBT0NMel96ckpyWDVuSUdXX0FpLUlmekhRTi1YSUpB?oc=5",
-   "date": "Sat, 28 Nov 2026 17:25:51 GMT",
-   "vu_le": "2026-11-29T05:40:36.819905+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Elkem (OB:ELK) Stock May Be Undervalued On Its Earnings Outlook - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmlrUXJlSUduWGdGcVBjMlZSN2VBcWkwc3NVdjZsUkgtbU9naTJLVVdJRkZpS2ljMkV5M1Z2WjBiaXRUeXFxXzJ2bVpvZ0YtaFZSUUlGMUozQ20yRzA5QjJIZ1hQR0lrVEFzOEJDWmhXY3NlWVcxTzBoTzVaYzlaZTJoRFpoQWEwaVAxallEdjc?oc=5",
-   "date": "Sat, 28 Nov 2026 20:11:36 GMT",
-   "vu_le": "2026-11-29T05:40:36.819905+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "FPIs make record ₹1.54 trillion investment in Indian equities in Nov - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcEY1WDdSU21ia2cyTkpZVE1JSnVxS3p0aHY1Yl9VYlR1OHdpckdqOWI2V0F6NmhVSGlqUVRrZHdWWUh2Sm5lOWtlQm4wdXUwZkV4LS1sUk5zWGtmQ1ZIak1wYXBJNGVMODVlWnhZR25FaWh0LUtRM2xVWUh2WHN3eXRZUTFEMHZSTDQ0UE1OUGxLMkZsN3pUdGRIQWN4blU2b3IwcDFXZlpOb3FPd3ZnZ09GM1JLTGhIWVhubGFpN1AzSFpoak1DNnpYZnE1Y2fSAdQBQVVfeXFMTnBvbmFsTXhYUXBGaHdDcVI0STN6Z1RqR20xYnF5RzNUcEgwMmx3bG1IMDV0Q1ZqNjVZNmdQcEVVMEdwRWswcEtpSm1Rcl9LRGR5Nzg2UHViOTY1QVZHbzVaTW5FZUxyZy1hYVBvalNVYmNBeGlXdk5oSlBQYUQycXFRMGZwTUJjTmMzUzFLMHZWZnY2aTRpTUN4Wk55VnRLeHo4TGllb1o1V3dvZWZyZ2t0ZEJvTGg1NVlqam80OFhBY3ZTS05RZnJTcDFQUV8zblhnZjY?oc=5",
-   "date": "Sun, 29 Nov 2026 05:24:28 GMT",
-   "vu_le": "2026-11-29T05:40:36.819905+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Palantir Technologies stock price - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMklubE9vUUhYTFI2N2ZMZDVDMUxCdUFJbkt4RWxfb2dZYllUbFlaTmZ4OWFvLXptU1pja3dXb3JCeGFEWENEUmo3WEs1MGUtTC1YSWxRRE5vX2F1cnh5WktDbTNQR3BSRHMtLUNFbkkwcDFJSjhnQUIyU1FMVWVkaVpDSC1GQV92eGlXNEJqaVNrTW9QLWMtdFB0dkFsWUVzX29QUXFxVkhzSGtpRy1peHJ2OXFSRTB4?oc=5",
-   "date": "Sun, 29 Nov 2026 05:25:12 GMT",
    "vu_le": "2026-11-29T05:40:36.819905+00:00"
   }
  ],
