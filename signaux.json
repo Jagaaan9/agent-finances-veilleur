@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T19:00:36.051739+00:00",
+ "mis_a_jour": "2026-11-29T19:10:36.294243+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55409.07,
+   "prix": 55433.82,
    "devise": "EUR",
-   "jour_pct": 2.1,
-   "mois_pct": -20.4,
-   "volume": 113.37869775,
+   "jour_pct": 2.14,
+   "mois_pct": -20.37,
+   "volume": 113.56280638,
    "volume_relatif": 0.55,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3385,20 +3385,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500 and Dow Jones Bounced Back After a Steep Selloff: Can the Gains Hold? - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFRQTHBwcG1RMHQwd0VtTWd3bFJEZHlYTmNsVXFrTWlaQWkwNW82ZjZ1S080RGhUYXlzN2tnemluNm9WTEJnaXhya0NtS2psVnVNQUNXa3NNM25acDEtLWh5NjVyRE1TLTFNRm0wMEJlem15NlAtMVhwVHNjeW1sVktOd1RPdy1EQzZEbVZWTTNma09UOHV4eDhYQmxCc2FaczN0b3VENTNIbmdqTmEwOGtRYlptM2Y0NjBn?oc=5",
+   "date": "Sun, 29 Nov 2026 19:00:06 GMT",
+   "vu_le": "2026-11-29T19:10:36.294243+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "ASX set to rise as AI trade comes alive on Wall Street - SMH.com.au",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGJDaml1OWtrZXFCUUhHaXFudkNuQU1HNUlXMVhqNTFWZ1FsblJQSUh5bXMzQXQ0SlFQR25UZmx2eF9ybDU0S2sxbllEZ0NNYlV1YmhUMFFwWmt5SFNLZV9aTF8wT2haNnl5dXJIbldTRGl1bmhfMzQzMnVtd1hWNWltTFplbmtNdWlKa1R1TmZ5U0NTeDk4d2w0ZGplcnd5ZktSTV84X0xhUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 18:18:39 GMT",
+   "vu_le": "2026-11-29T19:10:36.294243+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Binance Opens 7,000 U.S. Stocks and ETFs to Stablecoin Buyers, Adds Hong Kong Listings for Dec. 1 - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95VVB1Snh3aU9FTkNvZ3lMc2RJazFJOUxlY3VoNTdvTmRDUHluVElnMlJQR2x2bkhKdG11eFdPQzd3RUU2SE9oQW5sa0ZrZFVGeE82dTFuRjlBNnltTWJYSjhtWnFKVVJoOTNfbU5wd0dDRWpWSHc?oc=5",
+   "date": "Sun, 29 Nov 2026 06:05:00 GMT",
+   "vu_le": "2026-11-29T19:10:36.294243+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Imperial Brands Stock Climbs as Altria and Japan Tobacco Circles Converge on a December Deadline - ad-hoc-news.de",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRWxLWUpseUJ4T3VuZmxkVkpaeVJHMWZleEJ4SUUzNXdweGlQVFZiQmxnV1liU19QbkZRbk93eGw2aXExZm9wN2J0anFtX01wVkI1SzVXM0hYZDRnOVBsanNYS0NIWXNhckdaaWZSX1ctWkptc29vY2hGVVJYd1prbG9zLUVUU0pMNmF1NDkyU0w2MWZUU3Jubk5HZjVPRnJXWVdOVG1aOV9GQUQ0RjZhS295amlyUHA3Nzk2LVZRY2hEVHRKb1lsTTZyRnZ3S2ZucUZGd1dqZVl5RW10UnJsUWs2bU5zTHlVbll0d0FHWWFsSFlNRV9reHNaS2s?oc=5",
+   "date": "Sun, 29 Nov 2026 16:43:42 GMT",
+   "vu_le": "2026-11-29T19:10:36.294243+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Cousins Properties (CUZ) Stock May Be 33% Undervalued On Cash Flow - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTC05bE91cmlqQzBYUlBTbndyN2I3UUpsNWlwZWhtbnUxbG5Pal9qYmFrSGJ1MHE1X1N3a3lIVFNuTmxYX0ZXS2xwNFdWa2FablBWTHQzeGtVLU13VlVITXhJd3BNOHlWSU83OUNDN21seS1fc29qNUpwZHN5WDJpWnVXLVFVM0pKSXpMOU1Na09LWk1jc2pRWUcyaDJGUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 16:05:28 GMT",
+   "vu_le": "2026-11-29T19:10:36.294243+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 29, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVUtNOGtjaE5KV0d0YkJNVEhkR3dDNDJPOGVXZVBrYmQtOVExT1JJZjduUlhmRllPajhtN083VzI2TU1OQno5ZU5DXzEzaGhERFpGMnVtSTVaTjlPZVI4aU1KemZJaGZNanA2aWhITmhjdUdHaHlVM3kzSDR0OVlKaV9uMThxekd5ZGU2VWVCUS1YRm1rTmp2aC1Vc1draS1JSVZLS0hFOEFQdjRWSmc?oc=5",
+   "date": "Sun, 29 Nov 2026 19:04:45 GMT",
+   "vu_le": "2026-11-29T19:10:36.294243+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Prediction: This Will Be Anthropic Stock's Price in 1 Year - The Globe and Mail",
@@ -6412,48 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQ2NiNTJpb0szalFXY01DTERPWi1ic0tDdm9EbENKdkpkN2FVejBOZmJxOVVfNWVUa2lYZlZ5SUQxaGJNckZLMmxMcDN6clNidVRVMmUtbTJ5YmtQUWdleTIxSFFiS1E3N1dMMUlVYURROGlYb1p2YTRDSnJHTkR6bW5GR0U3RG1lSzQtQnZZMGZrekVpcnd1eUxHc1pma3U0TlRpc3EwSFZmaEgzNm9xcUw3MzNnUTBGYVpReHE1THBoMThkYTdTMXNnc3BON1JvaUdNT1RPVFhVOG80TWd2TVNQQ012YTdqalpYODVTTFZnOVE2eGlTX3Fqa3pLM0thT1RCUFZRUUdsd9IBjwJBVV95cUxPSzlUT2p0RV9CSElta0NjbElWdWozcFJiOW5NVm5MZFhjSGxkNlRBM0VMcklOY2ZUTlJCNHR0NjMxc3l3Zk5scExSQmo4T3lBR29nSkxVcmp4eHlMYjhnSmUxMW5BeHVPYkFRdTJCWjluUVBUMDlTd0wxRG5Mc2M0SmNOeGVxYXpEWU5ZaVRNNEw2MHBncExxYWl5Z3liS2R1R2F6WnE1SkdGcGpuUktRaVNWUlAwQl9udlV3ZzlMaEFFZlpkNlRDUWRVXzQ0d0tIeGsyWkxCYkZKX1dwYlpUV1Q4S0hFTE8zbE1EV2Z3QWhDU1c5cUIyc1A5V2pKNnNBOHYwcUNFTTV2TzN4Nnpv?oc=5",
    "date": "Sun, 29 Nov 2026 07:15:21 GMT",
    "vu_le": "2026-11-29T07:40:36.160120+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem - Malaysia Sun",
-   "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQmhUSWNNUXZXeHdOTFRzb3dYN1pQcTlFdzBmOEE4bS0zMmZoeW11QW45S2xrbnByY200Y3kxSHh5Z0dpMG50N1dYeXl4SENkb25EcmRWV0dNaUxRSl82b1Q5dXZNLWdfUy11Yl9oSU16d0ozNUZZZlJjSHVhelN6c0d5b2NYM0JfbVBqX1RObkN1UWhwdnlXWm1qVXRFNmN5ZlFGVWxhWTdBdFotMzJxM3RZa1dNN1hhQTBZOWFiRmoyVkk1cFIyWEdKVWczS3VpSUdINXVtWUxvdEs1OVhZd2xsak4wbzEwM29CbWVlSHJsUmlDSEl6VHNPbzU3cDYyMXNfWVJsdkk2VlIwclZNN3E3RWw3N0huUmlvMUt3?oc=5",
-   "date": "Sun, 29 Nov 2026 01:30:00 GMT",
-   "vu_le": "2026-11-29T07:40:36.160120+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India stands as world's most vibrant capital market after US: Jefferies - India's News.Net",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX21FZm5ORFJScFJBMlZJY19xbzl4X1drVWhnM2Z0eXNlaHNCMzNEZGJpS19Ja2dCYS1qNThsXzlVNFdya2cwWEN0ckx1Y3lka2tWbHRtY05CUmhXYVktc2c1MmpKS01SLVBwUWFTWGtDTWdXcGx0NThaTTRLaGJOM1RRT2xrbmV4M201QUEzTUtkX0hmcm1McTVQZEpEUTlGc0duX1JXYnUyUDFmUWNz?oc=5",
-   "date": "Sun, 29 Nov 2026 06:45:37 GMT",
-   "vu_le": "2026-11-29T07:40:36.160120+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Cosmos (ATOM) Drops 3.9% Amid Broad Crypto Risk Off - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KazRtVHB6cXFSNVFYbUJCVF85TjBQRG55Y3J6ZUd4blBBbzRoRUItTllPV25ud0hYNmlLSWE5V2kxbXdzNUR1R1pIX3BqaHRqT21EWmpLcUQ3VTNiQ3pXcXdEd0dLeUxBOWlUSXF2VFg?oc=5",
-   "date": "Sun, 29 Nov 2026 07:04:00 GMT",
-   "vu_le": "2026-11-29T07:40:36.160120+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India markets rebound in November; domestic growth drivers key to 2027 rally: HSBC - bfsi.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckNHeldBLXk0dmhoT0MtRUZJdlM0b3JjUDFyOEt3YzVyTmtUWEZOZUZHdlhsUWQxaGgwcmNPWkRnNE1LNEZYRjNZcGVWaXBqa2tySklpZEV4QldBWjNUOFdyX0lmLXRZRWM4WXRiTWF6QVpnUEdvNUs5dXNFLVlOQTBFaXdpellsZlNsZm1qeXRJUjZFZDA1cGhMa1ZBOG1HVGZQV0w2Z3pQTmJVZnJfRjNiOWxadXZBWU0wSzdzUnJtVW10QWxLTmk0djE0dkQ0cHM0cTlxZlnSAd4BQVVfeXFMT1FKeTJ5QUE5eDdJVllOYzMtMzJrNWtDVDBUaVc4dzZHMjd5QkwwOGFBYXJfZ29hc3hOLWVfLVdfNndQRm1tMWt0NFp1bFIySWNzalFCTmtqaVc2ZDBZRG03SmdsczlmR1puT0tMSmZoQXF1bXJ1VVJlSXAwaUpudnNkMnBjd3VSM0dHVkZWWHh4Yk81NU0xMTNwSDdxa0NreXFkWXRVVVJ6T1lZUkxvYnM0V1Q5ZUY4UDY1aXM5ZlF6aGthYVNQei0xMHpYSWFDTFU2cXRsRWtZRDlxVUhB?oc=5",
-   "date": "Sat, 28 Nov 2026 10:30:00 GMT",
-   "vu_le": "2026-11-29T07:30:37.144269+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India stands as world’s most vibrant capital market after US: Jefferies - BusinessLine",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX0pwVzdDQjlUem00V0pIdndvdFFUXzZnTS05NXNqMUUtUWJJZHQxZXpLYms1YlZ4b1Jtd2l6eGg0djlyb09vYjdLOXJxZ0w3aml6RWJIdTAxVFFuS0NEejlZUzgycHEzWU4zYUJlTEtIYm9DeHIzdW51QlNKQ092aGZXdXhwMjcxQUlvNHdjeHZ1MkUtelBlbVJUVUNTeGphdW1WVDBuN2NwdkxHaUs5MXZwNmZVZEViZzVTclJxWXV4akp5SDlja3lmdDBFUDTSAdYBQVVfeXFMUGpXVjVpSlN3QnhIcWJLZklWbFN4TnRldU9Jb2FwblhZRm9kV19MMHJQYzZGcFF6eXdkeHhxRTNPR2ttLThqVG5OckJkVWUyQW83dEFFUTdYSzFMRFctRDY0ak53Y2NtOHlhNzFSZXIxSmt1T2MwYnlTeGRYcXRjdVBsNE1jX1FRZDR1VVJlOVZsZF9uV0VZbldRajMyQThNY3VNTXNBR21BR3k4Sy1GN2JYSUJRYXozSm1WcE9lT0h3b19GNnNxLTAwV1VYNTRzU0hDa1dDUQ?oc=5",
-   "date": "Sun, 29 Nov 2026 07:03:50 GMT",
-   "vu_le": "2026-11-29T07:30:37.144269+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Plans to List on Nov. 19: Historical Data Shows Buying on First Day Is Not a Good Decision, With Average 60-Trading-Day Return of -6% - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQc1I5aDM1NEZBVkwyb1AzZ2hKUWp1RGJ2Vk12Vkx0cWF4U3ZxX0pIV1dCTlhqVy1mUU9DSUpaSVFfMjhmZTVBb05qV2ZyZ1lBUG9wajJhSzN0cW5OdXRSOXFkeU94VVZ0NmRHM2VvZF9zVmVRWUNGM3Y2TnFRd2EzOEVqWTVhZGcxSXJycWtlOURYYk0tZVBjSFlxd0VRclV6eUtNTnNfVmlaYlJqMXIwMVZDbUFTNVF3QkdFY3FvQ0lldUJTYmJZTkU0Q2lUYnlNVGdsbkU4VV8zUkFySGRmWGxYWnVZcG4xamc?oc=5",
-   "date": "Sat, 28 Nov 2026 19:06:01 GMT",
-   "vu_le": "2026-11-29T07:20:41.598963+00:00"
   }
  ],
  "erreurs": []
