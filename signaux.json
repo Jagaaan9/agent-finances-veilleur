@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T12:20:35.776418+00:00",
+ "mis_a_jour": "2026-11-29T12:30:36.937279+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53930.57,
+   "prix": 53898.93,
    "devise": "EUR",
-   "jour_pct": -0.63,
-   "mois_pct": -22.53,
-   "volume": 57.93449491,
+   "jour_pct": -0.69,
+   "mois_pct": -22.57,
+   "volume": 58.05349682,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3393,6 +3379,20 @@
     "mois_pct": -12.26,
     "volume": 692191,
     "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Binance Widens Stock Trading in Push Into Traditional Finance - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMU9aa0Rhcy1MNjZkMVdORzYyUGNvYjNZT0NtRHc0UkowVG1ZRUNULUxZTS1PbFFJS1diN2JaV3M0UHBBb2hWRkZ5VTVfZUc3blhZM042eEhhVHNrMzJld2dDem9yZUdZQ1ZJdkJDVGFtLXc2WUFLRDVuazRpZ3NHV2E0YTZyX05ycnJwbllIdDJlRl9jaEJ5LUNZUkZObDQ?oc=5",
+   "date": "Sun, 29 Nov 2026 04:10:00 GMT",
+   "vu_le": "2026-11-29T12:30:36.937279+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Foreign investors return to FAR bonds, invest ₹9,535 crore in November - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNTFWX2NLSGtnS1BUb1Jldk5Cek9VNVB2b1lDdjBZd0tsckt4TTFMSkc0dmIzdnVxdWtUSkFPbDhmck1CaWxFV3VVb3g5bDloWjVoRkxJNTBzUnh0MnZuYUl0RGVuY1NxTmVtRTJMcjFnZXp3RUdYUDVJSkk1b0ppZFpaQTdkTzczaGQ4dURTZEl6Z3NzTXI4dTdVc0pBbUdGaTRqRFQ4Z2Y4M1k5X2trMS1VdTdPa0V5MXp4cW9yYXdyX0F2bU1LbWYydTFZN2RB0gHWAUFVX3lxTE9pSEhqa2FQUERSMnhhQjk4Sk5zZ1g3QzJicDRlTzc5ajR2Zzk0alZrVjFMOFRoTUNhLTZMcHR2VE12SHpkSDAydG9IVDlMMFNRdlpCTUNfLVUxZVFhMGhRZEhldmJ4UHY5ZGVYYVpFbDF3MmJpMlhSRXhiVmM1ZEZDOTdObV9lMFNRUlRnTDJkZ3pocHlVU2JaZW5mS3lob3Q3SWxRcjNibHpBV3JhLUE4dDlKZGhYUE91eFJMQTZvanhwU0pqRndwSFkwT05Pa0pqM3Zrbmc?oc=5",
+   "date": "Sun, 29 Nov 2026 12:19:35 GMT",
+   "vu_le": "2026-11-29T12:30:36.937279+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "The AI trade is faltering. Analysts like these stocks that don't depend on the technology - CNBC",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlY0QmtsdG9RMGVlV0VFS041c1Y3NUtOSTJrZ1hvNTA5VmVtWmtaZ2JSenVfNUhBQ3A2R093T3lyR3ROZkRRcEZmMGlMZ0tEdWw0dTBhVHFzVVBueTJnNmRTeEo5WWttd05LV0lBc2diN3FvMjMybGJuaTJJdXJkU2tn?oc=5",
+   "date": "Sun, 29 Nov 2026 12:22:40 GMT",
+   "vu_le": "2026-11-29T12:30:36.937279+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Nov 29, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV2tNWFJLVlpSdENhX0JGWFhfbUhfeE5qWmFFeTZXcGdxMWY4OWc3QmxOS3RNRmRfYjJ5dy05RnZwT001bVJVVzJ3UXVkR3gtcnFlaS1STjg0U3dCX0NGc0l5cDg3dVkwNmFicGN0MVNyOG1VYUNnSHhYTFZhaEpJQ3Rkek83dEVQRDZVOElYUWYzYlR3T2c4RU9VbWJkSHByNFlsODROSnNWTWsxNDhz?oc=5",
+   "date": "Sun, 29 Nov 2026 05:02:32 GMT",
+   "vu_le": "2026-11-29T12:30:36.937279+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Taux de change USD aujourd'hui 29 novembre: Continue d'être élevé - Laodong.vn",
@@ -6425,34 +6453,6 @@
    "titre": "Chinese enterprises carve lab-grown diamonds into cultural icons - Xinhua",
    "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvZzhLRGFCWm4xS0pTemc4cnFBUFVIYmVhMnQxRk1pck81QmljZ3llam50TmhmeHhVeEJ5LWtUdEFFRUF1VnZyblF5UmI3NVRCQnhRUk4tYkJwdW1aekQwN3p0ZWtFQWNDaHItaWM2R2ZXQ3k3WklzcGRzRzY?oc=5",
    "date": "Sat, 28 Nov 2026 11:01:15 GMT",
-   "vu_le": "2026-11-29T01:20:34.956472+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Deloitte China Chair Jiang Ying: Shenzhen companies account for 93.5% of R&D spending, and the \"Shenzhen Cycle\" is reshaping China's manufacturing competitiveness - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zVl9pMnFlOWhOT1oyVDA5M0xLbm5vbDFxRE5wQWsyTlBHeFViazQxLUg4RGhNTVlBcUhjNElKdmE1RE5KUGQyZlFxUUY5ZGtCSW9rMENMVC1LT3VDWnNtTm1xbVpKQWZlX282TkNaaXBLVkdyMWc?oc=5",
-   "date": "Sat, 28 Nov 2026 03:39:10 GMT",
-   "vu_le": "2026-11-29T01:20:34.956472+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China's Rockchip posts six straight limit-ups after holiday, edge-AI leader's market cap nears 90 billion yuan - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YbHRLYlBWSEtLWDN0SGQ0cF9oa2pHT3ZtcnI1Q09Mc3pMRHUxQmhSSWl2Qlc4Y0VjYnRWTnczNFoyek9WaWNFTkdUOEd3WWNRc2dOQlJsZjFnV0M1VXRRQWJpTlU3Q2RhZ1VkM0dsZE1sMC1mbEE?oc=5",
-   "date": "Sun, 29 Nov 2026 00:35:00 GMT",
-   "vu_le": "2026-11-29T01:20:34.956472+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Abercrombie Stock Climbs on Strong Third Quarter - Wisevoter",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU0FiOVh3QlVBYlR3Tkg3Y0lmSWE1bVNSOUg1RDAzNHNBUnZfQU1qb3NvdHJwQmJNYVk4Uzc2Z085ZUNpMnNieGNvVXpfdFRuaS0wLUpOb3VPczR0WVNpTGtxSzZnSFVsd05ZQzl4UDNpM05iOEI3RUdHNWVPNktTbGtUdzRzaVV0eUFkNXJWelE4ZzZ3UzdWWg?oc=5",
-   "date": "Sat, 28 Nov 2026 14:43:16 GMT",
-   "vu_le": "2026-11-29T01:20:34.956472+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "AIA Group (SEHK:1299) Stock May Be 46% Undervalued On Returns - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmltalYzNmFKV2ZUdkxqSDVhOUhUaXFmQjFfZGVjQ1BDOWZJdkdZUllWT0hIMkNkWEhqUjVTSDIxMi1rbWRlLUp0WFo5eGN4S3NRMUsyeFRTYjZBQXBvVjREUEx5QzFvUzhrWUxLRmJTOVR6emt6NGVRY1NyU0Z4WUFZRlJlNWJwYmFTNkx5alRGc3FE?oc=5",
-   "date": "Sun, 29 Nov 2026 00:19:00 GMT",
    "vu_le": "2026-11-29T01:20:34.956472+00:00"
   }
  ],
