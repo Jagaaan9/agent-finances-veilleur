@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T12:10:36.971037+00:00",
+ "mis_a_jour": "2026-11-29T12:20:35.776418+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54087.15,
+   "prix": 53930.57,
    "devise": "EUR",
-   "jour_pct": -0.34,
-   "mois_pct": -22.3,
-   "volume": 57.87224266,
+   "jour_pct": -0.63,
+   "mois_pct": -22.53,
+   "volume": 57.93449491,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3385,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change USD aujourd'hui 29 novembre: Continue d'être élevé - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWF9pd0pzUHByV3l1bGxFaE0wR05RTjJxWlpsZjJWNzFwUnc4VnM3bXR5RldLcHBHUF8xNG9VWGpYQVRmcWJoMzc3amdiNENuSmFZa2RsOFFuMVY3c1NVRVc0ZndLNFhQRzBoSFlPb1dCSElHUGxNVUk2dmtuYnZlQS16UjJnOEd4VFE?oc=5",
+   "date": "Sun, 29 Nov 2026 03:25:14 GMT",
+   "vu_le": "2026-11-29T12:20:35.776418+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Foreigners in Shenzhen: the outsiders inside China’s hyper-modern city - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNODJIbEpTdzVDYlpvWENBMWFrWjVYWW1LSFRMMTQ0OTZ5T3ZLNW00SW9VVnlpbTUwYnZfeGRqeWluTGdkN3VCanQ4NVpZZ1dZcjZxYU0yWWlpV0FtODI1OE5rOEpXdFh3QjA2R1NvSGxIOWFkS1Z0UHZGU3pxcnNEYXZRa0p4TDljTGxKOWtudzJKYktYN05fdm54eGUtT0RmbG80SzJVdWpsUDhQQVQ1dnFJRS1mRzlNbmfSAboBQVVfeXFMTTgySGxKU3c1Q2Jab1hDQTFha1o1WFltS0hUTDE0NDk2eU92SzVtNElvVVZ5aW01MGJ2X3hkanlpbkxnZDd1Qmp0ODVaWWdXWXI2cWFNMllpaVdBbTgyNThOazhKV3RYd0IwNkdTb0hsSDlhZEtWdFB2RlN6cXJzRGF2UWtKeEw5Y0xsSjlrbncySmJLWDdOX3ZueHhlLU9EZmxvNEsyVXVqbFA4UEFUNXZxSUUtZkc5TW5n?oc=5",
+   "date": "Sun, 29 Nov 2026 11:00:16 GMT",
+   "vu_le": "2026-11-29T12:20:35.776418+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 29, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0RUYlhGWWxSUjlnUUE0OWpGeXZaNmN0TXZfVHo5OVhSdzdidHdfZ2s2NDdOUDBPSmI0ekRjVFJiMzdua19Tak9WLXdMUDczZloydC1CWjlVNElMQkZ0a0Fjb1ktZlkwOWRCeXo2NmJhQ0ZtSG9oYlBMZU0wOHhEbUNMcVFiZG0yTTVTSnpDZVpuNU0xNlZ1WkJaZUdDS3VUdEc0bFBzSC1CLWlvOXc?oc=5",
+   "date": "Sun, 29 Nov 2026 12:10:23 GMT",
+   "vu_le": "2026-11-29T12:20:35.776418+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "JPMorgan's Bitcoin Plans, Trump's Memecoin Gala and XRP Recovery Hopes: Top Crypto Stories of the Week - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTEFCTk9Bdnc4aFp0dFNUVGg5VDdqQTVINDZfME1RMy1kY2tXc2VWY0huREl2Mkk1b3Z5dmdNckJWSVRDbGhQUURlenBXZmtOY3ZUVHZpNHJ3RTVuY3JWUkdXS3F1YTF2cXVGVURTVU1aUHFZaUJjT3daOTdJajBBMjZWZ1d1OHozMkp6ajlrX0NKX3FVWF9zQ21nVldLcEFhQVZjOWY1SG4xLUNr?oc=5",
+   "date": "Sun, 29 Nov 2026 12:15:17 GMT",
+   "vu_le": "2026-11-29T12:20:35.776418+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Tether Russian Investor Stake: Vitaly Bezrodnykh - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQXzFlZ01QS0lYc2M2b3ptY3pxWmsySV9PSmdUYWh2YzlmQnFJblR4WmFaMWxwSHdpX1dzR2RBclpEUHRYRzUyWkpzbXhyR016YklycEF5Nm1HTXNiblZMOWstOHRmeDZWQzBjQnZuQndzRDBFc2dGdnV2a2pwVXFlcTdfTkVoQl9reWdtdlpna2M4eE5ueVlqWVVNY0V1VlZIUVRFeGJ5UWxZZ0V0cFp1SE9GTQ?oc=5",
+   "date": "Sun, 29 Nov 2026 12:10:14 GMT",
+   "vu_le": "2026-11-29T12:20:35.776418+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk - TIKR.com",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSmltalYzNmFKV2ZUdkxqSDVhOUhUaXFmQjFfZGVjQ1BDOWZJdkdZUllWT0hIMkNkWEhqUjVTSDIxMi1rbWRlLUp0WFo5eGN4S3NRMUsyeFRTYjZBQXBvVjREUEx5QzFvUzhrWUxLRmJTOVR6emt6NGVRY1NyU0Z4WUFZRlJlNWJwYmFTNkx5alRGc3FE?oc=5",
    "date": "Sun, 29 Nov 2026 00:19:00 GMT",
    "vu_le": "2026-11-29T01:20:34.956472+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Wasatch Emerging India Fund Q3 2026 Commentary (WAINX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObzZmSWVrdGExSXhKczlwdE1yTzVpakFoSUlLVUZSY3NWQXZSNl9lanJaWDQtdGIxMThyVlpuMEh4aHA4TDM5c2dlbUppajdyRk5wOTZfUG9xXzJCTWVISnRVQ2hGVnBnS0k1LTNKeEZvQ0pJY2FJQ25mUEhNMDhmdXNlYjBIM09WNl96MVdka0Q1WkN3dEpHQmhqemd5RUQydDh3aXV5TkRGZw?oc=5",
-   "date": "Sun, 29 Nov 2026 01:05:00 GMT",
-   "vu_le": "2026-11-29T01:20:34.956472+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Money Pours Into U.S. Stocks Despite AI Tech Selloff... Household Stock Holdings Hit Record High - 아시아경제",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GVzFYVFk2VnBTa2Q4Mm0wYjVPOEZvdVdlcEJQOFpocllLajhTdy1vSmtyQnNRbzhWVkI4RDB0MlVuazI0T2NwNG1YdVNyNjV2V2VhX2F6aGpLWGI5UEdCSG9fdWU?oc=5",
-   "date": "Sun, 29 Nov 2026 00:31:28 GMT",
-   "vu_le": "2026-11-29T01:10:37.611909+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "NIO Soars 16% in a Week as Chinese Stocks Rally Off the Lows. Now the Margin Has to Hold - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTXRkSEdfenpDbF9vVndmWUdydmJsWDBhclZuYk1KV3l3NjhNOXcxY1FDcWJnR0dTM3hVZHJlVXI3Y21abWFfWkoyLXljSzhVR3hzZy1HZkdJUUdzQzNNaXRQeHNQYW5JcFZNTk9nWFhWZHptZzRFV2hxRDFtUXVkUVVGb0JhNFJrRE05Yk0tcWt3S3V5ZjZkOVJORGpybFpkRk5xQ0JHTVl2Rjd6XzhQYi16bDFiU3MwR2p0WmdPQ1BuYTQ?oc=5",
-   "date": "Sat, 28 Nov 2026 23:47:48 GMT",
-   "vu_le": "2026-11-29T01:10:37.611909+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Barrick Mining And 2 Canadian Undervalued Stocks - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVRNZ2pkZzctR0pucHNhcDEwTFh1MGc0NkNzc0hSNFV1Vnl4aE1TczhtVUhnX3d0ZERKcDVZUks2QnRFaExYLXZoWm95b3lzT1VoM202UXVPOUhjV3pvcTBtVU1oaG9PVGdfcl84WGxhVGpmQ2E0YUM1S29nYVJxUmhCb2JXSkF0aW93MXI2c0FKRVd0LVZzSXc1R19TVEl6SV9Tcw?oc=5",
-   "date": "Sat, 28 Nov 2026 23:08:37 GMT",
-   "vu_le": "2026-11-29T01:10:37.611909+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "SpareBank 1 Østlandet (OB:SPOL) Stock Still Looks Like A Bargain On Its 99% Run - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0tTVTQ1eTRsZ2Q4Y1hnS2N4Q195MzNQOEJMSmhvUUxVWDV5YzNCbjlDRlB0U1V1OTJyVnhJRkVwZThJOEJQNE50Wm5nMElQOEViMlB5aldwM0ZjN0JOb19UanhreU9JQ0NXdXMweXdkbVV2bmFGVXgta0tBOU5pZUpmd2diUVplWWhXMU5wRmhUaDJWTFFmXw?oc=5",
-   "date": "Sun, 29 Nov 2026 00:19:00 GMT",
-   "vu_le": "2026-11-29T01:10:37.611909+00:00"
   }
  ],
  "erreurs": []
