@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T22:40:36.030589+00:00",
+ "mis_a_jour": "2026-11-29T22:50:35.090251+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.09352,
+   "prix": 1.0934,
    "devise": "USD",
-   "jour_pct": 0.02,
-   "mois_pct": -2.18,
-   "volume": 1755,
+   "jour_pct": 0.01,
+   "mois_pct": -2.2,
+   "volume": 2305,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54273.13,
+   "prix": 54176.76,
    "devise": "EUR",
-   "jour_pct": 0.0,
-   "mois_pct": -22.03,
-   "volume": 129.66714598,
+   "jour_pct": -0.17,
+   "mois_pct": -22.17,
+   "volume": 129.88444188,
    "volume_relatif": 0.63,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,30 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3399,30 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L'introduction en bourse d'Entegris a permis de vendre des actions à 11 $ ; 1 000 $ valent désormais 12 000 $. - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY3VCZFZNVEJmMjRsQzVxR1pXVzVRQ0loRVZFakJWdkVQM2hzRlJWTk1zeXhweDBsSUo2Vm1Sak1PQm5STWZEdDBWRC1vZTlNS1A2bmpvTE92Zlo0QUNoRkpsMHNHRmo4Vkw1NHd5RHljaUlobXZveTlnNTNrcWRuTUlDaUMyTmppTHRpbnR0dmZrZXFGSWE3cmluTWtYZkFXYWFMTmFidVBkZGptSnF6dURrN1ZYTzctdkNvS3VfWHNkUzRIdHp1em9aZzBkWVg2SDRxbjFxWkIzUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 18:23:11 GMT",
+   "vu_le": "2026-11-29T22:50:35.090251+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian Morning Briefing: Tech Stocks Jump as AI Worries Take a Back Seat - 富途牛牛",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTkp1TWVrQlpra29ESnp2VWxNdWhtdGdVaWVlRmExM3hmVEZCakZCbUl6algxb2k4TWl3dEd4RGZ5SFVSZUJEQ3lGZktkaWkyQUxrcWUzS2xRUmNISlo3SGJVNDd3VGROZDFJaVhiVGwtSHFob0ExNlluWEhmOVl1dWZYX2FscWtnZjM3b3dmM2RuMDEwVWVzZjhLcEhGRHZ5SVlR?oc=5",
+   "date": "Sun, 29 Nov 2026 21:30:00 GMT",
+   "vu_le": "2026-11-29T22:50:35.090251+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "GOP, Trump on course to clash over chip export controls - The Hill",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Q18xTkRldklLNG02RnlEMElsMU5jeElici1hX1d2enc2cjJZVDdXUjEwWUV2N3Bwb3hhcDdqcHJIN01NbldINEh2eW5yczdRakRUeFJFaUNCbmJ2ZGhsNDU0Vm1DNVRXRUllLXFsREdJX2h0OUZGQWk5WW8?oc=5",
+   "date": "Sun, 29 Nov 2026 11:00:00 GMT",
+   "vu_le": "2026-11-29T22:50:35.090251+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Uncertainty is certain, crises aren’t - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNy02WkJjMHBOdDRUakRUUmVKOEdrOG9nZktHYWdJYkJjcDNheVRuTWtjSHVSY1ptOEpSYlJuWHdxNTB0cGZ1MkQ4VkxETXg5MTFFa2hFRGR3NDVYempudlBqVHZKUjZua1BKUHVXaVJfbTd6bUR3R3pHZERUb1pmREFheUd0ZFh4cHBJVWxn0gGUAUFVX3lxTFBTSF93bFEwMWpwU1l6TXdqWXpzelpIWmZJaVVMUlIwd005c1B0S3lQeGJ3Yno4bFdqZGY0TE9zZS1JVE9HVVJybGRSYTk1NnlOeWxaYmJPWUFMUFlwZ0d1MHV5RGFNd19KbV9hMG1aRlBuR1lRSHhITnQ3eGdJbkEwWTNPRTVNcDBzQ2ZaTVNwZnk0QzM?oc=5",
+   "date": "Sun, 29 Nov 2026 17:22:21 GMT",
+   "vu_le": "2026-11-29T22:50:35.090251+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Nov 29, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3Exc09KQTBIOEs1bUc5eFhTR2dlWWdMOUR1bEo1dVo5OXVtN3k2QUU0ZmVQSnVkbEx2WXlVQzhkUGhuRUpJb1F5RWVEN0tJMXN0SHphbThVVHJZdlM2cDdyMWkzamxHc2d3N2Z6QkRrejZ3eFp4YmxmbU1fajFXRTcwcVpqMm5IaUZ4T3d3WlItcjhFRW1DR0k4V0QwUjVPSE5vTldVS2sxQ2VLSFlRZDM4Zmw?oc=5",
+   "date": "Sun, 29 Nov 2026 18:00:00 GMT",
+   "vu_le": "2026-11-29T22:50:35.090251+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap - Bloomberg.com",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWJHenlWdHZEVlZmZENnNHBlNzhNQVkyR1hKUXBpbW9Za1MtdmxFSGMzTEpiMG9WclN2cEZZRUFJVDgwRzU0QmJhak85dlJEMlhXZVFOQ1V5VWxoR1JIYmQ2S1pnMm9mV3Y0TUhreEhGLWs1ZzkxVmJieTJvVGpxeXpLT3RVOEZZQkdmNVVBcllJaFVOY1FiT010MA?oc=5",
    "date": "Sun, 29 Nov 2026 09:04:51 GMT",
    "vu_le": "2026-11-29T11:00:43.118391+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Analysis: Is Confidence Still Struggling to Return? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQUs3MnFSM1dabFNpcW1fVG9Ob2U2UWs2THpHTG9iVWpHeDlyY3JJaEh3bVNQNmh0b0Q0aHpMUGxPdnl2emdfNFFiR1pCbGd6ZUlkbTBlYTZ5VTUtWU5SS2lfdXhYT3hyMmtWVjhpQm9iODM0eE1xMDNaWWlzcUQ1MlpqMnIzSDljSml0dEx1NlZrRmItSkQ1RkI2YlVNX0pLZDlYYUVSeUVvVDRQZWfSAa4BQVVfeXFMTkFLNzJxUjNXWmxTaXFtX1RvTm9lNlFrNkx6R0xvYlVqR3g5cmNySWhId21TUDZodG9ENGh6TFBsT3Z5dnpnXzRRYkdaQmxnemVJZG0wZWE2eVU1LVlOUktpX3V4WE94cjJrVlY4aUJvYjgzNHhNcTAzWllpc3FENTJaajJyM0g5Y0ppdHRMdTZWa0ZiLUpENUZCNmJVTV9KS2Q5WGFFUnlFb1Q0UGVn?oc=5",
-   "date": "Sun, 29 Nov 2026 09:35:14 GMT",
-   "vu_le": "2026-11-29T11:00:43.118391+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Indian Stock Markets Extend Winning Streak to Seven Sessions as Sensex Surges 1,718 Points - INDIA New England News",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHJDT0hWamk1V0lZRGpKUzBNZmtlZlpKYnc3MlNyU0FGUk5FWXpYTVBoRjluUGN2dTJQdVhDMnR2enFDZUFCU2lHNnVOREdWV3JaOEdfY19CMG81Qm81SkIyeHVsbktMUDNrSGEzR1g3cXpYV0tEdGNWZmxoMklkYUN0REhQNEQyUFJ0NmV5MF84cUNDa1lGR0ZwSmpVSlo4VUUybjJYMzZSclBSZlltX0hvQ0pEd2NRWWc?oc=5",
-   "date": "Sun, 29 Nov 2026 09:13:03 GMT",
-   "vu_le": "2026-11-29T10:50:36.512276+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Paul Chan urges closer ties with UK, Netherlands amid innovation push - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmRmU05QSDU2akJrZ3djTGpzUU85R3dnUmFIYnFyZEpmYzJGejFjb05SZ0RoczREOHhFYVhYYVduZUNhM3FBTUlMYWVINFRyQjRtX2JNRmJlN0RaRmtuTWw5V1dFTldlRkZZazFZQlhxeVoxTkR4cGRiOE1HUGFnYnE2dkQ0UktVdll4UndZbGE2akZKT3RsUzF3dmN0Mnc4cE4yQi1xbXVoV19lcDJITDNCUDJpVE5EcE5jZGhFZlRRbVY5eHBldkVGS3pocnVyLVRLLdIB1AFBVV95cUxPRFZaVGR3WmtuNHplLU1lMHJhTEJVd0Z3M3MwVkZ4bnRiTEd0N0E1SmZ6V1lKT3FFQk9meTg3cHpZa2hEaTRxTHhuYlVHSUdvV1J5N1BXVlExZGgwQWNpRnZnS2hWNzRfMF94R09PdHEzVG1TQXNzOG9qdUNhZS12UG8zNUx5ZlpVXzRKYnE0bGVnYlBGX0VpWjlSVWtxQjZoeVAwMUk4UG1SeXNlUUUxWllqemZYMnZ1eWJGdDBPRGRxN2dlRGhFSmF2MFZoQ19mSmk5Sw?oc=5",
-   "date": "Sun, 29 Nov 2026 09:20:12 GMT",
-   "vu_le": "2026-11-29T10:50:36.512276+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AMD Aims to Challenge Nvidia's AI Dominance by 2027, Analyst Says - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BX2NCdW5QR0tpX2pZeUp5Zi1IM0lxRFhzamZ2Y1ZvSTlBbEtPOTlFWUNjeld3WDdtbWN1ZHVGSGpZVE90R2F6dHNKZTBydDUxZFFfMUxaeUpUb20tVTk1TmN4TFdIck9VWlpNZENqeFd0cmFVMWc?oc=5",
-   "date": "Sun, 29 Nov 2026 08:05:00 GMT",
-   "vu_le": "2026-11-29T10:50:36.512276+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "(P3RW03.MI) latest stock news and headlines - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SZVhJM3FJV1NLNkdoQ1hmMk9HS2JZMkhuRkFTM0xxWGZqYXJZX0piYl9oaEItTjdJZF8zLXFWeDBlRE9WaHNtN1pXckhCcHZXYl9ZYVN3YmJxbUJfZTFn?oc=5",
-   "date": "Sun, 29 Nov 2026 07:07:55 GMT",
-   "vu_le": "2026-11-29T10:50:36.512276+00:00"
   }
  ],
  "erreurs": []
