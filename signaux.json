@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T21:40:35.212513+00:00",
+ "mis_a_jour": "2026-11-29T21:50:36.471545+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54268.56,
+   "prix": 54301.2,
    "devise": "EUR",
-   "jour_pct": -0.0,
-   "mois_pct": -22.04,
-   "volume": 123.3720051,
+   "jour_pct": 0.06,
+   "mois_pct": -21.99,
+   "volume": 124.65501969,
    "volume_relatif": 0.6,
    "capitalisation": null,
    "per": null,
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3399,6 +3399,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites NVDA SHROPENH (O5WBH) - Certificat | DE000GN804M8 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGVZRV94TndQZ2dtWVFfLW9fYW4yb2FYTmxndkRXaUZLOTFkRDhiZ3ZrZV9HOTZSc1VvQXp0Q3F4Z05BX2hibWl0dFNUc25GMDZpQmh5VER4Unl4YThQUFFBM25qbnhVVVpvRXdsMXFmRWsyLWdxMk9BcnpWZTRnVEZzTzB4czZ0aDZsb3A5VG1INE1qNXJVZDduTHB4cGZsZkExSFQyQWEwazFOSWp5YzNB?oc=5",
+   "date": "Sun, 29 Nov 2026 21:01:01 GMT",
+   "vu_le": "2026-11-29T21:50:36.471545+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le coup de pouce de Christine Lagarde à la France - Le Temps",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT3p4R2k3SW15YjZpb1g2ekdZVHVlMTFuZHhKcmJld20wT01IUmktc0lidTZDWmR1ck5LQm0zS3J4YkZiTmd0dXhSakVjbnhiUU03bVdTUE5aODBNVVdqS0ZzTk1JR0VhNlZrdkNTRTkzMUZOeGYzTTI2Qy1ZbjktMGFPM3dSRmV5VW5xWmx6YjZGdw?oc=5",
+   "date": "Sun, 29 Nov 2026 20:51:18 GMT",
+   "vu_le": "2026-11-29T21:50:36.471545+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "US Floats Tighter Chip Curbs Ahead of Testimony From Nvidia’s Huang - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlhqaUJnZndNRG1SaUFjdVRhTEgyU2ZZampZZEU2Smc1RkIxMnVwQk4xRGJsMEhZck54VWtjOXR1VEdwZGp1MlpJbHlnTi1PUTh3NmVHZkFxeG0yaEhfaWtNX0xrdF9KZlpqS00xMXJYVUUyU0lyREpRcGo4ZGhCTi1COXhTZVVFWURTaUtTSEFKZmlfYUc4Q2Q4UDNadzV0bU84TWktc1h5NG1TZkoyRkpTT2xnd3VNQ0Q4anJR?oc=5",
+   "date": "Sun, 29 Nov 2026 21:36:45 GMT",
+   "vu_le": "2026-11-29T21:50:36.471545+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump says China should not get access to Nvidia’s Blackwell AI chips - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aYWk4WHVfMGVKSzFaZm95RUduYi1fNnNNRi1CV0VfaXZPVW9QUGk5RXItUS12UmEyUjV0MWwtWHBxWjItVVh6cU5xWGdtT29zNkMzeXEtYnFmT2FKTVN1c09teUVoaFk5SVAzNXNfZmdXcFE?oc=5",
+   "date": "Sun, 29 Nov 2026 21:42:58 GMT",
+   "vu_le": "2026-11-29T21:50:36.471545+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Foreign Portfolio Investors Set Record ₹1.54 Lakh Crore Inflow - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdzVCYllia1BzSzJKQWxMWDU2bVRNRDVyR25idFRBd0cxbGl5RkFPWmFEcVFjSUVYLUdmWWlKdzFUcFhIMVhxS0kwYmlaVS1iR0NLMUg2Z0dOR2lCTkpEU1h5QkZuUEJIakNHNnh6QlJQVjljeU4yWXhkQ2ZEclZTcmtQUE9OOFppUGRBc2haQTdOeThaVVBOYkFrYXhtejg0bElVSnpJMEVINTg?oc=5",
+   "date": "Sun, 29 Nov 2026 21:45:41 GMT",
+   "vu_le": "2026-11-29T21:50:36.471545+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Defense Contract Wins Could Be A Game Changer For Lockheed Martin (LMT) - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcG5wZTZvZXEwUmwtMEkweVNxaHN6cEl3a0paajJzVVJRRVJUZE5USVNyZzhDRE02WVRiSk0yUUltVk1KQVljVWFOU0NPYXFRdFlLeGRzeTIxelZpLWhSS1NRdEJaYlV1ejB3clVoWDlGaV9lM2Y3NGVQcVN2ZFZta3d5NC1mQnVianhrUkhQNUF0NS0wcEhYVTBvQ0puVC1lZnNDQy1IMWVQRHlPWUh4TTFyZFp6aFl4enVuMkQyVzZWdEh0SDg5NXNKSk9uSkM3c3dsd042QdIB1wFBVV95cUxOcG5wZTZvZXEwUmwtMEkweVNxaHN6cEl3a0paajJzVVJRRVJUZE5USVNyZzhDRE02WVRiSk0yUUltVk1KQVljVWFOU0NPYXFRdFlLeGRzeTIxelZpLWhSS1NRdEJaYlV1ejB3clVoWDlGaV9lM2Y3NGVQcVN2ZFZta3d5NC1mQnVianhrUkhQNUF0NS0wcEhYVTBvQ0puVC1lZnNDQy1IMWVQRHlPWUh4TTFyZFp6aFl4enVuMkQyVzZWdEh0SDg5NXNKSk9uSkM3c3dsd042QQ?oc=5",
+   "date": "Sun, 29 Nov 2026 20:07:45 GMT",
+   "vu_le": "2026-11-29T21:50:36.471545+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "World liberty’s WLFI token plunges over 50% amid Binance dispute - The American Bazaar",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ0o5MVFETm16SW9WYmVOVnVlb291RGFaMS02S19yRXhod2U4Q21KVENac1ZXX3NfVl95dGxQYS1ibEFEWUl6X1VYV0EzZ3Q5UldOSFhvRWNzc0R0cEdIdXBmWDZlbTZMSWZwckxpNk9xVEFWZmZEY3FuUlVyenNqWVBTZEZRZF9HR0JnX01QY0RKckJoQWxvekM1THVTWGM?oc=5",
+   "date": "Sun, 29 Nov 2026 21:43:57 GMT",
+   "vu_le": "2026-11-29T21:50:36.471545+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "actualites BESI 196BOC0127B (ETW0B) - Certificat | NLBNPNL3UOU5 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
@@ -6405,55 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGxWYjJnNk42c3F3MnhKNHIxYVNoblh2VktlV0UyallVWW1QLU1oVkJpQ0wzNDlheTRZcy1NYnU0T3Y4V2ZObEdLMlNEdndGVnZGTmg1bGw1cHQyWjJMWUoyd1l4VkdPSXY1QTZkX3JmSGdFeHBWMHV6d3JqdFh5TzJ1SXZwMUQwczZIb1Z6cHFGU2swM1pMQ2Q4TmlpM2RUZlNtN0pR?oc=5",
    "date": "Sat, 28 Nov 2026 16:07:00 GMT",
    "vu_le": "2026-11-29T10:00:35.641677+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Lei Jun's Alma Mater Wuhan University Spinoff Queues for IPO: A Milestone for China's Tech Education Incubator - eu.36kr.com",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TMkl3dVcwZGliYlVxLWlfSzJEMDhTTHN3N05uRGpaVXJKU19fQ0g2UUxiQ284YkJEeW1vcFZWTHg3WmZUOG1qZlJZZktTdzNhdUk0?oc=5",
-   "date": "Sun, 29 Nov 2026 03:50:51 GMT",
-   "vu_le": "2026-11-29T10:00:35.641677+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Amazon Agrees to Acquire Decart AI Technology in Deal Reportedly Valued at $7.5 Billion - Latin Times",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2Z6MmZxRjlzNk5FM2NQeUtHTGxYZ2wtaks1VnRBM1YybWZkY2h3RGtMTU5WV1U4UVVucmRVeFIwZmsxcW5pVHlCTnVRRFlMa0lCUnhrazd2b251UWFFMHhCU21CdnF3OHpVYUhBWVhkWG8yQWJBQnpRbzF6MTgtVXhGTQ?oc=5",
-   "date": "Sat, 28 Nov 2026 21:29:16 GMT",
-   "vu_le": "2026-11-29T10:00:35.641677+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Datadog Q2 2026: Revenue Up 36% and Guidance Raised, but the Stock Fell 17% - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUg4UHhnRHN2eEFtaE5hOU80SDc3Z3drREYxWVhCV3lXdTE1dlk1cjlCbjh2SDF2Tm14bHVyemZxZVdsS3h4akxHNmJ1eS1PejltaFVEdE5wSkIxYlJKaGlBUURwRFl5SG5VOGpMSmxOOGFMei1ZbkN5SlRFZTI5djRIWVNQalc3dWdScmVjV0lpSXF2em04VGxUaTNSNmFoN01OSHZoRmFiU21vaG9ydHh5clY?oc=5",
-   "date": "Sat, 28 Nov 2026 20:59:37 GMT",
-   "vu_le": "2026-11-29T10:00:35.641677+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "ScanX - Stock Screener & Market Research Platform Built for India - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE1Ma2JqczJwN00yaEpoM2hGdzN6VjJkdmEzcWxxVTlQTWZjWUVDUjhrZGxvaDFUaEk?oc=5",
-   "date": "Sun, 29 Nov 2026 03:27:18 GMT",
-   "vu_le": "2026-11-29T10:00:35.641677+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Nov 28, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYzZlNlpGNjh3UDlmX3pTUUtDRVdVWUxGWk5zeHlVU2lWbnJ0LTB1d1VyTjMxZFhZM09lZlA1UGplQ1VYZ3BVUHhydDRzU2RiVmxndjI4OVVKNmh3SVlPNGJGbDFnSHpJWmpDa3NROURfSU5uTFh3cHVIVnhvV3BWaEUycjZjMFl3cGctVWQ3dDNVMTRsd0Z6Sm9UTERkLVd0VGJrRjNBYk5vajVpN04zcXFSN3A?oc=5",
-   "date": "Sun, 29 Nov 2026 00:03:22 GMT",
-   "vu_le": "2026-11-29T10:00:35.641677+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Tesla aims for a 30% stock rally by 2027, drive... - Pluang",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWjVsUHRxWHdWTkFVdERqSVhwaTNlaXhkOGVneWV3RHF4TVh2NkZaQVp6MFl3SE1PZzVmWEdVU3MtMjV3MXF6RWVweFF3dUQ3c3NCbUQwdmUxT1dOT2V4NVluZVJjbExJTk9QV1dET1BybXNDeENkOEkxZC1VbUFldHZHRVl3WDBvMEE?oc=5",
-   "date": "Sat, 28 Nov 2026 17:45:45 GMT",
-   "vu_le": "2026-11-29T09:50:38.577575+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese silk to make global mark again in the AI era - China Daily",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jWUlqNHlkN1NrZW9ZaUlwVm9UWFd1ckIwMU94b1E2RlV3VDZ3aXNYY3B5RmZ6dzhQM0picHdkZGpqNTdHNk5jT0pLSE5LbFlIR0RWZHl4UFFfeHEteWpCNzNOOU1ldkxGSWpXMnhwNnUzLV8zcmtwS01NeUlmdw?oc=5",
-   "date": "Sun, 29 Nov 2026 09:22:08 GMT",
-   "vu_le": "2026-11-29T09:50:38.577575+00:00"
   }
  ],
  "erreurs": []
