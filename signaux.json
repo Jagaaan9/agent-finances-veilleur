@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T03:30:40.570766+00:00",
+ "mis_a_jour": "2026-11-29T03:40:36.283947+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54244.6,
+   "prix": 54167.12,
    "devise": "EUR",
-   "jour_pct": -0.05,
-   "mois_pct": -22.08,
-   "volume": 7.54998332,
+   "jour_pct": -0.19,
+   "mois_pct": -22.19,
+   "volume": 7.55107957,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Gavin Baker Got “Much Better Versions” of His Claude Code Builds From Grok Bot. Warning for Anthropic - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZExoWTVIUXM0R013dlctOHFCVUx5dEZrd2FKX3V3cVVmcHZnZ2pTXzBsd3MwQWNaWUxhbTRkaV9Jc3oyQlJoeDNucHFfRU9RdmNYZVhlREJGdUpORmstTDM4bml6QmxUWmpWMTA2U2dXejBTaVd2cmdKSDlXMjB0LWgzOEdmVlNLVVJBckJUNGJrTmNzZEFuUXNqWWlEVG5DaXQxZkZpRktaNldURE5YT2daU3l6LTUxdTJMSkN3S0RnQQ?oc=5",
+   "date": "Sat, 28 Nov 2026 13:55:04 GMT",
+   "vu_le": "2026-11-29T03:40:36.283947+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
+   "date": "Sun, 29 Nov 2026 02:47:56 GMT",
+   "vu_le": "2026-11-29T03:40:36.283947+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ERAMET Cours Action ERA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haVF6Z2RiVmxSd2lPVWdrVXF5bHk2WWFYakk2T183U3EyUUZiMkFuU0ZqUzRRZk45Wkg2VVFJWkx1NmtBOFhZeV9jRHJyeGEwTVE?oc=5",
+   "date": "Sat, 28 Nov 2026 23:03:06 GMT",
+   "vu_le": "2026-11-29T03:40:36.283947+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Online Sales Boost China Billionaire’s Down Apparel Maker Bosideng - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHNWVWNmajQwUUxCZjdtUWVpeEh1ZEJnOG5lNzRDal9FOGtFSVh1X2pWclN0VVl0Y19LeVBuX2dFZjNKcDh2SEpfcy1vUkx1NWZtMW91SDk2UUd4WmlVT3hkLXBPVVRTRUREUzFUNjRuYTNGV1JpUG80OUplNEpUTl91NnFvcEEwWkJZc1QtZDZUVldnTWI0Z09LeDRDeGthbVA1b1lZT3JUa0lxZnNvbUNhZXBTemhBYmdFTGhLNA?oc=5",
+   "date": "Sun, 29 Nov 2026 01:32:17 GMT",
+   "vu_le": "2026-11-29T03:40:36.283947+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "S&P 500 forecast: SPX struggles for direction ahead of PPI data - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQk1Sakx3Tmk4eVpLZFdRVUhSbnA1eTBfRW93d2dXQVJBa21RNmJhNlFtLXVwVWloc2hMOEFTeEFCSnJXaFdEdVJhSlpCUnphdDE5ZVlVNC1kQkMwQmtRc0FITDVVUG9qV2R0dnQ4YXB4WURUR1piTFZTUk91U19DN1BacExEQV9TUmUyRzN3Q3hLVGhZczFyNnZuRWhVVFd3WTdwV1N0NFVka09KSmFFVw?oc=5",
+   "date": "Sat, 28 Nov 2026 11:33:44 GMT",
+   "vu_le": "2026-11-29T03:40:36.283947+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Everyone Loves Robots, but Wall Street Is Still Throwing Darts at the Valuation Board - The Dark Side Of The Boom",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTFTU0Q2azY0RFdXUFdkVVAyQjVRdzlYMXZPQmFNUExsSTlfLUFmaWtyODVoeE1oRzdmUWtsLXZnQjZhQ3AweFBEMWtVZXRQVFNWV1ZUcTVPWUJxbDRRejJSUHZNSEN2eWpaVUtsY3VIc3dfUWY1eUtpZlB6endtQUwxc01yYWYw?oc=5",
+   "date": "Sat, 28 Nov 2026 16:59:29 GMT",
+   "vu_le": "2026-11-29T03:40:36.283947+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong tightens cybersecurity measures amid rise in AI-driven attacks - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaW85R2thTDJ3LUJKZ0tDa1RoYTk2UGQ3Z1ZQUEI0eGRzZHZUUXlpM01vLTBWaklOaU5tTjFTZ0hmeU8ta25VaS1jbGllZHlQaWVCeVJMaTFwdFg2WDlYZDNvUnEzT1M1eURsM21MOUVBUGhFWm81c3lzRzdYMTRKUV95WmpIVjFuU21EMWlHMmdJVzdKV2Yzakgwb0M1akI3?oc=5",
+   "date": "Sat, 28 Nov 2026 10:19:31 GMT",
+   "vu_le": "2026-11-29T03:40:36.283947+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFVwY2hVU0UzZFJ3ZUdnZnpVYTV3bk5iVFZpNW1CTHBpR0xKS0trbTl6VjhCQkhSTzVIa2FrTUNJYzZybFBlUFV2NjEtZWFkbW5BbzFybmpoX1E2YWlwelNuQ0JXbW5iNG9tY0dvM3Y5NjNEN203czF4WmhxRVhqb19xc1U4dkIweWMwOWF2YVowYnBfcDl3THdoWUhhT01GZ1N4alp4NzZMenJRMVM5OUpyOUU?oc=5",
+   "date": "Sat, 28 Nov 2026 09:38:43 GMT",
+   "vu_le": "2026-11-29T03:40:36.283947+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "KCAC.U SEC Filings, Jul-Sep 2026 - Kensington Capital Acquisition Corp. VI Filing Archive - Stock Titan",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fc2ZCWEdJRXBOV2k5ZkgzUWNuME1Gc3lZZFNUSG9ya1dIdl9QaFFhT0JVZWpIbTRDaUREc3JuLUR3c2NiaHBPaHZEV0E3ajJiUHVoTmlfVmNtNWZxdW1JSjZoV0UyUTB4?oc=5",
+   "date": "Sun, 29 Nov 2026 02:08:07 GMT",
+   "vu_le": "2026-11-29T03:40:36.283947+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Applied Aerospace & Defense, Inc. (AADX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DZVo1d3Y1Zi1MUjdVNWlEajJPNzRPNUZ2WEFSczNyREtVVFhZblZKTFJDZkJPaExhOVBxR2gwblo1UnUxbWZYTEZqVlpmV3dYdlE?oc=5",
+   "date": "Sat, 28 Nov 2026 10:39:34 GMT",
+   "vu_le": "2026-11-29T03:40:36.283947+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Nasdaq Futures Lead Wall Street Rebound After Nvidia’s Blowout Forecast, Anthropic IPO Looms: SLS, NKE, MU In Focus - Stocktwits",
@@ -6384,80 +6454,7 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjBzbndRdlBjWUtlVVh4TjhWNi1FVWIwVElYVGY4aGFxcnY4M0Z5Nl9aMzJtd0g5b2F4V1gtY0JMWkRRRVRPV1praTFiMU9OdDViSlNkQ0wyV3hQQ0t0M1ZFWUIwOG1ad1NSOGV3M2h6aDU4UGZlREItaGpkbTBXTDBUcTg3UUxNMDZlU0dWa0tRZw?oc=5",
    "date": "Sat, 28 Nov 2026 11:10:24 GMT",
    "vu_le": "2026-11-28T16:40:40.006421+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "TF1 Cours Action TFI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10WnByb0Nka2lHcWUzQTdMRWNZd3pydDhyUmIyV2pzOUtrY1VuTlJHVGdBaEhzT2VEMF9seWtFbklYUGdjSmRuR1g4RHFyLWUxQWc?oc=5",
-   "date": "Sat, 28 Nov 2026 10:57:01 GMT",
-   "vu_le": "2026-11-28T16:30:35.987047+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Wall Street : le S&P 500 peut-il rebondir de 45 % après sa correction ? - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeVUtZWFidVVJdHlKaW0xNTNNdkxDTHhGdGktMWwwZUlxRHQwU01qdkQtME5pOFJOSHExX1BlMy15aHc5TmNaWFB6ZTlRVHY0Zl9GcE82UHZKN1gxNG5Sc1pycDRjV0VpUEtTbmUzSVFOUWZ3OG80X2hwM3NKd2hIM011aFllY1I2NG1VRmV5ZERhUnRMamZvRXdtczRpT1lmQ2xoZzN1VC1aLUFjWmtHRzJFX0cyQVUtNTJBSg?oc=5",
-   "date": "Fri, 27 Nov 2026 17:10:00 GMT",
-   "vu_le": "2026-11-28T16:30:35.987047+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Indonesia answers US AI chip export rules with three-part plan - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObWhWVDUyZk9KRnJjVUR1VG02RlcwaXRfOVBGM3phdGpTWERpcFRSZDBIQ2RxVTQzWUk3NXFHRkktd3hEanNncGVTYjRuYy0tdGp0ZjMtYW1ORnVhdHRLY3V4aEduT0ZQV3Z0WVFhUlNYM3dWNDdvOHFZdDJ1RmdfbnRfdHdMcDVrMHZINTRQVE1GMVU?oc=5",
-   "date": "Sat, 28 Nov 2026 12:01:53 GMT",
-   "vu_le": "2026-11-28T16:30:35.987047+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Albany International (AIN) Stock Could Be 28% Undervalued On Cash Flow - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU29OcENqb3VHSDdJeW1UaFdrbTAzTjhTanpLZFAxQTlHOElnc21ZM1JqR0JRcjVsWTBLVjJvUDdwUkhwbm1xMXlTSzYwbGdYWmpCcG1mMVRnZGREWkJpTmRTSjVqaXZYeFlvREpSakN4QzVnUWRUT2RMWDNQSWJPWkhVVTNQTU1OcXVHM3ppdlBiN3VmLWxjYmJXOXlHT0NOMHRN?oc=5",
-   "date": "Sat, 28 Nov 2026 14:06:50 GMT",
-   "vu_le": "2026-11-28T16:30:35.987047+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQdl9ETlBhS2xzRkNxMjhrb2NfQ0JieUkzTXBaLVd2eTBiX2hjb1dyMm1mUE56a1dHV0tQODEzeEFnU0ZiT0tGTHZLWVVHaW8zbGF0VFQ4M19xTnVacUdUUUN5bkQ2QUY4TU1wUjZSd3NLT0ZxbEZNMjZfN2pUZHJuOWNVdGNWY3RMaXFTclYxM2c3WDB4Q1p1ZmY3d3Q2dXkwRUlxOHFOUUs0emhCOTJoM2N1Y0YzUVRtYTFoSFdfUFRwVklEVWxLRnZxV0c0eGt6cGJxanh3TGNQYkIwdUdlSHdZTWZCQmhMZndCbm9QY3Nwc0xoNU9aNlVva3ZkaWtGOEdRbg?oc=5",
-   "date": "Sat, 28 Nov 2026 16:09:18 GMT",
-   "vu_le": "2026-11-28T16:30:35.987047+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bad News for Anthropic: OpenAI Nearly Matches Claude Opus 5.5 at “Under a Fifth of the Cost,” per SemiAnalysis - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN3ItUGhjbV9nMHBmc19OdEpfVy1PVHJRWjh0dlFuSEFZMmZyM0Q5eFY1NS1QUjZVaUozcXJNc3NlNzhWTm5pYUstcGg2YS1tbkU0QnEtWXktRlcxUzE0MTBEUzR2WVRWWmlWa0tGYWljc2JGWU9FYkltNUVQT21iR0RTZUlSUTZGNzFIaGhWZTB0eHVYU0ppQkxOeUc1eDZCRUx3dEgxaTl0RFA0S3kwVm9hZmw4UmJNR3N5enhuaHI5NnpRS2R5NnFiY3NYTnJ3TGc?oc=5",
-   "date": "Sat, 28 Nov 2026 12:24:58 GMT",
-   "vu_le": "2026-11-28T16:20:35.408307+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Review: Stocks Rebound in Holiday Week as AI Trade Revives - NTD News",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVd2WWpqbk5HQ2JkeE9pX3FtTW9hNDhFT1pwYU9KWThsUnhiZ29MZm5rbEhzcGV5QVJmY2VwUE1DM1RHZUszeUM2UXlSS05OTks3RmZSVzhNTXlTR2duQ2J6MWlWRVhkaVpobzJPUDFRWTY0RnYzUm9FY2RlWU1oZ25pSUZ1aEwxd1RoWFBwbnNCZXk4SE9qNko5aU1lUDFfRG9ybA?oc=5",
-   "date": "Sat, 28 Nov 2026 15:50:28 GMT",
-   "vu_le": "2026-11-28T16:20:35.408307+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6clZHLUlSclJYak9MUW5vVUNROVg4WmN1Z3BOaTJMY0ZXX2xsUWRKMVhwUjJ5d1FPWGtCNVNCaWVsQXlKRFJiaTBUUzhwd2RBZlkwYg?oc=5",
-   "date": "Sat, 28 Nov 2026 09:33:17 GMT",
-   "vu_le": "2026-11-28T16:20:35.408307+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Mythes boursiers – Perspectives placements de Raiffeisen - allnews.ch",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZTNvYy1xM01KTUQxVzhmUVAzQU5SV1lQaW0tRllRbnQzTzZaSHZiVlVUS2w5azdadU5LX1Y4T0tFdjl1WEZiaUU0aElmQlM5WkhkaTlMRWJJRDJTMDY4RVdsRUV5WW9xN0RPUEczZUVpRjFyZUtaRlRNXy1GUVFHNmQ2TFVJMWJKSXhrdl9yTVVMMmprNFFaN09CbkNoTjQ4bVNwY3FHMElfYUhlLWc?oc=5",
-   "date": "Fri, 27 Nov 2026 18:24:00 GMT",
-   "vu_le": "2026-11-28T16:20:35.408307+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les responsables de la BCE défendent la résilience de la zone euro, l’euro numérique et une intégration bancaire plus poussée - Traders Union",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLUNxWF9rYzZta0hFNTRDU1htdHAzcnpQbldFTXlmT2RURlFJbU40d1Rrb3pMb25oLTJ0OFUyMEduMjlHMXNQS21FeUlDMzl1VjFXLUhkV0dQOUFvbEZ2VGRBZWhuX2JaZGVCdkkwMVJnMDh5UUdrNm1CSm9jYm9oa2k0N1lUMGptNFFqY01PWDI1S3h2MkwtS1huUEJub2VWd3c?oc=5",
-   "date": "Sat, 28 Nov 2026 08:21:44 GMT",
-   "vu_le": "2026-11-28T16:20:35.408307+00:00"
   }
  ],
- "erreurs": [
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
