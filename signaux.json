@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T22:50:35.090251+00:00",
+ "mis_a_jour": "2026-11-29T23:00:37.817837+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3653.6,
+   "prix": 3657.235,
    "devise": "USD",
-   "jour_pct": 1.79,
-   "mois_pct": -10.02,
+   "jour_pct": 0.1,
+   "mois_pct": -9.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,12 +160,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0934,
+   "prix": 1.09344,
    "devise": "USD",
-   "jour_pct": 0.01,
-   "mois_pct": -2.2,
-   "volume": 2305,
-   "volume_relatif": 0.01,
+   "jour_pct": 0.02,
+   "mois_pct": -2.19,
+   "volume": 2844,
+   "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54176.76,
+   "prix": 54249.86,
    "devise": "EUR",
-   "jour_pct": -0.17,
-   "mois_pct": -22.17,
-   "volume": 129.88444188,
+   "jour_pct": -0.04,
+   "mois_pct": -22.07,
+   "volume": 129.92440342,
    "volume_relatif": 0.63,
    "capitalisation": null,
    "per": null,
@@ -3385,16 +3385,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
-    "per": 14.2,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "The Morning Catch-Up: ASX set to extend recovery as Wall Street’s AI rally gathers pace - Proactive financial news",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNHozemExR0U2dVlPd09ncFFJTWExbnpoU2NvUHNjeHN2WjF3N0tYLUtlTHZmdXRMMXphcnZSLWY3dmo0NHVXclpmZ2pldFJ4V1FfVVlnUGlYdWVvb21TMk1fY2UzbTlwUVZjV1JILWlpLWhGOU5PZ1hndl9TcFR0WG1FTVJqVzJhX2lYN0ZqN05Wbi1xbUhIY3ZVa3daYnMzVXZ4Tk9wM3hhTUJQWUxNMFk5cDB0aDY1MjVzcE9HcmZ5TW8zS0M2c2h1V3Fkb3JlRnAyMFFDTGFaN281b3l3a0JxZjE3dl9TOGc2dWVR?oc=5",
+   "date": "Sun, 29 Nov 2026 22:34:00 GMT",
+   "vu_le": "2026-11-29T23:00:37.817837+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Crédit : Amundi privilégie les signatures BBB et les échéances intermédiaires - Zoom Invest",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUWVzaUw3RjVObWE1bXlMSnV6ak51OUpNRnhwQkdEUU5wYk9ZekJIM0hiSXVHMkVKUXBJMG1GOTZkWGg1RVk5Ty1uclRqVXZ0ZGdZZ0xOa2xwSVNSMUZuYk5BTDNCLXotdUoydUlLclFuWXlNeEo5bXBuZTJMWlpTOThERktQcnJWZUZyVU56MGJzTENXaFQwbktpLXBQeDhoWUhBekFzeko1dDZGaGRfbUJkcUpodUtFSlpnUWtfNnUyNGdQTlk1LTJ5aGZfQQ?oc=5",
+   "date": "Sun, 29 Nov 2026 21:09:27 GMT",
+   "vu_le": "2026-11-29T23:00:37.817837+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Deep Dive: Hong Kong’s AI data centre prominence declines amid regional competition - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOLVdOQzVrVDNPLXBPa2ZHSXRHQXVFSnBqeVZ5U1BLQjVkTXNGTFd6Y1gtVVdsdm5ubWR2MDFtOEFBOWVPRWkyN2JJNkhrc3A1a2cwRmxRbEk2MkJXaHk0ampPem0tcWh1SnpXc3A3VEwzRzNzek1QTFJxbUQ0MHNOQ0g3Y3A0b0hZRU55WXZibGlQUXZsMjVVbXZRXzlLcEN6RnpKZlBUSnJ3TGc1UlBRX0llU3FmZUlJZ2J1MWx5dGo2RFBsWGJ0VW54eGRacVg4S2RPeUlvU2lleU5tZThlR0lyMDhGYzdTWW1wdjJB?oc=5",
+   "date": "Sun, 29 Nov 2026 14:45:00 GMT",
+   "vu_le": "2026-11-29T23:00:37.817837+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shenzhou-23 lands with Hong Kong's first astronaut after 189 days in orbit - MLQ.ai",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ19XZ0dvOERFWkk0TlJRUVA1dmY1V0o1WlVSd1hSNjNUR0s5UHBQaWZndmR6bGdBcDdLY09yTVFJTTNSZk1UOUVPLXZZNmZKYkJUSUIxcHRYU2xTdUFnMTM0azhVTTl4S01RcGtiUnltS0tPWEpLRXJ2ampLSG1QUHVnUFFRbDc2TUtxa05ueTk3WndMcmNxS2pn?oc=5",
+   "date": "Sun, 29 Nov 2026 22:26:42 GMT",
+   "vu_le": "2026-11-29T23:00:37.817837+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Khanna Says He Will Press Huang On AI Chips - iHeart",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzRTakNpYlJHSzBxc3c0eEN5Nmpmdk4taWxqZ0NiZno3ejhRYnZtN2I3dnl0SlpfcE5wVGw3UXplaDMzdWFFaU1ZaFZxQkEwX21NbEdKaFhNQ3Y3Q0ZyQndJd0xIV1dWRVFyMUFHbVc3MXJMVkc1djMwQ0lMU05DWFhNNnFtTUpTWXNkY1VWaUk?oc=5",
+   "date": "Sun, 29 Nov 2026 20:16:00 GMT",
+   "vu_le": "2026-11-29T23:00:37.817837+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRZDZIR1d0czdJSUM2X1p2VGxzQ0x2M19OTnFBa2hnRk5VUkUwbnpBV3lQT0txRUVDOERNOWl0V1BmNkozTkx1dUhTUmlmTl9SeUh3UFI3cy1hQ0hPYW9ReVZrUGdhUEFOaVZtTGxNNHR2NHV0Vk1QT3dub28?oc=5",
+   "date": "Sun, 29 Nov 2026 22:44:55 GMT",
+   "vu_le": "2026-11-29T23:00:37.817837+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump says Nvidia’s Blackwell chip is ‘probably 10 years ahead’ of rivals - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXRlBHTEJ5UEVSZVNuUUdnMkRCNTFEZW4zeEtXWlh4Mjl2MjAwZHhkTmZ0MWdtVzJRVVhaTDdUMnlvNi1sZkp1SlVLNjRaWUJsY1l1Y011ZU1tRHJWcTBvMXpvVlJ3S1ZvbThySnpR?oc=5",
+   "date": "Sun, 29 Nov 2026 22:31:24 GMT",
+   "vu_le": "2026-11-29T23:00:37.817837+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "L'introduction en bourse d'Entegris a permis de vendre des actions à 11 $ ; 1 000 $ valent désormais 12 000 $. - FourWeekMBA",
@@ -6404,55 +6453,6 @@
    "titre": "Paul Chan urges closer ties with UK, Netherlands amid innovation push - South China Morning Post",
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRFZaVGR3WmtuNHplLU1lMHJhTEJVd0Z3M3MwVkZ4bnRiTEd0N0E1SmZ6V1lKT3FFQk9meTg3cHpZa2hEaTRxTHhuYlVHSUdvV1J5N1BXVlExZGgwQWNpRnZnS2hWNzRfMF94R09PdHEzVG1TQXNzOG9qdUNhZS12UG8zNUx5ZlpVXzRKYnE0bGVnYlBGX0VpWjlSVWtxQjZoeVAwMUk4UG1SeXNlUUUxWllqemZYMnZ1eWJGdDBPRGRxN2dlRGhFSmF2MFZoQ19mSmk5S9IB1AFBVV95cUxPRFZaVGR3WmtuNHplLU1lMHJhTEJVd0Z3M3MwVkZ4bnRiTEd0N0E1SmZ6V1lKT3FFQk9meTg3cHpZa2hEaTRxTHhuYlVHSUdvV1J5N1BXVlExZGgwQWNpRnZnS2hWNzRfMF94R09PdHEzVG1TQXNzOG9qdUNhZS12UG8zNUx5ZlpVXzRKYnE0bGVnYlBGX0VpWjlSVWtxQjZoeVAwMUk4UG1SeXNlUUUxWllqemZYMnZ1eWJGdDBPRGRxN2dlRGhFSmF2MFZoQ19mSmk5Sw?oc=5",
    "date": "Sun, 29 Nov 2026 09:20:12 GMT",
-   "vu_le": "2026-11-29T11:00:43.118391+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "HKUST Celebrates 35th Anniversary with Gala Dinner and Spectacular Drone Show over Victoria Harbour - The National Tribune",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZC0wZVBsRzhPakdFcVZIbUlzMmtvX0ZUUUhKbG8zNFc0YjFfVEdhRzFZbjhZR3RCREZ3Y2VNQmc2MnJiN0ExbVpDQ3Yzc0VpaWdMZTRoUTdTZ0Ita3kzbjVvelBiV2dJOHM3T1VwWE80Qm5YRk5MSlhJbUZlS0t4bkJJcXppdXJQMnRWQnZqUElqOGl6TkUzYl9lT19zYjZ4RlNnQXdVZ29Vd0tJWnU1LU1aZ0M3TzhvWFVnRUp5V205d3RkdTRlVDhhSWtFMmw1?oc=5",
-   "date": "Sun, 29 Nov 2026 10:37:06 GMT",
-   "vu_le": "2026-11-29T11:00:43.118391+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Is China Coal Energy (SEHK:1898) Priced Too Low For Its Earnings? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLTRSaW1QY1VSczQ1cEZ5djRIbFNmT3JLZFdUUklUbk5ZSS0yV05QeTVrQU4wa01FMUpvSHVKQmJQVF9SSUlIZ2ZHaGkzYzltRFRNRFVSZ2JVSDJ2SUlENVp5ZnJsTHdldmljdk5VbDBPSlhxc014dnZRckQzZW9UdlBpalZkS0didWk1R0FvUTZ3bVVZYmhz?oc=5",
-   "date": "Sat, 28 Nov 2026 20:11:09 GMT",
-   "vu_le": "2026-11-29T11:00:43.118391+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "U.S. shuts China's back door to Nvidia chips — but could open one for Huawei - Korea JoongAng Daily",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWVpWHE1M3ZLS1NkS21vaUJjZTYyUm9NcTdLYW9ZOGQ1Qm9HZTc0LUFzeHBncUdlSDdqeHh4aGVhbU4zMUtZeC1QNXJsWk43eF9jN2pJMHdOVmdrRlVFZTZDZzg1ZUkzOGo3eVlCYVFpYTJvRFBsRmJUNHBhTEdYTW0zUkRHdXNrSlI5VjJuMV9ZVm5wVGI2SGU2cHBXVzV2UnFNeWp3a3FGcnFGSGE1VURPQW9jR0pEYk56U2h1dEN1UQ?oc=5",
-   "date": "Sun, 29 Nov 2026 10:55:45 GMT",
-   "vu_le": "2026-11-29T11:00:43.118391+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Arch Capital Group (ACGL) Stock Looks Undervalued As Its 175% Five Year Run Continues - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOenFIclA0WFNfODhZWEJjeFZsdUdyNXlzb3FZZWRVbnI4UkRKdl9VcTJEZEo0Nk1IMjV0OFdRZ2NUQ19rdlB0bjNvZzQ0MFFKWHVrMGtFNGJBV1JoRU85bGpxUEpXTFR3YXRRYnhsQWpLWEhUcFV1RHRCY0VKV1NneWFtREM0bTFBcXh5cTlYb3VnRVBoQzFVWXdn?oc=5",
-   "date": "Sun, 29 Nov 2026 07:08:00 GMT",
-   "vu_le": "2026-11-29T11:00:43.118391+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India now world's most vibrant stock market after US: Jefferies - Zee Business",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbE44TlhYcXJYeXR2QzJOd2pqUDlXSEVqYUxZdDV3RmQwMUVCa0dCVTQ0LWdjOXFiMmlqaXpuX1k0TXBSbjkxVkpaVzdVbnIxUnlqOGk0WTVNckU1ZnZ6MG9JbWFsZVdqWENsNXc2Z3FkMTYyQjJaT08zS3NLZFFWX1FnMDJ2SDlxRzZ5MVFFd0ZzZUZ2OE1hTDl1S0JFN0wxYVUwYVFXM2tSanh4N05sVHl0bGkzN1RaenNxWHNXaHhFOW5NMm9j?oc=5",
-   "date": "Sun, 29 Nov 2026 08:11:02 GMT",
-   "vu_le": "2026-11-29T11:00:43.118391+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Benzinga's 'Stock Whisper' Index: Five Stocks Investors Secretly Monitor But Don't Talk About Yet - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYeHZCUHJsLWNHVk01bHg1M0tPZlF3MU5yNmpwM09QaWFVNkNjUmRXU2o2TXpLZlZ6elZLZWpUT3ZPNlp1bUpLMDZ3TUlBNFJ5MW90Mlh0cm5mX3YxYmR6RHk0ZUdqdEVJ?oc=5",
-   "date": "Sat, 28 Nov 2026 19:49:02 GMT",
-   "vu_le": "2026-11-29T11:00:43.118391+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "NEAR Token Heads For Worst Monthly Loss In 3 Years, Erasing September’s Nearly 3X Rally As Selling Pressure Persists - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWJHenlWdHZEVlZmZENnNHBlNzhNQVkyR1hKUXBpbW9Za1MtdmxFSGMzTEpiMG9WclN2cEZZRUFJVDgwRzU0QmJhak85dlJEMlhXZVFOQ1V5VWxoR1JIYmQ2S1pnMm9mV3Y0TUhreEhGLWs1ZzkxVmJieTJvVGpxeXpLT3RVOEZZQkdmNVVBcllJaFVOY1FiT010MA?oc=5",
-   "date": "Sun, 29 Nov 2026 09:04:51 GMT",
    "vu_le": "2026-11-29T11:00:43.118391+00:00"
   }
  ],

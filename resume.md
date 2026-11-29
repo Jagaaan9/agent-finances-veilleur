@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 91.88 USD, jour 10.98 %, mois -17.6 %
@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22694.78 HKD, jour 2.11 %, mois -1.69 %
 - SSE Composite Index (SSE:000001) : 3606.4868 , jour 3.73 %, mois -1.92 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
-- Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0934 USD, jour 0.01 %, mois -2.2 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54176.76 EUR, jour -0.17 %, mois -22.17 %
+- Gold (TVC:GOLD) : 3657.235 USD, jour 0.1 %, mois -9.05 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.09344 USD, jour 0.02 %, mois -2.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54249.86 EUR, jour -0.04 %, mois -22.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,15 +287,15 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
+- Bank of America Corp (NYSE:BAC, secteur Finance) jour 1.09 %, mois -3.6 %, prix 49.07 USD, capi 338593252758, PER 11.7, volume x0.57 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,13 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] The Morning Catch-Up: ASX set to extend recovery as Wall Street’s AI rally gathers pace - Proactive financial news
+- [Banques centrales et taux] Crédit : Amundi privilégie les signatures BBB et les échéances intermédiaires - Zoom Invest
+- [Chine et Asie] Deep Dive: Hong Kong’s AI data centre prominence declines amid regional competition - South China Morning Post
+- [Chine et Asie] Shenzhou-23 lands with Hong Kong's first astronaut after 189 days in orbit - MLQ.ai
+- [Intelligence artificielle] Khanna Says He Will Press Huang On AI Chips - iHeart
+- [Intelligence artificielle] Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead - AOL.com
+- [Intelligence artificielle] Trump says Nvidia’s Blackwell chip is ‘probably 10 years ahead’ of rivals - Crypto Briefing
 - [Anthropic (FR)] L'introduction en bourse d'Entegris a permis de vendre des actions à 11 $ ; 1 000 $ valent désormais 12 000 $. - FourWeekMBA
 - [Chine et Asie] Asian Morning Briefing: Tech Stocks Jump as AI Worries Take a Back Seat - 富途牛牛
 - [Intelligence artificielle] GOP, Trump on course to clash over chip export controls - The Hill
@@ -453,10 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Johnson & Johnson: Here's How High The P/E Has Climbed - Seeking Alpha
 - [Défense, énergie, matières premières] Palantir Went From Defense Contractor to AI Powerhouse. Here's What Early Investors Made - 24/7 Wall St.
 - [Crypto] Wintermute Bets on More Crypto Market Downturn With $131.89M Shorts - CoinGape
-- [Crypto] Top cryptographers prepare for AI advances as rumors of encryption breakthroughs spread - CoinDesk
-- [Anthropic] Prediction: This Will Be Anthropic Stock's Price in 1 Year - The Globe and Mail
-- [Banques centrales et taux] La divergence inter-classes d’actifs s’accentue alors que l’or rebondit, l’Asie se redresse et les investisseurs se préparent aux décisions de la Fed et de l’OPEP+ - VT Markets
-- [Intelligence artificielle] Opinion | Nvidia and Failing U.S. Export Controls - WSJ
-- [Défense, énergie, matières premières] India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus - The Economic Times
-- [Anthropic] Anthropic's IPO Windfall Meets a $900 Billion Question Analysts Can't Ignore - ad-hoc-news.de
-- [Anthropic (FR)] Comment l’introduction en Bourse d’Anthropic complique l’entrée d’OpenAI à Wall Street - Le Figaro
