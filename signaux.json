@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T14:20:37.869376+00:00",
+ "mis_a_jour": "2026-11-29T14:30:36.136890+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54523.24,
+   "prix": 54560.07,
    "devise": "EUR",
-   "jour_pct": 0.46,
-   "mois_pct": -21.67,
-   "volume": 72.05285067,
+   "jour_pct": 0.53,
+   "mois_pct": -21.62,
+   "volume": 72.35938646,
    "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3395,20 +3409,6 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "HKUST Marks 35th Anniversary With Victoria Harbour Drone Show - Mirage News",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUk9VVUxqYzNIQzRVVUk4NnlEdy1fNko3dmVlZWpWcjd2N1I4Y0dfYVEtNnVvaTUxbFBmTVBxc3Z5UHdFMHNoNnVmQ0J3SEs0c3Vhd0dKWmFJMzY5aTQ3OVViNXJmd2dDa2h0V05aN2JvbGZiYWZCV3BRY0llN0tuZER5d08?oc=5",
+   "date": "Sun, 29 Nov 2026 10:36:00 GMT",
+   "vu_le": "2026-11-29T14:30:36.136890+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Sell-Off: Here Are the 4 Best Stocks to Buy With $10,000 Right Now - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3ZBQVdFVldGeVdhQ1cwVXdrWlZsZEl6Mkl0eHUxME45emthaUxYd2tFd19tRUlUOVh2MEVBUTVmTHVUc1ZuNE5zZjNxdVlibjBVcWJBc1lwUEJ3eFpnVlNvTkV6c1I4cFk1M0dyaEFXX21BYVJhWmExOTY3eVAzVWZxZi1HNzk3V0ZZM1JvdmpOSnJOQkxrRmlHVGNUVWxtaUlwbnEzdWpUMURtY1E?oc=5",
+   "date": "Sun, 29 Nov 2026 14:23:02 GMT",
+   "vu_le": "2026-11-29T14:30:36.136890+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Accenture (ACN) Crashed 18% After Earnings — Is a Forward P/E Below 10 a Buying Opportunity? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdkNPREZjWTdrcXBJWEg4dmJyUUdzZHVob3UweEJZLUpDX1VKQ25DS0JJbG9MZjlkVmh3MnNaUWtKaDVZcGE3UTM2UGRpRXVJSFRNaXc4OHROWjluQzE0Ull3VDA5R1g4dW5HUmdhLVdTdmM0UkhWU1MxT0NQZmYySnhXQjEtYTNHS0NEM1lXVHBJUU1jT1Q4dTR4ZDJya1hta1FiQVdHM2xiUVluUjBOUjBtMk41ektsc3lMTUlSSzQ3Qmx2bjNvQlphemtIaTl6b2M4b0p6bzhKREtT?oc=5",
+   "date": "Sun, 29 Nov 2026 01:52:38 GMT",
+   "vu_le": "2026-11-29T14:30:36.136890+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic's IPO Broke Records, But Should You Buy ANT Here? - Forbes",
@@ -6433,27 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT3dqandIWjVwblZRX0F6RUluSUNqdGhDXzQxeExjaHU0M3VfX0VyVXBZenpwNDdyNjF4SGhQMHpIbVpLVS1hQlZudzhxbGtldy1ZbjNqWkpOeS1GSU5lMEd5S2tnempaTElzRzdzRkFVanh1ZG9oTmw3MDV4NjNEZThNMEY2a29jSzBIQzlsQmZNTDdSNzB0Qm84SHJOMEI3d2VQU01ZbWdLRXlEaW44?oc=5",
    "date": "Sun, 29 Nov 2026 03:06:14 GMT",
    "vu_le": "2026-11-29T03:10:36.493720+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "GCL Technology Holdings (SEHK:3800) Stock Looks Like A Bargain On Sales - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlJkYjhIYTBzeU9uNjg2UVJTMHpNeF9uWDNoZmFodndnVjRsRERnZ3hHc3lxR0lKd0hyZGFOQk5TZFR6clpKQ0FEWk5UdEFlc3VPQk1seEQxeEt3eUZwMDFJWFcwSFVqVFJYdzdzaEh6cUJpUEF5VlJYNDVRNXZKUU5uV2thOW5lc3Z6Z3Yyb2xzMU5ITnJ0dzlRcGd0QzA?oc=5",
-   "date": "Sun, 29 Nov 2026 02:12:00 GMT",
-   "vu_le": "2026-11-29T02:50:38.235573+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Melexis (ENXTBR:MELE) Stock May Have More Upside In Its Cash Flow Story - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRzJHcjdMSDVXZEIwNkJqOTdmb0FSdDJ1VmdHZ1F3QXNYUi11RWRqZzNaLXdWeGdHUWtIR2RmRVR5SHlKSXJIZkppRHBaOVM3ZXdNbnZKYXFMTkFVZEJTV2V0U1pmRHBTRlNMT1F4S0dRZUwwUk5hNmV6SkFTRUhCZDU3UktKdnNGNW93czk3bjJDb3hoWEFnZlFn?oc=5",
-   "date": "Sun, 29 Nov 2026 02:11:00 GMT",
-   "vu_le": "2026-11-29T02:50:38.235573+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "A $500,000 Stake in VOO Lost $41,700 in the S&P 500's Worst Week Since April 2025. Since 1950, Buying After a 10% Drop Has Returned 15% on Average a Year Later - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMDNNaWhVcU4wNGdhazdsVXpRc0ZpMVk5Ym1VTXE3cG9YQnhSNDdSQVlzRkZxSE1GRXc5UFNnd1JqSjJXSlFidUpIYnVNSHNPU3dUWEJHSUppeDNqeHkxVE5tbmtaZUNmWDVlMzFpN0kwWDBNeW1uZmk5aUt1TGtvT1UyZE5JNDFmNzY3SENJN2ZHTmFvMU1UTllhYVowOGtwdE1fZzJxQTB0b19EaFhEQXF6Q2ltMTJ0QXhlZ2doV3hLZERVeUI3U1NENzFIazd0LUNXcUQtdUxoemh1Uk1yVTFLS01nRkxLbkJja2ZSWkVZMk9kYzZCbm53aXktX3lSSHNQM2ZZOGRrZ01aVmw3TXhPWmpxUzR1SHFWTk9YU0tabVk?oc=5",
-   "date": "Sat, 28 Nov 2026 09:28:00 GMT",
-   "vu_le": "2026-11-29T02:40:38.892443+00:00"
   }
  ],
  "erreurs": []
