@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T12:00:35.139041+00:00",
+ "mis_a_jour": "2026-11-29T12:10:36.971037+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54038.53,
+   "prix": 54087.15,
    "devise": "EUR",
-   "jour_pct": -0.43,
-   "mois_pct": -22.37,
-   "volume": 57.61298669,
+   "jour_pct": -0.34,
+   "mois_pct": -22.3,
+   "volume": 57.87224266,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3393,20 +3379,6 @@
     "mois_pct": -12.14,
     "volume": 447055,
     "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlJWZDRORkt1NXNWTTctX0JkcU9qb1g3TU1wNEJWc2UtN09fVERZNGg2b1p6QWRVOWl4N0lyVmpRMno0Umw1RjhQb3JmY1RjN2ZEMUJjeGtaQTZuTUlidkZSN2Q1clpZRVM0N3VNeDJGX1NpakRkZlhKU280NVlQeWh2OUIxZ24tTnBDclVSbXRfUWo3SmFiRkFYeC1iZFBwV2ZLdDRBUGFUUGFOQVBvc2hLaFF5NVhpMTdnUFRmMG9HeWFaMTd3UQ?oc=5",
+   "date": "Sun, 29 Nov 2026 10:42:20 GMT",
+   "vu_le": "2026-11-29T12:10:36.971037+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "GOP, Trump on course to clash over chip export controls - The Hill",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Q18xTkRldklLNG02RnlEMElsMU5jeElici1hX1d2enc2cjJZVDdXUjEwWUV2N3Bwb3hhcDdqcHJIN01NbldINEh2eW5yczdRakRUeFJFaUNCbmJ2ZGhsNDU0Vm1DNVRXRUllLXFsREdJX2h0OUZGQWk5WW_SAYIBQVVfeXFMT1ZEZXkwMjR2QTF5RzIzTkUxWl9HdU9fWjhlUzBaSHdRdC1yR2tSQ0Z0TjR6MnZjejlzblZvUlJYclFKWVg4WDJ3WjEzR3FLdWNrcVBfcDI0YzZEQXgtWWRHWlFiOFkwanlybG5FdUdORklCNWRMT3UxWWlXaW94NW5LQQ?oc=5",
+   "date": "Sun, 29 Nov 2026 11:00:00 GMT",
+   "vu_le": "2026-11-29T12:10:36.971037+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "CAE Inc. (CAE.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3dEVLTVMwdThDME9Bd2NkcXBKbkxPVzBlbFRMODhzYXJab20tWms5Q3I4cnNKMzVuajcwNTJLOVhHZkhmUlUtdnZ3aV9mQ1B0Q3RTXw?oc=5",
+   "date": "Sun, 29 Nov 2026 11:26:59 GMT",
+   "vu_le": "2026-11-29T12:10:36.971037+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Forget Anthropic! This UK stock from the FTSE 100 is tipped to rise 39% in a year! - Yahoo Finance UK",
@@ -6433,27 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd0tTVTQ1eTRsZ2Q4Y1hnS2N4Q195MzNQOEJMSmhvUUxVWDV5YzNCbjlDRlB0U1V1OTJyVnhJRkVwZThJOEJQNE50Wm5nMElQOEViMlB5aldwM0ZjN0JOb19UanhreU9JQ0NXdXMweXdkbVV2bmFGVXgta0tBOU5pZUpmd2diUVplWWhXMU5wRmhUaDJWTFFmXw?oc=5",
    "date": "Sun, 29 Nov 2026 00:19:00 GMT",
    "vu_le": "2026-11-29T01:10:37.611909+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 28, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNX1V1ZkY3QzBlUGcyc2MwUHhtMzA1ZmZRcjRXS1VDb0V4dUlxczJDX0pfZWI5S0JPZzczclhEUlhicVZnMVVRTzgtZ1R1SndBeHBtM2pDWHE0cXM4NGQ0Nm1PdVJpQWVTSTA5VkRUU1lucFBPTUpLVk9EOU02SzVsSG83QWZGa3Q1ZldieHdxaU1rQ3hsbnRLa0VLXzk2Y2ozSDhqam5vdkhLUHJZQmc?oc=5",
-   "date": "Sun, 29 Nov 2026 01:05:37 GMT",
-   "vu_le": "2026-11-29T01:10:37.611909+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "We May Be Witnessing Wall Street's 2 Biggest Bubbles Bursting Simultaneously - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOWFQzR0hnampkRFpKQi1ZQ0ZLRlFBQ2JHVFVrWHBkdmNjcTFobzhrU3Q1d1habFNBR2tuMndSeGFoOVdSOTFaTmZ2cUtMRERCeU9BMzhpODl2Z29OSjZ4ZWwtRGM5aVJhWW9FVWtTMExzdUVJaEtrVHRhMk0tc20zb2Ruc0o2NU5pY0gzeU1BOUcxdDNiR09KMjA4eU5EeVZYTHFWQ0Y3NERQRl9KRXY2M3FnczluVGp3LXZFVTF3TDI4YXZWTDV0cG9IN0tQaktacGxLRFd2XzFMTDVsVHBPWTdVOURpZG5Kc0lPOFMwZUZWZw?oc=5",
-   "date": "Sat, 28 Nov 2026 14:35:21 GMT",
-   "vu_le": "2026-11-29T01:00:40.624616+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les mots (un peu) rassurants de la BCE malgré les craintes de crise de la dette en France - Le HuffPost",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMGpCX1hqcDVuTXItU2hPaEs4bC1rYTJobEJHcUZESDlMRXpzVUJfcE1WUjROeTI3T0YzQWZOQUs3a01HTl9tTV9Db3BqaFh2ZGRHVnhUdWNKZkRZTFh3LU9fakxVNEJIM0RRVXF5QzZObFZ6dUhjTG9pVndwdTk1UldQUjJSeUpuM1ZpejdVRDk2SGdtbV8xWDhYUVVWeGlubjF6N0U5SHdTTVg2VUVna0wyQnpfa3JYOGtiTzF1M19vTVBFZGdHRGtnVUhXNnpGNlhkMV9NbXhsZnliODRv?oc=5",
-   "date": "Sat, 28 Nov 2026 21:58:40 GMT",
-   "vu_le": "2026-11-29T01:00:40.624616+00:00"
   }
  ],
  "erreurs": []
