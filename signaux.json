@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T16:20:39.721323+00:00",
+ "mis_a_jour": "2026-11-29T16:30:37.151502+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54798.16,
+   "prix": 54899.93,
    "devise": "EUR",
-   "jour_pct": 0.97,
-   "mois_pct": -21.28,
-   "volume": 84.15240441,
-   "volume_relatif": 0.41,
+   "jour_pct": 1.16,
+   "mois_pct": -21.13,
+   "volume": 86.03070192,
+   "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3409,6 +3395,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Ethereum and Bitcoin prices may rise post-Anthr... - Pluang",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdjdBS2VVZjNZX2hMam9zN3JuNm1ZdkgwVVNtRldUenpBaXg5MmpNZU02SnNXZGlJWVNFVGlESmYwcTNSRS1KRHNzbjBQMlZpMjdZbGZPeEd5Y0FFd3hsOFdyTVhuaVVUcmNzVmJ2SmZHUkhDcHRYWTFJbFEtWWF0V3JCUHA5SUlUSWcyVXdzM0RJa2g2Vjc5bTZfeDA?oc=5",
+   "date": "Sun, 29 Nov 2026 13:25:49 GMT",
+   "vu_le": "2026-11-29T16:30:37.151502+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings - NBC News",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5",
+   "date": "Sun, 29 Nov 2026 15:50:11 GMT",
+   "vu_le": "2026-11-29T16:30:37.151502+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Imperial Brands Takeover Talk: Two Suitors, One Deadline, and No Offer on the Table - ad-hoc-news.de",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMFN1aGphcEppREZLT0dFYWRPTzBTSGNVaVFwRGE4Rmcxc2tsU2pnX0M3YWdEMkhOTm5WZzRvVy1WXzNwNC1NN2JUa0N0Tko4YnJkU1pKV2lrUFJpYjB3bENCZXl6REJrM2dWRVFoY3VvUk1uLWNFcGxJMzBiSkt6OVNvUEM3SUlmNXlFZDktSmk4X3NKRDRCM3QySC1LSWpMRi1Wai1sYXlHMDhGLVpnbG42aWtTRmUwVlJ5Z195a1dzek1nYmRwRHo2NGhaalAteGd2MXpzdzhBbjF0TzNpU2JITm9Zbm8?oc=5",
+   "date": "Sun, 29 Nov 2026 15:54:20 GMT",
+   "vu_le": "2026-11-29T16:30:37.151502+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Should Earnings Beat Require Action From Constellation Energy Stock Investors? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemNwX3VRSmlSZFAwVG1Yajc0NXN4d2NpMmVXNDdyZF9YeUZYemhZeVl2VFJ6VWtVbkRXV0hVcmhwTWNsX2xsYTVid24wSFR1LWQ3NzRLYjZVdkVwZGVMY1ZqcFR5OFE2RUZFdTNBZFR1cHFDOVB5R1plYm54OWlwdUlBRjBMeU1mY1pmQ2NPMXkwRXFRU1AwU0UwaE45VktqUU8zVm13V2JjUkhGRjJ1eEhhb25iQnRkNU1XM2xjS2lVc0s1LUZnRWctRFYyd0p6VUNVeW5iV2k1WEnSAdsBQVVfeXFMTXpjcF91UUppUmRQMFRtWGo3NDVzeHdjaTJlVzQ3cmRfWHlGWHpoWXlZdlRSelVrVW5EV1dIVXJocE1jbF9sbGE1YnduMEhUdS1kNzc0S2I2VXZFcGRlTGNWanBUeThRNkVGRXUzQWRUdXBxQzlQeUdaZWJueDlpcHVJQUYwTHlNZmNaZkNjTzF5MEVxUVNQMFNFMGhOOVZLalFPM1Ztd1diY1JIRkYydXhIYW9uYkJ0ZDVNVzNsY0tpVXNLNS1GZ0VnLURWMndKelVDVXluYldpNVhJ?oc=5",
+   "date": "Sun, 29 Nov 2026 15:11:43 GMT",
+   "vu_le": "2026-11-29T16:30:37.151502+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Emerging economies set to drive over half of global GDP by 2034; India among biggest gainers: Report - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdlJSVjVQYnJfY0d1WE56WHRWcGVWX3pWaldnM1BlUWhwVmlnY3Rja1hYZVdhV2NYa3ZrSGJEVHEzVWNVTXNjNlpPUWtXeWRXR1c3eUdpWk5CUjUwNXI4UUc3XzBoSElFSVAyQjI0UWJKcUYzMkJCOVVOMXZGVlVwOFZsQ2hWcWgyNTVwWTV4bFZsS1VELU9GRDYwbDdDZ0c0NTNiRWdvZ24waVdidTF6V0pBUHZpWmZQNFJhZGZfTDFhZkd5YnpsUTVRQ3FwSlBtX0phY1RtWU5lbXE1TFl0QTM5OHNfdFIzT3ZlU0oyMTliUmVMTTMwWGJvN2luR1l5TTNHYXFjc3hHaFVXZWExWFJn0gGXAkFVX3lxTE5CWVFYdkxQUElCMk9GVjhwaGxkMVNmWUlGeUprTmJPRU42MTRPczRSb1NfdjJfeTBsN294VWRUYWc5UXNfUEpIWno2b2NGR2tpdV9mTlBVd3BaUHBLN0szVFdWMUxJY3pjb0hyU0xzSXd2a1JGcnIzV21HNnhXUjBRdkZPM0pXVUw0TkI4SHhDWVh4aVkyLWh0QllSaFIzVXVQOXpweTU5S3ZsbnBWZ3BRc0JYRTVvaUJzVmlWNnFqcjZUN1VHVThob2xhVzBlX3dUR25hNlpDSjBEaUZtUmh1TWIyci0yNG5RdHRYSEdVMmxNckVOQlpwR1NIbzJHT01wakphM3FFbFNTZWVfS09MYjZXX3hDNA?oc=5",
+   "date": "Sun, 29 Nov 2026 15:23:00 GMT",
+   "vu_le": "2026-11-29T16:30:37.151502+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Overlooked Dividend Stocks Behind America’s Restaurants and Grocery Stores - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2xEcUpyLTB6MlFXUTlPaTJCMFFWcTNCdTliVGtvMGlONk5STHQ4OHJzSWlabjMtTXA3bEUyWHJzMlBmR1h1NTRRWkY2VE45MWhXVzNZdjFTejJlM01TcFhEc0NvWG53ampMV2tENjdOM2UtUmxWTGdveWFRTTluc3V2bzJER3hmMGdUTE1uR2x2dXBaTV94UWsydXVvMGdMenBCcTdidUJfUlVhc0FKRG5DR25BNC1oN21r?oc=5",
+   "date": "Sun, 29 Nov 2026 16:17:00 GMT",
+   "vu_le": "2026-11-29T16:30:37.151502+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "L'introduction en bourse de Doximity a permis de vendre des actions à 26 $ ; 1 000 $ valent maintenant 1 140 $. - FourWeekMBA",
@@ -6412,64 +6454,7 @@
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3BPWEN2UXNsckNLR0JXV0hDeFBZZEswOG9hQUdiTUc3RGR2bW1FREtURGJMT2JhRUM2Q21FR2lxUUtCQ25URmU2b3dxS3VFSnh2T2R2ZEV1dU9jcllQZzlGdU9KUmp6d2JCX045a25uV2ZtR2RxZEpnbnpvM2daV0pKclg4MTBXYk1zUDJWWm5ZMzk0d2dETi12S0xOLUEyVDFNVmdJX1pUNjNqV19mU0dDOWtSVEFvWUJ4VnNXdWl5M283SVZ5dTMtaV8?oc=5",
    "date": "Sun, 29 Nov 2026 04:30:38 GMT",
    "vu_le": "2026-11-29T05:10:35.118756+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Nov 29, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN2dUZTFWMzBTaHlWNFhjY2NncU1nUERWRG9IbHpqMjlyQjM1Qml0SlFMV1RCT2VUZjU5MTMtelNZSUJQckZtSVZ1MU9icjkwMWdsRjVNOGRaeW9ObmMySXRuZDhSQU9hREVQdDZ1akJGYlV3RDhEbkZkek1LTF9JUGVDUGxyNkxUTWh5MkpidjFVWDhCNFFndHc4aVFGSVVRNzN2OExSRjE1NFZneGc?oc=5",
-   "date": "Sun, 29 Nov 2026 05:06:33 GMT",
-   "vu_le": "2026-11-29T05:10:35.118756+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Held at a Loss Tops 2022 Bear Market Levels, Analyst Says - Bitcoin News",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSElGck43WkJfbEJPaHhWNmpIdUFkTjNQZXZjZk81VHdlVFlkWlpjMmlvX2NHUjFsemFnc0RkYzZuaTc4OVdaLVE4RW9TQjNDeERBeWtQV2MwV1BBWUVpVTR4SDNoSGZkc0kzbWRGTFpuLTU2TW5xQlVYVDdNYkJKSWhEMkFCMkRKVWszTTl0bnFRb1NEYlZYNURWd0JiU2RudEQ1amtILVY?oc=5",
-   "date": "Sat, 28 Nov 2026 23:30:00 GMT",
-   "vu_le": "2026-11-29T05:10:35.118756+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin, Ethereum End Volatile Week Lower As ETF Outflows, Weak Demand Weigh - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb042Nmp3alBJVzhwNHBVVzVwMzc2OUF2V1dESkxFRFFsX041NWdvMUV5S1kyajZELV91bVRFUHZmWWs1V1lFRkZLNlU3eHZjTjk0NXVRVHREN2hCeU5nR01WN1hsbnBMM1pqekxDbm1SZVl6TzBlc3JQNUxncmhnNllJRThNQm1Nejlxb1VVUUJYbE1EakdfaEhuQzMxblNBRkk0SFp3UFI?oc=5",
-   "date": "Sun, 29 Nov 2026 02:24:59 GMT",
-   "vu_le": "2026-11-29T05:10:35.118756+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 29, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVEdzZF9jZ0JuSWMzWTg5eldjNlRLa2dsRGkyY3VWbm9FdmQxNU9XRkllTTdTSl84b2EtM3JjY3dtZkp5UGFYeFFpbklzSFRlWVBRRU1KWE90akJuUm52dnRFbGRUaXNGbUtheEhNeGdhWkFUazJIeC1YdVlxM3czeWp0TVVlb1V1bDNUV1RsOU9rZWJObkxELWFlX1JjWGlJcWtacnpyNERvS2JVZlE?oc=5",
-   "date": "Sun, 29 Nov 2026 05:02:32 GMT",
-   "vu_le": "2026-11-29T05:10:35.118756+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin, Ethereum and Solana Face Grim Year-End Prediction Market Odds - Bitcoin News",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbjJTd2xJMlBIM1dVOGJHZDR3akJBWG9UOE80U0Uwd2p1eG5KU1ZKRFlKVnFwNE9feDMtVHpQcEozblJib2ItbTJQY3lvLWtRaWpQeWFVUVB2UnJXR2pTQ0NwR2lMSHE2cnJlUUpwWWFjWkJuajBkek9RS2Y0TVpBNzkzdG1rVFNMVmRPenRCOWlySUVXem1ndXEzRm9kTnphckVWTjRwSllTY0g1c3JLWV91WQ?oc=5",
-   "date": "Sat, 28 Nov 2026 23:40:54 GMT",
-   "vu_le": "2026-11-29T05:10:35.118756+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Which Crypto Will Perform Best in December: 3 AIs Weigh In - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMFJxQVBqTGhjemRQYl9uMnAzMElzZklxd1lFbFMwOHVzYUdFOEVXLUlZUXlUbm10NWRvRW1BYmw5OUNnUHRaVFdnRTR2dWhtSXdNU0ViMkZKX2Z6NDBnM091Z1VyUGczQThJMUxUc1JiWkx2eGVORUgyZjBHTEJPSUVzRWJmRGM1endJVDZWczROeFNqR0k5R1RyOA?oc=5",
-   "date": "Sun, 29 Nov 2026 05:07:12 GMT",
-   "vu_le": "2026-11-29T05:10:35.118756+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
