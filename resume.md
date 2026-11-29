@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 91.88 USD, jour 10.98 %, mois -17.6 %
@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54391.42 EUR, jour 0.22 %, mois -21.86 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54440.57 EUR, jour 0.31 %, mois -21.79 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,8 +286,8 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
@@ -295,7 +295,7 @@ POSITIONS ET INDICES :
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,15 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic stock gets Canaccord Buy rating at 135 US dollar target - ad-hoc-news.de
+- [Marchés mondiaux] India Markets Rebound: HSBC Predicts 2027 Rally on Domestic Growth - Rediff MoneyWiz
+- [Banques centrales et taux] Les conditions météorologiques et les incertitudes sur l’approvisionnement pourraient accélérer l’inflation en Inde, selon un rapport - Zonebourse
+- [Intelligence artificielle] Blackwell Chips in Shanghai Data Center Contradict NVIDIA CEO's Denial - 조선일보
+- [Petites valeurs en croissance] (LD51V.NX) latest stock news and headlines - Yahoo Finance UK
+- [Petites valeurs en croissance] MOTILAL OSWAL NIFTY500 GROWTH 50 ETF Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster
+- [Pays émergents] What Does Coca Cola (KO) Gain From Its 75% Africa Bottling Deal? - Simply Wall St
+- [Pays émergents] Binance gets preliminary approval to establish Asia hub in Bhutan - Moneycontrol.com
+- [Crypto] Stellar (XLM) Drops 2.5% Amid Weak Market and Downtrend - CoinMarketCap
 - [Anthropic] Anthropic Surges 11% In Best Day Since IPO Boom - Forbes Middle East
 - [Marchés mondiaux] Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027? - Yahoo Finance
 - [Chine et Asie] Two markets, one pitch: HKTB brings multi-destination trips to Central Asia - The Standard (HK)
@@ -451,12 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Jyoti Structures FY26 profit surges 56.5% on strong execution - scanx.trade
 - [Marchés mondiaux] Options Show Skepticism in World’s Best Stock Market This Month - Bloomberg.com
 - [Marchés mondiaux] Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail
-- [Marchés mondiaux] Can the Nasdaq and S&P 500 Recover in December? Here's What History Suggests - Coinpaper
-- [Résultats d'entreprises] Mid-America Lowers 2026 FFO Guidance on Oversupply - Wisevoter
-- [Petites valeurs en croissance] PDI Gold (ASX:PDI) Secures Final Guinea Permits, Is The Stock Cheap? - Yahoo Finance
-- [Défense, énergie, matières premières] Kratos Defense & Security Solutions (KTOS) Signs Seagate Space Deal As Fair Value Debate Builds - Simply Wall St
-- [Crypto] XMR Moves +5.82% Against Bitcoin's Daily Direction in CMC Data - CoinMarketCap
-- [Anthropic (FR)] Graphique interactif du cours des capital-actions BETAPRO -3X NASDAQ-100 DAILY LE (SQQQ.NE) - Yahoo Finance France
-- [Banques centrales et taux] Après avoir franchi à nouveau la barre des 3 600 dollars, les cours de l’or vont-ils continuer à augmenter ou s’inverser et baisser la semaine prochaine ? - Vietnam.vn
-- [Anthropic] Can You Buy Anthropic Stock Before the IPO? Three Routes Compared - MEXC
-- [Chine et Asie] Chinese enterprises carve lab-grown diamonds into cultural icons - Xinhua

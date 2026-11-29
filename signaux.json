@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T05:50:39.768934+00:00",
+ "mis_a_jour": "2026-11-29T06:00:36.349516+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54391.42,
+   "prix": 54440.57,
    "devise": "EUR",
-   "jour_pct": 0.22,
-   "mois_pct": -21.86,
-   "volume": 19.50086417,
-   "volume_relatif": 0.09,
+   "jour_pct": 0.31,
+   "mois_pct": -21.79,
+   "volume": 20.47741184,
+   "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3395,6 +3381,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic stock gets Canaccord Buy rating at 135 US dollar target - ad-hoc-news.de",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONEVpSVI1Q05NaEZmaVMxTzJreXFLaGdHM3NISFRrZE5qclJUMkxkQ2JvQmRhb0FTSU9WTHBCMVJmTVdmQWx3LXptbFZlUXEtQWZzSmdZMFBkV1hLM2RmNlBDaGlmdXg4ZmpUYnhSUU9CSmxrRmNqLTlzenZDa2l1eW9SQUNpUk5lWnI5SUdUUVV0RUdoUml4VFpQeFNYTzZfRUhsblEycFlUWFVKZE5rV0xfWUZkQ0hWWk1odGFrWUxQM3g0Tmww?oc=5",
+   "date": "Sat, 28 Nov 2026 10:00:26 GMT",
+   "vu_le": "2026-11-29T06:00:36.349516+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "India Markets Rebound: HSBC Predicts 2027 Rally on Domestic Growth - Rediff MoneyWiz",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ2hHZWRvck42cmVMR0hJVGhtejN5djd5clhVczdRVTBzRDlXdUlkc0xtcVY5RDZQZ21IY2lhX1NPR200ZGxldDA4WE5VMlE0NEhzeTZaRGRnTFhrdEU2dDhkOEZJMUFVWTNsRGdQMmlUb3VwRjZzUFF5QjM4ZE5uZHlOeHJRX0MzTU9obzZYQTc3TDlUa2ZiNTRmLUhENXl4YnJ1ZEVfYXZfZVpUcjk5Wk9ybWY0Y0J20gG-AUFVX3lxTE91NnVSZTF3QUdVUm5EWGdGX0UzMXJrQ3pVR1lWZ0M4bVdnRTNPYnY1bTRnUFkyRzRNazVkcEdVZFkzcmlzbURiTzV2ZkRNZ0RGVTdUQ05fazZCazF3bjNkNlBGYXY4cEM4NGd0TVNWYnlBTTg4ZDh4eFFoTDktNmJIbV9pN192QllmY2FXTEZ5VHptajZfNktKczZ3T0lRLWptTGNOU29VMnJsa3FDZ2Vwemp1aEU2THdPVUdRaGc?oc=5",
+   "date": "Sat, 28 Nov 2026 06:49:56 GMT",
+   "vu_le": "2026-11-29T06:00:36.349516+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les conditions météorologiques et les incertitudes sur l’approvisionnement pourraient accélérer l’inflation en Inde, selon un rapport - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdXlTNFdheFlZZ2ktanc0eWJoeklIWVlJb0NtMktYUVYxbTBnSUw2R19zaThzVll1QU5hZ0duQXlUdFFBdU9hdUUtZllMNkVNT0xlQmt1OEtCMERucTRaUVpvZGhsSHZRNm1za1JhNXRzaE5fV0F2SG9Zdlo1VU9MaWtzVU1Eb09OM28yVlhPZ2pueV8yTXJrWmxTS0hYcHM3QWNybFpybWdLcW52VWpYZGVFRnJGWlNUU3YwdnBzNndUaENrVk0yU0JUOWNzTUdFakpFdWNNOUdfclJsb29TOFpZM2VSdVZ3SXlfUzdCRQ?oc=5",
+   "date": "Sat, 28 Nov 2026 08:42:15 GMT",
+   "vu_le": "2026-11-29T06:00:36.349516+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Blackwell Chips in Shanghai Data Center Contradict NVIDIA CEO's Denial - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU1ZNaHBTRmh5V0FOaFpsN0luOXNJRTVkY2xrakszbndza3VZYkZrYlNlbUY2Sk1JY1hnZFVUbWZISjVLWldubE9oR2R5QUtoYkFHUjVWaGlxWko0YUxISVE5V0p2Q2UxaF96eEVfNlFqM0tXNFVXbjA3dUtJNl9lY2ZJX2RTbnBV?oc=5",
+   "date": "Sun, 29 Nov 2026 05:49:54 GMT",
+   "vu_le": "2026-11-29T06:00:36.349516+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "(LD51V.NX) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCdGtIU2tsLXpvR1liUHJQSmZ0cnJnWDRncDdLN3RUbjkwVHR4WnVJOUN4NnNiMFZtdzZvSk9rcWJDV3lNYlhfWXIwSmlQczdxSVdWOHp2SEUtN1Nocnc?oc=5",
+   "date": "Sun, 29 Nov 2026 03:05:51 GMT",
+   "vu_le": "2026-11-29T06:00:36.349516+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "MOTILAL OSWAL NIFTY500 GROWTH 50 ETF Stock/Share price , NSE/BSE Forecast News and Live Quotes - Equitymaster",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWZiLVcxbGdOR3VDWWRqRFJPcDNRTzd2MDI0S01wTk9DQXBEbXRGeFBFUVhqaWV2b3BuWThPTzVXTS1OZkIwRGw1Y0RfSGduTS1XYW5UMkVCS1ZhLVUxMC1xeVJpVjh3MTJUZm50QXRRV1lmZkdGU3g1UkhlaTFKdnZCdWpjaWZqS0JMQWwxMVlQOVRZS2pxYVBmbkpySE1kdWNhMlRxYjk?oc=5",
+   "date": "Sun, 29 Nov 2026 04:41:15 GMT",
+   "vu_le": "2026-11-29T06:00:36.349516+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "What Does Coca Cola (KO) Gain From Its 75% Africa Bottling Deal? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQkVGYUtFLW02QU1QbWpPZ2I2NkN4RlBlNTRuT0ZFa2FBMkVKYVlrVVJpWUJDMG43OGIwS3A0OERwcWRMWG15bEQ2YXAxcXRVVHBWRnUzai0wNmpWWHVLMVAxeGJvSTJEb0xWUUdNeDN6dDBLVmFTeXU4a1B5TXZwenQtR2Vzc3lvNlR2YVFjWWlsZUUxWnE1b1FRc0ktX1dfMHdXNXIzUFhSOW1GdEtJMmo4RmJoTGo5LTJhTXFJMkd6eFNRZnhoRExYOW1TUllBdElpNnByQnnSAdgBQVVfeXFMTUJFRmFLRS1tNkFNUG1qT2diNjZDeEZQZTU0bk9GRWthQTJFSmFZa1VSaVlCQzBuNzhiMEtwNDhEcHFkTFhteWxENmFwMXF0VVRwVkZ1M2otMDZqVlh1SzFQMXhib0kyRG9MVlFHTXgzenQwS1ZhU3l1OGtQeU12cHp0LUdlc3N5bzZUdmFRY1lpbGVFMVpxNW9RUXNJLV9XXzB3VzVyM1BYUjltRnRLSTJqOEZiaExqOS0yYU1xSTJHenhTUWZ4aERMWDltU1JZQXRJaTZwckJ5?oc=5",
+   "date": "Sun, 29 Nov 2026 04:12:25 GMT",
+   "vu_le": "2026-11-29T06:00:36.349516+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Binance gets preliminary approval to establish Asia hub in Bhutan - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONEN5SDFJSGNFbXpYaF9PcDZQU2lLdWVwRnBibjJOM1dlZmZIUVU3eThfcFdQNnFibjRiQjZ3TWlHUjJ4OTRPb2Q0Y3d2T0U1c0xBNzFlZ0Q3TWppRkR5Ni1OQ2t4bG5VMzU1cl90TFp6MlZLWFhBajhfdkRTaWxhdmVxNGpJMUFTVXlTQXZ5ZDZjbTVZZ3VjZXRzb1RMRmFDUFBfdGdlei1DRzYwSmY2dzdqcUFSLUxBTUtCS203aVpiQVlp?oc=5",
+   "date": "Sat, 28 Nov 2026 11:50:53 GMT",
+   "vu_le": "2026-11-29T06:00:36.349516+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Stellar (XLM) Drops 2.5% Amid Weak Market and Downtrend - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpTDRRR3VJbU9kZUpDTVAxS29hYk5rbWVIRFZfZFowRmlpUl9vTlFxTHRJRnk0bXVSMzNJOUswaU1nMll3aEduWTV1NlFpZmRkbmtCWFhoZ3R0U3pVZV9lcUVhWjgxQjBTY0kxX3BPZXI?oc=5",
+   "date": "Sun, 29 Nov 2026 05:04:00 GMT",
+   "vu_le": "2026-11-29T06:00:36.349516+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Surges 11% In Best Day Since IPO Boom - Forbes Middle East",
@@ -6391,69 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFRnRWF2VHlrNUtIVTJmZ01CVldTN1pRalA3Z3pSSnlhOHdkeWw5bkJTUUdLN201ZG1wRlBPZk4wYjh1eFBDVGZDRjg5aWEyNE1DLW9LdVBKZjBIVFVCV3gzX0ZkVTd4c3FQclNxOHQ5T1R3Z1NOQkNrMXVRTmk2ZTlqcGlYRHdDM2psSkp0Rng4UWZ1Ul9NYXZDU1M0ZWJDNnhxUTJJTzlocHkyckN0RDBR?oc=5",
    "date": "Sat, 28 Nov 2026 04:18:24 GMT",
    "vu_le": "2026-11-28T18:20:35.822053+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Une série de données économiques façonnent le prix de l'or la semaine prochaine - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUzFNQnExMXU0X2NSRTJuaWVFQU1NQmhmT1N2MFhmWWNkR3I0ZFFNNVhQQ3FOT3Q4VHhBN2s0U2Q5Ti0xNXJ6aTh5UE9pcEFtRVVncEZSWHdlclFoNk85M3JwS1R6cFFYZUpjbnB4alpqVHVXRXNQcE05ZGZQQ3pFQVlLZi0yTjg5NVRGVl9WXzJwblk3OU1uVFRGVDVrZw?oc=5",
-   "date": "Sat, 28 Nov 2026 03:09:20 GMT",
-   "vu_le": "2026-11-28T18:20:35.822053+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China stocks surge as Beijing vows stronger market support - Business Recorder",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YWUN5WEFrWXRPM1NCY0FaSFRXZUJEM1ZGU196MTVKNk1jSGZVTk5PTDFQVi1XN1M0WXZMeVpwNW1ubFhYdk81YUhFcFdVRG9LX2xVNmRB0gFWQVVfeXFMT1hZQ3lYQWtZdE8zU0JjQVpIVFdlQkQzVkZTX3oxNUo2TWNIZlVOTk9MMVBWLVc3UzRZdkx5WnA1bW5sWFh2TzVhSEVwV1VEb0tfbFU2ZEE?oc=5",
-   "date": "Fri, 27 Nov 2026 21:09:37 GMT",
-   "vu_le": "2026-11-28T18:20:35.822053+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "4 Defence Stocks with Robust Revenue Growth - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdVFINkhiZnAxc2MwY0VxVXBKQVlndi0yWS1nQUhyWThRdFpTQ2lWZnVwRkhvazFFblg3N0hLNkpkSkNxNHBPTTJ5Nmw3d0NPMmZqQ3lLb1U1UmZEYWQ5eUhkbnhSUXYtN2lDWVd3RF9TZUNCME0xTk9weDhoVXMyeUg1ZkIya0FLM05OV19vWFB1akdrdmI3NXRTVDJ3VEFLUG1rR080UjYzMmV6RE5jc3ZMQQ?oc=5",
-   "date": "Sat, 28 Nov 2026 09:46:28 GMT",
-   "vu_le": "2026-11-28T18:20:35.822053+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Hypothèse de Riemann : un chercheur d'Anthropic dit l'avoir démontrée avec Claude, Elon Musk salue « la superintelligence - SpaceX France",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56ZXhES1JBWnVtWFJnWXh2UUNXVFQ1T3VzcHRuWlNJLTdWNkJrdTdiZXFvOFRPWkx0X0JzRWw0YWlzT3lUSDQxTGZNNXdCRkVWZ05lc0U1alBBNy1QQmFIWVZEdWtvWDZFQXBkQ0trUHNSaE5sVFE?oc=5",
-   "date": "Sat, 28 Nov 2026 10:07:28 GMT",
-   "vu_le": "2026-11-28T18:10:36.833709+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street ends a chaotic week on high as AI remains in focus - CNBC TV18",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUkJiUXZHZTlnRmR1aldsTWhjUkFKN1Y1bHVRMTljRkIxd1JpSzZYRzdJem5nOWpJZ0pVcEl5blEwSzVMTGNKaVMwc1JhYkJDWDlMay1jek0tWFdiYVIyenhKczZISkFMQlNLdHlPS2dDLTZsYkNZbEU4VkZlbzByN05BdnNmYXNGZ19mZzdLZmtmRk1YMnlvTEQzdlczaGtPTVVoTkhtUllJY1gzZDZyQzN3VHpsYnRxNzBobTNfLXYzRmhCNDdiQW4zSdIB0AFBVV95cUxNcGRSQXVaYXJHWEFpaTZRNTB4VXVud1JHSEZMVjQxX1czZXVhRnJvM3o0SXA5RWh0MG1sUnJLQVdMNFVHY0JJNjBZdlZtUXlKc0xZUXdJc1VKZWlOd1FmNHEzYWZBUGl1X1RzcElzSTJNVzVwLUYweVFBQlRhX1E5Y0JIcmhZeGFBMmNpVmJ0UWlpMWlqSlZNVUdySEF6S3I1ZDhkM0gwWmhSLWJzM1FNTlpzUXpGR3dhQkRrc2dic1dWQjZRQ3ZoLXhGdS0xbXJF?oc=5",
-   "date": "Sat, 28 Nov 2026 02:56:18 GMT",
-   "vu_le": "2026-11-28T18:10:36.833709+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "AMUNDI Cours Action AMUN, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aNk9jNWFDR3JXdHhEUlpXdEJMbWJKckYwSEpwak5uT0Zhek44ZGV4LXY2U0IwR3lENjFWOWF4dU5jdXRaNmNaZHdxUlZmcmJYczM4?oc=5",
-   "date": "Sat, 28 Nov 2026 08:54:06 GMT",
-   "vu_le": "2026-11-28T18:10:36.833709+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine la semaine dans le vert - Yahoo Actualités",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IUjFhMXNWUnU3dzFQbVFvbGN2aDFkOXVDTkZoZ0NpYnNwTHRJajNzWllWMV9rb1VfbmM5U3NHZWc1cUVOYWEtbzhTU000ZV96U2RMTExkMGd4bGNVMGxjbzJoX0lxckFPSVVaTl84ODN5SjZBeFNWRzY4c21CNms?oc=5",
-   "date": "Fri, 27 Nov 2026 18:11:36 GMT",
-   "vu_le": "2026-11-28T18:10:36.833709+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "S&P n'abaisse pas la note de la France mais revoit sa perspective à \"négative\" - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY3RpakJMd29JY1FwcEFKdi1oMkdNbVJOeXltNXpneDEwaVFzUTNVeVF2TkdlTGd4SUI3Q0poaC13LXg3WUQyd05qenVtWlcwcFpGcW9yR3BLWjFXZFh4T3hQdFViVHdGTkVaYW9DOFV2di1Qb3hWVEx6NUJzOFFzdUQ5dXBVYzR5YWRSSXdYTTUzVnF5UG5jQkYtWGkzQ0VIZmw1bnFHSDd3YWQzMWpZcnBLSU9pYlU?oc=5",
-   "date": "Fri, 27 Nov 2026 22:33:00 GMT",
-   "vu_le": "2026-11-28T18:10:36.833709+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2pNalFVMGZENzRtWjV4TnJYZ0oyV0lfZlNjNF92ZGNlUVBkeGQ2YWF5encyTzBMdHRPMlo2SXpNWmQxbzZWcWdILTZEeHRKcHpodllzMzVIMXFSODU1VzNDWC12RUtXU201Z3VoR3VKMEFJTklkZVR5blZXWTNHeXdXOVJzTjVtRWFZRWs3R3ZTbS0xOW1yQmFlWWQ0QS1TNWY5ZndWRmFTc2w4N3c?oc=5",
-   "date": "Sat, 28 Nov 2026 18:00:02 GMT",
-   "vu_le": "2026-11-28T18:10:36.833709+00:00"
   }
  ],
  "erreurs": []
