@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T02:40:38.892443+00:00",
+ "mis_a_jour": "2026-11-29T02:50:38.235573+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54166.17,
+   "prix": 54218.91,
    "devise": "EUR",
-   "jour_pct": -0.19,
-   "mois_pct": -22.19,
-   "volume": 2.20068847,
+   "jour_pct": -0.1,
+   "mois_pct": -22.11,
+   "volume": 2.21094446,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3395,6 +3381,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "GCL Technology Holdings (SEHK:3800) Stock Looks Like A Bargain On Sales - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlJkYjhIYTBzeU9uNjg2UVJTMHpNeF9uWDNoZmFodndnVjRsRERnZ3hHc3lxR0lKd0hyZGFOQk5TZFR6clpKQ0FEWk5UdEFlc3VPQk1seEQxeEt3eUZwMDFJWFcwSFVqVFJYdzdzaEh6cUJpUEF5VlJYNDVRNXZKUU5uV2thOW5lc3Z6Z3Yyb2xzMU5ITnJ0dzlRcGd0QzA?oc=5",
+   "date": "Sun, 29 Nov 2026 02:12:00 GMT",
+   "vu_le": "2026-11-29T02:50:38.235573+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Melexis (ENXTBR:MELE) Stock May Have More Upside In Its Cash Flow Story - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRzJHcjdMSDVXZEIwNkJqOTdmb0FSdDJ1VmdHZ1F3QXNYUi11RWRqZzNaLXdWeGdHUWtIR2RmRVR5SHlKSXJIZkppRHBaOVM3ZXdNbnZKYXFMTkFVZEJTV2V0U1pmRHBTRlNMT1F4S0dRZUwwUk5hNmV6SkFTRUhCZDU3UktKdnNGNW93czk3bjJDb3hoWEFnZlFn?oc=5",
+   "date": "Sun, 29 Nov 2026 02:11:00 GMT",
+   "vu_le": "2026-11-29T02:50:38.235573+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "A $500,000 Stake in VOO Lost $41,700 in the S&P 500's Worst Week Since April 2025. Since 1950, Buying After a 10% Drop Has Returned 15% on Average a Year Later - 24/7 Wall St.",
@@ -6439,20 +6453,6 @@
    "titre": "Stock Market Today - JournalArta",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTm5hNTZJekNqSjBZRmxfcU9PbFZMS3ZleThGWXlWR0JqM0tLMlNDTGxrUTRYUWZDRURhWTQzRFEyLXhhdzdnbVdTMGU4V2dwaGZmMTRvbXBCZ2FaTFJDUTM0RkRRblVKNjg2SmU5bWZjMVhTZ0VZQWxZYy1EaERBNklPMzd4QnRsRFRjdXJUclFRTmpObWVkVmpZRV9CaUh4UTlzRkRWdmdRLTQ3REJBczB3QnpHVnRq?oc=5",
    "date": "Fri, 27 Nov 2026 17:34:44 GMT",
-   "vu_le": "2026-11-28T16:00:34.683959+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Dow soars 600 points, Nasdaq over 2% as battered AI stocks gain after Thanksgiving - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRHhZeUNlRVQyVl9LWV9EeWltV0RoNUdVWEFTSjgzSHFVRWktMDJOU1Zod2xvdWxMazc5UlJfZVpoeXJHaDNhTlVYVlcxYV9LOUczd3VyNVpxVGVnV3o0SmxoaVBPejZpSE5UYVVSV2FnLWh0QXpTRzRQRl95UTFKQmVCUkRzd3l0aWFHaUF0QXdvWGMtWV8xd0JPY0UwTFYzY090VGgxNEtvTFQ4dFB6YWgyTTZpdHlRR1pXWWdSd2c1ZHlVWjNKMGZUT3NhX2lhN0E1VmVoN0R3M2x2QTVDWlY3c2pnMFBhYy1QWmltTUlrRkRkR042YTJLcnhCNk3SAYQCQVVfeXFMUG1sMWJuNGlNSHFCQUQ3UHAtNW1NajlHcmJwM0hjTUJwN3JiUlpkM1VXN29vUVY0ZXlRM3VrT1FhdVZNWTBJbzlYMXM4NmdPVmQ5UHJIVUtkczhBMGotYkVtd3VqVmIxY0daZE5zOVdrZnR1ak04eU1hR2Y4MlU2dnVaNWFlVTBwbHVUQnZvazdxVjNZUWZKbXZseENDQk5vZUpIUTl6aFhRclp0RndaZEZadXJhSS0wd2ltNVA4MFlJVWp4MVdld2JpM21RUFRxSVJBY0hxVzh1bHdidVNjTUkxb2FWM2V5dmp4N0tZNTFfQWxzZWkzNUFNTkt3SHJBd2pBSGM?oc=5",
-   "date": "Fri, 27 Nov 2026 18:16:29 GMT",
-   "vu_le": "2026-11-28T16:00:34.683959+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "FPIs buy some more, but D-St slips 1% on tech, consumer drag - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONkpLaVdKcEUwLVl6QnZqUUpRYXNhRGpSSXlhTDRMank0ZmZPNTByZWZSb1hpaF9NX1hqTW1rWGx4WXRZVHBaUWZlUGlCdE5obDljSi03RF8tTGwwVXhYZU94SHhwbjQwc21HdlpYRW5oWjQxUDZqUTEweFBXUGlidVBnV2g2Sm1FVUlORVJkc2YyMkY1Q1lUa2d1ajNJQWxWQmk4amlpazF5S3dPUXVJckl6Y1Rtd3lxaWlPUXU0SmtEV2JUQWZObTFMRdIB0AFBVV95cUxQTlpYS09RSEkxM1FGU3dKMWdXWFhDY3RxNWVFRnhMcTh4UGFCRjVRLUFua0Vkby0zX1FhQUJtQXZ3ODNzcklzMnIwN2J5YzYwOGMyLTlTbmVkMEZXQmFVMTNWdWlMY3ZvdXB4c1pDVHNJMjRRTzVmV1VjVlh3NUMyd1Q1V2xWWTI0X0hzdXpxQnhrQzA3NEN5bTlvajFXMUFyalk2TjhVQXVDZXFxV2hEdUNEa2lqamp1Q3JYdUtJQm9fRzF6c2M1a1Q1YWtUR05z?oc=5",
-   "date": "Sat, 28 Nov 2026 04:16:22 GMT",
    "vu_le": "2026-11-28T16:00:34.683959+00:00"
   }
  ],
