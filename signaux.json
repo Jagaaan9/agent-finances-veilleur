@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T14:10:41.621250+00:00",
+ "mis_a_jour": "2026-11-29T14:20:37.869376+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54622.22,
+   "prix": 54523.24,
    "devise": "EUR",
-   "jour_pct": 0.65,
-   "mois_pct": -21.53,
-   "volume": 71.14051979,
-   "volume_relatif": 0.34,
+   "jour_pct": 0.46,
+   "mois_pct": -21.67,
+   "volume": 72.05285067,
+   "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3379,20 +3393,6 @@
     "mois_pct": -12.14,
     "volume": 447055,
     "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.2,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's IPO Broke Records, But Should You Buy ANT Here? - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeW5OUmN1cncxYWF1UHVlaHVxUy1oaklaTG1uYkZmT3pzYkdmSVhNMWN4LU8yM01kcHdaSmhMaVhTMWpIckZRMzQ3dFNxc2t3d1JvU0x5dWdzeUxFckhXMUlOcGdUZUZJc3hmVUowU3p1eXBHcVBoNENENHA0emtaV1NiQjJ0Q1FsOGdydWExSm1aY2RKTk9xYXY3QVMteHVVWGtiVVJZSktsVzBS?oc=5",
+   "date": "Sun, 29 Nov 2026 14:16:38 GMT",
+   "vu_le": "2026-11-29T14:20:37.869376+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Actions Anthropic : ANT clôture à 91,88 dollars - NeoTeo",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzF5TmVJdlM1X1FBaExsa1h1QnE1M2FWTHhuMld0VnN1bjl2T0JPSmNQeTF3QklEZWM1MlJsTEk3dTdzcElLbk0wZW1rX2Jfa1VKWVZhS3piZGdkMXNKVzNSMmZISW91MTVnMFUyNDYzM1lZLVozd3JwbERpUUJFQ05icGlZd0t5c2toNjNqVWQzOFFFWXI3T1pmQmFrcFhCendN?oc=5",
+   "date": "Sun, 29 Nov 2026 14:17:04 GMT",
+   "vu_le": "2026-11-29T14:20:37.869376+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "We May Be Witnessing Wall Street's 2 Biggest Bubbles Bursting Simultaneously - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY0c2T2hVQkI4NUdKcFBuQmdPdWRCN1dVUlZQT0VLbFAtZXFya2ZFcENnWTRiRHk3NFdaX25Keld4Y1BDZllYVGZEcWZTSDRSUlhENXNzems3XzluVnc0bnk2ZGNmb2Nibmx6eUl6VGtVUlhoX3VSUVhTX09mZWFsU053MnJCbmI3dzRTcjMySDRpcWpFUEVNdUl6RWR1blV4aWpvVXZKQThPcm5iS01icUFNZU8zeVE5N21mR3E5TWJzb0stTkIta0dUX3daTEhNazdfQWVFZlFibW43LUF6bXRMYllqWVU5MVVtYXZfRVZoeF9TUmc?oc=5",
+   "date": "Sat, 28 Nov 2026 14:26:38 GMT",
+   "vu_le": "2026-11-29T14:20:37.869376+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONDFyT0FJdTl3enp0ckFRYVM2aVlrS3V6X0xyUzFsMHBKTzZxWFh6UWQ1aFh0Q3Y4TmNKT3JEQk80ZzNTdDFyOS1zQUlsV2pZREloV01YZHBCeFA5eS1hQmo1V0RhUXBzNHJicVcwMktQaGgwd0J1dWVzaTA1MkZQSFhFNWpSREd1bUcxWk5EQkY0d2pqUDdMM0tnYjI2UnpjR2NfUDdUSGExUEhoY0hMR3UzRTRhQzBWNUY4QXlFVzlOUFdCdkZjTWJn?oc=5",
+   "date": "Sun, 29 Nov 2026 14:12:02 GMT",
+   "vu_le": "2026-11-29T14:20:37.869376+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Claude vous laisse créer vos propres applications pour Mac et Windows - Journal du Geek",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMDNNaWhVcU4wNGdhazdsVXpRc0ZpMVk5Ym1VTXE3cG9YQnhSNDdSQVlzRkZxSE1GRXc5UFNnd1JqSjJXSlFidUpIYnVNSHNPU3dUWEJHSUppeDNqeHkxVE5tbmtaZUNmWDVlMzFpN0kwWDBNeW1uZmk5aUt1TGtvT1UyZE5JNDFmNzY3SENJN2ZHTmFvMU1UTllhYVowOGtwdE1fZzJxQTB0b19EaFhEQXF6Q2ltMTJ0QXhlZ2doV3hLZERVeUI3U1NENzFIazd0LUNXcUQtdUxoemh1Uk1yVTFLS01nRkxLbkJja2ZSWkVZMk9kYzZCbm53aXktX3lSSHNQM2ZZOGRrZ01aVmw3TXhPWmpxUzR1SHFWTk9YU0tabVk?oc=5",
    "date": "Sat, 28 Nov 2026 09:28:00 GMT",
    "vu_le": "2026-11-29T02:40:38.892443+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "HS-CATL@EC2511F (16965.HK) latest stock news and headlines - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZQlRsUFhwNkdBbExOaHliSEFoc0VIYnNjSDhNY040QUpwbnhKaHZSMW1qcmFJMnd2bEZqT0lrN3REc2dVWUp1U3BnRFpxd2hXM29heW5wQTBVQlpUeFE?oc=5",
-   "date": "Sun, 29 Nov 2026 01:12:58 GMT",
-   "vu_le": "2026-11-29T02:40:38.892443+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Birlasoft Ltd Downgraded to Sell Amid Technical Weakness and Flat Financials - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaFd1THdSV1B5QXMxLTZlMFZteEl0T3JrVTRUemktOHplUEhXNHBuMEFfdTNfQ19OOURYNGkwODdaaW5sbXUzbEZTMXBTODZPSjhSLVN3S0RWM3N2MnlSeURfbzI2TUlHMTBqNFhsS3R6dS1jd3JXSHl0UE9WNlJTTVVSQkdrVm5vTmJNbDJ2OVM3Wmdtc2lJM21BT0VUQ1hHT1lwbmFoWjZXcTE4Zmw1TE4xS0RQS2ZGSnNBaUIwd1R3Wm5LUktab2VRdnJNYWE4Zlc2SQ?oc=5",
-   "date": "Sat, 28 Nov 2026 09:59:57 GMT",
-   "vu_le": "2026-11-29T02:40:38.892443+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin slips below its June lows as the Crypto Fear & Greed Index hits 9 - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zVnFQSS14VTFsaDgxVERJRUh5dWVWeDlVN3dDMWxENkdJcGdSMTB3N0NzS2ZwTndNWTRVX211WGtJeFBZdlBaSFo4MHJ4azFXV2VSUGFtM1p3bG83OXA0U3ExV2RfOUF3RmxEX1czRWkzUQ?oc=5",
-   "date": "Sun, 29 Nov 2026 02:34:29 GMT",
-   "vu_le": "2026-11-29T02:40:38.892443+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "SemiAnalysis’s Dylan Patel Thinks Anthropic Could “Beat the $300 Billion” Run Rate by 2027’s End. Here’s What That’s Worth - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNzhHLUVkcXBsWlM2ZnhKUm5mZFJ2cHo4Um5wd1lPczRzRjNmZUptTWNyeEpScmNyLWdOOGRiU2c0UUhCbUh5WjFjTVgybXpvSFh1NS1CdkU4T044UVYtOWxFQUNQd29iRnJ2X2VDSVRRNDh1bzhfOTRnZ3FlZXNKNDl5eG94bkszUVhfdjRkT2tCVnp6WTBQVXpFNWFKNWxFb2JRSjF6OWpUMHQ5ZFkwaG84Z1lCeDdNcVdVemhyWDJqN3lseWIzQ3JpRXBlWTN1T25oaE5FOTlhd0gyTjYwc24wdF9NTGxy?oc=5",
-   "date": "Sat, 28 Nov 2026 11:33:39 GMT",
-   "vu_le": "2026-11-29T02:30:36.030048+00:00"
   }
  ],
  "erreurs": []
