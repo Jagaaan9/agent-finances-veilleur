@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T13:50:36.870591+00:00",
+ "mis_a_jour": "2026-11-29T14:00:36.412508+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54348.42,
+   "prix": 54561.19,
    "devise": "EUR",
-   "jour_pct": 0.14,
-   "mois_pct": -21.93,
-   "volume": 67.98633785,
+   "jour_pct": 0.53,
+   "mois_pct": -21.62,
+   "volume": 69.14498236,
    "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3393,20 +3407,6 @@
     "mois_pct": -12.26,
     "volume": 692191,
     "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nasdaq to launch 23-hr trading from December 6: How new US stock market schedule will work - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZFNlWEJ0Z0hrN2ZOUUFaOGNkcm1aMFB1TDBCeEdhNE5rdWZmUUp1NTQtZWtoY3AtYzFISW9heW0yTGpUWm1kNjVubG02TG1SekJzRFY4QWc2VmIwNjBGRTN6eWktU3VzYS1sNG82eWM1a1lVTlc1UC1vOVZONUNaZ2hkNmkzclJzbFpTcl9BVVZqOXBhSlpWVnp5TjcxOUlkcEljT3Jpa2ZpMkI5U1ltemNmNWM3a3dnc283aTE1T3hCOXU5VWlCYVUwZF92ZHA4YXZfRzM0TVRWblQ1UDBVN1g1X2NIQkJy0gHvAUFVX3lxTE15aGtOZURfQ05qR3RsWGFtMENNMHZtMGNOUmo1YW0zMlZjdGtCWUJEOXFuQzB5dHNFaUZEbzlIVnpxQTMzUDdpZUpSU0JydWY4ekM5Q1pkRzA5SlI1SjVDLXRKUVFQVTAtR3NWcWJncmNVVDdKMlJ5cWxoTVBEeE50WVZKLUhjcmpNTndWcmx1RWVWQThxTXotajVkY2pNTFhBQUl2ZzJPOVZSVk84ZmNBQ0lDRTQyU2o3VUEtNWc1Y1JkYVlmRDFyTWZUejhBRmRsZUZPVjNBTEQtdFZoaG9vLUhhZ1pQSS1RMUxvS01R?oc=5",
+   "date": "Sun, 29 Nov 2026 12:39:54 GMT",
+   "vu_le": "2026-11-29T14:00:36.412508+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "5.0 magnitude earthquake causes damage, forces flight to abort landing at Los Angeles International Airport - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPczl6cmxyd1U1TXgzY3M5V2dRMUFIRV91a095REVqaEk3MGs0VlZDa0dNdkVqZFF3WDFTVjBiUTY4SFAtLVc3TEUtRjUzLTQ2NjdfaDR0V1FKS0Rjdmh0eFlpdU1EcHpUdGxaM0w4NWpxWU5reExYdklfejl0TEp1Q3Z3R2twRG5ENk5raVpkOVRXa2NOQTVncTY2bF9ta3Z4NkRIN1BZRC1GdzN1ZVQwSHNDMHN1d2hhQVRmTDVlMEg2M3ZtR0ZYVTVBUm8za2UzV0dNc2JlQQ?oc=5",
+   "date": "Sun, 29 Nov 2026 07:38:20 GMT",
+   "vu_le": "2026-11-29T14:00:36.412508+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Investir dans Rippling | Comment acheter des actions avant l’introduction en bourse - Securities.io",
@@ -6439,20 +6453,6 @@
    "titre": "110 Teams Compete in the 2026 Robotics Skills Competition - USA Today",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVUJSdE5xODh5RVg5dzNOVVdWMXB1N3NmZTBsS2VnSUFiY3lHdlhEX1VvdUFXb0lNRUp3bVBWbEtlYUtJNVl3OGxSQ2l5eGxBVzFLYkkwWi1oemFVSm1HWEZWSC1Lc1U3MkxKS0s0aDRCdmFHZ1h3VVU0eHA0MTZja2hoUlVVbGFTRUJJR2NzWVVnSjdlTnZKdWZkbmM4QmNHTXlPVUdLZ0t4SUJMTHc?oc=5",
    "date": "Sat, 28 Nov 2026 14:49:02 GMT",
-   "vu_le": "2026-11-29T02:20:35.694176+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Vita Coco Company (COCO) Has The Market Watching, What Is Behind The Attention? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeWJ4Q2gtRE54anZMM2NreWp5UjdsVVE3UEdKX01aQU00ckt4bVZCVjdnNFJGdGIwQzRGaEVYT010YjZmSEg2VXJvQjRMVWM5enNLb3Z1bEdRMWkzSFVTY1ZZbHhBa3NXR1lGdDUybTJDREM4R1NjZ05ucnNjLUVJODJHaFlZNmJPanRlMGxIdGdtSDM4Sm1FajlmaHV0SWhUei1uaTA3RnFTM3NRUnFmbDEtNkN5SGpPZm5rbXRHT1IzTHlyamtQOHhqaXNNWXFzQklnOWFKNzbSAd4BQVVfeXFMUHprcUJFb01lbVpRSWdPaWhVcWZQR2ZoSU11UkZPYTQ3eVNud2t5VDd3YUcydEQzOEF4TDdrYVNGb0I0WnV5R3JIaG4zOUx4dFM4OTlnTGtDQ3lEejJkVmdDTUJaUU44WXZ2dTRHbi1IRE82REU5c3dLRUNCVDJ6VkY5cjNHdldaWXFCQUFkMDhXdmg2YlA3dHZINmR1WDhpYzNsMk1iNGlEUVF6Nnp4cEtnaGI1NnJZMnpFRU03Mk1vcDlwNkRMNzV5YlluM19UQk1ZT200ODlIazVmcmtB?oc=5",
-   "date": "Sun, 29 Nov 2026 02:07:41 GMT",
-   "vu_le": "2026-11-29T02:20:35.694176+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Wasatch Emerging India Fund Q3 2026 Commentary (WAINX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDNUblIwSVQtNS1wMjRHMlN5TEJ1RUZrNllHenBBbElNRTBWRF9Bd2dYTENBTnkzd2praUdQXzhuNHFHQ3JuZUFxWXRRNmNJcEpSbW5SS3NSZUd3UnRYQUNDcXZvVDNqdEFFU3VweTdOWk5sSDFrWkMxdzdzbFdqbnl6WGxEZVBWcG9GUEpwdWo?oc=5",
-   "date": "Sun, 29 Nov 2026 01:05:00 GMT",
    "vu_le": "2026-11-29T02:20:35.694176+00:00"
   }
  ],
