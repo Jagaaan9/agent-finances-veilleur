@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T20:10:36.727340+00:00",
+ "mis_a_jour": "2026-11-29T20:20:36.492295+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55230.86,
+   "prix": 55096.3,
    "devise": "EUR",
-   "jour_pct": 1.77,
-   "mois_pct": -20.66,
-   "volume": 118.33420295,
+   "jour_pct": 1.52,
+   "mois_pct": -20.85,
+   "volume": 118.87474033,
    "volume_relatif": 0.57,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,30 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,14 +3399,28 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
     "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3655,6 +3655,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Claude users claim the AI chatbot is sabotaging their work - Mashable",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjN2Q2U0ZmdQa3B2d3VJS2lNSTJTQ0VJWmYyWXMwM0c5SldfX0lwYzRSQ0M1QUFuSTB1QllMd3JmV1VCRVB0V1VfbmZKV0U2SXdSZWRwNVRaVThFdUdDbjE5ZXpfQWFrMTkxSDJ1cXN4cUhoQWI2eFhaRWZtUFZ3SWlnVWg0aFFFc0E4TUp3QU92WWRncmpaWGtB?oc=5",
+   "date": "Sun, 29 Nov 2026 19:57:26 GMT",
+   "vu_le": "2026-11-29T20:20:36.492295+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "The AI Profit Gap: Rising Debt, Billions in Losses, and the Reality of AI Adoption | by Tasmia Sharmin | Nov, 2026 - Medium",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQkxNUndrZmpiWFB2V1NPaXpTX0lLcDJwVk84c1VBMnNQMk9CVjVRc196ZWJpTTdSVF9OQjBoNVBVLUxuRjBvdmZ1RlBSRWtBMW5YX3BGRGxfVVZiQ1p0TFZSNUYwd2FIODg5VVR6ek5Nak5FLURrU2ZaMGNkdXUtX1hMZ3ZJSjRHcjhpSWc2dTBGdVp4YU5kRjN1b0Nnd0tyZGgzVzRSSVJmby1ySkdtQzlCU2d2WWhFd3FqTjVYMURlckZueXc?oc=5",
+   "date": "Sun, 29 Nov 2026 13:40:43 GMT",
+   "vu_le": "2026-11-29T20:20:36.492295+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Global Markets Surge on AI and Tech Rally; Nasdaq Gains 6.7%, S&P 500 Rises 5.6% in Weekly Trade - Hindusthan Samachar English",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTlFOY19lOE1TSFZsQlVKWnR0Qjc1d3VxZzBDZjR2V1F5QXVOMWtXOGkyYUs2RVpiVUptNm91dV9nSmhmNXJEa2VUM0NtWHJEZms3U2FqY3lXcl84enRIeFYzbHJjLUpkQUdITnZDclJrTnk4WElPZnI5TlVtbmNzay12SlFkNGF2S3NodHNNUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 14:10:53 GMT",
+   "vu_le": "2026-11-29T20:20:36.492295+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "White House signals tighter chip controls as Nvidia faces congressional scrutiny (NVDA:NASDAQ) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSU5HemNYUTZMa1ZjTHpERlB5R0c0RkxWbWxkZzF4Sm9GRlBmTmxlelVvTy1wRERlX1FCQVNYQ3A0M0hsYWZRaW95Zm11ZHB0VHQybmtaSlBJZGFHR3BmaHY3azJ1VWRLODd4UHpjbEJBM3ltVFdyYlo3RkNjcEtHU1dqSTdmbzlvQm55d01jcUN5ZHBMRy1fQmNvb2thR1ZfZGxRY3owV2RWc3AyWTFnZzF6MEgyaW5jSnc?oc=5",
+   "date": "Sun, 29 Nov 2026 17:10:12 GMT",
+   "vu_le": "2026-11-29T20:20:36.492295+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Brazil’s Wall Street Revels in Getting Its Banker on the Inside - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVVdEbk9CbmpQUUE4eFo3YzBqdjNMeVlseDdpcE13c0dTV0w5cVJyTnNWblYzTDJxcjZNQ3lWUmhPN0NlbzRwMVpWWE5Xa1pndWV1MUw2RDhWUUR3NlZaaXZobzJ1bF9FbzZGaTJydEtTYVNPanY2QmZJR2lENF84MWtUQTZ6c1AzS1NjNVhubmJmQlZmWnBfWVVFWjlmbEhSbXVZWTVaVW1ZWm9kNm9mb3M2Um8?oc=5",
+   "date": "Sun, 29 Nov 2026 20:00:00 GMT",
+   "vu_le": "2026-11-29T20:20:36.492295+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "$175,000 in These 4 Dividend Stocks Could Pay You Every Month of the Year - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUWYzampkRDVMc1RzMXd4clQ2Y1dxNFN6bTdkR1YxempPY1AwU0FGczlsZ1RLSUJoVHpRVlhEYUszV2wxbFFuSG9xQTA3cm84UXZPeFRVd1EyTXp6UVJlNVlwTU51Y2hxYzJza3Zwbk9vUjJFYWNpbFEzMkdUeW9wQ043dHF6b01CWml5LWhBTjVQVVVxZEpCY2NEODQtdlhpc01qWlhwcU9QeGZoZEFKdU83Sk5jZw?oc=5",
+   "date": "Sun, 29 Nov 2026 20:17:00 GMT",
+   "vu_le": "2026-11-29T20:20:36.492295+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 29, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZU9veXp6c2VzdzFxYXRMQllTbFNwYUhxbE1FWElvZ19Nbzgta2NadFRzNmRlaks3WnQwOFhxVVhBeENSMm5xU1lRNDRWTzI0ZzZwVWE4WWtqd3VmQWczOU5kd0YxbnFpNmFxY3VHdGR0ZjVsT0RDMmxkUEhqa2pUbW9qUkhkUy02ZXJvQkF0R3B5SEI0TTQ0MF96N0JwTlVQN1VGZlBuSVZOcl9YRGc?oc=5",
+   "date": "Sun, 29 Nov 2026 20:07:06 GMT",
+   "vu_le": "2026-11-29T20:20:36.492295+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Fidelity’s Matthew Horn warns asset managers that delaying onchain moves could cost them - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Gdmt2bVlCc0V1STZOcXVIbzVWVXQwa2UycURpbTlzR1FlZGRJYWc5Z0VTUE9jZzhQai1QdlZHMndzblJNVzVMSzRTUkhPV0hOMkpMRHpET3Q4azBSU2F5NWJ0TnRNMEhZRTFfYlp3RjV2d2hIVF9YcmUxZFE?oc=5",
+   "date": "Sun, 29 Nov 2026 19:21:03 GMT",
+   "vu_le": "2026-11-29T20:20:36.492295+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "ABR Crypto: New Base Uniswap Pool Trades Near $2 - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHAxM0ZjbUV0VkNaXzdYMzNwTkhXYmZ6RGNGVzhNQlJ3cm1yOXdqZVVHMnF1NXJzS1Y0WVhYTVJJNXB1a0s4NGtsVjBtZlBHeUdEMlFlQVdWWl9MdjFzN1J2WHlraGVqU0QxREh2U3pzX2ZuR1JoU1ZCZmZfRzY3R19fNHZrRkktMW5tREFYOXhZeklTY0RWV3o1NTNhRmVQaTZEM2RqOE8?oc=5",
+   "date": "Sun, 29 Nov 2026 18:06:50 GMT",
+   "vu_le": "2026-11-29T20:20:36.492295+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "« Le problème fondamental est le modèle économique » : leader déchu dans la course à l’IA, OpenAI peut-il reprendre la main ? - Le Figaro",
@@ -6391,70 +6454,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iWG9wQW9zQklFamlrdUkwTHdjR3cybEJnZHFTZFRZMjhzenFxRlRSZGN6Q1FXM3NxOUpGWjNqWVJaeEsxajUtZjNVX3l5d2RpVG9J?oc=5",
    "date": "Sun, 29 Nov 2026 08:31:17 GMT",
    "vu_le": "2026-11-29T08:40:35.300287+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Hachijuni Nagano Bank (TSE:8359) Stock Looks Above Fair Value Despite Its Huge Five Year Run - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2dpaUEwNVpXSWN3MmppUUFNenpwakxPaEtfZlFTbWllLVV1U05fZDczZXZDbzNySnlFdlhHS1hLZERRaVBwakVxS2VxbTVOdDk0X2ZOUU5fVXoyb3ltMlBINnJxalVnQ0p5aG10UW90YzN6N1JnMjVSYVY4N09jMERWZDdlalRpN3lEc3ZmRTZOay1DZDVfdlNUejk?oc=5",
-   "date": "Sun, 29 Nov 2026 07:52:13 GMT",
-   "vu_le": "2026-11-29T08:40:35.300287+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Anna Olive Manz Buys 113% More AstraZeneca Shares - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUk9zRDJpQW1QRExydkhKanJva1lzS0hsNHZvdk1mOXFIZWVTOWlIaGdwbm5WTmNJUUZmTmxXLTFhSkF3ZG80QTQ0S2hNLU9nWE1nbHlnaEljd1loWjdwNDNRNHNqWUtacXVqcGxUTFd3MHVydTkzUDFrOUJ3QkV3cmFXYlV1Y1FvZ3M4RTlRMkhsTzc4MFdRQWV0anp0OUQ1T3dZdXpWMi1fR2lDcU9lYzF1V1IwZElQZ0NuN3ZLNXY3ZlVKWTNCQ0VFSTNEOTdXM1HSAdcBQVVfeXFMT3kwY2pselVUTGd5NDBZeHZsV1pIblRBRHc3cjFQS2s4dHByR1RDRGltTExRQ1hid0czTDJWaFpxTEVoM1BkWmtYVjVDX3RSOHpXYUtrN3JzWk44ZGM3dmYzdzMzQnV0NXZvYTBCU2JETDFqdjlxUzk0eVZYRUk2S0pZUWVmLVltVmtuTlktRjVkR3lwVTl0YUdGYllMVVNoZkEzYlpScm1vS19uNUZZTUdILVNtUTdLbWJCSzN6cVBCYURNRGxKM05XR0hpc0U5RmMyQnA4bzQ?oc=5",
-   "date": "Sun, 29 Nov 2026 08:31:11 GMT",
-   "vu_le": "2026-11-29T08:40:35.300287+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Rocket Lab (RKLB): Q1 $200M Revenue +63%, $2.2B Backlog, $663M Defense Wins, Stock Tests $83 Breakout - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcVBxbVJ6bmgzY1g2Qzh0Z1B4VTFDZVlBczJPSkVvWHVKMXZhUWNkMGZjXzVLTHRBUXlZUzhnVUh6SHQ4ZTlfVE05dXVPbFRFaTVFQkV6SHVqc3ZWbldYVFZ3Yi1WUlhfLW00c2U4Tkh6RDZmVEZqZWs2cnVVbkZzRHRYVWxxaE02bnRVQU5IdFF5dDdlRllweWhoQ2pNUFZ1ajJLLWl4d3duU01qcHpZVEwzYXVzaUJkWEhFSzczc0t0VTlmdTR4NXo0SUJSSE01dWd6UVZOeVlod0xxQThYaklRM1M?oc=5",
-   "date": "Sat, 28 Nov 2026 20:23:14 GMT",
-   "vu_le": "2026-11-29T08:40:35.300287+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "HawkEye 360, Inc. (HAWK) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtRzg2Tk5QRnhmcy1NWVVwekhJVXJodkVPV3V2bkJLOU9HX1NmY0FtUTVDYnBBLU9rVDREVl9iLW1kTFJ6bDdCWkxjQjhuamMyckE?oc=5",
-   "date": "Sat, 28 Nov 2026 13:51:19 GMT",
-   "vu_le": "2026-11-29T08:40:35.300287+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWG1ncVNBa2tGSy1lUGFraFlFMDRiaWhKcE45Ung4ZWpacVFsOUNQd0UtTWxQbURuUUtrOE9BejV2OGpvSmNxSHNBU2Z3RE9UWjA4QUJmV3dmaDNsSmZhYzhuSEM1T19WRlAxRWJVanJxS2FGajlyRy1SZEk1RWo0Y3I0RlFfdWtWdHBMVWpBX19LREh4Z2dHNUNiczk?oc=5",
-   "date": "Sun, 29 Nov 2026 08:10:00 GMT",
-   "vu_le": "2026-11-29T08:40:35.300287+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Cryptio hack: check the API keys of your crypto tools - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwejFOQ1Y4cWdBd1l2SUlUdk5NV0h6b25SMElRc3pPTzZxUXRhQ3JCM3AyMlRDZkI1VjRNalFDWmlvT1VhX0tkUmhOc0JPeEhFejk0RTZSOEUyc21Xdkl6eFM1ekU5Y3pYb2djQmVLWFl2ZlJ5X3hIT1RyRQ?oc=5",
-   "date": "Sun, 29 Nov 2026 07:23:19 GMT",
-   "vu_le": "2026-11-29T08:40:35.300287+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Has Bitcoin price bottomed as ETF outflows hit a record $5.78B? - Crypto News",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZVFhhaGFhb2wwTC1semJpZFRoT3dva05pa20xMVdRQVB4Sm5rdlI1aWhfZkdxN3Vzam1nX2gwNXFPbFZFMmpNNW80alVsT2IzVEdsWUVxbXhXT1pOZl9tNjNYMHVtTTE2QWx4cktn?oc=5",
-   "date": "Sun, 29 Nov 2026 08:03:02 GMT",
-   "vu_le": "2026-11-29T08:40:35.300287+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Gives Back Weekly Rebound; Ether Weakens, World Liberty Financial Plunges 60% - bloomingbit",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9adHJvQnN3aFhoLVMtcmt5V293YTdjQS15MXF6ay1Ebl9jaFQxV01FQzFIbXVaVnItYWJ0MnozaWpGdTlSWXU1VFZMdmVjMnFPWndrQg?oc=5",
-   "date": "Sun, 29 Nov 2026 08:20:10 GMT",
-   "vu_le": "2026-11-29T08:40:35.300287+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How to check a new cryptocurrency: presale to listing - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GLTQ3QUNiN0hSbm9aZ2FnWlJDSm9XU1puUlVYLUdlNWRXNzNhV29KR0VxR3dyalBEaURyZ0hNNFNWT2hWRWpzVXFMdWd5MlBVOUZ0RVpaTXBHTFBKR2lRcEJ3eWFyMVlpU3R3?oc=5",
-   "date": "Sun, 29 Nov 2026 03:28:15 GMT",
-   "vu_le": "2026-11-29T08:40:35.300287+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests"
+ ]
 }

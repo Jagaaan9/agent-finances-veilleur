@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 55230.86 EUR, jour 1.77 %, mois -20.66 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 55096.3 EUR, jour 1.52 %, mois -20.85 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -226,8 +226,8 @@ POSITIONS ET INDICES :
 - IX Knowledge Incorporated (TSE:9753, secteur Commercial Services) jour 0.9 %, mois -5.09 %, prix 1342 JPY, capi 12727808559, PER 7.4, volume x8.8 la normale
 
 ÉCRAN Inde : plus fortes hausses :
-- Solarworld Energy Solutions Limited (NSE:SOLARWORLD, secteur Industrial Services) jour 20.0 %, mois 10.5 %, prix 121.56 INR, capi 10535061261, PER 9.4, volume x39.13 la normale
 - Goyal Aluminiums Limited (NSE:GOYALALUM, secteur Distribution Services) jour 20.0 %, mois 23.43 %, prix 6.9 INR, capi 1001984170, PER 28.6, volume x17.7 la normale
+- Solarworld Energy Solutions Limited (NSE:SOLARWORLD, secteur Industrial Services) jour 20.0 %, mois 10.5 %, prix 121.56 INR, capi 10535061261, PER 9.4, volume x39.13 la normale
 - Goyal Aluminiums Limited (BSE:GOYALALUM, secteur Distribution Services) jour 20 %, mois 26.49 %, prix 7.02 INR, capi 1001984170, PER 29.1, volume x52.33 la normale
 - Waaree Renewable Technologies Ltd (NSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 23.4 %, prix 825.7 INR, capi 86154609956, PER 18.5, volume x233.67 la normale
 - Waaree Renewable Technologies Ltd (BSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 22.52 %, prix 825.4 INR, capi 86154609956, PER 18.5, volume x128.17 la normale
@@ -286,10 +286,10 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
@@ -310,6 +310,15 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Claude users claim the AI chatbot is sabotaging their work - Mashable
+- [Anthropic] The AI Profit Gap: Rising Debt, Billions in Losses, and the Reality of AI Adoption | by Tasmia Sharmin | Nov, 2026 - Medium
+- [Marchés mondiaux] Global Markets Surge on AI and Tech Rally; Nasdaq Gains 6.7%, S&P 500 Rises 5.6% in Weekly Trade - Hindusthan Samachar English
+- [Intelligence artificielle] White House signals tighter chip controls as Nvidia faces congressional scrutiny (NVDA:NASDAQ) - Seeking Alpha
+- [Pays émergents] Brazil’s Wall Street Revels in Getting Its Banker on the Inside - Bloomberg
+- [Défense, énergie, matières premières] $175,000 in These 4 Dividend Stocks Could Pay You Every Month of the Year - 24/7 Wall St.
+- [Crypto] SOL price on Nov 29, 2026 at 4pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Fidelity’s Matthew Horn warns asset managers that delaying onchain moves could cost them - Crypto Briefing
+- [Crypto] ABR Crypto: New Base Uniswap Pool Trades Near $2 - Bitcoin Foundation
 - [Anthropic (FR)] « Le problème fondamental est le modèle économique » : leader déchu dans la course à l’IA, OpenAI peut-il reprendre la main ? - Le Figaro
 - [Introductions en bourse] JSE in talks with Dangote Group over secondary listing for oil refinery. - fullview.co.za
 - [Pays émergents] Brazil’s Wall Street Revels in Getting Its Banker on the Inside - Bloomberg
@@ -451,12 +460,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] actualites CAC40 8145TL 0127S (95E6S) - Warrant | DE000FH1BMZ3 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
 - [Banques centrales et taux] La semaine à venir à Wall Street-La volatilité des marchés boursiers sera mise à l'épreuve par les chiffres de - Boursorama
 - [Intelligence artificielle] AI Sell-Off: Here Are the 4 Best Stocks to Buy With $10,000 Right Now - AOL.com
-- [Rachats et fusions] Merger Filing Thresholds Vietnam: A Finance Team's Screening Playbook and Budget - Global Advisory Experts
-- [Rachats et fusions] Japan Tobacco Chatter Adds a Second Name to the Imperial Brands Takeover Puzzle - ad-hoc-news.de
-- [Rachats et fusions] Canal+ Secures ICONS Cup Rights Across Africa - Wisevoter
-- [Petites valeurs en croissance] 3 Japanese Undervalued Stocks To Own In November 2026 - Yahoo Finance
-- [Crypto] Bitcoin’s Longest Bear Market Yet: Is a Drop to $44,000 Next? - Coinpedia
-- [Anthropic] Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI - WXXV News 25
-- [Anthropic (FR)] Bitcoin, Ethereum, Solana : Les parieurs ne croient plus au rebond - TradingView
-- [Bourse de Paris et Europe] actualites CAC40 8100P 0927B (BM8UB) - Warrant | NLBNPFR2PA51 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
-- [Intelligence artificielle] Nvidia CEO Jensen Huang to testify on AI chip export controls before Senate Banking Committee on December 3 - PrimeXBT
+
+Sources indisponibles ce passage : 1 (exemple : actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests)
