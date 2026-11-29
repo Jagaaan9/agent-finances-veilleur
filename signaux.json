@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T00:40:35.824835+00:00",
+ "mis_a_jour": "2026-11-29T00:50:35.508852+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54130.74,
+   "prix": 54120.35,
    "devise": "EUR",
-   "jour_pct": -0.26,
-   "mois_pct": -22.24,
-   "volume": 0.5161374,
+   "jour_pct": -0.28,
+   "mois_pct": -22.25,
+   "volume": 0.52660746,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3421,6 +3393,34 @@
     "mois_pct": -12.26,
     "volume": 692191,
     "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Can Tikehau Capital (ENXTPA:TKO) Justify A Reasonable Price After Sigma Components? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUjZmOHloNnNOcmFIN0JJQmo2WEFsdmpZUmQ0ZC1LalJOc2g4UjVnNmVNbHVvZ3UzR0NJZkdUSXpQdmJmd0U0TXJSbWdBdzNydGNPXzBvWGk3TXBXejQtNGw0QXZfRmRfLVY0Qi1hdnM5MTFjY09WN09SVVpJTjZrSEdfNFRXYUU4Z3RlbnprSTdsUThJQlhrTDRRYm1ZSU1j?oc=5",
+   "date": "Sat, 28 Nov 2026 21:11:43 GMT",
+   "vu_le": "2026-11-29T00:50:35.508852+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Diamond Power FY26 profit surges 355% on strong revenue growth - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQXpJWUcwWGFTSXNwbFRwMllFNmlTSHo4ZVl5LXpBLXF4QkFTOUVCVEQ2RnN4UmREQXlKTGVXbmxacnU4S2J0U0RQMm01VE03eVc0SjNoM2F5c3BhSGhnaTYtcnRIMFVVOGRqdFdXb2RKc2ZUOENPbEE4REJXNVhfYXk0VndCZnpxOU03emJ0Q1RTSkU4QW5NZ1o3RWhWUGJTY0NmYkM5X1dRUWl3UUFHdWtILVFUb3phc3ZnVDUzdmlvMjZUcmxRaXFKWHBjand6NWJwcktCNDE3Tm16NV9yN0NFU1Y3eUNNbUcxV1loTTRST004UUNqRzRlQQ?oc=5",
+   "date": "Sat, 28 Nov 2026 06:33:19 GMT",
+   "vu_le": "2026-11-29T00:50:35.508852+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Trumps’ Crypto Token Sinks 50% as Billionaire Ups Attack - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd0hoekpQejZBQm1kR3pDUGRUYVBMZlhjb1EyTnpNWkxNVWpPeVlDQ2Q5VHphSTVrX0IzMzhqMThBTFR0aGd5SjB3X3Z1d1ZJbFpYeGIwRGRzUTdjc1BmU3FBUW9UaEZ0WkYtc09RVENzelJhZTVzTU1aNG15UXh0eEtqX0lNQWVlaHBfRk1QR3ZGVllXZms2R25EV01Mc0J6RDhMYVRaMjJWMlZTdlJGdzluTkw?oc=5",
+   "date": "Sat, 28 Nov 2026 20:27:25 GMT",
+   "vu_le": "2026-11-29T00:50:35.508852+00:00"
+  },
   {
    "sujet": "Défense, énergie, matières premières",
    "titre": "3 French Dividend Stocks for Steady Income as Budget Risks Hit Paris - Simply Wall St",
@@ -6432,27 +6453,6 @@
    "titre": "Retour au vert pour le Cac 40 dans un marché toujours très volatil - Investir Les Echos",
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNTJVcnhTT0RxdHFoVmxIYTRYU1otdzQ1UmlDcmRGSUhzdHVpSEk0QkxMY3Vyam5CSzliajNhazlnVnFxU1ZVLUZwenpaZVFXS3hhb2dFazJjTzZkZndZZVpWMTJNR0w2VzVqMFNPRXpJYjU5N0xvb1g1RnkycXRoeXd3cXJzeTVRWlpuWG1YQkVZZi12czlHZHZIRmUwWjhiVTJZWjA2NXhKWHhMQUk5VkF6QkhtbXpSR0Q2MUxDQ0NZeElFTVFRZlZUdm9JZ3NBaUpj?oc=5",
    "date": "Fri, 27 Nov 2026 17:35:09 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les investisseurs profitent des soldes sur les actions à Paris avant le verdict de l'agence S&P sur la France - Investir Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNYUczbTdkY1FoYWxlSVJaUkYxRkM2VnN6cGVPd25YUm9qLWRwWXo3dFN3eEhJUVFsVFBwWmM1UUJzRXloOWZCUDVZMHZBN0Q4dlNid0lEOHhfU2RTUzRoM1RsNnF4T0UwbGc2SDE4NzE5TFJoUGdOZWVXN0lnbDdlNU5RWF8xODFPMUhsYzZXek5QcEg5eGx0UjlGUXNHRUQwVFFvT1QzWGhZbFhXdV8xODFVazlqOU1mTmpDMkFIcHFtbHF4N0dlMHR1c1N1OUZVZ0hIUE9WS1RhVks2NkVjZnQ1Z0pDNy1scXBsUWNWaVdUeThqaXpuVjV1QW92OXUtR2llVW9vU0RZdw?oc=5",
-   "date": "Fri, 27 Nov 2026 16:40:40 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "LEGRAND Cours Action LR, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ad1dZVGJtUmR1Q0NOSEl4dHY3akowT25ncm1LcVJEVEVZSGJZRXlVS09Wc1FGMC1rSG9zZlNHTEN5M1c0NnE0cVpWeWhSQUJH?oc=5",
-   "date": "Sat, 28 Nov 2026 10:38:56 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "BUREAU VERITAS Cours Action BVI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaUXFaMUFxNnd6VnpWMFc1dnAyWGJ2aFVMaVYyNS1TajFvZU1EeXUyM3p1anJ1Qm9ORDE5V3RTWDlUekpmZkU5TjhQNjdqejEwNlE?oc=5",
-   "date": "Sat, 28 Nov 2026 06:50:48 GMT",
    "vu_le": "2026-11-28T14:20:37.070531+00:00"
   }
  ],
