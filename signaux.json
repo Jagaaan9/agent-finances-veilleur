@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T08:00:39.225568+00:00",
+ "mis_a_jour": "2026-11-29T08:10:38.317229+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54284.44,
+   "prix": 54274.33,
    "devise": "EUR",
-   "jour_pct": 0.02,
-   "mois_pct": -22.02,
-   "volume": 26.1050537,
+   "jour_pct": 0.01,
+   "mois_pct": -22.03,
+   "volume": 26.47579649,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "« Nous avions déconseillé cette opération SpaceX » : comment investir en Bourse sans payer le prix fort face au risque de bulle IA - Challenges",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeUhlNDRnMC14QjlLOWt4U25OS1doQ3VzSTFiRlR2bzIxSkNHY2c2aENldFVSZWd3NHpHZFQ2UEtpU2M2T1Fqbl85UlZyekpZZUJHWUpUTy1pcl94MDZNYWhzY19jcnNtSks1TVJmRlBpMkFHbEpPOElyVHJodmhnVEkyTGZIQVFHazBiTHdaUE9OWmNQTFZ2TVg5U0hUbnp5NVY0RHFVdDhVT25nQVNSUUZ6M2E2dFFIbUlTMWNhS0xMczR3LWw5ZGRwUmZ2SjU3NFFoRE9tQW9OaC02NzFrSWZoTERaXzhQUDFZTHBxNEhydzBpVVpxMm5yOXhPMmU1WU10QnJsM1l6Zw?oc=5",
+   "date": "Sun, 29 Nov 2026 08:00:00 GMT",
+   "vu_le": "2026-11-29T08:10:38.317229+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Michel Levy Provençal: \"Les entreprises ont trois ans pour adopter les agents IA\" - Trends-Tendances",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnpIWnNfX0hNYk4xeVRzS0x2MDJGT0lpSmtzaFZuSTcyUUV0a2xFa1pwd2hmNjV0b2pJaDMtZWlsTUFQM1htR2V5T1NoRHhvNk1NWlZFVWx6SUJuSVhrOU9FMF9rSVFfakcyZS1QU1ZMNGNGdHJLWTg4ZFc4UEpmNGtLdTdfd0ZyVkRNbWQ1VGlaWjZFU1FJZmpsbFRHazRtNUl1TlhYVXBkT3lEbkZBdkhJSUZoZw?oc=5",
+   "date": "Sun, 29 Nov 2026 08:00:00 GMT",
+   "vu_le": "2026-11-29T08:10:38.317229+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGZNSU9GU1pCRTU4cDBnNDJ0M3R4V3BodlFUbnlEbUhyamlURXp3dVFrZVVWUlhDZTdsYnRHZHlsZXdKSHoxTEpIWEd2MjExVVV1WlBBaENrbkZ0TUVEMTFleEpMLVJReU9uX3YzcDdSZm1UQmxEZFhKR21OZEVlVXJTWWdfUTlCZ1A4U2hOU29BdlVt?oc=5",
+   "date": "Sun, 29 Nov 2026 07:33:00 GMT",
+   "vu_le": "2026-11-29T08:10:38.317229+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia CEO Jensen Huang has returned, but not all suspicions have been resolved. Appear at the open - 매일경제",
+   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZOFREQzNqYzhTUnlJekhpMkpBb2F6WTFOQ0E4LVZ0SDBudWtxMjc1bWg4RlpOMlM0R1daZ2JwODFxcEk5c0VQRHFSUVFpVFE?oc=5",
+   "date": "Sun, 29 Nov 2026 07:52:27 GMT",
+   "vu_le": "2026-11-29T08:10:38.317229+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "SpaceX Stock Jumps 19% on Day One — What Happens Next After the Historic IPO? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONUc2dEV1V0hHS0hXV3pZc1dyc0Zza1otNXl2QnIwX3F6bTF3M2JLZk5aUFVxUE91YV9lX3B6dHllX19hel9jSEYtMnpaY0NVZ2s5OWJMSUt4U09ZMGE1Z0lIZ0RoQUtKQUZwOUFJb0hBVHIyMkh6NWE1N3I5QzMwcnFvQ244b3FGNHQ1TDVTZ2tQb3ZhQWRDMlZfdUNmU3hQVDBWX0ROb3JnaExnRVRiYl9ycm9wYUFuUHhJTkpwRWlCckswT1R3S0JvNVZlRG1ENks1QTA4UGVKd09lcm5JczR3?oc=5",
+   "date": "Sat, 28 Nov 2026 19:41:20 GMT",
+   "vu_le": "2026-11-29T08:10:38.317229+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "EU merger control foreign subsidies new: a deal readiness plan for budgets and timing - Global Advisory Experts",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOTl6b3FmcEpvWk90UXREYllZMGNGMVAwOTFELXhPbUlxM0RLclV5NjYzLTgwc2g0NWlxemdCcjNaTWlhcmY5TkVfTURBRzNCaWRzTHZ1cU96a0lubzBSSjZsdmQ1R0JxVWZLVV9zRFRWekFNYzRJcS1PQTJKcUd6dlZLR1NCSUV1RjFROURQbUhFcl9VZlNhZXVWcm5rT3c?oc=5",
+   "date": "Sun, 29 Nov 2026 07:14:25 GMT",
+   "vu_le": "2026-11-29T08:10:38.317229+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "(EOY5B.NX) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wWnFEeDYwMS1DQjFiOFBldzIxWEFiVk4tT2xDNjZGemxOSmtNVWFacnNuSGdjQzBnckRBcnhTYkRXQTBPMHVmTWdKTkJ3Tk1KYkZGZHp6MEFNaGhHbVE?oc=5",
+   "date": "Sun, 29 Nov 2026 05:00:30 GMT",
+   "vu_le": "2026-11-29T08:10:38.317229+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Narmada Gelatines Ltd is Rated Buy by MarketsMOJO - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGR4SFVlRDZ2OEt5cTdNM0RwbnlWOUgwbzlsbS1ETmFCWEJrcUQzNVhuamZ0d3BkUm1zZ0I4MFpYV3d6YTRFTktJLUpzWlJlT2hGTV9WVl93ZnQ3SVhBblhPOFhiUTl5WXBOeTVuWUJPbEo3bnRYZ00xUHExaHdldjM4NEJGOEF0QU5tZnRacGVfTUMxbDl5Wmk3MlVtVGJrMXNmUzNFWFJwODFRdlQzRQ?oc=5",
+   "date": "Sun, 29 Nov 2026 04:53:01 GMT",
+   "vu_le": "2026-11-29T08:10:38.317229+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "3 British Penny Stocks To Watch In November 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX1YtRkJVR3ZIUDFRRGZDQUVqNnJnaDFjOW0tcHE5cm43WkZqS3BuY29tUmg2dnBDTmE5enlyY0VTMlZiS0xITm1tRFZPNTczT0gweVpNUVh5MmlIV1EyMW5xT1FBSkYxNHcySDRIS3J1aTRWU1N5ZmQ1b24xc0EtOHFIVmNUWjZIeTNxemV4eWZQV1VnR211Sw?oc=5",
+   "date": "Sun, 29 Nov 2026 07:10:00 GMT",
+   "vu_le": "2026-11-29T08:10:38.317229+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSmRRcWZHV1pOUXVmYm1KZ0hVaHE2ZGpaYW85UWFWN1QyTV9RdkZUbldMckwtTVNXMmdFYlRBdGlQcjdlZGN3Rk1FeHZkVWJoMWRhcDNISW1QSEt5T2lRSGoya2VUdXJnbDdQOUZ5VTd0dlNrd0xyNUE1eGJxTnNWbWtXeXdodC1GbjBJRk43MW9lVnA3MkZPTTdnRzRLejVjNVdmNXcyRjI4aTZoTS15ZkFFXzJ0SWxRUGFSMThOcjJSa0lxSjFmSERidWFxU3lxT2VvM25zSFRaN1hWcXlVa9IB5gFBVV95cUxONENJV0pWVGlITVdEWkpFZnFvNGk0Y2RGdHRISnQ0TlNxOEMtNkJjNlJkbjFaS1VHemdqMHF4V3BxdDVFZmQteVJXYnlxZDB1WDlFNmJlcmhnZkQzWktmZUl5VHFGbEtSd2hRbks1bnVFZlJ2U0hjYl9tU2lQRnkxZDhTNjNRNUc5cndFaUN3QTNqTmw0M3JtMWRvdDBEYkp1N01ENGNjamtDYlQwNG9kWFR5QXFYSVJDaU90TUdPb3ZSQlRlN3ktRTdURmQtRkJ1UTlaT2dtNkRUclZwMlp0TUc2TWkwZw?oc=5",
+   "date": "Sun, 29 Nov 2026 07:29:53 GMT",
+   "vu_le": "2026-11-29T08:10:38.317229+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORzVFeGVTZlpLS1MtNEdGWFoyeUVtWV9fT3ROT2Q1eHpETGFIdV9OUWtHNlBLTjc5NTE2bS1nMllIZENrb1VveDNTbzYxVUtRaDEtZmw2SjZVdjlxWTNBazRRWFBuSUFtdzlwYmJqRDZ0ck1TTUNZX3RNMWtidjMtdmNRMF9CWG8xcE80X283bVNQWnVxelJEdnJsSEw0a3YyOEhvY01BVUJ4akRxb0E?oc=5",
+   "date": "Sun, 29 Nov 2026 08:07:22 GMT",
+   "vu_le": "2026-11-29T08:10:38.317229+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Graphique interactif du cours des capital-actions Flow Capital Corp. (FLOW.CN) - Yahoo Finance France",
@@ -6377,99 +6454,7 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnc3SXVkQUZpV1BscUtJXy1WaFBtWlpCS0Vfdlg1c0dDYS0ybEprTjlYSWg2a0JCdEgwa0dXWjVZSE5VY25sZkJTM21qTXBSQldVb081OFlfaE0wWm82NEhWMVVERWdNdHI3aHQxOWZTSmw4U18ydktUTXA3NGQ2LWp1Ukc5VFJuTzRBeWZvTU02b2d4dVJYQUJnaDBBcThYRkJCMDBfckI0MU5kdXlOb0E4XzA?oc=5",
    "date": "Sat, 28 Nov 2026 11:05:16 GMT",
    "vu_le": "2026-11-28T19:30:35.968941+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: This Will Be Anthropic Stock's Price in 1 Year - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTm5iaGEzcFZVb2hNZnJjOXJ3OVJ4SDAyRXFsZnJjejJWTU5saWNEczNXM2syUUdidkNCZ0dnTkI3VUJjTDVreDUwbk9yT21nVDRfTFNjSTZ6NXdTYjF0VVlwczVRRjNsRUVSTU5XQjd6YUpVWkVVNFp6MWhQTG5mWUNzMXNtYXllbW92MUtQcko2cC0yUEZDc2R2dFk3OGduN3c?oc=5",
-   "date": "Sat, 28 Nov 2026 18:50:02 GMT",
-   "vu_le": "2026-11-28T19:20:35.782507+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nvidia Rally Raises Stakes for Retirement Fund Investors - bsinews.id",
-   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSc2dUQUU4OV90WWRmLUVWSmZnQk1iVW1YU0xwOG1Hc2RtdC03S0tYSXNrdjBRdzNyd0VSdWYwWFZtbWk5cTc2LVFIRVJCOFdvd2g5Ykh4VDBVQ0I3bXJXY21yLVFKNEEyNVhj?oc=5",
-   "date": "Sat, 28 Nov 2026 19:10:00 GMT",
-   "vu_le": "2026-11-28T19:20:35.782507+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or mondial augmente de plus de 2%, l'argent augmente de près de 5,6% - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWnBxZHYyS0JMUmhkMTV5ZllEN1FUMHJFYnNQbVQ4WFNDZ3FWbFBFSjFIRFhnYXh0c0VScEdqQ1lleW5mUXRMS1lpenlSNDhpOE8tdTdEdlU3TDl3S2daSFlpbGc2V0NxMXFadUZTSm5MbmtNS2xtS0wtNjFrdzFmM1JXVUlMNUVFVEpPc29mRUh5YWxURURKQg?oc=5",
-   "date": "Fri, 27 Nov 2026 23:27:22 GMT",
-   "vu_le": "2026-11-28T19:20:35.782507+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chiang Wan-an re-elected Taipei mayor in tight race - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVJjRUtURVR1ODFDdE1qUGtmUVJDbDBhMGgxa3FtdjgzRlJhanJDRzZWbU1veWc1QnB5d09RVVQtQXZSZXBpUV85SzBCWmhzaE05SnZiYnZGWmRpdURwdTBCQVI4ZnlnRXoyZGloRmhwbExYV3hZTjhWX3dMejZFQmo2TWRJdWJaTUVIWU9DbTlXdkpGMnc?oc=5",
-   "date": "Sat, 28 Nov 2026 16:09:07 GMT",
-   "vu_le": "2026-11-28T19:20:35.782507+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Shanghai data center holding Nvidia’s top chips linked to Alice Huang - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jZ1IzZ2VTNk5seXhqTnlDUXBHd2QyenJMUVEyTFB6SkxXLWtXRTN4ckJwQS1WM0pmVXNKVjhZX1dGbGRUamtuVDcxMzJDYVpybXEtdFMtdW4tcW56SEpxSFM3UnAzNmJMWVZNMDRYYTMteU9SY0NRQXk2R0Zrdw?oc=5",
-   "date": "Sat, 28 Nov 2026 07:01:29 GMT",
-   "vu_le": "2026-11-28T19:20:35.782507+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "What Royal Caribbean Cruises Stock Earnings Guidance Raise Means For Shareholders - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaDZpckttaU0wenNhZEFSY0YtT1dkNmhjMVZ5RWIxT09idnl1Y3NnYnh4eUk0M0gtVzBPNVhJLTlJd2lvN0J4SGNBQnU5MUlzcE45YlJrRVlwSXVaUVVGMlhfd1NjOVNOQzhZWU9UaWRJME1nLXBjbjVpb0ZGbHVBLUk2UzE0UWMtWFltQTBwZ2h2cENhaEhuRk5VTTBxWHFRXy1HbGJjMENoTUgtS3N5c1pVT3FnRjdLM2V3ZnkwaW44LUc3dUE3STRDOWNGWTJFRkNZaGxTbm9wcHh3ZU5vRl930gHnAUFVX3lxTE5rbmpULTl4X1Q5blBjRDlZNHRmMzRFc0szcGhlRk5IRGNXQkh0V3pKcTI5Xy01STFKOUVLdk4xZkV5MWE4cHRCdU5FdHpRZ3R2Y096ajdlU3F5SmZWZ1drLU5ydExDaGJwSl9YNUdYUmNDMVk1UEpsZFpJS09vR2I0VlVzSTdBalVWQno1TTJWTFpQWmFWc1hvVkJNVnBPLXJQSGRwT3hXaGxqVkkyc2RTZUtkOUhScWc5VTZoaHBwTmtlMV9vWkx0eEtaS2hsTlZ0ZFJVTXVYeWh6Rk4tNS0zLUZ4bkxkOA?oc=5",
-   "date": "Sat, 28 Nov 2026 19:09:50 GMT",
-   "vu_le": "2026-11-28T19:20:35.782507+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Nvidia Rival Cerebras Jumps Over 19% in Overnight Trading as Microsoft Reportedly Becomes New Customer, Raises Full-Year Revenue Guidance Cap to $960 Million - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd2Iyek9KSjkyZGtCUmxSY1ZRMUNfYVMyNHlCdW9YV1ZIbi1LeHc3ZTh2YkhKNEdNNlFXbFpURkJvVGNlMXVvM3F2T0Z1b1lOcVBVNWh1YjJqVUNEY1JCbmZwQnUtTDNlbkxZVnVsbGEzVHQyYlZYWHNDTnZHN1AyY2YwVEtoLUhTeTVGVjVuemlLdlpIVmF2ZUNBUkdlSU5uVGI0dEhIUVNCemRJSm9EaUZOdUN4VnZUc0dNS0JaYjFNUjAydllCYUFkeWdjNXM?oc=5",
-   "date": "Fri, 27 Nov 2026 20:13:29 GMT",
-   "vu_le": "2026-11-28T19:20:35.782507+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "CVB Financial (CVBF) Stock Could Be 20% Undervalued As Excess Returns Hold Up - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1RRNWZVSUV1TXhXMTIzTTFGY01sYlZEaWZaYVpxOWRBQlBoNk9oTWJGa3BpbzBJVGVwN2pLNW1rM2hHZjV5b3JzY3pkeUkxWWR1ajJNMnQtTGlNRGdteUg1bjRiZ29XUjRVaGQwQ1duYVdLV1Z2V0x5NlpKX3lfQjQwNER0T0ZZbmE4Z0d5azVjMUVJaEtCOGtDQQ?oc=5",
-   "date": "Sat, 28 Nov 2026 18:08:05 GMT",
-   "vu_le": "2026-11-28T19:20:35.782507+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin is Predicted to Reach $ 71,394 By Dec 03, 2026 - Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBrNndzZnFMRUg1UV9Da2pTZkFRMWFhdE0xb3JWZkIybHFZOGQ2X1dGdzhfU0RnYzc5OEU4NVNTY2gyUzNQQXFxLUtCLXJoZ3pzZHRSVnRCbFg?oc=5",
-   "date": "Sat, 28 Nov 2026 19:11:07 GMT",
-   "vu_le": "2026-11-28T19:20:35.782507+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Latvia's central bank cools talk of national bitcoin reserve, 2027 tokenized bonds - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOEdRbmNKVkU0Mm1WQTR5SEVYaDBfTUR1NDJVd0Vha25tQ1JNY3RyWXlJYnN4M1NsMFhLelliTG9zQURfNmxtejV0b21Dd2d6X09naE4yUk13Q2VVTzdIUTFBOGVXTzF4dUZzVUs0QUtTZkxfMHlsVDl0M3RZYTRxTjJTTGJLX3B2U1cyMzducWVWSHRNc3VPTGt3UjZRYmpjV0hGNTRCNHhaeDVDMHdrbHh4azlzS05MLUxxWHBIQ3prV2JtV18xN0xMbDhMeWM3cUxBZEJR?oc=5",
-   "date": "Sat, 28 Nov 2026 19:06:11 GMT",
-   "vu_le": "2026-11-28T19:20:35.782507+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "ChatGPT sets Bitcoin price for Q1 2027 - Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01NjgyVjEtdC1CUHpZbnlvREFHRnFWdHBzb0tabEhER0RoNkItaWltYkQtN2ZLcXIxTk8tNlZYRHlWZ3RFWkRRSmM3dkY1OGxzbmVIMUJIdlU?oc=5",
-   "date": "Sat, 28 Nov 2026 19:12:10 GMT",
-   "vu_le": "2026-11-28T19:20:35.782507+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
