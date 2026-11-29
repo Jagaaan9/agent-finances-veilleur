@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T21:10:35.034097+00:00",
+ "mis_a_jour": "2026-11-29T21:20:34.945532+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54817.83,
+   "prix": 54735.64,
    "devise": "EUR",
-   "jour_pct": 1.01,
-   "mois_pct": -21.25,
-   "volume": 121.4152541,
+   "jour_pct": 0.86,
+   "mois_pct": -21.37,
+   "volume": 121.55103101,
    "volume_relatif": 0.59,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3395,6 +3381,20 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "US Chip Stocks Gaining From Semiconductor Onshoring And China Light Supply Chains - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbGVoc19zWkdhajY3d1dJMXBhS2JLUjE0aE84c3ppaVJGUktQVVlmcHY5VTZQdHh4MTF5ZTVldDFET00xLUdlV21keUc3ejBKcE0yRHd5dXQwc2ZPQy12OGM1ZnNOc3l4empGc3AwNGM5X1NHRnhsY2lVdlMxV3JELTBQci0zWFE0LVBNZE5jMjFTU2N4S3dnN0hxd2Q4d25JOXB4X2s4RV9vbDkzeUNSS01EMnllaHRsQnlCZF9zanZYT3hzTzdSRWxBX21DbXprYU1BaUFWMkdaZVRDUTd1MGFCc1dJd1g2S1ln?oc=5",
+   "date": "Sun, 29 Nov 2026 21:08:56 GMT",
+   "vu_le": "2026-11-29T21:20:34.945532+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Khanna Says He Will Press Huang On AI Chips - Sunny 106.5",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUFZ5U3Qwd2l3MFdhNHI5Mi0ySlFEWEZYU211a2J3Q2tqRXgtVzJBWlpZaGtqRzltTFJtdGdBSEh0dl9iYU5jREJCaGFaQzA0a25CT013ZGg0VERIMWV6Qm9oRExLS3VfbGxjUzNHOEhFUGJWVVRaYng2Rlh6NHJwV1BQQ29RbkJSeU1HQm8tM3gwcFp6OGRJ?oc=5",
+   "date": "Sun, 29 Nov 2026 20:16:00 GMT",
+   "vu_le": "2026-11-29T21:20:34.945532+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Nevis weighs $1 billion tax-free zone pitched by Bitcoin investor Olivier Janssens - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE1WTTFqSTFMTjBVYzZJVHk5Nlo4TVRLSTdENVVhSlRPZzVkUDZrMkdfdTVtaG16UlhlM0k3dFZSRkhNWGlmOXlrb0hPNFRvX1cyQUVKTlR3MU0wNTVtYkE4d2xLNzl0aGJKZk1sSjJQSEFjdw?oc=5",
+   "date": "Sun, 29 Nov 2026 20:34:58 GMT",
+   "vu_le": "2026-11-29T21:20:34.945532+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin vs Nvidia: $1,000 Invested 3 Years Ago, Which Is Worth More Now? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTDlSQVBDeDd5VTNIZFFmSjVNM01OcmFFVlFuQTRqVE93TkhnTFNXaW5sMFp6dW9oWC1IcnhKaUx0ZndCNlhVaVQxbW01VEFTdU05c3ItVlNwUjR5RUlPUGxYRUZiYmhVS281TEZhdFRiTHBXaWhaZ0R1Q3RZc2QtVXdXVWJSeVhEcGV4dFNfRmNTc19GN0xWT3hoeGt0aGdYQnkxUUh2bmpwdVJXRTY2OHpOYkZNZk43Y2xfcjhqcWRkY1I1?oc=5",
+   "date": "Sun, 29 Nov 2026 21:07:00 GMT",
+   "vu_le": "2026-11-29T21:20:34.945532+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic PBC (Nasdaq:ANT) - Stock Analysis - Simply Wall St",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM1BTa1pfVXVrQ0M2c3lvUHVVZWtSdW1BZWNlOWt0VUZIakVDRWY1cUU5NXdpclVOT0RTdkh3MjZ1Q01LN280V0RxdzJiTFhPSTlBanZ6RmIwdmluam5KdnZEbEVobS1OMEFiN0huM3A1VGtYZFQ4RTA4WlpVV0NKb2doQWI3cnBPYmx4cE94U0VYaHk2YzdrRmFJdWJKYU1YNkHSAa4BQVVfeXFMTkFLNzJxUjNXWmxTaXFtX1RvTm9lNlFrNkx6R0xvYlVqR3g5cmNySWhId21TUDZodG9ENGh6TFBsT3Z5dnpnXzRRYkdaQmxnemVJZG0wZWE2eVU1LVlOUktpX3V4WE94cjJrVlY4aUJvYjgzNHhNcTAzWllpc3FENTJaajJyM0g5Y0ppdHRMdTZWa0ZiLUpENUZCNmJVTV9KS2Q5WGFFUnlFb1Q0UGVn?oc=5",
    "date": "Sun, 29 Nov 2026 09:33:00 GMT",
    "vu_le": "2026-11-29T09:40:40.342232+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Hedera HBAR Drops 3.4% Amid Weak Crypto Market Conditions - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1McnpiVFdnYkllTWFPaGZIdkRMRDltM1FzMjNfQ0dNQi1Hbk1DbHBUSGo2QVFBLTNpX3JVZi1fVVVqNlZKX29NZENKc1RhRGlvVGZ5X2o3cnptdmRUc18xSl9ITlpmQTUtSEQ4aXVjbDk?oc=5",
-   "date": "Sun, 29 Nov 2026 09:04:30 GMT",
-   "vu_le": "2026-11-29T09:40:40.342232+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYk9EZWp5RTJhNGh0U2d4cE9GUTZkNzhpVDF1c3lLMWtNajg0c1NOT0pQYnpCLTNtNGxIanp4WlZ4MHZMNlQzVVdkNVpxeks2Sll0S3hoQzNZS1Z0SERNVmxtTmNkNWNVNWRLbDRMejZybmJ2bUNQS0tfX0dVZFNjSVphNlZoMlNvMTVTand0Vlk3THBmUXVUcVFNQ0J0T0NFRWNPMlFZTFVsaHRCRF9MY1lHRlhsUVFMMmIzVkQtR0QzbFQzTmYtM2toUGVvWU9GQlFsLWx3?oc=5",
-   "date": "Sun, 29 Nov 2026 01:24:20 GMT",
-   "vu_le": "2026-11-29T09:30:31.539560+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "'The Stock Market Is Closed, Chainlink Isn't': LINK Launches 24/7 Feeds as Its Rally Gets Tested - CryptoDaily",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkl1WjQ3NXZBMElWbWp5aE5Tc3JTVDI1dlRvSEYxaXdYWGlIc2NuUGVjdUhWTGdzeUp0ZjZ5eVdFZWlsS3JjX3VOb09GaXVsZEIzdG5UODlGcnpwQ1h1ZkZ4NkhjSHM0RE0tS3RKRnB4SENoNm5SV21VT0wxc0JMMEpwMDdkbGdmRWcwYUFQLWFUSzNGdWl2NWtQQm1wRzlsbV9WQ3BxRTJuWXJ6R1lqZWZZOThUcjBnS3c?oc=5",
-   "date": "Sun, 29 Nov 2026 09:00:00 GMT",
-   "vu_le": "2026-11-29T09:30:31.539560+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress - France 24",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSGhiX0pIU3RDT1gxbHpjZFBDbUVOUVo2LUtNenlVRGJreHlLYXlZS1hSWGdwTW14d0MyNFRaZjBtZHIwWmVVNlM4enBlMTA4UjFCemlhUDEzZ055OUJaWnIwRkViUTI2eVhjR09KNWQzTGNWNnpqa0dXQVlKQ2IxZ2hPT1duSUVTRUhsdEJwbjRtTUdGLW5UWGZCMzMtV0hzckhOVWpiYk41V3ZqT0JwdEZSaWU?oc=5",
-   "date": "Sun, 29 Nov 2026 01:25:16 GMT",
-   "vu_le": "2026-11-29T09:30:31.539560+00:00"
   }
  ],
  "erreurs": []
