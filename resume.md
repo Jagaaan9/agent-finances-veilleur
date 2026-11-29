@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53929.77 EUR, jour -0.63 %, mois -22.56 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53911.48 EUR, jour -0.66 %, mois -22.55 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,15 +287,15 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
+- Bank of America Corp (NYSE:BAC, secteur Finance) jour 1.09 %, mois -3.6 %, prix 49.07 USD, capi 338593252758, PER 11.7, volume x0.57 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap - South China Morning Post
+- [Intelligence artificielle] Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap - South China Morning Post
+- [Crypto] XRP price at Nov 29, 2026 at 9am EST Crypto Prediction Market - Robinhood
+- [Crypto] Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’ - CoinDesk
 - [Chine et Asie] Trump welcomes Xi to White House for state dinner - ABC News - Breaking News, Latest News and Videos
 - [Résultats d'entreprises] Arm Q1 FY2027 Earnings: Record Revenue and a Guidance Beat, but the Stock Sold Off - TradingKey
 - [Petites valeurs en croissance] (UR1FCY.MI) latest stock news and headlines - Yahoo Finance UK
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Asia's weekly TOP10 crypto news: Japan's FSA Proposes Identifying Responsible Parties, South Korea's Financial Services Commission Seeks Mandatory and Top10 News - Substack
 - [Crypto] Bitcoin Selloff Blamed on Rumored AI Encryption Break, but No Proof Emerges - BigGo Finance
 - [Marchés mondiaux] Freedom Capital's Jay Woods Says S&P 500 Rally Is a Countertrend Bounce, Sees Retest of 7,000-7,100 - BigGo Finance
-- [Marchés mondiaux] South Korea's Stock Slump Leaves Just Four 'Emperor Stocks' Above 1 Million Won; SK Hynix's Grip on 1 Million Won Line Slips - BigGo Finance
-- [Banques centrales et taux] Prévision du moment où le prix de l'or atteindra 4 600 USD/once malgré la pression à court terme - Laodong.vn
-- [Chine et Asie] Shing-Tung Yau says Hong Kong students lack perspectives on China and the world - 联合早报
-- [Intelligence artificielle] China's Yingwei Innovation raises $150M Series C for edge

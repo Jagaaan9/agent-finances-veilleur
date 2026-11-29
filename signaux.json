@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T13:00:35.014749+00:00",
+ "mis_a_jour": "2026-11-29T13:10:40.588425+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53929.77,
+   "prix": 53911.48,
    "devise": "EUR",
-   "jour_pct": -0.63,
-   "mois_pct": -22.56,
-   "volume": 58.8734014,
-   "volume_relatif": 0.28,
+   "jour_pct": -0.66,
+   "mois_pct": -22.55,
+   "volume": 59.48284272,
+   "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOc0ZPMFNyT0I0aVVMU1dLejVMenkzNlhNS24td19Ka2V6TlZ2cDRneUhBdHhMaGZnYWRkZVVuQ2Jfak9nTDhhRjQ3VTU0WVIwTjNTUVNPN1VDMkxxMmxDX09DVjZKdkh0ZnZRTV9adVFUNDR2LWlzLVJKQktjak05bExLNkVuci1XYzJZUEtFSzRXd3k3a25nZWxIa185dmxrRjlZWXBUSHplWTN2RmdwVHRpamhqcWtwVlJSZlp0RHowSk9IWmtfd2RCNURuVTRrZm1uZnU5UXliYlhWSnJSejFaZFZTamRYNG9aaDNBcWg0SUFma1RxT0d3Smk3c3M?oc=5",
+   "date": "Sun, 29 Nov 2026 13:00:11 GMT",
+   "vu_le": "2026-11-29T13:10:40.588425+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakNUeHlpTm9CSkhZR1I2S00tZUl6T2NUVjFzdVhVN2lHeWE2d3VFdUF0LU1DMVVCTVdKS2lxYnJ4RHVETDA2MTBYRnRNb3MwWXpZYWJyQjRnNEJ2ME4ydURMNVlRNEhDNzJvVWtLMmowcUJpelFkaDBCUWdxSHFlQ1pPb003T0xqQlZFWXkwaTBsRG5xVzVhNk9iTGhhd0p0MTJKSjlVZ3VpOWhJeEtpdVlxbDFOZkdxMXlxOFBqQjQzNXBld3JoNUZxSGhsdw?oc=5",
+   "date": "Sun, 29 Nov 2026 13:00:11 GMT",
+   "vu_le": "2026-11-29T13:10:40.588425+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ250Smt3REo5OWZyTkR3S29JVEljNHpIM1pBSm43M200UHphem1TMFRvT255TUJJeUoyZ3NlYTQ4QTFOcjdZVnV1Qi0xYXJtUVF2Wl9ZeXhJSkVzeVR5QjNtcWR2Vk12d1Z6WHVMeUw5eVYxNWtqRW8tM1ZxazM2anV6RndDcFg1aklyeHdSYko1dFl4dGZrOV9nYkozTmVXMXVwVmVfZWJiWFRmOHc?oc=5",
+   "date": "Sun, 29 Nov 2026 13:08:41 GMT",
+   "vu_le": "2026-11-29T13:10:40.588425+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’ - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzhFejVROWNkZWRvZDBjdEtRaUxkZlpXTGtJOVhPcmdFTTBTVVdzdlMzNzQ3SFc4cmRDTEJpVWJ4SlFBazBxMWlXc2xrSE51cTM1M3ZOOFRVcEoydHdpU19YVE93QWVCMmF6dDRuM195bi1RdS1ZTlF4RE1HeEY4UHBOVS14ck1zYUNjS3Jic281U2ZXQ3NKcC00SERrbllyYkt5T3hJQkFRY1p6VHRVTlljXzFHSDdhbkZDMll5SW9ZQQ?oc=5",
+   "date": "Sun, 29 Nov 2026 12:43:57 GMT",
+   "vu_le": "2026-11-29T13:10:40.588425+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Trump welcomes Xi to White House for state dinner - ABC News - Breaking News, Latest News and Videos",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVAtTndvZS1BRE80cjdBME8xRFJka1o5SUc0QVpsdERtNXBsUnNzYmFPenhIaXBscEZQTTBHR0xNOFFCa1pkSnJNMzNQYXNUT3d3cV9QVGhjNlhfbW15TF9Yc3V5a2JwSC1jSW1LU3pKUnN6b1o4UWVqZThqWmRFYmtmV0dzQkY1MFRYMFliRzBPUGs0R1BYNkoyN1FjeEVMSmpGZG5WOENHeHY5SEZxWWF5aU1TdmhXaUFLa01oWkRSVV9Kckc1ZG82cWx5YzTSAdwBQVVfeXFMUERrSkt6TE5pWUI3NmxnWXZkRkpWUWE3VGdpMTR3enhEZjF1eExJcFdTQVd3NzBneEhpdEhmTkZ4d1JmNWRmUEp6SXRrV0doVzdzN1VaRWpRTnIzRlBubEJ4V2xUbHpRTGpNTHV2V3otQmlrdGJNeWF2MjFnYWlyZmFFMFNsaGZ6ZlVfSDB4bElqRmxEWUdtQ1Vfd3hwWDhxZEp1OEVhTjVlYWYzTkxnQk9Hc1NURDRPdWVoWHQtS2sxOXVSdXZYT0ViMk10cTdsQU5HT2FKTXUzNDBhcA?oc=5",
    "date": "Sat, 28 Nov 2026 13:43:41 GMT",
    "vu_le": "2026-11-29T01:50:34.898443+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Cours, actualités, cotation et historique des capital-actions BETAPRO 3X NASDAQ-100 DAILY LEV (TQQQ.NE) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KNXhmRFEyU2tscDNzRXQwZlYzZTZQc3BPMkM0NnhfWWhrQjVSOGxDS2FJYzlOd2szOGJNc0JLV3pCc2ZKNzlnT094dmd2cnlCaUZvdXh3?oc=5",
-   "date": "Sat, 28 Nov 2026 17:34:55 GMT",
-   "vu_le": "2026-11-29T01:42:17.108759+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "DPC Dash - Domino's Pizza China Wins Sixth Seven-Star Award, Underscoring Its Quality Control Advantage and Sustainable Operating Efficiency as It Expands - Morningstar",
-   "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPM19jRVZYUXcwNFZ2R0FUM1FsRFJRTTNEMjEtcnEtdkIycDVmQUI1U1hxUEtKUXVSMlFRb2NyQ0dNUzRlOWVkU1ZRTG5QdFFtaDF0UzFBWU9acVVyLVIxQm5sVzJCb0FBREZzYk16dk9WMElPY2stcTdXYkJXa2F0bF9fc29KRFNrREFOVDFsUFlTMU9ZbFJQMGJZUENUZTRMWFNCLW1mdE9wdWt5R3RhTUxrNW1QdFNUS01IVGJpTTZhaVFqSGVfSkR3azR6UjJ5UkdmZEtpVW56cVBRTmJ3Q0hJdDVqcUk2ZUZ6YXVza1lXdXFKdHBQTVM0QTNyMi1DU2VCWjRlLTkwUnZnRHFaU2ZzQ1lMWG9TLTh6ZVlYWkNQUkRUWnBEMUJBMUYzMlAtNTJQaXBB?oc=5",
-   "date": "Sat, 28 Nov 2026 03:55:02 GMT",
-   "vu_le": "2026-11-29T01:42:17.108759+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Spurs Biggest Stock Gain Since 2024 on Rare Midday Vow - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFJRdnBrWjA3cU1tNmpQMExEM1BTUjZkSjZCTzlYMXp5NUt2ZEpwSzBkM05Xd2NJVk0yN1paSUFzMXpqakxSaUMwdUY5QkFqdms4NnVXS1IydlVhVUFaVlNsOFdua2hURjVUYmtoR0dhVFVvNjJkVWJpMWgweGh4QXI3TU1ZZ1UxMXg1T2ZpVjhyazRJOU1SRWxJSDBuOGtzbExIVnRLZWxyV0Z4OGtEUUFR0gG3AUFVX3lxTE84Y2NWdFZFaUkycnB4aGl0M2NIbnZORFd3d3M4V0xWT0RrcElybHNDVVlkZFNDT21rQ1BEWlVnbS0tY1lPczhTUFduTFpnYm9MODdsd2RfVnVWeVZKRUFoeTNqZm04Y3EtMmtHR19BN0ZjUldXT0ItZ0gzejZGWE13VnJDTFJzY1MtVkw3dDFUc3FyUUVMcU1JcTBfeTZPOEQyUkRjNWZYeUtOS3hnS0wzQlEwbXVDQQ?oc=5",
-   "date": "Sat, 28 Nov 2026 10:16:41 GMT",
-   "vu_le": "2026-11-29T01:42:17.108759+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Jyoti Structures FY26 profit surges 56.5% on strong execution - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONl9oMXJWVHJGUnlwNTJSODZkM0ZtYTZEU2JDRlZ0a0RWTmlJUFBicVdpelJSQXZoelUtR1RxeWdtVmdvS2ZkU2FDcWd6LWRfU21PRW9DUkJZejlfaDRDRmJ1RWR6eURxdEEtb0lfOFNRYUxwWGh0ajBUS0ZlNmN6THpYbXFnM2lLeEs2bmlKa1RyT0NOZ2xpNlE2dXlyYVlwSnlTSVRwSTVOMDZ5S196dFpIa3pKZDZG?oc=5",
-   "date": "Sat, 28 Nov 2026 06:20:45 GMT",
-   "vu_le": "2026-11-29T01:42:17.108759+00:00"
   }
  ],
  "erreurs": []
