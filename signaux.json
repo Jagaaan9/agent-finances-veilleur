@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T08:30:40.532345+00:00",
+ "mis_a_jour": "2026-11-29T08:40:35.300287+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53826.58,
+   "prix": 53751.31,
    "devise": "EUR",
-   "jour_pct": -0.82,
-   "mois_pct": -22.68,
-   "volume": 34.38242232,
+   "jour_pct": -0.96,
+   "mois_pct": -22.78,
+   "volume": 34.72824965,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3379,6 +3393,20 @@
     "mois_pct": -12.14,
     "volume": 447055,
     "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3395,34 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,90 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Musk affirme que Google souhaite louer davantage de capacité de calcul à SpaceX - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zTnh6YWNwak5SamNpRGhQVHNva21VV0ktQ2hqSmZhUmRPYXFLNXA3RENpbDU0SDJOaHJKdV8tMHhHWElmQVFlSTJLOURSMzhKSHFVMlJfd2lBVFVxUlNJYnYyZFJEWmI3czVEV0NBOA?oc=5",
+   "date": "Sat, 28 Nov 2026 23:55:00 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Graphique interactif du cours des capital-actions (F9IZB.NX) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tSUVHLXFXLWM3S09RVkJEeE5Za2RYc2doNDZVa0JVTm1Rc1FGaTR6U2VqUlhwSGIxME5zSzR6VUM2LWpLMHk3VGJMenlDODBRTnk5N3hWRi13dmZFaXBv?oc=5",
+   "date": "Sat, 28 Nov 2026 20:38:17 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "HardKr Exclusive: Edge-Side AI Chip Startup Secures Over 2 Billion Yuan Funding in Half a Year with Shipments Surpassing 10 Million Units - eu.36kr.com",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iWG9wQW9zQklFamlrdUkwTHdjR3cybEJnZHFTZFRZMjhzenFxRlRSZGN6Q1FXM3NxOUpGWjNqWVJaeEsxajUtZjNVX3l5d2RpVG9J?oc=5",
+   "date": "Sun, 29 Nov 2026 08:31:17 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Hachijuni Nagano Bank (TSE:8359) Stock Looks Above Fair Value Despite Its Huge Five Year Run - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2dpaUEwNVpXSWN3MmppUUFNenpwakxPaEtfZlFTbWllLVV1U05fZDczZXZDbzNySnlFdlhHS1hLZERRaVBwakVxS2VxbTVOdDk0X2ZOUU5fVXoyb3ltMlBINnJxalVnQ0p5aG10UW90YzN6N1JnMjVSYVY4N09jMERWZDdlalRpN3lEc3ZmRTZOay1DZDVfdlNUejk?oc=5",
+   "date": "Sun, 29 Nov 2026 07:52:13 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Anna Olive Manz Buys 113% More AstraZeneca Shares - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUk9zRDJpQW1QRExydkhKanJva1lzS0hsNHZvdk1mOXFIZWVTOWlIaGdwbm5WTmNJUUZmTmxXLTFhSkF3ZG80QTQ0S2hNLU9nWE1nbHlnaEljd1loWjdwNDNRNHNqWUtacXVqcGxUTFd3MHVydTkzUDFrOUJ3QkV3cmFXYlV1Y1FvZ3M4RTlRMkhsTzc4MFdRQWV0anp0OUQ1T3dZdXpWMi1fR2lDcU9lYzF1V1IwZElQZ0NuN3ZLNXY3ZlVKWTNCQ0VFSTNEOTdXM1HSAdcBQVVfeXFMT3kwY2pselVUTGd5NDBZeHZsV1pIblRBRHc3cjFQS2s4dHByR1RDRGltTExRQ1hid0czTDJWaFpxTEVoM1BkWmtYVjVDX3RSOHpXYUtrN3JzWk44ZGM3dmYzdzMzQnV0NXZvYTBCU2JETDFqdjlxUzk0eVZYRUk2S0pZUWVmLVltVmtuTlktRjVkR3lwVTl0YUdGYllMVVNoZkEzYlpScm1vS19uNUZZTUdILVNtUTdLbWJCSzN6cVBCYURNRGxKM05XR0hpc0U5RmMyQnA4bzQ?oc=5",
+   "date": "Sun, 29 Nov 2026 08:31:11 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Rocket Lab (RKLB): Q1 $200M Revenue +63%, $2.2B Backlog, $663M Defense Wins, Stock Tests $83 Breakout - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcVBxbVJ6bmgzY1g2Qzh0Z1B4VTFDZVlBczJPSkVvWHVKMXZhUWNkMGZjXzVLTHRBUXlZUzhnVUh6SHQ4ZTlfVE05dXVPbFRFaTVFQkV6SHVqc3ZWbldYVFZ3Yi1WUlhfLW00c2U4Tkh6RDZmVEZqZWs2cnVVbkZzRHRYVWxxaE02bnRVQU5IdFF5dDdlRllweWhoQ2pNUFZ1ajJLLWl4d3duU01qcHpZVEwzYXVzaUJkWEhFSzczc0t0VTlmdTR4NXo0SUJSSE01dWd6UVZOeVlod0xxQThYaklRM1M?oc=5",
+   "date": "Sat, 28 Nov 2026 20:23:14 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "HawkEye 360, Inc. (HAWK) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtRzg2Tk5QRnhmcy1NWVVwekhJVXJodkVPV3V2bkJLOU9HX1NmY0FtUTVDYnBBLU9rVDREVl9iLW1kTFJ6bDdCWkxjQjhuamMyckE?oc=5",
+   "date": "Sat, 28 Nov 2026 13:51:19 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWG1ncVNBa2tGSy1lUGFraFlFMDRiaWhKcE45Ung4ZWpacVFsOUNQd0UtTWxQbURuUUtrOE9BejV2OGpvSmNxSHNBU2Z3RE9UWjA4QUJmV3dmaDNsSmZhYzhuSEM1T19WRlAxRWJVanJxS2FGajlyRy1SZEk1RWo0Y3I0RlFfdWtWdHBMVWpBX19LREh4Z2dHNUNiczk?oc=5",
+   "date": "Sun, 29 Nov 2026 08:10:00 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Cryptio hack: check the API keys of your crypto tools - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwejFOQ1Y4cWdBd1l2SUlUdk5NV0h6b25SMElRc3pPTzZxUXRhQ3JCM3AyMlRDZkI1VjRNalFDWmlvT1VhX0tkUmhOc0JPeEhFejk0RTZSOEUyc21Xdkl6eFM1ekU5Y3pYb2djQmVLWFl2ZlJ5X3hIT1RyRQ?oc=5",
+   "date": "Sun, 29 Nov 2026 07:23:19 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Has Bitcoin price bottomed as ETF outflows hit a record $5.78B? - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZVFhhaGFhb2wwTC1semJpZFRoT3dva05pa20xMVdRQVB4Sm5rdlI1aWhfZkdxN3Vzam1nX2gwNXFPbFZFMmpNNW80alVsT2IzVEdsWUVxbXhXT1pOZl9tNjNYMHVtTTE2QWx4cktn?oc=5",
+   "date": "Sun, 29 Nov 2026 08:03:02 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Gives Back Weekly Rebound; Ether Weakens, World Liberty Financial Plunges 60% - bloomingbit",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9adHJvQnN3aFhoLVMtcmt5V293YTdjQS15MXF6ay1Ebl9jaFQxV01FQzFIbXVaVnItYWJ0MnozaWpGdTlSWXU1VFZMdmVjMnFPWndrQg?oc=5",
+   "date": "Sun, 29 Nov 2026 08:20:10 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "How to check a new cryptocurrency: presale to listing - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GLTQ3QUNiN0hSbm9aZ2FnWlJDSm9XU1puUlVYLUdlNWRXNzNhV29KR0VxR3dyalBEaURyZ0hNNFNWT2hWRWpzVXFMdWd5MlBVOUZ0RVpaTXBHTFBKR2lRcEJ3eWFyMVlpU3R3?oc=5",
+   "date": "Sun, 29 Nov 2026 03:28:15 GMT",
+   "vu_le": "2026-11-29T08:40:35.300287+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Graphique interactif du cours des capital-actions (F7R0B.NX) - Yahoo Finance France",
@@ -6370,90 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOVAxNnZkLUlWZmV5OUNNUEdkb0I2NW9kQXdDNTFDdGVKVmNqbDYzY00zcjF5dUVQbE04SjR0RmowMjBRUmVNVVVOS3l4QUtnLWFIS1Y0R2JnMWxPVUYySGRKR0N1Y2YxVFFJT1pPUTJyNEpKTlhUX1JxaTVNTzlwRWRuajZOQWJ1VFU0OFh2WWdpbl95dlFvUmJmUWdITDBOenQxWDBTWlc5RGp5bnhLSC1GcnRCQUNaLUwwLTNUUTBDaU5VVUwyVVpXU2drSkN6SUtQekNhYzRQLXc?oc=5",
    "date": "Sat, 28 Nov 2026 18:56:48 GMT",
    "vu_le": "2026-11-28T20:00:36.535420+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Pakistan PM thanks China for landmark space mission with first Pakistani astronaut - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVpfUUZQZTRDRlo1eFQxNUJxUG1zeHcwTmdfRjRPZ0RXcnJ4elo3MVFBZzhmbC16VXB5Zi1xazdzdkY4MTMxUG8wMS1tRnlwNXNXV255Uk9DUDNiYlAxejdhaFRrY1F6OGhMZGMtb0IwTUNwa0FCUFJKbjMwb0tWX0Y2azhCNnBrSnJJMDNrVVdyODE5eE5FRGFZQQ?oc=5",
-   "date": "Sat, 28 Nov 2026 16:47:25 GMT",
-   "vu_le": "2026-11-28T20:00:36.535420+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "WLFI Futures: Binance Closures and Trader Losses - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ0ppWDRyMmZhX3hlOHBIT1k0U3F4TU5MY2hubDJ0eU9udkkxQ1JTd1dnd2c2RU9XekN1bjFnUUVRaHByd1FobllPd3kwd2lIVHB5NHgwZ2VTZkd0NnlmRVVkT3ptMjl3R3kwU1JTVVlGekZqa043TG5BNTZQWDh5QnBNWF9PWERJV2FSWk1iWk80bHAyS1B6aU9UaTNvN1VZZW5iZjFfcUtOY0tP?oc=5",
-   "date": "Sat, 28 Nov 2026 19:56:33 GMT",
-   "vu_le": "2026-11-28T20:00:36.535420+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Is COMMON Crypto? Price, Uses, and Liquidity Risks - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYzM2RFMwV0Rfd1JsdEEwckhfTExTa19ONDJBWFhuTlMzSWtUSDNvYjdHd3JDSEJtUWpPUGR3U2Q4NE1rcXJKQkZTamg4V3ZOVnczc0tONTAyX2dTcDBHeUZLUVpJUWxCUEs4aW1HMk1MbVpJT0lIbVhLV0NoRlJ5WjVyU0JYMmQzM2dETGRLU0ozVnBkcUpCTXkwRDdBMUZlbE0tRg?oc=5",
-   "date": "Sat, 28 Nov 2026 19:56:33 GMT",
-   "vu_le": "2026-11-28T20:00:36.535420+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stock Market Enters Correction as Technology Stocks Fall - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcEF0MElWSS04Y0ZvQ1h3MDlmUjdHTm5RN2N3M1RDWlhjdjVXcUxraVhjblZmTW9wX3JzdzU2c19LVEdqQ3I5RG5FWUp4d01VUzRJLVJrQnBPaEt5OUJ3czVXMzRGTXBzOS1Zc3VURjhzV0hIWFA5d3RZVmNMWVc0STQ2SjRJelk?oc=5",
-   "date": "Sat, 28 Nov 2026 03:31:11 GMT",
-   "vu_le": "2026-11-28T19:50:36.214663+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Rises as Tech Rebound Caps Choppy Week - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNE1sWEQ0XzhoUXFlc3pTbGdvaVlQU3lYcVlsNUZxV0hNYzlISlVxbFV1UWt6NWRiSnRnRFRKa1lqX2dHYnowYWgzeUxYVU5YbktlVlVsLVByU2JCbGdudC1PLU1UVEhZRUZNbjIwSVdvcHZ6MWN3M1dlZzNGMGNSYWgyWlhyV1YxNDN0RkJoaEVYTWc?oc=5",
-   "date": "Sat, 28 Nov 2026 06:25:00 GMT",
-   "vu_le": "2026-11-28T19:50:36.214663+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Forbes analysis puts Meta’s AI-chip and server spending at $54 billion–$81 billion - Superpower Daily",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVmFYbmRYX2g3blV1OVFTMWxzaHd0UTU5NDdYSXVZMTE0dng2OUZjYm5YRFZJdFF4T0t1WGcwdFlWTFRwejZ6Rk9Ga19RSWNHS0xoTFVVdDMwR1lvR2g4V3NHc1hHaDFZamM3dzhSWXNBR2NwaUt0czVVVmtsMmFZTmc1aGI1b2lYWlVvUElLTGZteWlfNnFrUXVEY1E1WkhJeG1GeWZrWkFoaWplV3N1Tk82Tms?oc=5",
-   "date": "Sat, 28 Nov 2026 19:43:11 GMT",
-   "vu_le": "2026-11-28T19:50:36.214663+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Dishwasher Safe Stock Pot Market Forecast to 2035: Premiumization and Replacement Demand Drive Growth - IndexBox",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZnVfMHdZR2ZNTFhqSHRneEZVWWJGenN3SUdzdzlCMVU0QUN2SUVGMm1kWTZLU2RTWW5WX2hxUG9PUlRLMHNBU0RtTUJkMXlKeXFNLVZxOU13cE9rM3JUZWZoWXNFM0U4bDlzX1cxbTJXS2doYWtPNGw1QWMxTk44ci13SUVXZ0JwRnZOSGlPOXk3TW5BdW95MWxvTjFWVmNnWEFZVDBsdG1BbnFyT0tucHFRdHBhdXM4MzNMRkViR2VCUC1pSjgxRXB3?oc=5",
-   "date": "Sat, 28 Nov 2026 19:36:04 GMT",
-   "vu_le": "2026-11-28T19:50:36.214663+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Multibagger defence stock to buy: 200% YTD returns! Why is share rising? Experts explain with 4 reasons | Target, SL - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNnh6NmNrdE01X21uNGN1TjV6WnQxSlBNaFVBdk1OV1lmRmc1Zk5RNVdEY2dGWHVqUFVTSVk2R002Q3RPRzNsSU9QVkh3QzRqTGNGN1dzdUVuYTBOUDJUdDhqMGZDYkJOSUx0cTNPaUZiajdvVzhDTnh0aGRkSEs3SkZMclZ3UFJvampvYTlDWDRFOWdod1JWZXdzczB6QjlwV1JXTE5UamhHdVg5MGlld0pJOTdrZzdlSmNabC1YTkdiYkczRnBtSm12cGpULVpXTU51bTlsY0YyX1p0bjF6VUU2OTFuWE1Wc0E5RmFpUllYRU9JT3g3cFVmakswQTcyRXV2UHhBQzlTNURwOUkw0gGUAkFVX3lxTE9Ba0Voay1JWkRYY1JHTWpOZ1BSTnFpRHk0VHdOUkU4YXlsZkFzbzlFWFAxeldxVUpvM1V5dm1RQlBQNE1lYmlQNnZEb0RUV3dGOUl2c3MxRnVybEM1WHFKaGJINEYtd0l1ckhKQjh5d29veFBlY2FaTFVtd29ZRU5nTzhmRU50anB4OXBRYTJmMzZXY29UbGFsd3ZrNzd6aktpbktyeVRTYTZWTVpGZXpvMjdka3ZvTDc5eEc0WTRRV3ZsVlBiendDSTFZaVJLUlZvYjRkVDg1YmFXeE9YVVFGWWRoQXN1NUgxS2dUZGI1Tk41RXJ6ZUp0WWZBY2lsNUhia0FBT21zSEhxUFZqSGpENU53dQ?oc=5",
-   "date": "Sat, 28 Nov 2026 04:18:23 GMT",
-   "vu_le": "2026-11-28T19:50:36.214663+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEl4ekVCbS1CeURFSXhFTEl4N2MwelVLVTNNNklNRnAtSXNicmI0NU96UzJic0s4ZWZHQ2pnd3duLV9kOHl5eUkwUmo2aXI0MVBNcy05VVV6NmFSWW1DZm9DN0dpMnFRVVNIcG8zWWJGaEdaVnlVYTktSENvY1QybjVfSWxDRjl0ZHJfYXNaaUxVa2xwTFlPZUpGUVRBa2c?oc=5",
-   "date": "Sat, 28 Nov 2026 18:41:51 GMT",
-   "vu_le": "2026-11-28T19:40:35.805822+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bad News for Anthropic: OpenAI Nearly Matches Claude Opus 5.5 at “Under a Fifth of the Cost,” per SemiAnalysis - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV3hkRFBFNFlGaXpEWC1ycUVpT2JxWTM0c2NpNVJsazFOeG1ZeVUyMnh1aVVnbTFtejg5bkpSVFpCd3NvN0lqc1FSV2lkcXZKUDZrRTZKa2xQMTlsam80aFJQd0ZJd2hkSkI5U3FZNnM1RHBRMl9KdFZvUHR2R0NZd3hnUXA0aEtHX3BTQUV6V1VYTTVwMWEwaTZyVFF3cnZLcUg5UzhVR21pdFBpeV9YczBvWC1SVGJweEwxWEJyXzgwdFR1d0VFeGl2YVJnYS1L?oc=5",
-   "date": "Sat, 28 Nov 2026 19:30:00 GMT",
-   "vu_le": "2026-11-28T19:40:35.805822+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les actions indiennes ont rebondi en novembre avec le retour des FIIs — la reprise tiendra-t-elle - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VeU94THdXSjNEeF9oaWV5UmNoNlQzS1JIUld6dkJwbGtlSzN2b2J5TWIwbEs0TFZIR1hfYi1VcHlNcmI4c1dfbHcyWjY2S3VPV3VTbWlYck5UZzRYSG5nN2tKZmNPdw?oc=5",
-   "date": "Sat, 28 Nov 2026 11:44:58 GMT",
-   "vu_le": "2026-11-28T19:40:35.805822+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le XRP progresse légèrement malgré une inflation américaine élevée et les anticipations d’un durcissement de la politique de la Réserve fédérale - Traders Union",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWU9ESGNIZkRTd3M1TlpqaXN2V05tMXJTbjFnRWZfRlc2cHFUbVZ4NlBzenFjSmtYV0lCRTRDdExlcTZmUWNna2NLdEpmWDM2a1o2c0tpRVdPMGJqLTRnTFlWY0dIOXMxR1lVVHFTdnJJQUY3ZmluUmRjR3FCTlJGYklOZEZsaEVoX0dhUk9HVVlEcUpi?oc=5",
-   "date": "Sat, 28 Nov 2026 00:09:34 GMT",
-   "vu_le": "2026-11-28T19:40:35.805822+00:00"
   }
  ],
  "erreurs": []
