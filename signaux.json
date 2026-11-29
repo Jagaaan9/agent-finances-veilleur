@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T04:40:36.325777+00:00",
+ "mis_a_jour": "2026-11-29T04:50:35.816898+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54200,
+   "prix": 54208.8,
    "devise": "EUR",
-   "jour_pct": -0.13,
-   "mois_pct": -22.14,
-   "volume": 9.01441379,
+   "jour_pct": -0.11,
+   "mois_pct": -22.13,
+   "volume": 9.06327885,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Play RTS - rts.ch",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcU1VRlRXbnViVkJMSXN5MWg2MWE0M1lBbDZpUFFEV1F6M21CYmlNMU1ZM2N3Y0ZadDlTR0pCZHlacEdVRGhHY0hPRmpQcmFQYldYdFJwTWx5TV9Xa1JadV9lOE5UNmU2ZzdTX3Y0VTV3S0o0Vm9EVkt1UTNRNkZwWHpjMzZsVVhBdkJLdXpVejBEbGJf?oc=5",
+   "date": "Sat, 28 Nov 2026 14:33:53 GMT",
+   "vu_le": "2026-11-29T04:50:35.816898+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock markets rally in early trade on foreign fund inflows, easing crude oil prices - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNDA3bjh2V0pFY1FRYVluVlZpWVZ6Q3loTC1ydU53VlhnRGdrZ0lsRkZOSmo5M3YxYVNsUnN0SDl4SE1PY3c2RWQwN0xsMVNZR21PV19hOF9jdnZUdXljNEY2Ql81MUs2QS0xREpHTndVUE8zMk1iQU9CT3EtMnB5UHFxMzFFUHFPcTE5TFRvNlFiZGVObVc2Z1hyTzZ6WG1qeFZNM2xiRzBpc2VK?oc=5",
+   "date": "Sun, 29 Nov 2026 03:48:19 GMT",
+   "vu_le": "2026-11-29T04:50:35.816898+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "“AI Rally Hit by Midterm Election Shock and Nvidia Setback” Fed Warns of Risks From Debt-Linked Investments - https://economy.ac/",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZS3hoMlMwUU14U05tZ25sYU5wb0Q0VlpNU04tajNXSXFiSGhhY1JUM0ZVU3pPY29OOHNpeTlBY1k1UzFKYkl4Yk1FU3dESDUtdEczNlZoOA?oc=5",
+   "date": "Sun, 29 Nov 2026 02:52:24 GMT",
+   "vu_le": "2026-11-29T04:50:35.816898+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse : cette action qui a gagné 41 % en une semaine - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN196enhxR3VacGt4RHRiYVJ0bGFDWEJfdnhuSFYxbFA3QmhMUGZfcVViM2pXX1YwbWR1QUZGbnNqZUxaSDNaRVFfcnBlRWpyUDF1WUV5WWRrTk9laUlYaEh5T1ZRV0NtTC1aWjdzRHBpZ1FMd21RRllvYnk0c0ZxQTFDS0s4cUh6dXpSYktyMEJKNnlyS2FiWUFqV0RXejl2V1d5OGpVZkxXcERk?oc=5",
+   "date": "Sun, 29 Nov 2026 04:44:00 GMT",
+   "vu_le": "2026-11-29T04:50:35.816898+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong LGBTQ community carves out space despite obstacles - France 24",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjE4dFJOSUNPenNKR3Fhek5MUzdYUDFfNENSVGV6djB3Y1RXa0Z0Wmh4blRib0t5bnJuai00THAwWHlteV9BLWthWWZGV3NiTng4UVFWX2ttRWdKeHFERGNDNWx3TXJBY0NkUGFtTlAtdlRTSF9wWTdMU1RwTlNiNGpvRHIwSGluSXJodTJKVXlMZW1lVWF4Nk5fckNabklycUdaY0YtNXV6Q3c?oc=5",
+   "date": "Sat, 28 Nov 2026 15:55:15 GMT",
+   "vu_le": "2026-11-29T04:50:35.816898+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "ORYNVO Launches Research Push Into Verification-Guided AI for Chip Design and Hardware Assurance + Video - Howl.Link",
+   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9UdHFsN2l1cVNrSHJiS0FfakdsSDdaODlBS3o0QTJzeThXbmNfZDk5bEVxaUR1OXJJUS1Z?oc=5",
+   "date": "Sun, 29 Nov 2026 04:12:14 GMT",
+   "vu_le": "2026-11-29T04:50:35.816898+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Korea Crypto Accounts Hit 11.63 Million, Yonhap Reports - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV1VRRVc3bjQ2ek1WOGpIcER6YllFSm5iejRVWXg0d3U0VUV6dS1MNlNZaE9OQ3ljZUw1d294eHlpUXdvcXhxRVloejlXOEgwaXVPVEwxREFqazRhaE5nWnJOcGxvR3YwQmYxR0xJS1VMd19JZUNBYkxRSy1JRV84d1piTzZweU9ibUY0?oc=5",
+   "date": "Sun, 29 Nov 2026 04:49:42 GMT",
+   "vu_le": "2026-11-29T04:50:35.816898+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Treasury Yields Fall as Anthropic Fails to Sustain Risk Appetite - WSJ",
@@ -6404,55 +6453,6 @@
    "titre": "actualites DANON47.45TCIOPENS (18W9S) - Turbo | DE000SQ1W4V3 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0NCY3pDVGZBQW9lTE13NXgzeUFqdUExdzFqNFkzWTlkQ3lRV2hXajZkODgxdDZGNHhjVTJmT2t3b3J3N3owcE9CWUdxZWM1T3VJVlB6b2Uwa2NvRDF5MnFyRHN1alBNZEs0cHJNcEV5R08weXB5a0NvQjZJMFc0cDFLeFNiYnJYTlg1by1kd1lyc0xfcmJJeHh6STNEUWZSWmlQYW1SNnVsaXlKUjNyZ2pLOGlnYXh5?oc=5",
    "date": "Sat, 28 Nov 2026 11:02:18 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "actualites LVMH 349.9TCIOPENS (3H55Z) - Turbo | DE000CJ8ZZF2 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeDFuNm9zM2daX3lobTI0eXhsODFkTnFCWHRrejdzOFdMdm9PQXQtQ0FmMmJESTRQOFNuNXhCTnp4VVE2aUxmMHpQY2JlbVU5d09oLUVmU2wyZGE3RGxVdlFYZXZCLU1MMXZuYmpFVFN6anlHcHRadkdscTRLbWNIUXQ3TjB1WU5Lc21WRWhkN3F5dXdCWnBYbDJ2RzRnNW0yQmh5M1JRdWR0amdUa1BJVEJSTFEwWngz?oc=5",
-   "date": "Sat, 28 Nov 2026 14:41:02 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "actualites AIRLQ94.53TCIOPENS (7K11S) - Turbo | DE000SB0HN76 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQkFnX21hamJkUkFNWEF1dGEyZDAwRW9ISjFVRExyZXZObHlEWGQzNWhoWlpBWjV0TXRFTWxDNDhxQm5UYW9EeDd0MGd6TmJqTjR1YWV3QTZwZnBlMzh2dmVmNUU3RW9UVTNmTnRYQXZGWFZuVWFQS1h4MFNuSU1udmtfR2tBLXZfLTFGY3cxYU5QblVDWjBZNV9tNG54RXdjdF9yU2phbkhNREhVZ3YtcWotckFEaHhw?oc=5",
-   "date": "Sat, 28 Nov 2026 09:01:42 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine la semaine dans le vert - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQzhQWHJ0UkYwaTFldG9JM3ZROXlkOWItbVYtdmNTRnFJa1cxNl9xY0gxdW8wdWhDZnZMbmxqUGw5elRlTkliNW9FX1JpSDd0cm1ua1ZtRTd3bkhVQ2pEOWFEN2lfVkFfLUhqQjdGRDFyOTZDVjdLNTNZZElqWUt0c2pPdUJGM2JRSTFEN24tRVd4VU9NVnRaX0F0U1BBS1lLX19UdURrR2o4NjhXMmUyWUtFcDAwWTlOM0R6eDVPbnJoZl9lUWVHbXE5cjHSAcwBQVVfeXFMUEM4UFhydFJGMGkxZXRvSTN2UTl5ZDliLW1WLXZjU0ZxSWtXMTZfcWNIMXVvMHVoQ2Z2TG5salBsOXpUZU5JYjVvRV9SaUg3dHJtbmtWbUU3d25IVUNqRDlhRDdpX1ZBXy1IakI3RkQxcjk2Q1Y3SzUzWWRJallLdHNqT3VCRjNiUUkxRDduLUVXeFVPTVZ0Wl9BdFNQQUtZS19fVHVEa0dqODY4VzJlMllLRXAwMFk5TjNEeng1T25yaGZfZVFlR21xOXIx?oc=5",
-   "date": "Fri, 27 Nov 2026 17:59:44 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar canadien soutenu par les anticipations de hausse des taux de la Banque du Canada, les chiffres de l’emploi en ligne de mire - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLTJpMGE1azctZnNGWllkWllnZlJmeUI5OU0zZ0dXWFpSeG5wT2hlMmlWVXIya3pxWFQyNDM1YlNKNm9meUVsTkpHRUVFZDVmSGtLRjRROUx0enJTWlJLczF4ZjBuWi1Mc3JSblpfVWRJN3hHUHNVUkFLQlZ4bGVvNGthelJKcWtRdzZ3Z296VmNjUkZIYUFaTlBnbWM3N1pseXFHeW9Xb0RmZV8wOHhIeVRRNURsN3ZLM1dtZmxxeHZSUkstSFpXOHNacmJyV1pZcjA4Yg?oc=5",
-   "date": "Fri, 27 Nov 2026 18:45:52 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L’or résiste à la flambée du dollar américain et des rendements des bons du Trésor, les haussiers visant 3 700 $ - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNzZub1puVEhpRlI5TkpoT1Q5UE5RcXdPZmNrcWVYdkRaRzJUbWY3UXVvT3lIQURrZ1pORV9rR2swUzRPTm1uLVA0WFFIVDExNVFnaGdwQ3pzeWVHNlZNbWxfdG80dzVhaUJjb2ZSWFVuVXRrWVdWdEh5NGNrRHEzQU9jTmowRHI5eGQxSjFRd0FuNlBqcWptajJNXzE2bmJIeUFlY25WaEdCNzlhdVdWTWZiRjFtOEVDRUtNS3NRWnhVNlB4ampEUGtVdXlad2NnOHpZ?oc=5",
-   "date": "Fri, 27 Nov 2026 19:14:33 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese Stocks To Keep An Eye On - November 28th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVEVFajY4SDZpSUFhUE5ENy1IZUJTbDduNlNFa0RHM2l5VUtIRm9QMGVIUVIzYVppbmhxXy05bnBxT1BYZXc3SmVEZHVpN0hyUFdmY1o5Q2lBbGZMMExOMVczYWtDbjJ4UWd0TFZKWEV5REd1YVVtdWVzRkY2WEFPb2x3cUhzTFpKVDZaRmhCTGF5Vk83cE91eGR0SDdIcFZmT1FNbF93S3o?oc=5",
-   "date": "Sat, 28 Nov 2026 17:15:16 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Gene Munster Admits Focusing On AI Fundamentals Was A Mistake, But Believes Investors Buying NVDA Stock Now Could Be Rewarded - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNeGZVVkM2MExUZ3h2dTR0QmVfczhWYlFVQWU0RUVtX1VoU3hCLWpXT0ZIRTNKM3BKVFFaUmp5SWI3WHpPclJMN24wZEpMbzZVZGh6b2V2TWM5VENWbGo5dUxzUmdfSnlCUlFILXVkcWxvTWd0a1pPX0xBQXlMdWJKdGs3dDVPZlZYbkhSLTBqaU8tQW9oOFliUTJiLXluN2xKVWtCRmUzVWpRdFZxbmRrMmpJa0VmWU1sdWphRmJ3MVlUazFvYXNqWE8xT3hkUjByRlV1REFRNXJMbEJvZE1uWGhwWG55ZjhUWTVSSnE3MW1XZ3pMQUJsU0hNVkEyRGFsdFJyUjhPMzc2R25DQ0wwdC1nbTNaUUdiSnVQZkJHNmUtekZWMGEyVGN0SHc?oc=5",
-   "date": "Sat, 28 Nov 2026 08:59:40 GMT",
    "vu_le": "2026-11-28T17:20:35.572485+00:00"
   }
  ],
