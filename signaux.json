@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T09:50:38.577575+00:00",
+ "mis_a_jour": "2026-11-29T10:00:35.641677+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53556.01,
+   "prix": 53639.09,
    "devise": "EUR",
-   "jour_pct": -1.32,
-   "mois_pct": -23.06,
-   "volume": 41.93572453,
+   "jour_pct": -1.16,
+   "mois_pct": -22.94,
+   "volume": 42.04140783,
    "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3413,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "ChatGPT, Claude ou Gemini : 3 IA testées, 1 gagnante - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0RpMDJ4cUgxY1lhOWVubzBzc3lyU3F2clhkcEJuOE9XQkVheU1RaVhNcE5CRmdrb05YYjhSSXIyS3RUdHVrR0x0d0h1YUhMbXFXdUNMT2RBMWhWRG5rV2NkNVR1a0Y2LUdJUFJPTEgxZ0dvMVR5UFhUUVE1RDdwbVdYcXZrSHZHek5RX3J2WQ?oc=5",
+   "date": "Sun, 29 Nov 2026 06:39:55 GMT",
+   "vu_le": "2026-11-29T10:00:35.641677+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Graphique interactif du cours des capital-actions Value Partners USD Money Market Fund (9480.HK) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKMnJ4UVFZOE9HbUFZLU1VMUZpTWVaUXliUnh4X3BNcjlPWnNJb3hXVC1Bb0VfcFlPcTlaMzBWazNQZ204c2F0Ulc5MzVlYnlDZVlyT3puTDNwNVZvamc?oc=5",
+   "date": "Sun, 29 Nov 2026 02:24:22 GMT",
+   "vu_le": "2026-11-29T10:00:35.641677+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Exxon Stock Is on Pace for Its Worst Month Since March 2020 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWGxWYjJnNk42c3F3MnhKNHIxYVNoblh2VktlV0UyallVWW1QLU1oVkJpQ0wzNDlheTRZcy1NYnU0T3Y4V2ZObEdLMlNEdndGVnZGTmg1bGw1cHQyWjJMWUoyd1l4VkdPSXY1QTZkX3JmSGdFeHBWMHV6d3JqdFh5TzJ1SXZwMUQwczZIb1Z6cHFGU2swM1pMQ2Q4TmlpM2RUZlNtN0pR?oc=5",
+   "date": "Sat, 28 Nov 2026 16:07:00 GMT",
+   "vu_le": "2026-11-29T10:00:35.641677+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Lei Jun's Alma Mater Wuhan University Spinoff Queues for IPO: A Milestone for China's Tech Education Incubator - eu.36kr.com",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TMkl3dVcwZGliYlVxLWlfSzJEMDhTTHN3N05uRGpaVXJKU19fQ0g2UUxiQ284YkJEeW1vcFZWTHg3WmZUOG1qZlJZZktTdzNhdUk0?oc=5",
+   "date": "Sun, 29 Nov 2026 03:50:51 GMT",
+   "vu_le": "2026-11-29T10:00:35.641677+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Amazon Agrees to Acquire Decart AI Technology in Deal Reportedly Valued at $7.5 Billion - Latin Times",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS2Z6MmZxRjlzNk5FM2NQeUtHTGxYZ2wtaks1VnRBM1YybWZkY2h3RGtMTU5WV1U4UVVucmRVeFIwZmsxcW5pVHlCTnVRRFlMa0lCUnhrazd2b251UWFFMHhCU21CdnF3OHpVYUhBWVhkWG8yQWJBQnpRbzF6MTgtVXhGTQ?oc=5",
+   "date": "Sat, 28 Nov 2026 21:29:16 GMT",
+   "vu_le": "2026-11-29T10:00:35.641677+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Datadog Q2 2026: Revenue Up 36% and Guidance Raised, but the Stock Fell 17% - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUg4UHhnRHN2eEFtaE5hOU80SDc3Z3drREYxWVhCV3lXdTE1dlk1cjlCbjh2SDF2Tm14bHVyemZxZVdsS3h4akxHNmJ1eS1PejltaFVEdE5wSkIxYlJKaGlBUURwRFl5SG5VOGpMSmxOOGFMei1ZbkN5SlRFZTI5djRIWVNQalc3dWdScmVjV0lpSXF2em04VGxUaTNSNmFoN01OSHZoRmFiU21vaG9ydHh5clY?oc=5",
+   "date": "Sat, 28 Nov 2026 20:59:37 GMT",
+   "vu_le": "2026-11-29T10:00:35.641677+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "ScanX - Stock Screener & Market Research Platform Built for India - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE1Ma2JqczJwN00yaEpoM2hGdzN6VjJkdmEzcWxxVTlQTWZjWUVDUjhrZGxvaDFUaEk?oc=5",
+   "date": "Sun, 29 Nov 2026 03:27:18 GMT",
+   "vu_le": "2026-11-29T10:00:35.641677+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Nov 28, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYzZlNlpGNjh3UDlmX3pTUUtDRVdVWUxGWk5zeHlVU2lWbnJ0LTB1d1VyTjMxZFhZM09lZlA1UGplQ1VYZ3BVUHhydDRzU2RiVmxndjI4OVVKNmh3SVlPNGJGbDFnSHpJWmpDa3NROURfSU5uTFh3cHVIVnhvV3BWaEUycjZjMFl3cGctVWQ3dDNVMTRsd0Z6Sm9UTERkLVd0VGJrRjNBYk5vajVpN04zcXFSN3A?oc=5",
+   "date": "Sun, 29 Nov 2026 00:03:22 GMT",
+   "vu_le": "2026-11-29T10:00:35.641677+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Tesla aims for a 30% stock rally by 2027, drive... - Pluang",
@@ -6398,62 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYmJ3NUdCSkRiVXFsQzVOX3N3LWtnV1NKeENHcTcybVhrY1RsTUgzS1g4OW80VTJTZUxuUkozMnY0ZjA4aWh1TmFWMzJ5czZvLVUwQzBvdDQxNDRuaV9DTmNLUHQxQkRGLTdBWDVHQnNqakk0Ul9US3QwUGxYcG5ZZ1hpcDMtckl6dHVxbmdSckdvQmo4Sl9IalI5YS1DZEdXMVNfS3ZCVlVhN0h0SUxwMGFMTVRVWUFMRlV6R3VHY0NSa0ZFTktCQWMwR0dWOEZkenROcG5n?oc=5",
    "date": "Sat, 28 Nov 2026 03:15:43 GMT",
    "vu_le": "2026-11-28T21:50:36.230330+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top 15 Low-Price Stocks In India To Buy In November 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGN1MTZSOXVGTTdPYmlrSl8zMWdmNFV5RVhaVnNBQzdvM2o4MUs3WHhoZ0VzdEF1a2lUX0xYQmh0VnJTZ3RLNFplTXN1MzF0SnM0N3dNeGdsOUtYMVVsRnJwSTQ3dEhtem5wcTNMTm80QzM2b3hvck5BNUdiTFRLNld3?oc=5",
-   "date": "Sat, 28 Nov 2026 06:51:35 GMT",
-   "vu_le": "2026-11-28T21:50:36.230330+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Unsold housing stock down 10% as launches nosedive in Kolkata - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSTFnNFdNb2JENF92N1hmYUdHQVU5NFB6Smgtckh6eUlubEVVWlhzY3FaWWlyVm52SWF6enZFeUlWeDM5TjdlM1FEdDYxZWszR3FpZDZPWlgzOU8yNF9ienlTYXVKWjY1dkRPWVp2RTVWdFc4N2FWS1QzdXQ0X2RUdGdlQ04xX0NJNE15NmpnRUY4OHdjM2I1XzZqT1JyMWRVQVhFdEp5djNNSS1nQ1ZPRXk2Si1Wdm91ME12STFsbWxmWkh6SnRWUWQxQUJ1cW8t0gHWAUFVX3lxTE1WOHNmWmE1X1ZJWVpSWDZzNWlXdjZqR0MzWVI1ZmRyNGNDS3ktX0lvVjdoUkJ3Tkh0SnhncnlDVHA5YkVlbGlmOHR6cHNtQk5rWnAxLVBpZ0hvdXVLUnBDdnBqMlJYa1VrUGo5cUh6RDVnS0RQRFN3YXpPbm9FTmFuNWE5REc2NWxSVUhCUV82UmlZUWdIYjZ1UndzdDY1RFJuSlJtSHN1UnZuNjM3LUlfNWlMcExiOWstX1BKZ0xTTEI5QU9ZdjBlQ08wbWpFcXkyRHpQd0E?oc=5",
-   "date": "Sat, 28 Nov 2026 21:30:00 GMT",
-   "vu_le": "2026-11-28T21:50:36.230330+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXhBYnBEVUY4cXdmOWtsSXlUbktvN1dkYUJkU1dRc2Mya0JFakRzMDZMVnpyTHJ2amxfdHF4S0w3VUFwdFl4YjRFaXhXZ3h2WXFOODdLTFRZUEREOEVfXy1BT2ZMTXpEXzhsb19hakpSbG9Oc1VQejY0Rlg3ckZHS29zNWxhQThiZ0Fjem1xRGdldw?oc=5",
-   "date": "Sat, 28 Nov 2026 15:00:00 GMT",
-   "vu_le": "2026-11-28T21:40:36.183712+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic worker claims to have solved Holy Grail of math problems with help of AI - The North State Journal",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PejQ0YUxtbGhZVHR0ZmVQa2s5bWZiTHVBMDdSaFpGSk1TZGU3X0FwR1NQRHR6TEo2UE1HX0lnVzdZX1lDWkxNbGswWnVpVzJQXzQ0djlSa2N1RVNneWlUSWJ3VVFuQWNsUWYzZlk0eVBmZ0dRZndJN3N6QXFyUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 14:55:00 GMT",
-   "vu_le": "2026-11-28T21:40:36.183712+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "DPC Dash - Domino's Pizza China Wins Sixth Seven-Star Award, Underscoring Its Quality Control Advantage and Sustainable Operating Efficiency as It Expands - PR Newswire",
-   "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSWFGZ1BJUW5oYWZiN2dRNUNDdTgzTFNGNFlsSnpXanhDVGxhUzlkWW5DQVZCb1VZVEZmT2lvNHlZRTh4MmJyNWRvMERmZ054N2djMElBQmwxd3NFV3Bkby02ck5HTU5DcjM1SVdWYnFIaWwydnlmM0NOVDRHNERpVTc1eDJUREwtVmJrTEdZaGs3dVJ3MUh5ZW44b2xYaG0yaTBrc3lVdHpxU3UtMzBWUk1OVjRUU095X2hNaXlUVUREN21Qd3pZTEFFUWZIVmtoWlloMDRIREhkSmlpRFBsc244UG9LSlUzN1dnNnJ3TURaWDhRZ2thNlYyZ1I5cldmWER5SmlUWWp2U0RBZGJhNjI1Nkc2VDZJWm5HQ2lGZDgtellIZ1lac1dEdjdhWlpqakV1WS1hTQ?oc=5",
-   "date": "Sat, 28 Nov 2026 03:06:35 GMT",
-   "vu_le": "2026-11-28T21:40:36.183712+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Sterling Infrastructure And 2 Fast Growing Stocks To Watch - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFlOS3pqSHdwYmNNMmpzUmtkQUJiNy1DMmQ5SUlldVhsUktiaUhzSHV0SDhRVkNETm5VU1FYTFUxdzZ5M2NITE9Ld0lSaVFXY2xSLXkzRmVLdHlNazBnVlFFclZWNDBOOFg5QTduVWhZY2d4RGlPZmJrMUd1VjFaX2xHLXp1SU1WN09FQVk4bm84OVhkZ2pCbFctZzVUc21XZ25aeXJn?oc=5",
-   "date": "Sat, 28 Nov 2026 21:09:30 GMT",
-   "vu_le": "2026-11-28T21:40:36.183712+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 Undervalued Stocks Trading Up To 40% Below Cash Flow Value - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeElPMEhBV05oUjBQeFRhV0tNN3lONG5HM2NETnB3OTFEQ1p0SC1DdjB5NWwtNmRIVHV1ano3V2dBY3BNLTNvZlF1bmtuVFEwZHJQOFdsOFV3WkVLMWJlQVZ1Vy1rQmpQc1FHcXQ3X2VqajJPZ1FKOTZGR0R6MTBBNG85cksxMnZmRlR0RlJyaklmVXBLa3Z2RkNjaVo?oc=5",
-   "date": "Fri, 27 Nov 2026 22:13:48 GMT",
-   "vu_le": "2026-11-28T21:40:36.183712+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's IPO raises $100B, but growth expected to slow with valuation pressure ahead. - Pluang",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80ZzFhcDJzY3hkcHVDY2xobFV0NHJpd2loNWNFM2FjZ0U5QlRYOFJmWEtkaDJVUi1wa2x1TVJ0QUxXUVFGY0wtSHBfLTd6VDRvRlhqNEwzRk1iUnpYRi1aSjZyRzdXOU5rTzRtY3ZlRDJ3VDdXc19XZmtib1c2Zw?oc=5",
-   "date": "Sat, 28 Nov 2026 19:32:07 GMT",
-   "vu_le": "2026-11-28T21:30:35.707381+00:00"
   }
  ],
  "erreurs": []
