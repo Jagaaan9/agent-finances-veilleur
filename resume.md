@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54265.77 EUR, jour -0.86 %, mois -25.51 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54271.12 EUR, jour -0.85 %, mois -22.04 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,8 +286,8 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
@@ -295,7 +295,7 @@ POSITIONS ET INDICES :
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,12 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision - Around Prague
+- [Marchés mondiaux] XP Inc. (XP) Goes on a Monster Rally. Here’s What You Need to Know - Yahoo Finance
+- [Bourse de Paris et Europe] SEB Cours Action SK, Cotation Bourse Euronext Paris - Boursorama
+- [Chine et Asie] Meituan (3690.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Petites valeurs en croissance] iFAST (SGX:AIY) Stock Still Appears Undervalued Despite Its 23% Slide - Yahoo Finance
+- [Crypto] Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - Yahoo Finance
 - [Chine et Asie] Financial Advisers Say Recent Market Swings Offer a Big Lesson - Bloomberg.com
 - [Pays émergents] Anheuser Busch InBev (ENXTBR:ABI) Could Be 14% Undervalued After Its Strong Run - Yahoo Finance
 - [Défense, énergie, matières premières] Our Pick Of The Best Drone Defense Stocks In November 2026 - Yahoo Finance Singapore
@@ -454,9 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Shanghai data center holding Nvidia’s top chips linked to Alice Huang - Crypto Briefing
 - [Résultats d'entreprises] What Royal Caribbean Cruises Stock Earnings Guidance Raise Means For Shareholders - Simply Wall St
 - [Résultats d'entreprises] Nvidia Rival Cerebras Jumps Over 19% in Overnight Trading as Microsoft Reportedly Becomes New Customer, Raises Full-Year Revenue Guidance Cap to $960 Million - TradingKey
-- [Petites valeurs en croissance] CVB Financial (CVBF) Stock Could Be 20% Undervalued As Excess Returns Hold Up - Yahoo Finance
-- [Crypto] Bitcoin is Predicted to Reach $ 71,394 By Dec 03, 2026 - Cryptonews.net
-- [Crypto] Latvia's central bank cools talk of national bitcoin reserve, 2027 tokenized bonds - CoinDesk
-- [Crypto] ChatGPT sets Bitcoin price for Q1 2027 - Cryptonews.net
-- [Marchés mondiaux] Stocks jump to close out erratic week; Wall Street's best in more than a year - Hays Post
-- [Marchés mondiaux] Bitcoin slips back below $60,000, missing out on Wall Street rally from Thanksgiving break - Livemint

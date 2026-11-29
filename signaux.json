@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-28T23:50:35.224841+00:00",
+ "mis_a_jour": "2026-11-29T00:00:38.209951+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54265.77,
+   "prix": 54271.12,
    "devise": "EUR",
-   "jour_pct": -0.86,
-   "mois_pct": -25.51,
-   "volume": 91.33137039,
+   "jour_pct": -0.85,
+   "mois_pct": -22.04,
+   "volume": 91.33995281,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3395,6 +3381,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision - Around Prague",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb3duaER2LWpUZVVhNGZJRC11VzR4Q0VCYmduWVFPMFg5VVBhcDVtUVBhelRhd0stVlp0ZDg3YlBTdXBBYXloeC04QWM1RG9oUTltb190djlXWjN4Y1luNXMtaHlMSlQ4dE94N1o0eU45ZlpXaThidjdaT20zRjZNRl8tSUdzd21fS09VcHlSdjBuaXkxSlYwZUJkRUttWEY1NEZ5dUcyY1NadEdxRmxTbFVn?oc=5",
+   "date": "Sat, 28 Nov 2026 06:11:32 GMT",
+   "vu_le": "2026-11-29T00:00:38.209951+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "XP Inc. (XP) Goes on a Monster Rally. Here’s What You Need to Know - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbUdpRjN3U2JLSUNNalZJbVRaQi1KTTBycnZwQlloblJGNlE3azN3OThNd3loT2JlTUZOdURrRnFUQ2JTZjFCWkJSTnphZXhxVEtzMjNIVVF6Tks1Y3VCY3E3WUhxenFjZXFqVm5GYi00ZDFCejFVdFEtTFgzTk82cnExcG8xeV9qa0xBdHJYd1E?oc=5",
+   "date": "Sat, 28 Nov 2026 06:05:00 GMT",
+   "vu_le": "2026-11-29T00:00:38.209951+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "SEB Cours Action SK, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
+   "date": "Sat, 28 Nov 2026 23:51:37 GMT",
+   "vu_le": "2026-11-29T00:00:38.209951+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Meituan (3690.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RdHpLOHVVMkFMSGtZOHRrOHB1NHRkSEF5Znk3cTFlblhfTmFPalM5YXhsSzhlc09OaVdQMExmd0toQl90OGxpRzdpOEE1WHdIeURKN1l3?oc=5",
+   "date": "Sat, 28 Nov 2026 16:54:55 GMT",
+   "vu_le": "2026-11-29T00:00:38.209951+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "iFAST (SGX:AIY) Stock Still Appears Undervalued Despite Its 23% Slide - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVVRyVHR3RDhjRmxXSzJLZzJacm0weFBzMVE3UTMyTW9Xa1ZRNnk2U1hxdW0xZkxVQ2ltSzBrV2FkMGdaNE11MnFhXzFocDdzRFdueVh2RW9RLXpWMS01aC1RQWtDaTZROHFiejNMUk10c05MWldNeXMyS3JhYmEyMmJCR0hQQzRqaTF5YTBtbTM1aURR?oc=5",
+   "date": "Sat, 28 Nov 2026 22:10:07 GMT",
+   "vu_le": "2026-11-29T00:00:38.209951+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Prediction: BTC Risks Dropping to $50K as Whales Capitulate - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWxTN0RtVENGMzZGcnFaa1RIZnNKV3ZRd3k1SGUzUm1fSjBpem03WFR6UzhGX1JEVjZrV2FLalIzSnBrXzA0aFhOQk1hVEFfQmNUdXpya280TjZqeldDZ0JzNDNIMnRyNDdNSHBCWVU1MmZYNDhPeG1CTWk1QV9lY0VjYXlYenhLN1gyWkpKX05oRkdyd0hyeVV6TC1JbHNL?oc=5",
+   "date": "Sat, 28 Nov 2026 18:04:44 GMT",
+   "vu_le": "2026-11-29T00:00:38.209951+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Financial Advisers Say Recent Market Swings Offer a Big Lesson - Bloomberg.com",
@@ -6412,48 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ1EzS28wVEUyQmxLbFN0RnVLaE9oR3VLSkMxUDZnRGF4dVN5SEowcFdObnM2cUtnWDNpOHJ4MkdDeDhhMDE3MVhCZTFRRDlnOE5oeGZyS0xheWpncHMwdzVlMndfczItN3NFSkNaRGJnTy1xT0VvdG1rTEVlZ2VwcDBRNnlsdlY1OEhPZU93UVp6dlM1RnVZY1p6WDNIQ3ltT3JMMnQ3b2JmQQ?oc=5",
    "date": "Sat, 28 Nov 2026 14:00:00 GMT",
    "vu_le": "2026-11-28T14:10:36.589164+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "JCI Rallies 3.73% as MSCI Reform Hopes Lift Indonesia Stocks - Jakarta Globe",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUU5LVE9JTGtjb2MwV0gyLTkwWkotTk9xcWNGaTJzWEZyQ2xEejdEQTRJUVNaQXp4Nm1oSC1OdmdZZXJ5emVDdWQ1N2ktMS1rZDFzeEZhYkpKTGk5TEtuYVM3V2JEaS1qbzU4bThnbG8tNHk5eVNReUhuS1dQelBNRjB6ODFCRFRkVFJNSTVWRzNMOWZVQ3c?oc=5",
-   "date": "Sat, 28 Nov 2026 13:53:00 GMT",
-   "vu_le": "2026-11-28T14:10:36.589164+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is Uncertainty Still Holding Back the Market? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNTVvVUVSWGo0TTlqcDNZbzZXNExONm1panRFczN2bHgzSXBDYXJfeHI5eWM1cUdmUmNpWEpLcWx3b3g1VmxfU1Q4cjZNNmdtUTExc3d0UEloYXpjd1piRXlzMURBb3VoYThvT3l1VGo2WW1GV2hhTGdkM0pIZFVLYkV3RlpQS2hTMlFVQU0taTQ2R1lwQ0FUVGZ3Q3AtZzBFb25BbTEwSU1iQdIBtgFBVV95cUxNb0ZQSlRYTEZDT3NrdXdodnRDYjA2dFh4S0Y2RjQ4X09SQkxuOVhwZjdRZDA0QlBYaXA3TG1sNW8yb1JnY21uWkVQX1F2SzVkN1MyQl82RmJFTUhUR3BNa2FUNUN6MWRCMGdXOGhuRlJjSks4bjNxdjlHNWU0U090V2h3bG1jd1ZpeGZsdXdyeUo4ZTRfN2txY2dJc0phd3laeEFVSjNXLTRkbmptNEF5QmtEMnJFUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 13:10:07 GMT",
-   "vu_le": "2026-11-28T14:10:36.589164+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto exchange Bybit declines to publish full report into $1.4 billion hack - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjNmQnZqNmVKZzIwbDBieFFRYXJuNThtRm9jR1VOY2xVTko3VEtyZUJSYTBZR1JKeVZuS1dxUWsxcW91MkNGYU9HcF80Sm40U3lVemExUklkVlVycU53YmU2ODN3OENfaGRpQnd0Zzhvd2lxR09VYWExQ2hJcTI2bFdKWDluUnBjR2dOei1NR2VOTUhmd0o4SjVRdVRUMTNzakVSbkgxQjU3d0dEaExZUzdva3lXZkU?oc=5",
-   "date": "Sat, 28 Nov 2026 14:00:00 GMT",
-   "vu_le": "2026-11-28T14:10:36.589164+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Crypto Market Today, Nov. 27: Bitcoin Falls Below $60,000 as Crypto Markets Struggle Despite Wall Street's Biggest Rally in Over a Year - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOLUZPcm9LSzV1LVhIelRSM0g3S1N2MVBJa1phanlycXFwUFVIRUlhd01qWWhNcndEZU9JRDVCOTR5WnVudkNiQlpBbGg0VFRwVjZia3BIRUFDVWdGV3h3Vl9fRVJaOGhfRlBfNEd4NlBtbmxYend2M0FCMGNfTGtYVGNOSlI4LWlZRVFCRmEtckVFdDhqNS1qUGpYNWVuV0tJalFRM3JEWEI0SFJYWHBMMjNOQktTTmhGck5nS2ZhV0JGMXQwQlJBU1NZNWlZbVloR0RFX0daTV9wbUdGQkQxeE9yWlR4Z1FIcXhRWl9FcExnVGEyczJQbXhuWkpPRjk0ZXBsUXpETkh1RS16dmNvQVVzOUFHM3ZsdGhjQVIxQVExcXZHS01BWHpmazdna3lEZ0gtX0ZKbGc?oc=5",
-   "date": "Fri, 27 Nov 2026 22:33:37 GMT",
-   "vu_le": "2026-11-28T14:00:36.840925+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street’s Great Escape: 3 Rescue Squads Fuel a Thanksgiving Rally - Investing.com UK",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGdGSFZOSndEUDdTSGdmZUtXbl9lYWpyR2F2a0pCcmZlOENYeS01N0ZmbjdYZXJJbWdQQm1oWjFBM1FGOEVWN1h5RkRVbFR3ek1EdTk2cEtjNU5ZdkNjQU92Rlh2U1N2TkJrQjRnaUdCVWhyOHRIbF9vV09OWFRFQkNRVS1sLWZSSFMtV0piajhhMlBZODV5Y0Jhd3BueHg1TnAwcHZCcTVnVEZTdkNNbA?oc=5",
-   "date": "Fri, 27 Nov 2026 21:51:00 GMT",
-   "vu_le": "2026-11-28T14:00:36.840925+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong top 50 Today — PRIMEXBT:HKHSI Index Chart - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PdmdUWlp1ZmxqSGJpYmhjUWFqZE1JZ3NBMlBFNmZGQ1d6U3ZzUVo3ZkUwc1FwLVluclFtcW9KVTZGQ0pEZXpGSGZvbmhTcVVHMzF5MldrOU5Xa3JCd3JadQ?oc=5",
-   "date": "Sat, 28 Nov 2026 12:31:00 GMT",
-   "vu_le": "2026-11-28T14:00:36.840925+00:00"
   }
  ],
  "erreurs": []
