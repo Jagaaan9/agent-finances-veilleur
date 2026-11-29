@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T23:40:35.237916+00:00",
+ "mis_a_jour": "2026-11-29T23:50:36.535921+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3695.256,
+   "prix": 3682.33,
    "devise": "USD",
-   "jour_pct": 1.14,
-   "mois_pct": -8.11,
+   "jour_pct": 0.79,
+   "mois_pct": -8.44,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.09311,
+   "prix": 1.09322,
    "devise": "USD",
-   "jour_pct": -0.01,
-   "mois_pct": -2.22,
-   "volume": 4566,
+   "jour_pct": -0.0,
+   "mois_pct": -2.21,
+   "volume": 4902,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54698.61,
+   "prix": 54778.76,
    "devise": "EUR",
-   "jour_pct": 0.79,
-   "mois_pct": -21.42,
-   "volume": 137.50373099,
-   "volume_relatif": 0.66,
+   "jour_pct": 0.94,
+   "mois_pct": -21.31,
+   "volume": 137.76227096,
+   "volume_relatif": 0.67,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,30 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3399,30 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.2,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia Is Down 30% Over the Past Month. Is This a Buying Opportunity or Is More Downside Ahead? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOeW9OVVo0Vmpvc0J1S05wVHpER2MyNUVtQ0Z5clJ2X3R2M2t5Z1g3NHlSWndHUkFhd1MyMUxjUzRwQkhOQ0xrZmtoNUEyRVBzRFpRR2pGbWhWVkNCdERvY3d3VkdVVmdCVFQ2ZVE5bDJWWklSNVMyRjI5VnRZSzdCVUZtVmlrN3ZXMml3eTFBVE0yNUZjcDdtZzItejdXYzkxd0hjY1NUYy1YZy05NHVvYUVIOTI4TUlyeEVVTU1SYmQxcWlvcmxETlNnNDZQWUJ1S3hlT3dTVGZwVjkyWEdBOGZuWVVXbldSOVZnLU9TTDNxLW1QakJSVm9fTDREZEF1TUg5elcwOFBHZkE?oc=5",
+   "date": "Sun, 29 Nov 2026 23:30:33 GMT",
+   "vu_le": "2026-11-29T23:50:36.535921+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2NFWU1YaFdlSFctdzRrUHY3RXJfMlNZSTBxTDd1YU1sMWVXUElScklVMUpqcHp0enJIdkhDbktNd0syUFdONEpxNjdXTnpfdWdLZHl6WVR1eHV4R1pJWFIxRGcySWM2Y0NXUmo5SHN6X1AtMTNXNlY5bi1Rem5uWWg0eGhrZnFPb3BEdlgtSTZtaXVMSHJVaFFndnZqUldrNnV2WlBTcHZ0bDg?oc=5",
+   "date": "Sun, 29 Nov 2026 21:38:00 GMT",
+   "vu_le": "2026-11-29T23:50:36.535921+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Executive Chairman of EML Payments Picks Up 81% More Stock - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNY1ZtMGRkVEZxMVFxMnZhTm9BVmxfSTN5dHpUMlpMM3pfdUxibml6MTRQVGEwSVUxVm5aT1dPeUxWdC12SmQ2TVBBVWJKMlI0SHdPV3R4OXJZNlFpNE91TTRNTHFHWmpUMUdvV2s1NjdDOE5McldLa3lGZnFYNXZjaG9UdS1pS0JLcDN1MHdDZU1vRjFJN1FFSUk0TzFMVG5GZThqa0NhaGE4UVRFbGVuTXFNVTdEUFpQWDFoWHItVHFQLU9QV2k2Wjl5TG45bmJsbkRESzZXbmdEUDdnNmfSAeMBQVVfeXFMTk1Ta1RObHN1SmNmc3Q3akltU3hXWG1GaGFhWlF4TmZUb0xma0xXT0tVVkswNnZyM1hxLXF5em1WeW1uRVFXUGFpdm9CUkpQQjJyMXNBMkM1N3hvT3BPVDN4N1NMS3VNYWdKa2Y5SHJqZmpGNnJCaUZWZTRTMUVWQUI3SzJUVkozSHp5NHpwR3NqNG5CMnhkX3BiUnhrRkRkMWVoQUlpMXktYUZpUDNmQXp6LU9fVWdNblY2Ymh5eDJlTlNwSEN4c0NRZURWRHJLM0ZQTVV5bl8xNFZ0WHJpUURycFk?oc=5",
+   "date": "Sun, 29 Nov 2026 23:32:02 GMT",
+   "vu_le": "2026-11-29T23:50:36.535921+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "[PRNewswire] Binance Evolves Global Financial Platform - Yonhap News Agency",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aZlhfSWNwQzY3a1gyakNBekpMM24xUEd1Zm1lNkRVbk5YNzVqRExxd3M3cjdtNXo5V0xoTHNOWEpJYzJCNVUxR1pCLV9tTTJrc2VzOTRQejFrdw?oc=5",
+   "date": "Sun, 29 Nov 2026 12:21:18 GMT",
+   "vu_le": "2026-11-29T23:50:36.535921+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "3 Cryptos That Could Double in 2027 Before Bitcoin Does - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2VoZkFxT2d3cmhPYzE0Y3BON0hXclN2ci1PNWtXOHBSY0FnUUJOZUZ5VFY2cXdXRXVPR3VWekg1TkNyd2c1eHpJQnBJRVZvSmJHbFpMNmJROE1BdzVQbHkwS3FFbkFVLXhZdmVRcVlybjRaeWFNN3IyUUJyWWI4ZHFOU0UxVFZ0Z29rSFdpaFJscm1RUlhhWmxTMTVRZ1kwb000UFU4Q096dGl3Qk1VcXc3Q0c?oc=5",
+   "date": "Sun, 29 Nov 2026 23:43:00 GMT",
+   "vu_le": "2026-11-29T23:50:36.535921+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Nasdaq 100 Forecast: Anthropic Weighs on NDX Sentiment - FOREX.com",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQelBaMjNEWXVrNDFwdVZkN0RmeU1KSXBRX0NDa19UX1pnR3Zub002S3BkTVZhMXlUUFotRjVRcjFyVG5BS2ZRZmZySzR5ZkM5MElLSjgxazJRMXlkYzFod0RNc1VSSVdFa1J3aktBbjBKaDhqVVVOd2x1R25qZy1yaDlLM2RpNmdqT3NOLWdfNjhDbUVvNGpkcHlBa0loUmN1bUZGMU15UUM0VnBOMHQ0RGJUQ2F4eTVZaExzWHhsVThyMTJVNGJvR195UEdSWElTRFJXTGhrVjZMcEZIbWZ3SHViVF8wZEZmdzk2YzNiMWNURnJxOEhaQ2pYMA?oc=5",
    "date": "Sun, 29 Nov 2026 10:42:20 GMT",
    "vu_le": "2026-11-29T11:20:36.245779+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Durov et CZ pressent les utilisateurs d’iPhone de mettre iOS à jour - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HV3l1M1kyUG5UNFduM0xicGZMcS1PR2psUm5QcDRFUWVlXzFzRDBpM1BRQXAtelhTZ0FOV3VLeDBGZmdmaEF0VHBQMnJQN25MSV8zNngzQmNfLWdiVjZRaTJZa3B4Q3Z5ZHFLZw?oc=5",
-   "date": "Sun, 29 Nov 2026 10:00:00 GMT",
-   "vu_le": "2026-11-29T11:20:36.245779+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le cours de l'or a connu aujourd'hui, 29 novembre 2026, une hausse inattendue de près de 3 % cette semaine. Pourquoi la plupart des investisseurs restent-ils pessimistes ? - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSVR4TXZqNUlaOEJJUWI2Qk5yT3BpempWZUhiaF9ER1V2V05Pc3dvRWd1NnVYWkhONjdaR3AzOUZIdUViTm83OHlvc3M5anYyTE41QURNWU5ySTZqYnVrQ29lZWdGczF1RXNpcHdsZTlPbm9UZml3U3lGSHRTUlFtWHBfUzJNdEl4TGhZZDFYUjFMZmVRQUhXRDRUTDNLdTVVMl9UUFVkdkpGMDNJVmNVUkxzUkJKU24yXy1WUUZoTG1BS2FaS3MyWWUzX3Y5RTJEWTJKREw2bTAxV0JjaHFNTWlobERRRXZJZG85cjg3NA?oc=5",
-   "date": "Sun, 29 Nov 2026 06:35:53 GMT",
-   "vu_le": "2026-11-29T11:20:36.245779+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "What are AI chips, and what’s so special about Nvidia’s? - PBS",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZHdNZHc1d1JRR0NZZkJCMUpnT3ZyWi1rM1VlRjZqUFFHRm4tX3lsdHZscmkxZllvWl9uSUFwNGdIY3ZoX2lpaGt1OXBGeHpIMV9ucUlZdUJKVTdjOFNXT1dEcGh3QjR1c2xSQUVuOUo1b0QxZWdXMTBqMlg5MnZ6UWlMTzZVOWdqbXZvbFlHbDBZYjQ?oc=5",
-   "date": "Sat, 28 Nov 2026 21:27:08 GMT",
-   "vu_le": "2026-11-29T11:20:36.245779+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique interactif du cours des capital-actions Urbanica (Palo) Retail Ltd (URBC.TA) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBZ1o3Q2J1VWNEejMtUWdBaXM2eWtaZUZNTkVfV3VwX3dicmt1dF9xVURDVTI3VEtqWXZ1TjdDTHpfYnc2eEN2RDVVNl9nYXVNQUdCd2djQTNfTWlEdGc?oc=5",
-   "date": "Sun, 29 Nov 2026 06:17:45 GMT",
-   "vu_le": "2026-11-29T11:10:36.070039+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Bitcoin Price Prediction: Can BTC Catch Up With the Nasdaq Before December? - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORmRDMGVSLVRLVFRiTmR1SzBlc3NyQVY4c1dSUDJVOTViSUZlSUtTVG5yZzFBR3dfRDE3cHBUYWk5Nk1iVU9nUTNpTU5QQlFJY3g3Z0FNSTNjakpRMlpaX0U4djJOZTRQbENwQlpNcklQY0h4ZWs0Q0c0RWJZQkhnTGhVNnhIZXNwZWJFVjFVV0FsSVJjdGo3NVZPRXllZkFwaUJLT1QtRUpuR0N6VExidg?oc=5",
-   "date": "Sun, 29 Nov 2026 01:50:15 GMT",
-   "vu_le": "2026-11-29T11:10:36.070039+00:00"
   }
  ],
  "erreurs": []
