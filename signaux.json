@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T22:30:35.603429+00:00",
+ "mis_a_jour": "2026-11-29T22:40:36.030589+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -160,12 +160,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.09355,
+   "prix": 1.09352,
    "devise": "USD",
-   "jour_pct": 0.03,
+   "jour_pct": 0.02,
    "mois_pct": -2.18,
-   "volume": 371,
-   "volume_relatif": 0.0,
+   "volume": 1755,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54317.5,
+   "prix": 54273.13,
    "devise": "EUR",
-   "jour_pct": 0.09,
-   "mois_pct": -21.97,
-   "volume": 129.50452867,
+   "jour_pct": 0.0,
+   "mois_pct": -22.03,
+   "volume": 129.66714598,
    "volume_relatif": 0.63,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5",
+   "date": "Sun, 29 Nov 2026 22:03:00 GMT",
+   "vu_le": "2026-11-29T22:40:36.030589+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Khanna Says He Will Press Huang On AI Chips - New York's Power 105.1 FM",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTFdxR3BfajdvOEtRN29YX3gtWTNnaDk1MEs0cXpfRF8wVVI2S0ZfeUVJcVktV3RvQVowcnBpWnJqamxvcVJvTVdPVzRZWjRYWVphV3R6cVZ0R3h1ZjJRbEZKaHZtbTl2U0VyNDlDTTRMdnRubHdRZWJVaTNSUE1KM2pwQlBJN3dEZmR6TC1WNzFCTmw3Q2xr?oc=5",
+   "date": "Sun, 29 Nov 2026 20:16:00 GMT",
+   "vu_le": "2026-11-29T22:40:36.030589+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indonesia’s answer to the AI capital drain lies with its own savers - Asia Times",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcmdNX3FzRXVKZGY2TnJlajNLYjZwaC1xVVV1S1JSNkhZTW5Nay1ZY2NvM1F0eUxKUzdVek1PQXp5Y2JESHBaRTVJZjBNRzhXMzhtTl9aNjl5TXNlLVEtNHZ3RmdGQnp6YmRfcjNVUW9GM3FITTdsZGgtN0NMQVQ1Ymc3Q2UwQzNzQ2VpR2daNEc3d0NsLUx0dFVYclcxZw?oc=5",
+   "date": "Sun, 29 Nov 2026 22:23:26 GMT",
+   "vu_le": "2026-11-29T22:40:36.030589+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNHdqMUcwcFFLbzA0SnNoRFRqSlhLd1NhVzdzdHZRUWpwZ1k3REJSWFhfMnY1YTZ3QjNEVU5vOGhyT0pBX2JvUDhVeUduQ2JyVEZ4MUF1c0hqN2JDMEM5RTE1MEpQZDRRVFMza3QzRzY4VWdXcjBfd3dDS1gxaE9Md19RcmVYUFFxNzU0eGVQT1djTm1sSTcyRm9IQWttal9kVDVPVU5rTEkwSEp3YUhrQkN6a0o0RXdCQThYWXBxTVRETHhlRkFR?oc=5",
+   "date": "Sun, 29 Nov 2026 22:37:00 GMT",
+   "vu_le": "2026-11-29T22:40:36.030589+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Should You Buy the Shiba Inu (SHIB) Dip Now or Dollar-Cost Average Into 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVVFfTS1hYTNwZHllZnlWc1p3TDJwNTI1cmluYXMwRDZIQmZWOXFINmtPOFZnem9uNTgtOGJsOVJjTGFha080Y09qUFZHMEt4ZG9JYUNaUnpCUWc5a2RuRG9tNG1Ub3gtYkt1YnZzNTlncEZPX2k4LVF1TFNQMnVpNXJYNmw4dFFVQXBZdXp4T3ZnM2s1dXVyOFdQeFRVRUdyTWlLM1dGeGRyWmdGU29PNG5pS1dXV0tyOFNPUGxUZm41bXVncHktMDh6anN4QQ?oc=5",
+   "date": "Sun, 29 Nov 2026 22:33:00 GMT",
+   "vu_le": "2026-11-29T22:40:36.030589+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Nvidia Demands Neocloud Customer Lists Before GPUs - explainx.ai",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SZVhJM3FJV1NLNkdoQ1hmMk9HS2JZMkhuRkFTM0xxWGZqYXJZX0piYl9oaEItTjdJZF8zLXFWeDBlRE9WaHNtN1pXckhCcHZXYl9ZYVN3YmJxbUJfZTFn?oc=5",
    "date": "Sun, 29 Nov 2026 07:07:55 GMT",
    "vu_le": "2026-11-29T10:50:36.512276+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Insiders of Compass Diversified Getting Good Value On Their US$2.60m Investment - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbngwZmxHXy1XcWNwazd1QmphdU5wWXcwVXVILVFuSUtRTndMUXgtcmpvYW5BbktyaDNZSnhESVd4VVBweEtpZGlhalVCVjZrNFdWb2c0NUNGRGt4VThPT1BUblczNG1FLXhXZU90Wk11cTRlWjRMUjBqVjRreW5YcFJ4VFBhODBJY2hvTUhWLVZvY3l5NEN0TXZIazhocWJBYTBUc01LM1BSRXgtbDNmeWRrS0JBSVhmVHRCb3YycnZGY2ZXRkp2Zl9VMW5UVi0zVEc0RXFRSjJiVUlEemtPWjByRHduMkVI0gHoAUFVX3lxTE9ueDBmbEdfLVdxY3BrN3VCamF1TnBZdzBVdUgtUW5JS1FOd0xReC1yam9hbkFuS3JoM1lKeERJV3hVUHB4S2lkaWFqVUJWNms0V1ZvZzQ1Q0ZEa3hVOE9PUFRuVzM0bUUteFdlT3RaTXVxNGVaNExSMGpWNGt5blhwUnhUUGE4MEljaG9NSFYtVm9jeXk0Q3RNdkhrOGhxYkFhMFRzTUszUFJFeC1sM2Z5ZGtLQkFJWGZUdEJvdjJydkZjZldGSnZmX1UxblRWLTNURzRFcVFKMmJVSUR6a09aMHJEd24yRUg?oc=5",
-   "date": "Sat, 28 Nov 2026 13:27:12 GMT",
-   "vu_le": "2026-11-29T10:50:36.512276+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Hinge Health (HNGE) Stock Is Drawing High Growth Momentum Attention - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY0J6TXhSdVBsSzNvVDJiQWpTNWgtM0lwSU8xNjB4cGlwOHd6LTZtQjdrVk5tbWN3UGp2cEVuVjdCSXBtOHJoaGxWSHQydEpFa0xjbWZUTl9EZ1pUbDJvUU05UWlvV25uVVlHelhiSVNYT0p6ZEJkZlBPRDdDY3dmck00aWZDVkJxOXNsTE1oOVNsUW9KTGZIS1I5Uy0?oc=5",
-   "date": "Sun, 29 Nov 2026 01:10:00 GMT",
-   "vu_le": "2026-11-29T10:50:36.512276+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Des chercheurs accusent Claude de sabotage, voici la réponse d’Anthropic - Journal du Geek",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVm1aNWlGVEdXbTNNUTBESUszSFNaTThudDd2cmZyVGNhWDUwbHRNVlFWdVNYaFlIU0QyZHc4VDgtUjUtSDJpOVBubWxaMlhRSWt3RzhPQWZ2dWFrbF83MXFkbHZsUnFOa2VqazBzUzhaN01RY2hqS1lTeFlnaWJVcGNOb09kaXNOTW5TanMxR1cwSzRIZG8yWGhRQUpYeWQyak5SSkdJZGxCXzNBRmFoMndB?oc=5",
-   "date": "Sun, 29 Nov 2026 10:28:04 GMT",
-   "vu_le": "2026-11-29T10:40:35.088334+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Market rally shows staying invested beats timin... - Pluang",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY3h0Yl9JekpnNmRwU1c3VlAyWUFuZVBHUmZpUHZhVEl1V2dDZk5LbEVhNldjT0tYNjFveUx2Nk02V3o3dlhmOFRpSlowRlRQUmh0WmxNMURWOGxQQjFSMmhjd0lqMnB0R202Vk0zbURFSDd5MmlqVURTZDZVUUtZYUQ4d3VYY2dJcTcwVG8zcGN6S29MNnV1VnBNOENVS3hxeENfUjZuVQ?oc=5",
-   "date": "Sun, 29 Nov 2026 02:09:12 GMT",
-   "vu_le": "2026-11-29T10:40:35.088334+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "ASR Nederland (ENXTAM:ASRNL) Stock Could Be 43% Undervalued As Excess Returns Stand Out - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVFpERkRsOVoweVdKVG9fNkpnc3EyQkVQbmliQkpXQ1EwRnBnaHBja05KLUgzdS1Pd1VYTkN4S1MzR2N4c1d5dHp5dUVrYTF5ODlGNXhXSlBJX0I2dmF5ZkNrcU9WOGlkcWFXLUpqYW8yQkltS2czdlhocjk2R0xLTTNsZ194QU9vQjBubk9ScW5nWjdrN09DcWllNkp3UQ?oc=5",
-   "date": "Sun, 29 Nov 2026 10:09:24 GMT",
-   "vu_le": "2026-11-29T10:40:35.088334+00:00"
   }
  ],
  "erreurs": []
