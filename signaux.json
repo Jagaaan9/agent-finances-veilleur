@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T04:30:34.626648+00:00",
+ "mis_a_jour": "2026-11-29T04:40:36.325777+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54209.68,
+   "prix": 54200,
    "devise": "EUR",
-   "jour_pct": -0.11,
-   "mois_pct": -22.13,
-   "volume": 8.90820393,
+   "jour_pct": -0.13,
+   "mois_pct": -22.14,
+   "volume": 9.01441379,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3385,16 +3385,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Treasury Yields Fall as Anthropic Fails to Sustain Risk Appetite - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYUxqWVA1Y044cTZjWkE0VlVFR3hrRVh1S0ZsLW5VVDZfNlRsT0dmNElmUG1ocmh5Wi11eGhRZEFTbEJpbjVjM3F4b0t1TGtiYTZ5UFlMdFBZSXBQdlNUQ2gxMklZclRVOG9JSkVBNFRmMmVSckpzeFQyZ1RxN250RjZpWXJUTnBKQmhhRXBCV2FERE50STNlZU5n?oc=5",
+   "date": "Sun, 29 Nov 2026 03:33:27 GMT",
+   "vu_le": "2026-11-29T04:40:36.325777+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "How Jensen Huang’s Nvidia return could deepen US rift over China chip curbs - The Star",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNDlVN1pUekR2Yk1KaFJIOWdnZ1M0NTFUb1hZM3RsU3VIODRSRVZwNzVpWUNrbnpDdU1rbmVtWldJTW1KRTZwSWUyN08zSU95b05BRENFaWV5SklYVHA1NUFucjVVZ1dHNnY3ejV2TUhvMlBZVzl1T1RiMzNDS0w4dVlGRTJUNUFCT245d1hUZml2ZU9lZEdsYWVNcFRQX29tSEg3U0ZIODJMWWNPSmRRT2tJb24tVWJSRTNJVmNmaHlob2xqT1JIcGJXNmtxZEFlbTdV?oc=5",
+   "date": "Sun, 29 Nov 2026 04:11:00 GMT",
+   "vu_le": "2026-11-29T04:40:36.325777+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Cloudflare Q2 2026 Earnings Preview: NET at a Record High, Can a Beat Justify It? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzFrWUtPMEx3Y2dtcl9sWWJZa0JSbTBWUU5Qd2ZVczVrYW42czBLYzl6VWdOTkwwenFGSUZZenE5TE40SndaekxTZk1VNGV1MUg2ZG1td2duUGgwNGpaUmFZd3ZpVW5GaUk3ZG4yUzE2b2FqNWl1SDIzemRZNzZCZ2c1SGI1SVVnLThPNTk5OHNkUkVhUnRheWE3OUdjZTdxY0R5NUVFS0xVQ0JOQktoYk5pTQ?oc=5",
+   "date": "Sat, 28 Nov 2026 16:21:41 GMT",
+   "vu_le": "2026-11-29T04:40:36.325777+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "(UR0AYH.MI) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1teXlCQmV5emsyRkR3UHFiaFhtbkZYV1pIYm5udEsxOGVWdlkydFlldlMzWTBjMldvclo4MXM0UlJpNElQZjNRUUdoVGRPQmxRTEctR0d3Ti1zTVNXbkFB?oc=5",
+   "date": "Sun, 29 Nov 2026 00:12:32 GMT",
+   "vu_le": "2026-11-29T04:40:36.325777+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Geojit Financial Services Downgraded to Sell Amid Valuation and Financial Concerns - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZmtsV1BJZHUxcVE2djAzZHZnenBGQk41SFlrWGJvZWVLVUF1eW9ZRm1kYmhmSTNwYk9aSF8tcnFibENnQ1FKTm1KeW1pSUZ0WVRBQ2dEOUJFTXpDcVI3V0I1R243ZTFTbFZESTlvUzdBOHViT1BObmlESFBjcENpcEx2cFRjZTJhY19tZFFDSlVrNzkxaDZ4ZE4yZ3RRanpPZjBXU0JBYmNEUjZIMFpudUMyMzJocnBjd3g1LWE4SjgyWEN4Q1VObzUwb1llS1g1bWZNRVZSX2dfeFk1?oc=5",
+   "date": "Sat, 28 Nov 2026 11:23:05 GMT",
+   "vu_le": "2026-11-29T04:40:36.325777+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Deepak Nitrite Ltd. is Rated Hold by MarketsMOJO - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWXMtNUlZR0N1VVR5cGJqb0ktTmFvUHNQWEFMdWZIS1VDNVlUYTlZckN0LURtTTJfeGQ4TkNkN1Fqa3prc0hqSm1aYUVNeFZtZ2pkdTAzYkhvZkR2TUhHaVVaV1k3VERKblBJS2ViUTJod3k2VWVIOUhMS05KdHA4OWdBU04yY0FQS2RQTlJSbTR0cFktODY3bU5uc2NYV2RYanRGdS1JSWtwdnJrQ2c?oc=5",
+   "date": "Sat, 28 Nov 2026 09:34:32 GMT",
+   "vu_le": "2026-11-29T04:40:36.325777+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Datadog And 2 Other AI Stocks To Own - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0hka3U0R3lqZWdYdXNmWlNBN0NNbnlCYmxyRVR2a1pJcUI1bVU2RkdfVF9FWVMtOC1pdjJUSUJtOVhJZ3kyTEtnV0dGbXMzbmZjSzA4YTFrSFp5U0RSNUFZYk9vUjNQX3hVeUNGSmtsSGUyNmZWV1FBbTQtTkpuemdDb09ZSXVEcjlneXdTeU9XY0k?oc=5",
+   "date": "Sun, 29 Nov 2026 04:10:00 GMT",
+   "vu_le": "2026-11-29T04:40:36.325777+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Binance Widens Stock Trading in Push Into Traditional Finance - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmhFN2Y5dEJic2JrM3AycVU2RDRDX1hzZXltLU5UTFJxUVROVWlGaUxUcjhzbXkwMHpiNkZoTHVJRW5xZFd2WWtFaUZNS1dISTV2b08wWHg5ZzgwdGNnS1ljMmRrRkVkU2I4OHA2dkVqczN5Y3dPOGFDRkN6LUJKS1JWakpTbHNVVUNtSUstVDdMTWJrcmFJNjBVSUF2VDZ3MEJ4QXJmMHFjN3N3ZDlfNWlR?oc=5",
+   "date": "Sun, 29 Nov 2026 04:10:00 GMT",
+   "vu_le": "2026-11-29T04:40:36.325777+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "House GOP report warns US firms are leaning on Chinese AI models - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QMTFrdzljb0NxU015ekpZbnVSOGExTk5RWXlGNkhQVXVVRWYyQjBTMTBpRW9xQUdWMEJlSHRhZzVMWEF3SEZYVDVLdzFKNWtEbVo3a1FJNkZ4akxSUEl5ek1tWFROZUhsMkhySm5qTQ?oc=5",
+   "date": "Sun, 29 Nov 2026 03:05:39 GMT",
+   "vu_le": "2026-11-29T04:40:36.325777+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress - Arab News",
@@ -6391,69 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNeGZVVkM2MExUZ3h2dTR0QmVfczhWYlFVQWU0RUVtX1VoU3hCLWpXT0ZIRTNKM3BKVFFaUmp5SWI3WHpPclJMN24wZEpMbzZVZGh6b2V2TWM5VENWbGo5dUxzUmdfSnlCUlFILXVkcWxvTWd0a1pPX0xBQXlMdWJKdGs3dDVPZlZYbkhSLTBqaU8tQW9oOFliUTJiLXluN2xKVWtCRmUzVWpRdFZxbmRrMmpJa0VmWU1sdWphRmJ3MVlUazFvYXNqWE8xT3hkUjByRlV1REFRNXJMbEJvZE1uWGhwWG55ZjhUWTVSSnE3MW1XZ3pMQUJsU0hNVkEyRGFsdFJyUjhPMzc2R25DQ0wwdC1nbTNaUUdiSnVQZkJHNmUtekZWMGEyVGN0SHc?oc=5",
    "date": "Sat, 28 Nov 2026 08:59:40 GMT",
    "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "European commission approves Lavazza’s full acquisition of IVS Group - Food Business Middle East & Africa",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTk5oZDNNZFU2a21VMHJlbV95TWxBOU1RQWFubG1KX2JCcTVNd0tGcWNpSmw2YWxWQ05TM21QdDIwZEwtcnU0M1JwYnRQdG1vcWczcXdkZlIzSXlPTkdQU1RRUWJmMHpOa1ZsdlVfbnZYMzNWRlF5SERsRUlQUkprQkY1Mmdvd3BSSm5wUFdTdGMxTG1oTkx4dGtDUURGLU5PelE?oc=5",
-   "date": "Sat, 28 Nov 2026 09:22:47 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "HubSpot (HUBS) Stock Looks Undervalued On Its 72% Five Year Slump - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWWpXOGJwaEREUUlFWUJodFlIMDc4UDFWeGlLQlZjb1RzQU56eGhRaHhFSmxjaDFIakp3aGpfbTN5UVRWM19Ybzh6a3RBMUhOWlRGVXlMSU5OMEpQTVAyQXpnclVzY203WldHLTFNYUplWVVNUjZNM3N3YU4yNERfSkN0aVpYcnp6WkV5bTlLTE0yTnI5czhGTmd0UVdCSlBRa3pleXJUWTFsNmhfdHdpZ0dHUDRQcHl6TnZIQjh0eGZWd9IBxwFBVV95cUxPZXIyNmtRSjJrVGtGTW93ekcwNTZEXzVvdEd0cEl5WFJmdjFkTFJuMWFJQy16X1ZlNGFINzIzMmtMZkRsV0p5Q28zYnFrQnVvSFlmbzE1MzFKc0pUMjFmY3BfX0piVmt3RG52bS1BNV95cm9SbTMxV1AybTc3bXc0T21Gbmdjejdrb0tMSkRncU0xTUotelFTUWZuTnRIQ1NfMndqSWFjRWwtQTNRdkZoMlpSMDdSay1reHRnRS1kZThaRXRDb1Rn?oc=5",
-   "date": "Sat, 28 Nov 2026 17:12:03 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Defense Stocks To Follow Now - November 28th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVHBwaTQ4SjRfLTVySzBxdWJ6S1dKYWJrc3pxckFSRUo3aXNBb3lGMnRwcmpGZjZfTUlaMWFEakYwckhnNm5Ed242MVU5R0hfR1hMcGpfdjBwY09WX092Y2tSV0RLR2RfbjhkUmlubGtzMzVkODVfTzI4dThyS2J3RFQwNWpkQUp1ZFVYa1kyNGRWYWRhb1BCR196eDk0bEVFQlZN?oc=5",
-   "date": "Sat, 28 Nov 2026 17:15:19 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Top Applied Aerospace & Defense (AADX) Competitors 2026 - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vb3NDaUdGb2I1TXNQRUdiOWRvNDZVNFJvVkNtOGpHRnctZnhSZTY4WWlNNkRHNWxBRVg5Vi1qVFh5WUIybURDSGN0QmRNN1F5WTFWR1pKRDVMLXhOVEVQOXZ4WmRPRk9HMExkWGdKSWItNXJlUHBiN1pxREVnZw?oc=5",
-   "date": "Sat, 28 Nov 2026 09:16:45 GMT",
-   "vu_le": "2026-11-28T17:20:35.572485+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street termine en hausse alors que les valeurs de l'IA, qui avaient été malmenées, se redressent au cours - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNenllcmp2TlRzNXZkNHJ1UFZGSXpOZ0lIbzJ0Zm9xMDcxcXpSTHNoMU5sSHBmVzFKM1k3OGROX2JTUTkzZFh6cGktbG1nNnk3QV9YaW8yc2t2WTU1N24xalJHLUwtQ3ltYUFNRDZJclVrWVEzVzEta2RfOWVNTDkyUXBPZmFRV3hhS3ExUEZHZWhZLXlLQ1RXcDE0LUhCWjlkOHVOTlRjbkVxa2hMVHllRmtoTjRXRGFXcFN1bjk4M2lJWm1pZXV3c2RXM3JIWlF5TGxZUG5VNkpBUUY1ZWpQcnZHVVY2aklhenNBclBLM0NKbFhCYlVuN1RnOWJPa1RYUGxkTVpyYTFjTklWUkktT0E1cFVjUzY3dEpuRk8xSmlNZi0tcGFiVjNxS2Y2eTFfa2tBVkx6RmVmcHBLb3Y0VE9mNkc2T0UzQnNkRDRTVdIBzwJBVV95cUxNenllcmp2TlRzNXZkNHJ1UFZGSXpOZ0lIbzJ0Zm9xMDcxcXpSTHNoMU5sSHBmVzFKM1k3OGROX2JTUTkzZFh6cGktbG1nNnk3QV9YaW8yc2t2WTU1N24xalJHLUwtQ3ltYUFNRDZJclVrWVEzVzEta2RfOWVNTDkyUXBPZmFRV3hhS3ExUEZHZWhZLXlLQ1RXcDE0LUhCWjlkOHVOTlRjbkVxa2hMVHllRmtoTjRXRGFXcFN1bjk4M2lJWm1pZXV3c2RXM3JIWlF5TGxZUG5VNkpBUUY1ZWpQcnZHVVY2aklhenNBclBLM0NKbFhCYlVuN1RnOWJPa1RYUGxkTVpyYTFjTklWUkktT0E1cFVjUzY3dEpuRk8xSmlNZi0tcGFiVjNxS2Y2eTFfa2tBVkx6RmVmcHBLb3Y0VE9mNkc2T0UzQnNkRDRTVQ?oc=5",
-   "date": "Fri, 27 Nov 2026 18:02:50 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street clôture en hausse une semaine particulièrement nerveuse - Le Figaro",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWFtbFctcXlyNVZOSkptUF9FSGRwakxLME5jMW9IREJFNVJyb3IzbFFLekpscUc5TWcwUjdLd2pnMWZCb211THotQ2lPY0Z3QkY4OEQ4Vm9DQUk2WEs1RW1nNDMzZXhwUVMwN2NZYVpNZml4Zm1fNTRCZHVLaXNhYnhfNm1Ja1owQ2FVSTlzWWplRUtlT2tWcU9PZWkzZ1lpeDA1T2l5N3JRWE9RX19V?oc=5",
-   "date": "Fri, 27 Nov 2026 18:11:49 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Des amateurs dénichent des exoplanètes et des planètes naines grâce à Claude - Génération NT",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcms5V1UycE9YbW5iUmNuU3JMeFphU0xNUlktdGhqblVKME83RER2eUZObkhkZW9aVGZIQ2ZtM0dlblhmejZtRXN1SWE3ZmRFLUw4UTdNMzRnbTlRRF95dHlWeWN1MEpvOEJqMmpsSEhUTDM1WklNQ0pGc2hhWVhOUEhaSmVhU0xqNHhFSGxnUnFEREI3QjM40gGcAUFVX3lxTE8xU0FqSGpyWUZScFBFbFRramt4SS15ZnFZazFjeVFoMmM1Y2tOVXNsZW4zODJaQWdyb3BxZ1g1S2l6RG5DUlFfLUs2VXhUTm1zVDhTbE00STZRWUZHNXZxRmhzT2ZjSHlkYWUxTW9TdlFjYTZWaTdFbzdYSUJENHJVd09iaXB2S3RrczAzR1BHZi1Ob2tLZkl4SUhOQw?oc=5",
-   "date": "Sat, 28 Nov 2026 08:05:01 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nvidia Rebound Drives Wall Street Rally Amid Investor Caution - bsinews.id",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBSTExOHhKSlhCUVFUU2tMaC1xOEdhMWtlTnJTZEZ6U2IxUTJMZnJCaWIwWXNEeGZ1SDg1WFMtMVJxOEZMaVVQV3RST1pyOXRoblBwNklZWEJCVWhUQm5BRWZvQ3o?oc=5",
-   "date": "Fri, 27 Nov 2026 19:02:00 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "actualites CAC40 9385TPIOPENS (R57ZS) - Turbo | DE000FD6T834 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcndQb09JSWVLZ1FLZ1loNEJvS0dISlBES1dTckhVX1hUd0F1VjVSaGp0Z1g1R29GcWUwcFR0V193dXN0bU9scG8xUlc0Y21GY2ZuT0xXWWp4WWhGLXo1QkxUTE1OaHFQY050V095MVFwSEZubktrRGFVMGJrWkg2QTFQckY0dVZZbjBULVIwczBjVTdfUUFmMVFFOTBuYzFqakdzRW5lb2dVZ0FBR2RvUEN5RXdoajdx?oc=5",
-   "date": "Sat, 28 Nov 2026 14:33:58 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
   }
  ],
  "erreurs": []
