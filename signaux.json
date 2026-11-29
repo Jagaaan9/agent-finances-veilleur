@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T06:30:35.960748+00:00",
+ "mis_a_jour": "2026-11-29T06:40:35.090891+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54427.36,
+   "prix": 54445.44,
    "devise": "EUR",
-   "jour_pct": 0.29,
-   "mois_pct": -21.81,
-   "volume": 23.46075825,
+   "jour_pct": 0.32,
+   "mois_pct": -21.79,
+   "volume": 23.50166714,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3399,6 +3399,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - Jamaica Gleaner",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT2haNjJpZE1DSXRNOU9lOVRVMHhoc3dfbXB2Y0VVRUlQY3pGTzV3SmxYaTQ4UTdjUHB0eHBXME44MjNNaC1JMW1WNFg2RzhSWGM0MklPMFpqRF84VlJiSW1SYmZxVFJkN2hRczh3S2o0RjNfeUxCTlkzZldBVmhCbnVHcXVncjItN0VJMUVZcGFJd2xJMmp1dTVkM3VoMHNBQ3EydzlEbG13b01zQ2R6c0szb2l5ZHFZUE5JVW1udmJoS3c?oc=5",
+   "date": "Sun, 29 Nov 2026 06:07:04 GMT",
+   "vu_le": "2026-11-29T06:40:35.090891+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Rally Lifts ASX 200 Outlook for Monday - www.suaralandak.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54WGJEYzY4azFhZmpDQUJMSTc2clpOd2o4cE9DSHJZdTBfMUE1clpZQnFlelptUThTOWcta19nbWFlQVR2cUx5VWYzS1ZfS282RGFOTUN6MnBrWlVyY0VkNDM2bHFyRVNoeUZJcjItUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 06:31:47 GMT",
+   "vu_le": "2026-11-29T06:40:35.090891+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "South Korean stocks face uncertain 2027 as AI-driven rally unravels - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb1lpWmRhYkpmTmt4Y3B1RDJTNHJmTkFWcmRrbkFjcmRJbFhfd0FYcTQ2aWRQRkNDOVRDY1J1VXVkUzdNUlJhSUJLdnFBZmwtb0ExQTU4TzJwZEc2V3JfVkpGVjV2OFdjUHp2SXl0N3ZWM0FlX0d2QUdkLXFIdTBtOGxNVllwa3lob2pLLVh2ZktmdlZsLXNSZG5zMWo3Nktm?oc=5",
+   "date": "Sun, 29 Nov 2026 04:18:00 GMT",
+   "vu_le": "2026-11-29T06:40:35.090891+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZGU1RjlheTd1NWRWT3Z2a3JGYllncW1iSzctdEJNeW9OVmVPZjdxVzk4Ym81VFBTLUtyUm9UVHQtUm1lSmR6akZxdFRLQk9yTXNfLS1CeW1lRkQ1UUhqWi1weE5TQmFIVnBiUkFvbkRCbmtCSkMzdENtRlJCR2YzS0RoclpvdUU4YXNTZHVtN0FVeWhucHc?oc=5",
+   "date": "Sat, 28 Nov 2026 13:10:48 GMT",
+   "vu_le": "2026-11-29T06:40:35.090891+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites CAC40 8500FLO0627B (F857B) - Certificat | FRBNPP12KHB8 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmJrOE5kc2UtLWFnaDdDYmp5TmVseTFxamFyZ25MUHo4cHdUeGM3VGhkVkYzVmFqU2lYOWhGWE9vLW9VUjRYalZ1V0wyeThMVFg4YzlFeDM4V3JMVnlORkZyN0FXQXMyZ3djZmQxQi1MUzRsUEY3Y1RWZGd1Nmw5U0owY0NKMkhvTzNpWVRBaWdQMU5GSGowWWx6ZWxYMTVOZE82UExwN1BLMG1pdmRUbDlwbDNmSzNr?oc=5",
+   "date": "Sun, 29 Nov 2026 04:50:14 GMT",
+   "vu_le": "2026-11-29T06:40:35.090891+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui, 29 novembre : le dollar reste stable aussi bien dans les banques que sur le marché noir. Faut-il acheter des dollars américains maintenant ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS2xDcnBoY29TR2xVeFhtSjdid1EyWF9lV3hwU2pMZmsxUUtnb2sxcHhhRlllVjZMOEJna0JCMzFiUm8wZzRDUkZEYmh5eFJrZm5La1dnbC1FNTBVUjBtR3pHV0ljN29JRll4bmFpSnNIR1ZfUTlZREs5dl9RSXVCQTJwUXpOUDU4bUZQSHVScEV4Yjh6QjdGZWJjc0daTldRdER0MUxmaWFFVjY2eWFFcTBHbUJIaTg?oc=5",
+   "date": "Sun, 29 Nov 2026 06:31:51 GMT",
+   "vu_le": "2026-11-29T06:40:35.090891+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Que réserve l'avenir au dollar américain la semaine prochaine ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB0TlU4M1JFQUwzTmtRX2Vjc1MwdFdrYmxvOUtFckl5ZW5na2J1dkJfZGdFRW9KY1h3T0Fnb1ZmMnNyMFN5SVpCUkhfTm1pOWw3Rnd1SkdHNkdGS2treVNJeGtxMTktY29mVmVERjEwdm9TWUxhQkpV?oc=5",
+   "date": "Sun, 29 Nov 2026 04:08:22 GMT",
+   "vu_le": "2026-11-29T06:40:35.090891+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Exor (ENXTAM:EXO) Stock Still Looks Undervalued On Its 16% Three Year Fall - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMXo0emdESkNMNjNRVEpnVS1YZmlPZ2hsc3otNS1QdVJFbUJNVmpfT1dlRzk1TF84eGp1OTdBdzMwVUl0VDh4dVplTThYYzJiZEh4RGFXWktDNjN2S3pNNF9vaGRFbDBQMHVhZEN4ZjB0bFg0Ul93ZFhxZzB2TFc1c09KMDRhQTFZOFQtODJ2dDZrYk5pbTJv?oc=5",
+   "date": "Sun, 29 Nov 2026 05:13:00 GMT",
+   "vu_le": "2026-11-29T06:40:35.090891+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "HawkEye 360, Inc. (HAWK) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tUnBNX0tlb0dRX2dCTzV3VmZ1ZVlESjJzVXBuLWNyT1ExTjFLdkNhUlc3YzgtX2N0U3JGUkp3U0RTSmxWelYxU3cwb0JiMFBNaEE?oc=5",
+   "date": "Sat, 28 Nov 2026 09:02:53 GMT",
+   "vu_le": "2026-11-29T06:40:35.090891+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin price hovers near $59k as investor losses fuel bottom debate By Investing.com - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWRrb29QNzhYWmlERWZTTzhfN180X09iU0FHX2tnUV9yYm9KcWh4OEhMUkdET0RoNF9QQkdzYWFiNG9udEVrVWNqbW5VMlBVZDVFc0gwXy01Y084a2RQSzE5QUFlZzMzVy1NdEN6eGhteVJyb294SVJQTklOdnNHMHdQbDA2YzVza0M2eU4yajBBd3F1VFdWb0VtcUtZcFNZaWtPSm4wNXBtYlpIRXZyRkJBSEo5NXdqUjFtTVpQX2JhWmVR?oc=5",
+   "date": "Sun, 29 Nov 2026 06:27:30 GMT",
+   "vu_le": "2026-11-29T06:40:35.090891+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail",
@@ -6384,76 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQeU5ha0NOU1Rmc2lPTHhBQ19ISXg5UE82MWFTVXZnUnN2VFFydk83VGdiMmRRY3JBbTg3anVsLWVGbldyZ1FSUVdTemNmZnM5OWtpZ0pEZEJmcDlOaW1xdk11Rlc5Wkp5Vk81VlUtYURqcXNhanNWNGJXdVk1dzNIVWtjVGwyTVJJQ3hnS3VYWmJzLWUxRG9qZUp0ZkQzcEFSUmVwR3UxMHVibnJrUkEtU2s5V3hIcmh4a2FLMnhyNkVKYVB2OUFEYmlORVJxeHE3SmM0TUdiZUN2NkFCQWFTR01rUlY2dGVBbGdOQ0J2bmVfYWRiQk9jZEFxSm5TZnIxWFlleGZZZFo?oc=5",
    "date": "Sat, 28 Nov 2026 18:26:39 GMT",
    "vu_le": "2026-11-28T18:50:35.872790+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: This Will Be Anthropic Stock's Price in 1 Year - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXctcVJEc1o0QlZ0WklScUdqdlczckw0X2hnUkFoMDhEWm5HbWxWN0tRbjNDSFVVYTM3YWZUOEdpdXpZeW42bENfUk92eEoySnVNb3RPTFlPWlQ3cC1aZEtnVGIxUGFOUGJRU3J0OEQ5azlfc1c1NU9RTGRBNTBWTjc3Tzg3NGpIYnRxNTdxOUx4TmRUSzJDLThIRExUTURmWnc?oc=5",
-   "date": "Sat, 28 Nov 2026 18:30:02 GMT",
-   "vu_le": "2026-11-28T18:40:39.900304+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Is Anthropic Stock a Buy Before Its Dec. 15 Share Unlock? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdlBjcGJob01qM2MwMm0wbkNFZ3RvMTNGZ0Mtbzk0RVBZV01GMk5TdEtyTlgzQ3hrbnNCWVRRMGVYVGlDSGI2MVQySlhvV0xreTREdnU3Q0hrX1RTRzhkbXNULVdobnliWkpkNDdEcjdLMXlKVmhQc1hkaVM3RGNjSUdqcVpTNjFSRzFtUTRKeFFlazFiM0tNcVhFa0REZlBlUnp4Sm9mSDI0dnA0cUdPQzlFY2pJSFd6TzRlT0haNDdkWEdmODBZMWpHSzI1REZQYm1Pc3BFVQ?oc=5",
-   "date": "Fri, 27 Nov 2026 21:57:25 GMT",
-   "vu_le": "2026-11-28T18:40:39.900304+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "SemiAnalysis’s Dylan Patel Thinks Anthropic Could “Beat the $300 Billion” Run Rate by 2027’s End. Here’s What That’s Worth - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNR0t0WlZmc3JqZVdjelZmOWxLUUE2eXdoYkZwZWVVcEMwNDFrdkZhSzJFMU9nYXgzS3Z3bW9wRTlWcUJKdFQzdk1mODFHWVFxbWswUTBOR0V0Y1FycmRJcXdEX3VPd2prTFdiaFg3QkFqLU1hWlNkaWFBSnNHVnZQT1Z2TUg2Y0xnODJFeGhYbUxVTVU1OF84LU4yT2NlbTVvUWlQc3hFM1I1dXJvYnNYUGtHMnZrN0VlVl81SDVIdDNVeTF2eGs0UlM1ZlFJVHZBOGNoX3hYRjBLTTRx?oc=5",
-   "date": "Sat, 28 Nov 2026 11:49:23 GMT",
-   "vu_le": "2026-11-28T18:40:39.900304+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Weekly Business News: Everything From Wall Street’s 6% Rally to Tata Sons’ Boardroom Battle - TechStory",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRlV4Y1RYbURJZFVPVm40dzV1eTRoRlBMZWxxb1YtRGdkRGV5c1M4T0I2RXJHSVJUQlV3OW1JZW9nZXB0Ml9lWE5KLUpiR0JTMlBrMm4xOHZSS29ESl93MjUtRG9NaGtDNHl1QkpJaWdhRzR6VGtUenJ1T1lWUlVmVHFOc2R6M3paZFkzWWU0SDlsZGVPdi03VFg4eThaSFVtQnBfbVlfcTRvMjJsalE?oc=5",
-   "date": "Sat, 28 Nov 2026 18:26:34 GMT",
-   "vu_le": "2026-11-28T18:40:39.900304+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMnIzYTl0OVFmeFVaZUh0dnl6eEUyRHljc3hHcVBXb0w2bFBjLUpDazk3cF96RVp5bW5RYjA5a2Nzd2Jfb3JHaURiRTEwTEMzOEZhZG9XRUVva0MxbDk3ZFZhRVdQRnhocWt0Y0I0cTJBczI5OWRSSS1PNVdVZnBzQ2ZhLXJoSmtKM19QYnZB?oc=5",
-   "date": "Sat, 28 Nov 2026 18:20:02 GMT",
-   "vu_le": "2026-11-28T18:40:39.900304+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia (NASDAQ:NVDA) Chip Sellers Steer Clouds Away From Chinese Renters - kalkine.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd19xeG5PYkdYOEN2eE1ZSElwRUVMbjJTVTBWV1JzbWF5YjFVVWRJSEp6Q3Z0d0ZtSDVJX0YtdTdEWkRmRTZQU3I3NkRYOHlLVGZzMDVhU1d6NGtFci11OUtpRm5va1pPbFNzUHNXVk1YazBFemNFNWU0d2ZUODVmejdwZWlvRFBST2VILUhYbkhQbnpya0xSMjlvQy04bkd6UjFKZWRFeWRQNkE?oc=5",
-   "date": "Sat, 28 Nov 2026 17:00:00 GMT",
-   "vu_le": "2026-11-28T18:40:39.900304+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "MBK Partners Launches Tender Offer for Wacom - Wisevoter",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BS3BHd1Utc1JlYmFVR2lPVUVGX0tNYm03Ylk4YUwtSlhnRXZHcy1ib1NNWjVrckJYWWctd24ycGNpOWphRGt4Q2UwaWdBZDdxV0o3a3pyTFVyOEhJcjBlQWVIRHctVGVYdFY4dE9yNWdNLTAxbHpXSXRR?oc=5",
-   "date": "Fri, 27 Nov 2026 21:35:48 GMT",
-   "vu_le": "2026-11-28T18:40:39.900304+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Three Altcoins Rally Amid Broader Crypto Market Decline - KuCoin",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdEdnUElLMGl2dmpYb3JGWDJteVoyQjRCSlVXS2F0SHhuYWFNZFp0Rms3YmZmc3ZBZVN0T0FYcTl5bUwxNnZpdDBjU3EzVVBhdkdPeFVCME9ENE9tV1JkeVZUcENfMmZ5T1JOYWNjNWhlbWpRS2dVZFBJTzFXc1V3eHJlTFF6R3UwejVEN2RlX3lQMGM?oc=5",
-   "date": "Sat, 28 Nov 2026 18:23:47 GMT",
-   "vu_le": "2026-11-28T18:40:39.900304+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Surges 11% In Best Day Since IPO Boom - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMlEtTEdoNGhvaGcyZEVHYi1VQ21VWXI5Z1Zid1owbGxHOGlWaTR0YzVwSzJ2S21tUXEtRHVLQWpKdkNKUjdzMlBtN0I4SFoyM1dQX3RfTWtpX3E2azhXd0tVZFdsblA3SHZQckh1MDB2Z3YxV01MaVlGMEVHQWhLanhCY2lDNEtMS3oxSWdjazNPejVHTTBsbQ?oc=5",
-   "date": "Fri, 27 Nov 2026 18:44:57 GMT",
-   "vu_le": "2026-11-28T18:30:35.684709+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Paul Mackenzie est reconnu coupable de terrorisme au Kenya - fr.qz.com",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQjV5emFxRHFTRGRhY1M3aWNweWpXNzgxdnhDN1RFSnlzdDhKM29SbllQRzNjV2ZhTnYxUHhaUkVIbHVrRUVLUjhXNGtLdU1XQ1hsVTZSdXNzb09hcDBpOURvaTA5TlNDSzc0amdpSVRYUFBFTTQ5Y3hZSWxqVUdrZTZ1b2JaOE15MzFF?oc=5",
-   "date": "Sat, 28 Nov 2026 01:58:35 GMT",
-   "vu_le": "2026-11-28T18:30:35.684709+00:00"
   }
  ],
  "erreurs": []
