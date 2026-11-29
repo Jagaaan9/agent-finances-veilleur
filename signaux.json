@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T07:30:37.144269+00:00",
+ "mis_a_jour": "2026-11-29T07:40:36.160120+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54483.08,
+   "prix": 54437.76,
    "devise": "EUR",
-   "jour_pct": 0.39,
-   "mois_pct": -21.73,
-   "volume": 24.14310738,
+   "jour_pct": 0.31,
+   "mois_pct": -21.8,
+   "volume": 24.32394271,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3656,6 +3656,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Tokenized Anthropic Stock Holders Double to 4,335 in Three Days - www.tokenpost.com",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KQW43VS1DMEpCVGdiOFBRUFJHaVdjeC0zVDFqTVJleENNS3A2ejF3enpQNTk2QVFOeGdPYzFVbjBfOFVkZWJ0Y3V4dW00LUZ4VXoxWGJ6dnVsUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 07:29:01 GMT",
+   "vu_le": "2026-11-29T07:40:36.160120+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week - Tripuratimes",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUnRjR0J1cnI5TlFFZFhPR2NsdkNUWmR6Sm1JaXBIdjJBM2VPTDhhNlo0NWFiWmFWMkpsTjdvM0lkZE5CYUNUN2IxTWJYZFVYdFhKRzQ4dk0wSzE3ZTFBMmxzOXVxVnQwdHZSalVaTjZHNUhBVlNncTVkaHNDUy1FaERmTWgwczN5UERuU3VfWGtHZXV2VGc4ek55anN6aW9iY2d1cHVhdV84NTVOT0F0cmdoN1JuaXEyYldDdWxNUW1CR1BsS1lJVURXTjI3SVh0VmZv?oc=5",
+   "date": "Sun, 29 Nov 2026 06:51:40 GMT",
+   "vu_le": "2026-11-29T07:40:36.160120+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Japan, India among three Asian markets with potential to emerge as digital asset hubs: SB Seker of Binance - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQ2NiNTJpb0szalFXY01DTERPWi1ic0tDdm9EbENKdkpkN2FVejBOZmJxOVVfNWVUa2lYZlZ5SUQxaGJNckZLMmxMcDN6clNidVRVMmUtbTJ5YmtQUWdleTIxSFFiS1E3N1dMMUlVYURROGlYb1p2YTRDSnJHTkR6bW5GR0U3RG1lSzQtQnZZMGZrekVpcnd1eUxHc1pma3U0TlRpc3EwSFZmaEgzNm9xcUw3MzNnUTBGYVpReHE1THBoMThkYTdTMXNnc3BON1JvaUdNT1RPVFhVOG80TWd2TVNQQ012YTdqalpYODVTTFZnOVE2eGlTX3Fqa3pLM0thT1RCUFZRUUdsd9IBjwJBVV95cUxPSzlUT2p0RV9CSElta0NjbElWdWozcFJiOW5NVm5MZFhjSGxkNlRBM0VMcklOY2ZUTlJCNHR0NjMxc3l3Zk5scExSQmo4T3lBR29nSkxVcmp4eHlMYjhnSmUxMW5BeHVPYkFRdTJCWjluUVBUMDlTd0wxRG5Mc2M0SmNOeGVxYXpEWU5ZaVRNNEw2MHBncExxYWl5Z3liS2R1R2F6WnE1SkdGcGpuUktRaVNWUlAwQl9udlV3ZzlMaEFFZlpkNlRDUWRVXzQ0d0tIeGsyWkxCYkZKX1dwYlpUV1Q4S0hFTE8zbE1EV2Z3QWhDU1c5cUIyc1A5V2pKNnNBOHYwcUNFTTV2TzN4Nnpv?oc=5",
+   "date": "Sun, 29 Nov 2026 07:15:21 GMT",
+   "vu_le": "2026-11-29T07:40:36.160120+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem - Malaysia Sun",
+   "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxNQmhUSWNNUXZXeHdOTFRzb3dYN1pQcTlFdzBmOEE4bS0zMmZoeW11QW45S2xrbnByY200Y3kxSHh5Z0dpMG50N1dYeXl4SENkb25EcmRWV0dNaUxRSl82b1Q5dXZNLWdfUy11Yl9oSU16d0ozNUZZZlJjSHVhelN6c0d5b2NYM0JfbVBqX1RObkN1UWhwdnlXWm1qVXRFNmN5ZlFGVWxhWTdBdFotMzJxM3RZa1dNN1hhQTBZOWFiRmoyVkk1cFIyWEdKVWczS3VpSUdINXVtWUxvdEs1OVhZd2xsak4wbzEwM29CbWVlSHJsUmlDSEl6VHNPbzU3cDYyMXNfWVJsdkk2VlIwclZNN3E3RWw3N0huUmlvMUt3?oc=5",
+   "date": "Sun, 29 Nov 2026 01:30:00 GMT",
+   "vu_le": "2026-11-29T07:40:36.160120+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India stands as world's most vibrant capital market after US: Jefferies - India's News.Net",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX21FZm5ORFJScFJBMlZJY19xbzl4X1drVWhnM2Z0eXNlaHNCMzNEZGJpS19Ja2dCYS1qNThsXzlVNFdya2cwWEN0ckx1Y3lka2tWbHRtY05CUmhXYVktc2c1MmpKS01SLVBwUWFTWGtDTWdXcGx0NThaTTRLaGJOM1RRT2xrbmV4M201QUEzTUtkX0hmcm1McTVQZEpEUTlGc0duX1JXYnUyUDFmUWNz?oc=5",
+   "date": "Sun, 29 Nov 2026 06:45:37 GMT",
+   "vu_le": "2026-11-29T07:40:36.160120+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Cosmos (ATOM) Drops 3.9% Amid Broad Crypto Risk Off - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KazRtVHB6cXFSNVFYbUJCVF85TjBQRG55Y3J6ZUd4blBBbzRoRUItTllPV25ud0hYNmlLSWE5V2kxbXdzNUR1R1pIX3BqaHRqT21EWmpLcUQ3VTNiQ3pXcXdEd0dLeUxBOWlUSXF2VFg?oc=5",
+   "date": "Sun, 29 Nov 2026 07:04:00 GMT",
+   "vu_le": "2026-11-29T07:40:36.160120+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "India markets rebound in November; domestic growth drivers key to 2027 rally: HSBC - bfsi.economictimes.indiatimes.com",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckNHeldBLXk0dmhoT0MtRUZJdlM0b3JjUDFyOEt3YzVyTmtUWEZOZUZHdlhsUWQxaGgwcmNPWkRnNE1LNEZYRjNZcGVWaXBqa2tySklpZEV4QldBWjNUOFdyX0lmLXRZRWM4WXRiTWF6QVpnUEdvNUs5dXNFLVlOQTBFaXdpellsZlNsZm1qeXRJUjZFZDA1cGhMa1ZBOG1HVGZQV0w2Z3pQTmJVZnJfRjNiOWxadXZBWU0wSzdzUnJtVW10QWxLTmk0djE0dkQ0cHM0cTlxZlnSAd4BQVVfeXFMT1FKeTJ5QUE5eDdJVllOYzMtMzJrNWtDVDBUaVc4dzZHMjd5QkwwOGFBYXJfZ29hc3hOLWVfLVdfNndQRm1tMWt0NFp1bFIySWNzalFCTmtqaVc2ZDBZRG03SmdsczlmR1puT0tMSmZoQXF1bXJ1VVJlSXAwaUpudnNkMnBjd3VSM0dHVkZWWHh4Yk81NU0xMTNwSDdxa0NreXFkWXRVVVJ6T1lZUkxvYnM0V1Q5ZUY4UDY1aXM5ZlF6aGthYVNQei0xMHpYSWFDTFU2cXRsRWtZRDlxVUhB?oc=5",
@@ -6411,48 +6453,6 @@
    "titre": "Intel Stock Jumps Over 5% to $57.40 as Chipmakers Rally - JournalArta",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTB4YmQ1eFYzb19pYjBXVm9wTTNadTlkc2tDM1NWNlVRUVcya3hTRGZGcHRCOFJ6bnAyQXVoR1FfeWxHQVQxTWpkeVBOU1ZVSkZmU05wQ1NuNUQtYWoxTEo1bTVsWFBkTmZwWGM4ZkVub3ZlTGlxcTVKMW1lcEtKa1hsN3I3RDdVYVA3bkZKUF9TTEp5dXJOSzgzYXlpbTItanVUTDc2X3B1Mmt1cVM1VWRn?oc=5",
    "date": "Fri, 27 Nov 2026 20:20:32 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L'euro et bien plus encore, entre les mains de Hernández de Cos - Atalayar",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONjZfN180LURMcUp4SFZLaDhKM2Q3VnludFdGWjM0bHFoNXBqNnZDa3NQWEotZFZUY25qSkhpQzI0TUpTTTdJZE5La0Vrcm5tMEg0aXUxMFpscG5rOElZMWxwNjAtVGs4bnljcjdLemlYRVNHZHFGWTBNekhXQXJRX0s0bWY3MnR4N0preGRZSVZ6TmlYOGlSWU8yMXY4S0c5WVB0Y2d3eV91cHZLbXltNE55VU1oMnZDWmhGM29TY1Q?oc=5",
-   "date": "Fri, 27 Nov 2026 22:51:57 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar profite de l'appétit pour les actions américaines - Le Figaro",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ09uVUxVRzBIUnE1MXhRNVpJaUlNR1JuSFgxb0JwdlJlNmROWUhHR1NkR2Rpd0FVRk9Wd2JITW5XTTdIckw3WEJKT0lZU0pKVkU0MEptWnBNYm80RjRmRjJFcWRWUGJzRTl5Y19zekNWSTl5Q19qaXMzU0JTbUpWTzFzaWMwTzEyVzd3YkRjR2xSYUR2SGZ3ZldJQlhaSlRPRGdpWg?oc=5",
-   "date": "Fri, 27 Nov 2026 19:34:43 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar profite de l'appétit pour les actions américaines - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6dUkzZDNsXzlsa0ZIMlFrTVZTZ0xWcU45Q0pKRUhLZWZ4azBybWxoY2FOM3piUFl3RHZ4U3BuRjJ6SWI5OUJpTktrcjVJRUpHeTNtUFZBT0hQYVcwc2VBLVBRbWt1ZkFzNy1MamcxU3doM3hwRkktcHR6Wkg?oc=5",
-   "date": "Fri, 27 Nov 2026 19:28:34 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Resources Gas Group (SEHK:1193) Stock Seems Fully Valued Despite A 52% Five Year Slide - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMXBjMkNyQ1M5S0h2RU1kTklZRmhHcGNjdGl6ejhTcDVSb1NqeEpXUDhQeTV0NlZoOG1sOGtZamZZbmJWbkZzRWU2UHc5ZHdTNHdTSVppMExHTDhCZmc0R1hLcmxQNjNXM2ZmU2wza3RVbXR1dTZPLXpQc1RIZHdNa2NmSXFkQ1BvNzFFVDFJekdlRDhxZ041U3lGRQ?oc=5",
-   "date": "Fri, 27 Nov 2026 22:14:50 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazilian markets rally after Lula taps Bradesco chairman for finance chief - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVFRwQWxfcmJJYjdURlh4dEJ6bHRBMXdvZUt3Ry0wMGRmMDduc2N0NXVleHBaSWtFbENkbzVkSjRCMDNrUlp5LTdtdHd1WHBfZ044QllESlc1eTdRLTZCQ1NOTHo0aDVJX2xoeDRxOVZPSGxhdVYyOEZPT2w1eDBkZ0RlWUowdC1DWW52Wl85eEYtTHhNb1ZkMENTVmdzdHRTcEluMTZnSU9QSFF2c19rQ3Z0QXBoS3RoS3AtYy0yUQ?oc=5",
-   "date": "Fri, 27 Nov 2026 21:10:41 GMT",
-   "vu_le": "2026-11-28T19:10:35.547360+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "TJX Companies And 2 Other Best In Class Defensive Stocks - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYV9MQUhuNTdXUXpmNmt5anJVa2JwTHhheW5mX3BTeGZBem1GRzZ6enZVZTR0clhxX2tjcjBGNmQ5RFpjTHJ5ZGJuZzJzUFhpSG85dXU5Z3pYa25YaGk3Nk5DbV90UG15dE9pYlhDa19zQVNhQWlTUEkwWVMwVHNJY2VIX190X2hzWDZRNU9YYnBiVC02U1E?oc=5",
-   "date": "Sat, 28 Nov 2026 18:08:43 GMT",
    "vu_le": "2026-11-28T19:10:35.547360+00:00"
   }
  ],

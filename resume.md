@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54483.08 EUR, jour 0.39 %, mois -21.73 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54437.76 EUR, jour 0.31 %, mois -21.8 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -310,6 +310,12 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Tokenized Anthropic Stock Holders Double to 4,335 in Three Days - www.tokenpost.com
+- [Marchés mondiaux] Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week - Tripuratimes
+- [Pays émergents] Japan, India among three Asian markets with potential to emerge as digital asset hubs: SB Seker of Binance - The Economic Times
+- [Pays émergents] Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem - Malaysia Sun
+- [Pays émergents] India stands as world's most vibrant capital market after US: Jefferies - India's News.Net
+- [Crypto] Cosmos (ATOM) Drops 3.9% Amid Broad Crypto Risk Off - CoinMarketCap
 - [Pays émergents] India markets rebound in November; domestic growth drivers key to 2027 rally: HSBC - bfsi.economictimes.indiatimes.com
 - [Pays émergents] India stands as world’s most vibrant capital market after US: Jefferies - BusinessLine
 - [Anthropic] Anthropic Plans to List on Nov. 19: Historical Data Shows Buying on First Day Is Not a Good Decision, With Average 60-Trading-Day Return of -6% - TradingKey
@@ -454,9 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Anthropic prépare son introduction en Bourse malgré les turbulences du marché - BlogNT
 - [Anthropic (FR)] Quatre ans après le lancement de ChatGPT : la plateforme compte 1,2 milliard d’utilisateurs, mais elle est en train d’être dépassée par Claude. - Vietnam.vn
 - [Bourse de Paris et Europe] ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris - Boursorama
-- [Chine et Asie] China's logistics sector maintains steady growth with demand upgrades - chinadailyhk
-- [Pays émergents] Dangote Refinery Set to Debut in Lagos at $47 Billion Valuation, Africa's Largest-Ever Listing - BigGo Finance
-- [Anthropic] WIZARDS OF THE COAST TO GIVE ANTHROPIC SETTLEMENT TO D&D AUTHORS - ICv2
-- [Chine et Asie] Hang Seng Jumps 2.1% On Friday To Cap Weekly Gain - BusinessToday Malaysia
-- [Rachats et fusions] Peak Credit Union Acquires Southwest Heritage Bank - Wisevoter
-- [Crypto] XRP price at Nov 28, 2026 at 11pm EST Crypto Prediction Market - Robinhood
