@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T05:10:35.118756+00:00",
+ "mis_a_jour": "2026-11-29T05:20:35.173678+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54281,
+   "prix": 54303.01,
    "devise": "EUR",
-   "jour_pct": 0.02,
-   "mois_pct": -22.02,
-   "volume": 9.42449946,
+   "jour_pct": 0.06,
+   "mois_pct": -21.99,
+   "volume": 9.52868156,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3399,16 +3385,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.2,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "South Korea spy agency denies offering China intel on Taiwan - The New Indian Express",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkV1SWNWT0VJOE8zMG45cjdrVXdPYUd3NUlmNy1ZdUVuTThMX1B3Y0J2cEUzYV9WU3JCWHNJWGtId1p5RzFvMV95bFhMVllfbDJHUUoxVEF1UjlhN2V0ZFZ2cm1zcDJ3WTZlVnVDRUlQN0l3WkJvVE9VaUdkalFDQm5EQVp3S1lWdHROMjRxVWVnUUF3TVJCR05IRnFpTzFVOVNrdFpoLXR5UG1fUWJCZ9IBvgFBVV95cUxQb1VFZWRSUUxoRDduV3EtM0stS3BuRVlKWUdrM212Q0ZNcF9velBMbFNHNl9iV0dMX3VCZVpESTIxSlU2TDNNVXZ4U2Zwa0V0dWhwX0FBS29qRV9aalhMTjJMWnBQY1RUd0pjVlBDNnVsM01CNGtYVERhM3BQZVd5MGw3endtQXE3eUo5aVlNa2N5czhiakE1Nk15blB1NnVpaG1fRXY1UGZCdTItWGd4T3d1SFpKd2MxVWVUTVZn?oc=5",
+   "date": "Sun, 29 Nov 2026 03:52:12 GMT",
+   "vu_le": "2026-11-29T05:20:35.173678+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Amplifon (BIT:AMP) Stock Looks Above Fair Value On Current Earnings - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnBJLUxYRW5aTjFMLV9nS3IwX2ppQk5sX3FYcUpMRlFadFhkelB0SThYbjZ5TXY3TU1VX2c1YTM0aW8wS1NBeW84UGxRazJwbDNNU3MtYzJ5TWM0RDh5S2RTSUVFWU5OWi0xd0s4X0dYbEtfOTVmVi1LbS1DT1dqcC1kZG52VnU0MXdxVjl0OTRNYmlaTVJVdw?oc=5",
+   "date": "Sun, 29 Nov 2026 03:18:00 GMT",
+   "vu_le": "2026-11-29T05:20:35.173678+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin BTC (BTC-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OTUoxc0R0OEZfLUJzRTRneHdSdV9aVWFWbks0bUtpS2g2YTA2eE5NckxEU0JSOUk5U2NYQXYwX3FFQnRSdkZ0aXJhWk52ci15Y1d1Z0lB?oc=5",
+   "date": "Sat, 28 Nov 2026 19:00:13 GMT",
+   "vu_le": "2026-11-29T05:20:35.173678+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Graphique interactif du cours des capital-actions Mafatlal Industries Limited (MAFATIND.NS) - Yahoo Finance France",
@@ -6432,27 +6453,6 @@
    "titre": "CRH (CRH) Stock May Be 27% Undervalued Following Arcosa Deal - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUN6SHdCTFd0aEE0T1VLU0NRNjRJYnFBQmItVy1MN0FrNlZubzh6WGpZUl9zWVNJSF8zdDQzcFZteUJCYzJFODR2N0VJTE9EX09fdnUxd0hqTEV6cjFXTk5DZ2JFSmlzY0JWeUJFS3U5eEZycy1vU09rcktxb0lOWWRLMktDWnVnTGtsWUx3?oc=5",
    "date": "Sat, 28 Nov 2026 14:06:27 GMT",
-   "vu_le": "2026-11-28T17:40:35.310531+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Our Pick Of The Best Drone Defense Stocks In November 2026 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRlpzUmRIa1hhbkRpSERNb29wa1JGZWZlMFA1WUpUa0diaWw4emJiNzJnV3pPQVViblFTcFBiU21QcFRTZFRsMktXeVV3OEhsQlFmT0htU1pOOHpnTmkwMUtlejJqbGNhZ0EwcFEzbFZ6MGp0Y1l2eDQycjNqZHoyOUk5OTdpOTBWYl82VENUTDRmcDlVTnJXNWZpZw?oc=5",
-   "date": "Sat, 28 Nov 2026 17:09:58 GMT",
-   "vu_le": "2026-11-28T17:40:35.310531+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is Uncertainty Still Holding Back the Market? - StoneX",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXBkdERDZ25la1lzdnhXRVJ1djNReGhBa0lIbmltU3p0eG5oQXNTWFl0UUdCTW1rcXljbFlMV2xJWEVOS2l2V2hUcU5lNlp3ZFRkTkZhbXFZQlVidVJPd2RObnJxY01GTEZUWFVlOFlLMmZpQ3VsMVNtSnRLR3F5aTVXMTg3ZkdMakZjLXNLUXZiZ0lKMndGRjhWVldYSVVlVmY1cnlyOFBENWM?oc=5",
-   "date": "Sat, 28 Nov 2026 16:29:48 GMT",
-   "vu_le": "2026-11-28T17:40:35.310531+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Salesforce Crypto Investments: What Crypto Investors Should Know Before December 2 Earnings - Coinpedia",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdVlYdmhXdEZHSGxrOUR5Wl81WGRHV3Jac0FrT2U1QjhTbnFaSU12eWVPMzFpQkxRWVdsclBTSUFtWlgyYWRLS1BmeFlLRDZqZFZZelo2RDMyX21YR1JWZGxUUXhiRW40VHVkUWtiS0Z3Z1dEdFhXWmk5bnNRdXZiWGM3QmR1VWRnaVZPZmRwQmdjakg5WDRUYmZnODdBam9sMHZnV0xpR3FOSjJvTXY5WEE0eVMwc2pNZkHSAb8BQVVfeXFMT3NIZHpXN1hOU3NxR1k3SE04dWFwUWNfMDd1a3hqbVg3WkpxWFlGdHNnU01ObVdHRURnb01fNVZrQUt5Y3QyOHJwT012VTFLSmwwVmtUUkZiaXRCTS0yLUNaeUVDN3VjR0V1NV9wSWhPOTBQbXNOaE1uYkdmOXBfZ3NrYTZjTE5KQ2E3Mk1vZzRWeVEtWHJfb1IyR0oxZUxpOHJtYlRqbXRXQWx4cUFXYzQtRWRLYzVYTVhvQ0pYVkE?oc=5",
-   "date": "Sat, 28 Nov 2026 17:15:50 GMT",
    "vu_le": "2026-11-28T17:40:35.310531+00:00"
   }
  ],
