@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T10:30:35.637878+00:00",
+ "mis_a_jour": "2026-11-29T10:40:35.088334+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53446.65,
+   "prix": 53462.43,
    "devise": "EUR",
-   "jour_pct": -1.52,
-   "mois_pct": -23.22,
-   "volume": 49.07676463,
+   "jour_pct": -1.49,
+   "mois_pct": -23.2,
+   "volume": 49.60363856,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Des chercheurs accusent Claude de sabotage, voici la réponse d’Anthropic - Journal du Geek",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVm1aNWlGVEdXbTNNUTBESUszSFNaTThudDd2cmZyVGNhWDUwbHRNVlFWdVNYaFlIU0QyZHc4VDgtUjUtSDJpOVBubWxaMlhRSWt3RzhPQWZ2dWFrbF83MXFkbHZsUnFOa2VqazBzUzhaN01RY2hqS1lTeFlnaWJVcGNOb09kaXNOTW5TanMxR1cwSzRIZG8yWGhRQUpYeWQyak5SSkdJZGxCXzNBRmFoMndB?oc=5",
+   "date": "Sun, 29 Nov 2026 10:28:04 GMT",
+   "vu_le": "2026-11-29T10:40:35.088334+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Market rally shows staying invested beats timin... - Pluang",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY3h0Yl9JekpnNmRwU1c3VlAyWUFuZVBHUmZpUHZhVEl1V2dDZk5LbEVhNldjT0tYNjFveUx2Nk02V3o3dlhmOFRpSlowRlRQUmh0WmxNMURWOGxQQjFSMmhjd0lqMnB0R202Vk0zbURFSDd5MmlqVURTZDZVUUtZYUQ4d3VYY2dJcTcwVG8zcGN6S29MNnV1VnBNOENVS3hxeENfUjZuVQ?oc=5",
+   "date": "Sun, 29 Nov 2026 02:09:12 GMT",
+   "vu_le": "2026-11-29T10:40:35.088334+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ASR Nederland (ENXTAM:ASRNL) Stock Could Be 43% Undervalued As Excess Returns Stand Out - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVFpERkRsOVoweVdKVG9fNkpnc3EyQkVQbmliQkpXQ1EwRnBnaHBja05KLUgzdS1Pd1VYTkN4S1MzR2N4c1d5dHp5dUVrYTF5ODlGNXhXSlBJX0I2dmF5ZkNrcU9WOGlkcWFXLUpqYW8yQkltS2czdlhocjk2R0xLTTNsZ194QU9vQjBubk9ScW5nWjdrN09DcWllNkp3UQ?oc=5",
+   "date": "Sun, 29 Nov 2026 10:09:24 GMT",
+   "vu_le": "2026-11-29T10:40:35.088334+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Andritz (WBAG:ANDR) Stock Could Be 47% Undervalued Despite Buyback Plans - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOUQtRzZvaTk1S3JHdWhmOFRZVlFoU2tZS0NucDFqNHdSUDVjRk9taEp6N01abi0xa2VxM3ZsM1VkY1hJeHplaU5Ha3dGRnVOdWZXdno3d1JlZkxpSVhSYjdRc1dzSk40NGNoM01vVzhLazkzSG5ab3NjVV9hcUVZRUtIY0IyVFBfYVVzMzdjazZzdFNnSzZMYU5n?oc=5",
+   "date": "Sun, 29 Nov 2026 10:08:58 GMT",
+   "vu_le": "2026-11-29T10:40:35.088334+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "NEAR Heads For Its Worst Month Since 2022 After Giving Back Its September Rally - Stocktwits",
@@ -6425,34 +6453,6 @@
    "titre": "Aschenbrenner prédit le recul de Nvidia et mise sur Anthropic - Brief IA",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOank5eXRqRDVRM3FMNGMxbGhFWEpqLXhvYUlZdUhTNHUwaTZlMEVvU2FvYlFTeXpKaC1Ta2xSV3M2bGxDMUdXRm5QcWNHMFQ5NHFpcVhjejQ3aTBnWi1KOTJCYWQ4Q18xaUFKQ0NtcVktdUNRa0tIYnNsbkJLWm5OaldBQWtHYzVfbnhvb1RXcDBpSHlTX1NF?oc=5",
    "date": "Sat, 28 Nov 2026 22:05:00 GMT",
-   "vu_le": "2026-11-28T22:10:34.882296+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Can Black Friday rescue a battered US stock market? - 헤럴드경제",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91LTQtaVd3Q0FEdDh0NWNmaWNpbmdvS2x2Y1NSM1M3QnZod29ydGkzc2pmcWVXd0x4QnBMbGRDOHptVE1RQlVnWXZrZTlQemZYVkYwSlQwQQ?oc=5",
-   "date": "Sat, 28 Nov 2026 10:00:03 GMT",
-   "vu_le": "2026-11-28T22:10:34.882296+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wall Street ends shortened trading day on a high note - 香港電台",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWW84MG1YMDE1NTM5N0w0MTlsNmUzNFFHQ0RydjlHUlM5ZzZxQjhMS0djeHVoYzA3QkhSdi1ibHRhVS1OcFg5SEtvZU1GSzdHeFYzMDNKbUxRdlEyRklvUndiUUF0Y25pRDAyNmJMblRNMHhtdHp4cGdGOFFJbUhqU05jMmw4blpfajFPU0lKOE5fc05iVGJWd1h5cE9sb00tamNn?oc=5",
-   "date": "Sat, 28 Nov 2026 00:21:00 GMT",
-   "vu_le": "2026-11-28T22:10:34.882296+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "(176ZS.NX) latest stock news and headlines - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VbXA3aDl3eGkwVjVwcDdyaWVHYXQyUkhBamItaUpXZXo0X3lVbXl2RGh2Vjh0bVlFcjZWVjRLYW1MZFEzMEtwZThOYnZvbTNIQkdSODJzREloUVMwM3c?oc=5",
-   "date": "Sat, 28 Nov 2026 16:41:44 GMT",
-   "vu_le": "2026-11-28T22:10:34.882296+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 28, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3JYTEF4Mk1EVF9hOXBrMmpMLXQ0Y2liZ0UxT2JYMlRvVThDR080TWxaaHVYUnB1QVU4VjVqa1ZkYTNtSGpkQkNvX2p0OG45ZXlPU3J6Ujd5c2ZxNHhxUVAwQnFXd0tscVNjRUNPaFZOWjV3WHgxUzN3MUhQUkdxRHlNVXJsVTJfdnlZZ3MtcjdpbndzLUx0cGJCQm5YMXZCWTFBaFNsZlV1djNPOWc?oc=5",
-   "date": "Sat, 28 Nov 2026 22:06:44 GMT",
    "vu_le": "2026-11-28T22:10:34.882296+00:00"
   }
  ],

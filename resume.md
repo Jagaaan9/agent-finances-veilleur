@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53446.65 EUR, jour -1.52 %, mois -23.22 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53462.43 EUR, jour -1.49 %, mois -23.2 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,10 +286,10 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Des chercheurs accusent Claude de sabotage, voici la réponse d’Anthropic - Journal du Geek
+- [Marchés mondiaux] Market rally shows staying invested beats timin... - Pluang
+- [Petites valeurs en croissance] ASR Nederland (ENXTAM:ASRNL) Stock Could Be 43% Undervalued As Excess Returns Stand Out - Yahoo Finance
+- [Petites valeurs en croissance] Andritz (WBAG:ANDR) Stock Could Be 47% Undervalued Despite Buyback Plans - Yahoo Finance
 - [Marchés mondiaux] NEAR Heads For Its Worst Month Since 2022 After Giving Back Its September Rally - Stocktwits
 - [Crypto] Bitcoin mining electricity costs exceed market price for second time - Crypto Briefing
 - [Banques centrales et taux] Fed : probabilité de hausse des taux à 99 % | 28 nov. 2026 - www.tmgm.com
@@ -453,8 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] actualites CAC40 8500FLO0627B (F857B) - Certificat | FRBNPP12KHB8 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
 - [Banques centrales et taux] Taux de change du dollar américain aujourd'hui, 29 novembre : le dollar reste stable aussi bien dans les banques que sur le marché noir. Faut-il acheter des dollars américains maintenant ? - Vietnam.vn
 - [Banques centrales et taux] Que réserve l'avenir au dollar américain la semaine prochaine ? - Vietnam.vn
-- [Petites valeurs en croissance] Exor (ENXTAM:EXO) Stock Still Looks Undervalued On Its 16% Three Year Fall - Yahoo Finance
-- [Défense, énergie, matières premières] HawkEye 360, Inc. (HAWK) stock price, news, quote and history - Yahoo Finance Singapore
-- [Crypto] Bitcoin price hovers near $59k as investor losses fuel bottom debate By Investing.com - Investing.com
-- [Marchés mondiaux] Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail
-- [Banques centrales et taux] Zone euro : la confiance
+- [Petites valeurs en croissance] Exor (ENXTAM:EXO) Stock Still Loo
