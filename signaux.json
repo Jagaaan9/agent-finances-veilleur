@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T04:10:39.458980+00:00",
+ "mis_a_jour": "2026-11-29T04:20:38.786456+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54216.91,
+   "prix": 54220.47,
    "devise": "EUR",
-   "jour_pct": -0.1,
+   "jour_pct": -0.09,
    "mois_pct": -22.11,
-   "volume": 8.14701255,
+   "volume": 8.1574269,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+   "date": "Sun, 29 Nov 2026 03:24:28 GMT",
+   "vu_le": "2026-11-29T04:20:38.786456+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Jensen Huang to face US congressional questioning on Tuesday over chip smuggling and national security concerns - 联合早报",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxON29FNFB5bDlTZnBTNGNzOWhGUmUydkd6bU9EOWh3TGtGU3dwakVtZ3JqbXljbG13WTJXUkZBUXMzeVNIU0NWMS1KNkl0b1ZuZ0VzSkZoX1hqSDFXa3VvLVpqUUROSlc2V1FLeE1ZSm5IY3dHZUd0bzBvUFBDRnFobWZ5enR1aTJmT1paeFVvaUdnbXRmcUM3Z0llUEFjVk5McVBpcjBFZjlEaC10ZnBjdF9lTzNLUU9aY2U2M2ZXYVVaQjBRdnhFZ2JiLWw3ME41bFE?oc=5",
+   "date": "Sun, 29 Nov 2026 03:59:11 GMT",
+   "vu_le": "2026-11-29T04:20:38.786456+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "CoinDesk Live at Binance Blockchain Week Day 1 | CoinDesk Videos - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcUNzLVByOWpSenV0bm1tZWVDMlFyU1p2MzY5NURxa2hwRl9oT0pkaTl6QUZTcjBYQ21XMENXbGRGOGVFdzdkWFJqMlQ5TF9JVExKaUhpMmtiUkUyMTNKclhialRSRUoyRXBLME1JTEJ1SlZfdnlLY3NrVU0tUnBZTzhKdHVXcDQ?oc=5",
+   "date": "Sun, 29 Nov 2026 02:03:04 GMT",
+   "vu_le": "2026-11-29T04:20:38.786456+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Cours de l'or le 28 novembre : Les cours mondiaux de l'or enregistrent leur première hausse hebdomadaire après deux semaines de baisse, les cours nationaux de l'or augmentent fortement. - Vietnam.vn",
@@ -6432,27 +6453,6 @@
    "titre": "Le dollar américain s'est apprécié pour la quatrième semaine consécutive en raison des anticipations de hausse des taux d'intérêt. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNemVKR2JjY3dwdDBRXzZVRWs0RmY1UlB2enFvYmp4LTh6dUpETXlyNENKekc4dzRqbTFUTmlqeURQMm9HU2hocW4wWnlWal8xUnRCYnFjeE5ZZEJxNWhNQWtnaWRtRHFvOHowX0VFUnJSeXZ4RmpaTVBWRXZzOVkzWGVtYTdmRXVEMDFidTBR?oc=5",
    "date": "Sat, 28 Nov 2026 04:57:56 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Local AI GPU Ranking: 10 Setups, RTX 5090 at $6,133 - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZy0wNWZBdmJjVFV5Y0pjc2pKNVpOTDFSMEFETVZBcGRfNDd1ZWtlSmZveUtBRGtUejFzVV9wVjVTQnRWcTNtR29GM1FTTDhEejlyRHY0ei0wT1dQVVY5N1RxVHAtaGVHWFBTUWUwOEZ4NDJ1SHZuZkhlN0dHenZaT1IyOVNJZlE?oc=5",
-   "date": "Sat, 28 Nov 2026 16:30:08 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia, CoreWeave Face New U.S. Restrictions on China AI Chip Access - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZlpyVHBvTk0yalB0QWtYSmV4amRwM25sOVlJT0VDbzg3cmp3d3FGeTRVRXpQTzJSYV9EMlFzbUIydGFEeWlJU0ZidmwzY1lzcldwVGdDWXg3QW9iMVNpdDczODVrQ2Q5VzdqOUFEc0hPSTB1ajdrRW5jZkd3Q0lFeFVpNV93bUxmZ2xvRUQ0Z2pLYndWNGdXeURJTEtyVmUyWXc?oc=5",
-   "date": "Fri, 27 Nov 2026 17:23:27 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Gjensidige Forsikring (OB:GJF) Stock Could Be 36% Undervalued On Equity Returns - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONDBSM19PSFprcXlZekh1OVphQlZMdmw2NVBEbWt6MFhJeEhTZnV1YUN0eXpLNmZEeVJLYTRMN3MxZ2taUFRSSTROaUdxR3k5WGNyWHJ4M1Z6a0pkT3ZCWHRaV2EtWENoRlpGeFBvQ2hBSlIxeEhwVHZiSnNwU1lFRWljQ3VJSExhWlZuMHROSGNacGQ0SHYwNk9TcEU5RVRQ?oc=5",
-   "date": "Sat, 28 Nov 2026 16:10:35 GMT",
    "vu_le": "2026-11-28T17:00:36.739153+00:00"
   }
  ],
