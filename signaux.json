@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T04:00:36.950123+00:00",
+ "mis_a_jour": "2026-11-29T04:10:39.458980+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54182.46,
+   "prix": 54216.91,
    "devise": "EUR",
-   "jour_pct": -0.16,
-   "mois_pct": -22.16,
-   "volume": 8.13999221,
+   "jour_pct": -0.1,
+   "mois_pct": -22.11,
+   "volume": 8.14701255,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3399,6 +3399,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or le 28 novembre : Les cours mondiaux de l'or enregistrent leur première hausse hebdomadaire après deux semaines de baisse, les cours nationaux de l'or augmentent fortement. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTFQZmw4blBseXV5N0w0SHJEbWVpZWc5SW9SX3ZGMmlHSnJnNnFqNkRJSk1rLWdBV0lMVTZ5cndqa0EzV2t4N0d1NW1wSjktV2FLdEpVX3Jtb2Q3UXZpcEhlX1hyQ0tENjlzZFFXX0NZUFp4V0Q2NkJYTnJQRVhiY2RmYzc2aUlFdTJEcW1kbWJyeWtEVndQSlZta1I0TDZnMzJ4TWVYUEVaZHVTeVVOZWZHVzBDQS1XOUtFQmloQUFpTTJybjBxR0JNTHZtZEk?oc=5",
+   "date": "Sat, 28 Nov 2026 14:03:17 GMT",
+   "vu_le": "2026-11-29T04:10:39.458980+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "‘That is love’: Chinese mum documents toddler’s final days to urge genetic screening - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWFQ4RnV3V3VRcE9OdmJqZ2Noa1BjS1NCYlFfQ3lPaWpwYXM4WUJZQV9UVTlsQXE1VzMxckgyZXFQSG5qbTFBZ1NrajIwcmVWclVmSHYwZFMxRWFGNmVZLWMyMGZMYTRKQWNpMGQ0Q01qSlFCaWlOV3N6dTRWT2RjZ1lsWklYSlJfek9YNUtJckdrRzE4M3JEVGY3b0F4R0tZT0lDaU8zcGRhSDdTSlVmUDFzMzlFUzNKREE5NllDMlV1Mm9SczdZeDJKLWVvcEJRTi0tT3lSMWtaOXlq0gHcAUFVX3lxTE1YVDhGdXdXdVFwT052YmpnY2hrUGNLU0JiUV9DeU9panBhczhZQllBX1RVOWxBcTVXMzFySDJlcVBIbmptMUFnU2tqMjByZVZyVWZIdjBkUzFFYUY2ZVktYzIwZkxhNEpBY2kwZDRDTWpKUUJpaU5Xc3p1NFZPZGNnWWxaSVhKUl96T1g1S0lyR2tHMTgzckRUZjdvQXhHS1lPSUNpTzNwZGFIN1NKVWZQMXMzOUVTM0pEQTk2WUMyVXUyb1JzN1l4MkotZW9wQlFOLS1PeVIxa1o5eWo?oc=5",
+   "date": "Sun, 29 Nov 2026 02:46:00 GMT",
+   "vu_le": "2026-11-29T04:10:39.458980+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Pakistan's Zeeshan Ali Leaves Tiangong Soon; Three of Four Experiments Stay Outside One Year - Tech Times",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUW1UU2trZXpSRkxRLUI0ZjFMaGFyeXlPQ2V4ZGt5dmFmMkk0ZmF2d2hqcUFjSjVWXzRvTGVsS0dfa2ZMUjhEX2JlX3poRE9YcUlJUEpHX1NmQ2NlVjhIMGo0T2w5Um1UbkUtQ3FTeWNIanV3UUpuSU0zQjRSOEM5dnY5QWRMdFFEN0FvY29KLUxOSGJUM0FWanh4YVhPWUNjTk5rUjRtRnd2WEZic0JGTDZBdVQ0ZFMzNDJpZENIa3c5aUFheHltOGo3b1dhWE9teGs4UmVHQmI5QQ?oc=5",
+   "date": "Sun, 29 Nov 2026 03:28:02 GMT",
+   "vu_le": "2026-11-29T04:10:39.458980+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Options traders turn cautious as Indian stocks lead global gains in Nov - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTmlrbkhoZC1hV2doMzQxQzI3REhaaGgxQWxMZ00xMEthRVlOMThsNXVPLXBjYkhVbkY0S0oxWWJwU0VsbEVMSHk3WVUzMEN3ZEt5djFQUVBvZEd3a2lyRnZ3Zm9lQUEtMkNBTkx6UEZkU2ZUWHZyRmlqR1BzMmtoOENJbHpQQjNMQlZSMWtDbnBvMFk2dnVfMVFZVENCTnFmVWwtT3gzRDRnc29YRkZrdzRSQUZvRUNMbV9Ga1VOb19JZjlETHlpajA4dDZoVEw4VHc5a9IB2gFBVV95cUxQZy1UQWU3M242TVdabTU5OXlLd0pVV0tWVXlqREplV2xrQ3BsYTJGTnVUVUIxTW92STlBOWxxeGx3RnNSUUlyWm9xMVhVZEF1TjFFZUJreWcyRTdocXpwVDRVb2F2aGlob20zeE5wOXUwbzUwUWRwWi1yRlE2S0RyeWdHa2ZXX2xYeHl5NHdvS3JPbk5OME9vNXAxdkhiSkZnZ3M5Sll1ZjJhMk5TZHZLT0cxX1ZFSWNsTmJBWDlKSmthT1g4R2xXU3Q5ZWpMdS1LWGVZcF9NbVJWZw?oc=5",
+   "date": "Sun, 29 Nov 2026 03:55:46 GMT",
+   "vu_le": "2026-11-29T04:10:39.458980+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Swarmer, Inc (SWMR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NV21mYkxpMXFDNnBseHhXMzhNM3VFRno0T0JyNUNQdm9JTG9ZWG5aZVJNbmtFOF9zcXZNemFON1ZCbzBnNjVEaFFmdzhkQWNKMXc?oc=5",
+   "date": "Sat, 28 Nov 2026 07:26:21 GMT",
+   "vu_le": "2026-11-29T04:10:39.458980+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTmN1QjZiTzFXcjZ6OWlmd01PMkxKZUVqSTA3LWl0ZFR6YzBRQmtPbE9sUmZZbzJ2MVlhQUpaVGx5cTN0RVZZWklESWtESkZaNFREbHE3cjhhUElMSzBSN0h2dUxBc1RIYjdUcDBQb25lSlc2eU41UmE0Z0VnU1pNWXMtOEpPcHhIVTZXYTl6cmVhWW44MmhkdVJKRkNhNW85bDhNMWxEU1NWamFCM3pZ?oc=5",
+   "date": "Sun, 29 Nov 2026 04:04:25 GMT",
+   "vu_le": "2026-11-29T04:10:39.458980+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Nasdaq 100 forecast: Markets turn jittery as Anthropic debuts at 34% above IPO - FOREX.com",
@@ -6412,48 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONDBSM19PSFprcXlZekh1OVphQlZMdmw2NVBEbWt6MFhJeEhTZnV1YUN0eXpLNmZEeVJLYTRMN3MxZ2taUFRSSTROaUdxR3k5WGNyWHJ4M1Z6a0pkT3ZCWHRaV2EtWENoRlpGeFBvQ2hBSlIxeEhwVHZiSnNwU1lFRWljQ3VJSExhWlZuMHROSGNacGQ0SHYwNk9TcEU5RVRQ?oc=5",
    "date": "Sat, 28 Nov 2026 16:10:35 GMT",
    "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Datang International Power Generation (SEHK:991) Stock Could Be 34% Undervalued On Cash Flow - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcDY3eWNlM19hVFVTTG1GdHY1ZGhPZjRnNm5TYVItZ1VTYldxQ2Q0d0Q1SlBfc185ZzhiVkxqOEtwZ3hjZkdMYURmUVNpSS1lS2cxZWhKeTZrZExBdEJ0MGtBdmdVenZ2RlhncXptNmJPTkhSVkt1dHU5cWEyVW1TMGUzb1R4eVU2SktWd0loR1NzUTcwX3lhaG5kOXh6a0pPVXJ1U1k2eEZLb0E?oc=5",
-   "date": "Sat, 28 Nov 2026 16:10:28 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "COPT Defense Properties (CDP) Stock May Be 42% Undervalued On Cash Flow - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzBjM2EwUU00cDc0bGlFXzEzUGg5S1VielJBZUpkUmdPeXR1U2Y3VGhZNTVUQlpXb1pWMUFxbXdkcDZrREhmLWo1WEszeFJoU3UwWDNWUUpZcmZzQkVmVXBlTUwxYlZHQWdYT3pDV25Ndk5xVjBHYlhXMV9xVDYtYlQ0elExQVpyVVlOZldpdkdzNDNBSHoxekdFMA?oc=5",
-   "date": "Sat, 28 Nov 2026 16:09:17 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNS0pwSHp3YlI4OVZtM2Q2ZXl2M05pTU5KVTNOQ3hzSVBtR3gxWHh4UVMzSDE4Z2xsbEtYUHNRODR5eHhhMHJORzJwdGotZHB0S1dqWFpyQTlrcXVuOXctR1E4MXBHSkdIOGZTc2ZDbTZKencyQ2x5aHgwaDFPS25FRVE0T05jZTAyU2g0RVRkNUpwVmRQSDVfS0VYclo0NXRxSkxqWEZFLUtMd1ZGWEVkMXlHTXJxNl9tVTdCazIyZGVBUWl4dXhPcTdMZTN0b3UwLUlMeUNjZlRzYWRvalFFWHpmOFJna0hnSnVSSm1WUGh2dEJ6SmxROUliSXA1SFozUVZwdG1TUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 16:10:21 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Monster Beverage Corporation (MNST) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzRnM3YlVNVnctckg4WHdETTROQmQwWWYzNW9WcFdKTnBTeUx4Z1FrM3RRTmZzekVYT2ZzbUltZHJXUGkxNlIwLXVBTERBYUg2M3c?oc=5",
-   "date": "Sat, 28 Nov 2026 07:41:59 GMT",
-   "vu_le": "2026-11-28T17:00:36.739153+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "NEXANS Cours Action NEX, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82djB1RmVXWUNtdjFXVlVMVzFrdWlPUldOUnY5bnc1UWNHZ3VYTmNaM3lLdkIxTFFzNG4tWjZ6Q0p3dzZxZUFiUDdidHh1Rmpkc0E?oc=5",
-   "date": "Sat, 28 Nov 2026 09:42:50 GMT",
-   "vu_le": "2026-11-28T16:40:40.006421+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes terminent dans le vert - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbFFIbGNvd1h1YndSZ0JmdlVtQ0NGbElPRHJYYzktM1BnUVFTeVBXbWM3cGNsSzM4MjNkbEtKc3FjRUpGNDZiMkZ4bDBSZXJKdjQxUTdyZDVkcXBVUXpveU1ZT294djlKOFFJUV9wVExYZUJfcW9ic2JURFo1bTQ0ZGdRekVTTmpET2xDSGdWWHRvYVBkYXBPd0VaUC1NLTZRU3Y5d1Z2ZUQyanQzYjV2LWNWREcwVHFVLWdLOTdtdjBVZnVIajZPdVhNakF6MVkyVUZ6dV9lUjhFeHU2UVNJQ05QUUQ4V3M?oc=5",
-   "date": "Fri, 27 Nov 2026 16:46:00 GMT",
-   "vu_le": "2026-11-28T16:40:40.006421+00:00"
   }
  ],
  "erreurs": []
