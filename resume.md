@@ -12,8 +12,8 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3606.4868 , jour 3.73 %, mois -1.92 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.09389 USD, jour 0.06 %, mois -2.15 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54236.67 EUR, jour -0.06 %, mois -22.09 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.09365 USD, jour 0.04 %, mois -2.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54204.07 EUR, jour -0.12 %, mois -22.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,15 +287,15 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
+- Bank of America Corp (NYSE:BAC, secteur Finance) jour 1.09 %, mois -3.6 %, prix 49.07 USD, capi 338593252758, PER 11.7, volume x0.57 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] actualites CAC40 7000CAP0527B (F848B) - Certificat | FRBNPP12KGW6 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
+- [Chine et Asie] Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap - Bloomberg.com
+- [Défense, énergie, matières premières] College class finds that Khanna trades more stocks than anyone in Congress - The Hill
+- [Crypto] Could Solana’s Market Value Pass XRP’s by 2030? - 24/7 Wall St.
 - [Chine et Asie] Mercor Plans Asia Expansion as Demand for AI Training Data Grows - The Information
 - [Intelligence artificielle] Amazon Angles to Take On Nvidia With Its Own AI Chip Business - Bloomberg
 - [Défense, énergie, matières premières] RWL: Why It Might Not Sustain Its Advantage For Much Longer (NYSEARCA:RWL) - Seeking Alpha
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally - CryptoRank
 - [Bourse de Paris et Europe] actualites ARCMI64.55TPIOPENV (DU91V) - Turbo | DE000BD7UYS8 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
 - [Chine et Asie] HK’s I&T sector plays a major role in regional AI cooperation - chinadailyhk
-- [Chine et Asie] APEC’s message for HK: Closer ties require a distinct edge - chinadailyhk
-- [Défense, énergie, matières premières] Consumer Tech (Nov 23-27): Palantir Wins Polish Defense Deal, Nvidia Faces China Curbs & More - Benzinga
-- [Intelligence artificielle] The stock market 'fear index' is flashing red: Why top investors warn the AI bubble is bursting - This is Money
-- [Intelligence artificielle] US export limits on Nvidia chips challenge Chinese AI developers - Crypto Briefing

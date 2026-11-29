@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T22:10:35.695424+00:00",
+ "mis_a_jour": "2026-11-29T22:20:37.092609+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.09389,
+   "prix": 1.09365,
    "devise": "USD",
-   "jour_pct": 0.06,
-   "mois_pct": -2.15,
-   "volume": 70,
+   "jour_pct": 0.04,
+   "mois_pct": -2.17,
+   "volume": 235,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54236.67,
+   "prix": 54204.07,
    "devise": "EUR",
-   "jour_pct": -0.06,
-   "mois_pct": -22.09,
-   "volume": 127.49387942,
+   "jour_pct": -0.12,
+   "mois_pct": -22.13,
+   "volume": 128.23501744,
    "volume_relatif": 0.62,
    "capitalisation": null,
    "per": null,
@@ -3385,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites CAC40 7000CAP0527B (F848B) - Certificat | FRBNPP12KGW6 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVlM5S0lsczJkWGtRS3BCcUI1QVZxeHpLWWZwcTVDNUV0UHhmU3J2bThvTkY0TzA0b1ZvT3Z6d1AyYTZXck1aVWR5YUlIZkhVQzNTbEtqR0tmWUVFMjREVlE3ZDJqVkthSWVab2ZrYll5akxUSE9EY2Q0dnFWaXc0eUR5c3hXeC1NRGpWWmtEUGFWUEFIZFBBMjB5RkFOWEtuc0ROZkhjQlc5V2Y3Q3ZjR2FTcVdyeU50?oc=5",
+   "date": "Sun, 29 Nov 2026 21:31:06 GMT",
+   "vu_le": "2026-11-29T22:20:37.092609+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUxHNlNVbzM0MEpFek0xajVQNi1OelpZUG1MMDBwaWdZSXpwaFJ1X1V1ZjZaRjRJVFVHNE1VdDdTd19aTG1VbG9DT3Axb2M4RTJqUktEbktVSFAzV1FTb1JZRVdBc1F6TG4zNGZSVEU5RW5aUkJUX2RpZ3dkZjZycTM4d1hwZ1RNU3V3U2I2TGtCTnZCUFF3QzVNYnRRc0liWW5DZXYteVlqQkNVNVgxTA?oc=5",
+   "date": "Sun, 29 Nov 2026 22:03:00 GMT",
+   "vu_le": "2026-11-29T22:20:37.092609+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "College class finds that Khanna trades more stocks than anyone in Congress - The Hill",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeV9EOE9hVnJJNWZYXzlJY0x1OXVodnhPSVg3ak1BdHJFVXZwNnV4Z3JsT3pSRWRpbExCMnItZ1lEd2xVN2NPdEdMWmZDbkFZcFA3RDNhZXlieFFZdURxN1NnTHc3b0Q1dTYwbEVOOHcyMjJVc25aVlVta3BqRmNsWE9oX1hHelZNSldfX0s4alpERUs4SEpueGhhREdqYXRl0gGgAUFVX3lxTFB5X0Q4T2FWckk1ZlhfOUljTHU5dWh2eE9JWDdqTUF0ckVVdnA2dXhncmxPelJFZGlsTEIyci1nWUR3bFU3Y090R0xaZkNuQVlwUDdEM2FleWJ4UVl1RHE3U2dMdzdvRDV1NjBsRU44dzIyMlVzblpWVW1rcGpGY2xYT2hfWEd6Vk1KV19fSzhqWkRFSzhISm54aGFER2phdGU?oc=5",
+   "date": "Sun, 29 Nov 2026 21:06:28 GMT",
+   "vu_le": "2026-11-29T22:20:37.092609+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Could Solana’s Market Value Pass XRP’s by 2030? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0NBZ1ByclFRVnNsMzZKVHlyZHdpN05YQk9DVEd0SmVvUElQYk1BOVl0UGlKN2xqQ24wTzBLWnpCS2NTa2QzY1ZiYm5vOFdMbFRjM0JaTmljTk9rX2dGUnNZQjhIQ09TTlVtcnU3S3ZoQ0RKaUVCSkRGcWNnVmgxMXpxTEktemJObGh2NmVoY1JxY2RJLTg2SzFqV1E1WVluSnlrM0xB?oc=5",
+   "date": "Sun, 29 Nov 2026 22:17:00 GMT",
+   "vu_le": "2026-11-29T22:20:37.092609+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows - The Information",
@@ -6425,34 +6453,6 @@
    "titre": "Fed : probabilité de hausse des taux à 99 % | 28 nov. 2026 - www.tmgm.com",
    "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lT29MWFhQcjYwdU5TVzRFTXVFRzFHeTd1WGxFTnNVOTVXZjlVRWw1NGkxSjhoMXRjX3pUdFZtRkRGaUFkajNHUGtqQmtIeHczMThFVWFWWmdzUWMxWC0wTjNka0k1cHpBRmNwTFRzZ2tnRm1nLXpJRlZ0LUc?oc=5",
    "date": "Sun, 29 Nov 2026 10:10:47 GMT",
-   "vu_le": "2026-11-29T10:20:39.332607+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "META_TITLE_SECTORS - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XajJqX2VhUGNUSnFtR0VJV2NJNnFJZC1TZnMwaThWZW01YlpBRGROZmt6eHdSaThnYV9VMDBxQ195aUhEX2x0TFZVMlROSjJUazd0MWJyUzkyZ2tzVm9PN2RmNXlkLWV0cmRWSw?oc=5",
-   "date": "Sun, 29 Nov 2026 09:00:20 GMT",
-   "vu_le": "2026-11-29T10:20:39.332607+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Top 19 PSU Stocks In India To Buy In November 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14aGtfQTlCVjdRUHNUazZWXzBOU0xzZU5KNEpXTHRJTTMxbU9ueVVIWml1bmFFdktuQTNsZklJWFFkSGtGS2FqMzRxd2Q2TERKTjdqYklQWnhNV2I2dEs3eV9uOWh1bU1HV1JlMWRuaUowUjNZNGNxLUlR?oc=5",
-   "date": "Sun, 29 Nov 2026 06:50:57 GMT",
-   "vu_le": "2026-11-29T10:20:39.332607+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "eSoccer: Montpellier (Kitana) vs Nantes (Moana) - Coinbase",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY3ViWXZnQkE5aWswYWd6VG5YeFhIMzB6WFVqdmpCUG1kT0ZYV3pnQ3duY0tQXzhPZldTZHZ5WUd3OHRkYTQ1M1hVcmFSeDJ0YjBLTGJkT0FOeUJNRDVKTFdTVW9rampSM0hkM01FbXNhOTJWX2lEN3RFOHMyRVQzMWpfdnVyNWpzSkE?oc=5",
-   "date": "Sat, 28 Nov 2026 14:23:00 GMT",
-   "vu_le": "2026-11-29T10:20:39.332607+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Why Is SKY Going Down? stUSDS Crunch Spurs $25M Plan - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc1dGTjhDd2J4MnI2dUVrXzJGclZGbmwzclNWQ1VpaWREYjFwaGNSRFRfSV9IYV9yaE9RUHFmRExsbFZLS19BWUprbEJxUl9RNm5icEEtOTlhMkdXZ0NGZmJfSUduaHI1OVI1aWUzU2FHZnlSeEdiVWpQc01mV2NzZG9rZV9qVzVkeUVaYnpGb203ZWI5QXBLd1RyN05kNTZ6TUxLblVUWU02QkE?oc=5",
-   "date": "Sun, 29 Nov 2026 10:15:14 GMT",
    "vu_le": "2026-11-29T10:20:39.332607+00:00"
   }
  ],
