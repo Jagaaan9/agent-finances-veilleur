@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T03:50:36.074835+00:00",
+ "mis_a_jour": "2026-11-29T04:00:36.950123+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54167.01,
+   "prix": 54182.46,
    "devise": "EUR",
-   "jour_pct": -0.19,
-   "mois_pct": -22.19,
-   "volume": 7.55874111,
+   "jour_pct": -0.16,
+   "mois_pct": -22.16,
+   "volume": 8.13999221,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nasdaq 100 forecast: Markets turn jittery as Anthropic debuts at 34% above IPO - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHk4b0JyaEVmckw3MnJTUTAzYktJX3FrMTFRdngyaWJiRnFYcGFLaDU5OXNpZkJoR3hrQUg0NmVQVWNFckJoc0J4aHBwcjg4dDQ5Z0pEUndlNXhQQjU2cHVxZE5NWXdpY0JvSXJwbk9Ta09tZWw3bkRlNmdwamN2ZUhWbHlPeXptNUVRN1A1SElIRE5BSUtSYi14c2Qzbm5ndGd4YldBMjlxUTJvWnRZMW1zekhWSVAxblJoTm96d3hLOUtx?oc=5",
+   "date": "Sun, 29 Nov 2026 01:44:42 GMT",
+   "vu_le": "2026-11-29T04:00:36.950123+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Opinion | A pivotal election for Hong Kong’s future - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV2x2UEtNUmxzVy1fSG10MWgyeW5KdUJvQkdnRUdSenp3MjV1SC12TXNfQ29mTjhzYkx3TW91SUs1SXhFQ0gxckpPT1BJb3dYcmNFWUgzdzlWbThpcUg5RmJVVE42MmMxN1ZaaUVySEp6UE9yN0ZmRXpqbkZZWjlfWE5YcDRlZGJuWlpsWDl6UXpoaGFIWjdHX3Njd1g4Z9IBngFBVV95cUxQV2x2UEtNUmxzVy1fSG10MWgyeW5KdUJvQkdnRUdSenp3MjV1SC12TXNfQ29mTjhzYkx3TW91SUs1SXhFQ0gxckpPT1BJb3dYcmNFWUgzdzlWbThpcUg5RmJVVE42MmMxN1ZaaUVySEp6UE9yN0ZmRXpqbkZZWjlfWE5YcDRlZGJuWlpsWDl6UXpoaGFIWjdHX3Njd1g4Zw?oc=5",
+   "date": "Sun, 29 Nov 2026 01:30:08 GMT",
+   "vu_le": "2026-11-29T04:00:36.950123+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "MICROSOFT Cours Action MSFT, Cotation Bourse NASDAQ - Boursorama",
@@ -6439,20 +6453,6 @@
    "titre": "Les Bourses européennes terminent dans le vert - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbFFIbGNvd1h1YndSZ0JmdlVtQ0NGbElPRHJYYzktM1BnUVFTeVBXbWM3cGNsSzM4MjNkbEtKc3FjRUpGNDZiMkZ4bDBSZXJKdjQxUTdyZDVkcXBVUXpveU1ZT294djlKOFFJUV9wVExYZUJfcW9ic2JURFo1bTQ0ZGdRekVTTmpET2xDSGdWWHRvYVBkYXBPd0VaUC1NLTZRU3Y5d1Z2ZUQyanQzYjV2LWNWREcwVHFVLWdLOTdtdjBVZnVIajZPdVhNakF6MVkyVUZ6dV9lUjhFeHU2UVNJQ05QUUQ4V3M?oc=5",
    "date": "Fri, 27 Nov 2026 16:46:00 GMT",
-   "vu_le": "2026-11-28T16:40:40.006421+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Gareth Bale Sevilla Takeover: €150 Million Bid Falls Short As Former Real Madrid Star Seeks Investors | Report - The Sunday Guardian",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMHYwdEVVMG5SSGVIMmxlNjJBcXJCSmhLUnYyRVh1ekpNSUFJdzVkMFZGbWJkMm1SclZUVFViWk9mZFFjM2Vqb0tpOU9PMG1Ob0lnd2NNMmtZWlJmTFd0TlRwQ3FVRGVlUU1kY3J1V2RHWW8xaEQ4Z3NuSVdLN09qMzNya3JxRXNHT1JBUHU1Um03dThPclMyMlZEbHladnFVM3RuRy1WS2J1T0piY3YxOC1aSXcyS2pzZmpyVFhROHBrcFpycG5DbTN4RkM5NmRWZHZzcUxIMjVCM2dzUFNLTVF5a9IB4wFBVV95cUxNMHYwdEVVMG5SSGVIMmxlNjJBcXJCSmhLUnYyRVh1ekpNSUFJdzVkMFZGbWJkMm1SclZUVFViWk9mZFFjM2Vqb0tpOU9PMG1Ob0lnd2NNMmtZWlJmTFd0TlRwQ3FVRGVlUU1kY3J1V2RHWW8xaEQ4Z3NuSVdLN09qMzNya3JxRXNHT1JBUHU1Um03dThPclMyMlZEbHladnFVM3RuRy1WS2J1T0piY3YxOC1aSXcyS2pzZmpyVFhROHBrcFpycG5DbTN4RkM5NmRWZHZzcUxIMjVCM2dzUFNLTVF5aw?oc=5",
-   "date": "Sat, 28 Nov 2026 11:30:17 GMT",
-   "vu_le": "2026-11-28T16:40:40.006421+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Organigram Shareholders to Vote on Aurora Deal - Wisevoter",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWEdpdkszRUk2SXFwT2J2Vk05ZjZFd2FxWkI4TWdRYW56UDFfYTFEeFl1clY2OWFSRlA3a3hKZ0JRbjc4VDFHWVJJRFROaTRnSXNBZGpBMjYtM0hzVmIza2FmZEdlZlFhQnVkY3lnQlkzZEdETVdCblZhREZkUVI4LUtRNGZQODZFY2VCWmwxUTJUb0t1N09kaHl6NVNsb1daZE1v?oc=5",
-   "date": "Fri, 27 Nov 2026 23:58:11 GMT",
    "vu_le": "2026-11-28T16:40:40.006421+00:00"
   }
  ],
