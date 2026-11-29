@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T18:20:35.771907+00:00",
+ "mis_a_jour": "2026-11-29T18:30:35.320869+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55215.05,
+   "prix": 55547.04,
    "devise": "EUR",
-   "jour_pct": 1.74,
-   "mois_pct": -20.68,
-   "volume": 105.44665197,
-   "volume_relatif": 0.51,
+   "jour_pct": 2.35,
+   "mois_pct": -20.2,
+   "volume": 111.4555954,
+   "volume_relatif": 0.54,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,14 +3371,14 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3413,14 +3413,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Prediction: This Will Be Anthropic Stock's Price in 1 Year - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOU256d3JDU2FOWU5zamRWS2UydGZwcDNVY0c1NXV2a1g4a0xpLU5OZjdZVGtZZmNUNXp6NEVZV0RuOFkyV3pOcU5yOFl3dG9jdVJBU2xnMnBtbXZ5bDZFQ1lYZEhXeWlsZm15Ym42dWItX2JvRl9vU0hGMlFNRzF3cTljM2hlOW5IQUZkTTdMODZmYTA2eDJEaXI4Rk5RS19wUXotYWdSMFhUcm1MT0xCZ1hGcFNuVXlDMDhzOC1LZGRxaGpVZ1J4eExTcW03Wm1nMnlISUd5VVg?oc=5",
+   "date": "Sat, 28 Nov 2026 19:22:16 GMT",
+   "vu_le": "2026-11-29T18:30:35.320869+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La divergence inter-classes d’actifs s’accentue alors que l’or rebondit, l’Asie se redresse et les investisseurs se préparent aux décisions de la Fed et de l’OPEP+ - VT Markets",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdkt6aV9iaUlyN2FvaEMtaVhYbEx1WTNRRWQ3WktiRy1XbjJ1WmZYZmpyZDJqVWJIN01nODd0TjhSUmJZZnZEMjlqRW1JQUlhRHREemgyR25RVlpZaG9wRFZ2c1Y2Y2pTOThEWDBjZkp0MWFkUnZJWkhVRmJLSnJHX05CODl6UDB3S2o3SlI0UzFMaHRuWEZmQ0xicjdSamFxRVBSRWdMUi1VRHM2dVhYUUxOZFlBZGpGQndMeTJmTkh2ZlZWZDFZbmxCTnZDWjdjbnJMVzdPNHVSdWs0bjhVbnViWlY1aERZVENV?oc=5",
+   "date": "Sat, 28 Nov 2026 23:05:10 GMT",
+   "vu_le": "2026-11-29T18:30:35.320869+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Opinion | Nvidia and Failing U.S. Export Controls - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcXdpX0ZyQWtaQVpUaDUzZ29JRWF6QV9odVlReExLZ1ZjLUw4by1ubnhabmx4c3pOU0J5aC16U3hyRFB4eURpeUgtOVpHWUZZYjNnSjdUcmxVWnlrTWlfaFhoanl2MEUtdUZFdDhpYlBiYkJxTDBGMndxNDdXN2xZWWtmOGthUXhrR20tc0RHZnY3QQ?oc=5",
+   "date": "Sun, 29 Nov 2026 17:23:10 GMT",
+   "vu_le": "2026-11-29T18:30:35.320869+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNX21faURfeU4zNE9JOWlZQkZMWnd3aFFnVExISzRMM0RfUUxFQ1ltYWtXZFdXbEZ6djNDWUxaQnR6R2IzZnJFVU9NUGR0UlNGVHo2VF9jdW5uN00tOUZxUjNLdnRtaGN0dks3dW1NSTZNeEZiSHQ1dG5HTmVtQ2tYTm9nVUZnUE1ZSnlBb2RxLWNZZ2FWWGFUbEt5cGRpSmIxTmhiRlpLMlVESlRZbjlNU1B5VXNPRzBSaVF0UENfRGNyZEV2RTFuV1VjUDhqY3BLMmxQQzRfeE01dnVFY2c4Y2VUZWp5dG5scUJOaVVXNWFpUFRmbXZOV3d1Z3IwaEVPcDRpckN1dmJyM3Q5VTZjNzA2WHlTbEoxYndjZmt6TFhDY3lTSTJrRlhNeDdQaks1enFjMmZrbVVhQWFGQ0FTZlgybjlQdEZjWHc5NWVwaXp5RHk2SGNR?oc=5",
+   "date": "Sun, 29 Nov 2026 06:22:18 GMT",
+   "vu_le": "2026-11-29T18:30:35.320869+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic's IPO Windfall Meets a $900 Billion Question Analysts Can't Ignore - ad-hoc-news.de",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VV2U0NFR1MUp3dGRvekhpbXl0cVJOQzNzdEhnRTBQUXNlMVlkeUxEbnJIb1lGQTY4Q3E1R1VzTVRXbU1pcEgxd2daenBILWgwanhLeEJ6cl9vN3VM?oc=5",
    "date": "Sat, 28 Nov 2026 21:09:51 GMT",
    "vu_le": "2026-11-29T06:50:34.758445+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India stands as world's most vibrant capital market after US: Jefferies - www.indiagazette.com",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQ3p4b2NPTVpLLVBmbTdid2t5R3RRbWVaWlVheHl0bmhnVjNyeGdPczR2U2hlelBFZTl3ZVRHSmo1MW9QVFJjN3lyWjdMUjVpbE5xdWVHODVLcjMwdHBZM194TGt5bS1KSFlqdlJObUxzNWZqUmtHaWtHZndSZ1NvaWdVbG1aWW5PelIwT2oxQmxTVHZTNVU4bVg1TjZTaTVqYS03Y1dWMGE5TDJSNU1qR0pB?oc=5",
-   "date": "Sun, 29 Nov 2026 02:03:00 GMT",
-   "vu_le": "2026-11-29T06:50:34.758445+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Benzinga's 'Stock Whisper' Index: Five Stocks Investors Secretly Monitor But Don't Talk About Yet - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTVJIV2pueXNvaG5iSThhbWQwbTF3R3N0UlNKRDUtd3FOVklJQWwyaHFrV1ZMTzdKOWVwdGozbGozeEN6S05XelVYSWpMd3RzamZjVDlJYjBMTTdya3BqMTQxMjJ2WDItcFQ5MlFYS1l1aldMbl92X2tQTV9QOFdScjRGMmJ5UTl3UlIzaHpHU2JzSTM5cjBKNGlOTFUzUi0xSWVReDRyUHVaMlhQV0V0Y3V2bHQ1OWtWcW4yTmROQ2FtUC0wbWtOMC15ZnZRN1h0OFhfQTh3YUxpZ3ZBb1g3emV3dl90TzZv?oc=5",
-   "date": "Sat, 28 Nov 2026 19:49:02 GMT",
-   "vu_le": "2026-11-29T06:50:34.758445+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Galaxy Research head questions Crypto.com’s reserve transparency - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTN1BHczBId2VFTnBRSkhUU0xkeUJ0VEVJS1AxZVh5STJENFIteXktY2pkTnRUVzJWUGpQRi1qbGNpbVV6ajZtcWZhUnQ0bkx6OXY4SUJrOXNFc2pzWmEtMGtWLUlncnV4bTkzQnYwenR3ZG16SGlXbw?oc=5",
-   "date": "Sun, 29 Nov 2026 06:46:52 GMT",
-   "vu_le": "2026-11-29T06:50:34.758445+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - Jamaica Gleaner",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT2haNjJpZE1DSXRNOU9lOVRVMHhoc3dfbXB2Y0VVRUlQY3pGTzV3SmxYaTQ4UTdjUHB0eHBXME44MjNNaC1JMW1WNFg2RzhSWGM0MklPMFpqRF84VlJiSW1SYmZxVFJkN2hRczh3S2o0RjNfeUxCTlkzZldBVmhCbnVHcXVncjItN0VJMUVZcGFJd2xJMmp1dTVkM3VoMHNBQ3EydzlEbG13b01zQ2R6c0szb2l5ZHFZUE5JVW1udmJoS3c?oc=5",
-   "date": "Sun, 29 Nov 2026 06:07:04 GMT",
-   "vu_le": "2026-11-29T06:40:35.090891+00:00"
   }
  ],
  "erreurs": []
