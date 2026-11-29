@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T01:40:36.168547+00:00",
+ "mis_a_jour": "2026-11-29T01:42:17.108759+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54084.07,
+   "prix": 54116.51,
    "devise": "EUR",
-   "jour_pct": -0.34,
-   "mois_pct": -22.31,
-   "volume": 1.12087434,
+   "jour_pct": -0.28,
+   "mois_pct": -22.26,
+   "volume": 1.22340035,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3385,20 +3385,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3409,6 +3395,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Cours, actualités, cotation et historique des capital-actions BETAPRO 3X NASDAQ-100 DAILY LEV (TQQQ.NE) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KNXhmRFEyU2tscDNzRXQwZlYzZTZQc3BPMkM0NnhfWWhrQjVSOGxDS2FJYzlOd2szOGJNc0JLV3pCc2ZKNzlnT094dmd2cnlCaUZvdXh3?oc=5",
+   "date": "Sat, 28 Nov 2026 17:34:55 GMT",
+   "vu_le": "2026-11-29T01:42:17.108759+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "DPC Dash - Domino's Pizza China Wins Sixth Seven-Star Award, Underscoring Its Quality Control Advantage and Sustainable Operating Efficiency as It Expands - Morningstar",
+   "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPM19jRVZYUXcwNFZ2R0FUM1FsRFJRTTNEMjEtcnEtdkIycDVmQUI1U1hxUEtKUXVSMlFRb2NyQ0dNUzRlOWVkU1ZRTG5QdFFtaDF0UzFBWU9acVVyLVIxQm5sVzJCb0FBREZzYk16dk9WMElPY2stcTdXYkJXa2F0bF9fc29KRFNrREFOVDFsUFlTMU9ZbFJQMGJZUENUZTRMWFNCLW1mdE9wdWt5R3RhTUxrNW1QdFNUS01IVGJpTTZhaVFqSGVfSkR3azR6UjJ5UkdmZEtpVW56cVBRTmJ3Q0hJdDVqcUk2ZUZ6YXVza1lXdXFKdHBQTVM0QTNyMi1DU2VCWjRlLTkwUnZnRHFaU2ZzQ1lMWG9TLTh6ZVlYWkNQUkRUWnBEMUJBMUYzMlAtNTJQaXBB?oc=5",
+   "date": "Sat, 28 Nov 2026 03:55:02 GMT",
+   "vu_le": "2026-11-29T01:42:17.108759+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Spurs Biggest Stock Gain Since 2024 on Rare Midday Vow - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFJRdnBrWjA3cU1tNmpQMExEM1BTUjZkSjZCTzlYMXp5NUt2ZEpwSzBkM05Xd2NJVk0yN1paSUFzMXpqakxSaUMwdUY5QkFqdms4NnVXS1IydlVhVUFaVlNsOFdua2hURjVUYmtoR0dhVFVvNjJkVWJpMWgweGh4QXI3TU1ZZ1UxMXg1T2ZpVjhyazRJOU1SRWxJSDBuOGtzbExIVnRLZWxyV0Z4OGtEUUFR0gG3AUFVX3lxTE84Y2NWdFZFaUkycnB4aGl0M2NIbnZORFd3d3M4V0xWT0RrcElybHNDVVlkZFNDT21rQ1BEWlVnbS0tY1lPczhTUFduTFpnYm9MODdsd2RfVnVWeVZKRUFoeTNqZm04Y3EtMmtHR19BN0ZjUldXT0ItZ0gzejZGWE13VnJDTFJzY1MtVkw3dDFUc3FyUUVMcU1JcTBfeTZPOEQyUkRjNWZYeUtOS3hnS0wzQlEwbXVDQQ?oc=5",
+   "date": "Sat, 28 Nov 2026 10:16:41 GMT",
+   "vu_le": "2026-11-29T01:42:17.108759+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Jyoti Structures FY26 profit surges 56.5% on strong execution - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONl9oMXJWVHJGUnlwNTJSODZkM0ZtYTZEU2JDRlZ0a0RWTmlJUFBicVdpelJSQXZoelUtR1RxeWdtVmdvS2ZkU2FDcWd6LWRfU21PRW9DUkJZejlfaDRDRmJ1RWR6eURxdEEtb0lfOFNRYUxwWGh0ajBUS0ZlNmN6THpYbXFnM2lLeEs2bmlKa1RyT0NOZ2xpNlE2dXlyYVlwSnlTSVRwSTVOMDZ5S196dFpIa3pKZDZG?oc=5",
+   "date": "Sat, 28 Nov 2026 06:20:45 GMT",
+   "vu_le": "2026-11-29T01:42:17.108759+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Options Show Skepticism in World’s Best Stock Market This Month - Bloomberg.com",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWEpLMUFOa1pRUm1qd0JPNzE5cUZycjY4VWdqSnR0US05Ujd3Q1NnNU5PT1VGQzFaeEhGX1A1U2hnNFV3RnhkUlJTRFA2Q1M1TWVDd1pXdnY1VUwxenFWRGFoeFFvNEpqUURISlFoUDFLZHZkZkFXUFdZNmZ1RjBtVndyTlI0MFVTYWVDWk4zYnhSb1k3dy1Idi1ZbVU0WTVHQ3lQeElLa1hqRnFMWXdpWUZQdGJqaDVwMDlHdkMyZzZXM2Z6?oc=5",
    "date": "Sat, 28 Nov 2026 11:56:00 GMT",
    "vu_le": "2026-11-28T15:10:36.137413+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China semiconductor stocks post record one-day rise as State Council signals market support - 디지털투데이",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaVJGMnZ5M0xhSjNuX3YwLXZPZ1pfZm9MWjkwYkg1d1JsNjBhdmlSSGk0MWdNby1FR2JoWHRERmJmQ0JneHRGakxUaVdYbUVzY3k1d2tKRUJrd3lFQkRsa3ZJZEtsVTlubm41MU5sc2NQN1o3eldHbmllZURDZEpnVE5jWXhtT1I0clJYZnhJeHh1VEtZQ2dZbml4aTJ4cFRidTBUa1h1Q0JhOGx5NV9ycHhBSG5DeXgxRzcxaFFBR0RLZkI2N1pLNTU4ZWZLUnpubTdV?oc=5",
-   "date": "Fri, 27 Nov 2026 21:50:59 GMT",
-   "vu_le": "2026-11-28T15:10:36.137413+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Polymarket Invite Code TIMES | $25 Bonus for NFL, NCAAF, NBA & more (Nov. 28) - El Paso Times",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlk3S2tDMlBRMDQ3ZUFkT1dTUXdwM1NneDJNbGZJZ1Nyek1QVnZDSV9la3Eycmg2WGdNWTc4TG5tRHpQSVlIOHNuRkI0WW93LXZPTGlLSUcwZHA2bEdua0I1S08xY2ZsTkZGcktwbVpaWmlhLUlkSlpycGJUN2JJQTAtbkhlSHBwOEpQMDlQRTF4SWRycTZrWlR6dlFpel9fRmxseFN3U3VmYkh3aGN1a1l4RWNINGIw?oc=5",
-   "date": "Sat, 28 Nov 2026 14:29:00 GMT",
-   "vu_le": "2026-11-28T15:10:36.137413+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "actualites CAC40 8501TPIOPENS (30M8S) - Turbo | DE000FG3KQ22 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc1ZyYXpZNXUyY3NuS3c2NEpyUTg0RUc5YWVlcVhLWnl2REtrN2VEWTZQUWdnT3pjMU92NjJueWhRNW5IbUhDd0R3dkRVb2U4dl9Vc0ZSd01Xcmlnbl9QNWlIQ0JhMzFabkN3ZWxGcENjOHBTMXRXT1hkd0JVV0pVMTRqbUxSOTVsZGp6R3ItamFJUjFiMERMLVd5N3pLNTl1NTYtdmdHeklmQkdUSVVXWjZnVWlDYldR?oc=5",
-   "date": "Sat, 28 Nov 2026 14:00:54 GMT",
-   "vu_le": "2026-11-28T15:00:35.410711+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
-   "date": "Sat, 28 Nov 2026 11:26:24 GMT",
-   "vu_le": "2026-11-28T15:00:35.410711+00:00"
   }
  ],
  "erreurs": []

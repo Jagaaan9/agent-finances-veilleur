@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54084.07 EUR, jour -0.34 %, mois -22.31 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54116.51 EUR, jour -0.28 %, mois -22.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,8 +287,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Cours, actualités, cotation et historique des capital-actions BETAPRO 3X NASDAQ-100 DAILY LEV (TQQQ.NE) - Yahoo Finance France
+- [Chine et Asie] DPC Dash - Domino's Pizza China Wins Sixth Seven-Star Award, Underscoring Its Quality Control Advantage and Sustainable Operating Efficiency as It Expands - Morningstar
+- [Chine et Asie] China Spurs Biggest Stock Gain Since 2024 on Rare Midday Vow - Livemint
+- [Petites valeurs en croissance] Jyoti Structures FY26 profit surges 56.5% on strong execution - scanx.trade
 - [Marchés mondiaux] Options Show Skepticism in World’s Best Stock Market This Month - Bloomberg.com
 - [Marchés mondiaux] Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail
 - [Marchés mondiaux] Can the Nasdaq and S&P 500 Recover in December? Here's What History Suggests - Coinpaper
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Big Caring Group Bhd (5358.KL) latest stock news and headlines - Yahoo Finance UK
 - [Défense, énergie, matières premières] Renk Climbs 2.5% as Rheinmetall's Capital Markets Day Lifts Defence Stocks, Brokers Trim Targets - ad-hoc-news.de
 - [Marchés mondiaux] US Stocks Rise Nov. 27 - JournalArta
-- [Intelligence artificielle] AI Chip Stocks Swung Wildly—While Warren Buffett’s Apple Climbed 26% - Yahoo Finance
-- [Crypto] XRP price at Nov 28, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Graphique interactif du cours des capital-actions M3-Brigade Acquisition Vi Corp. (MBVIU) - Yahoo Finance France
-- [Marchés mondiaux] Analysts Flag Caution Signals Behind Weekly Wall Street Rally - Dosya Haber
