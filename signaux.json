@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T20:50:35.434725+00:00",
+ "mis_a_jour": "2026-11-29T21:00:52.549173+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55053.52,
+   "prix": 54880.35,
    "devise": "EUR",
-   "jour_pct": 1.44,
-   "mois_pct": -20.91,
-   "volume": 119.25823759,
+   "jour_pct": 1.12,
+   "mois_pct": -21.16,
+   "volume": 119.42653439,
    "volume_relatif": 0.58,
    "capitalisation": null,
    "per": null,
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.2,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic stock ended its first full week at $91.88 - NeoTeo",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNVk2MXAyVDlsQzVnbng0ekVIMGtPV3RheXI2elRGRE83TmVKcUxqNzVzOFY3bUQ2d08zZ3lxLU9XNmhrQjF0ZTRiMmtBTFoxc2toeVNDX1FQTEZqaTF0Mk5naFJDVVZWaGRtcDFmeXNsVEtqVlZ1REJtODRfME5KWQ?oc=5",
+   "date": "Sun, 29 Nov 2026 20:56:47 GMT",
+   "vu_le": "2026-11-29T21:00:52.549173+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Expensify a fait son entrée en bourse à 27 dollars l'action ; elle se négocie désormais 94 % moins cher. - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOVVhXVndSMUVCMFg4eGQ3MTNITXdHenFiclB3czNaT1VydE9mdGFTZnFXSkVsOERBTDZkYUZLYU1rR2c2em5ienU5ZHZoVmRDa3VKbEZ4N3NyakVHTk9kU2JIUUJOVWJfWURTcVBpaVlTWkRSc19HMzhPTzVBZ2stXzRhZkVkNHJMZW94NkIyam54R3R1OEsyYTdoLTFYU3lFaDJMV1lVaVA1VFZydVNxa3M0b3dnY1RBM0tuOXNEbVBVWnV0MEd5RkVEVTN5eVRBc2ktS2NXTExuajdLSWNZemdxWURvNC1kblI1b2dpYjZmV3F5OWVfV21LTUVSN1lvamkyb2xVR0xTZE5VUG5OeG5qeC1ZSjVQUE9OeXNKUUUzQQ?oc=5",
+   "date": "Sun, 29 Nov 2026 16:15:34 GMT",
+   "vu_le": "2026-11-29T21:00:52.549173+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Australian shares to open higher following Wall St's post-Thanksgiving rally - Capital Brief",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObVFNVXhTeHhRNDJUUDQ1U29NY3dIbzhjX2xNN3BSeVdiNWdFVzVaQUJROTZwVUNNN1A0OS1KUlp0U0NXQXlpSTNaZThxa2w4aEp3YTZVMWtEeU9yZGxWN0doNFM4NXB1SFpsNzJPU1VVWmhRVE10ZTI4ZUVxMUJld2lXWUNrbl9aQVB0NlA2ZDBBc01zNWduUUl6U0RQcTNRLWlJSWVZckl2LWs0TWRKRGhrSk8wMlBlVkZrUzg1RWc4TmxXZjNsNEczMk5YdHhzR2FnWWtnVXlDajktYjc1WGVySGZsZw?oc=5",
+   "date": "Sun, 29 Nov 2026 20:56:00 GMT",
+   "vu_le": "2026-11-29T21:00:52.549173+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites CAC40 8000FLO0527B (F854B) - Certificat | FRBNPP12KH80 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY0JCRTd6TW1wdUo3LUNOd1NPYjA0TlV4TDlsd3B1eXdMSzd5YUhKZlVYVDh3NjhkeWlSRmdFeElkcDhKSGNrVmpLVTdqNUtSeUZXV3NnRnF1aURXTng1Q0FmdzhGN2dScWRzY1MyYjByRG5ySlFpWnBYRFRPZjNSV2liVzVWM2FPRGpmYjdfcnZyMlU1Z0FjaTZVZ1lmMkhmZjBOQ3lHcFAyckthSlRKdG9yYVdCNmxv?oc=5",
+   "date": "Sun, 29 Nov 2026 20:28:52 GMT",
+   "vu_le": "2026-11-29T21:00:52.549173+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le coup de pouce de Christine Lagarde à la France - Le Temps",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWU0LWRlaTU3MDdpVDN2MWtYMXlNekREU29HalFrWHZsc1JNSk1yQm8yWFBjU3JuUWdzUEVTN0JYWGE4YWpFNzQxVzZIa2lQUFhSNWpGeHpfTXpVNlV1N3Z6bnJFYlF6S3Fidldkd3c0M3pMM2R1MkJNOENsMjVZeGhCV1F4bl9yRmVkekVnUlBfem8?oc=5",
+   "date": "Sun, 29 Nov 2026 20:51:18 GMT",
+   "vu_le": "2026-11-29T21:00:52.549173+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Khanna Says He Will Press Huang On AI Chips - iHeart",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMXdpOWdiTzBlNUhrRlQ5UFprMkdWSnZXUzlWOEFDR244cTZBREQydnVMeUZXaHB5VnM0Z1VEMm9aZ3dGb3A3NzNGVXR1UjJ6U2dsYktRNmRfeFRoY0hsSmdFYzJLcDF2MEswMUw5eUU4QWJGMEVTNVBmX0ZBS2tJd3E5eU5uUWswVnQ1MmtpONIBlwFBVV95cUxOWEtFSUQ4aXZ4cEZBdGVFU1NPbnlob3RSdTd4MGE5RHRpcFRwZUVwb0RZRlVtOGZzTEQwTTNqMTlTenI0UHlaa2loNEJMSDIxaUVyaGRaYnBtQ3UybHRTb0NwWW8wdktrdjBOQ0hOczBxNmh2c3VJSkRDMzJRRTJKb011U1ZjamNpYkZMV29qVGcwMVRINXR3?oc=5",
+   "date": "Sun, 29 Nov 2026 20:27:02 GMT",
+   "vu_le": "2026-11-29T21:00:52.549173+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "JP-KBLH@EP2611A (28921.HK) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lakJrYURwQ2lYd1ByQnBBdks3UVRBMS05MDlqeDlLSWZkc1pXRjVZd0lSUldQVnEwZ1hVUGFoSjYzSnNaRldFeGNJRldfcTNzWTRiT1RYN3l4Z1hUbnc?oc=5",
+   "date": "Sun, 29 Nov 2026 10:39:35 GMT",
+   "vu_le": "2026-11-29T21:00:52.549173+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic IPO prompts San Francisco real estate agents to rethink traditional home-selling calendar - The Business Journals",
@@ -6405,55 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdlB0enZoY2QzanIyb0Vub0Q0MXhMNjdGZldUbkRZZTdGb3V3cDBxMkt5aW9MbkFibDBaejlZR1RNcWlVeHdSUlZUMXluR2VPaGtYQ1c2cHBSWV9qMXRyZ1NDTFJ1OG1WX3ltc0lrSElfSVdNajg1WkJmajFyYUJxcGR0OGhhR0diSi14VGlUTzFqQ2NzVkc0dkRySU4xckFYVUlBRUlERnljaTBXcld1MjdycXY?oc=5",
    "date": "Sun, 29 Nov 2026 09:00:00 GMT",
    "vu_le": "2026-11-29T09:20:36.821487+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdzNTMnREcEFwaXUtMnFvUkljNzlqYkIwUkRZN2FrN0ZfcDZMZTctNzNYdFV4V2VBR2JKR1p3SS1vTXplRGVpcGVNWEN1UDQtY290Smd2bHlLUUtXM21lTHFhZVBvazZJY21WM05QNVZUdEdqS0tmSDJpeGZtem84UGc2clFDTzhVNE0yQVRLWHotZU83Q3A5aHlDRkpmdVlZOXZCOVM2Z1VSMEZQMkFrczFzRUFTSGgweUlBRmp0Qmk0M2gwempSNjVkS3A?oc=5",
-   "date": "Sat, 28 Nov 2026 18:00:02 GMT",
-   "vu_le": "2026-11-29T09:20:36.821487+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Golden Cross Resources Inc (ZML0.MU) latest stock news and headlines - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jVWlNMnpnQU9zV0dNbW9UdE1aanZXNkFkMGUyUzI1QWJDNllTQmtueVlXenVlbXRMekNtdWYzN3VHUEg5RkJONGl6NkFLemt2dzlEWnNiYWxrVFJq?oc=5",
-   "date": "Sun, 29 Nov 2026 06:45:52 GMT",
-   "vu_le": "2026-11-29T09:20:36.821487+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto market strength may ease near-term risk context for XRP as investors monitor major coin moves - Traders Union",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVS03cU5rTnR2NUN0SnlFLVNFMmZldWsxX2V2SWoyTHp0cjRLMlVxLXB1VDFueXp5aVFhUDJ1QjJpV2FGMURSdkpBSWR0MmR3d1BLQ1hHWXZHUWJOREZ5N0phSzhfVS1jTWhyQ2I4akl0Y1Y0M0NYYzdjVXNpRE4tcjloRnQyMFNEcU5UWE4tQ1pJUkNO?oc=5",
-   "date": "Sun, 29 Nov 2026 09:07:21 GMT",
-   "vu_le": "2026-11-29T09:20:36.821487+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Asia's weekly TOP10 crypto news: Japan's FSA Proposes Identifying Responsible Parties, South Korea's Financial Services Commission Seeks Mandatory and Top10 News - Substack",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51R0ljbzdpci0xSV9HVVVtRXB4QkFqWkZJNloyczFHNU5SaWE3N19lR2JmQXlNYUN5TGVlbFd3Y0c4d1llMnZEdGZkbW50V3hOalI3TUNVdGRtWEk1ZDhCVXRiX1N0aFZvUEtLakJySmYzVE1qRlZJ?oc=5",
-   "date": "Sun, 29 Nov 2026 09:12:26 GMT",
-   "vu_le": "2026-11-29T09:20:36.821487+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Selloff Blamed on Rumored AI Encryption Break, but No Proof Emerges - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FNVZqb2REUG5EWHdLZ1NyeGRVYzdJVzVwNUI3elF6N0ROdWt1Mk56NTcwQVhVdk1WM2NzN2Z1SWsyRFctNHhwa1Rid1ZwNDgxYnZtaWZGejYxcE50eWpEQ3B6UkF1eUx3U0dBZndIbjhFVjRsU0E?oc=5",
-   "date": "Sun, 29 Nov 2026 08:55:00 GMT",
-   "vu_le": "2026-11-29T09:20:36.821487+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Freedom Capital's Jay Woods Says S&P 500 Rally Is a Countertrend Bounce, Sees Retest of 7,000-7,100 - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kYXRYNEpfUlRLTDkwR1YtTzFMOHo2WjV3OU1pZ2dxdnhXbmpGenVzcWZhYjU4VjZhR3hFcnRiZEkwZ0pPWjRnMnh0YnBDTlhzWUZHX0dRMElNRThFdEFWRnotVnZvT014WHdkalprdzA5bnotQ1E?oc=5",
-   "date": "Sun, 29 Nov 2026 08:35:00 GMT",
-   "vu_le": "2026-11-29T09:10:34.910562+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "South Korea's Stock Slump Leaves Just Four 'Emperor Stocks' Above 1 Million Won; SK Hynix's Grip on 1 Million Won Line Slips - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zcmthcHJ1bHJ1aFNZWFNkMThTeWVqc3RvU0dFMS00a1ZkSEl0Q2lERTI0WkJnMUFmbVdsRUh6OW8zZzhGVDQtYS1nWFVwUVF2enFfTEtpMkxFLTlUUEVZTVktU1Z4QUluWVpQRmVzRjRtYzRueHc?oc=5",
-   "date": "Sun, 29 Nov 2026 07:25:00 GMT",
-   "vu_le": "2026-11-29T09:10:34.910562+00:00"
   }
  ],
  "erreurs": []

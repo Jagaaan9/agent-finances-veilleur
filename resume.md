@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 55053.52 EUR, jour 1.44 %, mois -20.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54880.35 EUR, jour 1.12 %, mois -21.16 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,16 +286,16 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour 0.26 %, mois -1.95 %, prix 19.1 USD, capi 338593252758, PER 4.6, volume x0.77 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,13 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic stock ended its first full week at $91.88 - NeoTeo
+- [Anthropic (FR)] Expensify a fait son entrée en bourse à 27 dollars l'action ; elle se négocie désormais 94 % moins cher. - FourWeekMBA
+- [Marchés mondiaux] Australian shares to open higher following Wall St's post-Thanksgiving rally - Capital Brief
+- [Bourse de Paris et Europe] actualites CAC40 8000FLO0527B (F854B) - Certificat | FRBNPP12KH80 - Cotation EURONEXT ACCESS PARIS - Bourse Direct
+- [Banques centrales et taux] Le coup de pouce de Christine Lagarde à la France - Le Temps
+- [Intelligence artificielle] Khanna Says He Will Press Huang On AI Chips - iHeart
+- [Petites valeurs en croissance] JP-KBLH@EP2611A (28921.HK) latest stock news and headlines - Yahoo Finance UK
 - [Anthropic] Anthropic IPO prompts San Francisco real estate agents to rethink traditional home-selling calendar - The Business Journals
 - [Intelligence artificielle] Khanna Says He Will Press Huang On AI Chips - 720 the voice
 - [Anthropic] Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk - TIKR.com
@@ -453,10 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Anthropic’s Run Rate Is “Plausibly Approaching $1T” by 2027’s End, per Leopold Aschenbrenner. The Stock Just Reclaimed Its IPO Price - TIKR.com
 - [Défense, énergie, matières premières] Kioxia Holdings And 2 Japanese Growth Stocks To Watch - Yahoo Finance
 - [Crypto] Hyperliquid expands market offerings with HIP-3 initiative - Crypto Briefing
-- [Anthropic] Ethereum and Bitcoin prices may rise post-Anthr... - Pluang
-- [Intelligence artificielle] Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings - NBC News
-- [Rachats et fusions] Imperial Brands Takeover Talk: Two Suitors, One Deadline, and No Offer on the Table - ad-hoc-news.de
-- [Résultats d'entreprises] Should Earnings Beat Require Action From Constellation Energy Stock Investors? - Simply Wall St
-- [Pays émergents] Emerging economies set to drive over half of global GDP by 2034; India among biggest gainers: Report - The Times of India
-- [Défense, énergie, matières premières] 3 Overlooked Dividend Stocks Behind America’s Restaurants and Grocery Stores - 24/7 Wall St.
-- [Anthropic (FR)] L'introduction en bourse de Doximity a permis de vendre des actions à 26 $ ; 1 000 $ valent maintenant 1 140 $. - FourWeekMBA
