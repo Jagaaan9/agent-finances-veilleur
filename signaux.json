@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T21:20:34.945532+00:00",
+ "mis_a_jour": "2026-11-29T21:30:35.077451+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54735.64,
+   "prix": 54546.3,
    "devise": "EUR",
-   "jour_pct": 0.86,
-   "mois_pct": -21.37,
-   "volume": 121.55103101,
+   "jour_pct": 0.51,
+   "mois_pct": -21.64,
+   "volume": 122.93697359,
    "volume_relatif": 0.59,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3407,6 +3393,20 @@
     "mois_pct": -12.26,
     "volume": 692191,
     "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Bitcoin : Michael Saylor veut encore acheter malgré 13,2 milliards de dollars de pertes latentes - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YaUx3cHJrLUhVN3o4aDBUaXd5clA5UlJFYktfX295YzNqTGZYVUtZdDBBMEtLZkswZ3dBQW41ZUpWYXJUNWJmZUFYSUQ3V3IwTXBUdDlTZ3Y3UERCZzY2X2VrX1lpS29HNGhyQQ?oc=5",
+   "date": "Sun, 29 Nov 2026 20:30:00 GMT",
+   "vu_le": "2026-11-29T21:30:35.077451+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "ASX set to rise as Wall Street and mining stocks rally - Sharecafe",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMldkYnBqdWszVVZJekUwZGlOa19WZHBHazNfdnU1VVlnRnFuU0x0QUU1N3E0eGoyWFdOVkpjbTVmVG55aGVUTkVhcld4bko5cHBONkxwX3BDQ215M1ZOUVNkdzUtc2xjT1pESkNobFFaOGJsTFZHLS1xWlhDbE85WndGNXFCNFlaV1lsbWRUYXpFZnExZGp5dVBvNA?oc=5",
+   "date": "Sun, 29 Nov 2026 21:22:20 GMT",
+   "vu_le": "2026-11-29T21:30:35.077451+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites NVDA SHROPENH (O5V9H) - Certificat | DE000GN804K2 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUFGXzNoVXYzbkhaeC0tanJocGc3Q2hWS3FZeG9HZWZVWEtZWW1EdUNWLWhnbTRrQlF4czRCbWJUdTFSOWstRkNmMERQR2psNW42NVRqNVlSYm8tV29ZRDBFVmJtSGxaTExmZHdwVmNmX2NlN212UXo4SFhla1BXckNpaHhtY2t2RjVnRjNpN3RZcGFsN2pLQUNqd3k4UXhVTC1nTmQzelBDcFh6TjRGSDBR?oc=5",
+   "date": "Sun, 29 Nov 2026 20:26:52 GMT",
+   "vu_le": "2026-11-29T21:30:35.077451+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites BESI 155BOC0327B (ETW5B) - Certificat | NLBNPNL3UOZ4 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd0kzSFI3Y0l2dXpkOTdkb0pvUFROZkxMaVdhbnZOcHd0elJVdURRNUotRkJaTkJEeWg0ZC1KOWVwdGhWSFZId0hFS0YtSWdMcF9OM0dyZVpxdDVVNkFzZ2hDTUFydHIxZXdkMlpKMk9LREV1MkJsYTZmRTBudkV0UlYxb3E2RzM0b1RjejBxVjZ6ZzhXeDJoUkRJRjV6c3JlRG5VM2RmcHNJNS1ESHVMSUw2aWlvdw?oc=5",
+   "date": "Sun, 29 Nov 2026 20:16:51 GMT",
+   "vu_le": "2026-11-29T21:30:35.077451+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites SCHND x LEV H (O6C1H) - Certificat | DE000GN858K8 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPY3ZEc0xESFE0TmhMSkkzTVNlaldJT0RlUGZBQV83TUF6cjV3cC1lRXFOX25abHRmQU5SdkhUaFZxcXRscDlBencwamp1aS1KaXNud2RaRWRVQmFSaldMVmMzazJnWEw1My1CRFBKUXlEcWg2cEtsT2x0TFc1ZEdkYmd2M2lxNEJ6bTJLQzk3UVNqNDVmSjk5clhma0F2cU9mTHFIaHhBVVBOQmcwREY0c3d3?oc=5",
+   "date": "Sun, 29 Nov 2026 19:53:48 GMT",
+   "vu_le": "2026-11-29T21:30:35.077451+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Khanna Says He Will Press Huang On AI Chips - FOX Sports Radio",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaUlhRzhTa1A5N0RUdjB1Mi03NHhsNHRJclNzWGZkdmNaM3Q0THBGMExpcTlndllNcjlEZDRMeTA2WTNSNURkT1dQYjFzcFBBLUFoR1ZhNWozcnoxeFJRN3FDQWx6OXZDQkpvRGkzbHU4d2pjZlBQRmZEWXNJc2l1TldnUktRTU9Fbm9oVWgtU3dXbllNc3l5WkN5LWg0QQ?oc=5",
+   "date": "Sun, 29 Nov 2026 20:16:00 GMT",
+   "vu_le": "2026-11-29T21:30:35.077451+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "DEEP Screens Small Caps the Way Buyout Firms Screen Takeover Targets. The Fund Has Less Than $30 Million in Assets - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQa1hfMGpDczNBLURvN2NvYVBGZXNCbFBzYXVzWkFZaFZLeER0bVlCLXJ5RnZEZTFPdDBsWkN0RHlXT0g4RzJfUlJDVnZHZFQwaWdNWkR1a0p2X3JtU2VKNmZ6azk2OVhVQy1wZVVPSEtONFBkRVl4c2JfNXpJcUdyTkRVbWdodi02Ty1sRXd2bDBrcnJHTWlwam53Mm5QSVBwWWZaTXVKclRmRzhOMWJEWjJXZ1JuZHFHNFBnS2tiX05JWjA1Yk9RZnd4ZHFyZDdpSlVoWk1IdU1mdm9fNUg4QW9BQlpUcXNKaVRUX2pVLXdpUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 21:03:00 GMT",
+   "vu_le": "2026-11-29T21:30:35.077451+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "CDW Just Raised Its Dividend 8%. This Overlooked Tech Stock Deserves a Closer Look - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVjB1X1VHU25MZzdPMkpvemRjWkdad1NBRmZzN0V1UHU1X2licHl1aGFHNHZzckdMM0lkSUlRWUVRT1haLTVkZ0Uwei1UMDNMM0g2MEZxZ09Mb3BtWFJROURnSmJ1bmk3Q0ZJNW91Rm9YX2ZVSHB3NDVYT3JmM0FjZktqRGg4UjJNMWlzNHlBOGRBYTc3MlBZNnltV1FMVFlwSURXemQ2eEpCSnVJYmdyQXZ4NkQzVF9WVXZkMGUzaEU1UQ?oc=5",
+   "date": "Sun, 29 Nov 2026 21:17:00 GMT",
+   "vu_le": "2026-11-29T21:30:35.077451+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "How High Could Shiba Inu (SHIB) Go in the Next Bull Market? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQckY4QkFCRndXNlU4ZGhKQlBQanlKdTZrOExoMW5SM3NlUFJiRTl4QXJFUld1QU5JRGRlNlQtcHVaOTlyekZ4eFpycUp0bHd1cFJ2VXpQSXNtNG5yQWd3MDVHZkZaRnVoNHd0a28xWGswdzFVcEpMS3RsdTVzY0pMQl9mS2s2RGYtSEZBNkFhalduYmV6X3hjZDhZUlIyWnZUcXBYRzZuUnJtRGxBQnU1YWRfVU9iZw?oc=5",
+   "date": "Sun, 29 Nov 2026 21:23:00 GMT",
+   "vu_le": "2026-11-29T21:30:35.077451+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "US Chip Stocks Gaining From Semiconductor Onshoring And China Light Supply Chains - Simply Wall St",
@@ -6391,69 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpeklXZFFBNlAxb0RENGFSOHNYaXlNQmNZYnRKdTBSRWxpSUJ2MGFwbXUtZE1uUkc2OFRRaWZRblhNamtZeWJHc3Y0SVpWYXQxaFBUYnFMV1ltVW5WZlFldVIwVTg3UVlBNUZWMlp0SS0zTkNPbllFdQ?oc=5",
    "date": "Sun, 29 Nov 2026 09:43:09 GMT",
    "vu_le": "2026-11-29T09:50:38.577575+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Avalanche (AVAX) Aligns With Broader Crypto Risk-Off Sentiment - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QeTd2Yzk3M0N3dXduandZVXQxRG13ZmNocm1SUGw0ZWVsOVVNRnBIcU4zZWpSYS1HbHB0eW9lVTNlcS1abU05NG5QU3pWM3RSUzFHR2pINDFuQlJ6OFFkdzZxeXlobHZNd2xNRTRzanY?oc=5",
-   "date": "Sun, 29 Nov 2026 09:04:30 GMT",
-   "vu_le": "2026-11-29T09:50:38.577575+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: Anthropic and SpaceX shares will grow 63% and 87% by December 2027! - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWW1uTHdDLTFJVmU2Y2NRWjdWZ3pBTEdCSnlhRVFmdDlWbTZFZWtXUG5BbTh5OHduNUV2MjZOYW5nZERKRjkxOENpYkNtYnNxUTV4S1I2Qjl6OC13ZFhMQjNheXdIUkU4QlloOFlLeWt0RE9ELXgtQW9JMXIzaFhVeHFfRkpPN0hjVnA2TnU4NDBOQQ?oc=5",
-   "date": "Sun, 29 Nov 2026 08:37:00 GMT",
-   "vu_le": "2026-11-29T09:40:40.342232+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Une 32e édition de la Bourse aux armes à Lausanne - Radio Lac",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZXpPT1IxQWtoaVlmTW5LbzdjZmx1OGRZLThrakpfckR2VUNHdEVpWHJHUktrd1pZWU1oUGlIWmVLWGlaZzFYUlBlRFRJR3R4YTNEN0NrRVFKM2R1a1U3Y3NhdkpvYjl1bGwxcmdLaXNtN3JFQlNJenR4TjdMMUxWR25oY0F4MzE5Zmg4VXJhYjZWUkh3QWc?oc=5",
-   "date": "Sun, 29 Nov 2026 09:31:01 GMT",
-   "vu_le": "2026-11-29T09:40:40.342232+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "CoreWeave (CRWV) Now Faces Tighter US Rules On AI Chip Access - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTBtX0EwS3habWlXLUx0RzBubThCbWswanM4U0FEU2xTV2ZOeFZnd0MxN0NuX01oUW5ZUFBPME1jWGYyZVNvazJCTkNyYkdOSzA0S3ROMXhmR05RVnUxNi1wYXcwcm1XTk0xanQwWDF4LWZsaVBsYktFZ0NhMU1GdW9XUkI0SzBmNTRpblBLUGRZQ0lhSUF6SkFNQ2Y?oc=5",
-   "date": "Sun, 29 Nov 2026 09:06:31 GMT",
-   "vu_le": "2026-11-29T09:40:40.342232+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Everpure Stock Earnings Beat Has The Bull Case Changed? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ2NyRi1VTTZKaE8xM3IxSk9SV2pVOUtteE1OV1FYdEllMnlCeGlncFlTLXZGS2dlWjhLS1doWVB6MmwtUG1iQ0Rkd0JIMmpMTEtHeVdadVJhdi1sZmhtTlVMN1U4bXV2TUItWFdxdlVUUTM4V19jeHNZQ1h4RFV1MjctQ3NxMnFKM2hSa3dILS1wc1M3UWltOUxsZ1RZOVJMMVlxc2ItMjlkc2hIZm1Ra2FNQ1VpcGPSAbcBQVVfeXFMT0NjckYtVU02SmhPMTNyMUpPUldqVTlLbXhNTldRWHRJZTJ5QnhpZ3BZUy12RktnZVo4S0tXaFlQejJsLVBtYkNEZHdCSDJqTExLR3lXWnVSYXYtbGZobU5VTDdVOG11dk1CLVhXcXZVVFEzOFdfY3hzWUNYeERVdTI3LUNzcTJxSjNoUmt3SC0tcHNTN1FpbTlMbGdUWTlSTDFZcXNiLTI5ZHNoSGZtUWthTUNVaXBj?oc=5",
-   "date": "Sun, 29 Nov 2026 08:09:15 GMT",
-   "vu_le": "2026-11-29T09:40:40.342232+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Advanced Energy Industries posts 50% revenue jump to $696 million on chip and data center demand - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYm50Sm9Ea1JPWWZQd3RrREU0aEVaQlF6aWoxLUU4LTM4ZDI4b2Q5QmdRVnBSUlZBTTh3UExHSHZzNVVObUF2SC1LWHdodTNHdFlrSjJpZmxBdEx2d2NtN1FBemlXOGNYdzBlbV9ReTBFX0l2QlNPcU1FVC1BZWZ6NksyYU1uVVk2?oc=5",
-   "date": "Sun, 29 Nov 2026 09:27:24 GMT",
-   "vu_le": "2026-11-29T09:40:40.342232+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100 - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTRQZEVBYzJNekhNS2NEYThtTnBoNEJCcWRZTS1SSFVXYnVfNjdpNndfd2xrWklfM2JvakdWTUdQNjdWaVFDaHl3bEo5WnpwUWZZQWlwdUpfUTZqbUR4R1hHdDhhLVowZU5IYnllc3ZkVTBHcDhGbzg0SERudlh6TVlNc3JPb2FjdkNjNFo1SmkzMFZHcmk0d1A5OERwMlFFeVhrQ1RuSVJVMmd1U3E1Z0toZWN6RWE2c1NkeU9ZejM5cGhJV0pxSg?oc=5",
-   "date": "Sat, 28 Nov 2026 21:43:22 GMT",
-   "vu_le": "2026-11-29T09:40:40.342232+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Foreign investors, crude oil, RBI policy likely to drive market this week - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRF9tRDJjNE9ZalhTcWZOaUQ1UEZrTUkwRXRsYTNnTEtNQmp4SkhhaVFPYTBqRG1GQTFiQU1UOEltcXJYSEMtdS1pakdFVkNTN2czRTlJLVpTYnItczNMSVd5VXJuVkZfUTduUDBBdDJlWjN0U1lfN3BWUUxJZFVfYnFubl84YjRoZ3ptSHRnUWtVLTZ3bTlzQ1B1Z3lIXzJ4ZHl5dmxmTjA0Wm5lSW1DMVRoNVE5bUZxZ3pVWGc0cm1sS0dJcUxEdXQ3cTdNQ2R6cXRIbdIB2gFBVV95cUxNMHNJdEQ1VXVISU5sUTkyUW1lZUNtZTFKa2hTZzRhNm9PNUdrRVdEcVh5QkpCd1dSaEk0TGs0QWllZUxuYWwtSDlTY3BQaU1sX01YTFREdjR5OHFfSi1zbk9oOXNNVUZoMFV2WXdGdjJDQ3pzYldhQTNNR2pwYnN6Zmc4M2pYaDAwY3RNaC0xbHk5cGgwR3gwd0VqYkFyeVV3bnB2Rl9YNHhwa2JrcWpCTjRSRUNlS0lUYnhRRFZuNVRwQjNDUGpaal8tOVY4bE82MDg5OGlPSVdrZw?oc=5",
-   "date": "Sun, 29 Nov 2026 09:22:53 GMT",
-   "vu_le": "2026-11-29T09:40:40.342232+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Analysis: Is Confidence Still Struggling to Return? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM1BTa1pfVXVrQ0M2c3lvUHVVZWtSdW1BZWNlOWt0VUZIakVDRWY1cUU5NXdpclVOT0RTdkh3MjZ1Q01LN280V0RxdzJiTFhPSTlBanZ6RmIwdmluam5KdnZEbEVobS1OMEFiN0huM3A1VGtYZFQ4RTA4WlpVV0NKb2doQWI3cnBPYmx4cE94U0VYaHk2YzdrRmFJdWJKYU1YNkHSAa4BQVVfeXFMTkFLNzJxUjNXWmxTaXFtX1RvTm9lNlFrNkx6R0xvYlVqR3g5cmNySWhId21TUDZodG9ENGh6TFBsT3Z5dnpnXzRRYkdaQmxnemVJZG0wZWE2eVU1LVlOUktpX3V4WE94cjJrVlY4aUJvYjgzNHhNcTAzWllpc3FENTJaajJyM0g5Y0ppdHRMdTZWa0ZiLUpENUZCNmJVTV9KS2Q5WGFFUnlFb1Q0UGVn?oc=5",
-   "date": "Sun, 29 Nov 2026 09:33:00 GMT",
-   "vu_le": "2026-11-29T09:40:40.342232+00:00"
   }
  ],
  "erreurs": []
