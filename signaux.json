@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T02:00:35.814997+00:00",
+ "mis_a_jour": "2026-11-29T02:10:35.675984+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54145.75,
+   "prix": 54272.77,
    "devise": "EUR",
-   "jour_pct": -0.23,
-   "mois_pct": -22.22,
-   "volume": 1.26209677,
+   "jour_pct": 0.0,
+   "mois_pct": -22.03,
+   "volume": 1.312693,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "As Anthropic Raises $81 Billion In IPO, Rev. Al Sharpton Wants To Ensure AI Economic Inclusion - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYmZyRHN4OGd2MXRVQnh6cVFwOFdaTzU0aG5PdXhzY1k3bVJQT0NGbTVQYkhJb08zUW5IRXgtSnhSUTBGdVFJYkM3ZEdxcnUzNlRDZ2N5SkR6b3BMT0dZLVA5am4xMjFOUmVaYlhvbjIxSFlxZkNFVlkwQTZCcTdFek1JcFBVd0hVTWx3OUlpc28wd2Zac2x6OC0xNi01TmFQdEJLbHpwZzlIX2g3aGVpZWlTNU41YjExWlZyaERrc2FWQ2RhVWJyTUx1bEFYQWJiTDdUTU1OYk1ndEQxRVE?oc=5",
+   "date": "Sat, 28 Nov 2026 23:44:20 GMT",
+   "vu_le": "2026-11-29T02:10:35.675984+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "AI Stocks Fuel Wall Street Rally, S&P 500 Ends Week 5.6% Higher - BusinessToday Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPQ21sa0FZYkY3a2hhVHdEZGY4RU8tdU5EWGV3SG1CZjVONVdIUXQxTnpjZDdRQXpPaVpCcGZXcjYzMUF1RUQyOWdtWHFnSTFuRTd3ZnpkN3RscVFQV3FSODUtN1hFeDZ5Mk1GTThPdHpPQnRFcW1HR2E1TnBrYUctSVVhT2FWVTUySXdhNDVIai0zZ1paQVRoalhGRFpOZTFGbmxNdnhUcmJ6VFFLOTdpbE95R3ZUZFBBWmxaYllsdXhBWXlWaVNoNGZsclhsSkoxTVRRTVM1N2hHS09PVXFyZDluU3BGSFdVdWRhbTBfVGxlSUd2UHFtVEowTmFzNy1uLUJBOTNGUTkxcm1rQU1sbldDREZXbE96aGJENTRka212OTEwVy1acWJoMHd4T3NLVEEw?oc=5",
+   "date": "Sun, 29 Nov 2026 02:00:00 GMT",
+   "vu_le": "2026-11-29T02:10:35.675984+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hang Seng Jumps 2.1% On Friday To Cap Weekly Gain - BusinessToday Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRF9TVmRPdEJyTnJGVXM4NC1UeFd5eGYybGhreTZxMDFNSU93eG1JeVJWV2dhVzU3OXhJbFBZZ1FBMkVYRFM2ZEJIUjRCYnROOG80dUxhczRqblZ0WkNtdERqdGh2U084eVhEV2Y3QngwYnd3ZGtKTHJ3OGpPRGljYlNVQjMwTTZMZmlXeWxvdzZ6d3JSNFVLTw?oc=5",
+   "date": "Sun, 29 Nov 2026 01:45:00 GMT",
+   "vu_le": "2026-11-29T02:10:35.675984+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "(FE33E8.MI) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XNnpSelRpbG8xc3htdHVFV054VndyVk1GcDlyQWZ5MjctYmloZ3FuaWZOUGtkdzNDRTFnSUI1RnRkTnlLX25lenBxMlBVUmYzeDRaemNKeTlCbWpCWjFn?oc=5",
+   "date": "Sat, 28 Nov 2026 22:47:07 GMT",
+   "vu_le": "2026-11-29T02:10:35.675984+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Dynacons Systems & Solutions Ltd is Rated Sell - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaFVKSkpMRUp3LU0wQVlleWd4ZU5WU0ZQWjl5cTI4TzJBbVgyd3JKZ0xkMXZKcHAyOUpodFJldVotY0V0WDFheGJ4VENQOHRkNFF5MXI5WC0ybDY2YXd0eWRZOFRvTHpCR1VZNmdLSlhQUVREWXRyVXkzOTRSeE1lTVNuczI0XzJ4YnhwU05DNk1OMHJmVmtGcmFsUXVLeEpGeUxxMmU4bjZtZw?oc=5",
+   "date": "Sat, 28 Nov 2026 22:31:39 GMT",
+   "vu_le": "2026-11-29T02:10:35.675984+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 28, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOHFRMnc2aUtEVHJVS25Xc3hwZzIxWkJCdTRTOFQ5aW0wOE5ZRXhSR3RxLTJVd1Vac2d1MjI1WEp1RVV1X21KMUtJQW9rMFhrTUtWVk05b0lYZE9fN01wWmI0blpMZXBYQkZzdnpmWTMxMG0yT2dwS0ZSdXo1MjdHRHlCVWV5MThNeEctMFZQbXA3TG9IR1NzQ1BfcEl5NGxLeXYyVFgzUTBWczFJMHpN?oc=5",
+   "date": "Sun, 29 Nov 2026 02:04:03 GMT",
+   "vu_le": "2026-11-29T02:10:35.675984+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 28, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTJLUFJ2Mjd4eEJtazRrVFVwLURneUxpZDM1Y1NoVVRkbDVEVng5UWRJTzA0V3BGZGc4N1R4ZlY1V0h4UHdiWHpsLW1mYzl4aU9tNUI3Z0MzcGhvYVZYT1RrMl9Ia0V4amtvMEhyeVduMDlaUWZTWnZtUEVvb29PQ1BBSDFLazY4enh2OEp5eUVEcHNZX0pJME0zdFB0TnhnMmJreC05dkN1QjVnbC1B?oc=5",
+   "date": "Sun, 29 Nov 2026 02:04:01 GMT",
+   "vu_le": "2026-11-29T02:10:35.675984+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin slips back below $60,000 ahead of the Dec. 4 US jobs report - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYmRtNS12MGdQd1R1VnBCN2YzaGZSdzY3X0pNMnJmbFVmREFRNkg1M25PcklmRXFGemg5R2lVXzBsd3M1UTU5TW5KcGVieDRDWE5LS2VZWEUxajR1QWdwTTNjcU5FREtMQUpvSFAwVVZKeUlxc3RCV09vNmwxTjNsMUVTcmotWldOWXpRbFpmeW5zSmd4YkE?oc=5",
+   "date": "Sat, 28 Nov 2026 21:01:59 GMT",
+   "vu_le": "2026-11-29T02:10:35.675984+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Acheteurs à creux : Nvidia et Anthropic — qu’ont-ils vendu ? - Invezz",
@@ -6398,62 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZWNiQUVZR3FRZUFmNjlVYWdReVpLbjE3dUlPZng2QnlLZEVDUnFJRnZVdkxacnk5dnF2RERmRnpCVlVNcXJHLVFqS0RFc1o5eE50S0ZGNmJ5QzZMY0M0Mm8tYjJRV2IydGpsTkFMeTZ2c1VaTWJwY3dIakNobmZncEktenJSQ0J1bnBqWl9hdnU4ZHlXMGlyOFZFR2FBTmNST1lPWmVYYnhLR2ZOaTFtUndLY2ttOGlEbm8yT1NYeWdHLUcxYjJickhkQmI?oc=5",
    "date": "Sat, 28 Nov 2026 15:27:00 GMT",
    "vu_le": "2026-11-28T15:40:36.265148+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Thanksgiving Leftovers? Wall Street Feasts On A 500-Point Dow Rally, Nasdaq Locks AI-Dip Buying - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb3VXbXlZTzBLMmlRNExtU2tZcF9DNk5vWXZGZlpnUkRHOXRXXzJBZnBwMDhyb1ZhVG41RmJOVV9Ed2ItRDJaR1pYMm11aDhJTWptU211LXJQemV6bTlxMHhseHU0dFZWd2gweFA4dG01dTNEWndsNWwzY3RaZ0loTWYtb1Z2QUdfRDF3cTlsbkdwSE1sV2J5a2wxMHRpRXdmWTJfZjhQeUFVZnBtZ2ZhWjZuYzY0Yk8xX3VxUmNLNWVLTU95X21RQVZtenBLdzlYZ2gzRtIB3AFBVV95cUxNMktmbkc4bVVsZ2l5anBKV003cVZBZjBmd3REdWxXNVFJSWZnTnpzUHF1b2VCdzkxQ01jUUMzTWdEdzZFRVV1R2ZOanN3c3g1WENNX0xIZ29ycnNGV0MzUGlrWVllS1RKeEJTalNldXNabkRERlpBWTAyWWs4RmwwN2lOUVVFTnU0T0llTTExOVN6YXdoS3NDWUh6TlM2cWlZVUpfQVNXRi1LM3FhTlNCMnF1MndGSDhWR0hOSmItVmt2Yk5pRDB2Sjl1M25hVnlVTU9IcHc1UUwwMUNH?oc=5",
-   "date": "Fri, 27 Nov 2026 18:11:09 GMT",
-   "vu_le": "2026-11-28T15:30:35.241221+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "+0,58% pour le CAC 40, OPA, IA... Le journal de la Bourse du vendredi 27 novembre 2026 - MoneyVox",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONGNTZDBrZk9qYl94cE91NVhkbG1GMFBHeFZ4a1ppYmRFWmxKOEx6UnZCWTNCSl9sYmVBOXdOdmhueC1NMUs0U2pDT1FlWnFLRWRlS3B4ekpubnBuMmtJVUFiblJTVTIzZHJrOGU3TENkV3k5emEwSXRJT3pGelhJeTIyUHVQUjZ2S2F1blBCZlFZUnhQT2MwNTlZU1BWakJZdVpWaHBJdl9TV2E5THN1bzRLRlI3TDlqanZOZzktQTBtc1kxMDA0?oc=5",
-   "date": "Fri, 27 Nov 2026 17:48:36 GMT",
-   "vu_le": "2026-11-28T15:30:35.241221+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01QXBrSTFmMWRDV3pZTWNNeVhndE5ReFFsS0lYUGN1ak5saEIyRk1YYm9fdWppTy03UW9ROF9MdlIwU3paSzdxaFplblN3ZnRN?oc=5",
-   "date": "Sat, 28 Nov 2026 11:54:59 GMT",
-   "vu_le": "2026-11-28T15:30:35.241221+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "VALNEVA Cours Action VLA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FTHkyZWhJRkFQRVVIM3R0WlhkRWR4YVZjbVp3RHFHVTZHYVJna2sxUFd2aldYR1ZlMGFibW8xRjlWbmxzeVQ1TUdLN2hONGRSaEE?oc=5",
-   "date": "Sat, 28 Nov 2026 09:42:50 GMT",
-   "vu_le": "2026-11-28T15:30:35.241221+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Puig to Acquire 75% of Parfums de Marly, Initio in €1.2 Billion Deal - Modaes",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTUxNlYzMW9yaFNyZjBkNExicmxVRUswOHBsN0hmNmVKMDNzVWhWT2t6YlRxOGkzMW0zUDBZZS11Wjh2TFU5OFJBMGZNd2VvdTk4RjZDcWppXzJTYkU2Ym5YZHhYaEtzNnJoaHRNSVNiUXp5dnh5bXZYU2w1ZDltYk02TERHRmlBcnUxc3l0ckZUcFJBbTF5VW5MSlJsdw?oc=5",
-   "date": "Fri, 27 Nov 2026 16:40:00 GMT",
-   "vu_le": "2026-11-28T15:30:35.241221+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Elia raises 2026 net income guidance across all divisions - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0ZPUDN3MHZpa3BSOHNlWWlKZXh2LXg1Y0VoSUtBbjQ2TWdQSnBuVmFFQ3dBLUJjSWtxUkg5UXB0SGo2OFRfdDJfdUFYUkdmNm5DMzFBRXVCbWV1LVlrSnlWekdiRkQ1TkVuOFpHZW5Xa01qZjRSWDBBZmVoZ1ZDeFE3cWdCS1NBWHZnWkk1a24zQ3pyVWFldjVGYy11UTNXVUhnSmpCdlJUNTl3cVNhbnZCX2hHMXlkVnhv?oc=5",
-   "date": "Fri, 27 Nov 2026 15:37:08 GMT",
-   "vu_le": "2026-11-28T15:30:35.241221+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India markets regulator considering platform for trading pre-IPO shares - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZFlEaUhickZwaDlUMWVJTjI0X3JBdTRhNmwyUTl5LWZOcUN0ZFo3VnZQYl9KRUFEcWRQTjVqSG1KMllFdGRwLUFCM095QVg4MjVHU2QzX3A3cWFaZC1jOWJ1aGFNS2Jrb3BFUGVTWENMT1BPajJGMm1YNG5kNnRIUXdaNzVqRjZaeWJrRzI1dTM0WjJFVkV2SHRwUUI2MXRWeU5lQkNHZG1wWHBQN2JtTzF5MXRER3pGdm9PZg?oc=5",
-   "date": "Sat, 28 Nov 2026 15:22:08 GMT",
-   "vu_le": "2026-11-28T15:30:35.241221+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 French Dividend Stocks Built For Defensive Income - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcXkwWlM3RmMwcUplTnh2cDFyNFFHX0VHcW1xLVFSZ0NMcFhKMVNaVENwdEFmSzhsZU1aMXlqTC1MMVlRaXBWWVdLS216YmtseWlKWFNtc1lfSWhhSXA2UXB3TEF5Qk95eHBoQlpHSi1TSjRTSzREeWs1S3dIekx5VnhkREZPZWIzbFVoVTZmMGhyNV9waVRfRmlSRQ?oc=5",
-   "date": "Sat, 28 Nov 2026 15:09:58 GMT",
-   "vu_le": "2026-11-28T15:30:35.241221+00:00"
   }
  ],
  "erreurs": []
