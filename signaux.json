@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T08:40:35.300287+00:00",
+ "mis_a_jour": "2026-11-29T08:50:35.490304+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53751.31,
+   "prix": 53738.2,
    "devise": "EUR",
-   "jour_pct": -0.96,
-   "mois_pct": -22.78,
-   "volume": 34.72824965,
-   "volume_relatif": 0.17,
+   "jour_pct": -0.98,
+   "mois_pct": -22.8,
+   "volume": 36.60008434,
+   "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.2,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China's Zhihu Opens Content API to DeepSeek, Pursuing Equity Stake and Data Supply in Tandem - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43M19UTlhWYUNab3hhLS1MNFJLY05lcmgwX21EX1JISVRxMXFaNHdEQUM3dnl1N0pDVWRTdGp2ZXR2Nnl1MnFSQWNTek9OOElKbnd3TE5rM1ZabUZrOEJVTGRvSVlZWlhzTmRLTUZiY0RRMDItZnc?oc=5",
+   "date": "Sat, 28 Nov 2026 17:05:00 GMT",
+   "vu_le": "2026-11-29T08:50:35.490304+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Jabil Inc. (JBL) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zN0FkT08tazhHdkhXdVZVdllKN2t1UmZ0dnlvUGdQWWs4LXhpX0ZzeUpOXzlPN01PNFI4QklNeHVEejZEa3RoX04za3lJTVRY?oc=5",
+   "date": "Sat, 28 Nov 2026 17:11:50 GMT",
+   "vu_le": "2026-11-29T08:50:35.490304+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Precigen: An Undervalued Path Dependency Argument (NASDAQ:PGEN) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2NHV1oyd21YT1A2VGtub2tZNjJtSXFhMnRWbV9UTUZ0VjdjdkdocHZOb3gtTFhlcWN5TW5EWGJDQ0hlXzJmWWY4azUzLWg4T01SQWJiWDZybTBUM0FXNmxPV0pQNDVDX1U1emxHemNLMHBaNkptaDhVQjJ0aDBzV21vVUVRTUQ3bkZtVVZqcGk2YWlwRWxxaUczb2VQM191RXlpZGhPUkQzUm85?oc=5",
+   "date": "Sat, 28 Nov 2026 11:21:59 GMT",
+   "vu_le": "2026-11-29T08:50:35.490304+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why Is Palantir Technologies (PLTR) Signing A Defense Software Deal In Poland? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGUyd3NpWk9QdzBwcHdEYkxQWEtsUi1qSFNrNzVxZkx1cXg5d0hVTWlfR05mQjF5M3FJSEdORUQ1QkZBcndCZ2h3RkxrMXlSYlBtSnpjbDEwWnFYNy1jdExmQjduWEFxbTNoakFKVTAyVmItUEtteWtUNS1jVDJWenJMSEdZZXdOQmxwXzRoeTk3QnZuUThVN0JheVZYVWFfQ0hIYUUxQk9FSVhDT1ppbUVxRUtXSkdPdFh0ZjBFTkk5SVkyY3kxXzN5NjJ3VURTM1ZSQXA1XzUzX0hD0gHcAUFVX3lxTE9EZTJ3c2laT1B3MHBwd0RiTFBYS2xSLWpIU2s3NXFmTHVxeDl3SFVNaV9HTmZCMXkzcUlIR05FRDVCRkFyd0JnaHdGTGsxeVJiUG1KemNsMTBacVg3LWN0TGZCN25YQXFtM2hqQUpVMDJWYi1QS215a1Q1LWNUMlZ6ckxIR1lld05CbHBfNGh5OTdCdm5ROFU3QmF5VlhVYV9DSEhhRTFCT0VJWENPWmltRXFFS1dKR090WHRmMEVOSTlJWTJjeTFfM3k2MndVRFMzVlJBcDVfNTNfSEM?oc=5",
+   "date": "Sat, 28 Nov 2026 11:10:25 GMT",
+   "vu_le": "2026-11-29T08:50:35.490304+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin, Ethereum And Solana Face Bearish Outlooks - Cointribune",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdHVyNGt6UEdwZFdUNlNxdVBLMmhtU01xcDhYUHRKWkdYZjkyNHE5NjFWTVFWNlVkaGVRSTljcmRhd1BGMUV4NTUzbVhmWmdGY3dNZXJsUjVMZEQ0M2M2bFdtd1BocmNWQ0NSYkpOX09CblVyWTdpOVl5UGhtZW9RWFVqbVlEWXFW?oc=5",
+   "date": "Sun, 29 Nov 2026 08:35:00 GMT",
+   "vu_le": "2026-11-29T08:50:35.490304+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Musk affirme que Google souhaite louer davantage de capacité de calcul à SpaceX - TradingView",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNkhNcFdfa2k5UDBUN29rVGNfWXlWYWFaSUtOdUlJWnNESVlUdFVqeTdvSXVlZTFtejN5YndKU0ZqLU1XcV9UWk1aN1FablFnQ3duYnRZV3MxR3otYVBJTHdTbU9CVE5jb3puSlNmUWZMSHNhelZZYlROSVVXbWNXaU83c1NRZVpXNlV1NUdqT2FpaXB2LUVSSERFNllKajhRamxPTjJHS3M?oc=5",
    "date": "Sat, 28 Nov 2026 19:58:27 GMT",
    "vu_le": "2026-11-28T20:10:35.349089+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Best Crypto to Buy With $1,000 After Bitcoin’s Worst Month Since 2022 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU1M2c1NSWDNNblVQRjJSTWlLLTQ0eHVoYmZDM1hjblJVeE9GNkd3RWRxM09hSFZnOGJxbF8yLXVtdDFLYUs2YzlCN3dyQjVUSFlleXlfdmtoVlNwUHpGS19oZERmT2NhM0FVZEtjRGtrMDlFMklIZzlQc3oyMFdNRzl0VTE5ei1GdWZpdGlFNlZXODBDTGFmb0NXNlN2Z25jeHBDNU9nYUJJNVFOeXpqTU8yeW51ZVIyRTNDb0xrUmlVdDA?oc=5",
-   "date": "Sat, 28 Nov 2026 20:05:00 GMT",
-   "vu_le": "2026-11-28T20:10:35.349089+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Nov 28, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd3NIcXVRZUV5aFJLck5LYjZNaDlISkU2MkJ4WUtDYTQ0Y29uZGhZUzVXMDgwZXhvNnUtMXpEb2psME9HSWFLYWJraHQtY0tHQ3VzSnd4cUlIckpQazRtQURvTUVYSURNMWR5ZGpnOTB2ajdxZl9Ncjl6MXJ3U3FQd28wcTBXVTU0M3JURjAza2hGR184R2ZxSmFjbGFseGJqalJNdHQ3OXFBckFseWc?oc=5",
-   "date": "Sat, 28 Nov 2026 17:05:43 GMT",
-   "vu_le": "2026-11-28T20:10:35.349089+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin, Ethereum and Solana Face Grim Year-End Prediction Market Odds - Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aUDYzWDZGdWJJYlV4a0NOU2hubmM4eVQyenV3OTk2QVZndFloa0h0RVpvanRHdGVqcUE5YWotZEdNMDBJWjZPbUtpTjMyeXowUXJCZzBXa1pFZ3M?oc=5",
-   "date": "Sat, 28 Nov 2026 19:21:07 GMT",
-   "vu_le": "2026-11-28T20:10:35.349089+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's Best Customers Spend 20 Times More Than the Rest. That's Why I'm Buying the Stock. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjV5WkRzR0kwVTkyWlhaM2plMFZqU2ZVMzVOdTk1MVpCU05rX2pGQlJpVEVkZmszbEJFYzFsclVCZWNpT0poVmpfRFJvSmFMQjdDT1U0RXhnUmFpLWRoNVlEYU4tcHYzbFFXNzVTRjBWVlBmV2k4Tm1qRkwwUS1iVHE3UzZ0V0N1UmZkelhSWWNXZEpBV0pScTJxUzkxRUk?oc=5",
-   "date": "Sat, 28 Nov 2026 00:29:00 GMT",
-   "vu_le": "2026-11-28T20:00:36.535420+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "SemiAnalysis’s Dylan Patel Thinks Anthropic Could “Beat the $300 Billion” Run Rate by 2027’s End. Here’s What That’s Worth - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOVAxNnZkLUlWZmV5OUNNUEdkb0I2NW9kQXdDNTFDdGVKVmNqbDYzY00zcjF5dUVQbE04SjR0RmowMjBRUmVNVVVOS3l4QUtnLWFIS1Y0R2JnMWxPVUYySGRKR0N1Y2YxVFFJT1pPUTJyNEpKTlhUX1JxaTVNTzlwRWRuajZOQWJ1VFU0OFh2WWdpbl95dlFvUmJmUWdITDBOenQxWDBTWlc5RGp5bnhLSC1GcnRCQUNaLUwwLTNUUTBDaU5VVUwyVVpXU2drSkN6SUtQekNhYzRQLXc?oc=5",
-   "date": "Sat, 28 Nov 2026 18:56:48 GMT",
-   "vu_le": "2026-11-28T20:00:36.535420+00:00"
   }
  ],
  "erreurs": []
