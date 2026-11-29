@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T03:40:36.283947+00:00",
+ "mis_a_jour": "2026-11-29T03:50:36.074835+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54167.12,
+   "prix": 54167.01,
    "devise": "EUR",
    "jour_pct": -0.19,
    "mois_pct": -22.19,
-   "volume": 7.55107957,
+   "volume": 7.55874111,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "MICROSOFT Cours Action MSFT, Cotation Bourse NASDAQ - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qVl8taWpqb3ZoZnNzWmJTVDE0c08zY2JqSGh3VFJnekVaSzg2Mm8xWThrTDBCWHFDY2cyN3o3V3hoWFU5OWVFOGFmOEN6TjQ?oc=5",
+   "date": "Sun, 29 Nov 2026 02:34:49 GMT",
+   "vu_le": "2026-11-29T03:50:36.074835+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "RKLB Stock’s 2-Week Rally Is On The Line — But Cathie Wood’s ARK Is Loading Up As Wall Street Sees 55% Upside - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSXNQamVMUFlpd1Jqb28wLWVPYzRTVklzYVlZY3JEVG1HWl91bXlfSUthVWpneDlWUmczd0g0RGtXVVkzV2ZWWjNhZVAyQXdrU2lxV3VwaUpHUmhiWW1SdzBMZEVCeG9tc3ZPdU9VRlFiZ2c2Skp4dEhZTV9HM2lBXzhkeG5WWlNPU0p0QWVjUmRyWjF0bEtZdUx1TmVhQWlGV083THBjdFc1NmJiZnZpamY4aFNJUGlpVV81cQ?oc=5",
+   "date": "Sat, 28 Nov 2026 14:23:29 GMT",
+   "vu_le": "2026-11-29T03:50:36.074835+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "AMG GW&K Small Cap Core Fund Q3 2026 Commentary (GWETX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVE42aVoxOEZJVUh1U29zR213bnZvdUtTaGt4N01TcF82blViQXFYMXdqRkZIRWRfeXJvbDQwLVp6TW9ZRVVrdEVtRmVkem1fSnFuUXBiM2YyelNCTnAyS0dEektseGVYTmdPaVpTYWZDbzhTRm0wcGlQZFdPNVZtN1JGR3pIaEwySWFKMks3YnA1T0gtMUt3?oc=5",
+   "date": "Sun, 29 Nov 2026 01:25:00 GMT",
+   "vu_le": "2026-11-29T03:50:36.074835+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Honeywell Aerospace Inc. (HONA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1halBycnBVRVVOazU2R1lsdkFOT3hvNFAzalFtREwxamVfUExxUkp4ZVlWMGtNeWF4SW5uUGNBUlM3WU9EcF9jYVRvbURROS15cXc?oc=5",
+   "date": "Sat, 28 Nov 2026 18:22:40 GMT",
+   "vu_le": "2026-11-29T03:50:36.074835+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Gavin Baker Got “Much Better Versions” of His Claude Code Builds From Grok Bot. Warning for Anthropic - TIKR.com",
@@ -6425,34 +6453,6 @@
    "titre": "Organigram Shareholders to Vote on Aurora Deal - Wisevoter",
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWEdpdkszRUk2SXFwT2J2Vk05ZjZFd2FxWkI4TWdRYW56UDFfYTFEeFl1clY2OWFSRlA3a3hKZ0JRbjc4VDFHWVJJRFROaTRnSXNBZGpBMjYtM0hzVmIza2FmZEdlZlFhQnVkY3lnQlkzZEdETVdCblZhREZkUVI4LUtRNGZQODZFY2VCWmwxUTJUb0t1N09kaHl6NVNsb1daZE1v?oc=5",
    "date": "Fri, 27 Nov 2026 23:58:11 GMT",
-   "vu_le": "2026-11-28T16:40:40.006421+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNaTBVeFFIRDV4OXRMd09qSXBjSkJKVC1SaG9PSGYwaDlBN3Y0cDhZNkcyNGF2dWsxNHliS0xVb3FYdWRhbTFxdy1wV0FyQi1wQlZ5Qll2emF4OEljRHctb1lXcGZvZklza1N2eThpS3R4eXJWWTBEejZwc1RrRW5mZWhTcVhkT2FBUUZaLVJlZjV0T3U0em1ob2cwdVpwS2lnYngwQ00xWnlEZHhxT3hjYXQwUjZ5amR0ck9xWEJqYjFqQ3Q2ZnYwZTNWLVUyMU5hTl9vQlhmNjVhTklrTjdCaTdHOC1iOXpkN2stZ0JlYS1Jd3BKaHluV2wyZjRHX1Npd1M0?oc=5",
-   "date": "Sat, 28 Nov 2026 16:10:59 GMT",
-   "vu_le": "2026-11-28T16:40:40.006421+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "GE vs. NOC: Which Aerospace & Defense Stock Should You Invest in Now? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLTlVLXppV1p3am9KYm4waXpYa1pnRHV1U1djZzBPWU1sN3M2aEkwY2p2dkZvRDVRbzdkcm8wS1hqREEtQzMzcEY0UGZyZy05NGNDMzFqTTZxYUltLTJrdHFlOFBZbmk1aXNReXJINFo0eXIwSjlYWHhRdHhNZVZkbTZaMGZabVBuZVk5MnVPODBTcWl1SURMdHR6NXdpSHo2N3NVS0hKNF8yeUd3VWJLNmgzZHl6SUh4bFB2SnQyeVFhV2tmbDVJNUxYUWxHZ1ZXdUFxXzloXzQ2c2hqcDB0WVZR?oc=5",
-   "date": "Fri, 27 Nov 2026 17:06:08 GMT",
-   "vu_le": "2026-11-28T16:40:40.006421+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "HawkEye 360, Inc. (HAWK) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIOGpPbnBETU1jSTNDX0xSOWs0VkU2SUZzTWJKSk0wQzRpVmptRDBBdThzTkhFN0JJS3phNXdNdEZrUm4tNWZOTnZ1MWoxeEVyX1E?oc=5",
-   "date": "Sat, 28 Nov 2026 06:49:59 GMT",
-   "vu_le": "2026-11-28T16:40:40.006421+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 AI Penny Stocks To Watch With Up To 92% Earnings Growth - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjBzbndRdlBjWUtlVVh4TjhWNi1FVWIwVElYVGY4aGFxcnY4M0Z5Nl9aMzJtd0g5b2F4V1gtY0JMWkRRRVRPV1praTFiMU9OdDViSlNkQ0wyV3hQQ0t0M1ZFWUIwOG1ad1NSOGV3M2h6aDU4UGZlREItaGpkbTBXTDBUcTg3UUxNMDZlU0dWa0tRZw?oc=5",
-   "date": "Sat, 28 Nov 2026 11:10:24 GMT",
    "vu_le": "2026-11-28T16:40:40.006421+00:00"
   }
  ],
