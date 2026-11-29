@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T18:00:35.447892+00:00",
+ "mis_a_jour": "2026-11-29T18:10:36.718818+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54880.91,
+   "prix": 54863.33,
    "devise": "EUR",
-   "jour_pct": 1.12,
-   "mois_pct": -21.16,
-   "volume": 92.08938287,
-   "volume_relatif": 0.44,
+   "jour_pct": 1.09,
+   "mois_pct": -21.19,
+   "volume": 92.31440805,
+   "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3413,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3421,6 +3407,20 @@
     "mois_pct": -12.14,
     "volume": 447055,
     "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "Report: Emerging Economies to Pass Half of Global Output by 2034 - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtYndZSG9idjZIS0lmU2xXTHBRNHFmRXVwWnBHMEJYVFhJOXRxTFoxb0xjTWV6YzFkUFFQeFktNHdqalliYTFOdVpUMXlIelJHZE1rS2lfb3hNY2VwWlpwZnFmb3ZjY2VmSHNTdzRSS1V3VElNSXc?oc=5",
+   "date": "Sun, 29 Nov 2026 17:55:00 GMT",
+   "vu_le": "2026-11-29T18:10:36.718818+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Mercury Systems, Inc. (MRCY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqN0dkRElDSXI3ekpOeEZSRHJEb1Z1NnFJbmY0MWFLQ1pUTGs2SnpOLUhXLXlRaXJ4eGVvSHhQSXBmNHgtVUdkVURCMHJPQ0FFRUE?oc=5",
+   "date": "Sun, 29 Nov 2026 11:47:34 GMT",
+   "vu_le": "2026-11-29T18:10:36.718818+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Huntington Ingalls Industries, Inc. (HII) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2X1VBUWhNUlo2cV92ZTFBVnEzZ1ZVbjRhOUIzUHphZExjNUdHYkZXT2pmZGlOelNqLU5wTjB6T2ZOWTFoNDFEb1NwU0Q3YnNK?oc=5",
+   "date": "Sun, 29 Nov 2026 10:11:52 GMT",
+   "vu_le": "2026-11-29T18:10:36.718818+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTBxa3k4dDQxYkYyMVJ1N1IwLTZGaEswajdtQzNnS3VSUHFVVzJ0TjdnYVNIckxWQVhNUGlHcGhTVzItVVhldTE1MllLaExDQXhnTVFPVjA5YVFYVEFYZk1pc0xlS2hVYlR3NENuMHNJWFRoMEd0QTJkd2JMYzU2QjFXbEl1YU1FQjM3SEZqSDNxVzI1WGFzNUJkNlhMemc1S1hSSVJQV19PaVRLZGc?oc=5",
+   "date": "Sun, 29 Nov 2026 18:06:24 GMT",
+   "vu_le": "2026-11-29T18:10:36.718818+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Trump’s crypto collapses as billionaire former backer turns on project - The Telegraph",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUgtTUZCTXFndnhGZEEzYmNkVkRINGs1cm5rNUtueVRVWjVpTnBPR3R0Zm95Q3JRYmZ6YlNTalBBN0dMLXYyTlNad1gzcUhCNEozMFBuS1V6MDd1RmN6NFFCb0N1REhrbExsSjlYOGxiNE00aDZIeTkzZnU4YVZ0dldZd3JJczRnYVlSZXFQY1lXYzhCU2UwMXpzMC1lSGtVdmNhYUdURUNicG8?oc=5",
+   "date": "Sun, 29 Nov 2026 17:30:00 GMT",
+   "vu_le": "2026-11-29T18:10:36.718818+00:00"
+  },
   {
    "sujet": "Crypto",
    "titre": "Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally - CryptoRank",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tUnBNX0tlb0dRX2dCTzV3VmZ1ZVlESjJzVXBuLWNyT1ExTjFLdkNhUlc3YzgtX2N0U3JGUkp3U0RTSmxWelYxU3cwb0JiMFBNaEE?oc=5",
    "date": "Sat, 28 Nov 2026 09:02:53 GMT",
    "vu_le": "2026-11-29T06:40:35.090891+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin price hovers near $59k as investor losses fuel bottom debate By Investing.com - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWRrb29QNzhYWmlERWZTTzhfN180X09iU0FHX2tnUV9yYm9KcWh4OEhMUkdET0RoNF9QQkdzYWFiNG9udEVrVWNqbW5VMlBVZDVFc0gwXy01Y084a2RQSzE5QUFlZzMzVy1NdEN6eGhteVJyb294SVJQTklOdnNHMHdQbDA2YzVza0M2eU4yajBBd3F1VFdWb0VtcUtZcFNZaWtPSm4wNXBtYlpIRXZyRkJBSEo5NXdqUjFtTVpQX2JhWmVR?oc=5",
-   "date": "Sun, 29 Nov 2026 06:27:30 GMT",
-   "vu_le": "2026-11-29T06:40:35.090891+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSFJxWWdNN2l1M1IyOXRMNWx2WEFFd2dQbmdwUjBwbWV4bkt0empKS3duQWYyb3V6MUZvYlZ5NUxHVHVFa2JTYkZqYWxyeGdxUnQzVzd0ZEU2bDRLZHRwWWg2ZXBMa3NDcWJ4Vkd1YUV6RGJJWjdtWkh4ZnFmTmNzdElLRmxVQ09wdWJ0Yy1DenBjTXlFWG9MRmlUZVJpQ3ByMlpZMjZDY21ENVJPYWFma1dKdnFPM2R6VUxRb3J3VlAzcGhDMXpQY010dUx3bld6TUlXVjBtdw?oc=5",
-   "date": "Sun, 29 Nov 2026 04:11:16 GMT",
-   "vu_le": "2026-11-29T06:20:35.530479+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Zone euro : la confiance économique tombe à 95,8, son plus bas niveau depuis juin - Challenges TN",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUkybHZkV3UxTzQycFlXY2wzSjJaczhobUhfMktCVHM0d0VtR2psYldFMGpCQkJZdmozUGpvWTMyRTVQcnJfSTdJeWpCaFhXR0x5RVlzR3NaS0cwaWQ4enJjd0tWOEN5dms1WHRZcDVKQjljQXdYeFhNUnIxX21uUWx2d205NFNxQVRzb0lxZl9aQzZPOGdicXh3bHdPS29NSHlIYUNwNEhjQUpmaGhHLTVwWUlwdw?oc=5",
-   "date": "Sat, 28 Nov 2026 11:20:30 GMT",
-   "vu_le": "2026-11-29T06:20:35.530479+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La divergence inter-actifs s’accentue alors que l’or rebondit, que l’Asie se redresse et que les investisseurs se préparent aux décisions de la Fed et de l’OPEP+ - VT Markets",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVDY4WHZjckI4YTlIUU9YX2NTMUJFX2tiT1Y5MGk1QlI0YlpvRmdUY242Uk5JakROT2ZJelBXeDdMWGhuNjNydHc1QTkzUy1ZNVRITWNpaUxFcG9fdndhRHNZVUdwcnVEOGFoRnB1YWdoTHE4c2V2MHdvcjB3Ri1haTZzb0M5WllfQ3g2aC1VTlgzbWpqTTZjVVFGZExQLUdQTWNydmhPaDJIMTJwRkFPWDFiUXZNOS1VRG1BMnNETE52bXoxTGdxcC1oSnRzVnJNQ1lVYXZxbXBBNWJCa3BfZHgwbVIwdW8?oc=5",
-   "date": "Sat, 28 Nov 2026 20:34:33 GMT",
-   "vu_le": "2026-11-29T06:20:35.530479+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Why Alta Equipment Group Stock Surged 46.4% This Week - AOL.ca",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NZWVQTlotbGhBQTlhSXJjQWhod3FGQ3hrTGUydUoydWRqRV9BdnlvS19IMW95RHkzdnpzVFRtc2hiMHVXWnlLU0t4Q3FRNkQ4a3d1VTVKTWZYTE9hM21hUUJpcm8xY2hreUhtdGZMR05aOXlfZGl2azJEWlRQdw?oc=5",
-   "date": "Sat, 28 Nov 2026 20:10:41 GMT",
-   "vu_le": "2026-11-29T06:20:35.530479+00:00"
   }
  ],
  "erreurs": []
