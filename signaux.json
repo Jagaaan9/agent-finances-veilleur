@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T09:40:40.342232+00:00",
+ "mis_a_jour": "2026-11-29T09:50:38.577575+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53641.12,
+   "prix": 53556.01,
    "devise": "EUR",
-   "jour_pct": -1.16,
-   "mois_pct": -22.94,
-   "volume": 40.93715461,
+   "jour_pct": -1.32,
+   "mois_pct": -23.06,
+   "volume": 41.93572453,
    "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3395,20 +3409,6 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Tesla aims for a 30% stock rally by 2027, drive... - Pluang",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWjVsUHRxWHdWTkFVdERqSVhwaTNlaXhkOGVneWV3RHF4TVh2NkZaQVp6MFl3SE1PZzVmWEdVU3MtMjV3MXF6RWVweFF3dUQ3c3NCbUQwdmUxT1dOT2V4NVluZVJjbExJTk9QV1dET1BybXNDeENkOEkxZC1VbUFldHZHRVl3WDBvMEE?oc=5",
+   "date": "Sat, 28 Nov 2026 17:45:45 GMT",
+   "vu_le": "2026-11-29T09:50:38.577575+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese silk to make global mark again in the AI era - China Daily",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jWUlqNHlkN1NrZW9ZaUlwVm9UWFd1ckIwMU94b1E2RlV3VDZ3aXNYY3B5RmZ6dzhQM0picHdkZGpqNTdHNk5jT0pLSE5LbFlIR0RWZHl4UFFfeHEteWpCNzNOOU1ldkxGSWpXMnhwNnUzLV8zcmtwS01NeUlmdw?oc=5",
+   "date": "Sun, 29 Nov 2026 09:22:08 GMT",
+   "vu_le": "2026-11-29T09:50:38.577575+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "5.0 magnitude earthquake causes damage, forces flight to abort landing at Los Angeles International Airport - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVGI1RlVCNTRTV0F1R0RaNDlrVUFKYndYX3VCaEp2SWVFQVFHZkZwblltOVVhVWQ4VFJlb0NEenBUcF9Xb05BNWQyZXF2RmFXaldEZ0UtdkZxUjE3QzF3OG9FV1V4eG5hNXZVSTV1dU5kdE15YU12cDhnd0NpMHN0Mkp6WDF0SlpQanM1N0VqYW5DVndMNGRFaGI2OU11dWRURWtkU05lUWZWTXphbTc0NFlQSVE4NHVWRHAyYXpvWS1wU1l0NWFfZFlHN0ZraHJEbl9lRW5KdTE2WmszcDlaUmVldEdsUHhHZm5iWG1ERnJ6b01jNWZCRXVhX0pqNndFMm1wY0JB?oc=5",
+   "date": "Sun, 29 Nov 2026 07:38:20 GMT",
+   "vu_le": "2026-11-29T09:50:38.577575+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia's Jensen Huang to testify before Senate Banking Committee on AI chip export controls - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHlQYTRXbU10aWxDNnFFMGk1ZlNiV0JDMlNqTFBmd2JWTkVwWWtERE50c1lqRzJndThiY1lKT1VGZWVTel93T0doeTNjUVk3bmxkVU11aXhzOF93YXkyTHZ2N1FMVmcxUTdKMjBIY2hkSTh1dzhmRjhSRGdRYVppcHIzMDB4TUVJ?oc=5",
+   "date": "Sun, 29 Nov 2026 09:39:27 GMT",
+   "vu_le": "2026-11-29T09:50:38.577575+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India is world’s most vibrant capital market after US, says Jefferies - Firstpost",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaTlwSEQ1QXhUbDllQ0FvVEp5SnppZWo5RXB4SjZ4MmNUZFdLQURxaWFJQ0xlZEV6Q280QlBqTjdMMzlGcDhINVhBeDZmUnRTWTNDWnJBcjYzZnBwSGpmLXY1b3pHOW5hOXVaeDNDaGJIYk11R3NIWEFRZU43UzJnVVlxb1BKS2NEZkYyUnRLc2diSk5PZDNackhLUW1MSlF0ZTlGaVBPNWVteWEwYXdqbFhFREpMV2vSAbwBQVVfeXFMUFV0dUt5TGZLZUhtNC1mU3dYbU5lVGU4b0pxYTRWSGRxRGgzM1Jid0N4OHpYM3Q0ZkYxc0pJX2NtTGQ5YTRYUVhHMlp1TWNwZmhMM1g3Nkw1ZG5lQTNPVndPNXJ0R0NGX1ViM0M2enlmeUhIYjY3MzNQYWxXUVVPVkZkeEkxbmJLWllLdktGeV94UVlRcGQzTFhxQjZnOEdoX3lHYko1WUtKUnFVS0pOSTJDc1JITmdNVHFlQ0g?oc=5",
+   "date": "Sun, 29 Nov 2026 09:03:37 GMT",
+   "vu_le": "2026-11-29T09:50:38.577575+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Draganfly Inc. (DPRO.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LLWVnRFNKZWROR19JLVMwR0VVSGhXZ2hjUFlQSXBoNklwTlVZYmg1c1F3ZGJIQkV1TkZZNWVzYzRwazVCOWJaakVQMVByNk1HWTNKdlZn?oc=5",
+   "date": "Sun, 29 Nov 2026 02:39:22 GMT",
+   "vu_le": "2026-11-29T09:50:38.577575+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin falls nearly $800 in one minute as $69 million in longs get liquidated - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpeklXZFFBNlAxb0RENGFSOHNYaXlNQmNZYnRKdTBSRWxpSUJ2MGFwbXUtZE1uUkc2OFRRaWZRblhNamtZeWJHc3Y0SVpWYXQxaFBUYnFMV1ltVW5WZlFldVIwVTg3UVlBNUZWMlp0SS0zTkNPbllFdQ?oc=5",
+   "date": "Sun, 29 Nov 2026 09:43:09 GMT",
+   "vu_le": "2026-11-29T09:50:38.577575+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Avalanche (AVAX) Aligns With Broader Crypto Risk-Off Sentiment - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QeTd2Yzk3M0N3dXduandZVXQxRG13ZmNocm1SUGw0ZWVsOVVNRnBIcU4zZWpSYS1HbHB0eW9lVTNlcS1abU05NG5QU3pWM3RSUzFHR2pINDFuQlJ6OFFkdzZxeXlobHZNd2xNRTRzanY?oc=5",
+   "date": "Sun, 29 Nov 2026 09:04:30 GMT",
+   "vu_le": "2026-11-29T09:50:38.577575+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Prediction: Anthropic and SpaceX shares will grow 63% and 87% by December 2027! - Yahoo Finance UK",
@@ -6398,62 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80ZzFhcDJzY3hkcHVDY2xobFV0NHJpd2loNWNFM2FjZ0U5QlRYOFJmWEtkaDJVUi1wa2x1TVJ0QUxXUVFGY0wtSHBfLTd6VDRvRlhqNEwzRk1iUnpYRi1aSjZyRzdXOU5rTzRtY3ZlRDJ3VDdXc19XZmtib1c2Zw?oc=5",
    "date": "Sat, 28 Nov 2026 19:32:07 GMT",
    "vu_le": "2026-11-28T21:30:35.707381+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "MASK: SEC Form POS AM filed by 3 E Network Technology Group Ltd - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSFJwYXRDRG9TM2pRRnlWWWtCak9Hc1dFOTJ4Rm1SUnhFd213cjB5VVhCbi1rdGNuVkg0ajFNQWVjV2swSVNpUElYbk0wcEdsRGFBdGFjV1lyREZyTUF6OE5TX1BsOFNDaGQtQXZ2cHlfYldVakZTZWxFVERCUHNJcEJRd1hHM3drYmY3WVlJQVU0SFZG?oc=5",
-   "date": "Fri, 27 Nov 2026 21:35:45 GMT",
-   "vu_le": "2026-11-28T21:30:35.707381+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "RBI OETrackX2 s MDAX (AT0000A35RL2.VI) latest stock news and headlines - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PTG4yNkt5UmlIdmZkSEp4RXFETmYwN1Y3c25pTEd5NnpvWWpROW9tUVFQZnhrOW93RVgzN2pHZFZPSmc0Nk9PQzIxZE9fY3FleWp3YVZLNDROazk5Z0swWUdnRVRnb3c?oc=5",
-   "date": "Sat, 28 Nov 2026 17:23:15 GMT",
-   "vu_le": "2026-11-28T21:30:35.707381+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Cerillion And 2 British Undervalued Tech Stocks To Watch - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbjFKQW9BYlJzb3JnOGlQQkJzRTBHc1BFcHNuS1ZRd0NmYnpJTjJmeVZNYTR2eWZiU3Bud09heTlWdDdFMHVuNVBoVUc4eGFPTVhWV2dXTmJwS1A3bC1qWU5hdVhNbWhOWWliTjlMQUV4Sm9PMW9tWGZCb2p1ZDdVMTdLSGJVdXN2OGZuS3VDSld5NENMUWFsYzNhMDc1UQ?oc=5",
-   "date": "Fri, 27 Nov 2026 23:12:23 GMT",
-   "vu_le": "2026-11-28T21:30:35.707381+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd2djTDBxdmh1SWJEMkNaNE9jTTVwdXp1bTlrUy1leXBPcEx4TGJQNnhLQmdMblp1cjdGa19ZdWZ1U1g5MGc3alBvT2czNy1NNE5McnNvSm9Ea3htWDJLQ01ObElMdXhlSzQwaW1SaGpJUHpsNUZUYktETHpXdWl6MTc1LWxXcDhOajhMWEpNdm0teXVCZHpwVGhsU3R1b1hxRm0xT01YNS1STEFDZWtCUGVrRV9hUWFEdkFPWkJpNW1LVEUycm5vZUFKN0FJcnZCOVI5ZGhnaFNkZw?oc=5",
-   "date": "Sat, 28 Nov 2026 15:42:01 GMT",
-   "vu_le": "2026-11-28T21:30:35.707381+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How Much Could 10 Million Shiba Inu (SHIB) Be Worth in 2028? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdW1yd0EzS2dCdDZTNUp6MWFmYi1tVUpHb1dDTmswSEltNEFabEhuT3FYWnZPVk1pb09rdWc3SnRpelMyZVp2WFQtbVRvNXd0Qzlpc0dUMFpyV01kVGxZTGg3QWExalNnN0FpNTJRWlJDUVVMYVZOR3FHVllBc3U1ZURGMFFpMUVUZDlxTHlhbUZzU1Rodml6OFZxSFF3dWZKVVBYaFhEX3hnZk1mQmplcXhEd1Q3RHc?oc=5",
-   "date": "Sat, 28 Nov 2026 21:09:00 GMT",
-   "vu_le": "2026-11-28T21:30:35.707381+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s recovery faces a $12.9 billion liquidity problem as Tether supply continues to shrink - CryptoSlate",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR1FOeTlzY294V3NxMktEZTJ3T3h1S1A0SDdhWER4cW13ZGZUNXlfQW05YTlkN2NyS0RIQUJ5Y2tVSzlfXzQyZVJrZG8tYnREcUpGdlVyZEd6SjJYaVYyM2s3UjJHY1BkZEtPbmQxNldjQmtMNGNnb2E5a3FJTUxTVTlKSmE3ZnJmUU9lWk5wQ0hmTXhRVXBfYU5UdGYxSnJvVm5QQVY0NXc0Z0ZlZXNSY0FYVVVkQjg3U0E?oc=5",
-   "date": "Sat, 28 Nov 2026 20:00:13 GMT",
-   "vu_le": "2026-11-28T21:30:35.707381+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Forget Nvidia? Jefferies Names 5 Other Tech Stocks to Watch After November's Selloff - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNHVLOUxWeWxkNEJhdmJqTkE1YXF3cEEzbXdoZW9GbXRXaGpJU0haZGxGZVFCRGtfM3k0ZUluYUFnSF9rOW1UM3V4Rm5paGhieGN0X1IwSDYwLTQwdUEwX2t2QV9zUWlub05IUlFTWWZyV0I0Wm1jNWgycG5ibVNCeHc5QTVCUm5pbDZzU0lZRC15Tm1Hbmk3Yi1DbHVYQzdKT2pjRHVpY1BmWVltRDVNSA?oc=5",
-   "date": "Sat, 28 Nov 2026 19:27:13 GMT",
-   "vu_le": "2026-11-28T21:20:36.217556+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Prévision bitcoin : novembre en baisse de 23,5 %, le pire mois depuis juin 2022 - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSklfREo5ckRzUWFwaHI0eHdSeDRfLVAzMHpPNVFXRjl1T2ZVNzNTdlpOSXRUbjFwZ3JRYVB3UUJLSDBrQ3MxYmJfTEQycnNqTHk2VzJpZ0RNWVlUMFk5WTB2Uy1FY2RoOVVMT003Zk8xSjItaWFKa0tuajdSdjdHcm0wMHVXdGpK?oc=5",
-   "date": "Sat, 28 Nov 2026 21:18:18 GMT",
-   "vu_le": "2026-11-28T21:20:36.217556+00:00"
   }
  ],
  "erreurs": []
