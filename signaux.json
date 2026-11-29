@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T03:20:34.436631+00:00",
+ "mis_a_jour": "2026-11-29T03:30:40.570766+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54300.08,
+   "prix": 54244.6,
    "devise": "EUR",
-   "jour_pct": 0.05,
-   "mois_pct": -22.0,
-   "volume": 2.38944866,
-   "volume_relatif": 0.01,
+   "jour_pct": -0.05,
+   "mois_pct": -22.08,
+   "volume": 7.54998332,
+   "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3395,6 +3381,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,14 +3413,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Nasdaq Futures Lead Wall Street Rebound After Nvidia’s Blowout Forecast, Anthropic IPO Looms: SLS, NKE, MU In Focus - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUzFpREs4TXpqQkJCZnB6Y1dIUm5QTld3VDZlY2ZpUnB5N1ZFSV9VYUphSmZvSTlWNVhvVUFacmcwaXZ1cWZxR3h6QjZyME5JX0tBeXB5YzdObHYxdGlFWWlJNXZLSEVhbjVqbGV2QmZ1V0pWVmdJb1dxSUpoclNuZGFZcDlRdnN5bWl5VUt5Vy1oRnhYeVBaT3hQandsLUJYQzNlVVNBdlFjb3EteVU4eXRpM29aM1V3Q2l5MUZESWhuQWdGMDVLQjhvUkRtOGRadEhFajZrU05MVDhhYU5SZ01POUdsaExhOVlZWlBUWmRGaGxFMVNSV1FLeXZKWWRxZGdvRmZR?oc=5",
+   "date": "Sat, 28 Nov 2026 12:13:52 GMT",
+   "vu_le": "2026-11-29T03:30:40.570766+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "(P3V2H5.MI) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pWkZRckhYdGhXQ1R4c1J3aHNFaVRUa2g0bkJrd21ieWtDUTRDUmd5cGxvUUVFMzJKQW9oYnduRkJzb1ZCc0N0RVlSZC01UnhWdFNkQnNpSVdINXpjVWJ3?oc=5",
+   "date": "Sun, 29 Nov 2026 01:00:55 GMT",
+   "vu_le": "2026-11-29T03:30:40.570766+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Tecan Group (SWX:TECN) Stock Still Looks Like A Bargain Despite Its 81% Run - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVkVueFY3eGk4c29pVUhmX3N2b0c0N1h2Yy1EakszWmViM01Id3BMazduRDRrdzd3UGNVT3d6c205X3RIcVkzV3VCeHU5QjhRS0xUNS1teVBwVHRqVURMZi1RdnF6eWt5Q0JuRVI0WkJRc0RTNXNXakR3Y01RTHVDRGdDYzZtak1uVV85YXRmeHAxNGtUZVE?oc=5",
+   "date": "Sat, 28 Nov 2026 18:07:41 GMT",
+   "vu_le": "2026-11-29T03:30:40.570766+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Tech stocks rebound after sharp decline; Goldman Sachs turns bullish on emerging markets for 2027! - 富途牛牛",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNGNvai1nRWR6TGxJNnpScjNFbmhkVmRORUF2WmlWdnI5S051WlZrdjFzZ1hWWXR2emg4aHFZMnh2RmhiNFE3c3ZhZnBsSzM0VFdITlZoazlMamZoMG02aGxMU01tTHQwM2E5eUpfNGFkcV9YUlcxd3VEa2FvQVVuUUhDa1F3eV9MdFNieHMwRkpEQVpnN3JjYUIwMWxwTWpjNzM1Zk1HT0NsdEtuZnNr?oc=5",
+   "date": "Sun, 29 Nov 2026 03:23:45 GMT",
+   "vu_le": "2026-11-29T03:30:40.570766+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Saab AB (publ) (SAAB-B.ST) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Qc253bVRQWGVxU2NBN1MtRnQ2aHhSOWRYSW5TTUJOWjJ0N0RZWTFWNmRFcG1SaXMwU3o1N0VIMkdIU2J3V2hHaF85MUdvRlhwSHVlSWlybzg?oc=5",
+   "date": "Sat, 28 Nov 2026 10:04:18 GMT",
+   "vu_le": "2026-11-29T03:30:40.570766+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin slips below its June lows as the Crypto Fear & Greed Index hits 9 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb2pLeG4xa2dSbEdFM1NwRDdrN0V6QlVFazRxVVJyeHYwOVdkNTNBaENMMEVDbTZzOTVGc0MzVExaY3Q0WlprRm1oNDFmSHlsdmdNZkw2aThlOFhQQ1lVNGVHQ0VfeTk2WGg5TDE0d004cWwtS3J5RmZyUTJVRUVQVkRWRE5XZE91anN1YVh5ZVlmRS1vRnhCTlV6VS1MQ2F0SDNEdzhRTU5CLWNsZ0hPZ1BmMFdsTWxxWHpWLVFUby1udjZkUDhLWklHVml4NlRPZkE?oc=5",
+   "date": "Sun, 29 Nov 2026 02:34:00 GMT",
+   "vu_le": "2026-11-29T03:30:40.570766+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Groww Says Anthropic's IPO Drew Over 1 Lakh Users In Hours, And That's Changed Its Plans - NDTV Profit",
@@ -6412,49 +6454,10 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLUNxWF9rYzZta0hFNTRDU1htdHAzcnpQbldFTXlmT2RURlFJbU40d1Rrb3pMb25oLTJ0OFUyMEduMjlHMXNQS21FeUlDMzl1VjFXLUhkV0dQOUFvbEZ2VGRBZWhuX2JaZGVCdkkwMVJnMDh5UUdrNm1CSm9jYm9oa2k0N1lUMGptNFFqY01PWDI1S3h2MkwtS1huUEJub2VWd3c?oc=5",
    "date": "Sat, 28 Nov 2026 08:21:44 GMT",
    "vu_le": "2026-11-28T16:20:35.408307+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "State Street SPDR S&P Aerospace & Defense ETF (XAR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBSNjJfX2VVUFdkQmxucXVSS3hSVlBmM3M3WGxpbXN3Zi1PNGlHWG43N3NVWEpsREhBekQ1bm9RZ3p4aEFHUlE1SnZCSzBjYVJV?oc=5",
-   "date": "Fri, 27 Nov 2026 20:16:37 GMT",
-   "vu_le": "2026-11-28T16:20:35.408307+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 28, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcHJwb3d1a3NpQWMwRUhwVHBnMUZyZTduSmZnYng0dW5rWGozZmIyZzZQenpzUktOU3pEUDFUWVZuVjRMWnhpZmRsbDUzX2tGOTJNX2diQ1Y3aGdWNkd3T3NDOWlTaDJQNXpXXzFKSXZuYTN2NE9tSTgzZzNGMFZLSnhjOXo5b0hFRU9lSnZISVA0YlMwQ1BEQVJNTHVFZ19qTGh6b2o5bXR5ZVNlQVY4?oc=5",
-   "date": "Sat, 28 Nov 2026 16:17:33 GMT",
-   "vu_le": "2026-11-28T16:20:35.408307+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 28, 2026 at 9am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTDR2dXpZNlRHUmRhQlZDNzBhMC1DUFdfWl9FWGltRkFDOHYxSE8zVVRhNGxMVXdXci1LcWJLYmx0Yk90eGJRaWx1M1NyMlBPZnlmeWV6a3liQzRQeGp1LVlvTUxkZl9TajhXSVlJU0lrMi1rbDNpQkdhWW04VzN1VEtoY2tVVmc0bDlhSFFReDY0SUJXNFJFYUE5QnFyTk1fS0FHZnowZVB3NElXbUE?oc=5",
-   "date": "Sat, 28 Nov 2026 13:03:43 GMT",
-   "vu_le": "2026-11-28T16:20:35.408307+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "actualites CAC40 8948TPIOPENS (1B59S) - Turbo | DE000SQ7X9C5 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeHJFenVxZTNueDY0QnZILTBkTUFZNWdMWTYyVDUxYkN4REcxbVQ0MXNWcnoyekpzbEFQM1R6alFlVGFOcENQbThzYmlpZGV6eG9zbElNSHhPWjR0Q2N5VkUzOW11bE92Q2ZRNUNzSGZmdHBIZW83T1JXNTh0cm9SdXVOa2s1UV9Zai1uaVh2THQyTm53cmFsczY2T2RobzhqMmYtVHhzTFdUZUQydkxGZURRVDRScm9J?oc=5",
-   "date": "Sat, 28 Nov 2026 14:41:02 GMT",
-   "vu_le": "2026-11-28T16:10:34.706362+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
-   "date": "Sat, 28 Nov 2026 08:21:59 GMT",
-   "vu_le": "2026-11-28T16:10:34.706362+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar profite de l'appétit pour les actions américaines - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS29QZEpPZlFfVjhNTFNrc251VDRvWnBES25UbHBrQUdxSGRldFZEZkw3eVNTVldyMnZaaVZQZ1dBR3VjX296RUZtcVFBNmt0Q05IWnlQNG1WeVNyYkpKMm45R1A0MVR4cl8tX0k1elZwQ0JVdlZydkt5OXFYa2tlaFFlR1ctQTNFTFM2RnFFUFFNRFRFcmVyOGd5dHR5dTcxenBPdkJxWVR1RG5GY1VubElVbE1zVGhySWhJNQ?oc=5",
-   "date": "Fri, 27 Nov 2026 19:34:21 GMT",
-   "vu_le": "2026-11-28T16:10:34.706362+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+ ]
 }
