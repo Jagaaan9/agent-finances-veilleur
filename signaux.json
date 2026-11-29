@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T15:20:36.436104+00:00",
+ "mis_a_jour": "2026-11-29T15:30:36.309967+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54775.95,
+   "prix": 54782.49,
    "devise": "EUR",
-   "jour_pct": 0.93,
-   "mois_pct": -21.31,
-   "volume": 79.37905759,
-   "volume_relatif": 0.38,
+   "jour_pct": 0.94,
+   "mois_pct": -21.3,
+   "volume": 80.99860258,
+   "volume_relatif": 0.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Should Earnings Beat Require Action From Constellation Energy Stock Investors? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNUtKbHhsczVnUUVMNk9sN1MyQ21sV0daR1RGSjNXcUswcmpsYW4zdEZCdWMxWkNLT21WejFXcTNicTlWQ002WDZpaTdzdXhybmdCRnM5YVBneWJ0UTlueDllbkl0MDdhZ1REOGd0dGVtbzBWZWc0UlF2SzUyWXpIRG1jSXJfNmF3UGRBQWlqTHM1empmR0QxaEM3VDBwcElzUnBuTUNvcWc2ZjBWVWZsbWRKb0NiVHJqSXcydGM0cndmaXhkb1IyZlY5azFUNnJPbWJfUWt30gHbAUFVX3lxTE16Y3BfdVFKaVJkUDBUbVhqNzQ1c3h3Y2kyZVc0N3JkX1h5Rlh6aFl5WXZUUnpVa1VuRFdXSFVyaHBNY2xfbGxhNWJ3bjBIVHUtZDc3NEtiNlV2RXBkZUxjVmpwVHk4UTZFRkV1M0FkVHVwcUM5UHlHWmVibng5aXB1SUFGMEx5TWZjWmZDY08xeTBFcVFTUDBTRTBoTjlWS2pRTzNWbXdXYmNSSEZGMnV4SGFvbmJCdGQ1TVczbGNLaVVzSzUtRmdFZy1EVjJ3SnpVQ1V5bmJXaTVYSQ?oc=5",
+   "date": "Sun, 29 Nov 2026 15:11:43 GMT",
+   "vu_le": "2026-11-29T15:30:36.309967+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Trump-backed World Liberty blames Binance after crypto coin loses half its value - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQWVaaG5uY1JLRGZXZG9TX2FLMU4tcENoMG1Ga1NhRkxvZjRQTEdHM2tDZnRRVFc0M20wUUpRT3o3UjFWR2ttU0xxOVhKb19INWl1ZUMtSkZydkZlT3Y5dUlwNzV0R2l3OHFnTUtzR0J1bWZuRzFYOFZjYnZSN0JqNkk3NHdTWGtSSjhBZWthZ0l3WE1acDNXS3lWT3B3NXVIVWV4SXhINkJSTjZoZUlaUnBMV3RDSVU2QXd6RWw2al9sTWJ5elh5c196SWpCeGRuWDZ2VUMzU0VyMjA?oc=5",
+   "date": "Sun, 29 Nov 2026 15:01:39 GMT",
+   "vu_le": "2026-11-29T15:30:36.309967+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Why SocGen Says Stocks Won't See a Sustained Rally Until March - Business Insider",
@@ -6440,20 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NV21mYkxpMXFDNnBseHhXMzhNM3VFRno0T0JyNUNQdm9JTG9ZWG5aZVJNbmtFOF9zcXZNemFON1ZCbzBnNjVEaFFmdzhkQWNKMXc?oc=5",
    "date": "Sat, 28 Nov 2026 07:26:21 GMT",
    "vu_le": "2026-11-29T04:10:39.458980+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 29, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTmN1QjZiTzFXcjZ6OWlmd01PMkxKZUVqSTA3LWl0ZFR6YzBRQmtPbE9sUmZZbzJ2MVlhQUpaVGx5cTN0RVZZWklESWtESkZaNFREbHE3cjhhUElMSzBSN0h2dUxBc1RIYjdUcDBQb25lSlc2eU41UmE0Z0VnU1pNWXMtOEpPcHhIVTZXYTl6cmVhWW44MmhkdVJKRkNhNW85bDhNMWxEU1NWamFCM3pZ?oc=5",
-   "date": "Sun, 29 Nov 2026 04:04:25 GMT",
-   "vu_le": "2026-11-29T04:10:39.458980+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nasdaq 100 forecast: Markets turn jittery as Anthropic debuts at 34% above IPO - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHk4b0JyaEVmckw3MnJTUTAzYktJX3FrMTFRdngyaWJiRnFYcGFLaDU5OXNpZkJoR3hrQUg0NmVQVWNFckJoc0J4aHBwcjg4dDQ5Z0pEUndlNXhQQjU2cHVxZE5NWXdpY0JvSXJwbk9Ta09tZWw3bkRlNmdwamN2ZUhWbHlPeXptNUVRN1A1SElIRE5BSUtSYi14c2Qzbm5ndGd4YldBMjlxUTJvWnRZMW1zekhWSVAxblJoTm96d3hLOUtx?oc=5",
-   "date": "Sun, 29 Nov 2026 01:44:42 GMT",
-   "vu_le": "2026-11-29T04:00:36.950123+00:00"
   }
  ],
  "erreurs": []
