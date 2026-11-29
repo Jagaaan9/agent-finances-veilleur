@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T02:30:36.030048+00:00",
+ "mis_a_jour": "2026-11-29T02:40:38.892443+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54206.25,
+   "prix": 54166.17,
    "devise": "EUR",
-   "jour_pct": -0.12,
-   "mois_pct": -22.13,
-   "volume": 1.74931417,
+   "jour_pct": -0.19,
+   "mois_pct": -22.19,
+   "volume": 2.20068847,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3407,6 +3379,20 @@
     "mois_pct": -12.14,
     "volume": 447055,
     "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "A $500,000 Stake in VOO Lost $41,700 in the S&P 500's Worst Week Since April 2025. Since 1950, Buying After a 10% Drop Has Returned 15% on Average a Year Later - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPMDNNaWhVcU4wNGdhazdsVXpRc0ZpMVk5Ym1VTXE3cG9YQnhSNDdSQVlzRkZxSE1GRXc5UFNnd1JqSjJXSlFidUpIYnVNSHNPU3dUWEJHSUppeDNqeHkxVE5tbmtaZUNmWDVlMzFpN0kwWDBNeW1uZmk5aUt1TGtvT1UyZE5JNDFmNzY3SENJN2ZHTmFvMU1UTllhYVowOGtwdE1fZzJxQTB0b19EaFhEQXF6Q2ltMTJ0QXhlZ2doV3hLZERVeUI3U1NENzFIazd0LUNXcUQtdUxoemh1Uk1yVTFLS01nRkxLbkJja2ZSWkVZMk9kYzZCbm53aXktX3lSSHNQM2ZZOGRrZ01aVmw3TXhPWmpxUzR1SHFWTk9YU0tabVk?oc=5",
+   "date": "Sat, 28 Nov 2026 09:28:00 GMT",
+   "vu_le": "2026-11-29T02:40:38.892443+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "HS-CATL@EC2511F (16965.HK) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZQlRsUFhwNkdBbExOaHliSEFoc0VIYnNjSDhNY040QUpwbnhKaHZSMW1qcmFJMnd2bEZqT0lrN3REc2dVWUp1U3BnRFpxd2hXM29heW5wQTBVQlpUeFE?oc=5",
+   "date": "Sun, 29 Nov 2026 01:12:58 GMT",
+   "vu_le": "2026-11-29T02:40:38.892443+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Birlasoft Ltd Downgraded to Sell Amid Technical Weakness and Flat Financials - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaFd1THdSV1B5QXMxLTZlMFZteEl0T3JrVTRUemktOHplUEhXNHBuMEFfdTNfQ19OOURYNGkwODdaaW5sbXUzbEZTMXBTODZPSjhSLVN3S0RWM3N2MnlSeURfbzI2TUlHMTBqNFhsS3R6dS1jd3JXSHl0UE9WNlJTTVVSQkdrVm5vTmJNbDJ2OVM3Wmdtc2lJM21BT0VUQ1hHT1lwbmFoWjZXcTE4Zmw1TE4xS0RQS2ZGSnNBaUIwd1R3Wm5LUktab2VRdnJNYWE4Zlc2SQ?oc=5",
+   "date": "Sat, 28 Nov 2026 09:59:57 GMT",
+   "vu_le": "2026-11-29T02:40:38.892443+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin slips below its June lows as the Crypto Fear & Greed Index hits 9 - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zVnFQSS14VTFsaDgxVERJRUh5dWVWeDlVN3dDMWxENkdJcGdSMTB3N0NzS2ZwTndNWTRVX211WGtJeFBZdlBaSFo4MHJ4azFXV2VSUGFtM1p3bG83OXA0U3ExV2RfOUF3RmxEX1czRWkzUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 02:34:29 GMT",
+   "vu_le": "2026-11-29T02:40:38.892443+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "SemiAnalysis’s Dylan Patel Thinks Anthropic Could “Beat the $300 Billion” Run Rate by 2027’s End. Here’s What That’s Worth - TIKR.com",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONkpLaVdKcEUwLVl6QnZqUUpRYXNhRGpSSXlhTDRMank0ZmZPNTByZWZSb1hpaF9NX1hqTW1rWGx4WXRZVHBaUWZlUGlCdE5obDljSi03RF8tTGwwVXhYZU94SHhwbjQwc21HdlpYRW5oWjQxUDZqUTEweFBXUGlidVBnV2g2Sm1FVUlORVJkc2YyMkY1Q1lUa2d1ajNJQWxWQmk4amlpazF5S3dPUXVJckl6Y1Rtd3lxaWlPUXU0SmtEV2JUQWZObTFMRdIB0AFBVV95cUxQTlpYS09RSEkxM1FGU3dKMWdXWFhDY3RxNWVFRnhMcTh4UGFCRjVRLUFua0Vkby0zX1FhQUJtQXZ3ODNzcklzMnIwN2J5YzYwOGMyLTlTbmVkMEZXQmFVMTNWdWlMY3ZvdXB4c1pDVHNJMjRRTzVmV1VjVlh3NUMyd1Q1V2xWWTI0X0hzdXpxQnhrQzA3NEN5bTlvajFXMUFyalk2TjhVQXVDZXFxV2hEdUNEa2lqamp1Q3JYdUtJQm9fRzF6c2M1a1Q1YWtUR05z?oc=5",
    "date": "Sat, 28 Nov 2026 04:16:22 GMT",
    "vu_le": "2026-11-28T16:00:34.683959+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nifty IT Live | NSE Nifty IT Index Today - S&P CNX Nifty IT - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnS091SmlIQ0NWMXJ5SmhrR2p5aDY4cUxtSlhJZ3hseVlNNGQyYXlOQnFoTXZEa2lpZGdPQXM0WFJ3Q01vTUNzWmcxcFN3WXhua0p5NXpfM0RHY3V1eFNyLUIxYVRLQzY5R0Z6UUFVZ1c?oc=5",
-   "date": "Sat, 28 Nov 2026 03:41:48 GMT",
-   "vu_le": "2026-11-28T16:00:34.683959+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Corporate Europe’s China Pain Spreads Beyond Autos and Luxury - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNExvRzhhZElqWnVpRi1PNXFUci1WR3Zsemk5Z0lkbHNFSm1XTTdyLURheHFiRjc5X09nMmdlNjJLR25VVXNYQ0ZMZVRqZ1RraExBVjZhOFdCc3ppdGozRUJ3aHVfTzhtaDN2bWZsVXVDNHR3ZjF3RWtXTU0yN1BsV1J6Y2o2alZ6aFk5aXpTeURIZ0d6NWtIcWJUb1cwNWVVSVRFakZZcEpWYS1SbWpDUG9sTS1KR1pXeW1r?oc=5",
-   "date": "Sat, 28 Nov 2026 08:00:00 GMT",
-   "vu_le": "2026-11-28T16:00:34.683959+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "What Could New China Chip Curbs Mean For Applied Digital (APLD)? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcFh3NjY1cHIxOWwwTkRaSHJrRFJyZU9WbnhVRVZfRjlpTkRrUGd1V25KdFdsQnlqdU1NVlZfLVZXRlQ4NW5Td21Bb09pdy1Ja0xxOWZtLUlseEcwRUhfaHVQVFNsdG9lQ3dfODRvaWMyQ2dQemRtRHV4SVFUcGlGU1lMQVNld3RuQkliQmQtZHdiMG81Wnc?oc=5",
-   "date": "Sat, 28 Nov 2026 15:10:36 GMT",
-   "vu_le": "2026-11-28T16:00:34.683959+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "actualites CAC40 7111TCIOPENS (F21VS) - Turbo | DE000FE1RC02 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVm5qUFB3WTIwRjV2VldDejN3VkU1SzRWcWhDTmR1TUVwYWptVEJtMjlVTVNvdXVua01ldWgtZlVqS1BfVWFOV1JWaG1QUXNDUFYzOXZWRmFmUmRfanZQWlhVS3p6bW5FVjF1ZzBfY3lJWGlBY3pHb3lkZzVUUU5GUzVBc2c2TVh5R3lXNXpBNnhPcmQ1VW9MN2FBcG5xeXFNNDVFOW1yNGRhREluOGtzYUJRdVVtaEFL?oc=5",
-   "date": "Sat, 28 Nov 2026 15:03:05 GMT",
-   "vu_le": "2026-11-28T15:50:35.539998+00:00"
   }
  ],
  "erreurs": []
