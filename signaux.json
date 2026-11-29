@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T19:40:40.090606+00:00",
+ "mis_a_jour": "2026-11-29T19:50:36.241071+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55217.45,
+   "prix": 55226.69,
    "devise": "EUR",
-   "jour_pct": 1.74,
-   "mois_pct": -20.68,
-   "volume": 117.34326139,
+   "jour_pct": 1.76,
+   "mois_pct": -20.66,
+   "volume": 117.58353521,
    "volume_relatif": 0.57,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,30 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3399,30 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L'introduction en bourse de Yext a placé ses actions à 11 dollars ; elles se négocient désormais 30 % moins cher. - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZXRYb2ZxZG9seldfTnZZVjBKU1dJU0pKdWRQLV9VOTJrekNYRElQSGVRejNMNFJPX0lpZ1Fxa2UwelpkX2E1aDRob1dWVzFkOUhRQ0htNmdIc04wNVpCY0NJSThLVkZpYVRwdU92S3pLdzgtSXdSVjFxSEVFaUxtM1BKSEgzR0o0?oc=5",
+   "date": "Sun, 29 Nov 2026 15:46:58 GMT",
+   "vu_le": "2026-11-29T19:50:36.241071+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic entre en bourse et ses fondateurs promettent de donner quatre-vingts pour cent de leur fortune - Foro3D",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQmdWckpjV2w5a3Q3cDZjdWhiamIxck9aWHpWdEJyTHlpZVBSQlZUZkxNSWZfZk03OGtHZDVYYnFPVVFYX0JfRG91TTB5QW0tcEFBYXRlZUk1QnZHcWlqWXdBc1BhYXphSHdjeExiNEVtRmNoOGk5N0xVbE5oaENvYU44RW1KUTh1cVNyWmNlQVhXdHZWX3F2LUpxYVg5S3RoQ1VjNFRlRmE5QnVVZnJfVlFB?oc=5",
+   "date": "Sat, 28 Nov 2026 23:50:17 GMT",
+   "vu_le": "2026-11-29T19:50:36.241071+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeDBqQWNldk1MTFBuZjdFU3pxVnpuTmxYMVUxNTh2MThERmVDZ3FpMzZNQUZrOE1sY1N1ak5ITmdTNDRtSUo0YzBJR0M1N3hIWGFyMHQyYUtLZnFvZ25LcWU0OGtVVlh3NDB2eFpBOUZURDBhYXphbVVuS3VEdGNweERYcHJfc3B3YXRMMHZDRV85VGh2VGU1Q2w1T2hIM09HelF0MTQtaC1Na3JiSFdmdUFNYXQyblo1cFNYaDBDWGl5ZTMwSDdMZWNLb2JWLTdrOTVTbFFwMHBpcEtYQmlxX0FpOHNvdHd6ZnlZMnBvbkotcGIwTUlZ?oc=5",
+   "date": "Sun, 29 Nov 2026 18:26:31 GMT",
+   "vu_le": "2026-11-29T19:50:36.241071+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Bourse - Les 4 Vérités Hebdo - La publication anti bourrage de crâne - Les 4 Vérités Hebdo",
@@ -6433,30 +6454,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd282cTNzWHNQbFNiVWFicmRXQjlDTDZES2tLdXRHaHVwcklNU2JpSG9QSDZiSVRfSks3S1B0dEpuRkFJbGxOVEpFV2hWX0pFMVAtckpBbVpzaGNWaWZrWmZ1emRQRGhQUGhMOHMyRjBDVENTcTZaUlhlTnAwQVhvVGFNdmRXZlZQMmFBd0pLM1JYZW8zT1lUdElwUkVGRFd3M0RERFpwUEU?oc=5",
    "date": "Sun, 29 Nov 2026 08:19:16 GMT",
    "vu_le": "2026-11-29T08:20:35.158779+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "« Nous avions déconseillé cette opération SpaceX » : comment investir en Bourse sans payer le prix fort face au risque de bulle IA - Challenges",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeUhlNDRnMC14QjlLOWt4U25OS1doQ3VzSTFiRlR2bzIxSkNHY2c2aENldFVSZWd3NHpHZFQ2UEtpU2M2T1Fqbl85UlZyekpZZUJHWUpUTy1pcl94MDZNYWhzY19jcnNtSks1TVJmRlBpMkFHbEpPOElyVHJodmhnVEkyTGZIQVFHazBiTHdaUE9OWmNQTFZ2TVg5U0hUbnp5NVY0RHFVdDhVT25nQVNSUUZ6M2E2dFFIbUlTMWNhS0xMczR3LWw5ZGRwUmZ2SjU3NFFoRE9tQW9OaC02NzFrSWZoTERaXzhQUDFZTHBxNEhydzBpVVpxMm5yOXhPMmU1WU10QnJsM1l6Zw?oc=5",
-   "date": "Sun, 29 Nov 2026 08:00:00 GMT",
-   "vu_le": "2026-11-29T08:10:38.317229+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Michel Levy Provençal: \"Les entreprises ont trois ans pour adopter les agents IA\" - Trends-Tendances",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnpIWnNfX0hNYk4xeVRzS0x2MDJGT0lpSmtzaFZuSTcyUUV0a2xFa1pwd2hmNjV0b2pJaDMtZWlsTUFQM1htR2V5T1NoRHhvNk1NWlZFVWx6SUJuSVhrOU9FMF9rSVFfakcyZS1QU1ZMNGNGdHJLWTg4ZFc4UEpmNGtLdTdfd0ZyVkRNbWQ1VGlaWjZFU1FJZmpsbFRHazRtNUl1TlhYVXBkT3lEbkZBdkhJSUZoZw?oc=5",
-   "date": "Sun, 29 Nov 2026 08:00:00 GMT",
-   "vu_le": "2026-11-29T08:10:38.317229+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGZNSU9GU1pCRTU4cDBnNDJ0M3R4V3BodlFUbnlEbUhyamlURXp3dVFrZVVWUlhDZTdsYnRHZHlsZXdKSHoxTEpIWEd2MjExVVV1WlBBaENrbkZ0TUVEMTFleEpMLVJReU9uX3YzcDdSZm1UQmxEZFhKR21OZEVlVXJTWWdfUTlCZ1A4U2hOU29BdlVt?oc=5",
-   "date": "Sun, 29 Nov 2026 07:33:00 GMT",
-   "vu_le": "2026-11-29T08:10:38.317229+00:00"
   }
  ],
- "erreurs": [
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
