@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T16:00:36.845576+00:00",
+ "mis_a_jour": "2026-11-29T16:10:41.136341+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54845,
+   "prix": 54805.58,
    "devise": "EUR",
-   "jour_pct": 1.06,
-   "mois_pct": -21.21,
-   "volume": 82.7312948,
+   "jour_pct": 0.98,
+   "mois_pct": -21.27,
+   "volume": 83.24403465,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L'introduction en bourse de Doximity a permis de vendre des actions à 26 $ ; 1 000 $ valent maintenant 1 140 $. - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOGlIWnp6dFlYenU1Rl9FVERQX2pGbUZBd0daaUZpQ1dmX09QSjNUMVpFck5QWFR0SmJGR0RnRy1zbW1PTnJUMjM5YnNIZlFmZ09HbFdOeU5fWnl3WmpURHdrYlFORVJuWkN6MWMzd2k0RlNFbUh2VjhGSUJZb1EzU1JWa1hHWGY0S1E?oc=5",
+   "date": "Sun, 29 Nov 2026 07:00:01 GMT",
+   "vu_le": "2026-11-29T16:10:41.136341+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L'introduction en bourse de Workiva a permis de vendre des actions à 14 $ ; 1 000 $ valent maintenant 4 980 $. - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZlBTclZQQlAxNWp0aDhubHNPeld6NjdScHg4VnJFLTBTbnkxR3JFLXJmZzRCWVYtRU9LWHNpcjVLdXY5XzAzaS12Qk80ZDk1YUR6V0IzaTJQNDBtWkNRNDFlMi0ySkR4V2hKSGlUS2tRbkhucE9Na0NnSkE3djR0NHFoOVZqMVZKLTdtSQ?oc=5",
+   "date": "Sun, 29 Nov 2026 06:37:20 GMT",
+   "vu_le": "2026-11-29T16:10:41.136341+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US Senate to question Jensen Huang - Taipei Times",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtM2lfWmZUUk5DUk9Wd3BsQjE1cHBLMzhnSEt3NVR1UkdmTjdldzg5bFN6cUhDQ3l3anlQOWUzMjYxOGs5Z1BrWk8zR2hiRWtPenMxRlotOC03V2xJMmp4bmVZY0w3VzFzTHVjQWNqNl9TSW50Ymc?oc=5",
+   "date": "Sun, 29 Nov 2026 16:00:00 GMT",
+   "vu_le": "2026-11-29T16:10:41.136341+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Floating neighborhood spider-man - Taipei Times",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yeW1mRXg2UUJvckZNR01xR0dQcnRYdy04eXFuU1E3Sml3XzRrSERtZHRKMVhRYkhOS2VUb0NSMmRvWkk1ZGNOV1ZGMlg3MkFPbzNwTjJ2VVRVa0h5U2gxOGNzM1B2Z0FzcWM5d00yVWtDMUJNbVE?oc=5",
+   "date": "Sun, 29 Nov 2026 16:00:00 GMT",
+   "vu_le": "2026-11-29T16:10:41.136341+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Tatton Asset Management And 2 Other British Defensive Stocks To Own - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWXdyN1ZQWjFmNV9xNG16RWpXOTE2cDYyQnFGQnctSnczSEFCU18yZXFiTGZTdVBIMkktRGpqS2FsUG90ZWYwMTRaS3BuejhKLTQtTmhIVEoyVkJ6OFZjbE5LV3ZwRzhkUHhRUjVYYUJIOWdVUGpzaWprRnRJUkRWb2lJR0tzMmdZWnl6SDhKOXJEX0kxNC1HY3pSV1E?oc=5",
+   "date": "Sun, 29 Nov 2026 14:07:31 GMT",
+   "vu_le": "2026-11-29T16:10:41.136341+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 29, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN3F3SXc3dGIzYlRDSmhWSFFEU0w1bk1ndmJxQkdUOGxPZERSZGV1eU9jbHVCM3Iza2Q0ajdpRmM0V1ZuRXJJcmVLMEFOMzU5R2dpemhxbnBybm1PbF9xeWpXOHpHaC1PeEdjN3B0cVVEZEpTXzVmMFM5bzZ5T0x3dW1kYjVfekNjaU8ybGtiZmNYemZ2VElNZzJrc01RZE1FdVdOa0lMR3Y5ZVJLUDhR?oc=5",
+   "date": "Sun, 29 Nov 2026 16:03:37 GMT",
+   "vu_le": "2026-11-29T16:10:41.136341+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWpiZzZwTkFtQXg1MEoxcHhDYnc1S3M3WUN6SzU4VGE3STJHMGNrMVM1SHBlUzBDaTlNMVJ5VnpxMUJTMlBQX2ZmeVRMVUZLQ0pJSFo3Mnp6dzhEVTNqUjA3SGZuTEotRDlVRGcwbmF4NS1ROWh6Ui1wdnhBR29ZSnQwejF3bzd3OE9iUHpsazBKRHFzZDcxLV8xQlVLTS1tMGpjM09YRFJVb19DTWtj?oc=5",
+   "date": "Sun, 29 Nov 2026 16:03:37 GMT",
+   "vu_le": "2026-11-29T16:10:41.136341+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Amazon’s Anthropic Gains Topped Its Operating Income. The Dec. 15 Unlock Puts Them at Risk - TIKR.com",
@@ -6405,55 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMFJxQVBqTGhjemRQYl9uMnAzMElzZklxd1lFbFMwOHVzYUdFOEVXLUlZUXlUbm10NWRvRW1BYmw5OUNnUHRaVFdnRTR2dWhtSXdNU0ViMkZKX2Z6NDBnM091Z1VyUGczQThJMUxUc1JiWkx2eGVORUgyZjBHTEJPSUVzRWJmRGM1endJVDZWczROeFNqR0k5R1RyOA?oc=5",
    "date": "Sun, 29 Nov 2026 05:07:12 GMT",
    "vu_le": "2026-11-29T05:10:35.118756+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les actions liées à l'IA rebondissent, Wall Street enregistre sa plus forte hausse hebdomadaire depuis avril 2025. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZTJOdUQ3ampSSk1vM1hLODhuUEFXZ2xuT1F5SC14VXExdHVVODdXZEd4bHJ4WTg1UV9iREo1b3JYcTV3emQ1SE55cXgyVUZvLXh3MDRwbnZzTlJsc3RXTDJ6Nzc2RFVSb3lWWEVqa2U0SFNOWHBJcHEwODVHSTUteVpGNEtmRE45SEh2bzZzcExHYUNYWE1uN3FjaE9Cdw?oc=5",
-   "date": "Sat, 28 Nov 2026 06:13:06 GMT",
-   "vu_le": "2026-11-29T05:00:35.720718+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Play RTS - rts.ch",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcU1VRlRXbnViVkJMSXN5MWg2MWE0M1lBbDZpUFFEV1F6M21CYmlNMU1ZM2N3Y0ZadDlTR0pCZHlacEdVRGhHY0hPRmpQcmFQYldYdFJwTWx5TV9Xa1JadV9lOE5UNmU2ZzdTX3Y0VTV3S0o0Vm9EVkt1UTNRNkZwWHpjMzZsVVhBdkJLdXpVejBEbGJf?oc=5",
-   "date": "Sat, 28 Nov 2026 14:33:53 GMT",
-   "vu_le": "2026-11-29T04:50:35.816898+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock markets rally in early trade on foreign fund inflows, easing crude oil prices - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNDA3bjh2V0pFY1FRYVluVlZpWVZ6Q3loTC1ydU53VlhnRGdrZ0lsRkZOSmo5M3YxYVNsUnN0SDl4SE1PY3c2RWQwN0xsMVNZR21PV19hOF9jdnZUdXljNEY2Ql81MUs2QS0xREpHTndVUE8zMk1iQU9CT3EtMnB5UHFxMzFFUHFPcTE5TFRvNlFiZGVObVc2Z1hyTzZ6WG1qeFZNM2xiRzBpc2VK?oc=5",
-   "date": "Sun, 29 Nov 2026 03:48:19 GMT",
-   "vu_le": "2026-11-29T04:50:35.816898+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "“AI Rally Hit by Midterm Election Shock and Nvidia Setback” Fed Warns of Risks From Debt-Linked Investments - https://economy.ac/",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZS3hoMlMwUU14U05tZ25sYU5wb0Q0VlpNU04tajNXSXFiSGhhY1JUM0ZVU3pPY29OOHNpeTlBY1k1UzFKYkl4Yk1FU3dESDUtdEczNlZoOA?oc=5",
-   "date": "Sun, 29 Nov 2026 02:52:24 GMT",
-   "vu_le": "2026-11-29T04:50:35.816898+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse : cette action qui a gagné 41 % en une semaine - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN196enhxR3VacGt4RHRiYVJ0bGFDWEJfdnhuSFYxbFA3QmhMUGZfcVViM2pXX1YwbWR1QUZGbnNqZUxaSDNaRVFfcnBlRWpyUDF1WUV5WWRrTk9laUlYaEh5T1ZRV0NtTC1aWjdzRHBpZ1FMd21RRllvYnk0c0ZxQTFDS0s4cUh6dXpSYktyMEJKNnlyS2FiWUFqV0RXejl2V1d5OGpVZkxXcERk?oc=5",
-   "date": "Sun, 29 Nov 2026 04:44:00 GMT",
-   "vu_le": "2026-11-29T04:50:35.816898+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong LGBTQ community carves out space despite obstacles - France 24",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjE4dFJOSUNPenNKR3Fhek5MUzdYUDFfNENSVGV6djB3Y1RXa0Z0Wmh4blRib0t5bnJuai00THAwWHlteV9BLWthWWZGV3NiTng4UVFWX2ttRWdKeHFERGNDNWx3TXJBY0NkUGFtTlAtdlRTSF9wWTdMU1RwTlNiNGpvRHIwSGluSXJodTJKVXlMZW1lVWF4Nk5fckNabklycUdaY0YtNXV6Q3c?oc=5",
-   "date": "Sat, 28 Nov 2026 15:55:15 GMT",
-   "vu_le": "2026-11-29T04:50:35.816898+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "ORYNVO Launches Research Push Into Verification-Guided AI for Chip Design and Hardware Assurance + Video - Howl.Link",
-   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9UdHFsN2l1cVNrSHJiS0FfakdsSDdaODlBS3o0QTJzeThXbmNfZDk5bEVxaUR1OXJJUS1Z?oc=5",
-   "date": "Sun, 29 Nov 2026 04:12:14 GMT",
-   "vu_le": "2026-11-29T04:50:35.816898+00:00"
   }
  ],
  "erreurs": []
