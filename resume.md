@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53671.21 EUR, jour -1.11 %, mois -22.9 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53761.54 EUR, jour -0.94 %, mois -22.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,10 +286,10 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Who will reap the riches of the AI Gilded Age? - The Guardian
+- [Anthropic (FR)] Anthropic’s Run Rate Is “Plausibly Approaching $1T” by 2027’s End, per Leopold Aschenbrenner. The Stock Just Reclaimed Its IPO Price - TIKR.com
+- [Anthropic (FR)] Durov et CZ pressent les utilisateurs d’iPhone de mettre iOS à jour - TradingView
+- [Banques centrales et taux] Le cours de l'or a connu aujourd'hui, 29 novembre 2026, une hausse inattendue de près de 3 % cette semaine. Pourquoi la plupart des investisseurs restent-ils pessimistes ? - Vietnam.vn
+- [Intelligence artificielle] What are AI chips, and what’s so special about Nvidia’s? - PBS
 - [Anthropic (FR)] Graphique interactif du cours des capital-actions Urbanica (Palo) Retail Ltd (URBC.TA) - Yahoo Finance France
 - [Marchés mondiaux] Bitcoin Price Prediction: Can BTC Catch Up With the Nasdaq Before December? - CryptoRank
 - [Bourse de Paris et Europe] Des cortèges à Paris et ailleurs en France contre les violences faites aux femmes - Bourse Direct
@@ -453,10 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Nov 29, 2026 at 4am EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Graphique interactif du cours des capital-actions Flow Capital Corp. (FLOW.CN) - Yahoo Finance France
 - [Marchés mondiaux] Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - TribLIVE.com
-- [Banques centrales et taux] Des experts révèlent deux scénarios opposés pour le prix de l'or la semaine prochaine - Laodong.vn
-- [Pays émergents] India has world's most vibrant capital market after US, says Jefferies report - The Times of India
-- [Pays émergents] India says VW's claim rivals import car parts the same way is 'misleading' - Reuters
-- [Anthropic] Tokenized Anthropic Stock Holders Double to 4,335 in Three Days - www.tokenpost.com
-- [Marchés mondiaux] Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week - Tripuratimes
-- [Pays émergents] Japan, India among three Asian markets with potential to emerge as digital asset hubs: SB Seker of Binance - The Economic Times
-- [Pays émergents] Binance Sets Out Ev
+- [Banques centrales et taux] Des experts révèlent deux scénarios opposés pour le prix de l'or la semaine prochaine - 

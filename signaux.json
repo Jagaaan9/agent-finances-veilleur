@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T11:10:36.070039+00:00",
+ "mis_a_jour": "2026-11-29T11:20:36.245779+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53671.21,
+   "prix": 53761.54,
    "devise": "EUR",
-   "jour_pct": -1.11,
-   "mois_pct": -22.9,
-   "volume": 52.79682767,
-   "volume_relatif": 0.25,
+   "jour_pct": -0.94,
+   "mois_pct": -22.77,
+   "volume": 52.98619759,
+   "volume_relatif": 0.26,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,16 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3399,6 +3399,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Who will reap the riches of the AI Gilded Age? - The Guardian",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEZRSFNjUzEyLW1VamdEcmw3ZFc5V3JjQWFqcG1adzg1bVlMZFRmSnZqTGE5bTFTajBLNGxta2RQSnpBbFhBVjB6VldRc1RDaDlmWTFJcUttQjZ2UjNCMkRzdmlMRkFlOGQ2MS0waWJkdnlGclFDVkZOWjhKV0NlVEdFaUR6UW04eDJidUJpLVk5aTdRSnpoQldiMGdBUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 11:00:00 GMT",
+   "vu_le": "2026-11-29T11:20:36.245779+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic’s Run Rate Is “Plausibly Approaching $1T” by 2027’s End, per Leopold Aschenbrenner. The Stock Just Reclaimed Its IPO Price - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQelBaMjNEWXVrNDFwdVZkN0RmeU1KSXBRX0NDa19UX1pnR3Zub002S3BkTVZhMXlUUFotRjVRcjFyVG5BS2ZRZmZySzR5ZkM5MElLSjgxazJRMXlkYzFod0RNc1VSSVdFa1J3aktBbjBKaDhqVVVOd2x1R25qZy1yaDlLM2RpNmdqT3NOLWdfNjhDbUVvNGpkcHlBa0loUmN1bUZGMU15UUM0VnBOMHQ0RGJUQ2F4eTVZaExzWHhsVThyMTJVNGJvR195UEdSWElTRFJXTGhrVjZMcEZIbWZ3SHViVF8wZEZmdzk2YzNiMWNURnJxOEhaQ2pYMA?oc=5",
+   "date": "Sun, 29 Nov 2026 10:42:20 GMT",
+   "vu_le": "2026-11-29T11:20:36.245779+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Durov et CZ pressent les utilisateurs d’iPhone de mettre iOS à jour - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HV3l1M1kyUG5UNFduM0xicGZMcS1PR2psUm5QcDRFUWVlXzFzRDBpM1BRQXAtelhTZ0FOV3VLeDBGZmdmaEF0VHBQMnJQN25MSV8zNngzQmNfLWdiVjZRaTJZa3B4Q3Z5ZHFLZw?oc=5",
+   "date": "Sun, 29 Nov 2026 10:00:00 GMT",
+   "vu_le": "2026-11-29T11:20:36.245779+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le cours de l'or a connu aujourd'hui, 29 novembre 2026, une hausse inattendue de près de 3 % cette semaine. Pourquoi la plupart des investisseurs restent-ils pessimistes ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSVR4TXZqNUlaOEJJUWI2Qk5yT3BpempWZUhiaF9ER1V2V05Pc3dvRWd1NnVYWkhONjdaR3AzOUZIdUViTm83OHlvc3M5anYyTE41QURNWU5ySTZqYnVrQ29lZWdGczF1RXNpcHdsZTlPbm9UZml3U3lGSHRTUlFtWHBfUzJNdEl4TGhZZDFYUjFMZmVRQUhXRDRUTDNLdTVVMl9UUFVkdkpGMDNJVmNVUkxzUkJKU24yXy1WUUZoTG1BS2FaS3MyWWUzX3Y5RTJEWTJKREw2bTAxV0JjaHFNTWlobERRRXZJZG85cjg3NA?oc=5",
+   "date": "Sun, 29 Nov 2026 06:35:53 GMT",
+   "vu_le": "2026-11-29T11:20:36.245779+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "What are AI chips, and what’s so special about Nvidia’s? - PBS",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZHdNZHc1d1JRR0NZZkJCMUpnT3ZyWi1rM1VlRjZqUFFHRm4tX3lsdHZscmkxZllvWl9uSUFwNGdIY3ZoX2lpaGt1OXBGeHpIMV9ucUlZdUJKVTdjOFNXT1dEcGh3QjR1c2xSQUVuOUo1b0QxZWdXMTBqMlg5MnZ6UWlMTzZVOWdqbXZvbFlHbDBZYjQ?oc=5",
+   "date": "Sat, 28 Nov 2026 21:27:08 GMT",
+   "vu_le": "2026-11-29T11:20:36.245779+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Graphique interactif du cours des capital-actions Urbanica (Palo) Retail Ltd (URBC.TA) - Yahoo Finance France",
@@ -6419,42 +6454,9 @@
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQnBuRFpvR1lBZ19EM0ZDOXJVV0lOcXRUWXFiazVxY1FmTDAtV2dwdVF0ZEY1THhmR1paVFhySG1zS3p1OEJNUE11cExqTDgxcTUxZTJtMWFFeU5jZGlYemdGQklTeC1jYnY1NDFvZ2RaaUxjTHpIWHNSYVM2bzVMSWpYelBqQVF1Q2JDQTFOSkZ0UHViLVZ2eTdyaGE?oc=5",
    "date": "Sat, 28 Nov 2026 13:08:55 GMT",
    "vu_le": "2026-11-28T23:40:35.248746+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Our Pick Of The Best Drone Defense Stocks In November 2026 - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeUk2di1QV1N0OWYwZ3ZoOHlFNnNvMHpfLXlfSUR4X01RaGZEQmtSbDliX3ExN3lyX2txa1pES1dMck1lN2I5MElMdjBCQ0pmWklJcWNQQ0lTWl9ob3VWbWdBMkZLV3V1Q2g5SDRYc2lpbzRxTXBKUVRrVWxmdGNMcGJtdUNxZw?oc=5",
-   "date": "Sat, 28 Nov 2026 17:09:58 GMT",
-   "vu_le": "2026-11-28T23:40:35.248746+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "NIO Soars 16% in a Week as Chinese Stocks Rally Off the Lows. Now the Margin Has to Hold - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQTRkdzY2cm5kUEh1NEt5TzdFbmU1MllENmhpRkRvX3c5WWxtS1BXSjVkSVRjVlZVM3gyS25zd0FkaEx4TXl4M0NuVHBFb1ViLTZjOEpscHdCYTVmZ3ROeDlkWV9PYUdiUHU3Z0pKNjk3SGg2MTJPOURiQm5pNndsb2Q5bjlGRXp0ZjF2ZXlkWjhGMmdMR2FMR0NhWHRVbE85NFJhN0x1NV9XeXRGWTNxX2o3NU5rQldoZ1B2Q2JtY3FVc0JpMkNyb0RocURNZzJCS040aEVydVpPdEd6RTRQcEt4SGF2cjYy?oc=5",
-   "date": "Sat, 28 Nov 2026 22:50:53 GMT",
-   "vu_le": "2026-11-28T23:30:35.221485+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Global stocks rally on AI rebound after bruising month - Michael West Media",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hM0R1SzZRTWJPbDk3NkRIbGd1NGpFYVloeFg0MEdxejVJdFVJRWlPNE1BVjhZeXNYdGl4T2ticnk3ZGMzQVhOdVo3VmZzU3pvVExmd1hfNlhBWWttOGlDQWtVaG9yY3dGQVNIZDBKUlhSdWQ3SHZtM1BVU3R0dw?oc=5",
-   "date": "Sat, 28 Nov 2026 02:30:01 GMT",
-   "vu_le": "2026-11-28T23:30:35.221485+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Itau Unibanco (ITUB) Is Catching Fire on Wall Street - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZV9wTjhRVDdOQkk0RkR3dXIySXMxa3BaRjdQNUlpZ283dDRaZ3hKM2lMdTA0YjRrdFpzRVlKNVNVZlJranNndGpMUWRTekxGaG1oRW1uMXE3N0VDdmozM2NhRXpHU3FtR3pGLV9nZ29jRW00dmoyZ2hhV0xXb3F0TEFHbkd3LUczRFIwY3duSEZLSmllZ1puQlZKUDdIZw?oc=5",
-   "date": "Sat, 28 Nov 2026 06:31:00 GMT",
-   "vu_le": "2026-11-28T23:30:35.221485+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong trades data center megawatts for AI capital power - Asia Times",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWQ4U2FKMU1CSlhJSU5MNVU4YkhDZXgzRDBSZDVvUWQ2VlVMSHRqVlNOWFlhN2dvQW1kcGYwVVFzNE9kZjNvaHpsRkdmbGZfZzM3QzYzQ0tNeXFMZ25VbVBzdTVOSDVZOXBmU2ZRM2oyRHp2cURvUElIZEFCNC1UcVVTZHMxdEQ3UzY2c1dpMHFnUk96?oc=5",
-   "date": "Sat, 28 Nov 2026 23:22:21 GMT",
-   "vu_le": "2026-11-28T23:30:35.221485+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+ ]
 }
