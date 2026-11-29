@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T07:00:35.076458+00:00",
+ "mis_a_jour": "2026-11-29T07:10:35.394034+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54379.43,
+   "prix": 54365.97,
    "devise": "EUR",
-   "jour_pct": 0.2,
-   "mois_pct": -21.88,
-   "volume": 23.76910356,
-   "volume_relatif": 0.11,
+   "jour_pct": 0.17,
+   "mois_pct": -21.9,
+   "volume": 23.84727717,
+   "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Legal & General shares face valuation test at £2.96 after 66.6% rally - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmJJOTl5d0dId0pKZExRRmNuc0FnM0RwX3Z2dkVUTUtRQ2V5STlOUjR0eWlCc0RUc0hsQm0wYkJsMER2WUpMVVBjWUp5MjFUbkUwdU9SbGtVbnp4THR0d0luZXBOX0FRWkJoMHFIaFZueGJvSlljN1o5bl84dTFvNVFWYlZPM3RUQTJmTXpHLWZDUWpGU1hyb1Z0bWhCYXJPS2tkeVpYaw?oc=5",
+   "date": "Sat, 28 Nov 2026 10:00:19 GMT",
+   "vu_le": "2026-11-29T07:10:35.394034+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Tolu Minerals Limited (86K.F) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtSlVNaG1id0Q0RmllQkdqVWt5NlYtb0NocDJURHhISHdqak1nVm5PRWFwVGpvX2RNQ1dDLTNZMmZiYm9GV09sd3E5SDZ6U0NmanlvUy10M3d5dw?oc=5",
+   "date": "Sun, 29 Nov 2026 04:54:37 GMT",
+   "vu_le": "2026-11-29T07:10:35.394034+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Kinross Gold (TSX:K) Stock Looks Undervalued Even After A 312% Run - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbFhVTVJ1eUJrUFZXay1jcHlZN0tqcmJWV1FjX0d2N003NklnRzdHRXhxTElCS3g3amtQNmVlWnZrZEVld3pGQ1JzaHFpNVB2WWRMNmFqelZYTjBQSG8zTkItZmVOMFBWZGh3ZlNCZUkyS3lacjRGT0t2MEI5ckZTLUZLN1V3LXFtZUVaYUZDWTd1X1k?oc=5",
+   "date": "Sat, 28 Nov 2026 18:07:39 GMT",
+   "vu_le": "2026-11-29T07:10:35.394034+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 29, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTBrR2RHeDhFVHNWY0xyakwtNGxNRHR4RGN1MWJ0S3JTcHVsV2djc1JKeExOVEstXzVoazRSMnBiWU9xNm8tU1E1V1F0TkhlTnU2ckJXY1I4b3J0TV9qZ29Wd2VnWVdUMUtQU05IVUp1REVXVEstTFc0RlFURVdpZG1tNDZsRWlTcGV1dGhMWjhjUjRXNFJaLWk5RWpaQzlHN0JXd09fMm11YldKcFE?oc=5",
+   "date": "Sun, 29 Nov 2026 07:03:01 GMT",
+   "vu_le": "2026-11-29T07:10:35.394034+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Trump Can’t Rescue the Stock Market. Here’s What Can. - WSJ",
@@ -6425,34 +6453,6 @@
    "titre": "Legend Robot Expands Global Construction Robotics Footprint to 500+ Projects and 10 Million m² - markets.businessinsider.com",
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVGxPajRXQ1lzR1BVdDUzcS1vbTdDbEd4N2RKZUVQbWpmWnE3d0ljTDIzY0l2ZlVLd3ZUSDVhZXBiQVZrcTd5UndiN2lYQThUVmhtOWhvaFVmQjY1eDYtY19Xc2ZNMk5YcVAycG1NeUoxeXhlZWdheHNkcWRZdk5pcnRuMWFRSFdLR1haR25OanJFZnVBQXZDTjV2M21qSGZPM0E1MlQ2Q2tuV3pBeVB2ZnNfSTd4Y1RLWkU2Q1lUMGEyeGFiM252eFI3VkdoM2dNQXVESVp5WGJOR0pnSERWa1VmMk9VZw?oc=5",
    "date": "Fri, 27 Nov 2026 20:41:39 GMT",
-   "vu_le": "2026-11-28T19:00:36.149531+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Apple, Amazon called out for 'incorrect' Taiwan, Hong Kong references - Yeni Safak English",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemxWQTJOVGtfMmxMSE1MYk9jZzdJLUxRYm02UUl0aTJXV3FlY2cyMW1HdGJEUlo1cjJWbWJoWTFxMHZGLUtteDBBOXBUSEloSFpsdWZLbk1RS0NFRWlHMXVHRmZLSnBxS08yc2FUTzFiRFBvVjR2R2w0YmhwSzVZdWtrcnQtcnFGUEx0bEhfWjlqUkpXYmdzZHBTTEVTOUNrTjhTNHBDSk9oTG4wSEE?oc=5",
-   "date": "Fri, 27 Nov 2026 22:44:14 GMT",
-   "vu_le": "2026-11-28T19:00:36.149531+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Seres factory makes China's highest-tier smart factory cultivation list - China Daily",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE16SWJqSTZRcWxPcGZUOE43LUUxYUEzVnpVanJESHp1ZkdEUVRGSHFtODJ2cmJONlpiakZ5YWo1RFJuSEtoSlJ4cUFjY1k1engyUC0zSFNjMDd4WUNvSnBrVnVwTUZZRXlSQVExcW9ReUdXQ1g5dXRNaTdBVzJoQQ?oc=5",
-   "date": "Sat, 28 Nov 2026 05:42:58 GMT",
-   "vu_le": "2026-11-28T19:00:36.149531+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Himax posts $246.8 million Q3 revenue as AI chips gain ground - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9XUUR0Vm1yVmlkaFN0dlJxOE9pSzlza3FTMGlxSWMwVjlsc3VRVDZxRkVXZU02Z0hWZUtiSGQySU42Ymo1YjBUMDQtaEFpT203d3VCOFl4elpBR25xRUlQdzlQRFBoM2s1S3dXUw?oc=5",
-   "date": "Sat, 28 Nov 2026 18:24:53 GMT",
-   "vu_le": "2026-11-28T19:00:36.149531+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin price is on pace for its worst month since 2022, down 23% - Opening Bell Daily",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ic0NnZ1VTUWwzZWl6RU1UN084MFFhazNGc3pUNXZ4RUZ1NXRySGdKTl9PSDFzOE02clhGREt5OWFXYUl6ZVVIX1hWWTFtM3dKZk1xN3ltUXpZYkNyVW9lcFphcjdVLUs5bWVyMDVILXBaUQ?oc=5",
-   "date": "Sat, 28 Nov 2026 18:13:34 GMT",
    "vu_le": "2026-11-28T19:00:36.149531+00:00"
   }
  ],
