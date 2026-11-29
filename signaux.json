@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T22:00:36.090603+00:00",
+ "mis_a_jour": "2026-11-29T22:10:35.695424+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -160,12 +160,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.09325,
+   "prix": 1.09389,
    "devise": "USD",
-   "jour_pct": -0.33,
-   "mois_pct": -1.97,
-   "volume": 152663,
-   "volume_relatif": 0.86,
+   "jour_pct": 0.06,
+   "mois_pct": -2.15,
+   "volume": 70,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54353.01,
+   "prix": 54236.67,
    "devise": "EUR",
-   "jour_pct": 0.15,
-   "mois_pct": -21.92,
-   "volume": 125.4521502,
-   "volume_relatif": 0.61,
+   "jour_pct": -0.06,
+   "mois_pct": -22.09,
+   "volume": 127.49387942,
+   "volume_relatif": 0.62,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows - The Information",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVhxLURiaF9weGZfdlg1dzZ6M1haaW5DTklhelRsaXNPMDZ2a2NCWURoeUtwNVFKZE5IUXRURFdPcGVOazhUdGpzYTlZOU5MQlVWbjZjZHlJQjhMWDZqdzkyOXFWS3RDTFB1bFJaMnQzeTI0RHd1ZUJYUkFkTFNwUHVyX3dnc1NXSy1la291S0ZWT1ZjdFQ1ZGM3X2Uwdw?oc=5",
+   "date": "Sun, 29 Nov 2026 18:00:00 GMT",
+   "vu_le": "2026-11-29T22:10:35.695424+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
+   "date": "Sun, 29 Nov 2026 22:00:05 GMT",
+   "vu_le": "2026-11-29T22:10:35.695424+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "RWL: Why It Might Not Sustain Its Advantage For Much Longer (NYSEARCA:RWL) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY093QVhpQ1l2TlZEWEpFUFpNOXVRZHEzekRRN2ZRdDJjWlZpb1lWbjJTU250Z0lJajY5S0dEUTRvNzgzZ2VZdkFsR0ctVXVnR0V2UHRFdnJlMzBFV0pEVzh5eE8xY2dlM1owNi0waVBXRXRoMWFnSFpsZmk1RWF3akt3bDhRcFczSEJsN0ZQZVlrS01NMXVxM1RwVWdVblln?oc=5",
+   "date": "Sun, 29 Nov 2026 19:44:06 GMT",
+   "vu_le": "2026-11-29T22:10:35.695424+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUjQ4d1RHazExeGJfMUpqTXd3SHN0cGRxT09Gd1ZrSVYtTEVCdmNEcmRvaTllSU85QVREZ3FNV1ZxUWhOZUJNM0RORXZha0pmV2xLQm1qNnFCOU1MOWE2eHVmODRxWV9pMXY0alFvMTE2TWd5bkRGb2ROcDRBZ202YTRVZUJwZ0t0SUtPVTlaM3BrTlI2S3JncXlUMHJrWlBCeEhnNDctdnFlQ2FnZGc?oc=5",
+   "date": "Sun, 29 Nov 2026 22:03:36 GMT",
+   "vu_le": "2026-11-29T22:10:35.695424+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Over $317 million in crypto positions liquidated in 24 hours - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2bmlMQnFNUGxpcVlKNDhUaDNhREFSdjVMdUhZMnIwYXp0dldOT3hDRy1sYldKN3NQSk5SQVdONldzSXI0Q09JN0pfYXZzSk5EcU8tS1RZLWhtMnhadk1TRWUzcWhmdDRYM2JtOUJjQVNPS1RtVVBB?oc=5",
+   "date": "Sun, 29 Nov 2026 22:05:55 GMT",
+   "vu_le": "2026-11-29T22:10:35.695424+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Nov 29, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNblFNQXVzdENRTXdCM0tQXzB6SzViUUR6RE1JSXpIY0pQMngxY21JMW5nckw5ZEcwZ0RRZGFGV1EtT0JqSHQ1X3dxTTAxTEhCWnpHWjZrcVp5YXVzNzMxaVd6UFFJaDdSS3lIRUhScjFBc3J2RlcyTTRmbUh5U3NjUWh5YkdLaHJnNjktb05PS093TzNpV1BUVXppVkdXQVBFSUthTmhXdlNpMWgxRFFj?oc=5",
+   "date": "Sun, 29 Nov 2026 22:03:36 GMT",
+   "vu_le": "2026-11-29T22:10:35.695424+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Is the Best Crypto to Buy With $50 a Week in 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUHhRR014dTk4Q3VTTkxfYjlLSnhrbXhtbGZtRUUxN1NmQXdmR1RUeWFDQUpjVXJuRWh6RDJNd3JwWnMtQWp6V2RNcEYwdThjTENyenNMUGlwNkZ4LTNVYlNjLVppYUVwUl9iMDRfOFp3bHhpNWxrZF9DWTlzTDNsX1NRcWs2VWVuRlZoeGdseDM0RVp2TDZfWjJfTnJFUzl2Z21sNURFSjU2NDI3alViTmFB?oc=5",
+   "date": "Sun, 29 Nov 2026 21:58:00 GMT",
+   "vu_le": "2026-11-29T22:10:35.695424+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "CCI Merger Filing India: Cost, Timeline and Team - Global Advisory Experts",
@@ -6405,55 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc1dGTjhDd2J4MnI2dUVrXzJGclZGbmwzclNWQ1VpaWREYjFwaGNSRFRfSV9IYV9yaE9RUHFmRExsbFZLS19BWUprbEJxUl9RNm5icEEtOTlhMkdXZ0NGZmJfSUduaHI1OVI1aWUzU2FHZnlSeEdiVWpQc01mV2NzZG9rZV9qVzVkeUVaYnpGb203ZWI5QXBLd1RyN05kNTZ6TUxLblVUWU02QkE?oc=5",
    "date": "Sun, 29 Nov 2026 10:15:14 GMT",
    "vu_le": "2026-11-29T10:20:39.332607+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Analysis: Is Confidence Still Struggling to Return? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUNsMFQzbURUS0NfdHl0cWdSWW02cjlwMkpHQWNoUVBLNzBWbWxLcE0wUHh6Z3N0YjE4YXBVQWlMazM1eG01Mk1DRWJET004N1N1VWJtSVdhdldxZFlTVUt3QU02d3NMSm1DR01SMlB3dFdHMWNjc2g3VzBsNEpqbXBBblJDelR3a0Q2aXJ1ZU1BOXd6Nm5MNTF0TTR6SmYxYldnbG5ZWGwxNnNOV210R2FR0gGyAUFVX3lxTE9BQ2wwVDNtRFRLQ190eXRxZ1JZbTZyOXAySkdBY2hRUEs3MFZtbEtwTTBQeHpnc3RiMThhcFVBaUxrMzV4bTUyTUNFYkRPTTg3U3VVYm1JV2F2V3FkWVNVS3dBTTZ3c0xKbUNHTVIyUHd0V0cxY2NzaDdXMGw0SmptcEFuUkN6VHdrRDZpcnVlTUE5d3o2bkw1MXRNNHpKZjFiV2dsbllYbDE2c05XbXRHYVE?oc=5",
-   "date": "Sun, 29 Nov 2026 09:39:17 GMT",
-   "vu_le": "2026-11-29T10:20:39.332607+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours, actualités, cotation et historique des capital-actions Vanguard S&P 500 ETF (VOO) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XeXh1eUhnZnZ3b3UtbDlUdmllRkt6a0FjTkJoRGxOUXhPdHozY2ROTlhUbl8xdkVZRGJHOWpUcUxBMEJkajROYlc3NWdxT1BJSmRVWm9FVTZFZkFYVERYTQ?oc=5",
-   "date": "Sun, 29 Nov 2026 03:42:45 GMT",
-   "vu_le": "2026-11-29T10:10:35.857291+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Startups bring new ideas to India's chocolate-making industry - India is making chocolates from milk with unique bioactive proteins & less fat: Kutch's camel milk is making world take notice of desi flavours - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMilANBVV95cUxQNGxwNWJaYml6NDNDTi1qYjVNWmhNazlLeGFEMUYwOHJtcWxkMzZYSHFOWHVLZUhFS1M3b3B4bnQtcWV4ZThFelZzd1NYZkZVMmduWjROc0tfWVhGbXZZcmtYek9HSnVyVU5kWmFFNXBaaUFTRmhwRG80a3QtVVVxQlk4NzhaeEpLOGFpRGViT0FrLUZtZEU0X3dQdEpoajBrS0FMMTBTWWl1TTFCa0Y0OV9DMjBIMWlERjdJSmJBRGJTMmFqY0ZvTWc5WkVZOFRrZ1Z1akMzYWhSVl93NEJqdFlSMGhqcGlqRHMzUXlQOENyWVVCVTdGMXVsa1pWMHJsTEI1Wkk0dnloN3F4YVFpR2NrcjkxSGVUNmIyU0ZfY05fdkl0eEVQZlZINnVLVEZDbUJSV3VWRWdIc2RxclpWUTltQkk4aVE5V1RXOUM2Z0NvX0xzV1EyZjZhaVg3cFBBWjVQaks4RVZuWDZNVXJKU05xa1h0UFJSZ0RTVG1ldnBwWmp1ZG1vbFVuSlQ3R0ZWNXNNdg?oc=5",
-   "date": "Sun, 29 Nov 2026 08:59:05 GMT",
-   "vu_le": "2026-11-29T10:10:35.857291+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "PepsiCo, Inc. (PEP) latest stock news and headlines – Yahoo Finance - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjQlgtdDAxQ0R4U1hxTWRIb0Zqb1dkRl9LdUx1MElibFdDdzRWSzZYaUU0azVnX0lXdExMdWg1TUFaWmY4cmRBV1NvWF9qSjhaWVBSLXhVbw?oc=5",
-   "date": "Sun, 29 Nov 2026 08:56:20 GMT",
-   "vu_le": "2026-11-29T10:10:35.857291+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Nov 29, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3hZTVpvRUcxS0NhLUdKd2NEZ2NXUlUyUU5JUC02TjNtamJvUHRGUFJvS0lhc1Y2UlFiX1ZnWk9aM0Nld1ZlbVl3ZWFOb3V6MUVrRHJuWlc4VXNpQm03MnIzSThwUnFkQzZaZDZBQU14V2x5ODBXVkQyNEUzVUJCNi1fcl9UbFc4b00zYWdQWGk3SlctVXE4NU1acmxCcXNlQjExLVRIMmlpajV3WVE?oc=5",
-   "date": "Sun, 29 Nov 2026 10:03:53 GMT",
-   "vu_le": "2026-11-29T10:10:35.857291+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "ChatGPT, Claude ou Gemini : 3 IA testées, 1 gagnante - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0RpMDJ4cUgxY1lhOWVubzBzc3lyU3F2clhkcEJuOE9XQkVheU1RaVhNcE5CRmdrb05YYjhSSXIyS3RUdHVrR0x0d0h1YUhMbXFXdUNMT2RBMWhWRG5rV2NkNVR1a0Y2LUdJUFJPTEgxZ0dvMVR5UFhUUVE1RDdwbVdYcXZrSHZHek5RX3J2WQ?oc=5",
-   "date": "Sun, 29 Nov 2026 06:39:55 GMT",
-   "vu_le": "2026-11-29T10:00:35.641677+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique interactif du cours des capital-actions Value Partners USD Money Market Fund (9480.HK) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKMnJ4UVFZOE9HbUFZLU1VMUZpTWVaUXliUnh4X3BNcjlPWnNJb3hXVC1Bb0VfcFlPcTlaMzBWazNQZ204c2F0Ulc5MzVlYnlDZVlyT3puTDNwNVZvamc?oc=5",
-   "date": "Sun, 29 Nov 2026 02:24:22 GMT",
-   "vu_le": "2026-11-29T10:00:35.641677+00:00"
   }
  ],
  "erreurs": []
