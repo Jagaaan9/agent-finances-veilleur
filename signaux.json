@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T14:40:35.478654+00:00",
+ "mis_a_jour": "2026-11-29T14:50:35.376776+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54860.27,
+   "prix": 54781.32,
    "devise": "EUR",
-   "jour_pct": 1.09,
-   "mois_pct": -21.19,
-   "volume": 73.23295107,
-   "volume_relatif": 0.35,
+   "jour_pct": 0.94,
+   "mois_pct": -21.3,
+   "volume": 74.97181807,
+   "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3409,6 +3395,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSVJLZXpxUjlDTExJdm0zUE9id3FYdDlqTldWd3BGTFc2bHVKR2RLZ0pxRGNXLXpkTWdpM0RLRVhYYV94a2xYTFdObC1JcUE0ODVhdVBDXzZDVlQ2X2ViZGFkV0xvUTVNd0g1TXNVaHhpam1xQ2FDTG13LUJka2c1ek1WcS1WUXVuU2wyM2VLRnZqYmVuVFNFOQ?oc=5",
+   "date": "Sun, 29 Nov 2026 14:32:02 GMT",
+   "vu_le": "2026-11-29T14:50:35.376776+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto of Thrones (cot.gg) price today, COT to USD live price, marketcap and chart - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9md1RBRmt5cW9aSGQ2V3FGR3lDUEFXMzh4em1pVkpWX1h0Rk1vc0JCVHkzOE1RdmZVc21BN3YtUUNEMFNCblk4X2NuYlVPNE5ldGx2SDlRY0NWRHMxVHZvM0gzZUlaUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 12:55:39 GMT",
+   "vu_le": "2026-11-29T14:50:35.376776+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 29, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVzJKbkVELW5IbHhhNERaOE5iNnpLNUNRZTEta0J0MHdnbHZJaVBHTS1GZ1RWQ3NuWktJNE5POUlxM3lKazVuMS1hMkppS2JraUV4TjZUQk5jWVh0Q2FFSy13bE5GajlUMkJQNk4wRTVWcUZHMml2MlJkNnM2bzBaYkpPMWtVZlNQV2luX3RrWEZCNHNVYlV1TmVuTnhVYVVTLXQ0bjVnblRiVTZ5SWc?oc=5",
+   "date": "Sun, 29 Nov 2026 11:04:11 GMT",
+   "vu_le": "2026-11-29T14:50:35.376776+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Trump says AI leaders signed a 'constitution' to police themselves - ABC News - Breaking News, Latest News and Videos",
@@ -6433,27 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Qc253bVRQWGVxU2NBN1MtRnQ2aHhSOWRYSW5TTUJOWjJ0N0RZWTFWNmRFcG1SaXMwU3o1N0VIMkdIU2J3V2hHaF85MUdvRlhwSHVlSWlybzg?oc=5",
    "date": "Sat, 28 Nov 2026 10:04:18 GMT",
    "vu_le": "2026-11-29T03:30:40.570766+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin slips below its June lows as the Crypto Fear & Greed Index hits 9 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb2pLeG4xa2dSbEdFM1NwRDdrN0V6QlVFazRxVVJyeHYwOVdkNTNBaENMMEVDbTZzOTVGc0MzVExaY3Q0WlprRm1oNDFmSHlsdmdNZkw2aThlOFhQQ1lVNGVHQ0VfeTk2WGg5TDE0d004cWwtS3J5RmZyUTJVRUVQVkRWRE5XZE91anN1YVh5ZVlmRS1vRnhCTlV6VS1MQ2F0SDNEdzhRTU5CLWNsZ0hPZ1BmMFdsTWxxWHpWLVFUby1udjZkUDhLWklHVml4NlRPZkE?oc=5",
-   "date": "Sun, 29 Nov 2026 02:34:00 GMT",
-   "vu_le": "2026-11-29T03:30:40.570766+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Groww Says Anthropic's IPO Drew Over 1 Lakh Users In Hours, And That's Changed Its Plans - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNFBjQXpLTlFOM2N3TTVyXzI2dDNGMWtBUjRtUnFkTXUtQ1hpcDZlOUxJVDJLemFLeEZxek9fazJwZkpGV0xPSDhyMkJuUS02YVk1S0dLNWE4d3hxaVZVczRZVHZ6VE9Nd25ITVAySEh5VFdpTDFib3djb0F2UllramtGZXFjWFh2S3ZPaDB0aFh0UU43NWIzc0RUSXhUNlExSFhXZHp5N05US2xHZzA4dzdrci0zTC1leURpaHV0WDE0MlR3a1lTcNIB0AFBVV95cUxORU5rRURfem1jTEViNWtsaW9QM1QyZGVVRUE2cVlDQkJMcGg0VThKeWdSVU5rLWZaZTFGMUcwRzZ6MnM1eDBYX0t0QVdyejVMYUhZVWZvYTNUeWxzblNFQ1FyaUwwSHZoX0hYcm4zV0stQmJ6NUtzOGp4ODhheXpGRzR3VEtGbzRoaGlDbnRZTkRGV3B2Uk82XzY4S1JrcnRXWnNLcGZIOTY2YWJUTTF6d2ROeDhQUFRqaGlMdTIyeTBVS2ZrQUpORWJScHNIcmcw?oc=5",
-   "date": "Sat, 28 Nov 2026 15:21:14 GMT",
-   "vu_le": "2026-11-29T03:20:34.436631+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic prépare son introduction en Bourse malgré les turbulences du marché - BlogNT",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHdkeE90TFFhS2ljeGFFTXh4cDlIcklSQ3JKc3VKOGVpNXpIMlkzVkZTeVBHMzZFQzcyNkZWbTdDYlhRbks2YjhkTEpvWi1TbnNtTXNSN21nUGViRDBFVGpBMy00LXFsSEtCdEM0T2tjY2JCUTVBNnVjLW9fTXRsa29XbnQwbElTcXBscnJoUjhQVXFGemo2XzV6SjE?oc=5",
-   "date": "Sat, 28 Nov 2026 18:42:32 GMT",
-   "vu_le": "2026-11-29T03:20:34.436631+00:00"
   }
  ],
  "erreurs": []
