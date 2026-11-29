@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54238.68 EUR, jour -0.06 %, mois -22.08 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53826.58 EUR, jour -0.82 %, mois -22.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,16 +286,16 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour 0.26 %, mois -1.95 %, prix 19.1 USD, capi 338593252758, PER 4.6, volume x0.77 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,14 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Graphique interactif du cours des capital-actions (F7R0B.NX) - Yahoo Finance France
+- [Anthropic (FR)] Le Bitcoin approche d’un death cross, le 14e de son histoire - TradingView
+- [Marchés mondiaux] Stock Market Rally May Not Last, Warns Wall Street Strategist, Sees S&P 500 Retesting 7,000 — ‘I Don’t Think We’re Out Of The Woods’ - TradingView
+- [Marchés mondiaux] South Korean stocks face uncertain 2027 as AI-driven rally unravels - Investing.com
+- [Intelligence artificielle] 2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years - The Globe and Mail
+- [Résultats d'entreprises] Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15% - TradingKey
+- [Pays émergents] Japan, India among three Asian markets with potential to emerge as digital asset hubs: SB Seker of Binance - The Economic Times
+- [Crypto] Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market - TradingView
 - [Résultats d'entreprises] Everpure Stock Earnings Beat Has The Bull Case Changed? - Simply Wall St
 - [Résultats d'entreprises] UnitedHealth Beats Q1 2026 and Raises Guidance - Is UNH Stock a Buy After Jumping 8%? - TradingKey
 - [Résultats d'entreprises] Aquatic Capital Management LLC Buys 169,450 Shares of Old Dominion Freight Line, Inc. $ODFL - MarketBeat
@@ -450,13 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Jensen Huang to face US congressional questioning on Tuesday over chip smuggling and national security concerns - 联合早报
 - [Crypto] CoinDesk Live at Binance Blockchain Week Day 1 | CoinDesk Videos - CoinDesk
 - [Banques centrales et taux] Cours de l'or le 28 novembre : Les cours mondiaux de l'or enregistrent leur première hausse hebdomadaire après deux semaines de baisse, les cours nationaux de l'or augmentent fortement. - Vietnam.vn
-- [Chine et Asie] ‘That is love’: Chinese mum documents toddler’s final days to urge genetic screening - South China Morning Post
-- [Chine et Asie] Pakistan's Zeeshan Ali Leaves Tiangong Soon; Three of Four Experiments Stay Outside One Year - Tech Times
-- [Pays émergents] Options traders turn cautious as Indian stocks lead global gains in Nov - Business Standard
-- [Défense, énergie, matières premières] Swarmer, Inc (SWMR) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] XRP price at Nov 29, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Nasdaq 100 forecast: Markets turn jittery as Anthropic debuts at 34% above IPO - FOREX.com
-- [Chine et Asie] Opinion | A pivotal election for Hong Kong’s future - South China Morning Post
-- [Anthropic (FR)] MICROSOFT Cours Action MSFT, Cotation Bourse NASDAQ - Boursorama
-- [Marchés mondiaux] RKLB Stock’s 2-Week Rally Is On The Line — But Cathie Wood’s ARK Is Loading Up As Wall Street Sees 55% Upside - Stocktwits
-- [Petites valeurs en croissance] AMG GW&K Small Cap Core Fund Q3 2026 Commentary (GWETX) - Seeking Alpha
+- [Chine et Asie] ‘That is love’: Chinese mum documents toddler’s final days to urge genetic screening - South China Morning
