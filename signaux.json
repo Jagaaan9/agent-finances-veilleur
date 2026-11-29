@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T17:50:35.577533+00:00",
+ "mis_a_jour": "2026-11-29T18:00:35.447892+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54795.24,
+   "prix": 54880.91,
    "devise": "EUR",
-   "jour_pct": 0.97,
-   "mois_pct": -21.28,
-   "volume": 91.02679841,
+   "jour_pct": 1.12,
+   "mois_pct": -21.16,
+   "volume": 92.08938287,
    "volume_relatif": 0.44,
    "capitalisation": null,
    "per": null,
@@ -3385,14 +3385,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3413,14 +3413,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Faces a $13B Liquidity Problem That Could Kill the Next Rally - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdFBISV82YnBNaWsxWm1hcTd4QXVMRGVnc2JXZE1OMjEyX293bXJaTWttNlVDY2tnemxCRWNac09veHNqSEtVSlZKd0J2Nm5rLU10N0lIRThoNkZYYUp1X2xWV1VqbFNUaDVGb1VRNGVpaEl5Z0hUQ19ROXBOZDdEUnBQRFVtR3FsT2JqcWVrTk5oUkNySjJPTXZneDkxNm1UTzJ1ZGx6MjJPUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 17:04:01 GMT",
+   "vu_le": "2026-11-29T18:00:35.447892+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "actualites ARCMI64.55TPIOPENV (DU91V) - Turbo | DE000BD7UYS8 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
@@ -6446,13 +6453,6 @@
    "titre": "Why Alta Equipment Group Stock Surged 46.4% This Week - AOL.ca",
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NZWVQTlotbGhBQTlhSXJjQWhod3FGQ3hrTGUydUoydWRqRV9BdnlvS19IMW95RHkzdnpzVFRtc2hiMHVXWnlLU0t4Q3FRNkQ4a3d1VTVKTWZYTE9hM21hUUJpcm8xY2hreUhtdGZMR05aOXlfZGl2azJEWlRQdw?oc=5",
    "date": "Sat, 28 Nov 2026 20:10:41 GMT",
-   "vu_le": "2026-11-29T06:20:35.530479+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India stands as world’s most vibrant capital market after US: Jefferies - ANI News",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaEVLY0I1eHhwLUJDc2R0ZFNSSUhLekpGcXdKaGlwSi1tYXpGSEZTSEwtVTZMdDBZbXpBRVJHZUI1STRwNC0tNmNVTGkzRGk3dkJwaElWc1Z0MDF4RkxvRU5UR0JPOU9TLVF4TXJydE5Bbm9GLTA0ekRKdnd1ckNBbzFxY05zYnY0dnhlVEtzbjUtczBmQmFLU3U4NUY3ZEk5RF9yS0xseHMteHFPQUloOUg4STUtWl90QWI3Y2pSZUdkd3dhQ3c?oc=5",
-   "date": "Sun, 29 Nov 2026 06:00:00 GMT",
    "vu_le": "2026-11-29T06:20:35.530479+00:00"
   }
  ],
