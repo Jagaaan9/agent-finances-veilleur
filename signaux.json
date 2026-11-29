@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T00:30:35.089348+00:00",
+ "mis_a_jour": "2026-11-29T00:40:35.824835+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54106.99,
+   "prix": 54130.74,
    "devise": "EUR",
-   "jour_pct": -0.3,
-   "mois_pct": -22.27,
-   "volume": 0.43733943,
+   "jour_pct": -0.26,
+   "mois_pct": -22.24,
+   "volume": 0.5161374,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,30 +3371,16 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
+    "prix": 40.82,
     "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,14 +3399,28 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 French Dividend Stocks for Steady Income as Budget Risks Hit Paris - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLXVFUDlaS28wNUctU0o0dXRNcHJEc1c3NHM2cmxrcGdOUmdzcTYtcDVtUkJDY3dYRi0zZWp0R05NcjhYaTAzdnBDUktLR1lMU0JZbEdYbF9JOFdnNmNUNy1QaWxDU2ZtUE9UaTdoY3hBR3JobUktT2l4VjNXX2g0S0d1TnV5WDYxbmFOSk90cDEya2Y5eWhsSXFFQ0FVOTJiQUg2b0xnaW12VWV1dElrWkVldlZJU0NnNk9DTlpfbnR4SXhxOVRQOXAxUHpiSlVNUFFkbWh2LUY1emvSAeABQVVfeXFMT09kN1M2Tk91ZWxESU5LWUxWNjFYSU55emdyWVQ4MmJySUg0Z1hVRmItd0lka0FfcVB1Ym1lUFFERVpwTXZYbkxMYjhaTlY2N2tWOWNBcURJRWlhNnBFLU9DRkhIckZUZVdMb1B3bFVNZkIwVVZGRFB0Tnhpbi1VNzh4TkNqYm41WW9iM25fQlhxbDFEVVA0TTZ0QWdXbDZ2RXVUeFhPM0dBNUZXZW9yWHJnNWl0Z1VFcUhQQ1htSFQ3XzZvenRfQWFfbW1nN0VYMEN0TFNwaVlhOXpya291UmI?oc=5",
+   "date": "Sun, 29 Nov 2026 00:14:47 GMT",
+   "vu_le": "2026-11-29T00:40:35.824835+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "European Stocks 2027 Outlook: STOXX 600 Targets and ECB - Intellectia AI",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWkFpdG1DM3JzeHhiaUpCbXJKcjhKZS1jRHZ2YTAzZVFJU2dlaEQwUEdhMkRjSUlQM2ZfZVpGU0V3SHVnMHNlYXBqRmROREFHZWRQTEktbnd0Z0NPMmpvd0NmX3U0WEVBRlQ0eFZQX1RFTFJFSk42alI2UDU0UktZdzh1N3AwSDZrOWVOSnR0b3poblNKc1FFYndONA?oc=5",
+   "date": "Sat, 28 Nov 2026 16:10:36 GMT",
+   "vu_le": "2026-11-29T00:40:35.824835+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOTGNBRG1NYWxPNVVSYWpNTERreV94cnJQV1lDRFZSbndKYmZ6RTJQMHpSTnN5bVVweE1uV2lWWmFlQzh0Tmk3X0RkbmxjN0lSc3NyVUFfRlc4SkFyb25jSGpzZWhEcU5MR293N0JYdjFOMTJXdWQtNWliVUg3dGRGQlFsZnNqWXVLWlQzX2tvS1dTNFZVcEtZelJ4eEprXzBKRXRZaXhKMFI2TFhPYzBKd3FEcXFuTzlqNElpeFZLanZSTGtPZ2puYlRVbEZhTXBaOW5LMW9HVWlSZkdHNkc2WjktVnppWXh6RWVUdkh4QXVmSUg4NmgyaWVPaWo4M2Z6UnN6SWFVbjF0QjBlcEtOR3l3a2JmRVlu?oc=5",
+   "date": "Sat, 28 Nov 2026 22:31:01 GMT",
+   "vu_le": "2026-11-29T00:40:35.824835+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "actualites CAC40 8125TS 0127S (96E7S) - Warrant | DE000FH1BM92 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
@@ -6433,30 +6454,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaUXFaMUFxNnd6VnpWMFc1dnAyWGJ2aFVMaVYyNS1TajFvZU1EeXUyM3p1anJ1Qm9ORDE5V3RTWDlUekpmZkU5TjhQNjdqejEwNlE?oc=5",
    "date": "Sat, 28 Nov 2026 06:50:48 GMT",
    "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
-   "date": "Sat, 28 Nov 2026 09:16:44 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux du Livret A et du LEP : pourquoi la hausse du 1er février 2027 sera plus importante que prévu - MoneyVox",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNWp4WkFsM3pXZ3hVaGdHeTl3ZFRXQTFhWlFBc1h5TElXV1ZmTEhDMzVPQUNIckt4Wm9QaS1LbFQzdUFPTV9PeHNOVFBaT0RIM0I0bWlyb1d3bzRTZFBVTE9aYTVWR3U1eEI2NmdqaE5vZ051WldUVmdkSFZ2aDB0d055US1KdXZKRmFaX2JuN2xSSGlRV09zMmlfcnZBUjZ1ai1wTkRrbTFhMDJTZDlmTEpMOUVGaFpzOWhVdlE1LVo1VTl3TDdtN1QxbDZZdllWZmJGVFRHMWNzUzhCSEd4Uw?oc=5",
-   "date": "Fri, 27 Nov 2026 15:01:09 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "GE vs. NOC: Which Aerospace & Defense Stock Should You Invest in Now? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaTlpTDNPb08ySV9RU3RVUmlPNlZ0U0tUbnRPblNUSVQ5cFF2aXY1aXNHWTBjZzdZU2RQR2M4aHhsY0V6OVBXUkNtSnRMcDk3cDNVUjFSU0hxNWV6cWlNSFE5ckV2cmJVT1paeXdfQU1wVjlKQVhUWEQ4ZWVlMXpXSFhYQjRuRXpzeS0zQkRXVTJBNUwyYTBHblh0d3Zodi1GOHRLanQ3dm5rTUgxZTJSTW5pTWFrenNWZXQtLTRLcUVuSFplcF9aMmlqX2lrYlhmMEdlWmZmSXBCUkJtQkd6QQ?oc=5",
-   "date": "Fri, 27 Nov 2026 16:22:01 GMT",
-   "vu_le": "2026-11-28T14:20:37.070531+00:00"
   }
  ],
- "erreurs": [
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
