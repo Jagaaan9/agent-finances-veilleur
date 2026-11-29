@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T03:00:35.192945+00:00",
+ "mis_a_jour": "2026-11-29T03:10:36.493720+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54254.79,
+   "prix": 54270.34,
    "devise": "EUR",
-   "jour_pct": -0.03,
-   "mois_pct": -22.06,
-   "volume": 2.24575692,
+   "jour_pct": -0.0,
+   "mois_pct": -22.04,
+   "volume": 2.25152221,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3393,6 +3379,34 @@
     "mois_pct": -12.14,
     "volume": 447055,
     "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "WIZARDS OF THE COAST TO GIVE ANTHROPIC SETTLEMENT TO D&D AUTHORS - ICv2",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzMzS3N3MGRDX1BVSGJUZGN0QXpWUzBuZm5HU1hwYVRnZ2dROENRMlZUa3RKb2VpZ1ZHOW1xb1ZZR3c3YUZOMmhNMWo3T3RmYVRTcGJhM3BmbzAxakxnOWgtYjVOSFFHTUx1RkNIY0xLeGkwWlV5VURTOU5QanQ1UTY4YkNPS3BqRjJ1eHF0N2hUdV9fSUVubg?oc=5",
+   "date": "Sat, 28 Nov 2026 07:32:17 GMT",
+   "vu_le": "2026-11-29T03:10:36.493720+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hang Seng Jumps 2.1% On Friday To Cap Weekly Gain - BusinessToday Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOTzVhQVlwcWxzRFdTYmNPZ0JQdDJkeDg1RW9SZ3dsSXVJaVZxajhncFFJcC1QcldzNGRGbjNSVFlGUGZFZUNVY090YlVpVW5FTjY0eUxwcFdhOEVEREl0SVV5cEhvdnZ1cW5lakMtQjJvN0pjLUJkRU12QVFZYWZ3NDdMdnhtSl9lcjNoZkZabUFicnFzZlY1VDJ3SHlZSFdfUXJrY3NKZDZ5clRDc2xkN2pXa19ZYndLQ3QtWlFQQzF1N3doclIzTmJ4Vk84cnV5Uy1EMzFwMnIyV2xnbERISDB5QkRST1kySGtGUkNtTlF0XzNXaXMwRDVXeHRjcHZHclpoaGpMU2E0RllidklQNzJRTQ?oc=5",
+   "date": "Sun, 29 Nov 2026 01:45:00 GMT",
+   "vu_le": "2026-11-29T03:10:36.493720+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Peak Credit Union Acquires Southwest Heritage Bank - Wisevoter",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSnhjRlRUQ2J0MEY0Mk8xMnRhLXpDM0FiUDVEZDBVYUJqNjNBRmtjemRtMmtRaEt6S3JhYlpWWVlDdDBZT3ZxaktCdFh2TUg3RG5hcUtWWkxlekpGbDVfQWNEc1ZpMFlQa01MVjZaRVhPSVc5OVhrRFQtMUdfQjBoQ2I5R1dFZlk5TEltcGd5bTBBTmNlOVVr?oc=5",
+   "date": "Sun, 29 Nov 2026 03:09:16 GMT",
+   "vu_le": "2026-11-29T03:10:36.493720+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 28, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT3dqandIWjVwblZRX0F6RUluSUNqdGhDXzQxeExjaHU0M3VfX0VyVXBZenpwNDdyNjF4SGhQMHpIbVpLVS1hQlZudzhxbGtldy1ZbjNqWkpOeS1GSU5lMEd5S2tnempaTElzRzdzRkFVanh1ZG9oTmw3MDV4NjNEZThNMEY2a29jSzBIQzlsQmZNTDdSNzB0Qm84SHJOMEI3d2VQU01ZbWdLRXlEaW44?oc=5",
+   "date": "Sun, 29 Nov 2026 03:06:14 GMT",
+   "vu_le": "2026-11-29T03:10:36.493720+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "GCL Technology Holdings (SEHK:3800) Stock Looks Like A Bargain On Sales - Yahoo Finance",
@@ -6425,34 +6453,6 @@
    "titre": "Anthropic IPO, shareholder rights and board control - Longbridge",
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWk5zajRETndsMWVya3lBU3V6SXNwTFAyWHgyQm0xcHhtaGVTMS1IdFBnNmpkRmczSDlTeEIzY3NyUkV4Mkl5WUFiQTJpU3ZCN3hJV0N4QnFxTkdzV0NUOVJmUzFKampRdmNiblUwb0pBa0JxTjhNbm96bEJodC1rdmh3OU4zX0wwSDREZWNGLXdJSVhqdGNBTzBZWDJ4eUpSRTNQbGQzR1BtdFg4ZllQbkhjRmpxOEk3dVlxSmpNR0xCVUZCUFNIa196UXU3d1g1OE1DUWZ2cnFhOHN6cm1qVVFYWmpvT0N4WTd3dFJ5d1cxRlZS?oc=5",
    "date": "Sat, 28 Nov 2026 09:54:36 GMT",
-   "vu_le": "2026-11-28T16:00:34.683959+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wall St Week Ahead: Volatile stock market confronts jobs data, rate view as next tests - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZzFmV0UwQ2tpRVFiQ2d1bkZTOGJNU09OUEZBa19JQkE0bUtEY2NCWklURHBkdkFCYU5YbnhISkpIeHJpSDNoRnhkR2ZJYTBmODJNdmI5NEhVRmZBYVFzUDBBWGYxMk5DeWlCZ1JnMWJ5bkhGdXVHRXpKYXFvQmdxVi1paEhxbkk0NGR4NGpaN1J0TThxbGk1enNJU0FvLU9nTVBKTllWZGhLRUl1bXk2clYwQzc2dVlmLXVFYVdNcUI1dUdabTFidmVOdzM3QThXd3lqY2JPLTVYWk1lRlpnLTByd1ZNS2sxMFQweWxESGdyR3fSAfgBQVVfeXFMTVI1VGRFM3NGLVhZQk9NNU0tbTNWNllSVUxUeFF3WmlOdFZUX1VtYTRsMWxwX1BUb3dLd09INVdyWVZaSmlmU3lHN3J6cjh2WHRzT2hqSVh5TjE2UC1WUnlnLUdka1Bid2ktdUZvX0g2QkhHdGFnRTIyTTlZOWpGaC1yaWVlUUNkTl8xMTFvTThPNkxleVRobjZjSk83TFVNQXNNSXA1Y0hUNm51eWtseHphQlNnREY0QW5McUE0X3dqYjV6YmFFam9pUG1QNFpybHpPMEc4dlJzd0FwRDJZS2hDR29ZekZ2QW16SV9TTk95VlFHQXkycVg?oc=5",
-   "date": "Sat, 28 Nov 2026 03:47:47 GMT",
-   "vu_le": "2026-11-28T16:00:34.683959+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China stocks surge as Beijing vows stronger market support - Business Recorder",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fVG1qbnRCSHhsa3RNMm5maVd1QjJRcVNPMll3aXR0OWZlX1F5QmhYdC1pNHhNRmh3SHJPdzRpcUd2SmhsckZBeWlTZU9ZRE5E0gFWQVVfeXFMT1hZQ3lYQWtZdE8zU0JjQVpIVFdlQkQzVkZTX3oxNUo2TWNIZlVOTk9MMVBWLVc3UzRZdkx5WnA1bW5sWFh2TzVhSEVwV1VEb0tfbFU2ZEE?oc=5",
-   "date": "Fri, 27 Nov 2026 21:09:37 GMT",
-   "vu_le": "2026-11-28T16:00:34.683959+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "European shares log strong weekly gains; markets await Spanish election - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNUMxdVY5U2FRUFVabDhNbFZaUTFhQnhlVkE3b0pJTmRUSGMzSnk1MlIxUkw5ZGFQeVdXSE9jcjNOd3l1MFR0LXkxd25DWVFfdE5qN3ZVVmNKYl9XaG9GMmJGc1JwOFFXVWMwaVBHZXp2Nk9iMmlrM2xMVTdJUEI4WEdsNWhJX21DS1ViQy1SdjVucnliOHVjTFFIU2pCYnFmVDllS3BORlhhVFR2UjA4aDlCNXJKdVp4N2ZxYW5qYTdJYmxGNENDdllUUUNORUhYYm9nR2lqckJBdk5fY2FGYdIB5gFBVV95cUxOeTBOREdIbUZhZmNNX2ZCbmwyem03WGVKRFYzSFlFQ09hVVJQMzRzMFotMVN6cDdTOERiSm5SeU5Wc1dyU0ltOXpMamZYOGc5dHRQeXlYZHJyc2UyX2tjSUJRck1RLXNYN3d3QTl4OUw1aEpUaG1EcDZqMG5LeE5IRENFR0xtRkdLbzFOTFhpNUJZZFZfZEhwR2hDdVNWYVc5dDIxcENianVhSFN4SnA3WXlLV0h5cl9WUTU5LVFQRHlQR2pwVEo3Wko5Tlc4ZmRQc1dtb0FzUXVuSHY1dC1UVGtBekJaZw?oc=5",
-   "date": "Sat, 28 Nov 2026 03:48:20 GMT",
-   "vu_le": "2026-11-28T16:00:34.683959+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Stock Market Today - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTm5hNTZJekNqSjBZRmxfcU9PbFZMS3ZleThGWXlWR0JqM0tLMlNDTGxrUTRYUWZDRURhWTQzRFEyLXhhdzdnbVdTMGU4V2dwaGZmMTRvbXBCZ2FaTFJDUTM0RkRRblVKNjg2SmU5bWZjMVhTZ0VZQWxZYy1EaERBNklPMzd4QnRsRFRjdXJUclFRTmpObWVkVmpZRV9CaUh4UTlzRkRWdmdRLTQ3REJBczB3QnpHVnRq?oc=5",
-   "date": "Fri, 27 Nov 2026 17:34:44 GMT",
    "vu_le": "2026-11-28T16:00:34.683959+00:00"
   }
  ],
