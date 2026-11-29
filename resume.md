@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54561.19 EUR, jour 0.53 %, mois -21.62 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54622.22 EUR, jour 0.65 %, mois -21.53 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -226,8 +226,8 @@ POSITIONS ET INDICES :
 - IX Knowledge Incorporated (TSE:9753, secteur Commercial Services) jour 0.9 %, mois -5.09 %, prix 1342 JPY, capi 12727808559, PER 7.4, volume x8.8 la normale
 
 ÉCRAN Inde : plus fortes hausses :
-- Solarworld Energy Solutions Limited (NSE:SOLARWORLD, secteur Industrial Services) jour 20.0 %, mois 10.5 %, prix 121.56 INR, capi 10535061261, PER 9.4, volume x39.13 la normale
 - Goyal Aluminiums Limited (NSE:GOYALALUM, secteur Distribution Services) jour 20.0 %, mois 23.43 %, prix 6.9 INR, capi 1001984170, PER 28.6, volume x17.7 la normale
+- Solarworld Energy Solutions Limited (NSE:SOLARWORLD, secteur Industrial Services) jour 20.0 %, mois 10.5 %, prix 121.56 INR, capi 10535061261, PER 9.4, volume x39.13 la normale
 - Goyal Aluminiums Limited (BSE:GOYALALUM, secteur Distribution Services) jour 20 %, mois 26.49 %, prix 7.02 INR, capi 1001984170, PER 29.1, volume x52.33 la normale
 - Waaree Renewable Technologies Ltd (NSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 23.4 %, prix 825.7 INR, capi 86154609956, PER 18.5, volume x233.67 la normale
 - Waaree Renewable Technologies Ltd (BSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 22.52 %, prix 825.4 INR, capi 86154609956, PER 18.5, volume x128.17 la normale
@@ -287,15 +287,15 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour 0.26 %, mois -1.95 %, prix 19.1 USD, capi 338593252758, PER 4.6, volume x0.77 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,15 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Claude vous laisse créer vos propres applications pour Mac et Windows - Journal du Geek
+- [Marchés mondiaux] 7 New Buys After Big Market Move; What To Do Now - Investor's Business Daily
+- [Banques centrales et taux] La semaine à venir à Wall Street-La volatilité des marchés boursiers sera mise à l'épreuve par les chiffres de - Boursorama
+- [Intelligence artificielle] China Telecom trains AI model on Huawei chips as US tightens export curbs - South China Morning Post
+- [Intelligence artificielle] [Perspective] Why Singapore’s safe-haven bank stocks cannot escape global turbulence - 联合早报
+- [Petites valeurs en croissance] China Resources Pharmaceutical Group (SEHK:3320) Stock May Be Undervalued On Its Earnings Base - Yahoo Finance
+- [Pays émergents] Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks - Bloomberg.com
+- [Défense, énergie, matières premières] TJX Companies And 2 Other Quality Stocks To Own - Yahoo Finance
+- [Crypto] SOL price on Nov 29, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Nasdaq to launch 23-hr trading from December 6: How new US stock market schedule will work - The Financial Express
 - [Chine et Asie] 5.0 magnitude earthquake causes damage, forces flight to abort landing at Los Angeles International Airport - South China Morning Post
 - [Anthropic (FR)] Investir dans Rippling | Comment acheter des actions avant l’introduction en bourse - Securities.io
@@ -449,14 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Amazon Agrees to Acquire Decart AI Technology in Deal Reportedly Valued at $7.5 Billion - Latin Times
 - [Résultats d'entreprises] Datadog Q2 2026: Revenue Up 36% and Guidance Raised, but the Stock Fell 17% - TradingKey
 - [Pays émergents] ScanX - Stock Screener & Market Research Platform Built for India - scanx.trade
-- [Crypto] Dogecoin price on Nov 28, 2026 at 8pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Tesla aims for a 30% stock rally by 2027, drive... - Pluang
-- [Chine et Asie] Chinese silk to make global mark again in the AI era - China Daily
-- [Chine et Asie] 5.0 magnitude earthquake causes damage, forces flight to abort landing at Los Angeles International Airport - South China Morning Post
-- [Intelligence artificielle] Nvidia's Jensen Huang to testify before Senate Banking Committee on AI chip export controls - Crypto Briefing
-- [Pays émergents] India is world’s most vibrant capital market after US, says Jefferies - Firstpost
-- [Défense, énergie, matières premières] Draganfly Inc. (DPRO.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] Bitcoin falls nearly $800 in one minute as $69 million in longs get liquidated - Crypto Briefing
-- [Crypto] Avalanche (AVAX) Aligns With Broader Crypto Risk-Off Sentiment - CoinMarketCap
-- [Anthropic] Prediction: Anthropic and SpaceX shares will grow 63% and 87% by December 2027! - Yahoo Finance UK
-- [Anthropic (FR)] Une 32e édition de 
+- [Crypto] Dogecoin price on Nov 28, 2026 at 8pm EST Crypto Prediction Market - 
