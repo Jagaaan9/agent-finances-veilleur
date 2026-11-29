@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T11:50:35.413334+00:00",
+ "mis_a_jour": "2026-11-29T12:00:35.139041+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53997.92,
+   "prix": 54038.53,
    "devise": "EUR",
-   "jour_pct": -0.5,
-   "mois_pct": -22.43,
-   "volume": 57.51839279,
+   "jour_pct": -0.43,
+   "mois_pct": -22.37,
+   "volume": 57.61298669,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3385,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Forget Anthropic! This UK stock from the FTSE 100 is tipped to rise 39% in a year! - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNek8wcnNNd0pyOGpSTDdjY0NxU1BqMy0xYXF6cElIX3lvRVd0dHd1QW9nb1hQRzNpcGlaWGdiSVM5TUhkRzFVYnk1eTltTUtIRHdhUTd2Vkg3Vk5DWlcwMjV4U29wYkQ0am15R1lCYlMzT3piZC1Ra09DOENJSFNtN3BkalBfdw?oc=5",
+   "date": "Sun, 29 Nov 2026 09:05:48 GMT",
+   "vu_le": "2026-11-29T12:00:35.139041+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Affrontements aux abords d'un banquet du Canon français à Biarritz, des policiers blessés - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdFJrOW5hTHp5aGVGUXlNbzBDQnNiWUV6dTlLNmVvODJqdGIxd21rZGcybVBZQ1dLTlIyekhrZWRuR1lBRTNjRE9UdHIwbW5mbE5mc2pLeW1GamhIT0owN2p6U2toaEJHdkVoWVFKUUpXZnZObjBwYjdqNHlIZFFuSzd6TmNyZUdmcExuZkRWbEZaOEZuLW1UWmtzMkFlUFZXWnBORDc5WUZRY2MwdTRJUXRMbm9nUGZnQjFNNTNfc1AzdThEZk5JZVJ6eEFfUldoeXhWZnJDa2NZbkl6Wm5OZnkwMW81elFaRWFCUzZRQ0dNb2Y3TkVSRjZudnh3ZmgzWDRma0hWOEVBRjRSTlh3?oc=5",
+   "date": "Sat, 28 Nov 2026 15:27:00 GMT",
+   "vu_le": "2026-11-29T12:00:35.139041+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prévision Ethereum : le cours de l'ETH va-t-il s'effondrer à 1 000 $ ? - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03YkxJWEtHWEpvNmhCbGJwRVNQNFdLSzlQdjhZVnpDbWNKb0QtZFBIdnlLQkM1eHdMRVl3MVVpNGVSUlV2VmdvMDlvaU0xbUtaMmdiRHhtcW9GUVBFZG9hdXZvTXg3eDZo?oc=5",
+   "date": "Sun, 29 Nov 2026 11:47:48 GMT",
+   "vu_le": "2026-11-29T12:00:35.139041+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Niger Dispute With Chinese Oil Firms Escalates Over Payments - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMFJPaHdGeUhiNFVJbGEycV9pVFVSdGNkd3gyTGJzYjVUbmdPc3dZM3J6eDJNN2ZnRWNOeXl1NTk3MVhDNXZLbGx1ajdONFM1MWJLeUNvd3RJdzBYeDlFbDRkc0otNWtkZkNROXc1RF9BeDgzNlNzVVZ6c3Z0WWNoa3V5a2FSVzBmYnVXSktnYkxuMUktTVhWWU5KcjRwQjBSdGd2bURHYzM4VXRfQzJuWA?oc=5",
+   "date": "Sun, 29 Nov 2026 10:53:53 GMT",
+   "vu_le": "2026-11-29T12:00:35.139041+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Bombardier Inc. (BBD-B.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qOHRMeG5hbWlmSGpPemM2N2t1MzV3TXUxQWJzLWFFLXpZenZETUdsTkh2T3lES1hGa3NXbUlCWHdDNmhEZDg1RUJhV1BnM3ZtT3NNWHhSaw?oc=5",
+   "date": "Sun, 29 Nov 2026 10:51:39 GMT",
+   "vu_le": "2026-11-29T12:00:35.139041+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 29, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGN5SlhIcXRreUR3aUdPdk5obHNZb1YyRHB5N1VaQVFzX0tING52YkRNVi13cnhKY0JIVmhGVk00MUc3UjN5S0kzTmhZS3NzTERnTkZXTXRBbUVibk1oTnZMaXdUaC14RHh3cmt2M1lxQWNyRy1LQmRaalBzZkg4bHpOVzlDMWt6dU9VNFFBU05fdzNXeTREOU0tbzhhRHRSTlJpbGpZcko4VzFZZ3c?oc=5",
+   "date": "Sun, 29 Nov 2026 10:03:52 GMT",
+   "vu_le": "2026-11-29T12:00:35.139041+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin price falls below $59K as WLFI crashes 65%, BTW surges 77%: Market watch - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hWGR3bTBqUnNVOFdnMW55UjFFM3prWl96TXVZZzItTVN2SHhib29vaUt6dTdHRmpSaUJjMmRYcnpkbGxLeXJJUkRSRU9aa1F2ekVMR0cwazVGZ0dRM1ctbFlRLVVoUjkyVnhhX1AwOFdwUXM?oc=5",
+   "date": "Sun, 29 Nov 2026 11:50:00 GMT",
+   "vu_le": "2026-11-29T12:00:35.139041+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Longest Bear Market Yet: Is a Drop to $44,000 Next? - Coinpedia",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORjlzVkVYYXRqd293cWZhZVkxekJGVm8yTjRXaG9pd1hMREEyTXBSZXlXMlRaVDYydGlWMkRfeHZnRWpuOGJsdDFFVTBHd0RUN205NVlfUkZjLUp6SkV6SUJEWExSMUNBUW4tZU1JMHRoUjhiMGl0WnlaMVZQWmZWUVhkQmFyNHc1cWxjVdIBkgFBVV95cUxNX2VmWUJlTHA1R2pBMHV2VmpZQl84Q2RLQVZxVU9HcHBsY1J5b1c0a0pZYVg2VGRRWnFnZUtONWFleHRxS1ltYzNnN0pOTWpwU24xWFNBUUtmSFp1dXdsRU43c3FWSFBJRjUyUG0wSExLNTgzUkhQMmswc0pGREtiOGtOM2plak5MaXhnc1lRckdpUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 11:46:01 GMT",
+   "vu_le": "2026-11-29T12:00:35.139041+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Share Talk Weekly Stock Market News Review, Sunday 29th November 2026 - Share Talk",
@@ -6398,62 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMGpCX1hqcDVuTXItU2hPaEs4bC1rYTJobEJHcUZESDlMRXpzVUJfcE1WUjROeTI3T0YzQWZOQUs3a01HTl9tTV9Db3BqaFh2ZGRHVnhUdWNKZkRZTFh3LU9fakxVNEJIM0RRVXF5QzZObFZ6dUhjTG9pVndwdTk1UldQUjJSeUpuM1ZpejdVRDk2SGdtbV8xWDhYUVVWeGlubjF6N0U5SHdTTVg2VUVna0wyQnpfa3JYOGtiTzF1M19vTVBFZGdHRGtnVUhXNnpGNlhkMV9NbXhsZnliODRv?oc=5",
    "date": "Sat, 28 Nov 2026 21:58:40 GMT",
    "vu_le": "2026-11-29T01:00:40.624616+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "PANW Stock Forecast: Plunges 9% Despite Earnings Beat, Can It Break $400? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOS2xkeEZ4cVptZ1RKU1NZQ2Y1WHhDc05zekhpVXkxbVU5RFhEYVowb3Z6UUZKSUdCWkNSaDlkTTBKYnM3ejZmdVlIOFVhTFdaVGo3d2ozcWpBQXV2UE9kRWZjemJEOFBkZXNBWjJQd1Y0S1Z5M0FzMWlXb2hkQ3N2MWJ4bFYtRm9rN3BjeTZaWGpBSG92UTgydnRkQ1RuOVZuYTgyUjZXaGJjMGM1bnNfbThPTXEtS1dTUlE0eExWZTVJcklhT05FcHVmckFYcVpQcWkwZGxfS0I5dXF2X0haWUhFeno5QWpNSmJyeA?oc=5",
-   "date": "Sat, 28 Nov 2026 13:10:29 GMT",
-   "vu_le": "2026-11-29T01:00:40.624616+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "HubSpot (HUBS) Stock Looks Undervalued On Its 72% Five Year Slump - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZXIyNmtRSjJrVGtGTW93ekcwNTZEXzVvdEd0cEl5WFJmdjFkTFJuMWFJQy16X1ZlNGFINzIzMmtMZkRsV0p5Q28zYnFrQnVvSFlmbzE1MzFKc0pUMjFmY3BfX0piVmt3RG52bS1BNV95cm9SbTMxV1AybTc3bXc0T21Gbmdjejdrb0tMSkRncU0xTUotelFTUWZuTnRIQ1NfMndqSWFjRWwtQTNRdkZoMlpSMDdSay1reHRnRS1kZThaRXRDb1Rn0gHHAUFVX3lxTE9lcjI2a1FKMmtUa0ZNb3d6RzA1NkRfNW90R3RwSXlYUmZ2MWRMUm4xYUlDLXpfVmU0YUg3MjMya0xmRGxXSnlDbzNicWtCdW9IWWZvMTUzMUpzSlQyMWZjcF9fSmJWa3dEbnZtLUE1X3lyb1JtMzFXUDJtNzdtdzRPbUZuZ2N6N2tvS0xKRGdxTTFNSi16UVNRZm5OdEhDU18yd2pJYWNFbC1BM1F2RmgyWlIwN1JrLWt4dGdFLWRlOFpFdENvVGc?oc=5",
-   "date": "Sat, 28 Nov 2026 17:12:03 GMT",
-   "vu_le": "2026-11-29T01:00:40.624616+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "CZ warns crypto could face 5 to 10 hacks a day within a year - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93M19qS2JSU0tQUmhURGZFeTlXQXpTakhvQlBvRkFyZUNpR0dCcGV3M1ZMeFdQci1EMk1WV3lSaVZBVGswOGdmZGFiQ1pobDhHWkF3RVVDSGZYY0JhUWxvRGRodXRMU3Nj?oc=5",
-   "date": "Sun, 29 Nov 2026 00:06:05 GMT",
-   "vu_le": "2026-11-29T01:00:40.624616+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Can Tikehau Capital (ENXTPA:TKO) Justify A Reasonable Price After Sigma Components? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUjZmOHloNnNOcmFIN0JJQmo2WEFsdmpZUmQ0ZC1LalJOc2g4UjVnNmVNbHVvZ3UzR0NJZkdUSXpQdmJmd0U0TXJSbWdBdzNydGNPXzBvWGk3TXBXejQtNGw0QXZfRmRfLVY0Qi1hdnM5MTFjY09WN09SVVpJTjZrSEdfNFRXYUU4Z3RlbnprSTdsUThJQlhrTDRRYm1ZSU1j?oc=5",
-   "date": "Sat, 28 Nov 2026 21:11:43 GMT",
-   "vu_le": "2026-11-29T00:50:35.508852+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Diamond Power FY26 profit surges 355% on strong revenue growth - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQXpJWUcwWGFTSXNwbFRwMllFNmlTSHo4ZVl5LXpBLXF4QkFTOUVCVEQ2RnN4UmREQXlKTGVXbmxacnU4S2J0U0RQMm01VE03eVc0SjNoM2F5c3BhSGhnaTYtcnRIMFVVOGRqdFdXb2RKc2ZUOENPbEE4REJXNVhfYXk0VndCZnpxOU03emJ0Q1RTSkU4QW5NZ1o3RWhWUGJTY0NmYkM5X1dRUWl3UUFHdWtILVFUb3phc3ZnVDUzdmlvMjZUcmxRaXFKWHBjand6NWJwcktCNDE3Tm16NV9yN0NFU1Y3eUNNbUcxV1loTTRST004UUNqRzRlQQ?oc=5",
-   "date": "Sat, 28 Nov 2026 06:33:19 GMT",
-   "vu_le": "2026-11-29T00:50:35.508852+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Trumps’ Crypto Token Sinks 50% as Billionaire Ups Attack - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd0hoekpQejZBQm1kR3pDUGRUYVBMZlhjb1EyTnpNWkxNVWpPeVlDQ2Q5VHphSTVrX0IzMzhqMThBTFR0aGd5SjB3X3Z1d1ZJbFpYeGIwRGRzUTdjc1BmU3FBUW9UaEZ0WkYtc09RVENzelJhZTVzTU1aNG15UXh0eEtqX0lNQWVlaHBfRk1QR3ZGVllXZms2R25EV01Mc0J6RDhMYVRaMjJWMlZTdlJGdzluTkw?oc=5",
-   "date": "Sat, 28 Nov 2026 20:27:25 GMT",
-   "vu_le": "2026-11-29T00:50:35.508852+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 French Dividend Stocks for Steady Income as Budget Risks Hit Paris - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLXVFUDlaS28wNUctU0o0dXRNcHJEc1c3NHM2cmxrcGdOUmdzcTYtcDVtUkJDY3dYRi0zZWp0R05NcjhYaTAzdnBDUktLR1lMU0JZbEdYbF9JOFdnNmNUNy1QaWxDU2ZtUE9UaTdoY3hBR3JobUktT2l4VjNXX2g0S0d1TnV5WDYxbmFOSk90cDEya2Y5eWhsSXFFQ0FVOTJiQUg2b0xnaW12VWV1dElrWkVldlZJU0NnNk9DTlpfbnR4SXhxOVRQOXAxUHpiSlVNUFFkbWh2LUY1emvSAeABQVVfeXFMT09kN1M2Tk91ZWxESU5LWUxWNjFYSU55emdyWVQ4MmJySUg0Z1hVRmItd0lka0FfcVB1Ym1lUFFERVpwTXZYbkxMYjhaTlY2N2tWOWNBcURJRWlhNnBFLU9DRkhIckZUZVdMb1B3bFVNZkIwVVZGRFB0Tnhpbi1VNzh4TkNqYm41WW9iM25fQlhxbDFEVVA0TTZ0QWdXbDZ2RXVUeFhPM0dBNUZXZW9yWHJnNWl0Z1VFcUhQQ1htSFQ3XzZvenRfQWFfbW1nN0VYMEN0TFNwaVlhOXpya291UmI?oc=5",
-   "date": "Sun, 29 Nov 2026 00:14:47 GMT",
-   "vu_le": "2026-11-29T00:40:35.824835+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "European Stocks 2027 Outlook: STOXX 600 Targets and ECB - Intellectia AI",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWkFpdG1DM3JzeHhiaUpCbXJKcjhKZS1jRHZ2YTAzZVFJU2dlaEQwUEdhMkRjSUlQM2ZfZVpGU0V3SHVnMHNlYXBqRmROREFHZWRQTEktbnd0Z0NPMmpvd0NmX3U0WEVBRlQ0eFZQX1RFTFJFSk42alI2UDU0UktZdzh1N3AwSDZrOWVOSnR0b3poblNKc1FFYndONA?oc=5",
-   "date": "Sat, 28 Nov 2026 16:10:36 GMT",
-   "vu_le": "2026-11-29T00:40:35.824835+00:00"
   }
  ],
  "erreurs": []
