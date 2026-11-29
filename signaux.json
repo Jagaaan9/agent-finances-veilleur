@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T01:50:34.898443+00:00",
+ "mis_a_jour": "2026-11-29T02:00:35.814997+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54168.09,
+   "prix": 54145.75,
    "devise": "EUR",
-   "jour_pct": -0.19,
-   "mois_pct": -22.18,
-   "volume": 1.2333684,
+   "jour_pct": -0.23,
+   "mois_pct": -22.22,
+   "volume": 1.26209677,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3393,6 +3379,20 @@
     "mois_pct": -12.26,
     "volume": 692191,
     "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 2.1,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Acheteurs à creux : Nvidia et Anthropic — qu’ont-ils vendu ? - Invezz",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQR2xWRXZQRGl6UU5xRnNaRDV3UkhhdDRhNVlvSkNyQkJSZUpacG1mT19Idnlwd0RZemVBbGVEMDVzTjU5WGpidWZ5Um5sTzZ0X193OHQ1YlZhRk5ZTWVVZFhvZUJ4ZE9GZVBhQ2N6R0VaNkVLdVBSYU4wWXBGV283YlNnc1ppT0NPcEhkakJqRW5fdUUxQ2ZtN1A0R08zd0E?oc=5",
+   "date": "Sat, 28 Nov 2026 10:22:00 GMT",
+   "vu_le": "2026-11-29T02:00:35.814997+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Real Yield Curve Hints A Dollar Top Is Nearing - The Dark Side Of The Boom",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVVVoanFVeC1Ta2hLZEZzOGtUeEN5dVZvYlBsUllJLURmcWZFRzV4c1ppRWg4Qy1wWEFXUXR4b3U3R25VY2hSWXBLVWllUV9EelA0Mng5OEJXeWVxbFk1eFpCaC13LWV4Mkg4c3lwajdwTmlacTF3X1JIRVFvamhkLWcyMWNmZw?oc=5",
+   "date": "Sat, 28 Nov 2026 08:30:55 GMT",
+   "vu_le": "2026-11-29T02:00:35.814997+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nvidia's $3 Trillion Rally Raises New Questions About Wall Street - The Financial Exchange Show - iHeart",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzNBbFZIRG5Wd3l3YVlVNVVuVExIeURmcXpleGVCNDNGMEpnYTNad3FRRnZiRTV2VnJzUHc3b0FaaGhuR3BHUHVmUk1DaW1neXNzXzdyRmhPMENYNDdxVnF6V2Z1dnBWOVNtZUlNZlVBRHd1MGRWOEY1aDhYZ2ZOMXA3N0N1OUdHc2tFdVBsbUozMHZCalRlRktaakZ3cmRxX0RnUDUwWDFYazl4VUE?oc=5",
+   "date": "Sat, 28 Nov 2026 09:33:20 GMT",
+   "vu_le": "2026-11-29T02:00:35.814997+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui, 29 novembre 2026 : Le dollar américain s'apprécie pour la troisième semaine consécutive. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU3BOWHBqSGs0Q2JJMVJEUjhuZHd2a2pXaVF2YllZWTlzbDZzdnhyQnRLZGRURjB2a1NLU1F3bW84U0V6c1ktSXBjM1hhRFlaaFB1anBaNVM2cEFLWEN2Z3o3QTFnV0txeFh1LUZ1RTlfbWt0Ui1YdEVvYklhandENk5hMGl5WV9VaW9USGN5VlNuc1JXaVE?oc=5",
+   "date": "Sun, 29 Nov 2026 01:41:56 GMT",
+   "vu_le": "2026-11-29T02:00:35.814997+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "DPC Dash - Domino's Pizza China Wins Sixth Seven-Star Award, Underscoring Its Quality Control Advantage and Sustainable Operating Efficiency as It Expands - Taiwan News",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CdFozRENTM193QkdKNFloaXhyZ1dqaTd6UFJzb1JsTnZTWV9YN1lhU1NNVGVXSU80c1ZMSElYa2NNS1R3am8tdkJHY2VrMnJfWUlzM1ZWYzI?oc=5",
+   "date": "Sat, 28 Nov 2026 03:00:00 GMT",
+   "vu_le": "2026-11-29T02:00:35.814997+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Sports Weekly (11.22-11.28) - Big News Network.com",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaEd5MUY3Nnc2empFbEpwM1VzMG9JWWY0LVdsWERnTFN6Rl9hSllET19mTE1kWHp4bWdXd3J5ZEhlSVdHdnRhNUtJOGQtVjZfemhEaXJfbW9sNWtoTUM2NUk0MTNRTUFOalBXN1Azc2w0LVNpdDM3VzRWd2pxTVRKeg?oc=5",
+   "date": "Sat, 28 Nov 2026 02:20:00 GMT",
+   "vu_le": "2026-11-29T02:00:35.814997+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Right-wing influencers likely got paid to push AI talking points—but by whom? - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1VdWpucDBBVkdadEtfQkRNYlBZMUxsSUtCV0ZFR3pPWHNZWTZVYk8tbnllOWlXRVlMVk0tREhNN2NQb1pv?oc=5",
+   "date": "Sat, 28 Nov 2026 22:59:50 GMT",
+   "vu_le": "2026-11-29T02:00:35.814997+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Reddit (RDDT) Stock Could Be Undervalued On Its 61% YTD Slide - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN0xSeVhtTHJSYl9rTDRncnZfa0g1NVpJb3d2Njl1djZONkN5UXhVMUZRSXVyeGZRaWc3bFRtRmZrbi1PMEZEalRqWFB6SEQ1SWwzTHZHUU85NGNuaWZTYVBGVkNpU1JoSmZjaXc0ZGRWOHQxQndMNlhCRWFJaVQzY0JQb25qZEFvQUM3dXY2b3VuaExlS3VJaXM0N0FBN0dxa0E?oc=5",
+   "date": "Sat, 28 Nov 2026 19:06:46 GMT",
+   "vu_le": "2026-11-29T02:00:35.814997+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail",
@@ -6398,62 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcXkwWlM3RmMwcUplTnh2cDFyNFFHX0VHcW1xLVFSZ0NMcFhKMVNaVENwdEFmSzhsZU1aMXlqTC1MMVlRaXBWWVdLS216YmtseWlKWFNtc1lfSWhhSXA2UXB3TEF5Qk95eHBoQlpHSi1TSjRTSzREeWs1S3dIekx5VnhkREZPZWIzbFVoVTZmMGhyNV9waVRfRmlSRQ?oc=5",
    "date": "Sat, 28 Nov 2026 15:09:58 GMT",
    "vu_le": "2026-11-28T15:30:35.241221+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Honeywell Aerospace And 2 Other Top Space Stocks - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFhVanlJSjduMVN5djNNNlVpLUZTQlAwYTduekdqaU9kdjItLURsb2p0TTRGZkxPV3FBc09WajBLcDFQeUNrMjhSZllnZjZ6eThPZEZ1Rzl5ZVFTMlVMMkNkb3hjcXd0N2twWm5mWmh5T0tXanIyVUI2dEZ4Z0hiekpKZWMzYUVNcUtGbWNfOU9xeGt2cHRxZmFMSm8?oc=5",
-   "date": "Sat, 28 Nov 2026 15:10:06 GMT",
-   "vu_le": "2026-11-28T15:30:35.241221+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWU4zRy02U1NHangxbGdFenNObnp1RUJHRFVxaGwzN3R2N2dLMWNqTDRhT3B1anNWemF6a3p4b0VqcUNZeW5EYUdKMVlLZTVrbW5jZnNZWVN4LVBuVXFiU2pBeFNPYzdBR0dLSWpackR4eEwzWjlfd3Zfb2RsUm51X00xZlZJVFFEMkd0QTBwa1BVR3JCcUNnUEhrWDlodm5KNHlXdQ?oc=5",
-   "date": "Sat, 28 Nov 2026 15:02:00 GMT",
-   "vu_le": "2026-11-28T15:30:35.241221+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Peter Brandt Says BTC's Four-Year Cycle Is 'Out The Window,' Warns A Slide To The Low $30,000s Would Be 'The Doom Of Bitcoin' - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQmh0N0xreDI0SWNjMkJrTTBUdUEweW9EdF9jbnVjZnJuWGhOYlpqbl9tNGd2eE8yenFrZFVadDhWMHRxRnNuZzVaYzdydUh1VEE2dmVuZ25lWHJNQkhaRHpfbDlBaTlZd3lSbElXVkkyY21GcnVETVV3Y0o1MHdJMnRadmU0akFzY1RfTUxPaTA2bzh2b1JB?oc=5",
-   "date": "Sat, 28 Nov 2026 12:20:33 GMT",
-   "vu_le": "2026-11-28T15:30:35.241221+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Best Large Cap Stocks To Keep An Eye On - November 27th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnZhb0FPQzZsMXZtWk5ZM3V5MG9jNk14VHcta080R2F3OFBjeENaSE9rZ2VZRDFvbEJ3bG5CRlg2TlV5ejFXTFdXYmphX2NnUDNITWl3cUVVUXR4WHZJbXlIMWlkVVduWFVBZHlidlFVLUc4cWE3bGRFWS1rR3VRclM5b19zTnVIOUxGU1BXMTBYb2FhaWdkcXFYLWttRm5uUWVNaS1nZG8xRUtNYndSc3Rn?oc=5",
-   "date": "Fri, 27 Nov 2026 20:27:24 GMT",
-   "vu_le": "2026-11-28T15:20:35.458905+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "CrowdStrike (CRWD) Stock Jumps to $217.20 on Zscaler Deal - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU5KMmtiby1adG9wUzZ4NXBybENiWC1XbTRfNVl2X1pVUDhtTVRGNzdEdFRUZmRzTXpUZUo1Rk9XcXY4bmtCVkJhN0o5UjFyWFZqbjlWdFJDWC16WWJ1TFd1MmhJU1Rab1paa3dVTUszUFN3WDFCM2JzYkJoZFZTRUEydGdCVDd6SEREeXNlTlU1YnlHV1VUeGx2ZWlsQzhtMmw3WUZfbXIwWGJhOHFqTUdR?oc=5",
-   "date": "Fri, 27 Nov 2026 18:29:59 GMT",
-   "vu_le": "2026-11-28T15:20:35.458905+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "US Stock Market Weekly: Nasdaq Jumps 6.7% - HDFC Sky",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYy1jaXN6ZDlKa043Q3pnbXJQaVlENG54VUY5RklRWi1EUmFuUF80X3pSWXo4d09hVng0UFZjWnlfa0dsMVdObFhnaHZXVksxd2pMdmxLSmkwc19INms1T2NSSXNWTlNJNTQ1UDJZZHJLSjVDT0NGbTRFVmVYcVdKMUtxWlFnXy1PeUJqck5Ed2ltaXktTS0xeFNZbnd0OEo5UGpEY2trTQ?oc=5",
-   "date": "Sat, 28 Nov 2026 04:58:12 GMT",
-   "vu_le": "2026-11-28T15:20:35.458905+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 US Defense Dividend Stocks With Strong Balance Sheets For Safer Income - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTkJMZEo0RFVNLTAwOWp2UGZpbHBSeGlPU21UU0dvazBCcS1OZU9WcXY0M045VDlCMVFkN2hPQ004NXBuLWtfSzkzTmFZT0hZT0h6T0taQ3lPOUtXcVR0SGJCVmhrNlhLSkNfM2J3VklKb09lY1NRS09BVXV5NHRaTzB6ajl5NmZkOWpLWlJ2cDE3NzlZQVFpZE9kaWgtdXdvdVBmNjVndmJJLTRBWDNEQk5qZlRrOHcza0k2bVpNZExKVHhDQ0xxQWRYMkFIS19C0gHWAUFVX3lxTE13Yno5T2otU29sMkRQb3NIaGcyRDg5a0dkdFIwUnFTeE1jQ091eUYyTjZxLTBfc1NqQjllVzhwNjduanNQYWdaY1MwYVJBT2FBOUNRS1hGSkdURDB5a3lZS1owMndwR3hIcE1nSG1YMEw5aU03ektBN3dSQ3I0cXY1THRob2llc2FmRWtlSTd1ZXd5aUUxa09jbzVGb1U5Y18wdjNCbDFkZDZiMG1fNXBKbVJKRURJU0w4eVBQYTQwVER4eVN4YnQ4d0NQaXcydUIydDUxQXc?oc=5",
-   "date": "Sat, 28 Nov 2026 15:10:23 GMT",
-   "vu_le": "2026-11-28T15:20:35.458905+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQbXY0MzI2ZmlhNHJSMUt3TFhuX0hrbHY2WTUtTVRWbzFGWU4wUEM3Z3d4aEtwc19oaHluNVpwTFNQMFFDN2ZlSV8xWjRHZXZzdkJnbGt3N0V2RV9CMDE4cjNzX2RROC1LYXR3SmU2bXJQeU51Y0lYZ3FxMW55alkwR25ua09Pa1RRMGNST0ZscEJiRlYtVmV2dzVwYzVhWHNCaFA0eGZNMXZTUzJhZVphSTRGcXRRdWVWZzB3WFc0WGJ4aWIzLW9MeFRpcC1uRC1HWjliSFpVakl2S21mdFY1c2VZLU91dlRsekF1SWlGY1BJRExrYWZlTTJjMEluSlItLTRvaDV2VHp2d1R5MkJ5R21RbHkxdw?oc=5",
-   "date": "Sat, 28 Nov 2026 15:06:00 GMT",
-   "vu_le": "2026-11-28T15:20:35.458905+00:00"
   }
  ],
  "erreurs": []
