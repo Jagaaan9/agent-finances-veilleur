@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T10:10:35.857291+00:00",
+ "mis_a_jour": "2026-11-29T10:20:39.332607+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53615.36,
+   "prix": 53350.68,
    "devise": "EUR",
-   "jour_pct": -1.21,
-   "mois_pct": -22.98,
-   "volume": 42.26615274,
-   "volume_relatif": 0.2,
+   "jour_pct": -1.7,
+   "mois_pct": -23.36,
+   "volume": 48.47031888,
+   "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,34 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3413,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
+    "devise": "USD",
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Fed : probabilité de hausse des taux à 99 % | 28 nov. 2026 - www.tmgm.com",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lT29MWFhQcjYwdU5TVzRFTXVFRzFHeTd1WGxFTnNVOTVXZjlVRWw1NGkxSjhoMXRjX3pUdFZtRkRGaUFkajNHUGtqQmtIeHczMThFVWFWWmdzUWMxWC0wTjNka0k1cHpBRmNwTFRzZ2tnRm1nLXpJRlZ0LUc?oc=5",
+   "date": "Sun, 29 Nov 2026 10:10:47 GMT",
+   "vu_le": "2026-11-29T10:20:39.332607+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "META_TITLE_SECTORS - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XajJqX2VhUGNUSnFtR0VJV2NJNnFJZC1TZnMwaThWZW01YlpBRGROZmt6eHdSaThnYV9VMDBxQ195aUhEX2x0TFZVMlROSjJUazd0MWJyUzkyZ2tzVm9PN2RmNXlkLWV0cmRWSw?oc=5",
+   "date": "Sun, 29 Nov 2026 09:00:20 GMT",
+   "vu_le": "2026-11-29T10:20:39.332607+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Top 19 PSU Stocks In India To Buy In November 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14aGtfQTlCVjdRUHNUazZWXzBOU0xzZU5KNEpXTHRJTTMxbU9ueVVIWml1bmFFdktuQTNsZklJWFFkSGtGS2FqMzRxd2Q2TERKTjdqYklQWnhNV2I2dEs3eV9uOWh1bU1HV1JlMWRuaUowUjNZNGNxLUlR?oc=5",
+   "date": "Sun, 29 Nov 2026 06:50:57 GMT",
+   "vu_le": "2026-11-29T10:20:39.332607+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "eSoccer: Montpellier (Kitana) vs Nantes (Moana) - Coinbase",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY3ViWXZnQkE5aWswYWd6VG5YeFhIMzB6WFVqdmpCUG1kT0ZYV3pnQ3duY0tQXzhPZldTZHZ5WUd3OHRkYTQ1M1hVcmFSeDJ0YjBLTGJkT0FOeUJNRDVKTFdTVW9rampSM0hkM01FbXNhOTJWX2lEN3RFOHMyRVQzMWpfdnVyNWpzSkE?oc=5",
+   "date": "Sat, 28 Nov 2026 14:23:00 GMT",
+   "vu_le": "2026-11-29T10:20:39.332607+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Why Is SKY Going Down? stUSDS Crunch Spurs $25M Plan - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc1dGTjhDd2J4MnI2dUVrXzJGclZGbmwzclNWQ1VpaWREYjFwaGNSRFRfSV9IYV9yaE9RUHFmRExsbFZLS19BWUprbEJxUl9RNm5icEEtOTlhMkdXZ0NGZmJfSUduaHI1OVI1aWUzU2FHZnlSeEdiVWpQc01mV2NzZG9rZV9qVzVkeUVaYnpGb203ZWI5QXBLd1RyN05kNTZ6TUxLblVUWU02QkE?oc=5",
+   "date": "Sun, 29 Nov 2026 10:15:14 GMT",
+   "vu_le": "2026-11-29T10:20:39.332607+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Analysis: Is Confidence Still Struggling to Return? - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUNsMFQzbURUS0NfdHl0cWdSWW02cjlwMkpHQWNoUVBLNzBWbWxLcE0wUHh6Z3N0YjE4YXBVQWlMazM1eG01Mk1DRWJET004N1N1VWJtSVdhdldxZFlTVUt3QU02d3NMSm1DR01SMlB3dFdHMWNjc2g3VzBsNEpqbXBBblJDelR3a0Q2aXJ1ZU1BOXd6Nm5MNTF0TTR6SmYxYldnbG5ZWGwxNnNOV210R2FR0gGyAUFVX3lxTE9BQ2wwVDNtRFRLQ190eXRxZ1JZbTZyOXAySkdBY2hRUEs3MFZtbEtwTTBQeHpnc3RiMThhcFVBaUxrMzV4bTUyTUNFYkRPTTg3U3VVYm1JV2F2V3FkWVNVS3dBTTZ3c0xKbUNHTVIyUHd0V0cxY2NzaDdXMGw0SmptcEFuUkN6VHdrRDZpcnVlTUE5d3o2bkw1MXRNNHpKZjFiV2dsbllYbDE2c05XbXRHYVE?oc=5",
+   "date": "Sun, 29 Nov 2026 09:39:17 GMT",
+   "vu_le": "2026-11-29T10:20:39.332607+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Cours, actualités, cotation et historique des capital-actions Vanguard S&P 500 ETF (VOO) - Yahoo Finance France",
@@ -6412,48 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMjdfNjRKeEtDc0tNRmJ5Y1l6Rk9tbVpXX0x3U3BTUkgyeWs0TWZyX0xFZVJIYzF4bEdqTDhULWZvRTJpeFFmX1dYTm4yelZXSE8xRFdjWUZYbm9heHF0cHlBdFc1TFBqZzhlU1BZakZNZWtGSVFqUEhxRDh4cjhreXZiNm5zRWZUXzVuRGNFZGVUS3RfbWRCcm1PSmVhVjk1ZTk0empEQVJ3b0p5QzVR?oc=5",
    "date": "Sat, 28 Nov 2026 22:06:43 GMT",
    "vu_le": "2026-11-28T22:10:34.882296+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic perps: How they work and what to know - Kalshi News",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5wVmFmQ0k4NXIwXy1LSTdUd0dscWFGeS14eVhwSkNDOVFlVHp3a0NhRURHUjZsM3RLT3NScUdPLXE3bmJvWkxjdmlMWUlDSXAwWkl3?oc=5",
-   "date": "Sat, 28 Nov 2026 21:56:31 GMT",
-   "vu_le": "2026-11-28T22:00:40.476391+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street’s Great Escape: 3 Rescue Squads Fuel a Thanksgiving Rally - Investing.com Nigeria",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDdEd21PcnNlY2EzcGcwNUJrSTVNVG8wWF9LalpaRklFYUpWeU1lWEg2ZVlKd0JrTFRVSmtNcXcyYUFTZUhDdU5yekVGZXVJMmI3ZldZanFTa2FUZVJYQkh1UzA0eVJGOUhqa1pKanVQSGRGeXpnUXljNXdqTGhEMW02OFpPS0NKTjlyWm5NaGJSWGdCNXc3RnduRUluREUyN0ljSURfUWJDdnRJ?oc=5",
-   "date": "Fri, 27 Nov 2026 22:02:17 GMT",
-   "vu_le": "2026-11-28T22:00:40.476391+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nTmo1SVdqX2JKb2FzcU14UWVpLXhQU2Z3Tm9hOHFDNzFwQlZjSFdTdUF5a3phMmlQM0JUZXc0d2lCZ05Va0pNV0lQZ0FHWDMwWDc2QU9uMHduM3FBeTdjUExXLU9YY293M0hLQmJUaFpzSnNldHF4LQ?oc=5",
-   "date": "Fri, 27 Nov 2026 22:12:28 GMT",
-   "vu_le": "2026-11-28T22:00:40.476391+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "SanDisk (SNDK) Just Unleashed Another Massive Rally - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQmsxakdCMjhSSWZ2ZHlvQlJGV0J6S0ZldEEyeS0taEg4SXNEbi1vNDU5UVpDOFJ6X0hMSHhMMnZQWnNEZGEwUFE1eVQ1RHN0ankzSzlKVzNfUWhXa3VrbTJ6NlBObThnMDUwSWRHR1pJYkZHOThISnpHa0hKQzhBMTdpbE85U3BGeE1XTXNBemk4SU5XcDgxOVFFX2tGajRUN1E?oc=5",
-   "date": "Sat, 28 Nov 2026 06:14:00 GMT",
-   "vu_le": "2026-11-28T22:00:40.476391+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "South Korean Stocks Surge As Policy Support Hopes, Tech Rally Lift Kospi 4.34% - BusinessToday Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORVgxSFI4dVBSWnhrdFI5T1dKcGhMRUNJcENrT1N4dTBPclo0R0JIQmgwYTFTaXBzamtIWXhSbVJTTTR3aVZQZFFOMUEzYkRBVUQteHRTZmJzLWxzOVFIVUt4UjN4UmNYVGJBMk1mU2lrb24tc2pVeEM3cWtrX1AyMTVRZi1CNG0yYlYxM0wxLU41dXhrR1BZYnNCTk9UNWpYa2JRMGdwc0xFTmlMWEV6TW1NQnIxbk04Y0RwWV93?oc=5",
-   "date": "Sat, 28 Nov 2026 01:25:00 GMT",
-   "vu_le": "2026-11-28T22:00:40.476391+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India’s SEBI weighs exchange platform for pre-IPO shares - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDE4YWJ2eXU5WVBFMFF1aXNYUHRlbmhsYUd6U2xULTNqb2liSUZjendjS2VLMkQxQmFveXRtR000eUVtMHFrai1fZG9vdlItT0hZQW9JRXJ5TVJaWGhkb2hoYkx5Sjgyb2Q4TjZzZzdpLTRMeUl6Rm9WOWFTYTREWVgzQ0hscy02amlPZUpvYkZMTHd5U0dJcEJVVV9uLWJ6WlI1WS1uaVNJSU16OW11Rw?oc=5",
-   "date": "Sat, 28 Nov 2026 13:32:44 GMT",
-   "vu_le": "2026-11-28T22:00:40.476391+00:00"
   }
  ],
  "erreurs": []
