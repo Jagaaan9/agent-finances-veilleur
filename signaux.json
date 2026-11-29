@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T10:00:35.641677+00:00",
+ "mis_a_jour": "2026-11-29T10:10:35.857291+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53639.09,
+   "prix": 53615.36,
    "devise": "EUR",
-   "jour_pct": -1.16,
-   "mois_pct": -22.94,
-   "volume": 42.04140783,
+   "jour_pct": -1.21,
+   "mois_pct": -22.98,
+   "volume": 42.26615274,
    "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
-    "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3399,20 +3385,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3423,6 +3395,34 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours, actualités, cotation et historique des capital-actions Vanguard S&P 500 ETF (VOO) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XeXh1eUhnZnZ3b3UtbDlUdmllRkt6a0FjTkJoRGxOUXhPdHozY2ROTlhUbl8xdkVZRGJHOWpUcUxBMEJkajROYlc3NWdxT1BJSmRVWm9FVTZFZkFYVERYTQ?oc=5",
+   "date": "Sun, 29 Nov 2026 03:42:45 GMT",
+   "vu_le": "2026-11-29T10:10:35.857291+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Startups bring new ideas to India's chocolate-making industry - India is making chocolates from milk with unique bioactive proteins & less fat: Kutch's camel milk is making world take notice of desi flavours - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMilANBVV95cUxQNGxwNWJaYml6NDNDTi1qYjVNWmhNazlLeGFEMUYwOHJtcWxkMzZYSHFOWHVLZUhFS1M3b3B4bnQtcWV4ZThFelZzd1NYZkZVMmduWjROc0tfWVhGbXZZcmtYek9HSnVyVU5kWmFFNXBaaUFTRmhwRG80a3QtVVVxQlk4NzhaeEpLOGFpRGViT0FrLUZtZEU0X3dQdEpoajBrS0FMMTBTWWl1TTFCa0Y0OV9DMjBIMWlERjdJSmJBRGJTMmFqY0ZvTWc5WkVZOFRrZ1Z1akMzYWhSVl93NEJqdFlSMGhqcGlqRHMzUXlQOENyWVVCVTdGMXVsa1pWMHJsTEI1Wkk0dnloN3F4YVFpR2NrcjkxSGVUNmIyU0ZfY05fdkl0eEVQZlZINnVLVEZDbUJSV3VWRWdIc2RxclpWUTltQkk4aVE5V1RXOUM2Z0NvX0xzV1EyZjZhaVg3cFBBWjVQaks4RVZuWDZNVXJKU05xa1h0UFJSZ0RTVG1ldnBwWmp1ZG1vbFVuSlQ3R0ZWNXNNdg?oc=5",
+   "date": "Sun, 29 Nov 2026 08:59:05 GMT",
+   "vu_le": "2026-11-29T10:10:35.857291+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "PepsiCo, Inc. (PEP) latest stock news and headlines – Yahoo Finance - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjQlgtdDAxQ0R4U1hxTWRIb0Zqb1dkRl9LdUx1MElibFdDdzRWSzZYaUU0azVnX0lXdExMdWg1TUFaWmY4cmRBV1NvWF9qSjhaWVBSLXhVbw?oc=5",
+   "date": "Sun, 29 Nov 2026 08:56:20 GMT",
+   "vu_le": "2026-11-29T10:10:35.857291+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3hZTVpvRUcxS0NhLUdKd2NEZ2NXUlUyUU5JUC02TjNtamJvUHRGUFJvS0lhc1Y2UlFiX1ZnWk9aM0Nld1ZlbVl3ZWFOb3V6MUVrRHJuWlc4VXNpQm03MnIzSThwUnFkQzZaZDZBQU14V2x5ODBXVkQyNEUzVUJCNi1fcl9UbFc4b00zYWdQWGk3SlctVXE4NU1acmxCcXNlQjExLVRIMmlpajV3WVE?oc=5",
+   "date": "Sun, 29 Nov 2026 10:03:53 GMT",
+   "vu_le": "2026-11-29T10:10:35.857291+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "ChatGPT, Claude ou Gemini : 3 IA testées, 1 gagnante - shattered.io",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMDE4YWJ2eXU5WVBFMFF1aXNYUHRlbmhsYUd6U2xULTNqb2liSUZjendjS2VLMkQxQmFveXRtR000eUVtMHFrai1fZG9vdlItT0hZQW9JRXJ5TVJaWGhkb2hoYkx5Sjgyb2Q4TjZzZzdpLTRMeUl6Rm9WOWFTYTREWVgzQ0hscy02amlPZUpvYkZMTHd5U0dJcEJVVV9uLWJ6WlI1WS1uaVNJSU16OW11Rw?oc=5",
    "date": "Sat, 28 Nov 2026 13:32:44 GMT",
    "vu_le": "2026-11-28T22:00:40.476391+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Where Could Stellar (XLM) Be in 10 Years? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWUhBQ0ItVklJeVBLbnIxTU0zX3BXSE81aFFVbUVfUnFDZE9Qa2JZWGExX2R4UGd4MTNjVk9pNXdlcG42eGpPZ3Jkb1VhLTdtMzZMSjcycFZJWUQ1MXYtMnBxVnZobm5nQ1RIYWtxWFZ2TXBPWERmUWgwc1A3dGZUVmtGR3h2T3RFZjFFLWo5NVNaaHUxc0hWSmZYS1duZw?oc=5",
-   "date": "Sat, 28 Nov 2026 21:43:00 GMT",
-   "vu_le": "2026-11-28T22:00:40.476391+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Vitalik Buterin Defends EIP-8037 Amid Contract Concerns - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPejY1a0gtdFJzMUhfNlhVWmZXSUpVNFhOaWctdjJCNC1TVkVaOGhRSWhLdlVXazBHWVlUTlhtTDJJZENZeGJJYnpGcnRRbHE5LW9mN1lLUjBiU3I3T1gwdWxzaDNzOVN6YnRBT01wb2MxQnlGYUg5YTc1ZVozUWZrSVFkRWQzeklsUkVsNE04S2dENEw4SWszWVpadUJGaTZKMmwtYnJvZ01HcWpDaFJud3hNMnFGWm8?oc=5",
-   "date": "Sat, 28 Nov 2026 21:55:19 GMT",
-   "vu_le": "2026-11-28T22:00:40.476391+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique interactif du cours des capital-actions (O4L4H.NX) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mc2VOaUZfRWNQamotYWc1X0hNejIxXzM2SmhNTkZxanI1SHVoQlpRT1lNZWJ1dV8yRVZtUmJKNHpVbWdyTXRmTkQwNjFhRjdrc0tVcnZ0U0xqSDBQQzMw?oc=5",
-   "date": "Sat, 28 Nov 2026 14:28:45 GMT",
-   "vu_le": "2026-11-28T21:50:36.230330+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les cours de l'or affichent aujourd'hui, 28 novembre, une forte reprise, les acheteurs étant arrivés à point nommé, ce qui a propulsé les cours nationaux de l'or à leur plus haut niveau en une semaine. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYmJ3NUdCSkRiVXFsQzVOX3N3LWtnV1NKeENHcTcybVhrY1RsTUgzS1g4OW80VTJTZUxuUkozMnY0ZjA4aWh1TmFWMzJ5czZvLVUwQzBvdDQxNDRuaV9DTmNLUHQxQkRGLTdBWDVHQnNqakk0Ul9US3QwUGxYcG5ZZ1hpcDMtckl6dHVxbmdSckdvQmo4Sl9IalI5YS1DZEdXMVNfS3ZCVlVhN0h0SUxwMGFMTVRVWUFMRlV6R3VHY0NSa0ZFTktCQWMwR0dWOEZkenROcG5n?oc=5",
-   "date": "Sat, 28 Nov 2026 03:15:43 GMT",
-   "vu_le": "2026-11-28T21:50:36.230330+00:00"
   }
  ],
  "erreurs": []
