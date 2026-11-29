@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T09:20:36.821487+00:00",
+ "mis_a_jour": "2026-11-29T09:30:31.539560+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 53817.58,
+   "prix": 53703.88,
    "devise": "EUR",
-   "jour_pct": -0.84,
-   "mois_pct": -22.69,
-   "volume": 39.87066528,
+   "jour_pct": -1.05,
+   "mois_pct": -22.85,
+   "volume": 40.34412575,
    "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
@@ -3385,16 +3385,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.2,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
     "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
-    "per": 14.4,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYk9EZWp5RTJhNGh0U2d4cE9GUTZkNzhpVDF1c3lLMWtNajg0c1NOT0pQYnpCLTNtNGxIanp4WlZ4MHZMNlQzVVdkNVpxeks2Sll0S3hoQzNZS1Z0SERNVmxtTmNkNWNVNWRLbDRMejZybmJ2bUNQS0tfX0dVZFNjSVphNlZoMlNvMTVTand0Vlk3THBmUXVUcVFNQ0J0T0NFRWNPMlFZTFVsaHRCRF9MY1lHRlhsUVFMMmIzVkQtR0QzbFQzTmYtM2toUGVvWU9GQlFsLWx3?oc=5",
+   "date": "Sun, 29 Nov 2026 01:24:20 GMT",
+   "vu_le": "2026-11-29T09:30:31.539560+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "'The Stock Market Is Closed, Chainlink Isn't': LINK Launches 24/7 Feeds as Its Rally Gets Tested - CryptoDaily",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkl1WjQ3NXZBMElWbWp5aE5Tc3JTVDI1dlRvSEYxaXdYWGlIc2NuUGVjdUhWTGdzeUp0ZjZ5eVdFZWlsS3JjX3VOb09GaXVsZEIzdG5UODlGcnpwQ1h1ZkZ4NkhjSHM0RE0tS3RKRnB4SENoNm5SV21VT0wxc0JMMEpwMDdkbGdmRWcwYUFQLWFUSzNGdWl2NWtQQm1wRzlsbV9WQ3BxRTJuWXJ6R1lqZWZZOThUcjBnS3c?oc=5",
+   "date": "Sun, 29 Nov 2026 09:00:00 GMT",
+   "vu_le": "2026-11-29T09:30:31.539560+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress - France 24",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSGhiX0pIU3RDT1gxbHpjZFBDbUVOUVo2LUtNenlVRGJreHlLYXlZS1hSWGdwTW14d0MyNFRaZjBtZHIwWmVVNlM4enBlMTA4UjFCemlhUDEzZ055OUJaWnIwRkViUTI2eVhjR09KNWQzTGNWNnpqa0dXQVlKQ2IxZ2hPT1duSUVTRUhsdEJwbjRtTUdGLW5UWGZCMzMtV0hzckhOVWpiYk41V3ZqT0JwdEZSaWU?oc=5",
+   "date": "Sun, 29 Nov 2026 01:25:16 GMT",
+   "vu_le": "2026-11-29T09:30:31.539560+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVZEdjJaaC1DWFNkdm5icjlKRXNTUHJFdXVjMnhTdGJ3YnA1dnFrY3hWX3lPaFpkQlV5NFpfWnE4NDhfWEtuOXU1V2NEdEp1a1FaXzBKRGd2UW90X2l5bHJnaDlpc0psTllGTlhBR3Q1dml6cEYwdXl4NF9wR2xQdHM3N2xaYlhFR2xBWGpYMWY3SnMzSFRpak5VTlZxb1pSTTUxRHFfd2dLUzlSNXc?oc=5",
+   "date": "Sun, 29 Nov 2026 07:05:01 GMT",
+   "vu_le": "2026-11-29T09:30:31.539560+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Nov 28, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQzV3S3NaVTU5OFhZd0Y5a0FqN19rNEVDUmc4SmhzV19NZ2NXTjhOMUtkeXpoTEhGSEQ1UkVFNzBmTUhFMUVjbHJRdzUydWdyVnk0SGU2azd1WG42X1ZCVEh4ZzZMMDd6ZVpIbjBScmJZWE5nV2twTkhmMnNjejBYT2hmeDctTnNPQ2RtQ2E2T1FtekswdEdCcmo1b0lzajlDMFI0ajlway15bFBfSjYw?oc=5",
+   "date": "Sun, 29 Nov 2026 01:09:39 GMT",
+   "vu_le": "2026-11-29T09:30:31.539560+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 28, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaTJLc1RBSy1qM2VJQ1NCZUVsbXJuRkhtXy1mTEhxUkloSkNYLXE1YU53LTNKM3h1eHNpZERYcEcycU9rUkJUNlhpbkd5Z2wxRXR4TWRkLUt6TGlhemQyTXN5TV9HWEllZURDeFFNY19lYzNZSzFSQjZfWEgyN0xZX1k5a1h2RGZfQ0tVU3hoUG8yRW5WN3IyMk9INXVleXZqcE14OEtNR1VRSlNMUlE?oc=5",
+   "date": "Sun, 29 Nov 2026 00:03:22 GMT",
+   "vu_le": "2026-11-29T09:30:31.539560+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Le boom boursier de l’intelligence artificielle vacille sous l’effet des taux élevés et des financements circulaires - Le Temps",
@@ -6412,48 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQU5lMVVydVg5aTF3Z1hJWUtNT184WmQwcHVGcG5tWlRzRG1rMXY3dWJ3OXdDQUEtOVlxbUx2akgyeUlEZERDTy12RkxtYzYzLWZrWFdNZWlzRTlRd3RPaDl5OFJza0FwS2tlZHJVQUV3bHFlckZ2M3hrc3dCR3dFa05JczFwcy1lU1M3VDlPZEN4YkFyWmQycFlGUVgzdUVE?oc=5",
    "date": "Sat, 28 Nov 2026 05:08:06 GMT",
    "vu_le": "2026-11-28T21:00:34.980380+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "AI stocks bounce back: Nvidia, Micron and Sandisk lead stock market rebound - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSzU0RHN3aklYOHloWjVqWmhWX0Q1T2swSEg1R1hEWERVMnhlZTF2LTl4RlRXeGhqaVZGY2FaVWlkc3ltUm83Z1hGTjMwYU5GakVTVDFNeTJwcHMwRzdCWkV1TU9reXJPSWVWWDQxcTI5bjljSnpXVDNrUGRYTVJJdFRCdVIyU3Iwd2s2THNYbTJNbDktY1N5dDVPbWQxWkxEZmxlcHNEUG8tNldNeF9jRHFNOGs1R3Azek1FNGRFZlpTblc4ZTVTeDBuRXJhU0tnd19N0gHaAUFVX3lxTE4zdXpFUjRJRmZtWmo4bW1TWF9KTnNzN0hueW9LWElreW5naDVpVGc5MHVBTDduMUlJdWltNHhOWF9KRV95ajJjRTFJcEkwNExfVXQ3UlBFaDJ6NGx3c0NRUjU2Rm9vQmN3TmYzdnEtdlZJZUVmbmhXWFZBWmd1emYxZ0hnRUhjWndUWEhLd3RCZVU3WUJDS0tzWGVmZ2k2Z1VRdzZQRldhcWN6dEdjbklHaG9rUGg0ekQ5V1ZYekdPaVhJdU43c3JlVVo2YWFKR0x4MjNtMU9ZSTlB?oc=5",
-   "date": "Sat, 28 Nov 2026 02:12:43 GMT",
-   "vu_le": "2026-11-28T21:00:34.980380+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux de change du dollar américain aujourd'hui (28 novembre) : Le dollar américain maintient sa tendance haussière. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lMC1RRzRrS2lNV2RNNDkwNWlIb25SdXRPU1c0ZFBUWnFDUjRVNjFYU2JqNG9wRjU1MDlVZ1BWZDVEVUFUcmFTUVVHOEk0dW00OFVaUndVZFktMEFYMnBwNzBmWHJDWUNsZjl3eWFWTjh2U1M4dFZ4enRYOA?oc=5",
-   "date": "Sat, 28 Nov 2026 00:07:17 GMT",
-   "vu_le": "2026-11-28T20:47:08.499232+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Can patriotism fix Indonesia’s underlying problems? - The Jakarta Post",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1JfVWlrYVdsa1JKS1BRVl9vRHdVb21kV203NE0wNXJmRkdBWnhULXI0a1o3MmpybTlKOXFLYkw0OWdOMGp0b2ZWTXZPTkNybEJTOURhcWNGbTA0Q3ItT1pYaUNKSkI4Ylc1S0VKOVhJdEY1X3BoVnYyaWxPemFjQUplV05iZEFXUUNKS0tmYjBqVERsWU1LMFNOcGhSU0ZB?oc=5",
-   "date": "Sat, 28 Nov 2026 09:33:45 GMT",
-   "vu_le": "2026-11-28T20:47:08.499232+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Defense Stocks With Record Backlogs as Military Stockpiles Grow - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY0hoQml4MkNHOEw4RzdFazhfXzlwdDNuYW0wN2dTSVlLRGM3VkdjOGFTRHhvUkc1VkVadjc4YTl2QzVzb05uSkp1bkpLVTFZUnlSOHZXcTNueTlVZlh2d1J2MEJXYWxvZjZDN20zR25qT3o2RkdJcE4ySWxxN0szMl9EMFU3OEVwdkhtaW5HYVF0clpMZ1U3aE9idndpOUFtMUV5WW1ua1RTZFQ2bmNPVFFMbVdwV2VuT0tMRjFrRWxCeHpHNjd3a0l1LTdpaDRKNzJUMmZPaTVkZ9IB3wFBVV95cUxPV0FNWV83Z0dtY0Rvc2tGRC14ZUR4cWw5S1FTTXFwZGNWUkZmS29FYjVZRThRaUxSakE4MnI5ZE04cnh6MzdBY2o0TkptX0tVdXV2WEhwaHFCQWJXZ3FHNHR3Tk1scXp4eUpCTDBvTXdfT0dFSG5ObjRaQ3YzRlczRjRaaG5kTlNlZFQyc0phblhRcWljdkVtcEhUbzlUTUNGS0VjSEI0UzFjSW5jSXRtS0NGQkk5VHF1SjRKeXNzc0UxNlF2RHJZVk9ZN2ZvZW9UclItdXVEWTVDY1Bmb2hn?oc=5",
-   "date": "Sat, 28 Nov 2026 17:12:32 GMT",
-   "vu_le": "2026-11-28T20:47:08.499232+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Exosens (EXENS.PA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2QS1kaUJJVk1zMF9jUEV5bVRZNnhFSVRoUm50U2tjRzIyTDZkVTFHR001UVRMcm5qRmY3cW55MzFXMlVjWWxYLXJvZEptaWdRVjFXdE1faw?oc=5",
-   "date": "Sat, 28 Nov 2026 02:30:11 GMT",
-   "vu_le": "2026-11-28T20:47:08.499232+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's Why Anthropic Stock Rallied on Friday -- and Why W... - London School of Business and Research (LSBR)",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMDJWOThUVHJBcUdONlA5VHBGYzZjQWZ4WXI2dGg1eGhpWE5tVDZ0S0ROTHY4TEpiY1pFUzdVWk9KamFkeG9Mak1mZVVZcVNFdWhZbFoxdDJlZ2RIdV96X0xFOEVrZU04dXpYTFR2Q0NFOUJWVzF4OWJ5U2k5VE9VS2dZWUJOd2UwM3NseFpsRWxXZlFFWU9ibGFMQVFzTWd5clVUNWJxaVJMQmNFX1E2d2FoOHRBQV9LMHZfWFA3QzdFZnFxdjdEOQ?oc=5",
-   "date": "Sat, 28 Nov 2026 02:15:00 GMT",
-   "vu_le": "2026-11-28T20:40:35.734209+00:00"
   }
  ],
  "erreurs": []
