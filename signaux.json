@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T16:30:37.151502+00:00",
+ "mis_a_jour": "2026-11-29T16:40:35.500052+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54899.93,
+   "prix": 54879.83,
    "devise": "EUR",
-   "jour_pct": 1.16,
-   "mois_pct": -21.13,
-   "volume": 86.03070192,
+   "jour_pct": 1.12,
+   "mois_pct": -21.16,
+   "volume": 86.81219076,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.81,
@@ -3381,20 +3395,6 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 274.96,
-    "devise": "USD",
-    "jour_pct": 0.68,
-    "mois_pct": -15.07,
-    "volume": 22623016,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3413,16 +3413,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 274.96,
     "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
+    "jour_pct": 0.68,
+    "mois_pct": -15.07,
+    "volume": 22623016,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
-    "per": 14.2,
+    "per": 14.4,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L'introduction en bourse de Rapid7 a permis de vendre des actions à 16 $ ; 1 000 $ valent maintenant 1 070 $. - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdHBmZy14T19YUDQ4Z3ctYlY0M181dzV2YjVWSHdEcTl0UWN3UER3Smh0bDhQa0tua083bUNGam5Tak1hMFZGbHdqUHZlOURtbGR3ZjhhNW94MlljRFJjS1IwMVc0TUYwSHdxZjRHV21OMWFvTndRR1hMbVgzN1VielJVcWhWb2xMOHRF?oc=5",
+   "date": "Sun, 29 Nov 2026 07:06:30 GMT",
+   "vu_le": "2026-11-29T16:40:35.500052+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic’s Run Rate Is “Plausibly Approaching $1T” by 2027’s End, per Leopold Aschenbrenner. The Stock Just Reclaimed Its IPO Price - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQWlIWGZRMmhESzFaYWhhSUhxYkI5VnhYd3pvWjZOLW9NbjBKdFBTZUlLaFBvenFvYV9sUEhvVExxd2hmZzRjRGtna1p3dWdqQ09Zc2tHSW1tODZNMVg3cmg0cHp2czdCMkJnZGdCeXBMR3JYYkR1ZDBuM2x2WlFEcFU0Z3MzMkNLNFVtaG9QNFFMMVJPRGRkbFJURldXWExCcWh1cUhCaGtyN2dTckkyeDJuQS1uZkJJa0lfOU5nOERzd2czaWpUSmRwOUlmNGV5RmczNl9IZHlMcm1EZXpkTWFIMV84OWcwV0E?oc=5",
+   "date": "Sun, 29 Nov 2026 12:45:00 GMT",
+   "vu_le": "2026-11-29T16:40:35.500052+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Kioxia Holdings And 2 Japanese Growth Stocks To Watch - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUzFWOWRZeUt6aGhVcEJEaFhpZFk5ZDQwY1dmVHdRd0x4b09XZHFLY3FrcDEwLThsMHNNVXhkakpOc3AzbHA1QmNNUEVHQmdBUzMwa0lGNGFDNEZHaEMtRE1LbzJFa2RMSER3OU9Mb0J6X3Vsb1F3WHlpWFN0UXpMRTZoeklJd1V5MVZxMHpic1FpN3lFd2FoX0tlbjlfYjQ?oc=5",
+   "date": "Sun, 29 Nov 2026 16:06:30 GMT",
+   "vu_le": "2026-11-29T16:40:35.500052+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Hyperliquid expands market offerings with HIP-3 initiative - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iNVU1TUNKendPN3kzOHZOY3dSWVpIMnlVZlh0ZUlTS1cwRWlKR2EyRjRtM1RFUXpPS2xHWVNEblRaSUs2OURyN2pkRDFwU2w0QlN0U1hOZ05rSjhWTGhQdkJNNl9WVUo5c2JkcWc0c3lFckJtS2ZDZQ?oc=5",
+   "date": "Sun, 29 Nov 2026 15:42:18 GMT",
+   "vu_le": "2026-11-29T16:40:35.500052+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Ethereum and Bitcoin prices may rise post-Anthr... - Pluang",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSnBJLUxYRW5aTjFMLV9nS3IwX2ppQk5sX3FYcUpMRlFadFhkelB0SThYbjZ5TXY3TU1VX2c1YTM0aW8wS1NBeW84UGxRazJwbDNNU3MtYzJ5TWM0RDh5S2RTSUVFWU5OWi0xd0s4X0dYbEtfOTVmVi1LbS1DT1dqcC1kZG52VnU0MXdxVjl0OTRNYmlaTVJVdw?oc=5",
    "date": "Sun, 29 Nov 2026 03:18:00 GMT",
    "vu_le": "2026-11-29T05:20:35.173678+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin BTC (BTC-CAD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OTUoxc0R0OEZfLUJzRTRneHdSdV9aVWFWbks0bUtpS2g2YTA2eE5NckxEU0JSOUk5U2NYQXYwX3FFQnRSdkZ0aXJhWk52ci15Y1d1Z0lB?oc=5",
-   "date": "Sat, 28 Nov 2026 19:00:13 GMT",
-   "vu_le": "2026-11-29T05:20:35.173678+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique interactif du cours des capital-actions Mafatlal Industries Limited (MAFATIND.NS) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9obDhrN2RtQnlFR25OWE1LSUxPTFduS3VlUlRTRHpmMTl4Z25INGtvb1ZUM0tmaDZuT2owek9LZFRYLVBqdU0wNmk5dlZCYlBuM1ItWnNmcEwwV2VaSTk5MXF4SQ?oc=5",
-   "date": "Sat, 28 Nov 2026 18:59:45 GMT",
-   "vu_le": "2026-11-29T05:10:35.118756+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI agents take on coordination work in chip development - Yahoo Tech",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVk1zeTc2ODRoUDVjZzQ0S2dOSEhLNEJxQXF0cW1RaVEydmRtX1RNU005dGt6dmdPSlZPVVozNzZSVXZsODN2UTNkNWlWVEVlbjdjRmV1YXlSYjNwVWlYRFBUZjhKNXBCZjVFQXZCMUZZMHBxZ2JkMDZKb1pTSzVHZlk4bFlPNjZubFdaQnBIQ3J1Zjc4aE9zMXNiaVJsdw?oc=5",
-   "date": "Sun, 29 Nov 2026 04:32:00 GMT",
-   "vu_le": "2026-11-29T05:10:35.118756+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "7 Defence Stocks With High Operating Profit Margins of Up to 67% to Keep on Your Radar - Trade Brains",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd3BPWEN2UXNsckNLR0JXV0hDeFBZZEswOG9hQUdiTUc3RGR2bW1FREtURGJMT2JhRUM2Q21FR2lxUUtCQ25URmU2b3dxS3VFSnh2T2R2ZEV1dU9jcllQZzlGdU9KUmp6d2JCX045a25uV2ZtR2RxZEpnbnpvM2daV0pKclg4MTBXYk1zUDJWWm5ZMzk0d2dETi12S0xOLUEyVDFNVmdJX1pUNjNqV19mU0dDOWtSVEFvWUJ4VnNXdWl5M283SVZ5dTMtaV8?oc=5",
-   "date": "Sun, 29 Nov 2026 04:30:38 GMT",
-   "vu_le": "2026-11-29T05:10:35.118756+00:00"
   }
  ],
  "erreurs": []
