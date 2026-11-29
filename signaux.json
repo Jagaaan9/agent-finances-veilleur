@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T01:30:35.450834+00:00",
+ "mis_a_jour": "2026-11-29T01:40:36.168547+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54086.11,
+   "prix": 54084.07,
    "devise": "EUR",
    "jour_pct": -0.34,
-   "mois_pct": -22.3,
-   "volume": 1.08315975,
+   "mois_pct": -22.31,
+   "volume": 1.12087434,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:SOLARWORLD",
-    "nom": "Solarworld Energy Solutions Limited",
-    "prix": 121.56,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 10.5,
-    "volume": 20429651,
-    "volume_relatif": 39.13,
-    "capitalisation": 10535061261,
-    "per": 9.4,
-    "bourse": "NSE",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NSE:GOYALALUM",
     "nom": "Goyal Aluminiums Limited",
     "prix": 6.9,
@@ -2687,6 +2673,20 @@
     "per": 28.6,
     "bourse": "NSE",
     "secteur": "Distribution Services"
+   },
+   {
+    "symbole": "NSE:SOLARWORLD",
+    "nom": "Solarworld Energy Solutions Limited",
+    "prix": 121.56,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 10.5,
+    "volume": 20429651,
+    "volume_relatif": 39.13,
+    "capitalisation": 10535061261,
+    "per": 9.4,
+    "bourse": "NSE",
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,6 +3371,20 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3395,20 +3409,6 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Options Show Skepticism in World’s Best Stock Market This Month - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1BnbXdsa0tWQmtrd19rdE5fYUtTWVJ2NUpDYWR6UUIxeWZ1Y1I4bFBJZHR3dmZEUC11U2FiXzRSZVJZd0U4cjBXTENDdUhHRFFrT0ZNQi1EZHNYS1NweFRxUEdaNGVYbnNrZlhLS2VKVjdfUjhyUXBOaVZSbURVUmxyM3BRMUtCcjIzR2QxVVhHZ2otVWtiUWdta19OQm1fbDhHSGlhOEplOC02eXd4aGZNY1c?oc=5",
+   "date": "Sun, 29 Nov 2026 01:00:00 GMT",
+   "vu_le": "2026-11-29T01:40:36.168547+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Huge Market Rebound Shows Why It Pays to Stay Invested - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSWxvTnIwRU9Gb1VMZlB0bGRZeHJ5eTQyY2lJWTZmNWNvWGl2bVZmelNLbXRaU042MEE0aGhrNmdTdmFMbWJTUktFOWt6MUJhYThkR2dsa3JtTU9USDJ1NERENzBRalpjaVN2VzJWMTBzZmE1ZTk0MEhOellqNnpuV2FNUzlnLV9mclhSeURNT0pYUFRCcW44SHVDVXVYcF9qVEI0TzBIY3lwUEg2ajVfamRIaTNzdmJvUHk4ZGwzOXVRR0IzYmowLU13N0pYWmZYM1ljTy1yN18?oc=5",
+   "date": "Sun, 29 Nov 2026 01:28:15 GMT",
+   "vu_le": "2026-11-29T01:40:36.168547+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Can the Nasdaq and S&P 500 Recover in December? Here's What History Suggests - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSDB1VGxrbzN2UEJ2Y0pKT1VPOU1rZmxxQmhYUkd1R3BQMU9xUXo2RDlqcC1Ba0VMZXk4Q3M2d1ROSXUtTkZxVU44TXNzbXlIQWZIVU5LcFpPVjdKRFd6ZUs2Q1ZzYXV4WG91MGhKMXQwVExaV3JYbkstalA4LXZ3cGJzSXZoOTRsSGtReE9sTFd5TzhXZTJMXzh6V3BLZU5wN1Z3eTlwdUd6RkE?oc=5",
+   "date": "Sat, 28 Nov 2026 18:01:26 GMT",
+   "vu_le": "2026-11-29T01:40:36.168547+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Mid-America Lowers 2026 FFO Guidance on Oversupply - Wisevoter",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRnlqd090T0x6WnN5UlcwdTlnVWdZSWJBTlBHR21GaUJ6REcwcG9ZY3lvWG1EU28xajI5NmNfbG5wN2pBTE8wR09aMW1ldmlvSjVWVHlneTNCNGYycDUzb3E5cF9CVTFtbl93SzE0UDJXZEFFaUE3QktTY2gwQ0YyRkhHLUNCYjEtakJXcFh1cXBGWExfTFcwZjVETUc3WHlk?oc=5",
+   "date": "Sat, 28 Nov 2026 21:03:50 GMT",
+   "vu_le": "2026-11-29T01:40:36.168547+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "PDI Gold (ASX:PDI) Secures Final Guinea Permits, Is The Stock Cheap? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYXhoWUtmU0dpT2dxWGV4WGl2ODc4dXluMmhRdnRfT1l6bE81MHZaWDJydTQ1Rlp4LVdLYm55ZVdOMGgwRE55Skg5Z21zY3BXcDBTTEhOUGVrY3ZnUzFhZnBVa1QwengwRGhRS1dZZWROMlpuRnhzZkRWaVdXRmlReUc0M1I0WmdaSUVVLTdPby1rT1E?oc=5",
+   "date": "Sat, 28 Nov 2026 03:11:00 GMT",
+   "vu_le": "2026-11-29T01:40:36.168547+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Kratos Defense & Security Solutions (KTOS) Signs Seagate Space Deal As Fair Value Debate Builds - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPV2lDSVpzNHZiNWZxWjFhYlc5TjlGWW1UVG53bTBRTU04MHUwX1FRSjhkQnVod2p2QUxHSm9HVXc5eHV4MmVtR1Q2bVZ0VklJQndTMTRHNHFkWFQ2UHgzV2tKVDQzT2RtRlVxSy13T0stbUM0alVHS1g4OWtVU2IzZ2tpMENMNDVCbEx5d0U3R1VEVDNadUNuSzI0OVpRb0NmOGdBcWxvTDkta3lZT3dWUHhmZVZldDVSdms5OU1MMW1IZmRPdUxZY2poNTZSTG9ZWlcxeDdoNWMwN0t4ek1IaEh0MWZfZzB1QmtYRTFR?oc=5",
+   "date": "Sat, 28 Nov 2026 19:10:29 GMT",
+   "vu_le": "2026-11-29T01:40:36.168547+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XMR Moves +5.82% Against Bitcoin's Daily Direction in CMC Data - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAycGlPZks1S0pzc2tSdzhfYVM5S21XWFdleEZqNnNKV0xORTBGUDdfUVhta1AtQWtVNnJ2ZFdVa1JocE9rU09fWDFqN0QwaGhVVFVtMm1waGtBZGx6dXlFaF84Q0ZacWtLNFRnT1BtWjU?oc=5",
+   "date": "Sun, 29 Nov 2026 00:33:00 GMT",
+   "vu_le": "2026-11-29T01:40:36.168547+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Graphique interactif du cours des capital-actions BETAPRO -3X NASDAQ-100 DAILY LE (SQQQ.NE) - Yahoo Finance France",
@@ -6405,55 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
    "date": "Sat, 28 Nov 2026 11:26:24 GMT",
    "vu_le": "2026-11-28T15:00:35.410711+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Crédit immobilier à 3,49 % en octobre : jusqu'où le taux montera-t-il d'ici décembre 2026 ? - Actual Immo",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1dlFuR29FUHVSQl9rZHVVOGhfOE5mbDZrZXo4T3V0MWhYUmJ4SFBCTExoMkVBYWJKWGVEMWt3dnU3NkFycDhBSFdJVHVJQmNxTi16RmQtWXJJMGREVklqek9RZzJXQU5l?oc=5",
-   "date": "Fri, 27 Nov 2026 18:37:00 GMT",
-   "vu_le": "2026-11-28T15:00:35.410711+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Tesla, SpaceX Weigh Merger Announcement in December - Wisevoter",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUVJieE9xempiNS0wS2U4eW1jTnJaS2puRWczQ0gyQzZsamdwVm5VRVBXaTFDVm55WlV1TmMwbE56VmIzMjFua0daaWM1bl9FMjY0b1lMNjUyYkoxU2NnMUl0S3U5NTk5N21PZFNMM2IzMGNMSTZqVXBvTnRxeTQ5QUtkZnRjQQ?oc=5",
-   "date": "Fri, 27 Nov 2026 23:03:10 GMT",
-   "vu_le": "2026-11-28T15:00:35.410711+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Manappuram Finance Q2FY27 results: Net profit up 223% YoY to ₹701 crore - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNEIzUGVvOVhMOVZzM0JqRnZkbUhEeGtxLV9hRHNkemtBVjBlTlBXYTE4Y0hGUkRWU1ZPSkRDVzRobzl0aFk1UElVU3BaY09zUnJ3MVZ4d3hsUFo5eGV3ajJEbDhrY2pObDA2RFVScmduLUt0NXNqVEZXV29BbTBHLS1NTlB3OHljUGd0OTdqc2RVNVlZRzhiak95UDB4WUM5eG1IaV9TWjVaMk14NXU5NGRLRmZoakExa3FDVmNraw?oc=5",
-   "date": "Sat, 28 Nov 2026 06:51:31 GMT",
-   "vu_le": "2026-11-28T15:00:35.410711+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEI3LXhndWhxVl9SZG1vUXlrYURnYS1wd3JWTXRYRUNDMHQ5bkIteG5ZSmNhXzhEUklhRHUxdnFxTFAtWlRpTVQ4ME1hc3VoemdJMVBaVjVqSzJWSE9vWmdJWFBmTXBBWTlIb3QzSlEzcnFvQnVhczRDbVozbEFITDByYlpHNXBDdlkta2s2MDZRQ0lRN3RyTw?oc=5",
-   "date": "Sat, 28 Nov 2026 14:42:00 GMT",
-   "vu_le": "2026-11-28T15:00:35.410711+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street’s Great Escape: 3 Rescue Squads Fuel a Thanksgiving Rally - Investing.com Canada",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2JFTW0wc2dtaGNJTm1jX1ZURWIzSlN5UTZlZV9tN0FZQ1RrNHVWc0FhdWcxcVhXbVVkZFh1cWhXc1FIeDhPdEFST1gwRmd3MEhjNlZBSEhRSVZvMXpxa2FRRGhHNnZfazAyQ2FLZmxFOEtsT1c2cFlvQUFTQzlHSUlKM0hiQWhyWlRHekZxaTdxV0UzSHFsQzFYSTQ2LUV0dlBXcEwxanI0TmtpUWQ2eQ?oc=5",
-   "date": "Fri, 27 Nov 2026 21:58:46 GMT",
-   "vu_le": "2026-11-28T14:50:38.442988+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Trump can’t rescue the stock market. Here’s what can - The Australian",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdVBCMm5xT3k1SURjZEJqaEhudDdIVE5IZWpkUUxNU05HZlBQMDFPS2tzWFlsME1ucWJvLU9qMHpOemtVc0IzWndhRzctSUc1b1VKMHpzN2NwUzduM0ZIMzFjcXV0V1d5Z1FTZXVXU2pleVpNcjJwT0VWckRZQWNEYThZUjh5LXYzcTRXb3lFR1A4dWhNbEJpTlNENC1QeXgzeHFMamdhSkkzSnhid21pYnA5dGlicUtrQS1STVBOUmY2c3NnUExRekwyRlh0WDNCTzlRaVFhZ3NWYnBDSEVCRlZmSFFQY21XeTZheWxOOA?oc=5",
-   "date": "Fri, 27 Nov 2026 18:04:49 GMT",
-   "vu_le": "2026-11-28T14:50:38.442988+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : La Bourse de Paris finit sur une note positive, le verdict de S&P sur la France est imminent - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT0NwQkU3MFpnbUpURndUdUpxOU80eUpXX3Yta0pWUTdmMldjMXZyblk4c2RWeWhOQURhYUhvb0VlSEUyWDI5MG1MTGpXYU1EX0d0UnZLYWxLaTViLXVtSVlzZXN2TXMxOEhGc3dMbmNaSXJGMF9HMWpyc25RdU5oMUZEamc2bE05VUEyRkQ4WmZvUUUteV8ySWo0ZWF3ekgwSk1yZFJ4QnFZNG9kZVpIak1WV2RxbWZieS0zR3JaT1hSSGhyV0hQZmRvZ3VKcTZpTEtMUTZsN3JDZ0g1c0dNWjNTbXdqNFZqVW5HX0lR?oc=5",
-   "date": "Fri, 27 Nov 2026 16:47:21 GMT",
-   "vu_le": "2026-11-28T14:50:38.442988+00:00"
   }
  ],
  "erreurs": []
