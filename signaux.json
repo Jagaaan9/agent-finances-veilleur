@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T18:16:20.942141+00:00",
+ "mis_a_jour": "2026-11-29T18:20:35.771907+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55135.95,
+   "prix": 55215.05,
    "devise": "EUR",
-   "jour_pct": 1.59,
-   "mois_pct": -20.79,
-   "volume": 99.0489352,
-   "volume_relatif": 0.48,
+   "jour_pct": 1.74,
+   "mois_pct": -20.68,
+   "volume": 105.44665197,
+   "volume_relatif": 0.51,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3371,14 +3371,14 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.82,
+    "prix": 40.81,
     "devise": "USD",
-    "jour_pct": 0.47,
-    "mois_pct": -12.14,
-    "volume": 447055,
-    "volume_relatif": 0.42,
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 272.44,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.55,
     "capitalisation": 3346907996277,
     "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.82,
+    "devise": "USD",
+    "jour_pct": 0.47,
+    "mois_pct": -12.14,
+    "volume": 447055,
+    "volume_relatif": 0.42,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.1,
+    "symbole": "NYSE:BAC/PP",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
+    "prix": 14.51,
     "devise": "USD",
-    "jour_pct": 0.26,
-    "mois_pct": -1.95,
-    "volume": 178204,
-    "volume_relatif": 0.77,
+    "jour_pct": -0.34,
+    "mois_pct": -1.23,
+    "volume": 160626,
+    "volume_relatif": 0.89,
     "capitalisation": 338593252758,
-    "per": 4.6,
+    "per": 3.5,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's IPO Windfall Meets a $900 Billion Question Analysts Can't Ignore - ad-hoc-news.de",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMURTdjU1eTU1SGdXWDM5LW90QnN5cVJtYTk2V3otWHc2VzI4cE9oRFV0VExHSU5KNU81MzZhaHZYTk5KRFRRRHpPVkhVT1lwa09MVnd2Yk9aeFgwalpER01DZHpBdXF4eVY4SG5pdXdKek1JWTJQclVZTU5YdEhxakNKOW9oeEh1Um1jemwta3Atei1NdGliMkQ4XzdJZExtUFNhTVRfdVFaVHBJT1Y5X2YzdG00RmtuTFFCMDhBbTk4ejFXdTN3bjdwV1dtSjlHeEV6ZGdfOEVwY2NwXzFSeg?oc=5",
+   "date": "Sun, 29 Nov 2026 18:12:40 GMT",
+   "vu_le": "2026-11-29T18:20:35.771907+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Comment l’introduction en Bourse d’Anthropic complique l’entrée d’OpenAI à Wall Street - Le Figaro",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc3RsVnBSajZzc2FneFZldVY1Ul9mWEJGQ0ZJRXFZT0tERUYyTjBPY1NsY2xsNWVicWVZQ1NvWUI5S09IalMtd2ZzbTVfZC00X0F6MC1oSzNsUEJ2MGNDc1M4Y2dhaG40TDZmcjU1ZTdBeFl0M091RWFnZkJ4R2FySEhwcjIyclIybXltdzZPbmhIc0cwWlNRZnFubUVDZl9wNG9nQ3p4V2tQSEo5NFozY1dOX2xHLUlaZjhzUlRHdk9lVjNoSi1oQlY0U3ZOcndJenZV?oc=5",
+   "date": "Sun, 29 Nov 2026 18:15:00 GMT",
+   "vu_le": "2026-11-29T18:20:35.771907+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Oligonucleotide Primer Stocks Market to Accelerate on Genomics Demand, Forecast Points Higher Toward 2035 - IndexBox",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWlPNEhVNGpFMm5nMHVQNW40WnlCeVhNb1JNdU1pNERhVzFzT0UyX3dGd1I2WExVRmlJLW9Kc1BBODE5bU5od3UyaHRfUV9aNEhycU5oaWkxc0tiQ0pTMjBqUmh5Tnp6bjRPbHRXckVacXNtRlJsdDF2ZnpnVkt3Wm56Si1UaFc5bFVyanVyUFdjOFBFV2QwcVlmY2w4bTJWS0E4S3lRS2kwT0pzaUxJclYxWmNKZjJleG1lNmQ3Q1dMeEdvRlhjcWZCOHl1WG8?oc=5",
+   "date": "Sun, 29 Nov 2026 17:51:04 GMT",
+   "vu_le": "2026-11-29T18:20:35.771907+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "American Century Mid Cap Value Fund Q3 2026 Commentary (ACMVX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaFRrTHZqN1daTy1aOHotcWh3TTF6V0RtakN2UTFIcVd0U2R5anAycGJOcFdTaEtkLUpuVEVlVFBPYkR6QkVMV0FjQWtsSFNsNE1YWC1UdWxJNWNaRlhEZ0s1dlh1R19NS001U3NjOEJUNERpWVB6TnVnTUZGVmFGclNmN1psNW5QcVlhMTZ6aGI2bnVqVHIzSDdPb201aG02ck8wSG8xa1lXWldzV2hrd0ZXMXo?oc=5",
+   "date": "Sun, 29 Nov 2026 01:00:00 GMT",
+   "vu_le": "2026-11-29T18:20:35.771907+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Meet the Press – November 29, 2026 - NBC News",
@@ -6425,34 +6453,6 @@
    "titre": "Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - Jamaica Gleaner",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT2haNjJpZE1DSXRNOU9lOVRVMHhoc3dfbXB2Y0VVRUlQY3pGTzV3SmxYaTQ4UTdjUHB0eHBXME44MjNNaC1JMW1WNFg2RzhSWGM0MklPMFpqRF84VlJiSW1SYmZxVFJkN2hRczh3S2o0RjNfeUxCTlkzZldBVmhCbnVHcXVncjItN0VJMUVZcGFJd2xJMmp1dTVkM3VoMHNBQ3EydzlEbG13b01zQ2R6c0szb2l5ZHFZUE5JVW1udmJoS3c?oc=5",
    "date": "Sun, 29 Nov 2026 06:07:04 GMT",
-   "vu_le": "2026-11-29T06:40:35.090891+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Rally Lifts ASX 200 Outlook for Monday - www.suaralandak.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54WGJEYzY4azFhZmpDQUJMSTc2clpOd2o4cE9DSHJZdTBfMUE1clpZQnFlelptUThTOWcta19nbWFlQVR2cUx5VWYzS1ZfS282RGFOTUN6MnBrWlVyY0VkNDM2bHFyRVNoeUZJcjItUQ?oc=5",
-   "date": "Sun, 29 Nov 2026 06:31:47 GMT",
-   "vu_le": "2026-11-29T06:40:35.090891+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "South Korean stocks face uncertain 2027 as AI-driven rally unravels - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb1lpWmRhYkpmTmt4Y3B1RDJTNHJmTkFWcmRrbkFjcmRJbFhfd0FYcTQ2aWRQRkNDOVRDY1J1VXVkUzdNUlJhSUJLdnFBZmwtb0ExQTU4TzJwZEc2V3JfVkpGVjV2OFdjUHp2SXl0N3ZWM0FlX0d2QUdkLXFIdTBtOGxNVllwa3lob2pLLVh2ZktmdlZsLXNSZG5zMWo3Nktm?oc=5",
-   "date": "Sun, 29 Nov 2026 04:18:00 GMT",
-   "vu_le": "2026-11-29T06:40:35.090891+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nvidia Stock Rally Puts AI Semiconductor Shares Back On Retail Investor Watchlists - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZGU1RjlheTd1NWRWT3Z2a3JGYllncW1iSzctdEJNeW9OVmVPZjdxVzk4Ym81VFBTLUtyUm9UVHQtUm1lSmR6akZxdFRLQk9yTXNfLS1CeW1lRkQ1UUhqWi1weE5TQmFIVnBiUkFvbkRCbmtCSkMzdENtRlJCR2YzS0RoclpvdUU4YXNTZHVtN0FVeWhucHc?oc=5",
-   "date": "Sat, 28 Nov 2026 13:10:48 GMT",
-   "vu_le": "2026-11-29T06:40:35.090891+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "actualites CAC40 8500FLO0627B (F857B) - Certificat | FRBNPP12KHB8 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmJrOE5kc2UtLWFnaDdDYmp5TmVseTFxamFyZ25MUHo4cHdUeGM3VGhkVkYzVmFqU2lYOWhGWE9vLW9VUjRYalZ1V0wyeThMVFg4YzlFeDM4V3JMVnlORkZyN0FXQXMyZ3djZmQxQi1MUzRsUEY3Y1RWZGd1Nmw5U0owY0NKMkhvTzNpWVRBaWdQMU5GSGowWWx6ZWxYMTVOZE82UExwN1BLMG1pdmRUbDlwbDNmSzNr?oc=5",
-   "date": "Sun, 29 Nov 2026 04:50:14 GMT",
    "vu_le": "2026-11-29T06:40:35.090891+00:00"
   }
  ],
