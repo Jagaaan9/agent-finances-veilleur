@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 55422.3 EUR, jour 2.12 %, mois -20.38 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 55419.43 EUR, jour 2.12 %, mois -20.39 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Amazon Stock And AI Infrastructure Names Investors Should Watch Now - Yahoo Finance
+- [Anthropic] Anthropic's CEO just threw a sharp jab at his AI rivals - Yahoo Finance
+- [Marchés mondiaux] S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance
+- [Défense, énergie, matières premières] Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made - Yahoo Finance
 - [Intelligence artificielle] U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says - The Washington Post
 - [Intelligence artificielle] Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling. - The Globe and Mail
 - [Défense, énergie, matières premières] Johnson & Johnson: Here's How High The P/E Has Climbed - Seeking Alpha
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - The Motley Fool
 - [Anthropic (FR)] Claude vous laisse créer vos propres applications pour Mac et Windows - Journal du Geek
 - [Marchés mondiaux] 7 New Buys After Big Market Move; What To Do Now - Investor's Business Daily
-- [Banques centrales et taux] La semaine à venir à Wall Street-La volatilité des marchés boursiers sera mise à l'épreuve par les chiffres de - Boursorama
-- [Intelligence artificielle] China Telecom trains AI model on Huawei chips as US tightens export curbs - South China Morning Post
-- [Intelligence artificielle] [Perspective] Why Singapore’s safe-haven bank stocks cannot escape global turbulence - 联合早报
-- [Petites valeurs en croissance] China Resources Pharmaceutical Group (SEHK:3320) Stock May Be Undervalued On Its Earnings Base - Yahoo Finance

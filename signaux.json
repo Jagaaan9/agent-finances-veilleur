@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T18:40:36.055070+00:00",
+ "mis_a_jour": "2026-11-29T18:50:39.359414+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55422.3,
+   "prix": 55419.43,
    "devise": "EUR",
    "jour_pct": 2.12,
-   "mois_pct": -20.38,
-   "volume": 112.1088963,
-   "volume_relatif": 0.54,
+   "mois_pct": -20.39,
+   "volume": 113.07912589,
+   "volume_relatif": 0.55,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3656,6 +3656,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Amazon Stock And AI Infrastructure Names Investors Should Watch Now - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcHBVcmpEUm9XQjZNbVhXOW1ZTzZfLU5Kc3RqS0J0N3RTUFQzczYzZ0MxYkFoWFRFVFRTbkhEbkFMSUhlN2Q0SUY0Y3VHMDJKQXhpbkpraWlicjNSMG5IT1lOZ3V5c1FNZUdHNGRJWi13Ums5c2VVSE90UFFUc01FeC1EWC1tb2U3YmFOUnMtdndHaG16VktQV0JJcFFiX2pyVWc?oc=5",
+   "date": "Sun, 29 Nov 2026 05:11:00 GMT",
+   "vu_le": "2026-11-29T18:50:39.359414+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's CEO just threw a sharp jab at his AI rivals - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU3psMEZTWm1fb19sa0QxQ3h3Tmg0cldOYzhwcGs5NE1UUnZVb05NamNpRlRyempXMDRCb3c3djhTYkJHTnpnUllTYVpER1htVVRsWERUNGdGbTZITFNnQTV5eF9ONkxyc2o2d0FnZEhCOGVwV2NZT1hVdmxjQW1PeGp0cHhfbG1zMVRZSURnY051M21vd2xpOU94VQ?oc=5",
+   "date": "Sat, 28 Nov 2026 22:47:00 GMT",
+   "vu_le": "2026-11-29T18:50:39.359414+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5",
+   "date": "Sun, 29 Nov 2026 18:05:00 GMT",
+   "vu_le": "2026-11-29T18:50:39.359414+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Palantir Went From Defense Contractor to AI Powerhouse. Here’s What Early Investors Made - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2FLSHhDSF9RN0hRQVM4a2tvVXhvXzhNTFMwVndVZ0NERnluOEp1b1F6cEJtdU15d0JlWEVnQ2hfVUpzWTlnRWtfMjV5QnptSDY5YUNhT2hSS2xUeTRIcnhBVjZUSlYwYUZtdkZvN2FXUWY2REpobmcwNnpoSmlvZDZYQU94eVBweDZBSFgyR1BENUZpR19SR0xBZVJ6QzUwM2c?oc=5",
+   "date": "Sun, 29 Nov 2026 18:32:52 GMT",
+   "vu_le": "2026-11-29T18:50:39.359414+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says - The Washington Post",
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDUwMElBc2FzcmhZNXdrUmdjTWlvb0I4eFZMLUdIaXBrRGQ4aWRMamRvZ0g3NV9OSmN3TC1YbHR3MzRNc003RjkxS3VfUXZReXk5eXF0WjRIUURYZDNCS09xbDJ0TlZaTlhodGRmUzFyS01qY2F5QUhjWE0xcjRZeUxLelZSMDd6ekp4dFJnMW50X1RFc01TVE1TZTM0THI5aFdpbVRUNGFMcVhJelgyLXNoN0tWVEpBQTBTbTJyM3l3UQ?oc=5",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQSUJsZWVIVFlJRS1xMHc5MlNqalBFdTBOaVBEV3VXdzFncjF2WGRoYmxYa3g2RW1iZThaZkVEa3lHSk0wY2E4VHBSb2t3MXRQdW5Rd1BXeFpUVzJKRGpLa3hGbFhPZlZyOEJPNEhkVVdNd2FLc3Z0U1BTZW1Rcmh2dXN6cTdyQkltYUh0WjBuem9EMnpnQVd2bVphTlk1N2pSaS14R05pdXRJVnNYcUZsUmlqOERtZVBnQzdzam5tMUUtNjhMczZrTXA0RWpEWXgzSFRhbkROZDN6UHBoQXY4ZDMtaDNBejg3ZmxmZW5fUG93RDE4Q2FYZlBWNEJIb2pER093?oc=5",
    "date": "Sat, 28 Nov 2026 16:55:27 GMT",
    "vu_le": "2026-11-29T07:20:41.598963+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMmNMOU5lUmpRSHhtcTlFejJ3eTZDVnpsNHJxd2NNWjRuNVB5NzJzSXlTYTI1X3hJTXhfZkttbExVWG5iMUt3dThDemJLcXV5U3BadE1QX2xWc0xDUTVLQ2NxOWFfR3U4SHpZeTVHSk5DN1dJOW1YVVQwT3RMMzBETVFPeENGNkxza25QaGNsdFZvRU5VOHBHREdHOExESzBUal9RQVQ1aG0wbjk2UjRTd045bFpGM0lXRlZqTkh6UzY3TXY4cjh0bGllcUQzNFFWQTh0azNpaldValBSNjV5V0RkSXBGbkhnVk1ULTBB?oc=5",
-   "date": "Sun, 29 Nov 2026 06:22:18 GMT",
-   "vu_le": "2026-11-29T07:20:41.598963+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Legal & General shares face valuation test at £2.96 after 66.6% rally - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmJJOTl5d0dId0pKZExRRmNuc0FnM0RwX3Z2dkVUTUtRQ2V5STlOUjR0eWlCc0RUc0hsQm0wYkJsMER2WUpMVVBjWUp5MjFUbkUwdU9SbGtVbnp4THR0d0luZXBOX0FRWkJoMHFIaFZueGJvSlljN1o5bl84dTFvNVFWYlZPM3RUQTJmTXpHLWZDUWpGU1hyb1Z0bWhCYXJPS2tkeVpYaw?oc=5",
-   "date": "Sat, 28 Nov 2026 10:00:19 GMT",
-   "vu_le": "2026-11-29T07:10:35.394034+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Tolu Minerals Limited (86K.F) latest stock news and headlines - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtSlVNaG1id0Q0RmllQkdqVWt5NlYtb0NocDJURHhISHdqak1nVm5PRWFwVGpvX2RNQ1dDLTNZMmZiYm9GV09sd3E5SDZ6U0NmanlvUy10M3d5dw?oc=5",
-   "date": "Sun, 29 Nov 2026 04:54:37 GMT",
-   "vu_le": "2026-11-29T07:10:35.394034+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Kinross Gold (TSX:K) Stock Looks Undervalued Even After A 312% Run - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbFhVTVJ1eUJrUFZXay1jcHlZN0tqcmJWV1FjX0d2N003NklnRzdHRXhxTElCS3g3amtQNmVlWnZrZEVld3pGQ1JzaHFpNVB2WWRMNmFqelZYTjBQSG8zTkItZmVOMFBWZGh3ZlNCZUkyS3lacjRGT0t2MEI5ckZTLUZLN1V3LXFtZUVaYUZDWTd1X1k?oc=5",
-   "date": "Sat, 28 Nov 2026 18:07:39 GMT",
-   "vu_le": "2026-11-29T07:10:35.394034+00:00"
   }
  ],
  "erreurs": []
