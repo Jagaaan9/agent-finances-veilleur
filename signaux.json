@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T16:50:35.668202+00:00",
+ "mis_a_jour": "2026-11-29T17:00:35.314573+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54874.46,
+   "prix": 54945.7,
    "devise": "EUR",
-   "jour_pct": 1.11,
-   "mois_pct": -21.17,
-   "volume": 87.27327705,
-   "volume_relatif": 0.42,
+   "jour_pct": 1.24,
+   "mois_pct": -21.07,
+   "volume": 88.08969156,
+   "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PK",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
-    "prix": 21.12,
+    "symbole": "NYSE:BAC",
+    "nom": "Bank of America Corp",
+    "prix": 49.07,
     "devise": "USD",
-    "jour_pct": 0.52,
-    "mois_pct": 1.29,
-    "volume": 110706,
-    "volume_relatif": 0.53,
+    "jour_pct": 1.09,
+    "mois_pct": -3.6,
+    "volume": 19471454,
+    "volume_relatif": 0.57,
     "capitalisation": 338593252758,
-    "per": 5.0,
+    "per": 11.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Closes at $91.88 as Musk Says Anthropic May Want More SpaceX Compute - Around Prague",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQnIwM3pHb0wxZFFWQkVWd1Rnak16Z0wtOTlfV3p2RkgwTkRYbUFtTUxXRHRHUTRhMGo1V3ZubVdHb0lsUF83cms4Q3J5SU10OFdDTFViajVJWUtONm9BR0p5OE1OcFpqalZORXVRN2VSR2plWUVqV0tVOVBubnR4ZkRVN080NXRFZmV1elJMLVpHaTFXS2MyUnduMko3VDRSTVFYVGNLVHkwT19MdlU0?oc=5",
+   "date": "Sun, 29 Nov 2026 16:41:27 GMT",
+   "vu_le": "2026-11-29T17:00:35.314573+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Retail Investors Buy $4.4B of Nvidia, Anthropic - Wisevoter",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcXYyTnFfaGhMX1lLREtNazV0Nm5XcXdnUk5STWRMZDYtWWJJbmZNSDZyZXVkNng5ZnFIU3ZGbFQzeU1vQTh1TnN3VFZ0eTZfTy1HQmxsZmN1Sk1jRzNQX29JdXFaVVJtOG9aNDJHZlNEQS0zQTBsUERCNXdBSGhnUnlzVWYta3ZHRUM4d29EWjhBNnYwMzBjUlJR?oc=5",
+   "date": "Sun, 29 Nov 2026 16:43:07 GMT",
+   "vu_le": "2026-11-29T17:00:35.314573+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "“More Than Half” of Alphabet’s 2026 Profit Came From Markups. Anthropic’s Insider Unlock Is Alphabet’s Problem - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR2huQWtwWTdYQTBNejFvU0Y4VzZ0cFdwSkNGX0dwb0g2YlkzY2pnQ2xOQU5OOXFNNFBqSTBybmVrakp1RmNsbkpTQzAzWERzalcwT2RRbXFTRGhTeUh0UFRnNzVIT0lpbjNKelF4WG4tdTJqTFdMSlZxR21WZ09LNm9Rb2xHVXRJX1JkRE9US0NUbEZ4MlFEUlQ2d2NELXZjUVdQSDMyRlhIdmJXdEJpcjFPVE5qVWJFTWt0MkJweFBNSXBmYkhwbHc5aWRNcWNMX0ZIYVhlZU1EU2ZXMW1n?oc=5",
+   "date": "Sun, 29 Nov 2026 15:29:33 GMT",
+   "vu_le": "2026-11-29T17:00:35.314573+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Big Short’s Steve Eisman: 70% of Microsoft, Amazon and Google’s AI Revenue Is From “Just Anthropic and OpenAI” - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRzUwbzNabUItdmNjREZHZGxEdTByZHQ1d1BCSTVYbmx4b2JMTG1ZaGRhU0dNY2U5SHlNVm12ak1IWFVoLXJNNzhxcFp6YmtwR2dxdi1HWno2VnZNU2x0a0NFUUUzUXZTaTVRZzJaRHZlMVVhMWNCcmtpbkhPNzlJZmgycGxvUVd5ejdtNVNoMVhvSmduTjJ0bnEyUFhWdnNtZ0VVLWstLVh1ZTcyZEU1YUdRSzlfRVViWTR6NGp2MDByTHlzZlZCWFlkZjdTUGxuZml2VVF3TXRKQ2M1NUE?oc=5",
+   "date": "Sun, 29 Nov 2026 15:29:33 GMT",
+   "vu_le": "2026-11-29T17:00:35.314573+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Akita Drilling Ltd (7740.HA) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14Rk1TbDdoZVhveTlUNkRxNkhvYUZSblFrNDRtTmJCemx1NUJHMmFvbG5zU3hzVGNKYU51cHhwU05hNFZ1R3NzbDlETENZeVFWbkJJcmtIUTM5S0FP?oc=5",
+   "date": "Sun, 29 Nov 2026 11:36:04 GMT",
+   "vu_le": "2026-11-29T17:00:35.314573+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Cisco (CSCO) Stock Surges 46% in 2026: AI Infrastructure Growth, Earnings, and Outlook - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWnM5R1NnZVJ3ZTBTeVRKZ0xKZTBQdkh3dUxJR0lsUlRPT2doV0tjVDJhQmdkeGVtZk1mcXd6NnZaM0dSNVh2OFVfOUxJSHZtRVRSNnRkMDVfai1pNXVHbnptUHpkc2tBLWk4NzdiN0EycFZ0YXlZc0tFLW84bFFDYTBkT3Zjb2FQWXpfUm4tWnFCS3pEMUEyY0dZS2YwZ0dMMXVQaXNuUWFJZEZVSzZGOEM4Z0VKdHZwZXpGcHY4T1ZycTVNRTdOMEJ3?oc=5",
+   "date": "Sun, 29 Nov 2026 00:13:22 GMT",
+   "vu_le": "2026-11-29T17:00:35.314573+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "'India's broad-based earnings growth has become an oasis in the storm' - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdmJzZ2tuSVAxZDlteXhiVTIzUkwzTFczNEVXNTZRZ3VVeGRnem9Va0NhclJSdjZwcHZGeFZiUVBSN0gyTDFaV3dibmgyalByWldiZnU1T05iazYwbzc5eHRwM2g2Tjd6U1ZOSnBEUEsyUEpNUVNLT2U2cVk1dG8yX0RzWjRxQm1DTFREQ0xEMmNiRVBUeVJoUUYxTXhPcHp5RTA1d3JPUWRTbDhuSFJhV0k4REVfcXlEUFByTmRTUHQtNUFEd3pxZWtDVnhjTjNaQkcxdHZneknSAd4BQVVfeXFMT3RkeTBCc3pSc0V3cDJlVThoTXBoZkFFLVp5aFo4eUE4ZkFMTm1IYVhzMkFBNUhtOHh0VG5Zdzk1OWhWWDZ5ZzRJNzQyeHhTYzVMYU5LbkhUS0dic3MtQUw1U3VEdmVMTU9EVjhVTThhd0c1OTl5aDV3Q25QYlRYYktxMTY2a1JvT0FxcE5vSFhhbWVham52dzg0X2VsNUd4eWJnUHprQlM3S2VQYWVxR0dvNDc5VjlwX29zZFo0aU1kcndaMk53SW1obHhLUGl1UWJoZy1FUkRya3JQdWJR?oc=5",
+   "date": "Sun, 29 Nov 2026 16:41:21 GMT",
+   "vu_le": "2026-11-29T17:00:35.314573+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "USA Rare Earth, Inc. (USAR) latest stock news and headlines - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oZl9kUkw0VTFZdVpvU2F6ZnZCRGZQQmdmTUtETGk3emVsTXhKTXhjYUdxanZnalhUandSWlVEa1loV29XTzJjQXZfOG5XRnpudkdPTV9xaGs?oc=5",
+   "date": "Sun, 29 Nov 2026 10:44:48 GMT",
+   "vu_le": "2026-11-29T17:00:35.314573+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Gulf Markets Rise As Saudi Stocks Gain, Egypt Advances - Forbes Middle East",
@@ -6398,62 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMklubE9vUUhYTFI2N2ZMZDVDMUxCdUFJbkt4RWxfb2dZYllUbFlaTmZ4OWFvLXptU1pja3dXb3JCeGFEWENEUmo3WEs1MGUtTC1YSWxRRE5vX2F1cnh5WktDbTNQR3BSRHMtLUNFbkkwcDFJSjhnQUIyU1FMVWVkaVpDSC1GQV92eGlXNEJqaVNrTW9QLWMtdFB0dkFsWUVzX29QUXFxVkhzSGtpRy1peHJ2OXFSRTB4?oc=5",
    "date": "Sun, 29 Nov 2026 05:25:12 GMT",
    "vu_le": "2026-11-29T05:40:36.819905+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "US Bitcoin CPI falls 5.98% month-on-month in October - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YZG5CdU83VFVEU2hpSFlYRS1WeTVLVmV5WjR1aHl2OHRmYWpEbzFTY2ltenVkdk5NWE5xVEJnXzczaXBzUVlQU3JiSC1KOTBUaUY4eE5IMERTOUZBY21NMGU5YTMydk0?oc=5",
-   "date": "Sun, 29 Nov 2026 05:33:28 GMT",
-   "vu_le": "2026-11-29T05:40:36.819905+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Binance Co-CEO He Yi Says Bull Market Will Return, Pledges to Find More Quality Assets - bloomingbit",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vb2lZN2I0YnFrV3FydDB0US1QSW1kVjBnV0xnYmdCbHdQTE9RblJIU3dhaTNYNjVha0JXdklPYmJIRldSN0tuREJNemtoMnJFTXNjWQ?oc=5",
-   "date": "Sun, 29 Nov 2026 05:07:04 GMT",
-   "vu_le": "2026-11-29T05:40:36.819905+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's What $1,000 Invested in Anthropic Could Be Worth by 2030 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQc3FuTHpvMkdqX1ZrM05pYzdSSUMzd1U4bGtpaU83RFhKNkZ4cE9xampXZDhUUWwxQUtYaXR4dzM0SC04a2l2UC14UWdJUWo5NjBXTHJpb1lyRGdzWFVMb1h4NUhucWdZNUx3VG9FN0hhN19KT0xWWDF3ZFdsdi1yTEhwczNNLW9vd0p0QnFPUWZOMENvRDhaaG4wdw?oc=5",
-   "date": "Sat, 28 Nov 2026 11:33:00 GMT",
-   "vu_le": "2026-11-29T05:30:36.586620+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L’or se stabilise alors que le dollar reprend du terrain, le ton restrictif de la Fed maintenant le métal sous des moyennes clés - VT Markets",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON3FtSEthLWRReWRKSU1jeHZwcm5vRXV5TjZ6YmEydXlWdm9zY2xhME84NmtiWU1kY3Ytc0xuZlgzQ2RraUtqdzJocjlMNVQtVk9Zcm1oTG4yY3MtNlhEc0JGRGFoVmUwWkhCM0llQU1oR3k5clVhSzdwQkVYWXZXNHV2dkFKcjJxMVU1aXpMUnl3WEFEODVGMkZFdEExNWxzVlpQYktsbWJCNXlMRUVHNnR3Ry10YVAwMVhvQUxPOUhPMEVZUERSNDFzYWtBcmNkaFZhUFpMTQ?oc=5",
-   "date": "Sat, 28 Nov 2026 20:34:41 GMT",
-   "vu_le": "2026-11-29T05:30:36.586620+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Surprises Investors With Statement of Support for Markets - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVHI5VFU0dHRuU1NKaU9aMUh4ZHFVMW02M1R6QTdzVHlhYnBzNExPWXBQM1ltUEI4VTd0eXhiU2Y4cEJ1dHVULS1DSlQyU1lIaktlaVpHdEYxQnFZMWxNcmZmMjA5QWFvc3dmWXVKY2NhYlJCRW5udUdqNVVTXzVpZXFVYzRVQkY2WjlmcEpoOUdaYzRWSFp0TVZ5OEJDd1Y5OG1sMzVJUS15TU02em5kbDhTQk92MWdf?oc=5",
-   "date": "Sat, 28 Nov 2026 08:18:25 GMT",
-   "vu_le": "2026-11-29T05:30:36.586620+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "More than 50% of Americans believe China is winning. So does the rest of the world - The Star",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYWJoVXUwYVF4aU9HZDVKaks5NjhucW5QYmJneXhWaVRvRjdDV3dVV19UT19kVXJLamwwcUFxOC1TZmgxQzhUaXQ3UVhhWnk5VFo3MnZ2amZDTnB2UUl0am96RXRlQU5oREhJQ2pOOWNCRzJFQXFTTUtDdGlHQlhTMWQ3MkgzX19mcUdJTU5sbHR3VUFMRE9qMUZ4Ym14ekwzZUV3VzJHWHhVRGh2Q3pFYVlRcUFVcEJqYkw1T1JSWEZqM0N6RHU0Nl9EcG5vdFhJc2ZPWFJLZ0ZsSTA?oc=5",
-   "date": "Sat, 28 Nov 2026 09:10:00 GMT",
-   "vu_le": "2026-11-29T05:30:36.586620+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "US AI chip curbs hit China tech stocks, spur self-sufficiency push - The Daily Star",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZHBlLUtBSzd0bV82TVpwQ3BJVzZlbEJwVjJKdXFBenQ2dlUxaG94SndyNE81d2w3RmVESWhia0xWcV9jQlppVWNaYnprRU16ZFlqdmdMemhrZkp2M0RVbUdhYXg2TDFna3hJMkp6SGRiLTFqcU1BODl1QUtaTmZLQmFCY0dvbkxHSnRzZlZKano4Ynh5dm1zN1lXODZhdllzM2dBV2xndzY4TDdFUncwU2hpUHhCQXpDck5mTEtVaUFiRHRrWG8wWFJSbw?oc=5",
-   "date": "Sun, 29 Nov 2026 04:30:18 GMT",
-   "vu_le": "2026-11-29T05:30:36.586620+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "AppLovin (APP) Shares Jumped, What Is Behind The Latest Attention? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLXFuN19NUlJfX29aRVVkQnJWTVJuLXdjMWJNV3g5cTZ1ek5ndUpvRDgwSHF6aUYweEpILTdWX2kwUXBwcXlKenJWRXVaWExtcVA4RzZTMUFGMml1YUtlX09XNkh0ZUZnbm52V2JibzNxZ3pGNHV6SnV1a3Z1Y2xDdnptcW5mZWozcjZobk4tNnpOUWt3RENTZTdWUXUyWnpmWExfUmtEZkJPSzNrWDNncGdFQTI5VHYxck0wd1p0Z08?oc=5",
-   "date": "Sun, 29 Nov 2026 05:11:48 GMT",
-   "vu_le": "2026-11-29T05:30:36.586620+00:00"
   }
  ],
  "erreurs": []
