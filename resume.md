@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53535.52 EUR, jour -1.36 %, mois -23.09 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 53671.21 EUR, jour -1.11 %, mois -22.9 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -286,16 +286,16 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.52 %, mois 1.29 %, prix 21.12 USD, capi 338593252758, PER 5.0, volume x0.53 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -0.34 %, mois -1.23 %, prix 14.51 USD, capi 338593252758, PER 3.5, volume x0.89 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,21 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Graphique interactif du cours des capital-actions Urbanica (Palo) Retail Ltd (URBC.TA) - Yahoo Finance France
+- [Marchés mondiaux] Bitcoin Price Prediction: Can BTC Catch Up With the Nasdaq Before December? - CryptoRank
+- [Bourse de Paris et Europe] Des cortèges à Paris et ailleurs en France contre les violences faites aux femmes - Bourse Direct
+- [Bourse de Paris et Europe] Des cortèges à Paris et ailleurs en France contre les violences faites aux femmes - Bourse Direct
+- [Bourse de Paris et Europe] Deux syndicats d'Aéroports de Paris menacent d'une grève pour les vacances de Noël - Bourse Direct
+- [Chine et Asie] China’s Bargain Stores Are Getting Into Groceries. 2 Surprising Stocks to Play. - Barron's
+- [Chine et Asie] Fei-Fei Li says keeping AI out of warfare is not realistic - Crypto Briefing
+- [Intelligence artificielle] The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared? - The Globe and Mail
+- [Petites valeurs en croissance] META_TITLE_SECTORS - Yahoo Finance
+- [Petites valeurs en croissance] Netflix (NFLX) Faces An Earnings Test On A Narrative That Still Looks Undervalued - Yahoo Finance
+- [Défense, énergie, matières premières] Morgan Sindall Group PLC (0KN.HA) stock price, news, quote and history - Yahoo Finance UK
+- [Crypto] SOL price on Nov 29, 2026 at 5am EST Crypto Prediction Market - Robinhood
+- [Crypto] Crypto Analysis: Is Confidence Still Struggling to Return? - FOREX.com
+- [Crypto] HYPE price on Nov 29, 2026 at 7am EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Nov 29, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Claude saboterait-il volontairement certaines tâches ? Anthropic répond aux accusations - Clubic.com
 - [Marchés mondiaux] What To Expect In Markets This Week: MRVL, OKTA, MDB, CRM, AI Earnings, Jobs Report And More - TradingView
 - [Banques centrales et taux] Hausse des taux de la Fed à 95 % : Cours Bitcoin menacé d'un krach en décembre ? - CryptoTicker.io
@@ -444,17 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Tokenized Anthropic Stock Holders Double to 4,335 in Three Days - www.tokenpost.com
 - [Marchés mondiaux] Oil prices, FII flows, rupee and largecap rally among key factors to watch for markets this week - Tripuratimes
 - [Pays émergents] Japan, India among three Asian markets with potential to emerge as digital asset hubs: SB Seker of Binance - The Economic Times
-- [Pays émergents] Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem - Malaysia Sun
-- [Pays émergents] India stands as world's most vibrant capital market after US: Jefferies - India's News.Net
-- [Crypto] Cosmos (ATOM) Drops 3.9% Amid Broad Crypto Risk Off - CoinMarketCap
-- [Pays émergents] India markets rebound in November; domestic growth drivers key to 2027 rally: HSBC - bfsi.economictimes.indiatimes.com
-- [Pays émergents] India stands as world’s most vibrant capital market after US: Jefferies - BusinessLine
-- [Anthropic] Anthropic Plans to List on Nov. 19: Historical Data Shows Buying on First Day Is Not a Good Decision, With Average 60-Trading-Day Return of -6% - TradingKey
-- [Anthropic (FR)] Dans le Limbourg, Maasmechelen s’inscrit dans une économie du séjour - Forbes Belgique
-- [Marchés mondiaux] Stocks jump to close out an erratic week that was also Wall Street’s best in more than a year - Jamaica Gleaner
-- [Chine et Asie] Chan: HK’s connector role to grow as mainland firms go global - chinadailyhk
-- [Petites valeurs en croissance] CLEAR SECURED SERVICES L (CSSL-SM.NS) latest stock news and headlines - Yahoo Finance UK
-- [Pays émergents] GLOBAL MARKETS CALL: New Highs For Globalization - Yardeni QuickTakes
-- [Défense, énergie, matières premières] Firefly Aerospace vs. Rocket Lab: Which Space Infrastructure Stock Is a Better Buy for 2027? - The Globe and Mail
-- [Défense, énergie, matières premières] India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus - The Economic Times
-- [Marchés mondiaux] Legal & General shares face valuation test a
+- [Pays émergents] Binance Sets Out Ev
