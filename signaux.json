@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T15:00:34.936042+00:00",
+ "mis_a_jour": "2026-11-29T15:10:35.913733+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54771.23,
+   "prix": 54781.14,
    "devise": "EUR",
-   "jour_pct": 0.92,
-   "mois_pct": -21.32,
-   "volume": 76.17288092,
-   "volume_relatif": 0.37,
+   "jour_pct": 0.94,
+   "mois_pct": -21.3,
+   "volume": 78.62858033,
+   "volume_relatif": 0.38,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3655,6 +3655,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Google Wants More SpaceX AI Compute Despite Tech Stock Selloff - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUlRNeDgzemRldElxMjBPaW5FT1haTlhsOUZTaFNERnd6X1hqUi1wZjM2YS10aTBMMEhxZUtWallGZGl6Nko0QW51dDNkWmZ3eG83RlREc1ItX3k1c0V3UE4zQnlqSUJ3a1VpS0pyYi1kTF9GZ0xaUDNvMF9hYkpvQjhKUlhyVVpxNm44Q1h2WjNQd1M0WGVLMkZDUklCYU9IdDdRNVpZVTVSVVI4eXp5YUlzNENWcGhlSGNfLWFn?oc=5",
+   "date": "Sun, 29 Nov 2026 15:01:56 GMT",
+   "vu_le": "2026-11-29T15:10:35.913733+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Major Quantum Computing Stocks Rallied Up to 9% on Friday. Can the Recovery Last? - TipRanks",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWmxNaTlQTVZIbEZqeVVJMVpuOVR1YWU0UFk4dDJvb05VVU9TdWZwZDZJVEdfbTB2OGNSSzZnd1pzMEtEMkFIQnJCX2xuMzFkUHJyaUlUSEttUkxlUDRXaUNud2JLMmpoUHVkMjEySFVwOGFHNjVQQWVWMkd1RVVVejZlTTVfOXpRSndrYjJEM1RWWXZ4bU5OS1ZneUVZN3FxVUlYYmZkUGRSR19Z?oc=5",
+   "date": "Sun, 29 Nov 2026 13:22:48 GMT",
+   "vu_le": "2026-11-29T15:10:35.913733+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse de Paris : 6 actions à surveiller en décembre, jusqu’à +47% de potentiel - Investing.com France",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRl9Kb1I4dDZuRVZxWGliZTIzZjBEZkRzY0M4LXJqQlAxQlladHJHenVfLUJON0pPNzhsbGhaZ1laUHJrbWF3UDhuSHBodlNYQld6anhBanlWVVd5cmt3V0JIZ1lleEhLc1ZiSVp6ZktVdC1NWEs3RV9lRnpFQ0pIM3NocUpRQW12RS0wZHp3UUpGLW1ha0Zwcy1IUFh3TTYzbzlQY3VsU1pST1BHZV9ibXRVWFpBNndCMFZ5Rm9MUWd3aFg2WW5lcWd3?oc=5",
+   "date": "Sun, 29 Nov 2026 02:59:00 GMT",
+   "vu_le": "2026-11-29T15:10:35.913733+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Emerging markets will overtake developed economies by 2034, report says - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5",
+   "date": "Sun, 29 Nov 2026 15:04:12 GMT",
+   "vu_le": "2026-11-29T15:10:35.913733+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Nov 29, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYTR2aXVWVGJ3bFRPM1pTbVBhV25RUnFCVUV1ZGJWOXNHNkpGZ3ZnT2pEdHl4WGZldWRXV3c5cmtwbG45eEFaLXBSSEFKVlo1ZTN0MFJsX1NGbXl3c3dHTmpQSFRKcEpiUjRSMmxlUVM3elM4SFVXMHFMNkJzTWFwUEJ1SUVWNG5IakxxTnJRVEw0OV9lZHpzeTExY2UwS2YyVkVmZDBwNExyN1RkSzlR?oc=5",
+   "date": "Sun, 29 Nov 2026 15:03:21 GMT",
+   "vu_le": "2026-11-29T15:10:35.913733+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Historic Crypto Market Deleveraging: More Than $100 Billion in Open Interest Wiped Out - Kriptofoni",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRWFNUmlFbGFOeEMya01SRDhxSUdPZnJLRVQyQ3BacVRSSjFpRWhEckZSZ3UzQndJdTRxNXhMbTM1LWllU043ZUV6VnhldVpXS0V1cmsxZ0tmS05aRXRmYndtWDlJclJxZXRDNFNaa1NuT2lkYXJmM3dkZ0UzdXlsX0pSREY?oc=5",
+   "date": "Sun, 29 Nov 2026 13:36:35 GMT",
+   "vu_le": "2026-11-29T15:10:35.913733+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Nov 29, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbm1nZ0hLN2VCOE51MnhWWGh2UHJPR0tpSGRkRWJtUHRwY29EaTNvZC1zX3NHRkJuN0daUFRwUmNJeWYwZkkzZzY5c2JTbU1ic2dDeVhEaGc4eXdJOWVRZmVOX241WmdSWFhhN0luT192TGhmdll3aDJjZ1VDUU1qdFpsU1BmUG1TeWU0NXlQeHM0YXd6TXVhc2FRZktRM1J2OXdWd2FENGNWa01weUlJ?oc=5",
+   "date": "Sun, 29 Nov 2026 15:05:22 GMT",
+   "vu_le": "2026-11-29T15:10:35.913733+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "SharpLink's Chalom Sees Ether, Bitcoin Rebound Once Anthropic IPO Cash Drain Ends - BigGo Finance",
@@ -6404,55 +6453,6 @@
    "titre": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
    "date": "Sun, 29 Nov 2026 02:47:56 GMT",
-   "vu_le": "2026-11-29T03:40:36.283947+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ERAMET Cours Action ERA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haVF6Z2RiVmxSd2lPVWdrVXF5bHk2WWFYakk2T183U3EyUUZiMkFuU0ZqUzRRZk45Wkg2VVFJWkx1NmtBOFhZeV9jRHJyeGEwTVE?oc=5",
-   "date": "Sat, 28 Nov 2026 23:03:06 GMT",
-   "vu_le": "2026-11-29T03:40:36.283947+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Online Sales Boost China Billionaire’s Down Apparel Maker Bosideng - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdHNWVWNmajQwUUxCZjdtUWVpeEh1ZEJnOG5lNzRDal9FOGtFSVh1X2pWclN0VVl0Y19LeVBuX2dFZjNKcDh2SEpfcy1vUkx1NWZtMW91SDk2UUd4WmlVT3hkLXBPVVRTRUREUzFUNjRuYTNGV1JpUG80OUplNEpUTl91NnFvcEEwWkJZc1QtZDZUVldnTWI0Z09LeDRDeGthbVA1b1lZT3JUa0lxZnNvbUNhZXBTemhBYmdFTGhLNA?oc=5",
-   "date": "Sun, 29 Nov 2026 01:32:17 GMT",
-   "vu_le": "2026-11-29T03:40:36.283947+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "S&P 500 forecast: SPX struggles for direction ahead of PPI data - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQk1Sakx3Tmk4eVpLZFdRVUhSbnA1eTBfRW93d2dXQVJBa21RNmJhNlFtLXVwVWloc2hMOEFTeEFCSnJXaFdEdVJhSlpCUnphdDE5ZVlVNC1kQkMwQmtRc0FITDVVUG9qV2R0dnQ4YXB4WURUR1piTFZTUk91U19DN1BacExEQV9TUmUyRzN3Q3hLVGhZczFyNnZuRWhVVFd3WTdwV1N0NFVka09KSmFFVw?oc=5",
-   "date": "Sat, 28 Nov 2026 11:33:44 GMT",
-   "vu_le": "2026-11-29T03:40:36.283947+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Everyone Loves Robots, but Wall Street Is Still Throwing Darts at the Valuation Board - The Dark Side Of The Boom",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTFTU0Q2azY0RFdXUFdkVVAyQjVRdzlYMXZPQmFNUExsSTlfLUFmaWtyODVoeE1oRzdmUWtsLXZnQjZhQ3AweFBEMWtVZXRQVFNWV1ZUcTVPWUJxbDRRejJSUHZNSEN2eWpaVUtsY3VIc3dfUWY1eUtpZlB6endtQUwxc01yYWYw?oc=5",
-   "date": "Sat, 28 Nov 2026 16:59:29 GMT",
-   "vu_le": "2026-11-29T03:40:36.283947+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong tightens cybersecurity measures amid rise in AI-driven attacks - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaW85R2thTDJ3LUJKZ0tDa1RoYTk2UGQ3Z1ZQUEI0eGRzZHZUUXlpM01vLTBWaklOaU5tTjFTZ0hmeU8ta25VaS1jbGllZHlQaWVCeVJMaTFwdFg2WDlYZDNvUnEzT1M1eURsM21MOUVBUGhFWm81c3lzRzdYMTRKUV95WmpIVjFuU21EMWlHMmdJVzdKV2Yzakgwb0M1akI3?oc=5",
-   "date": "Sat, 28 Nov 2026 10:19:31 GMT",
-   "vu_le": "2026-11-29T03:40:36.283947+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFVwY2hVU0UzZFJ3ZUdnZnpVYTV3bk5iVFZpNW1CTHBpR0xKS0trbTl6VjhCQkhSTzVIa2FrTUNJYzZybFBlUFV2NjEtZWFkbW5BbzFybmpoX1E2YWlwelNuQ0JXbW5iNG9tY0dvM3Y5NjNEN203czF4WmhxRVhqb19xc1U4dkIweWMwOWF2YVowYnBfcDl3THdoWUhhT01GZ1N4alp4NzZMenJRMVM5OUpyOUU?oc=5",
-   "date": "Sat, 28 Nov 2026 09:38:43 GMT",
-   "vu_le": "2026-11-29T03:40:36.283947+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "KCAC.U SEC Filings, Jul-Sep 2026 - Kensington Capital Acquisition Corp. VI Filing Archive - Stock Titan",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fc2ZCWEdJRXBOV2k5ZkgzUWNuME1Gc3lZZFNUSG9ya1dIdl9QaFFhT0JVZWpIbTRDaUREc3JuLUR3c2NiaHBPaHZEV0E3ajJiUHVoTmlfVmNtNWZxdW1JSjZoV0UyUTB4?oc=5",
-   "date": "Sun, 29 Nov 2026 02:08:07 GMT",
    "vu_le": "2026-11-29T03:40:36.283947+00:00"
   }
  ],

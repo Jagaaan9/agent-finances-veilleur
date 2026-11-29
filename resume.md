@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54771.23 EUR, jour 0.92 %, mois -21.32 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54781.14 EUR, jour 0.94 %, mois -21.3 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -226,8 +226,8 @@ POSITIONS ET INDICES :
 - IX Knowledge Incorporated (TSE:9753, secteur Commercial Services) jour 0.9 %, mois -5.09 %, prix 1342 JPY, capi 12727808559, PER 7.4, volume x8.8 la normale
 
 ÉCRAN Inde : plus fortes hausses :
-- Goyal Aluminiums Limited (NSE:GOYALALUM, secteur Distribution Services) jour 20.0 %, mois 23.43 %, prix 6.9 INR, capi 1001984170, PER 28.6, volume x17.7 la normale
 - Solarworld Energy Solutions Limited (NSE:SOLARWORLD, secteur Industrial Services) jour 20.0 %, mois 10.5 %, prix 121.56 INR, capi 10535061261, PER 9.4, volume x39.13 la normale
+- Goyal Aluminiums Limited (NSE:GOYALALUM, secteur Distribution Services) jour 20.0 %, mois 23.43 %, prix 6.9 INR, capi 1001984170, PER 28.6, volume x17.7 la normale
 - Goyal Aluminiums Limited (BSE:GOYALALUM, secteur Distribution Services) jour 20 %, mois 26.49 %, prix 7.02 INR, capi 1001984170, PER 29.1, volume x52.33 la normale
 - Waaree Renewable Technologies Ltd (NSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 23.4 %, prix 825.7 INR, capi 86154609956, PER 18.5, volume x233.67 la normale
 - Waaree Renewable Technologies Ltd (BSE:WAAREERTL, secteur Utilities) jour 20.0 %, mois 22.52 %, prix 825.4 INR, capi 86154609956, PER 18.5, volume x128.17 la normale
@@ -286,10 +286,10 @@ POSITIONS ET INDICES :
 - Deutsche Lufthansa AG (LSIN:0H4A, secteur Transportation) jour -0.08 %, mois 21.84 %, prix 8.736 EUR, capi 8810130130.895283, PER 10.9, volume x0.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
@@ -310,6 +310,13 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Google Wants More SpaceX AI Compute Despite Tech Stock Selloff - Coinpaper
+- [Marchés mondiaux] Major Quantum Computing Stocks Rallied Up to 9% on Friday. Can the Recovery Last? - TipRanks
+- [Bourse de Paris et Europe] Bourse de Paris : 6 actions à surveiller en décembre, jusqu’à +47% de potentiel - Investing.com France
+- [Pays émergents] Emerging markets will overtake developed economies by 2034, report says - Reuters
+- [Crypto] XRP price at Nov 29, 2026 at 11am EST Crypto Prediction Market - Robinhood
+- [Crypto] Historic Crypto Market Deleveraging: More Than $100 Billion in Open Interest Wiped Out - Kriptofoni
+- [Crypto] SOL price on Nov 29, 2026 at 11am EST Crypto Prediction Market - Robinhood
 - [Anthropic] SharpLink's Chalom Sees Ether, Bitcoin Rebound Once Anthropic IPO Cash Drain Ends - BigGo Finance
 - [Anthropic] Anthropic Stock Price Prediction: Today, Tomorrow, Next Week (ANT) - Traders Union
 - [Marchés mondiaux] AI stock turmoil, Fed rate fears: What investors are watching on Wall Street next week - The Times of India
@@ -451,11 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Arch Capital Group (ACGL) Stock Looks Undervalued As Its 175% Five Year Run Continues - Yahoo Finance
 - [Pays émergents] India now world's most vibrant stock market after US: Jefferies - Zee Business
 - [Défense, énergie, matières premières] Benzinga's 'Stock Whisper' Index: Five Stocks Investors Secretly Monitor But Don't Talk About Yet - TradingView
-- [Crypto] NEAR Token Heads For Worst Monthly Loss In 3 Years, Erasing September’s Nearly 3X Rally As Selling Pressure Persists - Yahoo Finance
-- [Crypto] Crypto Analysis: Is Confidence Still Struggling to Return? - FOREX.com
-- [Marchés mondiaux] Indian Stock Markets Extend Winning Streak to Seven Sessions as Sensex Surges 1,718 Points - INDIA New England News
-- [Chine et Asie] Paul Chan urges closer ties with UK, Netherlands amid innovation push - South China Morning Post
-- [Intelligence artificielle] AMD Aims to Challenge Nvidia's AI Dominance by 2027, Analyst Says - BigGo Finance
-- [Petites valeurs en croissance] (P3RW03.MI) latest stock news and headlines - Yahoo Finance UK
-- [Petites valeurs en croissance] Insiders of Compass Diversified Getting Good Value On Their US$2.60m Investment - Simply Wall St
-- [Petites valeurs e
+- [Crypto] NEAR Token Heads For Worst Monthly Loss In 3 Years, Erasing September’s Nearly 3X Rally As Selling Pr
