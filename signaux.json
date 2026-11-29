@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T00:00:38.209951+00:00",
+ "mis_a_jour": "2026-11-29T00:10:41.957062+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54271.12,
+   "prix": 54259.92,
    "devise": "EUR",
-   "jour_pct": -0.85,
-   "mois_pct": -22.04,
-   "volume": 91.33995281,
-   "volume_relatif": 0.42,
+   "jour_pct": -0.02,
+   "mois_pct": -22.05,
+   "volume": 0.01767361,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,6 +3385,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3409,20 +3423,6 @@
     "volume_relatif": 0.42,
     "capitalisation": 3346907996277,
     "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.12,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.52,
+    "mois_pct": 1.29,
+    "volume": 110706,
+    "volume_relatif": 0.53,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 5.0,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic pre-IPO trading: Price, date and how to trade - www.equiti.com",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LaUpiZjZPLXo4THRrNG9fZlpJR1hsR3ZOQXNYaFQ4OFFzdGJ1WUdRa1prblFJVi1hYTQxQUwySFg1Vnk5RGtpU2dkMWlkd3JKd214T1ROcERwNUVGbmNWakpQbGtBT2lJSHF3MnlJUUJidjA5ekxvcGxhSmxJMDg?oc=5",
+   "date": "Sat, 28 Nov 2026 02:06:40 GMT",
+   "vu_le": "2026-11-29T00:10:41.957062+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui (29 novembre) : Le dollar américain continue de se maintenir. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTFRIZzlWaTR0bmljVWFrSUtZa3NERlo2RnFLY2EtaEF5ZklWUW80Y3doVDRBNGhHaWlPZDdnN2pSUkZUT0loTV9kcTlCby1IVmYyOEFsTjRpdWVuWC14TU1KQ2hXdDBHc2ZHYUVRLTNCMmVreGhmTGx3T2ZUZWh3cFRoOXhZN3B5Rnc4SmRR?oc=5",
+   "date": "Sat, 28 Nov 2026 23:54:32 GMT",
+   "vu_le": "2026-11-29T00:10:41.957062+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdHVmaFNZT3J2dzVtZTJUT2VKV0RPVXVQOXdPTFZEckxaSnhTNEJ0UWxYSjRQRi03NklkZktpZTdOOHVJZ2k4cjVYcXFWUWMtX0tZWjVpVkVueFlGTHFOOUpMOFFBc2E5WGp3M0F3R0VMQjA3R3pJQ3NJcVNJaWxMc1RnRlo2SnhHYWktZ2ZYdXZhdWRtQWZRQ2tMUFRvclVVSzVmbGU4N05qMWVlci1VSnZfX0ZZVDRLaGNGMEprUUZGVnZ0YkpRWkZjWE42MV9IVWxQREYxN2EtTWpGcUo3WHpfZ1RoUWRtT2NNQ01rdVlEeHp3eXN4OUo1YTRtTGNRQWFvZ2NNSmlMV19BWlhxTGkyTnppY19HMTZB?oc=5",
+   "date": "Sat, 28 Nov 2026 22:31:01 GMT",
+   "vu_le": "2026-11-29T00:10:41.957062+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Is Gold's Selloff Over? What Analysts Say Ahead of the Fed's December Decision - Around Prague",
@@ -6432,27 +6453,6 @@
    "titre": "Le président de la Bundesbank prévoit que la BCE pourrait continuer à relever ses taux d'intérêt. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPc3E4UU15TTUzWmZJckNUMjBiWG9Sd0JJUEV0ejZESF9OOUtFUkF1clo2Q3UyMDM3RlRCeGJ0YWxpX2lyNTQ4czluR2ZKd0owdTZSbzNFNW4yMnpvT05BYTJDdDRLbVdVQWp6S1hyUXg5VW5yby1IOG12XzVBRy1HWjhXU2stSU4zeWhNRUllWQ?oc=5",
    "date": "Sat, 28 Nov 2026 13:54:30 GMT",
-   "vu_le": "2026-11-28T14:10:36.589164+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Meituan (3690.HK) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9WT0dfeDZpTFZIUV9mbDVPb1lScWtBWU5WZEtNbjl0SUEtdjRKQUV3ZW1SYVRFYU4waUJmWVFXQ214TXptUHFCRk5YYUo0ZVMwbXRYd0pR?oc=5",
-   "date": "Sat, 28 Nov 2026 05:48:41 GMT",
-   "vu_le": "2026-11-28T14:10:36.589164+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "GoPro stock: Revised proxy advances Starman Optical merger vote - ad-hoc-news.de",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTGs4SHByWjUzelhSWVRvZzU4YzliNS02cVpCSXBMLXJkRnJUVk9nd3EwZlFiOVg5UUZhSXpoYWh3dV9mVG1yMGJCMElETHhvTDdIZkI0RE16WjNONFBsV0VoMC10N0s2YlA2MmR3akNMS0NBVm9SRGtWaEdJSFFSU2lEd1VsQi1kVUZCY0lrbDh5VWtoNFJ0NkI0R2Ffb0h2Q25pYlZzMGtxTzBFWjBGTHZfdy1KTE1ZelJCSjFoN2lLaTQ?oc=5",
-   "date": "Fri, 27 Nov 2026 21:18:57 GMT",
-   "vu_le": "2026-11-28T14:10:36.589164+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Where to make money even as a tech sell-off grips markets - The Telegraph",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ1EzS28wVEUyQmxLbFN0RnVLaE9oR3VLSkMxUDZnRGF4dVN5SEowcFdObnM2cUtnWDNpOHJ4MkdDeDhhMDE3MVhCZTFRRDlnOE5oeGZyS0xheWpncHMwdzVlMndfczItN3NFSkNaRGJnTy1xT0VvdG1rTEVlZ2VwcDBRNnlsdlY1OEhPZU93UVp6dlM1RnVZY1p6WDNIQ3ltT3JMMnQ3b2JmQQ?oc=5",
-   "date": "Sat, 28 Nov 2026 14:00:00 GMT",
    "vu_le": "2026-11-28T14:10:36.589164+00:00"
   }
  ],
