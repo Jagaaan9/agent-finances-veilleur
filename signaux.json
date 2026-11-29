@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T17:10:35.273366+00:00",
+ "mis_a_jour": "2026-11-29T17:20:34.796201+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54900.78,
+   "prix": 54809.72,
    "devise": "EUR",
-   "jour_pct": 1.16,
-   "mois_pct": -21.13,
-   "volume": 88.41368025,
+   "jour_pct": 0.99,
+   "mois_pct": -21.26,
+   "volume": 89.27495653,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.81,
-    "devise": "USD",
-    "jour_pct": 0.37,
-    "mois_pct": -12.26,
-    "volume": 692191,
-    "volume_relatif": 0.58,
-    "capitalisation": 3346907996277,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 274.96,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.81,
+    "devise": "USD",
+    "jour_pct": 0.37,
+    "mois_pct": -12.26,
+    "volume": 692191,
+    "volume_relatif": 0.58,
+    "capitalisation": 3346907996277,
+    "per": 2.1,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC",
-    "nom": "Bank of America Corp",
-    "prix": 49.07,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": 1.09,
-    "mois_pct": -3.6,
-    "volume": 19471454,
-    "volume_relatif": 0.57,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 11.7,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le coup de pouce au Smic sera d'\"au moins 0,6 %\", selon Farandou - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ2d5V1ZGUGM2d2ZGRUdscUYzcUhfamZvOGpSX0ltTDJ0U1p5N1REZGp1VzN3RXM3U29pNmhkdWpEeGhNVVhENkhQYjNrSy1MWkJsdG5hZElXd0FQZWxVVjRXWmF2NkVQZ29VYXdBRHFYSWhsMTc2X2RwMWhKU0c1eXBBVHlkVS1wQ0xNbWlkaGRDWExITDlraEhycnpuNHBXYXJPWkVrMGZHZ3FaRERZVTlwYWhnbnN6MmtGVnNSc3VLdHlVR09BZVkxTzRzNDIyYkNoSlFrQ1FjcE5qaWdHT3BHOWM0S3l6YmR4MXBSdw?oc=5",
+   "date": "Sun, 29 Nov 2026 09:37:00 GMT",
+   "vu_le": "2026-11-29T17:20:34.796201+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Promising Chinese Stocks To Keep An Eye On - November 29th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb2NQcElFRzJ1MzhkdlZOcnNJbEVyTWdPX1o0MjZHR3Mzc18wNFZTSDhzVl9KSEU1UlJGYnJZeXlLYUNLQjRDamh2WXlCc050MnRLUEw5ZHBwT3g5RGdBenNrZFpxaDZjN0dkcWhZaUdXYjEySG1FM0tBeWwza1ctdE9FTm9MWHBSc2lXdnpkRXYwRFZaVGg0U3ktOFlsUWthLV82ejdVaTltS2FWVDlfMWhsOGZadw?oc=5",
+   "date": "Sun, 29 Nov 2026 17:13:34 GMT",
+   "vu_le": "2026-11-29T17:20:34.796201+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Takamatsu Construction Group (TSE:1762) Stock Looks Undervalued Despite Secondary Offering News - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzZTd2RpOFEwN19xV0lSTWdZM0ZzUklGakh5dDZ5eDREWnVaSzNVWDhNS2QtYnRMOUdmdFpVU3JWLU5CeGRQMEtDS0d4cmhVVGdFcnltd3Q4aGpyWV9EckJfQ2RLYkowSU1VMDlPNXJ5WGdBUmV2Sm44NS1sTW1vb09RZjktX0tTQngwTk9LSE1wSWplMnFHV3ExZFl4bDd1QzFLQw?oc=5",
+   "date": "Sun, 29 Nov 2026 16:09:01 GMT",
+   "vu_le": "2026-11-29T17:20:34.796201+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Emerging Markets Could Overtake Developed Economies by 2034, New Report Says - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQzQ3OWJBdGpHYmtjNXJ6eVdqVjJMaTR6cEFTRy1vdUNGaXRNQU11VWlaem8zVDhDOElCa01CZGNVeVMxSXZTVXM4U21ocEhqT0tNWlIwRlRYLW5OdjdCT1Z2eFFTOHVyWm1pUF95SVA2LWQyMTBVWUN0Y2FHbW92ZHlVaVM4T2VpV2J4eFpMdTdiNWcyd0RXOVJHbDRkQjJoOF9pQ0xR?oc=5",
+   "date": "Sun, 29 Nov 2026 17:17:51 GMT",
+   "vu_le": "2026-11-29T17:20:34.796201+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top 4 Gaming Stocks to Buy in India for 2025 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fV3RWMlktSy1CYXhrNllianc3TDI4b2FMZWpzNk91OXpiRXNFQVRFMUpCUm1SUU9qQXFkYjdPakVhVkJZNmt4NFAzQXdTOHhURzVkRTlzNTBNWXBFZXVVMU9Td1h2aFd2LUt2WDhB?oc=5",
+   "date": "Sun, 29 Nov 2026 06:51:21 GMT",
+   "vu_le": "2026-11-29T17:20:34.796201+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "General Mills Now Yields 6.8%. These 3 Beaten-Down Food Stocks Deserve a Closer Look - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamF2VXhuRjU2aElCLUtYS0JqcTNRM0xFc1l6cW4yRjcya05nZTV5dldNRWtOMFpTZmFwNk1IT2VMVG43MXV3dHljUm1RSnNHYk9veGVWdXZmR1p4Yi1CdHdtSnRQWUJMUTZUUmZROF9zVGJCcTBJMjBJU3hBRTVXNjN1OTJ3X0dHUnp3WjdiZUxPMTd6MEltWllPYWxhSFIteXBiSVF3M1hCNThBb3JkSnVvOW8yOEhNRVBjV2d0cllud3M0?oc=5",
+   "date": "Sun, 29 Nov 2026 16:47:00 GMT",
+   "vu_le": "2026-11-29T17:20:34.796201+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why are investors rushing into FTSE 100 stocks instead of AI? - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXJiTmgxUFJZLUlpZENnRkp2aFBnSG5hbkNxNFpUc3FBUlBfWWctTTQ0UW16d3I5VzlrbTVSUDJEdGJ4UGlXbWtRNmF2LWZkd0dkWWRFbEtJQzdtTzRrazRpQzJzcERsQnJDNG9nWFE1RjNjWklmODg0X1lpLWRCamlOMzFWUQ?oc=5",
+   "date": "Sun, 29 Nov 2026 11:07:11 GMT",
+   "vu_le": "2026-11-29T17:20:34.796201+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Trump Family’s Crypto Token Suffers Brutal Overnight Crash - The Daily Beast",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWxMSVBmaUhwRnQ1X05rMnN6OWVDMU5rd3oxQXotVm12Tk43OF8zTjZScmJ5UUdhWndjSUMzaS1pM1N6Q2NoLXp0X0xtUWdyVHNfektfQ1JURm5vamxRNGVwd2xyMWhRa2JjNFBFbVliLUl1ZlQyUUpMenlwVWFMc1VWXzdLM1k5SDBrZHBoUDY?oc=5",
+   "date": "Sun, 29 Nov 2026 15:55:22 GMT",
+   "vu_le": "2026-11-29T17:20:34.796201+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Get set for a Santa Claus rally in Sensex, Nifty this week - Livemint",
@@ -6398,62 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONEN5SDFJSGNFbXpYaF9PcDZQU2lLdWVwRnBibjJOM1dlZmZIUVU3eThfcFdQNnFibjRiQjZ3TWlHUjJ4OTRPb2Q0Y3d2T0U1c0xBNzFlZ0Q3TWppRkR5Ni1OQ2t4bG5VMzU1cl90TFp6MlZLWFhBajhfdkRTaWxhdmVxNGpJMUFTVXlTQXZ5ZDZjbTVZZ3VjZXRzb1RMRmFDUFBfdGdlei1DRzYwSmY2dzdqcUFSLUxBTUtCS203aVpiQVlp?oc=5",
    "date": "Sat, 28 Nov 2026 11:50:53 GMT",
    "vu_le": "2026-11-29T06:00:36.349516+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Stellar (XLM) Drops 2.5% Amid Weak Market and Downtrend - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpTDRRR3VJbU9kZUpDTVAxS29hYk5rbWVIRFZfZFowRmlpUl9vTlFxTHRJRnk0bXVSMzNJOUswaU1nMll3aEduWTV1NlFpZmRkbmtCWFhoZ3R0U3pVZV9lcUVhWjgxQjBTY0kxX3BPZXI?oc=5",
-   "date": "Sun, 29 Nov 2026 05:04:00 GMT",
-   "vu_le": "2026-11-29T06:00:36.349516+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Surges 11% In Best Day Since IPO Boom - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNFEyMG5Rb25QZHItamdlY3B2b192T0ZKaThZZ1FwWU01MWlRRGZ3UVdrSTU1djNBdTFYWE9raUNMNG5jS0dPTnhja0tWREZ5UGh1NkZHdVA2TmR1cG9fRHcxdUpKR2hfRVZnNlRHRzd3LUJHOG9GT25WMTNpTHJPeHRVbEd6bzFvQVAxQnpZTGtlWVJoZzdkcg?oc=5",
-   "date": "Sat, 28 Nov 2026 06:31:57 GMT",
-   "vu_le": "2026-11-29T05:50:39.768934+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYnBKVXA2eEZJUVppcl9rZXVPYU1mUGtTalExQXF5cktJcndWSGxlckZGZWtheS1iZ3lUczM0bWZ4VEltNUhIZUxkMkNncmlsY0NsWXJ3SzNFV2xmcDNQRjN6WnQwY1pRQzMwTEh4LVBnNEhhNXpUOFlVT1duVndRV0VWMEpCcjhSdElmN21oNl85SjNOUndudHBlUzE?oc=5",
-   "date": "Sat, 28 Nov 2026 17:33:26 GMT",
-   "vu_le": "2026-11-29T05:50:39.768934+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Two markets, one pitch: HKTB brings multi-destination trips to Central Asia - The Standard (HK)",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMENsZlVSa0ppNDkzb0Y0N2s3YVFMVXd6eTFUcXRscVY2LUhILVhHNTlaUTJKT0s4WDhhRzhlOXZXd2ZqTlNyTHZMM1JTSjE2Wm16ZE9MVVN0NVBZZm15Zk9MMGttUnZiQUw4aTIweXhBU1pYa0VhMGtTYnJTbWhydjRhWWxKbXhWM1dzTHczdGItWnRieExRVFA2Ym5zcTB6cWwzVHJ1R3dQellXX2VCcURhZjdVVTVSM1JuVWFlM1FVZw?oc=5",
-   "date": "Sun, 29 Nov 2026 05:36:09 GMT",
-   "vu_le": "2026-11-29T05:50:39.768934+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "What are AI chips, and what’s so special about Nvidia’s? - Telangana Today",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTWtXUHlDRjZObHhCZzhzRnVnamtpTmVfZnROcWRJRzM0dHctQXlud2o4U2hoZXMtd2pJWlc4a3dFajdmVzhpQlQ4cnlySW1yZm81TXdfY2Q2Y0hyTUR1SzVvYTQzNjYwZDJHM1A3ZUZmR0lNalFuOVlEVS12OTlMRzBXa0JNY05R?oc=5",
-   "date": "Sun, 29 Nov 2026 05:41:54 GMT",
-   "vu_le": "2026-11-29T05:50:39.768934+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "US lawmakers summon Nvidia chief over alleged chip smuggling to China - The Vibes",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU3U0QXNMTWtidzlpeU1BZ09PYTljS241TXhKTTdSZGZraG5RMjE2OEtTdWtFUmk4YlFTRlY4bzlUcWdJS2haWnF0cHQtb2hGbnpacDZYblNsOS1Xb2ptbEhFVUJyVHhZR0ttUHdNRWhadnl5VG55Sk1RTDFOUU1JUFBvTE5OZTBiWnhtZTlYMnhISkJLd0J3dnlaT3V6T0dzRGdXN3VoSkt6QzFnbUhoTnhLWVE4aTA?oc=5",
-   "date": "Sun, 29 Nov 2026 05:44:00 GMT",
-   "vu_le": "2026-11-29T05:50:39.768934+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Week ahead: RBI monetary policy, India GDP, FIIs activity among key market triggers to watch - Upstox",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbzB0VHRPbThoR3IyMk0tUm5OMkJDRGkxb2hDd0xDTktmc05Xa1hlelRvbzAteW52Y0NVWGZGc2pwbzJ2cldVUjhtSXA5dXVST3RYeGhlcERBdG0zYXJpb2QwTl83U0F6YkdaVlJfMHBmV3diaTFaY2JsVzFrZXBLQ2hRM0dlT255amQ2c3lPTHg5YUlQMFByS202TlI1aThaTjF4dFVNLVJucUxxWlZsaWNnaE9JckpXcGxEMWpESW1JenZkTUJGU2ZmTTV2VTRHeGJVcHBnSF8wblFUOVhqdDJkS3U?oc=5",
-   "date": "Sun, 29 Nov 2026 05:25:08 GMT",
-   "vu_le": "2026-11-29T05:50:39.768934+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique interactif du cours des capital-actions SPI Energy Co., Ltd. (SPIEQ) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VcTNWS0Z0ZjhjUTJtT2NDa0dXNXBoRUFsZTlDQlFCRTdKQV9KcWpjTDFOQXpac2tTNVpZaTJoVnNHbWU1dnJLSWQyVGp0STR4Szh5M1lTTlp2X3M?oc=5",
-   "date": "Sun, 29 Nov 2026 02:23:50 GMT",
-   "vu_le": "2026-11-29T05:40:36.819905+00:00"
   }
  ],
  "erreurs": []

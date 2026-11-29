@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.81 USD, jour -15.81 %, mois 36.29 %
 - Gold (TVC:GOLD) : 3653.6 USD, jour 1.79 %, mois -10.02 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.09325 USD, jour -0.33 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54900.78 EUR, jour 1.16 %, mois -21.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54809.72 EUR, jour 0.99 %, mois -21.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.936 , jour 1.48 %, mois -1.22 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,14 +288,14 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.47 %, mois -12.14 %, prix 40.82 USD, capi 3346907996277, PER 2.1, volume x0.42 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.54 %, mois -14.83 %, prix 272.44 USD, capi 3346907996277, PER 14.2, volume x0.55 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.68 %, mois -15.07 %, prix 274.96 USD, capi 3346907996277, PER 14.4, volume x0.58 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.37 %, mois -12.26 %, prix 40.81 USD, capi 3346907996277, PER 2.1, volume x0.58 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.4 %, mois 1.36 %, prix 50.74 USD, capi 1607773429472, PER 1.7, volume x0.22 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.96 %, mois -4.27 %, prix 322.96 USD, capi 857655659906, PER 13.5, volume x0.48 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.6 %, mois -32.73 %, prix 646.95 USD, capi 828700477952.9999, PER 8.7, volume x0.71 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 7.52 %, mois -24.25 %, prix 119.5 USD, capi 579228478930.6643, PER 6.7, volume x0.77 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.97 %, mois -8.56 %, prix 45.29 USD, capi 404554837871.25, PER 12.2, volume x0.7 la normale
-- Bank of America Corp (NYSE:BAC, secteur Finance) jour 1.09 %, mois -3.6 %, prix 49.07 USD, capi 338593252758, PER 11.7, volume x0.57 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour 0.26 %, mois -1.95 %, prix 19.1 USD, capi 338593252758, PER 4.6, volume x0.77 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -1.54 %, mois 46.05 %, prix 4.618 EUR, capi 1649834769, PER 130.5, volume x2.03 la normale
@@ -310,6 +310,14 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -0.14 %, mois 10.95 %, prix 27.96 EUR, capi 5986061054, PER 18.2, volume x0.81 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Le coup de pouce au Smic sera d'"au moins 0,6 %", selon Farandou - Bourse Direct
+- [Chine et Asie] Promising Chinese Stocks To Keep An Eye On - November 29th - MarketBeat
+- [Petites valeurs en croissance] Takamatsu Construction Group (TSE:1762) Stock Looks Undervalued Despite Secondary Offering News - Yahoo Finance
+- [Pays émergents] Emerging Markets Could Overtake Developed Economies by 2034, New Report Says - Coinpaper
+- [Pays émergents] Top 4 Gaming Stocks to Buy in India for 2025 - Samco
+- [Défense, énergie, matières premières] General Mills Now Yields 6.8%. These 3 Beaten-Down Food Stocks Deserve a Closer Look - 24/7 Wall St.
+- [Défense, énergie, matières premières] Why are investors rushing into FTSE 100 stocks instead of AI? - Yahoo Finance UK
+- [Crypto] Trump Family’s Crypto Token Suffers Brutal Overnight Crash - The Daily Beast
 - [Marchés mondiaux] Get set for a Santa Claus rally in Sensex, Nifty this week - Livemint
 - [Chine et Asie] Survivors mourn victims of deadly 2025 Hong Kong tower fire - Malaysia Sun
 - [Défense, énergie, matières premières] SpaceX IPO Ignites Space Stocks, Which Stock Is Most Worth Investing In? - TradingKey
@@ -452,11 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Trump Media sets Dec. 14 vote on Trump Jr.'s seat; Nunes's 2025 pay was $6.7M - MLQ.ai
 - [Défense, énergie, matières premières] Wall Street analysts favor defensive stocks as AI trade loses momentum - Traders Union
 - [Anthropic (FR)] Qualys a fait son entrée en bourse à 12 $ l'action ; 1 000 $ valent désormais 17 000 $. - FourWeekMBA
-- [Intelligence artificielle] Musk: Super Intelligent AI “Eliminates Any Company’s Software Advantage.” That’s a Warning for Nvidia’s CUDA Moat - TIKR.com
-- [Chine et Asie] Binance Widens Stock Trading in Push Into Traditional Finance - Yahoo Finance
-- [Pays émergents] Foreign investors return to FAR bonds, invest ₹9,535 crore in November - Business Standard
-- [Défense, énergie, matières premières] The AI trade is faltering. Analysts like these stocks that don't depend on the technology - CNBC
-- [Crypto] HYPE price on Nov 29, 2026 at 1am EST Crypto Prediction Market - Robinhood
-- [Banques centrales et taux] Taux de change USD aujourd'hui 29 novembre: Continue d'être élevé - Laodong.vn
-- [Chine et Asie] Foreigners in Shenzhen: the outsiders inside China’s hyper-modern city - South China Morning Post
-- [Crypto] SOL price on Nov 29, 2026 at 8am EST Crypto Prediction Market - Robinhood
