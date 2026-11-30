@@ -12,13 +12,13 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3674.4922 , jour 1.89 %, mois 1.91 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.95 USD, jour -7.81 %, mois 19.1 %
 - Gold (TVC:GOLD) : 3626.61 USD, jour -0.74 %, mois -9.81 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0881 USD, jour -0.02 %, mois -2.67 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54172.89 EUR, jour -1.2 %, mois -21.73 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08804 USD, jour -0.02 %, mois -2.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54158.81 EUR, jour -1.23 %, mois -21.75 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.956 , jour 0.41 %, mois 0.47 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour 92.0 %, mois 27.32 %, prix 20.41 USD, capi 8501490519.000001, PER None, volume x6.88 la normale
-- Crescent Biopharma, Inc. (NASDAQ:CBIO, secteur Health Technology) jour 45.31 %, mois 36.08 %, prix 18.97 USD, capi 737846570.616622, PER None, volume x14.68 la normale
+- Crescent Biopharma, Inc. (NASDAQ:CBIO, secteur Health Technology) jour 45.31 %, mois 36.08 %, prix 18.97 USD, capi 737846570.616622, PER None, volume x14.69 la normale
 - Netlist, Inc. (OTC:NLST, secteur Electronic Technology) jour 33.29 %, mois -18.38 %, prix 5.55 USD, capi 2153630872.8025937, PER 23.4, volume x1.92 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 27.01 %, mois 16.78 %, prix 1.74 USD, capi 401817802.46715325, PER None, volume x17.7 la normale
 - Sivers Semiconductors AB (OTC:SIVEF, secteur Electronic Technology) jour 26.53 %, mois -27.91 %, prix 1.55 USD, capi 489749578.8244766, PER None, volume x2.62 la normale
@@ -215,8 +215,8 @@ POSITIONS ET INDICES :
 - visumo Inc. (TSE:303A, secteur Commercial Services) jour -14.77 %, mois -5.14 %, prix 554 JPY, capi 1332954967, PER 25.0, volume x30.43 la normale
 - BCC Co.,Ltd. (TSE:7376, secteur Commercial Services) jour -13.29 %, mois -30.42 %, prix 398 JPY, capi 2001285148, PER None, volume x1.24 la normale
 - AltPlus Holdings Inc. (TSE:3672, secteur Technology Services) jour -12.5 %, mois -30 %, prix 14 JPY, capi 1576544067, PER None, volume x0.35 la normale
-- LAND Co., Ltd. (TSE:8918, secteur Finance) jour -11.11 %, mois -11.11 %, prix 8 JPY, capi 13840946411, PER 10.5, volume x1.04 la normale
 - Delta-Fly Pharma, Inc. (TSE:4598, secteur Health Technology) jour -11.11 %, mois 12.68 %, prix 80 JPY, capi 1946232319, PER None, volume x1.24 la normale
+- LAND Co., Ltd. (TSE:8918, secteur Finance) jour -11.11 %, mois -11.11 %, prix 8 JPY, capi 13840946411, PER 10.5, volume x1.04 la normale
 - CrowdWorks, Inc. (TSE:3900, secteur Commercial Services) jour -11.0 %, mois -44.23 %, prix 372 JPY, capi 6619896650, PER 81.3, volume x1.3 la normale
 - Smart Drive Co. Ltd. (TSE:5137, secteur Technology Services) jour -10.71 %, mois -18.03 %, prix 250 JPY, capi 10634934998, PER 12.6, volume x1.21 la normale
 
@@ -278,7 +278,7 @@ POSITIONS ET INDICES :
 - Oatly Group AB Sponsored ADR (NASDAQ:OTLY, secteur Consumer Non-Durables) jour 1.94 %, mois 77 %, prix 14.16 USD, capi 443265692, PER None, volume x0.24 la normale
 - BellRing Brands, Inc. (NYSE:BRBR, secteur Consumer Non-Durables) jour -0.56 %, mois 74.75 %, prix 15.99 USD, capi 1861041678.7406719, PER 12.8, volume x0.73 la normale
 - B&G Foods, Inc. (NYSE:BGS, secteur Consumer Non-Durables) jour 3.91 %, mois 73.48 %, prix 3.99 USD, capi 323751665.23437506, PER None, volume x1.73 la normale
-- Antelope Enterprise Holdings Limited Class A (NASDAQ:AEHL, secteur Producer Manufacturing) jour 0.78 %, mois 71.96 %, prix 13 USD, capi 247193135.6589147, PER None, volume x15.93 la normale
+- Antelope Enterprise Holdings Limited Class A (NASDAQ:AEHL, secteur Producer Manufacturing) jour 0.78 %, mois 71.96 %, prix 13 USD, capi 247193135.6589147, PER None, volume x15.94 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Inovio Pharmaceuticals, Inc. (LSE:0A43, secteur Health Technology) jour -6.4 %, mois 102.26 %, prix 1.608 USD, capi 247472962.390026, PER None, volume x1.43 la normale
@@ -293,16 +293,16 @@ POSITIONS ET INDICES :
 - Imperial Brands PLC (LSE:IMB, secteur Consumer Non-Durables) jour 1.83 %, mois 20.64 %, prix 3559 GBX, capi 26101229702, PER 14.8, volume x1.91 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 5.12 %, mois 3.25 %, prix 42.9 USD, capi 3346907996277, PER 2.2, volume x2.55 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 4.95 %, mois 2.96 %, prix 42.84 USD, capi 3346907996277, PER 2.2, volume x3.05 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 5.12 %, mois 3.25 %, prix 42.9 USD, capi 3346907996277, PER 2.2, volume x2.55 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.28 %, mois 1.28 %, prix 50.6 USD, capi 1607773429472, PER 1.7, volume x6.98 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 6.73 %, mois -21.89 %, prix 690.46 USD, capi 884433931536.3295, PER 9.3, volume x1.08 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.2 %, mois -6.66 %, prix 322.31 USD, capi 855929513699.2286, PER 13.5, volume x1.24 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.66 %, mois -15.32 %, prix 127.46 USD, capi 583142184869.3851, PER 7.1, volume x1.14 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.62 %, mois -7.86 %, prix 45.01 USD, capi 404935416270, PER 12.1, volume x1.1 la normale
 - China Construction Bank Corporation Unsponsored ADR Class H (OTC:CICHY, secteur Finance) jour 0.04 %, mois -2.08 %, prix 25.95 USD, capi 350443251562.7635, PER 6.5, volume x3.68 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour 2.62 %, mois 0.88 %, prix 14.89 USD, capi 338593252758, PER 3.5, volume x1.38 la normale
-- Bank of America Corp Deposit Shs Repr 1/1200th Pfd Shs Series 5 (NYSE:BML/PL, secteur Finance) jour 0.75 %, mois -7.38 %, prix 17.45 USD, capi 338593252758, PER 4.2, volume x5.99 la normale
+- Bank of America Corp Deposit Shs Repr 1/1000th Non-Cum Red Perp Pfd Shs Series GG (NYSE:BAC/PB, secteur Finance) jour 1.7 %, mois 0.42 %, prix 21.58 USD, capi 338593252758, PER 5.1, volume x1.83 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -NN- (NYSE:BAC/PO, secteur Finance) jour 1.75 %, mois 1.03 %, prix 15.7 USD, capi 338593252758, PER 3.7, volume x3.93 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour 0.87 %, mois 39.04 %, prix 4.658 EUR, capi 1649834769, PER 131.6, volume x0.4 la normale
@@ -317,6 +317,8 @@ POSITIONS ET INDICES :
 - Safran SA (EURONEXT:SAF, secteur Electronic Technology) jour -0.29 %, mois 9.7 %, prix 304.2 EUR, capi 127200529568, PER 32.7, volume x1.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stocks had their best Black Friday since 2007. Last time, the Great Recession began a month later - Fortune
+- [Marchés mondiaux] Does Rimini Street (RMNI) Have the Potential to Rally 38.07% as Wall Street Analysts Expect? - Yahoo Finance
 - [Marchés mondiaux] Wall Street ends up, led by rebounding Alphabet, other AI stocks - The Detroit News
 - [Marchés mondiaux] Stocks had their best Black Friday since 2007. Last time, the Great Recession began a month later - Fortune
 - [Chine et Asie] Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground — SNDK, TSLA, SPCX i - Benzinga
@@ -458,6 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Why Anthropic Stock Is Up Today - The Motley Fool
 - [Anthropic] Nvidia Hearings, Anthropic IPO, Bitcoin's Record Losing Streak: Wall Street's Rebound Faces 3 Tests This Week - TradingView
 - [Anthropic (FR)] Anthropic a ralenti le rythme de développement de ses nouveaux modèles d'IA, selon son patron - Boursorama
-- [Banques centrales et taux] La progression régulière de l’emploi aux États-Unis maintient l’attention de la Fed sur l’inflation - Zonebourse
-- [Banques centrales et taux] 104,60 : le dollar américain poursuit sa hausse, les marchés anticipant un nouveau resserrement monétaire de la Fed - www.tmgm.com
-- [Chine et
+- [Banques centrales et taux] La progressi
