@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-30T22:30:39.056029+00:00",
+ "mis_a_jour": "2026-11-30T22:40:37.022777+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -8,7 +8,7 @@
    "devise": "USD",
    "jour_pct": 15.86,
    "mois_pct": -4.53,
-   "volume": 377032972,
+   "volume": 377114655,
    "volume_relatif": null,
    "capitalisation": 1422879028587.8086,
    "per": null,
@@ -52,7 +52,7 @@
    "devise": "",
    "jour_pct": 1.45,
    "mois_pct": -4.35,
-   "volume": 10935577485,
+   "volume": 10964603903,
    "volume_relatif": 1.32,
    "capitalisation": null,
    "per": null,
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08821,
+   "prix": 1.08816,
    "devise": "USD",
    "jour_pct": -0.01,
    "mois_pct": -2.66,
-   "volume": 386,
+   "volume": 496,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54045,
+   "prix": 54072.04,
    "devise": "EUR",
-   "jour_pct": -1.43,
-   "mois_pct": -21.92,
-   "volume": 172.73932454,
-   "volume_relatif": 0.83,
+   "jour_pct": -1.39,
+   "mois_pct": -21.88,
+   "volume": 173.2007103,
+   "volume_relatif": 0.84,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -209,7 +209,7 @@
     "devise": "USD",
     "jour_pct": 92.0,
     "mois_pct": 27.32,
-    "volume": 63005508,
+    "volume": 63014898,
     "volume_relatif": 6.89,
     "capitalisation": 8501490519.000001,
     "per": null,
@@ -223,7 +223,7 @@
     "devise": "USD",
     "jour_pct": 45.31,
     "mois_pct": 36.08,
-    "volume": 4505559,
+    "volume": 4506150,
     "volume_relatif": 14.7,
     "capitalisation": 737846570.616622,
     "per": null,
@@ -251,8 +251,8 @@
     "devise": "USD",
     "jour_pct": 27.01,
     "mois_pct": 16.78,
-    "volume": 118458787,
-    "volume_relatif": 17.79,
+    "volume": 118634188,
+    "volume_relatif": 17.82,
     "capitalisation": 401817802.46715325,
     "per": null,
     "bourse": "NASDAQ",
@@ -293,8 +293,8 @@
     "devise": "USD",
     "jour_pct": 25.12,
     "mois_pct": -10.81,
-    "volume": 8131105,
-    "volume_relatif": 2.23,
+    "volume": 8137224,
+    "volume_relatif": 2.24,
     "capitalisation": 831901497.8530093,
     "per": null,
     "bourse": "NASDAQ",
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 23.4,
     "mois_pct": -51.41,
-    "volume": 14444704,
+    "volume": 14449713,
     "volume_relatif": 1.19,
     "capitalisation": 354860135.106383,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 22.11,
     "mois_pct": -13.53,
-    "volume": 5285633,
+    "volume": 5285963,
     "volume_relatif": 2.09,
     "capitalisation": 1965769807.28421,
     "per": null,
@@ -393,8 +393,8 @@
     "devise": "USD",
     "jour_pct": -60.17,
     "mois_pct": -72.08,
-    "volume": 30884400,
-    "volume_relatif": 15.53,
+    "volume": 30891003,
+    "volume_relatif": 15.54,
     "capitalisation": 470675629,
     "per": null,
     "bourse": "NASDAQ",
@@ -421,7 +421,7 @@
     "devise": "USD",
     "jour_pct": -23.47,
     "mois_pct": -28.71,
-    "volume": 152145,
+    "volume": 152232,
     "volume_relatif": 5.46,
     "capitalisation": 297650845,
     "per": 119.0,
@@ -463,8 +463,8 @@
     "devise": "USD",
     "jour_pct": -15.72,
     "mois_pct": -56.49,
-    "volume": 11074056,
-    "volume_relatif": 4.41,
+    "volume": 11088059,
+    "volume_relatif": 4.42,
     "capitalisation": 276158249.5220126,
     "per": null,
     "bourse": "NASDAQ",
@@ -2559,20 +2559,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "TSE:4598",
-    "nom": "Delta-Fly Pharma, Inc.",
-    "prix": 80,
-    "devise": "JPY",
-    "jour_pct": -11.11,
-    "mois_pct": 12.68,
-    "volume": 10724800,
-    "volume_relatif": 1.24,
-    "capitalisation": 1946232319,
-    "per": null,
-    "bourse": "TSE",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "TSE:8918",
     "nom": "LAND Co., Ltd.",
     "prix": 8,
@@ -2585,6 +2571,20 @@
     "per": 10.5,
     "bourse": "TSE",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "TSE:4598",
+    "nom": "Delta-Fly Pharma, Inc.",
+    "prix": 80,
+    "devise": "JPY",
+    "jour_pct": -11.11,
+    "mois_pct": 12.68,
+    "volume": 10724800,
+    "volume_relatif": 1.24,
+    "capitalisation": 1946232319,
+    "per": null,
+    "bourse": "TSE",
+    "secteur": "Health Technology"
    },
    {
     "symbole": "TSE:3900",
@@ -3219,8 +3219,8 @@
     "devise": "USD",
     "jour_pct": -3.47,
     "mois_pct": 93.35,
-    "volume": 9946825,
-    "volume_relatif": 1.13,
+    "volume": 10065912,
+    "volume_relatif": 1.14,
     "capitalisation": 312802500.7976878,
     "per": null,
     "bourse": "NASDAQ",
@@ -3247,7 +3247,7 @@
     "devise": "USD",
     "jour_pct": -0.2,
     "mois_pct": 83.21,
-    "volume": 10685550,
+    "volume": 10685968,
     "volume_relatif": 0.68,
     "capitalisation": 690196124.245935,
     "per": null,
@@ -3317,8 +3317,8 @@
     "devise": "USD",
     "jour_pct": 0.78,
     "mois_pct": 71.96,
-    "volume": 8944598,
-    "volume_relatif": 16.01,
+    "volume": 8950842,
+    "volume_relatif": 16.02,
     "capitalisation": 247193135.6589147,
     "per": null,
     "bourse": "NASDAQ",
@@ -3469,20 +3469,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.9,
-    "devise": "USD",
-    "jour_pct": 5.12,
-    "mois_pct": 3.25,
-    "volume": 2603008,
-    "volume_relatif": 2.55,
-    "capitalisation": 3346907996277,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.84,
@@ -3497,13 +3483,27 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.9,
+    "devise": "USD",
+    "jour_pct": 5.12,
+    "mois_pct": 3.25,
+    "volume": 2603037,
+    "volume_relatif": 2.55,
+    "capitalisation": 3346907996277,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:METAM",
     "nom": "Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A",
     "prix": 50.6,
     "devise": "USD",
     "jour_pct": -0.28,
     "mois_pct": 1.28,
-    "volume": 26379773,
+    "volume": 26379775,
     "volume_relatif": 7.06,
     "capitalisation": 1607773429472,
     "per": 1.7,
@@ -3517,7 +3517,7 @@
     "devise": "USD",
     "jour_pct": 6.73,
     "mois_pct": -21.89,
-    "volume": 41217926,
+    "volume": 41251152,
     "volume_relatif": 1.09,
     "capitalisation": 884433931536.3295,
     "per": 9.3,
@@ -3531,7 +3531,7 @@
     "devise": "USD",
     "jour_pct": -0.2,
     "mois_pct": -6.66,
-    "volume": 9200725,
+    "volume": 9200816,
     "volume_relatif": 1.26,
     "capitalisation": 855929513699.2286,
     "per": 13.5,
@@ -3545,7 +3545,7 @@
     "devise": "USD",
     "jour_pct": 6.66,
     "mois_pct": -15.32,
-    "volume": 27760476,
+    "volume": 27767239,
     "volume_relatif": 1.2,
     "capitalisation": 583142184869.3851,
     "per": 7.1,
@@ -3581,20 +3581,6 @@
     "secteur": "Finance"
    },
    {
-    "symbole": "NYSE:BAC/PB",
-    "nom": "Bank of America Corp Deposit Shs Repr 1/1000th Non-Cum Red Perp Pfd Shs Series GG",
-    "prix": 21.58,
-    "devise": "USD",
-    "jour_pct": 1.7,
-    "mois_pct": 0.42,
-    "volume": 495712,
-    "volume_relatif": 1.83,
-    "capitalisation": 338593252758,
-    "per": 5.1,
-    "bourse": "NYSE",
-    "secteur": "Finance"
-   },
-   {
     "symbole": "NYSE:BAC/PN",
     "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Red Pfd Rg Shs Series -LL-",
     "prix": 18.07,
@@ -3605,6 +3591,20 @@
     "volume_relatif": 1.46,
     "capitalisation": 338593252758,
     "per": 4.3,
+    "bourse": "NYSE",
+    "secteur": "Finance"
+   },
+   {
+    "symbole": "NYSE:BAC/PQ",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -QQ-",
+    "prix": 15.4,
+    "devise": "USD",
+    "jour_pct": 2.19,
+    "mois_pct": 1.78,
+    "volume": 501306,
+    "volume_relatif": 1.92,
+    "capitalisation": 338593252758,
+    "per": 3.7,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3753,6 +3753,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic delays the training of its latest AI model over safety concerns - Springfield News-Sun",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeS0tTVhPVHllUUoyd1BsMThJQXhoZ3U2SHJ1SkxPX1RmbEk5S0xGLXotaF9NMnVoMDRqT0IwSWt0Y0dWVVV3cXB6cWxKWXdUSHZrZGM2S0dzTlkxbWJ0eVljaWxYVjE1M21zejV5dTdzYTFOdzc1LWcza1lHQzFWZ2VZdmQ1aGRfOTEyX0g1OWx0akxOZk1uajZtSWQ4LUVaSkc4cHdVRUZXWXI2NUpiWE02dlI4dkEzWFdmSmN3UTEzbGhlOWFMMVBWa2V2UW84MmZ1M19UYzVQNWNtVUg0dUZEMFNMdURoTEdiQ2Q5ZUhMZ3ZOTUZIb1ByNG9rT1Ex?oc=5",
+   "date": "Mon, 30 Nov 2026 22:00:07 GMT",
+   "vu_le": "2026-11-30T22:40:37.022777+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La crainte d’un déchiffrement par l’IA s’estompe, mais de nouvelles inquiétudes en matière de sécurité émergent - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQemV3WGxIaFBfc3YtOWJvSUZFaEtfdTlMZVFRYnYzMFAxR2NlMk9XeFF6NGVraUpvbm9pWXBIbUV2TV9wZDNoVDJaWTZoeDUxYXFYNnp2aXdOOVNMMWMwYm9NWkNFdmhVQ0NPVnJiN2RIam4wWElkSWZ5ZnhSSDdDRkZIMDdCd0UwaTdxdGUweHVPZHVDMnRQN0RYeS1fQnpNelE1TFlvOFR6TlBCNnQtZERrZUF4VlV3ZDl1b1hGeXRVZjJLRF90LXhxcDY1S2dEbk1HRjl5NGtTMlYwajY4dmxnb3NPX193OVZyMg?oc=5",
+   "date": "Mon, 30 Nov 2026 22:31:51 GMT",
+   "vu_le": "2026-11-30T22:40:37.022777+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock Market Today: Nasdaq, S&P 500 Surge as Market Extends AI Rally; Anthropic Shares Jump More Than 10% - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUVF5dllXVWVmZmtyUHRFeUl1YW9BYU0wYU5DUHVnWWFZZ2xXQWdHd3BFUWFDNzNfYlh3YmJUNW1hbEFyTTFEeWZucmJtZEFvQ3J2QjhVNE1Gb3pJdlFtX1lRUFoxVHl1ZTVtV2o3Ui1hOXV2YzMycFd0OTVXb3kwVE0xcGt3Y3VaOHNZektja2lXQ0E?oc=5",
+   "date": "Mon, 30 Nov 2026 13:11:05 GMT",
+   "vu_le": "2026-11-30T22:40:37.022777+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Christine Lagarde rappelle les limites du soutien de l'institut monétaire aux États endettés et prône la prudence face à la montée des taux d'intérêt - Agence Europe",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10aWVmUmw5VVBSYWx6N2phU0xNUzRpTGp1a2diTDdEZ3BYLWU0T0ZfWGVJdjh2V1Z4NGhacHF3a3JTTjRRc1ZUdWkyWWkwZFM1Mm5TcHVMUy1fMGRiMlA0NDJDY00yNnNhMWxWRmJ3?oc=5",
+   "date": "Mon, 30 Nov 2026 20:22:30 GMT",
+   "vu_le": "2026-11-30T22:40:37.022777+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia Makes AI GPU Location Tracking Mandatory for Foreign Buyers - PCMag",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPV29BdU1mVWlUTlJHUlJ4dFhGbEdnVGhOM2hEVVZMZ2xpM1k2bGxwNFZUYl93NnRINDR1b3ZHVWtUSG5xaE1MeC1YdTdncFJRbVdIZDM0TDFJZXVTN3dSQ1FKZEhVRnBhUWFEUERwV3JUdXdGMHRPWENpbmVnUjFyVzBCXzJLWFU4ZjVwTVZaNVFNRVFMTTBIMw?oc=5",
+   "date": "Mon, 30 Nov 2026 22:19:09 GMT",
+   "vu_le": "2026-11-30T22:40:37.022777+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India’s Economy Grows 7.9% in Q3 2026 as Global Growth Remains Under Pressure - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUC0tU2Rud09JekY5UkQyRi13R2hFUGNLbkN5NTBaNFo4dDBaelF5Z2FldUwwdHU4ZXlqalZPbHVDbUdWMVUzTzFaUHM5eUZwc3YzNWx0aTFhNjZITWNYT2RSYUozcXMtQkN6MXJTZDFOT3ZjLWk0eUxISWZBZFRxOFJ5YmhBbkIwNDNPZERDVE4xejRDV0Z0ZkZmdFVmUzRWTm9lQkIyRDJ6ZFFvUmdFa3JoSno?oc=5",
+   "date": "Mon, 30 Nov 2026 21:57:06 GMT",
+   "vu_le": "2026-11-30T22:40:37.022777+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Stock Market Today, Nov. 30: Strategy's Bitcoin Bet Faces New Risks as MSCI Removal Threatens $2.8 Billion in Stock Outflows - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUF9TSnl1dENwNU5lY01jNjZidm1mNll3eVRDQzBPUjdpMEE2c1lzYzI1dmQ4Y1dsQl9tYVdKSEc5RHAzbUtteTlacjRnZjFDc1BSYXpzWFZ1TTdCaWR6SzlRWER0OTdXZXlyYU96bGc3ZFdEVTNfeVpCZjM0UVNlVm1pdzRIY0FmcWhmVXY2NVNnZ1BWWDhJTmhzLTB2bXRYcFNrU01PZF9PMzBPUlN1RHFjOFdCN1JtTVQ1MWh1cE5sNDNUbTVQRHh1bXY5cTI5OFFGNzhPbC1HUVhpVE8xZDRDcTJXR3NkYklLNlBGWGoyTEtSLWVNM0RCb1BxV3J5eXRjTzNjTUtRd0hMcE1USkpn?oc=5",
+   "date": "Mon, 30 Nov 2026 22:03:03 GMT",
+   "vu_le": "2026-11-30T22:40:37.022777+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Best Crypto to Buy in December 2026 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWUxOGtZRmFvaFlVeHZJeGZIalFnU3ptWDMzN1IwdnVwZUJxS1hMSGVtY0c1cEZvc0xrRFIwLWd5X3gtc0hzdHZjNFZSaVpBaXRmazdRbnpYQmk5RENFUFlxeWlkYTZKSHoyNmY4eEp0SUx1enpBVURld2p6M0l5VkhyLTV6aXUwcmFqWC11UVFfcDRxSWZycndn?oc=5",
+   "date": "Mon, 30 Nov 2026 22:01:00 GMT",
+   "vu_le": "2026-11-30T22:40:37.022777+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Stock Outlook Ahead of Key Crypto Market Events This Week - Cryptonews.net",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wb3ZQU0lyLWF0dlItNFhER3RUNnZTZldDc2FyOElPamtyMTJpVUNhcl90Wms4YjJ6cVRxb1pKOUgxMzZFLTV2WXlyWk5XREZFSEx5eXZwMy00N2M?oc=5",
+   "date": "Mon, 30 Nov 2026 22:27:32 GMT",
+   "vu_le": "2026-11-30T22:40:37.022777+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic’s Stock Soars 16% In Tech Rally - Forbes",
@@ -6489,69 +6552,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXZ5V3lwZ3NKTThKNXBCZmFMb0UwdHh0UlFmNHl4U3RqeHhWb2JHN3lTTEk0REthRzM2U1MtWmpWLWJIcFRsQk5GRWdOeEhuTWpveWFsZlRFbzJBRDcyUE1YNE1POGs0U0FJeVJEUXVHM1d5Qko4Skt0OTBmSWpnclN2ZlJYeG12MmN0cUwtNWhRaFhUM2dtdEJJN0xfLThVTnUyQVhVUnBpaWZqTlFBU1dn?oc=5",
    "date": "Mon, 30 Nov 2026 11:58:59 GMT",
    "vu_le": "2026-11-30T13:40:36.235334+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wedbush Expects NetApp to Beat Guidance and Raise Fiscal 2027 Outlook - www.tokenpost.com",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuWEt2Yy1PNmJuaUM1b2xFajkxTElUQ0pkTlMydWtRR2pQa2pVUGxLN1QtMk91UUJiZE5kMS1zSTdCa1RXSzhpZnVIMjJMekp5UE1HMGlXZUQ?oc=5",
-   "date": "Mon, 30 Nov 2026 12:52:53 GMT",
-   "vu_le": "2026-11-30T13:40:36.235334+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Eli Lilly (LLY) Undervalued After Its Recent Deal Spree? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUGdscnh4cktwd2pSdWwzdWYyMWNzM0tCVVN6QkFEd0FQMmlwYTRxUC1tQVBvbEVSSktLbU5zWmllTk16eFFjZXEzVjlLX2F1VWFfRTU5aHRYRzNUbFpOU0Z0aUZZeVdueGZCN0NSeHYwNXlKZkJHM2dnUXRzWmlSTzBINnJBSEhXeHg1UGlHS1NQNzR4cHo0QXo3aWZtUQ?oc=5",
-   "date": "Mon, 30 Nov 2026 12:09:34 GMT",
-   "vu_le": "2026-11-30T13:40:36.235334+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Lagercrantz Group (OM:LAGR B) Stock May Trade Near Fair Value On Cash Flow - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQlhMTmhhenRCRzA2WmNRX0ctVmtfYllBdElxemdIbVJIaGdGbXJFTjBXOXplbk5NU1JYc0ZfZ1lWd1g1QldTSVNweG8xck5ZaFNzRlFkUmp0Rl9WaF9aa0lLZHhDRkpTYVVKN3Vua0RLMHJoR0pLcGtxc2NMZmhCUzN1ZmJ5a0oyZ01zVDhHMUQ1b2VaSWo0?oc=5",
-   "date": "Sun, 29 Nov 2026 16:08:25 GMT",
-   "vu_le": "2026-11-30T13:40:36.235334+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian equities set for broad-based recovery as earnings, FII flows improve: Report - bfsi.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMkhOM1VnUG1oVmY5LVhnMURPcEM3WTlfSHhuTlBDd2lzUW1WVzg3eVJRTWl4ZkdhRzJXU29nMFotUktmWFZWVHVfN0l6RzNzeF9wMkl4SjUtMERqWURuczBzNGpsVnh4aFo4emhvcUhzcDhreDduTS0wMlZlNzNrUWFuSWlpWUw2d2Z6ZngwQWJ1U3k5WFBaT0JjNFFpLTdfVG11bzVhdE4wQ0pMaWdEMW9YQWVQdGhsTGJQcHc5SnlxdGhaV3ZRZUlfdUw1Vi0xR1VfdG56dHhXZ9IB3wFBVV95cUxOWFMxSkZOQVVZckFza0pNeTFlMW4zcGlfbEVqVms2V3hJdTNOajhpX0lmOTE1RGxNWXdiTG9YbUVpVUVCM19fVjBoalFpVi1JRHBMbjBTTFBTVmJ6R2s2bTJsemV1dVlHemtqZkU5dzNHdk0tY1d6UDgzTFVrMWZZQ2V4QXRvUnQtcGw0QXpJeWdxTVRqY2QyOUlXc0JmeDRqb1VpVl90bU4tRENnOS1rNFJ0Szc1b2MtTFllU2VpSWo3b0VITDh4QmdSalllcldLQVlkdEtjdXRibmdpWEhn?oc=5",
-   "date": "Mon, 30 Nov 2026 08:00:28 GMT",
-   "vu_le": "2026-11-30T13:40:36.235334+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "BigBear.ai vs. Palantir: Which Defense AI Stock Is the Safer Bet? - Zacks Investment Research",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQjNrRUpTS2M2UGo5T0RZdUlRREI2RnduaVZIX0VNZUVfd3BDaXVYWGk0U09Zb3g1WW1BWDdpNnY4d3VwYWVId3k4QnJaMzhHTDhhNjVYR0t6Z3lqN0VWQV9LNG85aVpkLU50cUM2RjdDa0t0cGtlcHRqQzVHUDl3V3d4YUlrdm8wbWs2dnpDZjdUOUxkMm5kTkdxallXZjBhWW9xVQ?oc=5",
-   "date": "Mon, 30 Nov 2026 13:00:55 GMT",
-   "vu_le": "2026-11-30T13:40:36.235334+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Nov 30, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcEVLVHpVbHg0azlVVzZ6MllDRjJNV3FaM2kzdmVUNDYtNzlMRkl3NUExamtjaWhJdG9pck9rYkcybDRTcGltVXQ3LUJtRXowTTgtYXd2SEV3WXVfVVc4Mm80OUNVcUNhMDV2V0h3ZXpUb2dqcmlYR1Q3WFJ1RGdDYUUtQkQzRFlZbHJNbUowM1dhbnBXWkxqU3NNbmduNnV0blp6Sm14ODZqanlBY2c?oc=5",
-   "date": "Mon, 30 Nov 2026 12:05:36 GMT",
-   "vu_le": "2026-11-30T13:40:36.235334+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Current price of Ethereum for Nov. 30, 2026 - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxWC1aNkFJbVYwNF9pQ2NzQ2N2ZG9CdFRoRTRvWElIXzJIelJINDJGcnVCYzlld3JLbTJ6ZGFERFFGODJtNDN1X25zZjNIQnpPdTVfQkNIWlM5TEVVZFc1bU1OU0pvU0lB?oc=5",
-   "date": "Mon, 30 Nov 2026 13:15:00 GMT",
-   "vu_le": "2026-11-30T13:40:36.235334+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Trump’s crypto empire is crumbling—and could soon collapse altogether - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR0JnWGVBcjVJUl9EMW56NS1JUTFoSWpCRlVtVy16YlFuQXM2TXRQeWVBZFAySE1HUlIwTGpGV0UyOE1tNW1sVTkzZ0x6eGpLM3ltWEhZaG5tRlpldzJHcjF5ZHI5elhWOEkwYi1Rd096bFZ4Q3k0YnY1TTFHQnd4a1ZlZ1R0Sm9TZVE0?oc=5",
-   "date": "Mon, 30 Nov 2026 13:30:00 GMT",
-   "vu_le": "2026-11-30T13:40:36.235334+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SpaceX, the space company led by CEO Elon Musk, and electric vehicle maker Tesla are negotiating an - 매일경제",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xTy1XdDFfY0dYQnpzV2pwTWZVVTRKTVV3cmxfZEh1M18zMUl2Rmx6RFllcDhmNjJfaVlZQ1FWN1BsM3JmRjlXaVNWZWlkM0E?oc=5",
-   "date": "Mon, 30 Nov 2026 08:29:51 GMT",
-   "vu_le": "2026-11-30T13:30:40.936246+00:00"
   }
  ],
  "erreurs": []
