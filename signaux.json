@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-11-29T23:50:36.535921+00:00",
+ "mis_a_jour": "2026-11-30T00:00:35.275077+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -90,10 +90,10 @@
   {
    "nom": "Japan 225 Index",
    "symbole": "TVC:NI225",
-   "prix": 58710.89,
+   "prix": 59289.52,
    "devise": "JPY",
-   "jour_pct": 2.11,
-   "mois_pct": -7.89,
+   "jour_pct": 0.99,
+   "mois_pct": -7.86,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3682.33,
+   "prix": 3694.111,
    "devise": "USD",
-   "jour_pct": 0.79,
-   "mois_pct": -8.44,
+   "jour_pct": 1.11,
+   "mois_pct": -8.14,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.09322,
+   "prix": 1.09331,
    "devise": "USD",
-   "jour_pct": -0.0,
-   "mois_pct": -2.21,
-   "volume": 4902,
+   "jour_pct": 0.01,
+   "mois_pct": -2.2,
+   "volume": 5258,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54778.76,
+   "prix": 54831.69,
    "devise": "EUR",
-   "jour_pct": 0.94,
-   "mois_pct": -21.31,
-   "volume": 137.76227096,
+   "jour_pct": 1.03,
+   "mois_pct": -20.78,
+   "volume": 137.90407804,
    "volume_relatif": 0.67,
    "capitalisation": null,
    "per": null,
@@ -2661,20 +2661,6 @@
   ],
   "Inde : plus fortes hausses": [
    {
-    "symbole": "NSE:GOYALALUM",
-    "nom": "Goyal Aluminiums Limited",
-    "prix": 6.9,
-    "devise": "INR",
-    "jour_pct": 20.0,
-    "mois_pct": 23.43,
-    "volume": 956533,
-    "volume_relatif": 17.7,
-    "capitalisation": 1001984170,
-    "per": 28.6,
-    "bourse": "NSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "NSE:SOLARWORLD",
     "nom": "Solarworld Energy Solutions Limited",
     "prix": 121.56,
@@ -2687,6 +2673,20 @@
     "per": 9.4,
     "bourse": "NSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "NSE:GOYALALUM",
+    "nom": "Goyal Aluminiums Limited",
+    "prix": 6.9,
+    "devise": "INR",
+    "jour_pct": 20.0,
+    "mois_pct": 23.43,
+    "volume": 956533,
+    "volume_relatif": 17.7,
+    "capitalisation": 1001984170,
+    "per": 28.6,
+    "bourse": "NSE",
+    "secteur": "Distribution Services"
    },
    {
     "symbole": "BSE:GOYALALUM",
@@ -3371,20 +3371,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOG",
-    "nom": "Alphabet Inc. Class C",
-    "prix": 272.44,
-    "devise": "USD",
-    "jour_pct": 0.54,
-    "mois_pct": -14.83,
-    "volume": 14018416,
-    "volume_relatif": 0.55,
-    "capitalisation": 3346907996277,
-    "per": 14.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.82,
@@ -3423,6 +3409,20 @@
     "volume_relatif": 0.58,
     "capitalisation": 3346907996277,
     "per": 14.4,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOG",
+    "nom": "Alphabet Inc. Class C",
+    "prix": 272.44,
+    "devise": "USD",
+    "jour_pct": 0.54,
+    "mois_pct": -14.83,
+    "volume": 14018416,
+    "volume_relatif": 0.55,
+    "capitalisation": 3346907996277,
+    "per": 14.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 14.51,
+    "symbole": "NYSE:BAC/PM",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
+    "prix": 19.1,
     "devise": "USD",
-    "jour_pct": -0.34,
-    "mois_pct": -1.23,
-    "volume": 160626,
-    "volume_relatif": 0.89,
+    "jour_pct": 0.26,
+    "mois_pct": -1.95,
+    "volume": 178204,
+    "volume_relatif": 0.77,
     "capitalisation": 338593252758,
-    "per": 3.5,
+    "per": 4.6,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Morgan Stanley's Nick Savone: Give Thanks to the Trump Put — But Who's Brave Enough to Chase the Rally? - The Dark Side Of The Boom",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd25nR29JRl9PMXVnSUFyZk9ad2NsMUJoVDM2Wm45LTdlTDJMV25Ca1VPUW1sSWhxaTV2N0xoVTNIRHhaQm93Sjg0bVRmcWdhMjhiM3VoclhiVWh1NkpDLWhxRzRoTEZCMW4zbGZQRU9CUVZ3cGZDSFlDZnFEdU9Nc0tn?oc=5",
+   "date": "Sun, 29 Nov 2026 23:56:52 GMT",
+   "vu_le": "2026-11-30T00:00:35.275077+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "KOSPI Eyes Return to 5,000 as Samsung, SK hynix Jump in Premarket - Seoul Economic Daily",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTXp2RFRIeXNSTFNOblFyNjJtcklqblJqQVB0YVZWaDZkeFlzVDN6Rkgtclh3M2FMS1RsQUVCRy01OHNvM2NXcHBpOEdYeXhUOFZlV3RPT05LYmF5anR6bUNRUzdFbXJLSmg4dDNYcjhObGNoTDJ1c2FvQVdFNnR1dWZjSC1WNkhYRUg2V0VFaXBlQmdyRmJYWjJn?oc=5",
+   "date": "Sun, 29 Nov 2026 23:28:58 GMT",
+   "vu_le": "2026-11-30T00:00:35.275077+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Eight of Hong Kong's 10 billion-dollar IPOs this year are below offer price - Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUt1bEZaOWJUYjNEM3BUbFZTa2JwMjR6cFRJcjRRd2hzZDc5dWlqNUZxT0pPZUZuLW54dHN2Snk3RGVnb3ZnVWNQbUVPSVBsZXd1MjFHTzFUa2JDUndXNTRKRVRpRUdIT1RXRzJWU3NnRUFHS3hwQ1NoejZjNTB6TDdaelVNU3YyZnlncmZPelRjRmkzdGpUS0RkRC1QWWxLbHJ0VQ?oc=5",
+   "date": "Sun, 29 Nov 2026 23:48:01 GMT",
+   "vu_le": "2026-11-30T00:00:35.275077+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Flood watch covers Los Angeles as heavy rain threatens burn areas - finchannel",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWwwbDVENDhBZlJWUkViTkp1cjgzb3F3YklfUl9uR2h2MFJMa0FpZkpMX1AwWWpHeldpakpxWC02NUhxczUzRHZIR2dMNEljX29KeEJHSFVuNDlWT3J4Yzl3RU83T3NvTHRrRjdEdHdqX05ocWdqdnVBMEVfRGtYbjR2MTYyV1JZSVZDa2NBbUF3SGZpSEJNQm5lMFd1U1NWTnY4U1Vpekx6eDRyMW9GVExn?oc=5",
+   "date": "Sun, 29 Nov 2026 20:18:47 GMT",
+   "vu_le": "2026-11-30T00:00:35.275077+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Nvidia Is Down 30% Over the Past Month. Is This a Buying Opportunity or Is More Downside Ahead? - The Globe and Mail",
@@ -6426,34 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNjM1bXdmRkYxWXFtOUxEWGptbHJQejBUM0ZkbGtRd0xRcHlIOFBWaG5EQXBJMjQyWkNHWkFSTm54LUQ5aG1aa25fMXJwMHZpOWZLWjZFaVZZN3Q3eHQxbUZPTnBJb2w3RU05ek9QYlVjOVU4TS1qVWVHOXRzcW0yQjhjVzdnWUs1RUlaa20ySkNQZHJXTTAzXzFKQm1CUG4tOGZyRTk4ajFPTVI4OVZRTG9DTWY5R3dqQlVPTGZLa2lnN0hRckFYYWNiR29ERGZTYkJ1LUF2cHYzRzdnRjlwcGFuaTFVVzFVRlQ3NGtreHA1cm9lNDhjUldlSGxWb1paNVU4aVcwQQ?oc=5",
    "date": "Sun, 29 Nov 2026 11:10:56 GMT",
    "vu_le": "2026-11-29T11:30:35.653544+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Citing SpaceX Precedent - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPSXRmSC1qUC1tTHhsUG4zOG0tWjZSaG1xUnBGT25ybFZwRU80Z1ZiU0JPTXNKWC1MdjZRVXR5S3BpcTBzMFI3T3VMeGU4Tll0WDE1VFZsQ1c0RXFYTXpyMVBYZEM4MHRmbjJWWWV1THJmYk10N1FETDNxblZCYnl5WUZNcmo0OWZjN3NBVlpGczlSWExqXzJBMm84NG13ZC1veE8wdjZzM2ozbXNaRlpoMmtQWTc1MUxrODdMMVhTSFR3V0tsWGNLWU9fRURZamFNakh6amRFZ3pQak9yWmJhaGtRTVU1TXkyeEg1UlpuWWE5TnB2NnhIYWVLTnhHZ1lnbDlPdjVFbjI1OU1VTk9BYkFQUUtXWElH?oc=5",
-   "date": "Sun, 29 Nov 2026 11:12:29 GMT",
-   "vu_le": "2026-11-29T11:30:35.653544+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Global stocks rise and tech shares rebound as US closes for Thanksgiving - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSzJQZWZ6U2d2SDNMcnBub0FuV0xDMk8wSC1NTnFQV19FblV1NjVSNVJya0Fmbjl5dktvQ0VXelBXR1R0NHZOaDdVLUdBREN2czQxR2lSbWFJYlFRd3RQVzF1WmkxanhIYUpyRkFKTVpPLVk0TEcyYlEzLXplV1ltQ2tJY0ZaNks0UFRlam93RTkyVWxqYmo4QmpsVFlsQdIBowFBVV95cUxOdTFlZi1FM1R5X0dMc0QyVTg2RGRIOEN5SlF3WE5ZSmJkcUNqbUNNbHFJWnNJb0dpdHlzb0wwWG5obGRXRjl2bHQwekI0end2dWxjYWt0NV9kSVNrRzNXQkszSHNldjdsa3paazZxbUZnRC1fVW4yM2paSXBwaDh5R2hSNHJxeVUyWjhBZFluY2xmSm9MVzJrZ1c3S1JLQVZGUklV?oc=5",
-   "date": "Sun, 29 Nov 2026 10:23:06 GMT",
-   "vu_le": "2026-11-29T11:30:35.653544+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Who will reap the riches of the AI Gilded Age? - The Guardian",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNEZRSFNjUzEyLW1VamdEcmw3ZFc5V3JjQWFqcG1adzg1bVlMZFRmSnZqTGE5bTFTajBLNGxta2RQSnpBbFhBVjB6VldRc1RDaDlmWTFJcUttQjZ2UjNCMkRzdmlMRkFlOGQ2MS0waWJkdnlGclFDVkZOWjhKV0NlVEdFaUR6UW04eDJidUJpLVk5aTdRSnpoQldiMGdBUQ?oc=5",
-   "date": "Sun, 29 Nov 2026 11:00:00 GMT",
-   "vu_le": "2026-11-29T11:20:36.245779+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic’s Run Rate Is “Plausibly Approaching $1T” by 2027’s End, per Leopold Aschenbrenner. The Stock Just Reclaimed Its IPO Price - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQelBaMjNEWXVrNDFwdVZkN0RmeU1KSXBRX0NDa19UX1pnR3Zub002S3BkTVZhMXlUUFotRjVRcjFyVG5BS2ZRZmZySzR5ZkM5MElLSjgxazJRMXlkYzFod0RNc1VSSVdFa1J3aktBbjBKaDhqVVVOd2x1R25qZy1yaDlLM2RpNmdqT3NOLWdfNjhDbUVvNGpkcHlBa0loUmN1bUZGMU15UUM0VnBOMHQ0RGJUQ2F4eTVZaExzWHhsVThyMTJVNGJvR195UEdSWElTRFJXTGhrVjZMcEZIbWZ3SHViVF8wZEZmdzk2YzNiMWNURnJxOEhaQ2pYMA?oc=5",
-   "date": "Sun, 29 Nov 2026 10:42:20 GMT",
-   "vu_le": "2026-11-29T11:20:36.245779+00:00"
   }
  ],
  "erreurs": []
