@@ -12,8 +12,8 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3653.2225 , jour -0.58 %, mois 1.32 %
 - VOLATILITY S&P 500 (TVC:VIX) : 19.25 USD, jour -12.3 %, mois 4.45 %
 - Gold (TVC:GOLD) : 3606.85 USD, jour -0.54 %, mois -10.31 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08559 USD, jour -0.01 %, mois -2.7 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 55458.19 EUR, jour 1.35 %, mois -20.11 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08568 USD, jour -0.0 %, mois -2.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 55480.25 EUR, jour 1.39 %, mois -20.08 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.066 , jour 2.18 %, mois 2.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -23,7 +23,7 @@ POSITIONS ET INDICES :
 - Bright Minds Biosciences Inc. (NASDAQ:DRUG, secteur Health Technology) jour 32.01 %, mois -44.62 %, prix 31.51 USD, capi 310816554.0971931, PER None, volume x5.15 la normale
 - Agencia Comercial Spirits Ltd. Class A (NASDAQ:AGCC, secteur Distribution Services) jour 28.91 %, mois -19.29 %, prix 12.13 USD, capi 694885221.7970246, PER None, volume x4.12 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 27.59 %, mois 48.99 %, prix 2.22 USD, capi 512664094.75862074, PER None, volume x3.1 la normale
-- FuelCell Energy, Inc. (NASDAQ:FCEL, secteur Electronic Technology) jour 23.98 %, mois -7.12 %, prix 10.365 USD, capi 828725177.6142346, PER None, volume x2.49 la normale
+- FuelCell Energy, Inc. (NASDAQ:FCEL, secteur Electronic Technology) jour 23.98 %, mois -7.12 %, prix 10.365 USD, capi 828725177.6142346, PER None, volume x2.5 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour 23.65 %, mois 112.0 %, prix 1.83 USD, capi 375906985.6824324, PER None, volume x0.08 la normale
 - Palisade Bio, Inc. (NASDAQ:PALI, secteur Health Technology) jour 23.41 %, mois 2.54 %, prix 1.21 USD, capi 216926154.16624168, PER None, volume x1.19 la normale
 - Sunrise Energy Metals Limited (OTC:SREMF, secteur Producer Manufacturing) jour 21.17 %, mois 4.83 %, prix 9.33 USD, capi 1608359308.8070016, PER None, volume x2.01 la normale
@@ -290,12 +290,12 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 1.31 %, mois 4.3 %, prix 43.4 USD, capi 3589059437775, PER 2.3, volume x1.34 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.55 %, mois 3.86 %, prix 51.89 USD, capi 1619301945568, PER 1.8, volume x0.7 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 5.96 %, mois -17.24 %, prix 731.58 USD, capi 937105964162.3708, PER 9.9, volume x0.92 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.56 %, mois -6.13 %, prix 324.11 USD, capi 860709627140.2465, PER 13.6, volume x0.7 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.56 %, mois -6.13 %, prix 324.11 USD, capi 860709627140.2465, PER 13.6, volume x0.72 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 5.12 %, mois -10.99 %, prix 133.98 USD, capi 655095844845.8254, PER 7.5, volume x0.88 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.78 %, mois -8.58 %, prix 44.66 USD, capi 413153473029.355, PER 12.0, volume x0.75 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -1.43 %, mois -14.01 %, prix 36.53 USD, capi 343461073686, PER 5.7, volume x0.22 la normale
 - Bank of America Corp (NYSE:BAC, secteur Finance) jour 0.12 %, mois -4.57 %, prix 48.7 USD, capi 336040173321.86676, PER 11.6, volume x1.14 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour 0.42 %, mois 3.36 %, prix 21.54 USD, capi 335626160788, PER 5.1, volume x3.1 la normale
+- Bank of America Corp Deposit Shs Repr 1/1000th Non-Cum Red Perp Pfd Shs Series GG (NYSE:BAC/PB, secteur Finance) jour 0.93 %, mois 1.35 %, prix 21.78 USD, capi 335626160788, PER 5.2, volume x1.82 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -0.82 %, mois 37.91 %, prix 4.62 EUR, capi 1664125225, PER 130.5, volume x0.22 la normale
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -4.97 %, mois 9.76 %, prix 26.76 EUR, capi 6028879967, PER 17.5, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Nvidia, AI stocks rally as Wall Street extends winning streak - thebusinessjournal.com
+- [Intelligence artificielle] Nvidia, other AI stocks rise and help Wall Street recover more of its sell-off - Anchorage Daily News
+- [Résultats d'entreprises] Okta (OKTA) Shares Slide 9% After Hours Despite Earnings Beat and Strong Guidance - GuruFocus
+- [Résultats d'entreprises] Rubrik stock's post-earnings dip spells opportunity: here's why - Invezz
+- [Crypto] Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner? - The Motley Fool
 - [Anthropic (FR)] Macron estime que la responsabilité juridique liée à l’IA doit d’abord incomber aux entreprises, et non aux dirigeants - Zonebourse
 - [Rachats et fusions] Blackstone's Safe Harbor completes $1.5 billion MarineMax takeover - MLQ.ai
 - [Résultats d'entreprises] Mike Wilson: Slower Earnings Growth "Is Not a Contraction" - 24/7 Wall St.
@@ -455,8 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Amazon to Deploy Faster AI Chip That Competes With Cerebras - Bloomberg
 - [Résultats d'entreprises] Greencore raises annual dividend 92% as operating profit jumps 24% By Investing.com - Investing.com Nigeria
 - [Pays émergents] Wasatch Emerging Markets Select Fund Q3 2026 Commentary (WAESX) - Seeking Alpha
-- [Crypto] HYPE price on Dec 1, 2026 at 11am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Stock Jumps 4%, ANT Approaches Its Post-IPO High - Coinpaper
-- [Marchés mondiaux] Stock Market Today: S&P 500 & Nasdaq Rally as Nvidia Gains Over 3% - Coinpaper
-- [Bourse de Paris et Europe] L'Europe clôt dans le vert, les rendements obligataires se tendent - Boursorama
-- [Banques centrales et taux] Les traders obligataires scrutent l’emploi pour anticiper la trajectoire des taux de la Fed - Zonebourse
