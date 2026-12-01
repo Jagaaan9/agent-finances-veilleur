@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-01T21:50:43.304192+00:00",
+ "mis_a_jour": "2026-12-01T22:00:37.084705+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -8,7 +8,7 @@
    "devise": "USD",
    "jour_pct": 4.05,
    "mois_pct": -0.66,
-   "volume": 176325251,
+   "volume": 176396668,
    "volume_relatif": null,
    "capitalisation": 1480489256922.0366,
    "per": null,
@@ -52,7 +52,7 @@
    "devise": "",
    "jour_pct": 1.31,
    "mois_pct": -3.1,
-   "volume": 8270021174,
+   "volume": 8292035865,
    "volume_relatif": 0.96,
    "capitalisation": null,
    "per": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3605.85,
+   "prix": 3606.85,
    "devise": "USD",
-   "jour_pct": -0.57,
-   "mois_pct": -10.33,
+   "jour_pct": -0.54,
+   "mois_pct": -10.31,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,12 +160,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08567,
+   "prix": 1.08542,
    "devise": "USD",
-   "jour_pct": -0.24,
-   "mois_pct": -2.89,
-   "volume": 173708,
-   "volume_relatif": 0.95,
+   "jour_pct": -0.03,
+   "mois_pct": -2.72,
+   "volume": 23,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 55591.24,
+   "prix": 55577.88,
    "devise": "EUR",
-   "jour_pct": 1.6,
-   "mois_pct": -19.92,
-   "volume": 151.92185217,
+   "jour_pct": 1.57,
+   "mois_pct": -19.94,
+   "volume": 152.15030319,
    "volume_relatif": 0.79,
    "capitalisation": null,
    "per": null,
@@ -188,10 +188,10 @@
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.07,
+   "prix": 5.068,
    "devise": "",
-   "jour_pct": 2.26,
-   "mois_pct": 2.78,
+   "jour_pct": 2.22,
+   "mois_pct": 2.74,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -209,7 +209,7 @@
     "devise": "USD",
     "jour_pct": 44.67,
     "mois_pct": -17.77,
-    "volume": 7820057,
+    "volume": 7824971,
     "volume_relatif": 7.16,
     "capitalisation": 424554063.97270477,
     "per": null,
@@ -223,7 +223,7 @@
     "devise": "USD",
     "jour_pct": 43.54,
     "mois_pct": -29.52,
-    "volume": 2132822,
+    "volume": 2132823,
     "volume_relatif": 2.73,
     "capitalisation": 735707138.7559808,
     "per": null,
@@ -237,7 +237,7 @@
     "devise": "USD",
     "jour_pct": 36.71,
     "mois_pct": 281.35,
-    "volume": 535910,
+    "volume": 536087,
     "volume_relatif": 1.72,
     "capitalisation": 867609711.5404457,
     "per": null,
@@ -251,7 +251,7 @@
     "devise": "USD",
     "jour_pct": 32.01,
     "mois_pct": -44.62,
-    "volume": 722154,
+    "volume": 722160,
     "volume_relatif": 5.15,
     "capitalisation": 310816554.0971931,
     "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 27.59,
     "mois_pct": 48.99,
-    "volume": 56664061,
+    "volume": 56750653,
     "volume_relatif": 3.09,
     "capitalisation": 512664094.75862074,
     "per": null,
@@ -293,7 +293,7 @@
     "devise": "USD",
     "jour_pct": 23.98,
     "mois_pct": -7.12,
-    "volume": 12662199,
+    "volume": 12668058,
     "volume_relatif": 2.49,
     "capitalisation": 828725177.6142346,
     "per": null,
@@ -307,7 +307,7 @@
     "devise": "USD",
     "jour_pct": 23.65,
     "mois_pct": 112.0,
-    "volume": 1374799,
+    "volume": 1374971,
     "volume_relatif": 0.08,
     "capitalisation": 375906985.6824324,
     "per": null,
@@ -379,7 +379,7 @@
     "devise": "USD",
     "jour_pct": -23.12,
     "mois_pct": -20.12,
-    "volume": 15474456,
+    "volume": 15475565,
     "volume_relatif": 12.73,
     "capitalisation": 7914999501.076261,
     "per": null,
@@ -463,7 +463,7 @@
     "devise": "USD",
     "jour_pct": -16.72,
     "mois_pct": -26.76,
-    "volume": 1639947,
+    "volume": 1639954,
     "volume_relatif": 4.96,
     "capitalisation": 254595938.55852842,
     "per": 17.5,
@@ -477,7 +477,7 @@
     "devise": "USD",
     "jour_pct": -14.46,
     "mois_pct": 47.09,
-    "volume": 585949,
+    "volume": 586400,
     "volume_relatif": 0.4,
     "capitalisation": 211445211.55076924,
     "per": null,
@@ -1041,20 +1041,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "GETTEX:ALI1",
-    "nom": "Almonty Industries Inc.",
-    "prix": 7.63,
-    "devise": "EUR",
-    "jour_pct": 10.9,
-    "mois_pct": -6.38,
-    "volume": 161886,
-    "volume_relatif": 1.47,
-    "capitalisation": 1948719826.6512253,
-    "per": 31.7,
-    "bourse": "GETTEX",
-    "secteur": "Non-Energy Minerals"
-   },
-   {
     "symbole": "TRADEGATE:9MK",
     "nom": "Keel Infrastructure Corp.",
     "prix": 1.5518,
@@ -1095,6 +1081,20 @@
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Producer Manufacturing"
+   },
+   {
+    "symbole": "GETTEX:ALI1",
+    "nom": "Almonty Industries Inc.",
+    "prix": 7.538,
+    "devise": "EUR",
+    "jour_pct": 9.56,
+    "mois_pct": -7.51,
+    "volume": 163420,
+    "volume_relatif": 1.48,
+    "capitalisation": 1948719826.6512253,
+    "per": 31.3,
+    "bourse": "GETTEX",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "Allemagne : plus fortes baisses": [
@@ -1169,20 +1169,6 @@
     "secteur": "Communications"
    },
    {
-    "symbole": "GETTEX:DRH",
-    "nom": "DroneShield Limited",
-    "prix": 0.76,
-    "devise": "EUR",
-    "jour_pct": -3.53,
-    "mois_pct": -12.78,
-    "volume": 616522,
-    "volume_relatif": 1.3,
-    "capitalisation": 677962592.5647165,
-    "per": null,
-    "bourse": "GETTEX",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "TRADEGATE:8JO1",
     "nom": "Volvo Car AB Class B",
     "prix": 0.8818,
@@ -1237,6 +1223,20 @@
     "per": null,
     "bourse": "XETR",
     "secteur": "Retail Trade"
+   },
+   {
+    "symbole": "XETR:LHA",
+    "nom": "Deutsche Lufthansa AG",
+    "prix": 8.58,
+    "devise": "EUR",
+    "jour_pct": -2.14,
+    "mois_pct": 18.94,
+    "volume": 5875075,
+    "volume_relatif": 1.54,
+    "capitalisation": 10539862320,
+    "per": 10.7,
+    "bourse": "XETR",
+    "secteur": "Transportation"
    }
   ],
   "Allemagne : volumes anormaux": [
@@ -3093,7 +3093,7 @@
     "devise": "USD",
     "jour_pct": 36.71,
     "mois_pct": 281.35,
-    "volume": 535910,
+    "volume": 536087,
     "volume_relatif": 1.72,
     "capitalisation": 867609711.5404457,
     "per": null,
@@ -3135,7 +3135,7 @@
     "devise": "USD",
     "jour_pct": 23.65,
     "mois_pct": 112.0,
-    "volume": 1374799,
+    "volume": 1374971,
     "volume_relatif": 0.08,
     "capitalisation": 375906985.6824324,
     "per": null,
@@ -3149,7 +3149,7 @@
     "devise": "USD",
     "jour_pct": -2.99,
     "mois_pct": 87.57,
-    "volume": 8768296,
+    "volume": 8769736,
     "volume_relatif": 0.94,
     "capitalisation": 303437145.98802394,
     "per": null,
@@ -3163,7 +3163,7 @@
     "devise": "USD",
     "jour_pct": 2.04,
     "mois_pct": 86.94,
-    "volume": 9943181,
+    "volume": 9953149,
     "volume_relatif": 0.68,
     "capitalisation": 704253038.8839104,
     "per": null,
@@ -3177,7 +3177,7 @@
     "devise": "USD",
     "jour_pct": 4.73,
     "mois_pct": 85.38,
-    "volume": 195832,
+    "volume": 195932,
     "volume_relatif": 0.12,
     "capitalisation": 451882072,
     "per": null,
@@ -3191,7 +3191,7 @@
     "devise": "USD",
     "jour_pct": -1.36,
     "mois_pct": 81.25,
-    "volume": 1585781,
+    "volume": 1585831,
     "volume_relatif": 0.52,
     "capitalisation": 301286574.1156462,
     "per": null,
@@ -3205,7 +3205,7 @@
     "devise": "USD",
     "jour_pct": 1.94,
     "mois_pct": 78.14,
-    "volume": 3431656,
+    "volume": 3432602,
     "volume_relatif": 0.52,
     "capitalisation": 1897121893.3270795,
     "per": 13.0,
@@ -3219,8 +3219,8 @@
     "devise": "USD",
     "jour_pct": 4.63,
     "mois_pct": 76.73,
-    "volume": 5219964,
-    "volume_relatif": 1.19,
+    "volume": 5269357,
+    "volume_relatif": 1.21,
     "capitalisation": 141746317660.6107,
     "per": 28.8,
     "bourse": "NASDAQ",
@@ -3371,28 +3371,28 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 43.4,
-    "devise": "USD",
-    "jour_pct": 1.31,
-    "mois_pct": 4.3,
-    "volume": 1346548,
-    "volume_relatif": 1.34,
-    "capitalisation": 3589059437775,
-    "per": 2.3,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 43.53,
     "devise": "USD",
     "jour_pct": 1.47,
     "mois_pct": 4.77,
-    "volume": 1756985,
+    "volume": 1757285,
     "volume_relatif": 1.41,
+    "capitalisation": 3589059437775,
+    "per": 2.3,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 43.4,
+    "devise": "USD",
+    "jour_pct": 1.31,
+    "mois_pct": 4.3,
+    "volume": 1346557,
+    "volume_relatif": 1.34,
     "capitalisation": 3589059437775,
     "per": 2.3,
     "bourse": "NASDAQ",
@@ -3419,7 +3419,7 @@
     "devise": "USD",
     "jour_pct": 5.96,
     "mois_pct": -17.24,
-    "volume": 35800084,
+    "volume": 35857041,
     "volume_relatif": 0.91,
     "capitalisation": 937105964162.3708,
     "per": 9.9,
@@ -3433,7 +3433,7 @@
     "devise": "USD",
     "jour_pct": 0.56,
     "mois_pct": -6.13,
-    "volume": 5477918,
+    "volume": 5508999,
     "volume_relatif": 0.7,
     "capitalisation": 860709627140.2465,
     "per": 13.6,
@@ -3447,7 +3447,7 @@
     "devise": "USD",
     "jour_pct": 5.12,
     "mois_pct": -10.99,
-    "volume": 21423378,
+    "volume": 21434917,
     "volume_relatif": 0.88,
     "capitalisation": 655095844845.8254,
     "per": 7.5,
@@ -3489,7 +3489,7 @@
     "devise": "USD",
     "jour_pct": 0.12,
     "mois_pct": -4.57,
-    "volume": 41937943,
+    "volume": 41947686,
     "volume_relatif": 1.14,
     "capitalisation": 336040173321.86676,
     "per": 11.6,
@@ -3497,16 +3497,16 @@
     "secteur": "Finance"
    },
    {
-    "symbole": "NYSE:BAC/PP",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP-",
-    "prix": 15.14,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.54,
     "devise": "USD",
-    "jour_pct": 1.68,
-    "mois_pct": 2.57,
-    "volume": 1286605,
-    "volume_relatif": 6.76,
+    "jour_pct": 0.42,
+    "mois_pct": 3.36,
+    "volume": 696276,
+    "volume_relatif": 3.1,
     "capitalisation": 335626160788,
-    "per": 3.6,
+    "per": 5.1,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3655,6 +3655,90 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Amazon AWS CEO on AI chips: 'We can't keep them on the shelf' - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbV80Qzg2TkJOa2RDaGliNlNlUUJ2RmR5RktHM1lVQ3JIVmNhamN3R1g5S3NuWG1yb0xxblJscjFZbnF1Vm9RU290UnNIMHc4U1ZOLUI5T2QtekcxM1B2MnVadzY5QVdMeWxycHNUQTZmWXQ4V3JDUy0yZWxIZ1NJZmxrRVN0ai1YdTlVOVFfRmRyUENWR284MGFERVpqWUZJY2dlVEtTUGNKbWZjUWxEVTlLdTFpVUtZ?oc=5",
+   "date": "Tue, 01 Dec 2026 21:46:32 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "More Nvidia Chips Found At Chinese Companies Tied To Alice Huang, Report Says - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVE5OeTN3TWhBRjVfc3JjSllDTm1HdUNLUUVreHRSTi05TVVwZDFqcUR4R2NZOUhDMmhMMTBjQUl1bUlIODVWTWpVcGZVbEFpakNLTGxiaXg2NHNQQ2NqM21QUDc4cTdoWDRiNXNWbGhQaDFwZ05HQVcxOUZUTFB4X3RWVTVLVS1uaEkzeHpuWnZabm1nVmJwOXpJRnZzSy03V05OS05jR2hzMW9wRklpZ2tqN21WZ2RSUWxSdnhpSDlHRGNt?oc=5",
+   "date": "Tue, 01 Dec 2026 21:18:17 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system - GeekWire",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZjRtOGFLbUF6TmszR2c2Y3pwUXJOQTgwaVZISzFzY2ZaSVRqd0xtWnE4Q1JHUDExTU9SNUJxRjdHRGoxWXgwWDlIdWVlcDlKd3ZLdTlFWE43blBPZXFvOHc0OENNN0RUUkVlekk5NVplRFhyQU5DWEJmbVVKYzlqakZCai1KSWhXdXZuLWtqYi1pMzVxMmM1bTNzOUx1SDYzeHlPc3ZUMG1TT2llZkFiSENLc0dmX3lnaEdB?oc=5",
+   "date": "Tue, 01 Dec 2026 17:45:00 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "CT Settles With Hartford Healthcare On Merger Deal - CT News Junkie",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWNuelNJdzVWVW1zeG1qTE5MRHlOVldpeWFlYWtyWTFTOFFnV2tuWTI1SjhPRy16M1RIRl9xMkZsS3VWaFltR3IwUmljX05GYjliVGhmcTE3bmJGb0RFcmdnMUpqQ2VsaW1pTzZTQWxiY1pjTjRwNVR6ekZDLXhqTVlRSmlZWlJZTVBQWnNIRGM?oc=5",
+   "date": "Tue, 01 Dec 2026 21:17:27 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Lindblad’s Path to a $3.2 Billion Sale, and What’s Next for Its Growth: Exclusive - Skift",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWDRQdUdua2Y5Y2VmR3M0NG1oLVV1UUhIdFhWZkhZcVU0eGVrNEVQVFNmSng3Vy1tcm1RU3lKLTVJMk42cm5hUy1RVW5yX0VheVljYmVCT1BwcGNXdExUWjU4SFRLN1ZIWVg3c2g0OTdBQlZTQ3VhTGV3TXNCeU40TUtqWQ?oc=5",
+   "date": "Tue, 01 Dec 2026 21:50:37 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "The $3.5 Billion Veterinary Mega-Deal That Could Change the Cost of Practicing Medicine - Vet Candy",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXJzMmU0U0c4eUpPVDhBczg4bjZReVBuM3AzbkNGYXR4OGhwZ1hsQndjbUFtSEEzNHFFWXhsZmVlZlpFcHhmcU5HRE5CaFNkdHRKUWptX1RjVS1BYURfQTU0Sy1ucFRBUjZNei05cWhUck43Q3V0OUFTUUxJb0FrRlBrVVl0TUxOSFY0cjBkTVRKeFhlT3NUdg?oc=5",
+   "date": "Tue, 01 Dec 2026 20:36:16 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Attorney general limits patient price hikes as part of Hartford HealthCare cardiology deal - Greenwich Time",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV05mTTNWdXVCM2NyT21ZU0VyR0NEY0h4STBZM3I4RGxjRkVKYlVSOW1HaGZFdWFqaU9sdW8waVdINUJMa2Y2MWI4VU9iVmNJdG1td1Z6cDc3STRBbUFaQXMwcnpGVjhNeGxRc2hRTGdjNU0yNTVSY0RTcHZQRVQzdGhiRUlQX1BMWTVPM1FGVkt1QVluVXVBSzJOd19wYURWenpFQ2F0NA?oc=5",
+   "date": "Tue, 01 Dec 2026 21:01:53 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Box stock jumps on earnings beat and solid guidance - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWnQxMU85WlM5MDJxUzJpRXVhWkF1ajRjb2tvaHBQSG1SVENaSTdLb1lQRjR4STRqYVlVaDNxemphUDc2TjRXWHZwTlE0ZkNuMHFINkRCb1A0NkF4akRDV0x1ZzByWFM1NEktdnd6ekZ5Z09ESTFHYU1KZzZtNzRoM3RBWVRpR1cyY2FQRFhKamhGV0FuU2xVbXBheUc5Q3Z1?oc=5",
+   "date": "Tue, 01 Dec 2026 21:51:17 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "NetApp stock dips after strong Q2 beat, guidance raise - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHo1cTZYQnF0c2dsV1Z1UC1LZ2tpT2FZQTBLckJHUnlYT0k5cGhROUpScklzLVR6aGVXTnNzQUFNYkNZV041WlVzTmVJRWU0SGh6V0ZETF9ROEczMUF3UjBidndsNi1aQmF4RmZRTVc5WTBHOTE3dGdMcEw3ZVpLM0kzNllQallfYm1TVmU2M0tSalhqcXl6UVJkMlZKMlh1T3Vr?oc=5",
+   "date": "Tue, 01 Dec 2026 21:39:43 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "TF1 (ENXTPA:TFI) Stock Could Be 27% Undervalued On Dividend Appeal - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYzBENW90RFlGSWFUVzhuT0xNMURHdWs3WnR5bGlSYktWaTU0SzhMcUgyYkpXamktOFNPMDd0RHpQUVVQblZtXzZ5bTNfWGRiQWFSdFMtOGgtWklma1MzYkFDTXU1T1BjR3I1blZoSXpJeGt5aThDS0RWYUZRYlpxbE5QR2p2dUpxbjlrTFVPOFkyNGU2S1E?oc=5",
+   "date": "Tue, 01 Dec 2026 21:14:59 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India's Growth Momentum Strengthens: 6 ETFs to Play Its Long-Term Potential - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWTE0ZmhqQmNfNWRJeXd0a2E0bkxrTWJHTFZqTlZEaXE5TF9fd2VURkMxcFZzcUk5NnpJQmY1TU5LMXhUUzluSUI2OVFWTlQ5WjdIV0JUZWlFNWhsNXRCdWtrQWN3MXNJNlk5ME9sQV9HMzNhSDA1QzZKRkpXWUNpNVFCbjBVQUppTjJ5emNSTm4yYjNYY1M4bUl1UnZtMmg2RUdiYi1DbFBCMHZFY2dqOHo0MC1vZnJfZ1JaeC1mU0RfYjRuaDF3MThR?oc=5",
+   "date": "Tue, 01 Dec 2026 14:35:00 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Coinbase swipes Peloton CAO - CFO Dive",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdlJhRjNINzVScm1VVFhSZ3dVQU1hYTU4Z2t2Z0wtMnNIM3JsV1hSZndVN2VqOWZ5S0RaZTJVaC0wTFdhb1lVdFVPcWRUcDlYR2NzMTBnbTFMbmh5T0lzYVA4a1JodFgzWXFJazZ1ZTdJOTVZUzM2eVV3ZkVobF9RbHE2d2ZKYkVWaVVGOQ?oc=5",
+   "date": "Tue, 01 Dec 2026 21:59:24 GMT",
+   "vu_le": "2026-12-01T22:00:37.084705+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally? - The Motley Fool",
@@ -6370,90 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUGJRczdFaXg3c0NYUkFGUEN3bmJkbS0tRzUxcm5Lc1J3SmtQOVAzV0U5VWdHTWtqaHp3Y1dYNDZFNl85TnltR3UxOWtaXzBuOTU1WDZFeTNFb2gyYVVjN1FWZmxLd1ljT0JGZEV0TVZVdG1saHljTUNCOC1TeDA1Zm9IQ2k1UFA3NzE5X1FVa1pCdldDSnM2REVyb2piVnBkZXRsdDRMT1NTc2lrRUIydldpOA?oc=5",
    "date": "Tue, 01 Dec 2026 12:56:00 GMT",
    "vu_le": "2026-12-01T13:00:42.495164+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVTdhcjVwS2E2SVR4UEN5ckpjaWl2SnRjTU41MHZFMmo3bFQtNUFTVHJ1Qkhpd3RKVDJZRzg5cE0wbG80ZGJ2bFdHM01QUGJZc182akotLTQzQ0RJd1Z3WUhyRXY1SUtZU3pucjJrbk5PVXlyYVllYTltRGJkblpNWUF0QkpfMHUtUWpuby02SVc2Z0hMMF9XVXF2aFNxZFFtRDU5emhYbXdqZkZGd3pRLV93TTRzTTBSUkljdWFqQQ?oc=5",
-   "date": "Tue, 01 Dec 2026 12:08:57 GMT",
-   "vu_le": "2026-12-01T13:00:42.495164+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Fairview’s Yearsley: Indian equities roar back as Nvidia scandal bites - Portfolio Adviser",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTWxwbEM3SHI3TUkwU1M5S25nUlhVbUpmeHc4LVo3YVBBUUVNejlscXpPeWk1cmhYNC10MWFNZ3dyd1MyWWNvX0dhaE16cUY2YWxNOHRXRFdsaWs3akhwM2x2RjhHY0RRU1BiaFJ3UGRVc2NGUW92Y3VoRXVKYkhWTEJha3h1QXpwOVZ2U0NKdmxzaGJVbmNvbmxKc1Fzd0Rt?oc=5",
-   "date": "Tue, 01 Dec 2026 12:34:51 GMT",
-   "vu_le": "2026-12-01T13:00:42.495164+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "JCI and rupiah lead Asia-Pacific markets in tandem rally - IDNFinancials",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnVtOWtXUTJKdkNST3AxWnY4a3FFNTFQSTdRSFdwWVBxb2QyNmlDQk4xVlVlTWFwQmhGSm0xTFdHam1IY3VKZHBQUnFGbDdNd2RCd3Q1SHd0NjJ3WEI4MkNWWi1RRG5Cd2pOZHhURlpET1BSZkJwRnlucjFacWlMWElJN3U5eHZMNXlhQVV6SGg0MC01amFkMXdkdER1Zw?oc=5",
-   "date": "Tue, 01 Dec 2026 10:13:00 GMT",
-   "vu_le": "2026-12-01T13:00:42.495164+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "The Fed Isn’t Done Raising Rates—These 3 Dividend Stocks Actually Win When They Do - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlpxTmw0aUdGOVNQVEVTM1hWVkJSVkNGMUFUMTlYNkJkSUFiaC16QkdpVk5aRjdTbVU5SHJScDNPc3dpS244M1Y5eHc2RU85TXFuT1FIWVJPOGtLdmtRWm1VbXl2V0JrSUhJX1k2eDRyTm9iLWJMbnlKWU1vNU9NdWROd2xkUEtWSWp6RFJwOExhaXlRMG9RNE5vUnZKRG1hR1JDRU8yRC1lU21LX3lBdFZXODY5YmxXTDVzNG1xSlAyanc?oc=5",
-   "date": "Tue, 01 Dec 2026 12:55:00 GMT",
-   "vu_le": "2026-12-01T13:00:42.495164+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase Stock Could Benefit From the Next Cryptocurrency Rally - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeE5WSGZWMWw4OG44VHlyZ2l6MzY0RVpMdEY4OU9tSU9maHB0WENtNHJxYV9yeDdrOGlfLXJXYTFqRWtQQm43d3ZTak1nc1BaZERVbzd1ZHBjQWtVa28zRDBTeklDNFNhN3ZsZXQ2N2JQWEtua1FJM3V0QmduMjZWVEh0ck43dEpLb1psWUpXYURrSzBYSU9xSUcxc3dIMlU?oc=5",
-   "date": "Tue, 01 Dec 2026 12:47:37 GMT",
-   "vu_le": "2026-12-01T13:00:42.495164+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC40 : Paris se rapproche des 8.200 points, EuroAPI bondit - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObHBDTmxjN1hZRzJTT2wzR3piVnZyTmE0a3dmSDJIbzNBNzdfeHFLVlVxTmJJYWVwU3RRRG5SOVljcEhrdlN1WXlweVM4QmtkbzdZVVlka0VPSHd4TERLZ19IWjhZOHdCaExaQUo3bWE1SUptbW5yNmtOMTBhQ1RKMzdmRjVCY3RFYnR1M0RXTjYwaEk1UU9CN0ZVVV90UVhyRl9UalRSOW8?oc=5",
-   "date": "Tue, 01 Dec 2026 11:26:00 GMT",
-   "vu_le": "2026-12-01T12:50:36.952946+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Zone euro : l'inflation ralentit en novembre, à 3,7 % sur un an - tv5monde",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFRaMkwxRVNqY281Szl6akowVUFEb1hRUWlGUU5LVUlqYjlXUG5IT25pek53MTlld3djNVkzZGNPSTg1ei1yT3dDNElUaFRiNHRpVWxhVEc4N2ZQZWt6a3RSM1dDQnRZUS1HR0NBcWdKTTMwMUtYazNpOUlfaUVjYW4tMEFUREtVc0N5XzJMZ3lYU3NET3ZLYWtkeS1LRU9fQ24xM3lnYlM?oc=5",
-   "date": "Tue, 01 Dec 2026 10:12:00 GMT",
-   "vu_le": "2026-12-01T12:50:36.952946+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Amazon Won November Among the Magnificent 7 Stocks. Nvidia Lost 25% - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0RGcUFCMmgzeno1ekxPeDJmcE5MLThYRmZLLWRkMjFxd0hmNXRiWnpnQ2p3cGZ1YnFscmZBdC1ncFQ5eUw2VEV4OVVQYkdLZldYYk1CWVd1OVdWRTRlU3pscHFaMElzMkp2MzF2bElzWEdLbHgxbEpoVDNLQnlndDFJYjZUM1VtYWNFSXo2WlFWVXJadGc4VXJueFlTTWhJRUFrdWhOMkJ0SnFLUUE?oc=5",
-   "date": "Tue, 01 Dec 2026 12:38:00 GMT",
-   "vu_le": "2026-12-01T12:50:36.952946+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Strategy and Other Crypto Stocks Surge as Anthropic Bitcoin Fears Are Overblown - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMDV4Z0FLVVRVSXRmbzhYV1I1MnRIUk1LbTNEc1lMQWNLZ2d5ZWxqUmxreFQwcmJNbVhLakY0aE5wN1Q3NU9ZQ2pONWNvUmdJeXVGcHdhX05oTnF2dUxXUWxmX1BqNWNuUFVnd1NYSU10MXVLS29RR2lScEc2eThZbWFPczkxRk8xYmc?oc=5",
-   "date": "Tue, 01 Dec 2026 11:11:00 GMT",
-   "vu_le": "2026-12-01T12:50:36.952946+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Zone euro-L'inflation décélère plus que prévu en novembre, mais reste proche du double de l’objectif de la BCE - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPY3FMcG9ZTDRpa1NUMW92b1ZrN2U4TFBWZmItbVE4TlRPZjByUEVSTGw0MTJMaE5WMWlRSVhFMEFiR3N1MkVsRkNBSUhpd2t2SzBhSXpGRHpRMDF6cGZmaDBwQ2NYNmNqZUJLcVFGSjMwRmhRZXNrT3RGRnZMSnAwYlJDeC02ajZlX1g4UGFoY3V4aDFGWjJZUk4tNEkwam9kX2RUSTFqVmxxRTR0VFpCaklVRHdXS1BPbkQ3bHl3T0tvZXRvRFBPS0pwSUY5dFRPQXRzdHotdENfbzJYZ2J1WWxtUF9lVkozNi1tdGFKS2x4QXJBV2JMMHVqTFpBNm5BQTVPZzhTR3NZbnFQTl9EejVUTUhqODN1Vi05NzVBZVcyVXFEY1lHWjd2WEJiUdIBrgJBVV95cUxPY3FMcG9ZTDRpa1NUMW92b1ZrN2U4TFBWZmItbVE4TlRPZjByUEVSTGw0MTJMaE5WMWlRSVhFMEFiR3N1MkVsRkNBSUhpd2t2SzBhSXpGRHpRMDF6cGZmaDBwQ2NYNmNqZUJLcVFGSjMwRmhRZXNrT3RGRnZMSnAwYlJDeC02ajZlX1g4UGFoY3V4aDFGWjJZUk4tNEkwam9kX2RUSTFqVmxxRTR0VFpCaklVRHdXS1BPbkQ3bHl3T0tvZXRvRFBPS0pwSUY5dFRPQXRzdHotdENfbzJYZ2J1WWxtUF9lVkozNi1tdGFKS2x4QXJBV2JMMHVqTFpBNm5BQTVPZzhTR3NZbnFQTl9EejVUTUhqODN1Vi05NzVBZVcyVXFEY1lHWjd2WEJiUQ?oc=5",
-   "date": "Tue, 01 Dec 2026 11:01:00 GMT",
-   "vu_le": "2026-12-01T12:40:38.339342+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "PRÉCIEUX-L'or regagne le terrain perdu alors que la remontée du dollar marque une pause dans l'attente des chi - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPdHltZnJBaU5WSFJpZnhHZkFiWTVOTXdlTkZ0LWQ2dWNJeGY0T2dmUi1yb1Y5amtLTktnTkRfbFBqUlo4X0UyMzlISEtyNk1MRmtlMGFjQVVTUUdFQkZDcnZZV1JpczlReUh1YUhaclVnZXNubW16dkpjR21UcnRKS2k0SFBaTHlLUHpTYTVlN2tqVWFxbThzSWcySVdsZWpVUko0Z0l6RGRhMEpBdWR6aHhiTk5wam5ORmw5UHFRTkFpb1E4TF95MTJkWFVCZUNRVVZ3djhLblR4U3BFSXZnbC1CbmxxbTJHWjk1WEc0WmVFaFBvUnRrQzdOOEVNdWlJOHAzR1FhZVVNT2FmTmRYSkg4c0tqSWVkOVFoc190OUdjTzJxVnMteWZXX245V2ZPbGZvQmN2ZXZZbktzdDVGZ0kzMHdHTjDSAccCQVVfeXFMT3R5bWZyQWlOVkhSaWZ4R2ZBYlk1Tk13ZU5GdC1kNnVjSXhmNE9nZlItcm9WOWprS05LZ05EX2xQalJaOF9FMjM5SEhLcjZNTEZrZTBhY0FVU1FHRUJGQ3J2WVdSaXM5UXlIdWFIWnJVZ2Vzbm1tenZKY0dtVHJ0SktpNEhQWkx5S1B6U2E1ZTdralVhcW04c0lnMklXbGVqVVJKNGdJekRkYTBKQXVkemh4Yk5OcGpuTkZsOVBxUU5BaW9ROExfeTEyZFhVQmVDUVVWd3Y4S25UeFNwRUl2Z2wtQm5scW0yR1o5NVhHNFplRWhQb1J0a0M3TjhFTXVpSThwM0dRYWVVTU9hZk5kWEpIOHNLakllZDlRaHNfdDlHY08ycVZzLXlmV19uOVdmT2xmb0JjdmV2WW5Lc3Q1RmdJMzB3R04w?oc=5",
-   "date": "Tue, 01 Dec 2026 11:46:45 GMT",
-   "vu_le": "2026-12-01T12:40:38.339342+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Malaysia Seeks US Help to Identify Nvidia AI Chip Importers - Unite.AI",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEpsdUxQUUxCQ3JlLUtRZGJFamw0aE5wR0lmdGJzWHQyZnp6TmZPZTZUWXlHYTBSYVc5Sk12T0hMUTZmY09lRm5FNE44Z0pjVExJSUg2eUJXV2ttOXFQbHpGMjgwdTlfb3FuRXlmOGZncWlYc1hKaVFKQTBVREotTkw4RDVlbmRk?oc=5",
-   "date": "Tue, 01 Dec 2026 11:10:02 GMT",
-   "vu_le": "2026-12-01T12:40:38.339342+00:00"
   }
  ],
  "erreurs": []
