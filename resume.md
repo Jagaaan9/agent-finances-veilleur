@@ -11,16 +11,16 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22800.9 HKD, jour -0.44 %, mois -0.91 %
 - SSE Composite Index (SSE:000001) : 3653.2225 , jour -0.58 %, mois 1.32 %
 - VOLATILITY S&P 500 (TVC:VIX) : 19.25 USD, jour -12.3 %, mois 4.45 %
-- Gold (TVC:GOLD) : 3609.383 USD, jour 0.07 %, mois -6.84 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08573 USD, jour 0.0 %, mois -2.69 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 55063.34 EUR, jour 0.63 %, mois -20.68 %
+- Gold (TVC:GOLD) : 3605.258 USD, jour -0.04 %, mois -6.94 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08603 USD, jour 0.03 %, mois -2.66 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54996.21 EUR, jour 0.51 %, mois -20.78 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.066 , jour 2.18 %, mois 2.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
-- American Bitcoin Corp. Class A (NASDAQ:ABTC, secteur Technology Services) jour 44.67 %, mois -17.77 %, prix 5.83 USD, capi 424554063.97270477, PER None, volume x7.19 la normale
-- Evolution Metals & Technologies Corp. (NASDAQ:EMAT, secteur Non-Energy Minerals) jour 43.54 %, mois -29.52 %, prix 1.17 USD, capi 735707138.7559808, PER None, volume x2.74 la normale
+- American Bitcoin Corp. Class A (NASDAQ:ABTC, secteur Technology Services) jour 44.67 %, mois -17.77 %, prix 5.83 USD, capi 424554063.97270477, PER None, volume x7.2 la normale
+- Evolution Metals & Technologies Corp. (NASDAQ:EMAT, secteur Non-Energy Minerals) jour 43.54 %, mois -29.52 %, prix 1.17 USD, capi 735707138.7559808, PER None, volume x2.75 la normale
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour 36.71 %, mois 281.35 %, prix 265 USD, capi 867609711.5404457, PER None, volume x1.72 la normale
-- Bright Minds Biosciences Inc. (NASDAQ:DRUG, secteur Health Technology) jour 32.01 %, mois -44.62 %, prix 31.51 USD, capi 310816554.0971931, PER None, volume x5.15 la normale
+- Bright Minds Biosciences Inc. (NASDAQ:DRUG, secteur Health Technology) jour 32.01 %, mois -44.62 %, prix 31.51 USD, capi 310816554.0971931, PER None, volume x5.16 la normale
 - Agencia Comercial Spirits Ltd. Class A (NASDAQ:AGCC, secteur Distribution Services) jour 28.91 %, mois -19.29 %, prix 12.13 USD, capi 694885221.7970246, PER None, volume x4.12 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 27.59 %, mois 48.99 %, prix 2.22 USD, capi 512664094.75862074, PER None, volume x3.13 la normale
 - FuelCell Energy, Inc. (NASDAQ:FCEL, secteur Electronic Technology) jour 23.98 %, mois -7.12 %, prix 10.365 USD, capi 828725177.6142346, PER None, volume x2.5 la normale
@@ -289,13 +289,13 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 1.31 %, mois 4.3 %, prix 43.4 USD, capi 3589059437775, PER 2.3, volume x1.34 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 1.47 %, mois 4.77 %, prix 43.53 USD, capi 3589059437775, PER 2.3, volume x1.41 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.55 %, mois 3.86 %, prix 51.89 USD, capi 1619301945568, PER 1.8, volume x0.7 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 5.96 %, mois -17.24 %, prix 731.58 USD, capi 937105964162.3708, PER 9.9, volume x0.92 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 5.96 %, mois -17.24 %, prix 731.58 USD, capi 937105964162.3708, PER 9.9, volume x0.93 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.56 %, mois -6.13 %, prix 324.11 USD, capi 860709627140.2465, PER 13.6, volume x0.73 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 5.12 %, mois -10.99 %, prix 133.98 USD, capi 655095844845.8254, PER 7.5, volume x0.89 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.78 %, mois -8.58 %, prix 44.66 USD, capi 413153473029.355, PER 12.0, volume x0.75 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -1.43 %, mois -14.01 %, prix 36.53 USD, capi 343461073686, PER 5.7, volume x0.22 la normale
 - Bank of America Corp (NYSE:BAC, secteur Finance) jour 0.12 %, mois -4.57 %, prix 48.7 USD, capi 336040173321.86676, PER 11.6, volume x1.14 la normale
-- Bank of America Corp Deposit Shs Repr 1/1000th Perp Pfd Shs Series E (NYSE:BAC/PE, secteur Finance) jour -0.35 %, mois -2.55 %, prix 17.22 USD, capi 335626160788, PER 4.1, volume x1.79 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -QQ- (NYSE:BAC/PQ, secteur Finance) jour 0.58 %, mois 2.38 %, prix 15.49 USD, capi 335626160788, PER 3.7, volume x6.13 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -0.82 %, mois 37.91 %, prix 4.62 EUR, capi 1664125225, PER 130.5, volume x0.22 la normale
@@ -310,6 +310,16 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -4.97 %, mois 9.76 %, prix 26.76 EUR, capi 6028879967, PER 17.5, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Here Is Why HSBC Projected a Nearly 20% Decline in Anthropic’s Stock Price in 2027 - Coinpedia
+- [Anthropic] Is Anthropic Stock a Buy Right Now? - The Globe and Mail
+- [Marchés mondiaux] Nvidia’s Rally Ripples Across Markets - WSJ
+- [Marchés mondiaux] Asian Stocks to Climb on AI Rally, Treasuries Fall: Markets Wrap - Bloomberg.com
+- [Chine et Asie] Why is Big Short trader buying Chinese tech while staying bearish on Nvidia? - South China Morning Post
+- [Intelligence artificielle] NetApp Sales Lifted by Surging AI Demand, But the Chip Cost Squeeze Is Looming - Barron's
+- [Rachats et fusions] Tempus AI completes $1.5 billion Personalis deal, taking ownership of cancer-test partner - Superpower Daily
+- [Petites valeurs en croissance] TXO Partners Insiders Added US$40.8m Of Stock To Their Holdings - Simply Wall St
+- [Défense, énergie, matières premières] Top Applied Aerospace & Defense (AADX) Competitors 2026 - MarketBeat
+- [Crypto] Watch World Liberty Under Pressure, White House Reviews Prediction Market Rules, DATs Face Unclear Future - Bloomberg.com
 - [Marchés mondiaux] Asian Markets Rally as Chip Stocks, AI Plays Find Bottom - RealMoney Pro
 - [Anthropic] Nasdaq 100 Forecast: Anthropic IPO fails to calm AI worries - StoneX
 - [Marchés mondiaux] Nasdaq Index and S&P500: Stock Market Rally Tests Key Resistance Levels - FXEmpire
@@ -450,13 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Why Anthropic stock could rise again in December - Finimize
 - [Anthropic (FR)] Anthropic se remet de son fléchissement post-introduction en bourse et dépasse son cours d'ouverture initial - Boursorama
 - [Bourse de Paris et Europe] CAC 40 : La Bourse de Paris portée par le rebond de la tech américaine - Zonebourse
-- [Intelligence artificielle] Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off - Inquirer.com
-- [Intelligence artificielle] Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang - The New York Times
-- [Intelligence artificielle] Nvidia CFO says 'everything is intact' as CEO Huang denies sharing secrets - Reuters
-- [Petites valeurs en croissance] Harbor Small Cap Value Fund Q3 2026 Commentary (MUTF:HASCX) - Seeking Alpha
-- [Anthropic (FR)] Anthropic se remet de son fléchissement post-introduction en bourse et retrouve brièvement son cours d'ouvertu - Boursorama
-- [Intelligence artificielle] The 10 Hottest AI Chips Of 2026 - CRN
-- [Intelligence artificielle] The China syndrome threatens America’s AI lead even with chip controls - Fortune
-- [Petites valeurs en croissance] Broadcom (AVGO) Rebounds On AI Optimism, Is The Discount To Fair Value Justified? - Yahoo Finance
-- [Crypto] XRP price at Dec 1, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Is Anthropic Stock a Buy Right Now? - The Motley Fool
