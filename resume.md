@@ -12,17 +12,17 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3653.2225 , jour -0.58 %, mois 1.32 %
 - VOLATILITY S&P 500 (TVC:VIX) : 19.25 USD, jour -12.3 %, mois 4.45 %
 - Gold (TVC:GOLD) : 3606.85 USD, jour -0.54 %, mois -10.31 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08542 USD, jour -0.03 %, mois -2.72 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 55577.88 EUR, jour 1.57 %, mois -19.94 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.068 , jour 2.22 %, mois 2.74 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08559 USD, jour -0.01 %, mois -2.7 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 55458.19 EUR, jour 1.35 %, mois -20.11 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.066 , jour 2.18 %, mois 2.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
-- American Bitcoin Corp. Class A (NASDAQ:ABTC, secteur Technology Services) jour 44.67 %, mois -17.77 %, prix 5.83 USD, capi 424554063.97270477, PER None, volume x7.16 la normale
+- American Bitcoin Corp. Class A (NASDAQ:ABTC, secteur Technology Services) jour 44.67 %, mois -17.77 %, prix 5.83 USD, capi 424554063.97270477, PER None, volume x7.17 la normale
 - Evolution Metals & Technologies Corp. (NASDAQ:EMAT, secteur Non-Energy Minerals) jour 43.54 %, mois -29.52 %, prix 1.17 USD, capi 735707138.7559808, PER None, volume x2.73 la normale
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour 36.71 %, mois 281.35 %, prix 265 USD, capi 867609711.5404457, PER None, volume x1.72 la normale
 - Bright Minds Biosciences Inc. (NASDAQ:DRUG, secteur Health Technology) jour 32.01 %, mois -44.62 %, prix 31.51 USD, capi 310816554.0971931, PER None, volume x5.15 la normale
 - Agencia Comercial Spirits Ltd. Class A (NASDAQ:AGCC, secteur Distribution Services) jour 28.91 %, mois -19.29 %, prix 12.13 USD, capi 694885221.7970246, PER None, volume x4.12 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 27.59 %, mois 48.99 %, prix 2.22 USD, capi 512664094.75862074, PER None, volume x3.09 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 27.59 %, mois 48.99 %, prix 2.22 USD, capi 512664094.75862074, PER None, volume x3.1 la normale
 - FuelCell Energy, Inc. (NASDAQ:FCEL, secteur Electronic Technology) jour 23.98 %, mois -7.12 %, prix 10.365 USD, capi 828725177.6142346, PER None, volume x2.49 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour 23.65 %, mois 112.0 %, prix 1.83 USD, capi 375906985.6824324, PER None, volume x0.08 la normale
 - Palisade Bio, Inc. (NASDAQ:PALI, secteur Health Technology) jour 23.41 %, mois 2.54 %, prix 1.21 USD, capi 216926154.16624168, PER None, volume x1.19 la normale
@@ -38,7 +38,7 @@ POSITIONS ET INDICES :
 - Yarrow Bioscience, Inc. (NASDAQ:YARW, secteur Health Technology) jour -17.26 %, mois -21.24 %, prix 15.72 USD, capi 239493325.47157893, PER None, volume x2.42 la normale
 - Sivers Semiconductors AB (OTC:SIVEF, secteur Electronic Technology) jour -16.77 %, mois -40.0 %, prix 1.29 USD, capi 407598047.6799363, PER None, volume x2.01 la normale
 - Designer Brands Inc. Class A (NYSE:DBI, secteur Retail Trade) jour -16.72 %, mois -26.76 %, prix 4.98 USD, capi 254595938.55852842, PER 17.5, volume x4.96 la normale
-- Antelope Enterprise Holdings Limited Class A (NASDAQ:AEHL, secteur Producer Manufacturing) jour -14.46 %, mois 47.09 %, prix 11.12 USD, capi 211445211.55076924, PER None, volume x0.4 la normale
+- Antelope Enterprise Holdings Limited Class A (NASDAQ:AEHL, secteur Producer Manufacturing) jour -14.46 %, mois 47.09 %, prix 11.12 USD, capi 211445211.55076924, PER None, volume x0.41 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
 - ENEOS Holdings, Inc. (OTC:JXHGF, secteur Energy Minerals) jour 5.48 %, mois -12.34 %, prix 7.32 USD, capi 19469602324.220623, PER 4.4, volume x386.67 la normale
@@ -289,7 +289,7 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 1.47 %, mois 4.77 %, prix 43.53 USD, capi 3589059437775, PER 2.3, volume x1.41 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 1.31 %, mois 4.3 %, prix 43.4 USD, capi 3589059437775, PER 2.3, volume x1.34 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.55 %, mois 3.86 %, prix 51.89 USD, capi 1619301945568, PER 1.8, volume x0.7 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 5.96 %, mois -17.24 %, prix 731.58 USD, capi 937105964162.3708, PER 9.9, volume x0.91 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 5.96 %, mois -17.24 %, prix 731.58 USD, capi 937105964162.3708, PER 9.9, volume x0.92 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.56 %, mois -6.13 %, prix 324.11 USD, capi 860709627140.2465, PER 13.6, volume x0.7 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 5.12 %, mois -10.99 %, prix 133.98 USD, capi 655095844845.8254, PER 7.5, volume x0.88 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.78 %, mois -8.58 %, prix 44.66 USD, capi 413153473029.355, PER 12.0, volume x0.75 la normale
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -4.97 %, mois 9.76 %, prix 26.76 EUR, capi 6028879967, PER 17.5, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Macron estime que la responsabilité juridique liée à l’IA doit d’abord incomber aux entreprises, et non aux dirigeants - Zonebourse
+- [Rachats et fusions] Blackstone's Safe Harbor completes $1.5 billion MarineMax takeover - MLQ.ai
+- [Résultats d'entreprises] Mike Wilson: Slower Earnings Growth "Is Not a Contraction" - 24/7 Wall St.
+- [Crypto] XRP price at Dec 1, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 1, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Amazon AWS CEO on AI chips: 'We can't keep them on the shelf' - Yahoo Finance
 - [Intelligence artificielle] More Nvidia Chips Found At Chinese Companies Tied To Alice Huang, Report Says - Forbes
 - [Intelligence artificielle] Amazon shifts AI strategy with new open-weights Ergo model and faster Trainium3SR system - GeekWire
@@ -455,8 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Stock Market Today: S&P 500 & Nasdaq Rally as Nvidia Gains Over 3% - Coinpaper
 - [Bourse de Paris et Europe] L'Europe clôt dans le vert, les rendements obligataires se tendent - Boursorama
 - [Banques centrales et taux] Les traders obligataires scrutent l’emploi pour anticiper la trajectoire des taux de la Fed - Zonebourse
-- [Résultats d'entreprises] Jim Cramer’s Trust Is Taking DuPont Profits for the Third Time This Month - 24/7 Wall St.
-- [Défense, énergie, matières premières] DroneShield Limited (DRO.AX) stock price, news, quote and history - Yahoo Finance Australia
-- [Crypto] Binance resolves unexpected withdrawal disruption - Yahoo Finance
-- [Crypto] Claude AI Predicts When Bitcoin Could Get Back to $100,000 - 24/7 Wall St.
-- [Anthropic] Anthropic’s stock keeps rising — and this analyst says it’s time to ‘own the leader’ - MarketWatch
