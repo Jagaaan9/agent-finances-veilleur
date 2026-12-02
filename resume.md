@@ -12,15 +12,15 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3667.7551 , jour 0.4 %, mois 1.48 %
 - VOLATILITY S&P 500 (TVC:VIX) : 18.37 USD, jour -4.57 %, mois -3.57 %
 - Gold (TVC:GOLD) : 3660.5 USD, jour 1.49 %, mois -5.52 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08369 USD, jour -0.01 %, mois -3.12 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54641.38 EUR, jour -0.52 %, mois -22.11 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08386 USD, jour 0.0 %, mois -3.11 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54748.14 EUR, jour -0.33 %, mois -21.96 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.068 , jour 0.04 %, mois 2.38 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour 51.88 %, mois 18.54 %, prix 2.43 USD, capi 378677699.83125, PER None, volume x2.43 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 35.59 %, mois 102.01 %, prix 3.01 USD, capi 695098619.3603601, PER None, volume x3.85 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 26.78 %, mois 5.42 %, prix 12.83 USD, capi 5673687397.304348, PER None, volume x5.83 la normale
-- Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 26.32 %, mois 41.18 %, prix 1.44 USD, capi 331751398.6909091, PER None, volume x2.96 la normale
+- Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 26.32 %, mois 41.18 %, prix 1.44 USD, capi 331751398.6909091, PER None, volume x2.97 la normale
 - Crescent Biopharma, Inc. (NASDAQ:CBIO, secteur Health Technology) jour 23.45 %, mois 92.58 %, prix 26.48 USD, capi 1029951366.0083917, PER None, volume x1.0 la normale
 - SL Science Holding Ltd (NASDAQ:SLBT, secteur Health Technology) jour 22.22 %, mois -54.17 %, prix 0.55 USD, capi 308417873.5, PER None, volume x1.16 la normale
 - AN2 Therapeutics, Inc. (NASDAQ:ANTX, secteur Health Technology) jour 22.22 %, mois 38.11 %, prix 6.27 USD, capi 237906686.1111111, PER None, volume x3.22 la normale
@@ -161,8 +161,8 @@ POSITIONS ET INDICES :
 - Pan Asian Microvent Tech (Jiangsu) Corporation Class A (SSE:688386, secteur Process Industries) jour 20.01 %, mois 23.17 %, prix 61.66 CNY, capi 5117908626, PER 98.8, volume x1.77 la normale
 - Beijing Advanced Digital Technology Co., Ltd. Class A (SZSE:300541, secteur Technology Services) jour 20.0 %, mois 33.1 %, prix 11.34 CNY, capi 4048302860, PER 151.2, volume x2.72 la normale
 - NOVA Technology Corp., Ltd. Class A (SZSE:300921, secteur Communications) jour 20.0 %, mois 19.52 %, prix 14.94 CNY, capi 3193492581, PER 120.9, volume x1.48 la normale
-- Beijing Philisense Technology Co., Ltd. Class A (SZSE:300287, secteur Technology Services) jour 20 %, mois 43.64 %, prix 4.74 CNY, capi 5650963675, PER None, volume x2.43 la normale
 - Chengdu Zhimingda Electronics Co., Ltd. Class A (SSE:688636, secteur Electronic Technology) jour 20 %, mois 41.07 %, prix 27 CNY, capi 3901643028, PER 32.9, volume x2.04 la normale
+- Beijing Philisense Technology Co., Ltd. Class A (SZSE:300287, secteur Technology Services) jour 20 %, mois 43.64 %, prix 4.74 CNY, capi 5650963675, PER None, volume x2.43 la normale
 - Joyware Electronics Co., Ltd. Class A (SZSE:300270, secteur Electronic Technology) jour 20.0 %, mois 13.87 %, prix 9.36 CNY, capi 2378685137, PER None, volume x2.42 la normale
 - SHANGHAI ENFLAME TECHNOLOGY CO LTD (SSE:688801, secteur Electronic Technology) jour 20.0 %, mois 33.16 %, prix 472.69 CNY, capi 169519850306, PER None, volume x1.17 la normale
 - Guangzhou Fangbang Electronics Co. Ltd. Class A (SSE:688020, secteur Process Industries) jour 19.99 %, mois 19.07 %, prix 85.34 CNY, capi 5862279686, PER None, volume x1.66 la normale
@@ -293,12 +293,12 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.72 %, mois 2.71 %, prix 42.78 USD, capi 3647940874603, PER 2.2, volume x1.65 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.1 %, mois 3.41 %, prix 51.84 USD, capi 1656367440850, PER 1.8, volume x0.71 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -1.65 %, mois -19.2 %, prix 719.51 USD, capi 921645078553.933, PER 9.7, volume x0.8 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.31 %, mois -4.65 %, prix 325.1 USD, capi 863338648163.1263, PER 13.6, volume x0.7 la normale
-- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -1.94 %, mois -14.85 %, prix 131.38 USD, capi 665499250920.4099, PER 7.3, volume x0.7 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.31 %, mois -4.65 %, prix 325.1 USD, capi 863338648163.1263, PER 13.6, volume x0.72 la normale
+- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -1.94 %, mois -14.85 %, prix 131.38 USD, capi 665499250920.4099, PER 7.3, volume x0.75 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.61 %, mois -11.84 %, prix 43.94 USD, capi 402161626832.50366, PER 11.8, volume x0.67 la normale
 - China Construction Bank Corporation Unsponsored ADR Class H (OTC:CICHY, secteur Finance) jour 0.95 %, mois 2.42 %, prix 26.5 USD, capi 355668080402.4192, PER 6.6, volume x2.34 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -1.34 %, mois -11.03 %, prix 36.04 USD, capi 339698056885, PER 5.7, volume x0.8 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -QQ- (NYSE:BAC/PQ, secteur Finance) jour -0.13 %, mois 2.59 %, prix 15.47 USD, capi 336040182804, PER 3.7, volume x0.98 la normale
+- Bank of America Corp Deposit Shs Repr 1/1000th Perp Pfd Shs Series E (NYSE:BAC/PE, secteur Finance) jour 1.1 %, mois -2.03 %, prix 17.41 USD, capi 336040182804, PER 4.1, volume x1.9 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - 2CRSI SA (EURONEXT:AL2SI, secteur Electronic Technology) jour -5.61 %, mois 94.71 %, prix 19.86 EUR, capi 474661567, PER 26.2, volume x0.85 la normale
@@ -313,6 +313,14 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 1.78 %, mois 13.47 %, prix 11.46 EUR, capi 1421791772, PER 14.4, volume x1.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] FTSE 100 races to record high in boost to pensions and investments - fuelling hopes of Santa Rally this Christmas - This is Money
+- [Banques centrales et taux] Le chef économiste de la BCE se prononce en faveur d’une hausse des taux en décembre dans Die Zeit - Zonebourse Suisse
+- [Intelligence artificielle] China’s Homegrown AI Chips Finally Have Their Moment as US Cloud Compute Restrictions Tighten - Geopolitechs
+- [Résultats d'entreprises] Box stock jumps on earnings beat and solid guidance - Investing.com India
+- [Crypto] XRP price at Dec 2, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin spot volume jumps 33% despite November sell-off, recovery remains uncertain - www.tmgm.com
+- [Crypto] 'Our focus right now is with the regulators,' Ripple's Alderoty says as crypto recalibrates its Washington strategy - The Block
+- [Crypto] Bitcoin Price Slips Below $60K as Nvidia CEO Grilling Fuels Market Jitters - Cryptonews.net
 - [Marchés mondiaux] Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally? - The Globe and Mail
 - [Intelligence artificielle] Nvidia subpoenaed by Justice Department as part of investigation into alleged China AI chip smuggling: Sources - ABC7 Bay Area
 - [Résultats d'entreprises] What Makes MercadoLibre (MELI) A Latin American Wealth Creating Stock? - Yahoo Finance
@@ -445,12 +453,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Churchill Resources Inc. Stock Gains Put Critical Mineral Exploration on the Radar - kalkine.ca
 - [Défense, énergie, matières premières] Exosens (EXENS.PA) stock price, news, quote and history - Yahoo Finance UK
 - [Bourse de Paris et Europe] L'Europe finit dans le vert, la reprise de l'IA s'essouffle à New York - Boursorama
-- [Chine et Asie] Tech stocks pare gains as US lawmakers grill Nvidia’s Huang - Macau Business
-- [Intelligence artificielle] Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources - WBAL News Radio
-- [Rachats et fusions] IG's $1.3 Billion Underdog Deal Can Proceed as Court Rejects Bid to Block It - Finance Magnates
-- [Rachats et fusions] Stran to acquire Harte Hanks in $35.3M all-cash deal - Investing.com Canada
-- [Petites valeurs en croissance] This Growth Stock Exploded 156% After a Major Cancer Trial Breakthrough - Yahoo Finance
-- [Petites valeurs en croissance] Discovery Energy Metals Corp. Stock Gains Put Energy-Transition Mineral Exploration on the Radar - kalkine.ca
-- [Crypto] U.K.-Based Crypto Market Maker Wins New York License in 24/7 Trading Push - WSJ
-- [Anthropic (FR)] SpaceX et Anthropic d’abord, OpenAI ensuite : comment les introductions en bourse drainent le capital du Bitcoin - Benzinga France
-- [Anthropic (FR)] Pourquoi l’action
+- [Chine et Asie] Tech stocks pare
