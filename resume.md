@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22663.36 HKD, jour -0.6 %, mois -2.74 %
 - SSE Composite Index (SSE:000001) : 3667.7551 , jour 0.4 %, mois 1.48 %
 - VOLATILITY S&P 500 (TVC:VIX) : 18.37 USD, jour -4.57 %, mois -3.57 %
-- Gold (TVC:GOLD) : 3653.63 USD, jour -0.19 %, mois -7.42 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08402 USD, jour 0.02 %, mois -3.09 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54380.2 EUR, jour -1.0 %, mois -22.48 %
+- Gold (TVC:GOLD) : 3652.11 USD, jour -0.23 %, mois -7.46 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08427 USD, jour 0.04 %, mois -3.07 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54328.94 EUR, jour -1.09 %, mois -22.56 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.068 , jour 0.04 %, mois 2.38 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -31,7 +31,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : plus fortes baisses :
 - PT GoTo Gojek Tokopedia Tbk (OTC:GTOFF, secteur Technology Services) jour -47.99 %, mois -48.33 %, prix 0.00775 USD, capi 1486013958, PER 204.2, volume x0.98 la normale
 - Evolution Metals & Technologies Corp. (NASDAQ:EMAT, secteur Non-Energy Minerals) jour -25.63 %, mois -48.51 %, prix 0.8701 USD, capi 547127134.0511966, PER None, volume x1.99 la normale
-- MongoDB, Inc. Class A (NASDAQ:MDB, secteur Technology Services) jour -19.38 %, mois -22.95 %, prix 270.88 USD, capi 21821102212.80095, PER 183.9, volume x5.87 la normale
+- MongoDB, Inc. Class A (NASDAQ:MDB, secteur Technology Services) jour -19.38 %, mois -22.95 %, prix 270.88 USD, capi 21821102212.80095, PER 183.9, volume x5.88 la normale
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -20.0 %, prix 0.2 USD, capi 1520136539.083558, PER 27.1, volume x8.96 la normale
 - Macy's, Inc. (NYSE:M, secteur Retail Trade) jour -15.38 %, mois -14.34 %, prix 20.97 USD, capi 5476874203.253027, PER 7.7, volume x3.96 la normale
 - Deluxe Corporation (NYSE:DLX, secteur Commercial Services) jour -12.84 %, mois -1.5 %, prix 22.33 USD, capi 1025012146.5983605, PER 13.0, volume x2.22 la normale
@@ -161,8 +161,8 @@ POSITIONS ET INDICES :
 - Pan Asian Microvent Tech (Jiangsu) Corporation Class A (SSE:688386, secteur Process Industries) jour 20.01 %, mois 23.17 %, prix 61.66 CNY, capi 5117908626, PER 98.8, volume x1.77 la normale
 - Beijing Advanced Digital Technology Co., Ltd. Class A (SZSE:300541, secteur Technology Services) jour 20.0 %, mois 33.1 %, prix 11.34 CNY, capi 4048302860, PER 151.2, volume x2.72 la normale
 - NOVA Technology Corp., Ltd. Class A (SZSE:300921, secteur Communications) jour 20.0 %, mois 19.52 %, prix 14.94 CNY, capi 3193492581, PER 120.9, volume x1.48 la normale
-- Chengdu Zhimingda Electronics Co., Ltd. Class A (SSE:688636, secteur Electronic Technology) jour 20 %, mois 41.07 %, prix 27 CNY, capi 3901643028, PER 32.9, volume x2.04 la normale
 - Beijing Philisense Technology Co., Ltd. Class A (SZSE:300287, secteur Technology Services) jour 20 %, mois 43.64 %, prix 4.74 CNY, capi 5650963675, PER None, volume x2.43 la normale
+- Chengdu Zhimingda Electronics Co., Ltd. Class A (SSE:688636, secteur Electronic Technology) jour 20 %, mois 41.07 %, prix 27 CNY, capi 3901643028, PER 32.9, volume x2.04 la normale
 - Joyware Electronics Co., Ltd. Class A (SZSE:300270, secteur Electronic Technology) jour 20.0 %, mois 13.87 %, prix 9.36 CNY, capi 2378685137, PER None, volume x2.42 la normale
 - SHANGHAI ENFLAME TECHNOLOGY CO LTD (SSE:688801, secteur Electronic Technology) jour 20.0 %, mois 33.16 %, prix 472.69 CNY, capi 169519850306, PER None, volume x1.17 la normale
 - Guangzhou Fangbang Electronics Co. Ltd. Class A (SSE:688020, secteur Process Industries) jour 19.99 %, mois 19.07 %, prix 85.34 CNY, capi 5862279686, PER None, volume x1.66 la normale
@@ -241,8 +241,8 @@ POSITIONS ET INDICES :
 - HEG Advanced Materials Limited (BSE:HEGAM, secteur Electronic Technology) jour 13.49 %, mois 57.79 %, prix 377.2 INR, capi 109608672968, PER 19.6, volume x6.99 la normale
 
 ÉCRAN Inde : plus fortes baisses :
-- Shukra Medtech Limited (BSE:SHUKRAMED, secteur Health Technology) jour -20.0 %, mois 11.75 %, prix 83.98 INR, capi 46146328400, PER 83.1, volume x2.48 la normale
 - Shukra Medtech Limited (NSE:SHUKRAMED, secteur Health Technology) jour -20.0 %, mois 11.45 %, prix 83.98 INR, capi 46146328400, PER 83.1, volume x2.17 la normale
+- Shukra Medtech Limited (BSE:SHUKRAMED, secteur Health Technology) jour -20.0 %, mois 11.75 %, prix 83.98 INR, capi 46146328400, PER 83.1, volume x2.48 la normale
 - Pavna Industries Limited (NSE:PAVNAIND, secteur Producer Manufacturing) jour -10.52 %, mois -14.64 %, prix 11.31 INR, capi 1745520317, PER 30.4, volume x12.52 la normale
 - Anya Polytech & Fertilizers Limited (NSE:ANYA, secteur Process Industries) jour -8.61 %, mois -16.36 %, prix 13.8 INR, capi 1812000000, PER 23.6, volume x9.71 la normale
 - Asgard Alcobev Ltd (BSE:ASGARD, secteur Producer Manufacturing) jour -8.06 %, mois 20.72 %, prix 36.64 INR, capi 12414585508, PER 275.5, volume x0.7 la normale
@@ -298,7 +298,7 @@ POSITIONS ET INDICES :
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.61 %, mois -11.84 %, prix 43.94 USD, capi 402161626832.50366, PER 11.8, volume x0.67 la normale
 - China Construction Bank Corporation Unsponsored ADR Class H (OTC:CICHY, secteur Finance) jour 0.95 %, mois 2.42 %, prix 26.5 USD, capi 355668080402.4192, PER 6.6, volume x2.34 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -1.34 %, mois -11.03 %, prix 36.04 USD, capi 339698056885, PER 5.7, volume x0.8 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -QQ- (NYSE:BAC/PQ, secteur Finance) jour -0.13 %, mois 2.59 %, prix 15.47 USD, capi 336040182804, PER 3.7, volume x0.98 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Registered Shs Ser -SS- (NYSE:BAC/PS, secteur Finance) jour 0.58 %, mois 2.6 %, prix 17.36 USD, capi 336040182804, PER 4.1, volume x1.62 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - 2CRSI SA (EURONEXT:AL2SI, secteur Electronic Technology) jour -5.61 %, mois 94.71 %, prix 19.86 EUR, capi 474661567, PER 26.2, volume x0.85 la normale
@@ -313,6 +313,9 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 1.78 %, mois 13.47 %, prix 11.46 EUR, capi 1421791772, PER 14.4, volume x1.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street ends mixed as dollar rally heightens intervention risk for yen - Traders Union
+- [Intelligence artificielle] Keeping AI running when chips fail - Inside UCR
+- [Résultats d'entreprises] Salesforce Plunges 10% on Weak Q4 Outlook Despite Q3 Beat - The Tech Buzz
 - [Anthropic (FR)] Le fonds spéculatif D1 de Dan Sundheim résiste à la vague de ventes provoquée par l'IA et affiche une hausse d - Boursorama
 - [Anthropic (FR)] EXCLUSIF : les IPO d’Anthropic et de SpaceX coïncident avec des sorties record des ETF Bitcoin — un analyste explique pourquoi - Yahoo Finance France
 - [Marchés mondiaux] Fear Is Draining Out of the Stock Market at a Pace Rarely Seen in 36 Years - 24/7 Wall St.
@@ -445,6 +448,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 2, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Crypto] New York Grants Crypto Market Maker B2C2 a BitLicense - The Defiant
 - [Marchés mondiaux] Dow Gains as Nasdaq Falls on December 2 Tech Selloff - cwibc.co.id
-- [Banques centrales et taux] Le dollar australien conserve ses gains malgré des anticipations divergentes sur les taux de la Fed et de la RBA - www.tmgm.com
-- [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Index Jumps 2.11% to 22,694.77 as Tech and Chip Stocks Rebound - BBN Times
-- [Intelligence artificielle] Nvidia subpoenaed by Justice Depar
+- [Banques centrales et taux] Le dollar australien con
