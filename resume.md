@@ -11,20 +11,20 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22663.36 HKD, jour -0.6 %, mois -2.74 %
 - SSE Composite Index (SSE:000001) : 3667.7551 , jour 0.4 %, mois 1.48 %
 - VOLATILITY S&P 500 (TVC:VIX) : 18.37 USD, jour -4.57 %, mois -3.57 %
-- Gold (TVC:GOLD) : 3658.33 USD, jour -0.06 %, mois -7.3 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08377 USD, jour -0.0 %, mois -3.12 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54511.63 EUR, jour -0.76 %, mois -22.3 %
+- Gold (TVC:GOLD) : 3656.35 USD, jour -0.11 %, mois -7.35 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08382 USD, jour 0.0 %, mois -3.11 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54381.32 EUR, jour -0.99 %, mois -22.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.068 , jour 0.04 %, mois 2.38 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour 51.88 %, mois 18.54 %, prix 2.43 USD, capi 378677699.83125, PER None, volume x2.44 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 35.59 %, mois 102.01 %, prix 3.01 USD, capi 695098619.3603601, PER None, volume x3.86 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 35.59 %, mois 102.01 %, prix 3.01 USD, capi 695098619.3603601, PER None, volume x3.87 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 26.78 %, mois 5.42 %, prix 12.83 USD, capi 5673687397.304348, PER None, volume x5.88 la normale
-- Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 26.32 %, mois 41.18 %, prix 1.44 USD, capi 331751398.6909091, PER None, volume x2.97 la normale
+- Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 26.32 %, mois 41.18 %, prix 1.44 USD, capi 331751398.6909091, PER None, volume x2.99 la normale
 - Crescent Biopharma, Inc. (NASDAQ:CBIO, secteur Health Technology) jour 23.45 %, mois 92.58 %, prix 26.48 USD, capi 1029951366.0083917, PER None, volume x1.02 la normale
 - SL Science Holding Ltd (NASDAQ:SLBT, secteur Health Technology) jour 22.22 %, mois -54.17 %, prix 0.55 USD, capi 308417873.5, PER None, volume x1.17 la normale
 - AN2 Therapeutics, Inc. (NASDAQ:ANTX, secteur Health Technology) jour 22.22 %, mois 38.11 %, prix 6.27 USD, capi 237906686.1111111, PER None, volume x3.22 la normale
-- Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 20.03 %, mois 16.81 %, prix 18.725 USD, capi 325860145.2548078, PER None, volume x2.63 la normale
+- Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 20.03 %, mois 16.81 %, prix 18.725 USD, capi 325860145.2548078, PER None, volume x2.64 la normale
 - First Phosphate Corp. (OTC:FRSPF, secteur Non-Energy Minerals) jour 19.57 %, mois 4.45 %, prix 1.17 USD, capi 222790998.7394366, PER None, volume x0.63 la normale
 - Lineage Cell Therapeutics, Inc. (AMEX:LCTX, secteur Health Technology) jour 19.54 %, mois -6.38 %, prix 0.9456 USD, capi 239194036.4055626, PER None, volume x1.71 la normale
 
@@ -161,8 +161,8 @@ POSITIONS ET INDICES :
 - Pan Asian Microvent Tech (Jiangsu) Corporation Class A (SSE:688386, secteur Process Industries) jour 20.01 %, mois 23.17 %, prix 61.66 CNY, capi 5117908626, PER 98.8, volume x1.77 la normale
 - Beijing Advanced Digital Technology Co., Ltd. Class A (SZSE:300541, secteur Technology Services) jour 20.0 %, mois 33.1 %, prix 11.34 CNY, capi 4048302860, PER 151.2, volume x2.72 la normale
 - NOVA Technology Corp., Ltd. Class A (SZSE:300921, secteur Communications) jour 20.0 %, mois 19.52 %, prix 14.94 CNY, capi 3193492581, PER 120.9, volume x1.48 la normale
-- Chengdu Zhimingda Electronics Co., Ltd. Class A (SSE:688636, secteur Electronic Technology) jour 20 %, mois 41.07 %, prix 27 CNY, capi 3901643028, PER 32.9, volume x2.04 la normale
 - Beijing Philisense Technology Co., Ltd. Class A (SZSE:300287, secteur Technology Services) jour 20 %, mois 43.64 %, prix 4.74 CNY, capi 5650963675, PER None, volume x2.43 la normale
+- Chengdu Zhimingda Electronics Co., Ltd. Class A (SSE:688636, secteur Electronic Technology) jour 20 %, mois 41.07 %, prix 27 CNY, capi 3901643028, PER 32.9, volume x2.04 la normale
 - Joyware Electronics Co., Ltd. Class A (SZSE:300270, secteur Electronic Technology) jour 20.0 %, mois 13.87 %, prix 9.36 CNY, capi 2378685137, PER None, volume x2.42 la normale
 - SHANGHAI ENFLAME TECHNOLOGY CO LTD (SSE:688801, secteur Electronic Technology) jour 20.0 %, mois 33.16 %, prix 472.69 CNY, capi 169519850306, PER None, volume x1.17 la normale
 - Guangzhou Fangbang Electronics Co. Ltd. Class A (SSE:688020, secteur Process Industries) jour 19.99 %, mois 19.07 %, prix 85.34 CNY, capi 5862279686, PER None, volume x1.66 la normale
@@ -269,7 +269,7 @@ POSITIONS ET INDICES :
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour -8.69 %, mois 254.0 %, prix 241.96 USD, capi 792176792.5616604, PER None, volume x0.72 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour 19.13 %, mois 214.76 %, prix 2.18 USD, capi 447801768.3169399, PER None, volume x0.06 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 1.16 %, mois 130.75 %, prix 11.33 USD, capi 317298914.9883929, PER None, volume x2.82 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 35.59 %, mois 102.01 %, prix 3.01 USD, capi 695098619.3603601, PER None, volume x3.86 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 35.59 %, mois 102.01 %, prix 3.01 USD, capi 695098619.3603601, PER None, volume x3.87 la normale
 - Crescent Biopharma, Inc. (NASDAQ:CBIO, secteur Health Technology) jour 23.45 %, mois 92.58 %, prix 26.48 USD, capi 1029951366.0083917, PER None, volume x1.02 la normale
 - Oatly Group AB Sponsored ADR (NASDAQ:OTLY, secteur Consumer Non-Durables) jour 0.27 %, mois 91.87 %, prix 14.87 USD, capi 473263500, PER None, volume x0.19 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 10.0 %, mois 89.45 %, prix 1.43 USD, capi 374491840.79999995, PER None, volume x0.72 la normale
@@ -289,8 +289,8 @@ POSITIONS ET INDICES :
 - Imperial Brands PLC (LSE:IMB, secteur Consumer Non-Durables) jour 0.7 %, mois 20.36 %, prix 3600 GBX, capi 26688775848, PER 14.9, volume x0.88 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.77 %, mois 1.62 %, prix 42.63 USD, capi 3647940874603, PER 2.2, volume x2.74 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.72 %, mois 2.71 %, prix 42.78 USD, capi 3647940874603, PER 2.2, volume x1.65 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.77 %, mois 1.62 %, prix 42.63 USD, capi 3647940874603, PER 2.2, volume x2.74 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.1 %, mois 3.41 %, prix 51.84 USD, capi 1656367440850, PER 1.8, volume x0.71 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -1.65 %, mois -19.2 %, prix 719.51 USD, capi 921645078553.933, PER 9.7, volume x0.81 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.31 %, mois -4.65 %, prix 325.1 USD, capi 863338648163.1263, PER 13.6, volume x0.72 la normale
@@ -298,7 +298,7 @@ POSITIONS ET INDICES :
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.61 %, mois -11.84 %, prix 43.94 USD, capi 402161626832.50366, PER 11.8, volume x0.67 la normale
 - China Construction Bank Corporation Unsponsored ADR Class H (OTC:CICHY, secteur Finance) jour 0.95 %, mois 2.42 %, prix 26.5 USD, capi 355668080402.4192, PER 6.6, volume x2.34 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -1.34 %, mois -11.03 %, prix 36.04 USD, capi 339698056885, PER 5.7, volume x0.8 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour -0.46 %, mois 1.71 %, prix 21.44 USD, capi 336040182804, PER 5.1, volume x0.69 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -QQ- (NYSE:BAC/PQ, secteur Finance) jour -0.13 %, mois 2.59 %, prix 15.47 USD, capi 336040182804, PER 3.7, volume x0.98 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - 2CRSI SA (EURONEXT:AL2SI, secteur Electronic Technology) jour -5.61 %, mois 94.71 %, prix 19.86 EUR, capi 474661567, PER 26.2, volume x0.85 la normale
@@ -313,6 +313,15 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 1.78 %, mois 13.47 %, prix 11.46 EUR, capi 1421791772, PER 14.4, volume x1.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] SpaceX et Anthropic d’abord, OpenAI ensuite : comment les introductions en bourse drainent le capital du Bitcoin - Yahoo Finance France
+- [Anthropic (FR)] Le fonds spéculatif D1 de Dan Sundheim résiste à la vague de ventes provoquée par l'IA et affiche une hausse d - Boursorama
+- [Anthropic (FR)] Les États-Unis estiment que les récentes avancées de l’IA ne constituent pas une « menace immédiate et généralisée » pour la cryptographie - Zonebourse
+- [Anthropic (FR)] La NSA estime que les récentes découvertes des entreprises spécialisées dans l'IA constituent une « menace imp - Boursorama
+- [Résultats d'entreprises] Snowflake shares rise 10% after Q3 revenue beat and higher full-year forecast - PrimeXBT
+- [Petites valeurs en croissance] Manulife (TSX:MFC) Stock Looks Undervalued As Its 219% Run Continues - Simply Wall St
+- [Défense, énergie, matières premières] Redwire vs. Rocket Lab: Which Space Infrastructure Is a Better Buy for 2027? - The Globe and Mail
+- [Crypto] Coinbase swipes Peloton chief accounting officer - Banking Dive
+- [Crypto] Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Globe and Mail
 - [Anthropic (FR)] REUTERS NEXT-Anderson, directeur général de Bayer, affirme que l'IA ne va pas révolutionner la médecine du jou - Boursorama
 - [Intelligence artificielle] 3 AI Chip Stocks Just Flashed the Same Warning. Here's What Investors Should Do - The Globe and Mail
 - [Rachats et fusions] Telus selling Telus Health's retirement and benefits business to private equity firm - Yahoo! Finance Canada
@@ -439,15 +448,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Wall Street termine en hausse, le rebond de l'IA se confirme - Boursorama
 - [Anthropic (FR)] Les États-Unis affirment que les progrès en matière d'IA ne constituent pas une « menace immédiate et générali - Boursorama
 - [Petites valeurs en croissance] IMC Rare Earths (NYSE American:IMC) Surges 20% as Hatch Scoping Study Targets Q1 2027 - kalkine.ca
-- [Petites valeurs en croissance] Champion Bear Resources Ltd. Posts an Advance as Attention Turns to Mineral Exploration - kalkine.ca
-- [Crypto] Bitmine's Tom Lee Is Making the Case That "ETH Is Money." Is It the Key to Unlocking Ethereum's Value? - Nasdaq
-- [Crypto] FalconX explores raising fresh capital as it weighs U.S. IPO - CoinDesk
-- [Anthropic] Ripple CEO Brad Garlinghouse Predicts Crypto Could Rally After the Anthropic IPO. Here's Why He's Right. - The Globe and Mail
-- [Anthropic (FR)] Les marchés boursiers en ordre dispersé, Nvidia chute - agefi.com
-- [Intelligence artificielle] Nvidia's AI Chip Market Share Nears 80% as Annual Revenue Surges to $215.9 Billion - BigGo Finance
-- [Résultats d'entreprises] Domino’s Pizza: Still Growing Stores And Profit While U.S. Dining Hits Multi-Year Lows - Seeking Alpha
-- [Petites valeurs en croissance] Narmada Gelatines Ltd is Rated Buy by MarketsMOJO - MarketsMojo
-- [Défense, énergie, matières premières] FTSE 100 hits record high as investors shelter from tech stocks - City AM
-- [Crypto] CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak - The Block
-- [Chine et Asie] S&P 500 Opens Flat as Money Rotates From Tech Into Cyclicals - 24/7 Wall St.
-- [Intelligence artificielle] Nvidia CEO Jensen Huang Acknowledges AI 
+- [Petites valeurs en croissance] Champion Bear Resources Ltd. Posts an Advance as Attention Turn
