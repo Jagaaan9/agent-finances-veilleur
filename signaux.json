@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-02T22:20:38.338739+00:00",
+ "mis_a_jour": "2026-12-02T22:30:37.464049+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -8,7 +8,7 @@
    "devise": "USD",
    "jour_pct": 0.92,
    "mois_pct": 0.25,
-   "volume": 130265621,
+   "volume": 130305484,
    "volume_relatif": null,
    "capitalisation": 1494123303312.5461,
    "per": null,
@@ -52,7 +52,7 @@
    "devise": "",
    "jour_pct": -0.45,
    "mois_pct": -3.56,
-   "volume": 7473638012,
+   "volume": 7510471347,
    "volume_relatif": 0.86,
    "capitalisation": null,
    "per": null,
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08386,
+   "prix": 1.08385,
    "devise": "USD",
    "jour_pct": 0.0,
    "mois_pct": -3.11,
-   "volume": 500,
+   "volume": 691,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54748.14,
+   "prix": 54656.59,
    "devise": "EUR",
-   "jour_pct": -0.33,
-   "mois_pct": -21.96,
-   "volume": 157.56272135,
+   "jour_pct": -0.49,
+   "mois_pct": -22.09,
+   "volume": 157.68935455,
    "volume_relatif": 0.94,
    "capitalisation": null,
    "per": null,
@@ -209,7 +209,7 @@
     "devise": "USD",
     "jour_pct": 51.88,
     "mois_pct": 18.54,
-    "volume": 16883784,
+    "volume": 16892155,
     "volume_relatif": 2.43,
     "capitalisation": 378677699.83125,
     "per": null,
@@ -223,7 +223,7 @@
     "devise": "USD",
     "jour_pct": 35.59,
     "mois_pct": 102.01,
-    "volume": 91363064,
+    "volume": 91419792,
     "volume_relatif": 3.85,
     "capitalisation": 695098619.3603601,
     "per": null,
@@ -237,7 +237,7 @@
     "devise": "USD",
     "jour_pct": 26.78,
     "mois_pct": 5.42,
-    "volume": 196216,
+    "volume": 196254,
     "volume_relatif": 5.83,
     "capitalisation": 5673687397.304348,
     "per": null,
@@ -251,7 +251,7 @@
     "devise": "USD",
     "jour_pct": 26.32,
     "mois_pct": 41.18,
-    "volume": 3167136,
+    "volume": 3167463,
     "volume_relatif": 2.97,
     "capitalisation": 331751398.6909091,
     "per": null,
@@ -265,8 +265,8 @@
     "devise": "USD",
     "jour_pct": 23.45,
     "mois_pct": 92.58,
-    "volume": 762132,
-    "volume_relatif": 1.0,
+    "volume": 764667,
+    "volume_relatif": 1.01,
     "capitalisation": 1029951366.0083917,
     "per": null,
     "bourse": "NASDAQ",
@@ -279,8 +279,8 @@
     "devise": "USD",
     "jour_pct": 22.22,
     "mois_pct": -54.17,
-    "volume": 134233,
-    "volume_relatif": 1.16,
+    "volume": 134556,
+    "volume_relatif": 1.17,
     "capitalisation": 308417873.5,
     "per": null,
     "bourse": "NASDAQ",
@@ -307,8 +307,8 @@
     "devise": "USD",
     "jour_pct": 20.03,
     "mois_pct": 16.81,
-    "volume": 1684015,
-    "volume_relatif": 2.61,
+    "volume": 1687209,
+    "volume_relatif": 2.62,
     "capitalisation": 325860145.2548078,
     "per": null,
     "bourse": "NASDAQ",
@@ -321,8 +321,8 @@
     "devise": "USD",
     "jour_pct": 19.57,
     "mois_pct": 4.45,
-    "volume": 135134,
-    "volume_relatif": 0.57,
+    "volume": 148034,
+    "volume_relatif": 0.63,
     "capitalisation": 222790998.7394366,
     "per": null,
     "bourse": "OTC",
@@ -365,7 +365,7 @@
     "devise": "USD",
     "jour_pct": -25.63,
     "mois_pct": -48.51,
-    "volume": 1548829,
+    "volume": 1548844,
     "volume_relatif": 1.98,
     "capitalisation": 547127134.0511966,
     "per": null,
@@ -379,7 +379,7 @@
     "devise": "USD",
     "jour_pct": -19.38,
     "mois_pct": -22.95,
-    "volume": 8065981,
+    "volume": 8071178,
     "volume_relatif": 5.85,
     "capitalisation": 21821102212.80095,
     "per": 183.9,
@@ -407,7 +407,7 @@
     "devise": "USD",
     "jour_pct": -15.38,
     "mois_pct": -14.34,
-    "volume": 30454107,
+    "volume": 30466918,
     "volume_relatif": 3.95,
     "capitalisation": 5476874203.253027,
     "per": 7.7,
@@ -449,7 +449,7 @@
     "devise": "USD",
     "jour_pct": -10.98,
     "mois_pct": -17.47,
-    "volume": 4250520,
+    "volume": 4250521,
     "volume_relatif": 4.86,
     "capitalisation": 7048015192.39916,
     "per": 8.2,
@@ -2845,20 +2845,6 @@
   ],
   "Inde : plus fortes baisses": [
    {
-    "symbole": "BSE:SHUKRAMED",
-    "nom": "Shukra Medtech Limited",
-    "prix": 83.98,
-    "devise": "INR",
-    "jour_pct": -20.0,
-    "mois_pct": 11.75,
-    "volume": 2273624,
-    "volume_relatif": 2.48,
-    "capitalisation": 46146328400,
-    "per": 83.1,
-    "bourse": "BSE",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NSE:SHUKRAMED",
     "nom": "Shukra Medtech Limited",
     "prix": 83.98,
@@ -2870,6 +2856,20 @@
     "capitalisation": 46146328400,
     "per": 83.1,
     "bourse": "NSE",
+    "secteur": "Health Technology"
+   },
+   {
+    "symbole": "BSE:SHUKRAMED",
+    "nom": "Shukra Medtech Limited",
+    "prix": 83.98,
+    "devise": "INR",
+    "jour_pct": -20.0,
+    "mois_pct": 11.75,
+    "volume": 2273624,
+    "volume_relatif": 2.48,
+    "capitalisation": 46146328400,
+    "per": 83.1,
+    "bourse": "BSE",
     "secteur": "Health Technology"
    },
    {
@@ -3149,7 +3149,7 @@
     "devise": "USD",
     "jour_pct": -8.69,
     "mois_pct": 254.0,
-    "volume": 256993,
+    "volume": 257062,
     "volume_relatif": 0.72,
     "capitalisation": 792176792.5616604,
     "per": null,
@@ -3191,7 +3191,7 @@
     "devise": "USD",
     "jour_pct": 35.59,
     "mois_pct": 102.01,
-    "volume": 91363064,
+    "volume": 91419792,
     "volume_relatif": 3.85,
     "capitalisation": 695098619.3603601,
     "per": null,
@@ -3205,8 +3205,8 @@
     "devise": "USD",
     "jour_pct": 23.45,
     "mois_pct": 92.58,
-    "volume": 762132,
-    "volume_relatif": 1.0,
+    "volume": 764667,
+    "volume_relatif": 1.01,
     "capitalisation": 1029951366.0083917,
     "per": null,
     "bourse": "NASDAQ",
@@ -3247,7 +3247,7 @@
     "devise": "USD",
     "jour_pct": 2.79,
     "mois_pct": 87.61,
-    "volume": 12334818,
+    "volume": 12334865,
     "volume_relatif": 0.86,
     "capitalisation": 723932820.1497008,
     "per": null,
@@ -3413,20 +3413,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.63,
-    "devise": "USD",
-    "jour_pct": -1.77,
-    "mois_pct": 1.62,
-    "volume": 3017277,
-    "volume_relatif": 2.74,
-    "capitalisation": 3647940874603,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.78,
@@ -3435,6 +3421,20 @@
     "mois_pct": 2.71,
     "volume": 2227913,
     "volume_relatif": 1.65,
+    "capitalisation": 3647940874603,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.63,
+    "devise": "USD",
+    "jour_pct": -1.77,
+    "mois_pct": 1.62,
+    "volume": 3017277,
+    "volume_relatif": 2.74,
     "capitalisation": 3647940874603,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3461,7 +3461,7 @@
     "devise": "USD",
     "jour_pct": -1.65,
     "mois_pct": -19.2,
-    "volume": 32412548,
+    "volume": 32434110,
     "volume_relatif": 0.8,
     "capitalisation": 921645078553.933,
     "per": 9.7,
@@ -3475,7 +3475,7 @@
     "devise": "USD",
     "jour_pct": 0.31,
     "mois_pct": -4.65,
-    "volume": 5488399,
+    "volume": 5488443,
     "volume_relatif": 0.72,
     "capitalisation": 863338648163.1263,
     "per": 13.6,
@@ -3489,7 +3489,7 @@
     "devise": "USD",
     "jour_pct": -1.94,
     "mois_pct": -14.85,
-    "volume": 18246392,
+    "volume": 18280511,
     "volume_relatif": 0.75,
     "capitalisation": 665499250920.4099,
     "per": 7.3,
@@ -3539,16 +3539,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PE",
-    "nom": "Bank of America Corp Deposit Shs Repr 1/1000th Perp Pfd Shs Series E",
-    "prix": 17.41,
+    "symbole": "NYSE:BAC/PN",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Red Pfd Rg Shs Series -LL-",
+    "prix": 18.02,
     "devise": "USD",
-    "jour_pct": 1.1,
-    "mois_pct": -2.03,
-    "volume": 159581,
-    "volume_relatif": 1.9,
+    "jour_pct": 0.06,
+    "mois_pct": 0.5,
+    "volume": 241209,
+    "volume_relatif": 0.75,
     "capitalisation": 336040182804,
-    "per": 4.1,
+    "per": 4.3,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3697,6 +3697,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "STRR: Star Equity Holdings Inc. filed SEC Form 8-K: Termination of... - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSVgwalM5ekEtVHBKQkYzTXE5OFRfalZsdmFPMTdLNFUtQmJEVkFKbDdieThtWEZxYlJnOGJ3eHZxZC0xdTFKWUFCcjlEY2drUXZ2XzBEbnZIMlhEVy0xS0VuY29sNXlnZ3ppMVVkYzFUOGdGazduN0tEalpEdlJlc2JOZ2hkZ3dVTEFzUWQwNlplX0k5NnQ3dXJKcURMaC12bXNB?oc=5",
+   "date": "Wed, 02 Dec 2026 22:22:19 GMT",
+   "vu_le": "2026-12-02T22:30:37.464049+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Star Equity Holdings Comments on Harte Hanks’ Termination of Merger Agreement - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGNPVUxEMU9nODVnLWFLTVZFUkJfMkJ6enVRRmlxRW11Y21kcHBrcnhPcmNHbmxoTDFUN0c2bUF2OGR2Wmw5d3I5MzdoWm1uaWZrV1dHNXRCNnJyYndUVEZMM2JmNENCdGpKclZrN2ZyMzBpYzZqei1sUF95bUpFWlhHd2Z6LXZPVTFRWlZxYXYxV3ZDUmtoRXJ4NHd5SmZqd1c0Mmw0MTA?oc=5",
+   "date": "Wed, 02 Dec 2026 22:22:24 GMT",
+   "vu_le": "2026-12-02T22:30:37.464049+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "POET Technologies (POET) Stock Still Looks Undervalued As Its 3 Year 387% Run Continues - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUjBOQzNVNDhvekdlRTdSTEdvbHpJTmtHVVZMa2dKRGJMbU5MTjVjVVNNYnhscE1RZllkTGQ2MU5pcndSZV9KMk1GMkVWb2gwZkZJSFpIbnlFZl90SVYzSFE4elJBVFZKYnhEZEY3a2J3c04ySU8tUm9wN2VBTHk5MnBPbXRKWnhWY0tzLWRpYlk4TUYzbDBjLWk1eV96RDZfQjdNN0RjeEV6OFF5LU5wdVNpU1JuRm4yM3dIYTM2LVJscThuNjV4Y0NGRE00MXJJSHNxRlduUkzSAd4BQVVfeXFMTjgtQWdwQlBPWjVBVnloWnRFSFA4SUFrSVpBSnVxQkFnbEhObjBOclVmUzFXX0JiZlEyNWF6M256SkRDd0NXR0hFS2ZTVVI4b1RkS21Sb1ZnREZvRzhSRlQ1Zm5xZzEyY0l0NUVHZjhGZmdYYmtYSk5Mb01XTWJ6Qi1FNUJpbE1ha3psMlVVT1p2Ql9xZlVMd19zcWVpbDFMY29TeDMzdDVzRWYyT29ZY2pMNXFIWjc3cjNRVkt4Zlc2YlN6azZlWGFqQzRMVk9SZ3c0bjZOYkctU3l1ak1n?oc=5",
+   "date": "Wed, 02 Dec 2026 22:12:16 GMT",
+   "vu_le": "2026-12-02T22:30:37.464049+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Which Markets and Companies Shape the iShares MSCI Emerging Markets ETF (NYSE Arca:EEM)? - Kalkine",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWDJ4NndxRGVicGRNRVo5M2J3NE5LREFENERfejFSbmh2M0I2TkxacG8wZ1JRTnlBWnBzMXNUUXN4RlJkQWxvaEd2dDVtOThhcHIxeG1Yalo3VXgtV3cweUhzQ245T2dTQVRZTWt3M21PVjA5czVYZ2hZZFJGeXBnWTVQR1p6YnZLc1MzZllmQTMyRGNCaEQ1OFdTcU1KN05nMURRVllUc2FvM01iM1ZDZm9mZWZ5SDhISzFxNFVPdFNBcmE3U0I2TUdn?oc=5",
+   "date": "Wed, 02 Dec 2026 10:13:00 GMT",
+   "vu_le": "2026-12-02T22:30:37.464049+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "EU Defense Stocks to Watch as Joint Treasury Plans Lift Security Spending - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUHJ0VWFUck1va0xwYlFZTGVhQ0p6TnZiWXp1U1Nnbm5UUThLaDkwOUNxR2pYYVFhLUZwUFRLWlVRbDRlTjJFVGtEUC16TWZ0OVdsT1pEVG5MUDdmN1FYMmt1RDR5WGNKcU9oeGlyeFYtUHdlbWFENjYwWmFUd0JYcW1hTXo2RmkxMExsUU5jTm14NDJ2TG9heU9PQ3NTTDE5aGN2MUxYT2p2LXB1eDB0VGNRdEM5VmpZTWhEblFzV0xHZEFhRmVXSHE5Ujd3YlFsWVZiZNIB2gFBVV95cUxOc3RzUk9ycGhteHhLU2VyY2x2VVNWcUdnSURqQ2tEZ0N4UXBiVVJMQ1JTYkNQUUFaT0lZVkt2ZHFLekstSC1ZX1dqZG9nZ2o3THhuOHZWRWZGa2RyLUZsWkdOUVVUUFF4MGUwTHVTV2hFb21uY2tPTUs1dFZMX1Y0Y19ESXBXWmVuWnhjZm5RLTkwM3NsdEJLRnIyTVBtcXdpNlJDZlA5cV9SUl9sMl9IalBOODBncHdzNGFHcDE2Z3N1Wmx4Mm1heW1KZTZBOERBUmJyVlZ0a0tuZw?oc=5",
+   "date": "Wed, 02 Dec 2026 22:13:37 GMT",
+   "vu_le": "2026-12-02T22:30:37.464049+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "DroneShield Limited (DRH.F) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yLS14M2NLa21UQS1iLU5zODlVQTFmTFg4Ukx5cVpMSlJFbDBEdDBlVk50LVo3Vk5ySk8zLWR2TVg2dXRwaWJuVFI3eDJLdHVvSWx5a0VwSDdpSUNhd040Z0dhNA?oc=5",
+   "date": "Tue, 01 Dec 2026 23:30:45 GMT",
+   "vu_le": "2026-12-02T22:30:37.464049+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaGZCMEFKbTBadG9YZUNVMklZU0xuMjJVVDYwaFBXUWt1eE1TdVZzQnBrYVVqWXJuZXVVcUc2M083VFQ1ckJOTDR6MHU5ZXlqR1RCdU8waXp2Qmd4bUUyaGs5RXlqMXlQOHo3bm9jU0xFVHh3N0pWeU9hdUZPNzZqekJuVXduczFha3hsZFhwWVN3Qi1YMFloQ1B4dTdKejhqN0Q5TnNyaExzb0VTSU1SajFxSmp6dS10OWl2cktZS3BOdUFxYkJMcVJiQ2Jrci1JVGl2WlZzZnFIN1pIcGplekdMWHJ0dDlDSC1IYUZsVXBCSUZWQXllSUdWMUxnMGs?oc=5",
+   "date": "Wed, 02 Dec 2026 22:13:24 GMT",
+   "vu_le": "2026-12-02T22:30:37.464049+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "FTSE 100 races to record high in boost to pensions and investments - fuelling hopes of Santa Rally this Christmas - This is Money",
@@ -6447,56 +6496,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFU2aWxBaHFFdjhiY1J2Zm1hN0JOUzFlNWFkNEZqajZkR3V4enNjQWoyZU1ENE90d1hSMU8tZzBqVVJwZ2dWYkc3ekt1akc1aWF3WnZRSENqblJYeGVkbVRYWm1RVmVkRjB3M3Q1X1E1ZzBuckNOQ2xueXNReGdQSGxaMTFTVlpHeDdSOXhwYWRfX3ZHRk1ETVpiaHZuLS1PTWVxRGgtbndpc1M5bUlQeFByYjJBQVpPTXc?oc=5",
    "date": "Wed, 02 Dec 2026 04:17:17 GMT",
    "vu_le": "2026-12-02T14:00:41.083905+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le Cac 40 se rapproche des 8.300 points, les explications de Jensen Huang laissent Wall Street sur sa faim - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNU09VRlJ3dHU5ZkpfbTdrOWZQWFJKbWJWYkdnSnlHQXBicnZFUUl2eUc4LUdNYjlCWWRReXRkamlaUEtsd0Q5YjRZeWZsUmN1bXRrYVcwSnhfWEdVajdsS3FxdllxZXNCVzJSeWdyYWNDSHplV3FXQ1NNaUNFYUV3Z2ZQM0RGeUlzODJfX0lvQ01sNmtKNVJ5MGh5MlhIalNQblJkMEJDeUE0QS1QN3IxeXFZdGJEZXB0T1UzLW00Tk5paGNyc2QxMXVGUUd6YjBOTlphZE5Bd2xZLVZ3OENXQk9vVkNfdzVaTHNBekIzbVYwTGxhUklWOG5kZkhoSDRiV3h4Yy1n?oc=5",
-   "date": "Wed, 02 Dec 2026 10:58:48 GMT",
-   "vu_le": "2026-12-02T14:00:41.083905+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Citigroup s'attend à ce que la Fed relève ses taux en décembre et en janvier - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNb1g1Z3dMaFBNbHRoanhSRVh3eVlSa1VIVzYwczJva3ZaYkExaEJjUm5sak9CbFJuOFh6c3pCM3g5LVg4Q0xJWFAwMXQ3ZXBGWF9PUDl5UDNlRnhvN0M2VXdLUnRFR1BLVE1kU2JTLUlQSFpuRzd4Q19VOVBfQk1CQkp3Rk8yUllEZUI4ZUF0WVdySmYyOVplVHlVOWdFSHlJSTZrVDBPY2VMREhILXFqdEpoM19YLWdPU1g2UWN0UmNYQ2NOQlQ0ZWFldU9uMndrQnlZRGZNNjZWNFZyZkJkeTA1ZWNzOGxWMmxsMHFmSdIB7wFBVV95cUxNb1g1Z3dMaFBNbHRoanhSRVh3eVlSa1VIVzYwczJva3ZaYkExaEJjUm5sak9CbFJuOFh6c3pCM3g5LVg4Q0xJWFAwMXQ3ZXBGWF9PUDl5UDNlRnhvN0M2VXdLUnRFR1BLVE1kU2JTLUlQSFpuRzd4Q19VOVBfQk1CQkp3Rk8yUllEZUI4ZUF0WVdySmYyOVplVHlVOWdFSHlJSTZrVDBPY2VMREhILXFqdEpoM19YLWdPU1g2UWN0UmNYQ2NOQlQ0ZWFldU9uMndrQnlZRGZNNjZWNFZyZkJkeTA1ZWNzOGxWMmxsMHFmSQ?oc=5",
-   "date": "Wed, 02 Dec 2026 12:27:07 GMT",
-   "vu_le": "2026-12-02T14:00:41.083905+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0pySnhMbTFxcF9va1JxTkFIRjRQa2RKWko4LUNES2VvSG5rX3M0S184cnQ5VS1SclZMN29RaXdyZDIwLTNsY3hBMUhnRVRKZFJvZ0drRW1SWllSV29IalhnRGJ0T1I5dzJfWXBPaGhicUVWUmU1UG5Oa0ZNYUttS2tJUmYzOHN5MTMzZlZWQTgzSklZYXZwamhaajRWLS1fNUctbFVEQWtMZm9oVzJ2dWJZWQ?oc=5",
-   "date": "Wed, 02 Dec 2026 13:55:02 GMT",
-   "vu_le": "2026-12-02T14:00:41.083905+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Stran to Buy Harte Hanks for $35.3 Million in All-Cash Deal - citybiz",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb3gtM0RCNTl6MnlYaTJFNEUwb0hBY0pocDZCdk52YV9ldHBGM0pmMC1paGxzeDdSNzhxWDV5Y3g1Nno3bzE0UWJLMENobUZhME5VOE9WOExNakcyMVNQSmJnY2xXX3Q4dm5LRk5tR29OazUyOU1Va0o5YU5CS1NLZU5fV1FycThQSWdzTGt3Umo3MGg3czlXMXM0R2M3dw?oc=5",
-   "date": "Wed, 02 Dec 2026 13:37:18 GMT",
-   "vu_le": "2026-12-02T14:00:41.083905+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Stran & Co to acquire Harte Hanks in $35.3M all-cash deal - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaVZSd3VwNVZFZzdkUzYxSjNXdHlGVFpiX2pveUpiSjhPTVZON3NCNzRsTXJHTnRVNUVqQm50UWU4VVIwZFkyanI0ejJ3SVdQRUJETlM5NzExdkZoZ2VtaldSYW15SHhQMUZpQTY5SFFJdzF3em5HQTFZZ2xPOTBQcnhkSkI2WFNDOUJlc0E2NFFJSnh6TkhnNjBBV2VCMU9leVlYQWNNTXVFSUl1NXlWZHFUcXJYVFRW?oc=5",
-   "date": "Wed, 02 Dec 2026 13:16:14 GMT",
-   "vu_le": "2026-12-02T14:00:41.083905+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Vanta Holdings Inc. Rallies as Investors Revisit Consumer Products And Corporate Strategy - kalkine.ca",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb0FBeWpzT3dfQk1VRnVadndSS2c5LUN2QlZsSnhqbEUtMG9CcEhndzdIQzZKblgxa2ZhWHo3SnBGeFQ3Rm9YQmNPRXpjUjBBS3RlLVlUWjdEdmYxR0t1UE5JOXkxUEtXUkVrc24zRmdqR2ZOMnFEQTRuMXFucGRDbk90S1JXVHBfek1FRGQzU0FJMzJUODNiazE2eHdNaDNCQVdmX0lSWGljR2ZzdTVHQmVQUXRIRnZ2LVhnb21B?oc=5",
-   "date": "Wed, 02 Dec 2026 11:54:00 GMT",
-   "vu_le": "2026-12-02T14:00:41.083905+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India’s Local Funds Cash Out at Record Pace as Foreigners Pile Into Stocks - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZ3c0MmZ2YUZiNUpPWjZLbDBTYUswb1JoSGVCbi1BNk1qZHFydU1RNTZsZkFfX0hYWklMcGFYOVBmdGFUQjZLQlBhM2dzWEdSTUhJV3NwVWUzTUh1QTJSYUF0T1VZNWdTMGZSUTJ1OEhtZGpvbFh6OFRPSXYyWjRBZ3NWQW5RTUI3ZU16dXFZV1otR0o5VUNNSG1adk52Qkw3SjVvMjZRMENlNWw5TXBObEVOaFpSeDU4Zk9icGI1QXRrY2ZOREpV?oc=5",
-   "date": "Wed, 02 Dec 2026 11:33:42 GMT",
-   "vu_le": "2026-12-02T14:00:41.083905+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
+ ]
 }
