@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-02T23:00:47.682107+00:00",
+ "mis_a_jour": "2026-12-02T23:10:35.894205+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -8,7 +8,7 @@
    "devise": "USD",
    "jour_pct": 0.92,
    "mois_pct": 0.25,
-   "volume": 130416439,
+   "volume": 130472082,
    "volume_relatif": null,
    "capitalisation": 1494123303312.5461,
    "per": null,
@@ -52,7 +52,7 @@
    "devise": "",
    "jour_pct": -0.45,
    "mois_pct": -3.56,
-   "volume": 7624293956,
+   "volume": 7644695530,
    "volume_relatif": 0.88,
    "capitalisation": null,
    "per": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3662.038,
+   "prix": 3658.33,
    "devise": "USD",
-   "jour_pct": 0.04,
-   "mois_pct": -7.2,
+   "jour_pct": -0.06,
+   "mois_pct": -7.3,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08386,
+   "prix": 1.08377,
    "devise": "USD",
-   "jour_pct": 0.0,
-   "mois_pct": -3.11,
-   "volume": 1332,
+   "jour_pct": -0.0,
+   "mois_pct": -3.12,
+   "volume": 1588,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 54495.37,
+   "prix": 54511.63,
    "devise": "EUR",
-   "jour_pct": -0.79,
-   "mois_pct": -22.32,
-   "volume": 158.79134641,
+   "jour_pct": -0.76,
+   "mois_pct": -22.3,
+   "volume": 158.85324634,
    "volume_relatif": 0.95,
    "capitalisation": null,
    "per": null,
@@ -209,7 +209,7 @@
     "devise": "USD",
     "jour_pct": 51.88,
     "mois_pct": 18.54,
-    "volume": 16903754,
+    "volume": 16908053,
     "volume_relatif": 2.44,
     "capitalisation": 378677699.83125,
     "per": null,
@@ -223,7 +223,7 @@
     "devise": "USD",
     "jour_pct": 35.59,
     "mois_pct": 102.01,
-    "volume": 91622360,
+    "volume": 91665332,
     "volume_relatif": 3.86,
     "capitalisation": 695098619.3603601,
     "per": null,
@@ -265,7 +265,7 @@
     "devise": "USD",
     "jour_pct": 23.45,
     "mois_pct": 92.58,
-    "volume": 776473,
+    "volume": 776718,
     "volume_relatif": 1.02,
     "capitalisation": 1029951366.0083917,
     "per": null,
@@ -307,8 +307,8 @@
     "devise": "USD",
     "jour_pct": 20.03,
     "mois_pct": 16.81,
-    "volume": 1690115,
-    "volume_relatif": 2.62,
+    "volume": 1695024,
+    "volume_relatif": 2.63,
     "capitalisation": 325860145.2548078,
     "per": null,
     "bourse": "NASDAQ",
@@ -365,7 +365,7 @@
     "devise": "USD",
     "jour_pct": -25.63,
     "mois_pct": -48.51,
-    "volume": 1553763,
+    "volume": 1555264,
     "volume_relatif": 1.99,
     "capitalisation": 547127134.0511966,
     "per": null,
@@ -379,8 +379,8 @@
     "devise": "USD",
     "jour_pct": -19.38,
     "mois_pct": -22.95,
-    "volume": 8085185,
-    "volume_relatif": 5.86,
+    "volume": 8088068,
+    "volume_relatif": 5.87,
     "capitalisation": 21821102212.80095,
     "per": 183.9,
     "bourse": "NASDAQ",
@@ -407,7 +407,7 @@
     "devise": "USD",
     "jour_pct": -15.38,
     "mois_pct": -14.34,
-    "volume": 30493042,
+    "volume": 30501768,
     "volume_relatif": 3.96,
     "capitalisation": 5476874203.253027,
     "per": 7.7,
@@ -421,7 +421,7 @@
     "devise": "USD",
     "jour_pct": -12.84,
     "mois_pct": -1.5,
-    "volume": 1072649,
+    "volume": 1072650,
     "volume_relatif": 2.22,
     "capitalisation": 1025012146.5983605,
     "per": 13.0,
@@ -435,7 +435,7 @@
     "devise": "USD",
     "jour_pct": -11.56,
     "mois_pct": -29.51,
-    "volume": 204972,
+    "volume": 204973,
     "volume_relatif": 0.76,
     "capitalisation": 626186026.8064709,
     "per": 3.6,
@@ -1907,20 +1907,6 @@
     "secteur": "Communications"
    },
    {
-    "symbole": "SZSE:300287",
-    "nom": "Beijing Philisense Technology Co., Ltd. Class A",
-    "prix": 4.74,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 43.64,
-    "volume": 284964120,
-    "volume_relatif": 2.43,
-    "capitalisation": 5650963675,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "SSE:688636",
     "nom": "Chengdu Zhimingda Electronics Co., Ltd. Class A",
     "prix": 27,
@@ -1933,6 +1919,20 @@
     "per": 32.9,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300287",
+    "nom": "Beijing Philisense Technology Co., Ltd. Class A",
+    "prix": 4.74,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 43.64,
+    "volume": 284964120,
+    "volume_relatif": 2.43,
+    "capitalisation": 5650963675,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Technology Services"
    },
    {
     "symbole": "SZSE:300270",
@@ -2845,20 +2845,6 @@
   ],
   "Inde : plus fortes baisses": [
    {
-    "symbole": "BSE:SHUKRAMED",
-    "nom": "Shukra Medtech Limited",
-    "prix": 83.98,
-    "devise": "INR",
-    "jour_pct": -20.0,
-    "mois_pct": 11.75,
-    "volume": 2273624,
-    "volume_relatif": 2.48,
-    "capitalisation": 46146328400,
-    "per": 83.1,
-    "bourse": "BSE",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "NSE:SHUKRAMED",
     "nom": "Shukra Medtech Limited",
     "prix": 83.98,
@@ -2870,6 +2856,20 @@
     "capitalisation": 46146328400,
     "per": 83.1,
     "bourse": "NSE",
+    "secteur": "Health Technology"
+   },
+   {
+    "symbole": "BSE:SHUKRAMED",
+    "nom": "Shukra Medtech Limited",
+    "prix": 83.98,
+    "devise": "INR",
+    "jour_pct": -20.0,
+    "mois_pct": 11.75,
+    "volume": 2273624,
+    "volume_relatif": 2.48,
+    "capitalisation": 46146328400,
+    "per": 83.1,
+    "bourse": "BSE",
     "secteur": "Health Technology"
    },
    {
@@ -3135,8 +3135,8 @@
     "devise": "USD",
     "jour_pct": 1.33,
     "mois_pct": 255.56,
-    "volume": 274430,
-    "volume_relatif": 1.53,
+    "volume": 276427,
+    "volume_relatif": 1.54,
     "capitalisation": 687866520.2666668,
     "per": null,
     "bourse": "NASDAQ",
@@ -3163,7 +3163,7 @@
     "devise": "USD",
     "jour_pct": 19.13,
     "mois_pct": 214.76,
-    "volume": 947835,
+    "volume": 947839,
     "volume_relatif": 0.06,
     "capitalisation": 447801768.3169399,
     "per": null,
@@ -3191,7 +3191,7 @@
     "devise": "USD",
     "jour_pct": 35.59,
     "mois_pct": 102.01,
-    "volume": 91622360,
+    "volume": 91665332,
     "volume_relatif": 3.86,
     "capitalisation": 695098619.3603601,
     "per": null,
@@ -3205,7 +3205,7 @@
     "devise": "USD",
     "jour_pct": 23.45,
     "mois_pct": 92.58,
-    "volume": 776473,
+    "volume": 776718,
     "volume_relatif": 1.02,
     "capitalisation": 1029951366.0083917,
     "per": null,
@@ -3419,7 +3419,7 @@
     "devise": "USD",
     "jour_pct": -1.77,
     "mois_pct": 1.62,
-    "volume": 3017603,
+    "volume": 3017853,
     "volume_relatif": 2.74,
     "capitalisation": 3647940874603,
     "per": 2.2,
@@ -3461,7 +3461,7 @@
     "devise": "USD",
     "jour_pct": -1.65,
     "mois_pct": -19.2,
-    "volume": 32575947,
+    "volume": 32583446,
     "volume_relatif": 0.81,
     "capitalisation": 921645078553.933,
     "per": 9.7,
@@ -3475,7 +3475,7 @@
     "devise": "USD",
     "jour_pct": 0.31,
     "mois_pct": -4.65,
-    "volume": 5491533,
+    "volume": 5491585,
     "volume_relatif": 0.72,
     "capitalisation": 863338648163.1263,
     "per": 13.6,
@@ -3489,7 +3489,7 @@
     "devise": "USD",
     "jour_pct": -1.94,
     "mois_pct": -14.85,
-    "volume": 18304790,
+    "volume": 18307956,
     "volume_relatif": 0.75,
     "capitalisation": 665499250920.4099,
     "per": 7.3,
@@ -3539,16 +3539,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NYSE:BAC/PM",
-    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK-",
-    "prix": 19.4,
+    "symbole": "NYSE:BAC/PK",
+    "nom": "Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH-",
+    "prix": 21.44,
     "devise": "USD",
-    "jour_pct": -0.21,
-    "mois_pct": -0.21,
-    "volume": 203826,
-    "volume_relatif": 0.49,
+    "jour_pct": -0.46,
+    "mois_pct": 1.71,
+    "volume": 190447,
+    "volume_relatif": 0.69,
     "capitalisation": 336040182804,
-    "per": 4.6,
+    "per": 5.1,
     "bourse": "NYSE",
     "secteur": "Finance"
    }
@@ -3697,6 +3697,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "REUTERS NEXT-Anderson, directeur général de Bayer, affirme que l'IA ne va pas révolutionner la médecine du jou - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNTVA4NnlmcGNnOWtQVEpsUXE2aTNwbTMwdHN5S0dwN2VzcjlNQ2dxWjNCRTh3Rmd4QVRJQmxNSmhxdjFQZTRzemJMR0JKcnBlVXNBbzRvRldCdXUwQU1qZXhNQ3RNbXRyb2JHX0w5MGFnRWRCQk9PTi1QMnY3SGFnZ2hOczNaZGlZa2JXandJc3JkdHE1RzZxM2VDMFV3VXVneTd2U0ZJaUhRSWZZYWNZVTIyQjV3TmIyYTlNdDRGSVZGang4dDJGVXpEbmwyN1c0aHFCRmxrallzempIdGZJUjM1NnRGRmluMXJuaDBXUG5zQkJSc3hxVURtcnMxTUgzQ1hkY2Q3QW81NjJWZ2w4V3pXcTFPaTFabzdCMHRncnJOTEh2X0VjOW43b1TSAawCQVVfeXFMTU1QODZ5ZnBjZzlrUFRKbFFxNmkzcG0zMHRzeUtHcDdlc3I5TUNncVozQkU4d0ZneEFUSUJsTUpocXYxUGU0c3piTEdCSnJwZVVzQW80b0ZXQnV1MEFNamV4TUN0TW10cm9iR19MOTBhZ0VkQkJPT04tUDJ2N0hhZ2doTnMzWmRpWWtiV2p3SXNyZHRxNUc2cTNlQzBVd1V1Z3k3dlNGSWlIUUlmWWFjWVUyMkI1d05iMmE5TXQ0RklWRmp4OHQyRlV6RG5sMjdXNGhxQkZsa2pZc3pqSHRmSVIzNTZ0RkZpbjFybmgwV1Buc0JCUnN4cVVEbXJzMU1IM0NYZGNkN0FvNTYyVmdsOFd6V3ExT2kxWm83QjB0Z3JyTkxIdl9FYzluN29U?oc=5",
+   "date": "Wed, 02 Dec 2026 21:40:05 GMT",
+   "vu_le": "2026-12-02T23:10:35.894205+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 AI Chip Stocks Just Flashed the Same Warning. Here's What Investors Should Do - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQT2NpX1R4OG8yNG42T1JhUkpBVlRuYnF1RVdfcVFBTnBFb2FfT0s5dDJRcmxmZnh6Ym9neU5ra2JMMEFoeG5Xejhqcy1zbVFLaXVoaWhPWkxIVTRZZ29VVGRocV9VWDRoM1pfRExMU0dVbExvUHFaNG81UzNRRXU4QWpRalIzYy00OHZHS2hZOXFsbEduVnVvMEZnemp4YXlkVmpOYTdLb3lSc2dLc3BEU2R3V1Q5YTJzaERDNVRBUGZGV0J3TEpGWkhTUkRUNlhOMXlPN1Y1QlNKQWg4VVM4VkhEWWtVblZpVFJxWjkybnZ6NlMw?oc=5",
+   "date": "Wed, 02 Dec 2026 23:06:16 GMT",
+   "vu_le": "2026-12-02T23:10:35.894205+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Telus selling Telus Health's retirement and benefits business to private equity firm - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTJfSzZMa2h0VkFFWFRlall6cGlFYVFuVXV2UVFSaW9HdHpSZC1XdlVIZVRQR0FrWjExSE9ldS1ZeHZCdGd5WkVzZXBoc2NoOWtDZ3huWjhId0w3ajc2alJIRFNOTXpZa1FPQUpmMnZsSmFiMTFKZ0NsbDYtY3dCY3VGa3VtNmQyNFlFelJ6UVY?oc=5",
+   "date": "Wed, 02 Dec 2026 20:57:43 GMT",
+   "vu_le": "2026-12-02T23:10:35.894205+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Monster at Morgan Stanley Global Consumer & Retail Conference: growth first - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcmZPbXdQVDFQYzBKY3ZPMHFFajVGdjVaX2dDeG5ZcmtDVmhrcmQ1Ul9ERjNxdzVnVTFPRkp1N1RxTHZwcEV4cVhQekZhVnRJSDRON2hqZ0ttYVNHWTB2VXZFYWtuRGpHalNhR29VeDVpYWFoYzE4eXBrV1lQbDlCMkJsNEN6RC1WVzExNklsQjh2SFVPOFNJV2hUdDhMUG5XYkdRclJuaEtQVjRBNEJfUkdMeElKb3d1ci1zS3FHNWFib19xMHkzcHpIRE5HMUE?oc=5",
+   "date": "Wed, 02 Dec 2026 22:54:14 GMT",
+   "vu_le": "2026-12-02T23:10:35.894205+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India's share of global market cap hits 12-month high after November rally - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUllZVF9oNkRyZVl6MU1aT3FobDNobDQ0TnJMQ2VadTBRVGctN2tpTElJOEE2ZkVFdGlDSDFMYlQyTTNhMTY5bE9td3BQdU1jRWFOVzRQbi02THdNM0FpajFoazJOb2FDak9FVlhIWWY3T01KMWRMTGFqLUE4UTl2R2c5VkYyejFKTmhCN2NvYWNxRTMxS19TT1lqeGh2UGN0OG1mbnNfaUo3YUM3ZFlQejBmaG5jZHp4ZkZ2TlU1dzhDWmNpYklzQ01MMVFpN0Fya0g2UjhR0gHbAUFVX3lxTE1SUFVORWlNS0FURUcxbUo1QnJRSlowM2RfNHRoWlJSMk5uSlp1N3gyakhGZnhjUVdLdG9McEtNVmY2b3FCTTgxME05T3NtY3M2bkVfZWxVZG1kbGJNclJtLTBGS09NcHJDYi0wb2JuTFZKV0c1S2JKTzI5YUNtcFRodWM2U21La3NwZUNGeEdWLUNEaGRqOTNEZkVnSkg5RXFUOXQ5SzJza084OEpGRERRMFNBMVdGcnlUQjRBaVNSWi1DQVhucEJWRW1tQmJZcld4RlFVVGlaTm00Zw?oc=5",
+   "date": "Wed, 02 Dec 2026 06:12:55 GMT",
+   "vu_le": "2026-12-02T23:10:35.894205+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "RTX (RTX) Advances While Market Declines: Some Information for Investors - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb2ROUFVUdTA4SEpiYVJHWFZwcXhtZ3J4U3lMd3hnbGlpM0duQW9hTmlTUEJrbkl2TnZTc1NNUmZPZm9wV00yODBhbU5FdFBkU0RlYTFmblNzZENsc2ZJVU53M0FWNzJoMXh1RnBfTGg4RDNBZ2RUdE51M3JyOFlLSGJYNUVhemh5bFFlLVVQaDlLUzE4RW5yZS1R?oc=5",
+   "date": "Wed, 02 Dec 2026 21:50:02 GMT",
+   "vu_le": "2026-12-02T23:10:35.894205+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 2, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlZJSm5Bb1RRdEZYU3I3V1QwSUdpSEhobjNrZTJlNjdTWUdkeU43VTg2cnlxWUF3ZmxnNzFrOFlDNHhNR1pPU3RKTk93X3FDR21aRWdfWWVKOU5WQkR6aTdqNmVidW45T3V0c0xWM1BaMWlUTnJXck81R3Z4R3FmcnZPeU04MUNNT2R6Unp2dlR1dVN0dzR2ZFdlcmNZR1phbnBTSFd6V29Zb1cz?oc=5",
+   "date": "Wed, 02 Dec 2026 23:04:05 GMT",
+   "vu_le": "2026-12-02T23:10:35.894205+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "actualites CAC40 8350TS 0227S (C875S) - Turbo | DE000FH1J253 - Cotation EURONEXT ACCESS PARIS - Bourse Direct",
@@ -6447,55 +6496,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWnNtOG04M3ZWdlYzU3VaOUpwcUpucFExdkptVV9Hb3NSNE0wWXBheDlDMXpxUGRsclNlNGlUSlNFOTAtZ2djeXNYU29yaUpwNXhOaHBXOUs4U1ZuNVhwcEFGLUJJZDBseUNyRXY1T3l6WUVBTU94a05ha1FNbkkyd0o2cXRtWGc2TlVxSDJkTlNFVFNFX3V6bGVYUjA5N0JCVVRWSzVhM1ZSLTk4TGtwWEZmN2V4cDZTUV8w?oc=5",
    "date": "Wed, 02 Dec 2026 08:08:00 GMT",
    "vu_le": "2026-12-02T14:20:36.454995+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 2, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0labDh3Uy11SE13akExSkRHMHhLR0Jnd0I5Y2RMTktRbzhoTlBUclFDOW00ZWhtMlV4a0xhQVNlS0VTTWV5MzUtRjNEWGFPZ0lzWVl2Mkh1TG5sdlhxc0VFQ0tVSFMyaWp5ZFA3LWw2dVNnYlF5RlVjZEVjZFpVVVdUeHcxRlgxbmt5Yi05ejdlc09jRXVzYURZZWZMMHNfUm5YdjJpVHdHQ1diaGc?oc=5",
-   "date": "Wed, 02 Dec 2026 14:09:52 GMT",
-   "vu_le": "2026-12-02T14:20:36.454995+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitrue Research Releases December Market Outlook on Bitcoin Cycle Timing - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBiUTRVRjdsUklHYk9rT0FGZTBlUHRNc1VMMFJKUFlUUjA5RnJCLUVYbHNHZS1wNDZXb1J1QVFHWHQ1c3NpNm9zQzhvMkNQSmtrZkRIZFBENXR4akJpOFF6STZ6NTlDTXEweE5id1dLZFVMWFpDQ0xjcTkyZzk?oc=5",
-   "date": "Wed, 02 Dec 2026 14:13:46 GMT",
-   "vu_le": "2026-12-02T14:20:36.454995+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Long-term Bitcoin holding ratio rises, sharp rally unlikely - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSk9aMWhUWndoOTNkajlRNUxFTDJJd0VqRlg5dDNTaGZaaXFSRzljU3Y0MWlEb1czMDZNLXVJVnlaOU45ZENKdTVscUhQNkxEYWNRZTFLZzBZbHpPR20zQmxrNk9kbGFtWm5paHA1RjRFZlJEOXdmYk1KRFRTLWthRWh1aktwSTExTk4yaktGTjc0bzVXeV9SamRoUW5LXy1sMVpaWEVXNTdBVTVzYjZsdno2cVRsMmd1NHNZQkRsbHE?oc=5",
-   "date": "Wed, 02 Dec 2026 14:07:39 GMT",
-   "vu_le": "2026-12-02T14:20:36.454995+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Hit by Risk Aversion, ETF Outflows -- Market Talk - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3hHNnRBUXlqM1YybUN6WkVqM0tOb2hXdFJJVlNOd0VnOGl4TzhUSGloQ0FIZDd3bTgwRndZNG5KSzZzcXBDMEhxOFpWdFpwODRiMWxDaHc3UDVuaWkwYlRlYnZvUGFIYVl2b1U0MVZhb0traVhwSTVaTkhhcktKR1FMem90Tjh5dXA4d0RRX21TUnV1V2oya1BlVkE2UQ?oc=5",
-   "date": "Wed, 02 Dec 2026 14:17:54 GMT",
-   "vu_le": "2026-12-02T14:20:36.454995+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 2, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZFB4WTA2NkpLTDc5QzVVdW0yQjd3WXNUdU9UOHRiNDl4dVV2Wml5SVNFWEU5X0dDQnc1Mk5pVlRPdkdZNkhMWnpOTlg4ZWRCaU9RNERCUWNHSGhZTU91N3VIU19DdXBFZFYyZl9DSVlUUmxJNWRQSHJoZzRaWnNCWWdlWGI4Sm13X29oZWtiZklQTHJrdENtZW9MVm12Mi1QQ0xlSmF6ZEVXYzlu?oc=5",
-   "date": "Wed, 02 Dec 2026 11:03:01 GMT",
-   "vu_le": "2026-12-02T14:20:36.454995+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market? - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQalp4RWVDRnBWeENIeWhFZ1MxTnJSeEd1ZDJKOEh3bnNBMk85WVZoWnNYY1JEU3hwYnJTQmE2T1lGWWxBUk53U0xMTWIwMXZ5ZzVOSzY0enMwZHJaa1ZUSUFrLW43Mm5fRWN6c2NIRFdOeGZaRHlVbTI1WlZXeEFzUEZfbUE?oc=5",
-   "date": "Wed, 02 Dec 2026 14:03:48 GMT",
-   "vu_le": "2026-12-02T14:20:36.454995+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Believe Shoulder Innovations, Inc. (SI) Could Rally 26.13%: Here's is How to Trade - Zacks Investment Research",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcDN0em5DUWVlUXIwWXoxWDhxS0VKYm1oT3RqdFBFRlZSYkRfZ3d0OEh2NmZORE1jdXZidWhxYmZpN1BSZjJIUDJ6WENEWXV3VUMwcjlyOVBOWTZINW05Ym9BQUJkWUU5WVczenQxalpYODgtS0x1bzBaMEJaRW44UC0yTjhNc1JrbU1GM1FpTnZPRkRWMjlLYkRxSnZsYkVQZWlfUU9yaWlpNXY4d3Z2TXZTdHctY0FvUTVmOFp3dS1MdnA4YkFfLXdjcGhJUm8tYkE?oc=5",
-   "date": "Wed, 02 Dec 2026 14:05:34 GMT",
-   "vu_le": "2026-12-02T14:10:36.266183+00:00"
   }
  ],
  "erreurs": []
