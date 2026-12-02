@@ -11,14 +11,14 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22663.36 HKD, jour -0.6 %, mois -2.74 %
 - SSE Composite Index (SSE:000001) : 3667.7551 , jour 0.4 %, mois 1.48 %
 - VOLATILITY S&P 500 (TVC:VIX) : 18.37 USD, jour -4.57 %, mois -3.57 %
-- Gold (TVC:GOLD) : 3656.35 USD, jour -0.11 %, mois -7.35 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08382 USD, jour 0.0 %, mois -3.11 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54381.32 EUR, jour -0.99 %, mois -22.48 %
+- Gold (TVC:GOLD) : 3653.63 USD, jour -0.19 %, mois -7.42 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08402 USD, jour 0.02 %, mois -3.09 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54380.2 EUR, jour -1.0 %, mois -22.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.068 , jour 0.04 %, mois 2.38 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour 51.88 %, mois 18.54 %, prix 2.43 USD, capi 378677699.83125, PER None, volume x2.44 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 35.59 %, mois 102.01 %, prix 3.01 USD, capi 695098619.3603601, PER None, volume x3.87 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 35.59 %, mois 102.01 %, prix 3.01 USD, capi 695098619.3603601, PER None, volume x3.88 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 26.78 %, mois 5.42 %, prix 12.83 USD, capi 5673687397.304348, PER None, volume x5.88 la normale
 - Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 26.32 %, mois 41.18 %, prix 1.44 USD, capi 331751398.6909091, PER None, volume x2.99 la normale
 - Crescent Biopharma, Inc. (NASDAQ:CBIO, secteur Health Technology) jour 23.45 %, mois 92.58 %, prix 26.48 USD, capi 1029951366.0083917, PER None, volume x1.02 la normale
@@ -161,8 +161,8 @@ POSITIONS ET INDICES :
 - Pan Asian Microvent Tech (Jiangsu) Corporation Class A (SSE:688386, secteur Process Industries) jour 20.01 %, mois 23.17 %, prix 61.66 CNY, capi 5117908626, PER 98.8, volume x1.77 la normale
 - Beijing Advanced Digital Technology Co., Ltd. Class A (SZSE:300541, secteur Technology Services) jour 20.0 %, mois 33.1 %, prix 11.34 CNY, capi 4048302860, PER 151.2, volume x2.72 la normale
 - NOVA Technology Corp., Ltd. Class A (SZSE:300921, secteur Communications) jour 20.0 %, mois 19.52 %, prix 14.94 CNY, capi 3193492581, PER 120.9, volume x1.48 la normale
-- Beijing Philisense Technology Co., Ltd. Class A (SZSE:300287, secteur Technology Services) jour 20 %, mois 43.64 %, prix 4.74 CNY, capi 5650963675, PER None, volume x2.43 la normale
 - Chengdu Zhimingda Electronics Co., Ltd. Class A (SSE:688636, secteur Electronic Technology) jour 20 %, mois 41.07 %, prix 27 CNY, capi 3901643028, PER 32.9, volume x2.04 la normale
+- Beijing Philisense Technology Co., Ltd. Class A (SZSE:300287, secteur Technology Services) jour 20 %, mois 43.64 %, prix 4.74 CNY, capi 5650963675, PER None, volume x2.43 la normale
 - Joyware Electronics Co., Ltd. Class A (SZSE:300270, secteur Electronic Technology) jour 20.0 %, mois 13.87 %, prix 9.36 CNY, capi 2378685137, PER None, volume x2.42 la normale
 - SHANGHAI ENFLAME TECHNOLOGY CO LTD (SSE:688801, secteur Electronic Technology) jour 20.0 %, mois 33.16 %, prix 472.69 CNY, capi 169519850306, PER None, volume x1.17 la normale
 - Guangzhou Fangbang Electronics Co. Ltd. Class A (SSE:688020, secteur Process Industries) jour 19.99 %, mois 19.07 %, prix 85.34 CNY, capi 5862279686, PER None, volume x1.66 la normale
@@ -241,8 +241,8 @@ POSITIONS ET INDICES :
 - HEG Advanced Materials Limited (BSE:HEGAM, secteur Electronic Technology) jour 13.49 %, mois 57.79 %, prix 377.2 INR, capi 109608672968, PER 19.6, volume x6.99 la normale
 
 ÉCRAN Inde : plus fortes baisses :
-- Shukra Medtech Limited (NSE:SHUKRAMED, secteur Health Technology) jour -20.0 %, mois 11.45 %, prix 83.98 INR, capi 46146328400, PER 83.1, volume x2.17 la normale
 - Shukra Medtech Limited (BSE:SHUKRAMED, secteur Health Technology) jour -20.0 %, mois 11.75 %, prix 83.98 INR, capi 46146328400, PER 83.1, volume x2.48 la normale
+- Shukra Medtech Limited (NSE:SHUKRAMED, secteur Health Technology) jour -20.0 %, mois 11.45 %, prix 83.98 INR, capi 46146328400, PER 83.1, volume x2.17 la normale
 - Pavna Industries Limited (NSE:PAVNAIND, secteur Producer Manufacturing) jour -10.52 %, mois -14.64 %, prix 11.31 INR, capi 1745520317, PER 30.4, volume x12.52 la normale
 - Anya Polytech & Fertilizers Limited (NSE:ANYA, secteur Process Industries) jour -8.61 %, mois -16.36 %, prix 13.8 INR, capi 1812000000, PER 23.6, volume x9.71 la normale
 - Asgard Alcobev Ltd (BSE:ASGARD, secteur Producer Manufacturing) jour -8.06 %, mois 20.72 %, prix 36.64 INR, capi 12414585508, PER 275.5, volume x0.7 la normale
@@ -269,7 +269,7 @@ POSITIONS ET INDICES :
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour -8.69 %, mois 254.0 %, prix 241.96 USD, capi 792176792.5616604, PER None, volume x0.72 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour 19.13 %, mois 214.76 %, prix 2.18 USD, capi 447801768.3169399, PER None, volume x0.06 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 1.16 %, mois 130.75 %, prix 11.33 USD, capi 317298914.9883929, PER None, volume x2.82 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 35.59 %, mois 102.01 %, prix 3.01 USD, capi 695098619.3603601, PER None, volume x3.87 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 35.59 %, mois 102.01 %, prix 3.01 USD, capi 695098619.3603601, PER None, volume x3.88 la normale
 - Crescent Biopharma, Inc. (NASDAQ:CBIO, secteur Health Technology) jour 23.45 %, mois 92.58 %, prix 26.48 USD, capi 1029951366.0083917, PER None, volume x1.02 la normale
 - Oatly Group AB Sponsored ADR (NASDAQ:OTLY, secteur Consumer Non-Durables) jour 0.27 %, mois 91.87 %, prix 14.87 USD, capi 473263500, PER None, volume x0.19 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 10.0 %, mois 89.45 %, prix 1.43 USD, capi 374491840.79999995, PER None, volume x0.72 la normale
@@ -313,6 +313,16 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 1.78 %, mois 13.47 %, prix 11.46 EUR, capi 1421791772, PER 14.4, volume x1.29 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Le fonds spéculatif D1 de Dan Sundheim résiste à la vague de ventes provoquée par l'IA et affiche une hausse d - Boursorama
+- [Anthropic (FR)] EXCLUSIF : les IPO d’Anthropic et de SpaceX coïncident avec des sorties record des ETF Bitcoin — un analyste explique pourquoi - Yahoo Finance France
+- [Marchés mondiaux] Fear Is Draining Out of the Stock Market at a Pace Rarely Seen in 36 Years - 24/7 Wall St.
+- [Bourse de Paris et Europe] Cac 40 : Catapulté par Airbus, le CAC 40 se réconcilie avec les 8.300 points - BFM Bourse
+- [Chine et Asie] Tech stocks pare gains as US lawmakers grill Nvidia's Huang - AFP.com
+- [Chine et Asie] ‘U.S. invents, China scales’ no longer explains the tech race, says innovation author Mehran Gul - Fortune
+- [Intelligence artificielle] 3 AI Chip Stocks Just Flashed the Same Warning. Here's What Investors Should Do - Yahoo Finance
+- [Intelligence artificielle] Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them - The Guardian
+- [Petites valeurs en croissance] TSX Composite Small Cap Growth Energy Stock Logan Energy Corp. (TSX:LGN): Why It Is Trending Today and What Investors Are Watching Next - kalkine.ca
+- [Crypto] HYPE price on Dec 2, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] SpaceX et Anthropic d’abord, OpenAI ensuite : comment les introductions en bourse drainent le capital du Bitcoin - Yahoo Finance France
 - [Anthropic (FR)] Le fonds spéculatif D1 de Dan Sundheim résiste à la vague de ventes provoquée par l'IA et affiche une hausse d - Boursorama
 - [Anthropic (FR)] Les États-Unis estiment que les récentes avancées de l’IA ne constituent pas une « menace immédiate et généralisée » pour la cryptographie - Zonebourse
@@ -437,15 +447,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Dow Gains as Nasdaq Falls on December 2 Tech Selloff - cwibc.co.id
 - [Banques centrales et taux] Le dollar australien conserve ses gains malgré des anticipations divergentes sur les taux de la Fed et de la RBA - www.tmgm.com
 - [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Index Jumps 2.11% to 22,694.77 as Tech and Chip Stocks Rebound - BBN Times
-- [Intelligence artificielle] Nvidia subpoenaed by Justice Department as part of investigation into alleged China AI chip smuggling: Sources - ABC13 Houston
-- [Intelligence artificielle] Nvidia CEO back on Capitol Hill as company's top lawyer is grilled by lawmakers - Reuters
-- [Défense, énergie, matières premières] Dow Jones Gains 0.77% as Defensive Stocks Offset AI Slump - ad-hoc-news.de
-- [Crypto] HYPE price on Dec 2, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Wall Street Is Rethinking Its Crypto Strategy Heading Into 2027 - Yahoo Finance
-- [Anthropic (FR)] OpenAI prévoit de consommer 45 milliards de dollars cette année - Brief IA
-- [Anthropic (FR)] REUTERS NEXT-Anderson, directeur général de Bayer, affirme que l'IA ne va pas révolutionner la médecine du jou - Boursorama
-- [Anthropic (FR)] Wall Street ouvre en petite forme, affaiblie par Nvidia... - Fortuneo
-- [Anthropic (FR)] Wall Street termine en hausse, le rebond de l'IA se confirme - Boursorama
-- [Anthropic (FR)] Les États-Unis affirment que les progrès en matière d'IA ne constituent pas une « menace immédiate et générali - Boursorama
-- [Petites valeurs en croissance] IMC Rare Earths (NYSE American:IMC) Surges 20% as Hatch Scoping Study Targets Q1 2027 - kalkine.ca
-- [Petites valeurs en croissance] Champion Bear Resources Ltd. Posts an Advance as Attention Turn
+- [Intelligence artificielle] Nvidia subpoenaed by Justice Depar
