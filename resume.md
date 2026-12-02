@@ -7,13 +7,13 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24800.0467 , jour 1.31 %, mois -3.1 %
 - CAC 40 Index (EURONEXT:PX1) : 8217.69 , jour 0.83 %, mois 3.06 %
 - STOXX 50 (TVC:SX5E) : 6138.94 EUR, jour 0.77 %, mois -0.65 %
-- Japan 225 Index (TVC:NI225) : 60355.63 JPY, jour 0.47 %, mois -6.2 %
+- Japan 225 Index (TVC:NI225) : 60683.65 JPY, jour 0.54 %, mois -3.63 %
 - Hang Seng Index (TVC:HSI) : 22800.9 HKD, jour -0.44 %, mois -0.91 %
 - SSE Composite Index (SSE:000001) : 3653.2225 , jour -0.58 %, mois 1.32 %
 - VOLATILITY S&P 500 (TVC:VIX) : 19.25 USD, jour -12.3 %, mois 4.45 %
-- Gold (TVC:GOLD) : 3597.061 USD, jour -0.27 %, mois -7.16 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08588 USD, jour 0.02 %, mois -2.68 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54836.92 EUR, jour 0.22 %, mois -21.01 %
+- Gold (TVC:GOLD) : 3595.561 USD, jour -0.31 %, mois -7.19 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08585 USD, jour 0.01 %, mois -2.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54939.95 EUR, jour 0.02 %, mois -21.69 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.066 , jour 2.18 %, mois 2.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -310,6 +310,9 @@ POSITIONS ET INDICES :
 - JCDecaux SE (EURONEXT:DEC, secteur Commercial Services) jour -4.97 %, mois 9.76 %, prix 26.76 EUR, capi 6028879967, PER 17.5, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Clarity Act, future of finance at crypto summit - Punchbowl News
+- [Crypto] Coinbase Says Anthropic's Quantum Research Leaves Bitcoin and Ethereum Security Intact - Yahoo Finance
+- [Crypto] SOL price on Dec 1, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic IPO boom spotlights risk for Gen Z investors using AI advice - Ticker News
 - [Intelligence artificielle] Nvidia CEO Jensen Huang faces Congress over AI chip exports, alleged spy ties - The Business Journal
 - [Rachats et fusions] SpaceX Stock Forecast as Tesla Merger Talks Raise Year-End Deal Hopes - CoinGape
@@ -457,6 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Millicom (Tigo) completes acquisition of Entel Peru, strengthening its regional footprint across 13 markets - Quantisnow
 - [Pays émergents] India’s Nifty 50 Posts Biggest Monthly Gain in Six Years as Foreign Investors Return - Tekedia
 - [Crypto] Trump's crypto token drops nearly 70% amid scrutiny of Binance futures closures - Yahoo Finance
-- [Anthropic] Anthropic Stock Swung From $115 to $74 in a Week. Here's the Price I'd Pay Now. - The Motley Fool
-- [Intelligence artificielle] Amazon's AI chip rival to Nvidia is coming in 2027: AWS CEO Matt Garman - Yahoo Finance
-- [Intelligence artificielle] AI Stocks Lift The S&P 500 And Nasdaq To Two-Week Highs - Finimize
