@@ -11,14 +11,14 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22536.63 HKD, jour -0.56 %, mois -3.98 %
 - SSE Composite Index (SSE:000001) : 3664.0214 , jour -0.1 %, mois 1.09 %
 - VOLATILITY S&P 500 (TVC:VIX) : 18.45 USD, jour 0.44 %, mois -14.82 %
-- Gold (TVC:GOLD) : 3730.41 USD, jour -0.09 %, mois -5.08 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08162 USD, jour -0.01 %, mois -3.35 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48741.28 EUR, jour -10.22 %, mois -28.75 %
+- Gold (TVC:GOLD) : 3726.6 USD, jour -0.19 %, mois -5.17 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08145 USD, jour -0.03 %, mois -3.36 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 48850.26 EUR, jour -10.02 %, mois -28.72 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.093 , jour 0.49 %, mois 3.58 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Frontage Holdings Corp. (OTC:FGHQF, secteur Health Technology) jour 51.43 %, mois 51.43 %, prix 0.265 USD, capi 540212796.7434053, PER 51.0, volume x2.2 la normale
-- Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 39.12 %, mois 74.01 %, prix 26.05 USD, capi 453332802.41121495, PER None, volume x11.19 la normale
+- Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 39.12 %, mois 74.01 %, prix 26.05 USD, capi 453332802.41121495, PER None, volume x11.2 la normale
 - Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 31.25 %, mois 94.85 %, prix 1.89 USD, capi 435423715.7910448, PER None, volume x7.86 la normale
 - Netskope, Inc. Class A (NASDAQ:NTSK, secteur Technology Services) jour 30.76 %, mois 68.51 %, prix 37.03 USD, capi 15130003241.00318, PER None, volume x3.23 la normale
 - Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour 27.64 %, mois 76.85 %, prix 56.15 USD, capi 14925572030.156853, PER None, volume x4.28 la normale
@@ -41,7 +41,7 @@ POSITIONS ET INDICES :
 - Lands' End, Inc. (NASDAQ:LE, secteur Retail Trade) jour -19.82 %, mois -26.34 %, prix 7.16 USD, capi 211536157.6976484, PER 0.7, volume x4.28 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Silicon Valley Acquisition Corp. Class A (NASDAQ:SVAQ, secteur Finance) jour 3.51 %, mois 4.43 %, prix 10.61 USD, capi 311095287.2634146, PER 155.1, volume x753.81 la normale
+- Silicon Valley Acquisition Corp. Class A (NASDAQ:SVAQ, secteur Finance) jour 3.51 %, mois 4.43 %, prix 10.61 USD, capi 311095287.2634146, PER 155.1, volume x754.0 la normale
 - Sibanye Stillwater Limited (OTC:SBYSF, secteur Non-Energy Minerals) jour 18.32 %, mois 3.54 %, prix 2.248 USD, capi 6363114875.676527, PER 7.5, volume x635.92 la normale
 - ENEOS Holdings, Inc. (OTC:JXHGF, secteur Energy Minerals) jour 5.48 %, mois -12.34 %, prix 7.32 USD, capi 19469602324.217102, PER 4.4, volume x386.67 la normale
 - Iron Horse Acquisitions II Corp. Units Const of 1 Shs + 1/2 Wt + 1 Rt (NASDAQ:IRHOU, secteur Finance) jour -2.76 %, mois -0.2 %, prix 10.21 USD, capi 297304807, PER 66.6, volume x225.22 la normale
@@ -158,8 +158,8 @@ POSITIONS ET INDICES :
 - Guangdong Weide Information Technology Co., Ltd. Class A (SSE:688171, secteur Electronic Technology) jour 20.02 %, mois 25.93 %, prix 25.06 CNY, capi 2417293363, PER None, volume x3.1 la normale
 - GuoChuang Software Co., Ltd. Class A (SZSE:300520, secteur Technology Services) jour 20.01 %, mois 20.8 %, prix 25.79 CNY, capi 6486603731, PER None, volume x4.8 la normale
 - Changhua Chemical Technology Co., Ltd. Class A (SZSE:301518, secteur Process Industries) jour 20.0 %, mois 15.67 %, prix 22.44 CNY, capi 2799784843, PER None, volume x3.92 la normale
-- Sansec Technology Co. Ltd. Class A (SSE:688489, secteur Technology Services) jour 20 %, mois 71.39 %, prix 41.34 CNY, capi 5760059345, PER 5905.7, volume x3.2 la normale
 - KSEC Intelligent Technology Co., Ltd. Class A (SZSE:301311, secteur Technology Services) jour 20 %, mois 16.81 %, prix 18.48 CNY, capi 1343532474, PER None, volume x2.41 la normale
+- Sansec Technology Co. Ltd. Class A (SSE:688489, secteur Technology Services) jour 20 %, mois 71.39 %, prix 41.34 CNY, capi 5760059345, PER 5905.7, volume x3.2 la normale
 - Hillstone Networks Co., Ltd. Class A (SSE:688030, secteur Electronic Technology) jour 20.0 %, mois 42.16 %, prix 20.4 CNY, capi 3064051041, PER None, volume x4.8 la normale
 - Peric Special Gases Co. Ltd. Class A (SSE:688146, secteur Process Industries) jour 20.0 %, mois 35.57 %, prix 179.76 CNY, capi 66439098171.00001, PER 125.1, volume x1.82 la normale
 - QuantumCTek Co., Ltd. Class A (SSE:688027, secteur Electronic Technology) jour 20.0 %, mois 41.94 %, prix 413.06 CNY, capi 35406813567, PER None, volume x2.65 la normale
@@ -294,8 +294,8 @@ POSITIONS ET INDICES :
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.88 %, mois -7.56 %, prix 140.42 USD, capi 682783022552.49, PER 7.8, volume x0.71 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.62 %, mois -14.65 %, prix 43.23 USD, capi 396602965774.08026, PER 11.6, volume x0.88 la normale
 - Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -1.78 %, mois 1.22 %, prix 14.88 USD, capi 334660135742, PER 3.5, volume x3.4 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -QQ- (NYSE:BAC/PQ, secteur Finance) jour -1.16 %, mois 1.93 %, prix 15.29 USD, capi 334660135742, PER 3.6, volume x0.59 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour -1.91 %, mois -1.04 %, prix 19.03 USD, capi 334660135742, PER 4.5, volume x0.66 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Registered Shs Ser -SS- (NYSE:BAC/PS, secteur Finance) jour -1.96 %, mois 1.43 %, prix 17.02 USD, capi 334660135742, PER 4.1, volume x2.74 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Red Pfd Rg Shs Series -LL- (NYSE:BAC/PN, secteur Finance) jour -1.5 %, mois -0.34 %, prix 17.75 USD, capi 334660135742, PER 4.2, volume x1.12 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -0.52 %, mois 48.68 %, prix 4.624 EUR, capi 1660552526, PER 130.6, volume x0.17 la normale
@@ -310,6 +310,12 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.52 %, mois 14.06 %, prix 11.52 EUR, capi 1447045598, PER 14.5, volume x1.26 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO Delivers $1 Billion Income Tax Boost to California - Bloomberg.com
+- [Anthropic (FR)] Anthropic entre en Bourse dans un climat de doutes financiers - Brief IA
+- [Banques centrales et taux] Le dollar progresse, porté par les anticipations de hausse des taux de la Fed et son statut de valeur refuge - Zonebourse Suisse
+- [Banques centrales et taux] Trump affirme avoir discuté avec le président de la Fed Kevin Warsh de la bonne santé de l'économie américaine - Boursorama
+- [Intelligence artificielle] Nvidia's subpoenas put alleged AI chip smuggling methods in focus - qz.com
+- [Petites valeurs en croissance] Polar Capital (AIM:POLR) Stock Looks Cheap As Its 106% Run Faces Pressure - Simply Wall St
 - [Chine et Asie] Crypto market drops below US$2 trillion after big tech encryption warning - China Labour Bulletin
 - [Bourse de Paris et Europe] La dette française respire pendant que Jensen Huang passe sur le gril - Bourse Direct
 - [Intelligence artificielle] Nvidia hearing puts AI chip export controls in the spotlight - WBAL-TV
@@ -454,9 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Earnings call transcript: Dollar General posts q3 2026 profit beat, stock slips - Investing.com UK
 - [Crypto] Why fears over quantum computing are tanking crypto token prices - Yahoo Finance
 - [Marchés mondiaux] Wall Street Adds Crypto Risks to Fed and Tech Angst. The December Rally Is at Risk. - Barron's
-- [Bourse de Paris et Europe] La Bourse de Paris termine prudemment - France 24
-- [Intelligence artificielle] Sell This Popular AI Stock – and Rethink Your Chip Exposure - InvestorPlace
-- [Intelligence artificielle] Warren tears into Nvidia’s Huang over China chip sales and Trump ties - TechCrunch
-- [Crypto] Bitcoin Plunges on AI-Driven Encryption Fears - Morningstar
-- [Crypto] Bitcoin Hasn't Traded This Low Since July. Is It Time to Buy the Dip on Bitcoin? - Nasdaq
-- [Crypto] XRP price at Dec 3, 2026 at 2pm EST Crypto Prediction Market - Robinhood
