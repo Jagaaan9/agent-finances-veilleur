@@ -7,14 +7,14 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24689.0124 , jour -0.45 %, mois -3.56 %
 - CAC 40 Index (EURONEXT:PX1) : 8359.09 , jour 1.72 %, mois 5.03 %
 - STOXX 50 (TVC:SX5E) : 6210.6 EUR, jour 1.17 %, mois 1.24 %
-- Japan 225 Index (TVC:NI225) : 60920.01 JPY, jour 0.47 %, mois -3.26 %
+- Japan 225 Index (TVC:NI225) : 60879.59 JPY, jour 0.41 %, mois -3.32 %
 - Hang Seng Index (TVC:HSI) : 22663.36 HKD, jour -0.6 %, mois -2.74 %
 - SSE Composite Index (SSE:000001) : 3667.7551 , jour 0.4 %, mois 1.48 %
 - VOLATILITY S&P 500 (TVC:VIX) : 18.37 USD, jour -4.57 %, mois -3.57 %
-- Gold (TVC:GOLD) : 3644.19 USD, jour -0.45 %, mois -7.66 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08366 USD, jour -0.01 %, mois -3.13 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54582.16 EUR, jour 0.54 %, mois -20.36 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.048 , jour -0.39 %, mois 2.66 %
+- Gold (TVC:GOLD) : 3641.041 USD, jour -0.53 %, mois -7.74 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08318 USD, jour -0.06 %, mois -3.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 54645.08 EUR, jour 0.66 %, mois -20.27 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.056 , jour -0.24 %, mois 2.83 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour 51.88 %, mois 18.54 %, prix 2.43 USD, capi 378677699.83125, PER None, volume x2.44 la normale
@@ -35,7 +35,7 @@ POSITIONS ET INDICES :
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -20.0 %, prix 0.2 USD, capi 1520136539.083558, PER 27.1, volume x8.96 la normale
 - Macy's, Inc. (NYSE:M, secteur Retail Trade) jour -15.38 %, mois -14.34 %, prix 20.97 USD, capi 5476874203.253027, PER 7.7, volume x3.97 la normale
 - Deluxe Corporation (NYSE:DLX, secteur Commercial Services) jour -12.84 %, mois -1.5 %, prix 22.33 USD, capi 1025012146.5983605, PER 13.0, volume x2.22 la normale
-- Katapult Holdings, Inc. (NASDAQ:KPLT, secteur Commercial Services) jour -11.56 %, mois -29.51 %, prix 7.38 USD, capi 626186026.8064709, PER 3.6, volume x0.76 la normale
+- Katapult Holdings, Inc. (NASDAQ:KPLT, secteur Commercial Services) jour -11.56 %, mois -29.51 %, prix 7.38 USD, capi 626186026.8064709, PER 3.6, volume x0.84 la normale
 - Grifols, S.A. Sponsored ADR Class B (NASDAQ:GRFS, secteur Health Technology) jour -10.98 %, mois -17.47 %, prix 6.85 USD, capi 7048015192.39916, PER 8.2, volume x4.86 la normale
 - Playtika Holding Corp. (NASDAQ:PLTK, secteur Technology Services) jour -10.8 %, mois 12.63 %, prix 2.23 USD, capi 853364882.496, PER None, volume x1.13 la normale
 - Berkeley Group Holdings PLC Unsponsored ADR (OTC:BKGFY, secteur Consumer Durables) jour -10.48 %, mois -21.08 %, prix 7.64 USD, capi 3834426030.9552, PER 8.6, volume x1.24 la normale
@@ -193,40 +193,40 @@ POSITIONS ET INDICES :
 - Shandong Weida Machinery Co., Ltd. Class A (SZSE:002026, secteur Producer Manufacturing) jour 9.99 %, mois 40.59 %, prix 14.2 CNY, capi 5461340072, PER 18.3, volume x5.17 la normale
 
 ÉCRAN Japon : plus fortes hausses :
-- abc Co.Ltd. (TSE:8783, secteur Finance) jour 30.56 %, mois 23.68 %, prix 47 JPY, capi 1919913162, PER None, volume x6.32 la normale
+- abc Co.Ltd. (TSE:8783, secteur Finance) jour 25 %, mois 18.42 %, prix 45 JPY, capi 1919913162, PER None, volume x8.46 la normale
 - BlueMeme Inc. (TSE:4069, secteur Technology Services) jour 22.47 %, mois -1.36 %, prix 436 JPY, capi 1233233479, PER None, volume x36.76 la normale
-- Informetis Co.,Ltd. (TSE:281A, secteur Technology Services) jour 17.92 %, mois 56.09 %, prix 487 JPY, capi 2755727261, PER None, volume x1.56 la normale
-- AUN Consulting, Inc. (TSE:2459, secteur Commercial Services) jour 13.58 %, mois -31.85 %, prix 92 JPY, capi 615229599, PER None, volume x7.36 la normale
-- LAND Co., Ltd. (TSE:8918, secteur Finance) jour 12.5 %, mois 0 %, prix 9 JPY, capi 12303063477, PER 11.9, volume x0.6 la normale
-- KLab Inc. (TSE:3656, secteur Technology Services) jour 11.86 %, mois -11.41 %, prix 132 JPY, capi 9312910400, PER None, volume x1.3 la normale
-- V-Technology Co., Ltd. (TSE:7717, secteur Electronic Technology) jour 11.44 %, mois 17.22 %, prix 5310 JPY, capi 45011359878, PER 21.8, volume x0.61 la normale
-- RVH Inc. (TSE:6786, secteur Technology Services) jour 10.81 %, mois 7.89 %, prix 41 JPY, capi 936882896, PER 10.1, volume x0.73 la normale
-- Sinfonia Technology Co., Ltd. (TSE:6507, secteur Producer Manufacturing) jour 9.28 %, mois -5.94 %, prix 10130 JPY, capi 245238733864, PER 17.6, volume x0.45 la normale
-- Chiome Bioscience Inc. (TSE:4583, secteur Health Technology) jour 8.43 %, mois 2.27 %, prix 90 JPY, capi 7203992920, PER None, volume x0.49 la normale
+- Informetis Co.,Ltd. (TSE:281A, secteur Technology Services) jour 19.37 %, mois 58.01 %, prix 493 JPY, capi 2755727261, PER None, volume x1.78 la normale
+- AUN Consulting, Inc. (TSE:2459, secteur Commercial Services) jour 16.05 %, mois -30.37 %, prix 94 JPY, capi 615229599, PER None, volume x8.29 la normale
+- KLab Inc. (TSE:3656, secteur Technology Services) jour 13.56 %, mois -10.07 %, prix 134 JPY, capi 9312910400, PER None, volume x1.61 la normale
+- V-Technology Co., Ltd. (TSE:7717, secteur Electronic Technology) jour 10.81 %, mois 16.56 %, prix 5280 JPY, capi 45011359878, PER 21.6, volume x0.74 la normale
+- Autowave Co., Ltd. (TSE:2666, secteur Retail Trade) jour 9.47 %, mois 3.93 %, prix 185 JPY, capi 2355478681, PER 6.4, volume x7.16 la normale
+- Quantum Solutions Co.,Ltd. (TSE:2338, secteur Technology Services) jour 9.4 %, mois 42.22 %, prix 128 JPY, capi 5591886864, PER None, volume x3.17 la normale
+- Sinfonia Technology Co., Ltd. (TSE:6507, secteur Producer Manufacturing) jour 9.17 %, mois -6.04 %, prix 10120 JPY, capi 245238733864, PER 17.6, volume x0.53 la normale
+- Chiome Bioscience Inc. (TSE:4583, secteur Health Technology) jour 8.43 %, mois 2.27 %, prix 90 JPY, capi 7203992920, PER None, volume x0.63 la normale
 
 ÉCRAN Japon : plus fortes baisses :
-- Hmcomm Inc. (TSE:265A, secteur Technology Services) jour -9.35 %, mois 11.19 %, prix 785 JPY, capi 2933738194, PER 111.5, volume x0.94 la normale
-- AnGes. Inc. (TSE:4563, secteur Health Technology) jour -5.71 %, mois 13.79 %, prix 33 JPY, capi 15047947266, PER None, volume x0.11 la normale
-- Axel Mark Inc. (TSE:3624, secteur Commercial Services) jour -5.6 %, mois 257.58 %, prix 118 JPY, capi 7576327881, PER None, volume x0.07 la normale
-- Cybertrust Japan Co.Ltd. (TSE:4498, secteur Technology Services) jour -5.54 %, mois -34.84 %, prix 1466 JPY, capi 26390844109, PER 20.5, volume x0.13 la normale
-- Ryohin Keikaku Co., Ltd. (TSE:7453, secteur Retail Trade) jour -5.12 %, mois -4.4 %, prix 4632 JPY, capi 2648314787598, PER 32.2, volume x0.54 la normale
-- FOOD & LIFE COMPANIES LTD. (TSE:3563, secteur Consumer Services) jour -5.06 %, mois 1.35 %, prix 5875 JPY, capi 1377650039703, PER 38.2, volume x0.71 la normale
-- Recruit Holdings Co., Ltd. (TSE:6098, secteur Technology Services) jour -4.9 %, mois -9.73 %, prix 16985 JPY, capi 23890779563599, PER 36.2, volume x0.26 la normale
-- FAST RETAILING CO., LTD. (TSE:9983, secteur Retail Trade) jour -4.55 %, mois 9.09 %, prix 81610 JPY, capi 26602986386719, PER 46.2, volume x0.42 la normale
-- Anritsu Corporation (TSE:6754, secteur Electronic Technology) jour -4.49 %, mois -12.2 %, prix 2374.5 JPY, capi 331060568810, PER 21.1, volume x0.69 la normale
-- Rohto Pharmaceutical Co., Ltd. (TSE:4527, secteur Consumer Non-Durables) jour -4.46 %, mois -3.05 %, prix 2666 JPY, capi 643545372986, PER 19.0, volume x0.34 la normale
+- Hmcomm Inc. (TSE:265A, secteur Technology Services) jour -10.05 %, mois 10.34 %, prix 779 JPY, capi 2933738194, PER 110.6, volume x1.33 la normale
+- FOOD & LIFE COMPANIES LTD. (TSE:3563, secteur Consumer Services) jour -6.82 %, mois -0.53 %, prix 5766 JPY, capi 1377650039703, PER 37.5, volume x0.81 la normale
+- AnGes. Inc. (TSE:4563, secteur Health Technology) jour -5.71 %, mois 13.79 %, prix 33 JPY, capi 15047947266, PER None, volume x0.25 la normale
+- Intrance Co., Ltd. (TSE:3237, secteur Finance) jour -5.71 %, mois -1.49 %, prix 66 JPY, capi 3393943890, PER None, volume x0.07 la normale
+- Anritsu Corporation (TSE:6754, secteur Electronic Technology) jour -5.57 %, mois -13.2 %, prix 2347.5 JPY, capi 331060568810, PER 20.8, volume x0.79 la normale
+- Cybertrust Japan Co.Ltd. (TSE:4498, secteur Technology Services) jour -5.41 %, mois -34.76 %, prix 1468 JPY, capi 26390844109, PER 20.5, volume x0.16 la normale
+- AND ST HD Co.Ltd. (TSE:2685, secteur Retail Trade) jour -5.41 %, mois -4.65 %, prix 2975 JPY, capi 140267810059, PER 14.5, volume x0.78 la normale
+- MWCC, Inc. (TSE:9227, secteur Commercial Services) jour -5.22 %, mois -15.68 %, prix 527 JPY, capi 7616946938, PER None, volume x2.15 la normale
+- FAST RETAILING CO., LTD. (TSE:9983, secteur Retail Trade) jour -5.11 %, mois 8.45 %, prix 81130 JPY, capi 26602986386719, PER 45.9, volume x0.48 la normale
+- TechMatrix Corporation (TSE:3762, secteur Technology Services) jour -5.08 %, mois -3.74 %, prix 3085 JPY, capi 127173986816, PER 22.8, volume x0.29 la normale
 
 ÉCRAN Japon : volumes anormaux :
 - BlueMeme Inc. (TSE:4069, secteur Technology Services) jour 22.47 %, mois -1.36 %, prix 436 JPY, capi 1233233479, PER None, volume x36.76 la normale
-- AUN Consulting, Inc. (TSE:2459, secteur Commercial Services) jour 13.58 %, mois -31.85 %, prix 92 JPY, capi 615229599, PER None, volume x7.36 la normale
-- Immuno-Biological Laboratories Co., Ltd. (TSE:4570, secteur Health Technology) jour 1.96 %, mois 2.06 %, prix 1039 JPY, capi 8093397044, PER 25.9, volume x7.26 la normale
-- abc Co.Ltd. (TSE:8783, secteur Finance) jour 30.56 %, mois 23.68 %, prix 47 JPY, capi 1919913162, PER None, volume x6.32 la normale
-- Autowave Co., Ltd. (TSE:2666, secteur Retail Trade) jour 7.69 %, mois 2.25 %, prix 182 JPY, capi 2355478681, PER 6.3, volume x6.31 la normale
-- Nippon Air Conditioning Services Co., Ltd. (TSE:4658, secteur Commercial Services) jour 6.4 %, mois 6.69 %, prix 1579 JPY, capi 50449572281, PER 13.7, volume x2.71 la normale
-- Good Com Asset Co.,Ltd. (TSE:3475, secteur Finance) jour 8.37 %, mois 0.45 %, prix 1127 JPY, capi 26387408142, PER 13.6, volume x2.66 la normale
-- TRANS GENIC GROUP INC. (TSE:2342, secteur Health Technology) jour -2.45 %, mois -5.69 %, prix 199 JPY, capi 3036009293, PER None, volume x2.04 la normale
-- Nitto Seiko Co., Ltd. (TSE:5957, secteur Producer Manufacturing) jour 5.57 %, mois 3.94 %, prix 739 JPY, capi 25594964607, PER 10.2, volume x2.04 la normale
-- Quantum Solutions Co.,Ltd. (TSE:2338, secteur Technology Services) jour 6.84 %, mois 38.89 %, prix 125 JPY, capi 5591886864, PER None, volume x2.04 la normale
+- Immuno-Biological Laboratories Co., Ltd. (TSE:4570, secteur Health Technology) jour 0.98 %, mois 1.08 %, prix 1029 JPY, capi 8093397044, PER 25.6, volume x8.77 la normale
+- abc Co.Ltd. (TSE:8783, secteur Finance) jour 25 %, mois 18.42 %, prix 45 JPY, capi 1919913162, PER None, volume x8.46 la normale
+- AUN Consulting, Inc. (TSE:2459, secteur Commercial Services) jour 16.05 %, mois -30.37 %, prix 94 JPY, capi 615229599, PER None, volume x8.29 la normale
+- Autowave Co., Ltd. (TSE:2666, secteur Retail Trade) jour 9.47 %, mois 3.93 %, prix 185 JPY, capi 2355478681, PER 6.4, volume x7.16 la normale
+- Quantum Solutions Co.,Ltd. (TSE:2338, secteur Technology Services) jour 9.4 %, mois 42.22 %, prix 128 JPY, capi 5591886864, PER None, volume x3.17 la normale
+- Good Com Asset Co.,Ltd. (TSE:3475, secteur Finance) jour 7.12 %, mois -0.71 %, prix 1114 JPY, capi 26387408142, PER 13.5, volume x2.99 la normale
+- Nippon Air Conditioning Services Co., Ltd. (TSE:4658, secteur Commercial Services) jour 6.47 %, mois 6.76 %, prix 1580 JPY, capi 50449572281, PER 13.7, volume x2.89 la normale
+- Nitto Seiko Co., Ltd. (TSE:5957, secteur Producer Manufacturing) jour 4.71 %, mois 3.09 %, prix 733 JPY, capi 25594964607, PER 10.2, volume x2.58 la normale
+- TRANS GENIC GROUP INC. (TSE:2342, secteur Health Technology) jour -1.47 %, mois -4.74 %, prix 201 JPY, capi 3036009293, PER None, volume x2.47 la normale
 
 ÉCRAN Inde : plus fortes hausses :
 - TNA Solutions Limited (BSE:TNA, secteur Consumer Durables) jour 20.0 %, mois 13.67 %, prix 51.72 INR, capi 879584810, PER None, volume x8.8 la normale
@@ -289,10 +289,10 @@ POSITIONS ET INDICES :
 - Imperial Brands PLC (LSE:IMB, secteur Consumer Non-Durables) jour 0.7 %, mois 20.36 %, prix 3600 GBX, capi 26688775848, PER 14.9, volume x0.88 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.77 %, mois 1.62 %, prix 42.63 USD, capi 3647940874603, PER 2.2, volume x2.75 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.72 %, mois 2.71 %, prix 42.78 USD, capi 3647940874603, PER 2.2, volume x1.65 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.77 %, mois 1.62 %, prix 42.63 USD, capi 3647940874603, PER 2.2, volume x2.75 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.1 %, mois 3.41 %, prix 51.84 USD, capi 1656367440850, PER 1.8, volume x0.71 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -1.65 %, mois -19.2 %, prix 719.51 USD, capi 921645078553.933, PER 9.7, volume x0.81 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -1.65 %, mois -19.2 %, prix 719.51 USD, capi 921645078553.933, PER 9.7, volume x0.82 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.31 %, mois -4.65 %, prix 325.1 USD, capi 863338648163.1263, PER 13.6, volume x0.72 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -1.94 %, mois -14.85 %, prix 131.38 USD, capi 665499250920.4099, PER 7.3, volume x0.76 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.61 %, mois -11.84 %, prix 43.94 USD, capi 402161626832.50366, PER 11.8, volume x0.67 la normale
@@ -447,4 +447,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Hong Kong Stock Market Update | Gaming stocks fall across the board as Macau's November gaming revenue misses expectations; UBS Group cites policy factors affecting short-term demand - Moomoo
 - [Intelligence artificielle] Watch Rep. Hill Wants to Know How Advanced Nvidia AI Chips Got to China - Bloomberg.com
 - [Petites valeurs en croissance] 3 Growth Stocks That Will Benefit From Anthropic's IPO - The Globe and Mail
-- [Anthropic] Nasdaq’s Friedman Sees
+- [Anthropic] Nasdaq’s Friedman Sees Busy 2027 Afte
