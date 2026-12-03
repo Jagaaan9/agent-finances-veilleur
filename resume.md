@@ -12,18 +12,18 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3664.0214 , jour -0.1 %, mois 1.09 %
 - VOLATILITY S&P 500 (TVC:VIX) : 18.45 USD, jour 0.44 %, mois -14.82 %
 - Gold (TVC:GOLD) : 3733.64 USD, jour 2.0 %, mois -5.39 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08151 USD, jour -0.02 %, mois -3.36 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 49776.14 EUR, jour -8.31 %, mois -27.37 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08138 USD, jour -0.03 %, mois -3.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 50137.24 EUR, jour -7.65 %, mois -26.84 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.093 , jour 0.49 %, mois 3.58 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Frontage Holdings Corp. (OTC:FGHQF, secteur Health Technology) jour 51.43 %, mois 51.43 %, prix 0.265 USD, capi 540212796.7434053, PER 51.0, volume x2.2 la normale
 - Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 39.12 %, mois 74.01 %, prix 26.05 USD, capi 453332802.41121495, PER None, volume x11.15 la normale
-- Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 31.25 %, mois 94.85 %, prix 1.89 USD, capi 435423715.7910448, PER None, volume x7.83 la normale
+- Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 31.25 %, mois 94.85 %, prix 1.89 USD, capi 435423715.7910448, PER None, volume x7.84 la normale
 - Netskope, Inc. Class A (NASDAQ:NTSK, secteur Technology Services) jour 30.76 %, mois 68.51 %, prix 37.03 USD, capi 15130003241.00318, PER None, volume x3.15 la normale
-- Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour 27.64 %, mois 76.85 %, prix 56.15 USD, capi 14925572030.156853, PER None, volume x4.26 la normale
+- Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour 27.64 %, mois 76.85 %, prix 56.15 USD, capi 14925572030.156853, PER None, volume x4.27 la normale
 - Bambusa Therapeutics, Inc. (NASDAQ:BBTX, secteur Health Technology) jour 21.1 %, mois 21.47 %, prix 19.63 USD, capi 976825554.4805675, PER None, volume x0.99 la normale
-- IonQ, Inc. (NYSE:IONQ, secteur Electronic Technology) jour 20.32 %, mois 19.78 %, prix 34.64 USD, capi 14980506550.341093, PER 90.7, volume x3.51 la normale
+- IonQ, Inc. (NYSE:IONQ, secteur Electronic Technology) jour 20.32 %, mois 19.78 %, prix 34.64 USD, capi 14980506550.341093, PER 90.7, volume x3.52 la normale
 - Katapult Holdings, Inc. (NASDAQ:KPLT, secteur Commercial Services) jour 19.78 %, mois -19.49 %, prix 8.84 USD, capi 750065635.5392953, PER 4.3, volume x1.86 la normale
 - Arafura Rare Earths Limited (OTC:ARAFF, secteur Non-Energy Minerals) jour 18.77 %, mois 2.5 %, prix 0.1025 USD, capi 622645633.685185, PER None, volume x1.71 la normale
 - Biogen Inc. (NASDAQ:BIIB, secteur Health Technology) jour 18.71 %, mois 24.64 %, prix 308.25 USD, capi 45565585462.90868, PER 132.0, volume x4.92 la normale
@@ -37,7 +37,7 @@ POSITIONS ET INDICES :
 - Chaince Digital Holdings Inc. (NASDAQ:CD, secteur Technology Services) jour -25.12 %, mois -22.15 %, prix 4.5 USD, capi 495017116.47254574, PER None, volume x1.37 la normale
 - Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour -24.54 %, mois -18.3 %, prix 3.66 USD, capi 265344354.5443299, PER None, volume x4.92 la normale
 - Blue Bird Corporation (NASDAQ:BLBD, secteur Consumer Durables) jour -24.22 %, mois -24.93 %, prix 43.78 USD, capi 1372374432.152328, PER 5.1, volume x11.66 la normale
-- Strive, Inc. Class A (NASDAQ:ASST, secteur Finance) jour -19.88 %, mois -44.77 %, prix 11.73 USD, capi 1498097495.637295, PER None, volume x3.58 la normale
+- Strive, Inc. Class A (NASDAQ:ASST, secteur Finance) jour -19.88 %, mois -44.77 %, prix 11.73 USD, capi 1498097495.637295, PER None, volume x3.6 la normale
 - Lands' End, Inc. (NASDAQ:LE, secteur Retail Trade) jour -19.82 %, mois -26.34 %, prix 7.16 USD, capi 211536157.6976484, PER 0.7, volume x4.28 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
@@ -266,12 +266,12 @@ POSITIONS ET INDICES :
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -18.35 %, mois 196.67 %, prix 1.78 USD, capi 365636309.2477065, PER None, volume x0.04 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour -11.18 %, mois 195.08 %, prix 5.4 USD, capi 610934073.1578947, PER None, volume x1.38 la normale
 - TTEC Holdings, Inc. (NASDAQ:TTEC, secteur Technology Services) jour 7.2 %, mois 167.31 %, prix 4.17 USD, capi 205927304.02827764, PER None, volume x1.43 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 17.28 %, mois 152.14 %, prix 3.53 USD, capi 815182088.4518273, PER None, volume x5.68 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 17.28 %, mois 152.14 %, prix 3.53 USD, capi 815182088.4518273, PER None, volume x5.7 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 1.59 %, mois 135.38 %, prix 11.51 USD, capi 322339854.03177404, PER None, volume x1.4 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour 4.47 %, mois 128.94 %, prix 5.38 USD, capi 756263780.462136, PER None, volume x0.64 la normale
 - SELLAS Life Sciences Group, Inc. (NASDAQ:SLS, secteur Health Technology) jour 5.94 %, mois 102.52 %, prix 17.66 USD, capi 3600152806.704259, PER None, volume x0.65 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -0.72 %, mois 101.47 %, prix 2.055 USD, capi 303590906.97826093, PER 9.6, volume x0.55 la normale
-- Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 31.25 %, mois 94.85 %, prix 1.89 USD, capi 435423715.7910448, PER None, volume x7.83 la normale
+- Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 31.25 %, mois 94.85 %, prix 1.89 USD, capi 435423715.7910448, PER None, volume x7.84 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Clariane SE (LSIN:0OPS, secteur Health Services) jour 0.48 %, mois 48.51 %, prix 4.623 EUR, capi 1383177153.1620119, PER 130.6, volume x3.11 la normale
@@ -293,9 +293,9 @@ POSITIONS ET INDICES :
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -1.29 %, mois -5.61 %, prix 320.91 USD, capi 852211698877.9016, PER 13.5, volume x0.79 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.88 %, mois -7.56 %, prix 140.42 USD, capi 682783022552.49, PER 7.8, volume x0.7 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.62 %, mois -14.65 %, prix 43.23 USD, capi 396602965774.08026, PER 11.6, volume x0.88 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour -1.91 %, mois -1.04 %, prix 19.03 USD, capi 334660135742, PER 4.5, volume x0.66 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour -1.82 %, mois 0.38 %, prix 21.05 USD, capi 334660135742, PER 5.0, volume x0.74 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -1.78 %, mois 1.22 %, prix 14.88 USD, capi 334660135742, PER 3.5, volume x3.4 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Red Pfd Rg Shs Series -LL- (NYSE:BAC/PN, secteur Finance) jour -1.5 %, mois -0.34 %, prix 17.75 USD, capi 334660135742, PER 4.2, volume x1.12 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -NN- (NYSE:BAC/PO, secteur Finance) jour -1.89 %, mois 0.26 %, prix 15.6 USD, capi 334660135742, PER 3.7, volume x1.21 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Registered Shs Ser -SS- (NYSE:BAC/PS, secteur Finance) jour -1.96 %, mois 1.43 %, prix 17.02 USD, capi 334660135742, PER 4.1, volume x2.74 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -0.52 %, mois 48.68 %, prix 4.624 EUR, capi 1660552526, PER 130.6, volume x0.17 la normale
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.52 %, mois 14.06 %, prix 11.52 EUR, capi 1447045598, PER 14.5, volume x1.26 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] TSLA-SPCX Merger Talks: No Agreement Yet, Says Tesla Board Chair - TradingView
+- [Résultats d'entreprises] Zumiez (NASDAQ:ZUMZ) Issues Q4 2026 Earnings Guidance - MarketBeat
+- [Pays émergents] EIDO: A Bank-Heavy And Top-Heavy Portfolio Of Indonesian Stocks - Seeking Alpha
+- [Crypto] Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge - The Motley Fool
 - [Anthropic] Anthropic Stock Surges 44% in Six Sessions as AI Encryption Concerns Grow - Coinpaper
 - [Anthropic (FR)] Anthropic gagne 8 % en Bourse, à 121,04 dollars - Brief IA
 - [Marchés mondiaux] Growth Stocks Are on Sale as Strong Fundamentals Drive the Market Rally - Investing.com UK
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Boston Scientific Completes Multibillion-Dollar Senior Notes Offerings - The Globe and Mail
 - [Résultats d'entreprises] How Investors May Respond To Viper Energy Stock Earnings Beat - Simply Wall St
 - [Crypto] U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto - WSJ
-- [Anthropic] Anthropic Stock‘s 6-Day Surge Puts ‘IPO Bust’ Narrative to Rest - Barron's
-- [Marchés mondiaux] Anthropic stock hits fresh all-time high: what's driving Thursday's rally? - Invezz
-- [Banques centrales et taux] Les cours de l'or restent stables, mais leur reprise dépendra du marché du travail américain et de la Fed - Business AM
-- [Intelligence artificielle] The New York Times. . The debate over how to win the A.I. race has divided the Trump administration. Our White House and national security correspondent David Sanger explains why some federal officials favor caution in engaging with China, while others a - Facebook
