@@ -12,8 +12,8 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3664.0214 , jour -0.1 %, mois 1.09 %
 - VOLATILITY S&P 500 (TVC:VIX) : 18.45 USD, jour 0.44 %, mois -14.82 %
 - Gold (TVC:GOLD) : 3733.64 USD, jour 2.0 %, mois -5.39 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08097 USD, jour -0.07 %, mois -3.41 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 49530.6 EUR, jour -8.76 %, mois -27.73 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08151 USD, jour -0.02 %, mois -3.36 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 49776.14 EUR, jour -8.31 %, mois -27.37 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.093 , jour 0.49 %, mois 3.58 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,7 +30,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : plus fortes baisses :
 - PT GoTo Gojek Tokopedia Tbk (OTC:GTOFF, secteur Technology Services) jour -47.99 %, mois -48.33 %, prix 0.00775 USD, capi 1486013958, PER 204.2, volume x0.98 la normale
-- C3.ai, Inc. Class A (NYSE:AI, secteur Technology Services) jour -34.46 %, mois -37.04 %, prix 7.19 USD, capi 1130842231.2835004, PER None, volume x7.54 la normale
+- C3.ai, Inc. Class A (NYSE:AI, secteur Technology Services) jour -34.46 %, mois -37.04 %, prix 7.19 USD, capi 1130842231.2835004, PER None, volume x7.55 la normale
 - Build-A-Bear Workshop, Inc. (NYSE:BBW, secteur Retail Trade) jour -33.74 %, mois -39.61 %, prix 17.81 USD, capi 219407349.19419643, PER 4.9, volume x9.15 la normale
 - Hovnanian Enterprises, Inc. Pfd Shs Series A (NASDAQ:HOVNP, secteur Consumer Durables) jour -31.14 %, mois -44.16 %, prix 7.12 USD, capi 505339556, PER 8.2, volume x18.67 la normale
 - Victoria's Secret & Company (NYSE:VSXY, secteur Retail Trade) jour -28.32 %, mois -31.32 %, prix 69.26 USD, capi 5524457120.6877775, PER 15.7, volume x7.85 la normale
@@ -41,7 +41,7 @@ POSITIONS ET INDICES :
 - Lands' End, Inc. (NASDAQ:LE, secteur Retail Trade) jour -19.82 %, mois -26.34 %, prix 7.16 USD, capi 211536157.6976484, PER 0.7, volume x4.28 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- Silicon Valley Acquisition Corp. Class A (NASDAQ:SVAQ, secteur Finance) jour 3.51 %, mois 4.43 %, prix 10.61 USD, capi 311095287.2634146, PER 155.1, volume x753.71 la normale
+- Silicon Valley Acquisition Corp. Class A (NASDAQ:SVAQ, secteur Finance) jour 3.51 %, mois 4.43 %, prix 10.61 USD, capi 311095287.2634146, PER 155.1, volume x753.74 la normale
 - Sibanye Stillwater Limited (OTC:SBYSF, secteur Non-Energy Minerals) jour 18.32 %, mois 3.54 %, prix 2.248 USD, capi 6363114875.676527, PER 7.5, volume x635.92 la normale
 - ENEOS Holdings, Inc. (OTC:JXHGF, secteur Energy Minerals) jour 5.48 %, mois -12.34 %, prix 7.32 USD, capi 19469602324.217102, PER 4.4, volume x386.67 la normale
 - Iron Horse Acquisitions II Corp. Units Const of 1 Shs + 1/2 Wt + 1 Rt (NASDAQ:IRHOU, secteur Finance) jour -2.76 %, mois -0.2 %, prix 10.21 USD, capi 297304807, PER 66.6, volume x225.22 la normale
@@ -266,7 +266,7 @@ POSITIONS ET INDICES :
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -18.35 %, mois 196.67 %, prix 1.78 USD, capi 365636309.2477065, PER None, volume x0.04 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour -11.18 %, mois 195.08 %, prix 5.4 USD, capi 610934073.1578947, PER None, volume x1.38 la normale
 - TTEC Holdings, Inc. (NASDAQ:TTEC, secteur Technology Services) jour 7.2 %, mois 167.31 %, prix 4.17 USD, capi 205927304.02827764, PER None, volume x1.43 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 17.28 %, mois 152.14 %, prix 3.53 USD, capi 815182088.4518273, PER None, volume x5.66 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 17.28 %, mois 152.14 %, prix 3.53 USD, capi 815182088.4518273, PER None, volume x5.68 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 1.59 %, mois 135.38 %, prix 11.51 USD, capi 322339854.03177404, PER None, volume x1.4 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour 4.47 %, mois 128.94 %, prix 5.38 USD, capi 756263780.462136, PER None, volume x0.64 la normale
 - SELLAS Life Sciences Group, Inc. (NASDAQ:SLS, secteur Health Technology) jour 5.94 %, mois 102.52 %, prix 17.66 USD, capi 3600152806.704259, PER None, volume x0.65 la normale
@@ -293,9 +293,9 @@ POSITIONS ET INDICES :
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -1.29 %, mois -5.61 %, prix 320.91 USD, capi 852211698877.9016, PER 13.5, volume x0.79 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.88 %, mois -7.56 %, prix 140.42 USD, capi 682783022552.49, PER 7.8, volume x0.7 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.62 %, mois -14.65 %, prix 43.23 USD, capi 396602965774.08026, PER 11.6, volume x0.88 la normale
-- Bank of America Corp Deposit Shs Repr 1/1000th Non-Cum Red Perp Pfd Shs Series GG (NYSE:BAC/PB, secteur Finance) jour -2.3 %, mois -0.75 %, prix 21.27 USD, capi 334660135742, PER 5.1, volume x0.54 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -NN- (NYSE:BAC/PO, secteur Finance) jour -1.89 %, mois 0.26 %, prix 15.6 USD, capi 334660135742, PER 3.7, volume x1.21 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -QQ- (NYSE:BAC/PQ, secteur Finance) jour -1.16 %, mois 1.93 %, prix 15.29 USD, capi 334660135742, PER 3.6, volume x0.59 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour -1.91 %, mois -1.04 %, prix 19.03 USD, capi 334660135742, PER 4.5, volume x0.66 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Perp Red Pfd Registered Shs Ser -HH- (NYSE:BAC/PK, secteur Finance) jour -1.82 %, mois 0.38 %, prix 21.05 USD, capi 334660135742, PER 5.0, volume x0.74 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -1.78 %, mois 1.22 %, prix 14.88 USD, capi 334660135742, PER 3.5, volume x3.4 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -0.52 %, mois 48.68 %, prix 4.624 EUR, capi 1660552526, PER 130.6, volume x0.17 la normale
@@ -310,6 +310,14 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.52 %, mois 14.06 %, prix 11.52 EUR, capi 1447045598, PER 14.5, volume x1.26 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Surges 44% in Six Sessions as AI Encryption Concerns Grow - Coinpaper
+- [Anthropic (FR)] Anthropic gagne 8 % en Bourse, à 121,04 dollars - Brief IA
+- [Marchés mondiaux] Growth Stocks Are on Sale as Strong Fundamentals Drive the Market Rally - Investing.com UK
+- [Banques centrales et taux] Trump affirme avoir reçu un appel du patron de la Fed, une semaine avant une décision monétaire - TradingView
+- [Rachats et fusions] DASH: SEC Form 425 filed by DoorDash Inc. - Quantisnow
+- [Résultats d'entreprises] Ulta Beauty Raises Annual Profit Forecast After $5.90 Q3 Earnings Beat - AskTraders.com
+- [Petites valeurs en croissance] Sierra Madre Gold & Silver Stock Surges as La Guitarra Production and Expansion Prospects Fuel Growth Optimism - kalkine.ca
+- [Défense, énergie, matières premières] Greatland Resources Heads These 3 Australian Defensive Stocks To Watch - Yahoo Finance
 - [Marchés mondiaux] Anthropic shares hit a new high in U.S. pre-market trading. Will the rally continue? - Oninvest
 - [Rachats et fusions] A display-film maker's shareholders would receive $315 million worth of Peace shares if the merger closes - Stock Titan
 - [Rachats et fusions] Tesla chair: No deal yet on potential SpaceX merger - Breakingthenews.net
@@ -452,11 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Anthropic stock hits fresh all-time high: what's driving Thursday's rally? - Invezz
 - [Banques centrales et taux] Les cours de l'or restent stables, mais leur reprise dépendra du marché du travail américain et de la Fed - Business AM
 - [Intelligence artificielle] The New York Times. . The debate over how to win the A.I. race has divided the Trump administration. Our White House and national security correspondent David Sanger explains why some federal officials favor caution in engaging with China, while others a - Facebook
-- [Résultats d'entreprises] How Investors May Respond To Viper Energy Stock Earnings Beat - Simply Wall St
-- [Petites valeurs en croissance] Boston Scientific (BSX) Could Be 11% Undervalued After FDA Approval - Simply Wall St
-- [Petites valeurs en croissance] How Rising Gun Background Checks Made Sportsman's Warehouse (NASDAQ:SPWH) a Talking Point - kalkine.com
-- [Défense, énergie, matières premières] Top Defense Stocks Worth Watching - December 3rd - MarketBeat
-- [Crypto] Crypto Prices Plunge on Fears of A.I. Attacks on Foundations of Encryption - The New York Times
-- [Anthropic] Why Anthropic Stock is Climbing Today - TradingView
-- [Anthropic (FR)] Anthropic atteint un niveau record alors que le repli post-introduction en bourse s'estompe - TradingView
-- [Marchés mondiaux] European stocks end flat as banks slide and chipmakers rally - MLQ.ai
