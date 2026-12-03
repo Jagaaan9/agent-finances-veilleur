@@ -11,26 +11,26 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22536.63 HKD, jour -0.56 %, mois -3.98 %
 - SSE Composite Index (SSE:000001) : 3664.0214 , jour -0.1 %, mois 1.09 %
 - VOLATILITY S&P 500 (TVC:VIX) : 18.45 USD, jour 0.44 %, mois -14.82 %
-- Gold (TVC:GOLD) : 3731.775 USD, jour -0.05 %, mois -5.04 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08173 USD, jour 0 %, mois -3.34 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 49442.19 EUR, jour -8.93 %, mois -27.86 %
+- Gold (TVC:GOLD) : 3730.43 USD, jour -0.09 %, mois -5.08 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08168 USD, jour -0.0 %, mois -3.34 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 49331.93 EUR, jour -9.13 %, mois -28.02 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.093 , jour 0.49 %, mois 3.58 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Frontage Holdings Corp. (OTC:FGHQF, secteur Health Technology) jour 51.43 %, mois 51.43 %, prix 0.265 USD, capi 540212796.7434053, PER 51.0, volume x2.2 la normale
-- Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 39.12 %, mois 74.01 %, prix 26.05 USD, capi 453332802.41121495, PER None, volume x11.18 la normale
+- Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 39.12 %, mois 74.01 %, prix 26.05 USD, capi 453332802.41121495, PER None, volume x11.19 la normale
 - Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 31.25 %, mois 94.85 %, prix 1.89 USD, capi 435423715.7910448, PER None, volume x7.85 la normale
 - Netskope, Inc. Class A (NASDAQ:NTSK, secteur Technology Services) jour 30.76 %, mois 68.51 %, prix 37.03 USD, capi 15130003241.00318, PER None, volume x3.23 la normale
 - Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour 27.64 %, mois 76.85 %, prix 56.15 USD, capi 14925572030.156853, PER None, volume x4.27 la normale
 - Bambusa Therapeutics, Inc. (NASDAQ:BBTX, secteur Health Technology) jour 21.1 %, mois 21.47 %, prix 19.63 USD, capi 976825554.4805675, PER None, volume x0.99 la normale
-- IonQ, Inc. (NYSE:IONQ, secteur Electronic Technology) jour 20.32 %, mois 19.78 %, prix 34.64 USD, capi 14980506550.341093, PER 90.7, volume x3.52 la normale
+- IonQ, Inc. (NYSE:IONQ, secteur Electronic Technology) jour 20.32 %, mois 19.78 %, prix 34.64 USD, capi 14980506550.341093, PER 90.7, volume x3.53 la normale
 - Katapult Holdings, Inc. (NASDAQ:KPLT, secteur Commercial Services) jour 19.78 %, mois -19.49 %, prix 8.84 USD, capi 750065635.5392953, PER 4.3, volume x1.86 la normale
 - Capital Power Corporation (OTC:CPXWF, secteur Utilities) jour 18.86 %, mois 26.71 %, prix 57.78 USD, capi 9099657182.02784, PER None, volume x13.44 la normale
 - Arafura Rare Earths Limited (OTC:ARAFF, secteur Non-Energy Minerals) jour 18.77 %, mois 2.5 %, prix 0.1025 USD, capi 622645633.685185, PER None, volume x1.71 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - PT GoTo Gojek Tokopedia Tbk (OTC:GTOFF, secteur Technology Services) jour -47.99 %, mois -48.33 %, prix 0.00775 USD, capi 1486013958, PER 204.2, volume x0.98 la normale
-- C3.ai, Inc. Class A (NYSE:AI, secteur Technology Services) jour -34.46 %, mois -37.04 %, prix 7.19 USD, capi 1130842231.2835004, PER None, volume x7.57 la normale
+- C3.ai, Inc. Class A (NYSE:AI, secteur Technology Services) jour -34.46 %, mois -37.04 %, prix 7.19 USD, capi 1130842231.2835004, PER None, volume x7.58 la normale
 - Build-A-Bear Workshop, Inc. (NYSE:BBW, secteur Retail Trade) jour -33.74 %, mois -39.61 %, prix 17.81 USD, capi 219407349.19419643, PER 4.9, volume x9.15 la normale
 - Hovnanian Enterprises, Inc. Pfd Shs Series A (NASDAQ:HOVNP, secteur Consumer Durables) jour -31.14 %, mois -44.16 %, prix 7.12 USD, capi 505339556, PER 8.2, volume x18.67 la normale
 - Victoria's Secret & Company (NYSE:VSXY, secteur Retail Trade) jour -28.32 %, mois -31.32 %, prix 69.26 USD, capi 5524457120.6877775, PER 15.7, volume x7.86 la normale
@@ -286,16 +286,16 @@ POSITIONS ET INDICES :
 - Airtel Mobile Commerce NV (LSE:AMC, secteur Commercial Services) jour 0.45 %, mois 19.64 %, prix 223 GBX, capi 5994000077, PER None, volume x0.99 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.26 %, mois 2.46 %, prix 42.52 USD, capi 3547238688721, PER 2.2, volume x0.27 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.09 %, mois 3.53 %, prix 42.82 USD, capi 3547238688721, PER 2.2, volume x0.92 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.26 %, mois 2.46 %, prix 42.52 USD, capi 3547238688721, PER 2.2, volume x0.27 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -2.53 %, mois 1.81 %, prix 50.53 USD, capi 1652098561976, PER 1.7, volume x0.3 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 5.78 %, mois -11.49 %, prix 761.1 USD, capi 974919128881.5531, PER 10.3, volume x0.86 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -1.29 %, mois -5.61 %, prix 320.91 USD, capi 852211698877.9016, PER 13.5, volume x0.83 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.88 %, mois -7.56 %, prix 140.42 USD, capi 682783022552.49, PER 7.8, volume x0.71 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.62 %, mois -14.65 %, prix 43.23 USD, capi 396602965774.08026, PER 11.6, volume x0.88 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Registered Shs Ser -SS- (NYSE:BAC/PS, secteur Finance) jour -1.96 %, mois 1.43 %, prix 17.02 USD, capi 334660135742, PER 4.1, volume x2.74 la normale
 - Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -QQ- (NYSE:BAC/PQ, secteur Finance) jour -1.16 %, mois 1.93 %, prix 15.29 USD, capi 334660135742, PER 3.6, volume x0.59 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th Non-Cum Red Perp Pfd Rg Shs Series -NN- (NYSE:BAC/PO, secteur Finance) jour -1.89 %, mois 0.26 %, prix 15.6 USD, capi 334660135742, PER 3.7, volume x1.21 la normale
-- Bank of America Corp Depositary Shs Repr 1/1000th 4.125 % Non-Cum Red Pfd Rg Shs Series -PP- (NYSE:BAC/PP, secteur Finance) jour -1.78 %, mois 1.22 %, prix 14.88 USD, capi 334660135742, PER 3.5, volume x3.4 la normale
+- Bank of America Corp Depositary Shs Repr 1/1000th Perp Non-Cum Pfd Registered Shs Series -KK- (NYSE:BAC/PM, secteur Finance) jour -1.91 %, mois -1.04 %, prix 19.03 USD, capi 334660135742, PER 4.5, volume x0.66 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour -0.52 %, mois 48.68 %, prix 4.624 EUR, capi 1660552526, PER 130.6, volume x0.17 la normale
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.52 %, mois 14.06 %, prix 11.52 EUR, capi 1447045598, PER 14.5, volume x1.26 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] La dette française respire pendant que Jensen Huang passe sur le gril - Bourse Direct
+- [Intelligence artificielle] Nvidia hearing puts AI chip export controls in the spotlight - WBAL-TV
+- [Intelligence artificielle] Huang’s Bruising Senate Testimony Exposes GOP Fissure With Trump - Bloomberg.com
+- [Crypto] Bitcoin slid on a cryptography warning that never said which systems were at risk - CoinDesk
 - [Pays émergents] Templeton Emerging Markets Income Fund updates bylaws and trust agreement - Investing.com India
 - [Marchés mondiaux] Cybersecurity Stocks Rally as Dow Ends Seven-Day Winning Streak - Demokratis.co.id
 - [Intelligence artificielle] Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus - Yahoo Finance
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Hasn't Traded This Low Since July. Is It Time to Buy the Dip on Bitcoin? - Nasdaq
 - [Crypto] XRP price at Dec 3, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] AI memory chip crunch pushes customers to brace for prolonged shortage - Deloitte
-- [Intelligence artificielle] Wall Street would rather own Uncrustables than Nvidia right now - Yahoo Finance
-- [Rachats et fusions] The Hershey Company Announces Intent to Acquire BUILT Brands - Quantisnow
-- [Résultats d'entreprises] Booz Allen Soars 12% as SAIC Raises Guidance and NSA Urges Post-Quantum Encryption Push - TIKR.com
-- [Petites valeurs en croissance] How a Jump in November Gun Background Checks Put Academy Sports and Outdoors (NASDAQ:ASO) in Focus - kalkine.com
