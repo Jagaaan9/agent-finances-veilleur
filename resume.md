@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44443.84 EUR, jour -9.22 %, mois -35.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44406.5 EUR, jour -9.3 %, mois -35.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -22,9 +22,9 @@ POSITIONS ET INDICES :
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour 23.86 %, mois -24.09 %, prix 5.45 USD, capi 528019155.06818175, PER None, volume x0.8 la normale
 - City Therapeutics, Inc. (NASDAQ:CTY, secteur Health Technology) jour 23.04 %, mois 54.41 %, prix 29.91 USD, capi 1604212951.7708762, PER None, volume x1.17 la normale
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour 21.49 %, mois -52.43 %, prix 1.47 USD, capi 323213792.3057851, PER None, volume x2.42 la normale
-- SentinelOne, Inc. Class A (NYSE:S, secteur Technology Services) jour 19.98 %, mois 38.71 %, prix 31.89 USD, capi 11099286828.406322, PER None, volume x3.6 la normale
+- SentinelOne, Inc. Class A (NYSE:S, secteur Technology Services) jour 19.98 %, mois 38.71 %, prix 31.89 USD, capi 11099286828.406322, PER None, volume x3.61 la normale
 - Jumia Technologies AG Sponsored ADR (NYSE:JMIA, secteur Technology Services) jour 19.34 %, mois -18.34 %, prix 4.32 USD, capi 450935686, PER None, volume x1.24 la normale
-- Alvotech (NASDAQ:ALVO, secteur Health Technology) jour 19.26 %, mois -7.68 %, prix 4.21 USD, capi 1503391013.1189802, PER None, volume x7.68 la normale
+- Alvotech (NASDAQ:ALVO, secteur Health Technology) jour 19.26 %, mois -7.68 %, prix 4.21 USD, capi 1503391013.1189802, PER None, volume x7.69 la normale
 - Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour 18.31 %, mois -8.26 %, prix 4.33 USD, capi 313918334.6393442, PER None, volume x1.96 la normale
 - Aspen Neuroscience, Inc. (NASDAQ:ASPE, secteur Health Technology) jour 15.41 %, mois 26.01 %, prix 15.02 USD, capi 436760582.3864771, PER None, volume x0.9 la normale
 
@@ -264,7 +264,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour 1.03 %, mois 238.75 %, prix 216.19 USD, capi 707805856.9335483, PER None, volume x0.29 la normale
-- Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 1.48 %, mois 211.54 %, prix 5.48 USD, capi 619984966.4222223, PER None, volume x0.89 la normale
+- Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 1.48 %, mois 211.54 %, prix 5.48 USD, capi 619984966.4222223, PER None, volume x0.9 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour 3.37 %, mois 183.08 %, prix 1.84 USD, capi 377961110.8314607, PER None, volume x0.04 la normale
 - TTEC Holdings, Inc. (NASDAQ:TTEC, secteur Technology Services) jour 0.48 %, mois 168.59 %, prix 4.19 USD, capi 206914962.92086333, PER None, volume x0.84 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -4.53 %, mois 145.09 %, prix 3.37 USD, capi 778233321.94051, PER None, volume x1.07 la normale
@@ -294,7 +294,7 @@ POSITIONS ET INDICES :
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345321162727.6904, PER 14.9, volume x0.92 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1604066848739, PER 1.7, volume x0.26 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.47 %, mois -11.65 %, prix 727.08 USD, capi 931341699998.4618, PER 9.8, volume x0.87 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.95 %, mois -8.14 %, prix 317.85 USD, capi 844085527076.6925, PER 13.3, volume x0.82 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.95 %, mois -8.14 %, prix 317.85 USD, capi 844085527076.6925, PER 13.3, volume x0.83 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -5.77 %, mois -9.62 %, prix 132.32 USD, capi 711825541306.7623, PER 7.4, volume x0.73 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.99 %, mois -17.63 %, prix 42.8 USD, capi 392985907247.18994, PER 11.5, volume x0.67 la normale
 
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Le créateur de ChatGPT tente d'accélérer les rentrées d'argent avant l'IPO - Zonebourse Suisse
+- [Rachats et fusions] Investors agree to pay $10 for each share-and-warrant unit if the Bluerock (BLRK) and Yellow.ai deal closes. - Stock Titan
+- [Résultats d'entreprises] JetBlue Airways Sees Resilient Demand, Growing Confidence in 2028 Profit Goal - Yahoo Finance
+- [Pays émergents] Which Emerging Markets Are Truly Investable? Regulators Can Strengthen Their Case - CFA Institute Research and Policy Center
+- [Crypto] Bitcoin faces a race against time to prepare for quantum threat - CNBC
+- [Crypto] Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - The Motley Fool
 - [Intelligence artificielle] Drops for Nvidia and other AI stocks erase Wall Street’s gain for the week - The Business Journal
 - [Intelligence artificielle] 5 Top AI Semiconductor Stocks to Buy for 2027 - Yahoo Finance
 - [Rachats et fusions] Oak View Group Eyes Early Oakland Arena Takeover as Coliseum Sale Drags On - TicketNews
@@ -453,10 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Anthropic et OpenAI font l’objet d’enquêtes officielles de l’Union européenne (UE) sur les évasions d’agents d’IA, selon Bloomberg - Zonebourse Suisse
 - [Anthropic (FR)] Anthropic et OpenAI visés par des enquêtes officielles de l’UE sur des violations impliquant des agents d’IA, selon Bloomberg - Zonebourse Suisse
 - [Intelligence artificielle] Nvidia and other AI stocks drag down Wall Street, even as the majority of US stocks rise - Idaho State Journal
-- [Intelligence artificielle] AI’s Other Opportunity and Risk: Connecting the Chips - Center for European Policy Analysis (CEPA)
-- [Intelligence artificielle] Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - The Globe and Mail
-- [Petites valeurs en croissance] ExxonMobil Holdings (XOM) Sets Out 2027 Growth Plans, Is It Still 11% Undervalued? - Simply Wall St
-- [Défense, énergie, matières premières] Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip? - The Globe and Mail
-- [Crypto] Bitcoin Slides Below $50,000 on AI-Driven Encryption Fears - Bloomberg.com
-- [Anthropic] Here's What Anthropic Stock Is Really Worth, According to the "Dean of Valuation" (Hint: It's Overvalued) - The Motley Fool
-- [Anthropic (FR)] OpenAI en retard sur ses objectifs : 
+- [Intelligence artificielle] AI’s Other
