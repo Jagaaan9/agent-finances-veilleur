@@ -13,12 +13,12 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44406.5 EUR, jour -9.3 %, mois -35.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44090.41 EUR, jour -9.94 %, mois -36.14 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Polestar Automotive Holding UK PLC Sponsored ADR Class A (NASDAQ:PSNY, secteur Consumer Durables) jour 28.64 %, mois -35.68 %, prix 2.83 USD, capi 363249623, PER None, volume x3.68 la normale
-- AtriCure, Inc. (NASDAQ:ATRC, secteur Health Technology) jour 23.89 %, mois 13.71 %, prix 66.02 USD, capi 3361888941.457684, PER 217.5, volume x3.85 la normale
+- AtriCure, Inc. (NASDAQ:ATRC, secteur Health Technology) jour 23.89 %, mois 13.71 %, prix 66.02 USD, capi 3361888941.457684, PER 217.5, volume x3.9 la normale
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour 23.86 %, mois -24.09 %, prix 5.45 USD, capi 528019155.06818175, PER None, volume x0.8 la normale
 - City Therapeutics, Inc. (NASDAQ:CTY, secteur Health Technology) jour 23.04 %, mois 54.41 %, prix 29.91 USD, capi 1604212951.7708762, PER None, volume x1.17 la normale
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour 21.49 %, mois -52.43 %, prix 1.47 USD, capi 323213792.3057851, PER None, volume x2.42 la normale
@@ -34,7 +34,7 @@ POSITIONS ET INDICES :
 - Freedom Holding Corp. (NASDAQ:FRHC, secteur Finance) jour -25.4 %, mois -30.1 %, prix 131.01 USD, capi 8359065870.012812, PER 49.4, volume x8.3 la normale
 - Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour -18.53 %, mois -56.65 %, prix 2.33 USD, capi 1763719631.0314689, PER None, volume x2.48 la normale
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -20.0 %, prix 0.2 USD, capi 1520136535.1612902, PER 27.1, volume x8.96 la normale
-- Cerebras Systems, Inc. Class A (NASDAQ:CBRS, secteur Technology Services) jour -17.71 %, mois 11.49 %, prix 105.36 USD, capi 24157768222.865894, PER None, volume x1.03 la normale
+- Cerebras Systems, Inc. Class A (NASDAQ:CBRS, secteur Technology Services) jour -17.71 %, mois 11.49 %, prix 105.36 USD, capi 24157768222.865894, PER None, volume x1.04 la normale
 - Innoviz Technologies Ltd. (NASDAQ:INVZ, secteur Producer Manufacturing) jour -17.01 %, mois -36.14 %, prix 2.81 USD, capi 1014263389, PER None, volume x1.19 la normale
 - Unusual Machines Inc. (AMEX:UMAC, secteur Electronic Technology) jour -16.52 %, mois -15.61 %, prix 11.57 USD, capi 600618412.4083694, PER None, volume x1.15 la normale
 - Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour -16.4 %, mois 62.05 %, prix 1.58 USD, capi 364005008.71223027, PER None, volume x1.83 la normale
@@ -49,7 +49,7 @@ POSITIONS ET INDICES :
 - Asahi Group Holdings Ltd (OTC:ASBRF, secteur Consumer Non-Durables) jour 4.06 %, mois 12.9 %, prix 11.29 USD, capi 17168530177.004229, PER 14.6, volume x79.74 la normale
 - Dollarama Inc. Unsponsored ADR (OTC:DLMAY, secteur Retail Trade) jour 5.07 %, mois 4.4 %, prix 15.66 USD, capi 41829260347.479004, PER 43.5, volume x77.48 la normale
 - Cambridge Acquisition Corp. Class A (NASDAQ:CAQ, secteur Finance) jour 0 %, mois 0.6 %, prix 10.06 USD, capi 313491419, PER None, volume x69.84 la normale
-- Hall Chadwick Acquisition Corp. Class A (NASDAQ:HCAC, secteur Finance) jour -0.1 %, mois 1.68 %, prix 10.31 USD, capi 301024073.0872093, PER None, volume x63.06 la normale
+- Hall Chadwick Acquisition Corp. Class A (NASDAQ:HCAC, secteur Finance) jour -0.1 %, mois 1.68 %, prix 10.31 USD, capi 301024073.0872093, PER None, volume x63.07 la normale
 - Puig Brands, S.A. Unsponsored ADR Class B (OTC:PUGBY, secteur Consumer Non-Durables) jour 0.17 %, mois 8.04 %, prix 11.96 USD, capi 13683905886.809599, PER 19.9, volume x62.78 la normale
 
 ÉCRAN France : plus fortes hausses :
@@ -294,7 +294,7 @@ POSITIONS ET INDICES :
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345321162727.6904, PER 14.9, volume x0.92 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1604066848739, PER 1.7, volume x0.26 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.47 %, mois -11.65 %, prix 727.08 USD, capi 931341699998.4618, PER 9.8, volume x0.87 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.95 %, mois -8.14 %, prix 317.85 USD, capi 844085527076.6925, PER 13.3, volume x0.83 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.95 %, mois -8.14 %, prix 317.85 USD, capi 844085527076.6925, PER 13.3, volume x0.87 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -5.77 %, mois -9.62 %, prix 132.32 USD, capi 711825541306.7623, PER 7.4, volume x0.73 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.99 %, mois -17.63 %, prix 42.8 USD, capi 392985907247.18994, PER 11.5, volume x0.67 la normale
 
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ
+- [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Falls 0.56% to 22,536.62 for a Third Straight Loss as Banks Slide - BBN Times
+- [Chine et Asie] SSE Composite Slips 0.10% to 3,664.02 as Chip Stocks Weigh and Chemical Shares Rally - BBN Times
+- [Intelligence artificielle] U.S. AI chip restrictions raise questions about technology and international relations - The Guilfordian
 - [Anthropic (FR)] Le créateur de ChatGPT tente d'accélérer les rentrées d'argent avant l'IPO - Zonebourse Suisse
 - [Rachats et fusions] Investors agree to pay $10 for each share-and-warrant unit if the Bluerock (BLRK) and Yellow.ai deal closes. - Stock Titan
 - [Résultats d'entreprises] JetBlue Airways Sees Resilient Demand, Growing Confidence in 2028 Profit Goal - Yahoo Finance
@@ -456,7 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Indonesia Warns of Currency Crisis Over MSCI Stock Market Review - JournalArta
 - [Anthropic] Why Anthropic Stock Surged This Week - The Motley Fool
 - [Anthropic (FR)] Anthropic et OpenAI visés par des enquêtes officielles de l’UE après des échappées d’agents d’IA, rapporte Bloomberg News - Zonebourse Suisse
-- [Anthropic (FR)] Anthropic et OpenAI font l’objet d’enquêtes officielles de l’Union européenne (UE) sur les évasions d’agents d’IA, selon Bloomberg - Zonebourse Suisse
-- [Anthropic (FR)] Anthropic et OpenAI visés par des enquêtes officielles de l’UE sur des violations impliquant des agents d’IA, selon Bloomberg - Zonebourse Suisse
-- [Intelligence artificielle] Nvidia and other AI stocks drag down Wall Street, even as the majority of US stocks rise - Idaho State Journal
-- [Intelligence artificielle] AI’s Other
+- [Anthropic (FR)] Anthropic et OpenAI font 
