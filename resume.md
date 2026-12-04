@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44717.26 EUR, jour -8.66 %, mois -35.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44443.84 EUR, jour -9.22 %, mois -35.63 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -289,12 +289,12 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3543629028809, PER 2.2, volume x0.5 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3543629028809, PER 2.2, volume x0.35 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3469859869559.101, PER 14.7, volume x0.7 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3469859869559.101, PER 14.7, volume x0.71 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3466855056500.636, PER 14.9, volume x0.67 la normale
-- NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345321162727.6904, PER 14.9, volume x0.91 la normale
+- NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345321162727.6904, PER 14.9, volume x0.92 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1604066848739, PER 1.7, volume x0.26 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.47 %, mois -11.65 %, prix 727.08 USD, capi 931341699998.4618, PER 9.8, volume x0.86 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.95 %, mois -8.14 %, prix 317.85 USD, capi 844085527076.6925, PER 13.3, volume x0.8 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.47 %, mois -11.65 %, prix 727.08 USD, capi 931341699998.4618, PER 9.8, volume x0.87 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.95 %, mois -8.14 %, prix 317.85 USD, capi 844085527076.6925, PER 13.3, volume x0.82 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -5.77 %, mois -9.62 %, prix 132.32 USD, capi 711825541306.7623, PER 7.4, volume x0.73 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.99 %, mois -17.63 %, prix 42.8 USD, capi 392985907247.18994, PER 11.5, volume x0.67 la normale
 
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Drops for Nvidia and other AI stocks erase Wall Street’s gain for the week - The Business Journal
+- [Intelligence artificielle] 5 Top AI Semiconductor Stocks to Buy for 2027 - Yahoo Finance
+- [Rachats et fusions] Oak View Group Eyes Early Oakland Arena Takeover as Coliseum Sale Drags On - TicketNews
+- [Rachats et fusions] SPKL amends S-4 for ZincFive merger, Amendment No. 3 - Quantisnow
+- [Petites valeurs en croissance] Ouster (OUST) On Exyn Nexys Win Looks Undervalued Or Already Priced In - Simply Wall St
+- [Défense, énergie, matières premières] Defensive Stocks Caught in Market Rout as Focus Turns to Earnings, Shareholder Returns - bloomingbit
+- [Crypto] XRP price at Dec 4, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters
 - [Marchés mondiaux] Europe's Santa Claus rally gets a head start on Wall Street - marketscreener.com
 - [Banques centrales et taux] Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l'épreuve la fragile reprise des actions américaines - TradingView
@@ -452,10 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip? - The Globe and Mail
 - [Crypto] Bitcoin Slides Below $50,000 on AI-Driven Encryption Fears - Bloomberg.com
 - [Anthropic] Here's What Anthropic Stock Is Really Worth, According to the "Dean of Valuation" (Hint: It's Overvalued) - The Motley Fool
-- [Anthropic (FR)] OpenAI en retard sur ses objectifs : le risque pour la Bourse - https://www.leconseilpatrimoine.fr/
-- [Bourse de Paris et Europe] CAC40 : Paris recule légèrement, mais gagne 2,35 % sur la semaine - Le Revenu
-- [Banques centrales et taux] Etats-Unis : l’emploi subit un repli inattendu et place la Fed face à un dilemme - l'Opinion
-- [Banques centrales et taux] Emploi américain novembre 2026 : −6 000 postes, la Fed sous pression - https://www.leconseilpatrimoine.fr/
-- [Banques centrales et taux] Hassett ne voit pas de pression sur la Fed pour relever ses taux - Zonebourse Suisse
-- [Crypto] Crypto Brief - Lowenstein Crypto Newsletter - December 3, 2026 - JD Supra
-- [Crypto] Could Satoshi's Bitcoin Become the Market's Biggest Supply Shock? What Happens to BTC if the Estimated 1.1 Million Coins Are Sto
+- [Anthropic (FR)] OpenAI en retard sur ses objectifs : 
