@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 126 USD, jour 4.1 %, mois 13.0 %
@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42403.2 EUR, jour -13.39 %, mois -38.58 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42486.66 EUR, jour -13.22 %, mois -38.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -31,12 +31,12 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : plus fortes baisses :
 - China Rare Earth Holdings Limited (OTC:CREQF, secteur Non-Energy Minerals) jour -96.67 %, mois -99.98 %, prix 1e-05 USD, capi 249262540.29383, PER None, volume x138.4 la normale
 - PT GoTo Gojek Tokopedia Tbk (OTC:GTOFF, secteur Technology Services) jour -47.99 %, mois -48.33 %, prix 0.00775 USD, capi 1543168341, PER 204.2, volume x0.98 la normale
-- Freedom Holding Corp. (NASDAQ:FRHC, secteur Finance) jour -25.4 %, mois -30.1 %, prix 131.01 USD, capi 8359065870.012812, PER 49.4, volume x8.3 la normale
+- Freedom Holding Corp. (NASDAQ:FRHC, secteur Finance) jour -25.4 %, mois -30.1 %, prix 131.01 USD, capi 8359065870.012812, PER 49.4, volume x8.31 la normale
 - Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour -18.53 %, mois -56.65 %, prix 2.33 USD, capi 1763719631.0314689, PER None, volume x2.48 la normale
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -20.0 %, prix 0.2 USD, capi 1520136535.1612902, PER 27.1, volume x8.96 la normale
 - Cerebras Systems, Inc. Class A (NASDAQ:CBRS, secteur Technology Services) jour -17.71 %, mois 11.49 %, prix 105.36 USD, capi 24157768222.865894, PER None, volume x1.04 la normale
 - Innoviz Technologies Ltd. (NASDAQ:INVZ, secteur Producer Manufacturing) jour -17.01 %, mois -36.14 %, prix 2.81 USD, capi 1014263389, PER None, volume x1.19 la normale
-- Unusual Machines Inc. (AMEX:UMAC, secteur Electronic Technology) jour -16.52 %, mois -15.61 %, prix 11.57 USD, capi 600618412.4083694, PER None, volume x1.15 la normale
+- Unusual Machines Inc. (AMEX:UMAC, secteur Electronic Technology) jour -16.52 %, mois -15.61 %, prix 11.57 USD, capi 600618412.4083694, PER None, volume x1.16 la normale
 - Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour -16.4 %, mois 62.05 %, prix 1.58 USD, capi 364005008.71223027, PER None, volume x1.83 la normale
 - Bitdeer Technologies Group Class A (NASDAQ:BTDR, secteur Technology Services) jour -16.36 %, mois -50.61 %, prix 3.22 USD, capi 889347276.909091, PER None, volume x0.88 la normale
 
@@ -267,7 +267,7 @@ POSITIONS ET INDICES :
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 1.48 %, mois 211.54 %, prix 5.48 USD, capi 619984966.4222223, PER None, volume x0.9 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour 3.37 %, mois 183.08 %, prix 1.84 USD, capi 377961110.8314607, PER None, volume x0.04 la normale
 - TTEC Holdings, Inc. (NASDAQ:TTEC, secteur Technology Services) jour 0.48 %, mois 168.59 %, prix 4.19 USD, capi 206914962.92086333, PER None, volume x0.84 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -4.53 %, mois 145.09 %, prix 3.37 USD, capi 778233321.94051, PER None, volume x1.07 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -4.53 %, mois 145.09 %, prix 3.37 USD, capi 778233321.94051, PER None, volume x1.08 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 4.26 %, mois 140 %, prix 12 USD, capi 336062411.4682884, PER None, volume x0.96 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour 1.3 %, mois 114.57 %, prix 5.45 USD, capi 766103645.3345724, PER None, volume x0.62 la normale
 - SELLAS Life Sciences Group, Inc. (NASDAQ:SLS, secteur Health Technology) jour 2.38 %, mois 103.6 %, prix 18.08 USD, capi 3685773606.043035, PER None, volume x0.64 la normale
@@ -287,13 +287,13 @@ POSITIONS ET INDICES :
 - Sanofi SA (LSIN:0O59, secteur Health Technology) jour -1.25 %, mois 21.84 %, prix 99.77 EUR, capi 100479098743.44797, PER 30.0, volume x0.31 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3543629028809, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3543629028809, PER 2.2, volume x0.5 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3543629028809, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3469859869559.101, PER 14.7, volume x0.71 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3466855056500.636, PER 14.9, volume x0.67 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345321162727.6904, PER 14.9, volume x0.92 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1604066848739, PER 1.7, volume x0.26 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.47 %, mois -11.65 %, prix 727.08 USD, capi 931341699998.4618, PER 9.8, volume x0.87 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.47 %, mois -11.65 %, prix 727.08 USD, capi 931341699998.4618, PER 9.8, volume x0.88 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.95 %, mois -8.14 %, prix 317.85 USD, capi 844085527076.6925, PER 13.3, volume x0.87 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -5.77 %, mois -9.62 %, prix 132.32 USD, capi 711825541306.7623, PER 7.4, volume x0.73 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.99 %, mois -17.63 %, prix 42.8 USD, capi 392985907247.18994, PER 11.5, volume x0.67 la normale
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Résultats d'entreprises] Did Earnings Beat Just Shift Palantir Stock Investment Narrative? - Simply Wall St
+- [Crypto] Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - Nasdaq
+- [Crypto] Bitcoin Selloff Worsens. Even Elon Musk Can’t Stop It. - Barron's
+- [Crypto] Dogecoin price on Dec 5, 2026 at 5pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Les IA d'Anthropic et OpenAI mal protégées face au piratage - Boursorama
 - [Anthropic (FR)] Le créateur de ChatGPT tente d'accélérer les rentrées d'argent avant l'IPO - Zonebourse
 - [Marchés mondiaux] Europe's Santa Claus rally gets a head start on Wall Street - www.marketscreener.com
@@ -457,7 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Why Nvidia Stock Just Dropped Again - Nasdaq
 - [Crypto] Bitcoin breaks below $50,000 as quantum computing fears test investor confidence - Yahoo Finance
 - [Anthropic] Here's What Anthropic Stock Is Really Worth, According to the "Dean of Valuation" (Hint: It's Overvalued) - Nasdaq
-- [Bourse de Paris et Europe] L'Europe finit sans direction, nouvelle vague de ventes à New York - Boursorama
-- [Bourse de Paris et Europe] ACCOR Cours Action AC, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Les créations d'emplois US chutent de 6 000 en novembre : quel impact pour la Fed ? - TradingView
-- [Intelligence artificielle] Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - The Globe an
