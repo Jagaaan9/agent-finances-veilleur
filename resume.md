@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42521.32 EUR, jour -13.15 %, mois -38.41 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42077.32 EUR, jour -14.05 %, mois -39.05 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -32,7 +32,7 @@ POSITIONS ET INDICES :
 - China Rare Earth Holdings Limited (OTC:CREQF, secteur Non-Energy Minerals) jour -96.67 %, mois -99.98 %, prix 1e-05 USD, capi 249262540.29383, PER None, volume x138.4 la normale
 - PT GoTo Gojek Tokopedia Tbk (OTC:GTOFF, secteur Technology Services) jour -47.99 %, mois -48.33 %, prix 0.00775 USD, capi 1543168341, PER 204.2, volume x0.98 la normale
 - Freedom Holding Corp. (NASDAQ:FRHC, secteur Finance) jour -25.4 %, mois -30.1 %, prix 131.01 USD, capi 8359065870.012812, PER 49.4, volume x8.31 la normale
-- Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour -18.53 %, mois -56.65 %, prix 2.33 USD, capi 1763719631.0314689, PER None, volume x2.48 la normale
+- Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour -18.53 %, mois -56.65 %, prix 2.33 USD, capi 1763719631.0314689, PER None, volume x2.49 la normale
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -20.0 %, prix 0.2 USD, capi 1520136535.1612902, PER 27.1, volume x8.96 la normale
 - Cerebras Systems, Inc. Class A (NASDAQ:CBRS, secteur Technology Services) jour -17.71 %, mois 11.49 %, prix 105.36 USD, capi 24157768222.865894, PER None, volume x1.04 la normale
 - Innoviz Technologies Ltd. (NASDAQ:INVZ, secteur Producer Manufacturing) jour -17.01 %, mois -36.14 %, prix 2.81 USD, capi 1014263389, PER None, volume x1.19 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3543629028809, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3543629028809, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3469859869559.101, PER 14.7, volume x0.71 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3466855056500.636, PER 14.9, volume x0.67 la normale
-- NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345321162727.6904, PER 14.9, volume x0.93 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3466855056500.636, PER 14.9, volume x0.68 la normale
+- NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345321162727.6904, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1604066848739, PER 1.7, volume x0.26 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.47 %, mois -11.65 %, prix 727.08 USD, capi 931341699998.4618, PER 9.8, volume x0.88 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.95 %, mois -8.14 %, prix 317.85 USD, capi 844085527076.6925, PER 13.3, volume x0.87 la normale
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Why Bitcoin Keeps Falling - Yahoo Finance
+- [Crypto] Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin - Yahoo Finance
 - [Marchés mondiaux] AI spending doubts hammer Wall Street as Nvidia leads tech selloff - Investing.com
 - [Intelligence artificielle] Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily
 - [Petites valeurs en croissance] Mobileye (MBLY) Stock Still Looks Undervalued On Its Sales Base - Simply Wall St
@@ -459,5 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] 3 Chip Stocks to Consider if Nvidia Has You Worried - Nasdaq
 - [Intelligence artificielle] 3 Chip Stocks to Consider if Nvidia Has You Worried - Yahoo Finance
 - [Résultats d'entreprises] Kroger raises 2026 EPS outlook as identical sales grow just 0.1% in third quarter - Quantisnow
-- [Résultats d'entreprises] Earnings Beat Might Change The Case For Investing In DocuSign (DOCU) - Yahoo Finance
-- [Pays émergents] Rupiah Nears 18,200 as Oil and U.S. Rate Bets Rise - JournalArta
