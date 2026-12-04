@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41670.46 EUR, jour -14.89 %, mois -39.64 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42521.32 EUR, jour -13.15 %, mois -38.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,8 +287,8 @@ POSITIONS ET INDICES :
 - Sanofi SA (LSIN:0O59, secteur Health Technology) jour -1.25 %, mois 21.84 %, prix 99.77 EUR, capi 100479098743.44797, PER 30.0, volume x0.31 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3543629028809, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3543629028809, PER 2.2, volume x0.51 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3543629028809, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3469859869559.101, PER 14.7, volume x0.71 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3466855056500.636, PER 14.9, volume x0.67 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345321162727.6904, PER 14.9, volume x0.93 la normale
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] AI spending doubts hammer Wall Street as Nvidia leads tech selloff - Investing.com
+- [Intelligence artificielle] Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily
+- [Petites valeurs en croissance] Mobileye (MBLY) Stock Still Looks Undervalued On Its Sales Base - Simply Wall St
 - [Crypto] Why Bitcoin Keeps Falling - The Motley Fool
 - [Anthropic] Why Anthropic Stock Surged This Week - The Globe and Mail
 - [Chine et Asie] ChinaAMC Hang Seng Biotech ETF To Debut On Bursa On Dec 7 - BusinessToday Malaysia
@@ -458,6 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Kroger raises 2026 EPS outlook as identical sales grow just 0.1% in third quarter - Quantisnow
 - [Résultats d'entreprises] Earnings Beat Might Change The Case For Investing In DocuSign (DOCU) - Yahoo Finance
 - [Pays émergents] Rupiah Nears 18,200 as Oil and U.S. Rate Bets Rise - JournalArta
-- [Anthropic] Is Anthropic Stock a Buy at $121? - The Motley Fool
-- [Anthropic (FR)] La compagnie d'assurance japonaise Daiichi Life va déployer Mythos d'Anthropic pour renforcer sa cyberdéfense, - Boursorama
-- [Anthropic (FR)] Anthropic et OpenAI font l'objet d'enquêtes officielles de l'UE suite à des « évasions » d'agents IA, rapporte - Boursorama
