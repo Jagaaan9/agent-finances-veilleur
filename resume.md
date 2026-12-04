@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 126 USD, jour 4.1 %, mois 13.0 %
@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22272.53 HKD, jour -1.17 %, mois -5.03 %
 - SSE Composite Index (SSE:000001) : 3618.689 , jour -1.24 %, mois 0.37 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
-- Gold (TVC:GOLD) : 3791.24 USD, jour 1.54 %, mois -3.53 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08274 USD, jour 0.09 %, mois -3.25 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44368.93 EUR, jour -9.37 %, mois -35.73 %
+- Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44381.87 EUR, jour -9.35 %, mois -35.72 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -22,7 +22,7 @@ POSITIONS ET INDICES :
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour 23.86 %, mois -24.09 %, prix 5.45 USD, capi 528019155.06818175, PER None, volume x0.8 la normale
 - City Therapeutics, Inc. (NASDAQ:CTY, secteur Health Technology) jour 23.04 %, mois 54.41 %, prix 29.91 USD, capi 1604212951.7708762, PER None, volume x1.17 la normale
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour 21.49 %, mois -52.43 %, prix 1.47 USD, capi 323213792.3057851, PER None, volume x2.42 la normale
-- SentinelOne, Inc. Class A (NYSE:S, secteur Technology Services) jour 19.98 %, mois 38.71 %, prix 31.89 USD, capi 11099286828.406322, PER None, volume x3.59 la normale
+- SentinelOne, Inc. Class A (NYSE:S, secteur Technology Services) jour 19.98 %, mois 38.71 %, prix 31.89 USD, capi 11099286828.406322, PER None, volume x3.6 la normale
 - Jumia Technologies AG Sponsored ADR (NYSE:JMIA, secteur Technology Services) jour 19.34 %, mois -18.34 %, prix 4.32 USD, capi 450935686, PER None, volume x1.24 la normale
 - Alvotech (NASDAQ:ALVO, secteur Health Technology) jour 19.26 %, mois -7.68 %, prix 4.21 USD, capi 1503391013.1189802, PER None, volume x7.68 la normale
 - Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour 18.31 %, mois -8.26 %, prix 4.33 USD, capi 313918334.6393442, PER None, volume x1.96 la normale
@@ -96,15 +96,15 @@ POSITIONS ET INDICES :
 
 ÉCRAN Allemagne : plus fortes baisses :
 - Quantum eMotion Corp. (GETTEX:34Q0, secteur Electronic Technology) jour -15.51 %, mois 71.06 %, prix 1.454 EUR, capi 414797881.42982626, PER None, volume x3.5 la normale
-- Metaplanet Inc. (GETTEX:DN3, secteur Finance) jour -14.82 %, mois -42.45 %, prix 0.7884 EUR, capi 1254065850.8315146, PER None, volume x2.95 la normale
+- Metaplanet Inc. (GETTEX:DN3, secteur Finance) jour -13.74 %, mois -41.72 %, prix 0.7984 EUR, capi 1254065850.8315146, PER None, volume x2.98 la normale
 - MARA Holdings, Inc. (TRADEGATE:M44, secteur Technology Services) jour -12.87 %, mois -24.81 %, prix 4.686 EUR, capi 2084601821.3757398, PER None, volume x2.67 la normale
-- Strategy Inc Class A (GETTEX:MIGA, secteur Finance) jour -12.75 %, mois -51.0 %, prix 58.93 EUR, capi 27709194412.906807, PER None, volume x1.95 la normale
+- Strategy Inc Class A (GETTEX:MIGA, secteur Finance) jour -11.98 %, mois -50.57 %, prix 59.45 EUR, capi 27709194412.906807, PER None, volume x1.97 la normale
 - Nebius Group N.V. Class A (TRADEGATE:YDX, secteur Technology Services) jour -11.62 %, mois -30.44 %, prix 93.9 EUR, capi 31101923688.05474, PER 485.5, volume x1.06 la normale
 - D-Wave Quantum Inc. (TRADEGATE:RQ0, secteur Electronic Technology) jour -10.87 %, mois -3.56 %, prix 8.776 EUR, capi 3738785528.846154, PER None, volume x1.11 la normale
 - IonQ, Inc. (TRADEGATE:0YB0, secteur Electronic Technology) jour -10.71 %, mois 8.11 %, prix 28.595 EUR, capi 13850319720.784025, PER 84.8, volume x2.32 la normale
-- D-Wave Quantum Inc. (GETTEX:RQ0, secteur Electronic Technology) jour -10.66 %, mois -4.38 %, prix 8.786 EUR, capi 3738785528.846154, PER None, volume x1.88 la normale
-- NVIDIA Corporation (GETTEX:NVD, secteur Electronic Technology) jour -9.83 %, mois -31.9 %, prix 125.5 EUR, capi 3354971501954.512, PER 15.0, volume x0.95 la normale
+- D-Wave Quantum Inc. (GETTEX:RQ0, secteur Electronic Technology) jour -10.09 %, mois -3.77 %, prix 8.842 EUR, capi 3738785528.846154, PER None, volume x1.89 la normale
 - Almonty Industries Inc. (TRADEGATE:ALI1, secteur Non-Energy Minerals) jour -9.78 %, mois -12.53 %, prix 6.788 EUR, capi 2147278060.2810655, PER 28.2, volume x0.92 la normale
+- Oracle Corporation (TRADEGATE:ORC, secteur Technology Services) jour -9.59 %, mois -18.75 %, prix 90.03 EUR, capi 309641971434.91125, PER 16.4, volume x2.71 la normale
 
 ÉCRAN Allemagne : volumes anormaux :
 - PT Astra International Tbk (GETTEX:ASJA, secteur Producer Manufacturing) jour 8.11 %, mois 32.23 %, prix 0.32 EUR, capi 11268096304.26713, PER 8.7, volume x42.08 la normale
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Nasdaq falls 2.19% as Nvidia filing concerns weigh on Wall Street - JournalArta
+- [Rachats et fusions] Yellow.ai and Bluerock file merger paperwork for proposed Nasdaq listing - Superpower Daily
+- [Résultats d'entreprises] Science Applications International Corporation Q3 CY2026 deep dive: Portfolio shift and margin expansion take center stage - StockStory
+- [Résultats d'entreprises] Edwards Lifesciences (NYSE:EW) Releases FY 2027 Earnings Guidance - MarketBeat
+- [Petites valeurs en croissance] HEG Advanced Materials share price surges 25% in a week: What is fueling the small-cap stock rally? Buy or avoid? - Livemint
+- [Crypto] XRP price at Dec 11, 2026 at 5pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Drops for Nvidia and other AI stocks erase Wall Street’s gain for the week - Boston Herald
 - [Résultats d'entreprises] Veeva Systems stock falls despite earnings beat and upbeat guidance By Investing.com - Investing.com South Africa
 - [Défense, énergie, matières premières] ASML Leads European Chip Selloff as AI Concerns Lift Defensive Stocks - GuruFocus
@@ -453,11 +459,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - The Motley Fool
 - [Résultats d'entreprises] Why Is Cava (CAVA) Up 3.3% Since Last Earnings Report? - Yahoo Finance Singapore
 - [Pays émergents] India stocks, rupee, swaps, call at close - marketscreener.com
-- [Crypto] Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Virginia Business
-- [Crypto] Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings - Sun Herald
-- [Crypto] Bitcoin's quantum scare puts investor confidence to the test as price hangs above $50K - Yahoo Finance
-- [Bourse de Paris et Europe] STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama
-- [Pays émergents] Ruchir Sharma says 80% of global equity money is crowding into a US that is just 28% of world GDP - BigGo Finance
-- [Défense, énergie, matières premières] Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip? - TradingView
-- [Anthropic] Where Will Anthropic Stock Be in 5 Years? - Nasdaq
-- [Intelligence artifici
