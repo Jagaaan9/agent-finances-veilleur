@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44090.41 EUR, jour -9.94 %, mois -36.14 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42403.2 EUR, jour -13.39 %, mois -38.58 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,8 +287,8 @@ POSITIONS ET INDICES :
 - Sanofi SA (LSIN:0O59, secteur Health Technology) jour -1.25 %, mois 21.84 %, prix 99.77 EUR, capi 100479098743.44797, PER 30.0, volume x0.31 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3543629028809, PER 2.2, volume x0.5 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3543629028809, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3543629028809, PER 2.2, volume x0.5 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3469859869559.101, PER 14.7, volume x0.71 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3466855056500.636, PER 14.9, volume x0.67 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345321162727.6904, PER 14.9, volume x0.92 la normale
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Les IA d'Anthropic et OpenAI mal protégées face au piratage - Boursorama
+- [Anthropic (FR)] Le créateur de ChatGPT tente d'accélérer les rentrées d'argent avant l'IPO - Zonebourse
+- [Marchés mondiaux] Europe's Santa Claus rally gets a head start on Wall Street - www.marketscreener.com
+- [Banques centrales et taux] Agenda Economique Zonebourse : et revoilà la Fed ! - Zonebourse Suisse
+- [Chine et Asie] Tesla rolls out assisted-driving upgrade in China after regulatory breakthrough - clb.org.hk
+- [Intelligence artificielle] 5 Top AI Semiconductor Stocks to Buy for 2027 - The Motley Fool
 - [Marchés mondiaux] U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ
 - [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Falls 0.56% to 22,536.62 for a Third Straight Loss as Banks Slide - BBN Times
 - [Chine et Asie] SSE Composite Slips 0.10% to 3,664.02 as Chip Stocks Weigh and Chemical Shares Rally - BBN Times
@@ -454,10 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] L'Europe finit sans direction, nouvelle vague de ventes à New York - Boursorama
 - [Bourse de Paris et Europe] ACCOR Cours Action AC, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Les créations d'emplois US chutent de 6 000 en novembre : quel impact pour la Fed ? - TradingView
-- [Intelligence artificielle] Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - The Globe and Mail
-- [Intelligence artificielle] This AI Chip Company Could Be the Next Big Winner Nobody Is Paying Attention To - Yahoo Finance
-- [Résultats d'entreprises] Victoria’s Secret Stock Crashes 28% as It Shuts Down Adore Me - 24/7 Wall St.
-- [Pays émergents] Indonesia Warns of Currency Crisis Over MSCI Stock Market Review - JournalArta
-- [Anthropic] Why Anthropic Stock Surged This Week - The Motley Fool
-- [Anthropic (FR)] Anthropic et OpenAI visés par des enquêtes officielles de l’UE après des échappées d’agents d’IA, rapporte Bloomberg News - Zonebourse Suisse
-- [Anthropic (FR)] Anthropic et OpenAI font 
+- [Intelligence artificielle] Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - The Globe an
