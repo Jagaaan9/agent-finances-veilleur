@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39754.15 EUR, jour -5.09 %, mois -44.51 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39306.11 EUR, jour -6.16 %, mois -45.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic stock climbs as strong upside momentum persists despite overbought conditions - Traders Union
+- [Anthropic (FR)] Une note d’OpenAI privilégie le chiffre d’affaires à la croissance du nombre d’utilisateurs avant une éventuelle introduction en bourse - Unite.AI
+- [Intelligence artificielle] SpaceX Signs a GPU Lease for Up to $51.3 Billion in AI Chips - 24/7 Wall St.
+- [Pays émergents] Indian Stocks Recover as RBI Delivers 50-Basis-Point Rate Hike to Combat Inflation - Tekedia
 - [Anthropic] Here's What Anthropic Stock Is Really Worth, According to the "Dean of Valuation" (Hint: It's Overvalued) - The Globe and Mail
 - [Anthropic] Anthropic Stock Storms Into the Nasdaq-100 Index - FinanceFeeds
 - [Résultats d'entreprises] Qualys (QLYS) Could Be 24% Overvalued Following Raised 2026 Guidance - Yahoo Finance
@@ -454,9 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know. - Business Insider
 - [Petites valeurs en croissance] 3 British Undervalued Stocks Trading Up To 40% Below Fair Value - Yahoo Finance Singapore
 - [Pays émergents] Reckitt Share Price Edges Up 0.04% to 5,716p - JournalArta
-- [Pays émergents] Myntra targets one-day deliveries, deeper regional reach in Eastern India with Bhubaneswar hub - The Economic Times
-- [Crypto] HYPE price on Dec 5, 2026 at 7am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications - The Economic Times
-- [Chine et Asie] Blackstone private credit fund redemption requests dip in fourth quarter - The Economic Times
-- [Résultats d'entreprises] Riot Platforms, Inc. (RIOT) Up 38.3% Since Last Earnings Report: Can It Continue? - Yahoo Finance Singapore
-- [Crypto] Bitcoin Market Bottom
+- [Pays émergents] Myntra targets one-day deliveries, deeper regional reach in Eastern India with Bhubaneswar hub - 

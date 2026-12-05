@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T15:30:35.326458+00:00",
+ "mis_a_jour": "2026-12-05T15:40:39.797654+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39754.15,
+   "prix": 39306.11,
    "devise": "EUR",
-   "jour_pct": -5.09,
-   "mois_pct": -44.51,
-   "volume": 1466.11838422,
-   "volume_relatif": 3.65,
+   "jour_pct": -6.16,
+   "mois_pct": -45.13,
+   "volume": 1474.48731778,
+   "volume_relatif": 3.67,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,34 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic stock climbs as strong upside momentum persists despite overbought conditions - Traders Union",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGNrMDRvcXlVdmtKT09lczJoamJ5S25NUVROUWpJM2p5Z3VOdHZ0ZGcxNWFCenRSQnZHZDVaeFBYU0lNWjg3TGR1YkY3cDg3anFRNnFlbjdaTDl5QmVlWDhDaU5wOW92S21scnkxSHFIWkVEZUxtb1NrY3VBS1FzVTZfcEJ6bFBsTmh3dW83YjFVWFMx?oc=5",
+   "date": "Fri, 04 Dec 2026 15:58:36 GMT",
+   "vu_le": "2026-12-05T15:40:39.797654+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Une note d’OpenAI privilégie le chiffre d’affaires à la croissance du nombre d’utilisateurs avant une éventuelle introduction en bourse - Unite.AI",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPck5fa0JQRVpyTWNRWElWWWowT3dEUFNvQmtCSnBOd05uNXdkUUtPRHVvTko5N2h6R0RWVTY4N0lsckE2UTk2d1RSZmpkcTdHUkt6OXBhaE95Wm4tbzc2NWU5bnpfTmduUDh1ZWxfNUxhV2lZNDhqaFNKTGpBSVhvNEF6eUlZVml6UVlGeTVrMUcwQVczNU1JNw?oc=5",
+   "date": "Fri, 04 Dec 2026 20:45:02 GMT",
+   "vu_le": "2026-12-05T15:40:39.797654+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SpaceX Signs a GPU Lease for Up to $51.3 Billion in AI Chips - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcno0MG5CX1VmUVBsR20xRkFWaDItZGdlbnE0dktyWFpHcUU1WEkyWVM1WG52WklWbDNoc0JTRTJPdzhyOHBoa2pVSmVBSHY0azVkbUtiUXVzcTZkakZYeTRoeU5DSm9qWmhxR0lXZzVLTUZLZVRjX2RkNjdYWG9lWlJnbnI4eDFhS21aZmNCZmVINDlNOWNYc1FiQjJSd2RGcEwwTW9R?oc=5",
+   "date": "Sat, 05 Dec 2026 15:28:00 GMT",
+   "vu_le": "2026-12-05T15:40:39.797654+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Stocks Recover as RBI Delivers 50-Basis-Point Rate Hike to Combat Inflation - Tekedia",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjRNbklPSWRmNkJfNnkzZk1xRUh4NlFySGxVVDBxU1VheURCUDRHVnJPamphQzBYQjIyTUMtaDFrZU9ZTTdKd1BJd05BRzMtNi14X3p3M0tyZFVxUXNtQjE5ZTRScDIzZk1qejFJTHQ4ZHRHWFJ0OUR1OUZMaWRmNmVVWEZpRldSVEdCNGF2YWZCUVpqX1RMYVpxMXlTMncyT2lUeVZpdEZPMWM?oc=5",
+   "date": "Fri, 04 Dec 2026 21:55:50 GMT",
+   "vu_le": "2026-12-05T15:40:39.797654+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Here's What Anthropic Stock Is Really Worth, According to the \"Dean of Valuation\" (Hint: It's Overvalued) - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWVB1RGt4dnhzTmdkR21NUEF6SWg4VDhuMm1Ecm5CSnlMX3FDWlBkZHFqWVppZU01TDd3SHJRdndOZFBxZmxLV00wcFQzS2pKRkVEZzZMMmNkUzIxenN4NXdzVERnbmo2ZFVRM2VvU1VTVHFna2tJTHZkdGgtamtYNXdZRmhiTmY4SENoc1FtcllONDFEX1lLMm1fa19VVjN4eWF1OGJKQzhpRFVCbElLOHoyLU1sbjA5RXBJcEFsdmhfUGVHLUpMTUh4ZTBaWE1udlhfQUJVelpSQTVDZVhNUmlVdjJKN2Q1ZHZMZzlvWHYzdklTdXB0b0dmTDFLWnNqWkJsRHJ2cTJRRWttMEJjY1JsYTI?oc=5",
    "date": "Fri, 04 Dec 2026 18:29:03 GMT",
@@ -6439,34 +6467,6 @@
    "titre": "Les IA d'Anthropic et OpenAI mal protégées face au piratage - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR0FPRHhPT3kwT0dpS2U3a0xsM3BQcGU0OE5zNEhjN2psaU1SaTlDM2hVQ291RERpSGZDcmZiOG9kcldiRUhGTFpzcklzRUI5eG1pSEJqb0NzdE8tU3ZPOUpqRHExQnlteHhvOTYyaGRqeEFnazA3Z2dQWktPa2xEcG1vMTBaT0Vwb0ZzYzhiQ05NZl82RXVaSUtkQXhTLXhzUWVWTFpUQlVaZmx6WnBMTEZCX0Y3djNMSC1NdkYxR05CVnVaTTRQQ1dMN0YyZEVITVRr0gHYAUFVX3lxTE1IakZIS05RR3NocGNEN1k2N0duUkhraEE5WTJJMmRIMWFpa0dhYVV2eGU1NnV1b2tpRnRtNFl5MVQ4cFBPY3BkbDlVaDFOQXRjYjBKcVdnVmwya1ItLWdZNGgtLTdqNlZTMms2aVJUcV9IbV9wQ2xiWFpHOVVFYWkxcmlabDI5Nm9Fc0xpNWw5aGl2b3l2LUFlYnNBOGVnUUZmWERrVzF5eE5ldWJkNDVicUUzdExETmdnaGNlZmJraEx6LW96bE5vN0tQWmI4SXY3OXg4ZGNSRw?oc=5",
    "date": "Fri, 04 Dec 2026 20:56:00 GMT",
-   "vu_le": "2026-12-04T21:30:35.893343+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La semaine à venir à Wall Street-Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOaldYM1BwT1BoQXo1MU1KWEdDQVB6cHpfRlBQYXhUN3Y5NlRiLU9qc0FnRm9RTlBkSGVCZHYxY1BWOV9pTnlSY1hLMUc4ZlhPeGgxZ2xTY0U5RE11YU9iUEtGYVRYNG1TT0RWYkRhbnpCcFJQZmVyRGF6bzlJNGUxVEZ0blRQbmFDYkljeHpHMHNmU1B1MlhtQUxoUFdfc00wUlQ0LVBST1lFVllHejFxVW9SSnNnQ2xQNU16OVR2Qzg5YmJrYmo2Q0htY3FPN2FYa25qNVZLVnlYTDJYMmYtenBDTzhhdGIzTk96LWVyRFFoM04zeV9idHF2YVhTcG1pQnFMMTFYczNCUE83WWN3c1UzeEUzTld2dWw0REpnQWpJMGMtT1F2SUF6LXBTcGZuZ3JYYWJ3aG1FbVh3QmpQbUtEcHI5eWhsZlhsLWhMWUlocmJnX2N3WlFWVdIB4AJBVV95cUxNa1JCU0hqT3FxYTRYd21jc3ZxbHpEWTZGVndGMy1PM1dNYV9lcUZRWk1Vb2R1dWFFbGxmTGphNkl5M3JsSTNYYk1tbmZVOEpoaDY5TEpHbFNwNUg2MlY0YTdFbmRsMWhOWXFTQmpUWFN5VXpON3ZkRlZsRVBqYUNsNlRGZXdCRloxWUJDQi1ndzFjdGhDY0ZVUlVGSVprY1FUSlF1b0FBbWJrQ2YzeGQ2a0lqbEl6MXV4S2MtQkJVVXBzRldGb3F5Smg2NmNMTmhVQXV0NEgwMmpHQi1aeWtzcU5IelppdC01c09rU0lvNExtd1lNSjVudHkybkt2ajV2Z3FvSWV4cUdEX1NXbG9TUlpyMzh0OG1xdHg2bzhjSy1sQ2xmaEowY01VbGhlYmxOTzNzWk9HSnZWNVR2ME1YM3hQY3JLb0hCZXNlQUJsQ1N0RzlYNDI4UEZibUNsaU1y?oc=5",
-   "date": "Fri, 04 Dec 2026 21:14:19 GMT",
-   "vu_le": "2026-12-04T21:30:35.893343+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "US economy loses 6,000 jobs in November ahead of Fed rate decision - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVFZSekdKUy1yY2dlR2VnOXpDVWNLR0VOMEdma010Y2E3NHkxQ1hlWFA2MnRpUTNFVHNLdFc5NW96eW1UNTE3OWE5VlVqbWlUOWNudEFQU09hdFNfVS1PQmx1Vkl6bEZxR0lzM3IyZy1YSmVyeGxveGhtVS1PZFpPT0VvRllhOGloZWlMQzg1UlYyRHdnampOaDI0c09EdUtZQlZlZ041WTdqUzJCbm5ITmJlWG1Eeks0QjlVdGJ1blBSdXFSZ0JPQw?oc=5",
-   "date": "Fri, 04 Dec 2026 17:18:57 GMT",
-   "vu_le": "2026-12-04T21:30:35.893343+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWJwWF82cklfZko0dUQzOFp5QktNdDM2cVpMeUNEcjFBM0w1TWJwZzVBMEpGTWQ3dWMwOXRORGREaGpUSFR5bXN0RTN3Q3hBYjhEN2pjY0ktN2tnSF9tdWw3R2I3bFVnNHZZQUp3emFlNW5hVWQwdDBpbHJ3QkFUd25BNjFvczU1RjV1QzhnRQ?oc=5",
-   "date": "Fri, 04 Dec 2026 21:00:02 GMT",
-   "vu_le": "2026-12-04T21:30:35.893343+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - Idaho State Journal",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPanNvUnd2OV9wNzZuZkNwRmYwaURZUG90ejJ6WEd0dUhNd3liU2xHeHBUZnJYa1gxMWNocEtOaEUzNFhUWDFWSmk2LUowVnprMHFvVm5vdlIxVVVlTkptVkE0RG9CZHNCemQtTUFqb3NyRHRsYkVHb2ZCOFZpZ09Qd3drNnMwZFlSTjJ1RmdfT1hNUE1zOVNCZUJadVFFMEdhMGlHV2xpbV9aQVlkaTF5cjZwWm1vbmdhZ25ESGJlWUw2ejhCSDNOQUNDUk5PcDM5aXhqSlRtclY1LUx1ckJWcTlZTnc5eW91THk2NDVyc1VlOTRxY2htTw?oc=5",
-   "date": "Fri, 04 Dec 2026 21:15:36 GMT",
    "vu_le": "2026-12-04T21:30:35.893343+00:00"
   }
  ],
