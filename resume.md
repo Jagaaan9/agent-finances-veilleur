@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40016.09 EUR, jour -4.47 %, mois -44.14 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40228.49 EUR, jour -3.96 %, mois -43.84 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries - FOREX.com
+- [Anthropic (FR)] Binance lance un programme de 10 millions de dollars pour aider le secteur des cryptomonnaies à se préparer au - Boursorama
+- [Marchés mondiaux] December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com Australia
+- [Banques centrales et taux] Fed du 9 décembre : le graphique à lire après la décision sur les taux américains - www.leconseilpatrimoine.fr
+- [Chine et Asie] TSMC announces additional $100bn US investment in Arizona - China Labour Bulletin
+- [Pays émergents] Top 20 Shares For Long-Term Investment In India For December 2026 - Samco
+- [Crypto] Bitcoin holders incur $284B in realized losses this bear market - Crypto Briefing
 - [Marchés mondiaux] Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - TradingView
 - [Chine et Asie] Vietnam bets on Hong Kong dealmakers, Chinese engineers to power its tech leap - Startupbusiness.it
 - [Pays émergents] The 1-Minute Market Report December 5, 2026 (NYSEARCA:VOO) - Seeking Alpha
@@ -452,12 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] La Bourse de Paris termine en légère baisse - France 24
 - [Bourse de Paris et Europe] Climat et environnement : 59% des groupes du CAC 40 intègrent la Liste A 2026 du CDP - Bourse Direct
 - [Banques centrales et taux] La Bourse de Paris termine en légère baisse - tv5monde
-- [Anthropic (FR)] Anthropic : peut-on les acheter dans un PEA ou faut-il un compte-titres ? - Meilleurtaux Placement
-- [Banques centrales et taux] Wall Street termine en nette baisse, Nvidia inquiète à nouveau - Boursorama
-- [Intelligence artificielle] Nvidia, other AI stocks drag down Wall Street, even as most stocks rise - Anchorage Daily News
-- [Pays émergents] Can Affordable Packaging and New Products Drive Growth Beyond Coca-Cola’s (KO) Core Soft Drinks Business? - Yahoo Finance
-- [Pays émergents] WLEM ETF Holdings List — DUS:WLEM - TradingView
-- [Bourse de Paris et Europe] Le CAC 40 stoppe sa série, l'IA questionne encore - Zonebourse
-- [Bourse de Paris et Europe] COFACE Cours Action COFA, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Wall Street termine en nette baisse, Nvidia inquiète à nouveau - Boursorama
-- [Rachats et fusions] Why Sp
+- [Anthropic (FR)] Anthropic : peut-on les acheter dans un PEA ou faut-il un compte-titres ? - Meille

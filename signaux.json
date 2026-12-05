@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T20:00:35.144627+00:00",
+ "mis_a_jour": "2026-12-05T20:10:43.178527+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40016.09,
+   "prix": 40228.49,
    "devise": "EUR",
-   "jour_pct": -4.47,
-   "mois_pct": -44.14,
-   "volume": 1737.37820344,
-   "volume_relatif": 4.32,
+   "jour_pct": -3.96,
+   "mois_pct": -43.84,
+   "volume": 1740.78325674,
+   "volume_relatif": 4.33,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUEtlTE9WVW1YZkRFNlFzd1k2V0dVa21jcHhwOXJEczh1eU1DQTEyMzVaYXBNeVFLOGVIc1BBMGhld29YenlrY0p3WkRNek54bWJnbEh5SXZMMXVfT21jbFNDTXNGc3Q2UXN3NWRKbXRiTzlyUzZ6eDBZcHBmTm4yTTZZeExCZW03QXVaTEsxNWZBUk5Icm5FMm51S2ZjMUZNdFJic1UtS25sbkRxam05VF81WnI?oc=5",
+   "date": "Sat, 05 Dec 2026 09:29:02 GMT",
+   "vu_le": "2026-12-05T20:10:43.178527+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Binance lance un programme de 10 millions de dollars pour aider le secteur des cryptomonnaies à se préparer au - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPY2ZHOUFDZXFEUUlaMlRMa1VQcWlTd05HeG1QZzRtcDVzNFRfVXo0ZnVFM1lGc0s5R2Rkd1kxOGtWbVhITjdTdDB5MU5oSmNPVjB0MjM3NGhIR3lZaHJ3WXh1QXc5WW16WUplZG1Jd0Z0TnViUkJQNGFYWmFNVVc4NXBaQV9XVHNYRWpfSTRwNTVUTTFKcDFMYmhZWWJSZHY3Y2lMS0QyazU1MVcydUx3MGhZaFBlRV9STDFDZTl1bldfSE1xQy14TmpMbGlpd0h4bnlHeG5ycXZhX20wcHZRemZ6U0Zadm1melBBM2hOelBGbkZ5bzlTaWdSODU1Nm52MzBaUkt1NHJ3ODJXZlhOcUZ3cFVicWdpVXJhV2tjVk5kM1hvS3dUUWV4Vkt2bGlGbkstMFpka0RJVnY3bjNLbld4ODRENnNZaUt6N3JCdzhGYzBqTVlR0gHXAkFVX3lxTE9jZkc5QUNlcURRSVoyVExrVVBxaVN3Tkd4bVBnNG1wNXM0VF9VejRmdUUzWUZzSzlHZGR3WTE4a1ZtWEhON1N0MHkxTmhKY09WMHQyMzc0aEhHeVlocndZeHVBdzlZbXpZSmVkbUl3RnROdWJSQlA0YVhaYU1VVzg1cFpBX1dUc1hFal9JNHA1NVRNMUpwMUxiaFlZYlJkdjdjaUxLRDJrNTUxVzJ1THcwaFloUGVFX1JMMUNlOXVuV19ITXFDLXhOakxsaWl3SHhueUd4bnJxdmFfbTBwdlF6ZnpTRlp2bWZ6UEEzaE56UEZuRnlvOVNpZ1I4NTU2bnYzMFpSS3U0cnc4MldmWE5xRndwVWJxZ2lVcmFXa2NWTmQzWG9Ld1RRZXhWS3ZsaUZuSy0wWmRrRElWdjduM0tuV3g4NEQ2c1lpS3o3ckJ3OEZjMGpNWVE?oc=5",
+   "date": "Sat, 05 Dec 2026 09:32:21 GMT",
+   "vu_le": "2026-12-05T20:10:43.178527+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com Australia",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2k2ck5LWjhPSmU1czVaN2RkRC02ekNBbWJ6cjV2ai1CZUpDMUtmREhCaWJSd3cwb1ZiRjNMZXl3V0xsUFJsMTRQOHBZYXJWSlBxUnJIQVRZcXF0TTQ1Q3d1bTY0czMxMWZuRWU1R0pqaUdlYXJ0d0NfY3JNTy0wWUdUZmNwU0o4X2VQQVc3WFZ2Q050ZmtjTzdiWHJERzRnUlRBdjRuSVpKUTdaRl9aWV9BUTZjdw?oc=5",
+   "date": "Fri, 04 Dec 2026 21:44:33 GMT",
+   "vu_le": "2026-12-05T20:10:43.178527+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Fed du 9 décembre : le graphique à lire après la décision sur les taux américains - www.leconseilpatrimoine.fr",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0lnY3c2X0YzQkNzVXZDbXkwSGpNWmFmeXBsUnM4TkZCc3RaVm9rNjJRLTctaHVGZlBYNndlYU52NkFzZjY4RlFocXFUM2tQV3JncGdlQnBXYU1wUU5iOUVBNUZ4Q0hXa2RGMzdfMkd4OTlRbURCQkQtTkt4S3Y2ZWdLZmtyRGVCYmFncm0xSExnd0RKWWFMenZ0WGJQRU1HbHpraUlGSGxVVmlyazBVRDgyNkQ?oc=5",
+   "date": "Sat, 05 Dec 2026 20:02:31 GMT",
+   "vu_le": "2026-12-05T20:10:43.178527+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "TSMC announces additional $100bn US investment in Arizona - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYnl5SktCeFFfWGU5dG0zU0VodkRHTW00NDNGMWxFQ0dCU3JuX3lMR3p4UE5HNGhOX05DSFNMRlpySkpkMGo4dC1nVGwyWlJWTEFMMmtZdG9RSHA4Rm9uZXE5bjJ1Z1pSTFFhYVR0Szk0U3RSR3NCNEhCWk9YZFZTNEMwM0hSQUF3MzV2R0dKNXNyVV9MaFdCaWdR?oc=5",
+   "date": "Sat, 05 Dec 2026 03:43:35 GMT",
+   "vu_le": "2026-12-05T20:10:43.178527+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top 20 Shares For Long-Term Investment In India For December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19lTDRSSlBMY0kzOUhFc2JXTGxaaE9FWld6VlNwMVZ6N3BENjZRa1FZdFFJbjdDQ1MwMHZ5eHFheS1abWJBZGRJMFJZM3h5OVNxYW04eE1WUjhLN0VBT0ktMDA1c21NMUc2TkJIb3ZpTUFXOFdYWUlWWDd5QlJtalRacl91WlVDOGgzUkxtUXNzUEd6WVB1NVZsZEtJZnpxZjBKbjBHN1F1ajZ1Sk9EZlpEX0JYYWNi?oc=5",
+   "date": "Sat, 05 Dec 2026 06:51:08 GMT",
+   "vu_le": "2026-12-05T20:10:43.178527+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin holders incur $284B in realized losses this bear market - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN21CZGdBOHJJU09PbjhoWkNOY2ltMWMxbmVGSGtJVHdFTnliQmRRdXVmbFRYSkhfRHRDYUxMdDcyWWVucncxQll3SFJtVkZ1MEtnX2JHV0xEWjFSQVM3UF9oM1EzVER1OTJfMkJHbWI1clpXeGVkbTBlNDZHRTZEdnBR?oc=5",
+   "date": "Sat, 05 Dec 2026 19:37:44 GMT",
+   "vu_le": "2026-12-05T20:10:43.178527+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYTZJMUVoZ0JXN0xTLXpHMFZ1dGVLNWdNY2lzcUdDYVJMcE9TeUdYNG9hSTNoQmxNYi1UZmYwU2pQTTdJSVFDV20xZk5mdkhvVUFFQ2o1bXU5WE05RFI5SVVLSzlOVXVhWDJOc1h0ZU5vRHRPQTdXOEJfTXRoNEtqTlNrQTduVzdvTzFVckpzX1Bvem92U2VWdkRfQzJNV3I2Vk5VU3FGYTJHdUw2M3R6b00teUdmNWUxVHEteg?oc=5",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFFnNE1HLUwtMGY3allPNjQ1MTlBdWRlOG0zMHJ0SjV0dTBFMTFhZlQyaFFUZ1RIdk9sZVRDbHdtSjNiVnVTX3duN1BTdm1Fb1RFcGFvVWwzaEJBam5MWm5vZjdHQ1YtbU00Sm0yRjJOZTFhbmdaRGJWRExraWFYSjVVcklKYTRGbFRoVHJjWXdQMTRjeFBUWXkxem1MZ1pZUTFwSUI1YW5uUWVkWHh5ek56dW1XdXhnRUx5aEozMW5OeFZj?oc=5",
    "date": "Sat, 05 Dec 2026 08:31:13 GMT",
    "vu_le": "2026-12-05T08:40:39.240189+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Will Earnings Beat Change Crocs (CROX) Stock Narrative - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaVBIcGc1R3A0bkJTSWRYY1lpMElsdEtXNzhCYWRkMDFQZmM2VlVYdDNCOE9zQjBxWF9PMVp0SzhNMGRWVTVuLU0tWUJEd0JLZ01raUlXcjQyWFNkSWpheEJFaS15UGtnNl9FRWhBZG1Bal90SnQwWklvZUw1R0tJa25kU2R2SlN6S2p0eDU4QXNZa1JQYkxzcXRBVDJ4MkJKTVVlZVB0WklrdEZ0MkxfVWpJclk2Mm5WTFFBUDVILVZLVGM?oc=5",
-   "date": "Sat, 05 Dec 2026 08:13:05 GMT",
-   "vu_le": "2026-12-05T08:40:39.240189+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Digital Realty Trust (DLR) Stock Could Be 44% Undervalued After AI Data Center Growth News - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2lvdmtYU1hZc2xiZWxPbGtZbGsxZ2IzN1ZEYW1WV3ZRb0twSHl4YUVqYXExVkRzQUltTnR6UTFvOURxYWtER1hEY0t2UTE0YS1yM00yeXV5YV9DWl9fSHRiWlVybmFWS0NqUExTbHROcHpYU2xkQ0NVRnY4RGx4MTRSbENvMW5VT2htdlRsY1VSMTU2aG5yZHY3aw?oc=5",
-   "date": "Sat, 05 Dec 2026 07:16:00 GMT",
-   "vu_le": "2026-12-05T08:40:39.240189+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 5, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOEZBd28xelV2UnRPSjEydmRpdWNLZjhhUGZVMFRNdFlsUTJkTVFsM3psOFdMQ2QzaGx0ZlN1S3gwZ2hfYmpqRnhaUXdiWGUtaDFiTDZ4X0FMR0toeTZPQ3VWb0lZYm5mSWs4NDR2ZlFkZEpuZ3dCSXlVRm9JcF9NeTVrVHVYRFFwdkFaR2NsSF9XU2EzR3lienEzOFJWM0ZESjRvTTRPZ21tcG5rakIwWl93RQ?oc=5",
-   "date": "Sat, 05 Dec 2026 07:03:35 GMT",
-   "vu_le": "2026-12-05T08:40:39.240189+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uYlMtclJJQjJfa19vbGVCdEZVYzk4akZZbjM0Snpocy1LUnRxWWJPUWdhRG45a0o2YnBuZWxTcHdJazQ2c0owMjFteVI5T0xENWc?oc=5",
-   "date": "Sat, 05 Dec 2026 04:52:49 GMT",
-   "vu_le": "2026-12-05T08:30:35.478421+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT1pEd29RV0RxNV9nQVBKNHVydWJKcUo2Mjg3b3owdUlCbnVVcjNvdW0tWUVtY2ZLM0ZBaWR0NXBXanIyQkQ4Q0lJUDd6VDZmMF9maUZ3b1Z6b3VwZEY5SVN5dkQtalB3SmNBVWp5THdiQWM2RWRnV0RtS0p0M05LYVEta09pbUM4bjJOU21VQlZIbHc5cFlaOHhmZHQ?oc=5",
-   "date": "Sat, 05 Dec 2026 00:19:00 GMT",
-   "vu_le": "2026-12-05T08:30:35.478421+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why the U.S. wants to keep advanced AI chips out of China - PBS",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FTEJkTlE1YTNNd25OY0NqQ0dlbS0xRmpHN2s0Y3FnbzVXallGUUc2RURscXZNcFI2eWtZSWM1dDFoQmhCMVZfaFhzdGR6YmdwOTIzNW5VdC1ja3FVRmMw?oc=5",
-   "date": "Sat, 05 Dec 2026 02:29:00 GMT",
-   "vu_le": "2026-12-05T08:30:35.478421+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "5 Best Small-Cap Stocks To Buy In India December 2026 | Top Picks & Guide - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFRBTDFkTlBKeWlJUDlnSDdycmczUVhlZ3otYktuVkZSTGd0OEJKMkwzaDNzVER6SUdIRThLT28wWXdUaFNlWFRkOEsxcUZMYTZ0bjRwYS1XZ09oTEd0SFNOdWJTOURPUmIzbHkxLWtyQmZNN2wteGFHR2xkUWhhWWFMeEhwVHVQMnlTa1pKNC1wVXc?oc=5",
-   "date": "Sat, 05 Dec 2026 06:51:06 GMT",
-   "vu_le": "2026-12-05T08:30:35.478421+00:00"
   }
  ],
  "erreurs": []
