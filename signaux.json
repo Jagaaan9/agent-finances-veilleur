@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T12:30:35.251542+00:00",
+ "mis_a_jour": "2026-12-05T12:40:35.294450+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 38995.7,
+   "prix": 39223.74,
    "devise": "EUR",
-   "jour_pct": -6.9,
-   "mois_pct": -45.56,
-   "volume": 1072.97209688,
-   "volume_relatif": 2.67,
+   "jour_pct": -6.36,
+   "mois_pct": -45.25,
+   "volume": 1119.16894854,
+   "volume_relatif": 2.78,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
+   "date": "Sat, 05 Dec 2026 10:53:01 GMT",
+   "vu_le": "2026-12-05T12:40:35.294450+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Dollar General (NYSE:DG) Stock Rating Cut to Hold at Wall Street Zen - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2duQjJwbEY4TEdNVzJ1Q2p2b01PY3h3d3plMGJZX29laWNiYmNscDlOU1pBQXRLS3VCOTdBUlN2WmNiamdNQ29ZeF9ORHpiSnhmUHYzR21iNGZicGF1SW1pLUo1LThRU241ZG83SXpPLU9xdlNpUW9mckRJMDcwM05Ld3hXeUp6eFR5U2JhNU10c0lLVkllbTVfemlyRGhWQVFQLS1VSXhCNGFMNlNoQnJHbTY5aDYtR20wY1lQT0dJaENqZGdR?oc=5",
+   "date": "Sat, 05 Dec 2026 12:24:32 GMT",
+   "vu_le": "2026-12-05T12:40:35.294450+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Voya Financial (VOYA) Stock May Be 14% Undervalued On Capital Returns - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1hjbDIwTHZ0SkxULWpvRElScjB5UXo2RndUbjliUTNQbnhnMzZzSXkyM29wQXI0ZkN5cmFxS1hPLUNTTUY5Wm1hdnpGcW9HV3V5QS02TEd2dVlGSU5tdnRBeWx2UGV4bWF6UDFGNEdqWF9nMGVzak5RRVFWV2doQVBNRDR1M2JjVUE3dEN2cTJ1a284aGoyT0Zn?oc=5",
+   "date": "Sat, 05 Dec 2026 10:14:14 GMT",
+   "vu_le": "2026-12-05T12:40:35.294450+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "रुचिर शर्मा: दुनिया अमेरिका पर दाँव क्यों लगा रही है | In Good Company | (Hindi version) - finance.biggo.com",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hZEpnTmlFbVdkck16T0hRQmFVdWl6NG9FbDJfbkNrRHJQbHQ3dFBFcFd2N2lBRExDdzJRZVZqTnR5dEU3S1ZBLWZoVC1VNXRDank1UGNBby1XSUJGakE0?oc=5",
+   "date": "Fri, 04 Dec 2026 15:20:40 GMT",
+   "vu_le": "2026-12-05T12:40:35.294450+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Bourse : Wall Street décroche, le monde rebondit - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2Zybnd2UGRKS1Zsak10bjU5WEoyTERnX2YyVi0ydVVlTUdvLWIwZEpTWGNNTEowU1Ayd2p4MENYeWNBN2JKQkRFYzhjcXRxVGNDVGY2MExqeklIX1R1emRoSDBnd0YtUFVoVnNFVTdsVHR6Nkt5aklRWVpYdU9hdWU4anVwNk90Wk5pU1h5MA?oc=5",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTlBDSncwVmd0QVh1Z1h5eFBFNmF4TG5GajdjdVY3VzBxUDBEdUFYNjFGSkx5YklMSUN1NEMxaUZub1dGejVMY0duMmUyQlBSaE1tRWd3dnRSR3hpcVZqcE0wTXlqcTRfOFNKdkZQREVZamFjc3VKTndSMVFuQ0VRZG45V1RWZXUyUFYtZ1dGVmhLeDdlV2p5b2pudXYycHhMR0Q4SEtiV2MwWHBmYk14TTd6WXNrbnFtMXRYQm5IX2oyV0JLLTU0cVFScWlCYm9mVVg0SmhNVUltVVFVT0NGalBhcE9DLTdvSnY0Y09n?oc=5",
    "date": "Fri, 04 Dec 2026 18:22:01 GMT",
    "vu_le": "2026-12-04T18:30:36.052574+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "This AI Chip Company Could Be the Next Big Winner Nobody Is Paying Attention To - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUUxyVnBHZllpckgyTkctLWwtSURNbi1uRmt6UHItZ19fc09Ib2lwek00a1BrWldCVVBsUEZISWkySnFvOFZReTBWQ1ZQVjZfR3NRUnB4N01SZTROYjlmcWpQemdGVVptS3pMLUJ5U3ZzSjRGVjNBV0YwNlZJbXVPSjIxZXZLZnJjd1RtYldoZVg4SWVR?oc=5",
-   "date": "Fri, 04 Dec 2026 15:15:35 GMT",
-   "vu_le": "2026-12-04T18:30:36.052574+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Victoria’s Secret Stock Crashes 28% as It Shuts Down Adore Me - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEg4QlB0c1pZU2NieUc2cGZmakFhbjNJbFRvLWQ0YXBKUm1RYll3SFZHdl90MEl3dkxQNnBhak11UThnenU4RkYwM0N6anVSNnB6U3BESzA5Q1RwdXY4ZndxNmpmb2RaNF9aT0pxd1BvMFRxeGNlVjg5ZEo3TmlTdm5RRWtXdWNSNU9VYUFvVDlOV19ybFdrSUpDQVU1Z0ZEcExNZ0J3?oc=5",
-   "date": "Fri, 04 Dec 2026 18:22:00 GMT",
-   "vu_le": "2026-12-04T18:30:36.052574+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesia Warns of Currency Crisis Over MSCI Stock Market Review - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNC04R25VLUhvaVlGd0wzNzJ0U2NoZXRlN1F2UUFHRGhyQTlHbkRLcVhWcnl5Tm5vSVVaS1ZQLXluUW4wdk1XWDViTUhQRDRJX0RPb1o5MWdrMVRyc0I5OWR6bDduc2c0LVQ0Vm5oQkg2NDlrM19xdm0zUmR2NnFCQzQwck5lOEFnS0tHd1N3b1BwM1poTzZ3T0hKZFh4SnAzQTE5OXFn?oc=5",
-   "date": "Fri, 04 Dec 2026 18:18:02 GMT",
-   "vu_le": "2026-12-04T18:30:36.052574+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Anthropic Stock Surged This Week - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3dtb29JczBHcGloWWZlNU1VeloyVE01a0wxM045Qnp2S1BlbkZmQU9ieU8yTEdHeFF6M2hhbkJmZkxRT1NqRjd6Z2JsMnRFMF93d2xBUHJJbmRud1ozWGFlbENKWnNpWUt4TkMyZEtPLWJ5a3J4NVE2UnkzcG0zNU5GQUM5eUF5TC14clhBTnFwVmZtZHVJ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:06:56 GMT",
-   "vu_le": "2026-12-04T18:20:37.342970+00:00"
   }
  ],
  "erreurs": []
