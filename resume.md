@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39064 EUR, jour -6.74 %, mois -45.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39871.16 EUR, jour -4.81 %, mois -44.34 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,15 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Analysis: Wall Street Sees 20% Upside, but Can Claude Justify the Premium? - The Globe and Mail
+- [Marchés mondiaux] Stocks Stumble as OpenAI Revenue Concerns Deepen AI Selloff Ahead of US Jobs Data - Tekedia
+- [Rachats et fusions] Will a Tesla Merger Eclipse SpaceX's Share Unlock? - MarketBeat
+- [Pays émergents] Prediction: $5,000 Invested in Nu Stock Will Be Worth This Much in 2030 - Nasdaq
+- [Pays émergents] KOSPI Plunges 5% As AI Investment Concerns Trigger Profit-Taking - BusinessToday Malaysia
+- [Pays émergents] NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News
+- [Crypto] SOL price on Dec 5, 2026 at 10am EST Crypto Prediction Market - Robinhood
+- [Crypto] Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - FOREX.com
+- [Crypto] XRP price at Dec 5, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic IPO gave $1B income tax boost to California - Accounting Today
 - [Bourse de Paris et Europe] La Bourse de Paris montre sa résilience - Les Echos
 - [Chine et Asie] Show your passport: EU battery rules add costs and new China tensions - South China Morning Post
@@ -452,12 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin market cap slips under $1T as price plunges to $45,000 - Türkiye Today
 - [Défense, énergie, matières premières] Elite Space Stocks To Own In December 2026 - Yahoo Finance
 - [Crypto] SOL price on Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Yahoo
-- [Pays émergents] Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs - The Straits Times
-- [Crypto] SOL price on Dec 5, 2026 at 2am EST Crypto Prediction Market - Robinhood
-- [Crypto] ‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning - South China Morning Post
-- [Chine et Asie] Foreign executives' concerns grow over China as US warns of risks - ABC News - Breaking News, Latest News and Videos
-- [Crypto] Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Yahoo Finance
-- [Petites valeurs en croissance] Vonovia (XTRA:VNA) Could Be 34% Undervalued As Bavaria Deal Fuels Growth Narrative - Simply Wall St
-- [Anthropic (FR)] Anthropic fera son entrée dans le Nasdaq 100 avant Noël - Bourse Direct
-- [Chine et Asie] Yum China Holdings, Inc. (09987.HK) repurchased 39,900 shares on the Hong Kong Stock Exchange on December 3. - Moomoo

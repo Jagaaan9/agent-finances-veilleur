@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T14:00:36.238434+00:00",
+ "mis_a_jour": "2026-12-05T14:10:35.157500+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39064,
+   "prix": 39871.16,
    "devise": "EUR",
-   "jour_pct": -6.74,
-   "mois_pct": -45.47,
-   "volume": 1310.89907139,
-   "volume_relatif": 3.26,
+   "jour_pct": -4.81,
+   "mois_pct": -44.34,
+   "volume": 1327.60446171,
+   "volume_relatif": 3.3,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,69 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic Stock Analysis: Wall Street Sees 20% Upside, but Can Claude Justify the Premium? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUGhISUVSaFJScHIydW1BaHFPUTlJanFwMTVzY0phcXdhTTdLRE0wNGFsendOb1o5QWExOExUNkZ2TGF0MkJZOFZGUHUwYmNndmFNUjJuSTZWaXBldF81TkhGY0QyRms2WEo0cnpjdHBoWG1vekd5cVJYejBLdFMxdk5QSm1KMldjUHRDNHhhUE1mNWdUVUNqS21zaF9nUjRjVWszbGtTMnRQWndpRDdPWlY0Y1hLazZ2TDlsd0RMQ2h0Q0FpREl2MmNRRjIxcl9vTzNteWR5VHpxZC1tQ09ENmJkeGlLT0VTQmp5Mm5iZjFSaE1KUElfdXZNUUNGNExyZGc?oc=5",
+   "date": "Fri, 04 Dec 2026 20:21:25 GMT",
+   "vu_le": "2026-12-05T14:10:35.157500+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks Stumble as OpenAI Revenue Concerns Deepen AI Selloff Ahead of US Jobs Data - Tekedia",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWER5eW1kZlI3RlE0QlhLdW9uZjZJRW1ERXNoUVdFYzFDaWxWWW5NRFdPeUItMmVjSWRRZHAyWVBiM19oTV9hdHI3MnE1cVo5MWZiMjA2cTRzNXc4LXF6SGt5M0JRWVEzOUhEQjB0Vkdyc3JEd2M5RWhDYXBfbG9WbFpBWDU1WHItVlJkcTh1bHpyeEhpaWptTXhqQmh3Z2RLaXY3ZjkwX1pZQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 08:58:42 GMT",
+   "vu_le": "2026-12-05T14:10:35.157500+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Will a Tesla Merger Eclipse SpaceX's Share Unlock? - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmtDRGlCd3RuRV9DQ0EzSzZJU1o5bmd0MkZ1a1NzMWQ5OV9NbzdiMmF4STUybi15X3M0VkpOWmpCU1BTR1A1dVZ4VmFuX1JYaXAza25GSVNLRENzVEo5ZTB0OTloTzJrT0dCQUgyRzJteGJiRGh3U2ZMUWYtUVY4WFZOajA4TTVyUlY1Ykp3?oc=5",
+   "date": "Fri, 04 Dec 2026 18:18:38 GMT",
+   "vu_le": "2026-12-05T14:10:35.157500+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Prediction: $5,000 Invested in Nu Stock Will Be Worth This Much in 2030 - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSk83Y3U5LVJHdERzRm55aUs2VEZ4S1c5NGI1U0s2Y1pLam0zZ1FuMFhScHFGa1BGdUZ0d0FucHZNcGYyd0V0TXZVWnlOVUlnU0JwMEF2NjF6aHktSWJYXzEzYkhmR21aZ1FZYktFdml1WjQxc3ZiRERqMFA5R05xOVFCREJnOGlyakxqdmVjR3dKelE?oc=5",
+   "date": "Sat, 05 Dec 2026 12:05:00 GMT",
+   "vu_le": "2026-12-05T14:10:35.157500+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "KOSPI Plunges 5% As AI Investment Concerns Trigger Profit-Taking - BusinessToday Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHZWSTBiLUU4NmRKV2FySDd5dXJ2T28wSHF3VGExOVBaNHVfM1p6LURqZlFGenAxY2s5dEZ3OWNETlJtZk4zN1JtQk8tSzc0R3JXYmdsQ0FfM2JPRmRJNkpWOEsxMXBkWU5RZEZjcXhMMDFhTkk2R3p6Wm9oejc4R0pUUnl2b191OGJYVkF0QlotMjZwa1Y5WUNBWmNiZUh6a0taZ2tIVzdtcGJL?oc=5",
+   "date": "Sat, 05 Dec 2026 01:30:00 GMT",
+   "vu_le": "2026-12-05T14:10:35.157500+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5",
+   "date": "Fri, 04 Dec 2026 18:55:46 GMT",
+   "vu_le": "2026-12-05T14:10:35.157500+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 5, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDFmWkNzaFBMdV9HX3g5V3lTUVFkUXlmb2RHS0NfazVEbnZFWlFTOWxuYnVFVmNuek4ydjRQQV9STzBoVVRDS2FOX0FiTlF4RlBKX1pwZGpQNGpZS0cwNGE3LTBXVE5GWWFLNmdjakUwZnVCU0gzUi1RYkx5ODhRNktjNGlrZGRDTVc5Y2ZSZnVLRlNFZzVjdjQ3TlcyQlVxYnEya0QtcVFBSU5nNlE?oc=5",
+   "date": "Sat, 05 Dec 2026 14:05:18 GMT",
+   "vu_le": "2026-12-05T14:10:35.157500+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2hKdk1iMDBHOTItYkRLRnE1bUFKbXl6UjVVQld2QWlWWkFja2pTdWFWTjNDUTd4cDUwZ3FFb0pXQWJFTUdrcVBlbXVnTExOcjNpWnRENTY5M214VjRibk9veXI5dmhrUWhWaUJBSXVyUGhhYm5jbWVvVWpHVG5ackpNb1dFazNXeHRJNkh2cms0RE1ZZVkwQWR3ZVpnaEF1QWdaWVRDWkU3R19Lb1d5d2Z1bGxGN2M30gG4AUFVX3lxTFA3aEp2TWIwMEc5Mi1iREtGcTVtQUpteXpSNVVCV3ZBaVZaQWNralN1YVZOM0NRN3hwNTBncUVvSldBYkVNR2txUGVtdWdMTE5yM2ladEQ1NjkzbXhWNGJuT295cjl2aGtRaFZpQkFJdXJQaGFibmNtZW9VakdUblpySk1vV0VrM1d4dEk2SHZyazRETVllWTBBZHdlWmdoQXVBZ1pZVENaRTdHX0tvV3l3ZnVsbEY3Yzc?oc=5",
+   "date": "Sat, 05 Dec 2026 13:14:41 GMT",
+   "vu_le": "2026-12-05T14:10:35.157500+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTEUwaHByUFhJSHE4RmNRcE1CaE9nVWtYVFI2M0NGeTlpUGxWdk1kTkhIakx0Rk0yNXFLWHJmXy1iOU1IR1lSZ3FiWXM3OTdRdkJpSzFxcWR2OU94WlVKZ2NRNVA3T0RVZ0QxdjBiRUhjb0t4bXhWWXBEZHljMVBWWUxwOVkwTEd2LTM3SFBheHhUQUJhTGNvQ2p2X2UzS3BMZG5VNEFRWnBXeGFPRVE?oc=5",
+   "date": "Sat, 05 Dec 2026 14:05:20 GMT",
+   "vu_le": "2026-12-05T14:10:35.157500+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic IPO gave $1B income tax boost to California - Accounting Today",
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdEU1STZYLVpaVDRwUlJRcEtTRHc0azJjOUwzQzNDcDZOUEY3aTJLcWlHZzZSWmd3eWVjT2dfTGNxcHIyRFJsX3NYU1M5eFo0cGNjMThXQUtQZUkxRG91VjAxUkpobXlmZ2ozbUFSUU9PaG9ZUnpyOWpWbmdXX3JpeUF0bzlmZUk4WTNkbGZWZDZieVU0SFp5NWRRcmF6OHZ4dVY0?oc=5",
    "date": "Fri, 04 Dec 2026 15:26:38 GMT",
@@ -6405,69 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeEpNMURzVmZ5OVdvaXVHbmtSX3dBa1lPNnlHOVNIYUNOeWFBTjZsUVd4N3V5eWQySEtDVVJKZHZGeVRQbTdqYlJ5cWpWTGtMSk81TDZFU0REcHRUVzhoVmg0S0dPWUYwVzBiejdVeTFIR3pvRlZLeFQwbnpXNS1rNzBIUV9OUzJwa2JyeVJCUkFHNklfVjdYOGhHVFlYbng5OXhMT3dWNXBkMFR3cExzSlV2T3NNbDBMa0xTazA4Q1NVeThqWVhTTQ?oc=5",
    "date": "Fri, 04 Dec 2026 19:24:33 GMT",
    "vu_le": "2026-12-04T19:40:36.263923+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia and other AI stocks drag down Wall Street, even as the majority of US stocks rise - Idaho State Journal",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOOU9URjUtUXNlcVc2TUJYWXgzeEl0U0FzY1lFRFc2TlNxRm1sMUJ6TFZRWWRudmVBTVBSRTVLTVB4Z05sT3J2VFhJc2FpYWNmbmVMb3FnNk44ODdnNjBpVUsyUXNMS2tfWVpXTVZDdmlqM0c1Um1EVHhtZlpodUl2bWFpYkNZdXZ3LUp6S1UxcHNwZmNSYmZiUEhLX0ZNWENCbk5zd2ZWVjl5c2kzUnRrRzRVUThTUEVVcFNQLXVVOVRWTGtiN2ZkLUQzdTdpcE5kbVhfSzE4TS1Wci1kakR2WGRseERjOU1aVkdybWNiZS1uN2dNdnVF?oc=5",
-   "date": "Fri, 04 Dec 2026 19:00:52 GMT",
-   "vu_le": "2026-12-04T19:30:35.273328+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQl9PZmhwMk93VWlES19mMjhSV0FzOVhlcGNrWXhqWTFWekIwUXhPbXNXOVZOMHFxeENPZFdPOUpoRUZJZEIwYWJZalktQjlTV1BYMzRJS3pwN09hWXJwWi03WHRTV1hLNTlDeEdLZ0NCSFFvSUZ5c205MjJIeGZNUnJ2bWtKZDItMk9jZVJUUmdBSThMRXpjNzJ2dnNHVDRJYTRFMGptMA?oc=5",
-   "date": "Fri, 04 Dec 2026 18:14:00 GMT",
-   "vu_le": "2026-12-04T19:30:35.273328+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "ILF: Heavy Brazil Exposure And Low Historical Valuation (Rating Upgrade) (NYSEARCA:ILF) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUFZ3VlRUdFd5VlZ5RFRxa2xrSEVycURoTWx1SlpLQjNhRVlBTnBVRTU1OC14OWdZWTFGaVQ1aTRCdDdEV002MHJ5Z0JlMmNtOER3amZxUjl2WWRoY3BuUXB2eVJHeEJPSEZGb2ZnRnJDa2pLeEZvY192S0Z6bnMwUGpVa0V3VGtDRHN3Z2ttNndMYXdfZktLSmtZU2hwekhTVm5VQ1BiT3pCeERxQk1n?oc=5",
-   "date": "Fri, 04 Dec 2026 16:53:13 GMT",
-   "vu_le": "2026-12-04T19:30:35.273328+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin BTC (BTC-USD) Live Price, News, Chart & Price History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSGlGRjBhSUlQdXZtSXRJWmhTcWlLMmt2WEM2WFk0LV9Bd3BzOGNZQzJmQXJycTBZcmpSNWZiWHMzMDdzY3cyQzlKYXNYSk0tUF9MVzdB?oc=5",
-   "date": "Fri, 04 Dec 2026 13:04:04 GMT",
-   "vu_le": "2026-12-04T19:30:35.273328+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdjZoRmFNdFZkcDNQMGVVQ080YlRlS2tiSXFkUjBRS1R2TW42Y2JldmFReWRNcFNXX1FzU3pzcTBTS21TVVhxb25nRXg1N1hIWEp4WU4tVTZlVjQ2OVV3SGxWTHBKZWI1SHpWbHowcG8zTDVrd2o2QVhWM3JGb0hoOFZLS3J4M1RnUzdMa1pGQzZzcXRocVVRYXc4cHlTQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 12:57:38 GMT",
-   "vu_le": "2026-12-04T19:20:38.721607+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Just Dropped Again. Is AI Demand Collapsing? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVzh6amx4TFRKM0F1cV9VQm00aFNUckE3RjVDYmd2bjZJOWJLZUJEQWZMZ3pLbFZzYWxDZGVoUnl3bGNvV3l6RjRRTlV0TjVMbnk4b2RNRktNazFoRVFWQkZzNG9jaTM5UU41R3QwYmZCS1ZvYnNzT0VWQzFJQXhiV1pPTVlLamlC?oc=5",
-   "date": "Fri, 04 Dec 2026 17:41:16 GMT",
-   "vu_le": "2026-12-04T19:20:38.721607+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'IA tremble, Paris résiste, le CAC 40 résite : Le Journal de la bourse du vendredi 4 décembre - MoneyVox",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPam9IdEZZV0tHOTBmejBqSHU3WWNVanVoMEktLVRQakZYWkozSlZEdGxfZDlmNkUzYU1iMlVxbmlLcTZfXzBKeHBNODBpWkUwdnRJU1puQkxHbTBjenpPN0t2UjVnR0tYSGxsa1ViV3VEcUZMZUk5YS1NQTBUNWIwWlBDTWZvdmZRMzJUODk3UTVSMVhSbEU5cVd2UjdVZjhYNmdkQldsUGZyOHQ3UlVjOE9EcTlxamQyX1FOdGZIMmljTS01RDVWZEpRY2pCSjhRQzEw?oc=5",
-   "date": "Fri, 04 Dec 2026 17:55:17 GMT",
-   "vu_le": "2026-12-04T19:20:38.721607+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwR3dOYjE3WFNiWHJyVlFBM0NSRklETno5Mjh3YjFQbEhXVDNuU2FQWURiX2pPWjhXUjhkLURpSWE2X0hNZFVSb1RyNUxoX09HZ3c?oc=5",
-   "date": "Fri, 04 Dec 2026 15:03:34 GMT",
-   "vu_le": "2026-12-04T19:20:38.721607+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's 1 Stock That Would Almost Certainly Benefit if That Were to Happen. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQk9OTXYxek5zZWxVaEZXR2JaemlNcjF5dFR4d0NXR0hUT0xLMUdibVNncmxfTDhESkRIZ1BGVkgxUEV6dXBvck01aGVpem1scy1vZG41WVBRQUdJaWFKZFlESFpKR3E4Mm55YzNFS1VReHN1OU51OFlfMExNME1JNGJQTVNHY0FEWFpjTTA0MWcyRzVEQVVhbTlXaG5VOTFDSEFQUGY0Mjh0NzJOX0ZfOC1oUVY2UWNtRmtFYg?oc=5",
-   "date": "Fri, 04 Dec 2026 19:05:00 GMT",
-   "vu_le": "2026-12-04T19:20:38.721607+00:00"
   }
  ],
  "erreurs": []
