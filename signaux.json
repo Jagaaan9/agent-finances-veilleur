@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T03:10:36.628618+00:00",
+ "mis_a_jour": "2026-12-05T03:20:34.829042+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40532.22,
+   "prix": 40796.25,
    "devise": "EUR",
-   "jour_pct": -3.23,
-   "mois_pct": -43.42,
-   "volume": 197.10303536,
-   "volume_relatif": 0.49,
+   "jour_pct": -2.6,
+   "mois_pct": -43.05,
+   "volume": 199.36017239,
+   "volume_relatif": 0.5,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,13 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic s'apprête à intégrer le Nasdaq-100, les actions du secteur de l'IA atteignent de nouveaux sommets. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTm5ueTZVX0tidk9DVG1rMWN2U2pOY2RZMTQzZXNRYjF4YnQ5bXJTYUdYMHh5SkxoQ1Z4RTJEemQzNmxUelZ0eVlPVjl3RzFOdC1IaGgwbExJbVlfTHlhblAyelVCTmM1cHdwVHlRYndnRVBfdUNrTW1YWjVUVEdPVGNMUFY0cWFmR1dPVXlmUTFBZw?oc=5",
+   "date": "Sat, 05 Dec 2026 01:42:56 GMT",
+   "vu_le": "2026-12-05T03:20:34.829042+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Why Broadcom Is Morgan Stanley’s New Top AI Chip Stock - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMHFZbXRyRFQzeUVsTlFOOWhfVklCWXJWdWxVSG5QS3JWZEhhYnpYTEI5Zl8zTHNja3FERU5uUUk4dkYtTTFlQWpFWTh0MlYxM2ZEczIzSHc0U1ZBdHUyOC1rSXpGUUlsMl9kZU1xZlExM29uVlZmWHlMM0RQU3paRnduMHk5MG1tT3gtOUlRZzRCbmdoLVVTQjVhUQ?oc=5",
@@ -6460,13 +6467,6 @@
    "titre": "Anthropic stock to join Nasdaq-100 on Dec. 21 - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXQ2LVlSZ1lieDRQMExzUUZSOFRVOVJCTHhyWXI1ZS1ldVJIRVVWaXNRaklzeTdHeFFwY2x3S2l6VVh0Q2VNUTRYaE55b0pZOHl2enc5Uk1YbjRUbmlDdHRQM0F1XzhrbnNwRnlrZG9jdU16bkJXaHBpT3JOWFk1b0dsVjd6R3N1dVNDMVJpeWRCOXlyM2F5dzBPaWpCbl9WbDhn?oc=5",
    "date": "Fri, 04 Dec 2026 13:54:13 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Introduction en Bourse d’Anthropic : dates et montants - NeoTeo",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM0d5X2h0TTlscTRxd3FMRTcycWF0YlVZSGg3TUt5VTk5b09Nd3E0ekRjS3lhQjQ1czlibG1PampQZU1hVG90VVh1STlJMi1OaWRYaEJHZmhodlo2cU9CUmtuQXFIVFRQUndmQ3Q5YXpDLUQtUEtTV29hTlJuVThWaV8xWQ?oc=5",
-   "date": "Fri, 04 Dec 2026 13:51:57 GMT",
    "vu_le": "2026-12-04T14:00:43.827617+00:00"
   }
  ],
