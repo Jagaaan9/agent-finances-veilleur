@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T10:50:35.825339+00:00",
+ "mis_a_jour": "2026-12-05T11:00:38.255652+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40715.4,
+   "prix": 41044.96,
    "devise": "EUR",
-   "jour_pct": -2.8,
-   "mois_pct": -43.16,
-   "volume": 920.09498382,
-   "volume_relatif": 2.29,
+   "jour_pct": -2.01,
+   "mois_pct": -42.7,
+   "volume": 941.52969807,
+   "volume_relatif": 2.34,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN0Z2TlhCVjVFLVZuUXYxVHl0RjZGaHV0LXZMYkJJd1VEM3Vuam45UFNDbkZWYzlDNHg3RkVxSjJRcjVlcjlXZlRvaGx5ZXM4MGhRSzFvWDRFQmxwbUFRSjVObUpZZ2EzWm1xTHRFSlJEYWlBOElCeXhuQjMwTnpjMVFLdGpmaTIwS2twY0c5OVVWZnlqSGsyOWo0TDFGbktvWGhVbUVqZHBSUFVQZ21OcFhEem1YZ3RTS0ZwMl9KNlRCcXJpcHBxaVhoSkxodG1ibFlGVXdWeF9OVDVUMHRpU1IyVE9ZU3draUNr0gHwAUFVX3lxTFAyR2NveFJJVTFiUFI3aUhhRVdsMGF3SUlxU29maUdNZzBGcFV1TklxSDBfOGdaQ1B5d2JobU5hVWJWTVV6NWo5WUIxZnUxeUpPak5OOWZtcWY4bWNVTk15OU11TEdwWWQxZ0dCTFRLYmV2ZnRmN2p0QVZGQjBBZUh3Y2VXTGMzS0dCLVRYRFhHWmlhbk52Z0VUS1VkbkU0Z3pDWHcxSGpiTFRZMnBULURmWTZlbE5jVmRCQXYwdW15V1NIOVJnN1E3czdYYVB1S0Rpb0pBZGZZLXRlZEZfaUVQLUZTRVprUHZFck5ocHNGSA?oc=5",
+   "date": "Fri, 04 Dec 2026 14:56:19 GMT",
+   "vu_le": "2026-12-05T11:00:38.255652+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Blackstone private credit fund redemption requests dip in fourth quarter - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOellheFF1OTlCRVFNcUo4c21NTHNNSFpXRFBTclk4aHVVY1hPNlI4OG4tWE5tT2U5Z3ZESTBZdUtkTmJCWjYyZTVPdlAtblVkWXV2TGpJYkZhX0FWdlYyRm5DRXlPM25ZVy11NHR4cFctR2ktRFdPUWxRSWhtNU9lM3hULXJjSHd2OWNQZFFFRkJCSVI1ZU94UjZqZkVvYU5yVm4zNVFiWkhNUW1EMFA4NXRISjdtZFZOd2hvMFhuQlNUNUFBMENrUWhFNWd1OEptd0pyZElIVHN1NjBiM3ZFTEpXRdIB6AFBVV95cUxOcFppUFFBdlRkUVNqMldibkdPX2dfSG5lbXRmVl9EejBRUnBDUi1mV0xYSlZfaVpxWGNjZy00eU1CTGg4UFZGajAxbHItdlJMb29uR0lvUUh6b2VOMjRVVTFpRV92OHI1V2xDRkI3UWczN24zalZfU1huN2V2WXdHS3dvSGZfSzNwNnUtcGZSVmUyalQ2YWN5N2l0YkFLVWVuUkNUN0g2dDJxX2dvanhlb3NwQU11bUdYNjMwd01INWxfUXVfV3JFZGVpbHd0SlJGYWNDb1BCdExodzRRbzJPQS1SNldETHRN?oc=5",
+   "date": "Fri, 04 Dec 2026 15:59:42 GMT",
+   "vu_le": "2026-12-05T11:00:38.255652+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Riot Platforms, Inc. (RIOT) Up 38.3% Since Last Earnings Report: Can It Continue? - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclAwZlFkRHpBdnExUUlBWWlFRG1rdk00SUZMaU9pR2czcDRVb2I2aFVVaXR3QnhJQkV5bm1PQXhUZmczLWhtc0FjZFEzOE55a3VmbThmcXlLTUxnLU1JZ2x1T0FfNGpnVGZLTmNOdTFFcGlGR21zaUVWak52c1dvRg?oc=5",
+   "date": "Fri, 04 Dec 2026 15:30:12 GMT",
+   "vu_le": "2026-12-05T11:00:38.255652+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Market Bottom Analysis After 15% Drop - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOC1GZThfSkkwWFZ0SlVSbGQwSEloSGJNdGg3eENXaWhvMUItYXJJVGh6WFhBTElCbjdDa1VNZUNaejBOb1ZYbkNwRE9HVF9mLUM5Ymd2MXZPXzB4bnFTRF9UbW5xbWNDZ0tzZ2xRWUVUOUI0eGhyQnV3cG9tZTN0cUdmY1B4bFVhVUh2SElsUy16N29lTWFEeVRfb1A2dw?oc=5",
+   "date": "Sat, 05 Dec 2026 10:41:15 GMT",
+   "vu_le": "2026-12-05T11:00:38.255652+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Sell-off Today – How Low Can Bitcoin Price Go? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFpmb1NacnVzUjdHT1dLckJWSktPUE9UV1dTaU5EZDIwR1NrOXpQc0Zfc0RsQzA3Uk5DTlJQUWlVUEVsN0FWUDF6Y1NRdXI3aWNWOElPN0FpWnFod2pRVjBXT28wenVJNkNtMFhZQS1ITzNfWFB3a3EzbmVZRG1EbXhibjFOdWJURG05ZV83X2NSeXBOenVRZTZfb1NJS1dVWGxIcTdKUzF4UDJSRWpn?oc=5",
+   "date": "Sat, 05 Dec 2026 07:24:00 GMT",
+   "vu_le": "2026-12-05T11:00:38.255652+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Les modèles IA d’Anthropic et d’OpenAI exposés à des risques de cyberattaques étatiques, d’après des évaluations de sécurité - Le Figaro",
    "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcDg1VkE4TlRRb0FMeFhEcG4tX0luQl8yZmZKWmprMEJGOUpxRzEzV3dXdmgxY2J0MHUyWmgwUlBtbXJUaGx0REp4aGhSeE9GcGx6Y3hEOXd4YW1NUkdCa29pcm0zWEZsRDEwc0p3cGpTc0VFOWMzOVBLUmVnM0xCY2RjR1JibEdhR1lnem9tUkNqT1NtT3hxbFRyeVAxYVFUUTlaam5yZlpwQlp3eU85bEtjbzhWcV9hN2FFZnVINFlBYTdIaTl2RG1TWlNRWUtfeTRhamp0eVVORUtVTVhrTktEOWU2Sk4zV2VyOHljNXZDNE5CUjd1Nkx0bzVrZzR5UE5ITA?oc=5",
@@ -6432,41 +6467,6 @@
    "titre": "Wall Street mixed as Nvidia sinks nearly 8%, AI stocks face fresh selling pressure - The Times of India",
    "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcEM3NjBVUkw0R255TmNWelpvV0oxSDB3ZGFxenpFYUdYdFBZM2hlaVFPeXpKMHhNTTNxZm9CdGItZFRPWUdmaDRSVERCSDZPLVBjMkhkb2pzU2xtSnRqSXpYSWs4WFY3R0JxYnBuNTJJdWdlUTRQZ19qWDJYcTgtQjdndlBZOEJtcmVaN0FkSThsU2cwMjZNX2tIbnN6ckJWNWo0U1BqTFc4YzN4YXJQMXVOSkVudmQtQy1pMURMRmdGV05KTndBeWpSQXdZWHM1QW1kLW1aQ25oeWcyZy1XaXNyVkduT1hrQmtjc1c5eUtyMjdJX2toblRuR2dMQlJpVWxtT9IBigJBVV95cUxOa2N0M0VRY0R4MTRjS1dVUGxWRG05enZwSW5zZlJ5OEdpYmlXd25mVTBCWkNHY3FhMjJSQ3hwSXRhVGhqTWc1V0pBUGw3TzlaY2ZvanR1Q1Nqb0p4WnFkX0Z3cHd1NEw3NzNibEpweDU1RG02V2N0RXdFTzBFZW5IZEJJOV9seFRpVzJ6Y0luVk9EQ3hJZElhWlkyQnJza0pNdTFJbUxPenB5SFludGN6ZndpVWRmWF9NaVl2SE1yeE5sYlEtQzQ4YnhNYUZSNEt5MjBhclpZd1dFZjAtcEwta1Nua3hhamZCRnNLZ3dXeERiNmVtMDE2eUYtb3B4MFpROVZVV2VscEZXdw?oc=5",
    "date": "Fri, 04 Dec 2026 17:12:00 GMT",
-   "vu_le": "2026-12-04T17:30:38.048465+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "EnerSys Extends Ultralife US$16 Takeover Offer - grafa.com",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd3R0d3R6YjMxbnVpV0hWT0FLV3NkQmo3bW9LTGJOMWdUcjRoRHRxYy1wYW9yV2NtZlVnY0t5MHp0MlhwR21nYW1Ud1hkSHc3Zk1RMThpVXFmTE85ZlZIaTFaYkIzQTBtaERSN29TMmVxbk1IRGhLS3h0YTJ4Qk94cUJRWjNBcFRydnBxQ0J1ak1SMWlZUkpUWmdna1pmMDdUM3c?oc=5",
-   "date": "Fri, 04 Dec 2026 17:26:36 GMT",
-   "vu_le": "2026-12-04T17:30:38.048465+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "PA joins coalition opposing merger between uniform rental, laundry services leaders: AG - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXRuaERNeEVBZ0lHUVkxUFQ1Vmx5VjNZcGlnVE9PRDJYX2twUEZvdnNBQUctbnFWaUR2NzdBeUd2ekZLSUdyVmE1VjFjaUtJY3JGQnNwZ3VkQ1RxR21iWUhvZWpMaDJHS2tJYmRLOUMtdDJ4TlE0NXg3R3E3cjlPLXZGWUo?oc=5",
-   "date": "Fri, 04 Dec 2026 13:40:03 GMT",
-   "vu_le": "2026-12-04T17:30:38.048465+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "BRC: Strong Retail Sales And Market Share Gains, Built On Healthy Economics (NYSE:BRCC) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONlZhSUw0RzVpaThUM1d0TEYxVkRRTFBaSlUyMG9ja1FaQ1BlMmV1S3RzZDZPZkR6Y2V6LUMzYkNWc2ZiWUxPLTZ6cnpEN3hpUThncjdDeXVyY3AwMVVCbUpDMFBJaHJJV0JEalN5YlVUNE9pejBJLVlKa0ZiMzQzcHdDVGZpLS04SU5JVzREVjlqZkdVZDY2NTQtdG5TWDJKdmtHQWV2Z2gyNHdSNXJ5T2g1Y3Y?oc=5",
-   "date": "Fri, 04 Dec 2026 17:17:31 GMT",
-   "vu_le": "2026-12-04T17:30:38.048465+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcHh5Y0lmS25FZG5IUk1wekJ5TDRndnZjSWxVQW13MlJ1a1VINXYzenlQVW43cVBEYnVtbldGSXVaTWJKSVJ3OXJKUEwzd3ZwY3lTb3lwamZaSWVxMk45bXo4R3prVExkMTg2LXFxMWhncHpGZGJVMU5wX1pIVlA3U2pJSWx2ajdNS3NZLWFCM09RX2RJMUpWNmpPbVpFWUN5NjNoQWpyT0ZYZXRsLVNKWm1wV1pLeDQtdGRqcXJtdGNlWW8?oc=5",
-   "date": "Fri, 04 Dec 2026 15:47:20 GMT",
-   "vu_le": "2026-12-04T17:30:38.048465+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Cipla vs Dr Reddy's Share: P/E, ROE, Q2 FY27 Profit and US Risks - Univest",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JY1VNODVyako1YUxhUEtNRXp6dVpBcVZPMGRFTElKc2FXVUV5Y3Z3Nm44blNjRmZibVBGT29iOFRYN1REcU9WLTktX2ExeXd1a3dmeVVlbzJDZFB2Y2c?oc=5",
-   "date": "Fri, 04 Dec 2026 06:22:00 GMT",
    "vu_le": "2026-12-04T17:30:38.048465+00:00"
   }
  ],

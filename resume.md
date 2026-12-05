@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40715.4 EUR, jour -2.8 %, mois -43.16 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41044.96 EUR, jour -2.01 %, mois -42.7 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications - The Economic Times
+- [Chine et Asie] Blackstone private credit fund redemption requests dip in fourth quarter - The Economic Times
+- [Résultats d'entreprises] Riot Platforms, Inc. (RIOT) Up 38.3% Since Last Earnings Report: Can It Continue? - Yahoo Finance Singapore
+- [Crypto] Bitcoin Market Bottom Analysis After 15% Drop - Bitcoin Foundation
+- [Crypto] Crypto Sell-off Today – How Low Can Bitcoin Price Go? - TradingView
 - [Anthropic (FR)] Les modèles IA d’Anthropic et d’OpenAI exposés à des risques de cyberattaques étatiques, d’après des évaluations de sécurité - Le Figaro
 - [Rachats et fusions] Holmarcom, AtlantaSanad Launch Mandatory Takeover Bid for Remaining BMCI Shares - Barlaman Today
 - [Résultats d'entreprises] Earnings Beat Change The Bull Case For CVS Health Stock (CVS) - Yahoo Finance Singapore
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Has Lost 62% of Its Value. Warren Buffett's $25 Offer Looks Smarter Than Ever. - Nasdaq
 - [Marchés mondiaux] OpenAI Revenue Growth Stalls Near $50 Billion, Sparking AI Stock Selloff - BigGo Finance
 - [Bourse de Paris et Europe] CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama
-- [Intelligence artificielle] Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal - Yahoo Finance
-- [Crypto] Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets - Yahoo Finance
-- [Intelligence artificielle] Why the U.S. wants to keep advanced AI chips out of China's hands - PBS
-- [Résultats d'entreprises] Salesforce Stock Slumps as Stronger Dollar Will Weigh on Results - WSJ
-- [Crypto] Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says - CoinDesk
