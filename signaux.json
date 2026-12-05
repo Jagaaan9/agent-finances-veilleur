@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T03:50:35.947286+00:00",
+ "mis_a_jour": "2026-12-05T04:00:35.812203+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40911,
+   "prix": 40752.59,
    "devise": "EUR",
-   "jour_pct": -2.33,
-   "mois_pct": -42.89,
-   "volume": 207.88514428,
+   "jour_pct": -2.71,
+   "mois_pct": -43.11,
+   "volume": 210.65742039,
    "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indonesia Market Capitalization Climbs to $495 Billion Amid Reform Push - Jakarta Globe",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3NnclFENEhfdmdsejIxRWY5NXNaX1RVWHdET0pjLVdFbUFCUmpwUy1FX0JUMVZtT0ZpM090OEgwN2ZjRVVDODV5WW1qS193WHppYk5VWGNoT3lxbThRUjJodW5Ha1dmZWU0b1oyLWVFVjVOZlBLSGJMZkZIUHhtVDA3SUdKTlJKUmZlcnNtb1Rfa0NwZ3gyUXVGMXBTRXBGaEZkQ2xR?oc=5",
+   "date": "Sat, 05 Dec 2026 03:42:00 GMT",
+   "vu_le": "2026-12-05T04:00:35.812203+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 4, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV2J6bzBSWmc4Z2Z1SFExVE82LVFqSTVqY2JaVFZEengxaW82WjBUTTBudXp1LWU5ZE5GWExrRGJjRHItNUpDSG1kcnN5bDNLS0QtTGdiUHloQWZEXzloSS1iYUxCakhrWVgwd3dBZ29XY0FwR1NQbFE3akFwQlQ2UDBReTU4NUw3ck5PaEN0RXBwM1RzM2tPaXRKVkhCX2RFWkQ4YWdoV1R1S2d3Qnc?oc=5",
+   "date": "Sat, 05 Dec 2026 03:06:52 GMT",
+   "vu_le": "2026-12-05T04:00:35.812203+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Décision de la Fed le 9 décembre : le bitcoin avant le CPI - CryptoTicker.io",
@@ -6454,20 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR3RGNHdtaXlpMVBlUWl3dWw0TENpelk0MGdYQWthOXlRR2U3ZkcyV1V2Z1NYdWV0OXJjaFhKTTVlOW54aEN5YTVUUU5tVmN3T0MzbnNuQ25uQi1wTDFmOFUyNlBfbXYwSVFqS0tWM0ZOQ1hjSUtWRW5QeGs2NkZpR2R5bHl2Q2VselRZUnR2b3hfU1JiR0xEcU1XTWVFNTAzWk00NEZfYy1jUENScTNCQkRDN3VNQnVIYzkwOS15UDR2MmRtVHNvanhXZlBkRlpGX1E?oc=5",
    "date": "Fri, 04 Dec 2026 14:11:35 GMT",
    "vu_le": "2026-12-04T14:20:36.768020+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 4, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWp4Znc1Umhta2ZyZ3BsbjlrNTUyOFphYlJwX2lNTVFDWjlOWHcwMDlxc3RPUUtkdnkxd1hXSXc0QnNHQktwQU44RXhISmxPajNBa0h4Q2VUMm54ZGN1Z0NaNElQQXBiOWNvSXMxZ1B2NjdDZHYtT3dwWVFodm1FeDloSXBaOWdOdXNKWmhzMzd4dWdmNTdKTUNNQ1VSZWNtVGVXNnh6NXRkUWx1LUE?oc=5",
-   "date": "Fri, 04 Dec 2026 14:05:18 GMT",
-   "vu_le": "2026-12-04T14:20:36.768020+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Futures Mostly Lower as Tech Jitters Return - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJEbzFfaXMxQ0czQ1FKUjFMYkdOVVNjUEVEeTZLaW03WVBTZTBscUQ5cVFPVGxOTnBKLVE0OEdqSnZOUXhzUENpTlVwU2F6bUZXeWpXR1VuWDZuMkFteGk0ZWo1WGhBSUhhNHl3V29RLUhSVXV0djdpdWZaUDUxa2VCQ0E3VmhaR2FnZFF3WnR1d1hFNmMyUFB1bmFmVEZ3S0RPN2J2blpwdUdQMjhnXzhJZw?oc=5",
-   "date": "Fri, 04 Dec 2026 13:20:00 GMT",
-   "vu_le": "2026-12-04T14:10:48.096557+00:00"
   }
  ],
  "erreurs": []
