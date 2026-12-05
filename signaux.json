@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T04:00:35.812203+00:00",
+ "mis_a_jour": "2026-12-05T04:10:34.926051+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40752.59,
+   "prix": 41403.81,
    "devise": "EUR",
-   "jour_pct": -2.71,
-   "mois_pct": -43.11,
-   "volume": 210.65742039,
-   "volume_relatif": 0.52,
+   "jour_pct": -1.15,
+   "mois_pct": -42.2,
+   "volume": 212.95524473,
+   "volume_relatif": 0.53,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed relèvera-t-elle ses taux d'intérêt si le marché du travail se détériore de manière « inquiétante » ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTNpanRQS0thLVBrUnBNQjc2NmRVSG8wVmwzNWo1dzd6UmxwOU9NM1RSdVdPbDVJWjZVQ28xdlBucGYxLUhsdXNGTkZndmw0ck5RNHBjTkY4UE43Tng3MDRRT3NXSFA4UWpodE45THZ2TF9KZXhwMndhTTBhdlpRQTdKc1EyaHc4elVJb3NhRHp5cXJG?oc=5",
+   "date": "Sat, 05 Dec 2026 03:25:07 GMT",
+   "vu_le": "2026-12-05T04:10:34.926051+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "UOB (SGX:U11) Stock Could Be 44% Undervalued As Excess Returns Stay Strong - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPXzBRVjNCS1F2bGtlelRoVjI3XzR4TnNYaVRzNnhsbWhIWGx5ZjlEa0xhVFJUcmxqUEk4VUlkVE1CS0twNHotdDRiWkJJOXBOM3B4aVFzQ094TXFwcG9aeE8tcWJySlF2bVpRY0J0U1JVSEx0c3hWVGZsQkQ5VktKTVRyUWRrLVk1N3JGWXM0SmZRUmx3UE5RbFdwOEdmaTdBb2R6R0VmUEk2eGdzbzhMTzJiRmhqVDJyX1dqMTdEYnY0cjlVckl6YUlRZHliQ1JGSWJ4V0FR0gHbAUFVX3lxTE9ubkRaeFcyU2ZXczhjbG1mTERHSGdnUW55dWYtR0NUZ1lTNThxZHZnOTVOWTF4NS1EVjg4NG9rVzhfU3pKUm5qVS13OHg2WkNrajFnb21LX3NtdFJyYWIydTBzMEp0ZE41R2VxN3JNRlQxVnZLNUpsLXNTZncteVlyUDY0TFhNYlY5dHphTGEwUzJRaVB3QVR0Z0ZYSkNaRmpBVE1DdV9fTVAwS3ZYaUVjbjhMVFBQa2pVWmZxN3NBald5WE1CUTJPWFdYVUxUTXlYMmttTi1udEoxQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 03:10:30 GMT",
+   "vu_le": "2026-12-05T04:10:34.926051+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 4, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVFmZFdEa2dYdHVqZS1JR3dqT01PYzdtbkNrUUFwOVc0S2M5T0dVaE50YWtTcUlTMkV1Uks5aUxMaVExWk1NWm9ZdFdJNl9VNkNfb0hfMG5KR0JyNFlYV2hRQVM4aF82MjBaOHBzNGt3RUc2aFk4U2pyVFliM0FvMGVndUJ1d1cyMEljZWxBQmRrZzRhNUFfVk1YYlB2M0xRUkF1d0dHalFZOW8zX0E?oc=5",
+   "date": "Sat, 05 Dec 2026 03:08:48 GMT",
+   "vu_le": "2026-12-05T04:10:34.926051+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "Indonesia Market Capitalization Climbs to $495 Billion Amid Reform Push - Jakarta Globe",
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3NnclFENEhfdmdsejIxRWY5NXNaX1RVWHdET0pjLVdFbUFCUmpwUy1FX0JUMVZtT0ZpM090OEgwN2ZjRVVDODV5WW1qS193WHppYk5VWGNoT3lxbThRUjJodW5Ha1dmZWU0b1oyLWVFVjVOZlBLSGJMZkZIUHhtVDA3SUdKTlJKUmZlcnNtb1Rfa0NwZ3gyUXVGMXBTRXBGaEZkQ2xR?oc=5",
@@ -6446,27 +6467,6 @@
    "titre": "Up to 3M extra shares hinge on profit targets in the proposed Peace Acquisition (PECE) merger. - Stock Titan",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEJ5TmRUbENuS1RwY0pNLVZxeC1fWU1ZeFllc25NbGVXUmN0Ylc1R2VqYkZ2eVVVS1BHZ3hBRlZjcldnaWxOUkJIYzVCcmxyc0FmM3lSbjNHZnljNnhmRUxnWHFNeEJmTkRKTjJJQllJcmZzV3NYZjFwelE0WWdaZ0tyTDdrSkFfSjA1eHphM1Y0aC1SRzNISVVIRHl2SHlNUjkwN3hqQl9TZVRLeW83UQ?oc=5",
    "date": "Fri, 04 Dec 2026 14:01:25 GMT",
-   "vu_le": "2026-12-04T14:20:36.768020+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Up to 3M extra shares hinge on profit targets in Peace Acquisition (PECE)’s proposed Lumivance merger. - Stock Titan",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEI1WC1jVnV4TGh1aFFCdjA2cDFieHZFMDc0QWszeV93VFhwbVNTclUwcEFKcEtjVVI2clF4U3FqRzQ1M2FQSFUxaW9MLWZ4S0xYS3BtRklnZlM2emQ3NlNaMHRXT3lTQ0dpVnJ4b2lhS05aRzJRNkhxUFNiNEY5dndOcFgyU21ua0pTQnA2UVdSVGsyQnFUZkZNVndZRUEycVBsemp5b3BGODNzcXBRRTVMS1FPYWlQMkw0SGJmRG0?oc=5",
-   "date": "Fri, 04 Dec 2026 14:05:30 GMT",
-   "vu_le": "2026-12-04T14:20:36.768020+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNaDhLeDE3UjhzTWZLMFc3enZjeXNNZENleTBLM2JMOHBPQ294cllhb3hWN2hXTlJ2Q25KMW5ITXBDM0lJaEJPVHBEU1ZPOXk1cWNYWk11WmxkeTY0cWRCcFN3UEVGam5xWFA5Q0ZGblR1alA2Y2E3YUNpUHRHS0hSODhmZVFDNklMZXNEYzVjWHdmUVpndHgzZ3g3M3g4ZnFQTUp5WXNfOE5NbnFhUHBPYmg3ZHU1UTlNR0pFbDV0bWs0N2kyeXpXMGJ5SXpfVGhpTnB6ME9oYnRYT205cG1lRjZva1dRZTQwLVBxU1FRV2Z1TktJdDdHYmVYZ2FVSzdWU3MzaVY3X2w2bHYxNG52MUVjRnI5Zlp0VjVpbGZDZ2JjalhQcjI4?oc=5",
-   "date": "Fri, 04 Dec 2026 13:03:16 GMT",
-   "vu_le": "2026-12-04T14:20:36.768020+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Three defensive stocks to hedge against market volatility: AMGN, PEP, and NEE - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR3RGNHdtaXlpMVBlUWl3dWw0TENpelk0MGdYQWthOXlRR2U3ZkcyV1V2Z1NYdWV0OXJjaFhKTTVlOW54aEN5YTVUUU5tVmN3T0MzbnNuQ25uQi1wTDFmOFUyNlBfbXYwSVFqS0tWM0ZOQ1hjSUtWRW5QeGs2NkZpR2R5bHl2Q2VselRZUnR2b3hfU1JiR0xEcU1XTWVFNTAzWk00NEZfYy1jUENScTNCQkRDN3VNQnVIYzkwOS15UDR2MmRtVHNvanhXZlBkRlpGX1E?oc=5",
-   "date": "Fri, 04 Dec 2026 14:11:35 GMT",
    "vu_le": "2026-12-04T14:20:36.768020+00:00"
   }
  ],
