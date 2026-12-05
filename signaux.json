@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T03:20:34.829042+00:00",
+ "mis_a_jour": "2026-12-05T03:30:36.226572+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40796.25,
+   "prix": 41102.09,
    "devise": "EUR",
-   "jour_pct": -2.6,
-   "mois_pct": -43.05,
-   "volume": 199.36017239,
+   "jour_pct": -1.87,
+   "mois_pct": -42.62,
+   "volume": 202.57547601,
    "volume_relatif": 0.5,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,13 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street’s week ahead: Fed interest rate outlook set to test U.S. stock market’s rebound - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaXJhVHUzY05Idm1KUW5FRjhIa1IxdEZmSVNrTWdPS2xhUWwyaW1OWlI0eWVXb3d0UmFIMDloRjc0anA4SlZuS0N2MWViYmFHYWFTdVlYTUc4RExHSWhQX1dTbWN2bHNrUVBJWm04MnNocldZZHJOZWNRSjlYaGFIYkpnbjRDYmZJVDU5YUtQNGI2aUNhelBUMnFvX0NYMmxrVVNPbEp0cDlPMFdxQ3hjbUNETmk2aGlQRFUxQUx3?oc=5",
+   "date": "Fri, 04 Dec 2026 10:05:32 GMT",
+   "vu_le": "2026-12-05T03:30:36.226572+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic s'apprête à intégrer le Nasdaq-100, les actions du secteur de l'IA atteignent de nouveaux sommets. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTm5ueTZVX0tidk9DVG1rMWN2U2pOY2RZMTQzZXNRYjF4YnQ5bXJTYUdYMHh5SkxoQ1Z4RTJEemQzNmxUelZ0eVlPVjl3RzFOdC1IaGgwbExJbVlfTHlhblAyelVCTmM1cHdwVHlRYndnRVBfdUNrTW1YWjVUVEdPVGNMUFY0cWFmR1dPVXlmUTFBZw?oc=5",
@@ -6461,13 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTG9TVTZCeXpiMG1Scm5xMUdzOWZmRndHWXVDRmc5cVpaTGJnUFc5QXlJbWszemxhaTYxVUlCTWdGVjJNbmx3NHVVZE5ZemF4SGhnV0RyMDdBWGgzVDc2bkdGcUQweUFkX1d6MnNOWkZfNlRuWlhUZHVfV2tndkg3V0xOcGJqVVQ4LXV6Q1plSU5Fa1FCZEE?oc=5",
    "date": "Fri, 04 Dec 2026 13:45:00 GMT",
    "vu_le": "2026-12-04T14:10:48.096557+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock to join Nasdaq-100 on Dec. 21 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXQ2LVlSZ1lieDRQMExzUUZSOFRVOVJCTHhyWXI1ZS1ldVJIRVVWaXNRaklzeTdHeFFwY2x3S2l6VVh0Q2VNUTRYaE55b0pZOHl2enc5Uk1YbjRUbmlDdHRQM0F1XzhrbnNwRnlrZG9jdU16bkJXaHBpT3JOWFk1b0dsVjd6R3N1dVNDMVJpeWRCOXlyM2F5dzBPaWpCbl9WbDhn?oc=5",
-   "date": "Fri, 04 Dec 2026 13:54:13 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
   }
  ],
  "erreurs": []

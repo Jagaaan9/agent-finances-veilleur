@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40796.25 EUR, jour -2.6 %, mois -43.05 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41102.09 EUR, jour -1.87 %, mois -42.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,7 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street’s week ahead: Fed interest rate outlook set to test U.S. stock market’s rebound - The Globe and Mail
 - [Anthropic (FR)] Anthropic s'apprête à intégrer le Nasdaq-100, les actions du secteur de l'IA atteignent de nouveaux sommets. - Vietnam.vn
 - [Intelligence artificielle] Why Broadcom Is Morgan Stanley’s New Top AI Chip Stock - Yahoo Finance
 - [Crypto] Bitcoin Has Lost 62% of Its Value. Warren Buffett's $25 Offer Looks Smarter Than Ever. - Nasdaq
@@ -460,4 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Les systèmes d’Anthropic et d’OpenAI vulnérables aux hackers étatiques chinois, rapporte le Financial Times - Zonebourse Suisse
 - [Anthropic (FR)] Les systèmes d'Anthropic et d'OpenAI seraient vulnérables aux pirates informatiques de l'État chinois, selon l - Boursorama
 - [Marchés mondiaux] Asian shares track Wall Street higher, Treasury yields near multi-decade highs - DD News
-- [Intelligence artificielle] Drops for Nvidia and other AI stocks erase Wall Street's gain for the week - The Sun Chronicle
