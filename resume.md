@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39306.11 EUR, jour -6.16 %, mois -45.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39275.18 EUR, jour -6.24 %, mois -45.17 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,15 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] SEB Cours Action SK, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] Marché crypto du 5 décembre 2026 : le bitcoin à 44 200 dollars après une vague de liquidations, avant la Fed - CryptoTicker.io
+- [Chine et Asie] Nvidia "core strategic partner" has links to Chinese military - شبكة تواصل الإخبارية
+- [Chine et Asie] Nvidia "core" partner is part-owned by China, has links to its military - WINK News
+- [Petites valeurs en croissance] Nomad Foods (NOMD) Stock May Be Undervalued After Frozen Category Growth Push - Yahoo Finance
+- [Pays émergents] Form 4 Invesco Unit Trusts For: 5 December - Investing.com India
+- [Pays émergents] Colgate-Palmolive: Resilient Dividend King At A Fair Price (Rating Downgrade) - Seeking Alpha
+- [Défense, énergie, matières premières] FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout - Euronext Markets: Real-time Stock Market Data | live
+- [Crypto] How Low Could Bitcoin Go Before Trump Media Faces Another Margin Call? - Yahoo Finance
 - [Anthropic] Anthropic stock climbs as strong upside momentum persists despite overbought conditions - Traders Union
 - [Anthropic (FR)] Une note d’OpenAI privilégie le chiffre d’affaires à la croissance du nombre d’utilisateurs avant une éventuelle introduction en bourse - Unite.AI
 - [Intelligence artificielle] SpaceX Signs a GPU Lease for Up to $51.3 Billion in AI Chips - 24/7 Wall St.
@@ -450,12 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] FedEx (FDX) Stock May Be 31% Undervalued On Fleet Renewal News - Simply Wall St
 - [Petites valeurs en croissance] Figure Technology Solutions (FIGR) Stock Looks Stretched After Its 40% Slump - Simply Wall St
 - [Petites valeurs en croissance] Equinox Gold (TSX:EQX) Posts Record Q3 Results, Is It A Bargain Or Fully Priced? - Simply Wall St
-- [Pays émergents] Aegon Ltd. (AEG) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia
-- [Résultats d'entreprises] Earnings Beat Change The Bull Case For CVS Health Stock (CVS) - Yahoo Finance
-- [Crypto] Ethereum Price Hits Coinbase Low Last Seen in January 2023 - Bitcoin Foundation
-- [Anthropic (FR)] Marché : Seulement la moitié des titres restent au-dessus de leur première clôture après trois mois...L'ivresse des records de SpaceX et d'Anthropic masque la fragilité du marché des introductions en Bourse - BFM Bourse
-- [Intelligence artificielle] Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know. - Business Insider
-- [Petites valeurs en croissance] 3 British Undervalued Stocks Trading Up To 40% Below Fair Value - Yahoo Finance Singapore
-- [Pays émergents] Reckitt Share Price Edges Up 0.04% to 5,716p - JournalArta
-- [Pays émergents] Myntra targets one-day deliveries, deeper regional reach in Eastern India with Bhubaneswar hub - 
+- [Pays émergents] Aegon Ltd. (AEG) Stock Price, News, 

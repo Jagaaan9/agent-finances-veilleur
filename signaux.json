@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T15:40:39.797654+00:00",
+ "mis_a_jour": "2026-12-05T15:50:36.449458+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39306.11,
+   "prix": 39275.18,
    "devise": "EUR",
-   "jour_pct": -6.16,
-   "mois_pct": -45.13,
-   "volume": 1474.48731778,
-   "volume_relatif": 3.67,
+   "jour_pct": -6.24,
+   "mois_pct": -45.17,
+   "volume": 1494.6554857,
+   "volume_relatif": 3.72,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,69 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "SEB Cours Action SK, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
+   "date": "Sat, 05 Dec 2026 06:21:55 GMT",
+   "vu_le": "2026-12-05T15:50:36.449458+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Marché crypto du 5 décembre 2026 : le bitcoin à 44 200 dollars après une vague de liquidations, avant la Fed - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa2NWOTdiRk1obGFLRVV1M0xnVHVZM0ZlbS1QRU0yVG1pTk14T3ZHVzlLNGRIYmxrSzhxQ09Bak9RMGhydVVuWG01REpwa2JpczVmLUZRNW5ZZVUyOE1qOW1CaG4zTllQWDBsMFBMbDRmeW1sS2l0Ny1DMjFsV3NudW1naEZYTDhxUXc?oc=5",
+   "date": "Sat, 05 Dec 2026 09:28:25 GMT",
+   "vu_le": "2026-12-05T15:50:36.449458+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia \"core strategic partner\" has links to Chinese military - شبكة تواصل الإخبارية",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nOW5uVExlSVBjdWF4T2F5eGdFRDVUNGZNTm1Ob0pWaTNyckpXUno3ak42THNFOEduMVpxRnFmZlVRbG9vYXBZcDM3Q3NtQ3VuNHhR?oc=5",
+   "date": "Fri, 04 Dec 2026 18:34:57 GMT",
+   "vu_le": "2026-12-05T15:50:36.449458+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia \"core\" partner is part-owned by China, has links to its military - WINK News",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcXNqOWkzd2xadjNqaWJLY2JjY2NmX2hCQWlocWpJVGItcll5TmQ2MXdHMjVNRVFoLXliRmxiVkNMNkRtU05hRDVmblpGWHJUcWl2UThPa01YRXNWX0VDOUVyUHBobHE1UWE1cFRRRjZSbXFBYmlJWkJ6MGU2aksweFZtLUJPWEFqRDB5ODRyTF9YdXBFci1nRU8ydUIwY05ScVd3OGRkMU9qTU5qT2tkaEU2NDZjYmJ0MG1sdG5LOS04eTQtUmlSLTU2UldVVHFIZVdSTUoyM0NKRHg5RGdzSEVBVjA1aEREZjUzOFR4TWZKalM2?oc=5",
+   "date": "Fri, 04 Dec 2026 16:45:00 GMT",
+   "vu_le": "2026-12-05T15:50:36.449458+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Nomad Foods (NOMD) Stock May Be Undervalued After Frozen Category Growth Push - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXoxM3lra0VpZzdIa0lfREpBSWE3TGVxVUIxcUNyTU1KWVdIUTBab3pNZXZxOHhydW5CRk44SWhENjg0YnhRV0lhWFMzVzZfekVtMktuNFh6QzJlWHVIWE92RVlncjZjMG94SVFxT0l6WDd6Y0NNbzNQcEJZU1h3Y0U2aEpDaXBJSmVnRXB4a0MzOFJndXc?oc=5",
+   "date": "Sat, 05 Dec 2026 15:13:36 GMT",
+   "vu_le": "2026-12-05T15:50:36.449458+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Form 4 Invesco Unit Trusts For: 5 December - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1JRZGx2UHV6SzFvamktWlZJSUdVcmNadGNzSXp5MERYRXRnX1Bsbll3bGVKczNyMUdMQUdZT2lIVVgydGszM29yaHlMalM5VENvdWtoLTMxRmJsN0RiLW82VTF5NDk5TVRFaUhPQUQ5bFdXREhwcFozX21lSV9BZ3JGVjA5V0QteW9oMUFOM2NJU2VnU05uOGlGeF96cWNxLXg0Yg?oc=5",
+   "date": "Sat, 05 Dec 2026 15:20:42 GMT",
+   "vu_le": "2026-12-05T15:50:36.449458+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Colgate-Palmolive: Resilient Dividend King At A Fair Price (Rating Downgrade) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc1lMbkozRE85dVpjY2lzSnZGSHRpb2gzTkw2YVlaZXAtbDg1VGFfdFV4RlhyZzdmclNpMklvNE1kMlVnVTVHZzBuc0tFdE1ScU9hNEh0cWZGTV90ODlvU0NTMDhDb1BVOE1WTEYteVZzMi03cTRoSDM2VndrS2hLV25VdzAzaUZsSGV0NktBa1E3akdUZnRvckF0dHFtOHVVd2tDcjFvclZxbmhPbERLSk5JLTByeG1KZUNkN1JWNkVvWFlyVnc?oc=5",
+   "date": "Sat, 05 Dec 2026 07:14:47 GMT",
+   "vu_le": "2026-12-05T15:50:36.449458+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout - Euronext Markets: Real-time Stock Market Data | live",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXhJeWFUS2MwaDNBM0J1NVNTUEYtLVhMTVhoOWJJV211eVpjQTNKZ21UMmtydFZFTUVReEx4WVlyOWk1R1FDa0FkNHBvV3pGQ09YaTVJNFpER1djN3NwRmx1TmFWNDVCa3VtR0ttU0ZYR183aXhXeWx4R0xjbkFfT3BsUHJjVFBidHQ3dGQxOHgzRFRxVHZmM3Rxdl8wcThQQ0pEWUVBYVFSZEQ1eHJwRUVzeXpNYWFzdTNFR1doaw?oc=5",
+   "date": "Fri, 04 Dec 2026 19:17:06 GMT",
+   "vu_le": "2026-12-05T15:50:36.449458+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "How Low Could Bitcoin Go Before Trump Media Faces Another Margin Call? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFZCeWh1ZW90QkFBTmNXZjJwMW5qQjY2Und1OF80amd3ZTMwbkM1TTNFNVJSSHk0SVVESGR2YVRwTS15Vy1SVUttT2NvUWdBdXBjbDlFSlVmRVYzcGc2N3UtV1dXOE40SlJQZ0VrRFByYTlFY01rYUpCTnlWYktkZ0VJSnZsVTZQRDIzVjVYczNwZjVmMzhQbDhB?oc=5",
+   "date": "Sat, 05 Dec 2026 15:17:44 GMT",
+   "vu_le": "2026-12-05T15:50:36.449458+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic stock climbs as strong upside momentum persists despite overbought conditions - Traders Union",
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGNrMDRvcXlVdmtKT09lczJoamJ5S25NUVROUWpJM2p5Z3VOdHZ0ZGcxNWFCenRSQnZHZDVaeFBYU0lNWjg3TGR1YkY3cDg3anFRNnFlbjdaTDl5QmVlWDhDaU5wOW92S21scnkxSHFIWkVEZUxtb1NrY3VBS1FzVTZfcEJ6bFBsTmh3dW83YjFVWFMx?oc=5",
@@ -6405,69 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0I1dzFsQVVWMkNmUGNtNk1Bel81a1hpTDk3WEVRallWU2hPMWd3eU5NRUJKWjlIdmpHTlFGMy1FaEVIQWJzb1RKaVZMZk5hd2ZyaXRta1p3bnBTMkV3MndJZmFWQ0hBd2ZjbVB2WUFaVnVhV3ozTUxZX3p4cEI3dmg5SnBkb0dzOWVaYVdkVDk4a0FtaDBjN1lpVF9MWkFDaGQzS2RmbVdMQ0hJVmc?oc=5",
    "date": "Fri, 04 Dec 2026 21:05:24 GMT",
    "vu_le": "2026-12-04T22:00:35.544179+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Drops for Nvidia and other AI stocks erase Wall Street’s gain for the week - Boston Herald",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BbzNjbmo4dW5MSDZwcERoWlFPU3owRDlNV01seDdMbkY5WlMzSGNiNFR1OFRTWVpRTWdGc3FkdFNLTzhTbDBDZkZkbUN5eVdjQnVwUXppUDVoeGZjN3ZsTEdfTnNiWGRLd2F3QVNmbHJtekhwMktGLQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:29:57 GMT",
-   "vu_le": "2026-12-04T21:50:34.954747+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Veeva Systems stock falls despite earnings beat and upbeat guidance By Investing.com - Investing.com South Africa",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXYwc3FVWlZLbmdVOE5iQmJGdEMtVHJtVDlFSWhTSU9Tc0RhM2FFclZzU0dVc09wWkJ2b1BKVkp3bkpNOTNTazZNbW9PMm5yVy10TFRDdmxRaU5ENjNUZjYyMGl1b3VmTnoyRHhSTnlTN1liNVE0M0tOZzdQcVQ4LVZSTDBZZFZYSXZOZUNsZXAyY0lhZTdTeVBINjZGV0U2RGMwYWtqaldzdjQ3bVpyU1pSaVA?oc=5",
-   "date": "Thu, 03 Dec 2026 21:56:10 GMT",
-   "vu_le": "2026-12-04T21:50:34.954747+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "ASML Leads European Chip Selloff as AI Concerns Lift Defensive Stocks - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYVprcUFiVTltbjRpWWVSR3dfQ2NCc3FPUFFscEZvY0ctbWNWcnlNZlY3WXB3dnlQSjh0Sk81aGU3ZHJpNmU1czJvMGVwd0YzUnRRbktBXy1iaUJmMDRJbWNfdi14ZWQ1d0NRaWc0LUVDVm5MdFo5YXRMTHh2ZTJTU0Q5Q2ZGR29MVmp1aDcxVU1iODVxUFctY01GMjYzb0RkcDBWQjhlZEQxRlBK?oc=5",
-   "date": "Fri, 04 Dec 2026 13:58:05 GMT",
-   "vu_le": "2026-12-04T21:50:34.954747+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Is Down More Than 50% From Its High. History Says It's Clear What Comes Next. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjJZNkdIc05YMGJ0TFhBNEZwM3FoSlM3SE1OTHUzbTN3WnVtOG1zUWY4YVcyS0VUeFI2N0s4OHNIWGo0ZDdvbmhia2I2aDJ4QjU3Z3VUVjdGOFVmSmgtNkx2bFFKR2RXdnVtWEhvai1YbGRWWG5yT0FhVVdScm1Rc3FTcWQySVZoWGpRb3JHNWQ0LVFmSDBkYVE5RlFLcTItUVE?oc=5",
-   "date": "Fri, 04 Dec 2026 16:37:00 GMT",
-   "vu_le": "2026-12-04T21:50:34.954747+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin price news: BTC falls under $50,000 for first time since 2024 - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVFhMblhSazJsWlF3dlJ3MGUyZVEtd0ZISXhKTWQxMjQ2T19pQjRiWWtjd0Z2ajZLZXpHWFlwdVNJaEZIb2t1YXVrZnhaaEU3XzFPNVN3c2lxODVVbmtkM01LcUxvQVJjcU5EWV9jelNUT0drc2RTTHZ3blhiOE9xZ0J4UE9UMl9rS3J3NnhOUi1rMk90dmREandHNVhFaDFIcUQxSGktcmw5a2V3WVVxTG1EYTF1aHB2STh1V2ZlUWM4VEJfWGc?oc=5",
-   "date": "Fri, 04 Dec 2026 20:52:35 GMT",
-   "vu_le": "2026-12-04T21:50:34.954747+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "After Huang’s Hill grilling, Trump touts AI at Phoenix chip plant - Roll Call",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVYtSHdOUnoxakx1dmRVVDl4YS0zWC1icjFyZUFLOEVXWWExUjhwRDJ0MTZEZnlCeHJ3MWJqc1cweEh1dzVDRkJPMTFqQVc4blVMRjBrQTZPbVdSejUtckEzVW5Ea3ExdkptdDZiQU80bkdCSFdqTE1UeFVodENjczBPU2Jna1FObFZIb2lPS2J6UG9pYkZrc0J2cEJ1NEk?oc=5",
-   "date": "Fri, 04 Dec 2026 21:39:04 GMT",
-   "vu_le": "2026-12-04T21:40:36.021096+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances - MarketWatch",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb0RyWk5aX2pzelRGNFVhM0pHb1g2VHJWdUJpWGlHTnNSZ19TVEVtNXNaLVFpNTNFbVFzRUJ1WjE4RlFFczNhYndMUFBrUWhrMEVfS2tJSFVMb3NYTHRZU25udDV1LWRSU2NTempGdURsN09UY1NTMW9UREhiZ3kyZ1NkY0dUX2RNRzZ2ZW1haEdRT0NBSU1xVkpTWGZyQ3NaM0dOczNYd2xyV01KdzZYQ3BGRER2SDExWllKNk1GR1hVX1dlQ2JF?oc=5",
-   "date": "Fri, 04 Dec 2026 21:30:00 GMT",
-   "vu_le": "2026-12-04T21:40:36.021096+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Veeva Systems stock falls despite earnings beat and upbeat guidance By Investing.com - Investing.com Nigeria",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGRFeEl3bG1ldVNlNFROSWxBNGJ1ZDA1S05selNtTW9weF9NbDV5T3d0LS0xVFZmdDJ6aTM1UDJVZkFvZVFpSnAxVmpRT0hBZG9mTWFiNm1KZkRYTjVKQllLV2xnOWNyM2xsamVZQjZuaWxWQkJ5NS1vdFJWN2YtbWlIc29ZLTlaQ0hxV3VCamRTcG4weWcxMUY5cXdVNFRVN2dPNnJzSUQwR0ZPNEdKMDZKdUU?oc=5",
-   "date": "Thu, 03 Dec 2026 21:45:56 GMT",
-   "vu_le": "2026-12-04T21:40:36.021096+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les IA d'Anthropic et OpenAI mal protégées face au piratage - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR0FPRHhPT3kwT0dpS2U3a0xsM3BQcGU0OE5zNEhjN2psaU1SaTlDM2hVQ291RERpSGZDcmZiOG9kcldiRUhGTFpzcklzRUI5eG1pSEJqb0NzdE8tU3ZPOUpqRHExQnlteHhvOTYyaGRqeEFnazA3Z2dQWktPa2xEcG1vMTBaT0Vwb0ZzYzhiQ05NZl82RXVaSUtkQXhTLXhzUWVWTFpUQlVaZmx6WnBMTEZCX0Y3djNMSC1NdkYxR05CVnVaTTRQQ1dMN0YyZEVITVRr0gHYAUFVX3lxTE1IakZIS05RR3NocGNEN1k2N0duUkhraEE5WTJJMmRIMWFpa0dhYVV2eGU1NnV1b2tpRnRtNFl5MVQ4cFBPY3BkbDlVaDFOQXRjYjBKcVdnVmwya1ItLWdZNGgtLTdqNlZTMms2aVJUcV9IbV9wQ2xiWFpHOVVFYWkxcmlabDI5Nm9Fc0xpNWw5aGl2b3l2LUFlYnNBOGVnUUZmWERrVzF5eE5ldWJkNDVicUUzdExETmdnaGNlZmJraEx6LW96bE5vN0tQWmI4SXY3OXg4ZGNSRw?oc=5",
-   "date": "Fri, 04 Dec 2026 20:56:00 GMT",
-   "vu_le": "2026-12-04T21:30:35.893343+00:00"
   }
  ],
  "erreurs": []
