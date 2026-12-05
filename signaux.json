@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T09:20:36.400577+00:00",
+ "mis_a_jour": "2026-12-05T09:30:37.948225+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41395.12,
+   "prix": 41220.67,
    "devise": "EUR",
-   "jour_pct": -1.17,
-   "mois_pct": -42.21,
-   "volume": 659.08242662,
-   "volume_relatif": 1.64,
+   "jour_pct": -1.59,
+   "mois_pct": -42.46,
+   "volume": 680.82517433,
+   "volume_relatif": 1.69,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris hésite, le secteur tech emporté - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTc1eGl5V0EzTVlkeFVWM2xtU1BIQmgwbm8yNUM2M3ptMzlMYlZnUlk3U3Jmek9wdWpySFNSVHVEcWxELWE3MmJPVmhNekFodlhPNDh5UlJLZl9maVd6NnVYVFRFSzMtN2c5ZDNtUW16RTVTRUloYnhNTW1yd1RQeTFJM3BiS19wd0lQT1N0MUdJa2Q5WkNYZy13dm41cnVjN2h6ekR3Z0xqOERscWdV?oc=5",
+   "date": "Fri, 04 Dec 2026 09:37:18 GMT",
+   "vu_le": "2026-12-05T09:30:37.948225+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Stock Futures Under Pressure From AI Stocks, Jobs Report - Schaeffer's Investment Research",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLVBJU1EweWY3SGJqOHh1QnFibGZrWGtnV2tRanNTTW8zVXFCQkV3b255TG82SkhoVlVRZVROLW9pZzJDQ0tpVUJzQU5xbURHLWx5ZjBMeFRDRkotMk5KS25QeWNSZHNRbkZNaE9UZTRLV1h3OW5vemYxdmlFQXdueU0wOXhZVDRscTNTdGdfRHJwbHNpSWdVTWZ0VGpEQ3JLdjhZTlBPd1RLLWotb0luSGF0YTVTU0U?oc=5",
+   "date": "Fri, 04 Dec 2026 14:11:29 GMT",
+   "vu_le": "2026-12-05T09:30:37.948225+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Chile's FNE clears Hapag-Lloyd's US$4.2bn ZIM takeover without conditions - Container Management",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0xfcEZ0bmtQZWhEOXF1Yk85RFk3X3M0WVd3YThVcmd3MHRQb2p3MmVqQ2pZT21WX2lYRUVtN0E0NEIwQnlFSVRwdVl6OWpsRkZlR3pya18tLU1MYzZzNGpSUW9maXFXenhnTmNtZ3NzT05iLThCdWQ4VU40djBxVG1BMWF0d2dDZENGSDh1NWU5THJrUFFyVEtlQUQ4Y3E4bE1FRld3?oc=5",
+   "date": "Fri, 04 Dec 2026 21:04:06 GMT",
+   "vu_le": "2026-12-05T09:30:37.948225+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "TOYO (TOYO) Stock May Be Undervalued As Earnings Face Doubts - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRDRWTV85OUdQQkRQOW9qTUUxcHVOMm9yajJiaExqNHRubm1GSVFEajFNamJTMTJ6SzlRRXVBcXBwb01mQ21hY09RLUlZZGd6ZHJyQmZZTlNMMWczS0JHa1NkbXJ0VGlmd3E4S2kyRmhCcFN3YkF6cnFMTERBTzdvSVlYaHBtcjZXLW5kN003MGNYaWRYT0tFTzJGbXdUbGZyT0pNc0JvZm9PY3VVMVlNRVJ3Y2FkWGROcklIYjZaNG9odmMxbFHSAcsBQVVfeXFMTkZUMjNibnlzZVo4SElQRS13ekdCcHVYMm9kd3B2cWl0bmVNcmMya0stQ0tSOTZ5S25vMTdXRGh0cGcyTlZNY3NzTnNzLUxkN2dlbEpQWEpfSmFHNXRBS093NkN4RU1WeUtuSjNLLXYwV0F3TG8zb2FXUXlvcVV0NXVWTmlGUHVjcVZsemFONFp2UEZOY1BOWmRDZmU5SVUyUEJNc3NvLUkxMjZoWXRYMGhXamEyQUJ6THpqXzZDUEpuU1Z6VFM1MHcwbEk?oc=5",
+   "date": "Sat, 05 Dec 2026 09:10:32 GMT",
+   "vu_le": "2026-12-05T09:30:37.948225+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Will GARP Upgrade Change Luckin Coffee Stock Narrative - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZkpXYVkxTDJCX0NfUnZjUmlaalZFc3ZHczV1RDY2d0xRNDJncjNBUlk4SFBoLU5sblJPeW9NaFRLYmhvd0JoTzQ1ZzVWU2xobFMyX25aMDdQREdQQjBZNXAtUVBhZU9DS25BSEZFTC04OE9hSTJxblBIVEdYOXQ1aXQ2Qm83UjJWTGtuZ0llUkladXJfLS0tQnVPS29pVGlMaHd1dVRfcTVtZFQzN2psaExCMkVfWjhRWEZkZktFS1NMQkdZbTBxemQxamRaY03SAdQBQVVfeXFMTVNIcXNFTFVkZC0xZWx1T2xxOVd2WkdjbW1JYU9UckJMeUpucnlGa3gtbWV3aGk3X3VUVC05bG1qS1A4RzF1NWtXaTVhWTU1NHpvVm1aWGZlV3RyTHpKelRYa2U4dXM4YXB5cGFTcDhkcU1kRWhUMGREYTQ1ck00YjBlOEZkRGQ0SnZPU0tPcjhMNmw3OHNOc29MQ1NWMl9IZDR6VVQyeG5mMlZhZ1VZLV93UWhhSUVmaXp6cWc0SXFHVWU1X2thZkdiQ2NtZEdxUG1PQ3c?oc=5",
+   "date": "Sat, 05 Dec 2026 09:11:15 GMT",
+   "vu_le": "2026-12-05T09:30:37.948225+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Foresight Group Holdings (LSE:FSG) Stock May Be 43% Undervalued Despite Energy Storage Moves - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX0JLSEZ2UDB6MXN4REd2TjBIdk13X0Y5N2luMEh6d2FZUEt3aTNnNXV2R3pVTGRHRDV3RHZGcllTSFR0ZlpGaEhtY21TWjVDSmFWcXN4T0VIdmY4ZUUtLXEwU2ViVTlJOWw1Yi1jNFUzVkdiLW9ZWmRCOVZxMDNxbFp0UDJzMXA0Q2UyYmUzeG9RaWQ2U3VWdi1JdUpueGZSN0FYVWtJZGFOX0RWVmthWm5MeXN2Z3N1YXNPN0ZUR3JTUGNmVjdJRk53ZlFiTTlWSEhxRTlwY29xM1I3TWlSUDFwYnZNX2tJZzFVQ3dYTFDSAfYBQVVfeXFMT2R5REFpOUNyV3NTRGtOWU01ckdJZlRuRWc5RVBvUmN1amxOc25oUklidF9oTHBjNHk1aDZJWkJZUWN4Qi05aTR5NHkzQ2tkQV9SeXZ0SElHa1RLZ0xpMTVjWlNwUFNpWml5OGpPX1RtbWZhQW01SUt0SlI1SUNlcmE0dmNGSG5yYm9rdkhYZDRUY2dXMUYyTjh1TWItRUxRdnZfM2hkR0NPVHN5RDEwWmpvdG5fdTN6c3hfLVIwNmJ2Z09UU1pRMEU0THhoLWI3bk50Z1pjWnppdFhSWG9JTThZQkJ4RUw4Qmh2Wm12ekFidkhBMm5R?oc=5",
+   "date": "Sat, 05 Dec 2026 09:10:34 GMT",
+   "vu_le": "2026-12-05T09:30:37.948225+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "6 Midcap Stocks Leading India's Next-Gen Market Revolution - Equitymaster",
+   "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPZ3Izb0NQbGhTR3EwSngzZnpFbFBXWHU5TmtXSnBNSVNONG1abTk1d2lERGdMcGxwemZYdGxVblVoLTNBVTFRbzQ0ZDZQYmpVSDhGWnByd2VpYTNjaDJ5Z2t6bEdwbzBZWUtVRDBOWHpkc3hnTkpCN3lVX1UxSEhHRHVMYkdzZUhrWGNsRVdDblBhU2pHSjBzUWxteTNjQzRSdHVqQXl0U2xYTFFUUlRZYldEdERIYXB3RmJtUVdXU3hlUlhTWjFDYlVabEZ5enJjMXJ5UkptUUszUnU5b2Mxb2NMb0c1QXYyemdobkpUZjRNZG9jamM4ZTFZRXJIRXRhRHJsUTFyOXpuZ1kwS1dxaVZPdG5XbTlMQTBSX0JYZEZ3bTI3aFhjZEdDTFZ0Qi1BVk9GeHd4bjVoeXRhQnJ4Yg?oc=5",
+   "date": "Sat, 05 Dec 2026 09:19:54 GMT",
+   "vu_le": "2026-12-05T09:30:37.948225+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review - Bloomberg.com",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzVFN1REZUpvR1lKY1ZVc0s0Ukw4Wk1Mc3AzemVmUE1rT3lNWGFYZ3gwWW42VXhWQ3RzSWp6VUswUnJuVm13b1hHdnk2a0dTTTdaQ18yNDI1YkF5clFxczNHdGRPY0s2TG5lX05MN2hHNHpxZnZ3Q0lSQW4yblgyWWxEY3FVU0NPTi0zMHRld3BwUW1YcUtUMFMyTW5UMmdENGVnczdpUFRLczQ?oc=5",
    "date": "Fri, 04 Dec 2026 15:35:00 GMT",
    "vu_le": "2026-12-04T16:50:35.781139+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Tesla's possible SpaceX merger joins a history of mega-deals - qz.com",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GTm8wRFhzY3hlWXM0VWtjMWhXUzdyMGxONy1KdERhWC1CWGNjWWpEVWdVVzdPdjZwdnlESlVaTFRxTk1YRWtlSTM4alBHMHlTZVY3UXByMmhvbERuSTNiRVNnbEJIRTVIYlJXTGthZVdXSHpjeWU1d1FZa3owM2c?oc=5",
-   "date": "Fri, 04 Dec 2026 16:38:02 GMT",
-   "vu_le": "2026-12-04T16:50:35.781139+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "FrenchFry seeks $500 million listing as report puts AI unit’s sales just over $10,000 - Superpower Daily",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb1RxM09mNEhwbXRoWlhOaVFqZ01DdlZIcjhrNmo2enRSZl9Id0d0ZUVOMC1nZzNHWWZDVnZCcFVSUE9USDNfWERaenB6T1YySjZQSkRuRE9QN1N3Rm5lbGhGNEZMZmthdFNNZUFJMDl5Zld1U1BONENZREhDbkVsTG9Nd0tlSTFyemZCXzl2bVpjN0RpMmhfbkRrQ2lsc2RLdUZjanFRZXRwekJkV21LQWJzaklYRXpC?oc=5",
-   "date": "Fri, 04 Dec 2026 16:33:52 GMT",
-   "vu_le": "2026-12-04T16:50:35.781139+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Stock splits calendar for: - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY0x2Zkd5RUlkT2pHNHdSb09YTmdBWVljZFFEbFMwYWtIMGlpemFuM2w4ZDNtc1B4WFNiLUVzMjRCYUZSOHpjaXpBYVZoc19DM3JhWWhMWC01ZXB2bGtvMVZjS0FGOUlDb08xWjFIU1ZFSVd1V1ZMa2JRUkxGOURJU2hVak9IdFRnUTVyYS0zRnlrWUk?oc=5",
-   "date": "Fri, 04 Dec 2026 03:16:54 GMT",
-   "vu_le": "2026-12-04T16:50:35.781139+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings - The Mighty 790 KFGO",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNThuMTdXMXdEcFRZZVNMYWxfSDVvdEdwRUtWSURKQUVUU1l0T215MzJDSWZFNy12cENONDNWM05tQWN6UFZHNWp1ZkhLekZ2dld4b3czcjF5SzU4RFdxX0NldTlaQjNFWEpMd2tXX01heEVIekZsemhmanBQRXFOQV9pUWFtaDhNOUNfM0ZYald5VDBOTjhqTkRhU0Y?oc=5",
-   "date": "Fri, 04 Dec 2026 16:42:01 GMT",
-   "vu_le": "2026-12-04T16:50:35.781139+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdklwUU11WDRaMlJFUFN0eFpJdWZFUnhyc2laWmJXOVdoUjA3ejh1a3plc19VbTNReHRwR0ZVM2lnaHJ1U0ZtZ0duTXFYb24yY1ZnZDN2MjVuMC1kTE9Idm83UjRCN0dLLWdWcUpQUUFtcjE5ejdtU1NOclRKeDA0VGtkTl9ZYUtwcGtPRmpBeDc0Z0JINmtqckloMHJoQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 16:20:03 GMT",
-   "vu_le": "2026-12-04T16:40:37.391659+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny - PBS",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUUJaaGIyNVhrSFZydWh6OXZHMGtvWGdjdlZzUjdwZHFmSWVVd09VeGVfVHdFcEo4cDdraDltcXpGVTlldWZVRTUzQi1kTkVRR1FnUVFPc3VxWmhWVFhDWTJQVHBTS3BSbGgyNTVvTEFIczJoS1hzZFBDMlN3NmViWFRVSmRZcUFETVVIMjlteENrZjBxVkcybEhiV3prZmR4dkFYc1dGWlNHaTQ1c1VDQ0JjNldJdDZTYkVlekVwNkNaV1h1MHdZMUN3SVhzLXctM2fSAdcBQVVfeXFMT0JWaEo4VU9XcjdTdXpCenVlRXV3T1FlVmk0ZnE0TUVZLXAtVF9GQmhvR3Q0NENBd2tjT0YwTmM5a2FUdzd5SkYyX2t4aVkxb2RtNzNtcUNoY2pESDlmYkRfbWc1QjZIZGZsc0RiTThraWZaazJyeThpa2hfMGsyTDVzb3hPY2x0SXFqR1hxOC04RmpYNm5LQ2pTTEhPbUlqT0dvenN3eEcxTzhEZHlReHJRU1p0ZjZUYWtqX0dtbEZJaklnUjRETC1iMXExSTRZQ0tSLW14TGM?oc=5",
-   "date": "Fri, 04 Dec 2026 16:35:06 GMT",
-   "vu_le": "2026-12-04T16:40:37.391659+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia and other AI stocks drag down Wall Street, even as the majority of US stocks rise - The Northern Virginia Daily",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYU9GWVQ5aUk1VFZ2RURuYUFfdVZYY2Z3ak5ON244NzYwd0Q5cUk4NDN3Ul9BQ3VkNjlRY0lvZ3V3cmRMcmNsc2huOWVFLUFYSVZQN3RBY2NmcEJfajBZVlJsSHBnOUVsQWNubVYyNWx2WkxfbnhMdXlGSGdKSlp1Q0wtN254TXRLTFBsRGk3M19oa1RyT3MwTlo3M2U1b1RfZ2hiSTY3OWNzTnRtdUFMcFJLb2FNYW5RNm5NYnR1NVFxX1VUSE9DVm1VbkJmcnZYR1JLYkZrWW50V3RxOXpVczA0QTZLbHRYNHd3bkdqWG5JUDA2d0xEY1JRNmtkV3JIbWo1WF93?oc=5",
-   "date": "Fri, 04 Dec 2026 16:26:44 GMT",
-   "vu_le": "2026-12-04T16:40:37.391659+00:00"
   }
  ],
  "erreurs": []
