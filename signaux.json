@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T01:30:35.195311+00:00",
+ "mis_a_jour": "2026-12-05T01:40:40.948642+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40754.53,
+   "prix": 40610.12,
    "devise": "EUR",
-   "jour_pct": -2.7,
-   "mois_pct": -43.11,
-   "volume": 131.61860578,
-   "volume_relatif": 0.33,
+   "jour_pct": -3.05,
+   "mois_pct": -43.31,
+   "volume": 135.11636008,
+   "volume_relatif": 0.34,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,13 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFg5a0JCSTAyV3VkWUZuLVItdGJEUGpnVU9SMEh2cTYxUk1RTGxmOWxyQ0lYdm9mT1Mxc2JoWHZaSTVxZm55NVgyZ2Y0SDJWWDQ0cmY4NGgxb01UVk85Zi05RkRUbTJrUWlZbVdTdnBNRGxMZlQxd2lBc24ycHphZVZINFNycFVyLUZVZ2oycVBodWd6SFFqT2U4U0dmX1pkMWpPb1h6Ym01bkhZUG5lZHdYczFFajUyRkMzdw?oc=5",
+   "date": "Sat, 05 Dec 2026 01:37:00 GMT",
+   "vu_le": "2026-12-05T01:40:40.948642+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "China’s policy-driven rally fades; gains in cybersecurity stocks limit losses - Business Recorder",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtMamJSYnFrQ3dFM0l3SjlyR2RuVGpiMDlOWXZtZ0trSmlxM3pkLThEZHA0c2Q3SzR5Y3lvTXFwUjctbVVLVXJXMS1QelcxbmhGZzJOWkxOY0xzMjdKbGxMbmVRUnoyd2RBdTk2SjdtajREYVZIbVpEbzhmVzhSTXUyNEJSUVZPaldfYi1nZXhlMFRwNVFza3BxdEFpWDkzTXJiWDRCYzZYUFZXb3RFRWg5OE9IQdIBVkFVX3lxTE1VaDlmNVF5OG1QS29kd3BZZURCSXMyWGlxMUtOTUV3cG92RVJHc2FKMGJuR1oyRWgya3RlYWtBSzFxWkRjaTllOXlLczQzZ1A1Q3czR2pn?oc=5",
@@ -6460,13 +6467,6 @@
    "titre": "SentinelOne Stock Eyes Feb 2024 High After Q3 Beat — CEO Says Firm On Track For Record Net New ARR In FY27 - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVEpFbHBlQ0hYRE5NN2wxSlhyMGhjbkZpQlpYVm5jczFiNmNTdTNveFZ0akE2bS1sd2g4NkltdFRJZEtGVDFHTEQzY3o2OGg1RVAxNkU1ZjU5a29BZlhNT0JRTm1SeS1TUHBMM0lodlJmeEZ5NjJZUWswR04wUHVLMmZLcWRJYlB3UkdSNlpLZkUwalBsRGlwWGM5d0xvR0hXd3dtajdESGpLZHp5cTc0U1FKQzJmMUxtaV9aY016OTYtMHJsbHhrYk5neHpCY19sWWQ4QVBMbUtwTTVZWFM4M2dSMTdURFlVQWg0WmJ1UGotalpUZlA5Tw?oc=5",
    "date": "Fri, 04 Dec 2026 12:15:42 GMT",
-   "vu_le": "2026-12-04T13:40:36.093772+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "\"A 'Buffett-Style' Situation\": What Will Happen to Nvidia's Stock After the Congressional Hearings? - Oninvest",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVmRoVHpSZ0tJbmJURVlHdGtZUUxpOHowUXR0dWlXcEg1dzlyRWRVZGx3LWtoanFYSVpNcTRaeEN5YW1wOUY0eUs4MVBxblRua1Q5cTZCSEJoZ043a3ZWbkZKWnR3Ung5YkFCMG83aW9OWkprM0hzYUVuVklORHl3STZ4N3EweVc3ZXpWYVAtZnNHYzk2WjNQOGtSMExObTg5WHotVURoZUNGTmdMRXlPck1PeVpwRGNiaFIxcXZmcHBRRkU?oc=5",
-   "date": "Fri, 04 Dec 2026 12:45:04 GMT",
    "vu_le": "2026-12-04T13:40:36.093772+00:00"
   }
  ],
