@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T19:30:36.634734+00:00",
+ "mis_a_jour": "2026-12-05T19:40:36.454157+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40030.78,
+   "prix": 39949.76,
    "devise": "EUR",
-   "jour_pct": -4.43,
-   "mois_pct": -44.12,
-   "volume": 1722.94406752,
-   "volume_relatif": 4.29,
+   "jour_pct": -4.62,
+   "mois_pct": -44.23,
+   "volume": 1726.91714468,
+   "volume_relatif": 4.3,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Rachats et fusions",
+   "titre": "Curaleaf Extends Hostile Takeover Bid for Aurora Cannabis Into 2027 Despite Competing Organigram Deal - The Marijuana Herald",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdWk1NF9vUy1LeUdBR1ZLNDE0M183WE5iZ3U2dmw5dTJySzloV1B4cGZiSzBRX0tLSjlYbVV1VUh4UDlSMXNxNFRkWkJ2QmJXZVNaNGU0YTZ3ald1OWVuRkMzam82S0tQOUFMcDZSVl9SRnhtWnlvWUpidG40THNJaUljTkpFZzdSYk5rVk9mcEtBM3VXaXVrVjBieWJMMTVHZDJsRy03akJTQ3J0R1g5S2ZsOTM3SGd5TVRHbko1Z1ozbmRKdU5ialpDWFNsRzRmbXdYd2pMb0s?oc=5",
+   "date": "Sat, 05 Dec 2026 00:52:39 GMT",
+   "vu_le": "2026-12-05T19:40:36.454157+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Global Risks in 2027 That Could Reshape U.S. and World Agriculture - AgroLatam",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHVqOURqR3ctN25zT29yU0UzRC1vUXhDWTJNVkFqVHBwcVBDc21pRTZ6QTFNY2hfVmZ1ZXdSVmw1N3U5T18wbHBDTEtrdmdORzhpMjN5S2pIWUw3R0lXd3pvTlllaXlqT19lLVh5OGE0Q2tXVDZfMEJaTEpqTC1icWNGX0lvOEtoVTZv?oc=5",
+   "date": "Sat, 05 Dec 2026 13:53:58 GMT",
+   "vu_le": "2026-12-05T19:40:36.454157+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "The 1-Minute Market Report December 5, 2026 (NYSEARCA:VOO) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFE0QUZoOUtSMnVVTmtfbjlvYkJtRHA4dUtxd1pCVHo3NjlvQXFZZ2J3cHIwUkJUeUVYYXc4dlEzSGpUbWU3NnI3Y29jMGJsakxNLTNRbk0xb0JCSEFqNVBMZ0FkX2xSRGRIZjNwS05seWNkWm1rc09Vd0Y4UjhNSHJUTnpjUmUwYzRYNDRUMjJsOGw2bTV0TzJ2eFFDdzRFd2l2anBIcWwya0t2WFJNeg?oc=5",
+   "date": "Sat, 05 Dec 2026 12:57:26 GMT",
+   "vu_le": "2026-12-05T19:40:36.454157+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Powerus (PUSA) Stock May Be Fairly Valued Following Defense Delivery News - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNm9acWRMSHlNWkM0YmhlNkp4SUFDVEpWZnB0TldFRFhOWHNDdlZ3aEFFMHNld3VScDloWllQMWZNdjFNMXN4TXZWS3B3NjhKOUlaRUU5ellCYVQ3ZWp4QUl5XzVRdkNzMC1lZUtfRjZ4ckN6QlpoYjVKMVFhVnpFMVJWRnZyM3FKNDg0TWUyTGVFVERQaUtLSDM0QmdSUHlQSkdnX2VLd0p2dXRoZFFNNERVb1JHN3Uyc0VpM1VKb2swNFd4ejJtZzhJUQ?oc=5",
+   "date": "Sat, 05 Dec 2026 04:14:33 GMT",
+   "vu_le": "2026-12-05T19:40:36.454157+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin Lost 20% As Extreme Fears Boost Crypto Market Rout - MarketForces Africa",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOanVmc09fLVgyNi1rZ3R5aUc1ckY3ZFptNi1UUFRkYUZqNXBsY3BjaW1sbzVyRmJmSjhmbUNKQ3gxNUYxQjFKaEd3OXpEXzR6WHZhQ3pYMV9TaHl1aWNULXVIRWl5TDQ0TzVQZllHd1JvTXN1T3ctRnhyakZGUTVtcWVGdkpOM0V3TVFleGNn?oc=5",
+   "date": "Sat, 05 Dec 2026 19:31:47 GMT",
+   "vu_le": "2026-12-05T19:40:36.454157+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Global Markets Weekly Review: European, Australian and Canadian Equities Rally, While AI Sell-Off Weighs on Wall Street - Hindusthan Samachar English",
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0k5TEIwaEVnYllyU3lRWXQ5SGptNndtMTRkUmpnSmhnN0hzWVJEYUdKMS02MkYyV2dEV3Q1TXhrQUhxVGE3VTYxMnpYVXBWNGsydHZaUEMxZmVvbDdUbnFrVmFPaHNxOXdPNXNhQWFsNlBQc2FCbGNKa1pMaUtHVVVNTy1mZmJYazFGSw?oc=5",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHFMU012cHhJdEcweW45OFdpQ0YyQ1kxMlNqV0EyWWt1dUV4WHlMc1BpVXIyZC1NdUIxbGNRcXVyY1ZFUWU3TlZOcUk2MVhvVGllcWxrU1hqekdtVGJPZWFBYkF6ZEMtN0lRWDZMRHpwMWs0NEgxQkI0UEFoUWRMcjkxdkdtSFZkOHNSdWpiU1dqOTBjc09tZVdhY2ZyeDVPTDlobW0ydVduMGZX?oc=5",
    "date": "Sat, 05 Dec 2026 06:05:15 GMT",
    "vu_le": "2026-12-05T08:00:37.214547+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUExIcG9HSWRudEN2ZzZYdlVydHpNU0ZfYUFHTjhsWU5kQXBYS2ljUkRFbEtEVkc0UEc4UmdqNkJUZm1DY25QX3dpVVdWdlNvdkZDbEg0QXhuSENCZGljRGVhRV9XMzB0cTdhaHVFRGR3NVZ5dVk5NGxoa2JibUYzUElWS3E3LUplbFZBM1Yxb1pUR01lWGlSZnhjWHFyUE8xZkhnQi11d0dyUmN1ano4Sm0wUzJ0MTZsWWtwMkUxYU93NFJIQi1ScVJkRVNCdHkwUmQ3Y3BPQkhKT0pQVXF0M1RhVjI5M3dlTm1WUlVtNXB4ZVdLcTlVT3ZR?oc=5",
-   "date": "Sat, 05 Dec 2026 06:00:13 GMT",
-   "vu_le": "2026-12-05T08:00:37.214547+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Foreign executives' concerns grow over China as US warns of risks - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVTMtelp2WGFlYWMzcExUdlR5UTBYQ2RoTndhZktGWEZFWHNIYy1XMmxLcmFqMTJaZlI1VTVzdlR6dXdXZDJlMmxDNzc0NzBDeGI3bTgwUEZVbXNvb2RVRElNUEp2dl9XTmMxUjhVWUhpOWwzclVSVHNvNlg4aHU5TXhGdzNNYkEtR1pEVnM4Z3RLOUd5X1Z5M3VIeW3SAaIBQVVfeXFMTk9aYVVpcnFuT1dDQ3c2cGJJTVpaQ3BFc2R6ZU95Rm9vYmt2bHpGT3ViT0FCTEdFV3NCTjlnbF9iZzd5U2dwbWx2QXdtVlMxVU9PSHg1dVNoNEtWZVoxRTB4TUE5b281aWJfZElIODJGclZ0NzBnY05lMGNKaXBnYlR6aHdrYkw0aE54TWJDWVpDUS1Sb29NNVhMemJYc1B6X3NR?oc=5",
-   "date": "Sat, 05 Dec 2026 04:58:46 GMT",
-   "vu_le": "2026-12-05T07:40:35.165747+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdC0ySzBDTmxBWjI2cHVoS3R5RnRjUEFpRVhYUHhsd0FDc0pyamZLSnJQcmFKTDF2VDRueXBaVkdXcWRQZzFHT0hGNlg4QWNETTE2RzV6alZ2Q2FNcmV5elYyNkgxNWVpaHk5bW4zenFHNDJYM3NXYW5IaThJcjUxVlYxYlRNNmFwNFhLc2xnZ200S2JOZEd4OU5rVDhNZw?oc=5",
-   "date": "Fri, 04 Dec 2026 18:44:59 GMT",
-   "vu_le": "2026-12-05T07:30:35.060432+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Vonovia (XTRA:VNA) Could Be 34% Undervalued As Bavaria Deal Fuels Growth Narrative - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYVN1anVRdjJXRFZFc3NwWW02enJRUUs0RXhqWjZCOFRKR3NTMW1yX0xWZFVNUjZvSjdGR1V0SlhBbnkwODQ3Z0NJVC1xUk5HSk1ZTnA4bWNOVl9ZUmJQdXo3ZWNMcWpyU1VIZzEzYVNxX2JXR2tEYmxKVGJIaWlua2t2Q3ZGWGo5bGliVkctVDBvSG9wOUVvYUh1YWZYdVRuMW0zTmRwbS1nd2R2MlQ1V25aU1JMWVM4aERnYl9CVExrYUx3Z0RoV3Z3OVFZejJOdnhycUM0Zl9XUGRUS28zWnNyN3d4SjJ5anQxVTA5ZkzSAfYBQVVfeXFMTUJpQ1ZueGxha191YWJzX2JYUjBjMUJaRl9oYVh5UlRHbmEtQlJ6REtOdlhabDNyM1paU19seEpoZ2U1MUhqMTJfQmtQVlBDclhzaE1mTlpVM0JmdGp3S0N0RWQxWk9KaHJIRjh6VEZPLWRSY0dLOXdPTzJ2TmtoemNfUUNkdzllazdiTXJVVy1SVjVsOWJ4dVBSbUo3MlRkRnBVYWJIRWxIYWwycVFndjB5cUhwLXZvYm5XQnczUUo5Vko1VjRaazJOaHpnZ2Zmb25WSmNsRmRQbXAtdkRpRWlQNm0zVFNoQVhOX1A1MHNPZmZIbEVB?oc=5",
-   "date": "Sat, 05 Dec 2026 07:08:08 GMT",
-   "vu_le": "2026-12-05T07:20:35.706224+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic fera son entrée dans le Nasdaq 100 avant Noël - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNdkFBWFM2V0VsWmUtMWxRSUR1bXN5b0Rmc3FKUlZtNHRnZnZ1cGNGSlV4Tl81SFdHdlljRTg1aDVpYm04cHVJcW13QUZzQ0ZyYkQxSE5mU0VwQ0ZvRlB5VXF6VS1uMTBqc3dEVTNXbFlyNzBDVllya3ZBa2ZUcmRLajAyUE5Pb3paLWZ2dDFhS1NoRWpvOXJNN01UazV6SG8xclpLdFZIU1JDMS1CRHFwRHloenZrVmdtWGNJYWROT0Q3c2FtT2hzay1jdjFnY3l3UVVmcENmUGRXRElSUXRoZHREMEZzWHRON2k2OFYyZE1TZHh2cGxUR0NWNmlUVTlXZ2xYdUpIMHY0Z0RYLUdBaw?oc=5",
-   "date": "Fri, 04 Dec 2026 19:10:00 GMT",
-   "vu_le": "2026-12-05T07:10:36.248496+00:00"
   }
  ],
  "erreurs": []

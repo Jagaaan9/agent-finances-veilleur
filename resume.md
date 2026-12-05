@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40030.78 EUR, jour -4.43 %, mois -44.12 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39949.76 EUR, jour -4.62 %, mois -44.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Curaleaf Extends Hostile Takeover Bid for Aurora Cannabis Into 2027 Despite Competing Organigram Deal - The Marijuana Herald
+- [Pays émergents] Global Risks in 2027 That Could Reshape U.S. and World Agriculture - AgroLatam
+- [Pays émergents] The 1-Minute Market Report December 5, 2026 (NYSEARCA:VOO) - Seeking Alpha
+- [Défense, énergie, matières premières] Powerus (PUSA) Stock May Be Fairly Valued Following Defense Delivery News - Simply Wall St
+- [Crypto] Dogecoin Lost 20% As Extreme Fears Boost Crypto Market Rout - MarketForces Africa
 - [Marchés mondiaux] Global Markets Weekly Review: European, Australian and Canadian Equities Rally, While AI Sell-Off Weighs on Wall Street - Hindusthan Samachar English
 - [Bourse de Paris et Europe] Défense : l'UE débloque 1,71 MdEUR pour les équipements militaires ukrainiens - Bourse Direct
 - [Rachats et fusions] Austin M&A wrap: Young startup sells for $2B, a $44B cybersecurity merger and more - The Business Journals
@@ -455,9 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Wall St slides, bitcoin extends rout, after unexpected US jobs decline - AFR
 - [Bourse de Paris et Europe] CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama
 - [Bourse de Paris et Europe] CAC 40 : La Bourse de Paris clôture en baisse vendredi mais gagne 2,9% sur la semaine - Zonebourse Suisse
-- [Bourse de Paris et Europe] NEXANS Cours Action NEX, Cotation Bourse Euronext Paris - Boursorama
-- [Chine et Asie] The Week in Breakingviews: Meddling with markets - Breakingviews
-- [Petites valeurs en croissance] Pan African Resources (LSE:PAF) Stock May Be 13% Undervalued On Cash Flow - Simply Wall St
-- [Petites valeurs en croissance] Elevra Lithium (ASX:ELV) Shares May Be Undervalued On Earnings Power - Simply Wall St
-- [Pays émergents] Dangote Refinery Shares Retreat 10% After Strong Nigerian Exchange Debut, Remain Above IPO Price - Trendsnafrica
-- [Pays émergents] Coca-Cola (NYSE:KO) Seals Its Africa Bo
+- [Bourse de Paris et Europe] NEXANS Cours Action NE
