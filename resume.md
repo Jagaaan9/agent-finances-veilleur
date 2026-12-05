@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41636.98 EUR, jour -0.6 %, mois -41.88 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41746.09 EUR, jour -0.34 %, mois -41.72 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,7 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Yahoo Finance
 - [Petites valeurs en croissance] Vonovia (XTRA:VNA) Could Be 34% Undervalued As Bavaria Deal Fuels Growth Narrative - Simply Wall St
 - [Anthropic (FR)] Anthropic fera son entrée dans le Nasdaq 100 avant Noël - Bourse Direct
 - [Chine et Asie] Yum China Holdings, Inc. (09987.HK) repurchased 39,900 shares on the Hong Kong Stock Exchange on December 3. - Moomoo
@@ -460,4 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] U.S. AI chip restrictions raise questions about technology and international relations - The Guilfordian
 - [Anthropic (FR)] Le créateur de ChatGPT tente d'accélérer les rentrées d'argent avant l'IPO - Zonebourse Suisse
 - [Rachats et fusions] Investors agree to pay $10 for each share-and-warrant unit if the Bluerock (BLRK) and Yellow.ai deal closes. - Stock Titan
-- [Résultats d'entreprises] JetBlue Airways Sees Resilient Demand, Growing Confidence in 2028 Profit Goal - Yahoo Finance

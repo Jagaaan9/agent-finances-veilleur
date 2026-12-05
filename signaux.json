@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T07:20:35.706224+00:00",
+ "mis_a_jour": "2026-12-05T07:30:35.060432+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41636.98,
+   "prix": 41746.09,
    "devise": "EUR",
-   "jour_pct": -0.6,
-   "mois_pct": -41.88,
-   "volume": 405.55491116,
-   "volume_relatif": 1.01,
+   "jour_pct": -0.34,
+   "mois_pct": -41.72,
+   "volume": 417.74904204,
+   "volume_relatif": 1.04,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,13 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdC0ySzBDTmxBWjI2cHVoS3R5RnRjUEFpRVhYUHhsd0FDc0pyamZLSnJQcmFKTDF2VDRueXBaVkdXcWRQZzFHT0hGNlg4QWNETTE2RzV6alZ2Q2FNcmV5elYyNkgxNWVpaHk5bW4zenFHNDJYM3NXYW5IaThJcjUxVlYxYlRNNmFwNFhLc2xnZ200S2JOZEd4OU5rVDhNZw?oc=5",
+   "date": "Fri, 04 Dec 2026 18:44:59 GMT",
+   "vu_le": "2026-12-05T07:30:35.060432+00:00"
+  },
+  {
    "sujet": "Petites valeurs en croissance",
    "titre": "Vonovia (XTRA:VNA) Could Be 34% Undervalued As Bavaria Deal Fuels Growth Narrative - Simply Wall St",
    "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYVN1anVRdjJXRFZFc3NwWW02enJRUUs0RXhqWjZCOFRKR3NTMW1yX0xWZFVNUjZvSjdGR1V0SlhBbnkwODQ3Z0NJVC1xUk5HSk1ZTnA4bWNOVl9ZUmJQdXo3ZWNMcWpyU1VIZzEzYVNxX2JXR2tEYmxKVGJIaWlua2t2Q3ZGWGo5bGliVkctVDBvSG9wOUVvYUh1YWZYdVRuMW0zTmRwbS1nd2R2MlQ1V25aU1JMWVM4aERnYl9CVExrYUx3Z0RoV3Z3OVFZejJOdnhycUM0Zl9XUGRUS28zWnNyN3d4SjJ5anQxVTA5ZkzSAfYBQVVfeXFMTUJpQ1ZueGxha191YWJzX2JYUjBjMUJaRl9oYVh5UlRHbmEtQlJ6REtOdlhabDNyM1paU19seEpoZ2U1MUhqMTJfQmtQVlBDclhzaE1mTlpVM0JmdGp3S0N0RWQxWk9KaHJIRjh6VEZPLWRSY0dLOXdPTzJ2TmtoemNfUUNkdzllazdiTXJVVy1SVjVsOWJ4dVBSbUo3MlRkRnBVYWJIRWxIYWwycVFndjB5cUhwLXZvYm5XQnczUUo5Vko1VjRaazJOaHpnZ2Zmb25WSmNsRmRQbXAtdkRpRWlQNm0zVFNoQVhOX1A1MHNPZmZIbEVB?oc=5",
@@ -6460,13 +6467,6 @@
    "titre": "Stock Futures Mostly Lower as Tech Jitters Return - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVUxcTBIYl9lcnluV2NlS3ZJU2dzQWstV25Cc25RNXN2TDA1b2wyajZraW9fLS0zcW9aMFhNMTFZZ0NwdTBNOUdLWVYzTE5kWU90NlR0MGFUTnRvRTd2X05ubjNyY2RtbUxCOFlqcDlQSm9kLTBhRThSajlfNHdiekFGRC1Ra2tQS3ZSSnhVaGZBblMwRW1hUGNTelk?oc=5",
    "date": "Fri, 04 Dec 2026 13:20:00 GMT",
-   "vu_le": "2026-12-04T16:00:37.852297+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SpaceX Deal Is \"The Only Way To Bail Out Tesla Shareholders,\" Per New Constructs. Now, Tesla's Chair Says \"We Have Not Yet Reached Agreement, And We Cannot Guarantee That We Will\" - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNTGRnd2ZsZWsyaVJPenZxMTM1UkJtUDJaekVQelEzdUgwZFZFbnZ3ZEtnbWVhanJiUjVFMHdkTHJYNVc1UFRsdFBhTHhnbWxkWTlJM01UeG9Dc1ZoZjMtVzNIY2FoMFgyeE1TN2ZVdjV5QnVaZzFMNWtCbkdWWThSVDdhQ1ZOTkFNMEJsR3BQdEw4UVA3emlJekIxbHhlUnM4ZERtQm1SSUc2eXl0VTVCTXFhNFVGYmxwSllXV2xaeFZOaFJlVjhFaTNVbVZIdGJIV3RaY2cwRVREazlJU2ZWLXl2RkhubDFmV3JvN2ZubVBaYy1hSWxaTzFMYXMxYWtvdUFfWlJDbVVGUzktd291cUxuR3JQc1pxQmJ3VEh0dkpDNWVhOUNLVzlUSF95dWdLMnhBajFwZnVtdw?oc=5",
-   "date": "Fri, 04 Dec 2026 15:37:00 GMT",
    "vu_le": "2026-12-04T16:00:37.852297+00:00"
   }
  ],
