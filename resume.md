@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39435.44 EUR, jour -5.85 %, mois -44.95 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 38995.7 EUR, jour -6.9 %, mois -45.56 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Bourse : Wall Street décroche, le monde rebondit - Le Revenu
+- [Résultats d'entreprises] Lands' End (NASDAQ:LE) Stock Gets Downgrade from Wall Street Zen - MarketBeat
+- [Défense, énergie, matières premières] nLIGHT, Inc. (LASR) stock price, news, quote and history - Yahoo Finance UK
+- [Crypto] Crypto collapse wipes out $200 billion in a day - Axios
 - [Marchés mondiaux] US Stocks Slide as AI Concerns Deepen Technology Selloff - Limapagi
 - [Intelligence artificielle] RBC says network connectivity is AI's next big chip opportunity (NVDA:NASDAQ) - Seeking Alpha
 - [Rachats et fusions] Peace Acquisition to Merge With Lumivance in $315 Million Business Combination - TradingView
@@ -457,7 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Does Record Revenue Growth Change The Bull Case For EMCOR Group Stock (EME)? - Simply Wall St
 - [Pays émergents] 5 world market themes for the week ahead - The Economic Times
 - [Intelligence artificielle] Nvidia Should Not Be Too Big to Fail - WSJ
-- [Défense, énergie, matières premières] Draganfly Inc. (DPRO.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Bourse de Paris et Europe] KERING Cours Action KER, Cotation Bourse Euronext Paris - Boursorama
-- [Intelligence artificielle] 3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock - Yahoo Finance
-- [Petites valeurs en croissance] ASX 200's 3P Learning (ASX:3PL) Surges Among the Week's Top Gainers - Kalkine Media

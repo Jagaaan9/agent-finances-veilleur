@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T12:20:35.079374+00:00",
+ "mis_a_jour": "2026-12-05T12:30:35.251542+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39435.44,
+   "prix": 38995.7,
    "devise": "EUR",
-   "jour_pct": -5.85,
-   "mois_pct": -44.95,
-   "volume": 1050.18240808,
-   "volume_relatif": 2.61,
+   "jour_pct": -6.9,
+   "mois_pct": -45.56,
+   "volume": 1072.97209688,
+   "volume_relatif": 2.67,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse : Wall Street décroche, le monde rebondit - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2Zybnd2UGRKS1Zsak10bjU5WEoyTERnX2YyVi0ydVVlTUdvLWIwZEpTWGNNTEowU1Ayd2p4MENYeWNBN2JKQkRFYzhjcXRxVGNDVGY2MExqeklIX1R1emRoSDBnd0YtUFVoVnNFVTdsVHR6Nkt5aklRWVpYdU9hdWU4anVwNk90Wk5pU1h5MA?oc=5",
+   "date": "Sat, 05 Dec 2026 06:09:00 GMT",
+   "vu_le": "2026-12-05T12:30:35.251542+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Lands' End (NASDAQ:LE) Stock Gets Downgrade from Wall Street Zen - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGZfV0N3Y0poN1diVzZCRkdPOVVMRVFhNVJlQl96aWludUFZZmhVazktTk1pcHhWbHlJVUJncG1mTWRkNnBrbHl5YTdSYjlGV2IzYnFNYURFcDhkUDk3djhPWVlzdHpDV0dhZHZLc01GWjlFQkFELVN6RGtPUGZOUTI0N0s0cTdrWWdaVXJXNF9waUJETjN2bXh5dll4cl9DekNZUEhHZW9qcW5VWHhrQVhPcXN5R0FFTzY0WDBjY00?oc=5",
+   "date": "Sat, 05 Dec 2026 12:24:32 GMT",
+   "vu_le": "2026-12-05T12:30:35.251542+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "nLIGHT, Inc. (LASR) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vNnR1cHlxYTcteHdybTIwQ3ZzY1dveldVN2xLU2hGTVAxM1dJS2pVdnNrOUZYRE9FWHNBckFwWVdxNlFHZHJsSEtTX1duaGk0cmc?oc=5",
+   "date": "Sat, 05 Dec 2026 11:18:53 GMT",
+   "vu_le": "2026-12-05T12:30:35.251542+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto collapse wipes out $200 billion in a day - Axios",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdkoxemxHUGIxUzV3ZC1zVXhURENIbG5OT3ZzYjVPTE1MOTN5NmRtRlRIWHZxSms5aTdvQnJYQXQ5SG1mSkFhTDUyVGExckpzZGV4VlFfNWRYUzlqQV9meDI3ZXg2RnlZcmtLWGE0S1VHZWRobzNMSXFIU05RS3gtSmt0Yw?oc=5",
+   "date": "Sat, 05 Dec 2026 12:22:59 GMT",
+   "vu_le": "2026-12-05T12:30:35.251542+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "US Stocks Slide as AI Concerns Deepen Technology Selloff - Limapagi",
    "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKeERCb0g3QVo0QmtOOWMzOHAzTmlqeFFsMjc4QUxHVWJQQ3lOVWQtRnVONXFURnEyR3p6WHJEVG9UdmhLMTJTWndJYjIta1ZLSTJpWmRzaEJqZGszTGtXZHRURUtTcVNJZkE?oc=5",
@@ -6439,34 +6467,6 @@
    "titre": "Why Anthropic Stock Surged This Week - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd3dtb29JczBHcGloWWZlNU1VeloyVE01a0wxM045Qnp2S1BlbkZmQU9ieU8yTEdHeFF6M2hhbkJmZkxRT1NqRjd6Z2JsMnRFMF93d2xBUHJJbmRud1ozWGFlbENKWnNpWUt4TkMyZEtPLWJ5a3J4NVE2UnkzcG0zNU5GQUM5eUF5TC14clhBTnFwVmZtZHVJ?oc=5",
    "date": "Fri, 04 Dec 2026 18:06:56 GMT",
-   "vu_le": "2026-12-04T18:20:37.342970+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic et OpenAI visés par des enquêtes officielles de l’UE après des échappées d’agents d’IA, rapporte Bloomberg News - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTnZkS05UWG9SdVdmVDdCaml0WDFTWUtidXJHNnBfY0hZdzdsN2NHRjRLSjB6SlVqTlhWRVh2cndRNHZhM2N5eGkwclBkVVdzY01RNjFEckNtZ19BanV6MXdRYWp1Y04tRUh0TVgyQ2VQZUhBY2xjSHdkMVRwLUlWZTZXZFlxMHU2d2hnY0lMYmJYM3g3RjloR1k4Q3pzVXZxNk5IVEpVNURoWTBua1dLdGd6OFJ0eDVySWFiQ0RNQTNkcW5VUXFiU3MzVWxIRm5HODlTa0RaZWYtYXhxQzdXLU5nOTd2SzRoUi1nbEln?oc=5",
-   "date": "Fri, 04 Dec 2026 18:13:28 GMT",
-   "vu_le": "2026-12-04T18:20:37.342970+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic et OpenAI font l’objet d’enquêtes officielles de l’Union européenne (UE) sur les évasions d’agents d’IA, selon Bloomberg - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaWhqSXA3eWl6LWlWcDlLNnl2SGxZWFFuQm5nY3BELURScXFld0YyQVUzSjdtLXRndlpXelZURVNwVEs4OVZSc3h5aTFRMUowUGVKY01FYURoNUpqNDNkZ2JRU3loeDBvamZjSW94Ymhpa1B3TWF2NGFXQ0NhaXZHaUJoY2dNc1Vtc1JuVmE5Nk9YeHhoYU42eko1dHZuVEx5bmF0SG1oWkdFU2hteURVc2JPNEtISkdzbVpsVl8xaWt5NnFSdVBxeGJlZTA0YmNLcVBNQUw2a0M0OG1lc3FXdFRGQk9WcjZ1VHg0?oc=5",
-   "date": "Fri, 04 Dec 2026 18:06:08 GMT",
-   "vu_le": "2026-12-04T18:20:37.342970+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic et OpenAI visés par des enquêtes officielles de l’UE sur des violations impliquant des agents d’IA, selon Bloomberg - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOSTV0WTZqM0xTUkF5bUJuRVV3RHZWS3U3YzFxaU5nSUVjZVp2UV84Wkk0ZFZ2OHBmMTg5TU1nU1dMaHV0OFpEMzhvVlpSdm5oS2VwUlh2dHQ2NFlNZlJXRmlaaXZoaHQzWjFyTjQydjdjdDVkdnJSZHotbHc5QkRfZ2taRktnQUUzdDZuU1IxcDJrSkNqbXVLRTJYN3J6TWlvQlNHblJqUWlLN3pDNGFYdDFLeEIzaHF1T3RTRXZzTWJodXB2azJfT0ZzMDY1YXB2cFRLTjgtV0RLcGpENnZuM2VHMmRMaGRRd1YyOEFSRU8?oc=5",
-   "date": "Fri, 04 Dec 2026 18:04:24 GMT",
-   "vu_le": "2026-12-04T18:20:37.342970+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia and other AI stocks drag down Wall Street, even as the majority of US stocks rise - Idaho State Journal",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVTluYzI4Z2lVcFZRcWtFRkJDaVVaNlVuVEgyQzhadmZFcDE5a2Q3WFh3a29fTkNxQ2ptUUZRSVhjYWtaNzA5RE9WVlc1dlFnRm1hQVh6dC1TVThrRXZzc2VPM0RIWEFLYVA2TzdGUHYzTWhWb1BCVE15bzJTdGhlUS10WnhTSmpTOG1sYndNNFVlclhHYm9KOW1pTFlNc0hRelZkQTZBQzh2SWphZUtoUjJmY2RjVFhZTC1BMm9wV0tkQV8zcUZjRVU5ZUxkZ3c0UDJYMUlLNUs2WFJPcmxiTnNKOVNFR1B4VXh4RTBYcHBkYnpITXc?oc=5",
-   "date": "Fri, 04 Dec 2026 17:44:26 GMT",
    "vu_le": "2026-12-04T18:20:37.342970+00:00"
   }
  ],
