@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39912.31 EUR, jour -4.71 %, mois -44.28 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39678.33 EUR, jour -5.27 %, mois -44.61 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO: $19 billion index demand meets SpaceX supply warning - scanx.trade
+- [Intelligence artificielle] Broadcom Guided $21.7B AI Chip Sales; It Reports Wednesday - FourWeekMBA
+- [Crypto] Algorand Extends Rally to 71% in a Week as Bitcoin Sinks - The Defiant
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Audacy
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Idaho State Journal
 - [Anthropic] Anthropic Stock Price Prediction: Today, Tomorrow, Next Week (ANT) - Traders Union
@@ -458,6 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Is Hinge Health (HNGE) Undervalued Or Is Its Fast Growth Already Priced In? - Simply Wall St
 - [Crypto] XRP price at Dec 5, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Stock Is Up 45.8% in a Week. Here's What It Has to Deliver Next. - The Globe and Mail
-- [Anthropic] Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks - Yahoo Finance
-- [Anthropic] Anthropic Investor Warns: AI Extinction Risk Within Years - The Tech Buzz
-- [Chine et Asie] China warns of tech ‘iron curtain’ export curbs - CASRAI

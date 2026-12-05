@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T23:10:35.262834+00:00",
+ "mis_a_jour": "2026-12-05T23:20:35.603094+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39912.31,
+   "prix": 39678.33,
    "devise": "EUR",
-   "jour_pct": -4.71,
-   "mois_pct": -44.28,
-   "volume": 1832.06194572,
+   "jour_pct": -5.27,
+   "mois_pct": -44.61,
+   "volume": 1835.06728888,
    "volume_relatif": 4.56,
    "capitalisation": null,
    "per": null,
@@ -3671,6 +3671,27 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic IPO: $19 billion index demand meets SpaceX supply warning - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTXNXQl9mcWhodmE1b0dfWjQyVE5ObEtMWF8wLW53dE5RaXNVejlqdjBNVUFPekU2WTVrM05yWkhLM09jOFZha2VjRk83NjBRSndWbTgybFdFZW04MUlQd3R1MXhkdVRfakJ3RDI1alNyS1RxNFJnbEV1N3NGV1BsS1E3Vkxsd2Q0QzBKMGVCRGVVUE85NTdKRHYzb29FZEpKRjFPS1lGbFRwTkE?oc=5",
+   "date": "Sat, 05 Dec 2026 20:27:15 GMT",
+   "vu_le": "2026-12-05T23:20:35.603094+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Guided $21.7B AI Chip Sales; It Reports Wednesday - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzc0TGtPemtZNEtoc0ZVbURSelgydFE1cU5wbzVEUHh2NDhtTnhEMzFudk1mZG9kdjZnME1qaUx6N3ByQ1VvREhIVU1tcnF3b05jeUN1MEhOUzJ3NWFiSXNYYjI4VHFHb1JUQWhiY0h0bUEzWTZ2bE1XTWhGSkt0eUR1aVFDMHlJV3IwZg?oc=5",
+   "date": "Sat, 05 Dec 2026 22:39:12 GMT",
+   "vu_le": "2026-12-05T23:20:35.603094+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks - The Defiant",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1pJcnBtbEVjaFk4eko0dTU1ZTZaRUpKeU5sNExCcW1xd1lLZUVDUHcwOWRoMUk0R0NQUnNwNmZhWjF4d0xZOW02Qi16RzlPZnRLbWRrb2c2VldxR3IxUi1OQmU5WUZhS3NfUkhGN2t2cmxkMVpjMDc2b2pVZEZXbTc4eFF0RUROOUNDNjZzY3pTUy1v?oc=5",
+   "date": "Sat, 05 Dec 2026 21:41:33 GMT",
+   "vu_le": "2026-12-05T23:20:35.603094+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Audacy",
    "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc3hYTWZBQVB1d0VYVkZScEFEVU1BWC1SRTVCaHdXN1JnZmlTSWZTR0lpcE9VRkdBLS1xUjZhZ1c3bUNibTFWdXRUQTNJZHRmUHJnNnhSaEtpSWUxMml1c0lzRS1hRXpfZVRzdDh5MVo1Vm5ITFYzcjNNMTMwTUl6S3JBMXBva3VKYkFZNkwxYzdTNGRpbkt0X2tfTk8tdjVtcmFaX2JFUjJlRk9qOWpiZXBibXZoclkwMk9jQWZVME04VlY0OEh3TWJsYkYtVUlZdENPZ0dJdkUtWDQ?oc=5",
    "date": "Sat, 05 Dec 2026 21:25:00 GMT",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQanZ3NTJFSFJwMnA1UkxTVWF3ckV4MVd0LVhhU3VpWF9xQ0xZcmlULXgzMDU0dXN2S29qVm5IS0JUZWY0b1BKUEl3S29qTVEydHNRLVdWUGpCaGQ0WTMxZWd5Um9HYXUzQU4wT08tRE1lb0JPNWt4WkgwRnoyV2JNamx5Y2JBRzM1MExHN05MUHRERzdEMUJ3V1hlX2ZySnlWNkJidEY1dGNsZW8xc3ZOdDJiMUZSaWw3RDlEZ1hDNmhoSHk4XzRsQVlFcw?oc=5",
    "date": "Sat, 05 Dec 2026 13:31:00 GMT",
    "vu_le": "2026-12-05T14:00:36.238434+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "European stocks slip on tech losses but head for weekly gains - وكالة سبأ",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsdzhoY1BjazVNb0Y4czc1b0lQNGo2d1RuZWNEX0hNLWZjRk9qWTRlSVdmQ1JhdzRLT05uWW91RGxwaml5Z2ltYW5NVlVqU0U?oc=5",
-   "date": "Fri, 04 Dec 2026 14:06:59 GMT",
-   "vu_le": "2026-12-05T14:00:36.238434+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Earnings week recap: guidance drives reactions as beats alone fall short - Investing.com Canada",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMXpBMnA5VEpEdWtTRWprUS05cDIweWdkZGNpb0dzekc2Wm5SeEQzeEI0Z2NWWjBpMVh2QUZzZDF4YUsyVE1XV0s2ZlRpei1UYlhDVmVkSlA0VjVidVFBa1FYMzJiTkg1ZDZ6XzFfemtzaC05SG1CRnZzT2tDUGdWZ1N5Mkd1T2RWV0VtZ0owZ1h4aENZUW1tbHdGdUxJVE9BTmk4b0ZNX2lybUJNWGFZdFpZVHNWRGZGNGkzbUhPc1o5TjZfYzVRSHBKMnU?oc=5",
-   "date": "Fri, 04 Dec 2026 20:50:04 GMT",
-   "vu_le": "2026-12-05T13:50:41.170573+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India Leads OECD Growth Outlook as Buffers Thin and AI Risk Looms - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOS1pZnJtMnhZN19fSGJjVG1pZ19mNTQ2NU1YVDh3VGpZRzdmdmxfTXJhZTNET0l4SlA4eTZIOGN5dGo3bmRzSkJEbFpyY01aQnFNWnpxOGw2U2MtWW5JRkJaYkNCbm5UNnZOX2JBejd2TWhEMmhmNDhndmpJZmNkOXJGV3RiU0NQMlJfWlhPX1o?oc=5",
-   "date": "Fri, 04 Dec 2026 21:14:00 GMT",
-   "vu_le": "2026-12-05T13:50:41.170573+00:00"
   }
  ],
  "erreurs": []
