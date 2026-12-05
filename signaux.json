@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T15:10:35.172724+00:00",
+ "mis_a_jour": "2026-12-05T15:20:38.221660+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39556.46,
+   "prix": 39624.09,
    "devise": "EUR",
-   "jour_pct": -5.56,
-   "mois_pct": -44.78,
-   "volume": 1457.2829418,
-   "volume_relatif": 3.62,
+   "jour_pct": -5.4,
+   "mois_pct": -44.69,
+   "volume": 1461.44824135,
+   "volume_relatif": 3.64,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Did you miss out on the Anthropic IPO? Here’s the date when history says you should buy in - Business Post",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEFVQ3pYMTk5N3VqM20xZ0lqem1SdnBqNE5BQlpvT0k3ZzNDdVBnY0VnRDZySUVyb3NrdElmUGZEUjBtNkZZYUxiOXZmTHJKc1I4U2FmbzQ4UlZpajE2RDAyRGxHR2YzV004OGl0amhab2Npa0k4MjVYVTFUbUdKQzg2aHVwemkyTHA3Uk1WdDZlNGxtZU9wTGVvalZVZXZWclB4X1VrbkxpTVRmTy1wX3BINXg1WWhqbWVIc1Q1RlNoeGs?oc=5",
+   "date": "Fri, 04 Dec 2026 18:32:15 GMT",
+   "vu_le": "2026-12-05T15:20:38.221660+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les Bourses européennes ouvrent sans élan - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLTJ0RzgtcHlta2Z2M0ZwNmtFeG5LMGVabS1raGtJTWs2YUdwRVMzVVZRQUF1cHpQN1VUUEs3eXNGVllGaEJ0VThLQVRVZkxWU2pyUzZFVHUyZUZVRGhnNU5ydXQ2TjdFZjlSYzBaUzh6ZDRaSmpUQUM5WkNnRTh6VzVqWjZRbE1SdVlBdXFEN1FzLVdOZ2JJVjBhNTYyZmNrTmVGbEJZU0NMT3MtV1FCVmV5UVRmb2RHdnN3OVFSZE9sUVBjWXhpcWpsZGZvMVh2NjhfN1RlUXU2MlFqOFp0cA?oc=5",
+   "date": "Fri, 04 Dec 2026 20:13:00 GMT",
+   "vu_le": "2026-12-05T15:20:38.221660+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Beyond the Encryption Scare: What’s Really Driving Netskope’s 30% Rally - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVBBVFR0bXhkbnlKclJoRWRIVFYxX1J4cVcwcU9MaFd4QUxmazhWdzlsTlhCODVFNFNsWHE3QXYxNzFfbWFPQ29NbWk2eWk5UFBmYXZyZDFYYUVJbm8yUVVYc0pjZzBRekYyOEZzZ1ZNaWdoSE9LSXE4VVM2OUtsZDVQWWxtNTFlVGxVdmZSNy1vbHZNa0d0a2p5OTVVSWh2dEF1YjhiNA?oc=5",
+   "date": "Sat, 05 Dec 2026 14:38:54 GMT",
+   "vu_le": "2026-12-05T15:20:38.221660+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Okta (NASDAQ:OKTA) Rating Lowered to Hold at Zacks Research - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQekhpajZvY3hCaU9OUUhnWkUyNHl0ekRKREh1eUc3ZlhSMmgzNXh4MWJCbHNfYUg3VDJaT1BrTmpvdUxhd0lGLWZRNE5QX185dVRSUjNCMUVMeXVqODF4YzFKc3UwbUszVHNYQlVhRjlHdGdtdDhxajkwMHQ2Zkp4cHFQM29WMmxjV3FQTG4xY1dWcGlJQmtuQjhuNVI2YzRWRDBtUnlJX29XWmhhdC0xeHVycndfWUdmSGVF?oc=5",
+   "date": "Sat, 05 Dec 2026 11:46:25 GMT",
+   "vu_le": "2026-12-05T15:20:38.221660+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Amazon (AMZN) Stock Looks Undervalued Following Its 73% Three Year Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZENGc3ROc3MzVktJZ0UxSVJnWGgxU2F1Zy0xWkxDdkRaU1p6cWU4UFFiQlBKSHBlREdkM3NJSmRWV194ZDJWd1dId1ZqQkUwSGFWZldkUHlvN1hwNnZaZjdLVldVYTRwckwwMGtDSkRvel8taTRUV1Rhc3hyLUFMUFpfQlMwWUJwTEhHR1l2NTByWVhrNnFmYWRPcURQX084ZVZSNThSOEdFN19DTHZoT3JzUm4wRWZQNjVfR0ZGakJTNDFr0gHKAUFVX3lxTE5DVTNpQUczN1A3dnZBUDJBeGpqMkxZNjl5TXBkSG9QdlpQaVY2U0J4ZUtfMHRrVE43eHVxNHh6UTNxbnlzaXY0cHROcnNSZ0wtd0xHWTR6MXJxMjdUS1BHd1pTS0hybGhyNEJ0OHBtT2xVU0JNUW5fM19tU2pKQ053NW9ibUxBdEcxMFZITkxDS1VQOGVVVUhNSUJ1OEpFZHhVWkpzSkhJNE9kWi1pVHJkTzRHQjdpdVJ3MTFvc0txNnZRcnV6c1pBV2c?oc=5",
+   "date": "Sat, 05 Dec 2026 15:11:05 GMT",
+   "vu_le": "2026-12-05T15:20:38.221660+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why General Electric (GE) Is Back In The Spotlight - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWHo1eTJNTUZTUjNuMndPbmtvWjdoZktNbGowUG9CVXV3dnZsQmV4T2xQWUZLR1NGZmhQUFRHNzU2RC03R0lBZEdUSGZ4cEVlSzFrQmRWYmh3cEF1LUNCUzgwRkZpcGFfVWhGaWlEVmdpYzRVR1ZZSlZoZFhrOXhweVZ0SGltb1JWM1I4UTFpdzJUT0I2emNQSi1ZWUdydEJ1Wi1TbWs3ODExNGRsZmpiWGRxUzUybEVTNFdRbWJ0eHBuZXhaX2Vz0gHHAUFVX3lxTE5YejV5Mk1NRlNSM24yd09ua29aN2hmS01sajBQb0JVdXd2dmxCZXhPbFBZRktHU0ZmaFBQVEc3NTZELTdHSUFkR1RIZnhwRWVLMWtCZFZiaHdwQXUtQ0JTODBGRmlwYV9VaEZpaURWZ2ljNFVHVllKVmhkWGs5eHB5VnRIaW1vUlYzUjhRMWl3MlRPQjZ6Y1BKLVlZR3J0QnVaLVNtazc4MTE0ZGxmamJYZHFTNTJsRVM0V1FtYnR4cG5leFpfZXM?oc=5",
+   "date": "Fri, 04 Dec 2026 21:12:23 GMT",
+   "vu_le": "2026-12-05T15:20:38.221660+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Why is Anthropic stock sliding today? By Investing.com - Investing.com Nigeria",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ3RTSWdoaWFuNEx5YmxraGxycnhndFJtNlZQdjI5SGVQQVRobDNtUzdHVVM4MkhSUjNzaXZNVUFtaHp0QmVxZmNiTDZRV0hNdzBlRkh3bDFuV2V1ZFhKaU1YQzVUeHhPWDlocy1ocHdja3pCSEEwbGJLYnVST00xV1JHVWEtdW5lNkZCNnFRVkNFQm5VRXd6MG9wSFYyOGhsMWVpQ2Z0LU5DNXY4bVgtUnpmYi1WaG1sVFp3R241S0hhRzVIcDJRY1VacmlwWEXSAdQBQVVfeXFMUGlKWUFwVmZlazVTMmZhdVdTeEo5TzRQSTBnQmY1QzEtdFZsYkZJVjJPU0JTQzY1dmc4QVBnT3FkR2FHUl94azBEMGhRdVRmMnV1YkhzOHVkY0VKTXhlNVRuT0h1UmJ3aXZyWmRneEhOU0JrRDZaakcxOWVNNEt5ZE9WTDVvQldjcVVaVi1MWU1jQUdGNU1YdHo1T3hCYTRxdEJYeDczNXdSYWdlUXFmV0w3ZHF0emlLU2YybkpIa1VyQ3hSWEw0WFo2bzE0M3FFZ3EzY2Y?oc=5",
    "date": "Fri, 04 Dec 2026 21:13:34 GMT",
    "vu_le": "2026-12-04T21:20:41.722001+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street has a new name for its dotcom-bubble bursting playbook: ‘the toothpaste rally’ - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3gwUXdCamREeDhvWVJ3WDZ6am5vUmk4NWhzc0VpWmdDaGtkWGE3dVB6LXN5ZjFucTVNbW5Fb3c0bjdRZ2Z2Z1p1ZU5IbUZQMEtoQ2RQSEtwQlJuRXlWLTBYdjhOdm5lY2Y2d191ckM3R1dBRDNza0U4NnlncG5vbXVTLTg4QkZGTWpTTno0RHJVUWladU40blhB?oc=5",
-   "date": "Fri, 04 Dec 2026 20:59:00 GMT",
-   "vu_le": "2026-12-04T21:10:35.421100+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Beijing-Linked Tech Distributor Reportedly Emerges As Key Nvidia Partner - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLS0zc29ZRVh0NDNQRU40VW1WVzlCdjVSM3lZY1lMWU1iVnIxd1JvQWVWdGJYUWdyakpNWXhoSElFc0NCMTM3UlJ1cS14OFlNZ1NxVXRBVGlhOEFRdTU2UUNwb0FXbExEekdNUGdoUk1odDJtRF9NcFZqa3pSOVNVRmN0b1pfSGdiTTVvNnVkblRBVUZSWGtTNkN2LWl2UlFQcnMwM1R3?oc=5",
-   "date": "Fri, 04 Dec 2026 20:08:06 GMT",
-   "vu_le": "2026-12-04T21:10:35.421100+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeHZ0NTJ5NDl1eTRUYjFsWjNnSDQ1MlZtR2lCRXl3dDI5RmJwQ1gtNnhxU0QyZXUwVDdzNHJ2MHZxM2oxdzRMZF9FVjNZYWtBdk1vUHFjVWtTanVheHhTRU1weWpfNVd5YUd4S2NpaHFPOENaZGljZ1Z2OVV0Z0JFa1RydUJsclpDMDU1NHdHbGl6YWxsXzZzdV9tV1h3N3VWY1JoMVF2aWdlUHVEYU5xUzdScm5VVU1jRXQxUVBzV1FIM3VaS05DSkplaFRtSGJYX3FPenRFb2tscDQ?oc=5",
-   "date": "Fri, 04 Dec 2026 21:01:26 GMT",
-   "vu_le": "2026-12-04T21:10:35.421100+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week | National News | 2news.com - KTVN",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVG0wQ0I3ZUpfRy1hSnRKX045SFd5WWFTVXc5Q1EzWi0tYXR1VW5GSHh4SFhlbDczRUZOQ0kwM1Z0OWRCb1ZjbnppSkNMZmttcVpqSklXUkRPalVUOTRoNlJXdWVtTDV0SGtPeC1BOHMyLUpzdURRS181UnZnM2dHVUhUSGt3blBObUlEcWNPazFJRmxpLUtraC1iZW1NUm9Ibi1aT3Y0dWVlMEx6NDF2ODZ3SDZlWDQ5Rld3UGN5YlBPeEhTdmUtRldsRHByaTVDRTdxeUw0M2JCaXMwdTNoNE9WRmVxRzRSWTdxLUE0Y3hhOGlESWc?oc=5",
-   "date": "Fri, 04 Dec 2026 21:04:12 GMT",
-   "vu_le": "2026-12-04T21:10:35.421100+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Ulta Beauty’s Earnings Beat Proves Its Attraction Is More Than Skin Deep - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVjVNcmtfREUxWlVWRGVOeTY5UmJScjRUbzRFY0Z1c09DVmtDak9UZnhscmJ4TWlBbVExTXdJOHRKOXlxUElaTkxydTB4Rnp1UWsyS2c1bUU0anVPczFfQjZob0Z5VEJCX0Q5Yzl0bDZ0RE0zbHpobEIwUW1PMy1KWXFWWWhmQ1J0TVFoTmE3a190TkVyT0VpNDlCQy01SmJ3alZMXzkyNHd6TGJa?oc=5",
-   "date": "Fri, 04 Dec 2026 21:03:40 GMT",
-   "vu_le": "2026-12-04T21:10:35.421100+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2FmYk1HdGZmQ1Jsb3Q3NmNhWmdFSXJlelRWTGUxUEZHSTlySFR5a0NYNFp5NmlwdkpMemloMmFMelhIcG9BS283bzdfSnlMb2hMX0o3R1d1ZzVkQXAtRGwtcHhxaUZTOGxyMmFTUngyZGZnYzFHUGJnUUVjdloyM3lWUEFxWjkxS1RfNTJFN0pOVmRwQnp2Y20tVjJERFctVDQzVGlzdlRKYldL?oc=5",
-   "date": "Fri, 04 Dec 2026 21:03:24 GMT",
-   "vu_le": "2026-12-04T21:10:35.421100+00:00"
   }
  ],
  "erreurs": []
