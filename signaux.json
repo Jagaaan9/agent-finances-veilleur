@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T22:40:36.397618+00:00",
+ "mis_a_jour": "2026-12-05T22:50:36.659772+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40267.14,
+   "prix": 40079.26,
    "devise": "EUR",
-   "jour_pct": -3.87,
-   "mois_pct": -43.79,
-   "volume": 1817.92785297,
-   "volume_relatif": 4.52,
+   "jour_pct": -4.32,
+   "mois_pct": -44.05,
+   "volume": 1822.08953501,
+   "volume_relatif": 4.53,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - WSOC TV",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVVwcnlycDdCVTVZWlJCUHJOYmZVYnJBaWVWMWtGOURHUUdMLTBfcVFvclZfMGhha1RsOE1QMVU4TEFST3owWm5qWUFLdm41LU5FSmJrSEZadEZLdzVnMEJVV19HOFpXbWtGVTJiT1RMQVJmZ2hNTXRvSVVpMWtwV3VhX0lOeTBlR19FaHJualdTb2NoLXc0QkQzdzR3QjFi0gGgAUFVX3lxTE95VXByeXJwN0JVNVlaUkJQck5iZlVickFpZVYxa0Y5REdRR0wtMF9xUW9yVl8waGFrVGw4TVAxVThMQVJPejBabmpZQUt2bjUtTkVKYmtIRlp0Rkt3NWcwQlVXX0c4Wldta0ZVMmJPVExBUmZnaE1NdG9JVWkxa3BXdWFfSU55MGVHX0Vocm5qV1NvY2gtdzRCRDN3NHdCMWI?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
+   "vu_le": "2026-12-05T22:50:36.659772+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI manque son objectif, les revenus bloqués à 50 milliards de dollars - Pasquale Pillitteri",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmhidHM3dVItZDVlT3AyMXdLZmRmTy1OV2M1a3J3eTFSQWFkZHVFeUtOQTJKdnRFaVpRVEhhMGR6ekpUaV8xSmR5Z25ZQWt5eDZZSkFvcHpKTWJaWUZyakw1S0RvT1Y4eW5yUXFReDBiS2FhY291Q1htdFBBNDdKcjhzbWhKRThuaUh6cE94R3c?oc=5",
+   "date": "Sat, 05 Dec 2026 22:49:02 GMT",
+   "vu_le": "2026-12-05T22:50:36.659772+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les banques centrales mondiales annonceront leurs décisions politiques la semaine prochaine, en se concentrant sur les données de la Fed et de l'IPC - KuCoin",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdWRZWUtJdGxtdmtkVXhyLUw5SFNCLUQ2dzZBaHR1T0JiOUFSSjYtNnM5RS1STW5veUZ2OFAxS2lOeHlRVllRQ3BYY2M5TjctVUNRXzR2UFhRT3ZuV2ZtV2lQMDFlSGRURUQ5UVlnM2c0QUFGTEhwbDdDUEN5TTRmMmlvaG1sU0p4NFZ4ZWJSSmRTdDJXVklOR0MzUV83YXFOalJLS3JuWkIyaVdFczJCV04tV0RxZVZXTzRrQVhudXpzWnc?oc=5",
+   "date": "Sat, 05 Dec 2026 12:44:43 GMT",
+   "vu_le": "2026-12-05T22:50:36.659772+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Unilever PLC (ADR) (UNV.SG) H2 FY2025 earnings call transcript - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2pCTERCTzBWSEJJZGkxZDJlTjFJajNoVzVNTjRDV1ZTaFdPZ29mQlhWNFE1Nmp1VGpIVzJqUDc1eEpaWXBuNHBScV8yV3BEVHc1R05QczdpeG05QUVGNDhnZ0pLR2FyUWRIeWFsRnlQZ2dsYmVRX1NTbDY3UHVZOWg5dXlkTFhBRWRBTDVTY0VQQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 19:52:03 GMT",
+   "vu_le": "2026-12-05T22:50:36.659772+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Colgate-Palmolive Bets on Premium Products as North America Turnaround Could Take Years - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTFc2TXpEcTIyOHdXT3FpMnd5SlNUZ3l5UXBPeVJDQmhnY0tLZFAwLWFta29YbzcyYXluTUM4WHUwRTA0WUJxX0VPOUpIdmFzd2ZIdGJ5dXhvdFZTTEt2UDh6Zmcta2dJMEs0OW5ac1ZWWUsxN2VJb1F5VHl1WmQ5RTFaZWZKVGtQZkJOb3I1aDcwOGwwY0trNEhhMkI2aUZtR3o5b2JTNUE4bjVjdi1aSE4wVHRTV2Z2bkZCUDU4VmZwcjBpeUFmOTFTa0hVWWlBZ2pmeVN1UUVlWEZ4UWJFNWVB?oc=5",
+   "date": "Sat, 05 Dec 2026 08:12:10 GMT",
+   "vu_le": "2026-12-05T22:50:36.659772+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin falls to multi-year lows as crypto markets tumble - Good Morning America",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GajZyZEZNN29EUnZLNi1iWDlWTFdvazZEeVdjS3VOd195NVlkU3VUMU13aEJZeWt0VnpPRUJVS05NUGNhdXlScnAxeGQ2blBac0lvaFJaODRXMTRIckUtS2RFQmvSAWRBVV95cUxPRmo2cmRGTTdvRFJ2SzYtYlg5VkxXb2s2RHlXY0t1TndfeTVZZFN1VDFNd2hCWXlrdFZ6T0VCVUtOTVBjYXV5UnJwMXhkNm5QWnNJb2hSWjg0VzE0SHJFLUtkRUJr?oc=5",
+   "date": "Sat, 05 Dec 2026 21:33:08 GMT",
+   "vu_le": "2026-12-05T22:50:36.659772+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin bear market hits 425 days, the longest on record - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qSldQYWxOM2ZLYjhqb0dmVWN3dktrd1lyTEs3X1ZMTDl1dFdVdDYySFZfbUNMdmdpU1FoNzY1bTBkN2YwbVY1MHJOSWxFX09IbWNucmRLaWluZkJScl9SUl9QNVZpSlc3TGRsb2c0eEFTdUE?oc=5",
+   "date": "Sat, 05 Dec 2026 21:31:31 GMT",
+   "vu_le": "2026-12-05T22:50:36.659772+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Retail investors dump stocks as AI buying surges - USA Today",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EQXZ2NUNKLXloSU5oWk1STzVRVHRNZk9oaUZIVGJxSWdQTm5Edkhnbm5nMmN5cGc2ZUFmeHZJbkhpNlE4aC15TzZHYVZRSExKMndTMm5vUVNqUi1XLUsyVHhtQ3h3cXVIS3JNYmpCb043R2QzcXNF?oc=5",
    "date": "Sat, 05 Dec 2026 11:29:17 GMT",
    "vu_le": "2026-12-05T13:10:36.959581+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ2JLTTZUZGZqS25BcllVa3FPYjhRT3k2SjlPVW8zb2YzelR6cmF6dVI1T18wSHdTQS1BV0I4MktOVmlkYVJhQlJINzFIX05zOVpGQnVLX0Q5eWJZQ3FKeXJ3eFVaLVJ6N2ZKeEJ4NEc0U3FxVzUxZzdVbHBBVXViX0NhWUVRXzhPbkd5MHZzTjB0czRTUENjb1lR?oc=5",
-   "date": "Fri, 04 Dec 2026 21:37:00 GMT",
-   "vu_le": "2026-12-05T13:00:38.582969+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Experts scoff at UPMC raising antitrust objections about AHN-St. Clair deal - TribLIVE.com",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeDU2RFZmT0VMVG1KMXZNdF9rUTMxY04tRjFhRUp4amYtWlZMT1gtSk9rNzcxby0za0ltakNlUWdDVjV3MFBycjR4aGp4QkhURUp1ZHpkVnZoeXNfTlB2QXRNSDhKZ2NVOWNVMmFJZ0k3YTUwTTYtV1VJMUtSYVNlZnYwNVFVVm9DWU5ENUhJWFJPb2VjZFNET3VEa1BKd3FpMTkzTkhlNnpjN2h4cjJfNC1n?oc=5",
-   "date": "Sat, 05 Dec 2026 10:04:14 GMT",
-   "vu_le": "2026-12-05T13:00:38.582969+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indigo Paints surges 65% after InvestingPro Fair Value call By Investing.com - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORGZ5ZWpDWTVONkc2RVgwVE1uWjFtMk1EWWxZamdLWlhqT2FWOHJWWDFNZHNhWWN1Z1ZMaVZFNWhUTWRYTE1tUDZmdW5kOU8tXzRTS29CeklYZkhZWXdIV0VKZ3RVOTNQT1pYekY0YWhPTEN4UWotQjFVMnNONU1ueFdmZEQxb0d2WFhrTG15YkNqTlBrQm5wT1RZOW1YX0pHa2xzdGJVdnpka0ZfR25vWElwT251UG5xaGc?oc=5",
-   "date": "Sat, 05 Dec 2026 12:55:37 GMT",
-   "vu_le": "2026-12-05T13:00:38.582969+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Electro Optic Systems Holdings Limited (EOS.AX) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uYVc1U3JzQ3lOVC01RXBuZGRBOE1jWjV3RzlPYW84Mm11cWRRSXV3VFpMdEpxR2JWYUlMWnMzWmlsd0dBT2ZMNjZzQWVHQ3NNeklTSQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:10:35 GMT",
-   "vu_le": "2026-12-05T13:00:38.582969+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Mark Cuban Admits “I Was Wrong. It Never Happened” About One Potential Crypto Application, As Bitcoin Falls To Its Lowest Level Since 2024 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUVJFemdZSXZXUE1jVk9BU0JIZDlsUW5vVEhnYi1nZDdlalhiOTF5bDNCTU9PSzNhTS1USC1SWHJkVVBLdlJGeFVyR05Wc3N1MTQtRFlUNXJ1Q29CSU5rZnZqd3hVMnNBQlh6U1ZkQzY2RVViZXZJejhvaVF3ckljYXI0bmYyanhyYy12VVFGcGY0OGp6QmxLR3Z3?oc=5",
-   "date": "Sat, 05 Dec 2026 11:42:05 GMT",
-   "vu_le": "2026-12-05T13:00:38.582969+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High. - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeDVtbVRVUEhNWG9lVTJkRkJ4OXV5SEJFU2poWVA4eG9aQWtjRGt1cGs2aXNzUzgtb3JIWmFNSkVYeXpXaFFnZXRFd2FmeHpjaWppbzc0TEI3dl9aeG9seHU4UVhyTDF3aUtjeXgxa3ZON3BxSkl1VnBtdFEtdEU4Y2U4YjIxQUFVQWpCallBYmxTU0YxT1NZbjB6d1haTzN1cWExLXVUUFNpQkNlSXp3OHZMRXVJYXZabHRxS05n?oc=5",
-   "date": "Sat, 05 Dec 2026 12:47:31 GMT",
-   "vu_le": "2026-12-05T12:50:37.426493+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com Canada",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHdvUmkwcWVUNmFEUUVHeEJEeXM1RHJyQnYweE1kX3Zwci0wNHpGVC1GZnNWTmRfZy14VDhfNmFTSGt4Y3hyWGJGS0pGU0FnOVV4LVgyX3hkOVJzSm44WjhrWDhQNGtvS0haZmRwbDY4d291dWhTQURtUlMxWF9fNzdVa0daMEs0alNFbm03Ym80VGhoY1c0UlhCREFoLU5OVXlIY0l5ZU1OeXJXclpaNVc2YjFuUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:44:16 GMT",
-   "vu_le": "2026-12-05T12:50:37.426493+00:00"
   }
  ],
  "erreurs": []
