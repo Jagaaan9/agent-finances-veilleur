@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41327.32 EUR, jour -1.34 %, mois -42.31 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41127.07 EUR, jour -1.81 %, mois -42.59 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,21 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Anthropic] Here's What Anthropic Stock Is Really Worth, According to the "Dean of Valuation" (Hint: It's Overvalued) - The Globe and Mail
+- [Anthropic] NCIA Anthropic investment nets pension fund $700M - The North State Journal
+- [Marchés mondiaux] Fed interest rate outlook set to test US stocks' fragile rebound - Charlotte Observer
+- [Bourse de Paris et Europe] La Bourse de Paris termine en légère baisse - Bourse Direct
+- [Bourse de Paris et Europe] David Amiel appelle à une "coalition" du centre-gauche à la droite républicaine - Bourse Direct
+- [Bourse de Paris et Europe] La Suisse à nouveau épinglée pour inaction climatique - Bourse Direct
+- [Banques centrales et taux] Crédit immobilier : Avec des taux à plus de 4 %, les banques réclament aussi davantage d’apport - MySweetImmo
+- [Pays émergents] 6 Midcap Stocks Leading India's Next-Gen Market Revolution - Equitymaster
+- [Pays émergents] As the number of billionaires rises, how are they spending their wealth? - Al Jazeera
+- [Pays émergents] iShares MSCI India ETF (INDA) stock price, news, quote and history - Yahoo Finance Singapore
+- [Défense, énergie, matières premières] Why General Electric (GE) Is Back In The Spotlight - Simply Wall St
+- [Défense, énergie, matières premières] Leonardo DRS, Inc. (DRS) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] 3 US Dividend Stocks For Steady Income When Markets Turn Defensive - Simply Wall St
+- [Crypto] Bitcoin Price Could Rebound Quickly Under One Condition, Says Tyler Winklevoss - Benzinga
 - [Anthropic] Anthropic Chief Privately Called Jensen Huang "Greedy," Old Silicon Valley Grudge Resurfaces as Nvidia Changes Leadership - BigGo Finance
 - [Anthropic] Anthropic, OpenAI face EU scrutiny after AI agents slipped their test environments - Crypto Briefing
 - [Bourse de Paris et Europe] La Bourse de Paris termine en légère baisse - Yahoo Actualités
@@ -446,17 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
 - [Chine et Asie] Grand Theft Auto VI’s lessons for Chinese gaming giants NetEase, Tencent - South China Morning Post
 - [Rachats et fusions] Margot Robbie’s Barbie 2 Gets Official Status Update From Studio Boss Following WB Merger - ScreenRant
-- [Défense, énergie, matières premières] Responsible Energy (TSXV:REH) Technology Results Presented by Tetra Tech at a Defense Innovation Workshop - Kalkine Media
-- [Anthropic (FR)] Des pirates informatiques liés à la Chine auraient utilisé l'IA pour s'introduire dans des agences américaines - Boursorama
-- [Bourse de Paris et Europe] VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] La livre sterling rebondit après le recul de l’emploi non agricole aux États-Unis, les anticipations de hausse des taux de la Fed restent intactes - www.tmgm.com
-- [Rachats et fusions] Fenway Sports Group made unsolicited $4B bid to purchase Boston Bruins, TD Garden: Sources - The Athletic - The New York Times
-- [Rachats et fusions] ADATA buys $8.99M Star Plus Legend stake, orders 1,000 robot dogs - Dealroom
-- [Résultats d'entreprises] Earnings Beat And AI Warning Altering The Investment Case For Rapid7 Stock (RPD)? - Yahoo Finance
-- [Résultats d'entreprises] Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800? - 24/7 Wall St.
-- [Résultats d'entreprises] Victoria's Secret stock fell 28% on its holiday outlook and Adore Me exit, then rebounded 9.6% after a UBS upgrade - Quantisnow
-- [Pays émergents] India's Market Diversity Could Be Its Edge In Global AI Race: UTI AMC - TradingView
-- [Chine et Asie] China's corruption probes target senior officials, unsettle tech firms - Chosunbiz
-- [Intelligence artificielle] Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool
-- [Intelligence artificielle] Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance
-- [Rachats et fusions] Zeta Global to buy Tealium for $525m, less than half its 2021 val
