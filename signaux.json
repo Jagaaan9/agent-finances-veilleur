@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T13:20:39.766421+00:00",
+ "mis_a_jour": "2026-12-05T13:30:35.366702+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 38370.03,
+   "prix": 38766.24,
    "devise": "EUR",
-   "jour_pct": -8.4,
-   "mois_pct": -46.44,
-   "volume": 1258.4484988,
-   "volume_relatif": 3.13,
+   "jour_pct": -7.45,
+   "mois_pct": -45.88,
+   "volume": 1264.12391549,
+   "volume_relatif": 3.14,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "S&P500 Forecast: SPX jumps ahead of Anthropic’s record IPO - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1VmVGN3MTM2Z3ppZ3JuckJlaHA2cG53bU5nSnFPOVFaMGllRVMyWHZZeFdGMGdDZ2JnODFMeTJSQXh5MGJpTFF4Mzc5RTRoa3dUOUg4X1ZwM2Z3ZVF3WmpQN0NDYUtTd0RFTjZ6aGg4dFhzTXRqbmxMaF80M2JyNHNHSnhHWVN5YVEzWF9Pb0d2SkJLNlZweG5LME80YnhibjBrdFk4X1gxQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 07:21:23 GMT",
+   "vu_le": "2026-12-05T13:30:35.366702+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "LEGRAND Cours Action LR, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ad1dZVGJtUmR1Q0NOSEl4dHY3akowT25ncm1LcVJEVEVZSGJZRXlVS09Wc1FGMC1rSG9zZlNHTEN5M1c0NnE0cVpWeWhSQUJH?oc=5",
+   "date": "Sat, 05 Dec 2026 10:30:35 GMT",
+   "vu_le": "2026-12-05T13:30:35.366702+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Musk Says “Memory Bandwidth Is a Constraint” for Tesla’s Next AI Chip. That’s Good News for Micron - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa3lfcXZDMHNTeUtqd1c4RGRFYW4tWmhHN3pFcWhMYUdBMW5FSllxcVRQdG15MERfT1I4YXRnWXdPWTVUNTRjOTZNTzVsOUE4b3hlX21vaTJLQW1oOGVOM3lZLTVzaGptLVlTNkFLUmVzR1lBOEhrR1RuazFZZE9aY2NJM05xWEt6VGhTUlhIc29CX0h5SWMwZlY3NEVUS2JtYWdR?oc=5",
+   "date": "Sat, 05 Dec 2026 12:44:09 GMT",
+   "vu_le": "2026-12-05T13:30:35.366702+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Plunges 13.8% to $41,399 – Latest Cryptocurrency Market News - Global Banking & Finance Review",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92LUl1V0haUEc3Ujg0ZmdsUGozRkd5RG9wal9ZOFZFbmZDWUl1Tk1aQWs3TXdjbmdLY3QxYmM2d1dqWDJveklZQ2QxcUpOSVItbXRRNWd5OEhOdmFNYlVKanRhYlRpUmtZdzYzZjR5a3lDMEU?oc=5",
+   "date": "Sat, 05 Dec 2026 13:17:32 GMT",
+   "vu_le": "2026-12-05T13:30:35.366702+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGVPZk1QX0hnX3BFZFFpSkZBVlBNdnRTYjFmU3VsOXlNbXlVNkdkdEpkZDlxZldSbWN3STdRdWxfZ1JOSUhMd3R3NW1lemxuZnB0ZW9KNGduaUJkX29sWk9WcUZuZjZNZFRLMnZxdkx1NmxxNllFbktRWi12YVM2TkdfeEJMVEdFV0VIOThkUmRvNjg4THdEZFA4QUdQaGRQd1lJRlNCb1c?oc=5",
+   "date": "Sat, 05 Dec 2026 13:22:49 GMT",
+   "vu_le": "2026-12-05T13:30:35.366702+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "AI-driven encryption fears hit Bitcoin, crypto market value drops - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWpTbjZvMldyeENlay16Ull0bVVkekRIZ3VVMjd5S1FtY1M0bVp0OVN2T1VMV0NETkNGUFpGWXNZcWlCSXZERVJwMkVrQzRya0pJMl9NVjByTVF2ZVNCSUppUC1HM1NkQmYwV3lTdDlpZEN3cGZVV1ZlRUV5WURNcTA3cmh2cC12X2dlWFNVTXJZM240dUFj?oc=5",
+   "date": "Sat, 05 Dec 2026 13:04:42 GMT",
+   "vu_le": "2026-12-05T13:30:35.366702+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Dario Amodei Is Moving Up Billionaires List With Anthropic Stock Surge, Here’s His Rank - TradingView",
@@ -6426,64 +6468,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRHFyUnRwQ2E2ajB4eWY4c25JYi05MFZZaGhhS3VFS0tuTTVCOXpzcm9JVEhRbF9DcU5fU2RnWVpfTnY4VkRaSDhadFZ3V1Z6clRRd0JFa3JuUVMyZkw1b3FzNFp2MHFLT3RYQnNPSjJwbjBKRGJLMDNrQURCN25QT0IzczNwVm1ZOTItWldUd0RiNDFMalVjSDFybTA1dDR3Tm1CLVRyelpSUmNPa1l4WVJhT2QtQ1lNeG1najlmVVU5MURZVy1vV1EzYVRtYkY2QUluR3JDdWhZWG8wRHpabGVQNzJxd9IB6wFBVV95cUxPWjV0LWpCX1p1aWd5ZllLaGt0V2k1SnZmbTVYNmRRaFBhVVhrRDhoX2dUOGpUVnI5Um53bzl0NWtNZTlhQWNRV2p6Yzk0S2NsUTRZZTdPV1otOHZNaWhsN25Sb18xT0NyZ3RVY3NKV0xnLVVHTXpyNVdNSkYtSzVnNkhtY3haVzVnMTZGQnUxYUhXMEZ5c3BiellsYmUxdHVQU0RvZ3paaHM3U3dnUGZqME5paVM2UlU5c0FhUkdVSDR5T1BsTkxjVDdVdE9TLUxTanFKLUJGUXFQa2xlWEI5Z0hEbURrSmlqai1Z?oc=5",
    "date": "Fri, 04 Dec 2026 06:17:00 GMT",
    "vu_le": "2026-12-04T19:00:36.525642+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Global Defenders Stocks Wall Street Thinks You Should Buy Now for 2027 - Barchart.com",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObkVYN3REME5jcC0tdlJ5Y3VWa2xVRmY5ZzFxLWtDT2dQNkZkVFBKZGR5QWRTOUtVZHhqWFE5aW4tUUpIUEZnaEVTNXRyeGppcGk1NHRoUE4zcDlCX3RCeTBCNFN1LXluYnp2bnRRTU1MLUxtbWV3ZkxGYl92YWNidUpMWlVvTlFXZS10b29fMkc5ZU5vYjZqUUt2Z1M4NGIwUE85QTJpSzlxVXVoZVlwbGtJUmtEU0E?oc=5",
-   "date": "Fri, 04 Dec 2026 15:18:36 GMT",
-   "vu_le": "2026-12-04T19:00:36.525642+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Cryptocurrencies tumble as Bitcoin falls below $52,000 - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2FrMlJKWUg3NG5DWlRZUk0zV1o2V3dxSkNodjk5bGNESndwTkgzeldRd0puLU8taGt4SWNVLU13WEFnLXVsc0lYYThuWk9tOTB5dWd3X0FSd2xNXzF1WkhmSFdPTGhwNnZ1MVVmMUhTRXpueXl5YTM5bWRpaV81QXdaWFd5bkVyY0pOQXJFckJXZ3JYejVxdlMyVnRWVjDSAaQBQVVfeXFMT01NUlRXdzhUR2t3c2xqSlV0dnhnRXhkUml2MnpteDB1WUl3ZHZNTklQR25vNWxFdzBhMU1NSDVLa2x3bTlIUktOLVhZRWRSRjJkLTVheGtEWGpDdGZnSVFvOHB1ZTBUVml0ZUNOamRSZXloTlM4ZFVWVlJLVmc5cWk5cGM4V25MWlRRdGJ6czhZMFUzWVBFVEJrSnNHNXZ6U0Uxbk0?oc=5",
-   "date": "Fri, 04 Dec 2026 13:59:55 GMT",
-   "vu_le": "2026-12-04T19:00:36.525642+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUGdZQVljN0d3bHdYeURIRkxMN3AxajZReTFCcE05NXRHUkkzbl81NEJ4QjFnOHk4SWVEcDdhQ3lwRS1jN0ZZNUlscElTQk5qbkVtQjRvVkJBMWhSanNSNHNwbGdWX3FZMGdxMlFnUnVxekJjSHViVEE3dTdfekdjVzIzajhkT2JyOEVhLTVBblVrMG1SVldKaDl5QzVqcWJ0M0dManVFRl9kTTdXNTFCOEMyeUJNNno1WVc0OGdOOTBmMDlMdVNQbHplSWhob1pLWUNWZWJUVmk5a1pMRW14dUJyNTlicklfZ2kw?oc=5",
-   "date": "Fri, 04 Dec 2026 18:32:38 GMT",
-   "vu_le": "2026-12-04T18:50:35.405707+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia shares tumble and US markets slide on ongoing AI concerns - BBC",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6S0h5TkF2WHhrbUdzb0RrVFdpYm9MLXRDbWtIS1pzLVBkeThLV0NJRVU4UVVvVlIzVlRsTXROaU03STkyaUphZ000ODFmcWI4QkNVQkFKVXBYYkU?oc=5",
-   "date": "Fri, 04 Dec 2026 17:01:21 GMT",
-   "vu_le": "2026-12-04T18:50:35.405707+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 Chip Stocks to Consider if Nvidia Has You Worried - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWjRlSXktUlBNc0VKb3psYnRESUpUVUtCVGp4TVVvLWdTS0xBSHptQWp1T2ctNzh0eTNKT0d1T3M1VnUxNVl2U1VuM0xCQW53a0pKak10MzRteUFDZEVDNHFsWEwtek9VVzBzdm84V3FjdWZLZzR6djFtaGpESXd5Y0gyOVpwYlE?oc=5",
-   "date": "Fri, 04 Dec 2026 18:24:00 GMT",
-   "vu_le": "2026-12-04T18:50:35.405707+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 Chip Stocks to Consider if Nvidia Has You Worried - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZFEtSUl4LVdONXZTZWtwNUdLd1ZBUVdRVW8wTjVpNWJYVmxId3lqM2t5MWZYQ1A1ckUwRGduZDlhdGpJaWhXa3dVdUhZdGNQdFViOGVIZUdycDFnOXRTellDek5OekVSOGFxR3pXR1EtNnpjdGN2VzVFaFpZbjNUQ1BlbWkzQmtrallxb2Q5UnpfdTV2b0xaR0p3?oc=5",
-   "date": "Fri, 04 Dec 2026 18:24:58 GMT",
-   "vu_le": "2026-12-04T18:50:35.405707+00:00"
   }
  ],
  "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests"
  ]
 }
