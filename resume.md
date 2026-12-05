@@ -2,7 +2,7 @@ PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'ana
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 126 USD, jour 4.1 %, mois 13.0 %
-- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 129.65 EUR, jour -0.98 %, mois 0.9 %
+- iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 129.65 EUR, jour -0.98 %, mois -0.58 %
 - S&P 500 (SP:SPX) : 7297.07 , jour -1.47 %, mois -4.44 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24186.7792 , jour -2.37 %, mois -5.71 %
 - CAC 40 Index (EURONEXT:PX1) : 8347.4 , jour -0.22 %, mois 3.89 %
@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39223.74 EUR, jour -6.36 %, mois -45.25 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 38775.71 EUR, jour -7.43 %, mois -45.87 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High. - TIKR.com
+- [Marchés mondiaux] December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com Canada
+- [Rachats et fusions] Cannae Holdings, Inc. Has Entered into a Definitive Agreement to Sell 99 Restaurants - Quantisnow
+- [Pays émergents] Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More - Inc42
+- [Défense, énergie, matières premières] Trump Keeps Pushing a $1.5 Trillion Defense Budget. Here Are the Defense Stocks to Watch - 24/7 Wall St.
+- [Défense, énergie, matières premières] FTSE 100 Breaks 11,000 for the First Time and Closes at a Record 10,976.26 as Defensive Stocks Shrug Off the AI Sell-Off - BBN Times
 - [Marchés mondiaux] Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times
 - [Résultats d'entreprises] Dollar General (NYSE:DG) Stock Rating Cut to Hold at Wall Street Zen - MarketBeat
 - [Petites valeurs en croissance] Voya Financial (VOYA) Stock May Be 14% Undervalued On Capital Returns - Yahoo Finance
@@ -455,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] FTSE 100 hits record 11,000 mark as defensive stocks cushion global AI sell-off - Firstpost
 - [Marchés mondiaux] Weekly market review: Nvidia crisis derails global stock rally - Aju Press
 - [Rachats et fusions] Core & Main to Acquire Harrington Process Solutions in $2B Deal - Industrial Distribution
-- [Rachats et fusions] Greenhouse gas program update, "out of date" DOE advice: CT politics news - CT Mirror
-- [Rachats et fusions] Mega brokerages expand in 2026, Compass, Real and AGNT - HousingWire
-- [Rachats et fusions] Oil Sands Investor Rallies Shareholders Against Strathcona Deal - Bloomberg.com
-- [Rachats et fusions] Orlando company shuts down days before holidays, leaving workers waiting on back pay - WFTV
-- [Rachats et fusions] Harte Hanks Agrees to $4.60 Cash Buyout by Stran - Briefs Finance
-- [Rachats et fusions] Peace, Lumivance to Merge in $315M SPAC Deal - Briefs Finance

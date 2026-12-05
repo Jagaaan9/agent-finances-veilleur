@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T12:40:35.294450+00:00",
+ "mis_a_jour": "2026-12-05T12:50:37.426493+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -23,7 +23,7 @@
    "prix": 129.65,
    "devise": "EUR",
    "jour_pct": -0.98,
-   "mois_pct": 0.9,
+   "mois_pct": -0.58,
    "volume": 70505,
    "volume_relatif": 0.52,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39223.74,
+   "prix": 38775.71,
    "devise": "EUR",
-   "jour_pct": -6.36,
-   "mois_pct": -45.25,
-   "volume": 1119.16894854,
-   "volume_relatif": 2.78,
+   "jour_pct": -7.43,
+   "mois_pct": -45.87,
+   "volume": 1145.1179398,
+   "volume_relatif": 2.85,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High. - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeDVtbVRVUEhNWG9lVTJkRkJ4OXV5SEJFU2poWVA4eG9aQWtjRGt1cGs2aXNzUzgtb3JIWmFNSkVYeXpXaFFnZXRFd2FmeHpjaWppbzc0TEI3dl9aeG9seHU4UVhyTDF3aUtjeXgxa3ZON3BxSkl1VnBtdFEtdEU4Y2U4YjIxQUFVQWpCallBYmxTU0YxT1NZbjB6d1haTzN1cWExLXVUUFNpQkNlSXp3OHZMRXVJYXZabHRxS05n?oc=5",
+   "date": "Sat, 05 Dec 2026 12:47:31 GMT",
+   "vu_le": "2026-12-05T12:50:37.426493+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com Canada",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHdvUmkwcWVUNmFEUUVHeEJEeXM1RHJyQnYweE1kX3Zwci0wNHpGVC1GZnNWTmRfZy14VDhfNmFTSGt4Y3hyWGJGS0pGU0FnOVV4LVgyX3hkOVJzSm44WjhrWDhQNGtvS0haZmRwbDY4d291dWhTQURtUlMxWF9fNzdVa0daMEs0alNFbm03Ym80VGhoY1c0UlhCREFoLU5OVXlIY0l5ZU1OeXJXclpaNVc2YjFuUQ?oc=5",
+   "date": "Fri, 04 Dec 2026 18:44:16 GMT",
+   "vu_le": "2026-12-05T12:50:37.426493+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Cannae Holdings, Inc. Has Entered into a Definitive Agreement to Sell 99 Restaurants - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcTZkcjFUNUktUUJxbjVSY3piaG9GWXRBcm5ZWVdnRl9zdngxYzJPc1IxdTNxTVoxUTc1ZVlJMHdJWGV0WDJveFNNeEJaMURCbEphOVJKWGhURVJwdmI4eXB1ZHkwZ01ERlo1VVFDLXZvLVZveUV0eTRrTnNFYVktTTVKRnV3STZoSHk5VmZkVVZzV0dqNUZJRl9pRGlxN2RXWkNhLWFTNTA?oc=5",
+   "date": "Fri, 04 Dec 2026 19:14:27 GMT",
+   "vu_le": "2026-12-05T12:50:37.426493+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More - Inc42",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVU94dFhyMVNPZFBOeklEbER6NHMwNzZpZDdzamhwdXpTYWZjWkh1cVN6WFhGV2UxZWlyVEZrOUlRak5NSFQ5UWstcjFjMHNzWFNuTzZaRUFVWXVhM0YzU0F6clJYMWp1VlBSOTV2SEdTYlVFbTZkYTJQMzYyNzRZWllNaWhDWFduSmhKcmxicm51d1JuMGVjR3R3?oc=5",
+   "date": "Sat, 05 Dec 2026 11:29:28 GMT",
+   "vu_le": "2026-12-05T12:50:37.426493+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Trump Keeps Pushing a $1.5 Trillion Defense Budget. Here Are the Defense Stocks to Watch - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnZjckhmMm9kcEdtYUgzdERWYlF1dExsZmY2Vkdrb3hFN2txcmtNMDVMQmhTU2RCeHY4XzRZOG03VGpuOURIanluZWw1VFI5bV9leXZvMTE5ZnBNdkxOaVF6TE9ER3Q3dWNaU3h6TjRUMllJSHg1MnVsdlg3VzhHMC15R2c2NkkyYUV6eTd4SmZva1lQelFqOFJ3bXNQZDhfMllDazU2M2o3bU5uR19BY2RFYkxXNi1VUjFtc19SSFk0Z3htbmlNS0FB?oc=5",
+   "date": "Sat, 05 Dec 2026 12:42:00 GMT",
+   "vu_le": "2026-12-05T12:50:37.426493+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "FTSE 100 Breaks 11,000 for the First Time and Closes at a Record 10,976.26 as Defensive Stocks Shrug Off the AI Sell-Off - BBN Times",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONkxacWRvSmNQbmlUd2luTWVNV1k5Wk9JSV8wZlRvT3p4MldUNi1oc2Jpd080MHViVHJaMXpIV2lrbXpxWm5xZlJ4TnFqemZWS0ZvNS1fSUVhS2lBNGdadzhGV3V5eWFJNFRoS2J1STExVjRGWTJHNkRNeGhPLXNUM01FbUhqS0o0T1VFTEVCb1d6WDJoV3NNa2k1UzlvNHdmLWxDUl8teU5RN1o1elJqR3ZESW03MFZ5eDZNUUpHUXZhT1JURWpzU2tsclptZFVxVUhPaTdSTDhOZHUwUnNmeG0zbEJMTGlIS1M5ZQ?oc=5",
+   "date": "Fri, 04 Dec 2026 23:33:00 GMT",
+   "vu_le": "2026-12-05T12:50:37.426493+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NN3pOejdnay0tS21scFotZnpBRjBSdll0NVJrNjUyTjJNUGNVQWNMalBwVWZHMEhYMzQza1hualRjRFdWUEF6OWhCUldfblNDRkNVMnBsQzVhS0JUR0ItbU9lekFpbVNJZUdZMHJiRHpPaWpOWWc?oc=5",
    "date": "Fri, 04 Dec 2026 17:45:00 GMT",
    "vu_le": "2026-12-04T18:40:35.920498+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin breaks below $50,000 as quantum computing fears test investor confidence - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGd1YWlYLWZPdTFKUEZhbV8zc2xNZHZwRjBpSjlyaThGY3hCUVNOaGRrYy1nYk1pN0VycnpWY0JhYkU5UHZBMm9wYTBhMU9PYUpzV0haYVhYZnh4QkNFTXlUUG11cklBZUJpMHVSeHdpaExBeVBEZWxfcnU2Z1RKNVNzZldkX3NUZVNIQTBqaU5zR2lhT292TkNyMlFUOGFTN3A2Rk5CT2JJQmZuWlNaTnI1OUZSQktISUN4aDRBTVJ5OGt3UWxKcWFQNjJzRl9OZHJvTmNWUlFZUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:12:47 GMT",
-   "vu_le": "2026-12-04T18:40:35.920498+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's What Anthropic Stock Is Really Worth, According to the \"Dean of Valuation\" (Hint: It's Overvalued) - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdElsbm1Ea09PTVBfbjg1cTdXbTEzQW9BU09BWmZkaFljbHpqRVlGbkg1SThkQjRwcnhEYVctMmJtaXBxVUhVX1M2NVhKVFByRko5ME1hcGM0Q21GajRtVC04OExYZWxxZTZ3WU5fM3l0ZW9RSkVoNV9IX0MxdS0zc28xLV9BcHVMQnJ4aHQ0c3l0YW9QSVN4aEVrMWZKUmNIVWswZTVPSjJKbmRDLVZQZnZKb21lV2M?oc=5",
-   "date": "Fri, 04 Dec 2026 18:20:00 GMT",
-   "vu_le": "2026-12-04T18:30:36.052574+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcmRnaGl3X0RuTXNuR01oOG5yMG52MzFWLW44NVF2OV9tbVp1XzRraGhfOHJyeENIRFlDeHAwRHRDd1EwR0pvd0VTRVZKSWQ1bGQ4T3J5TW1kaURrYkh2R1gxX09ZdHgyNk01YjdLS2tvbUs2SnA3VWhxZDRxRk5lak1rc0hqWVhoWUZaNlZNcFg4Vy1TMnJnTm5IdUplTmpjTjJfazYyWGpkNWZQeVJQX2dTOTA4ZW9YZUNQZHVQakV6ZU1vMjRFb1p3UTNGd1p5TkpORE1lbHc4a2h5TV8wMtIB4AFBVV95cUxOcmRnaGl3X0RuTXNuR01oOG5yMG52MzFWLW44NVF2OV9tbVp1XzRraGhfOHJyeENIRFlDeHAwRHRDd1EwR0pvd0VTRVZKSWQ1bGQ4T3J5TW1kaURrYkh2R1gxX09ZdHgyNk01YjdLS2tvbUs2SnA3VWhxZDRxRk5lak1rc0hqWVhoWUZaNlZNcFg4Vy1TMnJnTm5IdUplTmpjTjJfazYyWGpkNWZQeVJQX2dTOTA4ZW9YZUNQZHVQakV6ZU1vMjRFb1p3UTNGd1p5TkpORE1lbHc4a2h5TV8wMg?oc=5",
-   "date": "Fri, 04 Dec 2026 17:05:09 GMT",
-   "vu_le": "2026-12-04T18:30:36.052574+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ACCOR Cours Action AC, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8wVk5OU0ZmbDV1UE5xb0s3RmVHdFdmOGpjSmJuTXJnZVkzYTV5WjBtYklKY0dwSV9VSmV4aEZsNGp1eFlTc1dYOEtmU3VFNGxV?oc=5",
-   "date": "Fri, 04 Dec 2026 17:18:33 GMT",
-   "vu_le": "2026-12-04T18:30:36.052574+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les créations d'emplois US chutent de 6 000 en novembre : quel impact pour la Fed ? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kUkMzTFM0NGVydktzZzJBWk9PZ3dVRjhQVnhNSWVBWXlmT2luWnZNQlM4Vld0OTdNNnEwYloyMDJZZWtqcXJjZVUzUk5YbXZwWjJ4aHRFdk0tQXk4RXkzX1hmVGZKUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 14:31:08 GMT",
-   "vu_le": "2026-12-04T18:30:36.052574+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTlBDSncwVmd0QVh1Z1h5eFBFNmF4TG5GajdjdVY3VzBxUDBEdUFYNjFGSkx5YklMSUN1NEMxaUZub1dGejVMY0duMmUyQlBSaE1tRWd3dnRSR3hpcVZqcE0wTXlqcTRfOFNKdkZQREVZamFjc3VKTndSMVFuQ0VRZG45V1RWZXUyUFYtZ1dGVmhLeDdlV2p5b2pudXYycHhMR0Q4SEtiV2MwWHBmYk14TTd6WXNrbnFtMXRYQm5IX2oyV0JLLTU0cVFScWlCYm9mVVg0SmhNVUltVVFVT0NGalBhcE9DLTdvSnY0Y09n?oc=5",
-   "date": "Fri, 04 Dec 2026 18:22:01 GMT",
-   "vu_le": "2026-12-04T18:30:36.052574+00:00"
   }
  ],
  "erreurs": []
