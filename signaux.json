@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T04:40:35.132612+00:00",
+ "mis_a_jour": "2026-12-05T04:50:35.889693+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41209.97,
+   "prix": 41009.67,
    "devise": "EUR",
-   "jour_pct": -1.62,
-   "mois_pct": -42.47,
-   "volume": 222.28074286,
-   "volume_relatif": 0.55,
+   "jour_pct": -2.09,
+   "mois_pct": -42.75,
+   "volume": 225.81740562,
+   "volume_relatif": 0.56,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMjZNNC1zWXlZdjg0eFNwUG5mNnZKVm1yV1hvNWRwZDk0aWNiaGF3cUVkbEVCbmNzRHFCU0djWWhMRlBQbmtBanVSSVVtTUhoTlN4Q012c2VuV01JWTc3WWoxM3ZDQ2xaOTRiYUVHRVRLWGFfbGNPeGZuOWtsWTZ6LWNMX0hyZGp1T0d5anNCeUJiMWY3WHRz?oc=5",
+   "date": "Fri, 04 Dec 2026 20:45:00 GMT",
+   "vu_le": "2026-12-05T04:50:35.889693+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Microcap Stocks: The New Hunting Ground for Alpha in India? - Univest",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmc1LU1yTU5FS3B5MXB1NzRWSkV3MEJ3ay1hQ0oyTUNFUDBpMGc3dmVsbVpqbzNJYlhxbkNHYnpIQ0RaazA3b0dOa1lzUDBkVlI0NmxKRUljZC0xeThBUURfaVJnOHRLNUczdk84WV9CVzYxcHd4SFdDa1NTYmdOcm02MGlJRGI0QTFESnQ1bjVYTklBb1RURWhn?oc=5",
+   "date": "Fri, 04 Dec 2026 06:13:00 GMT",
+   "vu_le": "2026-12-05T04:50:35.889693+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "China warns against tech ‘iron curtain’ of export controls - Hong Kong Free Press HKFP",
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTlPS0JLcnNOVnVHSVpSTHlWLXlDYmNxV180VGxXcDZYbDNQSzd5SWw0MFRWNzJDWG1jRlJjRWI3bjAteG5fOEY3SnNDaDJFLVJzeXZSaVFGd2FhMHhKNHNvX1MycFRUTWkySzRCaWlxUEUtVEhvSkZ2c3BnSDliRm1VZ2pQWVVEMWVpNTFTU3hDR2FEQWc?oc=5",
@@ -6453,20 +6467,6 @@
    "titre": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
    "date": "Fri, 04 Dec 2026 07:44:34 GMT",
-   "vu_le": "2026-12-04T14:40:37.548487+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Cellcom acquires Apple importer iCon Group for ILS 500 mln - Telecompaper",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOVFKc3RDMjhINjhmTWF1dUplRFZNdVIxRkItNFBHMjI1bW1OU2VkaUVxeUR0cDBFbENDTi03STZjOXpmVkVqQ2FMZW5ZQzNJNnBYRWZfV2JjMFl4UHVNODNFOWp4MDFBQmROVE1zLUlFRzdLaHJkMDJzTVJhRlp0MkFYaXNuaGUtYjljRWN4cTQyd3ZITjE0aVQ3QXc4TEpfb3Vj?oc=5",
-   "date": "Fri, 04 Dec 2026 14:26:15 GMT",
-   "vu_le": "2026-12-04T14:40:37.548487+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Best Pharma Stocks in India 2026: Top 5 Ranked on Q2 FY27 Results - Univest",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zNmFhYjZuLTQ2T0hjODJOZms3Q1dMSnZpUmNyWnkwTl9KRzdfSHZtenB3THJuak0wSGoyNG9zcHJmeHdpbFJVMlRsdkhsWGRpOTQ2dlhRdHJiTWd4cjA4Umo0blU?oc=5",
-   "date": "Fri, 04 Dec 2026 10:45:00 GMT",
    "vu_le": "2026-12-04T14:40:37.548487+00:00"
   }
  ],
