@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T06:40:39.838033+00:00",
+ "mis_a_jour": "2026-12-05T06:50:35.437701+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41217.98,
+   "prix": 41470.83,
    "devise": "EUR",
-   "jour_pct": -1.6,
-   "mois_pct": -42.46,
-   "volume": 330.55378886,
-   "volume_relatif": 0.82,
+   "jour_pct": -0.99,
+   "mois_pct": -42.11,
+   "volume": 356.78217993,
+   "volume_relatif": 0.89,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZ2NGR1pDTW94MjdrcTZ6dG9CbGVNLTBrOTM1Q1dGLVZnQUs0cWRTOUp0VFJfTHZycjF6M2VXZnRBVFJQajl6N3VhN3NIekJUbC1YMWxLLXN2ZXlsVU0tYjV3anlaQW1BQjRDaUFaYmNMT09TWHhWZHhLemhTUTg3Rkw4TWtoWDF4QmJiSC1HUmNoZXlzQXFoNnVxVUh1bEFMWUI3ZW96ejYxYWR0X05CbzcwN1BHalZKRjREU3FOdE1EU3dQQXR4MEZ0Tk5PSEd1TV9qVGdIUlJDYUJuNUVlSkhqZmJ4UEZYUXp2alBWQTfSAfYBQVVfeXFMT2tLS3N1UnpuQVdWUjJTdFEzWE1jdW1lQXBMbjI0XzI4eS1qeHN0ZHJiRmdDSFhTemJ1Y01samdPa0xiU1JMdHg3UUlYSEFuRl8yeDNMVVlqOFJhVkI2Uy1YYUZ5STB4SjZ5RHhHcWJRWlpEM19jX3JyYnlFS1FvdWpUVmM1c200NkJtS2RMLVhjQ0s0WFA3dXZVNk1qbDNVQnMxQVZ5QkdRZ1ZmeVl6bl91dDVqa1d0V0E1d253UW56dWZucHkwOHdjTkZQalBkaE4yell1RHFwZVFocm5OZjBlUFFsZkhGLTAwUC1qUmEyeEJpMERB?oc=5",
+   "date": "Sat, 05 Dec 2026 03:43:11 GMT",
+   "vu_le": "2026-12-05T06:50:35.437701+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Snowflake (SNOW) Deepens Its AI Cloud Reach - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWdkcVlyd1YwYUZHR1RaVzA5QXRZZExuQkdGWmRCckFCdE9xay16LXg3cDlsUFFuQ0lYR19CY200ZWVVd2QzdDFyUV8tQ3hGb3dLOUMxcFViN0ZyV1Y0ZFV6QXB1aklTQ3IyaDRZT2lXb2lTUU1FdGdNek1SUXpXMlU2SzBRUmFoMjFwMWY0WHk5bi1HRFhNTWpyd09JNDVDOW1qcU5fdG13SHBiZnJOWNIBsAFBVV95cUxQOWdkcVlyd1YwYUZHR1RaVzA5QXRZZExuQkdGWmRCckFCdE9xay16LXg3cDlsUFFuQ0lYR19CY200ZWVVd2QzdDFyUV8tQ3hGb3dLOUMxcFViN0ZyV1Y0ZFV6QXB1aklTQ3IyaDRZT2lXb2lTUU1FdGdNek1SUXpXMlU2SzBRUmFoMjFwMWY0WHk5bi1HRFhNTWpyd09JNDVDOW1qcU5fdG13SHBiZnJOWA?oc=5",
+   "date": "Sat, 05 Dec 2026 05:13:37 GMT",
+   "vu_le": "2026-12-05T06:50:35.437701+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Oracle's five-year CDS widens to new peak, bond yield hits record high - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeHBUVG94dHpGXzE3ck82RjE5SzZtWG9QLVI0X09pb3VUb0Y2c0Vwb0dHRE5ITkdCRjl6Z0Y5dW9oZ3pUV21vNm5jbFJiaXlpRXJWb2VRY21BYlU2ejdKZFhqLWdGWTVHUXNCTERNYTNNQlhvVl9DaXIyMmZlRlVRa1FTVENBd3RVT1hTblB1SXNtUzY4VnZUZEJLeFo1eUxBTWEtUm9sczRKbWtpUGk3TmZYVEl0OHgyeXhpTjJzWUJvUWhNSzdEZm9aZ0lYVWg0Vm5qeUlxZXNoMTE4dmfSAeMBQVVfeXFMTU5RTmtBZzhVbXBwd3JrOHlaRWhMYTBMYkFXRVEzdnNQMTBnaDZnUjFuenVuV0tvRFlrVWF0M2poOW5LSkJjQkFweWFhWG4xOUd1Qm03VTJqUXp0Y1FUTUI3QmdqQTJuSTY0ZnA5cDRvaUlURndPYlZlQURQMzdPVFVOZTM5NWhCbk1odnJFN280OVpQbUtHbURLYy1GcG4wejFZaTJaaF9FaktCYWdRVmtjX2VCRU16RDZuMU1BOVJQZDJQRTFBOEsxMGlsenptM1p3c2ZsS2JIT2hKTGx6SE1BV0E?oc=5",
@@ -6453,20 +6467,6 @@
    "titre": "Does Red Violet (RDVT) Have the Potential to Rally 33.76% as Wall Street Analysts Expect? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGZKX2YzaGoxbXR4Y2Y4YjVwRTUydzVDOUo1WkpTOWMwci1BMHBMa2c0S3p0TzB1NGtSYWxpNk5iSnNiMkYzZEJkTWN1cTFYeWVHdXJQQWZGNUZLcEpRZ3ZxWnVjSURqeFc0SDhNX2RmaE13eTNNY2o1aTJBRVB3MVFSdlpDUThDNm13V1lMRDRIakcyWHBMd2Zsbw?oc=5",
    "date": "Fri, 04 Dec 2026 13:55:04 GMT",
-   "vu_le": "2026-12-04T15:40:35.907209+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC40 : Paris résiste aux doutes sur l'IA avant l'emploi américain - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdU00bzBSMVV0TmZJX3ZpSVQ2eHZ5OEZJRWhjQWp0bTI3RzRrR3E0OGtuZ2dRS29fbWZkR3k4dDdteU1UczRZRV9OUFplQktQTm1jZUxNajUxSTdaYU1CUzdsZnRuTmVFQXc3WFhZVklZaElXcWdfZ2JjeFhoNFdvLUE2bWo1QTE1QWVaVllSd2tCdlp0WVR3aHRCZkZsbjV5UXNVSk1fcW0ydEp1YVZRSVZUUjFxTmVB?oc=5",
-   "date": "Fri, 04 Dec 2026 09:11:00 GMT",
-   "vu_le": "2026-12-04T15:40:35.907209+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Shares Track Regional Risk Appetite as Technology and Property Concerns Persist - kalkine.ca",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGktM19RbWl3NUhHTVdTMXFwbkdKNmJ6S2c2V2hLNVBhN3EzZmRXM3gtY1Z3R043VnN5cEtFY1dqTFBEZl81QTJVYmU4NnJyZGx3ck9ONy1vMkpDeERxU0ZXZUIwVDA4NThRYzhfb2dEVEUtNmJGam1OMXNub09yVzN5SWVFZkdFVUVobi1fMWZXLWcxUmJBM1o1bjViUl93RzByaDVfZWVmcHFkbDJkZHFJV2NPRmRTajExTnhoMkpLUlk5?oc=5",
-   "date": "Fri, 04 Dec 2026 15:29:00 GMT",
    "vu_le": "2026-12-04T15:40:35.907209+00:00"
   }
  ],

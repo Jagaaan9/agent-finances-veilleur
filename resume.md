@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41217.98 EUR, jour -1.6 %, mois -42.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41470.83 EUR, jour -0.99 %, mois -42.11 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - The Economic Times
+- [Résultats d'entreprises] Snowflake (SNOW) Deepens Its AI Cloud Reach - Simply Wall St
 - [Chine et Asie] Oracle's five-year CDS widens to new peak, bond yield hits record high - The Economic Times
 - [Petites valeurs en croissance] FIRST MANHATTAN CO. LLC. Adds Bridger Aerospace Group Holdings Inc (BAER) -- Shares Look 86% Undervalued on GF Value - GuruFocus
 - [Crypto] Crypto Market Crash Continues as OpenAI Denies Quantum Breakthrough Rumors - Coinpedia
@@ -459,5 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Ouster (OUST) On Exyn Nexys Win Looks Undervalued Or Already Priced In - Simply Wall St
 - [Défense, énergie, matières premières] Defensive Stocks Caught in Market Rout as Focus Turns to Earnings, Shareholder Returns - bloomingbit
 - [Crypto] XRP price at Dec 4, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters
-- [Marchés mondiaux] Europe's Santa Claus rally gets a head start on Wall Street - marketscreener.com
