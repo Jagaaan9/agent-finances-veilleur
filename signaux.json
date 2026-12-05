@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T23:40:34.508499+00:00",
+ "mis_a_jour": "2026-12-05T23:50:35.275007+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39629.76,
+   "prix": 39681.63,
    "devise": "EUR",
-   "jour_pct": -5.39,
-   "mois_pct": -44.68,
-   "volume": 1840.76718932,
+   "jour_pct": -5.27,
+   "mois_pct": -44.61,
+   "volume": 1841.80466104,
    "volume_relatif": 4.58,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le créateur de ChatGPT tente d’accélérer les rentrées d’argent avant son entrée en Bourse - Ouragan.cd",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMFdLNkpicmU3ZHEtYzNxQlVuYnZZTFdPSTI2QTNwYTVHY3FuRHNudUZNQmt5ZFZKdlprWVpqbmlYbUMtWVlPUzN5dzF2RE04cnJSQnVfc1NNLUdEb2hKSS1Ic2M0b2NJMnZaS1NjM0dTV0JPeENua3FfRlNNQ1VQYkYtZWl0d2pCYVpZQlZXT3V6LUZ0R2hHR0J4aVBvUjA4M053bU9FZ2tKMks2Y1gwdzNzMXQ?oc=5",
+   "date": "Sat, 05 Dec 2026 14:09:00 GMT",
+   "vu_le": "2026-12-05T23:50:35.275007+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFVWZGl3OXZtZnc3UGM2c0FwbHFLRWRCWEhVeHhoOEZTNkEzSjd0aFhhT3VuaGhCX0ZXTlZDbTFxTmg4cEJwd29fMlhfZHR2a2FYREs4Mi0wZVJ1TnQteFNJMjZ1OEJ0aTh0T05uME5ETWZQRWlKN0dTR2ZWcVM0TkZESV9RTWFva2xJUmJMQjg?oc=5",
+   "date": "Sat, 05 Dec 2026 23:15:02 GMT",
+   "vu_le": "2026-12-05T23:50:35.275007+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "The Elmet Group Co. (ELMT) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQZFVhZUY2SHIzOEdvVEhON2E1d1dFNlB1V05GU3pHT2E3eGVtcjVEamMxOHVURVphZklkZmhuazNadjBjNHhaNGh2cW9nSm84d1E?oc=5",
+   "date": "Sat, 05 Dec 2026 12:50:49 GMT",
+   "vu_le": "2026-12-05T23:50:35.275007+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHNsMjV4RG16Q1NIc1ItRjVNSGdqMUp3aFhFVk9QV2UwZWZFNjNBdUpLR2IyQjVuZXVPMUtBejd4TXhYZ2tidkNiWFJKMlpRSE9MaGNLanR2Rkh6aS15NDQ2dXRxVXpYaS1URUVWX2dTQzFVVXM2enZnUHpXeWU2cTZBM2Znc2pDbG9vWk9XOA?oc=5",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wZXVkQnNZdHBJQ1VBLVM2M2V3czJBLTR6dl9wNmYwd0N5N203TTMxdm0xSzBUcmdWRmg3bUdLVlVGNGxFT1NmRUFhQy1TQmxkUjdLUmJzUjJzaGZwS2kzU09hcVpzYjRiNHhHSHJLcW1SZmUzbzU1Q3dCMkZGTms?oc=5",
    "date": "Fri, 04 Dec 2026 17:52:47 GMT",
    "vu_le": "2026-12-05T14:20:35.786819+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Analysis: Wall Street Sees 20% Upside, but Can Claude Justify the Premium? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUGhISUVSaFJScHIydW1BaHFPUTlJanFwMTVzY0phcXdhTTdLRE0wNGFsendOb1o5QWExOExUNkZ2TGF0MkJZOFZGUHUwYmNndmFNUjJuSTZWaXBldF81TkhGY0QyRms2WEo0cnpjdHBoWG1vekd5cVJYejBLdFMxdk5QSm1KMldjUHRDNHhhUE1mNWdUVUNqS21zaF9nUjRjVWszbGtTMnRQWndpRDdPWlY0Y1hLazZ2TDlsd0RMQ2h0Q0FpREl2MmNRRjIxcl9vTzNteWR5VHpxZC1tQ09ENmJkeGlLT0VTQmp5Mm5iZjFSaE1KUElfdXZNUUNGNExyZGc?oc=5",
-   "date": "Fri, 04 Dec 2026 20:21:25 GMT",
-   "vu_le": "2026-12-05T14:10:35.157500+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks Stumble as OpenAI Revenue Concerns Deepen AI Selloff Ahead of US Jobs Data - Tekedia",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWER5eW1kZlI3RlE0QlhLdW9uZjZJRW1ERXNoUVdFYzFDaWxWWW5NRFdPeUItMmVjSWRRZHAyWVBiM19oTV9hdHI3MnE1cVo5MWZiMjA2cTRzNXc4LXF6SGt5M0JRWVEzOUhEQjB0Vkdyc3JEd2M5RWhDYXBfbG9WbFpBWDU1WHItVlJkcTh1bHpyeEhpaWptTXhqQmh3Z2RLaXY3ZjkwX1pZQQ?oc=5",
-   "date": "Sat, 05 Dec 2026 08:58:42 GMT",
-   "vu_le": "2026-12-05T14:10:35.157500+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Will a Tesla Merger Eclipse SpaceX's Share Unlock? - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmtDRGlCd3RuRV9DQ0EzSzZJU1o5bmd0MkZ1a1NzMWQ5OV9NbzdiMmF4STUybi15X3M0VkpOWmpCU1BTR1A1dVZ4VmFuX1JYaXAza25GSVNLRENzVEo5ZTB0OTloTzJrT0dCQUgyRzJteGJiRGh3U2ZMUWYtUVY4WFZOajA4TTVyUlY1Ykp3?oc=5",
-   "date": "Fri, 04 Dec 2026 18:18:38 GMT",
-   "vu_le": "2026-12-05T14:10:35.157500+00:00"
   }
  ],
  "erreurs": []

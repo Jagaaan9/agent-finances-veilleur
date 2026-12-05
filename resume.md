@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39629.76 EUR, jour -5.39 %, mois -44.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39681.63 EUR, jour -5.27 %, mois -44.61 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Le créateur de ChatGPT tente d’accélérer les rentrées d’argent avant son entrée en Bourse - Ouragan.cd
+- [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - Yahoo Finance
+- [Défense, énergie, matières premières] The Elmet Group Co. (ELMT) stock price, news, quote and history - Yahoo Finance UK
 - [Chine et Asie] 3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน - Yahoo Finance
 - [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - Nasdaq
 - [Défense, énergie, matières premières] Supply Deal Win Raises The Case For Redwire Stock In Defense Drones - Yahoo Finance
@@ -458,6 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Vietnam bets on Hong Kong dealmakers, Chinese engineers to power its tech leap - Startupbusiness.it
 - [Pays émergents] The 1-Minute Market Report December 5, 2026 (NYSEARCA:VOO) - Seeking Alpha
 - [Défense, énergie, matières premières] Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending - Yahoo Finance
-- [Défense, énergie, matières premières] Draganfly Inc (3U8.HA) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Bourse de Paris et Europe] Nikkei 225 : Composition, Horaires et Comment Investir en 2027 - EduBourse
-- [Rachats et fusions] Will a Tesla Merger Eclipse SpaceX's Share Unlock? - NewsBreak: Local News & Alerts
