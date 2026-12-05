@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T20:40:35.249760+00:00",
+ "mis_a_jour": "2026-12-05T20:50:34.817450+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40121.3,
+   "prix": 40055.01,
    "devise": "EUR",
-   "jour_pct": -4.22,
-   "mois_pct": -43.99,
-   "volume": 1751.29566464,
-   "volume_relatif": 4.36,
+   "jour_pct": -4.37,
+   "mois_pct": -44.09,
+   "volume": 1757.20934202,
+   "volume_relatif": 4.37,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "OpenAI and Anthropic Cryptography Flaws Spur 2027 Shift - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbDU2cmN5SHJNNTRnZFpfTUNhajgzdG5XaEZjXzZoODVvX09nMHVqbkdIbkhBdjlmcHgxaTFCaHFtY0xuMThIbjdrUVdReWdhcXhRdlB5bmpjMllKa0RBQnZGX0NsVWNPbHVTOGpKZVFlRzlNaWRBc0s2N1E0OFh4ZC1oNFNUWVNjTWFBNDI3cjZ5aDlFR2NIdnNjekNnVWVRTUNHVGlWOS1sRHEzZkc0ckx3TFlaVkdsSFViWjZNLXV1QWM?oc=5",
+   "date": "Sat, 05 Dec 2026 19:52:30 GMT",
+   "vu_le": "2026-12-05T20:50:34.817450+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTXhEbXZRNGVyVVdDaHdHQXgyT2RRUGZvLXlxRFRpemZFS0s1RDNyNnVIa1lEUkJxZTdoVjh0YzJjbkdlOE9iOEVRRGJVbC11WkVrNERyTjNLRWdCcFBYUXQtdm9UTlNSdmJvckt1U09zMVhnNUdsamdVWndZOGpBcW45NXVDX201X04tc0RhMUtOVGczbDI2eFNLVGRvektfT3h0bVJuaVZzS2hVQ3NKZG1tSHI3bFBZVmdOYWR6TGlOYmg4WkJKNU9ldm5RY2Rrd0N0cHo4U0JBOXFiRXNlMURIZzFvVEFY?oc=5",
+   "date": "Fri, 04 Dec 2026 20:54:53 GMT",
+   "vu_le": "2026-12-05T20:50:34.817450+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Futurum’s Daniel Newman Says He’s a Buyer of Anthropic ‘Sub 40,’ Warns It’s Not a ‘$2 Trillion Company’ - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTzUtbWtBZERoWUZfUFJuSW1pS2FTb2podDBDWTBycWFqNWFobVZwQ3c5Y3Z1YkN4UDVLcjhiSEtkRHpJVFBFRnhMZHFWaFo0eEpZb0YxOF92bDhyOEs2bTM0MjBPSFFYMVVaUFU5c2Y4WC1wWGlGZnh3Q0psUDZpZ25CaXh5YkljRkw0bW5fS1FEWXBRNUV3R0tYamJuZw?oc=5",
+   "date": "Sat, 05 Dec 2026 03:30:00 GMT",
+   "vu_le": "2026-12-05T20:50:34.817450+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Bitcoin, Saylor dit que l'alerte quantique ressemble à une pub pour Anthropic - Pasquale Pillitteri",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORi1oT2FyS25rWk9JWHRvdGhob2wyU0ltTHV4MUltVm5JbGhfd0U0SjNRRm0xdUhKOFZiQ0plUHBpSHYteTR2dDRLRm1RaTF5RXJZcHp0UlhYNkU5THJfT0U2S01PX1I2OFM3Ml93Q0tQeVJYSDBFN3VoVk50bzVtV3dzMndBbHNTY0ZscjdYNGhta1U?oc=5",
+   "date": "Sat, 05 Dec 2026 11:39:21 GMT",
+   "vu_le": "2026-12-05T20:50:34.817450+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI prépare sa cotation, avec 2027 en ligne de mire - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZnYzTnNPZEVfRWhzZm9JRlNPd0hSTVlQdDlrMk1vc01TN3NCaDlBeUdJYlU2VnVPbUZ0bmRxeWttd3pNVm1NTmdQdVV1aVl5OUpnRFpyZFEzaE5xNUM1SUJybmluWTJPbHBadGF1ck5QTDh3Qk42NzQ1Slc0MnJxWmpyYmlONFlrTExUQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 18:11:28 GMT",
+   "vu_le": "2026-12-05T20:50:34.817450+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "S&P 500 - Les actions à suivre vendredi: SpaceX, Adobe, RocketLab, Coreweave, Ne - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0MzMmo4cGx3cDVzX014VXlxdTkxMTdhS19VYlk3cTk0TXZUVUxxckZaYU1GYllUNDMwSUs4T3VicGt3REQtUTVoOFBhTmNUNUJaOW1nQzJRWnB0M3lFVEN5c1N2SGVoZzh4dTdFcllWVm4yU3JmNUozY2NabE1IVVFpVXJUNWt1N1IweXR3NlloMHVOQmg2NGVRVi1heVQ3QS1iaXVKbDlLTC03ajNrSVFCVFo?oc=5",
+   "date": "Sat, 05 Dec 2026 17:49:06 GMT",
+   "vu_le": "2026-12-05T20:50:34.817450+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Coup de froid sur l'économie américaine : destruction d'emplois inattendue, les taux obligataires US reculent - FranceTransactions.com",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOalB2YTU4YVFrU3Y3UDRMV2Fla1ZSNDI0UjlnVGF2S0xKYnZXYndfT1pnNU4ta011ODZwV1Zab29VN2pIeGZhYWtKMHVjNlhldG1XOTRxRlpMbG1hMUJwV2k0SWJqSTRpWFNvQmV5OElzaG5tUjhDanN2Z0pyUzI0RTNDMXM3REw0RW9TLU03dVRueFRaSHctOWRZaTdRWF82aU9IMg?oc=5",
+   "date": "Sat, 05 Dec 2026 07:05:18 GMT",
+   "vu_le": "2026-12-05T20:50:34.817450+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Drone Defense Stocks To Watch In December 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbEtIMGhrUmVpTnB0ajYxeUUtdmszX2JKd3plemYxZkExaDFaNThJSkJuV2trVXVUSzVMUUY1MmJnUi1LSHRCVnJUOFhpS0lneWhnX0Z1OGxQaUprYkFEcGl4VTYyM2dXUEFxNFFyWTFBa19OdU5mMGNUc1ZuSEMzWWNKVTVZSXNHSEN3TnhqZU0yNDFfTnY4OQ?oc=5",
+   "date": "Sat, 05 Dec 2026 18:10:35 GMT",
+   "vu_le": "2026-12-05T20:50:34.817450+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries - FOREX.com",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
    "date": "Sat, 05 Dec 2026 08:00:16 GMT",
    "vu_le": "2026-12-05T09:40:35.894828+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris hésite, le secteur tech emporté - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTc1eGl5V0EzTVlkeFVWM2xtU1BIQmgwbm8yNUM2M3ptMzlMYlZnUlk3U3Jmek9wdWpySFNSVHVEcWxELWE3MmJPVmhNekFodlhPNDh5UlJLZl9maVd6NnVYVFRFSzMtN2c5ZDNtUW16RTVTRUloYnhNTW1yd1RQeTFJM3BiS19wd0lQT1N0MUdJa2Q5WkNYZy13dm41cnVjN2h6ekR3Z0xqOERscWdV?oc=5",
-   "date": "Fri, 04 Dec 2026 09:37:18 GMT",
-   "vu_le": "2026-12-05T09:30:37.948225+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Stock Futures Under Pressure From AI Stocks, Jobs Report - Schaeffer's Investment Research",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLVBJU1EweWY3SGJqOHh1QnFibGZrWGtnV2tRanNTTW8zVXFCQkV3b255TG82SkhoVlVRZVROLW9pZzJDQ0tpVUJzQU5xbURHLWx5ZjBMeFRDRkotMk5KS25QeWNSZHNRbkZNaE9UZTRLV1h3OW5vemYxdmlFQXdueU0wOXhZVDRscTNTdGdfRHJwbHNpSWdVTWZ0VGpEQ3JLdjhZTlBPd1RLLWotb0luSGF0YTVTU0U?oc=5",
-   "date": "Fri, 04 Dec 2026 14:11:29 GMT",
-   "vu_le": "2026-12-05T09:30:37.948225+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Chile's FNE clears Hapag-Lloyd's US$4.2bn ZIM takeover without conditions - Container Management",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0xfcEZ0bmtQZWhEOXF1Yk85RFk3X3M0WVd3YThVcmd3MHRQb2p3MmVqQ2pZT21WX2lYRUVtN0E0NEIwQnlFSVRwdVl6OWpsRkZlR3pya18tLU1MYzZzNGpSUW9maXFXenhnTmNtZ3NzT05iLThCdWQ4VU40djBxVG1BMWF0d2dDZENGSDh1NWU5THJrUFFyVEtlQUQ4Y3E4bE1FRld3?oc=5",
-   "date": "Fri, 04 Dec 2026 21:04:06 GMT",
-   "vu_le": "2026-12-05T09:30:37.948225+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "TOYO (TOYO) Stock May Be Undervalued As Earnings Face Doubts - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRDRWTV85OUdQQkRQOW9qTUUxcHVOMm9yajJiaExqNHRubm1GSVFEajFNamJTMTJ6SzlRRXVBcXBwb01mQ21hY09RLUlZZGd6ZHJyQmZZTlNMMWczS0JHa1NkbXJ0VGlmd3E4S2kyRmhCcFN3YkF6cnFMTERBTzdvSVlYaHBtcjZXLW5kN003MGNYaWRYT0tFTzJGbXdUbGZyT0pNc0JvZm9PY3VVMVlNRVJ3Y2FkWGROcklIYjZaNG9odmMxbFHSAcsBQVVfeXFMTkZUMjNibnlzZVo4SElQRS13ekdCcHVYMm9kd3B2cWl0bmVNcmMya0stQ0tSOTZ5S25vMTdXRGh0cGcyTlZNY3NzTnNzLUxkN2dlbEpQWEpfSmFHNXRBS093NkN4RU1WeUtuSjNLLXYwV0F3TG8zb2FXUXlvcVV0NXVWTmlGUHVjcVZsemFONFp2UEZOY1BOWmRDZmU5SVUyUEJNc3NvLUkxMjZoWXRYMGhXamEyQUJ6THpqXzZDUEpuU1Z6VFM1MHcwbEk?oc=5",
-   "date": "Sat, 05 Dec 2026 09:10:32 GMT",
-   "vu_le": "2026-12-05T09:30:37.948225+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Will GARP Upgrade Change Luckin Coffee Stock Narrative - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZkpXYVkxTDJCX0NfUnZjUmlaalZFc3ZHczV1RDY2d0xRNDJncjNBUlk4SFBoLU5sblJPeW9NaFRLYmhvd0JoTzQ1ZzVWU2xobFMyX25aMDdQREdQQjBZNXAtUVBhZU9DS25BSEZFTC04OE9hSTJxblBIVEdYOXQ1aXQ2Qm83UjJWTGtuZ0llUkladXJfLS0tQnVPS29pVGlMaHd1dVRfcTVtZFQzN2psaExCMkVfWjhRWEZkZktFS1NMQkdZbTBxemQxamRaY03SAdQBQVVfeXFMTVNIcXNFTFVkZC0xZWx1T2xxOVd2WkdjbW1JYU9UckJMeUpucnlGa3gtbWV3aGk3X3VUVC05bG1qS1A4RzF1NWtXaTVhWTU1NHpvVm1aWGZlV3RyTHpKelRYa2U4dXM4YXB5cGFTcDhkcU1kRWhUMGREYTQ1ck00YjBlOEZkRGQ0SnZPU0tPcjhMNmw3OHNOc29MQ1NWMl9IZDR6VVQyeG5mMlZhZ1VZLV93UWhhSUVmaXp6cWc0SXFHVWU1X2thZkdiQ2NtZEdxUG1PQ3c?oc=5",
-   "date": "Sat, 05 Dec 2026 09:11:15 GMT",
-   "vu_le": "2026-12-05T09:30:37.948225+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Foresight Group Holdings (LSE:FSG) Stock May Be 43% Undervalued Despite Energy Storage Moves - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX0JLSEZ2UDB6MXN4REd2TjBIdk13X0Y5N2luMEh6d2FZUEt3aTNnNXV2R3pVTGRHRDV3RHZGcllTSFR0ZlpGaEhtY21TWjVDSmFWcXN4T0VIdmY4ZUUtLXEwU2ViVTlJOWw1Yi1jNFUzVkdiLW9ZWmRCOVZxMDNxbFp0UDJzMXA0Q2UyYmUzeG9RaWQ2U3VWdi1JdUpueGZSN0FYVWtJZGFOX0RWVmthWm5MeXN2Z3N1YXNPN0ZUR3JTUGNmVjdJRk53ZlFiTTlWSEhxRTlwY29xM1I3TWlSUDFwYnZNX2tJZzFVQ3dYTFDSAfYBQVVfeXFMT2R5REFpOUNyV3NTRGtOWU01ckdJZlRuRWc5RVBvUmN1amxOc25oUklidF9oTHBjNHk1aDZJWkJZUWN4Qi05aTR5NHkzQ2tkQV9SeXZ0SElHa1RLZ0xpMTVjWlNwUFNpWml5OGpPX1RtbWZhQW01SUt0SlI1SUNlcmE0dmNGSG5yYm9rdkhYZDRUY2dXMUYyTjh1TWItRUxRdnZfM2hkR0NPVHN5RDEwWmpvdG5fdTN6c3hfLVIwNmJ2Z09UU1pRMEU0THhoLWI3bk50Z1pjWnppdFhSWG9JTThZQkJ4RUw4Qmh2Wm12ekFidkhBMm5R?oc=5",
-   "date": "Sat, 05 Dec 2026 09:10:34 GMT",
-   "vu_le": "2026-12-05T09:30:37.948225+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "6 Midcap Stocks Leading India's Next-Gen Market Revolution - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPZ3Izb0NQbGhTR3EwSngzZnpFbFBXWHU5TmtXSnBNSVNONG1abTk1d2lERGdMcGxwemZYdGxVblVoLTNBVTFRbzQ0ZDZQYmpVSDhGWnByd2VpYTNjaDJ5Z2t6bEdwbzBZWUtVRDBOWHpkc3hnTkpCN3lVX1UxSEhHRHVMYkdzZUhrWGNsRVdDblBhU2pHSjBzUWxteTNjQzRSdHVqQXl0U2xYTFFUUlRZYldEdERIYXB3RmJtUVdXU3hlUlhTWjFDYlVabEZ5enJjMXJ5UkptUUszUnU5b2Mxb2NMb0c1QXYyemdobkpUZjRNZG9jamM4ZTFZRXJIRXRhRHJsUTFyOXpuZ1kwS1dxaVZPdG5XbTlMQTBSX0JYZEZ3bTI3aFhjZEdDTFZ0Qi1BVk9GeHd4bjVoeXRhQnJ4Yg?oc=5",
-   "date": "Sat, 05 Dec 2026 09:19:54 GMT",
-   "vu_le": "2026-12-05T09:30:37.948225+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2NBR0M3REUzeGxSSXRCZnpZSzZaS2xOejdud1pveTVKT3JISTFKdFBJWmp5b0hTemNBbHdCSmFyVjlDZmpFNGk3OUlJWEF4dndhQ3JjMzdvMFNUZnNFd0NYZHlJYXdGRlVLdC0zZ1c0M1RqQ0ZNcGRiNmVUcjVrNHJWV3k2a211TGJLcUo3T0dtdXlVTU9ueFkzQzJrQ004eVJQNUNEcDliU2hfb1E?oc=5",
-   "date": "Sat, 05 Dec 2026 07:25:00 GMT",
-   "vu_le": "2026-12-05T09:20:36.400577+00:00"
   }
  ],
  "erreurs": []
