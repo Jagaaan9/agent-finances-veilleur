@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39997.45 EUR, jour -4.51 %, mois -44.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40176.66 EUR, jour -4.08 %, mois -43.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,18 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Analysis: Wall Street Sees 20% Upside, but Can Claude Justify the Premium? - The Globe and Mail
+- [Anthropic] Anthropic Stock Price Rises 36% to Overtake Tesla, Can ANT Rally Sustain? - The Market Periodical
+- [Banques centrales et taux] L'emploi américain met un coup d'arrêt à la progression du dollar... - Fortuneo
+- [Banques centrales et taux] Le coup de pouce de Christine Lagarde à la France - Le Temps
+- [Chine et Asie] Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough - The Standard (HK)
+- [Intelligence artificielle] Nvidia CEO Faces Congress Over AI Chip Issues - GV Wire
+- [Rachats et fusions] Novartis buyout: Avidity Biosciences (NASDAQ: RNA) director’s equity cashed out - Stock Titan
+- [Rachats et fusions] Avidity Biosciences (RNA) HR chief cashes out equity in Novartis deal - Stock Titan
+- [Résultats d'entreprises] Cisco Beat Revenue at 18% Growth and $9.3B AI Orders — So Why Did the Stock Plunge 9% to $112? - TradingKey
+- [Pays émergents] The US prices South African assets, and nobody’s talking about it - weekendargus.co.za
+- [Crypto] SOL price on Dec 5, 2026 at 1pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 5, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] OpenAI face à la pression financière : 45 milliards de dollars de trésorerie attendus en 2026, Anthropic prend de l’avance - Hespress Français - Actualités du Maroc
 - [Marchés mondiaux] Real estate stocks gain in November despite sharp selloff in broader markets (XLRE:NYSEARCA) - Seeking Alpha
 - [Chine et Asie] Exclusive | Hong Kong yacht economy draws overseas, mainland Chinese builders - South China Morning Post
@@ -449,15 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News
 - [Crypto] SOL price on Dec 5, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Crypto] Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - FOREX.com
-- [Crypto] XRP price at Dec 5, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic IPO gave $1B income tax boost to California - Accounting Today
-- [Bourse de Paris et Europe] La Bourse de Paris montre sa résilience - Les Echos
-- [Chine et Asie] Show your passport: EU battery rules add costs and new China tensions - South China Morning Post
-- [Chine et Asie] Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Yahoo News Singapore
-- [Intelligence artificielle] Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager. - MarketWatch
-- [Défense, énergie, matières premières] European stocks slip on tech losses but head for weekly gains - وكالة سبأ
-- [Résultats d'entreprises] Earnings week recap: guidance drives reactions as beats alone fall short - Investing.com Canada
-- [Pays émergents] India Leads OECD Growth Outlook as Buffers Thin and AI Risk Looms - Briefs Finance
-- [Pays émergents] EM Currencies Recover After Soft US Jobs - Briefs Finance
-- [Défense, énergie, matières premières] 3 Consumer Staples Stocks For Defensive Investors After The Jobs Shock - Simply Wall St
-- [Crypto] Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover - Bloomberg
