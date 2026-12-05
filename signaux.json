@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T19:40:36.454157+00:00",
+ "mis_a_jour": "2026-12-05T19:50:36.213938+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39949.76,
+   "prix": 39730.65,
    "devise": "EUR",
-   "jour_pct": -4.62,
-   "mois_pct": -44.23,
-   "volume": 1726.91714468,
-   "volume_relatif": 4.3,
+   "jour_pct": -5.15,
+   "mois_pct": -44.54,
+   "volume": 1734.54964016,
+   "volume_relatif": 4.31,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Nikkei 225 : Composition, Horaires et Comment Investir en 2027 - EduBourse",
+   "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xNEFpc3RNcG1LV1ZXZVNsOVRKMHhtX1lCVC1WcE9td3IxaExhWGhPY0xQak5yRGViZEVEb21ycVZDOGpoVGlhcQ?oc=5",
+   "date": "Sat, 05 Dec 2026 08:26:46 GMT",
+   "vu_le": "2026-12-05T19:50:36.213938+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Will a Tesla Merger Eclipse SpaceX's Share Unlock? - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOVRkb2g3TTlpMFhUWmxlam1LSTdlOE8zOGpxNGlNSVplUXNEM3A3QWNKdzFBVmlJemp6MF9tSUVuc05iTzJsZnhmNDlpbmRMSVpJSjBlZGN1LXpxRjVGYURzNXgxVFg4Z0h2SEJqeGpUUWZTSUc5Q3RnWm8waTNXdDhZSU0zX2xYNWprS1ZXNUg5VUFoZno0LXF5M0JEX1ROdllhbnhiV1dNbDRqcnhj?oc=5",
+   "date": "Fri, 04 Dec 2026 22:54:05 GMT",
+   "vu_le": "2026-12-05T19:50:36.213938+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Curaleaf Extends Hostile Takeover Bid for Aurora Cannabis Into 2027 Despite Competing Organigram Deal - The Marijuana Herald",
@@ -6453,20 +6467,6 @@
    "titre": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Yahoo",
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0plQmZjQ2o1b0hzNWJwX2dsZlhjeUNlSS12Z01LSmp2TGxOak5sUmxBY19ZSHM1eEtHczlPZGRZQUtLbG9JZUkxODR4Wk15ck9YWEt2M21veGt2M3J4Wms4UmI1amVfWnlmZXFNRFJ1TFZ5RGRLZnA3MDg0dXVhcGZ1UkozdUg2U1JzaERhck4wTnM?oc=5",
    "date": "Sat, 05 Dec 2026 01:21:00 GMT",
-   "vu_le": "2026-12-05T08:00:37.214547+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs - The Straits Times",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTHNselBYM0RrZFdvNkg4Y0NVekQtLU0yT2ViUHlFdlVqeXI5M1NEamYwVmt0UVpGNzUxbnhranJvQkxoeE1QY29VZlVHWVIxdnNSMFdUblhrUkJwNHBMVWpueWN6VWFpaG9RR1FBczBSUUNvM3ZQVHFFaDdtd0VETHBZN1gwZHJKM2JwQ2tUSU8yQ3dXcVF1TTl6T1hldFFXWjljaUsxYlpIdDdsdVNOQ2pWUjl5ZExnRzVTYm4wMmRYTWd3UHNZU3FlOS1VOWlENWlmeDlLWG1HcWVGOU9UaWxncWlqbnF6Smc?oc=5",
-   "date": "Sat, 05 Dec 2026 06:45:00 GMT",
-   "vu_le": "2026-12-05T08:00:37.214547+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 5, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHFMU012cHhJdEcweW45OFdpQ0YyQ1kxMlNqV0EyWWt1dUV4WHlMc1BpVXIyZC1NdUIxbGNRcXVyY1ZFUWU3TlZOcUk2MVhvVGllcWxrU1hqekdtVGJPZWFBYkF6ZEMtN0lRWDZMRHpwMWs0NEgxQkI0UEFoUWRMcjkxdkdtSFZkOHNSdWpiU1dqOTBjc09tZVdhY2ZyeDVPTDlobW0ydVduMGZX?oc=5",
-   "date": "Sat, 05 Dec 2026 06:05:15 GMT",
    "vu_le": "2026-12-05T08:00:37.214547+00:00"
   }
  ],
