@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T08:30:35.478421+00:00",
+ "mis_a_jour": "2026-12-05T08:40:39.240189+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41698.2,
+   "prix": 41823.46,
    "devise": "EUR",
-   "jour_pct": -0.45,
-   "mois_pct": -41.79,
-   "volume": 586.84285926,
-   "volume_relatif": 1.46,
+   "jour_pct": -0.15,
+   "mois_pct": -41.62,
+   "volume": 597.56919117,
+   "volume_relatif": 1.49,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,41 @@
  "actualites": [
   {
    "sujet": "Bourse de Paris et Europe",
+   "titre": "THALES Cours Action HO, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpRFpKYkphLVVKSlV6Z1NNTUNMdXlwV0lwQ2NOUm93YXNaOTVRcWtmSDN5ZmE3cmVGcDdPeE54aG9KQUs1NFplU19ZZ2Qyc0VZ?oc=5",
+   "date": "Sat, 05 Dec 2026 07:23:05 GMT",
+   "vu_le": "2026-12-05T08:40:39.240189+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux d’intérêt : la BCE pourrait poursuivre son resserrement en 2027, selon Nagel - Leconomiste Maghrebin",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFFnNE1HLUwtMGY3allPNjQ1MTlBdWRlOG0zMHJ0SjV0dTBFMTFhZlQyaFFUZ1RIdk9sZVRDbHdtSjNiVnVTX3duN1BTdm1Fb1RFcGFvVWwzaEJBam5MWm5vZjdHQ1YtbU00Sm0yRjJOZTFhbmdaRGJWRExraWFYSjVVcklKYTRGbFRoVHJjWXdQMTRjeFBUWXkxem1MZ1pZUTFwSUI1YW5uUWVkWHh5ek56dW1XdXhnRUx5aEozMW5OeFZj?oc=5",
+   "date": "Sat, 05 Dec 2026 08:31:13 GMT",
+   "vu_le": "2026-12-05T08:40:39.240189+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Will Earnings Beat Change Crocs (CROX) Stock Narrative - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaVBIcGc1R3A0bkJTSWRYY1lpMElsdEtXNzhCYWRkMDFQZmM2VlVYdDNCOE9zQjBxWF9PMVp0SzhNMGRWVTVuLU0tWUJEd0JLZ01raUlXcjQyWFNkSWpheEJFaS15UGtnNl9FRWhBZG1Bal90SnQwWklvZUw1R0tJa25kU2R2SlN6S2p0eDU4QXNZa1JQYkxzcXRBVDJ4MkJKTVVlZVB0WklrdEZ0MkxfVWpJclk2Mm5WTFFBUDVILVZLVGM?oc=5",
+   "date": "Sat, 05 Dec 2026 08:13:05 GMT",
+   "vu_le": "2026-12-05T08:40:39.240189+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Digital Realty Trust (DLR) Stock Could Be 44% Undervalued After AI Data Center Growth News - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2lvdmtYU1hZc2xiZWxPbGtZbGsxZ2IzN1ZEYW1WV3ZRb0twSHl4YUVqYXExVkRzQUltTnR6UTFvOURxYWtER1hEY0t2UTE0YS1yM00yeXV5YV9DWl9fSHRiWlVybmFWS0NqUExTbHROcHpYU2xkQ0NVRnY4RGx4MTRSbENvMW5VT2htdlRsY1VSMTU2aG5yZHY3aw?oc=5",
+   "date": "Sat, 05 Dec 2026 07:16:00 GMT",
+   "vu_le": "2026-12-05T08:40:39.240189+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 5, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOEZBd28xelV2UnRPSjEydmRpdWNLZjhhUGZVMFRNdFlsUTJkTVFsM3psOFdMQ2QzaGx0ZlN1S3gwZ2hfYmpqRnhaUXdiWGUtaDFiTDZ4X0FMR0toeTZPQ3VWb0lZYm5mSWs4NDR2ZlFkZEpuZ3dCSXlVRm9JcF9NeTVrVHVYRFFwdkFaR2NsSF9XU2EzR3lienEzOFJWM0ZESjRvTTRPZ21tcG5rakIwWl93RQ?oc=5",
+   "date": "Sat, 05 Dec 2026 07:03:35 GMT",
+   "vu_le": "2026-12-05T08:40:39.240189+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
    "titre": "BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uYlMtclJJQjJfa19vbGVCdEZVYzk4akZZbjM0Snpocy1LUnRxWWJPUWdhRG45a0o2YnBuZWxTcHdJazQ2c0owMjFteVI5T0xENWc?oc=5",
    "date": "Sat, 05 Dec 2026 04:52:49 GMT",
@@ -6432,41 +6467,6 @@
    "titre": "Wall Street Analysts Believe Semtech (SMTC) Could Rally 71.95%: Here's is How to Trade - Yahoo! Finance Canada",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWgxekNlSFJuekNOejZFWGI5S2czU0JIeGthU0h4YTJHRjcwdElEUnMzQlNRanhQd3c0cjdKcEtVWnl1eWpIeFRBREpUMTZkLTJHZkgxVGVVRV94U0o0TEE1S192R3MybTVTX25DOG1RblBvYVdnY2E0aEtiNlRiQV85Z1VMS2xCUGdsN0xn?oc=5",
    "date": "Fri, 04 Dec 2026 13:55:04 GMT",
-   "vu_le": "2026-12-04T16:20:36.797717+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les économistes prévoient que la Fed relèvera ses taux d'intérêt à deux reprises supplémentaires au cours des prochains mois. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGxOdkN5WkVKZXVYSklfdEplbFVPLWlTSDFWMmpsYkRVRFM4dWNycWY4VjVGZHJQcmhyNUg4Q2xNZUEyZ3dYNmhCZE12RU9IUjR5cE9sc2habUYtVWs3cC11QndnYXk2eFdiOHF5V0lPWG5ldkJTejNQNVk1VzFuMFZzYWRNNTVNWE55dHhyeEJGVE05dGdGb1BHdm0xclRr?oc=5",
-   "date": "Fri, 04 Dec 2026 14:50:36 GMT",
-   "vu_le": "2026-12-04T16:20:36.797717+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "SentinelOne Stock Pops on Renewed Cybersecurity Fears and Solid Earnings - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IYlhLRXhpSVBvemNtM0NsZVVXZkhyQVp5Q3RkUk1rTFNEV1V4aE4xODdRc2ExOTlOaFhROTkzbzRLbldDdVBYbmJjbm52MTBrN253M1NGa1gxZEFHUFMxSmdNS0FFajBkOVZrNUxPNzI5ck9UZlkwd25NbG5xXzg?oc=5",
-   "date": "Fri, 04 Dec 2026 10:53:00 GMT",
-   "vu_le": "2026-12-04T16:20:36.797717+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "The Best-Performing Funds in November - Morningstar",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83OWt3Q0JMWDR4d3otTUFyU0xvQTVWR01ybndaalVid0E4YkpvQ0I2NUV2VjhHN0lXcnI1MGdmWjFuaW93dFo3Y3NaaWhmUWxuRmhLUmxjZG8wQUVQd2Y2M1pnTWFaUFFEWHRrT2E2V3dyUWd5NVVWNS1KdjRWZw?oc=5",
-   "date": "Fri, 04 Dec 2026 16:18:57 GMT",
-   "vu_le": "2026-12-04T16:20:36.797717+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 4, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlVpN0JLQzJzX0o5UVNsRDk3VWtqdTUzS2diZ1dCWW1sei1hTzk2Q2ZkX3hWR2x6bTFxMG42Q2Q5Vy1jWXM0dTBMOTV0SWZWRzJfTnhOay1FYnMxeFU2UlFtUlUxX3hsYk9pOW1UZ2l3QmlVZGRRM2tfbHdfMWFoLXphTDlYeHpaU19uWERCdUo2TFVYbDNTaGpDSVJFTmd6ckdXTDRLSWhSSHMzTUE?oc=5",
-   "date": "Fri, 04 Dec 2026 16:10:15 GMT",
-   "vu_le": "2026-12-04T16:20:36.797717+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin value plunges -- what’s going wrong? - Audacy",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaU1DSkhsZkdlbnpsY0FDWnYzamtkQ21BQmtfbHV4UTBwMm1rbVBSUnJIVFVPb2FjcnlkbmlkUTlCb29DWU8wVk9RbXlnaDR3dmZ1TENsRjZrTEk0VkUzenNPN25SZkNfdURia2NPcktMVnZwYUMzeTB6TE5fWV9wWWRabE9tT044ZmJ6ZjBTSQ?oc=5",
-   "date": "Fri, 04 Dec 2026 15:52:00 GMT",
    "vu_le": "2026-12-04T16:20:36.797717+00:00"
   }
  ],

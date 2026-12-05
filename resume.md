@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41698.2 EUR, jour -0.45 %, mois -41.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41823.46 EUR, jour -0.15 %, mois -41.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] THALES Cours Action HO, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] Taux d’intérêt : la BCE pourrait poursuivre son resserrement en 2027, selon Nagel - Leconomiste Maghrebin
+- [Résultats d'entreprises] Will Earnings Beat Change Crocs (CROX) Stock Narrative - Simply Wall St
+- [Petites valeurs en croissance] Digital Realty Trust (DLR) Stock Could Be 44% Undervalued After AI Data Center Growth News - Yahoo Finance
+- [Crypto] Dogecoin price on Dec 5, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris - Boursorama
 - [Intelligence artificielle] ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp - Yahoo Finance
 - [Intelligence artificielle] Why the U.S. wants to keep advanced AI chips out of China - PBS
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Why Bitcoin Keeps Falling - The Motley Fool
 - [Anthropic] Why Anthropic Stock Surged This Week - The Globe and Mail
 - [Chine et Asie] ChinaAMC Hang Seng Biotech ETF To Debut On Bursa On Dec 7 - BusinessToday Malaysia
-- [Chine et Asie] Nvidia's 'core strategic partner' in Asia is part-owned by China, has military links:... - Moneycontrol.com
-- [Crypto] Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - Yahoo Finance
-- [Résultats d'entreprises] Did Earnings Beat Just Shift Palantir Stock Investment Narrative? - Simply Wall St
-- [Crypto] Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - Nasdaq
-- [Crypto] Bitcoin Selloff Worsens. Even Elon Musk Can’t Stop It. - Barron's
