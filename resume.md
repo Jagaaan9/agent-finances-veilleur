@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41312.95 EUR, jour -1.37 %, mois -42.33 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41420.57 EUR, jour -1.11 %, mois -42.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Introductions en bourse] OpenAI Reportedly Asks Employees To Target Revenue Over User Base Ahead Of IPO - Stocktwits
+- [Rachats et fusions] Oil Investor Rallies Shareholders Against Strathcona-Greenfire Deal - Hart Energy
+- [Crypto] ‘Extreme panic’ in crypto sector as assets lose US$200b on NSA warning - South China Morning Post
 - [Marchés mondiaux] December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com UK
 - [Chine et Asie] China Stocks End Lower Amid Global Storms Swirling Over Technology Industry - www.citynewsservice.cn
 - [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Drops 1.17% to 22,272.52 as Optical and AI Stocks Lead a Fourth Straight Loss - BBN Times
@@ -458,6 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l'épreuve la fragile reprise des actions américaines - TradingView
 - [Crypto] Bitcoin faces a race against time to prepare for quantum threat - CNBC
 - [Crypto] SOL price on Dec 4, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Nasdaq falls 2.19% as Nvidia filing concerns weigh on Wall Street - JournalArta
-- [Rachats et fusions] Yellow.ai and Bluerock file merger paperwork for proposed Nasdaq listing - Superpower Daily
-- [Résultats d'entreprises] Science Applications International Corporation Q3 CY2026 deep dive: Portfolio shift and margin expansion take center stage - StockStory

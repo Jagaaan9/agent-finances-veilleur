@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T06:20:36.176335+00:00",
+ "mis_a_jour": "2026-12-05T06:30:35.429555+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41312.95,
+   "prix": 41420.57,
    "devise": "EUR",
-   "jour_pct": -1.37,
-   "mois_pct": -42.33,
-   "volume": 281.72340099,
-   "volume_relatif": 0.7,
+   "jour_pct": -1.11,
+   "mois_pct": -42.18,
+   "volume": 305.41618329,
+   "volume_relatif": 0.76,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Introductions en bourse",
+   "titre": "OpenAI Reportedly Asks Employees To Target Revenue Over User Base Ahead Of IPO - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVnM5V2xKQVlyV1U0Qktab0ZMS2drTUM5dU1IcTY4Ym96NWZzRVIwaW1hbXVsaHhhQkg1T2szelkzdjd6OUNDdkpxYVA4RFN6ei0tZG5mZHZPMnZxZ3pkekl0V3p2dDNabmFwNEppeWt1eGtKSkhBZU00YTJkeEJ1R1JDUDY3enZ1X0RjeEpJLTFmT3psQkhQNkR4TTdpMDl0S0dZZ1VuTzJKenVIT1hyMkVFTk54V05jekc4dk9vWkhtZVhHb0ZYVy1ZOExITFZlUllPOURyT3BsUXc?oc=5",
+   "date": "Sat, 05 Dec 2026 02:18:24 GMT",
+   "vu_le": "2026-12-05T06:30:35.429555+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Oil Investor Rallies Shareholders Against Strathcona-Greenfire Deal - Hart Energy",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX1oxSDFDSEFhV0dEWlVZX2FuNXNtWWVseFFNSl9ka1JhWm1pcGVUUlRYNFplUHQ4UjRraDBxZjZKYmx0ODROZHBNOUptRy1jamxHUmZLLU1yREkxaW9wbW1qTm5NeG1yRnIyRHc3UGVUdXpYTXV3Xy1WTzlMQVFJYThRVGU5U29icklkbnRFV0lFQWlqZFBZWEg0T2E2cmFwaW5TcHg0Yw?oc=5",
+   "date": "Fri, 04 Dec 2026 20:21:45 GMT",
+   "vu_le": "2026-12-05T06:30:35.429555+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "‘Extreme panic’ in crypto sector as assets lose US$200b on NSA warning - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcWFJN1BucUNTOG1Cd25IcHZoTWhrMXpmdzItOXBCX3JibVE0NUFvQlZWVzhYS1dLN1hHRU81T3FXZFBfQUJCbV9JM2hwXzc0aXlELTh0bU84YjJxdzhJZmNwMWQ5ckNBbW10blhKRmhmLVlOZ3Bya2VkMGt4WUUtSFV6TVFzYmpsRlhydjl2MkUzN3dENEpqTk02Qkp5N1JBeHBPWmR0RUhnSmFJR0V6Zkg5SXZQaHFZX1doOFRXNy1EemNIOGppVG9uLWV2d9IBzgFBVV95cUxQRWRtbVFpWnhwN2RuRmF6WmlZbVBhUkZHQWVNRHRHWkpZQ1ZDbDBDalZ3OVNQOXRQWTFxUWpxQ01TcWd4RXFtR0RPMkgySkVfQ1lZa1ZGaVd1d1kxWGZoeHVGRndaenhqekdFclFrd0JCczhlLURoR2xwY1RhR1F5eS1nQ0VKai1NSVhndjB6ZVhFbXVwczVjbVdLTWFOVXNCMzl1VG9kc2JNS2c1S1BsQ05CbUxJbHJyaVJPX1VaZ1RUbm5jaWFRTnh0OFB3dw?oc=5",
+   "date": "Sat, 05 Dec 2026 06:00:13 GMT",
+   "vu_le": "2026-12-05T06:30:35.429555+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com UK",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXdxSGdFRnZZQzFET3VfVXBMTlJNRWZkYlZWUDM3Z3lTS0dnSkVseWpjRC15VG80SENKZjU0NFZnbHZWUFNBSjVXWFhSblJiQ1VWX3Mzb29sYXJtVi1WaHplUEJkRVlmWWxmWnJQd3BaaGdreWl2UDN2d1JBREtjbWtadW0xY1g0ZGlVbHA1czRRYzdPR1V3YUxodlpTd0Rwc2hYR3pOOW0wbEh0SUxLMzlQZWJUQQ?oc=5",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzFwNkhyUVloWkRsVnNWWkV1MVp1OVFBOFFCUjNqOTBiZnlreEZ5b1lPUGctV3BJR2gtM3ozLTg5eTdqT2FlWXNDbmQzeXJRS0JfbXpvbGxSeWFqRzV6MUdVLV9CMmpQanVjN2VjbFRESEcwNkNUUnprVWFVQ3pnR0ZCRnVHWjRDNmg4TUhtbmg?oc=5",
    "date": "Fri, 04 Dec 2026 10:32:00 GMT",
    "vu_le": "2026-12-04T15:40:35.907209+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Dollar General’s Q3 Earnings Beat Comes With a Fourth-Quarter Warning - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFZLMjZMeURIbWgzVXhMam9XanFIUHdPaW9DWDhYUkNOTmpZZ01UZzFIbVpTaW5ZT1JjZUlaWkZsTURQRXM5UnpQMk53RVJPNnZzV3U4WnpiNkxzSHRmdVdNQmZfRFUzYm9wRkhFLURkb1JHakRlcXFOeEtLN1JzNFZQSHpLanVEWEFfS0NDRVFaZ0ZmeWpZeXVkc0pSU19sMUY3WkoxdWg?oc=5",
-   "date": "Fri, 04 Dec 2026 15:33:32 GMT",
-   "vu_le": "2026-12-04T15:40:35.907209+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Safran to Buy Theon for €3.7B; Shares Rise - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbzQ2a3VVbHZRSWNObDlkWV9lOE5RRHhtLTM4SUphN2tzalFMRnBFVWVhN2h0VndXWGNxSDZuRi1ZVTEta21CNHFCSVJ1Z0s3LTBYb0NZWHU3OHVSd0tJcl9ZQkpkSVlMcUNtVmVad0M3NUFyTVVjaWZid2tVeUJTY0IyYkdFRXRFck5qUmxsRUpNdw?oc=5",
-   "date": "Fri, 04 Dec 2026 07:15:00 GMT",
-   "vu_le": "2026-12-04T15:40:35.907209+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Is Anthropic’s IPO a boom or a bust? It depends on the week and who you are - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVW9vZ1djemMwOFRqVTFNcXE3VjZQaU9MNFllTThqWXkzNmlyOVd1d3UyMUQ5VXpiUGJlbXVzRFNUUVlfQmw0dTk1OWV3Y2EzdTFnMGNub3dfcmk3ckQwSVlBOEJiQzdPeEZMdVc2TlRXMkhEVUp1REFEUzhWTTVVWUg0OE45UW5qOUd3VU9tV2lSWm5wdVMxYnlqem9XTzQ?oc=5",
-   "date": "Fri, 04 Dec 2026 15:20:00 GMT",
-   "vu_le": "2026-12-04T15:30:36.402414+00:00"
   }
  ],
  "erreurs": []
