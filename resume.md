@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41470.26 EUR, jour -0.99 %, mois -42.11 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41417.27 EUR, jour -1.12 %, mois -42.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] AIRBUS Cours Action AIR, Cotation Bourse Euronext Paris - Boursorama
+- [Crypto] Dogecoin price on Dec 4, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Five charts for the month ahead: Bitcoin, US dollar, stock market concentration and more - Bloomberg.com
+- [Crypto] Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters
 - [Petites valeurs en croissance] TBC Bank Group (LSE:TBCG) Stock Could Be Undervalued Following A 377% Five Year Run - Simply Wall St
 - [Crypto] Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater - Yahoo Finance
 - [Résultats d'entreprises] Did Earnings Beat Just Shift Palantir Stock Investment Narrative? - Simply Wall St
@@ -457,7 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip? - The Globe and Mail
 - [Anthropic] Anthropic Stock Is Up 45.8% in a Week. Here's What It Has to Deliver Next. - The Motley Fool
 - [Anthropic (FR)] Bruxelles ouvre une enquête sur Anthropic et OpenAI - Zonebourse Suisse
-- [Chine et Asie] Chinese AI startups halt Hong Kong IPO plans after Shanghai party chief's downfall - clb.org.hk
-- [Chine et Asie] Blackstone private credit fund redemption requests dip in fourth quarter - The Economic Times
-- [Pays émergents] IDX Adds Four Stocks to High Shareholding Concentration List - InvestorTrust
-- [Crypto] XRP price at Dec 4, 2026 at 3pm EST Crypto Prediction Market - Robinhood
