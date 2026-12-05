@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T14:30:35.949807+00:00",
+ "mis_a_jour": "2026-12-05T14:40:36.933233+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40317.01,
+   "prix": 39677.35,
    "devise": "EUR",
-   "jour_pct": -3.75,
-   "mois_pct": -43.72,
-   "volume": 1396.74749425,
-   "volume_relatif": 3.47,
+   "jour_pct": -5.28,
+   "mois_pct": -44.61,
+   "volume": 1415.74424049,
+   "volume_relatif": 3.52,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "China's corruption probes target senior officials, unsettle tech firms - Chosunbiz",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObjhWUUFOZVZfRjNGbEVPeC1YM2l2c3hReXE4aTJoSDQ5Q1BGUC1tdmFuaFNNSjhjQ2pVcTlkZDJQSnd1eEZmMlU2UzFKMUc0OERFUy1yRUFNS3Nic0wzaG10LVZMVjhCNjJjeVNtNjVVenNYTC1ob2VoZXE0LVR5U2pReVdMUjZN0gGcAUFVX3lxTE1kUzN6TWpyS1pDOTl3UTFSbkpDWURGeWFLeVV0OTFzSUhYbXN2TF9JSnJHVWZwWUZSNVFfd3ZoanU0dWdLcFg2UFc0aXpiX2RNVHFUYUV4eTQ4STROSFVNdFcxZFgzSFptaTZ6NVEwRkcwMUpDeWRMck9tSWY5VUxRMFNhWU5LWmFMQVp2SEVKYnBBNFNkc1NRWkFqWg?oc=5",
+   "date": "Sat, 05 Dec 2026 08:52:00 GMT",
+   "vu_le": "2026-12-05T14:40:36.933233+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSmFBZ0tHVmYzM0o0bjFudkRSNDF1RHRzWTZVdDZNaXpCdDZGbmJxZmk2c05uOXdHZnhvV2Yyc193UFZ6aV9LTS1ta2d5OTZSZHF6bnBzWU94Y1dOU1ltbnplT1pWVHRhb01SeFdSeWMwd1NONE92Wnc1Wk1WNUFoRHc0Rm9UU2NUbkZEQ3pGdjNPT3NySGkyM0FPUHl2TXktY1FHMjM3d29zWUs4U09uekJIXy10YkU2TGJJT0NBWllPbENMemtBZnV1TzBQLTJDdEFDZWN2WEQxbEp2TkdxUG1sSkJrLUZsVDVOcVhTaF9vclp1U0E?oc=5",
+   "date": "Sat, 05 Dec 2026 14:01:02 GMT",
+   "vu_le": "2026-12-05T14:40:36.933233+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWV6NWIzYXNQbTAyY3BNNTR6bDVSR2VrN25wbXdGNG0yVEdHRWR6cTJaYWNXQ0VlR2l2azNCYWRuZ3pHYXNCVWk1a2liX3JabmVCUDEzRDBUQjdMX1dORzhsYWk1Tm9DYkhsb1Y5NEc0NmZPc1JkaTVmNFN0US0wWDV0d1BLR1FzSGNvdkVEZDlPOVVHRy1WdXlyM0s?oc=5",
+   "date": "Sat, 05 Dec 2026 14:21:02 GMT",
+   "vu_le": "2026-12-05T14:40:36.933233+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Zeta Global to buy Tealium for $525m, less than half its 2021 valuation - PPC Land",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOUY3WEZJVXBPanVkUU9TYk04c1BIOU1iQ3pCOFd4R2pCb0pwbm9hT2pOT1FBOENnMGZfSW1qWlBpdjV1ZkQ0MGNLMEw3enlndnQxMC03VTJOWXZIRThRQ2dGWnNGMS1WVktkRWR3TEc0WVE4NEdXRVJ1SWMyYk1JaEVpdVJ1SjhUZjFnUUNKY3c?oc=5",
+   "date": "Fri, 04 Dec 2026 19:09:47 GMT",
+   "vu_le": "2026-12-05T14:40:36.933233+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Irish Support for Bawag’s PTSB Deal Could Lapse With Higher Bid - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejJGQmotVjR5dVM2TDVGTC1aaDVtTDhMSW8teWx6VEdMaUtBMHQtSzNmOTVqR0VINjUxdklMalZHcVY1d3BXUHdpWlVwbHVYSHFiSkJxOU1LSzBJdkx2VjRQTzF4S3Y3YW1jd1BKb2lSeGd6Zk1Id3hDN2U2UlE0MkRQRFpLLUJ3YmNVM0VFb1NoZWlUZzZQalliVlVzbmZjS1E1R2M5NnFTTUZheHlkTlAtN0I?oc=5",
+   "date": "Fri, 04 Dec 2026 16:31:28 GMT",
+   "vu_le": "2026-12-05T14:40:36.933233+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZTNvdmFhOE5RTDdhTTBnRllkMFRuU0xFcmxkYl9tT1dFb0NKZmJUZFI3dXQ2ZDlYNFdvdVVQYkd2aUZHRjIyVXE3MXlXbDB4Q3FqZTB0RHNNaE82VDJvNXBZWFNpdXNIX2V6cWZRTXAxM0lOanBxaVRqQkdEc21WWU9Cam9XWGZBallCdmo4YjNCUlFWS1ZORHBBTm8xYThFZUJUN1pDWkxsejIzc2hJbjhTNS1qSWlsWEJ3c0FSbTZkSzN3LUhwZm5n?oc=5",
+   "date": "Sat, 05 Dec 2026 14:28:51 GMT",
+   "vu_le": "2026-12-05T14:40:36.933233+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Just Dropped Again. Is AI Demand Collapsing? - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0g5LThXQVdsMXVoZDNwT1NNbmJ0Z0tkYmdmcEhtaUk0SHl4blBSQTl4LUJjMk1lNlktZDlOSlZhcnlLazBDRURoT01rZWE2M1RZYUFGWjRmTXBEMEcxTWR0Z3AzdXZJVU4tUGsyT3h3UG5PaXJTbXJRa1NCR0RhYkZneDhlb251dlJWbVJPQTV0Zw?oc=5",
@@ -6425,48 +6467,6 @@
    "titre": "Dario Amodei Is Moving Up Billionaires List With Anthropic Stock Surge, Here’s His Rank - Benzinga",
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcG5hcGpSMlhZRE1FclAzYVMxNVVhT3VVWHRLbGNsUGllUFhhemIyRXY2dl9jTFdLZjVTLTRHVnRIQzVUTk10dDJ5eV9mX2gwd1FkRzFZS3EycDJhSVc2N0pJS1FzbThuTGdXYlVuS1haSHVLVFZZZ2pqSXBRRTEwck1aaXVkZ21LNS1KSkNmLXB0N3hXRWl3ZHdYV3Y3QlQ4Q25uVTJ3X2hlcXcyMkV0MVR4dEVuWFlYZGhHN0VuSm12aG0wZGJLYkVFUlg2Z3oydzcySWxpendqSHM0OUZ3?oc=5",
    "date": "Fri, 04 Dec 2026 20:06:21 GMT",
-   "vu_le": "2026-12-04T20:20:35.743306+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les systèmes d’Anthropic et d’OpenAI vulnérables aux hackers étatiques chinois, rapporte le Financial Times - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcnBNS0hCZ3lVd3FTcV9rZXk1cmd6dGphNWFmZUgtTE9RTjk2ODBtcWRtUjFTekxCdEZJdE9EZENWNFcwWjV5TjZxUnA2TDRTc0lhTEw0STZ6SFc1cjN4QUFyREk2Q1p2Ry1ONXNMOUVXYWs4a0c3cFlQYWZwWXVxRmhLdWJiM1FyMFlRTV9HTHpEbEtHLXhxakRNMlIzZ2FGMVVYOUpQQmlUclNGMzg1UUdhVGIwTmp4c3pINkRzOUZpYzJEenhnMGpVNzBid0hGSVVOSzlzUjdrdF9pN0ZuQ0ozc3NGMDUtemFQcEV3?oc=5",
-   "date": "Fri, 04 Dec 2026 20:08:20 GMT",
-   "vu_le": "2026-12-04T20:20:35.743306+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les systèmes d'Anthropic et d'OpenAI seraient vulnérables aux pirates informatiques de l'État chinois, selon l - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWkNSamFrWm5UNXB6cFdPVEZPTU84WE9IYkl0VEVRNEtCZWZPR0gtQlpNSW9jMVZ0M1kteXpxYnBtNlVGZU5jLVpKRUJScHhKOW84ZFZGa3o0NkNfaDd6Z2d0R1N1Wm03OC03V284S1lkeHhrU0dycmd3X1FRVS13bG1RdElCVW5FZFpnVC1nN25hVTZjZk1nR2ttVHhCeWpGX0FNZ3ZjV3JVRm1qY01nWHFsaDdVOElheVRNM1g2bVdkN2ROeTVLcjZIQjZIek1CYXpJX25jZ2ZZSVR1VVgteDN1OXdRc2hhVENzRU5feXA4M2tNLWZ1bzR4c0NjMU9ncjdUSjFLbU9PdmdGR1dlamVvQjZETWpQV1B3aUxhX1pBVnF6c05MWWlDT1fSAbICQVVfeXFMT3ZwYWtjWHByTzh6Z2NITTRMWjNnSjZGV2NrQi1Wd3g3Rm10QkhuNnNpS0c3X0VjQzEtOUlZaGtIeG9ucjJVV245OUIzVEs2U1gxejhhVm5seTdqU3gtbjRybEZKamFma1JGQXE3SkY5azRZV2I2RTk3bHJNZEJmMnJUZTQwMFFCalpnZ0VYT0gwTk5FMENPbkdZc2NzMmtBQll6RGNmYXpJSThFN3NWcnZ3R2tzcEVPRDNJOGRtV2YySmFIVjRXN0NJX3cwb19ERUtGUkUwa3k4MjhJeXFYSzY3dHI3a0VETWR5bFpTVVRsbTNTUGFFamp6S3FrUGgzeWZBZFpqZUppUzBsZW5BS04zMGlFNXJCdlJHVThuSXN1dW01NG16X21xNlRXbFZLblVn?oc=5",
-   "date": "Fri, 04 Dec 2026 20:07:15 GMT",
-   "vu_le": "2026-12-04T20:20:35.743306+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Asian shares track Wall Street higher, Treasury yields near multi-decade highs - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUpiVk15cTRnWDRaWXBnb0pkUERwOTJGTVpVSnR2ODk4NVhiTWdpdWR5VE9uVWxjSnJvNHNEdGM0NFRBdDZqMFlGcWJnQUlmMUhsc0pyM3hHTU52cjdjVXJxVXRCY1FVSFAwVF9CZnV0d0wtVHdnclZZMjllQzdCdkZqQ0Q3T3RYdHNiYW1VM2ZJdVpsbEgwZG84YllZa3JrZ21jOHFR?oc=5",
-   "date": "Fri, 04 Dec 2026 08:50:44 GMT",
-   "vu_le": "2026-12-04T20:20:35.743306+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Drops for Nvidia and other AI stocks erase Wall Street's gain for the week - The Sun Chronicle",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVzRfbEZTOERvLVhqU0JhM29USEloLU1nWnpYX1pfSnppUGpYQjFEcTFFd1BNZkViVXBqV1c1MkoySlV0ZWZjTzdJZ3JoSVhiclYtWURFOXVKTDd2ZjljNHVHc29WZl90VEF4NHREUWRLSFpKVnZaVTk2NzUwc1UtNkJzVmJ5anlBeXRDWjctRW9EOV9WbHFaQmJGeDcyZUlhSExOc3FheExDbnM5bWNvM1RTM0wxdG01Y0I4VlhTQkxMNGt0MFRNVUdhejdLQ2N6QVEzcGo2TXdDUnNJWjg2RUNQdzM1Q2VSNGVqbi0waGVnUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 20:09:25 GMT",
-   "vu_le": "2026-12-04T20:20:35.743306+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia and other AI stocks drag down Wall Street, even as the majority of US stocks rise - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOOUtxdXdhYXYwV29VaU9zSWV5akFyX3B4eVBvX2drSU0wUVM1bkhLQ0w0ZWgtbjFvd1o4eUJfYUZnWW8za1dpSHRrWTZTcFh4VVJUNzNsSGJYUERBRUNQOHRBWWVmcElQaG1RVXBKVjRnVGxDOFJpaElZVkEzRlJfSUdkWFdTNEY2Q1lWWmpZWUVxdllOTEVoaW51czFCLUtqVGtMa0paTEVqalp0dDYzckV3R3FHNXpWVnI4azBkaC0tNTB0VmxZTTZxYXpNSENNbnJWTlAtRHRLTzZWTThPb09YZzN2d0ZDUzFhY1BUODZ1ZDBXS2tYY0pockY5RUVmYVp3?oc=5",
-   "date": "Fri, 04 Dec 2026 19:04:29 GMT",
-   "vu_le": "2026-12-04T20:20:35.743306+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Veeva Systems (NYSE:VEEV) Announces FY 2027 Earnings Guidance - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ0xWSXBZc2ZMeU9DZlhkWmIyODFfaGpKbnNmV1ZRdThGNnBxdVBOQVdHbWQzTThuZUR5RTZzd3BuVk5IbmNtaXR2cXJZWW41ZW9wSmtWanZ3LVByTGE2N01qbDB2TDVPbnFMQWZicUo0NEUwTjBOVEdlei1VS2NNUGMxd2lJWWl3SGJVbjFwQUw2a1E3ZTZnRlRQQlktLXJ6R2Znd0hqeUk4SDJIM081NVB5ZFhhYzJwczZGd2dCVQ?oc=5",
-   "date": "Thu, 03 Dec 2026 21:47:34 GMT",
    "vu_le": "2026-12-04T20:20:35.743306+00:00"
   }
  ],

@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40317.01 EUR, jour -3.75 %, mois -43.72 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39677.35 EUR, jour -5.28 %, mois -44.61 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] China's corruption probes target senior officials, unsettle tech firms - Chosunbiz
+- [Intelligence artificielle] Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool
+- [Intelligence artificielle] Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance
+- [Rachats et fusions] Zeta Global to buy Tealium for $525m, less than half its 2021 valuation - PPC Land
+- [Rachats et fusions] Irish Support for Bawag’s PTSB Deal Could Lapse With Higher Bid - Bloomberg.com
+- [Crypto] FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns - CoinDesk
 - [Anthropic] Anthropic Stock Just Dropped Again. Is AI Demand Collapsing? - 24/7 Wall St.
 - [Marchés mondiaux] December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com India
 - [Bourse de Paris et Europe] BIOMERIEUX Cours Action BIM, Cotation Bourse Euronext Paris - Boursorama
@@ -455,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Will GARP Upgrade Change Luckin Coffee Stock Narrative - Simply Wall St
 - [Petites valeurs en croissance] Foresight Group Holdings (LSE:FSG) Stock May Be 43% Undervalued Despite Energy Storage Moves - Simply Wall St
 - [Pays émergents] 6 Midcap Stocks Leading India's Next-Gen Market Revolution - Equitymaster
-- [Intelligence artificielle] Nvidia Flags Taiwan Chip Shipments in US Compliance Review - Bloomberg.com
-- [Marchés mondiaux] Palo Alto Networks Stock Surges 14% to Record High: Why Wall Street Is Betting on a Quantum Security Boom - CryptoRank
-- [Intelligence artificielle] How China gets the Nvidia chips it needs to develop AI - AFP.com
-- [Défense, énergie, matières premières] Aegis Critical Energy Defence Corp. (QESS.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] XRP price at Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] OKTA Stock Falls 1.62% as S&P 500 Slides - JournalArta
