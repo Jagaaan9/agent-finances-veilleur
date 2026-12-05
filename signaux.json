@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T16:00:36.207712+00:00",
+ "mis_a_jour": "2026-12-05T16:10:35.653615+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39123.87,
+   "prix": 39061.77,
    "devise": "EUR",
-   "jour_pct": -6.6,
-   "mois_pct": -45.39,
-   "volume": 1499.61626684,
-   "volume_relatif": 3.73,
+   "jour_pct": -6.74,
+   "mois_pct": -45.47,
+   "volume": 1508.83120068,
+   "volume_relatif": 3.75,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,62 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic IPO Faces Thin Valuation Cushion and Weak Shareholder Rights - www.tokenpost.com",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xQW5lMXpvQVB0LW5Qb05ja0c3SzJ0aE5WZTk4bTBuUVhMTzJ0OXRjOGJZRlJCZUZyTGI0QmFwbFhfRlloRThrbDJZdHIyVDczbkNSU0E2elRDdw?oc=5",
+   "date": "Fri, 04 Dec 2026 18:14:59 GMT",
+   "vu_le": "2026-12-05T16:10:35.653615+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CBA Share Price Holds at A$176.74 as S&P 500 Falls - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMmVzSUE1SnBxTkU5SnJFbDNjS3ZhSEdYTU91cDZxVlI3TWtwQ2VmRmM4TjlwYXJoeGFUT3VFZ1VnVHpqU2hGcDZNUGZzNmtLNEt0OU02ams2dzBNSm85ZGZJdGQyNXcxME96dXl5S3JNNFJGaTVOUW5sU3RMZTRobWF6MDlTajcwdlNaUXpIQ0VNODBxUVZveThDcmlLVS1EZ0V3ak1OckZ1ZWxk?oc=5",
+   "date": "Sat, 05 Dec 2026 01:24:40 GMT",
+   "vu_le": "2026-12-05T16:10:35.653615+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock Market Chart: Cybersecurity Gains Top $100 Billion - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOWJOcm1fbWZUOVluczVFb19jMFg0WENHNnhEbzdYY29OZW85ckhUWVFnQThra2VpeFUtSFdDenNnU0VqWmUtemJndEdKRXpzR0VPSFB6VjZicWo5bUo1M0VZbHZfdVFjV1NBcjdGMWk1MDhuSER4Xy1RUldKdTQzSGpyNklOTlVkakZPU3Qzc1NfNVE2M3BoaDA5a2h2WTg1Wm9z?oc=5",
+   "date": "Sat, 05 Dec 2026 01:57:00 GMT",
+   "vu_le": "2026-12-05T16:10:35.653615+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "How Honey Traps Work in China - Newsweek",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2ZHk1NWtaV3ZxYTlsTHQtbzNkbU9JZVY2UDVfNUJ3QS0zblhGUzEtOXBFcUxHb19MV2lRdFlCc1J4eE4xWWpLNi1fQWlZVW5ZQkxXT2pLWUR2c0xkMmF2cWZzMFg5dWRsT0dOVTFWaHo?oc=5",
+   "date": "Sat, 05 Dec 2026 16:00:00 GMT",
+   "vu_le": "2026-12-05T16:10:35.653615+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia flags Taiwan chip shipments in compliance review - Taipei Times",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iZlNSYmdoY01DNkRpTEJubVFCb29CQUxoRFZCbWdmd1dtb1lyVFpvcHhmQ1hHLW02bVRjbUh1dEpveGc2TkNXamVHWnM1R09fc2NYb1JYd1AwUHY0V2w1WDlLUzhfalZYNGY5TExfZmJQSkVaUnA4cw?oc=5",
+   "date": "Sat, 05 Dec 2026 16:00:00 GMT",
+   "vu_le": "2026-12-05T16:10:35.653615+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Musk says large AI chip rental prices are rising as small-cluster rates fall - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXp2VGlUWHplSkprLXVGYWJlNVJNbHRzS2NmaHFnT1V0Wk82M1k3VHVfZDFKazhSaVZFekppVzFZQjRYdVU4Ulg5MWgyVEFKX3BNMFpZNDFEUE5XaDQyeWk1ZlhHNWFwYzZudXFEbjlWUGZOaEk1U05mUm12Qk42NXlGOTk0THJkSXhkQ1RSQUUxOEJSTUxHRVExV19DT1pBLXlNSXVSUnFOdEh3Q2F1WEI5dG9wamlFc3BaSTlONmtnZ1JYYkhhMlBhb2c?oc=5",
+   "date": "Sat, 05 Dec 2026 15:59:44 GMT",
+   "vu_le": "2026-12-05T16:10:35.653615+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 5, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdGNwakJrTVVSSnBhZ1ZicTdsMVJKR2xDZXE1eW90QVhQbEtjaFVfMW50OXcxaGtNOFU1MUlHbk8yb2hmSUtOLXlVeVNXX2kzVmNzdExpOVhrYS1KX1E1M3B3YUt2YmIyeGtYTkRFam1KUVFTOGN2VzVmRmxzdEttNDdjM0lpbGM0QkRUYWdBY24yLW15WWIwd1JFdG8wUnN3VU9ZRWtwQXVKaGtQZzlZ?oc=5",
+   "date": "Sat, 05 Dec 2026 16:03:48 GMT",
+   "vu_le": "2026-12-05T16:10:35.653615+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "If Quantum Computers Break Encryption, What Happens to Bitcoin? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2hlUkRZYk9MdWdCMXBLZXV2RVlLQXp1NzluMXZPc21wWGphVkdGZEdjdFhBTkdlMnBaanNldjlrVjhQSnRIaHFkdHV2R1dOSUNtNGExa1hqWFFXNlJDenp3SkR0bzRNYXFQdm9WNzlYRHMwTjJTVTNQMGc2aUUzcmFBU1kwQTlWbTgxUUtyLWtnVHQ0R1pGNElONEtmWUNrM1Rtd1ladTBMRWc?oc=5",
+   "date": "Sat, 05 Dec 2026 15:48:32 GMT",
+   "vu_le": "2026-12-05T16:10:35.653615+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Virginia Business",
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRzhkT2NnUi1wN25GT1ZUcFo3SnRQbWFvNGRDaTZTZExSaFNIUDljRVFScE03Q2wzbjBhTjIzb3FDTEJWQWhRNWhoVks4YTdYNEdXdWloUVEydVBMZnY0TktuUU1VU3d3T1dZeFFXY3paUDVpSERxXzlXZkppSWxtOC1BWXdUbE0?oc=5",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWmk5T085dnQ1bnZrNmNHZk9FdlVUQWVWc0hXS01EdGRTMDEtOS13OEFDaTZLWkJfbzFlNVRHXzV6LXpORFdXaEtiS0NIWU56bERTcFpuX0FLZVR5SzFYbV9sRTRzZWc0enJmY2JMWXdNVkJqWkZLMkJKbWlySXl4WUI1REpVRF81SUhiSzlEWHQwTXRZNEJKTFVMNmFPNExFRFBaNnBCT3BsT1drVnZPTTVwTUFseWtZUEFXekdkZmtXRUY1NGtibGY3b0U1QnRkcU1lajNoS2pVTWdISEQzYW1nY3pDekd3a1dtNlc3NFVBSjJxa3FfSzY3RHBUUGhkOVotemc4eVB2MDdxM1VrUlZEcW0?oc=5",
    "date": "Fri, 04 Dec 2026 22:14:09 GMT",
    "vu_le": "2026-12-04T22:30:35.204576+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Drops for Nvidia and other AI stocks erase Wall Street’s gain for the week - The Business Journal",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOc29Ib2VsTzJ3RXVQME90ZFh3X1hNX1NhR1Q5aDZBMjFoSHFJTDNKRWdSLVl4Sll6Q19sOUlyUVpEeERjZnAtUE5LYnZwQi1PN2FEcjUtb0ZiSVNrYXZSYVFwelBDMElteDFoWXRWdGJManUtZTN3Uk5SM3gtNFJtc0Y4VjUwdw?oc=5",
-   "date": "Fri, 04 Dec 2026 21:09:45 GMT",
-   "vu_le": "2026-12-04T22:20:37.594015+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "5 Top AI Semiconductor Stocks to Buy for 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTkM0T3dMQTVLUldGOEtRMFdNNnhUX3JDM1h1Ri0tOEoxam1xampsd2N6Z3draElFNUh2NWRXR05laWY5d0xaNFk1TG80QnVyRTlEQXRlMDNmN1UxTHFDYUJpS2ZWTDc0eHhoczRDMG01MjR2Rm1tYl9ydUhKNmJOd2FTQkxlVXZUUmtudkNWTDJvcVNTQnY1Ug?oc=5",
-   "date": "Fri, 04 Dec 2026 20:26:02 GMT",
-   "vu_le": "2026-12-04T22:20:37.594015+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Oak View Group Eyes Early Oakland Arena Takeover as Coliseum Sale Drags On - TicketNews",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbmJiZ3BjLV9MaXFBQUIySVY5RGxtbmNTTl8zeU81RnNwYWk5S3lXWS0wcUJJSmlqUDFEOVdCSTRPeEMyYkM4OG45N2UwMzNSaXp3QUJNVHlsSExfalE5TlpweWxab2V0cDRzOTlHaWN5Z3hzeGZubk9jbXdTWU1PSGJITDFCZw?oc=5",
-   "date": "Fri, 04 Dec 2026 16:54:39 GMT",
-   "vu_le": "2026-12-04T22:20:37.594015+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SPKL amends S-4 for ZincFive merger, Amendment No. 3 - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjR1NGJobGRoQmZvV0h5bEV6UmRPUXAwOEhuWjJRMXI4ZGg0YmhWR0tZTzcxOWdiMVJrdWx2TFQycWpnQTBhcDVNRXByN014XzFtUklLVmhGSUx5SjVpS3hmbm9WbkhWTWlIY3UzOEpQd2lmcTJMTnM1bTF4bEU4UEhHM3VyRDZQdU9PZ2NINmR4UlRuLUUwdTJjTFQ?oc=5",
-   "date": "Fri, 04 Dec 2026 14:09:20 GMT",
-   "vu_le": "2026-12-04T22:20:37.594015+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Ouster (OUST) On Exyn Nexys Win Looks Undervalued Or Already Priced In - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOenBhSXI5b1Qyd1U3VjV4Ny1Pb1U2Q08yWXRaQ3ZGa3NwYXFtY0tldUttb2JybkdwcndMX0xjdlR5Q2p3a1JtUjR4WkZuSEtFSnRrbXplSjdReTFtUWhwVUlrR1F2MWJfVHYzcDNuMU96SVhlRDBnWmw4WTV1Y3ktRk1sQWxaNG9USGlNZXpCamdwNWdRa3Z5X3FoVndBV2xxQnhxeUE4em50bE45ZXlFRktoVVd2OUl5UG00UnZ30gHDAUFVX3lxTE1jRl8xcnpYdEhpX040YTBYUkVUQTR5aWVKOElHYVQyWmdLd0pTR1dwVmNDbW1NOWtieHZpR0lOdHpjNGFaN05XNlJacUloU2NNNUl1MkV3YlNMOEJ3VGZGTWdkYWx6YTBSY3NzdmhUelFROGhLSEpTX25ackFNTTA5Q3MzN2t2by11LWo5X29ieHRXM2xlNWJNZjhVa21SdzgyODdPeGlrdlNnYnJxMWtMOHd6cDNlV0U4LWtMNGNPbjloNA?oc=5",
-   "date": "Fri, 04 Dec 2026 22:11:15 GMT",
-   "vu_le": "2026-12-04T22:20:37.594015+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Defensive Stocks Caught in Market Rout as Focus Turns to Earnings, Shareholder Returns - bloomingbit",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xbTFpa2prTDhUT2dxOXhvTWw3eXVQcUZDNWNWQmh3UXFTbFJtVlVoVmpFYndrR2lyUHdlMklwRVNHOF82U0lpY3hiaVRPMEg1WWxRTA?oc=5",
-   "date": "Fri, 04 Dec 2026 22:16:33 GMT",
-   "vu_le": "2026-12-04T22:20:37.594015+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 4, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYVZqcW9mYndZSU9ZT1UwR0tzMUk1Y0RfaC1FY2JGaVVKOGFBdFBEcWVwY2UyclA5TnZyeXR1NHpRU0R6VXY4SmQ3NjZHd2FSSGR3QjQyZDRjVG5ZbHB2WDBCSmFtSkZqcTFtTERlWFlJQkc4UFNmbGlGYjNJZGZpNC1USzIyMWtsUHIySV9tUGNqN2dhX2ptOERCV1dENldrbGtpaS03MEFzRGJL?oc=5",
-   "date": "Fri, 04 Dec 2026 22:09:39 GMT",
-   "vu_le": "2026-12-04T22:20:37.594015+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
-   "date": "Fri, 04 Dec 2026 21:19:22 GMT",
-   "vu_le": "2026-12-04T22:10:34.908150+00:00"
   }
  ],
  "erreurs": []

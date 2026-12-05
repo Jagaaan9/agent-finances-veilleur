@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39123.87 EUR, jour -6.6 %, mois -45.39 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39061.77 EUR, jour -6.74 %, mois -45.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,14 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO Faces Thin Valuation Cushion and Weak Shareholder Rights - www.tokenpost.com
+- [Marchés mondiaux] CBA Share Price Holds at A$176.74 as S&P 500 Falls - JournalArta
+- [Marchés mondiaux] Stock Market Chart: Cybersecurity Gains Top $100 Billion - JournalArta
+- [Chine et Asie] How Honey Traps Work in China - Newsweek
+- [Intelligence artificielle] Nvidia flags Taiwan chip shipments in compliance review - Taipei Times
+- [Intelligence artificielle] Musk says large AI chip rental prices are rising as small-cluster rates fall - Investing.com
+- [Crypto] HYPE price on Dec 5, 2026 at 12pm EST Crypto Prediction Market - Robinhood
+- [Crypto] If Quantum Computers Break Encryption, What Happens to Bitcoin? - Yahoo Finance
 - [Marchés mondiaux] Wall Street records sharp drop as Nvidia sparks fresh AI worries - Virginia Business
 - [Banques centrales et taux] Après la BCE, Christine Lagarde prend les rênes du Forum économique mondial - Yahoo Finance France
 - [Banques centrales et taux] TITRES DU TRÉSOR-Les rendements des bons du Trésor américain reculent alors que les valeurs technologiques s'e - Boursorama
@@ -452,12 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Lockheed Martin's new missile is 'not quite as good,' on purpose - Yahoo Finance
 - [Banques centrales et taux] Incertitude entourant la politique de taux d'intérêt de la Fed. - Vietnam.vn
 - [Résultats d'entreprises] NIO (NYSE:NIO) Stock Price Down 4.2% Following Analyst Downgrade - MarketBeat
-- [Défense, énergie, matières premières] MP, USAR Stocks Slide: Pentagon Reportedly Allows Waivers On Chinese Critical Minerals Procurement - Yahoo Finance
-- [Crypto] SOL price on Dec 5, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP price at Dec 5, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com
-- [Crypto] If History Is Any Guide, This Cryptocurrency Will Skyrocket in Price in 2027 - Nasdaq
-- [Anthropic] Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance UK
-- [Bourse de Paris et Europe] CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] La Fed s'apprête à relever ses taux d'intérêt malgré des pertes d'emplois inattendues aux États-Unis - Business AM
-- [Rachats et fusions] In
+- [Défense, énergie, matières premières] MP, USAR Stocks Slide: Pentagon Reportedly Allows Waivers On Chinese Critical Minerals Procurement - Yah
