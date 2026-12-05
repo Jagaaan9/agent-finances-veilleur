@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T10:30:35.504589+00:00",
+ "mis_a_jour": "2026-12-05T10:40:35.677083+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40162.36,
+   "prix": 41493.45,
    "devise": "EUR",
-   "jour_pct": -4.12,
-   "mois_pct": -43.94,
-   "volume": 764.83966491,
-   "volume_relatif": 1.9,
+   "jour_pct": -0.94,
+   "mois_pct": -42.08,
+   "volume": 898.06185534,
+   "volume_relatif": 2.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Earnings Beat Change The Bull Case For CVS Health Stock (CVS) - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdTNmOHd2LU9UaEZnTHZJVlcwRXI5T3VuOTRYLVQ2SW45RFlTSGR4dGRJLUZ1ZGVlTFhycTFzcGtvOUt5UDdNbUVWVjJnN0U4ai04cmJGd1ViZWR4cjFZd1U4X3Q4bmdtOWEzd1VWV1JTSnF1QTBuZ0FHb2Y4bWh0OU9jdkxWQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 09:13:15 GMT",
+   "vu_le": "2026-12-05T10:40:35.677083+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaWZaN3Y4ZTlnZ09jUFdRdGNja1JRMWliSFplQ2FxQmZsVHpFTi04ZE54RlE3SzQwSzBGTUtsR1VSNUVLQW5qYThXUlpzMnR4akFPVGY5ZGlBXzlkYjcxLUdRZXJDMjN0UnJwbktfYmYtNlE5VVNMYUZZUU41UDhJYWc3RkFuQVRQeW12aHRnLUo0Y1FmZEQwTVNRMHpjYlI0cnAxcVhHMm1FMTBEZnRhWDY2c2dhbmRRZEo3enNiWFpxbzhpQ2p2SDhGM3Rkb0FXYkNYbnBDaw?oc=5",
+   "date": "Sat, 05 Dec 2026 01:46:00 GMT",
+   "vu_le": "2026-12-05T10:40:35.677083+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGRWNGVmQmUyZ0hsQU05VFhPZGNUQzhseFhJc3dkNVc2QTNiRWtPVmlTUlZzRTB5OHptQlBlTDdnMUQyYUtmVWN0c24tWmlnUkRrWllRRHNpSWpFclp6RUY2bEYweTFMSTdzQWhNMnJhMmlDakRaSmpNWG9ENk1pUzRBcjZIRlk2Y0VTeElzMDlqcGR5UEo5TU5oTDdnb1A3RmJZ?oc=5",
+   "date": "Sat, 05 Dec 2026 08:11:41 GMT",
+   "vu_le": "2026-12-05T10:40:35.677083+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVk5jaXc1UkhTaDdSRkFCRXFpc05DSWw0WmRXalQwMlVJWks4RzByS3ltTEotOC00ZldQeWF3RTY0eXdreEVGeFNUYzl4TURlMWVVX292cnc1YlJvTTBtV1ZQRHc4WTFkaG12ZG1RdEdoNF9yOWJZX2YwVldpY1VGUkZRTUpxcU9aV29uOXg2d0tQcnFxbUd5WlgtWjRfSWtVZGM3WmhuNDNnbzRO?oc=5",
+   "date": "Sat, 05 Dec 2026 09:07:49 GMT",
+   "vu_le": "2026-12-05T10:40:35.677083+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "L’IPO d’Anthropic rapporte 60 millions de dollars à la ville New York - Le Revenu",
@@ -6439,34 +6467,6 @@
    "titre": "Tech shares slump ahead of Nvidia earnings, Anthropic IPO - AFP.com",
    "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Pbjk3V0VYQVVCR19udUUxSV9QVXBDczJhRlRybFRmZnhZcnNmN1dMU2JpSERQbmNBY3h4b1lQTjhpSUs1cWFVRU82SQ?oc=5",
    "date": "Fri, 04 Dec 2026 16:15:57 GMT",
-   "vu_le": "2026-12-04T17:20:35.660830+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La japonaise Daiichi Life va déployer Mythos d’Anthropic pour sa cybersécurité, rapporte le Nikkei - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZHhlNHhLT19YTUZtSXBpaW5fN0JlbnhmbTE0LVBDVklLay1JMjVYTEhMbWV3QXN4OGo4dndRRmpOMTRmY3pYOUpyX1JLdnp4Q0pyUWQwTWRRMjJUQ1dEMmdMdzBtbFd5QmdWQy1ncTRFUkRVX3dVNV9LQ2R3a0Q0alN1M3dNcWVLNXNnS2FHc1I2RWtLRjUwZXBjRmF5eXp4b0lmSlYwbWtuSU56ZFVMeXRFd0lMcEUyclRVVm00b2JCQUdYVjlaOUZCR0kxbklLbVVfOUY3YmFDcGxNa1VhZTA1ck9tRlZSQXhNTDdqSQ?oc=5",
-   "date": "Fri, 04 Dec 2026 17:08:24 GMT",
-   "vu_le": "2026-12-04T17:20:35.660830+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La compagnie d'assurance japonaise Daiichi Life va déployer Mythos d'Anthropic pour renforcer sa cyberdéfense, - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMlpwbzBwNjhZUGJEb0d6cjh4QUJxSEY5bTBTNjRFa1Fja3VUVVFhUHdXV2puUjBFRElTdGsyaTVIbmQyZTBOSzZJQndvdERHTVNMcmdxLXkzUDNKb3dQVy1WUnlGYzV5dmxfYUY5OTNScWw4YTRqQUhqb0tDLWxSMy16WVhSUjJKSGNqSk5iRFRIMFJFZ3ZwVzVnUjh6WW51a3NrZE1RQ2Y4VU84RUtsMmxET3RjYlNCRk5NVW5oWWtDcWl2T1JwLU5VLUtSSW5zRG1LVGI0YnRBeTRDRE8tVmtNc0JhbHpYdVdxRGtLNDQ2NE11akJLQ2lRcHdpV0pSQmhVNjRhQXl5cmJ5U2MwSENua0JOcGdPUDUwM3picTVRdEF0NXpVRVBHRdIBsAJBVV95cUxNa05KVmFBczdicHk0Q0hrYVZSTjh5d3ZxdUhTTzhLR2w1QmJGc2lvTzI4Sm5KYzJEUUNOaUFKUHVFVm9MSmFkWGZIN1hOejN0LXh4RWNaVV9uRGxHMWJ3SXpNT1FsejBpei1rX3FfVGx5NExjSk96dlc0b21pSDNNZW1EeVFjX3FJRG5Vc09rd3pqN1V4NGlIMElKelBLOU9tYUo4U0JVb3JoUVBoUk16Q3Z4aUsyVFo0RjBZU3NnNGMwOHFiNXZoV3ZGNmtjRFBjUkpDM3hIcjREaVFpTHg5dF9sZXVnTVc2OFZtR2xPQTJfNS1nYThoWVd4d2d0N3RHSlNlR3BsMEh3dmdZTGU4b1daMjFYZmFFQ1Q1S1A2U2hyZWh4V3JJM0RSX1ZjMGFF?oc=5",
-   "date": "Fri, 04 Dec 2026 17:07:27 GMT",
-   "vu_le": "2026-12-04T17:20:35.660830+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "OpenAI Revenue Concerns Trigger AI Stock Selloff - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42MkZsLWMyTWdlbHJJRGJvZWt4VzZGNElSQ2Y5dnZmaUlMeTFyeVhkUnp4NFl5eUJFck5jeGxCeGNwWEw3eGNjcl9Nd1p6ejMtdmdUUWxudGNYdkpWaGQzeGhpLVlVb3d6Y2htOE5EZl9RM2RDek1EN3hMNA?oc=5",
-   "date": "Fri, 04 Dec 2026 15:45:11 GMT",
-   "vu_le": "2026-12-04T17:20:35.660830+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe achève sur une note mitigée une séance bien remplie - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1BwZzB0a3lkLXVBT2Z5ZW56WFJ1Z3pXclNyVzh1d04wZVVEMjQ3Ul9OdUxFRUN0WDJXNkZHQ2o0NWs0VWJjRFpMWmJidUh3RnpCMHA2VklBcGd1a014bzEyMnp1cDY3eGJzN3c1dFVBZjd4SzlXakd5QWpGb2VqcVFaclFsYTlZeHRSdWRQN0FDbU1aMmFzUUtPc2ZkaF9JNzlz?oc=5",
-   "date": "Fri, 04 Dec 2026 17:08:19 GMT",
    "vu_le": "2026-12-04T17:20:35.660830+00:00"
   }
  ],
