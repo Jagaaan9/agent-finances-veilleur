@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T08:10:34.813873+00:00",
+ "mis_a_jour": "2026-12-05T08:20:38.917123+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41433.86,
+   "prix": 41635.49,
    "devise": "EUR",
-   "jour_pct": -1.08,
-   "mois_pct": -42.16,
-   "volume": 537.70979381,
-   "volume_relatif": 1.34,
+   "jour_pct": -0.6,
+   "mois_pct": -41.88,
+   "volume": 557.60027758,
+   "volume_relatif": 1.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin market cap slips under $1T as price plunges to $45,000 - Türkiye Today",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYm1xMHM1WTN6SmEtRktCM1pMZ1VaSHVQQnMyN21mdlhMdVdxUGtKc0hySVk2b2I0ZUtXS2Z4TXEteFJ0UlVMZUJraXBGcFQ2Uk1ZbXlnV0VtX2pMTDVJRnlzTDhmbWFOWFl4U3ZkUHJVZ0RwZFNBSWhFcVByOFpVTUVMNmVlME1UNVF0ZE16emhfQ3RCdXB1TVBpZkhwRm8yUUJpVWVuWFY?oc=5",
+   "date": "Sat, 05 Dec 2026 05:51:31 GMT",
+   "vu_le": "2026-12-05T08:20:38.917123+00:00"
+  },
   {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Elite Space Stocks To Own In December 2026 - Yahoo Finance",
@@ -6461,14 +6468,10 @@
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdXlFQzZZSy1GSWJSTVNYYzlQZFFYUWxrMUpMV1V6cFVyaFZoeWNtTXpHaUZnVEoxM3ZUMGVkRmw2TnpOT0w2M3NRTEpnYXdZQjlxNGQwdEtEX2t5ajBzOVRkeTFmWVdXZDFPeTBXRFVVdmtyaVIyUzR3dTlhcnBkamRfNGxla25qQnFVWDg5QjlrcmNJZHNOc0JRZklrUDhuODRGTUtSLXFjSHl0OVNRRU9EMXZDbUNoLXR6aUFQVDI?oc=5",
    "date": "Fri, 04 Dec 2026 09:14:12 GMT",
    "vu_le": "2026-12-04T16:10:37.412736+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le yen japonais progresse après la surprise des chiffres de l’emploi américain, mais les anticipations inchangées de hausse des taux de la Fed pourraient limiter ses gains - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUmNzNFZTcnFEM0VGTmZkUzRvYjYwSnI4TXZ6WUZFZ2IyazdJMm9GQ0hPQndtaUdZelItQXplRkNUamJIQ3I0MGduSWRDMVpmdmhnYWRDZHZhbEJ3S3BuVGNTb0xFN09zUXRyMlVvMzZYMGZMUm5Ba3BmaHV4UDAwRmtpT3FmYzMxQzQwRUNRTHN0Nk1KYnppcDBfWDk5b3RRVWwzU0NyR1pzcTVaNGt0VWpPdGtRREFCa25PYmhOdl9hTDR1MmpNUFhpUHFLX3ZzeVJhRVh4N0dDYnR6UldnY3hZWHgtZw?oc=5",
-   "date": "Fri, 04 Dec 2026 14:05:50 GMT",
-   "vu_le": "2026-12-04T16:10:37.412736+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests"
+ ]
 }
