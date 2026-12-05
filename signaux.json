@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T07:10:36.248496+00:00",
+ "mis_a_jour": "2026-12-05T07:20:35.706224+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41481.33,
+   "prix": 41636.98,
    "devise": "EUR",
-   "jour_pct": -0.97,
-   "mois_pct": -42.09,
-   "volume": 391.08100621,
-   "volume_relatif": 0.97,
+   "jour_pct": -0.6,
+   "mois_pct": -41.88,
+   "volume": 405.55491116,
+   "volume_relatif": 1.01,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Vonovia (XTRA:VNA) Could Be 34% Undervalued As Bavaria Deal Fuels Growth Narrative - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYVN1anVRdjJXRFZFc3NwWW02enJRUUs0RXhqWjZCOFRKR3NTMW1yX0xWZFVNUjZvSjdGR1V0SlhBbnkwODQ3Z0NJVC1xUk5HSk1ZTnA4bWNOVl9ZUmJQdXo3ZWNMcWpyU1VIZzEzYVNxX2JXR2tEYmxKVGJIaWlua2t2Q3ZGWGo5bGliVkctVDBvSG9wOUVvYUh1YWZYdVRuMW0zTmRwbS1nd2R2MlQ1V25aU1JMWVM4aERnYl9CVExrYUx3Z0RoV3Z3OVFZejJOdnhycUM0Zl9XUGRUS28zWnNyN3d4SjJ5anQxVTA5ZkzSAfYBQVVfeXFMTUJpQ1ZueGxha191YWJzX2JYUjBjMUJaRl9oYVh5UlRHbmEtQlJ6REtOdlhabDNyM1paU19seEpoZ2U1MUhqMTJfQmtQVlBDclhzaE1mTlpVM0JmdGp3S0N0RWQxWk9KaHJIRjh6VEZPLWRSY0dLOXdPTzJ2TmtoemNfUUNkdzllazdiTXJVVy1SVjVsOWJ4dVBSbUo3MlRkRnBVYWJIRWxIYWwycVFndjB5cUhwLXZvYm5XQnczUUo5Vko1VjRaazJOaHpnZ2Zmb25WSmNsRmRQbXAtdkRpRWlQNm0zVFNoQVhOX1A1MHNPZmZIbEVB?oc=5",
+   "date": "Sat, 05 Dec 2026 07:08:08 GMT",
+   "vu_le": "2026-12-05T07:20:35.706224+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic fera son entrée dans le Nasdaq 100 avant Noël - Bourse Direct",
@@ -6460,13 +6467,6 @@
    "titre": "SpaceX Deal Is \"The Only Way To Bail Out Tesla Shareholders,\" Per New Constructs. Now, Tesla's Chair Says \"We Have Not Yet Reached Agreement, And We Cannot Guarantee That We Will\" - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNTGRnd2ZsZWsyaVJPenZxMTM1UkJtUDJaekVQelEzdUgwZFZFbnZ3ZEtnbWVhanJiUjVFMHdkTHJYNVc1UFRsdFBhTHhnbWxkWTlJM01UeG9Dc1ZoZjMtVzNIY2FoMFgyeE1TN2ZVdjV5QnVaZzFMNWtCbkdWWThSVDdhQ1ZOTkFNMEJsR3BQdEw4UVA3emlJekIxbHhlUnM4ZERtQm1SSUc2eXl0VTVCTXFhNFVGYmxwSllXV2xaeFZOaFJlVjhFaTNVbVZIdGJIV3RaY2cwRVREazlJU2ZWLXl2RkhubDFmV3JvN2ZubVBaYy1hSWxaTzFMYXMxYWtvdUFfWlJDbVVGUzktd291cUxuR3JQc1pxQmJ3VEh0dkpDNWVhOUNLVzlUSF95dWdLMnhBajFwZnVtdw?oc=5",
    "date": "Fri, 04 Dec 2026 15:37:00 GMT",
-   "vu_le": "2026-12-04T16:00:37.852297+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "SentinelOne Beat, Raised Guidance, and Still Had Room to Rip After Hours - Money Morning",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS1hqOVhiQjdDcTY0X25ZOVU2aVZITTRHMHUwalliaWIxeGxQMElMMFlhV3liVmtjY1NycDJuanVUWnlPV3JZcjVRZk9rYU5lNHZZX3BXWTlOUXdOc3BBMF9zVlRSRnMwZmVOVWVNekNlQkJlVmZtSTBjYzZOLVJaNmZhb1Q1b19pSGc?oc=5",
-   "date": "Fri, 04 Dec 2026 14:46:17 GMT",
    "vu_le": "2026-12-04T16:00:37.852297+00:00"
   }
  ],
