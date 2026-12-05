@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40185.13 EUR, jour -4.06 %, mois -43.9 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39922.82 EUR, jour -4.69 %, mois -44.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,16 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Is Up 45.8% in a Week. Here's What It Has to Deliver Next. - The Globe and Mail
+- [Anthropic] Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks - Yahoo Finance
+- [Anthropic] Anthropic Investor Warns: AI Extinction Risk Within Years - The Tech Buzz
+- [Chine et Asie] China warns of tech ‘iron curtain’ export curbs - CASRAI
+- [Rachats et fusions] CrowdStrike's USD 43.9 Billion Zscaler Deal: Terms, Timeline and Strategic Logic - kalkine.com
+- [Rachats et fusions] Alalshikh Revives Interest in Derby County Takeover - Demokratis.co.id
+- [Défense, énergie, matières premières] Real estate stocks gain in November despite sharp selloff in broader markets - TradingView
+- [Défense, énergie, matières premières] DPC Holdings PLC (DPC) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] XRP price at Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
 - [Anthropic (FR)] OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Zonebourse
 - [Anthropic (FR)] OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Boursorama
@@ -451,13 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] CBA Share Price Holds at A$176.74 as S&P 500 Falls - JournalArta
 - [Marchés mondiaux] Stock Market Chart: Cybersecurity Gains Top $100 Billion - JournalArta
 - [Chine et Asie] How Honey Traps Work in China - Newsweek
-- [Intelligence artificielle] Nvidia flags Taiwan chip shipments in compliance review - Taipei Times
-- [Intelligence artificielle] Musk says large AI chip rental prices are rising as small-cluster rates fall - Investing.com
-- [Crypto] HYPE price on Dec 5, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Crypto] If Quantum Computers Break Encryption, What Happens to Bitcoin? - Yahoo Finance
-- [Marchés mondiaux] Wall Street records sharp drop as Nvidia sparks fresh AI worries - Virginia Business
-- [Banques centrales et taux] Après la BCE, Christine Lagarde prend les rênes du Forum économique mondial - Yahoo Finance France
-- [Banques centrales et taux] TITRES DU TRÉSOR-Les rendements des bons du Trésor américain reculent alors que les valeurs technologiques s'e - Boursorama
-- [Intelligence artificielle] Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Says - Newsweek
-- [Résultats d'entreprises] UiPath Stock Has The Bull Case Changed After Soft Revenue Guidance - Simply Wall St
-- [Petites valeurs en croissance] Allegro MicroSystems (ALGM) Stock Could Be Cheap On Its 14% Three Year Run - Simply Wall St
