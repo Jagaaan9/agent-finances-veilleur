@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T10:20:35.608699+00:00",
+ "mis_a_jour": "2026-12-05T10:30:35.504589+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41347.81,
+   "prix": 40162.36,
    "devise": "EUR",
-   "jour_pct": -1.29,
-   "mois_pct": -42.28,
-   "volume": 746.99508493,
-   "volume_relatif": 1.86,
+   "jour_pct": -4.12,
+   "mois_pct": -43.94,
+   "volume": 764.83966491,
+   "volume_relatif": 1.9,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "L’IPO d’Anthropic rapporte 60 millions de dollars à la ville New York - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUVM1TGpwSFNMUHJuaGtqNWFaZVpxTUhHNDVza2RGMGVNUmJaV1B3RDE2aVFkTGdQTmRIV2dvQkR5dFJxMWhtbWpacDUyWW0xRUpCVFRHVlhGNWNXQXBzWVRyOEFyTm9aQjFpZDl4LWtrWE5aZ1FWWnUybEhyeFZtTGxRQlpSMzRZeXFwM0pfZ0M0OS1lRFdTRzVpOHFlejhKa0FTT3R5S1ZFRmFlREEwcTU4ZmkwbEhVNHB3bTBR?oc=5",
+   "date": "Fri, 04 Dec 2026 15:29:00 GMT",
+   "vu_le": "2026-12-05T10:30:35.504589+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "London market reaches record high as defensive stocks offset tech selloff - Traders Union",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzhzQlJFcEhicTBVZVFmZGpDRWxFOVpuRHZHSjViQmwzY1p4elR6QkRRcXVYVGtVLUYyWS1wZDBPR3JZN0Rka3JYRzZiWENrX2ZMOC1nVTFHaVFCbjBGb0FubFdUSktuZnI4azc4aWFadVd2X2tLMS1od0Jqc3lXNVB4YVRucnVGOVg0VHY4OGZKdzhPUnRjOQ?oc=5",
+   "date": "Fri, 04 Dec 2026 11:54:31 GMT",
+   "vu_le": "2026-12-05T10:30:35.504589+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "How to Buy Anthropic Stock (ANT) - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ3FneUk4d0xoOXpvakI3c1FONlEwZ0RhVVNDc1pCUDFpczJyWEFjb2JJMjZsUjBvUUhkd1dSQmM2M1cxVmpOdjlxZ01iWk4wUm0wM2Vpb2ZyeHl3OXdlOTFacFZrbEFCYmtQNjItX2xhTmxIVmRMaE44bnJFR3JXX181TERKLXpoTUx3OFZB?oc=5",
@@ -6453,20 +6467,6 @@
    "titre": "L'Europe achève sur une note mitigée une séance bien remplie - ABC Bourse",
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1BwZzB0a3lkLXVBT2Z5ZW56WFJ1Z3pXclNyVzh1d04wZVVEMjQ3Ul9OdUxFRUN0WDJXNkZHQ2o0NWs0VWJjRFpMWmJidUh3RnpCMHA2VklBcGd1a014bzEyMnp1cDY3eGJzN3c1dFVBZjd4SzlXakd5QWpGb2VqcVFaclFsYTlZeHRSdWRQN0FDbU1aMmFzUUtPc2ZkaF9JNzlz?oc=5",
    "date": "Fri, 04 Dec 2026 17:08:19 GMT",
-   "vu_le": "2026-12-04T17:20:35.660830+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia and other AI stocks drag down Wall Street, even as most US stocks rise - Manistee News Advocate",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORFN0WVR3TFExMTVTaHlOaEc2MlpFT2I5ellFelU1ZTlaRm9iRnVuRzh5ZGZta3pBNUR6RHZ5ODJzRURUanNHVWZkSzJuaHh6ejJlZlJaSkwtMnJsWFVtQjB6QXlja1RDU1E1Q2hoUzNpYU9hS20zNmJwclV0LUJEZ1hXNGZidC1OVjBuakV6NFI2WHNMVUtUdmRJaXFHdXMwenFwbVFmREZwb2c?oc=5",
-   "date": "Fri, 04 Dec 2026 15:45:00 GMT",
-   "vu_le": "2026-12-04T17:20:35.660830+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Why SentinelOne stock's 14% surge is about more than the quantum scare - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUlJFRFJKaGd0aHpMbS02SG9MeldEZWxTaVdLNE4wMFUzcWs5R0ViYjRHb1NnMVM1cksybVlYeEl1Sk9sWTlQZzFweVlRbHVRdUVaWC1BOUdTWUFRcnktdTJtbHlqWGxvZzVjNEtMVm9iQWRmRUxMcjJOQzZYMVg3cnpnQThsUFprQUVPZjQ0ZjJOcFRtOTk4TkJ1TjVOdGREWnN2M2tXNkM5YzlacVVVNlZXMDE?oc=5",
-   "date": "Fri, 04 Dec 2026 09:44:58 GMT",
    "vu_le": "2026-12-04T17:20:35.660830+00:00"
   }
  ],

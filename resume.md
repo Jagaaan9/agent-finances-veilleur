@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41347.81 EUR, jour -1.29 %, mois -42.28 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40162.36 EUR, jour -4.12 %, mois -43.94 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] L’IPO d’Anthropic rapporte 60 millions de dollars à la ville New York - Le Revenu
+- [Défense, énergie, matières premières] London market reaches record high as defensive stocks offset tech selloff - Traders Union
 - [Anthropic] How to Buy Anthropic Stock (ANT) - The Motley Fool
 - [Intelligence artificielle] Fact-Checking Trump’s Statements on A.I. - The New York Times
 - [Intelligence artificielle] Micron and Sandisk Can't Make AI Memory Chips Without This Equipment Company. Here's Why Its Stock Could Soar. - Nasdaq
@@ -459,5 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Wall Street Analysts See a 124.44% Upside in D-WAVE QUANTUM (QBTS): Can the Stock Really Move This High? - Yahoo Finance
 - [Bourse de Paris et Europe] CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris - Boursorama
 - [Intelligence artificielle] Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - CNN
-- [Petites valeurs en croissance] Torex Resources (TSX:TXR) Shelf Filing Puts Its Undervalued Narrative Back In Focus - Yahoo Finance
-- [Crypto] SOL price on Dec 4, 2026 at 10pm EST Crypto Prediction Market - Robinhood
