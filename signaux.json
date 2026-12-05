@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T18:20:36.271713+00:00",
+ "mis_a_jour": "2026-12-05T18:30:35.213982+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40762.84,
+   "prix": 40767.01,
    "devise": "EUR",
-   "jour_pct": -2.68,
-   "mois_pct": -43.1,
-   "volume": 1678.94829244,
-   "volume_relatif": 4.18,
+   "jour_pct": -2.67,
+   "mois_pct": -43.09,
+   "volume": 1688.33205709,
+   "volume_relatif": 4.2,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,62 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "OpenAI is leaping blind into its IPO, even with Anthropic paving the way - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0piTVg5UFJCeWt2cGFOazFBM2hnX2RqS1NVb2paSFI2RnpETGkzbkw4MmUwQngydUFaVFVsUWZvY2huZXg0ZVlvNDNYWWxpSlFPbGZoMkpUN2ozcE1UNDFRbTZxcDFXRUQ4V1BpYkJfYnhPZXJBdWhFczkwSTBrZndDQkdLVUZMeEhGU0w0UjBXV1lQVi1nQy1lbjVDc1RLQ1A2QktJQkNlTC0zX3FFY3d5WGs0YXJDcDNaSUZJSW0wYUJHVlZzcGQwMA?oc=5",
+   "date": "Sat, 05 Dec 2026 11:00:00 GMT",
+   "vu_le": "2026-12-05T18:30:35.213982+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMGVoSEJnNXZDR1gwczdZc0N4N2RmUjRQYjBuVUMtN003MUdYeGtnSWhqN2R4Z2RPU21pR2VyZXN2RlB2VmpUQnlWUVpJd0lTYUFqMzY5X3d5TFhyUHFBdHEtdThvNUVfaksyZ0xnelJlRWUyb3YtSWZLeUp5ejkzd1BDSVJhdVJoRVd3emc5Vy1xaVdrU2ZkeVlhSmhuYlZiSUE?oc=5",
+   "date": "Fri, 04 Dec 2026 21:57:12 GMT",
+   "vu_le": "2026-12-05T18:30:35.213982+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Show your passport: EU battery rules add costs and new China tensions - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaWcteWk1cWZQQk52cWRlbU9RUWJFQXZmZFUzeE9LYVF0MHVvdkZEZ0RjSklZR3E0blJTWWFnSldlR0VrWTVZTkZwOWpVdF9RTjFMRlF4V1M0cktMUXQ5b3pyQ0hqLW5tMHhRTjlSdl9kc2NpUU9nNmg0dmEwZHVSOUY4Tnlra3JDWFgta0ticlptTWtvMjI5VmhvN1dDaS0zOVIwMGNHUnVsUG4wSTlMQnh4LWZrTVI2bUpzNTBWblU2c2xFZzM2ajlNbHhUa3pxOHlGcDNGcmw3OTlzYnB5VWNSTU5TX0NiQm9ZUXJQU1pCOTd4dE9yQW5NazZ4WXc?oc=5",
+   "date": "Sat, 05 Dec 2026 07:00:08 GMT",
+   "vu_le": "2026-12-05T18:30:35.213982+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "S&P 500 Forecast: SPX falls as OpenAI concerns weigh on tech ahead of NFP - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcVFBV29pZTNOVWhOeXNvS0p4SFI2Z3hvS3VpU1lVdVk1MDdkNk94cWN6eDVGeVJHTFpBOW5zMTBZNkVtMlVVV2JucmhpTlRiRXNhd0RiQnZEZk9TbFVLNEVBNVhMUXM1SnlWbGFVSDgtRUNlWUNtWW43X21RTFpwZHBNU2pjeGhsZm93eWUwSlg0TWlaOFJzWFN1RENrSVRVdkhkTUMzdTg2Wnl2SkVCS2N6T2stWWdfNENKc0N3?oc=5",
+   "date": "Fri, 04 Dec 2026 21:34:11 GMT",
+   "vu_le": "2026-12-05T18:30:35.213982+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nasdaq Launches Overnight Trading Session, HKEX Accelerates Extended Trading Hours Rollout - 36Kr",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wWVdPcy02NGNsMnJDbDQ0bFpvVG54aVJraGlPWlFjMDBkSGM1Ti1FeGFPMWt3NFhvSkg2UTcyYnltZ0Y1dzRTSW96QUVOV1U3alc0?oc=5",
+   "date": "Sat, 05 Dec 2026 02:04:08 GMT",
+   "vu_le": "2026-12-05T18:30:35.213982+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Orlando company shuts down days before holidays, leaving workers waiting on back pay - WFTV",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWE1WLUNkcTRxSE5fWVI3YldwdlgtWmtaMUoydGdGM0F1RTJiT3VPYzNBaDFEWFhlZXRJLU9yNVhURk5TeEdFSmI2cDloVk56SC10bUlSYXFTVVZQNVgtT0ZIdDVEVGp2UWVKeGUwanhEc2N3VHRLMncta0Z2Q0RKU21tU2JidGc3RC1OTVR4MVJvWDRXTW1NWVF1bU1GOWs4RkdMVmZIQnRSTTAtLVp1LTFxLUxwWVFRaFczWVpOcjNWRkdQd2dsQndfUkllUDRtT0NpaW5zc1BwTDYxeFhOVXJadzZtTXpyMnZj0gHrAUFVX3lxTE5YTVYtQ2RxNHFITl9ZUjdiV3B2WC1aa1oxSjJ0Z0YzQXVFMmJPdU9jM0FoMURYWGVldEktT3I1WFRGTlN4R0VKYjZwOWhWTnpILXRtSVJhcVNVVlA1WC1PRkh0NURUanZRZUp4ZTBqeERzY3dUdEsydy1rRnZDREpTbW1TYmJ0ZzdELU5NVHgxUm9YNFdNbU1ZUXVtTUY5azhGR0xWZkhCdFJNMC0tWnUtMXEtTHBZUVFoVzNZWk5yM1ZGR1B3Z2xCd19SSWVQNG1PQ2lpbnNzUHBMNjF4WE5Vclp3Nm1NenIydmM?oc=5",
+   "date": "Fri, 04 Dec 2026 19:50:08 GMT",
+   "vu_le": "2026-12-05T18:30:35.213982+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "PagerDuty (PD) Shares Jumped, What Is Driving Attention Today? - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTNjMmd3MkRpRTZqamdySHZrMEZyUklfU0FGSVVfc3dWYXBlR0xUaThDQjRORHRiQ29wb212YVMtTnVVVGFLNUxYVjdEMFROZEp1WDNQbEMydGp6Sy04Vjg0U2tVdG95NlYtcXNwSUNIOXNYM0Y4SF8wOWxSR0NhMEZNNE1aWmx0OXhN?oc=5",
+   "date": "Sat, 05 Dec 2026 18:09:06 GMT",
+   "vu_le": "2026-12-05T18:30:35.213982+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQekMtOU1iNFV2bk5nTlBLa0hLLXAzRExwa1BxV0ktbXdvZ05mNDlqa0RrR3laR19MeEFNcUZyNzJGOGk4Zzl3T1A5cWF4aXc5aW5tcWc2cUtjN09qallpUXFBbFVmVXF6WU82OVFjZG1iZEtqaEtwN2FaWXNKcUtTbUhDLUZza0RSN0hnMHY5VFoxQnRpX2d6aXdKTThMTWY4QnhycXdDVmdtTjlyQWhlQkNKXzQ5OWhnQ0c4cEhBS1BGal8zcGlTY1QyMF85LTRGMWd6SHJHclNlcGJzS3p1d0h6Wk4xOEZ5M0E?oc=5",
+   "date": "Sat, 05 Dec 2026 17:57:00 GMT",
+   "vu_le": "2026-12-05T18:30:35.213982+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "North Carolina pension investment in Anthropic gains $700 mn after IPO - Beinsure",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFlkd0lQUXFEVU1kSGpXYmItWVN3VnF2SVNsTi1CV0gwNHMwdDZreUgzR1cteUloNDVRbWw4eDVjQnptRHhKZUNaTEw5ZEpwRlR0MWp3TXhnX2dpRlNOM3EzX1hpS1Zwdll1YzF2Q09BWXpCZHJvZlpEc3B0Z2dkS3R4VU4xdkgtUkNlSVJn?oc=5",
    "date": "Sat, 05 Dec 2026 15:16:07 GMT",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSm9naC04Rk1EQlpkdV9ZUEtjanpNekRqUXRjQ1EzaGYyU2xhTUdMbUJpZV9lb2JRMzFsYnZteTFBRmNZQ0FyT0luX1FXTWdjVHdWMVY4M1oxbXJRcXdqSzZ2QkZqNWtIRnh3WnJnOHFyaE9FMVh6Nk1MYnVERkRfOXJKUGgyNmg3RW1yQWF0VTY?oc=5",
    "date": "Fri, 04 Dec 2026 14:44:00 GMT",
    "vu_le": "2026-12-05T05:40:41.250206+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Snowflake (SNOW) Deepens Its AI Cloud Reach - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPei10QmM4andlOHdzaFlNcjl5dDFjZHZnOXVlNVpUeEpweDJnRzBOLWVtNk5jdFJlWkNSN3ZZSG9pWjhmOG1qRktobEQ4WGdrd0pSZTl5T3FWeFhUNjc4Y2N0T1R1X1NEYmxjMkFLSG1OU2JwN1BodWpZTldOaU9kd1hQb0VoLXhSc3hQdndQZURKTHNtb0hMUXNJQVBmbV9LN3I2dWh2RmZvNDTSAbABQVVfeXFMUDlnZHFZcndWMGFGR0dUWlcwOUF0WWRMbkJHRlpkQnJBQnRPcWstei14N3A5bFBRbkNJWEdfQmNtNGVlVXdkM3QxclFfLUN4Rm93SzlDMXBVYjdGcldWNGRVekFwdWpJU0NyMmg0WU9pV29pU1FNRXRnTXpNUlF6VzJVNkswUVJhaDIxcDFmNFh5OW4tR0RYTU1qcndPSTQ1QzltanFOX3Rtd0hwYmZyTlg?oc=5",
-   "date": "Sat, 05 Dec 2026 05:13:37 GMT",
-   "vu_le": "2026-12-05T05:40:41.250206+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Does Record Revenue Growth Change The Bull Case For EMCOR Group Stock (EME)? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQU295Yl9fNWFTQ0lvOXFpRzVZX3hzVV9xZWI4SE5nQzBaNlRyakRvZ05wWlRfVnYyQUROUWtIOG1SU0RWajFJWlpkaGVGaENvdzNreHBVanphNmFsS18yeFpzMHBINDkydjZUVVF5VVN1Y2JoOTlqVlk2MlBwUkM3MUM4R1VycDlXa1E4dlIzeHVaaTlXa1hLX0ZESzVlVXQzU1BkVTdnam93U1JBZzBTbHdHb2tjYTUxZ3BaYTkzUVNoQy0yTTQ5eWY2STXSAdIBQVVfeXFMTzZLYmdqWmdWbzhEMFlJMmsyV2VhSHN2TzROb2FELW81eGw5bmFhY2llNGRzTEdNTTFVcnJaUE1sNFFFS1dFMXhPcFVDSmtUMm5MRlA3SzU3NEQzRzJUWHZoaVduNktTOVJfV2dDZU5mOHNnNmpPY3JRaHM5X1pwSFY4cENud2R5ZDAtc0g2NWJ0X2RfS2dBczc5MkRfTUpFLWQzNlJqM194X0Z0bU94QUxnejJhV2U1UGx2ajJMRWpBUUhMazk5VXpmTV9ibGdzelpR?oc=5",
-   "date": "Sat, 05 Dec 2026 05:12:28 GMT",
-   "vu_le": "2026-12-05T05:40:41.250206+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "5 world market themes for the week ahead - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS1RkQm1ocXVsdjZ5d3I3S3U5aTh4b2piTjhmLVdsUHVvWFFZSzdwUFFRcGFvWXJsV3BDejhnOU13cHZsTWtYbnU2bGVISzRvMDIxUUtnbDNGQ2E4QmZzYUtKSEx1M25jWDB3ZU85MHdqZ3h6RG92TTF5bnVDMXBEQXR2MGZKMmxmUC1la1oxbUoxVWlzaFB6Q3JzR3FITmlsZVZlcDBvQTNDcDJmcmJDeDBXbTlqZGVPRTFCQzRON2J5OVky0gG-AUFVX3lxTE9pVF9ZWGVJbnlEZThkRHZIMnVBWXZ3MjA0MDNCeWFLa2JSNURXSjlmVHZRZEFDN2FRRlZYY3c2SVhCNzJHUjB5T3ZsaXF4YTZuMTBXTTlILUFTVURnUWRpUGdYVXU4bGRjMkFhSFhVRWRsUkRUZUdBbUpwRTNTZ0JlS21qcmVYeTBrdVVOZzNjMUpNTW95SC02bk51Z0paTmhKV1dXc2c1aFNkTHdaMUM3TFVGTkZKZk5aVmlTckE?oc=5",
-   "date": "Sat, 05 Dec 2026 03:53:00 GMT",
-   "vu_le": "2026-12-05T05:40:41.250206+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Should Not Be Too Big to Fail - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4WGlYcWtHTUJYelBtRjhsWVVjZEZwNHZxUjhQNS0zQVA5eF9KaTNpU1I2eUtjaHNBcHBWVUhXYXU2TElLWWpkblotNnVsUDdxZlRXZGxJY1I5eUhVMmE5TEVkT2ZNZS1mZWVtTF96czZqdHZjejEtbGJpbFQ5UQ?oc=5",
-   "date": "Sat, 05 Dec 2026 02:02:31 GMT",
-   "vu_le": "2026-12-05T05:30:34.886164+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Draganfly Inc. (DPRO.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LLWVnRFNKZWROR19JLVMwR0VVSGhXZ2hjUFlQSXBoNklwTlVZYmg1c1F3ZGJIQkV1TkZZNWVzYzRwazVCOWJaakVQMVByNk1HWTNKdlZn?oc=5",
-   "date": "Fri, 04 Dec 2026 13:58:28 GMT",
-   "vu_le": "2026-12-05T05:30:34.886164+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "KERING Cours Action KER, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jYmZZTEczYXY5cmdWUWNidkszQzI5MnJlOGlGcnBPQUtvb24yVkxJY1dMNFFZd1dxX2hPYTVKVkZKREgwLVZ1QUVkUzdub3RKbEE?oc=5",
-   "date": "Sat, 05 Dec 2026 04:03:54 GMT",
-   "vu_le": "2026-12-05T05:20:36.472030+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVBJMUVPdU9EQ1NrendqcHlqT1h3ek11SmZ4Y1p3WjU4SnBMQlpwLThCS2VkQ3pFNGFEMjRHa2Fzb1Y4ajEyczNkWEllMlZGWjBibUV4SThLYURzb1ZWc0tWbkszeW9aVVVKOGRoQndTaFZBVl9GUlVFYjlsRF9CcVFBTjNLWkJyeFVYek83U2xzRjBDdnhrR3lXQlA4c3Q4Mnc?oc=5",
-   "date": "Sat, 05 Dec 2026 03:14:00 GMT",
-   "vu_le": "2026-12-05T05:20:36.472030+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "ASX 200's 3P Learning (ASX:3PL) Surges Among the Week's Top Gainers - Kalkine Media",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamt2VmdSSHBhM0tkSlpyRWZJWWhxSDdWV2J6dWl1WUJ5MjNwSkpDQVJJYXRCaklwbXlfdTRWV2hCRks4dXBYRU1vMjRIZGdrUkU2aUh0TDhPTm02R0pzQnl5U2JxdlJpb194MXhTZVJEMEota3J5MGRYaG5jSE1JZE1ieGtoOWhhT0NZbzgxaEh3aS1ieV9zRHJqY0s0dVd2VGV5YWVEYw?oc=5",
-   "date": "Fri, 04 Dec 2026 12:01:00 GMT",
-   "vu_le": "2026-12-05T05:10:36.076506+00:00"
   }
  ],
  "erreurs": []

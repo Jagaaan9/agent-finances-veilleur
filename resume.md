@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40762.84 EUR, jour -2.68 %, mois -43.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40767.01 EUR, jour -2.67 %, mois -43.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,14 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] OpenAI is leaping blind into its IPO, even with Anthropic paving the way - Yahoo Finance
+- [Anthropic] Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX - Yahoo Finance
+- [Chine et Asie] Show your passport: EU battery rules add costs and new China tensions - South China Morning Post
+- [Chine et Asie] S&P 500 Forecast: SPX falls as OpenAI concerns weigh on tech ahead of NFP - FOREX.com
+- [Chine et Asie] Nasdaq Launches Overnight Trading Session, HKEX Accelerates Extended Trading Hours Rollout - 36Kr
+- [Rachats et fusions] Orlando company shuts down days before holidays, leaving workers waiting on back pay - WFTV
+- [Résultats d'entreprises] PagerDuty (PD) Shares Jumped, What Is Driving Attention Today? - Yahoo Finance Singapore
+- [Crypto] Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - 24/7 Wall St.
 - [Anthropic] North Carolina pension investment in Anthropic gains $700 mn after IPO - Beinsure
 - [Anthropic (FR)] OpenAI va brûler 45 milliards de dollars de trésorerie en 2026: dépassé par Anthropic, le créateur de ChatGPT presse ses salariés de faire grossir les revenus - BFM
 - [Anthropic (FR)] Wall Street : OpenAI et Nvidia font dérailler le rebond... - Fortuneo
@@ -453,11 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Here's What Anthropic Stock Is Really Worth, According to the "Dean of Valuation" (Hint: It's Overvalued) - The Globe and Mail
 - [Anthropic] Anthropic Stock Storms Into the Nasdaq-100 Index - FinanceFeeds
 - [Résultats d'entreprises] Qualys (QLYS) Could Be 24% Overvalued Following Raised 2026 Guidance - Yahoo Finance
-- [Pays émergents] US NFP Data Shock: Trump Demands Fed Rate Cuts as Gold Rallies - SMEStreet
-- [Défense, énergie, matières premières] Arxis, Inc. (ARXS) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion - Bitcoin News
-- [Anthropic] Did you miss out on the Anthropic IPO? Here’s the date when history says you should buy in - Business Post
-- [Bourse de Paris et Europe] Les Bourses européennes ouvrent sans élan - Bourse Direct
-- [Résultats d'entreprises] Beyond the Encryption Scare: What’s Really Driving Netskope’s 30% Rally - MarketBeat
-- [Résultats d'entreprises] Okta (NASDAQ:OKTA) Rating Lowered to Hold at Zacks Research - MarketBeat
-- [Petites valeurs en croissance] Amazon (AMZN) Stock Looks Undervalued Following Its 73% Three Year Run - Simply Wall St
