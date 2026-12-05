@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T14:10:35.157500+00:00",
+ "mis_a_jour": "2026-12-05T14:20:35.786819+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39871.16,
+   "prix": 40180.63,
    "devise": "EUR",
-   "jour_pct": -4.81,
-   "mois_pct": -44.34,
-   "volume": 1327.60446171,
-   "volume_relatif": 3.3,
+   "jour_pct": -4.07,
+   "mois_pct": -43.91,
+   "volume": 1362.73870365,
+   "volume_relatif": 3.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,55 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbG5aejZfd2F1Zmp2Y2V2S0hfa21xTmtPM0c4REVZVlJfR1JaRHoxT2lRZkcxakhEbGx2VHlLLXhxRmM0ekJTbHhCYzkyTUVRcjZBMHR0ekVMeWVSR2tkODhtbGZUM3dVc18zeDQ0a0p5SmJISTUyaE1OTXNsVnhHUmRGYkVEUmxPOFZTV3ctWkt2bDlQV0pTUFlpU2NDbDE4OW1CeHNiTjMyOVhnbDBjYWRodFJJM1IzSzItc2liQTFBY21YcUxFdWpYWUk3dXR4MlhTYXJ2Zk1uc0ttSndBX21uaHZzSkV1c0E?oc=5",
+   "date": "Fri, 04 Dec 2026 20:48:32 GMT",
+   "vu_le": "2026-12-05T14:20:35.786819+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Les actions de Claude, le « père » de l'IA, sont sur le point de connaître un tournant historique. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT05oTkRvb2VQbmtIUDcxcnJCVlRxVlpqS1JZYkRSeXI1QndVT0VWWl9oZ1ZBQmY0aEhjcF91YmxldlBYOUNObEFjdm04eGEydVg2VVVMRUxiYmk0Qm1XQzRkNlEybThiX1JyT2t4U2ktUWVodmVFTmdRekRscGR5YVA2SQ?oc=5",
+   "date": "Fri, 04 Dec 2026 23:27:25 GMT",
+   "vu_le": "2026-12-05T14:20:35.786819+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les créations d'emplois US chutent de 6 000 en novembre : quel impact pour la Fed ? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WbU5wcGtJOXcyY3ZQd3pFNG9fUXdITWdxLTZVQ24wMmh5U2c4cTlhNGRzNVdHdjBFeWw4bTZfRDVacDNzZkc0VE5fMDdaYk9nNk16TS1Sb2c3dVpWamRuVzlDZnF4dw?oc=5",
+   "date": "Fri, 04 Dec 2026 18:46:54 GMT",
+   "vu_le": "2026-12-05T14:20:35.786819+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia's Key Southeast Asia Partner VSTECS Exposed for China Military Ties as Jensen Huang Admits Chip Smuggling - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBYkI4VDV2QjliZkJjSE5UaXZTQzR5cUVPODIyX1drTTlrMDlVbllmdGExOTVYUURfOUxwTW5yTHl1akIwaHRoNkxpMnZhTEpZUUc2YlBkRFQyVzFhdnlscEMwS3lKMnY0M3F0TVJ6N255TTV2Snc?oc=5",
+   "date": "Sat, 05 Dec 2026 02:05:00 GMT",
+   "vu_le": "2026-12-05T14:20:35.786819+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Brazil receives first in a series of ethanol cargoes amid low stocks, Argus says - marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmJqNjloVC1QeTdCUURPc2dCbFNYdjM0Y01RTE53UXhPRlE0aUpBck1salhZeXJlZ2cyaUhDYW1nem9jZUFWVmhsZ3pWOWVoQ1FaUXF2c3BIOGN3VVNSU0pJdTh6R3V0Qnd5cFp3My1rOUcwNUNmWnJ2UDJXNVVqN3hTaThfTl9nUk9PLUE2eHRIaXRfMDhEZkxCa1gtOHNOeFVtd2dVS1lWNGh6aG9tMV9xQm1Fd1JKQ0g5N2UtaXVhdnZIZG9aanl2NTI?oc=5",
+   "date": "Fri, 04 Dec 2026 19:33:26 GMT",
+   "vu_le": "2026-12-05T14:20:35.786819+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "BlackRock Advantage Emerging Markets Fund Q3 2026 Commentary (BLSIX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSm1JYXVGclUtNFNDdjI5UEczcURVQXVpVFRNa2F3Tkw0TlI2QWxvYlJQR2ZyTTVLTlExaFpmb1JXVnFPdW5Pcm5ZY1hEbU9YTHFrdERkY0FtWjBiRG0wRm52Unl6d09OQ3hsUmFXMkZBNjgxamxFNU9PQ0E0bDRuS2tEdHpxVWZyRGhBdHlHT1VBXzdaYV9rd25TOHRhUmYyMDQ4?oc=5",
+   "date": "Sat, 05 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-05T14:20:35.786819+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Coca-Cola HBC AG Completion of CCBA acquisition - https://www.ccbagroup.com/",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wZXVkQnNZdHBJQ1VBLVM2M2V3czJBLTR6dl9wNmYwd0N5N203TTMxdm0xSzBUcmdWRmg3bUdLVlVGNGxFT1NmRUFhQy1TQmxkUjdLUmJzUjJzaGZwS2kzU09hcVpzYjRiNHhHSHJLcW1SZmUzbzU1Q3dCMkZGTms?oc=5",
+   "date": "Fri, 04 Dec 2026 17:52:47 GMT",
+   "vu_le": "2026-12-05T14:20:35.786819+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic Stock Analysis: Wall Street Sees 20% Upside, but Can Claude Justify the Premium? - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUGhISUVSaFJScHIydW1BaHFPUTlJanFwMTVzY0phcXdhTTdLRE0wNGFsendOb1o5QWExOExUNkZ2TGF0MkJZOFZGUHUwYmNndmFNUjJuSTZWaXBldF81TkhGY0QyRms2WEo0cnpjdHBoWG1vekd5cVJYejBLdFMxdk5QSm1KMldjUHRDNHhhUE1mNWdUVUNqS21zaF9nUjRjVWszbGtTMnRQWndpRDdPWlY0Y1hLazZ2TDlsd0RMQ2h0Q0FpREl2MmNRRjIxcl9vTzNteWR5VHpxZC1tQ09ENmJkeGlLT0VTQmp5Mm5iZjFSaE1KUElfdXZNUUNGNExyZGc?oc=5",
    "date": "Fri, 04 Dec 2026 20:21:25 GMT",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkM5QWl3eE5DSWRhbWNTaVBac2xCYXl5XzVOR3l1b09XeU9fUDd4WGpBbzNfUTQyM2tXaF9UWXU2eEFqdkxSVnl2N0t2UVZGUWNwZ3haLV93UllDalZwcnJCSzdDYjdLZXljMlNiS0VGWVl4bENYWWpaX1RCUXhNbzA1SzJ1MVNFRG1ZRWIycWNJRnpGeXRobjl5Zw?oc=5",
    "date": "Fri, 04 Dec 2026 16:54:26 GMT",
    "vu_le": "2026-12-04T20:00:37.191681+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Anthropic Stock Surged This Week - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRWVRREVadlBOZWU3TktvZHdTNGZzc2FveVM2NVVxQ2VMRjVJT2hqUjQ4NWJxeWRYbUxqZGJxRlNBbFVUZzJGV1htSDJIQkpXdF9RTzJjamhHYVl3OTlMMHZ0OFN3Nk0ydk4xUlpvTTF3N0lEZlFIZ0hNTmpOa3cyRHBZV0RlcFNYdURkekJ5VTg5UU1hRVV0S25zZVdacmp0ZTRGeDU4cloxYXhpTTM0YW1PdDJ5bHdWSC1VVQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:47:15 GMT",
-   "vu_le": "2026-12-04T19:50:39.648989+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nasdaq and S&P 500 open lower as Nvidia leads losses on filing delay - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNXzFzQnUtblFPWjFRR2d6SFZpbnJUX3RYRVB6RE40VVh0ei1PWFJFRnNzdHA4eE5wOXFXLXJka2RMb3pmYnZQZWhIRVpDZHlBRVNVRVNSQU1sWlpMOHZfT2RjUkZDdjJZSzE4TWczRlhCcjVDdWtUaWpVQUNCZ20xX1pHNlhGSFF3ekZZZ0QwakdUeVdjR1ltalpkbnlTbUU?oc=5",
-   "date": "Fri, 04 Dec 2026 14:36:49 GMT",
-   "vu_le": "2026-12-04T19:50:39.648989+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Already Halved, Why Is Bitcoin Down Again Today? Is This the Worst of It? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV0FMdmtST1NvLXNEWnJ0aXVRc05HdVN5dFVCQnlUWU96MGllT2dQeVJDeERTRmxyejlWUEdNbzV1SVZpTFN2THRKeWcxZTlBWklfd1VxRHNrVXpxZmY3T28tMTV6ZDJHVU9taktsUV83SGhuVURMcmdteGRuQm03TXFfRlJIaFJWVExSWXhwS3BzVEVoNlBZWTZsODM?oc=5",
-   "date": "Fri, 04 Dec 2026 17:25:19 GMT",
-   "vu_le": "2026-12-04T19:50:39.648989+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 4, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNXBmZ09fcy0xU2ZIZFFvTHE3eVd0XzN2NEhSOElOTmpkOWdFZXBMdmZPRHNoUVNZVGdmRkF5QWlyMndPQnFCTEZkWVk4X2JCUG8zVDVvaDZ4YTB6eXREanlVZXpWU2JoRTNZUlJNQ1hvcDlKZEhfLW1XY09Pb25Ob1hid0V2RDZhMHVhQmwtSkpXVk5jME9rNDB4bVA4TnBxRS12dk5YcjM0eEdy?oc=5",
-   "date": "Fri, 04 Dec 2026 18:06:40 GMT",
-   "vu_le": "2026-12-04T19:50:39.648989+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Could Satoshi’s Bitcoin Become the Market’s Biggest Supply Shock? What Happens to BTC if the Estimated 1.1 Million Coins Are Stolen? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQkJha2NJbVVmYWJXb0ptMHVqVlZ1RXBkdkg5V1NBX3RrM0ZyVUI4R0NXRTAxazB1VHhkTVZqZV9xR0t2b29ocTlqTUZ6UlVOQ1YxUExMVnRXd3c2MmVJeTVRUU9zRWJnS3VGWFVGWGtoMlRJU3lKUTBOOXlQZTVnUDFQMVN4a3RqX1Y3N3BZNmpPVXZKX1Vxc1VDd0xQM2ZFa3c?oc=5",
-   "date": "Fri, 04 Dec 2026 17:59:56 GMT",
-   "vu_le": "2026-12-04T19:50:39.648989+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Is Up 45.8% in a Week. Here's What It Has to Deliver Next. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVNfVkFRRndYZzBVd3JhaEJOVl8zQXRiczNUaGtxYWFFdHNOLTkzaGxLSFczMHVrX0dNN2owWDhJLW94VUhMcTcteWJVdXBSWmVqXzlsZU9aQ1gwZXFDOXNRTlBFSkp3M3Q3c3E1YS1ZWmdjSE12bEoydUNYNGh3QVRZNkxWQ2NBLVdUbkthZjE1ajlI?oc=5",
-   "date": "Fri, 04 Dec 2026 19:20:02 GMT",
-   "vu_le": "2026-12-04T19:40:36.263923+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Victory Capital: Undervalued Ahead Of Projected 35% First Eagle Earnings Accretion - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeEpNMURzVmZ5OVdvaXVHbmtSX3dBa1lPNnlHOVNIYUNOeWFBTjZsUVd4N3V5eWQySEtDVVJKZHZGeVRQbTdqYlJ5cWpWTGtMSk81TDZFU0REcHRUVzhoVmg0S0dPWUYwVzBiejdVeTFIR3pvRlZLeFQwbnpXNS1rNzBIUV9OUzJwa2JyeVJCUkFHNklfVjdYOGhHVFlYbng5OXhMT3dWNXBkMFR3cExzSlV2T3NNbDBMa0xTazA4Q1NVeThqWVhTTQ?oc=5",
-   "date": "Fri, 04 Dec 2026 19:24:33 GMT",
-   "vu_le": "2026-12-04T19:40:36.263923+00:00"
   }
  ],
  "erreurs": []
