@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T06:30:35.429555+00:00",
+ "mis_a_jour": "2026-12-05T06:40:39.838033+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41420.57,
+   "prix": 41217.98,
    "devise": "EUR",
-   "jour_pct": -1.11,
-   "mois_pct": -42.18,
-   "volume": 305.41618329,
-   "volume_relatif": 0.76,
+   "jour_pct": -1.6,
+   "mois_pct": -42.46,
+   "volume": 330.55378886,
+   "volume_relatif": 0.82,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Oracle's five-year CDS widens to new peak, bond yield hits record high - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeHBUVG94dHpGXzE3ck82RjE5SzZtWG9QLVI0X09pb3VUb0Y2c0Vwb0dHRE5ITkdCRjl6Z0Y5dW9oZ3pUV21vNm5jbFJiaXlpRXJWb2VRY21BYlU2ejdKZFhqLWdGWTVHUXNCTERNYTNNQlhvVl9DaXIyMmZlRlVRa1FTVENBd3RVT1hTblB1SXNtUzY4VnZUZEJLeFo1eUxBTWEtUm9sczRKbWtpUGk3TmZYVEl0OHgyeXhpTjJzWUJvUWhNSzdEZm9aZ0lYVWg0Vm5qeUlxZXNoMTE4dmfSAeMBQVVfeXFMTU5RTmtBZzhVbXBwd3JrOHlaRWhMYTBMYkFXRVEzdnNQMTBnaDZnUjFuenVuV0tvRFlrVWF0M2poOW5LSkJjQkFweWFhWG4xOUd1Qm03VTJqUXp0Y1FUTUI3QmdqQTJuSTY0ZnA5cDRvaUlURndPYlZlQURQMzdPVFVOZTM5NWhCbk1odnJFN280OVpQbUtHbURLYy1GcG4wejFZaTJaaF9FaktCYWdRVmtjX2VCRU16RDZuMU1BOVJQZDJQRTFBOEsxMGlsenptM1p3c2ZsS2JIT2hKTGx6SE1BV0E?oc=5",
+   "date": "Fri, 04 Dec 2026 20:23:42 GMT",
+   "vu_le": "2026-12-05T06:40:39.838033+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "FIRST MANHATTAN CO. LLC. Adds Bridger Aerospace Group Holdings Inc (BAER) -- Shares Look 86% Undervalued on GF Value - GuruFocus",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQam54RzUweVJOdWNqMm5udkwzeGF6UHVfWV9RSTQySDUzUmFyMzdhMXI4RGwydWNqYXRncjR0UkxPY1FFNkE1aktjeGN0Q0tiZ1dOYm92cUtYNTdfTmtuY3I2SXhJWnB0ODRDcC1fZ2x0YnlVa2FkU1lMaFpSeEJUeVg1Mk1rZ2Q2dFFMTlA0RjE4N081V19LcXlZZDdMZWNPQmdadUF2Mng2dlltc3BMUFpuRnVNbk5DRnlBeWtiMFlqMnctZ09yQjZfMVBmN2Q1RnJ1anhzUHZfa0tPb05DYg?oc=5",
+   "date": "Sat, 05 Dec 2026 01:08:34 GMT",
+   "vu_le": "2026-12-05T06:40:39.838033+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Crash Continues as OpenAI Denies Quantum Breakthrough Rumors - Coinpedia",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOTh4Y09CbzhiVmw1R2Z2SlZkYWR3TmdKUWhLYWt4UTVGSHo0cE83bWZ6MlB6anpxaVp0b2Q0UUhtN1RZZm9Ld2tZaF9hMGlqa3RBM0FYd2F6LVJBdWg1NUtvSFh4TWdZZ3kzRmFFVWY4SDJCQjRYdVIyN041ZWVUczN1aHlvRFBxTG9uMWpVM0RvbmtENXd3SWlyWF9iUXkydUVnctIBqgFBVV95cUxPTTAzNTN6ZGhrYk96Z2VtR0REbDdJZ19nZndaSXFMcEFRZFJjNXVXQXlIN1FnOUVCbXQ1azFlZVg4dFFTX2NDS0RGakVMdG9iZGJsZzF1blhEdFgwSmhCSHFpZDlZVTFFOW1hS0cteG5WT0RPUzZXNlBRSVlBX2loR3VuWWtqRDNPUEhmMDBXNU5KRGFYLTRjMFdHQVkyNmlDNVJjOFF0akRjQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 06:03:22 GMT",
+   "vu_le": "2026-12-05T06:40:39.838033+00:00"
+  },
   {
    "sujet": "Introductions en bourse",
    "titre": "OpenAI Reportedly Asks Employees To Target Revenue Over User Base Ahead Of IPO - Stocktwits",
@@ -6446,27 +6467,6 @@
    "titre": "Hong Kong Shares Track Regional Risk Appetite as Technology and Property Concerns Persist - kalkine.ca",
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWGktM19RbWl3NUhHTVdTMXFwbkdKNmJ6S2c2V2hLNVBhN3EzZmRXM3gtY1Z3R043VnN5cEtFY1dqTFBEZl81QTJVYmU4NnJyZGx3ck9ONy1vMkpDeERxU0ZXZUIwVDA4NThRYzhfb2dEVEUtNmJGam1OMXNub09yVzN5SWVFZkdFVUVobi1fMWZXLWcxUmJBM1o1bjViUl93RzByaDVfZWVmcHFkbDJkZHFJV2NPRmRTajExTnhoMkpLUlk5?oc=5",
    "date": "Fri, 04 Dec 2026 15:29:00 GMT",
-   "vu_le": "2026-12-04T15:40:35.907209+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Teams With AI Chip Rival Cerebras To Speed Up AI Agents - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTk0YWlPcmx0bDVpVUNwNHpEaXJxbTRBWWJhdE1pMi1qT3dLSlp6V3dTTW9sQk1ZcHFfdU5kOV9oV29LZk9yV2VsczFvc2VHRXBwZG1fOFIxNmMza0kzZmc3V0I3Y1ZySzE0MjBaZWszM01ZTWtLU0I4UE5WWHJKMXpPWGlPRkN5b2hyTGYtV3ZxQl9oTTg2WTlBWmxQWXhtWGFTZ1lxNDRxY0E2WWI0b3VsV1Y?oc=5",
-   "date": "Fri, 04 Dec 2026 15:29:36 GMT",
-   "vu_le": "2026-12-04T15:40:35.907209+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Marvell Sinks 7% as OpenAI Revenue Shortfall Report Hits AI Chip Stocks - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbWpCdWZ2Z0pGeWJJa0YxNy0zUjBZbXg3RFp0WVZLc3NrWU1QTmdNWFZRYUYycE5lU3UzRmYtRXoyLVlZdWNkUzFvWE1rNm9XVDZVYjRTNkoyVFJCMERzbkJQV25DRjFPcjRld1JDeW9zYnJXd1pzNG1aanZaOWtaZmt6c1FkU200Y2lfSFNVOEdRelpyQUtoeHNR?oc=5",
-   "date": "Fri, 04 Dec 2026 15:11:48 GMT",
-   "vu_le": "2026-12-04T15:40:35.907209+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Stran to Buy Harte Hanks for $4.60 a Share - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTzFwNkhyUVloWkRsVnNWWkV1MVp1OVFBOFFCUjNqOTBiZnlreEZ5b1lPUGctV3BJR2gtM3ozLTg5eTdqT2FlWXNDbmQzeXJRS0JfbXpvbGxSeWFqRzV6MUdVLV9CMmpQanVjN2VjbFRESEcwNkNUUnprVWFVQ3pnR0ZCRnVHWjRDNmg4TUhtbmg?oc=5",
-   "date": "Fri, 04 Dec 2026 10:32:00 GMT",
    "vu_le": "2026-12-04T15:40:35.907209+00:00"
   }
  ],
