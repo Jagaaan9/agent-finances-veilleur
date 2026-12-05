@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T16:30:35.352648+00:00",
+ "mis_a_jour": "2026-12-05T16:40:36.159748+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39281.99,
+   "prix": 39520.51,
    "devise": "EUR",
-   "jour_pct": -6.22,
-   "mois_pct": -45.16,
-   "volume": 1524.27767323,
-   "volume_relatif": 3.79,
+   "jour_pct": -5.65,
+   "mois_pct": -44.83,
+   "volume": 1531.20714938,
+   "volume_relatif": 3.81,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic : peut-on les acheter dans un PEA ou faut-il un compte-titres ? - Meilleurtaux Placement",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUEFtWGJ1TWFiVTk5c1dQdGlIcUxNWTBwb011LWR2Qkhza0ZGSzZFSUhWLXozSW1pSzRxbWg1ZE1xUmh2c0MtVmlvOVZaUHd1VXBTbHpsYXlfdnJkcTJPX3ZHTWtYRGFnQkoteGZmN3Etb2VnWWNEU0hqZUYxQWVycUN4STNjTDQ3Q2dIekJPbFVmN2ZJbHFxWF9tbTA4dE1Tc3FPY3FHbUpWVG5iV1A4NEI4LUtDVHJHeUE2LXRHWl9JOERiTUNj?oc=5",
+   "date": "Sat, 05 Dec 2026 05:38:21 GMT",
+   "vu_le": "2026-12-05T16:40:36.159748+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Wall Street termine en nette baisse, Nvidia inquiète à nouveau - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbHVNNnlnRzlOd2NkSGNnejByM1dyUzBfMGt4clp4YjliVFYxTHdjYkxqdlpNZC1Eb25tSFVXMVFKMUpqempnellWejhxV0drcHIwdzhPdXk5WU5FZVJXanNVX29lTFZRMEpWNERwVk82VHoxNTBCbm1FZFcyc1ZuTFdNOHdXQzBHRllWaFA0SndGcTRVR0RxWGtMYlhVcnUyTjJod05MeG1JSTkxX1BWSEFqb0pCV05yMzhkREdWdnQwa01HU2xZbHlVNGRHcmd1dE02OVVkbHloVEHSAdsBQVVfeXFMT2x1TTZ5Z0c5TndjZEhjZ3owcjNXclMwXzBreHJaeGI5YlRWMUx3Y2JManZaTWQtRG9ubUhVVzFRSjFKanpqZ3pZVno4cVdHa3ByMHc4T3V5OVlORWVSV2pzVV9vZUxWUTBKVjREcFZPNlR6MTUwQm5tRWRXMnNWbkxXTTh3V0MwR0ZZVmhQNEp3RnE0VUdEcVhrTGJYVXJ1Mk4yaHdOTHhtSUk5MV9QVkhBam9KQldOcjM4ZERHVnZ0MGtNR1NsWWx5VTRkR3JndXRNNjlVZGx5aFRB?oc=5",
+   "date": "Fri, 04 Dec 2026 21:14:41 GMT",
+   "vu_le": "2026-12-05T16:40:36.159748+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise - Anchorage Daily News",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdHBzQm8tUHF2RHgybVNqbGRiZTRESENCaXlyMk10Q1BrTjZ0TzZQMjFVeUgxYUpKNDZfZmprM3pxS1JvYnBGZkg1SWtWZXc5OHJrS0wxLVlYdHpUbkZ2cnJmczJFQzJXZ2w4blFyT2t4OTlPVngzT3NNeFlwQXByOE9rRlRSMVZleTdIMVFHSlBHNHZqaW9tU25scFNqYjNJb3ZtN3BJLVZUdC1XYks2SExfQzBKNnl5Smc?oc=5",
+   "date": "Sat, 05 Dec 2026 09:21:07 GMT",
+   "vu_le": "2026-12-05T16:40:36.159748+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Can Affordable Packaging and New Products Drive Growth Beyond Coca-Cola’s (KO) Core Soft Drinks Business? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHRxX0dXZnRnUURCMGpETW45UWJZdk5kbmU4NFE2TXA4UzdabUt1dEdlRzFhZ0ZYT2FFdm8tdGpmNUw0NzRjbWprWlN5Wm50R091a0VManY1WVo3SFVEMloyZXZVUnhVTEdxTU1jM3FEZmJsYm1CSGZfa1dBcU1VU0VwdURtb2YwMk9Zak8ta21fSXFlRmZCcGQ2UnhZdnl3dTNZUGVjbmoxdlE?oc=5",
+   "date": "Sat, 05 Dec 2026 02:08:00 GMT",
+   "vu_le": "2026-12-05T16:40:36.159748+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "WLEM ETF Holdings List — DUS:WLEM - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLR29nMTRGV2p6Z2VPekR5WjZKX2RuTWxWbHdKY1E2cmp5TDdJek96WkxGSG9FbmVoZUhRMUVfOXdrcnBCdm0yWHYyT3M0elhTYVlsWGh4SVo3M3g4alZYMjRSQlQ?oc=5",
+   "date": "Fri, 04 Dec 2026 19:02:43 GMT",
+   "vu_le": "2026-12-05T16:40:36.159748+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Le CAC 40 stoppe sa série, l'IA questionne encore - Zonebourse",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWW5OT1VFQTZpTndmSWVucU5VYXV4WnBiaHppSmpJRHZQYkJrVmNQMFBVdVhicVZSbFJ5RXJJRmVGMll5SzFsNHZGSWRsWXJ0dmhkVXFiSXFObW5HQk9EaWFQQTJ2a0lhU1Vod2dYUHZtWTJ0VTNxcGFIclAzSmVoOE1uTmQxeWZlRkRuQlJrbUhwXzc5YzBzWjZYOWtWOGozb09JVw?oc=5",
    "date": "Fri, 04 Dec 2026 11:02:56 GMT",
    "vu_le": "2026-12-04T23:10:36.239057+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia's 'core strategic partner' in Asia is part-owned by China, has military links:... - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOa1pyYk1XQUVKY0xiaUN3UkZzRmhBN0JXZDhrMTlwdE0zbG5Yb1hCQTF4ZVNFc09VcGQ5NktYc211ZEhoallEeWtlemZWNTBvWmZ0MmdaaHRUNUhMVURwSHFFdVBvN1d4UzdpX2JlUURCSjRlWm1aSE85U0lVUWY3OFdnamxXZTJiZHlXWUNiMmRQbjVPcnlsTXllNm9CSi1YTzIyMVZVZDZDZ0JCc0tCQ2F0TndqV0l1bjJHVENPU2lqS2w4aThja2pvSGFScXF0ajk3RVR5UEpOOURULXZaNlJKWdIB4wFBVV95cUxOa1pyYk1XQUVKY0xiaUN3UkZzRmhBN0JXZDhrMTlwdE0zbG5Yb1hCQTF4ZVNFc09VcGQ5NktYc211ZEhoallEeWtlemZWNTBvWmZ0MmdaaHRUNUhMVURwSHFFdVBvN1d4UzdpX2JlUURCSjRlWm1aSE85U0lVUWY3OFdnamxXZTJiZHlXWUNiMmRQbjVPcnlsTXllNm9CSi1YTzIyMVZVZDZDZ0JCc0tCQ2F0TndqV0l1bjJHVENPU2lqS2w4aThja2pvSGFScXF0ajk3RVR5UEpOOURULXZaNlJKWQ?oc=5",
-   "date": "Fri, 04 Dec 2026 22:06:54 GMT",
-   "vu_le": "2026-12-04T23:10:36.239057+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS2ZoM0luNkJ1eWFnRkxwNlNUSTBxU2RGaERTaElNUEljMW9pblUtbUk4ZFZLWDlvdDZlVUp4UDFuMlVObFhNaENqVVpsRkQwdHlka3RuWFVPUkhQdEV2RFdLbmJCRkRPem1ldWNWMG02andLd3JIM21pemRXYjB4VXFuUlJNVkJibGNaMjFGWE9BdDZGenRpYTdyelRTZ1R3Umsw?oc=5",
-   "date": "Fri, 04 Dec 2026 20:58:56 GMT",
-   "vu_le": "2026-12-04T23:10:36.239057+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Did Earnings Beat Just Shift Palantir Stock Investment Narrative? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaGNnM3lucGUwYjR1cE1udzRVSWlkU3oxLUNZMkdKcWVCLU9KeHV5WFd5ckRRQkx6U1FCMUR4V1J6bmxnLXQ5emRQaDJrMFdyTXFaNnBwZ0pWVGZGaTVtNG02a0Fvdk9UaC1CM0R2VlZKVFNiSVVzMU1DTnA4QjFJWmg0ckl6MkxNczBqc1NncGtFb3dTUGo5bG9zTnEzRms1Sk5XWXdHd3ZZdDN2TTctTUVESkxpUWlMZ3dkcHk1TGpqNUVhQXJCY09OZTFXTjY5Q3padW82ckl4VmxH0gHcAUFVX3lxTE1oY2czeW5wZTBiNHVwTW53NFVJaWRTejEtQ1kyR0pxZUItT0p4dXlYV3lyRFFCTHpTUUIxRHhXUnpubGctdDl6ZFBoMmswV3JNcVo2cHBnSlZUZkZpNW00bTZrQW92T1RoLUIzRHZWVkpUU2JJVXMxTUNOcDhCMUlaaDRySXoyTE1zMGpzU2dwa0Vvd1NQajlsb3NOcTNGazVKTldZd0d3dll0M3ZNNy1NRURKTGlRaUxnd2RweTVMamo1RWFBckJjT05lMVdONjlDelp1bzZySXhWbEc?oc=5",
-   "date": "Fri, 04 Dec 2026 11:12:28 GMT",
-   "vu_le": "2026-12-04T23:00:36.900373+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUI3UEtmR045WWh0NGVKZHEtZlV1c2g1V1Jyd2R4RTRFdHY2SGtHemVSZ0lhMHF2czB0ZlR4TktlWXlHcVFZNy03MkNTS3hBeWJjRFAwaDd3RndRRWJWYWV1QzczM19VZGhjUmFsTFQ3aTNzb3Nwc1kzeXdlMl9qdTlURXJvU0FOemMtaTZqNDBEbDAtdkVnS2NaTVlxV1RVdmhBYjRaSUZMTnRJblpZX05FVXJicklhOHJ3Q0daMA?oc=5",
-   "date": "Fri, 04 Dec 2026 22:34:00 GMT",
-   "vu_le": "2026-12-04T23:00:36.900373+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Selloff Worsens. Even Elon Musk Can’t Stop It. - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU1ROMWs4SHNnN1M4SWF5bHk4TDlYR0tER3hTNGRBSG1oTjFhUHM1ejZsamx3TE8wbWtLQkpoSjlnbG9IZXhjLVBFY3Q0M1BYVU04NDhPRVcxWVFsaTlsUnotdC04MHVvcVVMQm1ZZ3BpNzZiY0ZWTmdFUklJMmR2ZzljOE5hMzdVYVE?oc=5",
-   "date": "Fri, 04 Dec 2026 20:59:00 GMT",
-   "vu_le": "2026-12-04T23:00:36.900373+00:00"
   }
  ],
  "erreurs": []
