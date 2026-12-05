@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39520.51 EUR, jour -5.65 %, mois -44.83 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39741.35 EUR, jour -5.12 %, mois -44.52 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] La Bourse de Paris termine en légère baisse - France 24
+- [Bourse de Paris et Europe] Climat et environnement : 59% des groupes du CAC 40 intègrent la Liste A 2026 du CDP - Bourse Direct
+- [Banques centrales et taux] La Bourse de Paris termine en légère baisse - tv5monde
 - [Anthropic (FR)] Anthropic : peut-on les acheter dans un PEA ou faut-il un compte-titres ? - Meilleurtaux Placement
 - [Banques centrales et taux] Wall Street termine en nette baisse, Nvidia inquiète à nouveau - Boursorama
 - [Intelligence artificielle] Nvidia, other AI stocks drag down Wall Street, even as most stocks rise - Anchorage Daily News
@@ -458,6 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade - Bitcoin Magazine
 - [Chine et Asie] Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - Yahoo Finance
 - [Rachats et fusions] Experts scoff at UPMC raising antitrust objections about AHN-St. Clair deal - TribLIVE.com
-- [Pays émergents] Indigo Paints surges 65% after InvestingPro Fair Value call By Investing.com - Investing.com India
-- [Défense, énergie, matières premières] Electro Optic Systems Holdings Limited (EOS.AX) stock price, news, quote and history - Yahoo Finance Singapore
-- [Crypto] Mark Cuban Admits “I Was Wrong. It Never Happened” About One Potential Crypto Application, As Bitcoin Falls To Its Lowest Level Since 2024 - Yahoo Finance

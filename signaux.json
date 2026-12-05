@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T16:40:36.159748+00:00",
+ "mis_a_jour": "2026-12-05T16:50:36.633313+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39520.51,
+   "prix": 39741.35,
    "devise": "EUR",
-   "jour_pct": -5.65,
-   "mois_pct": -44.83,
-   "volume": 1531.20714938,
-   "volume_relatif": 3.81,
+   "jour_pct": -5.12,
+   "mois_pct": -44.52,
+   "volume": 1540.66402652,
+   "volume_relatif": 3.83,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris termine en légère baisse - France 24",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNEZ6VHdRS2FHUW1PaDU4LXY4RXlUaktTY3c5M2pzeTNaYjlYRnNMRWpLYm1tZ3UxdERUamtMQUIzbUxPWTd6RnFRUjhPNC1iTlFRUzlTX3J0WDBwQVNlTnlSMHNNdUtBbGhzMk5hdG9hZGh0X2EtQ2lHNnp6Y005QUgtVWphUDNDVUI3UHJJOUxMakFQUjI2ME5wZUx1dGtsR29yLXlETnRodw?oc=5",
+   "date": "Fri, 04 Dec 2026 17:47:29 GMT",
+   "vu_le": "2026-12-05T16:50:36.633313+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Climat et environnement : 59% des groupes du CAC 40 intègrent la Liste A 2026 du CDP - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPUEdLMkdWOVBwZGVxY0hGVW00RV9HZEgtMnM0UTZoenlmOHZ3R2JudVctVjNqdHFRV3NjWXMzZ1U0MktDR01VT0h1Y09Xa0cteEt0a1QzcHZuZ1lIc3ZLaTRsWWZnVUJGaGRMNWdCS1l3NVZISTl6c1NZXzlwMG5SNDNJX2thZFEyU21KRkhnM1dPc1FJbkJiNlQxbUFKV0t2RUMzRjE1TjIwcC02MzRhakpuYktLMU5jYUtfdVdHN3V5WjNENlpfV1Y3OFhXQjhDcGhueEZ0SF9RNldEMmJYWUtvb0swUHNKYlI4QzVMTzg1VFBLRUR2ZlROMDZJd0QzbDlab3NFNGEzbVJfWjFPdEREc2R2eUhyN1BjZ19HYTF3ZUdReV8ydnVHTS0wdTVfWFBJ?oc=5",
+   "date": "Fri, 04 Dec 2026 22:05:00 GMT",
+   "vu_le": "2026-12-05T16:50:36.633313+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Bourse de Paris termine en légère baisse - tv5monde",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTnNUajAxM0V0SkZJZk5QRW1HYVhOazJVc2I1ckQ1OEs3MmZGOWRjdHdZZ0RxNC1vM1V2T2RWb21HSE9QR1htTVNzeHcyZXNmSjdXR3FCYzA3MF95Tmx6VFhTeGlUY3JwTEZzMDJLMWJ2WDlIS0tDNTlvQjQ1bjQ4c3N1X0RTVlhndXpSMWNhenZ5M2NTV1FGZGxoeHlwQQ?oc=5",
+   "date": "Fri, 04 Dec 2026 16:56:00 GMT",
+   "vu_le": "2026-12-05T16:50:36.633313+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic : peut-on les acheter dans un PEA ou faut-il un compte-titres ? - Meilleurtaux Placement",
    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUEFtWGJ1TWFiVTk5c1dQdGlIcUxNWTBwb011LWR2Qkhza0ZGSzZFSUhWLXozSW1pSzRxbWg1ZE1xUmh2c0MtVmlvOVZaUHd1VXBTbHpsYXlfdnJkcTJPX3ZHTWtYRGFnQkoteGZmN3Etb2VnWWNEU0hqZUYxQWVycUN4STNjTDQ3Q2dIekJPbFVmN2ZJbHFxWF9tbTA4dE1Tc3FPY3FHbUpWVG5iV1A4NEI4LUtDVHJHeUE2LXRHWl9JOERiTUNj?oc=5",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS2FNOEtnUmdsYU10Q0Q1TktMZmFlRWhxdkRreGFZYUswdkQ3LWVmZDBaSDNXS29GeWdZRzhDSXBvM2VnVmJDWFBZRmFpU1FhNEdFNkZEbDR5cUNuNkU3VGhtYVFldE9jQjlJdlg0bEprb1d1eXdVa1NMaVdYVzdORndBYmFiYksxcHBVTjZzaHhWM1dpX1I4ZDJZcUF1NFhXc1ZUQ1NIN0VjczdGY1E3X1BQWG1Da1pUcnNEZHJ6bFBsRXpzTFFTc18wQjhxYWhvbnBZ0gHYAUFVX3lxTE16c1ZvR3NYZlR5b3JtUk43cnU5c3Q3cjBJODE4a1BZcWE1c3lFRnJtQlYtMlJmWDdib08tLTdtTjBVQlc2TVlBSlAyUnRmdUw2Tk93SkpvbG5DM3ZzdF9vVkJQRjQxMUhUVTNPSUJrREVEdE9FZG1pSnBTRjh2UWxjNUN1amlROE5sWDFUMUxSYzYweF9aemRuWU9IUk14N0tSV2dzZlBXUnZOVW90VDVjUXIzQVEzOThHVTlUT0xiZ3R0c2hmUG4tcUdJNUk2cTZZODhsR1l2Yw?oc=5",
    "date": "Fri, 04 Dec 2026 23:14:13 GMT",
    "vu_le": "2026-12-04T23:40:35.286320+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Why Bitcoin Keeps Falling - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Bam9qdUxxVURaUHgxMjl5ZmU3Z1dtZkdBLUtZb2ZyaHJrT3JOSFNQN21hUXhJdUZzZ19Eb2VISGRGUHVUNkU0aHpBTmdzTGROOTJzUVVvX2xhOWFfUXpnblUtNWNDd0ZGMGFiTGRkVTZKZHZ1dFVz?oc=5",
-   "date": "Fri, 04 Dec 2026 22:45:02 GMT",
-   "vu_le": "2026-12-04T23:20:35.077388+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Anthropic Stock Surged This Week - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT0lvUUNPczRQZ280RElKN0cyWTF3M3FjSUFUcHZVckwzRHBmRlVOWURYcFhyUDJYWlM0OHFJMlhCVWVmYkZ0TGtnclVDWnpxbTJ0dzBqczN0eTR1OFk3NUgweXFxVjBwRDlpQmVual9qbmlBSFpwcVZKQ01YTXpsVlFoLVpzNm16eVNsNTk2ZW1zVUJncF9mYXlEUWVWWlZFMzB6aUF4Q1d5aWZGQzZOdnZseXdpb25CRjJ2UWlocw?oc=5",
-   "date": "Fri, 04 Dec 2026 18:47:15 GMT",
-   "vu_le": "2026-12-04T23:10:36.239057+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "ChinaAMC Hang Seng Biotech ETF To Debut On Bursa On Dec 7 - BusinessToday Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWW5OT1VFQTZpTndmSWVucU5VYXV4WnBiaHppSmpJRHZQYkJrVmNQMFBVdVhicVZSbFJ5RXJJRmVGMll5SzFsNHZGSWRsWXJ0dmhkVXFiSXFObW5HQk9EaWFQQTJ2a0lhU1Vod2dYUHZtWTJ0VTNxcGFIclAzSmVoOE1uTmQxeWZlRkRuQlJrbUhwXzc5YzBzWjZYOWtWOGozb09JVw?oc=5",
-   "date": "Fri, 04 Dec 2026 11:02:56 GMT",
-   "vu_le": "2026-12-04T23:10:36.239057+00:00"
   }
  ],
  "erreurs": []
