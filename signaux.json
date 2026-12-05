@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T03:00:35.227558+00:00",
+ "mis_a_jour": "2026-12-05T03:10:36.628618+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40677.86,
+   "prix": 40532.22,
    "devise": "EUR",
-   "jour_pct": -2.89,
-   "mois_pct": -43.22,
-   "volume": 194.49506113,
-   "volume_relatif": 0.48,
+   "jour_pct": -3.23,
+   "mois_pct": -43.42,
+   "volume": 197.10303536,
+   "volume_relatif": 0.49,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why Broadcom Is Morgan Stanley’s New Top AI Chip Stock - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMHFZbXRyRFQzeUVsTlFOOWhfVklCWXJWdWxVSG5QS3JWZEhhYnpYTEI5Zl8zTHNja3FERU5uUUk4dkYtTTFlQWpFWTh0MlYxM2ZEczIzSHc0U1ZBdHUyOC1rSXpGUUlsMl9kZU1xZlExM29uVlZmWHlMM0RQU3paRnduMHk5MG1tT3gtOUlRZzRCbmdoLVVTQjVhUQ?oc=5",
+   "date": "Fri, 04 Dec 2026 20:47:07 GMT",
+   "vu_le": "2026-12-05T03:10:36.628618+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Has Lost 62% of Its Value. Warren Buffett's $25 Offer Looks Smarter Than Ever. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPem12ZnRTM2d1RkxSQ0hLdDdkNEJsRTVYZjZVOGlqOVc4UUl6b2tpc1hkSnk5N1kwek1lYVFJYkdkbzRlQWhjajM5QV9UV1hrMVdzWUVZLWE3M3VHbDhvblZlejA4bm5VdWE0Rjg3bjlzX01DSDBZaFlJTldQQ3VCQnMzMXA0MWRFSjhBcy1HOS1YODFqcHdQc0l5NC1xWTNXVzJzUWZCQkM?oc=5",
+   "date": "Fri, 04 Dec 2026 22:42:00 GMT",
+   "vu_le": "2026-12-05T03:10:36.628618+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "OpenAI Revenue Growth Stalls Near $50 Billion, Sparking AI Stock Selloff - BigGo Finance",
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsanhRaWNpUXM5N3c2a0lFYkQ4UGxGUVVfZ2ZDaGRkSWJidVloQm95QklvdlNqRlJfTkZYQXBSRVdYalZ0by1zaW54bDJaY01TZmlZTmNPLWlkNjJmeUpxT0xDTHJoNU85Z1BLMEQwU2xCQVM5aEE?oc=5",
@@ -6453,20 +6467,6 @@
    "titre": "Introduction en Bourse d’Anthropic : dates et montants - NeoTeo",
    "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM0d5X2h0TTlscTRxd3FMRTcycWF0YlVZSGg3TUt5VTk5b09Nd3E0ekRjS3lhQjQ1czlibG1PampQZU1hVG90VVh1STlJMi1OaWRYaEJHZmhodlo2cU9CUmtuQXFIVFRQUndmQ3Q5YXpDLUQtUEtTV29hTlJuVThWaV8xWQ?oc=5",
    "date": "Fri, 04 Dec 2026 13:51:57 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les marchés boursiers sont sous pression, les craintes liées à la cybersécurité et à l'IA pesant sur le moral - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxPcFcyRm1SYmFMdmQ2WVBKci1WNkZjZjE3TjhTZjRUOXdocHVISDl6UTUyN1R2TXhkWEJraVNVa2NQUGNTUHkxcVJweE1abnpoSGFVN3NfOXFJTkdIa1dKVmh1SEtNc1dqaGhfemFTSlAxMTMwVDVWMVEwUWp4eFBqLXI3aHBBNXVQRXp1ejlxcHNnODc5enhlYjg2c3pzbDRGbTFJRnN3SW1kbzRnWWpkYUZzWEl3akk0RE1EVmI1TFlaNHg2M05PWHJ2MTJ6VWhvSm1qckpkVkV6eTFGVWVKajhaM0hSaTZWbmtxcjNvd1hneElqZFZpa0xqYWh3Mk93NHV2a0k4dzA5VnZDVDd2SDhMakFFQ3E2R08weTBRS3BfcjJLbndweGFubDFSZzZBMDJPVGZYVG85bklSdnNudG96aFVMRk9IajFCTFA5SWV4WG5oYkZTaDZmTVc2Q0xuY0ZzeC1yemNSNXdsaXJPMTByX00wSzU0LVBR0gH7AkFVX3lxTE9wVzJGbVJiYUx2ZDZZUEpyLVY2RmNmMTdOOFNmNFQ5d2hwdUhIOXpRNTI3VHZNeGRYQmtpU1VrY1BQY1NQeTFxUnB4TVpuemhIYVU3c185cUlOR0hrV0pWaHVIS01zV2poaF96YVNKUDExMzBUNVYxUTBRanh4UGotcjdocEE1dVBFenV6OXFwc2c4Nzl6eGViODZzenNsNEZtMUlGc3dJbWRvNGdZamRhRnNYSXdqSTRETURWYjVMWVo0eDYzTk9YcnYxMnpVaG9KbWpySmRWRXp5MUZVZUpqOFozSFJpNlZua3FyM293WGd4SWpkVmlrTGphaHcyT3c0dXZrSTh3MDlWdkNUN3ZIOExqQUVDcTZHTzB5MFFLcF9yMktud3B4YW5sMVJnNkEwMk9UZlhUbzluSVJ2c250b3poVUxGT0hqMUJMUDlJZXhYbmhiRlNoNmZNVzZDTG5jRnN4LXJ6Y1I1d2xpck8xMHJfTTBLNTQtUFE?oc=5",
-   "date": "Fri, 04 Dec 2026 10:22:33 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar monte encore avant le rapport officiel sur l'emploi américain - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MenRvU2pyZ3JaQ2dfOEFkZE5VSlppZHFEXzA1ZUxXUjZyQklJOGJYanNYZHBWeDJ4NzlrZ2Z3elBoT1RZZksyYVd5TUx6dVZBeEhNV1lzd1hlb18yZFBjME5n?oc=5",
-   "date": "Fri, 04 Dec 2026 12:56:18 GMT",
    "vu_le": "2026-12-04T14:00:43.827617+00:00"
   }
  ],
