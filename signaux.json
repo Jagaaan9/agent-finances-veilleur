@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T10:40:35.677083+00:00",
+ "mis_a_jour": "2026-12-05T10:50:35.825339+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41493.45,
+   "prix": 40715.4,
    "devise": "EUR",
-   "jour_pct": -0.94,
-   "mois_pct": -42.08,
-   "volume": 898.06185534,
-   "volume_relatif": 2.23,
+   "jour_pct": -2.8,
+   "mois_pct": -43.16,
+   "volume": 920.09498382,
+   "volume_relatif": 2.29,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Les modèles IA d’Anthropic et d’OpenAI exposés à des risques de cyberattaques étatiques, d’après des évaluations de sécurité - Le Figaro",
+   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcDg1VkE4TlRRb0FMeFhEcG4tX0luQl8yZmZKWmprMEJGOUpxRzEzV3dXdmgxY2J0MHUyWmgwUlBtbXJUaGx0REp4aGhSeE9GcGx6Y3hEOXd4YW1NUkdCa29pcm0zWEZsRDEwc0p3cGpTc0VFOWMzOVBLUmVnM0xCY2RjR1JibEdhR1lnem9tUkNqT1NtT3hxbFRyeVAxYVFUUTlaam5yZlpwQlp3eU85bEtjbzhWcV9hN2FFZnVINFlBYTdIaTl2RG1TWlNRWUtfeTRhamp0eVVORUtVTVhrTktEOWU2Sk4zV2VyOHljNXZDNE5CUjd1Nkx0bzVrZzR5UE5ITA?oc=5",
+   "date": "Fri, 04 Dec 2026 21:32:26 GMT",
+   "vu_le": "2026-12-05T10:50:35.825339+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Holmarcom, AtlantaSanad Launch Mandatory Takeover Bid for Remaining BMCI Shares - Barlaman Today",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWTk3dFNOaVFRRXdENVBJOEdKdVctdkxzSzdNendrM0UwSGdIc2JqQlp5TmFKb3JmaVpwdTdTUnJNQUdLUGp1UUo4SmRDaFZWdjdUb3FOb0RFM05icF8wdnBsbjNJY1FBd2YyaXd6SFpxdFNYNjdRdzJkWnZzMENMczM3TlhoUEVkcmhOeFVReDdtbUlhTDhvcDRjb1ZpTndTeUZRcm8walJtY2lXdTNkY0FwODV0Rkx2Y3o1bXlR?oc=5",
+   "date": "Sat, 05 Dec 2026 10:00:23 GMT",
+   "vu_le": "2026-12-05T10:50:35.825339+00:00"
+  },
   {
    "sujet": "Résultats d'entreprises",
    "titre": "Earnings Beat Change The Bull Case For CVS Health Stock (CVS) - Yahoo Finance Singapore",
@@ -6454,20 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JY1VNODVyako1YUxhUEtNRXp6dVpBcVZPMGRFTElKc2FXVUV5Y3Z3Nm44blNjRmZibVBGT29iOFRYN1REcU9WLTktX2ExeXd1a3dmeVVlbzJDZFB2Y2c?oc=5",
    "date": "Fri, 04 Dec 2026 06:22:00 GMT",
    "vu_le": "2026-12-04T17:30:38.048465+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Strategy’s Saylor Calls Bitcoin Quantum Fears a Marketing Campaign for Anthropic - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaUlSMnpXdmNZYjNDYlVTTDJ1dmo1OTVHdnlvUkJuZEFLaFRLUy14S3dweTV4ZVlmQjV1eHFJbk13NHE1V3hJN01TZjl0ZWRPbTRPZXhKby1hQ2NMLW4yWUhKcmFSSFhDSENHX3JRTEJ6b3JOQWd6eWd0aWl0Q1B1R3ZKcTN5SDhNWEMtZHI2eF9IQldlZWRVZU81dXFvTXFMblRucg?oc=5",
-   "date": "Fri, 04 Dec 2026 16:16:00 GMT",
-   "vu_le": "2026-12-04T17:30:38.048465+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Tech shares slump ahead of Nvidia earnings, Anthropic IPO - AFP.com",
-   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Pbjk3V0VYQVVCR19udUUxSV9QVXBDczJhRlRybFRmZnhZcnNmN1dMU2JpSERQbmNBY3h4b1lQTjhpSUs1cWFVRU82SQ?oc=5",
-   "date": "Fri, 04 Dec 2026 16:15:57 GMT",
-   "vu_le": "2026-12-04T17:20:35.660830+00:00"
   }
  ],
  "erreurs": []
