@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T12:10:41.619635+00:00",
+ "mis_a_jour": "2026-12-05T12:20:35.079374+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39675.06,
+   "prix": 39435.44,
    "devise": "EUR",
-   "jour_pct": -5.28,
-   "mois_pct": -44.62,
-   "volume": 1039.58446278,
-   "volume_relatif": 2.59,
+   "jour_pct": -5.85,
+   "mois_pct": -44.95,
+   "volume": 1050.18240808,
+   "volume_relatif": 2.61,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Stocks Slide as AI Concerns Deepen Technology Selloff - Limapagi",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKeERCb0g3QVo0QmtOOWMzOHAzTmlqeFFsMjc4QUxHVWJQQ3lOVWQtRnVONXFURnEyR3p6WHJEVG9UdmhLMTJTWndJYjIta1ZLSTJpWmRzaEJqZGszTGtXZHRURUtTcVNJZkE?oc=5",
+   "date": "Fri, 04 Dec 2026 23:59:00 GMT",
+   "vu_le": "2026-12-05T12:20:35.079374+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "RBC says network connectivity is AI's next big chip opportunity (NVDA:NASDAQ) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZk56U0NHSlNkMXYwNElUeFRuMVYwdW04Y1luV25tdG12OUR5X0lnRi02dWM5MDA0ZEtaMVM5Z2NDQWI1cVo2TkVaRG1Ram9WTUVweTVOQjVUM2NIMW5wZzc3ZDNRakh5Sk5YOEJpMWhQeGVYUUMzYXBtemVyaXFRdS1NS0hERm91cUxjc1I1clpZNDVYQlZDbFZjeUk4c0JPaUE?oc=5",
+   "date": "Sat, 05 Dec 2026 12:05:51 GMT",
+   "vu_le": "2026-12-05T12:20:35.079374+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Peace Acquisition to Merge With Lumivance in $315 Million Business Combination - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjltRzJULXpONHhfeGNGZEZZWHMxTk14UjNmN3ZDNlBHZ3h5QzJXb2F6a1dZNHRwRFBEM1RlLWZDdUxnLUk4aU92Y1k1bUh0dF9VVWNnX3BHQ3ljcmpERjJoRTNmcHdGVnY5ZFo4LU82RmJTSDVZYllMRjZSVkE0eXNFS0FkTHFSb09oQ1lCV0s5eEdRcVBqenl5S0ZoclFxaXN4aUV0Z29KLXpmYVNrY2J1ZlkwMm03TW9jS3NZVTVZYTA5LVhYLXUwZzNKUDBvQ05PUnZR?oc=5",
+   "date": "Fri, 04 Dec 2026 14:03:00 GMT",
+   "vu_le": "2026-12-05T12:20:35.079374+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "SEB (ENXTPA:SK) Stock Looks Fully Priced on Current Earnings - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUUtnVmlLczFEQnNXczV0d2JfdU14MGRpSzBTOE9PdF9oMkdOU1lHaC1XMFhqYTh6WWVIRlNpOHZqRl9wUzlCY19TRzF2Z0VJYVRiU0ZNQjludFpsLUNpWU43dHlfRTlwWTVFYjQ0Rk9lT0hUYWhaNEtfZmJoQzN4UV9KeGFudFc1dDRDQzB1RkltTDBqbTIzV1JfMmNvaTZ3M09rOVFEQU5ZaHlmZjVKMkcxZlBCYkdJU1paY3BQZ3NBcHZPWUEzRG1R0gHPAUFVX3lxTE1ITFlNbmt6dFl3dUJiZjFleWVPMlp6NDBpLU8wR1EzNEIwV1Rlb0ZGb3luNTd5TUdjcEk0UkJIRHlXN1cyWk1mdFZxeGlBb0dWY0VHSG1vOUJjSnhCcFpoUkJURFNtRl9FU2tBWVVFZ3llWVZneHZYRDNEeTdIbE9oQjdheUZDaFN0dGV6azRSY1dQcGd4Vlo1OURHVW5Ya1JUc051NmNaX3NXSjRzLUFxZTVUUjgwRFhyaS1hbUtOQmtDeG42TUtpX0xhWDN6SQ?oc=5",
+   "date": "Sat, 05 Dec 2026 12:10:47 GMT",
+   "vu_le": "2026-12-05T12:20:35.079374+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin's new missile is 'not quite as good,' on purpose - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXZKcTBINHZKd1gyUi05bTdLUGFpcWVTb1dOZUN3THBvd2FyYWlmWWxXMVhDcjAzb0lLV0R3amRHMFRBVXJ0QU1DT3ZDOVVMbnpBQjYya29uTktIcWhNd3cxMXBqZ3A4VEwwSTE3UnNmRVpiUHNtQURYeXNScWVWSUFueTVxZy10cU5NWkZHY2UtdGJ3WmZ4U1pQOVkzM3Vq?oc=5",
+   "date": "Fri, 04 Dec 2026 17:33:00 GMT",
+   "vu_le": "2026-12-05T12:20:35.079374+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Incertitude entourant la politique de taux d'intérêt de la Fed. - Vietnam.vn",
@@ -6432,41 +6467,6 @@
    "titre": "Nvidia and other AI stocks drag down Wall Street, even as the majority of US stocks rise - Idaho State Journal",
    "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVTluYzI4Z2lVcFZRcWtFRkJDaVVaNlVuVEgyQzhadmZFcDE5a2Q3WFh3a29fTkNxQ2ptUUZRSVhjYWtaNzA5RE9WVlc1dlFnRm1hQVh6dC1TVThrRXZzc2VPM0RIWEFLYVA2TzdGUHYzTWhWb1BCVE15bzJTdGhlUS10WnhTSmpTOG1sYndNNFVlclhHYm9KOW1pTFlNc0hRelZkQTZBQzh2SWphZUtoUjJmY2RjVFhZTC1BMm9wV0tkQV8zcUZjRVU5ZUxkZ3c0UDJYMUlLNUs2WFJPcmxiTnNKOVNFR1B4VXh4RTBYcHBkYnpITXc?oc=5",
    "date": "Fri, 04 Dec 2026 17:44:26 GMT",
-   "vu_le": "2026-12-04T18:20:37.342970+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI’s Other Opportunity and Risk: Connecting the Chips - Center for European Policy Analysis (CEPA)",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSURna2NjdEpsb2ZEamhDcExCR3R4OGx4dHFRYXc3cXJoM0tTaWFTVnhVd3p4MFdfLXA3b0IyaUdFNDQ1T1ZQNldnNE5PVzFTc0FYcEx4NDFnZUN1QkNkal9Na0ZEQmcwLURNOG1udks0SHNEaE5PSGlKaHZfUmZjb1oyVQ?oc=5",
-   "date": "Fri, 04 Dec 2026 17:34:59 GMT",
-   "vu_le": "2026-12-04T18:20:37.342970+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMkp1VDgtUlRpVTdwTXFBdTZPNmRsYlYtaENiMWlPeGRsZzlhZWJ5dy14WUpMdHhIVVFJVlZpQUJsbEdsZnMxdE1tbm5XWnJzdmM1cVFTcy1pbDUzaG9NZWxaOVg3aW9Cd2dES2N5LS12bnBkM0FTUVFRUlN2ZzY1c2lKN2xWQm5DZ0NielVtVzdGVTJVQ19jQTdxOXUxT1owVEI0YklHZG5NUmpsclJxZXhkTEdLWHBTMkdxQTVZajBvdXkxb1Rack5uV3d6czFKVXFRNzZoTjBTSjZldnVmTm9ZRjF4QXNoLXFCbTFB?oc=5",
-   "date": "Fri, 04 Dec 2026 18:17:17 GMT",
-   "vu_le": "2026-12-04T18:20:37.342970+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "ExxonMobil Holdings (XOM) Sets Out 2027 Growth Plans, Is It Still 11% Undervalued? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZlZlWEVGZjJQVVM2Nm9oS3JuS3pGSUNiNFRNNzg3dDNXRXp1SWF5alhZcW5mRzV6VkVBSUU0RHZkZzZ3NUhCeGFGWG13ZnpGTl9ESzFZMlI3Wl9sSnhtcm8yd3Jaa0pPUEFQTU1hYnk2UUZVX1BsTEFyQUJiWDlzQ21lZk9CeERyZ09Tc2RvMzJ4S3AwN1h5VFFCYnlhREFRRG1BRktFQUNUck9pQ3NlSTdBaURHUDYxZER5LVJKVExhMHVzSFJua0Npa1A3Z9IB0wFBVV95cUxOanN5aHltNkJ6a3Jlc19XOGo5LXltTThFZWp2azIwQ1BlNkFDWHZFbkJaVnBLNFhGQ2g3YWgxbzAxSUw5ZWp2S1NCTDhmanpSVGdVVDVIMjFWQ0Y5RldaVGxabEJYU3VqTmhDYmQydFhWa1RFQjlUdWVURnhiNDRyODN6bGZKNGRDUnBNRnF6WkhwX1pZLXl2WWdWNWJtTGN3OE9JeDFhUFBwMG1DcDc4a084aER4N0JsQ05uUU5BUFQxQUVFaXlRVVh4ODJ1WmU1RW80?oc=5",
-   "date": "Fri, 04 Dec 2026 18:10:25 GMT",
-   "vu_le": "2026-12-04T18:20:37.342970+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdG9NTmIxdVktV2RFd2o5RUpMcEJUc2M5aFpOWmxfLXc3NEJDYUN0NkROT0t3TkFtWVlDd3hzQmVNelo3Z24wWGtXdWtEY3FnQ292dXpUR3ZIYXdVNktxNTBzVHdySjIySWFsMjNlUHp4VWdKR3Iwai1USUJLU3NHNTlNcG8tMURHc29BVVBPOEY5bkwweTVJbURqZ3pKbEhaYVZOSkJkUDh5aWgxNV9aejl4dlMzenY5VEJxLWRldkVSRXJHNHlzYjVhZzREZU55b0tHY3F4LUhIMldaeHBSZk5OQVlNQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 17:26:21 GMT",
-   "vu_le": "2026-12-04T18:20:37.342970+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Slides Below $50,000 on AI-Driven Encryption Fears - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk40TUFRb1lQNTF6LXJjalh5QU9ETmxsM082am92SkdXd2Fmcm1idWpVTlZnbHFMd1JHSW82UWtZeWVQTWxlSFVvZmFuc2duYTdnNkpZSUV6cVlKRV9nSno2ZlBsSXZLR0oxeGhDSG0yNmtUUnNBVnRrNHgxVGFqS2JNWmZLNXhoN3FsUWE3eWJFS2ppTVR4QXpBVTFHRndBM3NvOW9YeUhBS093?oc=5",
-   "date": "Fri, 04 Dec 2026 18:03:45 GMT",
    "vu_le": "2026-12-04T18:20:37.342970+00:00"
   }
  ],
