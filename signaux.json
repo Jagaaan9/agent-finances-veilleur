@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T18:10:34.467065+00:00",
+ "mis_a_jour": "2026-12-05T18:20:36.271713+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41098.81,
+   "prix": 40762.84,
    "devise": "EUR",
-   "jour_pct": -1.88,
-   "mois_pct": -42.63,
-   "volume": 1671.58359427,
-   "volume_relatif": 4.16,
+   "jour_pct": -2.68,
+   "mois_pct": -43.1,
+   "volume": 1678.94829244,
+   "volume_relatif": 4.18,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "North Carolina pension investment in Anthropic gains $700 mn after IPO - Beinsure",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFlkd0lQUXFEVU1kSGpXYmItWVN3VnF2SVNsTi1CV0gwNHMwdDZreUgzR1cteUloNDVRbWw4eDVjQnptRHhKZUNaTEw5ZEpwRlR0MWp3TXhnX2dpRlNOM3EzX1hpS1Zwdll1YzF2Q09BWXpCZHJvZlpEc3B0Z2dkS3R4VU4xdkgtUkNlSVJn?oc=5",
+   "date": "Sat, 05 Dec 2026 15:16:07 GMT",
+   "vu_le": "2026-12-05T18:20:36.271713+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI va brûler 45 milliards de dollars de trésorerie en 2026: dépassé par Anthropic, le créateur de ChatGPT presse ses salariés de faire grossir les revenus - BFM",
+   "lien": "https://news.google.com/rss/articles/CBMixAJBVV95cUxORW5YWHJPRDlRbXltQVRGT2Q3eFJpNGtCLUZ2bHMzNFhoZ2xQWFFkT2Rib0VPV2lFNkFicVNqRW5NMlJjMGRzVjk0LV9uTWxhbXNqN0dxWlJOTkhtVXUtTUpITWpYdzhINW41Q3ZoV1NKTE95NE5EaERSWThZdzFuX2RncUF3c295c0xTVjJrMTR6NHJ5aUQ5d1VmY2dQRGg1RHh0cUh3SjVHeWdvaUZvUXk1YWRRcmdUcGRCUDRPN0hwZkhqWTVFU0pVS2N2QTU0bEZfN003X1NsbjNEVW5CMVBqand2MkJsallyU19FRzluT3lweTVBR3RycUtYdi1PbEF4S21kU3ZybXRxYmxRcjhmMTVtWGI0OFpvamRiZEhNNEVWTG42VTc2dDhuWkJFQUVuclF1X1l6WW1yRGVlcXpQbEU?oc=5",
+   "date": "Sat, 05 Dec 2026 10:05:06 GMT",
+   "vu_le": "2026-12-05T18:20:36.271713+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Wall Street : OpenAI et Nvidia font dérailler le rebond... - Fortuneo",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFV4MkctLTZVOTh1RWUyVEU1RDlGVzBoSnFMbl9lVnh4eTlTN0xaQWxhbkp5NUc2TmVHLWZSTURMYWl3M2F3NXotSE55ci04S1lXM3ZTNnBzUEtQX3lTZmtRdjZJcjF6emtkcTRfUVFJQk1LY1BhV2F5b0ZIS1kzamdwX3NlRUY0bVpEeXhQcko2ZkVuVE1jdzJxcFFBemQ5ZG16SWlB0gGmAUFVX3lxTFBwVXgyRy0tNlU5OHVFZTJURTVEOUZXMGhKcUxuX2VWeHh5OVM3TFpBbGFuSnk1RzZOZUctZlJNRExhaXczYXc1ei1ITnlyLThLWVczdlM2cHNQS1BfeVNma1F2NklyMXp6a2RxNF9RUUlCTUtjUGFXYXlvRkhLWTNqZ3Bfc2VFRjRtWkR5eFBySjZmRW5UTWN3MnFwUUF6ZDlkbXpJaUE?oc=5",
+   "date": "Fri, 04 Dec 2026 21:05:00 GMT",
+   "vu_le": "2026-12-05T18:20:36.271713+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le bitcoin plonge sous les 50.000 dollars, une première depuis près de 3 ans - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZHZxWlFGb3c0cnRweE1xeEVVbDNqUGRQWnJUUXotZ1AxVXUydlNoLW91UWc1VUxHSE5FclFxZURpUDlmb2Nrc2VYOXVQaDJYWC1RcDRuaGhJNGN2SUpIOGx4QUpSaUFSSnF5bDBfN3lvWUdkZUZkZGFTZ0hTaFlwWW1jUlNzbjJoVHNvZV9zdWY0OFY4MENUdnFVMUstcDRTV0w0MzUzd0kyb3NkR043X1hvbzVhUQ?oc=5",
+   "date": "Fri, 04 Dec 2026 19:48:22 GMT",
+   "vu_le": "2026-12-05T18:20:36.271713+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L’Europe vue en baisse avec le retour des craintes sur l’IA - Journal Chrétien",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMjFNZXkzT1ozOGMxWmNNNzMxTVVkMmZ2RkZQTUQ2M1RtWDRnRjNEUkNfOXVoZFlJWXp4WWtYeEUxWjE3Q0hrQkFja0ZNTzhnLU12M0FFUElZMVI5Nll2OUVkOUJodGZnQjBTbFFpWGdEV3BSWDIyN09QZXNpV3o2Nw?oc=5",
+   "date": "Sat, 05 Dec 2026 05:37:30 GMT",
+   "vu_le": "2026-12-05T18:20:36.271713+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Realty Income (O) Sets $10 Billion 2026 Target As Executive Exit Reshapes Plans - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzVtM29XX0hJN3lFRnh4SWd5aFhlOWRrbmlfN21yWE9GQ1hkMXRTeDZCUDdYSlJtRm5SaGx2VjI0Y2QzbkZsNnRlSmZXUDczUzlJTm9ERU9OZmd0V0VaR05NMXdsTFB1ZW5UbWVwNV9ldm0xcGFydU42R1RncGM1ZzU2bWZ3cGYwYmJ6Z2lR?oc=5",
+   "date": "Fri, 04 Dec 2026 23:16:55 GMT",
+   "vu_le": "2026-12-05T18:20:36.271713+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 5, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1ZQeVM4YklsNG5yOUtCczRzdTFZS1Bqemdud3laNWVKTUM4a2h3RE1vaWtoMGpZS0VtZThYZGtuU2FCQ09jcVhvZmx6a0xIcUMyNG1WaWx3UUhoZkxhUW5EcmhLanhBeWRuSERhUXdjLUh4Wm1Mdk1WZXFoVG5IeVE0SWVSUFNwWHpDSG9fdU1GZTJPT3RfTXExSUJKaEFaYnZfVzlaZENrZG9m?oc=5",
+   "date": "Sat, 05 Dec 2026 18:12:02 GMT",
+   "vu_le": "2026-12-05T18:20:36.271713+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1VYU1VodGR6bkZuVW9FWXpQZVdTeDlwNWtqYXlOeWZ1ZnFNR0JLMW9RNEJRUzBuZTQ0NU1BMkM1V0QwRHlBbThBVm1XTF9xazdyQS1teXczSE9zOEhhZlJZNUpYMm1walhRbTF6RkhjekpFbHRKZDJlaWJrZWZCekVudERvZ0dGd205ay16V25vR0loRThzNQ?oc=5",
+   "date": "Sat, 05 Dec 2026 17:57:20 GMT",
+   "vu_le": "2026-12-05T18:20:36.271713+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamt2VmdSSHBhM0tkSlpyRWZJWWhxSDdWV2J6dWl1WUJ5MjNwSkpDQVJJYXRCaklwbXlfdTRWV2hCRks4dXBYRU1vMjRIZGdrUkU2aUh0TDhPTm02R0pzQnl5U2JxdlJpb194MXhTZVJEMEota3J5MGRYaG5jSE1JZE1ieGtoOWhhT0NZbzgxaEh3aS1ieV9zRHJqY0s0dVd2VGV5YWVEYw?oc=5",
    "date": "Fri, 04 Dec 2026 12:01:00 GMT",
    "vu_le": "2026-12-05T05:10:36.076506+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "IDX President Director Outlines Three Pillars of Capital Market Reform at New Asia Forum - PT Bursa Efek Indonesia",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKeUlBVW41cXVUdDF6eUVxcEpSSVpGalNIRWRRalllaTU2bW8ySGZQendORTFNMkd0d0ppa1lCSDR2WFVqYmJCR2ZObElxOGtvYmRHVEgtaWJtMjdwNkU1QTFTaWc2enlTYjRmMUUwM0ZXeW51RWQzZU4xYw?oc=5",
-   "date": "Fri, 04 Dec 2026 21:22:30 GMT",
-   "vu_le": "2026-12-05T05:10:36.076506+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India’s financial markets in a changing interest rate and inflation environment - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTVA3WE9hZFMxWklWMWxvbXVHTWs0UVRTM2dWMlRFcTNNLWFhU09odnQ2ZFJZRWtKcm13TmFtMzNHQ3d5cVR3RjRxT25KLTRRV1JFd3lRZXJGSTZLbzZpYTc0X2VBVkprRzFrRHdnN21XVm4tamFkN0ZURURfdWpyVHQtVjd3ZHdSVDFsZkUxRjVMTEVVbTRwQjlxWVhtNXF0RmhsM2VXOW9Fem9vYVVrb19HSDZyU3A4UGxJWFZOS0tBdUd4YWpSb21XNjFoalE2S3hNZThIRnNqa0xmNEhHUHJfY09qVEXSAewBQVVfeXFMTXZhalpsMVcxQzVhX2Z1T0FZSm5YS0pkTV9xelJ3N2hPXzZwX2tIRW1HS2VDa19VYXotcWJVYlF3YWtaZ0VOa0VTYU9ZbHRobFE5QzlFVWhrcER2MEVvYVM1SmEzSkxfR0dScE9OdnJOeEZwTWw3Q19wOVM4amV2c0tHSTFiT3ZtRkp5cU1oYmJMYjVhSzhoS0RCcjhGdDdfUjJkd1hBZERwdlp4ZkRzc0x1MlZ5dG5jM0I4bjZrQ05CdmV0UWtqLWU2czl2Q3ZRSzZaY2I5UlozOWtXdnUwbjlYbTQ2TW81Ul9PTUg?oc=5",
-   "date": "Sat, 05 Dec 2026 04:56:18 GMT",
-   "vu_le": "2026-12-05T05:10:36.076506+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOG9Hbkg2aWRPc2lJTlFURDROZFBod2toVzMwUWczV29ZdkhOV3JMYklRLUN2OXpJWVl0UzZKYjhQVFZmaTAxeFg3aE55bEI0SHgwVWxmcWI0MWtLZUY2d2k1a1MxdU1RaXZNSS1DbHdqZVpHd2ZsaklONVFRU1VCZk5VcnJVOVVQc0lVMmpXc3p2TEFhTll1TEk5ejFUN2NHclFXbDZlOGlac3hL?oc=5",
-   "date": "Sat, 05 Dec 2026 05:03:07 GMT",
-   "vu_le": "2026-12-05T05:10:36.076506+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Well Announces Cyber Security Incident - Investing News Network",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHcS1tUTVyMFZKSkNfckZOZXk0VktjU2RKcjVFX0lSRC1Xejl5UDZ0MmR2M0dHMkRycWZQVGNiU2hLTXRrQmdSRHFTNUEzS0doQ09jWlowd0RjTUtzRGxYRmU3YXpOODVNQi1QbWJVeGVLWFFvTmxucnItaEx0UQ?oc=5",
-   "date": "Sat, 05 Dec 2026 04:37:56 GMT",
-   "vu_le": "2026-12-05T05:10:36.076506+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 5, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFV6R1NOR0RqRDZ4TVBzbHV6dEVzTVFPYmhDQjVIY2dMR2F2WkpfVXJEYkc0bWRRMk5EOHQ1cE5TTzhLQnc0dWFpUDExdDdMcVN5R2hhLUctc3NzTkxZd0YxcVVEV2hqNHJYbzlIM1FqeHg1Vlltb01uaHYxb3NOZmhYTmRiUW1LZmNEQzFPMUtyU09sRFA3bS1ISS1wajJlWjZ1RHJxUUVRZ09X?oc=5",
-   "date": "Sat, 05 Dec 2026 05:03:05 GMT",
-   "vu_le": "2026-12-05T05:10:36.076506+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Chamath Palihapitiya says credit markets—not the stock rally—are still pricing Nvidia's single-founder risk - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TVGY2WG15MzFqS1o3V3lKQXgyRHdkMlZneVJfczRIcll1YW5mRHg4a0pOT3ZZWVJ2QkMtSnlCdWpDYnM5ZUZRS1RNc2x2VHYzTUJ5OXhubGJ5U2M?oc=5",
-   "date": "Sat, 05 Dec 2026 02:08:00 GMT",
-   "vu_le": "2026-12-05T05:00:37.255775+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Cac 40 : Vendredi sans relief pour le CAC 40, qui s'adjuge néanmoins 2,35% sur l'ensemble de la semaine - BFM Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZm9wSFhSVG52b0JFTTFmMVRhRUZZVVpaZjR5OC1hSlFnZEx4ZkxuQ3oxa3BybzFwQjFxb2F1cGRtUkNVWDRRaENySi1aN2NGVzV3QmpTeHFxUVVXSGtpOEFCMXBQS1JyUkppQ0VkRGdwdzFyZTNEUlR1M2N3VTNJMHNUTFA0dXROZW15cGJqR3lnZmVmTGFYOWVyX0pOeFQ4ZllfY3ROVDNYemJHQi1ZMEY2Z0g4cnczV1Z3WWVUOURDNkZmUUY5eFduSks2ME52RnZ0eUVMOXdSWEZ3YmI5YVlmME8xd3d1ZEpDQTktQ2tSQk9lZlFDQUNhb01Udw?oc=5",
-   "date": "Fri, 04 Dec 2026 16:47:24 GMT",
-   "vu_le": "2026-12-05T05:00:37.255775+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMjZNNC1zWXlZdjg0eFNwUG5mNnZKVm1yV1hvNWRwZDk0aWNiaGF3cUVkbEVCbmNzRHFCU0djWWhMRlBQbmtBanVSSVVtTUhoTlN4Q012c2VuV01JWTc3WWoxM3ZDQ2xaOTRiYUVHRVRLWGFfbGNPeGZuOWtsWTZ6LWNMX0hyZGp1T0d5anNCeUJiMWY3WHRz?oc=5",
-   "date": "Fri, 04 Dec 2026 20:45:00 GMT",
-   "vu_le": "2026-12-05T04:50:35.889693+00:00"
   }
  ],
  "erreurs": []
