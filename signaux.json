@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T01:40:40.948642+00:00",
+ "mis_a_jour": "2026-12-05T01:50:35.550229+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -52,7 +52,7 @@
    "devise": "",
    "jour_pct": -2.37,
    "mois_pct": -5.71,
-   "volume": 7830841685,
+   "volume": 7831159682,
    "volume_relatif": 0.87,
    "capitalisation": null,
    "per": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40610.12,
+   "prix": 40444.04,
    "devise": "EUR",
-   "jour_pct": -3.05,
-   "mois_pct": -43.31,
-   "volume": 135.11636008,
-   "volume_relatif": 0.34,
+   "jour_pct": -3.44,
+   "mois_pct": -43.54,
+   "volume": 142.6264115,
+   "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Les IA d'Anthropic et OpenAI mal protégées face au piratage... - Fortuneo",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdjcwaU1iUnFWVWJNZ05Ganh0NVlYSjZpR3g5NDJUaVFMWDhhZ3REb0x2c0l0R2dqVGVxaF90RnBqWFpDSF9PSy0xcWRjVnBxenctbVdhVXhlZGJhbDBzc2JLWldWaWhZQzVCMk4wNEh5V2szaWpnblYxU0k2MUQ0RVotZHZqX2dLUmNkZkFGeF94RDRYSEYtTHlPdl94dHZvaFlNNS1sMm1VS0p0akHSAa4BQVVfeXFMTXY3MGlNYlJxVlViTWdORmp4dDVZWEo2aUd4OTQyVGlRTFg4YWd0RG9MdnNJdEdnalRlcWhfdEZwalhaQ0hfT0stMXFkY1ZwcXp3LW1XYVV4ZWRiYWwwc3NiS1pXVmloWUM1QjJOMDRIeVdrM2lqZ25WMVNJNjFENEVaLWR2al9nS1JjZGZBRnhfeEQ0WEhGLUx5T3ZfeHR2b2hZTTUtbDJtVUtKdGpB?oc=5",
+   "date": "Fri, 04 Dec 2026 20:56:00 GMT",
+   "vu_le": "2026-12-05T01:50:35.550229+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "STMICROELECTRONICS Cours Action STMPA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50aEdVR1RKdDMyaW5mbzVJUlVoSWhzU0d2VUZCZHZkRjdjVlVzQkptT0FVdkp4MVFwUzNwSXFMRS1SNThZSXFkTkxtVDRISkV0Tkh3Ng?oc=5",
+   "date": "Sat, 05 Dec 2026 00:47:23 GMT",
+   "vu_le": "2026-12-05T01:50:35.550229+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnR4ZHE2eU9GOEI0UlU5TWt3QUhfbkpDd3Zyc19VYlF3aXhuWVk4Wjd3T01HRU9uT29XZkhoQk9jT0NjUXVWdHp4UXRMWnUxU2dqZ19pQ3FSeVd5VUtEWk5XN2NJUE5lNGpVZXVTd1AydWdqajNEU3M3OHIyU0I3RERwU2RiZlpOa0FQMUJ1NFRRdjNCQ1hsMUVnMHozTnlqamFHNVlRM0tNR0U2ckhwS3N3?oc=5",
+   "date": "Sat, 05 Dec 2026 01:38:00 GMT",
+   "vu_le": "2026-12-05T01:50:35.550229+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Full Capacity: The float that built Berkshire – Buffett’s insurance legacy - InsuranceAsia News",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS3l5SVB3ZkRvWWh0R1FsajIyaVNIOW5iNUdKdkRiUERqSHZ0aWtIdklwYzllTm5CX0d2THhKdE53RHBuSERERHFCUTRscWNERkRJZEliVXQwc3ZWbHZWeGNaY21OSE91SVEyVFhFb1dfcnJxb1FZTGktOFY5cHlUTGcyMEM4VU55clFNNHhjV1g?oc=5",
+   "date": "Sat, 05 Dec 2026 00:01:15 GMT",
+   "vu_le": "2026-12-05T01:50:35.550229+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Crashes to $42,000 as Crypto Market Sell-Off Intensifies - CryptoPotato",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0swcDVsR1c5QUZYNFMyZzVSYUtScmZOUlg1QWtnTDhBS2E3N3pGY19aS2pnUm9VN19BVTI0bkRZTW9lNWN4VmU4NFpXN3ZhTXNNWWxmYWt6T3ZlMVdjNnI3Y2FPR2V4bzhmVTFna3ZYWEF4OG9vVXU3SmU5STRaQnQ2dmk3Sk1kbk1SUm9zbFlLZw?oc=5",
+   "date": "Sat, 05 Dec 2026 01:05:00 GMT",
+   "vu_le": "2026-12-05T01:50:35.550229+00:00"
+  },
   {
    "sujet": "Crypto",
    "titre": "Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR",
@@ -6432,41 +6467,6 @@
    "titre": "OpenAI revenue shortfall sends Nasdaq 100 futures down 2.2% - CoinDesk",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0prc1p1c1BwdUZpRVlMZGNuOFJpQUZmZDFIR2NFVWV5Qy1TWmZPa0hEdmdlX0J6dFlLSG9uZ1lhWkVJcmZ6RG5SNHplaEptSlRwbm1GVTd6aGJCRFBlalUyLS0yWkU0X0JnUWRILUxLRFBacXVYV3ZXVnVScHlEa2lFWGItb0dselpNYXJKZDhWU1ljdlczNnppTnVJd1FUX0JLR3dsRjV2dGx2QXNaSzZVcVA?oc=5",
    "date": "Fri, 04 Dec 2026 10:27:10 GMT",
-   "vu_le": "2026-12-04T13:40:36.093772+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Palo Alto Networks Stock Surges 14% to Record High: Why Wall Street Is Betting on a Quantum Security Boom - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORk11dFJRbWNkWnV6UlVRSER3bjRsSVJHWlUtR0ZsWXhYb09qaXBNclVMVDJUVGNTTHZVOVVWNHBZbWh5Z0RKSW9wZGFhcjVmNnFfWmtCLWpOZG1VX2VqZ0ZuaFNsSjlxSmRsMjhNem53OFFJakRRSDZmcnhET1IycjF6aVo2TDRfT2I4dFducnBmS3RtM1R2SUhmRWczaTBzZHF1cXNEVWFWM1g2RzFDcmE4a3JvWEdLVjBJWEJWTl9VNXFLT3ZMbzZlNVdPU0NJWUNuQUpLYmdUajlaaU85SjEzVUVVaXRLS0w2X3BlU0ZsNEdaWnc?oc=5",
-   "date": "Fri, 04 Dec 2026 10:33:44 GMT",
-   "vu_le": "2026-12-04T13:40:36.093772+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC40 : Paris marque une pause après deux semaines de hausse - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGhyRkNNOVliemRhVVQ1eW1mMlZPTHJPOGZVNl9idTF6a0l6NHVvUm1rdmpETVczcVRYVFMyYlhESlBud0dHU0NFRWxid3ZZSHZqSVJqRHRwTmZXLUtHeUtRQVBLZWhSbnVMVlVQS1Y3QVZVcEE1QXpfMFlLamw2T3pDeVhXOVVxTmg1UE9OR2dEVlU4NTNTMGRFYVRhMjRxNDROcG4tWFZrclVkbXNwUDBXTnM?oc=5",
-   "date": "Fri, 04 Dec 2026 12:27:00 GMT",
-   "vu_le": "2026-12-04T13:40:36.093772+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les entrées de capitaux dans les fonds monétaires américains ont atteint leur plus haut niveau depuis six ans - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNclVGcU0tU1k1a2tYTnRndWY5SkJyVVBlU2dEa2h0WjZKcWh6amhfS1ZKWHhpcDhTSTNFTEM5OFdESFhEaWJSU1JpOWVvbmpnWGZKQUVYcXRZekZxUmFDUjlKUVNhaXQtcVJIVkZXNjJhTGtKdVhHeHpuWHBYbTA4M3pmRGZWNHpkQWJGc1lKZGNEWjhJMFZHYnRDY19jVXVDZk56dVdHT2cxLXhLTGlaN1R3WGI1M254MktIcVo2dDdUZU8tbHk3T1RKaDlXZy1BTUFLNE1BQzFXOGRmQVkyaGZPallKd2ktZURBWGtSdm5Wa09VRXlFbDJlRE15U1NVTEFOVXZKZWFGY2pZX2p4YVhPTmVuVDBYMTlXekg3UDNBcUg0ZkZyU0ktWWVzLXlaVXZxbzRyRHRoT0VheFR2TE1lYVpnbXZKdUJFUC1qOUw5MmJ0M1NjMDllVTlPTHBHZks2Rjh1aVjSAegCQVVfeXFMTXJVRnFNLVNZNWtrWE50Z3VmOUpCclVQZVNnRGtodFo2SnFoempoX0tWSlh4aXA4U0kzRUxDOThXREhYRGliUlNSaTllb25qZ1hmSkFFWHF0WXpGcVJhQ1I5SlFTYWl0LXFSSFZGVzYyYUxrSnVYR3h6blhwWG0wODN6ZkRmVjR6ZEFiRnNZSmRjRFo4STBWR2J0Q2NfY1V1Q2ZOenVXR09nMS14S0xpWjdUd1hiNTNueDJLSHFaNnQ3VGVPLWx5N09USmg5V2ctQU1BSzRNQUMxVzhkZkFZMmhmT2pZSndpLWVEQVhrUnZuVmtPVUV5RWwyZURNeVNTVUxBTlV2SmVhRmNqWV9qeGFYT05lblQwWDE5V3pIN1AzQXFINGZGclNJLVllcy15WlV2cW80ckR0aE9FYXhUdkxNZWFaZ212SnVCRVAtajlMOTJidDNTYzA5ZVU5T0xwR2ZLNkY4dWlY?oc=5",
-   "date": "Fri, 04 Dec 2026 12:12:50 GMT",
-   "vu_le": "2026-12-04T13:40:36.093772+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5",
-   "date": "Fri, 04 Dec 2026 13:28:09 GMT",
-   "vu_le": "2026-12-04T13:40:36.093772+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "SentinelOne Stock Eyes Feb 2024 High After Q3 Beat — CEO Says Firm On Track For Record Net New ARR In FY27 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVEpFbHBlQ0hYRE5NN2wxSlhyMGhjbkZpQlpYVm5jczFiNmNTdTNveFZ0akE2bS1sd2g4NkltdFRJZEtGVDFHTEQzY3o2OGg1RVAxNkU1ZjU5a29BZlhNT0JRTm1SeS1TUHBMM0lodlJmeEZ5NjJZUWswR04wUHVLMmZLcWRJYlB3UkdSNlpLZkUwalBsRGlwWGM5d0xvR0hXd3dtajdESGpLZHp5cTc0U1FKQzJmMUxtaV9aY016OTYtMHJsbHhrYk5neHpCY19sWWQ4QVBMbUtwTTVZWFM4M2dSMTdURFlVQWg0WmJ1UGotalpUZlA5Tw?oc=5",
-   "date": "Fri, 04 Dec 2026 12:15:42 GMT",
    "vu_le": "2026-12-04T13:40:36.093772+00:00"
   }
  ],
