@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T08:50:34.655303+00:00",
+ "mis_a_jour": "2026-12-05T09:00:35.036867+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41794.74,
+   "prix": 41821.61,
    "devise": "EUR",
-   "jour_pct": -0.22,
-   "mois_pct": -41.66,
-   "volume": 607.41958856,
-   "volume_relatif": 1.51,
+   "jour_pct": -0.16,
+   "mois_pct": -41.62,
+   "volume": 611.41817729,
+   "volume_relatif": 1.52,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "OKTA Stock Falls 1.62% as S&P 500 Slides - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZDdLWXQ4Z3V5MG8yZGgtRDZ6UHFobVlCbTl6Y09tc2lZbHdzU1BUMDBORDJlVlFNZXYzbWpOUS1TeGg3VDJCeHg5MnJ4NWlKOUVUcFBGcGdrSXBrdjkyVE5TYUdVWlV2N3dQMGwxTEFPTGVCVW1fMGhVRmpzTTBUdVRDeDRvRFNaU3V1UnNuekppTlhjd2pR?oc=5",
+   "date": "Sat, 05 Dec 2026 08:12:07 GMT",
+   "vu_le": "2026-12-05T09:00:35.036867+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L'Europe ouvre dans le rouge, les craintes sur l'IA ravivées par OpenAI - Boursenews",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN3FhRl9kMXctUlhfcjNZZ3JPRDBBX3kyZFRhLW5vLURMUi0tM3dadFRWWVM0ZFh5MGdNX2JwQV82NmVtMndaSE12cXVleUhNZy1xRUprOEZoeFlQSUV2VlBBT180eWU5dEVSeXJWdjdrSWMxR2FJRElGYmxUbmUzc1dmcUlrQUU4bEE?oc=5",
+   "date": "Fri, 04 Dec 2026 09:52:53 GMT",
+   "vu_le": "2026-12-05T09:00:35.036867+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "After Huang’s Hill grilling, Trump touts AI at Phoenix chip plant - Roll Call",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLUI1UXd1cGpOMmo1WDlSSk1nVDNORTE1X1hZTVpzZUd0aUtKU1NRV0g1eWNLLUtRakotb3dPazFYTXlsTGM4b01ZR2FXWXBMYzgxVUxRa1MydTRYc1drVTFsU2tEeHFxSzIybUE0WVo4YXg1TW13azhVUi1xZlFjeVNhR25EazVDM1U1U083dTkxQ2pVMGJMUy15MUlUUFFY?oc=5",
+   "date": "Fri, 04 Dec 2026 21:39:04 GMT",
+   "vu_le": "2026-12-05T09:00:35.036867+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Lululemon Athletica (LULU) Stock Looks Below Fair Value On Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUE5mWXlFWm5NUHV6OXlzM2dSS2NrczlkMzByNkJZLUYzZXZ1T1Jabzh1Mk5hUlFtQV9zUmotWFF3d3RNZTdfczY3M2ExRFNwZWVEb3NJQzNtRGQ1UTZEcVZIQVZianZIRW9tTWMtdWlOSXhHbFc5NGEtWlVVTHpoOGxBb3RXTUhCOTdQSGJkVWRXQTFhVjV2WDhqMTdfcnU1bDFkbnk4eWU0QjVRYS1KTFpSRmRRUTAyZ2oweEpJeVJ6cVlKODczcV9kc0ZDMHZGdzhfazh4RUVlUmEyV1dCetIB5gFBVV95cUxNbjlFV2lqTThyTEJVVE93ZGMzbEd0a1Y0Mk9yX211anJPSlh6anRwOUpjS3ZXT1M1N2ZwSm9YaWVNb1Y3cURTN2o2X2FiQ3NlcEhyd21TS3dMYWFxeVplWFRnOWEwLWpycVRQdXJYanN0TE9EaEdFUko2djlDd1hxcXV1OE5zVHRwRjV6LVZyQS1LNjdVV3hUNVg0Mi1rcmZYNk1GMWNhaDNOcnlhREZKaUYxazVhSEZvMDBRRzN3SW9vbzZLSWJ0d3dIbVpTVzQ1ZFZ4ZnJud3cwT2dla3htUGlTaDltQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 06:12:53 GMT",
+   "vu_le": "2026-12-05T09:00:35.036867+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Inflation First, Growth Next? RBI’s Rate Hike Puts Equities To The Test; Realty, Banks In Focus - BW Businessworld",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZE5MU0ZSWWFkWElzbm1IdmJ5X1ZiZTgxSWdKQVFfRmlPSWtzTEZtQkswc0pXLXhKMFZob1NtM1VhRFRQa09HVU43QkplTklLZ3VtY1BzbUVRbXRIbUhXVzdJdWxZWlgweDNTZzg5WU9WcUlnVHBicFdCeHhRa1oxRWdHUkNCNkVPOXFKV2FTNkd6N1RqVE1lYjRLSnZhdE1lT3paemtNMjItanh2Q3ZWcG5kRXR2dlAxeUR6NDlQbUFPUEJwNGw2QzJJbkJaVkQ4?oc=5",
+   "date": "Sat, 05 Dec 2026 02:30:27 GMT",
+   "vu_le": "2026-12-05T09:00:35.036867+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Opinion | How US and China tech sell-offs are different and the same - South China Morning Post",
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYk5ZSk9xX2lvMGNQeDZ0Qkc1b054S1BmbVZTNlN2cHpGc29qdV9UUWZ1UUxBdk9oQ0JSRElfcnE1QWVmd18xZzJPZlA4elNXclhGalJKTDBkaTNSTE03eEN3NGVxazRaNUNNZmJjdXVVb0VaV0VqXzVKTTJhSTN4NFo5RE1XbnBQYzVHN0oxWUdSblp5Uy1tNFoxamY4NVNDNm5HNEtRYllaLWQ3TkdYdU9sMNIBswFBVV95cUxPbzNwLXlZR0FJMXhqbjlGbFNicjdHZUdTb011ZWwza1FlQ25PVE1CSHNVNmZEbjhHMWxMOXc5bExjZEI3RjYzdFFmc01SRDVIOG1TV2lXXzE2a3VENkxoQzFiMTh6TEhXT3lxLXZHalh1NVI1R1l5TkZxVWo5RjJkbk5FSThNbnFLNDlwUHk2UXBGQ0N5c3hiMmRCWUxzMVdKUlZxd0hrS0NBUGZuV1ZZeDY4UQ?oc=5",
@@ -6432,41 +6467,6 @@
    "titre": "Une hausse des taux de la Fed attendue la semaine prochaine, puis deux autres en 2027 - Zonebourse Suisse",
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQWppbFFOMVc5WTctYkQ4Sk5yQ0FFYXdiTzNTWm9FSjM4QTh2UjBQOTRUMWU3UWI0cERwR192ZFB3OEF2U0VJb25XVlNzN2VSSUJwMlJ3eGlrV2JCeVdtSnBtTWpGWWlHallkckRhdDhfN1N5bGZuX1JEU1ZaMUNDcEt2NmJZUGoydG4yVVNrMUNlV0RkbXhOemN1RDlRcENMM2R3WXlxbGY4c0JXTTdsd3RmcUloY0VfNC1uSi02dkllRGVtclpKWFMxcFFyOE9RNGxWTnkwQjc4QW1z?oc=5",
    "date": "Fri, 04 Dec 2026 14:39:30 GMT",
-   "vu_le": "2026-12-04T16:30:37.291200+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La plupart des experts prévoient que la Fed relèvera ses taux d'intérêt en décembre. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZHJUdnVzemZ5VG81dFZpeFdZMXk3NXF5QXlVeXpleGZUWlh5VjJsUno5U2NKRXlvSERvR2FaaDA4eFVTS1h2eWY3NXM5bXJudFN6eTRWYTVnQXg2cGVpa3p5YlQyRDZISWVpdjBEMno4R3Q4b3E4ZlV3R2NSbzZsb0pRUjFOaFhLYW5vWjhR?oc=5",
-   "date": "Fri, 04 Dec 2026 16:22:49 GMT",
-   "vu_le": "2026-12-04T16:30:37.291200+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Beyond the Chip: AI Compute Is Becoming a Strategic Supply Chain Resource - Logistics Viewpoints",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaThaSjNPYUdlTWc4dzA5ODFkWUpXWFhoZ19jMGw4TE14bXY0Uk9RRUlvdmZOS2I4dUtQMEJfdENlUDhTVzQxdTQ0M3lVQVpsZ2FIUjNsVVRlQmt3WEFjUmgxNDNtYlNDUi11cEhVYkk4eV92Y2RGTzg2QUNLbzdRdWY3T2FtUG5uSlZkQnRndm5lSkJkU2RxQ0s5YkZ0ZGVLdkt6MTlZVlBIb0dUSzNTUjNZMm5oems?oc=5",
-   "date": "Fri, 04 Dec 2026 14:47:52 GMT",
-   "vu_le": "2026-12-04T16:30:37.291200+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia CEO Jensen Huang Faces Bipartisan Scrutiny Over AI Chip Exports to China - WJR-AM",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNa3NJZlBVNUtPR1ExcDZUVVVOOUo0aldzckN3aUVsZ09vQkI3Z2pOdko0SFhwVmNJYUwyTXhIZGFBYUVQOWN2clE4QTdtYjczdjFyeDhtbnFYcHlBMGc0MzlNQ09BV1hZZWdiM2drVHpmR3E1aFh1OWN3VktMd3Z3UFV6Yk5qYm1nTXo3dnB3SlBZODhJam0tS1RYOG5HSG01ZjVQdVJESDRkOXc5V0NqbA?oc=5",
-   "date": "Fri, 04 Dec 2026 15:40:14 GMT",
-   "vu_le": "2026-12-04T16:30:37.291200+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin value plunges -- what’s going wrong? - Audacy",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHVqSGVBbGpPSnhWeEtqSWtmYnJmVHIwTHhscDFUaEZJNWwyeDZCMkFzWVlnazZPN21XdFFKbExKYVBUbmgzZEcyQUcwSEtkUGpMa3o0RElBVXMzX1FoTHdxUDF1ckItNFcyTmRpdnpNaDdWZFVzdjdPMGx0TF9SM0Fn?oc=5",
-   "date": "Fri, 04 Dec 2026 15:52:00 GMT",
-   "vu_le": "2026-12-04T16:30:37.291200+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Realized Losses Hit $4 Billion, Top 2022 Peak by 25% - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYVBhbmVDQ3pNNC1rQ0NNcU94NEZjSUpsc0RlT19DN3pXTUhoU01JcVZ6VnZYZV9LejVNSDJlQmdNSGJvMWlQb0VFSy1Wd1AxdEU2NzY0Z09mYU1ybjZTakU2ZWNJYnNvOVlHeDFoRWM0aF9ra1Zjc0xKTFZqT2tkTlFBZm9RaU5RSkpqWGFLSWdjdWhpNDh2N2locmIxcWNWOFFJ?oc=5",
-   "date": "Fri, 04 Dec 2026 16:28:51 GMT",
    "vu_le": "2026-12-04T16:30:37.291200+00:00"
   }
  ],

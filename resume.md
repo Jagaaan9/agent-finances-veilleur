@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41794.74 EUR, jour -0.22 %, mois -41.66 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41821.61 EUR, jour -0.16 %, mois -41.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] OKTA Stock Falls 1.62% as S&P 500 Slides - JournalArta
+- [Bourse de Paris et Europe] L'Europe ouvre dans le rouge, les craintes sur l'IA ravivées par OpenAI - Boursenews
+- [Intelligence artificielle] After Huang’s Hill grilling, Trump touts AI at Phoenix chip plant - Roll Call
+- [Petites valeurs en croissance] Lululemon Athletica (LULU) Stock Looks Below Fair Value On Cash Flow - Simply Wall St
+- [Pays émergents] Inflation First, Growth Next? RBI’s Rate Hike Puts Equities To The Test; Realty, Banks In Focus - BW Businessworld
 - [Chine et Asie] Opinion | How US and China tech sell-offs are different and the same - South China Morning Post
 - [Bourse de Paris et Europe] THALES Cours Action HO, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Taux d’intérêt : la BCE pourrait poursuivre son resserrement en 2027, selon Nagel - Leconomiste Maghrebin
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l'épreuve la fragile reprise des actions américaines - TradingView
 - [Crypto] Why Bitcoin Keeps Falling - Yahoo Finance
 - [Crypto] Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin - Yahoo Finance
-- [Marchés mondiaux] AI spending doubts hammer Wall Street as Nvidia leads tech selloff - Investing.com
-- [Intelligence artificielle] Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily
-- [Petites valeurs en croissance] Mobileye (MBLY) Stock Still Looks Undervalued On Its Sales Base - Simply Wall St
-- [Crypto] Why Bitcoin Keeps Falling - The Motley Fool
-- [Anthropic] Why Anthropic Stock Surged This Week - The Globe and Mail
