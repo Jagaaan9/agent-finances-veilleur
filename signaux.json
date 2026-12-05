@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T02:40:36.544661+00:00",
+ "mis_a_jour": "2026-12-05T02:50:35.131101+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40377.26,
+   "prix": 40566.96,
    "devise": "EUR",
-   "jour_pct": -3.6,
-   "mois_pct": -43.64,
-   "volume": 186.4494214,
-   "volume_relatif": 0.46,
+   "jour_pct": -3.15,
+   "mois_pct": -43.37,
+   "volume": 188.850942,
+   "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "OpenAI Revenue Growth Stalls Near $50 Billion, Sparking AI Stock Selloff - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsanhRaWNpUXM5N3c2a0lFYkQ4UGxGUVVfZ2ZDaGRkSWJidVloQm95QklvdlNqRlJfTkZYQXBSRVdYalZ0by1zaW54bDJaY01TZmlZTmNPLWlkNjJmeUpxT0xDTHJoNU85Z1BLMEQwU2xCQVM5aEE?oc=5",
+   "date": "Fri, 04 Dec 2026 12:55:00 GMT",
+   "vu_le": "2026-12-05T02:50:35.131101+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
+   "date": "Sat, 05 Dec 2026 01:09:29 GMT",
+   "vu_le": "2026-12-05T02:50:35.131101+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRkVBaFZHQmxhSDJnekttMGdkaWtWWU1tRkJHVGttaXpyUnlacU1leHZLWHI2Q25UM1ZPeVBuMk00VHFzNk1pMUdxQ1NWWGN6RzA0UVgzRk40UXpLaVJVUmtEV1pqblpOa215dG5CM0RwVlJHekxOcEFldzl0S2U5OGc2Zk50RkRRUnViU04yLXdMaDZOb2ZDalU0VnM?oc=5",
+   "date": "Sat, 05 Dec 2026 02:15:00 GMT",
+   "vu_le": "2026-12-05T02:50:35.131101+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0kwVmtjZXdtZXR2MlZvY3BIWnRYVEJ2R3hqeTQ4REZJekZVbWo1NE9YWE1ka1VMNXdiQ2Q1aWZYVU9QQzBnVnowbHJvY3R0UjJKZlRzcWJvYkE2aEFTYS1MY1dKc3FrM3VfR0hTbmFYS3JybEZGc3VuNnJhQTF2NnBZZkhaaWh1WkVQaFBQWktoSTRUVWlKUEpJbVVLbzQ?oc=5",
+   "date": "Sat, 05 Dec 2026 00:53:00 GMT",
+   "vu_le": "2026-12-05T02:50:35.131101+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Why the U.S. wants to keep advanced AI chips out of China's hands - PBS",
@@ -6439,34 +6467,6 @@
    "titre": "Le dollar monte encore avant le rapport officiel sur l'emploi américain - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MenRvU2pyZ3JaQ2dfOEFkZE5VSlppZHFEXzA1ZUxXUjZyQklJOGJYanNYZHBWeDJ4NzlrZ2Z3elBoT1RZZksyYVd5TUx6dVZBeEhNV1lzd1hlb18yZFBjME5n?oc=5",
    "date": "Fri, 04 Dec 2026 12:56:18 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong stocks slip as AI software providers buck trend: analyst - 巴士的報",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZkhVbm5EdnR0Slo0SkRhRzN2RGdyS3ZyTFh3WF81UmQyeHd6OE1BMTI3emJZMElnT1JKaXlxSnp5d0tPRjA0LXdXMmYzMzRtUGM5ZTJMLUx6XzYybW5Uc2paRmlKM01XV3Q5STFyNUJJeHBqSmxTZ1RBcTFQMGlBdkpEMzBSSC1qbDFCREQ5eDN5NVY3TTdfbFB2VUlOR0hILVFOaU1ReUhDRjdGaW9reW96NzU0aU9M?oc=5",
-   "date": "Fri, 04 Dec 2026 13:48:04 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Tesla and SpaceX Race Toward Christmas Merger Deal: What Investors Need To Know? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU09IVU9sWGEzcEdTZmJZdUo3bVNnMzVWcUxQZXBmRnpTQmtybWJsNkFQZ2FQajRYUk8zeFplMkpIUVp0OU8xbWpXVWwyVWVSVXBqdzlGWWRGbEZtd3VRcUVjWVpFXzN2RmZxa1RpUWRoaU9hQUw0b0FtMFk2QmpvQ09yZTEteEZyR0d0bDBuNDY1VEFHMHhmOEg1V0ltbGNIVzU5X1BVcHZrOWRZN2FRMUJpLTdsQzlWSEdzeVY5RkwxQjdkVFA2aGpiVG5pcHNwQzdDTQ?oc=5",
-   "date": "Fri, 04 Dec 2026 12:17:05 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Avatar Capital Partners Acquires 1,300-Unit Japan… - aapnews.aap.com.au",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3emgyZjMxNGZ2SnkzLTlBLUFJa3FCbzdUU0VYSU1xSE80VHNSQ005eU1zQzhMdTRiNDNUT3V3QWFJR3Z0UDVDT0xDNG5SWlhJcmt3a28wS3hyZ3dsaTRQTk4zMA?oc=5",
-   "date": "Fri, 04 Dec 2026 05:26:15 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUFN2d3QzYU5tVUY4Y3pmVnlEUVZnd3ZSRG1SdHV6NlBZSTBZazdRbW4templMnBNTHhOVzVzTXEtYzF6Tk43VGQ1VzNKRmYxQ0RiOTVwemY4YmJ1RERZZF9oa2ZoZVc4b2RiZGJmZGR5NHY0OFRnVXAwNngzc3Y0S3B6NVVGTGxQUC0weUlEVEI4R1R0M3Y2cUZXZmM3dnJJeHcxNE9GMG5rWEVZcWl2RExGWUNwZ1M3R3lpaUphYXROSGZuRW1scTRDMXU3TDFIREhRZVRXSXdZQmhHM0wxOVZCSWNXWWtZcFI1M0Y3TjF2a0VIMGVNa3Zfb2tpZw?oc=5",
-   "date": "Fri, 04 Dec 2026 10:11:54 GMT",
    "vu_le": "2026-12-04T14:00:43.827617+00:00"
   }
  ],
