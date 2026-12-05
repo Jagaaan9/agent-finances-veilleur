@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T05:00:37.255775+00:00",
+ "mis_a_jour": "2026-12-05T05:10:36.076506+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41168.87,
+   "prix": 41491.51,
    "devise": "EUR",
-   "jour_pct": -1.71,
-   "mois_pct": -42.53,
-   "volume": 228.48561208,
-   "volume_relatif": 0.57,
+   "jour_pct": -0.94,
+   "mois_pct": -42.08,
+   "volume": 237.36582494,
+   "volume_relatif": 0.59,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ASX 200's 3P Learning (ASX:3PL) Surges Among the Week's Top Gainers - Kalkine Media",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamt2VmdSSHBhM0tkSlpyRWZJWWhxSDdWV2J6dWl1WUJ5MjNwSkpDQVJJYXRCaklwbXlfdTRWV2hCRks4dXBYRU1vMjRIZGdrUkU2aUh0TDhPTm02R0pzQnl5U2JxdlJpb194MXhTZVJEMEota3J5MGRYaG5jSE1JZE1ieGtoOWhhT0NZbzgxaEh3aS1ieV9zRHJqY0s0dVd2VGV5YWVEYw?oc=5",
+   "date": "Fri, 04 Dec 2026 12:01:00 GMT",
+   "vu_le": "2026-12-05T05:10:36.076506+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "IDX President Director Outlines Three Pillars of Capital Market Reform at New Asia Forum - PT Bursa Efek Indonesia",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKeUlBVW41cXVUdDF6eUVxcEpSSVpGalNIRWRRalllaTU2bW8ySGZQendORTFNMkd0d0ppa1lCSDR2WFVqYmJCR2ZObElxOGtvYmRHVEgtaWJtMjdwNkU1QTFTaWc2enlTYjRmMUUwM0ZXeW51RWQzZU4xYw?oc=5",
+   "date": "Fri, 04 Dec 2026 21:22:30 GMT",
+   "vu_le": "2026-12-05T05:10:36.076506+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India’s financial markets in a changing interest rate and inflation environment - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTVA3WE9hZFMxWklWMWxvbXVHTWs0UVRTM2dWMlRFcTNNLWFhU09odnQ2ZFJZRWtKcm13TmFtMzNHQ3d5cVR3RjRxT25KLTRRV1JFd3lRZXJGSTZLbzZpYTc0X2VBVkprRzFrRHdnN21XVm4tamFkN0ZURURfdWpyVHQtVjd3ZHdSVDFsZkUxRjVMTEVVbTRwQjlxWVhtNXF0RmhsM2VXOW9Fem9vYVVrb19HSDZyU3A4UGxJWFZOS0tBdUd4YWpSb21XNjFoalE2S3hNZThIRnNqa0xmNEhHUHJfY09qVEXSAewBQVVfeXFMTXZhalpsMVcxQzVhX2Z1T0FZSm5YS0pkTV9xelJ3N2hPXzZwX2tIRW1HS2VDa19VYXotcWJVYlF3YWtaZ0VOa0VTYU9ZbHRobFE5QzlFVWhrcER2MEVvYVM1SmEzSkxfR0dScE9OdnJOeEZwTWw3Q19wOVM4amV2c0tHSTFiT3ZtRkp5cU1oYmJMYjVhSzhoS0RCcjhGdDdfUjJkd1hBZERwdlp4ZkRzc0x1MlZ5dG5jM0I4bjZrQ05CdmV0UWtqLWU2czl2Q3ZRSzZaY2I5UlozOWtXdnUwbjlYbTQ2TW81Ul9PTUg?oc=5",
+   "date": "Sat, 05 Dec 2026 04:56:18 GMT",
+   "vu_le": "2026-12-05T05:10:36.076506+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOG9Hbkg2aWRPc2lJTlFURDROZFBod2toVzMwUWczV29ZdkhOV3JMYklRLUN2OXpJWVl0UzZKYjhQVFZmaTAxeFg3aE55bEI0SHgwVWxmcWI0MWtLZUY2d2k1a1MxdU1RaXZNSS1DbHdqZVpHd2ZsaklONVFRU1VCZk5VcnJVOVVQc0lVMmpXc3p2TEFhTll1TEk5ejFUN2NHclFXbDZlOGlac3hL?oc=5",
+   "date": "Sat, 05 Dec 2026 05:03:07 GMT",
+   "vu_le": "2026-12-05T05:10:36.076506+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Well Announces Cyber Security Incident - Investing News Network",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHcS1tUTVyMFZKSkNfckZOZXk0VktjU2RKcjVFX0lSRC1Xejl5UDZ0MmR2M0dHMkRycWZQVGNiU2hLTXRrQmdSRHFTNUEzS0doQ09jWlowd0RjTUtzRGxYRmU3YXpOODVNQi1QbWJVeGVLWFFvTmxucnItaEx0UQ?oc=5",
+   "date": "Sat, 05 Dec 2026 04:37:56 GMT",
+   "vu_le": "2026-12-05T05:10:36.076506+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 5, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFV6R1NOR0RqRDZ4TVBzbHV6dEVzTVFPYmhDQjVIY2dMR2F2WkpfVXJEYkc0bWRRMk5EOHQ1cE5TTzhLQnc0dWFpUDExdDdMcVN5R2hhLUctc3NzTkxZd0YxcVVEV2hqNHJYbzlIM1FqeHg1Vlltb01uaHYxb3NOZmhYTmRiUW1LZmNEQzFPMUtyU09sRFA3bS1ISS1wajJlWjZ1RHJxUUVRZ09X?oc=5",
+   "date": "Sat, 05 Dec 2026 05:03:05 GMT",
+   "vu_le": "2026-12-05T05:10:36.076506+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Chamath Palihapitiya says credit markets—not the stock rally—are still pricing Nvidia's single-founder risk - BigGo Finance",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHV5LXIyQW9WdnJnakNoakttZkxqV0tiUWxzUFp2RHZWSW1ZVG95c3dMS2hycUdtbkhSaTFjQWpQNFBlZUJ6cjFfZHNDeGhxZElwbXJ4Tk5WOHRickNtelZrdmhDNk1GZWtKTEhiNF9IS21tNEVrazljSmJTMmtWMVNEWHlPOGl4ZWpmSUo4Tk9HQWU1ZWVuSHIxVl9GbUIyVm5SRXVxTGhqd214?oc=5",
    "date": "Fri, 04 Dec 2026 14:58:32 GMT",
    "vu_le": "2026-12-04T15:00:40.816736+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Guidewire Stock Plunges 12% After Hours on a Soft Forecast - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSGltd0p4YklMcGdjak80SkF5c2poUVNRQ2hXT3dWY0dFNWpOMDZacldNQ2FaVGh5MUNUdndrUDA3SkoxbF9XdE1lYnY4dC16Z1Fva3J3MEwwYlVqMHBtS0VFRDV1aWlsWk92SUtsNThDTi1BcDhiSDlRbEduN1oyX0dCSEpEbVpSbGRFTzEyZFJKZElPeDNDOUxxQjRVdXpua3Rn?oc=5",
-   "date": "Fri, 04 Dec 2026 13:13:00 GMT",
-   "vu_le": "2026-12-04T15:00:40.816736+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Bank of America Releases 2027 European Stock Sector Outlook: Upgrades Mining Stocks, Downgrades Energy Stocks, Prefers Defensive Sectors - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNYXM5QUJyR1l5SzJLX1k3QUlkdWtSd3lzRlRjU1VnYmNPY3B6d2NvamlTdm9sM2JQcmYyUmQ4RjN0ZjV4amk0d19jUl83TVhYR0YwZ2Y0RXRZRmxiMm9ENzdzbTNVSzE0X3J2SEJOYVBlUlZmM2RpV3pKSkJHclYtVHBBS2ZqaTVCaFRFaWU4NUdIelhTVTZPVU9jM1dUOXFUUi1BUE00S29OZmNxUmNuZkR6MUk1LXlsVUZmRS01RUt3ajgzSm5GWFc3aW5qekxaZWRMSVA2VjNFbExwXzJGUDRhTFhkTkJPR1VXWGNmQmVZWS04R0FsZERzZ0djVWV5VHhjWVlMb1dpWVBIV1FXdE5UbHljM0p2ZmpB?oc=5",
-   "date": "Fri, 04 Dec 2026 14:56:35 GMT",
-   "vu_le": "2026-12-04T15:00:40.816736+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Markets end three-day losing run as bank stocks lead rally after RBI rate hike - Deccan Herald",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV21vZXNIT3F2MDdrSkVaT3pZa2R2ZTRwMl9HbjE0WWJrRVpBeU5PNGhhV0g5RFNMWFVHdGJ5eDJmOURaVTRXNWFERDhuNER4R1RGd0UyVm5YekZPSFlvNnZSby1mZlpNNGoxck1wNHVoVjdMMmNXaC1ObHFTX1BVRHpJWEpTRGljSGRLdVp2bjZzNzVlWHlCR2txTDJrRDJFZkJOWmd5Yll6Sl96Si1rMUVKU0FBUmpzSmJSRV9KbTBpSTEyQWpBV2FTdGY?oc=5",
-   "date": "Fri, 04 Dec 2026 11:20:50 GMT",
-   "vu_le": "2026-12-04T14:50:36.646243+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe ouvre dans le rouge, les craintes sur l'IA ravivées par OpenAI - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbG5QV1JEaGZWdTJlR0pFa3YzWnpVNkpZZmRpSEc0Ri15Nm1oR1dmYUt4NlNJYmlpWGdtT05LdWlwRENNYm8wYmgzNmF6SzJ2WGoxZzZJSnpaTk5ENzdjdzRsVVVNdmpORTlXVEpvMXdRcVNjMXRBNE5OUVZkcUhud05IRDExUTF0X0NKWUp2VmhrTFVHWUdIczFheTNSNlQyV0o5ZTh1WW9xa2JGdlZDeEI3b0ZNZm5memRFZEdlWGNlazRTamtvbWFxLU1NY1ZvcGo3UHZBQWlTRTJpc3d5VW9CUk83SFnSAecBQVVfeXFMTWxuUFdSRGhmVnUyZUdKRWt2M1p6VTZKWWZkaUhHNEYteTZtaEdXZmFLeDZTSWJpaVhnbU9OS3VpcERDTWJvMGJoMzZheksydlhqMWc2SUp6Wk5ORDc3Y3c0bFVVTXZqTkU5V1RKbzF3UXFTYzF0QTROTlFWZHFIbndOSEQxMVExdF9DSllKdlZoa0xVR1lHSHMxYXkzUjZUMldKOWU4dVlvcWtiRnZWQ3hCN29GTWZuZnpkRWRHZVhjZWs0U2prb21hcS1NTWNWb3BqN1B2QUFpU0UyaXN3eVVvQlJPN0hZ?oc=5",
-   "date": "Fri, 04 Dec 2026 08:57:41 GMT",
-   "vu_le": "2026-12-04T14:50:36.646243+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Mondelez: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQekNCTjhQRWczMlNfUDUzdkdMZnlLdkhhVC1ZdFFCQ1Fva1hONzdsYVlFcUM2ZkVxYTVuSGRJY0ktempvT3RvWXRCbEk3MVdJeWlsRU4wUzZqUFlQcno1RElieGZ0blZudDI2UTRaRjFXSF84cllsdzZnLWhQNElaTC13?oc=5",
-   "date": "Fri, 04 Dec 2026 14:06:00 GMT",
-   "vu_le": "2026-12-04T14:50:36.646243+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India surprises with outsized hike, stays hawkish as inflation risks grow - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
-   "date": "Fri, 04 Dec 2026 07:58:44 GMT",
-   "vu_le": "2026-12-04T14:50:36.646243+00:00"
   }
  ],
  "erreurs": []
