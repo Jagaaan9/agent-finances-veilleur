@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T22:10:41.238922+00:00",
+ "mis_a_jour": "2026-12-05T22:20:35.154186+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40563.53,
+   "prix": 40378.6,
    "devise": "EUR",
-   "jour_pct": -3.16,
-   "mois_pct": -43.38,
-   "volume": 1801.53796067,
-   "volume_relatif": 4.48,
+   "jour_pct": -3.6,
+   "mois_pct": -43.63,
+   "volume": 1807.28857982,
+   "volume_relatif": 4.5,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,90 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Killeen Daily Herald",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNEtuVzBaRnhRT2trQ0tkZS1wOGhob2JkaEpqVGlRb2xMOTJ5SEIyRzhoNy1MNkdpVGFtYTdRRl9YbWxqSFY3RDQzeEZEcm9WTV96SXRtSzU2M29DdkZieHpUZngybzFNYVoweTBKMllVYm0tOGM3elNVanpTbnUzUkhwa1FwQzJsQnl2cGlNY1hQcTFvY0FBZGVMQm54RFZhT09MSTJDRDdfdjdtX2hBWk1pSmVlaTZMRy1qTWlNX3hJRHBNMEhzdTlBYktkN0tqV3FrY01ORHhNbmM2S0ZiNFcxdWcwX0VOQmV6Q1loZmNPMGhfU2cta3UyV1FfaUk?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - CTV News",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbGl5Mi1TeFBtV2RWSm5HVF9NbHBTZFBjelh3anhsenFiOFlTYmt3THlqODNtMm93V0xzRVBabUlPMklDRmN4MmRjaGFVZVVMOXhiOFV4QXNQX0ZxcGxER0p6cmY4dGE4cHNLNzBpd1JkMlE2Q2RkaFdsNG1lX3FOUkhNTS1HVGMwX29iWEF0Q0FUalhxdnNJczZyanlwdnFHWEpVM01LSHNWSURDWkJpbWVadVVYLXFNNG1ua0JGMm1fcjJTNWxHb0VSMVg0eFAxcWNuZQ?oc=5",
+   "date": "Sat, 05 Dec 2026 21:35:09 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le gestionnaire belge FinFactor franchit un nouveau cap avec son premier fonds d'investissement - Forbes Belgique",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbURxcEwwXzdaOV9VclB5LVdSbFhCSmhhc1d6OGdHMG0tZ0ZTUkE0RTZGbFRaYW4xdmY5VlJDblNDSFNucDF1ajR6OWxWdUM4WDNTR3ByTGkwQ3JkT0tGdGRXY2JBeXJwWmFITGhFU0tmbnNWb1ppTmZQUGhiUi16SlJHSHJJMHg5NmZ5MTN2RERqQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 09:53:19 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Bitcoin tumbles below $42,000 for first time in nearly three years - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRWpWdEJneDdSdm1OYXVURWM4cVBLM01EVlFveUg5VGlUQTB0X0pwTzlheTE4a0V1RWRTNEdKMlNmQUZCTUg3SUpKWnl6STNSTHNZbnV1NGdid1Rrd3l1eUZoUm5IS3hLN0RfQmNZOU5uU2RHYjNmM3hfYjE2cFExNDFMY1RsRW5iLXQ4QUN3aHBla2lsSzBRcjNuN3BfX3RyamVQdUs3ampYRTI0blNmTDFkRHJnakdpT1ZrY2RZakQ3NjdoM3hWY0RmVm12cUROb0NiSHlVN0xPMkVENFpr0gHfAUFVX3lxTFBFalZ0Qmd4N1J2bU5hdVRFYzhxUEszTURWUW95SDlUaVRBMHRfSnBPOWF5MThrRXVFZFM0R0oyU2ZBRkJNSDdJSkpaeXpJM1JMc1ludXU0Z2J3VGt3eXV5RmhSbkhLeEs3RF9CY1k5Tm5TZEdiM2YzeF9iMTZwUTE0MUxjVGxFbmItdDhBQ3docGVraWxLMFFyM243cF9fdHJqZVB1SzdqalhFMjRuU2ZMMWREcmdqR2lPVmtjZFlqRDc2N2gzeFZjRGZWbXZxRE5vQ2JIeVU3TE8yRUQ0Wms?oc=5",
+   "date": "Sat, 05 Dec 2026 05:40:46 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWY5am9ZcXo0aUhmcjVpY0haa0E3eVNHN3MtT0RFX2VjYVBaWUdZZjJvZjhwWF9Pa3hHYUxnREY4QjhZcnhDeExldlVCZzhMMnhhQXFLd01rMFI5REtFbTJBSmpqZ0VROXpVM3hCSy14NVcxd3NrLUlxRWtUZ2pHNlMtQXhUTDBXLU5IcUJabW56Y0ZNdDl3bVNDRQ?oc=5",
+   "date": "Sat, 05 Dec 2026 00:08:03 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "MRVL Stock Quote Price and Forecast - CNN",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40VFZrblZ3RzNzZVM3Y01XNVNTV3hNTGpjbGRhZ1dHUGRSNDMwOVh4VC12Z0FKeDdlOTVxcnlPX25Pb1hYZ3c2RXlJWTVKUzh6?oc=5",
+   "date": "Sat, 05 Dec 2026 08:21:49 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling? - Council on Foreign Relations",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5",
+   "date": "Sat, 05 Dec 2026 22:12:57 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI stocks fall, wiping out Wall Street gains - The Arkansas Democrat-Gazette",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkU4ZUtQdEVOUnNSN3Zhc2Q0RUpuUVpkRGtiOUYwNnB2bUR4Q1VMdEdrVFBBY3NrMGV5Y2NPYmQwZWUwNElldGd2TXFpQXk3dDRsc3BVUlJKd1FKaHR6YjdTNVlrckFrdnU1bFVzS0FWMW9PMGhaWndzYVcxTFo1Zkx6QXBadGhoeUM2UlBRZTdEY0ZLTVdv?oc=5",
+   "date": "Sat, 05 Dec 2026 07:47:00 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Eggs in one basket: PSP's AAA Egg deal faces a 90-business-day review - PPC Land",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWZWTktELVQ1SktwNUJ4aWFZTGFqOS1samUzYWx1WWdNZFlET3I1bmVNWDdMN2ZpNTYzYVFyNnRMQ3U5ZDJQN1BtdVhtcUVuRHY1TDk2dWtLSTFvVWh1TnU4aHJLTzNDb3BheHRmTFZGejhfbklPQzAtd3RnWERKMUg0alprVjRFZnpYcGx3?oc=5",
+   "date": "Sat, 05 Dec 2026 22:09:47 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Rheinmetall AG (RHMB.HM) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1idnk1dnVFNzVTd0JlR1pmeGNYdWpoNHVUeWFLcHFUdV83X2plY3lPRHJUSjVlQkhVWnV4MUp4NGJ5My0tYzdiYVF1UEVjRjhpRzAyMjlTYVExV21KN1NpYldMMTY0TjNuNmc?oc=5",
+   "date": "Sat, 05 Dec 2026 10:06:09 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWlTM21uVlVheS1MVmpJWldsSTY1VVV5eWE0T09KQ29SeUFsODloZF9xXzFDZzllM1FZVmNyWjdlY0lGYVR6YXlGZDJjc1ZtU1VYbkZ3Z3IwTW1GamNYX1V4c1lTcHRpMFFDNm91blBMYldfaUQ3OUw0bDRXbV9RZmpMOFYzSHE3UWpZaDhfSjF0N2Y0TkpoQzNaOGs2VlRnMjUwM3k2QlNubmY0?oc=5",
+   "date": "Sat, 05 Dec 2026 22:08:47 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 5, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONURIQkxkU3ZTOUNqYks0MEs2UEluS3cwLTRvcFJQZy0wcUZRTmt5RzZVQXZxNXhNc2doOUFHTno1YUNzQjd3QjZ3aVlFZnAyRFBKUFU4ZWR5MnhwRkpvWlpoTFNBR2tKVUZudTE0ekRuZ3hTYmowaURoc2JhdGEtbjVOUG53dFR5WndST1NSQ2Z1dDJUSFYxS2pkUWk5SkdzV1BxVFVEMlJGWWt4?oc=5",
+   "date": "Sat, 05 Dec 2026 22:08:47 GMT",
+   "vu_le": "2026-12-05T22:20:35.154186+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "L'Europe démarre son rallye de Noël avant Wall Street - Zonebourse",
@@ -6384,106 +6468,7 @@
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2Zybnd2UGRKS1Zsak10bjU5WEoyTERnX2YyVi0ydVVlTUdvLWIwZEpTWGNNTEowU1Ayd2p4MENYeWNBN2JKQkRFYzhjcXRxVGNDVGY2MExqeklIX1R1emRoSDBnd0YtUFVoVnNFVTdsVHR6Nkt5aklRWVpYdU9hdWU4anVwNk90Wk5pU1h5MA?oc=5",
    "date": "Sat, 05 Dec 2026 06:09:00 GMT",
    "vu_le": "2026-12-05T12:30:35.251542+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Lands' End (NASDAQ:LE) Stock Gets Downgrade from Wall Street Zen - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcGZfV0N3Y0poN1diVzZCRkdPOVVMRVFhNVJlQl96aWludUFZZmhVazktTk1pcHhWbHlJVUJncG1mTWRkNnBrbHl5YTdSYjlGV2IzYnFNYURFcDhkUDk3djhPWVlzdHpDV0dhZHZLc01GWjlFQkFELVN6RGtPUGZOUTI0N0s0cTdrWWdaVXJXNF9waUJETjN2bXh5dll4cl9DekNZUEhHZW9qcW5VWHhrQVhPcXN5R0FFTzY0WDBjY00?oc=5",
-   "date": "Sat, 05 Dec 2026 12:24:32 GMT",
-   "vu_le": "2026-12-05T12:30:35.251542+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "nLIGHT, Inc. (LASR) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vNnR1cHlxYTcteHdybTIwQ3ZzY1dveldVN2xLU2hGTVAxM1dJS2pVdnNrOUZYRE9FWHNBckFwWVdxNlFHZHJsSEtTX1duaGk0cmc?oc=5",
-   "date": "Sat, 05 Dec 2026 11:18:53 GMT",
-   "vu_le": "2026-12-05T12:30:35.251542+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto collapse wipes out $200 billion in a day - Axios",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdkoxemxHUGIxUzV3ZC1zVXhURENIbG5OT3ZzYjVPTE1MOTN5NmRtRlRIWHZxSms5aTdvQnJYQXQ5SG1mSkFhTDUyVGExckpzZGV4VlFfNWRYUzlqQV9meDI3ZXg2RnlZcmtLWGE0S1VHZWRobzNMSXFIU05RS3gtSmt0Yw?oc=5",
-   "date": "Sat, 05 Dec 2026 12:22:59 GMT",
-   "vu_le": "2026-12-05T12:30:35.251542+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stocks Slide as AI Concerns Deepen Technology Selloff - Limapagi",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBKeERCb0g3QVo0QmtOOWMzOHAzTmlqeFFsMjc4QUxHVWJQQ3lOVWQtRnVONXFURnEyR3p6WHJEVG9UdmhLMTJTWndJYjIta1ZLSTJpWmRzaEJqZGszTGtXZHRURUtTcVNJZkE?oc=5",
-   "date": "Fri, 04 Dec 2026 23:59:00 GMT",
-   "vu_le": "2026-12-05T12:20:35.079374+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "RBC says network connectivity is AI's next big chip opportunity (NVDA:NASDAQ) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZk56U0NHSlNkMXYwNElUeFRuMVYwdW04Y1luV25tdG12OUR5X0lnRi02dWM5MDA0ZEtaMVM5Z2NDQWI1cVo2TkVaRG1Ram9WTUVweTVOQjVUM2NIMW5wZzc3ZDNRakh5Sk5YOEJpMWhQeGVYUUMzYXBtemVyaXFRdS1NS0hERm91cUxjc1I1clpZNDVYQlZDbFZjeUk4c0JPaUE?oc=5",
-   "date": "Sat, 05 Dec 2026 12:05:51 GMT",
-   "vu_le": "2026-12-05T12:20:35.079374+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Peace Acquisition to Merge With Lumivance in $315 Million Business Combination - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjltRzJULXpONHhfeGNGZEZZWHMxTk14UjNmN3ZDNlBHZ3h5QzJXb2F6a1dZNHRwRFBEM1RlLWZDdUxnLUk4aU92Y1k1bUh0dF9VVWNnX3BHQ3ljcmpERjJoRTNmcHdGVnY5ZFo4LU82RmJTSDVZYllMRjZSVkE0eXNFS0FkTHFSb09oQ1lCV0s5eEdRcVBqenl5S0ZoclFxaXN4aUV0Z29KLXpmYVNrY2J1ZlkwMm03TW9jS3NZVTVZYTA5LVhYLXUwZzNKUDBvQ05PUnZR?oc=5",
-   "date": "Fri, 04 Dec 2026 14:03:00 GMT",
-   "vu_le": "2026-12-05T12:20:35.079374+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "SEB (ENXTPA:SK) Stock Looks Fully Priced on Current Earnings - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUUtnVmlLczFEQnNXczV0d2JfdU14MGRpSzBTOE9PdF9oMkdOU1lHaC1XMFhqYTh6WWVIRlNpOHZqRl9wUzlCY19TRzF2Z0VJYVRiU0ZNQjludFpsLUNpWU43dHlfRTlwWTVFYjQ0Rk9lT0hUYWhaNEtfZmJoQzN4UV9KeGFudFc1dDRDQzB1RkltTDBqbTIzV1JfMmNvaTZ3M09rOVFEQU5ZaHlmZjVKMkcxZlBCYkdJU1paY3BQZ3NBcHZPWUEzRG1R0gHPAUFVX3lxTE1ITFlNbmt6dFl3dUJiZjFleWVPMlp6NDBpLU8wR1EzNEIwV1Rlb0ZGb3luNTd5TUdjcEk0UkJIRHlXN1cyWk1mdFZxeGlBb0dWY0VHSG1vOUJjSnhCcFpoUkJURFNtRl9FU2tBWVVFZ3llWVZneHZYRDNEeTdIbE9oQjdheUZDaFN0dGV6azRSY1dQcGd4Vlo1OURHVW5Ya1JUc051NmNaX3NXSjRzLUFxZTVUUjgwRFhyaS1hbUtOQmtDeG42TUtpX0xhWDN6SQ?oc=5",
-   "date": "Sat, 05 Dec 2026 12:10:47 GMT",
-   "vu_le": "2026-12-05T12:20:35.079374+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin's new missile is 'not quite as good,' on purpose - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcXZKcTBINHZKd1gyUi05bTdLUGFpcWVTb1dOZUN3THBvd2FyYWlmWWxXMVhDcjAzb0lLV0R3amRHMFRBVXJ0QU1DT3ZDOVVMbnpBQjYya29uTktIcWhNd3cxMXBqZ3A4VEwwSTE3UnNmRVpiUHNtQURYeXNScWVWSUFueTVxZy10cU5NWkZHY2UtdGJ3WmZ4U1pQOVkzM3Vq?oc=5",
-   "date": "Fri, 04 Dec 2026 17:33:00 GMT",
-   "vu_le": "2026-12-05T12:20:35.079374+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Incertitude entourant la politique de taux d'intérêt de la Fed. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zU1ZtOG9XQktnLTBObzd6SWZjSUdUclV2allfakpTejZNNHlTWlhnTzViQlJkRDhzaG4yZkNIWXQxbW5iVU5HeHgtMTM2ck91V0dlSl9rMlFyeldiUS1qOFBldjJjNUVYOXRzaGhn?oc=5",
-   "date": "Sat, 05 Dec 2026 12:06:45 GMT",
-   "vu_le": "2026-12-05T12:10:41.619635+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "NIO (NYSE:NIO) Stock Price Down 4.2% Following Analyst Downgrade - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWXVEX3FKLXhjeFF2eHJ5dzFQMHdSZEg0N01Wc3pFdHIwbDZiMHNWR0dXN25MU3U4NG04a2psVEpsZFZrbXl5alRuaXppRE9rQzkyUUtlbU1XTUs1dXNhYjJfNTQ3LUFiZ3JtcFVOb0JfUDhGSUZZV3oxVF9DMXEwRGhfRzZRa3pTdTFMV0xHc3IyaTYtMUlSQ3NkWUk0Q192WEtjYnBLSzQwMkQ0WExrMGFEakp4am1qOExLSg?oc=5",
-   "date": "Fri, 04 Dec 2026 22:03:16 GMT",
-   "vu_le": "2026-12-05T12:10:41.619635+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "MP, USAR Stocks Slide: Pentagon Reportedly Allows Waivers On Chinese Critical Minerals Procurement - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMG5wdmJxVGs5Z05qaGY5aUpMc3Robko4OU44UlUyemc5cHdDREYwNjlOZmt0ME4xaDEyNEVPT2JBOVlqMnNnc2xxVjI5bjZ2WmltXzFCMmYtSWNvdEMxMU15bjBMRmV3aWdzUnpJcUd4a1hsbjFJQjNmVGotSWJhSFU5Z053Q3pJOGVsYmdmbXdIbXdwVHVkREJ3?oc=5",
-   "date": "Fri, 04 Dec 2026 17:47:27 GMT",
-   "vu_le": "2026-12-05T12:10:41.619635+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 5, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNamc2b2Q1YzNrQ1ZjZFFPLTVxQmxNd1kzLS1WaDN2Q2lLbjhya0tneXBzTUVDSUxONTZxSVRPSW5WdUFwUXN3MWhJYkFMMEFfdUhxbC1OQnhSbVIwcFVDV1RUZTVpZVJHTEJoem9RUnIxMUU4QllpV0ZOTDFONU5sa05md0JRaVMwdzFBcTNEdmczY0wwNS1CYl9LRDNpNXg2NEQzb28xSk1WU25X?oc=5",
-   "date": "Sat, 05 Dec 2026 12:02:46 GMT",
-   "vu_le": "2026-12-05T12:10:41.619635+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }

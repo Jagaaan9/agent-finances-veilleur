@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40563.53 EUR, jour -3.16 %, mois -43.38 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40378.6 EUR, jour -3.6 %, mois -43.63 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,18 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Killeen Daily Herald
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - CTV News
+- [Anthropic (FR)] Le gestionnaire belge FinFactor franchit un nouveau cap avec son premier fonds d'investissement - Forbes Belgique
+- [Marchés mondiaux] Bitcoin tumbles below $42,000 for first time in nearly three years - Business Standard
+- [Marchés mondiaux] OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com
+- [Marchés mondiaux] MRVL Stock Quote Price and Forecast - CNN
+- [Intelligence artificielle] After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling? - Council on Foreign Relations
+- [Intelligence artificielle] AI stocks fall, wiping out Wall Street gains - The Arkansas Democrat-Gazette
+- [Rachats et fusions] Eggs in one basket: PSP's AAA Egg deal faces a 90-business-day review - PPC Land
+- [Défense, énergie, matières premières] Rheinmetall AG (RHMB.HM) stock price, news, quote and history - Yahoo Finance Australia
+- [Crypto] XRP price at Dec 5, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 5, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] L'Europe démarre son rallye de Noël avant Wall Street - Zonebourse
 - [Banques centrales et taux] Christine Lagarde, l'envol de la chouette - Les Echos
 - [Résultats d'entreprises] Intel Stock Price Prediction: Can INTC Hold $94 Before Q2 Earnings? - TradingKey
@@ -448,15 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX - Yahoo Finance
 - [Chine et Asie] Show your passport: EU battery rules add costs and new China tensions - South China Morning Post
 - [Chine et Asie] S&P 500 Forecast: SPX falls as OpenAI concerns weigh on tech ahead of NFP - FOREX.com
-- [Chine et Asie] Nasdaq Launches Overnight Trading Session, HKEX Accelerates Extended Trading Hours Rollout - 36Kr
-- [Rachats et fusions] Orlando company shuts down days before holidays, leaving workers waiting on back pay - WFTV
-- [Résultats d'entreprises] PagerDuty (PD) Shares Jumped, What Is Driving Attention Today? - Yahoo Finance Singapore
-- [Crypto] Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - 24/7 Wall St.
-- [Anthropic] North Carolina pension investment in Anthropic gains $700 mn after IPO - Beinsure
-- [Anthropic (FR)] OpenAI va brûler 45 milliards de dollars de trésorerie en 2026: dépassé par Anthropic, le créateur de ChatGPT presse ses salariés de faire grossir les revenus - BFM
-- [Anthropic (FR)] Wall Street : OpenAI et Nvidia font dérailler le rebond... - Fortuneo
-- [Bourse de Paris et Europe] Le bitcoin plonge sous les 50.000 dollars, une première depuis près de 3 ans - ABC Bourse
-- [Bourse de Paris et Europe] L’Europe vue en baisse avec le retour des craintes sur l’IA - Journal Chrétien
-- [Résultats d'entreprises] Realty Income (O) Sets $10 Billion 2026 Target As Executive Exit Reshapes Plans - Yahoo Finance
-- [Crypto] SOL price on Dec 5, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin Plunges Below $42,000: How Far Below Its Realized
+- [Chine et Asie] Nasdaq Launches Overnight Trading S
