@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T20:10:43.178527+00:00",
+ "mis_a_jour": "2026-12-05T20:20:35.088375+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40228.49,
+   "prix": 40213.25,
    "devise": "EUR",
-   "jour_pct": -3.96,
-   "mois_pct": -43.84,
-   "volume": 1740.78325674,
-   "volume_relatif": 4.33,
+   "jour_pct": -4.0,
+   "mois_pct": -43.86,
+   "volume": 1744.16040713,
+   "volume_relatif": 4.34,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "North Carolina pension's $250M Anthropic stake is up about $700M - MLQ.ai",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQzVHTEJaYklmTjFYNW0tLUVDY0ZtZkw5cUtKS25nT29NRldQNUdsTUdPcnpvNzRNa0EydkJ2Tl9YQlZuX1VaS1pQeGMybGZUbTNiQV9XWFZCWXFMelF6bmIxTkpTaGVnM2tLSXROUFVsdXZaRHhMTlJXdlp5Ri1CZm1lSWd3SEp1Ync?oc=5",
+   "date": "Sat, 05 Dec 2026 13:57:05 GMT",
+   "vu_le": "2026-12-05T20:20:35.088375+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic et OpenAI ont découvert des \"faiblesses\" dans la cryptographie - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdW44dHdPcFZRM1c2cWREWFN6eG5ubW5EbFN6NXJEaXNwbmM4dWc2OEdhQkhyZlZoRHM4ZWtNUkVQY3pyeHlETGlYcFNCZG1Pb3JSRHkxMEhWUkUtUjhESDYxbUZDRzJTVTRkQm5IRU55QldXVkVEZUt5cEdFWmlwRG9FUUwtd0tTU0JVYkJjUVpEeWRvdHdTdXVVRlZVMlNtaUJGM0xwMm00SktWUjVWRDlqUXY0bzdPMHdKbXZkUVVEQnR5dUE2S2Rn?oc=5",
+   "date": "Sat, 05 Dec 2026 20:14:19 GMT",
+   "vu_le": "2026-12-05T20:20:35.088375+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "GoPro stock faces January 4 vote as merger cash estimate falls to USD 0.99 - AD HOC NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdm9KSzFKbjhMRFhHQThfY2hObzh0SThJWGdyX1pTanNnRTZvbEIyMzNJM0Rra3hIUFJwbWU1Nmt2V1VKUVUycC1lTkVRd1lOQ01wdnYxTnJDRFBCTVpwbDUtSkY3bzVyMkhWOEpPQ3QzZ3RTZTgtU2RRR19iNlVqQ3NES2JGd1VQV3c4R3dfZUsyTS13cU1UMEIzN0IyMXFOWGpnb0prMDEydzZZYmd5M2s0V1N5RDlmMmJHdVY5b0x2dUNNY3lTZXB5bEVBUVZiMzJJ?oc=5",
+   "date": "Fri, 04 Dec 2026 21:01:30 GMT",
+   "vu_le": "2026-12-05T20:20:35.088375+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Is Alphatec Holdings (ATEC) Undervalued After Its Revenue Miss? - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnF3QjJYOFYtcUNHa0hVLUd0NHpSRzdqTDRXS1dqWjJqS0FuMWtkMS1jbkxWWjVwb0dzTC1vVjNCczBHUjVuZ3BRT2YtTWRNT2hWa1JldmtlZlNSNlctUVdEeXFaaDVVbGt1ZlRpal8wTGpUZl9JM3J5aGwwRGJEUDdQclhYZnhnV3NQUks4U3ZVckVTS1E?oc=5",
+   "date": "Sat, 05 Dec 2026 18:09:38 GMT",
+   "vu_le": "2026-12-05T20:20:35.088375+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries - FOREX.com",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUE5mWXlFWm5NUHV6OXlzM2dSS2NrczlkMzByNkJZLUYzZXZ1T1Jabzh1Mk5hUlFtQV9zUmotWFF3d3RNZTdfczY3M2ExRFNwZWVEb3NJQzNtRGQ1UTZEcVZIQVZianZIRW9tTWMtdWlOSXhHbFc5NGEtWlVVTHpoOGxBb3RXTUhCOTdQSGJkVWRXQTFhVjV2WDhqMTdfcnU1bDFkbnk4eWU0QjVRYS1KTFpSRmRRUTAyZ2oweEpJeVJ6cVlKODczcV9kc0ZDMHZGdzhfazh4RUVlUmEyV1dCetIB5gFBVV95cUxNbjlFV2lqTThyTEJVVE93ZGMzbEd0a1Y0Mk9yX211anJPSlh6anRwOUpjS3ZXT1M1N2ZwSm9YaWVNb1Y3cURTN2o2X2FiQ3NlcEhyd21TS3dMYWFxeVplWFRnOWEwLWpycVRQdXJYanN0TE9EaEdFUko2djlDd1hxcXV1OE5zVHRwRjV6LVZyQS1LNjdVV3hUNVg0Mi1rcmZYNk1GMWNhaDNOcnlhREZKaUYxazVhSEZvMDBRRzN3SW9vbzZLSWJ0d3dIbVpTVzQ1ZFZ4ZnJud3cwT2dla3htUGlTaDltQQ?oc=5",
    "date": "Sat, 05 Dec 2026 06:12:53 GMT",
    "vu_le": "2026-12-05T09:00:35.036867+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Inflation First, Growth Next? RBI’s Rate Hike Puts Equities To The Test; Realty, Banks In Focus - BW Businessworld",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZE5MU0ZSWWFkWElzbm1IdmJ5X1ZiZTgxSWdKQVFfRmlPSWtzTEZtQkswc0pXLXhKMFZob1NtM1VhRFRQa09HVU43QkplTklLZ3VtY1BzbUVRbXRIbUhXVzdJdWxZWlgweDNTZzg5WU9WcUlnVHBicFdCeHhRa1oxRWdHUkNCNkVPOXFKV2FTNkd6N1RqVE1lYjRLSnZhdE1lT3paemtNMjItanh2Q3ZWcG5kRXR2dlAxeUR6NDlQbUFPUEJwNGw2QzJJbkJaVkQ4?oc=5",
-   "date": "Sat, 05 Dec 2026 02:30:27 GMT",
-   "vu_le": "2026-12-05T09:00:35.036867+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Opinion | How US and China tech sell-offs are different and the same - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYk5ZSk9xX2lvMGNQeDZ0Qkc1b054S1BmbVZTNlN2cHpGc29qdV9UUWZ1UUxBdk9oQ0JSRElfcnE1QWVmd18xZzJPZlA4elNXclhGalJKTDBkaTNSTE03eEN3NGVxazRaNUNNZmJjdXVVb0VaV0VqXzVKTTJhSTN4NFo5RE1XbnBQYzVHN0oxWUdSblp5Uy1tNFoxamY4NVNDNm5HNEtRYllaLWQ3TkdYdU9sMNIBswFBVV95cUxPbzNwLXlZR0FJMXhqbjlGbFNicjdHZUdTb011ZWwza1FlQ25PVE1CSHNVNmZEbjhHMWxMOXc5bExjZEI3RjYzdFFmc01SRDVIOG1TV2lXXzE2a3VENkxoQzFiMTh6TEhXT3lxLXZHalh1NVI1R1l5TkZxVWo5RjJkbk5FSThNbnFLNDlwUHk2UXBGQ0N5c3hiMmRCWUxzMVdKUlZxd0hrS0NBUGZuV1ZZeDY4UQ?oc=5",
-   "date": "Sat, 05 Dec 2026 08:30:09 GMT",
-   "vu_le": "2026-12-05T08:50:34.655303+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "THALES Cours Action HO, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpRFpKYkphLVVKSlV6Z1NNTUNMdXlwV0lwQ2NOUm93YXNaOTVRcWtmSDN5ZmE3cmVGcDdPeE54aG9KQUs1NFplU19ZZ2Qyc0VZ?oc=5",
-   "date": "Sat, 05 Dec 2026 07:23:05 GMT",
-   "vu_le": "2026-12-05T08:40:39.240189+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux d’intérêt : la BCE pourrait poursuivre son resserrement en 2027, selon Nagel - Leconomiste Maghrebin",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFFnNE1HLUwtMGY3allPNjQ1MTlBdWRlOG0zMHJ0SjV0dTBFMTFhZlQyaFFUZ1RIdk9sZVRDbHdtSjNiVnVTX3duN1BTdm1Fb1RFcGFvVWwzaEJBam5MWm5vZjdHQ1YtbU00Sm0yRjJOZTFhbmdaRGJWRExraWFYSjVVcklKYTRGbFRoVHJjWXdQMTRjeFBUWXkxem1MZ1pZUTFwSUI1YW5uUWVkWHh5ek56dW1XdXhnRUx5aEozMW5OeFZj?oc=5",
-   "date": "Sat, 05 Dec 2026 08:31:13 GMT",
-   "vu_le": "2026-12-05T08:40:39.240189+00:00"
   }
  ],
  "erreurs": []
