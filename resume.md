@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39707.02 EUR, jour -5.2 %, mois -44.57 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39912.31 EUR, jour -4.71 %, mois -44.28 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,14 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Audacy
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Idaho State Journal
+- [Anthropic] Anthropic Stock Price Prediction: Today, Tomorrow, Next Week (ANT) - Traders Union
+- [Marchés mondiaux] MO Stock Rises 2.79% to 52-Week High of $79.28 - JournalArta
+- [Bourse de Paris et Europe] NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama
+- [Banques centrales et taux] Aux États-Unis, la Fed face à l'inflation et l'"exubérance" de l'IA - TradingView
+- [Crypto] XRP price at Dec 5, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin and Ether Rebound as Crypto Longs Take a Hit - The Defiant
 - [Anthropic] Anthropic IPO - Washington Times
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Independent
 - [Marchés mondiaux] GSK Share Price Rises 1.36% to 2,007p on Light Volume - JournalArta
@@ -453,11 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks - Yahoo Finance
 - [Anthropic] Anthropic Investor Warns: AI Extinction Risk Within Years - The Tech Buzz
 - [Chine et Asie] China warns of tech ‘iron curtain’ export curbs - CASRAI
-- [Rachats et fusions] CrowdStrike's USD 43.9 Billion Zscaler Deal: Terms, Timeline and Strategic Logic - kalkine.com
-- [Rachats et fusions] Alalshikh Revives Interest in Derby County Takeover - Demokratis.co.id
-- [Défense, énergie, matières premières] Real estate stocks gain in November despite sharp selloff in broader markets - TradingView
-- [Défense, énergie, matières premières] DPC Holdings PLC (DPC) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] XRP price at Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
-- [Anthropic (FR)] OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Zonebourse
