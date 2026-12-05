@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40152.11 EUR, jour -4.14 %, mois -43.95 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39675.06 EUR, jour -5.28 %, mois -44.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Incertitude entourant la politique de taux d'intérêt de la Fed. - Vietnam.vn
+- [Résultats d'entreprises] NIO (NYSE:NIO) Stock Price Down 4.2% Following Analyst Downgrade - MarketBeat
+- [Défense, énergie, matières premières] MP, USAR Stocks Slide: Pentagon Reportedly Allows Waivers On Chinese Critical Minerals Procurement - Yahoo Finance
+- [Crypto] SOL price on Dec 5, 2026 at 8am EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 5, 2026 at 8am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com
 - [Crypto] If History Is Any Guide, This Cryptocurrency Will Skyrocket in Price in 2027 - Nasdaq
 - [Anthropic] Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance UK
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 5, 2026 at 1am EST Crypto Prediction Market - Robinhood
 - [Crypto] Bitcoin Well Announces Cyber Security Incident - Investing News Network
 - [Crypto] SOL price on Dec 5, 2026 at 1am EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Chamath Palihapitiya says credit markets—not the stock rally—are still pricing Nvidia's single-founder risk - BigGo Finance
-- [Bourse de Paris et Europe] Cac 40 : Vendredi sans relief pour le CAC 40, qui s'adjuge néanmoins 2,35% sur l'ensemble de la semaine - BFM Bourse
-- [Anthropic] 5 Questions Every Investor Should Ask Before Buying Anthropic Stock - Nasdaq
-- [Pays émergents] Microcap Stocks: The New Hunting Ground for Alpha in India? - Univest
-- [Chine et Asie] China warns against tech ‘iron curtain’ of export controls - Hong Kong Free Press HKFP

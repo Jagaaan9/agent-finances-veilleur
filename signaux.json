@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T12:00:35.149078+00:00",
+ "mis_a_jour": "2026-12-05T12:10:41.619635+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40152.11,
+   "prix": 39675.06,
    "devise": "EUR",
-   "jour_pct": -4.14,
-   "mois_pct": -43.95,
-   "volume": 1019.4946815,
-   "volume_relatif": 2.54,
+   "jour_pct": -5.28,
+   "mois_pct": -44.62,
+   "volume": 1039.58446278,
+   "volume_relatif": 2.59,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Incertitude entourant la politique de taux d'intérêt de la Fed. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zU1ZtOG9XQktnLTBObzd6SWZjSUdUclV2allfakpTejZNNHlTWlhnTzViQlJkRDhzaG4yZkNIWXQxbW5iVU5HeHgtMTM2ck91V0dlSl9rMlFyeldiUS1qOFBldjJjNUVYOXRzaGhn?oc=5",
+   "date": "Sat, 05 Dec 2026 12:06:45 GMT",
+   "vu_le": "2026-12-05T12:10:41.619635+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "NIO (NYSE:NIO) Stock Price Down 4.2% Following Analyst Downgrade - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWXVEX3FKLXhjeFF2eHJ5dzFQMHdSZEg0N01Wc3pFdHIwbDZiMHNWR0dXN25MU3U4NG04a2psVEpsZFZrbXl5alRuaXppRE9rQzkyUUtlbU1XTUs1dXNhYjJfNTQ3LUFiZ3JtcFVOb0JfUDhGSUZZV3oxVF9DMXEwRGhfRzZRa3pTdTFMV0xHc3IyaTYtMUlSQ3NkWUk0Q192WEtjYnBLSzQwMkQ0WExrMGFEakp4am1qOExLSg?oc=5",
+   "date": "Fri, 04 Dec 2026 22:03:16 GMT",
+   "vu_le": "2026-12-05T12:10:41.619635+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "MP, USAR Stocks Slide: Pentagon Reportedly Allows Waivers On Chinese Critical Minerals Procurement - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMG5wdmJxVGs5Z05qaGY5aUpMc3Robko4OU44UlUyemc5cHdDREYwNjlOZmt0ME4xaDEyNEVPT2JBOVlqMnNnc2xxVjI5bjZ2WmltXzFCMmYtSWNvdEMxMU15bjBMRmV3aWdzUnpJcUd4a1hsbjFJQjNmVGotSWJhSFU5Z053Q3pJOGVsYmdmbXdIbXdwVHVkREJ3?oc=5",
+   "date": "Fri, 04 Dec 2026 17:47:27 GMT",
+   "vu_le": "2026-12-05T12:10:41.619635+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 5, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNamc2b2Q1YzNrQ1ZjZFFPLTVxQmxNd1kzLS1WaDN2Q2lLbjhya0tneXBzTUVDSUxONTZxSVRPSW5WdUFwUXN3MWhJYkFMMEFfdUhxbC1OQnhSbVIwcFVDV1RUZTVpZVJHTEJoem9RUnIxMUU4QllpV0ZOTDFONU5sa05md0JRaVMwdzFBcTNEdmczY0wwNS1CYl9LRDNpNXg2NEQzb28xSk1WU25X?oc=5",
+   "date": "Sat, 05 Dec 2026 12:02:46 GMT",
+   "vu_le": "2026-12-05T12:10:41.619635+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWU4aG9lYkgxUEdjTFA4V3kxd05jbkhwM3ExZTNjaEhDRkhvZGgzUzlvbG51Q1NFTHFmbmloX0NQbjlzaDJESGFuWWRYMkZreFhkYm9tNTdCdzU3SjMxVnFRY0ZCR1Boc0YyLXo5WnJIUjk1YVhlYnhDZnJBbzZkcTA0Y1Nhd0NKSmxaR2VNQ2x0bVRieGR3a3Z4WnY3RWFKQ2ctZVpZS1A5YkRk?oc=5",
+   "date": "Sat, 05 Dec 2026 12:02:47 GMT",
+   "vu_le": "2026-12-05T12:10:41.619635+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com",
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk40TUFRb1lQNTF6LXJjalh5QU9ETmxsM082am92SkdXd2Fmcm1idWpVTlZnbHFMd1JHSW82UWtZeWVQTWxlSFVvZmFuc2duYTdnNkpZSUV6cVlKRV9nSno2ZlBsSXZLR0oxeGhDSG0yNmtUUnNBVnRrNHgxVGFqS2JNWmZLNXhoN3FsUWE3eWJFS2ppTVR4QXpBVTFHRndBM3NvOW9YeUhBS093?oc=5",
    "date": "Fri, 04 Dec 2026 18:03:45 GMT",
    "vu_le": "2026-12-04T18:20:37.342970+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's What Anthropic Stock Is Really Worth, According to the \"Dean of Valuation\" (Hint: It's Overvalued) - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUk41MDFSYkg3M1pBaTNVV1ZGOWlIbl90WXlLblZqV2RXdGEyUV9xY3FjaXdUeVFqZDF3bURtR1g4dHhSZ1NmcHpuZ1VhQ3U5Q1E1T0dUWGVpNnNwNGZocmg1RXVxb1JUNWRMaXBEcUVNdktHNmlYQmIzWTFVNV82YV9HSHRBOHZEVkpDejZUZHZVaVJaQXJkVEJNRmY5NFoxRFdETWFYSV9CNFI4RVFjb0laZWtwb2F2Sy1iczV2NDAxRFlrN3AzODdMQ0UxU2p4WTlzS2pSNFREQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:00:02 GMT",
-   "vu_le": "2026-12-04T18:10:41.337091+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI en retard sur ses objectifs : le risque pour la Bourse - https://www.leconseilpatrimoine.fr/",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZFU2em1VZVNxRjNnaXV6UXpMcmlSNm9pRjlaRGVXVlhCYXQ0ckhYZldXM2hMdUdEbWZmU3UxXzFFTHdQWTRpeVVwblo3RWcxb3R6UE5VRnZ0alZVVWl2WFBGSHJOYlVtTXRxSUhaTjZqWDlJQ05qdTBqTFdvSng0QTR0N3ZMVk0wcW85Y3g5OHNybWVSY00xSnMwWHM2dmJqb1c2MGVqeFBsZHVrcWlhdHpmVVhXSVJRSnUyOWtkMA?oc=5",
-   "date": "Fri, 04 Dec 2026 18:01:52 GMT",
-   "vu_le": "2026-12-04T18:10:41.337091+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC40 : Paris recule légèrement, mais gagne 2,35 % sur la semaine - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX29HSkdTSEFvcUJGTUoyaXpwX1lsN3ZGOFg0N1ZhRmdBSzBseE9NVENJdDVWcDBGSU9BTmNhMHZoZHVFUWlFRl9EcFVuRVE3Um00c2YxVlE0eW90T1dfbHBHX1FNMmcxd2lnUlF2YnctTEFndkVIZTFUT2VmS3NiS2VUbG5hVzZ4RmdkMGdpYU1CTEZXLWRpcnYxREFfZ28wQU5xeWF3?oc=5",
-   "date": "Fri, 04 Dec 2026 18:02:00 GMT",
-   "vu_le": "2026-12-04T18:10:41.337091+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Etats-Unis : l’emploi subit un repli inattendu et place la Fed face à un dilemme - l'Opinion",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMUNFejBaakp0WVFYQXNXVVMyTE9PanZrMS1pX0FsYkQyOXBlOXNWMzJqWXNaanM1bWIyVWo2b3AxaFdfQVdVcGNPRElqYmF2LWx1Q2RqZXVVZmhxQ3luVHdiSDU5UGdqOEluZDNqUG15U0QweUlJZDV3b1lDeDUtcmx2R3YtaUhTVGxXWkxtVDhYQ3JEeTNWZGVHQXFmTlNvOTNaRzdUeTNSeHhaRnpV?oc=5",
-   "date": "Fri, 04 Dec 2026 15:31:42 GMT",
-   "vu_le": "2026-12-04T18:10:41.337091+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Emploi américain novembre 2026 : −6 000 postes, la Fed sous pression - https://www.leconseilpatrimoine.fr/",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTk54dlY0aWUybnJnTU8wbmdQdjczaDVlYnZGc3ViTjMtMnJQVzlPbjYxbFRHOUFDTVBaRUNscGNfWHk2MUxFZklHXzYxT3lTMWlLQ19zYjBTelhMQ29NbEFLMFBFalNieXZvT256dlBkWHRXaVhUdmtjYloxMU50TnFKU0xUVWR2TzF0S1RWYjNWS0ZPbDlUa1R0TUszSXp0WTFXVVVZNEdCVjJwdHZNeVZCQ0RhV3pNdEhRRHVsaw?oc=5",
-   "date": "Fri, 04 Dec 2026 14:01:24 GMT",
-   "vu_le": "2026-12-04T18:10:41.337091+00:00"
   }
  ],
  "erreurs": []
