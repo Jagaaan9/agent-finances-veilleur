@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T07:50:37.162233+00:00",
+ "mis_a_jour": "2026-12-05T08:00:37.214547+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41430.79,
+   "prix": 41490.09,
    "devise": "EUR",
-   "jour_pct": -1.09,
-   "mois_pct": -42.16,
-   "volume": 444.73441023,
-   "volume_relatif": 1.11,
+   "jour_pct": -0.95,
+   "mois_pct": -42.08,
+   "volume": 465.37104062,
+   "volume_relatif": 1.16,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,34 @@
  "actualites": [
   {
    "sujet": "Chine et Asie",
+   "titre": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Yahoo",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0plQmZjQ2o1b0hzNWJwX2dsZlhjeUNlSS12Z01LSmp2TGxOak5sUmxBY19ZSHM1eEtHczlPZGRZQUtLbG9JZUkxODR4Wk15ck9YWEt2M21veGt2M3J4Wms4UmI1amVfWnlmZXFNRFJ1TFZ5RGRLZnA3MDg0dXVhcGZ1UkozdUg2U1JzaERhck4wTnM?oc=5",
+   "date": "Sat, 05 Dec 2026 01:21:00 GMT",
+   "vu_le": "2026-12-05T08:00:37.214547+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs - The Straits Times",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTHNselBYM0RrZFdvNkg4Y0NVekQtLU0yT2ViUHlFdlVqeXI5M1NEamYwVmt0UVpGNzUxbnhranJvQkxoeE1QY29VZlVHWVIxdnNSMFdUblhrUkJwNHBMVWpueWN6VWFpaG9RR1FBczBSUUNvM3ZQVHFFaDdtd0VETHBZN1gwZHJKM2JwQ2tUSU8yQ3dXcVF1TTl6T1hldFFXWjljaUsxYlpIdDdsdVNOQ2pWUjl5ZExnRzVTYm4wMmRYTWd3UHNZU3FlOS1VOWlENWlmeDlLWG1HcWVGOU9UaWxncWlqbnF6Smc?oc=5",
+   "date": "Sat, 05 Dec 2026 06:45:00 GMT",
+   "vu_le": "2026-12-05T08:00:37.214547+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 5, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRHFMU012cHhJdEcweW45OFdpQ0YyQ1kxMlNqV0EyWWt1dUV4WHlMc1BpVXIyZC1NdUIxbGNRcXVyY1ZFUWU3TlZOcUk2MVhvVGllcWxrU1hqekdtVGJPZWFBYkF6ZEMtN0lRWDZMRHpwMWs0NEgxQkI0UEFoUWRMcjkxdkdtSFZkOHNSdWpiU1dqOTBjc09tZVdhY2ZyeDVPTDlobW0ydVduMGZX?oc=5",
+   "date": "Sat, 05 Dec 2026 06:05:15 GMT",
+   "vu_le": "2026-12-05T08:00:37.214547+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUExIcG9HSWRudEN2ZzZYdlVydHpNU0ZfYUFHTjhsWU5kQXBYS2ljUkRFbEtEVkc0UEc4UmdqNkJUZm1DY25QX3dpVVdWdlNvdkZDbEg0QXhuSENCZGljRGVhRV9XMzB0cTdhaHVFRGR3NVZ5dVk5NGxoa2JibUYzUElWS3E3LUplbFZBM1Yxb1pUR01lWGlSZnhjWHFyUE8xZkhnQi11d0dyUmN1ano4Sm0wUzJ0MTZsWWtwMkUxYU93NFJIQi1ScVJkRVNCdHkwUmQ3Y3BPQkhKT0pQVXF0M1RhVjI5M3dlTm1WUlVtNXB4ZVdLcTlVT3ZR?oc=5",
+   "date": "Sat, 05 Dec 2026 06:00:13 GMT",
+   "vu_le": "2026-12-05T08:00:37.214547+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
    "titre": "Foreign executives' concerns grow over China as US warns of risks - ABC News - Breaking News, Latest News and Videos",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVTMtelp2WGFlYWMzcExUdlR5UTBYQ2RoTndhZktGWEZFWHNIYy1XMmxLcmFqMTJaZlI1VTVzdlR6dXdXZDJlMmxDNzc0NzBDeGI3bTgwUEZVbXNvb2RVRElNUEp2dl9XTmMxUjhVWUhpOWwzclVSVHNvNlg4aHU5TXhGdzNNYkEtR1pEVnM4Z3RLOUd5X1Z5M3VIeW3SAaIBQVVfeXFMTk9aYVVpcnFuT1dDQ3c2cGJJTVpaQ3BFc2R6ZU95Rm9vYmt2bHpGT3ViT0FCTEdFV3NCTjlnbF9iZzd5U2dwbWx2QXdtVlMxVU9PSHg1dVNoNEtWZVoxRTB4TUE5b281aWJfZElIODJGclZ0NzBnY05lMGNKaXBnYlR6aHdrYkw0aE54TWJDWVpDUS1Sb29NNVhMemJYc1B6X3NR?oc=5",
    "date": "Sat, 05 Dec 2026 04:58:46 GMT",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41V1ctX3dtZlZiN3ZidjlDN0thOXJxeVRxMzZOdlY1Y0R4NEt1aGc2RHRFVTlWU1FtdHFxZGJocXpoSFh4ZXJYM0h3WGdZTk1PMk5pd3VxbV9vcGw3anpXQTNrTFZ1NXFHcEtNM0g1OXpNNXlEM1hMLQ?oc=5",
    "date": "Fri, 04 Dec 2026 15:44:56 GMT",
    "vu_le": "2026-12-04T16:04:23.992153+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2tDN0NlWF93VFM3OG1hbnEzdVc1ZU9EQUt1RkxrX295MmpsQUZLLUtnOG15OWtnZHpjMF8xTThPT2JLTVB1TXJuUmNNTm10d1U5X3dDZzc1MThTRkZPbEZGb3dKN1I5RWZydWU4X1FnQjk1OTZWakFkLUNTWEtZa1VBNU5SZUN0S2llMDNMY2FfbUVXTmtDM0NvTE9tV282THdaeUZIS1llbTkyVG8zYl9HTFg4N1dE?oc=5",
-   "date": "Fri, 04 Dec 2026 16:00:03 GMT",
-   "vu_le": "2026-12-04T16:04:23.992153+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Almonty Industries (NasdaqCM:ALM) Stock Looks Stretched As Sangdong Production Begins - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVTNlenRsOHl2WXhTX3Q3TEU4Qk9lb1Q1c3BWSXpod0dmOWIwOThXTWJRR2dZVTdfZGpxaWJjOWdGeGVmSDR0bzNBS0MyNnRXdDN1eHd5akN0eExlU0xCeWRLZHFveDhjODJrUlpBWFp4X0ZPOGhkYWh2WEtsbzNhdTR5S1FkR2tZN2RhR055TWVUYVJRcjA1SXc1U2FoYUVYRmFaNVUyd2tTdnZNR2ZnRVFpbXg3cmJLYzFaaEtXbXZMMWRmT1Z0ekczM0lTLWRmSUxv0gHYAUFVX3lxTE5GQkN1UHpyN3FuckZHamhpT2c0eDgtVlBURl9FS09PZlp5N3M4Q0pfaTJvYm5CSXMtd3h4NjZ5WmNjbm94NkNOSXg1bFRTODB6X3h2ZURrU1NmVTZid1d1ck51LWxSMk8xTHNQOUQ5OWo4VXVMajMxWUJQaFJNWmJXZlc4SkhaQnJBS3ZoSDlvcVdOZy11MjFSaG0zLVZ0MTRWYk1TY3l0WTJSSVZFT0JzOTlSSE56N0JET19ianlPZGlSTkxzR3F1ZkZnemR0VWM0OHI4YUFBQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 15:14:42 GMT",
-   "vu_le": "2026-12-04T16:04:23.992153+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India shares higher at close of trade; Nifty 50 up 0.20% - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMHYwUWFTckZUSnhtcENUWmlBOEhXYjN6bWQ5UzJKOXJteEdYd0JfcmJFV3hHNEN6TThvS2NzX0Z4VHNKRnpfQlNaTVhlNWNWUDc2NDJHdExWYVhzdUpJM2VKV1JQc2NEcnBPMEpTLThSTG1vSkdkV0JxSTZ4MTYxNFJVdW1MdVBWY0pLN21iLWhnRW9BSXZ3a2piNTdwMG1nVUNGNmxUR2JESVRJeVE?oc=5",
-   "date": "Fri, 04 Dec 2026 10:33:57 GMT",
-   "vu_le": "2026-12-04T16:04:23.992153+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Faible création d'emplois, faible taux de chômage: des signaux contradictoires pour la Fed - allnews.ch",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkY3YVQ3U0pYQWlPaXdyWk5taHR5YUFYUFZYUnlrVDhKRXgzck1PbDY4VE1rRmllRE40b1NYM2w0dDNuSDFJNld2Vm84dUkzbUctXzVVYmlxUzFGZl9nT3pGZ2NramIyX2Q3UGVydjJ1bHpmb2x2OWVNd3RCNlNvVVozaDFpZWNGSFlOWHJPVkhLS0sxbmlGM1VBM1VxVDY3dElCUkNPdmFDOTZia1BuVV9PcTlPMy1OSWtPYUNwTVhhWFU0MTF6aGtR?oc=5",
-   "date": "Fri, 04 Dec 2026 15:50:42 GMT",
-   "vu_le": "2026-12-04T16:00:37.852297+00:00"
   }
  ],
  "erreurs": []

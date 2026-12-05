@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41430.79 EUR, jour -1.09 %, mois -42.16 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41490.09 EUR, jour -0.95 %, mois -42.08 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Yahoo
+- [Pays émergents] Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs - The Straits Times
+- [Crypto] SOL price on Dec 5, 2026 at 2am EST Crypto Prediction Market - Robinhood
+- [Crypto] ‘Extreme panic’ over ‘code red’ in crypto sector as assets lose US$200b on NSA warning - South China Morning Post
 - [Chine et Asie] Foreign executives' concerns grow over China as US warns of risks - ABC News - Breaking News, Latest News and Videos
 - [Crypto] Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Yahoo Finance
 - [Petites valeurs en croissance] Vonovia (XTRA:VNA) Could Be 34% Undervalued As Bavaria Deal Fuels Growth Narrative - Simply Wall St
@@ -457,7 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Tesla rolls out assisted-driving upgrade in China after regulatory breakthrough - clb.org.hk
 - [Intelligence artificielle] 5 Top AI Semiconductor Stocks to Buy for 2027 - The Motley Fool
 - [Marchés mondiaux] U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ
-- [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Falls 0.56% to 22,536.62 for a Third Straight Loss as Banks Slide - BBN Times
-- [Chine et Asie] SSE Composite Slips 0.10% to 3,664.02 as Chip Stocks Weigh and Chemical Shares Rally - BBN Times
-- [Intelligence artificielle] U.S. AI chip restrictions raise questions about technology and international relations - The Guilfordian
-- [Anthropic (FR)] Le créateur de ChatGPT tente d'accélérer les rentrées d'argent avant l'IPO - Zonebourse Suisse
