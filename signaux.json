@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T21:50:36.061455+00:00",
+ "mis_a_jour": "2026-12-05T22:00:34.924261+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40539.84,
+   "prix": 40460.11,
    "devise": "EUR",
-   "jour_pct": -3.22,
-   "mois_pct": -43.41,
-   "volume": 1789.11017275,
-   "volume_relatif": 4.45,
+   "jour_pct": -3.41,
+   "mois_pct": -43.52,
+   "volume": 1793.54578323,
+   "volume_relatif": 4.46,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "L'Europe démarre son rallye de Noël avant Wall Street - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDAwNVBFTTZtMExrajVaWmZwOWV5VU9GV05iTWlmbUtnajQ1ajBZT1k3NU91YjY2R19GQ1VWRV9QWmdMYUFtdWVERE5MTjd6U3Jid25xeFB6aTAtd294eDVEYXg5OG94Y09kWFdNY2lrUGpISXdUOVh6b0l3TWYxeEhxZGEyQ19ISE84WG9CbmxyanIwWEtOY2FjS2Q5ZndTamlSeFNsOGRrQjBiVktvQ2xTS2s?oc=5",
+   "date": "Fri, 04 Dec 2026 22:01:07 GMT",
+   "vu_le": "2026-12-05T22:00:34.924261+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Christine Lagarde, l'envol de la chouette - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0tyZkNjMGRMYzZnMjc2QkN2Q0JYZi1mS3kzNkNJV3JqQlNQYlAwYl9nWEZnM01ubnU5WVV5aHktSjdxVzZDaWF0NEw5M0NUa1d2VmQ3b2xmRFh3ZEdwVnhBNWZkU3YtTUFGVFJGb0dkSEowbTdWU1VVWnFsVjg0a2R4bmNmYXd2RERIMV9xQTNBM2ZxRHc5enNidXU3ekxQQ25IWkFQT2hQdw?oc=5",
+   "date": "Sat, 05 Dec 2026 08:00:11 GMT",
+   "vu_le": "2026-12-05T22:00:34.924261+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Intel Stock Price Prediction: Can INTC Hold $94 Before Q2 Earnings? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeU5CSjJkdHc5OV8zbHA1Z25mVzZTNjE3R25SWHp4ajU5anZ5OTdVVEVOaGx3NXBybHVNREtGZUxabmFKbUExc1MxdkhLUmlLOEgtck13QkFfdlpMRzRUeHFsTnpMc1A3RWU3OFVJRk5nSnktRmlLVFVFcWRLSEQ1bF9kdXh6MGxRdHFoLWptQi1XdXVoeXFKbF9jbS14U3cxVzY0bmdnWFNoRTExWVdlTS1POHVtTzFyOEFOZjZFNnJXYjdQSV9zd1kxYnNXeWpDMEFkYkYzNng?oc=5",
+   "date": "Sat, 05 Dec 2026 13:06:45 GMT",
+   "vu_le": "2026-12-05T22:00:34.924261+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Dayton Daily News",
    "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVFVmaWZtZjJ1d0txWXBsd2I4YjRhbmd0OHNTemI0RWhobGN1TG1OaVg3dU1wc0Vpa1ZuQ2xSOTM5VzRsam9nS2VmdnlpeEltQnU2N21QRFlscnMzOUNaNWZCdGhobXllME1qRGd4Q1FYb0NzZ01tc2o5RFVzSlF1UnFqZzhmTm1XamEtMWM2ekhmUld3OUpVbzNsUVdLQ2djYzRhWmxGTmNpR0xaRS1iaDNaUnctTnQwOWlmN09YSVhhaUs1RFRDZk5KOU8xTFhEU0lqTHJOM2xyTFRXcURkSGhPbWY4SG16N2ZQcGNnTkhmR1pEeEhhaHp3cmI4blRSV1MzVlh3?oc=5",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNamc2b2Q1YzNrQ1ZjZFFPLTVxQmxNd1kzLS1WaDN2Q2lLbjhya0tneXBzTUVDSUxONTZxSVRPSW5WdUFwUXN3MWhJYkFMMEFfdUhxbC1OQnhSbVIwcFVDV1RUZTVpZVJHTEJoem9RUnIxMUU4QllpV0ZOTDFONU5sa05md0JRaVMwdzFBcTNEdmczY0wwNS1CYl9LRDNpNXg2NEQzb28xSk1WU25X?oc=5",
    "date": "Sat, 05 Dec 2026 12:02:46 GMT",
    "vu_le": "2026-12-05T12:10:41.619635+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdWU4aG9lYkgxUEdjTFA4V3kxd05jbkhwM3ExZTNjaEhDRkhvZGgzUzlvbG51Q1NFTHFmbmloX0NQbjlzaDJESGFuWWRYMkZreFhkYm9tNTdCdzU3SjMxVnFRY0ZCR1Boc0YyLXo5WnJIUjk1YVhlYnhDZnJBbzZkcTA0Y1Nhd0NKSmxaR2VNQ2x0bVRieGR3a3Z4WnY3RWFKQ2ctZVpZS1A5YkRk?oc=5",
-   "date": "Sat, 05 Dec 2026 12:02:47 GMT",
-   "vu_le": "2026-12-05T12:10:41.619635+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
-   "date": "Sat, 05 Dec 2026 10:56:13 GMT",
-   "vu_le": "2026-12-05T12:00:35.149078+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "If History Is Any Guide, This Cryptocurrency Will Skyrocket in Price in 2027 - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeVhxR3AwdnZ1d01jRzlIRW1fNkhYdEkxdGY2cGF0Yzl6UF9tazlHZEtsd1AxSXAyU1Q0aExkS0luOU9iOV9QOS1xb1NmbUhPa1NuSmhlYzAwX3diSWh6bWx5R0JzR2RmMkFUUWVFZXdLdl8yVEJob2V5ODczb01Qc2Y1dUpPSmZnVzN3VkdyVE14ZjFZOGtJYg?oc=5",
-   "date": "Sat, 05 Dec 2026 11:20:00 GMT",
-   "vu_le": "2026-12-05T12:00:35.149078+00:00"
   }
  ],
  "erreurs": []
