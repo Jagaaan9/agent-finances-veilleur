@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T04:30:34.924858+00:00",
+ "mis_a_jour": "2026-12-05T04:40:35.132612+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41413.83,
+   "prix": 41209.97,
    "devise": "EUR",
-   "jour_pct": -1.13,
-   "mois_pct": -42.19,
-   "volume": 218.50866852,
-   "volume_relatif": 0.54,
+   "jour_pct": -1.62,
+   "mois_pct": -42.47,
+   "volume": 222.28074286,
+   "volume_relatif": 0.55,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China warns against tech ‘iron curtain’ of export controls - Hong Kong Free Press HKFP",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTlPS0JLcnNOVnVHSVpSTHlWLXlDYmNxV180VGxXcDZYbDNQSzd5SWw0MFRWNzJDWG1jRlJjRWI3bjAteG5fOEY3SnNDaDJFLVJzeXZSaVFGd2FhMHhKNHNvX1MycFRUTWkySzRCaWlxUEUtVEhvSkZ2c3BnSDliRm1VZ2pQWVVEMWVpNTFTU3hDR2FEQWc?oc=5",
+   "date": "Sat, 05 Dec 2026 04:35:00 GMT",
+   "vu_le": "2026-12-05T04:40:35.132612+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Tesla-SpaceX merger: Talks advance, but no deal reached, says senior official - https://internationalfinance.com/",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeUFhdHpzVmRwellWeU9qckhkbVMwaldNUk84Qm9GcXEzSUpXNXFRUGdZUjFlUzRLbnU3MzI1RUNsYk0tS0ZUY3RPc2ZjRHJQV3NfWTZGcWVaSDlfRUlnYU1DSTVkM1FEOXo1Nks5eF8zMGxOdXZIVVdwZDBsX25lTzdlVGVtblNWQWxYRlZXM3hlWDU2UXNuMWhtZERxdVMxWkQ4V2JkXzQ5Z0l0M3p3eDdjeVgwZWJ0?oc=5",
+   "date": "Fri, 04 Dec 2026 08:22:13 GMT",
+   "vu_le": "2026-12-05T04:40:35.132612+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "An analyst upgrades Figure Technology Solutions to strong buy and estimates roughly $62 fair value for a 2028 exit. - Pluang",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVk5YQy03Z0M5NEt1YVA2WWowOFRxOTVMRE1IQnhLX19PelJ4UVVLbC1NRlpDOUFxOFEwMkxUemw1WW1xZ0RIRzg3UWx0RzZzeWJiZUlfSW5KNHhRUFAxTDNJdmJHTjlONVM0R3RRMWpTT1c1dUxTVmg0dEVLMm5SV01qNmJrRnJUNHRBQ0tGdlpWeFpwT1E?oc=5",
+   "date": "Fri, 04 Dec 2026 12:28:45 GMT",
+   "vu_le": "2026-12-05T04:40:35.132612+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Europe's Santa Claus rally gets a head start on Wall Street - marketscreener.com",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zNmFhYjZuLTQ2T0hjODJOZms3Q1dMSnZpUmNyWnkwTl9KRzdfSHZtenB3THJuak0wSGoyNG9zcHJmeHdpbFJVMlRsdkhsWGRpOTQ2dlhRdHJiTWd4cjA4Umo0blU?oc=5",
    "date": "Fri, 04 Dec 2026 10:45:00 GMT",
    "vu_le": "2026-12-04T14:40:37.548487+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40: La Bourse de Paris attendue stable avant le rapport sur l'emploi américain - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ3VEbDY5ejdyQ0l0MnY5WkJTajJBQmV0b0xhSGN3Vi10dDRVamxCbE1zc2pFaDhRWXQ1N1pXak11cHlUT0JQMUh4aFMyenBKRVhuM3JPM2ZPV1VNbU1LVXdOd2tjUGlua1pNSTdNRUR0NTZWLXJoSklQMURNc24wWFI4UXlYTUxXcElUMGdROEoySngwYkJuTDA3Zm5yV1h0aFN5X2V4eUtpOGwzX3lGR3lwamRheFJ3TTVIRw?oc=5",
-   "date": "Fri, 04 Dec 2026 07:44:34 GMT",
-   "vu_le": "2026-12-04T14:30:36.391712+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "POINT HEBDO-Tour de vis de fin d'année sur les taux - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTHMyNXlKeThSNnpBYjFnYzRxd2tXVUcyTXJhcTd0N3c0ZEttazJBUEdJekVSc3J0LWo1cGwxWVRlSFF0bGNvVXMzQlRCUl9qekhmMVRYNElkTTJJOHhTOWRIQUQ0YWh0eWlaNnlLNnJwTk5Zb29LM2wwLWl5MF9FYlZlaVZiQldxYmNZcnp0RURHSHdtLTZKZ3hyVkdzS3g3bEVSMno2bVRZdmk0WTJCOHRWMzRGTVpGVndfUGdhN1lsV2ZaWkEyUTZScWlod9IBzgFBVV95cUxQTHMyNXlKeThSNnpBYjFnYzRxd2tXVUcyTXJhcTd0N3c0ZEttazJBUEdJekVSc3J0LWo1cGwxWVRlSFF0bGNvVXMzQlRCUl9qekhmMVRYNElkTTJJOHhTOWRIQUQ0YWh0eWlaNnlLNnJwTk5Zb29LM2wwLWl5MF9FYlZlaVZiQldxYmNZcnp0RURHSHdtLTZKZ3hyVkdzS3g3bEVSMno2bVRZdmk0WTJCOHRWMzRGTVpGVndfUGdhN1lsV2ZaWkEyUTZScWlodw?oc=5",
-   "date": "Fri, 04 Dec 2026 13:30:11 GMT",
-   "vu_le": "2026-12-04T14:30:36.391712+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le président Trump dévoile l'évaluation de l'économie américaine par le président de la Réserve fédérale. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbnoxSDJPcEVObjQ1RGNELUQxMWhrSEx6WjZJVGU5Mk9ENnBteE55THVVWEhCalBlOXEtQXZyRi1lWjc0d2lhc2dTUlpRT2J1YmVoY3ItTl9KNVBMemdnbHE0RW16cXRjbXg4TUYwZzlTREE5R0h6Q1VaTW1DNWZfRDQxT0JQY0JOT09BY2hIa1V1Qldp?oc=5",
-   "date": "Fri, 04 Dec 2026 14:28:44 GMT",
-   "vu_le": "2026-12-04T14:30:36.391712+00:00"
   }
  ],
  "erreurs": []
