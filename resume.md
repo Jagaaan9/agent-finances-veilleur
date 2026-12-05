@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41044.96 EUR, jour -2.01 %, mois -42.7 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40483.33 EUR, jour -3.35 %, mois -43.49 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Marché : Seulement la moitié des titres restent au-dessus de leur première clôture après trois mois...L'ivresse des records de SpaceX et d'Anthropic masque la fragilité du marché des introductions en Bourse - BFM Bourse
+- [Intelligence artificielle] Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know. - Business Insider
+- [Petites valeurs en croissance] 3 British Undervalued Stocks Trading Up To 40% Below Fair Value - Yahoo Finance Singapore
+- [Pays émergents] Reckitt Share Price Edges Up 0.04% to 5,716p - JournalArta
+- [Pays émergents] Myntra targets one-day deliveries, deeper regional reach in Eastern India with Bhubaneswar hub - The Economic Times
+- [Crypto] HYPE price on Dec 5, 2026 at 7am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications - The Economic Times
 - [Chine et Asie] Blackstone private credit fund redemption requests dip in fourth quarter - The Economic Times
 - [Résultats d'entreprises] Riot Platforms, Inc. (RIOT) Up 38.3% Since Last Earnings Report: Can It Continue? - Yahoo Finance Singapore
@@ -455,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Bourse : les valeurs à suivre à Paris et en Europe ce vendredi 4 décembre 2026 - Le Revenu
 - [Intelligence artificielle] 3 Ways to Invest in AI Chips Without Buying Nvidia Stock - Nasdaq
 - [Défense, énergie, matières premières] 5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027 - Yahoo Finance
-- [Marchés mondiaux] Wall Street’s week ahead: Fed interest rate outlook set to test U.S. stock market’s rebound - The Globe and Mail
-- [Anthropic (FR)] Anthropic s'apprête à intégrer le Nasdaq-100, les actions du secteur de l'IA atteignent de nouveaux sommets. - Vietnam.vn
-- [Intelligence artificielle] Why Broadcom Is Morgan Stanley’s New Top AI Chip Stock - Yahoo Finance
-- [Crypto] Bitcoin Has Lost 62% of Its Value. Warren Buffett's $25 Offer Looks Smarter Than Ever. - Nasdaq
-- [Marchés mondiaux] OpenAI Revenue Growth Stalls Near $50 Billion, Sparking AI Stock Selloff - BigGo Finance
-- [Bourse de Paris et Europe] CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama

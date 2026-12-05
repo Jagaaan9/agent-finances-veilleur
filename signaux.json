@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T11:00:38.255652+00:00",
+ "mis_a_jour": "2026-12-05T11:10:35.084677+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41044.96,
+   "prix": 40483.33,
    "devise": "EUR",
-   "jour_pct": -2.01,
-   "mois_pct": -42.7,
-   "volume": 941.52969807,
-   "volume_relatif": 2.34,
+   "jour_pct": -3.35,
+   "mois_pct": -43.49,
+   "volume": 948.87013016,
+   "volume_relatif": 2.36,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Marché : Seulement la moitié des titres restent au-dessus de leur première clôture après trois mois...L'ivresse des records de SpaceX et d'Anthropic masque la fragilité du marché des introductions en Bourse - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQLWJSbjVVc2dJa0VQa3BaM20tYlFPOXdxYjRRcFlLcllPc0VjV25zY19oelhvNTFieFBENzQ0Qm9iS2FYTXpWbTRDVEs2MUNEekl0bHVqYW9tSm1EVHpIYmp5bWFiQjNlNnJma2lpd2xRa1huZ0dvb2MtQ09mLThhYTZQSkNYcEVTQTl5ZFdGRlhXbk45NTdxaGZZcW82Tmt5REV1alBsUnc3aGJvV0Z0Q0JHR3RrLThfeHAtZTE2WktFdUhsSFgtWnpzek1tcnd2M3hSalZjRlVmaTY1b3RlcWxybTZzSlRveWdJT2hNNndFVm02TXR6RkJvWWxkZzhWQjJzYVV3VnNBRk11UmVpSUQwSDNoUFpndk83QWNVZEVCcVh2V3NVQlRrVjU0RGJOS1k1MXVaU3UxQ05PM2lmMHk3X3NsUGFQMFFQRi1XOE90VlExRWJrTVlZak5TN2VXbXhXcWpjLXBuQ1RaTm5iUzYzUzVWTzUwVVp5Zg?oc=5",
+   "date": "Sat, 05 Dec 2026 11:00:00 GMT",
+   "vu_le": "2026-12-05T11:10:35.084677+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know. - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcy10d3RWUVlYUG9FTlhuaWNMSDVWRV92dnpsb3pIUm1KMmo4Yjc2dHpUYS0xUGY0cGdiT2tKNXpzTXFQc3BiQkZ2bDNRQ044czNBcS04SlBWZnlWLXFYeGdMSmxOblAzZEJ4SE1GcnhDZE1Qejc1ZnZJUTNvclZfeXdCRDBvdnRvcGlR?oc=5",
+   "date": "Sat, 05 Dec 2026 10:00:00 GMT",
+   "vu_le": "2026-12-05T11:10:35.084677+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "3 British Undervalued Stocks Trading Up To 40% Below Fair Value - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjB3YkZiSTk5TUlsV2NCczFuMGt6WXNLcXh2SVpNa0hPTzNXVlN1TWNpbWZMRU1IYmZKTXd2V1EtcWltTTMtSlFXUEVwZlRqS2IyTjhnUi1UOF9qLTNNZUZiQ2NjRUczb1hrRW5hSlRQS3dBRmp2Q2tyQ3BSUUo3TUV5aldnaElLOXFONGVn?oc=5",
+   "date": "Sat, 05 Dec 2026 09:12:57 GMT",
+   "vu_le": "2026-12-05T11:10:35.084677+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Reckitt Share Price Edges Up 0.04% to 5,716p - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3BfZThWcXNOVXF3NWs5Uml5ZUNENUNxT0ZJZDhBUkFSUDFQWFNLRDNrN3gxV3lMZFBpUlA3QUxReUNfTnNZWDFTSkxyZDBNeERVSHFucnhnSlh0RVF1MFdUUUFpZ2M3NUhzRkczS3E0d3NoOFBKdUpJaXRveFRhbkJ3SHpqYjFUUGhvaFV5dVhLa01MR0hSdg?oc=5",
+   "date": "Sat, 05 Dec 2026 01:00:33 GMT",
+   "vu_le": "2026-12-05T11:10:35.084677+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Myntra targets one-day deliveries, deeper regional reach in Eastern India with Bhubaneswar hub - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYk13ajNfVFVMbG9CZEM1TnVNLU5wdm9fVE1tLXNEanRDTURYeXZwWlhPZjBteGR5ZzdDdXhGSDVSczhLUUdlQ0hPT1dpOGgtdnRITTJkWWljQnZseE9sUEdlMEpMMWtDb3ZIZ1g1X2RfOTcwUnRhY21GMVk3bnpySENFOV8yN3JqWWN4czZuTlRzelp4eThOZENHaGRkU19zSE1HblpRbklGVHIyZ19tYzZTbEZwRHJHRWhZZVlDRVZxQzctRGZKMk9IZ2s3UllIdjI3TF9tNU12cnBwSGpNRGtBeDdzVGJJUGh4U3FNLVRJS0V6WTdVUU14WEZ5LTBhVGlWaF9VZHZqRlQ0c3fSAYcCQVVfeXFMTXYwWlZKUXprQkM1QzlaOWVRTEo2VEs3OUlYU3prM2VFRENWdGNNN2dEcmhZekFYUXFIRU9mem5ZRHplR0twSlJldlg2ZFdhaXgyaHRTUHIyVjAzV00yejJHR2p0aVdCUl9DQ1BDcDYwX04wN185UDZKb0dSQjJYSy13QVhVX2gwcXNCLV95Q2RCQV9ROUNlQ29CTTVFR3FKNGF3bzJDTzQ2b2NVZE5PeGZzVkg2LWZ3NzF5X0tldTIxc1RpNi0zYW5ENFVoVTVyU2F6ZndFSFRJalJiZXdWWUZBaDhpN3RQNGQ1RnNsSVN4T1gxeHFoZjhESGtkcDN4TjA1YnFWNDg?oc=5",
+   "date": "Sat, 05 Dec 2026 06:58:48 GMT",
+   "vu_le": "2026-12-05T11:10:35.084677+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 5, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUC1QRElsVEx0NnZ4bjVtNEtrN0dyV25lNTloUWNaVVl4RTdsaFhfYUY5MU95dHVjenMwZUs3X1ZaNm94UjhQd2ZaazZRWmJwaWdLaDZjbUZVVVhpZHdsdTBFd1ZET1JNOGdya0hEZl9hcU5Rdnk1SEx6NTk5Y2xqLXlxWEFsbzgxclA3WHJzUlIxdmFiNjUxZ292NHZDSk1XYUhRbVhmSmt2Qjk5ZVE?oc=5",
+   "date": "Sat, 05 Dec 2026 11:04:30 GMT",
+   "vu_le": "2026-12-05T11:10:35.084677+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN0Z2TlhCVjVFLVZuUXYxVHl0RjZGaHV0LXZMYkJJd1VEM3Vuam45UFNDbkZWYzlDNHg3RkVxSjJRcjVlcjlXZlRvaGx5ZXM4MGhRSzFvWDRFQmxwbUFRSjVObUpZZ2EzWm1xTHRFSlJEYWlBOElCeXhuQjMwTnpjMVFLdGpmaTIwS2twY0c5OVVWZnlqSGsyOWo0TDFGbktvWGhVbUVqZHBSUFVQZ21OcFhEem1YZ3RTS0ZwMl9KNlRCcXJpcHBxaVhoSkxodG1ibFlGVXdWeF9OVDVUMHRpU1IyVE9ZU3draUNr0gHwAUFVX3lxTFAyR2NveFJJVTFiUFI3aUhhRVdsMGF3SUlxU29maUdNZzBGcFV1TklxSDBfOGdaQ1B5d2JobU5hVWJWTVV6NWo5WUIxZnUxeUpPak5OOWZtcWY4bWNVTk15OU11TEdwWWQxZ0dCTFRLYmV2ZnRmN2p0QVZGQjBBZUh3Y2VXTGMzS0dCLVRYRFhHWmlhbk52Z0VUS1VkbkU0Z3pDWHcxSGpiTFRZMnBULURmWTZlbE5jVmRCQXYwdW15V1NIOVJnN1E3czdYYVB1S0Rpb0pBZGZZLXRlZEZfaUVQLUZTRVprUHZFck5ocHNGSA?oc=5",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT19mWHhob1V1UDR6cWdvQ2ViN3REOHpENk1CUUxob05yb1JKVnpILXA2d3ZRLVVSRG9FNTQ2QjZZay1rODhuc01MeUhOUlNGdVlUQ0lZWDlNaS1aa2RvNDQ3aVRyUVpja0xUWmJ5Y3I4MUZTU3d4YlJocUs0Rll5cFBRZWdCd0pfLTJGTXVlQS1DSHhWMmNQT2EyWlFBNGpZYzF1Wmd3Z2JCYnBEZGl0d1dB?oc=5",
    "date": "Fri, 04 Dec 2026 15:15:00 GMT",
    "vu_le": "2026-12-04T17:40:38.647325+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Best stocks to own during an AI rotation: defensive screen results - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT3E3SnF5ZG9wNGtsdHN4bzNfM09LcVdoTlVjOE1VYW15dzlNRkVLQ1FXTi1KcDRoUUdubEFEeE9Id2JVMExFRGFhYlFnY2pNcGpTdHNPTFBfTDhNOWdEdW5UMlJGel9CV3RESlJoMGVySEdiVTZVQV9HX1V1R3YydWRSS3l0d3lDd3IteDVDYWlLTjg1dDhKQWdUUWdMMUVUd2VBUDRsNG5VMm5VYXpzRHg3cGtfMjBmZ0tSV3pKNGJvcnpXOWc?oc=5",
-   "date": "Fri, 04 Dec 2026 16:56:51 GMT",
-   "vu_le": "2026-12-04T17:40:38.647325+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Top Defense Stocks To Add to Your Watchlist - December 4th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMEZSRnpPR0R6SFBqbzQ4ZDRkVWU5cGFSSVJwaG1VSm5zQmpWV2wwLWdUWlBDWEN3YmE1ZDBHQ0gwOFl1VkRROTRsdzZCNEQ1cFlZVDlKT3lWanV5M3dIZHo2UVdJZ0ZNUFBNSTNhZ09OLVN2V1RSM05INjVIbi1SQmI4amJMak5EVkpYMEl2MzJFbDZRM1hDWGx0WXhiTEZnNjdISmQ4SUJUbEE3dUVjUHlmeGxZZw?oc=5",
-   "date": "Fri, 04 Dec 2026 17:23:53 GMT",
-   "vu_le": "2026-12-04T17:40:38.647325+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings - San Luis Obispo Tribune",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rdm5ZZmtWM0xYN0d0YVViMGNZcHUwUHhGbVhsbzNFbG5Ga3E5cHZyNFpRbXN2R1hHM2twN3hfZ1R2eTJnN2JENVlaSmJUUGN3MnNaU21nNFhLcWRRal9vbjJWY1JKWXl4bWttMFVFSzl6anM?oc=5",
-   "date": "Fri, 04 Dec 2026 16:43:10 GMT",
-   "vu_le": "2026-12-04T17:40:38.647325+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Continues Slide on Mounting Encryption-Security Concerns - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmhpcjRTVHdwRlJyLVNLaHR6M0JaZlpMSUxCWVRuZUh3Slp3X1hXR1owbDRzRWtfUGNDQjk4Ty0yZEx6MkVCTUFFMG5IdnlPbFNxbHRkS0kwZFlEemYxQmR4d3JSQ3Z1WEFBQ1M4MXlJQUxOS0REM3ZNeWx6c3JydXlENzEtNVVYbm9tRGplRF9xV0VmMzkwN0RZWDlCam9sMHRSSA?oc=5",
-   "date": "Fri, 04 Dec 2026 17:03:00 GMT",
-   "vu_le": "2026-12-04T17:40:38.647325+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic va faire son entrée dans le Nasdaq 100 - L'Echo",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWhubFk2WnVIdUdWdWxOLUtrYi1Zei1kMjVUTERoRlF2WmRMa25La0R2Zm93SjF1Sy1yTHhGQXYxREtkeVRTTGs4YWc3SHFuYjBWQWItT0JQTlI2SEF5VzlUTzV0MS1jR3RaTkZpQUlKMFZrTE80VWZzX0RvRy1pWDdHcmFLRk05WTI4Z3NQSWlSU1BOU2xpWFdfaXd0SjQwWkppcmU2S3EwcWxFOWxqaFZVOVVvamxGTHc?oc=5",
-   "date": "Fri, 04 Dec 2026 16:53:35 GMT",
-   "vu_le": "2026-12-04T17:30:38.048465+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street mixed as Nvidia sinks nearly 8%, AI stocks face fresh selling pressure - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcEM3NjBVUkw0R255TmNWelpvV0oxSDB3ZGFxenpFYUdYdFBZM2hlaVFPeXpKMHhNTTNxZm9CdGItZFRPWUdmaDRSVERCSDZPLVBjMkhkb2pzU2xtSnRqSXpYSWs4WFY3R0JxYnBuNTJJdWdlUTRQZ19qWDJYcTgtQjdndlBZOEJtcmVaN0FkSThsU2cwMjZNX2tIbnN6ckJWNWo0U1BqTFc4YzN4YXJQMXVOSkVudmQtQy1pMURMRmdGV05KTndBeWpSQXdZWHM1QW1kLW1aQ25oeWcyZy1XaXNyVkduT1hrQmtjc1c5eUtyMjdJX2toblRuR2dMQlJpVWxtT9IBigJBVV95cUxOa2N0M0VRY0R4MTRjS1dVUGxWRG05enZwSW5zZlJ5OEdpYmlXd25mVTBCWkNHY3FhMjJSQ3hwSXRhVGhqTWc1V0pBUGw3TzlaY2ZvanR1Q1Nqb0p4WnFkX0Z3cHd1NEw3NzNibEpweDU1RG02V2N0RXdFTzBFZW5IZEJJOV9seFRpVzJ6Y0luVk9EQ3hJZElhWlkyQnJza0pNdTFJbUxPenB5SFludGN6ZndpVWRmWF9NaVl2SE1yeE5sYlEtQzQ4YnhNYUZSNEt5MjBhclpZd1dFZjAtcEwta1Nua3hhamZCRnNLZ3dXeERiNmVtMDE2eUYtb3B4MFpROVZVV2VscEZXdw?oc=5",
-   "date": "Fri, 04 Dec 2026 17:12:00 GMT",
-   "vu_le": "2026-12-04T17:30:38.048465+00:00"
   }
  ],
  "erreurs": []
