@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T18:00:37.230414+00:00",
+ "mis_a_jour": "2026-12-05T18:10:34.467065+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41127.07,
+   "prix": 41098.81,
    "devise": "EUR",
-   "jour_pct": -1.81,
-   "mois_pct": -42.59,
-   "volume": 1657.15990768,
-   "volume_relatif": 4.12,
+   "jour_pct": -1.88,
+   "mois_pct": -42.63,
+   "volume": 1671.58359427,
+   "volume_relatif": 4.16,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSGFqd1dubUlEOUwwZVBZdGdxZFpIUTc3NF8ySjN6UkZGUl94MF9XTUtsRy10cmZ2M09UQVJKZ09jNEJObFNVZXRTa2ZJQzRmX3F6RHdrLVVINWNPTUZNeW44bmphdFNwNFFXdzEtZDFzWGcwdGxRQVozU1dlNDctalJHU1dVRnZYVktjQUdUcnY1WWE1ek5XVzRnbS11a3p0S2JlYlR3V1gxWVNTTUI5aVBuVjEybGphbXVscmFBaDRuTkRNR18yUXlqcHpJQy16eUlpVEJNZmNXWFZNNzhrTjNoU1NKZy1JcVpNU1ZNbEtWb1EwWG5SS0E3clBuUlJWWTNYQzMyZUZJTDNwSEl5cmdLSkNWQkxocmdjUmNHOF9FUQ?oc=5",
+   "date": "Sat, 05 Dec 2026 17:20:27 GMT",
+   "vu_le": "2026-12-05T18:10:34.467065+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Face aux entreprises méfiantes, le cloud d'Amazon promet des agents d'IA sûrs - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQjhDTG9sMW41cnlhQ0E3STJndTdub2JJTG5IUTc0cHJXdHdXNDljTG5ycDFxcU1sN1ZPRFlUQzhJR0xDSF9oaV9OQzFNN1hVS1ZBUWF1NHhhLWR1b2pVRVRWczVHbnJ3RlR5MUZHOXdlZGlMSHRqcnMwSzhLOGd5aVAzVjNWeFprUFQtM3FTTUp1TWQ4ODRuTjV3d3FPRU1FVWZ3cE90MXd3eFBTeEJIYVRuSzBRSGtRd3A2Vnk3b2VXXzlIWElIUlBhUGMxTng4MGJ3?oc=5",
+   "date": "Fri, 04 Dec 2026 18:45:24 GMT",
+   "vu_le": "2026-12-05T18:10:34.467065+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI's Revenue Send It Down 5%. Here's What's Left of His $493,000 Gain - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOE5vaGx6RWJ1Si04Y1V4b0ZLNlhDRDRpSkUzRGRMSDNUSFl3RUdGclJNcVNVUm9kN3llSE1yYmhaV2F1MDR4RHFxLXJteG1KQnlqbWl2MTVEU2QwVmY0d3psRmRPT2xCX3VRX1B3cWdVaDBwMi1QTzJncTMzeEd1TWs5RFpJX0pYVnJQbm9CdF9vaWNkTEFJcjRPSWVnbEI3WUFESWVsR1c4dllqZ2ROb1FTeGR0ZGRCZWNJaXNUenNrOHdfbGwxUmdQeEVzc2oyX0JhRTNDeFN0cGZnMnp0SU42QXlYcVYxekRjVXlRbVk5ajVFN000LUotNm02d01rS3owdHdDWThGWVNjeGNyRmtNY2k?oc=5",
+   "date": "Fri, 04 Dec 2026 18:52:00 GMT",
+   "vu_le": "2026-12-05T18:10:34.467065+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "tZERO to Go Public in $350M SPAC Deal With FG Imperii - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPckVPeGFYVnhNLTROX3ViU2FrM1l4LXNwNTBxc2VDUVg2WGhjTURTbWUzb1FsS3FSZmVZOXlEaE9nNnQ4SEd2ekhoaUFTYXdqVG1xY1BrNTA5NmhZXzJJOVg2NjlNN0hmVlZXWDExNEV1VEFjMEtGZzdNTnQ2MHpOYVAtalNFV2dzc0E?oc=5",
+   "date": "Fri, 04 Dec 2026 22:44:35 GMT",
+   "vu_le": "2026-12-05T18:10:34.467065+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Netflix Q2 EPS Beat But Engagement Concerns Linger: Ackman Stake, Ads $3B Target, $80 Support - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQW9BT0VtU25DWGoxUzFwQ0FBM3JXT3MySm5oRE82YlZfVzVVVEE0V2tpbjZzaTA0cnFxV1NONndlZXE3SFJ4YjJiZ3RmaEFlWjVMVDRobDhYVzhoZ0lDUzQ5RVNvbHNsMlNWODhUUHFMcEJKY2NtOTJvNmo1WjJSVFJVdXlkZ0JSWGQwQWtZckxtQm55ZE8taDFWYi1LLUstaVBCTHltX1FDRzFGUnVEQm1CVzdkNThyaXdYZDBrMXNuX2F2QzNDMmNCNWlJU0pONm5iYUZFTnlIcS1DWnhZdHpNcTNIanZtcDBZTVlzaXZ2eDREalVXTHBmbjN5d2s?oc=5",
+   "date": "Sat, 05 Dec 2026 01:48:46 GMT",
+   "vu_le": "2026-12-05T18:10:34.467065+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTc4ZHY1RFRGcU1mWVNiQXloZVYxQS1LUV84WmdGY1o2b2hXWXNDWmJzdEZYUW1IQVR2MThtYXBuRGZaQVRMMkpOYllPZy15S184YXUxWnJJQVc2RUktN3A0WVlOYVEtMW9relBTa2JyZXdQMVF5MGpzZHMtWG84OVM1aGRPUXFIZWxTR2tuZ1Izd1R4RmZmeUhrd3hmN3Examl2RjBhODhTMXh0Uk9DU0VJUmFSaGVqb2ZhTg?oc=5",
+   "date": "Sat, 05 Dec 2026 17:57:11 GMT",
+   "vu_le": "2026-12-05T18:10:34.467065+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "How Low Can Bitcoin Go? Historical Trends Point to $40,000s - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVl9MNnE3NDJIencyNjVPbXlZUWNhQzJrQ2JPa3V6MTFUcy1HUl9JSWd6RGxwRUx6SmJuM2ZrcEdRSkswVUpHa0d6UHVqMkRVWW9oLVctbE9Wd1FBaFdqZlpNRjVKNlJ6RzFpcFhfQ2pLNVNlMjFkay1Ndk5YN0pxbmVIeFg1Rk1tTWlwVTl0aGRkeHZ1QnlnZlZRbklvdHFIQ1pRemJQdkxjTzIzX0tjYlJFOUJFZURYb2c?oc=5",
+   "date": "Sat, 05 Dec 2026 17:00:07 GMT",
+   "vu_le": "2026-12-05T18:10:34.467065+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMjZNNC1zWXlZdjg0eFNwUG5mNnZKVm1yV1hvNWRwZDk0aWNiaGF3cUVkbEVCbmNzRHFCU0djWWhMRlBQbmtBanVSSVVtTUhoTlN4Q012c2VuV01JWTc3WWoxM3ZDQ2xaOTRiYUVHRVRLWGFfbGNPeGZuOWtsWTZ6LWNMX0hyZGp1T0d5anNCeUJiMWY3WHRz?oc=5",
    "date": "Fri, 04 Dec 2026 20:45:00 GMT",
    "vu_le": "2026-12-05T04:50:35.889693+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Microcap Stocks: The New Hunting Ground for Alpha in India? - Univest",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmc1LU1yTU5FS3B5MXB1NzRWSkV3MEJ3ay1hQ0oyTUNFUDBpMGc3dmVsbVpqbzNJYlhxbkNHYnpIQ0RaazA3b0dOa1lzUDBkVlI0NmxKRUljZC0xeThBUURfaVJnOHRLNUczdk84WV9CVzYxcHd4SFdDa1NTYmdOcm02MGlJRGI0QTFESnQ1bjVYTklBb1RURWhn?oc=5",
-   "date": "Fri, 04 Dec 2026 06:13:00 GMT",
-   "vu_le": "2026-12-05T04:50:35.889693+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China warns against tech ‘iron curtain’ of export controls - Hong Kong Free Press HKFP",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTlPS0JLcnNOVnVHSVpSTHlWLXlDYmNxV180VGxXcDZYbDNQSzd5SWw0MFRWNzJDWG1jRlJjRWI3bjAteG5fOEY3SnNDaDJFLVJzeXZSaVFGd2FhMHhKNHNvX1MycFRUTWkySzRCaWlxUEUtVEhvSkZ2c3BnSDliRm1VZ2pQWVVEMWVpNTFTU3hDR2FEQWc?oc=5",
-   "date": "Sat, 05 Dec 2026 04:35:00 GMT",
-   "vu_le": "2026-12-05T04:40:35.132612+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Tesla-SpaceX merger: Talks advance, but no deal reached, says senior official - https://internationalfinance.com/",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeUFhdHpzVmRwellWeU9qckhkbVMwaldNUk84Qm9GcXEzSUpXNXFRUGdZUjFlUzRLbnU3MzI1RUNsYk0tS0ZUY3RPc2ZjRHJQV3NfWTZGcWVaSDlfRUlnYU1DSTVkM1FEOXo1Nks5eF8zMGxOdXZIVVdwZDBsX25lTzdlVGVtblNWQWxYRlZXM3hlWDU2UXNuMWhtZERxdVMxWkQ4V2JkXzQ5Z0l0M3p3eDdjeVgwZWJ0?oc=5",
-   "date": "Fri, 04 Dec 2026 08:22:13 GMT",
-   "vu_le": "2026-12-05T04:40:35.132612+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "An analyst upgrades Figure Technology Solutions to strong buy and estimates roughly $62 fair value for a 2028 exit. - Pluang",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVk5YQy03Z0M5NEt1YVA2WWowOFRxOTVMRE1IQnhLX19PelJ4UVVLbC1NRlpDOUFxOFEwMkxUemw1WW1xZ0RIRzg3UWx0RzZzeWJiZUlfSW5KNHhRUFAxTDNJdmJHTjlONVM0R3RRMWpTT1c1dUxTVmg0dEVLMm5SV01qNmJrRnJUNHRBQ0tGdlpWeFpwT1E?oc=5",
-   "date": "Fri, 04 Dec 2026 12:28:45 GMT",
-   "vu_le": "2026-12-05T04:40:35.132612+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Europe's Santa Claus rally gets a head start on Wall Street - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcnRpOWlSeVNlWWV3TkE2allya0t6WDZNNkJrd3Q4R1g3R19ERmhocGZOSUYxOXdpM1NVcTFETnNKTG9ZeDI5OFFHeWtIMTZrZzlZY05ma1IwTjBrbHFXMEF4dy1ZTHpCVHVfUVpiQnktSDVQSllMbWl5MkpGZ3hNWHVwUnpRb040WDZwNC1RZGliZ3Vrdy1fZlhYaTh2WGMycDRBMGkyX3o0MEVtTGR6RVV3?oc=5",
-   "date": "Fri, 04 Dec 2026 22:07:22 GMT",
-   "vu_le": "2026-12-05T04:28:59.626449+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "5 world market themes for the week ahead - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHpBR3BCSzFiUzZrcXNGZlV2MnlkYXRCUGlLSE95dTZ3UDQ1Q0FwZlFyekhDaVdLQVcxRGhSc3F1WHEtNU03Uk16NTZnUVlfNXZad0hvVzFUbk9NYjhHYWJMTjhlR3V1YnlNclZaU0ZZUElnbEtWRjJRYml0TGZSSHhUVExGeF9wRHBWX1prYlBScVBsb0x0QUFSY09jXy03R0NZVXVQUlZ0cWlldVkxSV9iY1dvb1ht0gG-AUFVX3lxTE9pVF9ZWGVJbnlEZThkRHZIMnVBWXZ3MjA0MDNCeWFLa2JSNURXSjlmVHZRZEFDN2FRRlZYY3c2SVhCNzJHUjB5T3ZsaXF4YTZuMTBXTTlILUFTVURnUWRpUGdYVXU4bGRjMkFhSFhVRWRsUkRUZUdBbUpwRTNTZ0JlS21qcmVYeTBrdVVOZzNjMUpNTW95SC02bk51Z0paTmhKV1dXc2c1aFNkTHdaMUM3TFVGTkZKZk5aVmlTckE?oc=5",
-   "date": "Sat, 05 Dec 2026 03:53:00 GMT",
-   "vu_le": "2026-12-05T04:28:59.626449+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic IPO: Impact on Amazon, Google & Nvidia Stocks - www.equiti.com",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3VEREZZcnNIU0FLaDhXR1ZZRUI3SnZ0V1NBbUR6dXpPWXlYaWtZeTZJY01tQVh3TjUzYWhWeUwzQkFwckEwMmFnR2JmbHVqSWdmT2JoN1d2cmxyMVNOa1NjUVd0VDROVnlfNW5TVDNSWnA5SThIYzlQR2ltU0hyRTZiblZtTjdtbmw1c3NRVUNVcTdsRlNZMW16TjJxYWx2Y3c?oc=5",
-   "date": "Sat, 05 Dec 2026 01:51:57 GMT",
-   "vu_le": "2026-12-05T04:20:35.327001+00:00"
   }
  ],
  "erreurs": []
