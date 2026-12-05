@@ -461,3 +461,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Snowflake (SNOW) Deepens Its AI Cloud Reach - Simply Wall St
 - [Chine et Asie] Oracle's five-year CDS widens to new peak, bond yield hits record high - The Economic Times
 - [Petites valeurs en croissance] FIRST MANHATTAN CO. LLC. Adds Bridger Aerospace Group Holdings Inc (BAER) -- Shares Look 86% Undervalued on GF Value - GuruFocus
+
+Sources indisponibles ce passage : 1
