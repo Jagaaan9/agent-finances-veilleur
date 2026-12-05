@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T10:10:39.987229+00:00",
+ "mis_a_jour": "2026-12-05T10:20:35.608699+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41359.08,
+   "prix": 41347.81,
    "devise": "EUR",
-   "jour_pct": -1.26,
-   "mois_pct": -42.26,
-   "volume": 735.95234451,
-   "volume_relatif": 1.83,
+   "jour_pct": -1.29,
+   "mois_pct": -42.28,
+   "volume": 746.99508493,
+   "volume_relatif": 1.86,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "How to Buy Anthropic Stock (ANT) - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ3FneUk4d0xoOXpvakI3c1FONlEwZ0RhVVNDc1pCUDFpczJyWEFjb2JJMjZsUjBvUUhkd1dSQmM2M1cxVmpOdjlxZ01iWk4wUm0wM2Vpb2ZyeHl3OXdlOTFacFZrbEFCYmtQNjItX2xhTmxIVmRMaE44bnJFR3JXX181TERKLXpoTUx3OFZB?oc=5",
+   "date": "Fri, 04 Dec 2026 16:09:00 GMT",
+   "vu_le": "2026-12-05T10:20:35.608699+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Fact-Checking Trump’s Statements on A.I. - The New York Times",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lalhvdGNxTkhSMTJzUlVDX3BMc0ZFRG44UkFIVTdHSG9hc3ZGWGRIaGtlYVJ1X09GNTRiT1dZUGl0OXF3SFUwY0lld211WExLTHQzTDNEYlcxTDJrOHlJbmZhQ2ZQQUxyTE9OWGg1by1XVUp2ZHQ1RWY3OA?oc=5",
+   "date": "Sat, 05 Dec 2026 10:02:30 GMT",
+   "vu_le": "2026-12-05T10:20:35.608699+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Micron and Sandisk Can't Make AI Memory Chips Without This Equipment Company. Here's Why Its Stock Could Soar. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlB3OTNBUUVxWWV2WGZfYlFLSXBLTmdFMnlINVJ1SFJGbjJwR0FYT1JQV3R3QXd1bW5wYlNCVVROYVFxU0JfX3A5WlAyWG9MU2hUQjVyTW1qUnJGUlN4dmN5b3BrSGc0VXg3VXp2dlFMZjR1RDE2UzRuQW44N2pKTlJlc0R6enkzZ1pKby04ekdDeUxIS3M5Skp0Y2wxV3pYaTJoQlNzYnphT0d4NFk1SDQ0UTBUa0hZdS1kelNXZw?oc=5",
+   "date": "Sat, 05 Dec 2026 09:57:00 GMT",
+   "vu_le": "2026-12-05T10:20:35.608699+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "3 Smallcap Stocks with Order Books Greater than the Market Cap - Equitymaster",
+   "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNUkx3TURmbzVUek1OdGUtV0hXUFdreUIwSUNrVThFOVhvZS10MTUwUjNZSy1NOUJnTGhDdkdCdnNwdFhodm5UNGhXS19jNEZhN0taYmFFaWVDdGo3N3o1SjZUY2NGNWJLa3lIUmU2M3h1N2xMdWxVYnZTbG5EdnFiZU9OSFFLZE9iOG5BanpTVFQxcnVTMGlZYkZwS2g2RWN1VkVHaVIzN3V3NW1FakR0eXFWM2lLMjFhSzRFZlpjU1lCa0Q2OERVQnRFcmh2VDJBQWNRQ1VSZUtxWDlLcFZhRllzNENReF9LSFhtY2JyNzZJUUxZQXVEQzBuZFhSUlVvWHhOOWo3Rk9ESFNOQmdGbFlVYUdoNWhHM1Z5SGVBcW9wbHNjcDBVY1loejlsZ216bEFhelR2TFl5QQ?oc=5",
+   "date": "Sat, 05 Dec 2026 09:17:49 GMT",
+   "vu_le": "2026-12-05T10:20:35.608699+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Alimentation Couche Tard (TSX:ATD) Still Undervalued As Cumberland Farms Talks Lift The Stock? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVzIyZGIzZmstMElPM0Z2emVqWF9TSmlwTmlMeTJQZjYtMDEwcEd1Q2FHUkRBbzN5SWFiVHdHeVZTSDJ2M2lUeDdOSE0xR3BzWU5GcUlsRUpPa1JYaHNCR0tiTWhzNVZkWWkxUjZDdHVfclNYdnoybS1WZC03RTRlWlFKdjk1VHNDSC1tdG43OS1sOEVvSnNMdWJEblRPVkVlQ0FYT0J4REw2a0E0SF94WlgxeHJXZ2NUc1Y1d0MtcmtfdU56TFBSQnZLZUoyNmhlczlLaGFpbDU0TGJtWDhBN2FnZXQxQXJ3VFlrY9IB8gFBVV95cUxOV01pWjFHdmo4dlAzbERhR2RjVDRTaWNOTjJGNGtwMVhETWFiZWx3WHdJcFVBME1YcUFvbkVaVXEyU0JjYUZ5NUY5Z2VOTERnM202V09CMThtNGg1TzQtRVl6NFpKSkktYko3cUFkRl83MTcyY3EtY0VlSEp2c2UyM3dmWFVXYW50VElLLUVreUI5TEJ3WEtnNC16cjA2eDRCLS15NUQ2azJnWFJIMlZ4TmJTdm9xRjNmQm8zNUpENG9mUEtfN2FSWjctd3kwdnlobHB6RGdpYk1xQUFjV0hhUldQcUlrX3U3bHBpUTlMU3I5UQ?oc=5",
+   "date": "Sat, 05 Dec 2026 08:12:52 GMT",
+   "vu_le": "2026-12-05T10:20:35.608699+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONlFSY192b1otWGcwMXlLclZMYUQyTENSM3hDbEpVWDVxdE41R29ibGtHOXRCa1NUeU5nYUxBVkJoZldDUnYyRWJVX3B4Y2VVNEhoMUxKUFhyd3VsR0hPci1ZY0R0T244MElmMGNYNWlLdk1kSVV2VXhfaGc3MWlIMHFFM1RDQXVuSUdvXzhGYjhRMVlrU09lMEhLeDMwRkFCVGh3OGhTVW5odFYy?oc=5",
+   "date": "Sat, 05 Dec 2026 10:04:04 GMT",
+   "vu_le": "2026-12-05T10:20:35.608699+00:00"
+  },
+  {
    "sujet": "Résultats d'entreprises",
    "titre": "Can DocuSign (DOCU) Justify Its Valuation Following Raised Guidance And IAM Growth? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1ZxT2RSaGpfNk1UOERXSFFranh5SFIxWV9wX29rMy1ZdldFZUpqdXc0d2hBb3dxYzVrbVFGYmJLT1RoWENJQWstem1yaGhBeU95SFdndWdfeUJRY1dCU3VPMl9CSEZxd0ZvMENjOHhoRC1DTi1vZlc5Umg3WjVTY3JGZ05haWJndWlUWEJLT2VKZ3BzUVNEdXBndlotUzB0Y0FqbXNlVlkzUQ?oc=5",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUlJFRFJKaGd0aHpMbS02SG9MeldEZWxTaVdLNE4wMFUzcWs5R0ViYjRHb1NnMVM1cksybVlYeEl1Sk9sWTlQZzFweVlRbHVRdUVaWC1BOUdTWUFRcnktdTJtbHlqWGxvZzVjNEtMVm9iQWRmRUxMcjJOQzZYMVg3cnpnQThsUFprQUVPZjQ0ZjJOcFRtOTk4TkJ1TjVOdGREWnN2M2tXNkM5YzlacVVVNlZXMDE?oc=5",
    "date": "Fri, 04 Dec 2026 09:44:58 GMT",
    "vu_le": "2026-12-04T17:20:35.660830+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Edwards Lifesciences (NYSE:EW) Announces FY 2026 Earnings Guidance - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWFQeEU4TzV3QVYxLVBQZS1pRFRydWU3SWFOTFpiczVMaTAtTFZHWGZPTTVUZjRGZ0taWWx4bDBBQnB4UjdxN3JxdEZyRjJJdlFFWHVwRzFYX3RxU2tHN2ZhME5LVGpucFZmVFhpYm5PT1dEUEVoeEZabVJPMExIMjRUUk1JZFAxQ2gteFo3M0ItWGpxOHVIVzF0bVNSRUJBZzRtMTRlMXNHR0ZlQTh1LWlueFpxSkpmb1RoV3FXM1hlV1duZGc?oc=5",
-   "date": "Fri, 04 Dec 2026 12:46:29 GMT",
-   "vu_le": "2026-12-04T17:20:35.660830+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Precision Wires India Ltd Surges 7.29% to Day's High of Rs 415 — Outperforms Sector by 8.16 Percentage Points - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVAtQlVhcDNfM1p2NTdRWkw2Ql9TTDNMRGhCU0dIbE1qdTdtSkI5cGhOcXFkNWxDMHJOWGRZenVkTzdPaWtYekxwMEduaEVvRERsREpxUmZPQUpNWjIyTHk1anY5NXZPaHBTSUFpS0RPSm56UGZacmFLcy1pdjVESDBVbkhmZnFqYUUzQWFjbmlFR1RpWjN6NGI0RVNGU3Q2YXczR2U2dmd3dFZrVGliaWtoLWhVYjdNcVhGUldaYWdVQWVNRmd4SjFINA?oc=5",
-   "date": "Fri, 04 Dec 2026 16:40:28 GMT",
-   "vu_le": "2026-12-04T17:20:35.660830+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "As AI Momentum Cools, Opportunities Emerge in Software and Aerospace & Defense - ETF Database",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa1cycktYZ1pFYXRnNkppMmxaUmcwT2U3cVdaZENURFFiYTdVd04wcXp5MFBYU0k1WGwyVXhSRlpmMEFUVnFEQm56eXZ1Z1NGYWpuM29FOS1zY3hUMjBzdE4ta0VzSjh2YWpGZmhUS2VBNDI1SWJiZDk4SWdHX05pRFY3a1VfZlBKczJoTlhMaw?oc=5",
-   "date": "Fri, 04 Dec 2026 16:30:57 GMT",
-   "vu_le": "2026-12-04T17:20:35.660830+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDc5d19TR3QtWXhMNE1PcnAxMUQtYmQtQm8zRkg3MnNSX1pobElQNXF0anNlaDQwa210QkdUekVua1RqT3RXVFY0RURjLS1NYXNXYXRnTU5UZVNXTnRfUmNyc0IzSTNoclJwWFdIT0dDLTd4U3dvQV96RHhWRkdsZWh6UHpEWGlXbEg3VjRaUTMtZUdocFlJOW5fMS1RVjk5WFI0VkJIZEoxYTNHdjdlTUxNYnI?oc=5",
-   "date": "Fri, 04 Dec 2026 16:26:57 GMT",
-   "vu_le": "2026-12-04T17:20:35.660830+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le CAC 40 stoppe sa série, l'IA questionne encore - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPQkhjZUxaYW1abFhFZ3doOEN4cUlYNGI2UVZzRzkyQ2FFOUwwNG44VWFLM0hIOUduZzRQTmdhZDRpSGlOQ0xEUGNtanhDaUVnNk15TFBod0duX3h1Zk9seEhxUEdrdEJmWUxaMERIcjY0ZWZJLWtYM3lzOE5PbXJXdGp4RkRXTm9zWGVNMmMwZzlqNnRVMUlyNnBYam9SdzZiTGZHcUZ0eDJfWUFBTzY3TFl1VmI0eWJLcHhTTmtuQ2Nnak94eVBiaTVFdlBCMHBSRHowa0VRSFJhYUFyUkJscC1BbloyWGFWWmxVeWEyNUF5N29ublZjdEZkMkJobk1kalpoTl9Ia2ZOMlk0YXAyRi1TZHVqSEU?oc=5",
-   "date": "Fri, 04 Dec 2026 16:53:00 GMT",
-   "vu_le": "2026-12-04T17:10:36.430459+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les marchés européens entre déboires de l'IA et détente obligataire - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPclhTSGlzVGhzOFMwOWliaWxHTllqVGF1QlZmb3Q2ejRqbm1fcnpxcnFXTGJoOXdLTXBxT2ZPY2RrcndGZ2ZBckw5Tno5TWFHaDRybUpzQ3p2NEwwbjdVNW1kdkFpX1ZrX3hza0I0R1JSbEZhOUx0SUpWNFlucF96dG9pUDB5OXhYU293NGlnX0t0cGdLbkYxUzIxb3hDZUNOeV83U1lXcktYU2NDbHRETVgtR3dNak55SGNhZElwaHFDa0tySFU0eDBiNFJZLWxiX3BQY3hZSlFfT1E4R2RQTF9tRVlCWjM4SDNIV1BCODRYQVNhR1AxSVA1VXBVQkdhWFgzOVhzMXlrM1o5ZEYta0hqV3JMdWRMS0lTb1V1NkowUkFDNWlMbHBfQzc0MHJx?oc=5",
-   "date": "Fri, 04 Dec 2026 16:50:00 GMT",
-   "vu_le": "2026-12-04T17:10:36.430459+00:00"
   }
  ],
  "erreurs": []
