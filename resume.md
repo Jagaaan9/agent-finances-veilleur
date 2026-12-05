@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41491.51 EUR, jour -0.94 %, mois -42.08 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41453.86 EUR, jour -1.03 %, mois -42.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] KERING Cours Action KER, Cotation Bourse Euronext Paris - Boursorama
+- [Intelligence artificielle] 3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock - Yahoo Finance
 - [Petites valeurs en croissance] ASX 200's 3P Learning (ASX:3PL) Surges Among the Week's Top Gainers - Kalkine Media
 - [Pays émergents] IDX President Director Outlines Three Pillars of Capital Market Reform at New Asia Forum - PT Bursa Efek Indonesia
 - [Pays émergents] India’s financial markets in a changing interest rate and inflation environment - The Economic Times
@@ -459,5 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] MiniMed Group (MMED) Stock Looks Below Fair Value Following Its 3% Slip - Simply Wall St
 - [Marchés mondiaux] Wall Street has a new name for its dotcom-bubble bursting playbook: ‘the toothpaste rally’ - Fortune
 - [Chine et Asie] Beijing-Linked Tech Distributor Reportedly Emerges As Key Nvidia Partner - Yahoo Finance
-- [Intelligence artificielle] 3 Ways to Invest in AI Chips Without Buying Nvidia Stock - The Globe and Mail
-- [Intelligence artificielle] Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week | National News | 2news.com - KTVN

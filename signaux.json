@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T05:10:36.076506+00:00",
+ "mis_a_jour": "2026-12-05T05:20:36.472030+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41491.51,
+   "prix": 41453.86,
    "devise": "EUR",
-   "jour_pct": -0.94,
-   "mois_pct": -42.08,
-   "volume": 237.36582494,
-   "volume_relatif": 0.59,
+   "jour_pct": -1.03,
+   "mois_pct": -42.13,
+   "volume": 243.20777405,
+   "volume_relatif": 0.61,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "KERING Cours Action KER, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jYmZZTEczYXY5cmdWUWNidkszQzI5MnJlOGlGcnBPQUtvb24yVkxJY1dMNFFZd1dxX2hPYTVKVkZKREgwLVZ1QUVkUzdub3RKbEE?oc=5",
+   "date": "Sat, 05 Dec 2026 04:03:54 GMT",
+   "vu_le": "2026-12-05T05:20:36.472030+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 AI Infrastructure Stocks Investors Are Watching Beyond Nvidia Stock - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdVBJMUVPdU9EQ1NrendqcHlqT1h3ek11SmZ4Y1p3WjU4SnBMQlpwLThCS2VkQ3pFNGFEMjRHa2Fzb1Y4ajEyczNkWEllMlZGWjBibUV4SThLYURzb1ZWc0tWbkszeW9aVVVKOGRoQndTaFZBVl9GUlVFYjlsRF9CcVFBTjNLWkJyeFVYek83U2xzRjBDdnhrR3lXQlA4c3Q4Mnc?oc=5",
+   "date": "Sat, 05 Dec 2026 03:14:00 GMT",
+   "vu_le": "2026-12-05T05:20:36.472030+00:00"
+  },
+  {
    "sujet": "Petites valeurs en croissance",
    "titre": "ASX 200's 3P Learning (ASX:3PL) Surges Among the Week's Top Gainers - Kalkine Media",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamt2VmdSSHBhM0tkSlpyRWZJWWhxSDdWV2J6dWl1WUJ5MjNwSkpDQVJJYXRCaklwbXlfdTRWV2hCRks4dXBYRU1vMjRIZGdrUkU2aUh0TDhPTm02R0pzQnl5U2JxdlJpb194MXhTZVJEMEota3J5MGRYaG5jSE1JZE1ieGtoOWhhT0NZbzgxaEh3aS1ieV9zRHJqY0s0dVd2VGV5YWVEYw?oc=5",
@@ -6453,20 +6467,6 @@
    "titre": "OpenAI revenue shortfall rattles Nvidia and AI chip stocks - Proactive financial news",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdkhWdDRRUklUUk5obFpEdlJqVFd3WndmaDJoNW96OVFjNWVRbU5HUnlGZVBONkhHZEJ5SjJ2WXB5YWFCUWZ5N3ludVlhNnFaZzNiaEhrd29oU3BIaUNNd0NPOTJDdUZTbWR6blJ2cFpNOU02TlZYcHB5WDZFLU50dER1QnIzSzJjbGMxb0VyQ1lkTEc0YzNZdkJRWWtaRGVtTjhwNGJUMlR6ZEtudUZEbFllUG0xNHRYVHVxMHUyb21RRFBCUFFqOQ?oc=5",
    "date": "Fri, 04 Dec 2026 14:12:00 GMT",
-   "vu_le": "2026-12-04T15:00:40.816736+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdEQ4M3lZOUJIZzBjRTJKSThWUFRvcmxXbzUwNUo1RUN0N0dOdUVEV1NpSXl2aHVNeGtkdXJid1ppbmprMGcyTDFkSE5TakIwUGJGZWlLTmNxYmxhYm9kUzlXZTFYcWFSSHVCT2dEY21oVDVweldrYnRLWDE3NmVRMU9QQ2RzazRkUGlhZQ?oc=5",
-   "date": "Fri, 04 Dec 2026 14:03:36 GMT",
-   "vu_le": "2026-12-04T15:00:40.816736+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Five Below's Big Earnings Beat Has One Catch: Slower Holiday Sales Growth - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbHV5LXIyQW9WdnJnakNoakttZkxqV0tiUWxzUFp2RHZWSW1ZVG95c3dMS2hycUdtbkhSaTFjQWpQNFBlZUJ6cjFfZHNDeGhxZElwbXJ4Tk5WOHRickNtelZrdmhDNk1GZWtKTEhiNF9IS21tNEVrazljSmJTMmtWMVNEWHlPOGl4ZWpmSUo4Tk9HQWU1ZWVuSHIxVl9GbUIyVm5SRXVxTGhqd214?oc=5",
-   "date": "Fri, 04 Dec 2026 14:58:32 GMT",
    "vu_le": "2026-12-04T15:00:40.816736+00:00"
   }
  ],
