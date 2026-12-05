@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T19:00:35.423760+00:00",
+ "mis_a_jour": "2026-12-05T19:10:34.244538+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40351.52,
+   "prix": 40185.13,
    "devise": "EUR",
-   "jour_pct": -3.67,
-   "mois_pct": -43.67,
-   "volume": 1708.54297094,
-   "volume_relatif": 4.25,
+   "jour_pct": -4.06,
+   "mois_pct": -43.9,
+   "volume": 1714.53664221,
+   "volume_relatif": 4.27,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNc1FBT2w3VnJYNnpmc1R0cnFnaGRGYjhKa18tNm5iajR6dVdtWTJ4cHBpOERYVE1oMHVuZGI5US1iM1hISzMteWQxODlsNHB2U3AtY0FvcFA5Mlctb2pXNWRROXhQc1pkV2hLckNGckQzWUNzMjBKQlIxR3BqMlljc1FudjJWT0VWb3dHc093aUdYcEQ3WlBHSnRsOE4xVXl3VTVYVXdBakdseE1iNlQ4UlNTMVQ5VS1VVWNlMG5PQVJGaEtodEFfN2lnWll6MzNhWUdMemtnY29DTFI2czlaTGsxUDc0MmprUDJlQnVkbU94YkZkX2E4Q2dKSjhLNjBrQ1dudWVYTVQ2OTlHSzM5RXQ3M3lDUFZuV2VfdGJ2VkNoZw?oc=5",
+   "date": "Sat, 05 Dec 2026 17:11:22 GMT",
+   "vu_le": "2026-12-05T19:10:34.244538+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ1NjS3Zwd2xtc3JTZzRXb20tTklvdFYxTEtfS1VGTFF4YlQ4Y0NHSWRpQlA5Qm5nWXZSQXYxR05SakFZWklSQy0tblRFUGszeDNiSHdTeWF2NDZIM0cxS1FGMnQ5OFhRN01vNmpyRmNSZDdTU2JXM0FoMEk2UXJaMTc4R1ZyWGFZdDg3a2dkZmNBY3F3SGhNbDIyc3dmcENybnQ2dElfOUZXUW9Xb04tVjRIZFk3TTB4cGpQUnlpbklXazQ0clhnUXc0aHVfY2laVEYzT2tQVFhBYlItUVIzb01xQktwQ2ha?oc=5",
+   "date": "Sat, 05 Dec 2026 19:01:15 GMT",
+   "vu_le": "2026-12-05T19:10:34.244538+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTGE2NzFDdF9abWh4Q1VwdW1FdlNKbnIzeGwwTlZRMGZoNHZFN1pObjB3ZkV3MG5xQ2NEay0zRUhMNDk2WXMtQmZyV3pHRDRGRm5pRlFwb1hNWTFVUUJacmNKUlAzVkJsYTRJUnBTRFZ1N3ZRLWhtaDg1My1MeHV0X3hzZldvSVRmYVd4RGJDbmQ2TFZjSlE4UVIyYWN5VmZRWkQ0NW1GbjhSd0pGbkMxcG83UWtZdlkyUC1jeTN5TnAwVFJrenBuTlRxeGk2aS00VkVVQnZJOXd0cXlNdkhESEtSbEo0RHcwYjNaZ2hOWFpiT0dNZ19qbTJlaFA4MlXSAYQCQVVfeXFMTVA0eUwxWXFwMDFLLUMxZE11dk5rNU1FYlE0ZUlXNjBMc3VQVkNqVm9NY2l5bTZ5RTIwMEdsY0NLLTZEZi0wMVEtaldyVEZzRkFYdzJJQ3F5eWZQMUY1UVhVN25xUS1WdVdxQ3NFRWpPbERfUGF6S1FtbGYySzRaZTd2cXZTY2hFQmVSN2UycldTT3hVT003OTlReWtITFdWX08tQWoybHFISnROSjQ5cEh6UWtTM0MwM1NDVHJORW5PeWotMHo0ZGdOR01tVElNRFRJdFVvMGFmVkxLdGREQ1k4bmhRRWlNb18zcEItblBGekFJN2JjYVMxRV9WRW9adVI1WmE?oc=5",
+   "date": "Sat, 05 Dec 2026 19:00:14 GMT",
+   "vu_le": "2026-12-05T19:10:34.244538+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Keep AI under human control or risk extinction, Anthropic investor warns - BBC",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX1oxSDFDSEFhV0dEWlVZX2FuNXNtWWVseFFNSl9ka1JhWm1pcGVUUlRYNFplUHQ4UjRraDBxZjZKYmx0ODROZHBNOUptRy1jamxHUmZLLU1yREkxaW9wbW1qTm5NeG1yRnIyRHc3UGVUdXpYTXV3Xy1WTzlMQVFJYThRVGU5U29icklkbnRFV0lFQWlqZFBZWEg0T2E2cmFwaW5TcHg0Yw?oc=5",
    "date": "Fri, 04 Dec 2026 20:21:45 GMT",
    "vu_le": "2026-12-05T06:30:35.429555+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "‘Extreme panic’ in crypto sector as assets lose US$200b on NSA warning - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcWFJN1BucUNTOG1Cd25IcHZoTWhrMXpmdzItOXBCX3JibVE0NUFvQlZWVzhYS1dLN1hHRU81T3FXZFBfQUJCbV9JM2hwXzc0aXlELTh0bU84YjJxdzhJZmNwMWQ5ckNBbW10blhKRmhmLVlOZ3Bya2VkMGt4WUUtSFV6TVFzYmpsRlhydjl2MkUzN3dENEpqTk02Qkp5N1JBeHBPWmR0RUhnSmFJR0V6Zkg5SXZQaHFZX1doOFRXNy1EemNIOGppVG9uLWV2d9IBzgFBVV95cUxQRWRtbVFpWnhwN2RuRmF6WmlZbVBhUkZHQWVNRHRHWkpZQ1ZDbDBDalZ3OVNQOXRQWTFxUWpxQ01TcWd4RXFtR0RPMkgySkVfQ1lZa1ZGaVd1d1kxWGZoeHVGRndaenhqekdFclFrd0JCczhlLURoR2xwY1RhR1F5eS1nQ0VKai1NSVhndjB6ZVhFbXVwczVjbVdLTWFOVXNCMzl1VG9kc2JNS2c1S1BsQ05CbUxJbHJyaVJPX1VaZ1RUbm5jaWFRTnh0OFB3dw?oc=5",
-   "date": "Sat, 05 Dec 2026 06:00:13 GMT",
-   "vu_le": "2026-12-05T06:30:35.429555+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com UK",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXdxSGdFRnZZQzFET3VfVXBMTlJNRWZkYlZWUDM3Z3lTS0dnSkVseWpjRC15VG80SENKZjU0NFZnbHZWUFNBSjVXWFhSblJiQ1VWX3Mzb29sYXJtVi1WaHplUEJkRVlmWWxmWnJQd3BaaGdreWl2UDN2d1JBREtjbWtadW0xY1g0ZGlVbHA1czRRYzdPR1V3YUxodlpTd0Rwc2hYR3pOOW0wbEh0SUxLMzlQZWJUQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:28:00 GMT",
-   "vu_le": "2026-12-05T06:20:36.176335+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Stocks End Lower Amid Global Storms Swirling Over Technology Industry - www.citynewsservice.cn",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeXB4SF9qLVpNOGY3ekVqNGZEZkYtdkR2QXM3dkNoYjRVSG9HVlFXQ0VPR0hIdHowd0FKNC01Z2pfWU16WEJtYm1SNmlhdWNmMEY1U3hIUHFtNWl0S0thS3Y1RDBYRURNbnpNZjZvVVVYazVDdDlEbDg5RzAzenpWUUpQRlVwd2psbk1NRm5xai1id0FyeWlwSFNyUlBZbWkwQWJWX2F0TkhzRDVyUVVaSDV4dWZmM25fRVVBdDVLS2N3bVFmWGQzc3VvdmF2OXVjajNQVHVER2JDejlBM0E?oc=5",
-   "date": "Sat, 05 Dec 2026 05:31:04 GMT",
-   "vu_le": "2026-12-05T06:20:36.176335+00:00"
   }
  ],
  "erreurs": []
