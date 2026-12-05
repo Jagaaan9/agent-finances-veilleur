@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T04:50:35.889693+00:00",
+ "mis_a_jour": "2026-12-05T05:00:37.255775+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41009.67,
+   "prix": 41168.87,
    "devise": "EUR",
-   "jour_pct": -2.09,
-   "mois_pct": -42.75,
-   "volume": 225.81740562,
-   "volume_relatif": 0.56,
+   "jour_pct": -1.71,
+   "mois_pct": -42.53,
+   "volume": 228.48561208,
+   "volume_relatif": 0.57,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Chamath Palihapitiya says credit markets—not the stock rally—are still pricing Nvidia's single-founder risk - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TVGY2WG15MzFqS1o3V3lKQXgyRHdkMlZneVJfczRIcll1YW5mRHg4a0pOT3ZZWVJ2QkMtSnlCdWpDYnM5ZUZRS1RNc2x2VHYzTUJ5OXhubGJ5U2M?oc=5",
+   "date": "Sat, 05 Dec 2026 02:08:00 GMT",
+   "vu_le": "2026-12-05T05:00:37.255775+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Cac 40 : Vendredi sans relief pour le CAC 40, qui s'adjuge néanmoins 2,35% sur l'ensemble de la semaine - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZm9wSFhSVG52b0JFTTFmMVRhRUZZVVpaZjR5OC1hSlFnZEx4ZkxuQ3oxa3BybzFwQjFxb2F1cGRtUkNVWDRRaENySi1aN2NGVzV3QmpTeHFxUVVXSGtpOEFCMXBQS1JyUkppQ0VkRGdwdzFyZTNEUlR1M2N3VTNJMHNUTFA0dXROZW15cGJqR3lnZmVmTGFYOWVyX0pOeFQ4ZllfY3ROVDNYemJHQi1ZMEY2Z0g4cnczV1Z3WWVUOURDNkZmUUY5eFduSks2ME52RnZ0eUVMOXdSWEZ3YmI5YVlmME8xd3d1ZEpDQTktQ2tSQk9lZlFDQUNhb01Udw?oc=5",
+   "date": "Fri, 04 Dec 2026 16:47:24 GMT",
+   "vu_le": "2026-12-05T05:00:37.255775+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - Nasdaq",
@@ -6454,20 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw?oc=5",
    "date": "Fri, 04 Dec 2026 07:58:44 GMT",
    "vu_le": "2026-12-04T14:50:36.646243+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Mondelez added 130,000 outlets in India and exp... - Pluang",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc0RPNWNrbldKMnFhQlNOT0E1cnBIRm9lMzZfTV9vQ2Q3ZmdhMnk0LUlnaXA3alBIZkMwRS1CTXJ3NmtkQUFob2hpZHNoUTJYTV9raGFfa0NTSHg5UlhrazJrRktLaFNPRG11aEQ0YzFkUGtzLW9xZzFWUGxoNGx0QzlPUU9xX0RsdVpwQm1OUnVlQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 14:09:03 GMT",
-   "vu_le": "2026-12-04T14:50:36.646243+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
-   "date": "Fri, 04 Dec 2026 07:44:34 GMT",
-   "vu_le": "2026-12-04T14:40:37.548487+00:00"
   }
  ],
  "erreurs": []
