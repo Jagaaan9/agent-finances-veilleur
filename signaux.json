@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T23:20:35.603094+00:00",
+ "mis_a_jour": "2026-12-05T23:30:35.103194+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39678.33,
+   "prix": 39485.82,
    "devise": "EUR",
-   "jour_pct": -5.27,
-   "mois_pct": -44.61,
-   "volume": 1835.06728888,
-   "volume_relatif": 4.56,
+   "jour_pct": -5.73,
+   "mois_pct": -44.88,
+   "volume": 1838.53943834,
+   "volume_relatif": 4.57,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "HDFC Bank Limited (HDB) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfTC1tcWw1RkNEZXZBYTlreVZ3VEZPcHVNWUpyQVNFbll3clJ0X25NeU9BMUUzR3VhcEw0dm1RT3JXckhoVHJVdVZCRHg3cF85?oc=5",
+   "date": "Sat, 05 Dec 2026 09:43:47 GMT",
+   "vu_le": "2026-12-05T23:30:35.103194+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China imposes new robot export controls as tech rivalry with US intensifies - The Star",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOFBfRWloVi1OQ0hnWEVoWVlnMXVjMW5xNEwzOW1Mc3BwUkdoaDF1R1g3ZEMxMU5fcW90VVBkMTRMQVY3ZDJPMDJzRV9JcWd4ZXlwNjRudnZzdzM3TlpXZjY4VUM0bmhLRzBPZndqN3pzWnZRNzVSamNYaUFFbmJQWjBDWDFJaXd3VHpJT0lxR1ctRlNYV3FidnFrTjN6NWZxUGpIdFRzbzJHQXpKdE9aY3BCeFYyVVNlV2RWOEhleDVxcjZlQnU3ME55NzR4OS1oNHhJSg?oc=5",
+   "date": "Sat, 05 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-05T23:30:35.103194+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVlpuRVQzdWdKX1dvUU9SM3BUTmUtWVZJcnZUTzhEdm5LWHRkOWV2Z1V0TDVuS1JqaVk5M196eUVVMk1ZbnBYX0pTTHZiaWJxTWo1ODBXZnhuVk52QUhTWUthUW1aV2tKSzNZS2NjSjhoTDBDWWhadDJ6ZUVVLUZ1RHZHbEE0emt0QU5fYndZT05samswVFViblI1TFVjRVdVSnZ4WGpROXJjSlpQR3dHRkdfdGtBb2dvQWFVVDN5R1NYMXhhUkNYRXdadURoMUU4dUR0czJqM05pV2dRZXdwTl9iS2lhcHl2YzMwQ3Q5U2F0djZKWUd2Yg?oc=5",
+   "date": "Sat, 05 Dec 2026 23:22:37 GMT",
+   "vu_le": "2026-12-05T23:30:35.103194+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Goodyear (GT) Stock Still Looks Undervalued After a 84% Fall - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGEwTWxsRXJicDdOUzRzT0dPTXZza1RhclM4dHAxbjVHcVhoUXNJdElERWtsTDczNGJPWk9HaU1sQUNUcjhVODJzQXFIc0s4RnRoeXl5Zm0xQ0lMaVkzVVo0dmoxOUFEQS1Cd2dHQ0lIVFd3U1dKU21iMHRBZE9zdVctZWRRM0JDQnVaUzdILWZETlU2UkQ3RFRfaDBxN1RXbTdTYXpKWEpGMzVDT3FNUzRnbUNwU2ZuanN5cDBlVmc0OXV2NktxclJ1Mm9DMlQxcDZz0gHYAUFVX3lxTFBmWmVXSUpBakhPUmdMbTA2SUttZlh2VmFudmlLbnZOT2xrN3FqS0psNGlxVm9LQm5aRDdCQWN5QlhxOTBFODVWaW1VOER5RS1YV005eXowNXptRmxWZk5CaFZ2dFBwSXA1SllqREFnUC1kTlhtV0RLVVVrSzVyS1Z0eGJKaFhrQkM5aGhUNFFjTDl2UU04ZkJhR2tXcGQ2VXBadFdrajJKcXhEWmdYcnZRUGFnMUtSaHhoSEJ1Y0pwVGNQV09xSWRyNjdmdGlmODVkR1ZydVdPVw?oc=5",
+   "date": "Sat, 05 Dec 2026 23:09:12 GMT",
+   "vu_le": "2026-12-05T23:30:35.103194+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "JPMorgan Chase (JPM) Names Bregje De Best As Next CFO - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSkpVZG5zNER5cUtVRE92bEtFVW1oZVVHRTZpYnM3b0xMa3RDRlZQRFV0bWptU0hUbXNYVFRmcHRKUkxwQnlORVRGYy0yS1lzN05YWnpvVkJocFZaQVVRalRBNTIwLVVobTdpSkVUTndFVWRORHZ5WDZPVXdGVHIxLTRVWGpmUEFaZk1kNWdrbWF0LWoxWDFpcTdsdnltV2c0MGZNU0NCRTVMZy10N3gzRW9BTmt6MjRyNnfSAb8BQVVfeXFMUGNyOG9hNmI3UXR4NzZ4RlBaeC15aEZVRkpQY3pyOVdUQzFnLUlTWWlqUkl5TWhIaTRUNW5kMWQ0THhjUzdLUjBQb2tybE84MW9EVTBrNFVUdC1BdWVXZzZkSjR5TnlUaWZDZE1aN29OVnBBenNWNzRxLTlEWnBVTlZwX3E0bm1KTEdoTV9OTHNkNl9STkFjdGhLMXJpb0dJTXVGQ3I2MkFQQ09IeWtGOXBFanFzbm9GSmRXRUNBZmM?oc=5",
+   "date": "Sat, 05 Dec 2026 23:09:13 GMT",
+   "vu_le": "2026-12-05T23:30:35.103194+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India's Diversified Market Structure Matters In The Global AI Race: Lakshmanan Of UTI AMC - BW Businessworld",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXI5ZWtXR045TlBNOWcxaUxMcWVYMEtNRDV1NVBPaV9pQV9pQmhoRlktS1RiOXNybWxjVmo0WWh1enVlMThiekstN1NQYUFNTVRaWFl0X3hOX0xZZjBVUE55UFdGd2g0RmNpMTZhOGxIMkNuT1ZDX2k3Y2IxTUxXUkRzS0I2U1B4OF9hbm9jQ3NzMS10N1hLMHZKWWhqQi1jTEg2dm00eC1LbE1sLTl3WnF3?oc=5",
+   "date": "Sat, 05 Dec 2026 03:21:43 GMT",
+   "vu_le": "2026-12-05T23:30:35.103194+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic IPO: $19 billion index demand meets SpaceX supply warning - scanx.trade",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2hKdk1iMDBHOTItYkRLRnE1bUFKbXl6UjVVQld2QWlWWkFja2pTdWFWTjNDUTd4cDUwZ3FFb0pXQWJFTUdrcVBlbXVnTExOcjNpWnRENTY5M214VjRibk9veXI5dmhrUWhWaUJBSXVyUGhhYm5jbWVvVWpHVG5ackpNb1dFazNXeHRJNkh2cms0RE1ZZVkwQWR3ZVpnaEF1QWdaWVRDWkU3R19Lb1d5d2Z1bGxGN2M30gG4AUFVX3lxTFA3aEp2TWIwMEc5Mi1iREtGcTVtQUpteXpSNVVCV3ZBaVZaQWNralN1YVZOM0NRN3hwNTBncUVvSldBYkVNR2txUGVtdWdMTE5yM2ladEQ1NjkzbXhWNGJuT295cjl2aGtRaFZpQkFJdXJQaGFibmNtZW9VakdUblpySk1vV0VrM1d4dEk2SHZyazRETVllWTBBZHdlWmdoQXVBZ1pZVENaRTdHX0tvV3l3ZnVsbEY3Yzc?oc=5",
    "date": "Sat, 05 Dec 2026 13:14:41 GMT",
    "vu_le": "2026-12-05T14:10:35.157500+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTEUwaHByUFhJSHE4RmNRcE1CaE9nVWtYVFI2M0NGeTlpUGxWdk1kTkhIakx0Rk0yNXFLWHJmXy1iOU1IR1lSZ3FiWXM3OTdRdkJpSzFxcWR2OU94WlVKZ2NRNVA3T0RVZ0QxdjBiRUhjb0t4bXhWWXBEZHljMVBWWUxwOVkwTEd2LTM3SFBheHhUQUJhTGNvQ2p2X2UzS3BMZG5VNEFRWnBXeGFPRVE?oc=5",
-   "date": "Sat, 05 Dec 2026 14:05:20 GMT",
-   "vu_le": "2026-12-05T14:10:35.157500+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic IPO gave $1B income tax boost to California - Accounting Today",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdEU1STZYLVpaVDRwUlJRcEtTRHc0azJjOUwzQzNDcDZOUEY3aTJLcWlHZzZSWmd3eWVjT2dfTGNxcHIyRFJsX3NYU1M5eFo0cGNjMThXQUtQZUkxRG91VjAxUkpobXlmZ2ozbUFSUU9PaG9ZUnpyOWpWbmdXX3JpeUF0bzlmZUk4WTNkbGZWZDZieVU0SFp5NWRRcmF6OHZ4dVY0?oc=5",
-   "date": "Fri, 04 Dec 2026 15:26:38 GMT",
-   "vu_le": "2026-12-05T14:00:36.238434+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris montre sa résilience - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2J2anpHZ1lLQ1dERDVjbE51RUlqa3pfNVNRLVZER0F3dm9hQVpzQmk2WWlwTnNXUzJtcy05WGp2Sm5zYm12WDNMR1RFLU41UDVfelNRbklrUkIxSmZKTEZXZUYzQU9XRjJnWlRTWm12MDlEMDA1TmRtNW1lZ0VDTldWcDljNEhJZmRVV29XQ3dsVHQwWk55QjNoSFRkMkpTWUU3N25nYVhxOWo1UHRV?oc=5",
-   "date": "Fri, 04 Dec 2026 17:35:10 GMT",
-   "vu_le": "2026-12-05T14:00:36.238434+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Show your passport: EU battery rules add costs and new China tensions - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0gxb051MVZpN0hoOV9NOF9kbXpHa1RBaHpxbE5XQjZxM3hpNVAxVnRwMHdwUjZYcmFseGdJbUp6eVlxOEpPenlOTmcxcEtPdnpJaURuTldGRHNPMGRvTVBMOVlrY2dWTW1wUTBxWHQwZk9COE5ZTUNTQWlfZ1lBWUE1S05UQjBkeUFEVFlRTVF3eGxHY2FPNUxEQVljTTQ1M1RoS0c5aGdNYlRyZ3lzbU1pQWRXZzVtNnRmOXN4TU9Ndjlvd1BRVndjUG5SQmFMX0s40gHTAUFVX3lxTE5NM1ZtVUt1bVh0cmMzSWJzb0tURG9IMUJxSThkckFKeUxneS1zWHc3YWZmanZLZURfcTFOY1M1aHRCUkVyWU4zSGNWbmdibXotSVFkTnVDUnpOYk13SW9GN2FDTDJhVEZydm1HOUhNM3o1NGwyUVBJNTNPTlo3VUpZMnpTeGJFOVYySUVrR1Q4THFySk9mVFp2dlV5dXV5cjRUWVdaV0lIQ1VyMElhRjJORFF2NXkxLWlqOXFGWkFXRTBLRGZYQk96ZVBsU0t4YnpPc28?oc=5",
-   "date": "Sat, 05 Dec 2026 07:00:08 GMT",
-   "vu_le": "2026-12-05T14:00:36.238434+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Yahoo News Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFZjUkh1TGg2RVctU2dQeml1ZlZYSEdRSDd5LVBUYk1JR0FBNVJ2SjZJZk5uTXhlVVJBUXhmOTVsTTd5ZTdLbGp6X2pGbkRGOE9QNERfNFRlSnBlNnRneVhqSG1nUGtQQ3FRT2JzWnpqbnRjbXVRcmdfRjR4b1cwQU53?oc=5",
-   "date": "Sat, 05 Dec 2026 01:21:00 GMT",
-   "vu_le": "2026-12-05T14:00:36.238434+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager. - MarketWatch",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQanZ3NTJFSFJwMnA1UkxTVWF3ckV4MVd0LVhhU3VpWF9xQ0xZcmlULXgzMDU0dXN2S29qVm5IS0JUZWY0b1BKUEl3S29qTVEydHNRLVdWUGpCaGQ0WTMxZWd5Um9HYXUzQU4wT08tRE1lb0JPNWt4WkgwRnoyV2JNamx5Y2JBRzM1MExHN05MUHRERzdEMUJ3V1hlX2ZySnlWNkJidEY1dGNsZW8xc3ZOdDJiMUZSaWw3RDlEZ1hDNmhoSHk4XzRsQVlFcw?oc=5",
-   "date": "Sat, 05 Dec 2026 13:31:00 GMT",
-   "vu_le": "2026-12-05T14:00:36.238434+00:00"
   }
  ],
  "erreurs": []

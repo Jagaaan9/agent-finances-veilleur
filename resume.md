@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39678.33 EUR, jour -5.27 %, mois -44.61 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39485.82 EUR, jour -5.73 %, mois -44.88 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] HDFC Bank Limited (HDB) stock price, news, quote and history - Yahoo Finance Australia
+- [Chine et Asie] China imposes new robot export controls as tech rivalry with US intensifies - The Star
+- [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Globe and Mail
+- [Petites valeurs en croissance] Goodyear (GT) Stock Still Looks Undervalued After a 84% Fall - Simply Wall St
+- [Petites valeurs en croissance] JPMorgan Chase (JPM) Names Bregje De Best As Next CFO - Simply Wall St
+- [Pays émergents] India's Diversified Market Structure Matters In The Global AI Race: Lakshmanan Of UTI AMC - BW Businessworld
 - [Anthropic] Anthropic IPO: $19 billion index demand meets SpaceX supply warning - scanx.trade
 - [Intelligence artificielle] Broadcom Guided $21.7B AI Chip Sales; It Reports Wednesday - FourWeekMBA
 - [Crypto] Algorand Extends Rally to 71% in a Week as Bitcoin Sinks - The Defiant
@@ -455,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] The 1-Minute Market Report December 5, 2026 (NYSEARCA:VOO) - Seeking Alpha
 - [Défense, énergie, matières premières] Powerus (PUSA) Stock May Be Fairly Valued Following Defense Delivery News - Simply Wall St
 - [Crypto] Dogecoin Lost 20% As Extreme Fears Boost Crypto Market Rout - MarketForces Africa
-- [Marchés mondiaux] Global Markets Weekly Review: European, Australian and Canadian Equities Rally, While AI Sell-Off Weighs on Wall Street - Hindusthan Samachar English
-- [Bourse de Paris et Europe] Défense : l'UE débloque 1,71 MdEUR pour les équipements militaires ukrainiens - Bourse Direct
-- [Rachats et fusions] Austin M&A wrap: Young startup sells for $2B, a $44B cybersecurity merger and more - The Business Journals
-- [Petites valeurs en croissance] Is Hinge Health (HNGE) Undervalued Or Is Its Fast Growth Already Priced In? - Simply Wall St
-- [Crypto] XRP price at Dec 5, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Stock Is Up 45.8% in a Week. Here's What It Has to Deliver Next. - The Globe and Mail
