@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T09:10:35.754125+00:00",
+ "mis_a_jour": "2026-12-05T09:20:36.400577+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41725.96,
+   "prix": 41395.12,
    "devise": "EUR",
-   "jour_pct": -0.38,
-   "mois_pct": -41.75,
-   "volume": 634.60158357,
-   "volume_relatif": 1.58,
+   "jour_pct": -1.17,
+   "mois_pct": -42.21,
+   "volume": 659.08242662,
+   "volume_relatif": 1.64,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2NBR0M3REUzeGxSSXRCZnpZSzZaS2xOejdud1pveTVKT3JISTFKdFBJWmp5b0hTemNBbHdCSmFyVjlDZmpFNGk3OUlJWEF4dndhQ3JjMzdvMFNUZnNFd0NYZHlJYXdGRlVLdC0zZ1c0M1RqQ0ZNcGRiNmVUcjVrNHJWV3k2a211TGJLcUo3T0dtdXlVTU9ueFkzQzJrQ004eVJQNUNEcDliU2hfb1E?oc=5",
+   "date": "Sat, 05 Dec 2026 07:25:00 GMT",
+   "vu_le": "2026-12-05T09:20:36.400577+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Palo Alto Networks Stock Surges 14% to Record High: Why Wall Street Is Betting on a Quantum Security Boom - CryptoRank",
@@ -6460,13 +6467,6 @@
    "titre": "Nvidia and other AI stocks drag down Wall Street, even as the majority of US stocks rise - The Northern Virginia Daily",
    "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNYU9GWVQ5aUk1VFZ2RURuYUFfdVZYY2Z3ak5ON244NzYwd0Q5cUk4NDN3Ul9BQ3VkNjlRY0lvZ3V3cmRMcmNsc2huOWVFLUFYSVZQN3RBY2NmcEJfajBZVlJsSHBnOUVsQWNubVYyNWx2WkxfbnhMdXlGSGdKSlp1Q0wtN254TXRLTFBsRGk3M19oa1RyT3MwTlo3M2U1b1RfZ2hiSTY3OWNzTnRtdUFMcFJLb2FNYW5RNm5NYnR1NVFxX1VUSE9DVm1VbkJmcnZYR1JLYkZrWW50V3RxOXpVczA0QTZLbHRYNHd3bkdqWG5JUDA2d0xEY1JRNmtkV3JIbWo1WF93?oc=5",
    "date": "Fri, 04 Dec 2026 16:26:44 GMT",
-   "vu_le": "2026-12-04T16:40:37.391659+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "CAC 40 Holds Steady Mid-Morning Despite Shock in Cryptocurrency Sector - Idéal Investisseur",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa0QtNERubFBSZDQ3cDRnYlRLY1NhLUNacmJrU2NpSGFvVXFDQ0VtRmdFbW5rbmxjY0R3SEpGMzdyZDZId2dSMkcydURwOWctQ09OR0I3aWxDTTBMeGUtU1ZHTF9JRWhxZ2pmN1ZKY3FfUWhfWGRENEE0dE9RdFhUcHQ1TmtZNlY4Y05WeUtKSmxOcmJEa1k0aHhsdk5MSjlfLURobGktR0VzU3pIMWRHUXkyclMtZ3c5YmJCcnVOT0YxOEhSbDlQQU94M3hSSXJSdjJEbmJmMi1rZw?oc=5",
-   "date": "Fri, 04 Dec 2026 09:19:00 GMT",
    "vu_le": "2026-12-04T16:40:37.391659+00:00"
   }
  ],
