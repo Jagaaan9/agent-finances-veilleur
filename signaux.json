@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T11:50:35.000335+00:00",
+ "mis_a_jour": "2026-12-05T12:00:35.149078+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39928.41,
+   "prix": 40152.11,
    "devise": "EUR",
-   "jour_pct": -4.68,
-   "mois_pct": -44.26,
-   "volume": 990.03137222,
-   "volume_relatif": 2.46,
+   "jour_pct": -4.14,
+   "mois_pct": -43.95,
+   "volume": 1019.4946815,
+   "volume_relatif": 2.54,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
+   "date": "Sat, 05 Dec 2026 10:56:13 GMT",
+   "vu_le": "2026-12-05T12:00:35.149078+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "If History Is Any Guide, This Cryptocurrency Will Skyrocket in Price in 2027 - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeVhxR3AwdnZ1d01jRzlIRW1fNkhYdEkxdGY2cGF0Yzl6UF9tazlHZEtsd1AxSXAyU1Q0aExkS0luOU9iOV9QOS1xb1NmbUhPa1NuSmhlYzAwX3diSWh6bWx5R0JzR2RmMkFUUWVFZXdLdl8yVEJob2V5ODczb01Qc2Y1dUpPSmZnVzN3VkdyVE14ZjFZOGtJYg?oc=5",
+   "date": "Sat, 05 Dec 2026 11:20:00 GMT",
+   "vu_le": "2026-12-05T12:00:35.149078+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance UK",
@@ -6453,20 +6467,6 @@
    "titre": "Emploi américain novembre 2026 : −6 000 postes, la Fed sous pression - https://www.leconseilpatrimoine.fr/",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTk54dlY0aWUybnJnTU8wbmdQdjczaDVlYnZGc3ViTjMtMnJQVzlPbjYxbFRHOUFDTVBaRUNscGNfWHk2MUxFZklHXzYxT3lTMWlLQ19zYjBTelhMQ29NbEFLMFBFalNieXZvT256dlBkWHRXaVhUdmtjYloxMU50TnFKU0xUVWR2TzF0S1RWYjNWS0ZPbDlUa1R0TUszSXp0WTFXVVVZNEdCVjJwdHZNeVZCQ0RhV3pNdEhRRHVsaw?oc=5",
    "date": "Fri, 04 Dec 2026 14:01:24 GMT",
-   "vu_le": "2026-12-04T18:10:41.337091+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Hassett ne voit pas de pression sur la Fed pour relever ses taux - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSk5KdF9sZUw3U2lVd3hMMlhkdTJMNllSU1labjVSSWh0aDFGT290MGhmUHM1NzBjOTZNcW91ZVB4STE1LUg0NmUtbzUxWFRSNm4wLVNoSVB1QVJVQ1hmc1JWcXlOcDFfblFHbDhaNmV1VlFNb2J5ZG50ZWNLM0tqeml2UWtwZ3BVcHViOXhzLUV4b1dGMThHYk9CMjFES0VfNmZaRGg4X0E3R3pza3VpclhMWVpYQU1nb2lETVB5TmYwZw?oc=5",
-   "date": "Fri, 04 Dec 2026 16:57:55 GMT",
-   "vu_le": "2026-12-04T18:10:41.337091+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Brief - Lowenstein Crypto Newsletter - December 3, 2026 - JD Supra",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwZEZ5S1RqYWpQcHVmNW01YWpLZDk0bl9OdEkwWWpUY0l5Mkk5c0NfQTFydTJJWHZDMkFCbWk0RkdMWW5HeWZmcUJ2RHpFYlVDZEVicW9NcnFRU3BaV2dnLWhtTjZmdTVJQUE1LWZ4YXNOYjh4UzVFTzZGdUtZdw?oc=5",
-   "date": "Fri, 04 Dec 2026 17:50:39 GMT",
    "vu_le": "2026-12-04T18:10:41.337091+00:00"
   }
  ],
