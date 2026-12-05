@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T13:40:36.780875+00:00",
+ "mis_a_jour": "2026-12-05T13:50:41.170573+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 38871.93,
+   "prix": 38935.4,
    "devise": "EUR",
-   "jour_pct": -7.2,
-   "mois_pct": -45.74,
-   "volume": 1272.30795949,
-   "volume_relatif": 3.17,
+   "jour_pct": -7.05,
+   "mois_pct": -45.65,
+   "volume": 1290.18849311,
+   "volume_relatif": 3.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Earnings week recap: guidance drives reactions as beats alone fall short - Investing.com Canada",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMXpBMnA5VEpEdWtTRWprUS05cDIweWdkZGNpb0dzekc2Wm5SeEQzeEI0Z2NWWjBpMVh2QUZzZDF4YUsyVE1XV0s2ZlRpei1UYlhDVmVkSlA0VjVidVFBa1FYMzJiTkg1ZDZ6XzFfemtzaC05SG1CRnZzT2tDUGdWZ1N5Mkd1T2RWV0VtZ0owZ1h4aENZUW1tbHdGdUxJVE9BTmk4b0ZNX2lybUJNWGFZdFpZVHNWRGZGNGkzbUhPc1o5TjZfYzVRSHBKMnU?oc=5",
+   "date": "Fri, 04 Dec 2026 20:50:04 GMT",
+   "vu_le": "2026-12-05T13:50:41.170573+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India Leads OECD Growth Outlook as Buffers Thin and AI Risk Looms - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOS1pZnJtMnhZN19fSGJjVG1pZ19mNTQ2NU1YVDh3VGpZRzdmdmxfTXJhZTNET0l4SlA4eTZIOGN5dGo3bmRzSkJEbFpyY01aQnFNWnpxOGw2U2MtWW5JRkJaYkNCbm5UNnZOX2JBejd2TWhEMmhmNDhndmpJZmNkOXJGV3RiU0NQMlJfWlhPX1o?oc=5",
+   "date": "Fri, 04 Dec 2026 21:14:00 GMT",
+   "vu_le": "2026-12-05T13:50:41.170573+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "EM Currencies Recover After Soft US Jobs - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3pqVUR2LWpSNGlGUmdQaGdpNGZvOF9jbUdYcEJiUGluV2ZHUmdHSEh3czEyS2k1NTV5YUhjWUVHaWtqeFpJUXBQajlGcXhUVmRWV1VKa0I3c3BjUWtiYjNHWlJWaFRsRV96MGZNdXByM1l0WWtld01DaG56bk9MNHRiQV8zcHRRb2ZwVFpIaHhKUQ?oc=5",
+   "date": "Fri, 04 Dec 2026 14:04:00 GMT",
+   "vu_le": "2026-12-05T13:50:41.170573+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Consumer Staples Stocks For Defensive Investors After The Jobs Shock - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT3czN014T3FfZVVBTVVRT1owNHhZX3QxSy15V0RGREJrclpvX1dEakZOS0d2d1Z6RVVXU0hsY2I3QVJWaW41cFRGY3JLQmtBbjVtdVVZSlFKRWUzWG1VQ295ZklveDZBNTF4LWlHYnVvMEdpUmoyN0ZGd3V4Y3AxUGdKOFdjY3pqbmZTNzQwZ3Q4NjBlTlhWQVdST1R0bFRrYzdhM1JMc0ZnM2dFa2R0dG9jNU92UW5OYzVfZzJJWGprbm8xeldlT9IBzgFBVV95cUxNbEZzRm5IbHRxMnA0R2dPd25uVFRHRTlxVl9JRHpPTFFMM1FWTklxLTRubTZmN2V1TnlYcElrX3pZa09tbVhNNkFBWk5nSjd6a0xKbjJ4RHBQN3h6a1BSZEY3ckZiamlJZ3ZsUloxWWJBZmFnZXFhenRkSVBYNHA3SnExX3hDaDBUd1dPaEJUWjAzY25JRE1ncFpQR0dJMTgtaUFEWWo3eVl4ZnVOT1VWTW9LQ25RYlFfd0laUE1EOXl1R1QwR2pxcExCM2FBUQ?oc=5",
+   "date": "Sat, 05 Dec 2026 10:13:17 GMT",
+   "vu_le": "2026-12-05T13:50:41.170573+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcXVoRVVsZkVVdktUTHlsSXZyOHRqckFwNUcxZWdEUjBKaksweEsxcGFLVGw4QjhKQTVPTFJ5dHJCLVMzM2JVVEk3Y0xNZFBxSkR3ajVIaDJsdy1ZZFhOQXlBTUNwWjJlSnRtZjlRVG8tanJ2V0p5YU9XSW9jdmZ1T3JFRVN5eWRybFZhclYtTmVNQzZ0Ml92NUkxSW1SeFFUMWpmX2ZyZEtlb2tYNkJtS0NLTQ?oc=5",
+   "date": "Sat, 05 Dec 2026 12:30:07 GMT",
+   "vu_le": "2026-12-05T13:50:41.170573+00:00"
+  },
   {
    "sujet": "Résultats d'entreprises",
    "titre": "Canaan Inc. (CAN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -6433,57 +6468,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdFlwcDgzMF9KNDhTbkVydGpMd1dCTmRnYVZqanZCa01GUGZvekQ3QlVwdUNWclNWNHVuYzNqMGtGdHQwaF9wWHVKeGxkODJERlhDcUU2d0xCM3RqZ01BM2xmSlhtcDRNV3BnR0dQSnVlMW85RXUzUHY0ZnpKY3dQS1pZUzJDT3JLLXhjOHdCMU94NzFvajlQMFhXSVZSTzlSYVZBelpHUThUSjQzTnplU2F3UE40ZWhMUFZqMnhCV0xpU2RaUjhrSEM0YnRKNzE1dnllcnFKb0M5elgxUlBzRTk4Y9IB6AFBVV95cUxNNVBNVkZXRkJyZUNLWHhhcWhxZzE2ajMwSGhfQTVDQi16Y0hSNnBMUndCMWlpOFdLUEhhV3J1TGU4el8tQ1hMT3g5dXg3cm1uWU9YXzFGdmlRUmNXX2kxaXJuTk1IQXFZSzl6MXpfejNOMlFUQ2ZlQXVNYXFKWDNDNHpLWGRoWFh0MUpHc2M1NkZzRWtTYnRlVW1uVWtxa1htOGhhRDh3R1lIWXo0VVZreG5PaWlpZXdsVE5ybmtfdFpiODZLc2hLNHRkc3FDYnRXWDl3Y0FsOGRzYVYtSTF6TjNmMzlzQURS?oc=5",
    "date": "Fri, 04 Dec 2026 14:56:19 GMT",
    "vu_le": "2026-12-04T19:10:36.415718+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "IDX Adds Four Stocks to High Shareholding Concentration List - InvestorTrust",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaHpWcEFKbU5MUnFjUzJwM214UzNrZF9YdHlYcjk1WHpfNkRLWjlLZ3JvUHpzNDJ0THQwbGs4QzJwRVZJN0NHeW5mbTRmTjB1ODZJbDNvc1pVVXp5dzltTEpLdU03UFdqaXNUcHV4LWItYmx5S01WLVZkYmtSaHdVcWpvVmNRM1VaQW5KRVhJbHdZMUp1a1liaE5sTGprZExJRU1tY2pqY29kNGNYUk1jM3pBUWVucmFvZjY5Nw?oc=5",
-   "date": "Fri, 04 Dec 2026 02:39:00 GMT",
-   "vu_le": "2026-12-04T19:10:36.415718+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 4, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOamhrRnh3M29qaV8zRHZKSy1oc0w2bU5Oc0ZNRUFQLUMtTUhNRXZ4UDNNWHRJY21PNWVxY2sxbkxCY09XRy1LWVA4V25MRkZzYXVvRVJQSU4xVlFCSU1MbGhiTjZ1WWpVUGhDazRmaFlob0pLTXlFNWtzbS1FQS1nbTdFcXVPcmVGOU8wVzhVYTJweDR2dGxRT05xSkFRczZ5YW02c0lZYl9sYUhM?oc=5",
-   "date": "Fri, 04 Dec 2026 19:06:50 GMT",
-   "vu_le": "2026-12-04T19:10:36.415718+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUnNvT18wQVJzTTVEbkVKOVd2TmZiSGZpMFNGTm1yZF9OZDlhYnFjSlpNYkRXOHlOSUJNV2ZFTi1JalM5dUFmN2NJQmotXzAxTHR4ZDBzMzVDZndGUnBDZ1UzNzFxdzJFNzE4NEF2UFdNTmFrMDBWNXUwcC1zcmRZeTBkUXlZbDZ4VGRjZWFWT0NNMHRGbENTNWNsTmdRY2gzbVJWWXAwU2d2NXBtdEtBRXhLZE5NZlpvNnoxSQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:22:00 GMT",
-   "vu_le": "2026-12-04T19:10:36.415718+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 4, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdWdsQXhjT1pMQi16WkVOY3E3LXFiSUg1eXVOeXdxN0w0ZjBPc0JKcHItWFhYZERDaUN1ekczeU5iQVlwZ2c0dUVieFUyZkpaTklUdkNWdzVQSkljVVJXSkV0ZlI4WlNHOVVrOHBjZXlPSFQ4XzY5MWZCcEpBRTB2THVTRXktWDZ0Mm96RzZKS2dKdTNsbHlyT3V0Y0ZnNXgzU21RUk1qR0dSMjhO?oc=5",
-   "date": "Fri, 04 Dec 2026 19:04:52 GMT",
-   "vu_le": "2026-12-04T19:10:36.415718+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Emploi américain : pourquoi un chiffre négatif ne devrait pas inquiéter la Fed - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY2MyMXJmcHQyY3pNMXcwaUkydEJ4SFNZRnREWmhfelozVmFqZUxSSlpOdWhNN0x0VjJaVjM2SmZTN1FCeGlYYzluckl0akhTTTNyQ2NxbGJDX0JNWlBNMnhUeWRwblpsRXhjWkcza0hWa3FKaWV1eFJXOTFSM0d2QjIxeFk0cmE0QlNlZWNvczRMamFlUXQ5T2JPdG1MMjBWcGNEcU52WEFxMHY0YS0yeEdfMGRJVFd3elNfS1ZIYXpXbEFxTzFYUGlvSjBRVURmN25mMDk5TG9hQ2ZXUHpjZm1vc2tnZ05MaWlXcng2Y9IB7wFBVV95cUxNY2MyMXJmcHQyY3pNMXcwaUkydEJ4SFNZRnREWmhfelozVmFqZUxSSlpOdWhNN0x0VjJaVjM2SmZTN1FCeGlYYzluckl0akhTTTNyQ2NxbGJDX0JNWlBNMnhUeWRwblpsRXhjWkcza0hWa3FKaWV1eFJXOTFSM0d2QjIxeFk0cmE0QlNlZWNvczRMamFlUXQ5T2JPdG1MMjBWcGNEcU52WEFxMHY0YS0yeEdfMGRJVFd3elNfS1ZIYXpXbEFxTzFYUGlvSjBRVURmN25mMDk5TG9hQ2ZXUHpjZm1vc2tnZ05MaWlXcng2Yw?oc=5",
-   "date": "Fri, 04 Dec 2026 17:33:00 GMT",
-   "vu_le": "2026-12-04T19:00:36.525642+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }

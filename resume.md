@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 38871.93 EUR, jour -7.2 %, mois -45.74 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 38935.4 EUR, jour -7.05 %, mois -45.65 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Résultats d'entreprises] Earnings week recap: guidance drives reactions as beats alone fall short - Investing.com Canada
+- [Pays émergents] India Leads OECD Growth Outlook as Buffers Thin and AI Risk Looms - Briefs Finance
+- [Pays émergents] EM Currencies Recover After Soft US Jobs - Briefs Finance
+- [Défense, énergie, matières premières] 3 Consumer Staples Stocks For Defensive Investors After The Jobs Shock - Simply Wall St
+- [Crypto] Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover - Bloomberg
 - [Résultats d'entreprises] Canaan Inc. (CAN) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Pays émergents] 6 Midcap Stocks Leading India's Next-Gen Market Revolution - Equitymaster
 - [Anthropic] S&P500 Forecast: SPX jumps ahead of Anthropic’s record IPO - FOREX.com
@@ -456,10 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] What Does the Fidelity India Active ETF (ASX:FIIN) Offer Through Its Bottom-Up Research Approach? - Kalkine
 - [Pays émergents] Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs - The Straits Times
 - [Pays émergents] Beyond Indian Equities: 5 Reasons Why Global Diversification Matters for Investors - Dalal Street Investment Journal
-- [Crypto] Why Is Bitcoin Dropping? 14% Fall as Futures Selling Hits - Bitcoin Foundation
-- [Marchés mondiaux] Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - The Economic Times
-- [Résultats d'entreprises] Snowflake (SNOW) Deepens Its AI Cloud Reach - Simply Wall St
-- [Chine et Asie] Oracle's five-year CDS widens to new peak, bond yield hits record high - The Economic Times
-- [Petites valeurs en croissance] FIRST MANHATTAN CO. LLC. Adds Bridger Aerospace Group Holdings Inc (BAER) -- Shares Look 86% Undervalued on GF Value - GuruFocus
-
-Sources indisponibles ce passage : 1
