@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41200.62 EUR, jour -1.64 %, mois -42.49 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41058.46 EUR, jour -1.98 %, mois -42.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -83,40 +83,40 @@ POSITIONS ET INDICES :
 - Planisware Societe anonyme (EURONEXT:PLNW, secteur Technology Services) jour 1.21 %, mois -2.15 %, prix 25.05 EUR, capi 1743206421, PER 30.7, volume x2.56 la normale
 
 ÉCRAN Allemagne : plus fortes hausses :
-- SINGULUS TECHNOLOGIES AG (TRADEGATE:SNG, secteur Electronic Technology) jour 26.25 %, mois 152.5 %, prix 30.3 EUR, capi 209068391, PER None, volume x4.44 la normale
+- SINGULUS TECHNOLOGIES AG (TRADEGATE:SNG, secteur Electronic Technology) jour 26.25 %, mois 152.5 %, prix 30.3 EUR, capi 261557899.00000003, PER None, volume x4.44 la normale
 - SINGULUS TECHNOLOGIES AG (XETR:SNG, secteur Electronic Technology) jour 25.11 %, mois 145.0 %, prix 29.4 EUR, capi 261557899.00000003, PER None, volume x3.6 la normale
-- Ocugen Inc (TRADEGATE:2H51, secteur Health Technology) jour 11.37 %, mois 46.7 %, prix 0.999 EUR, capi 303700724.85207105, PER None, volume x5.89 la normale
+- Ocugen Inc (TRADEGATE:2H51, secteur Health Technology) jour 11.37 %, mois 46.7 %, prix 0.999 EUR, capi 348215891.2721894, PER None, volume x5.89 la normale
 - Thai Beverage Public Co., Ltd. (FWB:T6W, secteur Consumer Non-Durables) jour 8.49 %, mois 2.41 %, prix 0.3144 EUR, capi 7533928871.301777, PER 11.3, volume xNone la normale
-- PT Astra International Tbk (GETTEX:ASJA, secteur Producer Manufacturing) jour 8.11 %, mois 32.23 %, prix 0.32 EUR, capi 11268096304.26713, PER 8.7, volume x42.08 la normale
-- AMC Entertainment Holdings, Inc. Class A (TRADEGATE:AH91, secteur Consumer Services) jour 7.74 %, mois 5.42 %, prix 3.034 EUR, capi 2525305167.344675, PER None, volume x0.93 la normale
-- Arafura Rare Earths Limited (LSX:787896, secteur Non-Energy Minerals) jour 7.15 %, mois -4.71 %, prix 0.0869 EUR, capi 539344895.7332286, PER None, volume x3.87 la normale
-- NEL ASA (GETTEX:D7G, secteur Producer Manufacturing) jour 5.71 %, mois -0.43 %, prix 0.185 EUR, capi 337988417.45824707, PER None, volume x0.57 la normale
+- PT Astra International Tbk (GETTEX:ASJA, secteur Producer Manufacturing) jour 8.11 %, mois 32.23 %, prix 0.32 EUR, capi 11520744203.465933, PER 8.7, volume x42.08 la normale
+- AMC Entertainment Holdings, Inc. Class A (TRADEGATE:AH91, secteur Consumer Services) jour 7.74 %, mois 5.42 %, prix 3.034 EUR, capi 2715115705.436391, PER None, volume x0.93 la normale
+- Arafura Rare Earths Limited (LSX:787896, secteur Non-Energy Minerals) jour 7.15 %, mois -4.71 %, prix 0.0869 EUR, capi 520746813.42661804, PER None, volume x3.87 la normale
+- NEL ASA (GETTEX:D7G, secteur Producer Manufacturing) jour 5.71 %, mois -0.43 %, prix 0.185 EUR, capi 337643887.2954142, PER None, volume x0.57 la normale
 - ProSiebenSat.1 Media SE (XETR:PSM, secteur Consumer Services) jour 5.44 %, mois -12.31 %, prix 2.75 EUR, capi 623931217, PER None, volume x0.45 la normale
 - Rheinmetall AG (XETR:RHM, secteur Electronic Technology) jour 4.55 %, mois -19.56 %, prix 800.2 EUR, capi 37333907519, PER 43.4, volume x1.02 la normale
 
 ÉCRAN Allemagne : plus fortes baisses :
-- Quantum eMotion Corp. (GETTEX:34Q0, secteur Electronic Technology) jour -15.51 %, mois 71.06 %, prix 1.454 EUR, capi 414797881.42982626, PER None, volume x3.5 la normale
-- Metaplanet Inc. (GETTEX:DN3, secteur Finance) jour -13.74 %, mois -41.72 %, prix 0.7984 EUR, capi 1254065850.8315146, PER None, volume x2.98 la normale
-- MARA Holdings, Inc. (TRADEGATE:M44, secteur Technology Services) jour -12.87 %, mois -24.81 %, prix 4.686 EUR, capi 2084601821.3757398, PER None, volume x2.67 la normale
-- Strategy Inc Class A (GETTEX:MIGA, secteur Finance) jour -11.98 %, mois -50.57 %, prix 59.45 EUR, capi 27709194412.906807, PER None, volume x1.97 la normale
-- Nebius Group N.V. Class A (TRADEGATE:YDX, secteur Technology Services) jour -11.62 %, mois -30.44 %, prix 93.9 EUR, capi 31101923688.05474, PER 485.5, volume x1.06 la normale
-- D-Wave Quantum Inc. (TRADEGATE:RQ0, secteur Electronic Technology) jour -10.87 %, mois -3.56 %, prix 8.776 EUR, capi 3738785528.846154, PER None, volume x1.11 la normale
-- IonQ, Inc. (TRADEGATE:0YB0, secteur Electronic Technology) jour -10.71 %, mois 8.11 %, prix 28.595 EUR, capi 13850319720.784025, PER 84.8, volume x2.32 la normale
-- D-Wave Quantum Inc. (GETTEX:RQ0, secteur Electronic Technology) jour -10.09 %, mois -3.77 %, prix 8.842 EUR, capi 3738785528.846154, PER None, volume x1.89 la normale
-- Almonty Industries Inc. (TRADEGATE:ALI1, secteur Non-Energy Minerals) jour -9.78 %, mois -12.53 %, prix 6.788 EUR, capi 2147278060.2810655, PER 28.2, volume x0.92 la normale
-- Oracle Corporation (TRADEGATE:ORC, secteur Technology Services) jour -9.59 %, mois -18.75 %, prix 90.03 EUR, capi 309641971434.91125, PER 16.4, volume x2.71 la normale
+- Quantum eMotion Corp. (GETTEX:34Q0, secteur Electronic Technology) jour -15.51 %, mois 71.06 %, prix 1.454 EUR, capi 334225635.69757766, PER None, volume x3.5 la normale
+- Metaplanet Inc. (GETTEX:DN3, secteur Finance) jour -13.74 %, mois -41.72 %, prix 0.7984 EUR, capi 1097307619.4782934, PER None, volume x2.98 la normale
+- MARA Holdings, Inc. (TRADEGATE:M44, secteur Technology Services) jour -12.87 %, mois -24.81 %, prix 4.686 EUR, capi 1817758338.5724854, PER None, volume x2.67 la normale
+- Strategy Inc Class A (GETTEX:MIGA, secteur Finance) jour -11.98 %, mois -50.57 %, prix 59.45 EUR, capi 25147578713.94231, PER None, volume x1.97 la normale
+- Nebius Group N.V. Class A (TRADEGATE:YDX, secteur Technology Services) jour -11.62 %, mois -30.44 %, prix 93.9 EUR, capi 27527301979.474857, PER 485.5, volume x1.06 la normale
+- D-Wave Quantum Inc. (TRADEGATE:RQ0, secteur Electronic Technology) jour -10.87 %, mois -3.56 %, prix 8.776 EUR, capi 3341715233.912722, PER None, volume x1.11 la normale
+- IonQ, Inc. (TRADEGATE:0YB0, secteur Electronic Technology) jour -10.71 %, mois 8.11 %, prix 28.595 EUR, capi 12390918376.479292, PER 84.8, volume x2.32 la normale
+- D-Wave Quantum Inc. (GETTEX:RQ0, secteur Electronic Technology) jour -10.09 %, mois -3.77 %, prix 8.842 EUR, capi 3341715233.912722, PER None, volume x1.89 la normale
+- Almonty Industries Inc. (TRADEGATE:ALI1, secteur Non-Energy Minerals) jour -9.78 %, mois -12.53 %, prix 6.788 EUR, capi 1936502365.0147932, PER 28.2, volume x0.92 la normale
+- Oracle Corporation (TRADEGATE:ORC, secteur Technology Services) jour -9.59 %, mois -18.75 %, prix 90.03 EUR, capi 280400068068.6021, PER 16.4, volume x2.71 la normale
 
 ÉCRAN Allemagne : volumes anormaux :
-- PT Astra International Tbk (GETTEX:ASJA, secteur Producer Manufacturing) jour 8.11 %, mois 32.23 %, prix 0.32 EUR, capi 11268096304.26713, PER 8.7, volume x42.08 la normale
-- China Water Affairs Group Limited (SWB:CUBB, secteur Utilities) jour 0 %, mois 1.33 %, prix 0.457 EUR, capi 749158227.7650704, PER 6.1, volume x22.26 la normale
-- Air France-KLM SA (TRADEGATE:AFR0, secteur Transportation) jour -1.9 %, mois 33.82 %, prix 14.68 EUR, capi 3939324646, PER 3.1, volume x11.2 la normale
+- PT Astra International Tbk (GETTEX:ASJA, secteur Producer Manufacturing) jour 8.11 %, mois 32.23 %, prix 0.32 EUR, capi 11520744203.465933, PER 8.7, volume x42.08 la normale
+- China Water Affairs Group Limited (SWB:CUBB, secteur Utilities) jour 0 %, mois 1.33 %, prix 0.457 EUR, capi 741454808.3686854, PER 6.1, volume x22.26 la normale
+- Air France-KLM SA (TRADEGATE:AFR0, secteur Transportation) jour -1.9 %, mois 33.82 %, prix 14.68 EUR, capi 3867103794, PER 3.1, volume x11.2 la normale
 - Hamborner REIT AG (XETR:HABA, secteur Finance) jour -4.28 %, mois -8.89 %, prix 3.69 EUR, capi 300156978, PER None, volume x6.5 la normale
-- Schaeffler AG (SWB:SHA0, secteur Producer Manufacturing) jour -0.56 %, mois -6.33 %, prix 5.33 EUR, capi 5102377165, PER None, volume x6.31 la normale
-- Ocugen Inc (TRADEGATE:2H51, secteur Health Technology) jour 11.37 %, mois 46.7 %, prix 0.999 EUR, capi 303700724.85207105, PER None, volume x5.89 la normale
-- Enel SpA (TRADEGATE:ENL, secteur Utilities) jour 0.29 %, mois 6.53 %, prix 9.924 EUR, capi 98026077287, PER 21.3, volume x5.76 la normale
-- BP PLC (FWB:BPE5, secteur Energy Minerals) jour 0.38 %, mois -3.04 %, prix 6.82 EUR, capi 105531274887.75833, PER 13.8, volume x5.02 la normale
-- Aston Martin Lagonda Global Holdings Plc (FWB:A5SA, secteur Consumer Durables) jour -1.63 %, mois -28.82 %, prix 0.3146 EUR, capi 322373063.7309542, PER None, volume x4.75 la normale
-- SINGULUS TECHNOLOGIES AG (TRADEGATE:SNG, secteur Electronic Technology) jour 26.25 %, mois 152.5 %, prix 30.3 EUR, capi 209068391, PER None, volume x4.44 la normale
+- Schaeffler AG (SWB:SHA0, secteur Producer Manufacturing) jour -0.56 %, mois -6.33 %, prix 5.33 EUR, capi 5055132753, PER None, volume x6.31 la normale
+- Ocugen Inc (TRADEGATE:2H51, secteur Health Technology) jour 11.37 %, mois 46.7 %, prix 0.999 EUR, capi 348215891.2721894, PER None, volume x5.89 la normale
+- Enel SpA (TRADEGATE:ENL, secteur Utilities) jour 0.29 %, mois 6.53 %, prix 9.924 EUR, capi 98750294771, PER 21.3, volume x5.76 la normale
+- BP PLC (FWB:BPE5, secteur Energy Minerals) jour 0.38 %, mois -3.04 %, prix 6.82 EUR, capi 104975355609.19139, PER 13.8, volume x5.02 la normale
+- Aston Martin Lagonda Global Holdings Plc (FWB:A5SA, secteur Consumer Durables) jour -1.63 %, mois -28.82 %, prix 0.3146 EUR, capi 310442318.75286615, PER None, volume x4.75 la normale
+- SINGULUS TECHNOLOGIES AG (TRADEGATE:SNG, secteur Electronic Technology) jour 26.25 %, mois 152.5 %, prix 30.3 EUR, capi 261557899.00000003, PER None, volume x4.44 la normale
 
 ÉCRAN Hong Kong / Chine : plus fortes hausses :
 - Public Financial Holdings Limited (HKEX:626, secteur Finance) jour 76.6 %, mois 11.66 %, prix 2.49 HKD, capi 2733814841, PER 26.7, volume x10.87 la normale
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse
+- [Bourse de Paris et Europe] GETLINK Cours Action GET, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] Bitcoin : La hausse des taux se confirme - TradingView
+- [Chine et Asie] Geely Automobile Holdings Limited (0175.HK) stock price, news, quote and history - Yahoo Finance Singapore
+- [Chine et Asie] Hong Kong to send biggest-ever tech delegation to CES - chinadailyhk
 - [Bourse de Paris et Europe] La Bourse de Paris hésite, le secteur tech emporté - Bourse Direct
 - [Résultats d'entreprises] How Investors Are Reacting To Apogee Enterprises (APOG) Raised 2027 Guidance - Yahoo Finance
 - [Résultats d'entreprises] Veeva Systems (VEEV) Beat Expectations And Raised Guidance, Is The Stock Still Cheap? - Simply Wall St
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Crashes to $42,000 as Crypto Market Sell-Off Intensifies - CryptoPotato
 - [Crypto] Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR
 - [Chine et Asie] China’s policy-driven rally fades; gains in cybersecurity stocks limit losses - Business Recorder
-- [Crypto] Crypto Market Sheds $257 Billion as Bitcoin Drops 17% - The Defiant
-- [Marchés mondiaux] Will Stocks Rally in December, or Is a Stock Market Crash Coming? What History Says Is Most Likely. - Yahoo Finance
-- [Pays émergents] 2 grid smallcaps with Q2 sales up over 50%. One just signed a Rs 1,850 cr US deal - The Financial Express
-- [Crypto] Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy - Investor's Business Daily
-- [Bourse de Paris et Europe] ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama

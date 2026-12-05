@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T09:50:35.206180+00:00",
+ "mis_a_jour": "2026-12-05T10:00:35.850488+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41200.62,
+   "prix": 41058.46,
    "devise": "EUR",
-   "jour_pct": -1.64,
-   "mois_pct": -42.49,
-   "volume": 712.31471645,
-   "volume_relatif": 1.77,
+   "jour_pct": -1.98,
+   "mois_pct": -42.68,
+   "volume": 724.4417462,
+   "volume_relatif": 1.8,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -979,7 +979,7 @@
     "mois_pct": 152.5,
     "volume": 384978,
     "volume_relatif": 4.44,
-    "capitalisation": 209068391,
+    "capitalisation": 261557899.00000003,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Electronic Technology"
@@ -1007,7 +1007,7 @@
     "mois_pct": 46.7,
     "volume": 749756,
     "volume_relatif": 5.89,
-    "capitalisation": 303700724.85207105,
+    "capitalisation": 348215891.2721894,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Health Technology"
@@ -1035,7 +1035,7 @@
     "mois_pct": 32.23,
     "volume": 377243,
     "volume_relatif": 42.08,
-    "capitalisation": 11268096304.26713,
+    "capitalisation": 11520744203.465933,
     "per": 8.7,
     "bourse": "GETTEX",
     "secteur": "Producer Manufacturing"
@@ -1049,7 +1049,7 @@
     "mois_pct": 5.42,
     "volume": 104315,
     "volume_relatif": 0.93,
-    "capitalisation": 2525305167.344675,
+    "capitalisation": 2715115705.436391,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Consumer Services"
@@ -1063,7 +1063,7 @@
     "mois_pct": -4.71,
     "volume": 100280,
     "volume_relatif": 3.87,
-    "capitalisation": 539344895.7332286,
+    "capitalisation": 520746813.42661804,
     "per": null,
     "bourse": "LSX",
     "secteur": "Non-Energy Minerals"
@@ -1077,7 +1077,7 @@
     "mois_pct": -0.43,
     "volume": 548471,
     "volume_relatif": 0.57,
-    "capitalisation": 337988417.45824707,
+    "capitalisation": 337643887.2954142,
     "per": null,
     "bourse": "GETTEX",
     "secteur": "Producer Manufacturing"
@@ -1121,7 +1121,7 @@
     "mois_pct": 71.06,
     "volume": 279092,
     "volume_relatif": 3.5,
-    "capitalisation": 414797881.42982626,
+    "capitalisation": 334225635.69757766,
     "per": null,
     "bourse": "GETTEX",
     "secteur": "Electronic Technology"
@@ -1135,7 +1135,7 @@
     "mois_pct": -41.72,
     "volume": 778988,
     "volume_relatif": 2.98,
-    "capitalisation": 1254065850.8315146,
+    "capitalisation": 1097307619.4782934,
     "per": null,
     "bourse": "GETTEX",
     "secteur": "Finance"
@@ -1149,7 +1149,7 @@
     "mois_pct": -24.81,
     "volume": 130617,
     "volume_relatif": 2.67,
-    "capitalisation": 2084601821.3757398,
+    "capitalisation": 1817758338.5724854,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Technology Services"
@@ -1163,7 +1163,7 @@
     "mois_pct": -50.57,
     "volume": 111315,
     "volume_relatif": 1.97,
-    "capitalisation": 27709194412.906807,
+    "capitalisation": 25147578713.94231,
     "per": null,
     "bourse": "GETTEX",
     "secteur": "Finance"
@@ -1177,7 +1177,7 @@
     "mois_pct": -30.44,
     "volume": 115355,
     "volume_relatif": 1.06,
-    "capitalisation": 31101923688.05474,
+    "capitalisation": 27527301979.474857,
     "per": 485.5,
     "bourse": "TRADEGATE",
     "secteur": "Technology Services"
@@ -1191,7 +1191,7 @@
     "mois_pct": -3.56,
     "volume": 504507,
     "volume_relatif": 1.11,
-    "capitalisation": 3738785528.846154,
+    "capitalisation": 3341715233.912722,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Electronic Technology"
@@ -1205,7 +1205,7 @@
     "mois_pct": 8.11,
     "volume": 112505,
     "volume_relatif": 2.32,
-    "capitalisation": 13850319720.784025,
+    "capitalisation": 12390918376.479292,
     "per": 84.8,
     "bourse": "TRADEGATE",
     "secteur": "Electronic Technology"
@@ -1219,7 +1219,7 @@
     "mois_pct": -3.77,
     "volume": 296104,
     "volume_relatif": 1.89,
-    "capitalisation": 3738785528.846154,
+    "capitalisation": 3341715233.912722,
     "per": null,
     "bourse": "GETTEX",
     "secteur": "Electronic Technology"
@@ -1233,7 +1233,7 @@
     "mois_pct": -12.53,
     "volume": 351904,
     "volume_relatif": 0.92,
-    "capitalisation": 2147278060.2810655,
+    "capitalisation": 1936502365.0147932,
     "per": 28.2,
     "bourse": "TRADEGATE",
     "secteur": "Non-Energy Minerals"
@@ -1247,7 +1247,7 @@
     "mois_pct": -18.75,
     "volume": 115012,
     "volume_relatif": 2.71,
-    "capitalisation": 309641971434.91125,
+    "capitalisation": 280400068068.6021,
     "per": 16.4,
     "bourse": "TRADEGATE",
     "secteur": "Technology Services"
@@ -1263,7 +1263,7 @@
     "mois_pct": 32.23,
     "volume": 377243,
     "volume_relatif": 42.08,
-    "capitalisation": 11268096304.26713,
+    "capitalisation": 11520744203.465933,
     "per": 8.7,
     "bourse": "GETTEX",
     "secteur": "Producer Manufacturing"
@@ -1277,7 +1277,7 @@
     "mois_pct": 1.33,
     "volume": 128000,
     "volume_relatif": 22.26,
-    "capitalisation": 749158227.7650704,
+    "capitalisation": 741454808.3686854,
     "per": 6.1,
     "bourse": "SWB",
     "secteur": "Utilities"
@@ -1291,7 +1291,7 @@
     "mois_pct": 33.82,
     "volume": 339623,
     "volume_relatif": 11.2,
-    "capitalisation": 3939324646,
+    "capitalisation": 3867103794,
     "per": 3.1,
     "bourse": "TRADEGATE",
     "secteur": "Transportation"
@@ -1319,7 +1319,7 @@
     "mois_pct": -6.33,
     "volume": 134214,
     "volume_relatif": 6.31,
-    "capitalisation": 5102377165,
+    "capitalisation": 5055132753,
     "per": null,
     "bourse": "SWB",
     "secteur": "Producer Manufacturing"
@@ -1333,7 +1333,7 @@
     "mois_pct": 46.7,
     "volume": 749756,
     "volume_relatif": 5.89,
-    "capitalisation": 303700724.85207105,
+    "capitalisation": 348215891.2721894,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Health Technology"
@@ -1347,7 +1347,7 @@
     "mois_pct": 6.53,
     "volume": 221791,
     "volume_relatif": 5.76,
-    "capitalisation": 98026077287,
+    "capitalisation": 98750294771,
     "per": 21.3,
     "bourse": "TRADEGATE",
     "secteur": "Utilities"
@@ -1361,7 +1361,7 @@
     "mois_pct": -3.04,
     "volume": 108649,
     "volume_relatif": 5.02,
-    "capitalisation": 105531274887.75833,
+    "capitalisation": 104975355609.19139,
     "per": 13.8,
     "bourse": "FWB",
     "secteur": "Energy Minerals"
@@ -1375,7 +1375,7 @@
     "mois_pct": -28.82,
     "volume": 234050,
     "volume_relatif": 4.75,
-    "capitalisation": 322373063.7309542,
+    "capitalisation": 310442318.75286615,
     "per": null,
     "bourse": "FWB",
     "secteur": "Consumer Durables"
@@ -1389,7 +1389,7 @@
     "mois_pct": 152.5,
     "volume": 384978,
     "volume_relatif": 4.44,
-    "capitalisation": 209068391,
+    "capitalisation": 261557899.00000003,
     "per": null,
     "bourse": "TRADEGATE",
     "secteur": "Electronic Technology"
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
+   "date": "Sat, 05 Dec 2026 08:24:42 GMT",
+   "vu_le": "2026-12-05T10:00:35.850488+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "GETLINK Cours Action GET, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SbDFSTFRKRkFzeXFKRmNOTWc1RFFraGQwZEpDakRZdG0zcjhjRU5IWHlaOUJRMC1wODBvVDJ6MkV6ZFFibk5BUTRPdFhvX0hLS1E?oc=5",
+   "date": "Sat, 05 Dec 2026 08:50:54 GMT",
+   "vu_le": "2026-12-05T10:00:35.850488+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Bitcoin : La hausse des taux se confirme - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83aVpZcDIzWnRRcHZnal9TTnMxeWk2dHFRSTdIYWoweEg1U1BhVG10Vk85cWpkWEdFV0VJS3JRaS1TSEUxd1lzaTEtV1hKS2JYVURBanJ1amJzczNDNVVZX29nYjdKZk1Rd3VUYg?oc=5",
+   "date": "Sat, 05 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-05T10:00:35.850488+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Geely Automobile Holdings Limited (0175.HK) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSa0ZyYXBHandyd1RaYmNVWDhjOWRJWkxfZ2tQdWdhNHd0RW4waWlvekdrMUQ3dkNiT2ZpLWx2VEJoQ1g1dzIwWDF0Y3ozeThlRzVIN3d3?oc=5",
+   "date": "Fri, 04 Dec 2026 10:31:08 GMT",
+   "vu_le": "2026-12-05T10:00:35.850488+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong to send biggest-ever tech delegation to CES - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yQXNHamFKS2V3bnBzLV9uVklGV3BiSzdWMzdhLTlZbk41NDlabnkzWjVnSGhramt0QUJKeXd4WmtFaVRZTnRqc0U3M2FycnQ5eVlEcXRycUw?oc=5",
+   "date": "Sat, 05 Dec 2026 09:51:05 GMT",
+   "vu_le": "2026-12-05T10:00:35.850488+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "La Bourse de Paris hésite, le secteur tech emporté - Bourse Direct",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbFM4QTBlcFBEQ1JDNVBXZlFTYUEwaWd2MXFsVHExZFlzRlRCd25VdGExOUhJRDNnaUduWnZFVnB2NmEwRk95LXlCa00tWHBfZVZGTy1lTlktT1R2akNrYmFRbURuczdOQ1hzZFlfQkpIMElRVU1zS3RCellmNU1kQ2x0RzdTTjgxLTBCS2xTbGg0T1cycVExNWJwektOM1A1M1lvbnZ2ek5ZMGxt?oc=5",
    "date": "Fri, 04 Dec 2026 17:08:21 GMT",
    "vu_le": "2026-12-04T17:10:36.430459+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Is Down More Than 50% From Its High. History Says It's Clear What Comes Next. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTQ5Y21qaGVMVjFua0NEdWN5ZHdDSmE1TkxqcFNmWVVQNkJ3RmhTcjNicFdTQzJZVlRMbkxCNFdqRURQNWJjLXZsR2VoMFEtZUhiV2FDN1JsQVNKRzRMbUtqdThDZ2FXeGNpajZLWGhqaFJfMmJzM05BY2liSDl6M1VxbmRRU21hZlFjbEd6Z1pRXy1y?oc=5",
-   "date": "Fri, 04 Dec 2026 16:37:02 GMT",
-   "vu_le": "2026-12-04T17:10:36.430459+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Where Will Anthropic Stock Be in 5 Years? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOEpEV2RnSmRhVTNlRUtJTG1UZ2FYVzd1U2wzM1dPcy1QZ29XVHc5TF96cGFMSUNUT3N6RFZldHhKSS1qbTZRaXRnTzdWeUxxcVNyOFA3Z3ZQYnRtdTc2NS1ZV05MMWpnVmE5N29NYXBUbHdjQTl0dEJyY2NpWjNlZWstb01FUTNDMk9j?oc=5",
-   "date": "Fri, 04 Dec 2026 16:54:02 GMT",
-   "vu_le": "2026-12-04T17:00:36.748615+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40: La Bourse de Paris clôture en baisse vendredi mais gagne 2,9% sur la semaine - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQTVwWlI5V2lZQTFhX2x0WF81eUJpM3UtYW0tSHdkUDBqb1VxeEE0cUVWWDQyQkxzOEc4NnhFQ1J2XzNQU1Y2cFlKblNrQVlxV1RibXlXZ2FmWXJ4Z1o1TUZmMW5nbno4NDh3clBrSkY4ZjJDOHdoaXljdHRzZ1BWRWhwVXVDcklnbFJPZlgzSVg4NnRzZzI1d01zSUZGb1ZKSlNRY002TTNSM2N3RzB1UFNaVWdoNkU0LWRr?oc=5",
-   "date": "Fri, 04 Dec 2026 16:55:25 GMT",
-   "vu_le": "2026-12-04T17:00:36.748615+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Inde: les actions progressent de 0,5% -Cac 40 - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTWh1SnNRRG4tTnlXVlh6R1Z1X0ppVzBqeUlyRHVFTTZwSmY2THdCZWJWQ041VHFHT3lBUjBmQ0ptLTdzN1A4ZDFpcVdlZ2lLb0JwN2J0SmU2MTRCMVRnUXBwNUVta1EtdlpjdzJrZWcxSUFZQ09NanU5VGRfTHZ2Ujdn?oc=5",
-   "date": "Fri, 04 Dec 2026 10:36:11 GMT",
-   "vu_le": "2026-12-04T17:00:36.748615+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China tightens export controls on robots: What to know - PressReader",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVZZOW1HOUJndWZCbEVLdm9VN191UFIySk0xMFA3aHVsUWJ3UThKN1psMGlBU3dLcnMwYUlGcERDMF9NTTNmZnY4TjM4QWh1a3dIRGJSaFBZUUc5UDJ4UExIM0Q4S2tDZldTZmRwWHNGaWpWWHBUczJIQ0lkV2liNjZySQ?oc=5",
-   "date": "Fri, 04 Dec 2026 16:51:28 GMT",
-   "vu_le": "2026-12-04T17:00:36.748615+00:00"
   }
  ],
  "erreurs": []
