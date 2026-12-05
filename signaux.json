@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T17:20:36.784858+00:00",
+ "mis_a_jour": "2026-12-05T17:30:43.382599+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40176.66,
+   "prix": 41081.32,
    "devise": "EUR",
-   "jour_pct": -4.08,
-   "mois_pct": -43.92,
-   "volume": 1576.03540454,
-   "volume_relatif": 3.92,
+   "jour_pct": -1.92,
+   "mois_pct": -42.65,
+   "volume": 1616.47460519,
+   "volume_relatif": 4.02,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,62 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic says it found a theoretical way to crack encryption that protects the internet - New Castle News",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQXh6RkZkekhOUXV3dGtKS0daSWVpT21OZkxQQnJ2NE1mcURkblRkTEFESXJ6cGNYc3R2cWZPNGx0bTFBUFJrMnZKV2tZRUliMTVtQXVxb18taWFrRDM4MjZjTXlVbmZORnpCSl9uaXFCX0xYT3ZxMHRIVDg1bUF0UnJoRVFWN2ZsZU9ZTG9FUnZMUWdUSm90azlKc0FkU2ZZdVg5UC1Bam8zb0tERUpXY1AzVUQtSlU4UFRaTm5zZmpmaEl1WG44QzdBSVYwUnRMbVVna0lwTmEtYVJFYjdoN0pfclladHpJbXhTVEVGT0lUMEdFeDlaSEN5N1NmUGprb0dFdk5tcFNRNWhLZ0E?oc=5",
+   "date": "Sat, 05 Dec 2026 00:29:46 GMT",
+   "vu_le": "2026-12-05T17:30:43.382599+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONjBzYlVtZ1BjUjJra1l5NzZrRU92cF8wbHJqMHVKV0Zwb3BaSFdDa1JzaGxfNXJmTVQyZTZwc0t4bmZFWGtJZTZWV0RESDhfYnAza2xWLWxHNXltbko2QW9uam4xQTZQVzJNVTVLZlZJNTdrTl9YeW85aHJPZ2lyT0JIdGt2N1VIcEpBR3RyY09uVXRNMm9Hb3hkYjloa3dyTy1hMGVpdUlfZHZ1N1pSQW1QWDF5MTNzZTRpN2QzSUdhMDVid1JHZjB1THMtcnpleVZLd04wal9VTWk5UlhUbm5NWkdRVmJQWGdjMTBBbTcxUGZD0gH0AUFVX3lxTE42MHNiVW1nUGNSMmtrWXk3NmtFT3ZwXzBscmowdUpXRnBvcFpIV0NrUnNobF81cmZNVDJlNnBzS3huZkVYa0llNlZXRERIOF9icDNrbFYtbEc1eW1uSjZBb25qbjFBNlBXMk1VNUtmVkk1N2tOX1h5bzlock9naXJPQkh0a3Y3VUhwSkFHdHJjT25VdE0yb0dveGRiOWhrd3JPLWEwZWl1SV9kdnU3WlJBbVBYMXkxM3NlNGk3ZDNJR2EwNWJ3UkdmMHVMcy1yemV5Vkt3TjBqX1VNaTlSWFRubk1aR1FWYlBYZ2MxMEFtNzFQZkM?oc=5",
+   "date": "Fri, 04 Dec 2026 17:32:56 GMT",
+   "vu_le": "2026-12-05T17:30:43.382599+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Oakland Arena Sale Draws Potential Bidding Fight Between Legends, OVG - TicketNews",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTUJFRVI1U2dtMUpfam5oTVRiR3QxNDVCUG1iMXNIOWQyNHV0Rmo4OEttUnZiQV9tYW1kM3NEZkhzQlladS13bEVkMllXMFo5OS1laGVYdzNvTVBmR1JfNmRLM1FOeHB3RDU1alpxLXpvMXZxSHZwa0JvTmRIRW14SXR5RmxETTY1ZmM5MA?oc=5",
+   "date": "Sat, 05 Dec 2026 09:39:42 GMT",
+   "vu_le": "2026-12-05T17:30:43.382599+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Philips (ENXTAM:PHIA) Stock Could Be 48% Undervalued on Cash Flow - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONXAxSW5KOXY4Njl5ZjF2ZldLb2Rwa0tjY2FHSnVTOFdfNEZuM3VWTkNHWlQyd296QXhTR24wTFF1a2ZqNm9NWEpFOUpsMkRQX2xUczdTb1puS21LZWNaWHFHb3ZaU2VJLWV3RS1nNnFIMVB2alUwVlVLZHJsOHpHSXBjUl90d2s?oc=5",
+   "date": "Sat, 05 Dec 2026 17:12:05 GMT",
+   "vu_le": "2026-12-05T17:30:43.382599+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Scancom (GHSE:MTNGH) Stock Still Looks Undervalued On A Huge Five Year Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMjRxNVJ0RTBIY0gzdldRQ3lJTUVPbk80MVBJc3QxbUVRUTAwcTRVa0g2UTY4blhXTEtwa05OcGpfc09XS3JlTDlORDd4Z1FGOHZ5S0tObXlWcVp5TlltVDcwcFJXNTZPYkRMSHdFSDBRZnB2SUZ4UjN3OUgtdnZEazZ1c2phX1pIano2dm93RnBGY2F5Z0ZzaXN1S3J0X25vOXlYZVBhRk1GTUhlakVVcWlVYllkWUdya004Mk15YUdGT2hERGJiaEZKUdIB0AFBVV95cUxOSlJxOUppZEc3Z2NLXzBuZTFaUkJZRDJmSmp4clVGSUlHWWVLRVpBWXRPblhEbGZGa1F4X3haaHlIZGhCNTNsVi0yajI4TjdJckxiNTk2bU9YcUJrbjJQOHBCSl81ODZnZXc0NTlPRkpNMldmUnFCdWRqZV9abHNwZ1hRdGVhck9FRG5mZHFJVkJjZHc4aWg0X1QxTUR1WVZqOWx0a1NkOHJnc0lyX1NOdkM4MkNJS0w4ZFhJN3NrM0VWQ0RLTnhuMUxmSV91R1pC?oc=5",
+   "date": "Sat, 05 Dec 2026 17:10:12 GMT",
+   "vu_le": "2026-12-05T17:30:43.382599+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.29% - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUNZVnJUUlBsX09ZUFJjZDl2ZGthN0ZDLTFQbjdlY0pnV3FfeXd4dlFjOVhuTGZyN0pZQmYtZndVQjF0bHNySUFlVXlZZ3dHTlFOUU1LWDF0MkZsM1FFRC00TXFMdTZLUVFMalJSM05vdWFSTXhkUU13dVJXTlZ1VmNFd0VPUlE2eThjR1pHRWJYTlE0b2ZGUFF0WDF2TDNyNkxZRjRKLUhNNmZ0TkxacmhPR1p4aVhySDNySjkzZUhyR2Yy?oc=5",
+   "date": "Fri, 04 Dec 2026 23:34:04 GMT",
+   "vu_le": "2026-12-05T17:30:43.382599+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Promising Defense Stocks To Keep An Eye On - December 5th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXI2VGNEa1E4U3haMEZSbks1WlBCQVdzUEhISlh3cGkxOTRtVnAtTi0taGlsMkgwLWxUUlUzV3M1bFM0ZHpwTVctUE1BNEthXzdXVzJtc1dDaXBlWC1ZazJlSVcwQXpCU1M5Y1RCTkhfaDkzWVJwUDR6UmxmUm9ldXJqaGhhWlRmRzAyTXBQWTJnUDRsQ3F1UzVqaFlWVGJOOHMyLXVDdlhEdE5CcDRTelVUYmQ?oc=5",
+   "date": "Sat, 05 Dec 2026 17:15:43 GMT",
+   "vu_le": "2026-12-05T17:30:43.382599+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why did the FTSE 100 hit 11,000? Investors swapped AI stocks for Relx, Diageo and other defensive shares - Nacionale",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdzhxSUxSRFpqRFF3cmJ2NmxMV2lscFJGdVlkUkhEVUVvcVpwaUs4eWJZYUFCYU4wVXA3bkpLNm1ORDZJaG05VGxua0FGSnY2TkZzeF9HRm1RcWQ1WmRNODNMc04tZUJGRUxlR1dLWjYwbWhtRENOWDVsTHdmTmdGZXJRb2F6VXFsaTVlV1E4X3lJUDktbzlqSkZJN3c0MFhvaVFTRGU2OFBxY3o4VlpqZg?oc=5",
+   "date": "Fri, 04 Dec 2026 18:32:47 GMT",
+   "vu_le": "2026-12-05T17:30:43.382599+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic Stock Analysis: Wall Street Sees 20% Upside, but Can Claude Justify the Premium? - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNejlNYXdwVm9tOXlER09TYThpUTFvTG1LYmZ1U0N2TTRpV01QVmY5OF9oWDlNWTFRdDBTTG9OemNWQTlfVENpdGFfMGx4UEl1X2dtNzh3SXdwWEREcGRsbnczU2Ffbl9qclYycUxiYnlxYjhReVJEaHdJTnp6YXhYdjhjcl9qM3dfRFl2NXc1VnIxcWhaQmpzeHlkb2NtX3hzQjB6bTJQaGZGckRjdkl0WTk4clAwOGNfMks1Qm1iV2IxNjd2XzJHbVhxNVBfcmI1ek5zNG1uMWlHdnk1VUJvVm5xbWx2ekVZYXBPZHNDNm8zN2VheTgxT2dwbUVWTFU?oc=5",
    "date": "Fri, 04 Dec 2026 20:21:25 GMT",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVF4WExYeEF0eVV0QndpaEp1M1JHSTJCXzJITXhpRFdhMGRzSUFLcVY1clJiZkxMREtRYkx1WG1zbnZuWnFJU2lLOWMtdGFQdlkyVmVvdkl1U2xpZmp1NEJRdEZpM3BxM1MtdmlzeEJtZTZZYWkxREZDVUNWZG1VVTMyb3Q5UHVhbkpqWllTelNFUGZ5Z2RjR2pzOGJ6OVhSWExR0gGjAUFVX3lxTFBNUXhYTFh4QXR5VXRCd2loSnUzUkdJMkJfMkhNeGlEV2EwZHNJQUtxVjVyUmJmTExES1FiTHVYbXNudm5acUlTaUs5Yy10YVB2WTJWZW92SXVTbGlmanU0QlF0RmkzcHEzUy12aXN4Qm1lNllhaTFERkNVQ1ZkbVVVMzJvdDlQdWFuSmpaWVN6U0VQZnlnZGNHanM4Yno5WFJYTFE?oc=5",
    "date": "Fri, 04 Dec 2026 18:53:00 GMT",
    "vu_le": "2026-12-05T02:00:37.677455+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les IA d'Anthropic et OpenAI mal protégées face au piratage... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdjcwaU1iUnFWVWJNZ05Ganh0NVlYSjZpR3g5NDJUaVFMWDhhZ3REb0x2c0l0R2dqVGVxaF90RnBqWFpDSF9PSy0xcWRjVnBxenctbVdhVXhlZGJhbDBzc2JLWldWaWhZQzVCMk4wNEh5V2szaWpnblYxU0k2MUQ0RVotZHZqX2dLUmNkZkFGeF94RDRYSEYtTHlPdl94dHZvaFlNNS1sMm1VS0p0akHSAa4BQVVfeXFMTXY3MGlNYlJxVlViTWdORmp4dDVZWEo2aUd4OTQyVGlRTFg4YWd0RG9MdnNJdEdnalRlcWhfdEZwalhaQ0hfT0stMXFkY1ZwcXp3LW1XYVV4ZWRiYWwwc3NiS1pXVmloWUM1QjJOMDRIeVdrM2lqZ25WMVNJNjFENEVaLWR2al9nS1JjZGZBRnhfeEQ0WEhGLUx5T3ZfeHR2b2hZTTUtbDJtVUtKdGpB?oc=5",
-   "date": "Fri, 04 Dec 2026 20:56:00 GMT",
-   "vu_le": "2026-12-05T01:50:35.550229+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "STMICROELECTRONICS Cours Action STMPA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50aEdVR1RKdDMyaW5mbzVJUlVoSWhzU0d2VUZCZHZkRjdjVlVzQkptT0FVdkp4MVFwUzNwSXFMRS1SNThZSXFkTkxtVDRISkV0Tkh3Ng?oc=5",
-   "date": "Sat, 05 Dec 2026 00:47:23 GMT",
-   "vu_le": "2026-12-05T01:50:35.550229+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnR4ZHE2eU9GOEI0UlU5TWt3QUhfbkpDd3Zyc19VYlF3aXhuWVk4Wjd3T01HRU9uT29XZkhoQk9jT0NjUXVWdHp4UXRMWnUxU2dqZ19pQ3FSeVd5VUtEWk5XN2NJUE5lNGpVZXVTd1AydWdqajNEU3M3OHIyU0I3RERwU2RiZlpOa0FQMUJ1NFRRdjNCQ1hsMUVnMHozTnlqamFHNVlRM0tNR0U2ckhwS3N3?oc=5",
-   "date": "Sat, 05 Dec 2026 01:38:00 GMT",
-   "vu_le": "2026-12-05T01:50:35.550229+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Full Capacity: The float that built Berkshire – Buffett’s insurance legacy - InsuranceAsia News",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS3l5SVB3ZkRvWWh0R1FsajIyaVNIOW5iNUdKdkRiUERqSHZ0aWtIdklwYzllTm5CX0d2THhKdE53RHBuSERERHFCUTRscWNERkRJZEliVXQwc3ZWbHZWeGNaY21OSE91SVEyVFhFb1dfcnJxb1FZTGktOFY5cHlUTGcyMEM4VU55clFNNHhjV1g?oc=5",
-   "date": "Sat, 05 Dec 2026 00:01:15 GMT",
-   "vu_le": "2026-12-05T01:50:35.550229+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Crashes to $42,000 as Crypto Market Sell-Off Intensifies - CryptoPotato",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQa0swcDVsR1c5QUZYNFMyZzVSYUtScmZOUlg1QWtnTDhBS2E3N3pGY19aS2pnUm9VN19BVTI0bkRZTW9lNWN4VmU4NFpXN3ZhTXNNWWxmYWt6T3ZlMVdjNnI3Y2FPR2V4bzhmVTFna3ZYWEF4OG9vVXU3SmU5STRaQnQ2dmk3Sk1kbk1SUm9zbFlLZw?oc=5",
-   "date": "Sat, 05 Dec 2026 01:05:00 GMT",
-   "vu_le": "2026-12-05T01:50:35.550229+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFg5a0JCSTAyV3VkWUZuLVItdGJEUGpnVU9SMEh2cTYxUk1RTGxmOWxyQ0lYdm9mT1Mxc2JoWHZaSTVxZm55NVgyZ2Y0SDJWWDQ0cmY4NGgxb01UVk85Zi05RkRUbTJrUWlZbVdTdnBNRGxMZlQxd2lBc24ycHphZVZINFNycFVyLUZVZ2oycVBodWd6SFFqT2U4U0dmX1pkMWpPb1h6Ym01bkhZUG5lZHdYczFFajUyRkMzdw?oc=5",
-   "date": "Sat, 05 Dec 2026 01:37:00 GMT",
-   "vu_le": "2026-12-05T01:40:40.948642+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China’s policy-driven rally fades; gains in cybersecurity stocks limit losses - Business Recorder",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtMamJSYnFrQ3dFM0l3SjlyR2RuVGpiMDlOWXZtZ0trSmlxM3pkLThEZHA0c2Q3SzR5Y3lvTXFwUjctbVVLVXJXMS1QelcxbmhGZzJOWkxOY0xzMjdKbGxMbmVRUnoyd2RBdTk2SjdtajREYVZIbVpEbzhmVzhSTXUyNEJSUVZPaldfYi1nZXhlMFRwNVFza3BxdEFpWDkzTXJiWDRCYzZYUFZXb3RFRWg5OE9IQdIBVkFVX3lxTE1VaDlmNVF5OG1QS29kd3BZZURCSXMyWGlxMUtOTUV3cG92RVJHc2FKMGJuR1oyRWgya3RlYWtBSzFxWkRjaTllOXlLczQzZ1A1Q3czR2pn?oc=5",
-   "date": "Sat, 05 Dec 2026 00:10:48 GMT",
-   "vu_le": "2026-12-05T01:30:35.195311+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Sheds $257 Billion as Bitcoin Drops 17% - The Defiant",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWTJ2WGJ6dy1vUGlzeGtMQTE5LVkwYVRjQ3hybVdLc2RkSHpLdVdpN0FFaGVkb0xTNzNDcGJjX2lNRUJqVXVkeFNoNVJzT2sydnBoRXFaTzFWMDNfaXJOVldhR3ZzZS1XNkM0bERpS0VXdmlDaVB0XzZNOEJIRXNmZU9FOHRvN2JXMDQ5TG1vQQ?oc=5",
-   "date": "Sat, 05 Dec 2026 01:23:40 GMT",
-   "vu_le": "2026-12-05T01:30:35.195311+00:00"
   }
  ],
  "erreurs": []

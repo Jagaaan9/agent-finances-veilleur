@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40176.66 EUR, jour -4.08 %, mois -43.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41081.32 EUR, jour -1.92 %, mois -42.65 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,14 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic says it found a theoretical way to crack encryption that protects the internet - New Castle News
+- [Chine et Asie] Chinese AI firms halt IPO plans after Shanghai party chief's downfall - Business Standard
+- [Rachats et fusions] Oakland Arena Sale Draws Potential Bidding Fight Between Legends, OVG - TicketNews
+- [Petites valeurs en croissance] Philips (ENXTAM:PHIA) Stock Could Be 48% Undervalued on Cash Flow - Yahoo Finance Singapore
+- [Petites valeurs en croissance] Scancom (GHSE:MTNGH) Stock Still Looks Undervalued On A Huge Five Year Run - Simply Wall St
+- [Pays émergents] Indonesia stocks lower at close of trade; IDX Composite Index down 0.29% - Investing.com
+- [Défense, énergie, matières premières] Promising Defense Stocks To Keep An Eye On - December 5th - MarketBeat
+- [Défense, énergie, matières premières] Why did the FTSE 100 hit 11,000? Investors swapped AI stocks for Relx, Diageo and other defensive shares - Nacionale
 - [Anthropic] Anthropic Stock Analysis: Wall Street Sees 20% Upside, but Can Claude Justify the Premium? - The Globe and Mail
 - [Anthropic] Anthropic Stock Price Rises 36% to Overtake Tesla, Can ANT Rally Sustain? - The Market Periodical
 - [Banques centrales et taux] L'emploi américain met un coup d'arrêt à la progression du dollar... - Fortuneo
@@ -453,11 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Brazil receives first in a series of ethanol cargoes amid low stocks, Argus says - marketscreener.com
 - [Pays émergents] BlackRock Advantage Emerging Markets Fund Q3 2026 Commentary (BLSIX) - Seeking Alpha
 - [Pays émergents] Coca-Cola HBC AG Completion of CCBA acquisition - https://www.ccbagroup.com/
-- [Anthropic] Anthropic Stock Analysis: Wall Street Sees 20% Upside, but Can Claude Justify the Premium? - The Globe and Mail
-- [Marchés mondiaux] Stocks Stumble as OpenAI Revenue Concerns Deepen AI Selloff Ahead of US Jobs Data - Tekedia
-- [Rachats et fusions] Will a Tesla Merger Eclipse SpaceX's Share Unlock? - MarketBeat
-- [Pays émergents] Prediction: $5,000 Invested in Nu Stock Will Be Worth This Much in 2030 - Nasdaq
-- [Pays émergents] KOSPI Plunges 5% As AI Investment Concerns Trigger Profit-Taking - BusinessToday Malaysia
-- [Pays émergents] NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News
-- [Crypto] SOL price on Dec 5, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Crypto] Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - FOREX.com
