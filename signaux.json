@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T21:30:35.073749+00:00",
+ "mis_a_jour": "2026-12-05T21:34:30.029094+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40421.75,
+   "prix": 40616.36,
    "devise": "EUR",
-   "jour_pct": -3.5,
-   "mois_pct": -43.57,
-   "volume": 1776.5968688,
-   "volume_relatif": 4.42,
+   "jour_pct": -3.03,
+   "mois_pct": -43.3,
+   "volume": 1778.89942097,
+   "volume_relatif": 4.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - WTOP News",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONEdpUDJtS1p2REJTQVc1amJLcTVJQ18tUFFMeEtRZkxqVWRqWU9TNWlYakJDeHNkbmJGRExwNHRNNkFWZmtveVlTRWEzTkNkTE9Ca0UxTkJGTXdsVXItZUdVQ0VSQ0tMMldac1ZZTktXTlhwaUtwT3NoXzAyV0hNdTZ4elFwemlTem1Iak9fS1A4aDA0RV94dGc4Vk5jOTNEc3RVZXh4RU9QWXpQaVk2R2w2eVpBWVUzUkRtVl90aGM2dlVNY1ZmY0NYTlo?oc=5",
+   "date": "Sat, 05 Dec 2026 21:26:43 GMT",
+   "vu_le": "2026-12-05T21:34:30.029094+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L'Europe démarre son rallye de Noël avant Wall Street - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdFRmUm51YTZuRVNwNkttUk4xRkF2T215MFdGM2Z0OFpobnF3MkNuN0ctb0Z6bC1vdmFtbjdDSWhENmE1NVFmaVhyWUU5MWtkYzlybU1hMU9yemk0c2tBV0dwVTBldDdGNHNBY3JFZFl4Q2Z4TVN4T1dCMmY2QjR6YW5lOC16bXZULWQ3UEp3Vzd5YWR6cm5JMVpZeHFPTVc3MEM4M1o0bWlPdHlIVkhtSUZjN3o?oc=5",
+   "date": "Fri, 04 Dec 2026 22:00:49 GMT",
+   "vu_le": "2026-12-05T21:34:30.029094+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Après la BCE, Christine Lagarde prend les rênes du Forum économique mondial - MoneyVox",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUVNqaWxDbzNQMWdtRHkyemI3d3NxbmdScWR4U2hXUVBoLV9Ob3NmX2s1UTNKYTgzODA5d3RUZ1FBclZCN0VjNEdkM0FRT2lpSUNlT3puTkhzUUh3eFhfLVNXd1lBRHItNlRqNl9mVV9pMXlSMUs5dnJfSWc2TGNMQlZQNXlQR1RoQ1RUUC1VYnI2RmM3X3g0RmZfVjYwT1JlTVM0ZzBYVmtBLXFkbmp0Ni1fT0gxbmV1Y1dzYVRNWm8?oc=5",
+   "date": "Fri, 04 Dec 2026 22:24:11 GMT",
+   "vu_le": "2026-12-05T21:34:30.029094+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Weekend Buzz: 5-6 December 2026 - www.citynewsservice.cn",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFJvelZpc252Y0dUY1FZbkh5SFQ2SEtna0NrZkV3b1pORDJZN1F2UVdrMEdaS1dwUUU2SkxFOGtHQXNOWS1RZ1VrX0dDNFNlSEt6a2RJY2otRk1FT2ZFeE1fSk1lMFJyaDNmcDNSWDBCXzJqVEVvNmE2NkVyWGUwVng5NE9ieVRFLVg0UkJIOGZ4WVN6NDhOb25RTmJDYXRHTEh1YUl0SGU?oc=5",
+   "date": "Sat, 05 Dec 2026 05:31:03 GMT",
+   "vu_le": "2026-12-05T21:34:30.029094+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Seattle Post-Intelligencer",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYk13ajNfVFVMbG9CZEM1TnVNLU5wdm9fVE1tLXNEanRDTURYeXZwWlhPZjBteGR5ZzdDdXhGSDVSczhLUUdlQ0hPT1dpOGgtdnRITTJkWWljQnZseE9sUEdlMEpMMWtDb3ZIZ1g1X2RfOTcwUnRhY21GMVk3bnpySENFOV8yN3JqWWN4czZuTlRzelp4eThOZENHaGRkU19zSE1HblpRbklGVHIyZ19tYzZTbEZwRHJHRWhZZVlDRVZxQzctRGZKMk9IZ2s3UllIdjI3TF9tNU12cnBwSGpNRGtBeDdzVGJJUGh4U3FNLVRJS0V6WTdVUU14WEZ5LTBhVGlWaF9VZHZqRlQ0c3fSAYcCQVVfeXFMTXYwWlZKUXprQkM1QzlaOWVRTEo2VEs3OUlYU3prM2VFRENWdGNNN2dEcmhZekFYUXFIRU9mem5ZRHplR0twSlJldlg2ZFdhaXgyaHRTUHIyVjAzV00yejJHR2p0aVdCUl9DQ1BDcDYwX04wN185UDZKb0dSQjJYSy13QVhVX2gwcXNCLV95Q2RCQV9ROUNlQ29CTTVFR3FKNGF3bzJDTzQ2b2NVZE5PeGZzVkg2LWZ3NzF5X0tldTIxc1RpNi0zYW5ENFVoVTVyU2F6ZndFSFRJalJiZXdWWUZBaDhpN3RQNGQ1RnNsSVN4T1gxeHFoZjhESGtkcDN4TjA1YnFWNDg?oc=5",
    "date": "Sat, 05 Dec 2026 06:58:48 GMT",
    "vu_le": "2026-12-05T11:10:35.084677+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 5, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUC1QRElsVEx0NnZ4bjVtNEtrN0dyV25lNTloUWNaVVl4RTdsaFhfYUY5MU95dHVjenMwZUs3X1ZaNm94UjhQd2ZaazZRWmJwaWdLaDZjbUZVVVhpZHdsdTBFd1ZET1JNOGdya0hEZl9hcU5Rdnk1SEx6NTk5Y2xqLXlxWEFsbzgxclA3WHJzUlIxdmFiNjUxZ292NHZDSk1XYUhRbVhmSmt2Qjk5ZVE?oc=5",
-   "date": "Sat, 05 Dec 2026 11:04:30 GMT",
-   "vu_le": "2026-12-05T11:10:35.084677+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN0Z2TlhCVjVFLVZuUXYxVHl0RjZGaHV0LXZMYkJJd1VEM3Vuam45UFNDbkZWYzlDNHg3RkVxSjJRcjVlcjlXZlRvaGx5ZXM4MGhRSzFvWDRFQmxwbUFRSjVObUpZZ2EzWm1xTHRFSlJEYWlBOElCeXhuQjMwTnpjMVFLdGpmaTIwS2twY0c5OVVWZnlqSGsyOWo0TDFGbktvWGhVbUVqZHBSUFVQZ21OcFhEem1YZ3RTS0ZwMl9KNlRCcXJpcHBxaVhoSkxodG1ibFlGVXdWeF9OVDVUMHRpU1IyVE9ZU3draUNr0gHwAUFVX3lxTFAyR2NveFJJVTFiUFI3aUhhRVdsMGF3SUlxU29maUdNZzBGcFV1TklxSDBfOGdaQ1B5d2JobU5hVWJWTVV6NWo5WUIxZnUxeUpPak5OOWZtcWY4bWNVTk15OU11TEdwWWQxZ0dCTFRLYmV2ZnRmN2p0QVZGQjBBZUh3Y2VXTGMzS0dCLVRYRFhHWmlhbk52Z0VUS1VkbkU0Z3pDWHcxSGpiTFRZMnBULURmWTZlbE5jVmRCQXYwdW15V1NIOVJnN1E3czdYYVB1S0Rpb0pBZGZZLXRlZEZfaUVQLUZTRVprUHZFck5ocHNGSA?oc=5",
-   "date": "Fri, 04 Dec 2026 14:56:19 GMT",
-   "vu_le": "2026-12-05T11:00:38.255652+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Blackstone private credit fund redemption requests dip in fourth quarter - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOellheFF1OTlCRVFNcUo4c21NTHNNSFpXRFBTclk4aHVVY1hPNlI4OG4tWE5tT2U5Z3ZESTBZdUtkTmJCWjYyZTVPdlAtblVkWXV2TGpJYkZhX0FWdlYyRm5DRXlPM25ZVy11NHR4cFctR2ktRFdPUWxRSWhtNU9lM3hULXJjSHd2OWNQZFFFRkJCSVI1ZU94UjZqZkVvYU5yVm4zNVFiWkhNUW1EMFA4NXRISjdtZFZOd2hvMFhuQlNUNUFBMENrUWhFNWd1OEptd0pyZElIVHN1NjBiM3ZFTEpXRdIB6AFBVV95cUxOcFppUFFBdlRkUVNqMldibkdPX2dfSG5lbXRmVl9EejBRUnBDUi1mV0xYSlZfaVpxWGNjZy00eU1CTGg4UFZGajAxbHItdlJMb29uR0lvUUh6b2VOMjRVVTFpRV92OHI1V2xDRkI3UWczN24zalZfU1huN2V2WXdHS3dvSGZfSzNwNnUtcGZSVmUyalQ2YWN5N2l0YkFLVWVuUkNUN0g2dDJxX2dvanhlb3NwQU11bUdYNjMwd01INWxfUXVfV3JFZGVpbHd0SlJGYWNDb1BCdExodzRRbzJPQS1SNldETHRN?oc=5",
-   "date": "Fri, 04 Dec 2026 15:59:42 GMT",
-   "vu_le": "2026-12-05T11:00:38.255652+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Riot Platforms, Inc. (RIOT) Up 38.3% Since Last Earnings Report: Can It Continue? - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclAwZlFkRHpBdnExUUlBWWlFRG1rdk00SUZMaU9pR2czcDRVb2I2aFVVaXR3QnhJQkV5bm1PQXhUZmczLWhtc0FjZFEzOE55a3VmbThmcXlLTUxnLU1JZ2x1T0FfNGpnVGZLTmNOdTFFcGlGR21zaUVWak52c1dvRg?oc=5",
-   "date": "Fri, 04 Dec 2026 15:30:12 GMT",
-   "vu_le": "2026-12-05T11:00:38.255652+00:00"
   }
  ],
  "erreurs": []
