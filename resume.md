@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39744.07 EUR, jour -5.12 %, mois -44.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39556.46 EUR, jour -5.56 %, mois -44.78 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,15 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Why is Anthropic stock sliding today? By Investing.com - Investing.com Nigeria
+- [Anthropic] Anthropic IPO Stock Tops First-Day High at Record $123.20 - Gotrade
+- [Bourse de Paris et Europe] CAC 40: La Bourse de Paris attendue en forte hausse, soutenue par Trump et la fusée SpaceX - ABC Bourse
+- [Bourse de Paris et Europe] SPIE Cours Action SPIE, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] Le rapport sur l'emploi ne devrait pas changer les plans de la Fed - Zonebourse
+- [Petites valeurs en croissance] Is Goldman Sachs Group (GS) Undervalued As Bond Issuance Rises And Shares Slide? - Simply Wall St
+- [Pays émergents] Watches of Switzerland & Chemring: Stock market week ahead – 7-11 Dec - Investors' Chronicle
+- [Crypto] XRP price at Dec 5, 2026 at 11am EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 5, 2026 at 11am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Market weekly wrap: NIFTY50, SENSEX rebound as banking stocks rally, NIFTY Smallcap 100 outperforms; check top movers - Upstox
 - [Bourse de Paris et Europe] EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama
 - [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
@@ -450,12 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] London market reaches record high as defensive stocks offset tech selloff - Traders Union
 - [Anthropic] How to Buy Anthropic Stock (ANT) - The Motley Fool
 - [Intelligence artificielle] Fact-Checking Trump’s Statements on A.I. - The New York Times
-- [Intelligence artificielle] Micron and Sandisk Can't Make AI Memory Chips Without This Equipment Company. Here's Why Its Stock Could Soar. - Nasdaq
-- [Petites valeurs en croissance] 3 Smallcap Stocks with Order Books Greater than the Market Cap - Equitymaster
-- [Petites valeurs en croissance] Is Alimentation Couche Tard (TSX:ATD) Still Undervalued As Cumberland Farms Talks Lift The Stock? - Simply Wall St
-- [Crypto] XRP price at Dec 5, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Résultats d'entreprises] Can DocuSign (DOCU) Justify Its Valuation Following Raised Guidance And IAM Growth? - Yahoo Finance
-- [Résultats d'entreprises] Netskope Sees Unusually Large Options Volume (NASDAQ:NTSK) - MarketBeat
-- [Défense, énergie, matières premières] Investors Ditched Bullish European Stocks Call and Got Burned - Bloomberg.com
-- [Bourse de Paris et Europe] Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse
-- [Bourse de Paris et Europe] GETLINK Co
+- [Intelligence artificielle] Micron and Sandisk Can't Make AI Memory Chips Without This E

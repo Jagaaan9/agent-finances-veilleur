@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T15:00:35.465870+00:00",
+ "mis_a_jour": "2026-12-05T15:10:35.172724+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39744.07,
+   "prix": 39556.46,
    "devise": "EUR",
-   "jour_pct": -5.12,
-   "mois_pct": -44.52,
-   "volume": 1453.18543403,
-   "volume_relatif": 3.61,
+   "jour_pct": -5.56,
+   "mois_pct": -44.78,
+   "volume": 1457.2829418,
+   "volume_relatif": 3.62,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,69 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Why is Anthropic stock sliding today? By Investing.com - Investing.com Nigeria",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ3lJR1RjU2RFM0VEQkZzTHc4NmQxd3hPQnQ2SjdNeWlmdUs3U2JhY1RDemltSTFPZ2g2NGhWekFQMV9jWlJWR2pKTnhZMVptanZBUERsTEN3RDRFbDJJbmVIM3ZCdVIxQ0FETFFhTWg1VXVPRDFyQnhUeWdPN0hPeDBGVlFVSnBKS1RacTQ5Sl9fRXozZmwwZUZiWF9yUQ?oc=5",
+   "date": "Fri, 04 Dec 2026 15:55:37 GMT",
+   "vu_le": "2026-12-05T15:10:35.172724+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic IPO Stock Tops First-Day High at Record $123.20 - Gotrade",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UdkU0Ul81Z1RyR2pxWi1COEYyZlVMdmhrU01TbEJNU0I4ekNremFmS3NxdkVrekdkTlhQZmhWaWxIS3huR3N4NnRIcUgwRjJpZjc3UHh3czhSMUhNX1lGQWVLT2hHVEFTUEpxRFBMRFJ3MFBXUlE?oc=5",
+   "date": "Fri, 04 Dec 2026 15:30:00 GMT",
+   "vu_le": "2026-12-05T15:10:35.172724+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40: La Bourse de Paris attendue en forte hausse, soutenue par Trump et la fusée SpaceX - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGlIRmJNa3kxUGJsbkNHemlPa25yeE8ydkphS2JHRTFSS3ZSOUtGSTRxdC1pMk9jUzdkOW03M2s2OTVCSzlrTWNEMTZDRXRNLTJqcjkwNTdvZmZUN2RaQmdMZkFFTXc4MlJzLVAtdkR5QjlIZ3V1R3hfeGtiQjc0aTJBR1Fha0lEbFhmQzZSdWczS1ZlNnlGNklqaE82eWhsRXE1VlhGdENWNWNLbUY3WWFraEFfTWN1b0tR?oc=5",
+   "date": "Sat, 05 Dec 2026 09:31:50 GMT",
+   "vu_le": "2026-12-05T15:10:35.172724+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
+   "date": "Sat, 05 Dec 2026 08:43:21 GMT",
+   "vu_le": "2026-12-05T15:10:35.172724+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le rapport sur l'emploi ne devrait pas changer les plans de la Fed - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTnFIUUVTQk1TN0JLNlJDTWdzd2dXdEd0SlYwWURhamhmd3hmaWFITnQyMElJSHV3cXFCczU5RjRYNk9mNmhVdTQxYlA3cGxmbU16eEFDVnExdDRjWWdXUVhDZ0phS3Z5d0QwNkZoUkR4c0hzTHVWS0JQZW1zeElQSWJmbW1KcHFKeXhJZzQzZll6Q2s3T0NKdndXTFBCVXFKQ3N5QXA0bUpUMncwc0NxOGpjSDlHamd4SjlBZlhYMFAwcWZiX0E?oc=5",
+   "date": "Fri, 04 Dec 2026 15:41:19 GMT",
+   "vu_le": "2026-12-05T15:10:35.172724+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Goldman Sachs Group (GS) Undervalued As Bond Issuance Rises And Shares Slide? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdlNxbUdxM3VQMTNscWlJQUJMWEM5WVRINUl2OUJwNmhPandwS1oyZXZNMmxvaGZqeXFIYTNxZl9TVWt6enJ6Rkc5S0x1QXVna1lWbmdsbGtIb1R0ZDBJUmo2UkpLcWs3dFdTbHd5RFdQU0x4T3BnaTkzMjBvLWJVYUhlMmlvYU9SWVJWcV90dlBsSDhha05yUWFoMF9LRmRDTHZyMVdxYnhrSnpZS0RvT2VSZ3Q3UEtoaWNzbl9DQkFEX01yM0tXdV9JbFJBMmVZVjRvRWxlRzh0dU44NlJUVTJB0gHnAUFVX3lxTE9nc0pFZEVrcHEyRHVDdndxXzdOVG1SRm1XbURGbU5QbEVBYmhTQVpaYnlzeDNlS2NnRklLRmQwUXc2Wlg2dnNzSG5tVGVlQzdMNkx0M0xsNjVYZUMyT2J1UlhTa2RZZng0ZHJCM1R2eFZTYzBqZzhHYjFVMkk2QnR1NldTcE5HWFFkWmJQZXdSb3U0dklqeHRKWkt0WHZ4RTRVWk41cFVhTVl1RHZLdEFRVUQzc0dnNWR1NTl0b1JxVUxTY0lMalNneFNMNGhfRndEam1QdEl4Q2Frck1KaU51NUpUd2loMA?oc=5",
+   "date": "Sat, 05 Dec 2026 12:11:44 GMT",
+   "vu_le": "2026-12-05T15:10:35.172724+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Watches of Switzerland & Chemring: Stock market week ahead – 7-11 Dec - Investors' Chronicle",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWncwN3h5SE5OMWtfbzhyeE1QYWtjY3J3eHJEUzFJT1hKaWFmUTdYcEd6UkFXaUx5QzM5YUZOSWZ3aXM0YjdGLS0wbVFBVm11eUhIRHZvdENuQm1Vb3hZYUFaWndUUVdvNUxZY3VTdzNHOG9ldTB0RkwxdzBUYXF5OGhRbWdoY2ZZ?oc=5",
+   "date": "Fri, 04 Dec 2026 15:45:48 GMT",
+   "vu_le": "2026-12-05T15:10:35.172724+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVloSDlGb09adFFWM0hEVi1hdlpfYUtIM09oNXNnelNmZEZiQmV2ZGVnYkc3clgzc1NQeFZfZnd4ckxMTlR3aHExRUZTZU5KMUVBOTJMZk5DOGxHVHRDV3NuSlVYR1pSR1NpQ2Y4M29mZm4zRDljWUR3TzJBaG4tWjRaeFVsanN4aFlTWXNuaFFqSmE0VUdTcnJfYm5xT1NFZ3g5NXdNdUloOHlzVlE?oc=5",
+   "date": "Sat, 05 Dec 2026 15:03:38 GMT",
+   "vu_le": "2026-12-05T15:10:35.172724+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 5, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2NzN3MzdENfRHd1OXNEVVJnZERHOVhMc2R0QS1XZW1uaFdYSHNzOGdlTkJRSjdac3VvVy1Ua3hTQzh3QzVpMUpMdnhFMXhBRTRVbFVyM0VOVGdXOEdwajhiYlllSlVRVmxBcUZROXNfM2lOZ3NLTnZqSWRoR0NmX1JvQzdlRTN3NTlqOEh0bWxFeTEwWkpPV25GWWR4ZFZkY2p6UGRXbzFJZkNUSUlV?oc=5",
+   "date": "Sat, 05 Dec 2026 15:03:36 GMT",
+   "vu_le": "2026-12-05T15:10:35.172724+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Market weekly wrap: NIFTY50, SENSEX rebound as banking stocks rally, NIFTY Smallcap 100 outperforms; check top movers - Upstox",
    "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOLXRLVmtfc3E5LXVqelpYUTl0ZXFsbk9DZzRjRTdNT3gtRTl0OTQwNUNjUy1HMzNSM2xBbVY4NFVzUjFndXE0UmE1dVZRa2lVV0xEZHduX1BxbFljcGR3eHFXWUtwcWRDSFBtandLemU3aURKSFViQUVnWk4xSm04ak9EWEZPaWFhbTJEN2lpYktVNzZxVU5ZUGNYNXI0RTQtakhZNTBNU2VmMEJFRk0tcVlHYVRLdVVKamFwLUlfUENmZjExX2Z2ZFlWSEVabzRQdWpmZXQ2b1ZOR2ZpN3RTd3Y5SzN4WUwyU2FsWkVxM0laRThReXpwQ2pNYkJZZnVUbzE4?oc=5",
@@ -6405,69 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2FmYk1HdGZmQ1Jsb3Q3NmNhWmdFSXJlelRWTGUxUEZHSTlySFR5a0NYNFp5NmlwdkpMemloMmFMelhIcG9BS283bzdfSnlMb2hMX0o3R1d1ZzVkQXAtRGwtcHhxaUZTOGxyMmFTUngyZGZnYzFHUGJnUUVjdloyM3lWUEFxWjkxS1RfNTJFN0pOVmRwQnp2Y20tVjJERFctVDQzVGlzdlRKYldL?oc=5",
    "date": "Fri, 04 Dec 2026 21:03:24 GMT",
    "vu_le": "2026-12-04T21:10:35.421100+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUklUREZVWUYzOXlNOHpDQl80b3EyLVg1Tlo5UlVaMEM5UGtsMzF6aTJ3cVdMVTRRd0xOZ0pYYmo1eDNtX1h4MTRMTTZkdUQ0ZzU4V2lWQThmUTUwYnVJTmdJOXVBT3JDYXZSczd4bzNIaGZqRzVRSjhNcGs2Q2NlVjlMVXR2S25iZ2tsV3kySUowYjBXdV9RUzN1WQ?oc=5",
-   "date": "Fri, 04 Dec 2026 20:45:02 GMT",
-   "vu_le": "2026-12-04T21:00:37.197837+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "DANONE Cours Action BN, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oMFc5d0lZMmZIRGlUcE12WENWbi1WQkpSZlZIWVlYR3VKc0hxQmpDWS1fanlJamFPcEhmcFpvRFJUZXdlUHYtYVBQV0JRckdx?oc=5",
-   "date": "Fri, 04 Dec 2026 20:01:12 GMT",
-   "vu_le": "2026-12-04T21:00:37.197837+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia partner VSTECS partly owned by Chinese state controlled company - The Jerusalem Post",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95VGxCQ0dCZGYyUmJWWU0yZFNsWFlZY3ZFaEt6R0JmWEhhOEZuUi1PeFlYUFUzVEpfUUF6SlZkRDE5eFM5RWJ3WWJEOXNabVNEeEJJQmJNc2ExX0RGM3BhXzdhUEppdlFsMlUzZg?oc=5",
-   "date": "Fri, 04 Dec 2026 20:56:03 GMT",
-   "vu_le": "2026-12-04T21:00:37.197837+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia’s Jensen Huang and America’s AI Chip Supply Chain - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1o5ODU4Wm9pU2NabkRhOTNGazQtNnhuNG14eXVJWlBRaG03dU91aVZxRFZxN2x0dmVhVDRQai1BdE9vei1mVmhXUjdmQTFOeGhTWkVHQ0l4TDNBS29DYXkyXzF3RUVSb0ExSHFXVzNGb0NKcXZwaWlyOWZ0SXJWeEJQUkhwaXhtYUkyRGpkMzg0V0JvaWY1VHpKdVNFLXpuSWdMai11ODl0OU5jLXJ3Ui1waw?oc=5",
-   "date": "Fri, 04 Dec 2026 20:36:40 GMT",
-   "vu_le": "2026-12-04T21:00:37.197837+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes - Decrypt",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2I1YTNmNFZWMmRSS3NuLWZhV2ozdWJYaHh2XzdzWUlkMDhzc2pJMGlsczV5NnFMV2U0enJESzRSR1dFc081Vlc3RWlWdlRDZHJSZkhXU1N0UkJITGtIMTl0V3dseVduMzVVanYtX1pGa21iN0F3ejhaYWh0NWJMeGZOV0NHTEdfYmZpTA?oc=5",
-   "date": "Fri, 04 Dec 2026 20:06:06 GMT",
-   "vu_le": "2026-12-04T21:00:37.197837+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Believe Talos Energy (TALO) Could Rally 40.05%: Here's is How to Trade - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWmpIdGVfQ2hRajJoVnB6MTBsTld4UGRpT25OZ2x2eEZaZFMyaEoyaWpwazBoRDJ0VlNNSlAyamVyc1BQOGp1MS1VX0dkZWpCVzBHYVJJZUJoT2FSTmMtUXRXZTBid2czSG11TkVHV21WNy02aFdlbkZheWU1ZnVDWUlseDJfZXQ4U3hoVU5MVTRVaUxLbUFkSTFHMmtXTGh1cVAwNjByVHQ5cXdZMWNhVg?oc=5",
-   "date": "Fri, 04 Dec 2026 13:55:00 GMT",
-   "vu_le": "2026-12-04T20:50:34.771098+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPampBZURiYTFYQ1VrWDVxZTJOZS1HMnlIRWxTeEJ5aDNzcGUtZ3ZOblN5b2d0bGZ4MDhsS1A1ejlBcGRLMmQtMkZFUV94dFFPLUh0cHFlMzFtaE5UYXc3U21mTEVJRm9yMzhTNnZzclRIVFJyTXRJQV9ZdURTQkVReUwxbUlNdnhCY2hKYzBxU1h2ZmVYMXdCVkY1MnYxdFVMY2xfYTh4NjloNHJPSk55RUNXNE1yMkE?oc=5",
-   "date": "Fri, 04 Dec 2026 18:33:28 GMT",
-   "vu_le": "2026-12-04T20:50:34.771098+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGJYM2l1RWZlSEJnM3lkcGljcW5odE42UU55LVBGZ09ld3pyNWVyNlh0bTFWaVBiS2tsYlhQTkxKU0ZwSXBvVGdMa2lWZnNmWU1Ka1lkbDdrSmkyU2ZVemhxeVdfYWhKdG5tYUZSa2stUG1GQ1Y0bHM4Wm5pVWNKaG5jZEhHZGp5VndFbFEyZ3AxRk5EMnhfSVF4emFRd3Rq?oc=5",
-   "date": "Fri, 04 Dec 2026 20:40:02 GMT",
-   "vu_le": "2026-12-04T20:50:34.771098+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Avidity Biosciences (RNA) CMO options cashed out in $72 Novartis buyout - Stock Titan",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEtJNkJQRi1zWlJGUE9IODc0Mm5FdkRaemluN2hCY1dJZ1VQbk4wa2dMUzRaR3JWSXhqMWM3UXVNMXJoUWFjT2c1cW5QTjF1bURsUUZ5d2RlVzF6VEg2STlMaFpPVk1HNHFnNXA1b0NLM0dkemswTTNuanpmWkV6bHZwZHdrMEhGZmZLSnlVUk1JVFVQcU85YkhtRVBsTkdaWE9MZEVLZzFRQnRTeEZ0aXZsMHZiNWR5?oc=5",
-   "date": "Fri, 04 Dec 2026 15:02:21 GMT",
-   "vu_le": "2026-12-04T20:50:34.771098+00:00"
   }
  ],
  "erreurs": []
