@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T20:30:35.166108+00:00",
+ "mis_a_jour": "2026-12-05T20:40:35.249760+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40052.42,
+   "prix": 40121.3,
    "devise": "EUR",
-   "jour_pct": -4.38,
-   "mois_pct": -44.09,
-   "volume": 1747.44637163,
-   "volume_relatif": 4.35,
+   "jour_pct": -4.22,
+   "mois_pct": -43.99,
+   "volume": 1751.29566464,
+   "volume_relatif": 4.36,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbjNRNzA4cVZNNU1XNkE4ai1wcEdQQ1ZrbVhKcWkxV0I5S2Q1U2lJZlJfWG5HZ1FZQkdhUGhMOUdmVU9hUlV2NnIzeXoyN1BiZmh2OVFhNlVzZnlJSXNjZkp3SUNDUG5Ral9LSkkwaDBsWGR1UUN3bF8ybURRUWVzWkphRVBqRmVON3ZuM1dWdFBGV3g5Tncxd3FES25XSlA0TkZPbWdLTEFzdXlrUUZCMXZLQWQ?oc=5",
+   "date": "Sat, 05 Dec 2026 19:24:17 GMT",
+   "vu_le": "2026-12-05T20:40:35.249760+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU05oeE5CZ2JKaFRlSlA0aldzU0RDS2lVSDRZVFRvSzlVQmRFVFYtZTN6MnIyVG5sV3JzM0VabXNoU1ZXbW0tdWpMYm9ucUViNGFlYkhvUlZBUWxpZ1ZTTkRRX05kX3pHbUFZeV9MLXJURXowLXdEWW1DeVA5Y29KRi1GeGtuR2tIUHNZT1h1X0MyQ1Q5WDhkSV85S2xJRGpuckY3MTZDN0E2SDV0R2NyU0t6TUVDYUhHbzNza1ZUejB5QVAtUEg2V0tXWnllanZEdVhFaW9mNlZWZXQ2M0tZeGxiOVhyUTh3NFkyTUFoaS03WmVuUURQTTZIV1ZrcUHSAYQCQVVfeXFMTS1YXzFmd21HRF9NaGFJdzJFdzQ2YTNFMmt2clZMRWFlSUFRd1djaUw3UXFFMjMxYTQ2b3NoOWgxTmF3eVV6RFNfNmEtMGp6LVFBZ1lkdVJtUU1Xd0pxMTEwRjI3Vy1HZW5BQ0NEeXNHdkpUcFFReWVEQlpoYU9nbzkwd2hxS2dYNFdjcDFsaUsxRDE1Ujd2ZWxrQWR6MnBUeUROVktjX1RfTC1fSUNwZ3NoSXlUdTQ1cVNFQjZENVc5WDVqUjlZeUd1b0V5enhoamljQWR1eVdJLUFGVjItcHZqbTlmdlBRV2s0SVc5SFdyRFZtc09temxFemQ0WGk4eUIzbkQ?oc=5",
+   "date": "Sat, 05 Dec 2026 19:04:32 GMT",
+   "vu_le": "2026-12-05T20:40:35.249760+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Face aux entreprises méfiantes, le cloud d'Amazon promet des agents d'IA sûrs et bon marché... - Fortuneo",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWXd3UTVrb1pBbnN1RXJTQmZiTFNiaHNzR0ZMRU9sN3BMRTViQVNBQW1TemV2V2hYY2VJRW1WaGRBOXNZZVRHWlNfLXRIVHNqUndwLVdkTkxiY1kxRGxtNjRPOHprUXJ3clRYNy12dWZMcnFwZ0xqRkNJeThKYi1fSXNfVmp5dmNqUU14cWNSUUZaU3lHS2NjOU1XWXFNUFNkNEdyQVE1ZXpmcWlDUm14Y2ptRUNTQzI5YzZaWnl6QTVWSGNRWlJNVTlFbm1uQ2F5UjRRWUdHd9IB1wFBVV95cUxOWXd3UTVrb1pBbnN1RXJTQmZiTFNiaHNzR0ZMRU9sN3BMRTViQVNBQW1TemV2V2hYY2VJRW1WaGRBOXNZZVRHWlNfLXRIVHNqUndwLVdkTkxiY1kxRGxtNjRPOHprUXJ3clRYNy12dWZMcnFwZ0xqRkNJeThKYi1fSXNfVmp5dmNqUU14cWNSUUZaU3lHS2NjOU1XWXFNUFNkNEdyQVE1ZXpmcWlDUm14Y2ptRUNTQzI5YzZaWnl6QTVWSGNRWlJNVTlFbm1uQ2F5UjRRWUdHdw?oc=5",
+   "date": "Fri, 04 Dec 2026 20:50:00 GMT",
+   "vu_le": "2026-12-05T20:40:35.249760+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "SpaceX and Anthropic Were the 2 Biggest IPOs This Year. Here’s the One I’d Buy Today - Yahoo Finance",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2NBR0M3REUzeGxSSXRCZnpZSzZaS2xOejdud1pveTVKT3JISTFKdFBJWmp5b0hTemNBbHdCSmFyVjlDZmpFNGk3OUlJWEF4dndhQ3JjMzdvMFNUZnNFd0NYZHlJYXdGRlVLdC0zZ1c0M1RqQ0ZNcGRiNmVUcjVrNHJWV3k2a211TGJLcUo3T0dtdXlVTU9ueFkzQzJrQ004eVJQNUNEcDliU2hfb1E?oc=5",
    "date": "Sat, 05 Dec 2026 07:25:00 GMT",
    "vu_le": "2026-12-05T09:20:36.400577+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Palo Alto Networks Stock Surges 14% to Record High: Why Wall Street Is Betting on a Quantum Security Boom - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0FCaWlTczdJamNqQWpNZmNxcTViZDlwQjBRRkxreDcyTjNGWVNZdU44MFdrZklmRXRObERLMFZZMmMzbkVmSUlfTmxIaFEzeC1LYVNBdnRvaGtNVXpBSUR5Z0tyUWN6QXlDVUV5Qy1INTZWLW50c21jc0FvamxOaGtyQjhBeFpMUkFwZ21wdEZGcnZKeVBfQXpqS01ManlpbFdpbGNwd3lOUUVmek4zc0N4UlUxY0tISExhVENfeUw2R2ZobXZuaHlMQ3NnamlvWW0xcFh0aDY?oc=5",
-   "date": "Fri, 04 Dec 2026 12:30:06 GMT",
-   "vu_le": "2026-12-05T09:10:35.754125+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "How China gets the Nvidia chips it needs to develop AI - AFP.com",
-   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XZmdVaktwNFhQT05GNTgzWXE0cVZkbDJxTllGck5FSGZTcFFtZnRyZDRsOFBxWm9IT1FZY0FVQkZCN1pkUW9zUlc1RQ?oc=5",
-   "date": "Fri, 04 Dec 2026 23:22:40 GMT",
-   "vu_le": "2026-12-05T09:10:35.754125+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Aegis Critical Energy Defence Corp. (QESS.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fNy01OXZhT2FteHhLWWlCaG44YU9NWXlYcl8zZ3hNXzNJampIYnNBWkhZWDR0OTRuMUdTcnkzQzdxcFl2Z1NFcS1odGdKSGo0Q1pmRzl3?oc=5",
-   "date": "Fri, 04 Dec 2026 09:12:54 GMT",
-   "vu_le": "2026-12-05T09:10:35.754125+00:00"
   }
  ],
  "erreurs": []
