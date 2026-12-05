@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T19:50:36.213938+00:00",
+ "mis_a_jour": "2026-12-05T20:00:35.144627+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39730.65,
+   "prix": 40016.09,
    "devise": "EUR",
-   "jour_pct": -5.15,
-   "mois_pct": -44.54,
-   "volume": 1734.54964016,
-   "volume_relatif": 4.31,
+   "jour_pct": -4.47,
+   "mois_pct": -44.14,
+   "volume": 1737.37820344,
+   "volume_relatif": 4.32,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYTZJMUVoZ0JXN0xTLXpHMFZ1dGVLNWdNY2lzcUdDYVJMcE9TeUdYNG9hSTNoQmxNYi1UZmYwU2pQTTdJSVFDV20xZk5mdkhvVUFFQ2o1bXU5WE05RFI5SVVLSzlOVXVhWDJOc1h0ZU5vRHRPQTdXOEJfTXRoNEtqTlNrQTduVzdvTzFVckpzX1Bvem92U2VWdkRfQzJNV3I2Vk5VU3FGYTJHdUw2M3R6b00teUdmNWUxVHEteg?oc=5",
+   "date": "Fri, 04 Dec 2026 21:34:50 GMT",
+   "vu_le": "2026-12-05T20:00:35.144627+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Vietnam bets on Hong Kong dealmakers, Chinese engineers to power its tech leap - Startupbusiness.it",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOWtwWWFlaHE5MktmTjg3NWRYY3NXWHpScFlUTnVpY2FGeHFuWTBjeUVMa2ZvWE9zNzQ2ZzNTLVNWSUI4TlV6dHctQ2FWdFE3b1FXMDRJeFF0Um9yMC1FSEVqSGJzVE5OLVVZVnFCWFF1SXNVVnZNYXU3ZXVBeWxjMXY1RG9QSVBvaWRDd05lSDV4SEM0ZVMzb0NSdDVCYUR4b3VDUW0xNm8wYWFYQ2NWbG1vQ1hOUzRKUDJz?oc=5",
+   "date": "Sat, 05 Dec 2026 19:22:51 GMT",
+   "vu_le": "2026-12-05T20:00:35.144627+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "The 1-Minute Market Report December 5, 2026 (NYSEARCA:VOO) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOclYzdTlvYVliQm4yYWxpenlHZmhndXZ5M1FLSVY5NjA2bTFZLWR2eWdvcmI4TWFGWlQ4N3lRa09XNzdtWTBKamNzMHRmVnBrdm8wSUlfdUR0SVlBWXVtOG5IeE1KLVFzTnFUTTJUNnlqaGx6OXlkTlRXc3Zjcmc0UE1OcEd4MnNoMWpz?oc=5",
+   "date": "Sat, 05 Dec 2026 12:57:26 GMT",
+   "vu_le": "2026-12-05T20:00:35.144627+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWxEcnUydmxQa0V3Uzl0MkZXT1dxNXJGQUItNnlnS1RXTGhaaS1KNVNnM09UV05mUy1wNEFoVGxfRF9LVGM0aFBiQ1RwUzBJeEhGY09Gb29QNGMwUDNCYW5UdDBwLW1OOTNtTDg2M2VmazJoUWZMNnB3akJtTC1SNHFmYkJKWVJUMEJpRzBqTE9ZajA3dEZ0Qw?oc=5",
+   "date": "Sat, 05 Dec 2026 17:35:18 GMT",
+   "vu_le": "2026-12-05T20:00:35.144627+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Draganfly Inc (3U8.HA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yYWlsRkRJT2I2VDZORWVFbTJzSzNoMFNVNjh5MzMtX1NNZ3FhQUJaYXNJUTFVVS1IbHlpSDd6V1ZsRzQyVGFySEpSMm5fUGlibktCNQ?oc=5",
+   "date": "Fri, 04 Dec 2026 22:02:26 GMT",
+   "vu_le": "2026-12-05T20:00:35.144627+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Nikkei 225 : Composition, Horaires et Comment Investir en 2027 - EduBourse",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFRBTDFkTlBKeWlJUDlnSDdycmczUVhlZ3otYktuVkZSTGd0OEJKMkwzaDNzVER6SUdIRThLT28wWXdUaFNlWFRkOEsxcUZMYTZ0bjRwYS1XZ09oTEd0SFNOdWJTOURPUmIzbHkxLWtyQmZNN2wteGFHR2xkUWhhWWFMeEhwVHVQMnlTa1pKNC1wVXc?oc=5",
    "date": "Sat, 05 Dec 2026 06:51:06 GMT",
    "vu_le": "2026-12-05T08:30:35.478421+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Elon Musk agrees Bitcoin can recover from crash - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUm95MXd5NEI1c3lidUxCc3gyZVhpRUJ5RHVXYzhVNGlVUkhTcDh1dkRkUmNHVDFZZEg5ZFpOQVVLa2kxNGJCWDFNSHNYUWZlTW54U2JMUUlMWEw0TnUwV0pjRnZVbDB2MEMtTG9YMEphcDBMU2VxZlF3bkI5MXhaem9MSVlGMENLX0tYZTAwZ01mZjBMcWhRN2lxajZyQQ?oc=5",
-   "date": "Sat, 05 Dec 2026 06:28:00 GMT",
-   "vu_le": "2026-12-05T08:30:35.478421+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin market cap slips under $1T as price plunges to $45,000 - Türkiye Today",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYm1xMHM1WTN6SmEtRktCM1pMZ1VaSHVQQnMyN21mdlhMdVdxUGtKc0hySVk2b2I0ZUtXS2Z4TXEteFJ0UlVMZUJraXBGcFQ2Uk1ZbXlnV0VtX2pMTDVJRnlzTDhmbWFOWFl4U3ZkUHJVZ0RwZFNBSWhFcVByOFpVTUVMNmVlME1UNVF0ZE16emhfQ3RCdXB1TVBpZkhwRm8yUUJpVWVuWFY?oc=5",
-   "date": "Sat, 05 Dec 2026 05:51:31 GMT",
-   "vu_le": "2026-12-05T08:20:38.917123+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Elite Space Stocks To Own In December 2026 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHZxMmduQzlYcHliZXJWWkstdVZ6YUQySWtZMy1QZ3dYcWlRLVIyX083Q2hValZieDdrZTlKajVkWEkwSnpyeDk4QnN1N1gzWW1mVGJXbUZtUkRpQnozNVhaMmVSbTRXU0JGOEdDWGJTUDd0Sl9FM1lPc2hMSDlFLXZlSkZwaFVWSUM4VDQtYVdrSlM4cjh5UFRJc1Q?oc=5",
-   "date": "Sat, 05 Dec 2026 07:15:00 GMT",
-   "vu_le": "2026-12-05T08:10:34.813873+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmsxRkY5TUYyS2NzNWZ0dWVfX1EwcnpFbEdFOXBKeElJb1hQQ2NtY3hnQjlPSUVFU1N6ZjkwRl9uZ09NemppVVhFOEJ3ZFkyRS1YTDVIMEU4VlMyRDZkRThFeWIxX0FPYWRhSjJkVWpiTXZnTVU3d0VJN0F3Uk91c3VzVTdUcmxqeTdNS0ZmT09OU3BEWmdISE8wT0l0dFVaSDVtd3lUZl92eXpL?oc=5",
-   "date": "Sat, 05 Dec 2026 08:05:43 GMT",
-   "vu_le": "2026-12-05T08:10:34.813873+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Yahoo",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0plQmZjQ2o1b0hzNWJwX2dsZlhjeUNlSS12Z01LSmp2TGxOak5sUmxBY19ZSHM1eEtHczlPZGRZQUtLbG9JZUkxODR4Wk15ck9YWEt2M21veGt2M3J4Wms4UmI1amVfWnlmZXFNRFJ1TFZ5RGRLZnA3MDg0dXVhcGZ1UkozdUg2U1JzaERhck4wTnM?oc=5",
-   "date": "Sat, 05 Dec 2026 01:21:00 GMT",
-   "vu_le": "2026-12-05T08:00:37.214547+00:00"
   }
  ],
  "erreurs": []
