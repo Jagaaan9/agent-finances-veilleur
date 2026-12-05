@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T14:50:42.658140+00:00",
+ "mis_a_jour": "2026-12-05T15:00:35.465870+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39931.27,
+   "prix": 39744.07,
    "devise": "EUR",
-   "jour_pct": -4.67,
-   "mois_pct": -44.26,
-   "volume": 1439.84486664,
-   "volume_relatif": 3.58,
+   "jour_pct": -5.12,
+   "mois_pct": -44.52,
+   "volume": 1453.18543403,
+   "volume_relatif": 3.61,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Market weekly wrap: NIFTY50, SENSEX rebound as banking stocks rally, NIFTY Smallcap 100 outperforms; check top movers - Upstox",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOLXRLVmtfc3E5LXVqelpYUTl0ZXFsbk9DZzRjRTdNT3gtRTl0OTQwNUNjUy1HMzNSM2xBbVY4NFVzUjFndXE0UmE1dVZRa2lVV0xEZHduX1BxbFljcGR3eHFXWUtwcWRDSFBtandLemU3aURKSFViQUVnWk4xSm04ak9EWEZPaWFhbTJEN2lpYktVNzZxVU5ZUGNYNXI0RTQtakhZNTBNU2VmMEJFRk0tcVlHYVRLdVVKamFwLUlfUENmZjExX2Z2ZFlWSEVabzRQdWpmZXQ2b1ZOR2ZpN3RTd3Y5SzN4WUwyU2FsWkVxM0laRThReXpwQ2pNYkJZZnVUbzE4?oc=5",
+   "date": "Sat, 05 Dec 2026 05:31:40 GMT",
+   "vu_le": "2026-12-05T15:00:35.465870+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01QXBrSTFmMWRDV3pZTWNNeVhndE5ReFFsS0lYUGN1ak5saEIyRk1YYm9fdWppTy03UW9ROF9MdlIwU3paSzdxaFplblN3ZnRN?oc=5",
+   "date": "Sat, 05 Dec 2026 06:43:12 GMT",
+   "vu_le": "2026-12-05T15:00:35.465870+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
+   "date": "Sat, 05 Dec 2026 10:52:39 GMT",
+   "vu_le": "2026-12-05T15:00:35.465870+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Grand Theft Auto VI’s lessons for Chinese gaming giants NetEase, Tencent - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQjZXeXNEZm03YmVzR0trc0wwMERVSVlreDVPZUp4VTVoS3ZfNUR4M2tnNGxpcHVwMnRIRE1XWUN6R25MV1l3LUFXOF9QMFhvRUxENEVTNXNGeGpUVzJVTENZd0J6QWY4TEVReFF6dnoxTkQxYnI2V1gzQjJocWRMYU1yWk9yOFdQalVTX3g2aUNsbFZZOUVfazdaUWZIX0RzeEVPTkJLSEROWkM2bFZzejZvSkFnQm8wOU1FWNIBvAFBVV95cUxNQjZXeXNEZm03YmVzR0trc0wwMERVSVlreDVPZUp4VTVoS3ZfNUR4M2tnNGxpcHVwMnRIRE1XWUN6R25MV1l3LUFXOF9QMFhvRUxENEVTNXNGeGpUVzJVTENZd0J6QWY4TEVReFF6dnoxTkQxYnI2V1gzQjJocWRMYU1yWk9yOFdQalVTX3g2aUNsbFZZOUVfazdaUWZIX0RzeEVPTkJLSEROWkM2bFZzejZvSkFnQm8wOU1FWA?oc=5",
+   "date": "Sat, 05 Dec 2026 02:10:34 GMT",
+   "vu_le": "2026-12-05T15:00:35.465870+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Margot Robbie’s Barbie 2 Gets Official Status Update From Studio Boss Following WB Merger - ScreenRant",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMkFrSUVaWlNaVVJnRnJqMWtINjF3RU9FOU9sNHNkSUttS3ZfdGJ5TnNlSlZOSU9EVkJnSWE0MU1hWGJ1emp4SmlPZTBPN3gxb2ZENGREVG9RYlJJRFZxcWs5eHpfcEhPU1ZrcUtKSmtBY2kyVDNFRjZyMTlPclVqRjNRczdGamc4YWJIXzdtcHhfem5YNDFteHJzSVI?oc=5",
+   "date": "Sat, 05 Dec 2026 14:45:18 GMT",
+   "vu_le": "2026-12-05T15:00:35.465870+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Responsible Energy (TSXV:REH) Technology Results Presented by Tetra Tech at a Defense Innovation Workshop - Kalkine Media",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOekVCTG9kZ0VMUkRLYkxTenB6Z3p3WEIzQXJiQXROOVRCeVByYklwXzJqUFFBMWpPTDdscjYySUV2dlBQaVhhajhaM2c3X0EwUVRPQ2lmUk00cWt6TXU1bXprLTBZemFMQ1A5SUpKRVB0eWVhNmY5TlhwQVF3cDlSbk04TU9ZVjVsOWRJNHVqSlJka1J5N2Q4eXRRMkpQcWE1V1NzSjBLaHNidHg2eEVicHZ2MDI4bHRVTkkzR21iVUxQa042MFY0djY3MTRfejlPdGI4d2lvNWI1bXh2?oc=5",
+   "date": "Fri, 04 Dec 2026 18:49:00 GMT",
+   "vu_le": "2026-12-05T15:00:35.465870+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Des pirates informatiques liés à la Chine auraient utilisé l'IA pour s'introduire dans des agences américaines - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPY3hJdGVka1doa1BMZUhwRlZZZkMxcm9TMHNNUk5kQlpOYl93YUJGZVBmSkdSNUxJODJDeS01RE9JamljOTNpOFBDaW1zQTB6bm1qX3R3UTR5YmNRME5aT0Vic2d6Yl9vY09YVEhFeEEzS3YtLXR4QUNtcU1mY1lYamlPQkJBLUp0QmdVdHVFWV9iS1B4WUNPdGRzMEtnWjJuREpaTzA1cnhjZ2hVSDZldVVKOFdwRFRVZTlIamU1OXVVZUI0VHVjLXl6NHhtQWRLT0FYT3p6azd2X1VsMEdsT2ZnbDNoOEE5aGVuUFJ2NUhXcjJqT1c4UEwtX2FEMkZuaENDMmZGU0lickJGSjZnYjJHWkFpU21obUFzZy1fd2xzLTU0UGVGZU5weTVpUDFSSzFGQWRuc9IBvAJBVV95cUxPM252dlhNT01LMC1rVkRJWHJheEQtN2IwVXp6T2NSemRWSGNBNkh1LWt3ajU5UHo5WjFDNG9uaDA0Z0JRbUxobFdqcHczb1BLb2hCT01jN2VnQzN6TlFQMmxMR01naXNweDdWZGVGY1VuQ1ptRy1xWUtLdkN2SElDS01OdWJkbFpXdko1ZHJsclZESzRzTzRILXhfVHNka19qQWRZQTN3cW56YnUyYnZXQ1RwUlVWbXNFLTVFZHVHUTVtbk5QN3EwYWJ2TzhhUWZHcDIxdVNhbDl2LUpDcWhDVjJRS3h3UWR3LXFsR3R3YVR3X2VncEdGanF0TG1MY0g5anM5Slkxc1RNZVh1ODZYbDdRSlB6V1MyLVZHQ0RjV3lfWW1famF1cWJBTXFQWk9Vb3dUWHBXRl9VcktG?oc=5",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEtJNkJQRi1zWlJGUE9IODc0Mm5FdkRaemluN2hCY1dJZ1VQbk4wa2dMUzRaR3JWSXhqMWM3UXVNMXJoUWFjT2c1cW5QTjF1bURsUUZ5d2RlVzF6VEg2STlMaFpPVk1HNHFnNXA1b0NLM0dkemswTTNuanpmWkV6bHZwZHdrMEhGZmZLSnlVUk1JVFVQcU85YkhtRVBsTkdaWE9MZEVLZzFRQnRTeEZ0aXZsMHZiNWR5?oc=5",
    "date": "Fri, 04 Dec 2026 15:02:21 GMT",
    "vu_le": "2026-12-04T20:50:34.771098+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeW12dS1XLUlreFFSbTNucmxUaUNJUjJMR3lXLUpFTER0cTYzWHNGUkVQNkUtSGpjWTBmYkdJODRaVXd0dDZmT21VNTNpbElQcHZZb2FtTUZoSlJFQ3lXRWZOOUZjZ1VYdWdXUmViVkJ0VWg3a29KXzlyYUE5QmJnV2FmQXlEQ0FPaXNzR3dpOUJGRHgxWUcxbVRNLWJwdFRHQ192Q1BSYU94d0M0NlNr?oc=5",
-   "date": "Fri, 04 Dec 2026 20:25:02 GMT",
-   "vu_le": "2026-12-04T20:40:36.086971+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les systèmes d'Anthropic et d'OpenAI seraient vulnérables aux pirates informatiques de l'État chinois, selon l - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWVJUUkRpY2dVMlFEMUlrNmM5ODBWUGpPeW9XbDJoTFhLeGtCT0Q0YWJIa1lfQ3pmTk9xTDJOczkzSU1lX0dXRzBrTTJkeG5oTE41TnEzQ1RSNjlGcDFSWlNVbG9LYTNxa3F5eUxtcERvakNXSjBVNkFVTkVEQTlyUzVsSnV2UVYyQzZQTWYtbjhmcFR0aW9naUhhVnNjZEtTOVVJdS1tZFRZUzdDalhVaFEzSElhWnhKR0xzWk1jMEFqMlIzZ2pQelhoWEtrOVgxdmExZkxoRVdnUllBMjNQT1RGemR3c2lZQzczR25lYXVJNnAzSVhSOGlkNW5ETkM0Wkk0Z2YwTUVuSkx3MVc4SmF6djRZRC12R3NfYlBaWG1lMVZ1Y09obDhTNnfSAbICQVVfeXFMT1dDSlU5Rmo4N1N2RlFRUGpJWWtwQ0J1SGdmcW54VWpVa3JGU3RSTmxXSEM3UzQyeFB1MG1oNm01aGZwY2FKWlJYMTFfNnVQT2o5d0xsaXZ3T2JFaHBxSXY1MkRWZTZ6NzFqTkJaR21DZTVhazRHcDFldHVvdjU0UG5VWFUtUm81STR0M0VfbkNCeFRhb1BfZzNIWGloQzBpYkE3RkEtUXlkcmNpWmloV0xhYkZMNkhWVGtfRDlRWTBOemIzbWVxdFlwNnJyTDFtMW9wNUFxbkxOeUd4NS00dko3Y0xIX2RfZzVvTGNMM0dmWFRyYWxRVkM2dWp3ZEJ3UHcwTHRiTWlNcjlPUXpXc09jcXZYTlQxZjZQRTdZa0JvajRjaU15RHh6YzRjWlBiMlZn?oc=5",
-   "date": "Fri, 04 Dec 2026 20:34:50 GMT",
-   "vu_le": "2026-12-04T20:40:36.086971+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Hassett ne voit pas de pression sur la Fed pour relever ses taux - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMWhnVmN6Q1RWRXQzUlV3aXlWOGhqM3B2QjJwWlFGYjVHdFJNUy1laE5aQTcyRXRUZ20xVzVTZzIwYTFWQURZQ19XNFMzX1hhdjUyOUJoNjU0WTE5azdCWHBFcHg4YjY2RlFYeTJfY1NfZHdhUXhhMDU3M1NXSE1wS1dSU1BvcXF3ZlFUbFNNV21YWVkzM2UzNm0yOXNBOEx0WTZnMWUyYjZ6Y0gtVlNFb1JEV25sTXRsc0QtNURsWW8tT3c?oc=5",
-   "date": "Fri, 04 Dec 2026 16:57:55 GMT",
-   "vu_le": "2026-12-04T20:40:36.086971+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shenzhen-Hong Kong Stock Connect Marks 10 Years With 111-Fold Surge in Trading, Eligible Stocks Expand to 2,566 - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FekV0Z0dHdmI3b1VfZXBLZTNPc2xtUEFIOUpYb2J5TWZCWjd6OG5Ib2RtMnIteVhsWFMxNE42c2ZmSEZweEduYVpSZmJCLWdzZTdZNERPektkRlA5RXFJTVlFWm0tZTNtaWRTWFFHTE9PSHFDZVE?oc=5",
-   "date": "Fri, 04 Dec 2026 12:25:00 GMT",
-   "vu_le": "2026-12-04T20:40:36.086971+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Prediction: 2 Chip Stocks Poised for a Massive Rally in 2027 - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR2RUdUJTbDIxX0F0dVhiNUtGa2NoUFVYMGxONXpYTnBBd1dFRXNLTGs4MldESi1MdE4xcGZSN3piZ2pBYUxHNnJMTmF1SVNFdGxxZU5abnNsUFlncFZHQXpRSkt6SERLWkJuZU96UldYWlpuUkpnd3k2U1FGSG44eHlVYXc1QTBoa1E?oc=5",
-   "date": "Fri, 04 Dec 2026 17:09:00 GMT",
-   "vu_le": "2026-12-04T20:40:36.086971+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPeFVpOVQ2MG5PMUlnVFRDNFNRd00yUEhMNkdEZms3X1JXNUlNeVhWRVJsa19NZ1FxMHpSLVEzWmZtWDhxZHZobGFSTVdINWs2dkFGWTVsakxxMHlPQy1BSWhIZG5nOENaVkdQV0h1VHdEMXFIcWlGU0FQekFQUXMtbkNPVWNOS1h2ckt4aDhEaWN2RjFUSVV4YklaU042cXhiV0VmNF9SYUpKX2NLcXFndmktQk5yOEhOMkYzaGVOT1JLNXZlb05CWFZVRGkwMlBqSE1pc2NBazdUOVNRVHR4eG1rZDFXOHlnNnFXUk4xZEZ6c1lfRkRVcEYxSGFwVUE2dkY0QzZNRFVtSWJ6dG80b1p4di04R3h0dXAtLTFuWVFKYjdQTWc?oc=5",
-   "date": "Fri, 04 Dec 2026 13:05:39 GMT",
-   "vu_le": "2026-12-04T20:40:36.086971+00:00"
   }
  ],
  "erreurs": []
