@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T21:10:35.046132+00:00",
+ "mis_a_jour": "2026-12-05T21:20:39.247054+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40136.78,
+   "prix": 40278.59,
    "devise": "EUR",
-   "jour_pct": -4.18,
-   "mois_pct": -43.97,
-   "volume": 1768.79891817,
-   "volume_relatif": 4.4,
+   "jour_pct": -3.84,
+   "mois_pct": -43.77,
+   "volume": 1773.25875147,
+   "volume_relatif": 4.41,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,104 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate » - TVA Nouvelles",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOHNRV001ak1kTnhyMkJEUnJPU2VLMHl5eDUyWFR3bDI3eDdEQ2lBVVUzVE1KdUplcFBHWTJkc0t1VGlmbl9ldEVxYUpXT3NzTHlhVnVqMkNUbTlydWlKbFA2SUpCazVJcG5VNUlNbXczY1h2WXBjdHhId0g0eWdublB0LWFMQm5Uek93NlJwcW1BaDdZZU5RNFlXZURiWnVkQmxBS1Z2YlRFTVdKNG5JYlh0bmJPT3QzMmd2OUt4RHBlTFpoM0wtZFhhdk1WRXhjRTZsRm9WdDZjOVhTeWNpQw?oc=5",
+   "date": "Sat, 05 Dec 2026 20:25:57 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "S&P 500 - Les actions en vue vendredi: Microsoft, Nvidia, Oracle, Coreweave, Nebius, Docusign - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY1NQTkpBLW1zODhxbE5SX1RTSnhfbkNRVXVrNk1JZTgwcGVFa1ZwTEF6c2RFN19xNGtKWE5mcjFYUzY3cS10blVZWDlnOXJ3NDJVVi1zYmVlQmdfWGpOdG9xX0xNZTg3dGJrRjhRakc4SUt1MUNSMzFzb0pfLVJ0M3pYUk9rR20yczB2OHJVcVdrcmNDSTUzMEFJOGR1MEhJbGt0Nl9iZGdoazFjOThOeXNYZWE?oc=5",
+   "date": "Fri, 04 Dec 2026 21:22:00 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CoreWeave (CRWV) Faces Wall Street Reality Check - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTW5SS1NjU1F5M3FYekpZNGhGOG0tNkl3TVFzaldDcDJSSzQzeTJUVFNTd2lieVkydXZZTl9FZzlYZHJudlViaGRLNXVYX0tpVUNfWVBMa3Bfb0d2SUlXaVFQS0NqdlN3cEwtM3FYWGo0Z3I5cXdITzRiRzhZUGJlbkVJNFh4UnJMc3VZWkI1a2YxRjVmNlYzNktSZHA4UQ?oc=5",
+   "date": "Sat, 05 Dec 2026 01:47:00 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOelI0VWxKRnREdXhhUDI1c0VWUWZHbzY5US05YUo0SnhPblJSZ3hNeUloNmVNRVlwM3VTeURDRExEUXFNUEFxTHZ2WWI4Vk01cEppQlZvMzdLSExmZHM5MlNGdjdSOURKdkFWWTZEaXJYX09acWI4YWE4eFFHYWJFYWRJa3dPbENqTS1KRDFCendxQ1BMTTVzSjI1NDZkSWFlZWtsNDFJbXZRaF9YaVNEMlRBMWZWdGNBamNz?oc=5",
+   "date": "Fri, 04 Dec 2026 21:34:50 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Bitcoin : La hausse des taux se confirme - Cointribune",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45Q1gtX2lqUzBNRVJkZ2JiRFVDaEhVZ0hGUFBjVFpxUGhVRzJBWGtDYXpnMGZ5aFVwTWVmdDBFYTVrRTRlbUNmbHJEZmc1djBlOEZyd0pPaWNsMzBaUk5tMGlPY0UycVZQT1RqRnJkVlduNXVFVmc?oc=5",
+   "date": "Sat, 05 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Réserve fédérale : Une hausse des taux en décembre semble presque certaine. Voici comment j'investis à travers cela. - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNXzlfNDRiM3dJc3A0WG9xRUM2NHJCVVBFRTd6RktQTzNCbkRPRDhFTFdjYzNvNXJFbDVzM3lDaXZxRWgzRm5CWVY1TGxCcWlBVy05a1pFNXdPUzM2Ny04RzBpTURnOUY4SzB1UXRlRWpLbVl3TjR6YUpta3k2RGp5RHJaYTJCd1NLWi0wWWp0SXF5MTU4Q1hIOVo0Q3ZtMy1ub21XZTduZ0s4bGVhb09Dd0lBY3FVMXZZTGZiT191OFpBcUtLU0hTZ2tEclZXdU41U0dXV1puQ3dXUThlcmF2Tl9XVHZFVFE?oc=5",
+   "date": "Sat, 05 Dec 2026 08:20:02 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prévision Shiba Inu : le SHIB après le jour de chute - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNkh5clRveU9rZ2hkMjNkNmhjTThLV0JuaFJIRGdJUVlDcUFmNjZIVVlZMGYyd05WVHN0TkluSVJUM2V0YTZrdUpfS0Z0eGlzdXdERzZaMGpDS0xLRjVaMENsM0FOU3lZLS1YMVE5Y1N3TTNMOVo1TE9PUXZBbmdmYXhDVTBSZw?oc=5",
+   "date": "Sat, 05 Dec 2026 15:18:10 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prévision bitcoin : DVOL à 125, puts à 40 000 dollars - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTW9VdUh0TnZ3OTlHVkFhc1QxdTdPRDEtb1p4VWN2SXF3VUdacDd4VmNtMUNEOHg4WnZSeVFLNHhtaFRBT0JOT2k3X0hoVnhxVWdON25ha1BIWjVTUGxWTUJQcDl1aXppOGtReFgtTFJSbnNTMkRGbERQZExTMExNb0dJNk05WVhrU1Vn?oc=5",
+   "date": "Sat, 05 Dec 2026 15:29:21 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Turki Alalshikh Eyes Renewed Takeover Bid for Derby County - Dosya Haber",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcVREcUh6aXhPS2pCNGhkYlBiY0xLQmMxbnpEQWhfQ1VnNzNfekx4bGV4b3RSRDRKWFVKbWxJclE0akwzNmd1N01IMmNqQms2QnhmYkNmSG5sNDBtQjJvU1h2VmEtNHV3Mnlyc2ktNk1tQkVVdk1IZVNXaFdPRDNpd2tQeHpsdzluNWt1QmxKYW90b1h3Y0c3VTVJa3dod1k5VHNJ?oc=5",
+   "date": "Fri, 04 Dec 2026 23:47:47 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "MarketBeat Week In Review - Nov. 30 - Dec. 4 - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVGJoZzVmUk1ub1c0b2lxV0ZpZlFWWFNYcktFZURzNUVTUENybVZVYS0wcjVEWHZvbE9lbGZQSnQ2cE95N0twQl9MenRPT0RiVmpjVUlWWDBMcm9EZ1Zpc2JZNVpyd01JRGI4ekZ4YlZ5LWxXc3cwUkJuMWE5QmhTM2xKbXhQYkNtUHFHdTdrd1k5R1NiUEVVSVBWTHllYWxS?oc=5",
+   "date": "Sat, 05 Dec 2026 12:25:03 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Rollins (ROL) Stock May Be 16% Undervalued As Cash Flows Hold Up - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWY0M0h4dWIwSmhvN0xHc3BsejYtZlFIYmI1N0JYcy12cDhsQjZ1Tlk2VGNza0RVWXVScEU3eXNnd3k1UG1TZTVobzdob1lzTHdSOFBybWZkbVlCekdRLTRnbkdOQktDazZtU0wtTXZyNWJ6cnNHd1JaQTFETHl4TVgtaDJpWDZhU0tteERjaWFNZ2U0U1p1YXNRSW9BS2pzckM3UUpWRVQybTdYdjhRODJ4aWh6eFUwTC01Y3VVcHd4NVJFS0ZiOVE2bmdPYTjSAdQBQVVfeXFMTnNWZ2haS0t6S194Nks1QXlHRW91dzRfS1VUd3hTSGVnemRsLWE2WjVzc0N0Tkg1eHNoZi1CTTZzdUtiVDl3SFpGc011SlhTLU1sT2l0N0h0Nk03V1Q5T3JyNkR6aFdkTGFIb0NYWVpxTHBuQXNTb1hvT01WZWpaVElTODFPVUQxeW1BSE5EUzZWeUxiTzRyamRQZnN5SkF5S0FJRmRoMUNkX0xodFlRRFdSV1dockM5VzRzMlFhcmdhSnYxM3p6azdlaFlBd2QtWnJXOXc?oc=5",
+   "date": "Sat, 05 Dec 2026 21:10:52 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Powell Industries (POWL) Stock May Trade At A 31% Discount To Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeTQxSUxwaFRLUzRyV2g2bG9TSzBWRVluOHFqd01DaXVFMnZsMHJPN216eHN6UnhuUURFdXpPWVJKVnBlNG1Oc2lCQm9yREtPWmh0MmMwR0JaSWItUmFNYXNVSVBQa1hSYkdGRmh2TWdKV2xIeG1SY1dYZnVuei1oeWd5NGtMSjJ1Zy1lcDVKZGYtWUJTbUhGMUxOTFpXMDZ3Q1JqUkpqZ21wcmRqNDc3cUJzek9EQ1YzemlWbGY5aWtKbXdfVUgtVThzU3JrZm9jY0pDZUdHc0zSAd4BQVVfeXFMTnZ4ZkJZTHM1RldLT2h3Q0tTZFpiUDQwTmZZUUVzNGREMkRJZTVKV3ZuNWJMM3UzTWZ4Yk16RjU2Sl9mMDdYR0lQMTFHSHJKVjZ0VW1ja2hJdkJpbUhhSjMzNXBnZ3FTR2dGaG40d2JmaUo0QXpRd2xFMTJrTEZveXNZajdsUlhtbkxZcGxCUTRQY2RkQ2pCR2JycTdyQzRiWXYtcGZCcWh0aVFGcTc4dDdPVXlYUnJFV0hVcjFDMF9fZVd2ZlJEUHBIS2tjTjgyZWE3SXRMZXVjTVBHeW9n?oc=5",
+   "date": "Sat, 05 Dec 2026 21:11:17 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Uber (UBER) Partner Raise of $42 Million Puts South Africa EV Push in Focus - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGxfQXF5ODlvNzZCRzBlR2hCQkxhS3AyOWR4c1Z1MzFURXRIVlV1X2E5cXJvVDU4MUhRZ04ySmI2YTUyLUNLcVRyS1d6WFRYVXpjQ0pjeFMtVzByaUgyWFA3d2FkRkZxSVRQNXdzLUNmdDZYc3JrOG1FT3pya0VlV2FqRTBDUmtJSlhYVGgtdnpzdFh5MXc?oc=5",
+   "date": "Sat, 05 Dec 2026 19:07:49 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT1dPTUxmVDk4LV9tWC1rY0MxR2ZjNU11dnlTZmFFU0lYajI5S1VUNnhjMkZwSVNVNHFUM2doZFQ3VlV2OEZ6ZmZ4SG1OV0NWVko5d2JlVXl3VEFIZE1fU19XS3UtNUpLYlZDeW9lekxzWFVPUjN4Y2E2Um11dThpOURxSVlyZXNKVF92eHhPdVA4bFQ4Nlo2amJ3emFiLXdGWnpoX1RodHZTaThiVUE?oc=5",
+   "date": "Sat, 05 Dec 2026 19:18:06 GMT",
+   "vu_le": "2026-12-05T21:20:39.247054+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Le cofondateur de Skype tire (aussi) la sonnette d’alarme: “L’humanité disparaîtra si l’IA n’est pas maîtrisée” - 7sur7.be",
@@ -6370,104 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaWZaN3Y4ZTlnZ09jUFdRdGNja1JRMWliSFplQ2FxQmZsVHpFTi04ZE54RlE3SzQwSzBGTUtsR1VSNUVLQW5qYThXUlpzMnR4akFPVGY5ZGlBXzlkYjcxLUdRZXJDMjN0UnJwbktfYmYtNlE5VVNMYUZZUU41UDhJYWc3RkFuQVRQeW12aHRnLUo0Y1FmZEQwTVNRMHpjYlI0cnAxcVhHMm1FMTBEZnRhWDY2c2dhbmRRZEo3enNiWFpxbzhpQ2p2SDhGM3Rkb0FXYkNYbnBDaw?oc=5",
    "date": "Sat, 05 Dec 2026 01:46:00 GMT",
    "vu_le": "2026-12-05T10:40:35.677083+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Companies Rush to Become Quantum Resistant as Bitcoin Sell-Off Deepens - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeGRWNGVmQmUyZ0hsQU05VFhPZGNUQzhseFhJc3dkNVc2QTNiRWtPVmlTUlZzRTB5OHptQlBlTDdnMUQyYUtmVWN0c24tWmlnUkRrWllRRHNpSWpFclp6RUY2bEYweTFMSTdzQWhNMnJhMmlDakRaSmpNWG9ENk1pUzRBcjZIRlk2Y0VTeElzMDlqcGR5UEo5TU5oTDdnb1A3RmJZ?oc=5",
-   "date": "Sat, 05 Dec 2026 08:11:41 GMT",
-   "vu_le": "2026-12-05T10:40:35.677083+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVk5jaXc1UkhTaDdSRkFCRXFpc05DSWw0WmRXalQwMlVJWks4RzByS3ltTEotOC00ZldQeWF3RTY0eXdreEVGeFNUYzl4TURlMWVVX292cnc1YlJvTTBtV1ZQRHc4WTFkaG12ZG1RdEdoNF9yOWJZX2YwVldpY1VGUkZRTUpxcU9aV29uOXg2d0tQcnFxbUd5WlgtWjRfSWtVZGM3WmhuNDNnbzRO?oc=5",
-   "date": "Sat, 05 Dec 2026 09:07:49 GMT",
-   "vu_le": "2026-12-05T10:40:35.677083+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L’IPO d’Anthropic rapporte 60 millions de dollars à la ville New York - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUVM1TGpwSFNMUHJuaGtqNWFaZVpxTUhHNDVza2RGMGVNUmJaV1B3RDE2aVFkTGdQTmRIV2dvQkR5dFJxMWhtbWpacDUyWW0xRUpCVFRHVlhGNWNXQXBzWVRyOEFyTm9aQjFpZDl4LWtrWE5aZ1FWWnUybEhyeFZtTGxRQlpSMzRZeXFwM0pfZ0M0OS1lRFdTRzVpOHFlejhKa0FTT3R5S1ZFRmFlREEwcTU4ZmkwbEhVNHB3bTBR?oc=5",
-   "date": "Fri, 04 Dec 2026 15:29:00 GMT",
-   "vu_le": "2026-12-05T10:30:35.504589+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "London market reaches record high as defensive stocks offset tech selloff - Traders Union",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMzhzQlJFcEhicTBVZVFmZGpDRWxFOVpuRHZHSjViQmwzY1p4elR6QkRRcXVYVGtVLUYyWS1wZDBPR3JZN0Rka3JYRzZiWENrX2ZMOC1nVTFHaVFCbjBGb0FubFdUSktuZnI4azc4aWFadVd2X2tLMS1od0Jqc3lXNVB4YVRucnVGOVg0VHY4OGZKdzhPUnRjOQ?oc=5",
-   "date": "Fri, 04 Dec 2026 11:54:31 GMT",
-   "vu_le": "2026-12-05T10:30:35.504589+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "How to Buy Anthropic Stock (ANT) - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQ3FneUk4d0xoOXpvakI3c1FONlEwZ0RhVVNDc1pCUDFpczJyWEFjb2JJMjZsUjBvUUhkd1dSQmM2M1cxVmpOdjlxZ01iWk4wUm0wM2Vpb2ZyeHl3OXdlOTFacFZrbEFCYmtQNjItX2xhTmxIVmRMaE44bnJFR3JXX181TERKLXpoTUx3OFZB?oc=5",
-   "date": "Fri, 04 Dec 2026 16:09:00 GMT",
-   "vu_le": "2026-12-05T10:20:35.608699+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Fact-Checking Trump’s Statements on A.I. - The New York Times",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1lalhvdGNxTkhSMTJzUlVDX3BMc0ZFRG44UkFIVTdHSG9hc3ZGWGRIaGtlYVJ1X09GNTRiT1dZUGl0OXF3SFUwY0lld211WExLTHQzTDNEYlcxTDJrOHlJbmZhQ2ZQQUxyTE9OWGg1by1XVUp2ZHQ1RWY3OA?oc=5",
-   "date": "Sat, 05 Dec 2026 10:02:30 GMT",
-   "vu_le": "2026-12-05T10:20:35.608699+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Micron and Sandisk Can't Make AI Memory Chips Without This Equipment Company. Here's Why Its Stock Could Soar. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlB3OTNBUUVxWWV2WGZfYlFLSXBLTmdFMnlINVJ1SFJGbjJwR0FYT1JQV3R3QXd1bW5wYlNCVVROYVFxU0JfX3A5WlAyWG9MU2hUQjVyTW1qUnJGUlN4dmN5b3BrSGc0VXg3VXp2dlFMZjR1RDE2UzRuQW44N2pKTlJlc0R6enkzZ1pKby04ekdDeUxIS3M5Skp0Y2wxV3pYaTJoQlNzYnphT0d4NFk1SDQ0UTBUa0hZdS1kelNXZw?oc=5",
-   "date": "Sat, 05 Dec 2026 09:57:00 GMT",
-   "vu_le": "2026-12-05T10:20:35.608699+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 Smallcap Stocks with Order Books Greater than the Market Cap - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNUkx3TURmbzVUek1OdGUtV0hXUFdreUIwSUNrVThFOVhvZS10MTUwUjNZSy1NOUJnTGhDdkdCdnNwdFhodm5UNGhXS19jNEZhN0taYmFFaWVDdGo3N3o1SjZUY2NGNWJLa3lIUmU2M3h1N2xMdWxVYnZTbG5EdnFiZU9OSFFLZE9iOG5BanpTVFQxcnVTMGlZYkZwS2g2RWN1VkVHaVIzN3V3NW1FakR0eXFWM2lLMjFhSzRFZlpjU1lCa0Q2OERVQnRFcmh2VDJBQWNRQ1VSZUtxWDlLcFZhRllzNENReF9LSFhtY2JyNzZJUUxZQXVEQzBuZFhSUlVvWHhOOWo3Rk9ESFNOQmdGbFlVYUdoNWhHM1Z5SGVBcW9wbHNjcDBVY1loejlsZ216bEFhelR2TFl5QQ?oc=5",
-   "date": "Sat, 05 Dec 2026 09:17:49 GMT",
-   "vu_le": "2026-12-05T10:20:35.608699+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Alimentation Couche Tard (TSX:ATD) Still Undervalued As Cumberland Farms Talks Lift The Stock? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVzIyZGIzZmstMElPM0Z2emVqWF9TSmlwTmlMeTJQZjYtMDEwcEd1Q2FHUkRBbzN5SWFiVHdHeVZTSDJ2M2lUeDdOSE0xR3BzWU5GcUlsRUpPa1JYaHNCR0tiTWhzNVZkWWkxUjZDdHVfclNYdnoybS1WZC03RTRlWlFKdjk1VHNDSC1tdG43OS1sOEVvSnNMdWJEblRPVkVlQ0FYT0J4REw2a0E0SF94WlgxeHJXZ2NUc1Y1d0MtcmtfdU56TFBSQnZLZUoyNmhlczlLaGFpbDU0TGJtWDhBN2FnZXQxQXJ3VFlrY9IB8gFBVV95cUxOV01pWjFHdmo4dlAzbERhR2RjVDRTaWNOTjJGNGtwMVhETWFiZWx3WHdJcFVBME1YcUFvbkVaVXEyU0JjYUZ5NUY5Z2VOTERnM202V09CMThtNGg1TzQtRVl6NFpKSkktYko3cUFkRl83MTcyY3EtY0VlSEp2c2UyM3dmWFVXYW50VElLLUVreUI5TEJ3WEtnNC16cjA2eDRCLS15NUQ2azJnWFJIMlZ4TmJTdm9xRjNmQm8zNUpENG9mUEtfN2FSWjctd3kwdnlobHB6RGdpYk1xQUFjV0hhUldQcUlrX3U3bHBpUTlMU3I5UQ?oc=5",
-   "date": "Sat, 05 Dec 2026 08:12:52 GMT",
-   "vu_le": "2026-12-05T10:20:35.608699+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONlFSY192b1otWGcwMXlLclZMYUQyTENSM3hDbEpVWDVxdE41R29ibGtHOXRCa1NUeU5nYUxBVkJoZldDUnYyRWJVX3B4Y2VVNEhoMUxKUFhyd3VsR0hPci1ZY0R0T244MElmMGNYNWlLdk1kSVV2VXhfaGc3MWlIMHFFM1RDQXVuSUdvXzhGYjhRMVlrU09lMEhLeDMwRkFCVGh3OGhTVW5odFYy?oc=5",
-   "date": "Sat, 05 Dec 2026 10:04:04 GMT",
-   "vu_le": "2026-12-05T10:20:35.608699+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Can DocuSign (DOCU) Justify Its Valuation Following Raised Guidance And IAM Growth? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1ZxT2RSaGpfNk1UOERXSFFranh5SFIxWV9wX29rMy1ZdldFZUpqdXc0d2hBb3dxYzVrbVFGYmJLT1RoWENJQWstem1yaGhBeU95SFdndWdfeUJRY1dCU3VPMl9CSEZxd0ZvMENjOHhoRC1DTi1vZlc5Umg3WjVTY3JGZ05haWJndWlUWEJLT2VKZ3BzUVNEdXBndlotUzB0Y0FqbXNlVlkzUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 17:14:30 GMT",
-   "vu_le": "2026-12-05T10:10:39.987229+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Netskope Sees Unusually Large Options Volume (NASDAQ:NTSK) - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTFBBTkM2azRCLUdzNVJyQ0s1cnFCaVlDV1paMjhXazlMY3pzek9CTTcxTVhXS3VoOFhmLVNfVG5KaFN2MmN6UHRFWnBUYm0yaGhFMzNSRkdPY2tXelphMkJFRU5LOHY5djhlbFJjd1NubGtSN01mNEpNWkpoQ0tsUk9taUMyN2w0Wm5KZjZwZ1JFaUViNll5Qlh2ZDJaVXRkcThnbDlzbnZZM3FGb1FuQlZwR3lGd2I0cXc?oc=5",
-   "date": "Fri, 04 Dec 2026 16:13:35 GMT",
-   "vu_le": "2026-12-05T10:10:39.987229+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Investors Ditched Bullish European Stocks Call and Got Burned - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVcxc3VQOXZ4a0xIRUFncENqaEJCa2NnUG1rUzE2TGg2VHFETDFzM21WTVd2cFp1ZUZzSmpIYVFFeHpORE84OGpEaW5YSjRLTTN3QjBZNmZpRG1aYjNiUGNzNEFmcm10Qjh4aXhxTXp1ZXI1U2FqYVV5UDBiQ1J6QWdmRWlXM1I0a3dXd3RSTjBaOUxnSnAtTV9CVlhuVTNldUVWdGh5VjRWQ19HUUx5d3Z3?oc=5",
-   "date": "Sat, 05 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-05T10:10:39.987229+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
-   "date": "Sat, 05 Dec 2026 08:24:42 GMT",
-   "vu_le": "2026-12-05T10:00:35.850488+00:00"
   }
  ],
  "erreurs": []

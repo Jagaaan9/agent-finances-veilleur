@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40136.78 EUR, jour -4.18 %, mois -43.97 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40278.59 EUR, jour -3.84 %, mois -43.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,20 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate » - TVA Nouvelles
+- [Anthropic (FR)] S&P 500 - Les actions en vue vendredi: Microsoft, Nvidia, Oracle, Coreweave, Nebius, Docusign - ABC Bourse
+- [Marchés mondiaux] CoreWeave (CRWV) Faces Wall Street Reality Check - Yahoo Finance
+- [Marchés mondiaux] Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - TradingView
+- [Banques centrales et taux] Bitcoin : La hausse des taux se confirme - Cointribune
+- [Banques centrales et taux] Réserve fédérale : Une hausse des taux en décembre semble presque certaine. Voici comment j'investis à travers cela. - WEEX
+- [Banques centrales et taux] Prévision Shiba Inu : le SHIB après le jour de chute - CryptoTicker.io
+- [Banques centrales et taux] Prévision bitcoin : DVOL à 125, puts à 40 000 dollars - CryptoTicker.io
+- [Rachats et fusions] Turki Alalshikh Eyes Renewed Takeover Bid for Derby County - Dosya Haber
+- [Résultats d'entreprises] MarketBeat Week In Review - Nov. 30 - Dec. 4 - NewsBreak: Local News & Alerts
+- [Petites valeurs en croissance] Rollins (ROL) Stock May Be 16% Undervalued As Cash Flows Hold Up - Simply Wall St
+- [Petites valeurs en croissance] Powell Industries (POWL) Stock May Trade At A 31% Discount To Cash Flow - Simply Wall St
+- [Pays émergents] Uber (UBER) Partner Raise of $42 Million Puts South Africa EV Push in Focus - Yahoo Finance
+- [Crypto] HYPE price on Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Le cofondateur de Skype tire (aussi) la sonnette d’alarme: “L’humanité disparaîtra si l’IA n’est pas maîtrisée” - 7sur7.be
 - [Intelligence artificielle] Drops for Nvidia and other AI stocks erase Wall Street’s gain for the week - WXXV News 25
 - [Rachats et fusions] Pennsylvania Joins FTC Bid to Block $5.5 Billion Cintas Deal - MyChesCo
@@ -444,17 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] 3 US Dividend Stocks For Steady Income When Markets Turn Defensive - Simply Wall St
 - [Défense, énergie, matières premières] Rocket Lab (RKLB): Q1 $200M Revenue +63%, $2.2B Backlog, $663M Defense Wins, Stock Tests $83 Breakout - TradingKey
 - [Anthropic] Prediction: A $10,000 Investment Split Evenly Between SpaceX and Anthropic Stocks Will Be Worth This Much by Year-End 2029 - The Motley Fool
-- [Anthropic (FR)] Anthropic affirme qu’elle-même et OpenAI avancent fortement la migration de leurs propres systèmes au premier semestre 2027 - Zonebourse
-- [Bourse de Paris et Europe] Franklin Templeton étoffe son offre d'ETF en Europe - Bourse Direct
-- [Bourse de Paris et Europe] L'Europe finit sans direction, nouvelle vague de ventes à New York - ACTUALITÉS - - Journal Chrétien
-- [Bourse de Paris et Europe] Pierre-Édouard Stérin, l'autre milliardaire ultraconservateur - Bourse Direct
-- [Bourse de Paris et Europe] La France favorable au système de conduite assistée de Tesla en Europe - Bourse Direct
-- [Banques centrales et taux] Les actions à surveiller du 07 au 11 décembre 2026 - Investing.com France
-- [Chine et Asie] Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Rachats et fusions] Sales under a new stock offering from WISeQey (WSKEF) will carry a 3% commission. - Stock Titan
-- [Crypto] If Quantum Computers Break Encryption, What Happens to Bitcoin? - The Motley Fool
-- [Anthropic] Anthropic says it found a theoretical way to crack encryption that protects the internet - New Castle News
-- [Chine et Asie] Chinese AI firms halt IPO plans after Shanghai party chief's downfall - Business Standard
-- [Rachats et fusions] Oakland Arena Sale Draws Potential Bidding Fight Between Legends, OVG - TicketNews
-- [Petites valeurs en croissance] Philips (ENXTAM:PHIA) Stock Could Be 48% Undervalued on Cash Flow - Yahoo Finance Singapore
-- [Petites valeurs en croissance] Scancom (GHSE:MTNGH) Stock Still Looks Undervalued On A H
+- [Anthropic (FR)] Anthropic affirme qu’elle-même et OpenAI a
