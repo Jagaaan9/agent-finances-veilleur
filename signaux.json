@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T03:40:37.898116+00:00",
+ "mis_a_jour": "2026-12-05T03:50:35.947286+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40810.22,
+   "prix": 40911,
    "devise": "EUR",
-   "jour_pct": -2.57,
-   "mois_pct": -43.03,
-   "volume": 203.78638286,
-   "volume_relatif": 0.51,
+   "jour_pct": -2.33,
+   "mois_pct": -42.89,
+   "volume": 207.88514428,
+   "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2497,7 +2497,7 @@
     "mois_pct": -22.65,
     "volume": 327700,
     "volume_relatif": 1.1,
-    "capitalisation": 22354011971,
+    "capitalisation": 22551258072,
     "per": null,
     "bourse": "TSE",
     "secteur": "Technology Services"
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Décision de la Fed le 9 décembre : le bitcoin avant le CPI - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTFZVTmlhX3hjaUVtbVl4SE5BdWNRN29nbl9zYmU2NW1VVGRmYTRtRUFVZHRVX2xYQnNHWG42SGw0bDNWc1phckNTS0xmWkxRZ0M0dEtTY2VqbG4wMHI5NVdCdGVsTGx4OWtieVFvakl1dGMzU0FvYkdvN3BGOFJOaXZXUnpFcmU3YktFNnhYeVJKUQ?oc=5",
+   "date": "Sat, 05 Dec 2026 03:38:19 GMT",
+   "vu_le": "2026-12-05T03:50:35.947286+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Bourse : les valeurs à suivre à Paris et en Europe ce vendredi 4 décembre 2026 - Le Revenu",
@@ -6460,13 +6467,6 @@
    "titre": "Stock Futures Mostly Lower as Tech Jitters Return - WSJ",
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJEbzFfaXMxQ0czQ1FKUjFMYkdOVVNjUEVEeTZLaW03WVBTZTBscUQ5cVFPVGxOTnBKLVE0OEdqSnZOUXhzUENpTlVwU2F6bUZXeWpXR1VuWDZuMkFteGk0ZWo1WGhBSUhhNHl3V29RLUhSVXV0djdpdWZaUDUxa2VCQ0E3VmhaR2FnZFF3WnR1d1hFNmMyUFB1bmFmVEZ3S0RPN2J2blpwdUdQMjhnXzhJZw?oc=5",
    "date": "Fri, 04 Dec 2026 13:20:00 GMT",
-   "vu_le": "2026-12-04T14:10:48.096557+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkZMNVZRaDAydkpDSUhRY2tfd3A2NTJ2SkVxSHVyTWRCLXNKN0tIbFU4a2I0RlZnMHp1MVJoOUxCLXVVSE5TTGowSy1ZSGRGcF90NTFOSGZkUnVrRjFsbGlOcEIxZ2NsWjNwNDhVeHVTREhIVWVOR3MtRk1ZalNkYkEydy1NdWJNSWdMTm1NR1RrWHNzZmVHTjVkZ0t0cUVQY2JPZl9HanBSWl9pSWc?oc=5",
-   "date": "Fri, 04 Dec 2026 14:03:00 GMT",
    "vu_le": "2026-12-04T14:10:48.096557+00:00"
   }
  ],
