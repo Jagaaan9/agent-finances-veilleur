@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41403.81 EUR, jour -1.15 %, mois -42.2 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41012.92 EUR, jour -2.09 %, mois -42.7 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO: Impact on Amazon, Google & Nvidia Stocks - www.equiti.com
+- [Chine et Asie] Bitcoin drops below $50,000 as US dollar index falls, ending recent gains - China Labour Bulletin
+- [Intelligence artificielle] Apple Stocks Move Higher While AI Chip Names Slide on OpenAI Report - Yahoo Finance
+- [Crypto] XRP price at Dec 5, 2026 at 12am EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 5, 2026 at 12am EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] La Fed relèvera-t-elle ses taux d'intérêt si le marché du travail se détériore de manière « inquiétante » ? - Vietnam.vn
 - [Petites valeurs en croissance] UOB (SGX:U11) Stock Could Be 44% Undervalued As Excess Returns Stay Strong - Simply Wall St
 - [Crypto] XRP price at Dec 4, 2026 at 11pm EST Crypto Prediction Market - Robinhood
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Les systèmes d'Anthropic et d'OpenAI seraient vulnérables aux pirates informatiques de l'État chinois, selon l - Boursorama
 - [Banques centrales et taux] Hassett ne voit pas de pression sur la Fed pour relever ses taux - Zonebourse
 - [Chine et Asie] Shenzhen-Hong Kong Stock Connect Marks 10 Years With 111-Fold Surge in Trading, Eligible Stocks Expand to 2,566 - BigGo Finance
-- [Intelligence artificielle] Prediction: 2 Chip Stocks Poised for a Massive Rally in 2027 - Nasdaq
-- [Rachats et fusions] Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is. - The Globe and Mail
-- [Défense, énergie, matières premières] Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip? - Nasdaq
-- [Crypto] Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Decrypt
-- [Bourse de Paris et Europe] L'Europe ouvre dans le rouge, les craintes sur l'IA ravivées par OpenAI - Zonebourse

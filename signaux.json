@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T04:10:34.926051+00:00",
+ "mis_a_jour": "2026-12-05T04:20:35.327001+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41403.81,
+   "prix": 41012.92,
    "devise": "EUR",
-   "jour_pct": -1.15,
-   "mois_pct": -42.2,
-   "volume": 212.95524473,
+   "jour_pct": -2.09,
+   "mois_pct": -42.7,
+   "volume": 214.48318625,
    "volume_relatif": 0.53,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic IPO: Impact on Amazon, Google & Nvidia Stocks - www.equiti.com",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3VEREZZcnNIU0FLaDhXR1ZZRUI3SnZ0V1NBbUR6dXpPWXlYaWtZeTZJY01tQVh3TjUzYWhWeUwzQkFwckEwMmFnR2JmbHVqSWdmT2JoN1d2cmxyMVNOa1NjUVd0VDROVnlfNW5TVDNSWnA5SThIYzlQR2ltU0hyRTZiblZtTjdtbmw1c3NRVUNVcTdsRlNZMW16TjJxYWx2Y3c?oc=5",
+   "date": "Sat, 05 Dec 2026 01:51:57 GMT",
+   "vu_le": "2026-12-05T04:20:35.327001+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Bitcoin drops below $50,000 as US dollar index falls, ending recent gains - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2pucmE0ZW91azUyVjU2RFR1WU1qLUNvWk9LMUY3VGxsdWxkazZMTktDSGZ5dF81anB1c0pHUDRINUQxVFFJVkZYWXZ6dmlhS2Z4MzZxNnBkYXBEeWJxcm80cUtKc2V6NUlYOFExZDcteDFDU1JyV3g3ZzJyUnlOMlZYZTVMV0F1UkFzT1VlYkNNdk9ldk5WbXM0T3MwVzQ?oc=5",
+   "date": "Fri, 04 Dec 2026 23:14:53 GMT",
+   "vu_le": "2026-12-05T04:20:35.327001+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Apple Stocks Move Higher While AI Chip Names Slide on OpenAI Report - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcVBUb2VnUU95dU5CYldmYUd5aXY3dVpFUVdmcm1TNkJZUFZGMGYyek9BVWpjdkRlb204eUN3Q0puc3pEQWkwRlhTMGo2RUxmOVd4aFN0UkJoYktDWHV4dU56c1gwbXVTTjV3QXdiSktzZGNZYkJqWFNQa3Fhdkt4Y0NyVjVfWmFGMVYwZXJvZ2N4QUNyMzU2OXNHWQ?oc=5",
+   "date": "Fri, 04 Dec 2026 18:46:03 GMT",
+   "vu_le": "2026-12-05T04:20:35.327001+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTHJNcF9sdTlSOUZPWC16ME1jRXFGT3ZzSGJPeXZwbTYzNlROOGx5eHNCZ2NQMWNkZC1hcWl0TEk2ZnJBUTg4NTNZc2JwSWItTi1ITGU5eGZvdEc5ZEFTSTZSZzdJd1RtazFWbVViNXU4cjNMMFJ6U0tvcjRJLVhfMjA1eXc2S1VndzRrT3czVklkWkhLSHM3LWF3aDZQNHBoYnVMa3k3Smt1Mi12aUE?oc=5",
+   "date": "Sat, 05 Dec 2026 04:05:01 GMT",
+   "vu_le": "2026-12-05T04:20:35.327001+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 5, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOTJHdVlQNDZSREIzbXJoejBHa09vdVh2MWtoNlN4SnMzNUhSc0NQWWVoanlOSE5CYnltRmUxdTlEQzUweVZEMUtlbmM1ekk5ZFA4ZDZrLWQ1Vnl4NXJFMVI2U0YzN3k4TFJLSnVlUTIxcXRhLVlSY3RRNXpUYzI1VVNKaFgxbjM5LWNjMFVEcTdYRTlxMEt4Q2FMeVhUTElVbGRiaTNhUWxTQ0RwUGc?oc=5",
+   "date": "Sat, 05 Dec 2026 04:04:59 GMT",
+   "vu_le": "2026-12-05T04:20:35.327001+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "La Fed relèvera-t-elle ses taux d'intérêt si le marché du travail se détériore de manière « inquiétante » ? - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTNpanRQS0thLVBrUnBNQjc2NmRVSG8wVmwzNWo1dzd6UmxwOU9NM1RSdVdPbDVJWjZVQ28xdlBucGYxLUhsdXNGTkZndmw0ck5RNHBjTkY4UE43Tng3MDRRT3NXSFA4UWpodE45THZ2TF9KZXhwMndhTTBhdlpRQTdKc1EyaHc4elVJb3NhRHp5cXJG?oc=5",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVjQxa0dyd1FYajA3QnFuUmpXRXpfS250LWhhV053VFUwX09ZaWhiclRKMElkMWtrVFFfd3I2TXpMWC1vdHVXc2lrTnRONUloeDdBbl9Md1BKR094cVZtSFFncHJEOHBfSWpIWTNTX0ZpZ2NHc1BBc3N3VjlSbmlBeG52TGFfSW5QaFd3?oc=5",
    "date": "Fri, 04 Dec 2026 14:03:45 GMT",
    "vu_le": "2026-12-04T14:30:36.391712+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Can India combine blistering growth, high interest rates and stock-market enthusiasm at once? - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNjJKVzUtZDNlMzJYeTU5ZkE3dkZWSzR4eEVRVVZka2U0OFJGNWR3RE1KaGxjbFRaZ21qWGNwNEZtOW1KTWhUYUd5SV9fWWZ3M3c2akppTGxlX18yTXdWdHh0dGJrbVFqOGRpX1drSnExcEtlaklXcHVjUEZlcHVfaUpyYy1heUplNGRFMFpvcnBiUWFaNXBnMi03TDl5cjctWWJXZWFJVTBCR3gtYUJrMXRRNVFYMlJ1bDZiQ3phdlNEWTNTV01hN3F4cGkwZWp3SDJzSmNhdTZoa0JF?oc=5",
-   "date": "Fri, 04 Dec 2026 14:02:11 GMT",
-   "vu_le": "2026-12-04T14:30:36.391712+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "TempraMed Inks 5 Year Distribution Deal With AlderMed For India, UAE - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGI5cW5GZnhXZ0M4bEZBVXJVeklRLWFVM1BUSlVGakVzajVHT1dDd3otMmFDUkZQM1h1QVVGWXFMQTFRbmROWGlSWUFrUHR6Zlg2VzREZWc2SmVSLTJZcVBGdTdZbE9KV1N5dHdOZTI3bkQxMFlRLXlOU2c3QkdxUHJoNlkzWHhJaEZ4YUw1MlJXdm1F?oc=5",
-   "date": "Fri, 04 Dec 2026 13:40:00 GMT",
-   "vu_le": "2026-12-04T14:30:36.391712+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "INDIA BONDS-India bonds slip as market braces for pivotal RBI verdict - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWVV1TGdvRmhhMWNELS1mbUR4czVhcDZfMnNqbzRpaXR6OTVsT1lBWkpza3BUb0puX0VqTGd4VmRNRGtDWHJUTFhqQjJHMnpDb0dsZnozNFdqc2pIcl9PalNEZTR3amJLbVhtVmlIVDFaV3lTMDZHWFV6Q2NrVHE5aEFKaGhOLWRmQmFRd0k3N0psOEE4Z3VSd1J2dDFPRmc4eGFPN01wcHptZm9fNFZoc0psc3JFc3djSlZrN1Z1Zw?oc=5",
-   "date": "Fri, 04 Dec 2026 04:12:15 GMT",
-   "vu_le": "2026-12-04T14:30:36.391712+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 4, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcWt5RV9fdkNyc01uc0tFZUM0U1A5TXNXZS1Ba05IRmZHOE1McU9lSlQ2UGVPVHNfektzSnZvZUh6WjRxSENJLUZOSzFqQUowaTRhZU5BdFdsQ05CN2FaWHhNVjJvc3BYZTJjX0FLUm52d05IMWR2eHN4Q0pfdVlQa1F2anNVdjdKLXRlelZTZUZ1QjcwRzNFOGJKR3B5MWZTdDJHMld5Rl9yYkpRS1E?oc=5",
-   "date": "Fri, 04 Dec 2026 14:15:20 GMT",
-   "vu_le": "2026-12-04T14:30:36.391712+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Up to 3M extra shares hinge on profit targets in the proposed Peace Acquisition (PECE) merger. - Stock Titan",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVEJ5TmRUbENuS1RwY0pNLVZxeC1fWU1ZeFllc25NbGVXUmN0Ylc1R2VqYkZ2eVVVS1BHZ3hBRlZjcldnaWxOUkJIYzVCcmxyc0FmM3lSbjNHZnljNnhmRUxnWHFNeEJmTkRKTjJJQllJcmZzV3NYZjFwelE0WWdaZ0tyTDdrSkFfSjA1eHphM1Y0aC1SRzNISVVIRHl2SHlNUjkwN3hqQl9TZVRLeW83UQ?oc=5",
-   "date": "Fri, 04 Dec 2026 14:01:25 GMT",
-   "vu_le": "2026-12-04T14:20:36.768020+00:00"
   }
  ],
  "erreurs": []
