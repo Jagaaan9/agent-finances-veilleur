@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T23:30:35.103194+00:00",
+ "mis_a_jour": "2026-12-05T23:40:34.508499+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39485.82,
+   "prix": 39629.76,
    "devise": "EUR",
-   "jour_pct": -5.73,
-   "mois_pct": -44.88,
-   "volume": 1838.53943834,
-   "volume_relatif": 4.57,
+   "jour_pct": -5.39,
+   "mois_pct": -44.68,
+   "volume": 1840.76718932,
+   "volume_relatif": 4.58,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHNsMjV4RG16Q1NIc1ItRjVNSGdqMUp3aFhFVk9QV2UwZWZFNjNBdUpLR2IyQjVuZXVPMUtBejd4TXhYZ2tidkNiWFJKMlpRSE9MaGNLanR2Rkh6aS15NDQ2dXRxVXpYaS1URUVWX2dTQzFVVXM2enZnUHpXeWU2cTZBM2Znc2pDbG9vWk9XOA?oc=5",
+   "date": "Sat, 05 Dec 2026 23:11:37 GMT",
+   "vu_le": "2026-12-05T23:40:34.508499+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0RCMjdqX015R2NmVHdBcFNBaVBpOW9LZGVEaGI3WDVhTS1EV2tTU0ZfaHpIYWI3WkhzeUozX01DUEZMb2NLbjRGdVBaanN4amQzRTBoV0VPbjRTeVFQZjM5M043Sy1fTXViUHBRMWhTZVJYMi1JMFlWT2xKM1BaMTRmRkJxMEtvNGd4Y1dqaDRNNThidmZYMmIyOEFUaUpjVDBDMEVrYw?oc=5",
+   "date": "Sat, 05 Dec 2026 23:15:00 GMT",
+   "vu_le": "2026-12-05T23:40:34.508499+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Supply Deal Win Raises The Case For Redwire Stock In Defense Drones - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzhvMzlGRUZHNHp1T2dWTldYNTllQlllQ3g3V2k3VVMzU1dfZDlwVC1Ka1pkRWoxRVZ0VTJyY2tBaE9RSWJQYTVJdUFwa1VSSEc1cDlFMlNMeTlaNk9yNVNYOWxiOGZROHR5cnlYX0Yycm9seEpXLXAyUTA5QmZ3ZjEwTWZwbmpPbHZ1SkxHWUZzNGhMMUJr?oc=5",
+   "date": "Sat, 05 Dec 2026 23:10:27 GMT",
+   "vu_le": "2026-12-05T23:40:34.508499+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ29XVEk1ZVh4ekJDTmswQndWZks4YmhrYk9ya3RhVXNuWWduSHZvdHZZU01YaHROQ1hPTXFnR2dmYXpHZ25qaWdQMC10WklrdG9ZaGhIVVZmWVoxOGxNVlB6bzdyVjRFeGhGbU56RkM1eHctbi1RLTN3MkdnU3hNNlRrM3ZRWUwyWXZjaVY2RnQxZHFGV2Zqb2VDbWZvU09KR3pKWkdxeTBabldhV0V3SGd4TQ?oc=5",
+   "date": "Sat, 05 Dec 2026 19:12:09 GMT",
+   "vu_le": "2026-12-05T23:40:34.508499+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQm5YVHdGV3M5bk8zM1l3aEJPYzRtNWxoZHkyWjlRTFh4SzRlV1VKcVVCelVRaWtXWXpFY3d4MDVmVFpvLTZzdktNRzIxQWtWOWtTSVFDTjVveGdxcUdsYzlSQ01TSjlkcS1QVkw4TS1QUQ?oc=5",
+   "date": "Sat, 05 Dec 2026 23:01:51 GMT",
+   "vu_le": "2026-12-05T23:40:34.508499+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "HDFC Bank Limited (HDB) stock price, news, quote and history - Yahoo Finance Australia",
@@ -6432,41 +6467,6 @@
    "titre": "Will a Tesla Merger Eclipse SpaceX's Share Unlock? - MarketBeat",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmtDRGlCd3RuRV9DQ0EzSzZJU1o5bmd0MkZ1a1NzMWQ5OV9NbzdiMmF4STUybi15X3M0VkpOWmpCU1BTR1A1dVZ4VmFuX1JYaXAza25GSVNLRENzVEo5ZTB0OTloTzJrT0dCQUgyRzJteGJiRGh3U2ZMUWYtUVY4WFZOajA4TTVyUlY1Ykp3?oc=5",
    "date": "Fri, 04 Dec 2026 18:18:38 GMT",
-   "vu_le": "2026-12-05T14:10:35.157500+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Prediction: $5,000 Invested in Nu Stock Will Be Worth This Much in 2030 - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSk83Y3U5LVJHdERzRm55aUs2VEZ4S1c5NGI1U0s2Y1pLam0zZ1FuMFhScHFGa1BGdUZ0d0FucHZNcGYyd0V0TXZVWnlOVUlnU0JwMEF2NjF6aHktSWJYXzEzYkhmR21aZ1FZYktFdml1WjQxc3ZiRERqMFA5R05xOVFCREJnOGlyakxqdmVjR3dKelE?oc=5",
-   "date": "Sat, 05 Dec 2026 12:05:00 GMT",
-   "vu_le": "2026-12-05T14:10:35.157500+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "KOSPI Plunges 5% As AI Investment Concerns Trigger Profit-Taking - BusinessToday Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHZWSTBiLUU4NmRKV2FySDd5dXJ2T28wSHF3VGExOVBaNHVfM1p6LURqZlFGenAxY2s5dEZ3OWNETlJtZk4zN1JtQk8tSzc0R3JXYmdsQ0FfM2JPRmRJNkpWOEsxMXBkWU5RZEZjcXhMMDFhTkk2R3p6Wm9oejc4R0pUUnl2b191OGJYVkF0QlotMjZwa1Y5WUNBWmNiZUh6a0taZ2tIVzdtcGJL?oc=5",
-   "date": "Sat, 05 Dec 2026 01:30:00 GMT",
-   "vu_le": "2026-12-05T14:10:35.157500+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5",
-   "date": "Fri, 04 Dec 2026 18:55:46 GMT",
-   "vu_le": "2026-12-05T14:10:35.157500+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 5, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUDFmWkNzaFBMdV9HX3g5V3lTUVFkUXlmb2RHS0NfazVEbnZFWlFTOWxuYnVFVmNuek4ydjRQQV9STzBoVVRDS2FOX0FiTlF4RlBKX1pwZGpQNGpZS0cwNGE3LTBXVE5GWWFLNmdjakUwZnVCU0gzUi1RYkx5ODhRNktjNGlrZGRDTVc5Y2ZSZnVLRlNFZzVjdjQ3TlcyQlVxYnEya0QtcVFBSU5nNlE?oc=5",
-   "date": "Sat, 05 Dec 2026 14:05:18 GMT",
-   "vu_le": "2026-12-05T14:10:35.157500+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN2hKdk1iMDBHOTItYkRLRnE1bUFKbXl6UjVVQld2QWlWWkFja2pTdWFWTjNDUTd4cDUwZ3FFb0pXQWJFTUdrcVBlbXVnTExOcjNpWnRENTY5M214VjRibk9veXI5dmhrUWhWaUJBSXVyUGhhYm5jbWVvVWpHVG5ackpNb1dFazNXeHRJNkh2cms0RE1ZZVkwQWR3ZVpnaEF1QWdaWVRDWkU3R19Lb1d5d2Z1bGxGN2M30gG4AUFVX3lxTFA3aEp2TWIwMEc5Mi1iREtGcTVtQUpteXpSNVVCV3ZBaVZaQWNralN1YVZOM0NRN3hwNTBncUVvSldBYkVNR2txUGVtdWdMTE5yM2ladEQ1NjkzbXhWNGJuT295cjl2aGtRaFZpQkFJdXJQaGFibmNtZW9VakdUblpySk1vV0VrM1d4dEk2SHZyazRETVllWTBBZHdlWmdoQXVBZ1pZVENaRTdHX0tvV3l3ZnVsbEY3Yzc?oc=5",
-   "date": "Sat, 05 Dec 2026 13:14:41 GMT",
    "vu_le": "2026-12-05T14:10:35.157500+00:00"
   }
  ],
