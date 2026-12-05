@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T01:50:35.550229+00:00",
+ "mis_a_jour": "2026-12-05T02:00:37.677455+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40444.04,
+   "prix": 40062.48,
    "devise": "EUR",
-   "jour_pct": -3.44,
-   "mois_pct": -43.54,
-   "volume": 142.6264115,
-   "volume_relatif": 0.35,
+   "jour_pct": -4.36,
+   "mois_pct": -44.07,
+   "volume": 160.33881441,
+   "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Could $25,000 Invested in Anthropic Help You Retire Early? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzFUbS16a1htZHlhNllpd2haRFMzWW5PMUJKcWNfaUFrTG03eF9vcl9oRDhzbnV0b0l4bFVOS0FFQjdIX1FXNHU5bkFsSHRBZmZtRXpTSEdZVnZFNlJtMXo3a2tXRDNHWHltZ3BScUF4c1Y2VUFMX3QwMHB2MkZTRTZhakNtY2J4aV9jWXIyVkNYT0tTNl9raXNsejA?oc=5",
+   "date": "Sat, 05 Dec 2026 00:52:00 GMT",
+   "vu_le": "2026-12-05T02:00:37.677455+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Bruxelles ouvre une enquête sur Anthropic et OpenAI... - Fortuneo",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVF4WExYeEF0eVV0QndpaEp1M1JHSTJCXzJITXhpRFdhMGRzSUFLcVY1clJiZkxMREtRYkx1WG1zbnZuWnFJU2lLOWMtdGFQdlkyVmVvdkl1U2xpZmp1NEJRdEZpM3BxM1MtdmlzeEJtZTZZYWkxREZDVUNWZG1VVTMyb3Q5UHVhbkpqWllTelNFUGZ5Z2RjR2pzOGJ6OVhSWExR0gGjAUFVX3lxTFBNUXhYTFh4QXR5VXRCd2loSnUzUkdJMkJfMkhNeGlEV2EwZHNJQUtxVjVyUmJmTExES1FiTHVYbXNudm5acUlTaUs5Yy10YVB2WTJWZW92SXVTbGlmanU0QlF0RmkzcHEzUy12aXN4Qm1lNllhaTFERkNVQ1ZkbVVVMzJvdDlQdWFuSmpaWVN6U0VQZnlnZGNHanM4Yno5WFJYTFE?oc=5",
+   "date": "Fri, 04 Dec 2026 18:53:00 GMT",
+   "vu_le": "2026-12-05T02:00:37.677455+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Les IA d'Anthropic et OpenAI mal protégées face au piratage... - Fortuneo",
@@ -6453,20 +6467,6 @@
    "titre": "Anthropic Stock Joins Nasdaq 100 As Encryption Warning Draws Attention - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSlVlQURkZXpPaTFsRTI2VzNYYWNQRURxQW9IYW5ITF9qc3ZfZDZ4aHp4VDl4US1QaUpldjFLcnZ2Umk1dks2a3p3djAxTVZDSnZCNFR5a3IzODdIU2hLei1taDU3QTI3eXphclZGVmpzQ2pMdmNDNkg4NU92MF96bTQzTHEtc0UwRktRbnJnOXIxOGdodXhKT242SER1Zw?oc=5",
    "date": "Fri, 04 Dec 2026 13:10:21 GMT",
-   "vu_le": "2026-12-04T13:40:36.093772+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI fait trembler Wall Street... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUTRXRzhNQTNWV09vakFxQU05QVFzX3pSNlJCOS1IMXJ1WGxzbC0zb0FZQlZ6Zlp4YVFLbFZLVmtQeHJMM0xqMmxjVmprYUc1MFI0OUwzdWtCZmZ1NmFTNm1ZY3pDZ21TU1FOMFo3Vk1LMkFJNkUwdFFpc2p2Qm85RnJkUXdpRXRKckHSAYoBQVVfeXFMT1E0V0c4TUEzVldPb2pBcUFNOUFRc196UjZSQjktSDFydVhsc2wtM29BWUJWemZaeGFRS2xWS1ZrUHhyTDNMajJsY1Zqa2FHNTBSNDlMM3VrQmZmdTZhUzZtWWN6Q2dtU1NRTjBaN1ZNSzJBSTZFMHRRaXNqdkJvOUZyZFF3aUV0SnJB?oc=5",
-   "date": "Fri, 04 Dec 2026 09:21:00 GMT",
-   "vu_le": "2026-12-04T13:40:36.093772+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "OpenAI revenue shortfall sends Nasdaq 100 futures down 2.2% - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT0prc1p1c1BwdUZpRVlMZGNuOFJpQUZmZDFIR2NFVWV5Qy1TWmZPa0hEdmdlX0J6dFlLSG9uZ1lhWkVJcmZ6RG5SNHplaEptSlRwbm1GVTd6aGJCRFBlalUyLS0yWkU0X0JnUWRILUxLRFBacXVYV3ZXVnVScHlEa2lFWGItb0dselpNYXJKZDhWU1ljdlczNnppTnVJd1FUX0JLR3dsRjV2dGx2QXNaSzZVcVA?oc=5",
-   "date": "Fri, 04 Dec 2026 10:27:10 GMT",
    "vu_le": "2026-12-04T13:40:36.093772+00:00"
   }
  ],
