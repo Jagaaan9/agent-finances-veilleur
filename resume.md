@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40566.4 EUR, jour -3.15 %, mois -43.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40642.53 EUR, jour -2.97 %, mois -43.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Introductions en bourse] Exclusive: South Africa’s PIC among four bidders who asked for more than the whole Dangote IPO - The Africa Report
+- [Petites valeurs en croissance] FedEx (FDX) Stock May Be 31% Undervalued On Fleet Renewal News - Simply Wall St
+- [Petites valeurs en croissance] Figure Technology Solutions (FIGR) Stock Looks Stretched After Its 40% Slump - Simply Wall St
+- [Petites valeurs en croissance] Equinox Gold (TSX:EQX) Posts Record Q3 Results, Is It A Bargain Or Fully Priced? - Simply Wall St
+- [Pays émergents] Aegon Ltd. (AEG) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia
 - [Résultats d'entreprises] Earnings Beat Change The Bull Case For CVS Health Stock (CVS) - Yahoo Finance
 - [Crypto] Ethereum Price Hits Coinbase Low Last Seen in January 2023 - Bitcoin Foundation
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 5, 2026 at 12am EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 5, 2026 at 12am EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] La Fed relèvera-t-elle ses taux d'intérêt si le marché du travail se détériore de manière « inquiétante » ? - Vietnam.vn
-- [Petites valeurs en croissance] UOB (SGX:U11) Stock Could Be 44% Undervalued As Excess Returns Stay Strong - Simply Wall St
-- [Crypto] XRP price at Dec 4, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Pays émergents] Indonesia Market Capitalization Climbs to $495 Billion Amid Reform Push - Jakarta Globe
-- [Crypto] SOL price on Dec 4, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Banques centrales et taux] Décision de la Fed le 9 décembre : le bitcoin avant le CPI - CryptoTicker.io

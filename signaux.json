@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T11:20:35.403746+00:00",
+ "mis_a_jour": "2026-12-05T11:30:35.825513+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40566.4,
+   "prix": 40642.53,
    "devise": "EUR",
-   "jour_pct": -3.15,
-   "mois_pct": -43.37,
-   "volume": 955.42928839,
-   "volume_relatif": 2.38,
+   "jour_pct": -2.97,
+   "mois_pct": -43.27,
+   "volume": 966.20646961,
+   "volume_relatif": 2.4,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Exclusive: South Africa’s PIC among four bidders who asked for more than the whole Dangote IPO - The Africa Report",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmZCVGgyc0gwSHBQeV8xeUZoTmJrc0gtMEswM0VkckNZdXI5ZC1xZVZyZ29heTM1UmRWdlZsMWFLYS1oRWc4QkE2aTdGSmRKYVpzWmNrNWRvTGJqWERQUlIwRWFPZ3VHVUVPZHJISHAyYkpWczJGWHBOcDYyNERUZXRyM1Fod3JlOFBFTzMtc3psOEp5b2duTExwMXUzT1JxajRUT3pFbGk3alA2aTYwQ3JWc2NTMk1mV2J1WThMOHlYM0VtWXhaQk0wN2Y?oc=5",
+   "date": "Fri, 04 Dec 2026 12:03:35 GMT",
+   "vu_le": "2026-12-05T11:30:35.825513+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "FedEx (FDX) Stock May Be 31% Undervalued On Fleet Renewal News - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRk16blJsRmJfSjBmY2FJSnVmRjdtWXZTZGl4VW81LWZXaUdnZjNsOHR5bDdJMkdCbjc5S09fNDNwV3JjUEhlalkwcG94eWtzVHowRHJBUnBHakVIaHJjX2t6QnNkejMtclVScVFLNERpZWNpb2hpQVBiZzJDdEo0SmxpOU4tSTV2emc3MWRHUGo4MEpvS1I2ZldjdFA5ZFZLMUZEUlVSSVR3YmFqN0lKUDl1dklEQ08wQVl4Q3Nhc09VSWE0?oc=5",
+   "date": "Sat, 05 Dec 2026 11:11:16 GMT",
+   "vu_le": "2026-12-05T11:30:35.825513+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Figure Technology Solutions (FIGR) Stock Looks Stretched After Its 40% Slump - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObE5zZkZKeGE4djFKRTJwWXpubnlWM0E3X3duQlFjSmNWV2hNd2xTWkR3Q2dHZXNhMi1qRTc1Z0JoTGJPdFRKY1p6MTlxRWpoRzRkVWNZdE9lVi1jazFlbENxWTBJbzJvRm42YmtjUmZBZW1RbDBIdTIwSnpQdmZfclh4a1ZEWTVkRHVxNDdrMFB6LVRfNXM2TmlyM0lRVUs1ZUp1Ylk2UVZZaENWU0NPTnVmVmNhUGFPWmItYWluTTkxendsSlZ4V1hrb2JEd0ZQTjRSZ3Z4YUFibmFhSVJBdVg0ZlMtdXloTnpWU1NjcWN6UdIB9wFBVV95cUxNNU1Edm95dU5RWWp2T2w4bGx0UUxqT19IWm43dkxvWWUzYXZyNGhFNGVLMHMzWUVGaG5PNzM0NzdqM1lIVGwyQzRjSDFjRlhLLVVWWmFTMVJEUDhIcTBkZmlpYjJXZURqbC1FaGkzemZ1NlhtS1hQbm44QUJJR0pTMjNKM2Q2c1g0bkEteDBwVlc3U1NhdmlWaTh1Y3cta3VQcGRGSGFNTHJDQmphQXRDQ2I0eDdEYVhsNzVScFg2V1ZZOS1SaS1mMnlYQVNqWThULXJPaHhmNGJoVG5YWHdaY29xM0YwblU0emlQZDRZdkZhTmlVdjRB?oc=5",
+   "date": "Sat, 05 Dec 2026 11:13:35 GMT",
+   "vu_le": "2026-12-05T11:30:35.825513+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Equinox Gold (TSX:EQX) Posts Record Q3 Results, Is It A Bargain Or Fully Priced? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPalk3c1BHRzkyckxYU0pYNGw3WHNESDZRSXA5V0lxSTVKOGNCdmF3bGFmU2l5ck9qb0VRQ2RaU21ybVpKeUN0MnZuQ01WQ25kMVBMcDA3SExvRTk3N3NrNkYxVWMtX3luZXM1b1RxVVlQTldoMHpvdk5iUkI1LUx4ZWc1dmVGQ3ZsVXEwbUFnRUFXWGNOYmMtdWVvVTFpWk9ZeUtQT3pnMnNqajZwNWhRcHZQcE11NGxfMmFDM2o3c0kwTktNejFqRVFNaUpoMEXSAdQBQVVfeXFMUFBlZGVwYkxoSGYyTXJ0ZDNpUkVGQVFTNDBFRWEzUmJRQS1zTlVRdjg5TkNnaE9oM2N1eGdkR1N4NVRtRmh1eGtKZTdQYkFMTlBVcGxBSDVVcFZNTlA5Y1gwX3VJUEhKYjFYT1oxX2pRb1RJNlg0Q3RSazNDbGRUV18xYWZ5NUQ1OFBjZnN3a3JOWlByalBWZ1Jram5tdVIyV1g2S2dZY3ZvcENVMk1vOXZqUXpMNU9GajA2NVMxUnlKZ1pSb2x5aGJ4Ylp1WVZJYkJZaXg?oc=5",
+   "date": "Sat, 05 Dec 2026 11:11:26 GMT",
+   "vu_le": "2026-12-05T11:30:35.825513+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Aegon Ltd. (AEG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfVnA1MVhQX3BKVUFWSGdnV3ZOLVVhMU13RFRGQnZzMWx3U25fMjRLb2ZiejhJZ2pFek01MHpNYWlrVjdXdWNLcUFydUM1NkNp?oc=5",
+   "date": "Fri, 04 Dec 2026 13:33:19 GMT",
+   "vu_le": "2026-12-05T11:30:35.825513+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqWXNEUW9kUTdnMk05bkozSkh4Z01GcjVqY3kwWW9SbjRSOUh3ZmJnOHhuM3BNNFJqQ3FCVElGTEhwUmllTWNxNE1pWlMwVEM5LUhQTm1tNEZzZDJnMjU2c2dzVjRuRGZlMjBZTXp3?oc=5",
    "date": "Fri, 04 Dec 2026 16:43:10 GMT",
    "vu_le": "2026-12-04T18:00:36.753601+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin's quantum scare puts investor confidence to the test as price hangs above $50K - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZXFCdHdrZTFyWThiaUl5UW9BTGRXc3g4eTN4a2JMS2luTmVoTTBfQTFWeWtnRnpGZDh6cmpCTVJjelZCejJKai1Da0RUQ0dhOTN3TGhSZXhrdE5MUFRzOXoxOFg5UjU4VWVxSnVNVG9lSWhJSnRsTzR6TlRWMDlOOGc1VDQ3c21IcU1pank3ZnJQcnlxcDV1QVBBa2RObl9oQ1NEZktxYURvQ0dfNnpxWDFmbXhpNXpXOE9uYTUtX1AyZlNVTkxXUlYtLTRRemxZSThrc2poZEZuTnRsTWNWcVdR?oc=5",
-   "date": "Fri, 04 Dec 2026 17:50:18 GMT",
-   "vu_le": "2026-12-04T18:00:36.753601+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
-   "date": "Fri, 04 Dec 2026 16:58:28 GMT",
-   "vu_le": "2026-12-04T17:50:36.491690+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Ruchir Sharma says 80% of global equity money is crowding into a US that is just 28% of world GDP - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwaV8zeENpc3owWnJOT1cxeU1wS2F0eDl5YlJOSjEyUWt4X0plNEtrRVlkZkZWZ2U5eHRaWGF1VWxBQVpqQUoxRDRPMl9QWHRGcS1GbE9pWVUzcEk?oc=5",
-   "date": "Fri, 04 Dec 2026 11:08:00 GMT",
-   "vu_le": "2026-12-04T17:50:36.491690+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN2dXQ3lHcGxRYjdIR0lhOHFUUzJmbDBLcHYwWTVNZHppTWN5ODduUnYtcWZXNzVFMmJxaGpUNkQxMWxxWXZIWmd2b2EzajBGVG9GcnNyMV94LXpwMU8zYlZrVlpCX2NjRFluQ3J3RVlvOGhNT09hbkgyXzBLOU80ZG5WVzNhTzFaZFRZZjlSM280VGhHS1phU3BJNDFGMTZrOWt3S09Za0R3R09NVGNtVm02eFQyUzNGTzc3NlgyZFR5Zw?oc=5",
-   "date": "Fri, 04 Dec 2026 15:17:00 GMT",
-   "vu_le": "2026-12-04T17:50:36.491690+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Where Will Anthropic Stock Be in 5 Years? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VLVFqRVcwS0g4cFJuNzRMYmZFMFBfT3dRZFBCWnNCYlhYNTgzOUpWU0VYeXRfVVJJOEJXT3ljUEltQ05URDdicUlsZm42eDJULTdhdk03OF9vcUdGRHh5VDFZbDN5T1doMGxMT0VJZzhTVTlRV00tag?oc=5",
-   "date": "Fri, 04 Dec 2026 17:14:00 GMT",
-   "vu_le": "2026-12-04T17:40:38.647325+00:00"
   }
  ],
  "erreurs": []
