@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T16:20:36.378600+00:00",
+ "mis_a_jour": "2026-12-05T16:30:35.352648+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39302.65,
+   "prix": 39281.99,
    "devise": "EUR",
-   "jour_pct": -6.17,
-   "mois_pct": -45.14,
-   "volume": 1517.30347156,
-   "volume_relatif": 3.77,
+   "jour_pct": -6.22,
+   "mois_pct": -45.16,
+   "volume": 1524.27767323,
+   "volume_relatif": 3.79,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le CAC 40 stoppe sa série, l'IA questionne encore - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONHFQYXFkd2RWTmVpMC00TXdTZERjZ2ZUY3g3cEduRkcwejk5eUdSYjBraEFhYXNJYzJfQndQV1RwYVNpb0xEOFV6Q2gzNEs3Zk01QUJPY09DMGpFYi05TjNRMXRHaFRfYVpndTNqcGlOalFSRTVTT2tzSVhYX3FpaVdESVVTR09HNFYyMVBjcGoyaC1NM2JtVGJ5bXRCTlgwMWNBQTN4WEoxY1ZjS1E?oc=5",
+   "date": "Fri, 04 Dec 2026 16:58:28 GMT",
+   "vu_le": "2026-12-05T16:30:35.352648+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "COFACE Cours Action COFA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16NnFKLUNBb0tJNklRWHRTMjZ6Mmkwekx1T2NNSlU4SmRGNVg4VUZzVlloRGxDdmRVTkJTX2NScFdLUFNrX1F2TktWNzYtWHZYUjhN?oc=5",
+   "date": "Sat, 05 Dec 2026 07:54:11 GMT",
+   "vu_le": "2026-12-05T16:30:35.352648+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Wall Street termine en nette baisse, Nvidia inquiète à nouveau - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTWpiQmpTQ1I2c29YZmNzanp0SzNPOEVra2FIekQ2a2JBUW9vTXc5aGswWlZEWGliUzdzX3c2T0ZfYk5IMTludEFrWHFQek5XNEg3YTRzRzZXd3NYZW5xM193TFEzMVoxdUZnNU1mVFVyMUlXSHNIMUNUNDJXd09rS0lrRlpteUlFajZaaVlnQUlhbHc1TnM3aW9maXh0NlRwcXZsaFY1YTFFcFUzcFdHbFNXeld2b3lWQkNOcXV3WDFfZ0xTUnJfY3VCLWFNWUFpaVVYV0Z4QWJmSTDSAdsBQVVfeXFMT01qYkJqU0NSNnNvWGZjc2p6dEszTzhFa2thSHpENmtiQVFvb013OWhrMFpWRFhpYlM3c193Nk9GX2JOSDE5bnRBa1hxUHpOVzRIN2E0c0c2V3dzWGVucTNfd0xRMzFaMXVGZzVNZlRVcjFJV0hzSDFDVDQyV3dPa0tJa0ZabXlJRWo2WmlZZ0FJYWx3NU5zN2lvZml4dDZUcHF2bGhWNWExRXBVM3BXR2xTV3pXdm95VkJDTnF1d1gxX2dMU1JyX2N1Qi1hTVlBaWlVWFdGeEFiZkkw?oc=5",
+   "date": "Fri, 04 Dec 2026 21:17:43 GMT",
+   "vu_le": "2026-12-05T16:30:35.352648+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Why SpaceX Stock Is Down Today - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmVDdnF4WDU2bDNBekJxNXdFV09hc0FsS28xcGpkR1I2dm5aUWRlUm9WTnRRV2NlT1dYbV9FYThLTDBHVUZLVFhacHBxMjZpWGtsbFFxZVBDY0xKY0c1SUllMzZnOGIxdjlHUG5kYVlSbjVyUUNNcHd3dnB6NUhYX0Z3RmUxa0xRN2huNUhEWjJlTWVlcUg3RUM1Tm43ZVBrWjgwVmxyejdpODZCSFV5a0RBWnZFZw?oc=5",
+   "date": "Fri, 04 Dec 2026 18:22:30 GMT",
+   "vu_le": "2026-12-05T16:30:35.352648+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Electro Optic Systems Holdings Limited (EOPSF) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96ZEw0ejlxblc0cTFOOGN1N0xYNFVzdk5DcGUyTHg4b0EzcmYzbG4zYjVhVTVZRVZ5bzNxcS1aY21PMDZsa2JUQ0R5NVZ2Nml6bGdV?oc=5",
+   "date": "Sat, 05 Dec 2026 10:39:42 GMT",
+   "vu_le": "2026-12-05T16:30:35.352648+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock (Dec 4, 2026) - www.sharewise.com",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU1ROMWs4SHNnN1M4SWF5bHk4TDlYR0tER3hTNGRBSG1oTjFhUHM1ejZsamx3TE8wbWtLQkpoSjlnbG9IZXhjLVBFY3Q0M1BYVU04NDhPRVcxWVFsaTlsUnotdC04MHVvcVVMQm1ZZ3BpNzZiY0ZWTmdFUklJMmR2ZzljOE5hMzdVYVE?oc=5",
    "date": "Fri, 04 Dec 2026 20:59:00 GMT",
    "vu_le": "2026-12-04T23:00:36.900373+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 5, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYTNiRE91cjY5bXhhOVFXVGZsaXdNdUR3bGVWSm0xc3BpaTZSWXhrejdpSXRfYVFJaTlaclJ1S2xYQ0lNRmQzOVBPMThQNDRjbUM4TUladWRBMmZNcnpfSXZ5N3FsX3RYbFZoUDNNVEtNMU8tRHJHWlozdk85WFVMMXNzR1A2ZEtOQ0RYU1VCdXdPVk5fVVZrNFIyUmhyNXVRbmlEQUhwT2hCSUdtQlhrdUxjdw?oc=5",
-   "date": "Fri, 04 Dec 2026 21:03:24 GMT",
-   "vu_le": "2026-12-04T23:00:36.900373+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les IA d'Anthropic et OpenAI mal protégées face au piratage - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSGpGSEtOUUdzaHBjRDdZNjdHblJIa2hBOVkySTJkSDFhaWtHYWFVdnhlNTZ1dW9raUZ0bTRZeTFUOHBQT2NwZGw5VWgxTkF0Y2IwSnFXZ1ZsMmtSLS1nWTRoLS03ajZWUzJrNmlSVHFfSG1fcENsYlhaRzlVRWFpMXJpWmwyOTZvRXNMaTVsOWhpdm95di1BZWJzQThlZ1FGZlhEa1cxeXhOZXViZDQ1YnFFM3RMRE5nZ2hjZWZia2hMei1vemxObzdLUFpiOEl2Nzl4OGRjUkfSAdgBQVVfeXFMTUhqRkhLTlFHc2hwY0Q3WTY3R25SSGtoQTlZMkkyZEgxYWlrR2FhVXZ4ZTU2dXVva2lGdG00WXkxVDhwUE9jcGRsOVVoMU5BdGNiMEpxV2dWbDJrUi0tZ1k0aC0tN2o2VlMyazZpUlRxX0htX3BDbGJYWkc5VUVhaTFyaVpsMjk2b0VzTGk1bDloaXZveXYtQWVic0E4ZWdRRmZYRGtXMXl4TmV1YmQ0NWJxRTN0TEROZ2doY2VmYmtoTHotb3psTm83S1BaYjhJdjc5eDhkY1JH?oc=5",
-   "date": "Fri, 04 Dec 2026 20:56:00 GMT",
-   "vu_le": "2026-12-04T22:50:35.657163+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le créateur de ChatGPT tente d'accélérer les rentrées d'argent avant l'IPO - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdzNpQzI5WXB6Wl8yYURmWDYyYzNaaXdpdk5PRldTX1VBT3Z4dEZWejZuNm42ZmgyWGI1Yno1b1FUbXY5WGhqVkVNcmVtWmlZRWZBSTFhVTlVdVY1NndLQmhlS2xDRGRWLWZmVU1Mb01TMi10SDUwTnYyNjRmcTVZdTl2N2lXaHd3Z2x2UjVuRVFiRkF2MGVCR29CaFBndEpnTjhrUzd4ZUNNUjlVdi1vcFNJbUxvRzZwd00zWG9GUThBeXhNSlk4UnNmWjZkZlg5?oc=5",
-   "date": "Fri, 04 Dec 2026 22:24:17 GMT",
-   "vu_le": "2026-12-04T22:50:35.657163+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Europe's Santa Claus rally gets a head start on Wall Street - www.marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQmF1WFN3clp2a09oVWgzazg3c3ozeEJfQ09PTF9fSlB4RkdmejZWajZURHlmX3ZZMG5TOUNOZnZtRENtVWRNTDgtRW9kaTR3clVlQkZzLVYxQjVqb2tIX1V4RUxRVVYtMXIxUGRjUkVfc2RWbU5tVnp1ZU1vbkljOWRLd0hBdVhSb1BzdXlsU2xha1RGSGNRZTlMcDNrRTRmMFNqX2pPNHp0Y0x3N2VSeEFR?oc=5",
-   "date": "Fri, 04 Dec 2026 22:07:08 GMT",
-   "vu_le": "2026-12-04T22:50:35.657163+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Agenda Economique Zonebourse : et revoilà la Fed ! - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQXFDZVJiVmhRQm56NU9OUFNwdGhkNWtaRDNZcXpDRmVJN1ZRcE55NUN3WTVDYU5acHJwY01wcDdPRG5sSGc3OEZKanpRVzdqLXJjUGRYcGJpdHJzeWk3RmZQb0MzdjZRcEExZUpWazNiMi02VGtoaVBVdEVqYndyRXJpZ0pjalhIWFR0NXVWT1N2MV9JNTE1Ulp0Rmg0NFFKVWc?oc=5",
-   "date": "Fri, 04 Dec 2026 16:43:11 GMT",
-   "vu_le": "2026-12-04T22:50:35.657163+00:00"
   }
  ],
  "erreurs": []
