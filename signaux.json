@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T07:30:35.060432+00:00",
+ "mis_a_jour": "2026-12-05T07:40:35.165747+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41746.09,
+   "prix": 41532.8,
    "devise": "EUR",
-   "jour_pct": -0.34,
-   "mois_pct": -41.72,
-   "volume": 417.74904204,
-   "volume_relatif": 1.04,
+   "jour_pct": -0.85,
+   "mois_pct": -42.02,
+   "volume": 441.18832114,
+   "volume_relatif": 1.1,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Foreign executives' concerns grow over China as US warns of risks - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVTMtelp2WGFlYWMzcExUdlR5UTBYQ2RoTndhZktGWEZFWHNIYy1XMmxLcmFqMTJaZlI1VTVzdlR6dXdXZDJlMmxDNzc0NzBDeGI3bTgwUEZVbXNvb2RVRElNUEp2dl9XTmMxUjhVWUhpOWwzclVSVHNvNlg4aHU5TXhGdzNNYkEtR1pEVnM4Z3RLOUd5X1Z5M3VIeW3SAaIBQVVfeXFMTk9aYVVpcnFuT1dDQ3c2cGJJTVpaQ3BFc2R6ZU95Rm9vYmt2bHpGT3ViT0FCTEdFV3NCTjlnbF9iZzd5U2dwbWx2QXdtVlMxVU9PSHg1dVNoNEtWZVoxRTB4TUE5b281aWJfZElIODJGclZ0NzBnY05lMGNKaXBnYlR6aHdrYkw0aE54TWJDWVpDUS1Sb29NNVhMemJYc1B6X3NR?oc=5",
+   "date": "Sat, 05 Dec 2026 04:58:46 GMT",
+   "vu_le": "2026-12-05T07:40:35.165747+00:00"
+  },
   {
    "sujet": "Crypto",
    "titre": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next? - Yahoo Finance",
@@ -6460,13 +6467,6 @@
    "titre": "Faible création d'emplois, faible taux de chômage: des signaux contradictoires pour la Fed - allnews.ch",
    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUkY3YVQ3U0pYQWlPaXdyWk5taHR5YUFYUFZYUnlrVDhKRXgzck1PbDY4VE1rRmllRE40b1NYM2w0dDNuSDFJNld2Vm84dUkzbUctXzVVYmlxUzFGZl9nT3pGZ2NramIyX2Q3UGVydjJ1bHpmb2x2OWVNd3RCNlNvVVozaDFpZWNGSFlOWHJPVkhLS0sxbmlGM1VBM1VxVDY3dElCUkNPdmFDOTZia1BuVV9PcTlPMy1OSWtPYUNwTVhhWFU0MTF6aGtR?oc=5",
    "date": "Fri, 04 Dec 2026 15:50:42 GMT",
-   "vu_le": "2026-12-04T16:00:37.852297+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Stock Futures Mostly Lower as Tech Jitters Return - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSVUxcTBIYl9lcnluV2NlS3ZJU2dzQWstV25Cc25RNXN2TDA1b2wyajZraW9fLS0zcW9aMFhNMTFZZ0NwdTBNOUdLWVYzTE5kWU90NlR0MGFUTnRvRTd2X05ubjNyY2RtbUxCOFlqcDlQSm9kLTBhRThSajlfNHdiekFGRC1Ra2tQS3ZSSnhVaGZBblMwRW1hUGNTelk?oc=5",
-   "date": "Fri, 04 Dec 2026 13:20:00 GMT",
    "vu_le": "2026-12-04T16:00:37.852297+00:00"
   }
  ],
