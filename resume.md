@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 126 USD, jour 4.1 %, mois 13.0 %
@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 38935.4 EUR, jour -7.05 %, mois -45.65 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39064 EUR, jour -6.74 %, mois -45.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO gave $1B income tax boost to California - Accounting Today
+- [Bourse de Paris et Europe] La Bourse de Paris montre sa résilience - Les Echos
+- [Chine et Asie] Show your passport: EU battery rules add costs and new China tensions - South China Morning Post
+- [Chine et Asie] Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Yahoo News Singapore
+- [Intelligence artificielle] Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager. - MarketWatch
+- [Défense, énergie, matières premières] European stocks slip on tech losses but head for weekly gains - وكالة سبأ
 - [Résultats d'entreprises] Earnings week recap: guidance drives reactions as beats alone fall short - Investing.com Canada
 - [Pays émergents] India Leads OECD Growth Outlook as Buffers Thin and AI Risk Looms - Briefs Finance
 - [Pays émergents] EM Currencies Recover After Soft US Jobs - Briefs Finance
@@ -455,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Vonovia (XTRA:VNA) Could Be 34% Undervalued As Bavaria Deal Fuels Growth Narrative - Simply Wall St
 - [Anthropic (FR)] Anthropic fera son entrée dans le Nasdaq 100 avant Noël - Bourse Direct
 - [Chine et Asie] Yum China Holdings, Inc. (09987.HK) repurchased 39,900 shares on the Hong Kong Stock Exchange on December 3. - Moomoo
-- [Intelligence artificielle] Clip: How China could use Nvidia's AI chips to bolster its military - PBS
-- [Petites valeurs en croissance] Sterling Infrastructure (STRL) Raised Its Outlook, Is The Stock Still Undervalued? - Simply Wall St
-- [Petites valeurs en croissance] Permian Resources (PR) After Strong Q3 Results Still Carries An Undervalued Narrative - Simply Wall St
-- [Pays émergents] What Does the Fidelity India Active ETF (ASX:FIIN) Offer Through Its Bottom-Up Research Approach? - Kalkine
-- [Pays émergents] Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs - The Straits Times
-- [Pays émergents] Beyond Indian Equities: 5 Reasons Why Global Diversification Matters for Investors - Dalal Street Investment Journal

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T13:50:41.170573+00:00",
+ "mis_a_jour": "2026-12-05T14:00:36.238434+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 38935.4,
+   "prix": 39064,
    "devise": "EUR",
-   "jour_pct": -7.05,
-   "mois_pct": -45.65,
-   "volume": 1290.18849311,
-   "volume_relatif": 3.21,
+   "jour_pct": -6.74,
+   "mois_pct": -45.47,
+   "volume": 1310.89907139,
+   "volume_relatif": 3.26,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic IPO gave $1B income tax boost to California - Accounting Today",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdEU1STZYLVpaVDRwUlJRcEtTRHc0azJjOUwzQzNDcDZOUEY3aTJLcWlHZzZSWmd3eWVjT2dfTGNxcHIyRFJsX3NYU1M5eFo0cGNjMThXQUtQZUkxRG91VjAxUkpobXlmZ2ozbUFSUU9PaG9ZUnpyOWpWbmdXX3JpeUF0bzlmZUk4WTNkbGZWZDZieVU0SFp5NWRRcmF6OHZ4dVY0?oc=5",
+   "date": "Fri, 04 Dec 2026 15:26:38 GMT",
+   "vu_le": "2026-12-05T14:00:36.238434+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris montre sa résilience - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR2J2anpHZ1lLQ1dERDVjbE51RUlqa3pfNVNRLVZER0F3dm9hQVpzQmk2WWlwTnNXUzJtcy05WGp2Sm5zYm12WDNMR1RFLU41UDVfelNRbklrUkIxSmZKTEZXZUYzQU9XRjJnWlRTWm12MDlEMDA1TmRtNW1lZ0VDTldWcDljNEhJZmRVV29XQ3dsVHQwWk55QjNoSFRkMkpTWUU3N25nYVhxOWo1UHRV?oc=5",
+   "date": "Fri, 04 Dec 2026 17:35:10 GMT",
+   "vu_le": "2026-12-05T14:00:36.238434+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Show your passport: EU battery rules add costs and new China tensions - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0gxb051MVZpN0hoOV9NOF9kbXpHa1RBaHpxbE5XQjZxM3hpNVAxVnRwMHdwUjZYcmFseGdJbUp6eVlxOEpPenlOTmcxcEtPdnpJaURuTldGRHNPMGRvTVBMOVlrY2dWTW1wUTBxWHQwZk9COE5ZTUNTQWlfZ1lBWUE1S05UQjBkeUFEVFlRTVF3eGxHY2FPNUxEQVljTTQ1M1RoS0c5aGdNYlRyZ3lzbU1pQWRXZzVtNnRmOXN4TU9Ndjlvd1BRVndjUG5SQmFMX0s40gHTAUFVX3lxTE5NM1ZtVUt1bVh0cmMzSWJzb0tURG9IMUJxSThkckFKeUxneS1zWHc3YWZmanZLZURfcTFOY1M1aHRCUkVyWU4zSGNWbmdibXotSVFkTnVDUnpOYk13SW9GN2FDTDJhVEZydm1HOUhNM3o1NGwyUVBJNTNPTlo3VUpZMnpTeGJFOVYySUVrR1Q4THFySk9mVFp2dlV5dXV5cjRUWVdaV0lIQ1VyMElhRjJORFF2NXkxLWlqOXFGWkFXRTBLRGZYQk96ZVBsU0t4YnpPc28?oc=5",
+   "date": "Sat, 05 Dec 2026 07:00:08 GMT",
+   "vu_le": "2026-12-05T14:00:36.238434+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Yahoo News Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFZjUkh1TGg2RVctU2dQeml1ZlZYSEdRSDd5LVBUYk1JR0FBNVJ2SjZJZk5uTXhlVVJBUXhmOTVsTTd5ZTdLbGp6X2pGbkRGOE9QNERfNFRlSnBlNnRneVhqSG1nUGtQQ3FRT2JzWnpqbnRjbXVRcmdfRjR4b1cwQU53?oc=5",
+   "date": "Sat, 05 Dec 2026 01:21:00 GMT",
+   "vu_le": "2026-12-05T14:00:36.238434+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager. - MarketWatch",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQanZ3NTJFSFJwMnA1UkxTVWF3ckV4MVd0LVhhU3VpWF9xQ0xZcmlULXgzMDU0dXN2S29qVm5IS0JUZWY0b1BKUEl3S29qTVEydHNRLVdWUGpCaGQ0WTMxZWd5Um9HYXUzQU4wT08tRE1lb0JPNWt4WkgwRnoyV2JNamx5Y2JBRzM1MExHN05MUHRERzdEMUJ3V1hlX2ZySnlWNkJidEY1dGNsZW8xc3ZOdDJiMUZSaWw3RDlEZ1hDNmhoSHk4XzRsQVlFcw?oc=5",
+   "date": "Sat, 05 Dec 2026 13:31:00 GMT",
+   "vu_le": "2026-12-05T14:00:36.238434+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "European stocks slip on tech losses but head for weekly gains - وكالة سبأ",
+   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBsdzhoY1BjazVNb0Y4czc1b0lQNGo2d1RuZWNEX0hNLWZjRk9qWTRlSVdmQ1JhdzRLT05uWW91RGxwaml5Z2ltYW5NVlVqU0U?oc=5",
+   "date": "Fri, 04 Dec 2026 14:06:59 GMT",
+   "vu_le": "2026-12-05T14:00:36.238434+00:00"
+  },
+  {
    "sujet": "Résultats d'entreprises",
    "titre": "Earnings week recap: guidance drives reactions as beats alone fall short - Investing.com Canada",
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMXpBMnA5VEpEdWtTRWprUS05cDIweWdkZGNpb0dzekc2Wm5SeEQzeEI0Z2NWWjBpMVh2QUZzZDF4YUsyVE1XV0s2ZlRpei1UYlhDVmVkSlA0VjVidVFBa1FYMzJiTkg1ZDZ6XzFfemtzaC05SG1CRnZzT2tDUGdWZ1N5Mkd1T2RWV0VtZ0owZ1h4aENZUW1tbHdGdUxJVE9BTmk4b0ZNX2lybUJNWGFZdFpZVHNWRGZGNGkzbUhPc1o5TjZfYzVRSHBKMnU?oc=5",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQk9OTXYxek5zZWxVaEZXR2JaemlNcjF5dFR4d0NXR0hUT0xLMUdibVNncmxfTDhESkRIZ1BGVkgxUEV6dXBvck01aGVpem1scy1vZG41WVBRQUdJaWFKZFlESFpKR3E4Mm55YzNFS1VReHN1OU51OFlfMExNME1JNGJQTVNHY0FEWFpjTTA0MWcyRzVEQVVhbTlXaG5VOTFDSEFQUGY0Mjh0NzJOX0ZfOC1oUVY2UWNtRmtFYg?oc=5",
    "date": "Fri, 04 Dec 2026 19:05:00 GMT",
    "vu_le": "2026-12-04T19:20:38.721607+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "ii view: emerging markets trigger Vodafone profit upgrade - Interactive Investor",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPaHppMXZUOF8zSjU0Ny1rdXBPMV9TZHRhRVZFcEEwV0NkNDBGNlU2WmhMOWxxX3c1ajhpWXFBWFFabTJzd0QyZ3lUSXNwSEIxbXZlRWxpMjdLY1V4Tlpmc3V3aVFscXdSUHVDUUJqLUNhVmpGdlU4VUtjS200N0JrQ01sM1BnQ3o5SVc2N3FUN0xhTkJ5cldacm9hZTRRQWo3STI1WHluTWl6dw?oc=5",
-   "date": "Fri, 04 Dec 2026 15:48:00 GMT",
-   "vu_le": "2026-12-04T19:20:38.721607+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSmN2N2t2Q1BHbzZadFB4d2d4OUU0aGkzRFlndWVpS3dGR3ZXNHBLTkJaNWYzOFI1WHJ2ODJPd01ITGJuWnVmLVQyNW5YUUxHTk4wT2NjeEZzQXpqQTNlOWxBdVlBOTBUc3h3ZnRXbXpzS3MzLW1nd3oyRi1tdDc2VVczOE5VSm1DVkUzVGxiLVpoWXp0VlA4VDNZWkFqQ3paWkRDNW43VWNRekx1WFFPNnJrZ1ZmamkzX3hwNmNvdHV3RDhOYWxTbnp5X2QxUVQ3bUQ3WXlMalYxckJWRzhROE83dW9zZw?oc=5",
-   "date": "Fri, 04 Dec 2026 17:26:19 GMT",
-   "vu_le": "2026-12-04T19:20:38.721607+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Is Up 45.8% in a Week. Here's What It Has to Deliver Next. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHNfeFR0NkpLdjRqQUV0c1NLTldjcVkwOWNaQWtwWkpJaDFHa3Fmbm44OGJ3TmFJVGR2ajFOSTVsS3RwaHkxY2R3c2dFZGhLME5BU3BsbmtseFBaR1RJYUU0aE9CWEhLNWQwaHo5S0gzYnE5eV9oUktpSDRLejVpWl9EbU1XOWdaLUNoOTgtS3dHSldQSmY3SW5tdHlYbUlpNTR3WGJha3d6dFVfZXlVLXhKZWU?oc=5",
-   "date": "Fri, 04 Dec 2026 19:00:02 GMT",
-   "vu_le": "2026-12-04T19:10:36.415718+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bruxelles ouvre une enquête sur Anthropic et OpenAI - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcXRMZ2dLbjhZUFhQUUUxc041QjY2UDZQdmRMbHZyRUNRMnlVUnk2YzlYbTNjUHY2cWZzYmxHa1hBZ2ZyRnNLQ3UySHYxNlpnbncyZ29xUmhpTU02TTJlSG1lVXRCSXU4Ul83V2hwUjd4SDBOTFY4V19XS2dyU0ZESjlueGx1WjF3Uk5hSzM5X2VjZXVfT19DUkFYTmJuNE56N184bHBoaHhKbm5UWGRMdw?oc=5",
-   "date": "Fri, 04 Dec 2026 18:55:24 GMT",
-   "vu_le": "2026-12-04T19:10:36.415718+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese AI startups halt Hong Kong IPO plans after Shanghai party chief's downfall - clb.org.hk",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLXlWeDl0Uy0wLWRYSGFfY3dSaHRBVlF2ZEFfSW5vMzIwTVAzOWJQZnNSdkRHNEV2aHRueDd6d0YxZ2JhSXNWQzNmdXBzOVhUbmJPeHgyNTQ5TnhEVVBBZlZQS2FmSy1rYm9LNlN4eFpxMVhkSkp3bGVEQXU2NGp4TjA0anFjRWlZa1ZsNGhGYWx3b2pGQmplbVdQZHVpdw?oc=5",
-   "date": "Fri, 04 Dec 2026 13:50:35 GMT",
-   "vu_le": "2026-12-04T19:10:36.415718+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Blackstone private credit fund redemption requests dip in fourth quarter - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdFlwcDgzMF9KNDhTbkVydGpMd1dCTmRnYVZqanZCa01GUGZvekQ3QlVwdUNWclNWNHVuYzNqMGtGdHQwaF9wWHVKeGxkODJERlhDcUU2d0xCM3RqZ01BM2xmSlhtcDRNV3BnR0dQSnVlMW85RXUzUHY0ZnpKY3dQS1pZUzJDT3JLLXhjOHdCMU94NzFvajlQMFhXSVZSTzlSYVZBelpHUThUSjQzTnplU2F3UE40ZWhMUFZqMnhCV0xpU2RaUjhrSEM0YnRKNzE1dnllcnFKb0M5elgxUlBzRTk4Y9IB6AFBVV95cUxNNVBNVkZXRkJyZUNLWHhhcWhxZzE2ajMwSGhfQTVDQi16Y0hSNnBMUndCMWlpOFdLUEhhV3J1TGU4el8tQ1hMT3g5dXg3cm1uWU9YXzFGdmlRUmNXX2kxaXJuTk1IQXFZSzl6MXpfejNOMlFUQ2ZlQXVNYXFKWDNDNHpLWGRoWFh0MUpHc2M1NkZzRWtTYnRlVW1uVWtxa1htOGhhRDh3R1lIWXo0VVZreG5PaWlpZXdsVE5ybmtfdFpiODZLc2hLNHRkc3FDYnRXWDl3Y0FsOGRzYVYtSTF6TjNmMzlzQURS?oc=5",
-   "date": "Fri, 04 Dec 2026 14:56:19 GMT",
-   "vu_le": "2026-12-04T19:10:36.415718+00:00"
   }
  ],
  "erreurs": []
