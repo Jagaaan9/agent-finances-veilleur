@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41536.61 EUR, jour -0.84 %, mois -42.02 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41481.33 EUR, jour -0.97 %, mois -42.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic fera son entrée dans le Nasdaq 100 avant Noël - Bourse Direct
+- [Chine et Asie] Yum China Holdings, Inc. (09987.HK) repurchased 39,900 shares on the Hong Kong Stock Exchange on December 3. - Moomoo
+- [Intelligence artificielle] Clip: How China could use Nvidia's AI chips to bolster its military - PBS
+- [Petites valeurs en croissance] Sterling Infrastructure (STRL) Raised Its Outlook, Is The Stock Still Undervalued? - Simply Wall St
+- [Petites valeurs en croissance] Permian Resources (PR) After Strong Q3 Results Still Carries An Undervalued Narrative - Simply Wall St
+- [Pays émergents] What Does the Fidelity India Active ETF (ASX:FIIN) Offer Through Its Bottom-Up Research Approach? - Kalkine
 - [Pays émergents] Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs - The Straits Times
 - [Pays émergents] Beyond Indian Equities: 5 Reasons Why Global Diversification Matters for Investors - Dalal Street Investment Journal
 - [Crypto] Why Is Bitcoin Dropping? 14% Fall as Futures Selling Hits - Bitcoin Foundation
@@ -455,11 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Investors agree to pay $10 for each share-and-warrant unit if the Bluerock (BLRK) and Yellow.ai deal closes. - Stock Titan
 - [Résultats d'entreprises] JetBlue Airways Sees Resilient Demand, Growing Confidence in 2028 Profit Goal - Yahoo Finance
 - [Pays émergents] Which Emerging Markets Are Truly Investable? Regulators Can Strengthen Their Case - CFA Institute Research and Policy Center
-- [Crypto] Bitcoin faces a race against time to prepare for quantum threat - CNBC
-- [Crypto] Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - The Motley Fool
-- [Intelligence artificielle] Drops for Nvidia and other AI stocks erase Wall Street’s gain for the week - The Business Journal
-- [Intelligence artificielle] 5 Top AI Semiconductor Stocks to Buy for 2027 - Yahoo Finance
-- [Rachats et fusions] Oak View Group Eyes Early Oakland Arena Takeover as Coliseum Sale Drags On - TicketNews
-- [Rachats et fusions] SPKL amends S-4 for ZincFive merger, Amendment No. 3 - Quantisnow
-
-Sources indisponibles ce passage : 1 (exemple : actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests)

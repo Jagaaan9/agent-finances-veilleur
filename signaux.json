@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T07:00:36.202786+00:00",
+ "mis_a_jour": "2026-12-05T07:10:36.248496+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41536.61,
+   "prix": 41481.33,
    "devise": "EUR",
-   "jour_pct": -0.84,
-   "mois_pct": -42.02,
-   "volume": 371.48543229,
-   "volume_relatif": 0.92,
+   "jour_pct": -0.97,
+   "mois_pct": -42.09,
+   "volume": 391.08100621,
+   "volume_relatif": 0.97,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic fera son entrée dans le Nasdaq 100 avant Noël - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNdkFBWFM2V0VsWmUtMWxRSUR1bXN5b0Rmc3FKUlZtNHRnZnZ1cGNGSlV4Tl81SFdHdlljRTg1aDVpYm04cHVJcW13QUZzQ0ZyYkQxSE5mU0VwQ0ZvRlB5VXF6VS1uMTBqc3dEVTNXbFlyNzBDVllya3ZBa2ZUcmRLajAyUE5Pb3paLWZ2dDFhS1NoRWpvOXJNN01UazV6SG8xclpLdFZIU1JDMS1CRHFwRHloenZrVmdtWGNJYWROT0Q3c2FtT2hzay1jdjFnY3l3UVVmcENmUGRXRElSUXRoZHREMEZzWHRON2k2OFYyZE1TZHh2cGxUR0NWNmlUVTlXZ2xYdUpIMHY0Z0RYLUdBaw?oc=5",
+   "date": "Fri, 04 Dec 2026 19:10:00 GMT",
+   "vu_le": "2026-12-05T07:10:36.248496+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Yum China Holdings, Inc. (09987.HK) repurchased 39,900 shares on the Hong Kong Stock Exchange on December 3. - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORDlQWHgtejdYOEVfTDRnTjBzbFQ2d1czeVM4NXB4bC0xX3F5V085ZGlyQ05VUWt3dmZZdUZHcTdyekwzZVRjbnlTTlg2VWRwci1LU1BidnRzVDdLZ3Y4Z25SakRUb3FyVjNsMzg1S3FBc0lMZFNRMXQ4OHZiNGJhU3dDVDlEN0o5QkJUQUJZWnQxdTBQQm55VHQxWnQwWWZzWW1PdXBB?oc=5",
+   "date": "Fri, 04 Dec 2026 10:05:43 GMT",
+   "vu_le": "2026-12-05T07:10:36.248496+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Clip: How China could use Nvidia's AI chips to bolster its military - PBS",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMmRQbWNSMHdCREk4Yk92cFlWeHI3NG1DbExycE1YdGZubWd1ZFhtN0llaWl3N2JKa1kwaERzV0lXUW14emFWTkF5aEsyWFpBeWNySUF0dDZrajNyTHJzNjNHQkl6bFp3Ty1tN01pS2VBald2YzJBaU1wdEtTM3NGT0M0S2JsYnl2bmt4aUlsQkNvUHRhZF9QazdsZWt6SXZzYmhCNU5kZGU0V2FqTnRrTWJTVHI?oc=5",
+   "date": "Sat, 05 Dec 2026 01:30:00 GMT",
+   "vu_le": "2026-12-05T07:10:36.248496+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Sterling Infrastructure (STRL) Raised Its Outlook, Is The Stock Still Undervalued? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ3AxekFPZkI3dkxpdTRORzEwdEhad09rWlpUMWh6a1dzZ1BJSVJVQy0zMkNIN0NabkFtUEpwTGNkYkJnWTFfYWhJRlRIT1ozTGNuWXlwN3o1Uk82dDZ0VWNROThGclRyS091SWpmU2Y2NnhyQ3U1YW4zLTZGSHdsUkQxSE5xLWc3b1JQb1dQaHZhSmRpSnJ3MjFwM2w4TXBTZTBOOUQ2NmZFcU9TNTNoZHc0MDMyMTNrLThrdWdpTXFZTDE0ck9zUEs5WjNraWpla0RldjA4WkZiZzhwT3Q3ddIB5gFBVV95cUxPeWRhdGQ4OVRUSU5MQ290dHlqeDl3Vl81Z3F5RG9QYjBKWU5sQ0M1QmRsLUJab1cxQVNNTGt4RDRRUUw4c25UTTZLUTROdXN1ZjgyeU9iUzZGcm9zWTVHdnoxcTZhemh2QkY4VE1TaU04VFhKeWk5WXM1N2RwMHV0a09rRUczMV9HeTJCdTRjZkhUNlVIeUxBV0t4TU91YjA1SkF6ZFNtUG9DOHAyX05nTXJpYUg0UlBLazBvNWl0NTZGM0xYTlMzZjVNRXZxWVdjNW1oVlhVc29MbjJnVC1kSDZzaHVzZw?oc=5",
+   "date": "Sat, 05 Dec 2026 02:09:43 GMT",
+   "vu_le": "2026-12-05T07:10:36.248496+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Permian Resources (PR) After Strong Q3 Results Still Carries An Undervalued Narrative - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN1NaZjNkMTk2ZmJ0MUNpQ29aYlhyWTdwRE5pZmwtZ1BISk9NSzllYWhyVlc1UUJ1Nm5NaVpOcnU2ekxpOVBJUXdoaHNNaWFSSzNqb0NSdldOVVlnSmgza25LbW16ckFHS1AwaDhpWUxXWjVOWVQ1Y0NCRktlVHpHdVZ1ZnVSa1VMaXdSVlFpZ0NaNFNqbXpaWEhnUWxuTVI3eFl3T1RoWDF4bjdLOV9rQ3FEYmIzZ3ZDdzVUQjJZTG5RcExSZk5NbzlB0gHPAUFVX3lxTE90ZDFDUWM3Z3JGVVFuSUJXWEhsVF9FNXpNRHVGeXFkRkVOOFhZQ29rMW9jX29QOFRNOWR1RHFlS3VNZGdORE9qNG85X21QVFhKNmxVRW5QRFR2M0c5Nl9Pb1NHWWFiNEJHYnMyTGJ6NFg3eWN2TGpzX1dYZFJ0QTRkdFRYMWgxaXdVZkQ4T0VlS2g4THdBY1F5SDNtUllUWmJLb3J5NTQ3ZUkxOVJMRnZpb09VaWVxbk44UG5jRnBkWjA5Z01qUEN5SFJkT3RaSQ?oc=5",
+   "date": "Sat, 05 Dec 2026 01:11:08 GMT",
+   "vu_le": "2026-12-05T07:10:36.248496+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "What Does the Fidelity India Active ETF (ASX:FIIN) Offer Through Its Bottom-Up Research Approach? - Kalkine",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT2JWM3NfLW02NU5OVGJEQVlBSjlKMmxaNlpDZV9OaGlwVXdsMDBLRVhHZmQ0WVNCQVFYV3FIaTNFel9YUzZyY2YxQTF6QVJCTVNJVW81bVN4TEZkRzQwZDlnWlMwUkJIZllLWVNtYUlpUWtlc0YwcGw1dlRoUkZfenJrMEtxX1hHMzU2RXRld2o3NmVtaXZlUFhSRzhQTnlzY0NnNmpTZjB0SUVQMjU2Q19tbmR2R2ZwckpONjZfNWotVExQbDh2YkZoYVc0Wmk5T3FDR1FB?oc=5",
+   "date": "Fri, 04 Dec 2026 08:27:00 GMT",
+   "vu_le": "2026-12-05T07:10:36.248496+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs - The Straits Times",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObmtBSWM2aFIxUnJoT1IwSjktX2h4b003bnhWVUg2b1VMcGJlUnJIOEtLYTY5Z0FuelM0U3ZIUEprRk5QZjRXQzlaTEx1QTRoM1d6TlctQl9DRGwtd0NRWGVZd0xtNFZqTmNMaXU2akRXZHNkbEdEekhxZnd2NEtwdzFfVXRZa2dwZlA3UmRBcnJXZ0EwQnotcktiRUxSa3pIV1pTdHZOZUkzRUNWaWNUb3ZIRnpxeDZpbS1BelBEaHlKcnlVaW8yLUlnMWpMdw?oc=5",
@@ -6426,51 +6468,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNS1hqOVhiQjdDcTY0X25ZOVU2aVZITTRHMHUwalliaWIxeGxQMElMMFlhV3liVmtjY1NycDJuanVUWnlPV3JZcjVRZk9rYU5lNHZZX3BXWTlOUXdOc3BBMF9zVlRSRnMwZmVOVWVNekNlQkJlVmZtSTBjYzZOLVJaNmZhb1Q1b19pSGc?oc=5",
    "date": "Fri, 04 Dec 2026 14:46:17 GMT",
    "vu_le": "2026-12-04T16:00:37.852297+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia \"core\" partner is part-owned by China, has links to its military - CBS News",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObVhBVkxBZzhrUFc0WXlQZmhwVUN3VVlHVDBVUVRmMmp1S1o0cUE0azNRcktuNThkQVB6ak9LSUZIVlBYYlNxbW1fdldMTkJfZGZ0NGk5WFBfZE1QOVROX2syWVVhT1hhb3ZtLV9iY3JURkpDVElxOUZWd1Bib1d2dk5BWm5IVXBiTHlMcDBnT25tR2EwNmc?oc=5",
-   "date": "Fri, 04 Dec 2026 15:47:45 GMT",
-   "vu_le": "2026-12-04T15:50:37.692768+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia and other AI stocks drag down Wall Street, even as most US stocks rise - Hartford Courant",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrdFhCZmhRN25HT0R0bDFkajFEcE0xSlg4SXBPUnk0VXhhMW5MYm1CeVRUVkhYRW5kSEJVMlZQcmNKNmtMdHVhTDZxUGhfZ0ltUC1qOXB6TTFvQzE5QzROUlp3RFB3QmFEVmdueVVNeGtDZw?oc=5",
-   "date": "Fri, 04 Dec 2026 15:18:57 GMT",
-   "vu_le": "2026-12-04T15:50:37.692768+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Falls Back Below $51,000 -- Market Talk - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbWUtTV9Nd0M1M1hyM3Qzd1NqV3B0S083LUIwYTVqcVMtTER2dHBUZXJkNzUxb1hRUmdyQU16YzlXY1pKcUNlZ0R3blZSWjMwUF9Sc1hmemhHejhCakE5Si01aDJxbG5LRmI2NnFBM3NhUzRYcE1qRnBrOERVQ1Jabkl6YU1kdnlKZ3M0S0lKVQ?oc=5",
-   "date": "Fri, 04 Dec 2026 15:46:01 GMT",
-   "vu_le": "2026-12-04T15:50:37.692768+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic fera son entrée dans le Nasdaq 100 avant Noël - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTl9VRFlLdWdwMGE4WG9ObTJHeGRRU0dfZ0xFRGw0OEg4cklubWYxVDFSeEdZM3dOVVFKdnB5cWplMURvU3FYVlV1c1Z2VDlOU3FlNU82Vlo2RmdWNDFOT0ZSYXlHbkMybHkxbEQxSTZpQkl0MGR1cFJXcWYzeUpQcWdYcmxOQ18zdEVjQVptR1UwcVRHRU1YZVZnQTA1ay1oc1NhdjliUDJ6ZUpUM21DLVVMNVBZS3NKM3FjWjJVOHBuck5yTUFNWG14WkdhMFNtNFRFeGFXbEJnQUVPMkljbzFyNk42azlieXNqRDFWMllaRzZpNUVtTHVlUjFmWG9PMHN4RFhVaw?oc=5",
-   "date": "Fri, 04 Dec 2026 10:45:00 GMT",
-   "vu_le": "2026-12-04T15:40:35.907209+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L’IPO d’Anthropic rapporte 60 millions de dollars à la ville New York - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdXF1UEV0M0hOb24yZXh3X1NsMWdtYk1iWnhRNEVLZTY5eTZkMUMwdHAyNVc0ZnhXOS1PQk1JUTVlMWhTa1JFTFBqODFVUXRWWkN0dzVjSUlPR1RyUTd5V2FnVHJBZG55dFZYcl9KTFg3blpDbkREZlhLQVhod3pYbk91R050ZlYyQWNuSXlLWXFpX0hEcWo4eUNXdWNrUEl4VzlEbk9fTk95LVpmaGh6RWI1TlY4d0VLZkRnZURtdw?oc=5",
-   "date": "Fri, 04 Dec 2026 15:29:00 GMT",
-   "vu_le": "2026-12-04T15:40:35.907209+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Opinion: There are now enough ‘buy’ signals to bet on a stock market rally — but there’s one problem - MarketWatch",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX2UzLTV2aEVXenBsWExXSEpRcGJxcVhaaHBqRXdGTmR0VF9nVHRYdlU3b1g0ajF2Ri1qTTJrejlZU0tNQ0NfcVlzaEp6TmYyUG5WNFhjczJMWFdYUlk2amNWeGlTa3czN3J1MzdvWDJGRDlKdmFydVZPZkI1MXVIbEdnUExYOEl5dE13VzkyNFNSRS1NNXNXY0VUeXdFRHhTUTlkVFFLTGZ1U2tLVUljaXVGY1MwV3VZbm1rTWc3dXFRWU5KN1JDMA?oc=5",
-   "date": "Fri, 04 Dec 2026 14:47:00 GMT",
-   "vu_le": "2026-12-04T15:40:35.907209+00:00"
   }
  ],
- "erreurs": [
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
