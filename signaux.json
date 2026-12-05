@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T19:20:34.895814+00:00",
+ "mis_a_jour": "2026-12-05T19:30:36.634734+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39922.82,
+   "prix": 40030.78,
    "devise": "EUR",
-   "jour_pct": -4.69,
-   "mois_pct": -44.27,
-   "volume": 1720.38257943,
-   "volume_relatif": 4.28,
+   "jour_pct": -4.43,
+   "mois_pct": -44.12,
+   "volume": 1722.94406752,
+   "volume_relatif": 4.29,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Global Markets Weekly Review: European, Australian and Canadian Equities Rally, While AI Sell-Off Weighs on Wall Street - Hindusthan Samachar English",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0k5TEIwaEVnYllyU3lRWXQ5SGptNndtMTRkUmpnSmhnN0hzWVJEYUdKMS02MkYyV2dEV3Q1TXhrQUhxVGE3VTYxMnpYVXBWNGsydHZaUEMxZmVvbDdUbnFrVmFPaHNxOXdPNXNhQWFsNlBQc2FCbGNKa1pMaUtHVVVNTy1mZmJYazFGSw?oc=5",
+   "date": "Sat, 05 Dec 2026 13:15:54 GMT",
+   "vu_le": "2026-12-05T19:30:36.634734+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Défense : l'UE débloque 1,71 MdEUR pour les équipements militaires ukrainiens - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQSVVtVmg1LWM1QkU2SDc4cjN2OThhWHFoOVpXMng5LVY4aW5wZUQ3VmNFcExTSkNsZlNTQzFEMnNVWTU0eFF5bHpFclp2d1QzV2VraE5qNzhkUGJoYkF3T1V1YkV4aXFYWmE3clVhSGZiVnRQZ0hPeThfZnQ3b3lUODU3cEE2UkhBaFZCUVlsazcySUhpLWowM1B1R3gwMzFISENYZ1dsa3AzWGd3RkdtdkJXSExtczRSM0c2VG5SQXhBSnc0VjRsSkMyWnFKcFdPRk1adW9IUThKQ2VSLVRRY2dLQ3RiRDVqNnRuTUx3RmY0M2NOMDVXWkp1ZnRUNmFaUGtFTkZ5dmhxQ0Z4TEZUOXo1eWhveHFjaUFMckFqdlMydw?oc=5",
+   "date": "Sat, 05 Dec 2026 17:41:47 GMT",
+   "vu_le": "2026-12-05T19:30:36.634734+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Austin M&A wrap: Young startup sells for $2B, a $44B cybersecurity merger and more - The Business Journals",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGlpX0QtME5TMUxvbmctdjRaRmx3MGNaVEpCTjJUMkVvRk01bExxZkVYbjBUUTJub1pKNUlPcW1rcmEyQlRHelo4WWdBM1dRWkN2M3hJQk5MaDM5SVdhM3E1TFd5NXZoODh5dVhTd2pJUmVtQVN4SjVCVHVWZ0RvMEE2bGp3bVFlTUw1Zy04ZGs0SVZlMk1obmZlb0w?oc=5",
+   "date": "Fri, 04 Dec 2026 19:34:00 GMT",
+   "vu_le": "2026-12-05T19:30:36.634734+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Hinge Health (HNGE) Undervalued Or Is Its Fast Growth Already Priced In? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZWFLczhVVldrSVlQWE1jV0g5U1pvbU1QSzBSZkc0OWp0dFlOaEtoanlXT3JDelFTV3RRdTNFS3J4Zk9xNU9TUzhleWZZcG41TDM5RTlBX29wMzU2LWNSam1URHp5SUNyVVo2RWxrdUhwMWVJZzBXa3R0ZUk5Zk5SQjdOSUZrYnBQNUJ1MjVNbGgySWNjWFVHczNvMGIyc3FIbGNPd0h4UUtPWU9FdnhCS1NSaThUalNLYURnb0NMX0N3WEVyOEpERjcwQdIB0AFBVV95cUxOUmR4czJxaEtHUnJhQUFrRGtnbGZHdE5rbUlLNElTYy1yZnRjWl9SWHVQTTFMcVRqaV9uT3lVcUVFMm5YMGsyZ29FNDh4Rkw2THFDWmNWZnpLRFlLZlgwMWlPcllES2pJaDJTOHBkek0tNmdyc3F3YXBTMl9VaVJvV1IwU195T1FVdkpRcW85eS0xbGI5dFMtemdUbTJpd2JxckxoRG5QcjNJalRBUnJqckcwSmwtdklITzF0SDdpVDN6WktwLUhPV0dOckxDeXVK?oc=5",
+   "date": "Sat, 05 Dec 2026 19:09:44 GMT",
+   "vu_le": "2026-12-05T19:30:36.634734+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV2RFNnNLdUlVZTBFZGh1VzFmbHBKUTVCMlBjMV9KOGRpYWZZVUM2Z2lWTk50Si1qd05hNmZOdjVRWUxyVENrMEdSWXo0YmE0SUpQSDdCZUJFNml3UEhnUGVTSFU2c1laUmk0QjJlZ1AzYVpuR2owY2NKZG9uM1pzUm93alRKQmZta1Y5WFdDdmR6U25DMGZ0NFNSQWZ1TjIzcUlRY2hfa3k0bmp3?oc=5",
+   "date": "Sat, 05 Dec 2026 18:16:01 GMT",
+   "vu_le": "2026-12-05T19:30:36.634734+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Is Up 45.8% in a Week. Here's What It Has to Deliver Next. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJOVnk3WTRNOEVVN001ZWpzTzhZdldnOEhVM2duOG1hUGhkYTN6S0RJUGdWckZlYTZLWUo2Y1dpTVBsQXZaU1g0VUtXcjRDXzRRRHM3UHBxUlRuLUg4eUlkWVlNUTRwb1N0QTNfaWNSaGNGa1Q1cWEteEVFdDN5S1ZpNTJyMnlwNVpFdGJWUi0yOXJaMEVtb21IYldESWczaWpmbE9kV1NhVHBObFVuQU9sUDFscDNabjZqWFBkdWx0MktNSUFUeTl2Y2lRMGZlc0V3VW1BX1BZZGw1YXR1aDJjQWY?oc=5",
@@ -6432,41 +6467,6 @@
    "titre": "Anthropic fera son entrée dans le Nasdaq 100 avant Noël - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNdkFBWFM2V0VsWmUtMWxRSUR1bXN5b0Rmc3FKUlZtNHRnZnZ1cGNGSlV4Tl81SFdHdlljRTg1aDVpYm04cHVJcW13QUZzQ0ZyYkQxSE5mU0VwQ0ZvRlB5VXF6VS1uMTBqc3dEVTNXbFlyNzBDVllya3ZBa2ZUcmRLajAyUE5Pb3paLWZ2dDFhS1NoRWpvOXJNN01UazV6SG8xclpLdFZIU1JDMS1CRHFwRHloenZrVmdtWGNJYWROT0Q3c2FtT2hzay1jdjFnY3l3UVVmcENmUGRXRElSUXRoZHREMEZzWHRON2k2OFYyZE1TZHh2cGxUR0NWNmlUVTlXZ2xYdUpIMHY0Z0RYLUdBaw?oc=5",
    "date": "Fri, 04 Dec 2026 19:10:00 GMT",
-   "vu_le": "2026-12-05T07:10:36.248496+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Yum China Holdings, Inc. (09987.HK) repurchased 39,900 shares on the Hong Kong Stock Exchange on December 3. - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORDlQWHgtejdYOEVfTDRnTjBzbFQ2d1czeVM4NXB4bC0xX3F5V085ZGlyQ05VUWt3dmZZdUZHcTdyekwzZVRjbnlTTlg2VWRwci1LU1BidnRzVDdLZ3Y4Z25SakRUb3FyVjNsMzg1S3FBc0lMZFNRMXQ4OHZiNGJhU3dDVDlEN0o5QkJUQUJZWnQxdTBQQm55VHQxWnQwWWZzWW1PdXBB?oc=5",
-   "date": "Fri, 04 Dec 2026 10:05:43 GMT",
-   "vu_le": "2026-12-05T07:10:36.248496+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Clip: How China could use Nvidia's AI chips to bolster its military - PBS",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMmRQbWNSMHdCREk4Yk92cFlWeHI3NG1DbExycE1YdGZubWd1ZFhtN0llaWl3N2JKa1kwaERzV0lXUW14emFWTkF5aEsyWFpBeWNySUF0dDZrajNyTHJzNjNHQkl6bFp3Ty1tN01pS2VBald2YzJBaU1wdEtTM3NGT0M0S2JsYnl2bmt4aUlsQkNvUHRhZF9QazdsZWt6SXZzYmhCNU5kZGU0V2FqTnRrTWJTVHI?oc=5",
-   "date": "Sat, 05 Dec 2026 01:30:00 GMT",
-   "vu_le": "2026-12-05T07:10:36.248496+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Sterling Infrastructure (STRL) Raised Its Outlook, Is The Stock Still Undervalued? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ3AxekFPZkI3dkxpdTRORzEwdEhad09rWlpUMWh6a1dzZ1BJSVJVQy0zMkNIN0NabkFtUEpwTGNkYkJnWTFfYWhJRlRIT1ozTGNuWXlwN3o1Uk82dDZ0VWNROThGclRyS091SWpmU2Y2NnhyQ3U1YW4zLTZGSHdsUkQxSE5xLWc3b1JQb1dQaHZhSmRpSnJ3MjFwM2w4TXBTZTBOOUQ2NmZFcU9TNTNoZHc0MDMyMTNrLThrdWdpTXFZTDE0ck9zUEs5WjNraWpla0RldjA4WkZiZzhwT3Q3ddIB5gFBVV95cUxPeWRhdGQ4OVRUSU5MQ290dHlqeDl3Vl81Z3F5RG9QYjBKWU5sQ0M1QmRsLUJab1cxQVNNTGt4RDRRUUw4c25UTTZLUTROdXN1ZjgyeU9iUzZGcm9zWTVHdnoxcTZhemh2QkY4VE1TaU04VFhKeWk5WXM1N2RwMHV0a09rRUczMV9HeTJCdTRjZkhUNlVIeUxBV0t4TU91YjA1SkF6ZFNtUG9DOHAyX05nTXJpYUg0UlBLazBvNWl0NTZGM0xYTlMzZjVNRXZxWVdjNW1oVlhVc29MbjJnVC1kSDZzaHVzZw?oc=5",
-   "date": "Sat, 05 Dec 2026 02:09:43 GMT",
-   "vu_le": "2026-12-05T07:10:36.248496+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Permian Resources (PR) After Strong Q3 Results Still Carries An Undervalued Narrative - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN1NaZjNkMTk2ZmJ0MUNpQ29aYlhyWTdwRE5pZmwtZ1BISk9NSzllYWhyVlc1UUJ1Nm5NaVpOcnU2ekxpOVBJUXdoaHNNaWFSSzNqb0NSdldOVVlnSmgza25LbW16ckFHS1AwaDhpWUxXWjVOWVQ1Y0NCRktlVHpHdVZ1ZnVSa1VMaXdSVlFpZ0NaNFNqbXpaWEhnUWxuTVI3eFl3T1RoWDF4bjdLOV9rQ3FEYmIzZ3ZDdzVUQjJZTG5RcExSZk5NbzlB0gHPAUFVX3lxTE90ZDFDUWM3Z3JGVVFuSUJXWEhsVF9FNXpNRHVGeXFkRkVOOFhZQ29rMW9jX29QOFRNOWR1RHFlS3VNZGdORE9qNG85X21QVFhKNmxVRW5QRFR2M0c5Nl9Pb1NHWWFiNEJHYnMyTGJ6NFg3eWN2TGpzX1dYZFJ0QTRkdFRYMWgxaXdVZkQ4T0VlS2g4THdBY1F5SDNtUllUWmJLb3J5NTQ3ZUkxOVJMRnZpb09VaWVxbk44UG5jRnBkWjA5Z01qUEN5SFJkT3RaSQ?oc=5",
-   "date": "Sat, 05 Dec 2026 01:11:08 GMT",
-   "vu_le": "2026-12-05T07:10:36.248496+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "What Does the Fidelity India Active ETF (ASX:FIIN) Offer Through Its Bottom-Up Research Approach? - Kalkine",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT2JWM3NfLW02NU5OVGJEQVlBSjlKMmxaNlpDZV9OaGlwVXdsMDBLRVhHZmQ0WVNCQVFYV3FIaTNFel9YUzZyY2YxQTF6QVJCTVNJVW81bVN4TEZkRzQwZDlnWlMwUkJIZllLWVNtYUlpUWtlc0YwcGw1dlRoUkZfenJrMEtxX1hHMzU2RXRld2o3NmVtaXZlUFhSRzhQTnlzY0NnNmpTZjB0SUVQMjU2Q19tbmR2R2ZwckpONjZfNWotVExQbDh2YkZoYVc0Wmk5T3FDR1FB?oc=5",
-   "date": "Fri, 04 Dec 2026 08:27:00 GMT",
    "vu_le": "2026-12-05T07:10:36.248496+00:00"
   }
  ],

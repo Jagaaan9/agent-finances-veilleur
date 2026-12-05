@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39922.82 EUR, jour -4.69 %, mois -44.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40030.78 EUR, jour -4.43 %, mois -44.12 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Global Markets Weekly Review: European, Australian and Canadian Equities Rally, While AI Sell-Off Weighs on Wall Street - Hindusthan Samachar English
+- [Bourse de Paris et Europe] Défense : l'UE débloque 1,71 MdEUR pour les équipements militaires ukrainiens - Bourse Direct
+- [Rachats et fusions] Austin M&A wrap: Young startup sells for $2B, a $44B cybersecurity merger and more - The Business Journals
+- [Petites valeurs en croissance] Is Hinge Health (HNGE) Undervalued Or Is Its Fast Growth Already Priced In? - Simply Wall St
+- [Crypto] XRP price at Dec 5, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Stock Is Up 45.8% in a Week. Here's What It Has to Deliver Next. - The Globe and Mail
 - [Anthropic] Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks - Yahoo Finance
 - [Anthropic] Anthropic Investor Warns: AI Extinction Risk Within Years - The Tech Buzz
@@ -455,9 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Pan African Resources (LSE:PAF) Stock May Be 13% Undervalued On Cash Flow - Simply Wall St
 - [Petites valeurs en croissance] Elevra Lithium (ASX:ELV) Shares May Be Undervalued On Earnings Power - Simply Wall St
 - [Pays émergents] Dangote Refinery Shares Retreat 10% After Strong Nigerian Exchange Debut, Remain Above IPO Price - Trendsnafrica
-- [Pays émergents] Coca-Cola (NYSE:KO) Seals Its Africa Bottler Stake Sale In Asset-Light Push - Kalkine Media
-- [Crypto] Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market - Bloomberg.com
-- [Anthropic] Anthropic IPO Faces Thin Valuation Cushion and Weak Shareholder Rights - www.tokenpost.com
-- [Marchés mondiaux] CBA Share Price Holds at A$176.74 as S&P 500 Falls - JournalArta
-- [Marchés mondiaux] Stock Market Chart: Cybersecurity Gains Top $100 Billion - JournalArta
-- [Chine et Asie] How Honey Traps Work in China - Newsweek
+- [Pays émergents] Coca-Cola (NYSE:KO) Seals Its Africa Bo
