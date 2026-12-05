@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T21:34:30.029094+00:00",
+ "mis_a_jour": "2026-12-05T21:40:35.253157+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40616.36,
+   "prix": 40489.43,
    "devise": "EUR",
-   "jour_pct": -3.03,
-   "mois_pct": -43.3,
-   "volume": 1778.89942097,
+   "jour_pct": -3.34,
+   "mois_pct": -43.48,
+   "volume": 1782.48695007,
    "volume_relatif": 4.43,
    "capitalisation": null,
    "per": null,
@@ -3671,6 +3671,62 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Audacy",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRlpEd0otanJaTS1wR0ZXeE5Wanp4amFiVUU1N2Q2WXUtbFZJcEo4T0QtUWp6cXltMXdOMHJSMVYzcFRGeFV5c0dCOF9NMUZkeXFxMnExbWFCNDZrZWpjUnJjU0ZmN3JOZGhPZU1Fa0NHdVdqZmxiMlNpNzZ2cV9KV2xrdVc2ZU1rQnBLSDFBLU9kOEdNRE1kXzN1dC1jWUZJN3lqN3FWeGtDbnVXWlo4VlkzSDZmQXdjMzhsUEk2ejlXd2lCNUpIaFdHR3phVXVaRThr?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:00 GMT",
+   "vu_le": "2026-12-05T21:40:35.253157+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - chronicleonline.com",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSHdnc3BfRUdwQl9uMFZPUklqak9weUc5VzhDRTcxekZkTjAzN3hTMnFXVDFMVG1Lb0Vlb0FXaG10OFBHT1QtQ3pmR0F5bzRzbEktYm14OVV2Y1RZV0NrWU80allfTjBEcG5nd3N1b2dsX2V4OU1JaGRqY3o5WkdwOVZNb2F1aG1yVlRITFVubjFMeTI3bndyakxGaEFVSnpDWGV6YXlXNjJqZC1tU0doeEdhaURJVHMyWndNOUxPUElodW9BcHNyd2hXQnhTYTg2YlJDTFJwUXN0dWFWdzByZm9HNlRQUlIzMTRMVWY3ZGt0TnBhcUdZVXF2Tjh2cjBVajRHMDhhUQ?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
+   "vu_le": "2026-12-05T21:40:35.253157+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic investor warns AI could threaten humanity with extinction - Free Press Kashmir",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQm94ZVVhSm4zc2VMcGdaNmsxeGxBQWdiZmcxQWhsRzZhMkM4d3JwV1pXWVJNMlIyd1NkMlVYTGJyNk9OcnNEazJaZGhrNGVaeGZRcnhoSXoyeWZqc0M3aHJUdlFXOFFkOEV6azZkWXVyQXIxQ1NhRmFBbVdqakNzLWdsMkNrQ1RpSURVdzVFcFdhSnFlemdxQi1WVDlVNS1mbjRkWXlfLTM0UlVMTTB2aEt6Y9IBswFBVV95cUxQQm94ZVVhSm4zc2VMcGdaNmsxeGxBQWdiZmcxQWhsRzZhMkM4d3JwV1pXWVJNMlIyd1NkMlVYTGJyNk9OcnNEazJaZGhrNGVaeGZRcnhoSXoyeWZqc0M3aHJUdlFXOFFkOEV6azZkWXVyQXIxQ1NhRmFBbVdqakNzLWdsMkNrQ1RpSURVdzVFcFdhSnFlemdxQi1WVDlVNS1mbjRkWXlfLTM0UlVMTTB2aEt6Yw?oc=5",
+   "date": "Sat, 05 Dec 2026 09:09:56 GMT",
+   "vu_le": "2026-12-05T21:40:35.253157+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Accusant le PDG de Nvidia de trahison, des sénateurs des deux partis exigent une escalade du conflit avec la Chine - World Socialist Web Site",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zVXlraC1HOHphc0ExR2w2M3kxTUZhQ0dPalRsRURRNVZNbEd4TmxuR3ZQSms1QTU2TEZlbmxBZW9XeFJNdDV1eC1Bd21vZVFvWlBUYnpIQW5GQXJ1dUpxczYtMDBpQmVI?oc=5",
+   "date": "Sat, 05 Dec 2026 04:05:38 GMT",
+   "vu_le": "2026-12-05T21:40:35.253157+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Markets Rally, But Associated Alcohols & Breweries Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZi1Sc1A1UnFPVDRuZ1hqZkxsNnd2RmZuVEVDZ191aERxNXptU2ZkSDRMNE9fNFRGclIyR2RaX3VSaFpvQmt2WU1DZnVndy1yUnFoS2dHNEF6RFpVQlBtTzd1U192V0pyNHlyWXBkTlRGUnlXTGRTS3lyMmRIdEFyblVfNk02TEE3WTYwbWVuOHY2d1pHaVBjOWxseFFfT1lQUkhXMTBSTzhtZWZMU0dJRHlDTjRRaFpUWEdRRUxIVQ?oc=5",
+   "date": "Sat, 05 Dec 2026 09:37:38 GMT",
+   "vu_le": "2026-12-05T21:40:35.253157+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "STI Index (^STI) charts, data and news - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2RVVLTWwwbXljUFZNNGZEZlhya3NDbXp1YmFyaUNrNW42VDV5WjEzcE0weWVGdDZ2NkVfTGFLVTQxR3lERlRmeG9ENnNLU0JRUUowdg?oc=5",
+   "date": "Sat, 05 Dec 2026 11:23:06 GMT",
+   "vu_le": "2026-12-05T21:40:35.253157+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le dollar américain s'est apprécié pendant six semaines consécutives, mais quels obstacles se profilent à l'horizon ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSDRNbHVPVmo5M2lWS2pZWmRKbExWRjJ6QUkxLW9ZZnZkT3lCbUloU1hTZmE0TnBqc1VnaFRnYUcwWmViN0w2aGZKdUJyS0J6RndacmNWQTdUWjlIaUlhSWMydFdZNnpfVk0tc19mM1RPQkJseWtmM2xRQXlLbnpBTFQ2VG42aFhFcmFxWnlSZUNxUnhZ?oc=5",
+   "date": "Sat, 05 Dec 2026 06:09:27 GMT",
+   "vu_le": "2026-12-05T21:40:35.253157+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Ulta Beauty's Earnings Beat Proves Its Attraction Is More Than Skin Deep - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTGwya2xVWkM1YzMwQnozOUJKeDVrdUV2eEE3UzlaMkdaZDFJMmhMQ2t4RHEtNlFzcXFXR2Y1QU4zTmFNOEVOOFUyU1RodzF3Qy11TWZpSmF6aE1WMURxaE1EZVRhRDhBb0t5SFVjU2pFNkFvbkdzWU1Sc2tweEVTWko0ZEdYSUZDUlJWMDhsLWZseUh4R3loLUY3T016cllQRjVDUFh5TlpQSG8xSHZfSHZBeDNZWEZiaGRPeTZMUjlBWWJKN1V3dHZDSUc0UQ?oc=5",
+   "date": "Fri, 04 Dec 2026 21:46:51 GMT",
+   "vu_le": "2026-12-05T21:40:35.253157+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - WTOP News",
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONEdpUDJtS1p2REJTQVc1amJLcTVJQ18tUFFMeEtRZkxqVWRqWU9TNWlYakJDeHNkbmJGRExwNHRNNkFWZmtveVlTRWEzTkNkTE9Ca0UxTkJGTXdsVXItZUdVQ0VSQ0tMMldac1ZZTktXTlhwaUtwT3NoXzAyV0hNdTZ4elFwemlTem1Iak9fS1A4aDA0RV94dGc4Vk5jOTNEc3RVZXh4RU9QWXpQaVk2R2w2eVpBWVUzUkRtVl90aGM2dlVNY1ZmY0NYTlo?oc=5",
    "date": "Sat, 05 Dec 2026 21:26:43 GMT",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfVnA1MVhQX3BKVUFWSGdnV3ZOLVVhMU13RFRGQnZzMWx3U25fMjRLb2ZiejhJZ2pFek01MHpNYWlrVjdXdWNLcUFydUM1NkNp?oc=5",
    "date": "Fri, 04 Dec 2026 13:33:19 GMT",
    "vu_le": "2026-12-05T11:30:35.825513+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
-   "date": "Fri, 04 Dec 2026 20:06:17 GMT",
-   "vu_le": "2026-12-05T11:20:35.403746+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Earnings Beat Change The Bull Case For CVS Health Stock (CVS) - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORW9mY2tGVWRQd0tGN3oyX1B5SWxQTE5xZzAwU09aQW1ZWDRUOWY2TmplTU1xU3czeWRRVXlpZ3ZFMUdPMXZhaHlaSkM1MHM5VnJwdEJjSEhjMW5LMTFNb1VzWXRSWkJLenNfUzRfdVZKcnppY05ONzZCSXQ2TkloV0N4MnZNbnFjNnFKYkdkd3llZkZQYVE?oc=5",
-   "date": "Sat, 05 Dec 2026 09:13:15 GMT",
-   "vu_le": "2026-12-05T11:20:35.403746+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Ethereum Price Hits Coinbase Low Last Seen in January 2023 - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVFtMDVHOWs2N0h0bzlGOTZwUUU4c0stOFNpV281QXRuWXh1anFoZHAyYWdtbmtFbGtVT283ZjV4RzdZSGFHSGxnTnBCYzZ5OXBEOVJWZG9TN2xzV3YxdUJUNVBEWU5QdGN3cEJaWHVWN0JrXzBIaDZud3VHNDdoYU1Oemg2WUdxdWNwZjVyOU5QVGs3UDFGOHNmSC1lOUwz?oc=5",
-   "date": "Sat, 05 Dec 2026 10:54:50 GMT",
-   "vu_le": "2026-12-05T11:20:35.403746+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Marché : Seulement la moitié des titres restent au-dessus de leur première clôture après trois mois...L'ivresse des records de SpaceX et d'Anthropic masque la fragilité du marché des introductions en Bourse - BFM Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQLWJSbjVVc2dJa0VQa3BaM20tYlFPOXdxYjRRcFlLcllPc0VjV25zY19oelhvNTFieFBENzQ0Qm9iS2FYTXpWbTRDVEs2MUNEekl0bHVqYW9tSm1EVHpIYmp5bWFiQjNlNnJma2lpd2xRa1huZ0dvb2MtQ09mLThhYTZQSkNYcEVTQTl5ZFdGRlhXbk45NTdxaGZZcW82Tmt5REV1alBsUnc3aGJvV0Z0Q0JHR3RrLThfeHAtZTE2WktFdUhsSFgtWnpzek1tcnd2M3hSalZjRlVmaTY1b3RlcWxybTZzSlRveWdJT2hNNndFVm02TXR6RkJvWWxkZzhWQjJzYVV3VnNBRk11UmVpSUQwSDNoUFpndk83QWNVZEVCcVh2V3NVQlRrVjU0RGJOS1k1MXVaU3UxQ05PM2lmMHk3X3NsUGFQMFFQRi1XOE90VlExRWJrTVlZak5TN2VXbXhXcWpjLXBuQ1RaTm5iUzYzUzVWTzUwVVp5Zg?oc=5",
-   "date": "Sat, 05 Dec 2026 11:00:00 GMT",
-   "vu_le": "2026-12-05T11:10:35.084677+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia is building an intelligence team to solve Jensen Huang's chip-tracking problem. Here's what we know. - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcy10d3RWUVlYUG9FTlhuaWNMSDVWRV92dnpsb3pIUm1KMmo4Yjc2dHpUYS0xUGY0cGdiT2tKNXpzTXFQc3BiQkZ2bDNRQ044czNBcS04SlBWZnlWLXFYeGdMSmxOblAzZEJ4SE1GcnhDZE1Qejc1ZnZJUTNvclZfeXdCRDBvdnRvcGlR?oc=5",
-   "date": "Sat, 05 Dec 2026 10:00:00 GMT",
-   "vu_le": "2026-12-05T11:10:35.084677+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 British Undervalued Stocks Trading Up To 40% Below Fair Value - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjB3YkZiSTk5TUlsV2NCczFuMGt6WXNLcXh2SVpNa0hPTzNXVlN1TWNpbWZMRU1IYmZKTXd2V1EtcWltTTMtSlFXUEVwZlRqS2IyTjhnUi1UOF9qLTNNZUZiQ2NjRUczb1hrRW5hSlRQS3dBRmp2Q2tyQ3BSUUo3TUV5aldnaElLOXFONGVn?oc=5",
-   "date": "Sat, 05 Dec 2026 09:12:57 GMT",
-   "vu_le": "2026-12-05T11:10:35.084677+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Reckitt Share Price Edges Up 0.04% to 5,716p - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3BfZThWcXNOVXF3NWs5Uml5ZUNENUNxT0ZJZDhBUkFSUDFQWFNLRDNrN3gxV3lMZFBpUlA3QUxReUNfTnNZWDFTSkxyZDBNeERVSHFucnhnSlh0RVF1MFdUUUFpZ2M3NUhzRkczS3E0d3NoOFBKdUpJaXRveFRhbkJ3SHpqYjFUUGhvaFV5dVhLa01MR0hSdg?oc=5",
-   "date": "Sat, 05 Dec 2026 01:00:33 GMT",
-   "vu_le": "2026-12-05T11:10:35.084677+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Myntra targets one-day deliveries, deeper regional reach in Eastern India with Bhubaneswar hub - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYk13ajNfVFVMbG9CZEM1TnVNLU5wdm9fVE1tLXNEanRDTURYeXZwWlhPZjBteGR5ZzdDdXhGSDVSczhLUUdlQ0hPT1dpOGgtdnRITTJkWWljQnZseE9sUEdlMEpMMWtDb3ZIZ1g1X2RfOTcwUnRhY21GMVk3bnpySENFOV8yN3JqWWN4czZuTlRzelp4eThOZENHaGRkU19zSE1HblpRbklGVHIyZ19tYzZTbEZwRHJHRWhZZVlDRVZxQzctRGZKMk9IZ2s3UllIdjI3TF9tNU12cnBwSGpNRGtBeDdzVGJJUGh4U3FNLVRJS0V6WTdVUU14WEZ5LTBhVGlWaF9VZHZqRlQ0c3fSAYcCQVVfeXFMTXYwWlZKUXprQkM1QzlaOWVRTEo2VEs3OUlYU3prM2VFRENWdGNNN2dEcmhZekFYUXFIRU9mem5ZRHplR0twSlJldlg2ZFdhaXgyaHRTUHIyVjAzV00yejJHR2p0aVdCUl9DQ1BDcDYwX04wN185UDZKb0dSQjJYSy13QVhVX2gwcXNCLV95Q2RCQV9ROUNlQ29CTTVFR3FKNGF3bzJDTzQ2b2NVZE5PeGZzVkg2LWZ3NzF5X0tldTIxc1RpNi0zYW5ENFVoVTVyU2F6ZndFSFRJalJiZXdWWUZBaDhpN3RQNGQ1RnNsSVN4T1gxeHFoZjhESGtkcDN4TjA1YnFWNDg?oc=5",
-   "date": "Sat, 05 Dec 2026 06:58:48 GMT",
-   "vu_le": "2026-12-05T11:10:35.084677+00:00"
   }
  ],
  "erreurs": []
