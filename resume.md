@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40355.84 EUR, jour -3.66 %, mois -43.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40351.52 EUR, jour -3.67 %, mois -43.67 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Keep AI under human control or risk extinction, Anthropic investor warns - BBC
+- [Anthropic (FR)] OpenAI et Anthropic intensifient leurs efforts pour prévenir les attaques cryptographiques - Boursorama
+- [Anthropic (FR)] OpenAI et Anthropic accélèrent leurs efforts pour prévenir les attaques cryptographiques - Zonebourse
+- [Résultats d'entreprises] How Investors May Respond To Samsara Stock After Earnings Beat - Simply Wall St
 - [Anthropic (FR)] Le Bitcoin plonge sous les 50 000 dollars sur fond de choc cryptographique - Boursorama
 - [Marchés mondiaux] Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% - Yahoo Finance
 - [Banques centrales et taux] Wall Street termine en nette baisse, Nvidia inquiète à nouveau - Les Echos
@@ -457,7 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] US stock futures slip as Qatar mediates US-Iran talks - scanx.trade
 - [Crypto] Strategy’s Bitcoin Mark-to-Market Loss Nears $28.8 Billion - bloomingbit
 - [Crypto] CryptoQuant analyst warns quantum fear may deter Bitcoin buyers - Crypto Briefing
-- [Crypto] Bitcoin sheds over $50 billion in market value after false Satoshi wallet alarm - Crypto Briefing
-- [Bourse de Paris et Europe] SEB Cours Action SK, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Marché crypto du 5 décembre 2026 : le bitcoin à 44 200 dollars après une vague de liquidations, avant la Fed - CryptoTicker.io
-- [Chine et Asie] Nvidia "core strategic partner" has links to Chinese military - شبكة تواصل الإخبارية

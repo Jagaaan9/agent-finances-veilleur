@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T18:50:35.377176+00:00",
+ "mis_a_jour": "2026-12-05T19:00:35.423760+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40355.84,
+   "prix": 40351.52,
    "devise": "EUR",
-   "jour_pct": -3.66,
+   "jour_pct": -3.67,
    "mois_pct": -43.67,
-   "volume": 1703.22697298,
-   "volume_relatif": 4.24,
+   "volume": 1708.54297094,
+   "volume_relatif": 4.25,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Keep AI under human control or risk extinction, Anthropic investor warns - BBC",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
+   "date": "Sat, 05 Dec 2026 10:59:40 GMT",
+   "vu_le": "2026-12-05T19:00:35.423760+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI et Anthropic intensifient leurs efforts pour prévenir les attaques cryptographiques - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZlhkV0tyYWdRUXRpSU11UXlEOW1oSDZHRUFSQjk0Snk2MGdVS1ROanBXUnBMc2ZBdTRkVjBSaEhfdjVmTWtZN1B6djB3NzgwTXhqb1pWMnpXT1dWTWVtd1NrMGtiM1pQWl9JdjQyM1BZaVRYbGNCVDlXcGdGU1NEMW5Fc2wxSVVfajd0NTlmMldzVm1XSUhBRzNBWHM1cWhwSDFoQW45dXBoOEJFU0I4T1RicEtqM1JUZnZvUUpvMkhUMXZVSC00b0F0ZklkVGJzMzVicGxXQS1RM3VNSmdEYnBkT2hZWVJfMTN5cWFrRmZXSVBjZVZhNXhfNzPSAYICQVVfeXFMT09peGJZY09aV1ZQS09yeFUtZ25xNVZpVFdJVC1FVmJDZ0FGU1pINjc5Uk9SSS1lbGlpR0s5SEdReldIQThfakFxNVNBa1FERU9FU1JKM1ctVFp2Wk5UaERfZVNUcEwyYnVIa1V6Z1BOM0lySzRVQU5JbndkQXA4ZWF4MG1SYXNCN2lPc2tyYVVfYjMwemh1SlBvZWl5STV0X21jZTBpVGJscnU4MWJDY09kMVZib0o2aEtKU0tTQ0VnRlpkcF9BTFV6cmV5cDdLM1IxNlZROG5nbGR2Zl9TWHdJcUgyVU5YMVRwOEViaENRYnZmeWVjb2NuVklvcWF3NV93?oc=5",
+   "date": "Sat, 05 Dec 2026 18:28:30 GMT",
+   "vu_le": "2026-12-05T19:00:35.423760+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI et Anthropic accélèrent leurs efforts pour prévenir les attaques cryptographiques - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUmI3VGNOeXduc2c5aWVDemNXLWJ3dnNxUDRrR1JkTHdzbmEwUlFXYTVDM2dLV3VpVTNVVWFVV0I3YlRHVE9uTjF1YlRxQUE2MWVsVW9OMXJOdUNZUzV2OUdDQmljSHpUeG9BX0Z0ZldLUUdIWndWTDhpZ0VKbVByR2Myd21HUDFZZEFROGZkcEtuWlVCRmdRLUlEckdwR2NmMVYyLVdyb0hScmUxampBX290ZVpuTlIxdngxZkpzLTM5RnFrYm5GZjhZUjVSdEhDMGFLWnNGaUd2QjJEZGNKSEtRNVNBS1A4NjVabw?oc=5",
+   "date": "Sat, 05 Dec 2026 18:28:16 GMT",
+   "vu_le": "2026-12-05T19:00:35.423760+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "How Investors May Respond To Samsara Stock After Earnings Beat - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRjk3NElfenhmRXpSOUpLVkMtSXlyaDg1aTdVam52blNZX2JsQ0RlbVVYNmtEamxJZ2dVRURRU3Q3T3NJMW90cU85dlpyVXpGeUJ4aGtEYlZTYzBGZTNuRk5VTC1Od1dDZER1Y0dmd01odmRmX3FBdjdZczBZY2c2QUR0YTJxMk1vX09UVWswQUNWVzFBSkZHN3B4VlRsT0xzT0kyWWxwb3VaZF9lOVhsRWcwWkQwUXRNcERSZEhIZ0rSAcYBQVVfeXFMUEtwWFBlaTh0N2dLbHg3YzUwMG43VmctMUhVeC1WcWYtOFNOdG5CMF96S0hMUU5IallveWNIQUNlbXA0SG5XSENzSzctc1E4VnRoMGxGZzlYcm5jY3pCMm8zOFFERFR6RU5rRy1QYTBjTk5ZREoxYjFuNTFhdW5nZlI0X1VISEszSl9QaHRnZ3laYjVEZ29tamFaUW9MRzdBa2s0QURta01rc2VfMVNJamRrMnNsUjRhaTRMUVVqX0phS3FIZlFn?oc=5",
+   "date": "Sat, 05 Dec 2026 18:08:57 GMT",
+   "vu_le": "2026-12-05T19:00:35.423760+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Le Bitcoin plonge sous les 50 000 dollars sur fond de choc cryptographique - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPLV9qTngySmlEdndHYjhYU2ZKQV9zdEF4cGh0Q2t1MTdvWGRrdHBhQjZkMXhJY25Ta0RoMTkyMHo2T3JtRHA0b2sxeTVKY2xMZ212aHFiX2Q2RDM4LVcwWkJ3bnJYSFlmc0JkT0tYdEFBaHc2ODhxeVRHYllBSWdOZVFtSWdmOGViajgwdGdxRzY4SEhCam40Ujl6dHQzVXNEckViNDZRTTVUamRpY25MVGFFWVBTTDlYQWNPNm5XLTJMQ2dRMmZaM3hpbDBJTVJNMHZkSXNyWXJlNTd0M0MzNnI1cWh6YnRQS3pvYtIB7AFBVV95cUxPLV9qTngySmlEdndHYjhYU2ZKQV9zdEF4cGh0Q2t1MTdvWGRrdHBhQjZkMXhJY25Ta0RoMTkyMHo2T3JtRHA0b2sxeTVKY2xMZ212aHFiX2Q2RDM4LVcwWkJ3bnJYSFlmc0JkT0tYdEFBaHc2ODhxeVRHYllBSWdOZVFtSWdmOGViajgwdGdxRzY4SEhCam40Ujl6dHQzVXNEckViNDZRTTVUamRpY25MVGFFWVBTTDlYQWNPNm5XLTJMQ2dRMmZaM3hpbDBJTVJNMHZkSXNyWXJlNTd0M0MzNnI1cWh6YnRQS3pvYg?oc=5",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeXB4SF9qLVpNOGY3ekVqNGZEZkYtdkR2QXM3dkNoYjRVSG9HVlFXQ0VPR0hIdHowd0FKNC01Z2pfWU16WEJtYm1SNmlhdWNmMEY1U3hIUHFtNWl0S0thS3Y1RDBYRURNbnpNZjZvVVVYazVDdDlEbDg5RzAzenpWUUpQRlVwd2psbk1NRm5xai1id0FyeWlwSFNyUlBZbWkwQWJWX2F0TkhzRDVyUVVaSDV4dWZmM25fRVVBdDVLS2N3bVFmWGQzc3VvdmF2OXVjajNQVHVER2JDejlBM0E?oc=5",
    "date": "Sat, 05 Dec 2026 05:31:04 GMT",
    "vu_le": "2026-12-05T06:20:36.176335+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stock Exchange: Hang Seng Drops 1.17% to 22,272.52 as Optical and AI Stocks Lead a Fourth Straight Loss - BBN Times",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdHhlSUhsd0xlU29ONk9zb05DaFNNM2RJcmJ4RG41SURudFAtcFNkX1ZfRXBpSnh5em4zVWJsY0ZkdFZOanNWWlNjZnBqOEkweC1TcWtoeFcxLU9wbWMtMS1wWG1DR0kzZXQwUFV5djFYRGFJaW5yX25yVm5wX0pMb3Y0ZW01NXRDTmtMb1dDTTFIY0k0Y18wYXRxZGVnSGFNQ3V4cmJXc3hhelR0eE1qYXVBZHdHNVh1SHhZMmwzbUdJN2F2UGRMVmcwOFhFQ0ZRb2lXcWxIdWUzbjVjMklB?oc=5",
-   "date": "Fri, 04 Dec 2026 23:28:11 GMT",
-   "vu_le": "2026-12-05T06:20:36.176335+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Blue Owl Capital (OWL) Could Be 24% Undervalued As Fee Earnings Growth Builds - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYnhYNmJ4aHh4aDdWYmNOUW5SVVlwT292UUROLUllWXppOTU4amx5djVUWGYtR1hsU0F4RFBDV0VLbGVGMGpuYVRaeTBvamdNZ2gtMG84dExCc2o0ZmlWQl9iZDExZV9fdHBtSEV2ZHJEbXlRRzEyUzFEYW1zWFNmOXZWdFNKT0Q4SHluM1lxRGFmb2MzWVFvMElLUy1VazdvVlJOczFxOGE0TFlIVXNERGNLbUVyTlBOMUhUOUx1QlprdEFGMVFhYUVfNGZxSXh0OVlmVTlWT1kzMFY1bEJz0gHkAUFVX3lxTE1xTXRWU05VX1NMRHZ5alNwSTdhcHZkOE13U09OS3dyR2l0YldYV0R3MEg5Z1FZbzl0Z0RybVcwd2lwcnRVaUstTW5vMGVyMEJSYThzYThTZHFOdFpKcmQ3RERJSnp1bHVSVzRDQVkwM216X3pPS2k5c0JPcERkQ0JoQk83MWU3MmFycDhWTmw2SURhcVNJdmE3TU01TDViT3VNSmNJa1lkVzNIc05MeVZOTVNQQzVNNWNCdU9JM0Z6TFBMNUFzX1JhT0FtSkZYS0ZhR2VlU3ZxZFlfRTZ3R3Y1VXlPdg?oc=5",
-   "date": "Sat, 05 Dec 2026 06:12:11 GMT",
-   "vu_le": "2026-12-05T06:20:36.176335+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Curaleaf Extends Takeover Bid for Aurora Cannabis to January 25, 2027 - kalkine.ca",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXo4VGhrNHlTVmg0M09MRmI4U01WTGpVdUlxNHlYMVFVMW5mOS1QT1BWNF8zRFhyLUZEOWk3LUtoY1pIQTJGeGhXd2cxN3FpNHpSVjBhSU9MTlFxQ2JGc2UwTlFXVVJXckMtUk5SQ2YzX0QwdlcxOFZ3ZnJIS0NjM0p0Q19WY19aWlF6LU42R1ZwT2RIRUUwTk9md0pmT1ZoYlU3eEs2NmdEZw?oc=5",
-   "date": "Fri, 04 Dec 2026 21:01:00 GMT",
-   "vu_le": "2026-12-05T06:10:40.980303+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzdHU1ZTM095WWtid09fYU1aczhkbThDZkVNcHRxVGd0Njg3c3MwdW95eGkwY0lneXU4REpYeXdaS0x5Z3ZLcFVPNmk3NFE4YVphMG1abmxZenRfMHhPMUFZVy1ZZEM0LThxN3doYnd3RVplN0praVpIcnIyNFFlS1RHaVFKbmM0YUd3UmFlSmRFcVBrNlZFT0M5dUd2Q1JxWHBMSWZidUJjbGFK?oc=5",
-   "date": "Sat, 05 Dec 2026 06:05:16 GMT",
-   "vu_le": "2026-12-05T06:10:40.980303+00:00"
   }
  ],
  "erreurs": []
