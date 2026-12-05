@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T02:30:37.009638+00:00",
+ "mis_a_jour": "2026-12-05T02:40:36.544661+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40711.7,
+   "prix": 40377.26,
    "devise": "EUR",
-   "jour_pct": -2.81,
-   "mois_pct": -43.17,
-   "volume": 182.47578994,
-   "volume_relatif": 0.45,
+   "jour_pct": -3.6,
+   "mois_pct": -43.64,
+   "volume": 186.4494214,
+   "volume_relatif": 0.46,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
