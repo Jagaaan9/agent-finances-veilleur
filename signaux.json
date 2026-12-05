@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T11:40:35.884931+00:00",
+ "mis_a_jour": "2026-12-05T11:50:35.000335+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40612,
+   "prix": 39928.41,
    "devise": "EUR",
-   "jour_pct": -3.04,
-   "mois_pct": -43.31,
-   "volume": 972.09473017,
-   "volume_relatif": 2.42,
+   "jour_pct": -4.68,
+   "mois_pct": -44.26,
+   "volume": 990.03137222,
+   "volume_relatif": 2.46,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OVVM4T2NUcXA1MDZwV2hCX1kzd3c2dGZUVlBBNDZfdGdVZXY2NnFNOXRTYXpEWXBZTm13dldsSFhkeksxelFEN1lnQlJabl9x?oc=5",
+   "date": "Sat, 05 Dec 2026 04:01:02 GMT",
+   "vu_le": "2026-12-05T11:50:35.000335+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
+   "date": "Sat, 05 Dec 2026 10:02:30 GMT",
+   "vu_le": "2026-12-05T11:50:35.000335+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed s'apprête à relever ses taux d'intérêt malgré des pertes d'emplois inattendues aux États-Unis - Business AM",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXgtbFRMb3dCYlBOdko3VW0yU21GbDFLLXR2TWN1N1JabTdOaUctQ1BKQVM3WjJZN0tTV0RSNWFmcjdxSXFUbDBabllKN3ZVS3NLWkI0VUFLdTU1R29zUEdGTy1JN2NHSnlIUWU0SWJSYjVuVUlsa2pPbGxlRzR1bHZ3Xy1sMlllejJRNjMyb2t1N0tYMGNZdXBzdUlxQkNkeFhrNldyZ0c5VlVjdm9tdG9TbkVZaC0yOHMwQmNQVVA?oc=5",
+   "date": "Sat, 05 Dec 2026 11:43:00 GMT",
+   "vu_le": "2026-12-05T11:50:35.000335+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Intesa Sanpaolo–MPS: the Government does not exercise its ‘Golden Power’ - Il Sole 24 ORE",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRlNoVzZuMTVWOVNnSGJDaXJTdi1GTEl1THdkZEdscklvMkNNTHRzR3QtRjZMNVNEU3ZNWldibVVibVNPSHRIaTh4dzFFZE1GNEpSbFMtSUN0TTNlcGlJU2xPeHRhZkFEbUJiM0ZxSXpJa0tXbmU0VjhzdjVJdHAyZHNCM284a1hGc2ZYcE1kQVNQZVpMdjVEOXU4Nm55dURSWngzUk9BNA?oc=5",
+   "date": "Fri, 04 Dec 2026 19:15:17 GMT",
+   "vu_le": "2026-12-05T11:50:35.000335+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "PagerDuty (NYSE:PD) Shares Gap Up on Better-Than-Expected Earnings - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVkpaMWZMeXNIMkJ6aWU3YTVIVXR1RVBCVmtVUjhraVFWTlVManBuWTBmVHExZGhKUXExTkNRdlZRUl9NRUVJdEZlLUU5Tkc5MndHelZMZ09fSHJuQS1mX0JadV9UQ1dPbi1aSm42NDR5QW8yMFNiWkdYajgwMUp0aG94a0V5S2dRVWRaSm5WREx0MmZzMDd4LWRXclZobWdSQkZxWjJBQTJtdExGVGxBQkIwR3N3TkozSi1oOTRfdF9GZw?oc=5",
+   "date": "Fri, 04 Dec 2026 15:27:23 GMT",
+   "vu_le": "2026-12-05T11:50:35.000335+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "If History Is Any Guide, This Cryptocurrency Will Skyrocket in Price in 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjZ4Qm01Z3pLTV9UOEtXUDM4cklMSE1WZHpFcmc3d0ZJeFlVc0tybDUxRFpoaGlQSmxNZkFnYTMwVGdmU1RIdFdDaExVdTZZMGhHLTZsc2MySS1KYnQzXzJSSTdIUDZ3clUycTZZbnZGRGg0T3ltalZaTEpad0VhaVNERm9BblcxdWdXZlZmZVRsMDZveHI1a3piLTF0MTdQUTFvR2prWFVlMFl5MkE?oc=5",
+   "date": "Sat, 05 Dec 2026 11:20:02 GMT",
+   "vu_le": "2026-12-05T11:50:35.000335+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "Scatec awarded 180 MW battery storage capacity in Brazil through federal auction - TradingView",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAwZEZ5S1RqYWpQcHVmNW01YWpLZDk0bl9OdEkwWWpUY0l5Mkk5c0NfQTFydTJJWHZDMkFCbWk0RkdMWW5HeWZmcUJ2RHpFYlVDZEVicW9NcnFRU3BaV2dnLWhtTjZmdTVJQUE1LWZ4YXNOYjh4UzVFTzZGdUtZdw?oc=5",
    "date": "Fri, 04 Dec 2026 17:50:39 GMT",
    "vu_le": "2026-12-04T18:10:41.337091+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Could Satoshi's Bitcoin Become the Market's Biggest Supply Shock? What Happens to BTC if the Estimated 1.1 Million Coins Are Stolen? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQZDU2Rk9BcV84VGFrdkMzU0hxWW5nQ196NkVja25jZUNWZGh3djJwcDJQVVBvLUluckotbWpOWTFnNnVSZ3k0ZXdOS0FrUE9odUF1ZlI4WHc4LXUtOElXdUdCV0l4TVFQX01HaXdfWnJjNzA0Y3J2bThsMjZYVGpYWjYtdDQ2b21fX2gwS2F0aGs0bXdJUXpLSGpZdl9IM1pQV0Z1NjVqUUVQYmZhanJ2VGVjNkxna09xTjNJR3ZlWi1fWnJXbTFXc2R4NUJMSUc2WmdsXzJkM2s5Q1RyTUFDbXdDRkl0UkZvdHN4SW51X1dWTjNRYjAzUHRRQ3dIc1A3N1Z6OUhvR1JaT1N0bHhwNm40c1Q4dw?oc=5",
-   "date": "Fri, 04 Dec 2026 17:59:00 GMT",
-   "vu_le": "2026-12-04T18:10:41.337091+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 4, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDA0Vy1NS0RJRTBhbko4eTY5ajdwcWlBLXZTZ0labjM1Q1QyeWMwTHh6LTJOMjdvMzRVVHJoX3V2dm5fUmdpczd0M0ppTUdIb1ZiOEFWMUtnTjhBdEtlVzZveHJFZTlEX3NEQmRxbU1JbnE3NmxJWUJDdGgtOEdMc05jbXFJMWVsb3dVWk9Rd09FdGZ6NlBZNXJRQ2hlRkp0Rlp6ck04NDF3NmpGV0E?oc=5",
-   "date": "Fri, 04 Dec 2026 18:08:36 GMT",
-   "vu_le": "2026-12-04T18:10:41.337091+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Palo Alto Networks Stock Surges 14% to Record High: Why Wall Street Is Betting on a Quantum Security Boom - Coinpedia",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMXYxY1NLQUt3cmhnRnoxcktaUWJlM1FzNFRleXNNeUZWOUtzQWpHaVVwLXAtX2tBaUFtc3h1dFczVXR4b1h3YXUtNUotYUEyU2VteU10TThqVXlON1RTZjZUR2IyUVB5LTBDX2piZ3ZvQUdTZTJrWEQxcUUta09VMVp6WlYtUUJDdlMyR21mdmNvSWZzbGJOUnJXOEc5Y1lJUHN3VkZzRS1FT2VydDFXdDhkeXJINHpOcXhKVkpsTVl6UnFjLV9fdUxZdUw5X1N4dmxESUZ2VDQ4b3By0gHiAUFVX3lxTE91MlBQRy1OSTdIOHBsbnYwUFUzeUhhR3pmTVF3YlNYajZyQ0RtWXAzbTJGVXBtcHFyOE5SdnhKUElsRXpRV0g1akZzdS1pVmgwNkJBNkZSd2lRLVlBeXVjVnhodldmaTZ0SDhPblBmSTJpNExJRkRnR3lkd3lNQUViaW1kM05fQk1xN2QzOHJXX0lzZ1FELVRiNXZPeEZ0U2JJWFZJMzVwS3c4Tmd5Mms0Q2R4ZzU2OFc4djhESVJZVFQ0QjlfYVJGbXMtdW9mNWNBUnJzM25MM0xidnVyOXJXVUE?oc=5",
-   "date": "Fri, 04 Dec 2026 10:38:53 GMT",
-   "vu_le": "2026-12-04T18:00:36.753601+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQUM5NDdmc3BKT3dRN2RRZTJ6TFRWb0JEaUpRTFUzNXZQd08yd1RUaXZmMkg3X2F3aWxEUVVVZDg3dVBHVVU1ZHBuZWl3WHhRbFlMTy14ckxpaHRsQ21PUkpnVGRvRF93cW1sME1XeDF5TExUaERSQVdVU2hWSDVKdng0MlVqN2p3MlprRVRFQ0s3YjFRR2thRzNXMjlaSUJDLVJyMGpMcU8ycWxjQURqanZxS1llZw?oc=5",
-   "date": "Fri, 04 Dec 2026 17:54:02 GMT",
-   "vu_le": "2026-12-04T18:00:36.753601+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Why Is Cava (CAVA) Up 3.3% Since Last Earnings Report? - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wQ04wV2hCb3RIWmY2cHNiNlp0Y08zczcxTFBlbGMwUU5SYTBNbjB5M0FlUWVHQVVyaDV4M0xpdmhUeGNMTEVXMHFLd2JEZ2Q3UlBfejA1SUZQRTk0XzVOZFpYRURmOFhEdXFEc3k3WlhyWWVy?oc=5",
-   "date": "Fri, 04 Dec 2026 15:30:30 GMT",
-   "vu_le": "2026-12-04T18:00:36.753601+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India stocks, rupee, swaps, call at close - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbTJoOWFZdUFidXphNDZZcUpxM21CZGdzYUotY2U2WGdrNUZSZ0VaR2lTeWVkU212ZHkwazNZYkkzd3hFajNKYWt3MWxIZEVfOUZlN1BmV3ZnSjBUakpfZW01dk5PZldCbFZqVG1BcXF6dHNfVkZQQlp4SXkwTzlWQzUxWHB4WVp4bnBkZnBCT1hjWHdqLXc?oc=5",
-   "date": "Fri, 04 Dec 2026 11:50:14 GMT",
-   "vu_le": "2026-12-04T18:00:36.753601+00:00"
   }
  ],
  "erreurs": []
