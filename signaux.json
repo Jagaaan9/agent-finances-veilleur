@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T22:30:38.002637+00:00",
+ "mis_a_jour": "2026-12-05T22:40:36.397618+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40526.9,
+   "prix": 40267.14,
    "devise": "EUR",
-   "jour_pct": -3.25,
-   "mois_pct": -43.43,
-   "volume": 1813.83589167,
-   "volume_relatif": 4.51,
+   "jour_pct": -3.87,
+   "mois_pct": -43.79,
+   "volume": 1817.92785297,
+   "volume_relatif": 4.52,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Retail investors dump stocks as AI buying surges - USA Today",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFQa3R5MUNLM0pySlRZdHZnQkhPajRkTFUxQU96eTBHNTZYaWMzc1FtSEJ6YjJfdm9lMzlUSTd1VUs2UFcxVzU0VjRGaDdscjItSlg0a1BMaWl4M29UOGo0eEhleDZiSFpPdU1tdlNrczI0UFFGOFI3ZERwMW53WkZqbTZvRnJUdlBzS3ZWQkpRUjNOUXloQkxTeTNIb2hIcHBUZWJBcXFaVlVfN2JmdDc0MFRtS2s?oc=5",
+   "date": "Sat, 05 Dec 2026 16:22:00 GMT",
+   "vu_le": "2026-12-05T22:40:36.397618+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Embauches frugales aux États-Unis avant les fêtes de fin d'année - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNX01FMm9wVjRTWlc4UXNkT3VIT3Nyb25zRVpwSndDeVdubVY0WjExMkJOWWxXMUw0U1l2VFJiTUZSYk9NN1lVT2c0TU9yYkFqT1dFY1NFal95NTQ4Y2RwM3pRa29SUVpERXg4RHcwd0duQm5PZzJwZnVPcUw0MWlYVm1yUVRmd09BcXR1UDRmYi1CQzcyb1J2SWx6TVJTU2k2M2FQY19mWmVwbzJ4R0hXM0N5STRkc01UOVc2VXRhbDFlTjFNcndzZWxUT3FReFRGSmZ5bHpBblV0bVhaaDRaMmE2YV94ZXZvOWMwUEJyU0plaEp6eHV2Q3VaZlVnTzA?oc=5",
+   "date": "Sat, 05 Dec 2026 06:10:00 GMT",
+   "vu_le": "2026-12-05T22:40:36.397618+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Will Earnings Beat Change Leidos Holdings Stock Narrative - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMGRMS3NPbVRjeVZUZUd3dTQzaWVWU2VpTFo0cURMVzZxVzJjTDNaS0ZXN3ZtRWVmU3FpRnhTdHdiWFl6NnlTdTl6UzBBODFtelQ2LVV1YVJZVjhXRlJSSVVUN0JKT2VIZTFlRkVUb3hORl9TazJyWnN3b3BGQmJTaGlyTWRUaFlpUkgtRmFvM2tQMTRQM2pwNG9rZmJCTzBnZWhOa0pKa0xTZGZnVGNrSkFzQXJBdjY4TTlpZHVqTzFGNzNTX2ZkNjVJNl9NT1E5b1pnUFhHVdIB3AFBVV95cUxQcU5Sc3RQelJxU0pILXczbHBtT1J3cXp3ZklPOF9tVmNVTXQyWGVYcXpsLUNDXzhnMmVxNkxPTlJ4djNWZnhCWVQ4ejhTVlJzck5rMVFwZDRXenYzRU1OSGRNa2kzTUF5YjFhVDVQLS1kNm5na1piSmsxYVY1YVF0OFNmU3EybzVSdVB6YU5CWUFQcWFNU1ZTNEx0QmYxSlc0c2RNWFg4MzFrU0hlcXQwM3hxVkg0a3V5eVpGVW5ocTBTelY4YlBaU0hVLXU1MlZSUjRub0w1cUhYZTRR?oc=5",
+   "date": "Sat, 05 Dec 2026 22:10:24 GMT",
+   "vu_le": "2026-12-05T22:40:36.397618+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Intel Stock $58.51: 7% Drop Erases the Tesla Talks Rally - FinanceFeeds",
@@ -6446,27 +6467,6 @@
    "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com Canada",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdHdvUmkwcWVUNmFEUUVHeEJEeXM1RHJyQnYweE1kX3Zwci0wNHpGVC1GZnNWTmRfZy14VDhfNmFTSGt4Y3hyWGJGS0pGU0FnOVV4LVgyX3hkOVJzSm44WjhrWDhQNGtvS0haZmRwbDY4d291dWhTQURtUlMxWF9fNzdVa0daMEs0alNFbm03Ym80VGhoY1c0UlhCREFoLU5OVXlIY0l5ZU1OeXJXclpaNVc2YjFuUQ?oc=5",
    "date": "Fri, 04 Dec 2026 18:44:16 GMT",
-   "vu_le": "2026-12-05T12:50:37.426493+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Cannae Holdings, Inc. Has Entered into a Definitive Agreement to Sell 99 Restaurants - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcTZkcjFUNUktUUJxbjVSY3piaG9GWXRBcm5ZWVdnRl9zdngxYzJPc1IxdTNxTVoxUTc1ZVlJMHdJWGV0WDJveFNNeEJaMURCbEphOVJKWGhURVJwdmI4eXB1ZHkwZ01ERlo1VVFDLXZvLVZveUV0eTRrTnNFYVktTTVKRnV3STZoSHk5VmZkVVZzV0dqNUZJRl9pRGlxN2RXWkNhLWFTNTA?oc=5",
-   "date": "Fri, 04 Dec 2026 19:14:27 GMT",
-   "vu_le": "2026-12-05T12:50:37.426493+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More - Inc42",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVU94dFhyMVNPZFBOeklEbER6NHMwNzZpZDdzamhwdXpTYWZjWkh1cVN6WFhGV2UxZWlyVEZrOUlRak5NSFQ5UWstcjFjMHNzWFNuTzZaRUFVWXVhM0YzU0F6clJYMWp1VlBSOTV2SEdTYlVFbTZkYTJQMzYyNzRZWllNaWhDWFduSmhKcmxicm51d1JuMGVjR3R3?oc=5",
-   "date": "Sat, 05 Dec 2026 11:29:28 GMT",
-   "vu_le": "2026-12-05T12:50:37.426493+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Trump Keeps Pushing a $1.5 Trillion Defense Budget. Here Are the Defense Stocks to Watch - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnZjckhmMm9kcEdtYUgzdERWYlF1dExsZmY2Vkdrb3hFN2txcmtNMDVMQmhTU2RCeHY4XzRZOG03VGpuOURIanluZWw1VFI5bV9leXZvMTE5ZnBNdkxOaVF6TE9ER3Q3dWNaU3h6TjRUMllJSHg1MnVsdlg3VzhHMC15R2c2NkkyYUV6eTd4SmZva1lQelFqOFJ3bXNQZDhfMllDazU2M2o3bU5uR19BY2RFYkxXNi1VUjFtc19SSFk0Z3htbmlNS0FB?oc=5",
-   "date": "Sat, 05 Dec 2026 12:42:00 GMT",
    "vu_le": "2026-12-05T12:50:37.426493+00:00"
   }
  ],
