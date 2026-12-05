@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T06:00:35.661958+00:00",
+ "mis_a_jour": "2026-12-05T06:10:40.980303+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40934.44,
+   "prix": 41277.86,
    "devise": "EUR",
-   "jour_pct": -2.27,
-   "mois_pct": -42.86,
-   "volume": 266.0070684,
-   "volume_relatif": 0.66,
+   "jour_pct": -1.45,
+   "mois_pct": -42.38,
+   "volume": 271.2872826,
+   "volume_relatif": 0.67,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Curaleaf Extends Takeover Bid for Aurora Cannabis to January 25, 2027 - kalkine.ca",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXo4VGhrNHlTVmg0M09MRmI4U01WTGpVdUlxNHlYMVFVMW5mOS1QT1BWNF8zRFhyLUZEOWk3LUtoY1pIQTJGeGhXd2cxN3FpNHpSVjBhSU9MTlFxQ2JGc2UwTlFXVVJXckMtUk5SQ2YzX0QwdlcxOFZ3ZnJIS0NjM0p0Q19WY19aWlF6LU42R1ZwT2RIRUUwTk9md0pmT1ZoYlU3eEs2NmdEZw?oc=5",
+   "date": "Fri, 04 Dec 2026 21:01:00 GMT",
+   "vu_le": "2026-12-05T06:10:40.980303+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUzdHU1ZTM095WWtid09fYU1aczhkbThDZkVNcHRxVGd0Njg3c3MwdW95eGkwY0lneXU4REpYeXdaS0x5Z3ZLcFVPNmk3NFE4YVphMG1abmxZenRfMHhPMUFZVy1ZZEM0LThxN3doYnd3RVplN0praVpIcnIyNFFlS1RHaVFKbmM0YUd3UmFlSmRFcVBrNlZFT0M5dUd2Q1JxWHBMSWZidUJjbGFK?oc=5",
+   "date": "Sat, 05 Dec 2026 06:05:16 GMT",
+   "vu_le": "2026-12-05T06:10:40.980303+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Volatility Tops FTX-Era Record by 31% During Selloff - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMjQ0cW5sM0tpdE1hODAzWjVDYlBxY0s3OVZITmlWczVYdGxpN1FrNUd3bXpmUUVZRHdHTkllOExNZENJaXJ3eEctb09fNEJBMG9MelEyYjBveDVoeTZ4eDNQeUxILWtiU1JSRGJQbkpDbFNka0RvTm00czNiSllGeHRhNE92eFFIUWgwN3NPRHRnSk8tQzk5b29EcXF2OHhuYzhTZnln?oc=5",
+   "date": "Sat, 05 Dec 2026 06:04:49 GMT",
+   "vu_le": "2026-12-05T06:10:40.980303+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 4, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUxPd3JfZ2dqeWp3QXpjWWFWRTY4cWI1dDJxaGZNVmJsNkhobTZuWGFnRFM5bl9IMzU0dTAwaWZmc0pZZDdxeFBHNEpnb0F5cG5GOVZyNFo3RDFPZEZPbGhvT2RFN2FHV1VQY0g0TDN1T0pjclFNY3dPMkpOUW1lMlFWSGl0YmZxWHpJaklyOTN1ZEZncENfQ3BPb3FiZms1Tl9XWm1BblRJbUROcFVjUWxXTTI?oc=5",
+   "date": "Sat, 05 Dec 2026 02:08:37 GMT",
+   "vu_le": "2026-12-05T06:10:40.980303+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "La Fed devrait relever ses taux d'intérêt la semaine prochaine. - Vietnam.vn",
@@ -6439,34 +6467,6 @@
    "titre": "Why is Anthropic stock sliding today? - Investing.com",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZXF1UDdvUk05YW1UdEVKeUdTX2xlelM1ajhxNVhQdVZOaHVLRFZONkJnT3ZsMlpTVVQ0a1l1bmpNckVSMlIzQXRIMWpISGxTdmFLSGJOZE5HMEp1NTFQelQ1dElRb1puY2pDTmlOUTQ2M3dLbmo4cEotQnMtRjFHSl82cGpLdi1IWm9uNkl0dF9WY1RYLVM0Q0MxYmdQVFk?oc=5",
    "date": "Fri, 04 Dec 2026 15:03:11 GMT",
-   "vu_le": "2026-12-04T15:20:38.999348+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les actions du secteur de l'IA reculent après que le WSJ a signalé un ralentissement du chiffre d'affaires d'O - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSjRiV1d1NE5ramZwaDJTVjFvUTB0LVcxLVNxeU1VWloxckM4N2lUUEhydThRS2oyMS1jMVhGclNHNE9OMDhHU1JCZ3dmci05cnFITmpTakY0aUMxSTR5N2NvcGRQVjU5eEFfeGllYlB1SkhFZnU3V2FiSU1jU3ZwQnp0WjM2aWttNDdTX19OSVcxWUI5RTdBOWwwYS1IRnhpcld1RTJEdEF4Y2diSDNfd3NaZ1hOUzl1Y2pGalAyVDJ5aEZGVXV1YVNPR0pBNnBXNUJHSll4UnhvZnNZNFY2Z3JLUjJuT1J0dUxkLU9sUE9iYl9jYkkxTFk1MWNQRjVuUWtVN0FGd3IzTmpmZU5RU21vNzZ6c2VjYmpQSE5XbEprOWvSAaMCQVVfeXFMTko0YldXdTROa2pmcGgyU1Yxb1EwdC1XMS1TcXlNVVpaMXJDODdpVFBIcnU4UUtqMjEtYzFYRnJTRzRPTjA4R1NSQmd3ZnItOXJxSE5qU2pGNGlDMUk0eTdjb3BkUFY1OXhBX3hpZWJQdUpIRWZ1N1dhYklNY1N2cEJ6dFozNmlrbTQ3U19fTklXMVlCOUU3QTlsMGEtSEZ4aXJXdUUyRHRBeGNnYkgzX3dzWmdYTlM5dWNqRmpQMlQyeWhGRlV1dWFTT0dKQTZwVzVCR0pZeFJ4b2ZzWTRWNmdyS1Iybk9SdHVMZC1PbFBPYmJfY2JJMUxZNTFjUEY1blFrVTdBRndyM05qZmVOUVNtbzc2enNlY2JqUEhOV2xKazlr?oc=5",
-   "date": "Fri, 04 Dec 2026 12:23:36 GMT",
-   "vu_le": "2026-12-04T15:20:38.999348+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Believe Semtech (SMTC) Could Rally 71.95%: Here's is How to Trade - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcHdLNFhBM2JKR2ZvM0ZIV2dYNmR4dkpxQmRtYTFpNGNGVXIxbUQwRzM4WEkxWlliOFV3ZnRkQkdJX0YtZXdHMEZoNlJRM0NkMUYxVlVEVDVWQzdtY2hwZEloc0JOUzBveXI0aUZqcU1kTkE0dW9VanlHZ19NNVQyUHhrVmlEYXJ4RHBfY3Rn?oc=5",
-   "date": "Fri, 04 Dec 2026 13:55:04 GMT",
-   "vu_le": "2026-12-04T15:20:38.999348+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia and other AI stocks drag down Wall Street, even as most US stocks rise - The Citizens' Voice",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iR1U5M2pGa0RnNnhhZkN6clN5aUVmVXJEZTFxOVJ2cTc4YnN3cXBCRVBkTUVhZE16R3F4dVFTM09TeXNPaGNWZmV0dGRWNHh0YTl0Z3ZIb3ZGUE1CTHhKVHlPTnpTVlNKUGI4TzIyeUlzWVZCRWlwMDJR?oc=5",
-   "date": "Fri, 04 Dec 2026 15:11:15 GMT",
-   "vu_le": "2026-12-04T15:20:38.999348+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest - The New York Times",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5",
-   "date": "Fri, 04 Dec 2026 15:08:25 GMT",
    "vu_le": "2026-12-04T15:20:38.999348+00:00"
   }
  ],
