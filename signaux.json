@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T09:00:35.036867+00:00",
+ "mis_a_jour": "2026-12-05T09:10:35.754125+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41821.61,
+   "prix": 41725.96,
    "devise": "EUR",
-   "jour_pct": -0.16,
-   "mois_pct": -41.62,
-   "volume": 611.41817729,
-   "volume_relatif": 1.52,
+   "jour_pct": -0.38,
+   "mois_pct": -41.75,
+   "volume": 634.60158357,
+   "volume_relatif": 1.58,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,34 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "Palo Alto Networks Stock Surges 14% to Record High: Why Wall Street Is Betting on a Quantum Security Boom - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0FCaWlTczdJamNqQWpNZmNxcTViZDlwQjBRRkxreDcyTjNGWVNZdU44MFdrZklmRXRObERLMFZZMmMzbkVmSUlfTmxIaFEzeC1LYVNBdnRvaGtNVXpBSUR5Z0tyUWN6QXlDVUV5Qy1INTZWLW50c21jc0FvamxOaGtyQjhBeFpMUkFwZ21wdEZGcnZKeVBfQXpqS01ManlpbFdpbGNwd3lOUUVmek4zc0N4UlUxY0tISExhVENfeUw2R2ZobXZuaHlMQ3NnamlvWW0xcFh0aDY?oc=5",
+   "date": "Fri, 04 Dec 2026 12:30:06 GMT",
+   "vu_le": "2026-12-05T09:10:35.754125+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "How China gets the Nvidia chips it needs to develop AI - AFP.com",
+   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XZmdVaktwNFhQT05GNTgzWXE0cVZkbDJxTllGck5FSGZTcFFtZnRyZDRsOFBxWm9IT1FZY0FVQkZCN1pkUW9zUlc1RQ?oc=5",
+   "date": "Fri, 04 Dec 2026 23:22:40 GMT",
+   "vu_le": "2026-12-05T09:10:35.754125+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Aegis Critical Energy Defence Corp. (QESS.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fNy01OXZhT2FteHhLWWlCaG44YU9NWXlYcl8zZ3hNXzNJampIYnNBWkhZWDR0OTRuMUdTcnkzQzdxcFl2Z1NFcS1odGdKSGo0Q1pmRzl3?oc=5",
+   "date": "Fri, 04 Dec 2026 09:12:54 GMT",
+   "vu_le": "2026-12-05T09:10:35.754125+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFJMdG12Z180YjVMcnI5czgxaDZ5bE1OU2IzXzBVUUp1djJod3N0YlhuZjhFV3RlZHNoTWI1cFBxQi1aSHpVYkdOTWlBc0xkZkJsMzZHN2xHOGFkOHNvTmxfeS1ESi1QajE3TDFPUXVrV2VTdFlIdVJYVU5FUjZXcDlFcjE3b2dUcVJfOC1KdHk2LWVwcF9XblVfV0dqRmx0ODlZTWtReGNzSmNJ?oc=5",
+   "date": "Sat, 05 Dec 2026 08:13:43 GMT",
+   "vu_le": "2026-12-05T09:10:35.754125+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "OKTA Stock Falls 1.62% as S&P 500 Slides - JournalArta",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZDdLWXQ4Z3V5MG8yZGgtRDZ6UHFobVlCbTl6Y09tc2lZbHdzU1BUMDBORDJlVlFNZXYzbWpOUS1TeGg3VDJCeHg5MnJ4NWlKOUVUcFBGcGdrSXBrdjkyVE5TYUdVWlV2N3dQMGwxTEFPTGVCVW1fMGhVRmpzTTBUdVRDeDRvRFNaU3V1UnNuekppTlhjd2pR?oc=5",
    "date": "Sat, 05 Dec 2026 08:12:07 GMT",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPa0QtNERubFBSZDQ3cDRnYlRLY1NhLUNacmJrU2NpSGFvVXFDQ0VtRmdFbW5rbmxjY0R3SEpGMzdyZDZId2dSMkcydURwOWctQ09OR0I3aWxDTTBMeGUtU1ZHTF9JRWhxZ2pmN1ZKY3FfUWhfWGRENEE0dE9RdFhUcHQ1TmtZNlY4Y05WeUtKSmxOcmJEa1k0aHhsdk5MSjlfLURobGktR0VzU3pIMWRHUXkyclMtZ3c5YmJCcnVOT0YxOEhSbDlQQU94M3hSSXJSdjJEbmJmMi1rZw?oc=5",
    "date": "Fri, 04 Dec 2026 09:19:00 GMT",
    "vu_le": "2026-12-04T16:40:37.391659+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Why Is Zcash Price Outperforming BTC, ETH, and XRP Amid Crypto Market Turmoil? - Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tWDh5SVFzTTJ0dk5MMTQ4NGVYZllIeWV1VUZLd0xLSFJQUjhPLUtwRzI1RkVnb3NubmExQ2M4SFA2OEFPWDY5bk1mRzFVX3BvWW11emVNeG1GLVU?oc=5",
-   "date": "Fri, 04 Dec 2026 16:31:38 GMT",
-   "vu_le": "2026-12-04T16:40:37.391659+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Even With Jensen Huang Back, the AI Rally Looks Shaky — Wall Street's Question: When Do We Get Our Money Back? - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KX3I4dnJwVzh0NURsMG8zQVZkZUcyYlloV3BxcXhXMU51cHIyRUxDRmFEeFFXaVliby1qbWliWTlSNDlQN2ZDamY1SXVIaGtibGR0QU1uemh3OW51c1h4bVYwTC1ITmtFQkxYME9mMVNzWmZjWGc?oc=5",
-   "date": "Fri, 04 Dec 2026 15:55:00 GMT",
-   "vu_le": "2026-12-04T16:30:37.291200+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Monde – L'actualité de la semaine – 4 décembre 2026 - Etudes économiques - Crédit Agricole",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNUJ1d3ZnakpWMWg3QWZndmJ6czFJdEJJTVZmVGQ4NDIySlRvVmsycW5QNjJsSXhkN0JoVnBscDMtSm94Y2EwNTZRTGZaU2IxRTl5a2ZtaTAxTHU1eUE5MG5fMURwTWgyazBmNmxHNTVSX3F6MlpKM2p2X0VVaTBKNWozelZJYmpGQ3o4TU9CZlZNYk92Sy1YeW5TWlA?oc=5",
-   "date": "Fri, 04 Dec 2026 16:21:50 GMT",
-   "vu_le": "2026-12-04T16:30:37.291200+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Une hausse des taux de la Fed attendue la semaine prochaine, puis deux autres en 2027 - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQWppbFFOMVc5WTctYkQ4Sk5yQ0FFYXdiTzNTWm9FSjM4QTh2UjBQOTRUMWU3UWI0cERwR192ZFB3OEF2U0VJb25XVlNzN2VSSUJwMlJ3eGlrV2JCeVdtSnBtTWpGWWlHallkckRhdDhfN1N5bGZuX1JEU1ZaMUNDcEt2NmJZUGoydG4yVVNrMUNlV0RkbXhOemN1RDlRcENMM2R3WXlxbGY4c0JXTTdsd3RmcUloY0VfNC1uSi02dkllRGVtclpKWFMxcFFyOE9RNGxWTnkwQjc4QW1z?oc=5",
-   "date": "Fri, 04 Dec 2026 14:39:30 GMT",
-   "vu_le": "2026-12-04T16:30:37.291200+00:00"
   }
  ],
  "erreurs": []
