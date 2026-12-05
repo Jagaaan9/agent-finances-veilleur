@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 126 USD, jour 4.1 %, mois 13.0 %
@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41165.46 EUR, jour -1.72 %, mois -42.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40934.44 EUR, jour -2.27 %, mois -42.86 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,7 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La Fed devrait relever ses taux d'intérêt la semaine prochaine. - Vietnam.vn
 - [Intelligence artificielle] 3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure - Yahoo Finance
 - [Défense, énergie, matières premières] FTSE 100 hits record 11,000 mark as defensive stocks cushion global AI sell-off - Firstpost
 - [Marchés mondiaux] Weekly market review: Nvidia crisis derails global stock rally - Aju Press
@@ -460,4 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] ASML Leads European Chip Selloff as AI Concerns Lift Defensive Stocks - GuruFocus
 - [Crypto] Bitcoin Is Down More Than 50% From Its High. History Says It's Clear What Comes Next. - Nasdaq
 - [Crypto] Bitcoin price news: BTC falls under $50,000 for first time since 2024 - CoinDesk
-- [Intelligence artificielle] After Huang’s Hill grilling, Trump touts AI at Phoenix chip plant - Roll Call

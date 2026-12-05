@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T05:50:34.848144+00:00",
+ "mis_a_jour": "2026-12-05T06:00:35.661958+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41165.46,
+   "prix": 40934.44,
    "devise": "EUR",
-   "jour_pct": -1.72,
-   "mois_pct": -42.54,
-   "volume": 259.32502462,
-   "volume_relatif": 0.65,
+   "jour_pct": -2.27,
+   "mois_pct": -42.86,
+   "volume": 266.0070684,
+   "volume_relatif": 0.66,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,13 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed devrait relever ses taux d'intérêt la semaine prochaine. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqSnlGeDVqSkpsUkY1cHNvR2xEWE51aVpJV3FTVnBtcTBuNmV1Z1pTeVJFaUxUT2tYbjBBSnFudV9ZcHNJMjZYcmxZT1JlMXlHZzdMTVI0c3FraHJvcHFUQjRRdzF2OHlZR2JJWnoweFVXQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 05:07:14 GMT",
+   "vu_le": "2026-12-05T06:00:35.661958+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDA5Q01fa2o5M3BUdmZJc2dZVVRzdzU1RXA4YzRleDNvNmxwRjZzMWI3ZjRVbHJyczVsMHNFUF9QMkhkMzVwd25oLTE4OER0QUttRHF4OVFvamxPUG0yRk1Hb3ozX1ItOUpVT2F3dnpGNkNtQ1Fhb3A1WUFpMmh3VUhOUmUyNEg0YlhHaWFCV19jdGFu?oc=5",
@@ -6460,13 +6467,6 @@
    "titre": "Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest - The New York Times",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5",
    "date": "Fri, 04 Dec 2026 15:08:25 GMT",
-   "vu_le": "2026-12-04T15:20:38.999348+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "This AI Chip Company Could Be the Next Big Winner Nobody Is Paying Attention To - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWMyWU5PNlk1R3B5V0NLWEJiX3dJMWRQclQ3aGs4cFdPMXhQRzJOR195N3cwQWNpbGotdGxkUXdBNHdvaWNOZkl4WEZlQWNQS1VBcWUyTXZ5anpZLVN3a1RJaWN4N2Qya3dTazBnaTZPVGp3LWNzSVo3WEg5bHBFakhrRFViRnhRNVhzVzBxS1VLcXRlTXlISVdtckN4b1ktOE1FQkRvNnZpQlVGbXJER1BRVExON0xGWFhkOGRFbC0?oc=5",
-   "date": "Fri, 04 Dec 2026 15:15:00 GMT",
    "vu_le": "2026-12-04T15:20:38.999348+00:00"
   }
  ],
