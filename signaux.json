@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T10:00:35.850488+00:00",
+ "mis_a_jour": "2026-12-05T10:10:39.987229+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41058.46,
+   "prix": 41359.08,
    "devise": "EUR",
-   "jour_pct": -1.98,
-   "mois_pct": -42.68,
-   "volume": 724.4417462,
-   "volume_relatif": 1.8,
+   "jour_pct": -1.26,
+   "mois_pct": -42.26,
+   "volume": 735.95234451,
+   "volume_relatif": 1.83,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Can DocuSign (DOCU) Justify Its Valuation Following Raised Guidance And IAM Growth? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX1ZxT2RSaGpfNk1UOERXSFFranh5SFIxWV9wX29rMy1ZdldFZUpqdXc0d2hBb3dxYzVrbVFGYmJLT1RoWENJQWstem1yaGhBeU95SFdndWdfeUJRY1dCU3VPMl9CSEZxd0ZvMENjOHhoRC1DTi1vZlc5Umg3WjVTY3JGZ05haWJndWlUWEJLT2VKZ3BzUVNEdXBndlotUzB0Y0FqbXNlVlkzUQ?oc=5",
+   "date": "Fri, 04 Dec 2026 17:14:30 GMT",
+   "vu_le": "2026-12-05T10:10:39.987229+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Netskope Sees Unusually Large Options Volume (NASDAQ:NTSK) - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTFBBTkM2azRCLUdzNVJyQ0s1cnFCaVlDV1paMjhXazlMY3pzek9CTTcxTVhXS3VoOFhmLVNfVG5KaFN2MmN6UHRFWnBUYm0yaGhFMzNSRkdPY2tXelphMkJFRU5LOHY5djhlbFJjd1NubGtSN01mNEpNWkpoQ0tsUk9taUMyN2w0Wm5KZjZwZ1JFaUViNll5Qlh2ZDJaVXRkcThnbDlzbnZZM3FGb1FuQlZwR3lGd2I0cXc?oc=5",
+   "date": "Fri, 04 Dec 2026 16:13:35 GMT",
+   "vu_le": "2026-12-05T10:10:39.987229+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Investors Ditched Bullish European Stocks Call and Got Burned - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVcxc3VQOXZ4a0xIRUFncENqaEJCa2NnUG1rUzE2TGg2VHFETDFzM21WTVd2cFp1ZUZzSmpIYVFFeHpORE84OGpEaW5YSjRLTTN3QjBZNmZpRG1aYjNiUGNzNEFmcm10Qjh4aXhxTXp1ZXI1U2FqYVV5UDBiQ1J6QWdmRWlXM1I0a3dXd3RSTjBaOUxnSnAtTV9CVlhuVTNldUVWdGh5VjRWQ19HUUx5d3Z3?oc=5",
+   "date": "Sat, 05 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-05T10:10:39.987229+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
    "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
@@ -6446,27 +6467,6 @@
    "titre": "Les marchés européens entre déboires de l'IA et détente obligataire - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPclhTSGlzVGhzOFMwOWliaWxHTllqVGF1QlZmb3Q2ejRqbm1fcnpxcnFXTGJoOXdLTXBxT2ZPY2RrcndGZ2ZBckw5Tno5TWFHaDRybUpzQ3p2NEwwbjdVNW1kdkFpX1ZrX3hza0I0R1JSbEZhOUx0SUpWNFlucF96dG9pUDB5OXhYU293NGlnX0t0cGdLbkYxUzIxb3hDZUNOeV83U1lXcktYU2NDbHRETVgtR3dNak55SGNhZElwaHFDa0tySFU0eDBiNFJZLWxiX3BQY3hZSlFfT1E4R2RQTF9tRVlCWjM4SDNIV1BCODRYQVNhR1AxSVA1VXBVQkdhWFgzOVhzMXlrM1o5ZEYta0hqV3JMdWRMS0lTb1V1NkowUkFDNWlMbHBfQzc0MHJx?oc=5",
    "date": "Fri, 04 Dec 2026 16:50:00 GMT",
-   "vu_le": "2026-12-04T17:10:36.430459+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : La Bourse de Paris clôture en baisse vendredi mais gagne 2,9% sur la semaine - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWHJpX2NYOFFlUTM1clJrT3VBRGFLVENSWjNjazh3WUhBQU5xSkhGUW9kcVlVOU42UlczNUg0SXc4SmV1X1I2NDlmMk1Vb2lZQlJGZk9XTENrU3EyMGJHZEVrSmNpYXowNUFQNlU3NHFTV0toTkZwdi1JbTRlSjJsSUpEU0l6Sm1EUTd6R29ZSU9IRGoxVHNsVHBrcXYwTHF2d21IVGV3ek4zVVUwVTJtdXVlS0huRndsckdRNVREZExkdEl4eU5VdTExc1h6WUVhNVNWRkI4R05FelU?oc=5",
-   "date": "Fri, 04 Dec 2026 16:56:17 GMT",
-   "vu_le": "2026-12-04T17:10:36.430459+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia's November 2026 stock slide compared with two earlier drops - qz.com",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OYWd6YUtxdmc2SmltZ01qeGY3eG1EVGVJMUNTNi1nR1lmMThFMHBaRlpEVENXdnhKWWFEemJDYjg4Q19BaElmWWRtNHhyeHhRc2Q0?oc=5",
-   "date": "Fri, 04 Dec 2026 17:00:11 GMT",
-   "vu_le": "2026-12-04T17:10:36.430459+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 4, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbFM4QTBlcFBEQ1JDNVBXZlFTYUEwaWd2MXFsVHExZFlzRlRCd25VdGExOUhJRDNnaUduWnZFVnB2NmEwRk95LXlCa00tWHBfZVZGTy1lTlktT1R2akNrYmFRbURuczdOQ1hzZFlfQkpIMElRVU1zS3RCellmNU1kQ2x0RzdTTjgxLTBCS2xTbGg0T1cycVExNWJwektOM1A1M1lvbnZ2ek5ZMGxt?oc=5",
-   "date": "Fri, 04 Dec 2026 17:08:21 GMT",
    "vu_le": "2026-12-04T17:10:36.430459+00:00"
   }
  ],

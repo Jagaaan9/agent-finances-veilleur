@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41058.46 EUR, jour -1.98 %, mois -42.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41359.08 EUR, jour -1.26 %, mois -42.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Résultats d'entreprises] Can DocuSign (DOCU) Justify Its Valuation Following Raised Guidance And IAM Growth? - Yahoo Finance
+- [Résultats d'entreprises] Netskope Sees Unusually Large Options Volume (NASDAQ:NTSK) - MarketBeat
+- [Défense, énergie, matières premières] Investors Ditched Bullish European Stocks Call and Got Burned - Bloomberg.com
 - [Bourse de Paris et Europe] Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse
 - [Bourse de Paris et Europe] GETLINK Cours Action GET, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Bitcoin : La hausse des taux se confirme - TradingView
@@ -458,6 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] STMICROELECTRONICS Cours Action STMPA, Cotation Bourse Euronext Paris - Boursorama
 - [Intelligence artificielle] Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet - Bloomberg.com
 - [Rachats et fusions] Full Capacity: The float that built Berkshire – Buffett’s insurance legacy - InsuranceAsia News
-- [Crypto] Bitcoin Crashes to $42,000 as Crypto Market Sell-Off Intensifies - CryptoPotato
-- [Crypto] Bitcoin plunges 22pc in 12 hours as encryption fears sweep market - AFR
-- [Chine et Asie] China’s policy-driven rally fades; gains in cybersecurity stocks limit losses - Business Recorder
