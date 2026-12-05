@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T18:30:35.213982+00:00",
+ "mis_a_jour": "2026-12-05T18:40:35.402638+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40767.01,
+   "prix": 40202.38,
    "devise": "EUR",
-   "jour_pct": -2.67,
-   "mois_pct": -43.09,
-   "volume": 1688.33205709,
-   "volume_relatif": 4.2,
+   "jour_pct": -4.02,
+   "mois_pct": -43.88,
+   "volume": 1696.17129074,
+   "volume_relatif": 4.22,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,55 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic Hits Record Close After 16% Surge. Can the Rally Continue? - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmlOY1haZ29WNkdYalRjazlLYk9Eay0xSTNxcmRMWTRYd214b2llbDFZNGV5dzdGSENSemxyNjh6bUFmVDZZMnpPUFVZck1UbEtocHU1N0tiRmxoNnVmRTdKUWFxa3Z5bWpOVTNiMVpBa0pTcUV2UVI2V3BOR3NYb2N2cEFJX0VTZW9uQmJjbG5fZFNUTTNqdjZ3V3pSWVU2X3dBWmU0ekNBVDVwdjhkQw?oc=5",
+   "date": "Sat, 05 Dec 2026 12:17:07 GMT",
+   "vu_le": "2026-12-05T18:40:35.402638+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI et Anthropic accélèrent leurs efforts pour prévenir les attaques contre la cryptographie - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQnN3WUlyb1NuY2ZVRFBxVVUzdkNFc2FlSHVvY1VMOVFhb2QzRVZ3WWFKSFJzT0VXYURFQnR3aEFPWnVVYXVNeUpaS1VtR0lMeXhFZFNjcFRfdjdIb3pKTFpVLWtjbkJ4U3RhS3BSSTZtMlpDOV84QTJwUUl0Vk9yYjZMSUJZdjBpMkJjbTJ5TkNTQllPQllRc1VGYnVEVV9WRWR3YVNZelFNaWdZSFBWZzNkdVQwdlhpZlFMN2hQbHhKSk1qbFJkNW9VVUNLSWdOc3phZWU3UW9idEdseVdyYng5U2gyRFZWMFM0?oc=5",
+   "date": "Sat, 05 Dec 2026 18:28:16 GMT",
+   "vu_le": "2026-12-05T18:40:35.402638+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic affirme qu’elle-même et OpenAI avancent fortement la migration de leurs propres systèmes au premier semestre 2027 - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQR2YtcEFvQkdFZWNMZ2duZi0xZEYtcC1JOFBMLVd2R0czd0NNVTM0dmNrMlZ2SjV3SHN6YXVNQkVrZHF0czhHNG54Yy0xSzZjdjlTSXZlQ05BZkNxU05qNS1hS0FETFlLdTRlQkk0RGxrQ1ZYeWpyY3lkalFlcWIyNWJXb0s1NFpHUkZ1ZUJOTlhmaEtKTHB6b1VwLTR4bEExWVZUTzJoeG82M1VDd3lpaGJfSlpHbC1nUTBwNmtpcWhuR0ZLYzlTVElxdURHMHctdXlpU0s2UVlONVJ4QlJJRERGa2xuTXdGT3haOU4tYVE?oc=5",
+   "date": "Sat, 05 Dec 2026 17:28:04 GMT",
+   "vu_le": "2026-12-05T18:40:35.402638+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com Nigeria",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3M1RDBvR2UwTlF4OUhjVVBuWVFKN3k3eUhmV0hsVE5uX1FyeHBOeFlHQ05YNkFCLUplcG9FNk5pTXV4akdncHVrN2xqdV9WZkhsOGEtbmVYdjcxdkRmODN6ZllYT0hHTDY4N1V6TldvWEpsMzUteUQxQ3BOWVlza1d1VDdwaDgzN2o0bHFYeUo4eTZRSFdmNkxSNHRLMUpnVGRVNXNmN0xHZ0I4ZzZXbEx3?oc=5",
+   "date": "Fri, 04 Dec 2026 19:53:35 GMT",
+   "vu_le": "2026-12-05T18:40:35.402638+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
+   "date": "Sat, 05 Dec 2026 17:00:34 GMT",
+   "vu_le": "2026-12-05T18:40:35.402638+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia CEO Faces Senate Scrutiny Over AI Chip Diversion - MyChesCo",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBzcHIzSFdfVk1JcmctbE9UNmxPcklabzhrLTY0RDFYQ3hKd0locWFfdE1sNUx4VHhLQUxoMGxDeWlQblVKazBGMXlOTGNHdjBCTGpTNDJzbkVkNGN1bVpiWko3SzRxN1BMTW5sbGNaNG5mTVZSbWt6bmZvd3lIVFJTanRDUThxZ0ZDZFhFYzBZRzZMSkN2aFB1eHMycmkx?oc=5",
+   "date": "Sat, 05 Dec 2026 18:10:11 GMT",
+   "vu_le": "2026-12-05T18:40:35.402638+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Legendary Trader GCR Breaks Silence on Bitcoin After 2 Years - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LUkExQUkwNUF0Nzh1THRHQTg3NUtNMGthbExCaU9oaWtfcmhXdzlWRGp4WURKZUU1T21COGhfa2c3SU1jODdRUXZFVXB6bXBPWXdhUThlcDQwbmpfMjFwSFU4VkduZzh0Ymc?oc=5",
+   "date": "Sat, 05 Dec 2026 15:51:31 GMT",
+   "vu_le": "2026-12-05T18:40:35.402638+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "OpenAI is leaping blind into its IPO, even with Anthropic paving the way - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0piTVg5UFJCeWt2cGFOazFBM2hnX2RqS1NVb2paSFI2RnpETGkzbkw4MmUwQngydUFaVFVsUWZvY2huZXg0ZVlvNDNYWWxpSlFPbGZoMkpUN2ozcE1UNDFRbTZxcDFXRUQ4V1BpYkJfYnhPZXJBdWhFczkwSTBrZndDQkdLVUZMeEhGU0w0UjBXV1lQVi1nQy1lbjVDc1RLQ1A2QktJQkNlTC0zX3FFY3d5WGs0YXJDcDNaSUZJSW0wYUJHVlZzcGQwMA?oc=5",
    "date": "Sat, 05 Dec 2026 11:00:00 GMT",
@@ -6418,55 +6467,6 @@
    "titre": "Weekly market review: Nvidia crisis derails global stock rally - Aju Press",
    "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yWnFEb1dwUGVHSU05V1BNMkJRNGs1Rjk3ckIzUFpqVGc1RkJRSTBWMldfaGM5V053Z2pEN1dhU042amtCUDdfcTd6RkNIMDVTdk8yYV9DeTN3NG8?oc=5",
    "date": "Sat, 05 Dec 2026 01:17:05 GMT",
-   "vu_le": "2026-12-05T05:40:41.250206+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Core & Main to Acquire Harrington Process Solutions in $2B Deal - Industrial Distribution",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSW1lMHUtdHYyVTFVLXpNdFkybHJMSXE0RDNJdDRNRkRoSkU1bjhHVUtrU0U1ZGhZbTR6aGZvZ3JQTW5jSk9aMWRoX0dsREU2WlFDU3g3TVVuS0FfNGx1M0ZPTTZPWFFpbGZaNUR4cHlpWm42M0w5Zy1keDh2RlhZNUp2cmNIWnNjREEzcVpfRlJiclo0Yms1ejYtNmN6U19icmsyMkdhbTJ5MlBLS1NGXzRMUVRRaFgzbE1v?oc=5",
-   "date": "Sat, 05 Dec 2026 02:28:37 GMT",
-   "vu_le": "2026-12-05T05:40:41.250206+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Greenhouse gas program update, \"out of date\" DOE advice: CT politics news - CT Mirror",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVzB2dG1yVkhRdFRmZHFuVjFsMm5LZ1EtMmx2dnV5b2VpWnFhaG83am9GVHgxVDR1eVlXTUptcmhrVjhUQ20wNWwzLUZEei10TFg0NHRVOGFPTlhpU1V2VmJWYlZ2YV95U3FpaXlScDFDZ3c2WkE0LUVDem9yeXRtNEJuVXVxMXkzQzNvSHVFU0J5S2JI?oc=5",
-   "date": "Fri, 04 Dec 2026 22:30:00 GMT",
-   "vu_le": "2026-12-05T05:40:41.250206+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Mega brokerages expand in 2026, Compass, Real and AGNT - HousingWire",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pOFNkdVFuN3g0cUphSVhzRkhqUXlVaTRmNEVvT1NJNkZYZXRwOGRHYkVwejJkZzhWWk1rbnczVG9rcl9sVXc3YWg4WTYyc3lsYVAwbFROdV84OFcySndkUjZERHlwZ3Q0elMxbzRB?oc=5",
-   "date": "Fri, 04 Dec 2026 14:14:47 GMT",
-   "vu_le": "2026-12-05T05:40:41.250206+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Oil Sands Investor Rallies Shareholders Against Strathcona Deal - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYUVKOVByWW9HdzFGMTIzTGYyOHlXUGlxTUh6bWliU0VHU29UM2h2dFMycE94T2p6eE1oVTFua2ppTkJELVNXUFFmWmJ2Z0prNnpaTnIzTFdrNGwxak56a2hoVWdRcU1lVFV4clJPXzJhdVRBYUt3ODNTS1lscEN3ZVVlZkNNN3R4QTQ1bHBSbnlSdlNrQVI4ZmphU3B1X1FlRU4wMTQzbU1pTU1tUkMyV1Y5cHQ?oc=5",
-   "date": "Fri, 04 Dec 2026 17:10:27 GMT",
-   "vu_le": "2026-12-05T05:40:41.250206+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Orlando company shuts down days before holidays, leaving workers waiting on back pay - WFTV",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVEZMUDlVS3NPY0s5bnFPRlZUbVk3bEFIME9XbW5wYlVYZmw0Qy1QNHprcU93c0hRNlB0cmJ3WC1yM2kyOW5qbk9TUFYyZV9BbnBwSTV5eXMxelJvNmlLbzEzZEloVjYyYUpybE11WkxWbVltV3UtUFhZdGw3NEszZjFQZm5nV2FtZ01RWFhQMVJWRm4yMjJfaVBKaFgwMDk5VmNWeWxPMHRxbWhGM3gwREhheDFvdlJvLVZsd05wOVh6dGVtaVA5OFg4WkZYellyNk9FSDBuRdIB6wFBVV95cUxOWE1WLUNkcTRxSE5fWVI3YldwdlgtWmtaMUoydGdGM0F1RTJiT3VPYzNBaDFEWFhlZXRJLU9yNVhURk5TeEdFSmI2cDloVk56SC10bUlSYXFTVVZQNVgtT0ZIdDVEVGp2UWVKeGUwanhEc2N3VHRLMncta0Z2Q0RKU21tU2JidGc3RC1OTVR4MVJvWDRXTW1NWVF1bU1GOWs4RkdMVmZIQnRSTTAtLVp1LTFxLUxwWVFRaFczWVpOcjNWRkdQd2dsQndfUkllUDRtT0NpaW5zc1BwTDYxeFhOVXJadzZtTXpyMnZj?oc=5",
-   "date": "Fri, 04 Dec 2026 19:50:08 GMT",
-   "vu_le": "2026-12-05T05:40:41.250206+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Harte Hanks Agrees to $4.60 Cash Buyout by Stran - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS1NMaVczRHZ4czBSVFZhaUZDa214TXpFcGFhWnZVWmhxT2psTGFYZmhXR2NFSHdWZFJILVJzbjRGRmo4NUxSdURhbjlHSkNXekJ3dFpJZXk1SElPTG5sQlJVSWtfelUzY3V2NVJGQTAzVHJYMHdLMmwxZjhIUG9ZRlUxTWNoaEJpc0NRX0gyNUNOZw?oc=5",
-   "date": "Fri, 04 Dec 2026 11:52:00 GMT",
-   "vu_le": "2026-12-05T05:40:41.250206+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Peace, Lumivance to Merge in $315M SPAC Deal - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSm9naC04Rk1EQlpkdV9ZUEtjanpNekRqUXRjQ1EzaGYyU2xhTUdMbUJpZV9lb2JRMzFsYnZteTFBRmNZQ0FyT0luX1FXTWdjVHdWMVY4M1oxbXJRcXdqSzZ2QkZqNWtIRnh3WnJnOHFyaE9FMVh6Nk1MYnVERkRfOXJKUGgyNmg3RW1yQWF0VTY?oc=5",
-   "date": "Fri, 04 Dec 2026 14:44:00 GMT",
    "vu_le": "2026-12-05T05:40:41.250206+00:00"
   }
  ],
