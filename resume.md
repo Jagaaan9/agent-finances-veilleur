@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41417.27 EUR, jour -1.12 %, mois -42.18 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40739.6 EUR, jour -2.74 %, mois -43.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -266,7 +266,7 @@ POSITIONS ET INDICES :
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour 1.03 %, mois 238.75 %, prix 216.19 USD, capi 707805856.9335483, PER None, volume x0.29 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 1.48 %, mois 211.54 %, prix 5.48 USD, capi 619984966.4222223, PER None, volume x0.9 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour 3.37 %, mois 183.08 %, prix 1.84 USD, capi 377961110.8314607, PER None, volume x0.04 la normale
-- TTEC Holdings, Inc. (NASDAQ:TTEC, secteur Technology Services) jour 0.48 %, mois 168.59 %, prix 4.19 USD, capi 206914962.92086333, PER None, volume x0.84 la normale
+- TTEC Holdings, Inc. (NASDAQ:TTEC, secteur Technology Services) jour 0.48 %, mois 168.59 %, prix 4.19 USD, capi 206914962.92086333, PER None, volume x0.85 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -4.53 %, mois 145.09 %, prix 3.37 USD, capi 778233321.94051, PER None, volume x1.11 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 4.26 %, mois 140 %, prix 12 USD, capi 336062411.4682884, PER None, volume x0.96 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour 1.3 %, mois 114.57 %, prix 5.45 USD, capi 766103645.3345724, PER None, volume x0.63 la normale
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama
+- [Résultats d'entreprises] Earnings week recap: guidance drives reactions as beats alone fall short - Investing.com
 - [Bourse de Paris et Europe] AIRBUS Cours Action AIR, Cotation Bourse Euronext Paris - Boursorama
 - [Crypto] Dogecoin price on Dec 4, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Five charts for the month ahead: Bitcoin, US dollar, stock market concentration and more - Bloomberg.com
@@ -459,5 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] SpaceX Wants to Launch What Is Estimated to Be $19 Billion of AI Chips Into Space Every Year. Here's 1 Stock That Would Almost Certainly Benefit if That Were to Happen. - Nasdaq
 - [Pays émergents] ii view: emerging markets trigger Vodafone profit upgrade - Interactive Investor
 - [Défense, énergie, matières premières] Lockheed Martin Stock Rises 4.1% in a Month: Buy Now or Wait for a Dip? - The Globe and Mail
-- [Anthropic] Anthropic Stock Is Up 45.8% in a Week. Here's What It Has to Deliver Next. - The Motley Fool
-- [Anthropic (FR)] Bruxelles ouvre une enquête sur Anthropic et OpenAI - Zonebourse Suisse
