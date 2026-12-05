@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41635.49 EUR, jour -0.6 %, mois -41.88 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41698.2 EUR, jour -0.45 %, mois -41.79 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris - Boursorama
+- [Intelligence artificielle] ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp - Yahoo Finance
+- [Intelligence artificielle] Why the U.S. wants to keep advanced AI chips out of China - PBS
+- [Pays émergents] 5 Best Small-Cap Stocks To Buy In India December 2026 | Top Picks & Guide - Samco
+- [Crypto] Elon Musk agrees Bitcoin can recover from crash - Yahoo Finance
 - [Crypto] Bitcoin market cap slips under $1T as price plunges to $45,000 - Türkiye Today
 - [Défense, énergie, matières premières] Elite Space Stocks To Own In December 2026 - Yahoo Finance
 - [Crypto] SOL price on Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood
@@ -456,10 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Did Earnings Beat Just Shift Palantir Stock Investment Narrative? - Simply Wall St
 - [Crypto] Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter - Nasdaq
 - [Crypto] Bitcoin Selloff Worsens. Even Elon Musk Can’t Stop It. - Barron's
-- [Crypto] Dogecoin price on Dec 5, 2026 at 5pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Les IA d'Anthropic et OpenAI mal protégées face au piratage - Boursorama
-- [Anthropic (FR)] Le créateur de ChatGPT tente d'accélérer les rentrées d'argent avant l'IPO - Zonebourse
-- [Marchés mondiaux] Europe's Santa Claus rally gets a head start on Wall Street - www.marketscreener.com
-- [Banques centrales et taux] Agenda Economique Zonebourse : et revoilà la Fed ! - Zonebourse Suisse
-
-Sources indisponibles ce passage : 2 (exemple : actu Chine et Asie: HTTP Error 429: Too Many Requests)
