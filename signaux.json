@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T02:20:35.838995+00:00",
+ "mis_a_jour": "2026-12-05T02:30:37.009638+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41075.43,
+   "prix": 40711.7,
    "devise": "EUR",
-   "jour_pct": -1.94,
-   "mois_pct": -42.66,
-   "volume": 177.69643606,
-   "volume_relatif": 0.44,
+   "jour_pct": -2.81,
+   "mois_pct": -43.17,
+   "volume": 182.47578994,
+   "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why the U.S. wants to keep advanced AI chips out of China's hands - PBS",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLWVmSzJqeDRwX0FCcHdrTlhaWFQ2VnpsZ1hhTzFaSjB1bkRSZ01PZW1zQUZpMWZCS3gzZ3JaeUY4X1F5aUw5UnNLem41UzBFQzdra0dVUmxGckVka3poTzBRRklhWVBIUGpxeG5RT2x2MmRCRkNOT1U1TmNicFJUYTl0NFNoSjFSQ2doNzU0TWtjaTRCU2lUNHRPMHQyUQ?oc=5",
+   "date": "Fri, 04 Dec 2026 23:45:03 GMT",
+   "vu_le": "2026-12-05T02:30:37.009638+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Salesforce Stock Slumps as Stronger Dollar Will Weigh on Results - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdDA3TC10cGdOb3VzOVdOc2szc2l0RlMzYVpvNHdKQ3RyaDlvMHcxZm5xejJOWjZEYXd4b3RNS0xQVktxcHAzZzRRMkxVYklTaXRUdkFmYlVZM1dFS1NvNkJUUE92RnhONUhvdE5fdWhEZ1RhanM5eVMwakRYS1Q3YXowaHdUTzZ4bFpHVW9YRGRZa1ZRalZGa015bHNtV3lmNGVtLThmSEMtYjFkdWJSVUQ4bWFndVJLV2RxakFSN2pGZjlGQkE?oc=5",
+   "date": "Sat, 05 Dec 2026 00:48:30 GMT",
+   "vu_le": "2026-12-05T02:30:37.009638+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUY4S3hoLWVMTjNZenU3dEUxaEhmQzl1Mkp2cnpyLURrNnhlSHdjdTZNVEkzT094aGRqa1FQcmlQbml6RkJWLTRWMHFGSnNXQ1JtNlU5UFFoSGFGQzY3NHNkS3E2em1sUTYxeU5KWmJ5ZkJmVl9MTmFsdFYxMFRuMXZkNDFmMXZ1b1ZFYmVvSXJfQXNRMnFlSzZNVkUzZmxNM3p6X1VWNHFqeFhtbVppTGZTcktCVW5Lb185ejFWbnJ0QUpWbEhHSEJaOA?oc=5",
+   "date": "Sat, 05 Dec 2026 01:33:00 GMT",
+   "vu_le": "2026-12-05T02:30:37.009638+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "La Fed devrait relever ses taux d'intérêt la semaine prochaine, et une nouvelle feuille de route est en cours d'élaboration pour 2027. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWd1LTNqSU5jYTluRzVyR2hVbzMzc2ZXcHBWb0tsN1RlWE9Cel9XMURLdjdMdXMzMU9BNndpRjhiNG0xN3BNTFBKb253UGpWUzMxV2VacUFQdHROcHE1QmtCM1dHd1B5NE9fOG5rSmVkNTVzdnIxSFd5TlRFbWNVTEJtdjRHaVBPNjU3YnV4Y05kTW8?oc=5",
@@ -6446,27 +6467,6 @@
    "titre": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOUFN2d3QzYU5tVUY4Y3pmVnlEUVZnd3ZSRG1SdHV6NlBZSTBZazdRbW4templMnBNTHhOVzVzTXEtYzF6Tk43VGQ1VzNKRmYxQ0RiOTVwemY4YmJ1RERZZF9oa2ZoZVc4b2RiZGJmZGR5NHY0OFRnVXAwNngzc3Y0S3B6NVVGTGxQUC0weUlEVEI4R1R0M3Y2cUZXZmM3dnJJeHcxNE9GMG5rWEVZcWl2RExGWUNwZ1M3R3lpaUphYXROSGZuRW1scTRDMXU3TDFIREhRZVRXSXdZQmhHM0wxOVZCSWNXWWtZcFI1M0Y3TjF2a0VIMGVNa3Zfb2tpZw?oc=5",
    "date": "Fri, 04 Dec 2026 10:11:54 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "The 10 worst-performing ETFs of 2026 – topped by a 40% market rout - Citywire",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVFlBWjdNLVZwVnJqMm1yNVRLUVdVZktSbWdXQWV3b0tRbUxwakVTNE9HX1g3MnZ1VDdsZkYxVDRLbHpjcmNrZ2tHbktrVGZ4c1NMSzUzbi0yU3JVaDFyMHJGVGQtdjVsbjFpbzRGc0EwUDRTbmFMRTJyUGYtX3U3OTg0bEdyM0ttRjBXQVFHb2x0dzJJWWZWOE9iZ1c0SUJRLXo2ZlppWmNSTUtocThkZkxVdGdYaGs?oc=5",
-   "date": "Fri, 04 Dec 2026 13:44:22 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "A final rate reckoning - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORGllNkh0WjNFNDlrYnRiVTdnanAwWTAwOTNkSFAwNHp5UGRuMmRBYVo3eElMZlU5Umt2bXJzR0RaQXdMUnc5X1hNS2g2UXhJbDEyaXNFdDBxOFJZMG1ueG9NQkRsUXJzWlkyc0tERlRvNHlxbW9nWkhfWTJ5SGJ5VVZTWWdWZ2dYTnlaVg?oc=5",
-   "date": "Fri, 04 Dec 2026 10:45:43 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Robeco wins emerging markets equities mandate from MLC - Investor Strategy News",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10ZTJWWDlOVzVuczlmVTY2ZW4xUWxRaWNNeTlvUGltbkwyTko4cGZTRVd1dlllU1FNc2M5Nlh0dWMxQXJIcEFMYmNCSjhyMWxMdXBCUUxnVko4dnFrRVFMcmpGdEthd0pjWm5JVFJvLWFlOTl0N2pDNnB2a1Zzbnc?oc=5",
-   "date": "Thu, 03 Dec 2026 20:01:32 GMT",
    "vu_le": "2026-12-04T14:00:43.827617+00:00"
   }
  ],
