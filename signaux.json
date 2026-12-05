@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T17:30:43.382599+00:00",
+ "mis_a_jour": "2026-12-05T17:40:43.159157+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41081.32,
+   "prix": 41110.82,
    "devise": "EUR",
-   "jour_pct": -1.92,
-   "mois_pct": -42.65,
-   "volume": 1616.47460519,
-   "volume_relatif": 4.02,
+   "jour_pct": -1.85,
+   "mois_pct": -42.61,
+   "volume": 1629.53719038,
+   "volume_relatif": 4.05,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,76 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Prediction: A $10,000 Investment Split Evenly Between SpaceX and Anthropic Stocks Will Be Worth This Much by Year-End 2029 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3EwR1ktOExlYThzZ25Xc1oxa29DQWtxTC1uckFmekV6OGZ5NVBfck9NLTJTakEzZXNna0t6b0ZPOGxfODIybGhIZlRucDZUaTRmaXBzRWVnMzFNV3FpQXJfUW1PU0hsTEoyMS1YZ3Z0Y2g1TVVrRks0QmJuenc3X0ZFb0Jha05iM1AydXliZnhZbV9SNzVVRXFCRFN2TTZacTktZ2hVMk5odno0YlAyVkhlb2Q5ZUZGQ2dYcVRWTQ?oc=5",
+   "date": "Fri, 04 Dec 2026 19:15:02 GMT",
+   "vu_le": "2026-12-05T17:40:43.159157+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic affirme qu’elle-même et OpenAI avancent fortement la migration de leurs propres systèmes au premier semestre 2027 - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQ015MXFmV1FvcXJ1Z1lEblRKVXZ0MHVsbGtxR3pUb05ORlB2dGZMTlVsZVlKNXN5UTNZRkZHaEEzV2FRLUNETHlFWHBrSFh1dEFpZ2o5cGhDMnBvNTlodjBwMGpTWE9wdVRSem1kdWRoOEpiMnNXSUJBZ2drTkhWbDdDeVNZZGZNZEtVMjlPSURrdHVqeUJScXNaSUtrTF8xOUlLd1VRZVpkZkE1LWFIdlhLWFlCZDIwRl9VOTdxdkFLLUE3NXNtc3YwN0dmcGlJYldDaW1MSHZfNGNmUXZCN3dSOVluakt0Z3lNbHpVTThBQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 17:28:04 GMT",
+   "vu_le": "2026-12-05T17:40:43.159157+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Franklin Templeton étoffe son offre d'ETF en Europe - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaGdVbVBjSjhkUmhiYzA1Z1FNZEM5eEJPSm1tTHVBT2pEdU8wYzBDS0lqRVhYVG90cl9ySS1pVUREcmlLOXhoS0FQMlZtWFg5TG9vT1hjbjZOalhHZ3ROY0lRM29tcFN0aHFCNmNwTFVPbFplNGIzb01vai1wRXV5NWdBQW5RMDNXekU1T3JuWW5CZlJ1VWpyN0RTT2t5ekdmN2tjazVaQ1gtZnVFdHl2OU5hS1BDbzRISlcyaTlsclpIeHJUWGlPRzRsbGRVZ0pXLVFXbm1xdUZUMEFacHBRY3BwYlEzU0pvLUlZbUptNTFndjVrLXE2YkcwNXpqU0FBYmJtSGlUSnVVa0U?oc=5",
+   "date": "Fri, 04 Dec 2026 21:34:00 GMT",
+   "vu_le": "2026-12-05T17:40:43.159157+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York - ACTUALITÉS - - Journal Chrétien",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmRYdnR4ZHZMdjh0X0lsaWVHZjU1ZWhKbDh2QWs1ZmRGbktZVzhtZ3UtTjdQRjgzeVFoVnJ5ZE56VUt4QjNDT3E0QXRvRnRjZE5kcVhDeWQwTzB3M1pWUGdrVHlmcnpGR2pnX3BnbGRTUjdUdHhKV0ZyOWZVU1JkbWxDRFcxejZB?oc=5",
+   "date": "Sat, 05 Dec 2026 11:15:00 GMT",
+   "vu_le": "2026-12-05T17:40:43.159157+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Pierre-Édouard Stérin, l'autre milliardaire ultraconservateur - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSTJPZGxMazRRNC0tVGpHa05aRmhPSDI4NkctYlNIRGZtUnBFYzdhcGRLWFc5VEtyVnB3c3lISWxxVVhPX1ByRm4xM21tNXRaWnVpWTR2U1JUOTQ2blVyN1ZNVjRuRHQ0MWJYbi1ZcVFFOWROZmhyNlhkOXh1TDB0ZG5vRWhSYi1HY1doSVFkSkw0ay13YTA0bEliVWpQNkNpa2FYY3pqR0g4MUdJdklIT2FBMFhwNE5wOEJvTkFSdWZUWlB0MXJhNGMtLXU0Tm1qOUd2a2c5OXNYS0lWMDQwTDcyQmVlWVBRaW9UbUdxVTY?oc=5",
+   "date": "Sat, 05 Dec 2026 11:08:11 GMT",
+   "vu_le": "2026-12-05T17:40:43.159157+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La France favorable au système de conduite assistée de Tesla en Europe - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPaTRsekJJeDQzNG5IbFd5ZmctMGtIQVpXMTl6c3JYYXl3VHJHUWtKbEdWOHgtMTdieUpuTWIzUjEycW11aEViR3JIYno2UXRoczFGT1MyTHFvX2tPaTJBVFR5VWpzRjl5NGtpbFVXai01UmhRMi0xTC04UlNLVEJyUmZsejlIc3JGZGsyVXVlTXZDT0J4MGU0cE51YXd1TE95d3hOa3NKMVVfRXItZ3VEd2EzVmkyUndZX0txNXFHX1M1aDVtNGlXRUNPNkRYRUVDSmNvMEMxMUhvdS1HN1ZtUkJPeE5maVpjVV9pejhSY0lDMXNYcGVta1NpdGtUdkh1dXB5N0E5QQ?oc=5",
+   "date": "Sat, 05 Dec 2026 02:31:00 GMT",
+   "vu_le": "2026-12-05T17:40:43.159157+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les actions à surveiller du 07 au 11 décembre 2026 - Investing.com France",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWN2S0NLTGdLNjdSZzlQeFpkMm5ZVER5d1ZJWUpFbkdra0lwelpzbnJpNzhCS1NxTzdST3hfeGNFZWw5al9UTGVkX2lsYmRwbklsNzRzeDlrT0V0QWRxcVBWODBITnpTVVN1S2pDM3plS3lQdHNDTzk3SHhWOXdsTndjamN5MXJDNFJ6bUl2MkQ2eWNRc1dTT2VVNnh5dTlPNTVDc0JVeW81Zw?oc=5",
+   "date": "Sat, 05 Dec 2026 15:59:00 GMT",
+   "vu_le": "2026-12-05T17:40:43.159157+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94emluMjJkSFktU253UDhMcjdOWFFCX3dSX3BBcUFESU0tOWJmVG9wMEZ2bXB5LTJ6eHh6eHNtcXBRdmFhZW5ScS02LWlFMFpDTXNUZVNn?oc=5",
+   "date": "Sat, 05 Dec 2026 10:17:16 GMT",
+   "vu_le": "2026-12-05T17:40:43.159157+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Sales under a new stock offering from WISeQey (WSKEF) will carry a 3% commission. - Stock Titan",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcE0ybEJ0RFo1TDdPOWE1MU5MMjFvZnpoM2Zfd010b2JWRGhTZzR6Tk1ZQTdqcFE4YkVxaEM1RzRsaHk2Yk13QjEtWm9zQ2lNNlBzeVNib0hlcndiMTRvLVZLdzNhLUpDYUMzNzNvT0FPRWlUaVhEQ2RtLXViVGprSVBfNm1DOTNRYW5qbE92eHlkbGptb2RMbHJaWFc4QXdIbC1NR21vcldSMDZPaG1ubG1IcXlUVmNvZDdxQWRB?oc=5",
+   "date": "Fri, 04 Dec 2026 22:03:23 GMT",
+   "vu_le": "2026-12-05T17:40:43.159157+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "If Quantum Computers Break Encryption, What Happens to Bitcoin? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNHA0OVF4d0hjaHJEQzIzZG1vMk85OW5hclFJZ05LNi1oWEE2UkNBOXh2WlhIT1A3MDBKLUVNTXRybGN5aWNsT0JhYnFuRlE3NmhnOVFNUU9wVDhfTy1ZUWMyN3dXRU1NVDhsY3BkcVpoajBoc0wtWEtqaDhGeEFXbHEwLW1uV1dqRE9naVNzazNSRThpeEJrN1hIX0s3SVpzd0d5X21uTQ?oc=5",
+   "date": "Sat, 05 Dec 2026 15:28:32 GMT",
+   "vu_le": "2026-12-05T17:40:43.159157+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic says it found a theoretical way to crack encryption that protects the internet - New Castle News",
    "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQXh6RkZkekhOUXV3dGtKS0daSWVpT21OZkxQQnJ2NE1mcURkblRkTEFESXJ6cGNYc3R2cWZPNGx0bTFBUFJrMnZKV2tZRUliMTVtQXVxb18taWFrRDM4MjZjTXlVbmZORnpCSl9uaXFCX0xYT3ZxMHRIVDg1bUF0UnJoRVFWN2ZsZU9ZTG9FUnZMUWdUSm90azlKc0FkU2ZZdVg5UC1Bam8zb0tERUpXY1AzVUQtSlU4UFRaTm5zZmpmaEl1WG44QzdBSVYwUnRMbVVna0lwTmEtYVJFYjdoN0pfclladHpJbXhTVEVGT0lUMEdFeDlaSEN5N1NmUGprb0dFdk5tcFNRNWhLZ0E?oc=5",
    "date": "Sat, 05 Dec 2026 00:29:46 GMT",
@@ -6398,76 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUY4S3hoLWVMTjNZenU3dEUxaEhmQzl1Mkp2cnpyLURrNnhlSHdjdTZNVEkzT094aGRqa1FQcmlQbml6RkJWLTRWMHFGSnNXQ1JtNlU5UFFoSGFGQzY3NHNkS3E2em1sUTYxeU5KWmJ5ZkJmVl9MTmFsdFYxMFRuMXZkNDFmMXZ1b1ZFYmVvSXJfQXNRMnFlSzZNVkUzZmxNM3p6X1VWNHFqeFhtbVppTGZTcktCVW5Lb185ejFWbnJ0QUpWbEhHSEJaOA?oc=5",
    "date": "Sat, 05 Dec 2026 01:33:00 GMT",
    "vu_le": "2026-12-05T02:30:37.009638+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed devrait relever ses taux d'intérêt la semaine prochaine, et une nouvelle feuille de route est en cours d'élaboration pour 2027. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWd1LTNqSU5jYTluRzVyR2hVbzMzc2ZXcHBWb0tsN1RlWE9Cel9XMURLdjdMdXMzMU9BNndpRjhiNG0xN3BNTFBKb253UGpWUzMxV2VacUFQdHROcHE1QmtCM1dHd1B5NE9fOG5rSmVkNTVzdnIxSFd5TlRFbWNVTEJtdjRHaVBPNjU3YnV4Y05kTW8?oc=5",
-   "date": "Sat, 05 Dec 2026 00:55:01 GMT",
-   "vu_le": "2026-12-05T02:20:35.838995+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump visits plant that makes AI chips for Nvidia without Huang - CBS News",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdWdLUlBxaFZGSUZjMkdFalVlR3pjTnJ5dFhUcWxrZ2dvMFMtbEpDRXcyWU9YQngtZjdqRExlWjlhaFZtbEVzRnZ1Q3BZVUVtcmFGVlF6NkRrajFWekZjU0lFdlZ5WmJqeWk0VEVObmY5SEJDOG9CN1QyemNxUUlKY0xRLVJRWW9IM2F2YWdPaGhiSURwNlhnOGJn?oc=5",
-   "date": "Sat, 05 Dec 2026 00:07:00 GMT",
-   "vu_le": "2026-12-05T02:20:35.838995+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Stran & Company To Acquire Harte Hanks In $35.3 Million All-Cash Deal - Pulse 2.0",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQejNNVXJpNXBnTGZyOHRQSnNxM3JZQjc4SHpDQzNueFN2VG1tZ2M5M3U3M3EyM0VvTDIxR0NJejRlU29adndWYy1FM3k4RE5heDFRS1VGUy0wVmJibzRCV0JSYlJ4cjVhVHItWHpUTXV0WjFKbWZUcVY5SlRMR2JtZlFXRWt0YU9xMXU3WkNZQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:30:58 GMT",
-   "vu_le": "2026-12-05T02:20:35.838995+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts See a 124.44% Upside in D-WAVE QUANTUM (QBTS): Can the Stock Really Move This High? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0dPbXZlSS1hNTFxa0pUSUlIN3hodjhMVTAtTHhNejZmelhTZ3lnUHdTSUY0Rk5lUDZhMHpOUFozY0tCR2Noa0ZSNlpfbjAwak9VMGRMMjZPbGxnNkgwSzJGMjJXcmhQZUd0MHBzcS13cldySEoyalVNZ3RvMFRaVm5GTTZIRk85Ykl3bEt6ZTRneFFBNEFBaw?oc=5",
-   "date": "Fri, 04 Dec 2026 13:55:04 GMT",
-   "vu_le": "2026-12-05T02:10:37.832434+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-   "date": "Sat, 05 Dec 2026 01:01:26 GMT",
-   "vu_le": "2026-12-05T02:10:37.832434+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - CNN",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXk0VDQwNU13dTl5Yzcya1lXczE2UDE2dGh2TEx0TGs4NmVVZmJpSnA0aGQ0aHBTNi1PRlZaOTNqbUVudzhsWFVNb2J6NzljVl91MlJPYk1KcVgyV3o0ZnVudzFPT3BYZk44VnpCWXZYNjJiY29xNldjSFN5VkNwY1dGcmtXQXc?oc=5",
-   "date": "Sat, 05 Dec 2026 01:03:00 GMT",
-   "vu_le": "2026-12-05T02:10:37.832434+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Torex Resources (TSX:TXR) Shelf Filing Puts Its Undervalued Narrative Back In Focus - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR0NEZFB3XzFoSlVDZkFxbi03U3NvNW5jSy1jdnBlUUtNbXJFQVgzeTJLZUo5Z1F4VS1pWi1vbl9MNkNWOUtWNHBQTEFPY1k4RldIX3ozY3Rza2xmeWZlb2N5UUc1Y0hxRkI1Y0JSMElXNVV1REV4NWlKQ1hpTnEyMlVQVUk0V21icG5feThDVWVlTDR5MTNwWnVB?oc=5",
-   "date": "Fri, 04 Dec 2026 23:13:44 GMT",
-   "vu_le": "2026-12-05T02:10:37.832434+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 4, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMEgzdll0cWh6WFFqV25LVE9JWWJhMldFb3FyeFh4UWdLcmUtWWZLVng1NDBiTlBXcW1mWnR0c29OV3BNU1FpRnFfX1huRmdiM003TktNMjNVbTYtanJFVk44S3FadXlsdHRYeVUzN296RG1Uc0N1cHpZUVJ4SEFSOXVoRE9Va0RhcThfbm90eTB4MTlCM0VNQzVMa1BGX2dBSzFRTURYWEJob3ZvbVE?oc=5",
-   "date": "Sat, 05 Dec 2026 02:02:34 GMT",
-   "vu_le": "2026-12-05T02:10:37.832434+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Could $25,000 Invested in Anthropic Help You Retire Early? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzFUbS16a1htZHlhNllpd2haRFMzWW5PMUJKcWNfaUFrTG03eF9vcl9oRDhzbnV0b0l4bFVOS0FFQjdIX1FXNHU5bkFsSHRBZmZtRXpTSEdZVnZFNlJtMXo3a2tXRDNHWHltZ3BScUF4c1Y2VUFMX3QwMHB2MkZTRTZhakNtY2J4aV9jWXIyVkNYT0tTNl9raXNsejA?oc=5",
-   "date": "Sat, 05 Dec 2026 00:52:00 GMT",
-   "vu_le": "2026-12-05T02:00:37.677455+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bruxelles ouvre une enquête sur Anthropic et OpenAI... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTVF4WExYeEF0eVV0QndpaEp1M1JHSTJCXzJITXhpRFdhMGRzSUFLcVY1clJiZkxMREtRYkx1WG1zbnZuWnFJU2lLOWMtdGFQdlkyVmVvdkl1U2xpZmp1NEJRdEZpM3BxM1MtdmlzeEJtZTZZYWkxREZDVUNWZG1VVTMyb3Q5UHVhbkpqWllTelNFUGZ5Z2RjR2pzOGJ6OVhSWExR0gGjAUFVX3lxTFBNUXhYTFh4QXR5VXRCd2loSnUzUkdJMkJfMkhNeGlEV2EwZHNJQUtxVjVyUmJmTExES1FiTHVYbXNudm5acUlTaUs5Yy10YVB2WTJWZW92SXVTbGlmanU0QlF0RmkzcHEzUy12aXN4Qm1lNllhaTFERkNVQ1ZkbVVVMzJvdDlQdWFuSmpaWVN6U0VQZnlnZGNHanM4Yno5WFJYTFE?oc=5",
-   "date": "Fri, 04 Dec 2026 18:53:00 GMT",
-   "vu_le": "2026-12-05T02:00:37.677455+00:00"
   }
  ],
  "erreurs": []

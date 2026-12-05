@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41081.32 EUR, jour -1.92 %, mois -42.65 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41110.82 EUR, jour -1.85 %, mois -42.61 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,16 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Prediction: A $10,000 Investment Split Evenly Between SpaceX and Anthropic Stocks Will Be Worth This Much by Year-End 2029 - The Motley Fool
+- [Anthropic (FR)] Anthropic affirme qu’elle-même et OpenAI avancent fortement la migration de leurs propres systèmes au premier semestre 2027 - Zonebourse
+- [Bourse de Paris et Europe] Franklin Templeton étoffe son offre d'ETF en Europe - Bourse Direct
+- [Bourse de Paris et Europe] L'Europe finit sans direction, nouvelle vague de ventes à New York - ACTUALITÉS - - Journal Chrétien
+- [Bourse de Paris et Europe] Pierre-Édouard Stérin, l'autre milliardaire ultraconservateur - Bourse Direct
+- [Bourse de Paris et Europe] La France favorable au système de conduite assistée de Tesla en Europe - Bourse Direct
+- [Banques centrales et taux] Les actions à surveiller du 07 au 11 décembre 2026 - Investing.com France
+- [Chine et Asie] Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Rachats et fusions] Sales under a new stock offering from WISeQey (WSKEF) will carry a 3% commission. - Stock Titan
+- [Crypto] If Quantum Computers Break Encryption, What Happens to Bitcoin? - The Motley Fool
 - [Anthropic] Anthropic says it found a theoretical way to crack encryption that protects the internet - New Castle News
 - [Chine et Asie] Chinese AI firms halt IPO plans after Shanghai party chief's downfall - Business Standard
 - [Rachats et fusions] Oakland Arena Sale Draws Potential Bidding Fight Between Legends, OVG - TicketNews
@@ -451,13 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] 5N Plus (TSX:VNP) Stock Could Look Pricey Against Its Earnings Outlook - Simply Wall St
 - [Pays émergents] Brazil stocks lower at close of trade; Bovespa down 0.08% - Investing.com
 - [Pays émergents] SDIV: Unique International Exposure And High Yield Is Not Enough (NYSEARCA:SDIV) - Seeking Alpha
-- [Défense, énergie, matières premières] Swarmer Inc (Z4B.MU) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada
-- [Crypto] Cathie Wood of Ark Invest Is Selling Nvidia and Loading Up on Crypto Stocks. Here's What to Buy Right Now. - Nasdaq
-- [Crypto] Don't sell your Bitcoin now, analyst says - Yahoo Finance
-- [Anthropic] 5 Questions Every Investor Should Ask Before Buying Anthropic Stock - The Globe and Mail
-- [Anthropic (FR)] Les actions de Claude, le « père » de l'IA, sont sur le point de connaître un tournant historique. - Vietnam.vn
-- [Banques centrales et taux] Les créations d'emplois US chutent de 6 000 en novembre : quel impact pour la Fed ? - TradingView
-- [Chine et Asie] Nvidia's Key Southeast Asia Partner VSTECS Exposed for China Military Ties as Jensen Huang Admits Chip Smuggling - BigGo Finance
-- [Pays émergents] Brazil receives first in a series of ethanol cargoes amid low stocks, Argus says - marketscreener.com
-- [Pays émergents] BlackRock Advantage Emerging Markets Fund Q3 2026 Commentary (BLSIX) - Seeking Alpha
-- [Pays émergents] Coca-Cola HBC AG Completion of CCBA acquisition - https://www.ccbagroup.com/
