@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39677.35 EUR, jour -5.28 %, mois -44.61 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39931.27 EUR, jour -4.67 %, mois -44.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,15 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Des pirates informatiques liés à la Chine auraient utilisé l'IA pour s'introduire dans des agences américaines - Boursorama
+- [Bourse de Paris et Europe] VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] La livre sterling rebondit après le recul de l’emploi non agricole aux États-Unis, les anticipations de hausse des taux de la Fed restent intactes - www.tmgm.com
+- [Rachats et fusions] Fenway Sports Group made unsolicited $4B bid to purchase Boston Bruins, TD Garden: Sources - The Athletic - The New York Times
+- [Rachats et fusions] ADATA buys $8.99M Star Plus Legend stake, orders 1,000 robot dogs - Dealroom
+- [Résultats d'entreprises] Earnings Beat And AI Warning Altering The Investment Case For Rapid7 Stock (RPD)? - Yahoo Finance
+- [Résultats d'entreprises] Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800? - 24/7 Wall St.
+- [Résultats d'entreprises] Victoria's Secret stock fell 28% on its holiday outlook and Adore Me exit, then rebounded 9.6% after a UBS upgrade - Quantisnow
+- [Pays émergents] India's Market Diversity Could Be Its Edge In Global AI Race: UTI AMC - TradingView
 - [Chine et Asie] China's corruption probes target senior officials, unsettle tech firms - Chosunbiz
 - [Intelligence artificielle] Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool
 - [Intelligence artificielle] Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance
@@ -450,14 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] La Bourse de Paris hésite, le secteur tech emporté - Bourse Direct
 - [Résultats d'entreprises] How Investors Are Reacting To Apogee Enterprises (APOG) Raised 2027 Guidance - Yahoo Finance
 - [Résultats d'entreprises] Veeva Systems (VEEV) Beat Expectations And Raised Guidance, Is The Stock Still Cheap? - Simply Wall St
-- [Pays émergents] Foreign investors switch gears, sell Rs 1,552 crore in 2 days after record Nov inflows: Is the FII party l - The Economic Times
-- [Crypto] Bitcoin Plunges To $41,666 Amid Crypto Market Turmoil - Cointribune
-- [Crypto] Dogecoin price on Dec 5, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] META_TITLE_QUOTE - Yahoo Finance
-- [Bourse de Paris et Europe] La Bourse de Paris hésite, le secteur tech emporté - Zonebourse
-- [Chine et Asie] Stock Futures Under Pressure From AI Stocks, Jobs Report - Schaeffer's Investment Research
-- [Rachats et fusions] Chile's FNE clears Hapag-Lloyd's US$4.2bn ZIM takeover without conditions - Container Management
-- [Petites valeurs en croissance] TOYO (TOYO) Stock May Be Undervalued As Earnings Face Doubts - Simply Wall St
-- [Petites valeurs en croissance] Will GARP Upgrade Change Luckin Coffee Stock Narrative - Simply Wall St
-- [Petites valeurs en croissance] Foresight Group Holdings (LSE:FSG) Stock May Be 43% Undervalued Despite Energy Storage Moves - Simply Wall St
-- [Pays émergents] 6 Midcap Stocks Leading India's Next-Gen Market Revolution - Equitymaster
+- [Pays 
