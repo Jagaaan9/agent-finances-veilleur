@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T03:30:36.226572+00:00",
+ "mis_a_jour": "2026-12-05T03:40:37.898116+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41102.09,
+   "prix": 40810.22,
    "devise": "EUR",
-   "jour_pct": -1.87,
-   "mois_pct": -42.62,
-   "volume": 202.57547601,
-   "volume_relatif": 0.5,
+   "jour_pct": -2.57,
+   "mois_pct": -43.03,
+   "volume": 203.78638286,
+   "volume_relatif": 0.51,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse : les valeurs à suivre à Paris et en Europe ce vendredi 4 décembre 2026 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOamYtXzRiRHBzQWxOZkU1X01qTkJ2eUp2b0FDc1draE4zSVJYZU13RGNIWS1lRlZfU1hyY1g4eks0T09fSEFOb1pSdGZVcVFMWXZ6UVR5ZFozS1pNYkVDaHR0MldGSmZFYUlTRkgxb3BISW9HenJpNG9UUUdBUlFqdEwycU9KNFZvYVBaUU9NdHBKRmZGdXhUQWlRdC1pdkNZNmJPemZ3b1h1NlEyU1JrR3J0Y0Q4LVQ1UDNVT1NGMTBQTER2WkNYNTZub1Y?oc=5",
+   "date": "Fri, 04 Dec 2026 08:01:00 GMT",
+   "vu_le": "2026-12-05T03:40:37.898116+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3BoU0lrMWppYjZCMnBaR0tUM2lTaVhTNmswWnNZQ2hIVmNWSUlXSW0tRFFQUUhTOFhJT1FQU19RYmxCSFp5SFFfajcxYzF1OGVPOVF2YU5ENmo4Vk9pVlRKNV9zN1pFWmtjUDJOM0kwX21JQ1hVVkNIcHhYZk1uXzNUeW9aNXpMdlE?oc=5",
+   "date": "Fri, 04 Dec 2026 21:00:00 GMT",
+   "vu_le": "2026-12-05T03:40:37.898116+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "5 Most Popular Recession-Proof Stocks Among Hedge Funds Heading into 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjd6ZTB2NXpNUE5WaXU5T1JCdDM5UF93dE9hTDc2Qmk2SklkZFFxVEZqSjlQVk1HMEVIVWgxUFFkeTNmcE5JZEJ1OF9Gb0N6bjg3TmFQZG0yZkVyNGI3bDFoUi05d0RGMm9qZUVpVVIybXpuT25MZFI1V1V0U3paQlRoRWdBTTBQTmg2M2ViQ1hQbTV1aGthRk5BWQ?oc=5",
+   "date": "Sat, 05 Dec 2026 02:01:00 GMT",
+   "vu_le": "2026-12-05T03:40:37.898116+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street’s week ahead: Fed interest rate outlook set to test U.S. stock market’s rebound - The Globe and Mail",
@@ -6446,27 +6467,6 @@
    "titre": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkZMNVZRaDAydkpDSUhRY2tfd3A2NTJ2SkVxSHVyTWRCLXNKN0tIbFU4a2I0RlZnMHp1MVJoOUxCLXVVSE5TTGowSy1ZSGRGcF90NTFOSGZkUnVrRjFsbGlOcEIxZ2NsWjNwNDhVeHVTREhIVWVOR3MtRk1ZalNkYkEydy1NdWJNSWdMTm1NR1RrWHNzZmVHTjVkZ0t0cUVQY2JPZl9HanBSWl9pSWc?oc=5",
    "date": "Fri, 04 Dec 2026 14:03:00 GMT",
-   "vu_le": "2026-12-04T14:10:48.096557+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Chip stocks are falling again today: 2 reasons why shares are down - Fast Company",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdms3U1QyWjkxc21DUjZUOUE2TmdYMkQ3T1BlVXhtM0lWdWNEMk1sQlJ2NGZKR1lGa2ZJNHprRzhqUEFvY2hONlBfcmJvRk9ueHZTSm11ZzNuNkhOOTdpZGZlenEyMkRQSV82NUZ1eFU4em1QUDlmYmg0ZUpqVDNGc0dVM1hrS2hlU2drVnZfSjFjc3I5eTRQVzhpU0hxUnMybWc?oc=5",
-   "date": "Fri, 04 Dec 2026 13:53:16 GMT",
-   "vu_le": "2026-12-04T14:10:48.096557+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQ1FPYUFSbWVHeHJUZlU2Y2wzY1lPQk1US0FKOG43ejdkNEU3YUtLWTVyTWdWLUVXaTZvRFBEeXZFNUdqYjVEdUlLNjVQeUJuaXBabzFHYkNTb3RPZHkyZmJYa3pTcDExUUlRdlVvNXBkTFhoTVF5UVVnNk9oSzI3NGcyNHJfS1duNkp1a0RtakZRVFlqbjVnVHQwWFVsYnZfd19ycHFLOElLUG9VbmMxb0dYbWpYZklXeWp2OG90NA?oc=5",
-   "date": "Fri, 04 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-04T14:10:48.096557+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Cryptocurrencies tumble as Bitcoin falls below $52,000 - AP News",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTG9TVTZCeXpiMG1Scm5xMUdzOWZmRndHWXVDRmc5cVpaTGJnUFc5QXlJbWszemxhaTYxVUlCTWdGVjJNbmx3NHVVZE5ZemF4SGhnV0RyMDdBWGgzVDc2bkdGcUQweUFkX1d6MnNOWkZfNlRuWlhUZHVfV2tndkg3V0xOcGJqVVQ4LXV6Q1plSU5Fa1FCZEE?oc=5",
-   "date": "Fri, 04 Dec 2026 13:45:00 GMT",
    "vu_le": "2026-12-04T14:10:48.096557+00:00"
   }
  ],
