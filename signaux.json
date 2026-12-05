@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T01:20:35.431164+00:00",
+ "mis_a_jour": "2026-12-05T01:30:35.195311+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41209.45,
+   "prix": 40754.53,
    "devise": "EUR",
-   "jour_pct": -1.62,
-   "mois_pct": -42.47,
-   "volume": 126.22650674,
-   "volume_relatif": 0.31,
+   "jour_pct": -2.7,
+   "mois_pct": -43.11,
+   "volume": 131.61860578,
+   "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China’s policy-driven rally fades; gains in cybersecurity stocks limit losses - Business Recorder",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZEtMamJSYnFrQ3dFM0l3SjlyR2RuVGpiMDlOWXZtZ0trSmlxM3pkLThEZHA0c2Q3SzR5Y3lvTXFwUjctbVVLVXJXMS1QelcxbmhGZzJOWkxOY0xzMjdKbGxMbmVRUnoyd2RBdTk2SjdtajREYVZIbVpEbzhmVzhSTXUyNEJSUVZPaldfYi1nZXhlMFRwNVFza3BxdEFpWDkzTXJiWDRCYzZYUFZXb3RFRWg5OE9IQdIBVkFVX3lxTE1VaDlmNVF5OG1QS29kd3BZZURCSXMyWGlxMUtOTUV3cG92RVJHc2FKMGJuR1oyRWgya3RlYWtBSzFxWkRjaTllOXlLczQzZ1A1Q3czR2pn?oc=5",
+   "date": "Sat, 05 Dec 2026 00:10:48 GMT",
+   "vu_le": "2026-12-05T01:30:35.195311+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Sheds $257 Billion as Bitcoin Drops 17% - The Defiant",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWTJ2WGJ6dy1vUGlzeGtMQTE5LVkwYVRjQ3hybVdLc2RkSHpLdVdpN0FFaGVkb0xTNzNDcGJjX2lNRUJqVXVkeFNoNVJzT2sydnBoRXFaTzFWMDNfaXJOVldhR3ZzZS1XNkM0bERpS0VXdmlDaVB0XzZNOEJIRXNmZU9FOHRvN2JXMDQ5TG1vQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 01:23:40 GMT",
+   "vu_le": "2026-12-05T01:30:35.195311+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Will Stocks Rally in December, or Is a Stock Market Crash Coming? What History Says Is Most Likely. - Yahoo Finance",
@@ -6454,20 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVmRoVHpSZ0tJbmJURVlHdGtZUUxpOHowUXR0dWlXcEg1dzlyRWRVZGx3LWtoanFYSVpNcTRaeEN5YW1wOUY0eUs4MVBxblRua1Q5cTZCSEJoZ043a3ZWbkZKWnR3Ung5YkFCMG83aW9OWkprM0hzYUVuVklORHl3STZ4N3EweVc3ZXpWYVAtZnNHYzk2WjNQOGtSMExObTg5WHotVURoZUNGTmdMRXlPck1PeVpwRGNiaFIxcXZmcHBRRkU?oc=5",
    "date": "Fri, 04 Dec 2026 12:45:04 GMT",
    "vu_le": "2026-12-04T13:40:36.093772+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "CLSA Picks BEL, L&T And HAL As Top Defence Stocks - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGVmOENGcEQ2UDdzVVpPMXBqUjI2MEZJanBXNXNxSXRLX2VnblZoZGVaZ1ppdVNCdUN1U3BLSHZkQVpRT1JwdUppVzlkbFBzc2NUZWZtWnNLVWZ4TGJCRVk0REpEN1pISlZQS00zV0VGdE5VakdEMFFCM0JUUVFOclN2MWNTVkg4eUhzelZsaGs0RFJSTnpuYTNpVktjZGdvb21UNk5fakQ?oc=5",
-   "date": "Fri, 04 Dec 2026 12:32:39 GMT",
-   "vu_le": "2026-12-04T13:40:36.093772+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Should You Buy Anthropic Stock Before Dec. 14? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWlNlUnVMM1BtRFlIbmVwc1BETTg5NjRLSzBZRzVwVjhVdzJ6SGtIVFBnV3lUcXltQ1ZGVzhDTmpvSC1TNnk4UzlSckh1RGNVMkxzeVMta3I5MmVrRUg0cU1idnBoVW1HTmdiQ09ialBJM1RodGl1TWYwY2VjOEdYZWNLeVdiNlh3cFY4YzdMcmhGV2lnbFE?oc=5",
-   "date": "Fri, 04 Dec 2026 13:10:02 GMT",
-   "vu_le": "2026-12-04T13:30:35.932037+00:00"
   }
  ],
  "erreurs": []
