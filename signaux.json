@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T04:20:35.327001+00:00",
+ "mis_a_jour": "2026-12-05T04:28:59.626449+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41012.92,
+   "prix": 41460.6,
    "devise": "EUR",
-   "jour_pct": -2.09,
-   "mois_pct": -42.7,
-   "volume": 214.48318625,
-   "volume_relatif": 0.53,
+   "jour_pct": -1.02,
+   "mois_pct": -42.12,
+   "volume": 217.21166729,
+   "volume_relatif": 0.54,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Europe's Santa Claus rally gets a head start on Wall Street - marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcnRpOWlSeVNlWWV3TkE2allya0t6WDZNNkJrd3Q4R1g3R19ERmhocGZOSUYxOXdpM1NVcTFETnNKTG9ZeDI5OFFHeWtIMTZrZzlZY05ma1IwTjBrbHFXMEF4dy1ZTHpCVHVfUVpiQnktSDVQSllMbWl5MkpGZ3hNWHVwUnpRb040WDZwNC1RZGliZ3Vrdy1fZlhYaTh2WGMycDRBMGkyX3o0MEVtTGR6RVV3?oc=5",
+   "date": "Fri, 04 Dec 2026 22:07:22 GMT",
+   "vu_le": "2026-12-05T04:28:59.626449+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "5 world market themes for the week ahead - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHpBR3BCSzFiUzZrcXNGZlV2MnlkYXRCUGlLSE95dTZ3UDQ1Q0FwZlFyekhDaVdLQVcxRGhSc3F1WHEtNU03Uk16NTZnUVlfNXZad0hvVzFUbk9NYjhHYWJMTjhlR3V1YnlNclZaU0ZZUElnbEtWRjJRYml0TGZSSHhUVExGeF9wRHBWX1prYlBScVBsb0x0QUFSY09jXy03R0NZVXVQUlZ0cWlldVkxSV9iY1dvb1ht0gG-AUFVX3lxTE9pVF9ZWGVJbnlEZThkRHZIMnVBWXZ3MjA0MDNCeWFLa2JSNURXSjlmVHZRZEFDN2FRRlZYY3c2SVhCNzJHUjB5T3ZsaXF4YTZuMTBXTTlILUFTVURnUWRpUGdYVXU4bGRjMkFhSFhVRWRsUkRUZUdBbUpwRTNTZ0JlS21qcmVYeTBrdVVOZzNjMUpNTW95SC02bk51Z0paTmhKV1dXc2c1aFNkTHdaMUM3TFVGTkZKZk5aVmlTckE?oc=5",
+   "date": "Sat, 05 Dec 2026 03:53:00 GMT",
+   "vu_le": "2026-12-05T04:28:59.626449+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic IPO: Impact on Amazon, Google & Nvidia Stocks - www.equiti.com",
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3VEREZZcnNIU0FLaDhXR1ZZRUI3SnZ0V1NBbUR6dXpPWXlYaWtZeTZJY01tQVh3TjUzYWhWeUwzQkFwckEwMmFnR2JmbHVqSWdmT2JoN1d2cmxyMVNOa1NjUVd0VDROVnlfNW5TVDNSWnA5SThIYzlQR2ltU0hyRTZiblZtTjdtbmw1c3NRVUNVcTdsRlNZMW16TjJxYWx2Y3c?oc=5",
@@ -6453,20 +6467,6 @@
    "titre": "Le président Trump dévoile l'évaluation de l'économie américaine par le président de la Réserve fédérale. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbnoxSDJPcEVObjQ1RGNELUQxMWhrSEx6WjZJVGU5Mk9ENnBteE55THVVWEhCalBlOXEtQXZyRi1lWjc0d2lhc2dTUlpRT2J1YmVoY3ItTl9KNVBMemdnbHE0RW16cXRjbXg4TUYwZzlTREE5R0h6Q1VaTW1DNWZfRDQxT0JQY0JOT09BY2hIa1V1Qldp?oc=5",
    "date": "Fri, 04 Dec 2026 14:28:44 GMT",
-   "vu_le": "2026-12-04T14:30:36.391712+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia CEO Jensen Huang led push to sell advanced AI chips to China - Washington Times",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3d6NTNSZ2JFMDlsOTFsOWtjYWFxWVR3UjVndWJrRmZuc1BjX3FRdUt3SlgxZEp3N3dtMU5wUDJSX0lKdkRHaU55WHlGbE1XX2pnUTB4Z21XMUUxTEZrNkhjM3g1R09yZGZRVy1HdzFYeGEyMEJJVk83bmY0MWxEal9KWFlkZGl1YW9kMHl6OVowSGRBTk5VemhQNV9WTGduakE3SlFvX3NUWVRQcWxv?oc=5",
-   "date": "Fri, 04 Dec 2026 14:23:42 GMT",
-   "vu_le": "2026-12-04T14:30:36.391712+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "How RACWI & RAUS Fix Cap-Weighting in Today's Market - ETF Database",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVjQxa0dyd1FYajA3QnFuUmpXRXpfS250LWhhV053VFUwX09ZaWhiclRKMElkMWtrVFFfd3I2TXpMWC1vdHVXc2lrTnRONUloeDdBbl9Md1BKR094cVZtSFFncHJEOHBfSWpIWTNTX0ZpZ2NHc1BBc3N3VjlSbmlBeG52TGFfSW5QaFd3?oc=5",
-   "date": "Fri, 04 Dec 2026 14:03:45 GMT",
    "vu_le": "2026-12-04T14:30:36.391712+00:00"
   }
  ],
