@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T15:20:38.221660+00:00",
+ "mis_a_jour": "2026-12-05T15:30:35.326458+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39624.09,
+   "prix": 39754.15,
    "devise": "EUR",
-   "jour_pct": -5.4,
-   "mois_pct": -44.69,
-   "volume": 1461.44824135,
-   "volume_relatif": 3.64,
+   "jour_pct": -5.09,
+   "mois_pct": -44.51,
+   "volume": 1466.11838422,
+   "volume_relatif": 3.65,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,48 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Here's What Anthropic Stock Is Really Worth, According to the \"Dean of Valuation\" (Hint: It's Overvalued) - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWVB1RGt4dnhzTmdkR21NUEF6SWg4VDhuMm1Ecm5CSnlMX3FDWlBkZHFqWVppZU01TDd3SHJRdndOZFBxZmxLV00wcFQzS2pKRkVEZzZMMmNkUzIxenN4NXdzVERnbmo2ZFVRM2VvU1VTVHFna2tJTHZkdGgtamtYNXdZRmhiTmY4SENoc1FtcllONDFEX1lLMm1fa19VVjN4eWF1OGJKQzhpRFVCbElLOHoyLU1sbjA5RXBJcEFsdmhfUGVHLUpMTUh4ZTBaWE1udlhfQUJVelpSQTVDZVhNUmlVdjJKN2Q1ZHZMZzlvWHYzdklTdXB0b0dmTDFLWnNqWkJsRHJ2cTJRRWttMEJjY1JsYTI?oc=5",
+   "date": "Fri, 04 Dec 2026 18:29:03 GMT",
+   "vu_le": "2026-12-05T15:30:35.326458+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Storms Into the Nasdaq-100 Index - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00ZW02bk5xTUtVN3NXWm8xUl9qamI3aHJpZXdtQzd3djR2ejZhVFFwYmVnYmtUdlNwVXJ3akdQbzJUS0t6a1BvZ3FHU1VlMDAyYlBBV3RGalhramM3WFRlZy1yX1V2My0xM1hKNjh0VThjRGE5ZWt6dG8wQkVhMTQ?oc=5",
+   "date": "Fri, 04 Dec 2026 17:29:17 GMT",
+   "vu_le": "2026-12-05T15:30:35.326458+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Qualys (QLYS) Could Be 24% Overvalued Following Raised 2026 Guidance - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekU4c0xORW1vZU1JbjdiWnhHQ1JlUmtOV2FuWU93Y1VCbXp1NVo4N21DcXQ5V09zWGw0a1A5d2lBN21uNDNJQWZWRGwteG5HT1RsRzdhLVhYeXdZVjg1d3hBdWwwNEQ5NkZvWXRGZkQtOEROd1BKLTZQWUJZM01MUmVKRXEwVzhVaHVSNDFfSlVqc0E5U3JOZE5TQnU?oc=5",
+   "date": "Sat, 05 Dec 2026 04:16:00 GMT",
+   "vu_le": "2026-12-05T15:30:35.326458+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "US NFP Data Shock: Trump Demands Fed Rate Cuts as Gold Rallies - SMEStreet",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2VLNFRWLWlqekdFSlhlOEVuVVp5VnRGVmN4Z052azNyV2ZVSDlEZ2ctRjlycVZiMVIxUy1RX28wTWRQOGtuMHpFWmlROFVldmdMaGtzUFV6SEE5VmdqcVVZM3hVWUxxdEZoTnhtbGJ6Vi14dGMzWEhaNUh4OWwybXpVS0hnTGdmQ1o4d0JGOXVNTWh4eHd6RTYwdG0zMG_SAZ8BQVVfeXFMTWtlSzRUVi1panpHRUpYZThFblVaeVZ0RlZjeGdOdmszcldmVUg5RGdnLUY5cnFWYjFSMVMtUV9vME1kUDhrbjB6RVppUThVZXZnTGhrc1BVekhBOVZnanFVWTN4VVlMcXRGaE54bWxielYteHRjM1hIWjVIeDlsMm16VUtIZ0xnZkNaOHdCRjl1TU1oeHh3ekU2MHRtMzBv?oc=5",
+   "date": "Sat, 05 Dec 2026 05:22:32 GMT",
+   "vu_le": "2026-12-05T15:30:35.326458+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Arxis, Inc. (ARXS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yNmxRNVUzMktYX3g4QkpyaDAwRFFoemJXdVVjODJMckhON3dyNk5weXg1aEMxS3FRa1gyX1RHTU5ySVZwU3ZqS1VxX21YZUxJZkE?oc=5",
+   "date": "Sat, 05 Dec 2026 07:41:27 GMT",
+   "vu_le": "2026-12-05T15:30:35.326458+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRjQ4dmRrZm5nYlRuYUJ1ZWhQX3BZemUyd0NUN0lFQkFkRktGTmdsQVVBUXhGZXhqOE52aFpZeWxmc21mUlZFcmJheVF4dmxFX3RQWVFPdG5Gb2dURVpxUnFtTDZWc2RIVzhPMzRJYW1IMDk3NHVhb3BXNS1UUUJmMTFKaFQ0aDk3ZlZJckRYVTNpcnVuM25GQnFETFp6M3VNYkx6eVVSenBudzZKR0E?oc=5",
+   "date": "Sat, 05 Dec 2026 14:10:02 GMT",
+   "vu_le": "2026-12-05T15:30:35.326458+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Did you miss out on the Anthropic IPO? Here’s the date when history says you should buy in - Business Post",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEFVQ3pYMTk5N3VqM20xZ0lqem1SdnBqNE5BQlpvT0k3ZzNDdVBnY0VnRDZySUVyb3NrdElmUGZEUjBtNkZZYUxiOXZmTHJKc1I4U2FmbzQ4UlZpajE2RDAyRGxHR2YzV004OGl0amhab2Npa0k4MjVYVTFUbUdKQzg2aHVwemkyTHA3Uk1WdDZlNGxtZU9wTGVvalZVZXZWclB4X1VrbkxpTVRmTy1wX3BINXg1WWhqbWVIc1Q1RlNoeGs?oc=5",
    "date": "Fri, 04 Dec 2026 18:32:15 GMT",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPanNvUnd2OV9wNzZuZkNwRmYwaURZUG90ejJ6WEd0dUhNd3liU2xHeHBUZnJYa1gxMWNocEtOaEUzNFhUWDFWSmk2LUowVnprMHFvVm5vdlIxVVVlTkptVkE0RG9CZHNCemQtTUFqb3NyRHRsYkVHb2ZCOFZpZ09Qd3drNnMwZFlSTjJ1RmdfT1hNUE1zOVNCZUJadVFFMEdhMGlHV2xpbV9aQVlkaTF5cjZwWm1vbmdhZ25ESGJlWUw2ejhCSDNOQUNDUk5PcDM5aXhqSlRtclY1LUx1ckJWcTlZTnc5eW91THk2NDVyc1VlOTRxY2htTw?oc=5",
    "date": "Fri, 04 Dec 2026 21:15:36 GMT",
    "vu_le": "2026-12-04T21:30:35.893343+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "F5 (NASDAQ:FFIV) Issues FY 2027 Earnings Guidance - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSTdRREdRQkRNNm8tR0JoeU1SNndNYTlKTFdNcTdaYVJkX1dWcWw5eU1lRUpyLWYtNGR1LWFZdmZUMTFBOUJfekVITEVtQnRQd3NLQjFKSFo5SDlHdmZHU0RDVFlyaW9WbW5iWDVxd2J1MUtrRHF5T01ldzNFMFotcDdKUXlTMW1ncXVuMXVMTWhacXg2Q1JDRHpKMVlXckFITjMzUU9Qa0JHWDhuUGp3?oc=5",
-   "date": "Fri, 04 Dec 2026 12:30:25 GMT",
-   "vu_le": "2026-12-04T21:30:35.893343+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Tests $50K as Analysts Say Markets Are Misreading Quantum Threats - Bitcoin News",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcm1Kc0NKRXdwUHVIRWhqVDNabWZHQmVyZFkzZTJXVEJ2TnNGb0Rtb1lHdV9yOHJwX0FVN24xQ1pLSEJmZDBISjFGclg0WjdQalZYT2pUQ3Z2UDZIMVFHR0NiRDRVQnFTelFYMjZSRjladU5kU1FXZXI1WGdsVENyNmxMZHNKYnVPc29JRGQybTl5TmlhOFRCSnVmaWRsSHBDMVhKZjMwMy02M1I2NzZIUDBQWQ?oc=5",
-   "date": "Fri, 04 Dec 2026 21:17:05 GMT",
-   "vu_le": "2026-12-04T21:30:35.893343+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Is Anthropic Stock a Buy at $121? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV09WaWEwamNxM1FxVnRvME8tRFVaOWJmLW1CMjN3NXNMMjhjSkgtS1lPR0V5dWZiSDlJSlF4QS1WRVVyVGJ1UGFiM1g3YlZyU25GRm5rR3l5cllwUi1lRVVaWTJ0YnJNTFMwN1Z3WWo2enNPeUF3SV95V1VLVDFnOUxPaXhBZ3lfaHhyc3NDRFZLUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:51:01 GMT",
-   "vu_le": "2026-12-04T21:20:41.722001+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcENqUHFaMFQ1Z2ZsQkdLR2p4NVh1QThyeVVlYzMyUVlPdFQ1bG10M25wa0JWbnBxM1E3V25oSWRMVi1BWUxjamxGSEdEZF9ERUxJVnFOOG5tUTh1a0xkb1lLSlUzM2NHWFZMcnhjZzFhdktPcFlYRzNQeGxDWkt6RVROZ0xIRGh6N1hjRHdsMENtX2dKRWl0N252MnNvU2txVjBxcm1rTlRzQ0VUc3c4cTZOY2FfYWdpN2lBM1VFVHVYR2lGVE0wSmc2Yl9YTDBqMk9OeEM5TQ?oc=5",
-   "date": "Fri, 04 Dec 2026 21:06:58 GMT",
-   "vu_le": "2026-12-04T21:20:41.722001+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why Broadcom Is Morgan Stanley’s New Top AI Chip Stock - Barchart.com",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYjZBN0FCS2w1Nlg4THp3QXlxY1FOeE95VGd5cGRDd04yd1N4UHU4alVSaEVSV3ZaaUdxWG9kZnpMaExQTTJUVDl5ajVqWTBMWS1rVEZyQUM4Q1QtQkZDX1M1aEZ1UjRhY01YbDRoQk94X2hfbGdwelZMSDBETWdia2txOHRUUFV3aXBzOHNrYzdqaExpaTRZOGl1dkZKUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 20:47:07 GMT",
-   "vu_le": "2026-12-04T21:20:41.722001+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "MiniMed Group (MMED) Stock Looks Below Fair Value Following Its 3% Slip - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZ3RTSWdoaWFuNEx5YmxraGxycnhndFJtNlZQdjI5SGVQQVRobDNtUzdHVVM4MkhSUjNzaXZNVUFtaHp0QmVxZmNiTDZRV0hNdzBlRkh3bDFuV2V1ZFhKaU1YQzVUeHhPWDlocy1ocHdja3pCSEEwbGJLYnVST00xV1JHVWEtdW5lNkZCNnFRVkNFQm5VRXd6MG9wSFYyOGhsMWVpQ2Z0LU5DNXY4bVgtUnpmYi1WaG1sVFp3R241S0hhRzVIcDJRY1VacmlwWEXSAdQBQVVfeXFMUGlKWUFwVmZlazVTMmZhdVdTeEo5TzRQSTBnQmY1QzEtdFZsYkZJVjJPU0JTQzY1dmc4QVBnT3FkR2FHUl94azBEMGhRdVRmMnV1YkhzOHVkY0VKTXhlNVRuT0h1UmJ3aXZyWmRneEhOU0JrRDZaakcxOWVNNEt5ZE9WTDVvQldjcVVaVi1MWU1jQUdGNU1YdHo1T3hCYTRxdEJYeDczNXdSYWdlUXFmV0w3ZHF0emlLU2YybkpIa1VyQ3hSWEw0WFo2bzE0M3FFZ3EzY2Y?oc=5",
-   "date": "Fri, 04 Dec 2026 21:13:34 GMT",
-   "vu_le": "2026-12-04T21:20:41.722001+00:00"
   }
  ],
  "erreurs": []

@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39624.09 EUR, jour -5.4 %, mois -44.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39754.15 EUR, jour -5.09 %, mois -44.51 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Here's What Anthropic Stock Is Really Worth, According to the "Dean of Valuation" (Hint: It's Overvalued) - The Globe and Mail
+- [Anthropic] Anthropic Stock Storms Into the Nasdaq-100 Index - FinanceFeeds
+- [Résultats d'entreprises] Qualys (QLYS) Could Be 24% Overvalued Following Raised 2026 Guidance - Yahoo Finance
+- [Pays émergents] US NFP Data Shock: Trump Demands Fed Rate Cuts as Gold Rallies - SMEStreet
+- [Défense, énergie, matières premières] Arxis, Inc. (ARXS) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion - Bitcoin News
 - [Anthropic] Did you miss out on the Anthropic IPO? Here’s the date when history says you should buy in - Business Post
 - [Bourse de Paris et Europe] Les Bourses européennes ouvrent sans élan - Bourse Direct
 - [Résultats d'entreprises] Beyond the Encryption Scare: What’s Really Driving Netskope’s 30% Rally - MarketBeat
@@ -453,10 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Nasdaq to pay $8million to settle US SEC charges over microcap IPO applications - The Economic Times
 - [Chine et Asie] Blackstone private credit fund redemption requests dip in fourth quarter - The Economic Times
 - [Résultats d'entreprises] Riot Platforms, Inc. (RIOT) Up 38.3% Since Last Earnings Report: Can It Continue? - Yahoo Finance Singapore
-- [Crypto] Bitcoin Market Bottom Analysis After 15% Drop - Bitcoin Foundation
-- [Crypto] Crypto Sell-off Today – How Low Can Bitcoin Price Go? - TradingView
-- [Anthropic (FR)] Les modèles IA d’Anthropic et d’OpenAI exposés à des risques de cyberattaques étatiques, d’après des évaluations de sécurité - Le Figaro
-- [Rachats et fusions] Holmarcom, AtlantaSanad Launch Mandatory Takeover Bid for Remaining BMCI Shares - Barlaman Today
-- [Résultats d'entreprises] Earnings Beat Change The Bull Case For CVS Health Stock (CVS) - Yahoo Finance Singapore
-- [Crypto] Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor - Yahoo Finance
-- [Crypto] Cryp
+- [Crypto] Bitcoin Market Bottom
