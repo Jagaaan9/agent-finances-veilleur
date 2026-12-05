@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41490.09 EUR, jour -0.95 %, mois -42.08 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41433.86 EUR, jour -1.08 %, mois -42.16 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Défense, énergie, matières premières] Elite Space Stocks To Own In December 2026 - Yahoo Finance
+- [Crypto] SOL price on Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Yahoo
 - [Pays émergents] Indonesian regulator coordinating with police on probe into Barito Renewables, Petrindo IPOs - The Straits Times
 - [Crypto] SOL price on Dec 5, 2026 at 2am EST Crypto Prediction Market - Robinhood
@@ -459,5 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Europe's Santa Claus rally gets a head start on Wall Street - www.marketscreener.com
 - [Banques centrales et taux] Agenda Economique Zonebourse : et revoilà la Fed ! - Zonebourse Suisse
 - [Chine et Asie] Tesla rolls out assisted-driving upgrade in China after regulatory breakthrough - clb.org.hk
-- [Intelligence artificielle] 5 Top AI Semiconductor Stocks to Buy for 2027 - The Motley Fool
-- [Marchés mondiaux] U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh - WSJ

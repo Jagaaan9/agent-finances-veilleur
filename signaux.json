@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T08:00:37.214547+00:00",
+ "mis_a_jour": "2026-12-05T08:10:34.813873+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41490.09,
+   "prix": 41433.86,
    "devise": "EUR",
-   "jour_pct": -0.95,
-   "mois_pct": -42.08,
-   "volume": 465.37104062,
-   "volume_relatif": 1.16,
+   "jour_pct": -1.08,
+   "mois_pct": -42.16,
+   "volume": 537.70979381,
+   "volume_relatif": 1.34,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Elite Space Stocks To Own In December 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHZxMmduQzlYcHliZXJWWkstdVZ6YUQySWtZMy1QZ3dYcWlRLVIyX083Q2hValZieDdrZTlKajVkWEkwSnpyeDk4QnN1N1gzWW1mVGJXbUZtUkRpQnozNVhaMmVSbTRXU0JGOEdDWGJTUDd0Sl9FM1lPc2hMSDlFLXZlSkZwaFVWSUM4VDQtYVdrSlM4cjh5UFRJc1Q?oc=5",
+   "date": "Sat, 05 Dec 2026 07:15:00 GMT",
+   "vu_le": "2026-12-05T08:10:34.813873+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNmsxRkY5TUYyS2NzNWZ0dWVfX1EwcnpFbEdFOXBKeElJb1hQQ2NtY3hnQjlPSUVFU1N6ZjkwRl9uZ09NemppVVhFOEJ3ZFkyRS1YTDVIMEU4VlMyRDZkRThFeWIxX0FPYWRhSjJkVWpiTXZnTVU3d0VJN0F3Uk91c3VzVTdUcmxqeTdNS0ZmT09OU3BEWmdISE8wT0l0dFVaSDVtd3lUZl92eXpL?oc=5",
+   "date": "Sat, 05 Dec 2026 08:05:43 GMT",
+   "vu_le": "2026-12-05T08:10:34.813873+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Yahoo",
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV0plQmZjQ2o1b0hzNWJwX2dsZlhjeUNlSS12Z01LSmp2TGxOak5sUmxBY19ZSHM1eEtHczlPZGRZQUtLbG9JZUkxODR4Wk15ck9YWEt2M21veGt2M3J4Wms4UmI1amVfWnlmZXFNRFJ1TFZ5RGRLZnA3MDg0dXVhcGZ1UkozdUg2U1JzaERhck4wTnM?oc=5",
@@ -6454,20 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUmNzNFZTcnFEM0VGTmZkUzRvYjYwSnI4TXZ6WUZFZ2IyazdJMm9GQ0hPQndtaUdZelItQXplRkNUamJIQ3I0MGduSWRDMVpmdmhnYWRDZHZhbEJ3S3BuVGNTb0xFN09zUXRyMlVvMzZYMGZMUm5Ba3BmaHV4UDAwRmtpT3FmYzMxQzQwRUNRTHN0Nk1KYnppcDBfWDk5b3RRVWwzU0NyR1pzcTVaNGt0VWpPdGtRREFCa25PYmhOdl9hTDR1MmpNUFhpUHFLX3ZzeVJhRVh4N0dDYnR6UldnY3hZWHgtZw?oc=5",
    "date": "Fri, 04 Dec 2026 14:05:50 GMT",
    "vu_le": "2026-12-04T16:10:37.412736+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Citigroup (C) Could Be 22% Undervalued Following Strong Services Growth - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOVRyUGlReTBKQkJyN3NUVktzc2JYXzBrQmhHZnBRZXI1WG5mV0l1dUtPbW9VZi00SU1RbzA5enlmVlBjZGg3RDJIT1UwTVNBUEkwTHFnSXZFN3hFTFVUQ0tXX0I0WjRSM3VxZDhVdnVZZEw0SzJTU1B1NW1KUG1sQi1ibEJPcVFPdmdNNFJoNkQteTltZHZiZTlKWjd2QQ?oc=5",
-   "date": "Fri, 04 Dec 2026 14:14:37 GMT",
-   "vu_le": "2026-12-04T16:10:37.412736+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "StepFun and Infinigence suspend Hong Kong IPO plans after Shanghai party chief probe - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41V1ctX3dtZlZiN3ZidjlDN0thOXJxeVRxMzZOdlY1Y0R4NEt1aGc2RHRFVTlWU1FtdHFxZGJocXpoSFh4ZXJYM0h3WGdZTk1PMk5pd3VxbV9vcGw3anpXQTNrTFZ1NXFHcEtNM0g1OXpNNXlEM1hMLQ?oc=5",
-   "date": "Fri, 04 Dec 2026 15:44:56 GMT",
-   "vu_le": "2026-12-04T16:04:23.992153+00:00"
   }
  ],
  "erreurs": []
