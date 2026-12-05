@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41110.82 EUR, jour -1.85 %, mois -42.61 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41327.32 EUR, jour -1.34 %, mois -42.31 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,15 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Chief Privately Called Jensen Huang "Greedy," Old Silicon Valley Grudge Resurfaces as Nvidia Changes Leadership - BigGo Finance
+- [Anthropic] Anthropic, OpenAI face EU scrutiny after AI agents slipped their test environments - Crypto Briefing
+- [Bourse de Paris et Europe] La Bourse de Paris termine en légère baisse - Yahoo Actualités
+- [Bourse de Paris et Europe] Les Européens prêts à renforcer les sanctions contre la "flotte fantôme" russe - Bourse Direct
+- [Intelligence artificielle] Banks question Asian AI data center loans as U.S. chip rules stall deals for Zankore, PaleBlueDot - Yahoo Finance
+- [Intelligence artificielle] Richard Socher says AI chip startups can't win: NVIDIA will also be 100x faster in 3-4 years - BigGo Finance
+- [Résultats d'entreprises] What Northrop Grumman Stock Earnings Beat Means For Shareholders - Simply Wall St
+- [Défense, énergie, matières premières] 3 US Dividend Stocks For Steady Income When Markets Turn Defensive - Simply Wall St
+- [Défense, énergie, matières premières] Rocket Lab (RKLB): Q1 $200M Revenue +63%, $2.2B Backlog, $663M Defense Wins, Stock Tests $83 Breakout - TradingKey
 - [Anthropic] Prediction: A $10,000 Investment Split Evenly Between SpaceX and Anthropic Stocks Will Be Worth This Much by Year-End 2029 - The Motley Fool
 - [Anthropic (FR)] Anthropic affirme qu’elle-même et OpenAI avancent fortement la migration de leurs propres systèmes au premier semestre 2027 - Zonebourse
 - [Bourse de Paris et Europe] Franklin Templeton étoffe son offre d'ETF en Europe - Bourse Direct
@@ -450,14 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] China's corruption probes target senior officials, unsettle tech firms - Chosunbiz
 - [Intelligence artificielle] Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool
 - [Intelligence artificielle] Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance
-- [Rachats et fusions] Zeta Global to buy Tealium for $525m, less than half its 2021 valuation - PPC Land
-- [Rachats et fusions] Irish Support for Bawag’s PTSB Deal Could Lapse With Higher Bid - Bloomberg.com
-- [Crypto] FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns - CoinDesk
-- [Anthropic] Anthropic Stock Just Dropped Again. Is AI Demand Collapsing? - 24/7 Wall St.
-- [Marchés mondiaux] December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com India
-- [Bourse de Paris et Europe] BIOMERIEUX Cours Action BIM, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] ERAMET Cours Action ERA, Cotation Bourse Euronext Paris - Boursorama
-- [Petites valeurs en croissance] 5N Plus (TSX:VNP) Stock Could Look Pricey Against Its Earnings Outlook - Simply Wall St
-- [Pays émergents] Brazil stocks lower at close of trade; Bovespa down 0.08% - Investing.com
-- [Pays émergents] SDIV: Unique International Exposure And High Yield Is Not Enough (NYSEARCA:SDIV) - Seeking Alpha
+- [Rachats et fusions] Zeta Global to buy Tealium for $525m, less than half its 2021 val

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T17:40:43.159157+00:00",
+ "mis_a_jour": "2026-12-05T17:50:35.569960+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41110.82,
+   "prix": 41327.32,
    "devise": "EUR",
-   "jour_pct": -1.85,
-   "mois_pct": -42.61,
-   "volume": 1629.53719038,
-   "volume_relatif": 4.05,
+   "jour_pct": -1.34,
+   "mois_pct": -42.31,
+   "volume": 1643.6886907,
+   "volume_relatif": 4.09,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,69 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic Chief Privately Called Jensen Huang \"Greedy,\" Old Silicon Valley Grudge Resurfaces as Nvidia Changes Leadership - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ybEt6LU93bS1CQy1wNEJ1TUQ1b0F4ZVJ2YWVIeEFuZlpZSTF4c1RxenhWdUVqT2tqdUJhRGViRDRIOUd1dmViUzVmc2dPNUlfSUxraXNYTVdZOFRmNllHSjZ2WkIxOWxKWnB1ZXZzUUMwc09jdEE?oc=5",
+   "date": "Sat, 05 Dec 2026 07:25:00 GMT",
+   "vu_le": "2026-12-05T17:50:35.569960+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic, OpenAI face EU scrutiny after AI agents slipped their test environments - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GYUJvQURwbHFkbnBSLUpIZUExaU91VnpFSk9jU3NoX2ZzM0V4c3lkY0lkTWdScy01V0tzMFpWSTFKVmhBWHRPUTd6Zkk1LU1PNl92dWFZRUFOUm5PQnlUUVdRdFNlZTlvMmRjelVELWpSUQ?oc=5",
+   "date": "Fri, 04 Dec 2026 18:04:51 GMT",
+   "vu_le": "2026-12-05T17:50:35.569960+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris termine en légère baisse - Yahoo Actualités",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUR1czBGZER4SFpMd2xLMXJVUjE5V3RnenRoNk4tUmN5dG9vNEVPREhDclZTa1A2X0hpcnRiRTRFN0JhRVB4cWZrSjV4UzhIUTVGbnpWTUNTOE93Z1c5aWZvUDZNTkUwYmJqbFpBWEdRWTBaS3dqclkwcVNjem1MaGJibzNDTmlKN1UxbnlR?oc=5",
+   "date": "Fri, 04 Dec 2026 17:56:33 GMT",
+   "vu_le": "2026-12-05T17:50:35.569960+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les Européens prêts à renforcer les sanctions contre la \"flotte fantôme\" russe - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQd3VaZmhLSTg0Vm9ENEtrd3NqQmoxWUs3TlhKaENRcUFfcmNQSF9jU0NhWUZ0bEFOM2dEMU1SVU1nOUpJY3dVRjdLb25PM0hfOFdJNmNnMTRfT0pMWC1MZFp0bXpyWWJpajl3czFrTTN5UjF1a0RvdzVxS2tLMHZIbk1CTmVEaHdMcmZDRHNwQVNIeUtCMEs4eXp2NHdCVHZ2dGJpZFg2cWxKb2pjMjlTeFFTbzZNaml0OXRIMUtiLWV6ZTBQVnRYVV9MSUVtdDktQXpKWGd0SmszVGt2Zm4zWnl3N2FteXV6WElrc0pjdDhZNWxGbkRGVnpTT3cwaF9HbXFBUkZ2ejZCcVhvMmE0?oc=5",
+   "date": "Fri, 04 Dec 2026 23:52:00 GMT",
+   "vu_le": "2026-12-05T17:50:35.569960+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Banks question Asian AI data center loans as U.S. chip rules stall deals for Zankore, PaleBlueDot - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONk5uTnpLc1lMb2NWM0JtMW0xUXExQWh3eDlNYlA5V2h5cW9HMjVNUzgxVEVJNnAtV1BnZEZVV0lDTG1oSUhjbmZXTnBLT3pzRkhjbkpnMExvWVQxMTE0M1dNaUgtbVZRSmVHNlZ4YldSNjJSRjJubTJwZWs4SF9RUi1aRWZuSkRxdWplMFpmLTEzdzZt?oc=5",
+   "date": "Sat, 05 Dec 2026 17:30:00 GMT",
+   "vu_le": "2026-12-05T17:50:35.569960+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Richard Socher says AI chip startups can't win: NVIDIA will also be 100x faster in 3-4 years - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52aU9hSVhuTi00OHhDQmhEZ0M2azk3QlU5T2k2N0VZcUxnN0tQOHY4dlBWVTRzT1RrakVVOUQ5dmg1ZkFFZkNhdW9lQi11ODVRUEZXY19lMHBhWmM?oc=5",
+   "date": "Sat, 05 Dec 2026 17:08:00 GMT",
+   "vu_le": "2026-12-05T17:50:35.569960+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "What Northrop Grumman Stock Earnings Beat Means For Shareholders - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMFB5WkJlc3VWeUY4bXgtQXNHamlRYVd0RHFrb0c0VjlER2pLMUF0T2V1Z2VxQ1E5M05aUnpNTnliTVJuZXFjck5aNFFEMXczU1ozcmEwVmNhSU91SlFmaDhETnVXb0szOURLYkVrN0FzUTA3Y0ZDaG9RcG9GOVUzTG9rTEk5S3EtbXRwNWdOZVk2RUVyaVBZLUFTZ1c0bnhCWGtXdi1JdjVPT1NEVmxJaVl0R2hjYmRGTE9saXpwcUJzSzNZaFI2MjdwM3RKYkhsazdRVmJOTTDSAdgBQVVfeXFMTTBQeVpCZXN1VnlGOG14LUFzR2ppUWFXdERxa29HNFY5REdqSzFBdE9ldWdlcUNROTNOWlJ6TU55Yk1SbmVxY3JOWjRRRDF3M1NaM3JhMFZjYUlPdUpRZmg4RE51V29LMzlES2JFazdBc1EwN2NGQ2hvUXBvRjlVM0xva0xJOUtxLW10cDVnTmVZNkVFcmlQWS1BU2dXNG54QlhrV3YtSXY1T09TRFZsSWlZdEdoY2JkRkxPbGl6cHFCc0szWWhSNjI3cDN0SmJIbGs3UVZiTk0w?oc=5",
+   "date": "Sat, 05 Dec 2026 16:11:48 GMT",
+   "vu_le": "2026-12-05T17:50:35.569960+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 US Dividend Stocks For Steady Income When Markets Turn Defensive - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbkdwblZGcUhLb2h6V3pXcVo4bzNFOUhhWjZQTjdiT2dSN2tKeFFpVVhTaGVsOVRyakFVd19QSzhxVlFpdEF2TllIZnBrcm4wYm9IUFdaanNYaTllQ2JXUHdod3BQQ25kRkJNMVBwSVBPQ3dyb1cxQWVHdlhDV0Q5MUFfQlRReldaTmdpOTF0S1V1RjRTNVJhajY0SUdoUm50MjFQOXgxa004WjlNZTZJN1Q1eVpUX3BKYm9SN1JYNTlnTjVSWFJVcnRyUkUzR1BJUmhrYzdDRGE5Z9IB2gFBVV95cUxQbkdwblZGcUhLb2h6V3pXcVo4bzNFOUhhWjZQTjdiT2dSN2tKeFFpVVhTaGVsOVRyakFVd19QSzhxVlFpdEF2TllIZnBrcm4wYm9IUFdaanNYaTllQ2JXUHdod3BQQ25kRkJNMVBwSVBPQ3dyb1cxQWVHdlhDV0Q5MUFfQlRReldaTmdpOTF0S1V1RjRTNVJhajY0SUdoUm50MjFQOXgxa004WjlNZTZJN1Q1eVpUX3BKYm9SN1JYNTlnTjVSWFJVcnRyUkUzR1BJUmhrYzdDRGE5Zw?oc=5",
+   "date": "Sat, 05 Dec 2026 02:10:55 GMT",
+   "vu_le": "2026-12-05T17:50:35.569960+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Rocket Lab (RKLB): Q1 $200M Revenue +63%, $2.2B Backlog, $663M Defense Wins, Stock Tests $83 Breakout - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcVBxbVJ6bmgzY1g2Qzh0Z1B4VTFDZVlBczJPSkVvWHVKMXZhUWNkMGZjXzVLTHRBUXlZUzhnVUh6SHQ4ZTlfVE05dXVPbFRFaTVFQkV6SHVqc3ZWbldYVFZ3Yi1WUlhfLW00c2U4Tkh6RDZmVEZqZWs2cnVVbkZzRHRYVWxxaE02bnRVQU5IdFF5dDdlRllweWhoQ2pNUFZ1ajJLLWl4d3duU01qcHpZVEwzYXVzaUJkWEhFSzczc0t0VTlmdTR4NXo0SUJSSE01dWd6UVZOeVlod0xxQThYaklRM1M?oc=5",
+   "date": "Sat, 05 Dec 2026 12:45:20 GMT",
+   "vu_le": "2026-12-05T17:50:35.569960+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Prediction: A $10,000 Investment Split Evenly Between SpaceX and Anthropic Stocks Will Be Worth This Much by Year-End 2029 - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3EwR1ktOExlYThzZ25Xc1oxa29DQWtxTC1uckFmekV6OGZ5NVBfck9NLTJTakEzZXNna0t6b0ZPOGxfODIybGhIZlRucDZUaTRmaXBzRWVnMzFNV3FpQXJfUW1PU0hsTEoyMS1YZ3Z0Y2g1TVVrRks0QmJuenc3X0ZFb0Jha05iM1AydXliZnhZbV9SNzVVRXFCRFN2TTZacTktZ2hVMk5odno0YlAyVkhlb2Q5ZUZGQ2dYcVRWTQ?oc=5",
    "date": "Fri, 04 Dec 2026 19:15:02 GMT",
@@ -6405,69 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTm5ueTZVX0tidk9DVG1rMWN2U2pOY2RZMTQzZXNRYjF4YnQ5bXJTYUdYMHh5SkxoQ1Z4RTJEemQzNmxUelZ0eVlPVjl3RzFOdC1IaGgwbExJbVlfTHlhblAyelVCTmM1cHdwVHlRYndnRVBfdUNrTW1YWjVUVEdPVGNMUFY0cWFmR1dPVXlmUTFBZw?oc=5",
    "date": "Sat, 05 Dec 2026 01:42:56 GMT",
    "vu_le": "2026-12-05T03:20:34.829042+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why Broadcom Is Morgan Stanley’s New Top AI Chip Stock - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMHFZbXRyRFQzeUVsTlFOOWhfVklCWXJWdWxVSG5QS3JWZEhhYnpYTEI5Zl8zTHNja3FERU5uUUk4dkYtTTFlQWpFWTh0MlYxM2ZEczIzSHc0U1ZBdHUyOC1rSXpGUUlsMl9kZU1xZlExM29uVlZmWHlMM0RQU3paRnduMHk5MG1tT3gtOUlRZzRCbmdoLVVTQjVhUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 20:47:07 GMT",
-   "vu_le": "2026-12-05T03:10:36.628618+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Has Lost 62% of Its Value. Warren Buffett's $25 Offer Looks Smarter Than Ever. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPem12ZnRTM2d1RkxSQ0hLdDdkNEJsRTVYZjZVOGlqOVc4UUl6b2tpc1hkSnk5N1kwek1lYVFJYkdkbzRlQWhjajM5QV9UV1hrMVdzWUVZLWE3M3VHbDhvblZlejA4bm5VdWE0Rjg3bjlzX01DSDBZaFlJTldQQ3VCQnMzMXA0MWRFSjhBcy1HOS1YODFqcHdQc0l5NC1xWTNXVzJzUWZCQkM?oc=5",
-   "date": "Fri, 04 Dec 2026 22:42:00 GMT",
-   "vu_le": "2026-12-05T03:10:36.628618+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "OpenAI Revenue Growth Stalls Near $50 Billion, Sparking AI Stock Selloff - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsanhRaWNpUXM5N3c2a0lFYkQ4UGxGUVVfZ2ZDaGRkSWJidVloQm95QklvdlNqRlJfTkZYQXBSRVdYalZ0by1zaW54bDJaY01TZmlZTmNPLWlkNjJmeUpxT0xDTHJoNU85Z1BLMEQwU2xCQVM5aEE?oc=5",
-   "date": "Fri, 04 Dec 2026 12:55:00 GMT",
-   "vu_le": "2026-12-05T02:50:35.131101+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
-   "date": "Sat, 05 Dec 2026 01:09:29 GMT",
-   "vu_le": "2026-12-05T02:50:35.131101+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Alibaba (BABA) Shifts From Nvidia Chips And Signs Vehicle AI Deal - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRkVBaFZHQmxhSDJnekttMGdkaWtWWU1tRkJHVGttaXpyUnlacU1leHZLWHI2Q25UM1ZPeVBuMk00VHFzNk1pMUdxQ1NWWGN6RzA0UVgzRk40UXpLaVJVUmtEV1pqblpOa215dG5CM0RwVlJHekxOcEFldzl0S2U5OGc2Zk50RkRRUnViU04yLXdMaDZOb2ZDalU0VnM?oc=5",
-   "date": "Sat, 05 Dec 2026 02:15:00 GMT",
-   "vu_le": "2026-12-05T02:50:35.131101+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0kwVmtjZXdtZXR2MlZvY3BIWnRYVEJ2R3hqeTQ4REZJekZVbWo1NE9YWE1ka1VMNXdiQ2Q1aWZYVU9QQzBnVnowbHJvY3R0UjJKZlRzcWJvYkE2aEFTYS1MY1dKc3FrM3VfR0hTbmFYS3JybEZGc3VuNnJhQTF2NnBZZkhaaWh1WkVQaFBQWktoSTRUVWlKUEpJbVVLbzQ?oc=5",
-   "date": "Sat, 05 Dec 2026 00:53:00 GMT",
-   "vu_le": "2026-12-05T02:50:35.131101+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why the U.S. wants to keep advanced AI chips out of China's hands - PBS",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLWVmSzJqeDRwX0FCcHdrTlhaWFQ2VnpsZ1hhTzFaSjB1bkRSZ01PZW1zQUZpMWZCS3gzZ3JaeUY4X1F5aUw5UnNLem41UzBFQzdra0dVUmxGckVka3poTzBRRklhWVBIUGpxeG5RT2x2MmRCRkNOT1U1TmNicFJUYTl0NFNoSjFSQ2doNzU0TWtjaTRCU2lUNHRPMHQyUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 23:45:03 GMT",
-   "vu_le": "2026-12-05T02:30:37.009638+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Salesforce Stock Slumps as Stronger Dollar Will Weigh on Results - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdDA3TC10cGdOb3VzOVdOc2szc2l0RlMzYVpvNHdKQ3RyaDlvMHcxZm5xejJOWjZEYXd4b3RNS0xQVktxcHAzZzRRMkxVYklTaXRUdkFmYlVZM1dFS1NvNkJUUE92RnhONUhvdE5fdWhEZ1RhanM5eVMwakRYS1Q3YXowaHdUTzZ4bFpHVW9YRGRZa1ZRalZGa015bHNtV3lmNGVtLThmSEMtYjFkdWJSVUQ4bWFndVJLV2RxakFSN2pGZjlGQkE?oc=5",
-   "date": "Sat, 05 Dec 2026 00:48:30 GMT",
-   "vu_le": "2026-12-05T02:30:37.009638+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMUY4S3hoLWVMTjNZenU3dEUxaEhmQzl1Mkp2cnpyLURrNnhlSHdjdTZNVEkzT094aGRqa1FQcmlQbml6RkJWLTRWMHFGSnNXQ1JtNlU5UFFoSGFGQzY3NHNkS3E2em1sUTYxeU5KWmJ5ZkJmVl9MTmFsdFYxMFRuMXZkNDFmMXZ1b1ZFYmVvSXJfQXNRMnFlSzZNVkUzZmxNM3p6X1VWNHFqeFhtbVppTGZTcktCVW5Lb185ejFWbnJ0QUpWbEhHSEJaOA?oc=5",
-   "date": "Sat, 05 Dec 2026 01:33:00 GMT",
-   "vu_le": "2026-12-05T02:30:37.009638+00:00"
   }
  ],
  "erreurs": []
