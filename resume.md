@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41277.86 EUR, jour -1.45 %, mois -42.38 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41312.95 EUR, jour -1.37 %, mois -42.33 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com UK
+- [Chine et Asie] China Stocks End Lower Amid Global Storms Swirling Over Technology Industry - www.citynewsservice.cn
+- [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Drops 1.17% to 22,272.52 as Optical and AI Stocks Lead a Fourth Straight Loss - BBN Times
+- [Petites valeurs en croissance] Blue Owl Capital (OWL) Could Be 24% Undervalued As Fee Earnings Growth Builds - Simply Wall St
 - [Rachats et fusions] Curaleaf Extends Takeover Bid for Aurora Cannabis to January 25, 2027 - kalkine.ca
 - [Crypto] XRP price at Dec 5, 2026 at 2am EST Crypto Prediction Market - Robinhood
 - [Crypto] Bitcoin Volatility Tops FTX-Era Record by 31% During Selloff - Bitcoin Foundation
@@ -457,7 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Nasdaq falls 2.19% as Nvidia filing concerns weigh on Wall Street - JournalArta
 - [Rachats et fusions] Yellow.ai and Bluerock file merger paperwork for proposed Nasdaq listing - Superpower Daily
 - [Résultats d'entreprises] Science Applications International Corporation Q3 CY2026 deep dive: Portfolio shift and margin expansion take center stage - StockStory
-- [Résultats d'entreprises] Edwards Lifesciences (NYSE:EW) Releases FY 2027 Earnings Guidance - MarketBeat
-- [Petites valeurs en croissance] HEG Advanced Materials share price surges 25% in a week: What is fueling the small-cap stock rally? Buy or avoid? - Livemint
-- [Crypto] XRP price at Dec 11, 2026 at 5pm EST Crypto Prediction Market - Robinhood
-- [Intelligence artificielle] Drops for Nvidia and other AI stocks erase Wall Street’s gain for the week - Boston Herald

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T06:10:40.980303+00:00",
+ "mis_a_jour": "2026-12-05T06:20:36.176335+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41277.86,
+   "prix": 41312.95,
    "devise": "EUR",
-   "jour_pct": -1.45,
-   "mois_pct": -42.38,
-   "volume": 271.2872826,
-   "volume_relatif": 0.67,
+   "jour_pct": -1.37,
+   "mois_pct": -42.33,
+   "volume": 281.72340099,
+   "volume_relatif": 0.7,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com UK",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXdxSGdFRnZZQzFET3VfVXBMTlJNRWZkYlZWUDM3Z3lTS0dnSkVseWpjRC15VG80SENKZjU0NFZnbHZWUFNBSjVXWFhSblJiQ1VWX3Mzb29sYXJtVi1WaHplUEJkRVlmWWxmWnJQd3BaaGdreWl2UDN2d1JBREtjbWtadW0xY1g0ZGlVbHA1czRRYzdPR1V3YUxodlpTd0Rwc2hYR3pOOW0wbEh0SUxLMzlQZWJUQQ?oc=5",
+   "date": "Fri, 04 Dec 2026 18:28:00 GMT",
+   "vu_le": "2026-12-05T06:20:36.176335+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Stocks End Lower Amid Global Storms Swirling Over Technology Industry - www.citynewsservice.cn",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeXB4SF9qLVpNOGY3ekVqNGZEZkYtdkR2QXM3dkNoYjRVSG9HVlFXQ0VPR0hIdHowd0FKNC01Z2pfWU16WEJtYm1SNmlhdWNmMEY1U3hIUHFtNWl0S0thS3Y1RDBYRURNbnpNZjZvVVVYazVDdDlEbDg5RzAzenpWUUpQRlVwd2psbk1NRm5xai1id0FyeWlwSFNyUlBZbWkwQWJWX2F0TkhzRDVyUVVaSDV4dWZmM25fRVVBdDVLS2N3bVFmWGQzc3VvdmF2OXVjajNQVHVER2JDejlBM0E?oc=5",
+   "date": "Sat, 05 Dec 2026 05:31:04 GMT",
+   "vu_le": "2026-12-05T06:20:36.176335+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Stock Exchange: Hang Seng Drops 1.17% to 22,272.52 as Optical and AI Stocks Lead a Fourth Straight Loss - BBN Times",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdHhlSUhsd0xlU29ONk9zb05DaFNNM2RJcmJ4RG41SURudFAtcFNkX1ZfRXBpSnh5em4zVWJsY0ZkdFZOanNWWlNjZnBqOEkweC1TcWtoeFcxLU9wbWMtMS1wWG1DR0kzZXQwUFV5djFYRGFJaW5yX25yVm5wX0pMb3Y0ZW01NXRDTmtMb1dDTTFIY0k0Y18wYXRxZGVnSGFNQ3V4cmJXc3hhelR0eE1qYXVBZHdHNVh1SHhZMmwzbUdJN2F2UGRMVmcwOFhFQ0ZRb2lXcWxIdWUzbjVjMklB?oc=5",
+   "date": "Fri, 04 Dec 2026 23:28:11 GMT",
+   "vu_le": "2026-12-05T06:20:36.176335+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Blue Owl Capital (OWL) Could Be 24% Undervalued As Fee Earnings Growth Builds - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYnhYNmJ4aHh4aDdWYmNOUW5SVVlwT292UUROLUllWXppOTU4amx5djVUWGYtR1hsU0F4RFBDV0VLbGVGMGpuYVRaeTBvamdNZ2gtMG84dExCc2o0ZmlWQl9iZDExZV9fdHBtSEV2ZHJEbXlRRzEyUzFEYW1zWFNmOXZWdFNKT0Q4SHluM1lxRGFmb2MzWVFvMElLUy1VazdvVlJOczFxOGE0TFlIVXNERGNLbUVyTlBOMUhUOUx1QlprdEFGMVFhYUVfNGZxSXh0OVlmVTlWT1kzMFY1bEJz0gHkAUFVX3lxTE1xTXRWU05VX1NMRHZ5alNwSTdhcHZkOE13U09OS3dyR2l0YldYV0R3MEg5Z1FZbzl0Z0RybVcwd2lwcnRVaUstTW5vMGVyMEJSYThzYThTZHFOdFpKcmQ3RERJSnp1bHVSVzRDQVkwM216X3pPS2k5c0JPcERkQ0JoQk83MWU3MmFycDhWTmw2SURhcVNJdmE3TU01TDViT3VNSmNJa1lkVzNIc05MeVZOTVNQQzVNNWNCdU9JM0Z6TFBMNUFzX1JhT0FtSkZYS0ZhR2VlU3ZxZFlfRTZ3R3Y1VXlPdg?oc=5",
+   "date": "Sat, 05 Dec 2026 06:12:11 GMT",
+   "vu_le": "2026-12-05T06:20:36.176335+00:00"
+  },
+  {
    "sujet": "Rachats et fusions",
    "titre": "Curaleaf Extends Takeover Bid for Aurora Cannabis to January 25, 2027 - kalkine.ca",
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXo4VGhrNHlTVmg0M09MRmI4U01WTGpVdUlxNHlYMVFVMW5mOS1QT1BWNF8zRFhyLUZEOWk3LUtoY1pIQTJGeGhXd2cxN3FpNHpSVjBhSU9MTlFxQ2JGc2UwTlFXVVJXckMtUk5SQ2YzX0QwdlcxOFZ3ZnJIS0NjM0p0Q19WY19aWlF6LU42R1ZwT2RIRUUwTk9md0pmT1ZoYlU3eEs2NmdEZw?oc=5",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVW9vZ1djemMwOFRqVTFNcXE3VjZQaU9MNFllTThqWXkzNmlyOVd1d3UyMUQ5VXpiUGJlbXVzRFNUUVlfQmw0dTk1OWV3Y2EzdTFnMGNub3dfcmk3ckQwSVlBOEJiQzdPeEZMdVc2TlRXMkhEVUp1REFEUzhWTTVVWUg0OE45UW5qOUd3VU9tV2lSWm5wdVMxYnlqem9XTzQ?oc=5",
    "date": "Fri, 04 Dec 2026 15:20:00 GMT",
    "vu_le": "2026-12-04T15:30:36.402414+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les chiffres de l’emploi détermineront la trajectoire des taux de la Fed - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMHJ5aEljMURnWFF3YzI3M2JqU2RRMU5yaV8xTjF5OW9hRDNMNkJjVGJac2dYelR6ZE5Md1cyakFBQzkzM0dOeDNBaXMwUUxrY3NRMW5JZTNGMXRiX0VKeFNDekc3RjhPdktUTlN5NmVHRUxNejFBRFNLeXRoQzhCZmFiRUJDamFnS2h6eFJvYWdhQldXV2tyLXE0aVRPNHRMaVdLX2dFQWpjQzgtVUZOdGJzMUN3a0s1cHN6Z2NaQjRpRFJmcFFqSEZQelFtX2c?oc=5",
-   "date": "Fri, 04 Dec 2026 12:39:17 GMT",
-   "vu_le": "2026-12-04T15:30:36.402414+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia and other AI stocks drag down Wall Street, even as most US stocks rise - Idaho State Journal",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOURmdmc5cWhkSUdXTU96clNLTnF2cXZJN2JTd045NkxiY3FQY21CMEZZQndkZmRXclRzX004OUFUS1M0aG44WnZQQUNIeFVSaXotYnVlaFhvX0lfakFhOGxvSlMyU3ZuUDdrMWVrRFkzeWtrZVFKU3JXNFYzb1N2cFR1NWI3VXc2N3lqa0wycGFQNnU3dGY4TE45dTVnS3hweXdZRGxkMHAyYjVLekF0MlhJdmlZQmJmMEU4ZW5mOVJhYmZZTV93MkN5SGl2cXQ3TnNXSVNfOUxiYmZoMEJpUHVUVGs2andVLW12WEVIM1dWbE8tcUNSMQ?oc=5",
-   "date": "Fri, 04 Dec 2026 14:53:54 GMT",
-   "vu_le": "2026-12-04T15:30:36.402414+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Earnings call transcript: SAIC tops Q3 2026 forecasts and lifts guidance - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWGdNV1RfZVVwT25pbEVHYWQySHRNNU1mdFMtc21TYUJ4QnZNcW1pWENzb1E5NDJCUThVb0ZBREx6dURJaHk4TmNKX1diZjFfZENNVGNRME5fU1hKTmxoakZ1VXJSdzdabHlFLVNELTBCTC1aQnp6TDl3QlU2TXQxYXdubFprcnkzXzlIZXA5ZDhyN19DOTVNejh0UXN1REJ3bVJIWU0zb0hGMFB1RHVXOGdOOE9tdklzMHZKMFpwbnV2VDNXUFE?oc=5",
-   "date": "Thu, 03 Dec 2026 16:21:48 GMT",
-   "vu_le": "2026-12-04T15:30:36.402414+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why is Anthropic stock sliding today? - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZXF1UDdvUk05YW1UdEVKeUdTX2xlelM1ajhxNVhQdVZOaHVLRFZONkJnT3ZsMlpTVVQ0a1l1bmpNckVSMlIzQXRIMWpISGxTdmFLSGJOZE5HMEp1NTFQelQ1dElRb1puY2pDTmlOUTQ2M3dLbmo4cEotQnMtRjFHSl82cGpLdi1IWm9uNkl0dF9WY1RYLVM0Q0MxYmdQVFk?oc=5",
-   "date": "Fri, 04 Dec 2026 15:03:11 GMT",
-   "vu_le": "2026-12-04T15:20:38.999348+00:00"
   }
  ],
  "erreurs": []
