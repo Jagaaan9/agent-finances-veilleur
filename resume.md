@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41625.48 EUR, jour -0.62 %, mois -41.89 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41483.92 EUR, jour -0.96 %, mois -42.02 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -287,8 +287,8 @@ POSITIONS ET INDICES :
 - Sanofi SA (LSIN:0O59, secteur Health Technology) jour -1.25 %, mois 21.84 %, prix 99.77 EUR, capi 100479098743.44797, PER 30.0, volume x0.31 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3543629028809, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3543629028809, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3543629028809, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3469859869559.101, PER 14.7, volume x0.72 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3466855056500.636, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345321162727.6904, PER 14.9, volume x0.94 la normale
@@ -311,6 +311,17 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Weekly market review: Nvidia crisis derails global stock rally - Aju Press
+- [Rachats et fusions] Core & Main to Acquire Harrington Process Solutions in $2B Deal - Industrial Distribution
+- [Rachats et fusions] Greenhouse gas program update, "out of date" DOE advice: CT politics news - CT Mirror
+- [Rachats et fusions] Mega brokerages expand in 2026, Compass, Real and AGNT - HousingWire
+- [Rachats et fusions] Oil Sands Investor Rallies Shareholders Against Strathcona Deal - Bloomberg.com
+- [Rachats et fusions] Orlando company shuts down days before holidays, leaving workers waiting on back pay - WFTV
+- [Rachats et fusions] Harte Hanks Agrees to $4.60 Cash Buyout by Stran - Briefs Finance
+- [Rachats et fusions] Peace, Lumivance to Merge in $315M SPAC Deal - Briefs Finance
+- [Résultats d'entreprises] Snowflake (SNOW) Deepens Its AI Cloud Reach - Simply Wall St
+- [Petites valeurs en croissance] Does Record Revenue Growth Change The Bull Case For EMCOR Group Stock (EME)? - Simply Wall St
+- [Pays émergents] 5 world market themes for the week ahead - The Economic Times
 - [Intelligence artificielle] Nvidia Should Not Be Too Big to Fail - WSJ
 - [Défense, énergie, matières premières] Draganfly Inc. (DPRO.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Bourse de Paris et Europe] KERING Cours Action KER, Cotation Bourse Euronext Paris - Boursorama
@@ -450,14 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] After Huang’s Hill grilling, Trump touts AI at Phoenix chip plant - Roll Call
 - [Intelligence artificielle] Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances - MarketWatch
 - [Résultats d'entreprises] Veeva Systems stock falls despite earnings beat and upbeat guidance By Investing.com - Investing.com Nigeria
-- [Anthropic (FR)] Les IA d'Anthropic et OpenAI mal protégées face au piratage - Boursorama
-- [Banques centrales et taux] La semaine à venir à Wall Street-Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l - Boursorama
-- [Banques centrales et taux] US economy loses 6,000 jobs in November ahead of Fed rate decision - TradingView
-- [Intelligence artificielle] 3 Ways to Invest in AI Chips Without Buying Nvidia Stock - Yahoo Finance
-- [Intelligence artificielle] Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week - Idaho State Journal
-- [Résultats d'entreprises] F5 (NASDAQ:FFIV) Issues FY 2027 Earnings Guidance - MarketBeat
-- [Crypto] Bitcoin Price Tests $50K as Analysts Say Markets Are Misreading Quantum Threats - Bitcoin News
-- [Anthropic] Is Anthropic Stock a Buy at $121? - Yahoo Finance
-- [Intelligence artificielle] 3 Ways to Invest in AI Chips Without Buying Nvidia Stock - The Globe and Mail
-- [Intelligence artificielle] Why Broadcom Is Morgan Stanley’s New Top AI Chip Stock - Barchart.com
-- [Petites valeurs en croissance] MiniMed Group (MMED) Stock Looks Below Fair Value Following Its 3% Slip - Simply Wall St
