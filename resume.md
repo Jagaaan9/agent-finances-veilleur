@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40278.59 EUR, jour -3.84 %, mois -43.77 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40421.75 EUR, jour -3.5 %, mois -43.57 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Seattle Post-Intelligencer
+- [Anthropic (FR)] Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX - TradingView
+- [Bourse de Paris et Europe] Bourse : Wall Street décroche, le monde rebondit - Le Revenu
+- [Banques centrales et taux] Bitcoin : La hausse des taux se confirme - TradingView
+- [Intelligence artificielle] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK
+- [Défense, énergie, matières premières] Tesco Share Price Climbs 1.77% to 551p in Heavy Trading - JournalArta
 - [Anthropic (FR)] Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate » - TVA Nouvelles
 - [Anthropic (FR)] S&P 500 - Les actions en vue vendredi: Microsoft, Nvidia, Oracle, Coreweave, Nebius, Docusign - ABC Bourse
 - [Marchés mondiaux] CoreWeave (CRWV) Faces Wall Street Reality Check - Yahoo Finance
@@ -453,9 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] La Bourse de Paris termine en légère baisse - Yahoo Actualités
 - [Bourse de Paris et Europe] Les Européens prêts à renforcer les sanctions contre la "flotte fantôme" russe - Bourse Direct
 - [Intelligence artificielle] Banks question Asian AI data center loans as U.S. chip rules stall deals for Zankore, PaleBlueDot - Yahoo Finance
-- [Intelligence artificielle] Richard Socher says AI chip startups can't win: NVIDIA will also be 100x faster in 3-4 years - BigGo Finance
-- [Résultats d'entreprises] What Northrop Grumman Stock Earnings Beat Means For Shareholders - Simply Wall St
-- [Défense, énergie, matières premières] 3 US Dividend Stocks For Steady Income When Markets Turn Defensive - Simply Wall St
-- [Défense, énergie, matières premières] Rocket Lab (RKLB): Q1 $200M Revenue +63%, $2.2B Backlog, $663M Defense Wins, Stock Tests $83 Breakout - TradingKey
-- [Anthropic] Prediction: A $10,000 Investment Split Evenly Between SpaceX and Anthropic Stocks Will Be Worth This Much by Year-End 2029 - The Motley Fool
-- [Anthropic (FR)] Anthropic affirme qu’elle-même et OpenAI a
+- [Intelligence artificielle] Richard Socher says AI chip startups can't win: NVIDIA will

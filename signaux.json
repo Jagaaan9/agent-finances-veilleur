@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T21:20:39.247054+00:00",
+ "mis_a_jour": "2026-12-05T21:30:35.073749+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40278.59,
+   "prix": 40421.75,
    "devise": "EUR",
-   "jour_pct": -3.84,
-   "mois_pct": -43.77,
-   "volume": 1773.25875147,
-   "volume_relatif": 4.41,
+   "jour_pct": -3.5,
+   "mois_pct": -43.57,
+   "volume": 1776.5968688,
+   "volume_relatif": 4.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Seattle Post-Intelligencer",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVlRmNWhoSEtXRVFiTmtjTlRFOFV5SW5XZHNGYXRFN0JvUjdiQ2pEZmhKbDVaTlVTbDBYaGkyRWFORjN6QmdZSEk4dWRRQVpaajg5eThfT1lBaENxdk9TQjhLNjdxdUVJOW50RnlFMy1FWVdjSld1U3FUMlN4dWVkMTV1SFBnaHZpc0g5ZXN1MA?oc=5",
+   "date": "Sat, 05 Dec 2026 21:28:26 GMT",
+   "vu_le": "2026-12-05T21:30:35.073749+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVnd3dVZFZnBsUVJEbXJTMlBUdkRwWG1BUUpfbjMwU3NQR0pWX3dsU0tDZk92N0NEM29WdzN6RFdQSEV2cm1RdFNLNEFZV1d5eWtUdmxETElnQ05BRnVuVlgwSFBWNHE2YW5Sek5MTU05T3hiemdHcWdZbmlwRUJWT0hvaVdMRFJmZTNKNjc3WWVUSUQzSFdJQ2l5Z1labGp4azd0T0FWaFVaaHNmck9DcHR5UHF3ZXdiVDBNdXl0T2laSXBfcWRsajU3QW9oMGlhSHRSTndBdXpOWHhQMWIxcGRlX2ZFZ3REc2NwT1dndFRTQQ?oc=5",
+   "date": "Fri, 04 Dec 2026 21:57:12 GMT",
+   "vu_le": "2026-12-05T21:30:35.073749+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse : Wall Street décroche, le monde rebondit - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnlVRElTbzlXRVdKRlVJMkd1blZHR1pWRUpjQzVMdXRJVldidDRscHVaeFU1Rnh2STVZNzBwQTFJbElMekR5R1RYUXZjamJySmI3TXpmMEZvdDk2LVBrU2RNRk5QcDR6WHFKOFpEVjNRTWtzYnpEeENyUTNXbGxtWmthUjFMdkx0WlpYbVlR?oc=5",
+   "date": "Sat, 05 Dec 2026 06:09:00 GMT",
+   "vu_le": "2026-12-05T21:30:35.073749+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Bitcoin : La hausse des taux se confirme - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02cjlUczJ3ZWVNVU50blBsNm9sTzJVa0xvdGdSa1diODkwSFpZWEZBdi1tNDFFMGdEcG16SG1wYld5S2lEX0lPN2lVUkMxanA3MEc2S0M4Q0xrR2ZtOWY1ckVoZkZFRTNmMTZEa1JB?oc=5",
+   "date": "Sat, 05 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-05T21:30:35.073749+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
+   "date": "Sat, 05 Dec 2026 13:48:59 GMT",
+   "vu_le": "2026-12-05T21:30:35.073749+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Tesco Share Price Climbs 1.77% to 551p in Heavy Trading - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0Mxd05JSmVOOG4tQ0czMDJTT1pNTHJwdVJDdUVyVy1wemJrbjN5RnFVWjR1QlRLZExRcDlyMXpacmRxMDhmSTZzenNpQWFBSExBc2FyQWNDOFotQ3pacGNLZkdCQ1FqVDVkYUMtVG5XaWtyQUFNR1Z4ZWJOWFVQZ054V21ZUEwzQ1RBcU9HZC1aUGhQTEh4N0h3R0s1OWhQcVBiTDAzZlBDbXdwM3NNXzQtc1E?oc=5",
+   "date": "Sat, 05 Dec 2026 01:01:06 GMT",
+   "vu_le": "2026-12-05T21:30:35.073749+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate » - TVA Nouvelles",
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOHNRV001ak1kTnhyMkJEUnJPU2VLMHl5eDUyWFR3bDI3eDdEQ2lBVVUzVE1KdUplcFBHWTJkc0t1VGlmbl9ldEVxYUpXT3NzTHlhVnVqMkNUbTlydWlKbFA2SUpCazVJcG5VNUlNbXczY1h2WXBjdHhId0g0eWdublB0LWFMQm5Uek93NlJwcW1BaDdZZU5RNFlXZURiWnVkQmxBS1Z2YlRFTVdKNG5JYlh0bmJPT3QzMmd2OUt4RHBlTFpoM0wtZFhhdk1WRXhjRTZsRm9WdDZjOVhTeWNpQw?oc=5",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclAwZlFkRHpBdnExUUlBWWlFRG1rdk00SUZMaU9pR2czcDRVb2I2aFVVaXR3QnhJQkV5bm1PQXhUZmczLWhtc0FjZFEzOE55a3VmbThmcXlLTUxnLU1JZ2x1T0FfNGpnVGZLTmNOdTFFcGlGR21zaUVWak52c1dvRg?oc=5",
    "date": "Fri, 04 Dec 2026 15:30:12 GMT",
    "vu_le": "2026-12-05T11:00:38.255652+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Market Bottom Analysis After 15% Drop - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOC1GZThfSkkwWFZ0SlVSbGQwSEloSGJNdGg3eENXaWhvMUItYXJJVGh6WFhBTElCbjdDa1VNZUNaejBOb1ZYbkNwRE9HVF9mLUM5Ymd2MXZPXzB4bnFTRF9UbW5xbWNDZ0tzZ2xRWUVUOUI0eGhyQnV3cG9tZTN0cUdmY1B4bFVhVUh2SElsUy16N29lTWFEeVRfb1A2dw?oc=5",
-   "date": "Sat, 05 Dec 2026 10:41:15 GMT",
-   "vu_le": "2026-12-05T11:00:38.255652+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Sell-off Today – How Low Can Bitcoin Price Go? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFpmb1NacnVzUjdHT1dLckJWSktPUE9UV1dTaU5EZDIwR1NrOXpQc0Zfc0RsQzA3Uk5DTlJQUWlVUEVsN0FWUDF6Y1NRdXI3aWNWOElPN0FpWnFod2pRVjBXT28wenVJNkNtMFhZQS1ITzNfWFB3a3EzbmVZRG1EbXhibjFOdWJURG05ZV83X2NSeXBOenVRZTZfb1NJS1dVWGxIcTdKUzF4UDJSRWpn?oc=5",
-   "date": "Sat, 05 Dec 2026 07:24:00 GMT",
-   "vu_le": "2026-12-05T11:00:38.255652+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les modèles IA d’Anthropic et d’OpenAI exposés à des risques de cyberattaques étatiques, d’après des évaluations de sécurité - Le Figaro",
-   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcDg1VkE4TlRRb0FMeFhEcG4tX0luQl8yZmZKWmprMEJGOUpxRzEzV3dXdmgxY2J0MHUyWmgwUlBtbXJUaGx0REp4aGhSeE9GcGx6Y3hEOXd4YW1NUkdCa29pcm0zWEZsRDEwc0p3cGpTc0VFOWMzOVBLUmVnM0xCY2RjR1JibEdhR1lnem9tUkNqT1NtT3hxbFRyeVAxYVFUUTlaam5yZlpwQlp3eU85bEtjbzhWcV9hN2FFZnVINFlBYTdIaTl2RG1TWlNRWUtfeTRhamp0eVVORUtVTVhrTktEOWU2Sk4zV2VyOHljNXZDNE5CUjd1Nkx0bzVrZzR5UE5ITA?oc=5",
-   "date": "Fri, 04 Dec 2026 21:32:26 GMT",
-   "vu_le": "2026-12-05T10:50:35.825339+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Holmarcom, AtlantaSanad Launch Mandatory Takeover Bid for Remaining BMCI Shares - Barlaman Today",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWTk3dFNOaVFRRXdENVBJOEdKdVctdkxzSzdNendrM0UwSGdIc2JqQlp5TmFKb3JmaVpwdTdTUnJNQUdLUGp1UUo4SmRDaFZWdjdUb3FOb0RFM05icF8wdnBsbjNJY1FBd2YyaXd6SFpxdFNYNjdRdzJkWnZzMENMczM3TlhoUEVkcmhOeFVReDdtbUlhTDhvcDRjb1ZpTndTeUZRcm8walJtY2lXdTNkY0FwODV0Rkx2Y3o1bXlR?oc=5",
-   "date": "Sat, 05 Dec 2026 10:00:23 GMT",
-   "vu_le": "2026-12-05T10:50:35.825339+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Earnings Beat Change The Bull Case For CVS Health Stock (CVS) - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdTNmOHd2LU9UaEZnTHZJVlcwRXI5T3VuOTRYLVQ2SW45RFlTSGR4dGRJLUZ1ZGVlTFhycTFzcGtvOUt5UDdNbUVWVjJnN0U4ai04cmJGd1ViZWR4cjFZd1U4X3Q4bmdtOWEzd1VWV1JTSnF1QTBuZ0FHb2Y4bWh0OU9jdkxWQQ?oc=5",
-   "date": "Sat, 05 Dec 2026 09:13:15 GMT",
-   "vu_le": "2026-12-05T10:40:35.677083+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin crashes below $42,000 as quantum stocks' big week runs into an OpenAI rumor - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaWZaN3Y4ZTlnZ09jUFdRdGNja1JRMWliSFplQ2FxQmZsVHpFTi04ZE54RlE3SzQwSzBGTUtsR1VSNUVLQW5qYThXUlpzMnR4akFPVGY5ZGlBXzlkYjcxLUdRZXJDMjN0UnJwbktfYmYtNlE5VVNMYUZZUU41UDhJYWc3RkFuQVRQeW12aHRnLUo0Y1FmZEQwTVNRMHpjYlI0cnAxcVhHMm1FMTBEZnRhWDY2c2dhbmRRZEo3enNiWFpxbzhpQ2p2SDhGM3Rkb0FXYkNYbnBDaw?oc=5",
-   "date": "Sat, 05 Dec 2026 01:46:00 GMT",
-   "vu_le": "2026-12-05T10:40:35.677083+00:00"
   }
  ],
  "erreurs": []
