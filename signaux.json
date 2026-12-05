@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T11:30:35.825513+00:00",
+ "mis_a_jour": "2026-12-05T11:40:35.884931+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40642.53,
+   "prix": 40612,
    "devise": "EUR",
-   "jour_pct": -2.97,
-   "mois_pct": -43.27,
-   "volume": 966.20646961,
-   "volume_relatif": 2.4,
+   "jour_pct": -3.04,
+   "mois_pct": -43.31,
+   "volume": 972.09473017,
+   "volume_relatif": 2.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "Scatec awarded 180 MW battery storage capacity in Brazil through federal auction - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcmd6NkdPdGFuU0R1OFhKeHFfN2lNQTg5b19wVHFIeDFadjRjcUFIQW9YQzdhTllabV9LQS1oOVc0RkNPSU8xRzg3MW9fNFgzOVNUVkNvYlpjSjFRck9DUWQ3STFBZTlRS1ZUZHlsRkRuSHVRcld3RmhJS2N4YWxncjZiN1o5VW94QUtnaHdHdHNnNmN4QWlEMGtYWDg0YnprdzNObmxxRnN2R3JRZTVhWVVPQWR2YXNsenp5NmxiRDd2Z0NDU1ExcWpMRnRKQWhrQnVpODlyVjJjUktGcHZV?oc=5",
+   "date": "Fri, 04 Dec 2026 22:07:00 GMT",
+   "vu_le": "2026-12-05T11:40:35.884931+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "FTSE 100 hits all-time high as defensive stocks cushion AI-led global tech rout - شبكة تواصل الإخبارية",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ncm5zODFXcTVxVDZYY09qLWNPMEowSGVmZElZNHl5RWxzMnhlRkgtc3R6aEIxX29vS3MzTUVOcUNyWU01SGZGa1NrazZRZXA2TjBz?oc=5",
+   "date": "Fri, 04 Dec 2026 11:57:57 GMT",
+   "vu_le": "2026-12-05T11:40:35.884931+00:00"
+  },
+  {
    "sujet": "Introductions en bourse",
    "titre": "Exclusive: South Africa’s PIC among four bidders who asked for more than the whole Dangote IPO - The Africa Report",
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmZCVGgyc0gwSHBQeV8xeUZoTmJrc0gtMEswM0VkckNZdXI5ZC1xZVZyZ29heTM1UmRWdlZsMWFLYS1oRWc4QkE2aTdGSmRKYVpzWmNrNWRvTGJqWERQUlIwRWFPZ3VHVUVPZHJISHAyYkpWczJGWHBOcDYyNERUZXRyM1Fod3JlOFBFTzMtc3psOEp5b2duTExwMXUzT1JxajRUT3pFbGk3alA2aTYwQ3JWc2NTMk1mV2J1WThMOHlYM0VtWXhaQk0wN2Y?oc=5",
@@ -6453,20 +6467,6 @@
    "titre": "India stocks, rupee, swaps, call at close - marketscreener.com",
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbTJoOWFZdUFidXphNDZZcUpxM21CZGdzYUotY2U2WGdrNUZSZ0VaR2lTeWVkU212ZHkwazNZYkkzd3hFajNKYWt3MWxIZEVfOUZlN1BmV3ZnSjBUakpfZW01dk5PZldCbFZqVG1BcXF6dHNfVkZQQlp4SXkwTzlWQzUxWHB4WVp4bnBkZnBCT1hjWHdqLXc?oc=5",
    "date": "Fri, 04 Dec 2026 11:50:14 GMT",
-   "vu_le": "2026-12-04T18:00:36.753601+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets - Virginia Business",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGhUdzhXWE1CUmtQcXJtSWlWMHd4VEplYVRsOHZnQXAyNWJlMHltVGhGOHROcXhXMW9POEhNdmxWOHR0MnFSc3ZVdlREYmVNb2tvMmFnZm9qZC0yZ1k4YXVLaFpIT0ZoM18waVBoX2ZjZERNZzZoT1Vod3pzeHlBODdiVWVrRDNpNmQyR01B?oc=5",
-   "date": "Fri, 04 Dec 2026 17:37:30 GMT",
-   "vu_le": "2026-12-04T18:00:36.753601+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings - Sun Herald",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqWXNEUW9kUTdnMk05bkozSkh4Z01GcjVqY3kwWW9SbjRSOUh3ZmJnOHhuM3BNNFJqQ3FCVElGTEhwUmllTWNxNE1pWlMwVEM5LUhQTm1tNEZzZDJnMjU2c2dzVjRuRGZlMjBZTXp3?oc=5",
-   "date": "Fri, 04 Dec 2026 16:43:10 GMT",
    "vu_le": "2026-12-04T18:00:36.753601+00:00"
   }
  ],

@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40642.53 EUR, jour -2.97 %, mois -43.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40612 EUR, jour -3.04 %, mois -43.31 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] Scatec awarded 180 MW battery storage capacity in Brazil through federal auction - TradingView
+- [Défense, énergie, matières premières] FTSE 100 hits all-time high as defensive stocks cushion AI-led global tech rout - شبكة تواصل الإخبارية
 - [Introductions en bourse] Exclusive: South Africa’s PIC among four bidders who asked for more than the whole Dangote IPO - The Africa Report
 - [Petites valeurs en croissance] FedEx (FDX) Stock May Be 31% Undervalued On Fleet Renewal News - Simply Wall St
 - [Petites valeurs en croissance] Figure Technology Solutions (FIGR) Stock Looks Stretched After Its 40% Slump - Simply Wall St
@@ -459,5 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Bitcoin drops below $50,000 as US dollar index falls, ending recent gains - China Labour Bulletin
 - [Intelligence artificielle] Apple Stocks Move Higher While AI Chip Names Slide on OpenAI Report - Yahoo Finance
 - [Crypto] XRP price at Dec 5, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 5, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Banques centrales et taux] La Fed relèvera-t-elle ses taux d'intérêt si le marché du travail se détériore de manière « inquiétante » ? - Vietnam.vn
