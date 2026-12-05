@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40489.43 EUR, jour -3.34 %, mois -43.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40539.84 EUR, jour -3.22 %, mois -43.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,19 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Dayton Daily News
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Idaho State Journal
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Killeen Daily Herald
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Temple Daily Telegram
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Eagle-Tribune
+- [Anthropic] Failure to control AI will result in ‘human extinction’ in a few years, major Anthropic investor warns - GB News
+- [Anthropic] NC Investment Authority's Anthropic Stake Nears $950M - Wisevoter
+- [Anthropic (FR)] OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Zonebourse Suisse
+- [Marchés mondiaux] Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India
+- [Marchés mondiaux] OpenAI Revenue Miss Sparks Global AI Stock Selloff: Report - TradingView
+- [Marchés mondiaux] Grain Prices End the Week Lower as Cotton and Hogs Rally - AgroLatam
+- [Intelligence artificielle] SpaceX Signs a GPU Lease for Up to $51.3 Billion in AI Chips - Yahoo Finance
+- [Crypto] Bitcoin bear market hits 425 days, the longest on record - TradingView
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Audacy
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - chronicleonline.com
 - [Anthropic] Anthropic investor warns AI could threaten humanity with extinction - Free Press Kashmir
@@ -446,17 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - Yahoo Finance
 - [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
 - [Anthropic (FR)] Face aux entreprises méfiantes, le cloud d'Amazon promet des agents d'IA sûrs - Zonebourse
-- [Marchés mondiaux] A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI's Revenue Send It Down 5%. Here's What's Left of His $493,000 Gain - 24/7 Wall St.
-- [Rachats et fusions] tZERO to Go Public in $350M SPAC Deal With FG Imperii - CoinMarketCap
-- [Résultats d'entreprises] Netflix Q2 EPS Beat But Engagement Concerns Linger: Ackman Stake, Ads $3B Target, $80 Support - TradingKey
-- [Crypto] Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat - CoinDesk
-- [Crypto] How Low Can Bitcoin Go? Historical Trends Point to $40,000s - Benzinga
-- [Anthropic] Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Anthropic] Here's What Anthropic Stock Is Really Worth, According to the "Dean of Valuation" (Hint: It's Overvalued) - The Globe and Mail
-- [Anthropic] NCIA Anthropic investment nets pension fund $700M - The North State Journal
-- [Marchés mondiaux] Fed interest rate outlook set to test US stocks' fragile rebound - Charlotte Observer
-- [Bourse de Paris et Europe] La Bourse de Paris termine en légère baisse - Bourse Direct
-- [Bourse de Paris et Europe] David Amiel appelle à une "coalition" du centre-gauche à la droite républicaine - Bourse Direct
-- [Bourse de Paris et Europe] La Suisse à nouveau épinglée pour inaction climatique - Bourse Direct
-- [Banques centrales et taux] Crédit immobilier : Avec des taux à plus de 4 %, les banques réclament aussi davantage d’apport - MySweetImmo
-- [Pays émergents] 6 Midcap Stocks Leading Indi
+- [Marchés mondiaux] 

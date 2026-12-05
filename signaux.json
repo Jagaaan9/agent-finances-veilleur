@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T21:40:35.253157+00:00",
+ "mis_a_jour": "2026-12-05T21:50:36.061455+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40489.43,
+   "prix": 40539.84,
    "devise": "EUR",
-   "jour_pct": -3.34,
-   "mois_pct": -43.48,
-   "volume": 1782.48695007,
-   "volume_relatif": 4.43,
+   "jour_pct": -3.22,
+   "mois_pct": -43.41,
+   "volume": 1789.11017275,
+   "volume_relatif": 4.45,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,97 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Dayton Daily News",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVFVmaWZtZjJ1d0txWXBsd2I4YjRhbmd0OHNTemI0RWhobGN1TG1OaVg3dU1wc0Vpa1ZuQ2xSOTM5VzRsam9nS2VmdnlpeEltQnU2N21QRFlscnMzOUNaNWZCdGhobXllME1qRGd4Q1FYb0NzZ01tc2o5RFVzSlF1UnFqZzhmTm1XamEtMWM2ekhmUld3OUpVbzNsUVdLQ2djYzRhWmxGTmNpR0xaRS1iaDNaUnctTnQwOWlmN09YSVhhaUs1RFRDZk5KOU8xTFhEU0lqTHJOM2xyTFRXcURkSGhPbWY4SG16N2ZQcGNnTkhmR1pEeEhhaHp3cmI4blRSV1MzVlh3?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Idaho State Journal",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOR2NDVE5nZjhWS0c4aVNITEdQRDdnS2lFSG5SYXNJQTJONG5EWXhBQW5raFBlRDRMQWVNbElBNzV0ajlsNXJJb25hc2ZFYnVXam54aVZzM0N2eHduNjhEblFUaGlmYWpWdF9IS285OWRiRTdkN3VHVExZcjluMFd0ZENzeEM3MlYwaGoyRzkxd0NKRkxSZXc2anZRZ0xfZExFMUxLTkZybGYzdHVsV3JmUXp4a1VQYlNKZGZTSVV6MWxQSUFSTC10NWxOMFRVOHh3azRwVktfZUd5dV9Pc0V4ZTNfbzJBb2xLM2xScnFZc1ZKSDFoRU9DNnNfX1JZR1F2VEdNRVVqejk?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Killeen Daily Herald",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWk96UV9HNUVYY095NXZVOWpSMkF2SG43bEtEeGNwNTJPcXpnMzlabTA5U1FwbkM2RWZmbFRUNmdOeDhjamt4cHUxVERYM215VkVpaGNGQXNYeGdhZmpfbXZNNm8tYkNkVTgyNTVHZDM3RjlkUURLQ0hiZklyQUFFakRDa0RCc3l3enRXREsxUWJvWnRSTXRNcG9EU0hwYm1BQlhRSVZuR2ZXUWU3OU9kUDNrZzRGVmxtblpGMDFtV1hNZk5HVk10UTFmNUNrM0FTanRyTUprWXpKSnQ5NTJlMi1MeVNBbVM4WTlOSG9zRXNPWU1B?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Temple Daily Telegram",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFBkOEpuZk9pRlJ0bklSLTJaQko3Z0tEUFI5eUd5cHdXbW1GWmdSRHNyZ2RfczRWTUNVZVJCa0tFdGZwX21PN2lJTm4tMzV1QjdzUDNjajEzcGxwRTRUc2E4QVpFRDlNQmpBNS1MWVFjVFZsaktVS1UyMW9JMW9XMjVIRXZ2ME5TWGpMMWRObUJVbGVOQ2c?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Eagle-Tribune",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQT1cwVHd5YVJNNnlxcTBQQ21tWVdkNGQyUTNlZHZJbXliWktudGZlTHFUSDNuSU56a2pVZUZhbHFvdHRBTUhWOXVVNExVc1JxZWtSczQwX243YnVOQlFmSlgtWUNCYlp6Y1pUcXRxYmQzcnRWaXdGekdlZlpGLWFTcjk2THp5bnRXbjRBZGI1TGQ4S0hRWXdDSlZQT01WNk5yMkxuT0xpaEVvZ092cC1sdDF5blg5RlVqS2VrM0taWGNIUDBtcl94SjFxMFA5OUFzcVpiblY3Ry04WlJ4amoweWwwZllmSHdfWGE5NzI4bU9qY3hkQ2VrdG1n?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Failure to control AI will result in ‘human extinction’ in a few years, major Anthropic investor warns - GB News",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UVXg4YWZlc3lIOWRtN2hFU19Na3ROT1I3NHRWS3VLUmNCT1hialUzMnhmY2pJSkZINTItSUN0RkllUUEtVjFPVzdaRXZvOEtXcDc5WTNDS0ZnaDllS0tISE1yd190Y1IwSEhnQkgybi1nUEI0?oc=5",
+   "date": "Sat, 05 Dec 2026 18:50:56 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "NC Investment Authority's Anthropic Stake Nears $950M - Wisevoter",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOU5IQmIxQmZQa0pUSk5TNmxsLUozeEo2NWNBTTBrWml3Zk5scC0zVW12Qy0tY2FteXNvai1ReWZUUzNTUUlWZC1hcFdrSEliblJTbjR0TV9MMHh2bl9fbzdDODFyaGQ4czdJQzRLdS1VNF9kUkV4d3ZfMlluQ0lKelk4V1JVOHFiOERGbGRWeWk1M3M?oc=5",
+   "date": "Sat, 05 Dec 2026 13:40:00 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX3h2TE9EdGFkRlpIQ2d2ZUdYVTkxUTJfd192MGlhbDFBbXVxZ01GZEpiRWFXTmlxYVVoOFJVMTlvQzZkam8wVXlRRDhtazNESFhnZGdfUnRaMHpRS0NxQ0t2Um03cUZtWVptcHBBa3NaQ2lxMWppcnU4b3ZIcUdZSE1LUnZGZlB3anNIcFpfVTlVRnBpaGNYTnptbU82VnNHU1ZCa3BXbExsQzFZR1BmejVTdVNqbDd0N1lydG90TUpFY3NHNlVwUFQ0R0pGelBXd3VyVXdpZkd0SVVBMlFGSEdBN1NfNEU?oc=5",
+   "date": "Sat, 05 Dec 2026 19:01:15 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOG8xVTVENlF3eEZYdFBpdnhBWnhkYWVmTFJGNEtMY1ItZlJzcmZrbFEwcWJoVTB1SzhEWHBnVUMwUFh0TE42ZDBGREt4WDd0VmttNWRlRDBJUmo3OHNFM3NBdFBWSXZSNndVeGRCcFh3WHlwSnl3cF9KWUVuRVpqX2FzaS1xcDU5bVZSaTVza0JvLUdHUUFnUUx0SjJrUW5kTFJzRDk5ZHd0OVNZZVJpaVJKSGdPMHA1Z205S2EyUlpWOXdPMl9aVEI3cUdCY2R6eGo5RjU0REQtMm1NdzhnemcyclRsUWxpZVgxSDlIWl8tWnI3SElKVGNWOWNiT3c20gGGAkFVX3lxTE1YSE5DNGhJMVhLVnZuNEdEOXJocm8wcVVCMHZYaWx2UHFxQkVXLWE3TWNjSmo0dm5oOGFmWFJQQzNOV1gzTHpKcWJCVFlKaDVaakZmcWdnR1FMd1hnaXlWb3lyZGVHVlM2OGg3cHd4cnZuZFRhLVJvRGYwcDVUUHNBTW5XcGpMcDJmN3NwNlp5bGlVWmtJb3luQTN2ZVFmTzlOMXBGTU15bXkzVTV4V19pVFc1QzZUZlIwV3dqWkpyRnlhTDVtN3lFNzRrVjlUd01Iekw2YVQ0bHRtbHl1c3Y4M0g3S2o4dEFfX0R5ak5WMndqMDNDTkRmY19QZDQ3V2pZbmJMeWc?oc=5",
+   "date": "Sat, 05 Dec 2026 14:18:00 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "OpenAI Revenue Miss Sparks Global AI Stock Selloff: Report - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0FQNzg5V2NCQ3RMWTV1UFNnNEtVcmJFZGRZRlIxZEVNSVJ5NWlOY0RkaXA2VnZqWV9QSVBBT2h3Qnp4dm1ZUkptRS1BWWpfZ2txYWE3UzF5cFIxRHN2THlBNWNENVk0Ukx0YWY4dDdEWXlCR0gtX0VkWnFxN1pxanRRUkFzRDlnb0hyZzZnd2VlUlJZa3lZcFVjQ05leHp4OGYyZnNGNW9teEFCTUtmTy1jaVo?oc=5",
+   "date": "Sat, 05 Dec 2026 08:31:21 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Grain Prices End the Week Lower as Cotton and Hogs Rally - AgroLatam",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ09FYkdQTVNQUVVrVFNyTEdjNklzc25VNXhtNlhqVWxQM2hEaW5MTV9WNXFNeGVOSEpBQ2xBSVFmUWpJd3docmdpQmJpLVI1aFpiV2pUME82Rng0WXdKRlYta1lKLWZqZ0NPc3lSRnBNWUtCMUtFZEY0MmczTndzd2gzaUN5aE5FS2hlSGEwNy1ZdVU4MW00?oc=5",
+   "date": "Fri, 04 Dec 2026 23:11:54 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SpaceX Signs a GPU Lease for Up to $51.3 Billion in AI Chips - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOHJYOWQxN05BT00yUUtub2RHTEtJS25fX0IyQzZzUHVHcHZ3TEtXV3Y2MVBjMUxoRkREdmNZX1hSNW1ZdXRiM3hRalV2TllRak1fbDZJQUR2MDZHVlVNQ2pnc0d4UWkycm1UX3hzWWxHTjJ6X203bXVTWklCQmRFS21HQjZITlpWOVZkRnQ5ZUhpSXM?oc=5",
+   "date": "Sat, 05 Dec 2026 15:28:27 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin bear market hits 425 days, the longest on record - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkt5WXBWUmp6c24zTVp5TGtyNVNCUEN3VkJqRFRfSHdPSEdXZzU0bzNDYW4tcHhzQjRySWRUeXA5RGp0N3RsQWFBdjRtZ0tOa1RIOHVVdWI3VHhvcTNOV0FBN2k1MDZfc3Z4X0ZETEdCdktObnJTUlREakNkS19mNDE3UUR2ZkJsbWpCXzZnd0tUX21ZaGZCUE1NQlRXUGszaHc5VGR2Yy1JR19WRkh0Z0hSY2p4MHR4WkVCTQ?oc=5",
+   "date": "Sat, 05 Dec 2026 21:31:31 GMT",
+   "vu_le": "2026-12-05T21:50:36.061455+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Audacy",
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRlpEd0otanJaTS1wR0ZXeE5Wanp4amFiVUU1N2Q2WXUtbFZJcEo4T0QtUWp6cXltMXdOMHJSMVYzcFRGeFV5c0dCOF9NMUZkeXFxMnExbWFCNDZrZWpjUnJjU0ZmN3JOZGhPZU1Fa0NHdVdqZmxiMlNpNzZ2cV9KV2xrdVc2ZU1rQnBLSDFBLU9kOEdNRE1kXzN1dC1jWUZJN3lqN3FWeGtDbnVXWlo4VlkzSDZmQXdjMzhsUEk2ejlXd2lCNUpIaFdHR3phVXVaRThr?oc=5",
    "date": "Sat, 05 Dec 2026 21:25:00 GMT",
@@ -6377,97 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeVhxR3AwdnZ1d01jRzlIRW1fNkhYdEkxdGY2cGF0Yzl6UF9tazlHZEtsd1AxSXAyU1Q0aExkS0luOU9iOV9QOS1xb1NmbUhPa1NuSmhlYzAwX3diSWh6bWx5R0JzR2RmMkFUUWVFZXdLdl8yVEJob2V5ODczb01Qc2Y1dUpPSmZnVzN3VkdyVE14ZjFZOGtJYg?oc=5",
    "date": "Sat, 05 Dec 2026 11:20:00 GMT",
    "vu_le": "2026-12-05T12:00:35.149078+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OVVM4T2NUcXA1MDZwV2hCX1kzd3c2dGZUVlBBNDZfdGdVZXY2NnFNOXRTYXpEWXBZTm13dldsSFhkeksxelFEN1lnQlJabl9x?oc=5",
-   "date": "Sat, 05 Dec 2026 04:01:02 GMT",
-   "vu_le": "2026-12-05T11:50:35.000335+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZU5uaUhjMk1BUEU2R21SZlNmWVV0QV9MZ0hYZWNaR0VaOGNrWkxpMmNXYWtTYlB2OVlMSTMzZUk1UTV6QkpERFRrVnphQ3Bk?oc=5",
-   "date": "Sat, 05 Dec 2026 10:02:30 GMT",
-   "vu_le": "2026-12-05T11:50:35.000335+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed s'apprête à relever ses taux d'intérêt malgré des pertes d'emplois inattendues aux États-Unis - Business AM",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcXgtbFRMb3dCYlBOdko3VW0yU21GbDFLLXR2TWN1N1JabTdOaUctQ1BKQVM3WjJZN0tTV0RSNWFmcjdxSXFUbDBabllKN3ZVS3NLWkI0VUFLdTU1R29zUEdGTy1JN2NHSnlIUWU0SWJSYjVuVUlsa2pPbGxlRzR1bHZ3Xy1sMlllejJRNjMyb2t1N0tYMGNZdXBzdUlxQkNkeFhrNldyZ0c5VlVjdm9tdG9TbkVZaC0yOHMwQmNQVVA?oc=5",
-   "date": "Sat, 05 Dec 2026 11:43:00 GMT",
-   "vu_le": "2026-12-05T11:50:35.000335+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Intesa Sanpaolo–MPS: the Government does not exercise its ‘Golden Power’ - Il Sole 24 ORE",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRlNoVzZuMTVWOVNnSGJDaXJTdi1GTEl1THdkZEdscklvMkNNTHRzR3QtRjZMNVNEU3ZNWldibVVibVNPSHRIaTh4dzFFZE1GNEpSbFMtSUN0TTNlcGlJU2xPeHRhZkFEbUJiM0ZxSXpJa0tXbmU0VjhzdjVJdHAyZHNCM284a1hGc2ZYcE1kQVNQZVpMdjVEOXU4Nm55dURSWngzUk9BNA?oc=5",
-   "date": "Fri, 04 Dec 2026 19:15:17 GMT",
-   "vu_le": "2026-12-05T11:50:35.000335+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "PagerDuty (NYSE:PD) Shares Gap Up on Better-Than-Expected Earnings - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVkpaMWZMeXNIMkJ6aWU3YTVIVXR1RVBCVmtVUjhraVFWTlVManBuWTBmVHExZGhKUXExTkNRdlZRUl9NRUVJdEZlLUU5Tkc5MndHelZMZ09fSHJuQS1mX0JadV9UQ1dPbi1aSm42NDR5QW8yMFNiWkdYajgwMUp0aG94a0V5S2dRVWRaSm5WREx0MmZzMDd4LWRXclZobWdSQkZxWjJBQTJtdExGVGxBQkIwR3N3TkozSi1oOTRfdF9GZw?oc=5",
-   "date": "Fri, 04 Dec 2026 15:27:23 GMT",
-   "vu_le": "2026-12-05T11:50:35.000335+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "If History Is Any Guide, This Cryptocurrency Will Skyrocket in Price in 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWjZ4Qm01Z3pLTV9UOEtXUDM4cklMSE1WZHpFcmc3d0ZJeFlVc0tybDUxRFpoaGlQSmxNZkFnYTMwVGdmU1RIdFdDaExVdTZZMGhHLTZsc2MySS1KYnQzXzJSSTdIUDZ3clUycTZZbnZGRGg0T3ltalZaTEpad0VhaVNERm9BblcxdWdXZlZmZVRsMDZveHI1a3piLTF0MTdQUTFvR2prWFVlMFl5MkE?oc=5",
-   "date": "Sat, 05 Dec 2026 11:20:02 GMT",
-   "vu_le": "2026-12-05T11:50:35.000335+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Scatec awarded 180 MW battery storage capacity in Brazil through federal auction - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcmd6NkdPdGFuU0R1OFhKeHFfN2lNQTg5b19wVHFIeDFadjRjcUFIQW9YQzdhTllabV9LQS1oOVc0RkNPSU8xRzg3MW9fNFgzOVNUVkNvYlpjSjFRck9DUWQ3STFBZTlRS1ZUZHlsRkRuSHVRcld3RmhJS2N4YWxncjZiN1o5VW94QUtnaHdHdHNnNmN4QWlEMGtYWDg0YnprdzNObmxxRnN2R3JRZTVhWVVPQWR2YXNsenp5NmxiRDd2Z0NDU1ExcWpMRnRKQWhrQnVpODlyVjJjUktGcHZV?oc=5",
-   "date": "Fri, 04 Dec 2026 22:07:00 GMT",
-   "vu_le": "2026-12-05T11:40:35.884931+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "FTSE 100 hits all-time high as defensive stocks cushion AI-led global tech rout - شبكة تواصل الإخبارية",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ncm5zODFXcTVxVDZYY09qLWNPMEowSGVmZElZNHl5RWxzMnhlRkgtc3R6aEIxX29vS3MzTUVOcUNyWU01SGZGa1NrazZRZXA2TjBz?oc=5",
-   "date": "Fri, 04 Dec 2026 11:57:57 GMT",
-   "vu_le": "2026-12-05T11:40:35.884931+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Exclusive: South Africa’s PIC among four bidders who asked for more than the whole Dangote IPO - The Africa Report",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRmZCVGgyc0gwSHBQeV8xeUZoTmJrc0gtMEswM0VkckNZdXI5ZC1xZVZyZ29heTM1UmRWdlZsMWFLYS1oRWc4QkE2aTdGSmRKYVpzWmNrNWRvTGJqWERQUlIwRWFPZ3VHVUVPZHJISHAyYkpWczJGWHBOcDYyNERUZXRyM1Fod3JlOFBFTzMtc3psOEp5b2duTExwMXUzT1JxajRUT3pFbGk3alA2aTYwQ3JWc2NTMk1mV2J1WThMOHlYM0VtWXhaQk0wN2Y?oc=5",
-   "date": "Fri, 04 Dec 2026 12:03:35 GMT",
-   "vu_le": "2026-12-05T11:30:35.825513+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "FedEx (FDX) Stock May Be 31% Undervalued On Fleet Renewal News - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRk16blJsRmJfSjBmY2FJSnVmRjdtWXZTZGl4VW81LWZXaUdnZjNsOHR5bDdJMkdCbjc5S09fNDNwV3JjUEhlalkwcG94eWtzVHowRHJBUnBHakVIaHJjX2t6QnNkejMtclVScVFLNERpZWNpb2hpQVBiZzJDdEo0SmxpOU4tSTV2emc3MWRHUGo4MEpvS1I2ZldjdFA5ZFZLMUZEUlVSSVR3YmFqN0lKUDl1dklEQ08wQVl4Q3Nhc09VSWE0?oc=5",
-   "date": "Sat, 05 Dec 2026 11:11:16 GMT",
-   "vu_le": "2026-12-05T11:30:35.825513+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Figure Technology Solutions (FIGR) Stock Looks Stretched After Its 40% Slump - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObE5zZkZKeGE4djFKRTJwWXpubnlWM0E3X3duQlFjSmNWV2hNd2xTWkR3Q2dHZXNhMi1qRTc1Z0JoTGJPdFRKY1p6MTlxRWpoRzRkVWNZdE9lVi1jazFlbENxWTBJbzJvRm42YmtjUmZBZW1RbDBIdTIwSnpQdmZfclh4a1ZEWTVkRHVxNDdrMFB6LVRfNXM2TmlyM0lRVUs1ZUp1Ylk2UVZZaENWU0NPTnVmVmNhUGFPWmItYWluTTkxendsSlZ4V1hrb2JEd0ZQTjRSZ3Z4YUFibmFhSVJBdVg0ZlMtdXloTnpWU1NjcWN6UdIB9wFBVV95cUxNNU1Edm95dU5RWWp2T2w4bGx0UUxqT19IWm43dkxvWWUzYXZyNGhFNGVLMHMzWUVGaG5PNzM0NzdqM1lIVGwyQzRjSDFjRlhLLVVWWmFTMVJEUDhIcTBkZmlpYjJXZURqbC1FaGkzemZ1NlhtS1hQbm44QUJJR0pTMjNKM2Q2c1g0bkEteDBwVlc3U1NhdmlWaTh1Y3cta3VQcGRGSGFNTHJDQmphQXRDQ2I0eDdEYVhsNzVScFg2V1ZZOS1SaS1mMnlYQVNqWThULXJPaHhmNGJoVG5YWHdaY29xM0YwblU0emlQZDRZdkZhTmlVdjRB?oc=5",
-   "date": "Sat, 05 Dec 2026 11:13:35 GMT",
-   "vu_le": "2026-12-05T11:30:35.825513+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Equinox Gold (TSX:EQX) Posts Record Q3 Results, Is It A Bargain Or Fully Priced? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPalk3c1BHRzkyckxYU0pYNGw3WHNESDZRSXA5V0lxSTVKOGNCdmF3bGFmU2l5ck9qb0VRQ2RaU21ybVpKeUN0MnZuQ01WQ25kMVBMcDA3SExvRTk3N3NrNkYxVWMtX3luZXM1b1RxVVlQTldoMHpvdk5iUkI1LUx4ZWc1dmVGQ3ZsVXEwbUFnRUFXWGNOYmMtdWVvVTFpWk9ZeUtQT3pnMnNqajZwNWhRcHZQcE11NGxfMmFDM2o3c0kwTktNejFqRVFNaUpoMEXSAdQBQVVfeXFMUFBlZGVwYkxoSGYyTXJ0ZDNpUkVGQVFTNDBFRWEzUmJRQS1zTlVRdjg5TkNnaE9oM2N1eGdkR1N4NVRtRmh1eGtKZTdQYkFMTlBVcGxBSDVVcFZNTlA5Y1gwX3VJUEhKYjFYT1oxX2pRb1RJNlg0Q3RSazNDbGRUV18xYWZ5NUQ1OFBjZnN3a3JOWlByalBWZ1Jram5tdVIyV1g2S2dZY3ZvcENVMk1vOXZqUXpMNU9GajA2NVMxUnlKZ1pSb2x5aGJ4Ylp1WVZJYkJZaXg?oc=5",
-   "date": "Sat, 05 Dec 2026 11:11:26 GMT",
-   "vu_le": "2026-12-05T11:30:35.825513+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Aegon Ltd. (AEG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfVnA1MVhQX3BKVUFWSGdnV3ZOLVVhMU13RFRGQnZzMWx3U25fMjRLb2ZiejhJZ2pFek01MHpNYWlrVjdXdWNLcUFydUM1NkNp?oc=5",
-   "date": "Fri, 04 Dec 2026 13:33:19 GMT",
-   "vu_le": "2026-12-05T11:30:35.825513+00:00"
   }
  ],
  "erreurs": []
