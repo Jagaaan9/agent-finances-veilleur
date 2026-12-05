@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T13:00:38.582969+00:00",
+ "mis_a_jour": "2026-12-05T13:10:36.959581+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 38318.45,
+   "prix": 38094.2,
    "devise": "EUR",
-   "jour_pct": -8.52,
-   "mois_pct": -46.51,
-   "volume": 1195.19924623,
-   "volume_relatif": 2.97,
+   "jour_pct": -9.05,
+   "mois_pct": -46.82,
+   "volume": 1240.87198409,
+   "volume_relatif": 3.09,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Dario Amodei Is Moving Up Billionaires List With Anthropic Stock Surge, Here’s His Rank - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2ZiOXd2bURBc1hqZ1VYVnlLQXFBTXBtbWtkV3FzUkg4QXNxV0NZLXAtRkgtVEVPaFR3S3JYZlFDTHdzOElTZjlGRy1CNGVKRE1yRG1PaU4wOGVJZndTOEFNNHE0UUFEdTZxbXhKMGJGQXM1d0NTYjBGXzZ1M2pEc1Rxd1hlSkEtaUJnZnROU0Z0X0lkV1I3cTVDaUJCQU5OR0J6Q0c2YTZfMHVlbUo2MEladEJfc0VpcVNpNzVPaHdFN0pfaXdjTnY2Q296alY1ajFQc0FrS2VraFVGY3c?oc=5",
+   "date": "Fri, 04 Dec 2026 20:06:21 GMT",
+   "vu_le": "2026-12-05T13:10:36.959581+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "BlackRock Advantage Emerging Markets Fund Q3 2026 Commentary (BLSIX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMU5hSFhBWi1acHJHVmJYZXhSdnRXbkRmbkxfMUtMNEZQNGp5VTlvQzY2MGQ2dkw2TjB1UUMxcmNGRnNoWFJxU1IyT2VmTGEweVpaSlpNWThqUnlDeHBZMGxWTF8xOU43UVdoWC04amRjV2dsX1lyT2JGSGdFMDlKLWxBUVVLNmo3akd1S3ZsX3JHSUJ0X0tWNzFqdWkyZ01VSHI5dHNQbHNGTlR2Q083ek9LZklnUHVLaWp6ZA?oc=5",
+   "date": "Sat, 05 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-05T13:10:36.959581+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Trump Keeps Pushing a $1.5 Trillion Defense Budget. Here Are the Defense Stocks to Watch - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc0MwNmhpVDhPRzNXY0VvQ3NZbDlvSHo1TGZaWDFTT1ZDUjcyRS1fbU5RWVZDU1Y4alk2VUlkZ3d5MXh3NURLTWNQNHVnSnh5Z0dGeXdyVkF4MWc0U2w3cWd1ZmZkUFdZRGI3Nzh3TWw2R1U2YzIxZFQ3TjFpQnBFT3hlSDRVd2dMSHVIbGJfOGw0Zw?oc=5",
+   "date": "Sat, 05 Dec 2026 12:42:57 GMT",
+   "vu_le": "2026-12-05T13:10:36.959581+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade - Bitcoin Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EQXZ2NUNKLXloSU5oWk1STzVRVHRNZk9oaUZIVGJxSWdQTm5Edkhnbm5nMmN5cGc2ZUFmeHZJbkhpNlE4aC15TzZHYVZRSExKMndTMm5vUVNqUi1XLUsyVHhtQ3h3cXVIS3JNYmpCb043R2QzcXNF?oc=5",
+   "date": "Sat, 05 Dec 2026 11:29:17 GMT",
+   "vu_le": "2026-12-05T13:10:36.959581+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ2JLTTZUZGZqS25BcllVa3FPYjhRT3k2SjlPVW8zb2YzelR6cmF6dVI1T18wSHdTQS1BV0I4MktOVmlkYVJhQlJINzFIX05zOVpGQnVLX0Q5eWJZQ3FKeXJ3eFVaLVJ6N2ZKeEJ4NEc0U3FxVzUxZzdVbHBBVXViX0NhWUVRXzhPbkd5MHZzTjB0czRTUENjb1lR?oc=5",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZFEtSUl4LVdONXZTZWtwNUdLd1ZBUVdRVW8wTjVpNWJYVmxId3lqM2t5MWZYQ1A1ckUwRGduZDlhdGpJaWhXa3dVdUhZdGNQdFViOGVIZUdycDFnOXRTellDek5OekVSOGFxR3pXR1EtNnpjdGN2VzVFaFpZbjNUQ1BlbWkzQmtrallxb2Q5UnpfdTV2b0xaR0p3?oc=5",
    "date": "Fri, 04 Dec 2026 18:24:58 GMT",
    "vu_le": "2026-12-04T18:50:35.405707+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Kroger raises 2026 EPS outlook as identical sales grow just 0.1% in third quarter - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUzdEY3M4OFhuZk5fTmxwOWstTVRhd0tXaEFfTWpWS1NPYm52bmhEbF9PeDJaY1JuR0N4QVI0UmRmYkJ3aEQ1UkY0bDBNZGFOX1JHNVpjZFlQNVMwYUE4dzNqVFpWLTEtZlRMenFaOVZvMFVnYUk5TnZTYjljTlFSZDZ5ajViYU8tWnlqR3gxYXhPLVA1WjN6UUJ5eEE5Rml2aXo3eE1ocXBpUTBYTzlwX3VTbzhjREU?oc=5",
-   "date": "Thu, 03 Dec 2026 23:55:58 GMT",
-   "vu_le": "2026-12-04T18:50:35.405707+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Earnings Beat Might Change The Case For Investing In DocuSign (DOCU) - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVFQwcHVnMzVWYUlIOWEzaC1PRFJUNkRyRjk4VE9fOEdISHVvTnBHUXdNOXc3NDFGU2MtMXFGNDlsZ3J4clNEU1ZWbmNVZmg4RlA2SFNacDktdDZuNnF5aWYwYjNuU0FvaFVLQ1pKWW03ZGJOaXNwekJuMzF6WUFyTEJPbl90LWs1MlBVU1lkTVJDd1JLVkdld2V1aTY?oc=5",
-   "date": "Fri, 04 Dec 2026 16:23:35 GMT",
-   "vu_le": "2026-12-04T18:50:35.405707+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Rupiah Nears 18,200 as Oil and U.S. Rate Bets Rise - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04cnpWRnQ1WU1LUW5waEtCSkI4YlVsMm9kZmxKdWJDVmVoMWJXYnctWGwtZ1l6N3BnN0F1dGtXMFlJV1BybVctZ2tESk0zS3B5dWVRYUJ3REN0M21rV3lDc2YzRGFFQ1U5aWhkSGRObjRQY014ZW1rM0NpcExMN0k?oc=5",
-   "date": "Fri, 04 Dec 2026 18:39:16 GMT",
-   "vu_le": "2026-12-04T18:50:35.405707+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Is Anthropic Stock a Buy at $121? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTRwNHl2T2g4ZjJIb1loREprSDc3MlpBWG05UjhIWmxuNGxqdFZHbXRmczJOZnhRamE1Q1VJX3A1T3lyUmR3dVUwcWt3OHB6QTFQR2pLZjl1NjA0eWtZWUx3U1o3bTlqaXRISUZJUUJpbWk5cWx1c1BtclRhSGJEaEVaRQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:31:01 GMT",
-   "vu_le": "2026-12-04T18:40:35.920498+00:00"
   }
  ],
  "erreurs": []
