@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T15:50:36.449458+00:00",
+ "mis_a_jour": "2026-12-05T16:00:36.207712+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39275.18,
+   "prix": 39123.87,
    "devise": "EUR",
-   "jour_pct": -6.24,
-   "mois_pct": -45.17,
-   "volume": 1494.6554857,
-   "volume_relatif": 3.72,
+   "jour_pct": -6.6,
+   "mois_pct": -45.39,
+   "volume": 1499.61626684,
+   "volume_relatif": 3.73,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,76 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Virginia Business",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRzhkT2NnUi1wN25GT1ZUcFo3SnRQbWFvNGRDaTZTZExSaFNIUDljRVFScE03Q2wzbjBhTjIzb3FDTEJWQWhRNWhoVks4YTdYNEdXdWloUVEydVBMZnY0TktuUU1VU3d3T1dZeFFXY3paUDVpSERxXzlXZkppSWxtOC1BWXdUbE0?oc=5",
+   "date": "Fri, 04 Dec 2026 22:35:41 GMT",
+   "vu_le": "2026-12-05T16:00:36.207712+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Après la BCE, Christine Lagarde prend les rênes du Forum économique mondial - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZFdFSG9XMlFSUmM1UmNCTEZ4S2tfWDA3LU9na3ZOWEFBbEo3RXg1Z3NWMTNRSHBLOTJxVkVIdFpTWDdMZHBJZHVkTDRTcnBrNFB2R3htOUo1WWhUMm4wb0UwbTJEeE1US01Bb3c4cGNjb1ZhbHZNYzFHTjFDODBjU1JfUkVHWFZ2dWpXbVZVTlphMXlnck1Iag?oc=5",
+   "date": "Fri, 04 Dec 2026 19:20:14 GMT",
+   "vu_le": "2026-12-05T16:00:36.207712+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "TITRES DU TRÉSOR-Les rendements des bons du Trésor américain reculent alors que les valeurs technologiques s'e - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPY1FLdDg5OUdVMEo4a1hobTRiTE1NQTBjQ1ZXaFRNdUd4S3Z3VWQwalpNN1FEdzNvRUFZeHFLMHIzTWIxVldzaEYxVXB5MXdLLThLbEZXUEZaTlVrd084ajYzWG40QUxscVNQSHZpRlotb3JiSWVYeVloTkgtZDNSNkR1LVAyTUZUdENMQjRrNUNWaE5vY0VMTjNlYWZiRnoya0pGN21DVy1QZ1JjcVBvdlNUSXphY3paVFk2cDlmRTV4X0VJUFRuVkFFMl9ldXBPelN5MVpURDVZOFY5OXR2dTUxZTFUemRRV0FuTzdQcUFuRkNwWkN6M1htMW93dHdGSUJuTzZoUUFYV1JWaW1yV19reG9yLVhrZ0gtZDJyLUVxSzN3NTl3Rm81UVJWd1BWbnhkTFFxRlh1TWtSRmRJbmc0QVcwcWYxN1hSeGlESWh0N0lQZXQzNUxybC1UR0VQd1k3YjB4MXhIbHZZdkw0aUNkWVAxbEVKNWpQYi1B0gH-AkFVX3lxTE9jUUt0ODk5R1UwSjhrWGhtNGJMTU1BMGNDVldoVE11R3hLdndVZDBqWk03UUR3M29FQVl4cUswcjNNYjFWV3NoRjFVcHkxd0stOEtsRldQRlpOVWt3TzhqNjNYbjRBTGxxU1BIdmlGWi1vcmJJZVh5WWhOSC1kM1I2RHUtUDJNRlR0Q0xCNGs1Q1ZoTm9jRUxOM2VhZmJGejJrSkY3bUNXLVBnUmNxUG92U1RJemFjelpUWTZwOWZFNXhfRUlQVG5WQUUyX2V1cE96U3kxWlRENVk4Vjk5dHZ1NTFlMVR6ZFFXQW5PN1BxQW5GQ3BaQ3ozWG0xb3d0d0ZJQm5PNmhRQVhXUlZpbXJXX2t4b3ItWGtnSC1kMnItRXFLM3c1OXdGbzVRUlZ3UFZueGRMUXFGWHVNa1JGZEluZzRBVzBxZjE3WFJ4aURJaHQ3SVBldDM1THJsLVRHRVB3WTdiMHgxeEhsdll2TDRpQ2RZUDFsRUo1alBiLUE?oc=5",
+   "date": "Fri, 04 Dec 2026 21:02:15 GMT",
+   "vu_le": "2026-12-05T16:00:36.207712+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Says - Newsweek",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnVmbjM0bHZibjk0MmRiS1UyUVluNFk0Y1BOVVlmWXktaWR0bW14UUQyZzdHNkNXRGJhVHVZRTRuSXZ4UE90aVR0ZnlBYkRUZno3Wk1mQ1MtSE1tUkxLdmZDRFdKMzBqYUVDM1JFOGkzVXpMeEQyRXhXMXF2aDhTenp0S18xS1ZTc1Z2ZlVPZFRtOXlfVml4dDVBY2JlRzA?oc=5",
+   "date": "Sat, 05 Dec 2026 14:17:00 GMT",
+   "vu_le": "2026-12-05T16:00:36.207712+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "UiPath Stock Has The Bull Case Changed After Soft Revenue Guidance - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZW9UME45V0Z0Rm5Fc2JScGROV0FEc1RzTlE1WkNDa2FILWE5VXllNF96N3hPY1hkSjNudlQ0VkQ5M1FHMEc0UzJMdkFreWsteGVQVGwyLURhaWJNMWx4NmZMRzBiVzZKbzd4Nkk4M0pIT3dLS3pLMFNLbUVZcG1uYktFR29xMlg3N3dUanM1d1dUbmNpMmdtbTZuYW9VREZHb2o3THlhU1czWnNvV1RDcnd0WHRfdjhLM29IaG5DSFBjeEJ2NFHSAcYBQVVfeXFMT2VvVDBOOVdGdEZuRXNiUnBkTldBRHNUc05RNVpDQ2thSC1hOVV5ZTRfejd4T2NYZEozbnZUNFZEOTNRRzBHNFMyTHZBa3lrLXhlUFRsMi1EYWliTTFseDZmTEcwYlc2Sm83eDZJODNKSE93S0t6SzBTS21FWXBtbmJLRUdvcTJYNzd3VGpzNXdXVG5jaTJnbW02bmFvVURGR29qN0x5YVNXM1pzb1dUQ3J3dFh0X3Y4SzNvSGhuQ0hQY3hCdjRR?oc=5",
+   "date": "Fri, 04 Dec 2026 18:10:23 GMT",
+   "vu_le": "2026-12-05T16:00:36.207712+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Allegro MicroSystems (ALGM) Stock Could Be Cheap On Its 14% Three Year Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRFR4ajZpblE2dDdLRXhQZmhVQ29MR2FSc1JTd05rZDZfV0xQaFlzQkpCLU4xdzl0b2pQNGdLYUwzVmlwR0pUaGtoNVdRM0t1b09QbFJ0cVFRZTVtMzY5UV9UUEI3YVEwMWtpb190bG96YXA4dkNVZFFEZXpIVlVVSVBwOEVjZzFlUEVpUlREM1FGRUJ3dHhtN0RNRTdOUll3RWVQbHBsa2I1WDQzMlVRX251UzhZTHg2M0ZzRkszN0lnUDlZTTRrNFR6Q1ltcTBURndIR2VpS3NaWHF4V3fSAeMBQVVfeXFMTTdBM0RCZUh6R21leUY4SkVzb2dST1IzcE4zZjkzazJ5R3BnUkJKbHNKOUZyZFJRdml2bzFMSFg2ajVEMzFNSGdsRUZ1SGczS3FqaW50Q0l5YVdnSmd5YlVQcUVIY2IzM3EyQk9kejFJWmlRS3RVNHBQTXJxbzJiNk10Q1U4bFBGT3hwRDRaaXdyZDdILTdkVkt0RkZ5d09FdVNfaVZKVGI5c1pJNUdDQWllSHFhdU13UzVQUnBiMDVsbnlNR0tkdkN1cE9xd1VnR0hvSGhZUzFjc1ZJcmE5RUhUdTA?oc=5",
+   "date": "Sat, 05 Dec 2026 15:11:01 GMT",
+   "vu_le": "2026-12-05T16:00:36.207712+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "US stock futures slip as Qatar mediates US-Iran talks - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMGJEaVBrNlRSTGRuR01OcU1ZT0tucHBoUjFZUS1wSTBjY1pXSS1iNHhYZFk0VzlDOEFGOXNuTG54LS1nVVdDZlFhUkg5OExVQWRRN1dBM1ZkbklqUmtuUU56RWJKQU8zTnVNTm43eDBLT1AycVd5V3JXNFlmZkdpaVBZWERJTXNrc0Q2aXVUUnh0bXZValpOM0V3WlVWb1ds?oc=5",
+   "date": "Sat, 05 Dec 2026 08:58:18 GMT",
+   "vu_le": "2026-12-05T16:00:36.207712+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Strategy’s Bitcoin Mark-to-Market Loss Nears $28.8 Billion - bloomingbit",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03WHdldkpCcWZ4MUxOMFdFV3cyamNPQ3JnVldYYzV1WUZ5ZzYzTDNXbTdqOE81V2xJZVVBODRlb3ZqNkhfMGhTRWhNa3pwUzc4SUtLTg?oc=5",
+   "date": "Sat, 05 Dec 2026 13:32:37 GMT",
+   "vu_le": "2026-12-05T16:00:36.207712+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "CryptoQuant analyst warns quantum fear may deter Bitcoin buyers - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hbUVZMVI5NHdRandVcVZUN1paczVhOGRqNllYLTFDQ2xLWEQ2eVE5dVltNTg0TmY1cWVNVGVLOEpXcXk0dW43TlA3YS1scnF1bW5mNGtHanI0RXE2WE9uMmUwTHlzSUlkYkhDUWRncFl5c3lTT0ZxQWRGSDI?oc=5",
+   "date": "Sat, 05 Dec 2026 15:14:33 GMT",
+   "vu_le": "2026-12-05T16:00:36.207712+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin sheds over $50 billion in market value after false Satoshi wallet alarm - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qaWNJa3FCeWk3Q0RHci1nemtsVXU4Q29jVy1HWXptZ25sQTRsWVR3OGx4dGdPbUFVd3Bzc1ZMZUUtUmN5bmhscG5uX3Y2Zmw1NldzeGNHaUhDa0M1SFptbmFXR08xUXpHMW5NZlVpTEVwemVXMEdING16dDU2dw?oc=5",
+   "date": "Sat, 05 Dec 2026 14:59:12 GMT",
+   "vu_le": "2026-12-05T16:00:36.207712+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "SEB Cours Action SK, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
@@ -6398,76 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
    "date": "Fri, 04 Dec 2026 21:19:22 GMT",
    "vu_le": "2026-12-04T22:10:34.908150+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Europe's Santa Claus rally gets a head start on Wall Street - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYnpjZGc3MmRwc3BwSGt5NWFzOWNzMFN0T01YMmFQd185d2EwWGNWX1pJdGJSdDVBTVFCSFFVdE41NU1aelVIczhpUlc3ZzJiYjhOZVZuNkhuNk0xbnJMQXpNTkF1UVYyMWxWWEdZMEJYYkV5U0tIQjlaeE5vSzRQeWhyVzZURXpiY2FBRGZtRTh1ZFBjcWNqTnBKT3d6dUwxVzBjLW1HdnZTQUR6ektFSnln?oc=5",
-   "date": "Fri, 04 Dec 2026 22:06:19 GMT",
-   "vu_le": "2026-12-04T22:10:34.908150+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l'épreuve la fragile reprise des actions américaines - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTODU0ejU5U2ZkQ2RMc1Nnd1hwdGFqWks1X1AwUGVfYTVqRWkzdzB4Q1JuaXVmUVBEUGpuYXJmWmloQlhUOVBxb2xuTFFMbGlLd3o5RDZQdFVYVWktbG1Ba3BGU0lNT2xBdm1BTFE5dm5GdmdjbnZZ?oc=5",
-   "date": "Fri, 04 Dec 2026 21:14:19 GMT",
-   "vu_le": "2026-12-04T22:10:34.908150+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin faces a race against time to prepare for quantum threat - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclZYQ3Z4RW5Ybno1ZE40TVNRRGgyZDBXNTY4MV9WYXNIM0FwbW9IbmJydU55U2VqejZHSnVLeG1CUDVCZ29RaEhjSWk5NWNidmtxOUVQbXdFT1pCdWhZMm9VMXpxQlY0Y1E4ZFJFeVNyWHFLZHVtSkxVX28wN1h5TzBrTUpHaDdOZjJ4ajdiUk1EMHpESjZKVkxsdmszaktjMXc?oc=5",
-   "date": "Fri, 04 Dec 2026 18:42:58 GMT",
-   "vu_le": "2026-12-04T22:10:34.908150+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 4, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdDBKWTRrX25RREM1X3NERlhmaW5tMlVrZXRXb0dDZ09tNDBMaTJpd180cEF0TkpoS2VFeDNiSE5RT2V0NFZVOVAxRl9pQWtFV2RQcjZtczFuX0pfMmdjNFdqOG1SeVM5YktVS3JXNUsxUUNaYzJ2WjdZRlczM2x5aklSNjN3M29ra1ZlemlwZXg3SFo4U0NuTHktSjkyUW9lVWNPQTNOX21WUDd5?oc=5",
-   "date": "Fri, 04 Dec 2026 22:05:40 GMT",
-   "vu_le": "2026-12-04T22:10:34.908150+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nasdaq falls 2.19% as Nvidia filing concerns weigh on Wall Street - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRDJpRFA2eG91TjhaRWJlYnA1M2dHUW1INGZTMUdsVTBON1V1VDNDZ2xSZXd2TXRZV2pDSXM5eWtCMnJlREg2aGVCVGtGcXF2X1c4eFB1RDkyQ1hPUUV6VmZKSXlENWVFM1VCNW5wOFpEaE4tam9RV01wZ1pLYnhKd2FvU1hEZl9TRzZzQU9aM3JTb0pHOXJINkRhbEZiSUYxQ0x0UmlB?oc=5",
-   "date": "Fri, 04 Dec 2026 17:00:23 GMT",
-   "vu_le": "2026-12-04T22:00:35.544179+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Yellow.ai and Bluerock file merger paperwork for proposed Nasdaq listing - Superpower Daily",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdHU4UTVFYjlvSFlOS0pHZjRVOFR4SHhtZ3h5WXQtdEdUei12eHNqZHVSUG1oUW5sNXlXczdNMU9sRjBPeS1VVl9JQW5DYXNsMVFvN1pfUlJzSnRWM3R1OWlOZnpKU3l6cHVVSVlOQ3JkekVXT0FRY0owcHU1MUN1THBWSEo3T1owX0ZaYmFuSXBqWHJoNGNFOW1rcU9meGVwWkYxempyc25zZw?oc=5",
-   "date": "Fri, 04 Dec 2026 21:55:13 GMT",
-   "vu_le": "2026-12-04T22:00:35.544179+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Science Applications International Corporation Q3 CY2026 deep dive: Portfolio shift and margin expansion take center stage - StockStory",
-   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNN2xuSktEVVRfVWkzREpnUGdZcU5qOExWMFIySFJpWGd6OGFyZGlNazZQTnZnMFd6OHdEOUF0U0ZSRTZyWW03azBPNDkzQlJyR2Y0TzlqZ3VxLXFPVXdMbjJxQTFfWGtueVJGcmlkckx6cmlVZWdCMXVQYlF0djVDSGJVRkhtRzA2ODdkQ21UZ3FSZi1BOEdraGN6TXdDRzNDSGdLN1h2bzZtdjdUbzdoNEVEZVRiVkktR0luNTR0TWMwQ0xGLU8tbDRpMWUzbUNJZW1ZaUMwYURLVGluNFIzYnRKUWJjMUhTNUw0cVJFbk51NVcxRDR6OGM4a0VEczFIb1VIUkRWXzRlcWRMZlgxaS1tdw?oc=5",
-   "date": "Fri, 04 Dec 2026 10:09:34 GMT",
-   "vu_le": "2026-12-04T22:00:35.544179+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Edwards Lifesciences (NYSE:EW) Releases FY 2027 Earnings Guidance - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcDFma0VVVHpYMWllMlZJaTZibmd4cGVRQ0xYNWJjbWpER2RYYTFlWUI3Z3hZV0tGTXU1bVlKZlpNM2RCa3daQXhpamZwelM2MDJBWkFjWjZVNGQyOXVuVHBrZmxNQm5UQjhXWkdNU3VfVDRla1QxR0MtVlctakpLZENQWGM4cWhHLWY0ci00ejNIYjEtYmoyX1NxNFFxN1NUNm80SkFDYzhvcHl3c3pyYkFETEdaWElKVERRTkloa2U0OFE3?oc=5",
-   "date": "Fri, 04 Dec 2026 12:46:29 GMT",
-   "vu_le": "2026-12-04T22:00:35.544179+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "HEG Advanced Materials share price surges 25% in a week: What is fueling the small-cap stock rally? Buy or avoid? - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSXA0V2ZFUFlHT2hPTjdJWkhXZk02MldyS0N4QURkRXZfb2ZrQWlOUzg2LTk4dEZzcjdXckpSNng5VjZBY2Z6NW9JM1RaWWFZZVgwdGsyNFUxT1BzNHBSQk9EWGtGTU9nWFRpRDlnVWhpNWZ3WXlsdEdjdm1oT2FsQWl3VGRoQkdzc0Y2dlVoaEEwTlpkMTlNUFVHTGdTOFg4djFyeWlpeEdBMlgtMlRQNEcwci1ZM1d5ZWpIaFJZeTlKckdlcFQ0YkxndHpxVnhTdlNrWGlCSkl3czVHWUp1SFdUaW9YbWtvX3NJM2dTc2VqUEFvZ1drVTdmMHZvVjlJU1UzSlQ5bU93THfSAZACQVVfeXFMTWtwMEttdENiWGtMNWZZT1htdjBBTkpuX1hPX1NoZnNUeFJLZC1IQ0FBVV9jNEd6XzNIMkV3NWc3UVctalFMcm90dk1rRElVVXB4ek9uSVVSMEVKZ3hWWlB4Q3FCWVczbXlDSm84ZWhra3o4aUJEdlJmZ3NNUHhZaVl2NFBGcEgyZWMzbFhpT29uY3lKczNJZHk4aUJ0TDlPc2ZObmdCaTg5dmNtblZqWXdFQkc5Z2MyU1pfcFM4VTMyR0dIaEJGN0ZrWGNadXNwNF9YaDFrUmd5S3pQbHNlcm16MFZHckMzTVFBck80M1lOamIyclpyVk9selQyU0d3anBETEFqdm5jYTZUZ1o2SXU?oc=5",
-   "date": "Fri, 04 Dec 2026 07:00:06 GMT",
-   "vu_le": "2026-12-04T22:00:35.544179+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 11, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0I1dzFsQVVWMkNmUGNtNk1Bel81a1hpTDk3WEVRallWU2hPMWd3eU5NRUJKWjlIdmpHTlFGMy1FaEVIQWJzb1RKaVZMZk5hd2ZyaXRta1p3bnBTMkV3MndJZmFWQ0hBd2ZjbVB2WUFaVnVhV3ozTUxZX3p4cEI3dmg5SnBkb0dzOWVaYVdkVDk4a0FtaDBjN1lpVF9MWkFDaGQzS2RmbVdMQ0hJVmc?oc=5",
-   "date": "Fri, 04 Dec 2026 21:05:24 GMT",
-   "vu_le": "2026-12-04T22:00:35.544179+00:00"
   }
  ],
  "erreurs": []

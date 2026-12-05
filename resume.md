@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39275.18 EUR, jour -6.24 %, mois -45.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39123.87 EUR, jour -6.6 %, mois -45.39 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,16 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street records sharp drop as Nvidia sparks fresh AI worries - Virginia Business
+- [Banques centrales et taux] Après la BCE, Christine Lagarde prend les rênes du Forum économique mondial - Yahoo Finance France
+- [Banques centrales et taux] TITRES DU TRÉSOR-Les rendements des bons du Trésor américain reculent alors que les valeurs technologiques s'e - Boursorama
+- [Intelligence artificielle] Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Says - Newsweek
+- [Résultats d'entreprises] UiPath Stock Has The Bull Case Changed After Soft Revenue Guidance - Simply Wall St
+- [Petites valeurs en croissance] Allegro MicroSystems (ALGM) Stock Could Be Cheap On Its 14% Three Year Run - Simply Wall St
+- [Défense, énergie, matières premières] US stock futures slip as Qatar mediates US-Iran talks - scanx.trade
+- [Crypto] Strategy’s Bitcoin Mark-to-Market Loss Nears $28.8 Billion - bloomingbit
+- [Crypto] CryptoQuant analyst warns quantum fear may deter Bitcoin buyers - Crypto Briefing
+- [Crypto] Bitcoin sheds over $50 billion in market value after false Satoshi wallet alarm - Crypto Briefing
 - [Bourse de Paris et Europe] SEB Cours Action SK, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Marché crypto du 5 décembre 2026 : le bitcoin à 44 200 dollars après une vague de liquidations, avant la Fed - CryptoTicker.io
 - [Chine et Asie] Nvidia "core strategic partner" has links to Chinese military - شبكة تواصل الإخبارية
@@ -450,13 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance UK
 - [Bourse de Paris et Europe] CARREFOUR Cours Action CA, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] La Fed s'apprête à relever ses taux d'intérêt malgré des pertes d'emplois inattendues aux États-Unis - Business AM
-- [Rachats et fusions] Intesa Sanpaolo–MPS: the Government does not exercise its ‘Golden Power’ - Il Sole 24 ORE
-- [Résultats d'entreprises] PagerDuty (NYSE:PD) Shares Gap Up on Better-Than-Expected Earnings - MarketBeat
-- [Crypto] If History Is Any Guide, This Cryptocurrency Will Skyrocket in Price in 2027 - Yahoo Finance
-- [Pays émergents] Scatec awarded 180 MW battery storage capacity in Brazil through federal auction - TradingView
-- [Défense, énergie, matières premières] FTSE 100 hits all-time high as defensive stocks cushion AI-led global tech rout - شبكة تواصل الإخبارية
-- [Introductions en bourse] Exclusive: South Africa’s PIC among four bidders who asked for more than the whole Dangote IPO - The Africa Report
-- [Petites valeurs en croissance] FedEx (FDX) Stock May Be 31% Undervalued On Fleet Renewal News - Simply Wall St
-- [Petites valeurs en croissance] Figure Technology Solutions (FIGR) Stock Looks Stretched After Its 40% Slump - Simply Wall St
-- [Petites valeurs en croissance] Equinox Gold (TSX:EQX) Posts Record Q3 Results, Is It A Bargain Or Fully Priced? - Simply Wall St
-- [Pays émergents] Aegon Ltd. (AEG) Stock Price, News, 
+- [Rachats et fusions] In
