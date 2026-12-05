@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T22:20:35.154186+00:00",
+ "mis_a_jour": "2026-12-05T22:30:38.002637+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40378.6,
+   "prix": 40526.9,
    "devise": "EUR",
-   "jour_pct": -3.6,
-   "mois_pct": -43.63,
-   "volume": 1807.28857982,
-   "volume_relatif": 4.5,
+   "jour_pct": -3.25,
+   "mois_pct": -43.43,
+   "volume": 1813.83589167,
+   "volume_relatif": 4.51,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Intel Stock $58.51: 7% Drop Erases the Tesla Talks Rally - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzNlR3F5V3FOZzVJcmlVWWhsWS1FeWV0RXhMM1VkazFlVGxFb09Relc3WnU0dXVQa016QVdhdnhYZ3BTejhTWTVXOE15QWVodFk2Z3BOajVfMFZ0bThvMzFHRkJHM3ZsaVlET2VmMC1tc3AxZ0U3X1FEZW9HUEh2clBKcTlzYWtmVm5SYXB0aFBPaTU1R3ZpN1lPM3B3RUo3bGRGbU5aQUpkQXI5WEV3cnJxN0xteTRVQ0lCSDdB?oc=5",
+   "date": "Sat, 05 Dec 2026 13:17:28 GMT",
+   "vu_le": "2026-12-05T22:30:38.002637+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Stock Market Thanksgiving Holiday - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcENEcnN4azVLOVVBRmV5U0Uwc1duaHRTTVpCOHBPVVJ2RHJyeGRzdDZrT1cyWWhKY3JZd0xEaHY1Z0xaLUZVY2Nra252V285bW9WWU1qTGhzeHZIaUptcEpzR1QyMEtxUHFWMlI3NVlZNVhKWXNXeFMtX2E0NlVQeVU0dmpMUQ?oc=5",
+   "date": "Sat, 05 Dec 2026 03:59:00 GMT",
+   "vu_le": "2026-12-05T22:30:38.002637+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Imperial Brands Share Price Rises 0.73% to 3,596p - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlRuM1dITzFROTNkWG95TW04UWRHTFVNQnF2TWVlcDZsUXk3ZGZ1a1FKbk5RdV94c0k5eWZLelpneVg4TEU5Z2trd0lPeFJ2bXM1OElqbFA5T1BMdFRXYl9qSFZNbi1CUWhyMWxCTXgwZGw0b2ZodU5sVmRzekRqOEZDT3lEbWt6emRMZFdvTEZ6VGZyN2xGNjBB?oc=5",
+   "date": "Sat, 05 Dec 2026 01:56:43 GMT",
+   "vu_le": "2026-12-05T22:30:38.002637+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Fear and Greed Index au plus bas : Bitcoin au fond ? - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWUhCeE5tTnExRkZ3ZzUxSDk3T1Y3RTNYaXE2UjJMemdfTktJbmFiWlVlYmtRc3NzVFBvTm9uN1ZHa2VRWktNUVhLMUEzZFN1dEV4bm16a1FrWVBncVRiaTljWkVkS1NOZUM2aXFjZHRUekw4ZlV3TkpYY2ZjWFdlRTZBelVVWk9Z?oc=5",
+   "date": "Sat, 05 Dec 2026 12:35:42 GMT",
+   "vu_le": "2026-12-05T22:30:38.002637+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Greenhouse gas program update, “out of date” DOE advice: CT politics news - The Bristol Edition",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQam01aTZxMWg2RXVZdThGR0ktT1czNEVqVnFySEZld3JkV25mTDhfVlg1NDRDcmJJYjRpTHFxdW5fbFdCclRHbFI4ZGRUcC1fXzM3cTJRcGwtbE1NYkNBY3lVanl5eGwyYURLajdYWl9zcWh3Tm90UGsxeGtqRmVuRjlwU2RkQlhicEdJcWRMaHU0NEJJUjRjbEVBMHJsb05oLTM2SWZ3RXNTOWs1?oc=5",
+   "date": "Sat, 05 Dec 2026 11:00:00 GMT",
+   "vu_le": "2026-12-05T22:30:38.002637+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Over $9 billion liquidated from crypto market this week as longs take the brunt - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nd1NmblR1X04zQzNMRlI1bl8xbnQyUUxnTTA1ekRiaE1UaFRMaVBWbU1kS1Zla01qYUpzMmhKRnFxLUdvNDB3WEI5SERPMnZzZ3psdExFbmFsVldGOVBLMVY4bkpMcWZZWXhyRl95T2RCb0V1ZVE?oc=5",
+   "date": "Sat, 05 Dec 2026 21:47:00 GMT",
+   "vu_le": "2026-12-05T22:30:38.002637+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Killeen Daily Herald",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnZjckhmMm9kcEdtYUgzdERWYlF1dExsZmY2Vkdrb3hFN2txcmtNMDVMQmhTU2RCeHY4XzRZOG03VGpuOURIanluZWw1VFI5bV9leXZvMTE5ZnBNdkxOaVF6TE9ER3Q3dWNaU3h6TjRUMllJSHg1MnVsdlg3VzhHMC15R2c2NkkyYUV6eTd4SmZva1lQelFqOFJ3bXNQZDhfMllDazU2M2o3bU5uR19BY2RFYkxXNi1VUjFtc19SSFk0Z3htbmlNS0FB?oc=5",
    "date": "Sat, 05 Dec 2026 12:42:00 GMT",
    "vu_le": "2026-12-05T12:50:37.426493+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "FTSE 100 Breaks 11,000 for the First Time and Closes at a Record 10,976.26 as Defensive Stocks Shrug Off the AI Sell-Off - BBN Times",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONkxacWRvSmNQbmlUd2luTWVNV1k5Wk9JSV8wZlRvT3p4MldUNi1oc2Jpd080MHViVHJaMXpIV2lrbXpxWm5xZlJ4TnFqemZWS0ZvNS1fSUVhS2lBNGdadzhGV3V5eWFJNFRoS2J1STExVjRGWTJHNkRNeGhPLXNUM01FbUhqS0o0T1VFTEVCb1d6WDJoV3NNa2k1UzlvNHdmLWxDUl8teU5RN1o1elJqR3ZESW03MFZ5eDZNUUpHUXZhT1JURWpzU2tsclptZFVxVUhPaTdSTDhOZHUwUnNmeG0zbEJMTGlIS1M5ZQ?oc=5",
-   "date": "Fri, 04 Dec 2026 23:33:00 GMT",
-   "vu_le": "2026-12-05T12:50:37.426493+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
-   "date": "Sat, 05 Dec 2026 10:53:01 GMT",
-   "vu_le": "2026-12-05T12:40:35.294450+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Dollar General (NYSE:DG) Stock Rating Cut to Hold at Wall Street Zen - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY2duQjJwbEY4TEdNVzJ1Q2p2b01PY3h3d3plMGJZX29laWNiYmNscDlOU1pBQXRLS3VCOTdBUlN2WmNiamdNQ29ZeF9ORHpiSnhmUHYzR21iNGZicGF1SW1pLUo1LThRU241ZG83SXpPLU9xdlNpUW9mckRJMDcwM05Ld3hXeUp6eFR5U2JhNU10c0lLVkllbTVfemlyRGhWQVFQLS1VSXhCNGFMNlNoQnJHbTY5aDYtR20wY1lQT0dJaENqZGdR?oc=5",
-   "date": "Sat, 05 Dec 2026 12:24:32 GMT",
-   "vu_le": "2026-12-05T12:40:35.294450+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Voya Financial (VOYA) Stock May Be 14% Undervalued On Capital Returns - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR1hjbDIwTHZ0SkxULWpvRElScjB5UXo2RndUbjliUTNQbnhnMzZzSXkyM29wQXI0ZkN5cmFxS1hPLUNTTUY5Wm1hdnpGcW9HV3V5QS02TEd2dVlGSU5tdnRBeWx2UGV4bWF6UDFGNEdqWF9nMGVzak5RRVFWV2doQVBNRDR1M2JjVUE3dEN2cTJ1a284aGoyT0Zn?oc=5",
-   "date": "Sat, 05 Dec 2026 10:14:14 GMT",
-   "vu_le": "2026-12-05T12:40:35.294450+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "रुचिर शर्मा: दुनिया अमेरिका पर दाँव क्यों लगा रही है | In Good Company | (Hindi version) - finance.biggo.com",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hZEpnTmlFbVdkck16T0hRQmFVdWl6NG9FbDJfbkNrRHJQbHQ3dFBFcFd2N2lBRExDdzJRZVZqTnR5dEU3S1ZBLWZoVC1VNXRDank1UGNBby1XSUJGakE0?oc=5",
-   "date": "Fri, 04 Dec 2026 15:20:40 GMT",
-   "vu_le": "2026-12-05T12:40:35.294450+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse : Wall Street décroche, le monde rebondit - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2Zybnd2UGRKS1Zsak10bjU5WEoyTERnX2YyVi0ydVVlTUdvLWIwZEpTWGNNTEowU1Ayd2p4MENYeWNBN2JKQkRFYzhjcXRxVGNDVGY2MExqeklIX1R1emRoSDBnd0YtUFVoVnNFVTdsVHR6Nkt5aklRWVpYdU9hdWU4anVwNk90Wk5pU1h5MA?oc=5",
-   "date": "Sat, 05 Dec 2026 06:09:00 GMT",
-   "vu_le": "2026-12-05T12:30:35.251542+00:00"
   }
  ],
  "erreurs": []
