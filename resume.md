@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40102.7 EUR, jour -4.26 %, mois -44.02 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39997.45 EUR, jour -4.51 %, mois -44.17 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] OpenAI face à la pression financière : 45 milliards de dollars de trésorerie attendus en 2026, Anthropic prend de l’avance - Hespress Français - Actualités du Maroc
+- [Marchés mondiaux] Real estate stocks gain in November despite sharp selloff in broader markets (XLRE:NYSEARCA) - Seeking Alpha
+- [Chine et Asie] Exclusive | Hong Kong yacht economy draws overseas, mainland Chinese builders - South China Morning Post
+- [Résultats d'entreprises] MarketBeat Week In Review - Nov. 30 - Dec. 4 - inkl
+- [Petites valeurs en croissance] 3 Smallcap Stocks with Order Books Greater than the Market Cap - Equitymaster
 - [Anthropic] Where Will Anthropic Stock Be in 5 Years? - Yahoo Finance
 - [Bourse de Paris et Europe] La Bourse baisse, mais les actions montent - Le Revenu
 - [Banques centrales et taux] Les actions reculent en raison du report de la publication des résultats de Nvidia - Boursorama
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] EM Currencies Recover After Soft US Jobs - Briefs Finance
 - [Défense, énergie, matières premières] 3 Consumer Staples Stocks For Defensive Investors After The Jobs Shock - Simply Wall St
 - [Crypto] Wall Street’s Bitcoin Embrace Comes With a $35 Billion Hangover - Bloomberg
-- [Résultats d'entreprises] Canaan Inc. (CAN) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Pays émergents] 6 Midcap Stocks Leading India's Next-Gen Market Revolution - Equitymaster
-- [Anthropic] S&P500 Forecast: SPX jumps ahead of Anthropic’s record IPO - FOREX.com
-- [Bourse de Paris et Europe] LEGRAND Cours Action LR, Cotation Bourse Euronext Paris - Boursorama
-- [Intelligence artificielle] Musk Says “Memory Bandwidth Is a Constraint” for Tesla’s Next AI Chip. That’s Good News for Micron - Yahoo Finance

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T17:00:35.689716+00:00",
+ "mis_a_jour": "2026-12-05T17:10:36.105869+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40102.7,
+   "prix": 39997.45,
    "devise": "EUR",
-   "jour_pct": -4.26,
-   "mois_pct": -44.02,
-   "volume": 1549.67460045,
-   "volume_relatif": 3.85,
+   "jour_pct": -4.51,
+   "mois_pct": -44.17,
+   "volume": 1558.57815735,
+   "volume_relatif": 3.88,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI face à la pression financière : 45 milliards de dollars de trésorerie attendus en 2026, Anthropic prend de l’avance - Hespress Français - Actualités du Maroc",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLTZQNU02empaZ1pPUEJ0OFpHdWFjSGlyS1lDTGwtWEp4UktHNFdGaVh2dFZJQmQyOEYwQWROQUpxUjl5WkJoWEpHYU5HRDFXdXdGR1dJV01LRmxnWmtKZE9yQlhHRUZmMlJwOUJKeEpiX1RjRlY1bTN5SGR6eWxRUTJXM1ppM0kzMTBZVlFYV1l2X21qMm5WTGtDeGVGeTNVbzFjejVzQ1ZDcXkwTzZFcHZ3blBOc3YwblVUUkk5aGhJMFYtR1pIMHE3NFYxX0V4MEpkeUswNF9qTU9xSXo4STB0bF90YlFYaUE?oc=5",
+   "date": "Sat, 05 Dec 2026 15:59:00 GMT",
+   "vu_le": "2026-12-05T17:10:36.105869+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Real estate stocks gain in November despite sharp selloff in broader markets (XLRE:NYSEARCA) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVBqZldxclBnSmU2b2d2RUpvMUI1Rjl5NUVoZy1JdE9KYTBXaVJ0WFhfalI4VndsQVZCMnZQMW95VkFIZ0ZqYUtSR1JERmJNbjQteVpVMHBFMmR4aUEyUTFMRDg4S2FZeVRCdVJfb0hBNl9fTS1PczlPZFVoUEhHQ0VKQWlNY2ZQeFlSazlXem5sYVpKRTgzcGhNeGtLSzMwdGdTclBBUjdxOGxzZklOckFBZDY?oc=5",
+   "date": "Sat, 05 Dec 2026 17:00:08 GMT",
+   "vu_le": "2026-12-05T17:10:36.105869+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Exclusive | Hong Kong yacht economy draws overseas, mainland Chinese builders - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQXZOOXFKdXAtTXVzeEMzNEtCNk92ZHRueVdzQV84eXJnQTlIc0hMVEdnUnIzNDNSMUFzSlF2RG5qREtaOXpQdThaQ1hETlJHTklSUThQdERDMFlyU2FtdnM4NDFGMGlWcGRRNzNCVjhPdHhNbmhEb1NlTktZaHg3VTlyUzdUQzZSeDRqVkZ3WlBINVZZWnVMWjRHeGZEdUlSWWozV1FqRi1UbmNHQ0ZHMjZ5Um53Ym9KZXZwSkwxbDY4TTIzT1UzaU9hZ3VIcFktTFFOQjZ2QU9iY2NRZUswNWtybnF0eEXSAecBQVVfeXFMTkYxUVBMT09kMzhPdzVRQzVPdnJ4SWh0Zm85VXRPeC1aclFTR1NteG1OSm1KNkdOVEhOSTNuS2c3TlJNQVhqejJRaDYxSnFTMzlESTAyTzdEbjdmV2RNeHFIOUVIMWZUREdvdS1EU25ua1NVdVF4NXRXd3YwUnhWRTJiOGFOQ3hRMm1wQUxCNzROZU43TzcwSDYwaGVpWEtTdHhvMzhuZG1aNXplZDI5UHRCOFpWVEpoN1YtVWU1dnJzNjNPSkM4UHpCRF93THdDVVVSZVlBWEE3V3lYLXkxQTEtUjhkakNV?oc=5",
+   "date": "Sat, 05 Dec 2026 02:32:54 GMT",
+   "vu_le": "2026-12-05T17:10:36.105869+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "MarketBeat Week In Review - Nov. 30 - Dec. 4 - inkl",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oR2VjMWd4NUtKZ3JVbFk1OVZ3MTFCd0xfX1dTX0VrQkxwTFVHT0FzbWdDeFIxT01nZkVvZFBPQklWNGtENzlYLVYyZXNzanlhMjBDaUEzdUVPeGRDTUN2ZlFoWWxPRlVaUE5fQ3BwbldFUQ?oc=5",
+   "date": "Sat, 05 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-05T17:10:36.105869+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "3 Smallcap Stocks with Order Books Greater than the Market Cap - Equitymaster",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPck9BMFlzbmVfOXRScGNvTU9GdzI0OEgwVXI1WUkydk5zamFYWkt6a0VJbFpKQTdzRkpQVjlHRmVlMVNRYnBXZUgwNTBKWU9feUo5bk1DLVhOMkN5RGgwcW05VUZhQVdyOTNKelRKOHF1cEVaVjAxc2lYeGZ1RnRPLVVIMTFVbmgtMHlHMEZ1QWRZemZMek5iZEY2aEstR2E0SEQwN05lbWRBVEgxN1c3dGMzZE9WUjloU3V3VTdKZ0RSa1pCb0wxNFdOU2k?oc=5",
+   "date": "Sat, 05 Dec 2026 09:17:49 GMT",
+   "vu_le": "2026-12-05T17:10:36.105869+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Where Will Anthropic Stock Be in 5 Years? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOckc0bmVxRHlNM1VtWWpEdkZrN1pkRHVKWm81UkZ3d21HN1VIZU4zc3VpNkhsaGZzZUoxN3NMR1Jyc1JwQ1NzZmdzZGM1ZWY5OW1MNUdfZm0xam1VWTkwTy1HcWxqSnE0aG15ZGw5S3JMUHFCdmpJc21VMUtXck03VTlOSmNpTTFXUXVHSjhkQUt3YVV0QmY1aHNB?oc=5",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaU10NXptamo2VEtvcEJmSHU2cG4xQ0lSckJ5VmE1RVVlZmRwOXNRQWc5MGl2bU9FMkV4LUEycDBqSnFPZ0UwV1FldTRqWkhSTnBSem0yWlcyV1MwelI3Rk5rSEFoRjRSazFfdFhpZ3pyYzVxeFJkSHQyV3JDaVFWMjlVXzhPSldqc0xMV3E4Z3M5VW5TdmZvbmlQb3hyMFJEWEZSN1lBWjI1MHpvRGI0Wkp3NDdCVi1UeDhiTUtGQWMwV0IxaFQ2bklNOEQ2U2tTMVZtSWNLc9IB3AFBVV95cUxNaGNnM3lucGUwYjR1cE1udzRVSWlkU3oxLUNZMkdKcWVCLU9KeHV5WFd5ckRRQkx6U1FCMUR4V1J6bmxnLXQ5emRQaDJrMFdyTXFaNnBwZ0pWVGZGaTVtNG02a0Fvdk9UaC1CM0R2VlZKVFNiSVVzMU1DTnA4QjFJWmg0ckl6MkxNczBqc1NncGtFb3dTUGo5bG9zTnEzRms1Sk5XWXdHd3ZZdDN2TTctTUVESkxpUWlMZ3dkcHk1TGpqNUVhQXJCY09OZTFXTjY5Q3padW82ckl4VmxH?oc=5",
    "date": "Fri, 04 Dec 2026 11:12:28 GMT",
    "vu_le": "2026-12-05T00:30:35.377825+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin plunges below $43,000 as quantum computing fears mount - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSmpaSFNjaVFBRF80Zk55S2dXeF9iVnB6cU13R25Mc0V6VFVPZkhyVEVSdWxMU3Z6eVoyOEI3OFdxNFl2TENwdUxKRTE3WGtyYnQyTEJzYnFEMnpsQ2lUcS1IMF9aRjlzbDJZb3I4bzlEUW1tN2hKbm1Qd2lwY0JNdFVYTy14d25TNjRsZHFISHVIeE5ERGF3cHZsUTVKeVBZZ25NT0M1OVoxTDVaY1puTERiaW1aemU3clEyV3RWWVYxQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 23:57:05 GMT",
-   "vu_le": "2026-12-05T00:30:35.377825+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Hershey (HSY) Cheap After Its $2.8B Protein Snack Deal? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU3J0d2VkdUhyOUNFMFlwVjR4M2dQU2QxbFRpblM5ZjNwbWdaSlRUeFVWTmpoSFJ5TkJiUU9ZUnRiNUdNXzlFcXI0Nm42LVQ4eWMtS3ZvU0c4UkRBUjcxWVlhdXZqX2Y3TlgxeUoxUHItQkY2aTNrZVdpNjNGcHM1RW1MQ3dXODdwN2Y2WkdaMXhsbXRhV3VhRHdrbDVlUm0yc2p1MXh2RktTV1BsLU5nTWRiYUsteV9SS1NfUE5BdlhNSEd3ZkxlLQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:11:34 GMT",
-   "vu_le": "2026-12-05T00:20:36.578015+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0x3U2Qwa25hdkFHSV81NmxRWWxjcUs0LVdLZTBpdThHQl9vMTJMUlRXbE5nbDlCUnBWVHdlN21CeGRSclFLajJNR3VoM05CUDRReHVfTl9rUHlLUlFXRlBuMHBEUklDNWZFUXkyRl8tME5PLUkyNTZjNVRSbGd2UWk3SkZHNUk1UnNOS3hMNkxYbndHOVJwUUtlU2VpWEtKSEZiZXpuMVBWY29RRG1PTTJpXzQwUTZpbzI4RnJYVnhVWVdrTFE?oc=5",
-   "date": "Fri, 04 Dec 2026 23:52:40 GMT",
-   "vu_le": "2026-12-05T00:20:36.578015+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "AI Stock Selloff Erases Wall Street Weekly Gains - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByVEdDc191aXJvMFJpSE1ISkFwbE9MOXRYYWRsTVhOMnA3V3M4eUdITXZBUlllcG05YTBzMHNTaHBoSUFRemJyNWpRTThaeEdKY0JsOUVqOE9iaEQwQjFXNA?oc=5",
-   "date": "Fri, 04 Dec 2026 23:57:00 GMT",
-   "vu_le": "2026-12-05T00:10:41.213431+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia misses SEC deadline for quarterly report as it investigates CEO Jensen Huang's affairs - PBS",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGRLdDVuSXlxYjB1WVZncndfM0htWU5iSVpQVUtTWFdWRHo3S0Q1Zk5sUTVlM3oyZzN2OVBOaXhNM2M3dDl1bU1fQjdhaVNTZHlPU1VhVXpUTjJfakEtZ0xVcVJyMWx1NUhQc0hvVDBKbkQ2SDZrSU1LMlktVzFQY3lBblZZdHRaTG9tcThWVjBmeWp5Y1lpTUNOQlVfUG1nYU9aUGFSQ2xlTVQ4UUp1UVl5cnJ1MUJYN2c2Y3cxdDMxbDF3QnpsdA?oc=5",
-   "date": "Fri, 04 Dec 2026 23:51:40 GMT",
-   "vu_le": "2026-12-05T00:10:41.213431+00:00"
   }
  ],
  "erreurs": []
