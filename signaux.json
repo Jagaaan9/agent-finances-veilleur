@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T02:10:37.832434+00:00",
+ "mis_a_jour": "2026-12-05T02:20:35.838995+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40523.83,
+   "prix": 41075.43,
    "devise": "EUR",
-   "jour_pct": -3.25,
-   "mois_pct": -43.43,
-   "volume": 167.76318139,
-   "volume_relatif": 0.42,
+   "jour_pct": -1.94,
+   "mois_pct": -42.66,
+   "volume": 177.69643606,
+   "volume_relatif": 0.44,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed devrait relever ses taux d'intérêt la semaine prochaine, et une nouvelle feuille de route est en cours d'élaboration pour 2027. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcWd1LTNqSU5jYTluRzVyR2hVbzMzc2ZXcHBWb0tsN1RlWE9Cel9XMURLdjdMdXMzMU9BNndpRjhiNG0xN3BNTFBKb253UGpWUzMxV2VacUFQdHROcHE1QmtCM1dHd1B5NE9fOG5rSmVkNTVzdnIxSFd5TlRFbWNVTEJtdjRHaVBPNjU3YnV4Y05kTW8?oc=5",
+   "date": "Sat, 05 Dec 2026 00:55:01 GMT",
+   "vu_le": "2026-12-05T02:20:35.838995+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump visits plant that makes AI chips for Nvidia without Huang - CBS News",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdWdLUlBxaFZGSUZjMkdFalVlR3pjTnJ5dFhUcWxrZ2dvMFMtbEpDRXcyWU9YQngtZjdqRExlWjlhaFZtbEVzRnZ1Q3BZVUVtcmFGVlF6NkRrajFWekZjU0lFdlZ5WmJqeWk0VEVObmY5SEJDOG9CN1QyemNxUUlKY0xRLVJRWW9IM2F2YWdPaGhiSURwNlhnOGJn?oc=5",
+   "date": "Sat, 05 Dec 2026 00:07:00 GMT",
+   "vu_le": "2026-12-05T02:20:35.838995+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Stran & Company To Acquire Harte Hanks In $35.3 Million All-Cash Deal - Pulse 2.0",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQejNNVXJpNXBnTGZyOHRQSnNxM3JZQjc4SHpDQzNueFN2VG1tZ2M5M3U3M3EyM0VvTDIxR0NJejRlU29adndWYy1FM3k4RE5heDFRS1VGUy0wVmJibzRCV0JSYlJ4cjVhVHItWHpUTXV0WjFKbWZUcVY5SlRMR2JtZlFXRWt0YU9xMXU3WkNZQQ?oc=5",
+   "date": "Fri, 04 Dec 2026 18:30:58 GMT",
+   "vu_le": "2026-12-05T02:20:35.838995+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Analysts See a 124.44% Upside in D-WAVE QUANTUM (QBTS): Can the Stock Really Move This High? - Yahoo Finance",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10ZTJWWDlOVzVuczlmVTY2ZW4xUWxRaWNNeTlvUGltbkwyTko4cGZTRVd1dlllU1FNc2M5Nlh0dWMxQXJIcEFMYmNCSjhyMWxMdXBCUUxnVko4dnFrRVFMcmpGdEthd0pjWm5JVFJvLWFlOTl0N2pDNnB2a1Zzbnc?oc=5",
    "date": "Thu, 03 Dec 2026 20:01:32 GMT",
    "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "T3 Defense Inc. (DFNS) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mUkNZSEhuMTFuRnlSMVdJVlg5c2V4dXFHdHFHMVgwVFQtaEdlTjdlY0xpQjhoVjFueWt1LUw3d2lINi1ibHlVa2VNSF9RWVd5Unc?oc=5",
-   "date": "Fri, 04 Dec 2026 07:13:45 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Losses Outweigh Paper Profits for First Time Since 2023 - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW1oWWRrVmpKa2QxUHRkbjdqXzhDS1NvaGpTdDJMX1Q0UWVUZEFtY0xISEZaaktsVGlnV3R1bmdoRENOdDcwaTNDMjJWZ3k2QU1SWVlUYm8tLWhLZ1lDZERBZUZfTzYwdTI0M2MxZXprT055Y1FQSUo2RDJldjA5UDFtZ1lnWlF0Qk1lQ2tHNk5PWGVZLWtVOXVqVXlfOXFJTkhuZ01VLWhiOFo5NmVxa2VCTGE?oc=5",
-   "date": "Fri, 04 Dec 2026 13:33:11 GMT",
-   "vu_le": "2026-12-04T14:00:43.827617+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Should You Buy Anthropic Stock Before Dec. 14? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04RWpmTzAybDd3X1R0eFM4Q1B5U3cydnViVldQNklDckt3Z0FaTFVzM0p1R3lWbU95T1h2SWRMN3NtZURIb2h5Uk9VUnBpazBKOGtISVdfaUNUTkdaUDlROERJMDN4a0xjSGVHb0ZHZkZRdm01bEhUMQ?oc=5",
-   "date": "Fri, 04 Dec 2026 13:10:00 GMT",
-   "vu_le": "2026-12-04T13:50:36.924467+00:00"
   }
  ],
  "erreurs": []
