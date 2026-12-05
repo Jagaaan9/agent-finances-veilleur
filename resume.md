@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 126 USD, jour 4.1 %, mois 13.0 %
@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40079.26 EUR, jour -4.32 %, mois -44.05 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39707.02 EUR, jour -5.2 %, mois -44.57 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO - Washington Times
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Independent
+- [Marchés mondiaux] GSK Share Price Rises 1.36% to 2,007p on Light Volume - JournalArta
+- [Chine et Asie] Should AI critique writing and check uniforms in Hong Kong schools? - South China Morning Post
+- [Chine et Asie] China Partly Owns Nvidia's Strategic Ally, Has Military Links: Report - NDTV
+- [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Motley Fool
+- [Résultats d'entreprises] Archer Daniels Midland Sees Strong Margins and Biofuel Demand Heading Into 2027 - NewsBreak: Local News & Alerts
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - WSOC TV
 - [Anthropic (FR)] OpenAI manque son objectif, les revenus bloqués à 50 milliards de dollars - Pasquale Pillitteri
 - [Banques centrales et taux] Les banques centrales mondiales annonceront leurs décisions politiques la semaine prochaine, en se concentrant sur les données de la Fed et de l'IPC - KuCoin
@@ -454,10 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA
 - [Anthropic (FR)] OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Zonebourse
-- [Anthropic (FR)] OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Boursorama
-- [Anthropic] Keep AI under human control or risk extinction, Anthropic investor warns - BBC
-- [Anthropic (FR)] OpenAI et Anthropic intensifient leurs efforts pour prévenir les attaques cryptographiques - Boursorama
-- [Anthropic (FR)] OpenAI et Anthropic accélèrent leurs efforts pour prévenir les attaques cryptographiques - Zonebourse
-- [Résultats d'entreprises] How Investors May Respond To Samsara Stock After Earnings Beat - Simply Wall St
-- [Anthropic (FR)] Le Bitcoin plonge sous les 50 000 dollars sur fond de choc cryptographique - Boursorama
-- [Marchés mondiaux] Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% - Yahoo Finance

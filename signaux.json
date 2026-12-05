@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T22:50:36.659772+00:00",
+ "mis_a_jour": "2026-12-05T23:00:34.821104+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40079.26,
+   "prix": 39707.02,
    "devise": "EUR",
-   "jour_pct": -4.32,
-   "mois_pct": -44.05,
-   "volume": 1822.08953501,
-   "volume_relatif": 4.53,
+   "jour_pct": -5.2,
+   "mois_pct": -44.57,
+   "volume": 1825.3976298,
+   "volume_relatif": 4.54,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,55 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic IPO - Washington Times",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY0U0VmRkdl9ENklvdWJKMUpTU1JMNUktX1YzeW81RVRIZlVXQnl0cVVnOEhlNDZrTUtZc0lvS2lKU3g0QUQzZmtUNDZkZkhfcHVXeWdubFY1b0c4eFFqNUQtNjc2MG9ncDU3cTNXVnYyYlBXaDdNaExWNlNHYV9DWg?oc=5",
+   "date": "Sat, 05 Dec 2026 22:05:48 GMT",
+   "vu_le": "2026-12-05T23:00:34.821104+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Independent",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdzZzUFJKQkhjSTVZaFBCQkpkSXlZbTlZRzhPcGp5VTNHVFp5cGdXa0h4eElYenhZWldZM2hrVGYtZ25hQ2tvT1dhR0luZEI4WWg3WDVfNm9HRmRVeXFVdEhxYjdfaHZ3WGlRTGt1YWJYMFNlQmRUUEc0WHdvMTY0Y3RfcjA5OHlNM1V2ODkzZFAtbnp5Mmw5bFVNWEdXTG15aXAzbFo0NGJjbE0?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:00 GMT",
+   "vu_le": "2026-12-05T23:00:34.821104+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "GSK Share Price Rises 1.36% to 2,007p on Light Volume - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDZtM0dpbGZWS2N1Y2E2SmthNDRCc0VDdlVHb2R1bWVHRnhQQVFGMkFqMkFaSEtQOWNiSF9sMUlvVGdSanJ1VW9KSTZJMi1UWGJMT0c5cGduOFRkY292NjRjaG45dWZsYU90dEVjTlZtbVhfWVpKQ3VqNlQ4SEo3dVlLcWFUd2JSWDZ1MjNFVUlIZE1FUERpVVhxQWhqQzYw?oc=5",
+   "date": "Sat, 05 Dec 2026 01:24:40 GMT",
+   "vu_le": "2026-12-05T23:00:34.821104+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Should AI critique writing and check uniforms in Hong Kong schools? - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMTZPNld3QWhOaDNUcHI2QW1ZcGFRMjNVempnTFN3TmNweTFIXzhyWDlPTUhKWC1WTXBWNnotdmVSSUV4a2tFclZwMUx1a0piYnY5M05FbzlNa3J2b2dudUlZRnhhQUNxZGVMWHJCNlRpVGFFcG1TbUVCTVQ3ckJtc1hFb0VvX0s0akt6a2NrMEFiaUxsRTFlTjhieGRQVWdOTkt4MmJGLWdJamN5R242T2t4TVpLUHUtTmRwNzN6ZjFPSmfSAcMBQVVfeXFMTzE2TzZXd0FoTmgzVHByNkFtWXBhUTIzVXpqZ0xTd05jcHkxSF84clg5T01ISlgtVk1wVjZ6LXZlUklFeGtrRXJWcDFMdWtKYmJ2OTNORW85TWtydm9nbnVJWUZ4YUFDcWRlTFhyQjZUaVRhRXBtU21FQk1UN3JCbXNYRW9Fb19LNGpLemtjazBBYmlMbEUxZU44YnhkUFVnTk5LeDJiRi1nSWpjeUduNk9reE1aS1B1LU5kcDczemYxT0pn?oc=5",
+   "date": "Sat, 05 Dec 2026 04:26:49 GMT",
+   "vu_le": "2026-12-05T23:00:34.821104+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Partly Owns Nvidia's Strategic Ally, Has Military Links: Report - NDTV",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOajhtMWJlWXZQNUlXUXJFekt1bm1MdnE2MHpSN2JHWFo2TnJJaWFsZ3hGand6WkNYQ0RuVzJtSkZrenhqVi1ZUGR1RHNMM2pub2F6eE1BYWNubXVLaWlObUZGcWtJMzhPYXM0eW9TV0R3eXNEa1Ftak1YSjdJN3RscklnLXQ1SHRMazRJcHpvdi1nQmxubllucW9BWTdadmpESTZmNEZJNXBOeWtRYmVveEZFTGdvSEF2NmE5N2ZtZmVCSXlyckHSAcYBQVVfeXFMTmo4bTFiZVl2UDVJV1FyRXpLdW5tTHZxNjB6UjdiR1haNk5ySWlhbGd4Rmp3elpDWENEblcybUpGa3p4alYtWVBkdURzTDNqbm9henhNQWFjbm11S2lpTm1GRnFrSTM4T2FzNHlvU1dEd3lzRGtRbWpNWEo3STd0bHJJZy10NUh0TGs0SXB6b3YtZ0Jsbm5ZbnFvQVk3WnZqREk2ZjRGSTVwTnlrUWJlb3hGRUxnb0hBdjZhOTdmbWZlQkl5cnJB?oc=5",
+   "date": "Sat, 05 Dec 2026 02:24:00 GMT",
+   "vu_le": "2026-12-05T23:00:34.821104+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakVUMEJFeXRnWlVsNFNXWmlQZDJhbDQ3WE5ZNzR2Z19HazBYRS0xTV9sZ19Ec0NfYkNuYVVYbWlEc0pWVEJIN29nTjdESVRVeUlEUFdjQmIyOWFqYUhBdzRsQ2lFTzFyRnIzRW9XTTdBMi1EVWtKaFd3b0VNeGhWS0t3WENtbDBmd1RGc3NDcUFaS0JDak1zeUlzYXh2QWs1SVFHbzhlMVFXV1hwNlFnYkhjVXBRRlpoUTRTQ2owZmFxamVGNGk3TVAxVQ?oc=5",
+   "date": "Sat, 05 Dec 2026 22:55:02 GMT",
+   "vu_le": "2026-12-05T23:00:34.821104+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Archer Daniels Midland Sees Strong Margins and Biofuel Demand Heading Into 2027 - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZl9CV0pCUUttR19HQmRqVU1YZWFYR0pzZkJ6czhkc3lKSW1WTlBRb1BubUNIdndWVHNtVjU4MG1nU0ZmRWdYNWxLNkdtOGttWlNiU3psdEVmTHYtNEViRkhJaVQwaDdxNjU5b0w2VXdlekx5ZFdyQzhFNzB1T0F6andzSEhJN2RZaWwzT2V6b2R4WUxuQnZISFhneHY5RjlOLVA4OWtZMjk0UVhkN3gyaUFSR01BSFRsSFBHalh2U1BGQmRqZGxsSzRBYlIzSzRscVF5bUtTZw?oc=5",
+   "date": "Sat, 05 Dec 2026 04:43:58 GMT",
+   "vu_le": "2026-12-05T23:00:34.821104+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - WSOC TV",
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVVwcnlycDdCVTVZWlJCUHJOYmZVYnJBaWVWMWtGOURHUUdMLTBfcVFvclZfMGhha1RsOE1QMVU4TEFST3owWm5qWUFLdm41LU5FSmJrSEZadEZLdzVnMEJVV19HOFpXbWtGVTJiT1RMQVJmZ2hNTXRvSVVpMWtwV3VhX0lOeTBlR19FaHJualdTb2NoLXc0QkQzdzR3QjFi0gGgAUFVX3lxTE95VXByeXJwN0JVNVlaUkJQck5iZlVickFpZVYxa0Y5REdRR0wtMF9xUW9yVl8waGFrVGw4TVAxVThMQVJPejBabmpZQUt2bjUtTkVKYmtIRlp0Rkt3NWcwQlVXX0c4Wldta0ZVMmJPVExBUmZnaE1NdG9JVWkxa3BXdWFfSU55MGVHX0Vocm5qV1NvY2gtdzRCRDN3NHdCMWI?oc=5",
    "date": "Sat, 05 Dec 2026 21:25:25 GMT",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa3lfcXZDMHNTeUtqd1c4RGRFYW4tWmhHN3pFcWhMYUdBMW5FSllxcVRQdG15MERfT1I4YXRnWXdPWTVUNTRjOTZNTzVsOUE4b3hlX21vaTJLQW1oOGVOM3lZLTVzaGptLVlTNkFLUmVzR1lBOEhrR1RuazFZZE9aY2NJM05xWEt6VGhTUlhIc29CX0h5SWMwZlY3NEVUS2JtYWdR?oc=5",
    "date": "Sat, 05 Dec 2026 12:44:09 GMT",
    "vu_le": "2026-12-05T13:30:35.366702+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Plunges 13.8% to $41,399 – Latest Cryptocurrency Market News - Global Banking & Finance Review",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92LUl1V0haUEc3Ujg0ZmdsUGozRkd5RG9wal9ZOFZFbmZDWUl1Tk1aQWs3TXdjbmdLY3QxYmM2d1dqWDJveklZQ2QxcUpOSVItbXRRNWd5OEhOdmFNYlVKanRhYlRpUmtZdzYzZjR5a3lDMEU?oc=5",
-   "date": "Sat, 05 Dec 2026 13:17:32 GMT",
-   "vu_le": "2026-12-05T13:30:35.366702+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaGVPZk1QX0hnX3BFZFFpSkZBVlBNdnRTYjFmU3VsOXlNbXlVNkdkdEpkZDlxZldSbWN3STdRdWxfZ1JOSUhMd3R3NW1lemxuZnB0ZW9KNGduaUJkX29sWk9WcUZuZjZNZFRLMnZxdkx1NmxxNllFbktRWi12YVM2TkdfeEJMVEdFV0VIOThkUmRvNjg4THdEZFA4QUdQaGRQd1lJRlNCb1c?oc=5",
-   "date": "Sat, 05 Dec 2026 13:22:49 GMT",
-   "vu_le": "2026-12-05T13:30:35.366702+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "AI-driven encryption fears hit Bitcoin, crypto market value drops - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWpTbjZvMldyeENlay16Ull0bVVkekRIZ3VVMjd5S1FtY1M0bVp0OVN2T1VMV0NETkNGUFpGWXNZcWlCSXZERVJwMkVrQzRya0pJMl9NVjByTVF2ZVNCSUppUC1HM1NkQmYwV3lTdDlpZEN3cGZVV1ZlRUV5WURNcTA3cmh2cC12X2dlWFNVTXJZM240dUFj?oc=5",
-   "date": "Sat, 05 Dec 2026 13:04:42 GMT",
-   "vu_le": "2026-12-05T13:30:35.366702+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Dario Amodei Is Moving Up Billionaires List With Anthropic Stock Surge, Here’s His Rank - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOS2ZiOXd2bURBc1hqZ1VYVnlLQXFBTXBtbWtkV3FzUkg4QXNxV0NZLXAtRkgtVEVPaFR3S3JYZlFDTHdzOElTZjlGRy1CNGVKRE1yRG1PaU4wOGVJZndTOEFNNHE0UUFEdTZxbXhKMGJGQXM1d0NTYjBGXzZ1M2pEc1Rxd1hlSkEtaUJnZnROU0Z0X0lkV1I3cTVDaUJCQU5OR0J6Q0c2YTZfMHVlbUo2MEladEJfc0VpcVNpNzVPaHdFN0pfaXdjTnY2Q296alY1ajFQc0FrS2VraFVGY3c?oc=5",
-   "date": "Fri, 04 Dec 2026 20:06:21 GMT",
-   "vu_le": "2026-12-05T13:10:36.959581+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "BlackRock Advantage Emerging Markets Fund Q3 2026 Commentary (BLSIX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMU5hSFhBWi1acHJHVmJYZXhSdnRXbkRmbkxfMUtMNEZQNGp5VTlvQzY2MGQ2dkw2TjB1UUMxcmNGRnNoWFJxU1IyT2VmTGEweVpaSlpNWThqUnlDeHBZMGxWTF8xOU43UVdoWC04amRjV2dsX1lyT2JGSGdFMDlKLWxBUVVLNmo3akd1S3ZsX3JHSUJ0X0tWNzFqdWkyZ01VSHI5dHNQbHNGTlR2Q083ek9LZklnUHVLaWp6ZA?oc=5",
-   "date": "Sat, 05 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-05T13:10:36.959581+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Trump Keeps Pushing a $1.5 Trillion Defense Budget. Here Are the Defense Stocks to Watch - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc0MwNmhpVDhPRzNXY0VvQ3NZbDlvSHo1TGZaWDFTT1ZDUjcyRS1fbU5RWVZDU1Y4alk2VUlkZ3d5MXh3NURLTWNQNHVnSnh5Z0dGeXdyVkF4MWc0U2w3cWd1ZmZkUFdZRGI3Nzh3TWw2R1U2YzIxZFQ3TjFpQnBFT3hlSDRVd2dMSHVIbGJfOGw0Zw?oc=5",
-   "date": "Sat, 05 Dec 2026 12:42:57 GMT",
-   "vu_le": "2026-12-05T13:10:36.959581+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Cloudflare Speeds Up Quantum Deadline as Saylor Says Bitcoin Can Upgrade - Bitcoin Magazine",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EQXZ2NUNKLXloSU5oWk1STzVRVHRNZk9oaUZIVGJxSWdQTm5Edkhnbm5nMmN5cGc2ZUFmeHZJbkhpNlE4aC15TzZHYVZRSExKMndTMm5vUVNqUi1XLUsyVHhtQ3h3cXVIS3JNYmpCb043R2QzcXNF?oc=5",
-   "date": "Sat, 05 Dec 2026 11:29:17 GMT",
-   "vu_le": "2026-12-05T13:10:36.959581+00:00"
   }
  ],
  "erreurs": []
