@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 38775.71 EUR, jour -7.43 %, mois -45.87 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 38318.45 EUR, jour -8.52 %, mois -46.51 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - Yahoo Finance
+- [Rachats et fusions] Experts scoff at UPMC raising antitrust objections about AHN-St. Clair deal - TribLIVE.com
+- [Pays émergents] Indigo Paints surges 65% after InvestingPro Fair Value call By Investing.com - Investing.com India
+- [Défense, énergie, matières premières] Electro Optic Systems Holdings Limited (EOS.AX) stock price, news, quote and history - Yahoo Finance Singapore
+- [Crypto] Mark Cuban Admits “I Was Wrong. It Never Happened” About One Potential Crypto Application, As Bitcoin Falls To Its Lowest Level Since 2024 - Yahoo Finance
 - [Anthropic (FR)] OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High. - TIKR.com
 - [Marchés mondiaux] December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com Canada
 - [Rachats et fusions] Cannae Holdings, Inc. Has Entered into a Definitive Agreement to Sell 99 Restaurants - Quantisnow
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 5, 2026 at 2am EST Crypto Prediction Market - Robinhood
 - [Crypto] Bitcoin Volatility Tops FTX-Era Record by 31% During Selloff - Bitcoin Foundation
 - [Crypto] Dogecoin price on Dec 4, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Banques centrales et taux] La Fed devrait relever ses taux d'intérêt la semaine prochaine. - Vietnam.vn
-- [Intelligence artificielle] 3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure - Yahoo Finance
-- [Défense, énergie, matières premières] FTSE 100 hits record 11,000 mark as defensive stocks cushion global AI sell-off - Firstpost
-- [Marchés mondiaux] Weekly market review: Nvidia crisis derails global stock rally - Aju Press
-- [Rachats et fusions] Core & Main to Acquire Harrington Process Solutions in $2B Deal - Industrial Distribution

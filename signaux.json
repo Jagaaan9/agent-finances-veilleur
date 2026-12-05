@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T12:50:37.426493+00:00",
+ "mis_a_jour": "2026-12-05T13:00:38.582969+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 38775.71,
+   "prix": 38318.45,
    "devise": "EUR",
-   "jour_pct": -7.43,
-   "mois_pct": -45.87,
-   "volume": 1145.1179398,
-   "volume_relatif": 2.85,
+   "jour_pct": -8.52,
+   "mois_pct": -46.51,
+   "volume": 1195.19924623,
+   "volume_relatif": 2.97,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ2JLTTZUZGZqS25BcllVa3FPYjhRT3k2SjlPVW8zb2YzelR6cmF6dVI1T18wSHdTQS1BV0I4MktOVmlkYVJhQlJINzFIX05zOVpGQnVLX0Q5eWJZQ3FKeXJ3eFVaLVJ6N2ZKeEJ4NEc0U3FxVzUxZzdVbHBBVXViX0NhWUVRXzhPbkd5MHZzTjB0czRTUENjb1lR?oc=5",
+   "date": "Fri, 04 Dec 2026 21:37:00 GMT",
+   "vu_le": "2026-12-05T13:00:38.582969+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Experts scoff at UPMC raising antitrust objections about AHN-St. Clair deal - TribLIVE.com",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeDU2RFZmT0VMVG1KMXZNdF9rUTMxY04tRjFhRUp4amYtWlZMT1gtSk9rNzcxby0za0ltakNlUWdDVjV3MFBycjR4aGp4QkhURUp1ZHpkVnZoeXNfTlB2QXRNSDhKZ2NVOWNVMmFJZ0k3YTUwTTYtV1VJMUtSYVNlZnYwNVFVVm9DWU5ENUhJWFJPb2VjZFNET3VEa1BKd3FpMTkzTkhlNnpjN2h4cjJfNC1n?oc=5",
+   "date": "Sat, 05 Dec 2026 10:04:14 GMT",
+   "vu_le": "2026-12-05T13:00:38.582969+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indigo Paints surges 65% after InvestingPro Fair Value call By Investing.com - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORGZ5ZWpDWTVONkc2RVgwVE1uWjFtMk1EWWxZamdLWlhqT2FWOHJWWDFNZHNhWWN1Z1ZMaVZFNWhUTWRYTE1tUDZmdW5kOU8tXzRTS29CeklYZkhZWXdIV0VKZ3RVOTNQT1pYekY0YWhPTEN4UWotQjFVMnNONU1ueFdmZEQxb0d2WFhrTG15YkNqTlBrQm5wT1RZOW1YX0pHa2xzdGJVdnpka0ZfR25vWElwT251UG5xaGc?oc=5",
+   "date": "Sat, 05 Dec 2026 12:55:37 GMT",
+   "vu_le": "2026-12-05T13:00:38.582969+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Electro Optic Systems Holdings Limited (EOS.AX) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uYVc1U3JzQ3lOVC01RXBuZGRBOE1jWjV3RzlPYW84Mm11cWRRSXV3VFpMdEpxR2JWYUlMWnMzWmlsd0dBT2ZMNjZzQWVHQ3NNeklTSQ?oc=5",
+   "date": "Fri, 04 Dec 2026 18:10:35 GMT",
+   "vu_le": "2026-12-05T13:00:38.582969+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Mark Cuban Admits “I Was Wrong. It Never Happened” About One Potential Crypto Application, As Bitcoin Falls To Its Lowest Level Since 2024 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUVJFemdZSXZXUE1jVk9BU0JIZDlsUW5vVEhnYi1nZDdlalhiOTF5bDNCTU9PSzNhTS1USC1SWHJkVVBLdlJGeFVyR05Wc3N1MTQtRFlUNXJ1Q29CSU5rZnZqd3hVMnNBQlh6U1ZkQzY2RVViZXZJejhvaVF3ckljYXI0bmYyanhyYy12VVFGcGY0OGp6QmxLR3Z3?oc=5",
+   "date": "Sat, 05 Dec 2026 11:42:05 GMT",
+   "vu_le": "2026-12-05T13:00:38.582969+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High. - TIKR.com",
@@ -6432,41 +6467,6 @@
    "titre": "Is Anthropic Stock a Buy at $121? - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdTRwNHl2T2g4ZjJIb1loREprSDc3MlpBWG05UjhIWmxuNGxqdFZHbXRmczJOZnhRamE1Q1VJX3A1T3lyUmR3dVUwcWt3OHB6QTFQR2pLZjl1NjA0eWtZWUx3U1o3bTlqaXRISUZJUUJpbWk5cWx1c1BtclRhSGJEaEVaRQ?oc=5",
    "date": "Fri, 04 Dec 2026 18:31:01 GMT",
-   "vu_le": "2026-12-04T18:40:35.920498+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La compagnie d'assurance japonaise Daiichi Life va déployer Mythos d'Anthropic pour renforcer sa cyberdéfense, - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNa05KVmFBczdicHk0Q0hrYVZSTjh5d3ZxdUhTTzhLR2w1QmJGc2lvTzI4Sm5KYzJEUUNOaUFKUHVFVm9MSmFkWGZIN1hOejN0LXh4RWNaVV9uRGxHMWJ3SXpNT1FsejBpei1rX3FfVGx5NExjSk96dlc0b21pSDNNZW1EeVFjX3FJRG5Vc09rd3pqN1V4NGlIMElKelBLOU9tYUo4U0JVb3JoUVBoUk16Q3Z4aUsyVFo0RjBZU3NnNGMwOHFiNXZoV3ZGNmtjRFBjUkpDM3hIcjREaVFpTHg5dF9sZXVnTVc2OFZtR2xPQTJfNS1nYThoWVd4d2d0N3RHSlNlR3BsMEh3dmdZTGU4b1daMjFYZmFFQ1Q1S1A2U2hyZWh4V3JJM0RSX1ZjMGFF0gGwAkFVX3lxTE1rTkpWYUFzN2JweTRDSGthVlJOOHl3dnF1SFNPOEtHbDVCYkZzaW9PMjhKbkpjMkRRQ05pQUpQdUVWb0xKYWRYZkg3WE56M3QteHhFY1pVX25EbEcxYndJek1PUWx6MGl6LWtfcV9UbHk0TGNKT3p2VzRvbWlIM01lbUR5UWNfcUlEblVzT2t3emo3VXg0aUgwSUp6UEs5T21hSjhTQlVvcmhRUGhSTXpDdnhpSzJUWjRGMFlTc2c0YzA4cWI1dmhXdkY2a2NEUGNSSkMzeEhyNERpUWlMeDl0X2xldWdNVzY4Vm1HbE9BMl81LWdhOGhZV3h3Z3Q3dEdKU2VHcGwwSHd2Z1lMZThvV1oyMVhmYUVDVDVLUDZTaHJlaHhXckkzRFJfVmMwYUU?oc=5",
-   "date": "Fri, 04 Dec 2026 17:07:27 GMT",
-   "vu_le": "2026-12-04T18:40:35.920498+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic et OpenAI font l'objet d'enquêtes officielles de l'UE suite à des « évasions » d'agents IA, rapporte - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVHZHci1sMURCX1ByT2pGX2N6c29Hc0JOdnNTM2x3RUFhTm9wUHQwOXF4V0lXMHBuendlZ2JnUERIRGhhbkFiRjd2Mndfb0xqcTZ5dEN0M0c5c0xBcTVadktPMDZWaDA0Nlh2TUpNcFc2V0pFdjFYQ0FONWt3aUNlTzhxTENKeUs1bGZ3SXQyUW1jTWtWYU54SV9NLUVtQmdKdUtITFBUSmRsTFQxbG9uZGsyYTBKaG1oN0FrOGVRRDhnM1U3dFgxYVhEWGx2clZxZUNnTXpzNmxfbE83OUx1VE43WDJzN0ItR1EzYVJvNG1vTFJQUU9wYXFITF9CeWRCSUQyYVo5d1NfeUVEMnZEMmlSODVfa3JqX1o4clg3ZmtvVUVf0gGqAkFVX3lxTE5RTVpvNDExZFFqMS1meHZBREp5MUlTTWpiSm5BaFFQX3pJT1AtaWdNSW5RMkZJVkc5WTBUTkRMVzNxRXU3NFFYOHNTV2NzMUd6VVNoYUdFZEVCMWhPbzlnWmNsTEE0V2dTWVM5SkNITTdCTk9HM1NZbC1vOGEwcTdWamU4QVhwVDZxcUxSY1JWaUxOQ29KbmJxV3Vsb2dCRUp0UDhyb1R6R1lnb1l3NmtoRDVZc1loLS1GdGtuWTk2anRyUHAzcUQ5NEJ4ZTZMNmo5M09scWVnSG1wbzN0VEdrUDg5VFpyU2JQWTN2bmN0dkFQcDNHY2xqQXJXc1p0SGFVNG5qZVU5VnpmUkVHTzF0cWZsWTJPRDd4VS1tX2xKcGJ4dmJFUVljOEE?oc=5",
-   "date": "Fri, 04 Dec 2026 18:12:48 GMT",
-   "vu_le": "2026-12-04T18:40:35.920498+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUnQxa28zeUtqREU3VGltblpTNmRjTjZwOTlwdXUxbFI2YjdySS0wNHpRNHBFRUQtblpybDc0c0poa1dWanRGdXhSYXctemlQeGdHNlFHNnUza1YweExnNmMxSTIwY3EzaFFvdDFlRzhWWUs1THhvMHFMMmcxTUtqTmthWkNTaEQtb0dGVk54SlI5a1BsQTdKclhRakNWV3ZJTW9ULXdVMy1UZklKVUpsbG9fMERscHVKTmhPcDRlS2txS3JSME9hd19VZDA1RU03MnVyWk9GZFZwRDd4ZnB3SNIB4AFBVV95cUxQUnQxa28zeUtqREU3VGltblpTNmRjTjZwOTlwdXUxbFI2YjdySS0wNHpRNHBFRUQtblpybDc0c0poa1dWanRGdXhSYXctemlQeGdHNlFHNnUza1YweExnNmMxSTIwY3EzaFFvdDFlRzhWWUs1THhvMHFMMmcxTUtqTmthWkNTaEQtb0dGVk54SlI5a1BsQTdKclhRakNWV3ZJTW9ULXdVMy1UZklKVUpsbG9fMERscHVKTmhPcDRlS2txS3JSME9hd19VZDA1RU03MnVyWk9GZFZwRDd4ZnB3SA?oc=5",
-   "date": "Fri, 04 Dec 2026 17:13:47 GMT",
-   "vu_le": "2026-12-04T18:40:35.920498+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "One of Nvidia's \"core strategic partners\" is part-owned by China, has military links: Report - ANI News",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSmNnQUFVbDhsVVZRLTBRMkRhTnpIMmdCang0YWRZT1VXTTRYU0JfcGN3eDdTcXpaTWdUc0wtc0w0NVVYNTBvRFZNb3dPdFpaZGFaMDlOU3hVQmgxZ2hwZmczS1N4ZkY5NnJFMTdCVDZKSTVCOXNKQ2NCdUF5WmZHc2pYN3pVYnNxNXY5TlR5YTRRbkZCT2FJY1NNbFY5eG1wdkJtUlJyME5lMzBuUlFwNlAyOTlBSjlVdU9nX2IwdG5tQm1NZTR3bEZGUFF4QzFOdmFmYw?oc=5",
-   "date": "Fri, 04 Dec 2026 18:31:00 GMT",
-   "vu_le": "2026-12-04T18:40:35.920498+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why Nvidia Stock Just Dropped Again - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NN3pOejdnay0tS21scFotZnpBRjBSdll0NVJrNjUyTjJNUGNVQWNMalBwVWZHMEhYMzQza1hualRjRFdWUEF6OWhCUldfblNDRkNVMnBsQzVhS0JUR0ItbU9lekFpbVNJZUdZMHJiRHpPaWpOWWc?oc=5",
-   "date": "Fri, 04 Dec 2026 17:45:00 GMT",
    "vu_le": "2026-12-04T18:40:35.920498+00:00"
   }
  ],
