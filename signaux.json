@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T11:10:35.084677+00:00",
+ "mis_a_jour": "2026-12-05T11:20:35.403746+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40483.33,
+   "prix": 40566.4,
    "devise": "EUR",
-   "jour_pct": -3.35,
-   "mois_pct": -43.49,
-   "volume": 948.87013016,
-   "volume_relatif": 2.36,
+   "jour_pct": -3.15,
+   "mois_pct": -43.37,
+   "volume": 955.42928839,
+   "volume_relatif": 2.38,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
+   "date": "Fri, 04 Dec 2026 20:06:17 GMT",
+   "vu_le": "2026-12-05T11:20:35.403746+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Earnings Beat Change The Bull Case For CVS Health Stock (CVS) - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORW9mY2tGVWRQd0tGN3oyX1B5SWxQTE5xZzAwU09aQW1ZWDRUOWY2TmplTU1xU3czeWRRVXlpZ3ZFMUdPMXZhaHlaSkM1MHM5VnJwdEJjSEhjMW5LMTFNb1VzWXRSWkJLenNfUzRfdVZKcnppY05ONzZCSXQ2TkloV0N4MnZNbnFjNnFKYkdkd3llZkZQYVE?oc=5",
+   "date": "Sat, 05 Dec 2026 09:13:15 GMT",
+   "vu_le": "2026-12-05T11:20:35.403746+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Ethereum Price Hits Coinbase Low Last Seen in January 2023 - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVFtMDVHOWs2N0h0bzlGOTZwUUU4c0stOFNpV281QXRuWXh1anFoZHAyYWdtbmtFbGtVT283ZjV4RzdZSGFHSGxnTnBCYzZ5OXBEOVJWZG9TN2xzV3YxdUJUNVBEWU5QdGN3cEJaWHVWN0JrXzBIaDZud3VHNDdoYU1Oemg2WUdxdWNwZjVyOU5QVGs3UDFGOHNmSC1lOUwz?oc=5",
+   "date": "Sat, 05 Dec 2026 10:54:50 GMT",
+   "vu_le": "2026-12-05T11:20:35.403746+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Marché : Seulement la moitié des titres restent au-dessus de leur première clôture après trois mois...L'ivresse des records de SpaceX et d'Anthropic masque la fragilité du marché des introductions en Bourse - BFM Bourse",
@@ -6446,27 +6467,6 @@
    "titre": "Where Will Anthropic Stock Be in 5 Years? - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VLVFqRVcwS0g4cFJuNzRMYmZFMFBfT3dRZFBCWnNCYlhYNTgzOUpWU0VYeXRfVVJJOEJXT3ljUEltQ05URDdicUlsZm42eDJULTdhdk03OF9vcUdGRHh5VDFZbDN5T1doMGxMT0VJZzhTVTlRV00tag?oc=5",
    "date": "Fri, 04 Dec 2026 17:14:00 GMT",
-   "vu_le": "2026-12-04T17:40:38.647325+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia and other AI stocks drag down Wall Street, even as majority of US stocks rise - The Korea Times",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVnFjeDRJVXVINm5PaFowLXZSeW1hRkZBTHBBMFZKUHlhdUxZV25lVElDVVY0cThKZWFCbE9LWGlyaEFsS204SmJvSTJIUG5aZ2VxOEZEMi1GRm9VaVdHSFhMNWJacG5LSTZ4aVZoZ3RQbzNVeURadHJwY1dtbVF0d2ZfLVphTTdRZkJZYld5OXBMdzloSHk1VFgySmhJN2hFTlVpeWVKMW1KcjUtRmRSaFo3UGU1OS1BbmM1QVVMcDRrX2h1YUHSAcsBQVVfeXFMTm50NVFFekw1eWxKQ3d0dEtCX3luRFZFZDByRjZ1d2hJTHJyN2x5Znd4TXR5RW93UUtWV3pQbWpsNDJDSlQ3elNaUS1FMEJHNUttTjJldThybmxSYllLMS01ZWJac3BJX1ZlOWloVXpyZGlUdWJRSmYzTXFDenRjZVY5LXVhX1ZUNXptWHd3cEJBQllNSnFDakNLZFlEd1lpenFVbVdXR0Q1MkJUSHhFZVJiZXFuRGMxM0I2bTJqR3M4enZleEZaNEFmVGM?oc=5",
-   "date": "Fri, 04 Dec 2026 16:48:00 GMT",
-   "vu_le": "2026-12-04T17:40:38.647325+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia is 2026's worst chip stock as Micron races ahead - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
-   "date": "Fri, 04 Dec 2026 17:28:56 GMT",
-   "vu_le": "2026-12-04T17:40:38.647325+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Cybersecurity Stocks Surge: What's Driving the Positivity? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT19mWHhob1V1UDR6cWdvQ2ViN3REOHpENk1CUUxob05yb1JKVnpILXA2d3ZRLVVSRG9FNTQ2QjZZay1rODhuc01MeUhOUlNGdVlUQ0lZWDlNaS1aa2RvNDQ3aVRyUVpja0xUWmJ5Y3I4MUZTU3d4YlJocUs0Rll5cFBRZWdCd0pfLTJGTXVlQS1DSHhWMmNQT2EyWlFBNGpZYzF1Wmd3Z2JCYnBEZGl0d1dB?oc=5",
-   "date": "Fri, 04 Dec 2026 15:15:00 GMT",
    "vu_le": "2026-12-04T17:40:38.647325+00:00"
   }
  ],
