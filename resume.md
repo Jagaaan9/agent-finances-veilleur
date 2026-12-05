@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41795.2 EUR, jour -0.22 %, mois -41.66 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41470.26 EUR, jour -0.99 %, mois -42.11 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -24,7 +24,7 @@ POSITIONS ET INDICES :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour 21.49 %, mois -52.43 %, prix 1.47 USD, capi 323213792.3057851, PER None, volume x2.42 la normale
 - SentinelOne, Inc. Class A (NYSE:S, secteur Technology Services) jour 19.98 %, mois 38.71 %, prix 31.89 USD, capi 11099286828.406322, PER None, volume x3.61 la normale
 - Jumia Technologies AG Sponsored ADR (NYSE:JMIA, secteur Technology Services) jour 19.34 %, mois -18.34 %, prix 4.32 USD, capi 450935686, PER None, volume x1.24 la normale
-- Alvotech (NASDAQ:ALVO, secteur Health Technology) jour 19.26 %, mois -7.68 %, prix 4.21 USD, capi 1503391013.1189802, PER None, volume x7.69 la normale
+- Alvotech (NASDAQ:ALVO, secteur Health Technology) jour 19.26 %, mois -7.68 %, prix 4.21 USD, capi 1503391013.1189802, PER None, volume x7.7 la normale
 - Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour 18.31 %, mois -8.26 %, prix 4.33 USD, capi 313918334.6393442, PER None, volume x1.96 la normale
 - Aspen Neuroscience, Inc. (NASDAQ:ASPE, secteur Health Technology) jour 15.41 %, mois 26.01 %, prix 15.02 USD, capi 436760582.3864771, PER None, volume x0.9 la normale
 
@@ -267,7 +267,7 @@ POSITIONS ET INDICES :
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 1.48 %, mois 211.54 %, prix 5.48 USD, capi 619984966.4222223, PER None, volume x0.9 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour 3.37 %, mois 183.08 %, prix 1.84 USD, capi 377961110.8314607, PER None, volume x0.04 la normale
 - TTEC Holdings, Inc. (NASDAQ:TTEC, secteur Technology Services) jour 0.48 %, mois 168.59 %, prix 4.19 USD, capi 206914962.92086333, PER None, volume x0.84 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -4.53 %, mois 145.09 %, prix 3.37 USD, capi 778233321.94051, PER None, volume x1.1 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -4.53 %, mois 145.09 %, prix 3.37 USD, capi 778233321.94051, PER None, volume x1.11 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 4.26 %, mois 140 %, prix 12 USD, capi 336062411.4682884, PER None, volume x0.96 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour 1.3 %, mois 114.57 %, prix 5.45 USD, capi 766103645.3345724, PER None, volume x0.63 la normale
 - SELLAS Life Sciences Group, Inc. (NASDAQ:SLS, secteur Health Technology) jour 2.38 %, mois 103.6 %, prix 18.08 USD, capi 3685773606.043035, PER None, volume x0.65 la normale
@@ -287,13 +287,13 @@ POSITIONS ET INDICES :
 - Sanofi SA (LSIN:0O59, secteur Health Technology) jour -1.25 %, mois 21.84 %, prix 99.77 EUR, capi 100479098743.44797, PER 30.0, volume x0.31 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3543629028809, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3543629028809, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3543629028809, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3469859869559.101, PER 14.7, volume x0.72 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3466855056500.636, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345321162727.6904, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1604066848739, PER 1.7, volume x0.26 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.47 %, mois -11.65 %, prix 727.08 USD, capi 931341699998.4618, PER 9.8, volume x0.88 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.47 %, mois -11.65 %, prix 727.08 USD, capi 931341699998.4618, PER 9.8, volume x0.89 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.95 %, mois -8.14 %, prix 317.85 USD, capi 844085527076.6925, PER 13.3, volume x0.87 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -5.77 %, mois -9.62 %, prix 132.32 USD, capi 711825541306.7623, PER 7.4, volume x0.74 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.99 %, mois -17.63 %, prix 42.8 USD, capi 392985907247.18994, PER 11.5, volume x0.67 la normale
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Petites valeurs en croissance] TBC Bank Group (LSE:TBCG) Stock Could Be Undervalued Following A 377% Five Year Run - Simply Wall St
+- [Crypto] Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater - Yahoo Finance
 - [Résultats d'entreprises] Did Earnings Beat Just Shift Palantir Stock Investment Narrative? - Simply Wall St
 - [Crypto] Bitcoin plunges below $43,000 as quantum computing fears mount - Yahoo Finance
 - [Petites valeurs en croissance] Is Hershey (HSY) Cheap After Its $2.8B Protein Snack Deal? - Simply Wall St
@@ -459,5 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Blackstone private credit fund redemption requests dip in fourth quarter - The Economic Times
 - [Pays émergents] IDX Adds Four Stocks to High Shareholding Concentration List - InvestorTrust
 - [Crypto] XRP price at Dec 4, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks - The Block
-- [Crypto] SOL price on Dec 4, 2026 at 3pm EST Crypto Prediction Market - Robinhood
