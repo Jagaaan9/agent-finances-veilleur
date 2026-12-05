@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T05:20:36.472030+00:00",
+ "mis_a_jour": "2026-12-05T05:30:34.886164+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41453.86,
+   "prix": 41625.48,
    "devise": "EUR",
-   "jour_pct": -1.03,
-   "mois_pct": -42.13,
-   "volume": 243.20777405,
-   "volume_relatif": 0.61,
+   "jour_pct": -0.62,
+   "mois_pct": -41.89,
+   "volume": 249.71513881,
+   "volume_relatif": 0.62,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3385,20 +3385,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3543629028809,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3407,6 +3393,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3543629028809,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3543629028809,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia Should Not Be Too Big to Fail - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4WGlYcWtHTUJYelBtRjhsWVVjZEZwNHZxUjhQNS0zQVA5eF9KaTNpU1I2eUtjaHNBcHBWVUhXYXU2TElLWWpkblotNnVsUDdxZlRXZGxJY1I5eUhVMmE5TEVkT2ZNZS1mZWVtTF96czZqdHZjejEtbGJpbFQ5UQ?oc=5",
+   "date": "Sat, 05 Dec 2026 02:02:31 GMT",
+   "vu_le": "2026-12-05T05:30:34.886164+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Draganfly Inc. (DPRO.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LLWVnRFNKZWROR19JLVMwR0VVSGhXZ2hjUFlQSXBoNklwTlVZYmg1c1F3ZGJIQkV1TkZZNWVzYzRwazVCOWJaakVQMVByNk1HWTNKdlZn?oc=5",
+   "date": "Fri, 04 Dec 2026 13:58:28 GMT",
+   "vu_le": "2026-12-05T05:30:34.886164+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "KERING Cours Action KER, Cotation Bourse Euronext Paris - Boursorama",
@@ -6453,20 +6467,6 @@
    "titre": "Nagel, de la BCE : l’inflation est trop élevée, un relèvement des taux probablement nécessaire - Zonebourse Suisse",
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOR2lrLW10cUdON1ZXX2FXLUtNUFRVZjFZSDlXNkEtMTRSTWpUdGRRWGFvanVwaDRIcXBndWU4UndpU3FZZjdTYXNCMk9LSERSa2UxZFE4YkotQ0VEZ3czb1YwOTc5ME9HOHc4UUQ4aVVwZFZRbHV2dWtaX1VjR05XLURrbG4yLUg2anBRVFY2NVVaUnRIdUkxeWR2NTBQOG9MVWVjLWdWa05NVklJZ1IyQ09pVTVWVUJkX014UGtrSXZweC12akJoVGswODNmcy15SEJDSGZOQXVhM3FSXzhQcWV5eVM4Zw?oc=5",
    "date": "Fri, 04 Dec 2026 14:43:15 GMT",
-   "vu_le": "2026-12-04T15:00:40.816736+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Alibaba opens Qwen-powered AI research system to global scientists - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUDNtT0c2aGVUMkpfdTF4TjhqaWF2aUlmMjRCRWliVDROMUJ2ekxVTk4xU2F5SDZ5TDkyOTNTeUIwcTJxVDQ3cWszQk5KaTR4NzBZZllfOVR4RUI5VXlUVTF3RnVYSkdoMUllamEzc1pEZERwdkhqQU5pRlR6eDVxZ0tqM21ndXlWckNvdE5OQkZDcFdPUDJMLWxwS2hVOHdFVzh2XzByOE9nSVNhcl9nbWxnNzd0eG0yb0F2WUlTSlRZZHA3al9ZODJMUdIBywFBVV95cUxQUDNtT0c2aGVUMkpfdTF4TjhqaWF2aUlmMjRCRWliVDROMUJ2ekxVTk4xU2F5SDZ5TDkyOTNTeUIwcTJxVDQ3cWszQk5KaTR4NzBZZllfOVR4RUI5VXlUVTF3RnVYSkdoMUllamEzc1pEZERwdkhqQU5pRlR6eDVxZ0tqM21ndXlWckNvdE5OQkZDcFdPUDJMLWxwS2hVOHdFVzh2XzByOE9nSVNhcl9nbWxnNzd0eG0yb0F2WUlTSlRZZHA3al9ZODJMUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 13:30:16 GMT",
-   "vu_le": "2026-12-04T15:00:40.816736+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "OpenAI revenue shortfall rattles Nvidia and AI chip stocks - Proactive financial news",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdkhWdDRRUklUUk5obFpEdlJqVFd3WndmaDJoNW96OVFjNWVRbU5HUnlGZVBONkhHZEJ5SjJ2WXB5YWFCUWZ5N3ludVlhNnFaZzNiaEhrd29oU3BIaUNNd0NPOTJDdUZTbWR6blJ2cFpNOU02TlZYcHB5WDZFLU50dER1QnIzSzJjbGMxb0VyQ1lkTEc0YzNZdkJRWWtaRGVtTjhwNGJUMlR6ZEtudUZEbFllUG0xNHRYVHVxMHUyb21RRFBCUFFqOQ?oc=5",
-   "date": "Fri, 04 Dec 2026 14:12:00 GMT",
    "vu_le": "2026-12-04T15:00:40.816736+00:00"
   }
  ],
