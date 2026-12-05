@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T14:20:35.786819+00:00",
+ "mis_a_jour": "2026-12-05T14:30:35.949807+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40180.63,
+   "prix": 40317.01,
    "devise": "EUR",
-   "jour_pct": -4.07,
-   "mois_pct": -43.91,
-   "volume": 1362.73870365,
-   "volume_relatif": 3.39,
+   "jour_pct": -3.75,
+   "mois_pct": -43.72,
+   "volume": 1396.74749425,
+   "volume_relatif": 3.47,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Just Dropped Again. Is AI Demand Collapsing? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0g5LThXQVdsMXVoZDNwT1NNbmJ0Z0tkYmdmcEhtaUk0SHl4blBSQTl4LUJjMk1lNlktZDlOSlZhcnlLazBDRURoT01rZWE2M1RZYUFGWjRmTXBEMEcxTWR0Z3AzdXZJVU4tUGsyT3h3UG5PaXJTbXJRa1NCR0RhYkZneDhlb251dlJWbVJPQTV0Zw?oc=5",
+   "date": "Fri, 04 Dec 2026 17:41:00 GMT",
+   "vu_le": "2026-12-05T14:30:35.949807+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnVsU0dlOGkxU29Gc2tnR0xtT0hhNlpOSTlzRFR0dFV5UjZ5ZlRncGQ3QlpMV2YzeXN0TzVKWmpHbVlhWUN1R3NOMlRMUjVkdE9CaDlhZ3pXWC0yZTctUWk4R0R6a2JjOFZLQlRLbWlmMENJNDNYNlpPYVRfRFFpN05lUUFaaFp0T09Pck9ZWHBpQnZjdHc5MDREUUhJM0oybzktVDhFWmhmbWRPWFlCOTdyQkNuZw?oc=5",
+   "date": "Fri, 04 Dec 2026 18:34:22 GMT",
+   "vu_le": "2026-12-05T14:30:35.949807+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "BIOMERIEUX Cours Action BIM, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mTnlDQ1ItU3JSbXFCRWtEMzF4WEtzRXRDaWtWeXlMa1dpQlJpY1d2ZzZKdFgzd1A5UFF0c3BNc0NrLVZhVW10R1RYbENMVkcxclE?oc=5",
+   "date": "Sat, 05 Dec 2026 05:51:54 GMT",
+   "vu_le": "2026-12-05T14:30:35.949807+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
+   "date": "Sat, 05 Dec 2026 09:55:37 GMT",
+   "vu_le": "2026-12-05T14:30:35.949807+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ERAMET Cours Action ERA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haVF6Z2RiVmxSd2lPVWdrVXF5bHk2WWFYakk2T183U3EyUUZiMkFuU0ZqUzRRZk45Wkg2VVFJWkx1NmtBOFhZeV9jRHJyeGEwTVE?oc=5",
+   "date": "Sat, 05 Dec 2026 10:24:35 GMT",
+   "vu_le": "2026-12-05T14:30:35.949807+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "5N Plus (TSX:VNP) Stock Could Look Pricey Against Its Earnings Outlook - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUxsd1JFTFhYUk1oMGdpNHU0elMyV3VHdk44ZFNKTkFKZWVYZnhtSUFJYVlmaVc0RmtDS0tOdTJVZGtILWd1RHM1UlJWeXRBeUdURzlzekpmNmZHMURYY0JkRFVPYVg0d3MyU0xCSzBoZVQxV2Z4VnlSeWJSWjlJVE91U0stX214MUwxTmQ3UVEtejNlQ0gwd0RlRXR6M1ZpWWp4ZEY5Z3BCYUZoRVJvaklDZHVpcXVMbHFQbTZMcDJBTmdueTlyNNIBzgFBVV95cUxPT1hVcHZyNkpSX3h0V0lfZGlkNFdZZTFEZE4xdGN6bUdFQkRDRjAwV01rWHNVSGFfVm0xX0JyYm5ucFN3U3gxWlhiQ1htNk5sc3dzUmFGTUVRNEJBLVVBX3R0OXhGN3BYMm84MElkSW84N3Z2Y1pBdWxpMWp5Tkl5VVozYzBIckdkTURuLTZ5SlhZdWR2aXdQYzg3NG1fck03N0FoZE1VZnJ3UEtsMGhEWm9mTjUzcHExTnBEeld0TW9WNzhRZ2tRa2h1QnJ3QQ?oc=5",
+   "date": "Sat, 05 Dec 2026 14:11:10 GMT",
+   "vu_le": "2026-12-05T14:30:35.949807+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Brazil stocks lower at close of trade; Bovespa down 0.08% - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2V6eWg5VGFoLXBhZ0FtVU9LTGJmaUphNWp5QVZHaUREdlMweFh2ZUlrZUdJZVowV0VfWld5TzJNSGFoTHotNnFoR19xY1lBbjM2UkhUR21QZkJ0S3FheHk1QWpLS2ZwRHBzQlhzUEVYRmxoYmptS3JNQl9LdFR1ZHMyUlItV0F0OVdBcjZNYXZZODA2emFoYU9PU3RIUTBQQWc4dG1scFQ1M2dlUVZSeg?oc=5",
+   "date": "Fri, 04 Dec 2026 20:34:08 GMT",
+   "vu_le": "2026-12-05T14:30:35.949807+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "SDIV: Unique International Exposure And High Yield Is Not Enough (NYSEARCA:SDIV) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQl81cVFpcGZIa0JyeVVtZmFrQlRCTnlEd0VmUEtDczdJMkhKeXdudEZDRFNFRjg5MUEyM1lGUGxkeXNKLTNCcUNLYVNTdnlJYll4TjZ5QlR4VDlSM2kyZl9DTUU0Q0M4N2hxOWZaMEt4MkV1dDZVQ2JpVm9nRnNQcDItV25kVjJ3MFlGMG5HQkQ3UmVBdVptcVkzdHVmUDlDU2ExNnl1Yw?oc=5",
+   "date": "Sat, 05 Dec 2026 04:20:38 GMT",
+   "vu_le": "2026-12-05T14:30:35.949807+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Swarmer Inc (Z4B.MU) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZT21MZXV5OGlMcWg5VzNNSzFZaDVodHhWSThCNk90X0tQSHVuNFQ5VzhTT0o4bE1hSHh2R3BISGt6VFBuemV4TzRSSWctNFFQRzNHQWZFeUJuTmZm?oc=5",
+   "date": "Fri, 04 Dec 2026 19:44:31 GMT",
+   "vu_le": "2026-12-05T14:30:35.949807+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Cathie Wood of Ark Invest Is Selling Nvidia and Loading Up on Crypto Stocks. Here's What to Buy Right Now. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbWtDdGJSbTZMVVlHM2VDeGVmeVJUZVFMMUlCMUdOZmN6Q3Bwam5OcmtSV0Jxalpoa2hMbW8wTWVoTWZfQVhPc3dSaTBiNlZPa19tUS1RZElIeEhud2x0aWtjV2NWMjRhd09yZ2VjNUh4NWtCbUUyNVdCSkNlSDhDakxFUHc3Z2h0Z2tLeXVtOHQ1S0RuSU9LRDF2Q0M3bzNzeC1jVFpuMTV1X2Z0b1NWRjZ3RzN1VkpTQUdzcA?oc=5",
+   "date": "Sat, 05 Dec 2026 13:20:00 GMT",
+   "vu_le": "2026-12-05T14:30:35.949807+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Don't sell your Bitcoin now, analyst says - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWE5JU0ZZQ0xmeHhaUmxqVWFkNHBFLWVPY3dndlk3QV94eXhWVVEtdVN4Y2EyNmpURWpwMHdFbE5YM2RsUUY2NkFJc251bGFjdFI4LVoydE1XV0NCSlg1QTV2U0haMTE1WUREb2ZXVXNZT2NPTTg0NHZYRFpxSWdNdEdTUzM0Ylp3R2IwSDREWmw0N1dGbnZZbjN3?oc=5",
+   "date": "Sat, 05 Dec 2026 13:30:00 GMT",
+   "vu_le": "2026-12-05T14:30:35.949807+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - The Globe and Mail",
@@ -6391,83 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQ0xWSXBZc2ZMeU9DZlhkWmIyODFfaGpKbnNmV1ZRdThGNnBxdVBOQVdHbWQzTThuZUR5RTZzd3BuVk5IbmNtaXR2cXJZWW41ZW9wSmtWanZ3LVByTGE2N01qbDB2TDVPbnFMQWZicUo0NEUwTjBOVEdlei1VS2NNUGMxd2lJWWl3SGJVbjFwQUw2a1E3ZTZnRlRQQlktLXJ6R2Znd0hqeUk4SDJIM081NVB5ZFhhYzJwczZGd2dCVQ?oc=5",
    "date": "Thu, 03 Dec 2026 21:47:34 GMT",
    "vu_le": "2026-12-04T20:20:35.743306+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Caterpillar (CAT) Stock May Be 38% Undervalued As Safety Tech Rolls Out - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hUMHR6MnhZQlBsREtCc0tQQklwM1BZdk9wa1ZyT3ctYVpxdW40TEFRM2t6bDQtQkt4VENtNzZKUFRqaGtrclRHRVh4MGVETlRNeFZQZWI5c3BzQmcxU0Rocnlta1RJVXRQRzRrVnNFZXpKaUlUZ1ZKb2dhaDFENEhOVTM2M3NJUEZBYnpZZ0x4Y1RHRHJFOXIwcmZZa2plczFjZ2V4ZWh4WXVyV25ITVRBY1dfamJyV0NTMkszN1BfZUMxdWpxcmVKMWo?oc=5",
-   "date": "Fri, 04 Dec 2026 20:11:01 GMT",
-   "vu_le": "2026-12-04T20:20:35.743306+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Defense Stocks Wrap Up December 3, 2026 - Investorideas.com",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaDVtUHNjSWpMSnkxNTlnUVdWN01fb0ExS0o4aF9kYXVLQVlTLWNXUURNQ0t0Q0h1NlRLaFp4TFhmRWdEblkyYUkzTUdEUmV5R3FGT2hGQ1B4cUptVjJfems3VU9oNURLOXVMNkRONDFySlF1WXE3cFBDR0JlTVRab1JLRWpscjJJQ01NNUdhazFBbGhhOUhCQWVTdmk?oc=5",
-   "date": "Fri, 04 Dec 2026 14:15:00 GMT",
-   "vu_le": "2026-12-04T20:20:35.743306+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "OpenAI misses revenue target, triggering global AI stock selloff: Report - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNzlLTzlxdXVfbGJBdG56VTVfTnYxQzQtT204bkJhd2xhWUpBS0VsLXdwYWhQN1g4LTlqYlJqMTV6TG92NzR1d0p1WmphUUNYbFdGQS13MktTR3M2aHl6WUxlX3pTN296Xy0wV2hpSzJQNTlDajM4Y2lZRGJQVGtpY0RiMHFrSVFFOXF0MktaUjNTTE9femlPY1BJNGNxSVM3Z0M5bFR0RFNsUmNwSnZqZlFndExDNXBrZkJYNnc3TndjOUM5MjkwN2o0cWRuTURN0gHWAUFVX3lxTE1RRTlUbE9oZEhjYW04UDViQWlDMU84dWlXT3VrQUpVWUpITmJoODV2VjQwYm00Tk5na1hHODlIc3h3eGZfOUJlUHlTUHVyaWIxZ00ydU1pZlBhNGY0SE8tbFc3Z3psZ1FVSWhYVmRRcWhUU3I5dmRFQWJFY0YxVGVhWEs0ZW5QRS1aQTVUN0NCajFrMGlBemdISUd5c2FQZnVRYmx6MGMtRi1ZTTM4WTlZNXhYYjJMZTFIMUhaM2tDbVNaMm1seDMweWNVZzJGcHB6Umdib2c?oc=5",
-   "date": "Fri, 04 Dec 2026 18:19:53 GMT",
-   "vu_le": "2026-12-04T20:10:36.424172+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "DASSAULT SYSTEMES Cours Action DSY, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VejJhZ3dvVEpFX0NPSmxrZmZpdGo1MXVpc2kyNnFQN1JIUWFVaWw1Q2ZBbUd6cjdUaEEzclZlV2E0bUJvcUprMEFuRjkyRHZlSHc?oc=5",
-   "date": "Fri, 04 Dec 2026 18:24:38 GMT",
-   "vu_le": "2026-12-04T20:10:36.424172+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Goldman says buy these 6 AI stocks with the data-center boom nowhere close to peaking - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QaTZ1Tm5OUlhnMjNwWmRNY19MYVEydkFLRXpvNGJWRXFTUnZzY0xzU21jak5sM05RcU9jVjRnTjZmZVMzZzNFWG5haEEzRXpRbTlUY0xzaXQyMUkzSmVjTjVScEdCVFgtaF93TFJTRFdha1NHZWI1U1Jn?oc=5",
-   "date": "Fri, 04 Dec 2026 19:07:03 GMT",
-   "vu_le": "2026-12-04T20:10:36.424172+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Northern Star Mulls New AU$3.6B Gold Fields Proposal - Investing News Network",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xVy1TbXpyaG5LTlR2NjlvUVdkOEpEckhPNVJhZVJlTFZHMWV0dVM5b2pzckVkOHlqdVlLQTE5YnVRSjZxYTdiUU5uM05OZTFoVlkzZkdIcFdxZ3cwM0lfTVVhTGRsWFE?oc=5",
-   "date": "Fri, 04 Dec 2026 19:34:00 GMT",
-   "vu_le": "2026-12-04T20:10:36.424172+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "As bitcoin price falls, investors can get a tax break — but there are key things to know - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QRkVHLXpTQ1NBN05BbE44WXhDTi1hd2hxaXdCSnZlc1BORHNpeGN1MzQ5cXY5S255Uk5hMXBsdFhnWEtnM3VIT2Vnamh6OWR2b3FycnlKZDItckM4ODYxNXJEYzJCWVdMN1h2WkZGVlNKU2VQN2VFbG1jWUJKd9IBgwFBVV95cUxPV0g0eXBlT3RiTGE3OUJJMzFsQmRocnhZWi1RNEltRmF3Vk55c3V3Y0hYMWlCNFFuTU91aVVzcGVyT2IxRy12SWo2OENZNlVHOXE3ekVvcXNFcWtMS2RqMHprbnVvLVEtYnUyWElVWnlZcUhoeWc3NnhTdTNaeXd3bXNKaw?oc=5",
-   "date": "Fri, 04 Dec 2026 19:12:11 GMT",
-   "vu_le": "2026-12-04T20:10:36.424172+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 4, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc1FMTk1DdE04clhTQWd5dldhQl9MLUdDVzd5bWktb0swb25ZWjFncnd0eHAzTGdHN0tmNjdPSWtRdHJUMnI0ZFFNd1R6dlZKVmIzS0lYUFhRRGRHTWUxZWFIazBLMTRmM1JJSVg0dnAtUEVCWE55TmxJdE5XY3JhSDZ4TGdCMVdLalpHZE80TmtHQjJZcmRGQk9acmVsbWplQ2RtMmlWT05XTjZU?oc=5",
-   "date": "Fri, 04 Dec 2026 20:03:09 GMT",
-   "vu_le": "2026-12-04T20:10:36.424172+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Is Up 45.8% in a Week. Here's What It Has to Deliver Next. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM2hkR1ZLeHI0NTVFRDAyaDh0TlJnT0JhdWZYa2Z4LVBSdjFPbGFKcXRITHJCY2piVzZLU0hiUWpKdzZHZEE1eWlFTkV6bzQ1UzlvTjJHU1VnYUt3cUZXNU9ieWptbTdaZk9rS3laUmllN29zNzdOVlNzN1JwaVBwWlRSTjdNOXhxR21KeGJiSU8?oc=5",
-   "date": "Fri, 04 Dec 2026 19:20:00 GMT",
-   "vu_le": "2026-12-04T20:00:37.191681+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bruxelles ouvre une enquête sur Anthropic et OpenAI - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSjc0YzlrVThqMFU2STQ1NEhwTU9fQUhiLXY4MkdOR2RaN2FtZzBFRFJVQmpuckN3WUdNejJJSUdhRHg2U3U2ajdDNUxyamlfRlN0NnV4ZUhSQ1hDbldGWENLS2RYTzlTRVNvZUI3dWt6UGNHTDVHdGFiSnNFSDd1VklxTHNZUHpsV3VqOFVGb09mTkhVNUJVR09XaURBVDJvNGlhbnh2S3FUUzNPSjQ1bFdB?oc=5",
-   "date": "Fri, 04 Dec 2026 18:55:24 GMT",
-   "vu_le": "2026-12-04T20:00:37.191681+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin is testing $50,000: Will it rebound or crash out? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkM5QWl3eE5DSWRhbWNTaVBac2xCYXl5XzVOR3l1b09XeU9fUDd4WGpBbzNfUTQyM2tXaF9UWXU2eEFqdkxSVnl2N0t2UVZGUWNwZ3haLV93UllDalZwcnJCSzdDYjdLZXljMlNiS0VGWVl4bENYWWpaX1RCUXhNbzA1SzJ1MVNFRG1ZRWIycWNJRnpGeXRobjl5Zw?oc=5",
-   "date": "Fri, 04 Dec 2026 16:54:26 GMT",
-   "vu_le": "2026-12-04T20:00:37.191681+00:00"
   }
  ],
  "erreurs": []

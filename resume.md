@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40180.63 EUR, jour -4.07 %, mois -43.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40317.01 EUR, jour -3.75 %, mois -43.72 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,17 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Just Dropped Again. Is AI Demand Collapsing? - 24/7 Wall St.
+- [Marchés mondiaux] December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com India
+- [Bourse de Paris et Europe] BIOMERIEUX Cours Action BIM, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] ERAMET Cours Action ERA, Cotation Bourse Euronext Paris - Boursorama
+- [Petites valeurs en croissance] 5N Plus (TSX:VNP) Stock Could Look Pricey Against Its Earnings Outlook - Simply Wall St
+- [Pays émergents] Brazil stocks lower at close of trade; Bovespa down 0.08% - Investing.com
+- [Pays émergents] SDIV: Unique International Exposure And High Yield Is Not Enough (NYSEARCA:SDIV) - Seeking Alpha
+- [Défense, énergie, matières premières] Swarmer Inc (Z4B.MU) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada
+- [Crypto] Cathie Wood of Ark Invest Is Selling Nvidia and Loading Up on Crypto Stocks. Here's What to Buy Right Now. - Nasdaq
+- [Crypto] Don't sell your Bitcoin now, analyst says - Yahoo Finance
 - [Anthropic] 5 Questions Every Investor Should Ask Before Buying Anthropic Stock - The Globe and Mail
 - [Anthropic (FR)] Les actions de Claude, le « père » de l'IA, sont sur le point de connaître un tournant historique. - Vietnam.vn
 - [Banques centrales et taux] Les créations d'emplois US chutent de 6 000 en novembre : quel impact pour la Fed ? - TradingView
@@ -450,14 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Aegis Critical Energy Defence Corp. (QESS.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Crypto] XRP price at Dec 5, 2026 at 4am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] OKTA Stock Falls 1.62% as S&P 500 Slides - JournalArta
-- [Bourse de Paris et Europe] L'Europe ouvre dans le rouge, les craintes sur l'IA ravivées par OpenAI - Boursenews
-- [Intelligence artificielle] After Huang’s Hill grilling, Trump touts AI at Phoenix chip plant - Roll Call
-- [Petites valeurs en croissance] Lululemon Athletica (LULU) Stock Looks Below Fair Value On Cash Flow - Simply Wall St
-- [Pays émergents] Inflation First, Growth Next? RBI’s Rate Hike Puts Equities To The Test; Realty, Banks In Focus - BW Businessworld
-- [Chine et Asie] Opinion | How US and China tech sell-offs are different and the same - South China Morning Post
-- [Bourse de Paris et Europe] THALES Cours Action HO, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Taux d’intérêt : la BCE pourrait poursuivre son resserrement en 2027, selon Nagel - Leconomiste Maghrebin
-- [Résultats d'entreprises] Will Earnings Beat Change Crocs (CROX) Stock Narrative - Simply Wall St
-- [Petites valeurs en croissance] Digital Realty Trust (DLR) Stock Could Be 44% Undervalued After AI Data Center Growth News - Yahoo Finance
-- [Crypto] Dogecoin price on Dec 5, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris - Boursorama
