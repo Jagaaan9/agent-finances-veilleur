@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T08:40:39.240189+00:00",
+ "mis_a_jour": "2026-12-05T08:50:34.655303+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41823.46,
+   "prix": 41794.74,
    "devise": "EUR",
-   "jour_pct": -0.15,
-   "mois_pct": -41.62,
-   "volume": 597.56919117,
-   "volume_relatif": 1.49,
+   "jour_pct": -0.22,
+   "mois_pct": -41.66,
+   "volume": 607.41958856,
+   "volume_relatif": 1.51,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,13 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Opinion | How US and China tech sell-offs are different and the same - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYk5ZSk9xX2lvMGNQeDZ0Qkc1b054S1BmbVZTNlN2cHpGc29qdV9UUWZ1UUxBdk9oQ0JSRElfcnE1QWVmd18xZzJPZlA4elNXclhGalJKTDBkaTNSTE03eEN3NGVxazRaNUNNZmJjdXVVb0VaV0VqXzVKTTJhSTN4NFo5RE1XbnBQYzVHN0oxWUdSblp5Uy1tNFoxamY4NVNDNm5HNEtRYllaLWQ3TkdYdU9sMNIBswFBVV95cUxPbzNwLXlZR0FJMXhqbjlGbFNicjdHZUdTb011ZWwza1FlQ25PVE1CSHNVNmZEbjhHMWxMOXc5bExjZEI3RjYzdFFmc01SRDVIOG1TV2lXXzE2a3VENkxoQzFiMTh6TEhXT3lxLXZHalh1NVI1R1l5TkZxVWo5RjJkbk5FSThNbnFLNDlwUHk2UXBGQ0N5c3hiMmRCWUxzMVdKUlZxd0hrS0NBUGZuV1ZZeDY4UQ?oc=5",
+   "date": "Sat, 05 Dec 2026 08:30:09 GMT",
+   "vu_le": "2026-12-05T08:50:34.655303+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "THALES Cours Action HO, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpRFpKYkphLVVKSlV6Z1NNTUNMdXlwV0lwQ2NOUm93YXNaOTVRcWtmSDN5ZmE3cmVGcDdPeE54aG9KQUs1NFplU19ZZ2Qyc0VZ?oc=5",
@@ -6461,13 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYVBhbmVDQ3pNNC1rQ0NNcU94NEZjSUpsc0RlT19DN3pXTUhoU01JcVZ6VnZYZV9LejVNSDJlQmdNSGJvMWlQb0VFSy1Wd1AxdEU2NzY0Z09mYU1ybjZTakU2ZWNJYnNvOVlHeDFoRWM0aF9ra1Zjc0xKTFZqT2tkTlFBZm9RaU5RSkpqWGFLSWdjdWhpNDh2N2locmIxcWNWOFFJ?oc=5",
    "date": "Fri, 04 Dec 2026 16:28:51 GMT",
    "vu_le": "2026-12-04T16:30:37.291200+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Believe Semtech (SMTC) Could Rally 71.95%: Here's is How to Trade - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWgxekNlSFJuekNOejZFWGI5S2czU0JIeGthU0h4YTJHRjcwdElEUnMzQlNRanhQd3c0cjdKcEtVWnl1eWpIeFRBREpUMTZkLTJHZkgxVGVVRV94U0o0TEE1S192R3MybTVTX25DOG1RblBvYVdnY2E0aEtiNlRiQV85Z1VMS2xCUGdsN0xn?oc=5",
-   "date": "Fri, 04 Dec 2026 13:55:04 GMT",
-   "vu_le": "2026-12-04T16:20:36.797717+00:00"
   }
  ],
  "erreurs": []

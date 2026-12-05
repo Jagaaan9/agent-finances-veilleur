@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41823.46 EUR, jour -0.15 %, mois -41.62 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41794.74 EUR, jour -0.22 %, mois -41.66 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,7 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Opinion | How US and China tech sell-offs are different and the same - South China Morning Post
 - [Bourse de Paris et Europe] THALES Cours Action HO, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Taux d’intérêt : la BCE pourrait poursuivre son resserrement en 2027, selon Nagel - Leconomiste Maghrebin
 - [Résultats d'entreprises] Will Earnings Beat Change Crocs (CROX) Stock Narrative - Simply Wall St
@@ -460,4 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Mobileye (MBLY) Stock Still Looks Undervalued On Its Sales Base - Simply Wall St
 - [Crypto] Why Bitcoin Keeps Falling - The Motley Fool
 - [Anthropic] Why Anthropic Stock Surged This Week - The Globe and Mail
-- [Chine et Asie] ChinaAMC Hang Seng Biotech ETF To Debut On Bursa On Dec 7 - BusinessToday Malaysia
