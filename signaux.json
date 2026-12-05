@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T09:30:37.948225+00:00",
+ "mis_a_jour": "2026-12-05T09:40:35.894828+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41220.67,
+   "prix": 41156.66,
    "devise": "EUR",
-   "jour_pct": -1.59,
-   "mois_pct": -42.46,
-   "volume": 680.82517433,
-   "volume_relatif": 1.69,
+   "jour_pct": -1.74,
+   "mois_pct": -42.55,
+   "volume": 703.21831097,
+   "volume_relatif": 1.75,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,13 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "META_TITLE_QUOTE - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+   "date": "Sat, 05 Dec 2026 08:00:16 GMT",
+   "vu_le": "2026-12-05T09:40:35.894828+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "La Bourse de Paris hésite, le secteur tech emporté - Zonebourse",
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORTc1eGl5V0EzTVlkeFVWM2xtU1BIQmgwbm8yNUM2M3ptMzlMYlZnUlk3U3Jmek9wdWpySFNSVHVEcWxELWE3MmJPVmhNekFodlhPNDh5UlJLZl9maVd6NnVYVFRFSzMtN2c5ZDNtUW16RTVTRUloYnhNTW1yd1RQeTFJM3BiS19wd0lQT1N0MUdJa2Q5WkNYZy13dm41cnVjN2h6ekR3Z0xqOERscWdV?oc=5",
@@ -6460,13 +6467,6 @@
    "titre": "AGENDA DU 7 AU 11 DECEMBRE: La Fed à l'honneur parmi un concert de banques centrales - ABC Bourse",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmFhQ1NSeVdkeUFrSlhMLXRLSnQyaFExWDhLV3o1UVBIdEhSdHJlMm9kYTR5bDFIOE14dXpRb3p4ZXZBMEhDMzhDam9CQVZMS0c1dnlHNEdKbGhKVks2X0EzNjd6RTNOYVBFRzZwN19IUmZsV1JlUXYwZDdSQ2p0cEFGZ2lGRHZCUWJPajhkMlFPVkJEWWV2bUw4V3dGdHNzbXNZcW5DRHpSQnYtZzVMVGlQU0FDM2xsVXBRZQ?oc=5",
    "date": "Fri, 04 Dec 2026 16:37:03 GMT",
-   "vu_le": "2026-12-04T16:50:35.781139+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Taiwan Semiconductor vs. ASML: The AI Revolution Is Big Enough for Both. Here's the Better Buy. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQzVFN1REZUpvR1lKY1ZVc0s0Ukw4Wk1Mc3AzemVmUE1rT3lNWGFYZ3gwWW42VXhWQ3RzSWp6VUswUnJuVm13b1hHdnk2a0dTTTdaQ18yNDI1YkF5clFxczNHdGRPY0s2TG5lX05MN2hHNHpxZnZ3Q0lSQW4yblgyWWxEY3FVU0NPTi0zMHRld3BwUW1YcUtUMFMyTW5UMmdENGVnczdpUFRLczQ?oc=5",
-   "date": "Fri, 04 Dec 2026 15:35:00 GMT",
    "vu_le": "2026-12-04T16:50:35.781139+00:00"
   }
  ],

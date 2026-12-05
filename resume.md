@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41220.67 EUR, jour -1.59 %, mois -42.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41156.66 EUR, jour -1.74 %, mois -42.55 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,7 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66648475674.99999, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] META_TITLE_QUOTE - Yahoo Finance
 - [Bourse de Paris et Europe] La Bourse de Paris hésite, le secteur tech emporté - Zonebourse
 - [Chine et Asie] Stock Futures Under Pressure From AI Stocks, Jobs Report - Schaeffer's Investment Research
 - [Rachats et fusions] Chile's FNE clears Hapag-Lloyd's US$4.2bn ZIM takeover without conditions - Container Management
@@ -460,4 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Five charts for the month ahead: Bitcoin, US dollar, stock market concentration and more - Bloomberg.com
 - [Crypto] Trump Media transfers $25 million to cover Blockchain.com margin call, source says - Reuters
 - [Petites valeurs en croissance] TBC Bank Group (LSE:TBCG) Stock Could Be Undervalued Following A 377% Five Year Run - Simply Wall St
-- [Crypto] Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater - Yahoo Finance
