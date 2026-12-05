@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T20:50:34.817450+00:00",
+ "mis_a_jour": "2026-12-05T21:00:37.864159+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40055.01,
+   "prix": 39980.1,
    "devise": "EUR",
-   "jour_pct": -4.37,
-   "mois_pct": -44.09,
-   "volume": 1757.20934202,
-   "volume_relatif": 4.37,
+   "jour_pct": -4.55,
+   "mois_pct": -44.19,
+   "volume": 1763.03590491,
+   "volume_relatif": 4.39,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Dan Walters: Artificial intelligence fears and profits play yin-and-yang roles in California politics - Marin Independent Journal",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORHM2SkdZX2JfZEx1emVhdE1Md3pNMjF2elJfMFotOTllMjdOZTU1cU1VUXJ5eEhqb05PY1A3d1dkMWNxOGF5Wk1sQTU5X1ZzQjAzT3psMjlyY28xNFFVRWh2OEhlRUZjZk1YcWdUa0IxSEJfRmczbjVVRHhWeXAtcDROS0FmM0cxR3RUZ2VuZ0s1NGxaVFJ5alh3ZWs3bU9tZzl4TDJDVm90TkV5NzdPQndpSUtZQzFZQ0p6dVIxTy1iUQ?oc=5",
+   "date": "Sat, 05 Dec 2026 20:56:47 GMT",
+   "vu_le": "2026-12-05T21:00:37.864159+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQmpUYW0tNGszUEN6UTBVUmo0NzdaNjZPM1dKbzVwU3lXXzQ4YmpVejJrSVNWU2FReUFIcVV6MXlCUmRHRzJZRlVIWXhYeUZMN0ZCRjducUVLR1FIRWRKWXAybHJfQnBZeW5jX01teFI1MW9zZGhtMElqSEZFMWRlMFZQOUJWMTZ5QVQxNnFiekljTUl6RzNZUTVQOWxVY2JJLW11aW16enZCdW5UenMwcGowMGxxbmpOU28yQktFSVA4STlCd0xJRnRWRkVaQWlhQTFSYVBhM1lhem41Z2hEVzhXNVJOMlU?oc=5",
+   "date": "Fri, 04 Dec 2026 21:05:31 GMT",
+   "vu_le": "2026-12-05T21:00:37.864159+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate » - Journal de Québec",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZDdwMkFraUdUeHhZa2hfaVFFWC1lSlZpRjZWc0JINDk0TC1Wc1lYakY0ak5HSkh3UUpMT0w2Rm5teTZySnpjTWRiUXEzaTRRVWpUSFVHUHVHRnJNOXg3RWFXbUZ0LVlyb3FYN2R5MWkwdjl0MFk4V3VWQk4yYTE4SlhTSnRQQXVneWtkUlI3YWlXWXZNOWJHOVZuT1ZJX0h0SEhiU2FrMDNqT3VkMHRoV2s2RVZIOWkwUnRQSno4YmdsRzJJMTB2cGFKdlBGWU5HMmVBaWtsMy1iT3BQLWNTSG1OZ2V4Zw?oc=5",
+   "date": "Sat, 05 Dec 2026 20:25:57 GMT",
+   "vu_le": "2026-12-05T21:00:37.864159+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Trend-Following Funds Could Buy $143 Billion in Global Stocks During Strong Market Rally, Goldman Sachs Estimates - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmNtNVp4MDZpX19BTTI1cmdoaXU0a0kxT1BycHVyS1UtR1hUM2RURExpWnBRME9OTXhZRkdENGxHOGlwd3ZiY3FXS2UxSFcxSVBSVTJHQjZNTFUzR2VIYXRDdzVJLXh3Y2dDVEM0X0hneDdKeHF5NWVzWDdNTHdHZ1diRzVRSHM?oc=5",
+   "date": "Sat, 05 Dec 2026 13:50:00 GMT",
+   "vu_le": "2026-12-05T21:00:37.864159+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia CEO answered \"I don't know\" and \"I don't recall\" 260 times during congressional hearings - Українські Національні Новини (УНН)",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYU5JZk9zTzBOUElJX1VjWmpOS2FfN3F6Nzh2REVlRW9jc0J2OVNja2FmVkVnaUlaSnF5YndfUE5pRElxc1FndGpWekJrWGN1cVplZ0hwdkZyVXJ4RG9BeEpKaXprYlJXbDZMalBubXpvTmNmSVoyWE5iMTJubURNZFM1cUZmZ1lFNVotWWZ0Vm1DSUhZTjBrTWpLbERLWFFKREZ4N3l6Yloxdm93dVJhV0lB0gGwAUFVX3lxTE1sVFVFMHlFZkwzME50ZTRteVNJNUdTMXZlUFNIdjAxTHBqZmlDeU1xQVBRZlFRTHpMNXo2UmJSR2xJSV9Rdk80WkFjZXFsazdIeUZQWUhFMUNpYXBHVWE5QnlJa2owNk9qRDVFdGtmcDlCZHlkclBGZHkxMkVDMkM5TFM2d2lTZlp6Ni11ZGdTQlctOHlBbk1wNDZDM1BnSi1UV2d4dTZRQUxzYVNtSnBP?oc=5",
+   "date": "Sat, 05 Dec 2026 17:54:10 GMT",
+   "vu_le": "2026-12-05T21:00:37.864159+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "OpenAI and Anthropic Cryptography Flaws Spur 2027 Shift - Bitcoin Foundation",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYTVQelJXa1ZqbTBnaTMwejJxMWIzN01Md19aQmYwQ0hLMk5UQnBGRmhLUUwxTnhzUXFQdHExVW5JT29KcjA5ZXlyY01idDdreVEzZ2xRbDdqdWdBVUhHV1FHSzJJSXFLcTR2aXVsLTM1NmRiejk1R3ZxR2ZpeVo4enRMdDgzMl9KcDh4VnpRSFVIa29NeTJNRFNSSERnTXhHUVNqeFNvY1o0clU?oc=5",
    "date": "Sat, 05 Dec 2026 07:13:00 GMT",
    "vu_le": "2026-12-05T09:50:35.206180+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Veeva Systems (VEEV) Beat Expectations And Raised Guidance, Is The Stock Still Cheap? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSkdMeG5Ga3Z5bWtVYzI2Vm5QOHhQOW9HY0pvUkp0MHhBY0l3ZEU2Z056bHBneGZXaENiTVlSUDJqUkpBWWlRek5oRzYxNk9TUEFOV3B4NnF6cXp1QW9lZ0xkcDJzcE12MkpTREt5ZEdqZWlxaGVZZWpxWXJfUUNRYXVXOHAxNjVmZEJXLVl1MXZtby10VF8zZEpMZHdhc01GVjI5UTFfeWZTUlJCWnFSSlFVRkdOOE9UNFVmRElJazAxd0NFR2czVF82UdIB0AFBVV95cUxOOThCQWJsUXNoTGVaQktfaUhXRUlfOG1YNDB1eW5kMzFvYWJaTWJ0UTJ1STB0d3F2Y2ZWUllzYTg0UXdjOHQ3R0NmMHRDRjRYcUhBX3NqVng0MjU0eDRoUEhiTmtwS1hvSlFUTFpjTmdxUktGZzdsRXNiMHltWGdlQkZnR29NbXh0NUFwRnloX0VHVm5nX29Td1ZkY21pWnlNcjdlUXF6M01CaWhtcHVxRi1pOWZFSGZPWXplSXJ2cXlGbnBtMms4YWpWekxtcnZS?oc=5",
-   "date": "Sat, 05 Dec 2026 09:11:14 GMT",
-   "vu_le": "2026-12-05T09:50:35.206180+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Foreign investors switch gears, sell Rs 1,552 crore in 2 days after record Nov inflows: Is the FII party l - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNSW0xVElyR0dRZmxzYlBVbmVibzRQQmE1R2VOWFlHenBWbXJONHFBdTVCM3kxZXc4dWhabFpqN2J4ZTFVMkFlU0tmZjU3QW5tWmZURFNseXpVQ2dRMGdGV2VRLTUwb2xLX0ZpdFF0YlQ4a0ZtQ0hwa251V043SWJMeVdXMzVaWkZWT1FFWkVGVFZteFdXTDRRM1U1MWtXUGdMZXBnNEdDWjdCdUxyLU0xbGE4R3AyVTVsY25fU3EwLUowdTdrbnZHTFRPejdWTlA2a1Y2X04yMzV5MmJ3TFlNSmZmVzRLcXdMdHpaT2VvZUVUdWRXVl9hQjZwbFhpTEVDSnpOeU9pR1ZLdGY3ZXQ2aHU5UmFtNlHSAZwCQVVfeXFMTnU2QWFGaGFILTEtSkpJdkVQLU5IZjkxVHpuVnphMHNvcjFaVy1JMkw3MEhnd2poR3hhNGZqbzllcXJQNUdZSEszdWVDV0pRM2wwUXJzV0NxMUhqWkhHQTZjSjhwZEE2UzJZQWNjd01UT3kzUGYxSVYtY2lNLXMzRnhYTUFSUV9ldUFrTWotLXFuQ1JSYnZzQTRqT3JnWWY0YnJjdzVCb1dDdUZJdG9nOTVHQlVHWmg1aDN0dnB1RFAwbVotZTVINXpQWGVBRjZmY2ZYcHNJXzd5WDZia0U3MGpjd1lOQWUzUWI0bldndzRqeFQ4LXpHWDdBRlpmcTJNZGpvQlR5WVk3WC1yaThQQk94WjBJWHV6YWlTMDc?oc=5",
-   "date": "Sat, 05 Dec 2026 09:28:02 GMT",
-   "vu_le": "2026-12-05T09:50:35.206180+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Plunges To $41,666 Amid Crypto Market Turmoil - Cointribune",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnAzZHVRdjdteUpCQmNvYmNxUnNOXzhlSEEwYng3NHVNVmZYZWdlLTdNR1lXUmtPejQ2U1ZNcEt6WlJSOVByYkJybHZJT2pVOEJ6Snk1eHZ1ZDhhNVVKYW9OMkZucWtnX2pVLTBKbVM4d1VoejgzV1VYUUlicnBpLXFweGN5blhCMDBJ?oc=5",
-   "date": "Sat, 05 Dec 2026 08:05:00 GMT",
-   "vu_le": "2026-12-05T09:50:35.206180+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 5, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0pKUXVRdFBsR2VVMmZKc3BhRjFGcTl2b3RqNFd0TFBCdHBEcVVtNVo5UmxlUTBRdmN1a1U1dzFoUzVUWEhlT3Bjb3VDczdlXzVLQ2huM3Jnb2xxc0pLQVZ4SHhmRlFLanZPQzlKWThzdG5RWFk4cHE2U1lsYmxjdFk1bHlvMjh3WFBaYmM5ckZYT21POTV1YkpYQ3NnOGgteXg2bktJSEw0c0UwR3ZaSnI0WQ?oc=5",
-   "date": "Sat, 05 Dec 2026 09:05:52 GMT",
-   "vu_le": "2026-12-05T09:50:35.206180+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "META_TITLE_QUOTE - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-   "date": "Sat, 05 Dec 2026 08:00:16 GMT",
-   "vu_le": "2026-12-05T09:40:35.894828+00:00"
   }
  ],
  "erreurs": []
