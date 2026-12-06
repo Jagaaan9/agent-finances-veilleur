@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T11:10:36.256088+00:00",
+ "mis_a_jour": "2026-12-06T11:20:38.526318+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41888.84,
+   "prix": 41781.3,
    "devise": "EUR",
-   "jour_pct": 4.98,
-   "mois_pct": -38.14,
-   "volume": 149.84291833,
-   "volume_relatif": 0.27,
+   "jour_pct": 4.71,
+   "mois_pct": -38.3,
+   "volume": 160.28780964,
+   "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "IPO d’Anthropic à 81,3 Md $ : l’action ANT est-elle surévaluée à 83 $ ? - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObFYxOURvM1NQd1pLWGJRNnlGMU5VVTI4ZktJb3NtRWRaeGtfOWNDQlB1S1h0THpycEZ3RU1PSmgyM0FVNlJQaWlZWlZiVHM3SFh3ZFVIQTJlaV9YVFRZNDdWdVBxUFNTQmtXWFk0bmxPcXQ1NnREOTZWX1JTall2bWthRDR4VUFUUVdn?oc=5",
+   "date": "Sun, 06 Dec 2026 10:24:37 GMT",
+   "vu_le": "2026-12-06T11:20:38.526318+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia's stakes in OpenAI, Anthropic, SpaceX and Intel turn its chips into an AI investment portfolio - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52a3pSYmNjVzZCWU9KbTBnVzlMWDBqMWlRZmdLYzNXZ3dXZU40eEQwZERPUFRaV3ZfeUNJYVNYQlpLd0ZnQ1FYaEtJbnJhSE5KRHdLUXpranFfNzg5WERRbGhaVGxkRllUQW4ydEJhYTdpNlNQd0NrWHJMSQ?oc=5",
+   "date": "Sun, 06 Dec 2026 10:33:37 GMT",
+   "vu_le": "2026-12-06T11:20:38.526318+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0dYVzdQVFpZMEdDZGFGNFJfYlR4RnRzTEtVSlZ6ZmtLOWJpblEzTUpjZmZ4OUhhWUNOemxjS3l5d2QtVVJNXzV3am1wRlpfaUJkb2JqeFBNTzNZQnVhYmlaczBxRTJmY2RuY2pwUVBoN1JSVGF4aVJjUS1sUGNkRHlxc3o5dXFKWndxcGhDa1ZLOTJKeHpKTU1FTFdIRURpdk9zbVBrN0ZHeS1EOGljUjBna09OVU1LZ2JJLXV6RUNDZXVfZldWTzQyZFRCdjVoRnVoag?oc=5",
+   "date": "Sun, 06 Dec 2026 11:08:00 GMT",
+   "vu_le": "2026-12-06T11:20:38.526318+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSFhxbGR2eWxxdVFYeFh1V1VmNFRBejZWbXBFa1JSM1F2U0hHaHluU1dxUUFyZ05QZkNaUFZrbWJLTjFtb2dtLUhsU2tDMEZUUnc4czRvei1ud2NNaERmNUxKSm9oX2d1OVp5M1I3RkxtMk5tWVQxaXN3Y1lCaXh3MnlBTHY1NDdSTTQ1d1JMemlPZlJyaWZqd0dSamxWckEtdVF0a1h1XzNzZ1hyckc2dzhnYThaMWFUNzM4eXNQWDdDVGpoaHhQZHVla09FRXFIQWhQNmpjZ1NTWkJ0OHFTb3F4WWZXaGM?oc=5",
+   "date": "Sun, 06 Dec 2026 10:52:00 GMT",
+   "vu_le": "2026-12-06T11:20:38.526318+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Datadog (DDOG) Fell 19% After Q2 Beat and Guidance Raise - The AI Customer Cut Spooked the Market - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS0ZIV2tJaHQtb3JiNlFwc0Q0UEM5MVV1czNqQURSaVBCOEZKcC00MlJjbGt2MlBzOVRvUloxOGN4bWlubk9nTXdCQ0JiSUxobHgyZFhRUkNDaHNYTVVjbnZmbzFRcE1rUVRFc0FzX0ROR09XSGVLcF84SHVIZ3ByT29TTHUzSmxvV3kyaW8xaUdvZ1RYTFVzc3h2VGxXTXpUWDY5Z3c2bEJOVGJSU3RGSVpsR2g0UEVlVE1yQjJTcTJtU3dCdUIza1RqVm8yMnJxN2FHSllUVXg?oc=5",
+   "date": "Sat, 05 Dec 2026 22:56:41 GMT",
+   "vu_le": "2026-12-06T11:20:38.526318+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "2 actions de puces d'intelligence artificielle (IA) qui pourraient vous assurer un avenir financier - WEEX",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2RVVLTWwwbXljUFZNNGZEZlhya3NDbXp1YmFyaUNrNW42VDV5WjEzcE0weWVGdDZ2NkVfTGFLVTQxR3lERlRmeG9ENnNLU0JRUUowdg?oc=5",
    "date": "Sat, 05 Dec 2026 11:23:06 GMT",
    "vu_le": "2026-12-05T21:40:35.253157+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar américain s'est apprécié pendant six semaines consécutives, mais quels obstacles se profilent à l'horizon ? - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSDRNbHVPVmo5M2lWS2pZWmRKbExWRjJ6QUkxLW9ZZnZkT3lCbUloU1hTZmE0TnBqc1VnaFRnYUcwWmViN0w2aGZKdUJyS0J6RndacmNWQTdUWjlIaUlhSWMydFdZNnpfVk0tc19mM1RPQkJseWtmM2xRQXlLbnpBTFQ2VG42aFhFcmFxWnlSZUNxUnhZ?oc=5",
-   "date": "Sat, 05 Dec 2026 06:09:27 GMT",
-   "vu_le": "2026-12-05T21:40:35.253157+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Ulta Beauty's Earnings Beat Proves Its Attraction Is More Than Skin Deep - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTGwya2xVWkM1YzMwQnozOUJKeDVrdUV2eEE3UzlaMkdaZDFJMmhMQ2t4RHEtNlFzcXFXR2Y1QU4zTmFNOEVOOFUyU1RodzF3Qy11TWZpSmF6aE1WMURxaE1EZVRhRDhBb0t5SFVjU2pFNkFvbkdzWU1Sc2tweEVTWko0ZEdYSUZDUlJWMDhsLWZseUh4R3loLUY3T016cllQRjVDUFh5TlpQSG8xSHZfSHZBeDNZWEZiaGRPeTZMUjlBWWJKN1V3dHZDSUc0UQ?oc=5",
-   "date": "Fri, 04 Dec 2026 21:46:51 GMT",
-   "vu_le": "2026-12-05T21:40:35.253157+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - WTOP News",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONEdpUDJtS1p2REJTQVc1amJLcTVJQ18tUFFMeEtRZkxqVWRqWU9TNWlYakJDeHNkbmJGRExwNHRNNkFWZmtveVlTRWEzTkNkTE9Ca0UxTkJGTXdsVXItZUdVQ0VSQ0tMMldac1ZZTktXTlhwaUtwT3NoXzAyV0hNdTZ4elFwemlTem1Iak9fS1A4aDA0RV94dGc4Vk5jOTNEc3RVZXh4RU9QWXpQaVk2R2w2eVpBWVUzUkRtVl90aGM2dlVNY1ZmY0NYTlo?oc=5",
-   "date": "Sat, 05 Dec 2026 21:26:43 GMT",
-   "vu_le": "2026-12-05T21:34:30.029094+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L'Europe démarre son rallye de Noël avant Wall Street - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdFRmUm51YTZuRVNwNkttUk4xRkF2T215MFdGM2Z0OFpobnF3MkNuN0ctb0Z6bC1vdmFtbjdDSWhENmE1NVFmaVhyWUU5MWtkYzlybU1hMU9yemk0c2tBV0dwVTBldDdGNHNBY3JFZFl4Q2Z4TVN4T1dCMmY2QjR6YW5lOC16bXZULWQ3UEp3Vzd5YWR6cm5JMVpZeHFPTVc3MEM4M1o0bWlPdHlIVkhtSUZjN3o?oc=5",
-   "date": "Fri, 04 Dec 2026 22:00:49 GMT",
-   "vu_le": "2026-12-05T21:34:30.029094+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Après la BCE, Christine Lagarde prend les rênes du Forum économique mondial - MoneyVox",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUVNqaWxDbzNQMWdtRHkyemI3d3NxbmdScWR4U2hXUVBoLV9Ob3NmX2s1UTNKYTgzODA5d3RUZ1FBclZCN0VjNEdkM0FRT2lpSUNlT3puTkhzUUh3eFhfLVNXd1lBRHItNlRqNl9mVV9pMXlSMUs5dnJfSWc2TGNMQlZQNXlQR1RoQ1RUUC1VYnI2RmM3X3g0RmZfVjYwT1JlTVM0ZzBYVmtBLXFkbmp0Ni1fT0gxbmV1Y1dzYVRNWm8?oc=5",
-   "date": "Fri, 04 Dec 2026 22:24:11 GMT",
-   "vu_le": "2026-12-05T21:34:30.029094+00:00"
   }
  ],
  "erreurs": []
