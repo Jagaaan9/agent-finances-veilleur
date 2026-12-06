@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40163.33 EUR, jour 0.66 %, mois -40.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40303.42 EUR, jour 1.01 %, mois -40.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
