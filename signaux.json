@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T19:00:34.620138+00:00",
+ "mis_a_jour": "2026-12-06T19:09:36.812185+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42650.88,
+   "prix": 42654.67,
    "devise": "EUR",
-   "jour_pct": 6.89,
-   "mois_pct": -37.02,
-   "volume": 502.61392534,
-   "volume_relatif": 0.89,
+   "jour_pct": 6.9,
+   "mois_pct": -37.01,
+   "volume": 508.72447655,
+   "volume_relatif": 0.9,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Actualités cryptomonnaies : Anthropic et OpenAI affirment que les failles cryptographiques détectées par l’IA ne constituent pas une menace immédiate - The Coin Republic",
+   "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxQSmlPYmlmNkVESS1TWUFYV1lobGtRU0RmTHRLNmE5S2VTQTlOWDU5RkZISThlTUZjUjJyU2pwVmEwZnZ0MlFCZlRxR0c3SFh2YWtyczIyWmZHbmlRQ2c2aHBXeWNCbjRucGlKWmxnRlRqRVM5c1ZINk5mNkpfNVdrN2ZJQXpEZDhkNnN4MEk2MXdRWldibkQ1N0FXV2Z5ZmNRNnpJRlp3NDhrWjBfdm91Q0tXUmpQeDByVFJkUC0xa2pLcVJKTXRQOE1HN3dnbEZCdzZDV3RQVXBLWFk1ZEliMG5sRGNGNDhwa1R0dWlVSHJlc2hzQklWOHpIUE1pWW9lRFByMGVuR3dNekdmakpwUUF3WjJ4ZmJhR2xKU3ln0gGjAkFVX3lxTE1aMTdXaG5SR3dOc2E5WGZ0bEtYaURMeC1ISXA3QnJzZnVyYlN2aWd2dHB4cnFleEdkSVdwU2hZelJ6NFpZUTVnZnJHQWZVQjRlOE9zZXM2MTQ0eUphRkV6a3AtZ095RlNHanJCOGUyYlRXYTlCX1RLd3dxTm41MFpUdjhwU1hudkc1SmZINEhFcjAtaWRxdm9TTFQ2UUJlSGNGLUREVGE3TUUwUEViSlpMeWxYNkNiS0NvWEd4Ym81SjFSbWdReXZicFFueXdTZTJ6V0VsaUJhWnBEaFJaLWtlaURqYlR3U0pwd1VyTTlVYkJDVjc5WFRGWWtjZl95S05pQktjUWtKclFzS1FqXzRfZE0xSklhbXlYVzJSQ1JLNkhnNA?oc=5",
+   "date": "Sun, 06 Dec 2026 09:04:01 GMT",
+   "vu_le": "2026-12-06T19:09:36.812185+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWEdpTXV2UGM3dmRDNUZoQTVBUHU4TWRjU04xNW15ZkpOZ0pROWQtcmUtYV9hN2ZvWGVSdEluRzVDSmJNRVVSX0xFQnFSaUFhR2swWGNrd3dIcFRBM1NVMmtnc1pwVklUUENhQTl0amRFYnA3cXFmTDFRalJLVDJ3Y092SVFYYlQ3S2ZDR0JWeFR4bEs1TlJlS29pYzlpelZBS2NqeHpXWk5XNGN4V2JJRG5BNXEyaTJEMWNyR1oxM1FlM1lSZThvVDBRaXd1QQ?oc=5",
+   "date": "Sun, 06 Dec 2026 19:01:39 GMT",
+   "vu_le": "2026-12-06T19:09:36.812185+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "When will the market rally? Here’s what Bill Ackman thinks - Business Post",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc0ZUWV9xNFRKMk1JTFFmWTM5X2xtd3E5b2o0VC1uZXhUeXJGMnphOTBvX2w2MGREaGU4UlRuN3NqNVh6cjFwRHFxaVo0SXVpakFtZzBja3JXRjN1SlEwdGs4ZWpWTkt3SUItNURKWGJ1akJlcjR3bjY4X0I4cnpBYWxNejVBVjRINFBGMnNzOFFEN0Nic1Z6aQ?oc=5",
+   "date": "Sun, 06 Dec 2026 14:02:57 GMT",
+   "vu_le": "2026-12-06T19:09:36.812185+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Baisse des taux de la Fed en 12/2026 ? Pourquoi les marchés anticipent désormais une hausse - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZDc5SG1tRklaektEb2wySUdMVWhVN3ZlYVFhMWNWc2J3enlfek1TNjhhQU9tSHY3VV8yMlV1NV9mSlNlOWJTaDRicWJqd3VfNWFIYkI4eE1xOXNPeVZNWS1KWHdWb3d1YXhDWGxILVc4MDJENVZfakp6TFhZcmdnTkpqTWVQMWhKNF9OaFlQTU5KYmZJSEFCdllyVVdWVDVZNVU4UGdsdlB0Qjl1cThJQmR6SFRPbVJYMmpZYW5tVGM2UDVaZXc?oc=5",
+   "date": "Sun, 06 Dec 2026 17:33:52 GMT",
+   "vu_le": "2026-12-06T19:09:36.812185+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUZ2QUVoTVVtNEJZUWlkSjhJc2hLRWkzTTVLSHVFV1hydTc1UWNQMnNPV1hydk9wdFdjMXNvRW5zenpPNU5IQks0YkZQWWVHdC04ZFlpbUFjcExVbWxHY18xTUd1TGNKLU5Dbkp3RTg2NjVUamlFOTBMOEV5Vnd6Uk1VWVBubHpDM2g0SnpHb3dhX3pWeEx4cGloZlVpaXVnMHBtUWdQc0Q5blJF?oc=5",
+   "date": "Sun, 06 Dec 2026 19:04:31 GMT",
+   "vu_le": "2026-12-06T19:09:36.812185+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWnR2UUFPZDFMRU1ndUEzRmNsOGxobXFiSGZxTTN3MDg2Y2g1UnVMTktVdC1ON3ZER1BVaW94UEFYRGNhbEVSYWExcDVhOHNlLWVlRmppV0d1WkFWcC1wcF80RkR0VGZ1TG9mQ2R1RFJ5d0ZpNTd4N05qT0U2T1Zab3p6am1BYzNJWEJic0M4T1pZdFdqZWtuNThrUHpoT1JoVXRqLUw0YXlhN0tn?oc=5",
+   "date": "Sun, 06 Dec 2026 19:04:31 GMT",
+   "vu_le": "2026-12-06T19:09:36.812185+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSjJMdG9QSk5lcmF2ak55ZFNuMnR2WFF4YW83TDZjbmFvemw2Rnozc3JQOEJ4cUUwcUNOTWhmaVdsRk50NkI3NWtBczBGVGtvSHhmT3pTb1hSSEdEZjhIbWlqSEl2THVmTkJ5MkdVRGV1andVYTZ0aDNsNU9NUVpaY2pneEcyN1FSOUdpYktZY050Umk5QTRmTFRqUlQ2aGtYM0lOV1NSSmNTRTdpR2hhQkZfZw?oc=5",
+   "date": "Sun, 06 Dec 2026 19:04:31 GMT",
+   "vu_le": "2026-12-06T19:09:36.812185+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Ralentissement de l’inflation en zone euro et robustesse des données américaines : le dollar s’annonce en hausse avant la décision de la Fed - VT Markets",
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2JTMWd1X3R3dVNYQThvSEtVeXc3bG1JZzhQT1VULUFWbzU2a1VlVTBUSExjbDdReG9saXR1cU5nSnhkSTBjZzhNYkNuTVJxeDZQVjktVUpwbFpqbkVNLW1TaElUbDUzeVJxWW10TDNsYlNSdXp2V09oazVpSnZrTHFvUFBGUXRYRllXeXAtaEYtVU5sZWJJNVJ6bHVDcWMzQjlZU1k0SHM1UHd4a0dVR1d2Z1NMZFFlcjBaOEE2VmZabTZQdDB1aXdfdGdwMzRn?oc=5",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVU9jWHVadG10TDRLRl9jT2ZpcmpNM1UtcnNNeFo4cFNvczVkc1piMjFSVmpvMTMtUXdGTUJNN1BGajF6Z0Q5YXZKVlZBV1duQ2xvWVBMWmY3bDB4THBMRTIyeTZkanhLREZnTk4zTlo3YmZaQ3FXYWVqOTZRcTYxYWw0SjU5RTNyMHdPazRZTVVTZ1NpRDU0ajE1OFRtTkpxUHc?oc=5",
    "date": "Sun, 06 Dec 2026 04:55:00 GMT",
    "vu_le": "2026-12-06T05:30:36.388298+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "TSMC Arizona Plant Opens Amid Wafer Scramble as AI Demand Surges - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlBBRk9TazMyM29VSFZvVS1tU3ZXM1Q2NUJxZDVuNXlsX3d1UzdOVWNZX3JvWWdhSDNQbVpwY0xxSF9CSU9IMlNiMHY2R2RKenp0RnZ1QUVreTA1WERvRndYYUpwUVVSVnFCUlktcDk4NTZjWm52X2lyY2QtRFI3a0lKcWl6cTV5?oc=5",
-   "date": "Sun, 06 Dec 2026 05:12:30 GMT",
-   "vu_le": "2026-12-06T05:20:40.996221+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is TJX Companies (TJX) Cheap On Its Tariff Refund Plans And Growth Spending? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZW90MU4wSjFkdGRIVVpLR0pGVThEY1F0cU44c2I3MlVLTmlRWHFoTENuQVJ3NUFJdjcxaUxGc3ZTTjJwYzhONkdCbzQ5YjB1Z0RLNGFYOG1WaDF3Wmd0ZEFvWHRCM05TZ0c4TldwcXJGMy1wYXBWMEJSTV9zMG15a01Jakp5aTNubnd0MFZ3NFp4S0pEdV83dGw3eG01bFNPTVdhQjRXcG4zMmo2V01iaXc4cEtCN2NPZl96Wm1RRl9xZkQ0RFHSAcsBQVVfeXFMTnVyTGI2S2ZFUm93bVFQbWhPaFJ5VmR5b0poU182ZmZJM3lDTXMwT0pTbWdtbEY3a0NnUXdVV2dpWldXVEFsblduQ0JKY1dRay13cVVXOEdIZ0ktcENMaS1nSjVyNnpsR3kzMUxmTEVQNHFWTm5Pb2cxa3BscUF0ZVozQ0pEdm5sbkh1WTRxc1Y3UmZuQXRFRjJFS1ZzVjZibEM1NFlOWS1pVTlmVWZEcHBTemZWVWNuUEI1ZXdWZFBxaDVncTJTdnl6bzA?oc=5",
-   "date": "Sun, 06 Dec 2026 05:14:08 GMT",
-   "vu_le": "2026-12-06T05:20:40.996221+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Dear Synopsys Stock Fans, Mark Your Calendars for December 8 - Barchart.com",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFI3V0tlb0ZwZDktcTd2aUNTYWpzZ1Q2cE9tZUFaeVJ4anprXzlBQ3pZcjlfNkY5VjJjbmY2WWNWcUg5MTZld0dEcVN4OTlFX2JJUGluRERZSjZjQ01yU3diWm9mR1d1b0JVbmg4cGZSNnYzU05kZ1hudFRXVldlWDY3ZGVweUNYUVFMQ0p4ajNIY0liUTVhTV80MDU1am1JODhkVXdB?oc=5",
-   "date": "Sat, 05 Dec 2026 16:06:44 GMT",
-   "vu_le": "2026-12-06T05:20:40.996221+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Archer Aviation Inc. (ACHR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fX0FSWWRjVUxBTnljOGs0OHZnWUhGcnBYdTh5dVUtQkZSYU9sUjdrZlBwS1ExNkJVRUV2WFVmeHhRck40U0FPNmQ2Smd5WFd3OUE?oc=5",
-   "date": "Sat, 05 Dec 2026 20:05:00 GMT",
-   "vu_le": "2026-12-06T05:20:40.996221+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Rogers Corporation (ROG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mc05tYm43R1pSQ1hJOHp4YktadGM0UlYzLUNEel9RWDYzSlFJM2hweEUyZ0VSZVdkTmNkNXRKdExfdlZyZnB0Qnl0ZnVLdW9Q?oc=5",
-   "date": "Sat, 05 Dec 2026 13:37:34 GMT",
-   "vu_le": "2026-12-06T05:20:40.996221+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Opinions de Farzanahameed01(@Square-Creator-a2b5428a04f94) - Binance",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ReTd5bkc4OWw4cS1BNGZQWHkzYmphSUdUcmtrcDZpODJPQkZsaFQzai1STUlKVHRYQkIwbUNPX1FwUWVOR1lBckZqMVVJWXdHYnNCYWNZbUQ1RFhnb3RReFdqT1Z3cGdf?oc=5",
-   "date": "Sun, 06 Dec 2026 01:28:18 GMT",
-   "vu_le": "2026-12-06T05:10:36.198629+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 6, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHEzODhHTUg0Z3NzZUhnV2FxNHJLMG5lNktia0hOaWZmSWoxSEVrVk1GS2kwRkNyZm1JU3J4OUtQWEswWGIwM2t4SFQ1RUwwRC0yWWpDZzF4YU16Wm9TemkzUXY0NU1hRDk4Z2ZZQ1p4YWoycXFsd1NSeWxhcXh4WjNjRk91UzdoemhPR3VWRE9Mb3VQQk1wUGpxVDlLd29wbGotdG55dEV4cVZL?oc=5",
-   "date": "Sun, 06 Dec 2026 05:04:32 GMT",
-   "vu_le": "2026-12-06T05:10:36.198629+00:00"
   }
  ],
  "erreurs": []

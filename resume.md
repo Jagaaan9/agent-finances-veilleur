@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42650.88 EUR, jour 6.89 %, mois -37.02 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42654.67 EUR, jour 6.9 %, mois -37.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Actualités cryptomonnaies : Anthropic et OpenAI affirment que les failles cryptographiques détectées par l’IA ne constituent pas une menace immédiate - The Coin Republic
+- [Marchés mondiaux] 'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade - Yahoo Finance
+- [Marchés mondiaux] When will the market rally? Here’s what Bill Ackman thinks - Business Post
+- [Banques centrales et taux] Baisse des taux de la Fed en 12/2026 ? Pourquoi les marchés anticipent désormais une hausse - WEEX
+- [Crypto] XRP price at Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] Ralentissement de l’inflation en zone euro et robustesse des données américaines : le dollar s’annonce en hausse avant la décision de la Fed - VT Markets
 - [Banques centrales et taux] Action MU 727,08 $ : Fed et Broadcom mercredi - FinanceFeeds
 - [Intelligence artificielle] Macquarie Stock And Other Lenders Backing AI Data Centers As Chip Curbs Bite - Yahoo Finance
@@ -450,11 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Japan and Emerging Markets lead global equities as market leadership shifts in 2026 - IFA Magazine
 - [Crypto] AI's growing "cry wolf" problem strikes again as encryption fears spark $200B crypto rout - Axios
 - [Anthropic] What the Anthropic IPO Really Means for the AI Trade - InvestorPlace
-- [Intelligence artificielle] Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail
-- [Intelligence artificielle] Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Globe and Mail
-- [Résultats d'entreprises] Cybersecurity Stocks Surge: What's Driving The Positivity? - Howl.Link
-- [Pays émergents] Share Prices, Stock Quotes, Charts, Trade History, Share Chat, Financial News - London South East - London South East
-- [Défense, énergie, matières premières] 3 Space Stocks To Watch In December 2026 - Yahoo Finance
-- [Marchés mondiaux] HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance UK
-- [Chine et Asie] The Case for Selling Chips to China - The Free Press
-- [Résultats d'entreprises] NBIX Stock Slips As $2.9B Soleno Deal Triggers Fresh Drug Saf
+- [Intelligence artificielle] 
