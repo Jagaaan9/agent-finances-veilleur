@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43308.86 EUR, jour 8.54 %, mois -36.04 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43101.04 EUR, jour 8.02 %, mois -36.35 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] From CBOE's 14% rally to COIN's 35% rout: November's financial gainers and detractors - TradingView
+- [Chine et Asie] Anthropic proves Big Tech can say no to China - Washington Times
+- [Petites valeurs en croissance] Tech Sell-Off: The 1 "Magnificent Seven" Stock Most Likely to Double by 2030 - Yahoo Finance
+- [Petites valeurs en croissance] Millrose Properties (MRP) Stock May Be Undervalued As Earnings Stay In Focus - Simply Wall St
 - [Anthropic] Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - The Globe and Mail
 - [Anthropic (FR)] Anthropic, OpenAI et Google ont suspendu des travaux sensibles en cryptographie sous la pression de l’Agence de sécurité nationale américaine (NSA), selon des sources citées par Reuters - Zonebourse Suisse
 - [Anthropic (FR)] Intelligence artificielle : bulle ou pas bulle ? - Valeurs actuelles
@@ -454,9 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail
 - [Intelligence artificielle] Nvidia's China Dilemma: Did America's AI Leadership Accelerate the Rise of XPeng's 750-TOPS Turing Chip? - EVWORLD.COM
 - [Intelligence artificielle] Micron Technology Has Incredible News for Investors. Is This a Signal to Buy the Stock Hand Over Fist? - The Globe and Mail
-- [Pays émergents] Top Tokenized ETFs by Market Cap - Coingecko
-- [Marchés mondiaux] Stocks to Watch This Week: Broadcom and Costco as Fed Meets - JournalArta
-- [Intelligence artificielle] Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail
-- [Résultats d'entreprises] How Raised Profit Guidance Will Impact UnitedHealth Stock - Yahoo Finance
-- [Défense, énergie, matières premières] The Pentagon needs another $45 billion to replenish its ammunition stocks - UA.NEWS
-- [Banques central
+- [Pays émergents] Top Tokenized ETFs by Market Cap - 

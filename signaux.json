@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T20:10:35.094062+00:00",
+ "mis_a_jour": "2026-12-06T20:20:34.998147+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43308.86,
+   "prix": 43101.04,
    "devise": "EUR",
-   "jour_pct": 8.54,
-   "mois_pct": -36.04,
-   "volume": 536.94802129,
+   "jour_pct": 8.02,
+   "mois_pct": -36.35,
+   "volume": 539.11460859,
    "volume_relatif": 0.95,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "From CBOE's 14% rally to COIN's 35% rout: November's financial gainers and detractors - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPemp4LVo0Vng0YUV3Z1doZGN5eWpKa2xKRFMtWlIyU18zT3ZrVUtlcGJSd3g5VmlpSl83eXlLamFZYnhRM2o4SVQ1dVFMS3JubVJBSm9nT3BOa3R5NVhucXB0UF9VZGxlVmx5VzU4b0dqS2NQMlg3dmtobjNmUlJhUW1ZSExqZjZOVVJaV3YzX3B4bnlRdjZ1VGRtZTdoU0JvMGtXUnpvbzlEbkVYZEtMQjlyY1BrQklhWk5CNEtWUlo1YXZZY1VJY1pITjdKMTNKM2NfY3BJcGxxd0hpR3c?oc=5",
+   "date": "Sun, 06 Dec 2026 20:05:50 GMT",
+   "vu_le": "2026-12-06T20:20:34.998147+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Anthropic proves Big Tech can say no to China - Washington Times",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTY4a2t4b01jUHgtSnlqUjRxOEF4STY3UllWUzdCZVF1SHRhMld6OHd5dDEyeC1uZnFpNTRlek9YbDZGMXRKajlEdnBackRuV3hXMElZTmhZbGpsdDN0N3l0QmkzbG5IX0hMTG5palJHTUJBMUQ2YjU4bzhvRV9fNTB4eHJXbW1hRFpDbkoyZHg?oc=5",
+   "date": "Sun, 06 Dec 2026 20:12:52 GMT",
+   "vu_le": "2026-12-06T20:20:34.998147+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Tech Sell-Off: The 1 \"Magnificent Seven\" Stock Most Likely to Double by 2030 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLWgzTlVvVVVwVDF6MVJRUkVuZDFGdEdFR1RKTmZxQ3BTRUF3bzFKYkRCa3JoZG1oMENnVjQyS2xvNE43NVRoYk9UWko2Qk9JZ1d6QmRyZ2pMOVdKTUR2LXRCdy1heEhYb3k0emVjUERxZklQd0NWcWxRaW1zNWhqTzVDZGwtcjhEOUxfSEU5aGNaOVRVVHc4?oc=5",
+   "date": "Sun, 06 Dec 2026 14:50:02 GMT",
+   "vu_le": "2026-12-06T20:20:34.998147+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Millrose Properties (MRP) Stock May Be Undervalued As Earnings Stay In Focus - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb1AzUzV6Z3BEdXdUaUNfQmhVbC1EMHp2UHhTMEg3cE9Na1pIc2kzeV8zNVRtWmtGRHB0ejcwLXNvaGtkWUs1cFgxUkNPdFNyUXN1dFU0UkI4VHdOUU1qZFlYOE9KS2Q3VkpBcDJ0eDZPRnliOEctUGs3dkFscEdtTm82RWtnZjJVSTdaaE05S0o1VXR5RlgxcTJlR2xIdWtyOW4zRHhZeTVKNnI4SlIyZW12SUJVajQ1bFByRElhRHA3ckJwd2RrTlVmZ05QTXJSbHViR9IB2gFBVV95cUxNc3NxZnBURzNNZV9MdjBnZEw2MnVvRFdYblphU2tIcVI4VWdnSE5SNEh5cVpZNm5Iam1ScmhZemdubGpTNUlERU1zcnJPRGctUWxabmZNVDVWVW4ycDZMSzc1N3phTDEyWUJFQnB1WVg5YXF1LXVJOWtITGlXd0tNZnd3dmhXWGMwaTRZV2FJMERsTDN1UkF6a3ptOVBNcFM2SUlQaVYxd2VmQ0MyVEVUMVRKSTBrQUxJRlFYeE1Pc09wYUpYbW5mUVRabTNhLTFiWlRqNlJEV0dwQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 20:10:08 GMT",
+   "vu_le": "2026-12-06T20:20:34.998147+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVEw4dVRhampiWW4zSVFGTjEzelZTMTZMUzFKWlE2WWNFNWhBWWgzMHh4OXRleFZ1ZF9EbUJJSDNlenBBeUxNWlM1cEgyd01NbUwyVDczUzZ1SWJPeE9jMUl0bkExUlp3RGZJZmdhS1BCaXpOQkhIMnprYllXemNvQkl4bFNWVWtjSVFkUjQ5QTU4b2VFVkhqRUhfVk40MWg2NllJZjdpTU5oUmFHbDVIYm1fdUFKSHZod0tYcXlNNlJYRUlPS2h2Tlc0OGliVXU1SjZnWWtWVmEzc09aR3NZU1lJVlJJZDUxYUJTQUNxWm5nZw?oc=5",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9PVE5GYWJ4X2ppbHRjaTUteUxZRXBwVkRVUDZMZWNBREJTRjc3VlVIMDJ1M1lWanFmWVo2SmxrWXBQTmQy?oc=5",
    "date": "Sat, 05 Dec 2026 21:12:52 GMT",
    "vu_le": "2026-12-06T06:40:35.272362+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets - www.equiti.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWgwTHBKbkVna2pqaUNLd2ZUY2t2WlpYSlc5OGhDUFE2bHNuYzZGMGRIaEdSY0RtN2piSXNCd1EyTC1WNXpYS2dUUXQ2eDdSUGJ1VHVQcV9PRlhkQWdsVHI2YnJPSWRUeXJMN08tQUpoZ2dUbGRMQ1FDdVJGZ3MwUHNBNGVieExYdUpvbHhfM2N2WnRHdW56aXJLTkdlcUdJMUluWHotcllVcTJubWNSUFJQd2Qwd29IekQybGxRS1JVZw?oc=5",
-   "date": "Sun, 06 Dec 2026 06:23:34 GMT",
-   "vu_le": "2026-12-06T06:30:36.379475+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Markets Rally, But Vama Industries Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWDB2b09mcVZlQnEtNGVseF9uOWRHbUg4NGV6UEQzYjdlNG5Tazg4dmJLTTA4TW5heUZYcVo0YUJZeDFETUpKb0R1T3l3d2V1dHZQMDRuQXFaZGNpMU9CRkl2NEM0aGxTM3JFelQ2R0RwS0dEVDg0VUViQnFoZGM4akxTUlZPOU5kMzNOUzZLNE11WjUzemdPVTl2TkxPX09DRjBGZUNTOW1TYzkxQWUyLWcwNW1JV2JWOV9aSmJRQWNTSDg?oc=5",
-   "date": "Sat, 05 Dec 2026 12:10:03 GMT",
-   "vu_le": "2026-12-06T06:30:36.379475+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "DAX Will a dovish ECB trigger EU stocks rally - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaWZJUmhjSm94UDNVbXJvd1MzazRiWERMd1hZd3FMdERxQkNuUDhhZFRNTU5BZmVGV3ZKVG9GM202Ulo0QTdpOWMzcHBLSEdkc2NvU0hfblZuMVYzZUlieENJcUtnbXRVdHhxQXpoTE1GOEFrbjB3VERrUzdwRTBJcTVtR01rNmNua1NGVWtJR1I4THc?oc=5",
-   "date": "Sat, 05 Dec 2026 17:02:42 GMT",
-   "vu_le": "2026-12-06T06:30:36.379475+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Crédit immobilier : le taux moyen bondit à 3,66 % en novembre, le marché bascule dans la récession - Breizh-info.com",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMkoweHRpSktqZWZlVDFURVZMUElBRzZydGFacFAxZjFCLU9zU2UtTWZnLUZ1N3RocE1aYlBmUWlpWnd5RXV4TEs5eEcwMmxEMnRKV2NiYU9rdks3d1M0WGlPVWpDdUI0UDJGY1JrR1RabDRSWFFXa2JzTTZHNWxFRVlqdmY4Zm9UN3JBUGw0VENCb3ZCaWJvc0VDWWV4RUxIbk8tcy1KcnJRbVZ6elpjVnpZaEc3TTQ5TGRsQUQ0YjR5VkNBd1dyOFhLSS1FMDg5aGlkekpR?oc=5",
-   "date": "Sun, 06 Dec 2026 06:22:30 GMT",
-   "vu_le": "2026-12-06T06:30:36.379475+00:00"
   }
  ],
  "erreurs": []
