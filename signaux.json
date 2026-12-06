@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T22:30:35.208931+00:00",
+ "mis_a_jour": "2026-12-06T22:40:35.943943+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08172,
+   "prix": 1.08182,
    "devise": "USD",
-   "jour_pct": -0.09,
-   "mois_pct": -3.58,
-   "volume": 458,
+   "jour_pct": -0.08,
+   "mois_pct": -3.57,
+   "volume": 516,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42622.47,
+   "prix": 42319.14,
    "devise": "EUR",
-   "jour_pct": 6.82,
-   "mois_pct": -37.06,
-   "volume": 585.01067181,
+   "jour_pct": 6.06,
+   "mois_pct": -37.51,
+   "volume": 588.81997583,
    "volume_relatif": 1.04,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNSWZRdjVXN0ZoTWpraHg0dG9lQmF1MHN5cnBiaDZDZFBNMFJzQnNtQ2c0OGxRRWV2N1Bodjl0RVVNZWYyRWlucmpYbThTczk1cjVBOVNZckZRZUNkd2pqYzFmZU1NRW1lOVVZcUpDaE93THYydWZrcjIyX1JRZC1GZTB3OXhINlRwZ01hWG1QeTBISEVQQVc3WkVKYi05SmJHaGV5SlpjRjZSalRlVUJZMWFSOXB0Z18xZnp1SHJNeFNtaklPbkc1VmpuZElrNDhST1FoeEgtM0NPLVdrbThaWXZFY0VFR0tRc0ZMWUVBWjVYV0duTmNZeFNwQndaVjIwd0hGdEpZRXVreVhJY0RlZmhza3I0RVM1MVZONURsOGhwQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 22:22:44 GMT",
+   "vu_le": "2026-12-06T22:40:35.943943+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "US stock markets to launch overnight trading late Sunday - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSG9MTjduU3ExYTdvUmV4Znpidk1xUHVsb3VqclN5VVdQcmlhczJXOFBCdnB6VmtaZlFEN09BOVkyZUZUZWJjMUZYSGJ2QVBfeFdVc1BhRDFlVU1sMXRsSVVZUmdnUHp0THZrdDkyR2p5N0h6UnI1QUFqZFFYTU1NMnItUndmUHFJUDNPaFFYOEM0UFZ4ZU1JRE5YM0JfcnVBMHc?oc=5",
+   "date": "Sun, 06 Dec 2026 21:34:43 GMT",
+   "vu_le": "2026-12-06T22:40:35.943943+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why S&P 500 investors may want dividends and cash - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uSXZMajRkcVVCNXJPRTNXaUVuclhwUW5kWXdBeHJ3ejlQeGVqdmNkdDlIQXc3T2dFR3VPTlQ0TTRZRWFnZnlHTDhvMkpxQXdfbGxlQ0lHQTZrN3pIRUZUQ2hCeEdDbm5NYVdPQ1BzNGZza0dlWHZGbWxmZUM?oc=5",
+   "date": "Sun, 06 Dec 2026 19:55:49 GMT",
+   "vu_le": "2026-12-06T22:40:35.943943+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "L'Europe dans le rouge vif, entre élections américaines et déluge de résultats - Bourse Direct",
@@ -6446,27 +6467,6 @@
    "titre": "Why Did Google Stock Jump 7%? Alphabet's SpaceX Computing Deal and the Return of the AI Trade - BBN Times",
    "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb0pNSnptOXFEX1ZqMS1WMW1MR3hhd1Y0dl9YZl80YmhIMzBhYXN4QWp2S2FYeDZSTGttRHh1bk1GNHJXS1JQTV9DMW9jMkV3Y3dZOHNVd2FmeC1sMDFhUGFwTnN0OUZPeG81YXM3LTNLZW1MOUxuajlSa19Pal82VlJ6bw?oc=5",
    "date": "Sun, 06 Dec 2026 05:27:52 GMT",
-   "vu_le": "2026-12-06T08:50:36.035353+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Intel Stock Outlook: Can the Apple Foundry Deal Justify INTC’s 250% Rally? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUW1Cai1mU1FWR2h6WDBlMVpaQ3owUEpETXV6dGp5Y0FGdmJxQktrb1ZORUZmSWIyUVo2Q1g1cU1QX0dmZGw3cnFfT1FyVUhkVWtNUkx4dE9rcHFadC1tUXo4X19COVBXZmNkTVFJbm1JUGNERjN6cF9GWnlNREpSN1VTMXFzc01sSmpkNndONkp2MG5Kc3VjTzNZTlZGdk1DSUxvTGlQNUJXVGxpQ2l6SzljWm1VaE5a?oc=5",
-   "date": "Sat, 05 Dec 2026 20:20:49 GMT",
-   "vu_le": "2026-12-06T08:50:36.035353+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India's SpiceJet auditors flag concerns as airline posts $76 million loss | Reuters - Howl.Link",
-   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1DTHNxNWNGc1NzZU1Zb0NKWkl4VWxNeWdGWDNCbjAzTWZWcTRYYkZBWlJueHRZNnl5SzFN?oc=5",
-   "date": "Sun, 06 Dec 2026 06:57:10 GMT",
-   "vu_le": "2026-12-06T08:50:36.035353+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "IOC plans India's first green ammonia plant by an oil company, approves Rs 16,649-cr projects - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQlVtVTE1X1VLRDRUNExhMTJCMHFDLUUwNHd6WnNiRkhlUHpaY01UWW1HSC1tRWJXbGk1UWVtNjcyUXlVMkdGWFNNS044OGdzeXk4dEk1ZTQtZm5hTnpfSVAtT1ZNeGdja2xtZkJWOVBjY2dDSXBVaEx3VW4xdndMTEs3eUhGVGVSUndzMWFBSXducF83SHFCQndQTmpkTGxNVy0wd2xKU2RqME9YMU8yMWFxUTg0dkpNVTBTX2RtYmhpUDNNeWt0djBWSUREcG5uUjVPVFdURnBaVzdkVFVPSzJ4UdIB6AFBVV95cUxPVkppd05wVXJFRTZVTmpkMTFVUjBJbkNIMHNNSzIzSFI4MlpyWE9yMTkxQUVWckk0SjYyc3NzVU1lN0tmdV9ZYkNJRGxWek5wcjZvY2hYZEhpa1d4SGRIWjJxcnQ3empmeFFiWE9rOU54U3Z6empxT0wydjhyd1BnY1M0TGpDRzJFZnEwbXFHMFpqeERwbE55VThOQ1h2UmtfcWQtdGhNTUlWNVNRNmNOb00yS19HM21sUmRBeGcxZVJkMnUyN2w4enpsMnJqUnd3enRMcTFqY0hTNXEzRGExMjdabkEzQ3Js?oc=5",
-   "date": "Sun, 06 Dec 2026 08:40:50 GMT",
    "vu_le": "2026-12-06T08:50:36.035353+00:00"
   }
  ],
