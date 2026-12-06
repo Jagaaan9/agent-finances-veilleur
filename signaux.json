@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T10:50:34.929180+00:00",
+ "mis_a_jour": "2026-12-06T10:57:35.186916+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41574.61,
+   "prix": 41696.35,
    "devise": "EUR",
-   "jour_pct": 4.19,
-   "mois_pct": -38.61,
-   "volume": 119.99165331,
-   "volume_relatif": 0.21,
+   "jour_pct": 4.5,
+   "mois_pct": -38.43,
+   "volume": 125.91582841,
+   "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic IPO: Valuation History, Share Price & Date - www.equiti.com",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkRYYTdvM3IwLVlTRC1FUm1zTnZ1cDJCRTRiZkl0NW83bDVzSEt0bmJaNkUyWDFUOWtnS3JoWVE5ZVZFdmJhSW5rSnZod1NTS1VldHJYZU5xTHFRTjdMQm1pMmtwR2FDRXBhYVE4aE1BU0RZeXlNMEMyWXluVTZEY0dRRUV4bGZ5WldQUXU0amlXQjFHQnFv?oc=5",
+   "date": "Sun, 06 Dec 2026 09:29:41 GMT",
+   "vu_le": "2026-12-06T10:57:35.186916+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "NVIDIA chips train Chinese satellite AI linked to Iranian strikes - Interesting Engineering",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDRCeWkyUmZWWTJBZ2VEYjI5aHc4OGRIa2dSOFFkdVZVcVhQU2dJcmtoYmFpRkJyRDMyTkVtN0FPVEs4MElnQmpBNGVIUEpCazlhdnRSb25SZUdfZ05adjJqRkhZVlJkS2oxRFNLUTE0V3NwZnMwdGc1MHVRZjNDcmszZHRqSEk?oc=5",
+   "date": "Sun, 06 Dec 2026 10:53:00 GMT",
+   "vu_le": "2026-12-06T10:57:35.186916+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Akara's first online auction tests buyer confidence in India's art market - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON3pmTTB1RXlORkJOZkdqYWpWZGpEZW5rbzh6YS1vdXE3QUFqQ0sycHJEcjBkVEtJdHVnZWtCbjdkOEVaNDFHeHNtVUQzQnR4OFNHMTdKbjFBRlN1cGc3ZXFnc292bXZIS1pEVWVZakRvazM2dEV1cXlFQWkxMUQ5U2UzNGVFcWI5U1Jla0VLMG1qd1NRdXlSTHZ0bmZGQjlWM3BTSnpqbE9YcnJUV2hzUHZONGRQQ3VyUkhJRF9LY1ZRME90dEhRSWd30gHKAUFVX3lxTE43emZNMHVFeU5GQk5mR2phalZkakRlbmtvOHphLW91cTdBQWpDSzJwckRyMGRUS0l0dWdla0JuN2Q4RVo0MUd4c21VRDNCdHg4U0cxN0puMUFGU3VwZzdlcWdzb3ZtdkhLWkRVZVlqRG9rMzZ0RXVxeUVBaTExRDlTZTM0ZUVxYjlTUmVrRUswbWp3U1F1eVJMdnRuZkZCOVYzcFNKempsT1hyclRXaHNQdk40ZFBDdXJSSElEX0tjVlEwT3R0SFFJZ3c?oc=5",
+   "date": "Sun, 06 Dec 2026 08:52:35 GMT",
+   "vu_le": "2026-12-06T10:57:35.186916+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "The Jerusalem Post - The Jerusalem Post",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JVVh0S1FpNTdULWtoOU9CVVA1V3BZN0tmS3JGTzdsTHVOUkRTR0k5cURQNkhUQWVpUi15Y0Mtd2taZ0hrY0tidnRBOVFhUERNUktGQWxlWGk?oc=5",
+   "date": "Sun, 06 Dec 2026 00:33:46 GMT",
+   "vu_le": "2026-12-06T10:57:35.186916+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's selloff won't rattle Treasuries - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjZQYml1eEZJNTZ1c1NyNUh2Wl9xeGNFMmJhZ2dDTjFJdXN1VTNNaXJHT0V2dV9FcmpqTGxCa0dfRXlNYnlUVFQzUFZYenJGUHJlV0NIeFcxOU9DdnQwMHJ6SlJUQl9UcTJMYlVTNDdicTl0OFRZNlpMeWdlejVfX1VYb2hxdEZXTC1qRUw0QUNEQ2MwYVItTQ?oc=5",
+   "date": "Sun, 06 Dec 2026 10:45:00 GMT",
+   "vu_le": "2026-12-06T10:57:35.186916+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Markets Rally, But HLV Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0Mxd05JSmVOOG4tQ0czMDJTT1pNTHJwdVJDdUVyVy1wemJrbjN5RnFVWjR1QlRLZExRcDlyMXpacmRxMDhmSTZzenNpQWFBSExBc2FyQWNDOFotQ3pacGNLZkdCQ1FqVDVkYUMtVG5XaWtyQUFNR1Z4ZWJOWFVQZ054V21ZUEwzQ1RBcU9HZC1aUGhQTEh4N0h3R0s1OWhQcVBiTDAzZlBDbXdwM3NNXzQtc1E?oc=5",
    "date": "Sat, 05 Dec 2026 01:01:06 GMT",
    "vu_le": "2026-12-05T21:30:35.073749+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate » - TVA Nouvelles",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOHNRV001ak1kTnhyMkJEUnJPU2VLMHl5eDUyWFR3bDI3eDdEQ2lBVVUzVE1KdUplcFBHWTJkc0t1VGlmbl9ldEVxYUpXT3NzTHlhVnVqMkNUbTlydWlKbFA2SUpCazVJcG5VNUlNbXczY1h2WXBjdHhId0g0eWdublB0LWFMQm5Uek93NlJwcW1BaDdZZU5RNFlXZURiWnVkQmxBS1Z2YlRFTVdKNG5JYlh0bmJPT3QzMmd2OUt4RHBlTFpoM0wtZFhhdk1WRXhjRTZsRm9WdDZjOVhTeWNpQw?oc=5",
-   "date": "Sat, 05 Dec 2026 20:25:57 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "S&P 500 - Les actions en vue vendredi: Microsoft, Nvidia, Oracle, Coreweave, Nebius, Docusign - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY1NQTkpBLW1zODhxbE5SX1RTSnhfbkNRVXVrNk1JZTgwcGVFa1ZwTEF6c2RFN19xNGtKWE5mcjFYUzY3cS10blVZWDlnOXJ3NDJVVi1zYmVlQmdfWGpOdG9xX0xNZTg3dGJrRjhRakc4SUt1MUNSMzFzb0pfLVJ0M3pYUk9rR20yczB2OHJVcVdrcmNDSTUzMEFJOGR1MEhJbGt0Nl9iZGdoazFjOThOeXNYZWE?oc=5",
-   "date": "Fri, 04 Dec 2026 21:22:00 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "CoreWeave (CRWV) Faces Wall Street Reality Check - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTW5SS1NjU1F5M3FYekpZNGhGOG0tNkl3TVFzaldDcDJSSzQzeTJUVFNTd2lieVkydXZZTl9FZzlYZHJudlViaGRLNXVYX0tpVUNfWVBMa3Bfb0d2SUlXaVFQS0NqdlN3cEwtM3FYWGo0Z3I5cXdITzRiRzhZUGJlbkVJNFh4UnJMc3VZWkI1a2YxRjVmNlYzNktSZHA4UQ?oc=5",
-   "date": "Sat, 05 Dec 2026 01:47:00 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOelI0VWxKRnREdXhhUDI1c0VWUWZHbzY5US05YUo0SnhPblJSZ3hNeUloNmVNRVlwM3VTeURDRExEUXFNUEFxTHZ2WWI4Vk01cEppQlZvMzdLSExmZHM5MlNGdjdSOURKdkFWWTZEaXJYX09acWI4YWE4eFFHYWJFYWRJa3dPbENqTS1KRDFCendxQ1BMTTVzSjI1NDZkSWFlZWtsNDFJbXZRaF9YaVNEMlRBMWZWdGNBamNz?oc=5",
-   "date": "Fri, 04 Dec 2026 21:34:50 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Bitcoin : La hausse des taux se confirme - Cointribune",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45Q1gtX2lqUzBNRVJkZ2JiRFVDaEhVZ0hGUFBjVFpxUGhVRzJBWGtDYXpnMGZ5aFVwTWVmdDBFYTVrRTRlbUNmbHJEZmc1djBlOEZyd0pPaWNsMzBaUk5tMGlPY0UycVZQT1RqRnJkVlduNXVFVmc?oc=5",
-   "date": "Sat, 05 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
   }
  ],
  "erreurs": []
