@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T13:00:35.131701+00:00",
+ "mis_a_jour": "2026-12-06T13:10:36.396276+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43099.89,
+   "prix": 43238.44,
    "devise": "EUR",
-   "jour_pct": 8.02,
-   "mois_pct": -36.35,
-   "volume": 301.1352114,
-   "volume_relatif": 0.53,
+   "jour_pct": 8.36,
+   "mois_pct": -36.15,
+   "volume": 320.26447517,
+   "volume_relatif": 0.57,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,62 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Swipe right on androids? China proposes rulebook on robot romance - WMTW",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnZtYWJvTGJMX1NKV2lFQXpJMVg4aVpNaDJaa1o0YmtyelVzZUVOdG5FZnBjOC1kaF9sU0htcnNjRmF1NVpHeW9sc2ZZZlJkT1YzcWZPb1ZHeHdQd0phX2Q0TnRnTHZNSjdNNm1rZnZEQ0pYdF9hTk9oRjY5bzhodUhkeEJxWWNNUE90UXVveU96SFEyci1aWUdiREt4V0U5NThMaDV5VWhnUzZrSjY0d2ZB?oc=5",
+   "date": "Sun, 06 Dec 2026 00:24:00 GMT",
+   "vu_le": "2026-12-06T13:10:36.396276+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Amazon Q2 Smashes Estimates: $200.6B Revenue, EPS $5.75 Beat, AWS +37%, $220B Capex, $3T Market Cap - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMXU1Ml9ULTdJZ1RPZHcxVTZiUVJPX2JiNDM5cGZDaC1PLVg0ZnI3TE1fLWR2UGlOOFp4cVNXQTBtNmdYemlPc21SZGhyZWdJVF9tT2V1ZDFZeGowUGxTTXk3cHJmQ1FyS0JsVnZXeG5HZE5rQ3hrVWJXRGgzN3FlS1FPVjBvamdpQkdQNHYwVm03WHhLaWRTREZMZkZsZkdzSnJ2UjgtalR2OUU5dS02WmhiMGVlZERZdzNIYjdNWlM1Vmc0RVVzTDluclNzaWVyaDBvU1hIMEJvck1BZUxqSzVpLWQxdV9Yb2gycFA5MU5tTk4weXFNWTB2Mzg?oc=5",
+   "date": "Sat, 05 Dec 2026 20:10:22 GMT",
+   "vu_le": "2026-12-06T13:10:36.396276+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Cheniere Energy (LNG) Could Be 3% Undervalued As S&P 500 Entry Draws Focus - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc00zZFBXSVJITUpTOTlQbS1TOVFyZ1JCOHBBamxQSWJuU1FWaVVRb25JVUM3ZkxaWnlHZVhqNXoyYWFDR094T25GTUJxRE10NzBHeHFNay1QRXozTmVka1ZrREIwS1pIV24zcEJkZHpwUjBCTG85NmtKUnpZaGVkcFRQczE1Z0Z3Qkg4OXpqVDd0dnQzZ2U4NVRkUm5VTC0wbFp2a2ZWcEFURkZsYkNkR2lSVGhpUzI2RGdWMk94aXJ4ZmFfNTNQedIBzgFBVV95cUxPYlpvVUtudzhoVWtJdTJXckpDLVA0d3JaRnFIWDB1RW1wYjg4bEJMZVYzYzRzOUhvaHc3TUlDclR6LTcyelREUmVYZ1RVWGd5aVZESEVZQ2p3Ny1WQTB2bGZHRjBpWkRESHBkaUlCY0JXd1VkRGJxSUM3Rkk2a2F3OFlDQWpsZ0lPZFBMX1pLeDAxekNlMF96RmZfU0VZQ0RfamdsSVc3TlNMc2tKXy1GTHJmdG5sYXJkdjFDUWNWRkFvRVJkcGlPTUQ1ZzNYQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 00:20:07 GMT",
+   "vu_le": "2026-12-06T13:10:36.396276+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Booz Allen Hamilton Holding Corporation (BAH) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YaGNmNG52bkNRNXRObjdobTU2UjZlY1pOMFl5dUQzQUpRWk42R0gwXzNZQktXdlh2Q0lUbFdxdHdCc1c3ZmdMbmYwYmt1cHBH?oc=5",
+   "date": "Sun, 06 Dec 2026 11:34:51 GMT",
+   "vu_le": "2026-12-06T13:10:36.396276+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGwxZ3NDelFUb3ZnWkk0U09Jb0V2d0g5b2VvTU91djNIQjNuTXRLb3k3R3lVbW1zeU1aZy1MWnlEMmxRcnRMQ2lHZkY3VkxFUVRkbTAxRnFkRHFqYW1OVnNOQmxSMmE5c3piODJpVjVoR3BFTVJLSWJGYkNjWnZlejFGTklYREJBNThUaWEwa0JSZnFuby1iQ3RnRjBxaklrb1h0VDVsd24zaVE3?oc=5",
+   "date": "Sun, 06 Dec 2026 13:05:33 GMT",
+   "vu_le": "2026-12-06T13:10:36.396276+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 6, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjRNWUI0dkZZSl9IOVA3X2QzV3ZZdmlidm5fNG56YUpyWUd4Z0ZNWVlUMWZzalJGcXFMVVk0c0VrWUNZaG1CZDNDbEIxTlFra0d5WE5ZSFVwODVWUHp1MVo1eGk1bHR1VHhOdTVkVUxaemZsQ0JQTjBoMkNkVGU1ZkJ0VVpQMnRyeHBEV1pyVTFoM2g5QnNLMkxpS0t1aWc3ZEg2My11X1FrdU5aYi1ScTZRVQ?oc=5",
+   "date": "Sun, 06 Dec 2026 13:07:33 GMT",
+   "vu_le": "2026-12-06T13:10:36.396276+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Loss Could Be Gold’s Gain: Peter Schiff Predicts Crypto Collapse Will Send Gold Higher - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUXRmNHB6aWdCTUg1Zk1DdzVxYmVBUlhxN2VXWnRGejhHWHp0aEVBU0tTOGRBUjhwTWp1eEViNkZYVlpsb0dETGRZQjVBYVREMU5FQjFWdHViWU15NFFyQmtVZGFrOUU2dGtpYjhncG1vWmpDWXFzUTVDRXZZTGIycVpiNmNsNDJ1Sm5BdDJhM1REZTJmcmhoMQ?oc=5",
+   "date": "Sun, 06 Dec 2026 13:00:05 GMT",
+   "vu_le": "2026-12-06T13:10:36.396276+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN0hxREV3aHBzaEZLSXY5RUVOUmlLSUhZVG9sREcwUzFSTm5QR1FVTGVJdXkxQWQwdXY3ekNuNTlLNlo4dFhjdFBkN3NpSG1oekNwQzFTWlg3ajlSc1RPRjNBbXp4SUdwcFNrTDBpbHVzWE5SN0tZQVMycHJLSVEyU2J0Q1NlYmdFQ1owTUJScjVERld3RlJVT3F2ZWExVnNfUHZV?oc=5",
+   "date": "Sun, 06 Dec 2026 05:13:00 GMT",
+   "vu_le": "2026-12-06T13:10:36.396276+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing. - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWnQ1bzIwQ1FtUkpySGtGZDR3UUpsN2pWZmpxaFdBSU5vNEI2amRfVXhGX0l6bGZTY1dSRWlScURFUWktaXVINFBrUzlRSkdwMlF5YVVMUzR0T3ZrVHF4R0VNLVVZTXE5dlRBb25RN3I2NlNZNjFfR3pEam5OQWJRQ09VWFBrVWxyOUxsX1BLQ2VfSUpJTDRLbXRiMA?oc=5",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMTZPNld3QWhOaDNUcHI2QW1ZcGFRMjNVempnTFN3TmNweTFIXzhyWDlPTUhKWC1WTXBWNnotdmVSSUV4a2tFclZwMUx1a0piYnY5M05FbzlNa3J2b2dudUlZRnhhQUNxZGVMWHJCNlRpVGFFcG1TbUVCTVQ3ckJtc1hFb0VvX0s0akt6a2NrMEFiaUxsRTFlTjhieGRQVWdOTkt4MmJGLWdJamN5R242T2t4TVpLUHUtTmRwNzN6ZjFPSmfSAcMBQVVfeXFMTzE2TzZXd0FoTmgzVHByNkFtWXBhUTIzVXpqZ0xTd05jcHkxSF84clg5T01ISlgtVk1wVjZ6LXZlUklFeGtrRXJWcDFMdWtKYmJ2OTNORW85TWtydm9nbnVJWUZ4YUFDcWRlTFhyQjZUaVRhRXBtU21FQk1UN3JCbXNYRW9Fb19LNGpLemtjazBBYmlMbEUxZU44YnhkUFVnTk5LeDJiRi1nSWpjeUduNk9reE1aS1B1LU5kcDczemYxT0pn?oc=5",
    "date": "Sat, 05 Dec 2026 04:26:49 GMT",
    "vu_le": "2026-12-05T23:00:34.821104+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Partly Owns Nvidia's Strategic Ally, Has Military Links: Report - NDTV",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOajhtMWJlWXZQNUlXUXJFekt1bm1MdnE2MHpSN2JHWFo2TnJJaWFsZ3hGand6WkNYQ0RuVzJtSkZrenhqVi1ZUGR1RHNMM2pub2F6eE1BYWNubXVLaWlObUZGcWtJMzhPYXM0eW9TV0R3eXNEa1Ftak1YSjdJN3RscklnLXQ1SHRMazRJcHpvdi1nQmxubllucW9BWTdadmpESTZmNEZJNXBOeWtRYmVveEZFTGdvSEF2NmE5N2ZtZmVCSXlyckHSAcYBQVVfeXFMTmo4bTFiZVl2UDVJV1FyRXpLdW5tTHZxNjB6UjdiR1haNk5ySWlhbGd4Rmp3elpDWENEblcybUpGa3p4alYtWVBkdURzTDNqbm9henhNQWFjbm11S2lpTm1GRnFrSTM4T2FzNHlvU1dEd3lzRGtRbWpNWEo3STd0bHJJZy10NUh0TGs0SXB6b3YtZ0Jsbm5ZbnFvQVk3WnZqREk2ZjRGSTVwTnlrUWJlb3hGRUxnb0hBdjZhOTdmbWZlQkl5cnJB?oc=5",
-   "date": "Sat, 05 Dec 2026 02:24:00 GMT",
-   "vu_le": "2026-12-05T23:00:34.821104+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakVUMEJFeXRnWlVsNFNXWmlQZDJhbDQ3WE5ZNzR2Z19HazBYRS0xTV9sZ19Ec0NfYkNuYVVYbWlEc0pWVEJIN29nTjdESVRVeUlEUFdjQmIyOWFqYUhBdzRsQ2lFTzFyRnIzRW9XTTdBMi1EVWtKaFd3b0VNeGhWS0t3WENtbDBmd1RGc3NDcUFaS0JDak1zeUlzYXh2QWs1SVFHbzhlMVFXV1hwNlFnYkhjVXBRRlpoUTRTQ2owZmFxamVGNGk3TVAxVQ?oc=5",
-   "date": "Sat, 05 Dec 2026 22:55:02 GMT",
-   "vu_le": "2026-12-05T23:00:34.821104+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Archer Daniels Midland Sees Strong Margins and Biofuel Demand Heading Into 2027 - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZl9CV0pCUUttR19HQmRqVU1YZWFYR0pzZkJ6czhkc3lKSW1WTlBRb1BubUNIdndWVHNtVjU4MG1nU0ZmRWdYNWxLNkdtOGttWlNiU3psdEVmTHYtNEViRkhJaVQwaDdxNjU5b0w2VXdlekx5ZFdyQzhFNzB1T0F6andzSEhJN2RZaWwzT2V6b2R4WUxuQnZISFhneHY5RjlOLVA4OWtZMjk0UVhkN3gyaUFSR01BSFRsSFBHalh2U1BGQmRqZGxsSzRBYlIzSzRscVF5bUtTZw?oc=5",
-   "date": "Sat, 05 Dec 2026 04:43:58 GMT",
-   "vu_le": "2026-12-05T23:00:34.821104+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - WSOC TV",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVVwcnlycDdCVTVZWlJCUHJOYmZVYnJBaWVWMWtGOURHUUdMLTBfcVFvclZfMGhha1RsOE1QMVU4TEFST3owWm5qWUFLdm41LU5FSmJrSEZadEZLdzVnMEJVV19HOFpXbWtGVTJiT1RMQVJmZ2hNTXRvSVVpMWtwV3VhX0lOeTBlR19FaHJualdTb2NoLXc0QkQzdzR3QjFi0gGgAUFVX3lxTE95VXByeXJwN0JVNVlaUkJQck5iZlVickFpZVYxa0Y5REdRR0wtMF9xUW9yVl8waGFrVGw4TVAxVThMQVJPejBabmpZQUt2bjUtTkVKYmtIRlp0Rkt3NWcwQlVXX0c4Wldta0ZVMmJPVExBUmZnaE1NdG9JVWkxa3BXdWFfSU55MGVHX0Vocm5qV1NvY2gtdzRCRDN3NHdCMWI?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-05T22:50:36.659772+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI manque son objectif, les revenus bloqués à 50 milliards de dollars - Pasquale Pillitteri",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmhidHM3dVItZDVlT3AyMXdLZmRmTy1OV2M1a3J3eTFSQWFkZHVFeUtOQTJKdnRFaVpRVEhhMGR6ekpUaV8xSmR5Z25ZQWt5eDZZSkFvcHpKTWJaWUZyakw1S0RvT1Y4eW5yUXFReDBiS2FhY291Q1htdFBBNDdKcjhzbWhKRThuaUh6cE94R3c?oc=5",
-   "date": "Sat, 05 Dec 2026 22:49:02 GMT",
-   "vu_le": "2026-12-05T22:50:36.659772+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les banques centrales mondiales annonceront leurs décisions politiques la semaine prochaine, en se concentrant sur les données de la Fed et de l'IPC - KuCoin",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdWRZWUtJdGxtdmtkVXhyLUw5SFNCLUQ2dzZBaHR1T0JiOUFSSjYtNnM5RS1STW5veUZ2OFAxS2lOeHlRVllRQ3BYY2M5TjctVUNRXzR2UFhRT3ZuV2ZtV2lQMDFlSGRURUQ5UVlnM2c0QUFGTEhwbDdDUEN5TTRmMmlvaG1sU0p4NFZ4ZWJSSmRTdDJXVklOR0MzUV83YXFOalJLS3JuWkIyaVdFczJCV04tV0RxZVZXTzRrQVhudXpzWnc?oc=5",
-   "date": "Sat, 05 Dec 2026 12:44:43 GMT",
-   "vu_le": "2026-12-05T22:50:36.659772+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Unilever PLC (ADR) (UNV.SG) H2 FY2025 earnings call transcript - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2pCTERCTzBWSEJJZGkxZDJlTjFJajNoVzVNTjRDV1ZTaFdPZ29mQlhWNFE1Nmp1VGpIVzJqUDc1eEpaWXBuNHBScV8yV3BEVHc1R05QczdpeG05QUVGNDhnZ0pLR2FyUWRIeWFsRnlQZ2dsYmVRX1NTbDY3UHVZOWg5dXlkTFhBRWRBTDVTY0VQQQ?oc=5",
-   "date": "Sat, 05 Dec 2026 19:52:03 GMT",
-   "vu_le": "2026-12-05T22:50:36.659772+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Colgate-Palmolive Bets on Premium Products as North America Turnaround Could Take Years - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTFc2TXpEcTIyOHdXT3FpMnd5SlNUZ3l5UXBPeVJDQmhnY0tLZFAwLWFta29YbzcyYXluTUM4WHUwRTA0WUJxX0VPOUpIdmFzd2ZIdGJ5dXhvdFZTTEt2UDh6Zmcta2dJMEs0OW5ac1ZWWUsxN2VJb1F5VHl1WmQ5RTFaZWZKVGtQZkJOb3I1aDcwOGwwY0trNEhhMkI2aUZtR3o5b2JTNUE4bjVjdi1aSE4wVHRTV2Z2bkZCUDU4VmZwcjBpeUFmOTFTa0hVWWlBZ2pmeVN1UUVlWEZ4UWJFNWVB?oc=5",
-   "date": "Sat, 05 Dec 2026 08:12:10 GMT",
-   "vu_le": "2026-12-05T22:50:36.659772+00:00"
   }
  ],
  "erreurs": []
