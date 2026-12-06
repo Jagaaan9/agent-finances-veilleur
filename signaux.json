@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T19:40:36.261027+00:00",
+ "mis_a_jour": "2026-12-06T19:50:35.892051+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42645.68,
+   "prix": 42912.76,
    "devise": "EUR",
-   "jour_pct": 6.88,
-   "mois_pct": -37.02,
-   "volume": 523.34737834,
+   "jour_pct": 7.55,
+   "mois_pct": -36.63,
+   "volume": 525.53652796,
    "volume_relatif": 0.93,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Moog Inc (MO7R.DU) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43Qy1ZbXg0SnNqaGluWWkyRjkwTWQwOFFYZEdXY3VPN2VPLXBsa0RrMmRDRHljUW1RVTdhNGpJU3k3NGt5NHplNElIZFlTUk9yaEsyRm1QQnhIMkp3Q3V1R2JEMDh5Zw?oc=5",
+   "date": "Sun, 06 Dec 2026 12:37:13 GMT",
+   "vu_le": "2026-12-06T19:50:35.892051+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - The Motley Fool",
@@ -6460,13 +6467,6 @@
    "titre": "Swipe right on androids? China proposes rulebook on robot romance - WPBF",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSW0yYTAxWnJoSmNDNm15eVh0QXBjX3F1MTdjLTI1d05yMWNWWGdMZmZMTnVXaF85TnoxcjVvX2hrVDVTSC1DZWU0M1VpUGo5aEcxeGF1M2RHbWpkTzBuMG1sVF9jcUhya0ZLa2EybkYzellZbHpUYk1RU2Flc29mcGpjMFFjbFZCMlRvSzFfT2MwU3ljbUxneUExSU45QUZta0lpM3RVU0pranB0MUhPcEZB?oc=5",
    "date": "Sun, 06 Dec 2026 00:24:00 GMT",
-   "vu_le": "2026-12-06T06:00:36.333537+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Foreign Executives’ Concerns Grow over China as US Warns of Risks - The Japan News",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01ZlZoNmZibGJ5anJicm5kZ3RYdWtjb3VBb1hRUzBaX0cyXzVhY0oxTy1sMmpYX2EtRTFrRTN4MU1LeWo1OUNsTGRpaTMyV2syMlNtRWswWHdaalZJcUltdTZ6a1NfLXd1ZDlkeHNrMy0wOW8?oc=5",
-   "date": "Sun, 06 Dec 2026 02:33:00 GMT",
    "vu_le": "2026-12-06T06:00:36.333537+00:00"
   }
  ],
