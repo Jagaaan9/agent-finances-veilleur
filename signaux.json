@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T07:20:35.096056+00:00",
+ "mis_a_jour": "2026-12-06T07:30:35.541165+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40468.48,
+   "prix": 40490.19,
    "devise": "EUR",
-   "jour_pct": 1.42,
-   "mois_pct": -40.24,
-   "volume": 50.69508056,
+   "jour_pct": 1.48,
+   "mois_pct": -40.21,
+   "volume": 52.41580313,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le marché des contrats à terme sur les taux américains anticipe une hausse de 100 % en décembre - 재경일보",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vOWNIcXZsd3cwVDFMTVcybXlOSUhHc0RDdEtVTXFXUEJXQUxRaEphS3RGTEpVZG5DRXkyZmx5NGhRcGFBQkNGWXFOQ1ZUZ1lnMDRrSHFLUDlWMEtVWTNSVw?oc=5",
+   "date": "Sat, 05 Dec 2026 20:50:00 GMT",
+   "vu_le": "2026-12-06T07:30:35.541165+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Manulife latest victim in AI-driven cyberattacks as 300 institutions seek scans - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTTVURzh4UDUwLWlPRnlUeEZWTnNnS2l0REV5el9OYzZyc0ZUSmQ5MmpFdVdzeUkySzFObGo5ZnluMUV1MVd2WXZIdzdORHl0X181SkkzY2lLam9fRnBFUGttdmtUNXkzck5Ga2phYl9KaW5pYXNXS1lkdW1fRnJUb0QwejVZbWI5V2NvdERWT3FyTmxybjJ5UUZGRktwenBzUkNvOGhhYW9fTDAtdjJOMkpfVEVmYjB6b3RvWXpIRHA4X1HSAcMBQVVfeXFMTk01VEc4eFA1MC1pT0Z5VHhGVk5zZ0tpdERFeXpfTmM2cnNGVEpkOTJqRXVXc3lJMksxTmxqOWZ5bjFFdTFXdll2SHc3TkR5dF9fNUpJM2NpS2pvX0ZwRVBrbXZrVDV5M3JORmtqYWJfSmluaWFzV0tZZHVtX0ZyVG9EMHo1WW1iOVdjb3REVk9xck5scm4yeVFGRkZLcHpwc1JDbzhoYWFvX0wwLXYyTjJKX1RFZmIwem90b1l6SERwOF9R?oc=5",
+   "date": "Sun, 06 Dec 2026 06:00:35 GMT",
+   "vu_le": "2026-12-06T07:30:35.541165+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Investor (OM:INVE A) Stock May Be Below Fair Value On Earnings - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYklieDFXWjBEX1V6TkxyTVluYUowclZhb2tXT1RZckdDUHU1RENCT0M4NVBkeXlDWUUyOUNDN19BX1lKaXEzeWJ1ZDYyNlBpYldtM3RvQi1iYS1jLXQwdDJGNThEbHM1dXVXQ0s0SU05dUt1MTUwSUdMd3ZoOVB2dEh3S1JTcmp2RVJzd0xkaVk5d2pqclp4Z09wSzN2NVE0ajB3SGtoOHBBRkZxV21HUjM3cDAwUWh3QVlBUHNqWmxwdmhfZ19KSUhVWnpVb2d4WjBoSUh6VmNST1JRNWIw0gHkAUFVX3lxTE1LYnB5Y0JKN0RwVUQ0cHJ2TnRTbThqMndBaUZHX0QycTIzNmFjbUJGLWwzekQwcklTTUhjX1NOd0h6cmNsLWtnWEFtRkIwMjI0LXJHdGhZTDZCQnZBQ2pxcmQyVk9FazJZYWpya1diT05DakFuWHVVM09tVHM0djNaVlJvWVI1bGZWZklVbTZWc0dJdlpwbXg0YWZ6cExpMF9HTWNVUlNOV1hRUlRIYmtBSWRKOFZDdHFSZllhd3RWQ3h1d3N6dU5GZUFjQjRFdmpiR2J3YWowUzRWSVo1VzNkUGJKbA?oc=5",
+   "date": "Sun, 06 Dec 2026 04:11:36 GMT",
+   "vu_le": "2026-12-06T07:30:35.541165+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "A J Packaging Limited Stock (AJPACK) - Quote NSE India S.E. - www.marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTERIRzVtVEdfeUsyeExQczRsQzh1aFdzX0NnQWRVVGQ3c2hKanZDVFppZUJGaFczNnI5dUxvazZKR0h5TXRfMUlJRGRyQW8yQ3VRN1Jmc3ZhSVF6RHNJRUdPZTNYLUNGN01xQUpXMHV2dGh0MERfa3owREhwU3ZPRA?oc=5",
+   "date": "Sat, 05 Dec 2026 09:09:00 GMT",
+   "vu_le": "2026-12-06T07:30:35.541165+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Cybersecurity Stocks With AI Attack Exposure Investors Should Watch - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS0oxVVpJWGtibU1Yd0NGaXFMeHNoMXdRbWFhbFMwLU1RdlZ6bUxSOWZuaHhpOThVcnBRUkVEMzJURll6SW9CSFdJNS1aaTZRNTJhU3lET08xMU92ZE1JNHgtNlhVVktZa2JPQkxoZ1A1RFhNTjZnTHkxUmVqOS1DVTB6enNTNXZNSTJUTGUzZUxxZ0ZVOTN4aVg3RnA?oc=5",
+   "date": "Sat, 05 Dec 2026 18:09:49 GMT",
+   "vu_le": "2026-12-06T07:30:35.541165+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Saab AB (publ) (SAAB-B.ST) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vT0xuTVZMSjE1bXFLWFY3UzlRdmlLX2E2dDhDUGgxMXpBYWZ1N2IxRThxQnE0Uml3ZlprWWYwZnZ6SWw0ZUROZnlQaEREd1VYV3dVNTdYNFM?oc=5",
+   "date": "Sat, 05 Dec 2026 16:59:44 GMT",
+   "vu_le": "2026-12-06T07:30:35.541165+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Future OpenAI and Anthropic AI models Worry the Crypto Market - Cointribune",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFNxREhZSXhjV2gydllJLThYeTdGMU02NTZmMU5WMnVfNThWTmhQOTEwbVc2YVMxcXI5RnIwMkJLTEdjYVp0MG1SSG5FNG50cHlXdzlqcFZFRzhIY3UxcXk4RUZPd2VZeWRlSFhEZUdwNkhxaGdPMEV3WmgySUV6VHBFZ1BWd090a1FXU0s3Q2wzMnk0ZHNiSQ?oc=5",
+   "date": "Sun, 06 Dec 2026 07:05:00 GMT",
+   "vu_le": "2026-12-06T07:30:35.541165+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "L’investisseur futé: n’essayez pas trop d’imiter Warren Buffett - Journal de Québec",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBzcHIzSFdfVk1JcmctbE9UNmxPcklabzhrLTY0RDFYQ3hKd0locWFfdE1sNUx4VHhLQUxoMGxDeWlQblVKazBGMXlOTGNHdjBCTGpTNDJzbkVkNGN1bVpiWko3SzRxN1BMTW5sbGNaNG5mTVZSbWt6bmZvd3lIVFJTanRDUThxZ0ZDZFhFYzBZRzZMSkN2aFB1eHMycmkx?oc=5",
    "date": "Sat, 05 Dec 2026 18:10:11 GMT",
    "vu_le": "2026-12-05T18:40:35.402638+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Legendary Trader GCR Breaks Silence on Bitcoin After 2 Years - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LUkExQUkwNUF0Nzh1THRHQTg3NUtNMGthbExCaU9oaWtfcmhXdzlWRGp4WURKZUU1T21COGhfa2c3SU1jODdRUXZFVXB6bXBPWXdhUThlcDQwbmpfMjFwSFU4VkduZzh0Ymc?oc=5",
-   "date": "Sat, 05 Dec 2026 15:51:31 GMT",
-   "vu_le": "2026-12-05T18:40:35.402638+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "OpenAI is leaping blind into its IPO, even with Anthropic paving the way - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOb0piTVg5UFJCeWt2cGFOazFBM2hnX2RqS1NVb2paSFI2RnpETGkzbkw4MmUwQngydUFaVFVsUWZvY2huZXg0ZVlvNDNYWWxpSlFPbGZoMkpUN2ozcE1UNDFRbTZxcDFXRUQ4V1BpYkJfYnhPZXJBdWhFczkwSTBrZndDQkdLVUZMeEhGU0w0UjBXV1lQVi1nQy1lbjVDc1RLQ1A2QktJQkNlTC0zX3FFY3d5WGs0YXJDcDNaSUZJSW0wYUJHVlZzcGQwMA?oc=5",
-   "date": "Sat, 05 Dec 2026 11:00:00 GMT",
-   "vu_le": "2026-12-05T18:30:35.213982+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMGVoSEJnNXZDR1gwczdZc0N4N2RmUjRQYjBuVUMtN003MUdYeGtnSWhqN2R4Z2RPU21pR2VyZXN2RlB2VmpUQnlWUVpJd0lTYUFqMzY5X3d5TFhyUHFBdHEtdThvNUVfaksyZ0xnelJlRWUyb3YtSWZLeUp5ejkzd1BDSVJhdVJoRVd3emc5Vy1xaVdrU2ZkeVlhSmhuYlZiSUE?oc=5",
-   "date": "Fri, 04 Dec 2026 21:57:12 GMT",
-   "vu_le": "2026-12-05T18:30:35.213982+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Show your passport: EU battery rules add costs and new China tensions - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaWcteWk1cWZQQk52cWRlbU9RUWJFQXZmZFUzeE9LYVF0MHVvdkZEZ0RjSklZR3E0blJTWWFnSldlR0VrWTVZTkZwOWpVdF9RTjFMRlF4V1M0cktMUXQ5b3pyQ0hqLW5tMHhRTjlSdl9kc2NpUU9nNmg0dmEwZHVSOUY4Tnlra3JDWFgta0ticlptTWtvMjI5VmhvN1dDaS0zOVIwMGNHUnVsUG4wSTlMQnh4LWZrTVI2bUpzNTBWblU2c2xFZzM2ajlNbHhUa3pxOHlGcDNGcmw3OTlzYnB5VWNSTU5TX0NiQm9ZUXJQU1pCOTd4dE9yQW5NazZ4WXc?oc=5",
-   "date": "Sat, 05 Dec 2026 07:00:08 GMT",
-   "vu_le": "2026-12-05T18:30:35.213982+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "S&P 500 Forecast: SPX falls as OpenAI concerns weigh on tech ahead of NFP - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcVFBV29pZTNOVWhOeXNvS0p4SFI2Z3hvS3VpU1lVdVk1MDdkNk94cWN6eDVGeVJHTFpBOW5zMTBZNkVtMlVVV2JucmhpTlRiRXNhd0RiQnZEZk9TbFVLNEVBNVhMUXM1SnlWbGFVSDgtRUNlWUNtWW43X21RTFpwZHBNU2pjeGhsZm93eWUwSlg0TWlaOFJzWFN1RENrSVRVdkhkTUMzdTg2Wnl2SkVCS2N6T2stWWdfNENKc0N3?oc=5",
-   "date": "Fri, 04 Dec 2026 21:34:11 GMT",
-   "vu_le": "2026-12-05T18:30:35.213982+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nasdaq Launches Overnight Trading Session, HKEX Accelerates Extended Trading Hours Rollout - 36Kr",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wWVdPcy02NGNsMnJDbDQ0bFpvVG54aVJraGlPWlFjMDBkSGM1Ti1FeGFPMWt3NFhvSkg2UTcyYnltZ0Y1dzRTSW96QUVOV1U3alc0?oc=5",
-   "date": "Sat, 05 Dec 2026 02:04:08 GMT",
-   "vu_le": "2026-12-05T18:30:35.213982+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Orlando company shuts down days before holidays, leaving workers waiting on back pay - WFTV",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWE1WLUNkcTRxSE5fWVI3YldwdlgtWmtaMUoydGdGM0F1RTJiT3VPYzNBaDFEWFhlZXRJLU9yNVhURk5TeEdFSmI2cDloVk56SC10bUlSYXFTVVZQNVgtT0ZIdDVEVGp2UWVKeGUwanhEc2N3VHRLMncta0Z2Q0RKU21tU2JidGc3RC1OTVR4MVJvWDRXTW1NWVF1bU1GOWs4RkdMVmZIQnRSTTAtLVp1LTFxLUxwWVFRaFczWVpOcjNWRkdQd2dsQndfUkllUDRtT0NpaW5zc1BwTDYxeFhOVXJadzZtTXpyMnZj0gHrAUFVX3lxTE5YTVYtQ2RxNHFITl9ZUjdiV3B2WC1aa1oxSjJ0Z0YzQXVFMmJPdU9jM0FoMURYWGVldEktT3I1WFRGTlN4R0VKYjZwOWhWTnpILXRtSVJhcVNVVlA1WC1PRkh0NURUanZRZUp4ZTBqeERzY3dUdEsydy1rRnZDREpTbW1TYmJ0ZzdELU5NVHgxUm9YNFdNbU1ZUXVtTUY5azhGR0xWZkhCdFJNMC0tWnUtMXEtTHBZUVFoVzNZWk5yM1ZGR1B3Z2xCd19SSWVQNG1PQ2lpbnNzUHBMNjF4WE5Vclp3Nm1NenIydmM?oc=5",
-   "date": "Fri, 04 Dec 2026 19:50:08 GMT",
-   "vu_le": "2026-12-05T18:30:35.213982+00:00"
   }
  ],
  "erreurs": []
