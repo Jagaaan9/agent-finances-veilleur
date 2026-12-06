@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T15:50:35.815263+00:00",
+ "mis_a_jour": "2026-12-06T16:00:35.211576+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43059.68,
+   "prix": 42994.75,
    "devise": "EUR",
-   "jour_pct": 7.92,
-   "mois_pct": -36.41,
-   "volume": 421.49351126,
+   "jour_pct": 7.75,
+   "mois_pct": -36.51,
+   "volume": 425.39684007,
    "volume_relatif": 0.75,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Elle s’apprête à refroidir l’économie américaine contre l'avis de Donald Trump: face à une inflation proche de 4%, la Fed devrait relever une nouvelle fois ses taux - BFM",
+   "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNOGFmN01KbnVZTVd1VUdjTlIyRm5GcThsdjFKZmVNZGMwZl9MX3Ywd0JxUXhfdnpRZ3Vvcm93THFNOWdCcHVZWjhEZFVxcDVEdUhHeEJyOERXUldpZGJ5MGV6QjRISk54MXJUdUpReHRVejEwX2x1c2JpU3cxcmNtUXg0WWhmb3BnMkxsX0lva25jLUszWTg3anlXY1h6VTIwTDE1QkpZUkdlakxEMmxwOHlZcThxeDhUcTEwd0dxUTNreno1elR2emRvQlFPTE04Y3pzVmpOWnRvdWxfMkU2OEZpM29uMmliejJ2NFo5VkVYU2pYX29jcmhCZE13TW5EcnAxRy02VnhkaFpoOV9MLVBBUFc1OUFETDI1VXBqOVdOUVR6OWFpNE1wUzZuZVRPTjl1WFhpeHhETHNpZEktU0RFU1BoQ2xhZlc0?oc=5",
+   "date": "Sun, 06 Dec 2026 15:58:16 GMT",
+   "vu_le": "2026-12-06T16:00:35.211576+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVFJMeTYyTkdzdmRXQkEtekk1aS1DaEZxRWhXdGM1VTFMeTJEZHkweFRKdG56eVRPQzhXekdtMlY4TnMxY3lTRy05aE82QWxDdEh0bm1BVkZfQzdWcWY0NXBiOG9rYVRlbFd3M3lHY1cxeldrVFhuUTdXdmVYSEZkaHlDcWZQVjVPb1JoOEtrUmI5aVNMbGdsQVlnamZVV29sRGlVYkF0bVZnenRJekdJN3djanF3eDFfVU9GUWhadk9kcV9HZDg2LWl1RVRNUzdBUHBIWg?oc=5",
+   "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+   "vu_le": "2026-12-06T16:00:35.211576+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hang Seng Falls 1.86% For The Week, AI Concerns Weigh On Hong Kong Stocks - BusinessToday Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNeGVydmZtOWNBQnpheHlWOXpEWENXQWxnOVZoOFB2LXY1MEpVNXVCUDVwZlF2dzlkejhfakxxR3doTzMzVVpKNUY1aE9GNkd1a2ZyUnZfWVRqZUhIQTdGYnJYMHliTmNieHA5cDVuUnJzcGxwclB0Tlc1dnNkZlhqLWYwZ1p6WVpnM1dCLTBwTEhPVlNxalFQLVVwLWZHZmxxblFNcWUxYW5MUGpBRFM0VVVtS29PX3otTVRranBJR3FZR0lyVzl4dHFXLVMxb1JHcFpTMl8zbC02aDdkczM4TlNoUmY0VGYtV2JXdUY2Wjd4RFRQb2xEbE55dnlsQktsOHh6dzB2QjJIQVktSHp0d2JPTHdVYUhjV2FzNE5tbkkzLW4tQ1Y3dE1YM295N3JvVXphMVotRUdDX3ZKR3Z4OWpHMjFHVmRmQTZrRm5ZSUM?oc=5",
+   "date": "Sun, 06 Dec 2026 01:30:00 GMT",
+   "vu_le": "2026-12-06T16:00:35.211576+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYUZIaU5sUUVvcHNnSVFKeDFhSEVKLTlDQnJMOXoxeHljbjBCelVXNjJ6UEhIcGJKeEdxTC1pREZCVEZMaXJKQUYzbDA4MEVPbTZGQ3QzLVZKMi0yWnRMaGszNmdMWGtEWFFQZnBfaVVhOE5aT1VqSlRINGJ6U1FOWTNwRURaYnd3c1NKci1JdGdhaWtPRDlpa3E4U1pCd29xN25QSnduUW93dm11OWEwRS1XejZhcXJNWUs2ZUU3V0pXUVZtdEl6dHRGNmJVQi1u?oc=5",
+   "date": "Sun, 06 Dec 2026 14:31:10 GMT",
+   "vu_le": "2026-12-06T16:00:35.211576+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP Gains 9% As Crypto Market Stages Strong Rebound - MarketForces Africa",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmpsd0V3TGNfVkFvY0FudURfT1Z1ZTNOLTVBUW5vMzI4aWFZcGU5YzdBOHVEWURBZGVxQ2w2TkRneWRfd3NMX3JMWTZ3cWIwUy1JZXNsTnZHNVEzZVRRclBaTk9BYk9LUEYzVHQ4NS1CdS1FT3FIM181Wndfd0VxZHlOOA?oc=5",
+   "date": "Sun, 06 Dec 2026 15:49:07 GMT",
+   "vu_le": "2026-12-06T16:00:35.211576+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEFnTk04bVpCSkVjTXFSYl9XNFBPWDF5NHJaaElxei1JcEplcWZpY2JWUkRRdTRtcnB5UzJTZ3RIMXRJcDk5UmhxY1A0eGllbmNfcUxZZGZiTm1lVmRSWmRENmZVc3dxVmpYQVV3RXlIYmtyMUVyb2FOU0xLcXhoZ2F3bldWcGRvT25XVm9WZGllTVB4SC1HbWsxMFBGWTBycnZhVQ?oc=5",
    "date": "Sun, 06 Dec 2026 02:07:58 GMT",
    "vu_le": "2026-12-06T02:20:34.818922+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "DPC Holdings PLC (DPC) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91ei1zbEdQY1c3T0FEOG1iN0tsbklXUVQwQktHOUlqNERSWkI4T0tGbVZROUhYa09SQXk2VDFqRDJBYzNSUEFOdFJLNHA2Qk9i?oc=5",
-   "date": "Sat, 05 Dec 2026 12:05:58 GMT",
-   "vu_le": "2026-12-06T02:20:34.818922+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Invesco Aerospace & Defense ETF (PPA) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pa3c2S19QekcyYVg4VHJwVEJRSVZ6OGhvMllaamdFTjVGNUJPeGgwVnFqdnVFdU9QMkc2TUpZWmlaRmlKdnhLaWNkRWtSeHEw?oc=5",
-   "date": "Sat, 05 Dec 2026 12:40:47 GMT",
-   "vu_le": "2026-12-06T02:20:34.818922+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Hits $42,715 as Quantum Fears Hit Dev Roadmaps - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHBfdUx0TkFQLVVkQ2RXZF9Tc0pOd25UaEI2U19EN2FBWGhOU3dvRVFsaktLQ2liaV9ualBnUzZTYmx2bGFpbEVnTDhiTEU0SEJCQWhpcEMwc2FpZHFjUWFGQnloTEtnMThHRTZpNlZtdVFvd2hXNkZubzFIRlVSRXBfUW81UzZvUVR0Xw?oc=5",
-   "date": "Sun, 06 Dec 2026 02:19:02 GMT",
-   "vu_le": "2026-12-06T02:20:34.818922+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Who Owns Anthropic? Shareholders & Amodei's Net Worth - www.equiti.com",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbk10U05RUnFyWkV4SHFFUTYxejdvMVMzWVZNVFFPRE90Q29YSHdiN1cxOXJZMFFQNVhPR3lkZzdSVDNqeGFmdFE4dnJyR1liRkt3TjU1d1dlYlBpYzB2OHc0bDVvQlQ0VkJwM0g2UW1XRVRVUnVOeEZFVEplNjVKODd0NzU0c0s1NFVaSE41WU1RaXNLckZPLTl4UHNzRTRLRy1lcGJB?oc=5",
-   "date": "Sun, 06 Dec 2026 00:45:36 GMT",
-   "vu_le": "2026-12-06T02:10:35.859247+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "SpaceX Stock Price Forecast: Shares Slump Over 50% After Listing; Will They Hit New Lows This Year? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2hIYXRzNGktcU5ZTGh6clp1bkRxOUp4SjdHcUlWS2pQbE5Hb25ZdlBHRElMYy1yQlV0cDFqZENSTGdBVGVPMWgxVXdPbXVaTGcxOGRBU29uQXY4QXZpRzRnQW1yYlFQc1h0dHJYcnVyaFVXOVRwOFItU3Y5RWdIV1pDd3VxWUoyZ2I4WW9LWlhJZmRMR1NnSWtCcmpLX1RVV29iMEdCSksyX3VZRW00d2hiaWxJQ3pLbXc?oc=5",
-   "date": "Sat, 05 Dec 2026 14:21:06 GMT",
-   "vu_le": "2026-12-06T02:10:35.859247+00:00"
   }
  ],
  "erreurs": []
