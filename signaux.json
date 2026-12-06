@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T15:40:36.227172+00:00",
+ "mis_a_jour": "2026-12-06T15:50:35.815263+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43215.57,
+   "prix": 43059.68,
    "devise": "EUR",
-   "jour_pct": 8.31,
-   "mois_pct": -36.18,
-   "volume": 413.0108215,
-   "volume_relatif": 0.73,
+   "jour_pct": 7.92,
+   "mois_pct": -36.41,
+   "volume": 421.49351126,
+   "volume_relatif": 0.75,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYlpVenN0U0xPUkVpLTVXT3d6RVBSb1JCci1TNmtrSmVEWU56UWs4ckFSOVhxUTJNZW0weTRvMnplcmRrandyb0Y3cnRsOFUwQUJFdFpIVURHSE9ydGZSQnlKc3BDME5FTGttQ09Iai16ejVDdHpBOGltRWhuWUdFV05sQ21BSjdnTHVuVjBqb1NiaXlJaEhsVUlkNjlSZVM5YUhBWTBnTFZGaHk3RUswb2JBM1BnR3FHZFlKdHF6WUdPZjRDYnZPZmFiUFRnTTBCRVphNXRSand6UWpUTWFzbjdLbEJsbW1TOUZaU1Nn?oc=5",
+   "date": "Sun, 06 Dec 2026 15:15:02 GMT",
+   "vu_le": "2026-12-06T15:50:35.815263+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Yearender 2026: How Paramount’s $110.9 billion Warner Bros takeover changed Hollywood - WION",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTDRkM1Jwd2JTTVJsdDFnS05fWUdvSW5LWFVzc01HYndjc0NCNWNiNjF5TW1yc24tWl9ET0poLWw0cXlVMmkyTlV2czNVcG95ZnpGRFFnS2NER081Z1ZSV1FsQ09sWndBWTFuX1hUbXFqSnp3c1FnQk1fek5MNlloMnZkQ28zcWE0cmhac1I2ZHNPQ1hDb1d0djh4YmY4TDBadjduWHJGVExMRHBGWmVoX2plOC1RNmx3bEFTbENYWHRpbkdtYmJrd0wxeU5SRHVFWkxHUGtpaGxJbm9JQTE1ZjdNMNIB4wFBVV95cUxQTDRkM1Jwd2JTTVJsdDFnS05fWUdvSW5LWFVzc01HYndjc0NCNWNiNjF5TW1yc24tWl9ET0poLWw0cXlVMmkyTlV2czNVcG95ZnpGRFFnS2NER081Z1ZSV1FsQ09sWndBWTFuX1hUbXFqSnp3c1FnQk1fek5MNlloMnZkQ28zcWE0cmhac1I2ZHNPQ1hDb1d0djh4YmY4TDBadjduWHJGVExMRHBGWmVoX2plOC1RNmx3bEFTbENYWHRpbkdtYmJrd0wxeU5SRHVFWkxHUGtpaGxJbm9JQTE1ZjdNMA?oc=5",
+   "date": "Sun, 06 Dec 2026 03:12:00 GMT",
+   "vu_le": "2026-12-06T15:50:35.815263+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "DoorDash Instacart Merger and Competition Review - Kalkine India",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQnFyYnFXdzhUUDI4TUljQUhHenQ2SFdpX0ZJa0JnYnFWWW9DRElXeXhkYTBuM3pZNjVYUEw1dkVUZU43cElXTXo3N2QwSllQUDNhVnNFUWl5OG84cXRPVkhkQVBweGswSkJzV3hjdzRoWkVhQkpMUEVNQkxLZ2pEUDhyNXRmMkJsUm91ZHRNakhTZzlCVURGYUpwZHZCWWdtY0pXMzJLQ3VRUW9xZFVUc0xWb1NTTFBmS1gxdEsxWFdHQVE?oc=5",
+   "date": "Sun, 06 Dec 2026 13:04:00 GMT",
+   "vu_le": "2026-12-06T15:50:35.815263+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Trade Setup For Dec 7: Nifty Finds Hurdle At 25,800; Can Bulls Negate Bearish Signals? - شبكة تواصل الإخبارية",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wNjZjWWVqaU9wNFJqZkRtNUJPeFFOR0p4OWRIckJyWV9ETU1BSTFzTzJWNmV5dnZnRUNKd2pleUs1RFhUVlhrajlfUGpSTVI0X2RN?oc=5",
+   "date": "Sun, 06 Dec 2026 15:39:22 GMT",
+   "vu_le": "2026-12-06T15:50:35.815263+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Plunges Nearly 50% Amid Quantum Computing Fears - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdS1Day10UzZJRHdTYnlIYWhhXzcwVl9ldFdJY0pfam92c0RTY0w1YUp2alVrZWtXZldHZm01VlhmbWpzV0pKMXRiUVl6SkRlS2t1NTYwN1NFNDVXVmY4SHlSVzlCR2MwSVpTV0xYU201ZmpPODBKVkVadFF0OWljc2YwdzJvX0YwNWJOOUVB?oc=5",
+   "date": "Sun, 06 Dec 2026 15:41:12 GMT",
+   "vu_le": "2026-12-06T15:50:35.815263+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "La fortune d'Elon Musk franchit la barre des 1 000 milliards de dollars grâce à l'introduction en Bourse spectaculaire de SpaceX - franceinfo",
    "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdExwb3hXN3pzaEdkRjQtb19xMklzYmp5RDRJWmdRWmFBMWttYlZ5RHo1Wmw0Um9TVWZjSHlWUXpjLVY4b3V2STFiazVidjFURmdrNFpWMF82b0ZJMVlYWndqbklhQ3h1QWYzLThVZlZBNkctYm53TjlNMFBJbzdPY1B3MGFXa1htWmZZenZjTzA4aC1KQTFzOWduamI4T1E1MC0yLUhIOFV2c2ptNnJaSXBfTXo4V3M0elhPbWx2TmdkRWdZejZFVjQtLXpLSzZaQ1Q0RWNIVURjUHUtaC1ZM1pXSHVCanRkZ3RkclBUSUJjMngwR3d1eGtfd1dVX3hEelhldmhIWWR0c2g1cjBF?oc=5",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV2hIYXRzNGktcU5ZTGh6clp1bkRxOUp4SjdHcUlWS2pQbE5Hb25ZdlBHRElMYy1yQlV0cDFqZENSTGdBVGVPMWgxVXdPbXVaTGcxOGRBU29uQXY4QXZpRzRnQW1yYlFQc1h0dHJYcnVyaFVXOVRwOFItU3Y5RWdIV1pDd3VxWUoyZ2I4WW9LWlhJZmRMR1NnSWtCcmpLX1RVV29iMEdCSksyX3VZRW00d2hiaWxJQ3pLbXc?oc=5",
    "date": "Sat, 05 Dec 2026 14:21:06 GMT",
    "vu_le": "2026-12-06T02:10:35.859247+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Barclays Sees Musk at 56% of Votes in Tesla-SpaceX Deal - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVzdZOFFqeWpncGNwQnNYQnF6ZV9NZjV6X2U3YzNQOGtJeDJLY3M0ZG5TSFZpOEJ1WkViUVJsc3c4WFdUaU5TMWt4NXVReklKWXJ5ekJ2dmgxMjFydS1rR1BfRWJiZW5aajBVX01sZFdkNE42N3ZrYy1OcG00UEVmSVhIYkNTUy1acTd0T01jQ1hJaGJfRXc0dE44Uk05RGRPejJSZjhB?oc=5",
-   "date": "Sun, 06 Dec 2026 02:03:56 GMT",
-   "vu_le": "2026-12-06T02:10:35.859247+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "How AI Drone Defense Deal Will Impact Deutsche Telekom Stock Investors - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOem9Tc3NvNUpZdldxQkFIbExGNG1rb2l4ZS1OcHo4TFE5WWRCdGgxaEsyOTNiZWN3b0JuOXQ0dXlFM3Q1VVdJS3U2UGpsVVVoS2RwUmwxV1FSMEhoY1ZhOW1fY19xbUJMRjNIckUzMW5GMEZwRXg2cUNkblA1V1VRMTFxVnJ5a0pySWVQRmo4dDdEVVE0aDVlMU1kQjNXRUxFRkdieGZtNi1sVjBnVFdrdkJidzNzVEZzbURFNktmWGVhWjBEbGI1Q1JsczZRTnpnLVQ00gHYAUFVX3lxTE43cnU1bHM0Wk00Yk9GRzRSNmZLc21tcEZtSWpZekJXSEJndTlKTFJ5S2NSR2FTYjA3ZDZvaE5wUVBDWU1FNmRhMDl4eTV3NTNscEJQd0JoRW5SOGtZSFdxRnllUnlmaWYtdjdOTWptSzNSYjBQa1ZMemxyMlVSeGlfSWkwV1ppdm1SZ2U1My1hbWE2SlBiWGVEcjl0bXBzWW9uNGlTTktUQU9tX1VoZHpqYVlDY2F5S1hyU3VYbVVBTTRqVXBmMGZWSmtjMjZLYmJGQTBiSGZtbQ?oc=5",
-   "date": "Sat, 05 Dec 2026 13:10:49 GMT",
-   "vu_le": "2026-12-06T02:10:35.859247+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin plunges 66% from record high as quantum computing fears shake crypto market - Ynetnews",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHX0oxQ0hNcTUweUZoN3hyZTh3bVBKTE9sVG81WS04RHNBd3pPS1dyQkRvc3YySzNfTWxMMTlza3BTV2tnNG1QSDZQeTBnRU1xSy1OQ3VB?oc=5",
-   "date": "Sun, 06 Dec 2026 00:48:04 GMT",
-   "vu_le": "2026-12-06T02:10:35.859247+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 5, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV2ZnMUFzOFlienNkdm1ocHdPRzIycUJtSEJfSXhZZkhCYVYwNmtwSU1hZTRZNEYzelJpaThObTQwQWk2dzYzNjZEUTZJWTdNazM0YkRCUF9yQ04zVVNWcjFVZmJBUHNDMlNIbmF2ek1VRlJlcFppR0pnRDlCUzI5ZzMyRjBualVHa3lsTi1TYUttQUNZSjBiRmFTRWNvemJxOEdfYkI3M19NMXlGVWYw?oc=5",
-   "date": "Sun, 06 Dec 2026 02:05:46 GMT",
-   "vu_le": "2026-12-06T02:10:35.859247+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Du massepain à la digitalisation : comment Silly Belgium a relancé sa croissance - Forbes Belgique",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOEs0MEhTVUZMcE5IV2FyMTMzT21JanZpRlNWczYxYi1QSmRid3NwUTFaUUh2YmoxWXJsNlFwQ2x0ekNGTzh3bXp5akR3elUtM2dZbXloS1M5TFV4eUpwM1VWMmNNaWJ0Z3RjUTJqNmxYRk1JbERCOEtQeHdNSThxcGN3cEhzb0Vla2JCeVJPTmtBR3hmR1QwV0lFZUN6Tl94Q1A5TnlIYw?oc=5",
-   "date": "Sat, 05 Dec 2026 21:32:52 GMT",
-   "vu_le": "2026-12-06T01:50:40.184300+00:00"
   }
  ],
  "erreurs": []
