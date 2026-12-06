@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T06:10:37.615565+00:00",
+ "mis_a_jour": "2026-12-06T06:20:36.516645+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40764.4,
+   "prix": 40604.51,
    "devise": "EUR",
-   "jour_pct": 2.16,
-   "mois_pct": -39.8,
-   "volume": 39.52330574,
-   "volume_relatif": 0.07,
+   "jour_pct": 1.76,
+   "mois_pct": -40.04,
+   "volume": 42.46437757,
+   "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Et si vous preniez les commandes d’un F-16? “Viper-Unit”, l’expérience immersive - 7sur7.be",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGFfR2pPV2hnS3dDZGM3WkRnYko4WUg2YTZZcWlONXRob0ZvTU5LVU1QOXg3Mnd2X09tRlplejExRHF1ZTViTjBEVlo0S1Byem5mVWNNVEtQYzU0Y2Z6Rkg5NjBiTGpOVWowMkhrWWtkYURPNzNkNTJFVTFkR24wNlFXWS1XOTBCLUFBMW1kZHRFT09SX3FhazU0czNCYVZKUTBZWG5RSkZMUmdySjJZ?oc=5",
+   "date": "Sat, 05 Dec 2026 09:00:42 GMT",
+   "vu_le": "2026-12-06T06:20:36.516645+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Airshow China: Zhuhai makes getting to the show easier - CGTN",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWQwWktac2Y0cVVMdk0yMk9NS1hnRl80SHRYOG1VcnlWMHJKTWVLQ1ZqTjBDOEZZWDJtYkxQaGJJbFFHNzJwTl92Z0dYeE15NlJMcXYzSWZaMTFXR2hzN200WGhKMXBkRlU1NG9aYW15TTNjeUJVZmYwQXNHN0xpQ1hQQ3RNQllSVU04VlduRHlna0RDNTNxM3RDbTBhWnRUMTl6NGtZSDY1Mi1QSFQ1NFRMMm8zbFh2RGc?oc=5",
+   "date": "Sat, 05 Dec 2026 06:40:54 GMT",
+   "vu_le": "2026-12-06T06:20:36.516645+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Cadence Design Systems Sees AI Chip R&D Fueling Growth, Even if Data Center Spending Slows - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNekx1MkJQUWdPcnNNb1BBc0xlTVRja3FrLVM0ZktDVDVaNFMzUVlFZFpNZzR2TTJIOWRNR2k4UzdibzBJS2JwdFB0RzdPRXBrY1JPYU1EU2hjYzdLYWpIX3gzX0ZNUk9mSDZSaU03alZiazFlZVRrNkVBVEh0T3lrS2J0MHVwV3Z2ZVZpaEl1R3FSS2ZiajJzR3BB?oc=5",
+   "date": "Sun, 06 Dec 2026 06:12:00 GMT",
+   "vu_le": "2026-12-06T06:20:36.516645+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Workday (WDAY) Cheap As Revenue Rises But Profit And Guidance Raise Questions? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdnp3N3RkZE5GNUxTTVhSbm1Qcmt4al9xdDRHRUlqQzU5ei1DUFQzV0IzQktETXhDbi0tWE1sQmxEU09JVklxYnBIblJZaUJ5XzI0d3BGZUk3V19XWkdQekdpTGZEalN6Wldqa1dPY2xHR2dUd2FvQlNiT29MLWRlZzdYOFFxVGFydVhNbGZaLTdiaEo3bzdyT3AtSmJiWG9HMnhLWW5vbklteHZBVndDSlJPcWctWG9GYzdabG03V3RzSVpF0gHKAUFVX3lxTFA0X1ViQzVFMDZ5V0FVc0NLaW5aMmE2aE4yNEUzSDlWVHdwMGw2dXVhdkNZTjN2RGVWbG02MzFMTFpVa1Bja0JHZE9aZGo1TElEZld5SHdTRHJ1aWtEVEg5Slgxck5Id2JXRHZkSUtFZTE5WF9naUlDdG1hVldZSXpqLTNqc0dkQVBUMEx5ZUlXYVl5cllQYkNxLVJnZTlTaVRMYkRTbzNlSlBIeHdlWU94ZFJzZ2xWOWJyb3lWM3N3X1ZYdkJObHhTOXc?oc=5",
+   "date": "Sun, 06 Dec 2026 06:11:15 GMT",
+   "vu_le": "2026-12-06T06:20:36.516645+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Bitcoin tumbles below $42,000 on AI-driven encryption fears - The Economic Times",
@@ -6439,34 +6467,6 @@
    "titre": "Crédit immobilier : Avec des taux à plus de 4 %, les banques réclament aussi davantage d’apport - MySweetImmo",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2JQR0hzQTc4Nk9oVGZqWVlkOUlhVWxiTlF1SGk2eTlINm5FbjdBcXRuc2lwelRudFl1VVVTTkJKQzViVjJ1WEl4TGZfdUk2VzJ4aVVCcEI2YmZ1VHpyYTNDLWFDT2hkQnNjNGJTTlpmUkpFaUkzOVlsRHN0UjJ6Qy1sY1ktMzM4em1pUHZQdWRIOGxoSXFZN0pBV05EUQ?oc=5",
    "date": "Sat, 05 Dec 2026 11:28:25 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "6 Midcap Stocks Leading India's Next-Gen Market Revolution - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTjlrMjZrYkNPQm1jYm9Heks5R0p5c2NnRVVkNkZtRkdMYjBQcVZIQ0N5dzFkLUtpUWxiUGJxMnY5OVdkTW9NcXB2MzFSaW9DTTdEVG9nQW5fSVFwaHJsT0doa1U4TjVobWdfdEtrWnozTnpycWpmWkpwa0hnSjdJcU1BSXJVdTZXRlRNRGNsM1R3SmZlVDNCUVk0OVVOeGJNUEFXWVQ0dHQwUlNBNXhQSEhDSC1FLU8wNUxrMm85bFBBTTVrTkFQaQ?oc=5",
-   "date": "Sat, 05 Dec 2026 09:19:54 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "As the number of billionaires rises, how are they spending their wealth? - Al Jazeera",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcXNXeDl2aG43aHpHMDhpT2ZPTm9MTkdXay0wZlpHLUR6eEdhUTNteFFqSVhOQmhEdnY4cWhtNGpOLVgzYUhnUHlyUnpubFhVcUFNR0JST21hQ2NYV1dCcUNkMUxxaHd5UFJYaUltQXVIaGpnVlRCOVA1Tkt1YXNNODVfVkpsSVJRemdZZFRvdmd6QkZyUk9NSFFoTHp0S003dTJycHdERHVSMlRSaUNrMNIBtgFBVV95cUxNaEoyeE50SmNUYXp1b2hKWmxNSFNvUjlGME1mSkFSS3otRVVUR09MMVVBc25GcWluQjhXZjJjbjVuZkI2TS0zMXh1U1FZMWJuakJ0QkZtbHluU1QySWVSWmVmdlBLWTROWTQ3VERBSV9CeVRYX05ZTmF1OFJySXBnQ0Q2V0ZNRFVZeVppbnh4MFNuZXdlaXBHblk4V3ZwM1A2a0E5cjlPWW5ZcHJBM1VRVHU3WTl2dw?oc=5",
-   "date": "Fri, 04 Dec 2026 21:06:02 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "iShares MSCI India ETF (INDA) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBdmhrMW5ES3hrNFlzM0lYNE85Y1lOVjRiSnQzX2hycmh4R19fLVdseGcwMWJQeUN6OTRjcFBuQmpTaUJYUnVyVHhfWnAtZHlRUGc?oc=5",
-   "date": "Sat, 05 Dec 2026 10:19:17 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why General Electric (GE) Is Back In The Spotlight - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSUtnamtaLWpYOTJMa282a3VZMUxQTE1PWEtfZlB4b3FDVkh5UzdBZU1NLU1vdWxxc3RZQmlNSk45ZDNNaHRQcTZ1VmFVc0oybl9QamRSYVVzQ2I4VnZOa282QjJZdVJnWF84MU8tSXNmNWZDdTAwcldRbFExVmhqR1J3Rnpmbkl3Y00yX3JVaUhDand6QVZnR0tIeVRFYjFjLXh1T2FBTlB1dUxqQTk0SnUxTjgzZTRDNVRTdTA1YWhuUdIBxwFBVV95cUxOWHo1eTJNTUZTUjNuMndPbmtvWjdoZktNbGowUG9CVXV3dnZsQmV4T2xQWUZLR1NGZmhQUFRHNzU2RC03R0lBZEdUSGZ4cEVlSzFrQmRWYmh3cEF1LUNCUzgwRkZpcGFfVWhGaWlEVmdpYzRVR1ZZSlZoZFhrOXhweVZ0SGltb1JWM1I4UTFpdzJUT0I2emNQSi1ZWUdydEJ1Wi1TbWs3ODExNGRsZmpiWGRxUzUybEVTNFdRbWJ0eHBuZXhaX2Vz?oc=5",
-   "date": "Fri, 04 Dec 2026 21:12:23 GMT",
    "vu_le": "2026-12-05T18:00:37.230414+00:00"
   }
  ],
