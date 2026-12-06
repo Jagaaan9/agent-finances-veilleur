@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T00:00:36.255590+00:00",
+ "mis_a_jour": "2026-12-06T00:10:34.764986+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39879.26,
+   "prix": 40005.34,
    "devise": "EUR",
-   "jour_pct": -0.06,
-   "mois_pct": -41.11,
-   "volume": 0.00246677,
-   "volume_relatif": 0.0,
+   "jour_pct": 0.26,
+   "mois_pct": -40.92,
+   "volume": 6.24245634,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally. - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZGJXR28zdGtNLVZKM1MxNDd0bTk0ck05Q01jTVhhMzRNdi1xVjFhNUZYaW9OUUdsSUJJV2JOSU5KRkFqRjllUEtmMDJDdm4xc3FrNElScU1CODQtQy1DRGxBOVYzUHVYblBQVGdwVGlDbTRNNHhpMThwUFhZV01OV3FkcEstUmZoZ2NVeWNyWDM4RDhINTlpMmxMZlFDcTlURF9RTGNXeXlFNGh1NXlBa05lXzJRV19PZUJzWkZ6NUFmU2pNT2ZNbXJpal95bFJIc1ZB?oc=5",
+   "date": "Sat, 05 Dec 2026 17:00:02 GMT",
+   "vu_le": "2026-12-06T00:10:34.764986+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "OpenAI revenue report and the Dec. 4 chip-stock selloff - NeoTeo",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenEwOFloY256Q29HdjN1eHFZbk54ODdwMU80N2NUMlltUmpoTUlvRHN5Q3pnOUs5aFZtXy0xTWhNZDd1Nko5N2hlcU5vV2ZQX1R6T2V0UkRPd3NiN05XRDI3Q29EeHJ5T05CclZHdnd6bXVDN1NlU2phbWlYYnJLdFJ3OG85ZVE?oc=5",
+   "date": "Sat, 05 Dec 2026 00:28:31 GMT",
+   "vu_le": "2026-12-06T00:10:34.764986+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here's the One I'd Invest in Today - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV2tEWFRnSHBRZGVCemJsUm1zVTMzWWlMWExLT3BPckdIZ1lvbk5SREVMZ09PV2xUbWg2dU1iMkNvdkM1NmNMazV6N0w4SUpsVnhmWUk5dlFZXzdtNjhmcUZmeTBid2ZoVmluZ011NjZYUjZocnZlZzdGT2V5SXZ4VlZ6SUZMMGxMVngyVFpnTDFnTFhkYXhOSVBtdWlrTURqRFFYb29OZnVWVU1yMUJjeHRmbHcwdjZ3NWxnWGxJWmE0Nmx4NUFmMkJ4ZzYzSnJQb2FiYkhoYjBnY003?oc=5",
+   "date": "Sat, 05 Dec 2026 23:52:05 GMT",
+   "vu_le": "2026-12-06T00:10:34.764986+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Will Earnings Beat Change Leidos Holdings Stock Narrative - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcU5Sc3RQelJxU0pILXczbHBtT1J3cXp3ZklPOF9tVmNVTXQyWGVYcXpsLUNDXzhnMmVxNkxPTlJ4djNWZnhCWVQ4ejhTVlJzck5rMVFwZDRXenYzRU1OSGRNa2kzTUF5YjFhVDVQLS1kNm5na1piSmsxYVY1YVF0OFNmU3EybzVSdVB6YU5CWUFQcWFNU1ZTNEx0QmYxSlc0c2RNWFg4MzFrU0hlcXQwM3hxVkg0a3V5eVpGVW5ocTBTelY4YlBaU0hVLXU1MlZSUjRub0w1cUhYZTRR0gHcAUFVX3lxTFBxTlJzdFB6UnFTSkgtdzNscG1PUndxendmSU84X21WY1VNdDJYZVhxemwtQ0NfOGcyZXE2TE9OUnh2M1ZmeEJZVDh6OFNWUnNyTmsxUXBkNFd6djNFTU5IZE1raTNNQXliMWFUNVAtLWQ2bmdrWmJKazFhVjVhUXQ4U2ZTcTJvNVJ1UHphTkJZQVBxYU1TVlM0THRCZjFKVzRzZE1YWDgzMWtTSGVxdDAzeHFWSDRrdXl5WkZVbmhxMFN6VjhiUFpTSFUtdTUyVlJSNG5vTDVxSFhlNFE?oc=5",
+   "date": "Sat, 05 Dec 2026 22:10:24 GMT",
+   "vu_le": "2026-12-06T00:10:34.764986+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Bitcoin Clings to $50,000 as Nvidia Slide and Weak Jobs Data Rattle Markets - BigGo Finance",
@@ -6439,34 +6467,6 @@
    "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbG5aejZfd2F1Zmp2Y2V2S0hfa21xTmtPM0c4REVZVlJfR1JaRHoxT2lRZkcxakhEbGx2VHlLLXhxRmM0ekJTbHhCYzkyTUVRcjZBMHR0ekVMeWVSR2tkODhtbGZUM3dVc18zeDQ0a0p5SmJISTUyaE1OTXNsVnhHUmRGYkVEUmxPOFZTV3ctWkt2bDlQV0pTUFlpU2NDbDE4OW1CeHNiTjMyOVhnbDBjYWRodFJJM1IzSzItc2liQTFBY21YcUxFdWpYWUk3dXR4MlhTYXJ2Zk1uc0ttSndBX21uaHZzSkV1c0E?oc=5",
    "date": "Fri, 04 Dec 2026 20:48:32 GMT",
-   "vu_le": "2026-12-05T14:20:35.786819+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les actions de Claude, le « père » de l'IA, sont sur le point de connaître un tournant historique. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT05oTkRvb2VQbmtIUDcxcnJCVlRxVlpqS1JZYkRSeXI1QndVT0VWWl9oZ1ZBQmY0aEhjcF91YmxldlBYOUNObEFjdm04eGEydVg2VVVMRUxiYmk0Qm1XQzRkNlEybThiX1JyT2t4U2ktUWVodmVFTmdRekRscGR5YVA2SQ?oc=5",
-   "date": "Fri, 04 Dec 2026 23:27:25 GMT",
-   "vu_le": "2026-12-05T14:20:35.786819+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les créations d'emplois US chutent de 6 000 en novembre : quel impact pour la Fed ? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WbU5wcGtJOXcyY3ZQd3pFNG9fUXdITWdxLTZVQ24wMmh5U2c4cTlhNGRzNVdHdjBFeWw4bTZfRDVacDNzZkc0VE5fMDdaYk9nNk16TS1Sb2c3dVpWamRuVzlDZnF4dw?oc=5",
-   "date": "Fri, 04 Dec 2026 18:46:54 GMT",
-   "vu_le": "2026-12-05T14:20:35.786819+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia's Key Southeast Asia Partner VSTECS Exposed for China Military Ties as Jensen Huang Admits Chip Smuggling - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBYkI4VDV2QjliZkJjSE5UaXZTQzR5cUVPODIyX1drTTlrMDlVbllmdGExOTVYUURfOUxwTW5yTHl1akIwaHRoNkxpMnZhTEpZUUc2YlBkRFQyVzFhdnlscEMwS3lKMnY0M3F0TVJ6N255TTV2Snc?oc=5",
-   "date": "Sat, 05 Dec 2026 02:05:00 GMT",
-   "vu_le": "2026-12-05T14:20:35.786819+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazil receives first in a series of ethanol cargoes amid low stocks, Argus says - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmJqNjloVC1QeTdCUURPc2dCbFNYdjM0Y01RTE53UXhPRlE0aUpBck1salhZeXJlZ2cyaUhDYW1nem9jZUFWVmhsZ3pWOWVoQ1FaUXF2c3BIOGN3VVNSU0pJdTh6R3V0Qnd5cFp3My1rOUcwNUNmWnJ2UDJXNVVqN3hTaThfTl9nUk9PLUE2eHRIaXRfMDhEZkxCa1gtOHNOeFVtd2dVS1lWNGh6aG9tMV9xQm1Fd1JKQ0g5N2UtaXVhdnZIZG9aanl2NTI?oc=5",
-   "date": "Fri, 04 Dec 2026 19:33:26 GMT",
    "vu_le": "2026-12-05T14:20:35.786819+00:00"
   }
  ],
