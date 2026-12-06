@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T12:00:36.841021+00:00",
+ "mis_a_jour": "2026-12-06T12:10:35.911858+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41711,
+   "prix": 41861.01,
    "devise": "EUR",
-   "jour_pct": 4.53,
-   "mois_pct": -38.4,
-   "volume": 179.20124168,
+   "jour_pct": 4.91,
+   "mois_pct": -38.18,
+   "volume": 181.70296733,
    "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Christine Lagarde, nouvelle superstar de l’économie mondiale - L'Essentiel de l'Éco",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV0l1UG1jek9URVlsQnh4OGdzbG1CTFdocHNpY1dxemp0VnhINmd5VHVuTkR5YmlJNlNZN1pFQnJTZHlUWnpXSUNzdTQyTmUwaGJhclMyNURYTUFKd05oYV9IVFBwaGsyX3dJU3QxODN1QjhFWXdUYVVUOGlzdm4tRzlMZDNqU1lzc09XLTlGc1VJQlcyUjBv?oc=5",
+   "date": "Sun, 06 Dec 2026 12:04:55 GMT",
+   "vu_le": "2026-12-06T12:10:35.911858+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "\"La prochaine crise financière pourrait être déclenchée aussi bien par l'IA que par la dette publique\" - Trends-Tendances",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ2N2RjQ1TktUc3RYSjJEVF8yWDRqNWF3Q20xLUJYNE85VkRoMGN6X3pmb01fYTV5U29MeFhfaDlndGJMNjNRWmU2WjlvY25GNkk4cEV0eVg2VVV1amhobFdnMzlpbkxiN3hPVEgzdEdlTTQ0WjFxd0RoS2hQc2VBdzJvN21zN2ExdEZLQnF1RjVWclVjaEY3Q2hrQzRiU3h5b2pyYmlQaGFKREF6S19HUWpaYkg3TlU?oc=5",
+   "date": "Sun, 06 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-06T12:10:35.911858+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Huge tungsten belt could double China’s reserves vital to AI chips and weapons - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaWJkMWkyWFhfMV95bTRxLUJpUkxxMDJva3NGZEZJN1RQUm9GREYxcGliN2RNMXMwQUdXTUZsbVJ3SUdsMVFveFJRaXNBWjhuS0RjeVFwNndjSk9IRG9LbzVIR0xYNi1jR0JzSDIwNFI3eldSN2VqNlBFZ3NadWlBUlFqYkxROXJ1RDlUaG40cEJWQVlvVjNfd3MtVktFM2dHdEw5UGdjNXc0WmZqSUtEb3huYnJodkRVQW96MWNEaVJWeHd6dEV5bUtzY1FjWE3SAc8BQVVfeXFMUG15YzB1WnNWQ0oyYjA0RV9LeFgzVkhkYkVDWGJPWVRwa3Z5SXBTQ1RrenEybHJTbjZBdkZSSjZ0cE5EdHF2eDlLNF96Smp0TzJXVjd6SEZLVk5SVWkxUVF0NGtvNEh5RGJoQlFndWlYN1ZoM2JvS0lGU3BjWnp3RnpBUGhSaDJYbVUzTE8xTE5KcUxidVNuM3Y0UUZwRTJ0WTAxSFBRWDlBYzdkbDM4bnJEckNsdS1BMzQwNXVEWEdPdUw4blg4VjBOeDIyaVNJ?oc=5",
+   "date": "Sun, 06 Dec 2026 12:00:11 GMT",
+   "vu_le": "2026-12-06T12:10:35.911858+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeUcyZ2dDRE56Nk03NmNaNldGeFJKeWlfUWNvanNzX19GZ2gwSXc1QzYtdU84UldQaEtnTmNRNldMNUc5QkZSSU1lUFphbnVRbUNxc0RrRC1tRjh0N19pY0xXY1c0WUIzWU1HeDRBUkN6dFU1Uk9DNWhEOFEzSHVZU3VLS3VtMWxZRWxCX1R1Z054NTZlTlJicTF1TlZoaGloUm56ZDBXZ2NNaThv?oc=5",
+   "date": "Sun, 06 Dec 2026 12:09:24 GMT",
+   "vu_le": "2026-12-06T12:10:35.911858+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "‘No Immediate Threat’: Bitcoin Recovers to $45,000 - www.trendingtopics.eu",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53RG8zRWdvVlljeG5yRU5EODlzMGVxSFdLRjdRQzR2ejhacjBGTkFIV25MYVVNX0lZSF9uTjFMQUpaOFhrc2s3bVV1LV8yYWRCdFVweFJUVVNUaHlqTGJrd0RtaGd3NVZZYUdYT2QwNXlBSW1SekJ1cHdXbnlFZw?oc=5",
+   "date": "Sun, 06 Dec 2026 12:00:57 GMT",
+   "vu_le": "2026-12-06T12:10:35.911858+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "4 AI Stocks I'd Be Buying Headed Into 2027 - AOL.com",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDAwNVBFTTZtMExrajVaWmZwOWV5VU9GV05iTWlmbUtnajQ1ajBZT1k3NU91YjY2R19GQ1VWRV9QWmdMYUFtdWVERE5MTjd6U3Jid25xeFB6aTAtd294eDVEYXg5OG94Y09kWFdNY2lrUGpISXdUOVh6b0l3TWYxeEhxZGEyQ19ISE84WG9CbmxyanIwWEtOY2FjS2Q5ZndTamlSeFNsOGRrQjBiVktvQ2xTS2s?oc=5",
    "date": "Fri, 04 Dec 2026 22:01:07 GMT",
    "vu_le": "2026-12-05T22:00:34.924261+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Christine Lagarde, l'envol de la chouette - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR0tyZkNjMGRMYzZnMjc2QkN2Q0JYZi1mS3kzNkNJV3JqQlNQYlAwYl9nWEZnM01ubnU5WVV5aHktSjdxVzZDaWF0NEw5M0NUa1d2VmQ3b2xmRFh3ZEdwVnhBNWZkU3YtTUFGVFJGb0dkSEowbTdWU1VVWnFsVjg0a2R4bmNmYXd2RERIMV9xQTNBM2ZxRHc5enNidXU3ekxQQ25IWkFQT2hQdw?oc=5",
-   "date": "Sat, 05 Dec 2026 08:00:11 GMT",
-   "vu_le": "2026-12-05T22:00:34.924261+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Intel Stock Price Prediction: Can INTC Hold $94 Before Q2 Earnings? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeU5CSjJkdHc5OV8zbHA1Z25mVzZTNjE3R25SWHp4ajU5anZ5OTdVVEVOaGx3NXBybHVNREtGZUxabmFKbUExc1MxdkhLUmlLOEgtck13QkFfdlpMRzRUeHFsTnpMc1A3RWU3OFVJRk5nSnktRmlLVFVFcWRLSEQ1bF9kdXh6MGxRdHFoLWptQi1XdXVoeXFKbF9jbS14U3cxVzY0bmdnWFNoRTExWVdlTS1POHVtTzFyOEFOZjZFNnJXYjdQSV9zd1kxYnNXeWpDMEFkYkYzNng?oc=5",
-   "date": "Sat, 05 Dec 2026 13:06:45 GMT",
-   "vu_le": "2026-12-05T22:00:34.924261+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Dayton Daily News",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVFVmaWZtZjJ1d0txWXBsd2I4YjRhbmd0OHNTemI0RWhobGN1TG1OaVg3dU1wc0Vpa1ZuQ2xSOTM5VzRsam9nS2VmdnlpeEltQnU2N21QRFlscnMzOUNaNWZCdGhobXllME1qRGd4Q1FYb0NzZ01tc2o5RFVzSlF1UnFqZzhmTm1XamEtMWM2ekhmUld3OUpVbzNsUVdLQ2djYzRhWmxGTmNpR0xaRS1iaDNaUnctTnQwOWlmN09YSVhhaUs1RFRDZk5KOU8xTFhEU0lqTHJOM2xyTFRXcURkSGhPbWY4SG16N2ZQcGNnTkhmR1pEeEhhaHp3cmI4blRSV1MzVlh3?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Idaho State Journal",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOR2NDVE5nZjhWS0c4aVNITEdQRDdnS2lFSG5SYXNJQTJONG5EWXhBQW5raFBlRDRMQWVNbElBNzV0ajlsNXJJb25hc2ZFYnVXam54aVZzM0N2eHduNjhEblFUaGlmYWpWdF9IS285OWRiRTdkN3VHVExZcjluMFd0ZENzeEM3MlYwaGoyRzkxd0NKRkxSZXc2anZRZ0xfZExFMUxLTkZybGYzdHVsV3JmUXp4a1VQYlNKZGZTSVV6MWxQSUFSTC10NWxOMFRVOHh3azRwVktfZUd5dV9Pc0V4ZTNfbzJBb2xLM2xScnFZc1ZKSDFoRU9DNnNfX1JZR1F2VEdNRVVqejk?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Killeen Daily Herald",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWk96UV9HNUVYY095NXZVOWpSMkF2SG43bEtEeGNwNTJPcXpnMzlabTA5U1FwbkM2RWZmbFRUNmdOeDhjamt4cHUxVERYM215VkVpaGNGQXNYeGdhZmpfbXZNNm8tYkNkVTgyNTVHZDM3RjlkUURLQ0hiZklyQUFFakRDa0RCc3l3enRXREsxUWJvWnRSTXRNcG9EU0hwYm1BQlhRSVZuR2ZXUWU3OU9kUDNrZzRGVmxtblpGMDFtV1hNZk5HVk10UTFmNUNrM0FTanRyTUprWXpKSnQ5NTJlMi1MeVNBbVM4WTlOSG9zRXNPWU1B?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
   }
  ],
  "erreurs": []

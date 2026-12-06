@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41711 EUR, jour 4.53 %, mois -38.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41861.01 EUR, jour 4.91 %, mois -38.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois -3.45 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois -1.54 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois -2.92 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -29.2 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.63 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Christine Lagarde, nouvelle superstar de l’économie mondiale - L'Essentiel de l'Éco
+- [Banques centrales et taux] "La prochaine crise financière pourrait être déclenchée aussi bien par l'IA que par la dette publique" - Trends-Tendances
+- [Intelligence artificielle] Huge tungsten belt could double China’s reserves vital to AI chips and weapons - South China Morning Post
+- [Crypto] XRP price at Dec 6, 2026 at 8am EST Crypto Prediction Market - Robinhood
+- [Crypto] ‘No Immediate Threat’: Bitcoin Recovers to $45,000 - www.trendingtopics.eu
 - [Intelligence artificielle] 4 AI Stocks I'd Be Buying Headed Into 2027 - AOL.com
 - [Défense, énergie, matières premières] 3 US Defensive Stocks With Strong Balance Sheets for Higher Rates - Yahoo Finance
 - [Banques centrales et taux] « Cela va être très douloureux pour les gens lambda » : face à l'inflation, la Fed devrait relever ses taux d'intérêt - La Tribune
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 6, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Hong Kong police arrest 2 over rental scam targeting mainland Chinese students - South China Morning Post
 - [Résultats d'entreprises] HD Stock Gains On Q2 Beat: Home Depot Reaffirms Guidance, CFO Says Tariff Refunds Help 'Maintain Value' - Stocktwits
-- [Pays émergents] Nvidia Stock Falls 10% On Prospects of New Market Shock - BeInCrypto
-- [Pays émergents] McCormick & Company, Incorporated (MKC) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Pays émergents] Banco Santander (Brasil) S.A. (BSBR) stock price, news, quote and history - Yahoo Finance Australia
-- [Rachats et fusions] lukoil asset deal could yield $3.5b for us government - NewzTodays
-- [Pays émergents] Form 4 IRON HORSE ACQUISITION II CORP. For: 5 December By Investing.com - Investing.com India
