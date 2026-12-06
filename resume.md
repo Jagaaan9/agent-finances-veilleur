@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40693.14 EUR, jour 1.98 %, mois -39.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40790.87 EUR, jour 2.23 %, mois -39.76 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -22,10 +22,10 @@ POSITIONS ET INDICES :
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour 23.86 %, mois -29.95 %, prix 5.45 USD, capi 528019126.00000006, PER None, volume x0.8 la normale
 - City Therapeutics, Inc. (NASDAQ:CTY, secteur Health Technology) jour 23.04 %, mois 83.72 %, prix 29.91 USD, capi 1604212979, PER None, volume x1.17 la normale
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour 21.49 %, mois -48.42 %, prix 1.47 USD, capi 323213789, PER None, volume x2.42 la normale
-- SentinelOne, Inc. Class A (NYSE:S, secteur Technology Services) jour 19.98 %, mois 38.71 %, prix 31.89 USD, capi 11097371716.999998, PER None, volume x3.61 la normale
-- Jumia Technologies AG Sponsored ADR (NYSE:JMIA, secteur Technology Services) jour 19.34 %, mois -18.34 %, prix 4.32 USD, capi 538133233, PER None, volume x1.24 la normale
+- SentinelOne, Inc. Class A (NYSE:S, secteur Technology Services) jour 19.98 %, mois 39.87 %, prix 31.89 USD, capi 11097371716.999998, PER None, volume x3.61 la normale
+- Jumia Technologies AG Sponsored ADR (NYSE:JMIA, secteur Technology Services) jour 19.34 %, mois -20.59 %, prix 4.32 USD, capi 538133233, PER None, volume x1.24 la normale
 - Alvotech (NASDAQ:ALVO, secteur Health Technology) jour 19.26 %, mois -9.66 %, prix 4.21 USD, capi 1503391039, PER None, volume x7.7 la normale
-- Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour 18.31 %, mois -8.26 %, prix 4.33 USD, capi 313918321.00000006, PER None, volume x1.96 la normale
+- Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour 18.31 %, mois -8.84 %, prix 4.33 USD, capi 313918321.00000006, PER None, volume x1.96 la normale
 - Aspen Neuroscience, Inc. (NASDAQ:ASPE, secteur Health Technology) jour 15.41 %, mois 14.57 %, prix 15.02 USD, capi 436760584, PER None, volume x0.9 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
@@ -263,16 +263,16 @@ POSITIONS ET INDICES :
 - Ivalue Infosolutions Limited (BSE:IVALUE, secteur Technology Services) jour 4.92 %, mois 28.86 %, prix 238.9 INR, capi 13080649374, PER 13.4, volume x79.01 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
+- Southern Company Units CORP UNIT 2026 SER A (NYSE:SONN, secteur Utilities) jour 0.33 %, mois 1543.04 %, prix 51.92 USD, capi 111559487355, PER 11.9, volume x1.44 la normale
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour 1.03 %, mois 227.56 %, prix 216.19 USD, capi 707805846.9999999, PER None, volume x0.29 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 1.48 %, mois 204.44 %, prix 5.48 USD, capi 619984958.0000001, PER None, volume x0.9 la normale
-- LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour 3.37 %, mois 183.08 %, prix 1.84 USD, capi 377961124, PER None, volume x0.04 la normale
+- LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour 3.37 %, mois 192.99 %, prix 1.84 USD, capi 377961124, PER None, volume x0.04 la normale
 - TTEC Holdings, Inc. (NASDAQ:TTEC, secteur Technology Services) jour 0.48 %, mois 172.08 %, prix 4.19 USD, capi 206914962, PER None, volume x0.85 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour 1.3 %, mois 157.08 %, prix 5.45 USD, capi 766103602, PER None, volume x0.63 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -4.53 %, mois 144.2 %, prix 3.37 USD, capi 782041521, PER None, volume x1.12 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 4.26 %, mois 135.29 %, prix 12 USD, capi 336062405, PER None, volume x0.96 la normale
 - SELLAS Life Sciences Group, Inc. (NASDAQ:SLS, secteur Health Technology) jour 2.38 %, mois 100.78 %, prix 18.08 USD, capi 3685773622.0000005, PER None, volume x0.65 la normale
 - Telos Corporation (NASDAQ:TLS, secteur Technology Services) jour 5.26 %, mois 97.63 %, prix 10 USD, capi 735329666, PER None, volume x0.83 la normale
-- Syntec Optics Holdings, Inc. Class A (NASDAQ:OPTX, secteur Electronic Technology) jour -3.15 %, mois 97.25 %, prix 8.62 USD, capi 347212566, PER None, volume x0.73 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Samhallsbyggnadsbolaget I Norden AB Class B (LSIN:0AAS, secteur Finance) jour 2.97 %, mois 33.22 %, prix 2.701 SEK, capi 362079753.93924004, PER None, volume x1.02 la normale
@@ -288,13 +288,13 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois -3.45 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois -1.54 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois -2.92 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -29.2 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.63 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -4.47 %, mois -3.4 %, prix 727.08 USD, capi 931341751764, PER 9.8, volume x0.89 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.95 %, mois -8.14 %, prix 317.85 USD, capi 844085533651.9999, PER 13.3, volume x0.87 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.95 %, mois -11.37 %, prix 317.85 USD, capi 844085533651.9999, PER 13.3, volume x0.87 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -5.77 %, mois -0.72 %, prix 132.32 USD, capi 667103517769.1653, PER 7.4, volume x0.74 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.99 %, mois -17.63 %, prix 42.8 USD, capi 384388680144.9736, PER 11.5, volume x0.67 la normale
 
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Why Is Dell Technologies (NYSE: DELL) Stock Falling? AI Server Growth Fails to Stop $70 Billion Selloff - TradingKey
+- [Crypto] XRP price at Dec 6, 2026 at 5am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin holders lock in a record $4 billion in single-day losses - Yahoo Finance
 - [Marchés mondiaux] Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning - Stocktwits
 - [Marchés mondiaux] ASX Week Ahead: RBA Decision and Wall Street Set the Stage - JournalArta
 - [Bourse de Paris et Europe] TP ICAP Midcap à l'achat sur Stef malgré une consommation en berne - Bourse Direct
@@ -458,6 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Les cours de l'or ont fortement rebondi, l'optimisme est revenu, mais les investisseurs étaient divisés avant la décision de la Fed concernant les taux d'intérêt. - Vietnam.vn
 - [Intelligence artificielle] Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview - PBS
 - [Pays émergents] LIST | The CEO of Emerging Markets Stablecoin Company Named to the 2027 Forbes 30 Under 30 Finance List - BitKE
-- [Crypto] Mark Cuban Sold Most of His Crypto and Says Bitcoin Has Lost Its Way. But He Still Holds Millions - Yahoo Finance
-- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Clinton Herald
-- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Action News Jax

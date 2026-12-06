@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T09:10:34.941422+00:00",
+ "mis_a_jour": "2026-12-06T09:20:34.627103+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40693.14,
+   "prix": 40790.87,
    "devise": "EUR",
-   "jour_pct": 1.98,
-   "mois_pct": -39.91,
-   "volume": 76.24034154,
+   "jour_pct": 2.23,
+   "mois_pct": -39.76,
+   "volume": 77.97204767,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -278,7 +278,7 @@
     "prix": 31.89,
     "devise": "USD",
     "jour_pct": 19.98,
-    "mois_pct": 38.71,
+    "mois_pct": 39.87,
     "volume": 41977258,
     "volume_relatif": 3.61,
     "capitalisation": 11097371716.999998,
@@ -292,7 +292,7 @@
     "prix": 4.32,
     "devise": "USD",
     "jour_pct": 19.34,
-    "mois_pct": -18.34,
+    "mois_pct": -20.59,
     "volume": 7424763,
     "volume_relatif": 1.24,
     "capitalisation": 538133233,
@@ -320,7 +320,7 @@
     "prix": 4.33,
     "devise": "USD",
     "jour_pct": 18.31,
-    "mois_pct": -8.26,
+    "mois_pct": -8.84,
     "volume": 454471,
     "volume_relatif": 1.96,
     "capitalisation": 313918321.00000006,
@@ -3101,6 +3101,20 @@
   ],
   "États-Unis : meilleures performances sur 1 mois": [
    {
+    "symbole": "NYSE:SONN",
+    "nom": "Southern Company Units CORP UNIT 2026 SER A",
+    "prix": 51.92,
+    "devise": "USD",
+    "jour_pct": 0.33,
+    "mois_pct": 1543.04,
+    "volume": 1389528,
+    "volume_relatif": 1.44,
+    "capitalisation": 111559487355,
+    "per": 11.9,
+    "bourse": "NYSE",
+    "secteur": "Utilities"
+   },
+   {
     "symbole": "NASDAQ:SLGL",
     "nom": "Sol-Gel Technologies Ltd.",
     "prix": 216.19,
@@ -3134,7 +3148,7 @@
     "prix": 1.84,
     "devise": "USD",
     "jour_pct": 3.37,
-    "mois_pct": 183.08,
+    "mois_pct": 192.99,
     "volume": 597032,
     "volume_relatif": 0.04,
     "capitalisation": 377961124,
@@ -3225,20 +3239,6 @@
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:OPTX",
-    "nom": "Syntec Optics Holdings, Inc. Class A",
-    "prix": 8.62,
-    "devise": "USD",
-    "jour_pct": -3.15,
-    "mois_pct": 97.25,
-    "volume": 515692,
-    "volume_relatif": 0.73,
-    "capitalisation": 347212566,
-    "per": null,
-    "bourse": "NASDAQ",
-    "secteur": "Electronic Technology"
    }
   ],
   "Royaume-Uni : meilleures performances sur 1 mois": [
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3488,7 +3488,7 @@
     "prix": 317.85,
     "devise": "USD",
     "jour_pct": -0.95,
-    "mois_pct": -8.14,
+    "mois_pct": -11.37,
     "volume": 6402598,
     "volume_relatif": 0.87,
     "capitalisation": 844085533651.9999,
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Why Is Dell Technologies (NYSE: DELL) Stock Falling? AI Server Growth Fails to Stop $70 Billion Selloff - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRmJsWHFGWW05NlctMWNsR2M4TzByNVo5SUNGTU1UdlZSM01fZjQ4UGdiMFhKem04djVGcUtrdXo5NnZWejFTNzBwa2dBY01SdnFOQmhma0NDNnpwRXhQMGY1Zm01a2o2djhIYlZaUUotRnd4cUFUbmpFSGVackxwdEgyV3U2a2xnalpkajNSTXBhaXFjcDhtV1FOUzZBbzdtd2FRZDk5cUh3d0ZWTjVFZWYzdEVqdUcyOWo3UkNXNEJxT0J0SG5mUWZYanIteTlr?oc=5",
+   "date": "Sat, 05 Dec 2026 20:57:50 GMT",
+   "vu_le": "2026-12-06T09:20:34.627103+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkFOUEZXWkJfbjVyWGY2bFJrTlczaF91cWxtMW50S3VxVDdENU9HZXVaRkhtUzlFVko3SmZBa2lWcGpEY3poVVZBZUFzWnBnYUpJSnRfUUk4cWYzM1NWR0xreGZUMjN4eElUbkNCSzVTNGVsOXRxd0x4R0M2QTRyRDhqT3N6ZkstaXVjalB3VFZPUXZrZWl1dk5zbkZvUDl4UWtpRjNZVEZVek5n?oc=5",
+   "date": "Sun, 06 Dec 2026 09:04:13 GMT",
+   "vu_le": "2026-12-06T09:20:34.627103+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin holders lock in a record $4 billion in single-day losses - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFU1YUxZQUdMNVZ1ME8zNGVTLUd4cXlCLVVrXzJNUEt0YXZOUTI5b1JkVlB2c2JJbjF2MzFFSzhObHNxZW9QbjJ5aC1JNFBtWkc1WjVfb3MtYWdEbmFmZ0JnRlRMbFhnZm5QT3ExRzZhWDVLZExrRXlnYlBsSi1PZ2lIblM0MlJzeGFkczFMT2JxSEtVQk1Ha0Fn?oc=5",
+   "date": "Sun, 06 Dec 2026 08:14:21 GMT",
+   "vu_le": "2026-12-06T09:20:34.627103+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning - Stocktwits",
@@ -6446,27 +6467,6 @@
    "titre": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYTZJMUVoZ0JXN0xTLXpHMFZ1dGVLNWdNY2lzcUdDYVJMcE9TeUdYNG9hSTNoQmxNYi1UZmYwU2pQTTdJSVFDV20xZk5mdkhvVUFFQ2o1bXU5WE05RFI5SVVLSzlOVXVhWDJOc1h0ZU5vRHRPQTdXOEJfTXRoNEtqTlNrQTduVzdvTzFVckpzX1Bvem92U2VWdkRfQzJNV3I2Vk5VU3FGYTJHdUw2M3R6b00teUdmNWUxVHEteg?oc=5",
    "date": "Fri, 04 Dec 2026 21:34:50 GMT",
-   "vu_le": "2026-12-05T20:00:35.144627+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Vietnam bets on Hong Kong dealmakers, Chinese engineers to power its tech leap - Startupbusiness.it",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOWtwWWFlaHE5MktmTjg3NWRYY3NXWHpScFlUTnVpY2FGeHFuWTBjeUVMa2ZvWE9zNzQ2ZzNTLVNWSUI4TlV6dHctQ2FWdFE3b1FXMDRJeFF0Um9yMC1FSEVqSGJzVE5OLVVZVnFCWFF1SXNVVnZNYXU3ZXVBeWxjMXY1RG9QSVBvaWRDd05lSDV4SEM0ZVMzb0NSdDVCYUR4b3VDUW0xNm8wYWFYQ2NWbG1vQ1hOUzRKUDJz?oc=5",
-   "date": "Sat, 05 Dec 2026 19:22:51 GMT",
-   "vu_le": "2026-12-05T20:00:35.144627+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "The 1-Minute Market Report December 5, 2026 (NYSEARCA:VOO) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOclYzdTlvYVliQm4yYWxpenlHZmhndXZ5M1FLSVY5NjA2bTFZLWR2eWdvcmI4TWFGWlQ4N3lRa09XNzdtWTBKamNzMHRmVnBrdm8wSUlfdUR0SVlBWXVtOG5IeE1KLVFzTnFUTTJUNnlqaGx6OXlkTlRXc3Zjcmc0UE1OcEd4MnNoMWpz?oc=5",
-   "date": "Sat, 05 Dec 2026 12:57:26 GMT",
-   "vu_le": "2026-12-05T20:00:35.144627+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWxEcnUydmxQa0V3Uzl0MkZXT1dxNXJGQUItNnlnS1RXTGhaaS1KNVNnM09UV05mUy1wNEFoVGxfRF9LVGM0aFBiQ1RwUzBJeEhGY09Gb29QNGMwUDNCYW5UdDBwLW1OOTNtTDg2M2VmazJoUWZMNnB3akJtTC1SNHFmYkJKWVJUMEJpRzBqTE9ZajA3dEZ0Qw?oc=5",
-   "date": "Sat, 05 Dec 2026 17:35:18 GMT",
    "vu_le": "2026-12-05T20:00:35.144627+00:00"
   }
  ],
