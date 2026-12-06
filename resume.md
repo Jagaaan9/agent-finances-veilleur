@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22272.53 HKD, jour -1.17 %, mois -5.03 %
 - SSE Composite Index (SSE:000001) : 3618.689 , jour -1.24 %, mois 0.37 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
-- Gold (TVC:GOLD) : 3793.49 USD, jour -0.04 %, mois -7.21 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08204 USD, jour -0.06 %, mois -3.55 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42348.6 EUR, jour 6.13 %, mois -37.46 %
+- Gold (TVC:GOLD) : 3794.5 USD, jour -0.01 %, mois -7.18 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08236 USD, jour -0.03 %, mois -3.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42747.36 EUR, jour 7.13 %, mois -36.87 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120. - Yahoo Finance
+- [Marchés mondiaux] Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears - Yahoo Finance
+- [Banques centrales et taux] Cours de l'or aujourd'hui (7 décembre) : L'or SJC pourrait continuer à progresser avant la réunion de la Fed. - Vietnam.vn
+- [Chine et Asie] Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg
+- [Petites valeurs en croissance] Kodal Minerals (AIM:KOD) Stock Looks Undervalued As Shares Fell 38% Over 3 Years - Simply Wall St
+- [Crypto] XRP price at Dec 6, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 6, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Contemporary Amperex Technology Co., Limited (3750.HK) stock price, news, quote and history - Yahoo Finance Singapore
 - [Défense, énergie, matières premières] Lockheed Martin Stock And 2 Defense Contractors Backed By Navy Spending - Simply Wall St
 - [Défense, énergie, matières premières] Planet Labs Stock Gains Focus After Launch Deal And European Defense Contract - Simply Wall St
@@ -452,10 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] OpenAI, Anthropic, or Google? It Doesn’t Matter Who Has the Best Model. They Will All Rent From These 2 Data Center REITs. - Barchart.com
 - [Crypto] XRP price at Dec 6, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Demat additions in Nov slowest in 6 months despite strong mkt rally - Business Standard
-- [Intelligence artificielle] Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail
-- [Banques centrales et taux] Qui contrôle la succession à la BCE, alors que ses décisions pèsent sur les crédits et l’épargne des ménages ? - www.parlons-politique.fr
-- [Marchés mondiaux] Why Is Microsoft Stock Surging Today? Azure Growth Hits 43% as MSFT Targets $560 Next - TradingKey
-- [Petites valeurs en croissance] FTAI Aviation (FTAI) As Mod 1 Production And Analyst Attention Put Valuation In Focus - Simply Wall St
-- [Crypto] Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027? - Yahoo Finance
-- [Banques centrales et taux] Taux obligataires et bitcoin : le lien en chiffres - CryptoTicker.io
-- [Chine et Asie] Want to invest in US stocks thro
+- [Intelligence artificielle] Intel vs. Nvidia:

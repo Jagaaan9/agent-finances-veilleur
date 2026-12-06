@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T23:00:35.857199+00:00",
+ "mis_a_jour": "2026-12-06T23:10:34.913626+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3793.49,
+   "prix": 3794.5,
    "devise": "USD",
-   "jour_pct": -0.04,
-   "mois_pct": -7.21,
+   "jour_pct": -0.01,
+   "mois_pct": -7.18,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08204,
+   "prix": 1.08236,
    "devise": "USD",
-   "jour_pct": -0.06,
-   "mois_pct": -3.55,
-   "volume": 1253,
+   "jour_pct": -0.03,
+   "mois_pct": -3.52,
+   "volume": 1854,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42348.6,
+   "prix": 42747.36,
    "devise": "EUR",
-   "jour_pct": 6.13,
-   "mois_pct": -37.46,
-   "volume": 598.43082756,
+   "jour_pct": 7.13,
+   "mois_pct": -36.87,
+   "volume": 600.89526473,
    "volume_relatif": 1.06,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQckMxQl80cDFsX25nRWl0bEdsdXRYaUpuMTI3Z0VrY0FHZXF3REVzNnJVTFpwNURWeDc2RU5KNS1OV01wZzRXdFpjRW5NUVJoNmZyY2I5VU9Mb1VzU0FmSmpCNG5YTjNyaXFWZTdmR3RQdTI0emxINWZEUkMwNkdMbmlXNEdVdGdjcGJScE5aUklWeTc3Szd1UkRBX2M?oc=5",
+   "date": "Sun, 06 Dec 2026 19:25:02 GMT",
+   "vu_le": "2026-12-06T23:10:34.913626+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVNXcnd6cFJWQWpKbG9FTzhZWFE3WXR3NElmMGRTR1oxeFpvWXJYUy1NVFVDN2tjeDVhblZ1MTBBWmxlZGk1QklqOW84MDdRLWZvNHJ4RzY3OFlzLXdZRkNzZllwUmZIaGp3NTI1UU5sMzZOTFFRaElIWXJtc1F3RHFXZ0ZuRVNnVkhnZnQxb044LVpw?oc=5",
+   "date": "Sun, 06 Dec 2026 22:57:45 GMT",
+   "vu_le": "2026-12-06T23:10:34.913626+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or aujourd'hui (7 décembre) : L'or SJC pourrait continuer à progresser avant la réunion de la Fed. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRHBMdUpwcUk5SzJ1MFFuMWloNFZTcHlaV0VqZnlDdmZxWTZ3Wk95alZNUFNyY0x6MEtLcDVSQzNQQWYzb3NlLW9wNGFGLUM3OUtzWjF3NXVMUmM0cXE1YzZHUFFnUGdKcXMxLWdZd0tSX0RJM3hUVG5ybklNX29mQVNHVXp2bTJVRHVYZTR1NnEyQlMxVDFV?oc=5",
+   "date": "Sun, 06 Dec 2026 22:34:21 GMT",
+   "vu_le": "2026-12-06T23:10:34.913626+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcmlQY2ZmQ2xmMWVfd2VjSWxzOGVpQVJwdTAzTmY1eF8yNHpDVW84MDdJMl9WUHhBN1pkOVdUSnlGTWVKRFJ3ZEs3QXpFTjVHYVZKU212emFGNWl5YURDRlYtc0VndzEyV3E2TWxfYzJuOUZWQlZ6aWI1OGNwdXNYWEp6cmxEYllNYlNjamM3S0JfN2RTRGNCZUJGdmEtaGx3dnVvSHZ5TzFvNHkzeFFXelg4TDVjMzRKNmFab1piM2lrX2tfcUVFUnBB?oc=5",
+   "date": "Sun, 06 Dec 2026 22:12:43 GMT",
+   "vu_le": "2026-12-06T23:10:34.913626+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Kodal Minerals (AIM:KOD) Stock Looks Undervalued As Shares Fell 38% Over 3 Years - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSmpta3QtOFprM0Z4TERfUFpqcnFMZWVLbzMzeUx1cnQ4clQ5X0dMVkpKUG56ZlJzUFF5dmpUT2hmQ3pLRkZEdzV3M2hXVUt3VUdmMVhtVXh4S01WSVliWDBKMUxqbVIyR2Fua3pveUhIcXdlTjR5LS1teTNSa1UzMXBhMElqbTV5eHRiN21oRnJoaGViNjJrMUtvcmx4M245TFE0N0hKUDAxLTJqd1EtTFd4QjVEV0g2Y0ViamhHYkZmM2E3UDlzWk9lYUZYNm53OFEw0gHYAUFVX3lxTE9VcVVjeGJQdUVFTVVPN3BXYWxEdnE2ZWxiNTc5anVXUDh6Wm9jVTYtbVhSbEtIVExOaG9nRFA4d1N6dGdwbVlmdEVkTTNYOU44Z2E5Q0lQbzVjcmk1RzdGb0FGYk5mMXVqQk5US3hRbTdQVWhiTUdobjBPN1YwbjNJQm12Sno5TzlON3l1UXJURU8tVV9lbkN4dTlZVG9YdkVsa0l5elpFRFMzaHpDR1NwYVg1SzJHT0wzMlVBODhrMFhicW93Si1zbThYZG04ZjZUeDBVdEJ1YQ?oc=5",
+   "date": "Sun, 06 Dec 2026 22:10:18 GMT",
+   "vu_le": "2026-12-06T23:10:34.913626+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRXNCWWtraXg0UzB4Mkgzb2RKRDcySHFBYmJSVnVsYVVkTW56UmpYTG0wOTdnRm5laE10dEZmT3dxVWFRNDZzbXFqSjliQ0hkTHV2eEVxMmwxcUE1VGlsSm1CbXViOWZYTGFFZEJnOVJidEhWRUgyWEdYUUQ3MmZRRFRFN3NBRTJjbmVUb3pTWWJCdHg2dGJCOTdPTEpZY1dnMjFkdjdQS1RBMHBH?oc=5",
+   "date": "Sun, 06 Dec 2026 23:04:02 GMT",
+   "vu_le": "2026-12-06T23:10:34.913626+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 6, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1hNamhER1JxMW1BMDNGNFBPWnd6cDJGMjBock9lbVN2YjlqQUNPOFdseFRvZHNSaVlUN0k0U0pMbUFVbHhXZG5Qd294NEVvdlUtNG15d3ZWdkdHRFhzZTdFWWhtb1J5THhqRGpMV2d1YU1kM1RudV9Ra3hNN1FRdFd1LUZwdElPWUdISWdJQlREWUZTWkc0SHJwYUNLSXBuOXBUb0h6VDREc3FzdlE?oc=5",
+   "date": "Sun, 06 Dec 2026 20:03:16 GMT",
+   "vu_le": "2026-12-06T23:10:34.913626+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Contemporary Amperex Technology Co., Limited (3750.HK) stock price, news, quote and history - Yahoo Finance Singapore",
    "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NWVkyN2dCcU4wWVdDbUdnQ0NGSWxXbERGVnpNa0JBSlY2SGVpQlp2bS1oRjJWY25zNUZSbzJINFFyby1rZG1iaWxXcWxZM2tERm55U3pB?oc=5",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByOFROb3lBVzlRQUNaT0RCZjg4M1NUTC1IYXNXUjFXcE1NOEZUcVphaFBHUGpuM0REeTlpR3VCWGFELUlTcWFjREFIMWdfU0NkUlZaaXk4T3l4M3o4N3ZlTEVyMTliRnYtNGM3MDRuSzBWTGt2MXpKSkdR?oc=5",
    "date": "Sat, 05 Dec 2026 19:14:44 GMT",
    "vu_le": "2026-12-06T09:40:35.243420+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "KGI Sees AI Demand Surging 24-Fold by 2030 - Wisevoter",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRENFemJrWVBsdGdjd0pNNERHRnZpamFraFFYOHZBR1pqWHFyQzBoYVF3WUdtX2RSYXJ2cUhvVUdnanhNU0E4ZW9MNmU0dF91cGZDSEhKYnpYWWhMQUlKU2RSQVJ6aDJJSGJwb3AyRnV6VE01Y2tSVjNTOGtJZno4djZ1QURlay1URFN0ZVhR?oc=5",
-   "date": "Sun, 06 Dec 2026 09:28:00 GMT",
-   "vu_le": "2026-12-06T09:40:35.243420+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0pkcDEzUU9hd1JiUmlSQktSQVViZTBnNmczSWE4Zm5MUWRDOUZRZlFNMUFlRXJkSkxDN3BoOHczU3VPaU5KajRGQlpxd0VuZ2tLTjdrX2hLTHhSTmYwRU5kZVc5MFU3S1ZMU0pxZTZXUVFPcWRXTXpabVhmRU5OYUtRSl95eHdhdGVydGpaVV8tdlgyWHVPQU9xcVY?oc=5",
-   "date": "Sun, 06 Dec 2026 08:50:00 GMT",
-   "vu_le": "2026-12-06T09:40:35.243420+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why chip controls cannot contain China's AI development - CGTN",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdTdPbzdQVlhTWGJOYnZpa3RyX1FfUVptR00yOTNaSEVhUnlBVUZ6MmJUV1VfMXNqRWcyODBnRlYxT0lSVGFvQTZCUzM5SDRLSWx0azFDOXpiUlpadUZ3Sk8tVm5vb0RNTU1DaUhCRFpFMkNfc1BjMnEwWE5oYzhjdDRmZ2F6WDdXOE5XcXB2NF9GNThCSmNVMkpmMFhqUG5OQUNLT2I1NWswX1ZRYUM3eFhn?oc=5",
-   "date": "Sun, 06 Dec 2026 08:42:34 GMT",
-   "vu_le": "2026-12-06T09:40:35.243420+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "META_TITLE_SECTORS - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDZi15OGs1LUJUaGNHQmdQOVlYazVMZ1lSbXduQTl5dFEyWVpYYk93dEROUEVGTXN5TkFMMlBEbGxkd1h0RFdJSUxPT3lDNG9yUkRmamhueUpzVzJJTEpQeWRKZw?oc=5",
-   "date": "Sun, 06 Dec 2026 08:34:18 GMT",
-   "vu_le": "2026-12-06T09:40:35.243420+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "META_TITLE_SECTORS - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBlbm50U3JjSnlCYlJzdXo1RjFLUWQxdzVBTENnQVQwdlIzZ3M2WGh6Q1NnUHM2cWxsNmZsTmZfOHhRRTRwZ3I2SlhkS0FyZHdEWVZZaVhCM1AwMi1ENXk2NXl5a0xnMXV4YmpJR2YtNHlidlBPRDVv?oc=5",
-   "date": "Sun, 06 Dec 2026 08:17:13 GMT",
-   "vu_le": "2026-12-06T09:40:35.243420+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Robert Kiyosaki Bitcoin Claim Cites $230K Purchase Figure - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdXY2TjZzMWJwTUxSV2hIbUU4d3FmUElybm5mQWp5Mm5hU2VEVzR0TG5LWmF0bk1maHV2N2tPUzBlOUlYb2FpS1o4M2UwUWVJam91ZGlPNnV4aE9WeEJLWW5WVDZBQ0tISE12RThGdWhHeDEzWW9BNUFoS0h6N1lmUUprU2xZejY0UjlYX2d3Y0t6WnlIWkxnUlBRcld3dU5temVJUUl2OV9Ja1VpdTBYczhB?oc=5",
-   "date": "Sun, 06 Dec 2026 09:30:16 GMT",
-   "vu_le": "2026-12-06T09:40:35.243420+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Why Is Dell Technologies (NYSE: DELL) Stock Falling? AI Server Growth Fails to Stop $70 Billion Selloff - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRmJsWHFGWW05NlctMWNsR2M4TzByNVo5SUNGTU1UdlZSM01fZjQ4UGdiMFhKem04djVGcUtrdXo5NnZWejFTNzBwa2dBY01SdnFOQmhma0NDNnpwRXhQMGY1Zm01a2o2djhIYlZaUUotRnd4cUFUbmpFSGVackxwdEgyV3U2a2xnalpkajNSTXBhaXFjcDhtV1FOUzZBbzdtd2FRZDk5cUh3d0ZWTjVFZWYzdEVqdUcyOWo3UkNXNEJxT0J0SG5mUWZYanIteTlr?oc=5",
-   "date": "Sat, 05 Dec 2026 20:57:50 GMT",
-   "vu_le": "2026-12-06T09:20:34.627103+00:00"
   }
  ],
  "erreurs": []
