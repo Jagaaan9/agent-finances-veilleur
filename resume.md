@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41800.52 EUR, jour 4.76 %, mois -38.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41703.6 EUR, jour 4.52 %, mois -38.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] OpenAI n'atteint pas son objectif trimestriel et reporte son entrée en bourse - Foro3D
+- [Résultats d'entreprises] Take-Two Stock Prediction: Can GTA 6 Push TTWO Above $250 Again? - TradingKey
+- [Petites valeurs en croissance] Petrobras (BOVESPA:PETR4) Stock May Trade At A Discount Despite Its $122b Investment Plan - Simply Wall St
+- [Crypto] Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - Nasdaq
+- [Crypto] WATCH: Bitcoin falls to multi-year lows as crypto markets tumble - KVNU News Talk
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA
 - [Banques centrales et taux] Les hausses des taux de la Fed alors que l’économie se délite constituent une menace, avertit Otavio (Tavi) Costa - Traders Union
 - [Résultats d'entreprises] Multi Price Push Might Change The Case For Investing In Dollar Tree (DLTR) - Yahoo Finance Singapore
@@ -456,10 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Markets Rally, But Vama Industries Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo
 - [Marchés mondiaux] DAX Will a dovish ECB trigger EU stocks rally - FOREX.com
 - [Banques centrales et taux] Crédit immobilier : le taux moyen bondit à 3,66 % en novembre, le marché bascule dans la récession - Breizh-info.com
-- [Anthropic (FR)] Et si vous preniez les commandes d’un F-16? “Viper-Unit”, l’expérience immersive - 7sur7.be
-- [Chine et Asie] Airshow China: Zhuhai makes getting to the show easier - CGTN
-- [Intelligence artificielle] Cadence Design Systems Sees AI Chip R&D Fueling Growth, Even if Data Center Spending Slows - Yahoo Finance
-- [Petites valeurs en croissance] Is Workday (WDAY) Cheap As Revenue Rises But Profit And Guidance Raise Questions? - Simply Wall St
-- [Marchés mondiaux] Bitcoin tumbles below $42,000 on AI-driven encryption fears - The Economic Times
-
-Sources indisponibles ce passage : 1 (exemple : actu Crypto: HTTP Error 429: Too Many Requests)

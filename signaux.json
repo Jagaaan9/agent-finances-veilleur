@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T11:30:36.382911+00:00",
+ "mis_a_jour": "2026-12-06T11:40:35.120696+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41800.52,
+   "prix": 41703.6,
    "devise": "EUR",
-   "jour_pct": 4.76,
-   "mois_pct": -38.27,
-   "volume": 168.01385225,
+   "jour_pct": 4.52,
+   "mois_pct": -38.41,
+   "volume": 170.61846578,
    "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI n'atteint pas son objectif trimestriel et reporte son entrée en bourse - Foro3D",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS1NOTGQxVGJhT1RKMWhaYUIwSlBoRHZMclR4X012dWt2YWJEa293ZEgwRTJwRExYRktLbGw0SWREOURHZ2tBVjJTbFFKS2U0RncyZk40VFZzWGNWbjVMWXo4OFFhdjEzMjJLU0RDNEswdnhPTE05UmxCV295M3oyTTFCbVVXLUlvbURhNVcwMXNKMEVUY3NSM25JUm9BajR1ZUVyUEM4c2VZSXhmdGc?oc=5",
+   "date": "Sat, 05 Dec 2026 11:49:29 GMT",
+   "vu_le": "2026-12-06T11:40:35.120696+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Take-Two Stock Prediction: Can GTA 6 Push TTWO Above $250 Again? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMjdQQVlhSDFpeHlCdjJvUXhYaklxeW5ISVhVbGdtZ1drZnJUcEJFQ3RHWWt6bkd1V25GMnY3T1FYNDBPMTlleVJac0FvTHd1TTNaeENkeVZ1elhDbzBwa2gwRWMwRUxJUnVDZFBtYTNuYkNBT0tuck1SQlVBc0RpT292TEpicUF6dDJmOWp2azRNaHlvaFFYR1h5VXhYdkd0WHhoLWllMTJTRkpYUGk1aWZ2UEU5SUhXcGR5aWFHc0diRE1WTndtQjM0NWttSWoyUmdhVkF4eDJxbkNIQnlQSWRzcGtfSmxRSnlqbW9GYTNJOUVibTVqOVJmMDdvaE90ai01anpobEdFZw?oc=5",
+   "date": "Sat, 05 Dec 2026 23:36:13 GMT",
+   "vu_le": "2026-12-06T11:40:35.120696+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Petrobras (BOVESPA:PETR4) Stock May Trade At A Discount Despite Its $122b Investment Plan - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSE5xTmRwVHdHSVdTdXU3TGFPQnBzVkp6QVlONGJta01FYUppVGp2NUlITDlISXlWQVZuWmlHY3ZWOWpvT3BsNjQ3YXc2MHRma1NLaU9raFI1OUU3Y0lVTWdNR19OcjR3MzJ2Q2JNNzNiQzBzc0Z0amREeEU2djVMSldhWVZWRDU5TkxKWm9MUE5UWVViQ01SNG4zLUl0bUpZTVBDcVJBaFRnNEhGN3dWMWlLeGhSQ2hNeG1IZVVkeGROU2QzYjdxR3oxY3FTRkp6a2t4RDFkYlJHVXZySVAzM1pfa2tSSkdjTzkw0gHwAUFVX3lxTE40SjA0cnFFa1FXNU1BRks0Vnl4aDA1VFBLYzVSOTBxVTFnTElBQ2Rpb2pYUjJPRThnQ0UxSjJKSnFIdXh5UTFRUG5iV2J0ZGx3RzR4ZF9JWkpYdXZJdlphTXNDY3djcWh2bnRyV1ZjNFhuYjUwcE13d3dmN2xnU3Y2TTJLMEFPd0hmdlFCdFlYU3g3aHNmWURQa1lralZmTUpXRzhxNXQ0cnVOdEdVeHBoaFFOSDdmU0J5ZERRb1JCMEUycGFpR3JMZVRpWUo5b0p0VE9TTnI0S0RjeFE1dnhTVmRvZFlKNkdzdVd3Z3hSbQ?oc=5",
+   "date": "Sun, 06 Dec 2026 11:13:56 GMT",
+   "vu_le": "2026-12-06T11:40:35.120696+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Is XRP Less Than $1 a 5-Year Opportunity or a Trap? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE15S2FrQTRxT0NCM1NiZktmbjBJT0luZWthQ0cyWGowVDU5ZWNib1lQRVVpTy1OVzJ1TkhieEpfZGUzRWhGa1lDWkhFQnJ1Zjg5a1BGME8zX1JqNVhlb1l3QnUtdTZEWHJuNWFjSnFFdEI5S3BDNjZ3dw?oc=5",
+   "date": "Sun, 06 Dec 2026 10:20:00 GMT",
+   "vu_le": "2026-12-06T11:40:35.120696+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "WATCH: Bitcoin falls to multi-year lows as crypto markets tumble - KVNU News Talk",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVdZZXRuS1J0VmFWMy05M2cxbWE0LXVTd1hMM0Z3ZnZJR2Rhc3JpNGxmS0tWWFRXa2lkNEltTy1Xcml5QzJvNXhweXM3d05iRHdtWUNjX0YxaWYxcGZ4N1gwa2I1cG9ieU1OUDBfZDNsSVRJeG9ST2dnOFplN0pzTm1mejA5d1c0NEhoYnBn?oc=5",
+   "date": "Sun, 06 Dec 2026 10:36:31 GMT",
+   "vu_le": "2026-12-06T11:40:35.120696+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA",
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbmdiQXdpMnQ1VnN4MGdUd1g4WkMyM1lKdV9TZkRwUDhrVFd5MTJSRXpXT3Y5NGVQMVZDNFkxc1pXWmltUEdickQzNWF3TVJHV2loY1dLWlRIbzFRTTdzdE9zREdBXzFtQ1RGRmdKRENaSWVISWxWUVdGRF80SFlxamdUOXNpN3kyU2VkVGx2ZVhvR29lY2c3Wm1hUloxb3FLSmppRUJ4UDlCUmozZWVTMEhaVnNxeExQX2FEWUt3MGxJT0kwWE5fbmRPY0luVk4wUVYyUGg3cENBcGFlRksxUnZfQ0dCWlBlN0ZOT0hnOThNUXZO?oc=5",
@@ -6433,44 +6468,7 @@
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ09FYkdQTVNQUVVrVFNyTEdjNklzc25VNXhtNlhqVWxQM2hEaW5MTV9WNXFNeGVOSEpBQ2xBSVFmUWpJd3docmdpQmJpLVI1aFpiV2pUME82Rng0WXdKRlYta1lKLWZqZ0NPc3lSRnBNWUtCMUtFZEY0MmczTndzd2gzaUN5aE5FS2hlSGEwNy1ZdVU4MW00?oc=5",
    "date": "Fri, 04 Dec 2026 23:11:54 GMT",
    "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Signs a GPU Lease for Up to $51.3 Billion in AI Chips - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOHJYOWQxN05BT00yUUtub2RHTEtJS25fX0IyQzZzUHVHcHZ3TEtXV3Y2MVBjMUxoRkREdmNZX1hSNW1ZdXRiM3hRalV2TllRak1fbDZJQUR2MDZHVlVNQ2pnc0d4UWkycm1UX3hzWWxHTjJ6X203bXVTWklCQmRFS21HQjZITlpWOVZkRnQ5ZUhpSXM?oc=5",
-   "date": "Sat, 05 Dec 2026 15:28:27 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin bear market hits 425 days, the longest on record - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSkt5WXBWUmp6c24zTVp5TGtyNVNCUEN3VkJqRFRfSHdPSEdXZzU0bzNDYW4tcHhzQjRySWRUeXA5RGp0N3RsQWFBdjRtZ0tOa1RIOHVVdWI3VHhvcTNOV0FBN2k1MDZfc3Z4X0ZETEdCdktObnJTUlREakNkS19mNDE3UUR2ZkJsbWpCXzZnd0tUX21ZaGZCUE1NQlRXUGszaHc5VGR2Yy1JR19WRkh0Z0hSY2p4MHR4WkVCTQ?oc=5",
-   "date": "Sat, 05 Dec 2026 21:31:31 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Audacy",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRlpEd0otanJaTS1wR0ZXeE5Wanp4amFiVUU1N2Q2WXUtbFZJcEo4T0QtUWp6cXltMXdOMHJSMVYzcFRGeFV5c0dCOF9NMUZkeXFxMnExbWFCNDZrZWpjUnJjU0ZmN3JOZGhPZU1Fa0NHdVdqZmxiMlNpNzZ2cV9KV2xrdVc2ZU1rQnBLSDFBLU9kOEdNRE1kXzN1dC1jWUZJN3lqN3FWeGtDbnVXWlo4VlkzSDZmQXdjMzhsUEk2ejlXd2lCNUpIaFdHR3phVXVaRThr?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:00 GMT",
-   "vu_le": "2026-12-05T21:40:35.253157+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - chronicleonline.com",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSHdnc3BfRUdwQl9uMFZPUklqak9weUc5VzhDRTcxekZkTjAzN3hTMnFXVDFMVG1Lb0Vlb0FXaG10OFBHT1QtQ3pmR0F5bzRzbEktYm14OVV2Y1RZV0NrWU80allfTjBEcG5nd3N1b2dsX2V4OU1JaGRqY3o5WkdwOVZNb2F1aG1yVlRITFVubjFMeTI3bndyakxGaEFVSnpDWGV6YXlXNjJqZC1tU0doeEdhaURJVHMyWndNOUxPUElodW9BcHNyd2hXQnhTYTg2YlJDTFJwUXN0dWFWdzByZm9HNlRQUlIzMTRMVWY3ZGt0TnBhcUdZVXF2Tjh2cjBVajRHMDhhUQ?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-05T21:40:35.253157+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic investor warns AI could threaten humanity with extinction - Free Press Kashmir",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQm94ZVVhSm4zc2VMcGdaNmsxeGxBQWdiZmcxQWhsRzZhMkM4d3JwV1pXWVJNMlIyd1NkMlVYTGJyNk9OcnNEazJaZGhrNGVaeGZRcnhoSXoyeWZqc0M3aHJUdlFXOFFkOEV6azZkWXVyQXIxQ1NhRmFBbVdqakNzLWdsMkNrQ1RpSURVdzVFcFdhSnFlemdxQi1WVDlVNS1mbjRkWXlfLTM0UlVMTTB2aEt6Y9IBswFBVV95cUxQQm94ZVVhSm4zc2VMcGdaNmsxeGxBQWdiZmcxQWhsRzZhMkM4d3JwV1pXWVJNMlIyd1NkMlVYTGJyNk9OcnNEazJaZGhrNGVaeGZRcnhoSXoyeWZqc0M3aHJUdlFXOFFkOEV6azZkWXVyQXIxQ1NhRmFBbVdqakNzLWdsMkNrQ1RpSURVdzVFcFdhSnFlemdxQi1WVDlVNS1mbjRkWXlfLTM0UlVMTTB2aEt6Yw?oc=5",
-   "date": "Sat, 05 Dec 2026 09:09:56 GMT",
-   "vu_le": "2026-12-05T21:40:35.253157+00:00"
   }
  ],
- "erreurs": [
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
