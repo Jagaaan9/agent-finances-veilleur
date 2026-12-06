@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T21:10:34.934015+00:00",
+ "mis_a_jour": "2026-12-06T21:20:35.706781+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43138.24,
+   "prix": 43173.22,
    "devise": "EUR",
-   "jour_pct": 8.11,
-   "mois_pct": -36.3,
-   "volume": 552.90280665,
+   "jour_pct": 8.2,
+   "mois_pct": -36.24,
+   "volume": 555.43287732,
    "volume_relatif": 0.98,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Australian shares set to rise despite Wall Street AI selloff - Capital Brief",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONE5mNzZvM0dpeTNkRGZxNk1YcjAzX0RKbl9tVUNkVllDVUlGTWtDUW1adjQ2MTZFd3lxNmFRbnlaTUJTcUZiZXNfa3NLeEtiaVpEc2ZKMzkwNmFaMmtMTWxrdnQwUlluU1BlRXBRYlBwZDlOd3RQWGVWUkhRVTU5VWZwNXlGZXpieDl5UXFIOEZXX2NPTURwaUFiemYyTzdVSGFJb2tMMHZ6aU91M0dVbGJoR1p5ekQtTUw5cjJCZEVqWXlFcUZuNFN0QTk3eUVVZGc?oc=5",
+   "date": "Sun, 06 Dec 2026 21:08:00 GMT",
+   "vu_le": "2026-12-06T21:20:35.706781+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Vox Royalty: A High-Quality Growth Story Trading At Half The Peer Multiple (NASDAQ:VOXR) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORldsZ1BUZm9NbDU5eVc0WUxKN0ZVaWx5eUZmR29nUkNlXzMtelEyZjlJa0pYRHJMRTNydjdvYnNmQTB3REhERWNpVE1FRWY5N3AwTVZHWUl6TjY1VGtBSEJ2WW1sWUFyaEhUaVcxSW9rdFpYbnlmMVk5bzI4b2hhSy1NOVdKREhzZVc3TXBnQ0dNQjRSNkFSMXg1QV9ib2Q2WWFDZjNySWpRT2pP?oc=5",
+   "date": "Sun, 06 Dec 2026 15:04:36 GMT",
+   "vu_le": "2026-12-06T21:20:35.706781+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 7, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd1Y2RlMyQkEteU1BeDdSV1Y4QVRxNWZyVjZ1a0VZblpVWENLT0h3Wm11MUZGR0h4dHlhNjBzaGtDLWxuU243MTVHT1lCMGtLR19qYjZnalRkY3lsanBWVE8wc09wcnc0LVdUY0JWN2dYN20wZTlZS1AtZU5qWnZxQ01ObDhYUkRqSlBhakU1RFNVNnh4VW5RaEpZdndqd0xKb2FvOW93RndqWmlu?oc=5",
+   "date": "Sun, 06 Dec 2026 21:09:35 GMT",
+   "vu_le": "2026-12-06T21:20:35.706781+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNl83eGZETmV3eTY1T2xkQUstVlZkOFI2VGE4Zm1abGk0Rk5fczNUZDdkS1lXcUlHa0FNRW5iNzg0UUZ3Smd1X2JhZDVZTHczTzFDcmx1YXZZdE5ON0Q1QkdtMXFCX29NOUl6ZXdLcTI0a19wcWE5aWZ5QW10TE5rd2NwNmVmYm9ncXJsb1FHYkNrQkhzZEVlbUZaWkprNDc5RkNNLVpNWjRmSTRpVG9tQjBDcWlEcVFZbEdsSWZ5THBiMUNHaVNxeTRINA?oc=5",
+   "date": "Sun, 06 Dec 2026 21:08:26 GMT",
+   "vu_le": "2026-12-06T21:20:35.706781+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Opinion | The Trump Crypto Crash - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUG15R1NvY3c1VUtuY0p1VW5GNkZvblFJQl9vYWdQS2MxVGJmRTk1UlVtRUlSUmM1clYtMGlYTmFIUHZ4MHJmWEEyVThwcjF5LThHNjBQYnNQQ2h0ZjNkRVVIanJqNG9oVWRSSVNhYVhqMVQwTVdzVUZHbW81N3h4eEZCZjU1cWM?oc=5",
+   "date": "Sun, 06 Dec 2026 21:16:00 GMT",
+   "vu_le": "2026-12-06T21:20:35.706781+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Trump exhorte la Fed à \"baisser drastiquement les taux\" avant la réunion du FOMC : Finance : JKN - 재경일보",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFNxREhZSXhjV2gydllJLThYeTdGMU02NTZmMU5WMnVfNThWTmhQOTEwbVc2YVMxcXI5RnIwMkJLTEdjYVp0MG1SSG5FNG50cHlXdzlqcFZFRzhIY3UxcXk4RUZPd2VZeWRlSFhEZUdwNkhxaGdPMEV3WmgySUV6VHBFZ1BWd090a1FXU0s3Q2wzMnk0ZHNiSQ?oc=5",
    "date": "Sun, 06 Dec 2026 07:05:00 GMT",
    "vu_le": "2026-12-06T07:30:35.541165+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L’investisseur futé: n’essayez pas trop d’imiter Warren Buffett - Journal de Québec",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVlpZXpmREtrVnc5NE9JYVVxQWxYajhmMHI3TXVTVDk1MDBrR0hHQk1SRmo3bVhZc2RFTkdiMFV5Z3BvNHBlLUlEVmFRci1QOXgtc3R2TWlKSkQ4d0dKcUVRNEZrMkJZdkU5YVd6cUtPNi05XzdWR183Q1RfOTE5SUZoOTFOME4ybE1YNTI0b2hrZVlTcWExOHlKQzI1VHQyN3RB?oc=5",
-   "date": "Sun, 06 Dec 2026 05:00:00 GMT",
-   "vu_le": "2026-12-06T07:20:35.096056+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours du bitcoin : pire semaine depuis mars 2020 - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSnlveUpLSGt3VGhSeXJ6N3c2ZmdjNzZ0ZEtaZjJLZkZEeXVjS3VVMDN0b29Md3VPREViSTRLT2N5QWZ5UlI4WmlyZzM3bk5pNXZYdFZmSkxmQUFHMEVhd0c0UTFNRVVIMEZramtFN2czTDh4c3o3VHY4WjAwcGFpQjZnaS1Vdw?oc=5",
-   "date": "Sun, 06 Dec 2026 07:17:18 GMT",
-   "vu_le": "2026-12-06T07:20:35.096056+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "11% Below Fair Value Following Board Changes And Debt Tender At London Stock Exchange Group (LSE:LSEG) - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOS0NWTmNMd24xQVZHOXhZLTJkbTB3WGJXWVFoTHFoV1ZVbHJNOGY0NFUteTJHZUFfblF0S19FSFVOeFNoS3VTM2I4NHpXeDZHTmJodFJJbnJoSkdBLXFObUVqQjF6N1dGT0lmM2c4MVN2RldXWGkxMzh4Ti00UUNnQ0VKRFVRTDN4RFN1ZWhNdG9oM1pJTHIxOW1ZNDlaaUlLZGRkRGpQNmVFZGpDb054NW5TSUVWMnU4WEVsblotdkFsSXc3d0gtekE5T0NSV0t0Tl9QWW03OVpXcWl6QXkwLW81U1VZLWNFdmp3bGpUZEhsRG9jbVE?oc=5",
-   "date": "Sun, 06 Dec 2026 07:10:45 GMT",
-   "vu_le": "2026-12-06T07:20:35.096056+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Why stock selection and diversification matter more for South African investors - thenational.co.za",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWNRRnRabEw3bk5jVEw0dU8wRDRkRXhZTDdNSmlSM3Z3eWlwS0syZHRIRmFsT2hzMjVxQ1lSOUM5WDFTN0RBa3F0R2gxeFItZmdDWkxNMzhObUh5WHpEdUxkNFlNdXdVQjVxNVVXcldPTlhlbEFMaTFFWjZWQVh4VDVpRHJEb0Q4R3I2cE5Waks1bmhrb21ITUVZYmY1Nk95SlJqbEtUX2ZjX2oyRFdkYkMyRXFyNFJ1YmgwYUlHUzBzc1E?oc=5",
-   "date": "Sun, 06 Dec 2026 07:00:00 GMT",
-   "vu_le": "2026-12-06T07:20:35.096056+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "TTM Technologies Stock In Focus After RF Component Launch - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZnJ2MkVCWjJmV2VnTFlnRnIyMU9GYkpKX0dhZjdTYzRVSDJOZzdXR054dEgxSV90U1REWWM2elplbFRhc3RQWXR4dE5KcGF3MFpZWDduYWU0enozSFVEamk2Z1NGd0V5bm5TdjNVdWlpbnBITVhNcnNuOHBOUF9SajJxR3pmLUhvc1BnazFuU0ZZVXd5UXNPQlVRaU1jSGNWaDhYNGVPR1I5aGNWZGNiUDZJcG90WF9NV0ozU1Y3X1hMcnJGR3MxcDAwOWPSAcwBQVVfeXFMTWZydjJFQloyZldlZ0xZZ0ZyMjFPRmJKSl9HYWY3U2M0VUgyTmc3V0dOeHRIMUlfdFNURFljNnpaZWxUYXN0UFl0eHROSnBhdzBaWVg3bmFlNHp6M0hVRGppNmdTRndFeW5uU3YzVXVpaW5wSE1YTXJzbjhwTlBfUmoycUd6Zi1Ib3NQZ2sxblNGWVV3eVFzT0JVUWlNY0hjVmg4WDRlT0dSOWhjVmRjYlA2SXBvdFhfTVdKM1NWN19YTHJyRkdzMXAwMDlj?oc=5",
-   "date": "Sat, 05 Dec 2026 12:10:13 GMT",
-   "vu_le": "2026-12-06T07:20:35.096056+00:00"
   }
  ],
  "erreurs": []
