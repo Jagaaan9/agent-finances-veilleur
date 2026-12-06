@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T13:30:36.412106+00:00",
+ "mis_a_jour": "2026-12-06T13:40:36.465165+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43146.53,
+   "prix": 42587.96,
    "devise": "EUR",
-   "jour_pct": 8.13,
-   "mois_pct": -36.28,
-   "volume": 336.79260991,
-   "volume_relatif": 0.6,
+   "jour_pct": 6.73,
+   "mois_pct": -37.11,
+   "volume": 346.1911446,
+   "volume_relatif": 0.61,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prévision bitcoin : 34 % sous la moyenne à 200 semaines - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeHRpZXFZMlpGaVZsQ3kzSjc1XzdtZVczTTUyQ3pGQWd5ZXd6dno4UGVoWmkwMEtnYU9CVU1uSHRpc0NpZzRaeHBjcnQtaFJtVlg3UFhsMnEwbG1pQUtsQjZWWmstcUhOb0VZRTJkQkQtRWlEaDgwTkZveHMtWXUtVlZDNEg1Zw?oc=5",
+   "date": "Sun, 06 Dec 2026 13:28:48 GMT",
+   "vu_le": "2026-12-06T13:40:36.465165+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom expects AI chip revenue to reach $230 billion by 2028 - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE45eS0yeXZGTV9zcU5QWUxoTGZQRlVLZVBpNzdPZzFPZ3RLbTZxczlsUnVrTmVST1JmU0pKS0I1QlNWcTBDWC1ObmNnUGdEbVdILWI0UDNEN0RLS3NPWHlHeDBHSE9iU2ktT0dMU0RtYjVvY25FWWM1Rg?oc=5",
+   "date": "Sun, 06 Dec 2026 13:37:38 GMT",
+   "vu_le": "2026-12-06T13:40:36.465165+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nigeria’s small businesses: research reveals which relationships matter By The Conversation - Investing.com South Africa",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVU5LOTR2X09tak8xU094eDZMX0xJSmlFYU9BZXBPemhLNllZWEpuQ2xYVG5fQjNRWFp4V1dvOWhuYkJzZWExTkNRbXQ2d0x6ekVzNE1WX2d6Y1dZMlM4VHFwaVBNVWxVal9ycjBmcEx4d2M1QlRKcTU4UHo0b0FkQWNrZ0l6YjM4TVR0VXlXVWdwX3dKOXJJZklyY19WenhXc2h2c3JjYmlPR0tiMjNxeGVZU2FkMnlzT3JESQ?oc=5",
+   "date": "Sun, 06 Dec 2026 12:01:34 GMT",
+   "vu_le": "2026-12-06T13:40:36.465165+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Electro Optic Systems Holdings Limited (EOS.AX) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFSzZMempxUEJXOWs0Z2xuaUhUY3NPbmhMelZnOVBCYko4OHpFbk42RmRJSDBxQ0lRdVNCcUJBcmhSMENpdmJMUVJBYkxHX2ZsMzVMTA?oc=5",
+   "date": "Sun, 06 Dec 2026 09:20:48 GMT",
+   "vu_le": "2026-12-06T13:40:36.465165+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFR0VDNKeHM5cldXRWlPY2VqZGxSVFM0WmJXcEFhd18wQmlJdlRrYkRXY1RnbXktNTV5ODA3VndVNmp0OFprSk0wM2NybW1xUjZLUkVZTUFERzd0bWk3RVlvYldhbzJTOXRFdE90eGx1aUxwaUVYT2J5VEk3RVA5ZXYzNC1BWC13QlJmU3hEUEIweHkxeEoyelJvcnNzLTRtV0E?oc=5",
+   "date": "Sun, 06 Dec 2026 13:34:36 GMT",
+   "vu_le": "2026-12-06T13:40:36.465165+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Mise en garde contre le risque de surchauffe de la croissance dans le secteur de la sécurité de l'IA. - Vietnam.vn",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOFBfRWloVi1OQ0hnWEVoWVlnMXVjMW5xNEwzOW1Mc3BwUkdoaDF1R1g3ZEMxMU5fcW90VVBkMTRMQVY3ZDJPMDJzRV9JcWd4ZXlwNjRudnZzdzM3TlpXZjY4VUM0bmhLRzBPZndqN3pzWnZRNzVSamNYaUFFbmJQWjBDWDFJaXd3VHpJT0lxR1ctRlNYV3FidnFrTjN6NWZxUGpIdFRzbzJHQXpKdE9aY3BCeFYyVVNlV2RWOEhleDVxcjZlQnU3ME55NzR4OS1oNHhJSg?oc=5",
    "date": "Sat, 05 Dec 2026 12:00:00 GMT",
    "vu_le": "2026-12-05T23:30:35.103194+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVlpuRVQzdWdKX1dvUU9SM3BUTmUtWVZJcnZUTzhEdm5LWHRkOWV2Z1V0TDVuS1JqaVk5M196eUVVMk1ZbnBYX0pTTHZiaWJxTWo1ODBXZnhuVk52QUhTWUthUW1aV2tKSzNZS2NjSjhoTDBDWWhadDJ6ZUVVLUZ1RHZHbEE0emt0QU5fYndZT05samswVFViblI1TFVjRVdVSnZ4WGpROXJjSlpQR3dHRkdfdGtBb2dvQWFVVDN5R1NYMXhhUkNYRXdadURoMUU4dUR0czJqM05pV2dRZXdwTl9iS2lhcHl2YzMwQ3Q5U2F0djZKWUd2Yg?oc=5",
-   "date": "Sat, 05 Dec 2026 23:22:37 GMT",
-   "vu_le": "2026-12-05T23:30:35.103194+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Goodyear (GT) Stock Still Looks Undervalued After a 84% Fall - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGEwTWxsRXJicDdOUzRzT0dPTXZza1RhclM4dHAxbjVHcVhoUXNJdElERWtsTDczNGJPWk9HaU1sQUNUcjhVODJzQXFIc0s4RnRoeXl5Zm0xQ0lMaVkzVVo0dmoxOUFEQS1Cd2dHQ0lIVFd3U1dKU21iMHRBZE9zdVctZWRRM0JDQnVaUzdILWZETlU2UkQ3RFRfaDBxN1RXbTdTYXpKWEpGMzVDT3FNUzRnbUNwU2ZuanN5cDBlVmc0OXV2NktxclJ1Mm9DMlQxcDZz0gHYAUFVX3lxTFBmWmVXSUpBakhPUmdMbTA2SUttZlh2VmFudmlLbnZOT2xrN3FqS0psNGlxVm9LQm5aRDdCQWN5QlhxOTBFODVWaW1VOER5RS1YV005eXowNXptRmxWZk5CaFZ2dFBwSXA1SllqREFnUC1kTlhtV0RLVVVrSzVyS1Z0eGJKaFhrQkM5aGhUNFFjTDl2UU04ZkJhR2tXcGQ2VXBadFdrajJKcXhEWmdYcnZRUGFnMUtSaHhoSEJ1Y0pwVGNQV09xSWRyNjdmdGlmODVkR1ZydVdPVw?oc=5",
-   "date": "Sat, 05 Dec 2026 23:09:12 GMT",
-   "vu_le": "2026-12-05T23:30:35.103194+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "JPMorgan Chase (JPM) Names Bregje De Best As Next CFO - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSkpVZG5zNER5cUtVRE92bEtFVW1oZVVHRTZpYnM3b0xMa3RDRlZQRFV0bWptU0hUbXNYVFRmcHRKUkxwQnlORVRGYy0yS1lzN05YWnpvVkJocFZaQVVRalRBNTIwLVVobTdpSkVUTndFVWRORHZ5WDZPVXdGVHIxLTRVWGpmUEFaZk1kNWdrbWF0LWoxWDFpcTdsdnltV2c0MGZNU0NCRTVMZy10N3gzRW9BTmt6MjRyNnfSAb8BQVVfeXFMUGNyOG9hNmI3UXR4NzZ4RlBaeC15aEZVRkpQY3pyOVdUQzFnLUlTWWlqUkl5TWhIaTRUNW5kMWQ0THhjUzdLUjBQb2tybE84MW9EVTBrNFVUdC1BdWVXZzZkSjR5TnlUaWZDZE1aN29OVnBBenNWNzRxLTlEWnBVTlZwX3E0bm1KTEdoTV9OTHNkNl9STkFjdGhLMXJpb0dJTXVGQ3I2MkFQQ09IeWtGOXBFanFzbm9GSmRXRUNBZmM?oc=5",
-   "date": "Sat, 05 Dec 2026 23:09:13 GMT",
-   "vu_le": "2026-12-05T23:30:35.103194+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India's Diversified Market Structure Matters In The Global AI Race: Lakshmanan Of UTI AMC - BW Businessworld",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXI5ZWtXR045TlBNOWcxaUxMcWVYMEtNRDV1NVBPaV9pQV9pQmhoRlktS1RiOXNybWxjVmo0WWh1enVlMThiekstN1NQYUFNTVRaWFl0X3hOX0xZZjBVUE55UFdGd2g0RmNpMTZhOGxIMkNuT1ZDX2k3Y2IxTUxXUkRzS0I2U1B4OF9hbm9jQ3NzMS10N1hLMHZKWWhqQi1jTEg2dm00eC1LbE1sLTl3WnF3?oc=5",
-   "date": "Sat, 05 Dec 2026 03:21:43 GMT",
-   "vu_le": "2026-12-05T23:30:35.103194+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic IPO: $19 billion index demand meets SpaceX supply warning - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTXNXQl9mcWhodmE1b0dfWjQyVE5ObEtMWF8wLW53dE5RaXNVejlqdjBNVUFPekU2WTVrM05yWkhLM09jOFZha2VjRk83NjBRSndWbTgybFdFZW04MUlQd3R1MXhkdVRfakJ3RDI1alNyS1RxNFJnbEV1N3NGV1BsS1E3Vkxsd2Q0QzBKMGVCRGVVUE85NTdKRHYzb29FZEpKRjFPS1lGbFRwTkE?oc=5",
-   "date": "Sat, 05 Dec 2026 20:27:15 GMT",
-   "vu_le": "2026-12-05T23:20:35.603094+00:00"
   }
  ],
  "erreurs": []
