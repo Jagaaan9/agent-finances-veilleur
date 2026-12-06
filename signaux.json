@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T04:10:36.213324+00:00",
+ "mis_a_jour": "2026-12-06T04:20:38.057408+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40907.57,
+   "prix": 40979.08,
    "devise": "EUR",
-   "jour_pct": 2.52,
-   "mois_pct": -39.59,
-   "volume": 32.93296081,
+   "jour_pct": 2.7,
+   "mois_pct": -39.48,
+   "volume": 33.12756282,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Bozeman Daily Chronicle",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQU0o0R0pTRHBzRzZORWJ6dHE3UDVWNWdKaEgtbFlLS1JsLWxPd1Bsc3Y1dzZWSDdSQ0N6ZHBkckNOV1NxQm1KYnhSbjlyQUZ4WkpTZHJBWm9FTGRBZmIxbTNZYzZ6by1pdW56Y3dOS0VYUzZqUkxGVHpMejg0R2txd2pPTWFNWUd1OWhkd213bUZfVWltUkcweks5TDQwOGVzV3lraFUyV21WZndfRndsejdtYUt6ZkNmNEsxSXItSXNPZzAxNS1JYUtUOHVyYXFqWlo5QUdfcVRlUnlaNndOQzdSTVA4Uy11VjJWUm05eGR5aEVYRFpVanR3Z01YaFpjNGRxZFAwNFlaREZaWUFv?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:00 GMT",
+   "vu_le": "2026-12-06T04:20:38.057408+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - WV News",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQWdwRnBLUldrLVl4T1BZam45OFVpVHQ1WWZuU1NlRFNVVVkwVGpxLVhiUEU4NS1YY3VxR0tLSnJoOVZiUTl1SDFlY01WdUhQY2pUc2FyalJPa1pfeVd6elBVNnMyeFlZZXRBTnVsV3FDaUE0MTZfN3lBYUVYWG1VUW1YdUxFbTVSdU94NW9LUm9tSVFXSnRxQWZQdU5TdDBlNlZEZE5XWHJva045NWlhV3pkVlBFNVdOb25nVkpPUWh0VS1rRXAxVm1VMHZkNXhwaTdXZC13a2E2V3lKaHcxbjdmTlBCYlN3UmhoRm4tbjJJRWVLb09Zcw?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
+   "vu_le": "2026-12-06T04:20:38.057408+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100 - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTRQZEVBYzJNekhNS2NEYThtTnBoNEJCcWRZTS1SSFVXYnVfNjdpNndfd2xrWklfM2JvakdWTUdQNjdWaVFDaHl3bEo5WnpwUWZZQWlwdUpfUTZqbUR4R1hHdDhhLVowZU5IYnllc3ZkVTBHcDhGbzg0SERudlh6TVlNc3JPb2FjdkNjNFo1SmkzMFZHcmk0d1A5OERwMlFFeVhrQ1RuSVJVMmd1U3E1Z0toZWN6RWE2c1NkeU9ZejM5cGhJV0pxSg?oc=5",
+   "date": "Sat, 05 Dec 2026 15:35:22 GMT",
+   "vu_le": "2026-12-06T04:20:38.057408+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdl9LYTFselZ0NG9YdzRCbWRtQ3dtZDVvV3BVblhTNzRkeXAxWFg1NWJZdU1EVVh1dWFadEt2emNRQkJHMHo3aWUyMVIzXzZ3MFZLUXZlZW5MS2NFbmhRN3A3UVByTW9rNENXWl9IalYwczVnOVhZSUVfMktnX0JBOHVWTDVULUNxSkNJMU5IdkVLWnUwTmI4WTl4NEhVcVNwbGFxOTJaRV9ZbEx2Mmc?oc=5",
+   "date": "Sun, 06 Dec 2026 02:03:45 GMT",
+   "vu_le": "2026-12-06T04:20:38.057408+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Is Solana the Crypto to Beat in 2027? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVV9WVzhTbXJYU2doX3h2RXZCMmJmaV9RLTFfamRJaVN5VjZsSGlWdC11ZzlOcmJHalVwalJUbVF2cTB5UHB1U2lBaW05Y2Z5WkJLMkd2eTNwcEJjOG1paTBuYm9VajB3UXYwSlVuZ3NDQzMtZ2FHZXIzZ2NkbWRJbmJhSUJKdld4eGxSUU05SEFQUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 03:27:00 GMT",
+   "vu_le": "2026-12-06T04:20:38.057408+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "A rally or dead-cat bounce? 5 triggers that will decide D-Street mood this week - The Economic Times",
@@ -6432,41 +6467,6 @@
    "titre": "Les actions reculent en raison du report de la publication des résultats de Nvidia - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTmcyZ1VWb2lVM3R0THUxWmhueGpUY0NDYnlOdzI0MHk5LU02TGwtdlFOcWpUVzlLQmR0eW42bE9MZElqdDdKdW50UVlXa0F2ZFBtUFVLS2dsb1hnV1YzdGx5ejVJNy1VZnpRd0NXdEw1U0ltM2E1blFOX0IySEFRejFObG80Zmw1LUtHdVY1cTFiMVdZQjhGRDVZSGFGcjJvTUxNNGF6SmVrVmxteTI5cEZhVWQ4TDlURDVoVjdNTUR1SUtnbTlmTW8tczV6WFAwR3FxR0F5LWN3Tm1SR0VIaDBXczg4T25iSm5aVi16dUROMUVlWE9V0gH3AUFVX3lxTFBOZzJnVVZvaVUzdHRMdTFaaG54alRjQ0NieU53MjQweTktTTZMbC12UU5xalRXOUtCZHR5bjZsT0xkSWp0N0p1bnRRWVdrQXZkUG1QVUtLZ2xvWGdXVjN0bHl6NUk3LVVmelF3Q1d0TDVTSW0zYTVuUU5fQjJIQVF6MU5sbzRmbDUtS0d1VjVxMWIxV1lCOEZENVlIYUZyMm9NTE00YXpKZWtWbG15MjlwRmFVZDhMOVRENWhWN01NRHVJS2dtOWZNby1zNXpYUDBHcXFHQXktY3dObVJHRUhoMFdzODhPbmJKblpWLXp1RE4xRWVYT1U?oc=5",
    "date": "Fri, 04 Dec 2026 21:42:44 GMT",
-   "vu_le": "2026-12-05T17:00:35.689716+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Wall Street enregistre une forte baisse alors que Nvidia ravive les inquiétudes concernant l'IA - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVFZwQ2ZTZ1kwak1OVVdtbVAzdW5tV0o1UC1SUVliNGNBUjVJWHVNSUxsaU5DcHVJX0pvcDl2cEVqQlFxT010MThRRml3aVpuQnNUbUswRW9hS1JrLUd2TWlKQUM1bEw1b3hzR0t5cWE0aUNwbFh0d1hMTFhhM19GLUNtNGxpcVhXeVhlQVRZM0JnanRnRzEyVC0yV3cwblY0SU1HcTNpcVZxaTFDeXJMdGpOOW5KQmJQNlBoV1F1YkVsVkFtQnNHY1hQTHdCNnFfei1zNXEzYkVmVnZObU9Nd3NFWE9OTUhGeUtSbjdXaWZEUUxlM1F2dTdfLU1peDd3RC03NkNraGzSAYgCQVVfeXFMTVRWcENmU2dZMGpNTlVXbW1QM3VubVdKNVAtUlFZYjRjQVI1SVh1TUlMbGlOQ3B1SV9Kb3A5dnBFakJRcU9NdDE4UUZpd2labkJzVG1LMEVvYUtSay1Hdk1pSkFDNWxMNW94c0dLeXFhNGlDcGxYdHdYTExYYTNfRi1DbTRsaXFYV3lYZUFUWTNCZ2p0Z0cxMlQtMld3MG5WNElNR3EzaXFWcWkxQ3lyTHRqTjluSkJiUDZQaFdRdWJFbFZBbUJzR2NYUEx3QjZxX3otczVxM2JFZlZ2Tm1PTXdzRVhPTk1IRnlLUm43V2lmRFFMZTNRdnU3Xy1NaXg3d0QtNzZDa2hs?oc=5",
-   "date": "Fri, 04 Dec 2026 21:33:56 GMT",
-   "vu_le": "2026-12-05T17:00:35.689716+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China tightens export controls on robots: What to know - PressReader",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYlJvdkl5clNXMnAyZkxEV3VKMnNkWHhqUGNSRXRlTFlJcldJQ2JkeE5Vb3Q2YVdMXzdrSUxJZmtCVjhObGFadEVNTHRBcU81MXpiUWdkVy1tNk15NVg0cm9QSkpvdklqT1J6c205eGZEWWNid2Q5TzlCc2Q3eTdwTXR1RkQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:21:56 GMT",
-   "vu_le": "2026-12-05T17:00:35.689716+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "AP Business SummaryBrief at 12:57 a.m. EST - www.pmg-ky3.com",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQWZzeWFBY3lXOXRJR3RpRUVzYno0TVNxU0lWN1luX3FkTzFFbVJtSHF6a0NycjdsOGhCSWo2b2dLMnBGdHZmWnJRTU5FR2kyN3lUUWVyQWRBMHBpb0F2V09Yc1FLN2hQWG9lN0dSa1NyRHhSbU9XMm5TMmpObHp3NWpuT2JUb19NSjhrOWZMakRtRkFSNzN0akR1aUVqQUxGZTVwRjJ4eXV5a1hCSGEya1pmRDYtcmx5LTZEaFlrWWxkR09w?oc=5",
-   "date": "Sat, 05 Dec 2026 05:57:17 GMT",
-   "vu_le": "2026-12-05T17:00:35.689716+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Tesla and SpaceX have not agreed to merge, and a deal is not guaranteed - Mezha.net",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNejNldXNFQXVxT0hydkotUFFIc3hMX1k3WUJYMmZsY2JCOWtvZmpHWXZ6WU5sUGtpd0JWdlhYX3hlRWZSeWQzWEJHbjdQZDQ3NGVPMzh1ZnozQldTNFNyckRaSklTallwZ2RNRFZSMFlRWmRnZ0tKMmVDWWttLTMxeA?oc=5",
-   "date": "Fri, 04 Dec 2026 17:28:38 GMT",
-   "vu_le": "2026-12-05T17:00:35.689716+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Jefferies Bullish On Indian Markets, Sees Banks Outperforming Global Peers: Can Stronger Growth Trigger A Rally - Outlook Money",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXBqSzdGRjduR1BwUHN5bFJFMC0ybENudFFWT2Nfakh6MDVYV1cyblhOeklQMk90bEN4ek5iNVM3X21YTWR6dzFpcWtuYjhVNWJBb0xfOC16Z1pLcWhYQnFtREN0Rmt3WExRUGgwLS1fVGpON0hQQTBFck9HRlkzSDNzc3B3dkV1ZGNqWk1ENFhSLWFFWGgtUjZqSE5CMDNCcHRQUTRTQVdtU3NuaTZhOdIBsAFBVV95cUxQTXBqSzdGRjduR1BwUHN5bFJFMC0ybENudFFWT2Nfakh6MDVYV1cyblhOeklQMk90bEN4ek5iNVM3X21YTWR6dzFpcWtuYjhVNWJBb0xfOC16Z1pLcWhYQnFtREN0Rmt3WExRUGgwLS1fVGpON0hQQTBFck9HRlkzSDNzc3B3dkV1ZGNqWk1ENFhSLWFFWGgtUjZqSE5CMDNCcHRQUTRTQVdtU3NuaTZhOQ?oc=5",
-   "date": "Sat, 05 Dec 2026 09:17:20 GMT",
    "vu_le": "2026-12-05T17:00:35.689716+00:00"
   }
  ],
