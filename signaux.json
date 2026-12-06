@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T20:40:35.942649+00:00",
+ "mis_a_jour": "2026-12-06T20:50:35.570787+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43259.35,
+   "prix": 43212.69,
    "devise": "EUR",
-   "jour_pct": 8.42,
-   "mois_pct": -36.12,
-   "volume": 544.53858245,
-   "volume_relatif": 0.96,
+   "jour_pct": 8.3,
+   "mois_pct": -36.19,
+   "volume": 547.70853823,
+   "volume_relatif": 0.97,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,41 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX3RnMVh2Tmp4d0VUcmpzOG1UdndFekdRQXpCM0JEV1VabmJoSnp2TjZmRmlxV3J2ODE1dFV3R21qR2w4QXpocy1nR2JQekg4czRObDU1RG9wOWZEVDZkQ2h6RjRPN2JYX1Q5eWtsUVV0UG5FdEdXTkktTE8xeXctNTdFQ0FJNFRZbDNnRXVOUGV6M2l5TVFwV1JMVVFPZG0xeTZGYVdMZFRVNnpTSVYwb19LbG4zUjhpaU1MWmhxOXJUUnUyZHNqODExNncwbU1Ta0VZdklNWGlvNGRmX2NuWkRmOFE?oc=5",
+   "date": "Sun, 06 Dec 2026 19:51:26 GMT",
+   "vu_le": "2026-12-06T20:50:35.570787+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "BCE : une hausse des taux \"probablement nécessaire\" en décembre, estime le gouverneur de la Banque de France - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51X2RJWGNTS2pzdWIxSEVZMHAzbkJqZm5WcGlIVjNMaHU2cmwydG0yVnNzTGVoMHR1WTVnY3dvbzJGdDJiTWR1bFY1aDBhV21IUzBvejJuM0ZKZHVpczBxMnpR?oc=5",
+   "date": "Sun, 06 Dec 2026 20:15:26 GMT",
+   "vu_le": "2026-12-06T20:50:35.570787+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Fed Headlines Dense Central Bank Week; US CPI Due Day After FOMC Decision - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ0RDMm04cU04Q094VFRFOGtkTENCWUhSVlRVcGVSdVFONU15V2RqRF9XenZnQTE2YlVpd2RWcVdPc3hXREExQ0U5V0FHWGthVmh0QWlEV1pRM1ZXUVExMkdtZ2FqNGF6U0pXRTBRWTd0QmtVVmt6elZ5bll5TG45WFRFZkJwTEZCYjZmalhPQXdYVE9ILXNUTGNZdzR2am0zaTJkNnVfYndNMkZjallpdDJUclRTbmxWei1SUWRGcnJsV19ob2REOXlGeUdyWWc?oc=5",
+   "date": "Sun, 06 Dec 2026 09:23:35 GMT",
+   "vu_le": "2026-12-06T20:50:35.570787+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Robertet (ENXTPA:RBT) Stock May Be Undervalued On Long Term Cash Flow - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQODFiS1FuN3VVc3A3M2ZOTTdsVWhBZHczVlB0NEU1QjFUX2NSeWxGR3ByLXVJVmQ3NWR6UHpreDNnNE50MFBjai15YjhKUUdqb1U0djFjdThPWWFtWDdrMHBjNHctZk8tOTc2aE9YM3FqMGRGamJCYVhCcDhLdlRXczY1NzZaMGxTVHJuR3BXRm94NERpQ19yeWRR?oc=5",
+   "date": "Sun, 06 Dec 2026 00:18:00 GMT",
+   "vu_le": "2026-12-06T20:50:35.570787+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejhwdU1RLXBJMTZKbF84eUZRblA1ZXlkUXYtMTlRWnJMMzR6N3Y2cnh3YTVMaUNscGtJNWpXVG4xZU5rUVpvZEJTODF3YkV3RHR0dXRlWGNJeF9zSXJlOVhGT0JHYmlNdTE2bEJIS25FQ1RtQWtyRDN6UnpQZ0t2eXpOaXlScW1XRE9KTC1RUzAtWUJ3UzM3Q21aWVRDU2EwaDJ4QUNkakU?oc=5",
+   "date": "Sun, 06 Dec 2026 20:41:39 GMT",
+   "vu_le": "2026-12-06T20:50:35.570787+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEJMR0JQRWh2SjBTcjVoVUJ5c0NlREVKWXlUSkpSM216Wm9yYTgxSUhHLTF3NUdDNlNjOWJMS0Y4bUNzX3FKT2ZDb0xuRFhRNVZvYjdNUnIwNFpsUWtBMERJUVgtVVZMWm52TkdDTU53UFg4MzdIOHdDYTdrQXBtMmowMm0tWEVPUG91OG9FYXdJUHB0T2hCNlZB?oc=5",
    "date": "Sun, 06 Dec 2026 19:54:48 GMT",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JY3JFVVIxY095UTNYSmQ1amNFcXh6MHI1VjJETjVYM1JyeFo5czB1X2lPeXZ3TllWUEROS0NtZDNsaGZhTkx1b19PNkFLVTUzR1RRQlF1WVRJTWRCRlZ2YmlHNjA3UTI2QXgyQWF5Yw?oc=5",
    "date": "Sun, 06 Dec 2026 04:55:19 GMT",
    "vu_le": "2026-12-06T07:10:34.993481+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 6, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGhac1Z4SU9DSFR1dldjak1EM21qWXpUcy1DLUZQbVp1b2lIVXlYaEhLQ2NtOEFURzkwTTNhblZnVkpfQWctVkV5RDlCNGFDUmRYSnlHdWt1a3A4ZndRekNLemhOaFYzOTFGZS11OTA3TUJuNUpaZkdSV3dlc2xzUERSQmZkUlhlUFEtYW1ZTnZWRGhweUV6c3AtRHY1QWk3dVpmMjZtT3VkOXB6?oc=5",
-   "date": "Sun, 06 Dec 2026 07:06:37 GMT",
-   "vu_le": "2026-12-06T07:10:34.993481+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong police arrest 2 over rental scam targeting mainland Chinese students - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQzg1Mm5JN09fREpEcUpOeHZuV25pVlZEd3M1NlFBVEdzS3FLNERVQ190VTI5aVo4Y2RWYzlzUFVHbndiLVpZZVVkNFNoYzNTMFdwRUFWZHVmcndrcEJWYnZIWHZ0eU5VSXM0R2dLQ1dwczNsOEh3azdrZnUtR2RKM0dtd296SmRESFBiZUFPcTBnMDlqc19mSjRoeGw3N0xzUlVOcjl4RmFoVmctVDFZWFZ5dEtQTURjUzRLQ3U1QUpUSlFvOVJQZVI2ZVh3RUhNRllXUll5czFoWW1rMUdzOTBqY9IB4wFBVV95cUxOQzg1Mm5JN09fREpEcUpOeHZuV25pVlZEd3M1NlFBVEdzS3FLNERVQ190VTI5aVo4Y2RWYzlzUFVHbndiLVpZZVVkNFNoYzNTMFdwRUFWZHVmcndrcEJWYnZIWHZ0eU5VSXM0R2dLQ1dwczNsOEh3azdrZnUtR2RKM0dtd296SmRESFBiZUFPcTBnMDlqc19mSjRoeGw3N0xzUlVOcjl4RmFoVmctVDFZWFZ5dEtQTURjUzRLQ3U1QUpUSlFvOVJQZVI2ZVh3RUhNRllXUll5czFoWW1rMUdzOTBqYw?oc=5",
-   "date": "Sat, 05 Dec 2026 15:33:48 GMT",
-   "vu_le": "2026-12-06T07:00:39.498947+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "HD Stock Gains On Q2 Beat: Home Depot Reaffirms Guidance, CFO Says Tariff Refunds Help 'Maintain Value' - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObXdUdy1aU0E3U2U3dVRkMHpiY0M0YlFqRzdVRmhNRTBLMHNaemtaaERjLWxPaTZhOUNmZlBKLVFwa0F0TFUxTFVlaHVsalpodGdXdzVBRDFna0luRmpielFwZTNhVmdSdGpSSkdiVWNoaXVObWpEQTc3dm5JcFJ5WGpycnB6cTdMVTZ0bXpCc2lGc3BreEhHQnQ1bU9nVzlzalBtRUsyTGpabndfUC1oSFh2NVJBeXBpQ0JCc25QZ2k1VWpIZ3ZJXzBLaVUzcVhQUVk3VzloN0dzOHRZTWtjOGxR?oc=5",
-   "date": "Sat, 05 Dec 2026 17:14:02 GMT",
-   "vu_le": "2026-12-06T07:00:39.498947+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Nvidia Stock Falls 10% On Prospects of New Market Shock - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oYUhEcXBmbTJHNGEtQmpVLUwzMkNYVkhlZjMxR25IeDBzU1dCUVFYTmViWVI3RWlWRlo4NTZ5V2x6bmh4bDFOSmVPQWZWemZkZDAtSHFiSVZuOVdKRHNYYjliRllKdw?oc=5",
-   "date": "Sat, 05 Dec 2026 11:32:36 GMT",
-   "vu_le": "2026-12-06T07:00:39.498947+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "McCormick & Company, Incorporated (MKC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIRm9XbWZRRFlwLTNNblNhdG1hVlJKUlhGTTN4NHF2bUNBNG1KNVU0N3N0WERPLUNsTFQ5UnFybnptR0g3ZWVVWHFac3EwbkVo?oc=5",
-   "date": "Sat, 05 Dec 2026 10:43:55 GMT",
-   "vu_le": "2026-12-06T07:00:39.498947+00:00"
   }
  ],
  "erreurs": []
