@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T00:10:34.764986+00:00",
+ "mis_a_jour": "2026-12-06T00:20:36.652930+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40005.34,
+   "prix": 40112.01,
    "devise": "EUR",
-   "jour_pct": 0.26,
-   "mois_pct": -40.92,
-   "volume": 6.24245634,
-   "volume_relatif": 0.01,
+   "jour_pct": 0.53,
+   "mois_pct": -40.77,
+   "volume": 9.75076082,
+   "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Explained: How does the 7-5-3-1 rule work in mutual fund SIPs? Key things investors should know - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMFRrRlQ0SkN6VDFJbGJBXzdOU0R0aUU4Tm4xR3htdlp3YU16b3lCRDlJQjJDa09YSVI0UGtkNDhKNTZJSUl1WU1TYWJ0cVI1MDdnTTJUaXZjcHVoWXdsbUtWRjEwVUp1ZGhGZEJFTXY0UWEzV3FjWUppOTViZjRydXBHN25sNFdFTllYWk1LMy1iU3BVTWk1ZUNyLXVKS2thVnUxN1FCTldPSnp2VWRHaDFYYl91LXc2Z0pqaHhmNlk2RHloLVBFRDZSR19MbDVXQ1pGcGxfRVU3LXFSN3ZFRGYtS3pPeEE0dERTMGhLdmvSAfYBQVVfeXFMTlRfOHIwTjFaYW9tbU1xV3NibnB6U0lTX0ZYSC1KRF9WVDFwX2JCLTZfTUplTURtVTlwekpTbERjUE51SEc3RVBKN0NobkpwZlFIYWFlMEpQTTFPVk1XZ3FSaUxuMTJxdWI4R0xsTDloUTViTHdCZWJJZHl1eHNKTTl5TlIxWWF0SUE1SXUxdXYyVm1DdnVPN3hHUTlSTDN1c0Vod2NrdXBnQW01QUVfTU9HMkhiS2NnRDJHVmgwbGRWZDJZVksxWXA2LXRJS2JQRXZWSW5WcEdzYXBBa1JoZ3pSTnNyUlllRkEwaUhkSVZwUXQzNzJB?oc=5",
+   "date": "Sat, 05 Dec 2026 09:30:41 GMT",
+   "vu_le": "2026-12-06T00:20:36.652930+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - StoneX",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLTg4MzE2c21DajVpNU5lRXFMQjhhZGhENF9FVTNIYkZrOGZSaEM5ZTgzRllqS2diZXdNNUplVm9ZaERSQlBwTjljOUFTLWRRZkIzbHo3cmxWSUprNHp0cW5TN1lMYy1Ob043ME96aDRGMkNmMkR3VjJMTHdYU08zX2x1MFdjZW5WMkwzTTFBazhXWHlyYW1zaUxxZDNNYzVmTWNzQTd2Um1YS1Z3V1E?oc=5",
+   "date": "Sat, 05 Dec 2026 18:30:42 GMT",
+   "vu_le": "2026-12-06T00:20:36.652930+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Plunges to $40,810 as Quantum Fears Expose Decentralization Weakness - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTlRVS1BN2hJYnN6SGN0TjlwOUhHdmNzNHJnRVd3UkwxR0YxNHJzdUlGcUNXM3VrLVBWeFZEaThtbFNSSHpCZndXbGF6LXk0ek5yQk4wR2FjcVdqbjE4cEFiWTk1VTJreG9CVTN1a3BPZ2hQeHA5NTZGdDlSam0tZFVhalJLWkNjd0gzeWRn?oc=5",
+   "date": "Sun, 06 Dec 2026 00:00:00 GMT",
+   "vu_le": "2026-12-06T00:20:36.652930+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally. - Barchart.com",
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZGJXR28zdGtNLVZKM1MxNDd0bTk0ck05Q01jTVhhMzRNdi1xVjFhNUZYaW9OUUdsSUJJV2JOSU5KRkFqRjllUEtmMDJDdm4xc3FrNElScU1CODQtQy1DRGxBOVYzUHVYblBQVGdwVGlDbTRNNHhpMThwUFhZV01OV3FkcEstUmZoZ2NVeWNyWDM4RDhINTlpMmxMZlFDcTlURF9RTGNXeXlFNGh1NXlBa05lXzJRV19PZUJzWkZ6NUFmU2pNT2ZNbXJpal95bFJIc1ZB?oc=5",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZT21MZXV5OGlMcWg5VzNNSzFZaDVodHhWSThCNk90X0tQSHVuNFQ5VzhTT0o4bE1hSHh2R3BISGt6VFBuemV4TzRSSWctNFFQRzNHQWZFeUJuTmZm?oc=5",
    "date": "Fri, 04 Dec 2026 19:44:31 GMT",
    "vu_le": "2026-12-05T14:30:35.949807+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Cathie Wood of Ark Invest Is Selling Nvidia and Loading Up on Crypto Stocks. Here's What to Buy Right Now. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbWtDdGJSbTZMVVlHM2VDeGVmeVJUZVFMMUlCMUdOZmN6Q3Bwam5OcmtSV0Jxalpoa2hMbW8wTWVoTWZfQVhPc3dSaTBiNlZPa19tUS1RZElIeEhud2x0aWtjV2NWMjRhd09yZ2VjNUh4NWtCbUUyNVdCSkNlSDhDakxFUHc3Z2h0Z2tLeXVtOHQ1S0RuSU9LRDF2Q0M3bzNzeC1jVFpuMTV1X2Z0b1NWRjZ3RzN1VkpTQUdzcA?oc=5",
-   "date": "Sat, 05 Dec 2026 13:20:00 GMT",
-   "vu_le": "2026-12-05T14:30:35.949807+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Don't sell your Bitcoin now, analyst says - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWE5JU0ZZQ0xmeHhaUmxqVWFkNHBFLWVPY3dndlk3QV94eXhWVVEtdVN4Y2EyNmpURWpwMHdFbE5YM2RsUUY2NkFJc251bGFjdFI4LVoydE1XV0NCSlg1QTV2U0haMTE1WUREb2ZXVXNZT2NPTTg0NHZYRFpxSWdNdEdTUzM0Ylp3R2IwSDREWmw0N1dGbnZZbjN3?oc=5",
-   "date": "Sat, 05 Dec 2026 13:30:00 GMT",
-   "vu_le": "2026-12-05T14:30:35.949807+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbG5aejZfd2F1Zmp2Y2V2S0hfa21xTmtPM0c4REVZVlJfR1JaRHoxT2lRZkcxakhEbGx2VHlLLXhxRmM0ekJTbHhCYzkyTUVRcjZBMHR0ekVMeWVSR2tkODhtbGZUM3dVc18zeDQ0a0p5SmJISTUyaE1OTXNsVnhHUmRGYkVEUmxPOFZTV3ctWkt2bDlQV0pTUFlpU2NDbDE4OW1CeHNiTjMyOVhnbDBjYWRodFJJM1IzSzItc2liQTFBY21YcUxFdWpYWUk3dXR4MlhTYXJ2Zk1uc0ttSndBX21uaHZzSkV1c0E?oc=5",
-   "date": "Fri, 04 Dec 2026 20:48:32 GMT",
-   "vu_le": "2026-12-05T14:20:35.786819+00:00"
   }
  ],
  "erreurs": []

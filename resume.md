@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40005.34 EUR, jour 0.26 %, mois -40.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40112.01 EUR, jour 0.53 %, mois -40.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Petites valeurs en croissance] Explained: How does the 7-5-3-1 rule work in mutual fund SIPs? Key things investors should know - The Economic Times
+- [Crypto] Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - StoneX
+- [Crypto] Bitcoin Plunges to $40,810 as Quantum Fears Expose Decentralization Weakness - 조선일보
 - [Marchés mondiaux] Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally. - Barchart.com
 - [Marchés mondiaux] OpenAI revenue report and the Dec. 4 chip-stock selloff - NeoTeo
 - [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here's the One I'd Invest in Today - WEEX
@@ -458,6 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Is Alphatec Holdings (ATEC) Undervalued After Its Revenue Miss? - Yahoo Finance Singapore
 - [Anthropic] Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries - FOREX.com
 - [Anthropic (FR)] Binance lance un programme de 10 millions de dollars pour aider le secteur des cryptomonnaies à se préparer au - Boursorama
-- [Marchés mondiaux] December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com Australia
-- [Banques centrales et taux] Fed du 9 décembre : le graphique à lire après la décision sur les taux américains - www.leconseilpatrimoine.fr
-- [Chine et Asie] TSMC announces additional $100bn US investment in Arizona - China Labour Bulletin
