@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42912.76 EUR, jour 7.55 %, mois -36.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43164.92 EUR, jour 8.18 %, mois -36.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois -3.45 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois -1.54 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois -2.92 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -29.2 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.63 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic, OpenAI et Google ont suspendu des travaux sensibles en cryptographie sous la pression de l’Agence de sécurité nationale américaine (NSA), selon des sources citées par Reuters - Zonebourse
+- [Marchés mondiaux] Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78% - TIKR.com
+- [Banques centrales et taux] La BCE : une hausse des taux en décembre « probablement nécessaire » - Investing.com France
+- [Chine et Asie] Hong Kong finance chief says leaders should not see AI as tool to replace staff - China Labour Bulletin
+- [Résultats d'entreprises] HubSpot Beat on Revenue and Earnings — But Missed on Customers and Got Crushed 20% - TradingKey
+- [Crypto] Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff - Yahoo Finance
 - [Défense, énergie, matières premières] Moog Inc (MO7R.DU) stock price, news, quote and history - Yahoo Finance UK
 - [Anthropic] Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - The Motley Fool
 - [Pays émergents] Citi explains what fund managers are buying into year-end 2026 - Investing.com India
@@ -452,11 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Pourquoi la BCE relaie le conseil d'avoir 70 à 100 € de billets par personne chez soi en cas de crise ? - JeChange
 - [Intelligence artificielle] Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Motley Fool
 - [Intelligence artificielle] Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail
-- [Intelligence artificielle] Nvidia's 200,000 AI chips to strain Israel's power grid: Globes - Türkiye Today
-- [Anthropic (FR)] « Je préfère investir aujourd'hui pour ne pas dépendre uniquement de ma retraite demain » : à 20 ans, il place déjà son argent en Bourse - Les Echos
-- [Marchés mondiaux] Wall Street Braces for Final 2026 Fed Meeting as Rate-Hike Signals Threaten Fragile AI Rally - BigGo Finance
-- [Pays émergents] Revised CAS timings, F&O settlement rules to take effect from tomorrow - ETLegalWorld
-- [Intelligence artificielle] Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Globe and Mail
-- [Crypto] Bitcoin Steadies After Reassurances Over AI Encryption Threats - Bloomberg
-- [Anthropic] Anthropic Stock Rose 7 Days in a Row, Up 53.8% From Its Low - FourWeekMBA
--
+- [Intelligence artificielle

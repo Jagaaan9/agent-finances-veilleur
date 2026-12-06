@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T19:50:35.892051+00:00",
+ "mis_a_jour": "2026-12-06T20:00:35.496791+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42912.76,
+   "prix": 43164.92,
    "devise": "EUR",
-   "jour_pct": 7.55,
-   "mois_pct": -36.63,
-   "volume": 525.53652796,
-   "volume_relatif": 0.93,
+   "jour_pct": 8.18,
+   "mois_pct": -36.26,
+   "volume": 531.13467512,
+   "volume_relatif": 0.94,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic, OpenAI et Google ont suspendu des travaux sensibles en cryptographie sous la pression de l’Agence de sécurité nationale américaine (NSA), selon des sources citées par Reuters - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdHNvbkVUSTBmZEQxOWxIWVI3QjNLS2h6U2lDazlpWDF5QktZb0xBSFY0Z2p1em85bmdBcHpZd0RWZGh6NFcycDhBblkyX1Z4VjJZWkVoYThCUnVnblRMcktKcHZUNV9FMElTd1NEcFpGZHRCN0RudEJKR0dpQVAtQlowMjVMS0ctcGdOcDN5aDg2al8wZl9lSWx1ZEJrR2t6R01lR2h5RExScWdWa3NXX0FvT2VVYVVNZWJ2ZmhxMG9CMXlXYjN3cE5qb2hjekJnV3hxampzMV9qMUhMZlRYWlNCNTd5dy1sZ0xaeURyaUI?oc=5",
+   "date": "Sun, 06 Dec 2026 19:55:04 GMT",
+   "vu_le": "2026-12-06T20:00:35.496791+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78% - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQjV5OUNvelA2OTdJdGVpcFhWLVBCSUFIbW9hLXg3V3NNblN0TkRmblZqVHg2RW01aFUwdi0zdnRRWks3RjZmQkU0dm05ZUhrcDZpY1JSQU5MRFZOSXhyQXhCbGVNZ3JfSE9wTWJFeUZaVHdWbkJwV0RXWnE5TnFWOEJ0VEJxWmdqeHloZzZUc1VCbmxu?oc=5",
+   "date": "Sat, 05 Dec 2026 23:48:45 GMT",
+   "vu_le": "2026-12-06T20:00:35.496791+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE : une hausse des taux en décembre « probablement nécessaire » - Investing.com France",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTERBNmFnV283eUtFVldSOG9TeTVLem9wQTRtYTNSSU9QNnNjeS0wM2tJVWpuTkxVZ0FFdEZRT1ZKWE10c01aVnN5dGRIMXZvTVUzSkotMDZwNEM5VjhoMDhMRDZZWE5HdnBfU1FndFVPOV9JS196ZkJobkdUZGM4MkZzcGpDQ3pBUjMxc19JSjhIZFZVS1ZscTd0ZjUwWC1RMDVsQXRwSmw0amszYlJXX0hXeUdEbzQ?oc=5",
+   "date": "Sun, 06 Dec 2026 19:46:00 GMT",
+   "vu_le": "2026-12-06T20:00:35.496791+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong finance chief says leaders should not see AI as tool to replace staff - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY201WE5EUlZTWjNldEw4LVc3dFV5eGNjSW1zVFBaUjlua01INlB3ZUdQa0Y2MEZDTGdEWGttNXBVcjU1STFsa3BTbUt1S3otYXZneXdwc3NJRXVZTnRYeUVkMFZHRVUxOWlvUmZqNXZjUmRHWkNQNjU2RVRpV2VLOWFIMjN1NGhocUZvVHhFNmZuWGhMVTBva2tFTDd0M2NUbFNaTzhHQjkwbFlEb08wOTJabw?oc=5",
+   "date": "Sun, 06 Dec 2026 13:35:21 GMT",
+   "vu_le": "2026-12-06T20:00:35.496791+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "HubSpot Beat on Revenue and Earnings — But Missed on Customers and Got Crushed 20% - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLXZ1RXJMaDZmMlRFSTFSdGVndmhqNWlwZG1Ya21yeVVlV1dKN0FTem9wVC1WblNBanRaSkdpUDF5QW12RDRYQ2JzcFppR19SeXhfaVpsRnJrUmNoWW40ZmJGMVdnSmx2RU9RSVhERXJPUHdMOGlUVF94bzhLSTc4dXd5Rzl2a1VxMXJxUTctMkRTTzFYNWtCSEdhTnlwa01YZHl0YjdUVFAwVzBfMzdfQ2JJTTNGQ0ZuS0ZuWE1KYzJhZ0pzSDhB?oc=5",
+   "date": "Sat, 05 Dec 2026 23:59:46 GMT",
+   "vu_le": "2026-12-06T20:00:35.496791+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVVVyWGJZVXl5WU1EeWVvbXpRSnZ3eHBEUkp5bHZIeXZhSlBVcmxtZWpsQjJiREpaSHFMR0hRcWQ2ZFpUOUVfV2k4Q2l4emRiaURhRE15bUtYN1duQjVKWGtOUmNPUTlCS3ZhcmF1Y0o3MXlkYUxjOEhGTDV3bERXYWhXckdUdUV5ZVQ1WlZZSkV4aURYMHFPLXA1cw?oc=5",
+   "date": "Sun, 06 Dec 2026 19:37:20 GMT",
+   "vu_le": "2026-12-06T20:00:35.496791+00:00"
+  },
   {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Moog Inc (MO7R.DU) stock price, news, quote and history - Yahoo Finance UK",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0QwTERDSEIyU05LS1l2OEFmV0V2SGxYS1JJanA0aXZkd2h2NWJFOVZGcGlpSkdqcThaTU5zRHFOWERsUXBmUm53TDU3MkJHbkhFWVpLMzlwZ2hyWWpfanIySHFSSUVUc2lGZHZfQnpRMTA4U2pzMHgzMXFKbVZZVjByWkV2ak05b2k3a0hkSHhTSUZmLTVfUzd2LWR5Z2M?oc=5",
    "date": "Sat, 05 Dec 2026 20:18:17 GMT",
    "vu_le": "2026-12-06T06:10:37.615565+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVU5OTm5GZW9JQzN6SzgyTTVucGxjY1JzUGRGRnBBak16OWRGLTN2cS0tcHpYYXJEaUpXTWZSRDN1UWI0dFJvNG9UYW13TW9VU1JUalZweUhacmM2RWJtQ3AzMFRVNHYxNmwxM2NYTHZFemltVklBTnJpQktNbkZUVlZmWC1RbzFkZjl0VFR4WDh6bDRQdXF2b29WRkhCX0gtMEpKSGpDam1KUkxu?oc=5",
-   "date": "Sun, 06 Dec 2026 06:06:32 GMT",
-   "vu_le": "2026-12-06T06:10:37.615565+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTdzVnRsMmRGZFE3X0sxQUFTVjhlaWJZVHhqc2VOT096NUhZai1BVGE3VTV6TnBwN0pXY2h6a1JlcDAyX0N2MUw2TFZDM2RFTGpoRnlON1h0a1hpZkQ1U1FoR09sOFFWR2MycnZxZlEtTHpHbEFNaWN0RERsdDBkcXloWWl5Rms0bUVxYTBMQXZnZ0hUaksxbjZJcmRrd1ZwdkZtZ2dhZ1V2dXBKZEt0WWlBOA?oc=5",
-   "date": "Sun, 06 Dec 2026 06:04:36 GMT",
-   "vu_le": "2026-12-06T06:10:37.615565+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEg5MUxIMC15SG1yZ0lRS3QydlhFSEJtaU9OU2FUY3FQMEdIXzBRZDBXNkIxX0JXZTJON2NoTHoxamhsMS1mcmZ3RnEzQVN3V0tWR2FzX2pyeG1vcnZRbnZ5UWUzT2RHajhHYmhzM0lNNUtQNm5uVXJ6VzhVS0s2c3lJdzBMVGxud2hseGdmaEVUYkRfM1l6MmF5c0owSmpBY1doeHd6UGJ3dXBs?oc=5",
-   "date": "Sun, 06 Dec 2026 06:04:35 GMT",
-   "vu_le": "2026-12-06T06:10:37.615565+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wUWFWb3A3cHpkcm1Ba1BhdHZKU3NNZWpXckFhZGUxMEk3Umo2VkpqNmpFSUt3THBWVnhYcGMwR2hkbF8wVFh3ZFJtaHU5Q0lwQWg0VGNTai1ZbHJYSDlGTW16TmZsTzZmdm4yb1JHcWRDLTNnSVE?oc=5",
-   "date": "Sun, 06 Dec 2026 04:55:19 GMT",
-   "vu_le": "2026-12-06T06:10:37.615565+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "iShares Healthcare Innov ETF USD Acc - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0bXpYZ01jbkhFRDVrelFMcUluZzhuYVlNOGhDZ29PakhFZGdSQ2NUQWJTTU1PMTlobXJKUDlTekFRd0twVm5rNG5MOVNUbXk3WTEtcFZRWHNkWENWbklSUFgyNTJaUDdC?oc=5",
-   "date": "Sun, 06 Dec 2026 05:06:42 GMT",
-   "vu_le": "2026-12-06T06:00:36.333537+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Swipe right on androids? China proposes rulebook on robot romance - WPBF",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSW0yYTAxWnJoSmNDNm15eVh0QXBjX3F1MTdjLTI1d05yMWNWWGdMZmZMTnVXaF85TnoxcjVvX2hrVDVTSC1DZWU0M1VpUGo5aEcxeGF1M2RHbWpkTzBuMG1sVF9jcUhya0ZLa2EybkYzellZbHpUYk1RU2Flc29mcGpjMFFjbFZCMlRvSzFfT2MwU3ljbUxneUExSU45QUZta0lpM3RVU0pranB0MUhPcEZB?oc=5",
-   "date": "Sun, 06 Dec 2026 00:24:00 GMT",
-   "vu_le": "2026-12-06T06:00:36.333537+00:00"
   }
  ],
  "erreurs": []
