@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T04:20:38.057408+00:00",
+ "mis_a_jour": "2026-12-06T04:30:36.114491+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40979.08,
+   "prix": 41107.2,
    "devise": "EUR",
-   "jour_pct": 2.7,
-   "mois_pct": -39.48,
-   "volume": 33.12756282,
+   "jour_pct": 3.02,
+   "mois_pct": -39.3,
+   "volume": 33.57721582,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Best Technology Stocks To Research - December 5th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHVaMjJjRGs1MWJ3NmRlUHNjeWR6Nzg4Z2k2bGJqXzJHV25LNnVSOFM0TmNELWRHZG1NQlozakNpWm8xenBOanZKQmVrUkIzbThCb2hHVDNpSW1Ec2dXMGh5cngyOUFPcGpPSmp2c1JoQk9JMTJuWWJhLTFiaDdBR2U4NWd4eUphLUZVQVNoVHhKRjRhUG5Zek5jV2VwRFB3LXI3b3UweG92Zw?oc=5",
+   "date": "Sat, 05 Dec 2026 19:26:21 GMT",
+   "vu_le": "2026-12-06T04:30:36.114491+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Should Earnings Beat Require Action From Permian Resources Stock Investors? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZlNTQWNPY2pLdnJDU2NrOFRScWp3UmYwYVFfMDMzYmEwS1hFSk9UeWtmRGloU084czd3dTNmRzFlODJUMnIzYnJmcGlPRWsydU9zVU15YWJla0xMQVV2Z2o2dUxDWXp3Q1E4TUtFd0NLbTN3UFh0OERGMmJTbmhKREx4MXFmUk1yazNndV9PdUxkZ1Vnc2FtV0c2TWt4NDVKQzBXNnhEcndETmQ1eG1GS0lVbWZEV3kxOWdoLUtZdS0wR0xodkM1UU5R?oc=5",
+   "date": "Sun, 06 Dec 2026 04:12:56 GMT",
+   "vu_le": "2026-12-06T04:30:36.114491+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "NextEra Energy (NEE) Could Be 7% Undervalued After Data Center Demand Lifts Growth View - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaTU3TmdXN0lXcnZuc0ZmT3d2R3ZtcGIxWndXMFZWWThNZUkyczNGOUpJMDBKbFQxVnBha3BpVk56NjZoQnhKLUtJaE1XUkFQSkxHMkRSNk9PWjJnZWFFelJ2c1YtOFAxR285ZWtXcEF0M0xGSENlMExSbVZQRlBnRDBJSTJVaWV2RE16U19jaWF5QTk2S3JCd3o2U0hWUTNRejY2dGVTZGxPdjUxcWlocmdzNmZVcnpiZFhBYXloQjlLVk5Iem1kN29n0gHPAUFVX3lxTE5PYWNSbGNjRDhVaHlUOXAwRWV4a2ZwRTJ1NEdxRWtBY0FWYjBqSG12SGVEMXFyRmFHd0FzOFhfS05CcHNBdjRLY1lUWUtuRWEzN3JDWERGVFlsR2tvVkpIOU9CQ2VFRkw2Skw5bS1BX2xnMFFOVUF0WlBxVUVqZzkxdnBGeHlXbE5kSFNCemxTZnJGY0pmWjNFX1M1czVhQkI3dVFyUWxBbWN4TFUtUlVSRExkTmd3RzliVkRxems2T2hpM1REcmg5S2JsRkFMVQ?oc=5",
+   "date": "Sun, 06 Dec 2026 04:12:57 GMT",
+   "vu_le": "2026-12-06T04:30:36.114491+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "BE Semiconductor Industries (ENXTAM:BESI) Stock Could Be 20% Undervalued As AI Packaging Demand Builds - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbU9keThYZTRydFMwWnB2YldUYWZ3WjNsOFo3NGlUQW1TaEY4a19VRi12UnV4bDhqcmZ1ck54SklnSTEtSWVtdnhDWTJhNS1qYy1BTm8yY3Y5cGo2bWlGamNKSlNJbWpRS2l2ZTl0QktXdnA5blh1cGc5aE95MXUtVGliYm1DZnJSeXk4UHB6V0ZnMVQ5bHRRODhpWko5ZXVKcXNSRExaVkRFMVNBWVlrNkZaZXlKU1VXdjB4dXoyZnZHV0tGWXNkVjR6UERTR3JaZTBVY3hhbnlOdTlQOU5yM2p3NGZ4WkpyT1lScNIB8gFBVV95cUxNSUczaG16OXNneUxBSTVGb0hJMjZ0Q0pueTZNekFIN3pfdWhpUFBXWGg1VnFmRTk1REFfQVoyOUYtYmt4VzhIazJjejN4WXdGRWxtTXVkVXJfc0NTREp0dkJ5SVRGY256YnNHY0xyYWQwVTZBQlZDSm81X0xaVUczdV9hNjdpLUZTd1BULUVYVWI2WTdxb29YN3hic0JCVExoMEF6WWs0WnVEMWRRM0EzM1duWnlWandCRzE1dnFJUHAyWDVMTzdrX19BNlhrVFV5OHFpWHI5NUdGbFB5VlJQSmk2eW5waWRkMVFvYl92bzVuZw?oc=5",
+   "date": "Sun, 06 Dec 2026 04:12:17 GMT",
+   "vu_le": "2026-12-06T04:30:36.114491+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Bozeman Daily Chronicle",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oR2VjMWd4NUtKZ3JVbFk1OVZ3MTFCd0xfX1dTX0VrQkxwTFVHT0FzbWdDeFIxT01nZkVvZFBPQklWNGtENzlYLVYyZXNzanlhMjBDaUEzdUVPeGRDTUN2ZlFoWWxPRlVaUE5fQ3BwbldFUQ?oc=5",
    "date": "Sat, 05 Dec 2026 12:00:00 GMT",
    "vu_le": "2026-12-05T17:10:36.105869+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 Smallcap Stocks with Order Books Greater than the Market Cap - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPck9BMFlzbmVfOXRScGNvTU9GdzI0OEgwVXI1WUkydk5zamFYWkt6a0VJbFpKQTdzRkpQVjlHRmVlMVNRYnBXZUgwNTBKWU9feUo5bk1DLVhOMkN5RGgwcW05VUZhQVdyOTNKelRKOHF1cEVaVjAxc2lYeGZ1RnRPLVVIMTFVbmgtMHlHMEZ1QWRZemZMek5iZEY2aEstR2E0SEQwN05lbWRBVEgxN1c3dGMzZE9WUjloU3V3VTdKZ0RSa1pCb0wxNFdOU2k?oc=5",
-   "date": "Sat, 05 Dec 2026 09:17:49 GMT",
-   "vu_le": "2026-12-05T17:10:36.105869+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Where Will Anthropic Stock Be in 5 Years? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOckc0bmVxRHlNM1VtWWpEdkZrN1pkRHVKWm81UkZ3d21HN1VIZU4zc3VpNkhsaGZzZUoxN3NMR1Jyc1JwQ1NzZmdzZGM1ZWY5OW1MNUdfZm0xam1VWTkwTy1HcWxqSnE0aG15ZGw5S3JMUHFCdmpJc21VMUtXck03VTlOSmNpTTFXUXVHSjhkQUt3YVV0QmY1aHNB?oc=5",
-   "date": "Fri, 04 Dec 2026 17:14:02 GMT",
-   "vu_le": "2026-12-05T17:00:35.689716+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse baisse, mais les actions montent - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWpZUjAwOEw1cW8zbDZXcEtkVng1bWRSRmNtcG13bmEydG9aN0NaUXFGVGhqUzcxbDNKTU5ZSTFmUVY1cFMzcjlFekdnRzlkdFVPTndPVmNTTENkaEpyY0RjTTZhbnAwT21TcDZiazBDNHdQYkRzbmJSV0k2LTZwWUQ0X2ZWYjd5eFE?oc=5",
-   "date": "Sat, 05 Dec 2026 06:41:00 GMT",
-   "vu_le": "2026-12-05T17:00:35.689716+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les actions reculent en raison du report de la publication des résultats de Nvidia - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTmcyZ1VWb2lVM3R0THUxWmhueGpUY0NDYnlOdzI0MHk5LU02TGwtdlFOcWpUVzlLQmR0eW42bE9MZElqdDdKdW50UVlXa0F2ZFBtUFVLS2dsb1hnV1YzdGx5ejVJNy1VZnpRd0NXdEw1U0ltM2E1blFOX0IySEFRejFObG80Zmw1LUtHdVY1cTFiMVdZQjhGRDVZSGFGcjJvTUxNNGF6SmVrVmxteTI5cEZhVWQ4TDlURDVoVjdNTUR1SUtnbTlmTW8tczV6WFAwR3FxR0F5LWN3Tm1SR0VIaDBXczg4T25iSm5aVi16dUROMUVlWE9V0gH3AUFVX3lxTFBOZzJnVVZvaVUzdHRMdTFaaG54alRjQ0NieU53MjQweTktTTZMbC12UU5xalRXOUtCZHR5bjZsT0xkSWp0N0p1bnRRWVdrQXZkUG1QVUtLZ2xvWGdXVjN0bHl6NUk3LVVmelF3Q1d0TDVTSW0zYTVuUU5fQjJIQVF6MU5sbzRmbDUtS0d1VjVxMWIxV1lCOEZENVlIYUZyMm9NTE00YXpKZWtWbG15MjlwRmFVZDhMOVRENWhWN01NRHVJS2dtOWZNby1zNXpYUDBHcXFHQXktY3dObVJHRUhoMFdzODhPbmJKblpWLXp1RE4xRWVYT1U?oc=5",
-   "date": "Fri, 04 Dec 2026 21:42:44 GMT",
-   "vu_le": "2026-12-05T17:00:35.689716+00:00"
   }
  ],
  "erreurs": []
