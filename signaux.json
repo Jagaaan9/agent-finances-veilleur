@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T12:40:35.238105+00:00",
+ "mis_a_jour": "2026-12-06T12:50:35.160216+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43493.53,
+   "prix": 43348.15,
    "devise": "EUR",
-   "jour_pct": 9.0,
-   "mois_pct": -35.77,
-   "volume": 239.65954567,
-   "volume_relatif": 0.42,
+   "jour_pct": 8.64,
+   "mois_pct": -35.99,
+   "volume": 276.93572343,
+   "volume_relatif": 0.49,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -2981,7 +2981,7 @@
     "mois_pct": 30.16,
     "volume": 20691325,
     "volume_relatif": 234.1,
-    "capitalisation": 13121714619,
+    "capitalisation": 13080649374,
     "per": 13.4,
     "bourse": "NSE",
     "secteur": "Technology Services"
@@ -3093,7 +3093,7 @@
     "mois_pct": 28.86,
     "volume": 472695,
     "volume_relatif": 79.01,
-    "capitalisation": 13121714619,
+    "capitalisation": 13080649374,
     "per": 13.4,
     "bourse": "BSE",
     "secteur": "Technology Services"
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "How Does the VanEck FTSE China A50 ETF (ASX:CETF) Access Mainland Chinese A-Shares? - Kalkine",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDllOFlnYzFfaUlfRF9BTTRrSFE2czRpLVhENUprUlc4RG9zMmhwbzhoMUFqOVZGemhqYnRKenlzYXg3d2tYNThacmJnVkNuWjVKRkRuc3ZSWDQ5cEprNmdvd3F0YnJUUWtiYUZHZ01ENF9PcDJEdG1RR0UtTFhCSkxFVHRFb1piOFBMQzJCU0pmRzZ0UFJBOS1IUWVpRTZ4ZzBCV0NCZ1pLc0MwRFozRTEyTFdZSVFUOWtSME9YV3I1dFE?oc=5",
+   "date": "Sun, 06 Dec 2026 12:23:00 GMT",
+   "vu_le": "2026-12-06T12:50:35.160216+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "nLIGHT, Inc. (LASR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwak9Jb21xRXpPMlFIb19wOUtDVm9oWkZJOF9ZUGZ6UjNXdlREY1VwR3Vya2dCeU96SGN3OG55RlJ4M1A2Q25nVUY1Qmk2R3pLalE?oc=5",
+   "date": "Sun, 06 Dec 2026 11:58:13 GMT",
+   "vu_le": "2026-12-06T12:50:35.160216+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com UK",
@@ -6453,20 +6467,6 @@
    "titre": "US Stock Market Thanksgiving Holiday - JournalArta",
    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcENEcnN4azVLOVVBRmV5U0Uwc1duaHRTTVpCOHBPVVJ2RHJyeGRzdDZrT1cyWWhKY3JZd0xEaHY1Z0xaLUZVY2Nra252V285bW9WWU1qTGhzeHZIaUptcEpzR1QyMEtxUHFWMlI3NVlZNVhKWXNXeFMtX2E0NlVQeVU0dmpMUQ?oc=5",
    "date": "Sat, 05 Dec 2026 03:59:00 GMT",
-   "vu_le": "2026-12-05T22:30:38.002637+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Imperial Brands Share Price Rises 0.73% to 3,596p - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUlRuM1dITzFROTNkWG95TW04UWRHTFVNQnF2TWVlcDZsUXk3ZGZ1a1FKbk5RdV94c0k5eWZLelpneVg4TEU5Z2trd0lPeFJ2bXM1OElqbFA5T1BMdFRXYl9qSFZNbi1CUWhyMWxCTXgwZGw0b2ZodU5sVmRzekRqOEZDT3lEbWt6emRMZFdvTEZ6VGZyN2xGNjBB?oc=5",
-   "date": "Sat, 05 Dec 2026 01:56:43 GMT",
-   "vu_le": "2026-12-05T22:30:38.002637+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Fear and Greed Index au plus bas : Bitcoin au fond ? - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWUhCeE5tTnExRkZ3ZzUxSDk3T1Y3RTNYaXE2UjJMemdfTktJbmFiWlVlYmtRc3NzVFBvTm9uN1ZHa2VRWktNUVhLMUEzZFN1dEV4bm16a1FrWVBncVRiaTljWkVkS1NOZUM2aXFjZHRUekw4ZlV3TkpYY2ZjWFdlRTZBelVVWk9Z?oc=5",
-   "date": "Sat, 05 Dec 2026 12:35:42 GMT",
    "vu_le": "2026-12-05T22:30:38.002637+00:00"
   }
  ],

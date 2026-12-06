@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43493.53 EUR, jour 9.0 %, mois -35.77 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43348.15 EUR, jour 8.64 %, mois -35.99 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -252,7 +252,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN Inde : volumes anormaux :
 - Epack Prefab Technologies Limited (NSE:EPACKPEB, secteur Industrial Services) jour 8.16 %, mois 5.84 %, prix 213.27 INR, capi 21509877176, PER 22.6, volume x236.27 la normale
-- Ivalue Infosolutions Limited (NSE:IVALUE, secteur Technology Services) jour 5.35 %, mois 30.16 %, prix 239.65 INR, capi 13121714619, PER 13.4, volume x234.1 la normale
+- Ivalue Infosolutions Limited (NSE:IVALUE, secteur Technology Services) jour 5.35 %, mois 30.16 %, prix 239.65 INR, capi 13080649374, PER 13.4, volume x234.1 la normale
 - Graviss Hospitality Limited (NSE:GRAVISSHO, secteur Consumer Services) jour 1.59 %, mois 5.09 %, prix 32 INR, capi 2361685933, PER None, volume x220.03 la normale
 - Stellant Securities (India) Ltd. (BSE:STELLANT, secteur Finance) jour 4.18 %, mois -65.01 %, prix 342.6 INR, capi 1948023600, PER 34.3, volume x152.39 la normale
 - Meghmani Organics Limited (NSE:MOL, secteur Process Industries) jour 9.88 %, mois 0.89 %, prix 55.62 INR, capi 14345865351, PER 16.3, volume x149.54 la normale
@@ -260,7 +260,7 @@ POSITIONS ET INDICES :
 - Coffee Day Enterprises Ltd (NSE:COFFEEDAY, secteur Consumer Services) jour 9.18 %, mois 2.44 %, prix 30.21 INR, capi 6390364658, PER 2.9, volume x103.87 la normale
 - Studds Accessories Limited (NSE:STUDDS, secteur Consumer Durables) jour 8.33 %, mois 18.55 %, prix 461.5 INR, capi 18161592886, PER 26.4, volume x92.49 la normale
 - Carraro India Ltd. (NSE:CARRARO, secteur Producer Manufacturing) jour 10.3 %, mois 16.91 %, prix 572.9 INR, capi 32612887086, PER 23.9, volume x82.99 la normale
-- Ivalue Infosolutions Limited (BSE:IVALUE, secteur Technology Services) jour 4.92 %, mois 28.86 %, prix 238.9 INR, capi 13121714619, PER 13.4, volume x79.01 la normale
+- Ivalue Infosolutions Limited (BSE:IVALUE, secteur Technology Services) jour 4.92 %, mois 28.86 %, prix 238.9 INR, capi 13080649374, PER 13.4, volume x79.01 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Southern Company Units CORP UNIT 2026 SER A (NYSE:SONN, secteur Utilities) jour 0.33 %, mois 1543.04 %, prix 51.92 USD, capi 111559487355, PER 11.9, volume x1.44 la normale
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] How Does the VanEck FTSE China A50 ETF (ASX:CETF) Access Mainland Chinese A-Shares? - Kalkine
+- [Défense, énergie, matières premières] nLIGHT, Inc. (LASR) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Pays émergents] Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com UK
 - [Défense, énergie, matières premières] Elbit Systems Ltd. (ESLT) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Défense, énergie, matières premières] Invesco Aerospace & Defense ETF (PPA) stock price, news, quote and history - Yahoo Finance UK
@@ -459,5 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Dr Reddys vs Laurus Labs: Which Pharma Stock is Better in 2027? - Equitymaster
 - [Banques centrales et taux] Le marché des contrats à terme sur les taux américains anticipe une hausse de 100 % en décembre - 재경일보
 - [Chine et Asie] Manulife latest victim in AI-driven cyberattacks as 300 institutions seek scans - South China Morning Post
-- [Petites valeurs en croissance] Investor (OM:INVE A) Stock May Be Below Fair Value On Earnings - Simply Wall St
-- [Pays émergents] A J Packaging Limited Stock (AJPACK) - Quote NSE India S.E. - www.marketscreener.com
