@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T21:00:35.835402+00:00",
+ "mis_a_jour": "2026-12-06T21:10:34.934015+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43294.89,
+   "prix": 43138.24,
    "devise": "EUR",
-   "jour_pct": 8.5,
-   "mois_pct": -36.08,
-   "volume": 551.51473735,
+   "jour_pct": 8.11,
+   "mois_pct": -36.3,
+   "volume": 552.90280665,
    "volume_relatif": 0.98,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Trump exhorte la Fed à \"baisser drastiquement les taux\" avant la réunion du FOMC : Finance : JKN - 재경일보",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZNmxqcjFteVBMNnpxVzMyOWxrY09vLWVpQzJtaVg5ZFc3N1VUZkdVZkhqS2M0SnhodWRteDFoSHdPSHg1Q1BSLVJrX2RkU3dUTnlFRzFMYTViRGgyWDRaTQ?oc=5",
+   "date": "Sun, 06 Dec 2026 20:55:00 GMT",
+   "vu_le": "2026-12-06T21:10:34.934015+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "TVS Motor doubles Indonesia capacity to 500,000 units with $50 million investment - scanx.trade",
@@ -6461,13 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZnJ2MkVCWjJmV2VnTFlnRnIyMU9GYkpKX0dhZjdTYzRVSDJOZzdXR054dEgxSV90U1REWWM2elplbFRhc3RQWXR4dE5KcGF3MFpZWDduYWU0enozSFVEamk2Z1NGd0V5bm5TdjNVdWlpbnBITVhNcnNuOHBOUF9SajJxR3pmLUhvc1BnazFuU0ZZVXd5UXNPQlVRaU1jSGNWaDhYNGVPR1I5aGNWZGNiUDZJcG90WF9NV0ozU1Y3X1hMcnJGR3MxcDAwOWPSAcwBQVVfeXFMTWZydjJFQloyZldlZ0xZZ0ZyMjFPRmJKSl9HYWY3U2M0VUgyTmc3V0dOeHRIMUlfdFNURFljNnpaZWxUYXN0UFl0eHROSnBhdzBaWVg3bmFlNHp6M0hVRGppNmdTRndFeW5uU3YzVXVpaW5wSE1YTXJzbjhwTlBfUmoycUd6Zi1Ib3NQZ2sxblNGWVV3eVFzT0JVUWlNY0hjVmg4WDRlT0dSOWhjVmRjYlA2SXBvdFhfTVdKM1NWN19YTHJyRkdzMXAwMDlj?oc=5",
    "date": "Sat, 05 Dec 2026 12:10:13 GMT",
    "vu_le": "2026-12-06T07:20:35.096056+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les prix de l’or et de l’argent baissent, mais les bijoux ne seront pas beaucoup moins chers avant les fêtes - Forbes Belgique",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uekpJNFJiZDhRVXVQV25ONlFvQTFMd3pQN1E3cEF5OGdTZ1VUeFBVYmtLX3dNLThUb0w0d1R3eHZ4cXdnVHROakt5elRVRkVlbWtESEp0SU9NVWdocC1uUWlaenRMUThjTlQxag?oc=5",
-   "date": "Sun, 06 Dec 2026 07:03:59 GMT",
-   "vu_le": "2026-12-06T07:10:34.993481+00:00"
   }
  ],
  "erreurs": []
