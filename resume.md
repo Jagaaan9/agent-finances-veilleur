@@ -1,4 +1,4 @@
-PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 126 USD, jour 4.1 %, mois 13.0 %
@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42675.24 EUR, jour 6.95 %, mois -36.98 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42574.87 EUR, jour 6.7 %, mois -37.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] À Paris, Raphaël Glucksmann joue gros pour son premier meeting - Bourse Direct
+- [Banques centrales et taux] Pourquoi la BCE relaie le conseil d'avoir 70 à 100 € de billets par personne chez soi en cas de crise ? - JeChange
+- [Intelligence artificielle] Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Motley Fool
+- [Intelligence artificielle] Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail
+- [Intelligence artificielle] Nvidia's 200,000 AI chips to strain Israel's power grid: Globes - Türkiye Today
 - [Anthropic (FR)] « Je préfère investir aujourd'hui pour ne pas dépendre uniquement de ma retraite demain » : à 20 ans, il place déjà son argent en Bourse - Les Echos
 - [Marchés mondiaux] Wall Street Braces for Final 2026 Fed Meeting as Rate-Hike Signals Threaten Fragile AI Rally - BigGo Finance
 - [Pays émergents] Revised CAS timings, F&O settlement rules to take effect from tomorrow - ETLegalWorld
@@ -453,8 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Jasmine Sun challenges Anthropic’s save-the-world-by-winning logic - Digg
 - [Anthropic (FR)] Économie et marché de l'IA - ActuIA
 - [Marchés mondiaux] Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ
-- [Banques centrales et taux] Les investisseurs prévoient que la Fed augmente de 25 points les taux d’intérêt lors de sa dernière réunion de l’année - Demócrata
-- [Chine et Asie] Swipe right on androids? China proposes rulebook on robot romance - WCVB
-- [Pays émergents] Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week - The Times of India
-- [Pays émergents] Amiable Logistics (India) Ltd (AMIABLE) Share Price Today, Live Chart and News - TechGraph
-- [Défense, énergie, matières premières] Rolls-Royce Holdings plc (RR.L) s
+- [Banques centrales et taux] Les investisseurs prévoien

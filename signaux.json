@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T14:50:35.758571+00:00",
+ "mis_a_jour": "2026-12-06T15:00:35.968177+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42675.24,
+   "prix": 42574.87,
    "devise": "EUR",
-   "jour_pct": 6.95,
-   "mois_pct": -36.98,
-   "volume": 380.33661662,
-   "volume_relatif": 0.67,
+   "jour_pct": 6.7,
+   "mois_pct": -37.13,
+   "volume": 387.54590781,
+   "volume_relatif": 0.69,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "À Paris, Raphaël Glucksmann joue gros pour son premier meeting - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxON3QyWFdPSWZLOEZ6OC1kdWdpOHBGa3NFUlF2MWlmMnpMaHhKdll3WlVHYnRYeVBxbWkzRGF3ZG10bC02Ullmb0JadHdqeENfV05HNjAtRXREaXpOZnQwbFJzVnpKWXNIMVpCcS1tSTVSOEhxb3RIMm5uUHpMSnJtVV95TElGTlhoQ3EwcXhMUWt5Y1RXNXJHYjdNX0tTYmNQZzZFUmF2bERtT2g0Q0d0ZmxDX1haYjJqVzlJdjk4VnE4SnY0UlFEOHR3bnlIUFI0STBrRHRwT2VYUU9LNlNxR3QyLVREM3hUd1U1SDh4MWs5Y3M?oc=5",
+   "date": "Sun, 06 Dec 2026 04:34:00 GMT",
+   "vu_le": "2026-12-06T15:00:35.968177+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Pourquoi la BCE relaie le conseil d'avoir 70 à 100 € de billets par personne chez soi en cas de crise ? - JeChange",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ0RjanNuUl9ZT2dUdjJ4MEdvSkl3dkdTOFFQc2dZalhWSk12aVJxTVdzdGRqQVFPREpvbEhXV2lVQXVDNVRTVHI4WmlhWG5yRmtzdGctVWcwMXI4M3FpSE5mdW81eDVlQ1czeHNDeTc0NldzRm51ZWlQQnFUSWctMWdzeUV4T29zY2xWVXdTd1I3R0RLMEx5M21OVzNlVnVaYmc?oc=5",
+   "date": "Sun, 06 Dec 2026 14:46:00 GMT",
+   "vu_le": "2026-12-06T15:00:35.968177+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjdzejVpbzZ0cmRnQkc2WGRINDBiT3I5dVYwakVSUU5KMUVsQTA3ZWlSbHJkSnFLYnRXMlB3OEdIVWlQVl9POHVfMHJESEotMl9IcjFnM19vMXZTRm8yYXVzLVJ4U24wcjZKM0ZHb0lRbnFHRnR5V29tZlZZZDBJaHg2QnNobHkwdElRb1ZGQUplTl94MVZhWjRzYmRpZVg3WjRCUVRTZkdXd0k?oc=5",
+   "date": "Sun, 06 Dec 2026 13:30:01 GMT",
+   "vu_le": "2026-12-06T15:00:35.968177+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOEhXRDl2MTd1Vk9xZ19aaDFaajc1dmwwX3o2ckdoVUJZS3JYYWlHdkpDLW1Eb25aOEs1LTdsZm1XWG8xTkZOV3czaG1oQUxkNm8xSnk2QjJGMmNyaFZ6a1dWRktLYUxLV2o2UWZGdGM4Z0pMN3h1QjMzZzRfUk1uVlR2ODZPX1JONHRCRkkxS0FGQ1MzYVRNd0pQWl81OW0wQ2I1dV9hazA0LVIzeGVZWDBSWk5VMmI4ZmZpUmtuaEgtb2hlRE9oZTUzaVJjV2hieEY5QWRocGxkOGM?oc=5",
+   "date": "Sun, 06 Dec 2026 14:22:18 GMT",
+   "vu_le": "2026-12-06T15:00:35.968177+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia's 200,000 AI chips to strain Israel's power grid: Globes - Türkiye Today",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaTU5eGpYVkFiS0V6elpQcU9BODdQQlZVcFFTMlJCNW9rS0VjbkJBdW15dkhDbDB3ZU1MRGhGelFsSld5dzg2RnlWUTVzSUpUNHZmZ0Rva2pPcUVEdzluanpMMVJHZnhTYXBfMGc3ZzBPWk5rMFhiVWsxQW90bmpBNEhkdUVXazlPdF9XSzVvTFlUTm9sY3U3SmlYeXJfUFpUYzNDRkVtU0c?oc=5",
+   "date": "Sun, 06 Dec 2026 08:33:50 GMT",
+   "vu_le": "2026-12-06T15:00:35.968177+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "« Je préfère investir aujourd'hui pour ne pas dépendre uniquement de ma retraite demain » : à 20 ans, il place déjà son argent en Bourse - Les Echos",
    "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeWdDMmNSVHplclRoQUo2UkpfT0pJSEtQcXhwRllrd0xheGhWX2tRems3SnNmY1d2UU5ZMGRpemo0SWpfVl8zZ2lWYlphRGt3aG5WeW45VUM1ZkpoWXJhYVFfYUtKRnQ2bDU3WHhCZy1HUDNWdzRGck1PVG0yNnVSVllXWENRM0dCeHZHYm42RlZhQ3BhRjVkX3NiUHdpc3BDb0Y3cHFnMEtITU92N3ByaTd1RjJOUFd1cXRjUWV3dHBXSmg2UGVLWmEwSl9YUjVRTXF3SDRnbFdheVlUSFY2M1lIV0VBQU5IMjlNMG51RVhFSE54RW54TFp4MTZraTdwMzJmRXRFN0F4M3hWbUE?oc=5",
@@ -6433,44 +6468,7 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzd1TGdqUlNvSVN3ZlRHay1ZUE5IbWNnX25SUTlPWmxSUUdmUVJ5bWVYMG9ZczBHQVNlV2lReVVFbDAtMlhmcHpZRjFnb2d0QmVHWWxCVEtKSFpOQlgxcV9vcGtMS3NIZ29NXzJQVkNRRHM1VHJJTGx2T3M2TlV0dGtra0VXaDF0aHBfS1lVMm44SXVrZGpteklJcDYyS3NhWW4wS0pxWmhUMHN1NHdpOHh1WUdoZw?oc=5",
    "date": "Sun, 06 Dec 2026 00:00:00 GMT",
    "vu_le": "2026-12-06T01:00:35.540257+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "StepFun and Infinigence halt Hong Kong IPO plans after Shanghai party chief's downfall, Reuters reports - Dealroom",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQi1kQmlybXFKRUZZWjh1SXVIMll3NmYwWkRSRGpIM2xiaHRvUHJ2aTcxVTdXVTZGNnV2Ymc4VEY4RzlCeE5fNng4NG1NNHFWdnUxQXVkYVR0REdZT1hjaWpjQ1hhUWtwTG9EeHNvWkFrMDh0NWJzQnU0QmdYSjFDb0l0M2JpYWMtNVgtc2dIakdYd2lfZUlfRXBWM0pnOWZwZVVZUzMwakczbXlnQjhPaDFNTkZTYzN3dTVRRnpkMTRBN0NVR01iUmxHVjN1TG5IRXc?oc=5",
-   "date": "Sat, 05 Dec 2026 06:40:06 GMT",
-   "vu_le": "2026-12-06T01:00:35.540257+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Solaris Energy Infrastructure (SEI) Lifted Guidance And Beat Earnings, Is It Still 31% Below Fair Value? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTFlaVWtfS1kySnpOS1VXRlFTWTY0OVVlbklfZ0g0NEJ1bjNrTTR6dE1KV1lkWHBwQVA2QU1OZW5PMWJUQkUzS2RPOE9mN3F5UFZOeEdzdGU4ckpsZTNpRGtYcDAyZHBkMTZLbDEzMHBQenpwZGFMZVRZOXBiYWQ2UkpaeE00VmdIRFd3NXVyT01ka0JrejlkajFndXM2bHRBM3h4MGk0Yi1UcDJwM0FEY2pid3RjbEdkVE9RWFV5UVRrZUhOMENOTlM4OUNYZEhYLUtkbE80blYtemVhUnpSQ9IB4AFBVV95cUxNTFlaVWtfS1kySnpOS1VXRlFTWTY0OVVlbklfZ0g0NEJ1bjNrTTR6dE1KV1lkWHBwQVA2QU1OZW5PMWJUQkUzS2RPOE9mN3F5UFZOeEdzdGU4ckpsZTNpRGtYcDAyZHBkMTZLbDEzMHBQenpwZGFMZVRZOXBiYWQ2UkpaeE00VmdIRFd3NXVyT01ka0JrejlkajFndXM2bHRBM3h4MGk0Yi1UcDJwM0FEY2pid3RjbEdkVE9RWFV5UVRrZUhOMENOTlM4OUNYZEhYLUtkbE80blYtemVhUnpSQw?oc=5",
-   "date": "Sun, 06 Dec 2026 00:20:40 GMT",
-   "vu_le": "2026-12-06T01:00:35.540257+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Chinese companies spend billions to use top AI chips in U.S. data centers, experts say - NBC News",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHFvdDFWVC1WNXUwR2hxMzA1MDFJMXQ5MDUyeTk1aHMzMnc5Um1hSDR0RjFPQTZScWpRaEw2Tms0YU9VenZMZzRxcC0yRVdlc1RtVkoxcnVpMV9wMXM3bVZOaVU5Zlp6cWV6ZE0zUUNUdEJiQ1ozSGM3LTNSR3NGblFYNkI2Wjk2QUFjU3F4ZmF1bHR6MVhLY2p6V0N2QnVGM3dYMFU5TTJuYU5XWTFBNy1TYUM4MnVOWWc?oc=5",
-   "date": "Sun, 06 Dec 2026 00:43:00 GMT",
-   "vu_le": "2026-12-06T00:50:36.724517+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Draganfly Inc. (DPRO) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wa1RZbjE5Q3N4cGgxLTZKYmVpUHFrSGNQUE5BM0lqamstSEczQ2RVYlpQc3M5WFFmRkhTa1hfTEdoakI5cGZWVGlrNDFTdTBkTUE?oc=5",
-   "date": "Sat, 05 Dec 2026 13:27:23 GMT",
-   "vu_le": "2026-12-06T00:50:36.724517+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 5, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLU1wMVVKbHFxMEJZSHpIa3N4ekt6c1RJcjZ6NnRlSFV6c1dyd0o3NUswRDNGQTRxZ3RmMDdHblBncGJhQkxSLWdXODBiZmlBNFdpUTJBUE5oNXRQaEwtRzdPc09rREQwUlAtUmpURDQ5dS1RWUtuU0xlVVkwMGY2TXQtdUpzbUdZZmJwaU1yVGlRV2c2eXA1NGRNWEs2ZkFGT0lVUjE5eTBSbEpK?oc=5",
-   "date": "Sat, 05 Dec 2026 23:05:04 GMT",
-   "vu_le": "2026-12-06T00:50:36.724517+00:00"
   }
  ],
- "erreurs": [
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
