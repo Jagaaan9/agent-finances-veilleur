@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T21:50:36.393491+00:00",
+ "mis_a_jour": "2026-12-06T22:00:35.355156+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43103.25,
+   "prix": 43030.74,
    "devise": "EUR",
-   "jour_pct": 8.02,
-   "mois_pct": -36.35,
-   "volume": 571.12111509,
+   "jour_pct": 7.84,
+   "mois_pct": -36.46,
+   "volume": 572.50674559,
    "volume_relatif": 1.01,
    "capitalisation": null,
    "per": null,
@@ -3671,6 +3671,41 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120. - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOXc0bjJ5MkNBR19rVmVuNzlWYWxmUlRrS2VwMjdKYmdsb0UtaE1QQ2JtV0lKaFJxTXNudjJwMWxkTTRvT096NFVqYklobjZTNzE0UWU5Y1BaaGNGTkNCZk9tX29TMDU2TW1UbEsyX3lRN2R5WTBRU0x2Q2swV3RoRw?oc=5",
+   "date": "Sun, 06 Dec 2026 19:25:02 GMT",
+   "vu_le": "2026-12-06T22:00:35.355156+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "AI: Feeding the Geese Again, Anthropic Joins the Nasdaq-100 Early too. AI-RTZ #1292 - AI: Reset to Zero",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsMXhlOEdicjUzbkJiTDVUc3JqdnJNTHM2aThWNnREUE9vM210SFFxZWgyYzNLS2t6dDhpdDJXZ1N2LTlqS3Jrc3M1UFZoanlpR1NMMDNnaEhRYzhCYk5ha2xuR2ZIQWd0WnN6bDczWkx0OV96ZG9OM3dBbGw0UQ?oc=5",
+   "date": "Sun, 06 Dec 2026 06:02:27 GMT",
+   "vu_le": "2026-12-06T22:00:35.355156+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China AI Gap With US Likely to Widen on New Chip Curbs, BI Says - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOalQ4ckpRQy0zQktLLUVnYUJKZGZSYWxvWXdYeXdZcEY0RG1NVG05c0RfcUdOSV8zaGNld3hQM1dGQTFkTWlGSEVXUldpMUgyVFhaeUZNbFhNanJlekFCU0h3dk85eWcyUGpidTNMbWVDTVJ5WWF2ZGtuODg4clhLZUtnTUFoSjBwNjZfRkQxTktYN293OWtCU2pndTlxcS1mLU1scFBIWVJBM1dJeHVJaS0zTQ?oc=5",
+   "date": "Sun, 06 Dec 2026 21:04:00 GMT",
+   "vu_le": "2026-12-06T22:00:35.355156+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Healthcare, robotics: Where China's top fund managers see opportunities in 2027 after the AI sell-off - The Business Times",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNODBVcUtkaU1seUhldzVDdGdBZmlpZnBzOFZsbjNCSjFzSml5SlBzd3BsUXdDc19YVFVxTzNlTHFrcVc5eVVQRXRSd2p6ZXhQekRsclVGMlpzTFZ0QWZTRUFzRzdyaVYwTVhhVl8xOVBjckFFcmM4eEFOXzZoSkM5cWFHbFZ1TUVFMDRaaG15RlRJbEx1WnJ5R2pCVGRnNDU5aWJjS2ZnWVV0dUFCOXBHNTFSaFl3cFBsWnk0aUdGSnZpd3VqQ3R1YVI2c3puWEJFUG1aRUhEWE9iY2lFOGZJUFU1aU1sZjA4MXFYZm5Lcl8wb3Q0LW5yUA?oc=5",
+   "date": "Sun, 06 Dec 2026 05:41:00 GMT",
+   "vu_le": "2026-12-06T22:00:35.355156+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1ozWTRRaG5jZ1hRN2lHRU1CQXg2aVJqLVlIQjhuc083dkhMaWJNWXRncG84YUt4ZGJWYTVCNzRiYV96OFVRelVQUjJZRjIyd2pmazEyaE1xQmlPTTFQUnRmWTMxSVpwMG5VTDhld3Yzd2hFN2Q0cUpGSHdvdjRLbWw2cWRmb3h3ZWxqSFdnbVNxcEs4OVF2ekRsLS0wVGs3cDNyMlFWT21zQlAyNUE?oc=5",
+   "date": "Sun, 06 Dec 2026 21:28:00 GMT",
+   "vu_le": "2026-12-06T22:00:35.355156+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic Trained Frontier Claude Models on Under 1e26 FLOPs. Chamath Says That’s “Within Reach to Tens of Companies” - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVVJeHFxM1dMY1AxZkpXeXduZzkzb1VyZ3lvQTkwcmZfWjFTRy1uOXptYUdVY0VaQjhsV2hEZmFfNG5LWU1PWWRCbHIxUXVrR0hWTm1CVGlfYUdEanNRRExWMl9EMkkwN1hINDA0N3VMUzZ1UzRKNmZYMFVQMlVLa1NGYWMxS0ltT0hvQVR6dklJaHNQVlBjVjh6c2tvc25WajUxNUc2SnRSdWNSOW5OcUhxMV9td2trVkVlejJ1RmdUU3FuZjJ5dTJIZ1dRTEVkMnpQZlNB?oc=5",
    "date": "Sun, 06 Dec 2026 16:56:05 GMT",
@@ -6432,41 +6467,6 @@
    "titre": "Nvidia Faces Renewed Scrutiny as Wall Street AI Rally Fades - cwibc.co.id",
    "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CR2NfNVo4a3AtM1dyLWpCZFJzNzk4dTlMNmFtbkFQWDFZTDcxYkxuYjlYSUd5R0V1dko2cTZUQ2hOcVlZVGFYblJZMkxLWUJfWFVYX24tdFFtZ3VPaWJj?oc=5",
    "date": "Sun, 06 Dec 2026 07:36:55 GMT",
-   "vu_le": "2026-12-06T08:00:35.360961+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Mike Waltz, l'ambassadeur des Etats-Unis à l'Onu, nommé nouveau porte-parole de la Maison Blanche - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNZ05uYWwtUFJxY1BMVE4xTzJ6VXZvRF95N05GM1RLNkhaMUI2bWRCYWJHTGNtbVdDa0NFSjVzWGRZbkw3d1RxWllKemtJTktZOUQ0a1lfZmdnSkppcXY0UzU0QldQR2xXSWZDY1JIRVJzdmZwU2lMYXhpeTZ4enBFQ0lhWkZyV1JYWi1JWklxazJiemppYnhfUnJxNVdSWHpxb051cnEzU2FWdjJKVW04UGxnNlpSYlQ3NFh0TFlIdEZjVUFqSWUyN2NRZUN6M09WWXBDY05JazlXeG5nMm4xZlJ0NUNRb2I3MFVYTnV5UW5KWkJLQkg0eVFxelVlQjVfdFM0cTZwbFNtbW13QXpNbmVIZHpDSnM5cmFMcWlpUQ?oc=5",
-   "date": "Sun, 06 Dec 2026 04:34:00 GMT",
-   "vu_le": "2026-12-06T08:00:35.360961+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les panels de L’Agefi s’inquiètent à nouveau pour l’euro - L'Agefi",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmk3anlva19sdjhZaUpoZ0VwTTk1SEpLNHRVV0w5Z3JTbVVGdHRFMTFZdUpPcmZBT1B0TnJnaGhtdDFmWXE0aUdIMzBxeGxad3FhWVpCVXlUTERDc2t2OFlwZEhib2s1eklhblEza1JLck90Y2tmUjlkRW80VGhNZ3NNMl9rRGNsLW1Ka0kxZ0NUWFFGdXYxWElZUUI?oc=5",
-   "date": "Sun, 06 Dec 2026 07:03:00 GMT",
-   "vu_le": "2026-12-06T08:00:35.360961+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or se redresse de plus de 6% cette semaine, la décision de la Fed orientera le marché - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcjFlSm0wQXYweWQ4Y2dDZzU0c1RQVkpZbUdlQVhwVEx1TlVWc0hxOGlNTjJVbF9EdkhxYWQ5VEN3czVLRHp4UVZpRVpvUWdlZkZiM0pZMFNVU1pWUnVCX2ptRnNkdGJzOXRWZWQ1Y2NHNGFUVExXYzFhYzZ1amxxWllEb01HU0J6S1pMZUxtbExnUVBiWGxRTzgzN3BIR1MwREZBazBQUk4xb19QRVZsVVVqOG41VmFaZlpGREhNSVhkZWJZb1E?oc=5",
-   "date": "Sun, 06 Dec 2026 07:46:07 GMT",
-   "vu_le": "2026-12-06T08:00:35.360961+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Tesla Shareholder Meeting Dec. 3: 3 Directors, No Merger - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObzlfRGlQWXFKek1wR2NnX3FDOEdBVUdOMTIzZUgzUlhNS3cyTTh0OGJmTURqay1VWGxkVkNHbTZDMG84ajRxNlBCQmtORkl2MXRsTWlBMUl6Q3ZOX1RvRk9JZVM1TTJGR1V1Zks2Q3BxRVVCWFR4WU03Q3NZcVd1eWhLaFpjOE1sb1pHNEZocGYyb01tT2pV?oc=5",
-   "date": "Sat, 05 Dec 2026 11:13:26 GMT",
-   "vu_le": "2026-12-06T08:00:35.360961+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Should Raised Revenue Outlook Require Action From Rubrik (RBRK) Investors? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzh4b2ZVZFZiYmxDSUNrb2M5bWZNeV85OTh3V2NxbkQ5aGhXV0ZMckx4QUhyUDNsRUVHSE1XM042cWR0bl9uQXNhRkM0bXBfMm56MW5peXI0WXRqV3U1ZnQxbEFWLVB5cnZObnhkTTZFdWN5TkN2ZllKVlgwdTlzVHRGd1JpSzR5c3d3a250WHAycDNmNERPbmtwdF8tRHNiT1B3bA?oc=5",
-   "date": "Sun, 06 Dec 2026 07:06:00 GMT",
    "vu_le": "2026-12-06T08:00:35.360961+00:00"
   }
  ],
