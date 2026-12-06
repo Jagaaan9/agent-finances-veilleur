@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22272.53 HKD, jour -1.17 %, mois -5.03 %
 - SSE Composite Index (SSE:000001) : 3618.689 , jour -1.24 %, mois 0.37 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
-- Gold (TVC:GOLD) : 3805.18 USD, jour 0.27 %, mois -6.92 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0823 USD, jour -0.04 %, mois -3.52 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42760.02 EUR, jour 7.16 %, mois -36.85 %
+- Gold (TVC:GOLD) : 3804.47 USD, jour 0.25 %, mois -6.94 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08207 USD, jour -0.06 %, mois -3.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42880.1 EUR, jour 7.46 %, mois -36.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,16 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears - Nasdaq
+- [Banques centrales et taux] Cours de l'argent autour de 45 $ avant la Fed - FinanceFeeds
+- [Chine et Asie] What does 23-hour trading on Wall Street mean for Asian investors? - Vietnam.vn
+- [Chine et Asie] China to foster new growth drivers in 2027 - China Daily
+- [Intelligence artificielle] AI Chips: AMD and Google Mount a Fierce Chase, But the Road Away From Nvidia Remains Long — Jensen Huang's Return and the Ecosystem Barrier - BigGo Finance
+- [Rachats et fusions] Warburg Pincus drops $5.60 per security Ingenia Communities bid - grafa.com
+- [Petites valeurs en croissance] Tilray (TLRY) Stock Looks Undervalued As Shares Fell 98% In Five Years - Simply Wall St
+- [Pays émergents] US Fed policy, inflation, crude oil levels to drive markets this week - The Goan
+- [Défense, énergie, matières premières] [Good Morning Market] U.S. AI and chip stocks plunge... KOSPI faces test defending 5,200 level - 아시아경제
+- [Défense, énergie, matières premières] Global arms-industry revenue climbs to record in 2025, SIPRI reports - Yahoo Finance
 - [Anthropic] Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing. - Nasdaq
 - [Anthropic (FR)] Avant-Bourse en Australie : les actions devraient progresser à l’approche de la décision de la RBA sur les taux ; baisse du bénéfice sous-jacent de Metcash au S1 de l’exercice, hausse du chiffre d’affaires - Zonebourse
 - [Chine et Asie] Revenue at China military firms turns the corner after corruption crackdown - Reuters
@@ -448,14 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Wall Street change d’horaires pour s’adapter aux marchés - Le Figaro
 - [Marchés mondiaux] Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says - MoneyWise.com
 - [Marchés mondiaux] CRWD Stock Alert: The Cybersecurity Rally Isn’t Over. It’s Just Getting Started. - Barchart.com
-- [Marchés mondiaux] Tokenized Nvidia Shares Surge 4% Before US Stock Markets Reopen - CryptoRank
-- [Marchés mondiaux] Wall Street gears up for round-the-clock trading - City AM
-- [Banques centrales et taux] Trump exige une « baisse gigantesque » des taux d’intérêt à la Fed - Demócrata
-- [Intelligence artificielle] Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales - TIKR.com
-- [Bourse de Paris et Europe] Pire performance du CAC 40, l’action Stellantis a chuté de 66 % en 2026. Est-il l’heure de l’acheter ? - Le Figaro Bourse
-- [Banques centrales et taux] Krach crypto : principales raisons pour lesquelles Bitcoin et les altcoins chutent - TradingView
-- [Chine et Asie] Medical tourism can become a new growth engine for Hong Kong - chinadailyhk
-- [Pays émergents] 3 Stocks Tied To Emerging Market Local Currency Bond Demand - Simply Wall St
-- [Pays émergents] PH market enters 2027 with recovery path in sight - Inquirer.net
-- [Défense, énergie, matières premières] Air Force secretary flags Golden Dome as top priority after China fires weapon from orbital satellite - Yahoo Finance
-- [Anthropic] Anthropic Is Now Worth More Than Meta Platforms. Here's the Better Buy for 2027. - Yahoo
+- [Marchés mondiaux] Tokenized Nvidia Shares Surge 4% Before US Stock Markets Reope
