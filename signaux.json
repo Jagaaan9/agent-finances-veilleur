@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T15:20:34.801900+00:00",
+ "mis_a_jour": "2026-12-06T15:30:35.831516+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42811.09,
+   "prix": 43342.58,
    "devise": "EUR",
-   "jour_pct": 7.29,
-   "mois_pct": -36.78,
-   "volume": 397.72664579,
-   "volume_relatif": 0.7,
+   "jour_pct": 8.62,
+   "mois_pct": -35.99,
+   "volume": 403.34550546,
+   "volume_relatif": 0.71,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTFZSQ2l3X0JvdUY0NHlBZmVHNUF3WlBDS3QwUC0tSi1GUDlWZTJJT3pMX1lkV3dkQ0pSc3pWYWZVQ0k1ZnhtQVlvbnVKTlViZGpOeUZZYzAwZ3c2ek9YNlhvTTFkTm5lelFSd1JLdGpKdXBDeVdpSU8tTk9pWmhBU1U3d05KempSTEJ1TmNyVjREU19kMUxLVG5xT2RhOGlOWktmUmsyX1owd3NUVGhYd2FSb3p1ME1pOEE5WXRZdV84aW1RZEFLMUxfX2Jlc3QxZDR0WmN1OUVEcnA4bGptWTJzQ2NRLXo3Xzhxb0NsTG1nWXY4?oc=5",
+   "date": "Sun, 06 Dec 2026 15:24:13 GMT",
+   "vu_le": "2026-12-06T15:30:35.831516+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia's China Dilemma: Did America's AI Leadership Accelerate the Rise of XPeng's 750-TOPS Turing Chip? - EVWORLD.COM",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcjRpdFhXemk2Z1k3enRkZHhDbnl1SlRqQUU3cmRqeElvZFpDY3VLQ3Y4ZDc3dV9XYXlEYUdTS21VYmNVOEJLWHBYVExjWEtVTU5xMXR3WXVwckVwTzd2RFRXNmUwVXFiSDhsNFRyTHR0ekwtd0txeEo0UjVrU3ZkejZMMzhFSnk1UzN0VWV2XzlVTDhjTDV6S3k3ZDVJT3liY24tcVlybVh2UWpxazNrXzdGVGJpb1ltZ2FEc2RWZEJUMkdSeE9HT0dmVm11Y2hPMUY2TVpTY0FOWTdmdnhRRA?oc=5",
+   "date": "Sun, 06 Dec 2026 15:18:49 GMT",
+   "vu_le": "2026-12-06T15:30:35.831516+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Micron Technology Has Incredible News for Investors. Is This a Signal to Buy the Stock Hand Over Fist? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOQi1UTXN0eG1mbXZVbmE2bU1IelNkandRWkVQZ0FqWVhJN2RxSnRlbUF1WnpmVGhpb1dZRTdnTTFlb253WHNTYmNFTUxkMGFFMm16SWYwTzc3ZUFEbXBCTUxRX1owS1NiR194WXIyWUc2UlJwb0pUZEx1bzN3SzBzVXRMakxvaURlY2lTTmN1Njcxa0cwczBncGpFQ3RXOURkYmZOSk1JNjhzQjhGZ0ZMcHJjajg5cWlWNHRmaVhmWEUwNldsWXZ1ZGZEZU5rcnE2R0QxUzNVX0JYZjdBb2NlUVgyUlQ2M3NfT04yYUF2MzdwMkdyQXJ6SFVmTEN2VlZaRmp5V3E2RG5abXFIdTllc3g5QQ?oc=5",
+   "date": "Sun, 06 Dec 2026 14:44:11 GMT",
+   "vu_le": "2026-12-06T15:30:35.831516+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top Tokenized ETFs by Market Cap - Coingecko",
+   "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
+   "date": "Sun, 06 Dec 2026 13:17:53 GMT",
+   "vu_le": "2026-12-06T15:30:35.831516+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Stocks to Watch This Week: Broadcom and Costco as Fed Meets - JournalArta",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON3J1NWxzNFpNNGJPRkc0UjZmS3NtbXBGbUlqWXpCV0hCZ3U5SkxSeUtjUkdhU2IwN2Q2b2hOcFFQQ1lNRTZkYTA5eHk1dzUzbHBCUHdCaEVuUjhrWUhXcUZ5ZVJ5ZmlmLXY3Tk1qbUszUmIwUGtWTHpscjJVUnhpX0lpMFdaaXZtUmdlNTMtYW1hNkpQYlhlRHI5dG1wc1lvbjRpU05LVEFPbV9VaGR6amFZQ2NheUtYclN1WG1VQU00alVwZjBmVkprYzI2S2JiRkEwYkhmbW3SAdgBQVVfeXFMTjdydTVsczRaTTRiT0ZHNFI2ZktzbW1wRm1Jall6QldIQmd1OUpMUnlLY1JHYVNiMDdkNm9oTnBRUENZTUU2ZGEwOXh5NXc1M2xwQlB3QmhFblI4a1lIV3FGeWVSeWZpZi12N05Nam1LM1JiMFBrVkx6bHIyVVJ4aV9JaTBXWml2bVJnZTUzLWFtYTZKUGJYZURyOXRtcHNZb240aVNOS1RBT21fVWhkemphWUNjYXlLWHJTdVhtVUFNNGpVcGYwZlZKa2MyNktiYkZBMGJIZm1t?oc=5",
    "date": "Sat, 05 Dec 2026 13:10:49 GMT",
    "vu_le": "2026-12-06T01:30:35.706467+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stock Market: Will the Crypto Crash Spread to the S&P 500 & Nasdaq? - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEN3WmdJNUJXX3ZxN3RScHF3eDVia3ZuOE4wRUItUkh2aUxpVWFrWFZRWGpBd2VpWnJST2JXS2JXcDZERDZMZ2JZY3hXV3ZaQjZETVJLVXN6dFlWYXltWUo0ZXdMRmplVVZCV3RVS0NrQVozV2l4cl9RM05qOHZrRHBkdWc1dndUTUVVY3FKVU9WdGhtM3JUbGlYdjZKVGh3ZnIzQ21fMlZPdDFoTTY1OWln?oc=5",
-   "date": "Sat, 05 Dec 2026 17:44:04 GMT",
-   "vu_le": "2026-12-06T01:20:36.325533+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Sandisk 8-for-1 Split Draws Attention as Stock Jumps 316% in a Year; Wall Street Sees 138% More Upside - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ib1NnZGVnRjVJYWxVdlJYbjdMRTZJQ2Y2WTlvV21COWVTN3dPbzkyNWdUSHZhbEdsTnlsUndQWjdveGw0bnpBRkNXalc4S05KVTNPMG9SbzRrQnRTMUFTTHdTSVljSUlXWVVyZWtYWmQ5YW1XRVE?oc=5",
-   "date": "Sat, 05 Dec 2026 15:05:00 GMT",
-   "vu_le": "2026-12-06T01:20:36.325533+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "OpenAI revenue miss triggers selloff in AI stocks - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWptYlFxM2FQaUZKb1pyQk5CYjJDT2V6c3NjODdXSWhxRkNxMWY0S2FjdzFBelBPUlh5NWV4MjdjMkNwdXJSa09pdW1xUDRJRW5vMXhqTkRhdlRybkV4bGZrYnNvUk9USHB1RHpiUnJTTG13bzMxQlh1ckFTQmtEUTBzREdnSEU?oc=5",
-   "date": "Sat, 05 Dec 2026 12:00:20 GMT",
-   "vu_le": "2026-12-06T01:10:36.026519+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Bastille's Story｜Man and Machine Share the Stage: \"Trump on Show\" Explores AI in Cantonese Opera - 巴士的報",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM1ROdkNSVlRPcy1lbnQzWERBR1pwZ01EM3B4TU81NHBLQ1NiZDE5ZDB1bi00LUZsOHdrdzdob3VUd2trY1VudDhQT1o4bWFrNnI0UWVaUmlRUDUwVUhaX3k3Z0lGUDFKMG1ndzBCdVVFT1FZLUV1WW5zdzh5c2tIZ0k2al9UcVliQXNqNkxnTEtxTjdEREpIZEhFOE5WWTJ1V0hMZTB4VTlSNTlIdWFXRUFFei1raVRKdDFRWF9pS1pGUWpySGlhSHBHWnRNNEo1VjczaXRFSHNjTV9pVGtkRHFidWJQTzg?oc=5",
-   "date": "Sun, 06 Dec 2026 01:00:05 GMT",
-   "vu_le": "2026-12-06T01:10:36.026519+00:00"
   }
  ],
  "erreurs": []
