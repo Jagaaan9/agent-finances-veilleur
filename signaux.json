@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T10:20:40.753541+00:00",
+ "mis_a_jour": "2026-12-06T10:30:37.416699+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41662.57,
+   "prix": 41576.44,
    "devise": "EUR",
-   "jour_pct": 4.41,
-   "mois_pct": -38.48,
-   "volume": 103.32736676,
-   "volume_relatif": 0.18,
+   "jour_pct": 4.2,
+   "mois_pct": -38.6,
+   "volume": 107.87172674,
+   "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15% - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3ZBWnNicHhiTHRWNWRqdGlvU1dvaTh5WldIZE1DcmN5SHc3TVRDLS0xaE8tOWlRMHJBeHhhbl9IMTRaSW55RWtjYlBuaUJGTENzQlUxdWg4OWVRZ0w2SlRqOEJQbFkxZkZpYWJyWnUwUDhaenBxakxnYWt4U0dsdmF5eVpVeXp4N21oTlBNLVk5QXphOFF0RFRQQk1KUVo2bjVJSXJhSTIwNHdWdnJYVVByVl95cGpiUHA0cUE4b25ZaGFSaVUxUFQ5WnNaSUtE?oc=5",
+   "date": "Sat, 05 Dec 2026 22:11:25 GMT",
+   "vu_le": "2026-12-06T10:30:37.416699+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Intuitive Surgical (ISRG) Stock May Be 10% Undervalued Despite AI Surgery Growth - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRXNXRlZtSkxDRVU0amRVa1hxNUdvMlRoYzNGZG9RWjYyVEFpMER0bmxzeFg0ekM2OFRJT0VHekFaX3lycXRUU1RzV1d3aHA0cFd6TF84emNtbURuVTRnUGtmSmk0czVGSzRkbnN0NVJ4cHp0X2ptS2hVYmNSWXNmQUFmZHF3S19pZldXNXhnaEdkN0FObkZ5OENhREdFRnR6LTVaazFXd3VKZFdyMEw4ZGJCREtvX1VfV2pYcURwcGJIZ2o2V0ZpX1ZLb3ViVVhEVDVaNNIB2gFBVV95cUxOTUxZYXhUenpwcmZWWU0wN0d0UmdTREVhajduM3VZVTI3YlNvdHltNXNtamE2bDJZbnRoLXdBLWg1T0JHdEstRndPREdibTRsNHNKLWJpLVZCcXNGZTdmTU9OWS1aSjFnTEU2bC02YjVJVmNlWU04NVZHRUdlQ1pFczhsa1lTVFMwdUhxWVZZNm5vbXdyVWNCcEpKYnV3aWRkY2cxd0w4Z3BmTzZyUEZVS0NaVFlKSkhmY1NOWFRWWXVaZE9MMDhXcnI3QW1tSkNSS1l1VTVMMEdLZw?oc=5",
+   "date": "Sun, 06 Dec 2026 10:09:31 GMT",
+   "vu_le": "2026-12-06T10:30:37.416699+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Bending Spoons (BSP) Stock Looks Fairly Priced As Berkshire Builds Its Stake - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1RNQTJIN3JPdW56SWNtNldpTmZWcG5sZGtSN0E0X3BaTlA0XzVjUWQ3Y0JCSGcwUXZnQTVnNDFzcjhyaUpXUTZPWG1KWFlxOTJ1OFJrT3daQlhQVWNqYy02VVRRWC1SbS1aZ1BMeUpxeDAzazVjYnEzVllFT2JISnZhSXNGM09oeEIwcC05UXdkNUdWcEtfUU1TaENBMERWSjNzZE40b1ZjX2lrZ1ljUEFuVllJb3IzTWVmRkt5Z05obEpkdUJiTXd3ME7SAdIBQVVfeXFMUFBsUFd6aFczM3lsVlZNSzlqRHJmM3piOE1rQ2pBR3kzSVNmM0o4U1E4UzJaMzlKUzIzU2hOa183YjV6VGtfMlhhdnJJdHBVQzI2ZWVjT0VjN0VnNGlDZDIzV0pyYWpBdEU2LU5hOEhHVFRNWVpLVzJDdkhJbUwxcmk2WDhwclFpOGlPV0NJVTJWMzM2dWRlZ1dma1FCdzRzeE9vdG9zUU53VjE2bG9kbXlhX0d3WFZ2d0tia1U5UE1PNjE5b3hiWHFWUFpMenNsRi13?oc=5",
+   "date": "Sun, 06 Dec 2026 10:09:03 GMT",
+   "vu_le": "2026-12-06T10:30:37.416699+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading - The New York Times",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON1RGWjlYa18zV05Jcllha1VmM2hqYmtqWVZ0TnFWUWVSQXlMb05Fd1lQTWtqQWN1WGZNRkMwV1k5TUdDYW9iVS1uNXlmdXROUTV0SWZqSkFtend4bXQzU0M1UlJjRVJEYk1KWUlYS0RvVGx2dXdpcW1GdjhIekZpWUZpaE9hcmVDaTYtYWM4TQ?oc=5",
+   "date": "Sun, 06 Dec 2026 10:00:55 GMT",
+   "vu_le": "2026-12-06T10:30:37.416699+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 US Defensive Stocks For Higher Rates and Slower Growth - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ2lJXzM3eE1LZklodFo1OVhuTWhSSjZ4bU5FSzNGdDRzWDFRekxTaGNqa2hsbkl6dTN4VUg4aEYxaExqNEl3YTRBcmttdFQ5S01Ddjdud3czOV9HWmNIYU14dTZoSWgxcWFnS2ZUNVRZZTRsdzh5R3B6dlVvQXl0S2VGeDY0X0l0cTRBZ19TWU1yUUlRck5FOFg3Y1JZcWpVbjY0LVJhUDhPb3pyM0xuOXpKZDdnbzZBbE5YNE11RFBMMWM0c2xlQg?oc=5",
+   "date": "Sun, 06 Dec 2026 10:10:03 GMT",
+   "vu_le": "2026-12-06T10:30:37.416699+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Early retirees say soaring stock market volatility has clouded plans for the future - Business Insider",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGxfQXF5ODlvNzZCRzBlR2hCQkxhS3AyOWR4c1Z1MzFURXRIVlV1X2E5cXJvVDU4MUhRZ04ySmI2YTUyLUNLcVRyS1d6WFRYVXpjQ0pjeFMtVzByaUgyWFA3d2FkRkZxSVRQNXdzLUNmdDZYc3JrOG1FT3pya0VlV2FqRTBDUmtJSlhYVGgtdnpzdFh5MXc?oc=5",
    "date": "Sat, 05 Dec 2026 19:07:49 GMT",
    "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT1dPTUxmVDk4LV9tWC1rY0MxR2ZjNU11dnlTZmFFU0lYajI5S1VUNnhjMkZwSVNVNHFUM2doZFQ3VlV2OEZ6ZmZ4SG1OV0NWVko5d2JlVXl3VEFIZE1fU19XS3UtNUpLYlZDeW9lekxzWFVPUjN4Y2E2Um11dThpOURxSVlyZXNKVF92eHhPdVA4bFQ4Nlo2amJ3emFiLXdGWnpoX1RodHZTaThiVUE?oc=5",
-   "date": "Sat, 05 Dec 2026 19:18:06 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le cofondateur de Skype tire (aussi) la sonnette d’alarme: “L’humanité disparaîtra si l’IA n’est pas maîtrisée” - 7sur7.be",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcjJsa0JTdWdqZ2V0aENZcWNZSmxRVks3cEZ6N1pjNnpmSi0tQlR4cHJuMXVhM2V2bEJZbVJTYVEzS1UzU2RjbjdaNGxQZmZVRG96NWdCRktCMDE1Y3dHaF9hX2JlSk1RdFNTRi13QW9xdmxheld6U1I4bnJCSGp5cWUxNTZ0TUQ1NExldjFDcUtrRzhISnlYOG9HOUFtTUlYTThRNjFBODQzSUZDRDBlZTRlS2lCemdGcXZzNGFCeWw5ejRsNFRBTklxaXdtQnVfRHFWUHJfdjVMcnFCSG1KVQ?oc=5",
-   "date": "Sat, 05 Dec 2026 11:54:00 GMT",
-   "vu_le": "2026-12-05T21:10:35.046132+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Drops for Nvidia and other AI stocks erase Wall Street’s gain for the week - WXXV News 25",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbFpGai1zZTRlS1BLQTl3U1psU3ZlWWd2UW5KWmRYTXNiektlN3VnUE1razBhbW43MnNrSFNEbUgxUlRQYWhKRWxMLVpPdGJCLUVpN3NpOU4ybFgyaVhvRHFYQVZfTjZSUGEwU3ZmMkpHTXozejdyNTRtY3N0WmhHUGpJY1M3UUFrbEJfamxSU244Zm12WkZYU3FKcU1Zdw?oc=5",
-   "date": "Sat, 05 Dec 2026 04:08:43 GMT",
-   "vu_le": "2026-12-05T21:10:35.046132+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Pennsylvania Joins FTC Bid to Block $5.5 Billion Cintas Deal - MyChesCo",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3lqTXVZeUhCOHNibUdqdDYxREZEX29nXzk2V1g5SWI5M0p0bV9EVUkxX0hQNE5RR0M5SFVuNHhfM0l0RWY1blYxSDgxTlBZREI5V3lYd2Jqd2M2ZWgxVVZiSUZ6UUNiaUxuMWt5NFduWjhRaUkzVzdQUWVJSzNFZ3hYQXljZzd2WE9qTjc2ODhidEN1a1BwUkZnbG9WeFR6TlZZT1JTcWs?oc=5",
-   "date": "Sat, 05 Dec 2026 21:00:00 GMT",
-   "vu_le": "2026-12-05T21:10:35.046132+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Jefferies Bullish On Indian Markets, Sees Banks Outperforming Global Peers: Can Stronger Growth Trigger A Rally - Outlook Money",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFItUW42NWZUdGE5cVdJaVB5N19fOEtMRDM4dE1JUUVOaDhIYVF1ejdQR2JOSEdzaWJVa1lWeXhURzluLVYyZ2dRNWJFVmpfMGJydGF6MUlPa2JHb2VZZlprMUlZSnFpYVdpTVJsWUU1UkNCclNGREdOLUE5bzBOemZUYUk4Qmxza2c4NURTRXc5ZUZUSGRVOVp4NlRDenJkdXNz0gGwAUFVX3lxTFBNcGpLN0ZGN25HUHBQc3lsUkUwLTJsQ250UVZPY19qSHowNVhXVzJuWE56SVAyT3RsQ3h6TmI1UzdfbVhNZHp3MWlxa25iOFU1YkFvTF84LXpnWktxaFhCcW1EQ3RGa3dYTFFQaDAtLV9Uak43SFBBMEVyT0dGWTNIM3NzcHd2RXVkY2paTUQ0WFItYUVYaC1SNmpITkIwM0JwdFBRNFNBV21Tc25pNmE5?oc=5",
-   "date": "Sat, 05 Dec 2026 09:17:20 GMT",
-   "vu_le": "2026-12-05T21:10:35.046132+00:00"
   }
  ],
  "erreurs": []
