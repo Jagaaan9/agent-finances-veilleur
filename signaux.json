@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T12:30:35.196316+00:00",
+ "mis_a_jour": "2026-12-06T12:40:35.238105+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42432.64,
+   "prix": 43493.53,
    "devise": "EUR",
-   "jour_pct": 6.34,
-   "mois_pct": -37.34,
-   "volume": 193.80394,
-   "volume_relatif": 0.34,
+   "jour_pct": 9.0,
+   "mois_pct": -35.77,
+   "volume": 239.65954567,
+   "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com UK",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUU5PemdiRWZYRXh6THpCaG9wemt1Z3RrN1RCdC1QdjdQRlRNQ2psNmhEa0V3VFdUVEpCcjJVdElfQ3hHTnMwTGt6M0VGMGNGRVpQU09keWxxTnFuNDcyMVh5Rmk1TTJXeE1ZOVpZSzROdWMteTZsX0p1a2JxWWtHUU43NVh1dU0yeHJTRzBXSmd1bHFVd3dBMGpuQ3JxX1NXdkh3NQ?oc=5",
+   "date": "Sat, 05 Dec 2026 15:16:00 GMT",
+   "vu_le": "2026-12-06T12:40:35.238105+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Elbit Systems Ltd. (ESLT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxd0JPWnRUYkVpeUJHTUlNdExrWnlOcFlYSEZvS2pPQTdqRTdOeXhFUUZwaEhEMTktbGMwNlRCTVVZd2ZpcFdZelBXdlFxT0dFa0E?oc=5",
+   "date": "Sun, 06 Dec 2026 11:12:29 GMT",
+   "vu_le": "2026-12-06T12:40:35.238105+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Invesco Aerospace & Defense ETF (PPA) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IOWQwN3JJdUpIVzlxNmxxdW02OHRHU0JZb1RSd0c1RVIweWdhazFvYnZQQnFNcjdZN0RMLVBwZ3VTNjhWdEc1Q2xrc28xTmxZ?oc=5",
+   "date": "Sun, 06 Dec 2026 10:35:09 GMT",
+   "vu_le": "2026-12-06T12:40:35.238105+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Trump’s Pentagon Eases Its Ban on Chinese Critical Minerals for Defense Contractors. Bad News for MP Materials - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY0kzQ2sxTVpkdi1xZkk3ZjYwWUVSVVFFQ24tVjRsRFZIYV9zMm93dngtc3FIM0RfaFNtbFZMVTM1cnM5b0UzOC11VEpHeHc1OWV6N2g2RXVERHRRSHpuWFowOV9QZnhqV1RBcU1rTUhvNUpmOVdBR3Q5bDFUNWJzV0NXSk05MEkyQlB5czZtRTRSb2hVVWFqbngxYkRQZw?oc=5",
+   "date": "Sun, 06 Dec 2026 08:20:15 GMT",
+   "vu_le": "2026-12-06T12:40:35.238105+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Nuburu, Inc. (BURU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Lb3ZjUWxJSU4zZUxQczExcTdBdkxqaklqY3lGcnpyZ0JKcjJIVl81aVBKS200SzRLU2RZUzZ4ZDFETFIwRklxaEZCaDV1em9sNWc?oc=5",
+   "date": "Sun, 06 Dec 2026 09:23:29 GMT",
+   "vu_le": "2026-12-06T12:40:35.238105+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’ - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWpwak4wYlVKTXdxbnB6dkMwYzA0cnh5YzZHS3VTcmk4c1dxSG52VjJ0OVJrajZDdk5ONDZldEp0MHVQelZrWFpGTXhxWXVKczJQaTE5Y3JsbFNUUmhiaGNVZjVncTc1c3VlblNmUVprRkdJYUxGbGRSWDRPUGRKZzNHMXp0dVVUSHI5Z0I0ZHhUc1d3bU55QXVhanZoUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 08:44:36 GMT",
+   "vu_le": "2026-12-06T12:40:35.238105+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Daimler Truck dans le rouge, malgré une amélioration des résultats - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNSWI3R2xBOVZTTE91MzItWU1vYjBEZnJQR1IxeW5pSEN6UDFJOFZJMnhTU0ZGb3NKMXozTm56SEtJcTdnRl9FdmtNRVg1U2dqZmtINXY1dC1ERzlEY0xGaXpzbVJyRGhsa0ZjSEduWGVkQ2o5bHdERWVNSlIwOUxlRzE0S0w1OFZ5bWJiRGdGZWZWYk15Mks2clhjWnIwS0J1U1prd3UwelZtRFo1Vlg2S2lDXzVIX0cyVkdrYWh5aFd1RWFTeldIbHNscDVUMFRzY1VJVEJmQ21SWXVOVm1jRHNmZWx2bzA4eThmanZsZlFwSzN0X01raHBfZkczbXJsOEtRWGtSTGFTN0pHanJYb2gzVnFRNTJWblRCZ3p6dWNjbUszdVBkYnk0Q3lQRHZOQWtqeEtPZktjNFJId3BhWWZydlEtdw?oc=5",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWUhCeE5tTnExRkZ3ZzUxSDk3T1Y3RTNYaXE2UjJMemdfTktJbmFiWlVlYmtRc3NzVFBvTm9uN1ZHa2VRWktNUVhLMUEzZFN1dEV4bm16a1FrWVBncVRiaTljWkVkS1NOZUM2aXFjZHRUekw4ZlV3TkpYY2ZjWFdlRTZBelVVWk9Z?oc=5",
    "date": "Sat, 05 Dec 2026 12:35:42 GMT",
    "vu_le": "2026-12-05T22:30:38.002637+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Greenhouse gas program update, “out of date” DOE advice: CT politics news - The Bristol Edition",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQam01aTZxMWg2RXVZdThGR0ktT1czNEVqVnFySEZld3JkV25mTDhfVlg1NDRDcmJJYjRpTHFxdW5fbFdCclRHbFI4ZGRUcC1fXzM3cTJRcGwtbE1NYkNBY3lVanl5eGwyYURLajdYWl9zcWh3Tm90UGsxeGtqRmVuRjlwU2RkQlhicEdJcWRMaHU0NEJJUjRjbEVBMHJsb05oLTM2SWZ3RXNTOWs1?oc=5",
-   "date": "Sat, 05 Dec 2026 11:00:00 GMT",
-   "vu_le": "2026-12-05T22:30:38.002637+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Over $9 billion liquidated from crypto market this week as longs take the brunt - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nd1NmblR1X04zQzNMRlI1bl8xbnQyUUxnTTA1ekRiaE1UaFRMaVBWbU1kS1Zla01qYUpzMmhKRnFxLUdvNDB3WEI5SERPMnZzZ3psdExFbmFsVldGOVBLMVY4bkpMcWZZWXhyRl95T2RCb0V1ZVE?oc=5",
-   "date": "Sat, 05 Dec 2026 21:47:00 GMT",
-   "vu_le": "2026-12-05T22:30:38.002637+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Killeen Daily Herald",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQNEtuVzBaRnhRT2trQ0tkZS1wOGhob2JkaEpqVGlRb2xMOTJ5SEIyRzhoNy1MNkdpVGFtYTdRRl9YbWxqSFY3RDQzeEZEcm9WTV96SXRtSzU2M29DdkZieHpUZngybzFNYVoweTBKMllVYm0tOGM3elNVanpTbnUzUkhwa1FwQzJsQnl2cGlNY1hQcTFvY0FBZGVMQm54RFZhT09MSTJDRDdfdjdtX2hBWk1pSmVlaTZMRy1qTWlNX3hJRHBNMEhzdTlBYktkN0tqV3FrY01ORHhNbmM2S0ZiNFcxdWcwX0VOQmV6Q1loZmNPMGhfU2cta3UyV1FfaUk?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - CTV News",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbGl5Mi1TeFBtV2RWSm5HVF9NbHBTZFBjelh3anhsenFiOFlTYmt3THlqODNtMm93V0xzRVBabUlPMklDRmN4MmRjaGFVZVVMOXhiOFV4QXNQX0ZxcGxER0p6cmY4dGE4cHNLNzBpd1JkMlE2Q2RkaFdsNG1lX3FOUkhNTS1HVGMwX29iWEF0Q0FUalhxdnNJczZyanlwdnFHWEpVM01LSHNWSURDWkJpbWVadVVYLXFNNG1ua0JGMm1fcjJTNWxHb0VSMVg0eFAxcWNuZQ?oc=5",
-   "date": "Sat, 05 Dec 2026 21:35:09 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le gestionnaire belge FinFactor franchit un nouveau cap avec son premier fonds d'investissement - Forbes Belgique",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbURxcEwwXzdaOV9VclB5LVdSbFhCSmhhc1d6OGdHMG0tZ0ZTUkE0RTZGbFRaYW4xdmY5VlJDblNDSFNucDF1ajR6OWxWdUM4WDNTR3ByTGkwQ3JkT0tGdGRXY2JBeXJwWmFITGhFU0tmbnNWb1ppTmZQUGhiUi16SlJHSHJJMHg5NmZ5MTN2RERqQQ?oc=5",
-   "date": "Sat, 05 Dec 2026 09:53:19 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Bitcoin tumbles below $42,000 for first time in nearly three years - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRWpWdEJneDdSdm1OYXVURWM4cVBLM01EVlFveUg5VGlUQTB0X0pwTzlheTE4a0V1RWRTNEdKMlNmQUZCTUg3SUpKWnl6STNSTHNZbnV1NGdid1Rrd3l1eUZoUm5IS3hLN0RfQmNZOU5uU2RHYjNmM3hfYjE2cFExNDFMY1RsRW5iLXQ4QUN3aHBla2lsSzBRcjNuN3BfX3RyamVQdUs3ampYRTI0blNmTDFkRHJnakdpT1ZrY2RZakQ3NjdoM3hWY0RmVm12cUROb0NiSHlVN0xPMkVENFpr0gHfAUFVX3lxTFBFalZ0Qmd4N1J2bU5hdVRFYzhxUEszTURWUW95SDlUaVRBMHRfSnBPOWF5MThrRXVFZFM0R0oyU2ZBRkJNSDdJSkpaeXpJM1JMc1ludXU0Z2J3VGt3eXV5RmhSbkhLeEs3RF9CY1k5Tm5TZEdiM2YzeF9iMTZwUTE0MUxjVGxFbmItdDhBQ3docGVraWxLMFFyM243cF9fdHJqZVB1SzdqalhFMjRuU2ZMMWREcmdqR2lPVmtjZFlqRDc2N2gzeFZjRGZWbXZxRE5vQ2JIeVU3TE8yRUQ0Wms?oc=5",
-   "date": "Sat, 05 Dec 2026 05:40:46 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
   }
  ],
  "erreurs": []

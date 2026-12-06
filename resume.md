@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42432.64 EUR, jour 6.34 %, mois -37.34 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43493.53 EUR, jour 9.0 %, mois -35.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com UK
+- [Défense, énergie, matières premières] Elbit Systems Ltd. (ESLT) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] Invesco Aerospace & Defense ETF (PPA) stock price, news, quote and history - Yahoo Finance UK
+- [Défense, énergie, matières premières] Trump’s Pentagon Eases Its Ban on Chinese Critical Minerals for Defense Contractors. Bad News for MP Materials - Yahoo Finance
+- [Défense, énergie, matières premières] Nuburu, Inc. (BURU) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’ - Yahoo Finance
 - [Bourse de Paris et Europe] Daimler Truck dans le rouge, malgré une amélioration des résultats - Bourse Direct
 - [Chine et Asie] Bad News for Nvidia: White House AI Czar Says China Won’t Let “600,000 H200s” In - TIKR.com
 - [Intelligence artificielle] Follow the Smart Money: Billionaire Investor George Soros Was Recently Buying These 4 AI Stocks - The Motley Fool
@@ -455,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Manulife latest victim in AI-driven cyberattacks as 300 institutions seek scans - South China Morning Post
 - [Petites valeurs en croissance] Investor (OM:INVE A) Stock May Be Below Fair Value On Earnings - Simply Wall St
 - [Pays émergents] A J Packaging Limited Stock (AJPACK) - Quote NSE India S.E. - www.marketscreener.com
-- [Défense, énergie, matières premières] 3 Cybersecurity Stocks With AI Attack Exposure Investors Should Watch - Yahoo Finance
-- [Défense, énergie, matières premières] Saab AB (publ) (SAAB-B.ST) stock price, news, quote and history - Yahoo Finance UK
-- [Crypto] Future OpenAI and Anthropic AI models Worry the Crypto Market - Cointribune
-- [Anthropic (FR)] L’investisseur futé: n’essayez pas trop d’imiter Warren Buffett - Journal de Québec
-- [Banques centrales et taux] Cours du bitcoin : pire semaine depuis mars 2020 - CryptoTicker.io
-- [Petites valeurs en croissance] 11% Below Fair Value Following Board Changes And Debt Tender At London Stock Exchange Group (LSE:LSEG) - Simply Wall St
