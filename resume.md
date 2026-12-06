@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43173.22 EUR, jour 8.2 %, mois -36.24 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43161.79 EUR, jour 8.17 %, mois -36.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois -3.45 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois -1.54 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois -1.54 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois -2.92 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -29.2 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.63 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,14 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] OpenAI Missed Big on Revenue. Investors Just Got Another Reason to Buy Anthropic Stock. - Barchart.com
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - TelegraphHerald.com
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - New Haven Register
+- [Anthropic] Anthropic's December Is Bookended by Two Clocks: Index Buying on the 21st, Pretraining in January - AD HOC NEWS
+- [Marchés mondiaux] Tom Lee Says CPI Could Be ‘Pivot Point’ For Markets – Sees ‘Pretty Sizable’ Stock Rally If Inflation Cools - Stocktwits
+- [Marchés mondiaux] Australian Shares Set to Extend Rally Despite Wall Street Sell-Off - Sharecafe
+- [Pays émergents] Wall Street’s 23-Hour Trading Shift Opens New Opportunities for Asian Investors - Bold News
+- [Défense, énergie, matières premières] Space Stocks To Consider - December 6th - MarketBeat
 - [Marchés mondiaux] Australian shares set to rise despite Wall Street AI selloff - Capital Brief
 - [Petites valeurs en croissance] Vox Royalty: A High-Quality Growth Story Trading At Half The Peer Multiple (NASDAQ:VOXR) - Seeking Alpha
 - [Crypto] XRP price at Dec 7, 2026 at 5pm EST Crypto Prediction Market - Robinhood
@@ -451,11 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] How will US Fed rate hike affect Indian stock market? - Inshorts
 - [Anthropic (FR)] Solutions 30 : six ans après l'affaire, l'impossible tempo long de la régulation financière - Les Echos
 - [Marchés mondiaux] Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail
-- [Banques centrales et taux] Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l'épreuve la fragile reprise des actions américaines - TradingView
-- [Chine et Asie] Nvidia Discloses That Revenue-Sharing Demand for China Chips Once Reached 50% - BigGo Finance
-- [Intelligence artificielle] Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail
-- [Intelligence artificielle] Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail
-- [Défense, énergie, matières premières] 2 Space Stocks That Could Make You Richer in 2027 - The Globe and Mail
-- [Crypto] XRP price at Dec 6, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Banques centrales et taux] Elle s’apprête à refroidir l’économie américaine contre l'avis de Donald Trump: face à une inflation proche de 4%, la Fed devrait relever une nouvelle fois ses taux - BFM
-- [Chine et Asie] China’s Top Fund Managers Pivot Beyond AI After Painful Reversal - Bloomberg.com
+- [Banques centrales et taux] Les perspectives concern

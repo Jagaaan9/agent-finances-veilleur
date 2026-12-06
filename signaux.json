@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T21:20:35.706781+00:00",
+ "mis_a_jour": "2026-12-06T21:30:36.398475+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43173.22,
+   "prix": 43161.79,
    "devise": "EUR",
-   "jour_pct": 8.2,
-   "mois_pct": -36.24,
-   "volume": 555.43287732,
-   "volume_relatif": 0.98,
+   "jour_pct": 8.17,
+   "mois_pct": -36.26,
+   "volume": 557.38506102,
+   "volume_relatif": 0.99,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "OpenAI Missed Big on Revenue. Investors Just Got Another Reason to Buy Anthropic Stock. - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVWdqRHdraGxneTZMZ2l3Zk9fU1Q1bGZYQzJXZmR6U2NnTjRsWTRRaXhlRWVIcUtOQThpdUZCQ3hISHFyaHBKVmM0bmg5TEpaVXFHempJVXNlZVlPQXJzZmZXNGpIdGx4YlB3X1d2bHZVVTNYMGlJNVlTcWtSdVF2aENnRmlMUGxXMmRkaXdRNWc4NU9TUGdWcjJ2MzJPYm8xRHppNjA0Zy1Ja0ZHTG5WRk05ZnVlWUZERVNuYUw4VUFOX3M1T2dkLQ?oc=5",
+   "date": "Sun, 06 Dec 2026 20:30:02 GMT",
+   "vu_le": "2026-12-06T21:30:36.398475+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - TelegraphHerald.com",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFFQSHVhWlYteTFLTEVrel8wbk1kcGRDUjFNWHdzT0NHc0RqcUNWdEt1MWFjVW5WOXFfc0R6algzbUNNY0pmY3dEVGt5NXRJWW03SzJRQS02ckVBbzZEb1FndWVBcVp3eWRwLXZHREtuZEF6MkJnMU5vVm9OckMtXzJUVHl3V3M2WFh5TzFrZ3N0SllSTzdsX054TEwzbjJwV2Rj?oc=5",
+   "date": "Sun, 06 Dec 2026 06:30:00 GMT",
+   "vu_le": "2026-12-06T21:30:36.398475+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - New Haven Register",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS0ZpOExRTkZGTU4zSUIwMGllMWlDaW4wUlFIY3huNUpJdkdNdkJ2RTNLMkJ2SjVheVU4SG5yWjNrN0NObEFnWTgzVlZOaGM2Y2V0NndVUnJKRjIyY2RFZmpmUEgyc1JsaThkTVE4N0VRbnhVT2pvWFBmc09qLVNmRFFuX2xQelZzQ3ZpeXQzeDdCWC1LaUVoWl96cjRqdG8?oc=5",
+   "date": "Sat, 05 Dec 2026 21:38:19 GMT",
+   "vu_le": "2026-12-06T21:30:36.398475+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's December Is Bookended by Two Clocks: Index Buying on the 21st, Pretraining in January - AD HOC NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbnRUUGFXa1JtcGVISzJVOFc1ek1TRkc5UXFFVGlnLS01aDhpMzE2bUdNN0ZVOHZGSHN3X3MzTHJWLUtzaElDX0ZHbDJuaHN1WHJ0ZWhEYXY1eDQ0RENUVUJ5RFZrWjMya3l0dzVOOGhFWmd2Mkp5ZjI4amVFMkR3UF9Lcm9feDFUWGNsV0FlZFdrTnZvLVpfV0tnQzF2MVh3b1ptdVdXUFVrVFZTVmlkU2d6MzFQSE9PNGpUQjdUb21pLVQtWWoyYllFNVlOcDZQeExkVEdROW9iY01tcEREbmNTNGVod0JIMWVhc1N0YmlwVmlPWWNENi1IOA?oc=5",
+   "date": "Sun, 06 Dec 2026 07:12:25 GMT",
+   "vu_le": "2026-12-06T21:30:36.398475+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Tom Lee Says CPI Could Be ‘Pivot Point’ For Markets – Sees ‘Pretty Sizable’ Stock Rally If Inflation Cools - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSGdBTzJVdG1peUtzVXJuVXZZdjhTXzFzRTdTRVNOTFFYdTJlaXV5ZTI4dlFyc19EVGxvVjVGdGJ1dHFWUlpnYWp5VlZoLS1KVENHelR5V05KOFNMcXYtQ01LU0dMUDRjVlJSaVh2bVVIaS1QS1pxbnBPczFzcVFOenZmWlozcmFlaUlyZ0llbVd4ZGJseHM3eVExclJHdGlVRUFBcmJib0F0WUxITU1xZjAwZ3RuTEVQME90X1VJNjdUS3VOYjhPRlZzZk8yZHc0TTBfTGxSaWpkVERmYUE?oc=5",
+   "date": "Sun, 06 Dec 2026 01:39:59 GMT",
+   "vu_le": "2026-12-06T21:30:36.398475+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Australian Shares Set to Extend Rally Despite Wall Street Sell-Off - Sharecafe",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVlA5Mks1c3dKQm9rbVkzLXVkaW1uU3FvekZpVS1UdGtDQlBDVTV0QXhPNkxUV0xyMnEwMnpJUEttVlZPZ1A5bXo1UU8wWXVvV0FxOE9KRTZrcEJjYXZzNHlaellUZzlyc2phdDhPQXNxUEdoeHpyQnhwQ0k2bC1fcHJpbDN6TXdJT1pIQTFIa05BNjVsNW5HWXY3RVBRN3RUWFNPNVRxMnVXYUU?oc=5",
+   "date": "Sun, 06 Dec 2026 21:21:18 GMT",
+   "vu_le": "2026-12-06T21:30:36.398475+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Wall Street’s 23-Hour Trading Shift Opens New Opportunities for Asian Investors - Bold News",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjNueVAwU21KbHZkaHo1dUxGMzRaWm1FTjdiWXJiN09lXzBHWW1mdzlkS3ozVS02OXZJX2lzb1NKVkQzczlyT1h2QnppOVZQUHQyZEJOR29tM1NEb01aZmdMRWlqSzFwMXdzd1JZVTgybmZXRllrUklNWXh1WENNSjFaZklESFBuc2VCRXF5T2ZueWdjeFlyNmdSOGhEQlBYcXNnQXJraW93QQ?oc=5",
+   "date": "Sun, 06 Dec 2026 06:13:29 GMT",
+   "vu_le": "2026-12-06T21:30:36.398475+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Space Stocks To Consider - December 6th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmdLbmN6RE1ndFp2V05ZM0ZLX0xXMGNVSmY4TUpYNVlGMmFCOUI4cTVhU0ZPNmN2aFdyUmJ5LTJ6Um04aXppRzR6TVU2SmF3NkNHRHEtM21ZWkxvRmtPZzFHSGZPRER4a1dYMTlsMm1qd3dCZExMOTNWeFpMZmlJeXhzMHlkUkVpcFR4WFRLVDIwZlB6bk1xelFsdDI?oc=5",
+   "date": "Sun, 06 Dec 2026 19:14:26 GMT",
+   "vu_le": "2026-12-06T21:30:36.398475+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Australian shares set to rise despite Wall Street AI selloff - Capital Brief",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR3lXTV9EeUR1dG9HM2pvNWlFSE9hNjV3TW1JV2FGMm1xeUR0emtOcWZaaG1RRF9PVFlIU01HOW1rSUVGUUU4ZmhoZy0wdmlQdDc4RHhVSXVOaWhpbHk2bjFSajdoalFmOFNZWkcxbG5wMGZwdFdiVFF3VnVQRTVIWdIBlAFBVV95cUxNOXBUQTZ1cThXcks2NTNLVVUxN3daTW1vNW1ReXhMX0x5cjMzUkhVNDZiemU1d0ctbk1KY2drTzQ4Nnh6V3N0Nk52S0ZHUmtHMHdmUFB5c01zNU53RFpSZ2FWYlp3WFAzWF8yTXo4d3lGeDhPNWVNQzYyMm1QSEdpR0JCRE5KUzZVRzZoUFFWREEyd2F2?oc=5",
    "date": "Sun, 06 Dec 2026 07:16:00 GMT",
    "vu_le": "2026-12-06T07:40:35.843781+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Dr Reddys vs Laurus Labs: Which Pharma Stock is Better in 2027? - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOEJoR2VZcWZoM3czODRDU3dPSVNtdUVqb3RNZk5PYnQ3R19hdGtVYUVQalkyZlZVcTJlWTh5ZE5JMFIzT3pLaHlvU1djZVdhSXRzeTlxTDExVWZ1Nmt2OG4yNHpPc284RkRWS3hDbWZNMjVCTjRTbi0xWWRrZHlEVFNHWVJXVGZMTmw0dG9RSEdaS3F4TUpXNUNxTkp6SlZzTDM4UHZHalJzejRFRFQ0UXViZnNEUmRKQ3hpakJ1Y0xBU2FXUnUtZUVwaw?oc=5",
-   "date": "Sun, 06 Dec 2026 00:30:00 GMT",
-   "vu_le": "2026-12-06T07:40:35.843781+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le marché des contrats à terme sur les taux américains anticipe une hausse de 100 % en décembre - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vOWNIcXZsd3cwVDFMTVcybXlOSUhHc0RDdEtVTXFXUEJXQUxRaEphS3RGTEpVZG5DRXkyZmx5NGhRcGFBQkNGWXFOQ1ZUZ1lnMDRrSHFLUDlWMEtVWTNSVw?oc=5",
-   "date": "Sat, 05 Dec 2026 20:50:00 GMT",
-   "vu_le": "2026-12-06T07:30:35.541165+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Manulife latest victim in AI-driven cyberattacks as 300 institutions seek scans - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTTVURzh4UDUwLWlPRnlUeEZWTnNnS2l0REV5el9OYzZyc0ZUSmQ5MmpFdVdzeUkySzFObGo5ZnluMUV1MVd2WXZIdzdORHl0X181SkkzY2lLam9fRnBFUGttdmtUNXkzck5Ga2phYl9KaW5pYXNXS1lkdW1fRnJUb0QwejVZbWI5V2NvdERWT3FyTmxybjJ5UUZGRktwenBzUkNvOGhhYW9fTDAtdjJOMkpfVEVmYjB6b3RvWXpIRHA4X1HSAcMBQVVfeXFMTk01VEc4eFA1MC1pT0Z5VHhGVk5zZ0tpdERFeXpfTmM2cnNGVEpkOTJqRXVXc3lJMksxTmxqOWZ5bjFFdTFXdll2SHc3TkR5dF9fNUpJM2NpS2pvX0ZwRVBrbXZrVDV5M3JORmtqYWJfSmluaWFzV0tZZHVtX0ZyVG9EMHo1WW1iOVdjb3REVk9xck5scm4yeVFGRkZLcHpwc1JDbzhoYWFvX0wwLXYyTjJKX1RFZmIwem90b1l6SERwOF9R?oc=5",
-   "date": "Sun, 06 Dec 2026 06:00:35 GMT",
-   "vu_le": "2026-12-06T07:30:35.541165+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Investor (OM:INVE A) Stock May Be Below Fair Value On Earnings - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYklieDFXWjBEX1V6TkxyTVluYUowclZhb2tXT1RZckdDUHU1RENCT0M4NVBkeXlDWUUyOUNDN19BX1lKaXEzeWJ1ZDYyNlBpYldtM3RvQi1iYS1jLXQwdDJGNThEbHM1dXVXQ0s0SU05dUt1MTUwSUdMd3ZoOVB2dEh3S1JTcmp2RVJzd0xkaVk5d2pqclp4Z09wSzN2NVE0ajB3SGtoOHBBRkZxV21HUjM3cDAwUWh3QVlBUHNqWmxwdmhfZ19KSUhVWnpVb2d4WjBoSUh6VmNST1JRNWIw0gHkAUFVX3lxTE1LYnB5Y0JKN0RwVUQ0cHJ2TnRTbThqMndBaUZHX0QycTIzNmFjbUJGLWwzekQwcklTTUhjX1NOd0h6cmNsLWtnWEFtRkIwMjI0LXJHdGhZTDZCQnZBQ2pxcmQyVk9FazJZYWpya1diT05DakFuWHVVM09tVHM0djNaVlJvWVI1bGZWZklVbTZWc0dJdlpwbXg0YWZ6cExpMF9HTWNVUlNOV1hRUlRIYmtBSWRKOFZDdHFSZllhd3RWQ3h1d3N6dU5GZUFjQjRFdmpiR2J3YWowUzRWSVo1VzNkUGJKbA?oc=5",
-   "date": "Sun, 06 Dec 2026 04:11:36 GMT",
-   "vu_le": "2026-12-06T07:30:35.541165+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "A J Packaging Limited Stock (AJPACK) - Quote NSE India S.E. - www.marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTERIRzVtVEdfeUsyeExQczRsQzh1aFdzX0NnQWRVVGQ3c2hKanZDVFppZUJGaFczNnI5dUxvazZKR0h5TXRfMUlJRGRyQW8yQ3VRN1Jmc3ZhSVF6RHNJRUdPZTNYLUNGN01xQUpXMHV2dGh0MERfa3owREhwU3ZPRA?oc=5",
-   "date": "Sat, 05 Dec 2026 09:09:00 GMT",
-   "vu_le": "2026-12-06T07:30:35.541165+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Cybersecurity Stocks With AI Attack Exposure Investors Should Watch - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS0oxVVpJWGtibU1Yd0NGaXFMeHNoMXdRbWFhbFMwLU1RdlZ6bUxSOWZuaHhpOThVcnBRUkVEMzJURll6SW9CSFdJNS1aaTZRNTJhU3lET08xMU92ZE1JNHgtNlhVVktZa2JPQkxoZ1A1RFhNTjZnTHkxUmVqOS1DVTB6enNTNXZNSTJUTGUzZUxxZ0ZVOTN4aVg3RnA?oc=5",
-   "date": "Sat, 05 Dec 2026 18:09:49 GMT",
-   "vu_le": "2026-12-06T07:30:35.541165+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Saab AB (publ) (SAAB-B.ST) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vT0xuTVZMSjE1bXFLWFY3UzlRdmlLX2E2dDhDUGgxMXpBYWZ1N2IxRThxQnE0Uml3ZlprWWYwZnZ6SWw0ZUROZnlQaEREd1VYV3dVNTdYNFM?oc=5",
-   "date": "Sat, 05 Dec 2026 16:59:44 GMT",
-   "vu_le": "2026-12-06T07:30:35.541165+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Future OpenAI and Anthropic AI models Worry the Crypto Market - Cointribune",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdFNxREhZSXhjV2gydllJLThYeTdGMU02NTZmMU5WMnVfNThWTmhQOTEwbVc2YVMxcXI5RnIwMkJLTEdjYVp0MG1SSG5FNG50cHlXdzlqcFZFRzhIY3UxcXk4RUZPd2VZeWRlSFhEZUdwNkhxaGdPMEV3WmgySUV6VHBFZ1BWd090a1FXU0s3Q2wzMnk0ZHNiSQ?oc=5",
-   "date": "Sun, 06 Dec 2026 07:05:00 GMT",
-   "vu_le": "2026-12-06T07:30:35.541165+00:00"
   }
  ],
  "erreurs": []
