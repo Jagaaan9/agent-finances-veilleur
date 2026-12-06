@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-05T23:50:35.275007+00:00",
+ "mis_a_jour": "2026-12-06T00:00:36.255590+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39681.63,
+   "prix": 39879.26,
    "devise": "EUR",
-   "jour_pct": -5.27,
-   "mois_pct": -44.61,
-   "volume": 1841.80466104,
-   "volume_relatif": 4.58,
+   "jour_pct": -0.06,
+   "mois_pct": -41.11,
+   "volume": 0.00246677,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Bitcoin Clings to $50,000 as Nvidia Slide and Weak Jobs Data Rattle Markets - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2RTRJdGFBb1VkVklUUXF5RmtzQ2lFR3VXSTdrVTJ2SXhyYUpSR1BScEtBakZnOThxMjAzVDM1NHJlSEtDSmdINy1KOGF2ck91VmtTVnptTWx5bzdZbTJubjR0WTlvcFdqSjg1Z2c2bXZMekhvYXc?oc=5",
+   "date": "Sat, 05 Dec 2026 02:55:00 GMT",
+   "vu_le": "2026-12-06T00:00:36.255590+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui (6 décembre) : Le dollar américain prolonge sa série de six semaines de hausse. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzliX2x4TFEtaFdXLUFSN3VTaFpCM2dMZGNQOUIwYTluM2JmRGx6S1FlQ212R1JWcUdZeWktQzVaeFJNNl9TWERxaHVpRzFxcnEtd25qb2pSVFltdWNmWnE5MzMyUHpvcVFwM3VrcU9tS3dXZ01hRXVTTElGS01mVWV2d3E5Yi1fbU9QWm1ibkRNRkF4eFhtdmhqeWJDWHNMWnc?oc=5",
+   "date": "Sat, 05 Dec 2026 23:36:16 GMT",
+   "vu_le": "2026-12-06T00:00:36.255590+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Le créateur de ChatGPT tente d’accélérer les rentrées d’argent avant son entrée en Bourse - Ouragan.cd",
@@ -6453,20 +6467,6 @@
    "titre": "Brazil receives first in a series of ethanol cargoes amid low stocks, Argus says - marketscreener.com",
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZmJqNjloVC1QeTdCUURPc2dCbFNYdjM0Y01RTE53UXhPRlE0aUpBck1salhZeXJlZ2cyaUhDYW1nem9jZUFWVmhsZ3pWOWVoQ1FaUXF2c3BIOGN3VVNSU0pJdTh6R3V0Qnd5cFp3My1rOUcwNUNmWnJ2UDJXNVVqN3hTaThfTl9nUk9PLUE2eHRIaXRfMDhEZkxCa1gtOHNOeFVtd2dVS1lWNGh6aG9tMV9xQm1Fd1JKQ0g5N2UtaXVhdnZIZG9aanl2NTI?oc=5",
    "date": "Fri, 04 Dec 2026 19:33:26 GMT",
-   "vu_le": "2026-12-05T14:20:35.786819+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "BlackRock Advantage Emerging Markets Fund Q3 2026 Commentary (BLSIX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSm1JYXVGclUtNFNDdjI5UEczcURVQXVpVFRNa2F3Tkw0TlI2QWxvYlJQR2ZyTTVLTlExaFpmb1JXVnFPdW5Pcm5ZY1hEbU9YTHFrdERkY0FtWjBiRG0wRm52Unl6d09OQ3hsUmFXMkZBNjgxamxFNU9PQ0E0bDRuS2tEdHpxVWZyRGhBdHlHT1VBXzdaYV9rd25TOHRhUmYyMDQ4?oc=5",
-   "date": "Sat, 05 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-05T14:20:35.786819+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Coca-Cola HBC AG Completion of CCBA acquisition - https://www.ccbagroup.com/",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wZXVkQnNZdHBJQ1VBLVM2M2V3czJBLTR6dl9wNmYwd0N5N203TTMxdm0xSzBUcmdWRmg3bUdLVlVGNGxFT1NmRUFhQy1TQmxkUjdLUmJzUjJzaGZwS2kzU09hcVpzYjRiNHhHSHJLcW1SZmUzbzU1Q3dCMkZGTms?oc=5",
-   "date": "Fri, 04 Dec 2026 17:52:47 GMT",
    "vu_le": "2026-12-05T14:20:35.786819+00:00"
   }
  ],
