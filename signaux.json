@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T01:20:36.325533+00:00",
+ "mis_a_jour": "2026-12-06T01:30:35.706467+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40314.63,
+   "prix": 40250.96,
    "devise": "EUR",
-   "jour_pct": 1.04,
-   "mois_pct": -40.47,
-   "volume": 16.78894306,
+   "jour_pct": 0.88,
+   "mois_pct": -40.56,
+   "volume": 17.11116772,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3671,6 +3671,27 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "Markets end 3-day losing run as bank stocks lead rally after RBI rate hike | The Pioneer Bhubaneswar - newspaper - Magzter",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN2VPWFRDNFhfbUszbjMySUZGVlllLW9WNFp0QkhOenJldUYzclE3RFhsdkRCOXoxLVdFQkU3aEZwUmN4djRJWHVkNHBZYjBXMVZIcXU0Sm9ES3JmNXhiRGZkNVFycVJDMXF3X01nOVEyOU93S21PbUQ4bVVIRlpEU1pUUFlWenNXTjJZN2JuS1dTYmplZ2NqRkN5NDJ2Ry11TGlnTnI3WEVpQ3pnRHd5dDBoenVPdk5ab20xV2kweEVyMDJQRWFRRFNUc2dfd2FPejZVNnBR?oc=5",
+   "date": "Sat, 05 Dec 2026 04:36:02 GMT",
+   "vu_le": "2026-12-06T01:30:35.706467+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say - Egypt Independent",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdTdDNzZmS3FJcGtYNHU4eDhxVnlFRFJNTDRuYjZQb0dBM3p6cTNKdTcybENRWUtsNGxmNzhSdk1QbktPdVU4WFB1dC15bUNOSzBOZHBrU0ZXTU5nbEpHVzROcVJyMGVVd0FiSkI5VGhhUWMzMTlwZ21JblUyZ2RyWHlvenF1RE1vVmZTMzBoekd4Rl9HY3NWNlc4amozdThBUTYwRnB0STVRakh0S2llUVFVRm92cGF4NWJTNXVUaklNNFZpd3pvT21R?oc=5",
+   "date": "Sat, 05 Dec 2026 14:15:37 GMT",
+   "vu_le": "2026-12-06T01:30:35.706467+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "How AI Drone Defense Deal Will Impact Deutsche Telekom Stock Investors - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON3J1NWxzNFpNNGJPRkc0UjZmS3NtbXBGbUlqWXpCV0hCZ3U5SkxSeUtjUkdhU2IwN2Q2b2hOcFFQQ1lNRTZkYTA5eHk1dzUzbHBCUHdCaEVuUjhrWUhXcUZ5ZVJ5ZmlmLXY3Tk1qbUszUmIwUGtWTHpscjJVUnhpX0lpMFdaaXZtUmdlNTMtYW1hNkpQYlhlRHI5dG1wc1lvbjRpU05LVEFPbV9VaGR6amFZQ2NheUtYclN1WG1VQU00alVwZjBmVkprYzI2S2JiRkEwYkhmbW3SAdgBQVVfeXFMTjdydTVsczRaTTRiT0ZHNFI2ZktzbW1wRm1Jall6QldIQmd1OUpMUnlLY1JHYVNiMDdkNm9oTnBRUENZTUU2ZGEwOXh5NXc1M2xwQlB3QmhFblI4a1lIV3FGeWVSeWZpZi12N05Nam1LM1JiMFBrVkx6bHIyVVJ4aV9JaTBXWml2bVJnZTUzLWFtYTZKUGJYZURyOXRtcHNZb240aVNOS1RBT21fVWhkemphWUNjYXlLWHJTdVhtVUFNNGpVcGYwZlZKa2MyNktiYkZBMGJIZm1t?oc=5",
+   "date": "Sat, 05 Dec 2026 13:10:49 GMT",
+   "vu_le": "2026-12-06T01:30:35.706467+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "US Stock Market: Will the Crypto Crash Spread to the S&P 500 & Nasdaq? - CryptoRank",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEN3WmdJNUJXX3ZxN3RScHF3eDVia3ZuOE4wRUItUkh2aUxpVWFrWFZRWGpBd2VpWnJST2JXS2JXcDZERDZMZ2JZY3hXV3ZaQjZETVJLVXN6dFlWYXltWUo0ZXdMRmplVVZCV3RVS0NrQVozV2l4cl9RM05qOHZrRHBkdWc1dndUTUVVY3FKVU9WdGhtM3JUbGlYdjZKVGh3ZnIzQ21fMlZPdDFoTTY1OWln?oc=5",
    "date": "Sat, 05 Dec 2026 17:44:04 GMT",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2NzN3MzdENfRHd1OXNEVVJnZERHOVhMc2R0QS1XZW1uaFdYSHNzOGdlTkJRSjdac3VvVy1Ua3hTQzh3QzVpMUpMdnhFMXhBRTRVbFVyM0VOVGdXOEdwajhiYlllSlVRVmxBcUZROXNfM2lOZ3NLTnZqSWRoR0NmX1JvQzdlRTN3NTlqOEh0bWxFeTEwWkpPV25GWWR4ZFZkY2p6UGRXbzFJZkNUSUlV?oc=5",
    "date": "Sat, 05 Dec 2026 15:03:36 GMT",
    "vu_le": "2026-12-05T15:10:35.172724+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Market weekly wrap: NIFTY50, SENSEX rebound as banking stocks rally, NIFTY Smallcap 100 outperforms; check top movers - Upstox",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOLXRLVmtfc3E5LXVqelpYUTl0ZXFsbk9DZzRjRTdNT3gtRTl0OTQwNUNjUy1HMzNSM2xBbVY4NFVzUjFndXE0UmE1dVZRa2lVV0xEZHduX1BxbFljcGR3eHFXWUtwcWRDSFBtandLemU3aURKSFViQUVnWk4xSm04ak9EWEZPaWFhbTJEN2lpYktVNzZxVU5ZUGNYNXI0RTQtakhZNTBNU2VmMEJFRk0tcVlHYVRLdVVKamFwLUlfUENmZjExX2Z2ZFlWSEVabzRQdWpmZXQ2b1ZOR2ZpN3RTd3Y5SzN4WUwyU2FsWkVxM0laRThReXpwQ2pNYkJZZnVUbzE4?oc=5",
-   "date": "Sat, 05 Dec 2026 05:31:40 GMT",
-   "vu_le": "2026-12-05T15:00:35.465870+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01QXBrSTFmMWRDV3pZTWNNeVhndE5ReFFsS0lYUGN1ak5saEIyRk1YYm9fdWppTy03UW9ROF9MdlIwU3paSzdxaFplblN3ZnRN?oc=5",
-   "date": "Sat, 05 Dec 2026 06:43:12 GMT",
-   "vu_le": "2026-12-05T15:00:35.465870+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
-   "date": "Sat, 05 Dec 2026 10:52:39 GMT",
-   "vu_le": "2026-12-05T15:00:35.465870+00:00"
   }
  ],
  "erreurs": []
