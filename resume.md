@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42793.2 EUR, jour 7.25 %, mois -36.81 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42624.5 EUR, jour 6.82 %, mois -37.05 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Pire performance du CAC 40, l’action Stellantis a chuté de 66 % en 2026. Est-il l’heure de l’acheter ? - Le Figaro Bourse
+- [Banques centrales et taux] Krach crypto : principales raisons pour lesquelles Bitcoin et les altcoins chutent - TradingView
+- [Chine et Asie] Medical tourism can become a new growth engine for Hong Kong - chinadailyhk
+- [Pays émergents] 3 Stocks Tied To Emerging Market Local Currency Bond Demand - Simply Wall St
+- [Pays émergents] PH market enters 2027 with recovery path in sight - Inquirer.net
+- [Défense, énergie, matières premières] Air Force secretary flags Golden Dome as top priority after China fires weapon from orbital satellite - Yahoo Finance
 - [Anthropic] Anthropic Is Now Worth More Than Meta Platforms. Here's the Better Buy for 2027. - Yahoo Finance
 - [Marchés mondiaux] Tokenized Nvidia Shares Surge 4% Before US Stock Markets Reopen - Coinpaper
 - [Intelligence artificielle] Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail
@@ -451,9 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] China’s full-stack AI ecosystem matures as more models are being trained on domestic chips - Global Times
 - [Petites valeurs en croissance] Tourmaline Oil (TSX:TOU) Stock May Be 28% Undervalued On Dividend Growth Outlook - Simply Wall St
 - [Crypto] Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
-- [Crypto] Bitcoin attempts recovery toward $45,000 after quantum scare selloff - TradingView
-- [Intelligence artificielle] George Soros boosts Intel stake by 2,730% as fund leans into AI chip stocks - Crypto Briefing
-- [Petites valeurs en croissance] Broadcom (AVGO) Stock May Be 37% Undervalued As AI Demand Wobbles - Simply Wall St
-- [Pays émergents] How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here - Livemint
-- [Pays émergents] Rupee recovery: Why India's exchange rate troubles are more than just a short-term balance-of-payments problem - Livemint
-- [Pays émergents] Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss
+- [Crypto] Bitcoin 

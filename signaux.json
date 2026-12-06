@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T18:20:37.164199+00:00",
+ "mis_a_jour": "2026-12-06T18:30:34.920215+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42793.2,
+   "prix": 42624.5,
    "devise": "EUR",
-   "jour_pct": 7.25,
-   "mois_pct": -36.81,
-   "volume": 483.2863056,
+   "jour_pct": 6.82,
+   "mois_pct": -37.05,
+   "volume": 487.23848399,
    "volume_relatif": 0.86,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Pire performance du CAC 40, l’action Stellantis a chuté de 66 % en 2026. Est-il l’heure de l’acheter ? - Le Figaro Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZDFfMUFKbktXN3ZCc21MQ2FwNFU5SUFGQWRGLVBYbkdDbDlqWjdUT2lHUHA1NmlBRWRFUE91NUwxd3RzVE13MGkybWQ5aENTMnJ1M29xYUVqSkoyU1gxd2Y1TGlsRF9LTzBDNEFiWkQwVElYZHJndXRZMmdoSE1uRTJtd2pyajM5Y0xabjM1YTR0WEsyUlBJTC10N1l6TkhvbVcyVnFabm54LVprbXRDVGNFZkFsWndidS1OQVgyNTFLNHZ6RGRmVThiNDB4Z2dfcDA5UnJ4YUhkUmc0MEVV?oc=5",
+   "date": "Sun, 06 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-06T18:30:34.920215+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Krach crypto : principales raisons pour lesquelles Bitcoin et les altcoins chutent - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93U2hPTFRvdmg0MDJGWF9uNHlEcTZnYmgzQ0JVR2JfYktRaE5ISTYyaklrM01DUktZaHk4enBuN2pfakpGX0ZURkp3MU54UVpJRldMcG8xX2thMlFia3RDZDFENTFwdw?oc=5",
+   "date": "Sat, 05 Dec 2026 23:23:00 GMT",
+   "vu_le": "2026-12-06T18:30:34.920215+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Medical tourism can become a new growth engine for Hong Kong - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wcTFadDNMR3RJbUowdXNpZF80dE9hZjFkaGtLQUVLcWVKUWNaNDJlYVVBbTJoWDlpUU9ud0trb0liWllGMlNWRHdOZmVwaWFuTy1HVU0xdndMUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 00:24:00 GMT",
+   "vu_le": "2026-12-06T18:30:34.920215+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "3 Stocks Tied To Emerging Market Local Currency Bond Demand - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOd25qZ1VSaTNwRXYzaTlEOG8tS0lrYzV1TjBRV2Z4amxIUmdrOFlFYkxzREJndXgzZFpBdTJ3bGkwZ0dIdmlIRnBRdTdjTXlRcUl2TGt4TjdsLV95azQ5QjFJVU90SDNVaklsTTVHOFZxMEhFeDdXbkhhQUo1azA0TlBlTjg5cWJBTjN2VjFjOW5adWJ0OTB6djRXUHNxQTI2X3BiOFpGdm91Wk1FMnFha0lLOThDQTZHV1FtcWsweUpBTzY1MUNQMENCbGhIcm5scUJUbjBTMVRRZEluaFMyRFRMdkFmV1k0eDQ5SGJhV0JFTDdpNkHSAfsBQVVfeXFMTjl0andMMVpVUEs4Z1NnbmJUOG5MeV9mYkI0eHRRTDd6YnVrNzM1ZDlDd0dLTjNScGNSelQ5dk8tTzlvOHZwTzRPN1hqNnEwaVc3bUZwQ0w5eFpuUlotS3hRZ0tYX00tNnBxVEdlVWIwY2ZQemJlUGFHbGRpUmhtNmZHbkJzRFV3Ym1kSFNiNjFRazhyN2tuX0cyTWVMTmFRaGRGamlTdUJob3plT0d3Q2NLVWtpWGtacEEyZDcwN29XZzdhdG9QOUtPSlRPMFRkUXd6RFRPb1hMLWhsY0E1QWo5aVJYbTZnN1Mxbmt0M211a0xTb2dhRXFGVXc?oc=5",
+   "date": "Sun, 06 Dec 2026 18:09:55 GMT",
+   "vu_le": "2026-12-06T18:30:34.920215+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PH market enters 2027 with recovery path in sight - Inquirer.net",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNVdtc3RmblJKTk54dWxya0lWV0x2VVdaWEx1bEd2b3g2cm0xTC01X1BzanZjOXZXeXd1bmFtaDdTZk1jZ0FBOGcyNFlacWNfbDlKNUpIYUlod2lRSTE3NVZCWTRaM1F4YW5KYXFHeFZaRENKUnhlUzlNQXpqNGFaOVRMOXZZbnVqYkJ1N3cwbw?oc=5",
+   "date": "Sun, 06 Dec 2026 18:14:00 GMT",
+   "vu_le": "2026-12-06T18:30:34.920215+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Air Force secretary flags Golden Dome as top priority after China fires weapon from orbital satellite - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWGdjZ01RSE55WGlUY3dBemVGcHRYeHoyVGlORDNiaV9LSENYMVhkWXFtOU5Hbi1EM09ZTzVuR2lYMFVzU0V2SFNvV2FsVy1TZmN1Q1ZsVzVDbUtTQlktM3dDYVJQdzdObU9aYk5mcUdYNWNJOWhsMmVyTGprY1htMTEzYlZDOUg2X2huRmRtYXMzNkM3eWd1cg?oc=5",
+   "date": "Sun, 06 Dec 2026 18:15:00 GMT",
+   "vu_le": "2026-12-06T18:30:34.920215+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Is Now Worth More Than Meta Platforms. Here's the Better Buy for 2027. - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQmVhaWNmMTFrWi1vX1FuWDFJbTRMcEphRXJBcXVZbjF6MVhWQWxNRnNRSUt5djZLOWRSdWhIOWZ1RE40VzlTVEU5eTJIV1g5WndjR0tZbHVvcVQ1V1YyQWdHWWhlLVVrSVZSZkFGcW54VWRXR0ZTZlpuOEZaVzE5cTBHa3BxYlBYaGNuZERXTHhtZVQ1MnFTTg?oc=5",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDhhVnhPX0RfZEZpQmdsaWNad2VZTDZHblJVbGFzRk83NFJvUG5UUGRYY1dmeTlicjVoWFVKNkgtSkZ0MXg5cTY1REY0QWRIVl9aQkdUM0xsZi1ENjFLZzd2TjZwZEs2bVVlUGlRbWFuT09vd1FpdURzdGdsRDVGTFpxLS1vbklOQzYwWEc0WHhreWJBbHhBQg?oc=5",
    "date": "Sun, 06 Dec 2026 03:30:00 GMT",
    "vu_le": "2026-12-06T04:40:41.135478+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Best Technology Stocks To Research - December 5th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHVaMjJjRGs1MWJ3NmRlUHNjeWR6Nzg4Z2k2bGJqXzJHV25LNnVSOFM0TmNELWRHZG1NQlozakNpWm8xenBOanZKQmVrUkIzbThCb2hHVDNpSW1Ec2dXMGh5cngyOUFPcGpPSmp2c1JoQk9JMTJuWWJhLTFiaDdBR2U4NWd4eUphLUZVQVNoVHhKRjRhUG5Zek5jV2VwRFB3LXI3b3UweG92Zw?oc=5",
-   "date": "Sat, 05 Dec 2026 19:26:21 GMT",
-   "vu_le": "2026-12-06T04:30:36.114491+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Should Earnings Beat Require Action From Permian Resources Stock Investors? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZlNTQWNPY2pLdnJDU2NrOFRScWp3UmYwYVFfMDMzYmEwS1hFSk9UeWtmRGloU084czd3dTNmRzFlODJUMnIzYnJmcGlPRWsydU9zVU15YWJla0xMQVV2Z2o2dUxDWXp3Q1E4TUtFd0NLbTN3UFh0OERGMmJTbmhKREx4MXFmUk1yazNndV9PdUxkZ1Vnc2FtV0c2TWt4NDVKQzBXNnhEcndETmQ1eG1GS0lVbWZEV3kxOWdoLUtZdS0wR0xodkM1UU5R?oc=5",
-   "date": "Sun, 06 Dec 2026 04:12:56 GMT",
-   "vu_le": "2026-12-06T04:30:36.114491+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "NextEra Energy (NEE) Could Be 7% Undervalued After Data Center Demand Lifts Growth View - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaTU3TmdXN0lXcnZuc0ZmT3d2R3ZtcGIxWndXMFZWWThNZUkyczNGOUpJMDBKbFQxVnBha3BpVk56NjZoQnhKLUtJaE1XUkFQSkxHMkRSNk9PWjJnZWFFelJ2c1YtOFAxR285ZWtXcEF0M0xGSENlMExSbVZQRlBnRDBJSTJVaWV2RE16U19jaWF5QTk2S3JCd3o2U0hWUTNRejY2dGVTZGxPdjUxcWlocmdzNmZVcnpiZFhBYXloQjlLVk5Iem1kN29n0gHPAUFVX3lxTE5PYWNSbGNjRDhVaHlUOXAwRWV4a2ZwRTJ1NEdxRWtBY0FWYjBqSG12SGVEMXFyRmFHd0FzOFhfS05CcHNBdjRLY1lUWUtuRWEzN3JDWERGVFlsR2tvVkpIOU9CQ2VFRkw2Skw5bS1BX2xnMFFOVUF0WlBxVUVqZzkxdnBGeHlXbE5kSFNCemxTZnJGY0pmWjNFX1M1czVhQkI3dVFyUWxBbWN4TFUtUlVSRExkTmd3RzliVkRxems2T2hpM1REcmg5S2JsRkFMVQ?oc=5",
-   "date": "Sun, 06 Dec 2026 04:12:57 GMT",
-   "vu_le": "2026-12-06T04:30:36.114491+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "BE Semiconductor Industries (ENXTAM:BESI) Stock Could Be 20% Undervalued As AI Packaging Demand Builds - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbU9keThYZTRydFMwWnB2YldUYWZ3WjNsOFo3NGlUQW1TaEY4a19VRi12UnV4bDhqcmZ1ck54SklnSTEtSWVtdnhDWTJhNS1qYy1BTm8yY3Y5cGo2bWlGamNKSlNJbWpRS2l2ZTl0QktXdnA5blh1cGc5aE95MXUtVGliYm1DZnJSeXk4UHB6V0ZnMVQ5bHRRODhpWko5ZXVKcXNSRExaVkRFMVNBWVlrNkZaZXlKU1VXdjB4dXoyZnZHV0tGWXNkVjR6UERTR3JaZTBVY3hhbnlOdTlQOU5yM2p3NGZ4WkpyT1lScNIB8gFBVV95cUxNSUczaG16OXNneUxBSTVGb0hJMjZ0Q0pueTZNekFIN3pfdWhpUFBXWGg1VnFmRTk1REFfQVoyOUYtYmt4VzhIazJjejN4WXdGRWxtTXVkVXJfc0NTREp0dkJ5SVRGY256YnNHY0xyYWQwVTZBQlZDSm81X0xaVUczdV9hNjdpLUZTd1BULUVYVWI2WTdxb29YN3hic0JCVExoMEF6WWs0WnVEMWRRM0EzM1duWnlWandCRzE1dnFJUHAyWDVMTzdrX19BNlhrVFV5OHFpWHI5NUdGbFB5VlJQSmk2eW5waWRkMVFvYl92bzVuZw?oc=5",
-   "date": "Sun, 06 Dec 2026 04:12:17 GMT",
-   "vu_le": "2026-12-06T04:30:36.114491+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Bozeman Daily Chronicle",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQU0o0R0pTRHBzRzZORWJ6dHE3UDVWNWdKaEgtbFlLS1JsLWxPd1Bsc3Y1dzZWSDdSQ0N6ZHBkckNOV1NxQm1KYnhSbjlyQUZ4WkpTZHJBWm9FTGRBZmIxbTNZYzZ6by1pdW56Y3dOS0VYUzZqUkxGVHpMejg0R2txd2pPTWFNWUd1OWhkd213bUZfVWltUkcweks5TDQwOGVzV3lraFUyV21WZndfRndsejdtYUt6ZkNmNEsxSXItSXNPZzAxNS1JYUtUOHVyYXFqWlo5QUdfcVRlUnlaNndOQzdSTVA4Uy11VjJWUm05eGR5aEVYRFpVanR3Z01YaFpjNGRxZFAwNFlaREZaWUFv?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:00 GMT",
-   "vu_le": "2026-12-06T04:20:38.057408+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - WV News",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQWdwRnBLUldrLVl4T1BZam45OFVpVHQ1WWZuU1NlRFNVVVkwVGpxLVhiUEU4NS1YY3VxR0tLSnJoOVZiUTl1SDFlY01WdUhQY2pUc2FyalJPa1pfeVd6elBVNnMyeFlZZXRBTnVsV3FDaUE0MTZfN3lBYUVYWG1VUW1YdUxFbTVSdU94NW9LUm9tSVFXSnRxQWZQdU5TdDBlNlZEZE5XWHJva045NWlhV3pkVlBFNVdOb25nVkpPUWh0VS1rRXAxVm1VMHZkNXhwaTdXZC13a2E2V3lKaHcxbjdmTlBCYlN3UmhoRm4tbjJJRWVLb09Zcw?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-06T04:20:38.057408+00:00"
   }
  ],
  "erreurs": []
