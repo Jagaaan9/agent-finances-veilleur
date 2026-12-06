@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T22:20:36.688041+00:00",
+ "mis_a_jour": "2026-12-06T22:30:35.208931+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08144,
+   "prix": 1.08172,
    "devise": "USD",
-   "jour_pct": -0.12,
-   "mois_pct": -3.6,
-   "volume": 362,
+   "jour_pct": -0.09,
+   "mois_pct": -3.58,
+   "volume": 458,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42759.24,
+   "prix": 42622.47,
    "devise": "EUR",
-   "jour_pct": 7.16,
-   "mois_pct": -36.86,
-   "volume": 582.62365786,
-   "volume_relatif": 1.03,
+   "jour_pct": 6.82,
+   "mois_pct": -37.06,
+   "volume": 585.01067181,
+   "volume_relatif": 1.04,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,55 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L'Europe dans le rouge vif, entre élections américaines et déluge de résultats - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPRnktQmpvblByMnVxbGpYSXo3eEtvWUh1MGlCOThmZmRoVDlNY3ZwVE5QNk00ekN0YWNVMkJBdW5GNkR5YTdkWG5sWHdTOVNuOF9iUi1qY1MtbEJGZk1salRhY1g1X0YtOFc3NUFtMFZDYTdTakpJbXdOSGtGZUNEUHN2eVRKXzY2bjhVMzR4dUpfOGNPVDBYVGRLTWE1dW5manpWSFVZUEs5WTNJTTF0UVBKb1RIeGx0MThobHRqc1JBYW9VcXlmNE4xT1JxaFJ0ZVJYWno0NFJnNy12VFJmc0JZWWVKeDVsazRMbXJXMG9vclZUMUljdUUtbnB5Zl83YWlMVjlVdmpfQ0ZlSUZwMGthMXo2Yjk1OVh0eFpvZV93SlBHWDljdVQtbFV4RjVHTC1UUg?oc=5",
+   "date": "Sun, 06 Dec 2026 18:51:00 GMT",
+   "vu_le": "2026-12-06T22:30:35.208931+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Gunshot Detection Market Growth Could Matter For Rheinmetall Stock (XTRA:RHM) - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUXFjUm1FVGt1UVczd1BqQ1RuNmFYNGFseTY5eFBmbVA5VGtNMEItMFpRWG9McXZxcGJ6T0czZHNTMC0xMHFnamlrS3R2T3FoMVFPM0JJb1Z1dmM4eV8zczZJWk1IbkZ5MFQyTmNmQ0lheGZlb2pqdTZ5TnBpS1pxMnVzM1pFcXl6RFJvdC05bDN0cHBucHdBYVlhNlJPcHhhMHdYZ0Z1dmE4UloyREJsQjVMMlJJR1ZUZWo1UzR5QVhsUGxILUM5dVZmeUJqWnB1R3pUTNIB2gFBVV95cUxNMk9tbXM1UW1rclV0U2NfbUIyckVacW44RDUwQWVYVG9FekNVS251a2pCNHUzcTlRSWVsdzNVVzZXQlpyQkNDTHpnZk1fTkNCaDV5TFUxU2Y2alBUeEU1dklnMVllMWVrbXA1YTNjbUZFY0hncDRDeElFckNySDlrREgtQzQ0YVQ4S1N1QmZ0MnFmWHFqcTVVdG5qTEFTcUlFd2RVQWxtTFhrb0IweEc0Q01tVWktMWZGRlhtcG1uckdfSmZ4Z3QzWWRoVEFZWm4wT1lVM1I1N3FMdw?oc=5",
+   "date": "Sun, 06 Dec 2026 22:11:57 GMT",
+   "vu_le": "2026-12-06T22:30:35.208931+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Dear CarMax Stock Fans, Mark Your Calendars for December 17 - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMU9EaUhNd2dVYkVRbWowYl90cFIxM1dkd25CRVd1WEpvZkhXOGhZLWs1RjlnRG5PREtEUWd6Z3lzSUdSd0RCdHNtVVJralE3X0dGV2swTEZmTm5ueEVLdnlXa3FNZWx3dWFBLW56ZThWTGF3UW9xeHUxRWpIa01RUlJ4S0txOFhDbFlld0tlV2ZZZkJFcDN3eTktWGJST29heVY3eA?oc=5",
+   "date": "Sun, 06 Dec 2026 19:30:27 GMT",
+   "vu_le": "2026-12-06T22:30:35.208931+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Huntington Ingalls Industries, Inc. (HII) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2X1VBUWhNUlo2cV92ZTFBVnEzZ1ZVbjRhOUIzUHphZExjNUdHYkZXT2pmZGlOelNqLU5wTjB6T2ZOWTFoNDFEb1NwU0Q3YnNK?oc=5",
+   "date": "Sun, 06 Dec 2026 15:32:01 GMT",
+   "vu_le": "2026-12-06T22:30:35.208931+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Rolls-Royce Holdings plc (RRU.F) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kYlRsaS05NlJaYnZtbTY3TmhNbm9HMVdlemlWLTlFNUs2aHpEUnVPNkplYzBDTi1wWGcyT2NHMUg1Y043T09ZSjlGbnlqanhwRGhV?oc=5",
+   "date": "Sun, 06 Dec 2026 12:35:58 GMT",
+   "vu_le": "2026-12-06T22:30:35.208931+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Trump’s Pentagon Eases Its Ban on Chinese Critical Minerals for Defense Contractors. Bad News for MP Materials - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeHpISTdHWWFrYlc2VERIbG9NSlNVT256ZmFIeVloaGY3U2FpVDVuVm8xV0R1eWRFdHVnVU5TWm9sd0dSZkRMSG1TV010UmJnS09Ld3YxeHRMREFILUwweGF3QVFiZWl0YU9PZWJFLU1OaDBrUmFiQzRfSEVqWGdLczI4YmJFc0trQTg3Vnh4VVdzbEhnMlpobVFrVkhVSkdicGsyRTcweGlyaEZ6eWt5Y0V5MGg2LTRXTmc5WFJjZ0hhQTI2cjFtNU0zeVpEcDg?oc=5",
+   "date": "Sun, 06 Dec 2026 11:47:16 GMT",
+   "vu_le": "2026-12-06T22:30:35.208931+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 6, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZm80cUQ5UnVMclZNR3VJWkp1T1ZsLUl5dWJ3WE5VMlh5MTZ4TEFLQ05iUHM1dGltR004Q3BJaDRnZTJwYmZVQ1c3RUlQbXdTV21DQnJtb04yTnZULWhiaEJTalFfbDkwbFlOZldsUFBCajRueWRHOTF4bk5rTmRvLVRYV2ZGM25veUJYT2VoaTZUUVNmTHhYY2NOTHdLOFZZNFI3VVl6TWkwNVlSWXc?oc=5",
+   "date": "Sun, 06 Dec 2026 22:05:49 GMT",
+   "vu_le": "2026-12-06T22:30:35.208931+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "La BCE devra probablement relever ses taux lors de sa prochaine réunion, estime Moulin - Zonebourse Suisse",
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPREZGSUJwUTZjUGtPRThaN281VWJDMWRLZ05lWWdGQlFzdlRaOUpZYVVFdUE3M19MeVFhZW80dHZXbkN3OUVhMTFJTU95Q3hvR3dkOVZ4c3R4T1ctQXVSOGo1SWFDWjh3QXJ5ZktkZGx1LTVHRkFPdzlmVVFKemhwQ1VCalhxRWpPSzdLSFVCMVR6Y2VhVzFvT1haWVNzUXRLQWNnQ3NZWEkzcWZhbFY4WDBUY0syRmFWUERlRlp6R3FIUWZUWEk3M1A4X01tczJxSWE1NklIOW40cm9UMGc?oc=5",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQlVtVTE1X1VLRDRUNExhMTJCMHFDLUUwNHd6WnNiRkhlUHpaY01UWW1HSC1tRWJXbGk1UWVtNjcyUXlVMkdGWFNNS044OGdzeXk4dEk1ZTQtZm5hTnpfSVAtT1ZNeGdja2xtZkJWOVBjY2dDSXBVaEx3VW4xdndMTEs3eUhGVGVSUndzMWFBSXducF83SHFCQndQTmpkTGxNVy0wd2xKU2RqME9YMU8yMWFxUTg0dkpNVTBTX2RtYmhpUDNNeWt0djBWSUREcG5uUjVPVFdURnBaVzdkVFVPSzJ4UdIB6AFBVV95cUxPVkppd05wVXJFRTZVTmpkMTFVUjBJbkNIMHNNSzIzSFI4MlpyWE9yMTkxQUVWckk0SjYyc3NzVU1lN0tmdV9ZYkNJRGxWek5wcjZvY2hYZEhpa1d4SGRIWjJxcnQ3empmeFFiWE9rOU54U3Z6empxT0wydjhyd1BnY1M0TGpDRzJFZnEwbXFHMFpqeERwbE55VThOQ1h2UmtfcWQtdGhNTUlWNVNRNmNOb00yS19HM21sUmRBeGcxZVJkMnUyN2w4enpsMnJqUnd3enRMcTFqY0hTNXEzRGExMjdabkEzQ3Js?oc=5",
    "date": "Sun, 06 Dec 2026 08:40:50 GMT",
    "vu_le": "2026-12-06T08:50:36.035353+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Ghana: Local food law, minimum guaranteed prices coming – President Mahama tells farmers - Africa.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWx3V1VpNndhXzBGV2xvYXV4U2lzaXczOXI5TTE1dWJjZVNrMlFpcUxsRU9ZZ0NndlJndnFMX3MtYlh4RzNMT2hEQU9Cd2pMTFpxSEVGUkc4cTNOazQ5VE9WencyU1ZDNkRmN2ZaUlBPNjBlTUtQdlNWS1NyVkFyaHp2QUF4aldDelBwRzByNEFxcEx1SmJlWUtzQzVMRDBaV2ttaU9fZnFoZmc?oc=5",
-   "date": "Sun, 06 Dec 2026 08:42:26 GMT",
-   "vu_le": "2026-12-06T08:50:36.035353+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Mining Hashprice Falls Below $20, Squeezing Older Rigs - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0dWZkhPRU9mQ29fbVAwbzJuQktoU0dZMVl3Vm9VSWlUWHpLR1hkRXI4WkdoN25NdUhDbldzUmltM0Q0dmtiaGl2ZTFPYlZOQ1dhcGFDVmd3bjhhdlh2YzFfQS1obG1uTklYbzlZQUdaTXQ4MXVOQ3Q5LXRtU1dRU1RuTm5zanVQLVpsZGxYaUFzdk41blBjNnRXb3l0T0o5QUlEMy0ycw?oc=5",
-   "date": "Sun, 06 Dec 2026 08:45:16 GMT",
-   "vu_le": "2026-12-06T08:50:36.035353+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2VoZTNJdjZiaVFwcms0b2pxOV9UY1piODRLUzdReUtVUGZRUXlibWpuRGNWRVY4eE5DaXIxS2VFZ2hOU0YyLXlFWC1yMjlQZ1RNTXVqb3ZIMkRBQTF6TWJHbzVYdm9FcVQ2ZDlXN0hSdGc3RU0yUVdTeTdQVzdDUS00amYwZmNCaWpFU0Q4Z0FtN3hM?oc=5",
-   "date": "Sun, 06 Dec 2026 05:44:00 GMT",
-   "vu_le": "2026-12-06T08:40:35.939031+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Japan, South Korea Stocks Gain on Friday; Kospi Rises over 2%, Snapping Losing Streak with 11.5% Weekly Gain; SK Hynix, Samsung, Kioxia Rally - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMGVTd0V6NWloZjFkUmVCdXFNZWMxLWhjV3g5Q09MVG9pQllWaWlxT1RBM040NlhHeGs2eHp2VGtvYlhHXzBhbUNuNWRRcjN6dGxIM0xTeEUxRjZ0WjhWU29Vc1BiSFJZb25hYUNoLVlLcWczcy1NeHpoYnNKZmtJZU5Nb012aTJFaWdwcGdLN3JCQ2VaTlViNFFpb2l1N2JVZlBOU3h5NEhSOFRUamRDcXRSSmhMNW92STZmSnR6NHJPelFBMGU0MmxiSURTWWFwTE5Pd2Nn?oc=5",
-   "date": "Sat, 05 Dec 2026 13:43:34 GMT",
-   "vu_le": "2026-12-06T08:40:35.939031+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUhBVy0xVW9JTl84d3NKZGZNeFdseUQwcThaR0JOOVdzd3VleGs4eWNlYXk0aWxpTktCMk1OUzI2WTVIODQ0R1NqR1g3UU5hM3k0NjQ0ODdHaGFpWmt2WkxyenhMYWZ5eUxCWkZ4S0RSakhPUTRoVDlkSnloRzhDSkVmbWgzUTFIOXhnNlJrWVA5N2FvRDRNbWR5RWkxZjZuT0txYmxLb0JlWFBQRTYyZ0d5TnlVT2VUMC1v?oc=5",
-   "date": "Sun, 06 Dec 2026 08:30:02 GMT",
-   "vu_le": "2026-12-06T08:40:35.939031+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India's SpiceJet auditors flag 'significant doubt' over airline's survival | Reuters - Howl.Link",
-   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qQmdCR3prbUtPTm5WeWI1Rnh5eUFHcWpCeGNuYzBsMXNLQ055YzA0d0ZreXQ2ZDBJakNz?oc=5",
-   "date": "Sun, 06 Dec 2026 08:29:16 GMT",
-   "vu_le": "2026-12-06T08:40:35.939031+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Why Is Bitcoin Dropping? Encryption Fears Fuel 12% Loss - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaHdLNnpidkxOWUp2UnpEamc2LWRaMnVOVGNiNllNZkhQS0NYbExVYmI1cGU2WE5EY3c4dnlXOENwRzFrUklBVlczSzJjZmhDTG9OdTl2MnNEb1RQNFpKZkd6X2VuR25OblZsVnNGX0dwaXZxRGdadzVnWFF2TlNDOHRDSnhQUTBxQXNEajk1Q203T0YtYkNSY29GcnUtMjVOSUMxNXJjY3JRR3FOalE?oc=5",
-   "date": "Sun, 06 Dec 2026 08:30:15 GMT",
-   "vu_le": "2026-12-06T08:40:35.939031+00:00"
   }
  ],
  "erreurs": []
