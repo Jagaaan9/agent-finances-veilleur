@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T08:20:35.728479+00:00",
+ "mis_a_jour": "2026-12-06T08:30:40.168121+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -37,7 +37,7 @@
    "prix": 7297.07,
    "devise": "",
    "jour_pct": -1.47,
-   "mois_pct": -4.44,
+   "mois_pct": -4.97,
    "volume": 3153024254,
    "volume_relatif": 0.91,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40623.81,
+   "prix": 40685.62,
    "devise": "EUR",
-   "jour_pct": 1.81,
-   "mois_pct": -40.01,
-   "volume": 67.2301345,
+   "jour_pct": 1.97,
+   "mois_pct": -39.92,
+   "volume": 69.1702001,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Pourquoi l’Europe est bien plus puissante dans la tech qu’on ne le pense - Forbes Belgique",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYUhLVGt3QldCODJMZjRNQXFISjFaVGkzX2Rsb2dlQ1VpOXdsNVRNSy03Y2lJcllwUGg1NmdXNkZtd1A1bEI2XzF5eFVYRHNjZWtxdl9OYzk4dTBCU1k4U2RaRVBDb0gxMW1BTlJSbFliR3U1ek9LU2FjR0xVaXUzMmpSUkhFV2FDVU44OXBPMHpDRkhsZC13bVdjYTc?oc=5",
+   "date": "Sun, 06 Dec 2026 08:29:20 GMT",
+   "vu_le": "2026-12-06T08:30:40.168121+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "A-shares end the week higher then retreat; Fed meeting, Zhuhai Airshow and other events crowd next week's calendar - BigGo Finance",
@@ -6460,13 +6467,6 @@
    "titre": "Real estate stocks gain in November despite sharp selloff in broader markets - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWm94RXNtdzFaek15QXhxNDF5bnYxd3BKazlaeWJhOXpZOEhoWlNwaXRrdU5tRXNWNW5tX0RCajBRRUxqQXRFcWtTQlczallLU2ZQaFZwUlBoVkE2Z3dmMmFQUmhZZVAtc2xSWmF4WUwtTF8teGdBTEVzcVYwTjFqLVZuaUVzdXNmVVpzT2JNWTA0ZjUwTlNQa1V5WnVNMXBrZUtqc2FVekhqSlE0MG9MVlF0RkZSN2huU3NsRTdtYXpTNzQzS2tCU1U4M2Z4SGNtWmVxMWVB?oc=5",
    "date": "Sat, 05 Dec 2026 17:00:08 GMT",
-   "vu_le": "2026-12-05T19:20:34.895814+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "DPC Holdings PLC (DPC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UN0hnaG5jdTl6eWctU19PNzVMTmdhUTR5YWl5SzRDcVZydXhqWG5KZ0Z0UEZwQlhtaHNzeTY2Wk9HaVVSaklYUnBnenlBaGZp?oc=5",
-   "date": "Sat, 05 Dec 2026 07:14:32 GMT",
    "vu_le": "2026-12-05T19:20:34.895814+00:00"
   }
  ],
