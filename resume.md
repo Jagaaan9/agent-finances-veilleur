@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42634.47 EUR, jour 6.85 %, mois -37.04 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42601.45 EUR, jour 6.77 %, mois -37.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Motley Fool
+- [Petites valeurs en croissance] MongoDB (MDB) Stock May Be 21% Undervalued Following Cautious Guidance - Simply Wall St
+- [Pays émergents] Columbia Emerging Markets Fund Q3 2026 Commentary - Seeking Alpha
+- [Défense, énergie, matières premières] Lockheed Martin Stock And 2 Defense Contractors Backed By Navy Spending - Simply Wall St
 - [Chine et Asie] Hong Kong (Oct. 1, 1947) - Fortune
 - [Défense, énergie, matières premières] Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Anthropic (FR)] Actualités cryptomonnaies : Anthropic et OpenAI affirment que les failles cryptographiques détectées par l’IA ne constituent pas une menace immédiate - The Coin Republic
@@ -452,9 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail
 - [Banques centrales et taux] La semaine à venir à Wall Street-Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l - Boursorama
 - [Chine et Asie] Shenzhen-Hong Kong Stock Connect marks 10 years, highlighting China's capital market opening-up - Global Times
-- [Résultats d'entreprises] Did Earnings Beat Just Shift Veeva Systems Stock Investment Narrative? - Simply Wall St
-- [Crypto] Total crypto market adds $100 billion in 24 hours as Bitcoin reclaims $45,000 - Crypto Briefing
-- [Crypto] Dogecoin price on Dec 6, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Intelligence artificielle] Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Globe and Mail
-- [Pays émergents] Japan and Emerging Markets lead global equities as market leadership shifts in 2026 - IFA Magazine
-- [Crypto] AI's growing "cry wolf" prob
+- [Résultats d'entreprises] Did Earnings Beat Just Shift Veeva Systems Stock Investment Narrative? - Simply 

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T19:10:36.241389+00:00",
+ "mis_a_jour": "2026-12-06T19:20:39.827048+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42634.47,
+   "prix": 42601.45,
    "devise": "EUR",
-   "jour_pct": 6.85,
-   "mois_pct": -37.04,
-   "volume": 508.78052341,
-   "volume_relatif": 0.9,
+   "jour_pct": 6.77,
+   "mois_pct": -37.09,
+   "volume": 514.14233667,
+   "volume_relatif": 0.91,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmk2RXptZ0FfYjMxdkNZREZ6bnAzT3RBN2cxblVFWFZRYml2Y1p4UWZJMmdNREFGS1llSWhFd2otRE1VVmhuQ2ttWGZxcFJvRXpvMExWRzdZaHNXRDdicm9KcVVnZDltSUR0RUMyai1HNFZuTngyS2hkSUVOWVhtQXptN1dmUW14aGZldFNKczhBRXRjaUN4Ny1nUXl0X2VIOXNneGtyNDBDYnBfWWFSZTFhRHVEUU15alZqQkJuS2k0bHhxQlpUSmhaYjlsV3lNUC1Hbm4tRQ?oc=5",
+   "date": "Sun, 06 Dec 2026 17:35:01 GMT",
+   "vu_le": "2026-12-06T19:20:39.827048+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "MongoDB (MDB) Stock May Be 21% Undervalued Following Cautious Guidance - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ2o0TXAwUkY3eXRoQWNBN3NxUDl0bzFNUzlpXzZSOERidlRQeGhNUVZ3SGtlMmZyOGZKWk0xdURuZGhFYWJvdW00ZHAzaDlKR0dfSG5pcnM5MWRtM19DRFRzQ3IyZmpfaUZoR29RcFZScmZqWjRkcFdtendLdUNmaTVmcm1iVUNXanF1dG8talRZUHFqMUtQYmY2UlU1VjljX1k2UWpMd3Z0MTB2UmV0YkZFdkdYTEZWb0M3d2tGLWw0YTDSAcgBQVVfeXFMUEFrdy1INEJHemhVZGw0Z2FmLXU2VkhYVFBMa1pmYXAyV0owVDg4VVoweHRrSV9vblZvd3dsM2JESFZlc3pJcE5fZDZpRXNLWDNEY3huRlpxX2ZHekt2YlZiTDdCdGdqdHVfbUZOaGRyS0ZjMmRRUllYQTlITmF4R2twZEd1UEIwYUJBVmRkb0x6X3lHeUtaelFTbE5VX0JWQkpkakFXV01KMGVLMFVrZzUtb3ZtOXpDdkh0RlByV1pLZWREVE9XRWg?oc=5",
+   "date": "Sun, 06 Dec 2026 19:07:13 GMT",
+   "vu_le": "2026-12-06T19:20:39.827048+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Columbia Emerging Markets Fund Q3 2026 Commentary - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHZHWnduRU40SlBfSzZPdWVHcDRFTTRPeU8tMl9ITFZUQUR1LTh0VFhOa0x3ajV1REgyazdLejFTVGNZblBYYzBJOXVBYXpzeUtjUFVMREVCNDUwTmV1NGpoV2w5T245eE5zMHFEaU9tOGtmTzY5ZlhpMy1PcEFmMXA5Rmw3dnpnNEpydGFpck5LeXJxTVpXNkZnT3E3YXRnVkhRaEhCSUNkUEFfdXRsUFdZVUxKQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 19:13:00 GMT",
+   "vu_le": "2026-12-06T19:20:39.827048+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin Stock And 2 Defense Contractors Backed By Navy Spending - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTDJKM3pGRmNXWnBQQ2xrcUc1eERBOUg3NThuTTJONC01MUQ2NThZSEFWNEFfNENQOTN2dWNydlBCbXVNZlRtcUVUTS1EeF9ackZXVGx4bnZ1a1BfeUE1UFViclg4R0x5eURVcWdhNGNXcG9Iazh3dW9iSHJja25CekZRZ2h6YlJLMXFCUEZFbmlnbmpjenhuZkM3RTZrWENhb0NtaW9lVkpVeXdRX0h5N2xudWxOR0tQbXpkNVlPT3VXaVZueDBDckZMUkEwaHBlMEHSAdcBQVVfeXFMUGMxWk5HRUFkT1dpSHVFb1VmMTdPQngxd0FBMHoxVm9ORmt6OTRPTVFKV2c1SjNnSGxSU0JvUkkwSVFhYXFVTUdNcTVHNm5oMmNUb1BxS3BGbFhWdGhCQjhOeFlRUEV6cUVuc3Zlbk91NDBZOFRLSXJVNkI1ZV81a1lVWlBWRjdNdUZyMW1LZm9pRi1jRHA0c2JXX1NCM0I4MWxwUDZDdHlLaDBlQUVvdnQ0QVE3R0syeVBJcEVjQlNfeXM1U2l0eldIZE5QcDlucy16dGl4Tnc?oc=5",
+   "date": "Sun, 06 Dec 2026 19:09:29 GMT",
+   "vu_le": "2026-12-06T19:20:39.827048+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Hong Kong (Oct. 1, 1947) - Fortune",
    "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ER1ZVbmRjak1RR3JIODdCMlAtNm9HcEcya1dFeks5R3laX3hkNmtjdFlDdEtMdHp5ZmNmRzVEaHVHN3c2YTBPbjZhMkNVN0IteEVLYmpfSUNhUjFSc3FuWDhidw?oc=5",
@@ -6439,34 +6467,6 @@
    "titre": "Dr Reddys vs Laurus Labs: Which Pharma Stock is Better in 2027? - Equitymaster",
    "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPazBqT3NlMTZJVjJ5TkxUTzc0WDF5ZmNJTGZacWMwcmZlRThjdnh6bnhHODFpcnJaZVV1aHFvbkwyNnhXMDRabV8zYmNLTlpCVFdKZzRSMEZXYUNWbmZZSTdjVzRDc0pqbWRyblpFaFhYYXBSMGFiWnJ4S0xsRGJzMi1QaUJCSHJBZWdtYWwzeVlXSEIwdDZ1WndleHJmbnBjSmZxdWliTGNKT0pkeVAtWU1aT013UXQ4TDBORF9CSHRaYTBqNlhaaXk3ck40alBZOC00UFVLV0k1bEpTV2VKYm1US1hBbHdGUjlsTmo4YVBEbGFuNjdRVWxPZlprMnJnSi0tSlBTVng2SUxjYktXb0lZV0cxeHJTd0JtbTQ3bVZYckdNQmsybVNGb3VkVF9ZV1hncko4VHk?oc=5",
    "date": "Sun, 06 Dec 2026 00:30:00 GMT",
-   "vu_le": "2026-12-06T05:30:36.388298+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Mumbai: Headquarters of Asia’s Fast-Track Century - CEOWORLD magazine",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjAyck1tdHUzY3RlalBNaVdSQzlGdnUyRnpCZi1BMW5IOE93OXdhRGdsZkZOcGlQTVcwa1NzVktRQXBtMHJiVjJMcTZuOFZ6R1NwRW9qMjBuTFUxSkpkQld4QkkweXZSRXotQzh4QlhBdm5ndHVrYUdnS1FrWVM1N1JoaUVBM1k?oc=5",
-   "date": "Sat, 05 Dec 2026 13:00:08 GMT",
-   "vu_le": "2026-12-06T05:30:36.388298+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Swara Baby Products' Rs 800-cr IPO subscribed 66 pc on final day - ET Retail",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdkQ4cEpKSjd2eHJMVlo3blBNOVNER3BZQ1hYUjFZV1dIbzhiZUNBS1pjVzJYdVV2bmVIR3djUTZkU2s1cDBOaUNPbThWVEFWZEJ2QXo5dXY5bEV0UWYwVlNKb05BQmhFQmRVRFA3bktCUFNyRTB0S1MzVXZaNjlENmowY0huQm43SFdBclFwNFAtSWdrSHdVa3dmNW5JVUR4WU9Rc2dSUVE3bEU4MVNBNWFrallTRDVhZzdaMVNNQkxaRDRkMlZWMzUteDMzV2k2Q2t2MEhOZ0jSAd4BQVVfeXFMTXFoREpqNXZuUmEtSmlwc09BSnQwWlNDOGlsWFhTaFpIM2cydmFkT2hxZGI1NW5JQ251QnpaSGt1VVYzYTJ2eVFkZ19EbGFlQm0tVGd4dEtEeVVRUTRtOVAwRHBXYkNCSWxhZFBZc3IyX25kbzQwUWtkcXdVbDhWU3MwU3JYV3E1T0V4aVluaFgzU3oyNWduci1CM1JNUWQ5RzE2QVRsell6SWxnVm1objRwT2ZXNVl5LXdYX1lYQ3NUZUVQS2wyZVVIVktHQjZ0bnd2VHZvRHVDTDZJNnpn?oc=5",
-   "date": "Sat, 05 Dec 2026 11:01:53 GMT",
-   "vu_le": "2026-12-06T05:30:36.388298+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Planet Labs Stock Gains Focus After Launch Deal And European Defense Contract - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWGlJLWttSWlwNlE2WWlTb0VhV2hiRnlOcDBBbGJaZzdVMVJxTHdjYUlubS14WnNGX0RqRG9RcnVnZGNvTllUaWw3elJ3V3V1STN1aHNLSTk0eXIwUXhDZXZaU0tYSG10MDVwS3ItVk9hN3pBSDl3Z2dlTm4yU0VJcm1CalFyOFdRSXhianhvS3g3TVFEWVFNYXcxZ2xsbkpCTHY2U3Ywc1VRYlBia1ppNmRsTzN1VkhTX0pnNTRIbVc4MHJmay1iUkIwZkpBUnc4b0FZSzE3SWfSAd4BQVVfeXFMT0JMeUw0MjdCdmxDTnc2ZFdGckxTdHFFZ04wUWJTSXpLYWlLalp0R2pYWS1HdloyYkNsWUxfeXNVSlJlOVU2X0tvUzJxa2l6VTc2SExjR3l4ZXR1Ry16N0hRUDFKMmZIQlo4b3JzQWF3ZkhNMVh2T3VSM0ZlUWx3ZWU2U1JlcWN3aWV1S2RIUEdTVVJRZFJSYW1EakFCRGo4QzBhcnY0c0k1RWRxYWM4NnZ2V055SHlvOElRUkhoOUpubFdLa2EzZi1TZnZ5SHM2WVVhcC1CVl95Tk4wQUN3?oc=5",
-   "date": "Sun, 06 Dec 2026 05:15:31 GMT",
-   "vu_le": "2026-12-06T05:30:36.388298+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 5, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3FWMDROQmdHU3JHaXpGVXlnZ3BMMmpDNmxxTDY1UHhhajladGZPSjVDTWVhOTY3M3dIak1MZng0YWtGTDk2WUk0Q3dkTlBRYlYyT1NEZTFndmFMNXJXazFkMXhWSmRHSUJiN3JCYWQxNlE2bFRfeEZKUERqamEtOWZzdnRTbGM0aUJDdUtEU2lTdG9FZTZBQkVldEM4Q2llZ3dNd1NMSUo5X2lvWU5R?oc=5",
-   "date": "Sun, 06 Dec 2026 03:05:58 GMT",
    "vu_le": "2026-12-06T05:30:36.388298+00:00"
   }
  ],
