@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T16:20:35.919367+00:00",
+ "mis_a_jour": "2026-12-06T16:30:37.655930+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43213.89,
+   "prix": 43353.72,
    "devise": "EUR",
-   "jour_pct": 8.3,
-   "mois_pct": -36.18,
-   "volume": 435.15626858,
-   "volume_relatif": 0.77,
+   "jour_pct": 8.65,
+   "mois_pct": -35.98,
+   "volume": 438.82692655,
+   "volume_relatif": 0.78,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,104 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0pTOUFXQm1iYzFNNVZsLVdpUnRPQ1dYSVJXRThxUE5ROUJaeUhUa3BJbl9HYmNuVlFLdXlaLWpOcTBMSFZuQWg0Z3YwcER3bFpsczJIQnlOVVJnYjdnc19VUHNoTV9VamZtaXpvSTRLd3JVNGRJV3RTNC1FMnl2U3JsTngtMnpyOUJaQ3k5MkY5cV81aGxJSVBURHV5UTQwcVhhYzJjUVZBa2ZEYUJ2T2dUbE1PT2J5TkkxMkdqTVZaQzlpWUJFelROMk5FTjdUa3NWOHRnZDU2QVR5MWlUSU15WTVIelh6TnlEQTZ0bXB5R0VTTmc?oc=5",
+   "date": "Sun, 06 Dec 2026 15:18:17 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Macquarie Stock And Other Lenders Backing AI Data Centers As Chip Curbs Bite - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQamhVYnZxYlNLSlVHNUpweFBhV3hpM1dwaF83MG41MU9CN2lHOUs2dTFfcjVpTmpsMHU2S05XdEtmNmZXMWlWMmhwblZmcHFuQUh0TUs0ZWpweFBJSGVJRVpJS2RoMkx1aVZYODU0OUFGSzJXUzkxem12ZWliWEJyZVF6cGVmcFBuNEJzRnZIUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 16:07:58 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVdCZV9ZcS16by1QQnI3cEI2Q2ZydEdCVXoxN0t4d0h0UXpwNVA1RENOcGdjSTU4OEx1aV9Yc0YxcE1YUW5kU0gtOTdndVhNZVdySFNWZlpzdG9fYVFiSldoWkpsam45b0xiUnBIRDNPdnh6NmRHOU40ajE3RmdzQXFZV1gyQXl2X3dYNy03VWtJaTVxYWNCdmdON1B0UVVxSEhodzZYcm9mN3RJaExBSWtuNzdBRWNTb3dnQWdZbW1RQWZIQ19zMUU2bHRBWnl4TGRkWEFoWkZ2LXRCRFhBZGs0WXhXUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 15:22:30 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Enterprise Products Partners (EPD) Could Be 11% Below Fair Value As Growth Projects Come Into View - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWm1KWWxKTUxuUnYzNG9lRGZvd1R5VHU3LVNPcFR2TWdFZGViUEpybk8tbkdteFJlcFQwY3VfZzUxSXpaSzBXdXRtU1ZRa2NieHh3eGlrVzUxcDdZRW9IWTNDWXg4bFVTV2NFdlJvQjBXalZqenhURXQ5UHJncUM0eDBzcER2b1B1S2ZaNS1mYndGUUZVNzQtSHRvU3JPSUNXb1ZfYWF3?oc=5",
+   "date": "Sun, 06 Dec 2026 03:12:00 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ATRenew (RERE) Stock May Be 39% Undervalued On Dividend Value - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2xJOE1STzhMZThPSlpEcjhBM1JsNkJCVC1ndWpaeFJhWVRsMHRTcWxNeXpJT25PU3hfZUpTWVFPZXYySGxadl8zcTRleUUxbDVpWFpDTU5Nci03MDFCeVBMaVRPbVVuWlczYzdvSm9VbnJUb3JWWGlYbE9fbTRHZHlUUDdZa21SWC1DcmtjallFaFBHWnh2RVZpNWNsUkRtVURnU19pSzh6UlN6SDlFVkwxT192RWdlRFloTNIBwgFBVV95cUxOeVhYODViWDB0U3liTnpVTm5JeTkwRVF6S0JQdDNNOWZBTVFNbkxxdlZfbnFSendIc0pyWU9DX3NBMmlFOXEzc05EUEhNRXpVeW1vTjFOdEVmN3pvWHN1cTBSa1RCZ2xUekRsQUtrU1lLVm9WT2hjaVl0WF85dnJZMmFRYjVLVGdYOG0yNjV5NnRlWTg4UjBEaThkdjZKWUdnekdhS3BrOHFVLUNudTh6b2tfVlljOWRJcWp4VmEwQmlWUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 16:07:40 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Realty Income (O) Stock May Be 47% Undervalued Following Raised 2026 Target - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMUJ3R2hRRThya1ozX25lYzhQeVZkYmdjc01KX0N4NGs3Y1pNV2VoUWFoWGF0QUYtTmR0b0s5aTdJUUE4bHU5TEVPUnhtT3Z2dHBBYnVEMkFyRWN0UnpGSHNkQUJBOHlZOVFfdmVSazFkZ0FicE5WTDd6X0RIcVNxd1NBanpXNnV1YkY3TXVpNm9QMlQ2dEgzSEYtQkt1ckRjbmxoMmRRWGswXzBBcjFsNFN3RlkyVU92MDdKeXN0Q0x2dUxpdllmWnJn0gHPAUFVX3lxTE1fZjBtU3RrSGVXZFZPSUJPSnNEVzhMUG12T0xqcnkzVXQ5X2piREhJQ0xFX1B3eG81SDdvSzB0ZFA0eXhva0Y0NW0yV3UxSnNxZXpnY0Z5Qjh3d1d0LTJLTFNvX0c4dEVIM0lYbXNrRlpQNVNNRG5YSGhBUS1mRENvbmdsX1FPbXNpVlBGazlvUUhpWGpqVFItaE9zVERBTlc1dHJzN3AtVl9CenZVQTJSMXcwaGFtUHFuREFsUXhXM1htQUViOHJ3cHkzc0tTNA?oc=5",
+   "date": "Sun, 06 Dec 2026 14:09:32 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "NIO (NIO) Faces A Valuation Split, Is The Stock Cheap Or Pricey? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEtvcWhRa0JaajBZMjcwYTUzNUhmTS1hV1JBdTlrdzM4SkRqQ1p2RDNMQjFtMS1nX3BSaDcwRllVXzE5eTZzTFZjNVI5MGNXWC1UMWQwanA2WUlWT2t1UUhaa2lmODlhbGs5QmVBbnFXZW9QLXRkMVZEY3lzalRhTlhxMVM0b3hXY1VVYnRfaWdBMnZ3NGtTdWV3UGFoUjVGWDMyb3huX2x4bnNCdEU2MUkzSkV6bDJ4NFIyNEhuQdIBxAFBVV95cUxQWm15U0E0Unh2dXZWSXNfNTcweThweGllYTgzUDVaNDE4YnRkTlZZcFJFVlJoeXJQRVhkclJfdFlvUFlYVE95NmZlNDlpQzY4NDBjdHFxVWtWUTBfQzRYWmhuQUFOLTBGX001M3FaaHNINkRHeG5lWlB1WlVCNmE0MGQ2MmJLUUdOREJjRG51R09KRlZmQi1RU1ZPaThtOVBIY2Rqa2FqQ3E0UTk5WDhFeVU3UFBhakdHbDZ4Q19GcGpURjhi?oc=5",
+   "date": "Sun, 06 Dec 2026 15:11:57 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "FuboTV (FUBO) Stock Could Be Worth More Than Its Sales Suggest - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRUFJYmZSLXFHQzNXWEJ5RWJnWE1RbGExd0xVWnV0M2U5azFCQzVfekxmSlNST1BIUm94X2o4SXlFUGFpdnJ4VW1GLXJRNnRpRFdZSHJtdWZPQWRiN01ZYU96VldNM0VUYmNheXQ1dGlQak1uSC1xLUNXdzVLOEotcGJrT1FZdm1MeUxDZ2pFVTNXSnZwdWQ5alZEOUs2a25GV2NabmhESWNxNG5XdjFmNlJqMkpoZENZaGpFR9IBwgFBVV95cUxOYmZwZFJLVFRPa2dkOFVQLXMzUDk0ZXpJa051MEFUS1ZhMFpoclQzTV80elJMNHZaWThVVEp2dFBLTGZMY2pEYjZPektIc2xxUzd5MFRESlE1OXMyY2VGbFFITUFHT2Rrdm5LNmtLbTd6ekpONUU0U0JQY0ZqX2U4bmlFdEgxS2lSOEFCX0JPMEhFUWZNR096bHZmR2k3MGJSREFhYXBZOUgtSWcwVElLMV94LXNEQ0xIeHhlYmlPdF9LZw?oc=5",
+   "date": "Sun, 06 Dec 2026 16:08:41 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "CleanSpark (CLSK) Stock Dropped, So What Is Behind The Attention Now? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMGgySV95bE1Md3QwUGhGakk3a1hOU3pfQS1hOUFsOFVVa2dHOTc3VXQyT19QYWktTE9RaFpaQkJtdWxNbzdwcnh4N1lDYXE1ekwwNmFtWHFXeVpEQzVESlpJSTBXSmJzYTRiY29uNE9TU2lOOTN6Tm1XMzE3Q1p6VGRUU0FLRzM0b2tnck5TVjZUMUFHRHRtc1psV2x2dHNJWERZM01kaEQ2ZHpralppa05KRDRkckJTcnFqTXk3d1dSdk9nb2N5bA?oc=5",
+   "date": "Sun, 06 Dec 2026 14:10:01 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Kodiak AI (KDK) Stock Could Be Trading At A Discount To Sales - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYkpDODNKNldYNEg5cG0zbVZzNHBra1kwcGZfUEg1OC1KczU2SHFFX3JrX1Nha25LS0NkdnU2NHRtUzBkMGlCRW5NOTFsQUNwTm9MM3pmMHpSaVVTdnBBam1kc0s4MW04cXlTUlU5TTZtT2ltZndESUFGZ1dzdEliVFBWaDBqZmYyWXB2RjRGakVPU3lfMlBZV1RaM2xrWEVjMVB4TC1CZUg2LWpoRkwxeGk2OFRsaTVWM0JCMHc0N05XcFpoOU9MTNIBzgFBVV95cUxObTE3UzBHSTRESFN6bVlUdEstenVleWxGSlBrbU9RTXgyaTdmdFA0Sm9STjd3U21fcHlHbW5mZm1zSnVXMkpPY0RhRXhZMGJyU2lKQ09FMmJJOEVWa2lLWDlSVHNObzVqWjhIVTBEOUtOMXQyQW5OdkEzYlhfTTRreTRxNmNsNkZzVFZlWmtiN3FnTXBid0ZaY09CRmV4VVJ1MXpzM3VEU095dlBUWTA5RXhJbmc3VExvSGZORWdIQURsUEFFbXV0YzFtYm5tQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 14:09:49 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ON Semiconductor (ON) Gains AI And Auto Wins As Undervalued View Stays In Focus - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcW5mc3ZFNjJUb3RHV3lpSEJ4dFFpLXFRYjJrbDh3RXlKUmdHM094QlF3NTBBbmFHMXBlR1QzZF95clBHOEwyOHpwU252TzUzeFN3YllSdllmU0VrYXc1Rmsxd0Z4dG5iWmF3NXkyelY5ZTA4VFQ4bDQ1MnZocDhrbHZiNGp3RHJ1XzU4d1VmMTRyY0NfZU9KWWdhdEljb2VQQnZoOTJaV3lOMXlUUkZjOHFaS1g1bUpPMlhib1lHOEtsVEtXYWdzWkozd3JKSmM5dXFHaGp30gHbAUFVX3lxTE9PczBtSEcxbjlMQUVRRldHNTRoVzBaRVg5a0VjVXI2SDAxbFJyUC04MGwzVlc5dmNJbU9pdHE4alh0aTUxdng3cGQyNXE4V3BDSDZCV0FfS1JOVjY5ZXc1VnJvWEd3Sks3OTRjMUlEM1BqRl9SUGpoSWlkRW5qV3JtS0pfYlNpTXZjRkZiTm9fUHhGajktX2RCWHpMWlVuNHRIbzN1RlZyVXdocFU1dTdZei1Bc3drTzFhWlY0OV9WdGJFaUI1THRORGhZenVIeGYwUHkyZTdpMVdZWQ?oc=5",
+   "date": "Sun, 06 Dec 2026 14:08:43 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 British Low Risk Stocks With Up To 38% Net Profit Margin - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbFZUZlpWcF9yeTJ3Q1h2d29iV2VqV1gzU2N3YWwxQTQxNnp4aWdpSy11WTY0c29RNDAtN1ZPRVAtWE5DQTBtNlVGUGlvTDJDNUFOVlJoTTVzSmRUTlJneVhMXzNPWEZ2N1dZX0V6NHJHU1pwX3ZZdVdac0hSWEQ5V1otOWRZWnB3Y3YzRlN3SjN1WWpn?oc=5",
+   "date": "Sun, 06 Dec 2026 15:09:13 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "T3 Defense Inc. (DFNSW) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5abVhnV09WY3IycjA2aUdiMW1zTGN4VTVieTd5bk02blphd0ZZRVRydzl1dHE1aTBMY3d3a1pzaWFLTHd3dG5neGFPdU9mSUlwS0Zn?oc=5",
+   "date": "Sun, 06 Dec 2026 11:17:24 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 6, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXhyTHZ1STdjZ0xHYjVpZ0dWS2RIeXp6aGI2SDBRMWdQVXAySjgyWm1mQUJ4X1dsTW90RnZEZ204MXJtbDhSZkNERE0ybVNmcXdkWXFLSG5KbTdHdk92YlNIckRrSUtwSk9DOGlUQ1hpVHZ6WWRkc1E5WEVneUJSOGQxUkJqNVMyellXN2xLTnA0VE1pRFliMThPaHhvNHFHdjk0dlROejZSRDVUUVA3a3Jwbmo?oc=5",
+   "date": "Sun, 06 Dec 2026 14:05:44 GMT",
+   "vu_le": "2026-12-06T16:30:37.655930+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall St Week Ahead | Fed rate decision puts stock market’s shaky recovery to the test - Business Day",
@@ -6370,104 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91WlJDcjFWam1QR1AzTExzUEJQWTZGdHhVbFNXNHZna0NQTk1fSTBfdkVBUXpQczJXU09zZnNJejlJcTlXQnZyM2tzekc0WWt2dGpqek43WTVOX0U?oc=5",
    "date": "Sun, 06 Dec 2026 01:24:33 GMT",
    "vu_le": "2026-12-06T03:10:34.641504+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SpaceX and Tesla Merger Talks Heat Up: Which 4 Questions Do Investors Need to Watch? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUG9wdVlYTmxKb29DcDRnaG9nREdWV21ydDdBa3NXaWVGVXVUbUtMY0Mwb1Y5SGNBanJJdnlZV2ZmNGxTZ1pFc2VlY1dRR2VSTlJUVF9Xb3ZIbUNxeEFTZmg4cDE3NXhrRHRkbHdhTy1MS053cWlnZ2Y0YUhhUGRZX0pKTFVGNjB0ckU0eGxETHFZX0pkY0lPaTNCNUR6OGxnd1BYZzVxa3RBbUZab1VsQzNmWUtzY3poXzZheTJLdmE5RFFSVjl0WGdn?oc=5",
-   "date": "Sun, 06 Dec 2026 03:07:11 GMT",
-   "vu_le": "2026-12-06T03:10:34.641504+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Our Pick Of The Best Growth Stocks In December 2026 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2h2VVFUdkFCRS1qM09vZllpSV9CaldfN3A5R0lnMW1UODF0Q0Q2T0NMOWRveVdaWVNiOW9ERldLQXlmd0Q3Wm1IWHcwMWJrMl82U012akh4MVZLeEpCdTJua1pOVnNaeENuUHdMeWIyb2NuTWp4am52TFhLRk1JNE00d0FLbjNPWFR6V1NIX0pUV3JDZm1DVF8ySGJsZw?oc=5",
-   "date": "Sat, 05 Dec 2026 14:12:47 GMT",
-   "vu_le": "2026-12-06T03:10:34.641504+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQmg2XzlhazlMOUF2TDFxaVluUzlrZHhRdzlBSkROZEM0dGk4eWkwLXhHS1U1bWk5bGw4T2Z1OHpDQUZHdVVMTF93SklYSk1PM0tHa0hFNnZUUnV2NmROcVh1Y2NFOERNZjJnWjJBRTVNbWhUb2UxYWExS01oMWdZQjF6dDEyRnpTQTRkQkJEUUtZbzZtTWxUZWtFRVVyVmdKZnV6WWE1cXZVWFIzWjFwZnp0S0RPaDhOUV9NSQ?oc=5",
-   "date": "Sun, 06 Dec 2026 02:39:00 GMT",
-   "vu_le": "2026-12-06T03:10:34.641504+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Corsicana Daily Sun",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNFV3MHBhOEdxdVF6c0phalFKZGp0X2pmSnRER1V3Z3hHSkUtbUFfMXQ0ay12cWpheHBPMGhkNVFYbUhOb2s2eDZvc2NoQ09FYTVkWmRzS3dXcW8zWk9SZVIwYmxGYkktZ1hzUk5MV09FcnY1YzhraVJTc2tEQl9KdTdLdi00dExHeHpiVmNwNl9BUGh2WlRERk9rMG5UN2lINkNIVFQ0MVpuOGJ1V3l2N3NuYnpsTTl6ZWpnU3YxNWQyaVpiRVVSVjJaSk9MWFJNYzhOc0RNU0JtX2NiMjlMN05rYURYSTFYMmdRMEdpZlkyUzhWVW52MFQtLW5POUJCX1pn?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-06T03:00:36.329042+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "MAM Forum : la confiance, un capital qui ne s’achète pas - Forbes Belgique",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaHRvS0dCbktqY3NaWTYtMk1uMEdaTUhqZnoyb2RqVlBKakxjeGpiUkdyMlB4amh2ZFhiLUVRRHZ4RkxxMk9ocVNrVzdPZVI3R2ExdDRGQkpHaXU2NXdFMEstdktuYWZRajNVbU1XYmNDT1h6cXllQ1N5bXh5cTFGbXY5OGh6eFV1b05ZdTVIZlhUdw?oc=5",
-   "date": "Sat, 05 Dec 2026 06:17:26 GMT",
-   "vu_le": "2026-12-06T03:00:36.329042+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "are italian markets too relaxed 2682692016 - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQmE5MXNSVWhrVldtUlBLb3VQVHl1TGRJX1poYXE1U0plZW9keTd0Y3lVaGp4bDJQdlhyc2R2YkcyMy1JckdhY2FSNmNLU2wyQ1lCUmttell1cTVrMzE1RFlyQjBjY1JRS2dMOVFwWldYU2Y2TE00ZUJUM2NZLWpaaWVHdDVtd2dTTTNKU3Rtaw?oc=5",
-   "date": "Sat, 05 Dec 2026 11:09:43 GMT",
-   "vu_le": "2026-12-06T03:00:36.329042+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Proposed Lukoil Asset Deal Could Generate $3.5 Billion for United States - gadget.qoo10.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb09wSTVqWmxuZ0xpTlRtb1NRSU5maVRudEUtN1hqd1hRVUZpLVdSRkxtbWNrVUNYbW9ONENrUEhxLVpieFVEeWoxclVIOGNrS0QxcXZ0MkFueGI2QmhkcnRJcVVyek9BdUVmOTZuYzNXRFhfQ0FDUkR5NWhFY004X0x0MkdZY3RT?oc=5",
-   "date": "Sat, 05 Dec 2026 23:16:35 GMT",
-   "vu_le": "2026-12-06T03:00:36.329042+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazil shares lower at close of trade; Bovespa down 0.08% - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1NEa2h5LTZOalF3Uk40VTU4R2R1Y0EyMEVrbDdVd3Nub3U3dkplUDAtWVNUdTluM2dVMDZTampPT01SOE9JT0RiM1EzLW5NekZhOEZXdWQ1SlFGVjVoQUZST1JPaEdwRmw0Y3BXYTg2LXlhTTBxb0dLcnFCY0o5MG1vYzJzSnRPNXNXRGRrVFZmTFM3M1pKa1p2akp4V09ieWcxZjRSdmwxbHJOalZn?oc=5",
-   "date": "Sat, 05 Dec 2026 04:31:35 GMT",
-   "vu_le": "2026-12-06T03:00:36.329042+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Enrichment Broths Market Forecast to 2035, Driven by Food Safety Testing Demand - IndexBox",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT01WQWI3SzB3MEtYREM5VU4zcTlFOXNKRkEwdHpraVZfRzl0REVSQjB0WHB5My1FREVvLUN2VTdiMjZLdC1CTjRkR0F1TlU2SXJ5YkZ2ZDNWWmJBNU1QbzBQejJmbl9Ca0VweUFwcWN3THRqZGIxU2o1U3BVX3N5bnpRQ3UxNVhhaGl0RWlWVDdHazdpWEw5Z25WVGlCMmhNXzEyOWFaWmtZb3NH?oc=5",
-   "date": "Sat, 05 Dec 2026 05:21:05 GMT",
-   "vu_le": "2026-12-06T03:00:36.329042+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Raghav Productivity Enhancers schedules investor meet with WhiteOak - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGJzTnk3RllLSGNrZ2tPMUlGM1ZoRFBzU2Q3bjhPLXpIYlM1M1Y0d1NYdXBtWFVfdG8xYUxuYUxSbGlNN2sxbFp5ckpsQUc1SU9BVDdmcmhJckxVVHEzVTI3V1gxRmpWcTFIeHN3WGlCWXR3bFo3bG5QX2trb183aWZqUVVNelBaMVVwR21kSThDUFRMVnVYZ0U3TWdSMlllUllmV2t4MUFqX0xPMTQtVWpXWENsTy1OOTlj?oc=5",
-   "date": "Sat, 05 Dec 2026 21:45:00 GMT",
-   "vu_le": "2026-12-06T03:00:36.329042+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Aegis Critical Energy Defence Corp. (QESSF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92ajBRQWZDSlNSYTBFa2RkalRVdHRPcDRrRDJLVGlFQ1dPR2VhNDZZbWFoZXJhVWQ2bG1TV3lIU1JqMnZWX0MtMFBnNTBrZ1N3RFpn?oc=5",
-   "date": "Sat, 05 Dec 2026 06:35:02 GMT",
-   "vu_le": "2026-12-06T03:00:36.329042+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XTzhGSUFMZ1NyVWthWVk2cEZ3RHZQc0VuT3BxQTBWM3B2V2hIQTBBOENtV0loTTBwXy0tczFvQXEwZlRLTlVhS2hmSkdJb3hFX3JlSlJBTU1weTg?oc=5",
-   "date": "Sat, 05 Dec 2026 04:59:51 GMT",
-   "vu_le": "2026-12-06T02:43:54.883353+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Pourquoi les prévisions des banques concernant le prix de l'or pour 2027 diffèrent-elles de plus de 1 000 $ ? - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZE1zbkdXNjlyUDRRQkRYS3FZQXViTnItVWdVdHpmYWpyY1ZjRmpzNklnbG1LMlVLLVQyeEFiQndJS2MzcmJ4aF8yVUtuY2trSG5tSWhjZ3hCN3dscXRqUFJlTHdUcjBZZ0lhNXl3XzFKYXBkSm5Ga281a1JXQ1J4Z0xWRXhfV3NmOGc4eEd5dlFOVG8wWWZreXBRSHc?oc=5",
-   "date": "Sun, 06 Dec 2026 00:50:13 GMT",
-   "vu_le": "2026-12-06T02:43:54.883353+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Tesla (TSLA) Stock Price Forecast 2026: 480K Deliveries Beat by 18% - Why Did the Stock Drop 7%? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMUdETkhNaTA0YlpuQ2pIZkFqWmVzVTM2aTg5M2U5ZDRUdWJma0FfanA5Tm5FbkxLVnRCcUdXQWhQRUFYTUJVTTBoa2FCdUtOZl9FS3hfWFp5TXZRZHRXUlFxOWljeUpUR2s2NENqNXN1SHRGZ1NCejFYZjludEtGV3JYbG11QUZhX1Z2RTJjTDUxNG0yR2FnbFM3WGEyZ1p6QXQtTkZfNWVaWjZldlFCWWd6MUxrRHJxNnVlUVpRQ0R5Zw?oc=5",
-   "date": "Sat, 05 Dec 2026 13:52:07 GMT",
-   "vu_le": "2026-12-06T02:43:54.883353+00:00"
   }
  ],
  "erreurs": []
