@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T16:10:36.515272+00:00",
+ "mis_a_jour": "2026-12-06T16:20:35.919367+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43051.23,
+   "prix": 43213.89,
    "devise": "EUR",
-   "jour_pct": 7.89,
-   "mois_pct": -36.42,
-   "volume": 429.81348614,
-   "volume_relatif": 0.76,
+   "jour_pct": 8.3,
+   "mois_pct": -36.18,
+   "volume": 435.15626858,
+   "volume_relatif": 0.77,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall St Week Ahead | Fed rate decision puts stock market’s shaky recovery to the test - Business Day",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNckVJZTEwNTExZDRDRWJGNGNROTRXLWFQclVqVkVBNEpGcUN0TGRwTEhramlXaUhlVjdJVlM2aWxOZ0ViU1FwbE1wZDFRUWRvQUE4ck9ma2pxdFNhNUYxY1BtT2J5QWczcDN4WGFYRFRSS2dKaEVsc21LQ2pRaEFkY0xIak81ZmJYYUJmSEpYVncwcWlDSGpGaEdqSVlnYmNIZTUzdUVkX3ZQN2tfWkNLNE5aUmZQWjFWVmQ1LVJWRnhXUGNHVmlEaDFCckFlYmd6T2tmMnlB?oc=5",
+   "date": "Sun, 06 Dec 2026 16:12:19 GMT",
+   "vu_le": "2026-12-06T16:20:35.919367+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNOE1DMmt2ZTdwUWRueWtjX0RSQ1RXaWQtektqLXBBZ3VySlJrQTZQLUkyMEMxNUJEQ3d4cU5yOWJlRjdxRU0yYXZnQ0JWSTFMS0dEbzZFZEpvcldsREVJWjdoaUR2dDR2ZXhYdE1BN2hRMjFNald6cUt0VXcyWVRObkRXWkt5eVV1cVBsVTktMFpaTXI4aVQtYXVqM1NHVGpoZ0E0ZVhGTHAwajltY2M3VzQ4WDhhZVNaUnZOTU5MaGFOYThMZFNpaWk5YkxRLUVvTVR6SW1uUkZsQkZZb0xZUWJ5bk90TmRLd0E?oc=5",
+   "date": "Sun, 06 Dec 2026 15:31:22 GMT",
+   "vu_le": "2026-12-06T16:20:35.919367+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’t - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnlSRWsxT29JZlNsMXEySU5Jb3hGWHJuclVCSVR1QkNHZWlIUWpPVWhMUElOR1hneXVXMFFreUcxUkZuVDFHSnR2VXN4dWhES1JHRWVaWlVRVXpVM2Vla2MzTWpSMnhFUi1qZ0hINTZGcUhuRmhPMTJRTV9qd3lHLXVYX1prX2xfbXpocEc5ZHZxV0NZMmgw?oc=5",
+   "date": "Sun, 06 Dec 2026 15:52:13 GMT",
+   "vu_le": "2026-12-06T16:20:35.919367+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Arm Holdings’ New AI Chip Brings a Margin Test for Jim Cramer’s Pick - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZlFLVWx0V1ViWGJURGtHY3ZEb3NWMGdwVmZ5NzdXX3o4NmM3cTdKaklWdXRXV0hZejhyRWEweDQxS1FIUzF4YXB0UnhRUnN6WHJ0eTk5Y0JsX2FzT29ScDBsVnlWbTFhbHRwQXFWSGRPRGtXQ2Q4Y2x4eE1Zc3hubWhPak5CTTNKc1Q4NEVCbzZZUjdpYnc?oc=5",
+   "date": "Sun, 06 Dec 2026 15:56:25 GMT",
+   "vu_le": "2026-12-06T16:20:35.919367+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Sezzle (SEZL) Could Be 20% Undervalued Following Strong Q3 And Raised Guidance - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSUlmT1NOcDFMRGh5RnVPUm9KZEVzeEl4TGw1OFEzemJ1eVNrcVc0VW1vVDJLLTdKeGhncG5rVWhUTWkzYjNaOU9lcV9vdzdINEFJU05YNkhHQU5jUjZfaHc2UDlwbU56UEFwLVkxaXdwYmQ4YXZPWVRMemRvMVEzaWwtM0plUWZUYWZyZ0JWZjhjMzVib2ExQ1JmbWtrWF9DUExjekNtYU0tYWVTTmpsV0tkMjZ6ZFRkQjdPUl9rTHlzLWVpUnZBWkFRZHBGd1JoV1duOQ?oc=5",
+   "date": "Sun, 06 Dec 2026 13:09:16 GMT",
+   "vu_le": "2026-12-06T16:20:35.919367+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Want to invest in US stocks through mutual funds? 9 international fund schemes reopen for fresh investments in India - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcTZYanNJTEFNX0FXX0pCVGhKaU1TM3hJbHdZRlpOSE1QcTItMjVWRzdFQ2swUkRhcS1hN2tjUHBUT25XWm9xQW5TSGJhMFdCOGZSbjh4NWZ3c3dRN0F6VWpJYk9sNDY4VDBfZ0NSRmdoY2VjSXBVVHZEaThKNUh3MVZVTTIxOGYxY01CcHJEVU5fYm4wYkc2MHppV3RjbGtkOGh0dkdxN3RKZ3Q5NDZFUkRSb3kya005Njl4U0hOdjNyWERCMHU5eGFyejFhWFlDQnoyN181UjhlbkN6VTdKZ2MyaE5EdmNUYXROWkxNOS0yek5ITFU1cTdXWlhOVUlVRUNhUTZtLUM5NUFTYk5MRNIBlgJBVV95cUxQYnpIajBCeWhkZERWd2Q4bWVvNHBRVFJZM1RJbEUzc19CQnZUNXh0a2VMN1plNlN6WnNFMXNyZTFYZGpsZzJtdXgtS3pyWmRDcS1uODZoT0xjRTBjWk9Zd0xFeG5Kb3V4emd1TVdWT3pMQ2p2c09sWlRwU2dLRzJsaHVYTmJTZWNBUnU5aTlndXgyVkg2TVZRUmc2ZXNNUkU0LUUxN2ZGanJ6M1NYQ2g4MEJVdW1Ja25td2JpSS0tZ1Brd1Z2bUVSWGxJRkc2Mm5TQzFlVEJRY3ZDTHo2b1VxenFsRHJvUDFERHhVeklEakt3OU5IakIzRUltYmR6TE5YYXQ5SjZGR2ZDM2lkZk1nRThHam9Ddw?oc=5",
+   "date": "Sun, 06 Dec 2026 16:07:36 GMT",
+   "vu_le": "2026-12-06T16:20:35.919367+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "How will US Fed rate hike affect Indian stock market? - Inshorts",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMlpXX1hTWnkxOHQxaTNFLVNUV1JlMWJBcGpiWHREYnZvN3pCM21TVW9aS1d6YTFZQktTTzJjd1Q3STlZRV9lRExyVlQxaE94UVZvaVMzeVVaMFVHVnRSckdiZTNrM3BRc0ZzRmFxWU5SZlhScldPSGk0bDRHdXVfZ0ZPU0VuRGkyZGdVSHVvTjlabkVEYUlsTjZrZ2g?oc=5",
+   "date": "Sun, 06 Dec 2026 16:14:35 GMT",
+   "vu_le": "2026-12-06T16:20:35.919367+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Solutions 30 : six ans après l'affaire, l'impossible tempo long de la régulation financière - Les Echos",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMUdETkhNaTA0YlpuQ2pIZkFqWmVzVTM2aTg5M2U5ZDRUdWJma0FfanA5Tm5FbkxLVnRCcUdXQWhQRUFYTUJVTTBoa2FCdUtOZl9FS3hfWFp5TXZRZHRXUlFxOWljeUpUR2s2NENqNXN1SHRGZ1NCejFYZjludEtGV3JYbG11QUZhX1Z2RTJjTDUxNG0yR2FnbFM3WGEyZ1p6QXQtTkZfNWVaWjZldlFCWWd6MUxrRHJxNnVlUVpRQ0R5Zw?oc=5",
    "date": "Sat, 05 Dec 2026 13:52:07 GMT",
    "vu_le": "2026-12-06T02:43:54.883353+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High. - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa09aZmhqQXpZNWFqRFBjUVhDWk9kX25wVnhNWVctZkdpOTY3YkFxVmZfYkxfUnVJMkQ5aGtDV2F6d2J6cHc5NjZtZG92bmI5Q1VtcEh2d2tpc2FtLWw1VlQzRnJBaElIclBQREVkbGp0VWtJbEJLZ2l6MWhLaGJjWWlDaGF0VzVBdE1KQnlPZ0ozMXpEWUlNMERvVjg5eTlmTmJ4SDZSOHc4T3VQeGZEMFE0ckhPZWVCN25JbQ?oc=5",
-   "date": "Sun, 06 Dec 2026 01:18:45 GMT",
-   "vu_le": "2026-12-06T02:40:35.552714+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Fund Managers Rotate Out of AI Hardware After 40% STAR 50 Slump - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VcllQdzlQTWw3WktSNDI3Ynh3UkVyalYyM3pYVGtuR3FtaEJCc2N6SDUtS1hDSkVENTMxdHNIQmN1WEpxNWpidEdpMUtUWkpJcDlaMEpVM2FQcE9oaU9pMjEtN0wzTld0R0pLaDFsbE12ZHp6V1E?oc=5",
-   "date": "Sun, 06 Dec 2026 02:35:00 GMT",
-   "vu_le": "2026-12-06T02:40:35.552714+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXlhcEFSaEZDNi1MOXJTWXlOMWIyWHV0cUM3Z1NJZ3pQc1VrUnVtN1d3SXk2SGpoVjBtY0JFaFh6aUk4aUdSM21iS3VNcmw4U0dJdFA2QjJNYWJJNC1DTXlpWmlPZXF1ZnZuY1lpR0ZqX2ZKSmU2VmxSZmhHNXhpdVJZeExwNWNlaTBhY2VkRUtTbXNjRGdoU1RHVE0?oc=5",
-   "date": "Sat, 05 Dec 2026 23:40:01 GMT",
-   "vu_le": "2026-12-06T02:40:35.552714+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Pete Hegseth pushes Congress for massive defense budget boost for Pentagon - The Jerusalem Post",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSSUZHQTg5UHJCVEprUFlvOFRoTkxxSnR4NlQ4bUFselVad3dCUHktSzFLcHhrNHpOeThTSFF0XzRlRDJ4V1M5UVNSczk5T0tLeTk3QjhMYnNXazkyV0s4?oc=5",
-   "date": "Sun, 06 Dec 2026 00:33:46 GMT",
-   "vu_le": "2026-12-06T02:40:35.552714+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stocks Slide as AI Concerns Deepen Market Sell-Off - bsinews.id",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wYnRsNmJzbnlNQ2lsaGlJdWFHWDdGWUVPcnN0TENVdHRQa0UtbkJpSFVZX0c3LXJvRTNRYlpXNmtMWVFjdTlCRDlmdkQ2dEg4al8zZg?oc=5",
-   "date": "Sat, 05 Dec 2026 09:28:57 GMT",
-   "vu_le": "2026-12-06T02:30:36.533345+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Aux États-Unis, la Fed face à l'inflation et l'«exubérance» de l'IA - QUB radio",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEtlaktpLUZ5Rlc1dTV5S0N3R2VkdnFJblVyaDBHUWdjQlBvdGd6M0x5S05UTVVoTTdMRC1VMnZ1Q0tvaXhDTDYxcEVOS0xqSy1VMlpOb2RFQU1LWW1oU1RDS2kxZmNuWDVsMXQtWFBtbEh1ZVhVbm9wUGtySzlPRE9qeXNvUF9mOGFJNFVqYlFWZlNVOWRQUnBzVHZkZEVsbFRN?oc=5",
-   "date": "Sun, 06 Dec 2026 02:13:42 GMT",
-   "vu_le": "2026-12-06T02:30:36.533345+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar atteint un plus haut de 2025 alors que les marchés se préparent à des chiffres de l’emploi américain plus faibles et à la trajectoire des taux de la Fed - VT Markets",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWtaRi1wWVFDVmZIVi12dWR3SzQ4N1NsQWNUbGlrdTdSWGdjZGp5NTNZSWhkdGJTWk5qUWE5NjlRZUUtR0EzR3ZSRk9sVU1xRnF6dnpjM1cxbHhLTXJITTJocnRzSnBrckp4TUxyUTR6YWRtQ21QWXhRZlhYaU5fbVM2VHIwYjVieUQyRTZmdDhyMEhybFBkek9iQ1dQbnVWNHFHZThRX19WWFQ5YzFEWklOUE1FX3ZicXczeGVuLVd1OHM?oc=5",
-   "date": "Sun, 06 Dec 2026 00:03:37 GMT",
-   "vu_le": "2026-12-06T02:30:36.533345+00:00"
   }
  ],
  "erreurs": []
