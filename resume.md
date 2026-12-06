@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41153.43 EUR, jour 3.14 %, mois -39.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41020.36 EUR, jour 2.8 %, mois -39.42 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,19 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Clinton Herald
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Action News Jax
+- [Marchés mondiaux] European stock market open: DAX pushes to fresh record highs as Europe defies Wall Street jitters - investingLive
+- [Banques centrales et taux] Les experts prévoient que les prix de l'or continueront d'augmenter après une semaine de forte reprise. - Vietnam.vn
+- [Rachats et fusions] Yearender 2026: How Paramount’s $110.9 billion Warner Bros takeover changed Hollywood - شبكة تواصل الإخبارية
+- [Rachats et fusions] Curaleaf Extends Aurora Cannabis Offer to January 25, 2027 - Cannabis Aficionado
+- [Rachats et fusions] Bullish Picks Solana, Aptos and Ethereum for Issuer Tokenized Shares - CoinMarketCap
+- [Résultats d'entreprises] Is Earnings Beat Altering The Investment Case For Northrop Grumman Stock (NOC)? - Yahoo Finance
+- [Résultats d'entreprises] Marvell Beat Earnings but Fell After Hours - Is MRVL Still a Buy Above $226? - TradingKey
+- [Résultats d'entreprises] Datadog Q2 2026: Revenue Up 36% and Guidance Raised, but the Stock Fell 17% - TradingKey
+- [Petites valeurs en croissance] CSG (ENXTAM:CSG) Stock May Be Undervalued On Its Earnings Story - Simply Wall St
+- [Petites valeurs en croissance] Axsome Therapeutics (AXSM) Rides Prescription Growth, Is It Still 43% Below Fair Value? - Simply Wall St
+- [Crypto] Where the $9B in Crypto Liquidations Goes - shattered.io
 - [Marchés mondiaux] S&P 500 Ends Week Lower After Friday’s 1.44% Drop - BusinessToday Malaysia
 - [Rachats et fusions] Yearender 2026: How Paramount’s $110.9 billion Warner Bros takeover changed Hollywood - WION
 - [Crypto] Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC
@@ -448,18 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Fear and Greed Index au plus bas : Bitcoin au fond ? - CryptoTicker.io
 - [Rachats et fusions] Greenhouse gas program update, “out of date” DOE advice: CT politics news - The Bristol Edition
 - [Crypto] Over $9 billion liquidated from crypto market this week as longs take the brunt - Crypto Briefing
-- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Killeen Daily Herald
-- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - CTV News
-- [Anthropic (FR)] Le gestionnaire belge FinFactor franchit un nouveau cap avec son premier fonds d'investissement - Forbes Belgique
-- [Marchés mondiaux] Bitcoin tumbles below $42,000 for first time in nearly three years - Business Standard
-- [Marchés mondiaux] OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com
-- [Marchés mondiaux] MRVL Stock Quote Price and Forecast - CNN
-- [Intelligence artificielle] After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling? - Council on Foreign Relations
-- [Intelligence artificielle] AI stocks fall, wiping out Wall Street gains - The Arkansas Democrat-Gazette
-- [Rachats et fusions] Eggs in one basket: PSP's AAA Egg deal faces a 90-business-day review - PPC Land
-- [Défense, énergie, matières premières] Rheinmetall AG (RHMB.HM) stock price, news, quote and history - Yahoo Finance Australia
-- [Crypto] XRP price at Dec 5, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 5, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] L'Europe démarre son rallye de Noël avant Wall Street - Zonebourse
-
-Sources indisponibles ce passage : 14 (exemple : actu Anthropic: HTTP Error 503: Service Unavailable)
