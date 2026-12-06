@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T14:10:37.133585+00:00",
+ "mis_a_jour": "2026-12-06T14:20:35.078619+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42617.13,
+   "prix": 42593.04,
    "devise": "EUR",
-   "jour_pct": 6.81,
-   "mois_pct": -37.07,
-   "volume": 364.58373948,
-   "volume_relatif": 0.65,
+   "jour_pct": 6.75,
+   "mois_pct": -37.1,
+   "volume": 369.86657866,
+   "volume_relatif": 0.66,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "La semaine à venir à Wall Street-Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWHZ2b2RzYnNhUkZ2QkhaOUFrQTVtTEVTbzlodGtzZzFXd0lrZVNrejFyRG4yUng2Vm5kX3ZpcWZZWVdoU0NDOFJWX1lwOWFzZmxSNDFKek1rYWJrbDJRU3BsX2FfQ29UVFVRRDhQTGhLdWpLOE1nOW54bDhXTnRSMnhuX1hnNWh1ZmdlMXZ5dklhZkpvMzVraXdLaEROV1p6dlFQR1BmLU9SNzBkdnp4a25xVE9GQlMyRzFlRF8xOWlTNkxnY3dKbi02RHowUVVLYzNLbWo2SWlIZFZDVWpmTngtank0ZF9jRXlLb3lKWGFsYTRTVlQ5aUwtUFY1VEVLM2luZkptT21GZEszOGhkbFNtX1RlS2F4eEhqbjFFTkhUaXpUNk02T0gzbF9IUV9BVm5uSi14NUk0T2dTTHFwN0lBaXg1ZW9Dc1d4aFdnX1BMQnQ2bEs2cWhLQdIB4AJBVV95cUxONGpkSklSUzFaMjdCOXdIR2o2bVBlRld3Q29COEtTX2JnSlBDQkZmLUJhUWVqM19PU2JHdU9DWWt5aWdtcWs1NkNuUEVTclNvRmxFSGk5VVlkZFA4SUpVMXNmdHA2T283Zk4tYTJhRFVBeFNnQmhHWGU4QmtQUjd4ZGJSS2pZQjU1d0NrMGRROG1vMk5YcVZNUjk1bGlxYnQtak9KVkdZeW84MmVYN2p2UWRpS1ZRYTIxdF9hNm9WTHZMNGtkcC1xQW9GSnFZVWZTaXpBQlU1VmhnRE5PSDZIVDNZZ0FpT3EzY0xaZENadUh4dDJJa1gzOVVIWUtEZGNuYVN5cWhOR0lKcjdXNGxEN3Q2WW5tWFBLdm15X3QzLU12MWg4alNXUXRUcW5nTUhtWFoySjctNU43OUhwZ1JTdndNaDVPUElXaXFWaGlMbTlrcGFQYURod1FtcVlKV3F6?oc=5",
+   "date": "Sun, 06 Dec 2026 14:01:01 GMT",
+   "vu_le": "2026-12-06T14:20:35.078619+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shenzhen-Hong Kong Stock Connect marks 10 years, highlighting China's capital market opening-up - Global Times",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ia1A1SWZyRVdyVEMwOXFEYm9vSjVWTl9fbGNGLVV5dHNOYW5QYkdBcEpKbE10YTBtVjNXeThsSDJWVDhlT2dObGIzX0dZNjhDZFBlT0NYcHlkdVdTeEw0S3pB?oc=5",
+   "date": "Sun, 06 Dec 2026 13:56:00 GMT",
+   "vu_le": "2026-12-06T14:20:35.078619+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Did Earnings Beat Just Shift Veeva Systems Stock Investment Narrative? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVEFFRFVURjljaG42REZER2VsTWJXRC0xRnFSdWJUcU9aNTIzdG9wZnlDT2RJZzV1ekpMOUdsekw4azk1cXdXRERPVDFJTnh6a0lYX3pQdl83V3BSV3gtWlM1Nm03ZnI4Y3FRYy1kV3JxX1RITGNSLXlBQUFaSnpZc2EyNVhyYVp1em5rMGpHa0FPc2dIM3dnWnNiRmh4cVVaSkNGWEJmYUJxQXd1dUUzQnRITWhIT05hNlg3TTJaRThnTEU4RVlDWkFLSdIB0AFBVV95cUxOZy1RdW5FVXBfd3VxRm1QVWt2aW5Bdk5Dd08yeTVDaUhEU1VYNy0wN1dxaVRHYTBMQTZ1V28tZmJOcHpKdlBiQjV3eVVzWThOcHdEcDJ2VndVczZqZHR0OWVYZlIwOS11SjZQYzRCSUFrbXZwSDhodEJsT3BtODBNczdOd2otM0N2QkpXa3ZDUWFwdGpmTzRQdExvcXA4Nm11bXZ0ZTkxNGdpV01lbnBCa1Q1ZFdjelg1WGw4d21MUllwbFI0UHZySGdoZENRUzEy?oc=5",
+   "date": "Sun, 06 Dec 2026 14:09:06 GMT",
+   "vu_le": "2026-12-06T14:20:35.078619+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Total crypto market adds $100 billion in 24 hours as Bitcoin reclaims $45,000 - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpS3dUT1lubXRTdWhYMXp1ZXlWQnB1RkVhOE5pZEJpUnRraWdKMU1nWEVBa1VhcUE1V2I0b0JObnV1WnpxVE9qbXlBQi1hMi1CSnRPeWJMQm1BcHlpR1duT2V5Z0JibUZPYTZKb2cwN2NHdE9JSXc?oc=5",
+   "date": "Sun, 06 Dec 2026 13:41:17 GMT",
+   "vu_le": "2026-12-06T14:20:35.078619+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 6, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYnFqTENxX2M2bnFxYkdDRzZGaEhEU25wenVWQWlaUUlaQUZJNjFYT3dndWtTT2NfdS14SW1JeWM1Z2NfOTlZRzZ6dXpQVmNheWN1SHRXS0EyOU1YQ2dnTUl5RnJXYlZvSng1TC1tNnJic3RnUWxReUxBbG5EcmR0WmxNTTRLbTVqZnZXb3FmNVhPbEprbFFnaGlVb2pUbEF6VVZLQ2dmVGtsQ0tWb3JmWDNaNA?oc=5",
+   "date": "Sun, 06 Dec 2026 12:07:27 GMT",
+   "vu_le": "2026-12-06T14:20:35.078619+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWjU4NllwWldvODZPbkRURTAwa09vM1ZuVXMzYW9NNFBSQ1RkbFB0Y0hESndIWDUtSWJoUUZKN2Z2dTE2MUdJbXhZcVV0ZkJLblk0blNuRm8wZE1xT0FKUkxmWTVwdC0yb1NSc2ZrUjFXMUxzTmk4THl2TFQyMXF4UXVGT3o1U2N5NGk1aVJtWW04cEdQclVhUHlPQ3h1RDAtd090RTFpYVhoX2ZGZzRVd2Y5azlxS3ZSemhUNlBJU0NoTHpHZVFSOVVRWjBzSEh3QjZGXzJiTFFTcWQ5UVF1Rndn?oc=5",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0FfbHhhdDFFSTk2TzctOTVqRnBLekhxcF9SLThVOUJTalJhTFdCcG5GeWVQWWdXc2ItWlM3dW1YSGJ4NV9hRGwtdWZJRkR4cUVydHliczdXcTBfczZmd3FzUWpKeFN2X0MtS2JaSWQwcGhRSTVKSXU2X2ViVzVtS0luZkpRMlVlYXBuWllSQzc3SG80bHI3dVNpZGRVVUVfTUtHLTlXbHUxYzRrR0NBV1RtYw?oc=5",
    "date": "Sat, 05 Dec 2026 20:10:17 GMT",
    "vu_le": "2026-12-06T00:30:36.071280+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Explained: How does the 7-5-3-1 rule work in mutual fund SIPs? Key things investors should know - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMFRrRlQ0SkN6VDFJbGJBXzdOU0R0aUU4Tm4xR3htdlp3YU16b3lCRDlJQjJDa09YSVI0UGtkNDhKNTZJSUl1WU1TYWJ0cVI1MDdnTTJUaXZjcHVoWXdsbUtWRjEwVUp1ZGhGZEJFTXY0UWEzV3FjWUppOTViZjRydXBHN25sNFdFTllYWk1LMy1iU3BVTWk1ZUNyLXVKS2thVnUxN1FCTldPSnp2VWRHaDFYYl91LXc2Z0pqaHhmNlk2RHloLVBFRDZSR19MbDVXQ1pGcGxfRVU3LXFSN3ZFRGYtS3pPeEE0dERTMGhLdmvSAfYBQVVfeXFMTlRfOHIwTjFaYW9tbU1xV3NibnB6U0lTX0ZYSC1KRF9WVDFwX2JCLTZfTUplTURtVTlwekpTbERjUE51SEc3RVBKN0NobkpwZlFIYWFlMEpQTTFPVk1XZ3FSaUxuMTJxdWI4R0xsTDloUTViTHdCZWJJZHl1eHNKTTl5TlIxWWF0SUE1SXUxdXYyVm1DdnVPN3hHUTlSTDN1c0Vod2NrdXBnQW01QUVfTU9HMkhiS2NnRDJHVmgwbGRWZDJZVksxWXA2LXRJS2JQRXZWSW5WcEdzYXBBa1JoZ3pSTnNyUlllRkEwaUhkSVZwUXQzNzJB?oc=5",
-   "date": "Sat, 05 Dec 2026 09:30:41 GMT",
-   "vu_le": "2026-12-06T00:20:36.652930+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - StoneX",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLTg4MzE2c21DajVpNU5lRXFMQjhhZGhENF9FVTNIYkZrOGZSaEM5ZTgzRllqS2diZXdNNUplVm9ZaERSQlBwTjljOUFTLWRRZkIzbHo3cmxWSUprNHp0cW5TN1lMYy1Ob043ME96aDRGMkNmMkR3VjJMTHdYU08zX2x1MFdjZW5WMkwzTTFBazhXWHlyYW1zaUxxZDNNYzVmTWNzQTd2Um1YS1Z3V1E?oc=5",
-   "date": "Sat, 05 Dec 2026 18:30:42 GMT",
-   "vu_le": "2026-12-06T00:20:36.652930+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Plunges to $40,810 as Quantum Fears Expose Decentralization Weakness - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbTlRVS1BN2hJYnN6SGN0TjlwOUhHdmNzNHJnRVd3UkwxR0YxNHJzdUlGcUNXM3VrLVBWeFZEaThtbFNSSHpCZndXbGF6LXk0ek5yQk4wR2FjcVdqbjE4cEFiWTk1VTJreG9CVTN1a3BPZ2hQeHA5NTZGdDlSam0tZFVhalJLWkNjd0gzeWRn?oc=5",
-   "date": "Sun, 06 Dec 2026 00:00:00 GMT",
-   "vu_le": "2026-12-06T00:20:36.652930+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally. - Barchart.com",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZGJXR28zdGtNLVZKM1MxNDd0bTk0ck05Q01jTVhhMzRNdi1xVjFhNUZYaW9OUUdsSUJJV2JOSU5KRkFqRjllUEtmMDJDdm4xc3FrNElScU1CODQtQy1DRGxBOVYzUHVYblBQVGdwVGlDbTRNNHhpMThwUFhZV01OV3FkcEstUmZoZ2NVeWNyWDM4RDhINTlpMmxMZlFDcTlURF9RTGNXeXlFNGh1NXlBa05lXzJRV19PZUJzWkZ6NUFmU2pNT2ZNbXJpal95bFJIc1ZB?oc=5",
-   "date": "Sat, 05 Dec 2026 17:00:02 GMT",
-   "vu_le": "2026-12-06T00:10:34.764986+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "OpenAI revenue report and the Dec. 4 chip-stock selloff - NeoTeo",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenEwOFloY256Q29HdjN1eHFZbk54ODdwMU80N2NUMlltUmpoTUlvRHN5Q3pnOUs5aFZtXy0xTWhNZDd1Nko5N2hlcU5vV2ZQX1R6T2V0UkRPd3NiN05XRDI3Q29EeHJ5T05CclZHdnd6bXVDN1NlU2phbWlYYnJLdFJ3OG85ZVE?oc=5",
-   "date": "Sat, 05 Dec 2026 00:28:31 GMT",
-   "vu_le": "2026-12-06T00:10:34.764986+00:00"
   }
  ],
  "erreurs": []
