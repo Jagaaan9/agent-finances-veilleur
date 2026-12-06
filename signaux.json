@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T10:57:35.186916+00:00",
+ "mis_a_jour": "2026-12-06T11:00:37.002575+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41696.35,
+   "prix": 41662.06,
    "devise": "EUR",
-   "jour_pct": 4.5,
-   "mois_pct": -38.43,
-   "volume": 125.91582841,
-   "volume_relatif": 0.22,
+   "jour_pct": 4.41,
+   "mois_pct": -38.48,
+   "volume": 128.45584802,
+   "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,13 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "L’investisseur futé: n’essayez pas trop d’imiter Warren Buffett - Le Journal de Montréal",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeU83eTFQNlc3LTl0RXVJcmFyLXlRa1BIZ3psSGFvYzZZRUZVZ0VjMW1Fc242VXVQOHRBWGRBaW92cTBCXy1lUkxhcTZHYjlFUUVuQXFxeG83TmlJYXJ0dlc4TnlBREJPeTdpMVUydkhuT0NZbVUwcHR0enFweHRHOTZRNWR5ZkZ3VFMwLUlsOTZSVko4Y0wyUzZzSnM2eWprNS1HVDh3?oc=5",
+   "date": "Sun, 06 Dec 2026 05:00:00 GMT",
+   "vu_le": "2026-12-06T11:00:37.002575+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic IPO: Valuation History, Share Price & Date - www.equiti.com",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkRYYTdvM3IwLVlTRC1FUm1zTnZ1cDJCRTRiZkl0NW83bDVzSEt0bmJaNkUyWDFUOWtnS3JoWVE5ZVZFdmJhSW5rSnZod1NTS1VldHJYZU5xTHFRTjdMQm1pMmtwR2FDRXBhYVE4aE1BU0RZeXlNMEMyWXluVTZEY0dRRUV4bGZ5WldQUXU0amlXQjFHQnFv?oc=5",
@@ -6461,14 +6468,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
    "date": "Sat, 05 Dec 2026 13:48:59 GMT",
    "vu_le": "2026-12-05T21:30:35.073749+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Tesco Share Price Climbs 1.77% to 551p in Heavy Trading - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0Mxd05JSmVOOG4tQ0czMDJTT1pNTHJwdVJDdUVyVy1wemJrbjN5RnFVWjR1QlRLZExRcDlyMXpacmRxMDhmSTZzenNpQWFBSExBc2FyQWNDOFotQ3pacGNLZkdCQ1FqVDVkYUMtVG5XaWtyQUFNR1Z4ZWJOWFVQZ054V21ZUEwzQ1RBcU9HZC1aUGhQTEh4N0h3R0s1OWhQcVBiTDAzZlBDbXdwM3NNXzQtc1E?oc=5",
-   "date": "Sat, 05 Dec 2026 01:01:06 GMT",
-   "vu_le": "2026-12-05T21:30:35.073749+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
+ ]
 }
