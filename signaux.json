@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T04:00:35.645751+00:00",
+ "mis_a_jour": "2026-12-06T04:10:36.213324+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40889.56,
+   "prix": 40907.57,
    "devise": "EUR",
-   "jour_pct": 2.48,
-   "mois_pct": -39.62,
-   "volume": 32.54248349,
+   "jour_pct": 2.52,
+   "mois_pct": -39.59,
+   "volume": 32.93296081,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "A rally or dead-cat bounce? 5 triggers that will decide D-Street mood this week - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMVJESkxCVVZTWUhHWUNWQ214RFlBa25rQzY4UFdsMXFJUnlrS2tIRVZ0eEhHWThyOWZJV3ZMTEZmeWd3NG9wT1h5eFFkVFpuLXYySFF4QUlIdVprV1RPVHViVXE4M1A2WVNOMDY0bUhPSEpUMG9SdHdpYnM4NV9KaWRlcGRmeGdhdmVwYTJSaS1EMi11YjlCUFNMTlpTamJWaE9TMEI5NktiNlE1SWcwV090R25QWmV1cHBuVlp1YWp5WmZ5LVBYNzdqWmpCWTg1NzNERmFZcTA1em5BRjEwYWxOUWtLZ0nSAewBQVVfeXFMTUFwUTQxN2piWHh6b28tY0pVYXJsZ2JWUnRVRWU2cnV6UHdTRzZFZ0RpZ2lhRzdMUzlpM2oxbmkyZkNWdWNHeXZVQ1c2NFNvdlkzMmRDcGloNjltT3R2LWVidkprQ2dMZ05DMUpTLWtXaFIwTlQ5QUdkSlpuNkxyeVpQODJtRHg1TlhEMGFaaXpkRlluUGRlQTRkTVJTa0VGNTR0dDVWVUhXQkZJUzZBcVRfTlNGM1pOMXpqZTh6SXZHaF9wR2NfU0Y3cnRJcE40UFJQbXZLaUhZTUtOOWxrX21EZXNaVmJreEUzczM?oc=5",
+   "date": "Sun, 06 Dec 2026 04:05:36 GMT",
+   "vu_le": "2026-12-06T04:10:36.213324+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "IONQ Stock Drops 10.54% After Quantum-Security Rally - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2ZyZ3ctc3ZlSW5iWFhSY0VzUmtjVGRNeThWTGhWTGFjNWtMUi1EUnZIcnNiUldhb2pLVkdKWnpEeF83QU0zaDNWODloSFNqQWl2M3A5RFI4SmhNdDlmNVl5d0QzT0RiNTFmZkh3UWdUQmpkVnc1WHpua0ZvNnFyTUZSRjI0dm9GQ1pLVHVvUnJPN2w1RkhvSXdNVERGVWtp?oc=5",
+   "date": "Sat, 05 Dec 2026 04:11:00 GMT",
+   "vu_le": "2026-12-06T04:10:36.213324+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com Australia",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQTd4NkFoQTd0N01NUjF6R0pqSldYd0JkMGhGT2xNS0ZibUlMTTR6X0VvZmxON01GblZtTWxqZy1CNExFMmYyVnBmMFc1NkViWm9Kb1dYcHFwdWFxcm5lODhjZzZuRjlreTduUTdGMXYxX3ZlaWEycWt4MU1VOEk0UXdZZ1FSa1VEWVNLWG9DQ3ZLa0k0bHlaZ1MzQldJZkhUMDVEVA?oc=5",
+   "date": "Sat, 05 Dec 2026 15:20:51 GMT",
+   "vu_le": "2026-12-06T04:10:36.213324+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 6, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzBlNE9nYTB6YkpldzFuOUJBOVJXMzN4eGxfeUZYTEJFeGNYRThFQlNsR1NLUGVyXzNkTmdQYXFuUFNMaTI4Y2ZLNncydjZVSUdkeDNjRkxIRjJSdnZ4dG5xcDh3bGlFX2tjaTZUTWdqRno3a05pWFdkR2w3MGluSHVGWl9QUlJlT3BENHF5VjRLV3Q3MWN6UmV0S3NVN1dva2Y3bkkta093V0tOenc?oc=5",
+   "date": "Sun, 06 Dec 2026 04:08:05 GMT",
+   "vu_le": "2026-12-06T04:10:36.213324+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Metaplanet May Sell 15% of Bitcoin Holdings - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3U2THNKWkhHUTFYWGdDSFlOMXNFM1ItejM0V2NVMm9mbHI2ZnAyNWdDaUZ1cnRCLWs1S19vajA1dE9xTnZPcm01ZVFZaU0ybFpZNTRRa29ZQjNkVnlVRXZhVDJra3IxQ1RDT1F3WVMydUtydTZBUDVaT0xoNldoMnlQSnh4ZXdaM0ljTkVDNzE?oc=5",
+   "date": "Sun, 06 Dec 2026 04:01:00 GMT",
+   "vu_le": "2026-12-06T04:10:36.213324+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "Wall Street Week Ahead: A Final Rate Reckoning? - The Dark Side Of The Boom",
    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMExYdVVUNFpNdEhyVU13S2NXVkNJU3h3aFlWTFNaMVBuNVlORnBVNkswTXRuYTBPZjlwRXBEU1U0Yk5ZSEtQTVBfVFE2MmZnaVkyTlJyaFJUcFcySmc3S2xDUnktWE1fSFhkRnJnT2RHTnNRRHR0cGw1M0Z1NDdKS0pfdkgydw?oc=5",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXBqSzdGRjduR1BwUHN5bFJFMC0ybENudFFWT2Nfakh6MDVYV1cyblhOeklQMk90bEN4ek5iNVM3X21YTWR6dzFpcWtuYjhVNWJBb0xfOC16Z1pLcWhYQnFtREN0Rmt3WExRUGgwLS1fVGpON0hQQTBFck9HRlkzSDNzc3B3dkV1ZGNqWk1ENFhSLWFFWGgtUjZqSE5CMDNCcHRQUTRTQVdtU3NuaTZhOdIBsAFBVV95cUxQTXBqSzdGRjduR1BwUHN5bFJFMC0ybENudFFWT2Nfakh6MDVYV1cyblhOeklQMk90bEN4ek5iNVM3X21YTWR6dzFpcWtuYjhVNWJBb0xfOC16Z1pLcWhYQnFtREN0Rmt3WExRUGgwLS1fVGpON0hQQTBFck9HRlkzSDNzc3B3dkV1ZGNqWk1ENFhSLWFFWGgtUjZqSE5CMDNCcHRQUTRTQVdtU3NuaTZhOQ?oc=5",
    "date": "Sat, 05 Dec 2026 09:17:20 GMT",
    "vu_le": "2026-12-05T17:00:35.689716+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "CLSA Picks BEL, L&T And HAL As Top Defence Stocks - BW Businessworld",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYUpydTR5X251RUJiV19zOWI2eF9LNGY5S29nRlVzMHU0N2ZVWHNnWUNFSjRzT2pfZFdWN0R4c3B1dFRaR2RraFlGWDlHdVdBRG1IeUdhUmM2d2NtbnYtUktzTVhpZW9WTHRIWXZmN1ZLZ21xZFg4dXJuSTYxdWxKYjZZOHBrRUVhWHBMMk5IX1AybjRsOHNr?oc=5",
-   "date": "Fri, 04 Dec 2026 20:03:29 GMT",
-   "vu_le": "2026-12-05T17:00:35.689716+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine en légère baisse - France 24",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNEZ6VHdRS2FHUW1PaDU4LXY4RXlUaktTY3c5M2pzeTNaYjlYRnNMRWpLYm1tZ3UxdERUamtMQUIzbUxPWTd6RnFRUjhPNC1iTlFRUzlTX3J0WDBwQVNlTnlSMHNNdUtBbGhzMk5hdG9hZGh0X2EtQ2lHNnp6Y005QUgtVWphUDNDVUI3UHJJOUxMakFQUjI2ME5wZUx1dGtsR29yLXlETnRodw?oc=5",
-   "date": "Fri, 04 Dec 2026 17:47:29 GMT",
-   "vu_le": "2026-12-05T16:50:36.633313+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Climat et environnement : 59% des groupes du CAC 40 intègrent la Liste A 2026 du CDP - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPUEdLMkdWOVBwZGVxY0hGVW00RV9HZEgtMnM0UTZoenlmOHZ3R2JudVctVjNqdHFRV3NjWXMzZ1U0MktDR01VT0h1Y09Xa0cteEt0a1QzcHZuZ1lIc3ZLaTRsWWZnVUJGaGRMNWdCS1l3NVZISTl6c1NZXzlwMG5SNDNJX2thZFEyU21KRkhnM1dPc1FJbkJiNlQxbUFKV0t2RUMzRjE1TjIwcC02MzRhakpuYktLMU5jYUtfdVdHN3V5WjNENlpfV1Y3OFhXQjhDcGhueEZ0SF9RNldEMmJYWUtvb0swUHNKYlI4QzVMTzg1VFBLRUR2ZlROMDZJd0QzbDlab3NFNGEzbVJfWjFPdEREc2R2eUhyN1BjZ19HYTF3ZUdReV8ydnVHTS0wdTVfWFBJ?oc=5",
-   "date": "Fri, 04 Dec 2026 22:05:00 GMT",
-   "vu_le": "2026-12-05T16:50:36.633313+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Bourse de Paris termine en légère baisse - tv5monde",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTnNUajAxM0V0SkZJZk5QRW1HYVhOazJVc2I1ckQ1OEs3MmZGOWRjdHdZZ0RxNC1vM1V2T2RWb21HSE9QR1htTVNzeHcyZXNmSjdXR3FCYzA3MF95Tmx6VFhTeGlUY3JwTEZzMDJLMWJ2WDlIS0tDNTlvQjQ1bjQ4c3N1X0RTVlhndXpSMWNhenZ5M2NTV1FGZGxoeHlwQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 16:56:00 GMT",
-   "vu_le": "2026-12-05T16:50:36.633313+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic : peut-on les acheter dans un PEA ou faut-il un compte-titres ? - Meilleurtaux Placement",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUEFtWGJ1TWFiVTk5c1dQdGlIcUxNWTBwb011LWR2Qkhza0ZGSzZFSUhWLXozSW1pSzRxbWg1ZE1xUmh2c0MtVmlvOVZaUHd1VXBTbHpsYXlfdnJkcTJPX3ZHTWtYRGFnQkoteGZmN3Etb2VnWWNEU0hqZUYxQWVycUN4STNjTDQ3Q2dIekJPbFVmN2ZJbHFxWF9tbTA4dE1Tc3FPY3FHbUpWVG5iV1A4NEI4LUtDVHJHeUE2LXRHWl9JOERiTUNj?oc=5",
-   "date": "Sat, 05 Dec 2026 05:38:21 GMT",
-   "vu_le": "2026-12-05T16:40:36.159748+00:00"
   }
  ],
  "erreurs": []
