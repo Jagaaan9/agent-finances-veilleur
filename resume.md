@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 126 USD, jour 4.1 %, mois 13.0 %
@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40665.14 EUR, jour 1.91 %, mois -39.95 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40728.74 EUR, jour 2.07 %, mois -39.85 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] iShares Healthcare Innov ETF USD Acc - Boursorama
+- [Chine et Asie] Swipe right on androids? China proposes rulebook on robot romance - WPBF
+- [Chine et Asie] Foreign Executives’ Concerns Grow over China as US Warns of Risks - The Japan News
+- [Intelligence artificielle] SK hynix upgrades Japan operations to advance custom AI memory - The Korea Herald
 - [Chine et Asie] Actress Samantha Ko finds comfort in Nanjing dumplings from her grandmother's kitchen - China Labour Bulletin
 - [Anthropic (FR)] Revenu actualisé : OpenAI en fait son indicateur avant l’IPO - business-times.fr
 - [Marchés mondiaux] Markets Rally, But CSB Bank Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo
@@ -457,7 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] HOOD Stock Falls 5.66% to $69.06, Near Its Annual Low - JournalArta
 - [Banques centrales et taux] Le prix de l'or mondial se redresse mais la Fed et l'inflation mettent à l'épreuve la dynamique de croissance - Laodong.vn
 - [Chine et Asie] Analysts dispute claim that Anthropic ‘does not like hiring Chinese people’ - The Star
-- [Chine et Asie] GAC Showcases Flagship Models at 1000 Miglia Experience China 2026, Honoring a Century of Automotive Heritage with Chinese Intelligent Manufacturing - Yahoo Finance
-- [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Globe and Mail
-- [Résultats d'entreprises] Solaris Energy Infrastructure (SEI) Lifted Guidance And Beat Earnings, Is It Still 31% Below Fair Value? - Simply Wall St
-- [Petites valeurs en croissance] WaFd (WAFD) Stock May Be 23% Undervalued Following Merger Approval - Simply Wall St

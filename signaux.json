@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T05:50:34.822908+00:00",
+ "mis_a_jour": "2026-12-06T06:00:36.333537+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40665.14,
+   "prix": 40728.74,
    "devise": "EUR",
-   "jour_pct": 1.91,
-   "mois_pct": -39.95,
-   "volume": 38.11136869,
+   "jour_pct": 2.07,
+   "mois_pct": -39.85,
+   "volume": 39.13990462,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "iShares Healthcare Innov ETF USD Acc - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0bXpYZ01jbkhFRDVrelFMcUluZzhuYVlNOGhDZ29PakhFZGdSQ2NUQWJTTU1PMTlobXJKUDlTekFRd0twVm5rNG5MOVNUbXk3WTEtcFZRWHNkWENWbklSUFgyNTJaUDdC?oc=5",
+   "date": "Sun, 06 Dec 2026 05:06:42 GMT",
+   "vu_le": "2026-12-06T06:00:36.333537+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Swipe right on androids? China proposes rulebook on robot romance - WPBF",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSW0yYTAxWnJoSmNDNm15eVh0QXBjX3F1MTdjLTI1d05yMWNWWGdMZmZMTnVXaF85TnoxcjVvX2hrVDVTSC1DZWU0M1VpUGo5aEcxeGF1M2RHbWpkTzBuMG1sVF9jcUhya0ZLa2EybkYzellZbHpUYk1RU2Flc29mcGpjMFFjbFZCMlRvSzFfT2MwU3ljbUxneUExSU45QUZta0lpM3RVU0pranB0MUhPcEZB?oc=5",
+   "date": "Sun, 06 Dec 2026 00:24:00 GMT",
+   "vu_le": "2026-12-06T06:00:36.333537+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Foreign Executives’ Concerns Grow over China as US Warns of Risks - The Japan News",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01ZlZoNmZibGJ5anJicm5kZ3RYdWtjb3VBb1hRUzBaX0cyXzVhY0oxTy1sMmpYX2EtRTFrRTN4MU1LeWo1OUNsTGRpaTMyV2syMlNtRWswWHdaalZJcUltdTZ6a1NfLXd1ZDlkeHNrMy0wOW8?oc=5",
+   "date": "Sun, 06 Dec 2026 02:33:00 GMT",
+   "vu_le": "2026-12-06T06:00:36.333537+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SK hynix upgrades Japan operations to advance custom AI memory - The Korea Herald",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LV2c3dTd5amR5WER4c3RrdEk3NWhmWENhcTh4YlJ1XzZGOHBKeHZaek5EYU02TnlRZTJIaFRkSVJnVzAzT2loN01aMktkazFwckF5QlBxNA?oc=5",
+   "date": "Sun, 06 Dec 2026 05:34:57 GMT",
+   "vu_le": "2026-12-06T06:00:36.333537+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Actress Samantha Ko finds comfort in Nanjing dumplings from her grandmother's kitchen - China Labour Bulletin",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2ExTkJMd3o0b1BzeUs4YzN1N1dTYnh6NkZ1SnNaY25Ed1k4UElDUDlEX0JycUhBSlVpbFRac0dWSWU4aHYwU1BZMC1xSjBvVnA4TVk4dUdlR0N2MV9jYlZGRUR0NVhfdEpoOVd6X1U1X21iNmVvcUVJNHlEMnJtZm9MWXgxaW1zWVBka3dJelNiZl9uT1BrTFVJWnZob0U?oc=5",
@@ -6439,34 +6467,6 @@
    "titre": "Banks question Asian AI data center loans as U.S. chip rules stall deals for Zankore, PaleBlueDot - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONk5uTnpLc1lMb2NWM0JtMW0xUXExQWh3eDlNYlA5V2h5cW9HMjVNUzgxVEVJNnAtV1BnZEZVV0lDTG1oSUhjbmZXTnBLT3pzRkhjbkpnMExvWVQxMTE0M1dNaUgtbVZRSmVHNlZ4YldSNjJSRjJubTJwZWs4SF9RUi1aRWZuSkRxdWplMFpmLTEzdzZt?oc=5",
    "date": "Sat, 05 Dec 2026 17:30:00 GMT",
-   "vu_le": "2026-12-05T17:50:35.569960+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Richard Socher says AI chip startups can't win: NVIDIA will also be 100x faster in 3-4 years - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52aU9hSVhuTi00OHhDQmhEZ0M2azk3QlU5T2k2N0VZcUxnN0tQOHY4dlBWVTRzT1RrakVVOUQ5dmg1ZkFFZkNhdW9lQi11ODVRUEZXY19lMHBhWmM?oc=5",
-   "date": "Sat, 05 Dec 2026 17:08:00 GMT",
-   "vu_le": "2026-12-05T17:50:35.569960+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "What Northrop Grumman Stock Earnings Beat Means For Shareholders - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMFB5WkJlc3VWeUY4bXgtQXNHamlRYVd0RHFrb0c0VjlER2pLMUF0T2V1Z2VxQ1E5M05aUnpNTnliTVJuZXFjck5aNFFEMXczU1ozcmEwVmNhSU91SlFmaDhETnVXb0szOURLYkVrN0FzUTA3Y0ZDaG9RcG9GOVUzTG9rTEk5S3EtbXRwNWdOZVk2RUVyaVBZLUFTZ1c0bnhCWGtXdi1JdjVPT1NEVmxJaVl0R2hjYmRGTE9saXpwcUJzSzNZaFI2MjdwM3RKYkhsazdRVmJOTTDSAdgBQVVfeXFMTTBQeVpCZXN1VnlGOG14LUFzR2ppUWFXdERxa29HNFY5REdqSzFBdE9ldWdlcUNROTNOWlJ6TU55Yk1SbmVxY3JOWjRRRDF3M1NaM3JhMFZjYUlPdUpRZmg4RE51V29LMzlES2JFazdBc1EwN2NGQ2hvUXBvRjlVM0xva0xJOUtxLW10cDVnTmVZNkVFcmlQWS1BU2dXNG54QlhrV3YtSXY1T09TRFZsSWlZdEdoY2JkRkxPbGl6cHFCc0szWWhSNjI3cDN0SmJIbGs3UVZiTk0w?oc=5",
-   "date": "Sat, 05 Dec 2026 16:11:48 GMT",
-   "vu_le": "2026-12-05T17:50:35.569960+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 US Dividend Stocks For Steady Income When Markets Turn Defensive - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbkdwblZGcUhLb2h6V3pXcVo4bzNFOUhhWjZQTjdiT2dSN2tKeFFpVVhTaGVsOVRyakFVd19QSzhxVlFpdEF2TllIZnBrcm4wYm9IUFdaanNYaTllQ2JXUHdod3BQQ25kRkJNMVBwSVBPQ3dyb1cxQWVHdlhDV0Q5MUFfQlRReldaTmdpOTF0S1V1RjRTNVJhajY0SUdoUm50MjFQOXgxa004WjlNZTZJN1Q1eVpUX3BKYm9SN1JYNTlnTjVSWFJVcnRyUkUzR1BJUmhrYzdDRGE5Z9IB2gFBVV95cUxQbkdwblZGcUhLb2h6V3pXcVo4bzNFOUhhWjZQTjdiT2dSN2tKeFFpVVhTaGVsOVRyakFVd19QSzhxVlFpdEF2TllIZnBrcm4wYm9IUFdaanNYaTllQ2JXUHdod3BQQ25kRkJNMVBwSVBPQ3dyb1cxQWVHdlhDV0Q5MUFfQlRReldaTmdpOTF0S1V1RjRTNVJhajY0SUdoUm50MjFQOXgxa004WjlNZTZJN1Q1eVpUX3BKYm9SN1JYNTlnTjVSWFJVcnRyUkUzR1BJUmhrYzdDRGE5Zw?oc=5",
-   "date": "Sat, 05 Dec 2026 02:10:55 GMT",
-   "vu_le": "2026-12-05T17:50:35.569960+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Rocket Lab (RKLB): Q1 $200M Revenue +63%, $2.2B Backlog, $663M Defense Wins, Stock Tests $83 Breakout - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcVBxbVJ6bmgzY1g2Qzh0Z1B4VTFDZVlBczJPSkVvWHVKMXZhUWNkMGZjXzVLTHRBUXlZUzhnVUh6SHQ4ZTlfVE05dXVPbFRFaTVFQkV6SHVqc3ZWbldYVFZ3Yi1WUlhfLW00c2U4Tkh6RDZmVEZqZWs2cnVVbkZzRHRYVWxxaE02bnRVQU5IdFF5dDdlRllweWhoQ2pNUFZ1ajJLLWl4d3duU01qcHpZVEwzYXVzaUJkWEhFSzczc0t0VTlmdTR4NXo0SUJSSE01dWd6UVZOeVlod0xxQThYaklRM1M?oc=5",
-   "date": "Sat, 05 Dec 2026 12:45:20 GMT",
    "vu_le": "2026-12-05T17:50:35.569960+00:00"
   }
  ],
