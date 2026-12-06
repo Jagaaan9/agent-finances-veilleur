@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T01:00:35.540257+00:00",
+ "mis_a_jour": "2026-12-06T01:10:36.026519+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39975.36,
+   "prix": 39796.38,
    "devise": "EUR",
-   "jour_pct": 0.19,
-   "mois_pct": -40.97,
-   "volume": 14.49915059,
+   "jour_pct": -0.26,
+   "mois_pct": -41.23,
+   "volume": 15.97615926,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "OpenAI revenue miss triggers selloff in AI stocks - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLWptYlFxM2FQaUZKb1pyQk5CYjJDT2V6c3NjODdXSWhxRkNxMWY0S2FjdzFBelBPUlh5NWV4MjdjMkNwdXJSa09pdW1xUDRJRW5vMXhqTkRhdlRybkV4bGZrYnNvUk9USHB1RHpiUnJTTG13bzMxQlh1ckFTQmtEUTBzREdnSEU?oc=5",
+   "date": "Sat, 05 Dec 2026 12:00:20 GMT",
+   "vu_le": "2026-12-06T01:10:36.026519+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Bastille's Story｜Man and Machine Share the Stage: \"Trump on Show\" Explores AI in Cantonese Opera - 巴士的報",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM1ROdkNSVlRPcy1lbnQzWERBR1pwZ01EM3B4TU81NHBLQ1NiZDE5ZDB1bi00LUZsOHdrdzdob3VUd2trY1VudDhQT1o4bWFrNnI0UWVaUmlRUDUwVUhaX3k3Z0lGUDFKMG1ndzBCdVVFT1FZLUV1WW5zdzh5c2tIZ0k2al9UcVliQXNqNkxnTEtxTjdEREpIZEhFOE5WWTJ1V0hMZTB4VTlSNTlIdWFXRUFFei1raVRKdDFRWF9pS1pGUWpySGlhSHBHWnRNNEo1VjczaXRFSHNjTV9pVGtkRHFidWJQTzg?oc=5",
+   "date": "Sun, 06 Dec 2026 01:00:05 GMT",
+   "vu_le": "2026-12-06T01:10:36.026519+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Banana chips and AI chips - Inquirer.net",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53NnpvcGYwcDh6Sy1hVm9KUzN4amNPQ0ozeFZqM0JuR2lsUnFQUU42U0pkWXpHeGpJTFVNVFRESzllMG9Gbm1PMWJrVjFTZVRlYUZwXzJnbE1xaE5aQ3ZIaUxTYjFIX1NHRHpZN2JR0gFzQVVfeXFMTXZXWUM5LVA5UW9LbE9uZHM0U0pyMU5hME5qcHRxeFh4VkQtdjIwS19HbDNwdTQ3QXkxRHRJbW84Skloa1dpaEtwQTlCMU5hMVB1SHQ5VllFT3draktKOHRBdXhWT2EzV2w5Q0Q2eWs4b3RhZw?oc=5",
+   "date": "Sat, 05 Dec 2026 21:13:00 GMT",
+   "vu_le": "2026-12-06T01:10:36.026519+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "LLY, NVO Stocks Led May’s GLP-1 Rally — But This Smaller ‘Differentiated Player’ Got A Bold 160% Upside Call - TradingView",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMkFrSUVaWlNaVVJnRnJqMWtINjF3RU9FOU9sNHNkSUttS3ZfdGJ5TnNlSlZOSU9EVkJnSWE0MU1hWGJ1emp4SmlPZTBPN3gxb2ZENGREVG9RYlJJRFZxcWs5eHpfcEhPU1ZrcUtKSmtBY2kyVDNFRjZyMTlPclVqRjNRczdGamc4YWJIXzdtcHhfem5YNDFteHJzSVI?oc=5",
    "date": "Sat, 05 Dec 2026 14:45:18 GMT",
    "vu_le": "2026-12-05T15:00:35.465870+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Responsible Energy (TSXV:REH) Technology Results Presented by Tetra Tech at a Defense Innovation Workshop - Kalkine Media",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOekVCTG9kZ0VMUkRLYkxTenB6Z3p3WEIzQXJiQXROOVRCeVByYklwXzJqUFFBMWpPTDdscjYySUV2dlBQaVhhajhaM2c3X0EwUVRPQ2lmUk00cWt6TXU1bXprLTBZemFMQ1A5SUpKRVB0eWVhNmY5TlhwQVF3cDlSbk04TU9ZVjVsOWRJNHVqSlJka1J5N2Q4eXRRMkpQcWE1V1NzSjBLaHNidHg2eEVicHZ2MDI4bHRVTkkzR21iVUxQa042MFY0djY3MTRfejlPdGI4d2lvNWI1bXh2?oc=5",
-   "date": "Fri, 04 Dec 2026 18:49:00 GMT",
-   "vu_le": "2026-12-05T15:00:35.465870+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Des pirates informatiques liés à la Chine auraient utilisé l'IA pour s'introduire dans des agences américaines - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPY3hJdGVka1doa1BMZUhwRlZZZkMxcm9TMHNNUk5kQlpOYl93YUJGZVBmSkdSNUxJODJDeS01RE9JamljOTNpOFBDaW1zQTB6bm1qX3R3UTR5YmNRME5aT0Vic2d6Yl9vY09YVEhFeEEzS3YtLXR4QUNtcU1mY1lYamlPQkJBLUp0QmdVdHVFWV9iS1B4WUNPdGRzMEtnWjJuREpaTzA1cnhjZ2hVSDZldVVKOFdwRFRVZTlIamU1OXVVZUI0VHVjLXl6NHhtQWRLT0FYT3p6azd2X1VsMEdsT2ZnbDNoOEE5aGVuUFJ2NUhXcjJqT1c4UEwtX2FEMkZuaENDMmZGU0lickJGSjZnYjJHWkFpU21obUFzZy1fd2xzLTU0UGVGZU5weTVpUDFSSzFGQWRuc9IBvAJBVV95cUxPM252dlhNT01LMC1rVkRJWHJheEQtN2IwVXp6T2NSemRWSGNBNkh1LWt3ajU5UHo5WjFDNG9uaDA0Z0JRbUxobFdqcHczb1BLb2hCT01jN2VnQzN6TlFQMmxMR01naXNweDdWZGVGY1VuQ1ptRy1xWUtLdkN2SElDS01OdWJkbFpXdko1ZHJsclZESzRzTzRILXhfVHNka19qQWRZQTN3cW56YnUyYnZXQ1RwUlVWbXNFLTVFZHVHUTVtbk5QN3EwYWJ2TzhhUWZHcDIxdVNhbDl2LUpDcWhDVjJRS3h3UWR3LXFsR3R3YVR3X2VncEdGanF0TG1MY0g5anM5Slkxc1RNZVh1ODZYbDdRSlB6V1MyLVZHQ0RjV3lfWW1famF1cWJBTXFQWk9Vb3dUWHBXRl9VcktG?oc=5",
-   "date": "Sat, 05 Dec 2026 00:19:00 GMT",
-   "vu_le": "2026-12-05T14:50:42.658140+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
-   "date": "Sat, 05 Dec 2026 11:38:52 GMT",
-   "vu_le": "2026-12-05T14:50:42.658140+00:00"
   }
  ],
  "erreurs": []

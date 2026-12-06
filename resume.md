@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39975.36 EUR, jour 0.19 %, mois -40.97 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 39796.38 EUR, jour -0.26 %, mois -41.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] OpenAI revenue miss triggers selloff in AI stocks - CoinDesk
+- [Chine et Asie] Bastille's Story｜Man and Machine Share the Stage: "Trump on Show" Explores AI in Cantonese Opera - 巴士的報
+- [Intelligence artificielle] Banana chips and AI chips - Inquirer.net
 - [Marchés mondiaux] LLY, NVO Stocks Led May’s GLP-1 Rally — But This Smaller ‘Differentiated Player’ Got A Bold 160% Upside Call - TradingView
 - [Banques centrales et taux] Dow Jones 50 760 : semaine de la Fed après la chute de 6 000 emplois - FinanceFeeds
 - [Banques centrales et taux] Cours de l'or la semaine prochaine : l'optimisme revient, le marché attend la décision de la Fed sur les taux d'intérêt. - Vietnam.vn
@@ -458,6 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Prediction: Is 1 Bitcoin (BTC) Enough to Retire On by 2040? - Yahoo Finance
 - [Anthropic] Dan Walters: Artificial intelligence fears and profits play yin-and-yang roles in California politics - Marin Independent Journal
 - [Anthropic] 5 Questions Every Investor Should Ask Before Buying Anthropic Stock - The Globe and Mail
-- [Anthropic (FR)] Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate » - Journal de Québec
-- [Marchés mondiaux] Trend-Following Funds Could Buy $143 Billion in Global Stocks During Strong Market Rally, Goldman Sachs Estimates - Yahoo Finance UK
-- [Intelligence artificielle] Nvidia CEO answered "I don't know" and "I don't recall" 260 times during congressional hearings - Українські Національні Н
