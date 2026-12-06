@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T01:40:36.328458+00:00",
+ "mis_a_jour": "2026-12-06T01:50:40.184300+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40296.36,
+   "prix": 40163.33,
    "devise": "EUR",
-   "jour_pct": 0.99,
-   "mois_pct": -40.49,
-   "volume": 19.00360502,
-   "volume_relatif": 0.03,
+   "jour_pct": 0.66,
+   "mois_pct": -40.69,
+   "volume": 20.47454509,
+   "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Du massepain à la digitalisation : comment Silly Belgium a relancé sa croissance - Forbes Belgique",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOEs0MEhTVUZMcE5IV2FyMTMzT21JanZpRlNWczYxYi1QSmRid3NwUTFaUUh2YmoxWXJsNlFwQ2x0ekNGTzh3bXp5akR3elUtM2dZbXloS1M5TFV4eUpwM1VWMmNNaWJ0Z3RjUTJqNmxYRk1JbERCOEtQeHdNSThxcGN3cEhzb0Vla2JCeVJPTmtBR3hmR1QwV0lFZUN6Tl94Q1A5TnlIYw?oc=5",
+   "date": "Sat, 05 Dec 2026 21:32:52 GMT",
+   "vu_le": "2026-12-06T01:50:40.184300+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets - www.equiti.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ1JUYVViNXdfTWlJX2FzQ2VXVGJyZ1ZxbGNXSjNCeHh3U2MwUkhWZnZiUUpGN1VmTW1zcE9XQ0tJR0liVDlTMnNHM2JYSEdWTlZ0UUhSUDdjbGk4SWFaWlFZdEJoNll1NkwwQ0YyZUwwMlR2enRzRkJ1SkRGbjBCSndtZXp1b1ZPNXczajVjeVZiWkZ1N2tOZGtjejJtcGc1RmdScm8zdE9uS0dCTXYtN21QQ3hsUWgyVXdLeHA1NE4?oc=5",
+   "date": "Sun, 06 Dec 2026 01:46:39 GMT",
+   "vu_le": "2026-12-06T01:50:40.184300+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Falls to $41,666 as $3.62B in Liquidations Hit - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0h3MVN0Vk1nYVJFakJteUNIRmstaTNlZDJjd3BWNXpnX1RmaXdrdDE5YWNLRGkxOVZsZS1wdHJLYk5pdzVDbDMxOHl1LTljR3VLTmZBTG9jbF9ta21SeDNIMlJUZEJMNXZEUVd1QmJObnVWbGpGQ2dmcERMYlU1QWM4VFRPSmlhaWtha0stbw?oc=5",
+   "date": "Sun, 06 Dec 2026 01:42:20 GMT",
+   "vu_le": "2026-12-06T01:50:40.184300+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWUpBVG5LVGZLLWx4WmRDM09NTnZTeFNOSzlsSXZzdWNrQ1ZZRExsYVV1TnhLcjhmUVpwdHFLdFlvWUFYSjVPWXdnRDktY0w1WWxpT1RZLTNaTFZDeEl2Y1Y3RFFYcE41bGViMDhYTGRMM2NLczVxVmxGZjdvMUNfbFJrNGZkbURWTXhzTlcxVEZ2OFRVa0lfSzRXMGpQOUZVekZQNjlHQ0NielVZ?oc=5",
+   "date": "Sun, 06 Dec 2026 00:03:19 GMT",
+   "vu_le": "2026-12-06T01:50:40.184300+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Hang Seng Falls 1.86% For The Week, AI Concerns Weigh On Hong Kong Stocks - BusinessToday Malaysia",
@@ -6439,34 +6467,6 @@
    "titre": "Anthropic IPO Stock Tops First-Day High at Record $123.20 - Gotrade",
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UdkU0Ul81Z1RyR2pxWi1COEYyZlVMdmhrU01TbEJNU0I4ekNremFmS3NxdkVrekdkTlhQZmhWaWxIS3huR3N4NnRIcUgwRjJpZjc3UHh3czhSMUhNX1lGQWVLT2hHVEFTUEpxRFBMRFJ3MFBXUlE?oc=5",
    "date": "Fri, 04 Dec 2026 15:30:00 GMT",
-   "vu_le": "2026-12-05T15:10:35.172724+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40: La Bourse de Paris attendue en forte hausse, soutenue par Trump et la fusée SpaceX - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGlIRmJNa3kxUGJsbkNHemlPa25yeE8ydkphS2JHRTFSS3ZSOUtGSTRxdC1pMk9jUzdkOW03M2s2OTVCSzlrTWNEMTZDRXRNLTJqcjkwNTdvZmZUN2RaQmdMZkFFTXc4MlJzLVAtdkR5QjlIZ3V1R3hfeGtiQjc0aTJBR1Fha0lEbFhmQzZSdWczS1ZlNnlGNklqaE82eWhsRXE1VlhGdENWNWNLbUY3WWFraEFfTWN1b0tR?oc=5",
-   "date": "Sat, 05 Dec 2026 09:31:50 GMT",
-   "vu_le": "2026-12-05T15:10:35.172724+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
-   "date": "Sat, 05 Dec 2026 08:43:21 GMT",
-   "vu_le": "2026-12-05T15:10:35.172724+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le rapport sur l'emploi ne devrait pas changer les plans de la Fed - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTnFIUUVTQk1TN0JLNlJDTWdzd2dXdEd0SlYwWURhamhmd3hmaWFITnQyMElJSHV3cXFCczU5RjRYNk9mNmhVdTQxYlA3cGxmbU16eEFDVnExdDRjWWdXUVhDZ0phS3Z5d0QwNkZoUkR4c0hzTHVWS0JQZW1zeElQSWJmbW1KcHFKeXhJZzQzZll6Q2s3T0NKdndXTFBCVXFKQ3N5QXA0bUpUMncwc0NxOGpjSDlHamd4SjlBZlhYMFAwcWZiX0E?oc=5",
-   "date": "Fri, 04 Dec 2026 15:41:19 GMT",
-   "vu_le": "2026-12-05T15:10:35.172724+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Goldman Sachs Group (GS) Undervalued As Bond Issuance Rises And Shares Slide? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdlNxbUdxM3VQMTNscWlJQUJMWEM5WVRINUl2OUJwNmhPandwS1oyZXZNMmxvaGZqeXFIYTNxZl9TVWt6enJ6Rkc5S0x1QXVna1lWbmdsbGtIb1R0ZDBJUmo2UkpLcWs3dFdTbHd5RFdQU0x4T3BnaTkzMjBvLWJVYUhlMmlvYU9SWVJWcV90dlBsSDhha05yUWFoMF9LRmRDTHZyMVdxYnhrSnpZS0RvT2VSZ3Q3UEtoaWNzbl9DQkFEX01yM0tXdV9JbFJBMmVZVjRvRWxlRzh0dU44NlJUVTJB0gHnAUFVX3lxTE9nc0pFZEVrcHEyRHVDdndxXzdOVG1SRm1XbURGbU5QbEVBYmhTQVpaYnlzeDNlS2NnRklLRmQwUXc2Wlg2dnNzSG5tVGVlQzdMNkx0M0xsNjVYZUMyT2J1UlhTa2RZZng0ZHJCM1R2eFZTYzBqZzhHYjFVMkk2QnR1NldTcE5HWFFkWmJQZXdSb3U0dklqeHRKWkt0WHZ4RTRVWk41cFVhTVl1RHZLdEFRVUQzc0dnNWR1NTl0b1JxVUxTY0lMalNneFNMNGhfRndEam1QdEl4Q2Frck1KaU51NUpUd2loMA?oc=5",
-   "date": "Sat, 05 Dec 2026 12:11:44 GMT",
    "vu_le": "2026-12-05T15:10:35.172724+00:00"
   }
  ],
