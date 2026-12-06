@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T16:40:35.196388+00:00",
+ "mis_a_jour": "2026-12-06T16:50:34.794723+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43288.84,
+   "prix": 43161.57,
    "devise": "EUR",
-   "jour_pct": 8.49,
-   "mois_pct": -36.07,
-   "volume": 441.91816929,
-   "volume_relatif": 0.78,
+   "jour_pct": 8.17,
+   "mois_pct": -36.26,
+   "volume": 447.9772809,
+   "volume_relatif": 0.79,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Medical tourism can become a new growth engine for Hong Kong - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CNExraW9CVFVOZDJVYW1WY3RVR3JFR1lpU0VNeXJxRDlvREZFNDN4QlhINmtmOEstN1AtMlpxaWdha2twaUpiY2E5Q2cxR2Z6LXk2ZXFHY0I?oc=5",
+   "date": "Sun, 06 Dec 2026 16:43:19 GMT",
+   "vu_le": "2026-12-06T16:50:34.794723+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Amazon vs. Nvidia: Can Trainium Chips Threaten Nvidia's AI Dominance? - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUGJTM2FDZjdvWXg5SnotWnQ1cEdfNThjM0hRanFfcmgwbVoxelliYzBiaEtCRThSeEdHdW4wcThPSEZxMTE4UVRrR21ndXVOZEdrVlJzZFBudDRHVVpkV1dGb3k0a1BXSlVpbUJqanJWNFdCaklFRFRrcGNXX2N5Y1lRMUtJeUtSZnU0R0R2blZCeFgwN25Ldmpn?oc=5",
+   "date": "Sun, 06 Dec 2026 16:26:29 GMT",
+   "vu_le": "2026-12-06T16:50:34.794723+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week - Bloomberg.com",
@@ -6453,20 +6467,6 @@
    "titre": "S&P 500 Ends Week Lower After Friday’s 1.44% Drop - BusinessToday Malaysia",
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUhRTHJXWm9ETWMybGRMOHp5RnFBbFNkY3dwN0RQdEpidngxcjVHTjNiS3ZDczQ4V2xYdi1feUJJcmF0VnJVdVpIbG1pOXNoV3pDVE5FLU95SUY1OE9RNlBCT1NweGlSVnlhc19nNVlnblNDa3M4TE5mNG0xcGdsSDFUNlROQ3FBbkd6ZTJZaUtPMGl5eVE?oc=5",
    "date": "Sun, 06 Dec 2026 02:00:00 GMT",
-   "vu_le": "2026-12-06T03:20:36.628375+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Yearender 2026: How Paramount’s $110.9 billion Warner Bros takeover changed Hollywood - WION",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQmtSaU9nM0R1R0h2MFJWRnpTZHBORWE3ZldhOHl5NDdLUVEzZmcyVFh1YzFUN2dsVlZsOEtmRzZsX3VqQVp1bGRDYkZvbDNtbmpzN0QyeWgyMVlNcGFuQ01felNzQXNJbjA3SU5XSEhLUHhCeW1MUG5YLWFzSC1DWkN1SnZvT05LT0NwRm5OYlNXZVVnSWVMcXlCYm5OOFU3bDRjQXhmclVkaFhnZWJnM2lKV0J0NW9Md2MtSEN3YVdxOVgzeVlxSmRCYmlKMUVFcnhtSThNWDFIVGlOeHfSAeMBQVVfeXFMUEw0ZDNScHdiU01SbHQxZ0tOX1lHb0luS1hVc3NNR2J3Y3NDQjVjYjYxeU1tcnNuLVpfRE9KaC1sNHF5VTJpMk5VdnMzVXBveWZ6RkRRZ0tjREdPNWdWUldRbENPbFp3QVkxbl9YVG1xakp6d3NRZ0JNX3pOTDZZaDJ2ZENvM3FhNHJoWnNSNmRzT0NYQ29XdHY4eGJmOEwwWnY3blhyRlRMTERwRlplaF9qZTgtUTZsd2xBU2xDWFh0aW5HbWJia3dMMXlOUkR1RVpMR1BraWhsSW5vSUExNWY3TTA?oc=5",
-   "date": "Sun, 06 Dec 2026 03:12:00 GMT",
-   "vu_le": "2026-12-06T03:20:36.628375+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
-   "date": "Sat, 05 Dec 2026 15:23:35 GMT",
    "vu_le": "2026-12-06T03:20:36.628375+00:00"
   }
  ],
