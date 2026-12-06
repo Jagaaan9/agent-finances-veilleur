@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T17:30:41.227693+00:00",
+ "mis_a_jour": "2026-12-06T17:40:35.987145+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43278.65,
+   "prix": 43152.06,
    "devise": "EUR",
-   "jour_pct": 8.46,
-   "mois_pct": -36.09,
-   "volume": 469.11628212,
-   "volume_relatif": 0.83,
+   "jour_pct": 8.15,
+   "mois_pct": -36.28,
+   "volume": 471.70553223,
+   "volume_relatif": 0.84,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux obligataires et bitcoin : le lien en chiffres - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS3l1eXljcE1relZ0d1ZPSE1hTXNJaVJRdE5ROUw1ME9OVkIzNWxuLTcyZDQ1V2Q0dndtU1ZIX3g4cS03R0RSbjlmWWh2a01oYUY0cDFEcXA1NkhfMmpjeVhZSk83MWlyajNsUGhpU0dMZEtiV2FCSjZHdy1QMHBsV2o5MUZ1dw?oc=5",
+   "date": "Sun, 06 Dec 2026 17:30:43 GMT",
+   "vu_le": "2026-12-06T17:40:35.987145+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Want to invest in US stocks through mutual funds? 9 international fund schemes reopen for fresh investments in India - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQYnpIajBCeWhkZERWd2Q4bWVvNHBRVFJZM1RJbEUzc19CQnZUNXh0a2VMN1plNlN6WnNFMXNyZTFYZGpsZzJtdXgtS3pyWmRDcS1uODZoT0xjRTBjWk9Zd0xFeG5Kb3V4emd1TVdWT3pMQ2p2c09sWlRwU2dLRzJsaHVYTmJTZWNBUnU5aTlndXgyVkg2TVZRUmc2ZXNNUkU0LUUxN2ZGanJ6M1NYQ2g4MEJVdW1Ja25td2JpSS0tZ1Brd1Z2bUVSWGxJRkc2Mm5TQzFlVEJRY3ZDTHo2b1VxenFsRHJvUDFERHhVeklEakt3OU5IakIzRUltYmR6TE5YYXQ5SjZGR2ZDM2lkZk1nRThHam9Dd9IBlgJBVV95cUxQYnpIajBCeWhkZERWd2Q4bWVvNHBRVFJZM1RJbEUzc19CQnZUNXh0a2VMN1plNlN6WnNFMXNyZTFYZGpsZzJtdXgtS3pyWmRDcS1uODZoT0xjRTBjWk9Zd0xFeG5Kb3V4emd1TVdWT3pMQ2p2c09sWlRwU2dLRzJsaHVYTmJTZWNBUnU5aTlndXgyVkg2TVZRUmc2ZXNNUkU0LUUxN2ZGanJ6M1NYQ2g4MEJVdW1Ja25td2JpSS0tZ1Brd1Z2bUVSWGxJRkc2Mm5TQzFlVEJRY3ZDTHo2b1VxenFsRHJvUDFERHhVeklEakt3OU5IakIzRUltYmR6TE5YYXQ5SjZGR2ZDM2lkZk1nRThHam9Ddw?oc=5",
+   "date": "Sun, 06 Dec 2026 16:07:36 GMT",
+   "vu_le": "2026-12-06T17:40:35.987145+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaGdhdXdXZnZ4SnZTcWxGN3JJYXlUR2tMT2xKcWQyNVFla3J2MzQ0aDZUd3JrUDZWTmNCQ0xjN2c5LVZfeGdaV2p4R1A2b3Q0X2Ftc3RlWkhsN3ZzREJldk53SWVCYXlDYUZrdFo2QXNJblJNLVNGODZtdjl5M1JFSjAwUlFBM250bDB5cHh0S0JWaDJBWm9lQUxkd1I2TlQ3VUJkNXJXM2Z2Yk1YeHVnS09pU1pTMlZpOW9ST1Q5WkpLOURDTWc?oc=5",
+   "date": "Sun, 06 Dec 2026 17:29:56 GMT",
+   "vu_le": "2026-12-06T17:40:35.987145+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Sanctuary Wealth secures largest investment - The Business Journals",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRTJlT1NGUVdpb3ZUME14LTB3S1dVcTZUcC0wdXlydzJnRHlyZmo3RTNZMFFkdTFMVlQ4aUpSX2Q1N3hRcU42NG5ORk1kUVlDeEdvdDFqMXFudzBmaks5ZVBkSm1IcVZFU0lPV2FabjkzWXVvaDRkNU00dzh4RFRoYV9WelpINDNLSVQ0c2dRM2VXemlZUkNVdHJwTnp6alR4aDJFSURsU1U?oc=5",
+   "date": "Sun, 06 Dec 2026 17:20:00 GMT",
+   "vu_le": "2026-12-06T17:40:35.987145+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stock Market Cues This Week: Fed Policy Decision, US Inflation Data, Crude Oil Prices Among Key Factors To Watch - Outlook Money",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS0pxYnZqVnEyQkswZEx6LUI1elB1djlxdUk2NnVkQkJsaS1HeWR0bE1QVHJ0M2h5c1Y4cmRXWmlwV0t4UEl2UUk1QkVDUThYVU9oa21NeDc0UmRYUHhtMTJaS1pGWVJPbTFsZ081R3BLZjVWTXNiZDI5emE5MjF0cWJIMG9LSzFVT2w2LS1iWTZ5aFl5MU92djJOM25EN1hYSW9mUC1xUFpGcHBG0gG6AUFVX3lxTFA2VWdJS0s3WmFPUkpGemc4WU1selRRYzBYa0hRZUhDc2tFbGVwc21MUGoybkdUNUlyY3hkRk92eEY5eEpBN0I3blpPNHRmbGE2Y0Eya3JtbDdNenZKUXdkUU43TU5UVENNaFhMUTlWN0ZyaHdqZ0s3TGFLY1hsRXI3QmVoR1JxNFdQb1hFSVpKcUVZZi1paGhteUNQY0J1bjdZRGQtQXFNRENLR181ak5BQlcyWTVSM0ZSUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 11:03:09 GMT",
+   "vu_le": "2026-12-06T17:40:35.987145+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Steadies After Reassurances Over AI Encryption Threats - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWtlb0lvTlA0aE5tTUNYLVJUdzlESzVTZmdzQktVOEZobTBXVm9lMmlDdVJSZWRXUkNZcVIyUUdtVHdzQ0xOcE53NkFsUzNyMGluT3hLcDZObUhMd2ItakowTVVOazU1N1ZmZUVVekNIZ190b3B0ZW9QY1ZZTFpYX1dTS3kzUU1PcU1RSFBWQWlveDRqLTh3a3ZFeTQ3Qmd5U2lPTA?oc=5",
+   "date": "Sun, 06 Dec 2026 14:24:08 GMT",
+   "vu_le": "2026-12-06T17:40:35.987145+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Blanche blames second or third party companies for chip smuggling - The Hill",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUGF6WXoxM0pqTXFCMDFkWDlrVm9LVUs1a3hCLWVELTVaN3VFUVRiajg5VGlkRlh6ZERiWDlRZEMxT0J0MGh4bVdZdVFtQzZUQ3hXSlUyODRSNnVBT2JZckpMY1FzMVpMSk5VckRUNnNoMElYR3UwQ0ZXbmFva3o5bUhOem10MC1zUGRUU2wtenA4bUwzcW1rTVNLNTVCQkwtc2UxLWxaTmJCZ0IteXljQVV0bDg1ZHF5eV84OE5kbEFMdlYtbFNpdDJoVkFDMzZ3QmFsaERTZ2Zlcm54?oc=5",
    "date": "Sat, 05 Dec 2026 13:06:50 GMT",
    "vu_le": "2026-12-06T03:50:36.318395+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les cours de l'or ont fortement rebondi, l'optimisme est revenu, mais les investisseurs étaient divisés avant la décision de la Fed concernant les taux d'intérêt. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzMwQ1pPcnNSb1h2SVZLcjQzZ01HbXR1M3AwQ3o3RDJmaFNqOVhKaVZSM0pTN01rR0F6RXBzdjlvUnVQeFNNZkRoWmNYNFg0bE5aT2VKTXVWTzVuLXpJaWdLLVVxYlJKMHdpN3g5ZU9adXZKbGwtb20xSHA5OUhlaGk5dndEaUVfcE5NZ2lZSVd3cVlnNFpXTzNOaUJPM3JKVlh4UlpoNDRhYnQ5NWE4T3R0WE9IWkdJSWZNX0JaN0hldUJI?oc=5",
-   "date": "Sun, 06 Dec 2026 02:54:18 GMT",
-   "vu_le": "2026-12-06T03:50:36.318395+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview - PBS",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMzFkYjhfUFBEZS1PVklsVnpsbWxuY1ZUcjI0RW9zYU5kUDM3M3MySmRydTVsMy1KN2FCaGRpVHVweUxPVzVkM2pCLVdDcE5HYjVsV21DYTF1c0xRUGQyNTlIN3IzSFBFZUZqclI4cnh0T3lFeGhaWE95QUJuUFpqOVczVnd6NzF5MTlERHNWalhtall2QjhWWkE4YnpZRk1mdm5BOVZHeFptdDJpdXZkbnZ1R2FwX0YxaURfbFRNc2RJMmN3QVFHSHgxSjdNbXNyNnfSAdcBQVVfeXFMTXZUSWlrZ1ZGSEo4cGc5RnZ3Q2g0bjh6ZnIyVDFxenBoemZQZVlXYnFJQ0lxMWtPOWpjSzBMdlVoN1JXVVdicWFmemRSNGNRRXp6dkphTDVfRzQ5cHFBRW9XclBwUmJTT1B4ay1zSXAzbHpGNl9jVDZDQXBzY2lBWUJFODZRVHE0UWc5a2xpckt3RFV6amU3cVp5RjVHTHY2Vm40a2VzVjZFeF9EUEp1RUZSUFhOX0pPVWtwdkRCT0RlX3ZsMUtBaEY3R1NhRTZDb1ZFSDFCTDQ?oc=5",
-   "date": "Sat, 05 Dec 2026 15:42:04 GMT",
-   "vu_le": "2026-12-06T03:50:36.318395+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "LIST | The CEO of Emerging Markets Stablecoin Company Named to the 2027 Forbes 30 Under 30 Finance List - BitKE",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KaFRJLVF6OXlLVldfMlhTWDZBbGFXeEd4LU5yRkJ2V2N5RW5wSjUwbVZnUzhVMkFaWktmd3VPQzA4MWl0dmJvOVBVMXBFUUdhemJINExfcnpDcFJFZ0p2TWJoQVBFajE0NndBSW1Rc0FMUzNS?oc=5",
-   "date": "Sat, 05 Dec 2026 07:00:24 GMT",
-   "vu_le": "2026-12-06T03:50:36.318395+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Mark Cuban Sold Most of His Crypto and Says Bitcoin Has Lost Its Way. But He Still Holds Millions - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTG5QcV9qQjM0enJyNnI4YkkwYWJhMGVGbmFjbzhHUnNldG5Kb3ZCeXlpeC1TWVY3VHNIUFQtSkt5VlJpT0I5ZUtyaW1hQm4wOEd4bXd0MkczRW5nVFRUMjZ4VkVJcjUxSFVFdlZqcHFHUWloTjR6NHlsa19UOFlQSkxCbHJFZndrMDZuRnJYQ05IbThLR3RF?oc=5",
-   "date": "Sun, 06 Dec 2026 02:30:00 GMT",
-   "vu_le": "2026-12-06T03:50:36.318395+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Clinton Herald",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOXI3ZzhiRFBkN3FheGxhU2Rqb0RGblZuNS1zZzI1dXB4T3A3MlVkZy1iR0NvS1VFdV9kSjVEczV4MDk5bHdNN3lGVzdWZG9rb05RbGZROVNkS2x5aFVQbXlJTl9pLTIzeVRXTTJFUUJmdlNXX1FNRUxsSmZtYVJ6YkZqM3h2RHhwSDQ1b2xmVU9GZU15WjNLdUEyaUhvcmFreXFIUFhxN2RwMndrZVJXQTBrdzJXd3lZV25YQVRQV1ZoY1hlMFRpSDIxYlhFOXJpaGFTVEgwZ0xfNjFmSF9IWDMyakZsdkc5SFpVUURleXNSVnVxbkxldEd2U0N2SFRYcVVnVmoxcFAyZXM?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Action News Jax",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDBmOFBnVC0tZVpYODNKWjFaRk5pRG1wT3pqM0RSNlRVSmQ4aXVKa1JIZHA5aElVWUxBVlBDdTR5NXJaajYzaE9IXzFpNFhWQS15SHVSTE1SUnpvTHRjeFViTE5VU2tSaTFmc0xRUmVaWUhFemRPNHN1cndfQThyU25NcUl0MmhGZnBkaXpiRy1PSVdvd0pLWlpaUHdNUXMwOGFBV3VXdEE5Z9IBqgFBVV95cUxQRDBmOFBnVC0tZVpYODNKWjFaRk5pRG1wT3pqM0RSNlRVSmQ4aXVKa1JIZHA5aElVWUxBVlBDdTR5NXJaajYzaE9IXzFpNFhWQS15SHVSTE1SUnpvTHRjeFViTE5VU2tSaTFmc0xRUmVaWUhFemRPNHN1cndfQThyU25NcUl0MmhGZnBkaXpiRy1PSVdvd0pLWlpaUHdNUXMwOGFBV3VXdEE5Zw?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
   }
  ],
  "erreurs": []
