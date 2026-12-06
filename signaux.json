@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T05:10:36.198629+00:00",
+ "mis_a_jour": "2026-12-06T05:20:40.996221+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40616.86,
+   "prix": 40634.31,
    "devise": "EUR",
-   "jour_pct": 1.79,
-   "mois_pct": -40.02,
-   "volume": 34.73690876,
+   "jour_pct": 1.84,
+   "mois_pct": -39.99,
+   "volume": 36.31209611,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "TSMC Arizona Plant Opens Amid Wafer Scramble as AI Demand Surges - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlBBRk9TazMyM29VSFZvVS1tU3ZXM1Q2NUJxZDVuNXlsX3d1UzdOVWNZX3JvWWdhSDNQbVpwY0xxSF9CSU9IMlNiMHY2R2RKenp0RnZ1QUVreTA1WERvRndYYUpwUVVSVnFCUlktcDk4NTZjWm52X2lyY2QtRFI3a0lKcWl6cTV5?oc=5",
+   "date": "Sun, 06 Dec 2026 05:12:30 GMT",
+   "vu_le": "2026-12-06T05:20:40.996221+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is TJX Companies (TJX) Cheap On Its Tariff Refund Plans And Growth Spending? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZW90MU4wSjFkdGRIVVpLR0pGVThEY1F0cU44c2I3MlVLTmlRWHFoTENuQVJ3NUFJdjcxaUxGc3ZTTjJwYzhONkdCbzQ5YjB1Z0RLNGFYOG1WaDF3Wmd0ZEFvWHRCM05TZ0c4TldwcXJGMy1wYXBWMEJSTV9zMG15a01Jakp5aTNubnd0MFZ3NFp4S0pEdV83dGw3eG01bFNPTVdhQjRXcG4zMmo2V01iaXc4cEtCN2NPZl96Wm1RRl9xZkQ0RFHSAcsBQVVfeXFMTnVyTGI2S2ZFUm93bVFQbWhPaFJ5VmR5b0poU182ZmZJM3lDTXMwT0pTbWdtbEY3a0NnUXdVV2dpWldXVEFsblduQ0JKY1dRay13cVVXOEdIZ0ktcENMaS1nSjVyNnpsR3kzMUxmTEVQNHFWTm5Pb2cxa3BscUF0ZVozQ0pEdm5sbkh1WTRxc1Y3UmZuQXRFRjJFS1ZzVjZibEM1NFlOWS1pVTlmVWZEcHBTemZWVWNuUEI1ZXdWZFBxaDVncTJTdnl6bzA?oc=5",
+   "date": "Sun, 06 Dec 2026 05:14:08 GMT",
+   "vu_le": "2026-12-06T05:20:40.996221+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Dear Synopsys Stock Fans, Mark Your Calendars for December 8 - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFI3V0tlb0ZwZDktcTd2aUNTYWpzZ1Q2cE9tZUFaeVJ4anprXzlBQ3pZcjlfNkY5VjJjbmY2WWNWcUg5MTZld0dEcVN4OTlFX2JJUGluRERZSjZjQ01yU3diWm9mR1d1b0JVbmg4cGZSNnYzU05kZ1hudFRXVldlWDY3ZGVweUNYUVFMQ0p4ajNIY0liUTVhTV80MDU1am1JODhkVXdB?oc=5",
+   "date": "Sat, 05 Dec 2026 16:06:44 GMT",
+   "vu_le": "2026-12-06T05:20:40.996221+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Archer Aviation Inc. (ACHR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fX0FSWWRjVUxBTnljOGs0OHZnWUhGcnBYdTh5dVUtQkZSYU9sUjdrZlBwS1ExNkJVRUV2WFVmeHhRck40U0FPNmQ2Smd5WFd3OUE?oc=5",
+   "date": "Sat, 05 Dec 2026 20:05:00 GMT",
+   "vu_le": "2026-12-06T05:20:40.996221+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Rogers Corporation (ROG) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mc05tYm43R1pSQ1hJOHp4YktadGM0UlYzLUNEel9RWDYzSlFJM2hweEUyZ0VSZVdkTmNkNXRKdExfdlZyZnB0Qnl0ZnVLdW9Q?oc=5",
+   "date": "Sat, 05 Dec 2026 13:37:34 GMT",
+   "vu_le": "2026-12-06T05:20:40.996221+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Opinions de Farzanahameed01(@Square-Creator-a2b5428a04f94) - Binance",
    "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ReTd5bkc4OWw4cS1BNGZQWHkzYmphSUdUcmtrcDZpODJPQkZsaFQzai1STUlKVHRYQkIwbUNPX1FwUWVOR1lBckZqMVVJWXdHYnNCYWNZbUQ1RFhnb3RReFdqT1Z3cGdf?oc=5",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONXAxSW5KOXY4Njl5ZjF2ZldLb2Rwa0tjY2FHSnVTOFdfNEZuM3VWTkNHWlQyd296QXhTR24wTFF1a2ZqNm9NWEpFOUpsMkRQX2xUczdTb1puS21LZWNaWHFHb3ZaU2VJLWV3RS1nNnFIMVB2alUwVlVLZHJsOHpHSXBjUl90d2s?oc=5",
    "date": "Sat, 05 Dec 2026 17:12:05 GMT",
    "vu_le": "2026-12-05T17:30:43.382599+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Scancom (GHSE:MTNGH) Stock Still Looks Undervalued On A Huge Five Year Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMjRxNVJ0RTBIY0gzdldRQ3lJTUVPbk80MVBJc3QxbUVRUTAwcTRVa0g2UTY4blhXTEtwa05OcGpfc09XS3JlTDlORDd4Z1FGOHZ5S0tObXlWcVp5TlltVDcwcFJXNTZPYkRMSHdFSDBRZnB2SUZ4UjN3OUgtdnZEazZ1c2phX1pIano2dm93RnBGY2F5Z0ZzaXN1S3J0X25vOXlYZVBhRk1GTUhlakVVcWlVYllkWUdya004Mk15YUdGT2hERGJiaEZKUdIB0AFBVV95cUxOSlJxOUppZEc3Z2NLXzBuZTFaUkJZRDJmSmp4clVGSUlHWWVLRVpBWXRPblhEbGZGa1F4X3haaHlIZGhCNTNsVi0yajI4TjdJckxiNTk2bU9YcUJrbjJQOHBCSl81ODZnZXc0NTlPRkpNMldmUnFCdWRqZV9abHNwZ1hRdGVhck9FRG5mZHFJVkJjZHc4aWg0X1QxTUR1WVZqOWx0a1NkOHJnc0lyX1NOdkM4MkNJS0w4ZFhJN3NrM0VWQ0RLTnhuMUxmSV91R1pC?oc=5",
-   "date": "Sat, 05 Dec 2026 17:10:12 GMT",
-   "vu_le": "2026-12-05T17:30:43.382599+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.29% - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcUNZVnJUUlBsX09ZUFJjZDl2ZGthN0ZDLTFQbjdlY0pnV3FfeXd4dlFjOVhuTGZyN0pZQmYtZndVQjF0bHNySUFlVXlZZ3dHTlFOUU1LWDF0MkZsM1FFRC00TXFMdTZLUVFMalJSM05vdWFSTXhkUU13dVJXTlZ1VmNFd0VPUlE2eThjR1pHRWJYTlE0b2ZGUFF0WDF2TDNyNkxZRjRKLUhNNmZ0TkxacmhPR1p4aVhySDNySjkzZUhyR2Yy?oc=5",
-   "date": "Fri, 04 Dec 2026 23:34:04 GMT",
-   "vu_le": "2026-12-05T17:30:43.382599+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Promising Defense Stocks To Keep An Eye On - December 5th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLXI2VGNEa1E4U3haMEZSbks1WlBCQVdzUEhISlh3cGkxOTRtVnAtTi0taGlsMkgwLWxUUlUzV3M1bFM0ZHpwTVctUE1BNEthXzdXVzJtc1dDaXBlWC1ZazJlSVcwQXpCU1M5Y1RCTkhfaDkzWVJwUDR6UmxmUm9ldXJqaGhhWlRmRzAyTXBQWTJnUDRsQ3F1UzVqaFlWVGJOOHMyLXVDdlhEdE5CcDRTelVUYmQ?oc=5",
-   "date": "Sat, 05 Dec 2026 17:15:43 GMT",
-   "vu_le": "2026-12-05T17:30:43.382599+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why did the FTSE 100 hit 11,000? Investors swapped AI stocks for Relx, Diageo and other defensive shares - Nacionale",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdzhxSUxSRFpqRFF3cmJ2NmxMV2lscFJGdVlkUkhEVUVvcVpwaUs4eWJZYUFCYU4wVXA3bkpLNm1ORDZJaG05VGxua0FGSnY2TkZzeF9HRm1RcWQ1WmRNODNMc04tZUJGRUxlR1dLWjYwbWhtRENOWDVsTHdmTmdGZXJRb2F6VXFsaTVlV1E4X3lJUDktbzlqSkZJN3c0MFhvaVFTRGU2OFBxY3o4VlpqZg?oc=5",
-   "date": "Fri, 04 Dec 2026 18:32:47 GMT",
-   "vu_le": "2026-12-05T17:30:43.382599+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Analysis: Wall Street Sees 20% Upside, but Can Claude Justify the Premium? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNejlNYXdwVm9tOXlER09TYThpUTFvTG1LYmZ1U0N2TTRpV01QVmY5OF9oWDlNWTFRdDBTTG9OemNWQTlfVENpdGFfMGx4UEl1X2dtNzh3SXdwWEREcGRsbnczU2Ffbl9qclYycUxiYnlxYjhReVJEaHdJTnp6YXhYdjhjcl9qM3dfRFl2NXc1VnIxcWhaQmpzeHlkb2NtX3hzQjB6bTJQaGZGckRjdkl0WTk4clAwOGNfMks1Qm1iV2IxNjd2XzJHbVhxNVBfcmI1ek5zNG1uMWlHdnk1VUJvVm5xbWx2ekVZYXBPZHNDNm8zN2VheTgxT2dwbUVWTFU?oc=5",
-   "date": "Fri, 04 Dec 2026 20:21:25 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
   }
  ],
  "erreurs": []
