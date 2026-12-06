@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T22:40:35.943943+00:00",
+ "mis_a_jour": "2026-12-06T22:50:36.638981+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08182,
+   "prix": 1.08178,
    "devise": "USD",
-   "jour_pct": -0.08,
+   "jour_pct": -0.09,
    "mois_pct": -3.57,
-   "volume": 516,
+   "volume": 702,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42319.14,
+   "prix": 42201.06,
    "devise": "EUR",
-   "jour_pct": 6.06,
-   "mois_pct": -37.51,
-   "volume": 588.81997583,
-   "volume_relatif": 1.04,
+   "jour_pct": 5.76,
+   "mois_pct": -37.68,
+   "volume": 594.34910413,
+   "volume_relatif": 1.05,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpWSnpKYmg3SlpKbzE5S0I5V2o0dlk0NVBaUHVFMFZNd2lSeG0zbkpKWXhnaUpiM0FKQTFJY3JjTHVQNmFBX3FTYWtwOF9fbmRBbzFWeEZFYzhNdVhDWWxRaXY4YXhIVHRibnBISFJEQUI3Q2Rvcl8tbXBDeTNDbTBXSVIxN1lhNmtuMDJqX0FzNjdjQTg0?oc=5",
+   "date": "Sun, 06 Dec 2026 18:11:02 GMT",
+   "vu_le": "2026-12-06T22:50:36.638981+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "4 AI Stocks I'd Be Buying Headed Into 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV19Pd0R1eUJMcExVNU9sS3JBcWpBSWpzM2YxRHN1VVBvdDlpajI2Vk9DRFd0VTVYeWVTNDRiQWZiUlJ3RlRqcTJWTW9VVG1QMWExSVNTMUNzU1N4Q1ROb0FlT09pNGhvTkNTM1pMYWMzaE9WZHFhQ2lwOW5jbldrZDBEeHlBdHBQTTFmd0Nn?oc=5",
+   "date": "Sun, 06 Dec 2026 11:43:02 GMT",
+   "vu_le": "2026-12-06T22:50:36.638981+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbGJ3OFZBQ0ZKTURNd2ViSDBSOWoyQ1k1VTAwZHpmbXFDdTJQY3owQXVlNDJTZEN1cXA0OWFtN2dkeE5GQTQyd0MzYzQ2Z01WVk1Sbk1aTGkxVmRWLVZuX1ZFWlQwNEthQ0phZHllWkV3WkNhTFZsYkVQYkdQazZ1ZmxiY3lndjY5eFAtQXhqNmFTNmwyVVdxdHRibzdEQVV2M1A5bldKQXpGMHBuVmoxd21JR2U5TjJTSmxUb0lTMWlnQnI0T1U3NmpJZDVqcWViZ2I4MFU0cmwtblprdGpKb1g1aUhPeHNN?oc=5",
+   "date": "Sun, 06 Dec 2026 22:00:02 GMT",
+   "vu_le": "2026-12-06T22:50:36.638981+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Krishna Defence wins Rs 20 crore work order from Ministry of Defence - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSm1RT3doaHJIQ20yVloxVGU4UXUwX1pIVnprZjZRQTJrWXhVZmt0aHhKT0VwV1F5RnBfamozRHBQaTFnWU5GaFpmNk9xOVhkTlVjWGxYZUFIbWhVV1IxSlhsVzE2UEU4VTR0NzdZLVdZR0dRbjJzbXVQZjFTaTUtcXRmck1xVUJhX2pnNmRiZk9ydTVjb0pnLTQ0MzU0MVVyUjNnRUlGZlpUdDhGUWp3TTN5eVNubkJOVHFyLTB4ZHRtbVE?oc=5",
+   "date": "Sat, 05 Dec 2026 23:02:12 GMT",
+   "vu_le": "2026-12-06T22:50:36.638981+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM01CdHhiVE1nSENTQnVMMmdHYjFzVmwwX2FLck1WMGVkRDNuNEdjdnFxY19iZ0dVNEFCWUlnV1pRYWV4di1IQnloek0wcWxVUGpXc1k5MXc2bFF3TUxBb2w0SFpyQU1uOXA4RDBXUDlHajZ5dUkybGhjcXpXYXRXT1pTSy1kLS1uYkhKdDJjTGVKREVCb0lEVG5QeE9HYmhVSUMtcXNjcVBuUnNjUS1WYzNOeXVNUmRlVmZtdHVtTy1zXzBhdk1xWmRYRWx6V2tHVFR1VHh1d09OVnZqMGNFOU0tR3Y?oc=5",
+   "date": "Sun, 06 Dec 2026 22:37:45 GMT",
+   "vu_le": "2026-12-06T22:50:36.638981+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbk91Q1R6T0g1Q0NpLWdXY0l5aXIwLW85WTNJR0dpcU5TQTkwMXZJWGVaTGttSU9PLWo0WWhIYThKaUYxZXNYU3RSZnAxc0pBS2ZGS1dJUlF1V2NQYk9RdWVlOXF0emlhZFBNRjVMRWp1MzdvakFVcWJkWV9QRVZHWlVURXlwOFhWenZvMTZJYV9jRzVOUDNZWmFnN0Z4UQ?oc=5",
+   "date": "Sun, 06 Dec 2026 21:28:26 GMT",
+   "vu_le": "2026-12-06T22:50:36.638981+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNSWZRdjVXN0ZoTWpraHg0dG9lQmF1MHN5cnBiaDZDZFBNMFJzQnNtQ2c0OGxRRWV2N1Bodjl0RVVNZWYyRWlucmpYbThTczk1cjVBOVNZckZRZUNkd2pqYzFmZU1NRW1lOVVZcUpDaE93THYydWZrcjIyX1JRZC1GZTB3OXhINlRwZ01hWG1QeTBISEVQQVc3WkVKYi05SmJHaGV5SlpjRjZSalRlVUJZMWFSOXB0Z18xZnp1SHJNeFNtaklPbkc1VmpuZElrNDhST1FoeEgtM0NPLVdrbThaWXZFY0VFR0tRc0ZMWUVBWjVYV0duTmNZeFNwQndaVjIwd0hGdEpZRXVreVhJY0RlZmhza3I0RVM1MVZONURsOGhwQQ?oc=5",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUzJldDhISElxOG1jUHQxQ2pCZXFjb18wczhOVW9td1hSQmlDd1V6ZnBIV1hiTXNGTHJ2QU1GZzN2aHJfSnRqTWFIUkl4TVJUeEpzUUdMdTdoam5xN0FOeHZGSVprRWtCS0FyMTZzLVlFVDJHZXltdGFSVnZJTWpaa1MtdnU0OE9LZjJkV0xqZDhzY0ZNLVlpTm1VWUdGZjJDaTc4MGo5dE1MZnJRX3lid2xTbmItUFNpQ1E?oc=5",
    "date": "Sun, 06 Dec 2026 09:00:00 GMT",
    "vu_le": "2026-12-06T09:10:34.941422+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Tracks 100K+ GPUs, but Huang Calls It Incomplete - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDRHSEhRd3JyUXNqbzBRWmd1ZW1tMDBPOVc0Q1ktV3BreHZQN1hHV0hMck96RVhQUy1EZ21mVjZOYVZaMklIUWxQZkFsUWhZODJPeVNXRWNrYm9rbEZVSnN6aXY1NVQ3MXpiT00tZDVmUUFKSW5FZDVzUWxUa0RRYS1fRm5GZ3B2Um8xcUNxSjJxT1hnQThJ?oc=5",
-   "date": "Sun, 06 Dec 2026 01:47:27 GMT",
-   "vu_le": "2026-12-06T09:10:34.941422+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 6, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaU0wMC1PR2o4NzAxMXFQSzREaXJIRkJONURsRTZnc1JsSlREMmVDeWF3enNwZXRIcnM3M1dBNUs5aG5mSDh3Wm1EOFJrdXR5dThZV2lDcEVyd2psVUo2V1NRTVkxVkxQUGZLSmJaMUppYkY2WTZENlY1a1c3Q29VajkwZmI3Zmh6QUJGYUpnS25RcHJ1Y1MtQmV1TTZxR3dCODFaNzJydmVqbEJQYlpHUGswcw?oc=5",
-   "date": "Sun, 06 Dec 2026 09:02:59 GMT",
-   "vu_le": "2026-12-06T09:10:34.941422+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Analysis: Is Selling Pressure Back in Control? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzVwcWs4eWhQZ2ZTVFlNOWdXZlFFQ1lBVk50TXhrclJ3UXRhcXhCZnN3VWlRUXpYNHZtQzA5NklheUF6Z3IwMUhabHBlWlluSmVCRTkzWTlJZnFhYmJDNGYwWGZNWmNPSlZjZ1lEUUs3SThsZC1pakZ4M0JmUXllQkNpdTBPZUctWlppZWVoYkJsXzhpSXhyZFBsRdIBpwFBVV95cUxQdkdlWWhydUtiemlDS1lUM29GMzdJRjYyd2N5aS03b2lfUXRuVE1RbXEtRnFTUmluekpKektNV1h0VmZyV0JfOHRjbHNoNUI4bDZEZ1VGdjNoMjAxbXQ3WF9hQ0pPZ1VDazFXbHBWMTNaQWxKOEZPcnRQQjZRRGFUZkV5N2VHQ3hycEczZmRCVDFMZVZNdDE1OFpQa0h1RHFoZGxPX0sxMA?oc=5",
-   "date": "Sun, 06 Dec 2026 09:04:00 GMT",
-   "vu_le": "2026-12-06T09:10:34.941422+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWXN3QWFGVHdXQkFEVDVaT0JFRlhyd1V2eEhQWDQyb0Y0SktMTjBmSDJpWWNCMVhvUzdvNHJySXFXcEFKN2tSUlo1blhjY2MtajdZWEpDZTRwLVZjLXc5cExLYmJwUy12TnpDdXpGdlVHQXdlWFRJVmVpbVJHb2hzNWNaUHpKMmNTNVhVQjd1ZENpc0JoMG8yRG5ZZkJxUQ?oc=5",
-   "date": "Sun, 06 Dec 2026 08:50:02 GMT",
-   "vu_le": "2026-12-06T09:00:36.242243+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin (BTC) Calms at $44K, This Altcoin Explodes 55%: Weekend Watch - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeHNvM3VSbWVSYzhqUEZtTTU1Z0lvOVpheEFaVFo3bEJZRG1zTVpSVGRqbkVmTVI3blFQc2NpbnF0eDlHT1B5bzBZelNEMW9raFB6ajl1ZVJNR3BOODZtVkZRZnFOMDgydFZ3WVFXTnBTMUtFR2UtdTNuTlhnV0haa0NPbmZrVU5aQzAzeDFUR0c0T29BZ2FscGFrR1EySFVZRG1N?oc=5",
-   "date": "Sun, 06 Dec 2026 08:45:51 GMT",
-   "vu_le": "2026-12-06T09:00:36.242243+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Why Did Google Stock Jump 7%? Alphabet's SpaceX Computing Deal and the Return of the AI Trade - BBN Times",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb0pNSnptOXFEX1ZqMS1WMW1MR3hhd1Y0dl9YZl80YmhIMzBhYXN4QWp2S2FYeDZSTGttRHh1bk1GNHJXS1JQTV9DMW9jMkV3Y3dZOHNVd2FmeC1sMDFhUGFwTnN0OUZPeG81YXM3LTNLZW1MOUxuajlSa19Pal82VlJ6bw?oc=5",
-   "date": "Sun, 06 Dec 2026 05:27:52 GMT",
-   "vu_le": "2026-12-06T08:50:36.035353+00:00"
   }
  ],
  "erreurs": []

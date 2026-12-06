@@ -12,8 +12,8 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3618.689 , jour -1.24 %, mois 0.37 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08182 USD, jour -0.08 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42319.14 EUR, jour 6.06 %, mois -37.51 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08178 USD, jour -0.09 %, mois -3.57 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42201.06 EUR, jour 5.76 %, mois -37.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - Yahoo Finance
+- [Intelligence artificielle] 4 AI Stocks I'd Be Buying Headed Into 2027 - Yahoo Finance
+- [Intelligence artificielle] Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks - The Motley Fool
+- [Défense, énergie, matières premières] Krishna Defence wins Rs 20 crore work order from Ministry of Defence - scanx.trade
+- [Crypto] Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears - The Motley Fool
+- [Crypto] Crypto Sentiment Just Hit a Record Low. Why That Could Be Good News for Bitcoin Investors. - Yahoo Finance
 - [Intelligence artificielle] Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks - The Globe and Mail
 - [Défense, énergie, matières premières] US stock markets to launch overnight trading late Sunday - Barchart.com
 - [Défense, énergie, matières premières] Why S&P 500 investors may want dividends and cash - Yahoo Finance Australia
@@ -452,10 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Stock Market Cues This Week: Fed Policy Decision, US Inflation Data, Crude Oil Prices Among Key Factors To Watch - Outlook Money
 - [Crypto] Bitcoin Steadies After Reassurances Over AI Encryption Threats - Yahoo Finance
 - [Intelligence artificielle] Blanche blames second or third party companies for chip smuggling - The Hill
-- [Résultats d'entreprises] Guidewire Trims Revenue Outlook as AI Shrinks Services Work Despite Q1 Beat - kalkine.com
-- [Marchés mondiaux] United Parcel Service slips to $119.10 as $119.13 caps the rally - JournalArta
-- [Chine et Asie] Promising Chinese Stocks To Follow Now - December 6th - MarketBeat
-- [Petites valeurs en croissance] Voyager Technologies (VOYG) Stock May Be Overvalued As Sales Premium Persists - Simply Wall St
-- [Défense, énergie, matières premières] Defense Stocks To Watch Now - December 6th - MarketBeat
-- [Crypto] Dogecoin price on Dec 6, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Pays émergents] Dangote refinery’s MSCI inclusion: A new dawn for investors and Nigeria’s capital market - TheCable
+- [Résultats d'entrepris
