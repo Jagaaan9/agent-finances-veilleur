@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T06:40:35.272362+00:00",
+ "mis_a_jour": "2026-12-06T06:50:36.593329+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40619.05,
+   "prix": 40546.22,
    "devise": "EUR",
-   "jour_pct": 1.8,
-   "mois_pct": -40.02,
-   "volume": 43.78039676,
+   "jour_pct": 1.62,
+   "mois_pct": -40.12,
+   "volume": 46.86836398,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "lukoil asset deal could yield $3.5b for us government - NewzTodays",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0tRQ0YtNmlWakt6a2J0VkU1WUFad3FVNHZZek5SeHdJNWJicnRVb01IMk5iUUhsRm9CU21ONjNXc1RCaU9IX3hMVFo4WEdRWHhmMTBvY3BUQWFDRmlnOC1jbGVjYUNZNWpsdGpDamMzQTE0V1QzdzlZSzlOeFRKMA?oc=5",
+   "date": "Sun, 06 Dec 2026 06:38:40 GMT",
+   "vu_le": "2026-12-06T06:50:36.593329+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Form 4 IRON HORSE ACQUISITION II CORP. For: 5 December By Investing.com - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFV1cGgtVTMzbXJPcDB4cHRUUGhVNTIzYnR6UHB2S2RNbFpOYWRtRlNsazluZndqY09FREpXR29PY2w4eEpTNFhkT25uWlRSMUwyX0JmRldNRm9yX2JUcVNRamFZMEQ2TzV4TzVVWGJyelNOWnBaVGl6QUlHMGUwUXpsYkRxSEFyS2UyWWF6aFBRUDJ5OThNS3A4VWFJRzBmMFR2ZVpNaEdLMkpvdlpCbTBfaw?oc=5",
+   "date": "Sun, 06 Dec 2026 04:06:23 GMT",
+   "vu_le": "2026-12-06T06:50:36.593329+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "DPC Holdings PLC (DPC) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxcm9MdzJmY0Z3UUFhejhFMjJDTHBRQjJxb1o5aTFCc2JrZ0ZuNlRfTXkzWG44VGVpbWlYdWwwZU5qT2c4clIzOFlTanAya3Ni?oc=5",
+   "date": "Sat, 05 Dec 2026 10:42:31 GMT",
+   "vu_le": "2026-12-06T06:50:36.593329+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXpHSGlreTZXU0YtdTQwUEx4MlI0eFBOVnp3N3R6WTZZalVwUndVN2JYcm5fY2JNQmwxMTFIaTBHb2owV0ozWHFkZjBjZWZiR1pKWHFRcFBteDlnRG5SYVVjTFUzVnpHVS1kUmpVNWsyNjRlU25TdFlIU3U0YWdOTFpFZHRtUmRldEtxSFo1c1FJdUZFajl3VFd3a0tuUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 06:04:00 GMT",
+   "vu_le": "2026-12-06T06:50:36.593329+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Swipe right on androids? China proposes rulebook on robot romance - KOAT",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQW9BT0VtU25DWGoxUzFwQ0FBM3JXT3MySm5oRE82YlZfVzVVVEE0V2tpbjZzaTA0cnFxV1NONndlZXE3SFJ4YjJiZ3RmaEFlWjVMVDRobDhYVzhoZ0lDUzQ5RVNvbHNsMlNWODhUUHFMcEJKY2NtOTJvNmo1WjJSVFJVdXlkZ0JSWGQwQWtZckxtQm55ZE8taDFWYi1LLUstaVBCTHltX1FDRzFGUnVEQm1CVzdkNThyaXdYZDBrMXNuX2F2QzNDMmNCNWlJU0pONm5iYUZFTnlIcS1DWnhZdHpNcTNIanZtcDBZTVlzaXZ2eDREalVXTHBmbjN5d2s?oc=5",
    "date": "Sat, 05 Dec 2026 01:48:46 GMT",
    "vu_le": "2026-12-05T18:10:34.467065+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVTc4ZHY1RFRGcU1mWVNiQXloZVYxQS1LUV84WmdGY1o2b2hXWXNDWmJzdEZYUW1IQVR2MThtYXBuRGZaQVRMMkpOYllPZy15S184YXUxWnJJQVc2RUktN3A0WVlOYVEtMW9relBTa2JyZXdQMVF5MGpzZHMtWG84OVM1aGRPUXFIZWxTR2tuZ1Izd1R4RmZmeUhrd3hmN3Examl2RjBhODhTMXh0Uk9DU0VJUmFSaGVqb2ZhTg?oc=5",
-   "date": "Sat, 05 Dec 2026 17:57:11 GMT",
-   "vu_le": "2026-12-05T18:10:34.467065+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How Low Can Bitcoin Go? Historical Trends Point to $40,000s - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVl9MNnE3NDJIencyNjVPbXlZUWNhQzJrQ2JPa3V6MTFUcy1HUl9JSWd6RGxwRUx6SmJuM2ZrcEdRSkswVUpHa0d6UHVqMkRVWW9oLVctbE9Wd1FBaFdqZlpNRjVKNlJ6RzFpcFhfQ2pLNVNlMjFkay1Ndk5YN0pxbmVIeFg1Rk1tTWlwVTl0aGRkeHZ1QnlnZlZRbklvdHFIQ1pRemJQdkxjTzIzX0tjYlJFOUJFZURYb2c?oc=5",
-   "date": "Sat, 05 Dec 2026 17:00:07 GMT",
-   "vu_le": "2026-12-05T18:10:34.467065+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic, PBC (ANT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5UUFyQWdybG9hRVd3Tk4wejYtcFVkdXBXOWxDWnZRNVJZZFk5bDFjQ1VFUGxpd3lIZmZtQ0JsOTBXTHZTcUdLSjJHSW9JS012?oc=5",
-   "date": "Sat, 05 Dec 2026 15:50:31 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's What Anthropic Stock Is Really Worth, According to the \"Dean of Valuation\" (Hint: It's Overvalued) - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPamRYdnBHWEw5QWJBT0s0bDRpemxGYVBhUXNLdnVLc1ZYSDducnVROW1Ha0VhVG5HWUh5Tjh6WUJabDBWYkFRTngyejVKYWlmcmw1aGlpZjJEbXpqeDNxWEUtTGNiY1V1cE0xR3FQTlFOem5wTHgydnlsSTlJckgtNjJBLUZnN19pOE5qbkVMLThRQm1hd1VweWRfTFVkX2RqTmNOQ2xQY0E1M1NGNHFoSzU5Y0Y5TFFmeUZ2N2diM2JMczc3dmdYSWtWMy1DM09wTXc1Ml9UZ09fc3lDN296dncxQlI0NXJwekJucWZzc2dWY2lESHNid3RtelB0NUg0c3ZMSGxEUjRvdFJaUmc?oc=5",
-   "date": "Fri, 04 Dec 2026 18:47:15 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
   }
  ],
  "erreurs": []
