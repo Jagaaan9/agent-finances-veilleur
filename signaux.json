@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T06:20:36.516645+00:00",
+ "mis_a_jour": "2026-12-06T06:30:36.379475+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40604.51,
+   "prix": 40687.49,
    "devise": "EUR",
-   "jour_pct": 1.76,
-   "mois_pct": -40.04,
-   "volume": 42.46437757,
+   "jour_pct": 1.97,
+   "mois_pct": -39.92,
+   "volume": 43.39747751,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets - www.equiti.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWgwTHBKbkVna2pqaUNLd2ZUY2t2WlpYSlc5OGhDUFE2bHNuYzZGMGRIaEdSY0RtN2piSXNCd1EyTC1WNXpYS2dUUXQ2eDdSUGJ1VHVQcV9PRlhkQWdsVHI2YnJPSWRUeXJMN08tQUpoZ2dUbGRMQ1FDdVJGZ3MwUHNBNGVieExYdUpvbHhfM2N2WnRHdW56aXJLTkdlcUdJMUluWHotcllVcTJubWNSUFJQd2Qwd29IekQybGxRS1JVZw?oc=5",
+   "date": "Sun, 06 Dec 2026 06:23:34 GMT",
+   "vu_le": "2026-12-06T06:30:36.379475+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Markets Rally, But Vama Industries Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWDB2b09mcVZlQnEtNGVseF9uOWRHbUg4NGV6UEQzYjdlNG5Tazg4dmJLTTA4TW5heUZYcVo0YUJZeDFETUpKb0R1T3l3d2V1dHZQMDRuQXFaZGNpMU9CRkl2NEM0aGxTM3JFelQ2R0RwS0dEVDg0VUViQnFoZGM4akxTUlZPOU5kMzNOUzZLNE11WjUzemdPVTl2TkxPX09DRjBGZUNTOW1TYzkxQWUyLWcwNW1JV2JWOV9aSmJRQWNTSDg?oc=5",
+   "date": "Sat, 05 Dec 2026 12:10:03 GMT",
+   "vu_le": "2026-12-06T06:30:36.379475+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "DAX Will a dovish ECB trigger EU stocks rally - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaWZJUmhjSm94UDNVbXJvd1MzazRiWERMd1hZd3FMdERxQkNuUDhhZFRNTU5BZmVGV3ZKVG9GM202Ulo0QTdpOWMzcHBLSEdkc2NvU0hfblZuMVYzZUlieENJcUtnbXRVdHhxQXpoTE1GOEFrbjB3VERrUzdwRTBJcTVtR01rNmNua1NGVWtJR1I4THc?oc=5",
+   "date": "Sat, 05 Dec 2026 17:02:42 GMT",
+   "vu_le": "2026-12-06T06:30:36.379475+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Crédit immobilier : le taux moyen bondit à 3,66 % en novembre, le marché bascule dans la récession - Breizh-info.com",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMkoweHRpSktqZWZlVDFURVZMUElBRzZydGFacFAxZjFCLU9zU2UtTWZnLUZ1N3RocE1aYlBmUWlpWnd5RXV4TEs5eEcwMmxEMnRKV2NiYU9rdks3d1M0WGlPVWpDdUI0UDJGY1JrR1RabDRSWFFXa2JzTTZHNWxFRVlqdmY4Zm9UN3JBUGw0VENCb3ZCaWJvc0VDWWV4RUxIbk8tcy1KcnJRbVZ6elpjVnpZaEc3TTQ5TGRsQUQ0YjR5VkNBd1dyOFhLSS1FMDg5aGlkekpR?oc=5",
+   "date": "Sun, 06 Dec 2026 06:22:30 GMT",
+   "vu_le": "2026-12-06T06:30:36.379475+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Et si vous preniez les commandes d’un F-16? “Viper-Unit”, l’expérience immersive - 7sur7.be",
@@ -6439,34 +6467,6 @@
    "titre": "Fed interest rate outlook set to test US stocks' fragile rebound - Charlotte Observer",
    "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRTc3SjRPSTdGN1R2NEdpNllGek9VMGUybVRQVU9jOUM1S1FoalJZbFltelc3SUF2ekp1VnhkVlFtVjA4UXdOLUtwdGlJd253Q1ZOQ3ZUdmk4Mkw4UHcwRHZqNTZaSEZwTDJBZ19TUnlJekdwSHM3MA?oc=5",
    "date": "Fri, 04 Dec 2026 21:19:00 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine en légère baisse - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUGx1QXhwR3l5YUNYVUVZdk1odzd2Wm9Wc1FEZGZxVEFxTGpmOTdtcGxGRjNxUE9vVHExUjVQMzItcVk2TVNqS050UDZ5eDFHN19lUURHdFZTZkpFVmloMHlGNFpjc1k0VkczSGxZQUxFUXhrY2VIY0xrQVRaYlJrU3VKQUNmdjVtZVhEby1HenU3SVdyR1dQT1BqWERqdWkySk1UYlM4MUFJTmR1dFN3elpmRk1peWN6ZXotaWZ0cHlHaUMxY3RlWFkyaXlKei1yQ1lHa1ZFS2hTV1UxZFd1blVHNA?oc=5",
-   "date": "Sat, 05 Dec 2026 05:54:00 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "David Amiel appelle à une \"coalition\" du centre-gauche à la droite républicaine - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOa1BLMzFIeWc4dng5ZThRZkJFZENNNHItQVZ5eUwtT1FwNXJUSHFfd0lDTmMwSDNSeHk4TUZvUjliVWgtT254eDUyVDFIVUstMWhnYzJVSlRjWWMxN1RZMUtTWTQxbl9kSTRPeFRmSDQ2bFV6cGxPMXgweWNSV29PNzBDdHZZY0ZwYlZxZVVtQUdxMDBzeGdvN0w3ZkUyb2tHTnpjanN5VDYtZExZeDJIaTJYU2lIZHJ2eE9tYUZNdkp3SkRlZDJ3bk5uSm9TenN5Rm9TaFNZMTRYaWdMLV83NHZvTVhudmRFOHdxTUdLUHE3c3huTlcxLVpVQzR6UUhlbE9ONEpRNV8?oc=5",
-   "date": "Fri, 04 Dec 2026 20:53:00 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Suisse à nouveau épinglée pour inaction climatique - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX2hmbWlBNHFGQ3RYUGo0YVNMOUQwVEphek1iSFAxOFliZ1hxamJWZVJGbzB1VWVGcmRBd1dXRUE1ZnpPbm93YUNQNi1lSGVaZzdLanYxcFhGTkVKNHg4VnRsdkliV1hjeDM1Wk8wS0FYdjAyOHMxZF9GMThqV2RnMG8yRjVVZXRwZHlsU3F5RTBEdUZyTmV0QlFtR0dfWGI4Q0ZIWnhTWkRnNlZXUnJZMER0N0dkMDJXZERWVXhveTY3ck1wcFRiWkg2UFpQMXlfVnJwQjVjTms2T0U0c25Uc1VOb0V1VWoySUhLck85ZEQ?oc=5",
-   "date": "Sat, 05 Dec 2026 02:31:00 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Crédit immobilier : Avec des taux à plus de 4 %, les banques réclament aussi davantage d’apport - MySweetImmo",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV2JQR0hzQTc4Nk9oVGZqWVlkOUlhVWxiTlF1SGk2eTlINm5FbjdBcXRuc2lwelRudFl1VVVTTkJKQzViVjJ1WEl4TGZfdUk2VzJ4aVVCcEI2YmZ1VHpyYTNDLWFDT2hkQnNjNGJTTlpmUkpFaUkzOVlsRHN0UjJ6Qy1sY1ktMzM4em1pUHZQdWRIOGxoSXFZN0pBV05EUQ?oc=5",
-   "date": "Sat, 05 Dec 2026 11:28:25 GMT",
    "vu_le": "2026-12-05T18:00:37.230414+00:00"
   }
  ],
