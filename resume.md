@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42587.96 EUR, jour 6.73 %, mois -37.11 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42473.76 EUR, jour 6.45 %, mois -37.28 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance UK
+- [Chine et Asie] The Case for Selling Chips to China - The Free Press
+- [Résultats d'entreprises] NBIX Stock Slips As $2.9B Soleno Deal Triggers Fresh Drug Safety Warnings - Stocktwits
+- [Pays émergents] ‘Next 3-4 years will be about wealth creation’: Harish Krishnan, CIO–Equity, Aditya Birla Sun Life Mutual Fund - The Financial Express
+- [Pays émergents] Friday Morning Briefing: Asia Opens Mixed, Oil Below $45 - NDTV Profit
 - [Banques centrales et taux] Prévision bitcoin : 34 % sous la moyenne à 200 semaines - CryptoTicker.io
 - [Intelligence artificielle] Broadcom expects AI chip revenue to reach $230 billion by 2028 - Crypto Briefing
 - [Pays émergents] Nigeria’s small businesses: research reveals which relationships matter By The Conversation - Investing.com South Africa
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] TP ICAP Midcap à l'achat sur Stef malgré une consommation en berne - Bourse Direct
 - [Banques centrales et taux] Le prix de l'or clôture la semaine avec une forte inversion à la hausse, les experts prévoient de nouvelles tendances - Laodong.vn
 - [Intelligence artificielle] Nvidia Tracks 100K+ GPUs, but Huang Calls It Incomplete - shattered.io
-- [Crypto] Dogecoin price on Dec 6, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Crypto] Crypto Analysis: Is Selling Pressure Back in Control? - FOREX.com
-- [Intelligence artificielle] 2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - Yahoo Finance
-- [Crypto] Bitcoin (BTC) Calms at $44K, This Altcoin Explodes 55%: Weekend Watch - CryptoRank
-- [Marchés mondiaux] Why Did Google Stock Jump 7%? Alphabet's SpaceX Computing Deal and the Return of the AI Trade - BBN Times

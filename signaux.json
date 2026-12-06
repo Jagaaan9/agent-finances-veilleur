@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T13:40:36.465165+00:00",
+ "mis_a_jour": "2026-12-06T13:50:40.518931+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42587.96,
+   "prix": 42473.76,
    "devise": "EUR",
-   "jour_pct": 6.73,
-   "mois_pct": -37.11,
-   "volume": 346.1911446,
-   "volume_relatif": 0.61,
+   "jour_pct": 6.45,
+   "mois_pct": -37.28,
+   "volume": 355.79611192,
+   "volume_relatif": 0.63,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PcFdPSUh6dUo2TlBYVkt5MDItTVVzZkJJU0FEbmNhVVdaSEZlaEtsNTVxbVExOWpFWFk3b09mN1RRZkd6S19CbERjZVRoUDFNcHJ5VWxIMU9PdXM?oc=5",
+   "date": "Sun, 06 Dec 2026 10:29:26 GMT",
+   "vu_le": "2026-12-06T13:50:40.518931+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "The Case for Selling Chips to China - The Free Press",
+   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tb2tHamZSc095OTA0TzU5VmlUelMxQVpHTFZldmRGcWNYMVh5ZnZVdVRVOTFvVl9EbTh0T2lkWlJWMDduRTB6NDZ2T0t4cEFpeGVWaU94Skg1TEtNWXhGTm1tVzdWQkVmM3E4?oc=5",
+   "date": "Sun, 06 Dec 2026 13:00:12 GMT",
+   "vu_le": "2026-12-06T13:50:40.518931+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "NBIX Stock Slips As $2.9B Soleno Deal Triggers Fresh Drug Safety Warnings - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdHhpMEtDcTVRQ1dFdjVtLVdSUGRzS21nR1FqZlg5WUdxOTZpZVU3MldEQURER2FJSHU2NlhSa3A2dW1iU1NzNmNaXzc5R1FaM0JVYXgyUnhYaHBBYWc4MGZvakJ5bmM2OHBXZ2xLRm0wSVpTZ2RvOVJHaWIyMVBCaTV1YU5CZ3FpdU9PZlFmY0t3U05zc1pwSU9ITjltbU5mS3dMZGxHaGVTS2JtMHVQNHpybTJjd1hGZElXVHYwN21CbEtJUEhUdUEycE5lN01NakZR?oc=5",
+   "date": "Sat, 05 Dec 2026 14:16:44 GMT",
+   "vu_le": "2026-12-06T13:50:40.518931+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "‘Next 3-4 years will be about wealth creation’: Harish Krishnan, CIO–Equity, Aditya Birla Sun Life Mutual Fund - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVWZkVzJsVWFYUkZPWUVmSTZkbzlHaEY0R1FHTmNibGdmdUpaNmxXTElpSnUxT18wRmZpWl9OLU9UZnp5VmFhTmVPZHJtWlQzOFZYNnRmX3VfYllabUZKTkNkWEd3eEs5T0J5QVNCblFNU0s1MFQzZU9LM3dTaWRPUUlfT2tQSWF3VWlKeGo5ckZ6aDliN0xIRk9mY2RCVEhfVUFRYmlYU2lmOUxURWtMN2dlRkh5YjRIcTlUUE85RnhUMjdhWTRUTWZLbWtLMnhHY0dtRGRLTnBMZzlicnE5TEhJQWVwWG1lVWpVNkhnSnNHd9IB-AFBVV95cUxONDQ5OFNHUmRWaVQ3X1luRmJqemc2amd0WTB5LVVzRFFVc1ZNLU9OcV8tOUtkdlQ4aWx1ejhPRU5vN2VUV21rV2o1M3NCVWkxRTRxWV94MU43V2hrbXZjNXRfU05vaTRWOWtxUkZqd3gzNF9fWlZad2NoZmQ4WUtwUTFXVHZrQklNR3FJRXZQTmc3Tko1ZUVrdXdXeHY1dEJndkpHdnlGa2dHUmVsTmxTb013SzRWa0E3RTdKMDhraXdGc2lQU0NtTDJ2VlcwQmJOb21QVnJxeFlpZVZhOFhQMXU4bENWVlQ0ZXdkalU0b2FWYkNtZExWaA?oc=5",
+   "date": "Sun, 06 Dec 2026 13:36:26 GMT",
+   "vu_le": "2026-12-06T13:50:40.518931+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Friday Morning Briefing: Asia Opens Mixed, Oil Below $45 - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXBUNEY0NlpnMHJoNGFObFBmbFhvMTZOMXd3WV8wckRvWjlEc0dfWlVHbDEtRFpkb2RnaXJJVVlCclNpUmF6aDdaZFZzWTF4eEdzd2N1STVLUFpOQzZGZ2Nxdjg4TDlKakZWUXFNWjFXX2UtdHpTenFUVnFDejNtendvQjBtekdldkdvVldiT0pEUjlRTUVDbGN5NlVCekktRGlV?oc=5",
+   "date": "Sat, 05 Dec 2026 22:14:47 GMT",
+   "vu_le": "2026-12-06T13:50:40.518931+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Prévision bitcoin : 34 % sous la moyenne à 200 semaines - CryptoTicker.io",
    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeHRpZXFZMlpGaVZsQ3kzSjc1XzdtZVczTTUyQ3pGQWd5ZXd6dno4UGVoWmkwMEtnYU9CVU1uSHRpc0NpZzRaeHBjcnQtaFJtVlg3UFhsMnEwbG1pQUtsQjZWWmstcUhOb0VZRTJkQkQtRWlEaDgwTkZveHMtWXUtVlZDNEg1Zw?oc=5",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0RCMjdqX015R2NmVHdBcFNBaVBpOW9LZGVEaGI3WDVhTS1EV2tTU0ZfaHpIYWI3WkhzeUozX01DUEZMb2NLbjRGdVBaanN4amQzRTBoV0VPbjRTeVFQZjM5M043Sy1fTXViUHBRMWhTZVJYMi1JMFlWT2xKM1BaMTRmRkJxMEtvNGd4Y1dqaDRNNThidmZYMmIyOEFUaUpjVDBDMEVrYw?oc=5",
    "date": "Sat, 05 Dec 2026 23:15:00 GMT",
    "vu_le": "2026-12-05T23:40:34.508499+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Supply Deal Win Raises The Case For Redwire Stock In Defense Drones - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYzhvMzlGRUZHNHp1T2dWTldYNTllQlllQ3g3V2k3VVMzU1dfZDlwVC1Ka1pkRWoxRVZ0VTJyY2tBaE9RSWJQYTVJdUFwa1VSSEc1cDlFMlNMeTlaNk9yNVNYOWxiOGZROHR5cnlYX0Yycm9seEpXLXAyUTA5QmZ3ZjEwTWZwbmpPbHZ1SkxHWUZzNGhMMUJr?oc=5",
-   "date": "Sat, 05 Dec 2026 23:10:27 GMT",
-   "vu_le": "2026-12-05T23:40:34.508499+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ29XVEk1ZVh4ekJDTmswQndWZks4YmhrYk9ya3RhVXNuWWduSHZvdHZZU01YaHROQ1hPTXFnR2dmYXpHZ25qaWdQMC10WklrdG9ZaGhIVVZmWVoxOGxNVlB6bzdyVjRFeGhGbU56RkM1eHctbi1RLTN3MkdnU3hNNlRrM3ZRWUwyWXZjaVY2RnQxZHFGV2Zqb2VDbWZvU09KR3pKWkdxeTBabldhV0V3SGd4TQ?oc=5",
-   "date": "Sat, 05 Dec 2026 19:12:09 GMT",
-   "vu_le": "2026-12-05T23:40:34.508499+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsQm5YVHdGV3M5bk8zM1l3aEJPYzRtNWxoZHkyWjlRTFh4SzRlV1VKcVVCelVRaWtXWXpFY3d4MDVmVFpvLTZzdktNRzIxQWtWOWtTSVFDTjVveGdxcUdsYzlSQ01TSjlkcS1QVkw4TS1QUQ?oc=5",
-   "date": "Sat, 05 Dec 2026 23:01:51 GMT",
-   "vu_le": "2026-12-05T23:40:34.508499+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "HDFC Bank Limited (HDB) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfTC1tcWw1RkNEZXZBYTlreVZ3VEZPcHVNWUpyQVNFbll3clJ0X25NeU9BMUUzR3VhcEw0dm1RT3JXckhoVHJVdVZCRHg3cF85?oc=5",
-   "date": "Sat, 05 Dec 2026 09:43:47 GMT",
-   "vu_le": "2026-12-05T23:30:35.103194+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China imposes new robot export controls as tech rivalry with US intensifies - The Star",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOFBfRWloVi1OQ0hnWEVoWVlnMXVjMW5xNEwzOW1Mc3BwUkdoaDF1R1g3ZEMxMU5fcW90VVBkMTRMQVY3ZDJPMDJzRV9JcWd4ZXlwNjRudnZzdzM3TlpXZjY4VUM0bmhLRzBPZndqN3pzWnZRNzVSamNYaUFFbmJQWjBDWDFJaXd3VHpJT0lxR1ctRlNYV3FidnFrTjN6NWZxUGpIdFRzbzJHQXpKdE9aY3BCeFYyVVNlV2RWOEhleDVxcjZlQnU3ME55NzR4OS1oNHhJSg?oc=5",
-   "date": "Sat, 05 Dec 2026 12:00:00 GMT",
-   "vu_le": "2026-12-05T23:30:35.103194+00:00"
   }
  ],
  "erreurs": []
