@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22272.53 HKD, jour -1.17 %, mois -5.03 %
 - SSE Composite Index (SSE:000001) : 3618.689 , jour -1.24 %, mois 0.37 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
-- Gold (TVC:GOLD) : 3806.66 USD, jour 0.31 %, mois -6.88 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08229 USD, jour -0.04 %, mois -3.52 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42735.74 EUR, jour 7.1 %, mois -36.89 %
+- Gold (TVC:GOLD) : 3810.81 USD, jour 0.42 %, mois -6.78 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08215 USD, jour -0.05 %, mois -3.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43011.9 EUR, jour 7.8 %, mois -36.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Cours de l’or : un deuxième gain hebdomadaire à l’approche d’une semaine de la Fed anticipant une hausse - FinanceFeeds
+- [Pays émergents] Ratatype, The Typing Tutor with a Ukrainian Team, Has Grown Its Service Revenue More than 50-Fold Since the Start of the Full-Scale Invasion - FinancialContent
+- [Pays émergents] Daily Voice: Earnings revival could fuel 2027 market comeback, over 15% returns possible, says... - Moneycontrol.com
 - [Anthropic (FR)] Wall Street entre dans l'ère des transactions de nuit. - Vietnam.vn
 - [Anthropic (FR)] Le gouvernement américain veut contrôler les avancées de l'IA en cryptographie - QUB radio
 - [Marchés mondiaux] Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg
@@ -455,8 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Baisse des taux de la Fed en 12/2026 ? Pourquoi les marchés anticipent désormais une hausse - WEEX
 - [Crypto] XRP price at Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Banques centrales et taux] Ralentissement de l’inflation en zone euro et robustesse des données américaines : le dollar s’annonce en hausse avant la décision de la Fed - VT Markets
-- [Banques centrales et taux] Action MU 727,08 $ : Fed et Broadcom mercredi - FinanceFeeds
-- [Intelligence artificielle] Macquarie Stock And Other Lenders Backing AI Data Centers As Chip Curbs Bite - Yahoo Finance
-- [C
+- [Crypto] Dogecoin price o

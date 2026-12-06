@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T23:40:36.194413+00:00",
+ "mis_a_jour": "2026-12-06T23:50:36.610010+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3806.66,
+   "prix": 3810.81,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": -6.88,
+   "jour_pct": 0.42,
+   "mois_pct": -6.78,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08229,
+   "prix": 1.08215,
    "devise": "USD",
-   "jour_pct": -0.04,
-   "mois_pct": -3.52,
-   "volume": 3192,
+   "jour_pct": -0.05,
+   "mois_pct": -3.54,
+   "volume": 3896,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42735.74,
+   "prix": 43011.9,
    "devise": "EUR",
-   "jour_pct": 7.1,
-   "mois_pct": -36.89,
-   "volume": 606.57718911,
-   "volume_relatif": 1.07,
+   "jour_pct": 7.8,
+   "mois_pct": -36.48,
+   "volume": 607.02651949,
+   "volume_relatif": 1.08,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l’or : un deuxième gain hebdomadaire à l’approche d’une semaine de la Fed anticipant une hausse - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83UWVSWS12WDYtT3g2M0NScDZtazdRTzcxNE1EYldFX1EtbkUzeWNaZ0xJZ1U0cnNucUUxM3hzOUtxNk1sRXdJSUhVTzhENVctbzZMS1pwVVJNenZZTkxHMnRDa1VzNG1xRXU0TW9HNTRmYTg2akh3?oc=5",
+   "date": "Sun, 06 Dec 2026 16:05:07 GMT",
+   "vu_le": "2026-12-06T23:50:36.610010+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Ratatype, The Typing Tutor with a Ukrainian Team, Has Grown Its Service Revenue More than 50-Fold Since the Start of the Full-Scale Invasion - FinancialContent",
+   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOd2hHeG92REFXS0JjSk5FRlg0Q2EzSUNIUl95c1BRSEdWUUlzN2pCTm9EVVdORmV3T2sxNFh2dVhNRVA1V1NicnpYXzJsMUxLRHhRbnRoYTF3NXQzNnJXTUlSZGRGT080YWJoN2lIYVdWNUxyaWwxWVM0NVJlZXI0SnBENjI3TVhqVy1qYk40NGtJcXRraVQyYkxIMnlJeUdpTGhrTjlwSTQwOGllQk9pa0xQRk43dWN1SmFocGNPdHJpLTk3YUpUbXZTNEQ4YVFQdWx2R1BCUVh5RzR3SXlaeWV3YzFkakppQ3dtdkszdXZPaWFwNFhkQzA4Wl85RE1qQmExRU5HNWhSRUxxZnZsYTYtMDlsZFNGZGdsUGU0Q2N5NTNZUm1uRzJJQTJHTXdF?oc=5",
+   "date": "Sun, 06 Dec 2026 14:40:00 GMT",
+   "vu_le": "2026-12-06T23:50:36.610010+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Daily Voice: Earnings revival could fuel 2027 market comeback, over 15% returns possible, says... - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPUUFHS1ZYM2FoS3liQXJxQ2pBUzA0X0FUbjFLZG1xWFNOUVBYTTlPbWpCc0EyQlJKWEFCWmUxRHFLekJHeVowV2RUT29pM2RSYmNiOWpPTVdDa3ZCVmNUZFpkdTFLMnVCdGc2bjlaVWptb0hIYVlzZHJIdk1GVUFKdHBBT2VOV0tILUFuV0ZYSklMbjVNYUtIbGlqU0k5YzJGQk5abHlFVTRXVnlrTmVnQkc4YUdQVkh6MDVrWlFxa2JSaXU5UUpwZVctaFBjSmNPM3FJVHVrVFpWWGFGUlFZcHpZQ09ORVg0Uk9PSjcyN0VGWUdWRVliRVVtM0Y4ZUlrQ1hXQlpDOThKdnZKaFNv0gGPAkFVX3lxTE9RQUdLVlgzYWhLeWJBcnFDakFTMDRfQVRuMUtkbXFYU05RUFhNOU9takJzQTJCUkpYQUJaZTFEcUt6Qkd5WjBXZFRPb2kzZFJiY2I5ak9NV0NrdkJWY1RkWmR1MUsydUJ0ZzZuOVpVam1vSEhhWXNkckh2TUZVQUp0cEFPZU5XS0gtQW5XRlhKSUxuNU1hS0hsaWpTSTljMkZCTlpseUVVNFdWeWtOZWdCRzhhR1BWSHowNWtaUXFrYlJpdTlRSnBlVy1oUGNKY08zcUlUdWtUWlZYYUZSUVlwellDT05FWDRST09KNzI3RUZZR1ZFWWJFVW0zRjhlSWtDWFdCWkM5OEp2dkpoU28?oc=5",
+   "date": "Sun, 06 Dec 2026 23:44:28 GMT",
+   "vu_le": "2026-12-06T23:50:36.610010+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Wall Street entre dans l'ère des transactions de nuit. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HVWhhYU42Q0dPZy1tTC03MjJMRkdvUEtKYVFvM1VnN2pReEF2MkdXRHoxUk1jdVNtZ2xvaWg5ai13b0NNXzdaQ2hLWXd6QlVHelRCeWg4NHRQVC1sMVAwRWxzRVRxeW9DemhHeXBNYnpWcU9vUGFhNlFZeThCQQ?oc=5",
@@ -6446,27 +6467,6 @@
    "titre": "Early retirees say soaring stock market volatility has clouded plans for the future - Business Insider",
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd05DN0FBTjhCT1NoNXVtWWFZUW9Lc05WOFMxNlpTanZZOTEzekFZRnUySG44cTRUaEZJMmtKUWVZaG5mUjUwSW8xUXhNSWFVWm11MTY1WHY5dm84WjBONE1TeW1XZ1h1NlZoZ3RoZlNVZF9HSlNHRUJidVZLVUVLNmhUb0tzaGx5SU1LYmI0MTRMQQ?oc=5",
    "date": "Sun, 06 Dec 2026 10:10:00 GMT",
-   "vu_le": "2026-12-06T10:20:40.753541+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shared power banks can now be rented and returned across Guangdong, Hong Kong and Macao - 联合早报",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFRjb3RLWmMwZUxRMUJGQmxCRHJIaGhiOVpKbzgwVzU4V0FWY05yTEs5SVYxM19VbWlES2J5MFpwSUY5cTdDRkd6RjQ2R3V6R1hSYjZReFY0WHcweThZbkxESFhPSTRvckRBeE9pa0V5YzZoSnRWcW9QRWRwSlo3Z1dNNWdBdjJ6US1WaFlrMnFtWDRuelRENmNCVjBGYXhoYXFtVWRyQXVfdi1RemVnck44d3EtSmE2cS1aakdzX09fWHo1?oc=5",
-   "date": "Sun, 06 Dec 2026 08:36:29 GMT",
-   "vu_le": "2026-12-06T10:20:40.753541+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Pan Shiyi Net Worth: $1.1 billion (December 2026) - CEOWORLD magazine",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuWFBCTFhQeEZKeFpjTkp1Nnc2NG5mNjVmSGprcFBxX21LN2NUZm42UFQ4aTNFVE9WQnA3X3dxdXRMRUt5RF9nRTlFMS1rNG9LQkt6V3JXdVlzUVk?oc=5",
-   "date": "Sat, 05 Dec 2026 21:30:00 GMT",
-   "vu_le": "2026-12-06T10:20:40.753541+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "US stocks struggle to hold gains as AI concerns return: Weekly Market Recap - Beansprout",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUb1JuelBNWmFHQ3luQXJuNm9vMnNXNnJLdDJjWXdFcE0wWGFMWVNCUDR0Z2lJc0JNTnBwdmdPd1FGanYyRkZmNURVQnZYWm9OTlpvcHZySmFCelBjMzZsaA?oc=5",
-   "date": "Sun, 06 Dec 2026 02:18:51 GMT",
    "vu_le": "2026-12-06T10:20:40.753541+00:00"
   }
  ],
