@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42664.44 EUR, jour 6.92 %, mois -37.0 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42645.68 EUR, jour 6.88 %, mois -37.02 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois -3.45 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois -1.54 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois -2.92 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -29.2 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.63 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - The Motley Fool
+- [Pays émergents] Citi explains what fund managers are buying into year-end 2026 - Investing.com India
+- [Pays émergents] Property party is over for APAC ‘moonshot’ billionaires - Money Management
+- [Crypto] Bitcoin supply in loss climbs to 55%, a level tied to past bear-market bottoms - TradingView
+- [Crypto] Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff - 24/7 Wall St.
 - [Bourse de Paris et Europe] Bourse de Paris : les actions à suivre cette semaine - Le Revenu
 - [Petites valeurs en croissance] DIA (BME:DIA) Stock Could Be A Bargain On Cash Flow - Yahoo Finance Singapore
 - [Petites valeurs en croissance] MaxLinear (MXL) Stock Could Be 23% Overvalued As AI Rally Lifts Shares - Simply Wall St
@@ -454,7 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Steadies After Reassurances Over AI Encryption Threats - Bloomberg
 - [Anthropic] Anthropic Stock Rose 7 Days in a Row, Up 53.8% From Its Low - FourWeekMBA
 - [Marchés mondiaux] Share Talk Weekly Stock Market News Review, Sunday 6th December 2026 - Share Talk
-- [Banques centrales et taux] Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l'épreuve la fragile reprise des actions américaines - TradingView
-- [Chine et Asie] Opinion | Why UK and China are better off cooperating on financial services - South China Morning Post
-- [Intelligence artificielle] Follow the Smart Money: Billionaire Investor George Soros Was Recently Buying These 4 AI Stocks - Yahoo Finance
-- [Intelligence artificielle] Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist
+- [Banques cen

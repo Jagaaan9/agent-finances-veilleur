@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T19:30:35.359090+00:00",
+ "mis_a_jour": "2026-12-06T19:40:36.261027+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42664.44,
+   "prix": 42645.68,
    "devise": "EUR",
-   "jour_pct": 6.92,
-   "mois_pct": -37.0,
-   "volume": 516.56511035,
-   "volume_relatif": 0.91,
+   "jour_pct": 6.88,
+   "mois_pct": -37.02,
+   "volume": 523.34737834,
+   "volume_relatif": 0.93,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUHZqdnd4NjVQZGNTWGtla1RjTm5uelp6M1ZmZnZlU1h1ZV9pSmZRMXh2SWNBQUx0ZGdqd0tYWTZFNHRJVVVKaVdMZHRFWERxbDRuLXJKelphT0ZLTGlZQkcwQzVTenJydzN6YXR2azk2N2h4VlpXWDYtUUVGcHBacER4UkFRVE0tOE1VekhZRDk3NEU1MU1XdURtb2NLWXI3cklTbHlPd0tFWHZrZW1nSEIzRUctSHlZUTBPVEdfU3pSdw?oc=5",
+   "date": "Sun, 06 Dec 2026 19:34:48 GMT",
+   "vu_le": "2026-12-06T19:40:36.261027+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Citi explains what fund managers are buying into year-end 2026 - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzhVdDYwcmw3eVFSWXh4TDlsTzZEbzBzcEtOQ0RnT05pTXd4NUNYYVhqSkoxV2UtN2h2dTZ1QjJnRDhIYlFTR1oxa3RqVjRrSUdxRkJ1U2VJM25YdFNiTEJLQUU2eDMzWEhhVXNTN2hKUEd4MmE0ZkFxdnptVnFIZzljLXpUYnU0V3FHUzFwVl9jMzRjTC1EZjJNdmZncGthMDhCV1pFblRyTm15MjRaalQ1cTFtQWtz?oc=5",
+   "date": "Sun, 06 Dec 2026 19:34:43 GMT",
+   "vu_le": "2026-12-06T19:40:36.261027+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Property party is over for APAC ‘moonshot’ billionaires - Money Management",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObDlMRTBqU1RnQ0lJVTJiRkNjZjdMenNwVHpIbTR1YmtQT2FTTmFMekRiRWxnNXFraE5kd29VZUJyN1dhUUxVZ0ZQcVJNand0dE9TNjBEdHlyQ1pFRkdHU3VEQ3JIN3RmdkxPcVdBLVZ3WC1ENU9YdlZkT1JCcDZodnAwZkNHZkk?oc=5",
+   "date": "Sun, 06 Dec 2026 19:33:50 GMT",
+   "vu_le": "2026-12-06T19:40:36.261027+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin supply in loss climbs to 55%, a level tied to past bear-market bottoms - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQc1Nxb0NtblhNUFk3TjMxSVpVbDZCY2VmY3ViS0FBcExNcUF4azMyZ1pMSUNzNWdfN0ppTlRTeUJDRm9ITGRjV1FwNXk0LW10dTlYelYtblA0SWF0NGJsZkVXajJvZnZXNDBNTGxDdXFvZDB6dWtmY0tjd0dGOGZ6OW56MF9yejBzQWw4dk5nYkNiNjZ4clQyNjRDOGZ2SGVfY0d3REtKX0RrdUQ1OXRnZUZXOEhHaVZJdHdwVURQZ2Z5VDduMldobDJDLW52bkxlUml2X0F0Y0I?oc=5",
+   "date": "Sun, 06 Dec 2026 19:20:48 GMT",
+   "vu_le": "2026-12-06T19:40:36.261027+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Could Bitcoin Go to Zero? Gemini Neon Responds to Peter Schiff - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa013dTBzZW9yVXNIaE1qTm5HbERLX0FUeUJGdVJyeVlSVER6YS03aTBZZEdQc0NpZUtjVlFMR192OE1iaU8xNi03Wk1IbFlhMl95bHJkeXllcWVDQnZTY1IzVTRLYnhDVm5tM0JsSmdUN01ibDVQQmxOT2ZzdVdtZzAySEpNT0dKMWx6TjdqaHV4RVFBaFppSFFEdzFLSEVYNzdsZ1g1UElnVmxJVktVUVVNMk9tWGlmMGh3Wg?oc=5",
+   "date": "Sun, 06 Dec 2026 19:37:00 GMT",
+   "vu_le": "2026-12-06T19:40:36.261027+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Bourse de Paris : les actions à suivre cette semaine - Le Revenu",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01ZlZoNmZibGJ5anJicm5kZ3RYdWtjb3VBb1hRUzBaX0cyXzVhY0oxTy1sMmpYX2EtRTFrRTN4MU1LeWo1OUNsTGRpaTMyV2syMlNtRWswWHdaalZJcUltdTZ6a1NfLXd1ZDlkeHNrMy0wOW8?oc=5",
    "date": "Sun, 06 Dec 2026 02:33:00 GMT",
    "vu_le": "2026-12-06T06:00:36.333537+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SK hynix upgrades Japan operations to advance custom AI memory - The Korea Herald",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LV2c3dTd5amR5WER4c3RrdEk3NWhmWENhcTh4YlJ1XzZGOHBKeHZaek5EYU02TnlRZTJIaFRkSVJnVzAzT2loN01aMktkazFwckF5QlBxNA?oc=5",
-   "date": "Sun, 06 Dec 2026 05:34:57 GMT",
-   "vu_le": "2026-12-06T06:00:36.333537+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Actress Samantha Ko finds comfort in Nanjing dumplings from her grandmother's kitchen - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2ExTkJMd3o0b1BzeUs4YzN1N1dTYnh6NkZ1SnNaY25Ed1k4UElDUDlEX0JycUhBSlVpbFRac0dWSWU4aHYwU1BZMC1xSjBvVnA4TVk4dUdlR0N2MV9jYlZGRUR0NVhfdEpoOVd6X1U1X21iNmVvcUVJNHlEMnJtZm9MWXgxaW1zWVBka3dJelNiZl9uT1BrTFVJWnZob0U?oc=5",
-   "date": "Sat, 05 Dec 2026 10:41:33 GMT",
-   "vu_le": "2026-12-06T05:50:34.822908+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Revenu actualisé : OpenAI en fait son indicateur avant l’IPO - business-times.fr",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wb2JQcFpjbjNaQVh1aGhVUGtBMG8tSFFJVDk3cGFoZjBtMHZyUHRkYVZvMUJWXzVEXzgtQmo5ZGhvd3RWeUxqZnB4SkI3OFhaOWlFLTdhZlRYWFE3LWdOQ3hNb013dXBHWGxuYktGVmNmbkJLdXdN?oc=5",
-   "date": "Sun, 06 Dec 2026 05:32:00 GMT",
-   "vu_le": "2026-12-06T05:40:35.467639+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Markets Rally, But CSB Bank Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOanIzMC1xQUJpYmJLcnJDM3RTZU5NRi1kRG1PUXBfRlZqOVBaSlpmRjhlZXFCZldvU3lSbFNpdFVIc1RzNm5Ubnpjem0wZTc2R3dNTm41U09xdjc1bjFCUG13N2Z5QnAydTlMa25WQ0ZiSGZOS284dURyay1sRWFLTjNBdGpocjFtcHZzdVhiQzE3TEpDVzRydEFZampVMWVXLTFTR2RnNlJBZThaN3c4R2M5TTdRMjdNblBUaGxvX0N1OW8?oc=5",
-   "date": "Sun, 06 Dec 2026 03:31:24 GMT",
-   "vu_le": "2026-12-06T05:40:35.467639+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Earnings Calendar for: - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQzN5a0dULVc3Q2JKek1UWTNfZmg2RkQ3UHRfNEZzMnhhWVVGWnZQdUwySG1xUmRXQUNQcWZvTVh2UGUtQUdWSW1NZFRCUGF6V1htbFNVVndJbDRKVERjdjRvMER4LWVHdzdyMnd4ZXFqcFhyVUxoNXY2Q2l6YV85NUIzVTdOUGItR044OTItc0hSZw?oc=5",
-   "date": "Sat, 05 Dec 2026 08:30:01 GMT",
-   "vu_le": "2026-12-06T05:40:35.467639+00:00"
   }
  ],
  "erreurs": []
