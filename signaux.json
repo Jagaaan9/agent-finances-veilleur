@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T03:40:35.042518+00:00",
+ "mis_a_jour": "2026-12-06T03:50:36.318395+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41020.36,
+   "prix": 40932.96,
    "devise": "EUR",
-   "jour_pct": 2.8,
-   "mois_pct": -39.42,
-   "volume": 31.71873227,
+   "jour_pct": 2.59,
+   "mois_pct": -39.55,
+   "volume": 31.92726398,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence - TechGig",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUmFDNlV0RXU5UWJMOWc0QmUwR0V5d2pwR29ra19scmlHU3JKeWkyQmxWbXdqTjRaRlhIWUlBSmdYaEdRQTBWc1NFdGRBQUx1T1g0NDJWRl9jTjF4SjRUSlF0aWhfcmNqVVQ4eVZhZnM4aEg0bUdnTjdMekRyT2RIdlNJZ093UXQyelZaUnJQOTVLTGN2MExzSDBhX2ZhLTM3LUlJQS14UVVGdWhzRloxTFF4bG9lZjV5THI2OTQxalAtS3BQeFpERtIBzgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 00:27:48 GMT",
+   "vu_le": "2026-12-06T03:50:36.318395+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Is the Anthropic IPO Worth Subscribing To? 5 Key Risks Investors Must Watch Before Listing - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVhDTzBnUWF6ZWtJOVE4Sk9zTmZXMVpFeHFmbnFYbFd3cFZCQURKTlhRRW4xcmdrWXZqQS1FckoxUFV4Z0oxMlV4NmNMa0lGWmtqWVRSbFYxR1dSbk1Iemd1WkF6NllOQkxFcFVGVnA2T3pieS1IWS10Z2lWX1pmWVBUUVZXaXZLaXI1Z2U3VUIzMFo5aXJDd0xvb1F2Nnc1Rk1UdlhTYUYwNGYwa19vWFcyNHF0U29XTVQ4WlFjWUNRX29Ea2c5cC1XTThaSDJJUVM0?oc=5",
+   "date": "Sat, 05 Dec 2026 14:56:14 GMT",
+   "vu_le": "2026-12-06T03:50:36.318395+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Why SanDisk Stock Could Soar to $4,000? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUGF6WXoxM0pqTXFCMDFkWDlrVm9LVUs1a3hCLWVELTVaN3VFUVRiajg5VGlkRlh6ZERiWDlRZEMxT0J0MGh4bVdZdVFtQzZUQ3hXSlUyODRSNnVBT2JZckpMY1FzMVpMSk5VckRUNnNoMElYR3UwQ0ZXbmFva3o5bUhOem10MC1zUGRUU2wtenA4bUwzcW1rTVNLNTVCQkwtc2UxLWxaTmJCZ0IteXljQVV0bDg1ZHF5eV84OE5kbEFMdlYtbFNpdDJoVkFDMzZ3QmFsaERTZ2Zlcm54?oc=5",
+   "date": "Sat, 05 Dec 2026 13:06:50 GMT",
+   "vu_le": "2026-12-06T03:50:36.318395+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les cours de l'or ont fortement rebondi, l'optimisme est revenu, mais les investisseurs étaient divisés avant la décision de la Fed concernant les taux d'intérêt. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYzMwQ1pPcnNSb1h2SVZLcjQzZ01HbXR1M3AwQ3o3RDJmaFNqOVhKaVZSM0pTN01rR0F6RXBzdjlvUnVQeFNNZkRoWmNYNFg0bE5aT2VKTXVWTzVuLXpJaWdLLVVxYlJKMHdpN3g5ZU9adXZKbGwtb20xSHA5OUhlaGk5dndEaUVfcE5NZ2lZSVd3cVlnNFpXTzNOaUJPM3JKVlh4UlpoNDRhYnQ5NWE4T3R0WE9IWkdJSWZNX0JaN0hldUJI?oc=5",
+   "date": "Sun, 06 Dec 2026 02:54:18 GMT",
+   "vu_le": "2026-12-06T03:50:36.318395+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview - PBS",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMzFkYjhfUFBEZS1PVklsVnpsbWxuY1ZUcjI0RW9zYU5kUDM3M3MySmRydTVsMy1KN2FCaGRpVHVweUxPVzVkM2pCLVdDcE5HYjVsV21DYTF1c0xRUGQyNTlIN3IzSFBFZUZqclI4cnh0T3lFeGhaWE95QUJuUFpqOVczVnd6NzF5MTlERHNWalhtall2QjhWWkE4YnpZRk1mdm5BOVZHeFptdDJpdXZkbnZ1R2FwX0YxaURfbFRNc2RJMmN3QVFHSHgxSjdNbXNyNnfSAdcBQVVfeXFMTXZUSWlrZ1ZGSEo4cGc5RnZ3Q2g0bjh6ZnIyVDFxenBoemZQZVlXYnFJQ0lxMWtPOWpjSzBMdlVoN1JXVVdicWFmemRSNGNRRXp6dkphTDVfRzQ5cHFBRW9XclBwUmJTT1B4ay1zSXAzbHpGNl9jVDZDQXBzY2lBWUJFODZRVHE0UWc5a2xpckt3RFV6amU3cVp5RjVHTHY2Vm40a2VzVjZFeF9EUEp1RUZSUFhOX0pPVWtwdkRCT0RlX3ZsMUtBaEY3R1NhRTZDb1ZFSDFCTDQ?oc=5",
+   "date": "Sat, 05 Dec 2026 15:42:04 GMT",
+   "vu_le": "2026-12-06T03:50:36.318395+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "LIST | The CEO of Emerging Markets Stablecoin Company Named to the 2027 Forbes 30 Under 30 Finance List - BitKE",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KaFRJLVF6OXlLVldfMlhTWDZBbGFXeEd4LU5yRkJ2V2N5RW5wSjUwbVZnUzhVMkFaWktmd3VPQzA4MWl0dmJvOVBVMXBFUUdhemJINExfcnpDcFJFZ0p2TWJoQVBFajE0NndBSW1Rc0FMUzNS?oc=5",
+   "date": "Sat, 05 Dec 2026 07:00:24 GMT",
+   "vu_le": "2026-12-06T03:50:36.318395+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Mark Cuban Sold Most of His Crypto and Says Bitcoin Has Lost Its Way. But He Still Holds Millions - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTG5QcV9qQjM0enJyNnI4YkkwYWJhMGVGbmFjbzhHUnNldG5Kb3ZCeXlpeC1TWVY3VHNIUFQtSkt5VlJpT0I5ZUtyaW1hQm4wOEd4bXd0MkczRW5nVFRUMjZ4VkVJcjUxSFVFdlZqcHFHUWloTjR6NHlsa19UOFlQSkxCbHJFZndrMDZuRnJYQ05IbThLR3RF?oc=5",
+   "date": "Sun, 06 Dec 2026 02:30:00 GMT",
+   "vu_le": "2026-12-06T03:50:36.318395+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Clinton Herald",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHRxX0dXZnRnUURCMGpETW45UWJZdk5kbmU4NFE2TXA4UzdabUt1dEdlRzFhZ0ZYT2FFdm8tdGpmNUw0NzRjbWprWlN5Wm50R091a0VManY1WVo3SFVEMloyZXZVUnhVTEdxTU1jM3FEZmJsYm1CSGZfa1dBcU1VU0VwdURtb2YwMk9Zak8ta21fSXFlRmZCcGQ2UnhZdnl3dTNZUGVjbmoxdlE?oc=5",
    "date": "Sat, 05 Dec 2026 02:08:00 GMT",
    "vu_le": "2026-12-05T16:40:36.159748+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "WLEM ETF Holdings List — DUS:WLEM - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLR29nMTRGV2p6Z2VPekR5WjZKX2RuTWxWbHdKY1E2cmp5TDdJek96WkxGSG9FbmVoZUhRMUVfOXdrcnBCdm0yWHYyT3M0elhTYVlsWGh4SVo3M3g4alZYMjRSQlQ?oc=5",
-   "date": "Fri, 04 Dec 2026 19:02:43 GMT",
-   "vu_le": "2026-12-05T16:40:36.159748+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le CAC 40 stoppe sa série, l'IA questionne encore - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONHFQYXFkd2RWTmVpMC00TXdTZERjZ2ZUY3g3cEduRkcwejk5eUdSYjBraEFhYXNJYzJfQndQV1RwYVNpb0xEOFV6Q2gzNEs3Zk01QUJPY09DMGpFYi05TjNRMXRHaFRfYVpndTNqcGlOalFSRTVTT2tzSVhYX3FpaVdESVVTR09HNFYyMVBjcGoyaC1NM2JtVGJ5bXRCTlgwMWNBQTN4WEoxY1ZjS1E?oc=5",
-   "date": "Fri, 04 Dec 2026 16:58:28 GMT",
-   "vu_le": "2026-12-05T16:30:35.352648+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "COFACE Cours Action COFA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE16NnFKLUNBb0tJNklRWHRTMjZ6Mmkwekx1T2NNSlU4SmRGNVg4VUZzVlloRGxDdmRVTkJTX2NScFdLUFNrX1F2TktWNzYtWHZYUjhN?oc=5",
-   "date": "Sat, 05 Dec 2026 07:54:11 GMT",
-   "vu_le": "2026-12-05T16:30:35.352648+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Wall Street termine en nette baisse, Nvidia inquiète à nouveau - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTWpiQmpTQ1I2c29YZmNzanp0SzNPOEVra2FIekQ2a2JBUW9vTXc5aGswWlZEWGliUzdzX3c2T0ZfYk5IMTludEFrWHFQek5XNEg3YTRzRzZXd3NYZW5xM193TFEzMVoxdUZnNU1mVFVyMUlXSHNIMUNUNDJXd09rS0lrRlpteUlFajZaaVlnQUlhbHc1TnM3aW9maXh0NlRwcXZsaFY1YTFFcFUzcFdHbFNXeld2b3lWQkNOcXV3WDFfZ0xTUnJfY3VCLWFNWUFpaVVYV0Z4QWJmSTDSAdsBQVVfeXFMT01qYkJqU0NSNnNvWGZjc2p6dEszTzhFa2thSHpENmtiQVFvb013OWhrMFpWRFhpYlM3c193Nk9GX2JOSDE5bnRBa1hxUHpOVzRIN2E0c0c2V3dzWGVucTNfd0xRMzFaMXVGZzVNZlRVcjFJV0hzSDFDVDQyV3dPa0tJa0ZabXlJRWo2WmlZZ0FJYWx3NU5zN2lvZml4dDZUcHF2bGhWNWExRXBVM3BXR2xTV3pXdm95VkJDTnF1d1gxX2dMU1JyX2N1Qi1hTVlBaWlVWFdGeEFiZkkw?oc=5",
-   "date": "Fri, 04 Dec 2026 21:17:43 GMT",
-   "vu_le": "2026-12-05T16:30:35.352648+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Why SpaceX Stock Is Down Today - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmVDdnF4WDU2bDNBekJxNXdFV09hc0FsS28xcGpkR1I2dm5aUWRlUm9WTnRRV2NlT1dYbV9FYThLTDBHVUZLVFhacHBxMjZpWGtsbFFxZVBDY0xKY0c1SUllMzZnOGIxdjlHUG5kYVlSbjVyUUNNcHd3dnB6NUhYX0Z3RmUxa0xRN2huNUhEWjJlTWVlcUg3RUM1Tm43ZVBrWjgwVmxyejdpODZCSFV5a0RBWnZFZw?oc=5",
-   "date": "Fri, 04 Dec 2026 18:22:30 GMT",
-   "vu_le": "2026-12-05T16:30:35.352648+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Electro Optic Systems Holdings Limited (EOPSF) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96ZEw0ejlxblc0cTFOOGN1N0xYNFVzdk5DcGUyTHg4b0EzcmYzbG4zYjVhVTVZRVZ5bzNxcS1aY21PMDZsa2JUQ0R5NVZ2Nml6bGdV?oc=5",
-   "date": "Sat, 05 Dec 2026 10:39:42 GMT",
-   "vu_le": "2026-12-05T16:30:35.352648+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock (Dec 4, 2026) - www.sharewise.com",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU2VkQ2VGdDFJZmR0RFJaWmlrUEVua0VCSmNJemI3MW9uZkZTb1lvaGl5LUR2S0dXU19oaEx3eU5MSVFiZ1BZNUpjZHhZN1drRERfd2tuazlNVmxiLTRSZnFocmNLSlFOc3RKbGpYck9BRElwN0RHeFBRMERGZ29QNEtvTnJBbFd4emNtOEU2SjMzN2NtX09rZDMzbkF0eDFWTmJfRGNoVm5IQ1lnZFAwUUVFSERnNHdwbUJydU1DNkV4NE1kVmg5dkczVk5FeHdfRlVRaA?oc=5",
-   "date": "Fri, 04 Dec 2026 20:45:02 GMT",
-   "vu_le": "2026-12-05T16:20:36.378600+00:00"
   }
  ],
  "erreurs": []

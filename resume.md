@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41020.36 EUR, jour 2.8 %, mois -39.42 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40932.96 EUR, jour 2.59 %, mois -39.55 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence - TechGig
+- [Anthropic] Is the Anthropic IPO Worth Subscribing To? 5 Key Risks Investors Must Watch Before Listing - TradingKey
+- [Marchés mondiaux] Why SanDisk Stock Could Soar to $4,000? - TradingKey
+- [Banques centrales et taux] Les cours de l'or ont fortement rebondi, l'optimisme est revenu, mais les investisseurs étaient divisés avant la décision de la Fed concernant les taux d'intérêt. - Vietnam.vn
+- [Intelligence artificielle] Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview - PBS
+- [Pays émergents] LIST | The CEO of Emerging Markets Stablecoin Company Named to the 2027 Forbes 30 Under 30 Finance List - BitKE
+- [Crypto] Mark Cuban Sold Most of His Crypto and Says Bitcoin Has Lost Its Way. But He Still Holds Millions - Yahoo Finance
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Clinton Herald
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Action News Jax
 - [Marchés mondiaux] European stock market open: DAX pushes to fresh record highs as Europe defies Wall Street jitters - investingLive
@@ -452,12 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Colgate-Palmolive Bets on Premium Products as North America Turnaround Could Take Years - TradingView
 - [Crypto] Bitcoin falls to multi-year lows as crypto markets tumble - Good Morning America
 - [Crypto] Bitcoin bear market hits 425 days, the longest on record - Crypto Briefing
-- [Marchés mondiaux] Retail investors dump stocks as AI buying surges - USA Today
-- [Banques centrales et taux] Embauches frugales aux États-Unis avant les fêtes de fin d'année - Bourse Direct
-- [Résultats d'entreprises] Will Earnings Beat Change Leidos Holdings Stock Narrative - Simply Wall St
-- [Marchés mondiaux] Intel Stock $58.51: 7% Drop Erases the Tesla Talks Rally - FinanceFeeds
-- [Marchés mondiaux] US Stock Market Thanksgiving Holiday - JournalArta
-- [Marchés mondiaux] Imperial Brands Share Price Rises 0.73% to 3,596p - JournalArta
-- [Banques centrales et taux] Fear and Greed Index au plus bas : Bitcoin au fond ? - CryptoTicker.io
-- [Rachats et fusions] Greenhouse gas program update, “out of date” DOE advice: CT politics news - The Bristol Edition
-- [Crypto] Over $9 billion liquidated from crypto market this week as longs take the brunt - Crypto Briefing
+- [Marchés mondiaux] Reta
