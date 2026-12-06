@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T03:10:34.641504+00:00",
+ "mis_a_jour": "2026-12-06T03:20:36.628375+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40860.79,
+   "prix": 40867.84,
    "devise": "EUR",
-   "jour_pct": 2.4,
-   "mois_pct": -39.66,
-   "volume": 27.83627612,
+   "jour_pct": 2.42,
+   "mois_pct": -39.65,
+   "volume": 29.80579037,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500 Ends Week Lower After Friday’s 1.44% Drop - BusinessToday Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdUhRTHJXWm9ETWMybGRMOHp5RnFBbFNkY3dwN0RQdEpidngxcjVHTjNiS3ZDczQ4V2xYdi1feUJJcmF0VnJVdVpIbG1pOXNoV3pDVE5FLU95SUY1OE9RNlBCT1NweGlSVnlhc19nNVlnblNDa3M4TE5mNG0xcGdsSDFUNlROQ3FBbkd6ZTJZaUtPMGl5eVE?oc=5",
+   "date": "Sun, 06 Dec 2026 02:00:00 GMT",
+   "vu_le": "2026-12-06T03:20:36.628375+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Yearender 2026: How Paramount’s $110.9 billion Warner Bros takeover changed Hollywood - WION",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQmtSaU9nM0R1R0h2MFJWRnpTZHBORWE3ZldhOHl5NDdLUVEzZmcyVFh1YzFUN2dsVlZsOEtmRzZsX3VqQVp1bGRDYkZvbDNtbmpzN0QyeWgyMVlNcGFuQ01felNzQXNJbjA3SU5XSEhLUHhCeW1MUG5YLWFzSC1DWkN1SnZvT05LT0NwRm5OYlNXZVVnSWVMcXlCYm5OOFU3bDRjQXhmclVkaFhnZWJnM2lKV0J0NW9Md2MtSEN3YVdxOVgzeVlxSmRCYmlKMUVFcnhtSThNWDFIVGlOeHfSAeMBQVVfeXFMUEw0ZDNScHdiU01SbHQxZ0tOX1lHb0luS1hVc3NNR2J3Y3NDQjVjYjYxeU1tcnNuLVpfRE9KaC1sNHF5VTJpMk5VdnMzVXBveWZ6RkRRZ0tjREdPNWdWUldRbENPbFp3QVkxbl9YVG1xakp6d3NRZ0JNX3pOTDZZaDJ2ZENvM3FhNHJoWnNSNmRzT0NYQ29XdHY4eGJmOEwwWnY3blhyRlRMTERwRlplaF9qZTgtUTZsd2xBU2xDWFh0aW5HbWJia3dMMXlOUkR1RVpMR1BraWhsSW5vSUExNWY3TTA?oc=5",
+   "date": "Sun, 06 Dec 2026 03:12:00 GMT",
+   "vu_le": "2026-12-06T03:20:36.628375+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
+   "date": "Sat, 05 Dec 2026 15:23:35 GMT",
+   "vu_le": "2026-12-06T03:20:36.628375+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Oskaloosa Herald",
@@ -6446,27 +6467,6 @@
    "titre": "CBA Share Price Holds at A$176.74 as S&P 500 Falls - JournalArta",
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMmVzSUE1SnBxTkU5SnJFbDNjS3ZhSEdYTU91cDZxVlI3TWtwQ2VmRmM4TjlwYXJoeGFUT3VFZ1VnVHpqU2hGcDZNUGZzNmtLNEt0OU02ams2dzBNSm85ZGZJdGQyNXcxME96dXl5S3JNNFJGaTVOUW5sU3RMZTRobWF6MDlTajcwdlNaUXpIQ0VNODBxUVZveThDcmlLVS1EZ0V3ak1OckZ1ZWxk?oc=5",
    "date": "Sat, 05 Dec 2026 01:24:40 GMT",
-   "vu_le": "2026-12-05T16:10:35.653615+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Chart: Cybersecurity Gains Top $100 Billion - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOWJOcm1fbWZUOVluczVFb19jMFg0WENHNnhEbzdYY29OZW85ckhUWVFnQThra2VpeFUtSFdDenNnU0VqWmUtemJndEdKRXpzR0VPSFB6VjZicWo5bUo1M0VZbHZfdVFjV1NBcjdGMWk1MDhuSER4Xy1RUldKdTQzSGpyNklOTlVkakZPU3Qzc1NfNVE2M3BoaDA5a2h2WTg1Wm9z?oc=5",
-   "date": "Sat, 05 Dec 2026 01:57:00 GMT",
-   "vu_le": "2026-12-05T16:10:35.653615+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "How Honey Traps Work in China - Newsweek",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2ZHk1NWtaV3ZxYTlsTHQtbzNkbU9JZVY2UDVfNUJ3QS0zblhGUzEtOXBFcUxHb19MV2lRdFlCc1J4eE4xWWpLNi1fQWlZVW5ZQkxXT2pLWUR2c0xkMmF2cWZzMFg5dWRsT0dOVTFWaHo?oc=5",
-   "date": "Sat, 05 Dec 2026 16:00:00 GMT",
-   "vu_le": "2026-12-05T16:10:35.653615+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia flags Taiwan chip shipments in compliance review - Taipei Times",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iZlNSYmdoY01DNkRpTEJubVFCb29CQUxoRFZCbWdmd1dtb1lyVFpvcHhmQ1hHLW02bVRjbUh1dEpveGc2TkNXamVHWnM1R09fc2NYb1JYd1AwUHY0V2w1WDlLUzhfalZYNGY5TExfZmJQSkVaUnA4cw?oc=5",
-   "date": "Sat, 05 Dec 2026 16:00:00 GMT",
    "vu_le": "2026-12-05T16:10:35.653615+00:00"
   }
  ],
