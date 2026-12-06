@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T17:00:39.866914+00:00",
+ "mis_a_jour": "2026-12-06T17:10:36.625018+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43245.25,
+   "prix": 43397.68,
    "devise": "EUR",
-   "jour_pct": 8.38,
-   "mois_pct": -36.14,
-   "volume": 455.30392169,
-   "volume_relatif": 0.81,
+   "jour_pct": 8.76,
+   "mois_pct": -35.91,
+   "volume": 461.04317568,
+   "volume_relatif": 0.82,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "Dangote refinery’s MSCI inclusion: A new dawn for investors and Nigeria’s capital market - TheCable",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnlvYWcxckFLb1V2cHdTNHhfakQtTUhFOWZLbXFDUmZBQWREelZla1pYWHgwOWU2TlBaUHpKWWhLclZMUFFwSmJac1RiNWFuU3BLVHNQNmxXdnZ2WjVCMXVQSFVaWGprcTI1Rld2akl6UWk1UHVNSDdFaFJmTnRFZlFTRjVRMndadGFUM19VQkZSV05wYXNKOVpPakVDeDVmMzQyRUw1b19icU81cDVJ?oc=5",
+   "date": "Sun, 06 Dec 2026 16:59:00 GMT",
+   "vu_le": "2026-12-06T17:10:36.625018+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Corporate bond reforms need policy credibility and deeper market access - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSUZ0S0ZzUHZLdnVGU29EUWp1R1oxZlZhVGUtOUtQNFlCQW4tQS1YMDJqZndWN0pnQ2hJUXFFNVVFMFEtT3lfVTFIV1QzR1FLLS13R2h6OXJzX1RQWWRzUDFDWHFZSDhfMWl0em9ETndwZ0N6ZkYwUzVjYzZRSUI3RzFrcmowb2wzOTJvSGxsREprMzRPODJxQUUzX3E3MGl5TllEbEVTRGxTaUM3N2UydTNuU2VSalJYcHdYNExpQzlrUE5tU3c0M3lKbFBkSlE4RUVHajV2SjXSAd4BQVVfeXFMUDltdDdfa0RCeWE5ZXNiX20yMFVWU01tVjJzQ2JFSWFZcTlKWUZUTFo1cWJFNFhyclcxR2pwZ1ZpQ3RzVnNkb1pCcVRaT3lteTJpS3pUekp1bHBKT2FmdXMtOW1tTE1rdkpFYTlXSEpFSVJHaWM4MmNXSDFJRVh0eGgyZHVHY2MtWGdFOHZuNHBVWTBud2ZPMTJtQUI3WjZkUWxRM2N3blY0SkxvN2N3SWdMZ1FCc1FmVDZPUHhWWnprX1MtdWpveDBmRnBGR05kT0RvSlhFY1c5bGhkYkNB?oc=5",
+   "date": "Sun, 06 Dec 2026 16:58:13 GMT",
+   "vu_le": "2026-12-06T17:10:36.625018+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQXpZMVpHZDZzRGlYRGo1dkRrNzZVUE54NHVtLW5Kbm9KanZidXI0cnhNRWJLVElvUnZ1Vm8zWVZzcXBDR1c5SEctZi10QW5meHctbXJPeFVJREV4VTJzWFVKNlpMNklEd2YxUFZQMFpZbW1CUmFTcm1IdElUcTNLMmZXTUdwZ0lOYXo3R0JyNjlQZTdlQWx3RTJJbFNEWklweWdpbDkyN2ZicGFs?oc=5",
+   "date": "Sun, 06 Dec 2026 17:04:17 GMT",
+   "vu_le": "2026-12-06T17:10:36.625018+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 6, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWtXWUE4NW1IQnJuZXlYWWE1VWJxQXU3NGFpMUJsQlE3SHdlWGVPdlhRYkJjbWZSTVBzSEJLbTczRndXS3J2SkRoOFFTYkgyaVFqU0lPdkkta3RxSFhSNS01NDNrNWtwVlNKMkZicWhjWTFKdDNIQ2pzSXRiOWMtX3FpQlA2LW9vZDE4RVFfendJcldiVFlMNEhhMkxLNGlPLThSb29nRHRuTmRs?oc=5",
+   "date": "Sun, 06 Dec 2026 17:02:15 GMT",
+   "vu_le": "2026-12-06T17:10:36.625018+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "SOL price on Dec 6, 2026 at 10am EST Crypto Prediction Market - Robinhood",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTGhMejBCQmpNckxnZXNlSVhyYWtXeER1VElIdmlXMVFyMFFpSHc0cVRILUZXVDhVLWo4MnctNE5LcWdZSzIzT2plUVk4cGQxUlNGbDRpTXpnZnpNWGRwX2ZtZFdMSzFnLWtNaHFRVm9hemZGb2Uwa2hsZDRhUUVIZEpnc3pfNnBIMHlWY3F6SS01Y05LVE5wQXNvdEZxUGhNVnl1ZjlBSzVjem1SMGc?oc=5",
@@ -6439,34 +6467,6 @@
    "titre": "Marvell Beat Earnings but Fell After Hours - Is MRVL Still a Buy Above $226? - TradingKey",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVHdjZTdORnJKMnN0Ql9TeFhVZzZGTGNwWFhhb2pLVTNGTVMwRmdFZjk2QlJSNG5ta29tVDZ6dEpSS3VnQ3BrQ3g2cXJBT19VN3ZCR3ZPazdxQlVDQWdyeE1FRmM2c0RfZ21PaU53NzVNQkNvWEtqQ0N2WFRuRklLdzdkS2Z4Wi1mWlBIQUthYnJWY09LSnZ6SDhmRS1WVzBkcWRhN251MmVsTUdjRjNYbjR3Z0hVenJfYWFJa3VuY3pFRGs?oc=5",
    "date": "Sat, 05 Dec 2026 15:34:55 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Datadog Q2 2026: Revenue Up 36% and Guidance Raised, but the Stock Fell 17% - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUg4UHhnRHN2eEFtaE5hOU80SDc3Z3drREYxWVhCV3lXdTE1dlk1cjlCbjh2SDF2Tm14bHVyemZxZVdsS3h4akxHNmJ1eS1PejltaFVEdE5wSkIxYlJKaGlBUURwRFl5SG5VOGpMSmxOOGFMei1ZbkN5SlRFZTI5djRIWVNQalc3dWdScmVjV0lpSXF2em04VGxUaTNSNmFoN01OSHZoRmFiU21vaG9ydHh5clY?oc=5",
-   "date": "Sat, 05 Dec 2026 14:57:06 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "CSG (ENXTAM:CSG) Stock May Be Undervalued On Its Earnings Story - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYkxkOTJQMTBMc3dwRnRWYU1aUWE5WlgtbzljakQ1Vk9SNWo3ZjJvNDZPVHBnbUhuWVpVb0ppaWtaS1dvMDFvbXJ5R1I0X0VNNnFXd3ZnX0RNWlIwTExMeGFoWmFoQXdpUGtFdVkxN1dKcGxBam9SOTJ5Q3hweDhpYk91VndlWUFkQzJVNnhydHFvc2plbUF6SnRNVUF2M2JmNUYyQVJzSjR5dGlTeU9ZeEw0eTZVRFltb1F1SEs3Y3dXU3RCNXhLa1hn?oc=5",
-   "date": "Sun, 06 Dec 2026 03:16:25 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Axsome Therapeutics (AXSM) Rides Prescription Growth, Is It Still 43% Below Fair Value? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaWIxQ1VTNWE4TzhIV2xORl80aFRVb3FJMlY0QXROZUE3V2NtZ0NCcU1GNDhmVVlQV0lZZ0QxT2tpRlFWOHFSU21GaExndDRtT3ZwOEdNZkV4VEVXOVprbEh2VHZIVW8tRzFmd3cwNUZGUVBqcjNUbHpOYm5fT19RSGRDWXdLWE5FNE9oYk1QcDAtZWFKVkpQLWZ1UVd6bjNjcG4xSm02N2t0ajRJcEpTdHdJWmI3dGw5NjhkeVRQaEFrbldhNnRLbEZGU3BsbE1jamIwX2pXSVN6LXJhQi14RDZhWld2Z2tS0gHuAUFVX3lxTE9aUWJuWG9oTUllSVlta3lEOVNSamNiNHdzcFJhN25OMnM0LUNVdjFZRm5Hc3FLdkpQRkFCdTgxZWxfU1U5eGY0UUNudnl0Zlhqd1dYWHRfZDFmZ2pvdEpCTXRZNmUzZGtFV3VjandNOFhVQU8xMmdQWjVxWEp5ZnY0NmxYQzBnd3UzYzVQRHA5QzMyV0hrSGVId1k1djk2eWFzM3JqUTdtOHNlNnc2UXB0ZXdvSVdpN19VdXc1UTZNTzc3YmFOc1Zac1RnLUJHc2tqYy1DLXFoWUxHei1tOHB1NE1TNWdzUUpINkpkZXc?oc=5",
-   "date": "Sun, 06 Dec 2026 03:16:50 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Where the $9B in Crypto Liquidations Goes - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mNXdGN29KRVRBOWgtNXNicDZFa1NjWURxdWhNaXM3TFBxa2hwVkZiZWhkZlU2Q0dHX2czQ2lWVEpuS3dCeVg5TnFySHgzckV1dnBoRnNBWm9xcWZZdUdDb1Z6QUt5ZnE4UnkxcWxhLW4tRjcydzhoYg?oc=5",
-   "date": "Sun, 06 Dec 2026 03:34:01 GMT",
    "vu_le": "2026-12-06T03:40:35.042518+00:00"
   }
  ],
