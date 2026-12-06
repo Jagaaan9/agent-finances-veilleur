@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T07:40:35.843781+00:00",
+ "mis_a_jour": "2026-12-06T07:50:35.751400+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40672.87,
+   "prix": 40786.58,
    "devise": "EUR",
-   "jour_pct": 1.93,
-   "mois_pct": -39.94,
-   "volume": 54.18820109,
+   "jour_pct": 2.22,
+   "mois_pct": -39.77,
+   "volume": 57.94425883,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La faiblesse du yen incite la Banque du Japon à « rattraper » son retard sur les hausses de taux d'intérêt de la Fed. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcldtZ0pIMEVoS0NVeWlqRUdlSzBDR2k5cWJKelRObU4tLTBqejVYNk12U1R1VUJUTFR6b3Q0aVhoS0JFakJUcm1JUXJSMUhxYU03M3hGU21wQnhNRjZlS1d2b0FuQ2MwN1hhaDM2UmpBSkJOdVEySGdHaFAxLWd0Vkl4ci1ha0R4clVKSGk1UzRCcmtqeFBvbWNVYw?oc=5",
+   "date": "Sun, 06 Dec 2026 06:53:03 GMT",
+   "vu_le": "2026-12-06T07:50:35.751400+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week - WHEC.com",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnBvRTRzZmxZV0lrS3dOT3dva0RQYjI0R3B2Q19fYzNHcFRmaUdIU1BNRDZvXzVKbFJaRGVPbkNwZWRyX2stXzBYSjZrellhWGpKSUNDR2VtUnJ6Ykd6MWQyOHpEdmd4U2tMZWt2bXI3UlVDWGFKZVZ2NEZDSkJDbFo0ZzNUU2NMYWowYlNUajBuci1sdTVPeGJHUE1COEYwcHlQZ2JaalpoVnpRcG82czBKUGJnU1U?oc=5",
+   "date": "Sat, 05 Dec 2026 17:52:40 GMT",
+   "vu_le": "2026-12-06T07:50:35.751400+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Weighs Impact On DYN Stock Post Novartis’ Phase 3 Failure — RBC Says These Key Differences Could Lead To Better Outcomes - Stocktwits",
@@ -6453,20 +6467,6 @@
    "titre": "3 Drone Defense Stocks To Watch In December 2026 - Yahoo! Finance Canada",
    "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3ptWm9jaFM1NUF4LW15T05lTjIxY05qbmZYSW9ibG1SWGlFOGc3UFNZU2xMUVkzWFZRTFJWbU4tdjc1VzMtUXZhMWtOV3YwWFk0Nld2SFMzVm1iRW1ONU4wUjRBRm55V0NCUUpXQ3VNZ05oaElmYmJQRlJiUHJ5RDNRaw?oc=5",
    "date": "Sat, 05 Dec 2026 18:10:35 GMT",
-   "vu_le": "2026-12-05T18:50:35.377176+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security - NPR",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMUlYSE40SjY3N0pSRW5ZOExKNk4ydTRHUVRoZDhNdUxtT3dUZmhHTmRpazgxQ0RBM190Vm1EcG9tY2hnV3hKbjdCaENjQ3dUOUVXeUdkN01ZcElfY0s3QTRTTlRrQTRXQlVYOHhOOU5rX0FUMzZiTFZOSG54aG8tZDNkQWR6WWxvcTIzQXVrb1FMWnU5NlY5WUxfZEV2R19jTm9rUkp2aXVRc2dXc0R4Yy1ncnBOVzF1WUd0djBB?oc=5",
-   "date": "Sat, 05 Dec 2026 12:40:03 GMT",
-   "vu_le": "2026-12-05T18:50:35.377176+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGV3Vm9OWXVNUXpvb19fajI2eTZOVm5uSlk1alVYbDFGc2h3bm5VS3N5a0VMSF91THpkWS11b1Nob2pCTkZvS09NTVVtSXZoY0pmUWpDbFd3Wi11VE84NEt4TE5QdlVFRTFabWJUYzJEb1pzM0laNnhJMlV6NnVuUXFNbktkbnJoamtnRTMtbVNHZTMxUE5odEU2TQ?oc=5",
-   "date": "Sat, 05 Dec 2026 18:16:00 GMT",
    "vu_le": "2026-12-05T18:50:35.377176+00:00"
   }
  ],
