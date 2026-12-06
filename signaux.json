@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T11:00:37.002575+00:00",
+ "mis_a_jour": "2026-12-06T11:10:36.256088+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41662.06,
+   "prix": 41888.84,
    "devise": "EUR",
-   "jour_pct": 4.41,
-   "mois_pct": -38.48,
-   "volume": 128.45584802,
-   "volume_relatif": 0.23,
+   "jour_pct": 4.98,
+   "mois_pct": -38.14,
+   "volume": 149.84291833,
+   "volume_relatif": 0.27,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,48 @@
  "actualites": [
   {
    "sujet": "Anthropic (FR)",
+   "titre": "2 actions de puces d'intelligence artificielle (IA) qui pourraient vous assurer un avenir financier - WEEX",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdFZWSkhyZ004QndqdFRsR3I3RFhNTDFKamsyRE9QUEljSnY1OVNRcE5MYVZRSUU5MXd4QkFBUzRKZTVqNGhYQkxERzNya3Blb09Cb2ZkbjktZS1KbEhkOGdnczJwemFlLXpQcDc5Y1MwTTFmV0RTYkZNY19CMDJ4MGlBclZ4N09ZMlhXNEpBNjl0ellRdkt4NEhLSzVxSkZpcnUtdlp4LThiNkJvVkd0WVpEdnJ1WDBFSXdFMzd4N2N4VUVvSmJ2TmNySV9uaDJpZmpB?oc=5",
+   "date": "Sat, 05 Dec 2026 23:30:02 GMT",
+   "vu_le": "2026-12-06T11:10:36.256088+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L’investisseur futé: n’essayez pas trop d’imiter Warren Buffett - TVA Nouvelles",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSzh4VWlxek51QVB1RWhvaW9XZXg5X3c4dlV6TTJTSG9OSy1YLVBfb3ZFN1ZQcTlTM041RlZoX1VVbHFSaWRIVTdGVkZSMEFIbW82aHM4My1SQVQ4WFZTWi1VY1pEQ25DTVdpV3p2VVVRdVl5akpzWVdUbTZaVzFBTXRTc2R2VXBTMG50OUR2Q1Z3eGdic1RidXRCSFhyUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 05:00:00 GMT",
+   "vu_le": "2026-12-06T11:10:36.256088+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Investing in 2027: When resilience is put to the test - The Straits Times",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbldNUGxTMU1VbHh6UHBQdm5iSDR1Ym9WSVFnNy1aNlNoQlNGR2lUMHg2ZGt1NTBJQ0RIWTNDaElQaFFzRGYyTFFSdGNQZGZoTWZPQlhidWdYS2VnTC1TYmtRMDdhRi0xX0taZmVfZ25LcDRMYzB6bXVRaFdiejFQMDhVZ2NvQ1ZsQk93SnJ4eF8xYllP?oc=5",
+   "date": "Sun, 06 Dec 2026 11:00:00 GMT",
+   "vu_le": "2026-12-06T11:10:36.256088+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNR2xpNHhwVTRxVjJORkhqeVBhMlFwZU12SkxZWTBOWjVNaDdhNWpBVnl0T0syUVVhV1JlQnRicFVPeWRnQTdjOHkyMkhEekxBckhGOUg5ZXNTRG1kV2Q1MDlEdmJlVExCa0FSM25nRGNhYXNIRDM3b0FEMUlacEVoeTdVYjFFaXk5LXFCWC1GeTZNZ05yYWVmSjl3clZhSDgyZXdnWVU4NFpWT1duSU9UYVNQeENoVWZ5dUNJUjVMc0pLTGdhY0NwNU1NOC04d2FMaFROQUNrenZISzhteWpBdUhKT3NacEZQ?oc=5",
+   "date": "Sun, 06 Dec 2026 11:05:11 GMT",
+   "vu_le": "2026-12-06T11:10:36.256088+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India must reshape higher education system to improve global rankings: NITI Member Gobardhan Das - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbnJFa1QwUzdEQ1dOc2RWTEE1OEN1YVRQempZeFJRQURlYk5QUkNGMElPREtXX3dHbTc4ZDVPUXc2WHdHQm9Db0k0QzdXSmZqZnVlWjk2ekZsR2c4c0xwTUhYalRmMjAtanNSTElPWUJvdld0LUUtaUVhVXBSMUpiZUlTT0ZWbW4tdWVrWFYxZ0VwdEY3T1Zsd2Rsb3AxLTRUUWFsTWlFOXRBMlpYTnNyM1JaMFZBZjFWS1NLX09FclBMNTUwMGZTZnA1ckw0SWtOMDNxSXktLWZwcG43NlVFTXU2cWNWMldP0gHoAUFVX3lxTE1uckVrVDBTN0RDV05zZFZMQTU4Q3VhVFB6all4UlFBRGViTlBSQ0YwSU9ES1dfd0dtNzhkNU9RdzZYd0dCb0NvSTRDN1dKZmpmdWVaOTZ6RmxHZzhzTHBNSFhqVGYyMC1qc1JMSU9ZQm92V3QtRS1pRWFVcFIxSmJlSVNPRlZtbi11ZWtYVjFnRXB0RjdPVmx3ZGxvcDEtNFRRYWxNaUU5dEEyWlhOc3IzUlowVkFmMVZLU0tfT0VyUEw1NTAwZlNmcDVyTDRJa04wM3FJeS0tZnBwbjc2VUVNdTZxY1YyV08?oc=5",
+   "date": "Sun, 06 Dec 2026 08:58:55 GMT",
+   "vu_le": "2026-12-06T11:10:36.256088+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 6, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUkpkaE9HVHhfYWJTVE9UM0Jud0RUOV9JVlNjeUZFS0k2aDVTNnlMb3FxSUw3V0VSQ2tzNDhaWTE0WUZpOVg4cXhtM3J1eTVvb1RvZ1A3bFdaSE8zUGtiV3Y0a3NuS2N6TXJGLVZYcGIwMksxSHJvbDZfNjdiNGpoa0JxQlhGU09GVEFKZ1BrSTRNckdDMkwwZjBCbWNWV3lBYW5TYlFBM0N3eV9TUGdXNURFRQ?oc=5",
+   "date": "Sun, 06 Dec 2026 11:03:14 GMT",
+   "vu_le": "2026-12-06T11:10:36.256088+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
    "titre": "L’investisseur futé: n’essayez pas trop d’imiter Warren Buffett - Le Journal de Montréal",
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeU83eTFQNlc3LTl0RXVJcmFyLXlRa1BIZ3psSGFvYzZZRUZVZ0VjMW1Fc242VXVQOHRBWGRBaW92cTBCXy1lUkxhcTZHYjlFUUVuQXFxeG83TmlJYXJ0dlc4TnlBREJPeTdpMVUydkhuT0NZbVUwcHR0enFweHRHOTZRNWR5ZkZ3VFMwLUlsOTZSVko4Y0wyUzZzSnM2eWprNS1HVDh3?oc=5",
    "date": "Sun, 06 Dec 2026 05:00:00 GMT",
@@ -6426,51 +6468,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUVNqaWxDbzNQMWdtRHkyemI3d3NxbmdScWR4U2hXUVBoLV9Ob3NmX2s1UTNKYTgzODA5d3RUZ1FBclZCN0VjNEdkM0FRT2lpSUNlT3puTkhzUUh3eFhfLVNXd1lBRHItNlRqNl9mVV9pMXlSMUs5dnJfSWc2TGNMQlZQNXlQR1RoQ1RUUC1VYnI2RmM3X3g0RmZfVjYwT1JlTVM0ZzBYVmtBLXFkbmp0Ni1fT0gxbmV1Y1dzYVRNWm8?oc=5",
    "date": "Fri, 04 Dec 2026 22:24:11 GMT",
    "vu_le": "2026-12-05T21:34:30.029094+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Weekend Buzz: 5-6 December 2026 - www.citynewsservice.cn",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbFJvelZpc252Y0dUY1FZbkh5SFQ2SEtna0NrZkV3b1pORDJZN1F2UVdrMEdaS1dwUUU2SkxFOGtHQXNOWS1RZ1VrX0dDNFNlSEt6a2RJY2otRk1FT2ZFeE1fSk1lMFJyaDNmcDNSWDBCXzJqVEVvNmE2NkVyWGUwVng5NE9ieVRFLVg0UkJIOGZ4WVN6NDhOb25RTmJDYXRHTEh1YUl0SGU?oc=5",
-   "date": "Sat, 05 Dec 2026 05:31:03 GMT",
-   "vu_le": "2026-12-05T21:34:30.029094+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Seattle Post-Intelligencer",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVlRmNWhoSEtXRVFiTmtjTlRFOFV5SW5XZHNGYXRFN0JvUjdiQ2pEZmhKbDVaTlVTbDBYaGkyRWFORjN6QmdZSEk4dWRRQVpaajg5eThfT1lBaENxdk9TQjhLNjdxdUVJOW50RnlFMy1FWVdjSld1U3FUMlN4dWVkMTV1SFBnaHZpc0g5ZXN1MA?oc=5",
-   "date": "Sat, 05 Dec 2026 21:28:26 GMT",
-   "vu_le": "2026-12-05T21:30:35.073749+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVnd3dVZFZnBsUVJEbXJTMlBUdkRwWG1BUUpfbjMwU3NQR0pWX3dsU0tDZk92N0NEM29WdzN6RFdQSEV2cm1RdFNLNEFZV1d5eWtUdmxETElnQ05BRnVuVlgwSFBWNHE2YW5Sek5MTU05T3hiemdHcWdZbmlwRUJWT0hvaVdMRFJmZTNKNjc3WWVUSUQzSFdJQ2l5Z1labGp4azd0T0FWaFVaaHNmck9DcHR5UHF3ZXdiVDBNdXl0T2laSXBfcWRsajU3QW9oMGlhSHRSTndBdXpOWHhQMWIxcGRlX2ZFZ3REc2NwT1dndFRTQQ?oc=5",
-   "date": "Fri, 04 Dec 2026 21:57:12 GMT",
-   "vu_le": "2026-12-05T21:30:35.073749+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse : Wall Street décroche, le monde rebondit - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnlVRElTbzlXRVdKRlVJMkd1blZHR1pWRUpjQzVMdXRJVldidDRscHVaeFU1Rnh2STVZNzBwQTFJbElMekR5R1RYUXZjamJySmI3TXpmMEZvdDk2LVBrU2RNRk5QcDR6WHFKOFpEVjNRTWtzYnpEeENyUTNXbGxtWmthUjFMdkx0WlpYbVlR?oc=5",
-   "date": "Sat, 05 Dec 2026 06:09:00 GMT",
-   "vu_le": "2026-12-05T21:30:35.073749+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Bitcoin : La hausse des taux se confirme - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02cjlUczJ3ZWVNVU50blBsNm9sTzJVa0xvdGdSa1diODkwSFpZWEZBdi1tNDFFMGdEcG16SG1wYld5S2lEX0lPN2lVUkMxanA3MEc2S0M4Q0xrR2ZtOWY1ckVoZkZFRTNmMTZEa1JB?oc=5",
-   "date": "Sat, 05 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-05T21:30:35.073749+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
-   "date": "Sat, 05 Dec 2026 13:48:59 GMT",
-   "vu_le": "2026-12-05T21:30:35.073749+00:00"
   }
  ],
- "erreurs": [
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

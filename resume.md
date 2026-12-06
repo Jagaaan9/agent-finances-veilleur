@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41662.06 EUR, jour 4.41 %, mois -38.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41888.84 EUR, jour 4.98 %, mois -38.14 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] 2 actions de puces d'intelligence artificielle (IA) qui pourraient vous assurer un avenir financier - WEEX
+- [Anthropic (FR)] L’investisseur futé: n’essayez pas trop d’imiter Warren Buffett - TVA Nouvelles
+- [Chine et Asie] Investing in 2027: When resilience is put to the test - The Straits Times
+- [Intelligence artificielle] Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail
+- [Pays émergents] India must reshape higher education system to improve global rankings: NITI Member Gobardhan Das - Moneycontrol.com
+- [Crypto] Dogecoin price on Dec 6, 2026 at 7am EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] L’investisseur futé: n’essayez pas trop d’imiter Warren Buffett - Le Journal de Montréal
 - [Anthropic] Anthropic IPO: Valuation History, Share Price & Date - www.equiti.com
 - [Intelligence artificielle] NVIDIA chips train Chinese satellite AI linked to Iranian strikes - Interesting Engineering
@@ -455,11 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood
 - [Crypto] Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support - BeInCrypto
 - [Bourse de Paris et Europe] iShares Healthcare Innov ETF USD Acc - Boursorama
-- [Chine et Asie] Swipe right on androids? China proposes rulebook on robot romance - WPBF
-- [Chine et Asie] Foreign Executives’ Concerns Grow over China as US Warns of Risks - The Japan News
-- [Intelligence artificielle] SK hynix upgrades Japan operations to advance custom AI memory - The Korea Herald
-- [Chine et Asie] Actress Samantha Ko finds comfort in Nanjing dumplings from her grandmother's kitchen - China Labour Bulletin
-- [Anthropic (FR)] Revenu actualisé : OpenAI en fait son indicateur avant l’IPO - business-times.fr
-- [Marchés mondiaux] Markets Rally, But CSB Bank Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo
-
-Sources indisponibles ce passage : 1 (exemple : actu Chine et Asie: HTTP Error 429: Too Many Requests)
