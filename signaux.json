@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T08:10:35.771627+00:00",
+ "mis_a_jour": "2026-12-06T08:20:35.728479+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40704.32,
+   "prix": 40623.81,
    "devise": "EUR",
-   "jour_pct": 2.01,
-   "mois_pct": -39.89,
-   "volume": 64.68092599,
-   "volume_relatif": 0.11,
+   "jour_pct": 1.81,
+   "mois_pct": -40.01,
+   "volume": 67.2301345,
+   "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "A-shares end the week higher then retreat; Fed meeting, Zhuhai Airshow and other events crowd next week's calendar - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Gb0NBamJqOFBxejBjRUs4OTdiLXJOTHJLM3dXMzBqaEhhOE5XS3ZpOVh4cFVOYnV5TXdQc19IektRV3AwaXA4Q196RGtlZmRxaGJkcWRhVG9WVG5YUEhPNkFrOGV6Vng5TDlhalFoNEVJY0dMeVE?oc=5",
+   "date": "Sun, 06 Dec 2026 03:05:00 GMT",
+   "vu_le": "2026-12-06T08:20:35.728479+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Semtech (SMTC) Could Be 45% Undervalued As Fresh Guidance Refocuses Valuation - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONXJlYjNwbWp5RTNTdDJ5OV9JYVI4MFdJY283TUJSVXNjVTFVUllIbFgwTFJhMmVYRy02RUJOc0p2S01pVlR0dzcySjVvUjA3TTBGZjRybGd0WUI1OXJISHNGSXJBcGd0azVyRkFsbnpqWjlOOFpvQXhsTDZfZWduUjV3LUhuMk5JTjZYU29ya2dSZjZTVXBTc1EwWWEySjJfVVNLVTh4RWRaYzBkeXk3Nk83cEpJX1NnSjFVMEVQTkdWUnZCVFZkQkVobG7SAdIBQVVfeXFMTmhza2hsaGVHY2lmREVaMWIxbllpcE9wbzJRclpSdTdQc0FhT1pRZ2QxeGNyQmlBNVN1c0NuX0t3amt6cDdQVXhuUTRRNUllNkYtdm9NZmpEdjQ4UkNtVmZDZG1ncXRWdko2QmlNS2hTQ2FEa2dWNmYtRGpDWkJoTnMzMHhHQTctZnFvRmJOa3YzNnN2T0R6blZ4OGE4R1FpdmRTaTAwMHpjd3RUd0ItX0NmSVdqajJ6R2dETHlzNjhhbHctQlkxd1FJV1JnaElSNkxR?oc=5",
+   "date": "Sun, 06 Dec 2026 08:09:37 GMT",
+   "vu_le": "2026-12-06T08:20:35.728479+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 British Quality Stocks To Own In December 2026 - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcHNtR1I2amp4V2tzSjRLTjJKT3JsSEYwd0RjV1pyeVJVcnNOMkpDV044T0gyUHJpR3FPd1c5VzFPOTRPc01DMktIQ1ZoRzIyVU9QaGVGc3JZUjJsMWFaU0o2QXpqZ1FSWG1qRWIzNUsyWHFEM1NMSGdTMGxkOVhQMjNnNA?oc=5",
+   "date": "Sun, 06 Dec 2026 06:08:30 GMT",
+   "vu_le": "2026-12-06T08:20:35.728479+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Sri Global: ‘We’re ready to rescue The Italian Sea Group, but we need a contract’ - Il Sole 24 ORE",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UN0hnaG5jdTl6eWctU19PNzVMTmdhUTR5YWl5SzRDcVZydXhqWG5KZ0Z0UEZwQlhtaHNzeTY2Wk9HaVVSaklYUnBnenlBaGZp?oc=5",
    "date": "Sat, 05 Dec 2026 07:14:32 GMT",
    "vu_le": "2026-12-05T19:20:34.895814+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdlgxdm1aQXVmYmNnRE80T1RuQzl6azRTS0ZyXzNEM0NHM1VtU2RsTVZqbFpwRDBCb3VRR2lXSkJzTkU2bkdtSDlQS3h3YWFrSXBQZEw4WmxBSGZoMGRCV2ltSzdiRFg1RlFLcXl4RUFxOXBqRG1YWFFpR0hKNVgzZ2d2Y09Ib3pxa2JvUzlzak1IMXkxTS1WdGh4M1VSa210cGZKSkFaNThHcVB3?oc=5",
-   "date": "Sat, 05 Dec 2026 19:14:06 GMT",
-   "vu_le": "2026-12-05T19:20:34.895814+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 5, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcklrVEFCLTdSMENNS2xRM0VteE01N0M3TjZab1lWQzI1S1ZfQWVGcjIwVUZlbV9KYkZyaklvZHBNYjhnaUI3b3g3dzFMQW5idWplRTJYdnlaM1RrRXVRMUtSMTN0dGJCUWFfX3VMdE4tZnRyRlREeFNGbXVZclBBQkUwd2txRWJ4X2lvenJHbWM4YUJJWkdlMHpacXJQaDJiNjNUVF8wMWhMMmhm?oc=5",
-   "date": "Sat, 05 Dec 2026 19:14:06 GMT",
-   "vu_le": "2026-12-05T19:20:34.895814+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNc1FBT2w3VnJYNnpmc1R0cnFnaGRGYjhKa18tNm5iajR6dVdtWTJ4cHBpOERYVE1oMHVuZGI5US1iM1hISzMteWQxODlsNHB2U3AtY0FvcFA5Mlctb2pXNWRROXhQc1pkV2hLckNGckQzWUNzMjBKQlIxR3BqMlljc1FudjJWT0VWb3dHc093aUdYcEQ3WlBHSnRsOE4xVXl3VTVYVXdBakdseE1iNlQ4UlNTMVQ5VS1VVWNlMG5PQVJGaEtodEFfN2lnWll6MzNhWUdMemtnY29DTFI2czlaTGsxUDc0MmprUDJlQnVkbU94YkZkX2E4Q2dKSjhLNjBrQ1dudWVYTVQ2OTlHSzM5RXQ3M3lDUFZuV2VfdGJ2VkNoZw?oc=5",
-   "date": "Sat, 05 Dec 2026 17:11:22 GMT",
-   "vu_le": "2026-12-05T19:10:34.244538+00:00"
   }
  ],
  "erreurs": []
