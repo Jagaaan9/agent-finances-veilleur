@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T09:00:36.242243+00:00",
+ "mis_a_jour": "2026-12-06T09:10:34.941422+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40670,
+   "prix": 40693.14,
    "devise": "EUR",
-   "jour_pct": 1.93,
-   "mois_pct": -39.94,
-   "volume": 74.75593796,
-   "volume_relatif": 0.13,
+   "jour_pct": 1.98,
+   "mois_pct": -39.91,
+   "volume": 76.24034154,
+   "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -208,7 +208,7 @@
     "prix": 2.83,
     "devise": "USD",
     "jour_pct": 28.64,
-    "mois_pct": -35.68,
+    "mois_pct": -39.79,
     "volume": 2403893,
     "volume_relatif": 3.69,
     "capitalisation": 467271083,
@@ -264,7 +264,7 @@
     "prix": 1.47,
     "devise": "USD",
     "jour_pct": 21.49,
-    "mois_pct": -52.43,
+    "mois_pct": -48.42,
     "volume": 748653,
     "volume_relatif": 2.42,
     "capitalisation": 323213789,
@@ -392,7 +392,7 @@
     "prix": 2.33,
     "devise": "USD",
     "jour_pct": -18.53,
-    "mois_pct": -56.65,
+    "mois_pct": -56.45,
     "volume": 8287557,
     "volume_relatif": 2.49,
     "capitalisation": 1763719637.9999998,
@@ -534,7 +534,7 @@
     "prix": 10.145,
     "devise": "USD",
     "jour_pct": 0.05,
-    "mois_pct": 0.55,
+    "mois_pct": 0.64,
     "volume": 700017,
     "volume_relatif": 97.38,
     "capitalisation": 237773457,
@@ -604,7 +604,7 @@
     "prix": 10.31,
     "devise": "USD",
     "jour_pct": -0.1,
-    "mois_pct": 1.68,
+    "mois_pct": 1.58,
     "volume": 692253,
     "volume_relatif": 63.07,
     "capitalisation": 301024095,
@@ -3106,7 +3106,7 @@
     "prix": 216.19,
     "devise": "USD",
     "jour_pct": 1.03,
-    "mois_pct": 238.75,
+    "mois_pct": 227.56,
     "volume": 113951,
     "volume_relatif": 0.29,
     "capitalisation": 707805846.9999999,
@@ -3148,7 +3148,7 @@
     "prix": 4.19,
     "devise": "USD",
     "jour_pct": 0.48,
-    "mois_pct": 168.59,
+    "mois_pct": 172.08,
     "volume": 674468,
     "volume_relatif": 0.85,
     "capitalisation": 206914962,
@@ -3157,12 +3157,26 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:NUAI",
+    "nom": "New Era Energy & Digital, Inc.",
+    "prix": 5.45,
+    "devise": "USD",
+    "jour_pct": 1.3,
+    "mois_pct": 157.08,
+    "volume": 8410306,
+    "volume_relatif": 0.63,
+    "capitalisation": 766103602,
+    "per": null,
+    "bourse": "NASDAQ",
+    "secteur": "Industrial Services"
+   },
+   {
     "symbole": "NASDAQ:LAES",
     "nom": "SEALSQ Corp.",
     "prix": 3.37,
     "devise": "USD",
     "jour_pct": -4.53,
-    "mois_pct": 145.09,
+    "mois_pct": 144.2,
     "volume": 56524578,
     "volume_relatif": 1.12,
     "capitalisation": 782041521,
@@ -3185,26 +3199,12 @@
     "secteur": "Commercial Services"
    },
    {
-    "symbole": "NASDAQ:NUAI",
-    "nom": "New Era Energy & Digital, Inc.",
-    "prix": 5.45,
-    "devise": "USD",
-    "jour_pct": 1.3,
-    "mois_pct": 114.57,
-    "volume": 8410306,
-    "volume_relatif": 0.63,
-    "capitalisation": 766103602,
-    "per": null,
-    "bourse": "NASDAQ",
-    "secteur": "Industrial Services"
-   },
-   {
     "symbole": "NASDAQ:SLS",
     "nom": "SELLAS Life Sciences Group, Inc.",
     "prix": 18.08,
     "devise": "USD",
     "jour_pct": 2.38,
-    "mois_pct": 103.6,
+    "mois_pct": 100.78,
     "volume": 8719779,
     "volume_relatif": 0.65,
     "capitalisation": 3685773622.0000005,
@@ -3218,7 +3218,7 @@
     "prix": 10,
     "devise": "USD",
     "jour_pct": 5.26,
-    "mois_pct": 89.04,
+    "mois_pct": 97.63,
     "volume": 1082615,
     "volume_relatif": 0.83,
     "capitalisation": 735329666,
@@ -3227,18 +3227,18 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:ATER",
-    "nom": "Aterian Inc",
-    "prix": 1.44,
+    "symbole": "NASDAQ:OPTX",
+    "nom": "Syntec Optics Holdings, Inc. Class A",
+    "prix": 8.62,
     "devise": "USD",
-    "jour_pct": 1.41,
-    "mois_pct": 87.92,
-    "volume": 150949,
-    "volume_relatif": 0.55,
-    "capitalisation": 377110694.00000006,
+    "jour_pct": -3.15,
+    "mois_pct": 97.25,
+    "volume": 515692,
+    "volume_relatif": 0.73,
+    "capitalisation": 347212566,
     "per": null,
     "bourse": "NASDAQ",
-    "secteur": "Retail Trade"
+    "secteur": "Electronic Technology"
    }
   ],
   "Royaume-Uni : meilleures performances sur 1 mois": [
@@ -3390,7 +3390,7 @@
     "prix": 281.75,
     "devise": "USD",
     "jour_pct": -2.08,
-    "mois_pct": 0.1,
+    "mois_pct": -3.45,
     "volume": 19757568,
     "volume_relatif": 0.72,
     "capitalisation": 3468203788086.0005,
@@ -3432,7 +3432,7 @@
     "prix": 285.39,
     "devise": "USD",
     "jour_pct": -2.17,
-    "mois_pct": 0.66,
+    "mois_pct": -2.92,
     "volume": 28817062,
     "volume_relatif": 0.68,
     "capitalisation": 3468203788085.9995,
@@ -3446,7 +3446,7 @@
     "prix": 138.81,
     "devise": "USD",
     "jour_pct": -7.81,
-    "mois_pct": -31.79,
+    "mois_pct": -29.2,
     "volume": 345830899,
     "volume_relatif": 0.94,
     "capitalisation": 3345320941162.0005,
@@ -3460,7 +3460,7 @@
     "prix": 50.43,
     "devise": "USD",
     "jour_pct": -0.2,
-    "mois_pct": -0.18,
+    "mois_pct": -0.63,
     "volume": 1713085,
     "volume_relatif": 0.26,
     "capitalisation": 1599440058672,
@@ -3474,7 +3474,7 @@
     "prix": 727.08,
     "devise": "USD",
     "jour_pct": -4.47,
-    "mois_pct": -11.65,
+    "mois_pct": -3.4,
     "volume": 36435986,
     "volume_relatif": 0.89,
     "capitalisation": 931341751764,
@@ -3502,7 +3502,7 @@
     "prix": 132.32,
     "devise": "USD",
     "jour_pct": -5.77,
-    "mois_pct": -9.62,
+    "mois_pct": -0.72,
     "volume": 18705898,
     "volume_relatif": 0.74,
     "capitalisation": 667103517769.1653,
@@ -3669,6 +3669,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPa2Y3UXY0aDNBa1dMclZqSTNsaGJjQlBwZFFLa29LejY2RXFSdjJfdkNXVnc5U2ZIWVU1c3l4YV83Ti1HSHBSNUgxMGRZWDFPS3U5bWlEQmxoZkFzZ3ZHMWxtRXpQYWNOVWhsU0xRQnphakJwdUFBemlaZGZNeE5ZT0ZKZDZVZHRFXzFQcllhOW4tc0l0TFZTaWhhV1VhZWVDY29rdWJVNVFoOElobXZEMmhwWWxhRWlmQjZELW5TcHNBUGthWm9KZExuNjBkM1FXU05YMUY3ZjhEdnZ6VUEzWnhYQXJzY01DVGtuTHJWSWdLdW1rdUZ1Nkl4ZnJnNkpwRmc?oc=5",
+   "date": "Sat, 05 Dec 2026 15:31:28 GMT",
+   "vu_le": "2026-12-06T09:10:34.941422+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "ASX Week Ahead: RBA Decision and Wall Street Set the Stage - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcWxwaV83STdxYzJtWkJXNWlIazRPSktQMEVoMTN4bGc3Z0k1RDdKRFZoWElXZXllTTRoVnlqSHhpbnVrSDcxWWtRS3FOLXZ3c2ZvbEtEMmx2bExESm9kbkIta2ljb0FQeWdHSmFFSzNKeWhVTTUzaWxaSDBxR1JZOFFybDFKM0lQLVo5NWtKTGJwd3RvTkxTRVdsdU8?oc=5",
+   "date": "Sun, 06 Dec 2026 09:02:27 GMT",
+   "vu_le": "2026-12-06T09:10:34.941422+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "TP ICAP Midcap à l'achat sur Stef malgré une consommation en berne - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOSml2VWhmVzFCX0ttT3EtbW5fQWdEY29CUWtDV2JkaU5GSVFlWG1SNG12YlFibTk3cVR3U2Q0VnhWWVJlczFZNHp2QmlaWkpDUDlyT1VxUTRScmZSUzdwemMzOEFTN2pNc1d1ZzBWNnN6U0Z0UXBKVE9qSWN2aHJveXNhVkRVNWpiOFowRG5OMlZzVFF6RlRQMWJESy0xNUlDZGlGa2ZHWXBmaFJGT0twQ0pvS1pKWG1XWlZOUWpZemxONlRlZHdpdW56RUtSbjdBdzNMelhHcUo3b2hUYUplYmtqdG9LVnQ1aTNERFpDbGNVVEZidHBKM2lOZEdWOEEzVkszbk1sc3hHeHN5VldGNGdfQnlTeXhUY3lSdzB3RDhITjBjN05LM25HSHBGN2NaQmhNcW5GLV9sS1B3RXNIaDBQdFp4Ukk?oc=5",
+   "date": "Sat, 05 Dec 2026 22:43:00 GMT",
+   "vu_le": "2026-12-06T09:10:34.941422+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le prix de l'or clôture la semaine avec une forte inversion à la hausse, les experts prévoient de nouvelles tendances - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUzJldDhISElxOG1jUHQxQ2pCZXFjb18wczhOVW9td1hSQmlDd1V6ZnBIV1hiTXNGTHJ2QU1GZzN2aHJfSnRqTWFIUkl4TVJUeEpzUUdMdTdoam5xN0FOeHZGSVprRWtCS0FyMTZzLVlFVDJHZXltdGFSVnZJTWpaa1MtdnU0OE9LZjJkV0xqZDhzY0ZNLVlpTm1VWUdGZjJDaTc4MGo5dE1MZnJRX3lid2xTbmItUFNpQ1E?oc=5",
+   "date": "Sun, 06 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-06T09:10:34.941422+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia Tracks 100K+ GPUs, but Huang Calls It Incomplete - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDRHSEhRd3JyUXNqbzBRWmd1ZW1tMDBPOVc0Q1ktV3BreHZQN1hHV0hMck96RVhQUy1EZ21mVjZOYVZaMklIUWxQZkFsUWhZODJPeVNXRWNrYm9rbEZVSnN6aXY1NVQ3MXpiT00tZDVmUUFKSW5FZDVzUWxUa0RRYS1fRm5GZ3B2Um8xcUNxSjJxT1hnQThJ?oc=5",
+   "date": "Sun, 06 Dec 2026 01:47:27 GMT",
+   "vu_le": "2026-12-06T09:10:34.941422+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 6, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaU0wMC1PR2o4NzAxMXFQSzREaXJIRkJONURsRTZnc1JsSlREMmVDeWF3enNwZXRIcnM3M1dBNUs5aG5mSDh3Wm1EOFJrdXR5dThZV2lDcEVyd2psVUo2V1NRTVkxVkxQUGZLSmJaMUppYkY2WTZENlY1a1c3Q29VajkwZmI3Zmh6QUJGYUpnS25RcHJ1Y1MtQmV1TTZxR3dCODFaNzJydmVqbEJQYlpHUGswcw?oc=5",
+   "date": "Sun, 06 Dec 2026 09:02:59 GMT",
+   "vu_le": "2026-12-06T09:10:34.941422+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Analysis: Is Selling Pressure Back in Control? - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMzVwcWs4eWhQZ2ZTVFlNOWdXZlFFQ1lBVk50TXhrclJ3UXRhcXhCZnN3VWlRUXpYNHZtQzA5NklheUF6Z3IwMUhabHBlWlluSmVCRTkzWTlJZnFhYmJDNGYwWGZNWmNPSlZjZ1lEUUs3SThsZC1pakZ4M0JmUXllQkNpdTBPZUctWlppZWVoYkJsXzhpSXhyZFBsRdIBpwFBVV95cUxQdkdlWWhydUtiemlDS1lUM29GMzdJRjYyd2N5aS03b2lfUXRuVE1RbXEtRnFTUmluekpKektNV1h0VmZyV0JfOHRjbHNoNUI4bDZEZ1VGdjNoMjAxbXQ3WF9hQ0pPZ1VDazFXbHBWMTNaQWxKOEZPcnRQQjZRRGFUZkV5N2VHQ3hycEczZmRCVDFMZVZNdDE1OFpQa0h1RHFoZGxPX0sxMA?oc=5",
+   "date": "Sun, 06 Dec 2026 09:04:00 GMT",
+   "vu_le": "2026-12-06T09:10:34.941422+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - Yahoo Finance",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaWxEcnUydmxQa0V3Uzl0MkZXT1dxNXJGQUItNnlnS1RXTGhaaS1KNVNnM09UV05mUy1wNEFoVGxfRF9LVGM0aFBiQ1RwUzBJeEhGY09Gb29QNGMwUDNCYW5UdDBwLW1OOTNtTDg2M2VmazJoUWZMNnB3akJtTC1SNHFmYkJKWVJUMEJpRzBqTE9ZajA3dEZ0Qw?oc=5",
    "date": "Sat, 05 Dec 2026 17:35:18 GMT",
    "vu_le": "2026-12-05T20:00:35.144627+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Draganfly Inc (3U8.HA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yYWlsRkRJT2I2VDZORWVFbTJzSzNoMFNVNjh5MzMtX1NNZ3FhQUJaYXNJUTFVVS1IbHlpSDd6V1ZsRzQyVGFySEpSMm5fUGlibktCNQ?oc=5",
-   "date": "Fri, 04 Dec 2026 22:02:26 GMT",
-   "vu_le": "2026-12-05T20:00:35.144627+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Nikkei 225 : Composition, Horaires et Comment Investir en 2027 - EduBourse",
-   "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xNEFpc3RNcG1LV1ZXZVNsOVRKMHhtX1lCVC1WcE9td3IxaExhWGhPY0xQak5yRGViZEVEb21ycVZDOGpoVGlhcQ?oc=5",
-   "date": "Sat, 05 Dec 2026 08:26:46 GMT",
-   "vu_le": "2026-12-05T19:50:36.213938+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Will a Tesla Merger Eclipse SpaceX's Share Unlock? - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOVRkb2g3TTlpMFhUWmxlam1LSTdlOE8zOGpxNGlNSVplUXNEM3A3QWNKdzFBVmlJemp6MF9tSUVuc05iTzJsZnhmNDlpbmRMSVpJSjBlZGN1LXpxRjVGYURzNXgxVFg4Z0h2SEJqeGpUUWZTSUc5Q3RnWm8waTNXdDhZSU0zX2xYNWprS1ZXNUg5VUFoZno0LXF5M0JEX1ROdllhbnhiV1dNbDRqcnhj?oc=5",
-   "date": "Fri, 04 Dec 2026 22:54:05 GMT",
-   "vu_le": "2026-12-05T19:50:36.213938+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Curaleaf Extends Hostile Takeover Bid for Aurora Cannabis Into 2027 Despite Competing Organigram Deal - The Marijuana Herald",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdWk1NF9vUy1LeUdBR1ZLNDE0M183WE5iZ3U2dmw5dTJySzloV1B4cGZiSzBRX0tLSjlYbVV1VUh4UDlSMXNxNFRkWkJ2QmJXZVNaNGU0YTZ3ald1OWVuRkMzam82S0tQOUFMcDZSVl9SRnhtWnlvWUpidG40THNJaUljTkpFZzdSYk5rVk9mcEtBM3VXaXVrVjBieWJMMTVHZDJsRy03akJTQ3J0R1g5S2ZsOTM3SGd5TVRHbko1Z1ozbmRKdU5ialpDWFNsRzRmbXdYd2pMb0s?oc=5",
-   "date": "Sat, 05 Dec 2026 00:52:39 GMT",
-   "vu_le": "2026-12-05T19:40:36.454157+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Global Risks in 2027 That Could Reshape U.S. and World Agriculture - AgroLatam",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHVqOURqR3ctN25zT29yU0UzRC1vUXhDWTJNVkFqVHBwcVBDc21pRTZ6QTFNY2hfVmZ1ZXdSVmw1N3U5T18wbHBDTEtrdmdORzhpMjN5S2pIWUw3R0lXd3pvTlllaXlqT19lLVh5OGE0Q2tXVDZfMEJaTEpqTC1icWNGX0lvOEtoVTZv?oc=5",
-   "date": "Sat, 05 Dec 2026 13:53:58 GMT",
-   "vu_le": "2026-12-05T19:40:36.454157+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "The 1-Minute Market Report December 5, 2026 (NYSEARCA:VOO) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFE0QUZoOUtSMnVVTmtfbjlvYkJtRHA4dUtxd1pCVHo3NjlvQXFZZ2J3cHIwUkJUeUVYYXc4dlEzSGpUbWU3NnI3Y29jMGJsakxNLTNRbk0xb0JCSEFqNVBMZ0FkX2xSRGRIZjNwS05seWNkWm1rc09Vd0Y4UjhNSHJUTnpjUmUwYzRYNDRUMjJsOGw2bTV0TzJ2eFFDdzRFd2l2anBIcWwya0t2WFJNeg?oc=5",
-   "date": "Sat, 05 Dec 2026 12:57:26 GMT",
-   "vu_le": "2026-12-05T19:40:36.454157+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Powerus (PUSA) Stock May Be Fairly Valued Following Defense Delivery News - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNm9acWRMSHlNWkM0YmhlNkp4SUFDVEpWZnB0TldFRFhOWHNDdlZ3aEFFMHNld3VScDloWllQMWZNdjFNMXN4TXZWS3B3NjhKOUlaRUU5ellCYVQ3ZWp4QUl5XzVRdkNzMC1lZUtfRjZ4ckN6QlpoYjVKMVFhVnpFMVJWRnZyM3FKNDg0TWUyTGVFVERQaUtLSDM0QmdSUHlQSkdnX2VLd0p2dXRoZFFNNERVb1JHN3Uyc0VpM1VKb2swNFd4ejJtZzhJUQ?oc=5",
-   "date": "Sat, 05 Dec 2026 04:14:33 GMT",
-   "vu_le": "2026-12-05T19:40:36.454157+00:00"
   }
  ],
  "erreurs": []
