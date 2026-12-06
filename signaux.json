@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T18:30:34.920215+00:00",
+ "mis_a_jour": "2026-12-06T18:40:40.950914+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42624.5,
+   "prix": 42704.73,
    "devise": "EUR",
-   "jour_pct": 6.82,
-   "mois_pct": -37.05,
-   "volume": 487.23848399,
-   "volume_relatif": 0.86,
+   "jour_pct": 7.03,
+   "mois_pct": -36.94,
+   "volume": 489.71415049,
+   "volume_relatif": 0.87,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Wall Street change d’horaires pour s’adapter aux marchés - Le Figaro",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNkNMVUxadnBFcVM3c3k2S1NIQjZYalBvSjhDalFxNUxSMUwzYmdhaU5ka0pkd2kzU21DdkJNaVE3NEFLT3VoXzNjWW02V00wek8wZTNFd0c2dnl6RHR2UjZHYlNjeEtqVU5IVDVNVGNRQ2taNy1mZHFLZWp0QU02U2hEYXNSNUU0LXhYTTdfV3RYa2t5M3RnNzRSQzlaS00?oc=5",
+   "date": "Sun, 06 Dec 2026 18:33:54 GMT",
+   "vu_le": "2026-12-06T18:40:40.950914+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says - MoneyWise.com",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmSHV1bFNVVWlfOW1ZbVEwZWZpel9hXzMybFVIdHZadG5xZldNb2lSa2FHVndFOUlqbl91Z2hXSXIyNF9CNGxTbEJYNlNzTFhnaGNsaXlMNGtyZkhwSjd3azFIenZPSW1rUkoyRTQxMTBKcFJtZEt5cWs3WQ?oc=5",
+   "date": "Sun, 06 Dec 2026 18:27:15 GMT",
+   "vu_le": "2026-12-06T18:40:40.950914+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CRWD Stock Alert: The Cybersecurity Rally Isn’t Over. It’s Just Getting Started. - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVS1qbnAxSzJOZi1zWlVtS2JvNjczOGRydmE2V0ROVjlTZThwYjBEbnZMTnlhdGhHWmNuQTFwdHo4RklEek5XeUdKWUx6RXZybzFtQ1p4X1dzTllYdVFiVDE2eXJWN080b1Etd1VHcFhQcmpQSHdPUFlmY3MxLUpURnk0SC0zR3BxSW1RSm9haGxWY3BJam9QeG1lbk9fbkRFeEYyRHBsSzdaeFFtXzZVVDhsTWZBTldCRWFR?oc=5",
+   "date": "Sun, 06 Dec 2026 18:30:03 GMT",
+   "vu_le": "2026-12-06T18:40:40.950914+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Tokenized Nvidia Shares Surge 4% Before US Stock Markets Reopen - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWxKS29aVkFDaDMzX3pGV3RfSFJocW9UOVlPVnRWUy1ESHRDQXNJTGJ3XzJUVEU2MWlIX2F1MzZnb0lwSUdrSGJqd0NGVi1iWWM0RlpyLW90VnhCR1RQVlVrMFZQak1MaVFyT21Ub20wcEJtbU5LNFgwX1pKUTMtdU9xWTFJQ1R0bXRGZ2t6YzF4WndRdGhhTWktRWRaR3NFMXc?oc=5",
+   "date": "Sun, 06 Dec 2026 18:30:42 GMT",
+   "vu_le": "2026-12-06T18:40:40.950914+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street gears up for round-the-clock trading - City AM",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xR0J2QWpSUWFVSTNNaGxNUjlEeXQ2azVVVW5fOXJPOTdFT0dteTdWcld6V3JDd2dGdURGWmg0bVNfZ3RuYVMyT1RvZ1JNbW44S09YaUVvbnhZdzBEcEY3NEgxTmcwTHVnZS1GUGtldksxOWE5SUVVc2RsZzY?oc=5",
+   "date": "Sun, 06 Dec 2026 12:47:28 GMT",
+   "vu_le": "2026-12-06T18:40:40.950914+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Trump exige une « baisse gigantesque » des taux d’intérêt à la Fed - Demócrata",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLWRCaFFvMFhEbkRSU1RkbkVmMGdZZ0pRZE9ZNXBvSjZ1SEVUeXZTcTBkVC1EUTZtUy1fRnVVYUtKTEFkWkkwQTVlWVhTNG80aFEzaEhLeDgxaHVoaGtaZEp2azJEaDJVZDJPcVdHMUlYWlYteFBXODlhQXpWTlNUampGcDdkb0dhanMxTWo4Z191cWhUYWt1MWVFakhYcHBhMDI0UWN4UTLSAa4BQVVfeXFMTTI2QncwVE9TSllDRldiRVZrRWFueGdHaHNPbGJOZUtWTzFLeHd0TWZMWU1HeHNpa0RVNEJYUTEtWkN2LUpJeGpiNXdVRlVjSXZRUUNndTJMV0ktajV4TGp3NTVMbk9ybDR4ckNWSWJvaEg1NlVJcFZHck1wTU1sTkt4RmdaUDZ2NGV4cVdCQVJPb2syUXg4LV9xVmE1dElFLVJ1QmhRV3lRdGprMERR?oc=5",
+   "date": "Sun, 06 Dec 2026 18:30:30 GMT",
+   "vu_le": "2026-12-06T18:40:40.950914+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVU1KVlBxYU40YmJnRW83Q2xPemVuLTRITkpaN0NLOWpIV2dQS3lWZlc1ZUh1MTBLUDJKMFp5RlJ4SnRQYXY2T1RiZkxtZ2NuRDRpVGZ1aDRmdlJKUUVRNEtXeFk3UWtKQkRienZNQnJWaUgwVnU5Y0E5WHcxYXdDeUo5WjFRVHM3bjBkMXFIZW9fM0hvOFZsM3JGbDdMSWs4RVhmYV9PSkVYb1B6LTBLbVNsV1U4VWt5cUJ5REtuNXdXQ3Fm?oc=5",
+   "date": "Sun, 06 Dec 2026 17:37:30 GMT",
+   "vu_le": "2026-12-06T18:40:40.950914+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Pire performance du CAC 40, l’action Stellantis a chuté de 66 % en 2026. Est-il l’heure de l’acheter ? - Le Figaro Bourse",
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZDFfMUFKbktXN3ZCc21MQ2FwNFU5SUFGQWRGLVBYbkdDbDlqWjdUT2lHUHA1NmlBRWRFUE91NUwxd3RzVE13MGkybWQ5aENTMnJ1M29xYUVqSkoyU1gxd2Y1TGlsRF9LTzBDNEFiWkQwVElYZHJndXRZMmdoSE1uRTJtd2pyajM5Y0xabjM1YTR0WEsyUlBJTC10N1l6TkhvbVcyVnFabm54LVprbXRDVGNFZkFsWndidS1OQVgyNTFLNHZ6RGRmVThiNDB4Z2dfcDA5UnJ4YUhkUmc0MEVV?oc=5",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSTdvS1VEcTd0NzR2UHVEb1Q5T2FXRGZVYndhSUpycFkteTR0eHNDT2ZrNEdFOWxmWnJWTHJkbWlyb3JZeHVfX0ZfOWhKRUlKRllvQlJOVDBxUHFrRkU0c0c4S2VhMmIwOHByUWxJTVZyY1AtV0dYbzBCXzZNeFVVdDRJZVV5T1NTMGE1UEZNa1JKNVd5QmNZa0FWSTN3Yl9QakZPQXJzWkJFN2Q3MVE?oc=5",
    "date": "Sun, 06 Dec 2026 03:07:56 GMT",
    "vu_le": "2026-12-06T05:00:34.387364+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSFpacVhkUEFNazFneEZIOVREdmE2OXFpblJmNUJnMFh0dGhBQzNqcE1SVmg2SGtXRlR0cE1UamdSMVAwRm5XUkpZT3oyS0JNS1lmaGFMWW5GX1paNHdzRGJnb2pfMUYyVmpmc0F1QWZkWFJodFBFdE5uX1lSS2E1WU8zM29ZZk9oTEU3OHNwQmN6em4ybTgw?oc=5",
-   "date": "Sun, 06 Dec 2026 02:59:00 GMT",
-   "vu_le": "2026-12-06T05:00:34.387364+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Hegseth urges Japan to boost defense spending ahead of security review - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHVELTRERHZNZ29FSm5KTkhHVHNlUW8wV29ycGNBTU1XSjMybDNidDdTeWVURFY3VENFOGRCN1Q2N0xJbWtBdDJ1MW5uWmNET0QzUzB1RDI5V1R3cFpyc0NXQWFHUzY2enFfeHdOeUJsV0Iwajc5Qi1lTzl2di1TeVd2Q1Q1MEViQ09VRkd5R1pCSXhjYm41ZjhwRmJpQVk3Z0kyN3Q2bURjNWR1ck45c1I0bmk5TEdSN3oyRlgtQQ?oc=5",
-   "date": "Sun, 06 Dec 2026 04:30:00 GMT",
-   "vu_le": "2026-12-06T04:50:35.961775+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Marine Le Pen à Rome pour nouer de nouvelles alliances européennes - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOaTFueUZ0R3BVMHlwOXpzVGVFWjFsaFVxbFl5cmVVM1QwR18yeWJ1NVRsVWxTTFhoOUVFNzhGTHdLME5HQ0VnTHgxUzZ3OGtJUV9ZQUVNeHRPQ2pfRGM1MWhOcXl6d1ViRHBQVHpuU2p3Yl80LVFjN1drVEs0bnQyak9XMWNFU0xpeGlmdVZWbmZYWHhHb0I3TmE5T29LZUt2dlRwSzBBNk83MzhFWWJDREU2Z3NYdW9OM2xIMlpvSnNnUnhpUk9CZmpKRVNsMm9Md3lMRm5qa21FZWlqeXozazl5Nk9CaVBXTXBBUVl1blpqbUQyUzdCNmkxLXN5S0ROc0xF?oc=5",
-   "date": "Sun, 06 Dec 2026 04:31:00 GMT",
-   "vu_le": "2026-12-06T04:40:41.135478+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les données économiques décident de l'orientation du prix de l'or la semaine prochaine - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2NaeVJDbjdxcUFUOWlQSHdfRDEwMjU4N25CSUtaZ2xHX1U0alFvMUxpSmV4cHFoR2RJeWFqa0xPcjBIYnVhSHBnQ0RVNWkxbnhsY1ZOcjBVMHRRNXRIR3NONWtGUnZ5SUJwYzFQYUJBdVlpVXFGaV9oazFnTTJQS1R4dnY1dDRCc0RqT0k4VFUwQjZ3NjEtb2tKY2liRFU2UFYzcW9OTQ?oc=5",
-   "date": "Sun, 06 Dec 2026 04:29:15 GMT",
-   "vu_le": "2026-12-06T04:40:41.135478+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "gettyimages-2254541921_jpg - Egypt Independent",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOTJIdzE4MTV4ZjhkWGEwTld4SXZtU3pvaktGQzBHVVVUOUhTMm8yOXF3dk55S3JYdjM0SExPYl9RT3NsbkZVcnBLSFJoNEkzbmlGckpFTlNZMVByRDZMTktHdmVKX0dHSno0TS1Fa2JON1Bmck9iRWJvU3JfVkxkYURmZ19Mc3hXRTNWbjNpR3VucEJBNlBVN0sxYjZWRTdzQU9oVE5Ya3JSMldlTzN3N055cFdEU2FvSnRvdU5GUU9acUdhanBhV3FwNTVHZE5mNlc4RUJFR3ZSQ2FYa1drTW4zQjNCYS1vLWRCd193?oc=5",
-   "date": "Sun, 06 Dec 2026 04:39:33 GMT",
-   "vu_le": "2026-12-06T04:40:41.135478+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 6, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnFENVpBV0UzT05hcUhlMkVRbGYwUFRfNkZJQUcxSEJZblRCcmVlWThCQ01uTjdUdURQNklWdEhWRHNUM3RJWlBfaXpMZklxNXBXNU8wbzR5d093bXhsUWo1dXlwY1RzUklJUk5jX1Y1bHZHNEhfQVdudkl2bFE4RmNwdkFucXlsUjVBOFRnYjVqZ1lSVS05U2h6b3NvMWd0a0VEV0ZUcFhCWTZRN3c?oc=5",
-   "date": "Sun, 06 Dec 2026 04:04:08 GMT",
-   "vu_le": "2026-12-06T04:40:41.135478+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDhhVnhPX0RfZEZpQmdsaWNad2VZTDZHblJVbGFzRk83NFJvUG5UUGRYY1dmeTlicjVoWFVKNkgtSkZ0MXg5cTY1REY0QWRIVl9aQkdUM0xsZi1ENjFLZzd2TjZwZEs2bVVlUGlRbWFuT09vd1FpdURzdGdsRDVGTFpxLS1vbklOQzYwWEc0WHhreWJBbHhBQg?oc=5",
-   "date": "Sun, 06 Dec 2026 03:30:00 GMT",
-   "vu_le": "2026-12-06T04:40:41.135478+00:00"
   }
  ],
  "erreurs": []

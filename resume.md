@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42624.5 EUR, jour 6.82 %, mois -37.05 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42704.73 EUR, jour 7.03 %, mois -36.94 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Wall Street change d’horaires pour s’adapter aux marchés - Le Figaro
+- [Marchés mondiaux] Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says - MoneyWise.com
+- [Marchés mondiaux] CRWD Stock Alert: The Cybersecurity Rally Isn’t Over. It’s Just Getting Started. - Barchart.com
+- [Marchés mondiaux] Tokenized Nvidia Shares Surge 4% Before US Stock Markets Reopen - CryptoRank
+- [Marchés mondiaux] Wall Street gears up for round-the-clock trading - City AM
+- [Banques centrales et taux] Trump exige une « baisse gigantesque » des taux d’intérêt à la Fed - Demócrata
+- [Intelligence artificielle] Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales - TIKR.com
 - [Bourse de Paris et Europe] Pire performance du CAC 40, l’action Stellantis a chuté de 66 % en 2026. Est-il l’heure de l’acheter ? - Le Figaro Bourse
 - [Banques centrales et taux] Krach crypto : principales raisons pour lesquelles Bitcoin et les altcoins chutent - TradingView
 - [Chine et Asie] Medical tourism can become a new growth engine for Hong Kong - chinadailyhk
@@ -450,11 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Prévision bitcoin : 34 % sous la moyenne à 200 semaines - CryptoTicker.io
 - [Intelligence artificielle] Broadcom expects AI chip revenue to reach $230 billion by 2028 - Crypto Briefing
 - [Pays émergents] Nigeria’s small businesses: research reveals which relationships matter By The Conversation - Investing.com South Africa
-- [Défense, énergie, matières premières] Electro Optic Systems Holdings Limited (EOS.AX) stock price, news, quote and history - Yahoo Finance Australia
-- [Crypto] Bitcoin Price Roars Back 14.7% but Bears Refuse to Surrender - Bitcoin News
-- [Anthropic (FR)] Mise en garde contre le risque de surchauffe de la croissance dans le secteur de la sécurité de l'IA. - Vietnam.vn
-- [Banques centrales et taux] Budget, Fed et Miss France… Les rendez-vous à ne pas manquer la semaine du 7 décembre - Les Echos
-- [Intelligence artificielle] China’s full-stack AI ecosystem matures as more models are being trained on domestic chips - Global Times
-- [Petites valeurs en croissance] Tourmaline Oil (TSX:TOU) Stock May Be 28% Undervalued On Dividend Growth Outlook - Simply Wall St
-- [Crypto] Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
-- [Crypto] Bitcoin 
+- [Défense, énergie, matières premières] Electro Optic Systems Holdings Limited (EOS.A
