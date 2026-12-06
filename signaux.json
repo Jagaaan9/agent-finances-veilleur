@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T14:30:34.755465+00:00",
+ "mis_a_jour": "2026-12-06T14:40:35.074033+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42544.94,
+   "prix": 42841.1,
    "devise": "EUR",
-   "jour_pct": 6.62,
-   "mois_pct": -37.17,
-   "volume": 373.30759876,
-   "volume_relatif": 0.66,
+   "jour_pct": 7.37,
+   "mois_pct": -36.74,
+   "volume": 377.72145577,
+   "volume_relatif": 0.67,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmFDQ0ItNEhLNk90UlpueFhxOGk2anFqVHZ3bDRxR0d6anpORVhsVGtRU3JzR29fd2RkTGxDekFzaFZ1NzVOYmphSXVQV2c4Y29Da1ZPTFU5ZXBoVFhVU1hSUnVKZHRFczVFNWNLeXpRclhLYWNabmVtRzVtclVMd2x0b1NxRE5TMUp0dnVONXFfeHc2MUllenVJQ19JWDNVby1mVGlmV2hYS3VhbEZnYm5hVzlUaWdpMXZRdFp4R3R3UDlJdzd0MVR2Y2tmT2NaRE1iakJVM0o1bVp3cmJFcWY2SE90Zw?oc=5",
+   "date": "Sun, 06 Dec 2026 13:50:57 GMT",
+   "vu_le": "2026-12-06T14:40:35.074033+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Steadies After Reassurances Over AI Encryption Threats - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0lBTjc4MWpWa2hsUy1yMkFubHNadWxmNDZfLVc1aTNscEtMeng3ZEcwYUdTNGVNRDhSaE96aTJJckk2dFhDQnlUb0RsMk0zeVl0WTZIUVRBTkQxMHdMOG9ZYzUtazlHazlEcG80eDZVenJkTk5mOXVsaFBaaFJBaF9SNFBLbXVRa1JhVkZ3Z2RmZ2F6VDk3cWhNTXF3cXlfTnNOckhONHA1dW1RTzdzYmNxUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 14:24:08 GMT",
+   "vu_le": "2026-12-06T14:40:35.074033+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Rose 7 Days in a Row, Up 53.8% From Its Low - FourWeekMBA",
@@ -6453,20 +6467,6 @@
    "titre": "Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence - TechGig",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQdIBzgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQQ?oc=5",
    "date": "Sat, 05 Dec 2026 23:25:40 GMT",
-   "vu_le": "2026-12-06T00:30:36.071280+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "HOOD Stock Falls 5.66% to $69.06, Near Its Annual Low - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONXlueUhfVjNzbS1maDNBNWNIWktKcHU5NlZ3Sk5xTFl6ZHI2d3A3c29pVDI0V2VHQlFDdllZSUh6OVVWTTFISnpwNElVeG1pVGY2bkstd2NYYVRiT2MwQXI2VWt0WloxTDVDSEZ2RWVtdGx0ajVuVTBxSHN4NlhYMVBSV3Z0XzlfUFVFeTYxLTNFOW5PeElhYW9kZ2E1aUJJNFhIYmVzSQ?oc=5",
-   "date": "Sat, 05 Dec 2026 02:28:00 GMT",
-   "vu_le": "2026-12-06T00:30:36.071280+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or mondial se redresse mais la Fed et l'inflation mettent à l'épreuve la dynamique de croissance - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkFvRVBxTlA4SlJVVVQtamVRcWZxeEt5OXpUQVVWeXJUSW1ISGh5ZjdIaEhheWVjdjJCeXJBLWtqeVlod0RUY3NwMFZSbGk2NVE4aC1RRlhBLVVHZk5PWUgyRThNTTg5QVEta09OWkpXcFZLOUdGMDhod3FwRVVOVEluZ0hnSDF6RlBGV2RkSlJ2UTAzLVJ4YmtQOGZob2dqTUNqck84MFFjUmpMcmFSNTcyZ1VFdw?oc=5",
-   "date": "Sun, 06 Dec 2026 00:21:21 GMT",
    "vu_le": "2026-12-06T00:30:36.071280+00:00"
   }
  ],
