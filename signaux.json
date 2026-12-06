@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T16:00:35.211576+00:00",
+ "mis_a_jour": "2026-12-06T16:10:36.515272+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42994.75,
+   "prix": 43051.23,
    "devise": "EUR",
-   "jour_pct": 7.75,
-   "mois_pct": -36.51,
-   "volume": 425.39684007,
-   "volume_relatif": 0.75,
+   "jour_pct": 7.89,
+   "mois_pct": -36.42,
+   "volume": 429.81348614,
+   "volume_relatif": 0.76,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,62 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Solutions 30 : six ans après l'affaire, l'impossible tempo long de la régulation financière - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYk1IeDc2UzNiOXVORFJGdDJHR2ZuWHgxOXloRENKYTlscU1LRGJCTVBuRGdLX0dYXzZXa3NQa2tiUU1mX2IwZEV1VnBuVDBjLXhOR01EUE95N2o0Skd1eWhiWC1DVEdJVkNpaENUVmEwYmpkUW40clFuaV9mRFI5Mldzc3hqVmkxUXVsUVBNQmktZk1XRF85dVJFUEpDRFhkbHFpT3BRSzcyV1A2OVdnd2QwQ0UwMk90MFFITzY5dTlwZ0FITlA3cWlDS0pMVmN4NHZiRk00ZVh2RFJRUU10dHMtZ1ZOOGFKZ3Rz?oc=5",
+   "date": "Sun, 06 Dec 2026 16:04:15 GMT",
+   "vu_le": "2026-12-06T16:10:36.515272+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYnYyM3E5RTZEb2hJLWdnN0dwQzR4Vlhfa0Vya2dKV0EwazJ3b2N5WkE4MDhvSkl0QVYwZVM3SFJhMG03aThpYzlQUHgzNXV1OEUyNnRybGZ2NHp1dkN0YVJlaEFwVi11RWR0TGRRdDJBNjRLaGNySUYwWGp4N0lBcVBKRHBBVWdwSzFjLVVGclRKMjVfZjJpWlNmbzFKcHZxaVJhTU9KcXdMUmd0eFN2OXZFY2RkdWpRZkJzSF9pTXhmbnV0UmZMWV9PUnBnOVo4ajV5TVhxaWh4a1YyQ2VtQktsamtOVGx4ZXpNZlIzLXp6ZEU?oc=5",
+   "date": "Sun, 06 Dec 2026 15:19:22 GMT",
+   "vu_le": "2026-12-06T16:10:36.515272+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l'épreuve la fragile reprise des actions américaines - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fZ0liYzRzMGlUam03YXh2N2J0clNva2tEUGZTT0FrRWNrcDNUQXR1STVYOUppcmh2XzRZNUVkR0t4RUlITzVwQ25WWmxyUTVGeURmU2ZPOWtPT1Z1UG50NFBUYVBJaXIxTkNRRTVnUkxTQTRWd3ZyeA?oc=5",
+   "date": "Sun, 06 Dec 2026 14:01:01 GMT",
+   "vu_le": "2026-12-06T16:10:36.515272+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia Discloses That Revenue-Sharing Demand for China Chips Once Reached 50% - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15Y1FhMnlUNTBMUDVQX2ZQbllqNl9qYmhscVR3UjFaY080WGRUc01IRWFrbGtrRE1QREx0RkZHcE9RN2xLYTdfLXlVYk9WT2txVmcxNlFsWW41aEl4eDFQUW96Y3BPMDNPWTFBRE02WnEzMDloZUE?oc=5",
+   "date": "Sun, 06 Dec 2026 04:05:00 GMT",
+   "vu_le": "2026-12-06T16:10:36.515272+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNc1hkakpRbzZ0YUdLaXh3aDdNVjBGYWpxc0drX3BIWWliNTN0YTVERENOVHdOX1VQUHJLWExSLTJ1aTcxb2NJS25QbDg0a3d1bk5SQnpMSzJybHR3RmozWkdzNU54RUxoMUE3QVZ0blZ4RjhQY1lBMERLNHNwVXB4aENlaXpscEtyeWJtajVySUF2LUJGbnNVTWYtNFlFRHlpYTZ3SDR5eG9EYUkyM21YWEJjZG45UVFFMy11RVc0R0ZUU21JUC1NZGsxUXZITUlGYXItVC1xZHdob3RaZDJodEh0cEwyV21mRXc?oc=5",
+   "date": "Sun, 06 Dec 2026 14:43:06 GMT",
+   "vu_le": "2026-12-06T16:10:36.515272+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTXNMRWtTZGVDd0tSTXFIYy03bWdablltUFJJSUlSbVpvOVM4R3NYd0Y2a1k4QWFGaE1pOXNtTk1nSWF2RWVtZE82eURLaUViWFFRV3NFSmJxUDQ2RmlwR00zZmI3ZnIybHVwVDM1bU9zck5fWThzOW9nU095UlpMTEllWkw2VkYtMUpGeHdlUXRocHl1MFQ0VV9UcHpNa1RyNWVOZzlVNWdSaG4zdHdIU1ZqZGhUTHJ5QS03a2JUMUFOUS1CTi1tY3BMUGxGcTdmY2sybTJ0MHI?oc=5",
+   "date": "Sun, 06 Dec 2026 14:35:04 GMT",
+   "vu_le": "2026-12-06T16:10:36.515272+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "2 Space Stocks That Could Make You Richer in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPemxzNzRqMzJCLWFyLUcwemgxMzI0OEU2LUV5Y0xfaWlETGpBMUoyeUc4aWF4LTRUWERuaE9JTGtaZGhVZW1VSmFPcEh3N3JYdVRjYVIxWk1RMVBnRm1Sdnl6NVo2SFVFT3cxM01sNS1ZOTY3MnV6Nk5tVGZOM1lHbE1EclQta2xkOExQNDJTNUwtUG92X0cta3NtZFlpMjRmSzFHZmswT0pQYzdWU1BoRkJQY2FxTzlFYWhuQVRabDlVLVI3UzMyc1FZamZjTW8?oc=5",
+   "date": "Sat, 05 Dec 2026 16:26:00 GMT",
+   "vu_le": "2026-12-06T16:10:36.515272+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHZqUW15OGRCQ2FlSlNHczRCeTJDMTNvZXN2NGwxWVZoc0N2V3d4NVMyWFFlcVROY1U1cXF0YUx6SFlmOHlZSW0tNjI2QUV5RkM4dXV0MW9CNjNicG04dDJHRDVrbXo0VzJCdGJBWmgzcFdFZHAxY0o2c3NfNUxsSlFjUDdURVFXN2NZT3ItbWxUa2xZRHRZY1NvcWZ3eDFfM1NCRUhrNTF5ZFR0eHc?oc=5",
+   "date": "Sun, 06 Dec 2026 16:08:03 GMT",
+   "vu_le": "2026-12-06T16:10:36.515272+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Elle s’apprête à refroidir l’économie américaine contre l'avis de Donald Trump: face à une inflation proche de 4%, la Fed devrait relever une nouvelle fois ses taux - BFM",
    "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNOGFmN01KbnVZTVd1VUdjTlIyRm5GcThsdjFKZmVNZGMwZl9MX3Ywd0JxUXhfdnpRZ3Vvcm93THFNOWdCcHVZWjhEZFVxcDVEdUhHeEJyOERXUldpZGJ5MGV6QjRISk54MXJUdUpReHRVejEwX2x1c2JpU3cxcmNtUXg0WWhmb3BnMkxsX0lva25jLUszWTg3anlXY1h6VTIwTDE1QkpZUkdlakxEMmxwOHlZcThxeDhUcTEwd0dxUTNreno1elR2emRvQlFPTE04Y3pzVmpOWnRvdWxfMkU2OEZpM29uMmliejJ2NFo5VkVYU2pYX29jcmhCZE13TW5EcnAxRy02VnhkaFpoOV9MLVBBUFc1OUFETDI1VXBqOVdOUVR6OWFpNE1wUzZuZVRPTjl1WFhpeHhETHNpZEktU0RFU1BoQ2xhZlc0?oc=5",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWtaRi1wWVFDVmZIVi12dWR3SzQ4N1NsQWNUbGlrdTdSWGdjZGp5NTNZSWhkdGJTWk5qUWE5NjlRZUUtR0EzR3ZSRk9sVU1xRnF6dnpjM1cxbHhLTXJITTJocnRzSnBrckp4TUxyUTR6YWRtQ21QWXhRZlhYaU5fbVM2VHIwYjVieUQyRTZmdDhyMEhybFBkek9iQ1dQbnVWNHFHZThRX19WWFQ5YzFEWklOUE1FX3ZicXczeGVuLVd1OHM?oc=5",
    "date": "Sun, 06 Dec 2026 00:03:37 GMT",
    "vu_le": "2026-12-06T02:30:36.533345+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Traders Pile Into Manifold’s $55K Bitcoin Market at 25% Odds - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aOU05ZlJHOFVCa2JURXd5Nk9XYXVCZTI3eWh2T2lfVjF1eTdmdWJ6TXRGMjJsdERxY3JGUWgtd1Bad0RpYTFyamd6ZEJiRUlFWnFFZEM1UEFxUTFjWFFPT0w3aGlUazltSi1Mb1pyVGpmdkZhNkJzaldsZw?oc=5",
-   "date": "Sun, 06 Dec 2026 02:23:09 GMT",
-   "vu_le": "2026-12-06T02:30:36.533345+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "BB Stock Falls 1.02% Ahead of BlackBerry Earnings - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmhUUUhEZXhBVkxJaUtEbFQ5emF4T3NGNl9vT2U4ajJ2ZUh5Ymp1R2djR3g5RG0yV3FENU5Nek1aRnBnTlBOU2ItSndpV2ZBbmtkWVdFTU5hMks3S3JlVTQ5dEx1RDJaTE1hYm1Gc1RhTFRydm5QOHpxS2x3RU5MSm1rdlF6YzZKaVMyN05XWnRTbTZ1dmpfWVBPcmQ0eF8xWk5fYw?oc=5",
-   "date": "Sat, 05 Dec 2026 07:57:25 GMT",
-   "vu_le": "2026-12-06T02:20:34.818922+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "WPP Share Price Rises 4.63% to 418.30p - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0x6RHZpUXBqX0VLYjhRZzNZRVQtOGttcDlNTVZCeGs4WUNpTlFCS2lkS3pvVW9VT2gyMkJhQ3BXc3RPQi13ZnRxdzdPOTNYSF9kSWNTTFZGR0VFRlF2N250ekN1WmUydEZKNG11cHlURDU5MFl4SWh0MGF6ZGc0bEt3UTRJZHRoYkhzaUVIUW1Xa0YtVDg4N204ZTZlTVBpRm81SmQ0M3hGUQ?oc=5",
-   "date": "Sat, 05 Dec 2026 02:38:51 GMT",
-   "vu_le": "2026-12-06T02:20:34.818922+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nikkei 225 falls 2.70% to 59,944.73 as rebound comes under pressure - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUjdEcmQwQ1h0cjAwdkdCbC1leS1IREpSOVhVSGEtNHlYci03QzBwMWRBRlI0ZUhPakU0SzFYV3pGMTM3SWRoTUU1X2dZSUdsVnh0TE1WM1dhR1ZPNTZ1UVhOVnpvSkhhb3ptWGllWTBlQVgtUmRjNEFjeVhwU2J1M0M5SUNUTmIwSmNsNjB0VU45Z2pXS1JfS1BkNjBrdzZ5ME9kYkduQQ?oc=5",
-   "date": "Sat, 05 Dec 2026 02:26:53 GMT",
-   "vu_le": "2026-12-06T02:20:34.818922+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "D-Street rebounds with eye on economy’s strength, bank stocks lead gains - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkpRLTF5QXk4RWFNcjhtS0liQkd6Q3dqWE40SUdwSHltVS1QNUlXdDN0MXEtQjNXZExTUFgzMEdPcXJ3TnBEZDZwX2xoanpOZ0g0MjdjWi1TaE5EOFNhTGpPX2Fham55XzhGUDBraWt1Zl96MDNhMW5QclBjRTR2bENBTTdydWs3ODdsekNvQTlNVTFGOF9Yb0RLeGkyTWNrUFotc2E0S3FZazBMZ0pqWXp2MkNGSGZiTWJDY0E5VDJaUE9hVWEtY2JzN3V4Zms5ZDFpTE1vdHRVQmxM0gHiAUFVX3lxTE5HenplQm0zTlk2b1Q3MjFPOGJRREdSa1ZYVnZoSVZjdF9NcWVJTWVjajRvX1lBc3NQbTBGYi0wdjBhMUJMS01sWl8wS1E4dUU2OGwwM1ZhZ3UxbUh2dDBqMml5WkI4eGNtRjRzS0JyVE92Z2dXWkJ3YmdMZmNaRDlzQnQ0OWc0NHdQYU5pTVJlQ1hFNHZXNkJ4d0RGdW93WmJOZEdUVlZsYjlrZmItZFpSU1ZTdDgxYjZjaXJwRUlEOFJwNHg1Rm1meDFCaU51LWJhNWZPY1VndVhKM1BVM2dpOHc?oc=5",
-   "date": "Sat, 05 Dec 2026 02:22:24 GMT",
-   "vu_le": "2026-12-06T02:20:34.818922+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Aux États-Unis, la Fed face à l'inflation et l'\"exubérance\" de l'IA - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3UkprWTV3R2psLXlFUEhHRFNxQTdHT3Fta1BJNDlQajMwamlBOW9QTG9ha2FwT2M2UHFKOE9Rbl9WeDNfckNONnhUMXJsN3BvSlp5ZmxMWlBNT2padEhMa0ZSaw?oc=5",
-   "date": "Sat, 05 Dec 2026 23:01:07 GMT",
-   "vu_le": "2026-12-06T02:20:34.818922+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia core partner VSTECS linked to Chinese military and blacklisted entities - TechGig",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQkxTbHRuS05tR0RJcWVraE8wbFh5UGdnWXRSeENrMTZNOEllWEhrdngyeTE2Qkp4TWpEbGQwWVY5ZGlleWFXT0ZpLWdVc2ZEcllJakJTdDBVbVZQLUphQndKT2VKZnZpWE12TFNLSWpOLXJyaHRNYzFUQXJLREVKMHdsVnMwZk5pam5FeDZpWEdzUTI1T0VCX214OTZuVUx5U0dab1VucFktdmFNeVRQTDFsSmdXRXJ6ZkFxaURyQTFhcHhE0gHEAUFVX3lxTFBCTFNsdG5LTm1HRElxZWtoTzBsWHlQZ2dZdFJ4Q2sxNk04SWVYSGt2eDJ5MTZCSnhNakRsZDBZVjlkaWV5YVdPRmktZ1VzZkRyWUlqQlN0MFVtVlAtSmFCd0pPZUpmdmlYTXZMU0tJak4tcnJodE1jMVRBcktERUowd2xWczBmTmlqbkV4NmlYR3NRMjVPRUJfbXg5Nm5VTHlTR1pvVW5wWS12YU15VFBMMWxKZ1dFcnpmQXFpRHJBMWFweEQ?oc=5",
-   "date": "Sun, 06 Dec 2026 01:20:29 GMT",
-   "vu_le": "2026-12-06T02:20:34.818922+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "AI investment boom faces reality check as tech shares slide - thenational.co.za",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEFnTk04bVpCSkVjTXFSYl9XNFBPWDF5NHJaaElxei1JcEplcWZpY2JWUkRRdTRtcnB5UzJTZ3RIMXRJcDk5UmhxY1A0eGllbmNfcUxZZGZiTm1lVmRSWmRENmZVc3dxVmpYQVV3RXlIYmtyMUVyb2FOU0xLcXhoZ2F3bldWcGRvT25XVm9WZGllTVB4SC1HbWsxMFBGWTBycnZhVQ?oc=5",
-   "date": "Sun, 06 Dec 2026 02:07:58 GMT",
-   "vu_le": "2026-12-06T02:20:34.818922+00:00"
   }
  ],
  "erreurs": []

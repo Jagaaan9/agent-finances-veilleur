@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42994.75 EUR, jour 7.75 %, mois -36.51 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43051.23 EUR, jour 7.89 %, mois -36.42 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,14 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Solutions 30 : six ans après l'affaire, l'impossible tempo long de la régulation financière - Les Echos
+- [Marchés mondiaux] Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail
+- [Banques centrales et taux] Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l'épreuve la fragile reprise des actions américaines - TradingView
+- [Chine et Asie] Nvidia Discloses That Revenue-Sharing Demand for China Chips Once Reached 50% - BigGo Finance
+- [Intelligence artificielle] Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail
+- [Intelligence artificielle] Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail
+- [Défense, énergie, matières premières] 2 Space Stocks That Could Make You Richer in 2027 - The Globe and Mail
+- [Crypto] XRP price at Dec 6, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] Elle s’apprête à refroidir l’économie américaine contre l'avis de Donald Trump: face à une inflation proche de 4%, la Fed devrait relever une nouvelle fois ses taux - BFM
 - [Chine et Asie] China’s Top Fund Managers Pivot Beyond AI After Painful Reversal - Bloomberg.com
 - [Chine et Asie] Hang Seng Falls 1.86% For The Week, AI Concerns Weigh On Hong Kong Stocks - BusinessToday Malaysia
@@ -447,12 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] WATCH: Bitcoin falls to multi-year lows as crypto markets tumble - KVNU News Talk
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA
 - [Banques centrales et taux] Les hausses des taux de la Fed alors que l’économie se délite constituent une menace, avertit Otavio (Tavi) Costa - Traders Union
-- [Résultats d'entreprises] Multi Price Push Might Change The Case For Investing In Dollar Tree (DLTR) - Yahoo Finance Singapore
-- [Anthropic (FR)] IPO d’Anthropic à 81,3 Md $ : l’action ANT est-elle surévaluée à 83 $ ? - WEEX
-- [Intelligence artificielle] Nvidia's stakes in OpenAI, Anthropic, SpaceX and Intel turn its chips into an AI investment portfolio - Crypto Briefing
-- [Intelligence artificielle] A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week - Yahoo! Finance Canada
-- [Intelligence artificielle] Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail
-- [Résultats d'entreprises] Datadog (DDOG) Fell 19% After Q2 Beat and Guidance Raise - The AI Customer Cut Spooked the Market - TradingKey
-- [Anthropic (FR)] 2 actions de puces d'intelligence artificielle (IA) qui pourraient vous assurer un avenir financier - WEEX
-- [Anthropic (FR)] L’investisseur futé: n’essayez pas trop d’imiter Warren Buffett - TVA Nouvelles
-- [Chine et Asie] Investing in 2027:
+- [Résultats d'entreprises] Multi Price Push Might Change The Case For Investing In Doll
