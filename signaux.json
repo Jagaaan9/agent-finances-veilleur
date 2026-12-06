@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T12:20:36.034322+00:00",
+ "mis_a_jour": "2026-12-06T12:30:35.196316+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42060.7,
+   "prix": 42432.64,
    "devise": "EUR",
-   "jour_pct": 5.41,
-   "mois_pct": -37.89,
-   "volume": 184.48101506,
-   "volume_relatif": 0.33,
+   "jour_pct": 6.34,
+   "mois_pct": -37.34,
+   "volume": 193.80394,
+   "volume_relatif": 0.34,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Daimler Truck dans le rouge, malgré une amélioration des résultats - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNSWI3R2xBOVZTTE91MzItWU1vYjBEZnJQR1IxeW5pSEN6UDFJOFZJMnhTU0ZGb3NKMXozTm56SEtJcTdnRl9FdmtNRVg1U2dqZmtINXY1dC1ERzlEY0xGaXpzbVJyRGhsa0ZjSEduWGVkQ2o5bHdERWVNSlIwOUxlRzE0S0w1OFZ5bWJiRGdGZWZWYk15Mks2clhjWnIwS0J1U1prd3UwelZtRFo1Vlg2S2lDXzVIX0cyVkdrYWh5aFd1RWFTeldIbHNscDVUMFRzY1VJVEJmQ21SWXVOVm1jRHNmZWx2bzA4eThmanZsZlFwSzN0X01raHBfZkczbXJsOEtRWGtSTGFTN0pHanJYb2gzVnFRNTJWblRCZ3p6dWNjbUszdVBkYnk0Q3lQRHZOQWtqeEtPZktjNFJId3BhWWZydlEtdw?oc=5",
+   "date": "Sun, 06 Dec 2026 04:34:00 GMT",
+   "vu_le": "2026-12-06T12:30:35.196316+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Bad News for Nvidia: White House AI Czar Says China Won’t Let “600,000 H200s” In - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVC1WVU5CV2FudGFyU2tRdWUycU1FZHNJVVdiQnJFOGRaWHA2c2x5d3NTZmJib0E5U1ZGU0huVS1Od0lDQTdaOVpXZXc2c29LOF93UUhYbFBJaE1KZVZUUjJpeTgwMUhhUFZ2SURUUVM2R05DY2Q5ZzR2VEpYcWZFdVMzd3B0NENoNUc4U19pMkp6T2tHaUJFakR0ckpCYVQ2Nk5IV0txTDVRbUkwZGZEdi1QTmt3Q1gyWlVhTy0wT21IcmtGZUl2MV9wZ2Z1WkJfZDlfWmlRelRMdw?oc=5",
+   "date": "Sun, 06 Dec 2026 12:04:43 GMT",
+   "vu_le": "2026-12-06T12:30:35.196316+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Follow the Smart Money: Billionaire Investor George Soros Was Recently Buying These 4 AI Stocks - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeWxBQVNwM2ZYWU5oWnRIcGZ3eWNaVFVVclJtTjhsRWZ4WC1XMmRINzVFTEs3dGMxYTBLcjYyQmpCLWxGUHlGa0pueWp6dzU1ZjdBR0JkVS1mdjhKWTZGTUlFQmNrazRWamVaVG9YRjZDN204UUVIVDJYVld2WjZmZ2dyUFEyWk9LYWlFdjNkc1ZTYV9jSjRWQU51c1k2UWNWbnFRMExrMWx2YjI4TUI5MTRZUGV3cFdLRGU2aDVaOHR1SDJmeWhtcTZaNHAxVWhoZl9r?oc=5",
+   "date": "Sun, 06 Dec 2026 12:20:02 GMT",
+   "vu_le": "2026-12-06T12:30:35.196316+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Datavault AI (DVLT) Stock Still Looks Cheap Against Its Sales Base - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbnFtRXoxcGprNVBtNXphZ0V4NGd4OFlidjhLQTBsZ2FoSlU0d1dlNFJXSW94dUgxTUh3dlRmQVVpcjhuMzZHRThxWld5RzNPb0lFUlZPS19JRXJsNkt3aGJObWJfVXpxZ3BuelBzLXRZYWVzUHB2RzVJZmN3a2NobzNxX1UtTGRSVVpoczRFS1V4QXh5NWNJemJHaklUU0M4OU55QWZvT1hiRU4zM2NWTmVDeHNRSkc3QVUtSU9GdjVNREM3cElWeEFsOWdoQdIB0wFBVV95cUxORWZyc3FiMGVMeGNTY0dhdzFxZUVwVlNXMC15SW5uVEUzTEdYVmRrX1VkMVlSek5kYzB0WEpyc2VESmdNRFFJVVVFajhhaUl5N1NtVkxIU2ZDR0xJdFAzdnh0TXFyLWRUZVlnMEdsRGw5Qkc5UWVuQ2ZTM3BrUnp0dlJqT25HTkM5NUxEVVN5emt6VkVudUJhSWYzaVZTaFJsRkFPaV9UWmd4N0dNbkZxc1o1ZFpvU3NKWmFSeS1XS3BaSE9iYjlDdlFhWU5FaWRvczNB?oc=5",
+   "date": "Sat, 05 Dec 2026 19:09:42 GMT",
+   "vu_le": "2026-12-06T12:30:35.196316+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Anthropic’s market cap rivals Meta two weeks after its IPO - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wc3VyQnVEanZUY0ZScDZQZ3Nnc3luRGt3WFJUY3h6YUctRjZXdGpDRzFpdDhNd05HOFFBNzB6bmFDVjJta2VSTXZ4MkRhR3NqZUExTTNuSi1RTjVnVHh5c3JrMHlYQjFGcVotVXZJY1B2NU9OeElqMWR3?oc=5",
+   "date": "Sun, 06 Dec 2026 11:36:28 GMT",
+   "vu_le": "2026-12-06T12:30:35.196316+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing. - The Motley Fool",
@@ -6432,41 +6467,6 @@
    "titre": "Bitcoin tumbles below $42,000 for first time in nearly three years - Business Standard",
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRWpWdEJneDdSdm1OYXVURWM4cVBLM01EVlFveUg5VGlUQTB0X0pwTzlheTE4a0V1RWRTNEdKMlNmQUZCTUg3SUpKWnl6STNSTHNZbnV1NGdid1Rrd3l1eUZoUm5IS3hLN0RfQmNZOU5uU2RHYjNmM3hfYjE2cFExNDFMY1RsRW5iLXQ4QUN3aHBla2lsSzBRcjNuN3BfX3RyamVQdUs3ampYRTI0blNmTDFkRHJnakdpT1ZrY2RZakQ3NjdoM3hWY0RmVm12cUROb0NiSHlVN0xPMkVENFpr0gHfAUFVX3lxTFBFalZ0Qmd4N1J2bU5hdVRFYzhxUEszTURWUW95SDlUaVRBMHRfSnBPOWF5MThrRXVFZFM0R0oyU2ZBRkJNSDdJSkpaeXpJM1JMc1ludXU0Z2J3VGt3eXV5RmhSbkhLeEs3RF9CY1k5Tm5TZEdiM2YzeF9iMTZwUTE0MUxjVGxFbmItdDhBQ3docGVraWxLMFFyM243cF9fdHJqZVB1SzdqalhFMjRuU2ZMMWREcmdqR2lPVmtjZFlqRDc2N2gzeFZjRGZWbXZxRE5vQ2JIeVU3TE8yRUQ0Wms?oc=5",
    "date": "Sat, 05 Dec 2026 05:40:46 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWY5am9ZcXo0aUhmcjVpY0haa0E3eVNHN3MtT0RFX2VjYVBaWUdZZjJvZjhwWF9Pa3hHYUxnREY4QjhZcnhDeExldlVCZzhMMnhhQXFLd01rMFI5REtFbTJBSmpqZ0VROXpVM3hCSy14NVcxd3NrLUlxRWtUZ2pHNlMtQXhUTDBXLU5IcUJabW56Y0ZNdDl3bVNDRQ?oc=5",
-   "date": "Sat, 05 Dec 2026 00:08:03 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "MRVL Stock Quote Price and Forecast - CNN",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40VFZrblZ3RzNzZVM3Y01XNVNTV3hNTGpjbGRhZ1dHUGRSNDMwOVh4VC12Z0FKeDdlOTVxcnlPX25Pb1hYZ3c2RXlJWTVKUzh6?oc=5",
-   "date": "Sat, 05 Dec 2026 08:21:49 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "After Jensen Huang’s Testimony, Can Washington Stop AI Chip Smuggling? - Council on Foreign Relations",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM1p1d3FFRm5uUS1tOE45MU11TmU5VjliTUV3a1hEZlNlM3VsN3Jpb0NIWGgxd0c2YXVURjEwS0h0bFhrcmJBOG9Dc0syNWM2em53Y3F1a0tfTlZvVzQzbkpkSktRLWVrRVIxeVR0SGFKRjRLM0pqZ1Z4OEFrclVTdi1OV2NycEdBSXZuYVFHSlh4UEVDVGI3bUJBdEE?oc=5",
-   "date": "Sat, 05 Dec 2026 22:12:57 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI stocks fall, wiping out Wall Street gains - The Arkansas Democrat-Gazette",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkU4ZUtQdEVOUnNSN3Zhc2Q0RUpuUVpkRGtiOUYwNnB2bUR4Q1VMdEdrVFBBY3NrMGV5Y2NPYmQwZWUwNElldGd2TXFpQXk3dDRsc3BVUlJKd1FKaHR6YjdTNVlrckFrdnU1bFVzS0FWMW9PMGhaWndzYVcxTFo1Zkx6QXBadGhoeUM2UlBRZTdEY0ZLTVdv?oc=5",
-   "date": "Sat, 05 Dec 2026 07:47:00 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Eggs in one basket: PSP's AAA Egg deal faces a 90-business-day review - PPC Land",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWZWTktELVQ1SktwNUJ4aWFZTGFqOS1samUzYWx1WWdNZFlET3I1bmVNWDdMN2ZpNTYzYVFyNnRMQ3U5ZDJQN1BtdVhtcUVuRHY1TDk2dWtLSTFvVWh1TnU4aHJLTzNDb3BheHRmTFZGejhfbklPQzAtd3RnWERKMUg0alprVjRFZnpYcGx3?oc=5",
-   "date": "Sat, 05 Dec 2026 22:09:47 GMT",
    "vu_le": "2026-12-05T22:20:35.154186+00:00"
   }
  ],
