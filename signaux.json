@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T23:30:35.798958+00:00",
+ "mis_a_jour": "2026-12-06T23:40:36.194413+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3804.47,
+   "prix": 3806.66,
    "devise": "USD",
-   "jour_pct": 0.25,
-   "mois_pct": -6.94,
+   "jour_pct": 0.31,
+   "mois_pct": -6.88,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,12 +160,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08207,
+   "prix": 1.08229,
    "devise": "USD",
-   "jour_pct": -0.06,
-   "mois_pct": -3.54,
-   "volume": 2621,
-   "volume_relatif": 0.01,
+   "jour_pct": -0.04,
+   "mois_pct": -3.52,
+   "volume": 3192,
+   "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42880.1,
+   "prix": 42735.74,
    "devise": "EUR",
-   "jour_pct": 7.46,
-   "mois_pct": -36.68,
-   "volume": 604.46729346,
+   "jour_pct": 7.1,
+   "mois_pct": -36.89,
+   "volume": 606.57718911,
    "volume_relatif": 1.07,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Wall Street entre dans l'ère des transactions de nuit. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HVWhhYU42Q0dPZy1tTC03MjJMRkdvUEtKYVFvM1VnN2pReEF2MkdXRHoxUk1jdVNtZ2xvaWg5ai13b0NNXzdaQ2hLWXd6QlVHelRCeWg4NHRQVC1sMVAwRWxzRVRxeW9DemhHeXBNYnpWcU9vUGFhNlFZeThCQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 23:32:32 GMT",
+   "vu_le": "2026-12-06T23:40:36.194413+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le gouvernement américain veut contrôler les avancées de l'IA en cryptographie - QUB radio",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUFJuM1l0SFE1bGFkbkVmRGdwSTIxMEl2Zkt2U2tNVFAxQjhaVzhlcVdZSG80YXFEX3Z3Q3JhVDZhdWZYLUI5RWZWSW02NFA4WFBNMl9HdzM0SmxiQ2YyMjR3dEdmYkNqVzYwY1JEd09TU0wwems0X1gzQmttbEVpQWRMSTVnTktVYllVNTBrbHlyV2VSMlppSndYUHpwNHdUOVlsUlRnc0F4ZDZqQ0c3WnN3R0pIZw?oc=5",
+   "date": "Sun, 06 Dec 2026 23:22:36 GMT",
+   "vu_le": "2026-12-06T23:40:36.194413+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+   "date": "Sun, 06 Dec 2026 22:12:43 GMT",
+   "vu_le": "2026-12-06T23:40:36.194413+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les cours de l'or rebondissent fortement, le marché attend les signaux de la Fed. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZFlubWpEY0dUTmxQb3pabDFjaEtZb2ZaZ0l4UWJabVZ4aThOOGU3SVlJUE0zVlVYUFJLaUJCYkdwb09JYWJyRDZqME5iTDNqTGtzQjYtNkdHUkh1bE5jWmJKS0dFbGwzVmNzR1FHQzRheHJzVUdhMmhfVGZpOGhlMTFfWmFfUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 23:32:32 GMT",
+   "vu_le": "2026-12-06T23:40:36.194413+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "COMMENTARY: Asian equities are priced for disaster - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbk9QSzRuUS10c0dhUVVaS00xWWxjWWdMd0VDX2t0ZTVIVzZmU1pzZ3JVR2VaQlNQU0VSQ0FtUGdQbTZDeG5ZVUg2UHdZMmRQWEJMa3FpUkhkQ0dOSWJBTUVPb01zRGcwSzcxX2lyem9vVHM2eGt3NkNhMldNNTI4dHhfNXFTV2c0ZmtsM21kNHNLZ3BmbWI1cm9rdlZOWDBOZTBKd2lOaUNoTEFTZ19uWk9ya2tiT2lTX2hyTk94dzlRdw?oc=5",
+   "date": "Sun, 06 Dec 2026 23:03:54 GMT",
+   "vu_le": "2026-12-06T23:40:36.194413+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing By Reuters - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbENxTWxNN0NOcmZPVFlucUM1Z1Q2TTI3X1pDVVYyOEtaQ0E3Q2JCRGhnN190bmdXNUU1Yko4YlA2bWNBa1Y2dnc0YkxQTWlhYV9LUE5PNzA1ajVsWVFRWHdLUk9Odlc4TGdXNmtILV9DbTNpbDVDanVkZzA3SWVfSjVEZXdocFdMUUd2eDlIRDJQV1dzMEd4aGJxWGc3VHg4WnktWnJqaDVXSVBEaF9WbFJzNERoUzdNcGtJVVQwODVJY3o0WnVpMVBkTldWdENQWEE?oc=5",
+   "date": "Sun, 06 Dec 2026 23:03:44 GMT",
+   "vu_le": "2026-12-06T23:40:36.194413+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Citi: Fund managers cut China and U.S. equity overweights as emerging markets hold up - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdXVEdndoWV9VNEYydnBFSDI1OVlOTC1XVl9zWm9HUU00NFRublFzb3ByUXNyVXJnZE83UWQ3WFJ5N25QNEVSZEFIVGh0NlRVY2ZnYWRMZVpmVWFxLVRjeGJrXzRWcHhZaUhBeUd6ZzJLSFJzQ2xRbXpYRmFxZkE3OV9HWldielFFam1ONV96TFR6TjQ5aVhqZERYRzVWQmV1c0JRbElJM201eWs?oc=5",
+   "date": "Sun, 06 Dec 2026 20:02:09 GMT",
+   "vu_le": "2026-12-06T23:40:36.194413+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObGxWS3FUajVxOGpILV9Ob1hlck9CNjZ1b05oU1dNTFpTTFVJTnRJanVha005dG1CeEx4M3FxTFhVMkdkN2x4bGNXRFh3Vlg1ZzZMY1Z2LTFqbzZESG9oTGpFNzdiTW4xOVNyWklRX2pzM2F1ZmxfbFNuWklWYVVHWV9mWlFCdjhrakwxWkplTmtESlBSSGdFM24ycGpRSmRtWjZyUlduWjEyMnZWTUdoMjQ5R2JyN2F1ZGc?oc=5",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUb1JuelBNWmFHQ3luQXJuNm9vMnNXNnJLdDJjWXdFcE0wWGFMWVNCUDR0Z2lJc0JNTnBwdmdPd1FGanYyRkZmNURVQnZYWm9OTlpvcHZySmFCelBjMzZsaA?oc=5",
    "date": "Sun, 06 Dec 2026 02:18:51 GMT",
    "vu_le": "2026-12-06T10:20:40.753541+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Rocket Lab (RKLB) Stock Looks Below Fair Value on Cash Flow - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS1p5ZFBHS3RGZmhBV2pIV3lvTXcxc1JqRmlBWk9SQnNmSzZ5WXdEc1lPR3BaenlORWxzaS1Fc2ZpelBCY2UySjctaHN0VmFvVTF6dVNoX1NROU5EY0Flc3AxR2ZmNmtyanFyM00tbWlDZ0syd0xCMUhuM0FOVFRtcXN2RFY4OHV4WXc4b1lJaGw5VG51akY0T3hHSjJneGtUN3RPUnQwWnBiTkRJUDN3b2tVQXdmUmEtYllNY1hQWllwLUdwOWxHQnI4Y9IB0AFBVV95cUxPLVpuaWpYUDFHcFNyZGNGUTgtZFlvSzBLbm1lVXpaNUtNRGlFc01KdjlNNml3ZWstLXRURG5FdzY4UjNCLVBBRVQ4TGtrRzVzbGg5WVBQRlZ5TFZFa0xvN2dvaFcyX2hBbnV5WWgteV8xRjBxNFdWLS16M3o1cE1UWDJrMmhpc20yNUN0M2VHWVdJMEViSE5peEhvUFRKaXRKbG43S2tQNHVkUUxFb3BNN1ZXRmh3aTNkZGhUNGozUFk3SjFsdXVfaDdTdmY4eDN1?oc=5",
-   "date": "Sun, 06 Dec 2026 01:09:44 GMT",
-   "vu_le": "2026-12-06T10:20:40.753541+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Banks told to bankroll Seoul’s desperate stock market rescue - Intellinews",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQnU4aFFaSGRJbkpDS0lya1lXYmNMb1JYZ1MzdXM1ZXB1NXc2LUhDYlFEQnpoVEdhZ29KdmRtV2ZXTE9PZGg3ZFNBcmdyUm80SVNRQ1N3VENUbkdLRGZuMEplODJfX2xqUUM3NnFjcEtOa2R1UnRGazdTTDg4WHFIN2RnUHl2LVlCdGdITHpTSDNGUEVCWlRsdkdjRQ?oc=5",
-   "date": "Sun, 06 Dec 2026 09:24:31 GMT",
-   "vu_le": "2026-12-06T10:20:40.753541+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Will Bitcoin Recover? Antonopoulos Rejects Zero Scenario - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFplS1ZnV3JhWThtTTVVZERmSzFiVTFWcEw2b1pFVEtXM2J3N0hSM1pKS293NlhZcGp3REdNWTZvREhLcndiQnpGWFlDTjc1TmJXSU1mdkdfVGNFRWxVUnEzUFJOdWhTdTVjQXQ1QnJsdFZackVycEhHMUFkdFQ0SzhfdnVHMUp3SmVnTTV3dlRaWmFtVHRMcUFEZUJRakdqNUxfdmhjdWdHOU9telZvcUcyQXJpSEM3WjVjVkRUSmktSGZSV3lmYw?oc=5",
-   "date": "Sun, 06 Dec 2026 10:00:16 GMT",
-   "vu_le": "2026-12-06T10:20:40.753541+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Jasmine Sun challenges Anthropic’s save-the-world-by-winning logic - Digg",
-   "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBob0kwNUQ1VHpoWVU5Q29KMG95UmQzUnVyNFFvbU9nb280aC1TQjJGSTA1RldoLTdjRXJvMUZZZTVRQQ?oc=5",
-   "date": "Sat, 05 Dec 2026 23:35:27 GMT",
-   "vu_le": "2026-12-06T10:10:36.425530+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Économie et marché de l'IA - ActuIA",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUjJXNWpZMGsxZXFhS1JzYzk2dnR3T2hsUzFBUVphb1FRbVhyLVBQUTAxZUc3eWkyZFZjVFJ2RFJtcDN2c3l4dlNEX21DLVZLRTNOcEVVMHNIbXZHRGdVZkdPbw?oc=5",
-   "date": "Sun, 06 Dec 2026 09:57:48 GMT",
-   "vu_le": "2026-12-06T10:10:36.425530+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5",
-   "date": "Sun, 06 Dec 2026 09:48:22 GMT",
-   "vu_le": "2026-12-06T10:10:36.425530+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les investisseurs prévoient que la Fed augmente de 25 points les taux d’intérêt lors de sa dernière réunion de l’année - Demócrata",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUVU2TzRFT1VILXhqUF91RDhmUlhoMGt5bUhMa2lWRVJGVzdIZEpsR2JCS0l0TFBhbEg1NlJxRUNHWER4ajFRdU4xWnVQY3pYTU1wTFQyRnJVcFNkWF9aSmEyY2h0S0JJWFExOFJ2Q1RqOXpFMXpiMDlLV0R1ZXhMYUp0QzlnTnE1NGtaVnc2Y05qR0lFQWcwUm8wY2NHWjFwOG9TMWgwcDVNczVSSXRrbUp3VGM3Zno5Z2xvZkpfaF8yQ2U0ZUJxMUhiUGgwb2J6Y2ZldWQyRlN1N1ZBdnF6ZWRNVVRoMjB6Y3c5N9IB8gFBVV95cUxPWXl1dG5obV8zSmg5U19oa2VUYmFZYi1YZlV3Nnl6RVpXTExtMTRkSEtVbnJ0djJZWnZDWkxnRVNjOUJWa2tvY1EtWURUaFVBT0JveXJLMi1Nc2dPVHJ0MU80RHJrNEQ1SFlCeHR4OUJNR0ROcWVHUGFmQXM0Z2dWV0JkMHdaUm41QU9ObTVVblJxRlFMekx4b0RKRWJhb1hVaF9FVHg1RkdUZU5xU1hGcmswN3BQbC1Sclhlak9MY0l2bk5obE9qS3RSTGpiSW4zREFHTXhHMjR5dFY1eXczNnczU0RScC1DVGVKV241SnNuZw?oc=5",
-   "date": "Sun, 06 Dec 2026 10:04:39 GMT",
-   "vu_le": "2026-12-06T10:10:36.425530+00:00"
   }
  ],
  "erreurs": []

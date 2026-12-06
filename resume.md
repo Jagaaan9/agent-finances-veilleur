@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22272.53 HKD, jour -1.17 %, mois -5.03 %
 - SSE Composite Index (SSE:000001) : 3618.689 , jour -1.24 %, mois 0.37 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
-- Gold (TVC:GOLD) : 3804.47 USD, jour 0.25 %, mois -6.94 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08207 USD, jour -0.06 %, mois -3.54 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42880.1 EUR, jour 7.46 %, mois -36.68 %
+- Gold (TVC:GOLD) : 3806.66 USD, jour 0.31 %, mois -6.88 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08229 USD, jour -0.04 %, mois -3.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42735.74 EUR, jour 7.1 %, mois -36.89 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Wall Street entre dans l'ère des transactions de nuit. - Vietnam.vn
+- [Anthropic (FR)] Le gouvernement américain veut contrôler les avancées de l'IA en cryptographie - QUB radio
+- [Marchés mondiaux] Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg
+- [Banques centrales et taux] Les cours de l'or rebondissent fortement, le marché attend les signaux de la Fed. - Vietnam.vn
+- [Chine et Asie] COMMENTARY: Asian equities are priced for disaster - Reuters
+- [Intelligence artificielle] New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing By Reuters - Investing.com
+- [Pays émergents] Citi: Fund managers cut China and U.S. equity overweights as emerging markets hold up - PrimeXBT
 - [Marchés mondiaux] Crypto Market Today, Dec. 6: Crypto Rally as OpenAI and Anthropic Calm Crypto Security Fears - Nasdaq
 - [Banques centrales et taux] Cours de l'argent autour de 45 $ avant la Fed - FinanceFeeds
 - [Chine et Asie] What does 23-hour trading on Wall Street mean for Asian investors? - Vietnam.vn
@@ -452,10 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Ralentissement de l’inflation en zone euro et robustesse des données américaines : le dollar s’annonce en hausse avant la décision de la Fed - VT Markets
 - [Banques centrales et taux] Action MU 727,08 $ : Fed et Broadcom mercredi - FinanceFeeds
 - [Intelligence artificielle] Macquarie Stock And Other Lenders Backing AI Data Centers As Chip Curbs Bite - Yahoo Finance
-- [Crypto] Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In? - Yahoo Finance
-- [Crypto] Nasdaq, NYSE Arca Begin 23/5 Trading as Crypto Pressure Builds - Bitbo
-- [Intelligence artificielle] Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail
-- [Anthropic (FR)] Wall Street change d’horaires pour s’adapter aux marchés - Le Figaro
-- [Marchés mondiaux] Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says - MoneyWise.com
-- [Marchés mondiaux] CRWD Stock Alert: The Cybersecurity Rally Isn’t Over. It’s Just Getting Started. - Barchart.com
-- [Marchés mondiaux] Tokenized Nvidia Shares Surge 4% Before US Stock Markets Reope
+- [C
