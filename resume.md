@@ -12,8 +12,8 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3618.689 , jour -1.24 %, mois 0.37 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08149 USD, jour -0.11 %, mois -3.6 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42789.61 EUR, jour 7.24 %, mois -36.81 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08144 USD, jour -0.12 %, mois -3.6 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42759.24 EUR, jour 7.16 %, mois -36.86 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,14 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La BCE devra probablement relever ses taux lors de sa prochaine réunion, estime Moulin - Zonebourse Suisse
+- [Banques centrales et taux] La BCE devra probablement relever ses taux lors de sa prochaine réunion, estime Moulin - Zonebourse
+- [Chine et Asie] Opinion | What will a future China look like? - South China Morning Post
+- [Chine et Asie] Swipe right on androids? China proposes rulebook on robot romance - KCCI
+- [Petites valeurs en croissance] Pinterest (PINS) Following Elliott’s $1b Backing, Is The AI Growth Story Already Priced In? - Simply Wall St
+- [Petites valeurs en croissance] OppFi (OPFI) Stock Could Be 33% Undervalued As Strong Returns Persist - Simply Wall St
+- [Crypto] SOL price on Dec 6, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 6, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120. - AOL.com
 - [Anthropic] AI: Feeding the Geese Again, Anthropic Joins the Nasdaq-100 Early too. AI-RTZ #1292 - AI: Reset to Zero
 - [Chine et Asie] China AI Gap With US Likely to Widen on New Chip Curbs, BI Says - Bloomberg
@@ -453,11 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Macquarie Stock And Other Lenders Backing AI Data Centers As Chip Curbs Bite - Yahoo! Finance Canada
 - [Intelligence artificielle] Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail
 - [Petites valeurs en croissance] Enterprise Products Partners (EPD) Could Be 11% Below Fair Value As Growth Projects Come Into View - Yahoo Finance
-- [Petites valeurs en croissance] ATRenew (RERE) Stock May Be 39% Undervalued On Dividend Value - Simply Wall St
-- [Petites valeurs en croissance] Realty Income (O) Stock May Be 47% Undervalued Following Raised 2026 Target - Simply Wall St
-- [Petites valeurs en croissance] NIO (NIO) Faces A Valuation Split, Is The Stock Cheap Or Pricey? - Simply Wall St
-- [Petites valeurs en croissance] FuboTV (FUBO) Stock Could Be Worth More Than Its Sales Suggest - Simply Wall St
-- [Petites valeurs en croissance] CleanSpark (CLSK) Stock Dropped, So What Is Behind The Attention Now? - Simply Wall St
-- [Petites valeurs en croissance] Kodiak AI (KDK) Stock Could Be Trading At A Discount To Sales - Simply Wall St
-- [Petites valeurs en croissance] ON Semiconductor (ON) Gains AI And Auto Wins As Undervalued View Stays In Focus - Simply Wall St
-- [Défense, énergie, matières premières] 3 British Low R

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T22:10:40.658254+00:00",
+ "mis_a_jour": "2026-12-06T22:20:36.688041+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08149,
+   "prix": 1.08144,
    "devise": "USD",
-   "jour_pct": -0.11,
+   "jour_pct": -0.12,
    "mois_pct": -3.6,
-   "volume": 87,
+   "volume": 362,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42789.61,
+   "prix": 42759.24,
    "devise": "EUR",
-   "jour_pct": 7.24,
-   "mois_pct": -36.81,
-   "volume": 578.60904155,
-   "volume_relatif": 1.02,
+   "jour_pct": 7.16,
+   "mois_pct": -36.86,
+   "volume": 582.62365786,
+   "volume_relatif": 1.03,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,62 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE devra probablement relever ses taux lors de sa prochaine réunion, estime Moulin - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPREZGSUJwUTZjUGtPRThaN281VWJDMWRLZ05lWWdGQlFzdlRaOUpZYVVFdUE3M19MeVFhZW80dHZXbkN3OUVhMTFJTU95Q3hvR3dkOVZ4c3R4T1ctQXVSOGo1SWFDWjh3QXJ5ZktkZGx1LTVHRkFPdzlmVVFKemhwQ1VCalhxRWpPSzdLSFVCMVR6Y2VhVzFvT1haWVNzUXRLQWNnQ3NZWEkzcWZhbFY4WDBUY0syRmFWUERlRlp6R3FIUWZUWEk3M1A4X01tczJxSWE1NklIOW40cm9UMGc?oc=5",
+   "date": "Sun, 06 Dec 2026 21:57:11 GMT",
+   "vu_le": "2026-12-06T22:20:36.688041+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE devra probablement relever ses taux lors de sa prochaine réunion, estime Moulin - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOenAySGRxTzh6R2daczRjQVRGamd4OE13VS1lTXB0OW9wX1ZvVll0TzEwSUk2M0FaYzU1YkVjS0VmTmpSdEVrdHlGUjdJRk43ejRLcG1RZ1VYdHJ5Q183RkJhSlZDRFpEc2JRNGpQWWVkWTJkVEVWOTU3N1FHUXJsQVozaXpsaGJSTFVIbGpDMzVUREFIUW5FUXlTZGx3SDR4SW5tOGFFUGtEMzFORWk1TXNOZkxCUFhSZGVQa3pkQVByTGZyR2lxMEZaZFFKRzRqQlNJRThoRkoxcGdyeDVN?oc=5",
+   "date": "Sun, 06 Dec 2026 21:57:11 GMT",
+   "vu_le": "2026-12-06T22:20:36.688041+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Opinion | What will a future China look like? - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ0d0SnZVc0Vya2UzN2MwdEFFV19pNFVpcWctVDZPNDVBbW1hblFPUEZZV3VpOWhHNjB6TURQVXpwNlZtbmNfTkdIMWFBYVpGU185NVgzQUpScXppUFEtcGJQRmo2dzdsel9rMEN5OTZoREFiLTI4WnEzX3luelFhZ1loaTJfcF9XQmdoV0RRSdIBjwFBVV95cUxNbUxkUlRDRXdRaDNJZzFBTkNvb3dhUjU1ZkktRTRrb3l0c0taN1pLRjlqQ05JV1FFYjUzSmVpeHJvd1ZfbjRkSVNaY00zNTVDSGwxV3NuRTB1aWtpQ3dzVFpKWXYzUWNuMm1zVkhQck5CbC01emVWSFI4bFczNXlzR2xuc0JWRzdRdDNYVE43aw?oc=5",
+   "date": "Sun, 06 Dec 2026 21:30:06 GMT",
+   "vu_le": "2026-12-06T22:20:36.688041+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Swipe right on androids? China proposes rulebook on robot romance - KCCI",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM1JnQzJlQWFWb3ZPcEJDMzEzTUQtMW42dDlCTjZQUk5UUVdMWTZKdTRLcGdWM0I0RXlPY2ZqS0hEUmo1ZjNBcnlTWjBHcFlmUDJqNmJ0U241XzVpeG9vdXIxM2RZNXZZNERQNDZOVW9XZEVfcW5DSm5IMHkwSWFpNHZNWnJJWGJsLTEwMTBaSEl6cjJpMzVOeXNEa1g3dUJzZ2wxZmVNUTFicmRCVURNX3Z3?oc=5",
+   "date": "Sun, 06 Dec 2026 00:24:00 GMT",
+   "vu_le": "2026-12-06T22:20:36.688041+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Pinterest (PINS) Following Elliott’s $1b Backing, Is The AI Growth Story Already Priced In? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbGFsZ0tOMUIybjVRdmZIZ19VQ2o1RFM0SlRnTDlDbE92UVdTWnhkdEExU2tiSlBCTXVpeFhpd3otVUs4aVRpV1dtbXR4QVNfeC1POFY5bnBFZ1lFbEpFekZLc1ZQNm02SHdhTmZtRTdrX1BpN2JVcjY2RlZacGgtYTExX1dZT2F4RmtJU1dTeFdmVTkxTGJLak45ZzdrR254Mm1lX0JOWC0wNElGbFJ3MG1yaVczc1liTHFxTUhGc0LSAcYBQVVfeXFMTVFqdV9UU0s5QnY0X053RVFDWERVeFRrcGpRTW5aN08wTGx0MTgwVTF3V0JseWEyWmRqa0xfMXFmS3k5WkoxZUxMMjhJQkZxZmRWVnFqTnloejhfWG11bTdXZG9kckNCbld3ellraGtUaUFuT0tjdlE3UG9ITkxBT1dnN2ctWHZGaVJYMXl2VlJOMVhPWW1EdW9RX2sybmFGQ1F1ZEpBSUJBa25hQVRVLUdpQkRVcXZVVEdUTUEwLWdZTmtxZlFB?oc=5",
+   "date": "Sun, 06 Dec 2026 22:11:33 GMT",
+   "vu_le": "2026-12-06T22:20:36.688041+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "OppFi (OPFI) Stock Could Be 33% Undervalued As Strong Returns Persist - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTWJZbFBJZGNBUjJhX2gtXy1lcEl1eTVadXlJMEpMYmN5WmtTdUIyU2V0RTlpTkpReG9FUzY4cGJnODdueVk3NjRrZE4zWFBjMXFYd21Fc1Qwb3JJMHp6ZFdCMndrOFR6SGFiOXRCZzVTeG9VMDhxc0FodkhFWWhWMGZDM1VKdWxVVnRfVGtQcV92WVRZSGhlZVNLXzVUZE03d0FMYnNoVXNQY3lHRUx0OVRHU1A0QmNtOG1weXJkaDFpanZ0YTBvOFgxWmtiMms5VUHSAdcBQVVfeXFMUFo0ekpIMldHWndNOUNsYWJkbTdjSWxDQ08yMGRhcTlhWHNpV2YtRWh5Ujl5Rmh2Sk85S2IwQVBKZEd5VHlaeUpQVmlUQm8zdmpKY2d2TjY3SGV1ODlJdzdlaVVDc1hSS0JqdEtxS1FHeXFqSDgycUJ4Um9GTjlOdkxMSTFCNU5sdGJjcnJjZkkzS3lZRWZGcmhoSDVRYTZUdUVTcUpZdk9qMkhHQVBHRmt1eDQ0OVFqaEdWQkVjYVhmdC1Wb0xnTlZRQTRBQkUxc3JhOGlQR28?oc=5",
+   "date": "Sun, 06 Dec 2026 22:10:24 GMT",
+   "vu_le": "2026-12-06T22:20:36.688041+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 6, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbTZNUkh4RHpQZXgxU1dEOEZnT18xY0dpczFWSHl1TU1vTTFTOTBqa3NKMlFHakJYQi1naXlYRk14OGF5SEd5MUIza09COGdCekl2dGVyVENlbUxnOGRIWlFGZDJCSkI3WEZJVGhUb1BoZTZncTJIN19OQmJ5SEhqQ3NjbmhiOGctZlpnOGRWYzNWX3pldG9Vclk5TTZFU2dGMjZzbW9kMGpLcERo?oc=5",
+   "date": "Sun, 06 Dec 2026 22:03:49 GMT",
+   "vu_le": "2026-12-06T22:20:36.688041+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 6, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX2tSY1BHSk5Ib2hzSFF1bGtVVEtKUHFDT01DckRfMDhOS3ZVOVpuU3lCODJsbzhHd2V0UmR0cEdoX08yV2U2T21vUlRJN1U3dGNveW5mLUZxdXoySDFfdHNsMk1aa1luU1RFeEhUcTI3U1lCYUJUT1FRa3dvbjJTUjdkRko2QTIyT3FwQVYwR1U1eWNGRWtPaTJ3cXJXMmNsYnhacHRGWmpPejdvaks4Smk3OA?oc=5",
+   "date": "Sun, 06 Dec 2026 22:03:50 GMT",
+   "vu_le": "2026-12-06T22:20:36.688041+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120. - AOL.com",
    "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOXc0bjJ5MkNBR19rVmVuNzlWYWxmUlRrS2VwMjdKYmdsb0UtaE1QQ2JtV0lKaFJxTXNudjJwMWxkTTRvT096NFVqYklobjZTNzE0UWU5Y1BaaGNGTkNCZk9tX29TMDU2TW1UbEsyX3lRN2R5WTBRU0x2Q2swV3RoRw?oc=5",
@@ -6412,78 +6468,7 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaHdLNnpidkxOWUp2UnpEamc2LWRaMnVOVGNiNllNZkhQS0NYbExVYmI1cGU2WE5EY3c4dnlXOENwRzFrUklBVlczSzJjZmhDTG9OdTl2MnNEb1RQNFpKZkd6X2VuR25OblZsVnNGX0dwaXZxRGdadzVnWFF2TlNDOHRDSnhQUTBxQXNEajk1Q203T0YtYkNSY29GcnUtMjVOSUMxNXJjY3JRR3FOalE?oc=5",
    "date": "Sun, 06 Dec 2026 08:30:15 GMT",
    "vu_le": "2026-12-06T08:40:35.939031+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Pourquoi l’Europe est bien plus puissante dans la tech qu’on ne le pense - Forbes Belgique",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYUhLVGt3QldCODJMZjRNQXFISjFaVGkzX2Rsb2dlQ1VpOXdsNVRNSy03Y2lJcllwUGg1NmdXNkZtd1A1bEI2XzF5eFVYRHNjZWtxdl9OYzk4dTBCU1k4U2RaRVBDb0gxMW1BTlJSbFliR3U1ek9LU2FjR0xVaXUzMmpSUkhFV2FDVU44OXBPMHpDRkhsZC13bVdjYTc?oc=5",
-   "date": "Sun, 06 Dec 2026 08:29:20 GMT",
-   "vu_le": "2026-12-06T08:30:40.168121+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "A-shares end the week higher then retreat; Fed meeting, Zhuhai Airshow and other events crowd next week's calendar - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Gb0NBamJqOFBxejBjRUs4OTdiLXJOTHJLM3dXMzBqaEhhOE5XS3ZpOVh4cFVOYnV5TXdQc19IektRV3AwaXA4Q196RGtlZmRxaGJkcWRhVG9WVG5YUEhPNkFrOGV6Vng5TDlhalFoNEVJY0dMeVE?oc=5",
-   "date": "Sun, 06 Dec 2026 03:05:00 GMT",
-   "vu_le": "2026-12-06T08:20:35.728479+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Semtech (SMTC) Could Be 45% Undervalued As Fresh Guidance Refocuses Valuation - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONXJlYjNwbWp5RTNTdDJ5OV9JYVI4MFdJY283TUJSVXNjVTFVUllIbFgwTFJhMmVYRy02RUJOc0p2S01pVlR0dzcySjVvUjA3TTBGZjRybGd0WUI1OXJISHNGSXJBcGd0azVyRkFsbnpqWjlOOFpvQXhsTDZfZWduUjV3LUhuMk5JTjZYU29ya2dSZjZTVXBTc1EwWWEySjJfVVNLVTh4RWRaYzBkeXk3Nk83cEpJX1NnSjFVMEVQTkdWUnZCVFZkQkVobG7SAdIBQVVfeXFMTmhza2hsaGVHY2lmREVaMWIxbllpcE9wbzJRclpSdTdQc0FhT1pRZ2QxeGNyQmlBNVN1c0NuX0t3amt6cDdQVXhuUTRRNUllNkYtdm9NZmpEdjQ4UkNtVmZDZG1ncXRWdko2QmlNS2hTQ2FEa2dWNmYtRGpDWkJoTnMzMHhHQTctZnFvRmJOa3YzNnN2T0R6blZ4OGE4R1FpdmRTaTAwMHpjd3RUd0ItX0NmSVdqajJ6R2dETHlzNjhhbHctQlkxd1FJV1JnaElSNkxR?oc=5",
-   "date": "Sun, 06 Dec 2026 08:09:37 GMT",
-   "vu_le": "2026-12-06T08:20:35.728479+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 British Quality Stocks To Own In December 2026 - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcHNtR1I2amp4V2tzSjRLTjJKT3JsSEYwd0RjV1pyeVJVcnNOMkpDV044T0gyUHJpR3FPd1c5VzFPOTRPc01DMktIQ1ZoRzIyVU9QaGVGc3JZUjJsMWFaU0o2QXpqZ1FSWG1qRWIzNUsyWHFEM1NMSGdTMGxkOVhQMjNnNA?oc=5",
-   "date": "Sun, 06 Dec 2026 06:08:30 GMT",
-   "vu_le": "2026-12-06T08:20:35.728479+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Sri Global: ‘We’re ready to rescue The Italian Sea Group, but we need a contract’ - Il Sole 24 ORE",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQnN0Y1dmVUQ5QUt4V2NESkhHMU5VVzlSRnRJODFXdjFSOGZ5MDhIZ0xpdWJxbUtUMldPajBKU1Q1czBPWVZRRi1lcmVlYWktelVRcGdGU1d5UjJWX2JBWEZFYUliQUc0MmpjbEE1ZFJrMG4xZHBjWm9JRTBOajYxSWdtNUV6bHhvNWh3UDRnTjlOYUE3Qkg4YXVfdUFiZXFKZ0JqTmNxXy1CLWdRdXRlcXV6OA?oc=5",
-   "date": "Sun, 06 Dec 2026 08:04:46 GMT",
-   "vu_le": "2026-12-06T08:10:35.771627+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 6, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYm9kTDFTYjhDNEpTUkY0X1pjcmhsX2FQUkFZak1hSnJwZGduS2JsYkVVa0N3azExX2xNbm5zbnlsWWdkeEppMGYwMnZKMDNRbHZiQjNQWHd1MGFuRF9qQVlORGI2WWV3NXJQWlBNOXV1aXNCSVdES2EtYU8xRWN3ZXo4TDI0eWRHejdXb0p1akF6d255bExMTFZQU0ZXVVk1aXlWNXpUMFNvMVFF?oc=5",
-   "date": "Sun, 06 Dec 2026 08:04:43 GMT",
-   "vu_le": "2026-12-06T08:10:35.771627+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Nasdaq Futures Lead Wall Street Rebound After Nvidia’s Blowout Forecast, Anthropic IPO Looms: SLS, NKE, MU In Focus - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUzFpREs4TXpqQkJCZnB6Y1dIUm5QTld3VDZlY2ZpUnB5N1ZFSV9VYUphSmZvSTlWNVhvVUFacmcwaXZ1cWZxR3h6QjZyME5JX0tBeXB5YzdObHYxdGlFWWlJNXZLSEVhbjVqbGV2QmZ1V0pWVmdJb1dxSUpoclNuZGFZcDlRdnN5bWl5VUt5Vy1oRnhYeVBaT3hQandsLUJYQzNlVVNBdlFjb3EteVU4eXRpM29aM1V3Q2l5MUZESWhuQWdGMDVLQjhvUkRtOGRadEhFajZrU05MVDhhYU5SZ01POUdsaExhOVlZWlBUWmRGaGxFMVNSV1FLeXZKWWRxZGdvRmZR?oc=5",
-   "date": "Sat, 05 Dec 2026 18:14:21 GMT",
-   "vu_le": "2026-12-06T08:00:35.360961+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nvidia Faces Renewed Scrutiny as Wall Street AI Rally Fades - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CR2NfNVo4a3AtM1dyLWpCZFJzNzk4dTlMNmFtbkFQWDFZTDcxYkxuYjlYSUd5R0V1dko2cTZUQ2hOcVlZVGFYblJZMkxLWUJfWFVYX24tdFFtZ3VPaWJj?oc=5",
-   "date": "Sun, 06 Dec 2026 07:36:55 GMT",
-   "vu_le": "2026-12-06T08:00:35.360961+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
