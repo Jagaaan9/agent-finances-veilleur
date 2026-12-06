@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T11:40:35.120696+00:00",
+ "mis_a_jour": "2026-12-06T11:50:35.494031+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41703.6,
+   "prix": 41899.16,
    "devise": "EUR",
-   "jour_pct": 4.52,
-   "mois_pct": -38.41,
-   "volume": 170.61846578,
-   "volume_relatif": 0.3,
+   "jour_pct": 5.01,
+   "mois_pct": -38.13,
+   "volume": 175.61724643,
+   "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "« Cela va être très douloureux pour les gens lambda » : face à l'inflation, la Fed devrait relever ses taux d'intérêt - La Tribune",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNNzBjbFh6YzJEbDR6bjZaLU1uWTM3U21HcnQwNXlVV19vNWswTTdfRkhFd3ZheVl3WWZuakNqTF9VVHM4a1ZBXy1lcFBYVFlzSzhjczhrM2VyODRUWTNHcGJJZ2RIZGpvVWo5WlBRdE1RVzRTaTcxOHZVTnVwUzl4MXFnbXczWERCNGpNb1dnMmxUODBtN2d2bi13bTZpeWttT01vRl83WEcwanVCLUxiTnRNREVkVFVjWTZFb1JwazhiZWJUYU5hRGYtczdXamlYV1ZoOTJudEJDbklueWtqYlBMb2pUYW03cFNyYkUzODdUdUpDTHk0UHAzZkdoTDN6QnhyZFRoT2xWRzg?oc=5",
+   "date": "Sun, 06 Dec 2026 11:40:47 GMT",
+   "vu_le": "2026-12-06T11:50:35.494031+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "«Les crédits à taux fixes pourraient disparaître», alerte Olivier Gavalda, le patron du Crédit Agricole - Capital.fr",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOTI0MFBtUzhOYXExZmNVR0tnd2k3UF9pbTQ0ZS1RRkREQldxeG1IbFRidzB0X0JSN0t4cW9EWUJwWWRUNjV6cm9Ib0YzenRsQzA3T1lHd3hRSjB5MXg3RjhvbGVKQnZwRDkyaWtMRkRra1F5a2dNaktZX24tbDAySHp4bDJPc0ZBbm82cDk0a0dzVnQzN29KZ2stOHk3blVrZDQyUEh0QzZQU18wb000dzh4VF81eUZZOF9sbW85Wjd6cXU5VmI1RkZQLW1WQVdWYUlyeWQ0dGk?oc=5",
+   "date": "Sun, 06 Dec 2026 11:41:47 GMT",
+   "vu_le": "2026-12-06T11:50:35.494031+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM1gyNzZUZ1lpRFBQTW9RMTI4OUVXV2I4YlBkV3B5d2x3TkJjRl9sN2Y1bGF2Q2N6NlNHdnpFLS1xSUhSWjkyd084Mm5jZl9ORFZWTnRKOEVMQkE4ZnVRVnFKMXI4U0FORjBkdk5TQ2Q2T0FCWkxReXJ6aVlNRl9QcFVHSm9VT2h6X21UbjV4YmJUeXloM1NPeHMtYUFnTktkMjdjLTVhQTNWSmkzZlZMbnowMFNPLUtsSkNzNW5HblZqQnRiMmo0WTdNVmpuOGNQZDBqb1VKWmFKOWo4NU1lVWZ4R1FmbUU?oc=5",
+   "date": "Sun, 06 Dec 2026 10:58:10 GMT",
+   "vu_le": "2026-12-06T11:50:35.494031+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Gov’t to offer over $30 bln in incentives for chip, battery and AI investments - Hürriyet Daily News",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNzhxTE5PQXNubUYwRnpVeXR6LWQ0SGxkNWR6M3ZoTmp6QWFfVVozMHFXY1lhaTNCSTNGSkNGRWRDR2o3ZVNVa3R2YUQtLU1scmozX0JKUUw0R0ZFUkJQMlN1ekc2MVcta09FV083VWRMd2s0ZGp4aWNDQmdDQm9IN3JZWDBXOFo4SFhzY0JESk1WQURqOTlRYlRkR1dmZGwtYkwtbTRFRVR2aGNRdFNsXzJHTWZvWUE?oc=5",
+   "date": "Sun, 06 Dec 2026 08:17:30 GMT",
+   "vu_le": "2026-12-06T11:50:35.494031+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20% - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREJNQ19TQTA2RVNTLU1xd2g1X0o3R3lqaVdxaEJKZ0JwOEdYeGFrX082eDdDV0pmQVh0ZmFpendEbDlJSklsQWlJd0tMZmN0Uml4Nml3cWtCTHB1R0c1TXllZDNMVE5TV3A0Ym16alpiN1ZLUXZxX2Y0NFBidzhFZ2NhZXZJZXdDWkpDR3cxV2xBRXVGNUNr?oc=5",
+   "date": "Sun, 06 Dec 2026 04:30:00 GMT",
+   "vu_le": "2026-12-06T11:50:35.494031+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Prudential Financial, Inc. (PRU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FVm96YzYxYWRrNmpkeWZJNDc0RXk2eWRmM0NhbEh0eGpYYm1pUDVmR0szdWpNTTFlNmdnM1hnV0s5NF9JaEJlUkJKYlVUTlYy?oc=5",
+   "date": "Sun, 06 Dec 2026 09:30:34 GMT",
+   "vu_le": "2026-12-06T11:50:35.494031+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "OpenAI n'atteint pas son objectif trimestriel et reporte son entrée en bourse - Foro3D",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS1NOTGQxVGJhT1RKMWhaYUIwSlBoRHZMclR4X012dWt2YWJEa293ZEgwRTJwRExYRktLbGw0SWREOURHZ2tBVjJTbFFKS2U0RncyZk40VFZzWGNWbjVMWXo4OFFhdjEzMjJLU0RDNEswdnhPTE05UmxCV295M3oyTTFCbVVXLUlvbURhNVcwMXNKMEVUY3NSM25JUm9BajR1ZUVyUEM4c2VZSXhmdGc?oc=5",
@@ -6425,48 +6467,6 @@
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Eagle-Tribune",
    "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQT1cwVHd5YVJNNnlxcTBQQ21tWVdkNGQyUTNlZHZJbXliWktudGZlTHFUSDNuSU56a2pVZUZhbHFvdHRBTUhWOXVVNExVc1JxZWtSczQwX243YnVOQlFmSlgtWUNCYlp6Y1pUcXRxYmQzcnRWaXdGekdlZlpGLWFTcjk2THp5bnRXbjRBZGI1TGQ4S0hRWXdDSlZQT01WNk5yMkxuT0xpaEVvZ092cC1sdDF5blg5RlVqS2VrM0taWGNIUDBtcl94SjFxMFA5OUFzcVpiblY3Ry04WlJ4amoweWwwZllmSHdfWGE5NzI4bU9qY3hkQ2VrdG1n?oc=5",
    "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Failure to control AI will result in ‘human extinction’ in a few years, major Anthropic investor warns - GB News",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UVXg4YWZlc3lIOWRtN2hFU19Na3ROT1I3NHRWS3VLUmNCT1hialUzMnhmY2pJSkZINTItSUN0RkllUUEtVjFPVzdaRXZvOEtXcDc5WTNDS0ZnaDllS0tISE1yd190Y1IwSEhnQkgybi1nUEI0?oc=5",
-   "date": "Sat, 05 Dec 2026 18:50:56 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "NC Investment Authority's Anthropic Stake Nears $950M - Wisevoter",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOU5IQmIxQmZQa0pUSk5TNmxsLUozeEo2NWNBTTBrWml3Zk5scC0zVW12Qy0tY2FteXNvai1ReWZUUzNTUUlWZC1hcFdrSEliblJTbjR0TV9MMHh2bl9fbzdDODFyaGQ4czdJQzRLdS1VNF9kUkV4d3ZfMlluQ0lKelk4V1JVOHFiOERGbGRWeWk1M3M?oc=5",
-   "date": "Sat, 05 Dec 2026 13:40:00 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX3h2TE9EdGFkRlpIQ2d2ZUdYVTkxUTJfd192MGlhbDFBbXVxZ01GZEpiRWFXTmlxYVVoOFJVMTlvQzZkam8wVXlRRDhtazNESFhnZGdfUnRaMHpRS0NxQ0t2Um03cUZtWVptcHBBa3NaQ2lxMWppcnU4b3ZIcUdZSE1LUnZGZlB3anNIcFpfVTlVRnBpaGNYTnptbU82VnNHU1ZCa3BXbExsQzFZR1BmejVTdVNqbDd0N1lydG90TUpFY3NHNlVwUFQ0R0pGelBXd3VyVXdpZkd0SVVBMlFGSEdBN1NfNEU?oc=5",
-   "date": "Sat, 05 Dec 2026 19:01:15 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOG8xVTVENlF3eEZYdFBpdnhBWnhkYWVmTFJGNEtMY1ItZlJzcmZrbFEwcWJoVTB1SzhEWHBnVUMwUFh0TE42ZDBGREt4WDd0VmttNWRlRDBJUmo3OHNFM3NBdFBWSXZSNndVeGRCcFh3WHlwSnl3cF9KWUVuRVpqX2FzaS1xcDU5bVZSaTVza0JvLUdHUUFnUUx0SjJrUW5kTFJzRDk5ZHd0OVNZZVJpaVJKSGdPMHA1Z205S2EyUlpWOXdPMl9aVEI3cUdCY2R6eGo5RjU0REQtMm1NdzhnemcyclRsUWxpZVgxSDlIWl8tWnI3SElKVGNWOWNiT3c20gGGAkFVX3lxTE1YSE5DNGhJMVhLVnZuNEdEOXJocm8wcVVCMHZYaWx2UHFxQkVXLWE3TWNjSmo0dm5oOGFmWFJQQzNOV1gzTHpKcWJCVFlKaDVaakZmcWdnR1FMd1hnaXlWb3lyZGVHVlM2OGg3cHd4cnZuZFRhLVJvRGYwcDVUUHNBTW5XcGpMcDJmN3NwNlp5bGlVWmtJb3luQTN2ZVFmTzlOMXBGTU15bXkzVTV4V19pVFc1QzZUZlIwV3dqWkpyRnlhTDVtN3lFNzRrVjlUd01Iekw2YVQ0bHRtbHl1c3Y4M0g3S2o4dEFfX0R5ak5WMndqMDNDTkRmY19QZDQ3V2pZbmJMeWc?oc=5",
-   "date": "Sat, 05 Dec 2026 14:18:00 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "OpenAI Revenue Miss Sparks Global AI Stock Selloff: Report - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0FQNzg5V2NCQ3RMWTV1UFNnNEtVcmJFZGRZRlIxZEVNSVJ5NWlOY0RkaXA2VnZqWV9QSVBBT2h3Qnp4dm1ZUkptRS1BWWpfZ2txYWE3UzF5cFIxRHN2THlBNWNENVk0Ukx0YWY4dDdEWXlCR0gtX0VkWnFxN1pxanRRUkFzRDlnb0hyZzZnd2VlUlJZa3lZcFVjQ05leHp4OGYyZnNGNW9teEFCTUtmTy1jaVo?oc=5",
-   "date": "Sat, 05 Dec 2026 08:31:21 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Grain Prices End the Week Lower as Cotton and Hogs Rally - AgroLatam",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ09FYkdQTVNQUVVrVFNyTEdjNklzc25VNXhtNlhqVWxQM2hEaW5MTV9WNXFNeGVOSEpBQ2xBSVFmUWpJd3docmdpQmJpLVI1aFpiV2pUME82Rng0WXdKRlYta1lKLWZqZ0NPc3lSRnBNWUtCMUtFZEY0MmczTndzd2gzaUN5aE5FS2hlSGEwNy1ZdVU4MW00?oc=5",
-   "date": "Fri, 04 Dec 2026 23:11:54 GMT",
    "vu_le": "2026-12-05T21:50:36.061455+00:00"
   }
  ],

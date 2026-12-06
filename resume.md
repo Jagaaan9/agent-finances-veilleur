@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41703.6 EUR, jour 4.52 %, mois -38.41 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41899.16 EUR, jour 5.01 %, mois -38.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] « Cela va être très douloureux pour les gens lambda » : face à l'inflation, la Fed devrait relever ses taux d'intérêt - La Tribune
+- [Banques centrales et taux] «Les crédits à taux fixes pourraient disparaître», alerte Olivier Gavalda, le patron du Crédit Agricole - Capital.fr
+- [Intelligence artificielle] Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail
+- [Intelligence artificielle] Gov’t to offer over $30 bln in incentives for chip, battery and AI investments - Hürriyet Daily News
+- [Rachats et fusions] Will SpaceX Buy Tesla? Gary Black Sees a Year-End Deal, Warns SpaceX Stock Could Fall Up to 20% - Yahoo Finance
+- [Pays émergents] Prudential Financial, Inc. (PRU) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Anthropic (FR)] OpenAI n'atteint pas son objectif trimestriel et reporte son entrée en bourse - Foro3D
 - [Résultats d'entreprises] Take-Two Stock Prediction: Can GTA 6 Push TTWO Above $250 Again? - TradingKey
 - [Petites valeurs en croissance] Petrobras (BOVESPA:PETR4) Stock May Trade At A Discount Despite Its $122b Investment Plan - Simply Wall St
@@ -455,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Form 4 IRON HORSE ACQUISITION II CORP. For: 5 December By Investing.com - Investing.com India
 - [Défense, énergie, matières premières] DPC Holdings PLC (DPC) stock price, news, quote and history - Yahoo Finance Australia
 - [Crypto] Bitcoin hovers near $44k as security overhaul and mounting losses grip market - Yahoo Finance
-- [Chine et Asie] Swipe right on androids? China proposes rulebook on robot romance - KOAT
-- [Intelligence artificielle] Commerce says it has issued a rule targeting the AI chip cloud loophole - Digg
-- [Marchés mondiaux] US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets - www.equiti.com
-- [Marchés mondiaux] Markets Rally, But Vama Industries Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo
-- [Marchés mondiaux] DAX Will a dovish ECB trigger EU stocks rally - FOREX.com
-- [Banques centrales et taux] Crédit immobilier : le taux moyen bondit à 3,66 % en novembre, le marché bascule dans la récession - Breizh-info.com
