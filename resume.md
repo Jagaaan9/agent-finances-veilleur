@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40786.58 EUR, jour 2.22 %, mois -39.77 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40761.45 EUR, jour 2.16 %, mois -39.81 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,14 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Nasdaq Futures Lead Wall Street Rebound After Nvidia’s Blowout Forecast, Anthropic IPO Looms: SLS, NKE, MU In Focus - Stocktwits
+- [Marchés mondiaux] Nvidia Faces Renewed Scrutiny as Wall Street AI Rally Fades - cwibc.co.id
+- [Bourse de Paris et Europe] Mike Waltz, l'ambassadeur des Etats-Unis à l'Onu, nommé nouveau porte-parole de la Maison Blanche - Bourse Direct
+- [Banques centrales et taux] Les panels de L’Agefi s’inquiètent à nouveau pour l’euro - L'Agefi
+- [Banques centrales et taux] Le prix de l'or se redresse de plus de 6% cette semaine, la décision de la Fed orientera le marché - Laodong.vn
+- [Rachats et fusions] Tesla Shareholder Meeting Dec. 3: 3 Directors, No Merger - shattered.io
+- [Résultats d'entreprises] Should Raised Revenue Outlook Require Action From Rubrik (RBRK) Investors? - Yahoo Finance
+- [Crypto] Dogecoin price on Dec 6, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] La faiblesse du yen incite la Banque du Japon à « rattraper » son retard sur les hausses de taux d'intérêt de la Fed. - Vietnam.vn
 - [Intelligence artificielle] Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week - WHEC.com
 - [Marchés mondiaux] Wall Street Weighs Impact On DYN Stock Post Novartis’ Phase 3 Failure — RBC Says These Key Differences Could Lead To Better Outcomes - Stocktwits
@@ -453,11 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Brazil shares lower at close of trade; Bovespa down 0.08% - Investing.com India
 - [Pays émergents] Enrichment Broths Market Forecast to 2035, Driven by Food Safety Testing Demand - IndexBox
 - [Pays émergents] Raghav Productivity Enhancers schedules investor meet with WhiteOak - scanx.trade
-- [Défense, énergie, matières premières] Aegis Critical Energy Defence Corp. (QESSF) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Marchés mondiaux] HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Banques centrales et taux] Pourquoi les prévisions des banques concernant le prix de l'or pour 2027 diffèrent-elles de plus de 1 000 $ ? - Vietnam.vn
-- [Résultats d'entreprises] Tesla (TSLA) Stock Price Forecast 2026: 480K Deliveries Beat by 18% - Why Did the Stock Drop 7%? - TradingKey
-- [Anthropic (FR)] OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High. - TIKR.com
-- [Chine et Asie] China Fund Managers Rotate Out of AI Hardware After 40% STAR 50 Slump - BigGo Finance
-- [Intelligence artificielle] Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance
-- [Défense, énergie, matières premières] Pete Hegseth pushes Congress for massive defense budget boost for Pentagon - The Jerusalem Post
