@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40687.49 EUR, jour 1.97 %, mois -39.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40619.05 EUR, jour 1.8 %, mois -40.02 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Swipe right on androids? China proposes rulebook on robot romance - KOAT
+- [Intelligence artificielle] Commerce says it has issued a rule targeting the AI chip cloud loophole - Digg
 - [Marchés mondiaux] US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets - www.equiti.com
 - [Marchés mondiaux] Markets Rally, But Vama Industries Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo
 - [Marchés mondiaux] DAX Will a dovish ECB trigger EU stocks rally - FOREX.com
@@ -459,5 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Sandisk 8-for-1 Split Draws Attention as Stock Jumps 316% in a Year; Wall Street Sees 138% More Upside - BigGo Finance
 - [Marchés mondiaux] OpenAI revenue miss triggers selloff in AI stocks - CoinDesk
 - [Chine et Asie] Bastille's Story｜Man and Machine Share the Stage: "Trump on Show" Explores AI in Cantonese Opera - 巴士的報
-- [Intelligence artificielle] Banana chips and AI chips - Inquirer.net
-- [Marchés mondiaux] LLY, NVO Stocks Led May’s GLP-1 Rally — But This Smaller ‘Differentiated Player’ Got A Bold 160% Upside Call - TradingView

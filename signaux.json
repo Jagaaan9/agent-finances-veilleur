@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T06:30:36.379475+00:00",
+ "mis_a_jour": "2026-12-06T06:40:35.272362+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40687.49,
+   "prix": 40619.05,
    "devise": "EUR",
-   "jour_pct": 1.97,
-   "mois_pct": -39.92,
-   "volume": 43.39747751,
+   "jour_pct": 1.8,
+   "mois_pct": -40.02,
+   "volume": 43.78039676,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Swipe right on androids? China proposes rulebook on robot romance - KOAT",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVG1NYnBmQktWLVpyb2tGRGZraC1CMGhWWU1VTnktRmxEN3NhSDJ1ZE91c3dGb2Q2LThVVXdaOFlLVFJaVVNPaHVESFYzRjZIMVVGWmJSZkQwZFdYeGFUZWsxUFhtZ1IzWWg5a0NOZERISy1XRUlObU9CbGw1NTJodThzRGtQSUprT3g1U1BzanZoMXEzVlhEZk9ET1F4ZlJsNkVHUEZMbGNhazRWOW5Lc1BR?oc=5",
+   "date": "Sun, 06 Dec 2026 00:24:00 GMT",
+   "vu_le": "2026-12-06T06:40:35.272362+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Commerce says it has issued a rule targeting the AI chip cloud loophole - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9PVE5GYWJ4X2ppbHRjaTUteUxZRXBwVkRVUDZMZWNBREJTRjc3VlVIMDJ1M1lWanFmWVo2SmxrWXBQTmQy?oc=5",
+   "date": "Sat, 05 Dec 2026 21:12:52 GMT",
+   "vu_le": "2026-12-06T06:40:35.272362+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets - www.equiti.com",
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWgwTHBKbkVna2pqaUNLd2ZUY2t2WlpYSlc5OGhDUFE2bHNuYzZGMGRIaEdSY0RtN2piSXNCd1EyTC1WNXpYS2dUUXQ2eDdSUGJ1VHVQcV9PRlhkQWdsVHI2YnJPSWRUeXJMN08tQUpoZ2dUbGRMQ1FDdVJGZ3MwUHNBNGVieExYdUpvbHhfM2N2WnRHdW56aXJLTkdlcUdJMUluWHotcllVcTJubWNSUFJQd2Qwd29IekQybGxRS1JVZw?oc=5",
@@ -6453,20 +6467,6 @@
    "titre": "Here's What Anthropic Stock Is Really Worth, According to the \"Dean of Valuation\" (Hint: It's Overvalued) - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPamRYdnBHWEw5QWJBT0s0bDRpemxGYVBhUXNLdnVLc1ZYSDducnVROW1Ha0VhVG5HWUh5Tjh6WUJabDBWYkFRTngyejVKYWlmcmw1aGlpZjJEbXpqeDNxWEUtTGNiY1V1cE0xR3FQTlFOem5wTHgydnlsSTlJckgtNjJBLUZnN19pOE5qbkVMLThRQm1hd1VweWRfTFVkX2RqTmNOQ2xQY0E1M1NGNHFoSzU5Y0Y5TFFmeUZ2N2diM2JMczc3dmdYSWtWMy1DM09wTXc1Ml9UZ09fc3lDN296dncxQlI0NXJwekJucWZzc2dWY2lESHNid3RtelB0NUg0c3ZMSGxEUjRvdFJaUmc?oc=5",
    "date": "Fri, 04 Dec 2026 18:47:15 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "NCIA Anthropic investment nets pension fund $700M - The North State Journal",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWUdTVXN4YnpSTWdvbHZUVXBMd1hwMW1pSUNkZHBvaS1TMnF4NEljeUd5YU5kWGpseVI5TW5PaHRyTDFrWWRzamFqa0hWRjh2U3Y2Q2JHZGYxR0t1dzdaMFFXVlVzSUM5ZEM4TkhZSmlPWnlELURzWEFCMXdiZDBqR3djYw?oc=5",
-   "date": "Sat, 05 Dec 2026 12:55:00 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Fed interest rate outlook set to test US stocks' fragile rebound - Charlotte Observer",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYRTc3SjRPSTdGN1R2NEdpNllGek9VMGUybVRQVU9jOUM1S1FoalJZbFltelc3SUF2ekp1VnhkVlFtVjA4UXdOLUtwdGlJd253Q1ZOQ3ZUdmk4Mkw4UHcwRHZqNTZaSEZwTDJBZ19TUnlJekdwSHM3MA?oc=5",
-   "date": "Fri, 04 Dec 2026 21:19:00 GMT",
    "vu_le": "2026-12-05T18:00:37.230414+00:00"
   }
  ],
