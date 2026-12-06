@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T08:00:35.360961+00:00",
+ "mis_a_jour": "2026-12-06T08:10:35.771627+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40761.45,
+   "prix": 40704.32,
    "devise": "EUR",
-   "jour_pct": 2.16,
-   "mois_pct": -39.81,
-   "volume": 59.58136482,
+   "jour_pct": 2.01,
+   "mois_pct": -39.89,
+   "volume": 64.68092599,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Rachats et fusions",
+   "titre": "Sri Global: ‘We’re ready to rescue The Italian Sea Group, but we need a contract’ - Il Sole 24 ORE",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQnN0Y1dmVUQ5QUt4V2NESkhHMU5VVzlSRnRJODFXdjFSOGZ5MDhIZ0xpdWJxbUtUMldPajBKU1Q1czBPWVZRRi1lcmVlYWktelVRcGdGU1d5UjJWX2JBWEZFYUliQUc0MmpjbEE1ZFJrMG4xZHBjWm9JRTBOajYxSWdtNUV6bHhvNWh3UDRnTjlOYUE3Qkg4YXVfdUFiZXFKZ0JqTmNxXy1CLWdRdXRlcXV6OA?oc=5",
+   "date": "Sun, 06 Dec 2026 08:04:46 GMT",
+   "vu_le": "2026-12-06T08:10:35.771627+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 6, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYm9kTDFTYjhDNEpTUkY0X1pjcmhsX2FQUkFZak1hSnJwZGduS2JsYkVVa0N3azExX2xNbm5zbnlsWWdkeEppMGYwMnZKMDNRbHZiQjNQWHd1MGFuRF9qQVlORGI2WWV3NXJQWlBNOXV1aXNCSVdES2EtYU8xRWN3ZXo4TDI0eWRHejdXb0p1akF6d255bExMTFZQU0ZXVVk1aXlWNXpUMFNvMVFF?oc=5",
+   "date": "Sun, 06 Dec 2026 08:04:43 GMT",
+   "vu_le": "2026-12-06T08:10:35.771627+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Nasdaq Futures Lead Wall Street Rebound After Nvidia’s Blowout Forecast, Anthropic IPO Looms: SLS, NKE, MU In Focus - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUzFpREs4TXpqQkJCZnB6Y1dIUm5QTld3VDZlY2ZpUnB5N1ZFSV9VYUphSmZvSTlWNVhvVUFacmcwaXZ1cWZxR3h6QjZyME5JX0tBeXB5YzdObHYxdGlFWWlJNXZLSEVhbjVqbGV2QmZ1V0pWVmdJb1dxSUpoclNuZGFZcDlRdnN5bWl5VUt5Vy1oRnhYeVBaT3hQandsLUJYQzNlVVNBdlFjb3EteVU4eXRpM29aM1V3Q2l5MUZESWhuQWdGMDVLQjhvUkRtOGRadEhFajZrU05MVDhhYU5SZ01POUdsaExhOVlZWlBUWmRGaGxFMVNSV1FLeXZKWWRxZGdvRmZR?oc=5",
@@ -6453,20 +6467,6 @@
    "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
    "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNc1FBT2w3VnJYNnpmc1R0cnFnaGRGYjhKa18tNm5iajR6dVdtWTJ4cHBpOERYVE1oMHVuZGI5US1iM1hISzMteWQxODlsNHB2U3AtY0FvcFA5Mlctb2pXNWRROXhQc1pkV2hLckNGckQzWUNzMjBKQlIxR3BqMlljc1FudjJWT0VWb3dHc093aUdYcEQ3WlBHSnRsOE4xVXl3VTVYVXdBakdseE1iNlQ4UlNTMVQ5VS1VVWNlMG5PQVJGaEtodEFfN2lnWll6MzNhWUdMemtnY29DTFI2czlaTGsxUDc0MmprUDJlQnVkbU94YkZkX2E4Q2dKSjhLNjBrQ1dudWVYTVQ2OTlHSzM5RXQ3M3lDUFZuV2VfdGJ2VkNoZw?oc=5",
    "date": "Sat, 05 Dec 2026 17:11:22 GMT",
-   "vu_le": "2026-12-05T19:10:34.244538+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ1NjS3Zwd2xtc3JTZzRXb20tTklvdFYxTEtfS1VGTFF4YlQ4Y0NHSWRpQlA5Qm5nWXZSQXYxR05SakFZWklSQy0tblRFUGszeDNiSHdTeWF2NDZIM0cxS1FGMnQ5OFhRN01vNmpyRmNSZDdTU2JXM0FoMEk2UXJaMTc4R1ZyWGFZdDg3a2dkZmNBY3F3SGhNbDIyc3dmcENybnQ2dElfOUZXUW9Xb04tVjRIZFk3TTB4cGpQUnlpbklXazQ0clhnUXc0aHVfY2laVEYzT2tQVFhBYlItUVIzb01xQktwQ2ha?oc=5",
-   "date": "Sat, 05 Dec 2026 19:01:15 GMT",
-   "vu_le": "2026-12-05T19:10:34.244538+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI et Anthropic redoublent d'efforts pour éviter une attaque des systèmes de chiffrement - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTGE2NzFDdF9abWh4Q1VwdW1FdlNKbnIzeGwwTlZRMGZoNHZFN1pObjB3ZkV3MG5xQ2NEay0zRUhMNDk2WXMtQmZyV3pHRDRGRm5pRlFwb1hNWTFVUUJacmNKUlAzVkJsYTRJUnBTRFZ1N3ZRLWhtaDg1My1MeHV0X3hzZldvSVRmYVd4RGJDbmQ2TFZjSlE4UVIyYWN5VmZRWkQ0NW1GbjhSd0pGbkMxcG83UWtZdlkyUC1jeTN5TnAwVFJrenBuTlRxeGk2aS00VkVVQnZJOXd0cXlNdkhESEtSbEo0RHcwYjNaZ2hOWFpiT0dNZ19qbTJlaFA4MlXSAYQCQVVfeXFMTVA0eUwxWXFwMDFLLUMxZE11dk5rNU1FYlE0ZUlXNjBMc3VQVkNqVm9NY2l5bTZ5RTIwMEdsY0NLLTZEZi0wMVEtaldyVEZzRkFYdzJJQ3F5eWZQMUY1UVhVN25xUS1WdVdxQ3NFRWpPbERfUGF6S1FtbGYySzRaZTd2cXZTY2hFQmVSN2UycldTT3hVT003OTlReWtITFdWX08tQWoybHFISnROSjQ5cEh6UWtTM0MwM1NDVHJORW5PeWotMHo0ZGdOR01tVElNRFRJdFVvMGFmVkxLdGREQ1k4bmhRRWlNb18zcEItblBGekFJN2JjYVMxRV9WRW9adVI1WmE?oc=5",
-   "date": "Sat, 05 Dec 2026 19:00:14 GMT",
    "vu_le": "2026-12-05T19:10:34.244538+00:00"
   }
  ],
