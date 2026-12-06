@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T06:50:36.593329+00:00",
+ "mis_a_jour": "2026-12-06T07:00:39.498947+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40546.22,
+   "prix": 40415,
    "devise": "EUR",
-   "jour_pct": 1.62,
-   "mois_pct": -40.12,
-   "volume": 46.86836398,
+   "jour_pct": 1.29,
+   "mois_pct": -40.32,
+   "volume": 47.22655485,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong police arrest 2 over rental scam targeting mainland Chinese students - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQzg1Mm5JN09fREpEcUpOeHZuV25pVlZEd3M1NlFBVEdzS3FLNERVQ190VTI5aVo4Y2RWYzlzUFVHbndiLVpZZVVkNFNoYzNTMFdwRUFWZHVmcndrcEJWYnZIWHZ0eU5VSXM0R2dLQ1dwczNsOEh3azdrZnUtR2RKM0dtd296SmRESFBiZUFPcTBnMDlqc19mSjRoeGw3N0xzUlVOcjl4RmFoVmctVDFZWFZ5dEtQTURjUzRLQ3U1QUpUSlFvOVJQZVI2ZVh3RUhNRllXUll5czFoWW1rMUdzOTBqY9IB4wFBVV95cUxOQzg1Mm5JN09fREpEcUpOeHZuV25pVlZEd3M1NlFBVEdzS3FLNERVQ190VTI5aVo4Y2RWYzlzUFVHbndiLVpZZVVkNFNoYzNTMFdwRUFWZHVmcndrcEJWYnZIWHZ0eU5VSXM0R2dLQ1dwczNsOEh3azdrZnUtR2RKM0dtd296SmRESFBiZUFPcTBnMDlqc19mSjRoeGw3N0xzUlVOcjl4RmFoVmctVDFZWFZ5dEtQTURjUzRLQ3U1QUpUSlFvOVJQZVI2ZVh3RUhNRllXUll5czFoWW1rMUdzOTBqYw?oc=5",
+   "date": "Sat, 05 Dec 2026 15:33:48 GMT",
+   "vu_le": "2026-12-06T07:00:39.498947+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "HD Stock Gains On Q2 Beat: Home Depot Reaffirms Guidance, CFO Says Tariff Refunds Help 'Maintain Value' - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObXdUdy1aU0E3U2U3dVRkMHpiY0M0YlFqRzdVRmhNRTBLMHNaemtaaERjLWxPaTZhOUNmZlBKLVFwa0F0TFUxTFVlaHVsalpodGdXdzVBRDFna0luRmpielFwZTNhVmdSdGpSSkdiVWNoaXVObWpEQTc3dm5JcFJ5WGpycnB6cTdMVTZ0bXpCc2lGc3BreEhHQnQ1bU9nVzlzalBtRUsyTGpabndfUC1oSFh2NVJBeXBpQ0JCc25QZ2k1VWpIZ3ZJXzBLaVUzcVhQUVk3VzloN0dzOHRZTWtjOGxR?oc=5",
+   "date": "Sat, 05 Dec 2026 17:14:02 GMT",
+   "vu_le": "2026-12-06T07:00:39.498947+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nvidia Stock Falls 10% On Prospects of New Market Shock - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oYUhEcXBmbTJHNGEtQmpVLUwzMkNYVkhlZjMxR25IeDBzU1dCUVFYTmViWVI3RWlWRlo4NTZ5V2x6bmh4bDFOSmVPQWZWemZkZDAtSHFiSVZuOVdKRHNYYjliRllKdw?oc=5",
+   "date": "Sat, 05 Dec 2026 11:32:36 GMT",
+   "vu_le": "2026-12-06T07:00:39.498947+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "McCormick & Company, Incorporated (MKC) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIRm9XbWZRRFlwLTNNblNhdG1hVlJKUlhGTTN4NHF2bUNBNG1KNVU0N3N0WERPLUNsTFQ5UnFybnptR0g3ZWVVWHFac3EwbkVo?oc=5",
+   "date": "Sat, 05 Dec 2026 10:43:55 GMT",
+   "vu_le": "2026-12-06T07:00:39.498947+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Banco Santander (Brasil) S.A. (BSBR) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51MjVBTTRiSjh3MXoxQjE5bTZyTVgwZHJVdDJQM2xwNGM0NnpWMmotUmpJM0RkdlhwSExKNk94dHhxYXdDdVZ1aVFjNkdXN3g5SEE?oc=5",
+   "date": "Sat, 05 Dec 2026 11:24:50 GMT",
+   "vu_le": "2026-12-06T07:00:39.498947+00:00"
+  },
+  {
    "sujet": "Rachats et fusions",
    "titre": "lukoil asset deal could yield $3.5b for us government - NewzTodays",
    "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0tRQ0YtNmlWakt6a2J0VkU1WUFad3FVNHZZek5SeHdJNWJicnRVb01IMk5iUUhsRm9CU21ONjNXc1RCaU9IX3hMVFo4WEdRWHhmMTBvY3BUQWFDRmlnOC1jbGVjYUNZNWpsdGpDamMzQTE0V1QzdzlZSzlOeFRKMA?oc=5",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1VYU1VodGR6bkZuVW9FWXpQZVdTeDlwNWtqYXlOeWZ1ZnFNR0JLMW9RNEJRUzBuZTQ0NU1BMkM1V0QwRHlBbThBVm1XTF9xazdyQS1teXczSE9zOEhhZlJZNUpYMm1walhRbTF6RkhjekpFbHRKZDJlaWJrZWZCekVudERvZ0dGd205ay16V25vR0loRThzNQ?oc=5",
    "date": "Sat, 05 Dec 2026 17:57:20 GMT",
    "vu_le": "2026-12-05T18:20:36.271713+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "CNA938 Rewind - Market Watch (27/10): Anthropic IPO filing lifts AI shares; how fresh optimism drives gains in Asia? #SGToday - CNA",
-   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSGFqd1dubUlEOUwwZVBZdGdxZFpIUTc3NF8ySjN6UkZGUl94MF9XTUtsRy10cmZ2M09UQVJKZ09jNEJObFNVZXRTa2ZJQzRmX3F6RHdrLVVINWNPTUZNeW44bmphdFNwNFFXdzEtZDFzWGcwdGxRQVozU1dlNDctalJHU1dVRnZYVktjQUdUcnY1WWE1ek5XVzRnbS11a3p0S2JlYlR3V1gxWVNTTUI5aVBuVjEybGphbXVscmFBaDRuTkRNR18yUXlqcHpJQy16eUlpVEJNZmNXWFZNNzhrTjNoU1NKZy1JcVpNU1ZNbEtWb1EwWG5SS0E3clBuUlJWWTNYQzMyZUZJTDNwSEl5cmdLSkNWQkxocmdjUmNHOF9FUQ?oc=5",
-   "date": "Sat, 05 Dec 2026 17:20:27 GMT",
-   "vu_le": "2026-12-05T18:10:34.467065+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Face aux entreprises méfiantes, le cloud d'Amazon promet des agents d'IA sûrs - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQjhDTG9sMW41cnlhQ0E3STJndTdub2JJTG5IUTc0cHJXdHdXNDljTG5ycDFxcU1sN1ZPRFlUQzhJR0xDSF9oaV9OQzFNN1hVS1ZBUWF1NHhhLWR1b2pVRVRWczVHbnJ3RlR5MUZHOXdlZGlMSHRqcnMwSzhLOGd5aVAzVjNWeFprUFQtM3FTTUp1TWQ4ODRuTjV3d3FPRU1FVWZ3cE90MXd3eFBTeEJIYVRuSzBRSGtRd3A2Vnk3b2VXXzlIWElIUlBhUGMxTng4MGJ3?oc=5",
-   "date": "Fri, 04 Dec 2026 18:45:24 GMT",
-   "vu_le": "2026-12-05T18:10:34.467065+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "A 64-Year-Old Who Bought 1,000 Micron Shares at $234 Just Watched a Report on OpenAI's Revenue Send It Down 5%. Here's What's Left of His $493,000 Gain - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOE5vaGx6RWJ1Si04Y1V4b0ZLNlhDRDRpSkUzRGRMSDNUSFl3RUdGclJNcVNVUm9kN3llSE1yYmhaV2F1MDR4RHFxLXJteG1KQnlqbWl2MTVEU2QwVmY0d3psRmRPT2xCX3VRX1B3cWdVaDBwMi1QTzJncTMzeEd1TWs5RFpJX0pYVnJQbm9CdF9vaWNkTEFJcjRPSWVnbEI3WUFESWVsR1c4dllqZ2ROb1FTeGR0ZGRCZWNJaXNUenNrOHdfbGwxUmdQeEVzc2oyX0JhRTNDeFN0cGZnMnp0SU42QXlYcVYxekRjVXlRbVk5ajVFN000LUotNm02d01rS3owdHdDWThGWVNjeGNyRmtNY2k?oc=5",
-   "date": "Fri, 04 Dec 2026 18:52:00 GMT",
-   "vu_le": "2026-12-05T18:10:34.467065+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "tZERO to Go Public in $350M SPAC Deal With FG Imperii - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPckVPeGFYVnhNLTROX3ViU2FrM1l4LXNwNTBxc2VDUVg2WGhjTURTbWUzb1FsS3FSZmVZOXlEaE9nNnQ4SEd2ekhoaUFTYXdqVG1xY1BrNTA5NmhZXzJJOVg2NjlNN0hmVlZXWDExNEV1VEFjMEtGZzdNTnQ2MHpOYVAtalNFV2dzc0E?oc=5",
-   "date": "Fri, 04 Dec 2026 22:44:35 GMT",
-   "vu_le": "2026-12-05T18:10:34.467065+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Netflix Q2 EPS Beat But Engagement Concerns Linger: Ackman Stake, Ads $3B Target, $80 Support - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOQW9BT0VtU25DWGoxUzFwQ0FBM3JXT3MySm5oRE82YlZfVzVVVEE0V2tpbjZzaTA0cnFxV1NONndlZXE3SFJ4YjJiZ3RmaEFlWjVMVDRobDhYVzhoZ0lDUzQ5RVNvbHNsMlNWODhUUHFMcEJKY2NtOTJvNmo1WjJSVFJVdXlkZ0JSWGQwQWtZckxtQm55ZE8taDFWYi1LLUstaVBCTHltX1FDRzFGUnVEQm1CVzdkNThyaXdYZDBrMXNuX2F2QzNDMmNCNWlJU0pONm5iYUZFTnlIcS1DWnhZdHpNcTNIanZtcDBZTVlzaXZ2eDREalVXTHBmbjN5d2s?oc=5",
-   "date": "Sat, 05 Dec 2026 01:48:46 GMT",
-   "vu_le": "2026-12-05T18:10:34.467065+00:00"
   }
  ],
  "erreurs": []
