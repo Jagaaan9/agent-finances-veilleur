@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T10:40:35.695970+00:00",
+ "mis_a_jour": "2026-12-06T10:50:34.929180+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41468.29,
+   "prix": 41574.61,
    "devise": "EUR",
-   "jour_pct": 3.93,
-   "mois_pct": -38.76,
-   "volume": 112.39209173,
-   "volume_relatif": 0.2,
+   "jour_pct": 4.19,
+   "mois_pct": -38.61,
+   "volume": 119.99165331,
+   "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Markets Rally, But HLV Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0p3dWZ3T1lSYUtyZnFYeXhPRHNSM1YxNllJcXh3Nl80QUx6VmtvOUhXaElTQnp1dzMxQnNhMHFCTDZQR0ktU0VQNmNBa2xDUWNPUm9fdkt6YktUVjhMYTR6Y1hEemszaDJ0b1liLTNFTjBUVXBDOU9maDdBRU9MbUNIU2MxYmZVLVd2OTV3UWNrdVlxbU9BUkxQRk1nMGE0bE4wM3Nfa3JxM2VtUDVBRGF6VmxfSU1I?oc=5",
+   "date": "Sun, 06 Dec 2026 03:31:43 GMT",
+   "vu_le": "2026-12-06T10:50:34.929180+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Cai Dongchen Net Worth: $3.3 billion (December 2026) - CEOWORLD magazine",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FWDlhaElHeHNUQVBGUUIydVkyN19uVWJUS01RS0JobW1BZGRaTy1BWFpyMUZidDZWb1Fab1gzQ3VxbGNUZXJPZWsyaUtlZDRxc01KQ2NISXpiYTNfQU1N?oc=5",
+   "date": "Sun, 06 Dec 2026 07:35:00 GMT",
+   "vu_le": "2026-12-06T10:50:34.929180+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why chip controls cannot contain China's AI development - CGTN",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlcwekdvZEJpeUhsUkpJazBvMlZ1LUF3TXIyUkNKakhMMWpTVFlYbThNTWZBM3l6QVRpSHpkT2x3Z2d4TFJNcTRZc2RZd0tmYUIyWDNqZHJzeVhNeXAzSTNMRllRbUx4TVlTdmVkMWZuT3ZGSlBhZDRuS1k4WWpyVVZ6UmtyckJGZkZDc0dkX3I4LUE3RkNiN3pRUUFTSHFqNWh2U2hETTljbFNOWnNEa01KMWpjY0h0bVEtVA?oc=5",
+   "date": "Sun, 06 Dec 2026 08:42:34 GMT",
+   "vu_le": "2026-12-06T10:50:34.929180+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Fed policy decision, FPI flows, crude oil prices to guide markets this week - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZmpURGppRC1QcGUyUG9zMGRnb1ZjaDBNUVlYQlBvbVNfZjJqc3FKcnA5N21oWTFGZ1EwMW5vd09TT1RSdVEyUlJTV3RlemJIdzU0MGZEUWpMbUlTS2lzVHBsWE5ybEIxbVpCWkJFME10d0d2U1lwTUFBanRzc1pmaEpaalNfSDhqX0Zvckh0U1ZhTG1ZcFFadFFLMDREeUVJRGVQTUNYZzY1cVlWeDJrOEFVUngxMTNzS2lnOXkzdlFUSWtrdDJLdXBmZmNNdzQ3c3lxRnFPamI3aWVX0gHcAUFVX3lxTE9malREamlELVBwZTJQb3MwZGdvVmNoME1RWVhCUG9tU19mMmpzcUpycDk3bWhZMUZnUTAxbm93T1NPVFJ1UTJSUlNXdGV6Ykh3NTQwZkRRakxtSVNLaXNUcGxYTnJsQjFtWkJaQkUwTXR3R3ZTWXBNQUFqdHNzWmZoSlpqU19IOGpfRm9ySHRTVmFMbVlwUVp0UUswNER5RUlEZVBNQ1hnNjVxWVZ4Mms4QVVSeDExM3NLaWc5eTN2UVRJa2t0Mkt1cGZmY013NDdzeXFGcU9qYjdpZVc?oc=5",
+   "date": "Sun, 06 Dec 2026 09:27:00 GMT",
+   "vu_le": "2026-12-06T10:50:34.929180+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Smith & Nephew plc (SN.L) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tX2IxUl8wMXhnc29xanFGLW1BV3FLOHhaMHlJSU9ibTAtTXFMY1FqdmdnTEJWNGZfVWdOaGpsZW1TLV96Qi1sNUwybFV2Q1lkR0dORDU5b00?oc=5",
+   "date": "Sat, 05 Dec 2026 19:48:46 GMT",
+   "vu_le": "2026-12-06T10:50:34.929180+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Analysis: Is Selling Pressure Back in Control? - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkdlWWhydUtiemlDS1lUM29GMzdJRjYyd2N5aS03b2lfUXRuVE1RbXEtRnFTUmluekpKektNV1h0VmZyV0JfOHRjbHNoNUI4bDZEZ1VGdjNoMjAxbXQ3WF9hQ0pPZ1VDazFXbHBWMTNaQWxKOEZPcnRQQjZRRGFUZkV5N2VHQ3hycEczZmRCVDFMZVZNdDE1OFpQa0h1RHFoZGxPX0sxMNIBpwFBVV95cUxQdkdlWWhydUtiemlDS1lUM29GMzdJRjYyd2N5aS03b2lfUXRuVE1RbXEtRnFTUmluekpKektNV1h0VmZyV0JfOHRjbHNoNUI4bDZEZ1VGdjNoMjAxbXQ3WF9hQ0pPZ1VDazFXbHBWMTNaQWxKOEZPcnRQQjZRRGFUZkV5N2VHQ3hycEczZmRCVDFMZVZNdDE1OFpQa0h1RHFoZGxPX0sxMA?oc=5",
+   "date": "Sun, 06 Dec 2026 09:04:02 GMT",
+   "vu_le": "2026-12-06T10:50:34.929180+00:00"
+  },
   {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Hegseth urges Japan to boost defense spending ahead of security review - Investing.com India",
@@ -6425,48 +6467,6 @@
    "titre": "Bitcoin : La hausse des taux se confirme - Cointribune",
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45Q1gtX2lqUzBNRVJkZ2JiRFVDaEhVZ0hGUFBjVFpxUGhVRzJBWGtDYXpnMGZ5aFVwTWVmdDBFYTVrRTRlbUNmbHJEZmc1djBlOEZyd0pPaWNsMzBaUk5tMGlPY0UycVZQT1RqRnJkVlduNXVFVmc?oc=5",
    "date": "Sat, 05 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Réserve fédérale : Une hausse des taux en décembre semble presque certaine. Voici comment j'investis à travers cela. - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNXzlfNDRiM3dJc3A0WG9xRUM2NHJCVVBFRTd6RktQTzNCbkRPRDhFTFdjYzNvNXJFbDVzM3lDaXZxRWgzRm5CWVY1TGxCcWlBVy05a1pFNXdPUzM2Ny04RzBpTURnOUY4SzB1UXRlRWpLbVl3TjR6YUpta3k2RGp5RHJaYTJCd1NLWi0wWWp0SXF5MTU4Q1hIOVo0Q3ZtMy1ub21XZTduZ0s4bGVhb09Dd0lBY3FVMXZZTGZiT191OFpBcUtLU0hTZ2tEclZXdU41U0dXV1puQ3dXUThlcmF2Tl9XVHZFVFE?oc=5",
-   "date": "Sat, 05 Dec 2026 08:20:02 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Prévision Shiba Inu : le SHIB après le jour de chute - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNkh5clRveU9rZ2hkMjNkNmhjTThLV0JuaFJIRGdJUVlDcUFmNjZIVVlZMGYyd05WVHN0TkluSVJUM2V0YTZrdUpfS0Z0eGlzdXdERzZaMGpDS0xLRjVaMENsM0FOU3lZLS1YMVE5Y1N3TTNMOVo1TE9PUXZBbmdmYXhDVTBSZw?oc=5",
-   "date": "Sat, 05 Dec 2026 15:18:10 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Prévision bitcoin : DVOL à 125, puts à 40 000 dollars - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTW9VdUh0TnZ3OTlHVkFhc1QxdTdPRDEtb1p4VWN2SXF3VUdacDd4VmNtMUNEOHg4WnZSeVFLNHhtaFRBT0JOT2k3X0hoVnhxVWdON25ha1BIWjVTUGxWTUJQcDl1aXppOGtReFgtTFJSbnNTMkRGbERQZExTMExNb0dJNk05WVhrU1Vn?oc=5",
-   "date": "Sat, 05 Dec 2026 15:29:21 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Turki Alalshikh Eyes Renewed Takeover Bid for Derby County - Dosya Haber",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcVREcUh6aXhPS2pCNGhkYlBiY0xLQmMxbnpEQWhfQ1VnNzNfekx4bGV4b3RSRDRKWFVKbWxJclE0akwzNmd1N01IMmNqQms2QnhmYkNmSG5sNDBtQjJvU1h2VmEtNHV3Mnlyc2ktNk1tQkVVdk1IZVNXaFdPRDNpd2tQeHpsdzluNWt1QmxKYW90b1h3Y0c3VTVJa3dod1k5VHNJ?oc=5",
-   "date": "Fri, 04 Dec 2026 23:47:47 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "MarketBeat Week In Review - Nov. 30 - Dec. 4 - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVGJoZzVmUk1ub1c0b2lxV0ZpZlFWWFNYcktFZURzNUVTUENybVZVYS0wcjVEWHZvbE9lbGZQSnQ2cE95N0twQl9MenRPT0RiVmpjVUlWWDBMcm9EZ1Zpc2JZNVpyd01JRGI4ekZ4YlZ5LWxXc3cwUkJuMWE5QmhTM2xKbXhQYkNtUHFHdTdrd1k5R1NiUEVVSVBWTHllYWxS?oc=5",
-   "date": "Sat, 05 Dec 2026 12:25:03 GMT",
-   "vu_le": "2026-12-05T21:20:39.247054+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Rollins (ROL) Stock May Be 16% Undervalued As Cash Flows Hold Up - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWY0M0h4dWIwSmhvN0xHc3BsejYtZlFIYmI1N0JYcy12cDhsQjZ1Tlk2VGNza0RVWXVScEU3eXNnd3k1UG1TZTVobzdob1lzTHdSOFBybWZkbVlCekdRLTRnbkdOQktDazZtU0wtTXZyNWJ6cnNHd1JaQTFETHl4TVgtaDJpWDZhU0tteERjaWFNZ2U0U1p1YXNRSW9BS2pzckM3UUpWRVQybTdYdjhRODJ4aWh6eFUwTC01Y3VVcHd4NVJFS0ZiOVE2bmdPYTjSAdQBQVVfeXFMTnNWZ2haS0t6S194Nks1QXlHRW91dzRfS1VUd3hTSGVnemRsLWE2WjVzc0N0Tkg1eHNoZi1CTTZzdUtiVDl3SFpGc011SlhTLU1sT2l0N0h0Nk03V1Q5T3JyNkR6aFdkTGFIb0NYWVpxTHBuQXNTb1hvT01WZWpaVElTODFPVUQxeW1BSE5EUzZWeUxiTzRyamRQZnN5SkF5S0FJRmRoMUNkX0xodFlRRFdSV1dockM5VzRzMlFhcmdhSnYxM3p6azdlaFlBd2QtWnJXOXc?oc=5",
-   "date": "Sat, 05 Dec 2026 21:10:52 GMT",
    "vu_le": "2026-12-05T21:20:39.247054+00:00"
   }
  ],
