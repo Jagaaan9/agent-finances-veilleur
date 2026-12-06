@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T18:40:40.950914+00:00",
+ "mis_a_jour": "2026-12-06T18:50:36.070797+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42704.73,
+   "prix": 42646.03,
    "devise": "EUR",
-   "jour_pct": 7.03,
-   "mois_pct": -36.94,
-   "volume": 489.71415049,
-   "volume_relatif": 0.87,
+   "jour_pct": 6.88,
+   "mois_pct": -37.02,
+   "volume": 498.21117445,
+   "volume_relatif": 0.88,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWU1YSjQxTVVCcmdyV1ROa3R0YzZTalpkTG1fbUJmRDRZSWcxUkhYTVdpZDFQd2xOelI2WjkycExPQnh5RGJfbjdRMEdFTjZjZTFZMG1FbkRBMzlwaVJoTmhrNDc1U240QTByVFpaeGV1dVNmaG1URFVzZFlNT2pMdGlSbFA3QTZsU0Z3dlJOYUo1ZHpfZHlCb25YVTMyZW5FbkF6cU5waV81c241d21qY21JRW9pNDBxY2VkYmZDOFliNDA3OFdtRm5WQTI0Nzd0UkRVTFhacGJwS1ozZTNJbldkQ2x4T3d6LS1LeE15dGtVbkdybTdkVGhXNkVXa29uRWc?oc=5",
+   "date": "Sun, 06 Dec 2026 18:11:58 GMT",
+   "vu_le": "2026-12-06T18:50:36.070797+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Wall Street change d’horaires pour s’adapter aux marchés - Le Figaro",
@@ -6460,13 +6467,6 @@
    "titre": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUm1Lc0VPNFI2NG15Y2JiUnZRTFBiR0JwYTlFVERqdFJoYmZjTlYxRG14eFNSN1NiZ3FjTk9EZ2wtWmh1a0tyZzNnRWQzVDhON05LYzJqQ3FYQS1OcDJRZ0k1aGlSeHBSOUJscG9ncUE2aDF4VDVscURkTVUtak5sSnhuMFRxMWtscjc3MmJTQ1piRWlLMzVzVk12eWxScGRodFFrNDFpNEhrbk1FY1hBcnQ4R2R0eUdS?oc=5",
    "date": "Sun, 06 Dec 2026 04:53:00 GMT",
-   "vu_le": "2026-12-06T05:00:34.387364+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSTdvS1VEcTd0NzR2UHVEb1Q5T2FXRGZVYndhSUpycFkteTR0eHNDT2ZrNEdFOWxmWnJWTHJkbWlyb3JZeHVfX0ZfOWhKRUlKRllvQlJOVDBxUHFrRkU0c0c4S2VhMmIwOHByUWxJTVZyY1AtV0dYbzBCXzZNeFVVdDRJZVV5T1NTMGE1UEZNa1JKNVd5QmNZa0FWSTN3Yl9QakZPQXJzWkJFN2Q3MVE?oc=5",
-   "date": "Sun, 06 Dec 2026 03:07:56 GMT",
    "vu_le": "2026-12-06T05:00:34.387364+00:00"
   }
  ],
