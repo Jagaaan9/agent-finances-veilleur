@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T03:00:36.329042+00:00",
+ "mis_a_jour": "2026-12-06T03:10:34.641504+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40497.48,
+   "prix": 40860.79,
    "devise": "EUR",
-   "jour_pct": 1.49,
-   "mois_pct": -40.2,
-   "volume": 27.24826463,
+   "jour_pct": 2.4,
+   "mois_pct": -39.66,
+   "volume": 27.83627612,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Oskaloosa Herald",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdkpxY2NGZnJGb3JfTlppQ0d4dWd6cGRqaVdJU2Y4THk3cUg1dE9DdE5uWi15QmRxbnBheXhyeGtVbTZmSW9iVHVfQTVGWkxiSkVhNFRRUjhUbmc5NGZrU2lKMm96d2FuZ21wY2tLQ1BNWmwwN3RqRUJlbEVuYVRVWjN2ZDRQbHV6NlFOSXRETW1WczQ0VmVCSDlqaTBPRmM2andpdFRQOXk5TU5ZemdUNnVWY21JZG9LZlBMNVhGM1Vvc0N3N2pfVWExZG1INlZ6UUhhTTR4UUNLU0h4OUpjc295dmhmTy05N3hTYUZwQklJOE95R3JqNFR4WmZaTWFjZlJvcUFB?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
+   "vu_le": "2026-12-06T03:10:34.641504+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US stock trading widens, raising KOSPI outflow fears - Aju Press",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91WlJDcjFWam1QR1AzTExzUEJQWTZGdHhVbFNXNHZna0NQTk1fSTBfdkVBUXpQczJXU09zZnNJejlJcTlXQnZyM2tzekc0WWt2dGpqek43WTVOX0U?oc=5",
+   "date": "Sun, 06 Dec 2026 01:24:33 GMT",
+   "vu_le": "2026-12-06T03:10:34.641504+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SpaceX and Tesla Merger Talks Heat Up: Which 4 Questions Do Investors Need to Watch? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUG9wdVlYTmxKb29DcDRnaG9nREdWV21ydDdBa3NXaWVGVXVUbUtMY0Mwb1Y5SGNBanJJdnlZV2ZmNGxTZ1pFc2VlY1dRR2VSTlJUVF9Xb3ZIbUNxeEFTZmg4cDE3NXhrRHRkbHdhTy1MS053cWlnZ2Y0YUhhUGRZX0pKTFVGNjB0ckU0eGxETHFZX0pkY0lPaTNCNUR6OGxnd1BYZzVxa3RBbUZab1VsQzNmWUtzY3poXzZheTJLdmE5RFFSVjl0WGdn?oc=5",
+   "date": "Sun, 06 Dec 2026 03:07:11 GMT",
+   "vu_le": "2026-12-06T03:10:34.641504+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Our Pick Of The Best Growth Stocks In December 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2h2VVFUdkFCRS1qM09vZllpSV9CaldfN3A5R0lnMW1UODF0Q0Q2T0NMOWRveVdaWVNiOW9ERldLQXlmd0Q3Wm1IWHcwMWJrMl82U012akh4MVZLeEpCdTJua1pOVnNaeENuUHdMeWIyb2NuTWp4am52TFhLRk1JNE00d0FLbjNPWFR6V1NIX0pUV3JDZm1DVF8ySGJsZw?oc=5",
+   "date": "Sat, 05 Dec 2026 14:12:47 GMT",
+   "vu_le": "2026-12-06T03:10:34.641504+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQmg2XzlhazlMOUF2TDFxaVluUzlrZHhRdzlBSkROZEM0dGk4eWkwLXhHS1U1bWk5bGw4T2Z1OHpDQUZHdVVMTF93SklYSk1PM0tHa0hFNnZUUnV2NmROcVh1Y2NFOERNZjJnWjJBRTVNbWhUb2UxYWExS01oMWdZQjF6dDEyRnpTQTRkQkJEUUtZbzZtTWxUZWtFRVVyVmdKZnV6WWE1cXZVWFIzWjFwZnp0S0RPaDhOUV9NSQ?oc=5",
+   "date": "Sun, 06 Dec 2026 02:39:00 GMT",
+   "vu_le": "2026-12-06T03:10:34.641504+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Corsicana Daily Sun",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iZlNSYmdoY01DNkRpTEJubVFCb29CQUxoRFZCbWdmd1dtb1lyVFpvcHhmQ1hHLW02bVRjbUh1dEpveGc2TkNXamVHWnM1R09fc2NYb1JYd1AwUHY0V2w1WDlLUzhfalZYNGY5TExfZmJQSkVaUnA4cw?oc=5",
    "date": "Sat, 05 Dec 2026 16:00:00 GMT",
    "vu_le": "2026-12-05T16:10:35.653615+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Musk says large AI chip rental prices are rising as small-cluster rates fall - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXp2VGlUWHplSkprLXVGYWJlNVJNbHRzS2NmaHFnT1V0Wk82M1k3VHVfZDFKazhSaVZFekppVzFZQjRYdVU4Ulg5MWgyVEFKX3BNMFpZNDFEUE5XaDQyeWk1ZlhHNWFwYzZudXFEbjlWUGZOaEk1U05mUm12Qk42NXlGOTk0THJkSXhkQ1RSQUUxOEJSTUxHRVExV19DT1pBLXlNSXVSUnFOdEh3Q2F1WEI5dG9wamlFc3BaSTlONmtnZ1JYYkhhMlBhb2c?oc=5",
-   "date": "Sat, 05 Dec 2026 15:59:44 GMT",
-   "vu_le": "2026-12-05T16:10:35.653615+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 5, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdGNwakJrTVVSSnBhZ1ZicTdsMVJKR2xDZXE1eW90QVhQbEtjaFVfMW50OXcxaGtNOFU1MUlHbk8yb2hmSUtOLXlVeVNXX2kzVmNzdExpOVhrYS1KX1E1M3B3YUt2YmIyeGtYTkRFam1KUVFTOGN2VzVmRmxzdEttNDdjM0lpbGM0QkRUYWdBY24yLW15WWIwd1JFdG8wUnN3VU9ZRWtwQXVKaGtQZzlZ?oc=5",
-   "date": "Sat, 05 Dec 2026 16:03:48 GMT",
-   "vu_le": "2026-12-05T16:10:35.653615+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "If Quantum Computers Break Encryption, What Happens to Bitcoin? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2hlUkRZYk9MdWdCMXBLZXV2RVlLQXp1NzluMXZPc21wWGphVkdGZEdjdFhBTkdlMnBaanNldjlrVjhQSnRIaHFkdHV2R1dOSUNtNGExa1hqWFFXNlJDenp3SkR0bzRNYXFQdm9WNzlYRHMwTjJTVTNQMGc2aUUzcmFBU1kwQTlWbTgxUUtyLWtnVHQ0R1pGNElONEtmWUNrM1Rtd1ladTBMRWc?oc=5",
-   "date": "Sat, 05 Dec 2026 15:48:32 GMT",
-   "vu_le": "2026-12-05T16:10:35.653615+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street records sharp drop as Nvidia sparks fresh AI worries - Virginia Business",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRzhkT2NnUi1wN25GT1ZUcFo3SnRQbWFvNGRDaTZTZExSaFNIUDljRVFScE03Q2wzbjBhTjIzb3FDTEJWQWhRNWhoVks4YTdYNEdXdWloUVEydVBMZnY0TktuUU1VU3d3T1dZeFFXY3paUDVpSERxXzlXZkppSWxtOC1BWXdUbE0?oc=5",
-   "date": "Fri, 04 Dec 2026 22:35:41 GMT",
-   "vu_le": "2026-12-05T16:00:36.207712+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Après la BCE, Christine Lagarde prend les rênes du Forum économique mondial - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZFdFSG9XMlFSUmM1UmNCTEZ4S2tfWDA3LU9na3ZOWEFBbEo3RXg1Z3NWMTNRSHBLOTJxVkVIdFpTWDdMZHBJZHVkTDRTcnBrNFB2R3htOUo1WWhUMm4wb0UwbTJEeE1US01Bb3c4cGNjb1ZhbHZNYzFHTjFDODBjU1JfUkVHWFZ2dWpXbVZVTlphMXlnck1Iag?oc=5",
-   "date": "Fri, 04 Dec 2026 19:20:14 GMT",
-   "vu_le": "2026-12-05T16:00:36.207712+00:00"
   }
  ],
  "erreurs": []
