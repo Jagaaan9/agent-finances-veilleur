@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T08:40:35.939031+00:00",
+ "mis_a_jour": "2026-12-06T08:50:36.035353+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -8,7 +8,7 @@
    "devise": "USD",
    "jour_pct": 4.1,
    "mois_pct": 13.0,
-   "volume": 189536083,
+   "volume": 189537306,
    "volume_relatif": 0.61,
    "capitalisation": 1684196927771.9998,
    "per": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40719.2,
+   "prix": 40781.15,
    "devise": "EUR",
-   "jour_pct": 2.05,
-   "mois_pct": -39.87,
-   "volume": 72.80460873,
+   "jour_pct": 2.2,
+   "mois_pct": -39.78,
+   "volume": 73.55118518,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 19.98,
     "mois_pct": 38.71,
-    "volume": 41976899,
+    "volume": 41977258,
     "volume_relatif": 3.61,
     "capitalisation": 11097371716.999998,
     "per": null,
@@ -421,7 +421,7 @@
     "devise": "USD",
     "jour_pct": -17.71,
     "mois_pct": 11.49,
-    "volume": 14814582,
+    "volume": 14819061,
     "volume_relatif": 1.05,
     "capitalisation": 24157768593.000004,
     "per": null,
@@ -435,7 +435,7 @@
     "devise": "USD",
     "jour_pct": -16.52,
     "mois_pct": -15.61,
-    "volume": 3857360,
+    "volume": 3857363,
     "volume_relatif": 1.16,
     "capitalisation": 600618411,
     "per": null,
@@ -448,7 +448,7 @@
     "prix": 1.58,
     "devise": "USD",
     "jour_pct": -16.4,
-    "mois_pct": 62.05,
+    "mois_pct": 56.44,
     "volume": 4313023,
     "volume_relatif": 1.84,
     "capitalisation": 364005013.7410714,
@@ -3163,7 +3163,7 @@
     "devise": "USD",
     "jour_pct": -4.53,
     "mois_pct": 145.09,
-    "volume": 56519015,
+    "volume": 56524578,
     "volume_relatif": 1.12,
     "capitalisation": 782041521,
     "per": null,
@@ -3176,7 +3176,7 @@
     "prix": 12,
     "devise": "USD",
     "jour_pct": 4.26,
-    "mois_pct": 140,
+    "mois_pct": 135.29,
     "volume": 257733,
     "volume_relatif": 0.96,
     "capitalisation": 336062405,
@@ -3205,7 +3205,7 @@
     "devise": "USD",
     "jour_pct": 2.38,
     "mois_pct": 103.6,
-    "volume": 8719492,
+    "volume": 8719779,
     "volume_relatif": 0.65,
     "capitalisation": 3685773622.0000005,
     "per": null,
@@ -3391,24 +3391,10 @@
     "devise": "USD",
     "jour_pct": -2.08,
     "mois_pct": 0.1,
-    "volume": 19757058,
+    "volume": 19757568,
     "volume_relatif": 0.72,
     "capitalisation": 3468203788086.0005,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3427,13 +3413,27 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 285.39,
     "devise": "USD",
     "jour_pct": -2.17,
     "mois_pct": 0.66,
-    "volume": 28816959,
+    "volume": 28817062,
     "volume_relatif": 0.68,
     "capitalisation": 3468203788085.9995,
     "per": 14.9,
@@ -3447,7 +3447,7 @@
     "devise": "USD",
     "jour_pct": -7.81,
     "mois_pct": -31.79,
-    "volume": 345803204,
+    "volume": 345830899,
     "volume_relatif": 0.94,
     "capitalisation": 3345320941162.0005,
     "per": 14.9,
@@ -3475,7 +3475,7 @@
     "devise": "USD",
     "jour_pct": -4.47,
     "mois_pct": -11.65,
-    "volume": 36430798,
+    "volume": 36435986,
     "volume_relatif": 0.89,
     "capitalisation": 931341751764,
     "per": 9.8,
@@ -3503,7 +3503,7 @@
     "devise": "USD",
     "jour_pct": -5.77,
     "mois_pct": -9.62,
-    "volume": 18705545,
+    "volume": 18705898,
     "volume_relatif": 0.74,
     "capitalisation": 667103517769.1653,
     "per": 7.4,
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Why Did Google Stock Jump 7%? Alphabet's SpaceX Computing Deal and the Return of the AI Trade - BBN Times",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb0pNSnptOXFEX1ZqMS1WMW1MR3hhd1Y0dl9YZl80YmhIMzBhYXN4QWp2S2FYeDZSTGttRHh1bk1GNHJXS1JQTV9DMW9jMkV3Y3dZOHNVd2FmeC1sMDFhUGFwTnN0OUZPeG81YXM3LTNLZW1MOUxuajlSa19Pal82VlJ6bw?oc=5",
+   "date": "Sun, 06 Dec 2026 05:27:52 GMT",
+   "vu_le": "2026-12-06T08:50:36.035353+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Intel Stock Outlook: Can the Apple Foundry Deal Justify INTC’s 250% Rally? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUW1Cai1mU1FWR2h6WDBlMVpaQ3owUEpETXV6dGp5Y0FGdmJxQktrb1ZORUZmSWIyUVo2Q1g1cU1QX0dmZGw3cnFfT1FyVUhkVWtNUkx4dE9rcHFadC1tUXo4X19COVBXZmNkTVFJbm1JUGNERjN6cF9GWnlNREpSN1VTMXFzc01sSmpkNndONkp2MG5Kc3VjTzNZTlZGdk1DSUxvTGlQNUJXVGxpQ2l6SzljWm1VaE5a?oc=5",
+   "date": "Sat, 05 Dec 2026 20:20:49 GMT",
+   "vu_le": "2026-12-06T08:50:36.035353+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India's SpiceJet auditors flag concerns as airline posts $76 million loss | Reuters - Howl.Link",
+   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1DTHNxNWNGc1NzZU1Zb0NKWkl4VWxNeWdGWDNCbjAzTWZWcTRYYkZBWlJueHRZNnl5SzFN?oc=5",
+   "date": "Sun, 06 Dec 2026 06:57:10 GMT",
+   "vu_le": "2026-12-06T08:50:36.035353+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "IOC plans India's first green ammonia plant by an oil company, approves Rs 16,649-cr projects - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQlVtVTE1X1VLRDRUNExhMTJCMHFDLUUwNHd6WnNiRkhlUHpaY01UWW1HSC1tRWJXbGk1UWVtNjcyUXlVMkdGWFNNS044OGdzeXk4dEk1ZTQtZm5hTnpfSVAtT1ZNeGdja2xtZkJWOVBjY2dDSXBVaEx3VW4xdndMTEs3eUhGVGVSUndzMWFBSXducF83SHFCQndQTmpkTGxNVy0wd2xKU2RqME9YMU8yMWFxUTg0dkpNVTBTX2RtYmhpUDNNeWt0djBWSUREcG5uUjVPVFdURnBaVzdkVFVPSzJ4UdIB6AFBVV95cUxPVkppd05wVXJFRTZVTmpkMTFVUjBJbkNIMHNNSzIzSFI4MlpyWE9yMTkxQUVWckk0SjYyc3NzVU1lN0tmdV9ZYkNJRGxWek5wcjZvY2hYZEhpa1d4SGRIWjJxcnQ3empmeFFiWE9rOU54U3Z6empxT0wydjhyd1BnY1M0TGpDRzJFZnEwbXFHMFpqeERwbE55VThOQ1h2UmtfcWQtdGhNTUlWNVNRNmNOb00yS19HM21sUmRBeGcxZVJkMnUyN2w4enpsMnJqUnd3enRMcTFqY0hTNXEzRGExMjdabkEzQ3Js?oc=5",
+   "date": "Sun, 06 Dec 2026 08:40:50 GMT",
+   "vu_le": "2026-12-06T08:50:36.035353+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Ghana: Local food law, minimum guaranteed prices coming – President Mahama tells farmers - Africa.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeWx3V1VpNndhXzBGV2xvYXV4U2lzaXczOXI5TTE1dWJjZVNrMlFpcUxsRU9ZZ0NndlJndnFMX3MtYlh4RzNMT2hEQU9Cd2pMTFpxSEVGUkc4cTNOazQ5VE9WencyU1ZDNkRmN2ZaUlBPNjBlTUtQdlNWS1NyVkFyaHp2QUF4aldDelBwRzByNEFxcEx1SmJlWUtzQzVMRDBaV2ttaU9fZnFoZmc?oc=5",
+   "date": "Sun, 06 Dec 2026 08:42:26 GMT",
+   "vu_le": "2026-12-06T08:50:36.035353+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Mining Hashprice Falls Below $20, Squeezing Older Rigs - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0dWZkhPRU9mQ29fbVAwbzJuQktoU0dZMVl3Vm9VSWlUWHpLR1hkRXI4WkdoN25NdUhDbldzUmltM0Q0dmtiaGl2ZTFPYlZOQ1dhcGFDVmd3bjhhdlh2YzFfQS1obG1uTklYbzlZQUdaTXQ4MXVOQ3Q5LXRtU1dRU1RuTm5zanVQLVpsZGxYaUFzdk41blBjNnRXb3l0T0o5QUlEMy0ycw?oc=5",
+   "date": "Sun, 06 Dec 2026 08:45:16 GMT",
+   "vu_le": "2026-12-06T08:50:36.035353+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - Nasdaq",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT0k5TEIwaEVnYllyU3lRWXQ5SGptNndtMTRkUmpnSmhnN0hzWVJEYUdKMS02MkYyV2dEV3Q1TXhrQUhxVGE3VTYxMnpYVXBWNGsydHZaUEMxZmVvbDdUbnFrVmFPaHNxOXdPNXNhQWFsNlBQc2FCbGNKa1pMaUtHVVVNTy1mZmJYazFGSw?oc=5",
    "date": "Sat, 05 Dec 2026 13:15:54 GMT",
    "vu_le": "2026-12-05T19:30:36.634734+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Défense : l'UE débloque 1,71 MdEUR pour les équipements militaires ukrainiens - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQSVVtVmg1LWM1QkU2SDc4cjN2OThhWHFoOVpXMng5LVY4aW5wZUQ3VmNFcExTSkNsZlNTQzFEMnNVWTU0eFF5bHpFclp2d1QzV2VraE5qNzhkUGJoYkF3T1V1YkV4aXFYWmE3clVhSGZiVnRQZ0hPeThfZnQ3b3lUODU3cEE2UkhBaFZCUVlsazcySUhpLWowM1B1R3gwMzFISENYZ1dsa3AzWGd3RkdtdkJXSExtczRSM0c2VG5SQXhBSnc0VjRsSkMyWnFKcFdPRk1adW9IUThKQ2VSLVRRY2dLQ3RiRDVqNnRuTUx3RmY0M2NOMDVXWkp1ZnRUNmFaUGtFTkZ5dmhxQ0Z4TEZUOXo1eWhveHFjaUFMckFqdlMydw?oc=5",
-   "date": "Sat, 05 Dec 2026 17:41:47 GMT",
-   "vu_le": "2026-12-05T19:30:36.634734+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Austin M&A wrap: Young startup sells for $2B, a $44B cybersecurity merger and more - The Business Journals",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUGlpX0QtME5TMUxvbmctdjRaRmx3MGNaVEpCTjJUMkVvRk01bExxZkVYbjBUUTJub1pKNUlPcW1rcmEyQlRHelo4WWdBM1dRWkN2M3hJQk5MaDM5SVdhM3E1TFd5NXZoODh5dVhTd2pJUmVtQVN4SjVCVHVWZ0RvMEE2bGp3bVFlTUw1Zy04ZGs0SVZlMk1obmZlb0w?oc=5",
-   "date": "Fri, 04 Dec 2026 19:34:00 GMT",
-   "vu_le": "2026-12-05T19:30:36.634734+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Hinge Health (HNGE) Undervalued Or Is Its Fast Growth Already Priced In? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZWFLczhVVldrSVlQWE1jV0g5U1pvbU1QSzBSZkc0OWp0dFlOaEtoanlXT3JDelFTV3RRdTNFS3J4Zk9xNU9TUzhleWZZcG41TDM5RTlBX29wMzU2LWNSam1URHp5SUNyVVo2RWxrdUhwMWVJZzBXa3R0ZUk5Zk5SQjdOSUZrYnBQNUJ1MjVNbGgySWNjWFVHczNvMGIyc3FIbGNPd0h4UUtPWU9FdnhCS1NSaThUalNLYURnb0NMX0N3WEVyOEpERjcwQdIB0AFBVV95cUxOUmR4czJxaEtHUnJhQUFrRGtnbGZHdE5rbUlLNElTYy1yZnRjWl9SWHVQTTFMcVRqaV9uT3lVcUVFMm5YMGsyZ29FNDh4Rkw2THFDWmNWZnpLRFlLZlgwMWlPcllES2pJaDJTOHBkek0tNmdyc3F3YXBTMl9VaVJvV1IwU195T1FVdkpRcW85eS0xbGI5dFMtemdUbTJpd2JxckxoRG5QcjNJalRBUnJqckcwSmwtdklITzF0SDdpVDN6WktwLUhPV0dOckxDeXVK?oc=5",
-   "date": "Sat, 05 Dec 2026 19:09:44 GMT",
-   "vu_le": "2026-12-05T19:30:36.634734+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV2RFNnNLdUlVZTBFZGh1VzFmbHBKUTVCMlBjMV9KOGRpYWZZVUM2Z2lWTk50Si1qd05hNmZOdjVRWUxyVENrMEdSWXo0YmE0SUpQSDdCZUJFNml3UEhnUGVTSFU2c1laUmk0QjJlZ1AzYVpuR2owY2NKZG9uM1pzUm93alRKQmZta1Y5WFdDdmR6U25DMGZ0NFNSQWZ1TjIzcUlRY2hfa3k0bmp3?oc=5",
-   "date": "Sat, 05 Dec 2026 18:16:01 GMT",
-   "vu_le": "2026-12-05T19:30:36.634734+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Is Up 45.8% in a Week. Here's What It Has to Deliver Next. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLUJOVnk3WTRNOEVVN001ZWpzTzhZdldnOEhVM2duOG1hUGhkYTN6S0RJUGdWckZlYTZLWUo2Y1dpTVBsQXZaU1g0VUtXcjRDXzRRRHM3UHBxUlRuLUg4eUlkWVlNUTRwb1N0QTNfaWNSaGNGa1Q1cWEteEVFdDN5S1ZpNTJyMnlwNVpFdGJWUi0yOXJaMEVtb21IYldESWczaWpmbE9kV1NhVHBObFVuQU9sUDFscDNabjZqWFBkdWx0MktNSUFUeTl2Y2lRMGZlc0V3VW1BX1BZZGw1YXR1aDJjQWY?oc=5",
-   "date": "Fri, 04 Dec 2026 19:42:15 GMT",
-   "vu_le": "2026-12-05T19:20:34.895814+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVI3dWVZZTJIWUd1T25va3lpNloxcWNxVnM3RnBicXpERURGbGZLSHhOSlZ2RUxMbklDYTVKUEEyODN6QWthb3pFQUZHR1VKbGhkeUFvNUlubUhCQlBWZmRTLVFBQUs3YkZSdkRIQ0FtUlIzSG9FNFVlbWtqRW1qMDFQY2xraVBkRVBjQXRSZno4MlprdUxhVU91Zw?oc=5",
-   "date": "Fri, 04 Dec 2026 23:17:02 GMT",
-   "vu_le": "2026-12-05T19:20:34.895814+00:00"
   }
  ],
  "erreurs": []
