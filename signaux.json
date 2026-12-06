@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T00:30:36.071280+00:00",
+ "mis_a_jour": "2026-12-06T00:40:36.793171+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40063.49,
+   "prix": 40012.16,
    "devise": "EUR",
-   "jour_pct": 0.41,
-   "mois_pct": -40.84,
-   "volume": 10.50591889,
+   "jour_pct": 0.28,
+   "mois_pct": -40.91,
+   "volume": 12.14627413,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+   "date": "Sat, 05 Dec 2026 23:44:05 GMT",
+   "vu_le": "2026-12-06T00:40:36.793171+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Bitcoin slumps 10% to fall below $50,000 - The Daily Ittefaq",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DMW5sZnZuZDRUUUJXLWZpQVU3aG4tdkZVMXV3VzU5ZnhtZGJFbVNXZ0ZfSmJCektrUWFXS1RHNW9uQkNWa0Y4akVsYnR5cldNQVoyMjlLRjNuamw3ZTRTTXRoUWpQU1YwajZBeThPWlA2VG45NXRrVWh6dDA4QdIBgwFBVV95cUxNUDBlRG9vRXplNklHbkc2YWQ1OVBRRGhSQzZ2YkdzNHl0bnNWWVhsSEwtaGZsRVR2UzhsTS1FbmVWdUpTTWNQck5ONlhISFVOQ3czU25UOVc2UlVVc1RJOHJmbW9QcTF6Ykp3YjJ5T0d6OS1RbGVWUWdDU3JCaUlTNWxPMA?oc=5",
+   "date": "Sat, 05 Dec 2026 07:19:21 GMT",
+   "vu_le": "2026-12-06T00:40:36.793171+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence - TechGig",
@@ -6453,20 +6467,6 @@
    "titre": "Zeta Global to buy Tealium for $525m, less than half its 2021 valuation - PPC Land",
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOUY3WEZJVXBPanVkUU9TYk04c1BIOU1iQ3pCOFd4R2pCb0pwbm9hT2pOT1FBOENnMGZfSW1qWlBpdjV1ZkQ0MGNLMEw3enlndnQxMC03VTJOWXZIRThRQ2dGWnNGMS1WVktkRWR3TEc0WVE4NEdXRVJ1SWMyYk1JaEVpdVJ1SjhUZjFnUUNKY3c?oc=5",
    "date": "Fri, 04 Dec 2026 19:09:47 GMT",
-   "vu_le": "2026-12-05T14:40:36.933233+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Irish Support for Bawag’s PTSB Deal Could Lapse With Higher Bid - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejJGQmotVjR5dVM2TDVGTC1aaDVtTDhMSW8teWx6VEdMaUtBMHQtSzNmOTVqR0VINjUxdklMalZHcVY1d3BXUHdpWlVwbHVYSHFiSkJxOU1LSzBJdkx2VjRQTzF4S3Y3YW1jd1BKb2lSeGd6Zk1Id3hDN2U2UlE0MkRQRFpLLUJ3YmNVM0VFb1NoZWlUZzZQalliVlVzbmZjS1E1R2M5NnFTTUZheHlkTlAtN0I?oc=5",
-   "date": "Fri, 04 Dec 2026 16:31:28 GMT",
-   "vu_le": "2026-12-05T14:40:36.933233+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZTNvdmFhOE5RTDdhTTBnRllkMFRuU0xFcmxkYl9tT1dFb0NKZmJUZFI3dXQ2ZDlYNFdvdVVQYkd2aUZHRjIyVXE3MXlXbDB4Q3FqZTB0RHNNaE82VDJvNXBZWFNpdXNIX2V6cWZRTXAxM0lOanBxaVRqQkdEc21WWU9Cam9XWGZBallCdmo4YjNCUlFWS1ZORHBBTm8xYThFZUJUN1pDWkxsejIzc2hJbjhTNS1qSWlsWEJ3c0FSbTZkSzN3LUhwZm5n?oc=5",
-   "date": "Sat, 05 Dec 2026 14:28:51 GMT",
    "vu_le": "2026-12-05T14:40:36.933233+00:00"
   }
  ],
