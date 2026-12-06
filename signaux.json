@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T02:50:35.479106+00:00",
+ "mis_a_jour": "2026-12-06T03:00:36.329042+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40595.21,
+   "prix": 40497.48,
    "devise": "EUR",
-   "jour_pct": 1.74,
-   "mois_pct": -40.05,
-   "volume": 26.26352207,
+   "jour_pct": 1.49,
+   "mois_pct": -40.2,
+   "volume": 27.24826463,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Corsicana Daily Sun",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPNFV3MHBhOEdxdVF6c0phalFKZGp0X2pmSnRER1V3Z3hHSkUtbUFfMXQ0ay12cWpheHBPMGhkNVFYbUhOb2s2eDZvc2NoQ09FYTVkWmRzS3dXcW8zWk9SZVIwYmxGYkktZ1hzUk5MV09FcnY1YzhraVJTc2tEQl9KdTdLdi00dExHeHpiVmNwNl9BUGh2WlRERk9rMG5UN2lINkNIVFQ0MVpuOGJ1V3l2N3NuYnpsTTl6ZWpnU3YxNWQyaVpiRVVSVjJaSk9MWFJNYzhOc0RNU0JtX2NiMjlMN05rYURYSTFYMmdRMEdpZlkyUzhWVW52MFQtLW5POUJCX1pn?oc=5",
+   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
+   "vu_le": "2026-12-06T03:00:36.329042+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "MAM Forum : la confiance, un capital qui ne s’achète pas - Forbes Belgique",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaHRvS0dCbktqY3NaWTYtMk1uMEdaTUhqZnoyb2RqVlBKakxjeGpiUkdyMlB4amh2ZFhiLUVRRHZ4RkxxMk9ocVNrVzdPZVI3R2ExdDRGQkpHaXU2NXdFMEstdktuYWZRajNVbU1XYmNDT1h6cXllQ1N5bXh5cTFGbXY5OGh6eFV1b05ZdTVIZlhUdw?oc=5",
+   "date": "Sat, 05 Dec 2026 06:17:26 GMT",
+   "vu_le": "2026-12-06T03:00:36.329042+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "are italian markets too relaxed 2682692016 - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQmE5MXNSVWhrVldtUlBLb3VQVHl1TGRJX1poYXE1U0plZW9keTd0Y3lVaGp4bDJQdlhyc2R2YkcyMy1JckdhY2FSNmNLU2wyQ1lCUmttell1cTVrMzE1RFlyQjBjY1JRS2dMOVFwWldYU2Y2TE00ZUJUM2NZLWpaaWVHdDVtd2dTTTNKU3Rtaw?oc=5",
+   "date": "Sat, 05 Dec 2026 11:09:43 GMT",
+   "vu_le": "2026-12-06T03:00:36.329042+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Proposed Lukoil Asset Deal Could Generate $3.5 Billion for United States - gadget.qoo10.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb09wSTVqWmxuZ0xpTlRtb1NRSU5maVRudEUtN1hqd1hRVUZpLVdSRkxtbWNrVUNYbW9ONENrUEhxLVpieFVEeWoxclVIOGNrS0QxcXZ0MkFueGI2QmhkcnRJcVVyek9BdUVmOTZuYzNXRFhfQ0FDUkR5NWhFY004X0x0MkdZY3RT?oc=5",
+   "date": "Sat, 05 Dec 2026 23:16:35 GMT",
+   "vu_le": "2026-12-06T03:00:36.329042+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Brazil shares lower at close of trade; Bovespa down 0.08% - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa1NEa2h5LTZOalF3Uk40VTU4R2R1Y0EyMEVrbDdVd3Nub3U3dkplUDAtWVNUdTluM2dVMDZTampPT01SOE9JT0RiM1EzLW5NekZhOEZXdWQ1SlFGVjVoQUZST1JPaEdwRmw0Y3BXYTg2LXlhTTBxb0dLcnFCY0o5MG1vYzJzSnRPNXNXRGRrVFZmTFM3M1pKa1p2akp4V09ieWcxZjRSdmwxbHJOalZn?oc=5",
+   "date": "Sat, 05 Dec 2026 04:31:35 GMT",
+   "vu_le": "2026-12-06T03:00:36.329042+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Enrichment Broths Market Forecast to 2035, Driven by Food Safety Testing Demand - IndexBox",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT01WQWI3SzB3MEtYREM5VU4zcTlFOXNKRkEwdHpraVZfRzl0REVSQjB0WHB5My1FREVvLUN2VTdiMjZLdC1CTjRkR0F1TlU2SXJ5YkZ2ZDNWWmJBNU1QbzBQejJmbl9Ca0VweUFwcWN3THRqZGIxU2o1U3BVX3N5bnpRQ3UxNVhhaGl0RWlWVDdHazdpWEw5Z25WVGlCMmhNXzEyOWFaWmtZb3NH?oc=5",
+   "date": "Sat, 05 Dec 2026 05:21:05 GMT",
+   "vu_le": "2026-12-06T03:00:36.329042+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Raghav Productivity Enhancers schedules investor meet with WhiteOak - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZGJzTnk3RllLSGNrZ2tPMUlGM1ZoRFBzU2Q3bjhPLXpIYlM1M1Y0d1NYdXBtWFVfdG8xYUxuYUxSbGlNN2sxbFp5ckpsQUc1SU9BVDdmcmhJckxVVHEzVTI3V1gxRmpWcTFIeHN3WGlCWXR3bFo3bG5QX2trb183aWZqUVVNelBaMVVwR21kSThDUFRMVnVYZ0U3TWdSMlllUllmV2t4MUFqX0xPMTQtVWpXWENsTy1OOTlj?oc=5",
+   "date": "Sat, 05 Dec 2026 21:45:00 GMT",
+   "vu_le": "2026-12-06T03:00:36.329042+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Aegis Critical Energy Defence Corp. (QESSF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92ajBRQWZDSlNSYTBFa2RkalRVdHRPcDRrRDJLVGlFQ1dPR2VhNDZZbWFoZXJhVWQ2bG1TV3lIU1JqMnZWX0MtMFBnNTBrZ1N3RFpn?oc=5",
+   "date": "Sat, 05 Dec 2026 06:35:02 GMT",
+   "vu_le": "2026-12-06T03:00:36.329042+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -6411,62 +6467,6 @@
    "titre": "Après la BCE, Christine Lagarde prend les rênes du Forum économique mondial - Yahoo Finance France",
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZFdFSG9XMlFSUmM1UmNCTEZ4S2tfWDA3LU9na3ZOWEFBbEo3RXg1Z3NWMTNRSHBLOTJxVkVIdFpTWDdMZHBJZHVkTDRTcnBrNFB2R3htOUo1WWhUMm4wb0UwbTJEeE1US01Bb3c4cGNjb1ZhbHZNYzFHTjFDODBjU1JfUkVHWFZ2dWpXbVZVTlphMXlnck1Iag?oc=5",
    "date": "Fri, 04 Dec 2026 19:20:14 GMT",
-   "vu_le": "2026-12-05T16:00:36.207712+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "TITRES DU TRÉSOR-Les rendements des bons du Trésor américain reculent alors que les valeurs technologiques s'e - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPY1FLdDg5OUdVMEo4a1hobTRiTE1NQTBjQ1ZXaFRNdUd4S3Z3VWQwalpNN1FEdzNvRUFZeHFLMHIzTWIxVldzaEYxVXB5MXdLLThLbEZXUEZaTlVrd084ajYzWG40QUxscVNQSHZpRlotb3JiSWVYeVloTkgtZDNSNkR1LVAyTUZUdENMQjRrNUNWaE5vY0VMTjNlYWZiRnoya0pGN21DVy1QZ1JjcVBvdlNUSXphY3paVFk2cDlmRTV4X0VJUFRuVkFFMl9ldXBPelN5MVpURDVZOFY5OXR2dTUxZTFUemRRV0FuTzdQcUFuRkNwWkN6M1htMW93dHdGSUJuTzZoUUFYV1JWaW1yV19reG9yLVhrZ0gtZDJyLUVxSzN3NTl3Rm81UVJWd1BWbnhkTFFxRlh1TWtSRmRJbmc0QVcwcWYxN1hSeGlESWh0N0lQZXQzNUxybC1UR0VQd1k3YjB4MXhIbHZZdkw0aUNkWVAxbEVKNWpQYi1B0gH-AkFVX3lxTE9jUUt0ODk5R1UwSjhrWGhtNGJMTU1BMGNDVldoVE11R3hLdndVZDBqWk03UUR3M29FQVl4cUswcjNNYjFWV3NoRjFVcHkxd0stOEtsRldQRlpOVWt3TzhqNjNYbjRBTGxxU1BIdmlGWi1vcmJJZVh5WWhOSC1kM1I2RHUtUDJNRlR0Q0xCNGs1Q1ZoTm9jRUxOM2VhZmJGejJrSkY3bUNXLVBnUmNxUG92U1RJemFjelpUWTZwOWZFNXhfRUlQVG5WQUUyX2V1cE96U3kxWlRENVk4Vjk5dHZ1NTFlMVR6ZFFXQW5PN1BxQW5GQ3BaQ3ozWG0xb3d0d0ZJQm5PNmhRQVhXUlZpbXJXX2t4b3ItWGtnSC1kMnItRXFLM3c1OXdGbzVRUlZ3UFZueGRMUXFGWHVNa1JGZEluZzRBVzBxZjE3WFJ4aURJaHQ3SVBldDM1THJsLVRHRVB3WTdiMHgxeEhsdll2TDRpQ2RZUDFsRUo1alBiLUE?oc=5",
-   "date": "Fri, 04 Dec 2026 21:02:15 GMT",
-   "vu_le": "2026-12-05T16:00:36.207712+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump Initially Demanded 50% of Nvidia’s China Chip Sales, CEO Says - Newsweek",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZnVmbjM0bHZibjk0MmRiS1UyUVluNFk0Y1BOVVlmWXktaWR0bW14UUQyZzdHNkNXRGJhVHVZRTRuSXZ4UE90aVR0ZnlBYkRUZno3Wk1mQ1MtSE1tUkxLdmZDRFdKMzBqYUVDM1JFOGkzVXpMeEQyRXhXMXF2aDhTenp0S18xS1ZTc1Z2ZlVPZFRtOXlfVml4dDVBY2JlRzA?oc=5",
-   "date": "Sat, 05 Dec 2026 14:17:00 GMT",
-   "vu_le": "2026-12-05T16:00:36.207712+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "UiPath Stock Has The Bull Case Changed After Soft Revenue Guidance - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZW9UME45V0Z0Rm5Fc2JScGROV0FEc1RzTlE1WkNDa2FILWE5VXllNF96N3hPY1hkSjNudlQ0VkQ5M1FHMEc0UzJMdkFreWsteGVQVGwyLURhaWJNMWx4NmZMRzBiVzZKbzd4Nkk4M0pIT3dLS3pLMFNLbUVZcG1uYktFR29xMlg3N3dUanM1d1dUbmNpMmdtbTZuYW9VREZHb2o3THlhU1czWnNvV1RDcnd0WHRfdjhLM29IaG5DSFBjeEJ2NFHSAcYBQVVfeXFMT2VvVDBOOVdGdEZuRXNiUnBkTldBRHNUc05RNVpDQ2thSC1hOVV5ZTRfejd4T2NYZEozbnZUNFZEOTNRRzBHNFMyTHZBa3lrLXhlUFRsMi1EYWliTTFseDZmTEcwYlc2Sm83eDZJODNKSE93S0t6SzBTS21FWXBtbmJLRUdvcTJYNzd3VGpzNXdXVG5jaTJnbW02bmFvVURGR29qN0x5YVNXM1pzb1dUQ3J3dFh0X3Y4SzNvSGhuQ0hQY3hCdjRR?oc=5",
-   "date": "Fri, 04 Dec 2026 18:10:23 GMT",
-   "vu_le": "2026-12-05T16:00:36.207712+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Allegro MicroSystems (ALGM) Stock Could Be Cheap On Its 14% Three Year Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRFR4ajZpblE2dDdLRXhQZmhVQ29MR2FSc1JTd05rZDZfV0xQaFlzQkpCLU4xdzl0b2pQNGdLYUwzVmlwR0pUaGtoNVdRM0t1b09QbFJ0cVFRZTVtMzY5UV9UUEI3YVEwMWtpb190bG96YXA4dkNVZFFEZXpIVlVVSVBwOEVjZzFlUEVpUlREM1FGRUJ3dHhtN0RNRTdOUll3RWVQbHBsa2I1WDQzMlVRX251UzhZTHg2M0ZzRkszN0lnUDlZTTRrNFR6Q1ltcTBURndIR2VpS3NaWHF4V3fSAeMBQVVfeXFMTTdBM0RCZUh6R21leUY4SkVzb2dST1IzcE4zZjkzazJ5R3BnUkJKbHNKOUZyZFJRdml2bzFMSFg2ajVEMzFNSGdsRUZ1SGczS3FqaW50Q0l5YVdnSmd5YlVQcUVIY2IzM3EyQk9kejFJWmlRS3RVNHBQTXJxbzJiNk10Q1U4bFBGT3hwRDRaaXdyZDdILTdkVkt0RkZ5d09FdVNfaVZKVGI5c1pJNUdDQWllSHFhdU13UzVQUnBiMDVsbnlNR0tkdkN1cE9xd1VnR0hvSGhZUzFjc1ZJcmE5RUhUdTA?oc=5",
-   "date": "Sat, 05 Dec 2026 15:11:01 GMT",
-   "vu_le": "2026-12-05T16:00:36.207712+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "US stock futures slip as Qatar mediates US-Iran talks - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMGJEaVBrNlRSTGRuR01OcU1ZT0tucHBoUjFZUS1wSTBjY1pXSS1iNHhYZFk0VzlDOEFGOXNuTG54LS1nVVdDZlFhUkg5OExVQWRRN1dBM1ZkbklqUmtuUU56RWJKQU8zTnVNTm43eDBLT1AycVd5V3JXNFlmZkdpaVBZWERJTXNrc0Q2aXVUUnh0bXZValpOM0V3WlVWb1ds?oc=5",
-   "date": "Sat, 05 Dec 2026 08:58:18 GMT",
-   "vu_le": "2026-12-05T16:00:36.207712+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Strategy’s Bitcoin Mark-to-Market Loss Nears $28.8 Billion - bloomingbit",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03WHdldkpCcWZ4MUxOMFdFV3cyamNPQ3JnVldYYzV1WUZ5ZzYzTDNXbTdqOE81V2xJZVVBODRlb3ZqNkhfMGhTRWhNa3pwUzc4SUtLTg?oc=5",
-   "date": "Sat, 05 Dec 2026 13:32:37 GMT",
-   "vu_le": "2026-12-05T16:00:36.207712+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "CryptoQuant analyst warns quantum fear may deter Bitcoin buyers - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hbUVZMVI5NHdRandVcVZUN1paczVhOGRqNllYLTFDQ2xLWEQ2eVE5dVltNTg0TmY1cWVNVGVLOEpXcXk0dW43TlA3YS1scnF1bW5mNGtHanI0RXE2WE9uMmUwTHlzSUlkYkhDUWRncFl5c3lTT0ZxQWRGSDI?oc=5",
-   "date": "Sat, 05 Dec 2026 15:14:33 GMT",
-   "vu_le": "2026-12-05T16:00:36.207712+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin sheds over $50 billion in market value after false Satoshi wallet alarm - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qaWNJa3FCeWk3Q0RHci1nemtsVXU4Q29jVy1HWXptZ25sQTRsWVR3OGx4dGdPbUFVd3Bzc1ZMZUUtUmN5bmhscG5uX3Y2Zmw1NldzeGNHaUhDa0M1SFptbmFXR08xUXpHMW5NZlVpTEVwemVXMEdING16dDU2dw?oc=5",
-   "date": "Sat, 05 Dec 2026 14:59:12 GMT",
    "vu_le": "2026-12-05T16:00:36.207712+00:00"
   }
  ],
