@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T01:10:36.026519+00:00",
+ "mis_a_jour": "2026-12-06T01:20:36.325533+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 39796.38,
+   "prix": 40314.63,
    "devise": "EUR",
-   "jour_pct": -0.26,
-   "mois_pct": -41.23,
-   "volume": 15.97615926,
+   "jour_pct": 1.04,
+   "mois_pct": -40.47,
+   "volume": 16.78894306,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Stock Market: Will the Crypto Crash Spread to the S&P 500 & Nasdaq? - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZEN3WmdJNUJXX3ZxN3RScHF3eDVia3ZuOE4wRUItUkh2aUxpVWFrWFZRWGpBd2VpWnJST2JXS2JXcDZERDZMZ2JZY3hXV3ZaQjZETVJLVXN6dFlWYXltWUo0ZXdMRmplVVZCV3RVS0NrQVozV2l4cl9RM05qOHZrRHBkdWc1dndUTUVVY3FKVU9WdGhtM3JUbGlYdjZKVGh3ZnIzQ21fMlZPdDFoTTY1OWln?oc=5",
+   "date": "Sat, 05 Dec 2026 17:44:04 GMT",
+   "vu_le": "2026-12-06T01:20:36.325533+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Sandisk 8-for-1 Split Draws Attention as Stock Jumps 316% in a Year; Wall Street Sees 138% More Upside - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ib1NnZGVnRjVJYWxVdlJYbjdMRTZJQ2Y2WTlvV21COWVTN3dPbzkyNWdUSHZhbEdsTnlsUndQWjdveGw0bnpBRkNXalc4S05KVTNPMG9SbzRrQnRTMUFTTHdTSVljSUlXWVVyZWtYWmQ5YW1XRVE?oc=5",
+   "date": "Sat, 05 Dec 2026 15:05:00 GMT",
+   "vu_le": "2026-12-06T01:20:36.325533+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "OpenAI revenue miss triggers selloff in AI stocks - CoinDesk",
@@ -6453,20 +6467,6 @@
    "titre": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
    "date": "Sat, 05 Dec 2026 10:52:39 GMT",
-   "vu_le": "2026-12-05T15:00:35.465870+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Grand Theft Auto VI’s lessons for Chinese gaming giants NetEase, Tencent - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQjZXeXNEZm03YmVzR0trc0wwMERVSVlreDVPZUp4VTVoS3ZfNUR4M2tnNGxpcHVwMnRIRE1XWUN6R25MV1l3LUFXOF9QMFhvRUxENEVTNXNGeGpUVzJVTENZd0J6QWY4TEVReFF6dnoxTkQxYnI2V1gzQjJocWRMYU1yWk9yOFdQalVTX3g2aUNsbFZZOUVfazdaUWZIX0RzeEVPTkJLSEROWkM2bFZzejZvSkFnQm8wOU1FWNIBvAFBVV95cUxNQjZXeXNEZm03YmVzR0trc0wwMERVSVlreDVPZUp4VTVoS3ZfNUR4M2tnNGxpcHVwMnRIRE1XWUN6R25MV1l3LUFXOF9QMFhvRUxENEVTNXNGeGpUVzJVTENZd0J6QWY4TEVReFF6dnoxTkQxYnI2V1gzQjJocWRMYU1yWk9yOFdQalVTX3g2aUNsbFZZOUVfazdaUWZIX0RzeEVPTkJLSEROWkM2bFZzejZvSkFnQm8wOU1FWA?oc=5",
-   "date": "Sat, 05 Dec 2026 02:10:34 GMT",
-   "vu_le": "2026-12-05T15:00:35.465870+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Margot Robbie’s Barbie 2 Gets Official Status Update From Studio Boss Following WB Merger - ScreenRant",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMkFrSUVaWlNaVVJnRnJqMWtINjF3RU9FOU9sNHNkSUttS3ZfdGJ5TnNlSlZOSU9EVkJnSWE0MU1hWGJ1emp4SmlPZTBPN3gxb2ZENGREVG9RYlJJRFZxcWs5eHpfcEhPU1ZrcUtKSmtBY2kyVDNFRjZyMTlPclVqRjNRczdGamc4YWJIXzdtcHhfem5YNDFteHJzSVI?oc=5",
-   "date": "Sat, 05 Dec 2026 14:45:18 GMT",
    "vu_le": "2026-12-05T15:00:35.465870+00:00"
   }
  ],
