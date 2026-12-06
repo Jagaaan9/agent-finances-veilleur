@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T05:00:34.387364+00:00",
+ "mis_a_jour": "2026-12-06T05:10:36.198629+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40783.04,
+   "prix": 40616.86,
    "devise": "EUR",
-   "jour_pct": 2.21,
-   "mois_pct": -39.77,
-   "volume": 34.30256328,
+   "jour_pct": 1.79,
+   "mois_pct": -40.02,
+   "volume": 34.73690876,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Opinions de Farzanahameed01(@Square-Creator-a2b5428a04f94) - Binance",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ReTd5bkc4OWw4cS1BNGZQWHkzYmphSUdUcmtrcDZpODJPQkZsaFQzai1STUlKVHRYQkIwbUNPX1FwUWVOR1lBckZqMVVJWXdHYnNCYWNZbUQ1RFhnb3RReFdqT1Z3cGdf?oc=5",
+   "date": "Sun, 06 Dec 2026 01:28:18 GMT",
+   "vu_le": "2026-12-06T05:10:36.198629+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHEzODhHTUg0Z3NzZUhnV2FxNHJLMG5lNktia0hOaWZmSWoxSEVrVk1GS2kwRkNyZm1JU3J4OUtQWEswWGIwM2t4SFQ1RUwwRC0yWWpDZzF4YU16Wm9TemkzUXY0NU1hRDk4Z2ZZQ1p4YWoycXFsd1NSeWxhcXh4WjNjRk91UzdoemhPR3VWRE9Mb3VQQk1wUGpxVDlLd29wbGotdG55dEV4cVZL?oc=5",
+   "date": "Sun, 06 Dec 2026 05:04:32 GMT",
+   "vu_le": "2026-12-06T05:10:36.198629+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QTTV1b2RQZVFaMVMxdW5rSnNuZm14Vm94TDJyRktmbm03SkFTZDRWbmM2MXBXV0loN19nUmdzaUFLc25FaE5nOWFlWHZNOUY3QlE?oc=5",
@@ -6453,20 +6467,6 @@
    "titre": "Anthropic Stock Analysis: Wall Street Sees 20% Upside, but Can Claude Justify the Premium? - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNejlNYXdwVm9tOXlER09TYThpUTFvTG1LYmZ1U0N2TTRpV01QVmY5OF9oWDlNWTFRdDBTTG9OemNWQTlfVENpdGFfMGx4UEl1X2dtNzh3SXdwWEREcGRsbnczU2Ffbl9qclYycUxiYnlxYjhReVJEaHdJTnp6YXhYdjhjcl9qM3dfRFl2NXc1VnIxcWhaQmpzeHlkb2NtX3hzQjB6bTJQaGZGckRjdkl0WTk4clAwOGNfMks1Qm1iV2IxNjd2XzJHbVhxNVBfcmI1ek5zNG1uMWlHdnk1VUJvVm5xbWx2ekVZYXBPZHNDNm8zN2VheTgxT2dwbUVWTFU?oc=5",
    "date": "Fri, 04 Dec 2026 20:21:25 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Price Rises 36% to Overtake Tesla, Can ANT Rally Sustain? - The Market Periodical",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSW5ZWmt0V3pCQjhwbzBQWlI3ZWpCWGxVZUdGX3RHWTNtNzc5OExpXzNyTFJXZGlidW9RT0hXQnVaUkVFVHZpcUlyLWI5VzZDMW5vM3BZRWQ0Mlg4NkhxLVdPZS1CSjRpMzR5cjVRYnJJaU1NVEFEVnlzRHgxMk1Tclc4Q1VDTFJDMjJTZ1JHZEQ0SlBua2lyQklCUENJNjR6Z214TjQxM2NERVhfTDAxQ1ZCOHI?oc=5",
-   "date": "Sat, 05 Dec 2026 17:00:01 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L'emploi américain met un coup d'arrêt à la progression du dollar... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXFvSTFwdzlaM0VxZ0RCSElLN3pIUHI1RG1KYU5pcUgyWTBfckQtd0lzZkN0WFJHOU16WXpuZGRFdTcyTkFKQWpYN0FScEZRNnp1ME10MTFxZGExNzhobFZtX0Z3dFcxTGxnNjJJbDJxMEY1NUkxVnJnanhOckR6aTNraWUyR0VpOGk0eHNZZGgzMzIyVWVISkg3NFFBZEgxaUVfc21rSzE2NldTOGs1SdIBtgFBVV95cUxPNnJiY25tNk9hVF9MNzNja1R3TndrMXFCQkVwR2tGOG1oWTgzUXg5TW1ONW1oclRPck1LVmpXcG5KY1hjdGNSbl9kV2hPT2lOM0NxckZrVlZPNG1QZmRIWVdENEQ1cFlIYU50eWxpRzVoeTFOTW83OWk2OFMtN0FxOUFPbzMyRkkyMHkxNzM5YmU5M1EzTkhScmZLTVN1UUNtSFBpcGJJd1NEQ2VCRjNNVGFNTFA1Zw?oc=5",
-   "date": "Fri, 04 Dec 2026 18:47:00 GMT",
    "vu_le": "2026-12-05T17:20:36.784858+00:00"
   }
  ],
