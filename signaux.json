@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T02:20:34.818922+00:00",
+ "mis_a_jour": "2026-12-06T02:30:36.533345+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40366.2,
+   "prix": 40377.81,
    "devise": "EUR",
-   "jour_pct": 1.16,
-   "mois_pct": -40.39,
-   "volume": 23.6466536,
+   "jour_pct": 1.19,
+   "mois_pct": -40.37,
+   "volume": 24.92911254,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -3671,6 +3671,34 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "US Stocks Slide as AI Concerns Deepen Market Sell-Off - bsinews.id",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wYnRsNmJzbnlNQ2lsaGlJdWFHWDdGWUVPcnN0TENVdHRQa0UtbkJpSFVZX0c3LXJvRTNRYlpXNmtMWVFjdTlCRDlmdkQ2dEg4al8zZg?oc=5",
+   "date": "Sat, 05 Dec 2026 09:28:57 GMT",
+   "vu_le": "2026-12-06T02:30:36.533345+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Aux États-Unis, la Fed face à l'inflation et l'«exubérance» de l'IA - QUB radio",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEtlaktpLUZ5Rlc1dTV5S0N3R2VkdnFJblVyaDBHUWdjQlBvdGd6M0x5S05UTVVoTTdMRC1VMnZ1Q0tvaXhDTDYxcEVOS0xqSy1VMlpOb2RFQU1LWW1oU1RDS2kxZmNuWDVsMXQtWFBtbEh1ZVhVbm9wUGtySzlPRE9qeXNvUF9mOGFJNFVqYlFWZlNVOWRQUnBzVHZkZEVsbFRN?oc=5",
+   "date": "Sun, 06 Dec 2026 02:13:42 GMT",
+   "vu_le": "2026-12-06T02:30:36.533345+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le dollar atteint un plus haut de 2025 alors que les marchés se préparent à des chiffres de l’emploi américain plus faibles et à la trajectoire des taux de la Fed - VT Markets",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWtaRi1wWVFDVmZIVi12dWR3SzQ4N1NsQWNUbGlrdTdSWGdjZGp5NTNZSWhkdGJTWk5qUWE5NjlRZUUtR0EzR3ZSRk9sVU1xRnF6dnpjM1cxbHhLTXJITTJocnRzSnBrckp4TUxyUTR6YWRtQ21QWXhRZlhYaU5fbVM2VHIwYjVieUQyRTZmdDhyMEhybFBkek9iQ1dQbnVWNHFHZThRX19WWFQ5YzFEWklOUE1FX3ZicXczeGVuLVd1OHM?oc=5",
+   "date": "Sun, 06 Dec 2026 00:03:37 GMT",
+   "vu_le": "2026-12-06T02:30:36.533345+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Traders Pile Into Manifold’s $55K Bitcoin Market at 25% Odds - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aOU05ZlJHOFVCa2JURXd5Nk9XYXVCZTI3eWh2T2lfVjF1eTdmdWJ6TXRGMjJsdERxY3JGUWgtd1Bad0RpYTFyamd6ZEJiRUlFWnFFZEM1UEFxUTFjWFFPT0w3aGlUazltSi1Mb1pyVGpmdkZhNkJzaldsZw?oc=5",
+   "date": "Sun, 06 Dec 2026 02:23:09 GMT",
+   "vu_le": "2026-12-06T02:30:36.533345+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "BB Stock Falls 1.02% Ahead of BlackBerry Earnings - JournalArta",
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmhUUUhEZXhBVkxJaUtEbFQ5emF4T3NGNl9vT2U4ajJ2ZUh5Ymp1R2djR3g5RG0yV3FENU5Nek1aRnBnTlBOU2ItSndpV2ZBbmtkWVdFTU5hMks3S3JlVTQ5dEx1RDJaTE1hYm1Gc1RhTFRydm5QOHpxS2x3RU5MSm1rdlF6YzZKaVMyN05XWnRTbTZ1dmpfWVBPcmQ0eF8xWk5fYw?oc=5",
    "date": "Sat, 05 Dec 2026 07:57:25 GMT",
@@ -6440,35 +6468,10 @@
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc1lMbkozRE85dVpjY2lzSnZGSHRpb2gzTkw2YVlaZXAtbDg1VGFfdFV4RlhyZzdmclNpMklvNE1kMlVnVTVHZzBuc0tFdE1ScU9hNEh0cWZGTV90ODlvU0NTMDhDb1BVOE1WTEYteVZzMi03cTRoSDM2VndrS2hLV25VdzAzaUZsSGV0NktBa1E3akdUZnRvckF0dHFtOHVVd2tDcjFvclZxbmhPbERLSk5JLTByeG1KZUNkN1JWNkVvWFlyVnc?oc=5",
    "date": "Sat, 05 Dec 2026 07:14:47 GMT",
    "vu_le": "2026-12-05T15:50:36.449458+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout - Euronext Markets: Real-time Stock Market Data | live",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXhJeWFUS2MwaDNBM0J1NVNTUEYtLVhMTVhoOWJJV211eVpjQTNKZ21UMmtydFZFTUVReEx4WVlyOWk1R1FDa0FkNHBvV3pGQ09YaTVJNFpER1djN3NwRmx1TmFWNDVCa3VtR0ttU0ZYR183aXhXeWx4R0xjbkFfT3BsUHJjVFBidHQ3dGQxOHgzRFRxVHZmM3Rxdl8wcThQQ0pEWUVBYVFSZEQ1eHJwRUVzeXpNYWFzdTNFR1doaw?oc=5",
-   "date": "Fri, 04 Dec 2026 19:17:06 GMT",
-   "vu_le": "2026-12-05T15:50:36.449458+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How Low Could Bitcoin Go Before Trump Media Faces Another Margin Call? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFZCeWh1ZW90QkFBTmNXZjJwMW5qQjY2Und1OF80amd3ZTMwbkM1TTNFNVJSSHk0SVVESGR2YVRwTS15Vy1SVUttT2NvUWdBdXBjbDlFSlVmRVYzcGc2N3UtV1dXOE40SlJQZ0VrRFByYTlFY01rYUpCTnlWYktkZ0VJSnZsVTZQRDIzVjVYczNwZjVmMzhQbDhB?oc=5",
-   "date": "Sat, 05 Dec 2026 15:17:44 GMT",
-   "vu_le": "2026-12-05T15:50:36.449458+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock climbs as strong upside momentum persists despite overbought conditions - Traders Union",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZGNrMDRvcXlVdmtKT09lczJoamJ5S25NUVROUWpJM2p5Z3VOdHZ0ZGcxNWFCenRSQnZHZDVaeFBYU0lNWjg3TGR1YkY3cDg3anFRNnFlbjdaTDl5QmVlWDhDaU5wOW92S21scnkxSHFIWkVEZUxtb1NrY3VBS1FzVTZfcEJ6bFBsTmh3dW83YjFVWFMx?oc=5",
-   "date": "Fri, 04 Dec 2026 15:58:36 GMT",
-   "vu_le": "2026-12-05T15:40:39.797654+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Une note d’OpenAI privilégie le chiffre d’affaires à la croissance du nombre d’utilisateurs avant une éventuelle introduction en bourse - Unite.AI",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPck5fa0JQRVpyTWNRWElWWWowT3dEUFNvQmtCSnBOd05uNXdkUUtPRHVvTko5N2h6R0RWVTY4N0lsckE2UTk2d1RSZmpkcTdHUkt6OXBhaE95Wm4tbzc2NWU5bnpfTmduUDh1ZWxfNUxhV2lZNDhqaFNKTGpBSVhvNEF6eUlZVml6UVlGeTVrMUcwQVczNU1JNw?oc=5",
-   "date": "Fri, 04 Dec 2026 20:45:02 GMT",
-   "vu_le": "2026-12-05T15:40:39.797654+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Résultats d'entreprises: <urlopen error _ssl.c:1063: The handshake operation timed out>",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
