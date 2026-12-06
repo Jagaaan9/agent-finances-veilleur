@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T15:00:35.968177+00:00",
+ "mis_a_jour": "2026-12-06T15:10:35.203816+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42574.87,
+   "prix": 42748.11,
    "devise": "EUR",
-   "jour_pct": 6.7,
-   "mois_pct": -37.13,
-   "volume": 387.54590781,
-   "volume_relatif": 0.69,
+   "jour_pct": 7.13,
+   "mois_pct": -36.87,
+   "volume": 393.70184634,
+   "volume_relatif": 0.7,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed a les cartes en main pour relancer un cycle de hausse de taux - L'Agefi",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2lCWmhpN1FZUXdtbjhIbFlOZVpmUkpIc1dzZkpCVGtKMmZBaXJVUGxSM2J2eGxxRy01eVdzclZuS2JlcXMyN3VnQVRRSGU4RWdGbWg3d2ZZZHp4Y3czVkZPOGtBNWZGOVFfWm82azgxRURNbVZ0T1h5UkthU29xVEpKVm5Dd20tMWZMZExZbDBZUXpxNWY4RkoyNkV0S1B4UExuNkxESmFhanR3ZUFDWA?oc=5",
+   "date": "Sun, 06 Dec 2026 15:00:00 GMT",
+   "vu_le": "2026-12-06T15:10:35.203816+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Tech Sell-Off: The 1 \"Magnificent Seven\" Stock Most Likely to Double by 2030 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZEw2UmNmcDlET0ZpQTdNM1JaWGUyWm5nUnVpX2JrVzVfWEFjMGNkY29mTkhVY2k0UFhzTEZySTAxUE42amx2QVZtYWFFTkRnQUlJMzBTTzZETEx3ZWNKZ2pkOE9fOTVBOGhlWWQxdGcxZF9yMWdGckhzQ0ZjajdzMjlWb29WekY0bkFuYmxQN2lnY0ExdjA4Y0hucWpxek14dWphZVhybG10X3N5THlIaHpqbnlFRFY2cHJ5WEwyODRDUERLMkh0ekRwQUpndnBTX3Z0QUQ0Z2hfdXQ4SFNnWUJNQlNRRDByOF90U3JWQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 14:50:27 GMT",
+   "vu_le": "2026-12-06T15:10:35.203816+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Residential Washing Machine Market To 2035: Smart Features and Efficiency Rules to Shape Demand - News and Statistics - IndexBox",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONmx1TGtCeG14YW9sNS1ZOU5iWlVuUUdGVlozR1dNQXlwbHRIWmUxUEY0NUxKZW1uajlEdTM4Umc4US1aWk1pMWVUQU9LeUk0VWQ2aEQ0WEtVeGwzb2pFa05aU0FwdWQ0dnFzak1WRG02WWZiVlFsUlJRMi02UVpMQkZGUEQ5T0QzQ2FNbk9DUGRsb1laMVJzWkN6cFQxSl9Kd0t6SHU5Nkw1Qzk4QkdMbkpaYnJzc2kxclN0TlJiMGQxVnpEYWNHd3NRTDNhLVlDTHdTVnlUbGtJdw?oc=5",
+   "date": "Sun, 06 Dec 2026 14:46:05 GMT",
+   "vu_le": "2026-12-06T15:10:35.203816+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "À Paris, Raphaël Glucksmann joue gros pour son premier meeting - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxON3QyWFdPSWZLOEZ6OC1kdWdpOHBGa3NFUlF2MWlmMnpMaHhKdll3WlVHYnRYeVBxbWkzRGF3ZG10bC02Ullmb0JadHdqeENfV05HNjAtRXREaXpOZnQwbFJzVnpKWXNIMVpCcS1tSTVSOEhxb3RIMm5uUHpMSnJtVV95TElGTlhoQ3EwcXhMUWt5Y1RXNXJHYjdNX0tTYmNQZzZFUmF2bERtT2g0Q0d0ZmxDX1haYjJqVzlJdjk4VnE4SnY0UlFEOHR3bnlIUFI0STBrRHRwT2VYUU9LNlNxR3QyLVREM3hUd1U1SDh4MWs5Y3M?oc=5",
@@ -6446,27 +6467,6 @@
    "titre": "Cours de l'or la semaine prochaine : l'optimisme revient, le marché attend la décision de la Fed sur les taux d'intérêt. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM1Q5ZTdIYXBnLV85YnNDbFZTdzN6WUUtYVNCR0xJQnBjTkZKYW9CeXZIX3pyRzhPSmpxVjF2V0wyVUlBcU0zNzBpaE5uZkJ4NlIwOWJENklGQUllZlBSc21FbG1XR0ZYLUdwbjc3NVNjVTZXOTVlZkgzeHBSVFJtcFlmSF9zZGRUazE1dUh6anhSZnZDRU5SUjJVUWlkaDBVYnE4M2JnQzhPbWh6cDZN?oc=5",
    "date": "Sun, 06 Dec 2026 00:56:23 GMT",
-   "vu_le": "2026-12-06T01:00:35.540257+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Action GOOG à 281,75 $ : discussions Waymo à 140 milliards avant la semaine de la Fed - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40ang0MGdqV1Y4MXF6eHo4ZlhnT21iTVdnMndaZEFNU2M5c2VwSGowZWd5N1RXMnE1OXVMenlQUVJsTkxtZXY0Z041cFFtTGdROXlfZjA5QlhlNkYzYlRubnJNOTVfNnFtVDJqTC12bzhyM1M3OUpHN1h3?oc=5",
-   "date": "Sat, 05 Dec 2026 15:45:05 GMT",
-   "vu_le": "2026-12-06T01:00:35.540257+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux de change du dollar américain aujourd'hui, 6 décembre 2026 : Le dollar américain s'apprécie pour la sixième semaine consécutive. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdk95RFlfXzB0NEtITjhOeVVXUXdQTWw3QmNPaVpjTi1uZmhWRG9rOFB2cHEtd3h1VDVvZHpWWlJDSHAxSFNIMl9mak9IaFpMMHBrUi1PZmZEdTNlX0pOZHdqYXdtWjZDVThGUnJiN2ozUGNhVk5DQjNqS01JR3liVE1yQWYySmFxdHdwS214RV9HRlNDLUE?oc=5",
-   "date": "Sun, 06 Dec 2026 00:56:28 GMT",
-   "vu_le": "2026-12-06T01:00:35.540257+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzd1TGdqUlNvSVN3ZlRHay1ZUE5IbWNnX25SUTlPWmxSUUdmUVJ5bWVYMG9ZczBHQVNlV2lReVVFbDAtMlhmcHpZRjFnb2d0QmVHWWxCVEtKSFpOQlgxcV9vcGtMS3NIZ29NXzJQVkNRRHM1VHJJTGx2T3M2TlV0dGtra0VXaDF0aHBfS1lVMm44SXVrZGpteklJcDYyS3NhWW4wS0pxWmhUMHN1NHdpOHh1WUdoZw?oc=5",
-   "date": "Sun, 06 Dec 2026 00:00:00 GMT",
    "vu_le": "2026-12-06T01:00:35.540257+00:00"
   }
  ],
