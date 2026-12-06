@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T02:40:35.552714+00:00",
+ "mis_a_jour": "2026-12-06T02:43:54.883353+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40477.03,
+   "prix": 40520.11,
    "devise": "EUR",
-   "jour_pct": 1.44,
-   "mois_pct": -40.23,
-   "volume": 25.76579547,
+   "jour_pct": 1.55,
+   "mois_pct": -40.16,
+   "volume": 26.0520461,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "HDFC Bank Limited (HDFCBANK.NS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XTzhGSUFMZ1NyVWthWVk2cEZ3RHZQc0VuT3BxQTBWM3B2V2hIQTBBOENtV0loTTBwXy0tczFvQXEwZlRLTlVhS2hmSkdJb3hFX3JlSlJBTU1weTg?oc=5",
+   "date": "Sat, 05 Dec 2026 04:59:51 GMT",
+   "vu_le": "2026-12-06T02:43:54.883353+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Pourquoi les prévisions des banques concernant le prix de l'or pour 2027 diffèrent-elles de plus de 1 000 $ ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZE1zbkdXNjlyUDRRQkRYS3FZQXViTnItVWdVdHpmYWpyY1ZjRmpzNklnbG1LMlVLLVQyeEFiQndJS2MzcmJ4aF8yVUtuY2trSG5tSWhjZ3hCN3dscXRqUFJlTHdUcjBZZ0lhNXl3XzFKYXBkSm5Ga281a1JXQ1J4Z0xWRXhfV3NmOGc4eEd5dlFOVG8wWWZreXBRSHc?oc=5",
+   "date": "Sun, 06 Dec 2026 00:50:13 GMT",
+   "vu_le": "2026-12-06T02:43:54.883353+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Tesla (TSLA) Stock Price Forecast 2026: 480K Deliveries Beat by 18% - Why Did the Stock Drop 7%? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMUdETkhNaTA0YlpuQ2pIZkFqWmVzVTM2aTg5M2U5ZDRUdWJma0FfanA5Tm5FbkxLVnRCcUdXQWhQRUFYTUJVTTBoa2FCdUtOZl9FS3hfWFp5TXZRZHRXUlFxOWljeUpUR2s2NENqNXN1SHRGZ1NCejFYZjludEtGV3JYbG11QUZhX1Z2RTJjTDUxNG0yR2FnbFM3WGEyZ1p6QXQtTkZfNWVaWjZldlFCWWd6MUxrRHJxNnVlUVpRQ0R5Zw?oc=5",
+   "date": "Sat, 05 Dec 2026 13:52:07 GMT",
+   "vu_le": "2026-12-06T02:43:54.883353+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High. - TIKR.com",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qaWNJa3FCeWk3Q0RHci1nemtsVXU4Q29jVy1HWXptZ25sQTRsWVR3OGx4dGdPbUFVd3Bzc1ZMZUUtUmN5bmhscG5uX3Y2Zmw1NldzeGNHaUhDa0M1SFptbmFXR08xUXpHMW5NZlVpTEVwemVXMEdING16dDU2dw?oc=5",
    "date": "Sat, 05 Dec 2026 14:59:12 GMT",
    "vu_le": "2026-12-05T16:00:36.207712+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SEB Cours Action SK, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCeUwzX0lSYXdhcHhCMXVxNDNqaDBnQ3FhMWliV29PVUt1VUItc29HMEtlYTZRLXphUkpja2pvYUlsMzNaS0FFQ3ZmOVJTRE5n?oc=5",
-   "date": "Sat, 05 Dec 2026 06:21:55 GMT",
-   "vu_le": "2026-12-05T15:50:36.449458+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Marché crypto du 5 décembre 2026 : le bitcoin à 44 200 dollars après une vague de liquidations, avant la Fed - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa2NWOTdiRk1obGFLRVV1M0xnVHVZM0ZlbS1QRU0yVG1pTk14T3ZHVzlLNGRIYmxrSzhxQ09Bak9RMGhydVVuWG01REpwa2JpczVmLUZRNW5ZZVUyOE1qOW1CaG4zTllQWDBsMFBMbDRmeW1sS2l0Ny1DMjFsV3NudW1naEZYTDhxUXc?oc=5",
-   "date": "Sat, 05 Dec 2026 09:28:25 GMT",
-   "vu_le": "2026-12-05T15:50:36.449458+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia \"core strategic partner\" has links to Chinese military - شبكة تواصل الإخبارية",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nOW5uVExlSVBjdWF4T2F5eGdFRDVUNGZNTm1Ob0pWaTNyckpXUno3ak42THNFOEduMVpxRnFmZlVRbG9vYXBZcDM3Q3NtQ3VuNHhR?oc=5",
-   "date": "Fri, 04 Dec 2026 18:34:57 GMT",
-   "vu_le": "2026-12-05T15:50:36.449458+00:00"
   }
  ],
  "erreurs": []
