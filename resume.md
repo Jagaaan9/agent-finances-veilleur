@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43353.72 EUR, jour 8.65 %, mois -35.98 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43288.84 EUR, jour 8.49 %, mois -36.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week - Bloomberg.com
+- [Crypto] Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week - CoinDesk
 - [Marchés mondiaux] Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail
 - [Intelligence artificielle] Macquarie Stock And Other Lenders Backing AI Data Centers As Chip Curbs Bite - Yahoo! Finance Canada
 - [Intelligence artificielle] Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail
@@ -453,6 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Datavault AI (DVLT) Stock Still Looks Cheap Against Its Sales Base - Simply Wall St
 - [Crypto] Anthropic’s market cap rivals Meta two weeks after its IPO - Crypto Briefing
 - [Anthropic] Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing. - The Motley Fool
-- [Marchés mondiaux] Dycom Industries, Inc. (DY) stock price, news, quote and history - Yahoo Finance UK
-- [Chine et Asie] City of London Lord Mayor welcomes more Chinese firms to go global via London - Xinhua
-- [Crypto] 'The Price Will Re
+- [Marchés mondiaux] Dycom Industries, Inc. (DY) stoc

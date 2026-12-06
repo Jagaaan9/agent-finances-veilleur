@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T16:30:37.655930+00:00",
+ "mis_a_jour": "2026-12-06T16:40:35.196388+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43353.72,
+   "prix": 43288.84,
    "devise": "EUR",
-   "jour_pct": 8.65,
-   "mois_pct": -35.98,
-   "volume": 438.82692655,
+   "jour_pct": 8.49,
+   "mois_pct": -36.07,
+   "volume": 441.91816929,
    "volume_relatif": 0.78,
    "capitalisation": null,
    "per": null,
@@ -3671,6 +3671,20 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUxiNEFCSmE1dTIwZjZKU2NvOVR1amJDM1ItNmdKdHhtUjZnaUJwanNxUVlhcjB2SlBJTzNFY2hJTmlqc2FVdlVLYnF3bWV0ZmhMYVZUVVR4WVI4TUhPVFBlQUxORzB1dFpoT2tUR0s1WVh4Q3ZVM0JETnFMemF6d3hZRXhUMUg4WmwwNXF2anYzMW0wcTUxeGZPVVJvU1A1cGx0bFlHTmVhb3R2V2NHOWp6enM?oc=5",
+   "date": "Sun, 06 Dec 2026 09:50:53 GMT",
+   "vu_le": "2026-12-06T16:40:35.196388+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOci03U0dtX0RWLS1JLWpCUEEtQTExbkluTF9Fd3R0d00wWmotMVA1TlVXNlZLZGZRUkUwa1NFOXNva1dpbVFJZ3BJMXlXTFdVYVA3bTFrM3lhOG5VNFl6MEo3Y21YbU04OGl2OFZKWnV5OUo0RVJ6bktkVzNkTjYwa3g0TEVXMFlicW4xck4yZzU5cG5sOE5UV0JNeFdmWjlBaExUUGRadkN0SEhGWWVxRmN3NkM1elY0YUtNSUdLa2xhUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 16:31:23 GMT",
+   "vu_le": "2026-12-06T16:40:35.196388+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN0pTOUFXQm1iYzFNNVZsLVdpUnRPQ1dYSVJXRThxUE5ROUJaeUhUa3BJbl9HYmNuVlFLdXlaLWpOcTBMSFZuQWg0Z3YwcER3bFpsczJIQnlOVVJnYjdnc19VUHNoTV9VamZtaXpvSTRLd3JVNGRJV3RTNC1FMnl2U3JsTngtMnpyOUJaQ3k5MkY5cV81aGxJSVBURHV5UTQwcVhhYzJjUVZBa2ZEYUJ2T2dUbE1PT2J5TkkxMkdqTVZaQzlpWUJFelROMk5FTjdUa3NWOHRnZDU2QVR5MWlUSU15WTVIelh6TnlEQTZ0bXB5R0VTTmc?oc=5",
    "date": "Sun, 06 Dec 2026 15:18:17 GMT",
@@ -6454,20 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
    "date": "Sat, 05 Dec 2026 15:23:35 GMT",
    "vu_le": "2026-12-06T03:20:36.628375+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Oskaloosa Herald",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdkpxY2NGZnJGb3JfTlppQ0d4dWd6cGRqaVdJU2Y4THk3cUg1dE9DdE5uWi15QmRxbnBheXhyeGtVbTZmSW9iVHVfQTVGWkxiSkVhNFRRUjhUbmc5NGZrU2lKMm96d2FuZ21wY2tLQ1BNWmwwN3RqRUJlbEVuYVRVWjN2ZDRQbHV6NlFOSXRETW1WczQ0VmVCSDlqaTBPRmM2andpdFRQOXk5TU5ZemdUNnVWY21JZG9LZlBMNVhGM1Vvc0N3N2pfVWExZG1INlZ6UUhhTTR4UUNLU0h4OUpjc295dmhmTy05N3hTYUZwQklJOE95R3JqNFR4WmZaTWFjZlJvcUFB?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-06T03:10:34.641504+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stock trading widens, raising KOSPI outflow fears - Aju Press",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91WlJDcjFWam1QR1AzTExzUEJQWTZGdHhVbFNXNHZna0NQTk1fSTBfdkVBUXpQczJXU09zZnNJejlJcTlXQnZyM2tzekc0WWt2dGpqek43WTVOX0U?oc=5",
-   "date": "Sun, 06 Dec 2026 01:24:33 GMT",
-   "vu_le": "2026-12-06T03:10:34.641504+00:00"
   }
  ],
  "erreurs": []
