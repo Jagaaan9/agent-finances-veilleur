@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T14:00:36.627018+00:00",
+ "mis_a_jour": "2026-12-06T14:10:37.133585+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42658.12,
+   "prix": 42617.13,
    "devise": "EUR",
-   "jour_pct": 6.91,
-   "mois_pct": -37.01,
-   "volume": 360.76988225,
-   "volume_relatif": 0.64,
+   "jour_pct": 6.81,
+   "mois_pct": -37.07,
+   "volume": 364.58373948,
+   "volume_relatif": 0.65,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWjU4NllwWldvODZPbkRURTAwa09vM1ZuVXMzYW9NNFBSQ1RkbFB0Y0hESndIWDUtSWJoUUZKN2Z2dTE2MUdJbXhZcVV0ZkJLblk0blNuRm8wZE1xT0FKUkxmWTVwdC0yb1NSc2ZrUjFXMUxzTmk4THl2TFQyMXF4UXVGT3o1U2N5NGk1aVJtWW04cEdQclVhUHlPQ3h1RDAtd090RTFpYVhoX2ZGZzRVd2Y5azlxS3ZSemhUNlBJU0NoTHpHZVFSOVVRWjBzSEh3QjZGXzJiTFFTcWQ5UVF1Rndn?oc=5",
+   "date": "Sun, 06 Dec 2026 13:54:15 GMT",
+   "vu_le": "2026-12-06T14:10:37.133585+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Japan and Emerging Markets lead global equities as market leadership shifts in 2026 - IFA Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVUw5YURsNldfQV9xdjkzZHZRVTVSbExFSkYxQVhoNmFuMXFDa0ZwX3kxT0RvZ2V1LWJSdUxvVGo2cjZRVmxiOVRoVXpWNm1LbnVwY3pqUUNQUS04R09xSVhkbW14dVpZdkNFdUdVSUtFRGRfc3lVNC1SVzk2WmRmenlNemM3VUlLbWM4ZzBTQkZWajlsVWxsS2RVcTZzTHJIQm5fNk1ncy02QlJ5?oc=5",
+   "date": "Sun, 06 Dec 2026 14:00:00 GMT",
+   "vu_le": "2026-12-06T14:10:37.133585+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout - Axios",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE44ajg3eXhWRVNBYmNLWlB6Ul85UTNjdHMwMUIwR3hEMTBiSlVvVEVDX1dsRHY5bXA5d2FXYk9aM1g2c0lDdER2R1lvT1VfNkYzR2dvUEZfSnY1bVpLZzB0anJ6dXBUOW9mWDVXNkYxNkl6SG1Lay1EU2tOdDI?oc=5",
+   "date": "Sun, 06 Dec 2026 14:03:15 GMT",
+   "vu_le": "2026-12-06T14:10:37.133585+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "What the Anthropic IPO Really Means for the AI Trade - InvestorPlace",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQenEwOFloY256Q29HdjN1eHFZbk54ODdwMU80N2NUMlltUmpoTUlvRHN5Q3pnOUs5aFZtXy0xTWhNZDd1Nko5N2hlcU5vV2ZQX1R6T2V0UkRPd3NiN05XRDI3Q29EeHJ5T05CclZHdnd6bXVDN1NlU2phbWlYYnJLdFJ3OG85ZVE?oc=5",
    "date": "Sat, 05 Dec 2026 00:28:31 GMT",
    "vu_le": "2026-12-06T00:10:34.764986+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here's the One I'd Invest in Today - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV2tEWFRnSHBRZGVCemJsUm1zVTMzWWlMWExLT3BPckdIZ1lvbk5SREVMZ09PV2xUbWg2dU1iMkNvdkM1NmNMazV6N0w4SUpsVnhmWUk5dlFZXzdtNjhmcUZmeTBid2ZoVmluZ011NjZYUjZocnZlZzdGT2V5SXZ4VlZ6SUZMMGxMVngyVFpnTDFnTFhkYXhOSVBtdWlrTURqRFFYb29OZnVWVU1yMUJjeHRmbHcwdjZ3NWxnWGxJWmE0Nmx4NUFmMkJ4ZzYzSnJQb2FiYkhoYjBnY003?oc=5",
-   "date": "Sat, 05 Dec 2026 23:52:05 GMT",
-   "vu_le": "2026-12-06T00:10:34.764986+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Will Earnings Beat Change Leidos Holdings Stock Narrative - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcU5Sc3RQelJxU0pILXczbHBtT1J3cXp3ZklPOF9tVmNVTXQyWGVYcXpsLUNDXzhnMmVxNkxPTlJ4djNWZnhCWVQ4ejhTVlJzck5rMVFwZDRXenYzRU1OSGRNa2kzTUF5YjFhVDVQLS1kNm5na1piSmsxYVY1YVF0OFNmU3EybzVSdVB6YU5CWUFQcWFNU1ZTNEx0QmYxSlc0c2RNWFg4MzFrU0hlcXQwM3hxVkg0a3V5eVpGVW5ocTBTelY4YlBaU0hVLXU1MlZSUjRub0w1cUhYZTRR0gHcAUFVX3lxTFBxTlJzdFB6UnFTSkgtdzNscG1PUndxendmSU84X21WY1VNdDJYZVhxemwtQ0NfOGcyZXE2TE9OUnh2M1ZmeEJZVDh6OFNWUnNyTmsxUXBkNFd6djNFTU5IZE1raTNNQXliMWFUNVAtLWQ2bmdrWmJKazFhVjVhUXQ4U2ZTcTJvNVJ1UHphTkJZQVBxYU1TVlM0THRCZjFKVzRzZE1YWDgzMWtTSGVxdDAzeHFWSDRrdXl5WkZVbmhxMFN6VjhiUFpTSFUtdTUyVlJSNG5vTDVxSFhlNFE?oc=5",
-   "date": "Sat, 05 Dec 2026 22:10:24 GMT",
-   "vu_le": "2026-12-06T00:10:34.764986+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Bitcoin Clings to $50,000 as Nvidia Slide and Weak Jobs Data Rattle Markets - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2RTRJdGFBb1VkVklUUXF5RmtzQ2lFR3VXSTdrVTJ2SXhyYUpSR1BScEtBakZnOThxMjAzVDM1NHJlSEtDSmdINy1KOGF2ck91VmtTVnptTWx5bzdZbTJubjR0WTlvcFdqSjg1Z2c2bXZMekhvYXc?oc=5",
-   "date": "Sat, 05 Dec 2026 02:55:00 GMT",
-   "vu_le": "2026-12-06T00:00:36.255590+00:00"
   }
  ],
  "erreurs": []
