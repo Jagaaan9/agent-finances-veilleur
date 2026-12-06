@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T01:30:35.706467+00:00",
+ "mis_a_jour": "2026-12-06T01:40:36.328458+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40250.96,
+   "prix": 40296.36,
    "devise": "EUR",
-   "jour_pct": 0.88,
-   "mois_pct": -40.56,
-   "volume": 17.11116772,
+   "jour_pct": 0.99,
+   "mois_pct": -40.49,
+   "volume": 19.00360502,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Hang Seng Falls 1.86% For The Week, AI Concerns Weigh On Hong Kong Stocks - BusinessToday Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUVWRU0yUWJjNEwwRlUwMmFyNDN4RFJDejhGWkR1dlJmaFVpVVBHalBHS0VLSjVMMWlZNzVYSmp1Z0lDb3BHM0xrdE9JbEs2NngzRUVxdElWMkdQblV1MFJ5Nk5hQXZabWRDS3J1RFd5YmRNMVd0UGVOU2J5eHI1bFpQQWI0VXZDQUhYMlF5TUZiVGhJNF9WMGRYVTlYQWRPenpJclh4M19EcEVSdUo4NGVEcDBoeE0?oc=5",
+   "date": "Sun, 06 Dec 2026 01:30:00 GMT",
+   "vu_le": "2026-12-06T01:40:36.328458+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia core partner VSTECS linked to Chinese military and blacklisted entities - TechGig",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOGlJbG54OVotOGtXLWdoYWhtMTZkSHZRYjkxX09JblBSaHk4V0tLY0FOYWFYMnZLVnVEcUNfcDZmVDJobHBjWThZNXhzeXpOTWV4cC1uTjYyLVctUFNoYlVPVFRScnR3WEFkV0J0ME5LRWdGRVRHTGJGNF9Fd1g3N2tPSzVOcHotUFptWkNNY0xqX3VxdzlCYnZET2lKZXRTU0F6ZU8zZWNvbnc5ZXRvNXp0WTBVbXhfdDFvVUtFLUM2U0NOTEVsVVhTOGF4ZGJMcDl4MWx5WU5pZGVmODJBbk1CdzV3QWRIaGstZXJLZkgxNHhnMWxsbVppc9IBxAFBVV95cUxQQkxTbHRuS05tR0RJcWVraE8wbFh5UGdnWXRSeENrMTZNOEllWEhrdngyeTE2Qkp4TWpEbGQwWVY5ZGlleWFXT0ZpLWdVc2ZEcllJakJTdDBVbVZQLUphQndKT2VKZnZpWE12TFNLSWpOLXJyaHRNYzFUQXJLREVKMHdsVnMwZk5pam5FeDZpWEdzUTI1T0VCX214OTZuVUx5U0dab1VucFktdmFNeVRQTDFsSmdXRXJ6ZkFxaURyQTFhcHhE?oc=5",
+   "date": "Sun, 06 Dec 2026 01:30:12 GMT",
+   "vu_le": "2026-12-06T01:40:36.328458+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWENXVFo5TFdwU1ZXYUJpbG9uYlNUeTdPVzNHMElFdEZNNGVQLVhuWXVLRlJGZzc0X3g1OFUtcVRocWtySlpSWm1odHQwR1JoTkU5NVZIMlRnQnVIWUkwekpBNFhNU1hHR0xpRmdxV3J4TmFydVRCSkVpbll6c3VZc1daMFdHQ2hodkFmWVBWbzRObjU3UGl4Mw?oc=5",
+   "date": "Sun, 06 Dec 2026 01:21:00 GMT",
+   "vu_le": "2026-12-06T01:40:36.328458+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Markets end 3-day losing run as bank stocks lead rally after RBI rate hike | The Pioneer Bhubaneswar - newspaper - Magzter",
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPN2VPWFRDNFhfbUszbjMySUZGVlllLW9WNFp0QkhOenJldUYzclE3RFhsdkRCOXoxLVdFQkU3aEZwUmN4djRJWHVkNHBZYjBXMVZIcXU0Sm9ES3JmNXhiRGZkNVFycVJDMXF3X01nOVEyOU93S21PbUQ4bVVIRlpEU1pUUFlWenNXTjJZN2JuS1dTYmplZ2NqRkN5NDJ2Ry11TGlnTnI3WEVpQ3pnRHd5dDBoenVPdk5ab20xV2kweEVyMDJQRWFRRFNUc2dfd2FPejZVNnBR?oc=5",
@@ -6446,27 +6467,6 @@
    "titre": "Is Goldman Sachs Group (GS) Undervalued As Bond Issuance Rises And Shares Slide? - Simply Wall St",
    "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdlNxbUdxM3VQMTNscWlJQUJMWEM5WVRINUl2OUJwNmhPandwS1oyZXZNMmxvaGZqeXFIYTNxZl9TVWt6enJ6Rkc5S0x1QXVna1lWbmdsbGtIb1R0ZDBJUmo2UkpLcWs3dFdTbHd5RFdQU0x4T3BnaTkzMjBvLWJVYUhlMmlvYU9SWVJWcV90dlBsSDhha05yUWFoMF9LRmRDTHZyMVdxYnhrSnpZS0RvT2VSZ3Q3UEtoaWNzbl9DQkFEX01yM0tXdV9JbFJBMmVZVjRvRWxlRzh0dU44NlJUVTJB0gHnAUFVX3lxTE9nc0pFZEVrcHEyRHVDdndxXzdOVG1SRm1XbURGbU5QbEVBYmhTQVpaYnlzeDNlS2NnRklLRmQwUXc2Wlg2dnNzSG5tVGVlQzdMNkx0M0xsNjVYZUMyT2J1UlhTa2RZZng0ZHJCM1R2eFZTYzBqZzhHYjFVMkk2QnR1NldTcE5HWFFkWmJQZXdSb3U0dklqeHRKWkt0WHZ4RTRVWk41cFVhTVl1RHZLdEFRVUQzc0dnNWR1NTl0b1JxVUxTY0lMalNneFNMNGhfRndEam1QdEl4Q2Frck1KaU51NUpUd2loMA?oc=5",
    "date": "Sat, 05 Dec 2026 12:11:44 GMT",
-   "vu_le": "2026-12-05T15:10:35.172724+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Watches of Switzerland & Chemring: Stock market week ahead – 7-11 Dec - Investors' Chronicle",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWncwN3h5SE5OMWtfbzhyeE1QYWtjY3J3eHJEUzFJT1hKaWFmUTdYcEd6UkFXaUx5QzM5YUZOSWZ3aXM0YjdGLS0wbVFBVm11eUhIRHZvdENuQm1Vb3hZYUFaWndUUVdvNUxZY3VTdzNHOG9ldTB0RkwxdzBUYXF5OGhRbWdoY2ZZ?oc=5",
-   "date": "Fri, 04 Dec 2026 15:45:48 GMT",
-   "vu_le": "2026-12-05T15:10:35.172724+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 11am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVloSDlGb09adFFWM0hEVi1hdlpfYUtIM09oNXNnelNmZEZiQmV2ZGVnYkc3clgzc1NQeFZfZnd4ckxMTlR3aHExRUZTZU5KMUVBOTJMZk5DOGxHVHRDV3NuSlVYR1pSR1NpQ2Y4M29mZm4zRDljWUR3TzJBaG4tWjRaeFVsanN4aFlTWXNuaFFqSmE0VUdTcnJfYm5xT1NFZ3g5NXdNdUloOHlzVlE?oc=5",
-   "date": "Sat, 05 Dec 2026 15:03:38 GMT",
-   "vu_le": "2026-12-05T15:10:35.172724+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 5, 2026 at 11am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2NzN3MzdENfRHd1OXNEVVJnZERHOVhMc2R0QS1XZW1uaFdYSHNzOGdlTkJRSjdac3VvVy1Ua3hTQzh3QzVpMUpMdnhFMXhBRTRVbFVyM0VOVGdXOEdwajhiYlllSlVRVmxBcUZROXNfM2lOZ3NLTnZqSWRoR0NmX1JvQzdlRTN3NTlqOEh0bWxFeTEwWkpPV25GWWR4ZFZkY2p6UGRXbzFJZkNUSUlV?oc=5",
-   "date": "Sat, 05 Dec 2026 15:03:36 GMT",
    "vu_le": "2026-12-05T15:10:35.172724+00:00"
   }
  ],
