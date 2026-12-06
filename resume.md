@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43171.12 EUR, jour 8.19 %, mois -36.25 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43146.53 EUR, jour 8.13 %, mois -36.28 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois -3.45 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois -1.54 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois -2.92 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -29.2 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.63 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Mise en garde contre le risque de surchauffe de la croissance dans le secteur de la sécurité de l'IA. - Vietnam.vn
+- [Banques centrales et taux] Budget, Fed et Miss France… Les rendez-vous à ne pas manquer la semaine du 7 décembre - Les Echos
+- [Intelligence artificielle] China’s full-stack AI ecosystem matures as more models are being trained on domestic chips - Global Times
+- [Petites valeurs en croissance] Tourmaline Oil (TSX:TOU) Stock May Be 28% Undervalued On Dividend Growth Outlook - Simply Wall St
+- [Crypto] Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine
+- [Crypto] Bitcoin attempts recovery toward $45,000 after quantum scare selloff - TradingView
 - [Intelligence artificielle] George Soros boosts Intel stake by 2,730% as fund leans into AI chip stocks - Crypto Briefing
 - [Petites valeurs en croissance] Broadcom (AVGO) Stock May Be 37% Undervalued As AI Demand Wobbles - Simply Wall St
 - [Pays émergents] How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here - Livemint
@@ -455,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] IOC plans India's first green ammonia plant by an oil company, approves Rs 16,649-cr projects - Moneycontrol.com
 - [Pays émergents] Ghana: Local food law, minimum guaranteed prices coming – President Mahama tells farmers - Africa.com
 - [Crypto] Bitcoin Mining Hashprice Falls Below $20, Squeezing Older Rigs - Bitcoin Foundation
-- [Marchés mondiaux] Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - Nasdaq
-- [Marchés mondiaux] Japan, South Korea Stocks Gain on Friday; Kospi Rises over 2%, Snapping Losing Streak with 11.5% Weekly Gain; SK Hynix, Samsung, Kioxia Rally - TradingKey
-- [Intelligence artificielle] 2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - The Motley Fool
-- [Pays émergents] India's SpiceJet auditors flag 'significant doubt' over airline's survival | Reuters - Howl.Link
-- [Crypto] Why Is Bitcoin Dropping? Encryption Fears Fuel 12% Loss - Bitcoin Foundation
-- [Anthropic (FR)] Pourquoi l’Europe est bien plus puissante dans la tech qu’on ne le pense - Forbes Belgique

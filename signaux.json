@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T13:20:35.258943+00:00",
+ "mis_a_jour": "2026-12-06T13:30:36.412106+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43171.12,
+   "prix": 43146.53,
    "devise": "EUR",
-   "jour_pct": 8.19,
-   "mois_pct": -36.25,
-   "volume": 326.76165747,
-   "volume_relatif": 0.58,
+   "jour_pct": 8.13,
+   "mois_pct": -36.28,
+   "volume": 336.79260991,
+   "volume_relatif": 0.6,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Mise en garde contre le risque de surchauffe de la croissance dans le secteur de la sécurité de l'IA. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMHFoZEh5anNiYkVkaG05NWlxTi1kYmw2V254S1hkUk9JdGlTdmFZeDVtQ0RrTGJSZ2JRLWQtZ29GOXJCSUZtNFVlN2hZY1NNODRBYzdURG9XbWNfeUxKRDFNOHN4QXplSXIza3I0Z1ZpVWlhR0J4QUlkaTZ0VlZvVlFSSmJCRzVDSnJuNllB?oc=5",
+   "date": "Sun, 06 Dec 2026 12:16:00 GMT",
+   "vu_le": "2026-12-06T13:30:36.412106+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Budget, Fed et Miss France… Les rendez-vous à ne pas manquer la semaine du 7 décembre - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVUF6RFE1cGM1UUVKalBzajY3SnhQOVllRFJ6ajJrbTUtSjNnOUljMkdoQjk3aWtlWHBMSnBaSy1HSElBbGMtTG44aUZGMDdWRVNYVjg4dWwxNVVlTVhZdDVvRlNmd3pBX1ZsRjR6ZlZGTnpZbGQ5VXRpNUVlQ3IyV0xLckNZOWMwT0p4MFU3OHRzM1pRR1dSRmoyRDF1dXpTM1g1ZkdtSjVCOXE2enRMZURXdXJiNkdiV3htWS1CaVpaZ2VENVFsaWRhbTJuU1lkYXpWblU5Nk54SFBhUHlyQw?oc=5",
+   "date": "Sun, 06 Dec 2026 13:20:03 GMT",
+   "vu_le": "2026-12-06T13:30:36.412106+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China’s full-stack AI ecosystem matures as more models are being trained on domestic chips - Global Times",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02VEFWdnUtY3plT0J6NVRKMURxUFRmZGpMVW0tN21mUFJGdUVOMXg3OUhwSi1oaWxIQnhzeGZ2RGg5elZiYkRfSnFDU18tRVlOYk02SEV3LVNnUVdzQndvUGFB?oc=5",
+   "date": "Sun, 06 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-06T13:30:36.412106+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Tourmaline Oil (TSX:TOU) Stock May Be 28% Undervalued On Dividend Growth Outlook - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLVhNQk81aDF6NkYwaWdqRXZQM29jZGxONXZmZy1uYlJJLU03WE9JSzE1bnZhZnlCZmxyMWJwalNwRTlFVXprd1Y0U1hXT3o2VHN2TnpNNk9zbFh3WTljYVRZU0Z6UThXMnZ3ZkYxTkhsZHMyVF9heUZuT1VEbklGc3dsTHVRY19WX21ZZjdKdmpDREtETWxTaDRNZTJEVjNCNm9HaS01OW1TblJ4dVNYS3RtblVhQ2NEcEltOG9leFFabWJVNTMtVnBmVzR1TXfSAdQBQVVfeXFMUGVRaXB5M01NRU5BaVRCR3EzZ3dUbjNsVnN6WS1YU0lZb25ZUHFSZmtmRjhfU3ZweWtjaXF6MWwybXY3dXFlY214dVM2ZjF0R1dlYU52NWVicnc3dXQ0ek9HUW1oS2xBcVZhMGJUUGxOdzM0ZE1WelNnRGNQNnJObURQRTdzNjFPVWFiNmtFMVpTUVpLMzhzNjQ0TWR0dmt4LXdYTmRPelc3UF9mR21yWVNDYW9SOHM0SmxKZ2Z0ZVgwRVZ6NGdLZHNJUzdDSWdjVHlZZE0?oc=5",
+   "date": "Sun, 06 Dec 2026 13:07:49 GMT",
+   "vu_le": "2026-12-06T13:30:36.412106+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Crashes Below $50,000 for First Time Since 2024 - Bitcoin Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfNjhmOENGTXJ6TGxXVnRselI1SVIyc0Z0Zk5iOTRRN2pvVFk0eFd6RWg5anl5TEJVMXFvU3RGbTZzN2JTVVN4MlNWdzlPR3hZWXBhc1lwd2Vva1hEN05xTmxYdFVWOWpEMTMtejFn?oc=5",
+   "date": "Sun, 06 Dec 2026 12:14:23 GMT",
+   "vu_le": "2026-12-06T13:30:36.412106+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin attempts recovery toward $45,000 after quantum scare selloff - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeDFNQXhYbzg1TEN2NlBlNEZTVkhmOFlHRHJreFBIWGd0YjZLV0l6QTVHc3g2OFFwbXk5YmNBYnZsSW1uQ2NvREN3ZkVGeWF1XzhMNE4yeXNKZXdySW5OOC15S3BFQmFwcmpKUThjdEtiOU1YRGhzUjdpMjZ1YzhQbnBwQlJzUXQzTGRpbjRMeHotSHoweWszZWtMNnJjSHpoWXJXSGhaMHV0WE1ZNGV1YkptaGIwOVdfY3ludTVKZWtldEdQcW83YU81T0k?oc=5",
+   "date": "Sun, 06 Dec 2026 12:39:29 GMT",
+   "vu_le": "2026-12-06T13:30:36.412106+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "George Soros boosts Intel stake by 2,730% as fund leans into AI chip stocks - Crypto Briefing",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTXNXQl9mcWhodmE1b0dfWjQyVE5ObEtMWF8wLW53dE5RaXNVejlqdjBNVUFPekU2WTVrM05yWkhLM09jOFZha2VjRk83NjBRSndWbTgybFdFZW04MUlQd3R1MXhkdVRfakJ3RDI1alNyS1RxNFJnbEV1N3NGV1BsS1E3Vkxsd2Q0QzBKMGVCRGVVUE85NTdKRHYzb29FZEpKRjFPS1lGbFRwTkE?oc=5",
    "date": "Sat, 05 Dec 2026 20:27:15 GMT",
    "vu_le": "2026-12-05T23:20:35.603094+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom Guided $21.7B AI Chip Sales; It Reports Wednesday - FourWeekMBA",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzc0TGtPemtZNEtoc0ZVbURSelgydFE1cU5wbzVEUHh2NDhtTnhEMzFudk1mZG9kdjZnME1qaUx6N3ByQ1VvREhIVU1tcnF3b05jeUN1MEhOUzJ3NWFiSXNYYjI4VHFHb1JUQWhiY0h0bUEzWTZ2bE1XTWhGSkt0eUR1aVFDMHlJV3IwZg?oc=5",
-   "date": "Sat, 05 Dec 2026 22:39:12 GMT",
-   "vu_le": "2026-12-05T23:20:35.603094+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks - The Defiant",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1pJcnBtbEVjaFk4eko0dTU1ZTZaRUpKeU5sNExCcW1xd1lLZUVDUHcwOWRoMUk0R0NQUnNwNmZhWjF4d0xZOW02Qi16RzlPZnRLbWRrb2c2VldxR3IxUi1OQmU5WUZhS3NfUkhGN2t2cmxkMVpjMDc2b2pVZEZXbTc4eFF0RUROOUNDNjZzY3pTUy1v?oc=5",
-   "date": "Sat, 05 Dec 2026 21:41:33 GMT",
-   "vu_le": "2026-12-05T23:20:35.603094+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Audacy",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc3hYTWZBQVB1d0VYVkZScEFEVU1BWC1SRTVCaHdXN1JnZmlTSWZTR0lpcE9VRkdBLS1xUjZhZ1c3bUNibTFWdXRUQTNJZHRmUHJnNnhSaEtpSWUxMml1c0lzRS1hRXpfZVRzdDh5MVo1Vm5ITFYzcjNNMTMwTUl6S3JBMXBva3VKYkFZNkwxYzdTNGRpbkt0X2tfTk8tdjVtcmFaX2JFUjJlRk9qOWpiZXBibXZoclkwMk9jQWZVME04VlY0OEh3TWJsYkYtVUlZdENPZ0dJdkUtWDQ?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:00 GMT",
-   "vu_le": "2026-12-05T23:10:35.262834+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Idaho State Journal",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOd1FFMmdaekFSTTdFZlNoR3drZXQxWW1QeVNjeS1rZ3pNdlFpRktGYm5UNHV1X05MLXNxTlNFWmZUMHNydGxGSFR4ckhYLWNOWnRnT1BmQjhpcHIwUG9WekVJTnd5SUlkSXdpLXF2elhDM05SNlhFT0hNUlhPOWZjT1R6ai03YVl5Zmktdno5RXBENW5rb1BoanFidktialdYR3Z5NzNjV0JkT0t6MEd6Mk56bUV3dnR3X2hpUmRIbHMtLUE1dTIyU0dyZVhjaTZ6OVYybVl6NU9PZHFVUEdWX0JzRGMzMXFzdjhTUkRzX05aWVcwc2R4NTBOMnM1T0FxRDF6SF9oNHlsdw?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-05T23:10:35.262834+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Price Prediction: Today, Tomorrow, Next Week (ANT) - Traders Union",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSW9QWHc4RVRKajVjOU05T2VKcDlzUDNKcE9sZmpoeDl2M2xseDJZN08tblhLRjhhVDhHSE1NMkd2emp0SmtyQ0pPU2hxOGNfSTlpZ3l4clFGZkhmTXd0ZDZSTWxwUW5WNk1RU3p5MmhwZHg2SHFIQ2NJR3EwbnVJNTdR?oc=5",
-   "date": "Sat, 05 Dec 2026 17:17:52 GMT",
-   "vu_le": "2026-12-05T23:10:35.262834+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "MO Stock Rises 2.79% to 52-Week High of $79.28 - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQXpuSlhQRjBLeVRQNTVLSEZBbVp5M09yMlBYRE9wa0t0Z2NleXVYcE1lZUVuNWxRTGtSUjZ5a3VHbmZKN2hxVGlCR0Z2NndSVWRqMG5SU0sydVNYSS04OC1ENDItVGcxMkM5TFJpZDVwRlhPSnQyMS1ySXBEei1hTlJ0UGRidEN6QXBpdmx2ZkdoRGNjaG43Y2RsTEVXMUhf?oc=5",
-   "date": "Sat, 05 Dec 2026 01:43:00 GMT",
-   "vu_le": "2026-12-05T23:10:35.262834+00:00"
   }
  ],
  "erreurs": []
