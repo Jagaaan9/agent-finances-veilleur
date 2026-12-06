@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T18:50:36.070797+00:00",
+ "mis_a_jour": "2026-12-06T19:00:34.620138+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42646.03,
+   "prix": 42650.88,
    "devise": "EUR",
-   "jour_pct": 6.88,
+   "jour_pct": 6.89,
    "mois_pct": -37.02,
-   "volume": 498.21117445,
-   "volume_relatif": 0.88,
+   "volume": 502.61392534,
+   "volume_relatif": 0.89,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Ralentissement de l’inflation en zone euro et robustesse des données américaines : le dollar s’annonce en hausse avant la décision de la Fed - VT Markets",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb2JTMWd1X3R3dVNYQThvSEtVeXc3bG1JZzhQT1VULUFWbzU2a1VlVTBUSExjbDdReG9saXR1cU5nSnhkSTBjZzhNYkNuTVJxeDZQVjktVUpwbFpqbkVNLW1TaElUbDUzeVJxWW10TDNsYlNSdXp2V09oazVpSnZrTHFvUFBGUXRYRllXeXAtaEYtVU5sZWJJNVJ6bHVDcWMzQjlZU1k0SHM1UHd4a0dVR1d2Z1NMZFFlcjBaOEE2VmZabTZQdDB1aXdfdGdwMzRn?oc=5",
+   "date": "Sun, 06 Dec 2026 18:51:34 GMT",
+   "vu_le": "2026-12-06T19:00:34.620138+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Action MU 727,08 $ : Fed et Broadcom mercredi - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5lSENDQ3ozRHNOb3BlZVVDcERiTTNKdWNfSkxGMVdhOGlvUWU1ak1reVYxSTFCTHRNZHZYN2M0TlZ3TXFGbFN6alYzVmpfV21zSWdINzN1S3ZFcy1KMUc0c3MtenFEeHpzQ3ZTVWtwd1dONDJqdFNLYmtRUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 09:02:37 GMT",
+   "vu_le": "2026-12-06T19:00:34.620138+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Macquarie Stock And Other Lenders Backing AI Data Centers As Chip Curbs Bite - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWTBSOFpEYlI4SnRUalJUYWdmTzdMalhPVXdHbndlWE8zSzlZd2pMVERHYkp6UjNPVjV6bktLSl9CRmRMNUJlOEJBMldoMWJDSllURlBFbnNEem42VG1kRktQd0ltdDVTbUlxbzBXVU9qVnJyR3RNc08wa2N1WlpLRTc1VW1OTVl2WG9ab3JLdExwY1pmenhYTW1wenNFUThmcXZWXw?oc=5",
+   "date": "Sun, 06 Dec 2026 16:07:58 GMT",
+   "vu_le": "2026-12-06T19:00:34.620138+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Fear Sinks Below FTX Crash Levels: Is the Bottom In? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVXM2R2NfNWFWM0ZFUzVHZ2xZc1dLWEY5akR2dHJyOHY5UUhjTk9UcDFvMGhnV1ItcnVnNTJ2UVFJdm5PY2R0RVlGY01yYUQteFlxcjIwS1gxU3M2MkMtLXh2QV95VnctTENCSnJpQmZfMVVJZnZ6NVhueWpRemtBRlVnWmowZ3R2Tl9jTEdVU2p6b0l0c0szWA?oc=5",
+   "date": "Sun, 06 Dec 2026 18:39:04 GMT",
+   "vu_le": "2026-12-06T19:00:34.620138+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Nasdaq, NYSE Arca Begin 23/5 Trading as Crypto Pressure Builds - Bitbo",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ua25MNWJhbVF0d1BZWjdQVUhMTE5uYzdKblgxVnF5TVNVVlVTcUVVaDJzS3JWWTNGTlVhQ2RkcGp6dEtBaHowZVRLSDJONE9naVJlMTdNVThCR0lBQ0RfRXJmMUgtSHo0bHc?oc=5",
+   "date": "Sun, 06 Dec 2026 18:40:00 GMT",
+   "vu_le": "2026-12-06T19:00:34.620138+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHEzODhHTUg0Z3NzZUhnV2FxNHJLMG5lNktia0hOaWZmSWoxSEVrVk1GS2kwRkNyZm1JU3J4OUtQWEswWGIwM2t4SFQ1RUwwRC0yWWpDZzF4YU16Wm9TemkzUXY0NU1hRDk4Z2ZZQ1p4YWoycXFsd1NSeWxhcXh4WjNjRk91UzdoemhPR3VWRE9Mb3VQQk1wUGpxVDlLd29wbGotdG55dEV4cVZL?oc=5",
    "date": "Sun, 06 Dec 2026 05:04:32 GMT",
    "vu_le": "2026-12-06T05:10:36.198629+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QTTV1b2RQZVFaMVMxdW5rSnNuZm14Vm94TDJyRktmbm03SkFTZDRWbmM2MXBXV0loN19nUmdzaUFLc25FaE5nOWFlWHZNOUY3QlE?oc=5",
-   "date": "Sun, 06 Dec 2026 03:30:21 GMT",
-   "vu_le": "2026-12-06T05:00:34.387364+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia core partner VSTECS linked to Chinese military and blacklisted entities - TechGig",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0x5VmtuemQ2MVdNNHBOVlotbUdDQ1pQTXNGQWZ4S2pJNlRCN0pmODZFaGFrX1hVNkg3Q0diX2JCNHZQYnFzdjVxSWhVWkllN0tMTHl0LWplbTgzV3JMQ2VraG52bkY2Y1AxbTg0WU1NamxZbzBWUXJMYUw5eWlId29LQ2RXUlVhQjdET1QtV2J1VXhVVkp6Mnc3aDNpdUFINFl4LTZwUHRKWUVMamZFc3lLcmdhYkd6M3Y1R3BxNNIBxAFBVV95cUxQQkxTbHRuS05tR0RJcWVraE8wbFh5UGdnWXRSeENrMTZNOEllWEhrdngyeTE2Qkp4TWpEbGQwWVY5ZGlleWFXT0ZpLWdVc2ZEcllJakJTdDBVbVZQLUphQndKT2VKZnZpWE12TFNLSWpOLXJyaHRNYzFUQXJLREVKMHdsVnMwZk5pam5FeDZpWEdzUTI1T0VCX214OTZuVUx5U0dab1VucFktdmFNeVRQTDFsSmdXRXJ6ZkFxaURyQTFhcHhE?oc=5",
-   "date": "Sun, 06 Dec 2026 03:09:15 GMT",
-   "vu_le": "2026-12-06T05:00:34.387364+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Foreign executives' concerns grow over China as US warns of risks - Manila Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaHpJM2V5UnJoTHNPb1BVWkhQczdCZWdqWmRXMEc2N0tYZ1FMQ2RINndPTTRfT1BHMUVLRm9BaHJyRjg5bFhka1VfMXpGcHI3TFQ1MHJrUHdLT3l5V2NaeWlMMGRxaDYxQnpzWVM2bzNIMG1TaktpZHh4Q3VVNTlfblhaVXRkcUZ6bW82UlBLbEZaakVCRkNyeA?oc=5",
-   "date": "Sat, 05 Dec 2026 05:36:14 GMT",
-   "vu_le": "2026-12-06T05:00:34.387364+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Malaysia seeks alternative investors as US weighs AI chip export curbs - Newswav",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3VMZVA3VHFvTG1xMWYtWUxLY2k3RU5LMlZVTVJNNzI3MktKYVdETDR6T3Z5by1yemFUbGpVZFpDSGJ4SC1QSERjenFuNGRCTXdpbVQyZWN5TDRMNXNKY2I2YWtMM3ZOeERkWXZRakZ1T3V3SnBHbC0zTDI4TUQwTmZ2eU45dUUxTUdESzRtU0ZGeERWVDdfT2w1Zm85Znp0c3FaOGQta1pvNUFJYnVWdQ?oc=5",
-   "date": "Sun, 06 Dec 2026 04:27:00 GMT",
-   "vu_le": "2026-12-06T05:00:34.387364+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUm1Lc0VPNFI2NG15Y2JiUnZRTFBiR0JwYTlFVERqdFJoYmZjTlYxRG14eFNSN1NiZ3FjTk9EZ2wtWmh1a0tyZzNnRWQzVDhON05LYzJqQ3FYQS1OcDJRZ0k1aGlSeHBSOUJscG9ncUE2aDF4VDVscURkTVUtak5sSnhuMFRxMWtscjc3MmJTQ1piRWlLMzVzVk12eWxScGRodFFrNDFpNEhrbk1FY1hBcnQ4R2R0eUdS?oc=5",
-   "date": "Sun, 06 Dec 2026 04:53:00 GMT",
-   "vu_le": "2026-12-06T05:00:34.387364+00:00"
   }
  ],
  "erreurs": []
