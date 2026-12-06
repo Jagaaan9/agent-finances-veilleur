@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T23:10:34.913626+00:00",
+ "mis_a_jour": "2026-12-06T23:20:36.129638+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3794.5,
+   "prix": 3805.18,
    "devise": "USD",
-   "jour_pct": -0.01,
-   "mois_pct": -7.18,
+   "jour_pct": 0.27,
+   "mois_pct": -6.92,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08236,
+   "prix": 1.0823,
    "devise": "USD",
-   "jour_pct": -0.03,
+   "jour_pct": -0.04,
    "mois_pct": -3.52,
-   "volume": 1854,
+   "volume": 2246,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42747.36,
+   "prix": 42760.02,
    "devise": "EUR",
-   "jour_pct": 7.13,
-   "mois_pct": -36.87,
-   "volume": 600.89526473,
-   "volume_relatif": 1.06,
+   "jour_pct": 7.16,
+   "mois_pct": -36.85,
+   "volume": 602.68148879,
+   "volume_relatif": 1.07,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3671,6 +3671,62 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSGI1TTVWWHBidHo5Tm94VGd2MWppbDQycE1lVF9yOGVHdG5QV1N3d0xkQ3JjekZjUUh5S2NEQmFEVDBnTENZOUVUM0IwN291cW13RHZTdHRFQ0hocDRRUlh3YnVBQW9LcHA4ME5KMEJncDVyOFA2TW1qZ3RjeTdQQ1lKNTkxZENPNkJnN1lDQU4?oc=5",
+   "date": "Sun, 06 Dec 2026 12:35:00 GMT",
+   "vu_le": "2026-12-06T23:20:36.129638+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Avant-Bourse en Australie : les actions devraient progresser à l’approche de la décision de la RBA sur les taux ; baisse du bénéfice sous-jacent de Metcash au S1 de l’exercice, hausse du chiffre d’affaires - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMVZYV3JfVEg1MzF4bVNCczFMZ0hPSEVTS0JyV21ucjdQVlROX210UldkSjNfbDQ1bUpTTklMdmU1dldPa0pWZjlqQ2U0aHo3aWdvN3d3aWZkWmlPYTB0empqNmRMMUt2R0ljV3BLOFhzYVJxdThCcS1peXNmZEdEMk9VOHBJNTlmNGRCYkU4YTZZeXN0blBPcHI1NmFQbkVUM3JNNWVsQzZ5Mk1fenBSWWRaZ2dtemcwU04tNFAxcDVqUzh1amd2a3ZGbDFOOTN2SGk0eUFxcHNHTmpfd3hRM1kwanFjcU5pT1BCSF85cw?oc=5",
+   "date": "Sun, 06 Dec 2026 23:04:17 GMT",
+   "vu_le": "2026-12-06T23:20:36.129638+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Revenue at China military firms turns the corner after corruption crackdown - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDZmY3JTQ0d4U3FtLWRFMnhST0ZBNnN6Q0RoSkJnQ1N6SUU4d3BfS3c4NzItZ09xMWhvNjNiWk41VXRyRHBZVC1IQUQxVUFmMlBKODZ0Vk5rUmJBek1rZXpiU2FEWUE5MkVVRXVyMTNTQkJMYTBJbDdPckwwOWlBLW9TNHlRUHU5QWNYUXB2ZHQ3RTNCZG5RVE12dk41OVJiSHBYdnJoNUh5Mm9JcXdyc0FaUG1GTTV3VDNhRHBDX3psYnB0b21CNmdIOA?oc=5",
+   "date": "Sun, 06 Dec 2026 23:03:43 GMT",
+   "vu_le": "2026-12-06T23:20:36.129638+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNajV6UGNlWElaQ1E3eXU3TjZOVm9CZlVCOUhOY0x3SUJLc3F1NjNqTVJsQUlkQnJJMVVRMUxwMVdTN3VRbFd5aHlKajh0ZGpCbUtQbkJmOUFVMEJMVUk1Mm1oLUwyWEd1M2x6MWpFcEhoRGRQaHNZNjFXd2pxa2QwLU9ITGRvUTlmQ2NGcnBraVJMLXc3ckZmLUZ5cDhCUkMtYnNZYzBObHlHeXBNaFpXWWpKSWZXZlpKMjhkOHlpejFzQjVQa2x0VU1xSWVRc256ZjhXRmZTYUVILUlBRWhyOUdvQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 23:00:00 GMT",
+   "vu_le": "2026-12-06T23:20:36.129638+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "[Good Morning Market] U.S. AI and chip stocks plunge... KOSPI faces test defending 5,200 level - 아시아경제",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wU0hIZEFuVV9UcGxNRERRRy1rNGJpcHRrSldNenBsNWlEZ25qZWl6RDJFRlZNdVJmUGRfT2xnRWc3QmtvMkx6RTYyaW1naGFpVXJnTDUwRHlSTEcwaDBSMU50eDUwSENWbjVSZ3JQMy0tSm9mOVpXdTNYdw?oc=5",
+   "date": "Sun, 06 Dec 2026 23:11:05 GMT",
+   "vu_le": "2026-12-06T23:20:36.129638+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Arxis, Inc. (ARXS) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5iNjd4WnNQaGZCUHdacjloYVRDSm5HOFhQU1dGSjdkUmxNWDhPQnhrQjVheTJHeGRRSTRYQ1BsSVZkWklNLWdWcnpsc3pUX0NidVE?oc=5",
+   "date": "Sun, 06 Dec 2026 02:04:00 GMT",
+   "vu_le": "2026-12-06T23:20:36.129638+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Outlook for Bitcoin and oil prices after major market swings - Ticker News",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWU1Tc0pyZkYxcU9jaHZYLThHM2M3SVdXdGdYVldraWIyd1h3TGlKdUVYTmd1RHFfMjJjNnY1c29pdFdVUDZhdk10V0NzY1JSMDd4VmNqeDcxdlYxZkRFbEFwMVItVVhkaW9VemtpVGVVZ1lSckt2a1RiaXlmR2txSk9mLUR2LWZVdWVZ?oc=5",
+   "date": "Sun, 06 Dec 2026 23:12:31 GMT",
+   "vu_le": "2026-12-06T23:20:36.129638+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto market rebounds as OpenAI and Anthropic ease quantum security fears - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYkFKTFVtUHFwU09xczh3cUl6LV9xUDFLeG1haHU5d1hGLV91eHpSRVZUYlZZSFZ6Qllzazc4RGFHMmFkZXprZXFjS2R3TkotODBYR19nbjFBNFdpZ29DOGVpWGJyTVVMNDJ2cEswOG9LR0xfSGtOYjhrNGFiVG41bE1WdzhHY2VLdTA5WmEzaWlnREtmN3o1LTVzZXRvdmR1WUc2T3pzOXdEWFZ3WEFaMG5ZMC1HZUgzYUhncFhXdDNSc1kxOFh2WnBiV1p5SVR5MENJaHpn?oc=5",
+   "date": "Sun, 06 Dec 2026 22:43:38 GMT",
+   "vu_le": "2026-12-06T23:20:36.129638+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120. - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQckMxQl80cDFsX25nRWl0bEdsdXRYaUpuMTI3Z0VrY0FHZXF3REVzNnJVTFpwNURWeDc2RU5KNS1OV01wZzRXdFpjRW5NUVJoNmZyY2I5VU9Mb1VzU0FmSmpCNG5YTjNyaXFWZTdmR3RQdTI0emxINWZEUkMwNkdMbmlXNEdVdGdjcGJScE5aUklWeTc3Szd1UkRBX2M?oc=5",
    "date": "Sun, 06 Dec 2026 19:25:02 GMT",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQakJlbEItb0tkUmlHaWRTYmJmNXlqNHlqRUxSaDhfUkFJVzJfZGRGZUw5YzhzVTFvczNLSWdXOHVsWEhfTWltX29ZNE40YnoyNlBVRDVfanh1OEdxLTluanh3V1lRc0pRMzdiaGJ1bXluOE9jR2ppeHp6aHI4NVdtbGhRa1dTTkZ0eW1rSHhkY0ZJdlFuMjI5UENuaXVmd3gyVjBYNVl2ajFSdw?oc=5",
    "date": "Sun, 06 Dec 2026 04:07:59 GMT",
    "vu_le": "2026-12-06T09:50:36.082042+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI boom sends device prices soaring - Korea JoongAng Daily",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWkJmbUxuOGt1bDVJZzVXRWZwMWY1c1F0Y0YxT1F5LTNIaWVQN1VEYWc2UmRkOTI2cTlMU2NrZjJFUy1mM0RQZjJfakpSY3VRM01iOXJ4REZQeEpPWEgzZWRMdGhHZS1YNXZQeExaSU1KVm4yMXJsUGQ1bWF4dXJVTXBGMVNwUWxaUmxGcHhtd1VXUQ?oc=5",
-   "date": "Sun, 06 Dec 2026 08:46:15 GMT",
-   "vu_le": "2026-12-06T09:50:36.082042+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "CVS Health (CVS) Stock Still Looks Below Fair Value On Its 28% Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRmE5bGthdXVNRGFSLVBTVFFqZG1Rc3RZZzdmbTFTRGJhQWNpa3dNMWZvYjg4RDl1TWpRd3BqUlVBVnF5b1VXdHFyVThpeWJlNGNZZGVJVE5aWHA3dDBlZVRxQnE5LWlGZXBZQk1Ed3NNZnRjckhvQjljcUtYRzlVd21MY0t6V3gwNzhmOFZBb1p4VElVOTFaV1BWTTJ3anhtS1Jsc0xVRmowRjdidHFxMkhkVUt0eFdhbkxpYWdoYUVvTF9pRkHSAcsBQVVfeXFMTkt4aUE1VzZia190NGM3b3A2R0UwcWdmMmwxdWgzRDR0YnlFS1JfbjVaSTVvc20wSjhiVEdIUnd1WXFaclBFZnlMdWx6S1VSLTIxUGFBeEUyM19jOHZDUUhmRmI5V3E4V2xjM0o3QXBqeE5xeUZJOWIzRXNiSUJjaG9IQlBHVk5ENDZrR1kxQzBmVGJrWERXSzlDaVN4amtoajFCRzBSeWdBZUpESzdBX3FLd3lTMU02eHBScW43S2FVUWU2MVV6LXBtRHM?oc=5",
-   "date": "Sat, 05 Dec 2026 20:10:28 GMT",
-   "vu_le": "2026-12-06T09:50:36.082042+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQY1dLeWljTVpzNG9Wak4ySHVzUHZuMEVzeHBnd0MzS3NHd0RWdGQ5QjFWQm9zcS1uaXd4NFp6SkJOUFhrSzc0eTV1anVPWTJwMTU4NnpBWmZRUldWQnhSekFQNkFZSC03MDJjTktBZHRRc29jY3U1VUprVy1TM1NvUHRTUk1BdlNLbzNwNDZLc2Q0eVhVZXV4bVAxMGMzVWRpbUJKQUd6bzBMSFdsVG5VY2Z2bjhnbDFNaU40WDczbVFZUFpUcGR4NW5JR3NNRnFIZGdzSWlnd2FlSElJcDNXdnVXdU4zOEE5MUhMWHZ3NS0welhHNWlpbHA4cnhlbG9QZUFzT0NocWJHc1ZkdXNXQUt1R2gxa1prZWMtRWFJYTg0X2FVNFdhMGFEN2w1cEhjOTdoeVZ0eFF1T1JEOElFMEVOWmpiN21jVVlheVZOR0JndzlYTDRlekJIVlRDYzN5VWxSVGVhbw?oc=5",
-   "date": "Sun, 06 Dec 2026 09:43:00 GMT",
-   "vu_le": "2026-12-06T09:50:36.082042+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India, Canada discuss progress on trade pact talks ahead of PM Modi's visit - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd2I4bWVOMC1HLXJpX0MtWHBfc2YwajdLSmdiZGtSRVB2V0ljNmRWbmVIODltMWtKQ3MzZ2tGaHE4WGx4Z3UydlczUjNrM3NoSXhLX0RTMzRRbl9wYVpwclAwVjlnMVJYamV6T1hKZFhBbWFsQTA4d25kOHBWMXplal91Y2QzQnp1MzlRSWtmdmg2RVBSYllrVF9wU1BvYW82b195OUlJaTJrNy1NVGJVZlRxTU9pWDJPTTZvZkFpTzhvRkxDQzlNUVRpaVI5ZGZFdzlpWE1VRktOdTJwY0HSAd4BQVVfeXFMUHdiOG1lTjAtRy1yaV9DLVhwX3NmMGo3S0pnYmRrUkVQdldJYzZkVm5lSDg5bTFrSkNzM2drRmhxOFhseGd1MnZXM1IzazNzaEl4S19EUzM0UW5fcGFacHJQMFY5ZzFSWGplek9YSmRYQW1hbEEwOHduZDhwVjF6ZWpfdWNkM0J6dTM5UUlrZnZoNkVQUmJZa1RfcFNQb2FvNm9feTlJSWkyazctTVRiVWZUcU1PaVgyT002b2ZBaU84b0ZMQ0M5TVFUaWlSOWRmRXc5aVhNVUZLTnUycGNB?oc=5",
-   "date": "Sun, 06 Dec 2026 03:07:34 GMT",
-   "vu_le": "2026-12-06T09:50:36.082042+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Analysis: Is Selling Pressure Back in Control? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNHhlRFBxZXFJaTlHbWpteXNlQm1SaUp3dGZfeDFxWWFpMUFhMVlEZk5YS1J6TU5nNm9EZlZuX2V5Z0hOLVJwRmVaYWtoRUZoSjFZanVQelZ0NTRHd2NTWUZvZEFCbHduRVFGWUdrcHhBdm1Mb0xJMVN5R1UtY0N3RXR0UlpFaU15aVNUUE1JdF9SVGF3dHZEa2FScw?oc=5",
-   "date": "Sun, 06 Dec 2026 09:46:13 GMT",
-   "vu_le": "2026-12-06T09:50:36.082042+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGZGaHk2U3UxNXlweDBHekpNMWRZcFExUTI3NW5hOFNjZXF0Z0oxVEtnd21LZjJTY1lZN3dzLTBZclJYYWV5emNORWF3b2dyb1FLQjYtelV6UFdZWHd6LVE1OTZSd2RaUVgyeVBLSG5DSGt0OGhIMlV5UWxRdGRsbDFrVGk3UGJXMWFjN0VpZ0x3RkpaRkhpaVcybWg3QQ?oc=5",
-   "date": "Sun, 06 Dec 2026 09:17:16 GMT",
-   "vu_le": "2026-12-06T09:40:35.243420+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Analog Devices, Inc. (ADI) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QcWNFRkxjVnlKaU9XOUF5Z3dTY2RxLW9NdDJuYk9VT051NG1DMElBTTlBWklqZFRrWlpWbUVLUHdsZkpFWjctdlZmZ1ZKYTdZUno1a05vcTNpWXpaVGxkYQ?oc=5",
-   "date": "Sun, 06 Dec 2026 08:49:06 GMT",
-   "vu_le": "2026-12-06T09:40:35.243420+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Overseas Overnight Trading: Global Markets Weekly Review - STL.News",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByOFROb3lBVzlRQUNaT0RCZjg4M1NUTC1IYXNXUjFXcE1NOEZUcVphaFBHUGpuM0REeTlpR3VCWGFELUlTcWFjREFIMWdfU0NkUlZaaXk4T3l4M3o4N3ZlTEVyMTliRnYtNGM3MDRuSzBWTGt2MXpKSkdR?oc=5",
-   "date": "Sat, 05 Dec 2026 19:14:44 GMT",
-   "vu_le": "2026-12-06T09:40:35.243420+00:00"
   }
  ],
  "erreurs": []
