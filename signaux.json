@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T07:30:35.541165+00:00",
+ "mis_a_jour": "2026-12-06T07:40:35.843781+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40490.19,
+   "prix": 40672.87,
    "devise": "EUR",
-   "jour_pct": 1.48,
-   "mois_pct": -40.21,
-   "volume": 52.41580313,
-   "volume_relatif": 0.09,
+   "jour_pct": 1.93,
+   "mois_pct": -39.94,
+   "volume": 54.18820109,
+   "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Weighs Impact On DYN Stock Post Novartis’ Phase 3 Failure — RBC Says These Key Differences Could Lead To Better Outcomes - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMHppZFdkUGE4bU5rZUNEUzM0ampickd1YkYwUHJ1ZTdDM2FGQVpfb3ZJck9HZm92R09weHktd3Z3X2JoTWJvZW01ZFRXbDdMaDlHdUNLQ0NfcFZXT1RuQ2xhNXkzTXM0ZU12VDVLRlp3c2xXSnlzOVJLYmdTNVB6cjB3YWJzdzhlSUtJbGxVaks4WlVnZElaRlVJcllFbGlCNUpXMHlFM1N6bWtyQjJ1MlgxNzRGdnc?oc=5",
+   "date": "Sat, 05 Dec 2026 14:03:42 GMT",
+   "vu_le": "2026-12-06T07:40:35.843781+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "NVDA Stock Slides To Fresh 7-Month Low: Microsoft Briefly Overtakes Nvidia’s Market Value - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxONVNnajF3ZnhJNTl0UGM2X25sOEw0MV9PWHltTlpiTnR5RDRabHJsaDV0Qzg3RnFSa3o2cmJlUU1yblNvREQzTVMtcnE2d2YzZkJsNVhDOVotcVVFME1tdFltYVBNZ0FnY0ZsaDBVWnlyeHRkeUV1Q3VzaDN3OUZ2UkJUT0Jaa2xyUS1US0NfVEVYMmFDYmYxaXVhMmxxbGp0T3NmODMtelJNaktvX1NHWXlDRE1OY19wYktUOG0wdHd6WWUwTnVvS0ZvbEJqQjFHc3czQV9wUFlkR01zRjllUkNTemd6WmVTRW1ualRKM0VLUVhxMkRINEk3N2VacVgxQllRa0VaMGdQWGhuWVZlV1o0bVNCSlYxSmc?oc=5",
+   "date": "Sat, 05 Dec 2026 13:52:19 GMT",
+   "vu_le": "2026-12-06T07:40:35.843781+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SLS Stock Rises Overnight: Traders Rally Behind Jim Cramer's 'Two Thumbs Up' Call Ahead Of Key AML Readout - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkdLNjN2dmcwOTNfUnVXanFFOEJwd3hWSEpzVkxrXzdzYlhienYxS0tYRUVTNHYzRW9fd0k0SzBRT2RiTVZWdFpjZ0F6V0Y2d3dNblFpQkNZVmFrQlk4Y0cyeVE4U2tVckMzT1N2RjhTZnpFd3BqY19GdThCQXI1alZaZGpsTjRMdkVyRlQxcEp6Q0V0bHVaYW1WOU4tdEc3WDduckZDbW0ya3cyR0Rz?oc=5",
+   "date": "Sat, 05 Dec 2026 17:48:41 GMT",
+   "vu_le": "2026-12-06T07:40:35.843781+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Marché crypto semaine 49 : gagnants et perdants - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81ZHJSMl9FVnRXT011Y1JTeElkYTc4REQyLXU1Ui15Um9YNXNtb3J3aDJaZVVuN0JaM0I1MHpidHZSVmQ0MzJ0LUdsd1YxTDVZWWZkdkdIektmaFliaDdMOHY0UWFhbHE3?oc=5",
+   "date": "Sun, 06 Dec 2026 07:31:51 GMT",
+   "vu_le": "2026-12-06T07:40:35.843781+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "G2GBIO seeks META BIOMED takeover to secure materials and diversify revenue - Chosunbiz",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR3lXTV9EeUR1dG9HM2pvNWlFSE9hNjV3TW1JV2FGMm1xeUR0emtOcWZaaG1RRF9PVFlIU01HOW1rSUVGUUU4ZmhoZy0wdmlQdDc4RHhVSXVOaWhpbHk2bjFSajdoalFmOFNZWkcxbG5wMGZwdFdiVFF3VnVQRTVIWdIBlAFBVV95cUxNOXBUQTZ1cThXcks2NTNLVVUxN3daTW1vNW1ReXhMX0x5cjMzUkhVNDZiemU1d0ctbk1KY2drTzQ4Nnh6V3N0Nk52S0ZHUmtHMHdmUFB5c01zNU53RFpSZ2FWYlp3WFAzWF8yTXo4d3lGeDhPNWVNQzYyMm1QSEdpR0JCRE5KUzZVRzZoUFFWREEyd2F2?oc=5",
+   "date": "Sun, 06 Dec 2026 07:16:00 GMT",
+   "vu_le": "2026-12-06T07:40:35.843781+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Dr Reddys vs Laurus Labs: Which Pharma Stock is Better in 2027? - Equitymaster",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOEJoR2VZcWZoM3czODRDU3dPSVNtdUVqb3RNZk5PYnQ3R19hdGtVYUVQalkyZlZVcTJlWTh5ZE5JMFIzT3pLaHlvU1djZVdhSXRzeTlxTDExVWZ1Nmt2OG4yNHpPc284RkRWS3hDbWZNMjVCTjRTbi0xWWRrZHlEVFNHWVJXVGZMTmw0dG9RSEdaS3F4TUpXNUNxTkp6SlZzTDM4UHZHalJzejRFRFQ0UXViZnNEUmRKQ3hpakJ1Y0xBU2FXUnUtZUVwaw?oc=5",
+   "date": "Sun, 06 Dec 2026 00:30:00 GMT",
+   "vu_le": "2026-12-06T07:40:35.843781+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Le marché des contrats à terme sur les taux américains anticipe une hausse de 100 % en décembre - 재경일보",
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vOWNIcXZsd3cwVDFMTVcybXlOSUhHc0RDdEtVTXFXUEJXQUxRaEphS3RGTEpVZG5DRXkyZmx5NGhRcGFBQkNGWXFOQ1ZUZ1lnMDRrSHFLUDlWMEtVWTNSVw?oc=5",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGV3Vm9OWXVNUXpvb19fajI2eTZOVm5uSlk1alVYbDFGc2h3bm5VS3N5a0VMSF91THpkWS11b1Nob2pCTkZvS09NTVVtSXZoY0pmUWpDbFd3Wi11VE84NEt4TE5QdlVFRTFabWJUYzJEb1pzM0laNnhJMlV6NnVuUXFNbktkbnJoamtnRTMtbVNHZTMxUE5odEU2TQ?oc=5",
    "date": "Sat, 05 Dec 2026 18:16:00 GMT",
    "vu_le": "2026-12-05T18:50:35.377176+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Hits Record Close After 16% Surge. Can the Rally Continue? - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmlOY1haZ29WNkdYalRjazlLYk9Eay0xSTNxcmRMWTRYd214b2llbDFZNGV5dzdGSENSemxyNjh6bUFmVDZZMnpPUFVZck1UbEtocHU1N0tiRmxoNnVmRTdKUWFxa3Z5bWpOVTNiMVpBa0pTcUV2UVI2V3BOR3NYb2N2cEFJX0VTZW9uQmJjbG5fZFNUTTNqdjZ3V3pSWVU2X3dBWmU0ekNBVDVwdjhkQw?oc=5",
-   "date": "Sat, 05 Dec 2026 12:17:07 GMT",
-   "vu_le": "2026-12-05T18:40:35.402638+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI et Anthropic accélèrent leurs efforts pour prévenir les attaques contre la cryptographie - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQQnN3WUlyb1NuY2ZVRFBxVVUzdkNFc2FlSHVvY1VMOVFhb2QzRVZ3WWFKSFJzT0VXYURFQnR3aEFPWnVVYXVNeUpaS1VtR0lMeXhFZFNjcFRfdjdIb3pKTFpVLWtjbkJ4U3RhS3BSSTZtMlpDOV84QTJwUUl0Vk9yYjZMSUJZdjBpMkJjbTJ5TkNTQllPQllRc1VGYnVEVV9WRWR3YVNZelFNaWdZSFBWZzNkdVQwdlhpZlFMN2hQbHhKSk1qbFJkNW9VVUNLSWdOc3phZWU3UW9idEdseVdyYng5U2gyRFZWMFM0?oc=5",
-   "date": "Sat, 05 Dec 2026 18:28:16 GMT",
-   "vu_le": "2026-12-05T18:40:35.402638+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic affirme qu’elle-même et OpenAI avancent fortement la migration de leurs propres systèmes au premier semestre 2027 - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQR2YtcEFvQkdFZWNMZ2duZi0xZEYtcC1JOFBMLVd2R0czd0NNVTM0dmNrMlZ2SjV3SHN6YXVNQkVrZHF0czhHNG54Yy0xSzZjdjlTSXZlQ05BZkNxU05qNS1hS0FETFlLdTRlQkk0RGxrQ1ZYeWpyY3lkalFlcWIyNWJXb0s1NFpHUkZ1ZUJOTlhmaEtKTHB6b1VwLTR4bEExWVZUTzJoeG82M1VDd3lpaGJfSlpHbC1nUTBwNmtpcWhuR0ZLYzlTVElxdURHMHctdXlpU0s2UVlONVJ4QlJJRERGa2xuTXdGT3haOU4tYVE?oc=5",
-   "date": "Sat, 05 Dec 2026 17:28:04 GMT",
-   "vu_le": "2026-12-05T18:40:35.402638+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com Nigeria",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3M1RDBvR2UwTlF4OUhjVVBuWVFKN3k3eUhmV0hsVE5uX1FyeHBOeFlHQ05YNkFCLUplcG9FNk5pTXV4akdncHVrN2xqdV9WZkhsOGEtbmVYdjcxdkRmODN6ZllYT0hHTDY4N1V6TldvWEpsMzUteUQxQ3BOWVlza1d1VDdwaDgzN2o0bHFYeUo4eTZRSFdmNkxSNHRLMUpnVGRVNXNmN0xHZ0I4ZzZXbEx3?oc=5",
-   "date": "Fri, 04 Dec 2026 19:53:35 GMT",
-   "vu_le": "2026-12-05T18:40:35.402638+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The Morning Risk Report: Nvidia Expands National Security, Export Controls Compliance Programs - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
-   "date": "Sat, 05 Dec 2026 17:00:34 GMT",
-   "vu_le": "2026-12-05T18:40:35.402638+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia CEO Faces Senate Scrutiny Over AI Chip Diversion - MyChesCo",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWlBzcHIzSFdfVk1JcmctbE9UNmxPcklabzhrLTY0RDFYQ3hKd0locWFfdE1sNUx4VHhLQUxoMGxDeWlQblVKazBGMXlOTGNHdjBCTGpTNDJzbkVkNGN1bVpiWko3SzRxN1BMTW5sbGNaNG5mTVZSbWt6bmZvd3lIVFJTanRDUThxZ0ZDZFhFYzBZRzZMSkN2aFB1eHMycmkx?oc=5",
-   "date": "Sat, 05 Dec 2026 18:10:11 GMT",
-   "vu_le": "2026-12-05T18:40:35.402638+00:00"
   }
  ],
  "erreurs": []
