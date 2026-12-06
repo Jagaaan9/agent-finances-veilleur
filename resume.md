@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42841.1 EUR, jour 7.37 %, mois -36.74 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42675.24 EUR, jour 6.95 %, mois -36.98 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] « Je préfère investir aujourd'hui pour ne pas dépendre uniquement de ma retraite demain » : à 20 ans, il place déjà son argent en Bourse - Les Echos
+- [Marchés mondiaux] Wall Street Braces for Final 2026 Fed Meeting as Rate-Hike Signals Threaten Fragile AI Rally - BigGo Finance
+- [Pays émergents] Revised CAS timings, F&O settlement rules to take effect from tomorrow - ETLegalWorld
 - [Intelligence artificielle] Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Globe and Mail
 - [Crypto] Bitcoin Steadies After Reassurances Over AI Encryption Threats - Bloomberg
 - [Anthropic] Anthropic Stock Rose 7 Days in a Row, Up 53.8% From Its Low - FourWeekMBA
@@ -454,8 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Swipe right on androids? China proposes rulebook on robot romance - WCVB
 - [Pays émergents] Dalal Street outlook: Fed's rate decision, FII flows and crude oil prices to shape stock market this week - The Times of India
 - [Pays émergents] Amiable Logistics (India) Ltd (AMIABLE) Share Price Today, Live Chart and News - TechGraph
-- [Défense, énergie, matières premières] Rolls-Royce Holdings plc (RR.L) stock price, news, quote and history - Yahoo Finance UK
-- [Crypto] Dogecoin price on Dec 6, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Crypto] Why crypto's selloff won't shake Treasuries - MoneyWise.com
-- [Crypto] XRP price at Dec 6, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Apple Stock Surged 29% in 2026, Can It Extend the Rally to $400 in 2027? - TradingKe
+- [Défense, énergie, matières premières] Rolls-Royce Holdings plc (RR.L) s

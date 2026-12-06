@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T14:40:35.074033+00:00",
+ "mis_a_jour": "2026-12-06T14:50:35.758571+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42841.1,
+   "prix": 42675.24,
    "devise": "EUR",
-   "jour_pct": 7.37,
-   "mois_pct": -36.74,
-   "volume": 377.72145577,
+   "jour_pct": 6.95,
+   "mois_pct": -36.98,
+   "volume": 380.33661662,
    "volume_relatif": 0.67,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "« Je préfère investir aujourd'hui pour ne pas dépendre uniquement de ma retraite demain » : à 20 ans, il place déjà son argent en Bourse - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeWdDMmNSVHplclRoQUo2UkpfT0pJSEtQcXhwRllrd0xheGhWX2tRems3SnNmY1d2UU5ZMGRpemo0SWpfVl8zZ2lWYlphRGt3aG5WeW45VUM1ZkpoWXJhYVFfYUtKRnQ2bDU3WHhCZy1HUDNWdzRGck1PVG0yNnVSVllXWENRM0dCeHZHYm42RlZhQ3BhRjVkX3NiUHdpc3BDb0Y3cHFnMEtITU92N3ByaTd1RjJOUFd1cXRjUWV3dHBXSmg2UGVLWmEwSl9YUjVRTXF3SDRnbFdheVlUSFY2M1lIV0VBQU5IMjlNMG51RVhFSE54RW54TFp4MTZraTdwMzJmRXRFN0F4M3hWbUE?oc=5",
+   "date": "Sun, 06 Dec 2026 07:15:08 GMT",
+   "vu_le": "2026-12-06T14:50:35.758571+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Braces for Final 2026 Fed Meeting as Rate-Hike Signals Threaten Fragile AI Rally - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hSmgzWXFaWVJjaVJyekZocV9TU0ttcEJEMDB6YWhRaF9scFMyWkdXLXBZSFIzZXlBN0JHdmJ2b04telJJQ2k3VlFkU2YyWFJQOUpmWE16STh6RFJuRmk5azRqYkhpLTluMzJ4Wjg1Zy02ZEpKRnc?oc=5",
+   "date": "Sun, 06 Dec 2026 14:35:00 GMT",
+   "vu_le": "2026-12-06T14:50:35.758571+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Revised CAS timings, F&O settlement rules to take effect from tomorrow - ETLegalWorld",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQndEcEF1TEVyQkcyV3lzSjdxZGpNUUJSb2I0WGhVX1hpa25xUnE0VFZQalVvcHFHck1BQ2NhVElEUW40MXdZNG00SVFCYjVxcV9WUUxhLWFIZmE5TEhUSjd0WndZR1ZIOGxLazAzTEJsMlBjd2RHdTVoZ0JDN3p5VktaNkVJdG9zWks4Qk5QenRfZ0VPYjI4cUJBcVdPb2tzdURIYWJzX2ZCMWtqS3BzMzVKUTl6WXpVX1RsdHdHWElIYzVFOXdrRXlVS2FMWGpHZlRVRmtOZ2bSAdgBQVVfeXFMUEJ3RHBBdUxFckJHMld5c0o3cWRqTVFCUm9iNFhoVV9YaWtucVJxNFRWUGpVb3BxR3JNQUNjYVRJRFFuNDF3WTRtNElRQmI1cXFfVlFMYS1hSGZhOUxIVEo3dFp3WUdWSDhsS2swM0xCbDJQY3dkR3U1aGdCQzd6eVZLWjZFSXRvc1pLOEJOUHp0X2dFT2IyOHFCQXFXT29rc3VESGFic19mQjFraktwczM1SlE5ell6VV9UbHR3R1hJSGM1RTl3a0V5VUthTFhqR2ZUVUZrTmdm?oc=5",
+   "date": "Sun, 06 Dec 2026 13:15:11 GMT",
+   "vu_le": "2026-12-06T14:50:35.758571+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONmFDQ0ItNEhLNk90UlpueFhxOGk2anFqVHZ3bDRxR0d6anpORVhsVGtRU3JzR29fd2RkTGxDekFzaFZ1NzVOYmphSXVQV2c4Y29Da1ZPTFU5ZXBoVFhVU1hSUnVKZHRFczVFNWNLeXpRclhLYWNabmVtRzVtclVMd2x0b1NxRE5TMUp0dnVONXFfeHc2MUllenVJQ19JWDNVby1mVGlmV2hYS3VhbEZnYm5hVzlUaWdpMXZRdFp4R3R3UDlJdzd0MVR2Y2tmT2NaRE1iakJVM0o1bVp3cmJFcWY2SE90Zw?oc=5",
@@ -6447,28 +6468,9 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLU1wMVVKbHFxMEJZSHpIa3N4ekt6c1RJcjZ6NnRlSFV6c1dyd0o3NUswRDNGQTRxZ3RmMDdHblBncGJhQkxSLWdXODBiZmlBNFdpUTJBUE5oNXRQaEwtRzdPc09rREQwUlAtUmpURDQ5dS1RWUtuU0xlVVkwMGY2TXQtdUpzbUdZZmJwaU1yVGlRV2c2eXA1NGRNWEs2ZkFGT0lVUjE5eTBSbEpK?oc=5",
    "date": "Sat, 05 Dec 2026 23:05:04 GMT",
    "vu_le": "2026-12-06T00:50:36.724517+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
-   "date": "Sat, 05 Dec 2026 23:44:05 GMT",
-   "vu_le": "2026-12-06T00:40:36.793171+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Bitcoin slumps 10% to fall below $50,000 - The Daily Ittefaq",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DMW5sZnZuZDRUUUJXLWZpQVU3aG4tdkZVMXV3VzU5ZnhtZGJFbVNXZ0ZfSmJCektrUWFXS1RHNW9uQkNWa0Y4akVsYnR5cldNQVoyMjlLRjNuamw3ZTRTTXRoUWpQU1YwajZBeThPWlA2VG45NXRrVWh6dDA4QdIBgwFBVV95cUxNUDBlRG9vRXplNklHbkc2YWQ1OVBRRGhSQzZ2YkdzNHl0bnNWWVhsSEwtaGZsRVR2UzhsTS1FbmVWdUpTTWNQck5ONlhISFVOQ3czU25UOVc2UlVVc1RJOHJmbW9QcTF6Ykp3YjJ5T0d6OS1RbGVWUWdDU3JCaUlTNWxPMA?oc=5",
-   "date": "Sat, 05 Dec 2026 07:19:21 GMT",
-   "vu_le": "2026-12-06T00:40:36.793171+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence - TechGig",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQdIBzgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQQ?oc=5",
-   "date": "Sat, 05 Dec 2026 23:25:40 GMT",
-   "vu_le": "2026-12-06T00:30:36.071280+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+ ]
 }
