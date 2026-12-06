@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43342.58 EUR, jour 8.62 %, mois -35.99 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43215.57 EUR, jour 8.31 %, mois -36.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois -3.45 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois -1.54 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois -2.92 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -29.2 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.63 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,15 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] La fortune d'Elon Musk franchit la barre des 1 000 milliards de dollars grâce à l'introduction en Bourse spectaculaire de SpaceX - franceinfo
+- [Marchés mondiaux] Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail
+- [Banques centrales et taux] Trump exige une baisse "massive" des taux de la Fed, accusée de paralyser l’immobilier - Investing.com France
+- [Intelligence artificielle] Tech sector extends losses in November as chip stocks tumble - TradingView
+- [Intelligence artificielle] XPENG Turing Chip: 750 TOPS and Nvidia's China Lead - shattered.io
+- [Intelligence artificielle] Broadcom expects AI chip revenue to reach $230 billion in fiscal 2028 - PrimeXBT
+- [Résultats d'entreprises] Accenture (ACN) Crashed 18% After Earnings — Is a Forward P/E Below 10 a Buying Opportunity? - TradingKey
+- [Crypto] Bitcoin Reclaims $45,000 as Crypto Market Adds $100 Billion, but Fear Persists - PrimeXBT
+- [Crypto] US Bitcoin ETFs Sit on $30 Billion in Unrealized Losses; Market Cap Falls Below Walmart - BigGo Finance
 - [Marchés mondiaux] Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail
 - [Intelligence artificielle] Nvidia's China Dilemma: Did America's AI Leadership Accelerate the Rise of XPeng's 750-TOPS Turing Chip? - EVWORLD.COM
 - [Intelligence artificielle] Micron Technology Has Incredible News for Investors. Is This a Signal to Buy the Stock Hand Over Fist? - The Globe and Mail
@@ -446,14 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Akara's first online auction tests buyer confidence in India's art market - Business Standard
 - [Défense, énergie, matières premières] The Jerusalem Post - The Jerusalem Post
 - [Crypto] Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's selloff won't rattle Treasuries - Yahoo Finance
-- [Marchés mondiaux] Markets Rally, But HLV Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo
-- [Chine et Asie] Cai Dongchen Net Worth: $3.3 billion (December 2026) - CEOWORLD magazine
-- [Intelligence artificielle] Why chip controls cannot contain China's AI development - CGTN
-- [Pays émergents] Fed policy decision, FPI flows, crude oil prices to guide markets this week - Business Standard
-- [Défense, énergie, matières premières] Smith & Nephew plc (SN.L) latest stock news and headlines - Yahoo Finance UK
-- [Crypto] Crypto Analysis: Is Selling Pressure Back in Control? - FOREX.com
-- [Défense, énergie, matières premières] Hegseth urges Japan to boost defense spending ahead of security review - Investing.com India
-- [Crypto] What Is BYC Crypto? An 11% Gain on Just $53 in Trading - Bitcoin Foundation
-- [Résultats d'entreprises] Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15% - TradingKey
-- [Petites valeurs en croissance] Intuitive Surgical (ISRG) Stock May Be 10% Undervalued Despite AI Surgery Growth - Simply Wall St
-- [Petites valeurs en croissance] Bending Spoons (BSP) Stock Looks Fairly Pri
+- [Marchés mondiaux] Markets Rally, But HLV Ltd Sinks to 52-Week Low in Stock-Specifi
