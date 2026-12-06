@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T11:50:35.494031+00:00",
+ "mis_a_jour": "2026-12-06T12:00:36.841021+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41899.16,
+   "prix": 41711,
    "devise": "EUR",
-   "jour_pct": 5.01,
-   "mois_pct": -38.13,
-   "volume": 175.61724643,
-   "volume_relatif": 0.31,
+   "jour_pct": 4.53,
+   "mois_pct": -38.4,
+   "volume": 179.20124168,
+   "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "4 AI Stocks I'd Be Buying Headed Into 2027 - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBrcWx6ZlJFOWt4eG1tZ2tuUmF1SkFRNGk4X0dOcTNKSmM3YzVCcjEzRlFxM25NZ3Z5bHRVM0E2STQwOEFUbUZtSGRQUlRFYTB3cXMtLW12amp4WUFxV21BWUVkOVl0QW1ZaTlmYlFtT0YtUU0?oc=5",
+   "date": "Sun, 06 Dec 2026 11:43:02 GMT",
+   "vu_le": "2026-12-06T12:00:36.841021+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 US Defensive Stocks With Strong Balance Sheets for Higher Rates - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUhaSVpnXzBVUWlUZ2xoV1NjVGRkMUJfVzNJRDdaa0I3M1FRQmV4ZV9qcWhGd2daOXpFMnB6YjBUZURtUC1ydzlONW9WWUN3WllDUUptVHZ3NVJSUkoyOHdQeG5WVkVIV0JnTXFXLU5KOFBySWJFTlFkbm5VcWtYQnczZHBGZlltbWdTbDJMdm1xdVVvZ0FyOQ?oc=5",
+   "date": "Sun, 06 Dec 2026 10:06:41 GMT",
+   "vu_le": "2026-12-06T12:00:36.841021+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "« Cela va être très douloureux pour les gens lambda » : face à l'inflation, la Fed devrait relever ses taux d'intérêt - La Tribune",
    "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNNzBjbFh6YzJEbDR6bjZaLU1uWTM3U21HcnQwNXlVV19vNWswTTdfRkhFd3ZheVl3WWZuakNqTF9VVHM4a1ZBXy1lcFBYVFlzSzhjczhrM2VyODRUWTNHcGJJZ2RIZGpvVWo5WlBRdE1RVzRTaTcxOHZVTnVwUzl4MXFnbXczWERCNGpNb1dnMmxUODBtN2d2bi13bTZpeWttT01vRl83WEcwanVCLUxiTnRNREVkVFVjWTZFb1JwazhiZWJUYU5hRGYtczdXamlYV1ZoOTJudEJDbklueWtqYlBMb2pUYW03cFNyYkUzODdUdUpDTHk0UHAzZkdoTDN6QnhyZFRoT2xWRzg?oc=5",
@@ -6452,20 +6466,6 @@
    "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Killeen Daily Herald",
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWk96UV9HNUVYY095NXZVOWpSMkF2SG43bEtEeGNwNTJPcXpnMzlabTA5U1FwbkM2RWZmbFRUNmdOeDhjamt4cHUxVERYM215VkVpaGNGQXNYeGdhZmpfbXZNNm8tYkNkVTgyNTVHZDM3RjlkUURLQ0hiZklyQUFFakRDa0RCc3l3enRXREsxUWJvWnRSTXRNcG9EU0hwYm1BQlhRSVZuR2ZXUWU3OU9kUDNrZzRGVmxtblpGMDFtV1hNZk5HVk10UTFmNUNrM0FTanRyTUprWXpKSnQ5NTJlMi1MeVNBbVM4WTlOSG9zRXNPWU1B?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Temple Daily Telegram",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFBkOEpuZk9pRlJ0bklSLTJaQko3Z0tEUFI5eUd5cHdXbW1GWmdSRHNyZ2RfczRWTUNVZVJCa0tFdGZwX21PN2lJTm4tMzV1QjdzUDNjajEzcGxwRTRUc2E4QVpFRDlNQmpBNS1MWVFjVFZsaktVS1UyMW9JMW9XMjVIRXZ2ME5TWGpMMWRObUJVbGVOQ2c?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-05T21:50:36.061455+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Eagle-Tribune",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQT1cwVHd5YVJNNnlxcTBQQ21tWVdkNGQyUTNlZHZJbXliWktudGZlTHFUSDNuSU56a2pVZUZhbHFvdHRBTUhWOXVVNExVc1JxZWtSczQwX243YnVOQlFmSlgtWUNCYlp6Y1pUcXRxYmQzcnRWaXdGekdlZlpGLWFTcjk2THp5bnRXbjRBZGI1TGQ4S0hRWXdDSlZQT01WNk5yMkxuT0xpaEVvZ092cC1sdDF5blg5RlVqS2VrM0taWGNIUDBtcl94SjFxMFA5OUFzcVpiblY3Ry04WlJ4amoweWwwZllmSHdfWGE5NzI4bU9qY3hkQ2VrdG1n?oc=5",
    "date": "Sat, 05 Dec 2026 21:25:25 GMT",
    "vu_le": "2026-12-05T21:50:36.061455+00:00"
   }
