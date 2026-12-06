@@ -4,7 +4,7 @@ POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 126 USD, jour 4.1 %, mois 13.0 %
 - iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 129.65 EUR, jour -0.98 %, mois -0.58 %
 - S&P 500 (SP:SPX) : 7297.07 , jour -1.47 %, mois -4.44 %
-- NASDAQ Composite Index (NASDAQ:IXIC) : 24186.7792 , jour -2.37 %, mois -5.71 %
+- NASDAQ Composite Index (NASDAQ:IXIC) : 24186.7792 , jour -2.37 %, mois -5.37 %
 - CAC 40 Index (EURONEXT:PX1) : 8347.4 , jour -0.22 %, mois 3.89 %
 - STOXX 50 (TVC:SX5E) : 6201.55 EUR, jour -0.31 %, mois 0.89 %
 - Japan 225 Index (TVC:NI225) : 59944.51 JPY, jour -2.7 %, mois -4.81 %
@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40728.74 EUR, jour 2.07 %, mois -39.85 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40764.4 EUR, jour 2.16 %, mois -39.8 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,14 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Bitcoin tumbles below $42,000 on AI-driven encryption fears - The Economic Times
+- [Banques centrales et taux] La Fed et l’IA, les deux clés du rebond des actions technologiques - Paperjam
+- [Chine et Asie] BYD, Haidilao Or PDD: ‘Big Short’ Investor Michael Burry Says He's Buying One Of These Chinese Stocks As Earnings Loom - Stocktwits
+- [Chine et Asie] Cathie Wood sends critical message on quantum 'red alert' - TheStreet
+- [Crypto] XRP price at Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood
+- [Crypto] Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support - BeInCrypto
 - [Bourse de Paris et Europe] iShares Healthcare Innov ETF USD Acc - Boursorama
 - [Chine et Asie] Swipe right on androids? China proposes rulebook on robot romance - WPBF
 - [Chine et Asie] Foreign Executives’ Concerns Grow over China as US Warns of Risks - The Japan News
@@ -453,11 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] StepFun and Infinigence halt Hong Kong IPO plans after Shanghai party chief's downfall, Reuters reports - Dealroom
 - [Résultats d'entreprises] Solaris Energy Infrastructure (SEI) Lifted Guidance And Beat Earnings, Is It Still 31% Below Fair Value? - Simply Wall St
 - [Intelligence artificielle] Chinese companies spend billions to use top AI chips in U.S. data centers, experts say - NBC News
-- [Défense, énergie, matières premières] Draganfly Inc. (DPRO) stock price, news, quote and history - Yahoo Finance Australia
-- [Crypto] SOL price on Dec 5, 2026 at 7pm EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama
-- [Chine et Asie] Bitcoin slumps 10% to fall below $50,000 - The Daily Ittefaq
-- [Anthropic] Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence - TechGig
-- [Marchés mondiaux] HOOD Stock Falls 5.66% to $69.06, Near Its Annual Low - JournalArta
-- [Banques centrales et taux] Le prix de l'or mondial se redresse mais la Fed et l'inflation mettent à l'épreuve la dynamique de croissance - Laodong.vn
-- [Chine et Asie] Analysts dispute claim that Anthropic ‘does not like hiring Chinese people’ - The Star

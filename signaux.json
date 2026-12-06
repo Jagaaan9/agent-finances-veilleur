@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T06:00:36.333537+00:00",
+ "mis_a_jour": "2026-12-06T06:10:37.615565+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -51,9 +51,9 @@
    "prix": 24186.7792,
    "devise": "",
    "jour_pct": -2.37,
-   "mois_pct": -5.71,
+   "mois_pct": -5.37,
    "volume": 7831159682,
-   "volume_relatif": 0.87,
+   "volume_relatif": 0.88,
    "capitalisation": null,
    "per": null,
    "bourse": "NASDAQ",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40728.74,
+   "prix": 40764.4,
    "devise": "EUR",
-   "jour_pct": 2.07,
-   "mois_pct": -39.85,
-   "volume": 39.13990462,
+   "jour_pct": 2.16,
+   "mois_pct": -39.8,
+   "volume": 39.52330574,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,62 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Bitcoin tumbles below $42,000 on AI-driven encryption fears - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQXzNUMmx3Sm9kZ1llOWEza1pIb05mNzNiMWdraWZaNC0yTVJoVFJQdWU1RmR6LUFPYUU1dmViX2lHdWU0Ykl3bkZZZW5MdWtOLV9Fdm1NRTJzR21uTUZZaUhKM2NtY1Nfc1R6R2FTWEtVdXdyME1iT2RwZjZyWThjemhWUkdaVHVEXzM1dWFLRzJrYlQ2WDgzbXgtV2hrMTNYbGhWNnZKU1NvUDc1VUt6WXpBWkV1NWVRTzVUSWNuOEJuVWZPdHYxN0NZeW8xejNsYlhGV9IB1AFBVV95cUxQXzNUMmx3Sm9kZ1llOWEza1pIb05mNzNiMWdraWZaNC0yTVJoVFJQdWU1RmR6LUFPYUU1dmViX2lHdWU0Ykl3bkZZZW5MdWtOLV9Fdm1NRTJzR21uTUZZaUhKM2NtY1Nfc1R6R2FTWEtVdXdyME1iT2RwZjZyWThjemhWUkdaVHVEXzM1dWFLRzJrYlQ2WDgzbXgtV2hrMTNYbGhWNnZKU1NvUDc1VUt6WXpBWkV1NWVRTzVUSWNuOEJuVWZPdHYxN0NZeW8xejNsYlhGVw?oc=5",
+   "date": "Sun, 06 Dec 2026 04:40:00 GMT",
+   "vu_le": "2026-12-06T06:10:37.615565+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed et l’IA, les deux clés du rebond des actions technologiques - Paperjam",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUXJqQ1Q1RWtYZVgtTWJWRy1WZkRWVG1FSFdUbHU3a01BLVgyZWxyYmVYYXoyZTM2RXJuako3Tjd3VXpwVmtaYll0WG5DUUU5NWpSdmtFelNqWi1HZmVRM2Rfb3IwQWZjNy16ZUMxcmRFSlJvc0FSeGVOUGdXQkFwUV9PWHFpQXl0Y3FxZy1OY1h6UmcxMHJR?oc=5",
+   "date": "Sun, 06 Dec 2026 06:02:34 GMT",
+   "vu_le": "2026-12-06T06:10:37.615565+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "BYD, Haidilao Or PDD: ‘Big Short’ Investor Michael Burry Says He's Buying One Of These Chinese Stocks As Earnings Loom - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUlJpRS1RX2RnemZ0T0pjSEtSVVM3SHA1UzZoWWJPdXlqWDU3UklUV04tS0ZVdXd4NWdWNGNzb3ltVTZkMWNRQ0xXdWxfVHVfWHFLbkZQY2tqX0hMclRocTB1THpUQzZqbEx6Y3JaaVB6MXhFbmswYldUcEdDUkNRZ1ZEWWdiN1hfVWsyT1lhaXFxNDRYQ1JnSUFqaHZpV0R5WmRBUzZGalVFYzR3NE5XVEIxUmxHNWFyeHc?oc=5",
+   "date": "Sat, 05 Dec 2026 13:00:39 GMT",
+   "vu_le": "2026-12-06T06:10:37.615565+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Cathie Wood sends critical message on quantum 'red alert' - TheStreet",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0QwTERDSEIyU05LS1l2OEFmV0V2SGxYS1JJanA0aXZkd2h2NWJFOVZGcGlpSkdqcThaTU5zRHFOWERsUXBmUm53TDU3MkJHbkhFWVpLMzlwZ2hyWWpfanIySHFSSUVUc2lGZHZfQnpRMTA4U2pzMHgzMXFKbVZZVjByWkV2ak05b2k3a0hkSHhTSUZmLTVfUzd2LWR5Z2M?oc=5",
+   "date": "Sat, 05 Dec 2026 20:18:17 GMT",
+   "vu_le": "2026-12-06T06:10:37.615565+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVU5OTm5GZW9JQzN6SzgyTTVucGxjY1JzUGRGRnBBak16OWRGLTN2cS0tcHpYYXJEaUpXTWZSRDN1UWI0dFJvNG9UYW13TW9VU1JUalZweUhacmM2RWJtQ3AzMFRVNHYxNmwxM2NYTHZFemltVklBTnJpQktNbkZUVlZmWC1RbzFkZjl0VFR4WDh6bDRQdXF2b29WRkhCX0gtMEpKSGpDam1KUkxu?oc=5",
+   "date": "Sun, 06 Dec 2026 06:06:32 GMT",
+   "vu_le": "2026-12-06T06:10:37.615565+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTdzVnRsMmRGZFE3X0sxQUFTVjhlaWJZVHhqc2VOT096NUhZai1BVGE3VTV6TnBwN0pXY2h6a1JlcDAyX0N2MUw2TFZDM2RFTGpoRnlON1h0a1hpZkQ1U1FoR09sOFFWR2MycnZxZlEtTHpHbEFNaWN0RERsdDBkcXloWWl5Rms0bUVxYTBMQXZnZ0hUaksxbjZJcmRrd1ZwdkZtZ2dhZ1V2dXBKZEt0WWlBOA?oc=5",
+   "date": "Sun, 06 Dec 2026 06:04:36 GMT",
+   "vu_le": "2026-12-06T06:10:37.615565+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 6, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcEg5MUxIMC15SG1yZ0lRS3QydlhFSEJtaU9OU2FUY3FQMEdIXzBRZDBXNkIxX0JXZTJON2NoTHoxamhsMS1mcmZ3RnEzQVN3V0tWR2FzX2pyeG1vcnZRbnZ5UWUzT2RHajhHYmhzM0lNNUtQNm5uVXJ6VzhVS0s2c3lJdzBMVGxud2hseGdmaEVUYkRfM1l6MmF5c0owSmpBY1doeHd6UGJ3dXBs?oc=5",
+   "date": "Sun, 06 Dec 2026 06:04:35 GMT",
+   "vu_le": "2026-12-06T06:10:37.615565+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Robert Kiyosaki Cites a Bitcoin Purchase Price Market Data Does Not Support - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wUWFWb3A3cHpkcm1Ba1BhdHZKU3NNZWpXckFhZGUxMEk3Umo2VkpqNmpFSUt3THBWVnhYcGMwR2hkbF8wVFh3ZFJtaHU5Q0lwQWg0VGNTai1ZbHJYSDlGTW16TmZsTzZmdm4yb1JHcWRDLTNnSVE?oc=5",
+   "date": "Sun, 06 Dec 2026 04:55:19 GMT",
+   "vu_le": "2026-12-06T06:10:37.615565+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "iShares Healthcare Innov ETF USD Acc - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0bXpYZ01jbkhFRDVrelFMcUluZzhuYVlNOGhDZ29PakhFZGdSQ2NUQWJTTU1PMTlobXJKUDlTekFRd0twVm5rNG5MOVNUbXk3WTEtcFZRWHNkWENWbklSUFgyNTJaUDdC?oc=5",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSUtnamtaLWpYOTJMa282a3VZMUxQTE1PWEtfZlB4b3FDVkh5UzdBZU1NLU1vdWxxc3RZQmlNSk45ZDNNaHRQcTZ1VmFVc0oybl9QamRSYVVzQ2I4VnZOa282QjJZdVJnWF84MU8tSXNmNWZDdTAwcldRbFExVmhqR1J3Rnpmbkl3Y00yX3JVaUhDand6QVZnR0tIeVRFYjFjLXh1T2FBTlB1dUxqQTk0SnUxTjgzZTRDNVRTdTA1YWhuUdIBxwFBVV95cUxOWHo1eTJNTUZTUjNuMndPbmtvWjdoZktNbGowUG9CVXV3dnZsQmV4T2xQWUZLR1NGZmhQUFRHNzU2RC03R0lBZEdUSGZ4cEVlSzFrQmRWYmh3cEF1LUNCUzgwRkZpcGFfVWhGaWlEVmdpYzRVR1ZZSlZoZFhrOXhweVZ0SGltb1JWM1I4UTFpdzJUT0I2emNQSi1ZWUdydEJ1Wi1TbWs3ODExNGRsZmpiWGRxUzUybEVTNFdRbWJ0eHBuZXhaX2Vz?oc=5",
    "date": "Fri, 04 Dec 2026 21:12:23 GMT",
    "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Leonardo DRS, Inc. (DRS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fdllEQzJpRDFOTktJOHhzZzh6dXQtcjJodmdfQWxvNTF5X1BtNkxlcmxwcEtEYTByWkdMUXZ6Q2o3TWFKOWJTYnAxZWZuT3l6?oc=5",
-   "date": "Sat, 05 Dec 2026 05:58:46 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 US Dividend Stocks For Steady Income When Markets Turn Defensive - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU29LOUsyaWFqc09fWm0yNXU4VWxQUXhWeHJHd0lvMGllYk5vZ0VyNWFQZEI3Rk03d0lRYlNfNlZBZjFqb1BDWk9qX0JQcDJUeXBVMTNCX0Utcm5YV3FZQTRoblNoeHZvdHBFakpNSnlZUFpiZ1pTdHo1VUFqMVMwY0xwMDQ5Rjd2TXYwWTNwYjh6eERiaEtUeW9STXdzQWZMSGVxVEhOZFlSTGsydG4wYTdfUDJBRGQzQjYwTE5OUFVMRVNocWJjOHdZeElUU0FqVldMaNIB2gFBVV95cUxQbkdwblZGcUhLb2h6V3pXcVo4bzNFOUhhWjZQTjdiT2dSN2tKeFFpVVhTaGVsOVRyakFVd19QSzhxVlFpdEF2TllIZnBrcm4wYm9IUFdaanNYaTllQ2JXUHdod3BQQ25kRkJNMVBwSVBPQ3dyb1cxQWVHdlhDV0Q5MUFfQlRReldaTmdpOTF0S1V1RjRTNVJhajY0SUdoUm50MjFQOXgxa004WjlNZTZJN1Q1eVpUX3BKYm9SN1JYNTlnTjVSWFJVcnRyUkUzR1BJUmhrYzdDRGE5Zw?oc=5",
-   "date": "Sat, 05 Dec 2026 02:10:55 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Could Rebound Quickly Under One Condition, Says Tyler Winklevoss - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTlR1eXk1UU93N3hZTHgyVzNoZHFVb2xsTXRfT0tJNVV3SEJpbWdiNU1RNFYyY2JteUpPNGExNmxvOEVTNlFrQXZDUm1FX0I5cGptWHlaSVg3N3JqR0dadUk5NGE5Y0ttTGt5Zk9FLTFpMm41WHRZWFg4MnRjM1dBaktpcjRVc1BkellibGcwY0l4TmNvSVo5cEtCMTlwQlZUclIycGZUcHROdGp3WDFreXJpS3dLdF9YLTNZR1pDYjN2Zw?oc=5",
-   "date": "Sat, 05 Dec 2026 17:30:07 GMT",
-   "vu_le": "2026-12-05T18:00:37.230414+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Chief Privately Called Jensen Huang \"Greedy,\" Old Silicon Valley Grudge Resurfaces as Nvidia Changes Leadership - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ybEt6LU93bS1CQy1wNEJ1TUQ1b0F4ZVJ2YWVIeEFuZlpZSTF4c1RxenhWdUVqT2tqdUJhRGViRDRIOUd1dmViUzVmc2dPNUlfSUxraXNYTVdZOFRmNllHSjZ2WkIxOWxKWnB1ZXZzUUMwc09jdEE?oc=5",
-   "date": "Sat, 05 Dec 2026 07:25:00 GMT",
-   "vu_le": "2026-12-05T17:50:35.569960+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic, OpenAI face EU scrutiny after AI agents slipped their test environments - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GYUJvQURwbHFkbnBSLUpIZUExaU91VnpFSk9jU3NoX2ZzM0V4c3lkY0lkTWdScy01V0tzMFpWSTFKVmhBWHRPUTd6Zkk1LU1PNl92dWFZRUFOUm5PQnlUUVdRdFNlZTlvMmRjelVELWpSUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 18:04:51 GMT",
-   "vu_le": "2026-12-05T17:50:35.569960+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine en légère baisse - Yahoo Actualités",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUR1czBGZER4SFpMd2xLMXJVUjE5V3RnenRoNk4tUmN5dG9vNEVPREhDclZTa1A2X0hpcnRiRTRFN0JhRVB4cWZrSjV4UzhIUTVGbnpWTUNTOE93Z1c5aWZvUDZNTkUwYmJqbFpBWEdRWTBaS3dqclkwcVNjem1MaGJibzNDTmlKN1UxbnlR?oc=5",
-   "date": "Fri, 04 Dec 2026 17:56:33 GMT",
-   "vu_le": "2026-12-05T17:50:35.569960+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Européens prêts à renforcer les sanctions contre la \"flotte fantôme\" russe - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQd3VaZmhLSTg0Vm9ENEtrd3NqQmoxWUs3TlhKaENRcUFfcmNQSF9jU0NhWUZ0bEFOM2dEMU1SVU1nOUpJY3dVRjdLb25PM0hfOFdJNmNnMTRfT0pMWC1MZFp0bXpyWWJpajl3czFrTTN5UjF1a0RvdzVxS2tLMHZIbk1CTmVEaHdMcmZDRHNwQVNIeUtCMEs4eXp2NHdCVHZ2dGJpZFg2cWxKb2pjMjlTeFFTbzZNaml0OXRIMUtiLWV6ZTBQVnRYVV9MSUVtdDktQXpKWGd0SmszVGt2Zm4zWnl3N2FteXV6WElrc0pjdDhZNWxGbkRGVnpTT3cwaF9HbXFBUkZ2ejZCcVhvMmE0?oc=5",
-   "date": "Fri, 04 Dec 2026 23:52:00 GMT",
-   "vu_le": "2026-12-05T17:50:35.569960+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Banks question Asian AI data center loans as U.S. chip rules stall deals for Zankore, PaleBlueDot - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONk5uTnpLc1lMb2NWM0JtMW0xUXExQWh3eDlNYlA5V2h5cW9HMjVNUzgxVEVJNnAtV1BnZEZVV0lDTG1oSUhjbmZXTnBLT3pzRkhjbkpnMExvWVQxMTE0M1dNaUgtbVZRSmVHNlZ4YldSNjJSRjJubTJwZWs4SF9RUi1aRWZuSkRxdWplMFpmLTEzdzZt?oc=5",
-   "date": "Sat, 05 Dec 2026 17:30:00 GMT",
-   "vu_le": "2026-12-05T17:50:35.569960+00:00"
   }
  ],
  "erreurs": []
