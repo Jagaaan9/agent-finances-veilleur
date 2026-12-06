@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43210.03 EUR, jour 8.29 %, mois -36.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43103.25 EUR, jour 8.02 %, mois -36.35 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois -3.45 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois -1.54 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois -2.92 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -29.2 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.63 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Trained Frontier Claude Models on Under 1e26 FLOPs. Chamath Says That’s “Within Reach to Tens of Companies” - TIKR.com
+- [Anthropic] Why Anthropic Is a Must-Own Stock - AOL.com
+- [Anthropic (FR)] 2026: l’année de tous les extrêmes - Le Temps
+- [Petites valeurs en croissance] Grab (GRAB) Stock Looks About Right Despite Trading Below Sector Valuations - Simply Wall St
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Tech Xplore
 - [Anthropic] Anthropic investor wants an AI training timeout, not a shutdown - Digg
 - [Chine et Asie] NIO Stock And BYD Shares In Focus As China EV Tariffs Reshape Exports - Yahoo Finance
@@ -456,7 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Dogecoin price on Dec 6, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Wall St Week Ahead | Fed rate decision puts stock market’s shaky recovery to the test - Business Day
 - [Marchés mondiaux] Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail
-- [Intelligence artificielle] Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’t - Yahoo Finance
-- [Intelligence artificielle] Arm Holdings’ New AI Chip Brings a Margin Test for Jim Cramer’s Pick - Yahoo Finance
-- [Petites valeurs en croissance] Sezzle (SEZL) Could Be 20% Undervalued Following Strong Q3 And Raised Guidance - Simply Wall St
-- [Pays émergents] Want to invest in US stocks through mutual funds? 9 international fund schemes reopen for fresh investments in 
+- [Intelligence artificielle] Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’

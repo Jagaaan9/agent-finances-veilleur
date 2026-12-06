@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T21:40:34.750018+00:00",
+ "mis_a_jour": "2026-12-06T21:50:36.393491+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43210.03,
+   "prix": 43103.25,
    "devise": "EUR",
-   "jour_pct": 8.29,
-   "mois_pct": -36.19,
-   "volume": 559.84417581,
-   "volume_relatif": 0.99,
+   "jour_pct": 8.02,
+   "mois_pct": -36.35,
+   "volume": 571.12111509,
+   "volume_relatif": 1.01,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Trained Frontier Claude Models on Under 1e26 FLOPs. Chamath Says That’s “Within Reach to Tens of Companies” - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVVJeHFxM1dMY1AxZkpXeXduZzkzb1VyZ3lvQTkwcmZfWjFTRy1uOXptYUdVY0VaQjhsV2hEZmFfNG5LWU1PWWRCbHIxUXVrR0hWTm1CVGlfYUdEanNRRExWMl9EMkkwN1hINDA0N3VMUzZ1UzRKNmZYMFVQMlVLa1NGYWMxS0ltT0hvQVR6dklJaHNQVlBjVjh6c2tvc25WajUxNUc2SnRSdWNSOW5OcUhxMV9td2trVkVlejJ1RmdUU3FuZjJ5dTJIZ1dRTEVkMnpQZlNB?oc=5",
+   "date": "Sun, 06 Dec 2026 16:56:05 GMT",
+   "vu_le": "2026-12-06T21:50:36.393491+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Why Anthropic Is a Must-Own Stock - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KRG1WQ3I1cW5ueDdLR0tBR0Y3S2U4bTBnb3dlSFBxdmFYSE45TVc2ZXppQTlnOWxjNHF2aUwtaVdwYVp0QVA1c2hHSl90aFhYT0RqUVR0NUxtLXBSa21obVJ1TnM4Zlk1NlFNSHJjU0VYRXRnQ1RFVkZaLTg?oc=5",
+   "date": "Sun, 06 Dec 2026 09:50:02 GMT",
+   "vu_le": "2026-12-06T21:50:36.393491+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "2026: l’année de tous les extrêmes - Le Temps",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUXZkZFlGUUdFdURnbURqbHk2MjZtSmdOWFhiMzBMd25sb05yb0FxcF9uZ2NTUTBBd0p0MmNHWl9naGFHYkZYcUpBM1lKMXNmTUpBTUZwYnQ4cjlEWXl3UDlhV0Y3LWVUWVE4Tjk3WjhWT0IyX0VlVWtzTEVkb05YVg?oc=5",
+   "date": "Sun, 06 Dec 2026 20:05:52 GMT",
+   "vu_le": "2026-12-06T21:50:36.393491+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Grab (GRAB) Stock Looks About Right Despite Trading Below Sector Valuations - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQlZRc1RidmVrY3hic1p1MlgzWEJhek5DNl8wYnc3akxwLTktUkJNZE5fa0VfZGIyaDNIejd5NE9zelpNdFBZUDE2TGV0WDE0OV8wUmNVUmRfMElaSTY2RzJ6dUJteFhOWXBUNEl5bEc4VVlOaFBJdmd5bHZfSW1GOTdrd21YbDBLYTdkREw0OGs4MnZaQXg0QVpYczMxaHFGZ2FGNllUSHJhaWVCWEVZM0RTTWw5VllSTXM2d1FTT1NhSUZ5SkpsOVZBSDJkYzgzVFJMWtIB2gFBVV95cUxQZjFPX19FMnUxTTJjVmlVUllvTlpOd002V0FueER1UmxkN2tiTFJBeVdqQlpBZEVYM2lvMW8wTHNiS2lGM0w5RTZHLVRxVVl2X2k5a1Q1S01HREJSM3BKR0hhdU9sOExrLTJXN2tMcnB0VVhyeDdOX09Id3ZGWGJuU1oyQVRTYVdaWUxlRXJqTGp2NzNJLWxBZm9lRDhjN0V0OFdtRkZNNU1XSkpIT215S2IwRGhhdlladGVMTHVMV2N2N0pyOUMxaUUzcXk2R2h3dUhRNElmdmtVQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 21:10:08 GMT",
+   "vu_le": "2026-12-06T21:50:36.393491+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Tech Xplore",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzh4b2ZVZFZiYmxDSUNrb2M5bWZNeV85OTh3V2NxbkQ5aGhXV0ZMckx4QUhyUDNsRUVHSE1XM042cWR0bl9uQXNhRkM0bXBfMm56MW5peXI0WXRqV3U1ZnQxbEFWLVB5cnZObnhkTTZFdWN5TkN2ZllKVlgwdTlzVHRGd1JpSzR5c3d3a250WHAycDNmNERPbmtwdF8tRHNiT1B3bA?oc=5",
    "date": "Sun, 06 Dec 2026 07:06:00 GMT",
    "vu_le": "2026-12-06T08:00:35.360961+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 6, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOF8wekhEN2oyZ2ZKMElfSG9QM2d3MGk0SWZra19CbGprOXV4TWZubkxrNjY0dTM2ZjV3ekVZbUZkZzFQcFAtcFVWOXZJU1dPZEp6R3ItV09YQ3o5bl9nZkdFb3BzNERkNThsTnVtRHozTG5NZVdCcEZJRl9EWGhIZ1ZRUmE0azFnVzJkRmlMUmcwTjF2eURUbGJmMGVSYkRZeGt2a00ya0pUOG9kc01iWFZ6SQ?oc=5",
-   "date": "Sun, 06 Dec 2026 07:02:38 GMT",
-   "vu_le": "2026-12-06T08:00:35.360961+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La faiblesse du yen incite la Banque du Japon à « rattraper » son retard sur les hausses de taux d'intérêt de la Fed. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcldtZ0pIMEVoS0NVeWlqRUdlSzBDR2k5cWJKelRObU4tLTBqejVYNk12U1R1VUJUTFR6b3Q0aVhoS0JFakJUcm1JUXJSMUhxYU03M3hGU21wQnhNRjZlS1d2b0FuQ2MwN1hhaDM2UmpBSkJOdVEySGdHaFAxLWd0Vkl4ci1ha0R4clVKSGk1UzRCcmtqeFBvbWNVYw?oc=5",
-   "date": "Sun, 06 Dec 2026 06:53:03 GMT",
-   "vu_le": "2026-12-06T07:50:35.751400+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week - WHEC.com",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnBvRTRzZmxZV0lrS3dOT3dva0RQYjI0R3B2Q19fYzNHcFRmaUdIU1BNRDZvXzVKbFJaRGVPbkNwZWRyX2stXzBYSjZrellhWGpKSUNDR2VtUnJ6Ykd6MWQyOHpEdmd4U2tMZWt2bXI3UlVDWGFKZVZ2NEZDSkJDbFo0ZzNUU2NMYWowYlNUajBuci1sdTVPeGJHUE1COEYwcHlQZ2JaalpoVnpRcG82czBKUGJnU1U?oc=5",
-   "date": "Sat, 05 Dec 2026 17:52:40 GMT",
-   "vu_le": "2026-12-06T07:50:35.751400+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Weighs Impact On DYN Stock Post Novartis’ Phase 3 Failure — RBC Says These Key Differences Could Lead To Better Outcomes - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMHppZFdkUGE4bU5rZUNEUzM0ampickd1YkYwUHJ1ZTdDM2FGQVpfb3ZJck9HZm92R09weHktd3Z3X2JoTWJvZW01ZFRXbDdMaDlHdUNLQ0NfcFZXT1RuQ2xhNXkzTXM0ZU12VDVLRlp3c2xXSnlzOVJLYmdTNVB6cjB3YWJzdzhlSUtJbGxVaks4WlVnZElaRlVJcllFbGlCNUpXMHlFM1N6bWtyQjJ1MlgxNzRGdnc?oc=5",
-   "date": "Sat, 05 Dec 2026 14:03:42 GMT",
-   "vu_le": "2026-12-06T07:40:35.843781+00:00"
   }
  ],
  "erreurs": []
