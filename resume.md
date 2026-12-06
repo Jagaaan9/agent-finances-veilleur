@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 126 USD, jour 4.1 %, mois 13.0 %
@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42473.76 EUR, jour 6.45 %, mois -37.28 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42658.12 EUR, jour 6.91 %, mois -37.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] What the Anthropic IPO Really Means for the AI Trade - InvestorPlace
+- [Intelligence artificielle] Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail
+- [Intelligence artificielle] Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Globe and Mail
+- [Résultats d'entreprises] Cybersecurity Stocks Surge: What's Driving The Positivity? - Howl.Link
+- [Pays émergents] Share Prices, Stock Quotes, Charts, Trade History, Share Chat, Financial News - London South East - London South East
+- [Défense, énergie, matières premières] 3 Space Stocks To Watch In December 2026 - Yahoo Finance
 - [Marchés mondiaux] HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance UK
 - [Chine et Asie] The Case for Selling Chips to China - The Free Press
 - [Résultats d'entreprises] NBIX Stock Slips As $2.9B Soleno Deal Triggers Fresh Drug Safety Warnings - Stocktwits
@@ -454,10 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] META_TITLE_SECTORS - Yahoo Finance
 - [Crypto] Robert Kiyosaki Bitcoin Claim Cites $230K Purchase Figure - Bitcoin Foundation
 - [Marchés mondiaux] Why Is Dell Technologies (NYSE: DELL) Stock Falling? AI Server Growth Fails to Stop $70 Billion Selloff - TradingKey
-- [Crypto] XRP price at Dec 6, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin holders lock in a record $4 billion in single-day losses - Yahoo Finance
-- [Marchés mondiaux] Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning - Stocktwits
-- [Marchés mondiaux] ASX Week Ahead: RBA Decision and Wall Street Set the Stage - JournalArta
-- [Bourse de Paris et Europe] TP ICAP Midcap à l'achat sur Stef malgré une consommation en berne - Bourse Direct
-- [Banques centrales et taux] Le prix de l'or clôture la semaine avec une forte inversion à la hausse, les experts prévoient de nouvelles tendances - Laodong.vn
-- [Intelligence artificielle] Nvidia Tracks 100K+ GPUs, but Huang Calls It Incomplete - shattered.io
+- [Crypto] XRP price at Dec 6, 2026 at 5am EST Crypto Prediction Market - Robinho

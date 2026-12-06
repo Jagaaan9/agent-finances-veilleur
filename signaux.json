@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T13:50:40.518931+00:00",
+ "mis_a_jour": "2026-12-06T14:00:36.627018+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42473.76,
+   "prix": 42658.12,
    "devise": "EUR",
-   "jour_pct": 6.45,
-   "mois_pct": -37.28,
-   "volume": 355.79611192,
-   "volume_relatif": 0.63,
+   "jour_pct": 6.91,
+   "mois_pct": -37.01,
+   "volume": 360.76988225,
+   "volume_relatif": 0.64,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "What the Anthropic IPO Really Means for the AI Trade - InvestorPlace",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRVVNWlBqX25BN181YmUyQVROM2FDMFF6WjVtWjczaTB2cTdYcFFZTmNtOHRpQTEwTkE3NG5DQUIzWDFxOHJ5bEhpblhaZjc4aEhvYmFsZDBvckY0c2hZb1p0d1dNenpKcFJrci01TERiRGsybXVJYUUxc1R1NXU5c1Jwd3dKc1NDRUJ1d2djWTV3a0NEZ2owOUhTMWJScWFoRzVvZkN3aDNuWjNP?oc=5",
+   "date": "Sun, 06 Dec 2026 00:00:16 GMT",
+   "vu_le": "2026-12-06T14:00:36.627018+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s Massive Investment Portfolio Is Really a Bet on 4 Companies - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWlZjY0wwNnQyU0M1SmcybGdqWFVqNHI3OTZIMkhoUzVnYnRxOC1BRTEzMzVMRW94TFZfWlpQZmhmWGtXZktmZHA2dGx1YXdWZGRwZ0hmaERqMlZ4LWxNenZmUUNHNHN2THhTc2ZNNXF0dm1GQy15YTZRNzg0MElTS1NqblpSeUFlLVRBUFBpSWlXeHItRlB3LXFvbFM3MEotWWFyN0dZSXIzZ3c1VmxXSnJ1cUxjS3lJWlhIb2NINFJBWDlpUFhjWE11LUtkZnEyM052bzZTUjM0cWxiMVhiSndqcFhCUnB5cHc?oc=5",
+   "date": "Sun, 06 Dec 2026 10:58:09 GMT",
+   "vu_le": "2026-12-06T14:00:36.627018+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa3B2R3JtY1FmLVNHZmh4NE96MUlzZlo4S2Y5S0hvRjcySzFnZmhjQVNuZjQ1dElfb2U0UmluMC1ENmxvS3BmcDFOM05lQ25rd0hBdjUtYjk0WFo0ejU4cG9YbjlReGdDWXhyeGRBbXVaeE5IaFpFdUpqNEYtS0JhNWdpajVZMTZ4MjVTeDJrWWNfQTV3Y3hUWWJJVFNQaWpLdmVGODExTXNCWWVILTFiN2dEOXlFbUR6QUdRQ1pOMmtnbVEyWkh1OGlxRTBRV1RoN2pHYnBkVFBodjZJZmhIVW85c25oS28?oc=5",
+   "date": "Sun, 06 Dec 2026 13:51:25 GMT",
+   "vu_le": "2026-12-06T14:00:36.627018+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Cybersecurity Stocks Surge: What's Driving The Positivity? - Howl.Link",
+   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05QkF3aEtKOGdablVFd0dHVFVrRjhhNXE3X1lBYjhNZFBleUV5dFdEU0V5eGR6WXlLTjRR?oc=5",
+   "date": "Sun, 06 Dec 2026 11:00:00 GMT",
+   "vu_le": "2026-12-06T14:00:36.627018+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Share Prices, Stock Quotes, Charts, Trade History, Share Chat, Financial News - London South East - London South East",
+   "lien": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE15a0pnSlVXbUxWSnZ1Ul9mT1RkekpRYms2djM0QVlJTm5HaUQxLTlyZ1NXZkg2Vk10N0E?oc=5",
+   "date": "Sun, 06 Dec 2026 10:49:19 GMT",
+   "vu_le": "2026-12-06T14:00:36.627018+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Space Stocks To Watch In December 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdmVhRDc3ckNJalJ3TTMzZ0ZRYlk1WmNmZnBLRnU5bDY5YVJJbDMtcGxoNXlobDJLN0Z2VHE0cVBic0w0LWhEbDNFR3pkb0IyX0R3LXYzUHc1WldINk9MY1FZV2J5VGMzZjk1bWdpNjIyZDVOZmxYVlUxTU1yUmEyUWRBWXhfU21HUkp2RkwtTnBGREJ5a3N0ZnlR?oc=5",
+   "date": "Sat, 05 Dec 2026 16:09:47 GMT",
+   "vu_le": "2026-12-06T14:00:36.627018+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "HDFC Bank Limited (HDFCBANK.NS) stock price, news, quote and history - Yahoo Finance UK",
    "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PcFdPSUh6dUo2TlBYVkt5MDItTVVzZkJJU0FEbmNhVVdaSEZlaEtsNTVxbVExOWpFWFk3b09mN1RRZkd6S19CbERjZVRoUDFNcHJ5VWxIMU9PdXM?oc=5",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2RTRJdGFBb1VkVklUUXF5RmtzQ2lFR3VXSTdrVTJ2SXhyYUpSR1BScEtBakZnOThxMjAzVDM1NHJlSEtDSmdINy1KOGF2ck91VmtTVnptTWx5bzdZbTJubjR0WTlvcFdqSjg1Z2c2bXZMekhvYXc?oc=5",
    "date": "Sat, 05 Dec 2026 02:55:00 GMT",
    "vu_le": "2026-12-06T00:00:36.255590+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux de change du dollar américain aujourd'hui (6 décembre) : Le dollar américain prolonge sa série de six semaines de hausse. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSzliX2x4TFEtaFdXLUFSN3VTaFpCM2dMZGNQOUIwYTluM2JmRGx6S1FlQ212R1JWcUdZeWktQzVaeFJNNl9TWERxaHVpRzFxcnEtd25qb2pSVFltdWNmWnE5MzMyUHpvcVFwM3VrcU9tS3dXZ01hRXVTTElGS01mVWV2d3E5Yi1fbU9QWm1ibkRNRkF4eFhtdmhqeWJDWHNMWnc?oc=5",
-   "date": "Sat, 05 Dec 2026 23:36:16 GMT",
-   "vu_le": "2026-12-06T00:00:36.255590+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le créateur de ChatGPT tente d’accélérer les rentrées d’argent avant son entrée en Bourse - Ouragan.cd",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMFdLNkpicmU3ZHEtYzNxQlVuYnZZTFdPSTI2QTNwYTVHY3FuRHNudUZNQmt5ZFZKdlprWVpqbmlYbUMtWVlPUzN5dzF2RE04cnJSQnVfc1NNLUdEb2hKSS1Ic2M0b2NJMnZaS1NjM0dTV0JPeENua3FfRlNNQ1VQYkYtZWl0d2pCYVpZQlZXT3V6LUZ0R2hHR0J4aVBvUjA4M053bU9FZ2tKMks2Y1gwdzNzMXQ?oc=5",
-   "date": "Sat, 05 Dec 2026 14:09:00 GMT",
-   "vu_le": "2026-12-05T23:50:35.275007+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFVWZGl3OXZtZnc3UGM2c0FwbHFLRWRCWEhVeHhoOEZTNkEzSjd0aFhhT3VuaGhCX0ZXTlZDbTFxTmg4cEJwd29fMlhfZHR2a2FYREs4Mi0wZVJ1TnQteFNJMjZ1OEJ0aTh0T05uME5ETWZQRWlKN0dTR2ZWcVM0TkZESV9RTWFva2xJUmJMQjg?oc=5",
-   "date": "Sat, 05 Dec 2026 23:15:02 GMT",
-   "vu_le": "2026-12-05T23:50:35.275007+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "The Elmet Group Co. (ELMT) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQZFVhZUY2SHIzOEdvVEhON2E1d1dFNlB1V05GU3pHT2E3eGVtcjVEamMxOHVURVphZklkZmhuazNadjBjNHhaNGh2cW9nSm84d1E?oc=5",
-   "date": "Sat, 05 Dec 2026 12:50:49 GMT",
-   "vu_le": "2026-12-05T23:50:35.275007+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHNsMjV4RG16Q1NIc1ItRjVNSGdqMUp3aFhFVk9QV2UwZWZFNjNBdUpLR2IyQjVuZXVPMUtBejd4TXhYZ2tidkNiWFJKMlpRSE9MaGNLanR2Rkh6aS15NDQ2dXRxVXpYaS1URUVWX2dTQzFVVXM2enZnUHpXeWU2cTZBM2Znc2pDbG9vWk9XOA?oc=5",
-   "date": "Sat, 05 Dec 2026 23:11:37 GMT",
-   "vu_le": "2026-12-05T23:40:34.508499+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc0RCMjdqX015R2NmVHdBcFNBaVBpOW9LZGVEaGI3WDVhTS1EV2tTU0ZfaHpIYWI3WkhzeUozX01DUEZMb2NLbjRGdVBaanN4amQzRTBoV0VPbjRTeVFQZjM5M043Sy1fTXViUHBRMWhTZVJYMi1JMFlWT2xKM1BaMTRmRkJxMEtvNGd4Y1dqaDRNNThidmZYMmIyOEFUaUpjVDBDMEVrYw?oc=5",
-   "date": "Sat, 05 Dec 2026 23:15:00 GMT",
-   "vu_le": "2026-12-05T23:40:34.508499+00:00"
   }
  ],
  "erreurs": []
