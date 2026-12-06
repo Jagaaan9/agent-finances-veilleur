@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T15:10:35.203816+00:00",
+ "mis_a_jour": "2026-12-06T15:20:34.801900+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42748.11,
+   "prix": 42811.09,
    "devise": "EUR",
-   "jour_pct": 7.13,
-   "mois_pct": -36.87,
-   "volume": 393.70184634,
+   "jour_pct": 7.29,
+   "mois_pct": -36.78,
+   "volume": 397.72664579,
    "volume_relatif": 0.7,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks to Watch This Week: Broadcom and Costco as Fed Meets - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSHoxR0FqNDJhRHN4bEY4amxXYU1oc0VsVHY1NDdaZDkzNGNQNGk0b1Q4Q1VxOGF6eFFDZkdJR2JRbU1fcEpfVHN1endyUHRKaFNzd19CcUJSQ3Y4MWhyOFFqZ2x1U0hfZDNIem1wd1FTZVRNWlRMWGF1V2tqa1RCel9MczNKeGJlV092R0czSF9EbnpjZGZhQm1WWDN6dw?oc=5",
+   "date": "Sun, 06 Dec 2026 11:02:43 GMT",
+   "vu_le": "2026-12-06T15:20:34.801900+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLTF3OExlX2dlenpRSXlvNlJncW1WQmRWU1BOY0g4REJuT1JoNDZ0RDhkV1pPalU5Qk0tbUNoZngtbFhCdlM0WTd5aWdFdzFwWXhPS05CdVd2XzU1OVlTTkc0eWlOTjQtUGFBaWVobnVmSW1KTU9TZ040QlVKcUZTOUMwUEZaN3U5ZmJsbWl3aFpqUnFKb21TVDJvbEtwaktObmRzOGNUTUlvNXZxTWhyZksxbWgxckhFTm1NbWpsX0dJS1hQd0FuSFBXRnFhUTVvbGxsb3BSalE?oc=5",
+   "date": "Sun, 06 Dec 2026 14:22:00 GMT",
+   "vu_le": "2026-12-06T15:20:34.801900+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "How Raised Profit Guidance Will Impact UnitedHealth Stock - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEJGQVFVT2VUMHoxVng4UGtPQ0Z1V2RYb1hYdmVNWHAtcGNWVENRWGdIdW1pUmtWYUVxQVFhY0VudV82RW5JY25fdk1SNUp1dEQ1UV9GX193bFlDRFNXekNHUmxHN1J4OUVrYTRQcVFtakNKZXdtT1hhUDZSLUZRMVkyaTMxdDQ5UlpPcTc0UERQaFRNeElLaHlhMDdMaG45SXRtVldn?oc=5",
+   "date": "Sat, 05 Dec 2026 23:12:08 GMT",
+   "vu_le": "2026-12-06T15:20:34.801900+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "The Pentagon needs another $45 billion to replenish its ammunition stocks - UA.NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMEpMNzRvQk9RZUZEZWtkQUNKWGlyX2VGR05LeDhueXRISEptd2N1WkpHSXNGTjJsV3RFWTJKS1lldFlUclBHcF9iZlkxQTEyTVpQWS1MUVdyMjRBOXd6Yl9JdnNxbnlhUzktX0daRm9SWWRvZk5TRFZtRmxHUW5IcVhGU0F2MThod3N0U1dGODBoWmcwa0MtdQ?oc=5",
+   "date": "Sun, 06 Dec 2026 15:05:49 GMT",
+   "vu_le": "2026-12-06T15:20:34.801900+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "La Fed a les cartes en main pour relancer un cycle de hausse de taux - L'Agefi",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2lCWmhpN1FZUXdtbjhIbFlOZVpmUkpIc1dzZkpCVGtKMmZBaXJVUGxSM2J2eGxxRy01eVdzclZuS2JlcXMyN3VnQVRRSGU4RWdGbWg3d2ZZZHp4Y3czVkZPOGtBNWZGOVFfWm82azgxRURNbVZ0T1h5UkthU29xVEpKVm5Dd20tMWZMZExZbDBZUXpxNWY4RkoyNkV0S1B4UExuNkxESmFhanR3ZUFDWA?oc=5",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM1ROdkNSVlRPcy1lbnQzWERBR1pwZ01EM3B4TU81NHBLQ1NiZDE5ZDB1bi00LUZsOHdrdzdob3VUd2trY1VudDhQT1o4bWFrNnI0UWVaUmlRUDUwVUhaX3k3Z0lGUDFKMG1ndzBCdVVFT1FZLUV1WW5zdzh5c2tIZ0k2al9UcVliQXNqNkxnTEtxTjdEREpIZEhFOE5WWTJ1V0hMZTB4VTlSNTlIdWFXRUFFei1raVRKdDFRWF9pS1pGUWpySGlhSHBHWnRNNEo1VjczaXRFSHNjTV9pVGtkRHFidWJQTzg?oc=5",
    "date": "Sun, 06 Dec 2026 01:00:05 GMT",
    "vu_le": "2026-12-06T01:10:36.026519+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Banana chips and AI chips - Inquirer.net",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53NnpvcGYwcDh6Sy1hVm9KUzN4amNPQ0ozeFZqM0JuR2lsUnFQUU42U0pkWXpHeGpJTFVNVFRESzllMG9Gbm1PMWJrVjFTZVRlYUZwXzJnbE1xaE5aQ3ZIaUxTYjFIX1NHRHpZN2JR0gFzQVVfeXFMTXZXWUM5LVA5UW9LbE9uZHM0U0pyMU5hME5qcHRxeFh4VkQtdjIwS19HbDNwdTQ3QXkxRHRJbW84Skloa1dpaEtwQTlCMU5hMVB1SHQ5VllFT3draktKOHRBdXhWT2EzV2w5Q0Q2eWs4b3RhZw?oc=5",
-   "date": "Sat, 05 Dec 2026 21:13:00 GMT",
-   "vu_le": "2026-12-06T01:10:36.026519+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "LLY, NVO Stocks Led May’s GLP-1 Rally — But This Smaller ‘Differentiated Player’ Got A Bold 160% Upside Call - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVmFFZjlPTDBhcGwzbzBoOHFocXJRQzRfSmNqcnVVV2pIamdqWUpnUHM3eGJQeGZOWE9iYnQyOWNJb01TRUJwTmttU1RPalFhRS1MUDgyVjBYdERsN19JNEF2cXVkWEY4N2JoSU43QmJTYmFRYnFZbDRyM1F3ejN3X2swZGp2YmxfQ0kwc2VDbGdhdEZNam5jYUp6Nk9ZYmxrQi1jSHdvN1BLdWJKMnRaWjg5cF9iSUo1REVoNXlVWTU2STFVdU5JMU1jZ2s1MGpvandQaHgxUjBPN2hHYUNaaTl0Z0dWNU5Ydl83V2FtQ0NjZnBO?oc=5",
-   "date": "Sat, 05 Dec 2026 09:12:10 GMT",
-   "vu_le": "2026-12-06T01:00:35.540257+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Dow Jones 50 760 : semaine de la Fed après la chute de 6 000 emplois - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR0pvNjNWeTJCSFYwbllITy02WWFlazVkdWdIZ05NbGVSMGtkaV8tLVVpQTl2cktkNC1KNGlub0VhYXlJc09mYTZ2aGRDaEluRko2anVXeHNzUzRFVmwzRkxpNHBIek1HTUJJc1hSb3djOWZsMVRvTFB4cmsxckxvZ0t2QQ?oc=5",
-   "date": "Sat, 05 Dec 2026 15:50:18 GMT",
-   "vu_le": "2026-12-06T01:00:35.540257+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours de l'or la semaine prochaine : l'optimisme revient, le marché attend la décision de la Fed sur les taux d'intérêt. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM1Q5ZTdIYXBnLV85YnNDbFZTdzN6WUUtYVNCR0xJQnBjTkZKYW9CeXZIX3pyRzhPSmpxVjF2V0wyVUlBcU0zNzBpaE5uZkJ4NlIwOWJENklGQUllZlBSc21FbG1XR0ZYLUdwbjc3NVNjVTZXOTVlZkgzeHBSVFJtcFlmSF9zZGRUazE1dUh6anhSZnZDRU5SUjJVUWlkaDBVYnE4M2JnQzhPbWh6cDZN?oc=5",
-   "date": "Sun, 06 Dec 2026 00:56:23 GMT",
-   "vu_le": "2026-12-06T01:00:35.540257+00:00"
   }
  ],
  "erreurs": []
