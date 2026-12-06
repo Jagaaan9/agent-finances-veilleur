@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T10:10:36.425530+00:00",
+ "mis_a_jour": "2026-12-06T10:20:40.753541+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41467.43,
+   "prix": 41662.57,
    "devise": "EUR",
-   "jour_pct": 3.92,
-   "mois_pct": -38.76,
-   "volume": 95.22827325,
-   "volume_relatif": 0.17,
+   "jour_pct": 4.41,
+   "mois_pct": -38.48,
+   "volume": 103.32736676,
+   "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,55 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Early retirees say soaring stock market volatility has clouded plans for the future - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd05DN0FBTjhCT1NoNXVtWWFZUW9Lc05WOFMxNlpTanZZOTEzekFZRnUySG44cTRUaEZJMmtKUWVZaG5mUjUwSW8xUXhNSWFVWm11MTY1WHY5dm84WjBONE1TeW1XZ1h1NlZoZ3RoZlNVZF9HSlNHRUJidVZLVUVLNmhUb0tzaGx5SU1LYmI0MTRMQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 10:10:00 GMT",
+   "vu_le": "2026-12-06T10:20:40.753541+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shared power banks can now be rented and returned across Guangdong, Hong Kong and Macao - 联合早报",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdFRjb3RLWmMwZUxRMUJGQmxCRHJIaGhiOVpKbzgwVzU4V0FWY05yTEs5SVYxM19VbWlES2J5MFpwSUY5cTdDRkd6RjQ2R3V6R1hSYjZReFY0WHcweThZbkxESFhPSTRvckRBeE9pa0V5YzZoSnRWcW9QRWRwSlo3Z1dNNWdBdjJ6US1WaFlrMnFtWDRuelRENmNCVjBGYXhoYXFtVWRyQXVfdi1RemVnck44d3EtSmE2cS1aakdzX09fWHo1?oc=5",
+   "date": "Sun, 06 Dec 2026 08:36:29 GMT",
+   "vu_le": "2026-12-06T10:20:40.753541+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Pan Shiyi Net Worth: $1.1 billion (December 2026) - CEOWORLD magazine",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuWFBCTFhQeEZKeFpjTkp1Nnc2NG5mNjVmSGprcFBxX21LN2NUZm42UFQ4aTNFVE9WQnA3X3dxdXRMRUt5RF9nRTlFMS1rNG9LQkt6V3JXdVlzUVk?oc=5",
+   "date": "Sat, 05 Dec 2026 21:30:00 GMT",
+   "vu_le": "2026-12-06T10:20:40.753541+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "US stocks struggle to hold gains as AI concerns return: Weekly Market Recap - Beansprout",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUb1JuelBNWmFHQ3luQXJuNm9vMnNXNnJLdDJjWXdFcE0wWGFMWVNCUDR0Z2lJc0JNTnBwdmdPd1FGanYyRkZmNURVQnZYWm9OTlpvcHZySmFCelBjMzZsaA?oc=5",
+   "date": "Sun, 06 Dec 2026 02:18:51 GMT",
+   "vu_le": "2026-12-06T10:20:40.753541+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Rocket Lab (RKLB) Stock Looks Below Fair Value on Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS1p5ZFBHS3RGZmhBV2pIV3lvTXcxc1JqRmlBWk9SQnNmSzZ5WXdEc1lPR3BaenlORWxzaS1Fc2ZpelBCY2UySjctaHN0VmFvVTF6dVNoX1NROU5EY0Flc3AxR2ZmNmtyanFyM00tbWlDZ0syd0xCMUhuM0FOVFRtcXN2RFY4OHV4WXc4b1lJaGw5VG51akY0T3hHSjJneGtUN3RPUnQwWnBiTkRJUDN3b2tVQXdmUmEtYllNY1hQWllwLUdwOWxHQnI4Y9IB0AFBVV95cUxPLVpuaWpYUDFHcFNyZGNGUTgtZFlvSzBLbm1lVXpaNUtNRGlFc01KdjlNNml3ZWstLXRURG5FdzY4UjNCLVBBRVQ4TGtrRzVzbGg5WVBQRlZ5TFZFa0xvN2dvaFcyX2hBbnV5WWgteV8xRjBxNFdWLS16M3o1cE1UWDJrMmhpc20yNUN0M2VHWVdJMEViSE5peEhvUFRKaXRKbG43S2tQNHVkUUxFb3BNN1ZXRmh3aTNkZGhUNGozUFk3SjFsdXVfaDdTdmY4eDN1?oc=5",
+   "date": "Sun, 06 Dec 2026 01:09:44 GMT",
+   "vu_le": "2026-12-06T10:20:40.753541+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Banks told to bankroll Seoul’s desperate stock market rescue - Intellinews",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQnU4aFFaSGRJbkpDS0lya1lXYmNMb1JYZ1MzdXM1ZXB1NXc2LUhDYlFEQnpoVEdhZ29KdmRtV2ZXTE9PZGg3ZFNBcmdyUm80SVNRQ1N3VENUbkdLRGZuMEplODJfX2xqUUM3NnFjcEtOa2R1UnRGazdTTDg4WHFIN2RnUHl2LVlCdGdITHpTSDNGUEVCWlRsdkdjRQ?oc=5",
+   "date": "Sun, 06 Dec 2026 09:24:31 GMT",
+   "vu_le": "2026-12-06T10:20:40.753541+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Will Bitcoin Recover? Antonopoulos Rejects Zero Scenario - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdFplS1ZnV3JhWThtTTVVZERmSzFiVTFWcEw2b1pFVEtXM2J3N0hSM1pKS293NlhZcGp3REdNWTZvREhLcndiQnpGWFlDTjc1TmJXSU1mdkdfVGNFRWxVUnEzUFJOdWhTdTVjQXQ1QnJsdFZackVycEhHMUFkdFQ0SzhfdnVHMUp3SmVnTTV3dlRaWmFtVHRMcUFEZUJRakdqNUxfdmhjdWdHOU9telZvcUcyQXJpSEM3WjVjVkRUSmktSGZSV3lmYw?oc=5",
+   "date": "Sun, 06 Dec 2026 10:00:16 GMT",
+   "vu_le": "2026-12-06T10:20:40.753541+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Jasmine Sun challenges Anthropic’s save-the-world-by-winning logic - Digg",
    "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBob0kwNUQ1VHpoWVU5Q29KMG95UmQzUnVyNFFvbU9nb280aC1TQjJGSTA1RldoLTdjRXJvMUZZZTVRQQ?oc=5",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFItUW42NWZUdGE5cVdJaVB5N19fOEtMRDM4dE1JUUVOaDhIYVF1ejdQR2JOSEdzaWJVa1lWeXhURzluLVYyZ2dRNWJFVmpfMGJydGF6MUlPa2JHb2VZZlprMUlZSnFpYVdpTVJsWUU1UkNCclNGREdOLUE5bzBOemZUYUk4Qmxza2c4NURTRXc5ZUZUSGRVOVp4NlRDenJkdXNz0gGwAUFVX3lxTFBNcGpLN0ZGN25HUHBQc3lsUkUwLTJsQ250UVZPY19qSHowNVhXVzJuWE56SVAyT3RsQ3h6TmI1UzdfbVhNZHp3MWlxa25iOFU1YkFvTF84LXpnWktxaFhCcW1EQ3RGa3dYTFFQaDAtLV9Uak43SFBBMEVyT0dGWTNIM3NzcHd2RXVkY2paTUQ0WFItYUVYaC1SNmpITkIwM0JwdFBRNFNBV21Tc25pNmE5?oc=5",
    "date": "Sat, 05 Dec 2026 09:17:20 GMT",
    "vu_le": "2026-12-05T21:10:35.046132+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 6, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaDhubGxlcjNRZmtSZjdhYldqcndTeXNYeU5sSG5WMkZFX2NpdUxNTjdXd1NvS0M4b0F6SzRObm5BNnVKYlVIMHJtaWM2VHlUTnlIXzRJeXozY2x0V3JvR3V0a1ZacjRmNjk4c05pZUZSdHhsNTFUZVZxTkpYS0NVSGdsbjdJaWMwNVROZnRBWm91MEJaTDVIaTdmUU92b1pEUUFUU0JYZmRQelFK?oc=5",
-   "date": "Sat, 05 Dec 2026 21:08:29 GMT",
-   "vu_le": "2026-12-05T21:10:35.046132+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: Is 1 Bitcoin (BTC) Enough to Retire On by 2040? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNODlPRC03YVViOGVGaFNtSGg2RW9yMGFQQkFLc2N5Ylk4S1pMSFdVZVh5cHVBT0NNb0VFeTZZdHhvR1dMd05YUVpiQUExRm56WEpQLTZScDM1NF91TVQ2UFBoZVhfS0FkcFRVcGVJQUJ6aEhWWjZfeWFCT25tX2VURnBqSzZvUWRKSHA1ZEZ3Y0FJTjY0cXUzbWhFWlA?oc=5",
-   "date": "Sat, 05 Dec 2026 20:53:35 GMT",
-   "vu_le": "2026-12-05T21:10:35.046132+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Dan Walters: Artificial intelligence fears and profits play yin-and-yang roles in California politics - Marin Independent Journal",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORHM2SkdZX2JfZEx1emVhdE1Md3pNMjF2elJfMFotOTllMjdOZTU1cU1VUXJ5eEhqb05PY1A3d1dkMWNxOGF5Wk1sQTU5X1ZzQjAzT3psMjlyY28xNFFVRWh2OEhlRUZjZk1YcWdUa0IxSEJfRmczbjVVRHhWeXAtcDROS0FmM0cxR3RUZ2VuZ0s1NGxaVFJ5alh3ZWs3bU9tZzl4TDJDVm90TkV5NzdPQndpSUtZQzFZQ0p6dVIxTy1iUQ?oc=5",
-   "date": "Sat, 05 Dec 2026 20:56:47 GMT",
-   "vu_le": "2026-12-05T21:00:37.864159+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQmpUYW0tNGszUEN6UTBVUmo0NzdaNjZPM1dKbzVwU3lXXzQ4YmpVejJrSVNWU2FReUFIcVV6MXlCUmRHRzJZRlVIWXhYeUZMN0ZCRjducUVLR1FIRWRKWXAybHJfQnBZeW5jX01teFI1MW9zZGhtMElqSEZFMWRlMFZQOUJWMTZ5QVQxNnFiekljTUl6RzNZUTVQOWxVY2JJLW11aW16enZCdW5UenMwcGowMGxxbmpOU28yQktFSVA4STlCd0xJRnRWRkVaQWlhQTFSYVBhM1lhem41Z2hEVzhXNVJOMlU?oc=5",
-   "date": "Fri, 04 Dec 2026 21:05:31 GMT",
-   "vu_le": "2026-12-05T21:00:37.864159+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate » - Journal de Québec",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZDdwMkFraUdUeHhZa2hfaVFFWC1lSlZpRjZWc0JINDk0TC1Wc1lYakY0ak5HSkh3UUpMT0w2Rm5teTZySnpjTWRiUXEzaTRRVWpUSFVHUHVHRnJNOXg3RWFXbUZ0LVlyb3FYN2R5MWkwdjl0MFk4V3VWQk4yYTE4SlhTSnRQQXVneWtkUlI3YWlXWXZNOWJHOVZuT1ZJX0h0SEhiU2FrMDNqT3VkMHRoV2s2RVZIOWkwUnRQSno4YmdsRzJJMTB2cGFKdlBGWU5HMmVBaWtsMy1iT3BQLWNTSG1OZ2V4Zw?oc=5",
-   "date": "Sat, 05 Dec 2026 20:25:57 GMT",
-   "vu_le": "2026-12-05T21:00:37.864159+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Trend-Following Funds Could Buy $143 Billion in Global Stocks During Strong Market Rally, Goldman Sachs Estimates - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORmNtNVp4MDZpX19BTTI1cmdoaXU0a0kxT1BycHVyS1UtR1hUM2RURExpWnBRME9OTXhZRkdENGxHOGlwd3ZiY3FXS2UxSFcxSVBSVTJHQjZNTFUzR2VIYXRDdzVJLXh3Y2dDVEM0X0hneDdKeHF5NWVzWDdNTHdHZ1diRzVRSHM?oc=5",
-   "date": "Sat, 05 Dec 2026 13:50:00 GMT",
-   "vu_le": "2026-12-05T21:00:37.864159+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia CEO answered \"I don't know\" and \"I don't recall\" 260 times during congressional hearings - Українські Національні Новини (УНН)",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYU5JZk9zTzBOUElJX1VjWmpOS2FfN3F6Nzh2REVlRW9jc0J2OVNja2FmVkVnaUlaSnF5YndfUE5pRElxc1FndGpWekJrWGN1cVplZ0hwdkZyVXJ4RG9BeEpKaXprYlJXbDZMalBubXpvTmNmSVoyWE5iMTJubURNZFM1cUZmZ1lFNVotWWZ0Vm1DSUhZTjBrTWpLbERLWFFKREZ4N3l6Yloxdm93dVJhV0lB0gGwAUFVX3lxTE1sVFVFMHlFZkwzME50ZTRteVNJNUdTMXZlUFNIdjAxTHBqZmlDeU1xQVBRZlFRTHpMNXo2UmJSR2xJSV9Rdk80WkFjZXFsazdIeUZQWUhFMUNpYXBHVWE5QnlJa2owNk9qRDVFdGtmcDlCZHlkclBGZHkxMkVDMkM5TFM2d2lTZlp6Ni11ZGdTQlctOHlBbk1wNDZDM1BnSi1UV2d4dTZRQUxzYVNtSnBP?oc=5",
-   "date": "Sat, 05 Dec 2026 17:54:10 GMT",
-   "vu_le": "2026-12-05T21:00:37.864159+00:00"
   }
  ],
  "erreurs": []

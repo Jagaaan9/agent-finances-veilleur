@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41467.43 EUR, jour 3.92 %, mois -38.76 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41662.57 EUR, jour 4.41 %, mois -38.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Early retirees say soaring stock market volatility has clouded plans for the future - Business Insider
+- [Chine et Asie] Shared power banks can now be rented and returned across Guangdong, Hong Kong and Macao - 联合早报
+- [Chine et Asie] Pan Shiyi Net Worth: $1.1 billion (December 2026) - CEOWORLD magazine
+- [Chine et Asie] US stocks struggle to hold gains as AI concerns return: Weekly Market Recap - Beansprout
+- [Petites valeurs en croissance] Rocket Lab (RKLB) Stock Looks Below Fair Value on Cash Flow - Simply Wall St
+- [Pays émergents] Banks told to bankroll Seoul’s desperate stock market rescue - Intellinews
+- [Crypto] Will Bitcoin Recover? Antonopoulos Rejects Zero Scenario - Bitcoin Foundation
 - [Anthropic] Jasmine Sun challenges Anthropic’s save-the-world-by-winning logic - Digg
 - [Anthropic (FR)] Économie et marché de l'IA - ActuIA
 - [Marchés mondiaux] Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects - WSJ
@@ -454,10 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Opinions de Farzanahameed01(@Square-Creator-a2b5428a04f94) - Binance
 - [Crypto] XRP price at Dec 6, 2026 at 1am EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama
-- [Chine et Asie] Nvidia core partner VSTECS linked to Chinese military and blacklisted entities - TechGig
-- [Chine et Asie] Foreign executives' concerns grow over China as US warns of risks - Manila Bulletin
-- [Intelligence artificielle] Malaysia seeks alternative investors as US weighs AI chip export curbs - Newswav
-- [Crypto] Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - The Motley Fool
-- [Crypto] XRP price at Dec 5, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Crypto] This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - Yahoo Finance
-- [Défense, énergie, matières premières] Hegseth urges Japan to boost defense spending ahead of security review - Investing.com
