@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40757.4 EUR, jour 2.15 %, mois -39.82 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40652.34 EUR, jour 1.88 %, mois -39.97 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Revenu actualisé : OpenAI en fait son indicateur avant l’IPO - business-times.fr
+- [Marchés mondiaux] Markets Rally, But CSB Bank Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo
+- [Marchés mondiaux] Earnings Calendar for: - Yahoo Finance
+- [Chine et Asie] Buying Nvidia at lunchtime? What Wall Street’s 23-hour trading day means for Asia - The Business Times
+- [Petites valeurs en croissance] Sumitomo Warehouse (TSE:9303) Stock Could Be 42% Undervalued As Cash Flow Stays Reasonable - Yahoo Finance Singapore
+- [Crypto] SOL price on Dec 6, 2026 at 1am EST Crypto Prediction Market - Robinhood
 - [Pays émergents] Dr Reddys vs Laurus Labs: Which Pharma Stock is Better in 2027? - Equitymaster
 - [Pays émergents] Mumbai: Headquarters of Asia’s Fast-Track Century - CEOWORLD magazine
 - [Pays émergents] Swara Baby Products' Rs 800-cr IPO subscribed 66 pc on final day - ET Retail
@@ -455,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Solaris Energy Infrastructure (SEI) Lifted Guidance And Beat Earnings, Is It Still 31% Below Fair Value? - Simply Wall St
 - [Petites valeurs en croissance] WaFd (WAFD) Stock May Be 23% Undervalued Following Merger Approval - Simply Wall St
 - [Crypto] Dogecoin price on Dec 5, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Petites valeurs en croissance] Explained: How does the 7-5-3-1 rule work in mutual fund SIPs? Key things investors should know - The Economic Times
-- [Crypto] Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - StoneX
-- [Crypto] Bitcoin Plunges to $40,810 as Quantum Fears Expose Decentralization Weakness - 조선일보
-- [Marchés mondiaux] Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally. - Barchart.com
-- [Marchés mondiaux] OpenAI revenue report and the Dec. 4 chip-stock selloff - NeoTeo
-- [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here's the One I'd Invest in Today - WEEX

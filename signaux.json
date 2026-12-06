@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T05:30:36.388298+00:00",
+ "mis_a_jour": "2026-12-06T05:40:35.467639+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40757.4,
+   "prix": 40652.34,
    "devise": "EUR",
-   "jour_pct": 2.15,
-   "mois_pct": -39.82,
-   "volume": 37.37377897,
+   "jour_pct": 1.88,
+   "mois_pct": -39.97,
+   "volume": 38.05334013,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Revenu actualisé : OpenAI en fait son indicateur avant l’IPO - business-times.fr",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wb2JQcFpjbjNaQVh1aGhVUGtBMG8tSFFJVDk3cGFoZjBtMHZyUHRkYVZvMUJWXzVEXzgtQmo5ZGhvd3RWeUxqZnB4SkI3OFhaOWlFLTdhZlRYWFE3LWdOQ3hNb013dXBHWGxuYktGVmNmbkJLdXdN?oc=5",
+   "date": "Sun, 06 Dec 2026 05:32:00 GMT",
+   "vu_le": "2026-12-06T05:40:35.467639+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Markets Rally, But CSB Bank Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOanIzMC1xQUJpYmJLcnJDM3RTZU5NRi1kRG1PUXBfRlZqOVBaSlpmRjhlZXFCZldvU3lSbFNpdFVIc1RzNm5Ubnpjem0wZTc2R3dNTm41U09xdjc1bjFCUG13N2Z5QnAydTlMa25WQ0ZiSGZOS284dURyay1sRWFLTjNBdGpocjFtcHZzdVhiQzE3TEpDVzRydEFZampVMWVXLTFTR2RnNlJBZThaN3c4R2M5TTdRMjdNblBUaGxvX0N1OW8?oc=5",
+   "date": "Sun, 06 Dec 2026 03:31:24 GMT",
+   "vu_le": "2026-12-06T05:40:35.467639+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Earnings Calendar for: - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQzN5a0dULVc3Q2JKek1UWTNfZmg2RkQ3UHRfNEZzMnhhWVVGWnZQdUwySG1xUmRXQUNQcWZvTVh2UGUtQUdWSW1NZFRCUGF6V1htbFNVVndJbDRKVERjdjRvMER4LWVHdzdyMnd4ZXFqcFhyVUxoNXY2Q2l6YV85NUIzVTdOUGItR044OTItc0hSZw?oc=5",
+   "date": "Sat, 05 Dec 2026 08:30:01 GMT",
+   "vu_le": "2026-12-06T05:40:35.467639+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Buying Nvidia at lunchtime? What Wall Street’s 23-hour trading day means for Asia - The Business Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOF84bmFid2wtVWpFdlllMzQ4ejhHZTU5OGtlR2w0ZTZDZ0ZMT05URFZGT181Q0JmY2NOVmZtRWhadmRJaXBCZmk0N0JnT3g1X21tVktPWTNySVc1Y1h5dElnQmRTQXlrT2MweWw5YzdrRVRfZHJPdHM1S3lYcVpLQ0kycEdvYVY3NVVtdXVHakdFTzJiR2pCV2NhakpYM2ZtcnZtQ2Q0S1JMNHdwX1hyalVmZzA0YktOSjZodFp6SjJCMjdDdW9sd2ZjeUJLbHFWb1U5ZHhILXlCbWpRc2hZNnJLaDc?oc=5",
+   "date": "Sun, 06 Dec 2026 02:58:00 GMT",
+   "vu_le": "2026-12-06T05:40:35.467639+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Sumitomo Warehouse (TSE:9303) Stock Could Be 42% Undervalued As Cash Flow Stays Reasonable - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRkRUNGFwNVVyVHR1TllfWFd2UHBILWN0cWtsWmJnM3lfc2tTWmVmN0x6NENyV1FyWHpPcHJvVDA1TmNWcmFZQXZua1J1QjdXaFN1dVluMlhOOVE0Z1pjX1NjYkRXbGhDV2FsUVJGRFloM3VZbHAwckp0ZEQ5X0VzUGRPUG50TEhNY2c?oc=5",
+   "date": "Sun, 06 Dec 2026 05:18:00 GMT",
+   "vu_le": "2026-12-06T05:40:35.467639+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 6, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3NRd1JCU1d3RDJkZEFKekM0dUVFR2J3V1FyWmhFS2JmZ2szQTAyV1YyUDhTOF9yUXVlUU1TTHB3bmVWYmJqVzhOSUtGb3ZGMXNEb25wU3U1eVRDSU5jdEZBS0l3UHJRNFVCN1g0RTJuTHI0dzhtNnR1NWkyb2tWZ3d6RXdTa3BYZy1UQXZoQnFneWc5SzdCRFJvekx6RTVJNHRjdEJqd3o1encw?oc=5",
+   "date": "Sun, 06 Dec 2026 05:06:20 GMT",
+   "vu_le": "2026-12-06T05:40:35.467639+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "Dr Reddys vs Laurus Labs: Which Pharma Stock is Better in 2027? - Equitymaster",
    "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPazBqT3NlMTZJVjJ5TkxUTzc0WDF5ZmNJTGZacWMwcmZlRThjdnh6bnhHODFpcnJaZVV1aHFvbkwyNnhXMDRabV8zYmNLTlpCVFdKZzRSMEZXYUNWbmZZSTdjVzRDc0pqbWRyblpFaFhYYXBSMGFiWnJ4S0xsRGJzMi1QaUJCSHJBZWdtYWwzeVlXSEIwdDZ1WndleHJmbnBjSmZxdWliTGNKT0pkeVAtWU1aT013UXQ4TDBORF9CSHRaYTBqNlhaaXk3ck40alBZOC00UFVLV0k1bEpTV2VKYm1US1hBbHdGUjlsTmo4YVBEbGFuNjdRVWxPZlprMnJnSi0tSlBTVng2SUxjYktXb0lZV0cxeHJTd0JtbTQ3bVZYckdNQmsybVNGb3VkVF9ZV1hncko4VHk?oc=5",
@@ -6425,48 +6467,6 @@
    "titre": "Prediction: A $10,000 Investment Split Evenly Between SpaceX and Anthropic Stocks Will Be Worth This Much by Year-End 2029 - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3EwR1ktOExlYThzZ25Xc1oxa29DQWtxTC1uckFmekV6OGZ5NVBfck9NLTJTakEzZXNna0t6b0ZPOGxfODIybGhIZlRucDZUaTRmaXBzRWVnMzFNV3FpQXJfUW1PU0hsTEoyMS1YZ3Z0Y2g1TVVrRks0QmJuenc3X0ZFb0Jha05iM1AydXliZnhZbV9SNzVVRXFCRFN2TTZacTktZ2hVMk5odno0YlAyVkhlb2Q5ZUZGQ2dYcVRWTQ?oc=5",
    "date": "Fri, 04 Dec 2026 19:15:02 GMT",
-   "vu_le": "2026-12-05T17:40:43.159157+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic affirme qu’elle-même et OpenAI avancent fortement la migration de leurs propres systèmes au premier semestre 2027 - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOQ015MXFmV1FvcXJ1Z1lEblRKVXZ0MHVsbGtxR3pUb05ORlB2dGZMTlVsZVlKNXN5UTNZRkZHaEEzV2FRLUNETHlFWHBrSFh1dEFpZ2o5cGhDMnBvNTlodjBwMGpTWE9wdVRSem1kdWRoOEpiMnNXSUJBZ2drTkhWbDdDeVNZZGZNZEtVMjlPSURrdHVqeUJScXNaSUtrTF8xOUlLd1VRZVpkZkE1LWFIdlhLWFlCZDIwRl9VOTdxdkFLLUE3NXNtc3YwN0dmcGlJYldDaW1MSHZfNGNmUXZCN3dSOVluakt0Z3lNbHpVTThBQQ?oc=5",
-   "date": "Sat, 05 Dec 2026 17:28:04 GMT",
-   "vu_le": "2026-12-05T17:40:43.159157+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Franklin Templeton étoffe son offre d'ETF en Europe - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaGdVbVBjSjhkUmhiYzA1Z1FNZEM5eEJPSm1tTHVBT2pEdU8wYzBDS0lqRVhYVG90cl9ySS1pVUREcmlLOXhoS0FQMlZtWFg5TG9vT1hjbjZOalhHZ3ROY0lRM29tcFN0aHFCNmNwTFVPbFplNGIzb01vai1wRXV5NWdBQW5RMDNXekU1T3JuWW5CZlJ1VWpyN0RTT2t5ekdmN2tjazVaQ1gtZnVFdHl2OU5hS1BDbzRISlcyaTlsclpIeHJUWGlPRzRsbGRVZ0pXLVFXbm1xdUZUMEFacHBRY3BwYlEzU0pvLUlZbUptNTFndjVrLXE2YkcwNXpqU0FBYmJtSGlUSnVVa0U?oc=5",
-   "date": "Fri, 04 Dec 2026 21:34:00 GMT",
-   "vu_le": "2026-12-05T17:40:43.159157+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe finit sans direction, nouvelle vague de ventes à New York - ACTUALITÉS - - Journal Chrétien",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmRYdnR4ZHZMdjh0X0lsaWVHZjU1ZWhKbDh2QWs1ZmRGbktZVzhtZ3UtTjdQRjgzeVFoVnJ5ZE56VUt4QjNDT3E0QXRvRnRjZE5kcVhDeWQwTzB3M1pWUGdrVHlmcnpGR2pnX3BnbGRTUjdUdHhKV0ZyOWZVU1JkbWxDRFcxejZB?oc=5",
-   "date": "Sat, 05 Dec 2026 11:15:00 GMT",
-   "vu_le": "2026-12-05T17:40:43.159157+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Pierre-Édouard Stérin, l'autre milliardaire ultraconservateur - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSTJPZGxMazRRNC0tVGpHa05aRmhPSDI4NkctYlNIRGZtUnBFYzdhcGRLWFc5VEtyVnB3c3lISWxxVVhPX1ByRm4xM21tNXRaWnVpWTR2U1JUOTQ2blVyN1ZNVjRuRHQ0MWJYbi1ZcVFFOWROZmhyNlhkOXh1TDB0ZG5vRWhSYi1HY1doSVFkSkw0ay13YTA0bEliVWpQNkNpa2FYY3pqR0g4MUdJdklIT2FBMFhwNE5wOEJvTkFSdWZUWlB0MXJhNGMtLXU0Tm1qOUd2a2c5OXNYS0lWMDQwTDcyQmVlWVBRaW9UbUdxVTY?oc=5",
-   "date": "Sat, 05 Dec 2026 11:08:11 GMT",
-   "vu_le": "2026-12-05T17:40:43.159157+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La France favorable au système de conduite assistée de Tesla en Europe - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPaTRsekJJeDQzNG5IbFd5ZmctMGtIQVpXMTl6c3JYYXl3VHJHUWtKbEdWOHgtMTdieUpuTWIzUjEycW11aEViR3JIYno2UXRoczFGT1MyTHFvX2tPaTJBVFR5VWpzRjl5NGtpbFVXai01UmhRMi0xTC04UlNLVEJyUmZsejlIc3JGZGsyVXVlTXZDT0J4MGU0cE51YXd1TE95d3hOa3NKMVVfRXItZ3VEd2EzVmkyUndZX0txNXFHX1M1aDVtNGlXRUNPNkRYRUVDSmNvMEMxMUhvdS1HN1ZtUkJPeE5maVpjVV9pejhSY0lDMXNYcGVta1NpdGtUdkh1dXB5N0E5QQ?oc=5",
-   "date": "Sat, 05 Dec 2026 02:31:00 GMT",
-   "vu_le": "2026-12-05T17:40:43.159157+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les actions à surveiller du 07 au 11 décembre 2026 - Investing.com France",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWN2S0NLTGdLNjdSZzlQeFpkMm5ZVER5d1ZJWUpFbkdra0lwelpzbnJpNzhCS1NxTzdST3hfeGNFZWw5al9UTGVkX2lsYmRwbklsNzRzeDlrT0V0QWRxcVBWODBITnpTVVN1S2pDM3plS3lQdHNDTzk3SHhWOXdsTndjamN5MXJDNFJ6bUl2MkQ2eWNRc1dTT2VVNnh5dTlPNTVDc0JVeW81Zw?oc=5",
-   "date": "Sat, 05 Dec 2026 15:59:00 GMT",
    "vu_le": "2026-12-05T17:40:43.159157+00:00"
   }
  ],
