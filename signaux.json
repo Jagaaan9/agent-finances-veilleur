@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T00:40:36.793171+00:00",
+ "mis_a_jour": "2026-12-06T00:50:36.724517+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40012.16,
+   "prix": 39961.1,
    "devise": "EUR",
-   "jour_pct": 0.28,
-   "mois_pct": -40.91,
-   "volume": 12.14627413,
+   "jour_pct": 0.15,
+   "mois_pct": -40.99,
+   "volume": 13.42389977,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Chinese companies spend billions to use top AI chips in U.S. data centers, experts say - NBC News",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaHFvdDFWVC1WNXUwR2hxMzA1MDFJMXQ5MDUyeTk1aHMzMnc5Um1hSDR0RjFPQTZScWpRaEw2Tms0YU9VenZMZzRxcC0yRVdlc1RtVkoxcnVpMV9wMXM3bVZOaVU5Zlp6cWV6ZE0zUUNUdEJiQ1ozSGM3LTNSR3NGblFYNkI2Wjk2QUFjU3F4ZmF1bHR6MVhLY2p6V0N2QnVGM3dYMFU5TTJuYU5XWTFBNy1TYUM4MnVOWWc?oc=5",
+   "date": "Sun, 06 Dec 2026 00:43:00 GMT",
+   "vu_le": "2026-12-06T00:50:36.724517+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Draganfly Inc. (DPRO) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8wa1RZbjE5Q3N4cGgxLTZKYmVpUHFrSGNQUE5BM0lqamstSEczQ2RVYlpQc3M5WFFmRkhTa1hfTEdoakI5cGZWVGlrNDFTdTBkTUE?oc=5",
+   "date": "Sat, 05 Dec 2026 13:27:23 GMT",
+   "vu_le": "2026-12-06T00:50:36.724517+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 5, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLU1wMVVKbHFxMEJZSHpIa3N4ekt6c1RJcjZ6NnRlSFV6c1dyd0o3NUswRDNGQTRxZ3RmMDdHblBncGJhQkxSLWdXODBiZmlBNFdpUTJBUE5oNXRQaEwtRzdPc09rREQwUlAtUmpURDQ5dS1RWUtuU0xlVVkwMGY2TXQtdUpzbUdZZmJwaU1yVGlRV2c2eXA1NGRNWEs2ZkFGT0lVUjE5eTBSbEpK?oc=5",
+   "date": "Sat, 05 Dec 2026 23:05:04 GMT",
+   "vu_le": "2026-12-06T00:50:36.724517+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama",
@@ -6446,27 +6467,6 @@
    "titre": "China's corruption probes target senior officials, unsettle tech firms - Chosunbiz",
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObjhWUUFOZVZfRjNGbEVPeC1YM2l2c3hReXE4aTJoSDQ5Q1BGUC1tdmFuaFNNSjhjQ2pVcTlkZDJQSnd1eEZmMlU2UzFKMUc0OERFUy1yRUFNS3Nic0wzaG10LVZMVjhCNjJjeVNtNjVVenNYTC1ob2VoZXE0LVR5U2pReVdMUjZN0gGcAUFVX3lxTE1kUzN6TWpyS1pDOTl3UTFSbkpDWURGeWFLeVV0OTFzSUhYbXN2TF9JSnJHVWZwWUZSNVFfd3ZoanU0dWdLcFg2UFc0aXpiX2RNVHFUYUV4eTQ4STROSFVNdFcxZFgzSFptaTZ6NVEwRkcwMUpDeWRMck9tSWY5VUxRMFNhWU5LWmFMQVp2SEVKYnBBNFNkc1NRWkFqWg?oc=5",
    "date": "Sat, 05 Dec 2026 08:52:00 GMT",
-   "vu_le": "2026-12-05T14:40:36.933233+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSmFBZ0tHVmYzM0o0bjFudkRSNDF1RHRzWTZVdDZNaXpCdDZGbmJxZmk2c05uOXdHZnhvV2Yyc193UFZ6aV9LTS1ta2d5OTZSZHF6bnBzWU94Y1dOU1ltbnplT1pWVHRhb01SeFdSeWMwd1NONE92Wnc1Wk1WNUFoRHc0Rm9UU2NUbkZEQ3pGdjNPT3NySGkyM0FPUHl2TXktY1FHMjM3d29zWUs4U09uekJIXy10YkU2TGJJT0NBWllPbENMemtBZnV1TzBQLTJDdEFDZWN2WEQxbEp2TkdxUG1sSkJrLUZsVDVOcVhTaF9vclp1U0E?oc=5",
-   "date": "Sat, 05 Dec 2026 14:01:02 GMT",
-   "vu_le": "2026-12-05T14:40:36.933233+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOWV6NWIzYXNQbTAyY3BNNTR6bDVSR2VrN25wbXdGNG0yVEdHRWR6cTJaYWNXQ0VlR2l2azNCYWRuZ3pHYXNCVWk1a2liX3JabmVCUDEzRDBUQjdMX1dORzhsYWk1Tm9DYkhsb1Y5NEc0NmZPc1JkaTVmNFN0US0wWDV0d1BLR1FzSGNvdkVEZDlPOVVHRy1WdXlyM0s?oc=5",
-   "date": "Sat, 05 Dec 2026 14:21:02 GMT",
-   "vu_le": "2026-12-05T14:40:36.933233+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Zeta Global to buy Tealium for $525m, less than half its 2021 valuation - PPC Land",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOUY3WEZJVXBPanVkUU9TYk04c1BIOU1iQ3pCOFd4R2pCb0pwbm9hT2pOT1FBOENnMGZfSW1qWlBpdjV1ZkQ0MGNLMEw3enlndnQxMC03VTJOWXZIRThRQ2dGWnNGMS1WVktkRWR3TEc0WVE4NEdXRVJ1SWMyYk1JaEVpdVJ1SjhUZjFnUUNKY3c?oc=5",
-   "date": "Fri, 04 Dec 2026 19:09:47 GMT",
    "vu_le": "2026-12-05T14:40:36.933233+00:00"
   }
  ],
