@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40303.42 EUR, jour 1.01 %, mois -40.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40521.69 EUR, jour 1.55 %, mois -40.16 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Who Owns Anthropic? Shareholders & Amodei's Net Worth - www.equiti.com
+- [Marchés mondiaux] SpaceX Stock Price Forecast: Shares Slump Over 50% After Listing; Will They Hit New Lows This Year? - TradingKey
+- [Rachats et fusions] Barclays Sees Musk at 56% of Votes in Tesla-SpaceX Deal - shattered.io
+- [Défense, énergie, matières premières] How AI Drone Defense Deal Will Impact Deutsche Telekom Stock Investors - Simply Wall St
+- [Crypto] Bitcoin plunges 66% from record high as quantum computing fears shake crypto market - Ynetnews
+- [Crypto] HYPE price on Dec 5, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Du massepain à la digitalisation : comment Silly Belgium a relancé sa croissance - Forbes Belgique
 - [Marchés mondiaux] US payrolls miss forecasts; AI selloff weighs on stocks; RBI surprises markets - www.equiti.com
 - [Crypto] Bitcoin Falls to $41,666 as $3.62B in Liquidations Hit - shattered.io
@@ -455,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] S&P 500 - Les actions en vue vendredi: Microsoft, Nvidia, Oracle, Coreweave, Nebius, Docusign - ABC Bourse
 - [Marchés mondiaux] CoreWeave (CRWV) Faces Wall Street Reality Check - Yahoo Finance
 - [Marchés mondiaux] Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - TradingView
-- [Banques centrales et taux] Bitcoin : La hausse des taux se confirme - Cointribune
-- [Banques centrales et taux] Réserve fédérale : Une hausse des taux en décembre semble presque certaine. Voici comment j'investis à travers cela. - WEEX
-- [Banques centrales et taux] Prévision Shiba Inu : le SHIB après le jour de chute - CryptoTicker.io
-- [Banques centrales et taux] Prévision bitcoin : DVOL à 125, puts à 40 000 dollars - CryptoTicker.io
-- [Rachats et fusions] Turki Alalshikh Eyes Renewed Takeover Bid for Derby County - Dosya Haber
-- [Résultats d'entreprises] MarketBeat Week In Review - Nov. 30 - Dec. 4 - NewsBreak: Local News & Alerts
