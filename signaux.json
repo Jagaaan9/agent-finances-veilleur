@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T18:10:35.162526+00:00",
+ "mis_a_jour": "2026-12-06T18:20:37.164199+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43071.63,
+   "prix": 42793.2,
    "devise": "EUR",
-   "jour_pct": 7.94,
-   "mois_pct": -36.39,
-   "volume": 480.6289054,
-   "volume_relatif": 0.85,
+   "jour_pct": 7.25,
+   "mois_pct": -36.81,
+   "volume": 483.2863056,
+   "volume_relatif": 0.86,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Is Now Worth More Than Meta Platforms. Here's the Better Buy for 2027. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQmVhaWNmMTFrWi1vX1FuWDFJbTRMcEphRXJBcXVZbjF6MVhWQWxNRnNRSUt5djZLOWRSdWhIOWZ1RE40VzlTVEU5eTJIV1g5WndjR0tZbHVvcVQ1V1YyQWdHWWhlLVVrSVZSZkFGcW54VWRXR0ZTZlpuOEZaVzE5cTBHa3BxYlBYaGNuZERXTHhtZVQ1MnFTTg?oc=5",
+   "date": "Sun, 06 Dec 2026 11:50:02 GMT",
+   "vu_le": "2026-12-06T18:20:37.164199+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Tokenized Nvidia Shares Surge 4% Before US Stock Markets Reopen - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOano2V2EwcVU4V2NvcDlIR0hhWlYtVmN5X3lRZEJUYnpscldJZ2lIaVFrVXF6X01kYmdxY3A5WnFQa2F5OFA3dk44b2NmWkw5TG1XSkEyU05pRWdkZk94anp6MmQ2Y3Q1SEJrRnlaVXdXM3JMU3dlQ1JJWks5N3R2V3h2YVNJdkdxT0ZxS2lkMHNZRVdr?oc=5",
+   "date": "Sun, 06 Dec 2026 18:16:30 GMT",
+   "vu_le": "2026-12-06T18:20:37.164199+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZnF4eFlfc0s0d1VMNmxMMEg5RmpOQWVjMjY4R2ZVQWJrR19VOTJKYkc1d3VxS3pXM1ZHMzl4UmQ5YmVsSlB4MlFVR2tHZU1xcVFIZzhBMGY1MU8tQnJ6Vi1UWTJFRGlwSTVFVzhZaUlXY3VucklfWjdkamZmZlpGT3dOaUI1WHpCUkpfQVVOVXVlT0RqNXJSOUQway1xa0pzSjVyRUx4X3BMOVY5LUNtTlBKeWNMd1FhT25ISlh5TzZuU2lYYS1QSjRtU3hzQXZnUGlnWGdrV0l0YmhNMjZQWW1RMTR3b2tRcE9GNldWSGw4R0JGQVE2clZn?oc=5",
+   "date": "Sun, 06 Dec 2026 18:02:50 GMT",
+   "vu_le": "2026-12-06T18:20:37.164199+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Corning (GLW) Stock Could Be 45% Undervalued After New AI Plant Plans - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUVlIU0Iyb3VQak84VmNFOUlVc3o1bGEwd3N1REtKWUhqMTRPMFJxZmpIOW10bnl2bFJXbnE5NXFWMGxHcWFTVGpESUZ0bFhpSWgyUm9JdU96U0gtazd2UXlKRm9tQnVUTmQ5X01JVDhqWGhOZEdtMGVoNGpEV3RSdHV0dW1UQUdOakVpaHJUNzBZQ1VtZ2xzd1ZLZnRBUU5ZQUN6NVhnbXhKMkd4NW0yb2lzMkdLTWRPX2Rn0gHAAUFVX3lxTE5POUJYTzkwdkhiUk54Rm1sZ0pNLU1tZmdJZVk5TThJNjNKVFpzUklTZ2drUm9zajlmMWlNdXRkbThDMTY2THhjUjZlZV9lOS13bk5CRGNLcWFySUNOVVBGLXhyaFBTN2RTV3ZiWG52SVBtc1E2X0ticGl1eWYxcmtsTGdTaTB3amlRRkJnNHUwelBDajNtOUFyMURuX2FwMjZWLUNEWC1kRzlTVDF3U09MT2d1elZPTkZQdGZMU0NPNQ?oc=5",
+   "date": "Sun, 06 Dec 2026 18:08:41 GMT",
+   "vu_le": "2026-12-06T18:20:37.164199+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "WELL Health Technologies (TSX:WELL) Stock May Still Look Reasonable On Sales - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaXVYUW1XZmI3TmV1VnJDTkJxQ01ZaFl4dU1rYVd2X2l2V3pNTE8xX3pmaEtkVVUzOUhhQjc1S1ZONHNtdXBhY0p0ajJlOWNhUjlDcUFCZlBxVjNNVnFFQkNHOXBCVmJ0R2tZWkI3NWI3THJ6Sk9OZGUwR1BxREVaUlF2UUVfSFptdWNqTHlpcW1uUUlLMTE3OEt3TFpmd1YteWZUMjlRTVJxek5xeEFDTEZUVWdaRkp6MlJsWFpqTS1RZk5FZjJMZjJVOHp6NkxsVTlyMC1HcnJJT1RaaE1hdnZvUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 17:11:25 GMT",
+   "vu_le": "2026-12-06T18:20:37.164199+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PH market enters 2027 with recovery path in sight - Inquirer.net",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNVdtc3RmblJKTk54dWxya0lWV0x2VVdaWEx1bEd2b3g2cm0xTC01X1BzanZjOXZXeXd1bmFtaDdTZk1jZ0FBOGcyNFlacWNfbDlKNUpIYUlod2lRSTE3NVZCWTRaM1F4YW5KYXFHeFZaRENKUnhlUzlNQXpqNGFaOVRMOXZZbnVqYkJ1N3cwb9IBlAFBVV95cUxQVUNZc2RwRkZsSW5USG4wLTh6ZUlhd2Q3aVhXamlQWEdMbEc5bnlWVlU3OHEwMTRVVkJWcHhlY2hVTXJGVTVWSnpSUzRtdHBXX296QklYUGtKSkJMTW1WSmFMWUI3RGlOSThBd2RzclVxYmUyWHM2ZGFOdWxOLU5EN1RlcFV0dlZ4cTRwam5qbWNFUnNB?oc=5",
+   "date": "Sun, 06 Dec 2026 18:14:00 GMT",
+   "vu_le": "2026-12-06T18:20:37.164199+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "OpenAI, Anthropic, or Google? It Doesn’t Matter Who Has the Best Model. They Will All Rent From These 2 Data Center REITs. - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNF9jWEFGZnhHaE1BRXZtZHhtZDdLVWJnQ2RkTW5Vc3lvd0Z5R2tqX1ZJZGkyV0s0VnhXMlFoS2ZjbE16SzlKTFZ4bDJjeEVJaDlhUm9tS0VIMXAwYmVackRQdzA4Z3ZVZFlPZW1fQzNWM1U3UjF4WW92QzNfNnVyaHEtUDVLdVlfeGxCWkhCVUQ0RXlVbk5hcEV6RnZOZFFlMHpSRlB4NjdBNVh3RkFkQlVpb29Qa0VWTUt3eHdpc1A2TGJEQmFmLVp3U1piSVdtZEZyOE5heGxrb29yTVdldWJvT2R3ZG9BNklHMFAtTF9oUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 16:30:03 GMT",
+   "vu_le": "2026-12-06T18:20:37.164199+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHl3WDBGWmthQzRzRWQ2ODhnczFiUjBpcVJUd25XNThoWEVRMjZzd2l4X2NWLXVHMGlaSEl4eUt2aWZmQVZPQTM3SFdNQVZ4Z1Z0bmNUc1NsV3FZSDFwRGUwNGZvRkRqdzBzN3NxdGdTckhIZTFVNjY2X2F1RlFHZHVaNDkzQlVpazVTdF9kZXdmNnNfT0dCNDJaUkRleTA5eUNLYTJWcUFiTS1G?oc=5",
+   "date": "Sun, 06 Dec 2026 18:10:23 GMT",
+   "vu_le": "2026-12-06T18:20:37.164199+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Demat additions in Nov slowest in 6 months despite strong mkt rally - Business Standard",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQQWdwRnBLUldrLVl4T1BZam45OFVpVHQ1WWZuU1NlRFNVVVkwVGpxLVhiUEU4NS1YY3VxR0tLSnJoOVZiUTl1SDFlY01WdUhQY2pUc2FyalJPa1pfeVd6elBVNnMyeFlZZXRBTnVsV3FDaUE0MTZfN3lBYUVYWG1VUW1YdUxFbTVSdU94NW9LUm9tSVFXSnRxQWZQdU5TdDBlNlZEZE5XWHJva045NWlhV3pkVlBFNVdOb25nVkpPUWh0VS1rRXAxVm1VMHZkNXhwaTdXZC13a2E2V3lKaHcxbjdmTlBCYlN3UmhoRm4tbjJJRWVLb09Zcw?oc=5",
    "date": "Sat, 05 Dec 2026 21:25:25 GMT",
    "vu_le": "2026-12-06T04:20:38.057408+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100 - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTRQZEVBYzJNekhNS2NEYThtTnBoNEJCcWRZTS1SSFVXYnVfNjdpNndfd2xrWklfM2JvakdWTUdQNjdWaVFDaHl3bEo5WnpwUWZZQWlwdUpfUTZqbUR4R1hHdDhhLVowZU5IYnllc3ZkVTBHcDhGbzg0SERudlh6TVlNc3JPb2FjdkNjNFo1SmkzMFZHcmk0d1A5OERwMlFFeVhrQ1RuSVJVMmd1U3E1Z0toZWN6RWE2c1NkeU9ZejM5cGhJV0pxSg?oc=5",
-   "date": "Sat, 05 Dec 2026 15:35:22 GMT",
-   "vu_le": "2026-12-06T04:20:38.057408+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdl9LYTFselZ0NG9YdzRCbWRtQ3dtZDVvV3BVblhTNzRkeXAxWFg1NWJZdU1EVVh1dWFadEt2emNRQkJHMHo3aWUyMVIzXzZ3MFZLUXZlZW5MS2NFbmhRN3A3UVByTW9rNENXWl9IalYwczVnOVhZSUVfMktnX0JBOHVWTDVULUNxSkNJMU5IdkVLWnUwTmI4WTl4NEhVcVNwbGFxOTJaRV9ZbEx2Mmc?oc=5",
-   "date": "Sun, 06 Dec 2026 02:03:45 GMT",
-   "vu_le": "2026-12-06T04:20:38.057408+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Is Solana the Crypto to Beat in 2027? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVV9WVzhTbXJYU2doX3h2RXZCMmJmaV9RLTFfamRJaVN5VjZsSGlWdC11ZzlOcmJHalVwalJUbVF2cTB5UHB1U2lBaW05Y2Z5WkJLMkd2eTNwcEJjOG1paTBuYm9VajB3UXYwSlVuZ3NDQzMtZ2FHZXIzZ2NkbWRJbmJhSUJKdld4eGxSUU05SEFQUQ?oc=5",
-   "date": "Sun, 06 Dec 2026 03:27:00 GMT",
-   "vu_le": "2026-12-06T04:20:38.057408+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "A rally or dead-cat bounce? 5 triggers that will decide D-Street mood this week - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMVJESkxCVVZTWUhHWUNWQ214RFlBa25rQzY4UFdsMXFJUnlrS2tIRVZ0eEhHWThyOWZJV3ZMTEZmeWd3NG9wT1h5eFFkVFpuLXYySFF4QUlIdVprV1RPVHViVXE4M1A2WVNOMDY0bUhPSEpUMG9SdHdpYnM4NV9KaWRlcGRmeGdhdmVwYTJSaS1EMi11YjlCUFNMTlpTamJWaE9TMEI5NktiNlE1SWcwV090R25QWmV1cHBuVlp1YWp5WmZ5LVBYNzdqWmpCWTg1NzNERmFZcTA1em5BRjEwYWxOUWtLZ0nSAewBQVVfeXFMTUFwUTQxN2piWHh6b28tY0pVYXJsZ2JWUnRVRWU2cnV6UHdTRzZFZ0RpZ2lhRzdMUzlpM2oxbmkyZkNWdWNHeXZVQ1c2NFNvdlkzMmRDcGloNjltT3R2LWVidkprQ2dMZ05DMUpTLWtXaFIwTlQ5QUdkSlpuNkxyeVpQODJtRHg1TlhEMGFaaXpkRlluUGRlQTRkTVJTa0VGNTR0dDVWVUhXQkZJUzZBcVRfTlNGM1pOMXpqZTh6SXZHaF9wR2NfU0Y3cnRJcE40UFJQbXZLaUhZTUtOOWxrX21EZXNaVmJreEUzczM?oc=5",
-   "date": "Sun, 06 Dec 2026 04:05:36 GMT",
-   "vu_le": "2026-12-06T04:10:36.213324+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "IONQ Stock Drops 10.54% After Quantum-Security Rally - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2ZyZ3ctc3ZlSW5iWFhSY0VzUmtjVGRNeThWTGhWTGFjNWtMUi1EUnZIcnNiUldhb2pLVkdKWnpEeF83QU0zaDNWODloSFNqQWl2M3A5RFI4SmhNdDlmNVl5d0QzT0RiNTFmZkh3UWdUQmpkVnc1WHpua0ZvNnFyTUZSRjI0dm9GQ1pLVHVvUnJPN2w1RkhvSXdNVERGVWtp?oc=5",
-   "date": "Sat, 05 Dec 2026 04:11:00 GMT",
-   "vu_le": "2026-12-06T04:10:36.213324+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com Australia",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQTd4NkFoQTd0N01NUjF6R0pqSldYd0JkMGhGT2xNS0ZibUlMTTR6X0VvZmxON01GblZtTWxqZy1CNExFMmYyVnBmMFc1NkViWm9Kb1dYcHFwdWFxcm5lODhjZzZuRjlreTduUTdGMXYxX3ZlaWEycWt4MU1VOEk0UXdZZ1FSa1VEWVNLWG9DQ3ZLa0k0bHlaZ1MzQldJZkhUMDVEVA?oc=5",
-   "date": "Sat, 05 Dec 2026 15:20:51 GMT",
-   "vu_le": "2026-12-06T04:10:36.213324+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 6, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzBlNE9nYTB6YkpldzFuOUJBOVJXMzN4eGxfeUZYTEJFeGNYRThFQlNsR1NLUGVyXzNkTmdQYXFuUFNMaTI4Y2ZLNncydjZVSUdkeDNjRkxIRjJSdnZ4dG5xcDh3bGlFX2tjaTZUTWdqRno3a05pWFdkR2w3MGluSHVGWl9QUlJlT3BENHF5VjRLV3Q3MWN6UmV0S3NVN1dva2Y3bkkta093V0tOenc?oc=5",
-   "date": "Sun, 06 Dec 2026 04:08:05 GMT",
-   "vu_le": "2026-12-06T04:10:36.213324+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Metaplanet May Sell 15% of Bitcoin Holdings - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3U2THNKWkhHUTFYWGdDSFlOMXNFM1ItejM0V2NVMm9mbHI2ZnAyNWdDaUZ1cnRCLWs1S19vajA1dE9xTnZPcm01ZVFZaU0ybFpZNTRRa29ZQjNkVnlVRXZhVDJra3IxQ1RDT1F3WVMydUtydTZBUDVaT0xoNldoMnlQSnh4ZXdaM0ljTkVDNzE?oc=5",
-   "date": "Sun, 06 Dec 2026 04:01:00 GMT",
-   "vu_le": "2026-12-06T04:10:36.213324+00:00"
   }
  ],
  "erreurs": []
