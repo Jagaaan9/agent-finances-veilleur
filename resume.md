@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40932.96 EUR, jour 2.59 %, mois -39.55 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40889.56 EUR, jour 2.48 %, mois -39.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] Wall Street Week Ahead: A Final Rate Reckoning? - The Dark Side Of The Boom
+- [Pays émergents] Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com Nigeria
+- [Crypto] SOL price on Dec 5, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence - TechGig
 - [Anthropic] Is the Anthropic IPO Worth Subscribing To? 5 Key Risks Investors Must Watch Before Listing - TradingKey
 - [Marchés mondiaux] Why SanDisk Stock Could Soar to $4,000? - TradingKey
@@ -456,7 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] OpenAI manque son objectif, les revenus bloqués à 50 milliards de dollars - Pasquale Pillitteri
 - [Banques centrales et taux] Les banques centrales mondiales annonceront leurs décisions politiques la semaine prochaine, en se concentrant sur les données de la Fed et de l'IPC - KuCoin
 - [Pays émergents] Unilever PLC (ADR) (UNV.SG) H2 FY2025 earnings call transcript - Yahoo Finance
-- [Pays émergents] Colgate-Palmolive Bets on Premium Products as North America Turnaround Could Take Years - TradingView
-- [Crypto] Bitcoin falls to multi-year lows as crypto markets tumble - Good Morning America
-- [Crypto] Bitcoin bear market hits 425 days, the longest on record - Crypto Briefing
-- [Marchés mondiaux] Reta
+- [Pays émergents] Colgate-Palmolive Bets

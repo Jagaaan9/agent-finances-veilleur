@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T03:50:36.318395+00:00",
+ "mis_a_jour": "2026-12-06T04:00:35.645751+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40932.96,
+   "prix": 40889.56,
    "devise": "EUR",
-   "jour_pct": 2.59,
-   "mois_pct": -39.55,
-   "volume": 31.92726398,
+   "jour_pct": 2.48,
+   "mois_pct": -39.62,
+   "volume": 32.54248349,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "Wall Street Week Ahead: A Final Rate Reckoning? - The Dark Side Of The Boom",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMExYdVVUNFpNdEhyVU13S2NXVkNJU3h3aFlWTFNaMVBuNVlORnBVNkswTXRuYTBPZjlwRXBEU1U0Yk5ZSEtQTVBfVFE2MmZnaVkyTlJyaFJUcFcySmc3S2xDUnktWE1fSFhkRnJnT2RHTnNRRHR0cGw1M0Z1NDdKS0pfdkgydw?oc=5",
+   "date": "Sun, 06 Dec 2026 02:30:49 GMT",
+   "vu_le": "2026-12-06T04:00:35.645751+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com Nigeria",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXRNRVN3NVVBdXVaTVFZMWJDVWttZXQ1V2NlQU1WZTN5UlFDbDhMZXFqb09HMHAwdzY5Z1V4R0pnU3dXQ1ItUVUydGdmZkphbmRSZnJTSXRGYXNWZFhpX3VLVllxOUlGWE1FclM3NFVyeGJmeWk4X0VmZUhrYUFMcHZja0hrSGNDRGlfRUJ2WXliT2lXYkZBNlVxYU1UaGxncFlnZw?oc=5",
+   "date": "Sat, 05 Dec 2026 16:10:53 GMT",
+   "vu_le": "2026-12-06T04:00:35.645751+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 5, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2tNVlFGbzdmQjV0b2hFemg5TmJ3TUtET191MUVoZnFPYVlOQ0dZVlpIeVBpQkFNYXJMVmFNNnZvZ1ZsaFNkamV0dDBiNWxmclpPeklkN01XUVdxUnJqOGUzZmxGYkpOSVJVY1RmeVJZVHhSYnFEaWxOT2VISndvMGIxVExyczBiWWNmV245QnRfVXhCOGNBNlo5dnRVSUZlbXhHYzZsamFicXdRYWc?oc=5",
+   "date": "Sun, 06 Dec 2026 02:03:45 GMT",
+   "vu_le": "2026-12-06T04:00:35.645751+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence - TechGig",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUmFDNlV0RXU5UWJMOWc0QmUwR0V5d2pwR29ra19scmlHU3JKeWkyQmxWbXdqTjRaRlhIWUlBSmdYaEdRQTBWc1NFdGRBQUx1T1g0NDJWRl9jTjF4SjRUSlF0aWhfcmNqVVQ4eVZhZnM4aEg0bUdnTjdMekRyT2RIdlNJZ093UXQyelZaUnJQOTVLTGN2MExzSDBhX2ZhLTM3LUlJQS14UVVGdWhzRloxTFF4bG9lZjV5THI2OTQxalAtS3BQeFpERtIBzgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQQ?oc=5",
@@ -6446,27 +6467,6 @@
    "titre": "Anthropic : peut-on les acheter dans un PEA ou faut-il un compte-titres ? - Meilleurtaux Placement",
    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUEFtWGJ1TWFiVTk5c1dQdGlIcUxNWTBwb011LWR2Qkhza0ZGSzZFSUhWLXozSW1pSzRxbWg1ZE1xUmh2c0MtVmlvOVZaUHd1VXBTbHpsYXlfdnJkcTJPX3ZHTWtYRGFnQkoteGZmN3Etb2VnWWNEU0hqZUYxQWVycUN4STNjTDQ3Q2dIekJPbFVmN2ZJbHFxWF9tbTA4dE1Tc3FPY3FHbUpWVG5iV1A4NEI4LUtDVHJHeUE2LXRHWl9JOERiTUNj?oc=5",
    "date": "Sat, 05 Dec 2026 05:38:21 GMT",
-   "vu_le": "2026-12-05T16:40:36.159748+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Wall Street termine en nette baisse, Nvidia inquiète à nouveau - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbHVNNnlnRzlOd2NkSGNnejByM1dyUzBfMGt4clp4YjliVFYxTHdjYkxqdlpNZC1Eb25tSFVXMVFKMUpqempnellWejhxV0drcHIwdzhPdXk5WU5FZVJXanNVX29lTFZRMEpWNERwVk82VHoxNTBCbm1FZFcyc1ZuTFdNOHdXQzBHRllWaFA0SndGcTRVR0RxWGtMYlhVcnUyTjJod05MeG1JSTkxX1BWSEFqb0pCV05yMzhkREdWdnQwa01HU2xZbHlVNGRHcmd1dE02OVVkbHloVEHSAdsBQVVfeXFMT2x1TTZ5Z0c5TndjZEhjZ3owcjNXclMwXzBreHJaeGI5YlRWMUx3Y2JManZaTWQtRG9ubUhVVzFRSjFKanpqZ3pZVno4cVdHa3ByMHc4T3V5OVlORWVSV2pzVV9vZUxWUTBKVjREcFZPNlR6MTUwQm5tRWRXMnNWbkxXTTh3V0MwR0ZZVmhQNEp3RnE0VUdEcVhrTGJYVXJ1Mk4yaHdOTHhtSUk5MV9QVkhBam9KQldOcjM4ZERHVnZ0MGtNR1NsWWx5VTRkR3JndXRNNjlVZGx5aFRB?oc=5",
-   "date": "Fri, 04 Dec 2026 21:14:41 GMT",
-   "vu_le": "2026-12-05T16:40:36.159748+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia, other AI stocks drag down Wall Street, even as most stocks rise - Anchorage Daily News",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdHBzQm8tUHF2RHgybVNqbGRiZTRESENCaXlyMk10Q1BrTjZ0TzZQMjFVeUgxYUpKNDZfZmprM3pxS1JvYnBGZkg1SWtWZXc5OHJrS0wxLVlYdHpUbkZ2cnJmczJFQzJXZ2w4blFyT2t4OTlPVngzT3NNeFlwQXByOE9rRlRSMVZleTdIMVFHSlBHNHZqaW9tU25scFNqYjNJb3ZtN3BJLVZUdC1XYks2SExfQzBKNnl5Smc?oc=5",
-   "date": "Sat, 05 Dec 2026 09:21:07 GMT",
-   "vu_le": "2026-12-05T16:40:36.159748+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Can Affordable Packaging and New Products Drive Growth Beyond Coca-Cola’s (KO) Core Soft Drinks Business? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSHRxX0dXZnRnUURCMGpETW45UWJZdk5kbmU4NFE2TXA4UzdabUt1dEdlRzFhZ0ZYT2FFdm8tdGpmNUw0NzRjbWprWlN5Wm50R091a0VManY1WVo3SFVEMloyZXZVUnhVTEdxTU1jM3FEZmJsYm1CSGZfa1dBcU1VU0VwdURtb2YwMk9Zak8ta21fSXFlRmZCcGQ2UnhZdnl3dTNZUGVjbmoxdlE?oc=5",
-   "date": "Sat, 05 Dec 2026 02:08:00 GMT",
    "vu_le": "2026-12-05T16:40:36.159748+00:00"
   }
  ],
