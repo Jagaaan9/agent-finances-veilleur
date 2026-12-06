@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T11:20:38.526318+00:00",
+ "mis_a_jour": "2026-12-06T11:30:36.382911+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41781.3,
+   "prix": 41800.52,
    "devise": "EUR",
-   "jour_pct": 4.71,
-   "mois_pct": -38.3,
-   "volume": 160.28780964,
-   "volume_relatif": 0.28,
+   "jour_pct": 4.76,
+   "mois_pct": -38.27,
+   "volume": 168.01385225,
+   "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Vietnam tariff deal spurs record rally on Wall Street - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbmdiQXdpMnQ1VnN4MGdUd1g4WkMyM1lKdV9TZkRwUDhrVFd5MTJSRXpXT3Y5NGVQMVZDNFkxc1pXWmltUEdickQzNWF3TVJHV2loY1dLWlRIbzFRTTdzdE9zREdBXzFtQ1RGRmdKRENaSWVISWxWUVdGRF80SFlxamdUOXNpN3kyU2VkVGx2ZVhvR29lY2c3Wm1hUloxb3FLSmppRUJ4UDlCUmozZWVTMEhaVnNxeExQX2FEWUt3MGxJT0kwWE5fbmRPY0luVk4wUVYyUGg3cENBcGFlRksxUnZfQ0dCWlBlN0ZOT0hnOThNUXZO?oc=5",
+   "date": "Sun, 06 Dec 2026 09:52:33 GMT",
+   "vu_le": "2026-12-06T11:30:36.382911+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les hausses des taux de la Fed alors que l’économie se délite constituent une menace, avertit Otavio (Tavi) Costa - Traders Union",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaXBnRTNaRjZYR2xRTFI1NlFOVzFRc1pBQWZNVFNZQjQ1SFdBRzViYV9HWUJFLWNBSVdyY0dkT2ptSjlHc2lrMFItWHRKOHF4cFhUWU5TVHg0Sm0yQU1vSmtNWmVGS2F1algtWGxwbHlZSVhTLVZrcVFmUVdfVWFITkxJaGdVc1JjelIwSVh3?oc=5",
+   "date": "Sat, 05 Dec 2026 19:15:17 GMT",
+   "vu_le": "2026-12-06T11:30:36.382911+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Multi Price Push Might Change The Case For Investing In Dollar Tree (DLTR) - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbzFKcDhQdVYyblVuaGZobk9WanY4UVpOaWxFTHpKd3M4RFcyR3VTcUNqZ24tbldZUmk1eXcxNlpmZ2JXZ2wxdmNtUGZDQnNoYzlrNW8zMHd5RWV3YUdUZ1BvTmt6ZWlia092Y2VfNFJ2d2VlSWliVGtnWi1fN0l5Nm1WVno?oc=5",
+   "date": "Sun, 06 Dec 2026 11:09:55 GMT",
+   "vu_le": "2026-12-06T11:30:36.382911+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "IPO d’Anthropic à 81,3 Md $ : l’action ANT est-elle surévaluée à 83 $ ? - WEEX",
@@ -6447,28 +6468,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQm94ZVVhSm4zc2VMcGdaNmsxeGxBQWdiZmcxQWhsRzZhMkM4d3JwV1pXWVJNMlIyd1NkMlVYTGJyNk9OcnNEazJaZGhrNGVaeGZRcnhoSXoyeWZqc0M3aHJUdlFXOFFkOEV6azZkWXVyQXIxQ1NhRmFBbVdqakNzLWdsMkNrQ1RpSURVdzVFcFdhSnFlemdxQi1WVDlVNS1mbjRkWXlfLTM0UlVMTTB2aEt6Y9IBswFBVV95cUxQQm94ZVVhSm4zc2VMcGdaNmsxeGxBQWdiZmcxQWhsRzZhMkM4d3JwV1pXWVJNMlIyd1NkMlVYTGJyNk9OcnNEazJaZGhrNGVaeGZRcnhoSXoyeWZqc0M3aHJUdlFXOFFkOEV6azZkWXVyQXIxQ1NhRmFBbVdqakNzLWdsMkNrQ1RpSURVdzVFcFdhSnFlemdxQi1WVDlVNS1mbjRkWXlfLTM0UlVMTTB2aEt6Yw?oc=5",
    "date": "Sat, 05 Dec 2026 09:09:56 GMT",
    "vu_le": "2026-12-05T21:40:35.253157+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Accusant le PDG de Nvidia de trahison, des sénateurs des deux partis exigent une escalade du conflit avec la Chine - World Socialist Web Site",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zVXlraC1HOHphc0ExR2w2M3kxTUZhQ0dPalRsRURRNVZNbEd4TmxuR3ZQSms1QTU2TEZlbmxBZW9XeFJNdDV1eC1Bd21vZVFvWlBUYnpIQW5GQXJ1dUpxczYtMDBpQmVI?oc=5",
-   "date": "Sat, 05 Dec 2026 04:05:38 GMT",
-   "vu_le": "2026-12-05T21:40:35.253157+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Markets Rally, But Associated Alcohols & Breweries Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZi1Sc1A1UnFPVDRuZ1hqZkxsNnd2RmZuVEVDZ191aERxNXptU2ZkSDRMNE9fNFRGclIyR2RaX3VSaFpvQmt2WU1DZnVndy1yUnFoS2dHNEF6RFpVQlBtTzd1U192V0pyNHlyWXBkTlRGUnlXTGRTS3lyMmRIdEFyblVfNk02TEE3WTYwbWVuOHY2d1pHaVBjOWxseFFfT1lQUkhXMTBSTzhtZWZMU0dJRHlDTjRRaFpUWEdRRUxIVQ?oc=5",
-   "date": "Sat, 05 Dec 2026 09:37:38 GMT",
-   "vu_le": "2026-12-05T21:40:35.253157+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "STI Index (^STI) charts, data and news - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2RVVLTWwwbXljUFZNNGZEZlhya3NDbXp1YmFyaUNrNW42VDV5WjEzcE0weWVGdDZ2NkVfTGFLVTQxR3lERlRmeG9ENnNLU0JRUUowdg?oc=5",
-   "date": "Sat, 05 Dec 2026 11:23:06 GMT",
-   "vu_le": "2026-12-05T21:40:35.253157+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
