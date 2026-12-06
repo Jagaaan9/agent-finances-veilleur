@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40634.31 EUR, jour 1.84 %, mois -39.99 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40757.4 EUR, jour 2.15 %, mois -39.82 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] Dr Reddys vs Laurus Labs: Which Pharma Stock is Better in 2027? - Equitymaster
+- [Pays émergents] Mumbai: Headquarters of Asia’s Fast-Track Century - CEOWORLD magazine
+- [Pays émergents] Swara Baby Products' Rs 800-cr IPO subscribed 66 pc on final day - ET Retail
+- [Défense, énergie, matières premières] Planet Labs Stock Gains Focus After Launch Deal And European Defense Contract - Simply Wall St
+- [Crypto] HYPE price on Dec 5, 2026 at 11pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 6, 2026 at 1am EST Crypto Prediction Market - Robinhood
+- [Crypto] Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness - Yahoo Finance
 - [Intelligence artificielle] TSMC Arizona Plant Opens Amid Wafer Scramble as AI Demand Surges - 조선일보
 - [Petites valeurs en croissance] Is TJX Companies (TJX) Cheap On Its Tariff Refund Plans And Growth Spending? - Simply Wall St
 - [Défense, énergie, matières premières] Dear Synopsys Stock Fans, Mark Your Calendars for December 8 - Barchart.com
@@ -454,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don’t Fully Justify the Rally. - Barchart.com
 - [Marchés mondiaux] OpenAI revenue report and the Dec. 4 chip-stock selloff - NeoTeo
 - [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here's the One I'd Invest in Today - WEEX
-- [Défense, énergie, matières premières] Will Earnings Beat Change Leidos Holdings Stock Narrative - Simply Wall St
-- [Marchés mondiaux] Bitcoin Clings to $50,000 as Nvidia Slide and Weak Jobs Data Rattle Markets - BigGo Finance
-- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (6 décembre) : Le dollar américain prolonge sa série de six semaines de hausse. - Vietnam.vn
-- [Anthropic (FR)] Le créateur de ChatGPT tente d’accélérer les rentrées d’argent avant son entrée en Bourse - Ouragan.cd
-- [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - Yahoo Finance
-- [Défense, énergie, matières premières] The Elmet Group Co. (ELMT) stock price, news, quote and his

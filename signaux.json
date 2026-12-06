@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T05:20:40.996221+00:00",
+ "mis_a_jour": "2026-12-06T05:30:36.388298+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40634.31,
+   "prix": 40757.4,
    "devise": "EUR",
-   "jour_pct": 1.84,
-   "mois_pct": -39.99,
-   "volume": 36.31209611,
-   "volume_relatif": 0.06,
+   "jour_pct": 2.15,
+   "mois_pct": -39.82,
+   "volume": 37.37377897,
+   "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,55 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "Dr Reddys vs Laurus Labs: Which Pharma Stock is Better in 2027? - Equitymaster",
+   "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPazBqT3NlMTZJVjJ5TkxUTzc0WDF5ZmNJTGZacWMwcmZlRThjdnh6bnhHODFpcnJaZVV1aHFvbkwyNnhXMDRabV8zYmNLTlpCVFdKZzRSMEZXYUNWbmZZSTdjVzRDc0pqbWRyblpFaFhYYXBSMGFiWnJ4S0xsRGJzMi1QaUJCSHJBZWdtYWwzeVlXSEIwdDZ1WndleHJmbnBjSmZxdWliTGNKT0pkeVAtWU1aT013UXQ4TDBORF9CSHRaYTBqNlhaaXk3ck40alBZOC00UFVLV0k1bEpTV2VKYm1US1hBbHdGUjlsTmo4YVBEbGFuNjdRVWxPZlprMnJnSi0tSlBTVng2SUxjYktXb0lZV0cxeHJTd0JtbTQ3bVZYckdNQmsybVNGb3VkVF9ZV1hncko4VHk?oc=5",
+   "date": "Sun, 06 Dec 2026 00:30:00 GMT",
+   "vu_le": "2026-12-06T05:30:36.388298+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Mumbai: Headquarters of Asia’s Fast-Track Century - CEOWORLD magazine",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjAyck1tdHUzY3RlalBNaVdSQzlGdnUyRnpCZi1BMW5IOE93OXdhRGdsZkZOcGlQTVcwa1NzVktRQXBtMHJiVjJMcTZuOFZ6R1NwRW9qMjBuTFUxSkpkQld4QkkweXZSRXotQzh4QlhBdm5ndHVrYUdnS1FrWVM1N1JoaUVBM1k?oc=5",
+   "date": "Sat, 05 Dec 2026 13:00:08 GMT",
+   "vu_le": "2026-12-06T05:30:36.388298+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Swara Baby Products' Rs 800-cr IPO subscribed 66 pc on final day - ET Retail",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdkQ4cEpKSjd2eHJMVlo3blBNOVNER3BZQ1hYUjFZV1dIbzhiZUNBS1pjVzJYdVV2bmVIR3djUTZkU2s1cDBOaUNPbThWVEFWZEJ2QXo5dXY5bEV0UWYwVlNKb05BQmhFQmRVRFA3bktCUFNyRTB0S1MzVXZaNjlENmowY0huQm43SFdBclFwNFAtSWdrSHdVa3dmNW5JVUR4WU9Rc2dSUVE3bEU4MVNBNWFrallTRDVhZzdaMVNNQkxaRDRkMlZWMzUteDMzV2k2Q2t2MEhOZ0jSAd4BQVVfeXFMTXFoREpqNXZuUmEtSmlwc09BSnQwWlNDOGlsWFhTaFpIM2cydmFkT2hxZGI1NW5JQ251QnpaSGt1VVYzYTJ2eVFkZ19EbGFlQm0tVGd4dEtEeVVRUTRtOVAwRHBXYkNCSWxhZFBZc3IyX25kbzQwUWtkcXdVbDhWU3MwU3JYV3E1T0V4aVluaFgzU3oyNWduci1CM1JNUWQ5RzE2QVRsell6SWxnVm1objRwT2ZXNVl5LXdYX1lYQ3NUZUVQS2wyZVVIVktHQjZ0bnd2VHZvRHVDTDZJNnpn?oc=5",
+   "date": "Sat, 05 Dec 2026 11:01:53 GMT",
+   "vu_le": "2026-12-06T05:30:36.388298+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Planet Labs Stock Gains Focus After Launch Deal And European Defense Contract - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWGlJLWttSWlwNlE2WWlTb0VhV2hiRnlOcDBBbGJaZzdVMVJxTHdjYUlubS14WnNGX0RqRG9RcnVnZGNvTllUaWw3elJ3V3V1STN1aHNLSTk0eXIwUXhDZXZaU0tYSG10MDVwS3ItVk9hN3pBSDl3Z2dlTm4yU0VJcm1CalFyOFdRSXhianhvS3g3TVFEWVFNYXcxZ2xsbkpCTHY2U3Ywc1VRYlBia1ppNmRsTzN1VkhTX0pnNTRIbVc4MHJmay1iUkIwZkpBUnc4b0FZSzE3SWfSAd4BQVVfeXFMT0JMeUw0MjdCdmxDTnc2ZFdGckxTdHFFZ04wUWJTSXpLYWlLalp0R2pYWS1HdloyYkNsWUxfeXNVSlJlOVU2X0tvUzJxa2l6VTc2SExjR3l4ZXR1Ry16N0hRUDFKMmZIQlo4b3JzQWF3ZkhNMVh2T3VSM0ZlUWx3ZWU2U1JlcWN3aWV1S2RIUEdTVVJRZFJSYW1EakFCRGo4QzBhcnY0c0k1RWRxYWM4NnZ2V055SHlvOElRUkhoOUpubFdLa2EzZi1TZnZ5SHM2WVVhcC1CVl95Tk4wQUN3?oc=5",
+   "date": "Sun, 06 Dec 2026 05:15:31 GMT",
+   "vu_le": "2026-12-06T05:30:36.388298+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 5, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3FWMDROQmdHU3JHaXpGVXlnZ3BMMmpDNmxxTDY1UHhhajladGZPSjVDTWVhOTY3M3dIak1MZng0YWtGTDk2WUk0Q3dkTlBRYlYyT1NEZTFndmFMNXJXazFkMXhWSmRHSUJiN3JCYWQxNlE2bFRfeEZKUERqamEtOWZzdnRTbGM0aUJDdUtEU2lTdG9FZTZBQkVldEM4Q2llZ3dNd1NMSUo5X2lvWU5R?oc=5",
+   "date": "Sun, 06 Dec 2026 03:05:58 GMT",
+   "vu_le": "2026-12-06T05:30:36.388298+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 6, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS0lhZ05kbnBoX3BaZnNMZTFLRUV4VVB3YU92a3JlbkNwVlowYnYwcVBiOTA3NkhzZVRIbGhvVjVYbFl2Zk8wMk1xaEZ5WnA2czcxYmRna2h1VUVNQzBYak1GT1NKTUI5bWg2MFh6NVpWZkhVRnA4cE1QeUZuaExTd1ZIc0wxRFpiejZ6VE5STFdWZkxubHp0ZHJDeXl0T21RaVgzOC1wZVI3Zmh3bmc?oc=5",
+   "date": "Sun, 06 Dec 2026 05:04:26 GMT",
+   "vu_le": "2026-12-06T05:30:36.388298+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVU9jWHVadG10TDRLRl9jT2ZpcmpNM1UtcnNNeFo4cFNvczVkc1piMjFSVmpvMTMtUXdGTUJNN1BGajF6Z0Q5YXZKVlZBV1duQ2xvWVBMWmY3bDB4THBMRTIyeTZkanhLREZnTk4zTlo3YmZaQ3FXYWVqOTZRcTYxYWw0SjU5RTNyMHdPazRZTVVTZ1NpRDU0ajE1OFRtTkpxUHc?oc=5",
+   "date": "Sun, 06 Dec 2026 04:55:00 GMT",
+   "vu_le": "2026-12-06T05:30:36.388298+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "TSMC Arizona Plant Opens Amid Wafer Scramble as AI Demand Surges - 조선일보",
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQlBBRk9TazMyM29VSFZvVS1tU3ZXM1Q2NUJxZDVuNXlsX3d1UzdOVWNZX3JvWWdhSDNQbVpwY0xxSF9CSU9IMlNiMHY2R2RKenp0RnZ1QUVreTA1WERvRndYYUpwUVVSVnFCUlktcDk4NTZjWm52X2lyY2QtRFI3a0lKcWl6cTV5?oc=5",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLWN2S0NLTGdLNjdSZzlQeFpkMm5ZVER5d1ZJWUpFbkdra0lwelpzbnJpNzhCS1NxTzdST3hfeGNFZWw5al9UTGVkX2lsYmRwbklsNzRzeDlrT0V0QWRxcVBWODBITnpTVVN1S2pDM3plS3lQdHNDTzk3SHhWOXdsTndjamN5MXJDNFJ6bUl2MkQ2eWNRc1dTT2VVNnh5dTlPNTVDc0JVeW81Zw?oc=5",
    "date": "Sat, 05 Dec 2026 15:59:00 GMT",
    "vu_le": "2026-12-05T17:40:43.159157+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94emluMjJkSFktU253UDhMcjdOWFFCX3dSX3BBcUFESU0tOWJmVG9wMEZ2bXB5LTJ6eHh6eHNtcXBRdmFhZW5ScS02LWlFMFpDTXNUZVNn?oc=5",
-   "date": "Sat, 05 Dec 2026 10:17:16 GMT",
-   "vu_le": "2026-12-05T17:40:43.159157+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Sales under a new stock offering from WISeQey (WSKEF) will carry a 3% commission. - Stock Titan",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcE0ybEJ0RFo1TDdPOWE1MU5MMjFvZnpoM2Zfd010b2JWRGhTZzR6Tk1ZQTdqcFE4YkVxaEM1RzRsaHk2Yk13QjEtWm9zQ2lNNlBzeVNib0hlcndiMTRvLVZLdzNhLUpDYUMzNzNvT0FPRWlUaVhEQ2RtLXViVGprSVBfNm1DOTNRYW5qbE92eHlkbGptb2RMbHJaWFc4QXdIbC1NR21vcldSMDZPaG1ubG1IcXlUVmNvZDdxQWRB?oc=5",
-   "date": "Fri, 04 Dec 2026 22:03:23 GMT",
-   "vu_le": "2026-12-05T17:40:43.159157+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "If Quantum Computers Break Encryption, What Happens to Bitcoin? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNHA0OVF4d0hjaHJEQzIzZG1vMk85OW5hclFJZ05LNi1oWEE2UkNBOXh2WlhIT1A3MDBKLUVNTXRybGN5aWNsT0JhYnFuRlE3NmhnOVFNUU9wVDhfTy1ZUWMyN3dXRU1NVDhsY3BkcVpoajBoc0wtWEtqaDhGeEFXbHEwLW1uV1dqRE9naVNzazNSRThpeEJrN1hIX0s3SVpzd0d5X21uTQ?oc=5",
-   "date": "Sat, 05 Dec 2026 15:28:32 GMT",
-   "vu_le": "2026-12-05T17:40:43.159157+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic says it found a theoretical way to crack encryption that protects the internet - New Castle News",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQXh6RkZkekhOUXV3dGtKS0daSWVpT21OZkxQQnJ2NE1mcURkblRkTEFESXJ6cGNYc3R2cWZPNGx0bTFBUFJrMnZKV2tZRUliMTVtQXVxb18taWFrRDM4MjZjTXlVbmZORnpCSl9uaXFCX0xYT3ZxMHRIVDg1bUF0UnJoRVFWN2ZsZU9ZTG9FUnZMUWdUSm90azlKc0FkU2ZZdVg5UC1Bam8zb0tERUpXY1AzVUQtSlU4UFRaTm5zZmpmaEl1WG44QzdBSVYwUnRMbVVna0lwTmEtYVJFYjdoN0pfclladHpJbXhTVEVGT0lUMEdFeDlaSEN5N1NmUGprb0dFdk5tcFNRNWhLZ0E?oc=5",
-   "date": "Sat, 05 Dec 2026 00:29:46 GMT",
-   "vu_le": "2026-12-05T17:30:43.382599+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONjBzYlVtZ1BjUjJra1l5NzZrRU92cF8wbHJqMHVKV0Zwb3BaSFdDa1JzaGxfNXJmTVQyZTZwc0t4bmZFWGtJZTZWV0RESDhfYnAza2xWLWxHNXltbko2QW9uam4xQTZQVzJNVTVLZlZJNTdrTl9YeW85aHJPZ2lyT0JIdGt2N1VIcEpBR3RyY09uVXRNMm9Hb3hkYjloa3dyTy1hMGVpdUlfZHZ1N1pSQW1QWDF5MTNzZTRpN2QzSUdhMDVid1JHZjB1THMtcnpleVZLd04wal9VTWk5UlhUbm5NWkdRVmJQWGdjMTBBbTcxUGZD0gH0AUFVX3lxTE42MHNiVW1nUGNSMmtrWXk3NmtFT3ZwXzBscmowdUpXRnBvcFpIV0NrUnNobF81cmZNVDJlNnBzS3huZkVYa0llNlZXRERIOF9icDNrbFYtbEc1eW1uSjZBb25qbjFBNlBXMk1VNUtmVkk1N2tOX1h5bzlock9naXJPQkh0a3Y3VUhwSkFHdHJjT25VdE0yb0dveGRiOWhrd3JPLWEwZWl1SV9kdnU3WlJBbVBYMXkxM3NlNGk3ZDNJR2EwNWJ3UkdmMHVMcy1yemV5Vkt3TjBqX1VNaTlSWFRubk1aR1FWYlBYZ2MxMEFtNzFQZkM?oc=5",
-   "date": "Fri, 04 Dec 2026 17:32:56 GMT",
-   "vu_le": "2026-12-05T17:30:43.382599+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Oakland Arena Sale Draws Potential Bidding Fight Between Legends, OVG - TicketNews",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTUJFRVI1U2dtMUpfam5oTVRiR3QxNDVCUG1iMXNIOWQyNHV0Rmo4OEttUnZiQV9tYW1kM3NEZkhzQlladS13bEVkMllXMFo5OS1laGVYdzNvTVBmR1JfNmRLM1FOeHB3RDU1alpxLXpvMXZxSHZwa0JvTmRIRW14SXR5RmxETTY1ZmM5MA?oc=5",
-   "date": "Sat, 05 Dec 2026 09:39:42 GMT",
-   "vu_le": "2026-12-05T17:30:43.382599+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Philips (ENXTAM:PHIA) Stock Could Be 48% Undervalued on Cash Flow - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONXAxSW5KOXY4Njl5ZjF2ZldLb2Rwa0tjY2FHSnVTOFdfNEZuM3VWTkNHWlQyd296QXhTR24wTFF1a2ZqNm9NWEpFOUpsMkRQX2xUczdTb1puS21LZWNaWHFHb3ZaU2VJLWV3RS1nNnFIMVB2alUwVlVLZHJsOHpHSXBjUl90d2s?oc=5",
-   "date": "Sat, 05 Dec 2026 17:12:05 GMT",
-   "vu_le": "2026-12-05T17:30:43.382599+00:00"
   }
  ],
  "erreurs": []
