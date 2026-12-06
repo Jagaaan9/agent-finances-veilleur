@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T20:50:35.570787+00:00",
+ "mis_a_jour": "2026-12-06T21:00:35.835402+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43212.69,
+   "prix": 43294.89,
    "devise": "EUR",
-   "jour_pct": 8.3,
-   "mois_pct": -36.19,
-   "volume": 547.70853823,
-   "volume_relatif": 0.97,
+   "jour_pct": 8.5,
+   "mois_pct": -36.08,
+   "volume": 551.51473735,
+   "volume_relatif": 0.98,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,27 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "TVS Motor doubles Indonesia capacity to 500,000 units with $50 million investment - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTjZqRWY0T2ZhRFd0V0FtMVlMTnB4ZjZDWmwybm5yMTU1RFFCZk1fSER4MDNjUVJod3JPNUM5aWRqRURYSWtzcHh3YjVzT2pkaF9NSWk3Z0NxOEJWX05vendmTWoyMTRPNEl6aTVCem1VOWFldnR4czBDOFl6c09QQU1pMlVMc2RzRDVtajhZU1RrMXFvajBTVG1sbDllS3dGNzlPaWhsWjNLNVBWaXlEaEV3?oc=5",
+   "date": "Sun, 06 Dec 2026 04:06:26 GMT",
+   "vu_le": "2026-12-06T21:00:35.835402+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound - Cryptonews.net",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9veTB6cFRoU0FhRmVTNm1xQ0thNzlQbDB6eDlobElxRy1uZElBUTlBTWo4YnBraHhqRXhMeHNPZDZ0QXI4c3JPLWVzNF90MGRIa1dranRIZkFGMlk?oc=5",
+   "date": "Sun, 06 Dec 2026 20:43:35 GMT",
+   "vu_le": "2026-12-06T21:00:35.835402+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkE4ODdNWlZTaGNSUVk2TGtlb2lQdHJFUHRDV1ZaNDBoWExtd1NSdGY4OWZseWs1VW1aVk5tT1NCZVpnZ1AtejlGTG1xOVNjQXJVOFhWeGEzMkpZZnNrU2psX2xCejFKTmNoRkNiMnFWcmxMZE5JbTdEOVI0N3VYWHBnVDVJdG51b2VFQWlWcTVKeWZxQ0Zhcw?oc=5",
+   "date": "Sun, 06 Dec 2026 20:00:00 GMT",
+   "vu_le": "2026-12-06T21:00:35.835402+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX3RnMVh2Tmp4d0VUcmpzOG1UdndFekdRQXpCM0JEV1VabmJoSnp2TjZmRmlxV3J2ODE1dFV3R21qR2w4QXpocy1nR2JQekg4czRObDU1RG9wOWZEVDZkQ2h6RjRPN2JYX1Q5eWtsUVV0UG5FdEdXTkktTE8xeXctNTdFQ0FJNFRZbDNnRXVOUGV6M2l5TVFwV1JMVVFPZG0xeTZGYVdMZFRVNnpTSVYwb19LbG4zUjhpaU1MWmhxOXJUUnUyZHNqODExNncwbU1Ta0VZdklNWGlvNGRmX2NuWkRmOFE?oc=5",
@@ -6446,27 +6467,6 @@
    "titre": "Les prix de l’or et de l’argent baissent, mais les bijoux ne seront pas beaucoup moins chers avant les fêtes - Forbes Belgique",
    "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uekpJNFJiZDhRVXVQV25ONlFvQTFMd3pQN1E3cEF5OGdTZ1VUeFBVYmtLX3dNLThUb0w0d1R3eHZ4cXdnVHROakt5elRVRkVlbWtESEp0SU9NVWdocC1uUWlaenRMUThjTlQxag?oc=5",
    "date": "Sun, 06 Dec 2026 07:03:59 GMT",
-   "vu_le": "2026-12-06T07:10:34.993481+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Team Falcons vs. Aurora Gaming - Coinbase",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNW94a2NEYjRlOUg1QXM3YXdzak94aXBwZlo3WU9saHFmTTJjSTFMbkNoaVdYal9ta1ZTSDV4Z0tIV0MtYmp2OC1QeldaNWNDVXZhdUhGeWhsSnI5SUFqWF9sWFJ1eG15T0NLUnpaUjVVQkRYVEx0Vjln?oc=5",
-   "date": "Sat, 05 Dec 2026 14:49:00 GMT",
-   "vu_le": "2026-12-06T07:10:34.993481+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 6, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa3g4NmtmZEpjUzhjdGRFdkJwNVczcjNtSlBFV1RtbnRBT3JBbmJKWkdPcG5FN3NwY0xnYkFMNEJpd0dxdGNBbEdFckt0a2liT04tTHAzR3NINWFnVlZWV29scGdwZjk5SVVDdnJHQlh2NlU1Qk5HbVVVX2J0d2NBUFc4ZDJxVG5HY3RlRHFCN1NjSDFNMUk0QXoxWFVTRXpCOWpyOUFTQVEzY2JK?oc=5",
-   "date": "Sun, 06 Dec 2026 07:02:37 GMT",
-   "vu_le": "2026-12-06T07:10:34.993481+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next? - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JY3JFVVIxY095UTNYSmQ1amNFcXh6MHI1VjJETjVYM1JyeFo5czB1X2lPeXZ3TllWUEROS0NtZDNsaGZhTkx1b19PNkFLVTUzR1RRQlF1WVRJTWRCRlZ2YmlHNjA3UTI2QXgyQWF5Yw?oc=5",
-   "date": "Sun, 06 Dec 2026 04:55:19 GMT",
    "vu_le": "2026-12-06T07:10:34.993481+00:00"
   }
  ],
