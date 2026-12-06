@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T02:30:36.533345+00:00",
+ "mis_a_jour": "2026-12-06T02:40:35.552714+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40377.81,
+   "prix": 40477.03,
    "devise": "EUR",
-   "jour_pct": 1.19,
-   "mois_pct": -40.37,
-   "volume": 24.92911254,
-   "volume_relatif": 0.04,
+   "jour_pct": 1.44,
+   "mois_pct": -40.23,
+   "volume": 25.76579547,
+   "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High. - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa09aZmhqQXpZNWFqRFBjUVhDWk9kX25wVnhNWVctZkdpOTY3YkFxVmZfYkxfUnVJMkQ5aGtDV2F6d2J6cHc5NjZtZG92bmI5Q1VtcEh2d2tpc2FtLWw1VlQzRnJBaElIclBQREVkbGp0VWtJbEJLZ2l6MWhLaGJjWWlDaGF0VzVBdE1KQnlPZ0ozMXpEWUlNMERvVjg5eTlmTmJ4SDZSOHc4T3VQeGZEMFE0ckhPZWVCN25JbQ?oc=5",
+   "date": "Sun, 06 Dec 2026 01:18:45 GMT",
+   "vu_le": "2026-12-06T02:40:35.552714+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Fund Managers Rotate Out of AI Hardware After 40% STAR 50 Slump - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9VcllQdzlQTWw3WktSNDI3Ynh3UkVyalYyM3pYVGtuR3FtaEJCc2N6SDUtS1hDSkVENTMxdHNIQmN1WEpxNWpidEdpMUtUWkpJcDlaMEpVM2FQcE9oaU9pMjEtN0wzTld0R0pLaDFsbE12ZHp6V1E?oc=5",
+   "date": "Sun, 06 Dec 2026 02:35:00 GMT",
+   "vu_le": "2026-12-06T02:40:35.552714+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQXlhcEFSaEZDNi1MOXJTWXlOMWIyWHV0cUM3Z1NJZ3pQc1VrUnVtN1d3SXk2SGpoVjBtY0JFaFh6aUk4aUdSM21iS3VNcmw4U0dJdFA2QjJNYWJJNC1DTXlpWmlPZXF1ZnZuY1lpR0ZqX2ZKSmU2VmxSZmhHNXhpdVJZeExwNWNlaTBhY2VkRUtTbXNjRGdoU1RHVE0?oc=5",
+   "date": "Sat, 05 Dec 2026 23:40:01 GMT",
+   "vu_le": "2026-12-06T02:40:35.552714+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Pete Hegseth pushes Congress for massive defense budget boost for Pentagon - The Jerusalem Post",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSSUZHQTg5UHJCVEprUFlvOFRoTkxxSnR4NlQ4bUFselVad3dCUHktSzFLcHhrNHpOeThTSFF0XzRlRDJ4V1M5UVNSczk5T0tLeTk3QjhMYnNXazkyV0s4?oc=5",
+   "date": "Sun, 06 Dec 2026 00:33:46 GMT",
+   "vu_le": "2026-12-06T02:40:35.552714+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "US Stocks Slide as AI Concerns Deepen Market Sell-Off - bsinews.id",
    "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wYnRsNmJzbnlNQ2lsaGlJdWFHWDdGWUVPcnN0TENVdHRQa0UtbkJpSFVZX0c3LXJvRTNRYlpXNmtMWVFjdTlCRDlmdkQ2dEg4al8zZg?oc=5",
@@ -6440,38 +6468,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nOW5uVExlSVBjdWF4T2F5eGdFRDVUNGZNTm1Ob0pWaTNyckpXUno3ak42THNFOEduMVpxRnFmZlVRbG9vYXBZcDM3Q3NtQ3VuNHhR?oc=5",
    "date": "Fri, 04 Dec 2026 18:34:57 GMT",
    "vu_le": "2026-12-05T15:50:36.449458+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia \"core\" partner is part-owned by China, has links to its military - WINK News",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcXNqOWkzd2xadjNqaWJLY2JjY2NmX2hCQWlocWpJVGItcll5TmQ2MXdHMjVNRVFoLXliRmxiVkNMNkRtU05hRDVmblpGWHJUcWl2UThPa01YRXNWX0VDOUVyUHBobHE1UWE1cFRRRjZSbXFBYmlJWkJ6MGU2aksweFZtLUJPWEFqRDB5ODRyTF9YdXBFci1nRU8ydUIwY05ScVd3OGRkMU9qTU5qT2tkaEU2NDZjYmJ0MG1sdG5LOS04eTQtUmlSLTU2UldVVHFIZVdSTUoyM0NKRHg5RGdzSEVBVjA1aEREZjUzOFR4TWZKalM2?oc=5",
-   "date": "Fri, 04 Dec 2026 16:45:00 GMT",
-   "vu_le": "2026-12-05T15:50:36.449458+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Nomad Foods (NOMD) Stock May Be Undervalued After Frozen Category Growth Push - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVXoxM3lra0VpZzdIa0lfREpBSWE3TGVxVUIxcUNyTU1KWVdIUTBab3pNZXZxOHhydW5CRk44SWhENjg0YnhRV0lhWFMzVzZfekVtMktuNFh6QzJlWHVIWE92RVlncjZjMG94SVFxT0l6WDd6Y0NNbzNQcEJZU1h3Y0U2aEpDaXBJSmVnRXB4a0MzOFJndXc?oc=5",
-   "date": "Sat, 05 Dec 2026 15:13:36 GMT",
-   "vu_le": "2026-12-05T15:50:36.449458+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Form 4 Invesco Unit Trusts For: 5 December - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM1JRZGx2UHV6SzFvamktWlZJSUdVcmNadGNzSXp5MERYRXRnX1Bsbll3bGVKczNyMUdMQUdZT2lIVVgydGszM29yaHlMalM5VENvdWtoLTMxRmJsN0RiLW82VTF5NDk5TVRFaUhPQUQ5bFdXREhwcFozX21lSV9BZ3JGVjA5V0QteW9oMUFOM2NJU2VnU05uOGlGeF96cWNxLXg0Yg?oc=5",
-   "date": "Sat, 05 Dec 2026 15:20:42 GMT",
-   "vu_le": "2026-12-05T15:50:36.449458+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Colgate-Palmolive: Resilient Dividend King At A Fair Price (Rating Downgrade) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc1lMbkozRE85dVpjY2lzSnZGSHRpb2gzTkw2YVlaZXAtbDg1VGFfdFV4RlhyZzdmclNpMklvNE1kMlVnVTVHZzBuc0tFdE1ScU9hNEh0cWZGTV90ODlvU0NTMDhDb1BVOE1WTEYteVZzMi03cTRoSDM2VndrS2hLV25VdzAzaUZsSGV0NktBa1E3akdUZnRvckF0dHFtOHVVd2tDcjFvclZxbmhPbERLSk5JLTByeG1KZUNkN1JWNkVvWFlyVnc?oc=5",
-   "date": "Sat, 05 Dec 2026 07:14:47 GMT",
-   "vu_le": "2026-12-05T15:50:36.449458+00:00"
   }
  ],
- "erreurs": [
-  "actu Résultats d'entreprises: <urlopen error _ssl.c:1063: The handshake operation timed out>",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

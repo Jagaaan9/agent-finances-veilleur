@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40377.81 EUR, jour 1.19 %, mois -40.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40477.03 EUR, jour 1.44 %, mois -40.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] OpenAI Stalled Near $50 Billion. Anthropic’s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High. - TIKR.com
+- [Chine et Asie] China Fund Managers Rotate Out of AI Hardware After 40% STAR 50 Slump - BigGo Finance
+- [Intelligence artificielle] Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Yahoo Finance
+- [Défense, énergie, matières premières] Pete Hegseth pushes Congress for massive defense budget boost for Pentagon - The Jerusalem Post
 - [Marchés mondiaux] US Stocks Slide as AI Concerns Deepen Market Sell-Off - bsinews.id
 - [Banques centrales et taux] Aux États-Unis, la Fed face à l'inflation et l'«exubérance» de l'IA - QUB radio
 - [Banques centrales et taux] Le dollar atteint un plus haut de 2025 alors que les marchés se préparent à des chiffres de l’emploi américain plus faibles et à la trajectoire des taux de la Fed - VT Markets
@@ -457,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - chronicleonline.com
 - [Anthropic] Anthropic investor warns AI could threaten humanity with extinction - Free Press Kashmir
 - [Anthropic (FR)] Accusant le PDG de Nvidia de trahison, des sénateurs des deux partis exigent une escalade du conflit avec la Chine - World Socialist Web Site
-- [Marchés mondiaux] Markets Rally, But Associated Alcohols & Breweries Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo
-- [Marchés mondiaux] STI Index (^STI) charts, data and news - Yahoo Finance Singapore
-- [Banques centrales et taux] Le dollar américain s'est apprécié pendant six semaines consécutives, mais quels obstacles se profilent à l'horizon ? - Vietnam.vn
-- [Résultats d'entreprises] Ulta Beauty's Earnings Beat Proves Its Attraction Is More Than Skin Deep - NewsBreak: Local News & Alerts
-
-Sources indisponibles ce passage : 2 (exemple : actu Résultats d'entreprises: <urlopen error _ssl.c:1063: The handshake operation timed out>)
