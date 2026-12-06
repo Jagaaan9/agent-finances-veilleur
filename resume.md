@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43164.92 EUR, jour 8.18 %, mois -36.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43308.86 EUR, jour 8.54 %, mois -36.04 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,14 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - The Globe and Mail
+- [Anthropic (FR)] Anthropic, OpenAI et Google ont suspendu des travaux sensibles en cryptographie sous la pression de l’Agence de sécurité nationale américaine (NSA), selon des sources citées par Reuters - Zonebourse Suisse
+- [Anthropic (FR)] Intelligence artificielle : bulle ou pas bulle ? - Valeurs actuelles
+- [Anthropic (FR)] 2026: l’année de tous les extrêmes - Le Temps
+- [Chine et Asie] Hong Kong urged to leverage 'one country, two systems' for space industry role - China Labour Bulletin
+- [Crypto] XRP price at Dec 6, 2026 at 4pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 6, 2026 at 4pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 6, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Anthropic, OpenAI et Google ont suspendu des travaux sensibles en cryptographie sous la pression de l’Agence de sécurité nationale américaine (NSA), selon des sources citées par Reuters - Zonebourse
 - [Marchés mondiaux] Intel Lost 39% in Three Months. Its Data Center Sales Just Grew 78% - TIKR.com
 - [Banques centrales et taux] La BCE : une hausse des taux en décembre « probablement nécessaire » - Investing.com France
@@ -451,11 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail
 - [Résultats d'entreprises] How Raised Profit Guidance Will Impact UnitedHealth Stock - Yahoo Finance
 - [Défense, énergie, matières premières] The Pentagon needs another $45 billion to replenish its ammunition stocks - UA.NEWS
-- [Banques centrales et taux] La Fed a les cartes en main pour relancer un cycle de hausse de taux - L'Agefi
-- [Petites valeurs en croissance] Tech Sell-Off: The 1 "Magnificent Seven" Stock Most Likely to Double by 2030 - The Globe and Mail
-- [Pays émergents] Residential Washing Machine Market To 2035: Smart Features and Efficiency Rules to Shape Demand - News and Statistics - IndexBox
-- [Bourse de Paris et Europe] À Paris, Raphaël Glucksmann joue gros pour son premier meeting - Bourse Direct
-- [Banques centrales et taux] Pourquoi la BCE relaie le conseil d'avoir 70 à 100 € de billets par personne chez soi en cas de crise ? - JeChange
-- [Intelligence artificielle] Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing - The Motley Fool
-- [Intelligence artificielle] Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail
-- [Intelligence artificielle
+- [Banques central

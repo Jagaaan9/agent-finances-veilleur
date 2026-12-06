@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T20:00:35.496791+00:00",
+ "mis_a_jour": "2026-12-06T20:10:35.094062+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43164.92,
+   "prix": 43308.86,
    "devise": "EUR",
-   "jour_pct": 8.18,
-   "mois_pct": -36.26,
-   "volume": 531.13467512,
-   "volume_relatif": 0.94,
+   "jour_pct": 8.54,
+   "mois_pct": -36.04,
+   "volume": 536.94802129,
+   "volume_relatif": 0.95,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,62 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVEw4dVRhampiWW4zSVFGTjEzelZTMTZMUzFKWlE2WWNFNWhBWWgzMHh4OXRleFZ1ZF9EbUJJSDNlenBBeUxNWlM1cEgyd01NbUwyVDczUzZ1SWJPeE9jMUl0bkExUlp3RGZJZmdhS1BCaXpOQkhIMnprYllXemNvQkl4bFNWVWtjSVFkUjQ5QTU4b2VFVkhqRUhfVk40MWg2NllJZjdpTU5oUmFHbDVIYm1fdUFKSHZod0tYcXlNNlJYRUlPS2h2Tlc0OGliVXU1SjZnWWtWVmEzc09aR3NZU1lJVlJJZDUxYUJTQUNxWm5nZw?oc=5",
+   "date": "Sun, 06 Dec 2026 20:00:11 GMT",
+   "vu_le": "2026-12-06T20:10:35.094062+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic, OpenAI et Google ont suspendu des travaux sensibles en cryptographie sous la pression de l’Agence de sécurité nationale américaine (NSA), selon des sources citées par Reuters - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOV3B1Q3UtTFEtMFp5T3U0Y3QzUmxiUWwyVGJOd0hxa0hTYnMzTG8zVi1KQUx5SWpIY1pxUHVQdDhNcWw4WjlyOGtmaXF5VVdPUjdWaFhmc1NWdWY2WmpYNlVFZmUzT1lzczFqMG04STh5dWxPMW11ZXhsc1l5ajFJUGpIMkgwM3BYUjBTNXVVNlEtaGx2aGR1VG1BeDlRWkd3V2dyRFg1YUhheENteTNqYzgtOFVTZlNLUkNsNkotcFJZX2ZQblVSM09NRGJkRTBLbjY5cklzSzE5eFEzY2NTekNheXF0ZTU1OGxrOUN3cw?oc=5",
+   "date": "Sun, 06 Dec 2026 19:55:04 GMT",
+   "vu_le": "2026-12-06T20:10:35.094062+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Intelligence artificielle : bulle ou pas bulle ? - Valeurs actuelles",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbl9wRms1TjUwelpYczQwZWVsWUU5QnphMTluUmpGUlRCTlFQRk5QcjhsSVRBRHo2Q3FwcDIwT1ZiRFFpV256ZEFYSVVfOXpjWTVMaEtiWXRuVDU4WWlVWUxCRmpHM0R0aU9sTVU2aDVxcXZjZTlmZ2tXSC1FSjZveGZrSGNPT2xFNXZKX19iT19keTJELTVxTXZQdVNlaTg?oc=5",
+   "date": "Sun, 06 Dec 2026 20:02:47 GMT",
+   "vu_le": "2026-12-06T20:10:35.094062+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "2026: l’année de tous les extrêmes - Le Temps",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT1BvcEY5YWRqYTJFcktCaFE3Zk1VbFhXR3QtY3hScUVRaDdqQWFtcmNTUHpnOHB6QlNQZE8zMDVXQ1NmN0xGSWVOczUtQmZYbm5xLWhub1VpS1hEZy1XZ0V3R2kxc3QtOWVHMTRGc2JZLVZMZWozT3JTR0M5OUstLTJR?oc=5",
+   "date": "Sun, 06 Dec 2026 20:05:52 GMT",
+   "vu_le": "2026-12-06T20:10:35.094062+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong urged to leverage 'one country, two systems' for space industry role - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQXJGUmNqdDB3NWl4NmNQNGhhY1hmX2NpQnJIZWcxQzE2VDcwZFdZT0VzVE5NNEFURWxrOUp3alBjNlE5Wm9wSmhTQlRWbE5temg2REIyemg2dGU0OUcyc1RjY3hpSmp0RExoT2ZQeWhfeVZuQXIwWUl1LWw3N1VSLVloN2ptY1RJSXpuVlM1VHgxN00ycWFOd0NQYS1wNnho?oc=5",
+   "date": "Sun, 06 Dec 2026 09:33:39 GMT",
+   "vu_le": "2026-12-06T20:10:35.094062+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSDkxS0tUQXhYUWdCYXlXSHVsZTkzQmF0azR5dFVvTGpJejVXcThOV0lMU1pOd2ItelQtUGVkVkprc3pWVG9qQkxnNUpMV3htZEFrVEJiSWo0VHFLNi0wTm9SbGZ6cUlyYVdPcklXQ0tXcWx6Z3pod0FFS2xOdGk3Y2pxd25obHpjVllQczlCNmJBamphTmZLQ3FBVEQxLTRnRTZVN3B1WnBDOGJz?oc=5",
+   "date": "Sun, 06 Dec 2026 20:03:16 GMT",
+   "vu_le": "2026-12-06T20:10:35.094062+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 6, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1VEN3dNTFpzSjNNWFQ5QW1YeE4wc01aMTFMb0xPQTdrWHJ4ZGsxMnFtWTlfM29IM29qYS1Fc3A1OU9jcDhob0ZvSHp2anFQODZLMFd2WVdvcEFiRnA1VjFoRmdyRXdTQnBqeElVT0FZSUhBcnd6MWprSHk4Szd2OVpPb2hBRjdPUVg1SHI1UXBxTm50bE1NekxESGVQamdmVDVpX3dtUXpkS1Ut?oc=5",
+   "date": "Sun, 06 Dec 2026 20:07:14 GMT",
+   "vu_le": "2026-12-06T20:10:35.094062+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 6, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMDdHLVdZUHlwWHBjWG5BdW9ocWxMNXVPWXotMFBoZnFZdmlMWFp6WE01Tk1UN2lTOXpVRWZGY3ZTLThDeWNFb0ZnZEl6X0ViVWFkTEZoOEVLaDhRaVYxRlM0RWttemZwMWdodklhNVZMaXFaQ2N1TEFQUUU4MzhZQ1V0ZEZZRkFfb0JBVHIwdG5nUEJnQ3NFb1JWZ0dNRHhmalJaMmlqNUJCdnpSRHBvNkVKZw?oc=5",
+   "date": "Sun, 06 Dec 2026 20:07:15 GMT",
+   "vu_le": "2026-12-06T20:10:35.094062+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic, OpenAI et Google ont suspendu des travaux sensibles en cryptographie sous la pression de l’Agence de sécurité nationale américaine (NSA), selon des sources citées par Reuters - Zonebourse",
    "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNdHNvbkVUSTBmZEQxOWxIWVI3QjNLS2h6U2lDazlpWDF5QktZb0xBSFY0Z2p1em85bmdBcHpZd0RWZGh6NFcycDhBblkyX1Z4VjJZWkVoYThCUnVnblRMcktKcHZUNV9FMElTd1NEcFpGZHRCN0RudEJKR0dpQVAtQlowMjVMS0ctcGdOcDN5aDg2al8wZl9lSWx1ZEJrR2t6R01lR2h5RExScWdWa3NXX0FvT2VVYVVNZWJ2ZmhxMG9CMXlXYjN3cE5qb2hjekJnV3hxampzMV9qMUhMZlRYWlNCNTd5dy1sZ0xaeURyaUI?oc=5",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMkoweHRpSktqZWZlVDFURVZMUElBRzZydGFacFAxZjFCLU9zU2UtTWZnLUZ1N3RocE1aYlBmUWlpWnd5RXV4TEs5eEcwMmxEMnRKV2NiYU9rdks3d1M0WGlPVWpDdUI0UDJGY1JrR1RabDRSWFFXa2JzTTZHNWxFRVlqdmY4Zm9UN3JBUGw0VENCb3ZCaWJvc0VDWWV4RUxIbk8tcy1KcnJRbVZ6elpjVnpZaEc3TTQ5TGRsQUQ0YjR5VkNBd1dyOFhLSS1FMDg5aGlkekpR?oc=5",
    "date": "Sun, 06 Dec 2026 06:22:30 GMT",
    "vu_le": "2026-12-06T06:30:36.379475+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Et si vous preniez les commandes d’un F-16? “Viper-Unit”, l’expérience immersive - 7sur7.be",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGFfR2pPV2hnS3dDZGM3WkRnYko4WUg2YTZZcWlONXRob0ZvTU5LVU1QOXg3Mnd2X09tRlplejExRHF1ZTViTjBEVlo0S1Byem5mVWNNVEtQYzU0Y2Z6Rkg5NjBiTGpOVWowMkhrWWtkYURPNzNkNTJFVTFkR24wNlFXWS1XOTBCLUFBMW1kZHRFT09SX3FhazU0czNCYVZKUTBZWG5RSkZMUmdySjJZ?oc=5",
-   "date": "Sat, 05 Dec 2026 09:00:42 GMT",
-   "vu_le": "2026-12-06T06:20:36.516645+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Airshow China: Zhuhai makes getting to the show easier - CGTN",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWQwWktac2Y0cVVMdk0yMk9NS1hnRl80SHRYOG1VcnlWMHJKTWVLQ1ZqTjBDOEZZWDJtYkxQaGJJbFFHNzJwTl92Z0dYeE15NlJMcXYzSWZaMTFXR2hzN200WGhKMXBkRlU1NG9aYW15TTNjeUJVZmYwQXNHN0xpQ1hQQ3RNQllSVU04VlduRHlna0RDNTNxM3RDbTBhWnRUMTl6NGtZSDY1Mi1QSFQ1NFRMMm8zbFh2RGc?oc=5",
-   "date": "Sat, 05 Dec 2026 06:40:54 GMT",
-   "vu_le": "2026-12-06T06:20:36.516645+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Cadence Design Systems Sees AI Chip R&D Fueling Growth, Even if Data Center Spending Slows - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNekx1MkJQUWdPcnNNb1BBc0xlTVRja3FrLVM0ZktDVDVaNFMzUVlFZFpNZzR2TTJIOWRNR2k4UzdibzBJS2JwdFB0RzdPRXBrY1JPYU1EU2hjYzdLYWpIX3gzX0ZNUk9mSDZSaU03alZiazFlZVRrNkVBVEh0T3lrS2J0MHVwV3Z2ZVZpaEl1R3FSS2ZiajJzR3BB?oc=5",
-   "date": "Sun, 06 Dec 2026 06:12:00 GMT",
-   "vu_le": "2026-12-06T06:20:36.516645+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Workday (WDAY) Cheap As Revenue Rises But Profit And Guidance Raise Questions? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdnp3N3RkZE5GNUxTTVhSbm1Qcmt4al9xdDRHRUlqQzU5ei1DUFQzV0IzQktETXhDbi0tWE1sQmxEU09JVklxYnBIblJZaUJ5XzI0d3BGZUk3V19XWkdQekdpTGZEalN6Wldqa1dPY2xHR2dUd2FvQlNiT29MLWRlZzdYOFFxVGFydVhNbGZaLTdiaEo3bzdyT3AtSmJiWG9HMnhLWW5vbklteHZBVndDSlJPcWctWG9GYzdabG03V3RzSVpF0gHKAUFVX3lxTFA0X1ViQzVFMDZ5V0FVc0NLaW5aMmE2aE4yNEUzSDlWVHdwMGw2dXVhdkNZTjN2RGVWbG02MzFMTFpVa1Bja0JHZE9aZGo1TElEZld5SHdTRHJ1aWtEVEg5Slgxck5Id2JXRHZkSUtFZTE5WF9naUlDdG1hVldZSXpqLTNqc0dkQVBUMEx5ZUlXYVl5cllQYkNxLVJnZTlTaVRMYkRTbzNlSlBIeHdlWU94ZFJzZ2xWOWJyb3lWM3N3X1ZYdkJObHhTOXc?oc=5",
-   "date": "Sun, 06 Dec 2026 06:11:15 GMT",
-   "vu_le": "2026-12-06T06:20:36.516645+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Bitcoin tumbles below $42,000 on AI-driven encryption fears - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQXzNUMmx3Sm9kZ1llOWEza1pIb05mNzNiMWdraWZaNC0yTVJoVFJQdWU1RmR6LUFPYUU1dmViX2lHdWU0Ykl3bkZZZW5MdWtOLV9Fdm1NRTJzR21uTUZZaUhKM2NtY1Nfc1R6R2FTWEtVdXdyME1iT2RwZjZyWThjemhWUkdaVHVEXzM1dWFLRzJrYlQ2WDgzbXgtV2hrMTNYbGhWNnZKU1NvUDc1VUt6WXpBWkV1NWVRTzVUSWNuOEJuVWZPdHYxN0NZeW8xejNsYlhGV9IB1AFBVV95cUxQXzNUMmx3Sm9kZ1llOWEza1pIb05mNzNiMWdraWZaNC0yTVJoVFJQdWU1RmR6LUFPYUU1dmViX2lHdWU0Ykl3bkZZZW5MdWtOLV9Fdm1NRTJzR21uTUZZaUhKM2NtY1Nfc1R6R2FTWEtVdXdyME1iT2RwZjZyWThjemhWUkdaVHVEXzM1dWFLRzJrYlQ2WDgzbXgtV2hrMTNYbGhWNnZKU1NvUDc1VUt6WXpBWkV1NWVRTzVUSWNuOEJuVWZPdHYxN0NZeW8xejNsYlhGVw?oc=5",
-   "date": "Sun, 06 Dec 2026 04:40:00 GMT",
-   "vu_le": "2026-12-06T06:10:37.615565+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed et l’IA, les deux clés du rebond des actions technologiques - Paperjam",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUXJqQ1Q1RWtYZVgtTWJWRy1WZkRWVG1FSFdUbHU3a01BLVgyZWxyYmVYYXoyZTM2RXJuako3Tjd3VXpwVmtaYll0WG5DUUU5NWpSdmtFelNqWi1HZmVRM2Rfb3IwQWZjNy16ZUMxcmRFSlJvc0FSeGVOUGdXQkFwUV9PWHFpQXl0Y3FxZy1OY1h6UmcxMHJR?oc=5",
-   "date": "Sun, 06 Dec 2026 06:02:34 GMT",
-   "vu_le": "2026-12-06T06:10:37.615565+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "BYD, Haidilao Or PDD: ‘Big Short’ Investor Michael Burry Says He's Buying One Of These Chinese Stocks As Earnings Loom - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUlJpRS1RX2RnemZ0T0pjSEtSVVM3SHA1UzZoWWJPdXlqWDU3UklUV04tS0ZVdXd4NWdWNGNzb3ltVTZkMWNRQ0xXdWxfVHVfWHFLbkZQY2tqX0hMclRocTB1THpUQzZqbEx6Y3JaaVB6MXhFbmswYldUcEdDUkNRZ1ZEWWdiN1hfVWsyT1lhaXFxNDRYQ1JnSUFqaHZpV0R5WmRBUzZGalVFYzR3NE5XVEIxUmxHNWFyeHc?oc=5",
-   "date": "Sat, 05 Dec 2026 13:00:39 GMT",
-   "vu_le": "2026-12-06T06:10:37.615565+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Cathie Wood sends critical message on quantum 'red alert' - TheStreet",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0QwTERDSEIyU05LS1l2OEFmV0V2SGxYS1JJanA0aXZkd2h2NWJFOVZGcGlpSkdqcThaTU5zRHFOWERsUXBmUm53TDU3MkJHbkhFWVpLMzlwZ2hyWWpfanIySHFSSUVUc2lGZHZfQnpRMTA4U2pzMHgzMXFKbVZZVjByWkV2ak05b2k3a0hkSHhTSUZmLTVfUzd2LWR5Z2M?oc=5",
-   "date": "Sat, 05 Dec 2026 20:18:17 GMT",
-   "vu_le": "2026-12-06T06:10:37.615565+00:00"
   }
  ],
  "erreurs": []
