@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T04:40:41.135478+00:00",
+ "mis_a_jour": "2026-12-06T04:50:35.961775+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40950.74,
+   "prix": 41026,
    "devise": "EUR",
-   "jour_pct": 2.63,
-   "mois_pct": -39.53,
-   "volume": 33.72864224,
+   "jour_pct": 2.82,
+   "mois_pct": -39.42,
+   "volume": 34.2378681,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": 0.33,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.19,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": 0.33,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Hegseth urges Japan to boost defense spending ahead of security review - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHVELTRERHZNZ29FSm5KTkhHVHNlUW8wV29ycGNBTU1XSjMybDNidDdTeWVURFY3VENFOGRCN1Q2N0xJbWtBdDJ1MW5uWmNET0QzUzB1RDI5V1R3cFpyc0NXQWFHUzY2enFfeHdOeUJsV0Iwajc5Qi1lTzl2di1TeVd2Q1Q1MEViQ09VRkd5R1pCSXhjYm41ZjhwRmJpQVk3Z0kyN3Q2bURjNWR1ck45c1I0bmk5TEdSN3oyRlgtQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 04:30:00 GMT",
+   "vu_le": "2026-12-06T04:50:35.961775+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Marine Le Pen à Rome pour nouer de nouvelles alliances européennes - Bourse Direct",
@@ -6460,13 +6467,6 @@
    "titre": "The US prices South African assets, and nobody’s talking about it - weekendargus.co.za",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXpuakE2R1NMYUJQMTRHaWhYdGV1U1pMVHRDb3hfeXNNWE1rZklYcVRJdEZEeHhUWlpaaHA1bHQyTk9OZGxncVVmY0FWcDlzMVIzbTRNUW1BQ0x0aFc3S25Wal9aOHZuT1VBUDBXQ280X01xa1I1ejc1bFVMajRjSnQ5cGpiblhZN1ZzZFc1YzFBVWpBeEVMbVRRY0FxREdraUhWdXFST0R3N2xXekxXV0t3My1XV1JDODhnbldKdFNNQ3c?oc=5",
    "date": "Sat, 05 Dec 2026 08:51:24 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 5, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHEtVGwtNm9rTEhKcTFFWkFOU0RfS21LODhvdEtYRnZYM0VxSEkxYUlhdVVMMTZ5RFRiUzFJZXBsODlxLXV6TkwzbWtld0dhcDZpcU1NaVpTQ3Q3UFFrWlUwRkJYbU9WYTFiYlkyNHpnQ1N1V3R4YnM3eHpzSVRxMEJGdV9TdmdCNnJDQUZPZFdUZlNoM2dLdUY0TXZkSTBjbExsdlF3OWNvS1lv?oc=5",
-   "date": "Sat, 05 Dec 2026 17:18:04 GMT",
    "vu_le": "2026-12-05T17:20:36.784858+00:00"
   }
  ],
