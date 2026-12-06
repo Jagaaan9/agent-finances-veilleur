@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T12:10:35.911858+00:00",
+ "mis_a_jour": "2026-12-06T12:20:36.034322+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41861.01,
+   "prix": 42060.7,
    "devise": "EUR",
-   "jour_pct": 4.91,
-   "mois_pct": -38.18,
-   "volume": 181.70296733,
-   "volume_relatif": 0.32,
+   "jour_pct": 5.41,
+   "mois_pct": -37.89,
+   "volume": 184.48101506,
+   "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcXRaZW5lUHJOalI2Y1dqVy1jMGhuSGVFalp2NzFwNkszNFI0SzZmV1M5dkx1X1RDUkhEWncxWTlFNTF3OW5xa19kVmREU2h0dmU1TTE3VkZkZzhDQ00wVEE0dm1XMEJnZEFzcXl0U0pGSFF4d28wTHhDZUpVN1N1aDloSjlLVVBtV1d1VUxDd2ZrNVJYbWJ5NjQzMzRPTFpBblc5S3pSY0s3OHM?oc=5",
+   "date": "Sun, 06 Dec 2026 12:15:02 GMT",
+   "vu_le": "2026-12-06T12:20:36.034322+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dycom Industries, Inc. (DY) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoempmMUNPX3VDVkpqdERNXzdEbzBCTDMweS1vdUkyOVBjbzR3eHZRaDhaZWxvQ19iM2E4aFB3MUY5OGhGMWZoTGFLUFFfR19rM0RIUTk3dzA4Y2dwNVBr?oc=5",
+   "date": "Sun, 06 Dec 2026 10:44:06 GMT",
+   "vu_le": "2026-12-06T12:20:36.034322+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "City of London Lord Mayor welcomes more Chinese firms to go global via London - Xinhua",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xU0ljNTZCLWtuOEIwaWYxeFJVY1g3NDVNcUJjRk0xWUVpT1l0dVl4VnUtVWs4bUd2WnNfMWd1TEZVUTRaUE5qNzA0RW45N2pqbDZRU3JZdDhyVTY1QS1kQjlwcmdlNkFBSEtTckhyc3pqT1dMVV83ZWlyM0c?oc=5",
+   "date": "Sun, 06 Dec 2026 12:09:15 GMT",
+   "vu_le": "2026-12-06T12:20:36.034322+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "'The Price Will Rebound Quickly'—Elon Musk Suddenly Flips On Bitcoin - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMWo2c2p1eml4S0xaZnBtSG5LenlTTldPQklLcnFSRVZ5UHhrNUtfZ3NUU01aZ3JFLUNwNEVwNndwd1VHcTVVQzVoTEgzNmxsWEVtTDVsMC1EVGFRbFBOcDhlUnZSUGRLT2lSSk1oX0Y0dFlwZFJUTEZJaVRYZUh4UHB5S2JVMS1oNk9HY1JNRXB2RUtzcXhpYjRkN09vWFBkMzBLVXFXcXAwUDJYcEk1QTVKXzkwY29CbHRqWDZTcTVaVk9wM05rT0tJVW01cGdWdlRNb3AzMzRTYW53TlE?oc=5",
+   "date": "Sun, 06 Dec 2026 11:39:58 GMT",
+   "vu_le": "2026-12-06T12:20:36.034322+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Christine Lagarde, nouvelle superstar de l’économie mondiale - L'Essentiel de l'Éco",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV0l1UG1jek9URVlsQnh4OGdzbG1CTFdocHNpY1dxemp0VnhINmd5VHVuTkR5YmlJNlNZN1pFQnJTZHlUWnpXSUNzdTQyTmUwaGJhclMyNURYTUFKd05oYV9IVFBwaGsyX3dJU3QxODN1QjhFWXdUYVVUOGlzdm4tRzlMZDNqU1lzc09XLTlGc1VJQlcyUjBv?oc=5",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSWZWTktELVQ1SktwNUJ4aWFZTGFqOS1samUzYWx1WWdNZFlET3I1bmVNWDdMN2ZpNTYzYVFyNnRMQ3U5ZDJQN1BtdVhtcUVuRHY1TDk2dWtLSTFvVWh1TnU4aHJLTzNDb3BheHRmTFZGejhfbklPQzAtd3RnWERKMUg0alprVjRFZnpYcGx3?oc=5",
    "date": "Sat, 05 Dec 2026 22:09:47 GMT",
    "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Rheinmetall AG (RHMB.HM) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1idnk1dnVFNzVTd0JlR1pmeGNYdWpoNHVUeWFLcHFUdV83X2plY3lPRHJUSjVlQkhVWnV4MUp4NGJ5My0tYzdiYVF1UEVjRjhpRzAyMjlTYVExV21KN1NpYldMMTY0TjNuNmc?oc=5",
-   "date": "Sat, 05 Dec 2026 10:06:09 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObWlTM21uVlVheS1MVmpJWldsSTY1VVV5eWE0T09KQ29SeUFsODloZF9xXzFDZzllM1FZVmNyWjdlY0lGYVR6YXlGZDJjc1ZtU1VYbkZ3Z3IwTW1GamNYX1V4c1lTcHRpMFFDNm91blBMYldfaUQ3OUw0bDRXbV9RZmpMOFYzSHE3UWpZaDhfSjF0N2Y0TkpoQzNaOGs2VlRnMjUwM3k2QlNubmY0?oc=5",
-   "date": "Sat, 05 Dec 2026 22:08:47 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 5, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONURIQkxkU3ZTOUNqYks0MEs2UEluS3cwLTRvcFJQZy0wcUZRTmt5RzZVQXZxNXhNc2doOUFHTno1YUNzQjd3QjZ3aVlFZnAyRFBKUFU4ZWR5MnhwRkpvWlpoTFNBR2tKVUZudTE0ekRuZ3hTYmowaURoc2JhdGEtbjVOUG53dFR5WndST1NSQ2Z1dDJUSFYxS2pkUWk5SkdzV1BxVFVEMlJGWWt4?oc=5",
-   "date": "Sat, 05 Dec 2026 22:08:47 GMT",
-   "vu_le": "2026-12-05T22:20:35.154186+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L'Europe démarre son rallye de Noël avant Wall Street - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDAwNVBFTTZtMExrajVaWmZwOWV5VU9GV05iTWlmbUtnajQ1ajBZT1k3NU91YjY2R19GQ1VWRV9QWmdMYUFtdWVERE5MTjd6U3Jid25xeFB6aTAtd294eDVEYXg5OG94Y09kWFdNY2lrUGpISXdUOVh6b0l3TWYxeEhxZGEyQ19ISE84WG9CbmxyanIwWEtOY2FjS2Q5ZndTamlSeFNsOGRrQjBiVktvQ2xTS2s?oc=5",
-   "date": "Fri, 04 Dec 2026 22:01:07 GMT",
-   "vu_le": "2026-12-05T22:00:34.924261+00:00"
   }
  ],
  "erreurs": []
