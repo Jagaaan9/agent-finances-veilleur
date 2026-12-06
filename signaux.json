@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T07:00:39.498947+00:00",
+ "mis_a_jour": "2026-12-06T07:10:34.993481+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40415,
+   "prix": 40267.18,
    "devise": "EUR",
-   "jour_pct": 1.29,
-   "mois_pct": -40.32,
-   "volume": 47.22655485,
-   "volume_relatif": 0.08,
+   "jour_pct": 0.92,
+   "mois_pct": -40.54,
+   "volume": 48.32043273,
+   "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Les prix de l’or et de l’argent baissent, mais les bijoux ne seront pas beaucoup moins chers avant les fêtes - Forbes Belgique",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uekpJNFJiZDhRVXVQV25ONlFvQTFMd3pQN1E3cEF5OGdTZ1VUeFBVYmtLX3dNLThUb0w0d1R3eHZ4cXdnVHROakt5elRVRkVlbWtESEp0SU9NVWdocC1uUWlaenRMUThjTlQxag?oc=5",
+   "date": "Sun, 06 Dec 2026 07:03:59 GMT",
+   "vu_le": "2026-12-06T07:10:34.993481+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Team Falcons vs. Aurora Gaming - Coinbase",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNW94a2NEYjRlOUg1QXM3YXdzak94aXBwZlo3WU9saHFmTTJjSTFMbkNoaVdYal9ta1ZTSDV4Z0tIV0MtYmp2OC1QeldaNWNDVXZhdUhGeWhsSnI5SUFqWF9sWFJ1eG15T0NLUnpaUjVVQkRYVEx0Vjln?oc=5",
+   "date": "Sat, 05 Dec 2026 14:49:00 GMT",
+   "vu_le": "2026-12-06T07:10:34.993481+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa3g4NmtmZEpjUzhjdGRFdkJwNVczcjNtSlBFV1RtbnRBT3JBbmJKWkdPcG5FN3NwY0xnYkFMNEJpd0dxdGNBbEdFckt0a2liT04tTHAzR3NINWFnVlZWV29scGdwZjk5SVVDdnJHQlh2NlU1Qk5HbVVVX2J0d2NBUFc4ZDJxVG5HY3RlRHFCN1NjSDFNMUk0QXoxWFVTRXpCOWpyOUFTQVEzY2JK?oc=5",
+   "date": "Sun, 06 Dec 2026 07:02:37 GMT",
+   "vu_le": "2026-12-06T07:10:34.993481+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s 4-Year Cycle Looks Intact: How Low Could BTC Go Next? - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JY3JFVVIxY095UTNYSmQ1amNFcXh6MHI1VjJETjVYM1JyeFo5czB1X2lPeXZ3TllWUEROS0NtZDNsaGZhTkx1b19PNkFLVTUzR1RRQlF1WVRJTWRCRlZ2YmlHNjA3UTI2QXgyQWF5Yw?oc=5",
+   "date": "Sun, 06 Dec 2026 04:55:19 GMT",
+   "vu_le": "2026-12-06T07:10:34.993481+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 6, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaGhac1Z4SU9DSFR1dldjak1EM21qWXpUcy1DLUZQbVp1b2lIVXlYaEhLQ2NtOEFURzkwTTNhblZnVkpfQWctVkV5RDlCNGFDUmRYSnlHdWt1a3A4ZndRekNLemhOaFYzOTFGZS11OTA3TUJuNUpaZkdSV3dlc2xzUERSQmZkUlhlUFEtYW1ZTnZWRGhweUV6c3AtRHY1QWk3dVpmMjZtT3VkOXB6?oc=5",
+   "date": "Sun, 06 Dec 2026 07:06:37 GMT",
+   "vu_le": "2026-12-06T07:10:34.993481+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Hong Kong police arrest 2 over rental scam targeting mainland Chinese students - South China Morning Post",
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQzg1Mm5JN09fREpEcUpOeHZuV25pVlZEd3M1NlFBVEdzS3FLNERVQ190VTI5aVo4Y2RWYzlzUFVHbndiLVpZZVVkNFNoYzNTMFdwRUFWZHVmcndrcEJWYnZIWHZ0eU5VSXM0R2dLQ1dwczNsOEh3azdrZnUtR2RKM0dtd296SmRESFBiZUFPcTBnMDlqc19mSjRoeGw3N0xzUlVOcjl4RmFoVmctVDFZWFZ5dEtQTURjUzRLQ3U1QUpUSlFvOVJQZVI2ZVh3RUhNRllXUll5czFoWW1rMUdzOTBqY9IB4wFBVV95cUxOQzg1Mm5JN09fREpEcUpOeHZuV25pVlZEd3M1NlFBVEdzS3FLNERVQ190VTI5aVo4Y2RWYzlzUFVHbndiLVpZZVVkNFNoYzNTMFdwRUFWZHVmcndrcEJWYnZIWHZ0eU5VSXM0R2dLQ1dwczNsOEh3azdrZnUtR2RKM0dtd296SmRESFBiZUFPcTBnMDlqc19mSjRoeGw3N0xzUlVOcjl4RmFoVmctVDFZWFZ5dEtQTURjUzRLQ3U1QUpUSlFvOVJQZVI2ZVh3RUhNRllXUll5czFoWW1rMUdzOTBqYw?oc=5",
@@ -6432,41 +6467,6 @@
    "titre": "Wall Street : OpenAI et Nvidia font dérailler le rebond... - Fortuneo",
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFV4MkctLTZVOTh1RWUyVEU1RDlGVzBoSnFMbl9lVnh4eTlTN0xaQWxhbkp5NUc2TmVHLWZSTURMYWl3M2F3NXotSE55ci04S1lXM3ZTNnBzUEtQX3lTZmtRdjZJcjF6emtkcTRfUVFJQk1LY1BhV2F5b0ZIS1kzamdwX3NlRUY0bVpEeXhQcko2ZkVuVE1jdzJxcFFBemQ5ZG16SWlB0gGmAUFVX3lxTFBwVXgyRy0tNlU5OHVFZTJURTVEOUZXMGhKcUxuX2VWeHh5OVM3TFpBbGFuSnk1RzZOZUctZlJNRExhaXczYXc1ei1ITnlyLThLWVczdlM2cHNQS1BfeVNma1F2NklyMXp6a2RxNF9RUUlCTUtjUGFXYXlvRkhLWTNqZ3Bfc2VFRjRtWkR5eFBySjZmRW5UTWN3MnFwUUF6ZDlkbXpJaUE?oc=5",
    "date": "Fri, 04 Dec 2026 21:05:00 GMT",
-   "vu_le": "2026-12-05T18:20:36.271713+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le bitcoin plonge sous les 50.000 dollars, une première depuis près de 3 ans - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZHZxWlFGb3c0cnRweE1xeEVVbDNqUGRQWnJUUXotZ1AxVXUydlNoLW91UWc1VUxHSE5FclFxZURpUDlmb2Nrc2VYOXVQaDJYWC1RcDRuaGhJNGN2SUpIOGx4QUpSaUFSSnF5bDBfN3lvWUdkZUZkZGFTZ0hTaFlwWW1jUlNzbjJoVHNvZV9zdWY0OFY4MENUdnFVMUstcDRTV0w0MzUzd0kyb3NkR043X1hvbzVhUQ?oc=5",
-   "date": "Fri, 04 Dec 2026 19:48:22 GMT",
-   "vu_le": "2026-12-05T18:20:36.271713+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L’Europe vue en baisse avec le retour des craintes sur l’IA - Journal Chrétien",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMjFNZXkzT1ozOGMxWmNNNzMxTVVkMmZ2RkZQTUQ2M1RtWDRnRjNEUkNfOXVoZFlJWXp4WWtYeEUxWjE3Q0hrQkFja0ZNTzhnLU12M0FFUElZMVI5Nll2OUVkOUJodGZnQjBTbFFpWGdEV3BSWDIyN09QZXNpV3o2Nw?oc=5",
-   "date": "Sat, 05 Dec 2026 05:37:30 GMT",
-   "vu_le": "2026-12-05T18:20:36.271713+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Realty Income (O) Sets $10 Billion 2026 Target As Executive Exit Reshapes Plans - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdzVtM29XX0hJN3lFRnh4SWd5aFhlOWRrbmlfN21yWE9GQ1hkMXRTeDZCUDdYSlJtRm5SaGx2VjI0Y2QzbkZsNnRlSmZXUDczUzlJTm9ERU9OZmd0V0VaR05NMXdsTFB1ZW5UbWVwNV9ldm0xcGFydU42R1RncGM1ZzU2bWZ3cGYwYmJ6Z2lR?oc=5",
-   "date": "Fri, 04 Dec 2026 23:16:55 GMT",
-   "vu_le": "2026-12-05T18:20:36.271713+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 5, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1ZQeVM4YklsNG5yOUtCczRzdTFZS1Bqemdud3laNWVKTUM4a2h3RE1vaWtoMGpZS0VtZThYZGtuU2FCQ09jcVhvZmx6a0xIcUMyNG1WaWx3UUhoZkxhUW5EcmhLanhBeWRuSERhUXdjLUh4Wm1Mdk1WZXFoVG5IeVE0SWVSUFNwWHpDSG9fdU1GZTJPT3RfTXExSUJKaEFaYnZfVzlaZENrZG9m?oc=5",
-   "date": "Sat, 05 Dec 2026 18:12:02 GMT",
-   "vu_le": "2026-12-05T18:20:36.271713+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1VYU1VodGR6bkZuVW9FWXpQZVdTeDlwNWtqYXlOeWZ1ZnFNR0JLMW9RNEJRUzBuZTQ0NU1BMkM1V0QwRHlBbThBVm1XTF9xazdyQS1teXczSE9zOEhhZlJZNUpYMm1walhRbTF6RkhjekpFbHRKZDJlaWJrZWZCekVudERvZ0dGd205ay16V25vR0loRThzNQ?oc=5",
-   "date": "Sat, 05 Dec 2026 17:57:20 GMT",
    "vu_le": "2026-12-05T18:20:36.271713+00:00"
   }
  ],
