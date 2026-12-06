@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40652.34 EUR, jour 1.88 %, mois -39.97 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40665.14 EUR, jour 1.91 %, mois -39.95 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,7 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Actress Samantha Ko finds comfort in Nanjing dumplings from her grandmother's kitchen - China Labour Bulletin
 - [Anthropic (FR)] Revenu actualisé : OpenAI en fait son indicateur avant l’IPO - business-times.fr
 - [Marchés mondiaux] Markets Rally, But CSB Bank Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo
 - [Marchés mondiaux] Earnings Calendar for: - Yahoo Finance
@@ -460,4 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Globe and Mail
 - [Résultats d'entreprises] Solaris Energy Infrastructure (SEI) Lifted Guidance And Beat Earnings, Is It Still 31% Below Fair Value? - Simply Wall St
 - [Petites valeurs en croissance] WaFd (WAFD) Stock May Be 23% Undervalued Following Merger Approval - Simply Wall St
-- [Crypto] Dogecoin price on Dec 5, 2026 at 4pm EST Crypto Prediction Market - Robinhood

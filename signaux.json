@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T05:40:35.467639+00:00",
+ "mis_a_jour": "2026-12-06T05:50:34.822908+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40652.34,
+   "prix": 40665.14,
    "devise": "EUR",
-   "jour_pct": 1.88,
-   "mois_pct": -39.97,
-   "volume": 38.05334013,
+   "jour_pct": 1.91,
+   "mois_pct": -39.95,
+   "volume": 38.11136869,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,13 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Actress Samantha Ko finds comfort in Nanjing dumplings from her grandmother's kitchen - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2ExTkJMd3o0b1BzeUs4YzN1N1dTYnh6NkZ1SnNaY25Ed1k4UElDUDlEX0JycUhBSlVpbFRac0dWSWU4aHYwU1BZMC1xSjBvVnA4TVk4dUdlR0N2MV9jYlZGRUR0NVhfdEpoOVd6X1U1X21iNmVvcUVJNHlEMnJtZm9MWXgxaW1zWVBka3dJelNiZl9uT1BrTFVJWnZob0U?oc=5",
+   "date": "Sat, 05 Dec 2026 10:41:33 GMT",
+   "vu_le": "2026-12-06T05:50:34.822908+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Revenu actualisé : OpenAI en fait son indicateur avant l’IPO - business-times.fr",
    "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wb2JQcFpjbjNaQVh1aGhVUGtBMG8tSFFJVDk3cGFoZjBtMHZyUHRkYVZvMUJWXzVEXzgtQmo5ZGhvd3RWeUxqZnB4SkI3OFhaOWlFLTdhZlRYWFE3LWdOQ3hNb013dXBHWGxuYktGVmNmbkJLdXdN?oc=5",
@@ -6461,13 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcVBxbVJ6bmgzY1g2Qzh0Z1B4VTFDZVlBczJPSkVvWHVKMXZhUWNkMGZjXzVLTHRBUXlZUzhnVUh6SHQ4ZTlfVE05dXVPbFRFaTVFQkV6SHVqc3ZWbldYVFZ3Yi1WUlhfLW00c2U4Tkh6RDZmVEZqZWs2cnVVbkZzRHRYVWxxaE02bnRVQU5IdFF5dDdlRllweWhoQ2pNUFZ1ajJLLWl4d3duU01qcHpZVEwzYXVzaUJkWEhFSzczc0t0VTlmdTR4NXo0SUJSSE01dWd6UVZOeVlod0xxQThYaklRM1M?oc=5",
    "date": "Sat, 05 Dec 2026 12:45:20 GMT",
    "vu_le": "2026-12-05T17:50:35.569960+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: A $10,000 Investment Split Evenly Between SpaceX and Anthropic Stocks Will Be Worth This Much by Year-End 2029 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQd3EwR1ktOExlYThzZ25Xc1oxa29DQWtxTC1uckFmekV6OGZ5NVBfck9NLTJTakEzZXNna0t6b0ZPOGxfODIybGhIZlRucDZUaTRmaXBzRWVnMzFNV3FpQXJfUW1PU0hsTEoyMS1YZ3Z0Y2g1TVVrRks0QmJuenc3X0ZFb0Jha05iM1AydXliZnhZbV9SNzVVRXFCRFN2TTZacTktZ2hVMk5odno0YlAyVkhlb2Q5ZUZGQ2dYcVRWTQ?oc=5",
-   "date": "Fri, 04 Dec 2026 19:15:02 GMT",
-   "vu_le": "2026-12-05T17:40:43.159157+00:00"
   }
  ],
  "erreurs": []
