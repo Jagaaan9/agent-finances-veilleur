@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T13:10:36.396276+00:00",
+ "mis_a_jour": "2026-12-06T13:20:35.258943+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43238.44,
+   "prix": 43171.12,
    "devise": "EUR",
-   "jour_pct": 8.36,
-   "mois_pct": -36.15,
-   "volume": 320.26447517,
-   "volume_relatif": 0.57,
+   "jour_pct": 8.19,
+   "mois_pct": -36.25,
+   "volume": 326.76165747,
+   "volume_relatif": 0.58,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,62 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "George Soros boosts Intel stake by 2,730% as fund leans into AI chip stocks - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nTVFtb3AwRkg1WGNleVRDRjROZW1JSEF0QVVkUElaOGlmbzcyN2R5YmJhV1JIbHRMcFBLMkJvSTR2RENNbW95dm1PY1Bwb1hldkFRU3FGLXVOREhQbzlMSnZlcVdvWWV5UU1TVmJfYzk?oc=5",
+   "date": "Sun, 06 Dec 2026 12:26:37 GMT",
+   "vu_le": "2026-12-06T13:20:35.258943+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Broadcom (AVGO) Stock May Be 37% Undervalued As AI Demand Wobbles - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTVDSGIwd05SbVgxSXdISmNoY3lCOWdMTkc5RUVXUUlMdlVNZW1JOUVVZXBTRmlSNzYzamdJSS1SYlVlX0JqZ0taN1VLUVdFZ256LUVYZmVhLVRjTTRqcUw3WlUwb3F3QU5JbnUtQlB3RlJ5blduM2JWdHRtQi03Q2xRSlJpTnRhSlI5cVVWbmQzTU1qYzBlMmlIcTdVWHhtOHVnbE1sellocmlHT1ZfUXJRTzNxMzB1Y1NKUlJtTGF2SmpFM3JTYjBRcjlLUdIB0wFBVV95cUxNcTdUWjRweW5yWm5OVFZ5Rk5iRGs5cV9EZU5zYklLajRLMF9SbGNnSFM5WWxsNF9LMnFoUnBFNEtQblBhYnBITk96UWZuellqTjV5cE1IcW9sTzhIdmtYZmkwZUUwQkFQamVQSnR2M3NDMmhuWkM3OUpQZUNfOHBJUFptZ3BDYWx1d2xYUXhBbkU0Y1RwLXAzTDc1UHVFbDUxT3IzX0ZBRjh0akRZYzJNRlJNYWs2cUhKN3VVbzctQUE2M1cwTXVGdUJxOWg5U0hhR3Nj?oc=5",
+   "date": "Sun, 06 Dec 2026 13:09:14 GMT",
+   "vu_le": "2026-12-06T13:20:35.258943+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTXNCdEZIN2xGTXJwY3NodUozc3c0bUNRdUJwNl9taVpIOWx6LXB4UUpkeDc3bmoyUTNhWFNZOEtyWUJCamFVTmIyRmVCVUFQU1VnazlzWnM4WkdsZmVVclF0RUd1TFRDdWhkTlhrX1Z2b0pFZGVmX1R1SXVzS1NBaEVwcU1UZjVsN1l2RHlZSGItUDJJbWZsbTRqTzR3UzhLUzBEb3J3ZnBnSnZDaE0zTG5ZdGFobzhhTUdKbWZjOGhNVE9OeEoxWHN0Y0xlRW1sdjU0V0hzbEV4NnJYMF9ubUxPYUFyU2IwUHJ30gHwAUFVX3lxTE04WmVIeTVVeU1hMnZUMmZOeDVFa1pDZm9XdUV0VnZON3pGT0diUnJQdV9jTlFRamE1QlNULU8xYkF3VXRfRElrcVZoa3hCRkZNeDBiVXduMnBQa1U0NzhUbmJaeWNkM2oxM0JuX2ZGcTlPdGZZMjNVV1FQcE92dTQxVGpYWGp6aU81aS1INllFOXNQOGdxU0NhekQxTFpqZWZ0c3k0STgzVS0zSTl3YzBpZlEyZHdScXY5TGpKVkdGU3NHc1VhTmswTUJwQ1VyQUlzTXpfZ2xrVldQU3dtR0RfZ3Q2UjhXdXBCMnhkRFRGVA?oc=5",
+   "date": "Sun, 06 Dec 2026 09:58:52 GMT",
+   "vu_le": "2026-12-06T13:20:35.258943+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Rupee recovery: Why India's exchange rate troubles are more than just a short-term balance-of-payments problem - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOLW1oX1N6TmhibTVfNjROdUliNkxVcERuSmVYVERPZmttSmRzamZoY0lMTHJzNEFFYWtyZkYwS3BVNnZsMWVrX2Q2LXZHWjdTWDNtc3Z3OFk0VXQzekpCZnB0RkxDbjdyczltandzcDl4YkMyYW5qaDJfY0x0ckExOFFicnlRWDA5NVhmN3k4dW9hVnBjNVhFbE9ZTlA3VDFGZ0JKZ2tsN2h3SzBSRGZPU1J0VHhoX2NBaHA5NFhyeGFJb2ExUTVJMGhXdEVXN1dDUG9kbXRRYXA2TGdvZkVqc2loblRERVA4LWpKM1lITS0?oc=5",
+   "date": "Sun, 06 Dec 2026 09:30:53 GMT",
+   "vu_le": "2026-12-06T13:20:35.258943+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZ0k5MGNaTHdzWUZSa0E0U1lyTkpmOVpOWVFnSnppbjN2TF9xNlRzZHFNaHJUWmVBaDFCZUZMajhLNDZuUEpYOEI2RXVza0RCVjZXSzBTWFhxZDhKUmp2WVB4Mmlhai1OM1VoaWVGODNaSGx4T0RGR0VrVGtuek15NmZxZlBxOVdGMFppbzluRU15eFpYZ2hqckR4T216eUx2aDZSV29aSkQ1aC1nVFY2aXFNLW5UTFF4SzdyRTJmYVZGdGtNbzdXa3VjWnNpaE84SFF5ekVVREo3TkFKRW9XcVlSYzduYkdEX09jOW9ZYm5JbUFGRzBvODJpSjVPeHl1d2ZsR1g1TVdEd1dQOFHSAZMCQVVfeXFMTzZqdU95cjI5RkREaUg0THRHWm1wbHhiN2lDYVRoUXQwOXI4NXF5MzFUOEM3VFE5U0JqT1F2QVA5a2NQR3pVeHYzYnNua0hCbDdrXzd5T2M3ZDhMM052dXhlNTRITk9zTWFMSGkwLUxHSWV0QmdmSXIyZDVwMzZOQXNNZDVNR0JYaDlrZ3huOVdlbWVVWWpBWnZxM2lSNWp2Z0NiSklpYjVmWE9fLVY2ak5rQlV6NkpsamJLdEd5cVNSOFQtUDdPOVlHTWNTb3VXU3lHYmpxSGoxVDVBeEl1WFdxUmtDY1NFLW9JYWhUYk5xRXE5dFZlX3VwZDdiSUJSNFo1N2VscFhNZjdVakY3bjA0Z1E?oc=5",
+   "date": "Sun, 06 Dec 2026 08:54:59 GMT",
+   "vu_le": "2026-12-06T13:20:35.258943+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Ondas Inc. (ONDS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zendhMThzTUVoSlNIQlgzcUxjQ0hhUVZ0eDJpRFVZNXNjVng0UXhtRk1zQ1phcVM5TmY5SEdqd1BFSzZWc1N2R2JWb2EtTWNFNlE?oc=5",
+   "date": "Sun, 06 Dec 2026 11:48:46 GMT",
+   "vu_le": "2026-12-06T13:20:35.258943+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 South Korean Dividend Stocks With Steady Telecom Cash Flows - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTWdueTBDQzJNQTdQN1BISUdqRnk3Z21vek9qODdJU1gzb1Fld3VINFVKbUhGNW1iRFpZb3h5czVpV3BhLXJZVmZ2dlZMdDlLQnhud0lKeHgyd0FGeHBUbWh3ODk5TGs2MnBuSmdINzM5UFZsNnEtWTZxbHRUUG83c3NIRWZ0Zw?oc=5",
+   "date": "Sun, 06 Dec 2026 04:13:00 GMT",
+   "vu_le": "2026-12-06T13:20:35.258943+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin price rebounds above $46K as Starknet surges 64%, Algorand jumps 15%: Market watch - Crypto News",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBUOXlJTUIxd2g5YnF2S3ljUk5ZZmFzMEN2T1lQMU5xZDM0YVJGU1VqWVB5WlJFMnJ5UmFMU0JLZllBVHR0N29aak1ELVNfazZ5VXpGclJZZlhXX1dZVnZETWw2aHMyWjVSZ2hUcHoyRTYxWmFaYXozUk5zamVDUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 13:09:20 GMT",
+   "vu_le": "2026-12-06T13:20:35.258943+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Swipe right on androids? China proposes rulebook on robot romance - WMTW",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnZtYWJvTGJMX1NKV2lFQXpJMVg4aVpNaDJaa1o0YmtyelVzZUVOdG5FZnBjOC1kaF9sU0htcnNjRmF1NVpHeW9sc2ZZZlJkT1YzcWZPb1ZHeHdQd0phX2Q0TnRnTHZNSjdNNm1rZnZEQ0pYdF9hTk9oRjY5bzhodUhkeEJxWWNNUE90UXVveU96SFEyci1aWUdiREt4V0U5NThMaDV5VWhnUzZrSjY0d2ZB?oc=5",
@@ -6412,62 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQXpuSlhQRjBLeVRQNTVLSEZBbVp5M09yMlBYRE9wa0t0Z2NleXVYcE1lZUVuNWxRTGtSUjZ5a3VHbmZKN2hxVGlCR0Z2NndSVWRqMG5SU0sydVNYSS04OC1ENDItVGcxMkM5TFJpZDVwRlhPSnQyMS1ySXBEei1hTlJ0UGRidEN6QXBpdmx2ZkdoRGNjaG43Y2RsTEVXMUhf?oc=5",
    "date": "Sat, 05 Dec 2026 01:43:00 GMT",
    "vu_le": "2026-12-05T23:10:35.262834+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
-   "date": "Sat, 05 Dec 2026 23:10:15 GMT",
-   "vu_le": "2026-12-05T23:10:35.262834+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Aux États-Unis, la Fed face à l'inflation et l'\"exubérance\" de l'IA - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WWXBWdjRCTmF2aFFkSngwd2Riblg5RWlsLThvRW9FUDdJa3NOc3dJUXVGa2tTaXBhN1FTdGZrbm9hOUthTTBYN3lTZlNXZlphamRrTmVaVmh2YXM2c1hwVUdn?oc=5",
-   "date": "Sat, 05 Dec 2026 23:01:07 GMT",
-   "vu_le": "2026-12-05T23:10:35.262834+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFE1MFdIdTA4VXRkdndhSUhJQkloNVp1MHlCVnlhd1FDVzRCZWhXOXFrVzFlMWYyMG95Y09DWkdWaGgxT3VSdUNRRXdmVDVqOUh1c0toN2Jocm5VdGo0SzFHV3pjMG51RV90VkVZWWoza3FLenViazJ2dVRHS2pLb0VtdHNyWTYyMEY1cWhEWUE4c0lFRDJWOU90Y19JXzhOQ1hqd21RbmxLR2dC?oc=5",
-   "date": "Sat, 05 Dec 2026 23:09:02 GMT",
-   "vu_le": "2026-12-05T23:10:35.262834+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin and Ether Rebound as Crypto Longs Take a Hit - The Defiant",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM1JNSUlXZEpDQmFmM1FDcm5jblJfVzREUjh1XzBLWUREYlRMSzNCZFdwRnh1SEhWckgzaXhJSEJEczJnaVBSQ0FIMXQ0cXZVRGR4NFVHeThZRUZNNVJTVE94cVJUQkswdGV3WTNyZ3I2WktqRWIzYmNiX3pEM2VnLXBZQUp1dVZST0ZIMUlVX1k?oc=5",
-   "date": "Sat, 05 Dec 2026 18:06:04 GMT",
-   "vu_le": "2026-12-05T23:10:35.262834+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic IPO - Washington Times",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOY0U0VmRkdl9ENklvdWJKMUpTU1JMNUktX1YzeW81RVRIZlVXQnl0cVVnOEhlNDZrTUtZc0lvS2lKU3g0QUQzZmtUNDZkZkhfcHVXeWdubFY1b0c4eFFqNUQtNjc2MG9ncDU3cTNXVnYyYlBXaDdNaExWNlNHYV9DWg?oc=5",
-   "date": "Sat, 05 Dec 2026 22:05:48 GMT",
-   "vu_le": "2026-12-05T23:00:34.821104+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - The Independent",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdzZzUFJKQkhjSTVZaFBCQkpkSXlZbTlZRzhPcGp5VTNHVFp5cGdXa0h4eElYenhZWldZM2hrVGYtZ25hQ2tvT1dhR0luZEI4WWg3WDVfNm9HRmRVeXFVdEhxYjdfaHZ3WGlRTGt1YWJYMFNlQmRUUEc0WHdvMTY0Y3RfcjA5OHlNM1V2ODkzZFAtbnp5Mmw5bFVNWEdXTG15aXAzbFo0NGJjbE0?oc=5",
-   "date": "Sat, 05 Dec 2026 21:25:00 GMT",
-   "vu_le": "2026-12-05T23:00:34.821104+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "GSK Share Price Rises 1.36% to 2,007p on Light Volume - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDZtM0dpbGZWS2N1Y2E2SmthNDRCc0VDdlVHb2R1bWVHRnhQQVFGMkFqMkFaSEtQOWNiSF9sMUlvVGdSanJ1VW9KSTZJMi1UWGJMT0c5cGduOFRkY292NjRjaG45dWZsYU90dEVjTlZtbVhfWVpKQ3VqNlQ4SEo3dVlLcWFUd2JSWDZ1MjNFVUlIZE1FUERpVVhxQWhqQzYw?oc=5",
-   "date": "Sat, 05 Dec 2026 01:24:40 GMT",
-   "vu_le": "2026-12-05T23:00:34.821104+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Should AI critique writing and check uniforms in Hong Kong schools? - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMTZPNld3QWhOaDNUcHI2QW1ZcGFRMjNVempnTFN3TmNweTFIXzhyWDlPTUhKWC1WTXBWNnotdmVSSUV4a2tFclZwMUx1a0piYnY5M05FbzlNa3J2b2dudUlZRnhhQUNxZGVMWHJCNlRpVGFFcG1TbUVCTVQ3ckJtc1hFb0VvX0s0akt6a2NrMEFiaUxsRTFlTjhieGRQVWdOTkt4MmJGLWdJamN5R242T2t4TVpLUHUtTmRwNzN6ZjFPSmfSAcMBQVVfeXFMTzE2TzZXd0FoTmgzVHByNkFtWXBhUTIzVXpqZ0xTd05jcHkxSF84clg5T01ISlgtVk1wVjZ6LXZlUklFeGtrRXJWcDFMdWtKYmJ2OTNORW85TWtydm9nbnVJWUZ4YUFDcWRlTFhyQjZUaVRhRXBtU21FQk1UN3JCbXNYRW9Fb19LNGpLemtjazBBYmlMbEUxZU44YnhkUFVnTk5LeDJiRi1nSWpjeUduNk9reE1aS1B1LU5kcDczemYxT0pn?oc=5",
-   "date": "Sat, 05 Dec 2026 04:26:49 GMT",
-   "vu_le": "2026-12-05T23:00:34.821104+00:00"
   }
  ],
  "erreurs": []

@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43238.44 EUR, jour 8.36 %, mois -36.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43171.12 EUR, jour 8.19 %, mois -36.25 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,14 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] George Soros boosts Intel stake by 2,730% as fund leans into AI chip stocks - Crypto Briefing
+- [Petites valeurs en croissance] Broadcom (AVGO) Stock May Be 37% Undervalued As AI Demand Wobbles - Simply Wall St
+- [Pays émergents] How Fed rate hike will affect Indian stock market? Impact on Sensex, Nifty decoded here - Livemint
+- [Pays émergents] Rupee recovery: Why India's exchange rate troubles are more than just a short-term balance-of-payments problem - Livemint
+- [Pays émergents] Best 3 stocks to buy: Ganesh Dongre of Anand Rathi recommends Havells India, DLF, HDFC Bank shares | Target, stop-loss - Livemint
+- [Défense, énergie, matières premières] Ondas Inc. (ONDS) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] 3 South Korean Dividend Stocks With Steady Telecom Cash Flows - Yahoo Finance Singapore
+- [Crypto] Bitcoin price rebounds above $46K as Starknet surges 64%, Algorand jumps 15%: Market watch - Crypto News
 - [Chine et Asie] Swipe right on androids? China proposes rulebook on robot romance - WMTW
 - [Résultats d'entreprises] Amazon Q2 Smashes Estimates: $200.6B Revenue, EPS $5.75 Beat, AWS +37%, $220B Capex, $3T Market Cap - TradingKey
 - [Petites valeurs en croissance] Cheniere Energy (LNG) Could Be 3% Undervalued As S&P 500 Entry Draws Focus - Simply Wall St
@@ -453,11 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] India's SpiceJet auditors flag 'significant doubt' over airline's survival | Reuters - Howl.Link
 - [Crypto] Why Is Bitcoin Dropping? Encryption Fears Fuel 12% Loss - Bitcoin Foundation
 - [Anthropic (FR)] Pourquoi l’Europe est bien plus puissante dans la tech qu’on ne le pense - Forbes Belgique
-- [Chine et Asie] A-shares end the week higher then retreat; Fed meeting, Zhuhai Airshow and other events crowd next week's calendar - BigGo Finance
-- [Petites valeurs en croissance] Semtech (SMTC) Could Be 45% Undervalued As Fresh Guidance Refocuses Valuation - Simply Wall St
-- [Défense, énergie, matières premières] 3 British Quality Stocks To Own In December 2026 - Yahoo Finance Australia
-- [Rachats et fusions] Sri Global: ‘We’re ready to rescue The Italian Sea Group, but we need a contract’ - Il Sole 24 ORE
-- [Crypto] SOL price on Dec 6, 2026 at 4am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Nasdaq Futures Lead Wall Street Rebound After Nvidia’s Blowout Forecast, Anthropic IPO Looms: SLS, NKE, MU In Focus - Stocktwits
-- [Marchés mondiaux] Nvidia Faces Renewed Scrutiny as Wall Street AI Rally Fades - cwibc.co.id
-- [Bourse de Paris et Europe] Mike Waltz, l'ambassadeur des Etats-Unis à l'Onu, nommé nouveau porte-parole de la Maison Blanche - Bourse Direct
