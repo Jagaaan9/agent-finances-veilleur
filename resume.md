@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 126 USD, jour 4.1 %, mois 13.0 %
@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22272.53 HKD, jour -1.17 %, mois -5.03 %
 - SSE Composite Index (SSE:000001) : 3618.689 , jour -1.24 %, mois 0.37 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
-- Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08178 USD, jour -0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42201.06 EUR, jour 5.76 %, mois -37.68 %
+- Gold (TVC:GOLD) : 3793.49 USD, jour -0.04 %, mois -7.21 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08204 USD, jour -0.06 %, mois -3.55 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42348.6 EUR, jour 6.13 %, mois -37.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Contemporary Amperex Technology Co., Limited (3750.HK) stock price, news, quote and history - Yahoo Finance Singapore
+- [Défense, énergie, matières premières] Lockheed Martin Stock And 2 Defense Contractors Backed By Navy Spending - Simply Wall St
+- [Défense, énergie, matières premières] Planet Labs Stock Gains Focus After Launch Deal And European Defense Contract - Simply Wall St
+- [Défense, énergie, matières premières] Raymond vs Azad Engineering vs PTC Industries: Which is a better defence stock to buy? Experts' views, target, stoploss - Livemint
+- [Crypto] XRP price at Dec 6, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low - BeInCrypto
 - [Anthropic] Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - Yahoo Finance
 - [Intelligence artificielle] 4 AI Stocks I'd Be Buying Headed Into 2027 - Yahoo Finance
 - [Intelligence artificielle] Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks - The Motley Fool
@@ -452,10 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] FTAI Aviation (FTAI) As Mod 1 Production And Analyst Attention Put Valuation In Focus - Simply Wall St
 - [Crypto] Standard Chartered Halved Its Bitcoin Price Target: Can BTC Reach $100,000 by 2027? - Yahoo Finance
 - [Banques centrales et taux] Taux obligataires et bitcoin : le lien en chiffres - CryptoTicker.io
-- [Chine et Asie] Want to invest in US stocks through mutual funds? 9 international fund schemes reopen for fresh investments in India - Livemint
-- [Intelligence artificielle] Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales - TIKR.com
-- [Rachats et fusions] Sanctuary Wealth secures largest investment - The Business Journals
-- [Pays émergents] Stock Market Cues This Week: Fed Policy Decision, US Inflation Data, Crude Oil Prices Among Key Factors To Watch - Outlook Money
-- [Crypto] Bitcoin Steadies After Reassurances Over AI Encryption Threats - Yahoo Finance
-- [Intelligence artificielle] Blanche blames second or third party companies for chip smuggling - The Hill
-- [Résultats d'entrepris
+- [Chine et Asie] Want to invest in US stocks thro

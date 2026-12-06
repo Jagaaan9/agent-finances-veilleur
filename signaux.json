@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T22:50:36.638981+00:00",
+ "mis_a_jour": "2026-12-06T23:00:35.857199+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3795.04,
+   "prix": 3793.49,
    "devise": "USD",
-   "jour_pct": 1.64,
-   "mois_pct": -3.43,
+   "jour_pct": -0.04,
+   "mois_pct": -7.21,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,12 +160,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08178,
+   "prix": 1.08204,
    "devise": "USD",
-   "jour_pct": -0.09,
-   "mois_pct": -3.57,
-   "volume": 702,
-   "volume_relatif": 0.0,
+   "jour_pct": -0.06,
+   "mois_pct": -3.55,
+   "volume": 1253,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42201.06,
+   "prix": 42348.6,
    "devise": "EUR",
-   "jour_pct": 5.76,
-   "mois_pct": -37.68,
-   "volume": 594.34910413,
-   "volume_relatif": 1.05,
+   "jour_pct": 6.13,
+   "mois_pct": -37.46,
+   "volume": 598.43082756,
+   "volume_relatif": 1.06,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,48 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Contemporary Amperex Technology Co., Limited (3750.HK) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NWVkyN2dCcU4wWVdDbUdnQ0NGSWxXbERGVnpNa0JBSlY2SGVpQlp2bS1oRjJWY25zNUZSbzJINFFyby1rZG1iaWxXcWxZM2tERm55U3pB?oc=5",
+   "date": "Sun, 06 Dec 2026 09:39:56 GMT",
+   "vu_le": "2026-12-06T23:00:35.857199+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin Stock And 2 Defense Contractors Backed By Navy Spending - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYzFaTkdFQWRPV2lIdUVvVWYxN09CeDF3QUEwejFWb05Ga3o5NE9NUUpXZzVKM2dIbFJTQm9SSTBJUWFhcVVNR01xNUc2bmgyY1RvUHFLcEZsWFZ0aEJCOE54WVFQRXpxRW5zdmVuT3U0MFk4VEtJclU2QjVlXzVrWVVaUFZGN011RnIxbUtmb2lGLWNEcDRzYldfU0IzQjgxbHBQNkN0eUtoMGVBRW92dDRBUTdHSzJ5UElwRWNCU195czVTaXR6V0hkTlBwOW5zLXp0aXhOd9IB1wFBVV95cUxQYzFaTkdFQWRPV2lIdUVvVWYxN09CeDF3QUEwejFWb05Ga3o5NE9NUUpXZzVKM2dIbFJTQm9SSTBJUWFhcVVNR01xNUc2bmgyY1RvUHFLcEZsWFZ0aEJCOE54WVFQRXpxRW5zdmVuT3U0MFk4VEtJclU2QjVlXzVrWVVaUFZGN011RnIxbUtmb2lGLWNEcDRzYldfU0IzQjgxbHBQNkN0eUtoMGVBRW92dDRBUTdHSzJ5UElwRWNCU195czVTaXR6V0hkTlBwOW5zLXp0aXhOdw?oc=5",
+   "date": "Sun, 06 Dec 2026 19:09:29 GMT",
+   "vu_le": "2026-12-06T23:00:35.857199+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Planet Labs Stock Gains Focus After Launch Deal And European Defense Contract - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQkx5TDQyN0J2bENOdzZkV0ZyTFN0cUVnTjBRYlNJekthaUtqWnRHalhZLUd2WjJiQ2xZTF95c1VKUmU5VTZfS29TMnFraXpVNzZITGNHeXhldHVHLXo3SFFQMUoyZkhCWjhvcnNBYXdmSE0xWHZPdVIzRmVRbHdlZTZTUmVxY3dpZXVLZEhQR1NVUlFkUlJhbURqQUJEajhDMGFydjRzSTVFZHFhYzg2dnZXTnlIeW84SVFSSGg5Sm5sV0trYTNmLVNmdnlIczZZVWFwLUJWX3lOTjBBQ3fSAd4BQVVfeXFMT0JMeUw0MjdCdmxDTnc2ZFdGckxTdHFFZ04wUWJTSXpLYWlLalp0R2pYWS1HdloyYkNsWUxfeXNVSlJlOVU2X0tvUzJxa2l6VTc2SExjR3l4ZXR1Ry16N0hRUDFKMmZIQlo4b3JzQWF3ZkhNMVh2T3VSM0ZlUWx3ZWU2U1JlcWN3aWV1S2RIUEdTVVJRZFJSYW1EakFCRGo4QzBhcnY0c0k1RWRxYWM4NnZ2V055SHlvOElRUkhoOUpubFdLa2EzZi1TZnZ5SHM2WVVhcC1CVl95Tk4wQUN3?oc=5",
+   "date": "Sun, 06 Dec 2026 05:15:31 GMT",
+   "vu_le": "2026-12-06T23:00:35.857199+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Raymond vs Azad Engineering vs PTC Industries: Which is a better defence stock to buy? Experts' views, target, stoploss - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQeU85aTdiOGw4dFRTdmVSTFRWY1B6bmJwQ0pXcXFtQXlQcXFTdkRpSXBNYk1RQ1o0UVNSQXE3SVJ6UjE3U3g3VlZxNWQ5OWRXU0MweTZFZl9GeGhHOEhfdXpVd0NsZXN3X2dlc2Z0bVQ4UTBZMFpvYmk3bC12cEtvc2I1SjNIY0ljRVBUMnhXeHprRGtvazhCWFdLdG1WTjZuQzJia082Znl0WWU0ZXQwWUt3aEVSTEF3NHRYT1c0MGRzMEtjR2ZYUGVoNXNsZ0JxU3EyZkhBb0J0TXVYOEx6NFZXQm9RdzRka2hxNzNibjdjTzZLT2xsTE5qOE5fenhveWE0ZnBQb1gtbDhnRTBMWWlR0gGXAkFVX3lxTE1Wb1hnc18wVkZWUk56YUNzSkUtcVFEN1VXSnFhXzRxemFjeUxucTgtdEdzMnQ3TTczM2NRQlprLW52VTdNODBRSzJ3UkNTamF1YWt2S0FCVVRUNUxseENCSDZrVnlNbTUxMjFOb2dDekp2aXhyWGprR2Z5NThuRGU1Q242NFdfT0NGWFI3TVVzbHBzVTh1SGQyUVFYYjFHUzZhTUtQODR0MDNSY0VmX1ZjZmJxNHVPbTdGa0hlNHVha1hVSnVyaU9TYVRTUVNHX1ZQQ01zN3lTUDZ3SXF2STF0LTliLURjcTByY3diM1RfM2h3OXphd2c5YnJobXdrYmhsSzc1aUFqZVJ4VDJ3T1BmX2NieHFuUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 08:28:36 GMT",
+   "vu_le": "2026-12-06T23:00:35.857199+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORTZ6bC1ERnhUd2FYVTBIbGhlUXFHczZxblRtaUdQUEJZRGpqZjd1RlAwUUhRMDFvdW9HS29fWVQ4cXRXYURFNUppbDR0Yy03ZjhRcVpxQVJDemlDS0lkLUMxZElqbHRFUEdtTHJIbjVjbUNMazNIVVRKRWtyajVrdVdKbXhXZW5wNUQ1QThQM2FzZmp6VERhcURhOHFIc216LWZBTkg2RUc2bld1?oc=5",
+   "date": "Sun, 06 Dec 2026 22:03:49 GMT",
+   "vu_le": "2026-12-06T23:00:35.857199+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DMi1zLVVBTFhKcDY2ZW1ONUdnSnFRNXdkOXozSmFNOHpsMWJKclpDdWEwNU1FbUdRcFZLSTcwSFB1b1Bva1gyME1kRjlGN1B2aE1PUkRBV2RhR0o1TkMxUW82NFc5Q2YzYUtKejlzMTJUMHdLWVZHSWx0ek1WMEU?oc=5",
+   "date": "Sun, 06 Dec 2026 20:06:00 GMT",
+   "vu_le": "2026-12-06T23:00:35.857199+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpWSnpKYmg3SlpKbzE5S0I5V2o0dlk0NVBaUHVFMFZNd2lSeG0zbkpKWXhnaUpiM0FKQTFJY3JjTHVQNmFBX3FTYWtwOF9fbmRBbzFWeEZFYzhNdVhDWWxRaXY4YXhIVHRibnBISFJEQUI3Q2Rvcl8tbXBDeTNDbTBXSVIxN1lhNmtuMDJqX0FzNjdjQTg0?oc=5",
@@ -6426,48 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRmJsWHFGWW05NlctMWNsR2M4TzByNVo5SUNGTU1UdlZSM01fZjQ4UGdiMFhKem04djVGcUtrdXo5NnZWejFTNzBwa2dBY01SdnFOQmhma0NDNnpwRXhQMGY1Zm01a2o2djhIYlZaUUotRnd4cUFUbmpFSGVackxwdEgyV3U2a2xnalpkajNSTXBhaXFjcDhtV1FOUzZBbzdtd2FRZDk5cUh3d0ZWTjVFZWYzdEVqdUcyOWo3UkNXNEJxT0J0SG5mUWZYanIteTlr?oc=5",
    "date": "Sat, 05 Dec 2026 20:57:50 GMT",
    "vu_le": "2026-12-06T09:20:34.627103+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 6, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkFOUEZXWkJfbjVyWGY2bFJrTlczaF91cWxtMW50S3VxVDdENU9HZXVaRkhtUzlFVko3SmZBa2lWcGpEY3poVVZBZUFzWnBnYUpJSnRfUUk4cWYzM1NWR0xreGZUMjN4eElUbkNCSzVTNGVsOXRxd0x4R0M2QTRyRDhqT3N6ZkstaXVjalB3VFZPUXZrZWl1dk5zbkZvUDl4UWtpRjNZVEZVek5n?oc=5",
-   "date": "Sun, 06 Dec 2026 09:04:13 GMT",
-   "vu_le": "2026-12-06T09:20:34.627103+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin holders lock in a record $4 billion in single-day losses - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVFU1YUxZQUdMNVZ1ME8zNGVTLUd4cXlCLVVrXzJNUEt0YXZOUTI5b1JkVlB2c2JJbjF2MzFFSzhObHNxZW9QbjJ5aC1JNFBtWkc1WjVfb3MtYWdEbmFmZ0JnRlRMbFhnZm5QT3ExRzZhWDVLZExrRXlnYlBsSi1PZ2lIblM0MlJzeGFkczFMT2JxSEtVQk1Ha0Fn?oc=5",
-   "date": "Sun, 06 Dec 2026 08:14:21 GMT",
-   "vu_le": "2026-12-06T09:20:34.627103+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Wrap: Goldman, Scotiabank See Bargains In MU And META Stocks While TMUS Faces A Starlink Reckoning - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPa2Y3UXY0aDNBa1dMclZqSTNsaGJjQlBwZFFLa29LejY2RXFSdjJfdkNXVnc5U2ZIWVU1c3l4YV83Ti1HSHBSNUgxMGRZWDFPS3U5bWlEQmxoZkFzZ3ZHMWxtRXpQYWNOVWhsU0xRQnphakJwdUFBemlaZGZNeE5ZT0ZKZDZVZHRFXzFQcllhOW4tc0l0TFZTaWhhV1VhZWVDY29rdWJVNVFoOElobXZEMmhwWWxhRWlmQjZELW5TcHNBUGthWm9KZExuNjBkM1FXU05YMUY3ZjhEdnZ6VUEzWnhYQXJzY01DVGtuTHJWSWdLdW1rdUZ1Nkl4ZnJnNkpwRmc?oc=5",
-   "date": "Sat, 05 Dec 2026 15:31:28 GMT",
-   "vu_le": "2026-12-06T09:10:34.941422+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "ASX Week Ahead: RBA Decision and Wall Street Set the Stage - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcWxwaV83STdxYzJtWkJXNWlIazRPSktQMEVoMTN4bGc3Z0k1RDdKRFZoWElXZXllTTRoVnlqSHhpbnVrSDcxWWtRS3FOLXZ3c2ZvbEtEMmx2bExESm9kbkIta2ljb0FQeWdHSmFFSzNKeWhVTTUzaWxaSDBxR1JZOFFybDFKM0lQLVo5NWtKTGJwd3RvTkxTRVdsdU8?oc=5",
-   "date": "Sun, 06 Dec 2026 09:02:27 GMT",
-   "vu_le": "2026-12-06T09:10:34.941422+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "TP ICAP Midcap à l'achat sur Stef malgré une consommation en berne - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOSml2VWhmVzFCX0ttT3EtbW5fQWdEY29CUWtDV2JkaU5GSVFlWG1SNG12YlFibTk3cVR3U2Q0VnhWWVJlczFZNHp2QmlaWkpDUDlyT1VxUTRScmZSUzdwemMzOEFTN2pNc1d1ZzBWNnN6U0Z0UXBKVE9qSWN2aHJveXNhVkRVNWpiOFowRG5OMlZzVFF6RlRQMWJESy0xNUlDZGlGa2ZHWXBmaFJGT0twQ0pvS1pKWG1XWlZOUWpZemxONlRlZHdpdW56RUtSbjdBdzNMelhHcUo3b2hUYUplYmtqdG9LVnQ1aTNERFpDbGNVVEZidHBKM2lOZEdWOEEzVkszbk1sc3hHeHN5VldGNGdfQnlTeXhUY3lSdzB3RDhITjBjN05LM25HSHBGN2NaQmhNcW5GLV9sS1B3RXNIaDBQdFp4Ukk?oc=5",
-   "date": "Sat, 05 Dec 2026 22:43:00 GMT",
-   "vu_le": "2026-12-06T09:10:34.941422+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or clôture la semaine avec une forte inversion à la hausse, les experts prévoient de nouvelles tendances - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUzJldDhISElxOG1jUHQxQ2pCZXFjb18wczhOVW9td1hSQmlDd1V6ZnBIV1hiTXNGTHJ2QU1GZzN2aHJfSnRqTWFIUkl4TVJUeEpzUUdMdTdoam5xN0FOeHZGSVprRWtCS0FyMTZzLVlFVDJHZXltdGFSVnZJTWpaa1MtdnU0OE9LZjJkV0xqZDhzY0ZNLVlpTm1VWUdGZjJDaTc4MGo5dE1MZnJRX3lid2xTbmItUFNpQ1E?oc=5",
-   "date": "Sun, 06 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-06T09:10:34.941422+00:00"
   }
  ],
  "erreurs": []
