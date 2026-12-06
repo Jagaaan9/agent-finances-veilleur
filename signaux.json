@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T08:30:40.168121+00:00",
+ "mis_a_jour": "2026-12-06T08:40:35.939031+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40685.62,
+   "prix": 40719.2,
    "devise": "EUR",
-   "jour_pct": 1.97,
-   "mois_pct": -39.92,
-   "volume": 69.1702001,
-   "volume_relatif": 0.12,
+   "jour_pct": 2.05,
+   "mois_pct": -39.87,
+   "volume": 72.80460873,
+   "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -449,7 +449,7 @@
     "devise": "USD",
     "jour_pct": -16.4,
     "mois_pct": 62.05,
-    "volume": 4312023,
+    "volume": 4313023,
     "volume_relatif": 1.84,
     "capitalisation": 364005013.7410714,
     "per": null,
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQT2VoZTNJdjZiaVFwcms0b2pxOV9UY1piODRLUzdReUtVUGZRUXlibWpuRGNWRVY4eE5DaXIxS2VFZ2hOU0YyLXlFWC1yMjlQZ1RNTXVqb3ZIMkRBQTF6TWJHbzVYdm9FcVQ2ZDlXN0hSdGc3RU0yUVdTeTdQVzdDUS00amYwZmNCaWpFU0Q4Z0FtN3hM?oc=5",
+   "date": "Sun, 06 Dec 2026 05:44:00 GMT",
+   "vu_le": "2026-12-06T08:40:35.939031+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Japan, South Korea Stocks Gain on Friday; Kospi Rises over 2%, Snapping Losing Streak with 11.5% Weekly Gain; SK Hynix, Samsung, Kioxia Rally - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMGVTd0V6NWloZjFkUmVCdXFNZWMxLWhjV3g5Q09MVG9pQllWaWlxT1RBM040NlhHeGs2eHp2VGtvYlhHXzBhbUNuNWRRcjN6dGxIM0xTeEUxRjZ0WjhWU29Vc1BiSFJZb25hYUNoLVlLcWczcy1NeHpoYnNKZmtJZU5Nb012aTJFaWdwcGdLN3JCQ2VaTlViNFFpb2l1N2JVZlBOU3h5NEhSOFRUamRDcXRSSmhMNW92STZmSnR6NHJPelFBMGU0MmxiSURTWWFwTE5Pd2Nn?oc=5",
+   "date": "Sat, 05 Dec 2026 13:43:34 GMT",
+   "vu_le": "2026-12-06T08:40:35.939031+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUhBVy0xVW9JTl84d3NKZGZNeFdseUQwcThaR0JOOVdzd3VleGs4eWNlYXk0aWxpTktCMk1OUzI2WTVIODQ0R1NqR1g3UU5hM3k0NjQ0ODdHaGFpWmt2WkxyenhMYWZ5eUxCWkZ4S0RSakhPUTRoVDlkSnloRzhDSkVmbWgzUTFIOXhnNlJrWVA5N2FvRDRNbWR5RWkxZjZuT0txYmxLb0JlWFBQRTYyZ0d5TnlVT2VUMC1v?oc=5",
+   "date": "Sun, 06 Dec 2026 08:30:02 GMT",
+   "vu_le": "2026-12-06T08:40:35.939031+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India's SpiceJet auditors flag 'significant doubt' over airline's survival | Reuters - Howl.Link",
+   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qQmdCR3prbUtPTm5WeWI1Rnh5eUFHcWpCeGNuYzBsMXNLQ055YzA0d0ZreXQ2ZDBJakNz?oc=5",
+   "date": "Sun, 06 Dec 2026 08:29:16 GMT",
+   "vu_le": "2026-12-06T08:40:35.939031+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Why Is Bitcoin Dropping? Encryption Fears Fuel 12% Loss - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaHdLNnpidkxOWUp2UnpEamc2LWRaMnVOVGNiNllNZkhQS0NYbExVYmI1cGU2WE5EY3c4dnlXOENwRzFrUklBVlczSzJjZmhDTG9OdTl2MnNEb1RQNFpKZkd6X2VuR25OblZsVnNGX0dwaXZxRGdadzVnWFF2TlNDOHRDSnhQUTBxQXNEajk1Q203T0YtYkNSY29GcnUtMjVOSUMxNXJjY3JRR3FOalE?oc=5",
+   "date": "Sun, 06 Dec 2026 08:30:15 GMT",
+   "vu_le": "2026-12-06T08:40:35.939031+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Pourquoi l’Europe est bien plus puissante dans la tech qu’on ne le pense - Forbes Belgique",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYUhLVGt3QldCODJMZjRNQXFISjFaVGkzX2Rsb2dlQ1VpOXdsNVRNSy03Y2lJcllwUGg1NmdXNkZtd1A1bEI2XzF5eFVYRHNjZWtxdl9OYzk4dTBCU1k4U2RaRVBDb0gxMW1BTlJSbFliR3U1ek9LU2FjR0xVaXUzMmpSUkhFV2FDVU44OXBPMHpDRkhsZC13bVdjYTc?oc=5",
@@ -6432,41 +6467,6 @@
    "titre": "Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLVI3dWVZZTJIWUd1T25va3lpNloxcWNxVnM3RnBicXpERURGbGZLSHhOSlZ2RUxMbklDYTVKUEEyODN6QWthb3pFQUZHR1VKbGhkeUFvNUlubUhCQlBWZmRTLVFBQUs3YkZSdkRIQ0FtUlIzSG9FNFVlbWtqRW1qMDFQY2xraVBkRVBjQXRSZno4MlprdUxhVU91Zw?oc=5",
    "date": "Fri, 04 Dec 2026 23:17:02 GMT",
-   "vu_le": "2026-12-05T19:20:34.895814+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Investor Warns: AI Extinction Risk Within Years - The Tech Buzz",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGI2NVJwRnBSQjMxTTlWSFhYSUZIQzZkZFpjNm9wRVlYdmpzelFtUXB4UEtHV0JhVGhHak9kVlNNQWFLejlGcjRiYjMwQUxLMXJoZGN6Z2E3SXZiaUxCQXRzTE1jMkRFZVZRYng0NW5iT0lfNS1IMzBzREVoOFByajZfZFdqQ0liLVkzV20xU2hIb2M?oc=5",
-   "date": "Sat, 05 Dec 2026 07:30:51 GMT",
-   "vu_le": "2026-12-05T19:20:34.895814+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China warns of tech ‘iron curtain’ export curbs - CASRAI",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUDBQV203Nk5jM0c2bzliNTAzal9XYm52dDJVU3g0VGJiMDNmazl2XzMzYzVfNXY4eTJiMTZHd1ZIWnZEWFJXMVhzejJYa0J3TXA4dWlVbmFzYVpiTVpTS1h6QzRvcTRVTFRhbVZ2aUM3VmRLTk9GOXFzd1RHbVU0bzdMQ3BqWWxIOHc0MXJB?oc=5",
-   "date": "Sat, 05 Dec 2026 10:17:16 GMT",
-   "vu_le": "2026-12-05T19:20:34.895814+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "CrowdStrike's USD 43.9 Billion Zscaler Deal: Terms, Timeline and Strategic Logic - kalkine.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZnNxVHZXMFQyUjRsaFRVTktPbTZVdTJod3hobGpwc3Bxdm0xLU11MUNwbjVGWjFHNm9zY19ja3Z1Q09VM21hYjl4QlF3akF6NlNnRXBtQ1FpcFFOejB2NFJRX1djdG5oamJJd0oyZnVWRjU5ZzZ0MHBNLTNCakhVTkZpeHlWWWc3SmpZc1plcktYcEdOWk9TczZBdC1HVUE2U3FFLWgtZjZNZTJzN0Z4LTBCZHY?oc=5",
-   "date": "Sat, 05 Dec 2026 16:00:00 GMT",
-   "vu_le": "2026-12-05T19:20:34.895814+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Alalshikh Revives Interest in Derby County Takeover - Demokratis.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpS25QaXRlS0JZdXFuSTdiNUVhdnN0OC1WZlVJRmlReE16d0JKT19WODYwOFgzLWxMMVpDbnV1OEpCb2pOREJOTXVVUmNJTG95LXhWTU9vSU00a2FmLVFWeHJES1E4bDFPakRwSzZR?oc=5",
-   "date": "Fri, 04 Dec 2026 23:12:00 GMT",
-   "vu_le": "2026-12-05T19:20:34.895814+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Real estate stocks gain in November despite sharp selloff in broader markets - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWm94RXNtdzFaek15QXhxNDF5bnYxd3BKazlaeWJhOXpZOEhoWlNwaXRrdU5tRXNWNW5tX0RCajBRRUxqQXRFcWtTQlczallLU2ZQaFZwUlBoVkE2Z3dmMmFQUmhZZVAtc2xSWmF4WUwtTF8teGdBTEVzcVYwTjFqLVZuaUVzdXNmVVpzT2JNWTA0ZjUwTlNQa1V5WnVNMXBrZUtqc2FVekhqSlE0MG9MVlF0RkZSN2huU3NsRTdtYXpTNzQzS2tCU1U4M2Z4SGNtWmVxMWVB?oc=5",
-   "date": "Sat, 05 Dec 2026 17:00:08 GMT",
    "vu_le": "2026-12-05T19:20:34.895814+00:00"
   }
  ],

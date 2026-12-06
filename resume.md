@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40685.62 EUR, jour 1.97 %, mois -39.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40719.2 EUR, jour 2.05 %, mois -39.87 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - Nasdaq
+- [Marchés mondiaux] Japan, South Korea Stocks Gain on Friday; Kospi Rises over 2%, Snapping Losing Streak with 11.5% Weekly Gain; SK Hynix, Samsung, Kioxia Rally - TradingKey
+- [Intelligence artificielle] 2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - The Motley Fool
+- [Pays émergents] India's SpiceJet auditors flag 'significant doubt' over airline's survival | Reuters - Howl.Link
+- [Crypto] Why Is Bitcoin Dropping? Encryption Fears Fuel 12% Loss - Bitcoin Foundation
 - [Anthropic (FR)] Pourquoi l’Europe est bien plus puissante dans la tech qu’on ne le pense - Forbes Belgique
 - [Chine et Asie] A-shares end the week higher then retreat; Fed meeting, Zhuhai Airshow and other events crowd next week's calendar - BigGo Finance
 - [Petites valeurs en croissance] Semtech (SMTC) Could Be 45% Undervalued As Fresh Guidance Refocuses Valuation - Simply Wall St
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Yearender 2026: How Paramount’s $110.9 billion Warner Bros takeover changed Hollywood - WION
 - [Crypto] Bitcoin trades below $41,000, cut in half in one month from AI encryption fears - CNBC
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Oskaloosa Herald
-- [Marchés mondiaux] US stock trading widens, raising KOSPI outflow fears - Aju Press
-- [Rachats et fusions] SpaceX and Tesla Merger Talks Heat Up: Which 4 Questions Do Investors Need to Watch? - TradingKey
-- [Petites valeurs en croissance] Our Pick Of The Best Growth Stocks In December 2026 - Yahoo Finance
-- [Crypto] This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - The Motley Fool
-- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Corsicana Daily Sun
