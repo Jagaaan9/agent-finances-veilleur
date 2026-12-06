@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40267.18 EUR, jour 0.92 %, mois -40.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40468.48 EUR, jour 1.42 %, mois -40.24 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] L’investisseur futé: n’essayez pas trop d’imiter Warren Buffett - Journal de Québec
+- [Banques centrales et taux] Cours du bitcoin : pire semaine depuis mars 2020 - CryptoTicker.io
+- [Petites valeurs en croissance] 11% Below Fair Value Following Board Changes And Debt Tender At London Stock Exchange Group (LSE:LSEG) - Simply Wall St
+- [Pays émergents] Why stock selection and diversification matter more for South African investors - thenational.co.za
+- [Défense, énergie, matières premières] TTM Technologies Stock In Focus After RF Component Launch - Simply Wall St
 - [Anthropic (FR)] Les prix de l’or et de l’argent baissent, mais les bijoux ne seront pas beaucoup moins chers avant les fêtes - Forbes Belgique
 - [Pays émergents] Team Falcons vs. Aurora Gaming - Coinbase
 - [Crypto] XRP price at Dec 6, 2026 at 3am EST Crypto Prediction Market - Robinhood
@@ -456,8 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Invesco Aerospace & Defense ETF (PPA) stock price, news, quote and history - Yahoo Finance Singapore
 - [Crypto] Bitcoin Hits $42,715 as Quantum Fears Hit Dev Roadmaps - shattered.io
 - [Anthropic] Who Owns Anthropic? Shareholders & Amodei's Net Worth - www.equiti.com
-- [Marchés mondiaux] SpaceX Stock Price Forecast: Shares Slump Over 50% After Listing; Will They Hit New Lows This Year? - TradingKey
-- [Rachats et fusions] Barclays Sees Musk at 56% of Votes in Tesla-SpaceX Deal - shattered.io
-- [Défense, énergie, matières premières] How AI Drone Defense Deal Will Impact Deutsche Telekom Stock Investors - Simply Wall St
-- [Crypto] Bitcoin plunges 66% from record high as quantum computing fears shake crypto market - Ynetnews
-- [Crypto] HYPE price on Dec 5, 2026 at 10pm EST Crypto Prediction Market - Robinhood

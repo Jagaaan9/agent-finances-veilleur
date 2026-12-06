@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T07:10:34.993481+00:00",
+ "mis_a_jour": "2026-12-06T07:20:35.096056+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40267.18,
+   "prix": 40468.48,
    "devise": "EUR",
-   "jour_pct": 0.92,
-   "mois_pct": -40.54,
-   "volume": 48.32043273,
+   "jour_pct": 1.42,
+   "mois_pct": -40.24,
+   "volume": 50.69508056,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -3671,6 +3671,41 @@
  "actualites": [
   {
    "sujet": "Anthropic (FR)",
+   "titre": "L’investisseur futé: n’essayez pas trop d’imiter Warren Buffett - Journal de Québec",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVVlpZXpmREtrVnc5NE9JYVVxQWxYajhmMHI3TXVTVDk1MDBrR0hHQk1SRmo3bVhZc2RFTkdiMFV5Z3BvNHBlLUlEVmFRci1QOXgtc3R2TWlKSkQ4d0dKcUVRNEZrMkJZdkU5YVd6cUtPNi05XzdWR183Q1RfOTE5SUZoOTFOME4ybE1YNTI0b2hrZVlTcWExOHlKQzI1VHQyN3RB?oc=5",
+   "date": "Sun, 06 Dec 2026 05:00:00 GMT",
+   "vu_le": "2026-12-06T07:20:35.096056+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours du bitcoin : pire semaine depuis mars 2020 - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSnlveUpLSGt3VGhSeXJ6N3c2ZmdjNzZ0ZEtaZjJLZkZEeXVjS3VVMDN0b29Md3VPREViSTRLT2N5QWZ5UlI4WmlyZzM3bk5pNXZYdFZmSkxmQUFHMEVhd0c0UTFNRVVIMEZramtFN2czTDh4c3o3VHY4WjAwcGFpQjZnaS1Vdw?oc=5",
+   "date": "Sun, 06 Dec 2026 07:17:18 GMT",
+   "vu_le": "2026-12-06T07:20:35.096056+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "11% Below Fair Value Following Board Changes And Debt Tender At London Stock Exchange Group (LSE:LSEG) - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOS0NWTmNMd24xQVZHOXhZLTJkbTB3WGJXWVFoTHFoV1ZVbHJNOGY0NFUteTJHZUFfblF0S19FSFVOeFNoS3VTM2I4NHpXeDZHTmJodFJJbnJoSkdBLXFObUVqQjF6N1dGT0lmM2c4MVN2RldXWGkxMzh4Ti00UUNnQ0VKRFVRTDN4RFN1ZWhNdG9oM1pJTHIxOW1ZNDlaaUlLZGRkRGpQNmVFZGpDb054NW5TSUVWMnU4WEVsblotdkFsSXc3d0gtekE5T0NSV0t0Tl9QWW03OVpXcWl6QXkwLW81U1VZLWNFdmp3bGpUZEhsRG9jbVE?oc=5",
+   "date": "Sun, 06 Dec 2026 07:10:45 GMT",
+   "vu_le": "2026-12-06T07:20:35.096056+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Why stock selection and diversification matter more for South African investors - thenational.co.za",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSWNRRnRabEw3bk5jVEw0dU8wRDRkRXhZTDdNSmlSM3Z3eWlwS0syZHRIRmFsT2hzMjVxQ1lSOUM5WDFTN0RBa3F0R2gxeFItZmdDWkxNMzhObUh5WHpEdUxkNFlNdXdVQjVxNVVXcldPTlhlbEFMaTFFWjZWQVh4VDVpRHJEb0Q4R3I2cE5Waks1bmhrb21ITUVZYmY1Nk95SlJqbEtUX2ZjX2oyRFdkYkMyRXFyNFJ1YmgwYUlHUzBzc1E?oc=5",
+   "date": "Sun, 06 Dec 2026 07:00:00 GMT",
+   "vu_le": "2026-12-06T07:20:35.096056+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "TTM Technologies Stock In Focus After RF Component Launch - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZnJ2MkVCWjJmV2VnTFlnRnIyMU9GYkpKX0dhZjdTYzRVSDJOZzdXR054dEgxSV90U1REWWM2elplbFRhc3RQWXR4dE5KcGF3MFpZWDduYWU0enozSFVEamk2Z1NGd0V5bm5TdjNVdWlpbnBITVhNcnNuOHBOUF9SajJxR3pmLUhvc1BnazFuU0ZZVXd5UXNPQlVRaU1jSGNWaDhYNGVPR1I5aGNWZGNiUDZJcG90WF9NV0ozU1Y3X1hMcnJGR3MxcDAwOWPSAcwBQVVfeXFMTWZydjJFQloyZldlZ0xZZ0ZyMjFPRmJKSl9HYWY3U2M0VUgyTmc3V0dOeHRIMUlfdFNURFljNnpaZWxUYXN0UFl0eHROSnBhdzBaWVg3bmFlNHp6M0hVRGppNmdTRndFeW5uU3YzVXVpaW5wSE1YTXJzbjhwTlBfUmoycUd6Zi1Ib3NQZ2sxblNGWVV3eVFzT0JVUWlNY0hjVmg4WDRlT0dSOWhjVmRjYlA2SXBvdFhfTVdKM1NWN19YTHJyRkdzMXAwMDlj?oc=5",
+   "date": "Sat, 05 Dec 2026 12:10:13 GMT",
+   "vu_le": "2026-12-06T07:20:35.096056+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
    "titre": "Les prix de l’or et de l’argent baissent, mais les bijoux ne seront pas beaucoup moins chers avant les fêtes - Forbes Belgique",
    "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uekpJNFJiZDhRVXVQV25ONlFvQTFMd3pQN1E3cEF5OGdTZ1VUeFBVYmtLX3dNLThUb0w0d1R3eHZ4cXdnVHROakt5elRVRkVlbWtESEp0SU9NVWdocC1uUWlaenRMUThjTlQxag?oc=5",
    "date": "Sun, 06 Dec 2026 07:03:59 GMT",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWE1WLUNkcTRxSE5fWVI3YldwdlgtWmtaMUoydGdGM0F1RTJiT3VPYzNBaDFEWFhlZXRJLU9yNVhURk5TeEdFSmI2cDloVk56SC10bUlSYXFTVVZQNVgtT0ZIdDVEVGp2UWVKeGUwanhEc2N3VHRLMncta0Z2Q0RKU21tU2JidGc3RC1OTVR4MVJvWDRXTW1NWVF1bU1GOWs4RkdMVmZIQnRSTTAtLVp1LTFxLUxwWVFRaFczWVpOcjNWRkdQd2dsQndfUkllUDRtT0NpaW5zc1BwTDYxeFhOVXJadzZtTXpyMnZj0gHrAUFVX3lxTE5YTVYtQ2RxNHFITl9ZUjdiV3B2WC1aa1oxSjJ0Z0YzQXVFMmJPdU9jM0FoMURYWGVldEktT3I1WFRGTlN4R0VKYjZwOWhWTnpILXRtSVJhcVNVVlA1WC1PRkh0NURUanZRZUp4ZTBqeERzY3dUdEsydy1rRnZDREpTbW1TYmJ0ZzdELU5NVHgxUm9YNFdNbU1ZUXVtTUY5azhGR0xWZkhCdFJNMC0tWnUtMXEtTHBZUVFoVzNZWk5yM1ZGR1B3Z2xCd19SSWVQNG1PQ2lpbnNzUHBMNjF4WE5Vclp3Nm1NenIydmM?oc=5",
    "date": "Fri, 04 Dec 2026 19:50:08 GMT",
    "vu_le": "2026-12-05T18:30:35.213982+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "PagerDuty (PD) Shares Jumped, What Is Driving Attention Today? - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQTNjMmd3MkRpRTZqamdySHZrMEZyUklfU0FGSVVfc3dWYXBlR0xUaThDQjRORHRiQ29wb212YVMtTnVVVGFLNUxYVjdEMFROZEp1WDNQbEMydGp6Sy04Vjg0U2tVdG95NlYtcXNwSUNIOXNYM0Y4SF8wOWxSR0NhMEZNNE1aWmx0OXhN?oc=5",
-   "date": "Sat, 05 Dec 2026 18:09:06 GMT",
-   "vu_le": "2026-12-05T18:30:35.213982+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Plunges Below $42,000: How Far Below Its Realized Price Has Bitcoin Fallen in Past Crashes? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQekMtOU1iNFV2bk5nTlBLa0hLLXAzRExwa1BxV0ktbXdvZ05mNDlqa0RrR3laR19MeEFNcUZyNzJGOGk4Zzl3T1A5cWF4aXc5aW5tcWc2cUtjN09qallpUXFBbFVmVXF6WU82OVFjZG1iZEtqaEtwN2FaWXNKcUtTbUhDLUZza0RSN0hnMHY5VFoxQnRpX2d6aXdKTThMTWY4QnhycXdDVmdtTjlyQWhlQkNKXzQ5OWhnQ0c4cEhBS1BGal8zcGlTY1QyMF85LTRGMWd6SHJHclNlcGJzS3p1d0h6Wk4xOEZ5M0E?oc=5",
-   "date": "Sat, 05 Dec 2026 17:57:00 GMT",
-   "vu_le": "2026-12-05T18:30:35.213982+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "North Carolina pension investment in Anthropic gains $700 mn after IPO - Beinsure",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFlkd0lQUXFEVU1kSGpXYmItWVN3VnF2SVNsTi1CV0gwNHMwdDZreUgzR1cteUloNDVRbWw4eDVjQnptRHhKZUNaTEw5ZEpwRlR0MWp3TXhnX2dpRlNOM3EzX1hpS1Zwdll1YzF2Q09BWXpCZHJvZlpEc3B0Z2dkS3R4VU4xdkgtUkNlSVJn?oc=5",
-   "date": "Sat, 05 Dec 2026 15:16:07 GMT",
-   "vu_le": "2026-12-05T18:20:36.271713+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI va brûler 45 milliards de dollars de trésorerie en 2026: dépassé par Anthropic, le créateur de ChatGPT presse ses salariés de faire grossir les revenus - BFM",
-   "lien": "https://news.google.com/rss/articles/CBMixAJBVV95cUxORW5YWHJPRDlRbXltQVRGT2Q3eFJpNGtCLUZ2bHMzNFhoZ2xQWFFkT2Rib0VPV2lFNkFicVNqRW5NMlJjMGRzVjk0LV9uTWxhbXNqN0dxWlJOTkhtVXUtTUpITWpYdzhINW41Q3ZoV1NKTE95NE5EaERSWThZdzFuX2RncUF3c295c0xTVjJrMTR6NHJ5aUQ5d1VmY2dQRGg1RHh0cUh3SjVHeWdvaUZvUXk1YWRRcmdUcGRCUDRPN0hwZkhqWTVFU0pVS2N2QTU0bEZfN003X1NsbjNEVW5CMVBqand2MkJsallyU19FRzluT3lweTVBR3RycUtYdi1PbEF4S21kU3ZybXRxYmxRcjhmMTVtWGI0OFpvamRiZEhNNEVWTG42VTc2dDhuWkJFQUVuclF1X1l6WW1yRGVlcXpQbEU?oc=5",
-   "date": "Sat, 05 Dec 2026 10:05:06 GMT",
-   "vu_le": "2026-12-05T18:20:36.271713+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street : OpenAI et Nvidia font dérailler le rebond... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcFV4MkctLTZVOTh1RWUyVEU1RDlGVzBoSnFMbl9lVnh4eTlTN0xaQWxhbkp5NUc2TmVHLWZSTURMYWl3M2F3NXotSE55ci04S1lXM3ZTNnBzUEtQX3lTZmtRdjZJcjF6emtkcTRfUVFJQk1LY1BhV2F5b0ZIS1kzamdwX3NlRUY0bVpEeXhQcko2ZkVuVE1jdzJxcFFBemQ5ZG16SWlB0gGmAUFVX3lxTFBwVXgyRy0tNlU5OHVFZTJURTVEOUZXMGhKcUxuX2VWeHh5OVM3TFpBbGFuSnk1RzZOZUctZlJNRExhaXczYXc1ei1ITnlyLThLWVczdlM2cHNQS1BfeVNma1F2NklyMXp6a2RxNF9RUUlCTUtjUGFXYXlvRkhLWTNqZ3Bfc2VFRjRtWkR5eFBySjZmRW5UTWN3MnFwUUF6ZDlkbXpJaUE?oc=5",
-   "date": "Fri, 04 Dec 2026 21:05:00 GMT",
-   "vu_le": "2026-12-05T18:20:36.271713+00:00"
   }
  ],
  "erreurs": []
