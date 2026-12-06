@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40790.87 EUR, jour 2.23 %, mois -39.76 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40797.01 EUR, jour 2.24 %, mois -39.75 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -461,3 +461,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Les cours de l'or ont fortement rebondi, l'optimisme est revenu, mais les investisseurs étaient divisés avant la décision de la Fed concernant les taux d'intérêt. - Vietnam.vn
 - [Intelligence artificielle] Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview - PBS
 - [Pays émergents] LIST | The CEO of Emerging Markets Stablecoin Company Named to the 2027 Forbes 30 Under 30 Finance List - BitKE
+
+Sources indisponibles ce passage : 14 (exemple : actu Anthropic: HTTP Error 503: Service Unavailable)
