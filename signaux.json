@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T04:50:35.961775+00:00",
+ "mis_a_jour": "2026-12-06T05:00:34.387364+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41026,
+   "prix": 40783.04,
    "devise": "EUR",
-   "jour_pct": 2.82,
-   "mois_pct": -39.42,
-   "volume": 34.2378681,
+   "jour_pct": 2.21,
+   "mois_pct": -39.77,
+   "volume": 34.30256328,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,55 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QTTV1b2RQZVFaMVMxdW5rSnNuZm14Vm94TDJyRktmbm03SkFTZDRWbmM2MXBXV0loN19nUmdzaUFLc25FaE5nOWFlWHZNOUY3QlE?oc=5",
+   "date": "Sun, 06 Dec 2026 03:30:21 GMT",
+   "vu_le": "2026-12-06T05:00:34.387364+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia core partner VSTECS linked to Chinese military and blacklisted entities - TechGig",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY0x5VmtuemQ2MVdNNHBOVlotbUdDQ1pQTXNGQWZ4S2pJNlRCN0pmODZFaGFrX1hVNkg3Q0diX2JCNHZQYnFzdjVxSWhVWkllN0tMTHl0LWplbTgzV3JMQ2VraG52bkY2Y1AxbTg0WU1NamxZbzBWUXJMYUw5eWlId29LQ2RXUlVhQjdET1QtV2J1VXhVVkp6Mnc3aDNpdUFINFl4LTZwUHRKWUVMamZFc3lLcmdhYkd6M3Y1R3BxNNIBxAFBVV95cUxQQkxTbHRuS05tR0RJcWVraE8wbFh5UGdnWXRSeENrMTZNOEllWEhrdngyeTE2Qkp4TWpEbGQwWVY5ZGlleWFXT0ZpLWdVc2ZEcllJakJTdDBVbVZQLUphQndKT2VKZnZpWE12TFNLSWpOLXJyaHRNYzFUQXJLREVKMHdsVnMwZk5pam5FeDZpWEdzUTI1T0VCX214OTZuVUx5U0dab1VucFktdmFNeVRQTDFsSmdXRXJ6ZkFxaURyQTFhcHhE?oc=5",
+   "date": "Sun, 06 Dec 2026 03:09:15 GMT",
+   "vu_le": "2026-12-06T05:00:34.387364+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Foreign executives' concerns grow over China as US warns of risks - Manila Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaHpJM2V5UnJoTHNPb1BVWkhQczdCZWdqWmRXMEc2N0tYZ1FMQ2RINndPTTRfT1BHMUVLRm9BaHJyRjg5bFhka1VfMXpGcHI3TFQ1MHJrUHdLT3l5V2NaeWlMMGRxaDYxQnpzWVM2bzNIMG1TaktpZHh4Q3VVNTlfblhaVXRkcUZ6bW82UlBLbEZaakVCRkNyeA?oc=5",
+   "date": "Sat, 05 Dec 2026 05:36:14 GMT",
+   "vu_le": "2026-12-06T05:00:34.387364+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Malaysia seeks alternative investors as US weighs AI chip export curbs - Newswav",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa3VMZVA3VHFvTG1xMWYtWUxLY2k3RU5LMlZVTVJNNzI3MktKYVdETDR6T3Z5by1yemFUbGpVZFpDSGJ4SC1QSERjenFuNGRCTXdpbVQyZWN5TDRMNXNKY2I2YWtMM3ZOeERkWXZRakZ1T3V3SnBHbC0zTDI4TUQwTmZ2eU45dUUxTUdESzRtU0ZGeERWVDdfT2w1Zm85Znp0c3FaOGQta1pvNUFJYnVWdQ?oc=5",
+   "date": "Sun, 06 Dec 2026 04:27:00 GMT",
+   "vu_le": "2026-12-06T05:00:34.387364+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUm1Lc0VPNFI2NG15Y2JiUnZRTFBiR0JwYTlFVERqdFJoYmZjTlYxRG14eFNSN1NiZ3FjTk9EZ2wtWmh1a0tyZzNnRWQzVDhON05LYzJqQ3FYQS1OcDJRZ0k1aGlSeHBSOUJscG9ncUE2aDF4VDVscURkTVUtak5sSnhuMFRxMWtscjc3MmJTQ1piRWlLMzVzVk12eWxScGRodFFrNDFpNEhrbk1FY1hBcnQ4R2R0eUdS?oc=5",
+   "date": "Sun, 06 Dec 2026 04:53:00 GMT",
+   "vu_le": "2026-12-06T05:00:34.387364+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 5, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSTdvS1VEcTd0NzR2UHVEb1Q5T2FXRGZVYndhSUpycFkteTR0eHNDT2ZrNEdFOWxmWnJWTHJkbWlyb3JZeHVfX0ZfOWhKRUlKRllvQlJOVDBxUHFrRkU0c0c4S2VhMmIwOHByUWxJTVZyY1AtV0dYbzBCXzZNeFVVdDRJZVV5T1NTMGE1UEZNa1JKNVd5QmNZa0FWSTN3Yl9QakZPQXJzWkJFN2Q3MVE?oc=5",
+   "date": "Sun, 06 Dec 2026 03:07:56 GMT",
+   "vu_le": "2026-12-06T05:00:34.387364+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSFpacVhkUEFNazFneEZIOVREdmE2OXFpblJmNUJnMFh0dGhBQzNqcE1SVmg2SGtXRlR0cE1UamdSMVAwRm5XUkpZT3oyS0JNS1lmaGFMWW5GX1paNHdzRGJnb2pfMUYyVmpmc0F1QWZkWFJodFBFdE5uX1lSS2E1WU8zM29ZZk9oTEU3OHNwQmN6em4ybTgw?oc=5",
+   "date": "Sun, 06 Dec 2026 02:59:00 GMT",
+   "vu_le": "2026-12-06T05:00:34.387364+00:00"
+  },
+  {
    "sujet": "Défense, énergie, matières premières",
    "titre": "Hegseth urges Japan to boost defense spending ahead of security review - Investing.com",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZHVELTRERHZNZ29FSm5KTkhHVHNlUW8wV29ycGNBTU1XSjMybDNidDdTeWVURFY3VENFOGRCN1Q2N0xJbWtBdDJ1MW5uWmNET0QzUzB1RDI5V1R3cFpyc0NXQWFHUzY2enFfeHdOeUJsV0Iwajc5Qi1lTzl2di1TeVd2Q1Q1MEViQ09VRkd5R1pCSXhjYm41ZjhwRmJpQVk3Z0kyN3Q2bURjNWR1ck45c1I0bmk5TEdSN3oyRlgtQQ?oc=5",
@@ -6418,55 +6467,6 @@
    "titre": "L'emploi américain met un coup d'arrêt à la progression du dollar... - Fortuneo",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXFvSTFwdzlaM0VxZ0RCSElLN3pIUHI1RG1KYU5pcUgyWTBfckQtd0lzZkN0WFJHOU16WXpuZGRFdTcyTkFKQWpYN0FScEZRNnp1ME10MTFxZGExNzhobFZtX0Z3dFcxTGxnNjJJbDJxMEY1NUkxVnJnanhOckR6aTNraWUyR0VpOGk0eHNZZGgzMzIyVWVISkg3NFFBZEgxaUVfc21rSzE2NldTOGs1SdIBtgFBVV95cUxPNnJiY25tNk9hVF9MNzNja1R3TndrMXFCQkVwR2tGOG1oWTgzUXg5TW1ONW1oclRPck1LVmpXcG5KY1hjdGNSbl9kV2hPT2lOM0NxckZrVlZPNG1QZmRIWVdENEQ1cFlIYU50eWxpRzVoeTFOTW83OWk2OFMtN0FxOUFPbzMyRkkyMHkxNzM5YmU5M1EzTkhScmZLTVN1UUNtSFBpcGJJd1NEQ2VCRjNNVGFNTFA1Zw?oc=5",
    "date": "Fri, 04 Dec 2026 18:47:00 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le coup de pouce de Christine Lagarde à la France - Le Temps",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWU0LWRlaTU3MDdpVDN2MWtYMXlNekREU29HalFrWHZsc1JNSk1yQm8yWFBjU3JuUWdzUEVTN0JYWGE4YWpFNzQxVzZIa2lQUFhSNWpGeHpfTXpVNlV1N3Z6bnJFYlF6S3Fidldkd3c0M3pMM2R1MkJNOENsMjVZeGhCV1F4bl9yRmVkekVnUlBfem8?oc=5",
-   "date": "Fri, 04 Dec 2026 19:55:00 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough - The Standard (HK)",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYW81ZWdJN0ZNYTZHWFMyVjhRU0ZUcTZjZUJ0NHVsZF9POXBoYl9IVDVKUnBDMVZJRWtZNFJmUFk5T1dieUo0Qmh3REtzLWNuYjFVbUpQbks2a19tMFhCeHo2bW96R25MM0hwRVpEbW5sMmh3NE5MSHFtREo5SHpaVzdfcjBzU3ZCX1ItRmNLVVNBVVNSak0wazJYM2k5SWF4WTZHdktGeVVxZ3k0OEppNV9scmR1ZENTTzI0cnNURHc1LTJNY3l4Q0dB?oc=5",
-   "date": "Fri, 04 Dec 2026 19:23:18 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia CEO Faces Congress Over AI Chip Issues - GV Wire",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU2Nac3ZnZjRKaWtlb2tNQVJEdkV6ZU5PNnZUR0pfM2xRdS02MkIwdzQxbUd2Q0ItYlNSNEsya1FsT0NXQ0tWd1ZhN2MyMG9PWjFadjhUNGFsN21nb0xMZEZmdndOeEtOa281eXJOWk9ybWpyVFpfaDF6RjI5bHdTN0VHVnZVNjIzNDdlanhwbGdneTZ1em9fMVFxYmZjc19YTGd1cTVEdnZCMDdX?oc=5",
-   "date": "Sat, 05 Dec 2026 17:09:28 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Novartis buyout: Avidity Biosciences (NASDAQ: RNA) director’s equity cashed out - Stock Titan",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObnRkVG5BVktlWWVLenMtOExJRi1idy0xTmNCdWlIcmpRRXlrakE0R2ZySm1rNFQwSms4MnFaME4taDNQQ3l1amphT2g1VlZmSHh1VkFrTVlDWFB0RXV0X1NjdTNia1VNWFo2S1NpMG5pUnJMLVNTd09KZlV6bkNnSWtua1g5cmhtRGRCUWFJTTduX2tTOThNeGx5MlVCSS16cV9VZHZfVjAyWTVnbjRNYk54ODF3UFk3?oc=5",
-   "date": "Sat, 05 Dec 2026 13:48:23 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Avidity Biosciences (RNA) HR chief cashes out equity in Novartis deal - Stock Titan",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ25OQ0FuUmRRSHpwT0lmRGZZYWI3VWdqX0M2ZjlUcG1WUGhjaXUweEVfTWM1cy1sSzFvazFKQmlxZ19EVEJOSFF6cGQ4TmcyNllqdzZQdWxEVHJVZUxwS1JaM0h6WDdLN05ua0ZRNTVKVWVBUm5HbWhRWUFZQjZCYXR2ZWQ4enhNeTFrcVM0NHg3YXMwOWdacG1oaVRrMVpyeWZqTS14VW9TaGZueDFjRFhTWTBUSEpI?oc=5",
-   "date": "Sat, 05 Dec 2026 13:55:29 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Cisco Beat Revenue at 18% Growth and $9.3B AI Orders — So Why Did the Stock Plunge 9% to $112? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObzFNNUtsdDh5Z0ZjZmN0R1lhUFppN0lpaWNQcWp4dDB4Z3ZOQWNSLWhlMTZsWXdaU2trdXpsbzFOc2VOeUdyRXQ3a2dyTGcxQVF0NUw2VXI0SEdBT05SUjZ4XzIzT2s2NDljNVhjVldlODZBbnltOEg0Y2w0OVNabkRralU3S2h1R2h2Y2RDOXlaejBoNjJhVENfaVBNX2lHb2VrSnB4NnllWDNpM3RQZ2ZZNjZjS1hQbFVGUG1JdW9KS0o3bFdia1M3bG1pUnBIQlZRLTFZSU4tRFdt?oc=5",
-   "date": "Fri, 04 Dec 2026 21:22:30 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "The US prices South African assets, and nobody’s talking about it - weekendargus.co.za",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXpuakE2R1NMYUJQMTRHaWhYdGV1U1pMVHRDb3hfeXNNWE1rZklYcVRJdEZEeHhUWlpaaHA1bHQyTk9OZGxncVVmY0FWcDlzMVIzbTRNUW1BQ0x0aFc3S25Wal9aOHZuT1VBUDBXQ280X01xa1I1ejc1bFVMajRjSnQ5cGpiblhZN1ZzZFc1YzFBVWpBeEVMbVRRY0FxREdraUhWdXFST0R3N2xXekxXV0t3My1XV1JDODhnbldKdFNNQ3c?oc=5",
-   "date": "Sat, 05 Dec 2026 08:51:24 GMT",
    "vu_le": "2026-12-05T17:20:36.784858+00:00"
   }
  ],

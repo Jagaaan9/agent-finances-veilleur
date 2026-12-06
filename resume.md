@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41026 EUR, jour 2.82 %, mois -39.42 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40783.04 EUR, jour 2.21 %, mois -39.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama
+- [Chine et Asie] Nvidia core partner VSTECS linked to Chinese military and blacklisted entities - TechGig
+- [Chine et Asie] Foreign executives' concerns grow over China as US warns of risks - Manila Bulletin
+- [Intelligence artificielle] Malaysia seeks alternative investors as US weighs AI chip export curbs - Newswav
+- [Crypto] Is Bitcoin's Quantum Scare Overblown? What a $100,000 Comeback Would Take. - The Motley Fool
+- [Crypto] XRP price at Dec 5, 2026 at 11pm EST Crypto Prediction Market - Robinhood
+- [Crypto] This AI Crypto Beat Bitcoin Over the Past 90 Days. But Does That Make It a Buy? - Yahoo Finance
 - [Défense, énergie, matières premières] Hegseth urges Japan to boost defense spending ahead of security review - Investing.com
 - [Bourse de Paris et Europe] Marine Le Pen à Rome pour nouer de nouvelles alliances européennes - Bourse Direct
 - [Banques centrales et taux] Les données économiques décident de l'orientation du prix de l'or la semaine prochaine - Laodong.vn
@@ -453,10 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto crash breaks a 2022 record as 21 top-100 tokens hit all-time lows - Crypto Briefing
 - [Marchés mondiaux] HDFC Bank Limited (HDB) stock price, news, quote and history - Yahoo Finance Australia
 - [Chine et Asie] China imposes new robot export controls as tech rivalry with US intensifies - The Star
-- [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Globe and Mail
-- [Petites valeurs en croissance] Goodyear (GT) Stock Still Looks Undervalued After a 84% Fall - Simply Wall St
-- [Petites valeurs en croissance] JPMorgan Chase (JPM) Names Bregje De Best As Next CFO - Simply Wall St
-- [Pays émergents] India's Diversified Market Structure Matters In The Global AI Race: Lakshmanan Of UTI AMC - BW Businessworld
-- [Anthropic] Anthropic IPO: $19 billion index demand meets SpaceX supply warning - scanx.trade
-- [Intelligence artificielle] Broadcom Guided $21.7B AI Chip Sales; It Reports Wednesday - FourWeekMBA
-- [Crypto] Algorand Extends Rally to 71% in a Week as Bit
+- [Intelligence ar
