@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T12:50:35.160216+00:00",
+ "mis_a_jour": "2026-12-06T13:00:35.131701+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43348.15,
+   "prix": 43099.89,
    "devise": "EUR",
-   "jour_pct": 8.64,
-   "mois_pct": -35.99,
-   "volume": 276.93572343,
-   "volume_relatif": 0.49,
+   "jour_pct": 8.02,
+   "mois_pct": -36.35,
+   "volume": 301.1352114,
+   "volume_relatif": 0.53,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWnQ1bzIwQ1FtUkpySGtGZDR3UUpsN2pWZmpxaFdBSU5vNEI2amRfVXhGX0l6bGZTY1dSRWlScURFUWktaXVINFBrUzlRSkdwMlF5YVVMUzR0T3ZrVHF4R0VNLVVZTXE5dlRBb25RN3I2NlNZNjFfR3pEam5OQWJRQ09VWFBrVWxyOUxsX1BLQ2VfSUpJTDRLbXRiMA?oc=5",
+   "date": "Sun, 06 Dec 2026 12:35:02 GMT",
+   "vu_le": "2026-12-06T13:00:35.131701+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Ahead of Market: 10 things that will decide stock market action on Monday - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSW4xOU5EUFBaMTBqZ0x5clVFckFFejR4R0lETWlTaG1FRlB6dDNCbkZRWjZnWHR2bEUya1VRZXhrc0gzWm4tUC1rb1Rnb005RUd3OGZBa1ZNUDVsYnRjWm94ZElIUzcxQmQxRmRRUEM4ak81eGxyNV9OcHZJLWNnR0JZTDNRdHktVEdjdUpxcjNORktCei0yWVpkNjVCYmlhc3d3ZHV4NUFYZnFPMEk4LUxtUVk0THRkaV82VUFXQktaVGlLd1FZQkhVeWxKTllr0gHWAUFVX3lxTE5VcFNsTUpsdWNSZy1iNXFsa21aMDVOTU1kWVZOQjJPYWZqV242bzNOME12Y3ByeWNjQ1JnWjJsdzZma0ZsWHladzl6YjYxN3F2N1BFREJQWExNQjVrTGk3TlFXelVvZnhpQ1AxaUgxWlZ1WEFmbzJOemxpcUQzYXRpbExyNzlHYlJVamZKUlE3R1J6TDFONkp6ei1GNkZCU01KbzNtUldMNzg0VEt5MFJjaG5qNE1ZZjhOOVVfa3VWX0w4WXVPU1lYdTExVE9BaVZ3Y3I2REE?oc=5",
+   "date": "Sun, 06 Dec 2026 10:38:59 GMT",
+   "vu_le": "2026-12-06T13:00:35.131701+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Aux portes d’une relance haussière - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYVRPU182cHR5OWVXZzZKOEJYN0ZfcDJOTWdlaU9BcWpyWFgwWkRzRzcxbnJPRWNvdmg0UnRSdWphWENLNVQ4SVdTYTJuQU1HV0pHZWIyLTVHT1JfY0dBWFB1ajJPQW1pOTFFa3NQeGQzdm5HczZJSGVzaW8ybVZVMHo0S18ybXBMa1NUM0M5YWRKQU4yU0h5dDY2U0xZa282VzQ2Znk2N29mVG55LTVCZlM2Nkcyc2gxODZsVkc0Z0FSM1JpRl9aQlZXVEkwdC1Od1gwWGhlVmFFZEpLeWlWc2VKY1k?oc=5",
+   "date": "Sun, 06 Dec 2026 04:25:23 GMT",
+   "vu_le": "2026-12-06T13:00:35.131701+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "U Stock Gains After Q2 Beat — CEO Says It Was 'Arguably The Best Quarter In Unity's History As A Public Company' - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPODFwLUhXRy1Mcm52V25xUkR0T2l5aEJ5bUZidHYwbTVJVGpBbm5Bbmxoa1hveWY3azNxY3ZfQ3JYdGRjWlFEaHhaX3ZQQkJWT3pYQ2hvVnYxTHVqTGxOSjFQbjAzdWRuVUN3Sll0T1N4T3dDOVYxU3JFbVlyclBUam9aSEhacWdqS0xORkJIMWs0SWxhdlZoVVhmTXJUVFViOVNodUlaZGdXZlh1OFVHR1E4ZjRBWkVFVnRxOWdtUWw5emw2WmREd1VKV2ZJcktPS09WTl9TWThoLU52cnQ4?oc=5",
+   "date": "Sat, 05 Dec 2026 19:09:50 GMT",
+   "vu_le": "2026-12-06T13:00:35.131701+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indus Towers delivers 65% return after InvestingPro Fair Value call By Investing.com - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWZQQjdCTGZlM28xRUhIVk1FWTREU0gxUjIydEdqZzFKLXR4Ml9UcDBEbGxBZjlvX1FkOXVCY3h3TllLMHNIRGUyQy05OWxXNjBBTDRRTVlDY016Nm8xbUVGc1FVSkoxblhsRUltUS1LUV9zQTZKRk1Wd0d5bWFtaGVCN3RLaXVNTndISTYxWkI3ajRKaEY4THY0WV9vSzh3MS1jTEdVajhkNjFEOTJMYjZwWnc1RXBJQ1k4aUhQaEVYUUw3?oc=5",
+   "date": "Sun, 06 Dec 2026 12:52:31 GMT",
+   "vu_le": "2026-12-06T13:00:35.131701+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "J.M. Smucker Has Raised Its Dividend for 30 Consecutive Years. Here's Why I'd Buy It Before the 31st. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcWdCamZWY3BUdnJNUDlBMjJ4VUZFUzVxbVM2ZDBQZ1g2aVlST2lsd0lnQmRKUWpYQ1RsSm5CYUNKbmZsaXpydFAtbEI3RFN5Z1pobWk4YUktTTBacmpGSjhNMW56QzMtbzVTdngzSFZ5eXFvVDU2b1REeDQ4TGRXVlVIeUhwTGNLLU5obTNiMFRCMWQ2NC05bU9pVW5yVHdlcDlqZTVKMy1BUi1YM05rN092ZGVjUWp2N1ZnRWVYa0xpcHpnSEJwdWlDVWFzZTF3QVFxWQ?oc=5",
+   "date": "Sat, 05 Dec 2026 19:45:02 GMT",
+   "vu_le": "2026-12-06T13:00:35.131701+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONE13OWE1T1pGbjF3eEVVdGplQjdvNk1Ha05vc0xiVE4tSGFOZjVmYWZJbnNldG1rNDJZWEJSLV9YUGdEZTVkVjhTbWFEZ21pOFc4TVNNQ1E4X1BQbmp5RHhTUHFIcElGbHUydG5OQUdjNE16bU1Kc25VSXBNVkVpYTBncUZKd1RabzJDc3JlY3FhcHVhMWFUTUxObmVGaVYy?oc=5",
+   "date": "Sun, 06 Dec 2026 11:55:14 GMT",
+   "vu_le": "2026-12-06T13:00:35.131701+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "How Does the VanEck FTSE China A50 ETF (ASX:CETF) Access Mainland Chinese A-Shares? - Kalkine",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDllOFlnYzFfaUlfRF9BTTRrSFE2czRpLVhENUprUlc4RG9zMmhwbzhoMUFqOVZGemhqYnRKenlzYXg3d2tYNThacmJnVkNuWjVKRkRuc3ZSWDQ5cEprNmdvd3F0YnJUUWtiYUZHZ01ENF9PcDJEdG1RR0UtTFhCSkxFVHRFb1piOFBMQzJCU0pmRzZ0UFJBOS1IUWVpRTZ4ZzBCV0NCZ1pLc0MwRFozRTEyTFdZSVFUOWtSME9YV3I1dFE?oc=5",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTFc2TXpEcTIyOHdXT3FpMnd5SlNUZ3l5UXBPeVJDQmhnY0tLZFAwLWFta29YbzcyYXluTUM4WHUwRTA0WUJxX0VPOUpIdmFzd2ZIdGJ5dXhvdFZTTEt2UDh6Zmcta2dJMEs0OW5ac1ZWWUsxN2VJb1F5VHl1WmQ5RTFaZWZKVGtQZkJOb3I1aDcwOGwwY0trNEhhMkI2aUZtR3o5b2JTNUE4bjVjdi1aSE4wVHRTV2Z2bkZCUDU4VmZwcjBpeUFmOTFTa0hVWWlBZ2pmeVN1UUVlWEZ4UWJFNWVB?oc=5",
    "date": "Sat, 05 Dec 2026 08:12:10 GMT",
    "vu_le": "2026-12-05T22:50:36.659772+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin falls to multi-year lows as crypto markets tumble - Good Morning America",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GajZyZEZNN29EUnZLNi1iWDlWTFdvazZEeVdjS3VOd195NVlkU3VUMU13aEJZeWt0VnpPRUJVS05NUGNhdXlScnAxeGQ2blBac0lvaFJaODRXMTRIckUtS2RFQmvSAWRBVV95cUxPRmo2cmRGTTdvRFJ2SzYtYlg5VkxXb2s2RHlXY0t1TndfeTVZZFN1VDFNd2hCWXlrdFZ6T0VCVUtOTVBjYXV5UnJwMXhkNm5QWnNJb2hSWjg0VzE0SHJFLUtkRUJr?oc=5",
-   "date": "Sat, 05 Dec 2026 21:33:08 GMT",
-   "vu_le": "2026-12-05T22:50:36.659772+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin bear market hits 425 days, the longest on record - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qSldQYWxOM2ZLYjhqb0dmVWN3dktrd1lyTEs3X1ZMTDl1dFdVdDYySFZfbUNMdmdpU1FoNzY1bTBkN2YwbVY1MHJOSWxFX09IbWNucmRLaWluZkJScl9SUl9QNVZpSlc3TGRsb2c0eEFTdUE?oc=5",
-   "date": "Sat, 05 Dec 2026 21:31:31 GMT",
-   "vu_le": "2026-12-05T22:50:36.659772+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Retail investors dump stocks as AI buying surges - USA Today",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzFQa3R5MUNLM0pySlRZdHZnQkhPajRkTFUxQU96eTBHNTZYaWMzc1FtSEJ6YjJfdm9lMzlUSTd1VUs2UFcxVzU0VjRGaDdscjItSlg0a1BMaWl4M29UOGo0eEhleDZiSFpPdU1tdlNrczI0UFFGOFI3ZERwMW53WkZqbTZvRnJUdlBzS3ZWQkpRUjNOUXloQkxTeTNIb2hIcHBUZWJBcXFaVlVfN2JmdDc0MFRtS2s?oc=5",
-   "date": "Sat, 05 Dec 2026 16:22:00 GMT",
-   "vu_le": "2026-12-05T22:40:36.397618+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Embauches frugales aux États-Unis avant les fêtes de fin d'année - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNX01FMm9wVjRTWlc4UXNkT3VIT3Nyb25zRVpwSndDeVdubVY0WjExMkJOWWxXMUw0U1l2VFJiTUZSYk9NN1lVT2c0TU9yYkFqT1dFY1NFal95NTQ4Y2RwM3pRa29SUVpERXg4RHcwd0duQm5PZzJwZnVPcUw0MWlYVm1yUVRmd09BcXR1UDRmYi1CQzcyb1J2SWx6TVJTU2k2M2FQY19mWmVwbzJ4R0hXM0N5STRkc01UOVc2VXRhbDFlTjFNcndzZWxUT3FReFRGSmZ5bHpBblV0bVhaaDRaMmE2YV94ZXZvOWMwUEJyU0plaEp6eHV2Q3VaZlVnTzA?oc=5",
-   "date": "Sat, 05 Dec 2026 06:10:00 GMT",
-   "vu_le": "2026-12-05T22:40:36.397618+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Will Earnings Beat Change Leidos Holdings Stock Narrative - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMGRMS3NPbVRjeVZUZUd3dTQzaWVWU2VpTFo0cURMVzZxVzJjTDNaS0ZXN3ZtRWVmU3FpRnhTdHdiWFl6NnlTdTl6UzBBODFtelQ2LVV1YVJZVjhXRlJSSVVUN0JKT2VIZTFlRkVUb3hORl9TazJyWnN3b3BGQmJTaGlyTWRUaFlpUkgtRmFvM2tQMTRQM2pwNG9rZmJCTzBnZWhOa0pKa0xTZGZnVGNrSkFzQXJBdjY4TTlpZHVqTzFGNzNTX2ZkNjVJNl9NT1E5b1pnUFhHVdIB3AFBVV95cUxQcU5Sc3RQelJxU0pILXczbHBtT1J3cXp3ZklPOF9tVmNVTXQyWGVYcXpsLUNDXzhnMmVxNkxPTlJ4djNWZnhCWVQ4ejhTVlJzck5rMVFwZDRXenYzRU1OSGRNa2kzTUF5YjFhVDVQLS1kNm5na1piSmsxYVY1YVF0OFNmU3EybzVSdVB6YU5CWUFQcWFNU1ZTNEx0QmYxSlc0c2RNWFg4MzFrU0hlcXQwM3hxVkg0a3V5eVpGVW5ocTBTelY4YlBaU0hVLXU1MlZSUjRub0w1cUhYZTRR?oc=5",
-   "date": "Sat, 05 Dec 2026 22:10:24 GMT",
-   "vu_le": "2026-12-05T22:40:36.397618+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Intel Stock $58.51: 7% Drop Erases the Tesla Talks Rally - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzNlR3F5V3FOZzVJcmlVWWhsWS1FeWV0RXhMM1VkazFlVGxFb09Relc3WnU0dXVQa016QVdhdnhYZ3BTejhTWTVXOE15QWVodFk2Z3BOajVfMFZ0bThvMzFHRkJHM3ZsaVlET2VmMC1tc3AxZ0U3X1FEZW9HUEh2clBKcTlzYWtmVm5SYXB0aFBPaTU1R3ZpN1lPM3B3RUo3bGRGbU5aQUpkQXI5WEV3cnJxN0xteTRVQ0lCSDdB?oc=5",
-   "date": "Sat, 05 Dec 2026 13:17:28 GMT",
-   "vu_le": "2026-12-05T22:30:38.002637+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stock Market Thanksgiving Holiday - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcENEcnN4azVLOVVBRmV5U0Uwc1duaHRTTVpCOHBPVVJ2RHJyeGRzdDZrT1cyWWhKY3JZd0xEaHY1Z0xaLUZVY2Nra252V285bW9WWU1qTGhzeHZIaUptcEpzR1QyMEtxUHFWMlI3NVlZNVhKWXNXeFMtX2E0NlVQeVU0dmpMUQ?oc=5",
-   "date": "Sat, 05 Dec 2026 03:59:00 GMT",
-   "vu_le": "2026-12-05T22:30:38.002637+00:00"
   }
  ],
  "erreurs": []

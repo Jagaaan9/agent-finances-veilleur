@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43348.15 EUR, jour 8.64 %, mois -35.99 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43099.89 EUR, jour 8.02 %, mois -36.35 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Should You Buy Anthropic Stock Before 2027? Here's What I'm Doing. - Yahoo Finance
+- [Marchés mondiaux] Ahead of Market: 10 things that will decide stock market action on Monday - The Economic Times
+- [Bourse de Paris et Europe] Aux portes d’une relance haussière - Bourse Direct
+- [Résultats d'entreprises] U Stock Gains After Q2 Beat — CEO Says It Was 'Arguably The Best Quarter In Unity's History As A Public Company' - Stocktwits
+- [Pays émergents] Indus Towers delivers 65% return after InvestingPro Fair Value call By Investing.com - Investing.com India
+- [Défense, énergie, matières premières] J.M. Smucker Has Raised Its Dividend for 30 Consecutive Years. Here's Why I'd Buy It Before the 31st. - The Motley Fool
+- [Crypto] Elon Musk Agrees Bitcoin is ‘Extremely Safe’ From Quantum and AI Encryption Risk - Yahoo Finance
 - [Chine et Asie] How Does the VanEck FTSE China A50 ETF (ASX:CETF) Access Mainland Chinese A-Shares? - Kalkine
 - [Défense, énergie, matières premières] nLIGHT, Inc. (LASR) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Pays émergents] Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com UK
@@ -453,11 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Dogecoin price on Dec 6, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] La faiblesse du yen incite la Banque du Japon à « rattraper » son retard sur les hausses de taux d'intérêt de la Fed. - Vietnam.vn
 - [Intelligence artificielle] Sharp drops for Nvidia and other AI stocks wipe out Wall Street’s gain for the week - WHEC.com
-- [Marchés mondiaux] Wall Street Weighs Impact On DYN Stock Post Novartis’ Phase 3 Failure — RBC Says These Key Differences Could Lead To Better Outcomes - Stocktwits
-- [Marchés mondiaux] NVDA Stock Slides To Fresh 7-Month Low: Microsoft Briefly Overtakes Nvidia’s Market Value - Stocktwits
-- [Marchés mondiaux] SLS Stock Rises Overnight: Traders Rally Behind Jim Cramer's 'Two Thumbs Up' Call Ahead Of Key AML Readout - Stocktwits
-- [Banques centrales et taux] Marché crypto semaine 49 : gagnants et perdants - CryptoTicker.io
-- [Rachats et fusions] G2GBIO seeks META BIOMED takeover to secure materials and diversify revenue - Chosunbiz
-- [Pays émergents] Dr Reddys vs Laurus Labs: Which Pharma Stock is Better in 2027? - Equitymaster
-- [Banques centrales et taux] Le marché des contrats à terme sur les taux américains anticipe une hausse de 100 % en décembre - 재경일보
-- [Chine et Asie] Manulife latest victim in AI-driven cyberattacks as 300 institutions seek scans - South China Morning Post
+- [Marchés mondiaux] Wall Street Weighs Impact On DYN Stock Post Novartis’ Phase 3 Failure — RBC Says These Key Differences Could Lead To Better Outcomes - Stocktwi
