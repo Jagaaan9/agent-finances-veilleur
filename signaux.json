@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T20:20:34.998147+00:00",
+ "mis_a_jour": "2026-12-06T20:30:36.508596+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43101.04,
+   "prix": 43146.05,
    "devise": "EUR",
-   "jour_pct": 8.02,
-   "mois_pct": -36.35,
-   "volume": 539.11460859,
-   "volume_relatif": 0.95,
+   "jour_pct": 8.13,
+   "mois_pct": -36.28,
+   "volume": 541.91009461,
+   "volume_relatif": 0.96,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate » - QUB radio",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdG13NTM4ZmhJbXNZTl9pYWFaRndidGp2aDdxVGUyRkNubm1UaHU2akZpN0hHYUtyNzBzZFU5TEJBQ0M5NVd0M09vMjhOQUFoaGJxOTJnVjdGaUh3VHo1VmhiQ0VUVzlNZHFObFlQNUVGeTNFdFdDSjdhZGVnMDNMOWRtQkRqNWVuNkFmTlZiYXpQek9uLTJJMUdsVDJxaUI0WXBCNXNLQWZtUkV5Y3QzS2lseV9ockRCdkpmYWpQQk11eXFFU0s3S1VHUC1wQWJ5MjczX2JXcHY1RWc?oc=5",
+   "date": "Sat, 05 Dec 2026 20:52:20 GMT",
+   "vu_le": "2026-12-06T20:30:36.508596+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Swipe right on androids? China proposes rulebook on robot romance - Toledo Blade",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNQm1nQ0ZGR2JEVU15TkJyaG1Bak9sM0E1MTI3TVFRNDVGYWN6YzZxdE95ZlpQS2ExT2JMVHpEWHVwUXhlNEV5X1dORHhvdVhkcVNYdzIzTnYwbDN3T2Rrd0g1WmY0akw1VFZ2cHhfcWhuNnlDVExUM0J5dG9qU1M2X1lDVE56QTJuUmV2ZzRGQklLZ3c5LVhWb3paYXh4MkJqMFFmaHc0MDBveHdlaUl4eVJ6WXA1OHhwV0FNSENKRnZ2MVNvd016amhWcThXTkFGZHNob1ZoMjJsRXc?oc=5",
+   "date": "Sun, 06 Dec 2026 10:26:14 GMT",
+   "vu_le": "2026-12-06T20:30:36.508596+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Northrop Grumman Corporation (NOC) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LRWV3M2RNTlhZM045NWVOYm1hcWVPM3R4Q3A4UGpwWVZGRlRQa3BQSkFDcU9qLXJtV3ZlMThOSEgxSkdrazZKM2FRNWM4QklLbUpQdGp5bw?oc=5",
+   "date": "Sun, 06 Dec 2026 03:18:25 GMT",
+   "vu_le": "2026-12-06T20:30:36.508596+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Michael Saylor Just Weighed In on Bitcoin's \"Quantum Leap.\" Here's What Investors Should Know. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLXFGXzRlQUc2U1J5SENydkxOa1JSV0ROVEs4X0d1TEU4MzNwNXVmN28wXzg5b1JNNC1zdHZuaFhZQTk5S0hPdG1RdTVRLVBYYmhOZFVHcGI5YkhBWU8xcDN2cjBINThQeWhUV01SamhDdnFsM0t3NTRqakJrNnJBRDdkVFo4NzB6SDU3ZmZGRGZtaWNrQzh4OHBTaWg0ZkZpOEZleTdXbDltNXNTUjhkNmZPdG5ZVEdHWFBCUUY0TjIyWmhaczZRbTl1blpOZw?oc=5",
+   "date": "Sun, 06 Dec 2026 19:37:13 GMT",
+   "vu_le": "2026-12-06T20:30:36.508596+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "From CBOE's 14% rally to COIN's 35% rout: November's financial gainers and detractors - TradingView",
@@ -6440,34 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFV1cGgtVTMzbXJPcDB4cHRUUGhVNTIzYnR6UHB2S2RNbFpOYWRtRlNsazluZndqY09FREpXR29PY2w4eEpTNFhkT25uWlRSMUwyX0JmRldNRm9yX2JUcVNRamFZMEQ2TzV4TzVVWGJyelNOWnBaVGl6QUlHMGUwUXpsYkRxSEFyS2UyWWF6aFBRUDJ5OThNS3A4VWFJRzBmMFR2ZVpNaEdLMkpvdlpCbTBfaw?oc=5",
    "date": "Sun, 06 Dec 2026 04:06:23 GMT",
    "vu_le": "2026-12-06T06:50:36.593329+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "DPC Holdings PLC (DPC) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxcm9MdzJmY0Z3UUFhejhFMjJDTHBRQjJxb1o5aTFCc2JrZ0ZuNlRfTXkzWG44VGVpbWlYdWwwZU5qT2c4clIzOFlTanAya3Ni?oc=5",
-   "date": "Sat, 05 Dec 2026 10:42:31 GMT",
-   "vu_le": "2026-12-06T06:50:36.593329+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin hovers near $44k as security overhaul and mounting losses grip market - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZXpHSGlreTZXU0YtdTQwUEx4MlI0eFBOVnp3N3R6WTZZalVwUndVN2JYcm5fY2JNQmwxMTFIaTBHb2owV0ozWHFkZjBjZWZiR1pKWHFRcFBteDlnRG5SYVVjTFUzVnpHVS1kUmpVNWsyNjRlU25TdFlIU3U0YWdOTFpFZHRtUmRldEtxSFo1c1FJdUZFajl3VFd3a0tuUQ?oc=5",
-   "date": "Sun, 06 Dec 2026 06:04:00 GMT",
-   "vu_le": "2026-12-06T06:50:36.593329+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Swipe right on androids? China proposes rulebook on robot romance - KOAT",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVG1NYnBmQktWLVpyb2tGRGZraC1CMGhWWU1VTnktRmxEN3NhSDJ1ZE91c3dGb2Q2LThVVXdaOFlLVFJaVVNPaHVESFYzRjZIMVVGWmJSZkQwZFdYeGFUZWsxUFhtZ1IzWWg5a0NOZERISy1XRUlObU9CbGw1NTJodThzRGtQSUprT3g1U1BzanZoMXEzVlhEZk9ET1F4ZlJsNkVHUEZMbGNhazRWOW5Lc1BR?oc=5",
-   "date": "Sun, 06 Dec 2026 00:24:00 GMT",
-   "vu_le": "2026-12-06T06:40:35.272362+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Commerce says it has issued a rule targeting the AI chip cloud loophole - Digg",
-   "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9PVE5GYWJ4X2ppbHRjaTUteUxZRXBwVkRVUDZMZWNBREJTRjc3VlVIMDJ1M1lWanFmWVo2SmxrWXBQTmQy?oc=5",
-   "date": "Sat, 05 Dec 2026 21:12:52 GMT",
-   "vu_le": "2026-12-06T06:40:35.272362+00:00"
   }
  ],
  "erreurs": []
