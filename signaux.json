@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T09:50:36.082042+00:00",
+ "mis_a_jour": "2026-12-06T10:00:35.626304+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41098.33,
+   "prix": 41342.31,
    "devise": "EUR",
-   "jour_pct": 3.0,
-   "mois_pct": -39.31,
-   "volume": 85.85908812,
-   "volume_relatif": 0.15,
+   "jour_pct": 3.61,
+   "mois_pct": -38.95,
+   "volume": 89.77780922,
+   "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Apple Stock Surged 29% in 2026, Can It Extend the Rally to $400 in 2027? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY2JURXNtNVJSZHRVNWtCcW83cy0yTnZBVXNfSmpBbFFQMXAwOHVnQjdSbTlzN2lkcW81QmdGblY2ZUM2RDZnY3JtU3RxV3UzOGRVWmRLRjVNTTdVMUwyb3FJcDNuNEdSeW5wZVJySXdvRVFIUll5LUJIbXB4UElST3gtbjZWRE5rdGNkNzNmVWNpdXFDZDBhMFRGRmp0eWtEbloyeEtsRGNRb0pZc2E4RHVwVlJsQ28?oc=5",
+   "date": "Sun, 06 Dec 2026 09:07:30 GMT",
+   "vu_le": "2026-12-06T10:00:35.626304+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Bourse : Wall Street élargit ses horaires pour proposer des négociations presque 24h sur 24 - Le Figaro",
@@ -6461,13 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWXd3UTVrb1pBbnN1RXJTQmZiTFNiaHNzR0ZMRU9sN3BMRTViQVNBQW1TemV2V2hYY2VJRW1WaGRBOXNZZVRHWlNfLXRIVHNqUndwLVdkTkxiY1kxRGxtNjRPOHprUXJ3clRYNy12dWZMcnFwZ0xqRkNJeThKYi1fSXNfVmp5dmNqUU14cWNSUUZaU3lHS2NjOU1XWXFNUFNkNEdyQVE1ZXpmcWlDUm14Y2ptRUNTQzI5YzZaWnl6QTVWSGNRWlJNVTlFbm1uQ2F5UjRRWUdHd9IB1wFBVV95cUxOWXd3UTVrb1pBbnN1RXJTQmZiTFNiaHNzR0ZMRU9sN3BMRTViQVNBQW1TemV2V2hYY2VJRW1WaGRBOXNZZVRHWlNfLXRIVHNqUndwLVdkTkxiY1kxRGxtNjRPOHprUXJ3clRYNy12dWZMcnFwZ0xqRkNJeThKYi1fSXNfVmp5dmNqUU14cWNSUUZaU3lHS2NjOU1XWXFNUFNkNEdyQVE1ZXpmcWlDUm14Y2ptRUNTQzI5YzZaWnl6QTVWSGNRWlJNVTlFbm1uQ2F5UjRRWUdHdw?oc=5",
    "date": "Fri, 04 Dec 2026 20:50:00 GMT",
    "vu_le": "2026-12-05T20:40:35.249760+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "SpaceX and Anthropic Were the 2 Biggest IPOs This Year. Here’s the One I’d Buy Today - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0Y0YU9XLXMtSFlKTXJkT2c0QmJENGJGNzRGOFpkUmpidlVIaEM0T0I3ekRQb2QtUElpejRackNQeUxWRllqdGRXbTVJdGZZQVBxMXY1bUpZT2N1alRtbzVxSjRrUXpUUEo4ZGMybC1qWHVsYlBWOXdUX3BWRm1pNTRqRWlSZUMyazhGeUw0OVVHV2tFdDJGVlNUM1I?oc=5",
-   "date": "Sat, 05 Dec 2026 17:50:02 GMT",
-   "vu_le": "2026-12-05T20:30:35.166108+00:00"
   }
  ],
  "erreurs": []
