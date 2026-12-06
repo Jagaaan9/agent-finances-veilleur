@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T18:00:37.568156+00:00",
+ "mis_a_jour": "2026-12-06T18:10:35.162526+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43019.68,
+   "prix": 43071.63,
    "devise": "EUR",
-   "jour_pct": 7.81,
-   "mois_pct": -36.47,
-   "volume": 478.51097609,
+   "jour_pct": 7.94,
+   "mois_pct": -36.39,
+   "volume": 480.6289054,
    "volume_relatif": 0.85,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Demat additions in Nov slowest in 6 months despite strong mkt rally - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFdSaDF6RVJYcW9sajdUZUtUSzk1U1pVUHp1eC12WURid0h4eWZMNDhvcU5QbUZRaWx5VHRCdm9nVjhpRkRwQ2RicndOYWlIbDgzRl9TU1FLOW9Ha25XeHpnLTc0aGpDUEp3SWNFMmdrM1JFalNHMDR3eUQ5dGgyMFFIN0h1Nl9SczF3c1VvN1NJSjZVQlBrVnRHTTJLUTFSSm5LTUQwVjFENFl1QmNmVThHR3Y3aHNkcXZQX1JYajk2alJrUVJkRlN1aGJMWkx0QTB0WtIB1AFBVV95cUxNZFdSaDF6RVJYcW9sajdUZUtUSzk1U1pVUHp1eC12WURid0h4eWZMNDhvcU5QbUZRaWx5VHRCdm9nVjhpRkRwQ2RicndOYWlIbDgzRl9TU1FLOW9Ha25XeHpnLTc0aGpDUEp3SWNFMmdrM1JFalNHMDR3eUQ5dGgyMFFIN0h1Nl9SczF3c1VvN1NJSjZVQlBrVnRHTTJLUTFSSm5LTUQwVjFENFl1QmNmVThHR3Y3aHNkcXZQX1JYajk2alJrUVJkRlN1aGJMWkx0QTB0Wg?oc=5",
+   "date": "Sun, 06 Dec 2026 16:20:07 GMT",
+   "vu_le": "2026-12-06T18:10:35.162526+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZ1FYN0FWQlpLV2o2RXV0NV81X3A0WUN3dDNtTThScmgtN2Fjb1JMRDZEVGNnR0pSRjNNWjYyamQyOU9oSDhpZGxsbDBRRE9hdVRHTTBoX1JqSGpQVldKQUd4aFFJLVFIbWQ2OXRaZzViakhLekU2c1FFUzFDeXp0VDJsUVMzZnhfMHN4aGZjeVB4X2JOTjQzanByQ3I1R29ESjY1aC1VLUwtaDRlSE9UTVdDVWVLWWZYR3k1ZTUzVldNRFlUWTlDWWI5V19vZG03UVF3ZXNNVE5kTjZkOU8wQVZVUWZybktoZkVQNWN3eE1IWEEzbVZwcTM4ZFNVTllPWG5pTg?oc=5",
+   "date": "Sun, 06 Dec 2026 18:00:50 GMT",
+   "vu_le": "2026-12-06T18:10:35.162526+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Qui contrôle la succession à la BCE, alors que ses décisions pèsent sur les crédits et l’épargne des ménages ? - www.parlons-politique.fr",
@@ -6454,20 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3U2THNKWkhHUTFYWGdDSFlOMXNFM1ItejM0V2NVMm9mbHI2ZnAyNWdDaUZ1cnRCLWs1S19vajA1dE9xTnZPcm01ZVFZaU0ybFpZNTRRa29ZQjNkVnlVRXZhVDJra3IxQ1RDT1F3WVMydUtydTZBUDVaT0xoNldoMnlQSnh4ZXdaM0ljTkVDNzE?oc=5",
    "date": "Sun, 06 Dec 2026 04:01:00 GMT",
    "vu_le": "2026-12-06T04:10:36.213324+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Wall Street Week Ahead: A Final Rate Reckoning? - The Dark Side Of The Boom",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMExYdVVUNFpNdEhyVU13S2NXVkNJU3h3aFlWTFNaMVBuNVlORnBVNkswTXRuYTBPZjlwRXBEU1U0Yk5ZSEtQTVBfVFE2MmZnaVkyTlJyaFJUcFcySmc3S2xDUnktWE1fSFhkRnJnT2RHTnNRRHR0cGw1M0Z1NDdKS0pfdkgydw?oc=5",
-   "date": "Sun, 06 Dec 2026 02:30:49 GMT",
-   "vu_le": "2026-12-06T04:00:35.645751+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com Nigeria",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaXRNRVN3NVVBdXVaTVFZMWJDVWttZXQ1V2NlQU1WZTN5UlFDbDhMZXFqb09HMHAwdzY5Z1V4R0pnU3dXQ1ItUVUydGdmZkphbmRSZnJTSXRGYXNWZFhpX3VLVllxOUlGWE1FclM3NFVyeGJmeWk4X0VmZUhrYUFMcHZja0hrSGNDRGlfRUJ2WXliT2lXYkZBNlVxYU1UaGxncFlnZw?oc=5",
-   "date": "Sat, 05 Dec 2026 16:10:53 GMT",
-   "vu_le": "2026-12-06T04:00:35.645751+00:00"
   }
  ],
  "erreurs": []
