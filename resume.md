@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40112.01 EUR, jour 0.53 %, mois -40.77 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40063.49 EUR, jour 0.41 %, mois -40.84 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,15 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence - TechGig
+- [Marchés mondiaux] HOOD Stock Falls 5.66% to $69.06, Near Its Annual Low - JournalArta
+- [Banques centrales et taux] Le prix de l'or mondial se redresse mais la Fed et l'inflation mettent à l'épreuve la dynamique de croissance - Laodong.vn
+- [Chine et Asie] Analysts dispute claim that Anthropic ‘does not like hiring Chinese people’ - The Star
+- [Chine et Asie] GAC Showcases Flagship Models at 1000 Miglia Experience China 2026, Honoring a Century of Automotive Heritage with Chinese Intelligent Manufacturing - Yahoo Finance
+- [Intelligence artificielle] AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Globe and Mail
+- [Résultats d'entreprises] Solaris Energy Infrastructure (SEI) Lifted Guidance And Beat Earnings, Is It Still 31% Below Fair Value? - Simply Wall St
+- [Petites valeurs en croissance] WaFd (WAFD) Stock May Be 23% Undervalued Following Merger Approval - Simply Wall St
+- [Crypto] Dogecoin price on Dec 5, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Petites valeurs en croissance] Explained: How does the 7-5-3-1 rule work in mutual fund SIPs? Key things investors should know - The Economic Times
 - [Crypto] Crypto Outlook: Are Security Risks Becoming a Relevant Concern? - StoneX
 - [Crypto] Bitcoin Plunges to $40,810 as Quantum Fears Expose Decentralization Weakness - 조선일보
@@ -452,12 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Face aux entreprises méfiantes, le cloud d'Amazon promet des agents d'IA sûrs et bon marché... - Fortuneo
 - [Anthropic] SpaceX and Anthropic Were the 2 Biggest IPOs This Year. Here’s the One I’d Buy Today - Yahoo Finance
 - [Marchés mondiaux] LOWES Stock Price Today: Shares Rise 0.61% to $239.53 - JournalArta
-- [Intelligence artificielle] Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Nasdaq
-- [Crypto] Video Bitcoin falls to multi-year lows as crypto markets tumble - ABC News - Breaking News, Latest News and Videos
-- [Crypto] SOL price on Dec 5, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] North Carolina pension's $250M Anthropic stake is up about $700M - MLQ.ai
-- [Anthropic (FR)] Anthropic et OpenAI ont découvert des "faiblesses" dans la cryptographie - Zonebourse Suisse
-- [Rachats et fusions] GoPro stock faces January 4 vote as merger cash estimate falls to USD 0.99 - AD HOC NEWS
-- [Résultats d'entreprises] Is Alphatec Holdings (ATEC) Undervalued After Its Revenue Miss? - Yahoo Finance Singapore
-- [Anthropic] Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries - FOREX.com
-- [Anthropic (FR)] Binance lance un programme de 10 millions de dollars pour aider le secteur des cryptomonnaies à se préparer au - Boursorama

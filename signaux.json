@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T00:20:36.652930+00:00",
+ "mis_a_jour": "2026-12-06T00:30:36.071280+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40112.01,
+   "prix": 40063.49,
    "devise": "EUR",
-   "jour_pct": 0.53,
-   "mois_pct": -40.77,
-   "volume": 9.75076082,
+   "jour_pct": 0.41,
+   "mois_pct": -40.84,
+   "volume": 10.50591889,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,69 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence - TechGig",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQdIBzgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 23:25:40 GMT",
+   "vu_le": "2026-12-06T00:30:36.071280+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "HOOD Stock Falls 5.66% to $69.06, Near Its Annual Low - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONXlueUhfVjNzbS1maDNBNWNIWktKcHU5NlZ3Sk5xTFl6ZHI2d3A3c29pVDI0V2VHQlFDdllZSUh6OVVWTTFISnpwNElVeG1pVGY2bkstd2NYYVRiT2MwQXI2VWt0WloxTDVDSEZ2RWVtdGx0ajVuVTBxSHN4NlhYMVBSV3Z0XzlfUFVFeTYxLTNFOW5PeElhYW9kZ2E1aUJJNFhIYmVzSQ?oc=5",
+   "date": "Sat, 05 Dec 2026 02:28:00 GMT",
+   "vu_le": "2026-12-06T00:30:36.071280+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le prix de l'or mondial se redresse mais la Fed et l'inflation mettent à l'épreuve la dynamique de croissance - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkFvRVBxTlA4SlJVVVQtamVRcWZxeEt5OXpUQVVWeXJUSW1ISGh5ZjdIaEhheWVjdjJCeXJBLWtqeVlod0RUY3NwMFZSbGk2NVE4aC1RRlhBLVVHZk5PWUgyRThNTTg5QVEta09OWkpXcFZLOUdGMDhod3FwRVVOVEluZ0hnSDF6RlBGV2RkSlJ2UTAzLVJ4YmtQOGZob2dqTUNqck84MFFjUmpMcmFSNTcyZ1VFdw?oc=5",
+   "date": "Sun, 06 Dec 2026 00:21:21 GMT",
+   "vu_le": "2026-12-06T00:30:36.071280+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Analysts dispute claim that Anthropic ‘does not like hiring Chinese people’ - The Star",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmxzZm1BOFhJQk8yWXlxQXBiRFBJTGpxcFdKQXIwSzYzMDRyZDNXbU9MVmxIMWZUTjE0NjJWT2FoQ1V2QVE2Z0JfbUJVanUtOXZnVTIxMk53cU1ndkZ5Qm5FbXkxRThERVhDTThiTnY1aFltU2pCU25zbko0aDRoSFhNd2NqcHJJenpPUVd6eXdGcExmU2Z3cjZVS3dVZ3E0andlMGdxdUdUMk9vZnBFbDc5S0tFUk9QRFgtZnVBb1A4dkl2U2Q3a251RXF6V0tsVEE?oc=5",
+   "date": "Sat, 05 Dec 2026 09:31:00 GMT",
+   "vu_le": "2026-12-06T00:30:36.071280+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "GAC Showcases Flagship Models at 1000 Miglia Experience China 2026, Honoring a Century of Automotive Heritage with Chinese Intelligent Manufacturing - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXM4UjFHNU1zNWhzbVZ4alhnVEk0SkREQ1c1dDJLZ1VEeGpGNVppOUxNQ3NmaEtyS0RWSUllb2xDeTZoZldvdGxHR3RuYnprUTFSOEVlZG8yb0ZaMVAyY0hYQkVtLS16RTB4VWxGbnp0M1dHSEFZd05NNjVRU1JwNWtEWFhtMVpmZ1FuTVBCbXNFM2RSQ2poSUpwWQ?oc=5",
+   "date": "Sat, 05 Dec 2026 00:50:00 GMT",
+   "vu_le": "2026-12-06T00:30:36.071280+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQY3dtOTdRSnVtbTZpTWt1Nm5VMjlyX3FXX0hTektDbW1qQ3hlekkzNW9iNnQ4a2VTZzRoWC1Cc0pyTjRfWWduQTl2azNKb0JCSFdQc2toYjRWdUwyb2tGMzhKVXR0ZDIyTnVDTzdlMXZKYnJuTXNSWVZxYWZCdTJCM0t4bWIzSmtCR0dDbG1WMmNFQjNHTDRlblZaUUZ0dTl6UmJPSmM3bGhRQjZTNjJRcjhTa2hHX09IZTE5OVJtalBxNGw2ZlQwMXJUSlkyQXZFSnREcFZkazAybTJEbEVycEdUd3FHSURoWnBqOWc3Sl9qN3NIZ0g1S25Pd3BGZ00?oc=5",
+   "date": "Sat, 05 Dec 2026 23:21:48 GMT",
+   "vu_le": "2026-12-06T00:30:36.071280+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Solaris Energy Infrastructure (SEI) Lifted Guidance And Beat Earnings, Is It Still 31% Below Fair Value? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ2pFb0F6TmctYjhqdlZfckpKcUJIRTlmNHAwUzI5VVpaeDRNVm5mMDBKQjlkWkpINXZoNFhvODEyX2hUY20wY2FOc1duY0J2SUp4Qnd6eGRlV1UyNGJvODZFNmY4ekdWTW5OVHdXeS1fWkRfOVRKalN4VTVrN1ZDa1lzekk5TzQ0SkdnaEg1ejM3NmRZN1Z5SjVqQmV5YWhXS3hUSGpaUDBqZEZWMG1ZNmx3OFBkbUw3NzZaRWxITjM4cjkzWWhUQzA1cVJ0SDdMQ1VYS0ZRbGhsUEXSAeABQVVfeXFMTUxZWlVrX0tZMkp6TktVV0ZRU1k2NDlVZW5JX2dINDRCdW4za000enRNSldZZFhwcEFQNkFNTmVuTzFiVEJFM0tkTzhPZjdxeVBWTnhHc3RlOHJKbGUzaURrWHAwMmRwZDE2S2wxMzBwUHp6cGRhTGVUWTlwYmFkNlJKWnhNNFZnSERXdzV1ck9NZGtCa3o5ZGoxZ3VzNmx0QTN4eDBpNGItVHAycDNBRGNqYnd0Y2xHZFRPUVhVeVFUa2VITjBDTk5TODlDWGRIWC1LZGxPNG5WLXplYVJ6UkM?oc=5",
+   "date": "Sun, 06 Dec 2026 00:20:40 GMT",
+   "vu_le": "2026-12-06T00:30:36.071280+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "WaFd (WAFD) Stock May Be 23% Undervalued Following Merger Approval - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRlZ2ZjlsTG11MkczVkxsanljMnhZRDNNT0ZMV3lhczB0eDVCLTk4OTU2MmpyTDIxSFhLbldia2hmXzNucWw3Mmd5UWFSQkYzZXpYb3pMR2ZscEo2elRPZURETklFMXduZlJId2RjWkotZVBZdEItc0VFUzVHRFV4Z3FQNURiaVRtS3FieE9RZG52VDFPWTVjY3d5Ymt1LVBRV0lTY003ZFVIOTk3bGJGODZjZmR1Zm1iSEMyZtIBwgFBVV95cUxOaHVZb1E2RUpzOWUxenpYTkQxcUc4a2FKY3UybzZyQlVwOU9GTEJsMk1CQWdUUndiTUI1WFJlVmxSVElKVmtOYXpIMWRTcWo2cm5FQndhYVlWTDlQZGwxWlV4VTdKR2VPS1JuR29WdzBpNjhCVWZsYXBHXzZDOG9rWGl6QkhBcGZUWV84ejNqcVBHOGdWZDRnVmFPN3lvNlVZckp4LWJyWjVXUlpxLWZzOU5Qc3VmbVFfUUlrR2RBeUhndw?oc=5",
+   "date": "Sun, 06 Dec 2026 00:19:02 GMT",
+   "vu_le": "2026-12-06T00:30:36.071280+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 5, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0FfbHhhdDFFSTk2TzctOTVqRnBLekhxcF9SLThVOUJTalJhTFdCcG5GeWVQWWdXc2ItWlM3dW1YSGJ4NV9hRGwtdWZJRkR4cUVydHliczdXcTBfczZmd3FzUWpKeFN2X0MtS2JaSWQwcGhRSTVKSXU2X2ViVzVtS0luZkpRMlVlYXBuWllSQzc3SG80bHI3dVNpZGRVVUVfTUtHLTlXbHUxYzRrR0NBV1RtYw?oc=5",
+   "date": "Sat, 05 Dec 2026 20:10:17 GMT",
+   "vu_le": "2026-12-06T00:30:36.071280+00:00"
+  },
+  {
    "sujet": "Petites valeurs en croissance",
    "titre": "Explained: How does the 7-5-3-1 rule work in mutual fund SIPs? Key things investors should know - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMFRrRlQ0SkN6VDFJbGJBXzdOU0R0aUU4Tm4xR3htdlp3YU16b3lCRDlJQjJDa09YSVI0UGtkNDhKNTZJSUl1WU1TYWJ0cVI1MDdnTTJUaXZjcHVoWXdsbUtWRjEwVUp1ZGhGZEJFTXY0UWEzV3FjWUppOTViZjRydXBHN25sNFdFTllYWk1LMy1iU3BVTWk1ZUNyLXVKS2thVnUxN1FCTldPSnp2VWRHaDFYYl91LXc2Z0pqaHhmNlk2RHloLVBFRDZSR19MbDVXQ1pGcGxfRVU3LXFSN3ZFRGYtS3pPeEE0dERTMGhLdmvSAfYBQVVfeXFMTlRfOHIwTjFaYW9tbU1xV3NibnB6U0lTX0ZYSC1KRF9WVDFwX2JCLTZfTUplTURtVTlwekpTbERjUE51SEc3RVBKN0NobkpwZlFIYWFlMEpQTTFPVk1XZ3FSaUxuMTJxdWI4R0xsTDloUTViTHdCZWJJZHl1eHNKTTl5TlIxWWF0SUE1SXUxdXYyVm1DdnVPN3hHUTlSTDN1c0Vod2NrdXBnQW01QUVfTU9HMkhiS2NnRDJHVmgwbGRWZDJZVksxWXA2LXRJS2JQRXZWSW5WcEdzYXBBa1JoZ3pSTnNyUlllRkEwaUhkSVZwUXQzNzJB?oc=5",
@@ -6405,69 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZTNvdmFhOE5RTDdhTTBnRllkMFRuU0xFcmxkYl9tT1dFb0NKZmJUZFI3dXQ2ZDlYNFdvdVVQYkd2aUZHRjIyVXE3MXlXbDB4Q3FqZTB0RHNNaE82VDJvNXBZWFNpdXNIX2V6cWZRTXAxM0lOanBxaVRqQkdEc21WWU9Cam9XWGZBallCdmo4YjNCUlFWS1ZORHBBTm8xYThFZUJUN1pDWkxsejIzc2hJbjhTNS1qSWlsWEJ3c0FSbTZkSzN3LUhwZm5n?oc=5",
    "date": "Sat, 05 Dec 2026 14:28:51 GMT",
    "vu_le": "2026-12-05T14:40:36.933233+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Just Dropped Again. Is AI Demand Collapsing? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0g5LThXQVdsMXVoZDNwT1NNbmJ0Z0tkYmdmcEhtaUk0SHl4blBSQTl4LUJjMk1lNlktZDlOSlZhcnlLazBDRURoT01rZWE2M1RZYUFGWjRmTXBEMEcxTWR0Z3AzdXZJVU4tUGsyT3h3UG5PaXJTbXJRa1NCR0RhYkZneDhlb251dlJWbVJPQTV0Zw?oc=5",
-   "date": "Fri, 04 Dec 2026 17:41:00 GMT",
-   "vu_le": "2026-12-05T14:30:35.949807+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "December Rally at Hand as Strong AI Earnings Fuel Stock Market Optimism - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnVsU0dlOGkxU29Gc2tnR0xtT0hhNlpOSTlzRFR0dFV5UjZ5ZlRncGQ3QlpMV2YzeXN0TzVKWmpHbVlhWUN1R3NOMlRMUjVkdE9CaDlhZ3pXWC0yZTctUWk4R0R6a2JjOFZLQlRLbWlmMENJNDNYNlpPYVRfRFFpN05lUUFaaFp0T09Pck9ZWHBpQnZjdHc5MDREUUhJM0oybzktVDhFWmhmbWRPWFlCOTdyQkNuZw?oc=5",
-   "date": "Fri, 04 Dec 2026 18:34:22 GMT",
-   "vu_le": "2026-12-05T14:30:35.949807+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "BIOMERIEUX Cours Action BIM, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mTnlDQ1ItU3JSbXFCRWtEMzF4WEtzRXRDaWtWeXlMa1dpQlJpY1d2ZzZKdFgzd1A5UFF0c3BNc0NrLVZhVW10R1RYbENMVkcxclE?oc=5",
-   "date": "Sat, 05 Dec 2026 05:51:54 GMT",
-   "vu_le": "2026-12-05T14:30:35.949807+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-   "date": "Sat, 05 Dec 2026 09:55:37 GMT",
-   "vu_le": "2026-12-05T14:30:35.949807+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ERAMET Cours Action ERA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1haVF6Z2RiVmxSd2lPVWdrVXF5bHk2WWFYakk2T183U3EyUUZiMkFuU0ZqUzRRZk45Wkg2VVFJWkx1NmtBOFhZeV9jRHJyeGEwTVE?oc=5",
-   "date": "Sat, 05 Dec 2026 10:24:35 GMT",
-   "vu_le": "2026-12-05T14:30:35.949807+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "5N Plus (TSX:VNP) Stock Could Look Pricey Against Its Earnings Outlook - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdUxsd1JFTFhYUk1oMGdpNHU0elMyV3VHdk44ZFNKTkFKZWVYZnhtSUFJYVlmaVc0RmtDS0tOdTJVZGtILWd1RHM1UlJWeXRBeUdURzlzekpmNmZHMURYY0JkRFVPYVg0d3MyU0xCSzBoZVQxV2Z4VnlSeWJSWjlJVE91U0stX214MUwxTmQ3UVEtejNlQ0gwd0RlRXR6M1ZpWWp4ZEY5Z3BCYUZoRVJvaklDZHVpcXVMbHFQbTZMcDJBTmdueTlyNNIBzgFBVV95cUxPT1hVcHZyNkpSX3h0V0lfZGlkNFdZZTFEZE4xdGN6bUdFQkRDRjAwV01rWHNVSGFfVm0xX0JyYm5ucFN3U3gxWlhiQ1htNk5sc3dzUmFGTUVRNEJBLVVBX3R0OXhGN3BYMm84MElkSW84N3Z2Y1pBdWxpMWp5Tkl5VVozYzBIckdkTURuLTZ5SlhZdWR2aXdQYzg3NG1fck03N0FoZE1VZnJ3UEtsMGhEWm9mTjUzcHExTnBEeld0TW9WNzhRZ2tRa2h1QnJ3QQ?oc=5",
-   "date": "Sat, 05 Dec 2026 14:11:10 GMT",
-   "vu_le": "2026-12-05T14:30:35.949807+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazil stocks lower at close of trade; Bovespa down 0.08% - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON2V6eWg5VGFoLXBhZ0FtVU9LTGJmaUphNWp5QVZHaUREdlMweFh2ZUlrZUdJZVowV0VfWld5TzJNSGFoTHotNnFoR19xY1lBbjM2UkhUR21QZkJ0S3FheHk1QWpLS2ZwRHBzQlhzUEVYRmxoYmptS3JNQl9LdFR1ZHMyUlItV0F0OVdBcjZNYXZZODA2emFoYU9PU3RIUTBQQWc4dG1scFQ1M2dlUVZSeg?oc=5",
-   "date": "Fri, 04 Dec 2026 20:34:08 GMT",
-   "vu_le": "2026-12-05T14:30:35.949807+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "SDIV: Unique International Exposure And High Yield Is Not Enough (NYSEARCA:SDIV) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQl81cVFpcGZIa0JyeVVtZmFrQlRCTnlEd0VmUEtDczdJMkhKeXdudEZDRFNFRjg5MUEyM1lGUGxkeXNKLTNCcUNLYVNTdnlJYll4TjZ5QlR4VDlSM2kyZl9DTUU0Q0M4N2hxOWZaMEt4MkV1dDZVQ2JpVm9nRnNQcDItV25kVjJ3MFlGMG5HQkQ3UmVBdVptcVkzdHVmUDlDU2ExNnl1Yw?oc=5",
-   "date": "Sat, 05 Dec 2026 04:20:38 GMT",
-   "vu_le": "2026-12-05T14:30:35.949807+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Swarmer Inc (Z4B.MU) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZT21MZXV5OGlMcWg5VzNNSzFZaDVodHhWSThCNk90X0tQSHVuNFQ5VzhTT0o4bE1hSHh2R3BISGt6VFBuemV4TzRSSWctNFFQRzNHQWZFeUJuTmZm?oc=5",
-   "date": "Fri, 04 Dec 2026 19:44:31 GMT",
-   "vu_le": "2026-12-05T14:30:35.949807+00:00"
   }
  ],
  "erreurs": []
