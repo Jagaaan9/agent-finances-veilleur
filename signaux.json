@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T04:30:36.114491+00:00",
+ "mis_a_jour": "2026-12-06T04:40:41.135478+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41107.2,
+   "prix": 40950.74,
    "devise": "EUR",
-   "jour_pct": 3.02,
-   "mois_pct": -39.3,
-   "volume": 33.57721582,
+   "jour_pct": 2.63,
+   "mois_pct": -39.53,
+   "volume": 33.72864224,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Marine Le Pen à Rome pour nouer de nouvelles alliances européennes - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOaTFueUZ0R3BVMHlwOXpzVGVFWjFsaFVxbFl5cmVVM1QwR18yeWJ1NVRsVWxTTFhoOUVFNzhGTHdLME5HQ0VnTHgxUzZ3OGtJUV9ZQUVNeHRPQ2pfRGM1MWhOcXl6d1ViRHBQVHpuU2p3Yl80LVFjN1drVEs0bnQyak9XMWNFU0xpeGlmdVZWbmZYWHhHb0I3TmE5T29LZUt2dlRwSzBBNk83MzhFWWJDREU2Z3NYdW9OM2xIMlpvSnNnUnhpUk9CZmpKRVNsMm9Md3lMRm5qa21FZWlqeXozazl5Nk9CaVBXTXBBUVl1blpqbUQyUzdCNmkxLXN5S0ROc0xF?oc=5",
+   "date": "Sun, 06 Dec 2026 04:31:00 GMT",
+   "vu_le": "2026-12-06T04:40:41.135478+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les données économiques décident de l'orientation du prix de l'or la semaine prochaine - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS2NaeVJDbjdxcUFUOWlQSHdfRDEwMjU4N25CSUtaZ2xHX1U0alFvMUxpSmV4cHFoR2RJeWFqa0xPcjBIYnVhSHBnQ0RVNWkxbnhsY1ZOcjBVMHRRNXRIR3NONWtGUnZ5SUJwYzFQYUJBdVlpVXFGaV9oazFnTTJQS1R4dnY1dDRCc0RqT0k4VFUwQjZ3NjEtb2tKY2liRFU2UFYzcW9OTQ?oc=5",
+   "date": "Sun, 06 Dec 2026 04:29:15 GMT",
+   "vu_le": "2026-12-06T04:40:41.135478+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "gettyimages-2254541921_jpg - Egypt Independent",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOTJIdzE4MTV4ZjhkWGEwTld4SXZtU3pvaktGQzBHVVVUOUhTMm8yOXF3dk55S3JYdjM0SExPYl9RT3NsbkZVcnBLSFJoNEkzbmlGckpFTlNZMVByRDZMTktHdmVKX0dHSno0TS1Fa2JON1Bmck9iRWJvU3JfVkxkYURmZ19Mc3hXRTNWbjNpR3VucEJBNlBVN0sxYjZWRTdzQU9oVE5Ya3JSMldlTzN3N055cFdEU2FvSnRvdU5GUU9acUdhanBhV3FwNTVHZE5mNlc4RUJFR3ZSQ2FYa1drTW4zQjNCYS1vLWRCd193?oc=5",
+   "date": "Sun, 06 Dec 2026 04:39:33 GMT",
+   "vu_le": "2026-12-06T04:40:41.135478+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnFENVpBV0UzT05hcUhlMkVRbGYwUFRfNkZJQUcxSEJZblRCcmVlWThCQ01uTjdUdURQNklWdEhWRHNUM3RJWlBfaXpMZklxNXBXNU8wbzR5d093bXhsUWo1dXlwY1RzUklJUk5jX1Y1bHZHNEhfQVdudkl2bFE4RmNwdkFucXlsUjVBOFRnYjVqZ1lSVS05U2h6b3NvMWd0a0VEV0ZUcFhCWTZRN3c?oc=5",
+   "date": "Sun, 06 Dec 2026 04:04:08 GMT",
+   "vu_le": "2026-12-06T04:40:41.135478+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSDhhVnhPX0RfZEZpQmdsaWNad2VZTDZHblJVbGFzRk83NFJvUG5UUGRYY1dmeTlicjVoWFVKNkgtSkZ0MXg5cTY1REY0QWRIVl9aQkdUM0xsZi1ENjFLZzd2TjZwZEs2bVVlUGlRbWFuT09vd1FpdURzdGdsRDVGTFpxLS1vbklOQzYwWEc0WHhreWJBbHhBQg?oc=5",
+   "date": "Sun, 06 Dec 2026 03:30:00 GMT",
+   "vu_le": "2026-12-06T04:40:41.135478+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Best Technology Stocks To Research - December 5th - MarketBeat",
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHVaMjJjRGs1MWJ3NmRlUHNjeWR6Nzg4Z2k2bGJqXzJHV25LNnVSOFM0TmNELWRHZG1NQlozakNpWm8xenBOanZKQmVrUkIzbThCb2hHVDNpSW1Ec2dXMGh5cngyOUFPcGpPSmp2c1JoQk9JMTJuWWJhLTFiaDdBR2U4NWd4eUphLUZVQVNoVHhKRjRhUG5Zek5jV2VwRFB3LXI3b3UweG92Zw?oc=5",
@@ -6433,41 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNHEtVGwtNm9rTEhKcTFFWkFOU0RfS21LODhvdEtYRnZYM0VxSEkxYUlhdVVMMTZ5RFRiUzFJZXBsODlxLXV6TkwzbWtld0dhcDZpcU1NaVpTQ3Q3UFFrWlUwRkJYbU9WYTFiYlkyNHpnQ1N1V3R4YnM3eHpzSVRxMEJGdV9TdmdCNnJDQUZPZFdUZlNoM2dLdUY0TXZkSTBjbExsdlF3OWNvS1lv?oc=5",
    "date": "Sat, 05 Dec 2026 17:18:04 GMT",
    "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 5, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSDFXeFBnYzZtenpmOEp1dmRLNmllbVZqLTB0ajY2RVB1SUlWZktvSkZxcGltbWd1VWdMSkpHTk01Y0lQTElKZVVvWGpwaDYwY2RXUTg2Qk1KaVM5d2ZVaDVxNjMtZnJseFA0NlNIMVJ0SmplUjRMeVY0dXBfMG5rMmQtLS05dlZST0FGTGNXWExvVklnZ0pCMlVudlQ1UGlMZTI3bW9PR2llS1NLUGc?oc=5",
-   "date": "Sat, 05 Dec 2026 16:25:54 GMT",
-   "vu_le": "2026-12-05T17:20:36.784858+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI face à la pression financière : 45 milliards de dollars de trésorerie attendus en 2026, Anthropic prend de l’avance - Hespress Français - Actualités du Maroc",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLTZQNU02empaZ1pPUEJ0OFpHdWFjSGlyS1lDTGwtWEp4UktHNFdGaVh2dFZJQmQyOEYwQWROQUpxUjl5WkJoWEpHYU5HRDFXdXdGR1dJV01LRmxnWmtKZE9yQlhHRUZmMlJwOUJKeEpiX1RjRlY1bTN5SGR6eWxRUTJXM1ppM0kzMTBZVlFYV1l2X21qMm5WTGtDeGVGeTNVbzFjejVzQ1ZDcXkwTzZFcHZ3blBOc3YwblVUUkk5aGhJMFYtR1pIMHE3NFYxX0V4MEpkeUswNF9qTU9xSXo4STB0bF90YlFYaUE?oc=5",
-   "date": "Sat, 05 Dec 2026 15:59:00 GMT",
-   "vu_le": "2026-12-05T17:10:36.105869+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Real estate stocks gain in November despite sharp selloff in broader markets (XLRE:NYSEARCA) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVBqZldxclBnSmU2b2d2RUpvMUI1Rjl5NUVoZy1JdE9KYTBXaVJ0WFhfalI4VndsQVZCMnZQMW95VkFIZ0ZqYUtSR1JERmJNbjQteVpVMHBFMmR4aUEyUTFMRDg4S2FZeVRCdVJfb0hBNl9fTS1PczlPZFVoUEhHQ0VKQWlNY2ZQeFlSazlXem5sYVpKRTgzcGhNeGtLSzMwdGdTclBBUjdxOGxzZklOckFBZDY?oc=5",
-   "date": "Sat, 05 Dec 2026 17:00:08 GMT",
-   "vu_le": "2026-12-05T17:10:36.105869+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Exclusive | Hong Kong yacht economy draws overseas, mainland Chinese builders - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQXZOOXFKdXAtTXVzeEMzNEtCNk92ZHRueVdzQV84eXJnQTlIc0hMVEdnUnIzNDNSMUFzSlF2RG5qREtaOXpQdThaQ1hETlJHTklSUThQdERDMFlyU2FtdnM4NDFGMGlWcGRRNzNCVjhPdHhNbmhEb1NlTktZaHg3VTlyUzdUQzZSeDRqVkZ3WlBINVZZWnVMWjRHeGZEdUlSWWozV1FqRi1UbmNHQ0ZHMjZ5Um53Ym9KZXZwSkwxbDY4TTIzT1UzaU9hZ3VIcFktTFFOQjZ2QU9iY2NRZUswNWtybnF0eEXSAecBQVVfeXFMTkYxUVBMT09kMzhPdzVRQzVPdnJ4SWh0Zm85VXRPeC1aclFTR1NteG1OSm1KNkdOVEhOSTNuS2c3TlJNQVhqejJRaDYxSnFTMzlESTAyTzdEbjdmV2RNeHFIOUVIMWZUREdvdS1EU25ua1NVdVF4NXRXd3YwUnhWRTJiOGFOQ3hRMm1wQUxCNzROZU43TzcwSDYwaGVpWEtTdHhvMzhuZG1aNXplZDI5UHRCOFpWVEpoN1YtVWU1dnJzNjNPSkM4UHpCRF93THdDVVVSZVlBWEE3V3lYLXkxQTEtUjhkakNV?oc=5",
-   "date": "Sat, 05 Dec 2026 02:32:54 GMT",
-   "vu_le": "2026-12-05T17:10:36.105869+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "MarketBeat Week In Review - Nov. 30 - Dec. 4 - inkl",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oR2VjMWd4NUtKZ3JVbFk1OVZ3MTFCd0xfX1dTX0VrQkxwTFVHT0FzbWdDeFIxT01nZkVvZFBPQklWNGtENzlYLVYyZXNzanlhMjBDaUEzdUVPeGRDTUN2ZlFoWWxPRlVaUE5fQ3BwbldFUQ?oc=5",
-   "date": "Sat, 05 Dec 2026 12:00:00 GMT",
-   "vu_le": "2026-12-05T17:10:36.105869+00:00"
   }
  ],
  "erreurs": []

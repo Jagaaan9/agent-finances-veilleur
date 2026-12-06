@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41107.2 EUR, jour 3.02 %, mois -39.3 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40950.74 EUR, jour 2.63 %, mois -39.53 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Marine Le Pen à Rome pour nouer de nouvelles alliances européennes - Bourse Direct
+- [Banques centrales et taux] Les données économiques décident de l'orientation du prix de l'or la semaine prochaine - Laodong.vn
+- [Chine et Asie] gettyimages-2254541921_jpg - Egypt Independent
+- [Crypto] XRP price at Dec 6, 2026 at 12am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin Plunges Below $51,000 on Quantum Fears as Developers Race to Draft Defenses by January - Yahoo Finance
 - [Chine et Asie] Best Technology Stocks To Research - December 5th - MarketBeat
 - [Résultats d'entreprises] Should Earnings Beat Require Action From Permian Resources Stock Investors? - Simply Wall St
 - [Petites valeurs en croissance] NextEra Energy (NEE) Could Be 7% Undervalued After Data Center Demand Lifts Growth View - Simply Wall St
@@ -454,9 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic IPO: $19 billion index demand meets SpaceX supply warning - scanx.trade
 - [Intelligence artificielle] Broadcom Guided $21.7B AI Chip Sales; It Reports Wednesday - FourWeekMBA
 - [Crypto] Algorand Extends Rally to 71% in a Week as Bitcoin Sinks - The Defiant
-- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Audacy
-- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Idaho State Journal
-- [Anthropic] Anthropic Stock Price Prediction: Today, Tomorrow, Next Week (ANT) - Traders Union
-- [Marchés mondiaux] MO Stock Rises 2.79% to 52-Week High of $79.28 - JournalArta
-- [Bourse de Paris et Europe] NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama
-- [Banques centrales et taux] Aux États-Unis, la Fed face à l'inflation et l'"exubérance" d
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is prote
