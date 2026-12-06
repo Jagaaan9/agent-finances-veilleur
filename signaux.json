@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T20:30:36.508596+00:00",
+ "mis_a_jour": "2026-12-06T20:40:35.942649+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43146.05,
+   "prix": 43259.35,
    "devise": "EUR",
-   "jour_pct": 8.13,
-   "mois_pct": -36.28,
-   "volume": 541.91009461,
+   "jour_pct": 8.42,
+   "mois_pct": -36.12,
+   "volume": 544.53858245,
    "volume_relatif": 0.96,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZEJMR0JQRWh2SjBTcjVoVUJ5c0NlREVKWXlUSkpSM216Wm9yYTgxSUhHLTF3NUdDNlNjOWJMS0Y4bUNzX3FKT2ZDb0xuRFhRNVZvYjdNUnIwNFpsUWtBMERJUVgtVVZMWm52TkdDTU53UFg4MzdIOHdDYTdrQXBtMmowMm0tWEVPUG91OG9FYXdJUHB0T2hCNlZB?oc=5",
+   "date": "Sun, 06 Dec 2026 19:54:48 GMT",
+   "vu_le": "2026-12-06T20:40:35.942649+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Opinion: U.S. dollar rally faces a major test as the Fed and a key inflation report loom - MarketWatch",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5",
+   "date": "Sun, 06 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-06T20:40:35.942649+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Michael Saylor Just Weighed In on Bitcoin's \"Quantum Leap.\" Here's What Investors Should Know. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWW1xQXEzbC1UQ3REaEtSNVNvRS01cUtoS3E3ZUs5a3JPWUhSQTRvejNubVF0c09oT1M2Z1BjSGwtZGtBakVueHp1X3M2VlhnUS1naTNtc21XQWd4TVpqaFRDZmdoMDFidDA0TUZReEJCZHg5MUg5eThyNGhFaURDdUlRSGpBaGdNeEJ5YXF5ZG1ZcUZObUgwWWRyRlJSQl9jUUlR?oc=5",
+   "date": "Sun, 06 Dec 2026 19:57:13 GMT",
+   "vu_le": "2026-12-06T20:40:35.942649+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate » - QUB radio",
@@ -6447,27 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIRm9XbWZRRFlwLTNNblNhdG1hVlJKUlhGTTN4NHF2bUNBNG1KNVU0N3N0WERPLUNsTFQ5UnFybnptR0g3ZWVVWHFac3EwbkVo?oc=5",
    "date": "Sat, 05 Dec 2026 10:43:55 GMT",
    "vu_le": "2026-12-06T07:00:39.498947+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Banco Santander (Brasil) S.A. (BSBR) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51MjVBTTRiSjh3MXoxQjE5bTZyTVgwZHJVdDJQM2xwNGM0NnpWMmotUmpJM0RkdlhwSExKNk94dHhxYXdDdVZ1aVFjNkdXN3g5SEE?oc=5",
-   "date": "Sat, 05 Dec 2026 11:24:50 GMT",
-   "vu_le": "2026-12-06T07:00:39.498947+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "lukoil asset deal could yield $3.5b for us government - NewzTodays",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR0tRQ0YtNmlWakt6a2J0VkU1WUFad3FVNHZZek5SeHdJNWJicnRVb01IMk5iUUhsRm9CU21ONjNXc1RCaU9IX3hMVFo4WEdRWHhmMTBvY3BUQWFDRmlnOC1jbGVjYUNZNWpsdGpDamMzQTE0V1QzdzlZSzlOeFRKMA?oc=5",
-   "date": "Sun, 06 Dec 2026 06:38:40 GMT",
-   "vu_le": "2026-12-06T06:50:36.593329+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Form 4 IRON HORSE ACQUISITION II CORP. For: 5 December By Investing.com - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcFV1cGgtVTMzbXJPcDB4cHRUUGhVNTIzYnR6UHB2S2RNbFpOYWRtRlNsazluZndqY09FREpXR29PY2w4eEpTNFhkT25uWlRSMUwyX0JmRldNRm9yX2JUcVNRamFZMEQ2TzV4TzVVWGJyelNOWnBaVGl6QUlHMGUwUXpsYkRxSEFyS2UyWWF6aFBRUDJ5OThNS3A4VWFJRzBmMFR2ZVpNaEdLMkpvdlpCbTBfaw?oc=5",
-   "date": "Sun, 06 Dec 2026 04:06:23 GMT",
-   "vu_le": "2026-12-06T06:50:36.593329+00:00"
   }
  ],
  "erreurs": []
