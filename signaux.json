@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T21:30:36.398475+00:00",
+ "mis_a_jour": "2026-12-06T21:40:34.750018+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43161.79,
+   "prix": 43210.03,
    "devise": "EUR",
-   "jour_pct": 8.17,
-   "mois_pct": -36.26,
-   "volume": 557.38506102,
+   "jour_pct": 8.29,
+   "mois_pct": -36.19,
+   "volume": 559.84417581,
    "volume_relatif": 0.99,
    "capitalisation": null,
    "per": null,
@@ -3671,6 +3671,34 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Tech Xplore",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlRua0FzSFh3QmJIcmdSVFNVNWtuZm9WNEl1cmJzODlPcDhNV2NWaGZlMHRuamdtVmYzckNTbXNRY0tBMmNfUGlvVGE4WFdhNzNSLVBzUTRyV0ZfbjkwUWFkeGRzYkprWUpJRms0bU9zYzBndTRvRU5qc19QTE1PVUxB?oc=5",
+   "date": "Sun, 06 Dec 2026 20:28:42 GMT",
+   "vu_le": "2026-12-06T21:40:34.750018+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic investor wants an AI training timeout, not a shutdown - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9UOHFqekRhLVRTU0x0U2JRNTRyendkU1JlZTZTN1ZEZXNONlJxdzRMWTE5a1hEeWE5eFdWMDRDc2hhQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 14:34:45 GMT",
+   "vu_le": "2026-12-06T21:40:34.750018+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "NIO Stock And BYD Shares In Focus As China EV Tariffs Reshape Exports - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc3U3VnNBTGFzanh3VTBzWS1jNkh5MHNIWEdCcTlURm81YS1SWklPamVyTXlpeWFJU09ld0NobS1XbTVPTUU1OHpzRy1CemR5TTlMcWRnSzlnN0VlTmdJWW00aThDRlhBdGF5UG5qMmx5RFNZZ1FXMUZWTTluWFFzUHhpNjlSbmpPYmhhWTJFRkxudEFrNnc?oc=5",
+   "date": "Sun, 06 Dec 2026 21:09:53 GMT",
+   "vu_le": "2026-12-06T21:40:34.750018+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXzJvaWE0YkVweFoycUNWRWdESHByOUpER3pPZFNHUUpVTFlfM0VJY2xrV3BvUVBmZ18yVVFLbDQwdEtNd0xuTG52YThuZUxzNDE0dHpRVUZDZDdhVm5idlNoUEFHRFkxTVAwd2Y4ZzlEbFlsSXJqd0hRMENSRmN5MEZpMzFyZmxEODU3UGs1MFZvNGFHZTV3UkFlSjhqWEJqVUlTUVhENkxGMzk2RkE?oc=5",
+   "date": "Sun, 06 Dec 2026 19:08:34 GMT",
+   "vu_le": "2026-12-06T21:40:34.750018+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "OpenAI Missed Big on Revenue. Investors Just Got Another Reason to Buy Anthropic Stock. - Barchart.com",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVWdqRHdraGxneTZMZ2l3Zk9fU1Q1bGZYQzJXZmR6U2NnTjRsWTRRaXhlRWVIcUtOQThpdUZCQ3hISHFyaHBKVmM0bmg5TEpaVXFHempJVXNlZVlPQXJzZmZXNGpIdGx4YlB3X1d2bHZVVTNYMGlJNVlTcWtSdVF2aENnRmlMUGxXMmRkaXdRNWc4NU9TUGdWcjJ2MzJPYm8xRHppNjA0Zy1Ja0ZHTG5WRk05ZnVlWUZERVNuYUw4VUFOX3M1T2dkLQ?oc=5",
    "date": "Sun, 06 Dec 2026 20:30:02 GMT",
@@ -6439,34 +6467,6 @@
    "titre": "Wall Street Weighs Impact On DYN Stock Post Novartis’ Phase 3 Failure — RBC Says These Key Differences Could Lead To Better Outcomes - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMHppZFdkUGE4bU5rZUNEUzM0ampickd1YkYwUHJ1ZTdDM2FGQVpfb3ZJck9HZm92R09weHktd3Z3X2JoTWJvZW01ZFRXbDdMaDlHdUNLQ0NfcFZXT1RuQ2xhNXkzTXM0ZU12VDVLRlp3c2xXSnlzOVJLYmdTNVB6cjB3YWJzdzhlSUtJbGxVaks4WlVnZElaRlVJcllFbGlCNUpXMHlFM1N6bWtyQjJ1MlgxNzRGdnc?oc=5",
    "date": "Sat, 05 Dec 2026 14:03:42 GMT",
-   "vu_le": "2026-12-06T07:40:35.843781+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "NVDA Stock Slides To Fresh 7-Month Low: Microsoft Briefly Overtakes Nvidia’s Market Value - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxONVNnajF3ZnhJNTl0UGM2X25sOEw0MV9PWHltTlpiTnR5RDRabHJsaDV0Qzg3RnFSa3o2cmJlUU1yblNvREQzTVMtcnE2d2YzZkJsNVhDOVotcVVFME1tdFltYVBNZ0FnY0ZsaDBVWnlyeHRkeUV1Q3VzaDN3OUZ2UkJUT0Jaa2xyUS1US0NfVEVYMmFDYmYxaXVhMmxxbGp0T3NmODMtelJNaktvX1NHWXlDRE1OY19wYktUOG0wdHd6WWUwTnVvS0ZvbEJqQjFHc3czQV9wUFlkR01zRjllUkNTemd6WmVTRW1ualRKM0VLUVhxMkRINEk3N2VacVgxQllRa0VaMGdQWGhuWVZlV1o0bVNCSlYxSmc?oc=5",
-   "date": "Sat, 05 Dec 2026 13:52:19 GMT",
-   "vu_le": "2026-12-06T07:40:35.843781+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "SLS Stock Rises Overnight: Traders Rally Behind Jim Cramer's 'Two Thumbs Up' Call Ahead Of Key AML Readout - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkdLNjN2dmcwOTNfUnVXanFFOEJwd3hWSEpzVkxrXzdzYlhienYxS0tYRUVTNHYzRW9fd0k0SzBRT2RiTVZWdFpjZ0F6V0Y2d3dNblFpQkNZVmFrQlk4Y0cyeVE4U2tVckMzT1N2RjhTZnpFd3BqY19GdThCQXI1alZaZGpsTjRMdkVyRlQxcEp6Q0V0bHVaYW1WOU4tdEc3WDduckZDbW0ya3cyR0Rz?oc=5",
-   "date": "Sat, 05 Dec 2026 17:48:41 GMT",
-   "vu_le": "2026-12-06T07:40:35.843781+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Marché crypto semaine 49 : gagnants et perdants - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81ZHJSMl9FVnRXT011Y1JTeElkYTc4REQyLXU1Ui15Um9YNXNtb3J3aDJaZVVuN0JaM0I1MHpidHZSVmQ0MzJ0LUdsd1YxTDVZWWZkdkdIektmaFliaDdMOHY0UWFhbHE3?oc=5",
-   "date": "Sun, 06 Dec 2026 07:31:51 GMT",
-   "vu_le": "2026-12-06T07:40:35.843781+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "G2GBIO seeks META BIOMED takeover to secure materials and diversify revenue - Chosunbiz",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR3lXTV9EeUR1dG9HM2pvNWlFSE9hNjV3TW1JV2FGMm1xeUR0emtOcWZaaG1RRF9PVFlIU01HOW1rSUVGUUU4ZmhoZy0wdmlQdDc4RHhVSXVOaWhpbHk2bjFSajdoalFmOFNZWkcxbG5wMGZwdFdiVFF3VnVQRTVIWdIBlAFBVV95cUxNOXBUQTZ1cThXcks2NTNLVVUxN3daTW1vNW1ReXhMX0x5cjMzUkhVNDZiemU1d0ctbk1KY2drTzQ4Nnh6V3N0Nk52S0ZHUmtHMHdmUFB5c01zNU53RFpSZ2FWYlp3WFAzWF8yTXo4d3lGeDhPNWVNQzYyMm1QSEdpR0JCRE5KUzZVRzZoUFFWREEyd2F2?oc=5",
-   "date": "Sun, 06 Dec 2026 07:16:00 GMT",
    "vu_le": "2026-12-06T07:40:35.843781+00:00"
   }
  ],

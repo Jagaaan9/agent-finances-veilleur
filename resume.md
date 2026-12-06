@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43161.79 EUR, jour 8.17 %, mois -36.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43210.03 EUR, jour 8.29 %, mois -36.19 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Tech Xplore
+- [Anthropic] Anthropic investor wants an AI training timeout, not a shutdown - Digg
+- [Chine et Asie] NIO Stock And BYD Shares In Focus As China EV Tariffs Reshape Exports - Yahoo Finance
+- [Crypto] HYPE price on Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] OpenAI Missed Big on Revenue. Investors Just Got Another Reason to Buy Anthropic Stock. - Barchart.com
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - TelegraphHerald.com
 - [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - New Haven Register
@@ -455,8 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’t - Yahoo Finance
 - [Intelligence artificielle] Arm Holdings’ New AI Chip Brings a Margin Test for Jim Cramer’s Pick - Yahoo Finance
 - [Petites valeurs en croissance] Sezzle (SEZL) Could Be 20% Undervalued Following Strong Q3 And Raised Guidance - Simply Wall St
-- [Pays émergents] Want to invest in US stocks through mutual funds? 9 international fund schemes reopen for fresh investments in India - Livemint
-- [Pays émergents] How will US Fed rate hike affect Indian stock market? - Inshorts
-- [Anthropic (FR)] Solutions 30 : six ans après l'affaire, l'impossible tempo long de la régulation financière - Les Echos
-- [Marchés mondiaux] Top Morgan Stanley Strategist Says: Buy U.S. Stocks Now. Should You Be Bullish? - The Globe and Mail
-- [Banques centrales et taux] Les perspectives concern
+- [Pays émergents] Want to invest in US stocks through mutual funds? 9 international fund schemes reopen for fresh investments in 
