@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40521.69 EUR, jour 1.55 %, mois -40.16 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40366.2 EUR, jour 1.16 %, mois -40.39 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois 0.1 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois 0.33 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois 0.19 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois 0.66 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -31.79 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.18 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,16 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] BB Stock Falls 1.02% Ahead of BlackBerry Earnings - JournalArta
+- [Marchés mondiaux] WPP Share Price Rises 4.63% to 418.30p - JournalArta
+- [Marchés mondiaux] Nikkei 225 falls 2.70% to 59,944.73 as rebound comes under pressure - JournalArta
+- [Marchés mondiaux] D-Street rebounds with eye on economy’s strength, bank stocks lead gains - The Economic Times
+- [Banques centrales et taux] Aux États-Unis, la Fed face à l'inflation et l'"exubérance" de l'IA - TradingView
+- [Chine et Asie] Nvidia core partner VSTECS linked to Chinese military and blacklisted entities - TechGig
+- [Pays émergents] AI investment boom faces reality check as tech shares slide - thenational.co.za
+- [Défense, énergie, matières premières] DPC Holdings PLC (DPC) stock price, news, quote and history - Yahoo Finance UK
+- [Défense, énergie, matières premières] Invesco Aerospace & Defense ETF (PPA) stock price, news, quote and history - Yahoo Finance Singapore
+- [Crypto] Bitcoin Hits $42,715 as Quantum Fears Hit Dev Roadmaps - shattered.io
 - [Anthropic] Who Owns Anthropic? Shareholders & Amodei's Net Worth - www.equiti.com
 - [Marchés mondiaux] SpaceX Stock Price Forecast: Shares Slump Over 50% After Listing; Will They Hit New Lows This Year? - TradingKey
 - [Rachats et fusions] Barclays Sees Musk at 56% of Votes in Tesla-SpaceX Deal - shattered.io
@@ -451,13 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] L'Europe démarre son rallye de Noël avant Wall Street - Zonebourse
 - [Banques centrales et taux] Après la BCE, Christine Lagarde prend les rênes du Forum économique mondial - MoneyVox
 - [Chine et Asie] Weekend Buzz: 5-6 December 2026 - www.citynewsservice.cn
-- [Anthropic] AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Seattle Post-Intelligencer
-- [Anthropic (FR)] Anthropic Overtakes Tesla, Hitting $1.7 Trillion Market Cap: But Still Trails SpaceX - TradingView
-- [Bourse de Paris et Europe] Bourse : Wall Street décroche, le monde rebondit - Le Revenu
-- [Banques centrales et taux] Bitcoin : La hausse des taux se confirme - TradingView
-- [Intelligence artificielle] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK
-- [Défense, énergie, matières premières] Tesco Share Price Climbs 1.77% to 551p in Heavy Trading - JournalArta
-- [Anthropic (FR)] Anthropic et OpenAI ont découvert des « faiblesses » dans la cryptographie, mais écartent une « menace immédiate » - TVA Nouvelles
-- [Anthropic (FR)] S&P 500 - Les actions en vue vendredi: Microsoft, Nvidia, Oracle, Coreweave, Nebius, Docusign - ABC Bourse
-- [Marchés mondiaux] CoreWeave (CRWV) Faces Wall Street Reality Check - Yahoo Finance
-- [Marchés mondiaux] Stocks End Sharply Lower on Tech Worries and Weak US Payrolls - TradingView

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T02:10:35.859247+00:00",
+ "mis_a_jour": "2026-12-06T02:20:34.818922+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 40521.69,
+   "prix": 40366.2,
    "devise": "EUR",
-   "jour_pct": 1.55,
-   "mois_pct": -40.16,
-   "volume": 22.20786215,
+   "jour_pct": 1.16,
+   "mois_pct": -40.39,
+   "volume": 23.6466536,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": 0.19,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": 0.33,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": 0.19,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "BB Stock Falls 1.02% Ahead of BlackBerry Earnings - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORmhUUUhEZXhBVkxJaUtEbFQ5emF4T3NGNl9vT2U4ajJ2ZUh5Ymp1R2djR3g5RG0yV3FENU5Nek1aRnBnTlBOU2ItSndpV2ZBbmtkWVdFTU5hMks3S3JlVTQ5dEx1RDJaTE1hYm1Gc1RhTFRydm5QOHpxS2x3RU5MSm1rdlF6YzZKaVMyN05XWnRTbTZ1dmpfWVBPcmQ0eF8xWk5fYw?oc=5",
+   "date": "Sat, 05 Dec 2026 07:57:25 GMT",
+   "vu_le": "2026-12-06T02:20:34.818922+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "WPP Share Price Rises 4.63% to 418.30p - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0x6RHZpUXBqX0VLYjhRZzNZRVQtOGttcDlNTVZCeGs4WUNpTlFCS2lkS3pvVW9VT2gyMkJhQ3BXc3RPQi13ZnRxdzdPOTNYSF9kSWNTTFZGR0VFRlF2N250ekN1WmUydEZKNG11cHlURDU5MFl4SWh0MGF6ZGc0bEt3UTRJZHRoYkhzaUVIUW1Xa0YtVDg4N204ZTZlTVBpRm81SmQ0M3hGUQ?oc=5",
+   "date": "Sat, 05 Dec 2026 02:38:51 GMT",
+   "vu_le": "2026-12-06T02:20:34.818922+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nikkei 225 falls 2.70% to 59,944.73 as rebound comes under pressure - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUjdEcmQwQ1h0cjAwdkdCbC1leS1IREpSOVhVSGEtNHlYci03QzBwMWRBRlI0ZUhPakU0SzFYV3pGMTM3SWRoTUU1X2dZSUdsVnh0TE1WM1dhR1ZPNTZ1UVhOVnpvSkhhb3ptWGllWTBlQVgtUmRjNEFjeVhwU2J1M0M5SUNUTmIwSmNsNjB0VU45Z2pXS1JfS1BkNjBrdzZ5ME9kYkduQQ?oc=5",
+   "date": "Sat, 05 Dec 2026 02:26:53 GMT",
+   "vu_le": "2026-12-06T02:20:34.818922+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "D-Street rebounds with eye on economy’s strength, bank stocks lead gains - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkpRLTF5QXk4RWFNcjhtS0liQkd6Q3dqWE40SUdwSHltVS1QNUlXdDN0MXEtQjNXZExTUFgzMEdPcXJ3TnBEZDZwX2xoanpOZ0g0MjdjWi1TaE5EOFNhTGpPX2Fham55XzhGUDBraWt1Zl96MDNhMW5QclBjRTR2bENBTTdydWs3ODdsekNvQTlNVTFGOF9Yb0RLeGkyTWNrUFotc2E0S3FZazBMZ0pqWXp2MkNGSGZiTWJDY0E5VDJaUE9hVWEtY2JzN3V4Zms5ZDFpTE1vdHRVQmxM0gHiAUFVX3lxTE5HenplQm0zTlk2b1Q3MjFPOGJRREdSa1ZYVnZoSVZjdF9NcWVJTWVjajRvX1lBc3NQbTBGYi0wdjBhMUJMS01sWl8wS1E4dUU2OGwwM1ZhZ3UxbUh2dDBqMml5WkI4eGNtRjRzS0JyVE92Z2dXWkJ3YmdMZmNaRDlzQnQ0OWc0NHdQYU5pTVJlQ1hFNHZXNkJ4d0RGdW93WmJOZEdUVlZsYjlrZmItZFpSU1ZTdDgxYjZjaXJwRUlEOFJwNHg1Rm1meDFCaU51LWJhNWZPY1VndVhKM1BVM2dpOHc?oc=5",
+   "date": "Sat, 05 Dec 2026 02:22:24 GMT",
+   "vu_le": "2026-12-06T02:20:34.818922+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Aux États-Unis, la Fed face à l'inflation et l'\"exubérance\" de l'IA - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3UkprWTV3R2psLXlFUEhHRFNxQTdHT3Fta1BJNDlQajMwamlBOW9QTG9ha2FwT2M2UHFKOE9Rbl9WeDNfckNONnhUMXJsN3BvSlp5ZmxMWlBNT2padEhMa0ZSaw?oc=5",
+   "date": "Sat, 05 Dec 2026 23:01:07 GMT",
+   "vu_le": "2026-12-06T02:20:34.818922+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia core partner VSTECS linked to Chinese military and blacklisted entities - TechGig",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQkxTbHRuS05tR0RJcWVraE8wbFh5UGdnWXRSeENrMTZNOEllWEhrdngyeTE2Qkp4TWpEbGQwWVY5ZGlleWFXT0ZpLWdVc2ZEcllJakJTdDBVbVZQLUphQndKT2VKZnZpWE12TFNLSWpOLXJyaHRNYzFUQXJLREVKMHdsVnMwZk5pam5FeDZpWEdzUTI1T0VCX214OTZuVUx5U0dab1VucFktdmFNeVRQTDFsSmdXRXJ6ZkFxaURyQTFhcHhE0gHEAUFVX3lxTFBCTFNsdG5LTm1HRElxZWtoTzBsWHlQZ2dZdFJ4Q2sxNk04SWVYSGt2eDJ5MTZCSnhNakRsZDBZVjlkaWV5YVdPRmktZ1VzZkRyWUlqQlN0MFVtVlAtSmFCd0pPZUpmdmlYTXZMU0tJak4tcnJodE1jMVRBcktERUowd2xWczBmTmlqbkV4NmlYR3NRMjVPRUJfbXg5Nm5VTHlTR1pvVW5wWS12YU15VFBMMWxKZ1dFcnpmQXFpRHJBMWFweEQ?oc=5",
+   "date": "Sun, 06 Dec 2026 01:20:29 GMT",
+   "vu_le": "2026-12-06T02:20:34.818922+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "AI investment boom faces reality check as tech shares slide - thenational.co.za",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEFnTk04bVpCSkVjTXFSYl9XNFBPWDF5NHJaaElxei1JcEplcWZpY2JWUkRRdTRtcnB5UzJTZ3RIMXRJcDk5UmhxY1A0eGllbmNfcUxZZGZiTm1lVmRSWmRENmZVc3dxVmpYQVV3RXlIYmtyMUVyb2FOU0xLcXhoZ2F3bldWcGRvT25XVm9WZGllTVB4SC1HbWsxMFBGWTBycnZhVQ?oc=5",
+   "date": "Sun, 06 Dec 2026 02:07:58 GMT",
+   "vu_le": "2026-12-06T02:20:34.818922+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "DPC Holdings PLC (DPC) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91ei1zbEdQY1c3T0FEOG1iN0tsbklXUVQwQktHOUlqNERSWkI4T0tGbVZROUhYa09SQXk2VDFqRDJBYzNSUEFOdFJLNHA2Qk9i?oc=5",
+   "date": "Sat, 05 Dec 2026 12:05:58 GMT",
+   "vu_le": "2026-12-06T02:20:34.818922+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Invesco Aerospace & Defense ETF (PPA) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1pa3c2S19QekcyYVg4VHJwVEJRSVZ6OGhvMllaamdFTjVGNUJPeGgwVnFqdnVFdU9QMkc2TUpZWmlaRmlKdnhLaWNkRWtSeHEw?oc=5",
+   "date": "Sat, 05 Dec 2026 12:40:47 GMT",
+   "vu_le": "2026-12-06T02:20:34.818922+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Hits $42,715 as Quantum Fears Hit Dev Roadmaps - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHBfdUx0TkFQLVVkQ2RXZF9Tc0pOd25UaEI2U19EN2FBWGhOU3dvRVFsaktLQ2liaV9ualBnUzZTYmx2bGFpbEVnTDhiTEU0SEJCQWhpcEMwc2FpZHFjUWFGQnloTEtnMThHRTZpNlZtdVFvd2hXNkZubzFIRlVSRXBfUW81UzZvUVR0Xw?oc=5",
+   "date": "Sun, 06 Dec 2026 02:19:02 GMT",
+   "vu_le": "2026-12-06T02:20:34.818922+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Who Owns Anthropic? Shareholders & Amodei's Net Worth - www.equiti.com",
@@ -6398,76 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPck5fa0JQRVpyTWNRWElWWWowT3dEUFNvQmtCSnBOd05uNXdkUUtPRHVvTko5N2h6R0RWVTY4N0lsckE2UTk2d1RSZmpkcTdHUkt6OXBhaE95Wm4tbzc2NWU5bnpfTmduUDh1ZWxfNUxhV2lZNDhqaFNKTGpBSVhvNEF6eUlZVml6UVlGeTVrMUcwQVczNU1JNw?oc=5",
    "date": "Fri, 04 Dec 2026 20:45:02 GMT",
    "vu_le": "2026-12-05T15:40:39.797654+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Signs a GPU Lease for Up to $51.3 Billion in AI Chips - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcno0MG5CX1VmUVBsR20xRkFWaDItZGdlbnE0dktyWFpHcUU1WEkyWVM1WG52WklWbDNoc0JTRTJPdzhyOHBoa2pVSmVBSHY0azVkbUtiUXVzcTZkakZYeTRoeU5DSm9qWmhxR0lXZzVLTUZLZVRjX2RkNjdYWG9lWlJnbnI4eDFhS21aZmNCZmVINDlNOWNYc1FiQjJSd2RGcEwwTW9R?oc=5",
-   "date": "Sat, 05 Dec 2026 15:28:00 GMT",
-   "vu_le": "2026-12-05T15:40:39.797654+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Stocks Recover as RBI Delivers 50-Basis-Point Rate Hike to Combat Inflation - Tekedia",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMjRNbklPSWRmNkJfNnkzZk1xRUh4NlFySGxVVDBxU1VheURCUDRHVnJPamphQzBYQjIyTUMtaDFrZU9ZTTdKd1BJd05BRzMtNi14X3p3M0tyZFVxUXNtQjE5ZTRScDIzZk1qejFJTHQ4ZHRHWFJ0OUR1OUZMaWRmNmVVWEZpRldSVEdCNGF2YWZCUVpqX1RMYVpxMXlTMncyT2lUeVZpdEZPMWM?oc=5",
-   "date": "Fri, 04 Dec 2026 21:55:50 GMT",
-   "vu_le": "2026-12-05T15:40:39.797654+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's What Anthropic Stock Is Really Worth, According to the \"Dean of Valuation\" (Hint: It's Overvalued) - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWVB1RGt4dnhzTmdkR21NUEF6SWg4VDhuMm1Ecm5CSnlMX3FDWlBkZHFqWVppZU01TDd3SHJRdndOZFBxZmxLV00wcFQzS2pKRkVEZzZMMmNkUzIxenN4NXdzVERnbmo2ZFVRM2VvU1VTVHFna2tJTHZkdGgtamtYNXdZRmhiTmY4SENoc1FtcllONDFEX1lLMm1fa19VVjN4eWF1OGJKQzhpRFVCbElLOHoyLU1sbjA5RXBJcEFsdmhfUGVHLUpMTUh4ZTBaWE1udlhfQUJVelpSQTVDZVhNUmlVdjJKN2Q1ZHZMZzlvWHYzdklTdXB0b0dmTDFLWnNqWkJsRHJ2cTJRRWttMEJjY1JsYTI?oc=5",
-   "date": "Fri, 04 Dec 2026 18:29:03 GMT",
-   "vu_le": "2026-12-05T15:30:35.326458+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Storms Into the Nasdaq-100 Index - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE00ZW02bk5xTUtVN3NXWm8xUl9qamI3aHJpZXdtQzd3djR2ejZhVFFwYmVnYmtUdlNwVXJ3akdQbzJUS0t6a1BvZ3FHU1VlMDAyYlBBV3RGalhramM3WFRlZy1yX1V2My0xM1hKNjh0VThjRGE5ZWt6dG8wQkVhMTQ?oc=5",
-   "date": "Fri, 04 Dec 2026 17:29:17 GMT",
-   "vu_le": "2026-12-05T15:30:35.326458+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Qualys (QLYS) Could Be 24% Overvalued Following Raised 2026 Guidance - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNekU4c0xORW1vZU1JbjdiWnhHQ1JlUmtOV2FuWU93Y1VCbXp1NVo4N21DcXQ5V09zWGw0a1A5d2lBN21uNDNJQWZWRGwteG5HT1RsRzdhLVhYeXdZVjg1d3hBdWwwNEQ5NkZvWXRGZkQtOEROd1BKLTZQWUJZM01MUmVKRXEwVzhVaHVSNDFfSlVqc0E5U3JOZE5TQnU?oc=5",
-   "date": "Sat, 05 Dec 2026 04:16:00 GMT",
-   "vu_le": "2026-12-05T15:30:35.326458+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "US NFP Data Shock: Trump Demands Fed Rate Cuts as Gold Rallies - SMEStreet",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2VLNFRWLWlqekdFSlhlOEVuVVp5VnRGVmN4Z052azNyV2ZVSDlEZ2ctRjlycVZiMVIxUy1RX28wTWRQOGtuMHpFWmlROFVldmdMaGtzUFV6SEE5VmdqcVVZM3hVWUxxdEZoTnhtbGJ6Vi14dGMzWEhaNUh4OWwybXpVS0hnTGdmQ1o4d0JGOXVNTWh4eHd6RTYwdG0zMG_SAZ8BQVVfeXFMTWtlSzRUVi1panpHRUpYZThFblVaeVZ0RlZjeGdOdmszcldmVUg5RGdnLUY5cnFWYjFSMVMtUV9vME1kUDhrbjB6RVppUThVZXZnTGhrc1BVekhBOVZnanFVWTN4VVlMcXRGaE54bWxielYteHRjM1hIWjVIeDlsMm16VUtIZ0xnZkNaOHdCRjl1TU1oeHh3ekU2MHRtMzBv?oc=5",
-   "date": "Sat, 05 Dec 2026 05:22:32 GMT",
-   "vu_le": "2026-12-05T15:30:35.326458+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Arxis, Inc. (ARXS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yNmxRNVUzMktYX3g4QkpyaDAwRFFoemJXdVVjODJMckhON3dyNk5weXg1aEMxS3FRa1gyX1RHTU5ySVZwU3ZqS1VxX21YZUxJZkE?oc=5",
-   "date": "Sat, 05 Dec 2026 07:41:27 GMT",
-   "vu_le": "2026-12-05T15:30:35.326458+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Nears $40K as Crypto Liquidations Swell to $4.34 Billion - Bitcoin News",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRjQ4dmRrZm5nYlRuYUJ1ZWhQX3BZemUyd0NUN0lFQkFkRktGTmdsQVVBUXhGZXhqOE52aFpZeWxmc21mUlZFcmJheVF4dmxFX3RQWVFPdG5Gb2dURVpxUnFtTDZWc2RIVzhPMzRJYW1IMDk3NHVhb3BXNS1UUUJmMTFKaFQ0aDk3ZlZJckRYVTNpcnVuM25GQnFETFp6M3VNYkx6eVVSenBudzZKR0E?oc=5",
-   "date": "Sat, 05 Dec 2026 14:10:02 GMT",
-   "vu_le": "2026-12-05T15:30:35.326458+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Did you miss out on the Anthropic IPO? Here’s the date when history says you should buy in - Business Post",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEFVQ3pYMTk5N3VqM20xZ0lqem1SdnBqNE5BQlpvT0k3ZzNDdVBnY0VnRDZySUVyb3NrdElmUGZEUjBtNkZZYUxiOXZmTHJKc1I4U2FmbzQ4UlZpajE2RDAyRGxHR2YzV004OGl0amhab2Npa0k4MjVYVTFUbUdKQzg2aHVwemkyTHA3Uk1WdDZlNGxtZU9wTGVvalZVZXZWclB4X1VrbkxpTVRmTy1wX3BINXg1WWhqbWVIc1Q1RlNoeGs?oc=5",
-   "date": "Fri, 04 Dec 2026 18:32:15 GMT",
-   "vu_le": "2026-12-05T15:20:38.221660+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes ouvrent sans élan - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLTJ0RzgtcHlta2Z2M0ZwNmtFeG5LMGVabS1raGtJTWs2YUdwRVMzVVZRQUF1cHpQN1VUUEs3eXNGVllGaEJ0VThLQVRVZkxWU2pyUzZFVHUyZUZVRGhnNU5ydXQ2TjdFZjlSYzBaUzh6ZDRaSmpUQUM5WkNnRTh6VzVqWjZRbE1SdVlBdXFEN1FzLVdOZ2JJVjBhNTYyZmNrTmVGbEJZU0NMT3MtV1FCVmV5UVRmb2RHdnN3OVFSZE9sUVBjWXhpcWpsZGZvMVh2NjhfN1RlUXU2MlFqOFp0cA?oc=5",
-   "date": "Fri, 04 Dec 2026 20:13:00 GMT",
-   "vu_le": "2026-12-05T15:20:38.221660+00:00"
   }
  ],
  "erreurs": []
