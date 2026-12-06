@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43397.68 EUR, jour 8.76 %, mois -35.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43224.79 EUR, jour 8.33 %, mois -36.17 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] United Parcel Service slips to $119.10 as $119.13 caps the rally - JournalArta
+- [Chine et Asie] Promising Chinese Stocks To Follow Now - December 6th - MarketBeat
+- [Petites valeurs en croissance] Voyager Technologies (VOYG) Stock May Be Overvalued As Sales Premium Persists - Simply Wall St
+- [Défense, énergie, matières premières] Defense Stocks To Watch Now - December 6th - MarketBeat
+- [Crypto] Dogecoin price on Dec 6, 2026 at 1pm EST Crypto Prediction Market - Robinhood
 - [Pays émergents] Dangote refinery’s MSCI inclusion: A new dawn for investors and Nigeria’s capital market - TheCable
 - [Pays émergents] Corporate bond reforms need policy credibility and deeper market access - Business Standard
 - [Crypto] XRP price at Dec 6, 2026 at 1pm EST Crypto Prediction Market - Robinhood
@@ -452,8 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] nLIGHT, Inc. (LASR) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Pays émergents] Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com UK
 - [Défense, énergie, matières premières] Elbit Systems Ltd. (ESLT) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Défense, énergie, matières premières] Invesco Aerospace & Defense ETF (PPA) stock price, news, quote and history - Yahoo Finance UK
-- [Défense, énergie, matières premières] Trump’s Pentagon Eases Its Ban on Chinese Critical Minerals for Defense Contractors. Bad News for MP Materials - Yahoo Finance
-- [Défense, énergie, matières premières] Nuburu, Inc. (BURU) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’ - Yahoo Finance
-- [Bourse de Paris et Europe] Daimle
+- [Défense, énergie, matières premières] Invesco Aerospace & Defense ETF (PPA) stock price, news, quot

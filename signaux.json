@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T17:10:36.625018+00:00",
+ "mis_a_jour": "2026-12-06T17:20:34.928558+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43397.68,
+   "prix": 43224.79,
    "devise": "EUR",
-   "jour_pct": 8.76,
-   "mois_pct": -35.91,
-   "volume": 461.04317568,
+   "jour_pct": 8.33,
+   "mois_pct": -36.17,
+   "volume": 465.118233,
    "volume_relatif": 0.82,
    "capitalisation": null,
    "per": null,
@@ -3670,6 +3670,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "United Parcel Service slips to $119.10 as $119.13 caps the rally - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUlNpVFdYcHlnZzVFbGdjcUNtVkpKbmVFVFRXTTZaelRjemVjX0lyem9acTZYLWFVQkp2VjNiTllLYkMxaURYbEd2cWJidzAxamdWdWJNOXFab0ZVT3AteDQ0RjNwTUVJaFpvZ1h4a0hRNHFYN2NBMFFYdW4zWEotdnNqbDZQck5CU0ExNFBhVHFmZmRpbndQZ1VWVVl5LUU5UHZz?oc=5",
+   "date": "Sun, 06 Dec 2026 05:12:51 GMT",
+   "vu_le": "2026-12-06T17:20:34.928558+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Promising Chinese Stocks To Follow Now - December 6th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYWpiODhtb0JUTWdjRS15amxKRkJjdWRsakxwUUM2dzhrVzNLQjcyUFNZSGMwUE5JWUJoajVIN2o2NVNBM25nZ20yMV8xRGdYclhKbE9ZQzFlWk10dC1NZVlMV1l1dHRacHN3SFF6U1JiWmNmMlJXaXJnSk1NRF9BZTJMY3FZdnIyOWs1ZkREUF9ER2k2RWlaMHJsT3BxWEZiVlZnYlpJUmNzNDN5enBN?oc=5",
+   "date": "Sun, 06 Dec 2026 17:17:57 GMT",
+   "vu_le": "2026-12-06T17:20:34.928558+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Voyager Technologies (VOYG) Stock May Be Overvalued As Sales Premium Persists - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZmkwMGRwN1pqa3JoWU9pZU5pTlJTY21QOUdUN09QdFc5aHBGbzVENnV4a0x5UHllbWQzWjZiZ0NLTU9PdEduTlNzMTJ3ZTZuNy1WN3hHWV9nTWRWZGFZdTFuVzlRMUMyMHFHWkJjLWdGZ2g5WTZ0QmxDc3AxSG9ySFN2T3JYVFZ2UzdKbVZYYURnZDRCbEN5eGd5NjluVHdteHQ4akNoTFQyMUp5TU1QdERhci1BUnE4S0tWamNjRmdCRC0xbV9qRldGX3Fld2M1Smw0Mmh6LUNTQdIB3wFBVV95cUxPTnRkUlhQSE41SmtFTTNNbnFoc2ZFQ3NkZ25CTGVaeGdZVUVzcEtzRU15TnBsSHNaaGVMUlIyZ0kxbFZObjIwTzk4UTdDVlZTMGNxNkNxMmhuR1hqNW1yeExvaDFibXFqTXZuZVNJbnJGUGVaM1VJSVZaa3VSRHNRaEtjai1OcVVtUEF3ODN2M1JUQkg2UHVJTDBFLXBOby1HamRNM2tlbEJldlRxdG5qcHpJQVJlS3oyb3pwS3JuZXVtMGxpT0FHUEJ1QkpMdzNHVXNLZHF3RzFTQ1RnTF80?oc=5",
+   "date": "Sun, 06 Dec 2026 17:11:39 GMT",
+   "vu_le": "2026-12-06T17:20:34.928558+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Defense Stocks To Watch Now - December 6th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaHhMVnZxZkZmMnROWHRMUXFnMHB4dlc3cFVpdEcyOHR3ZDFjLVg0NHdaYWNsVzJZVkN6YVFDUVBMMmFpdTZkZjBNYjB5ZUd2Y2huc2JQZE44MXpIazRUZVA0cG1CZng2TDdpdEtvRlJxWjRKRWR0RGREOXZhTUdrZXdJRzVyS0taMGZPZmM4LUFBZGh2RndKOGJfRTRYQnJq?oc=5",
+   "date": "Sun, 06 Dec 2026 17:17:57 GMT",
+   "vu_le": "2026-12-06T17:20:34.928558+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 6, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRndfV0p5SHlhZFNFZGxkNjVLVzdhamlvVjczVkVBWEgyUTdQNG05WmRIVnhaNW9Nakx2bnVXenRaZ1hLQ0MxLXJiQU1IRmJwLS1HbERMYzRXZkI0UFdFb3k2SnBOR01jWG1SNm9OcnRMeWRBZ3Q5Q051WHdmTzRkMjNuQWwyX0w2RWxLdGI3eFNFaGVqVk5IWE9WaEZvS0VoWThTcFY5cnYxOHhJVlBtNDUydw?oc=5",
+   "date": "Sun, 06 Dec 2026 17:12:13 GMT",
+   "vu_le": "2026-12-06T17:20:34.928558+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "Dangote refinery’s MSCI inclusion: A new dawn for investors and Nigeria’s capital market - TheCable",
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnlvYWcxckFLb1V2cHdTNHhfakQtTUhFOWZLbXFDUmZBQWREelZla1pYWHgwOWU2TlBaUHpKWWhLclZMUFFwSmJac1RiNWFuU3BLVHNQNmxXdnZ2WjVCMXVQSFVaWGprcTI1Rld2akl6UWk1UHVNSDdFaFJmTnRFZlFTRjVRMndadGFUM19VQkZSV05wYXNKOVpPakVDeDVmMzQyRUw1b19icU81cDVJ?oc=5",
@@ -6432,41 +6467,6 @@
    "titre": "Les experts prévoient que les prix de l'or continueront d'augmenter après une semaine de forte reprise. - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXVxSGVpVlo3Q1Mwc09aMUNwQ1drbW8zQXB4XzVzT2tzWkVXVWU4b3U5RkVPYUp0bm9aNjZHMXFIUE0zTG0tOEdaMnZZRk52LVo2ejE1NGdzSTdMT1VJcmp6empadS13a3BoZWIwZmxRdkM5Y2FFUThteEx6U1ZnN0N4aVZ6S1FKbGNDS0JfSktwYXY1azVB?oc=5",
    "date": "Sun, 06 Dec 2026 01:48:14 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Yearender 2026: How Paramount’s $110.9 billion Warner Bros takeover changed Hollywood - شبكة تواصل الإخبارية",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5ZWZsRlBQeHR5by1rcDgzbVB6dTdFUGJwcmdaS2RJUVVnNEFsWU02MEVYRGdkWE5jN3hpYXVBSjh2eG1NcGt5ZjR5V01fTWhEdndV?oc=5",
-   "date": "Sun, 06 Dec 2026 03:23:07 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Curaleaf Extends Aurora Cannabis Offer to January 25, 2027 - Cannabis Aficionado",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQWJJc0lHWTNtNEZpTGQySWxvbWhlazdMcmhzZXBIMkpTTko1dnY0THVpckp5N0g5cE82ZzRlUXpVSlJhaTR5ODJwMERLWlZkcUhrVnNHR1JaX1BaSHVCbHZUYkxqMkVZTVRRRVktb01QcndwWklQSGhGY0daUWdUX09ISQ?oc=5",
-   "date": "Sat, 05 Dec 2026 23:48:07 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Bullish Picks Solana, Aptos and Ethereum for Issuer Tokenized Shares - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkhCanRvblhEU2lRcGVaazMyMGl3MVpmdF9qcGtMdm9MYlktT3IxTnl4cVRrdmdXY01EUncwenVmSzhPZGpUcF9DZTZFUWFhOFVIeEpjdFVOWWloX1JiUUduRmZyRHRDbzRPelhJWDRLNGZldDVidG5OY0kweFExYlk1M05zUWc4SDF0cHU3SXVWZw?oc=5",
-   "date": "Sat, 05 Dec 2026 20:19:25 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Is Earnings Beat Altering The Investment Case For Northrop Grumman Stock (NOC)? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0xqTmMzcHNlLXFsZzFuWHNZcGJIdENxaS1XVmx4WW9SZkl5cGczQjJiUm5VNVJrVV9SeEdlbF9pZmpRV2hwQk1KNWFuY0xmanJYUUo5cXhoVC1POGx3ZjJWZHFoSW9zVFRuR2lwQ0QtRVZRekN1Nm9DZU9KcElrWUVQVnBHckdKdWltLXlJaFpWY1RYcWhidV9sVDM3dzNLal81Z0dB?oc=5",
-   "date": "Sun, 06 Dec 2026 03:14:00 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Marvell Beat Earnings but Fell After Hours - Is MRVL Still a Buy Above $226? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVHdjZTdORnJKMnN0Ql9TeFhVZzZGTGNwWFhhb2pLVTNGTVMwRmdFZjk2QlJSNG5ta29tVDZ6dEpSS3VnQ3BrQ3g2cXJBT19VN3ZCR3ZPazdxQlVDQWdyeE1FRmM2c0RfZ21PaU53NzVNQkNvWEtqQ0N2WFRuRklLdzdkS2Z4Wi1mWlBIQUthYnJWY09LSnZ6SDhmRS1WVzBkcWRhN251MmVsTUdjRjNYbjR3Z0hVenJfYWFJa3VuY3pFRGs?oc=5",
-   "date": "Sat, 05 Dec 2026 15:34:55 GMT",
    "vu_le": "2026-12-06T03:40:35.042518+00:00"
   }
  ],
