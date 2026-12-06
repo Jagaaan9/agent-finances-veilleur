@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T14:20:35.078619+00:00",
+ "mis_a_jour": "2026-12-06T14:30:34.755465+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42593.04,
+   "prix": 42544.94,
    "devise": "EUR",
-   "jour_pct": 6.75,
-   "mois_pct": -37.1,
-   "volume": 369.86657866,
+   "jour_pct": 6.62,
+   "mois_pct": -37.17,
+   "volume": 373.30759876,
    "volume_relatif": 0.66,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Rose 7 Days in a Row, Up 53.8% From Its Low - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR2hUNVp0emk5WHYta0hrX1VXTkItTXFVSXVqbHZvcW9xZFRZazRJckw2ZU9kWGpkR2dWUUFNTjRRSC1NWlZ6YnJ2NE1TV2daQWpoUjRyWGZaX0xhUjZwak9WanJ6MWpZZXYtaGxCdW51MHBvZVdBZ0VtX3VXajNxMVAyTjR3TXR4NnV2X2tR?oc=5",
+   "date": "Sun, 06 Dec 2026 14:12:50 GMT",
+   "vu_le": "2026-12-06T14:30:34.755465+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Share Talk Weekly Stock Market News Review, Sunday 6th December 2026 - Share Talk",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTEQyVE1DdmNudTNRWEtZVWFvQWF6MzZ6b0JVTk1JbFVFLVBhaVM1R1J6ZlN5Z3lUMzRlUV9KZXd1dE5KOTN6SmR3TTVRWDZJMS1KOUh2VlpYYXNyS2otVUJFd2d2blBxOEpTUnRiNTRlT1M0YUxqQnhlanhrMldtVDhTN3ppdWs1cGltTFhJZUdUSV83dkdUN3hUTQ?oc=5",
+   "date": "Sun, 06 Dec 2026 10:41:15 GMT",
+   "vu_le": "2026-12-06T14:30:34.755465+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l'épreuve la fragile reprise des actions américaines - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaNkd5b1dDcjFWU1JMLXlIY0s5QXBVdkV6aGR2WUJKSzdmRUlGTGZXb1Nhai1SVDFLeXgxVDFlbUV0dzg1QnlfVVBITC1yOWtRQ2NNSThjcTUxRjF5ZGZ6M1dPTEt6VGVna1NWYnFOalRCV2ZucmJJ?oc=5",
+   "date": "Sun, 06 Dec 2026 14:01:01 GMT",
+   "vu_le": "2026-12-06T14:30:34.755465+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Opinion | Why UK and China are better off cooperating on financial services - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzdWR2ZDMGI3YWwxMTV5ekFRX3QyN3g3NlRfaTZLZmpMN1pDWF9SSTFFd1FPbXZweGJSSm1FZlY3dURtUnlZbUJUZjBGa1U3cHhBbU5Ra0QyazBUalM3VFk0Wkxab2FES0hHZXg3Yy1aUDZVbEliNnExTUUwNl9MWG5XcTlGUFNLVmNUWDRHY0JKUDNiNi13UGdYaTZDSHlBWlF3cWl6azgxME1TZWFPcV9CVzUydG9G0gG4AUFVX3lxTFAxWFRfVmZIb1pfN0txZ0Jjdi1va2dTYzRnTC1zNV9ka3NXMVhHcTVZYnVLY2M0b1IwWU5BeDFISE41SzRXa1o1cFo5ZjM1YU54RFRwMkphV2xVRHdkMkQ5R0ttRWtQSVJyTFhaOEZnNlBJOVhtN0N6VDExd2F4Y1hPYngtMnRSQmw4cWpjYmFMa0g2RXBCZ0dRUk01V05OeDRaMmE4QzV6YVpPY3F6dWZnVWpDOW9EeUk?oc=5",
+   "date": "Sat, 05 Dec 2026 21:30:08 GMT",
+   "vu_le": "2026-12-06T14:30:34.755465+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Follow the Smart Money: Billionaire Investor George Soros Was Recently Buying These 4 AI Stocks - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdTYtZWpLaFc4MHVoNElPQ2NGN1JIZC1EeGxiSlNmclN1Si0zMUZwbEt3UFI5OS1LWkxtTVctdEJfN2RlRWRKRWhDaVI3M3BiWldBMnRtcjBvYkFOc3pLNFAweEcxSldMOEZMcUJVSEpnbnI2dWdMTXl3bmFCYlIyTm5Bb2p6N2xlVGM1TTJNTDhJb1VPSVVZZnRvX0NJYmUyRDZfUjd3?oc=5",
+   "date": "Sun, 06 Dec 2026 12:40:02 GMT",
+   "vu_le": "2026-12-06T14:30:34.755465+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSXBpTVZ3cVE4VVl5RExpekdpSEZiTkswZ1lFczR1cDFVaUFLZkpsVU90WV9YQ3FxZ0RDRWNscXZxcFpkZ29malhjTVd1Q3pXTk5SNXg0Z1lsMUZnRGxaVzRHSTZQZWV4WjBuTDdiVkpHRWJvSUNFeGhhclF2QzljT0dHR2FWZk9wVHR2TVRWb3NqRTBPREFWbW5oSF9PbXgzUEppTjBrMmVsSzVTZElVREhOSjd2Z2hEU0lnR1FqSll6R2ttSnhVV0RwZXgxMXp3Sy1SMFpB?oc=5",
+   "date": "Sun, 06 Dec 2026 14:22:01 GMT",
+   "vu_le": "2026-12-06T14:30:34.755465+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "La semaine à venir à Wall Street-Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l - Boursorama",
@@ -6425,48 +6467,6 @@
    "titre": "Le prix de l'or mondial se redresse mais la Fed et l'inflation mettent à l'épreuve la dynamique de croissance - Laodong.vn",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkFvRVBxTlA4SlJVVVQtamVRcWZxeEt5OXpUQVVWeXJUSW1ISGh5ZjdIaEhheWVjdjJCeXJBLWtqeVlod0RUY3NwMFZSbGk2NVE4aC1RRlhBLVVHZk5PWUgyRThNTTg5QVEta09OWkpXcFZLOUdGMDhod3FwRVVOVEluZ0hnSDF6RlBGV2RkSlJ2UTAzLVJ4YmtQOGZob2dqTUNqck84MFFjUmpMcmFSNTcyZ1VFdw?oc=5",
    "date": "Sun, 06 Dec 2026 00:21:21 GMT",
-   "vu_le": "2026-12-06T00:30:36.071280+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Analysts dispute claim that Anthropic ‘does not like hiring Chinese people’ - The Star",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmxzZm1BOFhJQk8yWXlxQXBiRFBJTGpxcFdKQXIwSzYzMDRyZDNXbU9MVmxIMWZUTjE0NjJWT2FoQ1V2QVE2Z0JfbUJVanUtOXZnVTIxMk53cU1ndkZ5Qm5FbXkxRThERVhDTThiTnY1aFltU2pCU25zbko0aDRoSFhNd2NqcHJJenpPUVd6eXdGcExmU2Z3cjZVS3dVZ3E0andlMGdxdUdUMk9vZnBFbDc5S0tFUk9QRFgtZnVBb1A4dkl2U2Q3a251RXF6V0tsVEE?oc=5",
-   "date": "Sat, 05 Dec 2026 09:31:00 GMT",
-   "vu_le": "2026-12-06T00:30:36.071280+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "GAC Showcases Flagship Models at 1000 Miglia Experience China 2026, Honoring a Century of Automotive Heritage with Chinese Intelligent Manufacturing - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZXM4UjFHNU1zNWhzbVZ4alhnVEk0SkREQ1c1dDJLZ1VEeGpGNVppOUxNQ3NmaEtyS0RWSUllb2xDeTZoZldvdGxHR3RuYnprUTFSOEVlZG8yb0ZaMVAyY0hYQkVtLS16RTB4VWxGbnp0M1dHSEFZd05NNjVRU1JwNWtEWFhtMVpmZ1FuTVBCbXNFM2RSQ2poSUpwWQ?oc=5",
-   "date": "Sat, 05 Dec 2026 00:50:00 GMT",
-   "vu_le": "2026-12-06T00:30:36.071280+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQY3dtOTdRSnVtbTZpTWt1Nm5VMjlyX3FXX0hTektDbW1qQ3hlekkzNW9iNnQ4a2VTZzRoWC1Cc0pyTjRfWWduQTl2azNKb0JCSFdQc2toYjRWdUwyb2tGMzhKVXR0ZDIyTnVDTzdlMXZKYnJuTXNSWVZxYWZCdTJCM0t4bWIzSmtCR0dDbG1WMmNFQjNHTDRlblZaUUZ0dTl6UmJPSmM3bGhRQjZTNjJRcjhTa2hHX09IZTE5OVJtalBxNGw2ZlQwMXJUSlkyQXZFSnREcFZkazAybTJEbEVycEdUd3FHSURoWnBqOWc3Sl9qN3NIZ0g1S25Pd3BGZ00?oc=5",
-   "date": "Sat, 05 Dec 2026 23:21:48 GMT",
-   "vu_le": "2026-12-06T00:30:36.071280+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Solaris Energy Infrastructure (SEI) Lifted Guidance And Beat Earnings, Is It Still 31% Below Fair Value? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQ2pFb0F6TmctYjhqdlZfckpKcUJIRTlmNHAwUzI5VVpaeDRNVm5mMDBKQjlkWkpINXZoNFhvODEyX2hUY20wY2FOc1duY0J2SUp4Qnd6eGRlV1UyNGJvODZFNmY4ekdWTW5OVHdXeS1fWkRfOVRKalN4VTVrN1ZDa1lzekk5TzQ0SkdnaEg1ejM3NmRZN1Z5SjVqQmV5YWhXS3hUSGpaUDBqZEZWMG1ZNmx3OFBkbUw3NzZaRWxITjM4cjkzWWhUQzA1cVJ0SDdMQ1VYS0ZRbGhsUEXSAeABQVVfeXFMTUxZWlVrX0tZMkp6TktVV0ZRU1k2NDlVZW5JX2dINDRCdW4za000enRNSldZZFhwcEFQNkFNTmVuTzFiVEJFM0tkTzhPZjdxeVBWTnhHc3RlOHJKbGUzaURrWHAwMmRwZDE2S2wxMzBwUHp6cGRhTGVUWTlwYmFkNlJKWnhNNFZnSERXdzV1ck9NZGtCa3o5ZGoxZ3VzNmx0QTN4eDBpNGItVHAycDNBRGNqYnd0Y2xHZFRPUVhVeVFUa2VITjBDTk5TODlDWGRIWC1LZGxPNG5WLXplYVJ6UkM?oc=5",
-   "date": "Sun, 06 Dec 2026 00:20:40 GMT",
-   "vu_le": "2026-12-06T00:30:36.071280+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "WaFd (WAFD) Stock May Be 23% Undervalued Following Merger Approval - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRlZ2ZjlsTG11MkczVkxsanljMnhZRDNNT0ZMV3lhczB0eDVCLTk4OTU2MmpyTDIxSFhLbldia2hmXzNucWw3Mmd5UWFSQkYzZXpYb3pMR2ZscEo2elRPZURETklFMXduZlJId2RjWkotZVBZdEItc0VFUzVHRFV4Z3FQNURiaVRtS3FieE9RZG52VDFPWTVjY3d5Ymt1LVBRV0lTY003ZFVIOTk3bGJGODZjZmR1Zm1iSEMyZtIBwgFBVV95cUxOaHVZb1E2RUpzOWUxenpYTkQxcUc4a2FKY3UybzZyQlVwOU9GTEJsMk1CQWdUUndiTUI1WFJlVmxSVElKVmtOYXpIMWRTcWo2cm5FQndhYVlWTDlQZGwxWlV4VTdKR2VPS1JuR29WdzBpNjhCVWZsYXBHXzZDOG9rWGl6QkhBcGZUWV84ejNqcVBHOGdWZDRnVmFPN3lvNlVZckp4LWJyWjVXUlpxLWZzOU5Qc3VmbVFfUUlrR2RBeUhndw?oc=5",
-   "date": "Sun, 06 Dec 2026 00:19:02 GMT",
-   "vu_le": "2026-12-06T00:30:36.071280+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 5, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0FfbHhhdDFFSTk2TzctOTVqRnBLekhxcF9SLThVOUJTalJhTFdCcG5GeWVQWWdXc2ItWlM3dW1YSGJ4NV9hRGwtdWZJRkR4cUVydHliczdXcTBfczZmd3FzUWpKeFN2X0MtS2JaSWQwcGhRSTVKSXU2X2ViVzVtS0luZkpRMlVlYXBuWllSQzc3SG80bHI3dVNpZGRVVUVfTUtHLTlXbHUxYzRrR0NBV1RtYw?oc=5",
-   "date": "Sat, 05 Dec 2026 20:10:17 GMT",
    "vu_le": "2026-12-06T00:30:36.071280+00:00"
   }
  ],
