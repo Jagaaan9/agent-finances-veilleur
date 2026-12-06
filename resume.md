@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
 - Gold (TVC:GOLD) : 3795.04 USD, jour 1.64 %, mois -3.43 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08272 USD, jour 0.09 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43224.79 EUR, jour 8.33 %, mois -36.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43278.65 EUR, jour 8.46 %, mois -36.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -311,6 +311,8 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Blanche blames second or third party companies for chip smuggling - The Hill
+- [Résultats d'entreprises] Guidewire Trims Revenue Outlook as AI Shrinks Services Work Despite Q1 Beat - kalkine.com
 - [Marchés mondiaux] United Parcel Service slips to $119.10 as $119.13 caps the rally - JournalArta
 - [Chine et Asie] Promising Chinese Stocks To Follow Now - December 6th - MarketBeat
 - [Petites valeurs en croissance] Voyager Technologies (VOYG) Stock May Be Overvalued As Sales Premium Persists - Simply Wall St
@@ -456,5 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] How Does the VanEck FTSE China A50 ETF (ASX:CETF) Access Mainland Chinese A-Shares? - Kalkine
 - [Défense, énergie, matières premières] nLIGHT, Inc. (LASR) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Pays émergents] Form 4 Invesco Unit Trusts For: 5 December By Investing.com - Investing.com UK
-- [Défense, énergie, matières premières] Elbit Systems Ltd. (ESLT) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Défense, énergie, matières premières] Invesco Aerospace & Defense ETF (PPA) stock price, news, quot
+- [

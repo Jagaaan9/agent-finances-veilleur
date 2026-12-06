@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T17:20:34.928558+00:00",
+ "mis_a_jour": "2026-12-06T17:30:41.227693+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43224.79,
+   "prix": 43278.65,
    "devise": "EUR",
-   "jour_pct": 8.33,
-   "mois_pct": -36.17,
-   "volume": 465.118233,
-   "volume_relatif": 0.82,
+   "jour_pct": 8.46,
+   "mois_pct": -36.09,
+   "volume": 469.11628212,
+   "volume_relatif": 0.83,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3670,6 +3670,20 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Blanche blames second or third party companies for chip smuggling - The Hill",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVFhwSW1LOTI5Wkx3a1Q4ZDJnZWxFcWJxeDd4NEhrYUkzZmZkRUhKbmRZMmViWmVTTHJDVFAtSzVNTGV5YldxN1FMNzdSR0haRV9OZk5aVlhIWS1rWUhKRUhPeDQ4Vm1uSGdHUHdfN2hxeEJ6RUY4Slg3MVdPQkZ3dHFtTXc3ZGdj0gGOAUFVX3lxTE5Bakd6MDRaMkZIaUpRQ1dhOWpraVp2VXhhQnRMRGxGTm85SmVPc2VtaklqSTFNU2tqeWtkYkRkYXNRREw1RU14QTYwODVlZ2tWYlpZQ0c1d2w3MmRTQjJjNkJVdmRKRmo3eEZ4SjFLVDJ0ZWhPcTdqTVBOdHloVklXMFcxaURnVno5OGVzRFE?oc=5",
+   "date": "Sun, 06 Dec 2026 16:52:00 GMT",
+   "vu_le": "2026-12-06T17:30:41.227693+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Guidewire Trims Revenue Outlook as AI Shrinks Services Work Despite Q1 Beat - kalkine.com",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbENYT0V1Y2tPZVVGSnFSTjFHeEZDZkdBVHZTVHk0cnZQb2xLM1hJc1IwczY3Wmx3bkM1VzBuQlN4dnhoLVRoNmUxYmpqTHpJTUc4U3VIVWFxS1NBTWZXNGItQVRobEg2eVJ6SEF6NWMzZkxOaUtwYzY4eE54a3pMZzVEN3pOYWFranlsYzk4M1hBd3JmU0kwN0RKeGl1cTNtaG9wWS1JMm90NWFhOVBhYWVBaw?oc=5",
+   "date": "Sun, 06 Dec 2026 16:00:00 GMT",
+   "vu_le": "2026-12-06T17:30:41.227693+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "United Parcel Service slips to $119.10 as $119.13 caps the rally - JournalArta",
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUlNpVFdYcHlnZzVFbGdjcUNtVkpKbmVFVFRXTTZaelRjemVjX0lyem9acTZYLWFVQkp2VjNiTllLYkMxaURYbEd2cWJidzAxamdWdWJNOXFab0ZVT3AteDQ0RjNwTUVJaFpvZ1h4a0hRNHFYN2NBMFFYdW4zWEotdnNqbDZQck5CU0ExNFBhVHFmZmRpbndQZ1VWVVl5LUU5UHZz?oc=5",
@@ -6453,20 +6467,6 @@
    "titre": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - Action News Jax",
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDBmOFBnVC0tZVpYODNKWjFaRk5pRG1wT3pqM0RSNlRVSmQ4aXVKa1JIZHA5aElVWUxBVlBDdTR5NXJaajYzaE9IXzFpNFhWQS15SHVSTE1SUnpvTHRjeFViTE5VU2tSaTFmc0xRUmVaWUhFemRPNHN1cndfQThyU25NcUl0MmhGZnBkaXpiRy1PSVdvd0pLWlpaUHdNUXMwOGFBV3VXdEE5Z9IBqgFBVV95cUxQRDBmOFBnVC0tZVpYODNKWjFaRk5pRG1wT3pqM0RSNlRVSmQ4aXVKa1JIZHA5aElVWUxBVlBDdTR5NXJaajYzaE9IXzFpNFhWQS15SHVSTE1SUnpvTHRjeFViTE5VU2tSaTFmc0xRUmVaWUhFemRPNHN1cndfQThyU25NcUl0MmhGZnBkaXpiRy1PSVdvd0pLWlpaUHdNUXMwOGFBV3VXdEE5Zw?oc=5",
    "date": "Sat, 05 Dec 2026 21:25:25 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "European stock market open: DAX pushes to fresh record highs as Europe defies Wall Street jitters - investingLive",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZ3dQRFpNN1hPeWVjdG1nMVdqcEVvQUtXZmpNREVRcm1fOHY0NFpUa0FmNGtvQWhoN3VRN3JRUWtkSnhIU3FWMUlzVElJdWs2Q2d4RzhlcUw5RFpCS21uVS00di1TRjdMc0NTd0NHVEdCcjdFS29PMDdlcjRtWk8wZE43RzR6VzkxYTdyazFqdTdTUjRMZ0dtLTJ3aGNmQm93N1dpNzFFMWNUYlFNSnM3WjdDdE1GNENJcWpMeDdlX3Y3a2R6Tk52Y19B?oc=5",
-   "date": "Sat, 05 Dec 2026 23:39:02 GMT",
-   "vu_le": "2026-12-06T03:40:35.042518+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les experts prévoient que les prix de l'or continueront d'augmenter après une semaine de forte reprise. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXVxSGVpVlo3Q1Mwc09aMUNwQ1drbW8zQXB4XzVzT2tzWkVXVWU4b3U5RkVPYUp0bm9aNjZHMXFIUE0zTG0tOEdaMnZZRk52LVo2ejE1NGdzSTdMT1VJcmp6empadS13a3BoZWIwZmxRdkM5Y2FFUThteEx6U1ZnN0N4aVZ6S1FKbGNDS0JfSktwYXY1azVB?oc=5",
-   "date": "Sun, 06 Dec 2026 01:48:14 GMT",
    "vu_le": "2026-12-06T03:40:35.042518+00:00"
   }
  ],
