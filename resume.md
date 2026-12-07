@@ -7,13 +7,13 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24186.7792 , jour -2.37 %, mois -5.37 %
 - CAC 40 Index (EURONEXT:PX1) : 8347.4 , jour -0.22 %, mois 3.89 %
 - STOXX 50 (TVC:SX5E) : 6201.55 EUR, jour -0.31 %, mois 0.89 %
-- Japan 225 Index (TVC:NI225) : 60407.23 JPY, jour 0.77 %, mois 0.05 %
+- Japan 225 Index (TVC:NI225) : 60565.44 JPY, jour 1.04 %, mois 0.32 %
 - Hang Seng Index (TVC:HSI) : 22272.53 HKD, jour -1.17 %, mois -5.03 %
 - SSE Composite Index (SSE:000001) : 3618.689 , jour -1.24 %, mois 0.37 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
-- Gold (TVC:GOLD) : 3810.81 USD, jour 0.42 %, mois -6.78 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0821 USD, jour -0.06 %, mois -3.54 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42953.66 EUR, jour 7.65 %, mois -36.82 %
+- Gold (TVC:GOLD) : 3817.95 USD, jour 0.6 %, mois -6.61 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0823099999999999 USD, jour -0.04 %, mois -3.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43073.6 EUR, jour 0.28 %, mois -36.64 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -1.51 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -2.08 %, mois -3.45 %, prix 281.75 USD, capi 3468203788086.0005, PER 14.7, volume x0.72 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois -1.54 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.46 %, mois -1.83 %, prix 41.9 USD, capi 3468203788086, PER 2.2, volume x0.51 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.59 %, mois -1.54 %, prix 42.14 USD, capi 3468203788086, PER 2.2, volume x0.35 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -2.17 %, mois -2.92 %, prix 285.39 USD, capi 3468203788085.9995, PER 14.9, volume x0.68 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -7.81 %, mois -29.2 %, prix 138.81 USD, capi 3345320941162.0005, PER 14.9, volume x0.94 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.2 %, mois -0.63 %, prix 50.43 USD, capi 1599440058672, PER 1.7, volume x0.26 la normale
@@ -311,6 +311,16 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] La NSA américaine envisage des restrictions sur les travaux de cryptographie fondés sur l’IA - Zonebourse Suisse
+- [Banques centrales et taux] Pour Moulin (BCE), une nouvelle hausse mesurée des taux ce mois-ci alors que l'inflation reste à 3,7 % - IndexBox
+- [Chine et Asie] China Could Help Thailand Make a Technological Leap, but Investment Alone Won’t Be Enough - THE BETTER
+- [Chine et Asie] China's top fund managers diversify bets beyond AI painful reversal - Business Standard
+- [Rachats et fusions] South Korea Committee Says Daol Deal Violates One-Share Equality Principle - 파이낸셜뉴스
+- [Petites valeurs en croissance] Tesla (TSLA) Stock Dropped, So What Is Driving Attention Now? - Simply Wall St
+- [Pays émergents] OECD Raises India's FY2026-27 Growth Forecast to 7.5% - www.marketscreener.com
+- [Défense, énergie, matières premières] Why S&P 500 investors may want dividends and cash - Yahoo Finance Singapore
+- [Crypto] XRP price at Dec 6, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] H100 Group AB reports loss in actively managed bitcoin following market dislocation - TradingView
 - [Banques centrales et taux] Cours de l’or : un deuxième gain hebdomadaire à l’approche d’une semaine de la Fed anticipant une hausse - FinanceFeeds
 - [Pays émergents] Ratatype, The Typing Tutor with a Ukrainian Team, Has Grown Its Service Revenue More than 50-Fold Since the Start of the Full-Scale Invasion - FinancialContent
 - [Pays émergents] Daily Voice: Earnings revival could fuel 2027 market comeback, over 15% returns possible, says... - Moneycontrol.com
@@ -448,14 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Columbia Emerging Markets Fund Q3 2026 Commentary - Seeking Alpha
 - [Intelligence artificielle] Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Motley Fool
 - [Petites valeurs en croissance] MongoDB (MDB) Stock May Be 21% Undervalued Following Cautious Guidance - Simply Wall St
-- [Pays émergents] Columbia Emerging Markets Fund Q3 2026 Commentary - Seeking Alpha
-- [Défense, énergie, matières premières] Lockheed Martin Stock And 2 Defense Contractors Backed By Navy Spending - Simply Wall St
-- [Chine et Asie] Hong Kong (Oct. 1, 1947) - Fortune
-- [Défense, énergie, matières premières] Axon Enterprise, Inc. (AXON) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Anthropic (FR)] Actualités cryptomonnaies : Anthropic et OpenAI affirment que les failles cryptographiques détectées par l’IA ne constituent pas une menace immédiate - The Coin Republic
-- [Marchés mondiaux] 'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade - Yahoo Finance
-- [Marchés mondiaux] When will the market rally? Here’s what Bill Ackman thinks - Business Post
-- [Banques centrales et taux] Baisse des taux de la Fed en 12/2026 ? Pourquoi les marchés anticipent désormais une hausse - WEEX
-- [Crypto] XRP price at Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 6, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price o
+- [P

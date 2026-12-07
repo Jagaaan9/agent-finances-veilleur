@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-07T00:00:39.820062+00:00",
+ "mis_a_jour": "2026-12-07T00:10:36.277590+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -90,10 +90,10 @@
   {
    "nom": "Japan 225 Index",
    "symbole": "TVC:NI225",
-   "prix": 60407.23,
+   "prix": 60565.44,
    "devise": "JPY",
-   "jour_pct": 0.77,
-   "mois_pct": 0.05,
+   "jour_pct": 1.04,
+   "mois_pct": 0.32,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3810.81,
+   "prix": 3817.95,
    "devise": "USD",
-   "jour_pct": 0.42,
-   "mois_pct": -6.78,
+   "jour_pct": 0.6,
+   "mois_pct": -6.61,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,12 +160,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0821,
+   "prix": 1.0823099999999999,
    "devise": "USD",
-   "jour_pct": -0.06,
-   "mois_pct": -3.54,
-   "volume": 4370,
-   "volume_relatif": 0.02,
+   "jour_pct": -0.04,
+   "mois_pct": -3.52,
+   "volume": 5531,
+   "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -174,12 +174,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42953.66,
+   "prix": 43073.6,
    "devise": "EUR",
-   "jour_pct": 7.65,
-   "mois_pct": -36.82,
-   "volume": 607.12706294,
-   "volume_relatif": 1.08,
+   "jour_pct": 0.28,
+   "mois_pct": -36.64,
+   "volume": 0.20800878,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.14,
-    "devise": "USD",
-    "jour_pct": -1.59,
-    "mois_pct": -1.54,
-    "volume": 454274,
-    "volume_relatif": 0.35,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.83,
     "volume": 615543,
     "volume_relatif": 0.51,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.14,
+    "devise": "USD",
+    "jour_pct": -1.59,
+    "mois_pct": -1.54,
+    "volume": 454274,
+    "volume_relatif": 0.35,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3669,6 +3669,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La NSA américaine envisage des restrictions sur les travaux de cryptographie fondés sur l’IA - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNOHZzOFhtd2o3VndQbEhEMzNqR2VzbjBxVVZoMU82c3ZHeG9uYW9ydUZwSlNqMldYY3JJRzZiazFONjAzUTRRNXc0OVB0MlVLOWFnOGVnRnJrLTVkVjJFRU9pdzZ6TlptVzRUTDF3enlwTVhZM1QyNnN5UHZuWncyM25EbDJnd1ZFNEdTSEtWLU51d1ZNT0FUWG1Cd3A4WTVWaWdSRGJwTXZaeTY4OWVCSEJwX3NiQ1BWSDdXdy15SXpKSE0tQm95R05hV2hoakFFeGF3elQtN1JMenNjVFZNZ09hdDZKbnUwUS1iX21hLTU?oc=5",
+   "date": "Sun, 06 Dec 2026 19:54:18 GMT",
+   "vu_le": "2026-12-07T00:10:36.277590+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Pour Moulin (BCE), une nouvelle hausse mesurée des taux ce mois-ci alors que l'inflation reste à 3,7 % - IndexBox",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbWVMSkNqWi0xN1g1RllibnBsdU5XNjdrMF9tRDhiUzBPb2M5LVNJejNBYjExYWtGZi1SckFlTWFDQTd5c2QwQkhLZmFoSWZRVmpBZGFLOHgzRGFoSUVIS0pfWGFqalg1TkdZN3p4WFVqTFlKMm1Wa3RIbmVDbmRPeHhMX2hsX2ZNd19GWXltdFo4NVlrNUU5LVBvdHQwRUNKWXRRd2xIRDdQbEhmYzh6WDJiRGEwUQ?oc=5",
+   "date": "Sun, 06 Dec 2026 23:00:44 GMT",
+   "vu_le": "2026-12-07T00:10:36.277590+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Could Help Thailand Make a Technological Leap, but Investment Alone Won’t Be Enough - THE BETTER",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2Q0dMd3d3Nkg3dWxMTnYxZmdOWG1JaTVpTmgybFg4RHFXZlZYSHIyamlRTWFkNUpUaVAtQVc5UUtkQU1JNFc2d0ZVczMxd2VNUXdkN1lqYXgxVzg5WDhrR3lkbFBwSGtyUHR1UHJ3?oc=5",
+   "date": "Sun, 06 Dec 2026 09:46:02 GMT",
+   "vu_le": "2026-12-07T00:10:36.277590+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China's top fund managers diversify bets beyond AI painful reversal - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT1Vhb0dRajF1RnJXOXp0NjRNUWlhT2hZWjZULXNIeUJLU3E1Yi13cjdDUXV0alRYS2ZKVHlaYXdNZkJTNmkwM1NLbldzeE0xal9OMm9TTmgyaWprM1lhc0ppZG5qTlBRMzNxZ1FOWG44c29CRXUyOG5QNUlOVDgweEhhdXNtNXp3cFYybHIyeEZ6TXlrWno5TFNETnVCVkVtT1I3a0RsdE1jbWRQcTN4bGlEcUlJNEoyQnU0eVY5dXNoeW4zNDZud1BNMjduaXhxTVHSAdIBQVVfeXFMTU9VYW9HUWoxdUZyVzl6dDY0TVFpYU9oWVo2VC1zSHlCS1NxNWItd3I3Q1F1dGpUWEtmSlR5WmF3TWZCUzZpMDNTS25Xc3hNMWpfTjJvU05oMmlqazNZYXNKaWRuak5QUTMzcWdRTlhuOHNvQkV1MjhuUDVJTlQ4MHhIYXVzbTV6d3BWMmxyMnhGek15a1p6OUxTRE51QlZFbU9SN2tEbHRNY21kUHEzeGxpRHFJSTRKMkJ1NHlWOXVzaHluMzQ2bndQTTI3bml4cU1R?oc=5",
+   "date": "Sun, 06 Dec 2026 04:24:04 GMT",
+   "vu_le": "2026-12-07T00:10:36.277590+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "South Korea Committee Says Daol Deal Violates One-Share Equality Principle - 파이낸셜뉴스",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00amNSSl9EUGtlVE1Xbkx2bmZrdnlZTXA2cWZ6RldnUmFQQjk4WnNjbUZLWmNhd210OU9PbGFKNmlOVkVWcFNQODlZbGdFeXh4X2JoWmhSYno?oc=5",
+   "date": "Sun, 06 Dec 2026 23:57:49 GMT",
+   "vu_le": "2026-12-07T00:10:36.277590+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Tesla (TSLA) Stock Dropped, So What Is Driving Attention Now? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd1ZKdTZCU3RVbEVBWmtwY21YNk9mNElsaGlmM2l5eVFSVEd2bkIyZy1ldzJJeC12VXZjQWltbHgtOUVXMnFOUjcyT3U0Y2hnZ3E4SDRRT2tqUVk0QzI0V2R1aGR5NWQ2bFBnQ0lMT3psT0JNUHhtWGZfbkZyQXFIQldsN3hLcmd0NUhIcU1BOF9qXzRRNDZ5VHljSFVYN1hCazlEZzFWNm4xUTNjT195Njl1NHVvZ0dnVjRDT2VlMFhtUdIBxwFBVV95cUxQNHhpb2FyQ2tTVVFldlRtWDQtMFJiZ19EVUZRSTFzVFMxLVQxeWp2YkJZdmhuMTkzR3h1TVJzTWdUYmdYRURLakZiUFFnRGZ6NjVJdmxfVjEzZDcyUUxHY19vLUR4YmlpdzRfWjcybWNXN1lMc19YMjZMMnExSElOT2dvNnVXTk0xcUo2QTNjVVA1MWRDVk1SOG9RUmNsalphUTQ5a3UwbXZWb3k0eTJXSlRHRFdxQTBOT1VHWk8xYm5qeDVWanJ3?oc=5",
+   "date": "Sun, 06 Dec 2026 23:15:32 GMT",
+   "vu_le": "2026-12-07T00:10:36.277590+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "OECD Raises India's FY2026-27 Growth Forecast to 7.5% - www.marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZWJ1NkVNcEdTVGlyZUMxTlNDN3k5SUlGR0RyMHFVczF1a0J0NHdRaTlKRXRET2pRVWZrR1BYRlR1clE5N3pwVnB2NnloYXoxaGt0ODBYM1hsRzBYNm03S2Nib0t0elFCTHAxRjFxcHVsZW5jb1RMa1JYeDd2Q0lsUFFyRlVYMjBEUTJEMktuSFJfRXlEeUNYbjRHWUU2bkF0TEdMX3VvTE4?oc=5",
+   "date": "Mon, 07 Dec 2026 00:05:14 GMT",
+   "vu_le": "2026-12-07T00:10:36.277590+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why S&P 500 investors may want dividends and cash - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lWjNEaEVrdnBxWGtqc1dJSjZvaVVfT24yMF94am1zVXBfTWJYLW5ISnR0SlJBMjlFQ2k1ZEMxUTY2M2FVeGs2bkV4UnhCSmU4cm10ekRfUXNpT2sxRWxHaVlPamxyaG5YSDZzaXNvM2tpWXNHUnk4N3lBLUI?oc=5",
+   "date": "Sun, 06 Dec 2026 19:55:49 GMT",
+   "vu_le": "2026-12-07T00:10:36.277590+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 6, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUp2VDM0bkZyM3JMZlVLR3Z1X0RHdVd3VGdHR0JES1MxNHUtNTVNX08zeGtMVXlRVEp5eHlzbmRjRzZZUWZWekx3aXdWbE03M2JMYUN0OE1XZzB1TnhLTkw4am5WRTNVcy04ZUh1VjRQNzVELVlKbHRJRlNKMWctX2xkTlBQbTJxdkpGeGI0WF83N2I0blhQalV0aEdOUDhmUk1KU29uREI2VnRw?oc=5",
+   "date": "Mon, 07 Dec 2026 00:06:10 GMT",
+   "vu_le": "2026-12-07T00:10:36.277590+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "H100 Group AB reports loss in actively managed bitcoin following market dislocation - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVFdhazIxbFR4WmN0MGNlRTlWdzlqVGFhTEpUU3gtc2lmRmtUdVl0RTlXREk1SWE1dkdXQWU2WXVVVGYyQWN4N3hyM2dlaW1zMUpMMzNPZ2pKQ3dsUmZoUUlKX2tJQ2lCV0l2M0dYcWYzb2o2aUVaaVJfQUd0SHpJdS1tQktSdWlqYXUzRG9IQmxiUi14Z01mS2g3UFJ4ckxvR1JnWDVPbmFnbXc1SEhGeHowMmgxd3NlRGVRdlF6NlJFLUV4M054aHY2b3ZQUHJ2X1NmYWxGcXhIR01TUlljM3Zycw?oc=5",
+   "date": "Sun, 06 Dec 2026 23:53:00 GMT",
+   "vu_le": "2026-12-07T00:10:36.277590+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Cours de l’or : un deuxième gain hebdomadaire à l’approche d’une semaine de la Fed anticipant une hausse - FinanceFeeds",
@@ -6398,92 +6468,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZmpURGppRC1QcGUyUG9zMGRnb1ZjaDBNUVlYQlBvbVNfZjJqc3FKcnA5N21oWTFGZ1EwMW5vd09TT1RSdVEyUlJTV3RlemJIdzU0MGZEUWpMbUlTS2lzVHBsWE5ybEIxbVpCWkJFME10d0d2U1lwTUFBanRzc1pmaEpaalNfSDhqX0Zvckh0U1ZhTG1ZcFFadFFLMDREeUVJRGVQTUNYZzY1cVlWeDJrOEFVUngxMTNzS2lnOXkzdlFUSWtrdDJLdXBmZmNNdzQ3c3lxRnFPamI3aWVX0gHcAUFVX3lxTE9malREamlELVBwZTJQb3MwZGdvVmNoME1RWVhCUG9tU19mMmpzcUpycDk3bWhZMUZnUTAxbm93T1NPVFJ1UTJSUlNXdGV6Ykh3NTQwZkRRakxtSVNLaXNUcGxYTnJsQjFtWkJaQkUwTXR3R3ZTWXBNQUFqdHNzWmZoSlpqU19IOGpfRm9ySHRTVmFMbVlwUVp0UUswNER5RUlEZVBNQ1hnNjVxWVZ4Mms4QVVSeDExM3NLaWc5eTN2UVRJa2t0Mkt1cGZmY013NDdzeXFGcU9qYjdpZVc?oc=5",
    "date": "Sun, 06 Dec 2026 09:27:00 GMT",
    "vu_le": "2026-12-06T10:50:34.929180+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Smith & Nephew plc (SN.L) latest stock news and headlines - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tX2IxUl8wMXhnc29xanFGLW1BV3FLOHhaMHlJSU9ibTAtTXFMY1FqdmdnTEJWNGZfVWdOaGpsZW1TLV96Qi1sNUwybFV2Q1lkR0dORDU5b00?oc=5",
-   "date": "Sat, 05 Dec 2026 19:48:46 GMT",
-   "vu_le": "2026-12-06T10:50:34.929180+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Analysis: Is Selling Pressure Back in Control? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkdlWWhydUtiemlDS1lUM29GMzdJRjYyd2N5aS03b2lfUXRuVE1RbXEtRnFTUmluekpKektNV1h0VmZyV0JfOHRjbHNoNUI4bDZEZ1VGdjNoMjAxbXQ3WF9hQ0pPZ1VDazFXbHBWMTNaQWxKOEZPcnRQQjZRRGFUZkV5N2VHQ3hycEczZmRCVDFMZVZNdDE1OFpQa0h1RHFoZGxPX0sxMNIBpwFBVV95cUxQdkdlWWhydUtiemlDS1lUM29GMzdJRjYyd2N5aS03b2lfUXRuVE1RbXEtRnFTUmluekpKektNV1h0VmZyV0JfOHRjbHNoNUI4bDZEZ1VGdjNoMjAxbXQ3WF9hQ0pPZ1VDazFXbHBWMTNaQWxKOEZPcnRQQjZRRGFUZkV5N2VHQ3hycEczZmRCVDFMZVZNdDE1OFpQa0h1RHFoZGxPX0sxMA?oc=5",
-   "date": "Sun, 06 Dec 2026 09:04:02 GMT",
-   "vu_le": "2026-12-06T10:50:34.929180+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Hegseth urges Japan to boost defense spending ahead of security review - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOEUza3FhRF9HV0k1Rlh3VFBVRk9iVXRSLXA5QW4tVVpxekc2Yk1XNEtCcmZ4dG5MQ005UmZuRXY2c0VlMUxaWC16U3VLNk5fekVObUhsSjJNX3RzNFlzVTgzRHV4QV9pOVFNUGtTZUhHT1BOVzJxOHZpQ01EenRMcS1CQTA2ejZWckdfbFRyQVpjVDE1SE1hWDVNWlFxMGJWWldaQmdBcnozbnJFcnBibFBmS1Rpa3JzakpuOVNR?oc=5",
-   "date": "Sun, 06 Dec 2026 04:30:23 GMT",
-   "vu_le": "2026-12-06T10:40:35.695970+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Is BYC Crypto? An 11% Gain on Just $53 in Trading - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3B6aUZEQWd5SV8wV2g5dDZ1bnliMDRzYWlLLWxLc3pnaXpLdHRVQ1hGVEtleS12S3lyd0lKamstZ3A2Y0t6WEU5by1uU01tX1lKRy1sSElZOTgyQ2ZoNFBmaUJtXzczOUpGNkNSeGdKcUFBYldic25WT0t1cDlUeXltbVBzNXZUOFlWbXFMZDNxM0J4TmlWRnQ0aEFua0s0MVRBcU1aT3pQVjA?oc=5",
-   "date": "Sun, 06 Dec 2026 10:30:22 GMT",
-   "vu_le": "2026-12-06T10:40:35.695970+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Microsoft's Azure Turbo: Beat on Revenue and Earnings, Raised Growth Guidance, Stock Jumped 15% - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNR3ZBWnNicHhiTHRWNWRqdGlvU1dvaTh5WldIZE1DcmN5SHc3TVRDLS0xaE8tOWlRMHJBeHhhbl9IMTRaSW55RWtjYlBuaUJGTENzQlUxdWg4OWVRZ0w2SlRqOEJQbFkxZkZpYWJyWnUwUDhaenBxakxnYWt4U0dsdmF5eVpVeXp4N21oTlBNLVk5QXphOFF0RFRQQk1KUVo2bjVJSXJhSTIwNHdWdnJYVVByVl95cGpiUHA0cUE4b25ZaGFSaVUxUFQ5WnNaSUtE?oc=5",
-   "date": "Sat, 05 Dec 2026 22:11:25 GMT",
-   "vu_le": "2026-12-06T10:30:37.416699+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Intuitive Surgical (ISRG) Stock May Be 10% Undervalued Despite AI Surgery Growth - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRXNXRlZtSkxDRVU0amRVa1hxNUdvMlRoYzNGZG9RWjYyVEFpMER0bmxzeFg0ekM2OFRJT0VHekFaX3lycXRUU1RzV1d3aHA0cFd6TF84emNtbURuVTRnUGtmSmk0czVGSzRkbnN0NVJ4cHp0X2ptS2hVYmNSWXNmQUFmZHF3S19pZldXNXhnaEdkN0FObkZ5OENhREdFRnR6LTVaazFXd3VKZFdyMEw4ZGJCREtvX1VfV2pYcURwcGJIZ2o2V0ZpX1ZLb3ViVVhEVDVaNNIB2gFBVV95cUxOTUxZYXhUenpwcmZWWU0wN0d0UmdTREVhajduM3VZVTI3YlNvdHltNXNtamE2bDJZbnRoLXdBLWg1T0JHdEstRndPREdibTRsNHNKLWJpLVZCcXNGZTdmTU9OWS1aSjFnTEU2bC02YjVJVmNlWU04NVZHRUdlQ1pFczhsa1lTVFMwdUhxWVZZNm5vbXdyVWNCcEpKYnV3aWRkY2cxd0w4Z3BmTzZyUEZVS0NaVFlKSkhmY1NOWFRWWXVaZE9MMDhXcnI3QW1tSkNSS1l1VTVMMEdLZw?oc=5",
-   "date": "Sun, 06 Dec 2026 10:09:31 GMT",
-   "vu_le": "2026-12-06T10:30:37.416699+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Bending Spoons (BSP) Stock Looks Fairly Priced As Berkshire Builds Its Stake - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1RNQTJIN3JPdW56SWNtNldpTmZWcG5sZGtSN0E0X3BaTlA0XzVjUWQ3Y0JCSGcwUXZnQTVnNDFzcjhyaUpXUTZPWG1KWFlxOTJ1OFJrT3daQlhQVWNqYy02VVRRWC1SbS1aZ1BMeUpxeDAzazVjYnEzVllFT2JISnZhSXNGM09oeEIwcC05UXdkNUdWcEtfUU1TaENBMERWSjNzZE40b1ZjX2lrZ1ljUEFuVllJb3IzTWVmRkt5Z05obEpkdUJiTXd3ME7SAdIBQVVfeXFMUFBsUFd6aFczM3lsVlZNSzlqRHJmM3piOE1rQ2pBR3kzSVNmM0o4U1E4UzJaMzlKUzIzU2hOa183YjV6VGtfMlhhdnJJdHBVQzI2ZWVjT0VjN0VnNGlDZDIzV0pyYWpBdEU2LU5hOEhHVFRNWVpLVzJDdkhJbUwxcmk2WDhwclFpOGlPV0NJVTJWMzM2dWRlZ1dma1FCdzRzeE9vdG9zUU53VjE2bG9kbXlhX0d3WFZ2d0tia1U5UE1PNjE5b3hiWHFWUFpMenNsRi13?oc=5",
-   "date": "Sun, 06 Dec 2026 10:09:03 GMT",
-   "vu_le": "2026-12-06T10:30:37.416699+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading - The New York Times",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON1RGWjlYa18zV05Jcllha1VmM2hqYmtqWVZ0TnFWUWVSQXlMb05Fd1lQTWtqQWN1WGZNRkMwV1k5TUdDYW9iVS1uNXlmdXROUTV0SWZqSkFtend4bXQzU0M1UlJjRVJEYk1KWUlYS0RvVGx2dXdpcW1GdjhIekZpWUZpaE9hcmVDaTYtYWM4TQ?oc=5",
-   "date": "Sun, 06 Dec 2026 10:00:55 GMT",
-   "vu_le": "2026-12-06T10:30:37.416699+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 US Defensive Stocks For Higher Rates and Slower Growth - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ2lJXzM3eE1LZklodFo1OVhuTWhSSjZ4bU5FSzNGdDRzWDFRekxTaGNqa2hsbkl6dTN4VUg4aEYxaExqNEl3YTRBcmttdFQ5S01Ddjdud3czOV9HWmNIYU14dTZoSWgxcWFnS2ZUNVRZZTRsdzh5R3B6dlVvQXl0S2VGeDY0X0l0cTRBZ19TWU1yUUlRck5FOFg3Y1JZcWpVbjY0LVJhUDhPb3pyM0xuOXpKZDdnbzZBbE5YNE11RFBMMWM0c2xlQg?oc=5",
-   "date": "Sun, 06 Dec 2026 10:10:03 GMT",
-   "vu_le": "2026-12-06T10:30:37.416699+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Early retirees say soaring stock market volatility has clouded plans for the future - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd05DN0FBTjhCT1NoNXVtWWFZUW9Lc05WOFMxNlpTanZZOTEzekFZRnUySG44cTRUaEZJMmtKUWVZaG5mUjUwSW8xUXhNSWFVWm11MTY1WHY5dm84WjBONE1TeW1XZ1h1NlZoZ3RoZlNVZF9HSlNHRUJidVZLVUVLNmhUb0tzaGx5SU1LYmI0MTRMQQ?oc=5",
-   "date": "Sun, 06 Dec 2026 10:10:00 GMT",
-   "vu_le": "2026-12-06T10:20:40.753541+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
