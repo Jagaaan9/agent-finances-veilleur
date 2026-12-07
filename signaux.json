@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-07T00:10:36.277590+00:00",
+ "mis_a_jour": "2026-12-07T00:20:36.595697+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -90,10 +90,10 @@
   {
    "nom": "Japan 225 Index",
    "symbole": "TVC:NI225",
-   "prix": 60565.44,
+   "prix": 60291.17,
    "devise": "JPY",
-   "jour_pct": 1.04,
-   "mois_pct": 0.32,
+   "jour_pct": 0.58,
+   "mois_pct": -0.14,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3817.95,
+   "prix": 3815.583,
    "devise": "USD",
-   "jour_pct": 0.6,
-   "mois_pct": -6.61,
+   "jour_pct": 0.54,
+   "mois_pct": -6.67,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,12 +160,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0823099999999999,
+   "prix": 1.08266,
    "devise": "USD",
-   "jour_pct": -0.04,
-   "mois_pct": -3.52,
-   "volume": 5531,
-   "volume_relatif": 0.03,
+   "jour_pct": -0.01,
+   "mois_pct": -3.49,
+   "volume": 6686,
+   "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43073.6,
+   "prix": 43028.78,
    "devise": "EUR",
-   "jour_pct": 0.28,
-   "mois_pct": -36.64,
-   "volume": 0.20800878,
+   "jour_pct": 0.17,
+   "mois_pct": -36.71,
+   "volume": 0.71889341,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -188,10 +188,10 @@
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.016,
+   "prix": 5.028,
    "devise": "",
-   "jour_pct": -1.51,
-   "mois_pct": 1.37,
+   "jour_pct": 0.24,
+   "mois_pct": 3.99,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -2263,20 +2263,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "TSE:4371",
-    "nom": "Core Concept Technologies Inc.",
-    "prix": 1510,
-    "devise": "JPY",
-    "jour_pct": 24.79,
-    "mois_pct": 0.4,
-    "volume": 158700,
-    "volume_relatif": 12.9,
-    "capitalisation": 26465090942,
-    "per": 19.3,
-    "bourse": "TSE",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "TSE:4498",
     "nom": "Cybertrust Japan Co.Ltd.",
     "prix": 2190,
@@ -2291,20 +2277,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "TSE:3747",
-    "nom": "Intertrade Co., Ltd.",
-    "prix": 449,
-    "devise": "JPY",
-    "jour_pct": 21.68,
-    "mois_pct": 6.15,
-    "volume": 1705100,
-    "volume_relatif": 8.12,
-    "capitalisation": 3226334526,
-    "per": 24.2,
-    "bourse": "TSE",
-    "secteur": "Commercial Services"
-   },
-   {
     "symbole": "TSE:4395",
     "nom": "Accrete, Inc.",
     "prix": 858,
@@ -2317,20 +2289,6 @@
     "per": 16.8,
     "bourse": "TSE",
     "secteur": "Communications"
-   },
-   {
-    "symbole": "TSE:4598",
-    "nom": "Delta-Fly Pharma, Inc.",
-    "prix": 103,
-    "devise": "JPY",
-    "jour_pct": 18.39,
-    "mois_pct": 47.14,
-    "volume": 17390500,
-    "volume_relatif": 1.56,
-    "capitalisation": 2354044718,
-    "per": null,
-    "bourse": "TSE",
-    "secteur": "Health Technology"
    },
    {
     "symbole": "TSE:3858",
@@ -2361,49 +2319,77 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "TSE:3788",
-    "nom": "GMO GlobalSign Holdings K.K.",
-    "prix": 2727,
+    "symbole": "TSE:622A",
+    "nom": "Techno Craft Corporation",
+    "prix": 372,
     "devise": "JPY",
-    "jour_pct": 17.44,
-    "mois_pct": 34.33,
-    "volume": 870900,
-    "volume_relatif": 6.23,
-    "capitalisation": 31413358615,
-    "per": 22.3,
+    "jour_pct": 11.71,
+    "mois_pct": -20.85,
+    "volume": 210800,
+    "volume_relatif": 7.57,
+    "capitalisation": 1743191952,
+    "per": null,
+    "bourse": "TSE",
+    "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "TSE:6597",
+    "nom": "HPC Systems, Inc.",
+    "prix": 2645,
+    "devise": "JPY",
+    "jour_pct": 10.3,
+    "mois_pct": -8.6,
+    "volume": 474800,
+    "volume_relatif": 5.41,
+    "capitalisation": 11362597134,
+    "per": 25.1,
     "bourse": "TSE",
     "secteur": "Technology Services"
    },
    {
-    "symbole": "TSE:9399",
-    "nom": "Beat Holdings Ltd.",
-    "prix": 9,
+    "symbole": "TSE:657A",
+    "nom": "HiJoJo Partners Inc.",
+    "prix": 431,
     "devise": "JPY",
-    "jour_pct": 12.5,
-    "mois_pct": 0,
-    "volume": 401590,
-    "volume_relatif": 0.69,
-    "capitalisation": 1650020004,
+    "jour_pct": 7.75,
+    "mois_pct": -16.63,
+    "volume": 3367700,
+    "volume_relatif": null,
+    "capitalisation": 22491967415,
     "per": null,
+    "bourse": "TSE",
+    "secteur": "Finance"
+   },
+   {
+    "symbole": "TSE:4768",
+    "nom": "OTSUKA CORPORATION",
+    "prix": 4258,
+    "devise": "JPY",
+    "jour_pct": 7.34,
+    "mois_pct": 12.94,
+    "volume": 2603000,
+    "volume_relatif": 1.59,
+    "capitalisation": 1616350989868,
+    "per": 24.0,
+    "bourse": "TSE",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "TSE:4493",
+    "nom": "Cyber Security Cloud, Inc.",
+    "prix": 2092,
+    "devise": "JPY",
+    "jour_pct": 7.23,
+    "mois_pct": -26.08,
+    "volume": 4216800,
+    "volume_relatif": 6.25,
+    "capitalisation": 21210342968,
+    "per": 24.7,
     "bourse": "TSE",
     "secteur": "Technology Services"
    }
   ],
   "Japon : plus fortes baisses": [
-   {
-    "symbole": "TSE:6058",
-    "nom": "VECTOR Inc.",
-    "prix": 1967,
-    "devise": "JPY",
-    "jour_pct": -14.07,
-    "mois_pct": -4.65,
-    "volume": 2716200,
-    "volume_relatif": 3.27,
-    "capitalisation": 91764439819,
-    "per": 13.2,
-    "bourse": "TSE",
-    "secteur": "Commercial Services"
-   },
    {
     "symbole": "TSE:4422",
     "nom": "VALUENEX Japan Inc.",
@@ -2489,34 +2475,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "TSE:656A",
-    "nom": "Allganize Holdings,Inc.",
-    "prix": 1045,
-    "devise": "JPY",
-    "jour_pct": -10.84,
-    "mois_pct": -22.65,
-    "volume": 327700,
-    "volume_relatif": 1.1,
-    "capitalisation": 20107563725,
-    "per": null,
-    "bourse": "TSE",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "TSE:8050",
-    "nom": "SEIKO GROUP CORPORATION",
-    "prix": 8578,
-    "devise": "JPY",
-    "jour_pct": -10.4,
-    "mois_pct": -16.03,
-    "volume": 1197200,
-    "volume_relatif": 1.25,
-    "capitalisation": 708955679077,
-    "per": 21.9,
-    "bourse": "TSE",
-    "secteur": "Consumer Durables"
-   },
-   {
     "symbole": "TSE:265A",
     "nom": "Hmcomm Inc.",
     "prix": 644,
@@ -2529,6 +2487,48 @@
     "per": 91.5,
     "bourse": "TSE",
     "secteur": "Technology Services"
+   },
+   {
+    "symbole": "TSE:4004",
+    "nom": "Resonac Holdings Corporation",
+    "prix": 14060,
+    "devise": "JPY",
+    "jour_pct": -9.99,
+    "mois_pct": 6.76,
+    "volume": 5848900,
+    "volume_relatif": 1.45,
+    "capitalisation": 2643257258911,
+    "per": 23.6,
+    "bourse": "TSE",
+    "secteur": "Process Industries"
+   },
+   {
+    "symbole": "TSE:6324",
+    "nom": "Harmonic Drive Systems Inc.",
+    "prix": 4312,
+    "devise": "JPY",
+    "jour_pct": -9.68,
+    "mois_pct": -15.68,
+    "volume": 1601700,
+    "volume_relatif": 0.91,
+    "capitalisation": 415086485779,
+    "per": 95.4,
+    "bourse": "TSE",
+    "secteur": "Producer Manufacturing"
+   },
+   {
+    "symbole": "TSE:6323",
+    "nom": "Rorze Corporation",
+    "prix": 2933,
+    "devise": "JPY",
+    "jour_pct": -9.34,
+    "mois_pct": -19.64,
+    "volume": 2410800,
+    "volume_relatif": 0.92,
+    "capitalisation": 516363744019,
+    "per": 21.2,
+    "bourse": "TSE",
+    "secteur": "Electronic Technology"
    }
   ],
   "Japon : volumes anormaux": [
@@ -2547,6 +2547,20 @@
     "secteur": "Producer Manufacturing"
    },
    {
+    "symbole": "TSE:5268",
+    "nom": "Asahi Concrete Works Co., Ltd.",
+    "prix": 706,
+    "devise": "JPY",
+    "jour_pct": 1.29,
+    "mois_pct": -10.75,
+    "volume": 142200,
+    "volume_relatif": 20.67,
+    "capitalisation": 9163715796,
+    "per": 12.5,
+    "bourse": "TSE",
+    "secteur": "Non-Energy Minerals"
+   },
+   {
     "symbole": "TSE:4260",
     "nom": "Hybrid Technologies Co.,Ltd.",
     "prix": 213,
@@ -2557,62 +2571,6 @@
     "volume_relatif": 18.39,
     "capitalisation": 2448109557,
     "per": null,
-    "bourse": "TSE",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "TSE:9640",
-    "nom": "Saison Technology Co.Ltd.",
-    "prix": 1871,
-    "devise": "JPY",
-    "jour_pct": 2.52,
-    "mois_pct": 3.71,
-    "volume": 238900,
-    "volume_relatif": 18.13,
-    "capitalisation": 30309105852,
-    "per": 29.1,
-    "bourse": "TSE",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "TSE:3744",
-    "nom": "SIOS Corp",
-    "prix": 482,
-    "devise": "JPY",
-    "jour_pct": -0.82,
-    "mois_pct": 2.99,
-    "volume": 361200,
-    "volume_relatif": 17.28,
-    "capitalisation": 4178246852.9999995,
-    "per": 17.4,
-    "bourse": "TSE",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "TSE:2656",
-    "nom": "Vector HOLDINGS Inc.",
-    "prix": 150,
-    "devise": "JPY",
-    "jour_pct": 7.14,
-    "mois_pct": -1.32,
-    "volume": 1378600,
-    "volume_relatif": 15.01,
-    "capitalisation": 5049405098,
-    "per": null,
-    "bourse": "TSE",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "TSE:4371",
-    "nom": "Core Concept Technologies Inc.",
-    "prix": 1510,
-    "devise": "JPY",
-    "jour_pct": 24.79,
-    "mois_pct": 0.4,
-    "volume": 158700,
-    "volume_relatif": 12.9,
-    "capitalisation": 26465090942,
-    "per": 19.3,
     "bourse": "TSE",
     "secteur": "Technology Services"
    },
@@ -2631,34 +2589,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "TSE:3747",
-    "nom": "Intertrade Co., Ltd.",
-    "prix": 449,
-    "devise": "JPY",
-    "jour_pct": 21.68,
-    "mois_pct": 6.15,
-    "volume": 1705100,
-    "volume_relatif": 8.12,
-    "capitalisation": 3226334526,
-    "per": 24.2,
-    "bourse": "TSE",
-    "secteur": "Commercial Services"
-   },
-   {
-    "symbole": "TSE:2693",
-    "nom": "YKT Corporation",
-    "prix": 274,
-    "devise": "JPY",
-    "jour_pct": 4.18,
-    "mois_pct": 4.58,
-    "volume": 223200,
-    "volume_relatif": 7.92,
-    "capitalisation": 3180924589,
-    "per": 14.6,
-    "bourse": "TSE",
-    "secteur": "Distribution Services"
-   },
-   {
     "symbole": "TSE:622A",
     "nom": "Techno Craft Corporation",
     "prix": 372,
@@ -2671,6 +2601,76 @@
     "per": null,
     "bourse": "TSE",
     "secteur": "Industrial Services"
+   },
+   {
+    "symbole": "TSE:4493",
+    "nom": "Cyber Security Cloud, Inc.",
+    "prix": 2092,
+    "devise": "JPY",
+    "jour_pct": 7.23,
+    "mois_pct": -26.08,
+    "volume": 4216800,
+    "volume_relatif": 6.25,
+    "capitalisation": 21210342968,
+    "per": 24.7,
+    "bourse": "TSE",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "TSE:4498",
+    "nom": "Cybertrust Japan Co.Ltd.",
+    "prix": 2190,
+    "devise": "JPY",
+    "jour_pct": 22.35,
+    "mois_pct": 6.78,
+    "volume": 7208700,
+    "volume_relatif": 6.09,
+    "capitalisation": 36765870609,
+    "per": 30.7,
+    "bourse": "TSE",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "TSE:6864",
+    "nom": "NF Holdings Corporation",
+    "prix": 1575,
+    "devise": "JPY",
+    "jour_pct": 5.42,
+    "mois_pct": 2.67,
+    "volume": 267000,
+    "volume_relatif": 5.95,
+    "capitalisation": 11054671240,
+    "per": 9.0,
+    "bourse": "TSE",
+    "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "TSE:6597",
+    "nom": "HPC Systems, Inc.",
+    "prix": 2645,
+    "devise": "JPY",
+    "jour_pct": 10.3,
+    "mois_pct": -8.6,
+    "volume": 474800,
+    "volume_relatif": 5.41,
+    "capitalisation": 11362597134,
+    "per": 25.1,
+    "bourse": "TSE",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "TSE:6838",
+    "nom": "Tamagawa Holdings Co., Ltd.",
+    "prix": 917,
+    "devise": "JPY",
+    "jour_pct": -3.37,
+    "mois_pct": -16.1,
+    "volume": 606000,
+    "volume_relatif": 4.37,
+    "capitalisation": 8364133044,
+    "per": 3.4,
+    "bourse": "TSE",
+    "secteur": "Electronic Technology"
    }
   ],
   "Inde : plus fortes hausses": [
@@ -3669,6 +3669,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3owLWpwdmk0c01IRVRSVllKMERSb1FjeHp5N2kyc3NzYzlqTWktaFNTSE5ZeDB0ZkRrRFZuNm4tTmpTdHNGa2d1czlKOW8wMVFiWG9RMHc0cGE3ZDRKcm5vdVB4MlhUS1hBQnZNeDV2SDFfYVNCTm5oU01aWjc3cEt0eDM5VmlaZUx4dUhYazFEMldMOHNoVDctUk5LeWpncUN3ZEladFpKVkJZeVZYcXoydjA0d9IBuwFBVV95cUxQOVp0R2gtNnk0a2syS2lsQkJ0WUlwQkdOaUhlMWRqdS1TQmFOblJjc01KMzBGNWlkQk41RkdWbzlBaTJhcnEtLURLbTdmdjBXanB3cGlpc2FoU1EwVk9LNDNXdjY2OFphTEotRG5iNzRvZVgwamRyUWJtQnFraUZ2aVdycElQc3V4dXBDNzU5amRFcklVcWhjR0NEdS1OUVpwUVQxcWszMHZBWF9EcTg4R0gxU0N1Wk45Vlhj?oc=5",
+   "date": "Sun, 06 Dec 2026 23:41:22 GMT",
+   "vu_le": "2026-12-07T00:20:36.595697+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui (7 décembre) : Le dollar américain continue d'être soutenu par les anticipations d'un resserrement monétaire. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUVZM2phd2VBX3FkZTN0NVJxX1g4TG5tWDdMaFNvTVBIWFF0VjRER0hyTG14bUhidWpZUzA3WENSOWZHR05wUlEtRWgtVC13MldnWUQtX3RtS0xudjVGcUVndFZtQ0l6TWxYY3YyRnhKRTE0OGpQblFnYzN5M0FNYV9xMDF2aDN1V1lXSmM5UjN2VUdqemFlX3NhMURDN3dEcUdmcGY2OTF1X3Q0aWs4?oc=5",
+   "date": "Sun, 06 Dec 2026 23:43:43 GMT",
+   "vu_le": "2026-12-07T00:20:36.595697+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Is China Mobile (SEHK:941) Below Fair Value After Its Recent Share Price Slide? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTFlFTXNzMW0xdVVDUl9KM1drelgtTnlKVDRNa3Q3YmdUMGVpdkFCWExTaENvcUVlR0VXbmY1RDkySUVSazZQdnZTX1BWamhlRjRESEd6SXNSU0NfVEFvODJfTFg2ZHJ0SFNSZ2ZBRHBXY1NZbGdkT29uam9fOUZMQnZwLXN3cHBtZ2o5ZnZMLUphZzNrVjdr?oc=5",
+   "date": "Sun, 06 Dec 2026 13:10:20 GMT",
+   "vu_le": "2026-12-07T00:20:36.595697+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Weekly Recap: Tencent shares fall on chip shift and lower spend forecast - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdVpDUEpabFE0MklZYm5GRGRFRzQtYUpjZzl5ZloyOVhvLTFJS2tWV3ZqQlYySGRGcHk3eHVYdGJvazBlT2xoM3RDbS14WTc2NGYwcEczaFdyT0s5U2xTdHJpQ1ZwbDJibUdDZmxITTRSY3hnczhiTzczeEEzVlRDRVdiUGQtMnBWRzVFa0xtMXNoeUw4UXlEa19kNjZUT3lseXl2UEJleHdjNElmdFRrNjUzOE9NQ011WVZCWXIyMDJzRG1EQ2NLbUV2YlhIdw?oc=5",
+   "date": "Sun, 06 Dec 2026 23:00:00 GMT",
+   "vu_le": "2026-12-07T00:20:36.595697+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions — chips later found in AI drones and cruise missiles, Jetson chips discovered in wreckage - Tom's Hardware",
+   "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNNGp4WTNLZHg3SjZxS010ZXphOFphYVdYQVY4ZTR2MUFkRHMzdDZLdV9BVFdORUlIWlRydEJxeVpaaEZOQm5NTHdUbHI4MjZ0QVREVXFGTURPWXpxZ0R0SkVZejNvS1VicHdWTExsOThuLWZUSm1vOVFHRGRQb1VSWjhxdnl1ZW15aVVZTkFRZ3poQVAxc3p3X0ZjVWFXNmE5V1dYU1hWWDR0eTFIMVZGLVZiaTJwY3pCSDZGbzVudC1HQjBWdmp1WVY2R1RTaklWV082NzZ4cFJuUlgydHMyaHlxVnlzRnl1WEpzOWJIM0szX1hEdDRILWpVbi12VmtObWJ1dVh0VS13TmJtSU1TbEtEVk1EZ1dEbUJmcHNXc1V5RjZrZUE0OVd0NWN3RjNLTkpHQXhrdkxuczM1ZmMwcGNQMmJ4Szg?oc=5",
+   "date": "Sun, 06 Dec 2026 16:06:54 GMT",
+   "vu_le": "2026-12-07T00:20:36.595697+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Proem Acquisition Corp I (NASDAQ: PAACU) closes $130M SPAC IPO - Stock Titan",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObEJ4bVB1enVla280QmVYT0tlZTNTTlplSTFSUzRzT2NCZl9SUW1rQXhITTJmRDBIZGtyWGxqclV1c3BtTGtBa2lveEFpRWhJTlNWM0U5enU2a1NDWFFfdWhxRko0Tmc2aWlJVnVURjZuWkRkRzA5YTJxT0hGMDlHMWhmaTk5ajJsd3dmY0l2TnZaWnNhZlRacUNxVmctM1Z1NllXbDFIR0JTR09PRUIwZDJvQQ?oc=5",
+   "date": "Sun, 06 Dec 2026 22:23:25 GMT",
+   "vu_le": "2026-12-07T00:20:36.595697+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout - Business Recorder",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUW0yMkhSbnhlNEtfck5xQ0ZnUEJWcGVRaHFlRjVTaHRZX1hrdDhlWGNCb0ZUblRtYkMtXzY3RzAxSXpBOGJLRTVfbHBuVzdVcHl6cXBJR1FEcUxxUjRGYWNGNlVmLTdvLWxOUHBETkFpbXZtbVhjTFo3NDA2ZmlwdDRGaVlKelBDSXM2U29WM0ltNkpDQi1zZ3NVcnVlSTJueHhiOXg0bDJzLWp4OXFGUGJhNzNKZ0M1YmlMeWRn0gFWQVVfeXFMT2NKSUoycm53YWRScW9jaGFhQ0F0SF9tM1gyeWNiaTdMcHhFNmlFUW9TMkhSbEVwVDZ1VDlzUDFLVDhBeTZZUWNPR19DS2hlR1MyY1ZlUUE?oc=5",
+   "date": "Sun, 06 Dec 2026 23:43:28 GMT",
+   "vu_le": "2026-12-07T00:20:36.595697+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "La NSA américaine envisage des restrictions sur les travaux de cryptographie fondés sur l’IA - Zonebourse Suisse",
@@ -6419,55 +6468,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbDRCeWkyUmZWWTJBZ2VEYjI5aHc4OGRIa2dSOFFkdVZVcVhQU2dJcmtoYmFpRkJyRDMyTkVtN0FPVEs4MElnQmpBNGVIUEpCazlhdnRSb25SZUdfZ05adjJqRkhZVlJkS2oxRFNLUTE0V3NwZnMwdGc1MHVRZjNDcmszZHRqSEk?oc=5",
    "date": "Sun, 06 Dec 2026 10:53:00 GMT",
    "vu_le": "2026-12-06T10:57:35.186916+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Akara's first online auction tests buyer confidence in India's art market - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON3pmTTB1RXlORkJOZkdqYWpWZGpEZW5rbzh6YS1vdXE3QUFqQ0sycHJEcjBkVEtJdHVnZWtCbjdkOEVaNDFHeHNtVUQzQnR4OFNHMTdKbjFBRlN1cGc3ZXFnc292bXZIS1pEVWVZakRvazM2dEV1cXlFQWkxMUQ5U2UzNGVFcWI5U1Jla0VLMG1qd1NRdXlSTHZ0bmZGQjlWM3BTSnpqbE9YcnJUV2hzUHZONGRQQ3VyUkhJRF9LY1ZRME90dEhRSWd30gHKAUFVX3lxTE43emZNMHVFeU5GQk5mR2phalZkakRlbmtvOHphLW91cTdBQWpDSzJwckRyMGRUS0l0dWdla0JuN2Q4RVo0MUd4c21VRDNCdHg4U0cxN0puMUFGU3VwZzdlcWdzb3ZtdkhLWkRVZVlqRG9rMzZ0RXVxeUVBaTExRDlTZTM0ZUVxYjlTUmVrRUswbWp3U1F1eVJMdnRuZkZCOVYzcFNKempsT1hyclRXaHNQdk40ZFBDdXJSSElEX0tjVlEwT3R0SFFJZ3c?oc=5",
-   "date": "Sun, 06 Dec 2026 08:52:35 GMT",
-   "vu_le": "2026-12-06T10:57:35.186916+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "The Jerusalem Post - The Jerusalem Post",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JVVh0S1FpNTdULWtoOU9CVVA1V3BZN0tmS3JGTzdsTHVOUkRTR0k5cURQNkhUQWVpUi15Y0Mtd2taZ0hrY0tidnRBOVFhUERNUktGQWxlWGk?oc=5",
-   "date": "Sun, 06 Dec 2026 00:33:46 GMT",
-   "vu_le": "2026-12-06T10:57:35.186916+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Stablecoins hit $270B but are under 4% of the $7T T-bill market — analysts say crypto's selloff won't rattle Treasuries - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSjZQYml1eEZJNTZ1c1NyNUh2Wl9xeGNFMmJhZ2dDTjFJdXN1VTNNaXJHT0V2dV9FcmpqTGxCa0dfRXlNYnlUVFQzUFZYenJGUHJlV0NIeFcxOU9DdnQwMHJ6SlJUQl9UcTJMYlVTNDdicTl0OFRZNlpMeWdlejVfX1VYb2hxdEZXTC1qRUw0QUNEQ2MwYVItTQ?oc=5",
-   "date": "Sun, 06 Dec 2026 10:45:00 GMT",
-   "vu_le": "2026-12-06T10:57:35.186916+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Markets Rally, But HLV Ltd Sinks to 52-Week Low in Stock-Specific Sell-Off - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ0p3dWZ3T1lSYUtyZnFYeXhPRHNSM1YxNllJcXh3Nl80QUx6VmtvOUhXaElTQnp1dzMxQnNhMHFCTDZQR0ktU0VQNmNBa2xDUWNPUm9fdkt6YktUVjhMYTR6Y1hEemszaDJ0b1liLTNFTjBUVXBDOU9maDdBRU9MbUNIU2MxYmZVLVd2OTV3UWNrdVlxbU9BUkxQRk1nMGE0bE4wM3Nfa3JxM2VtUDVBRGF6VmxfSU1I?oc=5",
-   "date": "Sun, 06 Dec 2026 03:31:43 GMT",
-   "vu_le": "2026-12-06T10:50:34.929180+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Cai Dongchen Net Worth: $3.3 billion (December 2026) - CEOWORLD magazine",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FWDlhaElHeHNUQVBGUUIydVkyN19uVWJUS01RS0JobW1BZGRaTy1BWFpyMUZidDZWb1Fab1gzQ3VxbGNUZXJPZWsyaUtlZDRxc01KQ2NISXpiYTNfQU1N?oc=5",
-   "date": "Sun, 06 Dec 2026 07:35:00 GMT",
-   "vu_le": "2026-12-06T10:50:34.929180+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why chip controls cannot contain China's AI development - CGTN",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYlcwekdvZEJpeUhsUkpJazBvMlZ1LUF3TXIyUkNKakhMMWpTVFlYbThNTWZBM3l6QVRpSHpkT2x3Z2d4TFJNcTRZc2RZd0tmYUIyWDNqZHJzeVhNeXAzSTNMRllRbUx4TVlTdmVkMWZuT3ZGSlBhZDRuS1k4WWpyVVZ6UmtyckJGZkZDc0dkX3I4LUE3RkNiN3pRUUFTSHFqNWh2U2hETTljbFNOWnNEa01KMWpjY0h0bVEtVA?oc=5",
-   "date": "Sun, 06 Dec 2026 08:42:34 GMT",
-   "vu_le": "2026-12-06T10:50:34.929180+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Fed policy decision, FPI flows, crude oil prices to guide markets this week - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZmpURGppRC1QcGUyUG9zMGRnb1ZjaDBNUVlYQlBvbVNfZjJqc3FKcnA5N21oWTFGZ1EwMW5vd09TT1RSdVEyUlJTV3RlemJIdzU0MGZEUWpMbUlTS2lzVHBsWE5ybEIxbVpCWkJFME10d0d2U1lwTUFBanRzc1pmaEpaalNfSDhqX0Zvckh0U1ZhTG1ZcFFadFFLMDREeUVJRGVQTUNYZzY1cVlWeDJrOEFVUngxMTNzS2lnOXkzdlFUSWtrdDJLdXBmZmNNdzQ3c3lxRnFPamI3aWVX0gHcAUFVX3lxTE9malREamlELVBwZTJQb3MwZGdvVmNoME1RWVhCUG9tU19mMmpzcUpycDk3bWhZMUZnUTAxbm93T1NPVFJ1UTJSUlNXdGV6Ykh3NTQwZkRRakxtSVNLaXNUcGxYTnJsQjFtWkJaQkUwTXR3R3ZTWXBNQUFqdHNzWmZoSlpqU19IOGpfRm9ySHRTVmFMbVlwUVp0UUswNER5RUlEZVBNQ1hnNjVxWVZ4Mms4QVVSeDExM3NLaWc5eTN2UVRJa2t0Mkt1cGZmY013NDdzeXFGcU9qYjdpZVc?oc=5",
-   "date": "Sun, 06 Dec 2026 09:27:00 GMT",
-   "vu_le": "2026-12-06T10:50:34.929180+00:00"
   }
  ],
  "erreurs": []
