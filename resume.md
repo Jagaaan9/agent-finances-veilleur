@@ -7,13 +7,13 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24186.7792 , jour -2.37 %, mois -5.37 %
 - CAC 40 Index (EURONEXT:PX1) : 8347.4 , jour -0.22 %, mois 3.89 %
 - STOXX 50 (TVC:SX5E) : 6201.55 EUR, jour -0.31 %, mois 0.89 %
-- Japan 225 Index (TVC:NI225) : 59650.09 JPY, jour -0.49 %, mois -1.2 %
-- Hang Seng Index (TVC:HSI) : 22272.53 HKD, jour -1.17 %, mois -5.03 %
+- Japan 225 Index (TVC:NI225) : 59667.42 JPY, jour -0.46 %, mois -1.17 %
+- Hang Seng Index (TVC:HSI) : 22340.07 HKD, jour 0.3 %, mois -8.46 %
 - SSE Composite Index (SSE:000001) : 3618.689 , jour -1.24 %, mois 0.37 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.66 USD, jour 17.4 %, mois 12.81 %
-- Gold (TVC:GOLD) : 3775.959 USD, jour -0.5 %, mois -7.64 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08302 USD, jour 0.03 %, mois -3.46 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42724.94 EUR, jour -0.53 %, mois -37.16 %
+- Gold (TVC:GOLD) : 3778.76 USD, jour -0.43 %, mois -7.57 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08291 USD, jour 0.02 %, mois -3.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42564.15 EUR, jour -0.91 %, mois -37.39 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois 3.83 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -192,39 +192,39 @@ POSITIONS ET INDICES :
 
 ÉCRAN Japon : plus fortes hausses :
 - Omikenshi Co., Ltd. (TSE:3111, secteur Process Industries) jour 31.25 %, mois 29.63 %, prix 210 JPY, capi 1055546112, PER 11.5, volume x53.94 la normale
-- Hybrid Technologies Co.,Ltd. (TSE:4260, secteur Technology Services) jour 30.05 %, mois 13.99 %, prix 277 JPY, capi 2448109557, PER None, volume x4.0 la normale
-- Ubiquitous AI Corporation (TSE:3858, secteur Technology Services) jour 17.92 %, mois 66.76 %, prix 612 JPY, capi 5428160425, PER None, volume x2.16 la normale
-- FUNDINNO, Inc. (TSE:462A, secteur Finance) jour 16.33 %, mois -21.92 %, prix 171 JPY, capi 3511550932, PER None, volume x4.14 la normale
-- 4Cs HD Co.Ltd. (TSE:3726, secteur Consumer Non-Durables) jour 12 %, mois 1.32 %, prix 308 JPY, capi 3612432432, PER None, volume x6.68 la normale
-- JINS HOLDINGS Inc. (TSE:3046, secteur Health Technology) jour 11.21 %, mois 19 %, prix 7140 JPY, capi 149844196930, PER 21.4, volume x1.28 la normale
-- Kanamoto Co., Ltd. (TSE:9678, secteur Finance) jour 9.96 %, mois 5.93 %, prix 6070 JPY, capi 197712016296, PER 14.7, volume x1.32 la normale
-- Asgent, Inc. (TSE:4288, secteur Technology Services) jour 8.05 %, mois 19.21 %, prix 577 JPY, capi 2037528192, PER 59.1, volume x4.32 la normale
-- Money Forward, Inc. (TSE:3994, secteur Technology Services) jour 7.68 %, mois -2.18 %, prix 6856 JPY, capi 353254296989, PER 69.4, volume x0.43 la normale
-- HiJoJo Partners Inc. (TSE:657A, secteur Finance) jour 6.96 %, mois -10.83 %, prix 461 JPY, capi 22491967415, PER None, volume x0.49 la normale
+- Hybrid Technologies Co.,Ltd. (TSE:4260, secteur Technology Services) jour 30.05 %, mois 13.99 %, prix 277 JPY, capi 2448109557, PER None, volume x4.16 la normale
+- FUNDINNO, Inc. (TSE:462A, secteur Finance) jour 15.65 %, mois -22.37 %, prix 170 JPY, capi 3511550932, PER None, volume x4.4 la normale
+- Ubiquitous AI Corporation (TSE:3858, secteur Technology Services) jour 13.49 %, mois 60.49 %, prix 589 JPY, capi 5428160425, PER None, volume x2.79 la normale
+- JINS HOLDINGS Inc. (TSE:3046, secteur Health Technology) jour 11.06 %, mois 18.83 %, prix 7130 JPY, capi 149844196930, PER 21.3, volume x1.4 la normale
+- 4Cs HD Co.Ltd. (TSE:3726, secteur Consumer Non-Durables) jour 9.45 %, mois -0.99 %, prix 301 JPY, capi 3612432432, PER None, volume x7.23 la normale
+- Kanamoto Co., Ltd. (TSE:9678, secteur Finance) jour 9.06 %, mois 5.06 %, prix 6020 JPY, capi 197712016296, PER 14.6, volume x1.36 la normale
+- NIHON HOUSE HOLDINGS Co., Ltd. (TSE:1873, secteur Consumer Durables) jour 7.62 %, mois 12.06 %, prix 353 JPY, capi 13119476990, PER 3.5, volume x4.39 la normale
+- Money Forward, Inc. (TSE:3994, secteur Technology Services) jour 7.24 %, mois -3.0 %, prix 6828 JPY, capi 353254296989, PER 69.1, volume x0.47 la normale
+- HiJoJo Partners Inc. (TSE:657A, secteur Finance) jour 7.19 %, mois -10.64 %, prix 462 JPY, capi 22491967415, PER None, volume x0.52 la normale
 
 ÉCRAN Japon : plus fortes baisses :
-- Chiome Bioscience Inc. (TSE:4583, secteur Health Technology) jour -26.19 %, mois -22.5 %, prix 62 JPY, capi 6876538696, PER None, volume x2.5 la normale
-- YE DIGITAL CORPORATION (TSE:2354, secteur Technology Services) jour -16.36 %, mois -5.07 %, prix 767 JPY, capi 17004248652.999998, PER 12.2, volume x3.67 la normale
-- Metaplanet Inc. (TSE:3350, secteur Finance) jour -12.14 %, mois -47.66 %, prix 123 JPY, capi 190995803223, PER None, volume x1.09 la normale
-- LAND Co., Ltd. (TSE:8918, secteur Finance) jour -11.11 %, mois -11.11 %, prix 8 JPY, capi 13840946411, PER 10.5, volume x0.54 la normale
-- Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour -11.11 %, mois 0 %, prix 8 JPY, capi 1650020004, PER None, volume x0.3 la normale
-- abc Co.Ltd. (TSE:8783, secteur Finance) jour -10.87 %, mois 17.14 %, prix 41 JPY, capi 2453222374, PER None, volume x0.59 la normale
-- ASAHI EITO HOLDINGS CO. LTD. (TSE:5341, secteur Producer Manufacturing) jour -9.46 %, mois -20.71 %, prix 134 JPY, capi 1414611889, PER None, volume x0.46 la normale
-- gumi, Inc. (TSE:3903, secteur Technology Services) jour -9.38 %, mois -23.18 %, prix 116 JPY, capi 6899332520, PER None, volume x1.48 la normale
-- SecuAvail, Inc. (TSE:3042, secteur Technology Services) jour -8.94 %, mois -13.53 %, prix 652 JPY, capi 5505719110, PER 139.7, volume x0.39 la normale
-- Architects Studio Japan, Inc. (TSE:6085, secteur Industrial Services) jour -8.51 %, mois -25.86 %, prix 43 JPY, capi 5693403549, PER None, volume x0.3 la normale
+- Chiome Bioscience Inc. (TSE:4583, secteur Health Technology) jour -27.38 %, mois -25 %, prix 61 JPY, capi 6876538696, PER None, volume x2.63 la normale
+- YE DIGITAL CORPORATION (TSE:2354, secteur Technology Services) jour -16.36 %, mois -5.07 %, prix 767 JPY, capi 17004248652.999998, PER 12.2, volume x3.84 la normale
+- Metaplanet Inc. (TSE:3350, secteur Finance) jour -15 %, mois -49.36 %, prix 119 JPY, capi 190995803223, PER None, volume x1.28 la normale
+- ASAHI EITO HOLDINGS CO. LTD. (TSE:5341, secteur Producer Manufacturing) jour -11.49 %, mois -22.49 %, prix 131 JPY, capi 1414611889, PER None, volume x0.6 la normale
+- Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour -11.11 %, mois 0 %, prix 8 JPY, capi 1650020004, PER None, volume x0.31 la normale
+- abc Co.Ltd. (TSE:8783, secteur Finance) jour -10.87 %, mois 17.14 %, prix 41 JPY, capi 2453222374, PER None, volume x0.62 la normale
+- Delta-Fly Pharma, Inc. (TSE:4598, secteur Health Technology) jour -10.68 %, mois 53.33 %, prix 92 JPY, capi 2354044718, PER None, volume x0.14 la normale
+- Architects Studio Japan, Inc. (TSE:6085, secteur Industrial Services) jour -10.64 %, mois -27.59 %, prix 42 JPY, capi 5693403549, PER None, volume x0.33 la normale
+- Showcase, Inc. (Japan) (TSE:3909, secteur Technology Services) jour -9.27 %, mois -14.93 %, prix 450 JPY, capi 5052057266, PER 5.3, volume x0.16 la normale
+- CanBas Co., Ltd. (TSE:4575, secteur Health Technology) jour -9.24 %, mois -4.92 %, prix 599 JPY, capi 14028412743, PER None, volume x0.17 la normale
 
 ÉCRAN Japon : volumes anormaux :
 - Omikenshi Co., Ltd. (TSE:3111, secteur Process Industries) jour 31.25 %, mois 29.63 %, prix 210 JPY, capi 1055546112, PER 11.5, volume x53.94 la normale
-- Asahi Concrete Works Co., Ltd. (TSE:5268, secteur Non-Energy Minerals) jour 1.87 %, mois -10.24 %, prix 710 JPY, capi 9163715796, PER 12.6, volume x22.09 la normale
-- 4Cs HD Co.Ltd. (TSE:3726, secteur Consumer Non-Durables) jour 12 %, mois 1.32 %, prix 308 JPY, capi 3612432432, PER None, volume x6.68 la normale
-- Accrete, Inc. (TSE:4395, secteur Communications) jour 2.56 %, mois 37.5 %, prix 880 JPY, capi 6770112883, PER 17.2, volume x4.57 la normale
-- Asgent, Inc. (TSE:4288, secteur Technology Services) jour 8.05 %, mois 19.21 %, prix 577 JPY, capi 2037528192, PER 59.1, volume x4.32 la normale
-- FUNDINNO, Inc. (TSE:462A, secteur Finance) jour 16.33 %, mois -21.92 %, prix 171 JPY, capi 3511550932, PER None, volume x4.14 la normale
-- NIHON HOUSE HOLDINGS Co., Ltd. (TSE:1873, secteur Consumer Durables) jour 6.71 %, mois 11.11 %, prix 350 JPY, capi 13119476990, PER 3.4, volume x4.01 la normale
-- Hybrid Technologies Co.,Ltd. (TSE:4260, secteur Technology Services) jour 30.05 %, mois 13.99 %, prix 277 JPY, capi 2448109557, PER None, volume x4.0 la normale
-- Nichiden Corporation (TSE:9902, secteur Distribution Services) jour 1.15 %, mois 10.47 %, prix 3070 JPY, capi 89587910423, PER 13.0, volume x3.75 la normale
-- YE DIGITAL CORPORATION (TSE:2354, secteur Technology Services) jour -16.36 %, mois -5.07 %, prix 767 JPY, capi 17004248652.999998, PER 12.2, volume x3.67 la normale
+- Asahi Concrete Works Co., Ltd. (TSE:5268, secteur Non-Energy Minerals) jour 1.87 %, mois -10.24 %, prix 710 JPY, capi 9163715796, PER 12.6, volume x22.27 la normale
+- 4Cs HD Co.Ltd. (TSE:3726, secteur Consumer Non-Durables) jour 9.45 %, mois -0.99 %, prix 301 JPY, capi 3612432432, PER None, volume x7.23 la normale
+- Accrete, Inc. (TSE:4395, secteur Communications) jour -1.28 %, mois 32.34 %, prix 847 JPY, capi 6770112883, PER 16.6, volume x5.21 la normale
+- Asgent, Inc. (TSE:4288, secteur Technology Services) jour 2.62 %, mois 13.22 %, prix 548 JPY, capi 2037528192, PER 56.1, volume x4.89 la normale
+- FUNDINNO, Inc. (TSE:462A, secteur Finance) jour 15.65 %, mois -22.37 %, prix 170 JPY, capi 3511550932, PER None, volume x4.4 la normale
+- NIHON HOUSE HOLDINGS Co., Ltd. (TSE:1873, secteur Consumer Durables) jour 7.62 %, mois 12.06 %, prix 353 JPY, capi 13119476990, PER 3.5, volume x4.39 la normale
+- Hybrid Technologies Co.,Ltd. (TSE:4260, secteur Technology Services) jour 30.05 %, mois 13.99 %, prix 277 JPY, capi 2448109557, PER None, volume x4.16 la normale
+- Nichiden Corporation (TSE:9902, secteur Distribution Services) jour 0.16 %, mois 9.39 %, prix 3040 JPY, capi 89587910423, PER 12.9, volume x3.97 la normale
+- YE DIGITAL CORPORATION (TSE:2354, secteur Technology Services) jour -16.36 %, mois -5.07 %, prix 767 JPY, capi 17004248652.999998, PER 12.2, volume x3.84 la normale
 
 ÉCRAN Inde : plus fortes hausses :
 - Abha Power & Steel Ltd. (NSE:ABHAPOWER, secteur Non-Energy Minerals) jour 20.0 %, mois 42.92 %, prix 30.3 INR, capi 563211249, PER None, volume x14.87 la normale
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.34 %, mois 12.19 %, prix 26.32 EUR, capi 66877159361, PER 16.6, volume x0.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Chen Xueli Net Worth: $1.3 billion (December 2026) - CEOWORLD magazine
+- [Chine et Asie] AI accelerates tech debt fixes for Indian IT amid Y2K comparisons - TechGig
+- [Petites valeurs en croissance] Unusual Machines (UMAC) Stock Looks Pricey Following Its 21% Weekly Run - Simply Wall St
+- [Défense, énergie, matières premières] 8 Best Drone Stocks To Buy In India For December 2026 - Samco
 - [Pays émergents] Bain bets on India's strong market, demographic growth; CEO De Vusser says people envy the country's situa - The Economic Times
 - [Crypto] Bitcoin Climbs 8.5% to $46,249 as Bargain Buyers Step In After Quantum-Fear Selloff - BigGo Finance
 - [Crypto] SOL price on Dec 6, 2026 at 8pm EST Crypto Prediction Market - Robinhood
@@ -454,8 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply? - Yahoo Finance
 - [Anthropic] I Missed Anthropic's Dip. Here's Why I'm Not Chasing the Stock at $120. - The Globe and Mail
 - [Banques centrales et taux] BCE : une hausse des taux "probablement nécessaire" en décembre, estime le gouverneur de la Banque de France - TradingView
-- [Banques centrales et taux] Fed Headlines Dense Central Bank Week; US CPI Due Day After FOMC Decision - TradingView
-- [Petites valeurs en croissance] Robertet (ENXTPA:RBT) Stock May Be Undervalued On Long Term Cash Flow - Yahoo Finance
-- [Crypto] Crypto Market Sheds 20% in a Week Despite Bitcoin’s Sunday Rebound - Bitcoin News
-- [Anthropic] Where Will Anthropic's Stock Be in 1 Year? Wall Street's Answer Might Surprise You. - Yahoo Finance
-- [Marchés mondiaux] Opinion: U.S. dollar rally faces a major test as the Fed and a key inflation report loom
+- [Banques centrales et taux] Fed Headlines Dense Central Bank Week; US CPI Due Day After FOMC De
