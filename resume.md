@@ -11,20 +11,20 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22351.87 HKD, jour 0.36 %, mois -8.41 %
 - SSE Composite Index (SSE:000001) : 3600.6209 , jour -0.5 %, mois -0.32 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.25 USD, jour 7.34 %, mois -16.0 %
-- Gold (TVC:GOLD) : 3779.959 USD, jour -0.02 %, mois -7.54 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08699 USD, jour -0.01 %, mois -3.11 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43941.32 EUR, jour 2.3 %, mois -35.37 %
+- Gold (TVC:GOLD) : 3777.72 USD, jour -0.08 %, mois -7.59 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08706 USD, jour -0.0 %, mois -3.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43829.64 EUR, jour 2.04 %, mois -35.53 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5 , jour -0.32 %, mois 3.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 513.21 %, mois 1268.42 %, prix 130 USD, capi 208789790, PER None, volume x20.24 la normale
-- Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 78.21 %, mois -31.93 %, prix 6.95 USD, capi 217755097.58974358, PER 110.3, volume x26.89 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 513.21 %, mois 1268.42 %, prix 130 USD, capi 208789790, PER None, volume x20.29 la normale
+- Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 78.21 %, mois -31.93 %, prix 6.95 USD, capi 217755097.58974358, PER 110.3, volume x26.92 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 33.15 %, mois 137.86 %, prix 2.45 USD, capi 642610531.9565219, PER None, volume x4.4 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 32.59 %, mois 94.77 %, prix 189.06 USD, capi 10057409150.520514, PER 79.3, volume x5.27 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 32.56 %, mois 83.87 %, prix 4.56 USD, capi 206470202.58139533, PER None, volume x0.34 la normale
 - Chaince Digital Holdings Inc. (NASDAQ:CD, secteur Technology Services) jour 29.95 %, mois -17.66 %, prix 4.99 USD, capi 548918946.40625, PER None, volume x1.03 la normale
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour 27.89 %, mois -32.13 %, prix 1.88 USD, capi 413361852.5986395, PER None, volume x2.47 la normale
-- Indaptus Therapeutics, Inc. (NASDAQ:INDP, secteur Health Technology) jour 26.51 %, mois 31.25 %, prix 4.2 USD, capi 645130842.8313254, PER None, volume x2.97 la normale
+- Indaptus Therapeutics, Inc. (NASDAQ:INDP, secteur Health Technology) jour 26.51 %, mois 31.25 %, prix 4.2 USD, capi 645130842.8313254, PER None, volume x2.98 la normale
 - Vistry Group PLC (OTC:BVHMF, secteur Consumer Durables) jour 22.99 %, mois -75.55 %, prix 0.823887 USD, capi 261753020.71968406, PER None, volume x10.66 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 22.92 %, mois 109.22 %, prix 1.77 USD, capi 463531894.7083334, PER None, volume x4.68 la normale
 
@@ -32,7 +32,7 @@ POSITIONS ET INDICES :
 - Eupraxia Pharmaceuticals, Inc. (NASDAQ:EPRX, secteur Health Technology) jour -59.17 %, mois -61.21 %, prix 2.56 USD, capi 418981228.10300004, PER None, volume x53.14 la normale
 - PT GoTo Gojek Tokopedia Tbk (OTC:GTOFF, secteur Technology Services) jour -47.99 %, mois -48.33 %, prix 0.00775 USD, capi 1543168341, PER 204.2, volume x0.98 la normale
 - Concorde International Group Ltd (NASDAQ:CIGL, secteur Commercial Services) jour -41.9 %, mois 43.78 %, prix 3.88 USD, capi 1649937276, PER None, volume x0.17 la normale
-- BKV Corporation (NYSE:BKV, secteur Energy Minerals) jour -35.77 %, mois -36.66 %, prix 11.44 USD, capi 1235425089.1094892, PER 5.3, volume x12.68 la normale
+- BKV Corporation (NYSE:BKV, secteur Energy Minerals) jour -35.77 %, mois -36.66 %, prix 11.44 USD, capi 1235425089.1094892, PER 5.3, volume x12.69 la normale
 - Cypherpunk Technologies Inc. (NASDAQ:CYPH, secteur Finance) jour -23.2 %, mois -42.02 %, prix 1.49 USD, capi 222071984.00000003, PER 0.8, volume x1.01 la normale
 - ChargePoint Holdings, Inc. (NYSE:CHPT, secteur Producer Manufacturing) jour -20.64 %, mois -33.03 %, prix 7.46 USD, capi 221830651.26595744, PER None, volume x1.8 la normale
 - BlossomHill Therapeutics, Inc. (NASDAQ:BLSM, secteur Health Technology) jour -20.1 %, mois -6.51 %, prix 11.49 USD, capi 365208599.2802503, PER None, volume x6.7 la normale
@@ -266,7 +266,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Southern Company Units CORP UNIT 2026 SER A (NYSE:SONN, secteur Utilities) jour -0.81 %, mois 1529.75 %, prix 51.5 USD, capi 111559487355, PER 11.8, volume x0.15 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 513.21 %, mois 1268.42 %, prix 130 USD, capi 208789790, PER None, volume x20.24 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 513.21 %, mois 1268.42 %, prix 130 USD, capi 208789790, PER None, volume x20.29 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 6.93 %, mois 250.9 %, prix 5.86 USD, capi 662976615.6715329, PER None, volume x1.05 la normale
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour -1.22 %, mois 240.33 %, prix 213.56 USD, capi 699195229.5911928, PER None, volume x0.27 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour 5.14 %, mois 220.11 %, prix 5.73 USD, capi 805463053.1119267, PER None, volume x0.92 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.79 %, mois 0.2 %, prix 283.98 USD, capi 3495653990206.4326, PER 14.8, volume x0.67 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 1.14 %, prix 42.48 USD, capi 3468203788086, PER 2.2, volume x0.54 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.55 %, mois 0.69 %, prix 42.13 USD, capi 3468203788086, PER 2.2, volume x0.45 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 1.14 %, prix 42.48 USD, capi 3468203788086, PER 2.2, volume x0.54 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -5.72 %, mois -31.52 %, prix 130.87 USD, capi 3153966944527.5625, PER 14.1, volume x0.89 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 3.01 %, mois 5.7 %, prix 51.95 USD, capi 1599440058672, PER 1.8, volume x0.37 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.73 %, mois -4.27 %, prix 678.12 USD, capi 868627205680.5354, PER 9.1, volume x0.75 la normale
@@ -313,6 +313,7 @@ POSITIONS ET INDICES :
 - Gaztransport & Technigaz SA (EURONEXT:GTT, secteur Producer Manufacturing) jour 1.3 %, mois 12.42 %, prix 202.8 EUR, capi 7383086658, PER 17.0, volume x1.11 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] HYPE price on Dec 7, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Wall Street drops as AI growth worries mount, Tesla tumbles - Yahoo Finance
 - [Défense, énergie, matières premières] Top 5 Defense, Space and Engineering Tech Stocks: Axon Enterprise (NASDAQ:AXON), Loar Holdings (NYSE:LOAR), Planet Labs (NYSE:PL), Keysight Technologies (NYSE:KEYS), Jacobs Solutions (NYSE:J), Which Stands Out? - kalkine.com
 - [Bourse de Paris et Europe] Les Bourses européennes sur la réserve, entre Nvidia et la Fed... - Fortuneo
@@ -457,5 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Nvidia Stock Is Historically Cheap, but It Has a Problem That Neither AI Nor Jensen Huang Can Easily Fix - Nasdaq
 - [Petites valeurs en croissance] Is Healthcare Services Group (NASDAQ:HCSG) Still Undervalued After a 2.07% Friday Gain? - kalkine.ca
 - [Crypto] Bitcoin Store of Value Case Tested as Macro Concerns Weigh on Price - StoneX
-- [Rachats et fusions] Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail - CNBC
-- [Pays émergents] W
+- [Rachats et fusions] Kalshi traders caught holding ‘worth
