@@ -11,14 +11,14 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22351.87 HKD, jour 0.36 %, mois -8.41 %
 - SSE Composite Index (SSE:000001) : 3600.6209 , jour -0.5 %, mois -0.32 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.25 USD, jour 7.34 %, mois -16.0 %
-- Gold (TVC:GOLD) : 3789.85 USD, jour 0.24 %, mois -7.3 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08689 USD, jour -0.02 %, mois -3.11 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44130.69 EUR, jour 2.74 %, mois -35.09 %
+- Gold (TVC:GOLD) : 3794.139 USD, jour 0.35 %, mois -7.19 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08701 USD, jour -0.01 %, mois -3.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44176.77 EUR, jour 2.85 %, mois -35.02 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5 , jour -0.32 %, mois 3.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 513.21 %, mois 1268.42 %, prix 130 USD, capi 208789790, PER None, volume x20.11 la normale
-- Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 78.21 %, mois -31.93 %, prix 6.95 USD, capi 217755097.58974358, PER 110.3, volume x26.74 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 513.21 %, mois 1268.42 %, prix 130 USD, capi 208789790, PER None, volume x20.16 la normale
+- Elroy Air, Inc. (NASDAQ:ELRY, secteur Finance) jour 78.21 %, mois -31.93 %, prix 6.95 USD, capi 217755097.58974358, PER 110.3, volume x26.84 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 33.15 %, mois 137.86 %, prix 2.45 USD, capi 642610531.9565219, PER None, volume x4.4 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 32.59 %, mois 94.77 %, prix 189.06 USD, capi 10057409150.520514, PER 79.3, volume x5.27 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 32.56 %, mois 83.87 %, prix 4.56 USD, capi 206470202.58139533, PER None, volume x0.34 la normale
@@ -266,7 +266,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Southern Company Units CORP UNIT 2026 SER A (NYSE:SONN, secteur Utilities) jour -0.81 %, mois 1529.75 %, prix 51.5 USD, capi 111559487355, PER 11.8, volume x0.15 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 513.21 %, mois 1268.42 %, prix 130 USD, capi 208789790, PER None, volume x20.11 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 513.21 %, mois 1268.42 %, prix 130 USD, capi 208789790, PER None, volume x20.16 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 6.93 %, mois 250.9 %, prix 5.86 USD, capi 662976615.6715329, PER None, volume x1.05 la normale
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour -1.22 %, mois 240.33 %, prix 213.56 USD, capi 699195229.5911928, PER None, volume x0.27 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour 5.14 %, mois 220.11 %, prix 5.73 USD, capi 805463053.1119267, PER None, volume x0.92 la normale
@@ -313,6 +313,11 @@ POSITIONS ET INDICES :
 - Gaztransport & Technigaz SA (EURONEXT:GTT, secteur Producer Manufacturing) jour 1.3 %, mois 12.42 %, prix 202.8 EUR, capi 7383086658, PER 17.0, volume x1.11 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Les Bourses européennes sur la réserve, entre Nvidia et la Fed... - Fortuneo
+- [Banques centrales et taux] US NEW YORK FED: CONSUMER 1-YEAR INFLATION EXPECTATION 3.49% IN NOV., 3.91% IN OCT., 3.90% IN SEPT., 3.58% IN AUG., 3.63% IN JULY; 3.20% IN NOV. 2025 - TradingView
+- [Intelligence artificielle] AI Built Jalapeño in 9 Months and Moved Claude to AMD in 3 Days. Are Chip Designers Like Broadcom and Nvidia Going to Zero? - Yahoo Finance
+- [Crypto] Asian Markets Turn Lower as Crypto Crash Revives AI Fears - WSJ
+- [Crypto] Bitcoin is bottoming. Here's how Mike Khouw is playing it - CNBC
 - [Banques centrales et taux] US NEW YORK FED: CONSUMER 3-YEAR INFLATION EXPECTATION 3.19% IN NOV., 3.29% IN OCT., 3.25% IN SEPT., 3.19% IN AUG., 3.26% IN JULY; 3.00% IN NOV. 2025 - TradingView
 - [Intelligence artificielle] Cerebras Sinks 6%, Nvidia Down 6% as AI Chip Selloff Deepens Ahead of Fed - TIKR.com
 - [Rachats et fusions] Northern Star Resources board unanimously rejects Gold Fields takeover bid - Mining.com
@@ -454,8 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Why Baron Capital Sees a Sustainable Emerging Markets Outperformance Cycle - ETF Trends
 - [Crypto] Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over? - Yahoo Finance
 - [Crypto] UK watchdogs to set out rules for tokenised markets by 2028 - Reuters
-- [Anthropic] Anthropic Stock Is Down 7.7% What's Changed After Quantum Security Overhaul - Simply Wall St
-- [Intelligence artificielle] Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From Custom AI Chips - 24/7 Wall St.
-- [Résultats d'entreprises] A 65-Year-Old Who Bought 1,000 SanDisk Shares at $228 a Year Ago Just Watched a Memory-Price Warning From Bernstein's Mark Li Send It Down 12%. Here's What's Left of His $591,000 Gain - 24/7 Wall St.
-- [Résultats d'entreprises] Northrop Grumman Raised Its Quarterly Dividend Nearly 7%. Here's How Much You Need to Generate $15,000 a Year With L3Harris - 24/7 Wall St.
-- [Petites valeurs en croissance] Is McCormick (MKC) Undervalued On Its
+- [Anthropic] Anthropic Stock Is Down 7.7% What's Changed After Quantum Security Overhaul - 
