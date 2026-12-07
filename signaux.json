@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-06T23:50:36.610010+00:00",
+ "mis_a_jour": "2026-12-07T00:00:39.820062+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -90,10 +90,10 @@
   {
    "nom": "Japan 225 Index",
    "symbole": "TVC:NI225",
-   "prix": 59944.51,
+   "prix": 60407.23,
    "devise": "JPY",
-   "jour_pct": -2.7,
-   "mois_pct": -4.81,
+   "jour_pct": 0.77,
+   "mois_pct": 0.05,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,11 +160,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.08215,
+   "prix": 1.0821,
    "devise": "USD",
-   "jour_pct": -0.05,
+   "jour_pct": -0.06,
    "mois_pct": -3.54,
-   "volume": 3896,
+   "volume": 4370,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43011.9,
+   "prix": 42953.66,
    "devise": "EUR",
-   "jour_pct": 7.8,
-   "mois_pct": -36.48,
-   "volume": 607.02651949,
+   "jour_pct": 7.65,
+   "mois_pct": -36.82,
+   "volume": 607.12706294,
    "volume_relatif": 1.08,
    "capitalisation": null,
    "per": null,
@@ -3399,20 +3399,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": -1.46,
-    "mois_pct": -1.83,
-    "volume": 615543,
-    "volume_relatif": 0.51,
-    "capitalisation": 3468203788086,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.14,
@@ -3421,6 +3407,20 @@
     "mois_pct": -1.54,
     "volume": 454274,
     "volume_relatif": 0.35,
+    "capitalisation": 3468203788086,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": -1.46,
+    "mois_pct": -1.83,
+    "volume": 615543,
+    "volume_relatif": 0.51,
     "capitalisation": 3468203788086,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -6470,5 +6470,20 @@
    "vu_le": "2026-12-06T10:20:40.753541+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 503: Service Unavailable",
+  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
+  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
+  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
+  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
+  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
+  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
+  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
