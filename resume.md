@@ -12,25 +12,25 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3639.5948 , jour 1.08 %, mois 0.76 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.84 USD, jour -6.06 %, mois -21.1 %
 - Gold (TVC:GOLD) : 3759.308 USD, jour -0.55 %, mois -8.04 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08605 USD, jour -0.03 %, mois -2.47 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43668.99 EUR, jour 0.1 %, mois -35.79 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0862 USD, jour -0.01 %, mois -2.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43647.95 EUR, jour 0.05 %, mois -35.82 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.022 , jour 0.44 %, mois 3.87 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Senseonics Holdings, Inc. (NASDAQ:SENS, secteur Electronic Technology) jour 27.16 %, mois 49.5 %, prix 12.08 USD, capi 661748513.7515789, PER None, volume x3.65 la normale
+- Spartan Delta Corp (OTC:DALXF, secteur Energy Minerals) jour 26.47 %, mois 22.34 %, prix 10.13 USD, capi 2083416901.7952073, PER 44.1, volume x1.58 la normale
 - Ready Capital Corporation (NYSE:RC, secteur Finance) jour 22.47 %, mois -50.9 %, prix 5.45 USD, capi 708017404, PER None, volume x2.45 la normale
 - Freedom Holding Corp. (NASDAQ:FRHC, secteur Finance) jour 20.68 %, mois -4.92 %, prix 172.6 USD, capi 11012707827.108095, PER 65.1, volume x1.91 la normale
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour 17.02 %, mois -20.58 %, prix 2.2 USD, capi 483721305.638298, PER None, volume x2.31 la normale
+- Groupe Dynamite Inc. (OTC:GRGDF, secteur Distribution Services) jour 16.16 %, mois 12.63 %, prix 46 USD, capi 5015803062.419737, PER 19.9, volume x16.6 la normale
 - CapitaLand India Trust (OTC:ACNDF, secteur Finance) jour 15.45 %, mois -0.54 %, prix 0.7204 USD, capi 1074289969.7148604, PER 4.5, volume x3.53 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour 14.92 %, mois 54.89 %, prix 2.85 USD, capi 444128162.9637097, PER None, volume x1.09 la normale
 - GCL Global Holdings Ltd (NASDAQ:GCL, secteur Technology Services) jour 14.29 %, mois 69.23 %, prix 1.76 USD, capi 229038363.42857143, PER None, volume x1.19 la normale
-- Manchester United Plc Class A (NYSE:MANU, secteur Consumer Services) jour 13.9 %, mois 10.12 %, prix 24.26 USD, capi 4225468159.225352, PER None, volume x12.77 la normale
-- United Natural Foods, Inc. (NYSE:UNFI, secteur Distribution Services) jour 13.85 %, mois 22.63 %, prix 55.39 USD, capi 3326344303.5533404, PER 24.9, volume x2.34 la normale
-- Yext, Inc. (NYSE:YEXT, secteur Technology Services) jour 13.84 %, mois 16.4 %, prix 8.8 USD, capi 871930604.915912, PER 32.1, volume x4.3 la normale
+- Manchester United Plc Class A (NYSE:MANU, secteur Consumer Services) jour 13.9 %, mois 10.12 %, prix 24.26 USD, capi 4225468159.225352, PER None, volume x12.78 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Cogent Biosciences, Inc. (NASDAQ:COGT, secteur Health Technology) jour -31.89 %, mois -11.28 %, prix 26.2 USD, capi 4558654624.393033, PER None, volume x5.64 la normale
-- Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour -30.59 %, mois -41.73 %, prix 2.36 USD, capi 450202998.35294116, PER None, volume x2.71 la normale
+- Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour -30.59 %, mois -41.73 %, prix 2.36 USD, capi 450202998.35294116, PER None, volume x2.72 la normale
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour -28.88 %, mois -40.7 %, prix 3.89 USD, capi 376879705.12065816, PER None, volume x2.36 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.91 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -7.52 %, prix 0.7725 USD, capi 9911344573.645195, PER 6.4, volume x1.04 la normale
@@ -42,6 +42,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : volumes anormaux :
 - ENEOS Holdings, Inc. (OTC:JXHGF, secteur Energy Minerals) jour 5.48 %, mois -20.86 %, prix 7.32 USD, capi 19469602324.219845, PER 4.4, volume x386.67 la normale
+- Topaz Energy Corp (OTC:TPZEF, secteur Energy Minerals) jour 1.08 %, mois 2.76 %, prix 20.58 USD, capi 3194015945.9170117, PER 30.1, volume x225.97 la normale
 - Iron Horse Acquisitions II Corp. Units Const of 1 Shs + 1/2 Wt + 1 Rt (NASDAQ:IRHOU, secteur Finance) jour -2.76 %, mois -0.2 %, prix 10.21 USD, capi 297597986, PER 66.6, volume x225.22 la normale
 - Essity AB Class B (OTC:ETTYF, secteur Consumer Non-Durables) jour 0.78 %, mois 2.58 %, prix 28.54 USD, capi 19358216143.224873, PER 17.6, volume x113.48 la normale
 - Twelve Seas Investment Co. III Class A (NASDAQ:TWLV, secteur Finance) jour 0.05 %, mois 0.64 %, prix 10.145 USD, capi 237773442.4926181, PER 54.3, volume x97.38 la normale
@@ -50,7 +51,6 @@ POSITIONS ET INDICES :
 - People's Insurance Co. (Group) of China Ltd. Class H (OTC:PINXF, secteur Finance) jour 3.23 %, mois -8.57 %, prix 0.64 USD, capi 44696478217.6796, PER 3.6, volume x69.62 la normale
 - BP PLC (OTC:BPAQF, secteur Energy Minerals) jour 4.32 %, mois -3.01 %, prix 7.49 USD, capi 115752248408.26363, PER 13.3, volume x64.98 la normale
 - Puig Brands, S.A. Unsponsored ADR Class B (OTC:PUGBY, secteur Consumer Non-Durables) jour 0.17 %, mois 7.98 %, prix 11.96 USD, capi 13960791085.684238, PER 19.9, volume x62.78 la normale
-- JAB Acquisition Corp. I Class A (NASDAQ:ATLQ, secteur Finance) jour 0 %, mois 0.5 %, prix 10.07 USD, capi 286613773.5763889, PER None, volume x59.66 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 4.41 %, mois 7.14 %, prix 12.3 EUR, capi 1487451719, PER 15.5, volume x4.16 la normale
@@ -288,7 +288,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.68 %, mois 0.45 %, prix 42.19 USD, capi 3496331520721, PER 2.2, volume x0.98 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.78 %, mois -0.1 %, prix 41.8 USD, capi 3496331520721, PER 2.2, volume x0.32 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.11 %, mois -0.12 %, prix 284.55 USD, capi 3457449641081.358, PER 14.9, volume x0.8 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.11 %, mois -0.12 %, prix 284.55 USD, capi 3457449641081.358, PER 14.9, volume x0.85 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.38 %, mois -1.18 %, prix 280.06 USD, capi 3448068898137.6265, PER 14.6, volume x0.71 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -0.77 %, mois -32.05 %, prix 129.86 USD, capi 3129625883232.1743, PER 14.0, volume x0.68 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.34 %, mois 7.11 %, prix 52.645 USD, capi 1663090367304, PER 1.8, volume x0.71 la normale
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0.43 %, mois 9.7 %, prix 32.57 EUR, capi 14384001623, PER 28.9, volume x0.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La Fed s’apprête à relever ses taux pour freiner l’inflation - Les Affaires
+- [Chine et Asie] HANG SENG INDEX (^HSI) charts, data and news - Yahoo Finance Singapore
+- [Chine et Asie] US charges Chinese businessman over server shipments to China via Megaspeed - China Labour Bulletin
+- [Intelligence artificielle] Who’s the CEO allegedly working to divert Nvidia AI chips to China? - Al Jazeera
+- [Petites valeurs en croissance] Svenska Handelsbanken (OM:SHB A) Stock Still Looks Undervalued Following Its 188% Run - Yahoo Finance
 - [Marchés mondiaux] AI security fears fuel cybersecurity stock rally, with ETF up nearly 85% in 2026 - The Economic Times
 - [Banques centrales et taux] Inflation américaine: la Fed en passe de serrer encore la vis - Zonebourse Suisse
 - [Banques centrales et taux] Le dollar à plat avant la Fed... - Fortuneo
@@ -454,8 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Why Is Robinhood Stock Moving Down Today During Crypto Dip, Longer Market Hours? - Benzinga
 - [Anthropic (FR)] Alcon prolonge sa tendance baissière à Zurich, Goldman tempère ses attentes - Bourse Direct
 - [Anthropic (FR)] Sunny AM prolonge l'échéance de son fonds obligataire vert jusqu'en 2032 - Bourse Direct
-- [Banques centrales et taux] La Fed maintient son taux directeur… pour l’instant - Finance et Investissement
-- [Chine et Asie] After the November Slump, Which Fund Among SPDR EURO STOXX 50 ETF (NYSEARCA:FEZ), iShares China Large-Cap ETF (NYSEARCA:FXI) and Invesco QQQ Trust (NASDAQ:QQQ) Stands Strongest? - kalkine.ca
-- [Intelligence artificielle] Nvidia chip sellers target U.S. data center deals as China curbs hit - CNBC
-- [Intelligence artificielle] AI-fueled chip shortage will add $300 to new car prices by 2027, report says - Ars Technica
-- [Résultats d'entreprises] Designer Brands shares rally after Q3 earnings beat
+- [Banques centrales et taux] La Fed maintient son taux directeur… 
