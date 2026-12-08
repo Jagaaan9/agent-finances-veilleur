@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22552.79 HKD, jour 0.9 %, mois -7.59 %
 - SSE Composite Index (SSE:000001) : 3639.5948 , jour 1.08 %, mois 0.76 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.84 USD, jour -6.06 %, mois -21.1 %
-- Gold (TVC:GOLD) : 3751.94 USD, jour -0.2 %, mois -7.77 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08625 USD, jour -0.01 %, mois -2.45 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43704.24 EUR, jour 0.18 %, mois -35.74 %
+- Gold (TVC:GOLD) : 3754.56 USD, jour -0.13 %, mois -7.75 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08635 USD, jour -0.0 %, mois -2.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43688.83 EUR, jour 0.14 %, mois -35.76 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.022 , jour 0.44 %, mois 3.87 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,12 +30,12 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Cogent Biosciences, Inc. (NASDAQ:COGT, secteur Health Technology) jour -31.89 %, mois -11.28 %, prix 26.2 USD, capi 4558654624.393033, PER None, volume x5.64 la normale
-- Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour -30.59 %, mois -41.73 %, prix 2.36 USD, capi 450202998.35294116, PER None, volume x2.72 la normale
+- Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour -30.59 %, mois -41.73 %, prix 2.36 USD, capi 450202998.35294116, PER None, volume x2.73 la normale
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour -28.88 %, mois -40.7 %, prix 3.89 USD, capi 376879705.12065816, PER None, volume x2.37 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.92 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -7.52 %, prix 0.7725 USD, capi 9911344573.645195, PER 6.4, volume x1.04 la normale
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -21.57 %, prix 0.2 USD, capi 1520136491.0614529, PER 27.1, volume x8.96 la normale
-- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.43 la normale
+- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.44 la normale
 - Korsana Biosciences, Inc. (NASDAQ:KRSA, secteur Health Technology) jour -14.87 %, mois 24.82 %, prix 37.22 USD, capi 1695049427.543001, PER None, volume x0.76 la normale
 - Arvinas, Inc. (NASDAQ:ARVN, secteur Health Technology) jour -14.37 %, mois 7.68 %, prix 7.15 USD, capi 468217830.49101794, PER None, volume x0.89 la normale
 - Jumia Technologies AG Sponsored ADR (NYSE:JMIA, secteur Technology Services) jour -14.32 %, mois -23.45 %, prix 3.95 USD, capi 574257911, PER None, volume x0.91 la normale
@@ -286,8 +286,8 @@ POSITIONS ET INDICES :
 - Kenmare Resources Plc (LSE:KMR, secteur Non-Energy Minerals) jour 1.54 %, mois 22.73 %, prix 297 GBX, capi 258667832.99999997, PER None, volume x2.17 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.68 %, mois 0.45 %, prix 42.19 USD, capi 3496331520721, PER 2.2, volume x0.98 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.78 %, mois -0.1 %, prix 41.8 USD, capi 3496331520721, PER 2.2, volume x0.32 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.68 %, mois 0.45 %, prix 42.19 USD, capi 3496331520721, PER 2.2, volume x0.98 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.11 %, mois -0.12 %, prix 284.55 USD, capi 3457449641081.358, PER 14.9, volume x0.88 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.38 %, mois -1.18 %, prix 280.06 USD, capi 3448068898137.6265, PER 14.6, volume x0.76 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -0.77 %, mois -32.05 %, prix 129.86 USD, capi 3129625883232.1743, PER 14.0, volume x0.68 la normale
@@ -310,6 +310,13 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0.43 %, mois 9.7 %, prix 32.57 EUR, capi 14384001623, PER 28.9, volume x0.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO - Columbia Missourian
+- [Anthropic (FR)] Anthropic renforce les restrictions de Claude pour protéger les systèmes cryptographiques - Bourse Direct
+- [Banques centrales et taux] La Bourse de Paris termine en légère baisse avant la Fed - Bourse Direct
+- [Banques centrales et taux] Cac 40 : Entre débats budgétaires et prudence avant la Fed, le CAC 40 manque de tonus - BFM Bourse
+- [Intelligence artificielle] Synopsys Reports Strong Demand for Its AI Chip Design Tools - Barron's
+- [Rachats et fusions] Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related) - The Globe and Mail
+- [Crypto] Crypto rout rattles investors as Hong Kong positions itself as digital asset hub - South China Morning Post
 - [Anthropic] Anthropic IPO - Columbia Missourian
 - [Anthropic] Wall Street Analysts Set Anthropic Stock Price for 2027 - CryptoRank
 - [Marchés mondiaux] Stock Market Today: S&P 500, Nasdaq Fall as Tesla, Nvidia Sink - CryptoRank
@@ -453,10 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] La Bourse de Paris dans le vert, les marchés attendent la Fed - Bourse Direct
 - [Marchés mondiaux] Dip Buyers Can Spark a December Stock Market Rally - Barron's
 - [Intelligence artificielle] Nvidia's Huang still 'indispensable' despite controversy, experts say - USA Today
-- [Rachats et fusions] Amazon Goes All In on Kai Cenat: The Deal Explained - Like & Subscribe from Natalie Jarvey
-- [Résultats d'entreprises] Yext (YEXT) Stock Jumps 17% on Q3 Fiscal 2027 Earnings Beat - GuruFocus
-- [Petites valeurs en croissance] Cisco (NASDAQ:CSCO) Stock Surges 7% as US$9 Billion AI Outlook and Cybersecurity Demand Fuel Rally - Stocks Down Under
-- [Pays émergents] Top 6 Semiconductor Stocks In India To Invest In December 2026 - Samco
-- [Intelligence artificielle] Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed - The Guardian
-- [Intelligence artificielle] US Says Chinese CEO Acted on Megaspeed Behalf to Divert AI Chips - Bloomberg.com
-- [Rachats et fusions] BKV Bets $2B on SM’s Eagle Ford Assets to Bankroll Power Growth - Hart Energy
