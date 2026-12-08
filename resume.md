@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22552.79 HKD, jour 0.9 %, mois -7.59 %
 - SSE Composite Index (SSE:000001) : 3639.5948 , jour 1.08 %, mois 0.76 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.84 USD, jour -6.06 %, mois -21.1 %
-- Gold (TVC:GOLD) : 3755.15 USD, jour -0.11 %, mois -7.74 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08635 USD, jour -0.0 %, mois -2.44 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43652.79 EUR, jour 0.06 %, mois -35.82 %
+- Gold (TVC:GOLD) : 3752.97 USD, jour -0.17 %, mois -7.79 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08636 USD, jour 0 %, mois -2.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43686.53 EUR, jour 0.14 %, mois -35.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.022 , jour 0.44 %, mois 3.87 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -32,7 +32,7 @@ POSITIONS ET INDICES :
 - Cogent Biosciences, Inc. (NASDAQ:COGT, secteur Health Technology) jour -31.89 %, mois -11.28 %, prix 26.2 USD, capi 4558654624.393033, PER None, volume x5.64 la normale
 - Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour -30.59 %, mois -41.73 %, prix 2.36 USD, capi 450202998.35294116, PER None, volume x2.73 la normale
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour -28.88 %, mois -40.7 %, prix 3.89 USD, capi 376879705.12065816, PER None, volume x2.37 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.92 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.93 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -7.52 %, prix 0.7725 USD, capi 9911344573.645195, PER 6.4, volume x1.04 la normale
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -21.57 %, prix 0.2 USD, capi 1520136491.0614529, PER 27.1, volume x8.96 la normale
 - MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.45 la normale
@@ -210,8 +210,8 @@ POSITIONS ET INDICES :
 - Intertrade Co., Ltd. (TSE:3747, secteur Commercial Services) jour -7.52 %, mois 1.06 %, prix 381 JPY, capi 2960467316, PER 20.5, volume x2.51 la normale
 - AltPlus Holdings Inc. (TSE:3672, secteur Technology Services) jour -7.14 %, mois -23.53 %, prix 13 JPY, capi 1379476059, PER None, volume x0.25 la normale
 - CTI Engineering Co., Ltd. (TSE:9621, secteur Industrial Services) jour -6.81 %, mois -11.28 %, prix 3145 JPY, capi 95508763790, PER 12.0, volume x9.42 la normale
-- OncoTherapy Science, Inc. (TSE:4564, secteur Health Technology) jour -6.67 %, mois -12.5 %, prix 14 JPY, capi 6198655243, PER None, volume x1.16 la normale
 - Wedge Holdings CO., LTD. (TSE:2388, secteur Finance) jour -6.67 %, mois 55.56 %, prix 14 JPY, capi 636826172, PER None, volume x0.33 la normale
+- OncoTherapy Science, Inc. (TSE:4564, secteur Health Technology) jour -6.67 %, mois -12.5 %, prix 14 JPY, capi 6198655243, PER None, volume x1.16 la normale
 
 ÉCRAN Japon : volumes anormaux :
 - EduLab, Inc. (TSE:4427, secteur Commercial Services) jour 13.97 %, mois 18.6 %, prix 204 JPY, capi 1829651302, PER None, volume x89.74 la normale
@@ -270,7 +270,7 @@ POSITIONS ET INDICES :
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -10.0 %, mois 182.91 %, prix 1.53 USD, capi 314282894.40000004, PER None, volume x0.07 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 2.45 %, mois 143.69 %, prix 2.51 USD, capi 658347933.8081633, PER None, volume x1.5 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 0.83 %, mois 137.25 %, prix 12.1 USD, capi 338862925.0416667, PER None, volume x0.4 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.92 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.93 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 6.19 %, mois 115.72 %, prix 3.43 USD, capi 202059900.39009288, PER None, volume x1.0 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0.43 %, mois 9.7 %, prix 32.57 EUR, capi 14384001623, PER 28.9, volume x0.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] MULTI ANTHROPIC SOCIETE GENER (Z5866) - Cours Warrant | DE000FH0WRF2 - Cotation BOLSA DE MADRID - Bourse Direct
+- [Intelligence artificielle] Move Over NVIDIA! This AI Stock Could Soar in 2027 - Nasdaq
+- [Rachats et fusions] Samsung to acquire Modexus for $14.5 billion in its largest-ever deal - Chosunbiz
+- [Rachats et fusions] Elixinol Wellness extends hemp deal to April 2028 - grafa.com
 - [Petites valeurs en croissance] MPS Ltd. Surges 7.72% to Day's High of Rs 2162.35 — Outperforms Sector by 5.8 Percentage Points - MarketsMojo
 - [Crypto] Crypto rout rattles investors as Hong Kong positions itself as digital asset hub - South China Morning Post
 - [Crypto] MEXC Blog: Your Go-To Destination for Crypto, Technology, Finance, and Lifestyle News - Impakter
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - ABC11 News
 - [Résultats d'entreprises] UNH's Valuation Shrinks as Earnings Estimates Rise: Right Time to Buy? - TradingView
 - [Petites valeurs en croissance] Insiders Give Up US$134k As York Space Systems Stock Drops To US$3.67 - Simply Wall St
-- [Petites valeurs en croissance] Scholar Rock (NDQ:SRRK): The Company That Might Benefit From The GLP-1 Revolution Without Selling A GLP-1 Treatment - Stocks Down Under
-- [Pays émergents] Pernod Ricard India listing plans: Firm sets up full-fledged board ahead of stock market debut - Upstox
-- [Pays émergents] GQG is said to sell Adani Power shares worth $1.35 billion - BusinessLine
-- [Anthropic] Why Anthropic stock is down on Tuesday even as other tech names rebound - Invezz
