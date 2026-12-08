@@ -12,15 +12,15 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3639.5948 , jour 1.08 %, mois 0.76 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.84 USD, jour -6.06 %, mois -21.1 %
 - Gold (TVC:GOLD) : 3759.308 USD, jour -0.55 %, mois -8.04 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08637 USD, jour 0.0 %, mois -2.44 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43660.09 EUR, jour 0.08 %, mois -35.81 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.026 , jour 0.52 %, mois 3.95 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08612 USD, jour -0.02 %, mois -2.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43567.61 EUR, jour -0.14 %, mois -35.94 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.022 , jour 0.44 %, mois 3.87 %
 
 ÉCRAN États-Unis : plus fortes hausses :
-- Senseonics Holdings, Inc. (NASDAQ:SENS, secteur Electronic Technology) jour 27.16 %, mois 49.5 %, prix 12.08 USD, capi 661748513.7515789, PER None, volume x3.64 la normale
+- Senseonics Holdings, Inc. (NASDAQ:SENS, secteur Electronic Technology) jour 27.16 %, mois 49.5 %, prix 12.08 USD, capi 661748513.7515789, PER None, volume x3.65 la normale
 - Ready Capital Corporation (NYSE:RC, secteur Finance) jour 22.47 %, mois -50.9 %, prix 5.45 USD, capi 708017404, PER None, volume x2.45 la normale
 - Freedom Holding Corp. (NASDAQ:FRHC, secteur Finance) jour 20.68 %, mois -4.92 %, prix 172.6 USD, capi 11012707827.108095, PER 65.1, volume x1.91 la normale
-- Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour 17.02 %, mois -20.58 %, prix 2.2 USD, capi 483721305.638298, PER None, volume x2.3 la normale
+- Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour 17.02 %, mois -20.58 %, prix 2.2 USD, capi 483721305.638298, PER None, volume x2.31 la normale
 - CapitaLand India Trust (OTC:ACNDF, secteur Finance) jour 15.45 %, mois -0.54 %, prix 0.7204 USD, capi 1074289969.7148604, PER 4.5, volume x3.53 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour 14.92 %, mois 54.89 %, prix 2.85 USD, capi 444128162.9637097, PER None, volume x1.09 la normale
 - GCL Global Holdings Ltd (NASDAQ:GCL, secteur Technology Services) jour 14.29 %, mois 69.23 %, prix 1.76 USD, capi 229038363.42857143, PER None, volume x1.19 la normale
@@ -210,8 +210,8 @@ POSITIONS ET INDICES :
 - Intertrade Co., Ltd. (TSE:3747, secteur Commercial Services) jour -7.52 %, mois 1.06 %, prix 381 JPY, capi 2960467316, PER 20.5, volume x2.51 la normale
 - AltPlus Holdings Inc. (TSE:3672, secteur Technology Services) jour -7.14 %, mois -23.53 %, prix 13 JPY, capi 1379476059, PER None, volume x0.25 la normale
 - CTI Engineering Co., Ltd. (TSE:9621, secteur Industrial Services) jour -6.81 %, mois -11.28 %, prix 3145 JPY, capi 95508763790, PER 12.0, volume x9.42 la normale
-- OncoTherapy Science, Inc. (TSE:4564, secteur Health Technology) jour -6.67 %, mois -12.5 %, prix 14 JPY, capi 6198655243, PER None, volume x1.16 la normale
 - Wedge Holdings CO., LTD. (TSE:2388, secteur Finance) jour -6.67 %, mois 55.56 %, prix 14 JPY, capi 636826172, PER None, volume x0.33 la normale
+- OncoTherapy Science, Inc. (TSE:4564, secteur Health Technology) jour -6.67 %, mois -12.5 %, prix 14 JPY, capi 6198655243, PER None, volume x1.16 la normale
 
 ÉCRAN Japon : volumes anormaux :
 - EduLab, Inc. (TSE:4427, secteur Commercial Services) jour 13.97 %, mois 18.6 %, prix 204 JPY, capi 1829651302, PER None, volume x89.74 la normale
@@ -267,7 +267,7 @@ POSITIONS ET INDICES :
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 1.19 %, mois 255.09 %, prix 5.93 USD, capi 670896145.046075, PER None, volume x0.99 la normale
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour -2.4 %, mois 232.16 %, prix 208.43 USD, capi 682399598.4528469, PER None, volume x0.3 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour -1.66 %, mois 214.8 %, prix 5.635 USD, capi 792108984.0034902, PER None, volume x0.71 la normale
-- LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -10.0 %, mois 182.91 %, prix 1.53 USD, capi 314282894.40000004, PER None, volume x0.06 la normale
+- LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -10.0 %, mois 182.91 %, prix 1.53 USD, capi 314282894.40000004, PER None, volume x0.07 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 2.45 %, mois 143.69 %, prix 2.51 USD, capi 658347933.8081633, PER None, volume x1.49 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 0.83 %, mois 137.25 %, prix 12.1 USD, capi 338862925.0416667, PER None, volume x0.4 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.91 la normale
@@ -286,8 +286,8 @@ POSITIONS ET INDICES :
 - Kenmare Resources Plc (LSE:KMR, secteur Non-Energy Minerals) jour 1.54 %, mois 22.73 %, prix 297 GBX, capi 258667832.99999997, PER None, volume x2.17 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.68 %, mois 0.45 %, prix 42.19 USD, capi 3496331520721, PER 2.2, volume x0.98 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.78 %, mois -0.1 %, prix 41.8 USD, capi 3496331520721, PER 2.2, volume x0.32 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.68 %, mois 0.45 %, prix 42.19 USD, capi 3496331520721, PER 2.2, volume x0.98 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.11 %, mois -0.12 %, prix 284.55 USD, capi 3457449641081.358, PER 14.9, volume x0.8 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.38 %, mois -1.18 %, prix 280.06 USD, capi 3448068898137.6265, PER 14.6, volume x0.71 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -0.77 %, mois -32.05 %, prix 129.86 USD, capi 3129625883232.1743, PER 14.0, volume x0.68 la normale
@@ -310,6 +310,13 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0.43 %, mois 9.7 %, prix 32.57 EUR, capi 14384001623, PER 28.9, volume x0.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Is Up 40% Since Its IPO. What Happens Next May Shock Investors. - The Globe and Mail
+- [Marchés mondiaux] Wall Street wobbles under the weight of big technology companies following a two-day sell-off - KTVN
+- [Rachats et fusions] GMT Venture Partners Completes Acquisition of Mass Cytometry Business from Standard BioTools - Quantisnow
+- [Résultats d'entreprises] Navan, Inc. (NAVN) Stock Rises on Q3 2027 Earnings - Quiver Quantitative
+- [Crypto] XRP price at Dec 8, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 9, 2026 at 5pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 8, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Anthropic va interdire à ses utilisateurs de développer des méthodes inédites ou améliorées de cassage de codes - Zonebourse Suisse
 - [Rachats et fusions] Gold Fields’ $3.6 billion sweetener not enough as Northern Star rebuffs second takeover bid - Brisbane Times
 - [Résultats d'entreprises] lululemon athletica (NASDAQ:LULU) Issues FY 2026 Earnings Guidance - MarketBeat
@@ -451,10 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Why China's Stock Market Can't Keep Up With India's - Bloomberg
 - [Défense, énergie, matières premières] 3 Aerospace-Defense Equipment Stocks With Solid Growth Prospects - The Globe and Mail
 - [Crypto] XRP price at Dec 8, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Dec 8, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Why Anthropic stock is down on Tuesday even as other tech names rebound - Invezz
-- [Banques centrales et taux] Bourse: les marchés retiennent leur souffle avant la Fed - Les Affaires
-- [Banques centrales et taux] Fed: hausse de 25 pb attendue, mais pas de cycle de resserrement marqué - allnews.ch
-- [Intelligence artificielle] Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China - BBC
-- [Résultats d'entreprises] A 65-Year-Old Who Bought 1,000 SanDisk Shares at $29 a Year Ago Watched a Two-Day Selloff Sink It 15%. Here's What's Left of His $74,000 Gain - 24/7 Wall St.
-- [Petites valeurs en croissance] Goldman Sachs (GS) Stock Looks Undervalued After Its 143% Ru
+- [Crypto] HYPE price on Dec 8, 2026 at 2pm EST Crypto Prediction Market - 
