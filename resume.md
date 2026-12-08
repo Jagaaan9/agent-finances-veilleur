@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22552.79 HKD, jour 0.9 %, mois -7.59 %
 - SSE Composite Index (SSE:000001) : 3639.5948 , jour 1.08 %, mois 0.76 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.84 USD, jour -6.06 %, mois -21.1 %
-- Gold (TVC:GOLD) : 3754.56 USD, jour -0.13 %, mois -7.75 %
+- Gold (TVC:GOLD) : 3755.15 USD, jour -0.11 %, mois -7.74 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08635 USD, jour -0.0 %, mois -2.44 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43688.83 EUR, jour 0.14 %, mois -35.76 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43652.79 EUR, jour 0.06 %, mois -35.82 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.022 , jour 0.44 %, mois 3.87 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -35,7 +35,7 @@ POSITIONS ET INDICES :
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.92 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -7.52 %, prix 0.7725 USD, capi 9911344573.645195, PER 6.4, volume x1.04 la normale
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -21.57 %, prix 0.2 USD, capi 1520136491.0614529, PER 27.1, volume x8.96 la normale
-- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.44 la normale
+- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.45 la normale
 - Korsana Biosciences, Inc. (NASDAQ:KRSA, secteur Health Technology) jour -14.87 %, mois 24.82 %, prix 37.22 USD, capi 1695049427.543001, PER None, volume x0.76 la normale
 - Arvinas, Inc. (NASDAQ:ARVN, secteur Health Technology) jour -14.37 %, mois 7.68 %, prix 7.15 USD, capi 468217830.49101794, PER None, volume x0.89 la normale
 - Jumia Technologies AG Sponsored ADR (NYSE:JMIA, secteur Technology Services) jour -14.32 %, mois -23.45 %, prix 3.95 USD, capi 574257911, PER None, volume x0.91 la normale
@@ -310,6 +310,9 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0.43 %, mois 9.7 %, prix 32.57 EUR, capi 14384001623, PER 28.9, volume x0.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Petites valeurs en croissance] MPS Ltd. Surges 7.72% to Day's High of Rs 2162.35 — Outperforms Sector by 5.8 Percentage Points - MarketsMojo
+- [Crypto] Crypto rout rattles investors as Hong Kong positions itself as digital asset hub - South China Morning Post
+- [Crypto] MEXC Blog: Your Go-To Destination for Crypto, Technology, Finance, and Lifestyle News - Impakter
 - [Anthropic] Anthropic IPO - Columbia Missourian
 - [Anthropic (FR)] Anthropic renforce les restrictions de Claude pour protéger les systèmes cryptographiques - Bourse Direct
 - [Banques centrales et taux] La Bourse de Paris termine en légère baisse avant la Fed - Bourse Direct
@@ -457,6 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Pernod Ricard India listing plans: Firm sets up full-fledged board ahead of stock market debut - Upstox
 - [Pays émergents] GQG is said to sell Adani Power shares worth $1.35 billion - BusinessLine
 - [Anthropic] Why Anthropic stock is down on Tuesday even as other tech names rebound - Invezz
-- [Anthropic (FR)] La Bourse de Paris dans le vert, les marchés attendent la Fed - Bourse Direct
-- [Marchés mondiaux] Dip Buyers Can Spark a December Stock Market Rally - Barron's
-- [Intelligence artificielle] Nvidia's Huang still 'indispensable' despite controversy, experts say - USA Today
