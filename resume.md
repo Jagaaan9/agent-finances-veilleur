@@ -11,13 +11,13 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22552.79 HKD, jour 0.9 %, mois -7.59 %
 - SSE Composite Index (SSE:000001) : 3639.5948 , jour 1.08 %, mois 0.76 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.84 USD, jour -6.06 %, mois -21.1 %
-- Gold (TVC:GOLD) : 3755.35 USD, jour -0.65 %, mois -8.14 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08645 USD, jour -0.06 %, mois -3.15 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43643.47 EUR, jour 0.04 %, mois -35.83 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.024 , jour 0.48 %, mois 3.91 %
+- Gold (TVC:GOLD) : 3758.19 USD, jour -0.58 %, mois -8.07 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08646 USD, jour -0.06 %, mois -3.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43691.32 EUR, jour 0.15 %, mois -35.76 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.4 %, mois 3.83 %
 
 ÉCRAN États-Unis : plus fortes hausses :
-- Senseonics Holdings, Inc. (NASDAQ:SENS, secteur Electronic Technology) jour 27.16 %, mois 49.5 %, prix 12.08 USD, capi 661748513.7515789, PER None, volume x3.63 la normale
+- Senseonics Holdings, Inc. (NASDAQ:SENS, secteur Electronic Technology) jour 27.16 %, mois 49.5 %, prix 12.08 USD, capi 661748513.7515789, PER None, volume x3.64 la normale
 - Ready Capital Corporation (NYSE:RC, secteur Finance) jour 22.47 %, mois -50.9 %, prix 5.45 USD, capi 708017404, PER None, volume x2.45 la normale
 - Freedom Holding Corp. (NASDAQ:FRHC, secteur Finance) jour 20.68 %, mois -4.92 %, prix 172.6 USD, capi 11012707827.108095, PER 65.1, volume x1.91 la normale
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour 17.02 %, mois -20.58 %, prix 2.2 USD, capi 483721305.638298, PER None, volume x2.3 la normale
@@ -87,20 +87,20 @@ POSITIONS ET INDICES :
 - Vulcan Energy Resources Ltd. (TRADEGATE:VUL, secteur Non-Energy Minerals) jour 6.91 %, mois 1.08 %, prix 0.7035 EUR, capi 321575051.2111717, PER None, volume x0.42 la normale
 - Space Exploration Technologies Corp. Class A (TRADEGATE:SPX, secteur Communications) jour 5.2 %, mois 10.12 %, prix 124.22 EUR, capi 1601696641401.8013, PER None, volume x0.63 la normale
 - Great Wall Motor Co., Ltd. Class H (LS:A0M4X0, secteur Consumer Durables) jour 3.62 %, mois -16.41 %, prix 0.6043 EUR, capi 11999540059.797798, PER 8.0, volume x62.57 la normale
-- Metaplanet Inc. (GETTEX:DN3, secteur Finance) jour 2.71 %, mois -41.33 %, prix 0.7773 EUR, capi 993630188.5222046, PER None, volume x0.67 la normale
 - Sivers Semiconductors AB (TRADEGATE:2DG, secteur Electronic Technology) jour 2.45 %, mois -15.45 %, prix 1.127 EUR, capi 344730758.75964785, PER None, volume x0.3 la normale
 - Almonty Industries Inc. (TRADEGATE:ALI1, secteur Non-Energy Minerals) jour 2.33 %, mois -5.54 %, prix 6.678 EUR, capi 1859979826.6837163, PER 27.7, volume x0.59 la normale
 - Eutelsat Communications SA (TRADEGATE:E3B, secteur Communications) jour 2.33 %, mois -3.95 %, prix 1.716 EUR, capi 1958865149, PER None, volume x2.33 la normale
 - NEL ASA (GETTEX:D7G, secteur Producer Manufacturing) jour 2.17 %, mois 2.06 %, prix 0.1884 EUR, capi 340398108.7334296, PER None, volume x0.83 la normale
+- Anthropic, PBC Class A (GETTEX:1ANT, secteur Technology Services) jour 2.14 %, mois 28.2 %, prix 106.78 EUR, capi 1422456770724.819, PER None, volume x0.93 la normale
 
 ÉCRAN Allemagne : plus fortes baisses :
-- SEALSQ Corp. (GETTEX:8OE, secteur Electronic Technology) jour -20.41 %, mois 144.55 %, prix 2.69 EUR, capi 794147802.7285355, PER None, volume x2.18 la normale
+- SEALSQ Corp. (GETTEX:8OE, secteur Electronic Technology) jour -21.89 %, mois 140 %, prix 2.64 EUR, capi 794147802.7285355, PER None, volume x2.18 la normale
 - Durr AG (XETR:DUE, secteur Producer Manufacturing) jour -16.3 %, mois -14.75 %, prix 13.76 EUR, capi 1137682228, PER 4.9, volume x8.53 la normale
 - Durr AG (TRADEGATE:DUE, secteur Producer Manufacturing) jour -15.64 %, mois -14.6 %, prix 13.92 EUR, capi 1137682228, PER 5.0, volume x20.47 la normale
 - SCHOTT Pharma AG & Co. KGaA (XETR:1SXP, secteur Health Technology) jour -13.43 %, mois -17.18 %, prix 18.18 EUR, capi 3162906784, PER 20.0, volume x4.06 la normale
 - thyssenkrupp AG (XETR:TKA, secteur Non-Energy Minerals) jour -10.86 %, mois -15.37 %, prix 9.952 EUR, capi 6950566834, PER 21.6, volume x3.56 la normale
 - thyssenkrupp AG (TRADEGATE:TKA, secteur Non-Energy Minerals) jour -10.67 %, mois -15.39 %, prix 10.005 EUR, capi 6950566834, PER 21.7, volume x6.34 la normale
-- thyssenkrupp AG (GETTEX:TKA, secteur Non-Energy Minerals) jour -10.09 %, mois -14.81 %, prix 10.07 EUR, capi 6950566834, PER 21.8, volume x3.47 la normale
+- thyssenkrupp AG (GETTEX:TKA, secteur Non-Energy Minerals) jour -10.27 %, mois -14.97 %, prix 10.05 EUR, capi 6950566834, PER 21.8, volume x3.47 la normale
 - Plug Power Inc. (XETR:PLUN, secteur Electronic Technology) jour -8.01 %, mois -15.23 %, prix 1.0308 EUR, capi 1492775058.6460357, PER None, volume x0.35 la normale
 - Ocugen Inc (TRADEGATE:2H51, secteur Health Technology) jour -7.89 %, mois 38.03 %, prix 0.98 EUR, capi 362083494.47577345, PER None, volume x0.82 la normale
 - NagaCorp Ltd. (LS:A0LB2X, secteur Consumer Services) jour -5.86 %, mois -15.73 %, prix 0.209 EUR, capi 905984061.3856103, PER 3.5, volume x2.45 la normale
@@ -113,9 +113,9 @@ POSITIONS ET INDICES :
 - thyssenkrupp AG (TRADEGATE:TKA, secteur Non-Energy Minerals) jour -10.67 %, mois -15.39 %, prix 10.005 EUR, capi 6950566834, PER 21.7, volume x6.34 la normale
 - SCHOTT Pharma AG & Co. KGaA (XETR:1SXP, secteur Health Technology) jour -13.43 %, mois -17.18 %, prix 18.18 EUR, capi 3162906784, PER 20.0, volume x4.06 la normale
 - BP PLC (FWB:BPE5, secteur Energy Minerals) jour -0.19 %, mois 0.9 %, prix 6.815 EUR, capi 105539048510.19255, PER 13.8, volume x3.88 la normale
-- Aroundtown SA (GETTEX:AT1, secteur Finance) jour -1.35 %, mois 16.34 %, prix 1.894 EUR, capi 2106477800, PER 7.9, volume x3.7 la normale
+- Aroundtown SA (GETTEX:AT1, secteur Finance) jour -3.8 %, mois 13.45 %, prix 1.847 EUR, capi 2106477800, PER 7.7, volume x3.76 la normale
 - thyssenkrupp AG (XETR:TKA, secteur Non-Energy Minerals) jour -10.86 %, mois -15.37 %, prix 9.952 EUR, capi 6950566834, PER 21.6, volume x3.56 la normale
-- thyssenkrupp AG (GETTEX:TKA, secteur Non-Energy Minerals) jour -10.09 %, mois -14.81 %, prix 10.07 EUR, capi 6950566834, PER 21.8, volume x3.47 la normale
+- thyssenkrupp AG (GETTEX:TKA, secteur Non-Energy Minerals) jour -10.27 %, mois -14.97 %, prix 10.05 EUR, capi 6950566834, PER 21.8, volume x3.47 la normale
 
 ÉCRAN Hong Kong / Chine : plus fortes hausses :
 - China Asia Valley Group Limited (HKEX:63, secteur Finance) jour 69.57 %, mois 265.62 %, prix 0.117 HKD, capi 438336437, PER 65, volume x11.4 la normale
@@ -310,6 +310,9 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0.43 %, mois 9.7 %, prix 32.57 EUR, capi 14384001623, PER 28.9, volume x0.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 · cyber.hendryadrian.com - Howl.Link
+- [Rachats et fusions] Resonance Consultancy Acquires JLL's Global Tourism & Destination... - Quantisnow
+- [Résultats d'entreprises] Broadridge Raises Fiscal 2027 Adjusted EPS Growth Guidance to 9-13% - Quiver Quantitative
 - [Anthropic] Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development - ABC Columbia
 - [Marchés mondiaux] Wall Street wobbles under the weight of big technology companies following a two-day sell-off - Idaho State Journal
 - [Chine et Asie] The short-seller who called the Nvidia scandal months ago has a new target - Business Insider
@@ -455,6 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Indian markets close mixed on Tuesday; Sensex drops 71 points, Nifty gains 14 - The New Indian Express
 - [Intelligence artificielle] Megaspeed-linked Chinese CEO diverted Nvidia AI chips to China: US indictment - South China Morning Post
 - [Intelligence artificielle] Justice Department accuses three people of conspiring to smuggle AI chips to China - NBC News
-- [Intelligence artificielle] Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - CBC
-- [Petites valeurs en croissance] Netflix (NFLX) Highlights Growth Runway, Is The 28% Undervaluation Case Convincing? - Simply Wall St
-- [Marchés mondiaux] S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - The Mighty 790 KFG
+- [Intelligence artificielle] Chin
