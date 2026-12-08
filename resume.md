@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 116.8 USD, jour 0.97 %, mois 4.75 %
@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22552.79 HKD, jour 0.9 %, mois -7.59 %
 - SSE Composite Index (SSE:000001) : 3639.5948 , jour 1.08 %, mois 0.76 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.84 USD, jour -6.06 %, mois -21.1 %
-- Gold (TVC:GOLD) : 3759.308 USD, jour -0.55 %, mois -8.04 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08621 USD, jour -0.01 %, mois -2.45 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43764.24 EUR, jour 0.31 %, mois -35.65 %
+- Gold (TVC:GOLD) : 3760.165 USD, jour 0.02 %, mois -7.61 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08626 USD, jour -0.01 %, mois -2.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43761.89 EUR, jour 0.31 %, mois -35.66 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.022 , jour 0.44 %, mois 3.87 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -32,10 +32,10 @@ POSITIONS ET INDICES :
 - Cogent Biosciences, Inc. (NASDAQ:COGT, secteur Health Technology) jour -31.89 %, mois -11.28 %, prix 26.2 USD, capi 4558654624.393033, PER None, volume x5.64 la normale
 - Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour -30.59 %, mois -41.73 %, prix 2.36 USD, capi 450202998.35294116, PER None, volume x2.72 la normale
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour -28.88 %, mois -40.7 %, prix 3.89 USD, capi 376879705.12065816, PER None, volume x2.37 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.91 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.92 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -7.52 %, prix 0.7725 USD, capi 9911344573.645195, PER 6.4, volume x1.04 la normale
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -21.57 %, prix 0.2 USD, capi 1520136491.0614529, PER 27.1, volume x8.96 la normale
-- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.42 la normale
+- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.43 la normale
 - Korsana Biosciences, Inc. (NASDAQ:KRSA, secteur Health Technology) jour -14.87 %, mois 24.82 %, prix 37.22 USD, capi 1695049427.543001, PER None, volume x0.76 la normale
 - Arvinas, Inc. (NASDAQ:ARVN, secteur Health Technology) jour -14.37 %, mois 7.68 %, prix 7.15 USD, capi 468217830.49101794, PER None, volume x0.89 la normale
 - Jumia Technologies AG Sponsored ADR (NYSE:JMIA, secteur Technology Services) jour -14.32 %, mois -23.45 %, prix 3.95 USD, capi 574257911, PER None, volume x0.91 la normale
@@ -210,8 +210,8 @@ POSITIONS ET INDICES :
 - Intertrade Co., Ltd. (TSE:3747, secteur Commercial Services) jour -7.52 %, mois 1.06 %, prix 381 JPY, capi 2960467316, PER 20.5, volume x2.51 la normale
 - AltPlus Holdings Inc. (TSE:3672, secteur Technology Services) jour -7.14 %, mois -23.53 %, prix 13 JPY, capi 1379476059, PER None, volume x0.25 la normale
 - CTI Engineering Co., Ltd. (TSE:9621, secteur Industrial Services) jour -6.81 %, mois -11.28 %, prix 3145 JPY, capi 95508763790, PER 12.0, volume x9.42 la normale
-- Wedge Holdings CO., LTD. (TSE:2388, secteur Finance) jour -6.67 %, mois 55.56 %, prix 14 JPY, capi 636826172, PER None, volume x0.33 la normale
 - OncoTherapy Science, Inc. (TSE:4564, secteur Health Technology) jour -6.67 %, mois -12.5 %, prix 14 JPY, capi 6198655243, PER None, volume x1.16 la normale
+- Wedge Holdings CO., LTD. (TSE:2388, secteur Finance) jour -6.67 %, mois 55.56 %, prix 14 JPY, capi 636826172, PER None, volume x0.33 la normale
 
 ÉCRAN Japon : volumes anormaux :
 - EduLab, Inc. (TSE:4427, secteur Commercial Services) jour 13.97 %, mois 18.6 %, prix 204 JPY, capi 1829651302, PER None, volume x89.74 la normale
@@ -270,7 +270,7 @@ POSITIONS ET INDICES :
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -10.0 %, mois 182.91 %, prix 1.53 USD, capi 314282894.40000004, PER None, volume x0.07 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 2.45 %, mois 143.69 %, prix 2.51 USD, capi 658347933.8081633, PER None, volume x1.49 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 0.83 %, mois 137.25 %, prix 12.1 USD, capi 338862925.0416667, PER None, volume x0.4 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.91 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.92 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 6.19 %, mois 115.72 %, prix 3.43 USD, capi 202059900.39009288, PER None, volume x1.0 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
@@ -310,6 +310,12 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0.43 %, mois 9.7 %, prix 32.57 EUR, capi 14384001623, PER 28.9, volume x0.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Chinese tech CEO indicting for conspiracy involving Nvidia AI chips - WORLD News Group
+- [Rachats et fusions] Samsung has agreed to buy Modexus for about $14.5 billion, pending shareholder and regulatory approval. - Stock Titan
+- [Rachats et fusions] MDS of Michigan Acquired by DXP Enterprises (NASDAQ: DXPE) - Quantisnow
+- [Petites valeurs en croissance] Top 3 Canadian Undervalued Stocks To Watch In December 2026 - Yahoo Finance
+- [Petites valeurs en croissance] Why Bloom Energy Stock Is Gaining Attention Over A SpaceX Data Center Proposal - Yahoo Finance
+- [Crypto] GameStop dumps $329 million in bitcoin after buying at much higher prices - CoinDesk
 - [Anthropic] Should You Buy Anthropic Stock Before It Joins the Nasdaq-100 on Dec. 21? - Barchart.com
 - [Défense, énergie, matières premières] Quantum computing defense may be kicking off a multi-year spending boom - Yahoo Finance
 - [Anthropic] Why Anthropic Stock Could Hit Some Trouble Above $120 - Barron's
@@ -454,9 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] United Natural Foods shares up in premarket trade after Q1 profit beat - Investing.com
 - [Défense, énergie, matières premières] 5 Best Aerospace Stocks to Buy for 2027 - Yahoo Finance
 - [Anthropic (FR)] Intuit Inc. et Anthropic annoncent le lancement de QuickBooks et d’Intuit Accountant Suite dans Claude - Zonebourse Suisse
-- [Anthropic (FR)] Anthropic interdit l’utilisation de Claude pour mettre au point de nouvelles méthodes de cassage du chiffrement - Zonebourse
-- [Marchés mondiaux] Okta Stock Jumps as Cybersecurity Rally Reignites: What's Going On? - Benzinga
-- [Bourse de Paris et Europe] L'Europe patiente à la veille du verdict de la Fed - Bourse Direct
-- [Banques centrales et taux] La Fed entame sa dernière réunion de 2026, un tour de vis attendu - allnews.ch
-- [Banques centrales et taux] Nouveau « murmureur de la Fed » : la hausse des taux de jeudi est une certitude, mais combien de nouvelles hausses auro… - 深潮TechFlow
-- [Intelligence artificielle] Executive Working On Behalf Of Megaspeed Indicted For Diverting Nvidia Chips To China - Forbe
