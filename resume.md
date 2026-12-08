@@ -13,7 +13,7 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 21.84 USD, jour -6.06 %, mois -21.1 %
 - Gold (TVC:GOLD) : 3759.308 USD, jour -0.55 %, mois -8.04 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.08621 USD, jour -0.01 %, mois -2.45 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43708.74 EUR, jour 0.19 %, mois -35.73 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43764.24 EUR, jour 0.31 %, mois -35.65 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.022 , jour 0.44 %, mois 3.87 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -24,7 +24,7 @@ POSITIONS ET INDICES :
 - Stewards, Inc. (NASDAQ:SWRD, secteur Non-Energy Minerals) jour 17.02 %, mois -20.58 %, prix 2.2 USD, capi 483721305.638298, PER None, volume x2.31 la normale
 - Groupe Dynamite Inc. (OTC:GRGDF, secteur Distribution Services) jour 16.16 %, mois 12.63 %, prix 46 USD, capi 5015803062.419737, PER 19.9, volume x16.6 la normale
 - CapitaLand India Trust (OTC:ACNDF, secteur Finance) jour 15.45 %, mois -0.54 %, prix 0.7204 USD, capi 1074289969.7148604, PER 4.5, volume x3.53 la normale
-- ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour 14.92 %, mois 54.89 %, prix 2.85 USD, capi 444128162.9637097, PER None, volume x1.09 la normale
+- ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour 14.92 %, mois 54.89 %, prix 2.85 USD, capi 444128162.9637097, PER None, volume x1.1 la normale
 - GCL Global Holdings Ltd (NASDAQ:GCL, secteur Technology Services) jour 14.29 %, mois 69.23 %, prix 1.76 USD, capi 229038363.42857143, PER None, volume x1.19 la normale
 - Manchester United Plc Class A (NYSE:MANU, secteur Consumer Services) jour 13.9 %, mois 10.12 %, prix 24.26 USD, capi 4225468159.225352, PER None, volume x12.78 la normale
 
@@ -35,7 +35,7 @@ POSITIONS ET INDICES :
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.91 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -7.52 %, prix 0.7725 USD, capi 9911344573.645195, PER 6.4, volume x1.04 la normale
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -21.57 %, prix 0.2 USD, capi 1520136491.0614529, PER 27.1, volume x8.96 la normale
-- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.41 la normale
+- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.42 la normale
 - Korsana Biosciences, Inc. (NASDAQ:KRSA, secteur Health Technology) jour -14.87 %, mois 24.82 %, prix 37.22 USD, capi 1695049427.543001, PER None, volume x0.76 la normale
 - Arvinas, Inc. (NASDAQ:ARVN, secteur Health Technology) jour -14.37 %, mois 7.68 %, prix 7.15 USD, capi 468217830.49101794, PER None, volume x0.89 la normale
 - Jumia Technologies AG Sponsored ADR (NYSE:JMIA, secteur Technology Services) jour -14.32 %, mois -23.45 %, prix 3.95 USD, capi 574257911, PER None, volume x0.91 la normale
@@ -210,8 +210,8 @@ POSITIONS ET INDICES :
 - Intertrade Co., Ltd. (TSE:3747, secteur Commercial Services) jour -7.52 %, mois 1.06 %, prix 381 JPY, capi 2960467316, PER 20.5, volume x2.51 la normale
 - AltPlus Holdings Inc. (TSE:3672, secteur Technology Services) jour -7.14 %, mois -23.53 %, prix 13 JPY, capi 1379476059, PER None, volume x0.25 la normale
 - CTI Engineering Co., Ltd. (TSE:9621, secteur Industrial Services) jour -6.81 %, mois -11.28 %, prix 3145 JPY, capi 95508763790, PER 12.0, volume x9.42 la normale
-- OncoTherapy Science, Inc. (TSE:4564, secteur Health Technology) jour -6.67 %, mois -12.5 %, prix 14 JPY, capi 6198655243, PER None, volume x1.16 la normale
 - Wedge Holdings CO., LTD. (TSE:2388, secteur Finance) jour -6.67 %, mois 55.56 %, prix 14 JPY, capi 636826172, PER None, volume x0.33 la normale
+- OncoTherapy Science, Inc. (TSE:4564, secteur Health Technology) jour -6.67 %, mois -12.5 %, prix 14 JPY, capi 6198655243, PER None, volume x1.16 la normale
 
 ÉCRAN Japon : volumes anormaux :
 - EduLab, Inc. (TSE:4427, secteur Commercial Services) jour 13.97 %, mois 18.6 %, prix 204 JPY, capi 1829651302, PER None, volume x89.74 la normale
@@ -286,8 +286,8 @@ POSITIONS ET INDICES :
 - Kenmare Resources Plc (LSE:KMR, secteur Non-Energy Minerals) jour 1.54 %, mois 22.73 %, prix 297 GBX, capi 258667832.99999997, PER None, volume x2.17 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.68 %, mois 0.45 %, prix 42.19 USD, capi 3496331520721, PER 2.2, volume x0.98 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.78 %, mois -0.1 %, prix 41.8 USD, capi 3496331520721, PER 2.2, volume x0.32 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.68 %, mois 0.45 %, prix 42.19 USD, capi 3496331520721, PER 2.2, volume x0.98 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.11 %, mois -0.12 %, prix 284.55 USD, capi 3457449641081.358, PER 14.9, volume x0.88 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.38 %, mois -1.18 %, prix 280.06 USD, capi 3448068898137.6265, PER 14.6, volume x0.75 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -0.77 %, mois -32.05 %, prix 129.86 USD, capi 3129625883232.1743, PER 14.0, volume x0.68 la normale
@@ -310,6 +310,8 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0.43 %, mois 9.7 %, prix 32.57 EUR, capi 14384001623, PER 28.9, volume x0.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Should You Buy Anthropic Stock Before It Joins the Nasdaq-100 on Dec. 21? - Barchart.com
+- [Défense, énergie, matières premières] Quantum computing defense may be kicking off a multi-year spending boom - Yahoo Finance
 - [Anthropic] Why Anthropic Stock Could Hit Some Trouble Above $120 - Barron's
 - [Banques centrales et taux] Inflation américaine : la Fed en passe de serrer encore la vis - TradingView
 - [Résultats d'entreprises] Synopsys (NASDAQ:SNPS) Announces FY 2027 Earnings Guidance - MarketBeat
@@ -457,6 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] L'Europe patiente à la veille du verdict de la Fed - Bourse Direct
 - [Banques centrales et taux] La Fed entame sa dernière réunion de 2026, un tour de vis attendu - allnews.ch
 - [Banques centrales et taux] Nouveau « murmureur de la Fed » : la hausse des taux de jeudi est une certitude, mais combien de nouvelles hausses auro… - 深潮TechFlow
-- [Intelligence artificielle] Executive Working On Behalf Of Megaspeed Indicted For Diverting Nvidia Chips To China - Forbes
-- [Intelligence artificielle] Justice Department indicts Chinese executive in Nvidia chip smuggling case - Yahoo Finance
-- [Pays émergents] Why Baron Capital Sees a Sustainable Emerging Markets Outperformance Cycle - ETF Database
+- [Intelligence artificielle] Executive Working On Behalf Of Megaspeed Indicted For Diverting Nvidia Chips To China - Forbe
