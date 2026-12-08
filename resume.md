@@ -11,13 +11,13 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22552.79 HKD, jour 0.9 %, mois -7.59 %
 - SSE Composite Index (SSE:000001) : 3639.5948 , jour 1.08 %, mois 0.76 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.84 USD, jour -6.06 %, mois -21.1 %
-- Gold (TVC:GOLD) : 3760.165 USD, jour 0.02 %, mois -7.61 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08626 USD, jour -0.01 %, mois -2.45 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43761.89 EUR, jour 0.31 %, mois -35.66 %
+- Gold (TVC:GOLD) : 3751.94 USD, jour -0.2 %, mois -7.77 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08625 USD, jour -0.01 %, mois -2.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43704.24 EUR, jour 0.18 %, mois -35.74 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.022 , jour 0.44 %, mois 3.87 %
 
 ÉCRAN États-Unis : plus fortes hausses :
-- Senseonics Holdings, Inc. (NASDAQ:SENS, secteur Electronic Technology) jour 27.16 %, mois 49.5 %, prix 12.08 USD, capi 661748513.7515789, PER None, volume x3.65 la normale
+- Senseonics Holdings, Inc. (NASDAQ:SENS, secteur Electronic Technology) jour 27.16 %, mois 49.5 %, prix 12.08 USD, capi 661748513.7515789, PER None, volume x3.66 la normale
 - Spartan Delta Corp (OTC:DALXF, secteur Energy Minerals) jour 26.47 %, mois 22.34 %, prix 10.13 USD, capi 2083416901.7952073, PER 44.1, volume x1.58 la normale
 - Ready Capital Corporation (NYSE:RC, secteur Finance) jour 22.47 %, mois -50.9 %, prix 5.45 USD, capi 708017404, PER None, volume x2.45 la normale
 - Freedom Holding Corp. (NASDAQ:FRHC, secteur Finance) jour 20.68 %, mois -4.92 %, prix 172.6 USD, capi 11012707827.108095, PER 65.1, volume x1.91 la normale
@@ -268,7 +268,7 @@ POSITIONS ET INDICES :
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour -2.4 %, mois 232.16 %, prix 208.43 USD, capi 682399598.4528469, PER None, volume x0.3 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour -1.66 %, mois 214.8 %, prix 5.635 USD, capi 792108984.0034902, PER None, volume x0.71 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -10.0 %, mois 182.91 %, prix 1.53 USD, capi 314282894.40000004, PER None, volume x0.07 la normale
-- Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 2.45 %, mois 143.69 %, prix 2.51 USD, capi 658347933.8081633, PER None, volume x1.49 la normale
+- Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 2.45 %, mois 143.69 %, prix 2.51 USD, capi 658347933.8081633, PER None, volume x1.5 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 0.83 %, mois 137.25 %, prix 12.1 USD, capi 338862925.0416667, PER None, volume x0.4 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.92 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 6.19 %, mois 115.72 %, prix 3.43 USD, capi 202059900.39009288, PER None, volume x1.0 la normale
@@ -286,10 +286,10 @@ POSITIONS ET INDICES :
 - Kenmare Resources Plc (LSE:KMR, secteur Non-Energy Minerals) jour 1.54 %, mois 22.73 %, prix 297 GBX, capi 258667832.99999997, PER None, volume x2.17 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.78 %, mois -0.1 %, prix 41.8 USD, capi 3496331520721, PER 2.2, volume x0.32 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.68 %, mois 0.45 %, prix 42.19 USD, capi 3496331520721, PER 2.2, volume x0.98 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.78 %, mois -0.1 %, prix 41.8 USD, capi 3496331520721, PER 2.2, volume x0.32 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.11 %, mois -0.12 %, prix 284.55 USD, capi 3457449641081.358, PER 14.9, volume x0.88 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.38 %, mois -1.18 %, prix 280.06 USD, capi 3448068898137.6265, PER 14.6, volume x0.75 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.38 %, mois -1.18 %, prix 280.06 USD, capi 3448068898137.6265, PER 14.6, volume x0.76 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -0.77 %, mois -32.05 %, prix 129.86 USD, capi 3129625883232.1743, PER 14.0, volume x0.68 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.34 %, mois 7.11 %, prix 52.645 USD, capi 1663090367304, PER 1.8, volume x0.71 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -1.91 %, mois -6.1 %, prix 665.15 USD, capi 852013460918.1802, PER 9.0, volume x0.65 la normale
@@ -310,6 +310,17 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0.43 %, mois 9.7 %, prix 32.57 EUR, capi 14384001623, PER 28.9, volume x0.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO - Columbia Missourian
+- [Anthropic] Wall Street Analysts Set Anthropic Stock Price for 2027 - CryptoRank
+- [Marchés mondiaux] Stock Market Today: S&P 500, Nasdaq Fall as Tesla, Nvidia Sink - CryptoRank
+- [Marchés mondiaux] Wall Street Wobbles Under the Weight of Big Technology Companies Following a Two-Day Sell-Off - U.S. News & World Report
+- [Banques centrales et taux] Bitcoin : Entre espoir de rebond et peur d’un nouveau krach, le marché attend la Fed - TradingView
+- [Intelligence artificielle] Move Over NVIDIA! This AI Stock Could Soar in 2027 - TradingView
+- [Rachats et fusions] Why Shares in SpaceX Popped Higher Today (Hint: It's Tesla Related) - The Globe and Mail
+- [Défense, énergie, matières premières] General Dynamics Corporation (GD)’s Financial Performance Reflects Reasons Behind Hedge Funds’ Interest - Yahoo Finance
+- [Défense, énergie, matières premières] Is Lockheed Martin (LMT) Stock Outpacing Its Aerospace Peers This Year? - Yahoo Finance
+- [Crypto] XRP price at Dec 8, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Crypto Market Today, Dec. 8: Bitcoin Holds Near $47,000 as SEC Unveils Major Crypto Proposal - The Motley Fool
 - [Intelligence artificielle] Chinese tech CEO indicting for conspiracy involving Nvidia AI chips - WORLD News Group
 - [Rachats et fusions] Samsung has agreed to buy Modexus for about $14.5 billion, pending shareholder and regulatory approval. - Stock Titan
 - [Rachats et fusions] MDS of Michigan Acquired by DXP Enterprises (NASDAQ: DXPE) - Quantisnow
@@ -449,14 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed - The Guardian
 - [Intelligence artificielle] US Says Chinese CEO Acted on Megaspeed Behalf to Divert AI Chips - Bloomberg.com
 - [Rachats et fusions] BKV Bets $2B on SM’s Eagle Ford Assets to Bankroll Power Growth - Hart Energy
-- [Résultats d'entreprises] [AutoZone Q1 2027 Earnings Call] AutoZone Posts 20.9% EPS Surge to $37.51 as Sales Top $5 Billion, But Warns of $0.80 Peso Headwind and Choppy November - BigGo Finance
-- [Défense, énergie, matières premières] Bombardier Inc. (BBD-B.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] CZ Says He Bought Bitcoin Daily Through the Crash. Here’s What the Investment Would Have Returned - Yahoo Finance
-- [Anthropic] Anthropic Stock Faces 5-State Push to Delay Nasdaq-100 Entry - Gotrade
-- [Anthropic (FR)] Anthropic interdit l’utilisation de Claude pour mettre au point de nouvelles méthodes de cassage du chiffrement - Zonebourse Suisse
-- [Anthropic (FR)] Anthropic interdit l'utilisation de Claude pour de nouvelles méthodes de déchiffrement - Boursorama
-- [Intelligence artificielle] US government accuses executive of diverting Nvidia AI chips to China - Al Jazeera
-- [Intelligence artificielle] Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - ABC7 Los Angeles
-- [Résultats d'entreprises] United Natural Foods shares up in premarket trade after Q1 profit beat - Investing.com
-- [Défense, énergie, matières premières] 5 Best Aerospace Stocks to Buy for 2027 - Yahoo Finance
-- [Anthropic (FR)] Intuit Inc. et Anthropic annoncent le lancement de QuickBooks et d’Intuit Accountant Suite dans Claude - Zonebourse Suisse
