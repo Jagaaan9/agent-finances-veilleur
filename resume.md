@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22552.79 HKD, jour 0.9 %, mois -7.59 %
 - SSE Composite Index (SSE:000001) : 3639.5948 , jour 1.08 %, mois 0.76 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.84 USD, jour -6.06 %, mois -21.1 %
-- Gold (TVC:GOLD) : 3752.97 USD, jour -0.17 %, mois -7.79 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08636 USD, jour 0 %, mois -2.44 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43686.53 EUR, jour 0.14 %, mois -35.77 %
+- Gold (TVC:GOLD) : 3755.16 USD, jour -0.11 %, mois -7.74 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08662 USD, jour 0.02 %, mois -2.41 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43518.56 EUR, jour -0.25 %, mois -36.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.022 , jour 0.44 %, mois 3.87 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -35,7 +35,7 @@ POSITIONS ET INDICES :
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.93 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -7.52 %, prix 0.7725 USD, capi 9911344573.645195, PER 6.4, volume x1.04 la normale
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -21.57 %, prix 0.2 USD, capi 1520136491.0614529, PER 27.1, volume x8.96 la normale
-- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.45 la normale
+- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.46 la normale
 - Korsana Biosciences, Inc. (NASDAQ:KRSA, secteur Health Technology) jour -14.87 %, mois 24.82 %, prix 37.22 USD, capi 1695049427.543001, PER None, volume x0.76 la normale
 - Arvinas, Inc. (NASDAQ:ARVN, secteur Health Technology) jour -14.37 %, mois 7.68 %, prix 7.15 USD, capi 468217830.49101794, PER None, volume x0.89 la normale
 - Jumia Technologies AG Sponsored ADR (NYSE:JMIA, secteur Technology Services) jour -14.32 %, mois -23.45 %, prix 3.95 USD, capi 574257911, PER None, volume x0.91 la normale
@@ -210,8 +210,8 @@ POSITIONS ET INDICES :
 - Intertrade Co., Ltd. (TSE:3747, secteur Commercial Services) jour -7.52 %, mois 1.06 %, prix 381 JPY, capi 2960467316, PER 20.5, volume x2.51 la normale
 - AltPlus Holdings Inc. (TSE:3672, secteur Technology Services) jour -7.14 %, mois -23.53 %, prix 13 JPY, capi 1379476059, PER None, volume x0.25 la normale
 - CTI Engineering Co., Ltd. (TSE:9621, secteur Industrial Services) jour -6.81 %, mois -11.28 %, prix 3145 JPY, capi 95508763790, PER 12.0, volume x9.42 la normale
-- Wedge Holdings CO., LTD. (TSE:2388, secteur Finance) jour -6.67 %, mois 55.56 %, prix 14 JPY, capi 636826172, PER None, volume x0.33 la normale
 - OncoTherapy Science, Inc. (TSE:4564, secteur Health Technology) jour -6.67 %, mois -12.5 %, prix 14 JPY, capi 6198655243, PER None, volume x1.16 la normale
+- Wedge Holdings CO., LTD. (TSE:2388, secteur Finance) jour -6.67 %, mois 55.56 %, prix 14 JPY, capi 636826172, PER None, volume x0.33 la normale
 
 ÉCRAN Japon : volumes anormaux :
 - EduLab, Inc. (TSE:4427, secteur Commercial Services) jour 13.97 %, mois 18.6 %, prix 204 JPY, capi 1829651302, PER None, volume x89.74 la normale
@@ -310,6 +310,8 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0.43 %, mois 9.7 %, prix 32.57 EUR, capi 14384001623, PER 28.9, volume x0.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] CAC 40: Calme plat attendu à la Bourse de Paris avant l'inflation américaine - ABC Bourse
+- [Intelligence artificielle] Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17 - The Motley Fool
 - [Anthropic (FR)] MULTI ANTHROPIC SOCIETE GENER (Z5866) - Cours Warrant | DE000FH0WRF2 - Cotation BOLSA DE MADRID - Bourse Direct
 - [Intelligence artificielle] Move Over NVIDIA! This AI Stock Could Soar in 2027 - Nasdaq
 - [Rachats et fusions] Samsung to acquire Modexus for $14.5 billion in its largest-ever deal - Chosunbiz
@@ -458,5 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Wall Street Divides Over Fed Rate Hikes and 2018 Selloff Risk - Limapagi
 - [Banques centrales et taux] La Bourse de Paris termine en légère baisse avant la Fed... - Fortuneo
 - [Intelligence artificielle] Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - ABC11 News
-- [Résultats d'entreprises] UNH's Valuation Shrinks as Earnings Estimates Rise: Right Time to Buy? - TradingView
-- [Petites valeurs en croissance] Insiders Give Up US$134k As York Space Systems Stock Drops To US$3.67 - Simply Wall St
