@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22443.3 HKD, jour -0.49 %, mois -8.86 %
 - SSE Composite Index (SSE:000001) : 3635.0712 , jour -0.12 %, mois -0.65 %
 - VOLATILITY S&P 500 (TVC:VIX) : 20.72 USD, jour -5.13 %, mois -17.38 %
-- Gold (TVC:GOLD) : 3826.489 USD, jour -0.15 %, mois -7.59 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08911 USD, jour -0.01 %, mois -2.96 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46183.83 EUR, jour 6.14 %, mois -31.16 %
+- Gold (TVC:GOLD) : 3827.17 USD, jour -0.14 %, mois -7.58 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0897 USD, jour 0.04 %, mois -2.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46185.4 EUR, jour 6.14 %, mois -31.16 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.963 , jour -1.17 %, mois 2.04 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -32,13 +32,13 @@ POSITIONS ET INDICES :
 - Inventiva SA ADR (NASDAQ:IVA, secteur Health Technology) jour -82.62 %, mois -86.45 %, prix 0.5163 USD, capi 767488580.77375, PER None, volume x21.98 la normale
 - Currenc Group Inc. (NASDAQ:CURR, secteur Finance) jour -62.93 %, mois -51.76 %, prix 0.9118 USD, capi 276213437, PER None, volume x3.34 la normale
 - Einride AB Sponsored ADR (NASDAQ:ENRD, secteur Technology Services) jour -45.53 %, mois -52.91 %, prix 0.9042 USD, capi 243504248, PER None, volume x29.26 la normale
-- J.Jill, Inc. (NYSE:JILL, secteur Retail Trade) jour -25.18 %, mois -40.78 %, prix 13.46 USD, capi 200055668.0033352, PER 7.6, volume x5.17 la normale
+- J.Jill, Inc. (NYSE:JILL, secteur Retail Trade) jour -25.18 %, mois -40.78 %, prix 13.46 USD, capi 200055668.0033352, PER 7.6, volume x5.18 la normale
 - Petco Health & Wellness Company, Inc. Class A (NASDAQ:WOOF, secteur Retail Trade) jour -24.26 %, mois -40.37 %, prix 1.795 USD, capi 514123103.9894514, PER 26.8, volume x5.81 la normale
 - Mama's Creations, Inc. (NASDAQ:MAMA, secteur Consumer Non-Durables) jour -23.82 %, mois -33.21 %, prix 9.05 USD, capi 426684594.66329974, PER 69.8, volume x16.78 la normale
 - Photronics, Inc. (NASDAQ:PLAB, secteur Electronic Technology) jour -22.92 %, mois -30.36 %, prix 19.5 USD, capi 1150444770.2964427, PER 9.3, volume x5.91 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -17.53 %, prix 0.08 USD, capi 2923415312.5000896, PER 5.3, volume x13.4 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -7.52 %, prix 0.7725 USD, capi 9911344935.203785, PER 6.4, volume x1.04 la normale
-- ChronoScale Holdings Corporation (NASDAQ:CHRN, secteur Technology Services) jour -18.04 %, mois -14.23 %, prix 9.22 USD, capi 1520953771.3795557, PER None, volume x2.39 la normale
+- ChronoScale Holdings Corporation (NASDAQ:CHRN, secteur Technology Services) jour -18.04 %, mois -14.23 %, prix 9.22 USD, capi 1520953771.3795557, PER None, volume x2.4 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
 - Iron Horse Acquisitions II Corp. Units Const of 1 Shs + 1/2 Wt + 1 Rt (NASDAQ:IRHOU, secteur Finance) jour -2.76 %, mois -0.2 %, prix 10.21 USD, capi 299063991, PER 66.6, volume x225.22 la normale
@@ -274,7 +274,7 @@ POSITIONS ET INDICES :
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour -5.24 %, mois 164.36 %, prix 5.34 USD, capi 750641017.7036381, PER None, volume x0.86 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 22.7 %, mois 152.11 %, prix 251 USD, capi 13352427018.89329, PER 105.2, volume x10.6 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -13.07 %, mois 141.91 %, prix 1.33 USD, capi 273200149.7189542, PER None, volume x0.09 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 4.44 %, mois 130.94 %, prix 3.06 USD, capi 710103023.5085324, PER None, volume x0.59 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 4.44 %, mois 130.94 %, prix 3.06 USD, capi 710103023.5085324, PER None, volume x0.6 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour -3.64 %, mois 120.05 %, prix 11.66 USD, capi 326540646.45454544, PER None, volume x3.24 la normale
 - SELLAS Life Sciences Group, Inc. (NASDAQ:SLS, secteur Health Technology) jour 5.51 %, mois 115.8 %, prix 17.62 USD, capi 3591998588.0610785, PER None, volume x1.03 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour 5.15 %, mois 110.31 %, prix 2.04 USD, capi 301374934.0824743, PER 9.5, volume x1.02 la normale
@@ -316,6 +316,7 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.15 %, mois 9.61 %, prix 26.23 EUR, capi 66546841174, PER 16.6, volume x1.06 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Samsung Electronics to Acquire Modexus Solutions in Strategic Deal - Kalkine Media
 - [Anthropic] [Crypto Radar] "20 Types of Anthropic Stock?"... "Fragmentation Risk" in Tokenized Securities - 아시아경제
 - [Anthropic] Harry Potter publisher gets initial £7.2m payout from Anthropic - The Independent
 - [Marchés mondiaux] AT&T’s CEO Just Sparked a Rally in Comcast and Charter Stock - 24/7 Wall St.
@@ -454,5 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] La Fed relève ses taux et prévoit encore des hausses en 2027 malgré Trump - Yahoo Finance France
 - [Banques centrales et taux] La Fed relève à nouveau ses taux, laisse entendre que d'autres hausses suivront - Boursorama
 - [Intelligence artificielle] AMD Shakes Up Its Leadership in the Middle of the AI Chip Race - Yahoo Finance
-- [Banques centrales et taux] La Fed relève ses taux de 25 points de base et prévoit deux nouvelles hausses en 2027 - ABC Bourse
-- [Banques centrales et taux] La FED va de nouveau à l’encontre de 
+- [Banques centrales et taux] La Fed relève ses taux de 25 points de base et prévoit deux nouvel
