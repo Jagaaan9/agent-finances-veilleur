@@ -7,14 +7,14 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24026.1049 , jour 0.84 %, mois -2.34 %
 - CAC 40 Index (EURONEXT:PX1) : 8310.46 , jour -0.43 %, mois 2.53 %
 - STOXX 50 (TVC:SX5E) : 6173.88 EUR, jour -0.23 %, mois -0.54 %
-- Japan 225 Index (TVC:NI225) : 59556.19 JPY, jour -0.76 %, mois 2.75 %
+- Japan 225 Index (TVC:NI225) : 59204.8 JPY, jour -1.35 %, mois 2.15 %
 - Hang Seng Index (TVC:HSI) : 22552.79 HKD, jour 0.9 %, mois -7.59 %
 - SSE Composite Index (SSE:000001) : 3639.5948 , jour 1.08 %, mois 0.76 %
 - VOLATILITY S&P 500 (TVC:VIX) : 21.84 USD, jour -6.06 %, mois -21.1 %
-- Gold (TVC:GOLD) : 3753.28 USD, jour -0.16 %, mois -7.78 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08651 USD, jour 0.01 %, mois -2.42 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43531.3 EUR, jour 0.04 %, mois -35.11 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.022 , jour 0.44 %, mois 3.87 %
+- Gold (TVC:GOLD) : 3754.18 USD, jour -0.14 %, mois -7.76 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08635 USD, jour -0.0 %, mois -2.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43595.89 EUR, jour 0.19 %, mois -35.02 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.014 , jour -0.16 %, mois 3.08 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Senseonics Holdings, Inc. (NASDAQ:SENS, secteur Electronic Technology) jour 27.16 %, mois 49.5 %, prix 12.08 USD, capi 661748513.7515789, PER None, volume x3.66 la normale
@@ -35,7 +35,7 @@ POSITIONS ET INDICES :
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -21.24 %, mois 128.91 %, prix 2.93 USD, capi 679935237.6290323, PER None, volume x0.93 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -7.52 %, prix 0.7725 USD, capi 9911344573.645195, PER 6.4, volume x1.04 la normale
 - CGN Mining Co. Ltd. (OTC:CGNMF, secteur Non-Energy Minerals) jour -18.15 %, mois -21.57 %, prix 0.2 USD, capi 1520136491.0614529, PER 27.1, volume x8.96 la normale
-- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.46 la normale
+- MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour -15.64 %, mois -0.33 %, prix 48.99 USD, capi 2432660421.885999, PER None, volume x1.47 la normale
 - Korsana Biosciences, Inc. (NASDAQ:KRSA, secteur Health Technology) jour -14.87 %, mois 24.82 %, prix 37.22 USD, capi 1695049427.543001, PER None, volume x0.76 la normale
 - Arvinas, Inc. (NASDAQ:ARVN, secteur Health Technology) jour -14.37 %, mois 7.68 %, prix 7.15 USD, capi 468217830.49101794, PER None, volume x0.89 la normale
 - Jumia Technologies AG Sponsored ADR (NYSE:JMIA, secteur Technology Services) jour -14.32 %, mois -23.45 %, prix 3.95 USD, capi 574257911, PER None, volume x0.91 la normale
@@ -210,8 +210,8 @@ POSITIONS ET INDICES :
 - Intertrade Co., Ltd. (TSE:3747, secteur Commercial Services) jour -7.52 %, mois 1.06 %, prix 381 JPY, capi 2960467316, PER 20.5, volume x2.51 la normale
 - AltPlus Holdings Inc. (TSE:3672, secteur Technology Services) jour -7.14 %, mois -23.53 %, prix 13 JPY, capi 1379476059, PER None, volume x0.25 la normale
 - CTI Engineering Co., Ltd. (TSE:9621, secteur Industrial Services) jour -6.81 %, mois -11.28 %, prix 3145 JPY, capi 95508763790, PER 12.0, volume x9.42 la normale
-- Wedge Holdings CO., LTD. (TSE:2388, secteur Finance) jour -6.67 %, mois 55.56 %, prix 14 JPY, capi 636826172, PER None, volume x0.33 la normale
 - OncoTherapy Science, Inc. (TSE:4564, secteur Health Technology) jour -6.67 %, mois -12.5 %, prix 14 JPY, capi 6198655243, PER None, volume x1.16 la normale
+- Wedge Holdings CO., LTD. (TSE:2388, secteur Finance) jour -6.67 %, mois 55.56 %, prix 14 JPY, capi 636826172, PER None, volume x0.33 la normale
 
 ÉCRAN Japon : volumes anormaux :
 - EduLab, Inc. (TSE:4427, secteur Commercial Services) jour 13.97 %, mois 18.6 %, prix 204 JPY, capi 1829651302, PER None, volume x89.74 la normale
@@ -286,13 +286,13 @@ POSITIONS ET INDICES :
 - Kenmare Resources Plc (LSE:KMR, secteur Non-Energy Minerals) jour 1.54 %, mois 22.73 %, prix 297 GBX, capi 258667832.99999997, PER None, volume x2.17 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.68 %, mois 0.45 %, prix 42.19 USD, capi 3496331520721, PER 2.2, volume x0.98 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.78 %, mois -0.1 %, prix 41.8 USD, capi 3496331520721, PER 2.2, volume x0.33 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.68 %, mois 0.45 %, prix 42.19 USD, capi 3496331520721, PER 2.2, volume x0.98 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.11 %, mois -0.12 %, prix 284.55 USD, capi 3457449641081.358, PER 14.9, volume x0.88 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.38 %, mois -1.18 %, prix 280.06 USD, capi 3448068898137.6265, PER 14.6, volume x0.76 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -0.77 %, mois -32.05 %, prix 129.86 USD, capi 3129625883232.1743, PER 14.0, volume x0.68 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.34 %, mois 7.11 %, prix 52.645 USD, capi 1663090367304, PER 1.8, volume x0.71 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -1.91 %, mois -6.1 %, prix 665.15 USD, capi 852013460918.1802, PER 9.0, volume x0.65 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -1.91 %, mois -6.1 %, prix 665.15 USD, capi 852013460918.1802, PER 9.0, volume x0.66 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -1.03 %, mois -6.49 %, prix 311.53 USD, capi 827302061442.2664, PER 13.1, volume x1.52 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 2.47 %, mois -1.06 %, prix 127.75 USD, capi 659598369605.957, PER 7.1, volume x0.59 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 2.18 %, mois -16.86 %, prix 44.44 USD, capi 389875687635.7684, PER 11.9, volume x1.02 la normale
@@ -310,6 +310,13 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour 0.43 %, mois 9.7 %, prix 32.57 EUR, capi 14384001623, PER 28.9, volume x0.8 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower - myMotherLode.com
+- [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore
+- [Rachats et fusions] Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian - Insurance Journal
+- [Rachats et fusions] Samsung Electronics to Buy U.S. Modexus for 19 Trillion Won, Targeting Global HVAC Growth - 파이낸셜뉴스
+- [Petites valeurs en croissance] CorMedix: There Are Some Real Concerns, But The Stock Dropped Too Much (CRMD) - Seeking Alpha
+- [Pays émergents] Nifty At 26,000: Should You Invest Now? Nilesh Shah’s Answer May Surprise You - شبكة تواصل الإخبارية
+- [Crypto] XRP price at Dec 8, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked. - Business Insider
 - [Anthropic] The Anthropic IPO Raised $81 Billion. That's More Money Than Spot Bitcoin ETFs Have Accumulated in Nearly 3 Years. - The Motley Fool
 - [Bourse de Paris et Europe] CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris - Boursorama
@@ -453,10 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Brazil gains new unicorn as Uber-backed funding values Mottu at $1.2 billion By Reuters - Investing.com
 - [Crypto] As Crypto Crashes, SEC Wants Brokers to Hold More Crypto - Better Markets
 - [Crypto] Crypto Market Stabilises at a Low Level - Investing.com
-- [Crypto] Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids - Bloomberg.com
-- [Anthropic (FR)] Anthropic renforce les restrictions de Claude pour protéger les systèmes cryptographiques - Zonebourse
-- [Intelligence artificielle] Prosecutors Name Megaspeed in Scheme to Divert Nvidia Chips to China - The New York Times
-- [Petites valeurs en croissance] US Stock Market Today: Dow Jones and Nasdaq Struggle to Rebound Ahead of Crucial Fed Rate Decision - Stocks Down Under
-- [Crypto] Bitcoin Enters Longest Bear Market on Record, Down About 68% - Yahoo Finance
-- [Anthropic (FR)] Anthropic renforce les restrictions de Claude pour protéger les systèmes cryptographiques - Zonebourse Suisse
-- [Intelligence artificielle] Nvidia Stock: What's the Worst Case Scenario for the AI Leader? - Nasdaq
