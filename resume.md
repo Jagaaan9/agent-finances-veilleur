@@ -12,14 +12,14 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3635.0712 , jour -0.12 %, mois -0.65 %
 - VOLATILITY S&P 500 (TVC:VIX) : 20.72 USD, jour -5.13 %, mois -17.38 %
 - Gold (TVC:GOLD) : 3832.369 USD, jour 1.94 %, mois -5.84 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.08907 USD, jour -0.02 %, mois -2.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46163.6 EUR, jour 6.09 %, mois -31.19 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.08905 USD, jour -0.02 %, mois -2.97 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46249.84 EUR, jour 6.29 %, mois -31.06 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.963 , jour -1.17 %, mois 2.04 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - MBX Biosciences, Inc. (NASDAQ:MBX, secteur Health Technology) jour 64.07 %, mois 52.9 %, prix 80.38 USD, capi 3991370737.6370683, PER None, volume x15.18 la normale
 - Nu Skin Enterprises, Inc. Class A (NYSE:NUS, secteur Consumer Non-Durables) jour 42.94 %, mois 25.24 %, prix 5.16 USD, capi 251178775.87811634, PER None, volume x24.71 la normale
-- AeroVironment, Inc. (NASDAQ:AVAV, secteur Electronic Technology) jour 33.84 %, mois 22.72 %, prix 140.05 USD, capi 7117439217.022173, PER None, volume x7.02 la normale
+- AeroVironment, Inc. (NASDAQ:AVAV, secteur Electronic Technology) jour 33.84 %, mois 22.72 %, prix 140.05 USD, capi 7117439217.022173, PER None, volume x7.03 la normale
 - Chewy, Inc. Class A (NYSE:CHWY, secteur Retail Trade) jour 28.25 %, mois 15.5 %, prix 26.38 USD, capi 10602840681.228, PER 40.3, volume x5.89 la normale
 - Perma-Pipe International Holdings Inc (NASDAQ:PPIH, secteur Producer Manufacturing) jour 25.85 %, mois 13.82 %, prix 33.11 USD, capi 271342371.03952867, PER 16.3, volume x3.75 la normale
 - TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour 24.37 %, mois 8.74 %, prix 1.99 USD, capi 243098729.59374997, PER None, volume x1.73 la normale
@@ -29,10 +29,10 @@ POSITIONS ET INDICES :
 - Dianthus Therapeutics, Inc. (NASDAQ:DNTH, secteur Health Technology) jour 20.96 %, mois 11.2 %, prix 98.09 USD, capi 5523713455.480084, PER None, volume x3.11 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Inventiva SA ADR (NASDAQ:IVA, secteur Health Technology) jour -82.62 %, mois -86.45 %, prix 0.5163 USD, capi 767488580.77375, PER None, volume x21.9 la normale
+- Inventiva SA ADR (NASDAQ:IVA, secteur Health Technology) jour -82.62 %, mois -86.45 %, prix 0.5163 USD, capi 767488580.77375, PER None, volume x21.93 la normale
 - Currenc Group Inc. (NASDAQ:CURR, secteur Finance) jour -62.93 %, mois -51.76 %, prix 0.9118 USD, capi 276213437, PER None, volume x3.32 la normale
-- Einride AB Sponsored ADR (NASDAQ:ENRD, secteur Technology Services) jour -45.53 %, mois -52.91 %, prix 0.9042 USD, capi 243504248, PER None, volume x29.17 la normale
-- J.Jill, Inc. (NYSE:JILL, secteur Retail Trade) jour -25.18 %, mois -40.78 %, prix 13.46 USD, capi 200055668.0033352, PER 7.6, volume x5.16 la normale
+- Einride AB Sponsored ADR (NASDAQ:ENRD, secteur Technology Services) jour -45.53 %, mois -52.91 %, prix 0.9042 USD, capi 243504248, PER None, volume x29.21 la normale
+- J.Jill, Inc. (NYSE:JILL, secteur Retail Trade) jour -25.18 %, mois -40.78 %, prix 13.46 USD, capi 200055668.0033352, PER 7.6, volume x5.17 la normale
 - Petco Health & Wellness Company, Inc. Class A (NASDAQ:WOOF, secteur Retail Trade) jour -24.26 %, mois -40.37 %, prix 1.795 USD, capi 514123103.9894514, PER 26.8, volume x5.81 la normale
 - Mama's Creations, Inc. (NASDAQ:MAMA, secteur Consumer Non-Durables) jour -23.82 %, mois -33.21 %, prix 9.05 USD, capi 426684594.66329974, PER 69.8, volume x16.78 la normale
 - Photronics, Inc. (NASDAQ:PLAB, secteur Electronic Technology) jour -22.92 %, mois -30.36 %, prix 19.5 USD, capi 1150444770.2964427, PER 9.3, volume x5.89 la normale
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 - Hanx Biopharmaceuticals (Wuhan) Co. Ltd. Class H (HKEX:3378, secteur Health Technology) jour -1.28 %, mois -16.67 %, prix 23.2 HKD, capi 3201142418, PER None, volume x13.24 la normale
 
 ÉCRAN Chine continentale : plus fortes hausses :
-- Suzhou Veichi Electric Co. Ltd. Class A (SSE:688698, secteur Producer Manufacturing) jour 20 %, mois 1.43 %, prix 43.92 CNY, capi 7870213789, PER 44.0, volume x2.83 la normale
 - Suzhou Electrical Apparatus Science Academy Co., Ltd. Class A (SZSE:300215, secteur Commercial Services) jour 20 %, mois 8.5 %, prix 6 CNY, capi 3699329224, PER 77.6, volume x11.01 la normale
+- Suzhou Veichi Electric Co. Ltd. Class A (SSE:688698, secteur Producer Manufacturing) jour 20 %, mois 1.43 %, prix 43.92 CNY, capi 7870213789, PER 44.0, volume x2.83 la normale
 - Zhejiang Tongxing Technology Co., Ltd. Class A (SZSE:301252, secteur Producer Manufacturing) jour 20.0 %, mois 59.48 %, prix 52.63 CNY, capi 3543764859, PER 81.9, volume x1.24 la normale
 - Feitian Technologies Co., Ltd. Class A (SZSE:300386, secteur Electronic Technology) jour 19.97 %, mois 33.59 %, prix 14.12 CNY, capi 6813422024, PER None, volume x2.99 la normale
 - Zhejiang ZhaoFeng Mechanical & Electric Co., Ltd. Class A (SZSE:300695, secteur Producer Manufacturing) jour 13.94 %, mois 36.51 %, prix 78 CNY, capi 7000508640, PER 103.6, volume x2.2 la normale
@@ -274,7 +274,7 @@ POSITIONS ET INDICES :
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour -5.24 %, mois 164.36 %, prix 5.34 USD, capi 750641017.7036381, PER None, volume x0.86 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 22.7 %, mois 152.11 %, prix 251 USD, capi 13352427018.89329, PER 105.2, volume x10.59 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -13.07 %, mois 141.91 %, prix 1.33 USD, capi 273200149.7189542, PER None, volume x0.09 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 4.44 %, mois 130.94 %, prix 3.06 USD, capi 710103023.5085324, PER None, volume x0.49 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 4.44 %, mois 130.94 %, prix 3.06 USD, capi 710103023.5085324, PER None, volume x0.53 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour -3.64 %, mois 120.05 %, prix 11.66 USD, capi 326540646.45454544, PER None, volume x3.24 la normale
 - SELLAS Life Sciences Group, Inc. (NASDAQ:SLS, secteur Health Technology) jour 5.51 %, mois 115.8 %, prix 17.62 USD, capi 3591998588.0610785, PER None, volume x1.03 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour 5.15 %, mois 110.31 %, prix 2.04 USD, capi 301374934.0824743, PER 9.5, volume x1.02 la normale
@@ -316,6 +316,13 @@ POSITIONS ET INDICES :
 - ENGIE S.A. (EURONEXT:ENGI, secteur Utilities) jour 0.15 %, mois 9.61 %, prix 26.23 EUR, capi 66546841174, PER 16.6, volume x1.06 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Falls 8.2% After AI Pause Call - VT Markets
+- [Anthropic] Bloomsbury receives first £7.2m payment from Anthropic over pirated books - Pasquale Pillitteri
+- [Chine et Asie] U.S. tech stocks under pressure again ahead of likely interest-rate hike from the Fed - BNN Bloomberg
+- [Intelligence artificielle] 3 charged in Nvidia AI chip smuggling scheme - CBS News
+- [Intelligence artificielle] Nvidia says it may owe large fines as it reviews chip shipments in Taiwan - The Washington Post
+- [Défense, énergie, matières premières] Defensive Stocks Every Canadian Investor Needs During Market Volatility - The Motley Fool Canada
+- [Crypto] Bitcoin Is Down More Than 40% This Year. Is This a Good Time to Start Dollar-Cost Averaging? - Yahoo Finance
 - [Anthropic (FR)] AI Crafters obtient le statut de partenaire Select d’Anthropic - Le1.ma
 - [Intelligence artificielle] 3 Stocks to Buy for the Next Big Opportunity in AI Chips - Yahoo Finance
 - [Rachats et fusions] UMB Financial (UMBF): UMB to acquire El Dorado Savings Bank in cash and stock deal - Quantisnow
@@ -448,11 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Fed : hausse des taux de 25 pb à 4,25 %, conforme aux attentes - XTB.com
 - [Banques centrales et taux] La Fed relève ses taux à 4 %–4,25 % - Libnanews
 - [Banques centrales et taux] Trump accentue la pression sur la Fed avant sa décision sur les taux - allnews.ch
-- [Banques centrales et taux] Nouvelle déconvenue pour Donald Trump: la Réserve fédérale américaine augmente ses taux directeurs à 4,25% pour refroidir une inflation au plus haut depuis 2023 - BFM
-- [Banques centrales et taux] RÉSUMÉ 4-La Fed relève ses taux d'un quart de point de pourcentage et prévoit plusieurs hausses en 2027 - Boursorama
-- [Banques centrales et taux] Les responsables de la Fed prévoient deux nouvelles hausses des taux en 2027, selon les prévisions - Boursorama
-- [Chine et Asie] Franklin Templeton launches UCITS ETF with ChinaAMC - Funds Europe
-- [Crypto] SOL price on Dec 9, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Should You Buy Anthropic Stock Now, Or Wait? - Trefis
-- [Résultats d'entreprises] Micron's AI-era stock run unfolded in 10 dated steps through 2026 - qz.com
-- [Petites valeurs en croissance] Trip.com: Undervalued But Not A B
+- [Banques centrales et taux] Nouvelle déconvenue pour Donald Trump: la Réserve fédérale américaine augmente ses taux
