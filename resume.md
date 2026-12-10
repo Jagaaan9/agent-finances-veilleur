@@ -12,8 +12,8 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3652.7078 , jour 0.49 %, mois -0.8 %
 - VOLATILITY S&P 500 (TVC:VIX) : 26.22 USD, jour 26.54 %, mois 32.69 %
 - Gold (TVC:GOLD) : 3682.6 USD, jour -3.91 %, mois -11.07 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07633 USD, jour 0.0 %, mois -3.58 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43894.42 EUR, jour -5.3 %, mois -34.56 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07628 USD, jour -0.0 %, mois -3.58 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43725.7 EUR, jour -5.67 %, mois -34.81 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.911 , jour -1.05 %, mois 0.72 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -197,8 +197,8 @@ POSITIONS ET INDICES :
 - Bitcoin Japan Corporation (TSE:8105, secteur Process Industries) jour 23.81 %, mois 4 %, prix 52 JPY, capi 3308775970, PER None, volume x20.23 la normale
 - Informetis Co.,Ltd. (TSE:281A, secteur Technology Services) jour 18.6 %, mois 78.95 %, prix 510 JPY, capi 3018323393, PER None, volume x2.11 la normale
 - ANYCOLOR Inc. (TSE:5032, secteur Commercial Services) jour 17.24 %, mois 3.19 %, prix 3400 JPY, capi 177192694855, PER 13.6, volume x10.53 la normale
-- AltPlus Holdings Inc. (TSE:3672, secteur Technology Services) jour 15.38 %, mois -21.05 %, prix 15 JPY, capi 1280942055, PER None, volume x1.92 la normale
 - Wedge Holdings CO., LTD. (TSE:2388, secteur Finance) jour 15.38 %, mois 50 %, prix 15 JPY, capi 551916016, PER None, volume x1.58 la normale
+- AltPlus Holdings Inc. (TSE:3672, secteur Technology Services) jour 15.38 %, mois -21.05 %, prix 15 JPY, capi 1280942055, PER None, volume x1.92 la normale
 - Daikokuya Holdings Co.Ltd. (TSE:6993, secteur Retail Trade) jour 13.21 %, mois -20 %, prix 60 JPY, capi 39322360779, PER None, volume x2.87 la normale
 - LAND Co., Ltd. (TSE:8918, secteur Finance) jour 12.5 %, mois 0 %, prix 9 JPY, capi 12303063477, PER 11.9, volume x0.98 la normale
 - TOYOKOH Inc. (TSE:341A, secteur Producer Manufacturing) jour 11.9 %, mois -51.11 %, prix 724 JPY, capi 8859701006, PER 19.0, volume x3.34 la normale
@@ -288,9 +288,9 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour 0.75 %, mois 20.0 %, prix 241.2 GBX, capi 756080566, PER 59.6, volume x0.74 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -3.12 %, mois -3.24 %, prix 40.64 USD, capi 3431654806976, PER 2.1, volume x1.03 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -3.03 %, mois -4.49 %, prix 40.37 USD, capi 3431654806976, PER 2.1, volume x2.76 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -3.68 %, mois -6.55 %, prix 268.34 USD, capi 3305395925567.8228, PER 14.0, volume x1.06 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -3.12 %, mois -3.24 %, prix 40.64 USD, capi 3431654806976, PER 2.1, volume x1.03 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -3.68 %, mois -6.55 %, prix 268.34 USD, capi 3305395925567.8228, PER 14.0, volume x1.07 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -3.74 %, mois -5.88 %, prix 271.98 USD, capi 3303395888728.4365, PER 14.2, volume x0.97 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -5.46 %, mois -27.82 %, prix 125.57 USD, capi 3026237166878.9565, PER 13.5, volume x0.97 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.48 %, mois 3.47 %, prix 51.86 USD, capi 1664547443427, PER 1.8, volume x0.51 la normale
@@ -312,6 +312,11 @@ POSITIONS ET INDICES :
 - Louis Hachette Group SA (EURONEXT:ALHG, secteur Miscellaneous) jour -2.3 %, mois 5.65 %, prix 1.87 EUR, capi 1898681375, PER 80.6, volume x1.42 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Volumes inhabituels en bourse aujourd'hui: Ubisoft Entertainment, Inventiva - ABC Bourse
+- [Chine et Asie] Wall Street plunges as AI financing fears and rate hike worries hit tech stocks - China Labour Bulletin
+- [Chine et Asie] China Resources Beer (Holdings) Stock Rallies 3.7% in Hong Kong - Moomoo
+- [Résultats d'entreprises] Goldman Sachs Issues Stark Warning on Target Stock for 2027 - TradingView
+- [Petites valeurs en croissance] Amgen (AMGN) Stock Still Looks Undervalued As Its 156% Five Year Run Continues - Yahoo Finance
 - [Anthropic (FR)] SpaceX et Anthropic établissent des records d'introduction en bourse avant le dépôt de Momentive. - fr.qz.com
 - [Rachats et fusions] Hall Chadwick Acquisition (HCAC): Shareholders approve REEcycle merger; 20.7M HCAC shares redeemed - Quantisnow
 - [Défense, énergie, matières premières] Japan defense stocks could rebound in 2027 - Briefs Finance
@@ -456,9 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets - Decrypt
 - [Anthropic] Anthropic Stock Shows It's Possible to Create Generational Wealth With AI Stocks - The Globe and Mail
 - [Marchés mondiaux] Stock Market Live: S&P 500 and Nasdaq Fall 2% as $1.5 Trillion Is Wiped Out - Coinpaper
-- [Bourse de Paris et Europe] CAC40 : Paris recule de 1,37 %, Ubisoft et Inventiva rebondissent - Le Revenu
-- [Bourse de Paris et Europe] Les Bourses reculent après le ton "hawkish" de la Fed, l'IA reste un frein - Boursorama
-- [Petites valeurs en croissance] Target Stock Surges More Than 70% YTD: Lock in Gains or Hold on? - Yahoo Finance
-- [Petites valeurs en croissance] Best Growth Stocks - Forbes
-- [Chine et Asie] Asian stocks climb and US futures fall after the Fed hikes rates - ABC News - Breaking News, Latest News and Videos
-- [Intelligence artificielle] Jensen Huang returns to Capitol Hill as probes deepen into
+- [Bourse de Paris et Europe] CAC40 : Paris recule de 1,37 %,
