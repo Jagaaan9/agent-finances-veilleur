@@ -12,8 +12,8 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3652.7078 , jour 0.49 %, mois -0.8 %
 - VOLATILITY S&P 500 (TVC:VIX) : 26.22 USD, jour 26.54 %, mois 32.69 %
 - Gold (TVC:GOLD) : 3682.6 USD, jour -3.91 %, mois -11.07 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07627 USD, jour -0.0 %, mois -3.59 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44052.55 EUR, jour -4.96 %, mois -34.32 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07633 USD, jour 0.0 %, mois -3.58 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43894.42 EUR, jour -5.3 %, mois -34.56 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.911 , jour -1.05 %, mois 0.72 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,7 +30,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : plus fortes baisses :
 - XChange TEC.INC Sponsored ADR (NASDAQ:XHG, secteur Finance) jour -63.38 %, mois -15.2 %, prix 2.9 USD, capi 408259579, PER None, volume x1.67 la normale
-- Methode Electronics, Inc. (NYSE:MEI, secteur Electronic Technology) jour -57.42 %, mois -63.67 %, prix 4.33 USD, capi 362510201, PER None, volume x22.15 la normale
+- Methode Electronics, Inc. (NYSE:MEI, secteur Electronic Technology) jour -57.42 %, mois -63.67 %, prix 4.33 USD, capi 362510201, PER None, volume x22.16 la normale
 - Nexgold Mining Corp. (OTC:NXGCF, secteur Non-Energy Minerals) jour -45.55 %, mois -54.17 %, prix 0.4079 USD, capi 206281627.53120002, PER None, volume x27.24 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour -25.28 %, mois 87.76 %, prix 3.99 USD, capi 560872214.5898879, PER None, volume x2.11 la normale
 - Birkenstock Holding plc (NYSE:BIRK, secteur Consumer Non-Durables) jour -23.05 %, mois -34.27 %, prix 25.01 USD, capi 4448974312.789231, PER 11.9, volume x10.64 la normale
@@ -49,7 +49,7 @@ POSITIONS ET INDICES :
 - Cambridge Acquisition Corp. Class A (NASDAQ:CAQ, secteur Finance) jour 0 %, mois 0.1 %, prix 10.06 USD, capi 313491403.6527778, PER None, volume x69.84 la normale
 - Lloyds Banking Group plc (OTC:LLDTF, secteur Finance) jour -4.36 %, mois -15.56 %, prix 1.14 USD, capi 64642879861.147285, PER 8.6, volume x43.03 la normale
 - Intact Financial Corporation (OTC:IFCZF, secteur Finance) jour -1.76 %, mois 0.31 %, prix 194.5205 USD, capi 34147476129.97637, PER 17.0, volume x39.64 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.59 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.62 la normale
 - Bitcoin Infrastructure Acquisition Corp Ltd. Class A (NASDAQ:BIXI, secteur Finance) jour 0.25 %, mois 0.89 %, prix 10.19 USD, capi 306752955, PER 59.7, volume x27.35 la normale
 
 ÉCRAN France : plus fortes hausses :
@@ -267,7 +267,7 @@ POSITIONS ET INDICES :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500447.18518525, PER 0.1, volume x6.29 la normale
 - Southern Company Units CORP UNIT 2026 SER A (NYSE:SONN, secteur Utilities) jour -0.16 %, mois 1519.3 %, prix 51.17 USD, capi 110069234713, PER 11.7, volume x0.15 la normale
 - PT GoTo Gojek Tokopedia Tbk (OTC:GTOFF, secteur Technology Services) jour 3.23 %, mois 433.33 %, prix 0.008 USD, capi 1486013958, PER 210.8, volume x3.57 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.59 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.62 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 0.67 %, mois 249.71 %, prix 6.05 USD, capi 684472467.8036606, PER None, volume x1.58 la normale
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour -5.94 %, mois 226.06 %, prix 200.1 USD, capi 655127211.8830497, PER None, volume x0.25 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0.8 %, mois 145.68 %, prix 253 USD, capi 13458820376.97211, PER 106.1, volume x1.53 la normale
@@ -296,7 +296,7 @@ POSITIONS ET INDICES :
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.48 %, mois 3.47 %, prix 51.86 USD, capi 1664547443427, PER 1.8, volume x0.51 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -3.97 %, mois -1.07 %, prix 709.77 USD, capi 909168777709.7661, PER 9.6, volume x1.25 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -3.04 %, mois -11.86 %, prix 303.18 USD, capi 805127730617.7739, PER 12.7, volume x1.33 la normale
-- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -6.85 %, mois -4.87 %, prix 124.62 USD, capi 653459140073.9744, PER 6.9, volume x0.84 la normale
+- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -6.85 %, mois -4.87 %, prix 124.62 USD, capi 653459140073.9744, PER 6.9, volume x0.85 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.14 %, mois -16.85 %, prix 43.985 USD, capi 399843732422.33466, PER 11.8, volume x1.04 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
@@ -312,6 +312,10 @@ POSITIONS ET INDICES :
 - Louis Hachette Group SA (EURONEXT:ALHG, secteur Miscellaneous) jour -2.3 %, mois 5.65 %, prix 1.87 EUR, capi 1898681375, PER 80.6, volume x1.42 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] SpaceX et Anthropic établissent des records d'introduction en bourse avant le dépôt de Momentive. - fr.qz.com
+- [Rachats et fusions] Hall Chadwick Acquisition (HCAC): Shareholders approve REEcycle merger; 20.7M HCAC shares redeemed - Quantisnow
+- [Défense, énergie, matières premières] Japan defense stocks could rebound in 2027 - Briefs Finance
+- [Crypto] Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto - The Motley Fool
 - [Anthropic] Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy) - Nasdaq
 - [Anthropic (FR)] Les difficultés de Nscale fragilisent l'accord de 44,6 milliards de dollars conclu avec Anthropic - Zonebourse Suisse
 - [Intelligence artificielle] China’s Strategy in the Race for AI Chip Supremacy - Bloomberg
@@ -457,8 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Target Stock Surges More Than 70% YTD: Lock in Gains or Hold on? - Yahoo Finance
 - [Petites valeurs en croissance] Best Growth Stocks - Forbes
 - [Chine et Asie] Asian stocks climb and US futures fall after the Fed hikes rates - ABC News - Breaking News, Latest News and Videos
-- [Intelligence artificielle] Jensen Huang returns to Capitol Hill as probes deepen into AI chip sales - PBS
-- [Rachats et fusions] Intermex pares decline as judge grants TRO in Western Union case (update) - TradingView
-- [Défense, énergie, matières premières] Defense Stocks Jumped 7% in a Week. 2 I'd Still Buy Before the New Congress Is Seated. - Yahoo Finance
-- [Crypto] Bitcoin Price Falls Below $48K as Fed Rate Hike and 3.7% CPI Weigh on Markets - Bitcoin News
-- [Crypto] Coinbase Sets Jan. 19 Bitcoin Custody Deadline for Quantum Readiness - Yahoo Finance
+- [Intelligence artificielle] Jensen Huang returns to Capitol Hill as probes deepen into
