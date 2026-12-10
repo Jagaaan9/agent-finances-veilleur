@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22424.44 HKD, jour -0.08 %, mois -8.92 %
 - SSE Composite Index (SSE:000001) : 3652.7078 , jour 0.49 %, mois -0.8 %
 - VOLATILITY S&P 500 (TVC:VIX) : 26.22 USD, jour 26.54 %, mois 32.69 %
-- Gold (TVC:GOLD) : 3678.62 USD, jour -0.11 %, mois -8.78 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07639 USD, jour 0.01 %, mois -3.57 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43783.56 EUR, jour -5.54 %, mois -34.72 %
+- Gold (TVC:GOLD) : 3667.9 USD, jour -0.4 %, mois -9.04 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07637 USD, jour 0.01 %, mois -3.58 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43648.82 EUR, jour -5.83 %, mois -34.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.911 , jour -1.05 %, mois 0.72 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -22,15 +22,15 @@ POSITIONS ET INDICES :
 - Vanda Pharmaceuticals Inc. (NASDAQ:VNDA, secteur Health Technology) jour 31.5 %, mois 40.38 %, prix 5.615 USD, capi 339537298.43559724, PER None, volume x19.15 la normale
 - Frequency Electronics, Inc. (NASDAQ:FEIM, secteur Electronic Technology) jour 29.45 %, mois 21.87 %, prix 78.63 USD, capi 886418566.6743495, PER 146.0, volume x4.0 la normale
 - Forge Nano Holdings, Inc. (NASDAQ:NANO, secteur Producer Manufacturing) jour 27.95 %, mois -1.44 %, prix 4.12 USD, capi 924644349.0559006, PER None, volume x2.33 la normale
-- BioAge Labs, Inc. (NASDAQ:BIOA, secteur Health Technology) jour 26.54 %, mois 20.46 %, prix 6.77 USD, capi 311139090.55514014, PER None, volume x6.29 la normale
+- BioAge Labs, Inc. (NASDAQ:BIOA, secteur Health Technology) jour 26.54 %, mois 20.46 %, prix 6.77 USD, capi 311139090.55514014, PER None, volume x6.3 la normale
 - Matthews International Corporation Class A (NASDAQ:MATW, secteur Producer Manufacturing) jour 22.58 %, mois 5.51 %, prix 20.68 USD, capi 645488447.6609366, PER None, volume x3.37 la normale
 - Nidec Corporation Sponsored ADR (OTC:NJDCY, secteur Producer Manufacturing) jour 17.56 %, mois -3.6 %, prix 2.41 USD, capi 12195344275.889013, PER None, volume x19.62 la normale
 - Viking Therapeutics, Inc. (NASDAQ:VKTX, secteur Health Technology) jour 15.57 %, mois 40.12 %, prix 40.39 USD, capi 5150621216.541345, PER None, volume x4.55 la normale
-- Lucid Group, Inc. (NASDAQ:LCID, secteur Consumer Durables) jour 15.56 %, mois -17.27 %, prix 2.97 USD, capi 1176870899.2062259, PER None, volume x2.09 la normale
+- Lucid Group, Inc. (NASDAQ:LCID, secteur Consumer Durables) jour 15.56 %, mois -17.27 %, prix 2.97 USD, capi 1176870899.2062259, PER None, volume x2.1 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - XChange TEC.INC Sponsored ADR (NASDAQ:XHG, secteur Finance) jour -63.38 %, mois -15.2 %, prix 2.9 USD, capi 408259579, PER None, volume x1.68 la normale
-- Methode Electronics, Inc. (NYSE:MEI, secteur Electronic Technology) jour -57.42 %, mois -63.67 %, prix 4.33 USD, capi 362510201, PER None, volume x22.17 la normale
+- Methode Electronics, Inc. (NYSE:MEI, secteur Electronic Technology) jour -57.42 %, mois -63.67 %, prix 4.33 USD, capi 362510201, PER None, volume x22.18 la normale
 - Nexgold Mining Corp. (OTC:NXGCF, secteur Non-Energy Minerals) jour -45.55 %, mois -54.17 %, prix 0.4079 USD, capi 206281627.53120002, PER None, volume x27.24 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour -25.28 %, mois 87.76 %, prix 3.99 USD, capi 560872214.5898879, PER None, volume x2.12 la normale
 - Birkenstock Holding plc (NYSE:BIRK, secteur Consumer Non-Durables) jour -23.05 %, mois -34.27 %, prix 25.01 USD, capi 4448974312.789231, PER 11.9, volume x10.64 la normale
@@ -49,7 +49,7 @@ POSITIONS ET INDICES :
 - Cambridge Acquisition Corp. Class A (NASDAQ:CAQ, secteur Finance) jour 0 %, mois 0.1 %, prix 10.06 USD, capi 313491403.6527778, PER None, volume x69.84 la normale
 - Lloyds Banking Group plc (OTC:LLDTF, secteur Finance) jour -4.36 %, mois -15.56 %, prix 1.14 USD, capi 64642879861.147285, PER 8.6, volume x43.03 la normale
 - Intact Financial Corporation (OTC:IFCZF, secteur Finance) jour -1.76 %, mois 0.31 %, prix 194.5205 USD, capi 34147476129.97637, PER 17.0, volume x39.64 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.78 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.81 la normale
 - Bitcoin Infrastructure Acquisition Corp Ltd. Class A (NASDAQ:BIXI, secteur Finance) jour 0.25 %, mois 0.89 %, prix 10.19 USD, capi 306752955, PER 59.7, volume x27.35 la normale
 
 ÉCRAN France : plus fortes hausses :
@@ -267,7 +267,7 @@ POSITIONS ET INDICES :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500447.18518525, PER 0.1, volume x6.29 la normale
 - Southern Company Units CORP UNIT 2026 SER A (NYSE:SONN, secteur Utilities) jour -0.16 %, mois 1519.3 %, prix 51.17 USD, capi 110069234713, PER 11.7, volume x0.15 la normale
 - PT GoTo Gojek Tokopedia Tbk (OTC:GTOFF, secteur Technology Services) jour 3.23 %, mois 433.33 %, prix 0.008 USD, capi 1486013958, PER 210.8, volume x3.57 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.78 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.81 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 0.67 %, mois 249.71 %, prix 6.05 USD, capi 684472467.8036606, PER None, volume x1.58 la normale
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour -5.94 %, mois 226.06 %, prix 200.1 USD, capi 655127211.8830497, PER None, volume x0.25 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0.8 %, mois 145.68 %, prix 253 USD, capi 13458820376.97211, PER 106.1, volume x1.53 la normale
@@ -294,7 +294,7 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -3.74 %, mois -5.88 %, prix 271.98 USD, capi 3303395888728.4365, PER 14.2, volume x0.97 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -5.46 %, mois -27.82 %, prix 125.57 USD, capi 3026237166878.9565, PER 13.5, volume x0.98 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.48 %, mois 3.47 %, prix 51.86 USD, capi 1664547443427, PER 1.8, volume x0.51 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -3.97 %, mois -1.07 %, prix 709.77 USD, capi 909168777709.7661, PER 9.6, volume x1.25 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -3.97 %, mois -1.07 %, prix 709.77 USD, capi 909168777709.7661, PER 9.6, volume x1.26 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -3.04 %, mois -11.86 %, prix 303.18 USD, capi 805127730617.7739, PER 12.7, volume x1.34 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -6.85 %, mois -4.87 %, prix 124.62 USD, capi 653459140073.9744, PER 6.9, volume x0.85 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.12 %, mois -16.84 %, prix 43.99 USD, capi 399843732422.33466, PER 11.8, volume x1.04 la normale
@@ -312,6 +312,8 @@ POSITIONS ET INDICES :
 - Louis Hachette Group SA (EURONEXT:ALHG, secteur Miscellaneous) jour -2.3 %, mois 5.65 %, prix 1.87 EUR, capi 1898681375, PER 80.6, volume x1.42 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Holds 40% Above IPO Price as Nasdaq-100 Nod Offsets AI Selloff - BigGo Finance
+- [Crypto] Does Extreme Fear Really Signal a Bitcoin Bottom? History Says Otherwise - 24/7 Wall St.
 - [Marchés mondiaux] Chipotle Stock Just Hit Its Highest Close Since January. Time to Take Profits? - 24/7 Wall St.
 - [Banques centrales et taux] LatAm assets slide as US inflation data fuels Fed rate hike bets - TradingView
 - [Crypto] SOL price on Dec 10, 2026 at 6pm EST Crypto Prediction Market - Robinhood
@@ -458,6 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Read CEO Jensen Huang's statement to Congress, which outlines a major shift in Nvidia's business model - Business Insider
 - [Résultats d'entreprises] Earnings call transcript: Dollarama tops Q3 estimates and lifts guidance for 2026 - Investing.com
 - [Petites valeurs en croissance] Can Rising Risk Demand and Technology Investments Drive WTW's Growth? - TradingView
-- [Crypto] Robinhood Launches Crypto Perpetual Futures: Can Revenues Rebound? - TradingView
-- [Crypto] Bitwise: Crypto Market Could Hit New All Time Highs on One Condition - TradingView
-- [Crypto] PONS Crypto Ge
+- [Cry
