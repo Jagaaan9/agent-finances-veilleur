@@ -11,9 +11,9 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22424.44 HKD, jour -0.08 %, mois -8.92 %
 - SSE Composite Index (SSE:000001) : 3652.7078 , jour 0.49 %, mois -0.8 %
 - VOLATILITY S&P 500 (TVC:VIX) : 26.22 USD, jour 26.54 %, mois 32.69 %
-- Gold (TVC:GOLD) : 3684.8 USD, jour 0.06 %, mois -8.63 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07607 USD, jour -0.02 %, mois -3.6 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43594.97 EUR, jour -5.95 %, mois -35.0 %
+- Gold (TVC:GOLD) : 3687.72 USD, jour 0.14 %, mois -8.55 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07629 USD, jour -0.0 %, mois -3.58 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43748.45 EUR, jour -5.62 %, mois -34.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.911 , jour -1.05 %, mois 0.72 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -29,7 +29,7 @@ POSITIONS ET INDICES :
 - Lucid Group, Inc. (NASDAQ:LCID, secteur Consumer Durables) jour 15.56 %, mois -17.27 %, prix 2.97 USD, capi 1176870899.2062259, PER None, volume x2.09 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- XChange TEC.INC Sponsored ADR (NASDAQ:XHG, secteur Finance) jour -63.38 %, mois -15.2 %, prix 2.9 USD, capi 408259579, PER None, volume x1.67 la normale
+- XChange TEC.INC Sponsored ADR (NASDAQ:XHG, secteur Finance) jour -63.38 %, mois -15.2 %, prix 2.9 USD, capi 408259579, PER None, volume x1.68 la normale
 - Methode Electronics, Inc. (NYSE:MEI, secteur Electronic Technology) jour -57.42 %, mois -63.67 %, prix 4.33 USD, capi 362510201, PER None, volume x22.16 la normale
 - Nexgold Mining Corp. (OTC:NXGCF, secteur Non-Energy Minerals) jour -45.55 %, mois -54.17 %, prix 0.4079 USD, capi 206281627.53120002, PER None, volume x27.24 la normale
 - New Era Energy & Digital, Inc. (NASDAQ:NUAI, secteur Industrial Services) jour -25.28 %, mois 87.76 %, prix 3.99 USD, capi 560872214.5898879, PER None, volume x2.11 la normale
@@ -49,7 +49,7 @@ POSITIONS ET INDICES :
 - Cambridge Acquisition Corp. Class A (NASDAQ:CAQ, secteur Finance) jour 0 %, mois 0.1 %, prix 10.06 USD, capi 313491403.6527778, PER None, volume x69.84 la normale
 - Lloyds Banking Group plc (OTC:LLDTF, secteur Finance) jour -4.36 %, mois -15.56 %, prix 1.14 USD, capi 64642879861.147285, PER 8.6, volume x43.03 la normale
 - Intact Financial Corporation (OTC:IFCZF, secteur Finance) jour -1.76 %, mois 0.31 %, prix 194.5205 USD, capi 34147476129.97637, PER 17.0, volume x39.64 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.69 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.73 la normale
 - Bitcoin Infrastructure Acquisition Corp Ltd. Class A (NASDAQ:BIXI, secteur Finance) jour 0.25 %, mois 0.89 %, prix 10.19 USD, capi 306752955, PER 59.7, volume x27.35 la normale
 
 ÉCRAN France : plus fortes hausses :
@@ -267,13 +267,13 @@ POSITIONS ET INDICES :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500447.18518525, PER 0.1, volume x6.29 la normale
 - Southern Company Units CORP UNIT 2026 SER A (NYSE:SONN, secteur Utilities) jour -0.16 %, mois 1519.3 %, prix 51.17 USD, capi 110069234713, PER 11.7, volume x0.15 la normale
 - PT GoTo Gojek Tokopedia Tbk (OTC:GTOFF, secteur Technology Services) jour 3.23 %, mois 433.33 %, prix 0.008 USD, capi 1486013958, PER 210.8, volume x3.57 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.69 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour 4.62 %, mois 257.89 %, prix 34 USD, capi 969860038.8923076, PER None, volume x27.73 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour 0.67 %, mois 249.71 %, prix 6.05 USD, capi 684472467.8036606, PER None, volume x1.58 la normale
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour -5.94 %, mois 226.06 %, prix 200.1 USD, capi 655127211.8830497, PER None, volume x0.25 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0.8 %, mois 145.68 %, prix 253 USD, capi 13458820376.97211, PER 106.1, volume x1.53 la normale
 - TTEC Holdings, Inc. (NASDAQ:TTEC, secteur Technology Services) jour 6.23 %, mois 143.45 %, prix 4.09 USD, capi 201976649.5350649, PER None, volume x0.99 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour -3.86 %, mois 142.48 %, prix 2.74 USD, capi 718674599.0385965, PER None, volume x1.31 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 10.78 %, mois 142.14 %, prix 3.39 USD, capi 786682728.6470588, PER None, volume x0.91 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 10.78 %, mois 142.14 %, prix 3.39 USD, capi 786682728.6470588, PER None, volume x0.92 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 1.65 %, mois 36.2 %, prix 666 GBX, capi 8164431101, PER 52.2, volume x1.34 la normale
@@ -288,8 +288,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour 0.75 %, mois 20.0 %, prix 241.2 GBX, capi 756080566, PER 59.6, volume x0.74 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -3.12 %, mois -3.24 %, prix 40.64 USD, capi 3431654806976, PER 2.1, volume x1.03 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -3.03 %, mois -4.49 %, prix 40.37 USD, capi 3431654806976, PER 2.1, volume x2.76 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -3.12 %, mois -3.24 %, prix 40.64 USD, capi 3431654806976, PER 2.1, volume x1.03 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -3.68 %, mois -6.55 %, prix 268.34 USD, capi 3305395925567.8228, PER 14.0, volume x1.07 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -3.74 %, mois -5.88 %, prix 271.98 USD, capi 3303395888728.4365, PER 14.2, volume x0.97 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -5.46 %, mois -27.82 %, prix 125.57 USD, capi 3026237166878.9565, PER 13.5, volume x0.97 la normale
@@ -297,7 +297,7 @@ POSITIONS ET INDICES :
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -3.97 %, mois -1.07 %, prix 709.77 USD, capi 909168777709.7661, PER 9.6, volume x1.25 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -3.04 %, mois -11.86 %, prix 303.18 USD, capi 805127730617.7739, PER 12.7, volume x1.33 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -6.85 %, mois -4.87 %, prix 124.62 USD, capi 653459140073.9744, PER 6.9, volume x0.85 la normale
-- Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.14 %, mois -16.85 %, prix 43.985 USD, capi 399843732422.33466, PER 11.8, volume x1.04 la normale
+- Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.12 %, mois -16.84 %, prix 43.99 USD, capi 399843732422.33466, PER 11.8, volume x1.04 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
 - Clariane SE (EURONEXT:CLARI, secteur Health Services) jour 0 %, mois 30.42 %, prix 4.63 EUR, capi 1654121940, PER 130.8, volume x0.25 la normale
@@ -312,6 +312,12 @@ POSITIONS ET INDICES :
 - Louis Hachette Group SA (EURONEXT:ALHG, secteur Miscellaneous) jour -2.3 %, mois 5.65 %, prix 1.87 EUR, capi 1898681375, PER 80.6, volume x1.42 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] US Stocks Fall as Tech Selloff Spreads Across the Market - Morningstar
+- [Marchés mondiaux] The AI selloff may be hiding a much bigger market problem - FXStreet
+- [Marchés mondiaux] Nscale’s Data-Center Pause Sparks AI Selloff - WSJ
+- [Chine et Asie] Tokyo Stock Exchange to discuss extended trading hours in 2027 - China Labour Bulletin
+- [Intelligence artificielle] 2 No-Brainer Growth Stocks To Buy for 2027 No Matter What Happens With AI - The Globe and Mail
+- [Crypto] XRP price at Dec 10, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Broad selloff in US stocks and other asset classes as markets digest higher rates. - investingLive
 - [Intelligence artificielle] 2 No-Brainer Growth Stocks To Buy for 2027 No Matter What Happens With AI - The Globe and Mail
 - [Intelligence artificielle] A propos - Nvidia unveils AI chip supply overhaul to stop China diversion - France 24
@@ -455,10 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Broadcom Stocks Jump 6.52% After AI Chip Sales Surge 245% to $22.3 Billion - Yahoo Finance
 - [Crypto] Claude Predicts XRP’s and Stellar’s Prices if Crypto Enters Another Bull Market - 24/7 Wall St.
 - [Crypto] Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets - Yahoo Finance
-- [Bourse de Paris et Europe] La Bourse de Paris termine en hausse avant la Fed - Bourse Direct
-- [Chine et Asie] CATL News - Batteries, Tech & Expansion - CnEVPost
-- [Bourse de Paris et Europe] La reconquête des sommets tourne court - Bourse Direct
-- [Intelligence artificielle] 3 AI Chip Stocks To Watch In December 2026 - Yahoo Finance
-- [Pays émergents] Indonesia readies white paper on capital market reforms - DealStreetAsia
-- [Crypto] XRP price at Dec 10, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Dec 10, 2026 at 2pm EST Crypto Prediction
+- [Bourse de
