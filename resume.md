@@ -12,9 +12,9 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3629.0979 , jour -0.65 %, mois -0.73 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.24 USD, jour -11.37 %, mois 23.55 %
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 84.47 USD, jour -5.66 %, mois -8.18 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 84.49 USD, jour -5.64 %, mois -8.16 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43359.34 EUR, jour -0.58 %, mois -34.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43392.48 EUR, jour -0.5 %, mois -34.22 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -22,8 +22,8 @@ POSITIONS ET INDICES :
 - Stitch Fix, Inc. Class A (NASDAQ:SFIX, secteur Retail Trade) jour 55.41 %, mois 21.48 %, prix 3.45 USD, capi 436274315.81081086, PER None, volume x10.31 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.81 la normale
 - Alumis Inc. (NASDAQ:ALMS, secteur Health Technology) jour 27.36 %, mois -35.24 %, prix 4.19 USD, capi 543949852.4559271, PER None, volume x3.86 la normale
-- RGC Resources, Inc. (NASDAQ:RGCO, secteur Utilities) jour 20.19 %, mois 10.69 %, prix 25.36 USD, capi 264877626.85497627, PER 19.2, volume x11.18 la normale
-- Artiva Biotherapeutics, Inc. (NASDAQ:ARTV, secteur Health Technology) jour 17.56 %, mois 12.68 %, prix 4.62 USD, capi 228377461.11450383, PER None, volume x17.42 la normale
+- RGC Resources, Inc. (NASDAQ:RGCO, secteur Utilities) jour 20.19 %, mois 10.69 %, prix 25.36 USD, capi 264877626.85497627, PER 19.2, volume x11.19 la normale
+- Artiva Biotherapeutics, Inc. (NASDAQ:ARTV, secteur Health Technology) jour 17.56 %, mois 12.68 %, prix 4.62 USD, capi 228377461.11450383, PER None, volume x17.43 la normale
 - Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x24.97 la normale
 - Treeline Biosciences, Inc. (NASDAQ:TRLN, secteur Health Technology) jour 16.93 %, mois -96.27 %, prix 31.01 USD, capi 350413011.6930618, PER None, volume x1.97 la normale
 - Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour 16.92 %, mois -28.47 %, prix 3.04 USD, capi 579922468.8, PER None, volume x3.46 la normale
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.27 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.31 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Nvidia trades chip sales for rentals, taking on risks of aging hardware - Reuters
+- [Intelligence artificielle] AI Buildout Pushes US Trade Deficit to Post-Tariff High - Global Finance Magazine
+- [Rachats et fusions] GameStop plans to sell up to 600 million shares as its eBay bid needs cash - Startup Fortune
+- [Petites valeurs en croissance] Adobe (ADBE) Stock May Be A Bargain After Slower 2027 Growth Outlook - Yahoo Finance
+- [Crypto] Swiss Crypto Bank AMINA Opens Direct Access to Tokenised Money Market Funds From BlackRock, Franklin Templeton, UBS and WisdomTree - HedgeCo.Net
 - [Chine et Asie] Wall Street stocks find footing after AI-led rout - The Weekly Times
 - [Rachats et fusions] Sun Pharma completes Organon acquisition and delists it from the NYSE - MLQ.ai
 - [Rachats et fusions] Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports - Global Banking & Finance Review
@@ -448,9 +453,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Stock At $116 As Its $44.6 Billion Builder Pauses. Buy Or Sell? - Yahoo Finance
 - [Intelligence artificielle] Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - The Globe and Mail
 - [Pays émergents] Private capex and exports to sustain India’s growth momentum, say ICICI, IndusInd Bank economists - bfsi.economictimes.indiatimes.com
-- [Anthropic] Anthropic stock outlook: Consolidation expected as mixed momentum signals persist - Traders Union
-- [Banques centrales et taux] Les responsables de la Fed expriment leurs inquiétudes quant à l'évolution de l'inflation - TradingView
-- [Intelligence artificielle] OpenAI's Revenue Growth Slowed Down, and AI Stocks Took a Big Hit. Here's Why It's a Buying Opportunity. - The Motley Fool
-- [Pays émergents] Foreign Investors Withdraw $26.7bn From Asian Stocks as AI Concerns Hit Taiwan and South Korea - Tekedia
-- [Défense, énergie, matières premières] Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll - Bloomberg.com
-- [Défense, énergie, matières premières] Rolls-Royce Holdings plc (RYCE
+- [Anthropic] Anthropic stock outlook: Consolidation expected as mixed momentum signals persist - Tra
