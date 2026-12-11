@@ -12,9 +12,9 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3629.0979 , jour -0.65 %, mois -0.73 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.24 USD, jour -11.37 %, mois 23.55 %
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 84.47 USD, jour -5.66 %, mois -8.18 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 84.52 USD, jour -5.61 %, mois -8.13 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43200 EUR, jour -0.94 %, mois -34.51 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43224.58 EUR, jour -0.88 %, mois -34.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -22,18 +22,18 @@ POSITIONS ET INDICES :
 - Stitch Fix, Inc. Class A (NASDAQ:SFIX, secteur Retail Trade) jour 55.41 %, mois 21.48 %, prix 3.45 USD, capi 436274315.81081086, PER None, volume x10.3 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.69 la normale
 - Alumis Inc. (NASDAQ:ALMS, secteur Health Technology) jour 27.36 %, mois -35.24 %, prix 4.19 USD, capi 543949852.4559271, PER None, volume x3.86 la normale
-- RGC Resources, Inc. (NASDAQ:RGCO, secteur Utilities) jour 20.19 %, mois 10.69 %, prix 25.36 USD, capi 264877626.85497627, PER 19.2, volume x11.12 la normale
-- Artiva Biotherapeutics, Inc. (NASDAQ:ARTV, secteur Health Technology) jour 17.56 %, mois 12.68 %, prix 4.62 USD, capi 228377461.11450383, PER None, volume x17.4 la normale
-- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x24.93 la normale
+- RGC Resources, Inc. (NASDAQ:RGCO, secteur Utilities) jour 20.19 %, mois 10.69 %, prix 25.36 USD, capi 264877626.85497627, PER 19.2, volume x11.18 la normale
+- Artiva Biotherapeutics, Inc. (NASDAQ:ARTV, secteur Health Technology) jour 17.56 %, mois 12.68 %, prix 4.62 USD, capi 228377461.11450383, PER None, volume x17.42 la normale
+- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x24.96 la normale
 - Treeline Biosciences, Inc. (NASDAQ:TRLN, secteur Health Technology) jour 16.93 %, mois -96.27 %, prix 31.01 USD, capi 350413011.6930618, PER None, volume x1.97 la normale
 - Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour 16.92 %, mois -28.47 %, prix 3.04 USD, capi 579922468.8, PER None, volume x3.46 la normale
 - Suja Life, Inc. Class A (NASDAQ:SUJA, secteur Consumer Non-Durables) jour 16.83 %, mois -18.87 %, prix 6.49 USD, capi 250676321.26732677, PER None, volume x2.96 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -62.25 %, mois 9.2 %, prix 0.5021 USD, capi 273200164, PER None, volume x2.54 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.84 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.85 la normale
 - SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour -31.66 %, mois -19.71 %, prix 0.6014 USD, capi 323989229.58101, PER None, volume x0.67 la normale
-- Johnson Outdoors Inc. Class A (NASDAQ:JOUT, secteur Consumer Durables) jour -27.8 %, mois -36.25 %, prix 30.375 USD, capi 314992006.991324, PER None, volume x5.8 la normale
+- Johnson Outdoors Inc. Class A (NASDAQ:JOUT, secteur Consumer Durables) jour -27.8 %, mois -36.25 %, prix 30.375 USD, capi 314992006.991324, PER None, volume x5.82 la normale
 - RH (NYSE:RH, secteur Retail Trade) jour -22.61 %, mois -51.75 %, prix 64.46 USD, capi 1220431434.4723253, PER 19.1, volume x5.81 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -17.53 %, prix 0.08 USD, capi 2923415271.9840145, PER 5.3, volume x13.4 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -7.52 %, prix 0.7725 USD, capi 9911344341.054094, PER 6.4, volume x1.04 la normale
@@ -49,7 +49,7 @@ POSITIONS ET INDICES :
 - Treace Medical Concepts, Inc. (NASDAQ:TMCI, secteur Health Technology) jour 5.2 %, mois -13.62 %, prix 4.25 USD, capi 278628268.4405941, PER None, volume x26.65 la normale
 - Toyota Motor Corp. (OTC:TOYOF, secteur Consumer Durables) jour -0.24 %, mois 1.98 %, prix 21.07 USD, capi 249507442050.78204, PER 9.6, volume x26.21 la normale
 - Legal & General Group Plc (OTC:LGGNF, secteur Finance) jour -3.18 %, mois -7.64 %, prix 3.72 USD, capi 19644910756.4257, PER 24.9, volume x25.77 la normale
-- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x24.93 la normale
+- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x24.96 la normale
 - Collective Mining Ltd (NASDAQ:CNL, secteur Non-Energy Minerals) jour 1.83 %, mois -28.9 %, prix 10.04 USD, capi 870047423.8375351, PER None, volume x24.86 la normale
 - Apogee Acquisition Corp Class A (NASDAQ:AACP, secteur Finance) jour 0.1 %, mois 0.59 %, prix 10.17 USD, capi 238689900.00000003, PER None, volume x21.13 la normale
 
@@ -270,9 +270,9 @@ POSITIONS ET INDICES :
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour -0.66 %, mois 251.46 %, prix 6.01 USD, capi 679947026.2214876, PER None, volume x16.15 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 0.73 %, mois 133.9 %, prix 2.76 USD, capi 723920426.1897808, PER None, volume x8.32 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0 %, mois 131.39 %, prix 253 USD, capi 13460141624, PER 106.1, volume x0.9 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.84 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.85 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.69 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -0.59 %, mois 121.71 %, prix 3.37 USD, capi 782041571.7286136, PER None, volume x0.37 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -0.59 %, mois 121.71 %, prix 3.37 USD, capi 782041571.7286136, PER None, volume x0.38 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 8.99 %, mois 108.27 %, prix 1.94 USD, capi 508051878.8876404, PER None, volume x1.9 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour -3.06 %, mois 95.33 %, prix 11.72 USD, capi 328220952.7245658, PER None, volume x0.86 la normale
 - SELLAS Life Sciences Group, Inc. (NASDAQ:SLS, secteur Health Technology) jour -1.25 %, mois 92.78 %, prix 16.56 USD, capi 3375907804.9373884, PER None, volume x1.08 la normale
@@ -290,7 +290,7 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.89 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.21 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.29 la normale
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street’s Hopes For a December Rally Fade With the Winter Sunlight... - Barron's
+- [Bourse de Paris et Europe] Tentative de retour au calme - 100% Marchés - 11/12/2026 - S - Bourse Direct
+- [Banques centrales et taux] Fed, IA, inflation... les ingrédients d'une séance indigeste - Bourse Direct
+- [Banques centrales et taux] UBS sees further Fed tightening in 2027 as inflation pressures persist - TradingView
+- [Intelligence artificielle] Wall Street halts sell-off as oil falls, AI stocks recover - thebusinessjournal.com
+- [Résultats d'entreprises] Columbia Sportswear (COLM) Stock Looks Reasonable As It Sits 16% Below Fair Value - Yahoo Finance
 - [Anthropic] Anthropic's $2.3 Billion Gift to US Kids Differs From SpaceX's in One Costly Way - BeInCrypto
 - [Bourse de Paris et Europe] Petite pause pour Sanofi après cinq hausses à la suite - Bourse Direct
 - [Pays émergents] VWO: Less AI Than EEM, But A Comparably Cheap P/E (NYSEARCA:VWO) - Seeking Alpha
@@ -447,10 +453,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Axon Enterprise vs. Synopsys: Which Stock Is a Better Buy for 2027? - Nasdaq
 - [Défense, énergie, matières premières] Elbit Systems Ltd. (ESLT) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Défense, énergie, matières premières] CAE Inc. (CAE.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] SOL price on Dec 11, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] ChatGPT Predicts Ethereum and Solana Prices if Crypto Enters a Bull Market in 2027 - 24/7 Wall St.
-- [Crypto] Dogecoin price on Dec 11, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Wall Street temporise après les secousses de la veille - Yahoo Finance France
-- [Marchés mondiaux] The debt market is slamming the brakes on the AI trade - Business Insider
-- [Banques centrales et taux] Les responsables de la Fed s’inquiètent de l’évolution de l’inflation - Zonebourse Suisse
-- [Intelligence artificielle] Shutting the Back Door to Beijing: How Weak Export Enforcement Let America’s Most Advanced AI Chips Reach C
+- [Crypto] SOL price on Dec 11, 2026 at 2pm EST Crypto
