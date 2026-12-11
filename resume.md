@@ -14,17 +14,17 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43408.41 EUR, jour -0.46 %, mois -34.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43474.93 EUR, jour -0.31 %, mois -34.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500435.4909091, PER 0.1, volume x6.29 la normale
 - Stitch Fix, Inc. Class A (NASDAQ:SFIX, secteur Retail Trade) jour 55.41 %, mois 21.48 %, prix 3.45 USD, capi 436274315.81081086, PER None, volume x10.32 la normale
-- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.82 la normale
+- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.83 la normale
 - Alumis Inc. (NASDAQ:ALMS, secteur Health Technology) jour 27.36 %, mois -35.24 %, prix 4.19 USD, capi 543949852.4559271, PER None, volume x3.86 la normale
 - RGC Resources, Inc. (NASDAQ:RGCO, secteur Utilities) jour 20.19 %, mois 10.69 %, prix 25.36 USD, capi 264877626.85497627, PER 19.2, volume x11.19 la normale
-- Artiva Biotherapeutics, Inc. (NASDAQ:ARTV, secteur Health Technology) jour 17.56 %, mois 12.68 %, prix 4.62 USD, capi 228377461.11450383, PER None, volume x17.43 la normale
-- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x24.97 la normale
+- Artiva Biotherapeutics, Inc. (NASDAQ:ARTV, secteur Health Technology) jour 17.56 %, mois 12.68 %, prix 4.62 USD, capi 228377461.11450383, PER None, volume x17.44 la normale
+- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x25.06 la normale
 - Treeline Biosciences, Inc. (NASDAQ:TRLN, secteur Health Technology) jour 16.93 %, mois -96.27 %, prix 31.01 USD, capi 350413011.6930618, PER None, volume x1.97 la normale
 - Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour 16.92 %, mois -28.47 %, prix 3.04 USD, capi 579922468.8, PER None, volume x3.46 la normale
 - Suja Life, Inc. Class A (NASDAQ:SUJA, secteur Consumer Non-Durables) jour 16.83 %, mois -18.87 %, prix 6.49 USD, capi 250676321.26732677, PER None, volume x2.96 la normale
@@ -50,7 +50,7 @@ POSITIONS ET INDICES :
 - Treace Medical Concepts, Inc. (NASDAQ:TMCI, secteur Health Technology) jour 5.2 %, mois -13.62 %, prix 4.25 USD, capi 278628268.4405941, PER None, volume x26.65 la normale
 - Toyota Motor Corp. (OTC:TOYOF, secteur Consumer Durables) jour -0.24 %, mois 1.98 %, prix 21.07 USD, capi 249507442050.78204, PER 9.6, volume x26.21 la normale
 - Legal & General Group Plc (OTC:LGGNF, secteur Finance) jour -3.18 %, mois -7.64 %, prix 3.72 USD, capi 19644910756.4257, PER 24.9, volume x25.77 la normale
-- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x24.97 la normale
+- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x25.06 la normale
 - Collective Mining Ltd (NASDAQ:CNL, secteur Non-Energy Minerals) jour 1.83 %, mois -28.9 %, prix 10.04 USD, capi 870047423.8375351, PER None, volume x24.93 la normale
 
 ÉCRAN France : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -271,7 +271,7 @@ POSITIONS ET INDICES :
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 0.73 %, mois 133.9 %, prix 2.76 USD, capi 723920426.1897808, PER None, volume x8.32 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0 %, mois 131.39 %, prix 253 USD, capi 13460141624, PER 106.1, volume x0.91 la normale
 - Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.86 la normale
-- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.82 la normale
+- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.83 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -0.59 %, mois 121.71 %, prix 3.37 USD, capi 782041571.7286136, PER None, volume x0.38 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 8.99 %, mois 108.27 %, prix 1.94 USD, capi 508051878.8876404, PER None, volume x1.9 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour -3.06 %, mois 95.33 %, prix 11.72 USD, capi 328220952.7245658, PER None, volume x0.86 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.27 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.31 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,15 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street stocks stage partial rebound after AI-led rout - Yahoo Finance
+- [Bourse de Paris et Europe] Les Bourses européennes terminent en baisse - Bourse Direct
+- [Banques centrales et taux] Vanguard Drops Surprising Take on Fed Rate Hikes in 2027 - TradingView
+- [Intelligence artificielle] Nvidia's leasing plan could slow AI chip sales, market expert says - Reuters
+- [Petites valeurs en croissance] Vontier Corp (VNT): Improving Operating Results and Healthy Demand Drive Addition - Yahoo Finance
+- [Petites valeurs en croissance] Indus Finance Ltd Surges to All-Time High of Rs 335 Amidst Strong Multi-Year Rally - MarketsMojo
+- [Défense, énergie, matières premières] Bank of America Warns Apple, Walmart and Costco Investors of More Pain After $4T US Household Wealth Hit - International Business Times UK
+- [Crypto] XRP price at Dec 11, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong - Yahoo Finance
 - [Rachats et fusions] Mobix Labs terminates merger agreement with Vision Aerial - scanx.trade
 - [Résultats d'entreprises] Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry - 24/7 Wall St.
 - [Petites valeurs en croissance] Himax Technologies (HIMX) Stock Looks Undervalued Even With Near Term Earnings Pressure - Yahoo Finance
@@ -446,12 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 11, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Rachats et fusions] Hall Chadwick Acquisition (HCAC): Shareholders approve REEcycle merger; 20.7M HCAC shares redeemed - Quantisnow
 - [Pays émergents] GQG Partners pares 1% stake in JSW Energy for Rs 713 crore - The Economic Times
-- [Défense, énergie, matières premières] Germany Spends €3 billion Replenish Military Stocks, Including GEM-T Missile Inventories Restoration Following Transfers to Ukraine - Defense Express
-- [Anthropic] ANT Stock Forecast: Anthropic Stock Rises Amid News of an AI Model Escaping Its Sandbox During a Test - TipRanks
-- [Marchés mondiaux] Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News
-- [Bourse de Paris et Europe] La Bourse de Paris flanche après la Fed - Bourse Direct
-- [Bourse de Paris et Europe] TotalEnergies, plus forte baisse d'un Cac 40 qui préserve les 8.200 points - Les Echos
-- [Bourse de Paris et Europe] Les Bourses européennes terminent en baisse - Bourse Direct
-- [Intelligence artificielle] OpenAI's Revenue Growth Slowed Down, and AI Stocks Took a Big Hit. Here's Why It's a Buying Opportunity. - Nasdaq
-- [Rachats et fusions] NBC to become Tanzania's third largest bank after acquiring Absa - The Citizen
-- [Petites valeurs en croissance] Closing Bell: Sensex Surges 765 Points, Nifty 50 Gains 202 Points to Close Above 25,900 as Auto and Banking Stocks Rally - Dalal 
+- [Défense, énergie, matières premières] Germany Spends €3 billion Replenish Military Stocks, I
