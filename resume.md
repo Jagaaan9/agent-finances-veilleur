@@ -12,25 +12,25 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3629.0979 , jour -0.65 %, mois -0.73 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.24 USD, jour -11.37 %, mois 23.55 %
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 84.52 USD, jour -5.61 %, mois -8.13 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 84.54 USD, jour -5.58 %, mois -8.11 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43224.58 EUR, jour -0.88 %, mois -34.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43419.4 EUR, jour -0.44 %, mois -34.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500435.4909091, PER 0.1, volume x6.29 la normale
-- Stitch Fix, Inc. Class A (NASDAQ:SFIX, secteur Retail Trade) jour 55.41 %, mois 21.48 %, prix 3.45 USD, capi 436274315.81081086, PER None, volume x10.3 la normale
-- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.69 la normale
+- Stitch Fix, Inc. Class A (NASDAQ:SFIX, secteur Retail Trade) jour 55.41 %, mois 21.48 %, prix 3.45 USD, capi 436274315.81081086, PER None, volume x10.31 la normale
+- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.7 la normale
 - Alumis Inc. (NASDAQ:ALMS, secteur Health Technology) jour 27.36 %, mois -35.24 %, prix 4.19 USD, capi 543949852.4559271, PER None, volume x3.86 la normale
 - RGC Resources, Inc. (NASDAQ:RGCO, secteur Utilities) jour 20.19 %, mois 10.69 %, prix 25.36 USD, capi 264877626.85497627, PER 19.2, volume x11.18 la normale
 - Artiva Biotherapeutics, Inc. (NASDAQ:ARTV, secteur Health Technology) jour 17.56 %, mois 12.68 %, prix 4.62 USD, capi 228377461.11450383, PER None, volume x17.42 la normale
-- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x24.96 la normale
+- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x24.97 la normale
 - Treeline Biosciences, Inc. (NASDAQ:TRLN, secteur Health Technology) jour 16.93 %, mois -96.27 %, prix 31.01 USD, capi 350413011.6930618, PER None, volume x1.97 la normale
 - Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour 16.92 %, mois -28.47 %, prix 3.04 USD, capi 579922468.8, PER None, volume x3.46 la normale
 - Suja Life, Inc. Class A (NASDAQ:SUJA, secteur Consumer Non-Durables) jour 16.83 %, mois -18.87 %, prix 6.49 USD, capi 250676321.26732677, PER None, volume x2.96 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -62.25 %, mois 9.2 %, prix 0.5021 USD, capi 273200164, PER None, volume x2.54 la normale
+- LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -62.25 %, mois 9.2 %, prix 0.5021 USD, capi 273200164, PER None, volume x2.55 la normale
 - Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.85 la normale
 - SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour -31.66 %, mois -19.71 %, prix 0.6014 USD, capi 323989229.58101, PER None, volume x0.67 la normale
 - Johnson Outdoors Inc. Class A (NASDAQ:JOUT, secteur Consumer Durables) jour -27.8 %, mois -36.25 %, prix 30.375 USD, capi 314992006.991324, PER None, volume x5.82 la normale
@@ -45,13 +45,13 @@ POSITIONS ET INDICES :
 - Twelve Seas Investment Co. III Class A (NASDAQ:TWLV, secteur Finance) jour 0.05 %, mois 0.64 %, prix 10.145 USD, capi 237773438.99264342, PER 54.3, volume x97.38 la normale
 - Saipem S.p.A. Unsponsored ADR (OTC:SAPMY, secteur Industrial Services) jour 6.93 %, mois 22.73 %, prix 1.08 USD, capi 10911999611.936798, PER 35.4, volume x78.38 la normale
 - Eutelsat Communications SA (OTC:EUTLF, secteur Communications) jour -0.27 %, mois -9.0 %, prix 1.82 USD, capi 2143152596.030806, PER None, volume x40.19 la normale
+- Neo Performance Materials, Inc. (OTC:NOPMF, secteur Non-Energy Minerals) jour 1.94 %, mois -5.71 %, prix 17.45 USD, capi 807862086.4143263, PER 114.6, volume x32.86 la normale
 - Dynamix Corporation III Class A (NASDAQ:DNMX, secteur Finance) jour 0 %, mois 0.79 %, prix 10.2 USD, capi 273699991, PER 63.0, volume x28.85 la normale
 - Treace Medical Concepts, Inc. (NASDAQ:TMCI, secteur Health Technology) jour 5.2 %, mois -13.62 %, prix 4.25 USD, capi 278628268.4405941, PER None, volume x26.65 la normale
 - Toyota Motor Corp. (OTC:TOYOF, secteur Consumer Durables) jour -0.24 %, mois 1.98 %, prix 21.07 USD, capi 249507442050.78204, PER 9.6, volume x26.21 la normale
 - Legal & General Group Plc (OTC:LGGNF, secteur Finance) jour -3.18 %, mois -7.64 %, prix 3.72 USD, capi 19644910756.4257, PER 24.9, volume x25.77 la normale
-- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x24.96 la normale
-- Collective Mining Ltd (NASDAQ:CNL, secteur Non-Energy Minerals) jour 1.83 %, mois -28.9 %, prix 10.04 USD, capi 870047423.8375351, PER None, volume x24.86 la normale
-- Apogee Acquisition Corp Class A (NASDAQ:AACP, secteur Finance) jour 0.1 %, mois 0.59 %, prix 10.17 USD, capi 238689900.00000003, PER None, volume x21.13 la normale
+- Office Properties Income Trust (NASDAQ:OPI, secteur Finance) jour 17.22 %, mois -13.48 %, prix 14.5 USD, capi 318327223.44381565, PER None, volume x24.97 la normale
+- Collective Mining Ltd (NASDAQ:CNL, secteur Non-Energy Minerals) jour 1.83 %, mois -28.9 %, prix 10.04 USD, capi 870047423.8375351, PER None, volume x24.92 la normale
 
 ÉCRAN France : plus fortes hausses :
 - UBISOFT Entertainment (EURONEXT:UBI, secteur Technology Services) jour 9.91 %, mois -15.02 %, prix 3.871 EUR, capi 489811724, PER None, volume x1.95 la normale
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -271,7 +271,7 @@ POSITIONS ET INDICES :
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 0.73 %, mois 133.9 %, prix 2.76 USD, capi 723920426.1897808, PER None, volume x8.32 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0 %, mois 131.39 %, prix 253 USD, capi 13460141624, PER 106.1, volume x0.9 la normale
 - Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.85 la normale
-- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.69 la normale
+- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.7 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -0.59 %, mois 121.71 %, prix 3.37 USD, capi 782041571.7286136, PER None, volume x0.38 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 8.99 %, mois 108.27 %, prix 1.94 USD, capi 508051878.8876404, PER None, volume x1.9 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour -3.06 %, mois 95.33 %, prix 11.72 USD, capi 328220952.7245658, PER None, volume x0.86 la normale
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] OpenAI envisage une introduction en Bourse début 2027 après le succès de celle d'Anthropic - Business Insider - TradingView
+- [Rachats et fusions] Western Union hits legal wall in bid to exit $500M Intermex deal - The Business Journals
+- [Résultats d'entreprises] Chewy (NYSE:CHWY) Fetches A Big Rally On An Earnings Beat And Raised Guidance - Kalkine Media
+- [Résultats d'entreprises] Earnings call transcript: Cellebrite tops Q3 2026 profit view, shares rise premarket - Investing.com UK
+- [Petites valeurs en croissance] US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls - Stocks Down Under
+- [Petites valeurs en croissance] Marksans Pharma Ltd Surges 7.0% to Day's High of Rs 293.9 — Outperforms Sector by 5.95 Percentage Points - MarketsMojo
+- [Crypto] Finovate Global Nigeria: Entering New Markets, Scaling Services, and Licensing Crypto - Finovate
 - [Marchés mondiaux] Wall Street’s Hopes For a December Rally Fade With the Winter Sunlight... - Barron's
 - [Bourse de Paris et Europe] Tentative de retour au calme - 100% Marchés - 11/12/2026 - S - Bourse Direct
 - [Banques centrales et taux] Fed, IA, inflation... les ingrédients d'une séance indigeste - Bourse Direct
@@ -445,12 +452,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic stock rises as CEO takes aim at Jensen Huang and Mark Zuckerberg over AI safety - TradingView
 - [Intelligence artificielle] Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - The Globe and Mail
 - [Intelligence artificielle] 2026.50: Apple, Apps, and AI - Stratechery by Ben Thompson
-- [Intelligence artificielle] Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin - Tom's Hardware
-- [Pays émergents] Amazon quick commerce fast-growing in India, learnings help serve other markets: Amit Agarwal - The Economic Times
-- [Pays émergents] GQG Partners pares 1% stake in JSW Energy for Rs 713 crore - The Economic Times
-- [Pays émergents] Where would Tamil Nadu’s AI minister put his next rupee? - The Economic Times
-- [Défense, énergie, matières premières] Stocks tumble as investors shift away from AI - NPR
-- [Défense, énergie, matières premières] Axon Enterprise vs. Synopsys: Which Stock Is a Better Buy for 2027? - Nasdaq
-- [Défense, énergie, matières premières] Elbit Systems Ltd. (ESLT) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Défense, énergie, matières premières] CAE Inc. (CAE.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] SOL price on Dec 11, 2026 at 2pm EST Crypto
+- [Intelligence artificielle] Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of ch
