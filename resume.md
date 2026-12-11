@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 121.64 USD, jour 4.68 %, mois 9.09 %
@@ -12,9 +12,9 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3629.0979 , jour -0.65 %, mois -0.73 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.24 USD, jour -11.37 %, mois 23.55 %
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 84.49 USD, jour -5.64 %, mois -8.16 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43392.48 EUR, jour -0.5 %, mois -34.22 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43399.2 EUR, jour -0.48 %, mois -34.21 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,14 +30,14 @@ POSITIONS ET INDICES :
 - Suja Life, Inc. Class A (NASDAQ:SUJA, secteur Consumer Non-Durables) jour 16.83 %, mois -18.87 %, prix 6.49 USD, capi 250676321.26732677, PER None, volume x2.96 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -62.25 %, mois 9.2 %, prix 0.5021 USD, capi 273200164, PER None, volume x2.55 la normale
+- LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -62.25 %, mois 9.2 %, prix 0.5021 USD, capi 273200164, PER None, volume x2.56 la normale
 - Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.85 la normale
 - SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour -31.66 %, mois -19.71 %, prix 0.6014 USD, capi 323989229.58101, PER None, volume x0.67 la normale
 - Johnson Outdoors Inc. Class A (NASDAQ:JOUT, secteur Consumer Durables) jour -27.8 %, mois -36.25 %, prix 30.375 USD, capi 314992006.991324, PER None, volume x5.82 la normale
-- RH (NYSE:RH, secteur Retail Trade) jour -22.61 %, mois -51.75 %, prix 64.46 USD, capi 1220431434.4723253, PER 19.1, volume x5.81 la normale
+- RH (NYSE:RH, secteur Retail Trade) jour -22.61 %, mois -51.75 %, prix 64.46 USD, capi 1220431434.4723253, PER 19.1, volume x5.82 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -17.53 %, prix 0.08 USD, capi 2923415271.9840145, PER 5.3, volume x13.4 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -7.52 %, prix 0.7725 USD, capi 9911344341.054094, PER 6.4, volume x1.04 la normale
-- GameStop Corp. Class A (NYSE:GME, secteur Retail Trade) jour -17.56 %, mois -17.79 %, prix 20.8 USD, capi 10501611186.365438, PER 14.5, volume x5.49 la normale
+- GameStop Corp. Class A (NYSE:GME, secteur Retail Trade) jour -17.56 %, mois -17.79 %, prix 20.8 USD, capi 10501611186.365438, PER 14.5, volume x5.5 la normale
 - Brighthouse Financial, Inc. (NASDAQ:BHF, secteur Finance) jour -15.9 %, mois -39.59 %, prix 26.835 USD, capi 1543341296.447195, PER 2.7, volume x2.41 la normale
 - Brighthouse Financial, Inc. Depositary Shs Repr 1/1000th 4.625 % Non-Cum Red Perp Pfd Rg Shs Series -D- (NASDAQ:BHFAM, secteur Finance) jour -14.86 %, mois -14.49 %, prix 7.85 USD, capi 1835215978, PER 0.8, volume x3.17 la normale
 
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Mobix Labs terminates merger agreement with Vision Aerial - scanx.trade
+- [Résultats d'entreprises] Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry - 24/7 Wall St.
+- [Petites valeurs en croissance] Himax Technologies (HIMX) Stock Looks Undervalued Even With Near Term Earnings Pressure - Yahoo Finance
+- [Petites valeurs en croissance] Why Is Micron (NASDAQ:MU) Stock Rising Today? MU Surges 7% as New AI Memory Technology Debuts - Stocks Down Under
+- [Crypto] SOL price on Dec 18, 2026 at 5pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Has Bitcoin Finally Bottomed? Three Market Signals to Watch - Yahoo Finance
 - [Intelligence artificielle] Nvidia trades chip sales for rentals, taking on risks of aging hardware - Reuters
 - [Intelligence artificielle] AI Buildout Pushes US Trade Deficit to Post-Tariff High - Global Finance Magazine
 - [Rachats et fusions] GameStop plans to sell up to 600 million shares as its eBay bid needs cash - Startup Fortune
@@ -448,9 +454,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Les Bourses européennes terminent en baisse - Bourse Direct
 - [Intelligence artificielle] OpenAI's Revenue Growth Slowed Down, and AI Stocks Took a Big Hit. Here's Why It's a Buying Opportunity. - Nasdaq
 - [Rachats et fusions] NBC to become Tanzania's third largest bank after acquiring Absa - The Citizen
-- [Petites valeurs en croissance] Closing Bell: Sensex Surges 765 Points, Nifty 50 Gains 202 Points to Close Above 25,900 as Auto and Banking Stocks Rally - Dalal Street Investment Journal
-- [Crypto] The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027. - Yahoo Finance
-- [Anthropic] Anthropic Stock At $116 As Its $44.6 Billion Builder Pauses. Buy Or Sell? - Yahoo Finance
-- [Intelligence artificielle] Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - The Globe and Mail
-- [Pays émergents] Private capex and exports to sustain India’s growth momentum, say ICICI, IndusInd Bank economists - bfsi.economictimes.indiatimes.com
-- [Anthropic] Anthropic stock outlook: Consolidation expected as mixed momentum signals persist - Tra
+- [Petites valeurs en croissance] Closing Bell: Sensex Surges 765 Points, Nifty 50 Gains 202 Points to Close Above 25,900 as Auto and Banking Stocks Rally - Dalal S
