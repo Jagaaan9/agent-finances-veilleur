@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T23:30:35.535084+00:00",
+ "mis_a_jour": "2026-12-12T23:40:42.800277+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44114.24,
+   "prix": 44164.49,
    "devise": "EUR",
-   "jour_pct": 1.28,
-   "mois_pct": -33.84,
-   "volume": 105.72210801,
+   "jour_pct": 1.39,
+   "mois_pct": -33.77,
+   "volume": 105.96148263,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Indian Markets Open Nearly 1% Higher; IT Stocks Lead Rally - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2dZYlVZSzFZLUZjejg0WTBfMWFZZzljVGRvSU9qVGltSnlHa2NJYlUwTk5fTDAwdUZjcmF5cWVzV2ZIWDZoV0NoWnh1T0ZST0FLdEM1UFRaYjBITm5XQVRNWFhRU2hId01qSFZxaklXRW5mUzJaUkt3YVJianVMRE9HcFM0dl9BOWc?oc=5",
+   "date": "Sat, 12 Dec 2026 18:38:19 GMT",
+   "vu_le": "2026-12-12T23:40:42.800277+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNTlEYXpHVWFKY28yaFlDeGl1MjczQ3hKQ0ZYTW1aNXdPUExoT3BudUMyMnY2cmIzNGdUbld4ajV6eElfRFVxVzVjTUQzalczb0RuUFNTRmFpSkRUR0ZsaGpsYUJPdW5lUVJxVFJOanRkOXNKU09YS0ZTUWU2MlpjaE1BampFTDFidHVSakJoQW9HcHA3VUwtcGI2ZkRwNWVEd1VyWXdR?oc=5",
+   "date": "Sat, 12 Dec 2026 20:00:02 GMT",
+   "vu_le": "2026-12-12T23:40:42.800277+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Sun Communities (SUI) Stock Could Be 32% Undervalued On Rental Cash Flow Strength - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVE3SmVldXRvdzJnUnRBTl9oTERCVE1YUVU1ZTJfdUlCdkpKMFpnZk1haEdPZWRnS2ZQYVcxT0tGNzEzalZ5SkdoNmJaWU5ZcGl3cVcxVjZtOW4zd1pkZ1dVTUM2SDZPdkJQb2R3Y2l4d2RMT2lfTjd4TUZleXdmVjdvQVF2Q3ZFRnBwTWZ5b0hhOGVmaEduZmdZOE4?oc=5",
+   "date": "Sat, 12 Dec 2026 22:14:46 GMT",
+   "vu_le": "2026-12-12T23:40:42.800277+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Les Bourses européennes reculent sur fond de craintes liées à l’IA et aux taux - www.prudencia.media",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONTZKWi01TDBZX1Y0cExzNHVoOTJQSURtTm1pU1gtN2NDSXBZUF9DdzVKV3VXekpQamN6VUljWi1hWk5MTTdYMXN6WWRtUTNaOWxxNnUwMDV3SnBkZXZWMlk1YW5HUnVKc1VrOWZ6Y3hlUUVvMzdZUUdUR1lVa0d1djhzbTdPV05NOTJCQ1RFcGtOdng3bmN0OA?oc=5",
    "date": "Sat, 12 Dec 2026 11:18:01 GMT",
    "vu_le": "2026-12-12T11:30:36.236542+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Arthur Hayes Altcoin Bets: Risk Doubles on $10B Fed Plan - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWVpQS1dIajJ0X3ZUR2JhWFZjLVZabHVBSS1pY1k0eHZ2NDlIaXJMV2xYb1VUOTlKNTNmd3drU3pWQjNPSUxhNkhXNDFJYmRzTUZweGsxRlNSTTV4czZxMTNOOWp3b0dka081VzNEYlpKcUc4ZHBwT3BTWDV4ejBvYmFBczRhaHhjdHhISkNTd25uYWd1bEdmTEZpR29IV29LZnYwRDBidERGQ3F0UmNOa19jWm0?oc=5",
-   "date": "Sat, 12 Dec 2026 11:22:28 GMT",
-   "vu_le": "2026-12-12T11:30:36.236542+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTNTM3R6V2F2Y1lSUGdrVjJDZXp6SDc4SmxSUXY5QzgwVFRDdTZqOW9ZUzY1MWszX0ppbmQwQ0t3STU0RnZneVU0MWsxczhtT2lEQWgwV2ZTZk51RVhWY2tvUkc4LVBOWEVpZkl4NUc5TmNsazJsQTZfNE8xZzJjSmZMRDBwejFkbHBSM0ttRWE3cWJiRWphRlNpMGN4X0U?oc=5",
-   "date": "Sat, 12 Dec 2026 11:08:51 GMT",
-   "vu_le": "2026-12-12T11:30:36.236542+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wai Yuen Tong data breach may affect over 427,000 members - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeHpkbEYzWFNwWEs5ZGdTTU1yMkk2a0xualFIaHVRbGdWUU8wWGRTUEpZZ3hhZU11SG9ZVGJLbV9jRmhIUHJfLVJXY09zQ1BQc2tIOWdUUmlIbWpEelhscmw1Zmp1RjZUd0xGTFVIYXJESTI2M0RrMWRiWWkzZE1XT0N4MEo0R2o2RUdIejBZN0ctdTFtNUpyeTh6Ui0?oc=5",
-   "date": "Fri, 11 Dec 2026 21:02:47 GMT",
-   "vu_le": "2026-12-12T11:20:35.579916+00:00"
   }
  ],
  "erreurs": []
