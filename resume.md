@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44041.18 EUR, jour 1.11 %, mois -33.95 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44025.77 EUR, jour 1.08 %, mois -33.98 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,7 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Petites valeurs en croissance] Mitsui Fudosan Retail Fund Investment (TSE:8964) Stock May Be 37% Undervalued On Cash Flow - Yahoo Finance
 - [Bourse de Paris et Europe] Les Bourses européennes terminent en baisse - Zonebourse
 - [Crypto] Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks - Yahoo Finance
 - [Anthropic (FR)] Actualité high-tech du 11 décembre 2026 : Anthropic à l’honneur, cybersécurité en Suisse, DeepSeek et Game Awards - s2pmag
@@ -461,6 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Planet Labs stock plummets despite Q3 beat as guidance disappoints By Investing.com - Investing.com Canada
 - [Crypto] HYPE price on Dec 11, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Can Anthropic stock continue its recent climb? - Invezz
-- [Anthropic (FR)] Bulle de l’IA : pourquoi la tech chute en Bourse - Valeurs actuelles
-- [Bourse de Paris et Europe] L'Europe dans le rouge, Paris limite la casse... - Fortuneo
-- [B
+- [Anthropic (FR)] Bulle de l’IA : pourqu

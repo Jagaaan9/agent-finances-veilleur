@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T03:40:44.531813+00:00",
+ "mis_a_jour": "2026-12-12T03:50:36.655291+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44041.18,
+   "prix": 44025.77,
    "devise": "EUR",
-   "jour_pct": 1.11,
-   "mois_pct": -33.95,
-   "volume": 13.61283423,
+   "jour_pct": 1.08,
+   "mois_pct": -33.98,
+   "volume": 14.32032832,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,13 @@
  },
  "actualites": [
   {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Mitsui Fudosan Retail Fund Investment (TSE:8964) Stock May Be 37% Undervalued On Cash Flow - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTjdaNW5JbERBRjFyR1BoUldaQmItNHJKNE1sT3g2QVdRckYydVpGdlZtcGZTenJSNzJZdGVFeEdkbE94SDhDVk5mTThITm1JTXVad1V4SlFrX21BOUNLMzAxYW9hTGthMkU2b2NsaXdWSFhrUWNxN0Rkemd3aThILXd2SmZmTmxrX2lKRWVmUzBQa1JOdHZZR2ZJUllUWDVHT1pIMQ?oc=5",
+   "date": "Sat, 12 Dec 2026 02:14:00 GMT",
+   "vu_le": "2026-12-12T03:50:36.655291+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Les Bourses européennes terminent en baisse - Zonebourse",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmpUNGQ0dzdWMklkVHRqWWFjOEs2UDZiTTBHckRFOHVfQjVyc3o3X3JlUzAwVmREcTRQbDVIOXFCTFRybEVRSzljM2xJZ2xZTG9maTAyWmljWUEwRkJPbzNCRGp1WDFBdTN2cXlDMUxTLU5XZkNoY1d1cjY0NEpWRGJZOE0tVFJsSVk1T3FIb0tmSGVyTjN0Z3dwS1RPelpISk9ndFFNTQ?oc=5",
@@ -6502,13 +6509,6 @@
    "titre": "The Crypto Trader’s Biggest Threat Is No Longer the Market. It’s AI.: By Yaroslav Meretskyi - Finextra Research",
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVNCTFVEanJ1QWhLQnRmZzNvdVlzOGg0ZUNJZmNaMXJHN3ZBRnNpSjNGVy1YZ0VEOUVPbUt6LXlBY01UMkk2MnZGbkYzY09zel9zZTZ6b25HZE1iT1I5ZVhTbVFma01lQW9ZcUlsSjN5U2Q5WkFlektuY1BfcUlUTHhGMVNENEJTcHNvUkZtM0NUQThSdnhUWWxNbHBJM3lMb05aU0M5SWwwaEE?oc=5",
    "date": "Fri, 11 Dec 2026 14:28:04 GMT",
-   "vu_le": "2026-12-11T14:30:36.912503+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Robinhood Event Contracts Jump 117% in November, Crypto Trading Falls 48% - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGhBSFFpcFpfcWRfSGZKZDhBak9pTXV3eWUyblFONnJqRnhkUEpZU3dBenFtN0lQVE1NaHA2M2duT25QMHVOMXVxcXFuRFFKZ09LT09qNThwd041YURhTkNqbk9hWlJSYlQtdE5rMkk2OTNRdmhCam96b0VFQmpjY2ZhQW0xQURqNTAxSlpPc1I3dWZCcjN1TjZrZUUzendp?oc=5",
-   "date": "Fri, 11 Dec 2026 13:45:00 GMT",
    "vu_le": "2026-12-11T14:30:36.912503+00:00"
   }
  ],
