@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44225.53 EUR, jour 1.53 %, mois -33.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44282.55 EUR, jour 1.67 %, mois -33.59 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Tom Lee Drops Bold 12-Month Forecast for Tech Stocks - Yahoo Finance
+- [Chine et Asie] Chinese AI firms halt IPO plans after Shanghai party chief's downfall - The Standard (HK)
+- [Chine et Asie] Asian shares sink after inflation report sends US stocks tumbling - WHEC.com
+- [Chine et Asie] Viral Hong Kong-born doctor of Chinese medicine on its ‘transformative’ power - South China Morning Post
+- [Pays émergents] Karur Vysya Bank to join Citi's 2026 India Financials Investor Tour - scanx.trade
+- [Crypto] Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? - Yahoo Finance
 - [Banques centrales et taux] Pourquoi Arthur Hayes achète des altcoins quelques jours après une hausse des taux de la Fed ? - BeInCrypto
 - [Chine et Asie] Hong Kong Zcloud Technology Construction (SEHK:9900) Stock Could Be Overvalued On Sales Expectations - Yahoo Finance
 - [Chine et Asie] Ant Group to boost frontier AI investments in Hong Kong - South China Morning Post
@@ -458,8 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Bourse : quand la Fed les détruit toutes, Paris résiste - Le Revenu
 - [Résultats d'entreprises] US stock futures fall as November CPI cools; GME down 14%, COST up - scanx.trade
 - [Défense, énergie, matières premières] Robeco’s Joshua Crabb Says Korea Stocks Offer More Than AI, With Defense and Finance Also Attractive - bloomingbit
-- [Anthropic] Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos
-- [Chine et Asie] Facing U.S. restrictions, Beijing’s AI sector turns to a familiar label: Made in China - NBC News
-- [Pays émergents] Fed hike: domestic buyers, resilient consumption, solid growth to cushion Indian markets - Telangana Today
-- [Pays émergents] Sensex Surges 765 Points, Nifty Tops 25,900 as Auto and Banking Stocks Rally - INDIA New England News
-- [Défense, énergie, matières premières] Want Dependable Retirement Dividend Income? 4 Industrial Stocks Backed by Missile Contracts, Freight Rail and Trash Collectio

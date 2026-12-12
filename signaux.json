@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T10:50:36.056835+00:00",
+ "mis_a_jour": "2026-12-12T11:00:36.846181+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44225.53,
+   "prix": 44282.55,
    "devise": "EUR",
-   "jour_pct": 1.53,
-   "mois_pct": -33.68,
-   "volume": 37.42396985,
+   "jour_pct": 1.67,
+   "mois_pct": -33.59,
+   "volume": 37.86393811,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,48 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Tom Lee Drops Bold 12-Month Forecast for Tech Stocks - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV1lfT3dyUkpkNnlJRzNCQ2JFNlhyUHFXbGU4NDMzbm9xajkzVlJFNXZfdk1kQmpmSlJsUk9pU1JqX3pSX09YNFdfZ0x6VzNfRzRVcGpEYUFFZ0ZCbzlZYzdSTklaZjNMSmFqQ3dCRkVaYXd5NW8xclVjenFTLTBLbWNTNUp5ei1WQW9hcjdaRQ?oc=5",
+   "date": "Fri, 11 Dec 2026 17:38:57 GMT",
+   "vu_le": "2026-12-12T11:00:36.846181+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall - The Standard (HK)",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWZGN01uM0p5SGRUb29HNWZYWVZpRUtBeXJhd3ZGYWpmel9Sd25YREhwQmRjMjVXOW1PNjNfZDZIWjlIVkJoVkhONlRRRm1tOUJiQnBRdDhpUWxmSlRnbm5EM0tpQWZmZEVmU1ZqYy1tdkgwMGRhaG1yTlp1MjBzR0RrX3RsT3BneVQ0aXVmRUFmNjQwYktqVHBXTlljUTFEMHdfaHZfc0JPbkt3LWVWZGJ0LVhDbXZ3WUp1SFBCYw?oc=5",
+   "date": "Sat, 12 Dec 2026 09:45:07 GMT",
+   "vu_le": "2026-12-12T11:00:36.846181+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian shares sink after inflation report sends US stocks tumbling - WHEC.com",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFZZVHgzYjVuWjVOVnptamVVVVhTTTB1ekl1Z094TDM2WVVIT0NjYUY4b2pXWmJzRlJEakdMY2NEOFNnQU1BVFRZamd5ZXlyMkRmbTBhUkVJaFRfUmhkWG9DS0JnZFdqYmhxdjhKMVZXQ0VCYloxcExQekw3WFJYMWJ4Y2hScEtDRnhvVHhtdDNETVhua3ltenVxUXp1R21V?oc=5",
+   "date": "Fri, 11 Dec 2026 21:32:23 GMT",
+   "vu_le": "2026-12-12T11:00:36.846181+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Viral Hong Kong-born doctor of Chinese medicine on its ‘transformative’ power - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNXd5czZzX0QtcGdMS19zZWIzM3ZIWlVlQXJsV1o2SWRqVDNMby0xVk16dHNKcklYbndFT0pvT0NpV0dyNTBGWWZTS21PYkJ5Q1lNSy1oYWNGc0hlcE5ZMWRNTHFIV28tdnVWekcwQzByVm5FeC12RDV6cWg1WXpJcG4wUUpNZmFFZlItZHRKUkFxYVdBdWJZU0pDZzlMLTJoREVpdEVuYkRTMnlxc29tMzg4M2RLRWRKNlRQZ3RiWENyVUtXZHR4YW9hRy05b0g1SHFMVmNXbWNEeWE2NnfSAd4BQVVfeXFMUG5IOFk5VGZWV09BLW5OZUtXR1VQbGF6d0xqT3hXeE5BSXF2X2hNUmZfMVM5cnBFRC0ySW9FX2lkLWtjTVRIckVsM1NzdjhWZnlMaFFpYU5UMmtrOWsxU21LT1Via3ZvZkJabl92eTNqbGpfeFhlVmR3bUN2MXBIS0g2OWxUMFF3Vkw5d1VZeTlmNnFoVFBkNjlrVDkxUEJSaS1fUWh1V0ZUMjVObmZ5UWg1UVhLbzBFOVJqcXZPZnU0Y1BXLUdzMjhocXBTdmtnNFRmNjdCRnViaVlhcmFn?oc=5",
+   "date": "Fri, 11 Dec 2026 23:15:06 GMT",
+   "vu_le": "2026-12-12T11:00:36.846181+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Karur Vysya Bank to join Citi's 2026 India Financials Investor Tour - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkV0ajZ2ZEp6amZWeFlVby0taXZWY29sNDBhYzlyN3ZFR1hPUHJwZjlKakJhZUhYU3UzUHkwVEwxa2REbjNmdEp4YVV3M1htbC1hLUF4Mk5OZmxleVNJSF9HeUdUSXdnS2RQU2Q2bDdxOEExZEltLXNZdzdUMlJoQmZ6Ql8tQ0ZfaElDTkxHbEMxWElJWThLX05SZ1ZDUTI5MHp3c09Nb2xBUDdlSmdfYlh3LTkyZHhfd08tS29n?oc=5",
+   "date": "Fri, 11 Dec 2026 14:49:37 GMT",
+   "vu_le": "2026-12-12T11:00:36.846181+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbjZPV1NTQXpuY2xaRy1pTXp2M3h4bW1uS3dURUVwTEs1MzBOcE9vdWNTaDFPeURNQ1dNUnozblVlYkpzdkViRkZPbUdNVFl1anEtYS1BaTBQbFNYc3EzelQzMVhLa0ZWYldFSG5pVXRXbmtfS2toTDJMYTdCRnpvV0U5ZEwzWnh2WVh1YVl5aEFMUGtRZFN2ZG1saw?oc=5",
+   "date": "Sat, 12 Dec 2026 10:13:16 GMT",
+   "vu_le": "2026-12-12T11:00:36.846181+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Pourquoi Arthur Hayes achète des altcoins quelques jours après une hausse des taux de la Fed ? - BeInCrypto",
    "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RdnQxT3U5b1NzWEplMFNkZGFmaWdpbkdfczJSSWpTZE5CVlo4cF81cUFrbklMMjdSazhWcmVCWWQxaUpOanFiYlR6aGJraFY0SWUxeHNzeWtSMmg5Sy1pM2hXSXNNSW5mREp6Z2hTd0RuR3Uy?oc=5",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeDJKd1ozVkcyQzFsa2NGemk3VzBaTEdOZWhkSEZjamZXNlZLWF84WGhxQUZuVE1QUFZaTGpLdTBlRVgzNVF6bEROSE1rX1BqWVZHVDF1S0hlcUVNNG1IVWF6a1hjUldvOXhBcXV0bnEzeGU3WVl5Z3Rvb0ZEQWtwbkNFdGdGdVdaT3dvOUFEeEVEdjFJS2R2THBSQVp1MjFkQTU2V1lsRU1tZDBiWHRDZUh6VWlocXFWNXlfVTlLcnE5NDhUVDFXXy1yNFFjbHE1NzJ4cTkxT25NdmJNVVJCM1FwYUVBZTdsTFZ30gHwAUFVX3lxTFBhM3B2cXhlbGRfcndEVjdQR2Y4ZEx1a1VLb1dhR0tYSENGMXJFbWpYaUpmcEJ3YnZPbHNuT3FSY01PbFIyYTNXSW9GZWY5RmtSdnZEY1doN194c3pWcEdYdS1KX2VKN1lMLWdOYktxSklQNlVlakJVVkx0ZHo4enRYN2pFc0lxRWNyQlU0WGNBWV9iNjdZT0VEY09DeDhFVmFaUm5RQTB2ZjNZU0JFYzVVaWo2LWtWMjdsMXRJbXo4b1V0NFpCb2d5Q3dXVmg5eDZYbUNEM05wVVp1elVUZUpMVGduSTBXTGotdXVkSlF3NA?oc=5",
    "date": "Fri, 11 Dec 2026 11:26:45 GMT",
    "vu_le": "2026-12-11T18:40:38.937137+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock outlook: Consolidation expected as mixed momentum signals persist - Traders Union",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY1ZxTzBwOVg3MVd6RVlYaVZpQ3NhQ2tBa2JIbVdSUEhPZk96QWVhVGF3cFF1R28wNE5US1huM19sQ0ZsNzJIcUlNQU9veEJodDd6TFZxQ0FVbnZIaDJ4NFJwQURVc2poQ29IalNJUnE0b0Q1b29TR1BjWjVFMzNGeW5WSm5ISnF2MHl4T1FNS1JCcnZVT1E?oc=5",
-   "date": "Fri, 11 Dec 2026 16:29:40 GMT",
-   "vu_le": "2026-12-11T18:30:36.989112+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les responsables de la Fed expriment leurs inquiétudes quant à l'évolution de l'inflation - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBacGtFUm9NclhsUjlRS1VnaFFjMWdZa19Qd080bDR2U3lETHRBbUdtVzU1UlFqTVE4RVBDTGNoUk41VmVxTDdmbVVIV2RiVXd5RHNXdFNpWjFWTzdEMFZKcGJDMmI1QlFvVG9TblBTYV9mNEc4eWJn?oc=5",
-   "date": "Fri, 11 Dec 2026 17:53:50 GMT",
-   "vu_le": "2026-12-11T18:30:36.989112+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "OpenAI's Revenue Growth Slowed Down, and AI Stocks Took a Big Hit. Here's Why It's a Buying Opportunity. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYTVUUWNmRUxqdFlOMlJBUUh2SnY1WWRNczJDNUIza3VPU0lQYVQzZWJhaGFkNFMyMVRfSGFHdHBQT2plRTliX053R1FfbklCRFFvUENrY0tJR0o4VzFyQnAyaDkyR3ZnMmJ6ZFFLQnkxWTFpSUYtMUh2OEJ1alNOMU1mLXE1NENhVU1lMm5RZGtRd3VIM1J2NDBLZWJvWS04bHRuS21oS2g0R3F5endHdlA0WThJM1V2?oc=5",
-   "date": "Fri, 11 Dec 2026 18:23:01 GMT",
-   "vu_le": "2026-12-11T18:30:36.989112+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Foreign Investors Withdraw $26.7bn From Asian Stocks as AI Concerns Hit Taiwan and South Korea - Tekedia",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMm45UHh6OWpHd2hza0Y4RFdwdEx1S2J2bDBhVkRXdlRad3V4VWZaSGZNS25xc2o3Nkl3ZGl1Z09kaWNjZHhzdTBQckswOU51OUtFRFM5dURxUFd5bU50QjdhX2xBNDF2LVJLaEw1UFNHNWo0cEtnOFBoVldSb3NWRG83TFVSYTM5MmZSaVdaMnZ6U3hvYzZWY3VvR3JjeU1xdnM1dVpjWlluVk5Kb2ZSalU3dERUeTE3bmc?oc=5",
-   "date": "Fri, 11 Dec 2026 13:23:56 GMT",
-   "vu_le": "2026-12-11T18:30:36.989112+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Stock Dip Buyers Flee as Steady Drumbeat of Bad News Takes Toll - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ0k3Qjk5TFVzY0ZhS2tGMzBPX0tYLUNZV3RuYnJ3VjNHUUpkRzhHd25FXzU4TzBEc1pOanpBM3JKT09relEyNmhWdjJPdW05R1ZfX21kVU55Z3Y1N2NJZ1MxSDJSNlV3bnF1MThSNzhjRGdhZG9IRzJrQWlBRUwzV1dFa1dpb1hLbVNaZmNPNThrOUZucENyeEZ0MkJHdEtQMXFVdDUtX1hCbHl5UFFkdFBnOG8?oc=5",
-   "date": "Fri, 11 Dec 2026 13:31:07 GMT",
-   "vu_le": "2026-12-11T18:30:36.989112+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Rolls-Royce Holdings plc (RYCEY) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rQUFGNDNCRjlqV1h5Z0xwRG9PSnoteHBBNFhiTUp1VWJUUlp3M0FnQUtDWkprV2NORDAtZ1V2ZHU5ZExMeFFxYWVWNGk1YWtqY1RV?oc=5",
-   "date": "Fri, 11 Dec 2026 12:19:35 GMT",
-   "vu_le": "2026-12-11T18:30:36.989112+00:00"
   }
  ],
  "erreurs": []
