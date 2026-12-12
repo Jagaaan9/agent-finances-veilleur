@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T07:40:40.143452+00:00",
+ "mis_a_jour": "2026-12-12T07:50:35.470866+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44140.59,
+   "prix": 44079.38,
    "devise": "EUR",
-   "jour_pct": 1.34,
-   "mois_pct": -33.8,
-   "volume": 20.13117694,
+   "jour_pct": 1.2,
+   "mois_pct": -33.9,
+   "volume": 20.24965998,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "CAC 40, Thales, Pernod-Ricard, TF1, Palantir… les actions en Bourse au programme de Momentum - Capital.fr",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1ozLUJ3ZTZkT1ZJZ0dES0RBeFFhV3dXX1d5LTI2ZWxpWXJSNTVIbU13WTdHU0lPUEdJRXA3Ul91NlhJZGU3UW10WWZ2TWpnTDdZYW5aOTVfQVBhbWY1Sm4tajItaGxFTEhGSzNwMFJuejZGLVBDajVhNEdZS1RsSHZWMjh1R3VITEVDa1ZlMmZpTU9zRUtLdENxRlEzaDFnS3kteE5NSk5ycFY1UjJFbkZUMHJMclRoaTQ1dWtIRzNDNFBuUlRsOGM5ZGw1ZjZJQXV3TQ?oc=5",
+   "date": "Sat, 12 Dec 2026 07:30:00 GMT",
+   "vu_le": "2026-12-12T07:50:35.470866+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "First Hawaiian, Inc. and TriCo Bancshares Announce Regulatory Approvals and Expected Closing Date for Acquisition - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeXExZkFTcVpROU1LOHRER1JVS0wtXzBRd1F1cTRMUUI5bXhBRkI4NFc1QXd5QlBNM3c1OWhsME03NGtLU1JJcFJWQWpKQXlwQmE0bmtxN2VBMGc5aVV4OUozejR4S19jc2VyY1FUQ2k4Ynk1Q1NveDZkRFRDQkVEaThhaFV3WXZzckRvTW5CVXFxLVlBLVlKNlAySHczY2RBQmhjVXpKNlhTUElGSWViblZWeHUwUms?oc=5",
+   "date": "Sat, 12 Dec 2026 00:45:40 GMT",
+   "vu_le": "2026-12-12T07:50:35.470866+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Capital One (COF) Stock May Be 46% Undervalued On Capital Returns - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUY1MkFoWjBPZ1hudE5na1poSENvZXpJQnd1NnhmZ0xxQlFPcW40cmRjUHF0ZlJoYnNHeS1SU01Ma3VSdV9pdGJtMlFjc2pwazlIbjF3d0tOX1FyMXFLMkNMV1lOeGJGWVROUnhUa3RxRWF3Nl9pVGhMYXBQRV82eS1WOVFNZTdDVzRTN3ZfNjh1ZWNQ?oc=5",
+   "date": "Sat, 12 Dec 2026 07:12:00 GMT",
+   "vu_le": "2026-12-12T07:50:35.470866+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 12, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWThUQzdpNEt1VElXbHg4aVpUSHJvZDM4VnY2dUE4OWVnb21VMmNBcGlmSXhSelJxSVVMUVYxenp1VnV5MkZENm5MR21OX1paaG5sUl9iQjdxeWpsRm8xeHd6WTlIcXJoa2UwdnZ4SEJWcUMzcDlNRDZMTTV1STlnZTNBVXpqMDNpU2Y3azM3WWFwZjZVWS1RSEJBcVBxM1F1VjNSa2ptX2s4MzVUbk1fVzNoZWk?oc=5",
+   "date": "Sat, 12 Dec 2026 05:05:39 GMT",
+   "vu_le": "2026-12-12T07:50:35.470866+00:00"
+  },
   {
    "sujet": "Petites valeurs en croissance",
    "titre": "Saba Capital Management, L.P. Adds to Gabelli Ellsworth Growth & Income Fund Ltd (ECF) -- Shares Look 42% Undervalued on GF Value - GuruFocus",
@@ -6482,47 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS05Sbk9BS0tBZXFTWFpjQm93WktrbGxKWWNQSkRseThQLUx0SG5oTFZKdW1PMDlLNTEyT1JIZUhqTnJOX0JQU2dqdUF3OHlYQXZQRFhCWWtSMkJkNWpram5kcUlJd0NNOFlkbjBlSk11b0hjN3JTTW1hZThqTDNqS0xlMGZLTFNzNTNQR1FaSm5rRWF4VWNja2RqN241Vl9ENnBlcg?oc=5",
    "date": "Fri, 11 Dec 2026 16:12:56 GMT",
    "vu_le": "2026-12-11T16:20:41.037222+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Graphcore cofounder seeks funds for new AI chip startup — reports - Sifted",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RekozRDBVbDdCZmhiY2R3VG53Ulc5R0hRa0JGNXd0dlFMSzROUllKWUd1RXRSUF9yTTVUSURnTmx2MWJ6cW5PVk0wRkNRSXZlbGU1TjhjMGRvbm9GLXhfYkdFdlFoSm1CRXJCM2lVMWRUZnlVSEE?oc=5",
-   "date": "Fri, 11 Dec 2026 16:09:50 GMT",
-   "vu_le": "2026-12-11T16:20:41.037222+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The AI Boom Is Great for Nvidia. For Nio? Not So Much. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SzJoc081d2t5NDRNN0VEN2lzYWNFYVk1UUtzSWRIQWk2UlBWWDZKcjZBc0t1T2RDUFZKT3ZRdjByUVpUT241VWM0MWg5WUZMNFNmMVlpUWdGRXJqemhlVzkyNV9MakRxaXVZMEZsZ2dZQjNSXzhJ?oc=5",
-   "date": "Fri, 11 Dec 2026 11:50:00 GMT",
-   "vu_le": "2026-12-11T16:20:41.037222+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPbWo5dGMxUDViOTlYTC12SmxkTDluYkNKNmtKV19BWDByTVVlYTQ1SmF4bkx3SGhXbXNqeDBmb2d1azh3aENzRWdTSGw3SGc0ZnVZbk5RWlRxU2phY1ljc1JnSmtWMXlXVkRpV3J4eTNFTjc4VGJBenU1c0ExMWcyT2tHSGk3aXBXWXdyYWxPYjBhQ3ZaTndGaGVjazQzVXFqdGpXOGJkN2toc0dWQ18tQmg3eXF5Y3MxWVd6Q1VKY0xtM3JueVJhTTdMQ2hTektFT0piTHB3RDNTbFRCQUZtUEM3a0NzbHoydXZwQW1EN1VmcXIwLVZoWHM5ZkEwVWZscnFDRDlNVV92bUNHdFJUNDZLeFlxekdZR0R5bXM2d0ZVTTZFRUo4WDFWUm9PWmZKRVpOLdIB0AFBVV95cUxQWEdiRjhGbHhSd1h0bkhxWTFRMXpQVzV2V0ZiSDl5UG1IWlZWSmFzaS1fYlhEcU1yOWszQnZUWWtzWlRYWVFsNW1xU2hfWEhsLURxaGh4SlV1Q1RrMS11cXRUOTNJYWtyOGQtY3V5MHRGVk9UNEtfSk9ySlBhTkZjTTBGTGthSHBZeFlWcl92ZDZFX0JZTFBaRkU3ZTdPLVFCSjRJZHRpLWlIcEE1U3BtOXFYcE5RZF94VDFXS3BvUGJkSlBKczFZaTl4cG00SHlI?oc=5",
-   "date": "Fri, 11 Dec 2026 14:42:25 GMT",
-   "vu_le": "2026-12-11T16:20:41.037222+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Can Anthropic stock continue its recent climb? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR21NMGJrTEdBY0wxNHY2bWViYzQxMS1tQnRIX19XaEU5a09oZzlFN0FWenVMMDhveHZTU0VZZnpZSTVnanZoMTFHd0pSRk14Rmp4OGhOaUNqZWg3c1J2bVZMUGtkbENZRkN1eTllM1FsaTRxMUJyU0FVM2hoX0VOYUY5YTVjWTd6eDU1Wg?oc=5",
-   "date": "Fri, 11 Dec 2026 16:00:43 GMT",
-   "vu_le": "2026-12-11T16:10:44.324867+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
