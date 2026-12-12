@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T14:30:37.115271+00:00",
+ "mis_a_jour": "2026-12-12T14:40:35.499593+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44696.58,
+   "prix": 44621.05,
    "devise": "EUR",
-   "jour_pct": 2.62,
-   "mois_pct": -32.97,
-   "volume": 56.64750954,
+   "jour_pct": 2.44,
+   "mois_pct": -33.08,
+   "volume": 57.65234901,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFh0a2xhazdpMjVTUDV4VUJCRHRkbWs5XzdXV1B3bm5hYkh1UzFzYVJ3OElQSVJGeWc5N1hMMy1iSnYtZmM4R0xuTXdIS0NvUXhva2hBVm9KMDFTQ2Q4aURxN0hqU1lNYUlydFR1UUVablB6ZnNvWWdCMjVVVkNWVmNQU2dDakxLb2hLTkhQRlR6cWZPRkRvMlpSMW5IV0hWczZyUw?oc=5",
+   "date": "Sat, 12 Dec 2026 14:30:02 GMT",
+   "vu_le": "2026-12-12T14:40:35.499593+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Honeywell Aerospace Inc. (HONA) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9obHNzTUhwUXdGVkdic1dJWXNPOThUQXE4eFFXbUU4VnJTZnh4UzJjQmtuWTE5M3pzcDdMWC1zY01SWUpFMjBvQWhLekJ1SnZoTXc?oc=5",
+   "date": "Fri, 11 Dec 2026 15:16:37 GMT",
+   "vu_le": "2026-12-12T14:40:35.499593+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Dario Amodei, directeur général d'Anthropic, désigné “Personnalité de l'année” par le magazine Time - Boursorama",
@@ -6496,23 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYUdQa0ptQk1Kd1NhYkh4R0lBdUVRYXVDVDMtOU15VkVXZWpyOEJyQnBoMGR2OHliNHJtalVwdHhsVHFSN3BkQ1NTMk5PWWFDcGdPQ1hhcDdlZmpuR0Ryd2c1dkFHQjBUVTBSWjZsbkZTZEYtcWxGRmp1SUt1d3NEU0J0WVd4dEJ2RFRlUmROX0VYTXp6OG82elVXZWxzSE9vNWEw?oc=5",
    "date": "Fri, 11 Dec 2026 20:19:38 GMT",
    "vu_le": "2026-12-11T22:20:42.233976+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's $2.3 Billion Gift to US Kids Differs From SpaceX's in One Costly Way - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4dGNBbVMxNEpiYXVSV1pIaG83S2ZIaVZ2azFKckk3SlhsbjlnUlpCd3gwa05HS3l6b1FXQTNpX0VQel8yNTUzalI1amhPcGNPaWE5VmJibGZRSTBEZUI5WllNZEdqVE01Zmc?oc=5",
-   "date": "Fri, 11 Dec 2026 19:00:00 GMT",
-   "vu_le": "2026-12-11T22:10:35.240587+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Petite pause pour Sanofi après cinq hausses à la suite - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOREhHeFZwM0tuajFFRnNmRUh6eDFRWjVOYURMdmEtSlAzbnhiOXdEaXcwbjFwV2RWNUx0SUIwS0J4bDlxNnhuaHNMNVlDV2FqNlJHV2M2V2xYUnRPZVdCS1ZlQ2N2UlpOTjNMdU5BVUlSMFNYVjV1ZndFczRDWUtTY21zaE5MMVNrTGRkclpRWXZYVmJSODF6YzhEUkJ0d3dZQS1LX1VwNE8wNEVrYm1UaWNsLVRaQVRFcUp2TnlXWnZZUXVFZzJwejRQLXkwZlV1eHh4aEl1SmdqanFINlBrNDkyd0JWWkxZS1BLUjFFZC1QdHJhMnVTczA4Mi04N2k1R19SM3V6VjEweG9FalB3Wk1xWEl5bC1oYzRZQ3Jwclp2NXBSWGFkLXFfRWhFS05FeHFyZUQ4RQ?oc=5",
-   "date": "Fri, 11 Dec 2026 17:31:00 GMT",
-   "vu_le": "2026-12-11T22:10:35.240587+00:00"
   }
  ],
- "erreurs": [
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
