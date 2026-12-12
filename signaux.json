@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T20:00:36.973037+00:00",
+ "mis_a_jour": "2026-12-12T20:10:37.066719+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44340.09,
+   "prix": 44305.37,
    "devise": "EUR",
-   "jour_pct": 1.8,
-   "mois_pct": -33.5,
-   "volume": 90.36604197,
+   "jour_pct": 1.72,
+   "mois_pct": -33.56,
+   "volume": 91.32175588,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3713,6 +3713,27 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+   "date": "Sat, 12 Dec 2026 01:28:37 GMT",
+   "vu_le": "2026-12-12T20:10:37.066719+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models - IEEE Spectrum",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwcDB6bm5iRTU4U0l1Y09tdF9vd2JtdGIzZ254NDkxdkJKOWxuRnNCSUd5S2xFeXR3ODZ1RU9HdnZJVnZQaU1hRTJHOVItc3VCMjJBeXJ1eHJ2Mzd2bjVEaXRDQzJ1cDRf?oc=5",
+   "date": "Sat, 12 Dec 2026 14:04:27 GMT",
+   "vu_le": "2026-12-12T20:10:37.066719+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaWZtY1RvNE13MnZFeFdYQTk1b1ZhXy1VcU1IaWxBeU5aakx3Mi1KMFdUZWVZc1pVQWVUbFJBNnFqVGY5cnpFYVNyWGx3bVl6VlUyM3NYdXVRTjJvWHFJSWxDSkpkVFBjRExFT1BWblpCa1g0VExnTklFYWt3bGc1MlRhNERfbDVPdGE0VHplRzg4ejVPSFhVNFFwNEhrWFlkRjRMcHpNQVY1amFHNjQ2SGVJTUVuUlhDc3A1MVVjcDN5Zm9ZeHBoWnBzNVBrM3ROVkJtX2xpei1KSzlQMHFJ?oc=5",
+   "date": "Sat, 12 Dec 2026 19:57:07 GMT",
+   "vu_le": "2026-12-12T20:10:37.066719+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "FTSE 100 sinks as global stock market rout dashes hopes of Santa rally - This is Money",
    "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQ3ptQm40R05tb2VJNWpFVkRsTEZPVGNBSDVMVmRSWUhLZVFJMUhNSHNxVWtkZERrMHpwV1pVZEdOMG4zdVZlcDd5NUJvdmRORlRGZnlsemhVc2F0M2FCekFyOUtfUGpyX2pGdGdMbVcwaGkxSVc0X3BIcUFPallEbE44ZDRwM0l2NV9uTGItZ3hfdVFIR2JSSlpwNTBfZE52OWcxb05DY0VuTUtXVnlaak9NSHJtUURGaFJvY2FUSU85ZG5YcW1DRm9hWEtkY2pJOWZBOG5qWkVXc3dlaENmbHpReHUxYnkzWFJsQVVXVDYtSl8ya2tzSl9nM0hkM256aGVlZHZBOG1hclR4QkpYbEVaZw?oc=5",
    "date": "Fri, 11 Dec 2026 20:05:51 GMT",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUFOdjdzUzRiNDZoVUdTRkkyNXR2aHJRekRPZ3dIUjhKU2NuRDh5WUJhdHo5X195TjFCZzhTXzAyNFdLWEQyZ29nVGdyOUJ0MTY1dGdUa0ZpNTNBZkRKbkFQek9XZ2FtV1BHbXpTWTZEbmFPQTlrRUQzZEpaWWRJUnBlUk9hVm13TTNvYVN1TzVTOVBYWDhremtLajhfbUdrY0p6WTBGV2RRaEF1QXlpR2djVnBZSElCUGc?oc=5",
    "date": "Fri, 11 Dec 2026 13:04:26 GMT",
    "vu_le": "2026-12-12T07:30:40.952070+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - www.stonex.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
-   "date": "Fri, 11 Dec 2026 16:14:50 GMT",
-   "vu_le": "2026-12-12T07:30:40.952070+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Samsung and SK Hynix Shares Tumble After Wall Street’s Tech Selloff on AI Financing Concerns - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGZ0MWF1MGZud0FCLWVGRlVJX1M1OU9tQmhEaDc5V1lsazdIcU9pZFdkeG40VTVwMHVyUUVvRFFfRElXQzk0NHgxMVdSN0llellUV2FROVc2Njg0azZXSjVUbnhBbEVyamQxUGo3d0JtUlJFbldrR3RsSFdPZklHNXdXenl4dVJMdmpJdWp5VDJZb0trRnpJTDZiUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 17:13:30 GMT",
-   "vu_le": "2026-12-12T07:20:35.597933+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Beijing Moves to Bar Humanoid Robots From Stealing Hearts - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNThLekZVN19DSW5yT2JSM1BnVl85Y3dQTHA3LXpXYUVrTGNCaDd5OU1RdmpyWXhFRWRteUN0Uzd6NWRZUDl4Rmd3VlFVQ2lPTTRGeUxMY3RwT3VkYTl5b0RzdzZ0c0piUlNzSXZVcTFUZUtyTlZPRXVUZWpkLWo1OGEzdlZoTVJyMDQwU2RKZWNxNDhobWhuVVR3SW1MMEEzSnh3SHYzckJSU1Q4akhXQlFMNXRJdjEzU2s4VEttQXJKckFFQ1Jr?oc=5",
-   "date": "Fri, 11 Dec 2026 23:29:49 GMT",
-   "vu_le": "2026-12-12T07:20:35.597933+00:00"
   }
  ],
  "erreurs": []
