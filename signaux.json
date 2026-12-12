@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T06:30:35.164088+00:00",
+ "mis_a_jour": "2026-12-12T06:40:36.308983+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44139.12,
+   "prix": 44114.65,
    "devise": "EUR",
-   "jour_pct": 1.34,
-   "mois_pct": -33.81,
-   "volume": 18.13608656,
-   "volume_relatif": 0.02,
+   "jour_pct": 1.28,
+   "mois_pct": -33.84,
+   "volume": 18.63046646,
+   "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "U.S. stocks close mixed as tech shares rebound - 巴士的報",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEVMYjhyS3ZSV3JyQkZGVmpBTUlsRWNOYmZtamlZTlJlNXFDQlF2dzQwMDJxUktpbWVoN21aQ2xhWXZwUnllSzVqRjNBS3RfalEtQlF0Yzh4YXRXYXdNZXFNc0R1YUFlSGRHbFZWTE9WeURISDFzNUQ2U2w4T3JpaXphOVpqODB0ODBmSktiM1cxbXlGQ2huVHVLeV9FUmNT?oc=5",
+   "date": "Sat, 12 Dec 2026 02:49:00 GMT",
+   "vu_le": "2026-12-12T06:40:36.308983+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Le Slip Français : Introduction en Bourse sur Euronext Growth Paris - Bourse Direct",
@@ -6502,13 +6509,6 @@
    "titre": "Goolsbee de la Fed de Chicago soutient les hausses de taux face à l’inflation - Investing.com France",
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdGFfcnl6amxLd29tUDA2clVCbUdhU1JDSHZqVnVDZGtjVktSbHRXYkRmLS1oaDJ5bXRlZ3NOT1lwMnZqeWFfY0R5TjkxSll1N1VyRVNvaTZBWFZVWWhxSUUyV0wtbDM4dGpZSU1oWFBsU2dyeHpjNmZsSGdOS0w4MUxTUU03VHpNaVJ5LUUwR25VcXprU091MUFnMlF4Z3NJd3ZXWFB6TEwyZWM4M3JHendyY3NHTDFSUVhTbHppbG1idG9US0E?oc=5",
    "date": "Fri, 11 Dec 2026 15:38:00 GMT",
-   "vu_le": "2026-12-11T15:50:36.036506+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia’s Biggest Problem Right Now Has Nothing to Do With AI Demand - Inc.com",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnhvZ2J2SnpOR1hQSWZibUUtNWVRVldzaC1PU0NWc2dDdXd5RmJzSEV1ZC1Xdkl5MGl3REdkT1BBalBnbFhqQnpnbjFrVW5NUEl3RVRhdjFrV0VVZ29CSnNwV09hMlZBZ21JeGFORFR2U1VHYk5MZ2QxUDZaeWU4emRhT1JKeWR4MFBzc3otU3ltZw?oc=5",
-   "date": "Fri, 11 Dec 2026 12:43:58 GMT",
    "vu_le": "2026-12-11T15:50:36.036506+00:00"
   }
  ],
