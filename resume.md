@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44641.94 EUR, jour 2.49 %, mois -33.03 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44622.54 EUR, jour 2.45 %, mois -33.08 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,17 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Nasdaq
+- [Anthropic] OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Yahoo Finance
+- [Anthropic] Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail
+- [Bourse de Paris et Europe] LEGRAND Cours Action LR, Cotation Bourse Euronext Paris - Boursorama
+- [Chine et Asie] REMX: You're Buying China To Bet Against China - Seeking Alpha
+- [Chine et Asie] What Moved Markets This Week - Seeking Alpha
+- [Rachats et fusions] Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike - The Register
+- [Pays émergents] Tipco Engineering India Partners with LexaMix Germany for Global Machinery Manufacturing - scanx.trade
+- [Pays émergents] A 'Darwinian market' is coming, and Fed is the reason - CoinDesk
+- [Défense, énergie, matières premières] Lockheed Martin Has Gained More Than 25% This Year, but $1,000 From a Decade Ago Is Worth Less Than $3,300 - 24/7 Wall St.
+- [Crypto] SOL price on Dec 12, 2026 at 11am EST Crypto Prediction Market - Robinhood
 - [Crypto] XRP price at Dec 12, 2026 at 11am EST Crypto Prediction Market - Robinhood
 - [Crypto] HYPE price on Dec 12, 2026 at 11am EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] OpenAI présente GPT-6.3 Astra, toujours plus intelligent… en principe - MacGeneration
@@ -453,14 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Ant Group to boost frontier AI investments in Hong Kong - South China Morning Post
 - [Pays émergents] Overseas mutual funds in India: 10 funds open for investment, returns and SIP limits - The Economic Times
 - [Marchés mondiaux] Wall Street’s Hopes For a December Rally Fade With the Winter Sunlight... - Barron's
-- [Résultats d'entreprises] Choice Hotels International, Inc. (CHH) stock price, news, quote and history - Yahoo Finance UK
-- [Pays émergents] MARKET ACTION - Moneycontrol.com
-- [Défense, énergie, matières premières] Electro Optic Systems Holdings Limited (GP6.F) stock price, news, quote and history - Yahoo Finance Australia
-- [Crypto] Bitcoin Price Prediction: Can BTC Recover After Its 2026 Crash? - CryptoRank
-- [Anthropic] This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You) - The Globe and Mail
-- [Chine et Asie] OpenAI sets up its first mainland China unit to run hardware supply chain - MLQ.ai
-- [Rachats et fusions] Globavend Advances Malaysian Expansion With Two Acquisition Deals... - Quantisnow
-- [Pays émergents] Fed hike: domestic buyers, resilient consumption, solid growth to cushion Indian markets - MorungExpress
-- [Crypto] Scaramucci says Bitcoin may drop into the low-$30,000 range - PrimeXBT
-- [Crypto] HYPE price on Dec 12, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Crypto] Crypto’s Next Bull Run Is Being Built While Market Watches in Fear - TradingView
