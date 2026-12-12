@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T12:40:35.315284+00:00",
+ "mis_a_jour": "2026-12-12T12:50:36.663285+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44169.44,
+   "prix": 44253.22,
    "devise": "EUR",
-   "jour_pct": 1.41,
-   "mois_pct": -33.76,
-   "volume": 42.12130358,
+   "jour_pct": 1.6,
+   "mois_pct": -33.63,
+   "volume": 42.27925034,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa2VwWmlxdVo0eFMxYzRhb3dqN2xMWV9LUVpLVjIzSlBVbzFlWi0ybTY1ODNGZTM0cEFHR2tSWFRHY1JHd2ZSSlBMVWxldHBXZXhUSmUxTEM1NnhNN2U4Rm5WUm9mSWZmRzB6QklxYUhjQkJrRU9qTGVPTXE0dktwOWJ3QlgxVERueHRCeENlSVlONHN5enJXUkduRnZaWG9XZVVPd0t4ZWJ5NXhqQ2NObVVSRkJ3cE5TVEdSZHVNbHRqVnkzby1LTE10WXIyQllzRkRoZktqNF85UXppOUwtbjlHYw?oc=5",
+   "date": "Sat, 12 Dec 2026 12:39:05 GMT",
+   "vu_le": "2026-12-12T12:50:36.663285+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Bombardier Inc. (BDRBF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hdWhmbWpEdE1lQlgtQlZvZE50Q3pJcWx3dkJXb1RsX0JKRi1fSWFDZnh0a29BaVh6bWQxT1FvcGVWZTBnTVpUUTA2NkF3NTA2SC1j?oc=5",
+   "date": "Sat, 12 Dec 2026 11:31:38 GMT",
+   "vu_le": "2026-12-12T12:50:36.663285+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin at $50,000: Is AI a Real Threat to Its Encryption? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSDdvaTVGSkNvdmc0cUYxTEhodU9mN3FteFM2Tk1zcG1VeFY3T0tvU1V5aTNCM3NRbHdHSFN1d2I0NGwwQkxGSHB5WU52Rnd2SDVZVWlxbWtjMmpnbTFURUVKZ29Vd1ZfOHAteWJMdVRIemZ6Z1BNQThQbXlCOFh0WQ?oc=5",
+   "date": "Sat, 12 Dec 2026 12:07:00 GMT",
+   "vu_le": "2026-12-12T12:50:36.663285+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Prediction: Anthropic Will Become a $3 Trillion Company in 2027 - Yahoo Finance",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjV5b2w4YkZHVzVObEctZkxfNHc3cGJ5SlhOTV9hcWNjWXZlNnVNZXlwelNTVHN4eDM2RHNLa2VNOHFOMVUzT2JUZ1pPeUt3VnUweXpJbTRlLVU4Mzl2ZjRJZUZqMHlFTEdYbEl4QWJGbUJxVWhkVGR5VVhmbXNNWEk4bGN4eXVDRVcxLXlITzBDQnNITlVuZVc1MmNzTjlZS09kWWlCWWx6N2R3ekpB?oc=5",
    "date": "Fri, 11 Dec 2026 20:26:00 GMT",
    "vu_le": "2026-12-11T20:40:44.076173+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTWlaTGhHUFVWS0xLREwtM0h4Mm90S1NDWnFubWRHNlU5M0UxTXo4bXBzb3pXRXBKT3NiQ0UzWi00NUh1aFFLdk1ITWZBYVc2WkYwRGtWOEtEN1hQQ2w2TWJ4aHVZOGthWDlVa0tDTlltOUtjMFNoRjdjMWIybnRRU2JxTXZhY2dtOWp5TG15ZTgxeEo5QVZRSTljZ0V3V19mZmw4bWRCZzdydU5hV1lYbS1QY1RRY0REUlRQblFoUkh5NVktX0owMWNMdTdLNHNKT2UyNUxXczY1SU5TbHc0d24tNzYyT1VCU2hhVWs2d1RUSTRxMmtCZVFWVTRqNTRK?oc=5",
-   "date": "Fri, 11 Dec 2026 19:29:53 GMT",
-   "vu_le": "2026-12-11T20:40:44.076173+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Nscale suspend un data center géant dédié à Anthropic L'arrêt du chantier révèle les difficultés de financement qui fragilisent les fournisseurs de cloud dédiés à l'IA, et plusieurs valeurs du secteur en Bourse en pâtissent dans son sillage. Nscale - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPVkVxVThkaW5HcGFidXZrMlJWZjNmTkhXaFVZQ2lyTnJRWWVpS3VaeDIyZEpYWFJrdFg5eVpkbzFGSnJKVU5vSmtVRTl0bFE5NTgyckJ3MUpvVVZEdkVsWmI1OXV5czJjM2llWTh1M3poamRXVkhnQk0xZjVCVG1zdVBkWDZjUTFOVXB3dTNyMGhlUXlEMUctSjREVG0zRUU1cGltdHhPSTQwZnllUVA2SG9MRzh5RDh5N0hPZDZNX05mWWNHX1ZzYjQ5VW5BNzJJcm9hVF9FNTBSVEFrV0xFWHJMdzJ2b3RpLTI4NGRoQkZGanFhbFNiSzBaWUZVbjJiZnBhNS1mdFpxYmp4YWtXbWZoeEZjUWRCRWFfX3VQTWJpa0tjZUNaR0ZoQ1JEZFlTaS11TkdMNTBHd2pMWl9GX2ZZa2pMQmNXczZiNXV0VGZrZC1vY2RQNkVTZw?oc=5",
-   "date": "Fri, 11 Dec 2026 18:14:00 GMT",
-   "vu_le": "2026-12-11T20:30:36.397757+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La demande pour l’introduction en bourse d’Anthropic atteint six fois l’offre disponible - Investing.com France",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa3Z1VEliVkN0c3h2WFhzdU5DLVk5M1RZVW1VbUhLY1BnWVUzZE5nWHJXcWxTZms4bXlMNHJqT1VfNjVjLVFLWmF5Sk90TV9XbjEyV0RVZS1NbVhEaVVjdURkR0kxUGRkWV9yRkdqS29uNmIzRkV4V1B5aGliVXhfYmlOai1rLUh2UFkzNHNDV25vVGE3YTBoSmt4aFpHeTZqZndpM0hydzNQbC1WQVNDOFZSS3l6Umk0MUdfMmJyOHF2RkpCZ0Z5eEJPM21sNmpXWHY0M1pCS0g?oc=5",
-   "date": "Fri, 11 Dec 2026 07:16:15 GMT",
-   "vu_le": "2026-12-11T20:30:36.397757+00:00"
   }
  ],
  "erreurs": []
