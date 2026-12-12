@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44412.09 EUR, jour 1.96 %, mois -33.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44477.7 EUR, jour 2.11 %, mois -33.3 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic co-founder pledges stock to nearly 20 million children via Trump Accounts - Quartz
+- [Petites valeurs en croissance] AZZ (AZZ) Stock May Be 17% Undervalued As Cash Flow Builds - Yahoo Finance
+- [Pays émergents] Deere: Some Progress On Volumes, But Only For Patient Investors; Hold Maintained (NYSE:DE) - Seeking Alpha
+- [Crypto] Nexo Seeks Two Crypto Exchange Acquisitions - Briefs Finance
 - [Anthropic] Time names Anthropic CEO Dario Amodei Person of the Year - Hürriyet Daily News
 - [Banques centrales et taux] Le Bitcoin va-t-il se redresser ? Les projections de la Fed et les craintes liées au quantique pèsent sur son cours - CoinMarketCap
 - [Intelligence artificielle] Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] « Capex IA : ce que la dynamo et les chemins de fer nous rappellent » - Les Echos
 - [Banques centrales et taux] Goolsbee Sees Risk Fed Is Behind on Inflation and Rate Hikes - TradingView
 - [Chine et Asie] [Weekend Money] "China Stocks: Exports to Peak in First Half... Focus on Domestic-Demand Stocks in Second Half" - 아시아경제
-- [Chine et Asie] 2027 WAIC HONG KONG Global AI Conference explores industry trends, fosters cross-boundary collaboration - Thailand Business News
-- [Pays émergents] Corteva Has Divided: Preferreds Now Have Different Ratings (NYSE:CTVA) - Seeking Alpha
-- [Défense, énergie, matières premières] BlackRock, Pictet See European Stocks Trailing in AI Revival - Bloomberg
-- [Bourse de Paris et Europe] Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse

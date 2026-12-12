@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T14:00:41.448498+00:00",
+ "mis_a_jour": "2026-12-12T14:10:41.580132+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44412.09,
+   "prix": 44477.7,
    "devise": "EUR",
-   "jour_pct": 1.96,
-   "mois_pct": -33.4,
-   "volume": 47.53026485,
-   "volume_relatif": 0.06,
+   "jour_pct": 2.11,
+   "mois_pct": -33.3,
+   "volume": 48.02621773,
+   "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3713,6 +3713,34 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic co-founder pledges stock to nearly 20 million children via Trump Accounts - Quartz",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ19DUWRwS1ZwbXdPQ3IyczRjQmRaMVg1ekx1OGdkV1FXRDF1ejlkOGlhM3VBLUtpam5HRFBBR2JQNHd4VW1pWHhKZHlnb1VOM1Q0Y1hTaFJ3eGlqZDlvUmlYVW9nRVVJcXNjenQtdEdTZ2s1MUZ3MDhhVGVwVUNiZHJsd3JDZw?oc=5",
+   "date": "Fri, 11 Dec 2026 18:44:50 GMT",
+   "vu_le": "2026-12-12T14:10:41.580132+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "AZZ (AZZ) Stock May Be 17% Undervalued As Cash Flow Builds - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTlhvcFhRQWUwcmQ2S3NGOTVyQXJmb2Z1VzVJUm9PeEN4aFVTaFM4TEpqRVdLQ2hzaVA4TlE4NjVfNnRiSWhKcHZJbWNvcElPSVRQakdQSWN4aTdXX0JBdzRpRVgxUmFZWnpHTWFUY3BqMDZ5U3pqMVZ2N2F0MGtHdDV2emtMQ1BDcldncmJB?oc=5",
+   "date": "Sat, 12 Dec 2026 13:09:12 GMT",
+   "vu_le": "2026-12-12T14:10:41.580132+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Deere: Some Progress On Volumes, But Only For Patient Investors; Hold Maintained (NYSE:DE) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzQxQWd3VUo2eVhWcDhNWHdub1Y5QTVfLUQ1N2kzRzZiRnYybWhGN0dycEEtY1U1QWhyaU1tRmJzUG1XUXBzNzZkYV91ODFiNFJDaWVieE5WcTlNV3E4dS1UVVVxU1l4cmo2UXMtM2Z0NThsN3NOX0NEd0Y3N2Q0UjAtR2ZFNUhTRHRnN1lfN3IwNUphcENzLU4xdEJndXFreHJ6OXlxVGFiaG1ZcW1OcmpqRWRfUGRBYmc?oc=5",
+   "date": "Sat, 12 Dec 2026 13:47:03 GMT",
+   "vu_le": "2026-12-12T14:10:41.580132+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Nexo Seeks Two Crypto Exchange Acquisitions - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMjU0Uno1bGhDemh3NGtuN19pa295NkFINXdTT1AxQS1uSXNpdUZTNERYQk1nUVBxNjMzMWpJT0tNRzE3VVFLdDNOcjJYRHRvVkFkYmlnY2lHUTNHVzltM3dWeFROV0RzMjg1NE5vcHh0TjZPZHlRYWRnRkRCV3p5M2FJZG51RmFfQWF5bg?oc=5",
+   "date": "Sat, 12 Dec 2026 14:00:00 GMT",
+   "vu_le": "2026-12-12T14:10:41.580132+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Time names Anthropic CEO Dario Amodei Person of the Year - Hürriyet Daily News",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd3Z4YmdZaktTUXY1eVJfbXNPREVxR0sydXhVeXRaTVhrOWplVnRNQUhTSjNuTFhBZTZpbFlnbUNCVDhaMEM1ZDlFTkJmeHc0VXJjZU03MGZ1LVhTb254Tl9namJSOG9BbUNtOHRwVkVmX2hTOTRzeUNpWHZyZnRCV2JqMFpuX1RGS1RGMHpldmlhRG9iRnJxcWJFTEJUQQ?oc=5",
    "date": "Sat, 12 Dec 2026 04:59:58 GMT",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWE3ZURCOGNnSnVUaUoxQzUtVUhQY2RSNWRBNjlnellxMEd1Z1l5VTJhSm9OVnZRdWx5djh6aGVCbUNQcmtvc0xreWVxNlZiNEFZalRyT2FGMWtaWkFKLVlqNHIybWhoWlBvRTBaVnZSV1NjWkkxdUdNMU5QS2tucC1KbGlhcm1lVzBwd3Y2NDJxSHJTOE9HZjl3TWZkTE5aM1M0SmladGV1QVRRR29ESmtSTnAwUW1BTlVFaWJR?oc=5",
    "date": "Fri, 11 Dec 2026 20:55:59 GMT",
    "vu_le": "2026-12-11T21:50:35.429850+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Weekly Markets Wrap: Stocks Lose 3.27% as Energy and Utilities Fall - Morningstar",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcktGM1ExZGZneXZpY3RHaWtSODI0V2h0c3FXandYWWc3b1VfSS1ZV1JzVHVDX1hmTUdZY0QxSkNuUFhRclF4WTYxcjFWWGV2Wm0zUXYzTWdScnplcTdLb0RHWTZ4TW9UaVdYeVdETHpUZTN3UWRLYUJWMjN1NUNSbVp0OUZ2OUNDbU93M2VPdlhQclVBa2NleA?oc=5",
-   "date": "Fri, 11 Dec 2026 21:40:46 GMT",
-   "vu_le": "2026-12-11T21:50:35.429850+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Bank of America (BAC) Stock Still Looks Reasonable Following Its 43% Run - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR05YYmpMcEZOZzNCYllNNWlLaTRxbVQxdE1zVERjWFljMjBaTVlSMmpRd3hlMGNNSlYtRVNHVVZUTV9CaHJIQU1qV3hOQWdQOVFsSkE4MDZQMFU1TVNQcGpBdEs3ZGxvVkZvMkdnTDhnOGNIM3VtdW9ieURGT2ZHZTU0aW8yd0lNWEdHVDVidEJ6TzQ2QzhGeQ?oc=5",
-   "date": "Fri, 11 Dec 2026 18:23:17 GMT",
-   "vu_le": "2026-12-11T21:50:35.429850+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower - Bitcoin News",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbDhfWTZDV1FwQjVTLV92ZVFQMTFLb0hCSXd5YXlvV0lhUVdHLXFmTkdUYVk1MC1OQlJkZExhbC1rT0xDNGZCWE5DM0RqNzZVMGVEU0QyLVAtYVNEODN5OTdYOXJLd3k3UFQyQUdaQXQ4eTBaVzNEQkh0RHd1RktQelZEaXJxR1l1Y2ZFdzZfalZGMzd4UzVlWTcwLWFRcEwxaC1pMDd3?oc=5",
-   "date": "Fri, 11 Dec 2026 21:38:43 GMT",
-   "vu_le": "2026-12-11T21:50:35.429850+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Here’s what Wall Street is saying about the stock selloff - Crain's New York Business",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTE1yS3N2clp4UUVQT0pkR3RmVllNWEQ2VUh6UTVJQW5ic1U2MjRwYlBLQ0hjWWZJR1Z5OS1tRS1YNEJ4dU1vYlpSX3ZaZmFqa1NremZrX1c3VGNWeEpTU05xcUFqQlZxU0JRd3hyOHM1WVFYWFBvTzlzY2xaLUpqbjVldWVoS3JLRGEzVjZR?oc=5",
-   "date": "Fri, 11 Dec 2026 15:21:00 GMT",
-   "vu_le": "2026-12-11T21:40:36.522598+00:00"
   }
  ],
  "erreurs": []
