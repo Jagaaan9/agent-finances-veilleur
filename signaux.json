@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T06:40:36.308983+00:00",
+ "mis_a_jour": "2026-12-12T06:50:36.549708+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44114.65,
+   "prix": 44108.92,
    "devise": "EUR",
-   "jour_pct": 1.28,
-   "mois_pct": -33.84,
-   "volume": 18.63046646,
+   "jour_pct": 1.27,
+   "mois_pct": -33.85,
+   "volume": 19.04707496,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "\"From boardrooms of Toronto's Bay Street to startups in Bengaluru\": PM Modi highlights India-Canada CEPA - www.indiagazette.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN1ZjSjlQbjdobzJ2a2EzNFJoTU5FTHhJM2FvZ0U1ay1lNFpaVTkxNFAzRVU3NEhmU0pPUXZBaVNzb2s2Z2ljQlhtbnpXMVZYSmw0bEpQRUkwd3QyQWRBTTBQcUtxb1V6VDVDbFd6QktmZVJGRWtOX3NCaGVyTDNnUGZYOEx3ZTJ3WHBxeTJSUWswNE9kRnd2TnhMMHVPODg1S1B0Z2xVV3EwUWhaR1FLWlIyaXpkRzdRU2pUY3Z1enUyY24wUWE5MlZXQ3duVTJTeUxqcVNrMF94Mkk?oc=5",
+   "date": "Fri, 11 Dec 2026 23:29:00 GMT",
+   "vu_le": "2026-12-12T06:50:36.549708+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Draganfly Inc. (DPRO) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kUXFxY3d3bXBKTDZNeGNNdGNRSF9XaWl6c0pEY043N0dma2JxVU11T25CMmtSbmNHSk5OOXBPdGxHMzV6LUJvX1VKQVhPQXBpUlE?oc=5",
+   "date": "Fri, 11 Dec 2026 10:55:17 GMT",
+   "vu_le": "2026-12-12T06:50:36.549708+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin holds near $47,600 as crypto markets face pressure - UkrMedia News",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yUWUwUXJXT085U29ReXFwWF9Tck9JYXo0MmxUUFljSTF6NEo4OEJuZXZhc3hHZ3NtbFZQZTJGOGVZUFdyR05UOXN0b0dZWDl6Q2xjNWNFbUxxZXFVOF83SklpV09UQ2wzOFVqVmZJZVVWbkVpWXJCUHFoUGZPQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 06:31:59 GMT",
+   "vu_le": "2026-12-12T06:50:36.549708+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "U.S. stocks close mixed as tech shares rebound - 巴士的報",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVGZFTUVJbXdkVGJETllCVjVPU3pJNkM2RmNFOXNweHd3U3hEYm1laTRBUTBMczRHOGpscTBqVlRrNU1yUFZzVXdnaGJ1Y2FYUngwN2pyakcwTU5UclhMNVI4RFN1blN6cFppelY2RFZJRVZWOFA1cUFBeV9oOWxQZ1lSWlE4a1RTU3ZyYXFOSHdoaDlNbmZfdkJmT1NXTkRCOFZydTRCU2lBajJOcVBvZ1JJVTZzbkJKWENUYTdGRVJnQW9iSzlLY1VYSQ?oc=5",
    "date": "Fri, 11 Dec 2026 15:54:34 GMT",
    "vu_le": "2026-12-11T16:00:37.364298+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Can Anthropic stock continue its recent climb? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdjN1eUp5UHZwSWRWeDBDak1CTXZfdXFwTTQ1WWRsR0M1TXpqU3E2VE4tRE14cW1ydkxFeUwzakx3ZkFVMVlyRS1HSDk1SE5SQWdsSy1VX240UG1tSlhkeXhhRUF1N2xMN1VJV1BWQlZ6TWNPM2hZUXJOQnFyamR1cW95eXhTdjdPVkN5azJJYjY?oc=5",
-   "date": "Fri, 11 Dec 2026 15:41:33 GMT",
-   "vu_le": "2026-12-11T15:50:36.036506+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic rejoint les indices Russell aujourd’hui, attirant une nouvelle demande passive - Investing.com France",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQV0hKeDRDWEpGVm5ZdGgyNFAtdXJ1VTZrNnhjU2hFOU53WXFnelZFeENtUWVmd01xdXdCek1fRkFpZDYyUDBzQjlRVzlvVHJPMlJYdUZubGJ1a25IdVl0U0lGeW0yenlOZ25yZDZrYkxyUmJrVDNCWEg4YmNPRTNGdE1yYlVwN1E0RU1XTUtjUzZDYXo3UG9mbEpIQTVDS21qQmVwMl9DNGVXbnVyYmFSNW9LdEtvZDhzWHlISlkySGVrQXNsSDVJam5ndFIxOGNQV2dNaHNjVWc3Zw?oc=5",
-   "date": "Fri, 11 Dec 2026 15:38:00 GMT",
-   "vu_le": "2026-12-11T15:50:36.036506+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Goolsbee de la Fed de Chicago soutient les hausses de taux face à l’inflation - Investing.com France",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdGFfcnl6amxLd29tUDA2clVCbUdhU1JDSHZqVnVDZGtjVktSbHRXYkRmLS1oaDJ5bXRlZ3NOT1lwMnZqeWFfY0R5TjkxSll1N1VyRVNvaTZBWFZVWWhxSUUyV0wtbDM4dGpZSU1oWFBsU2dyeHpjNmZsSGdOS0w4MUxTUU03VHpNaVJ5LUUwR25VcXprU091MUFnMlF4Z3NJd3ZXWFB6TEwyZWM4M3JHendyY3NHTDFSUVhTbHppbG1idG9US0E?oc=5",
-   "date": "Fri, 11 Dec 2026 15:38:00 GMT",
-   "vu_le": "2026-12-11T15:50:36.036506+00:00"
   }
  ],
  "erreurs": []
