@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T10:30:37.829202+00:00",
+ "mis_a_jour": "2026-12-12T10:40:39.795694+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44260.62,
+   "prix": 44222.6,
    "devise": "EUR",
-   "jour_pct": 1.62,
-   "mois_pct": -33.62,
-   "volume": 35.09438676,
+   "jour_pct": 1.53,
+   "mois_pct": -33.68,
+   "volume": 35.59279208,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street’s Hopes For a December Rally Fade With the Winter Sunlight... - Barron's",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT3phdjRNOTd3ZGZCbm1SWDZEcE04NzU4a01ValZIWWRrLWM2cjMzYmNLSmNWQjVBd2FlXzl2V3ZfQ2ZnSTVaa2RlSXowZGVkZE8yM3VyblFMeHdldTBlNXQ3ZFN2TVVDMVh1Tm1waFE3M2ZYR3ZJQ2V0Si1LY2dzMGdySGF5VUE?oc=5",
+   "date": "Fri, 11 Dec 2026 21:08:00 GMT",
+   "vu_le": "2026-12-12T10:40:39.795694+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Choice Hotels International, Inc. (CHH) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8taVFPTGQxTGVid2tXTDYwellmRDROZ0RUTW9kb2doZm9FcTJXRzhHd1E3a3lYNXF0M0U0Y09JQXBuRGNXNnM2eFhhVGxDNDVk?oc=5",
+   "date": "Sat, 12 Dec 2026 09:31:39 GMT",
+   "vu_le": "2026-12-12T10:40:39.795694+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "MARKET ACTION - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
+   "date": "Fri, 11 Dec 2026 20:11:19 GMT",
+   "vu_le": "2026-12-12T10:40:39.795694+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Electro Optic Systems Holdings Limited (GP6.F) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DMDRQZGVCamEySlZYTmNfQUFLQnhjWmQyMGQ5YWdVWS1NWnV6NzJMZFdZQmpfaENhSVJRMC14d1lkN0R1ZkpZVWFxOWZmYzAwWGZJ?oc=5",
+   "date": "Sat, 12 Dec 2026 08:31:16 GMT",
+   "vu_le": "2026-12-12T10:40:39.795694+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Prediction: Can BTC Recover After Its 2026 Crash? - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFBGRVBGQkF1WnczUnNtWjlHTV9iRkJWdGRwM2VZMVY2bDFZNVJ1dk1PaWI1ZTd3cjNIZl9mTE1DMzJ4bzdldkVlaUp5eFZVM1JodlBVZ2JJc0tRQ3JJcm1TZWpVOTlpaDVNeEY1UEFVVTZwdTJpM1ZLSGt5d1Byd0xyZFNXNElNbERNbjZfNjJoQmp4MU5DSXpPa0tYejhl?oc=5",
+   "date": "Sat, 12 Dec 2026 03:49:23 GMT",
+   "vu_le": "2026-12-12T10:40:39.795694+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You) - The Globe and Mail",
@@ -6475,42 +6510,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85Z3RRWGNzNEpJbko3dk4wWXhtWnlRMWkyVUl1djhJdTBYdjBzcW52eGJMaFdjLUJzck5uSHNaQjdjaE9IRGdUaGZCYlctM3dWRzJqN0hla09MNlU?oc=5",
    "date": "Fri, 11 Dec 2026 18:03:41 GMT",
    "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin - Tom's Hardware",
-   "lien": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxNU2p4V2hQRWRJUW5JZ1pxNWRjR09JR1d5TzAwMU5PbzlBZVV3M3I2UnNkT0NCeGtDcGVfRGxldG1UTlNCTlNJV0ZiVTNGcHB3ckQ1V1JocDZ1YWNUcUNodEV2NGZBalQ0b2JCcmFsd3d2bENFNTVvdEppSkpfaFBrOVBqMDB2ZGNUaEZDTzNKQlRNQk1vY3ZrbVZHZnI0NGstZ0QxRnZITGdwY1JqY2FKd0FidzcwbThYLU1sXzlCa2I1MXI5eDJqcmhtLUpQOGZGVGpQRTNveXduSThMVW05MkdwUW93NTZ1Z1hPLWdpVFhrNlhxUzR6eGdocU9HWFgzdDdYazFXVkt4NVhsSTViU2xVeXNPVGp1aHhjbUNscm01eWhTWWZrZ3A5Uk5NbDVkMlVUejFfWm5mMjdWUlFJZHl6ZFZybkdiMWxKU2FhazU1eC05akdWOHpNTFZlSnR2WlBhMHVxLTFUV080TGdfaGtRSUxiYWYwVFdxaUl6V3VtbWdBaWd4TGRkajg1d21xTEFoTVBrNF82dG5tRnVEUHFZWllCZU8wVWc?oc=5",
-   "date": "Fri, 11 Dec 2026 17:49:54 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Amazon quick commerce fast-growing in India, learnings help serve other markets: Amit Agarwal - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcW5VcVJ3LVNFdGYzVWhERFhEYklnZVZLZGExaF92dWFBNWFIUENSMFlDU3FuMGQ0eGV1SVN5MjlrTURvMENqcTRzV3VlWHA1REJMQzhJX2I4eEcwMmE4cUFqOFpvbndFcFZNR2ZzeVM0YjE5Tkozc19oRFk5TWJvVDlSNm5jd0NabVdkcmVCak5kczdQa0hmU2t0bXZUR0VTYl9yR1J1bFF3QTdManRYQkEyUXZxMlplOVIyaklGNDE3aGN4OEM3eFJYYm8xWHRXM1RtbEpNMUVzU0FLUUJpZW5HNEFQOFMzTzk0OG90cmZLOHVFcWZF0gH8AUFVX3lxTFBPZWdlRlBqTEtUajFrbVRsWlgtc1pIeTRFTk5XVHVYRnA4OG9EWHJJNHVDN0lqeTJELXE3Mkg3SjEzM1U0RlZWeDAtRlRsQkp6SnNSSkhuSUt0QWE0R3lWcTBqMmR6eTBBQktodldTM2NqaDVxdWVqNmU4ZVZ0a0lTUUMtY05RTTZ2RjFROUltR1pFX1VDMVNlM3JNbWcxLXBxQl9PdlJObENjMjZFc3RlbzVDZzVvN19od2EtQ0t5WEhEMTZzNWxvSlM5dERtOWpoRU5zSEdOdkJJZ0tFY1oyRExUWlNKVnJSSVp2NlotWHNCaW82S3ltY3FnZg?oc=5",
-   "date": "Fri, 11 Dec 2026 13:31:05 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTWRDa096M1VXR0NuUDFFckQzOTF2NU9XeUhoeTVzYzAzNlBXdWFoaFVjYmNqanFmT3phYVl3UGY4c1RjYm9KbGNJY3ZxbGwyaGFpMC1Pc2UxQlUxYWdrc08zRVdWelh5TEtHbDF0ZHNLMFAzbHo5QTR4S2NhcjhmN1FQS3c4d3pWX3dlaTZFeDU5cVhGRTJHMUw4b2ZjSmN2S3didVdIRGxVS2cxNjRFRi1fTDFGSUNJR0RGTHpla3VaU1pvRGhlLWRFc9IB0AFBVV95cUxQWEdiRjhGbHhSd1h0bkhxWTFRMXpQVzV2V0ZiSDl5UG1IWlZWSmFzaS1fYlhEcU1yOWszQnZUWWtzWlRYWVFsNW1xU2hfWEhsLURxaGh4SlV1Q1RrMS11cXRUOTNJYWtyOGQtY3V5MHRGVk9UNEtfSk9ySlBhTkZjTTBGTGthSHBZeFlWcl92ZDZFX0JZTFBaRkU3ZTdPLVFCSjRJZHRpLWlIcEE1U3BtOXFYcE5RZF94VDFXS3BvUGJkSlBKczFZaTl4cG00SHlI?oc=5",
-   "date": "Fri, 11 Dec 2026 14:42:25 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Where would Tamil Nadu’s AI minister put his next rupee? - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkdDT0s0N19fWDZYUHVvQUtrUG80T0c3LVhHOXZkQkw1YjhsbG1QTGlTSUlnVTVwRGRCbWRMbUJoUHVQVVc3cnZmdU5xMldJZk5sZmdONkJ6UjUxZHdFRndQWTkxV3hRNEVpZGpEWmFGR3dwWG1hai1xM09pUVFPT1piTUFsSTh5ZkJrUWJHQlBNTVJuOWV3N0pCNFlsVkM2clFJMm5vTTdGbG9EaW5lM0tQcl9sdVpWVGc?oc=5",
-   "date": "Fri, 11 Dec 2026 11:44:28 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Stocks tumble as investors shift away from AI - NPR",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0hqSmE3c0hBZVNLWEtLZWhYeU1IU2FBUElNNnNoTm03NXpZeWJzejk5d21Qb2dUMGpOTE9Zd0xyejhqYTRtMS0zd2E1ZGp2TWpIRU55alZXZTFKNDRaa3lxaFlUZlJidUpCM3pRWDFkWVgwNDdwdUVfY185cUNrS0NIM3pFc25Pc1l0aHpnSXpCaDc1?oc=5",
-   "date": "Fri, 11 Dec 2026 09:41:03 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests"
+ ]
 }
