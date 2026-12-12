@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 121.64 USD, jour 4.68 %, mois 9.09 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44421.43 EUR, jour 1.98 %, mois -33.38 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44412.09 EUR, jour 1.96 %, mois -33.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,16 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Time names Anthropic CEO Dario Amodei Person of the Year - Hürriyet Daily News
+- [Banques centrales et taux] Le Bitcoin va-t-il se redresser ? Les projections de la Fed et les craintes liées au quantique pèsent sur son cours - CoinMarketCap
+- [Intelligence artificielle] Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com
+- [Rachats et fusions] Exclusive | Netflix wins rights to FIFA World Cup — as rival says deal puts US soccer momentum in ‘jeopardy’ - New York Post
+- [Rachats et fusions] Permira's AltamarCAM exit delivers attractive return, sources say; IK Partners to acquire Dutch financial services intermediary - PEI Private Equity
+- [Rachats et fusions] Artiva, Pinnacle Merge in $190M Deal to Advance Oral Peptide Pipeline - Contract Pharma
+- [Rachats et fusions] Pinnacle Medicines Takes Its Oral Peptide Push Public in Reverse Merger With Artiva - MedCity News
+- [Rachats et fusions] Skadden, Gibson Dunn guide Samsung’s USD14.5bn Modexus deal - Law.asia
+- [Rachats et fusions] International Biotechnology Trust’s Apogee agrees to AbbVie buyout - Yahoo Finance UK
+- [Pays émergents] Deere: Some Progress On Volumes, But Only For Patient Investors; Hold Maintained (NYSE:DE) - Seeking Alpha
 - [Crypto] Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide - CoinDesk
 - [Banques centrales et taux] QNB : la BCE portera ses taux à 2,75 % en décembre, puis marquera une pause - Actualités et statistiques - IndexBox
 - [Chine et Asie] Hong Kong’s Police Training Advances Beijing’s Global Reach - Substack
@@ -454,13 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Corteva Has Divided: Preferreds Now Have Different Ratings (NYSE:CTVA) - Seeking Alpha
 - [Défense, énergie, matières premières] BlackRock, Pictet See European Stocks Trailing in AI Revival - Bloomberg
 - [Bourse de Paris et Europe] Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse
-- [Chine et Asie] OpenAI sets up 1st mainland China subsidiary amid consumer electronics push - Business Standard
-- [Intelligence artificielle] Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post
-- [Pays émergents] Corteva Q3 2026 slides: Brazil woes offset new product gains By Investing.com - Investing.com India
-- [Crypto] XRP price at Dec 12, 2026 at 4am EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] MICROSOFT Cours Action MSFT, Cotation Bourse NASDAQ - Boursorama
-- [Pays émergents] Brazil's Congress advances Lula's fiscal package with spending, tax measures - Yahoo Finance
-- [Anthropic (FR)] Anthropic intégrera le Nasdaq 100 un mois seulement après son introduction en Bourse - Traders Union
-- [Chine et Asie] OpenAI sets up first mainland China subsidiary - The Economic Times
-- [Intelligence artificielle] 3 charged with allegedly diverting Nvidia chips to China for Megaspeed in elaborate scheme - ABC News - Breaking News, Latest News and Videos
-- [Pays émergents] India, Canada target $70 billion trade by 2030, says PM Modi - www.indiagazette.com
