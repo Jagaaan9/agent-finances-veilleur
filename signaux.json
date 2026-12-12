@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T18:30:36.489884+00:00",
+ "mis_a_jour": "2026-12-12T18:40:36.307874+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44259.16,
+   "prix": 44260.62,
    "devise": "EUR",
-   "jour_pct": 1.61,
-   "mois_pct": -33.63,
-   "volume": 87.68603266,
+   "jour_pct": 1.62,
+   "mois_pct": -33.62,
+   "volume": 88.7375064,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Après la dégringolade, Wall Street guette un rebond - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWl9uR3k3R2FKdkduNHhNcUx5alhJeHBrNmQ0eDFVaVd3NVp4eUxZRE81NGVYekVFaEVaeE4tUEJqT25DLXQ5SkJ1VVI5T08zbUNaa0tENU40cjRNNEFNaV9EaGw1cHZpeU5MakZ6SUk4TFppc0ZOWWtiMVpPUElGbkg4N21JMzFtWWFXQUc4aEM1LUhZcW8ydTJBVXo1bVFjRmt6c1BvMVVySU5wS3B3QW9NRmJ0VG5tVTZlVFVKMDRuWURqU2g1cmU0MlBZdE5mYWRVbVBDNDVtQUpZc0UyV1o3VEI0dENKdGZJdEJJWHdWZ3hZdVhsbWVVcS1vVmRCd1A0TFNWTW05RnNyRkZWRERyZ3BQMmMxdkE?oc=5",
+   "date": "Sat, 12 Dec 2026 00:21:00 GMT",
+   "vu_le": "2026-12-12T18:40:36.307874+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "APPLE Cours Action AAPL, Cotation Bourse NASDAQ - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CNEk1My1WQlM4QzdlX0c3NW9LUnVTa2dCSzQ1S0Z4dHI3MjdhSzA1UTBSSWotOUhwNXJXV2Q4SFBQc0ZkSDJ6UG9rWU9ZcDA?oc=5",
+   "date": "Sat, 12 Dec 2026 10:30:12 GMT",
+   "vu_le": "2026-12-12T18:40:36.307874+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Appels à manifester dans plusieurs villes de France samedi pour \"débrancher CNews\" - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNazZYWGlrdXhwRWNsSVJpR2IyWmhZT0dfbHM4QkRGeUxXWUJCMmMtM1Z1VlpTMWN2Qmg5Mkc4WUF3UmljRy1RSFhQNVowdVIxZFhHV1BYWXdwanlGZnRBTGFqVUtGVmRfZlpzTjA4R2I2N09KUG1HTGU2RERXY2EwZGwxOGc2SVpYTURHY3hFdVZvNk9XVmNJbFBOWHR0cFRSbHFaVjFfS3FWU1pSTUJNbWZWNWowX0MwV0sxS1o0b2RZUWY0d1hWU1FMVGJXRVkyRmpjTlFZN0JFaTlyWEx0TlF5ZUFVQWtsM09yZ000dUExZERITlUxRHp1bEEwSXFOQW1lQ2RuLXRNWE0?oc=5",
+   "date": "Sat, 12 Dec 2026 02:03:00 GMT",
+   "vu_le": "2026-12-12T18:40:36.307874+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3pILV96a1FGcE1DUXpqanJQZDJTRGQwaU1SZ3pHcWNLeTNoLUpiZ0hlS0VfS0ZBNzB0a0tKWnhnaEZMU3BFSkhQdlM1WnB3N293bUpFZy1tSHBMWDdJTGVQUFdGQnZjNWs5NjZyQTJTekp3amVJTHd1UzQyeWt4bVI4dWpYWXc1ekhJQ0pEclRfN3NiZ0ZfREdWeG8zbEJmaE9nQTZEVkZkZHMxQVR2M3ZRQlVLd25WSGZB?oc=5",
+   "date": "Sat, 12 Dec 2026 13:52:30 GMT",
+   "vu_le": "2026-12-12T18:40:36.307874+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Digital Asset Hacking Risks Mount, Physical Gold Holdings in London Vaults Hit 10-Year High - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00eV9rc3RaZkprRXh4alBlWXZfcC1EQ2kxLXdBTEd5MTB1SmRoaUhLWTQyemxpanE1cW00ems5a3ltb3lWcHg1WV9CWlZDNlN4bFpqa3B2cTd2cXJibkh4c1BfRWZIOWh6RXNIUjcyV3ViMTN0a1E?oc=5",
+   "date": "Fri, 11 Dec 2026 20:05:00 GMT",
+   "vu_le": "2026-12-12T18:40:36.307874+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Jefferies Cut Its AeroVironment Target After a Record Quarter. It Still Sees 29% Upside - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYTkzblBudXFaWDhkNlZUMFBCbjhQYWtyNUdUV1ZzTnNua1R4cjFDTGFpbzliNVhYeVhQTkdmal9DT3luWkY1RVhHcno5a2dMX0R1TlQta0Zsd2xTcTBVVzBTU0JnVTAwbVV6THc0Ui11c3ZlWW5YN2tIbkcxZlBWTF96d1pSeENzTXg4ZGtxUzRJOHBLUXNfUFQtMlNkNXVmT3lDT3hGanVRcVE0QjlsY0M4UUltQU9UOHlWTkVRdWhpT1JQaC15eU5vSEs3MXhmZFNmQkhSaFN1VTVoakc5WUo0UVAwLWM?oc=5",
+   "date": "Sat, 12 Dec 2026 18:34:31 GMT",
+   "vu_le": "2026-12-12T18:40:36.307874+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP’s Support at $0.73: What Could Break It and What Is Sustaining It? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkVMYmVpQktmN2dQMTBEQnVSLV9kYjRjc3NjeWU5U0dvSXd4QWcwVVdWQzhveXRwbjIwMUNRYmlaOXVtbGhIZGlJTUF1TXBORjhGS3U5UjhkNzNRYnlaQ1dMajlySm1uaHR3MEtndTk0bUd6dVVUZTdxUW9fZGFId2xaaFlyZlEyeHFnNllMdF8?oc=5",
+   "date": "Sat, 12 Dec 2026 18:31:55 GMT",
+   "vu_le": "2026-12-12T18:40:36.307874+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "California man on day 19 of hunger strike protests outside Anthropic over AI dangers - 13WMAZ",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSlB6Zk00Zm9VWHJLZHU5dVA3WUVmY0tXWDloT3Y3RzNFTTdmeWR2MzJkRFoyTmpadFdmM2VqbG5WQkZWMnRVSF9wSUd0cV9IQVpRWDh6N0JtY20tdkVqem5PbGg1YWRvTl83eV9qd0lfbWNwX2hPMkhTUFNqZWw0Yk5XNklYUDhOTGtpMk1BZmJORXIxOG03Q2VVc2d4eThua1FON1d4T2x0UHYxRnU0NDZfcm54cVo5czhaNkItMnNSSmNrMHJZVzZaY0pBRkF6Wl9FNEJHdUJiOFgtZEFoY1d3MHbSAeoBQVVfeXFMTnd2QUJTS1pBcjNPYkVqLXh5WTFwUXJrWkNKbmNyNmhzRWpHSXJGeTM1NXpYRVhCdjgzY242NmdsRnRMc3poclQ2aV9Xc2p6LUw3ZXhWZjc0SnIwMFlveEUtc3R5TnQ0Y2VFYzJLZ3ZxZW1hN3ZpemdwRnFFeHZDcE1xMVpBTGx2djRlcFpEdmtNVHMxeVZOdGlodEoycWh0U203dzdWcTlDOG1MeFBnZjdzWEpzVU9kdmhjWGdsNzFyMks5bmlxNU11ckNqeTFTX2g0UWJKUWtzNlU3eTN1THYyWklTOUNiU0pB?oc=5",
    "date": "Sat, 12 Dec 2026 02:11:42 GMT",
    "vu_le": "2026-12-12T05:10:36.290954+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "iShares US Aerospace & Defense ETF (ITA) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Makk4My1PX2VJbFVJdFdtNGVFejhqcmYxZXo3RDBNQk9SOVFOMXRmV3dpMk0tMUU5eTBPQWJuZDhDRkVlSDBybEhyOXVVZHJz?oc=5",
-   "date": "Fri, 11 Dec 2026 10:47:57 GMT",
-   "vu_le": "2026-12-12T05:10:36.290954+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 12, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDVDY1A1b3Nya2RlUzNGbXBJajdscjFVN0Z0eHRvWkZGelZ5YTEtcnhIdTdjSFVDMGJvZlpfOTRabUdpdlVraGF4Mm12RFhTTW9oSXI4M1hEYTQ1RHBHN0tGMFRremV4dGRiS1BCUlZ1SndnQnhmOV9KeFNhTUdweHhxLTVEek1TS0R2V0lUY2xNZ1NROWVxaGoxSDZUNUU2RXJRWlVRNVhNdVBzZ2Qw?oc=5",
-   "date": "Sat, 12 Dec 2026 05:05:39 GMT",
-   "vu_le": "2026-12-12T05:10:36.290954+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic IPO targets around $1 trillion valuation, half the $2 trillion once whispered - investingLive",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUJhaGkxYXVVenU5LURFQjVvY19xWVgtRHFUczBNUk42TzREYTYxcFNPeG9RU18yZnhCRFpZdzdDaTBYZkdSWkVha2JoQzZ6RHFfZzU4aGdncnBzdEV4UmFyZHhuMm5jNV9TamVVQ2ZZX0daZjN1aklvY2pYRHFrZHhkZWMzeW03MHMzTTdDMkRPSDR6aThUZGJUUnE2R2tyc0xPYUFxVmh4Rk1DQTI2QUZBalRyZjZlSlE?oc=5",
-   "date": "Fri, 11 Dec 2026 22:37:00 GMT",
-   "vu_le": "2026-12-12T05:00:36.723239+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Bourse : quand la Fed les détruit toutes, Paris résiste - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUxKdGVHSlhkMVNPQ2xtZWZzR1FfVlMxRU9fMTB4alJ1WFp2clUybkJoakdab29WVHh6alNndkdfdm5SM25BQ2FxV2d2NTdCUldKZTl0a1ppbldZVzVnaXFReWduZkhwZVJMRVVQV19nbU5teWZlbE1xVEVNX0VwakZydU1JTmlLeWVING1KSDlUSWFmREtrTA?oc=5",
-   "date": "Sat, 12 Dec 2026 04:50:00 GMT",
-   "vu_le": "2026-12-12T05:00:36.723239+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "US stock futures fall as November CPI cools; GME down 14%, COST up - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV1JvSUE2RFFkUVNaQkx1eldsYXFrQWltWkw5dFBhdGRnLWhhZTN3QTI1QmhmeW8wUVRhRExncy1FUE5SNUgwOFZCQ0hDUGFhaXZSdWNvQ1BiSWJTTzJWX2UzS1dKVW9JX19KMnVUWUQzNWJfY2xyX1J1eGVFRW5OUk5rbThULUFueVg2XzZNaGR5RHpMZFRoNEJOckxqYVgxbmdpWmFlQ1BpWWVWemw0VzF1Mm0?oc=5",
-   "date": "Sat, 12 Dec 2026 03:42:01 GMT",
-   "vu_le": "2026-12-12T05:00:36.723239+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Robeco’s Joshua Crabb Says Korea Stocks Offer More Than AI, With Defense and Finance Also Attractive - bloomingbit",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10c1cxSy1HSWV4MUtFVnh3ZmpDLWg0bUdGRE9QdFRMd0NjUnVFUkUtVmlrN21qb21PQmpYaU9wbVhzOUhJSWdEWFhZeGEydWMxU3U2ZA?oc=5",
-   "date": "Fri, 11 Dec 2026 23:46:28 GMT",
-   "vu_le": "2026-12-12T05:00:36.723239+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
-   "date": "Fri, 11 Dec 2026 13:45:50 GMT",
-   "vu_le": "2026-12-12T04:50:35.728947+00:00"
   }
  ],
  "erreurs": []

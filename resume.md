@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44259.16 EUR, jour 1.61 %, mois -33.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44260.62 EUR, jour 1.62 %, mois -33.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Après la dégringolade, Wall Street guette un rebond - Bourse Direct
+- [Bourse de Paris et Europe] APPLE Cours Action AAPL, Cotation Bourse NASDAQ - Boursorama
+- [Bourse de Paris et Europe] Appels à manifester dans plusieurs villes de France samedi pour "débrancher CNews" - Bourse Direct
+- [Intelligence artificielle] “Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power - TIKR.com
+- [Pays émergents] Digital Asset Hacking Risks Mount, Physical Gold Holdings in London Vaults Hit 10-Year High - BigGo Finance
+- [Défense, énergie, matières premières] Jefferies Cut Its AeroVironment Target After a Record Quarter. It Still Sees 29% Upside - TIKR.com
+- [Crypto] XRP’s Support at $0.73: What Could Break It and What Is Sustaining It? - Yahoo Finance
 - [Anthropic] California man on day 19 of hunger strike protests outside Anthropic over AI dangers - 13WMAZ
 - [Bourse de Paris et Europe] UniCredit sort le grand jeu et emballe Milan - Bourse Direct
 - [Intelligence artificielle] Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail
@@ -457,10 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF (EZSX) recent insider transactions - Yahoo Finance UK
 - [Anthropic] Anthropic joins the Nasdaq 100 on December 21 as CoreWeave is dropped - Startup Fortune
 - [Intelligence artificielle] Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China - Fortune
-- [Défense, énergie, matières premières] Nvidia Stock Puts Defense And Cybersecurity Contractors In Focus - Simply Wall St
-- [Crypto] XRP price at Dec 12, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Crypto] Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - FOREX.com
-- [Crypto] SOL price on Dec 12, 2026 at 9am EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Dec 12, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic co-founder pledges stock to nearly 20 million children via Trump Accounts - Quartz
-- [Petites valeurs en croissance] AZZ (AZZ) Stock May Be 17% Undervalued As Cash Flow Builds - Yahoo Finance
