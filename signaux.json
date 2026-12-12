@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T15:50:41.590328+00:00",
+ "mis_a_jour": "2026-12-12T16:00:35.724434+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44653.87,
+   "prix": 44636.74,
    "devise": "EUR",
-   "jour_pct": 2.52,
-   "mois_pct": -33.03,
-   "volume": 65.55658726,
+   "jour_pct": 2.48,
+   "mois_pct": -33.06,
+   "volume": 65.85746553,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "OpenAI's Annualized Revenue Just Went Flat. Here's What It Means for Anthropic's $1.5 Trillion Valuation. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUE5vaUdlY25CUFRqSU9NZDl3aGNrV2x0Szk5eGlGblJKUzNsMk5BM0RtT2pIY2Z6WEZoT1dWR21LZmlUM1Q3TjU5WHVWdU14Szl1X3pzSEhIU1FlVU9tOUlseUdYU01nVEwtVUZFbGxrSnZfZDdBeWx0dTdCRGxEeEFxNEJIOENTN0paNU50azdMdE1FZXhha1JhSWRidlFidlE?oc=5",
+   "date": "Fri, 11 Dec 2026 19:22:01 GMT",
+   "vu_le": "2026-12-12T16:00:35.724434+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Why is CoreWeave leaving the Nasdaq-100? Its market value shrank below the cut, six months after it joined - Nacionale",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTkVVMEZvVy0wY2c4a3NieE1HTGtIU09keXJlekFFdl9Wb05CQUN0cFZxNkhJbzhVbV9XWVZmUGtualZhTDluV0N5Z01zNXhDX3RBZ3gtX1duUmNBSjVHTTBfRVNqTTdsMFpuMno5YVA1NHBVNFZWSk5HWkxNb3VZYzZRVVJhd3czRFFDcU91bTJocFVkZ3MwYkxDeEhibGVINEo0QnR2RmdtUjl5UF9DNnh2Mmo?oc=5",
+   "date": "Sat, 12 Dec 2026 15:44:36 GMT",
+   "vu_le": "2026-12-12T16:00:35.724434+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Primer: Theon (THEON NA) - Dec 2026 - Smartkarma",
@@ -6495,20 +6509,6 @@
    "titre": "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027 - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNGN5VXRxT0dQWFNISjJ4ajJJRS0yT0k5Wjkyc3p0Q190VUJCdHhWbTN0OEJPSmdNcnQ0VGlCM3Q5R1dJVTZubkNXRnM4TWVWZG5SbXdVcmtyLUlKamdFZHI1aHI5Z2Zwa1dURnBKQVFZYk84NlBkRkpUQTFheHpiRm9veTFCWGVoeG1YLW1taXh5NFgyOVR6OWV5ZmVYTURIXzhiRFBMbTJ5cVRsOVUwQ3JqVExEZw?oc=5",
    "date": "Fri, 11 Dec 2026 17:28:00 GMT",
-   "vu_le": "2026-12-11T23:20:38.096202+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia's leasing plan could slow AI chip sales, market expert says - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14TGEyZ05kaWduUTZqWjN5TjFSVmdxRVY0bXZ4QV9iQUVYVERBcE9TWXIxQkJzNl9NLTktcTZCYl9oaVl6dW5QS3VvbnF1STdzRlJzTnNua0lxUUtiTDVWemRTQUtBaEU?oc=5",
-   "date": "Fri, 11 Dec 2026 23:06:49 GMT",
-   "vu_le": "2026-12-11T23:20:38.096202+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Vontier Corp (VNT): Improving Operating Results and Healthy Demand Drive Addition - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWXhQeWVRR2xmcXQ5VURpYzk4V0JWU012OWVrWVJuWWFla21fZGN1SVMxcVh2aER4LWZTcE1pQ3lKVmZrWUwtQnZWZmtobjhvX0RPRy1sVVJiYU4xT1oycU13eWhWNDJOSERKWmdEbmdib3F3TXlCNXpqWWNuRnFTNE1qV1lyS24tZjNaZjU3VUlpaWxFeUxMUlhJUEVWMEJUbjdj?oc=5",
-   "date": "Fri, 11 Dec 2026 16:43:57 GMT",
    "vu_le": "2026-12-11T23:20:38.096202+00:00"
   }
  ],
