@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T08:00:38.271816+00:00",
+ "mis_a_jour": "2026-12-12T08:10:42.377366+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44066.5,
+   "prix": 44096.34,
    "devise": "EUR",
-   "jour_pct": 1.17,
-   "mois_pct": -33.91,
-   "volume": 20.5175135,
+   "jour_pct": 1.24,
+   "mois_pct": -33.87,
+   "volume": 22.73857378,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le cours de l’action Anthropic s’envole alors que son cofondateur s’engage à offrir des actions à 20 millions d’enfants - The Coin Republic",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMVl0MzEzS01QUEEyS0xCTE5fNUNfbEtXQmlteVdrUGVzMnM4OElFMUFXczZIajlOdzVBYmdSc25YaGw4ZXNMNGc4MEE0WU1SbmxRZnluQXZSR25fUk1vWk96eHF6enlxS2hJQnFyblBtNVctUmx3VjAyd041OHhMTDUzUUkwTTBBbnhsWXlSWmphYUxUODVfeHhVcnhrVi13cE15TGUxZmhsems5QWJteG9jU2dtU0pDdjBiT3lJajl1NVdQVHdCbDlCZHExWExyZnRfY2tnc1pDTU01STl2aHA1T1Z1c2FLa3BFVzh0dnl5c2ptbS1VWWJB0gH6AUFVX3lxTFAxWXQzMTNLTVBQQTJLTEJMTl81Q19sS1dCaW15V2tQZXMyczg4SUUxQVdzNkhqOU53NUFiZ1JzblhobDhlc0w0ZzgwQTRZTVJubFFmeW5BdlJHbl9STW9aT3p4cXp6eXFLaElCcXJuUG01Vy1SbHdWMDJ3TjU4eExMNTNRSTBNMEFueGxZeVJaamFhTFQ4NV94eFVyeGtWLXdwTXlMZTFmaGx6azlBYm14b2NTZ21TSkN2MGJPeUlqOXU1V1BUd0JsOUJkcTFYTHJmdF9ja2dzWkNNTTVJOXZocDVPVnVzYUtrcEVXOHR2eXlzam1tLVVZYkE?oc=5",
+   "date": "Sat, 12 Dec 2026 06:23:22 GMT",
+   "vu_le": "2026-12-12T08:10:42.377366+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI sets up first mainland China subsidiary - ET Manufacturing",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUlBFdktCem80RE9kVWxIa3BvdlZNUkY2QS1aVTY4LW1pRkQteVplOVJWc1ZlalVIUTZRVDBObzJlOEdIdEI4dHd0elFYVF9JM2xIUlhXek00MGtUVmVUV3kzQ0IxWlFmLUV3UzhfZjFVZm9xOVVDek0zb2h3alVGdzlqMkJSTUo1ek5kOGRKMXgxYnhSSnVhTWZJRHJsSHJHcm9ldzFyZ3JKeGxRdjc3R3ZpdDdFbGpTUnV3T3VkVE1EQdIBwgFBVV95cUxQUlBFdktCem80RE9kVWxIa3BvdlZNUkY2QS1aVTY4LW1pRkQteVplOVJWc1ZlalVIUTZRVDBObzJlOEdIdEI4dHd0elFYVF9JM2xIUlhXek00MGtUVmVUV3kzQ0IxWlFmLUV3UzhfZjFVZm9xOVVDek0zb2h3alVGdzlqMkJSTUo1ek5kOGRKMXgxYnhSSnVhTWZJRHJsSHJHcm9ldzFyZ3JKeGxRdjc3R3ZpdDdFbGpTUnV3T3VkVE1EQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 05:25:08 GMT",
+   "vu_le": "2026-12-12T08:10:42.377366+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI gets a Shanghai subsidiary. Don’t call it a ChatGPT launch - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBGWlN6VG1nd294NVEzLUpqbzhEUWRBbENzcDdJXy02YndUUTY5VjlnMmZLUXZOeGthNHVtdTJlMFNtbUVq?oc=5",
+   "date": "Fri, 11 Dec 2026 12:34:01 GMT",
+   "vu_le": "2026-12-12T08:10:42.377366+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Cook, de la Fed, affirme que l’inflation est la priorité absolue de la banque centrale et qu’elle a guidé la décision sur les taux - Zonebourse Suisse",
    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYVM0eTZXZ25zeHVOVW9YQmtKVmE3RC1iUlpJeS0zRnduMHlMaXVGWWt1T3JNeUpaQTRFLTFGQmYwMjhfcGotOHBSNW9GMXJfdGlVU1k2Q0hBOHZ4NXRMMDNfTnRlQVVZbmRxNTRldVkwMU5VSkVVLXh6LWtiYnlOUmltbUtfQ2ozNjl5VThnZE9Sd2RGb0wyUTloTlI2VU9lS0cyTmxPVVEzWFV4cGhMUTJtTUNHUVVSSjhoZGJQNHNxM0E0bUlPdFZZcEplMHFsY2p6TU13Y05xOWV1dXk0VHVrM252VWlSd0hUZg?oc=5",
@@ -6488,27 +6509,6 @@
    "titre": "Goolsbee, de la Fed : l’inflation stagne dans le meilleur des cas et évolue peut-être dans le mauvais sens - www.tmgm.com",
    "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQek9QOXVVbkFreHY2YldtMzR4MlBmdERnLWNHS2dGTHN5anVzOGhpZEFLR1h0UVlxdFhSRWtweTNmR0FDUXJEekR1WU5ObkN6UEdPQlhDSDh1d2ZJUjBGSUJnV3JWOThjcXVIbHF3a0FQbU45N3o3YU1VTy0zWFl5cTFTMWN5aGNrUUJwLUFZeVRpMFNTOHUwck9iUklsQzY4b0hfYk55bkNtYm5yVlZOc2I3UVV6RmdtYlBwNC0zTlVkYjFERUdFcm9mZw?oc=5",
    "date": "Fri, 11 Dec 2026 15:04:36 GMT",
-   "vu_le": "2026-12-11T16:50:36.408722+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Imperial Brands gains amid report Japan Tobacco may make offer by end of year - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWjlCcmRmV0pFSHpHcGpvWnVLdmxjZzBhcllBTVZXU1EwMlVMZEc5Nm1rbnViOTRmeVBsV3RGQ1lxQi1TQ0wtQWpZTUgyWV81N0JWbFoxX0V5dklZeHhNTHBwUUtKMFdNRW1HZ0xUZ2pVMnVNcjNzdktZUVgwc04yaUctaWtFNGdRS0YxUDFLakFSVnlXVUZfZ2N4NE1sV3IwV1VkUnpwSUMyeWRXVlRyRzVIX0FUd0JNMWtjenprcFAwVDV0aW81MXREV2FDSGpxbFFwYlQ5dw?oc=5",
-   "date": "Fri, 11 Dec 2026 14:44:37 GMT",
-   "vu_le": "2026-12-11T16:50:36.408722+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Strong Plasma Demand and CSL Volume Return Drove Haemonetics’ (HAE) Outperformance - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONHpBcTAwaFFseXlWSFdhSnlOLVBic1gxWjlHWFIwN0R0am9BVS1kVkZMRTVXdXJ2MjhFeDVMM2pVSXBqWndxN1NRNFlibmRkdUVsQ0ttcENEME5QYUhvNkNad0xqQ3JIMU9xOC02Ny14dkpZWXVJZ0R2eUx5RDk0Rkx2QW03a0FVZlZOT050WHFoaGh2N3NydGZXTEY?oc=5",
-   "date": "Fri, 11 Dec 2026 16:29:26 GMT",
-   "vu_le": "2026-12-11T16:50:36.408722+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "VWO: Less AI Than EEM, But A Comparably Cheap P/E (NYSEARCA:VWO) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPekkwM3ptakxoOGpWaWJTNnowTGFZZ0JBSlc2WnhMb3ZDb2IxR1FJd0VYY3ppYlFtWks4RGdUeHl1aXpFSFpNaHBtVEEzaldoRm5nZU03ZG1fRnc4YUQ5ZXB2d0hRdG1Pa1RyeFkwM05iWHQ4dm9fdUFyeHJ4c0c0Y3R6YS1UNC1aZ2dBNXYtR3A2VDNVUDljYzBpQ1JJYWQyeUIxS1RLUHRNQ0N4c083V0lGMEZtUFk?oc=5",
-   "date": "Fri, 11 Dec 2026 16:42:16 GMT",
    "vu_le": "2026-12-11T16:50:36.408722+00:00"
   }
  ],

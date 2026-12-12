@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44066.5 EUR, jour 1.17 %, mois -33.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44096.34 EUR, jour 1.24 %, mois -33.87 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Le cours de l’action Anthropic s’envole alors que son cofondateur s’engage à offrir des actions à 20 millions d’enfants - The Coin Republic
+- [Chine et Asie] OpenAI sets up first mainland China subsidiary - ET Manufacturing
+- [Chine et Asie] OpenAI gets a Shanghai subsidiary. Don’t call it a ChatGPT launch - Digg
 - [Banques centrales et taux] Cook, de la Fed, affirme que l’inflation est la priorité absolue de la banque centrale et qu’elle a guidé la décision sur les taux - Zonebourse Suisse
 - [Résultats d'entreprises] 68-year-old Denny’s rival dining chain closes 132 restaurants - Yahoo Finance Singapore
 - [Petites valeurs en croissance] Imerys (ENXTPA:NK) Stock Could Be A Bargain Based On Cash Flow - Yahoo Finance
@@ -460,7 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 11, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs? - Yahoo Finance
 - [Anthropic] Anthropic cofounder Tom Brown is giving stock to nearly 20 million kids - Fortune
-- [Anthropic (FR)] Le stress sur l'IA et les hausses de taux font flancher les Bourses d'Asie - Les Echos
-- [Banques centrales et taux] Fed policymakers express concerns about inflation path - TradingView
-- [Banques centrales et taux] Les responsables de la Réserve fédérale américaine (Fed) s’inquiètent de la trajectoire de l’inflation - Zonebourse
-- [Rachats et fusio
+- [Anthropic (FR)] Le stress sur l'
