@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T05:50:35.349950+00:00",
+ "mis_a_jour": "2026-12-12T06:00:36.920021+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44076.78,
+   "prix": 44047.08,
    "devise": "EUR",
-   "jour_pct": 1.19,
-   "mois_pct": -33.9,
-   "volume": 17.55983606,
+   "jour_pct": 1.13,
+   "mois_pct": -33.94,
+   "volume": 17.75535642,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Set for Wall Street's Verdict as Post-IPO Doubts Fade - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTE1JS2h4V2NBVEJ5R2EtNzhWVUdHS2QwUWhHSTZSeUpUM1VkY0RubDZRbUxBQWhWQlBreWF4ZVdhZTc0cmZRbEJWWFBRQ3dLdUxsd2pYeGZVWXFCei1QbjByUkdmQUIwdHQ1bjhGaGpkLWQxR3VjLXVkUXlLc3g2QlBtNGVQakx5REpfcmg0bkZxa2JoSFg5d0czNlFfUQ?oc=5",
+   "date": "Fri, 11 Dec 2026 11:15:18 GMT",
+   "vu_le": "2026-12-12T06:00:36.920021+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "DASSAULT AVIATION Cours Action AM, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CNHFIRnpybGtzVmJtc2tvSWs0cDBnT0ZzZWs1aF9hNmJqRU1KVzk5RGlXTmhmXzlaWFBiTE94OUtxVEU0ajEyRXBGRDdTbEtM?oc=5",
+   "date": "Sat, 12 Dec 2026 04:35:22 GMT",
+   "vu_le": "2026-12-12T06:00:36.920021+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Beyond Speculative Defense Plays: Three Aerospace Stocks Built on Multi-Year Contracts and Cash Flow - NAI500",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcGxZcHh5eWVYaXljSUs1N2V2cGZNdVBuRTg0d1NHcmI4dURTZjY3clUxVVdBQVFyajFzSlViWUFZT1ptQWMwZ2lMdTBxdEdqeG51U0l1cjBnNnZlWFdkV3NCN2czQjRLUkJGbzRIeHQyMnNaLW1GQjJGVTlHZVBhakpJUjFTbDZzMUZ4dlk2WUVyZmkwRDhDNVVDVGd2NlVZS0x3Vm1rSVpvLWVYRDBJSUpfYmxwTGpRdGxCY0FuMWREQ2FfYW1PVDNxQUk?oc=5",
+   "date": "Sat, 12 Dec 2026 05:53:34 GMT",
+   "vu_le": "2026-12-12T06:00:36.920021+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Asia stocks slip as Nvidia turmoil clouds AI trade; China chipmakers rally - Investing.com India",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaEszY0ZNbU5yU2xVQkVTakJGeGQ0b1poLTFLTVRiRE9oY1lIQ0xUU0RQRHdTRW9RR2FRX2ppZFJGVjlvWkRwLU1EcE5VeFlSVS1MMUFHeVB6elhIN0huS18wWFR2dmZCZ2h2RGp5Sl9yUFRwZVFhQUxyR0JNY0piUHNVSzRfWlZ6REdjZEVUbHV5Q2ZxcENOT21vZ19pUQ?oc=5",
    "date": "Fri, 11 Dec 2026 15:15:03 GMT",
    "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin to Hit New All-Time High in 2027: 21shares - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVG5nY3U2cjluVTdabHdMcEJFWUhkSnhyTXlMaDNNOFR2b0pwZGdxQWltLTBDekhRZmEwdVpqY3BRVlF1eDZYdE8xTkM2VGhGbXZqdUdSeGJpcy1DMjVXejZucmFHYmY3RENMN2lOYU8zMS14cGdtXzJXdkhyaWFOMG1EWnczMUk1NTl3bDBibE0wVGNMVFE?oc=5",
-   "date": "Fri, 11 Dec 2026 15:33:00 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Can Anthropic stock continue its recent climb? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQejJKd2tZTFk4QTc1dlc4OHlmTWlrMWV3VnZLNlpHekpTcl9vV0x4TFdzYS1sbW5iZW9XSV9KY0ozTWgybW5Ra2VIYjhsVm1HLTliQW8zNldBTmpPSDVyREIzWHBzLVIwSTJLMnBEVVUtd3ktY1VweGFIN0NhZkxUdjZoNk5WdEY3MzhYTg?oc=5",
-   "date": "Fri, 11 Dec 2026 15:25:29 GMT",
-   "vu_le": "2026-12-11T15:30:36.584221+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stock Futures Point to Flat Open Following Wall Street Sell-Off as Rate and AI Financing Concerns Persist: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnZBeDk4OS1nd2JpR3A3cTJ1WGNtcHUwVml0ZWRockZnNkp4WXFJdm9GMTRCTV9SZ2xLcGhQZXBnbVl4V1F1djFjbWU2YktsMFNiUzQ5YXFQRk1rYm16TVByVkRIV3dLZzJKcjJLN2o3dlJKandGUWRfNG1IWUNsbnVmOHJUWlVJa2xYRlduNV9DcGZyY1lZ?oc=5",
-   "date": "Fri, 11 Dec 2026 14:16:50 GMT",
-   "vu_le": "2026-12-11T15:30:36.584221+00:00"
   }
  ],
  "erreurs": []
