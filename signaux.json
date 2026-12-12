@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T17:50:36.400407+00:00",
+ "mis_a_jour": "2026-12-12T18:00:35.207597+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44454.99,
+   "prix": 44437.42,
    "devise": "EUR",
-   "jour_pct": 2.06,
-   "mois_pct": -33.33,
-   "volume": 83.24158507,
-   "volume_relatif": 0.11,
+   "jour_pct": 2.02,
+   "mois_pct": -33.36,
+   "volume": 85.64846503,
+   "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La présidentielle, une élection toujours compliquée pour les Ecologistes - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcFR5RjVSV0pPbkh3V0czbmVrcXNHZVRKRGcxei1TUUhKRjU3YmZQaFZmZlRFNTRzTElYakNQNzFmc3RUcnpkM3VnVDdJdjR1WlZQQkJsQ2UyU3ZuWi1lVnlNVm5kd2t1XzE5TU5rTnBLQ0FRTjd2TEVFbno4ajNLX3BWYnl2cHJ1aGNDNmhLUENXU1YxcmVMOEZiMkRVNXJVcVdGcjJJU2hfS2R4SVZuMVFVeW01cTd0MS1hNlZkeFR6VWs1TnZaTlNnVTZTbUxwOWFLbk1Pcms1REFxRC14dG1xYTdXTDM0OWhPTU5CTWt5ZGtIYkV5b2VYbkFLaGha?oc=5",
+   "date": "Sat, 12 Dec 2026 13:48:00 GMT",
+   "vu_le": "2026-12-12T18:00:35.207597+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40 CALL 8000 02/27 (10) - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSjFTWFBSUWdLWXVkZEpjSWtmV3k3Qm91NmdMcXlNTVI0bWpKUXZfLWVoSXg0c2hkYjkzb0Q5eHVTcXZJOVNRM0JqdXNYa01PbHpKWFdMdlN0aDIyMHZIeVBnNmo1MjNndWtua1kycVUxODVpT2t5ZkFsSEVlOHIzS2lQbWpVYzBqWWItX3p3N0FLbmVDbjJpN0FZTzNVUmxOc1dtWDEyWFVQTnRMWk5WWXpZR0FRNm52NzRYbEpXQ2NldGE1Y0szdTJRRnlDQQ?oc=5",
+   "date": "Fri, 11 Dec 2026 20:17:51 GMT",
+   "vu_le": "2026-12-12T18:00:35.207597+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed met en garde contre la montée des pressions inflationnistes, laissant présager de nouvelles hausses des taux d'intérêt. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjFaSkw5OHROR2NMRGVOd1pIbnZkWTdyc19HYlFPVlFXamN0c0lnZUl4emJmUG1pMlQxX0Z5bzV0RUEwZ1czSERta1FEdUZfek1mTURtTUI0TzAySFJsQUpfcXEtaGJkd2dITG41NGdNV1N5V25DX19HdFB3M1RCaEw4bHpRRmFOYjA5TFFJLVFLN1J5X3B0amU1aXNjQUZhUXc?oc=5",
+   "date": "Sat, 12 Dec 2026 07:44:35 GMT",
+   "vu_le": "2026-12-12T18:00:35.207597+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "Calamos Emerging Economies Strategy Q3 2026 Commentary - Seeking Alpha",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeFlPWU5xY3Z0M0ZpVTNKVlU0aUxZODZjbUxiY3F3cFhvdEhqTFU2SG13bWYxMm5kRmtUR0MxcVFzdXdxUDgwWndQbW1oYl9CMktjUVM2SXRaU3ZKOUptbjJBSy1pOEpXZS1HbTJqZ0Z3Q1gySUthamk4d253RkhjX2ZzbXpIOVQ1MjhnaDlGdXhBMjZFWWx6S2cwTFVFNENaTUN1cFdpZGhHMFFDejVVajA1YkNfRmJtcnNocHN2VDJzVEg3WjRuZExxTUdTaTRQVzlTLThQN0VOSDA3bkdV0gHkAUFVX3lxTE5uYlVfUjVGczZOTWNjaWV5eTV2MUxhazBCeHJZUTRSMDJwRUEydVlDYnJSeFVPOEZPak1QeGlXNm1mWGFMTFdLckVaTXhQcWRqLU5XUkYtSzU2aWk1NVB3R2M3dk5XdHgtY1lBeDZLV3MyUTZvUVFXVEtOelNsU3hkVXBuRXpZbExFT08xNHVLMUFjTnVTaXg1UF9VQzh4RGdJRlBpdTNpUHVtUWFxNGM1T290RUpjR3BmZHpzdm1tMjV6OWhaRDlDSVBCUDZ0enBKU0MzVGhRM1NNRGJGeW9XNk5sbQ?oc=5",
    "date": "Sat, 12 Dec 2026 02:27:43 GMT",
    "vu_le": "2026-12-12T03:20:35.231504+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 11, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1JxQWJtTGliRC1FSWtXQ1Y4SzJJaXh0YkZOZ0tvU1V4dTRqM1dXUVFUTDJxVWdyd3FYV3E4VHhxZXBYbDhuZFd0S3BlR293anktVlVrNjNXU2wtTnp0OHhCM285SE9Zdk4yUVlIVTViZ3FjLTVMLUh4M05ZMWNtV21Mc05Rb0R3eE5OZVozTzdsMFJlamRKcVU4VVdERjlMajI4R2NMZEpqR3NoVmlkWg?oc=5",
-   "date": "Sat, 12 Dec 2026 03:09:20 GMT",
-   "vu_le": "2026-12-12T03:20:35.231504+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Planet Labs Beat the Quarter. Guidance Still Cut the Stock About 17%. - Money Morning",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1ZpMWNnNmRaZVdTVHNvWHFsZ2V6bGE2dG9CRXowOVNXRllOYTRhRmNYTmQtSEZoZm9wNmV5dkQ5dDY4M3BuclBtZHoxWHdPOW12cGtfYlc3YnBaclRma2VQTS1hdGZwTW9pR1FrazVoNTcydGJlWnl5SVRLR19Wa0tWS2FCU1FDdV91OWJkSGxyT3pkOGtPcVFMcUgzQQ?oc=5",
-   "date": "Fri, 11 Dec 2026 15:42:50 GMT",
-   "vu_le": "2026-12-12T03:10:35.410658+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : quelles perspectives pour les investisseurs à l’approche de 2027 ? - Patrimoine Magazine",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObU1RUUs4N1kyZ0JjZ2hLeTFINjExakI2d0UzZ0dsNm5icDdOV3JKNEl2NVJDQ196cGtPd1BZal94N2ZPcHFqYmJzamhZWFlnM2I3aGtFYzBHZWpNZ1Bnc2xEc3lsUlE2MlAyVkdsMmltdlRONDU5MVUxSUkxdEVPcmxKZjdZQzByR3pCMXkxZTctaS1wdEFwdVAwaDFoZ1c3cWtGX1Fub3QyVGM1VWNONFZLYUR1aV81S1R5UnM3Y2g?oc=5",
-   "date": "Fri, 11 Dec 2026 17:11:45 GMT",
-   "vu_le": "2026-12-12T02:50:38.668166+00:00"
   }
  ],
  "erreurs": []
