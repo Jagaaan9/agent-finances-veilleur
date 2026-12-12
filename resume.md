@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44565.05 EUR, jour 2.31 %, mois -33.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44552.58 EUR, jour 2.29 %, mois -33.19 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,14 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Une semaine de fluctuations continues des cours mondiaux de l'or. - Vietnam.vn
+- [Chine et Asie] VCPlus Subsidiary Agrees to 51.002% ZMM Stake - TipRanks
+- [Chine et Asie] OpenAI sets up first mainland China subsidiary - The Economic Times
+- [Intelligence artificielle] CIT targets AI chip packaging with ultra-flat copper technology - Chosunbiz
+- [Défense, énergie, matières premières] 3 Drone Defense Stocks To Own In December 2026 - Yahoo Finance
+- [Crypto] HYPE price on Dec 12, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin’s market cap adds $26 billion in a single day - Crypto Briefing
+- [Crypto] XRP price at Dec 12, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Nvidia at $130 Is “Still Wildly Overpriced,” per George Noble. Its Forward P/E Disagrees. Who’s Right? - Yahoo Finance
 - [Rachats et fusions] Netflix Beats Fox Sports For FIFA World Cup Rights: What Changes For Fans In 2030, 2034? - ABP Live English
 - [Résultats d'entreprises] Sandisk Sees Strong AI Data Center Demand as Consumer Market Softens - TradingView
@@ -456,10 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
 - [Chine et Asie] Chinese Stocks Fare Better Than Other Asian Markets Hit by Third Friday Selloff - www.citynewsservice.cn
 - [Pays émergents] BNY to sell Russian receipt shares; JPMorgan deals point to steep discounts - IntelliNews
-- [Défense, énergie, matières premières] Global X Defense Tech ETF (SHLD) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Défense, énergie, matières premières] 3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography - Barchart.com
-- [Crypto] SOL price on Dec 12, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 12, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] La présidentielle, une élection toujours compliquée pour les Ecologistes - Bourse Direct
-- [Bourse de Paris et Europe] CAC 40 CALL 8000 02/27 (10) - Bourse Direct
-- [Banques centrales et taux] La Fed met en garde contre la montée des pressions inflationnistes, laissant présager de nouvelles hausses des taux d'intérêt. - V

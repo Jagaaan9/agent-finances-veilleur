@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T22:00:35.237096+00:00",
+ "mis_a_jour": "2026-12-12T22:10:36.131770+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44565.05,
+   "prix": 44552.58,
    "devise": "EUR",
-   "jour_pct": 2.31,
-   "mois_pct": -33.17,
-   "volume": 99.93560532,
+   "jour_pct": 2.29,
+   "mois_pct": -33.19,
+   "volume": 100.36271377,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,62 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Une semaine de fluctuations continues des cours mondiaux de l'or. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXdFV25Kc29Gc25GdzVUaklxZUJuUTRCR19qYjd2V1RBcEpITkxNSTFQUkZPRHU4eEhwcEdGMG9ZWlZ2YWhCSnFVZGZwWlhQYmYyYVR3WlRCU0hoMWdLOTJCSENtRl9Qbk5fWDA0UGFaT0tXT1RrOTFwOEx1TTdoag?oc=5",
+   "date": "Sat, 12 Dec 2026 05:07:26 GMT",
+   "vu_le": "2026-12-12T22:10:36.131770+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "VCPlus Subsidiary Agrees to 51.002% ZMM Stake - TipRanks",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUC1hMnB3aXIxZFpnS3U4LVJlRExaRlZtbXd6b1JtVGNMaFNMdVZ6MEVaaFhOLWpKSmlsb3JqVE0yNU85YVRvRkg0amhEdDNod0ZrUDc0TXhLaEx5M2ctTV9nWk8yUDlrbWtCZmxzcU5BaVh1blJJeGNENkVCWVFvOURvNndpNUxVZ2l2NUhid2tQdTN4RTNUY0dHWU8?oc=5",
+   "date": "Sat, 12 Dec 2026 13:50:16 GMT",
+   "vu_le": "2026-12-12T22:10:36.131770+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI sets up first mainland China subsidiary - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNdUJGdm04R1pCZHBuOFpSOHhBM2p0NUtBaVZmYU04SDlFOTNkM2U3QmRQdGRRUzlmSUQ5TnZCZDZybURhbkFscXJzQzNaN0tTZjl6NWxiVFJjbGFUSWJDRzJiZ3VXLUE3eEtFTDkyUFFBV21OZmFZT1JjM1d6RV9IRXcxaWh4NGFCZC10bjhQSXBBNVhvTGxrbDR2dTRMN1VzZGRIeHVMTWdoa25MN1hiblZJMGdwNGxRbWFGbFZUeGl0RDd5Wkk0UXlXZ2tLb3lHR2VPcVdmeTVsNTN6QUZwUEp2eXltWGJIVW56blUtSWRoc3U0VHYtT2RGWHNscVdSZ2RxLTR0ajYwa1FqTFhnanY5RkJDRmktUXNQNUEweXhadjlaeFHSAc4BQVVfeXFMT3FBMDVNdWFuek5tWWgwQjAwMWJIczAweWpvSnQ2QUVJYUZRSWVKUmRvb2FHQXM0X0VJQUZmSEQ3WU92dU9qeHZjSTJYcTRBOThyM2VzZGF1WVk5Z2ZaNXdndGhqM2MzVDdsUzluc0YyTjJ5cXpIWUpNUDJ6MGhxWERCR0o1Rk5IdFg3U05XLU9kZE1NbC05R05LUDhCYWJLQWwzdXN3clFNQTZuaC1IVzdOTVo5YUxMejFGc1lZdmdVUHdUZ0NxVUtxWFI0cmc?oc=5",
+   "date": "Sat, 12 Dec 2026 04:53:44 GMT",
+   "vu_le": "2026-12-12T22:10:36.131770+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "CIT targets AI chip packaging with ultra-flat copper technology - Chosunbiz",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TRHQxU3prQWpSNkpNNnlLc2FPbWZleW1Pa1lxdG1waW1LVnozUnVHbVhHcnhsZG1EbzVMdFRkYVZVNDdaMFRzQ3NpS21GZjExRHhscHRTT0I3Q2ZNZGxsQWhzV3p0bENPcUVySTZGZ2xwRXhmejZCZnVR0gGOAUFVX3lxTE14bnhlbDkycHJiMVBIQ3NBR0oxVnFkNGpqd3FSOTRoVGZJTDJtNzZ6QXVqMGROQlBMYTdtaWZlSm1QU1dhZWJjQVF5aUEtU0h4S1BGMGFDZ2c4LVFKSG52ckNpUHVZU1lraGRnTDBxa3FfcFpYc05rZzZhcC1fQ3ROQnJiOHhNdUNpUDNFd2c?oc=5",
+   "date": "Sat, 12 Dec 2026 21:00:00 GMT",
+   "vu_le": "2026-12-12T22:10:36.131770+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Drone Defense Stocks To Own In December 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2pIMnNUSWFmZ081LUdKREFvcHgydk5XNFdfaUJUcVBIUkpxWjB0VXVBakpKRWxrY2lmaTQ1QmtEZUlFTjhaa3hndDhCczE3bm5SR0w5bGxVd2hkaEV2OFFVNFB5dl93MGcxZFRDWUJEY0FWSEhBdmc2WEZWemhBMDczVDV6dGFCLWVkZTgwZ1NNeGhUUmc?oc=5",
+   "date": "Sat, 12 Dec 2026 19:17:01 GMT",
+   "vu_le": "2026-12-12T22:10:36.131770+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 12, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOazlWMDAxMThBUjR5M1RQZUh0X3BVREZMM2xzUVl6RXBVdENQbEJmcTdKRGpXZTZFU3Jra2t4aDlQZTdVRjhrdDFWSlI4U210SFloZ0UxbEZLa1BBSVBpNHRxUnMtSlZDX2VKTnpIWlFsY1RGUDRXN19DUi02Z1Z2bE9XVTZLYUNfWDBzMHl2TkJPOVZDcmdXZ3UtaEJ0cFhKcHdNb1NtYzBUWHZRZmZr?oc=5",
+   "date": "Sat, 12 Dec 2026 22:05:30 GMT",
+   "vu_le": "2026-12-12T22:10:36.131770+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s market cap adds $26 billion in a single day - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZUF81OUVZQ1V3VG9wUXZOa0puRFZaWXBUb19WYVJIN3h5dnJMdEVBbDgzNnpuU0Y4SGhCQUtNb3BHNlpTdjFNS05jMm1jMkZqa2FRNTJfcHNGejNtRnp4eHZlZ0pVMHMySGNEMDBzSQ?oc=5",
+   "date": "Sat, 12 Dec 2026 21:56:21 GMT",
+   "vu_le": "2026-12-12T22:10:36.131770+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEFHbVh0SmV0YUhEMWhGWWFRa0ZVcnBKOUxSOWR3c2FvSEhna2MtMzVGODdrLUwySkxaRVJyQzMweUhzYUdJbi1XN2NSRkdkdmNrQ08yTy05cmpZeERMUFZQTTlRTUVveXdqUDd0Ri1RLXlZX0JDbmxOanE1eDZITlNPMkpaaGV3QldEaTNuaGhhMjFpbEI0ZVlsS01pS2VGVWNKLXVXdXVZeUpqWEE?oc=5",
+   "date": "Sat, 12 Dec 2026 22:05:31 GMT",
+   "vu_le": "2026-12-12T22:10:36.131770+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Nvidia at $130 Is “Still Wildly Overpriced,” per George Noble. Its Forward P/E Disagrees. Who’s Right? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeXdrMFBBYkdlZm9BaWJhS3c0TlRzclpIeHhnMWR2NTk3QjFhekx0ZGJWeUljSFdIV3dGeDR1d3BYbHdlS2VDaEtaNjdCWlVMdkFJbmlrQUhhd2d6Yk5XbWhsNS1fTWZqSUsxSjNmdkdtT19MVFdOWGxoYWdSdVd4Ym9JeV9ScGZBYWpXZDNVOFI3bVNaNVhrTllsZEhHTU1V?oc=5",
@@ -6454,62 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUlB5b29DXzJLS2NqTHI1WEo5LTdTV3JfcDk4ejA2RWxyR3dNamVIZC1YZEFPbU1GVFZBTVR2NTVNQ01STlQzSjgtVUUyczFaOWFiak5WS19WYTBmLWkxUmhNcHdzVFJhYkFwLXBvRUJKTzBPTlVoUmdHM0xpOThWd296X3hJMW5QNS04cTIyQXlwdEpTcWhQRFFwbWpFQXpBMjNfWXZsTThWWnN6d184T2t2QktuUQ?oc=5",
    "date": "Sat, 12 Dec 2026 05:16:49 GMT",
    "vu_le": "2026-12-12T10:30:37.829202+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Scaramucci says Bitcoin may drop into the low-$30,000 range - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzhEVmdHQjRzZVZuZGNYWXlqdjg5MUo0N1dtOHRZMWZlR1dNeHd3WkV1VEp4Y0o4bUpaYXRWeUI2azR3eDNVU3dJWG02V0tmZFdORG9xcVVlRkV1cjI3ZWdSb0U5VnhzNGhOVDlVTzhzdmZvLXYtQkZ4aHJGblFGUTJiZ1FhRTFINWlFVw?oc=5",
-   "date": "Sat, 12 Dec 2026 10:02:10 GMT",
-   "vu_le": "2026-12-12T10:30:37.829202+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 12, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaDEwRzg1WXRyLUpLeFRKNFJmbGJhaURlZWRmWEY5enk2bmJnb0daY3RTSjZteXVFQTA1Um9Dc1hhWGVDOFdpdmxkaDV1UTNWZWpaNnpwWkp6UXVhUG14MzBuWFZ0ME5od3RUeDR5WDFraFJiR1Ixc00zdXBEUm91ZV9UdEcyWmtCZ1Y5NXJrZGV3c0Vja2Nad3hRemIxTXJxU2RZYW9pN2lmQTE1aGkw?oc=5",
-   "date": "Sat, 12 Dec 2026 10:02:40 GMT",
-   "vu_le": "2026-12-12T10:20:40.073562+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto’s Next Bull Run Is Being Built While Market Watches in Fear - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFJsMGRkOXQ3OG0zTmJ2czRsbXlWaTVMY2NYUXF0Q2lTTXdyOGhuWm1YSVdsaXdFdng1MUZ0d0kxZm1FTElnZW4yalhoUEtna3dEWlhhakFBRm1hRVJtYUY5WEZTUUVzQTBsTXpTM1hRbnVqNDBneVJBWnhoMENfd2gxdGhMcEUyN1FWdlJDUWhRajRvS1A4Uy0wLVZQS0poWTZoRUxRX2toOWFrZGRVejNwX09wVW02Sks5bGx0c0xEYV9k?oc=5",
-   "date": "Sat, 12 Dec 2026 08:49:36 GMT",
-   "vu_le": "2026-12-12T10:20:40.073562+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Capital Southwest: 11% Yield With A Powerful Growth Engine (NASDAQ:CSWC) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVHhBeTRJVEoyZ3JsU3kxUDBFbFlHM2EzTUFPZ1lCT3FZTnF4WlVpQXMxNllHSE5jdnhibFVkbmY4cGFzZ3laOUV1WmJuLWgweHM3OTNXR1RjN2JtNVE2bzV0SHBvUnVqdmZyeE9oTU5rUUx6b3NMVm15WU9SWVcweHc2bEFEV2Z1dVJHZEpwYm5MdS1VS1ZqT3dSUnlrUHFxckx4YzdhWUo?oc=5",
-   "date": "Fri, 11 Dec 2026 19:20:00 GMT",
-   "vu_le": "2026-12-12T10:10:40.421361+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR2tlakcyeFRHcjdkY0luQ1c1MXFIaXdQZEgyYjZNZnB2azVsY3dGSEU5aTByVTdtZDNSSkZfWDc1RVc0X2p2UWhhQld4bmpuVUlLaVE1ZnpiVjZDYkpDZjB3aVJod2RjbEZLZERvVWlPck5BQjlqdUJIQU1ZUE5UaXZweXlFVWIxZVRMNWlwUXU4V05CV1k3em5qVUxKbFo0NlJaLWpyNFFMS1FTWHc?oc=5",
-   "date": "Sat, 12 Dec 2026 10:02:39 GMT",
-   "vu_le": "2026-12-12T10:10:40.421361+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 12, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXlVaVZtMTRKNUxVZ0c2MTREbTY0OGFWcG12aEZHTTQtRzF4VVM2YWxKX2RNZ2hUSTMyODdzV2dzSVdFLXd2MXk5bDFRaHRqR1phelBXWXB0bnRRLVpWN2lGb2thcjdnaHdaWG1IR2pTbmV1NHc0dGoxWmN5b0NBUDNpMWJHa3NnWGVyYjJscHV0N2NBZ1NlemxFc2lnTXhiX2xtQ2ZLUVhBR0VBZ0E?oc=5",
-   "date": "Sat, 12 Dec 2026 10:02:40 GMT",
-   "vu_le": "2026-12-12T10:10:40.421361+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "OpenAI in China? ChatGPT-maker sets up Shanghai unit despite Washington's chip curbs - The Week",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXVzem9PeVZVdk5zUjNZcmJ2TW5wc3Q1STd6dVZMUmQzY05hT2drUHFjTGZvYjJJMFNfS19Oams5R2hXMjdHR2VUNkc4UDVSNHNHVGR5MjZKbHV4ZXpmMFBhbDNZeTgxWG5IdWlmdUhMMVpGbWNUa3I0U0tZUkZmS1I0dDNtMXlOWVdpMjQ5T3BGOVlleVpvVnJpdnVJZS01Nm5Sa09RcXB0NTNLa0NuLXNYX3pqbTBKd05aX3RHR3hnOWx1X1NLUzVGVklkVGdV0gHWAUFVX3lxTFA5aGxUQ1BQeFhabzc2WGVJMnVfWHlENzdVYm5YX3JvMWlZeGNSNXFNTkpzSlp0WDZwUm1hcEZNeFRQel9CZ1BXcEJFbkVPTXZNSzFEM09TTWJ0c0VaWkxHTjBpSVhpcjJ6cmszV0hyVUFmbDNiU09GOTNkWmM2WVY0Wm1yamFtdVhqMkF2ZmFCNVpuTmZTcGhLQzVIYk5QdGZRcTN0T3RncHBQTVllNFNoOGM2Y1EzS1ZGVkl3QnlMeDM3RTBjeUlrenFXMFVHTHAwUnlfWEE?oc=5",
-   "date": "Sat, 12 Dec 2026 09:46:43 GMT",
-   "vu_le": "2026-12-12T10:00:38.149003+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Nu Holdings Gains Customers: Can Engagement Drive Growth? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0VkSTJaM2hrR2ZyREh5WjhDa0s5SUxlazVmS2xoMVVBU18yNW1XVzFjc3RiSS1uMGRlUG05eDRkWUNYb3VPa19ZRDBkYXQ0UktJVi1qczdfQTd5SzFqV25PNFg5X1FHcE5JN084WWkwcjJvR29MYWoxb0JhUV8xMms1WmRsa0FhRjBPZ0d1RjF6aUNzRzdGSWFwRzJKYzhqYS0wa2tBbnpCbnJxYmgtYQ?oc=5",
-   "date": "Fri, 11 Dec 2026 14:11:00 GMT",
-   "vu_le": "2026-12-12T10:00:38.149003+00:00"
   }
  ],
  "erreurs": []
