@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T09:20:37.169021+00:00",
+ "mis_a_jour": "2026-12-12T09:30:37.122303+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44147.77,
+   "prix": 44226.26,
    "devise": "EUR",
-   "jour_pct": 1.36,
-   "mois_pct": -33.79,
-   "volume": 32.1982097,
+   "jour_pct": 1.54,
+   "mois_pct": -33.67,
+   "volume": 32.63052261,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Co-Founder Donating Shares To Nearly 20 Million Trump Accounts - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ3J0eDdIcXc2ekV3ZVZsSkNKOVpRaG1qOUpJOS1KbGdEc2VGTzdLa2Z5Z2lTMlB6OTFIdDdiMXRKX3dwSTkyMXJaN1ZKR3dqVzNXTXNRM0VJbWZLSGJoZ2haSERpckZpb2I5ZXZ3Vi1hdU9scmlXdEdoWE4wZFBBR05Ec1h0Z2pRc2s1blp3?oc=5",
+   "date": "Fri, 11 Dec 2026 17:15:20 GMT",
+   "vu_le": "2026-12-12T09:30:37.122303+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Stock Exchange: Hang Seng Index Drops 0.88% to 22,227.41 as Geely Surges and AI Hardware Slides - BBN Times",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVg2cG9tM0pKZ0ExOEFib0lkR3UtNENRZzNsenBzTHh1MHFHOERiNm5UeEg2dFpuUEgwcDlTZzdpTWhCdHgzU3l6b010eVZHNkppS0QwRkhSZml1ZjRZMlY3U3FNeW1Fcm9MNnozLTJxaWJSay11UWhhQVRGdTh6RV9oSVpjMnJ5ektzRW5oS2dKQk1HbFR0R0hlWEtZWUk2S1VtUW1EeHRJX1UzRHZhcXFLd09rblA4cmVBY1QxeDFBelhKNGlMWkE4RUdkVmxrTEc3Sw?oc=5",
+   "date": "Fri, 11 Dec 2026 21:10:16 GMT",
+   "vu_le": "2026-12-12T09:30:37.122303+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "'One extra time zone': PM Modi's relatable IST and WhatsApp joke strikes a chord in Toronto - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX2FRQS16N2pkT3pYSFlIdkFwNTBSdnlpVUdMQ1BOR251S0ExR2w1SnBiRGdnb0RQNWRKVnBORU56WjlTSEpFazRLMHhpQTFqN1Y3bjJndzdIV3VTQUNqRVhYeDJUWklBWjVOZHVUZlI1UW0zM2dscE5yTWdNZ2VlTGExZExxcTY3VHFMVm40eG5kMXNwWm4xZldzTEtsZHEydi1QVF84TjMxT2kzM2o3WUw2RTlQVEwwRjRzREVXLTJvOHlQemFEUno2M0czVnBncWJuN0ctekVVTUk3VW9ndHp4WElzTmFRakNSZGJ30gHzAUFVX3lxTE5HV1BFallLclg0bE9GTUg4V0UxSHFzZWo3Q093VFJMX0VBcDR3eTlsVkhNU0ZxZ2p0S21xOEF5RUVQa1pIT19pU3o2MTBSLXpwUm0wTU9WZmxTYTZ0VmtGaWhDcENvS2EzQjh0eGJqbDBtTE1rajJET01sVU9qM3lmWEpJMmc5bndvZk53cG1NYk9RM2ZGaEcwZUZSNXUyczZvWkhDMzRoWmdxaFJHVURqd0d2T2lHa0M4R1F2X3F0UEdEZ0h5d1ZUOG5vRmo4d3BqbXpvcGhhRDgteUp0Vm0xNWxPRVY2Y0xZTS04b05JajdySQ?oc=5",
+   "date": "Sat, 12 Dec 2026 05:26:31 GMT",
+   "vu_le": "2026-12-12T09:30:37.122303+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin falls below $47,000 after Fed rate hike as SEC proposes crypto custody rules - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeFlBbzMwTVI5VS01WW9oTm1jVHA0MHdGODdLQ0JPb1JrY1BVWnhSWHZQR3Q3ZkxwZDlvSEJZakttUVF5Smk0aWREMS1vTEdvRmxGaTUtUjNTQ21TeXhzZ090djNvLTg0Undtcjl1MUVpRTBITnk3Yzh0OXVYT0lSbWtFeWduRW5LMEpVaUI4Sm9YeExLNXVrcHZrd3Nnd1dLbzlXMFMtVnFlZjA?oc=5",
+   "date": "Sat, 12 Dec 2026 09:01:51 GMT",
+   "vu_le": "2026-12-12T09:30:37.122303+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "« Capex IA : ce que la dynamo et les chemins de fer nous rappellent » - Les Echos",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTVpXzI2ZmpBcEZMVnR3NTZPdmxTQ2pkNHg5aHFhc3NwSTNrc1VYLV9qcXNQYUlFQkwteW1nWi16M3FYRjRoUlpIa2swWm94NDVsNEdveEFXQXZqdnNpUmpUTmhDVUx5QXV2RDZmUTh4cGV4TDc1SURybUpyZlVzN0gxc3VkRTNKd2pNMTRPSkQtY1BiVlRZcVZBdEk5ei1CLV9SWUlkanRFbVk3cFB0Z0tBdzhrWjMxTEEtd0xn?oc=5",
    "date": "Fri, 11 Dec 2026 15:21:29 GMT",
    "vu_le": "2026-12-11T17:45:10.919392+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic au centre d’une recomposition allégée des indices Russell - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZ2Y5eHBaT3lqS2V1M3BBYjNUTnN1WmQ2VVFxaXY3eUp2X3JZQ2FOU0YxLWpKZDhMWjJyUF9IeDE2Mmx3TkN6VnhlNG5GSXRHeHVXdmpVZnc1MXFZTEhfRFJtRTBxLTFHUGNQN2pfeTJkYlRSYV9Pa1MxeWFhcmRzTmxtcVE5emN0QUtuSFNOVmYtYURqYjRpeVpVcDRZVEpxLUJsM1ZyZmp4dHFILWlMVnk3ZXJCcmU1XzZ2bmZGc2dSaFduOUQ1Sw?oc=5",
-   "date": "Fri, 11 Dec 2026 13:00:48 GMT",
-   "vu_le": "2026-12-11T17:40:44.688839+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris limite ses pertes grâce à l'automobile et l'aérien - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNMG43ZlA3WnIxblNPZFFoRVZ2eDN2TnBwTk5mTWFKWm5oN3IxZ01sYVpLay1BVENPNHMzZkdHcUFMVVZBdEpQcTBQWnU2cGs0NmpuSUZ4Ym5NVlAwOUF0bGJ6aHNCNWx6dXpQVkJhSW1iTGNSRXEzeTlKcXNjUnNmcE5NZEFiN2psb2sxN05Dc3dXNDZQc2xZT3JyenFSUGJ1SzRiMnUtSDU5QmJoOUtNc0pxQl9jNlVDYU9ETUZGVTdYNjd4SXAwTkh3T1JpMFRveEhwWHRhWFdzaTRNQWpWMTlsUzhvRURQX2tSZnBsSlNtZ1N5bDgxTHZuMWxYaUdTMm9SQUZB?oc=5",
-   "date": "Fri, 11 Dec 2026 17:30:00 GMT",
-   "vu_le": "2026-12-11T17:40:44.688839+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40: la Bourse de Paris termine à nouveau en repli vendredi et perd 1,6% sur la semaine - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPME5yYTJXaGdUcllpbjAzZUZQWllpdGtRUkYzUTFLUnV1Yk9aQ3NzQ21udWhIU3hocVUwT0dWY0pNVTFjR0ExVDM1MUlqLUZuODVpNFBSUHBXTkdOLXdaTmlqSnl1MmFacmYxQlNEZlNaQWJaUUVXZzFTdC1Yay1aT3pFMlQyRTdRTDlrRTJJOTQtVnpoRTh2ajdLUXB3YThVWFVnNElfb3ZzV2hGYWU1cUM5OTNaVjZ4NkE?oc=5",
-   "date": "Fri, 11 Dec 2026 16:56:45 GMT",
-   "vu_le": "2026-12-11T17:40:44.688839+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Etats-Unis : l'inflation justifie une plus grande fermeté de la Fed, affirme un de ses dirigeants - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNlNoWkpmVFQ1Zy1tRXFVbXNmd3pCR2xIcDZJMjJNMFcxZ05SNnl0bUctc1Vjd2tWNWc2ZDExWmhnTGkyeE0zOTFMQnZiS3QtMFpHb0lnRHI2ZWQyVEVRa011NXVxbDFBSmpvT1NvZUpNTmpaci0zRXZFOTdFWTVIMGxpMWppMk04OWIzb3REQzZ4ZzR2cnN1djgzMnlYSWtmTWxJTXg0dFpmQ3gtcS1uZHF4NEdaWm9yeWdNNXZoc1BOVzg4OUI0RmJtbnNkZmlDdlp0QlBHWWVIUHh6ZEFBTXpBajlzWHlXQ3c?oc=5",
-   "date": "Fri, 11 Dec 2026 16:36:22 GMT",
-   "vu_le": "2026-12-11T17:40:44.688839+00:00"
   }
  ],
  "erreurs": []

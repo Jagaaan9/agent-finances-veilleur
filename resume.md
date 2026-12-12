@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44147.77 EUR, jour 1.36 %, mois -33.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44226.26 EUR, jour 1.54 %, mois -33.67 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Co-Founder Donating Shares To Nearly 20 Million Trump Accounts - Yahoo Finance Singapore
+- [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Index Drops 0.88% to 22,227.41 as Geely Surges and AI Hardware Slides - BBN Times
+- [Pays émergents] 'One extra time zone': PM Modi's relatable IST and WhatsApp joke strikes a chord in Toronto - The Economic Times
+- [Crypto] Bitcoin falls below $47,000 after Fed rate hike as SEC proposes crypto custody rules - PrimeXBT
 - [Anthropic (FR)] « Capex IA : ce que la dynamo et les chemins de fer nous rappellent » - Les Echos
 - [Banques centrales et taux] Goolsbee Sees Risk Fed Is Behind on Inflation and Rate Hikes - TradingView
 - [Chine et Asie] [Weekend Money] "China Stocks: Exports to Peak in First Half... Focus on Domestic-Demand Stocks in Second Half" - 아시아경제
@@ -457,8 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic IPO reportedly guided toward top of range, with market chatter about a roughly $1 trillion valuation - Digg
 - [Chine et Asie] Global markets fall on US inflation and tech stock sell-off — Anadolu Agency - UA.NEWS
 - [Petites valeurs en croissance] Axis Capital Holdings Ltd (AXS) Stock Down 4.8% -- Now Undervalued? GF Score: 86/100 - GuruFocus
-- [Pays émergents] India, Czech Republic exchange MoUs during PM Modi’s Prague visit - The Economic Times
-- [Défense, énergie, matières premières] German parliament approves €3 billion in military purchases, mostly Patriot missiles - Defense News
-- [Défense, énergie, matières premières] Stock Of The Day GE Aerospace Flashes Buy Signal - Investor's Business Daily
-- [Défense, énergie, matières premières] Is Howmet Aerospace Stock Outperforming the Nasdaq? - Yahoo Finance
-- [Défense, énergie, matières premières] RTX and Huntington Ingalls Have a Combined $426 Billion Backlog, but T
+- [Pays émergents] India, Czech Republic exchange MoUs during PM Modi’s Prague visit - The Econom
