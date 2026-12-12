@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T23:10:35.128764+00:00",
+ "mis_a_jour": "2026-12-12T23:20:35.887529+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44411.33,
+   "prix": 44151.63,
    "devise": "EUR",
-   "jour_pct": 1.96,
-   "mois_pct": -33.4,
-   "volume": 103.98277838,
+   "jour_pct": 1.37,
+   "mois_pct": -33.79,
+   "volume": 105.50712596,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Should GameStop (GME) Stock Worry About 600 Million New Shares? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHU2emxMb1I0QzhoM2k3Z3lPYjdTR1RRQzJrMGZTVUV5VTVpUURNSHg5bF9IeDhUaGZVdVRYOVg5STVPQkxFZEVUX2pWaGdEbURHNV9Pa3RBNi1YWnN1UWx3YVJtdGxJUnJCSzhlWVJMckdPU2pzYnBkVnZvaEtjZHczT0RUR0E1N29rcTJYWmRUckFJcVBEUXdIUDlBbE1xclpHY0NnbGhjalVuRmlGOEFlZlUwVHE5dHZvc2JuQdIBxAFBVV95cUxNX1J3ZF9LTnhVSm9SVzBPdHgyZXlvdjd4YnlqNGZDWndlRlNGQnZ2S2pGQ0M4VVVXUmg5Z3pWMUdFM2JSZ3NqZWl2ZmRDWVZuTEZPLTdMdnYtU2pWYldzUDNDRjg1U1YwaXdIeVpDaGZZczhlSnlPUUVDdWE1djVyT0pPQTZIVUZKOWhFWFpGTUg4UlllVFJNdWUzeGdISWgxU3h2SXIxVjVMNWhSVWFtQlpmWTd5Um9JV2lZZHJqcVgyT2RF?oc=5",
+   "date": "Sat, 12 Dec 2026 23:12:09 GMT",
+   "vu_le": "2026-12-12T23:20:35.887529+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits? - 24/7 Wall St.",
@@ -6502,13 +6509,6 @@
    "titre": "OpenAI Opens Its First Mainland China Subsidiary to Feed Its Hardware Push - أراجيك - Arageek",
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWdJbThKQW9WNWU5ZlZLV3Vpc2FaZEJBMFRVMG1ZR2Rmck41eFM4UHRYYWpCUHRnemJIT1EyNWlZRHA2TUI5UUVuTktzRE5IU25QZmlFeUZFUTNGd0Uzd01TSzRuNkVOSHFuZkdfT25wUkU5LS0xWXkteGt5MFB1ZEpna0dVdW81akxfcW85S2VSa3otLTVkem9qcnN1QkcwUWx3?oc=5",
    "date": "Fri, 11 Dec 2026 20:21:34 GMT",
-   "vu_le": "2026-12-12T11:20:35.579916+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdWFMb0tmRWxta2ZzaW1jN2tKb3BGN3N4OTI4eVRKekM2OW1jV1Etc0kxWnZBUG1jTXpQeW5obXFlczZDejBlV20tUmlUOXRoVkduOElIVXJDeFUwSzA3bnhlZmNYcnE3OERYZHNRREp0MExfTThRdWJ0LXBpMEx5YlVNMXZRZWxxdk9CN29XMjI2ZVFEME1uY1d0QQ?oc=5",
-   "date": "Sat, 12 Dec 2026 10:05:39 GMT",
    "vu_le": "2026-12-12T11:20:35.579916+00:00"
   }
  ],
