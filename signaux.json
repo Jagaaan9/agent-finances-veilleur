@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T10:00:38.149003+00:00",
+ "mis_a_jour": "2026-12-12T10:10:40.421361+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44220.85,
+   "prix": 44234.45,
    "devise": "EUR",
-   "jour_pct": 1.52,
-   "mois_pct": -33.68,
-   "volume": 33.16636991,
+   "jour_pct": 1.56,
+   "mois_pct": -33.66,
+   "volume": 33.62417107,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Capital Southwest: 11% Yield With A Powerful Growth Engine (NASDAQ:CSWC) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVHhBeTRJVEoyZ3JsU3kxUDBFbFlHM2EzTUFPZ1lCT3FZTnF4WlVpQXMxNllHSE5jdnhibFVkbmY4cGFzZ3laOUV1WmJuLWgweHM3OTNXR1RjN2JtNVE2bzV0SHBvUnVqdmZyeE9oTU5rUUx6b3NMVm15WU9SWVcweHc2bEFEV2Z1dVJHZEpwYm5MdS1VS1ZqT3dSUnlrUHFxckx4YzdhWUo?oc=5",
+   "date": "Fri, 11 Dec 2026 19:20:00 GMT",
+   "vu_le": "2026-12-12T10:10:40.421361+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR2tlakcyeFRHcjdkY0luQ1c1MXFIaXdQZEgyYjZNZnB2azVsY3dGSEU5aTByVTdtZDNSSkZfWDc1RVc0X2p2UWhhQld4bmpuVUlLaVE1ZnpiVjZDYkpDZjB3aVJod2RjbEZLZERvVWlPck5BQjlqdUJIQU1ZUE5UaXZweXlFVWIxZVRMNWlwUXU4V05CV1k3em5qVUxKbFo0NlJaLWpyNFFMS1FTWHc?oc=5",
+   "date": "Sat, 12 Dec 2026 10:02:39 GMT",
+   "vu_le": "2026-12-12T10:10:40.421361+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 12, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOXlVaVZtMTRKNUxVZ0c2MTREbTY0OGFWcG12aEZHTTQtRzF4VVM2YWxKX2RNZ2hUSTMyODdzV2dzSVdFLXd2MXk5bDFRaHRqR1phelBXWXB0bnRRLVpWN2lGb2thcjdnaHdaWG1IR2pTbmV1NHc0dGoxWmN5b0NBUDNpMWJHa3NnWGVyYjJscHV0N2NBZ1NlemxFc2lnTXhiX2xtQ2ZLUVhBR0VBZ0E?oc=5",
+   "date": "Sat, 12 Dec 2026 10:02:40 GMT",
+   "vu_le": "2026-12-12T10:10:40.421361+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "OpenAI in China? ChatGPT-maker sets up Shanghai unit despite Washington's chip curbs - The Week",
@@ -6489,28 +6510,9 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUlIUnJId0dFNnc0VEVwZFNDaTVwc0lmeUxzS2NVTmUyT2RCR0xqUzdZelRCeXpReFlGVnVlMHROZW00SDl4a0RIWkVfWENnamVMLWhIN3VWTjJwUktPTkIyQ1BPN2hXLTFVc0hHV0pWbHRDUENiRG11RnA3UTVJelA3bk11REF6ZHBveDRmTUtuZVdmWnRzZzItRHNvQQ?oc=5",
    "date": "Fri, 11 Dec 2026 14:39:27 GMT",
    "vu_le": "2026-12-11T18:10:36.899449+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The debt market is slamming the brakes on the AI trade - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0h3dUpVakh2Qlp4OGVWQi1mSElqS1Uyc3cycVJ1WVJvV1I0ZkN5YmdUbE1EMGxtNThJY1ZOVF91aWNDaml1VTZCdjVhd3Jzb2tUTkZoVE93MDhJaXdzMEo4N1oxZFA5TWhwNkFCZm5DcW11Y1VqRTduazFxTnhfX0JTTWV3bmp2aFFN?oc=5",
-   "date": "Fri, 11 Dec 2026 17:30:00 GMT",
-   "vu_le": "2026-12-11T18:10:36.899449+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les responsables de la Fed s’inquiètent de l’évolution de l’inflation - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUlEzcFVpbW5BbFFjQ2ZLUDV6QWlhVG4zV3BnWnFIMVJQbFRIU3BqUkNjTE9RRDQ5ME5nVy0tVlpldUJQc0NEWVp3V2pybkc4d1BMaGxjcE9QZWFVNUZHcjl2dDJCS2t1NDZMeGxLd2oydUFmV3FsZUhWWDdpb3BueWRnbW5TNnp2LTVmczQ1ODlqSWYyNG4tZzNzVkJ2N1h3SXVnOV8tNnNxSnR6QmdhSENHMndKcmpOWlRrY21yQjI3M0s1dXdtWW15aE8?oc=5",
-   "date": "Fri, 11 Dec 2026 17:54:18 GMT",
-   "vu_le": "2026-12-11T18:10:36.899449+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Shutting the Back Door to Beijing: How Weak Export Enforcement Let America’s Most Advanced AI Chips Reach China - The Heritage Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWFhWa19WWWFldUFZOWNqSFNqQ1RqeWRsWVFsN2ktTmFTa0hua0dDNjNLNVE3dEVkVUEtLTlwZ2NicWpHMTVocVYzWHBxNDZBLS1uai1IaDhrbzVEWWJ5QnVlN1RocEJybnE5d3BjendpV3F4Y0lPS3FBdjJtY1lJQTc4b1pPSHA4aTdSM3RZdnQyTE45YW5RTWFXal93QmxxZ0Q5eEdjQUh6QnJaX2VhYzJWZ2ZXeTBhVWRCLTg4Mzc?oc=5",
-   "date": "Fri, 11 Dec 2026 18:00:00 GMT",
-   "vu_le": "2026-12-11T18:10:36.899449+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
