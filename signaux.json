@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T19:00:40.389152+00:00",
+ "mis_a_jour": "2026-12-12T19:10:35.947226+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44230.14,
+   "prix": 44280.95,
    "devise": "EUR",
-   "jour_pct": 1.55,
-   "mois_pct": -33.67,
-   "volume": 89.33505567,
+   "jour_pct": 1.66,
+   "mois_pct": -33.59,
+   "volume": 89.51747683,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Don d’actions Anthropic : la promesse de Tom Brown - NeoTeo",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVBQb2tJd3dVMThFN0M5X3JKcjJKR1JSWW1XWTJEVmVuNXpvZUpJS3d2aUEzRG84TzhLdHZ6SXdHSk1LZmJWeGJYcnFkYl9TVWtMd2Z6WDhyak5mdVg0aEVLTjhMYm5EMU1qb0N6TjkzMVVSTU1LTlVnQ3N6TDhRQWhJY0Y5Vjc1cVE0ZE81akpsR09yLUZuc0IzSmE?oc=5",
+   "date": "Sat, 12 Dec 2026 01:27:34 GMT",
+   "vu_le": "2026-12-12T19:10:35.947226+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Stocks This Week: Broadcom, Chewy, AVAV Rally - HDFC Sky",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd05Ra3c5RTFNUmhhVGNUUzk0TnVxalNjbVF6UEQxMVdhX3dUVWZNSTJuQlR5VU9kc1Y3VHhNOXhGRmhfVWJpSDVaaFdjQ1FGaWVfc1Y4QWJ1cnpPWkEzbWtFMTIyNkdjenJ2NmZaclRfUDlPbG85Y2ZDYTMxSkZ2RXVrUnR4ODFKX2ZRWXE3eUVXa2RMU3lFMzBWT1RoNEhZdWRUWnoybTlwNncteUpRd1hUR1hVV20xUUhaRU5qbVZiUHNxd1VMUDc3X0ptc3VSaDJBUDhpa0M2aUE5S3pLRWV6dUxFbzFFbldkeGNiYw?oc=5",
+   "date": "Sat, 12 Dec 2026 13:00:22 GMT",
+   "vu_le": "2026-12-12T19:10:35.947226+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La décision de la Fed laisse entrevoir de nouvelles baisses de taux d'intérêt : réduire le coût du capital tout en préservant l'attractivité des dépôts. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTjA3ZGpkdGRCM0N0cEpLRS11eGtJblhnQ1lQeUVQYUUzVklrcE5DSmtsN184SFRJbTZjZ2l6SUFRZDhQZjd5ZjJIY3ZMVWl5OXFmUmJYc2ZaVi1wMVhJOThQLXhRY3Zkbk94YVA0Vy1HNTNBQWhwTEw3WDJSYlpoRHBTazlOSWVLUnJPanFOcm1JNWhDQnpJNm1yblo0SnN5R0JIdHpBYlMyeU1tekxGNTJtUnVMNjVYS0RjT2l1R1ZUNklE?oc=5",
+   "date": "Sat, 12 Dec 2026 02:26:27 GMT",
+   "vu_le": "2026-12-12T19:10:35.947226+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or la semaine prochaine : Wall Street divisée, les investisseurs individuels prévoient toujours une hausse. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDBUTXRGOG5oenVhOWJRZkFGS3p6TW5RRHdqQ212YnlNOU9aY2FlUUtCX0wtRllMQ3BHWEFoOEtPbmUtV2M0bDk3TUFGN0tiT2V0SV9VVkdVWlhaMkN0cWh1bmc0WUwwX3pSZXNoZ2J5anFNM2E3Vk56Z3hHU0JfU2s1aV9zRkVoWFlfc0JhUmtZR2FqN1BBSnVZVQ?oc=5",
+   "date": "Sat, 12 Dec 2026 12:11:14 GMT",
+   "vu_le": "2026-12-12T19:10:35.947226+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy - CleanTechnica",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZXhvTG51amJFS3RYNGdlOFByOEN1MGJnOTBKVjdmSno4N0tjS2ltemxGdUZCRFZTcHFqa1JPU28za05DOU5yTTNIRUIyTEJWbElpMHlJT3VyUHpneUlFMUNiVVZxUzFuTmhyaDc4a253MDVpTWozQ1EtcnpVcGhvc3ZQTUx4MlJQTlVfNjdseXhibXRPRGJpb1YydUdFVUZYNEd4bTExaFVsSHhoSkFMQXUzOXpZT0hXRzdCR3dlYnNvUzZJSjAyZGtoa21ha0Z1QkdYdHltTEhoYnM0VXozc0U0Q0VubG53eE1qNlMxcUNCS0xxTjN0QlpuS0ZzbDVRTWRPaFU0XzFaSWloVjk4Vw?oc=5",
+   "date": "Sat, 12 Dec 2026 04:51:57 GMT",
+   "vu_le": "2026-12-12T19:10:35.947226+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Oakland Arena Sale Draws Potential Bidding Fight Between Legends, OVG - TicketNews",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTUJFRVI1U2dtMUpfam5oTVRiR3QxNDVCUG1iMXNIOWQyNHV0Rmo4OEttUnZiQV9tYW1kM3NEZkhzQlladS13bEVkMllXMFo5OS1laGVYdzNvTVBmR1JfNmRLM1FOeHB3RDU1alpxLXpvMXZxSHZwa0JvTmRIRW14SXR5RmxETTY1ZmM5MA?oc=5",
+   "date": "Fri, 11 Dec 2026 20:47:11 GMT",
+   "vu_le": "2026-12-12T19:10:35.947226+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 12, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRkRYSU9rVWY4bWtock8tdTJoYXNycHJXMWIzUXlYTERVRkFjZjdwSEF6UkVTZ1VoZkhOaVZDSXlQVkZfbWRWRUlUU05CTjNhZmowZzJNRzUzdXdfZmFGNVltU0NYUmV6a2FYeGFCMXBWOUJGci01NEo2cGRvd1F0RzNnTG9SX2t2OE1pdjZURUMwSUN5elJMbmFNelJBWGl5ekNOVmRHMlZiUzNiU0E?oc=5",
+   "date": "Sat, 12 Dec 2026 19:04:11 GMT",
+   "vu_le": "2026-12-12T19:10:35.947226+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Is Anthropic a Millionaire-Maker Stock? - The Globe and Mail",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMkFaakNaeHBGakNKT3E0VnBIWDFVenhQWExsWWV3XzlzN2J0YzFjaGJ6ZWhHN2gxbzRfRzRnUXA5S0tSeVA2Z05GVGRMQ09SajlXTkVBbkV3Wnp3YzdBWm5uamtSdDFCQmVyemduWXctT1Zpb3g0LTY5SldFUTRhTjRodVI5bUNTalQ2dzZsaXZnYzh3WmdFZ05odzl1WWdIVC1XWENxSnRoSFJFdGVhRGVwTmNBbFF6?oc=5",
    "date": "Fri, 11 Dec 2026 15:30:41 GMT",
    "vu_le": "2026-12-12T05:40:37.431987+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "FTSE 100 suffers heavy losses as UK growth stalls - Share Talk",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNE4xRFZYaUJuZ1FwRjZGM2U0cVNTY2VOQTI4SzFBSkY5QXpzV25FQko5M25aN0RfdDNOMjRrajJCX01ZODhkSHpmcUJWVDhIUVVTRG1fODd5V2NtOU5EQ096bnFVVEkwMHBnT05NNmZ3dldDclJXMVBTaXVrNlRrMkgxUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 10:03:31 GMT",
-   "vu_le": "2026-12-12T05:40:37.431987+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "2027 WAIC HONG KONG Global AI Conference explores industry trends, fosters cross-boundary collaboration - York Daily Record",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUmtkNkRuTzhycDIwX0JVRmJ2T3JJOENmOXl3VVdTUzVvLWg1bUVmeV9PV0NEMkZRcGlQTG10aURydUdzNDYteUtlbEl1amJJT1ZaZmlLY19ZQnEzV3h5cnAwTXluajVRYW9TMzUzbG9sSlRXMTF4N1pNYzR5OVZxVkFaQzZnYlRzcDFCTmRnZXl1eWw5bTV0cTQ3S3NoRVM0WGdna0Q5X1BERGVESk91WThNM082YkVxMl9nMXJDREZWMGNFVzAxWC14TF9DU293dklrUUdPSXVmaHczQUU1b1hXa2U?oc=5",
-   "date": "Fri, 11 Dec 2026 11:05:02 GMT",
-   "vu_le": "2026-12-12T05:40:37.431987+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Moneycontrol Pro Weekender | The two risks reshaping global markets - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnY4R0d6VjZnVTJjb25xMXNLOXVPZHZKQnEtQTByZVE2bmJyM251QS1ZNWJuUm5SVVVNeWQ2LUR1YnFCd1p4dTlubHdadWZjY3lmci1RNWFLZng5WHFZZnh5NFlqTjBrcjlMdEZpakttcy1ySGtobzUyZ0xrOElPOXVKZk5qVVpYUHZvdUlUN0RZNjhJRkNsRGF2UHdVcXg2S0ZrR2h4VnVBZ0U5ZmNlWGFzNWVreDJRNVNIVDlJSDlZQnNuWF9sMmVR0gHPAUFVX3lxTE9OSFdrSF81RXNiTk4yZGZVS3Y5WjJnNVU5eTFrQU1hMVpveERza3N3eVBpU1RUbk9LNV92bS1zbmlKTHNuVnhONzYzYU5BT0s2N0lkUWZwZnFSRGxQNFBzbjFvWXJxbUw2S1Etekdka05HalYzQ2ozc0lLeEdGVmRDcF94Z0hmYW81S0w5RjVWbHlDNG1hOFhRTVFGZWNnbjJRRlBOdGJqN2V5Z04wOEtwUDZsb3RXNThzbU9teXhVQ3RzcE9CNnpOVEhtdmxidw?oc=5",
-   "date": "Sat, 12 Dec 2026 04:30:14 GMT",
-   "vu_le": "2026-12-12T05:40:37.431987+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "More inflation data, AI earnings next week as hopes of a year-end rally dim - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMndtcmU4RlJWVXZMQXVyV1ZTLWtoZGVGUjhQTmFHVlpaNXloMng5NjRPd25jei1WVWJRRUpJNE5abmY5ZXB4MWxLczBCQmdxWVhoWDBRZGdhQkNvMEo1WDhDMFppS2YtMEpVNzZnYTZUX3BEWmVXYTdTRWNjMjR1NVVkY1U0dTBPbXpNVkEwZWg?oc=5",
-   "date": "Fri, 11 Dec 2026 19:57:26 GMT",
-   "vu_le": "2026-12-12T05:30:36.286275+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris emportée par l'aversion pour le risque... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlItWXNhV2dLalhZM3pTcEF3YndnSndTdDMwdC1TZWpQR1l2VUxvdUllVzhnTm5QanpDLVhBM2hsZ2RGQlpxVHdwVUpvaFA5eUpRajJ2SWtRRDNxOENMdUhvUE9IamdvQVdOMlNfSExtS3A4ei1fN1NfN0NpZU9haTBwcVY5SUxUc2V3OWZtSEt2ekRXT0o3TFJOR2daYi1NWnA1WmVB0gGrAUFVX3lxTE1FVU9oVGw5NVR6N3RmSGFjTWZWZU5Sb1EyS2NLaU1udTFpTWxYVlExT0Z5RlRLaDRkV05wQUVwMXpCMWFjMy13cUFVMHN6WUx4TnM2cklwYy1fcXN1UWJVekhzNW9ZM3poWjBvdjlLNmhtTVRoZ0ZORlNxQjVubVFlYUstX1lQYkJWQ1pSaUxLVTJId1pjcmhLam1IX3ZDRnhHVkhGMEZUM181dw?oc=5",
-   "date": "Fri, 11 Dec 2026 08:48:00 GMT",
-   "vu_le": "2026-12-12T05:20:36.179137+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese institute accused of spying funded global research, review finds - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeTBzc1M1Nkw0eXEtZ2h2cExqWjE2enRwblAteklTaFo1UjBoZXoyQlhYZmMtUEs1S0k3bkl1OUhabHVPSWFTdkV0dnUxUGVISkRsZlgwa3RiVHhkR0VacVZWaVpucUZvOXRMMFNrM2dmRWVyY2JFWERSTXkxNVdaanplXzczVXFFejJVaVIyT080dlZzMzdUcEtiVQ?oc=5",
-   "date": "Fri, 11 Dec 2026 06:35:57 GMT",
-   "vu_le": "2026-12-12T05:20:36.179137+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Nasdaq Adds Anthropic, General Motors, Hilton, Kimberly-Clark, and Medline to Nasdaq-100 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa1M2Q0piOElQcDExQjNEU2ZJMHZKaGlnSU5SYUxNdng4eDNyWVFacUJON0c2WFhGSzRIZDBCQ2VSUkhrM3BzYko0M2JfNVo1UFBxVEJsOFNleVFSZ2JVajBOZVV4ZmpGZWgyZEpHM3RVXzlSeE5SYS1QQVI0dDVpTjYtM1BSSDZZV3lYcFB6MWNqa3kwSlJYbnYzbENPdG93YTRJTDBiQUFvQ1VhX0d6c1gyVEVRZmxOUnpIWWN0dmEwSXBlT0hhbzlVemFmQU9yclo1cE1WQm84UUp1Nkdn?oc=5",
-   "date": "Fri, 11 Dec 2026 17:06:00 GMT",
-   "vu_le": "2026-12-12T05:10:36.290954+00:00"
   }
  ],
  "erreurs": []
