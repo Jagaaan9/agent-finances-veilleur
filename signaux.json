@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T09:00:35.222446+00:00",
+ "mis_a_jour": "2026-12-12T09:10:40.942165+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44139.99,
+   "prix": 44292.56,
    "devise": "EUR",
-   "jour_pct": 1.34,
-   "mois_pct": -33.8,
-   "volume": 24.90854462,
+   "jour_pct": 1.69,
+   "mois_pct": -33.58,
+   "volume": 25.32559407,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
+   "date": "Sat, 12 Dec 2026 08:12:05 GMT",
+   "vu_le": "2026-12-12T09:10:40.942165+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI sets up 1st mainland China subsidiary amid consumer electronics push - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ2Ntd3BKQzJxem5lVFdhaXo2MWd1amxxUnJ4MmlJQ2NvVU9WLU1rbDFoYmVHZ3R6WDJZdm9oYXRrQnJGbF9INWR6Z2oySnlleGFWSHJaSkZPOW9mNTVFS3FOOE5GbnNhSzh4LVpMakJoTmZCem9iZnNOT0dDa0huUGp1aldnT1dBcXUtSzYtdTVudUQyYVZ6alQ1dHdSVTFGYUFEeW9uc1hjeWtVOFF4TGVEeXl5ZXpKTUp2Q2NkZW5mZjlCZzN1VWdBYTZhRFRPM25ydGo5NmxydmhHRTZELUl1b01MLXQ3QlHSAeoBQVVfeXFMT0NjbXdwSkMycXpuZVRXYWl6NjFndWpscVJyeDJpSUNjb1VPVi1Na2wxaGJlR2d0elgyWXZvaGF0a0JyRmxfSDVkemdqMkp5ZXhhVkhyWkpGTzlvZjU1RUtxTjhORm5zYUs4eC1aTGpCaE5mQnpvYmZzTk9HQ2tIblBqdWpXZ09XQXF1LUs2LXU1bnVEMmFWempUNXR3UlUxRmFBRHlvbnNYY3lrVThReExlRHl5eWV6Sk1KdkNjZGVuZmY5QmczdVVnQWE2YURUTzNucnRqOTZscnZoR0U2RC1JdW9NTC10N0JR?oc=5",
+   "date": "Sat, 12 Dec 2026 06:28:22 GMT",
+   "vu_le": "2026-12-12T09:10:40.942165+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXQ?oc=5",
+   "date": "Sat, 12 Dec 2026 07:19:18 GMT",
+   "vu_le": "2026-12-12T09:10:40.942165+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Corteva Q3 2026 slides: Brazil woes offset new product gains By Investing.com - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZnFRb0p4aHE1STBJZ0cza1hrbk1wX1ZWZVdCa1BUQV9aX2JLb1dxYVhJZGFDUVdZLWVBSHNMTnJvYjhibzlfa1pMVnVzZGJRVWt1RmRybENSdXFNWDNLQWE4b282ZEE1MF8xbWFmUlhwbUhCZFFxTTdKZ2FaU0RGVUpTQUl5b2JKOTZQek5PV3JDdXR0TGw3REY4SGlUTkpucGVVLWJjdFJwRlRJYmpGWllrZkc1WHRHTnJWMg?oc=5",
+   "date": "Fri, 11 Dec 2026 14:12:46 GMT",
+   "vu_le": "2026-12-12T09:10:40.942165+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE55XzBtOXEycF9yVUtYZ2tIR0x4dGZYZVRZX2tyQ1dBVGVuajdJcmw1R2xuQXJYWElWbjZWbV9zcmNDUkVWRDRVOE1KcDFYLXY2T3RUUE9oa3VXcWdpY05oUkFvQ25PWDFTVE5UcDNOdkJIem1PaWNHWFI0SUI1Qk9hekRKbGtjbzJtY2E2T1BabndkLXZxcS1oeWdOWm54WnFNZ1ZxaWtiRXlIOEE?oc=5",
+   "date": "Sat, 12 Dec 2026 08:04:13 GMT",
+   "vu_le": "2026-12-12T09:10:40.942165+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "MICROSOFT Cours Action MSFT, Cotation Bourse NASDAQ - Boursorama",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSm10bEhiZ3ZHb1o1WVo3bGRWNFdYWXFiaHRPZkI0czBLSnhlcXc1ZmZKN0ZvQTJzTGpNellTaWE4dDJpVHZVWkQxVHk4MTBtS05hOWNjREVWNUhlQlMwLTFkb1FFMXdodE0wQk1wMnNsQ21oZGMzUVdYdFRoX0RlS3l0T18tdmNuR0xDNUtJbkVtOG0waEN4YXY0Q2FWblplSkIyZUlfRHBlNW1DeTQwUw?oc=5",
    "date": "Fri, 11 Dec 2026 17:17:00 GMT",
    "vu_le": "2026-12-11T17:30:36.963884+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "NVIDIA Leases AI Chips to Block Smuggling to China - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlB5MzdMNExkamVXVzc2NXdJUlZlTG51RkFaZ0FrM2dyNXJDQkdWUHlwZXNWRFFRN0JrZ3paYk9iQTRub1ltc0NGZGVtdnhNZG1KSy0yNEZJN3JYSnZqMGZSQlBwSTJ5TEpxbFE0TTI3bzlSc2RLaVYtak5lRGZ0bnNwWklwLWRF?oc=5",
-   "date": "Fri, 11 Dec 2026 15:49:22 GMT",
-   "vu_le": "2026-12-11T17:30:36.963884+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Deal Roundup: FS Credit Opportunities enter merger agreement, Alimentation Couche-Tard completes stake acquistion of Żabka - AltAssets Private Equity News",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZXp6U1d1bFRQZ3ozb2tvSFVfODZUVE45ZHlGT1FnemlqcWNPVVBtelV6NGxjdkw3blVJSjVvLU02TVZPaVlIUjZmUEJWQnZpNzJROEppMWcwNEFQcFRGRzRRMko5NVVfYWh3MkxlOTBwSkFzY3o3MHhSWUVONG9vOGtMV3J6S0oyQ3NwdVgyS2dZeDF6UG1KTk50SC1ESkRsRGJ5em85Qk5VTklJNXJnSzRmbXhJU2FFdGtSdmdQUGx3bU9sQ1hpRFhEam1JM3J0OWo0WFg3QmsyTEliQTAwbm5xOGtoWklHOWNHU19aTUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 16:25:06 GMT",
-   "vu_le": "2026-12-11T17:30:36.963884+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "It Will Soon Be Possible to Add Crypto to Your 401(k). But Is It Really Worth the Risk? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ1dnUW83bHg4TUFpMnRVSkRyM0xLRUZPeU10ZnI3RkJtWU16d1lrT0JyOVhXaWtmSVJwblFnMkp2ZnFSRXVaYkFrZGxwRDU5czJNajBPRDZRRzlhQllteE5aMW5WWThSUkIxMWVNandMd05QVTdMTGxOeUZrRGh4Y0NRNVpwQndDc1VIczlHbkRiY0ZiblhlaV9EeDB4NDkzcVlrM2t0VGRZZkRUbVV5Z3VZdm03YV9reV9ic1BEVkFVcFI4?oc=5",
-   "date": "Fri, 11 Dec 2026 17:09:01 GMT",
-   "vu_le": "2026-12-11T17:30:36.963884+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street’s panic is a stock picker’s dream - Curzio Research",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeTRmdHpmTnI3aVFvY2pDS3dabVNncHFMc0VIN3VIX0hUaERMaGdRMVpaNHZTeXczQ0lwQ2QxLW1TT1ZMMUtyR2ZYZkpTVDZ6elVETlE2cXVNRG16NjlYREVGbktjazhtMlo5Y25XdVREb0xRbjlwZFhPc1ZWZVd5VG5VSQ?oc=5",
-   "date": "Fri, 11 Dec 2026 17:12:02 GMT",
-   "vu_le": "2026-12-11T17:20:41.363922+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US futures bounce but AI selloff knocks Asia and Europe - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzM3WmRkTVFjZzhtNm5RVy1KQVpOS3k3TVB5eXdOczliSjBxZkE4OERtR2hSVkJROUZnT05TS3hBcmxWNURGYWRNcm9TcWNPN1hzb2dhLThleTFlWDdXV0hyanlxQWtPWWpyLXRJUDVIR3ZlYmhWUThMZDJxREdLMUxNd1IzUDdrbkJmWDZBYlkyUE9wRzZDVVViMzZVMkE?oc=5",
-   "date": "Fri, 11 Dec 2026 12:12:26 GMT",
-   "vu_le": "2026-12-11T17:20:41.363922+00:00"
   }
  ],
  "erreurs": []
