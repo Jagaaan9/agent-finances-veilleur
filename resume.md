@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44036.36 EUR, jour 1.1 %, mois -33.96 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44043.14 EUR, jour 1.12 %, mois -33.95 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,16 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO reportedly guided toward top of range, with market chatter about a roughly $1 trillion valuation - Digg
+- [Chine et Asie] Global markets fall on US inflation and tech stock sell-off — Anadolu Agency - UA.NEWS
+- [Petites valeurs en croissance] Axis Capital Holdings Ltd (AXS) Stock Down 4.8% -- Now Undervalued? GF Score: 86/100 - GuruFocus
+- [Pays émergents] India, Czech Republic exchange MoUs during PM Modi’s Prague visit - The Economic Times
+- [Défense, énergie, matières premières] German parliament approves €3 billion in military purchases, mostly Patriot missiles - Defense News
+- [Défense, énergie, matières premières] Stock Of The Day GE Aerospace Flashes Buy Signal - Investor's Business Daily
+- [Défense, énergie, matières premières] Is Howmet Aerospace Stock Outperforming the Nasdaq? - Yahoo Finance
+- [Défense, énergie, matières premières] RTX and Huntington Ingalls Have a Combined $426 Billion Backlog, but Their Dividends Tell Different Stories - Yahoo Finance
+- [Crypto] Why Do People Think XRP Will Reach $10,000? - 24/7 Wall St.
+- [Crypto] HYPE price on Dec 11, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Can Anthropic stock continue its recent climb? - Invezz
 - [Anthropic] Should Long-Term Investors Wait for an Anthropic Pullback Before Buying? - AOL.com
 - [Anthropic] Anthropic stock gift for kids: Brown's planned gift - NeoTeo
@@ -451,12 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Is MongoDB (MDB) Below Fair Value After Its Customer Growth Slowdown? - Yahoo Finance
 - [Petites valeurs en croissance] EnerSys (ENS) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Défense, énergie, matières premières] Space Industry News And Top Aerospace Stocks - Investor's Business Daily
-- [Intelligence artificielle] Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin - Yahoo Finance
-- [Résultats d'entreprises] This week’s earnings: AI infrastructure wins while consumer and software guidance disappoints - Investing.com UK
-- [Petites valeurs en croissance] Maurel And Prom (ENXTPA:MAU) Stock May Be Undervalued As Earnings Stay Strong - Yahoo Finance
-- [Défense, énergie, matières premières] Want Dependable Retirement Dividend Income? 4 Industrial Stocks Backed by Missile Contracts, Freight Rail and Trash Collection - 24/7 Wall St.
-- [Crypto] Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely. - The Motley Fool
-- [Anthropic] Can Anthropic stock continue its recent climb? - Invezz
-- [Anthropic] Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy) - The Globe and Mail
-- [Anthropic (FR)] Anthropic et OpenAI déposent leurs réponses auprès du Bureau de l’IA de l’Union européenne - Zonebourse Suisse
-- [Résultats d'entreprises] Why Broadc
+- [Intelligence artificielle] Nvidia to tackle chip smuggling by leasing advanced AI chips to regi
