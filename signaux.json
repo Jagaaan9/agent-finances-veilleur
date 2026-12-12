@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T13:20:37.460633+00:00",
+ "mis_a_jour": "2026-12-12T13:30:36.203365+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44298.74,
+   "prix": 44444.3,
    "devise": "EUR",
-   "jour_pct": 1.7,
-   "mois_pct": -33.57,
-   "volume": 43.42150101,
+   "jour_pct": 2.04,
+   "mois_pct": -33.35,
+   "volume": 44.97396274,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,13 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "REMX: You're Buying China To Bet Against China - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRTBMc0hFX2JIVW9ndlNaTTFzaS1yeTZlZGxBbXJfaURKb2lsakpFanpnalF0Y1o2SXRKRml5aE9XY3dxVlNGSUVrVDFoM1VHX3IwWExsVXo5MEFrbmpMTVViV1UyYmFvOTFEU25Pb0o4ek5GV29MX21SakRkTkU4b0RIR0FMaEFBbVpKcVlrbW8wYTFOeFpoZVRzdWNmTEhTQ25XZVNteWNtcktLeTZKdkpndzc?oc=5",
+   "date": "Sat, 12 Dec 2026 13:20:03 GMT",
+   "vu_le": "2026-12-12T13:30:36.203365+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Nvidia garde la main sur ses puces louées aux clouders étrangers... - Fortuneo",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVFLd1pRdXhhNE03d0lrRmFUdGtpN2xkQnZ2YkRwdDdSeFltZWZhQkJpUl9jVGcwZVp4aGozd2ZWVEZqcmN5bjBKVHRubFJvN0h3M2g5cWFMdnc0NVBNbDItbGE3MUtkSkVucDBqMmxreWlnWE1PanNUaFFLNTl2MGk4aW04LU9MYzBIaXZXOVVtUUstM2p5cVBvNUJvVEIxMVkzYjBaN0dlNUhadmpsNEJ3eljSAbQBQVVfeXFMTVFRS3daUXV4YTRNN3dJa0ZhVHRraTdsZEJ2dmJEcHQ3UnhZbWVmYUJCaVJfY1RnMGVaeGhqM3dmVlRGanJjeW4wSlR0bmxSbzdIdzNoOXFhTHZ3NDVQTWwyLWxhNzFLZEpFbnAwajJsa3lpZ1hNT2pzVGhRSzU5djBpOGltOC1PTGMwSGl2VzlVbVFLLTNqeXFQbzVCb1RCMTFZM2IwWjdHZTVIWnZqbDRCd3pY?oc=5",
@@ -6502,13 +6509,6 @@
    "titre": "Can Anthropic stock continue its recent climb? - Invezz",
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONXJPbW04TGVDQ09TZUc2VWduV1JINDV3MUl6VHN4YlhyY1NKdERJMERpazNUdnpuUGk5c2d0VEtYYVdqaXR2U2ZQZjZGSzhUdFI2MndlSk1KVzJ2ZGpTUlY4NVJ2dzg4M0pIS3FZLUVFd3FQbnlCeFE4UmxrZk43RVlzMXBZNUNCLWVqbA?oc=5",
    "date": "Fri, 11 Dec 2026 15:25:28 GMT",
-   "vu_le": "2026-12-11T21:10:42.925417+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bulle de l’IA : pourquoi la tech chute en Bourse - Valeurs actuelles",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ25KV1BNYjd6ZU1QNUxqSlQxQzRYUVVZcXliaXNlRW03YXlWNEtNTGNuOE8xSHh0cWxkMU5ja3o4ZUZBRU82R2xXNFN5SHIwb2d6bUkwUmdIVkI1XzhrcFBad2Yyc0NNaE9EaDB2UzVuQ0xTaUNpOG9WVVJqNF9Wc1VvaW5TTUEzUDhIckxxb2Y?oc=5",
-   "date": "Fri, 11 Dec 2026 20:58:20 GMT",
    "vu_le": "2026-12-11T21:10:42.925417+00:00"
   }
  ],

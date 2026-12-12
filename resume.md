@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44298.74 EUR, jour 1.7 %, mois -33.57 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44444.3 EUR, jour 2.04 %, mois -33.35 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,7 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] REMX: You're Buying China To Bet Against China - Seeking Alpha
 - [Anthropic (FR)] Nvidia garde la main sur ses puces louées aux clouders étrangers... - Fortuneo
 - [Anthropic (FR)] Plus qu’un simple jeu ? Un Ukrainien transpose la défense du ciel de Kyiv sur les écrans d’ordinateur - Zonebourse Suisse
 - [Bourse de Paris et Europe] PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama
@@ -463,4 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 12, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Crypto] Crypto’s Next Bull Run Is Being Built While Market Watches in Fear - Coinpedia
 - [Crypto] Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year - Yahoo Finance
-- [Petites valeurs en croissance] COSOL And 2 Other Australian Undervalued Tech Stocks To Own - Yahoo Finance
