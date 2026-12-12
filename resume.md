@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44263.92 EUR, jour 1.62 %, mois -33.59 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44259.16 EUR, jour 1.61 %, mois -33.63 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] California man on day 19 of hunger strike protests outside Anthropic over AI dangers - 13WMAZ
+- [Bourse de Paris et Europe] UniCredit sort le grand jeu et emballe Milan - Bourse Direct
+- [Intelligence artificielle] Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail
+- [Pays émergents] European stocks risk lagging U.S. equities in 2027 as AI trade recovers - Investing.com India
 - [Anthropic] Anthropic Stock in Focus as OpenAI Launches GPT-6.3 Astra and Nasdaq 100 Inclusion Nears - Benzinga
 - [Anthropic] What you Need to Know AboutClaude's Maker, Anthropic IPO - TradingKey
 - [Anthropic (FR)] Wall Street: l'action Nvidia a effacé tous les gains enregistrés avec le retour de Jensen Huang - Pèse sur start
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] HYPE price on Dec 12, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic co-founder pledges stock to nearly 20 million children via Trump Accounts - Quartz
 - [Petites valeurs en croissance] AZZ (AZZ) Stock May Be 17% Undervalued As Cash Flow Builds - Yahoo Finance
-- [Pays émergents] Deere: Some Progress On Volumes, But Only For Patient Investors; Hold Maintained (NYSE:DE) - Seeking Alpha
-- [Crypto] Nexo Seeks Two Crypto Exchange Acquisitions - Briefs Finance
-- [Anthropic] Time names Anthropic CEO Dario Amodei Person of the Year - Hürriyet Daily News
-- [Banques centrales et taux] Le Bitcoin va-t-il se redresser ? Les projections de la Fed et les craintes liées au quantique pèsent sur son cours - CoinMarketCap

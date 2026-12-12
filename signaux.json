@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T18:20:35.980719+00:00",
+ "mis_a_jour": "2026-12-12T18:30:36.489884+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44263.92,
+   "prix": 44259.16,
    "devise": "EUR",
-   "jour_pct": 1.62,
-   "mois_pct": -33.59,
-   "volume": 87.26870517,
+   "jour_pct": 1.61,
+   "mois_pct": -33.63,
+   "volume": 87.68603266,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3713,6 +3713,34 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "California man on day 19 of hunger strike protests outside Anthropic over AI dangers - 13WMAZ",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZ3o2bG90VVAxWnU4Yzk3RUljU19EeVJvS1JRTnBhZ0tSYk13TWRSU3JoZzN6YjZVMVVWWkZlT0FKdVJsOHZTQktZZmx3eV9WcjVtek9oS2ltM0FNOENuRkNRSHVPNjdGalBLS0prUjVwZUdFRlFRWE5TZlRqQU9OYmE1dTROamxJRXpqVEZuMkJpZlFzaUJVeGZtX0E5VzdqbUpwRUt3QjRMaW1qcHYzU3A5NmdKWWFqQjIzdU5vX0RlWUJuMVQyQWlGSkZXTnk5NkZpMmJfYzFwa1ZtQ3VHaDYxcUJFeTFELVc4VEp2VWlQbWh1bnZsVk1XQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 18:22:00 GMT",
+   "vu_le": "2026-12-12T18:30:36.489884+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "UniCredit sort le grand jeu et emballe Milan - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWlY4dE5yZkRJYVM2SWdCWGs2cnRZcDRqdG5YRnNaNGIyQTZLMGNGVm1ubng0NExEcG5ZRXp1VS1KSTZSLW1SLTNabVBpUEV6LVJIOUxGOFhEcThiYlRLVjlLQkZOS0VmS2NhWHVVb2JZaXBubExhamJ0TG02bnh3aExTdXhlX0l3aHZQanZHaE9hWkZNVU5CTUdsRl9lS00zOVM0Z19nNmM4ZnU5NUNJLVJveGFfSFJSYVlDbGFxWWU5UWhQVFpyTm56VjROMWJMN0lMTGdsY09iMUFpN2ZUWnNQOEM5YmYwYUxGYnhzUGx6VkVzR2tJZ3MyajQyZ1l3OVhncEZmQzMtaWstdDFQbw?oc=5",
+   "date": "Sat, 12 Dec 2026 09:01:00 GMT",
+   "vu_le": "2026-12-12T18:30:36.489884+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVWtRbkxnWTZiVWlzT3RWR0UxV1BXODFvNjFISzdRSmZ3MUctY0JYalFTSF9YYkRpMS1Nd1N4Qkd0b1FUdVg1X29uWDVHeVd0MDN4d2IyQTNuMHNRWTJLX1p2bFg0N0FVMlp3amNSWFc2TWxuV0taMkNha09mYnhUVlhiX290V3gxenhWTlFQbWpOYUFNLUNHSi0wbmx3M2RLYXk1OEt6LWhtOHY1aEEtSFNuTUx5N3ZrRlVfQzhrcF9pazZNZGFkbDdIbklETFJ5UFF3UTBXNWRQamxmNWNRcg?oc=5",
+   "date": "Sat, 12 Dec 2026 12:31:02 GMT",
+   "vu_le": "2026-12-12T18:30:36.489884+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbVRfTXcxUXU4UEFGWVJBZGJyQkRJc0YtMzVZeFk3RHFBcktZaWVNczl4VHdUd1VaWl9VYV9lQnhsNjlQWnMxZ3gzM3N0VlRKaDRGd3ozd2d4VUFjTnNCUmw0QlNDVVhIS0NUdU5rSXoxNWVxVTZudElBNDAwYnBqdUlsa080R3ppV3ctOWRGZkpBTF9fWTNvR2V3OFBPNXZmUlFtdC15V0hHcXJ3eHk3a3Y0ODM3MVFEOXV6LVpxb0I5Y1k?oc=5",
+   "date": "Sat, 12 Dec 2026 11:09:59 GMT",
+   "vu_le": "2026-12-12T18:30:36.489884+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic Stock in Focus as OpenAI Launches GPT-6.3 Astra and Nasdaq 100 Inclusion Nears - Benzinga",
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOFpldzZ0bFIzbEtWQlBkeWFTZHpwY0RoVnVlNlpMMmZydkdsdkNXWm5xYV9xdmlBNWtvamNkZGdVU0MzZlZqcTBwWXN3cm4tQ3dtT1BlX0hPRWlXU1lHbVUzOWZLcUxvejlZQkxUNTc4SUZqZDBsTGNkSVhnaFI1WkQxQVVic3Zya2pMNndDOWx2c1VLbEJZM0RuOFRKblQtcWpmVnFTYVE2ZmhRVjN1cU5sYTBkMTJ0V3FQWTNteGhfV0ZKOEUtc253WHo2Ujl3MEQ3YzZMUHJWTXk0UXc?oc=5",
    "date": "Sat, 12 Dec 2026 18:15:04 GMT",
@@ -6481,34 +6509,6 @@
    "titre": "Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
    "date": "Fri, 11 Dec 2026 13:45:50 GMT",
-   "vu_le": "2026-12-12T04:50:35.728947+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Facing U.S. restrictions, Beijing’s AI sector turns to a familiar label: Made in China - NBC News",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejBsSVN3V0s2WE5lM2d5ZUNWNFAybkRQb2dmZDg5NHVjV3NPWVBKZkRPRXdmTTRlSTNkclVOOUNuanNZUU5uY2t4dlF0Rnl2X2FoZHFtaXpfN0tjdkhRNklUeUpma0I4c25sWUhVSjdrNHFvSDJhVnltQmpOT28wazZkSW1Xbk1rRmFha1ZLX0tNRGkyU3IwRndPU0RIQThZTkRQVEZlcGZEcnZFdUFtUTBEQkg?oc=5",
-   "date": "Fri, 11 Dec 2026 18:00:41 GMT",
-   "vu_le": "2026-12-12T04:50:35.728947+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Fed hike: domestic buyers, resilient consumption, solid growth to cushion Indian markets - Telangana Today",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1INjh2TUtrRkkzQW1za0ZURHRoRU9GWkRuaWVNUDZhSGh1b0xRdEkwTnVCbXJoZXNoMVZEbHlGc2JWeEZKenRJdFBtRHdVY1o4TnJlX2hZQ0o0WUVMT1cxejdPZ1d1YnVrQV9Kb0V0SQ?oc=5",
-   "date": "Sat, 12 Dec 2026 04:47:08 GMT",
-   "vu_le": "2026-12-12T04:50:35.728947+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sensex Surges 765 Points, Nifty Tops 25,900 as Auto and Banking Stocks Rally - INDIA New England News",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObzZOWG4wM01qal9DckxkWUNXa01TTDJjcktCbFRJQlBJaE01eVJRbjVlLTMwQTZRSk5UakJLZmotRUhoUFFTZ2tjdi1jQWdkZGdXUlF1WmlMYjZxRUZqYnFkT09TTnp0VE9BdktKYkNod2xudkNFMXhLMWF3MzJibnltQklBaDU5ZG5IZndfeVRzQm1fYUx0c3RRRHlPRHBrVkdfSXpR?oc=5",
-   "date": "Fri, 11 Dec 2026 16:13:22 GMT",
-   "vu_le": "2026-12-12T04:50:35.728947+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Want Dependable Retirement Dividend Income? 4 Industrial Stocks Backed by Missile Contracts, Freight Rail and Trash Collection - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUXdwN294UC10WjkyZXA2bFRZazZVTW51Z2Z3MGRialg0YkhLT1drVHpVUWU3QVlrZTdiSVJJSTcxcjJDM29ubHZId3NHUTZUajQxNms0S3hfX1hZYmI0Z0RiUUQyZEFkaWR0bVpKZHM0dmJjQjE2WFA5R0t2SFdUMHU3dHpDaFlkSXJHT0FLaDlWZHhFODBHWmNzTXdSRW1Jc09WRGUzYXBGcjlTQ09qSTdlNlFrcDJDVWtEbTFWSExDenMzNV9yV2xyNkpSeDhWS3FIRHJ0NGVRSy1qV2VOUjdNTXNJN3dXNEN3WWpacWdsSFN4TXRmX0Jhci1QNS1Wc2x6bF9BejE0ZDZzOS02d3l6ckFudVpEbHVBNV90VktzTkhfMVV6SzhySQ?oc=5",
-   "date": "Fri, 11 Dec 2026 20:37:00 GMT",
    "vu_le": "2026-12-12T04:50:35.728947+00:00"
   }
  ],
