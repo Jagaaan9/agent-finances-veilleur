@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44636.74 EUR, jour 2.48 %, mois -33.06 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44743.28 EUR, jour 2.72 %, mois -32.9 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Attys In $1.5B Anthropic Deal Say Other Firm Wants Money - Law360
+- [Anthropic] Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle - Yahoo Finance
+- [Chine et Asie] US Probe Traces Nvidia Servers Routed to China - Briefs Finance
+- [Petites valeurs en croissance] Tinna Rubber Gains 2.50%: Key Upgrades and Technical Shifts Drive Momentum - MarketsMojo
+- [Défense, énergie, matières premières] Stock of the day GE Aerospace surges. Analysts tout these markets. - MSN
+- [Défense, énergie, matières premières] Kratos Defense And Security Solutions (KTOS) Stock Looks Above Fair Value After New Contracts - Simply Wall St
+- [Crypto] XRP price at Dec 12, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] OpenAI's Annualized Revenue Just Went Flat. Here's What It Means for Anthropic's $1.5 Trillion Valuation. - Yahoo Finance
 - [Anthropic] Why is CoreWeave leaving the Nasdaq-100? Its market value shrank below the cut, six months after it joined - Nacionale
 - [Rachats et fusions] Primer: Theon (THEON NA) - Dec 2026 - Smartkarma
@@ -457,10 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] “Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power - Yahoo Finance
 - [Résultats d'entreprises] BofA raises Humana stock price target to $538 on EPS guidance beat - Investing.com
 - [Crypto] Bitcoin falls nearly 7.5% in a week as death cross puts $37,500 in focus - PrimeXBT
-- [Bourse de Paris et Europe] HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris - Boursorama
-- [Chine et Asie] Youibot Passes Hong Kong Stock Exchange Hearing, Posts Cumulative Loss of Nearly 1 Billion Yuan Over Three and a Half Years - BigGo Finance
-- [Intelligence artificielle] Cathie Wood Goes Bargain Hunting: 3 AI Stocks She’s Buying Before the New Year. - Yahoo Finance
-- [Résultats d'entreprises] BofA raises Humana stock price target to $538 on EPS guidance beat - Investing.com Canada
-- [Crypto] XRP price at Dec 12, 2026 at 7am EST Crypto Prediction Market - Robinhood
-- [Crypto] Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027. - The Motley Fool
-- [Crypto] Why Bitwise Is Publishing Its ETF Addresses - CoinDesk

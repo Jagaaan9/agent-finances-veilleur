@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T16:00:35.724434+00:00",
+ "mis_a_jour": "2026-12-12T16:10:37.108943+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44636.74,
+   "prix": 44743.28,
    "devise": "EUR",
-   "jour_pct": 2.48,
-   "mois_pct": -33.06,
-   "volume": 65.85746553,
+   "jour_pct": 2.72,
+   "mois_pct": -32.9,
+   "volume": 69.95571183,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Attys In $1.5B Anthropic Deal Say Other Firm Wants Money - Law360",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdS1RVU96MzF4ODZhODdUU0tyM1VmczZpVUU4bUFveXBpOE1tQnRHWXZvanE2RXFYREdSRmJ2VnVaXzhfMmg1UnFyam1SZ1FXclV4TDFjTlMyQld3VzVCYjczRmw1R01uZHd3a3dKNnZ0UjhueEc1bkFoZHJlUU5mNUJlYVJOWmpJUE5jYUVNXzJYdzlRQzlNWTdCbUpQLXlQQ3lKQTVKWVRFZ9IBVkFVX3lxTFBYTzlIZFlISlVIN05qc2Y1NVloZlZGZDRrVkY1OHNrRzVDbjdCOC01YzkxT2ZqbEFzQUFXTXRkYnB5RHVSd1NBaEF2aEstMzZXOEcxTmdR?oc=5",
+   "date": "Sat, 12 Dec 2026 00:03:03 GMT",
+   "vu_le": "2026-12-12T16:10:37.108943+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPXzJUQnpjcFdDWk90R1UtR2xwWUhRZEFBd2JIQmNQVXJLS0RtMDBPak9YYUdhWTdwTld6cEFIcGVmTFZhcHhPRThvb2FNWnBEQWpoQmhaRmRpazNybjBLakVBeWtwaExxYzZqVHJ0ZlQzRUNaZUFGX1ZGdlRXeEVSNWxGWFB1Vkl0amxOU2NqbUtGZ1R0RWh1b2wtSENyeVNoZWt3?oc=5",
+   "date": "Sat, 12 Dec 2026 01:43:00 GMT",
+   "vu_le": "2026-12-12T16:10:37.108943+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "US Probe Traces Nvidia Servers Routed to China - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVVRlck9zOGlQR3h2S1JCdVNNSDVzSnBXVGZhUlpWZE8xZm1mWk5Zd1F4Zm5FaWxpYWtlZ3poREw0SS03ejBkeGFJNWdMVFRqMFVkRHRzNWdPVXJSRklrZS1GU09NeGt4ZkREUUo4YXRXZUwwcHRJVmJ1aTNXLUJTTW5BQm5RVVFSSndqR1RaUXdjQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 03:28:00 GMT",
+   "vu_le": "2026-12-12T16:10:37.108943+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Tinna Rubber Gains 2.50%: Key Upgrades and Technical Shifts Drive Momentum - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObjg2UkhEWTE0THJ3b1IxUWVMQTFYdXpId3lMeUNVazhzdlhZa1ExOEpETkdQN1V0a21lVWxpQzJMd0pfWnNGRlBIcWxZY0xnM2tRRkpFMXFlTndNaHp4eVgxTU1CWHdzYjB1cUhibE9FN1hCSW5TSTl5OEkyR2k5ZjRiMlRpeWVnTkluUGJzcUo5OGdoMHlFX2hlR1NuaXE4U1M5V09DWjFEUmlJX2gyZXZLNUF6WjA0R2RnVHNFQUJNNEplSjY4Zw?oc=5",
+   "date": "Sat, 12 Dec 2026 12:28:15 GMT",
+   "vu_le": "2026-12-12T16:10:37.108943+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Stock of the day GE Aerospace surges. Analysts tout these markets. - MSN",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNX2sza1M4bjJ5TDR5RDRZZllseFpnaWIwYzlyNWVBWm1xdmpRTm5xX0F5TVU4QjFMQnkzUFliZFdPQXhTRFdGQkNSOE1mQTRnZVYzX2JkOUMzMVdSTk9KLVJqbGZvblVhM2k2dG5TdDN2QUhnNUowejlnNVg1T1lESVlkOV9PdGJpT241ZlZoRWluM3NHekpjLTRDdDRibFNya0NWOGZHZ3h6LWZYV1I4MTFNakx0UERQRy1vbkl2VjdUZVotRVo0dUFSQWxJNGhhWk01RzNsMlVtYzhNY2c?oc=5",
+   "date": "Fri, 11 Dec 2026 19:30:04 GMT",
+   "vu_le": "2026-12-12T16:10:37.108943+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Kratos Defense And Security Solutions (KTOS) Stock Looks Above Fair Value After New Contracts - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbEIxUEV0QmVKT01OeFI5bVpzUTRoRGsyaUg0Szc4YkpzY1pPdm1UcWVOcWx1NjVQQmh2cFFIZ1g3WWxRU1JVajFXZm1ScjR2VEEwQ0FaeTNrQ1NYUzFRanFDMy16bzI3SFJhY2ZUd2FPZ3J3QnJGX3NCYjRzNmZvNEZ6VnE1cHZjZFNtQVdia210aXBDRmt4blRmaUw5T1NVWGRocm9KR0NuQU1zelctUUlENC1XMWlDdkVzUVNrbVk0MzRmc3ViOHN4NzAydkpDMFE4YXhzMlN6d1hUUXJaSnJCUlppYV9iWC1XSFVR0gHzAUFVX3lxTE8tdWJaX2ZjWlR1Mk0wT09kR21pQVJzUnZfTXBmTTM2eVFCRnVfeU1uUEI0V0hWcjYtekszYVdwaEx4THhsMzBQRmNZcnVocEhGeFJ6UkhmNW5rQ1EzWkt1d0dDUWtJbGNUOWhiMFVYVmtBckpUZTBFRE8zRHNUS21QUi0zeDZzYk5meGxBQWpMNDFSdF9OakRiN1B5bThGc0VnTWprVUFUQmxmb01od2dGVC1OcU1DbzlncnU1ZmRxNjYydHhTbnpBZzR0OFptejUtUVFqTlZ4TEtOYXNuMzRzX3VrV0VOdG5sU1hkenU2ZlEzcw?oc=5",
+   "date": "Fri, 11 Dec 2026 23:10:24 GMT",
+   "vu_le": "2026-12-12T16:10:37.108943+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNREdfazh0MnV6TFRoOFRfOUlFZXpyN09YazlwY2x1RkwzMU0tc1JZV0tZVEt1RFlsOUc3Yi1iYjRRMExTM1FNNGtselkzWlRKcFI1djUwVXpUbHhhZXFlLWptd3p1anJvbnVERVhUWG8teTVyaWNMQ2R0TUR5SzRHUGVEY3owU3lYdlZzemZ0UXlqQlhVVDV6VlVwRUw2M3JibVRMWGx4VXZiY1I4YVVN?oc=5",
+   "date": "Sat, 12 Dec 2026 16:05:47 GMT",
+   "vu_le": "2026-12-12T16:10:37.108943+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "OpenAI's Annualized Revenue Just Went Flat. Here's What It Means for Anthropic's $1.5 Trillion Valuation. - Yahoo Finance",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQREhEY3V6bjNoU09VbjNPZmstYk5fblZWR1YyanJLU2E3eTQtN09DQXhkWjBMSzUtWFQzMFhUaW9DaUhXZ29VWndPTjhLSWZZN21oOFRUTE5EeEplSldhSFdaNlJ1NEZCOGpxcVJ3UlQ5c2JiN2lQMDcybU5ZczZ1dTJsT08ta0xIWU40RThsa2dqOTAybWp5QW95cE5feUlwN0x2S0g0YklFWVZnZ2NiNmRMckY4QlhyYTc1bGtkeHZmMmFpSm9qRlFHd2F6a0YxUWZ4SjlCQkYzX0w3a2p1X0lwVXNvU1FwVjFsOHQtUlUzZXRTZmFqcVZWU3p2Sm5rMEE?oc=5",
    "date": "Fri, 11 Dec 2026 18:36:00 GMT",
    "vu_le": "2026-12-11T23:40:35.695833+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "REX American Resources (REX) Stock May Be 47% Undervalued On Cash Flow - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSlR1cXpBSzF6eldDRF9vNERKbTlJZXEwVXpPU3h2YnZwcjFmRi1WbGw2bDBuWWFpS3NoZ1VoWklBQVV2bFJLZFY4OWN2Z3Nnd0lZVEQ2SDh0dzhpdkZQSG5ra1VUYnlGeU9BNVFHQWxsbENOZElGUmdUTlhvVHgyTFlQbTRKNm40bHZTakNyazBZYXVMUkNqTmg3RGFXUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 22:14:21 GMT",
-   "vu_le": "2026-12-11T23:40:35.695833+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase Markets: 41% of Bitcoin options open interest expires December 25 - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOU0xZkljNlNZbUI5YmtXRjdleGFpUFVBdzVmQmloMlpuNXhZS3V4Q0RfOENObjRqVXBjek1hcmxTWkRVMXlVTWQ0OTk4ellxT3JuTFhVakVDdXdYMXFFWUJpVnBEYXdUU2E2SFJtZy01SzcwTGFpTEtPUVdBXzVHUjVyc2ExdXo1amJob1dYT0hnZldjWGZDa1VOcGlYc1Ri?oc=5",
-   "date": "Fri, 11 Dec 2026 23:01:58 GMT",
-   "vu_le": "2026-12-11T23:40:35.695833+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "After AI ate the seed funding, crypto venture faces 2027 reckoning - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2ZDUVA2bUFjZS1TZGJtUHF3SURPSVd3NEluZG9pek5QSDZ3bjVyVkJSV0prZGV6dHZ2MXdJeDlGR1ByX2R6NkFOMlQ4cU14MHdtLUtQZHhpTWVsRlEtNWNjYVhoaEFKR0Y0bHB2b3NSSEtkVVhJZl85UEhCSTB6NzRJc3RVajZXNWRYTjUwMVdzcFN0ZFNXYlh4bEl5Z2dHaTNVRS0wTHVqLWthcndn?oc=5",
-   "date": "Fri, 11 Dec 2026 23:38:01 GMT",
-   "vu_le": "2026-12-11T23:40:35.695833+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Daily Digest: Anthropic co-founder Tom Brown donates stock as company raises 'catastrophic' AI risk assessment - The Business Journals",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaEt6UVZtMkpOcDY3VkxVMTB5VGlEYzNEMkVoNk8wTE05TUJDZ3o1NW93SGgwSlpCVXB3NmVHZjlROEdGYmd0TDB5Vlp1ZktuZDZfN2VSWEVKVVNveWZsQmd2OGwwVmZhTUlVMmdRVTEtejVDTGxHcHhESUNmcmFfSjBSZlNYcHl4QjJ2U09yZW42RzduTUhXanpZN3B3b0Y0NWJYOWZ6MW5weVpfSUxzN2Zn?oc=5",
-   "date": "Fri, 11 Dec 2026 22:22:00 GMT",
-   "vu_le": "2026-12-11T23:30:36.049124+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street stocks stage partial rebound after AI-led rout - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcm5HQ0hpWVRUUmY2ZTVoTHVCd3VMZW5XRzN1RjlLTjNYZGxIU01CN3VoRklxN0N5QzNKYThNVm45eUVpc0JDbUkwZEtGVThUYXp1V3JIcmZIWERHOVh3UmNRUWQ2NVhtOGJmUnQwU2I5alhJMXZTUTJfM0hEWXJMUVZIcGlvTWR0NmhKZ0oyeWxMZ0FkYXJDZUJzeEp3U1MyWXc?oc=5",
-   "date": "Fri, 11 Dec 2026 21:38:20 GMT",
-   "vu_le": "2026-12-11T23:20:38.096202+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes terminent en baisse - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUlR4SUZGVi1qa091OWNkakYyMVprRWRNRjd1QXBuamVvUUZnYTlGalFVVmRXUTA5RW5nbVBwaXZPYVktUE1XZzdaeHoxdUZIUlA0ems2aTdGM0tjWDl3c0VoZ3RGcDFpZHBkUWpRS0E1S3ZEOVUxbEVFZTg3MDVCN2JTTE5RNEN3N3BsQnZHMjZ2MlpaVWtuVGpmVWJxaFpqc0o3ZldmNVluSXNFcG9ORXF1TDhGRDdnRXROM1NNT0FwdTVJT0xJcXZZa08tT29SNDhTLVdBTTJNUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 17:17:00 GMT",
-   "vu_le": "2026-12-11T23:20:38.096202+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNGN5VXRxT0dQWFNISjJ4ajJJRS0yT0k5Wjkyc3p0Q190VUJCdHhWbTN0OEJPSmdNcnQ0VGlCM3Q5R1dJVTZubkNXRnM4TWVWZG5SbXdVcmtyLUlKamdFZHI1aHI5Z2Zwa1dURnBKQVFZYk84NlBkRkpUQTFheHpiRm9veTFCWGVoeG1YLW1taXh5NFgyOVR6OWV5ZmVYTURIXzhiRFBMbTJ5cVRsOVUwQ3JqVExEZw?oc=5",
-   "date": "Fri, 11 Dec 2026 17:28:00 GMT",
-   "vu_le": "2026-12-11T23:20:38.096202+00:00"
   }
  ],
  "erreurs": []
