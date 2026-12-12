@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44116.25 EUR, jour 1.28 %, mois -33.84 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44260.59 EUR, jour 1.62 %, mois -33.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Samsung and SK Hynix Shares Tumble After Wall Street’s Tech Selloff on AI Financing Concerns - Yahoo Finance
+- [Chine et Asie] Beijing Moves to Bar Humanoid Robots From Stealing Hearts - Bloomberg
+- [Chine et Asie] 2027 WAIC HONG KONG Global AI Conference Explores Industry Trends, Fosters Cross-Boundary Collaboration - The Globe and Mail
+- [Chine et Asie] Tech stocks lead Asian rout as AI funding fears grow - Kuwait Times
 - [Chine et Asie] Sydney gets a rare glimpse inside China’s AI industry - Capital Brief
 - [Chine et Asie] Bank of China Group to provide 120 bil yuan financing support to Malaysia over five years - The Edge Malaysia
 - [Crypto] HYPE price on Dec 12, 2026 at 3am EST Crypto Prediction Market - Robinhood
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Nvidia's leasing plan could slow AI chip sales, market expert says - Reuters
 - [Petites valeurs en croissance] Vontier Corp (VNT): Improving Operating Results and Healthy Demand Drive Addition - Yahoo Finance
 - [Petites valeurs en croissance] Indus Finance Ltd Surges to All-Time High of Rs 335 Amidst Strong Multi-Year Rally - MarketsMojo
-- [Défense, énergie, matières premières] Bank of America Warns Apple, Walmart and Costco Investors of More Pain After $4T US Household Wealth Hit - International Business Times UK
-- [Crypto] XRP price at Dec 11, 2026 at 7pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong - Yahoo Finance
-- [Rachats et fusions] Mobix Labs terminates merger agreement with Vision Aerial - scanx.trade

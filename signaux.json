@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T07:10:43.385687+00:00",
+ "mis_a_jour": "2026-12-12T07:20:35.597933+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44116.25,
+   "prix": 44260.59,
    "devise": "EUR",
-   "jour_pct": 1.28,
-   "mois_pct": -33.84,
-   "volume": 19.19384194,
+   "jour_pct": 1.62,
+   "mois_pct": -33.62,
+   "volume": 19.54380201,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Samsung and SK Hynix Shares Tumble After Wall Street’s Tech Selloff on AI Financing Concerns - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGZ0MWF1MGZud0FCLWVGRlVJX1M1OU9tQmhEaDc5V1lsazdIcU9pZFdkeG40VTVwMHVyUUVvRFFfRElXQzk0NHgxMVdSN0llellUV2FROVc2Njg0azZXSjVUbnhBbEVyamQxUGo3d0JtUlJFbldrR3RsSFdPZklHNXdXenl4dVJMdmpJdWp5VDJZb0trRnpJTDZiUQ?oc=5",
+   "date": "Fri, 11 Dec 2026 17:13:30 GMT",
+   "vu_le": "2026-12-12T07:20:35.597933+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Beijing Moves to Bar Humanoid Robots From Stealing Hearts - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNThLekZVN19DSW5yT2JSM1BnVl85Y3dQTHA3LXpXYUVrTGNCaDd5OU1RdmpyWXhFRWRteUN0Uzd6NWRZUDl4Rmd3VlFVQ2lPTTRGeUxMY3RwT3VkYTl5b0RzdzZ0c0piUlNzSXZVcTFUZUtyTlZPRXVUZWpkLWo1OGEzdlZoTVJyMDQwU2RKZWNxNDhobWhuVVR3SW1MMEEzSnh3SHYzckJSU1Q4akhXQlFMNXRJdjEzU2s4VEttQXJKckFFQ1Jr?oc=5",
+   "date": "Fri, 11 Dec 2026 23:29:49 GMT",
+   "vu_le": "2026-12-12T07:20:35.597933+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "2027 WAIC HONG KONG Global AI Conference Explores Industry Trends, Fosters Cross-Boundary Collaboration - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM0QxT0dHNlJpZFpNZERyZjg4UUFvUEFrUks2MXJsa0xGaENoQjJvMVFzTUdUV29pQ2wzNjJKckM1V0t5YmIyaGZUcGpLNDRHOHhWRnh1NXU1OHFadHcybWo0bVhzbkdBdHJZYWx3dkQtQzlibDZXM2ZZa3hRM3Zaa3dKcUp1N09UaXV6b3pvM2tnbTBNdm1pLWQ0MnB4RHJ2U3BBdUx5aHdMZEZ0SFNhQjRjOElKazhZVFprWXFlSVdqVzlzVHNrNnVxVklqa19JOVVWd0hDOUc4WEcxam1KXy1FZnBkNGVCMzhVMlFLeHptNy0tQXNwZkJ6eWJESWk2MFlkNFVleVE4NFJOdlJZaw?oc=5",
+   "date": "Fri, 11 Dec 2026 11:31:30 GMT",
+   "vu_le": "2026-12-12T07:20:35.597933+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Tech stocks lead Asian rout as AI funding fears grow - Kuwait Times",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTk1mSjA0UWFzUE5qQ1lIdmVOU3RiZkU4aEtWZUpSMXBDNHZkRVdyc3lIWlhCZDlhVFJVXzB2dEJBT09Pa2tldlVrbkIzc1p4RmRRa2ZyaV9UVE9nVWhWTGVFeWc5T09uZ09obzh0SnVSVzdWT014TEpqd21aR3pOY3RJTHJfSXFxZTFHUkhiNEh3ZlM2NzkyYjVaQTRLWjRrVFHSAaYBQVVfeXFMTkM5LXV3c0hTME1hbmRjYkFNUmx0Yk1waUw3WVh0eFdaVklVYWZtNnRTdXVDUVZjTldsQWFqdVg2cG80b3pRR04xbkQ2bGxMcnd4a2dLaTgyNHB3MmNOQlg4Q09OX2ZtTzVsVzNmdHI1N1RjdksxMGJCNjBhU3F3ZERhNFFvX2VNYjJNS3BqWE5WNmxETEgxRHNFR3BLaWdVN2JhazhJQQ?oc=5",
+   "date": "Fri, 11 Dec 2026 09:21:08 GMT",
+   "vu_le": "2026-12-12T07:20:35.597933+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Sydney gets a rare glimpse inside China’s AI industry - Capital Brief",
@@ -6481,34 +6509,6 @@
    "titre": "AGENDA DU 14 AU 18 DECEMBRE: Après la Fed, c'est au tour de la BCE de monter sur scène - ABC Bourse",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVdzREFIRHgwMDg0c291WGZQd3pKWGlBZi1NNnhBTkNtM3JjV1RNU3RXNDd3OEJvclp1UUxWakZWWVVuVFhLVFNXZHZ4ZDg0dzl0NS1YT0xaNEQ5M2ZkNm1Wb1U5NWd2eGYwYkZqR3hvT3FDRlpWUS1UTkVBRU96QkQ4LUM0OWI4NjVheUJkVGpBeUotV0J0WkFkaFFSZ19BbVJrWjduLWV3NGFiSC1RVWdjMFFHR3pIOEY0?oc=5",
    "date": "Fri, 11 Dec 2026 15:53:30 GMT",
-   "vu_le": "2026-12-11T16:00:37.364298+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Goolsbee (Fed) : l’inflation est « au mieux à l’arrêt » - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS3BXa001NXU4cFhHVnZqdGs4dlgtTlNUNzhQWnIwUjg5bnEwYWVCcjlSMVp2dkI0UjJvOGVaX0hPNm9lUV8wMUk2ZW5sTGhPOFBFOW01Tms0TUlHREg4Z2hnSkdnaXVMQWdBc1F2RDh6RjlQcUJmdU96S1FJcFZ3TklUMzQxWHhPM0pnTkI3R0FHUWR3Z0xIR0hPLVZvSEhqZ1AtQnNqX09jb1lMTzdiOA?oc=5",
-   "date": "Fri, 11 Dec 2026 15:49:40 GMT",
-   "vu_le": "2026-12-11T16:00:37.364298+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stocks Close | Three Major Indices Show Divergent Performance This Week; MINIMAX Cumulative Gain Approaches 50% - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdC0zQlJENWV6OE5SOXdJUTVqc25abzhXX2RXdVJiUHRqZzhPZXZrNldLdlF3MDJhd2k4Ql9GdWtqOHM2alRObjVYbExmQWk2R2p5LTdPNmRZbU5jenpGN1lXNTB3U3lpZGVnMDJQdXJzWGxOa3g0dFRjWDdJU1MzLXIwS2cxR3k5Qm9DeWxhNG5SdnFwS3Z5UTZTU0V0Rk04TmI2cFZONG14MHNZMlJaUmh4NA?oc=5",
-   "date": "Fri, 11 Dec 2026 08:51:10 GMT",
-   "vu_le": "2026-12-11T16:00:37.364298+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "A42KY4 Stock Price and Chart — LS:A42KY4 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4UGtyaURBRmFEcC1IQ3B3VjNvd3AtWDdqWWNYR2NEU1doVTF3NnNHbjhET3JJa2xweFZLaWRSQThUaXdvVlRzdjZfdTlJbU96azM5Y1FQUmVGdw?oc=5",
-   "date": "Fri, 11 Dec 2026 14:32:01 GMT",
-   "vu_le": "2026-12-11T16:00:37.364298+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "This AI Infrastructure Bottleneck Will Get Bigger in 2027. 1 Stock to Buy Hand Over Fist Before It Skyrockets (Hint: It’s Not Micron or Sandisk) - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTm1EaFRHWGEyaXNWd2xrUXJyU1VJalVaVDJmTko2Z1k3MjZ5T0c2S0E3X05iX2p5U2lkT0pGYnNJX1dHaXlYRm50UEZEeGtCVWV5c05fVER4RFBZdHVMVWxiTnptVmRJRTJzc3dyMFhjTW1WODJGWktPaklXSE5pbGZUUzBPYU14QThtRVJONlRSY2tqU1V0SXFXRHhxYzUzUjB6SlpjbnB3SGFJRUphV1V4bV9ZbEhYWmJ3dzNDYw?oc=5",
-   "date": "Fri, 11 Dec 2026 14:35:00 GMT",
    "vu_le": "2026-12-11T16:00:37.364298+00:00"
   }
  ],
