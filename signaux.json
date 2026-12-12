@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T02:30:39.380207+00:00",
+ "mis_a_jour": "2026-12-12T02:40:35.344130+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43987.59,
+   "prix": 43920.17,
    "devise": "EUR",
-   "jour_pct": 0.99,
-   "mois_pct": -34.03,
-   "volume": 12.46972742,
+   "jour_pct": 0.83,
+   "mois_pct": -34.13,
+   "volume": 12.55945478,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "The PNC Financial Services Group Sees Loan Growth, Holds Guidance as AI Payoff Nears - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdXpNalUtWUdfa2lkRzZ1TXdaWjBtWnVYX002UU9QUnQ4Z1BldW5JUldsWF9ZVkk4WUtvNTl6UDZXTjFTTzBUV056NmcxRVpkSklVT2lCMjNhTG8wdGliYjNwRWZVUzQ1VHlVSzRGbWcydjRGbHBWX0doc2xOSlZ1Q1NHQjItRWUyWFRuQnVhZERxVS1seGRPOEJWWE12Z2VWb1ZHZXF2ZzItM3FE?oc=5",
+   "date": "Sat, 12 Dec 2026 01:12:00 GMT",
+   "vu_le": "2026-12-12T02:40:35.344130+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Government Cybersecurity Stocks Facing New Scrutiny After State System Hacks - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM2VYX3dOXzE0WDdNOTVpM0JXdi1GdWtBQ3RpMlQ4b3FTYWRlVkxZLThFUjk0N2h2dzRCbi1ONzRoX0JsdjBjd0N1TzJObGZqNHZ4cjlyR3NIeVFGNEcyUnlXYi1rLWwyVkdkcy1laUh2U1laN0xVTnFFdkFkYTgwTVNyRFpLYi1sdEJKNTdJdUp0WlUzM1FFbmFpNkdkdk1leDJVMlVFUjZKMWZUQUJISEJR?oc=5",
+   "date": "Sat, 12 Dec 2026 02:11:00 GMT",
+   "vu_le": "2026-12-12T02:40:35.344130+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - The Business Journals",
@@ -6496,20 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSTZhRktqaWxaMld6WlREcl82R0JpanQ3Q1pqWXZSQ0pubDlIUlVoQV9HUDdLNnVQandFbWpKT2VORFo3b1o5UVFNZk9aVHJYQmJydDNhczhGNl90Q094a1kybjdieW5sTzVEVmQ0QldZN2NPU3l2cjU1aGl1VXJqTHNOaUhyTEJvdXJvX19kLTdhdHE2dmo4aElEd0hVZi1aZzdkMHYtQmx0TW1LVkFN?oc=5",
    "date": "Fri, 11 Dec 2026 14:15:43 GMT",
    "vu_le": "2026-12-11T14:20:37.746012+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock At $116 As Its $44.6 Billion Builder Pauses. Buy Or Sell? - Trefis",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTnVBelpfSElXb1YtVzBtUG94YWppYkI3SkduQmlFc0NreWJGQTVVc0tOMkRwS0dXUkxhZXB5T3NyT2M4VWJ5TVA5TkV2SmhxWHRRcVR1WEdlZ25QaXJ2Rlc5YjB2VDRxR3kxVHpvUkZxVDhuaThfeWhEQjdDN09kb2hwcnN3Wkw5YTNVNU5Ua2pSeTlNNDNBTVg2am5mdUV1YllYdXdGMDl3aERmNzRjTm9TQ3dVeWJMS3U0bjlOcDAtSENYV2pfRw?oc=5",
-   "date": "Fri, 11 Dec 2026 07:36:15 GMT",
-   "vu_le": "2026-12-11T14:10:42.616591+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stocks Midday Review | All three major indices declined, with the tech index's losses narrowing to 0.27% - 富途牛牛",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSFpUb2wtTGtud2N0WkVsbUhpdk8zSkJ2LVByTWRDREFUdS1uRmhGMEZBemFYbGpJWnUwOVM2c0NjVW5xLXMwM2UwMmFNT19GSEF3QVJEVE9OUUh0emtDMjJtQUJUSk9Gc2ZrVTQ3SnIweTZ2eEktcmVOSUFwVXBjTE1xdWxjU1VFNTFxUnZNbEduWURBOVNGWWhHUEQydTBUaFNkWDJZd29JUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 04:07:09 GMT",
-   "vu_le": "2026-12-11T14:10:42.616591+00:00"
   }
  ],
  "erreurs": []
