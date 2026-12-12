@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44043.14 EUR, jour 1.12 %, mois -33.95 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43926.32 EUR, jour 0.85 %, mois -34.12 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - AP News
+- [Chine et Asie] Nasdaq Golden Dragon China Index Jumps Over 2% as Popular Chinese ADRs Rally Across the Board - BigGo Finance
+- [Crypto] XRP price at Dec 11, 2026 at 10pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 11, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic IPO reportedly guided toward top of range, with market chatter about a roughly $1 trillion valuation - Digg
 - [Chine et Asie] Global markets fall on US inflation and tech stock sell-off — Anadolu Agency - UA.NEWS
 - [Petites valeurs en croissance] Axis Capital Holdings Ltd (AXS) Stock Down 4.8% -- Now Undervalued? GF Score: 86/100 - GuruFocus
@@ -458,7 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Hong Kong Exchange proposes merging GEM into main board, adding new chapter for SMEs - China Labour Bulletin
 - [Intelligence artificielle] Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up? - TIKR.com
 - [Intelligence artificielle] Did Nvidia Just Change Its Business Model? - Barron's
-- [Petites valeurs en croissance] Is MongoDB (MDB) Below Fair Value After Its Customer Growth Slowdown? - Yahoo Finance
-- [Petites valeurs en croissance] EnerSys (ENS) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Défense, énergie, matières premières] Space Industry News And Top Aerospace Stocks - Investor's Business Daily
-- [Intelligence artificielle] Nvidia to tackle chip smuggling by leasing advanced AI chips to regi
+- [Petit

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T02:10:36.611881+00:00",
+ "mis_a_jour": "2026-12-12T02:20:41.279686+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44043.14,
+   "prix": 43926.32,
    "devise": "EUR",
-   "jour_pct": 1.12,
-   "mois_pct": -33.95,
-   "volume": 11.5256583,
+   "jour_pct": 0.85,
+   "mois_pct": -34.12,
+   "volume": 11.69065658,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - AP News",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
+   "date": "Fri, 11 Dec 2026 21:47:00 GMT",
+   "vu_le": "2026-12-12T02:20:41.279686+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nasdaq Golden Dragon China Index Jumps Over 2% as Popular Chinese ADRs Rally Across the Board - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJSm1GYk5OaElMc2V0b1FpZi1hbDc4N1lQbjUxak5zQS1aaHpmRURWY2ZRZzJCWHpRY091QWVEbFFtQVBzSHhWYXRKWU9UWGtNckxWcmZZZDVESnBlVXptV3NTZEhMTHlPaFpVQV9iWTdlcmZ3ZEE?oc=5",
+   "date": "Fri, 11 Dec 2026 17:25:00 GMT",
+   "vu_le": "2026-12-12T02:20:41.279686+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 11, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVzB0TWk4dXd5UUpBZUVxMWNLcWlQWVR2YmE0dDExdHFQTEl3aVZWWXRtLUNiRzZOeVE5QVA5aUFJc05pMEpxMm1qM3JMUzVBWDVLQ0hydy1uRzRwZVRLQWRRYVBRZGdQR0xacUFlc00zRU0xY1RtekVlV0MwdERwSnlKdC1qM1NMOVNMYjJtcE1qNFB4ZDBTVmdjSmYwbDNVUUpLVWJranZkalhtOXVN?oc=5",
+   "date": "Sat, 12 Dec 2026 02:14:35 GMT",
+   "vu_le": "2026-12-12T02:20:41.279686+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 11, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTmlvNjVuVUdMUkZQWlFXVktDRjZ6RHFBTEtBT1lPY1E2UzIzRGwxODF4MF9LTDljQm5aUnQtaWhtOThESC1mY1R5OEFlMmNVRXFNY3BBUmJQRS1qcnhvZDRUS1RqQ1hXOW1VRmFhcndFWHRvbjlHTXJ0ODEzSHdmdzc0cTJpQnVWZ3VacFJWOVd1THA1M1VvamM4VDUyTmg5VVVORlF6UXNJbzIwU2VF?oc=5",
+   "date": "Sat, 12 Dec 2026 02:10:36 GMT",
+   "vu_le": "2026-12-12T02:20:41.279686+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic IPO reportedly guided toward top of range, with market chatter about a roughly $1 trillion valuation - Digg",
    "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBLVUxpSnpRYjZVZUJnYk13bTNhRlhRZldST2lHeFF6RGZEUFcyWVBoaFZEcnViRl9ZYnpnendJUUFtZw?oc=5",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeld1Y21kb183MDlNQnFtRkZBekFpNW5WRFl3MFBtWDJETGF1UVUwSm43Rnd4VmpkdGd5Y01RWDc2U0g5cmNRaHNSVEN0dzU4SEZaalN0NlVFVXhFVk5IbjBvaHllOXZCUmphVEZkM3Y2aHZrMVJISVJvV01Za3cxNmpYVDFJRVJOWGRLblpNam85RllM?oc=5",
    "date": "Fri, 11 Dec 2026 12:32:00 GMT",
    "vu_le": "2026-12-11T14:10:42.616591+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Cathie Wood Goes Nuclear, Loads Up on CRISPR and Defense Stocks for Third Straight Day - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWFRKQzk2LVJKRG5ORkJPSklaZEF6S05oZUZWVVJYR2wxZjBUVG11NFMyZk5xMTRpSWU3Zk9GN2J0VS1SaXFjSHZNZzNYNlpITTNJcHhNY05mRE1Hc2FmYWF3OW41WkZtSVcxTnhvRlUteWo1eVdTbVctMXdmZDU1bGJSYmNlOXNqNmRDN3dtOFFBTFMxS1BtdjRuUEQtWnFMU1lUV3FtRzc2dW9rcDJiZTd0VUs5TkZEbDhCTDh1YnE4NkxWOHBHdTcwNHp4THI3UUdaUFd0bTZZRl9Q?oc=5",
-   "date": "Fri, 11 Dec 2026 13:00:06 GMT",
-   "vu_le": "2026-12-11T14:10:42.616591+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "2027 WAIC HONG KONG Global AI Conference explores industry trends, fosters cross-boundary collaboration - USA Today",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPSE43M051RS14aWZlUTk1bWxNQUVhZENvTkZmSnRwdWs5WTBYZWEyeXUwQjN1cDl3OFUtQWNLM2YzZXl4RDl0RUd4R09UY1lWYXlmTFJORzNGcHp6c3hDcXJvX1RXb0YxODlaelUxd1kzamg4cjNvNnFWZk54MDNpbDEyWGdVX2VodmxnVmY3elVrYUJQSEdlVnY3ZzQwOWdhRWdBR1lqVXdBNjZyeE5ZSHBhWGJIci1MN2ZGRlZVaFZBZ3pmZlhiZ1ZobXBoMXVWVTZjRlFwcm9NbHlmeHo3QjlxQ1BFaW9yc3F4RQ?oc=5",
-   "date": "Fri, 11 Dec 2026 12:49:04 GMT",
-   "vu_le": "2026-12-11T14:00:36.906309+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Tel Aviv stocks fluctuate after Eisenkot becomes Israel’s new prime minister - IntelliNews",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUlQ4TUtNWWRremhBZDhDTHhnMVJQUTUyMzNWSTlsLVhpRHlCUG52Q2FQY0dFNWFmbmNmeGdZRzRLSi13SXpaclRXTmdkNDN2WndRTTRGSU96SVFRWTZwaHEyNE14N1FoRWVpaUtMVHl3NE50TXA5bGlrbHhadWxvcXdZRzhMVXlOcXdCZEtVRThkUVhpLV9oRUFyV1QxT1B1Qi1qeTBZcw?oc=5",
-   "date": "Fri, 11 Dec 2026 12:30:34 GMT",
-   "vu_le": "2026-12-11T14:00:36.906309+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Robinhood event contracts increase 117% as crypto trading volume nearly halves - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVXhRc2FrVlJHZ0JEVUFCNjVyODBONnpVelFIeGR4Z2t0WmVZSVlRdTZxa1I0TFR0OG05Wm9VOGROTlV0N09MdGZRUUVqSHYzYkI1MkptcVlMY2dGdV9fZlBpdHNieEsxQXlMSnBubm0wTE5mN19uMTdUaWc0YTFwTm5ISzFyTXR4TXhkMUY1MWNiOVdvMHhDX3gyZmtiR3djYzh5T1NJQU92RGgwcmFuSjlTa1dHcktELUF5ZjR3cFl0cXFwNGs3SVV2SUo0aTN4dm1MUDM2cTE?oc=5",
-   "date": "Fri, 11 Dec 2026 13:15:00 GMT",
-   "vu_le": "2026-12-11T14:00:36.906309+00:00"
   }
  ],
  "erreurs": []
