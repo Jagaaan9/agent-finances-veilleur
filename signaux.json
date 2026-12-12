@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T07:30:40.952070+00:00",
+ "mis_a_jour": "2026-12-12T07:40:40.143452+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44172.9,
+   "prix": 44140.59,
    "devise": "EUR",
-   "jour_pct": 1.41,
-   "mois_pct": -33.75,
-   "volume": 19.77707535,
+   "jour_pct": 1.34,
+   "mois_pct": -33.8,
+   "volume": 20.13117694,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,27 @@
  },
  "actualites": [
   {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Saba Capital Management, L.P. Adds to Gabelli Ellsworth Growth & Income Fund Ltd (ECF) -- Shares Look 42% Undervalued on GF Value - GuruFocus",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTVBTRlpyOTBaUFR6cFI0eVpCYjM2WlZPUzl5dE1GZDd6QmMxbTZMS1VrWTZzekpnRnllbjZKWFBxdzRXN3NhUUVMOHJaUjVucUZ3bmtEZU9UeGhQcy1sWW1SaS1jVC1RYjNIc2xXWXhjY3UwLVJ1YmJPVzU1eEFMU1haNHhlS1o5VVlqT2lZaDdSMG5hLTJqM0RzQ0p1UzR4SzJ4engxWWdxOHJ0UFZkNThrYUFwYjgyYlpXTlc4QW5HUVBfZS10VHEwdFptZ3RLa0hhbW9PX2hfaDV5aUtDVVZJckFjVDMwRVdQcW5B?oc=5",
+   "date": "Sat, 12 Dec 2026 03:05:19 GMT",
+   "vu_le": "2026-12-12T07:40:40.143452+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Mainova (DB:MNV6) Stock Could Be 15% Above Fair Value On Dividends - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1BURFE3WjdGek1xWEpYTmZueWUyN1lIS3JDNkp3ck1BN2dZXzlycFB1cjZ2MDh1MEIxVlZqYmdKSldqLWNzWGNfTUVhN3dmdkRtNjRuc2tiWDROMWxvZnRtamQ5Q1lyYkVpZW1tMm9Wc2V0MjgxejdkeFA3WWN6WUhtUXdwZHpzOXpKX0g5VlVXYnpvYzhB?oc=5",
+   "date": "Fri, 11 Dec 2026 22:13:48 GMT",
+   "vu_le": "2026-12-12T07:40:40.143452+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0tqdnBaNW5VemxoMTE2SnpXdXZfYkxHTUNEQlpKSGhfMG84TXRpZ0tkczV1NDBNZUhPWEE3dkRkd3FibVN6Y2NEeUR6cjc3NzBSWGZMSmNrdzVHX3FyY2Q4NTJmQmZtTjdMejl0X0dYZVBWZm5kZU1oTV9pbTBIQy1yUmJWWHVPOXdnWDNUdw?oc=5",
+   "date": "Sat, 12 Dec 2026 06:22:00 GMT",
+   "vu_le": "2026-12-12T07:40:40.143452+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post",
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXTSAcwBQVVfeXFMTk85YndrS2xKX2NoQ3k1bWFHY09HVzN2VGU5R0oxNlZUcEg2bjdHR3IwRElkbkYxUGRJaHJhTExSUU9rYkdCYXBFWmlIUmtTTkNfWmk2SUFXZFR0eGRad2hxejY5VF94ck1pMnB0bXJxbldsV0tkX0VQM2g5UlZtdGlvWlMtRHo0TWlYdnpQMVBIeXlqV3V2SkFRU2NadHVycUk1WkRaRVZ3MUNlS3ZzTVExMTBDUERDdFJnOHJhX01EV0xkOGVBTFRxUC1K?oc=5",
@@ -6489,28 +6510,19 @@
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR21NMGJrTEdBY0wxNHY2bWViYzQxMS1tQnRIX19XaEU5a09oZzlFN0FWenVMMDhveHZTU0VZZnpZSTVnanZoMTFHd0pSRk14Rmp4OGhOaUNqZWg3c1J2bVZMUGtkbENZRkN1eTllM1FsaTRxMUJyU0FVM2hoX0VOYUY5YTVjWTd6eDU1Wg?oc=5",
    "date": "Fri, 11 Dec 2026 16:00:43 GMT",
    "vu_le": "2026-12-11T16:10:44.324867+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le patron d’Anthropic, Dario Amodei, « personnalité de l’année » de Time - J'ai un pote dans la com",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4Vy14SVRTanNqT2IzNC1zYlpCeWFqSTFRMWhaaUFjLWMxWnFDOGVTMG52WF85bTV2Z1gzWExPYXo0Q3RDSGhlMXpYMnlBNjRBYjItQ2VNSkVLUkRRalVBZ1dROWdqWEpQTDhfUGN5LUt6RkotRUhwcDBmZGhaTEk?oc=5",
-   "date": "Fri, 11 Dec 2026 11:48:08 GMT",
-   "vu_le": "2026-12-11T16:10:44.324867+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The Stock Market Selloff May Only Be Starting - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdkJ4SU13dzBQUjVnT3VuT1h5ejZpbG84b1FoU0lNQzA2ZXVoajAwUXJHYUFNV0t6QTYyVEJvOFJFd0JnbjYzRzc3Um53M1hrczhDV3NOUGVSTW9KSURYNE14NXFYS3dkdG1KaTlTODlLUkRaSzd2dXRyMkZsNW1pMno3LUhxQ1BkdkpFMW15VQ?oc=5",
-   "date": "Fri, 11 Dec 2026 15:58:53 GMT",
-   "vu_le": "2026-12-11T16:10:44.324867+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Goolsbee (Fed) : l’inflation est « au mieux à l’arrêt » - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlBIWUpIaGJFWEhsTGprV240SWR3SnUtNnNZTWdtWHRobUR0bjhDQjhxbWRsMmxXVG1XUnlJQ1BFUUNaOFlYYXBRWHNrZ1FRMXM3TXFGZ0VfVW9WVTNfR0kzYWROdmJqNHJuTDNkOV96a0tzdVNMUkpSS1dLMV93bXpqVjhtT0IteUw0d1BjNDRlXzFDbFdoY3gwMF9UOVlKVDBmbkwtZjBaNG4wOWJJ?oc=5",
-   "date": "Fri, 11 Dec 2026 15:49:40 GMT",
-   "vu_le": "2026-12-11T16:10:44.324867+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 503: Service Unavailable",
+  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
+  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
+  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
+  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
+  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
+  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
+  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
+  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
+  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
+  "actu Pays émergents: HTTP Error 503: Service Unavailable"
+ ]
 }

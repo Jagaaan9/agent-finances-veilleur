@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44172.9 EUR, jour 1.41 %, mois -33.75 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44140.59 EUR, jour 1.34 %, mois -33.8 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Petites valeurs en croissance] Saba Capital Management, L.P. Adds to Gabelli Ellsworth Growth & Income Fund Ltd (ECF) -- Shares Look 42% Undervalued on GF Value - GuruFocus
+- [Petites valeurs en croissance] Mainova (DB:MNV6) Stock Could Be 15% Above Fair Value On Dividends - Yahoo Finance
+- [Crypto] Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security - Yahoo Finance
 - [Intelligence artificielle] Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post
 - [Rachats et fusions] Destination XL urges shareholders to vote against merger with FullBeauty - TradingView
 - [Pays émergents] Why Nvidia, AMD, Intel stocks are rising premarket after Thursday’s steep sell-off - Invezz
@@ -460,7 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Deep Tech & Défense : D.A.T.E. fait son entrée en Bourse - Bourse Direct
 - [Petites valeurs en croissance] REX American Resources (REX) Stock May Be 47% Undervalued On Cash Flow - Yahoo Finance
 - [Crypto] Coinbase Markets: 41% of Bitcoin options open interest expires December 25 - PrimeXBT
-- [Crypto] After AI ate the seed funding, crypto venture faces 2027 reckoning - CoinDesk
-- [Anthropic] Daily Digest: Anthropic co-founder Tom Brown donates stock as company raises 'catastrophic' AI risk assessment - The Business Journals
-- [Marchés mondiaux] Wall Street stocks stage partial rebound after AI-led rout - Yahoo Finance
-- [Bourse de Paris et Europe] Les Bourses européennes terminent en baisse - Bourse Direct
+- [Crypto] After AI ate the seed funding, crypto ventu
