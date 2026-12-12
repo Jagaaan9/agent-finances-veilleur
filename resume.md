@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44282.55 EUR, jour 1.67 %, mois -33.59 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44335.22 EUR, jour 1.79 %, mois -33.51 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,14 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris - Boursorama
+- [Chine et Asie] Youibot Passes Hong Kong Stock Exchange Hearing, Posts Cumulative Loss of Nearly 1 Billion Yuan Over Three and a Half Years - BigGo Finance
+- [Intelligence artificielle] Cathie Wood Goes Bargain Hunting: 3 AI Stocks She’s Buying Before the New Year. - Yahoo Finance
+- [Résultats d'entreprises] BofA raises Humana stock price target to $538 on EPS guidance beat - Investing.com Canada
+- [Crypto] XRP price at Dec 12, 2026 at 7am EST Crypto Prediction Market - Robinhood
+- [Crypto] Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027. - The Motley Fool
+- [Crypto] Why Bitwise Is Publishing Its ETF Addresses - CoinDesk
+- [Crypto] SOL price on Dec 12, 2026 at 7am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Tom Lee Drops Bold 12-Month Forecast for Tech Stocks - Yahoo Finance
 - [Chine et Asie] Chinese AI firms halt IPO plans after Shanghai party chief's downfall - The Standard (HK)
 - [Chine et Asie] Asian shares sink after inflation report sends US stocks tumbling - WHEC.com
@@ -456,11 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Nasdaq Adds Anthropic, General Motors, Hilton, Kimberly-Clark, and Medline to Nasdaq-100 - TradingView
 - [Chine et Asie] Canada household debt-to-income ratio rises to 175.6% in Q3 - China Labour Bulletin
 - [Rachats et fusions] Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise - ETLegalWorld
-- [Pays émergents] 'One extra time zone': PM Modi's relatable IST and WhatsApp joke strikes a chord in Toronto - The Economic Times
-- [Pays émergents] PM Modi connects with Indian Diaspora over masala chai, filter coffee & maple syrup - The Economic Times
-- [Défense, énergie, matières premières] iShares US Aerospace & Defense ETF (ITA) stock price, news, quote and history - Yahoo Finance UK
-- [Crypto] HYPE price on Dec 12, 2026 at 1am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic IPO targets around $1 trillion valuation, half the $2 trillion once whispered - investingLive
-- [Banques centrales et taux] Bourse : quand la Fed les détruit toutes, Paris résiste - Le Revenu
-- [Résultats d'entreprises] US stock futures fall as November CPI cools; GME down 14%, COST up - scanx.trade
-- [Défense, énergie, matières premières] Robeco’s Joshua Crabb Says Korea Stocks Offer More Than AI, With Defense and Finance Also Attractive - bloomingbit

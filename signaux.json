@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T11:00:36.846181+00:00",
+ "mis_a_jour": "2026-12-12T11:10:39.688743+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44282.55,
+   "prix": 44335.22,
    "devise": "EUR",
-   "jour_pct": 1.67,
-   "mois_pct": -33.59,
-   "volume": 37.86393811,
+   "jour_pct": 1.79,
+   "mois_pct": -33.51,
+   "volume": 38.82214723,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,62 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+   "date": "Sat, 12 Dec 2026 08:57:19 GMT",
+   "vu_le": "2026-12-12T11:10:39.688743+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Youibot Passes Hong Kong Stock Exchange Hearing, Posts Cumulative Loss of Nearly 1 Billion Yuan Over Three and a Half Years - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00MmpndHI5YXNCcHBhN2RCTVA2NEhMLVkxVEgxRlJtcWpfanQ5SE9PLWdwa0xPUy1rWExzR3BlVC1oYWlYamNjSHIxTWNtUG1nUjRkemJqSGtCZ19lVXYyUWJ0d2VRdjF6SHkycmxOck1EYUUwZnc?oc=5",
+   "date": "Sat, 12 Dec 2026 10:55:00 GMT",
+   "vu_le": "2026-12-12T11:10:39.688743+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Cathie Wood Goes Bargain Hunting: 3 AI Stocks She’s Buying Before the New Year. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUE96WTZIYnpUYkp3Yzc1SldGNmRGb2djanh3V29WVUdVczQ2Um11STBPVDVVcGxFS3dtOU5iS1NsVGZ5cG5najg5QmVzcUIxQmZfVGp5QjduTFBEeVd0UzQ4b29jMVpGdDRXa1lKc2c0Y1o2MXI5Uk9sS3FPU1RTaVVCUUFfOV9kSmtyaEpKTHZqVEh3SnZfN1Z1UlJoUQ?oc=5",
+   "date": "Sat, 12 Dec 2026 09:30:02 GMT",
+   "vu_le": "2026-12-12T11:10:39.688743+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "BofA raises Humana stock price target to $538 on EPS guidance beat - Investing.com Canada",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTnBsdWNUWXFkenVldk1MTnl4cnBlSzRVUkt3SEV0V3BGZ2d4M1J1S1pJb0pRc0JYeDhGR0pVdzJIVFdQR3liQk85MGk2SERYMTNNcFVNSnFJMmE0eWtBeFJDUmtvcFV2eHVMaVQ3cHRFdGhNWVUtY0VaaWdseGxhajRYeWJhWE5OMDBGTnZhalVVSnh1V0ExelZnZnhwT2JFaVpLekI5TWEzbms3OHJkNTVDQk93Z2NKTXMtdVpCcEtQM1pC?oc=5",
+   "date": "Fri, 11 Dec 2026 11:13:02 GMT",
+   "vu_le": "2026-12-12T11:10:39.688743+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlE3eVJ5ak9fMzZkbDQzRzJSUEp0OXBrTzlIT21JMk5ub2tnQ2s5dnpSMmJQWmRVQXNhRExFcVBXYlZnZEhwYjlyOUlIeV9JRWVrNnlLTFA5VlBpZmFDVFNqLVplQVM3Q1AxTFRqV09HdG1ZX3pJMzdncTRSR0ZKMjZYN1lqajM5T2N2WTFjS2V0Qks2Q2FiWDN3UGxubk9Hd3hCamF5V2pHV0k1SXc?oc=5",
+   "date": "Sat, 12 Dec 2026 11:04:51 GMT",
+   "vu_le": "2026-12-12T11:10:39.688743+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0VBbDlzZTRRUHZXUW55bUNyTFFicXFzQ3ZqeUphczJ3aVlqdzZZb0Q4eVlCcm9NZmtaNUVibzRjMlJTSGl5cHk5ZUFYZkdXc25YT3N6UlpWUm54Q2ZtZ2ZzZVRmdG1UZXJpbXkzdU1SQThsRDZwMm9MMjBnV2NDeUNWQXkyNnA5b0lKV2hlelVXMFZPV01TR1NxTVZWODNPWUJzUVRiTmhMRWNRV0ZNWA?oc=5",
+   "date": "Sat, 12 Dec 2026 10:58:01 GMT",
+   "vu_le": "2026-12-12T11:10:39.688743+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Why Bitwise Is Publishing Its ETF Addresses - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVZyNzJ1OHRjV195LTdyXzFfMXgzMjk4bXl6cmRwaTJoeFo2TlNtY2UxOFFDQjloM2J2VWVNSExINVFnXy1VNWctdEVPdlllQld1a2FkcUFFWmtCd0Z1RzNEdHFzcklab1BEbHlWaGhOMUdHYmZhSndYbGpHX3RzYlJRQWRRc1Jia0tGY2VB?oc=5",
+   "date": "Sat, 12 Dec 2026 06:59:12 GMT",
+   "vu_le": "2026-12-12T11:10:39.688743+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 12, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMC00VlkyQlZva3BSS3BEZVdRZ3N1WERXSlVWNDN1YVRLSWRKd3FVanFiandHbHJTd0pZc1pOWjNXZWFubXZENWdjVVV6MGREQi1XSkdQeG1UOFhXTklDSXlUUU84WktsYXVXemlyM3pJMzlLZ2pzdzRMWkpQdVN0QlVra2t5bWp3bkJkTHRDTlhEY1RNb19zaG5fVF9wb20xWTlTZDVaX2hrRTNrNWc?oc=5",
+   "date": "Sat, 12 Dec 2026 11:04:52 GMT",
+   "vu_le": "2026-12-12T11:10:39.688743+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Tom Lee Drops Bold 12-Month Forecast for Tech Stocks - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV1lfT3dyUkpkNnlJRzNCQ2JFNlhyUHFXbGU4NDMzbm9xajkzVlJFNXZfdk1kQmpmSlJsUk9pU1JqX3pSX09YNFdfZ0x6VzNfRzRVcGpEYUFFZ0ZCbzlZYzdSTklaZjNMSmFqQ3dCRkVaYXd5NW8xclVjenFTLTBLbWNTNUp5ei1WQW9hcjdaRQ?oc=5",
@@ -6454,62 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMERPT1lKd0F2NEpZWTZUSW83ME5KdnBaQi01Y1pSR3ZnMXQtazNnem0zRHdPejlDWmdPZkNLYzlEc1JadWRLakphQ29CeXRZU09XdEM4STFJbENxN185NU1XYW1LMHRmUVRXV0ItMWtFZUlQUWVkazJJS3ljZ0dEamItejVBTzNvb184djJjMktMVlh5RWN5b2o0d3I5bVdOTzJvSkg0MzdLVE1MQ3VKcjBhdTd6VGViYUpZdlNpNW5vdXBxVkNvcGNZNUFkSVBYaDlDMlhCVXBSZw?oc=5",
    "date": "Fri, 11 Dec 2026 16:56:50 GMT",
    "vu_le": "2026-12-11T18:50:42.777814+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes terminent en baisse - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcHRIYURJMmZ6N09CLU5Wb0FBNzJJVHd2OERJUXNKMWRYeGxNX0RGc2NVc25fRnF2Nm43WTFRejEtMkRUeXViaEJNaE9qY0x2a2tWR2RoM2dNcDFwSjNQYjR0b2NxdlR0OG9HZmdzRlVlWVdjN2xqd3FyX0VvVWthQ2xEYlQtRE9LRVBSWXIzNXJDWjhVUnBvVGtzUWFVUEdrZHNIY3ZnZnVwTW14N2JUTmhNaVNhbmM4dEZjWGlMejg5RERwcDcxTi1ra1BDdV85OGJtV000YWY4XzFlNXhub284bw?oc=5",
-   "date": "Fri, 11 Dec 2026 18:14:00 GMT",
-   "vu_le": "2026-12-11T18:50:42.777814+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "OpenAI's Revenue Growth Slowed Down, and AI Stocks Took a Big Hit. Here's Why It's a Buying Opportunity. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObVJua3Y5TVp3NnQ2aW9MRDFMa09keG91YVNKd0dCQTBrZ0Nnand0TDlFbEdHR3AtbklKQjJxdTJzc0hRekNLd0t0b041RnBucWFEMWNfWl84VkpGSE9zdlcxS3JfMUluVXhCV21aaFl4NEdodFcta3h4VXNKamtoVjVzYkNWTzR0UnJ6V29zcEZlcjBLYk1OeVJMVUJ6UzUwYmZ1NjNoeFZWZEhkbHYyWlljeDM?oc=5",
-   "date": "Fri, 11 Dec 2026 18:43:00 GMT",
-   "vu_le": "2026-12-11T18:50:42.777814+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "NBC to become Tanzania's third largest bank after acquiring Absa - The Citizen",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVFlYSXM3MzZCdmFrM2ZzNkJPTFc4Ui14N1prUVJQRm5MazNkSTM2ZXpMaFFma09YdmJaQW5JNTBPN1J4VW5MVVpoTkswTlloTEotdHpPd0ZzQ2EySnIxcUFvbnVmMUhWUEdMVTJpYTI5bHJIX2lodnpia2pSYXdxcTVuc2JHeDhoRWdaX2Npek9HSHoyWnRGclB5Z1c0Ri1Nc2RWdUVfYnF2WmZCWHpPNllYY3l5OFlKLXcxOU01VE5oZTA?oc=5",
-   "date": "Fri, 11 Dec 2026 11:19:39 GMT",
-   "vu_le": "2026-12-11T18:50:42.777814+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Closing Bell: Sensex Surges 765 Points, Nifty 50 Gains 202 Points to Close Above 25,900 as Auto and Banking Stocks Rally - Dalal Street Investment Journal",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRTJwWXVUVDB6d1RDLTNnMWRRQ0ZHeHZNYVFzR3kzMnJJTXFreGJ2Q05ib1Y4UVJiZk5GX2xpUHNtWHBLYXVxdFZFYTY3ZUlWWG4xZlcxMUYwY2FHZllWQlZUR0g1Nm1OUmJTWVc5MzBkcmtfVzdQMGZDTE8wNlFXV2FVeVNBVHJGRkh4QUVnVTVjOWlvMjJmb2FrcUVXQ01QdFJOaThyYXpuUXcyTVJtTHk3YWZJNlRUN2MzRU1nRWY4ejZyWDNIY211WjZTcjFWaEVZSDFZOTY4REU2RWt0aHA5WENPTk1lNUVpSjJlbW42TlVuSHBWQ21n?oc=5",
-   "date": "Fri, 11 Dec 2026 10:50:11 GMT",
-   "vu_le": "2026-12-11T18:50:42.777814+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "The NSA Issued a Big Quantum Warning. Here's What It Means for Bitcoin in 2027. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenpVc2oybzRFN1J2dlFrQnNORjRfWGhQOUJWeG01eU5rOFF2a0NzaDI2bjVPRkhqOHpGWFMxOUc0SjVsZ0NXa3ZhUndLNFJFdnB6TW82SDA3SVNJRzFFMEUzaDE1RXZZWjFTY2J5QmdPOTI3RkIzbnVUQ180SVJtZ3liekdwMWVRUTNLMnp4UDBRM1E1c2Vkb1d5bw?oc=5",
-   "date": "Fri, 11 Dec 2026 18:31:01 GMT",
-   "vu_le": "2026-12-11T18:50:42.777814+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock At $116 As Its $44.6 Billion Builder Pauses. Buy Or Sell? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcVBRdkd5SWktY2k2eDh2OHYyWTJWYTlJUnM3d0lreWtIMVlUM2hSUGFMb21lRWhkeEgzUlNUbmw4NENtZ3Y0TDVHS1pOczdnZnJJc3BYVVhFQWpvaVBaTzRMZlIzZk5MeWJZNXNESGVvaFlRZUdtTVRlTTJjTnJDS3hZekxNVTBpX1cwTXlhN0sxYzQ?oc=5",
-   "date": "Fri, 11 Dec 2026 13:56:55 GMT",
-   "vu_le": "2026-12-11T18:40:38.937137+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZnNqQ2FRZmhkOGVEZVp1STZCaVRnV3hZU1RCNVZOY0t5bmtzUWFQWk9jRFpJVDYxbF9aMjlvRC1FVEZoaDZzOGhUMHJ2Mmk1WjF6LXpmNlB2MnBxMEVuXzVIWWpqTDBjTEl0VUdVZ29zX0NOaGlYUnpCVmJaOXd2OC1ZVnh0OVktRWttZEdkYlhfLXUtMmNYMzlMTk5EUm9ZQlBMekhTTEhzNVVfRWltQWhVSnhMZS1xbk53ZFpHaDM2R3E1M0VrTTFKX2ItT25wb3I0SDJZY2Y0TzRNckpRMW9XeF8?oc=5",
-   "date": "Fri, 11 Dec 2026 17:49:56 GMT",
-   "vu_le": "2026-12-11T18:40:38.937137+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Private capex and exports to sustain India’s growth momentum, say ICICI, IndusInd Bank economists - bfsi.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeDJKd1ozVkcyQzFsa2NGemk3VzBaTEdOZWhkSEZjamZXNlZLWF84WGhxQUZuVE1QUFZaTGpLdTBlRVgzNVF6bEROSE1rX1BqWVZHVDF1S0hlcUVNNG1IVWF6a1hjUldvOXhBcXV0bnEzeGU3WVl5Z3Rvb0ZEQWtwbkNFdGdGdVdaT3dvOUFEeEVEdjFJS2R2THBSQVp1MjFkQTU2V1lsRU1tZDBiWHRDZUh6VWlocXFWNXlfVTlLcnE5NDhUVDFXXy1yNFFjbHE1NzJ4cTkxT25NdmJNVVJCM1FwYUVBZTdsTFZ30gHwAUFVX3lxTFBhM3B2cXhlbGRfcndEVjdQR2Y4ZEx1a1VLb1dhR0tYSENGMXJFbWpYaUpmcEJ3YnZPbHNuT3FSY01PbFIyYTNXSW9GZWY5RmtSdnZEY1doN194c3pWcEdYdS1KX2VKN1lMLWdOYktxSklQNlVlakJVVkx0ZHo4enRYN2pFc0lxRWNyQlU0WGNBWV9iNjdZT0VEY09DeDhFVmFaUm5RQTB2ZjNZU0JFYzVVaWo2LWtWMjdsMXRJbXo4b1V0NFpCb2d5Q3dXVmg5eDZYbUNEM05wVVp1elVUZUpMVGduSTBXTGotdXVkSlF3NA?oc=5",
-   "date": "Fri, 11 Dec 2026 11:26:45 GMT",
-   "vu_le": "2026-12-11T18:40:38.937137+00:00"
   }
  ],
  "erreurs": []
