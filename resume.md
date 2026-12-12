@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44444.3 EUR, jour 2.04 %, mois -33.35 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44339.53 EUR, jour 1.8 %, mois -33.51 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,8 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] QNB : la BCE portera ses taux à 2,75 % en décembre, puis marquera une pause - Actualités et statistiques - IndexBox
+- [Chine et Asie] Hong Kong’s Police Training Advances Beijing’s Global Reach - Substack
 - [Chine et Asie] REMX: You're Buying China To Bet Against China - Seeking Alpha
 - [Anthropic (FR)] Nvidia garde la main sur ses puces louées aux clouders étrangers... - Fortuneo
 - [Anthropic (FR)] Plus qu’un simple jeu ? Un Ukrainien transpose la défense du ciel de Kyiv sur les écrans d’ordinateur - Zonebourse Suisse
@@ -462,5 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] 3 charged with allegedly diverting Nvidia chips to China for Megaspeed in elaborate scheme - ABC News - Breaking News, Latest News and Videos
 - [Pays émergents] India, Canada target $70 billion trade by 2030, says PM Modi - www.indiagazette.com
 - [Crypto] SOL price on Dec 12, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Crypto] Crypto’s Next Bull Run Is Being Built While Market Watches in Fear - Coinpedia
-- [Crypto] Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year - Yahoo Finance
