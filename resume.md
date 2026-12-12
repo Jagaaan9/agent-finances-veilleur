@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44451.48 EUR, jour 2.05 %, mois -33.34 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44454.99 EUR, jour 2.06 %, mois -33.33 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] Calamos Emerging Economies Strategy Q3 2026 Commentary - Seeking Alpha
+- [Pays émergents] Brazil's Congress advances Lula's fiscal package with spending, tax measures - Reuters
+- [Défense, énergie, matières premières] C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027? - Nasdaq
+- [Défense, énergie, matières premières] Huntington Ingalls Industries, Inc. (HII) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error - CoinDesk
 - [Anthropic (FR)] Faute de financement, Nscale suspend un projet de centre de données IA aux États-Unis - IDNFinancials
 - [Anthropic (FR)] OpenAI dévoile GPT-6.3 Astra alors qu’elle cherche à rester au niveau d’Anthropic - Zonebourse
 - [Marchés mondiaux] Wall Street rebounds Friday as falling oil offsets AI-selloff fears, Fed jitters - CEO Economy
@@ -459,8 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Beyond the AI trade: what emerging markets have to offer - FT Adviser
 - [Défense, énergie, matières premières] These 3 Funds (VDC, VB, and VYM) Could Be the Antidote to Another AI Stock Sell-off. Should You Invest? - The Globe and Mail
 - [Défense, énergie, matières premières] Are Investors Favoring Defensive Or Cyclical Equity Factors? - Seeking Alpha
-- [Crypto] 'Bitcoin Changes You,' Anthony Scaramucci Says Amid Market Rebound - TradingView
-- [Crypto] Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes - Investor's Business Daily
-- [Anthropic] Anthropic stock rises as CEO takes aim at Jensen Huang and Mark Zuckerberg over AI safety - Yahoo Finance
-- [Anthropic] Anthropic’s IPO pop goes into reverse as shares fall below $83 - Digg
-- [Anthropic (FR)] Pari inédit des Etats-Unis sur l’IA : les voyants sont au rouge - l'Opinion

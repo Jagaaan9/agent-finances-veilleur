@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T17:40:37.695103+00:00",
+ "mis_a_jour": "2026-12-12T17:50:36.400407+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44451.48,
+   "prix": 44454.99,
    "devise": "EUR",
-   "jour_pct": 2.05,
-   "mois_pct": -33.34,
-   "volume": 81.72436688,
+   "jour_pct": 2.06,
+   "mois_pct": -33.33,
+   "volume": 83.24158507,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,41 @@
  },
  "actualites": [
   {
+   "sujet": "Pays émergents",
+   "titre": "Calamos Emerging Economies Strategy Q3 2026 Commentary - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOXZVZ3V4WEdQT3NkNHpUTGRyRTl3UVFab253UGt5N1ZnLVU0SGd4U2VCcnVVWTBHMDhSRE5PMHRXMm5rakNPaC1EcWQzMXRYOWJPRU1vZk5PRnNtT2FWaFFVNUhVaG4tU0RyYUZXVHhXcXUzdWhpN05odTA3TDRvQnRwZXFWc1d2N1I1SzhlenVVQkV2SENWQ3Z6bHAtTFp1YlFuTnVZTEVNaTJTT3hhakdNLS00OXBoRDYxWg?oc=5",
+   "date": "Sat, 12 Dec 2026 16:05:00 GMT",
+   "vu_le": "2026-12-12T17:50:36.400407+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Brazil's Congress advances Lula's fiscal package with spending, tax measures - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb040MEl5ZzhHLV9fT1NzLV80aExuRi0wZEZocnpXYkQ0dHdzRFN5eUc0ZlItY1drX1hoeXJwcU5INnVGb285b3lqdGk5ZVNTLXFXRzJ6N011MXpmZUVYenhabGxmZVhRMnZPWkVKRmI2cGpvOTAtdldfd2luYm5pZnFJbHFzRW5kS0VGcl9mSndKemljSDdHZ0hfdWRFQXhvVE12Q0VEYk8tR2FhWWdHeGRvbWsxOGxRVVZmSzdRY01EZ1N2?oc=5",
+   "date": "Fri, 11 Dec 2026 17:51:09 GMT",
+   "vu_le": "2026-12-12T17:50:36.400407+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2RtTW9xMHdXU3phZTNMbHE1QXQ5TDZLZ2tCTzJGM1JSOW9zVjU3MFpvam1zU1Z5ZlhyLUVvMGdPN0o1VFhDQklUdUZ0ZTM2R3k2M0ZraDA5RnBDOHAxakRxVzBXNFBjOFpIQWIzUDY0UWNBWTBuSHZUY3JMZGt4bUhRelpJX2FULWVpejA4Z1VZRWNvb3A2RElVY2U3Zk0?oc=5",
+   "date": "Sat, 12 Dec 2026 00:29:00 GMT",
+   "vu_le": "2026-12-12T17:50:36.400407+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Huntington Ingalls Industries, Inc. (HII) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2X1VBUWhNUlo2cV92ZTFBVnEzZ1ZVbjRhOUIzUHphZExjNUdHYkZXT2pmZGlOelNqLU5wTjB6T2ZOWTFoNDFEb1NwU0Q3YnNK?oc=5",
+   "date": "Sat, 12 Dec 2026 10:52:19 GMT",
+   "vu_le": "2026-12-12T17:50:36.400407+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVViekViNUhraUtFTHBqQUt3R29GVTJZeWI5Mlpjbm9QQ0VsaUhPR2VQcGlNekxjTFFwRDZfR1c3LUVSX3Vwcm12dXF2V0VoRlppMlJpYzNEdS1Ra0lneU5TWUVWNGpnUmpnbGJqSHlIT2RhaDd0c2hranhXazJ0MGl2alBQRndjSmk0b3FONndYNFJDOVgxbmtoYzJMYmxRU0xnM1plNTVPVEI1dGRCV2FILTFSRWN5U3BkRTNpdjVYa09lMjlCanZqX3c?oc=5",
+   "date": "Sat, 12 Dec 2026 17:43:48 GMT",
+   "vu_le": "2026-12-12T17:50:36.400407+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Faute de financement, Nscale suspend un projet de centre de données IA aux États-Unis - IDNFinancials",
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSjFONEhCamtqcTBRNTJ3ZFctb0lDZFVPQmpuMy0yZk83NDBZQTFXNmMzR3hKWUVSeFo5c3liLTh0VUx3RGNpQjdKMlZtNUlOWjU0NzlEcWY2Y0ZZQXd3M0JNVXFCODM1ZHVIUDMtemdERDIyRU1zVHlxejRranRFLXdxc00wcGRYVmtZdjhDdFJ1TVFFa1llQ1g4QkVvS2pmUGJaaHJEeDlwY1FGVWxkeDR3Y3psRFN1UTMtM0RhejVfVjUzVzh2aWktMUU1R2dKaGNvMw?oc=5",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObU1RUUs4N1kyZ0JjZ2hLeTFINjExakI2d0UzZ0dsNm5icDdOV3JKNEl2NVJDQ196cGtPd1BZal94N2ZPcHFqYmJzamhZWFlnM2I3aGtFYzBHZWpNZ1Bnc2xEc3lsUlE2MlAyVkdsMmltdlRONDU5MVUxSUkxdEVPcmxKZjdZQzByR3pCMXkxZTctaS1wdEFwdVAwaDFoZ1c3cWtGX1Fub3QyVGM1VWNONFZLYUR1aV81S1R5UnM3Y2g?oc=5",
    "date": "Fri, 11 Dec 2026 17:11:45 GMT",
    "vu_le": "2026-12-12T02:50:38.668166+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "10 Best Undervalued Cryptocurrencies to Watch in 2027 - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTS14dFRrZE9PcDJtWGVrSUlad0paeEZKeC1TVHdzSU0wZm9IZ3VIbVd1bDVmRmp4SmNYOXN5NHlUQ2xrMllRYXZ5SHlnZ0l4R3BURkdpYjZSU0xldVNfVlc5ZllySmlNMkhlODAzbEI3SlV1QTkxTnJpN2MwUUxUUHNra3U4UGVDZXJNNTZnMlZOcy1wTnJUR0Q4THN2QkEzTi1sYi1tLUNHaDhDNUZz?oc=5",
-   "date": "Fri, 11 Dec 2026 23:04:05 GMT",
-   "vu_le": "2026-12-12T02:50:38.668166+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "The PNC Financial Services Group Sees Loan Growth, Holds Guidance as AI Payoff Nears - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdXpNalUtWUdfa2lkRzZ1TXdaWjBtWnVYX002UU9QUnQ4Z1BldW5JUldsWF9ZVkk4WUtvNTl6UDZXTjFTTzBUV056NmcxRVpkSklVT2lCMjNhTG8wdGliYjNwRWZVUzQ1VHlVSzRGbWcydjRGbHBWX0doc2xOSlZ1Q1NHQjItRWUyWFRuQnVhZERxVS1seGRPOEJWWE12Z2VWb1ZHZXF2ZzItM3FE?oc=5",
-   "date": "Sat, 12 Dec 2026 01:12:00 GMT",
-   "vu_le": "2026-12-12T02:40:35.344130+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Government Cybersecurity Stocks Facing New Scrutiny After State System Hacks - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM2VYX3dOXzE0WDdNOTVpM0JXdi1GdWtBQ3RpMlQ4b3FTYWRlVkxZLThFUjk0N2h2dzRCbi1ONzRoX0JsdjBjd0N1TzJObGZqNHZ4cjlyR3NIeVFGNEcyUnlXYi1rLWwyVkdkcy1laUh2U1laN0xVTnFFdkFkYTgwTVNyRFpLYi1sdEJKNTdJdUp0WlUzM1FFbmFpNkdkdk1leDJVMlVFUjZKMWZUQUJISEJR?oc=5",
-   "date": "Sat, 12 Dec 2026 02:11:00 GMT",
-   "vu_le": "2026-12-12T02:40:35.344130+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - The Business Journals",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUUlwdGRqbTdMODZuM3RSeTZDQ3ZTdlphMWZHdGZJNl94WVZzRTU3cVRwWHh2LU5LRVg1UjZxR1c1TGw4bHZrMDhjUEtpcGZFUHF2aFNWd3BVUkFvWDc0T3p6SmQ2Z3JlOWhTbDM4U2RIRV9OOWc2UkNuVHFwR3VnOUdCWWFiSE5qRGNmU0dmSGc0UGdYMGN6NUxldkhKWklidllyQg?oc=5",
-   "date": "Fri, 11 Dec 2026 20:23:00 GMT",
-   "vu_le": "2026-12-12T02:30:39.380207+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is L'Oréal (ENXTPA:OR) Priced For Dermocosmetics Growth Or Too High? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2NHRWhPZ1hHZTFPeHVyZ2Q0OEIzWEh4ZzhJc0pHX2pZTXV6Ym9Ceml4dTIxZHdWLUttX3VJX3lsMU1SNk1jQW9rcl83elQxM1h1RmpGdC13dUNyd3d4THk3U1lpYUFpalY1VFR5U2RQTW94WHNIM3hNbFRKSFpSSDhxNDh3T2FsQ3BrSllldXpmSzFwbU1HSGhOZldlVUZHdHc?oc=5",
-   "date": "Fri, 11 Dec 2026 10:15:47 GMT",
-   "vu_le": "2026-12-12T02:30:39.380207+00:00"
   }
  ],
  "erreurs": []
