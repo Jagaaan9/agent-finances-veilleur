@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T08:10:42.377366+00:00",
+ "mis_a_jour": "2026-12-12T08:20:36.518898+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44096.34,
+   "prix": 44046.39,
    "devise": "EUR",
-   "jour_pct": 1.24,
-   "mois_pct": -33.87,
-   "volume": 22.73857378,
+   "jour_pct": 1.12,
+   "mois_pct": -33.94,
+   "volume": 23.69545777,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Forecast After Nscale's Pause: Will ANT Hold $107.45 Support? - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUkQtbDk4UUJRTXBEaHptb2lmUjNpemhjUmFFNzY2SkZWNEV4Z0J2ejEyUE1RWGtxZXFQWC1oZ2tGLTBPQ05zUi0ySEFCTnVfOWExSzRjWXU5amw4RFRqRG1tbDNJSWk3S0I4dTEwU1EzeklQNFhJR1FNVVFZTTVhT3BfWkI3eE5FeS1qTzhwWGpmM0IzZU5rQzJNcHVnSTVhalhOa0RsWmpWREJsRFQxZWp3aU5IVTZ2bnVjbnFYVlk2anJicTJObDdYSVBGcVF0?oc=5",
+   "date": "Fri, 11 Dec 2026 08:21:39 GMT",
+   "vu_le": "2026-12-12T08:20:36.518898+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Time désigne Dario Amodei, patron d'Anthropic, personnalité de l'année - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc3hRa0FxSU1ZLUFnQUNxcEJUNWZ5N3Nra1Y0YU04YlI4OU9ndHEwRGdOZDZpSnNrTXAyMGVmMXlSSXJZQ1EtYzQtQUdtX0QyZ3B3aEp4T1c0N1pOSnd4Q2lfMjdjQTcwRDd0TVdIUkx6UGlhNW8wNVBWb2hWbHlWbU9ZU29NTGM0WUMwU2NKa29wQm9VekctNS1FaWpCVktHcHAtalYwbjdjNXVJWmc?oc=5",
+   "date": "Fri, 11 Dec 2026 13:37:13 GMT",
+   "vu_le": "2026-12-12T08:20:36.518898+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia to rent AI chips abroad, taking on hardware risk amid US export curbs - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1Zhb0NJSWtJUG0xQ2pmYU9KZnhxaGV6OFYtQjFyR0kzUEhpSjF2X2Ffb3RVMml2eXdfUHlIQ2xaTnpFcDF2RXEwengzYTk2T2tSSl9BQlpKRzFod0wwOG5hd2FNMlFJZFRnWi0yZHNpaFR1S0RFZWhBYXRBUHVULVJiNFFubU5SRkp4N1g3LVZWajRMaU9jQ2N0Q0Ridw?oc=5",
+   "date": "Fri, 11 Dec 2026 20:23:19 GMT",
+   "vu_le": "2026-12-12T08:20:36.518898+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "2027 WAIC HONG KONG Global AI Conference explores industry trends, fosters cross-boundary collaboration | Corporate - EQS News",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPQmpTbS1tSzlkMVdmWFVkbkZOMHpGQ29HdEdENEVSVGtKWVdNZ3hTTzVqeHZGNjZRcl9feVJQczd0WjZ4STNpcVBBRER0czJsa3ZlU0dpeUxzRURDd3o3ZVhyWk9rU3hRc0dMcDRIRUJhUEtGMUVPSm1BZ2ZTTnpvSjRZWmRibnFoRU9pZmVkcWhIclp3VXJITjk3S2x0cTRxMEhfUjNxX1dMeEN5eFdla2dJYmNSWWRkRjVwci1ZYnpyTlVBQm05azJuYTVrM1cyRlVfaGF6WG9wLS1INENUNFpfQS1YYk9Fa1hSVEExWE5MWUhjc2ZldlVaWlR3bTEwT04tT2luWmJHa3hidGY0?oc=5",
+   "date": "Fri, 11 Dec 2026 10:45:46 GMT",
+   "vu_le": "2026-12-12T08:20:36.518898+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Caris Life Sciences (CAI) Stock Sees Modest Fair Value Cut As Analysts Split On Growth - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkR4cWNRUloyMUtKVG41MXEyXzlienI2SjQ1UGpKSnQ1b0VOMnBiaFNyamdhSmJvRERBRUlhMnhMZUZCQ0dNSFVHc0lBdU5CajUwNEJjc1RCd3ZDSnlKTzZhQm9zMnJENTNHWkVtMXRoa2J3NllNcV9zWWY4OWFVVjR6c09QWHhoejJ2LURTNVgzMWNuSzN2N1Nn?oc=5",
+   "date": "Sat, 12 Dec 2026 05:14:00 GMT",
+   "vu_le": "2026-12-12T08:20:36.518898+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Craft Emerging Market Fund acquires 3.55% stake in Pashupati Cotspin - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQzhwSHVpNFdvdXN6enAxc3ZtUWJsYWstcDk1NUpaUnRIZEM4REVRR1NVc3lIOXVQSkJfUG1VakpIXzUydENWZUhpWFR2ZFpuS0RzS0tiNVc2MVUzZ1JLQzBpLUF4T1hrenpuYlp1Tl9ObEs4T0E5S2xRQ0JjWFh6YjNEUFJQRjFWUUU0QWx5NkZvZy1RTU0yR3RaWF9iQXRLdXBjWmJiRmJIV0l4SlVlVkc0SVVxZDhO?oc=5",
+   "date": "Fri, 11 Dec 2026 21:44:37 GMT",
+   "vu_le": "2026-12-12T08:20:36.518898+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "‘Modi Toh Modi Ka Kaam Karta Rahega’: PM Modi says ‘today’s India dreams big, delivers’ - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVjJQTTgzWmNxTHdmZ2J3SGdyamNXaXdZSWRlM2FSTnFXOTBzSjZQMER0cW1yQzZMQ05RbHpBLU1Bb2NwM3piWDdlRE1WY3VBa1M0RWUzWGtpZE1nb1NmNkVmNXFJbld6UjVmczRWNEo0TjhhaktocjNXSVg4cXFITlozc0VOWjVreWlWVmI0ajYzeThPakJnREk1QUpCSjh6aWRoS0VGSk05bmVaRkR5ZDFwOUR0dVV0aFlZNVlEb3ljM0RnMkNkdnluTDIwSVZmVmZCWFN5T0ZpOXo0VGtPQ2tRaUHSAeoBQVVfeXFMTmhjVjloMmVSQ29wNG8xU21TcEdVeVdzalltZnJPMkN3SFNyaVVQaERWNnMxYmotWVNxSFhSVm04VGVnZ0xUMDVzblZvYWxWeGJZdDZrX3g4NFIzQ1NsbUREb1R3WXlPM1oxZ0p2R0JmdVhGSTFpaDVQUUJfVV9zcDFTY1R4UEo3YlcxTXBlVnNjUE8wVEhDTW43QnNPNFlqX0tpQ1NoRTdJOGVDNmpxTXZoZDZNUmpIcjJBWFE3d2g5TFZ1SDdYb2dVcFE1YWlYUVJNeHlxUllzUTkxYlQyTUFQN05na3lIdnlR?oc=5",
+   "date": "Sat, 12 Dec 2026 05:04:00 GMT",
+   "vu_le": "2026-12-12T08:20:36.518898+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 11, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM3BFbVZMUE1RVnRvZmY0ZzJxSU5oZy1zRWhwdEVxTkZFTGtxNmVrSFFhaHlmNjFiYTJBSkJFeHN3Ukswd0ZaeWgzaGZHamJoMWtkN1NxZllod2I1ZFNFeEVIWFQ4WTk1VHFPcGVLSWJNa3ZBNEZkbDJaTElJOWhyM2M4UnI4MzFJNFBDM1QyRWtqa0lUZE1yTDNSeGJ2TTVhWUZEWVEyaEhyUWdqWlhtQUVFeXdfUQ?oc=5",
+   "date": "Sat, 12 Dec 2026 02:10:36 GMT",
+   "vu_le": "2026-12-12T08:20:36.518898+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Le cours de l’action Anthropic s’envole alors que son cofondateur s’engage à offrir des actions à 20 millions d’enfants - The Coin Republic",
@@ -6454,62 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcFR4TzFKUVoxMThMNUpHNjNWNkpkczNJaXNYd1FBb1Nyc0x2MGJ2eGNkaHY0NGRCVTVtRlRtSUdubm9GaWxCendkclY2QThiZVB5MGN1ZjZPS01VZTFIUVFYczhOUUNsQ0g2ckhTeVp0bTZ4YS1RSF9EVUtKN1gycEwxLVhTQ0dtRmtfYUt5R0NPVDZCWlQ4Wmo3QVp1MkU?oc=5",
    "date": "Fri, 11 Dec 2026 08:18:18 GMT",
    "vu_le": "2026-12-11T17:00:37.566243+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "TSMC just sent a loud message about AI chip demand - TheStreet",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVUZ6WnhZT1hFWkR6N0pMTThQUERlaEk5WWFDWkV1WUozM0pOTGM4dnhKb0loYm5McFhrMWlIVlZrOERTX2p4OXNEQzJBMmFVOUlrU0xuUGFydW5YVEtxUzFUYUNSeXFEc2pxZEF1MDFRLWZlTXA1dXk1clF2aDhROUpzeXpCLVh4NktDeHBmcXc0eFYxaGFZTg?oc=5",
-   "date": "Fri, 11 Dec 2026 14:17:00 GMT",
-   "vu_le": "2026-12-11T17:00:37.566243+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity - The Hindu",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdndfTGpSb0t4eXoxbFRsZEQyUlFvM045bDNfc0FNcUNGYVl2cElHWllOa3RjaWhUcGlNemdlc0pZamk4Nm1QU3FFMXJsT3dnTVcyZjNrMExzSmtjdEp0TERhazNLREZLS29XUk02SjNma3FkZDBaOGtPWUQtdlBfWDBIdlR2U1BHbE5pc2xtcWtpMTRXZjlWeUNVN193TFlLcVNueTJRS0ZMQWFrU1FSYWhXNHNCcDQ1bzB0d0pFTHhUekxYZVItTGtDaGJoZjlCeU1ta3p0WdIB3gFBVV95cUxQZUZhWmJxc1czVVAtaUZjT3pDTmhMQV8wNWJmazhCYWFYREhDMnA3SnlDZWhKdEZ0bDJ6THl3NWVWVVNDTmJ5Vm16V0g2ay10YlJXdFRpeWhhVE5iVkt6ZVlfRjVfRUxUTGVLZ19UVWQzX3c2RVJ2NzdJNWJlaFE5empGb2FXUnpWbndCNW1nN0ExbTU4dTRsNk5CTVNlWUlvYjRxYTJOang4ZkFrQW5FR29uOHJ6REx5M29oaUVmdDNvTHlabXBBTWlDdjVoNy10VGw1am9VM0JvUklPT1E?oc=5",
-   "date": "Fri, 11 Dec 2026 16:49:20 GMT",
-   "vu_le": "2026-12-11T17:00:37.566243+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "MSCI India Standard Index: NSE, SAIL May Get $1.9 bn Flows - Univest",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGVOV3VueWticmZQZzc2Y0RaZkRBdDdqdjc2SFM3TTJQdmxIU2g0WUQ0VThjUU1lZ3ZTZVJ6bVl3TFVFVHhEWTlNZFg2YWRnZy1XRmNMX0lHcl9aWEE5c0pGZ0VhVnlLTExUMkxMbEVGZlJDOEVfTUVSSTJBUWNPYXBkU0RkWHcwd240VHNpRGQxX2owTko2R3g5OHhVa3ZKaUtNdEpaMXY2WlFkTjRxUUEwdVZfc28xYW5tVE50UmE?oc=5",
-   "date": "Fri, 11 Dec 2026 06:52:00 GMT",
-   "vu_le": "2026-12-11T17:00:37.566243+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Moneycontrol Pro Panorama | Is AI putting your money at risk? - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMUpOMnhSRnFJbFdxYWtXUURGMTNfelNCNTNDaHgteVdtdW9HMHMxalJsT2otRFU1WWRhS0xHWk8tSmx3MmFpNmx2ZnE4ZV9kVnF2TTdtaFJKU3NmNFZldHAybVFZX1FnVmN6TlAtQUk2ejlMeFVVTHIweTRKUFdOYWlrYnpSLW44N1VtYkx4WVF5UWl5b19YQ2xQYzBzaGNINVRUbHBKVlp6SlFzOWtPMHRTVlF0Z9IBuwFBVV95cUxNR1lwNk5TLWdnNGRNOUpfZ1Vva2YxUEhFTUkyQjNmSW9WQW1vQlIzOXFCenloZzZWZk45WmtEZ2g3QTVhZlZEcFJxVXVsUGRPdnVxYzZDZjF2MjdzUUxpS21qc0Y1WXE2MWswVkhsOUsxWlc4UGRlRURjbWp4aUU5dTU4cXRzdmdmeXI5dldYaWdGcUFya2t5NHNXTU9KdVdxM1dkQVZ2SG5od09rcFBJUXFTUHBmV0dLN1A4?oc=5",
-   "date": "Fri, 11 Dec 2026 09:31:06 GMT",
-   "vu_le": "2026-12-11T17:00:37.566243+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "From white knight to big seller: GQG offloads shares worth Rs 30,425 crore through block deals in 2026 - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRklVMzQzQ0ctWWZzekloR3pwczJZSUItM0tZY1NnT205TVZJQ01mRkFQN193ZjczUno0RG9sZGlVLXR3UE8wV0JjNEp2UTZTbG5IUzRMcTl5VnMxNHhVNmszZVY2T1NJc0V1cWNpbzhaZ3owcDlDcTVOMlBrZE9XZ2lGSzh0Uy1CQkpad0lzYXozS0dIeGlSZ1Z2M2I0VWE2OEFfdXRqVDNNT0hOYjhTRWZ2aEViQXlmSmFfbGtyUVIzOG1odzJ1QVdtcDJhV2lJQmpSZEJ3d2VQMjROOHBkSjRPTjV4bjcwUzBvRGh5QdIB9AFBVV95cUxOVTJ0RGk1cDc5T3B2dXNuQXNMOWRpQUhjX2ltS0l2NTN3Tl9sMWZYQVRmaVRlUjlNcWFVcXY1WGtYbWd4ZENiSDRSZkJIc285MngzZTNjRmVUVVB1WU8zS2RuTnBVZTA5QVgwZDhxUHZTeWFiY2FPQzFqaTJ1VW1rdnhKbWxZVDBrQUtMeDlrdUc5MVNkOFVZNEZWWk9DTHJRbHVYMEdBcGI0SGpIN2ptSVJLcGREbTVDbDZQV2hHVEx2eHJQNUNKTjNrajV1VG15ZFdTVmdLV2RPMUl2OW5sZUtRNC1xWWxkcVU0d0wwTWw3c1B1?oc=5",
-   "date": "Fri, 11 Dec 2026 03:30:46 GMT",
-   "vu_le": "2026-12-11T17:00:37.566243+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Tom Brown Giving 20 Million Kids Anthropic Stock - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOVJBTFZuZWI5WkppbEpGQlk4SGVJd2tfckdsQlZTd0tGMHVsaG55dXphYVZBa2gyeG9sajFNOTdZcEN4T2ZvM09HNHFORTJyNG1MdzdQbzZORG01eXlKLWdNbkoxYllLLVhMaGVoa1Z5MGxyVkFER0NjOFljcy0waV9VQzdZc3NrRDhtLWhKNldKWk5qaDJhT1BZWEdObVl3NW9PeWRwS1c5ZTJZYkFQdG5Ob3VVeVhxY3NQb1g3SVkwNEpKSHlnVw?oc=5",
-   "date": "Fri, 11 Dec 2026 16:44:27 GMT",
-   "vu_le": "2026-12-11T16:50:36.408722+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L'action Anthropic peut-elle poursuivre sa récente hausse ? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOHVycHpJdmlVUnhIUGRSNUFUbEVkODZ4WWZPcXdqMXg2Z1BHM3R5VzI5N0poQUJ6MW80YXhNUFdLdkhEQnRXM2xiZ2pEQy1SODlhc3NDR1JGOFg5ZHIySkYzYWtHdkJCTmlpWHNmX3BvY2Jmb2dZQ2lpazNORDViUmRZanlvNG1zYmVPTVFfMWNpd3dCTWJpNndkLTc0eExJMjJz?oc=5",
-   "date": "Fri, 11 Dec 2026 15:11:00 GMT",
-   "vu_le": "2026-12-11T16:50:36.408722+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Goolsbee, de la Fed : l’inflation stagne dans le meilleur des cas et évolue peut-être dans le mauvais sens - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQek9QOXVVbkFreHY2YldtMzR4MlBmdERnLWNHS2dGTHN5anVzOGhpZEFLR1h0UVlxdFhSRWtweTNmR0FDUXJEekR1WU5ObkN6UEdPQlhDSDh1d2ZJUjBGSUJnV3JWOThjcXVIbHF3a0FQbU45N3o3YU1VTy0zWFl5cTFTMWN5aGNrUUJwLUFZeVRpMFNTOHUwck9iUklsQzY4b0hfYk55bkNtYm5yVlZOc2I3UVV6RmdtYlBwNC0zTlVkYjFERUdFcm9mZw?oc=5",
-   "date": "Fri, 11 Dec 2026 15:04:36 GMT",
-   "vu_le": "2026-12-11T16:50:36.408722+00:00"
   }
  ],
  "erreurs": []
