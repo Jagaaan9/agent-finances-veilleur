@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T23:00:36.628574+00:00",
+ "mis_a_jour": "2026-12-12T23:10:35.128764+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44571.78,
+   "prix": 44411.33,
    "devise": "EUR",
-   "jour_pct": 2.33,
-   "mois_pct": -33.16,
-   "volume": 103.636715,
+   "jour_pct": 1.96,
+   "mois_pct": -33.4,
+   "volume": 103.98277838,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkdQTUZNUDhJcEE5b1FKWm5QQXYzWkk0bWJjZHdQa0oydVJtVXRCcU56X1JkNTVMeFBabEZkYUVxQm9HU1l6VzJkaDNtdFIwY3hZUUx5emdLcER2WXBpTDVtdnVlaTkwZEdKV0JUMFdzTVZ6NTNyeGJIMmtMX3o0dXIyZ1JBUm1qT29zV0I1a0JHSmJTMnptdUM5VlZtV0JwQWZYaGxDQkFoUHFSaFE?oc=5",
+   "date": "Sat, 12 Dec 2026 13:33:00 GMT",
+   "vu_le": "2026-12-12T23:10:35.128764+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Analysts Update SpaceX Stock Price Target for 2027 - Coinpedia",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEFPU2ltelpHWm11eml2TVRFSm83MXk1WEpjSmFHSUkyV2JYR080a2FoYzdrbUlhdl92Z3ZEOUlvWDJ0Z0VCLVYtS19SQmUwaU4yUzF1cTR3S1dxbXp0eWUta1BjMVdya3JkQlM4UlV3YkU1TnJicWo5R2plQzVnM3lpM21sNktJWllaRGpwbFhyeUpOR2l0VE1PVWhjai1fcnfSAacBQVVfeXFMTnRMNFVzV044TkZrdExkLVJGeFZuUTM0OHVnR2dkUTRWUl8tM0M3V0N1dnRWMklqLTMteVBaNWRoY080dHVzWGxDNDJmZDlVNVFJWmpOcDdOakpKUFRXMDdvVmNidlY4dUhFMmJwYlJ5dkJ6aE15VU5DbWFqblNwWVNvakQ0SkUxOWRtazNWejVMWUxKdTBoTGtleWJ2bmZWeHpHSHhfanM?oc=5",
+   "date": "Sat, 12 Dec 2026 10:36:27 GMT",
+   "vu_le": "2026-12-12T23:10:35.128764+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "2027 Market Outlook: AI Faces Its Moment Of Truth; Be Wary Of Index Funds And Consumer Staples - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORk9kLVJ2UTVnR2NHMTVjaVFjbVhncExyY1pHSDExNjIwdS10aTdwN25WX2ZGWVcxa0RFbEE2SEgzczZ0Z2N2akluNDFmRUVXVU56dHVIcUotM3o4amhNa1BkLUN6dHVxZFdrRU1vRC04c0N5NVV0eFRfeWFqZmVSbXFSejJUUy1SS1g3QzB4QUtpdmpMdW9jWFpKSV9XUGFEcmpCdVNuUUk0TWE0cUtSWHRJRWV4VnlDZ0xENXRyX2hUWEdxc0xhTw?oc=5",
+   "date": "Sat, 12 Dec 2026 13:30:00 GMT",
+   "vu_le": "2026-12-12T23:10:35.128764+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMEMzMV80TlZvOWNXRFQ3M3VwVzg1YTYwTDEwemZvRGliOXBfdndTclVJUnNyUUJCTEU1MVVDSlBPUUZlN0VkdHd3OTlTdnIyWkxFOGVNMy1ZcHNMMHE1cTZFS2xJM2cyNXlldU92S1ZmUnM2ZTJGdVlZTW5CY0Q5MzFmZ21ISEQ2cnF5S0tENDA0ZlpRQnBGNm9qdWZDOWVuM1cxaWhB?oc=5",
+   "date": "Sat, 12 Dec 2026 23:05:05 GMT",
+   "vu_le": "2026-12-12T23:10:35.128764+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Goldman Executive Says the AI Selloff Is \"An Opportunity,\" Not a Reason to Sell - 24/7 Wall St.",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdWFMb0tmRWxta2ZzaW1jN2tKb3BGN3N4OTI4eVRKekM2OW1jV1Etc0kxWnZBUG1jTXpQeW5obXFlczZDejBlV20tUmlUOXRoVkduOElIVXJDeFUwSzA3bnhlZmNYcnE3OERYZHNRREp0MExfTThRdWJ0LXBpMEx5YlVNMXZRZWxxdk9CN29XMjI2ZVFEME1uY1d0QQ?oc=5",
    "date": "Sat, 12 Dec 2026 10:05:39 GMT",
    "vu_le": "2026-12-12T11:20:35.579916+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "BofA raises Humana stock price target to $538 on EPS guidance beat - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLW1nRzgwNGRJR2JjQS16MzM5dWxHLVFOS1cxaFVHN0VjRFc2ZW5MdmxnTm1McTBTV0RPWEpzVnBodUtwUHR6ZU1pTzQwcDUxSVA5OURmYk5xN3FWWXAwdEIxUTI2VUd4T0JGZm5ZSEFLR3FqUzdwSUpKaXJKN3BIY2ZNWlNQRzRDbS1XcWxDZFYzek81cnVIdWJ2ckhTaTVqX253ekp5YzVNS1BUNXl6ZFNTbEFMblUwdXVrV29xZGtXb3c?oc=5",
-   "date": "Fri, 11 Dec 2026 11:24:28 GMT",
-   "vu_le": "2026-12-12T11:20:35.579916+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin falls nearly 7.5% in a week as death cross puts $37,500 in focus - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmV0S0UwbW1kWVZjRWc4U2MyeUY0VFU3WUd4LXlVR2QtZVpQMXR3LVVqQmNvaVZ1QTZJNDBlQld2Z2RpX1VkRmROQWZSZkVuUXpGNjI4STNFQ0p0TDE4V20teDByRzRYdlFELUhiYU80WnIxRVNpZGhvZWtRemN5MVRLVFU2czM4XzdMNlNTSGF3Rzl0SFNLcjJqWDk?oc=5",
-   "date": "Sat, 12 Dec 2026 11:01:41 GMT",
-   "vu_le": "2026-12-12T11:20:35.579916+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
-   "date": "Sat, 12 Dec 2026 08:57:19 GMT",
-   "vu_le": "2026-12-12T11:10:39.688743+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Youibot Passes Hong Kong Stock Exchange Hearing, Posts Cumulative Loss of Nearly 1 Billion Yuan Over Three and a Half Years - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00MmpndHI5YXNCcHBhN2RCTVA2NEhMLVkxVEgxRlJtcWpfanQ5SE9PLWdwa0xPUy1rWExzR3BlVC1oYWlYamNjSHIxTWNtUG1nUjRkemJqSGtCZ19lVXYyUWJ0d2VRdjF6SHkycmxOck1EYUUwZnc?oc=5",
-   "date": "Sat, 12 Dec 2026 10:55:00 GMT",
-   "vu_le": "2026-12-12T11:10:39.688743+00:00"
   }
  ],
  "erreurs": []
