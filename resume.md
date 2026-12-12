@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44235 EUR, jour 1.56 %, mois -33.66 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44292.06 EUR, jour 1.69 %, mois -33.58 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,8 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] South Korea life insurance ownership shifts to domestic buyers - Insurance Business
+- [Pays émergents] Nigerian bank stocks shed $4bn as returns on new capital come into question - IntelliNews
 - [Banques centrales et taux] Les investisseurs ont injecté 769 millions de dollars dans l’ETF Bitcoin de Fidelity avant la hausse des taux de la Fed - BeInCrypto
 - [Chine et Asie] OpenAI sets up first mainland China subsidiary - Reuters
 - [Chine et Asie] HKEX options are now available on TradingView - TradingView
@@ -462,5 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Sydney gets a rare glimpse inside China’s AI industry - Capital Brief
 - [Chine et Asie] Bank of China Group to provide 120 bil yuan financing support to Malaysia over five years - The Edge Malaysia
 - [Crypto] HYPE price on Dec 12, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Is the market bottom in? Yardeni weighs in on "capitulation" selloff - Yahoo Finance
-- [Pays émergents] "From boardrooms of Toronto's Bay Street to startups in Bengaluru": PM Modi highlights India-Canada CEPA - www.indiagazette.com

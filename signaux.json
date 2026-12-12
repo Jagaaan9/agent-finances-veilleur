@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T12:10:35.187082+00:00",
+ "mis_a_jour": "2026-12-12T12:20:36.124132+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44235,
+   "prix": 44292.06,
    "devise": "EUR",
-   "jour_pct": 1.56,
-   "mois_pct": -33.66,
-   "volume": 39.85978861,
+   "jour_pct": 1.69,
+   "mois_pct": -33.58,
+   "volume": 40.23795924,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,20 @@
  },
  "actualites": [
   {
+   "sujet": "Rachats et fusions",
+   "titre": "South Korea life insurance ownership shifts to domestic buyers - Insurance Business",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbUFZUlllVUlNdXhmVTFybFd0emRzdUlxa2I2d2cyamFrODJBcHRTanNHVmwtOU4tdnQ4dHdvVkIwX21GMXA3UnMzbzMxN2VaNVpJVUFwdFBhRUVfSXFZcm5ub0c4OWM5QlcxenVTV2xRMVpJaEh6dnpuQ3BkTFh1bUEwS3lPd25CYURBTk4wQl9faTNnY2FaVmZCNlgzRS1tWmFlRVNPSU9YcU5BR1NsYU1CVVdLNThCSGhLWHJzTXNHbWlUOEJFblM3OWk5V3YtOVE?oc=5",
+   "date": "Fri, 11 Dec 2026 14:48:28 GMT",
+   "vu_le": "2026-12-12T12:20:36.124132+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nigerian bank stocks shed $4bn as returns on new capital come into question - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYkUwVWxVRTROM2RGTW5UaGNmZ0FZelNpcHlYQTBxZzBFTGJtVjBMeUZHNkVVbDhaWFVCS1I1UGhXTTdSZVA4V1ZkTW9OaW56THlGaURoWVZzdmhZanJfLUdxbDVJTXJsRVhZZUdhQzhuMlMwWjZNOEZyOGtZTk9qVnE1czNwMmo4elp3NjR1bklHSFJpR0V0c296ZUM5QXNKc3Q1WUJ3?oc=5",
+   "date": "Sat, 12 Dec 2026 12:14:51 GMT",
+   "vu_le": "2026-12-12T12:20:36.124132+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Les investisseurs ont injecté 769 millions de dollars dans l’ETF Bitcoin de Fidelity avant la hausse des taux de la Fed - BeInCrypto",
    "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fellFS3RuVmRLMXFqN0tFc05PYlI4VHVIcjJKV2duNzhvTzZlSVR4VDZTZWtieEZFbmk1cC0zTEQ1Q1FPekVYSTRBeGJNdEZUeWl5UEEwU3BFSUkwX3ZQU09rYXFKeVdxRDMwQUNPQzVfWS1T?oc=5",
@@ -6495,20 +6509,6 @@
    "titre": "OpenAI's Revenue Growth Slowed Down, and AI Stocks Took a Big Hit. Here's Why It's a Buying Opportunity. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMk0yeWRaRU4ydlNBUWJHaVlmZXdidFBlQVhMalpZenVCcExhb0ZmQU0wck95VXFyR1ZSdTVqUnZQbWlGTUtzZ0hFNFI0MjR0WjlTcktzdU8xczFzUmVUdEhTVWtSckVLa3hRcmZsVkxwN0RlS09ORXJBd0lzMjlBdmVkLUNKaWNHYjl5YVhkVm9WeHVDZmprak1DdTFZb1p3am9Pa09WQmhnQndkdXVGVUtxdHlWY2NheUFuSXNwYkZYYkdoYWtMMnlKcWx0Q2tJOS12b3pDRkZoUWJfekFYNmFIaHg4dHdpdDM5Ykcydkg2Q2FoVnEyRTJUQ0FtaklEVjVWRXd1UnF2N2ZCV0E?oc=5",
    "date": "Fri, 11 Dec 2026 19:17:36 GMT",
-   "vu_le": "2026-12-11T20:10:43.316214+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Titan buys Holcim's Romanian AAC plant to clear EU merger hurdle - Dealroom",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPV0NmQm9MenZUUVV2aFYzWEJFQUlVckdOWlUwT2JpQUJMUXVJcXNoS2cxTlBGRWlTWnBLUkZab05TQjBaU015Y1E1dXF5VVpXWDNod2l3ZkpBclo1eE43NEJubmRSUDd1b0JhbWNVeGRuSFI3R3BtdlIwWWs2MmhIXzVfQkpiSVA0UDlpbGNRdC0tMy1oUHZVeFkyNk51V0E?oc=5",
-   "date": "Fri, 11 Dec 2026 20:01:51 GMT",
-   "vu_le": "2026-12-11T20:10:43.316214+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Costco Shares Muted After Earnings Beat, Risk Continued Pressure Toward $1,000 Mark - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFZwbVFsY0wwTnBCSWNsSmszM2dMMmVGWkVEay1BRFU4Y19wZzM2WGh6ZDRWOUFZdHVNdDVQa1VlMjRDMThMVnk0dzhFUmFPbXd1d3lDV2ZTaWdlVzk0N2hxR3paLUNjZTFJUVJpQ0hCQUpHcjZncWYxZzVtMTlnaWkwOHVPdjBoYjhRc19mb01uek82eEdNbmtoWXRacFhKeEw3V2ZReUlOV3hhS1dqV3k2S0g?oc=5",
-   "date": "Fri, 11 Dec 2026 08:10:03 GMT",
    "vu_le": "2026-12-11T20:10:43.316214+00:00"
   }
  ],
