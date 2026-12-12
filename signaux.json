@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T08:40:35.498372+00:00",
+ "mis_a_jour": "2026-12-12T08:50:36.325716+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44033.05,
+   "prix": 44070.08,
    "devise": "EUR",
-   "jour_pct": 1.09,
-   "mois_pct": -33.96,
-   "volume": 24.426024,
+   "jour_pct": 1.18,
+   "mois_pct": -33.91,
+   "volume": 24.8904692,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "COSOL And 2 Other Australian Undervalued Tech Stocks To Own - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHNibjBibThMS3JqblpsZF9EaGlHUGhtWl9UNW9vNHVRWWZLbUhVMHl4SV9mRUJ0TzZhWHpiZDQ0SlBXTVltbk1VZ1YzTmhza1NGcXdOZUthZ1BHckZVMXF2Ny1ZcldhOWRYQTFJQTVPcmkxeUMwWWlZY1JLaU9RaHFXcFhEd3BxT0dobndrb3BKcTV2Wm5XUnpleTVyUQ?oc=5",
+   "date": "Sat, 12 Dec 2026 08:12:44 GMT",
+   "vu_le": "2026-12-12T08:50:36.325716+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Alamo Group (ALG) Starts A $100 Million Buyback, Is The Stock Still Undervalued? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdXdVM1ZCc29KNlA2ZWFXTzVxSEpUSms3dllGNWkwQ0ZoQnFWZnB6VDlPS2lYblR4WVc2Um5GM3c4ZkRoNjJDUmQ2NHRwT1FWaEUtODZBeWtVS0JBelAzb1puc1d1SEp3UDhDWHB4b3FyazlnOFhIOTFaNW5rRlBuZ0QtQlNra1YzbzB5QjhidFdMTFlIaFE?oc=5",
+   "date": "Sat, 12 Dec 2026 02:18:00 GMT",
+   "vu_le": "2026-12-12T08:50:36.325716+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Bourse de Paris : la BCE et les indicateurs économiques au cœur de la semaine - Le Revenu",
@@ -6496,20 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3RmZFBMaHVfUWdTd0prOEV0NUhnRHFLazdMVDM2aTVSemRSZ0FlRTVycldVUEdTTzlHcGp6ZnNnbjdoQmQyU1g0Q3Y3SXJuSG1aVVdHN0cxeFdoN3YxU2VlbVdkU05oREZPT0hRaHhJWEJ2a3hZemRESEc4eHR5OUtxblV1MmE5b2ljNTJqVnAtQ09nUldlTVlNSzB5QXktYkVqNHR3azhXUkNubXQ0WmVDUWVDdw?oc=5",
    "date": "Fri, 11 Dec 2026 17:17:54 GMT",
    "vu_le": "2026-12-11T17:20:41.363922+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les principales informations de la mi-séance : les actions de Dell et de HPE reculent après une évolution du modèle économique de Nvidia ; Anthropic affirme que le risque d’une IA catastrophique s’est accru - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbkpZOVhJMzdORHdCX3hOMWRoSmtVeE5Zd3VSQ3hXMVpMRG14N0lJTDdDbjdVNW9TWjl0T0I5R09XcG1vVm5VVzZSdzRmaFJnaTA5dVRKYkN0azk2ajB5VDZvMGJPVThSWGFQdGtWRWljXzIzYUl0V3hLVEVYQTZWWjk1TEUtZXJuSi1EV1B2U0R1QTktbmd5UHVQYlF6emxBYjNGclNiVUdPYlppdnFNOWp1ZHo5T3NVZHBuRU1wTC1KdnJtSXlJNkRPNmU1Y3FVWVdnQUZrMWxic2MwQjVjVHNUVzVOd2Zza3RSN2JNdm0?oc=5",
-   "date": "Fri, 11 Dec 2026 17:02:32 GMT",
-   "vu_le": "2026-12-11T17:10:54.203977+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Pourquoi la Bourse suisse est un marché refuge pour les investisseurs - Le Figaro",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHlEQkVJWHNmQ1FfR2hlb2UtMGVKcTZyanZkY09VNHhkNlJ1a0lUSVF4OFcxOF9vSUkwQWVGNldDZDRhbWlrOTdIMWhLUUFFOUlSSFgxUDlkSVAtUTRWRVNtN1ZWV29kQ05aZU1wMHhtUjEzV19XSzhPMTd6VERvcTVhNEo3Q2tscUdoZnlnZVd6UldZV2NnTTN6QjRtTXdLZE1YU1Nnd2tZelhyLUFyaA?oc=5",
-   "date": "Fri, 11 Dec 2026 14:30:00 GMT",
-   "vu_le": "2026-12-11T17:10:54.203977+00:00"
   }
  ],
  "erreurs": []

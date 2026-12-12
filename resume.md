@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44033.05 EUR, jour 1.09 %, mois -33.96 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44070.08 EUR, jour 1.18 %, mois -33.91 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,8 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Petites valeurs en croissance] COSOL And 2 Other Australian Undervalued Tech Stocks To Own - Yahoo Finance
+- [Petites valeurs en croissance] Alamo Group (ALG) Starts A $100 Million Buyback, Is The Stock Still Undervalued? - Yahoo Finance
 - [Bourse de Paris et Europe] Bourse de Paris : la BCE et les indicateurs économiques au cœur de la semaine - Le Revenu
 - [Chine et Asie] Brian Wong on Hong Kong’s Definitive Role in Global AI Governance amidst Geopolitical Flux - Pekingnology
 - [Chine et Asie] Hong Kong builds next generation of surgical robotics startups - BioWorld News
@@ -461,6 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto news: Litecoin rallies 13% while the rest of the market falls - CryptoTicker.io
 - [Bourse de Paris et Europe] EUTELSAT Cours Action ETL, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] FED GOV COOK Q&A/NYABE: GREATEST FEAR IS THAT INFLATION EXPECTATIONS BECOME UNANCHORED; NOT SEEING THAT YET - TradingView
-- [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Index Drops 0.88% to 22,227.41 as Geely Surges and AI Hardware Slides - BBN Times
-- [Introductions en bourse] OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut - Business Insider
-- [Petites valeurs en cro
+- [Chine et Asie] Hong Kong S
