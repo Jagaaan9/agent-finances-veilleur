@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T14:50:34.912850+00:00",
+ "mis_a_jour": "2026-12-12T15:00:39.986685+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44640.91,
+   "prix": 44549.58,
    "devise": "EUR",
-   "jour_pct": 2.49,
-   "mois_pct": -33.05,
-   "volume": 58.68707533,
+   "jour_pct": 2.28,
+   "mois_pct": -33.19,
+   "volume": 60.65036089,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI présente GPT-6.3 Astra, toujours plus intelligent… en principe - MacGeneration",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVlVcHlKTEtfekw5c3hmZnBnWHI4ekhXYk00V1N5WkRzMjk0c2puajZDdlU5Nk03VENFSmNCTTBudUVMUERfRkVRYWYwQXFwcUZ4cHltOHJrQ0F0cVdmY1J1c3l1WUg3NVEyNVpXTUR5R0w0OEx6bnVMbC1nQmFXbHpZUEtQb3NxZEJOM0t4ZDhubkx6NFJkS2VtbHp6eEJTR0Rnc0d1VVhHN2FrcXZiUmo3UUlfX0pGODR3SDlwR2FRTXktV19nSkdkOA?oc=5",
+   "date": "Fri, 11 Dec 2026 20:30:00 GMT",
+   "vu_le": "2026-12-12T15:00:39.986685+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Hitachi Energy India Q2 FY27 slides: revenue surges 64% on grid demand - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdVRqaUswZ3RXbFZPanlGeWsxN1l3d0dEajJwaV9MdHdaRXBtV05mM2JpaWpWRWpqaFJMcTg2blRNTzhTQW5ZLV83empOdkV0OE9FY0cxcDRUTVAxMUZJM0JjZFJySjhLd3FsendmNFRCT0dCbWpIdjNCSVJ2ZVhuVHR0elFHR21RR0dpSmtnNkJ2bmpERnNNaWhWZWZVaFpmcXRHdmRpVGg3bFBYUTUxcy1vVFg2VFA1WDU2M0Z2UkMtZTZ0Yk9oWA?oc=5",
+   "date": "Sat, 12 Dec 2026 03:26:11 GMT",
+   "vu_le": "2026-12-12T15:00:39.986685+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Are Investors Favoring Defensive or Cyclical Equity Factors? - CME Group",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmg3RUpYRHhqdlBRQ3o0eGJzNmg1aXpMNGZhZ1Fnb2E5WTcyT2lKTXhPWU5jczJaZU9qZTJFa3ZnODJuM25wZG5QNkdzU29RQzJ0cnlFTjlCY0FwX2o3U2FZMk5abDRqUC1rckNCOVNNbkVEMzNJYVlQdGp0R2hNUl9ENU16TFd3bk5UaXFlY2UydHpjUmFTbTR5dkZHSkxtSE81VFFQU3RpUlpnN2Y4Vmh6Zm81N01Hb0FV?oc=5",
+   "date": "Fri, 11 Dec 2026 22:42:38 GMT",
+   "vu_le": "2026-12-12T15:00:39.986685+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "FTSE 100 snaps two-week rally as energy, bank stocks fall - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMDd1aGo2WHQzTm51ZmNpWWNtR003V2J4cXlxQTNqWk4ydEk2cEQ1UTl5bV9MNC1hQncwLUZKa2F1d3FmeWhuaU1VVkFxNnlXSmMzQXVabVJPcjBVOElkY3dNRXhJVFl3WXQ5c3dfVmZDaTQzTklRczBwR2NHR25PMlJsaUZZc3NTdVozX0ZFeU1LS3RhNk1LVg?oc=5",
+   "date": "Fri, 11 Dec 2026 17:44:21 GMT",
+   "vu_le": "2026-12-12T15:00:39.986685+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Tops $48k As US Labor Rule Eases 401k Access To BTC - MarketForces Africa",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGVfMnduVk9yRFdtcUpGYzY1RFltcklMSm0zbEtZSU5CNmdyck9rR3I3WkJfNklNT3Vqa1FGMDdma3FTWFVKVndZa2tSenlIajRyU2hEOXNlbjdtQnBTZ2VCeDhmSERsOE05NkE0REp0dENpUWw3UEZzX1pzSmhMbzlybXR5WEo2Z0Uxa1l3?oc=5",
+   "date": "Sat, 12 Dec 2026 14:53:33 GMT",
+   "vu_le": "2026-12-12T15:00:39.986685+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "3 AI Chip Stocks Retail Investors May Watch as Funding Risks Hit Infrastructure - Yahoo Finance",
@@ -6474,41 +6509,6 @@
    "titre": "Western Union hits legal wall in bid to exit $500M Intermex deal - The Business Journals",
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmdJT25adDZDUk04MFE2aHF1NjFtcXRlZ0pjVlUtR3lSUjNLY1FGWHZLTDFpa3dYQWM4OGlXVmhkMkxnRVFJa3VRZ2R5eldkamxaRXBObkRwZVc2RnZDdjZCUklkNFpqdGRQTWlaUXh0Rk9WZ2pwVmk2MWVqSFhNRks0ZkluUVV3X2hZZGlaTlN4QUp2WGpVR1M5MHBPelQ0Ullob2xkVFNOWFNENFdZ?oc=5",
    "date": "Fri, 11 Dec 2026 20:38:00 GMT",
-   "vu_le": "2026-12-11T22:30:36.354499+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Chewy (NYSE:CHWY) Fetches A Big Rally On An Earnings Beat And Raised Guidance - Kalkine Media",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOWhNTEd6R0tqMkxQTEVJeWtOdVpXMXQ1MEVOcnE1VUpWQ2xMbVNvckVZS09mT1A3Wm41cWtFX2pCeHlyT1lVclhKMkJuLVI5TnM4eVlQamh4M0pSQkZIWTB2WDd3SThVXzlJMDctLThCRXBNQ3puRzZZTEdMbHpteXpJQWppeTNIOXR2MVBweE10QkNZajZpZ3VBUTZRTmFqRk9GRk9nTHR6MTJQcjIyZ2V5R0hHOGc?oc=5",
-   "date": "Fri, 11 Dec 2026 20:26:00 GMT",
-   "vu_le": "2026-12-11T22:30:36.354499+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Earnings call transcript: Cellebrite tops Q3 2026 profit view, shares rise premarket - Investing.com UK",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTTlvaDZ4UUpOV3FDY0RaSC03MEdnY3N2QjJWNUV0SldFZlU0M01vSmpaNTMzWDNGSXB5UmY0Vk1jXzhIdXpleXpfUVFGWG9fU3VJek9ndWpQX3dpaXVvbVl2dEhwOXFtODBlcUZ1RFpRSFc1TFlYOXNMS2o0YlMyMlhNSk9yOWZyNG1YaldpdWxWQXdyLVNWRVVxY2lwZ2ZQSGFqNWdWQVpNNC1TMExxVFh5NXIzY1NkRmk4aFgzalFUcXJFUVNsclBSMHBVQ1VnRzhDa0xlM3FuY2s?oc=5",
-   "date": "Fri, 11 Dec 2026 14:28:00 GMT",
-   "vu_le": "2026-12-11T22:30:36.354499+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls - Stocks Down Under",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQkZqWXFhZmhjSnB1SkFVYi1pVUcybm9Pa3FMX0ZjSGFWU2RBNW9EVExFWjE3QXlGSzZqZG1YaTlCY2Nmd2JfSUFoWXhvT1ZlMjlaNWdmaG0zQUt3N3ZDWXZrRkpkdC1vajZuYldWTDdDVm4wVHBDaHhkSTJNcXZoaA?oc=5",
-   "date": "Fri, 11 Dec 2026 22:16:16 GMT",
-   "vu_le": "2026-12-11T22:30:36.354499+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Marksans Pharma Ltd Surges 7.0% to Day's High of Rs 293.9 — Outperforms Sector by 5.95 Percentage Points - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSnNNc1lmbTROdFhnSjZQd1A3aXlDWS1IQmd0cUd0V2gzdU1NUXJVUndVUkZlV0lUQ3ByaWtPY3htdS14cHlILUVFbHZLcU5hLWlCWFkyM1NaOGRJdEtla25UVzlMT2lPdGdlNE9lbXJPbDNzRUdYQ3FGX0lMMlRNZElfMXdnWnFobmt0NzVXRFhKMEk5Y3h6TlFFOWNyVm03bFViVmJUYXBBcE9oOGV0cEk4WE5wT2xDd0IzZDJ0YnRYQW8?oc=5",
-   "date": "Fri, 11 Dec 2026 09:23:05 GMT",
-   "vu_le": "2026-12-11T22:30:36.354499+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Finovate Global Nigeria: Entering New Markets, Scaling Services, and Licensing Crypto - Finovate",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRG82dmlJVEZGcXJjelA3bjZqbk5OZ2dNbUVfT1dqd3BldXhGaFN4UFlZNXUzbnVMOVp3em1fZ3k0NEJGS0pSYXVTZVR3T19hUlB2WFhjM2dJMjF2d29qd3VGNDFhMFIwREw5cmNsdmlqVWlzOWctOWxEZ3BhT0psYnlGcDBVLVg3QVI3andZZWl0WXVUeVJVb0UwZU5Od3JZczJnaU00OA?oc=5",
-   "date": "Fri, 11 Dec 2026 22:08:12 GMT",
    "vu_le": "2026-12-11T22:30:36.354499+00:00"
   }
  ],
