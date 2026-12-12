@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44043.93 EUR, jour 1.12 %, mois -33.95 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44120.67 EUR, jour 1.29 %, mois -33.83 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,8 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Bipartisan AI safeguards jammed by Congress - Axios
+- [Intelligence artificielle] Corning (GLW) Is A Key Supplier In AI Chip Packaging - Yahoo Finance
 - [Chine et Asie] China blue-chips register weekly loss as AI jitters hit tech - Business Recorder
 - [Chine et Asie] China industrial CT maker Limab Precision completes multimillion-yuan Series B, with nearly ten listed-company controllers investing - BigGo Finance
 - [Crypto] SOL price on Dec 12, 2026 at 2am EST Crypto Prediction Market - Robinhood
@@ -460,5 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Swiss Crypto Bank AMINA Opens Direct Access to Tokenised Money Market Funds From BlackRock, Franklin Templeton, UBS and WisdomTree - HedgeCo.Net
 - [Chine et Asie] Wall Street stocks find footing after AI-led rout - The Weekly Times
 - [Rachats et fusions] Sun Pharma completes Organon acquisition and delists it from the NYSE - MLQ.ai
-- [Rachats et fusions] Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports - Global Banking & Finance Review
-- [Défense, énergie, matières premières] Stock markets: Europe in the red during the Fed week. Milan (-1.3 per cent) limits the damage with defensive stocks - Il Sol
+- [Rachats et fusions] Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports - Global Banking &

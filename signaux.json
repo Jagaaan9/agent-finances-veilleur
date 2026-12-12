@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T06:10:35.952830+00:00",
+ "mis_a_jour": "2026-12-12T06:20:36.752847+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44043.93,
+   "prix": 44120.67,
    "devise": "EUR",
-   "jour_pct": 1.12,
-   "mois_pct": -33.95,
-   "volume": 17.78273316,
+   "jour_pct": 1.29,
+   "mois_pct": -33.83,
+   "volume": 17.99162314,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,20 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Bipartisan AI safeguards jammed by Congress - Axios",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNeVdPeERNcTdlOXU2eGdhWVZUMmdhZWVwaGF0SlBJaEN5U3VTQm1MY0pmTTQzak50Y0VOUm9NYjVLaTBTbEpLbF9uQ2UySXFNaGtBMXNnZ0FINV8tRzBycWI0dmhXa2M2QXU5WHoxQlphYm9wTy1MMmpIbDBTbFVKRktR?oc=5",
+   "date": "Sat, 12 Dec 2026 00:45:03 GMT",
+   "vu_le": "2026-12-12T06:20:36.752847+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Corning (GLW) Is A Key Supplier In AI Chip Packaging - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORkN1XzdITU51eW1SVHRGUDVwVU9NRnhsN18tRjh1dlhTX0gzNzh5XzQ3QjBoeEwxTW1LdHduUzJVbnVkQXJVVldDVmVYdFkxMEl6X0QzT3ZzaERtNUFnaWt0OEdPc1Uycl9WRHdkYnZlMUZWd19LZ2VWeGhPQ1BqM0VUbmR3VmxXNDRGSF9mcjBpakdjVnc?oc=5",
+   "date": "Sat, 12 Dec 2026 01:16:00 GMT",
+   "vu_le": "2026-12-12T06:20:36.752847+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "China blue-chips register weekly loss as AI jitters hit tech - Business Recorder",
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVpWRlVhZFFNaFMxVmFSempPMW5HMEM2OWU5TlRHQWp6SldXNWdPNFlwc0hjRjJSTWJfdkNVY1g5c3ctMU5WSXBwMlJtazhkdVBSNVktSkw0M3dUQ0hPWnl4R3pseHVMcnBsRjR5WWVjdlpUaGhmQVBWZ29oenMyNEplVS1mT2Fac2QyNVpoa2JSVEcyVWU2emhiZnVWb29ib2fSAVZBVV95cUxPWjFSVElxZEFWZnphb1dEMEJrZDhGU096elExUWwteTI2MG5ZeWdDWGltc1BfQ3h0UjJVcUNkdXVWZVVjVmtXRXpaWnBoVl9Ra0dLbC0wZw?oc=5",
@@ -6495,20 +6509,6 @@
    "titre": "Asia stocks slip as Nvidia turmoil clouds AI trade; China chipmakers rally - Investing.com UK",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUY1Q0ZsdmRnRklXT3lpd1dLX1pidS1Ra2dPR1RlVDNPTXZxRDZxUjBKcTJaRWFGdGJsZGxXcXBSY0ZPdzJlbzhtbUFSNFNXWnpSWVlkQUZkQzNFdUJXRmx1dS1DamppWVNxZW1jdzB5VTB6NkVaWHA5UDFBWmRHMkdoNjgwRDY2d0VMNU1fYm95eEJ4NXJiZHlIUy1hYl9DZ3R6Y3JTZVIzYXlDeGZkVkFRWVNDbTJnSk5N?oc=5",
    "date": "Fri, 11 Dec 2026 04:12:00 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Micron Stock Rises on Memory Chip Breakthrough - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXdxR2xkRTExSjF4SGhhSHFmVVlOZGlncGhqRVFuSUd0eXNOcWY0Mlc2TXhxWnBfeDFjaTJSZFBHanF1dEdCX3B0aGM1V09jVGE3eFRVdVpRSE5FcW1TS0NDQUxteFlYM185UXVJVlVMYXh4T1E1dnBySHVsTG1GeTFiMVJ6UQ?oc=5",
-   "date": "Fri, 11 Dec 2026 14:45:00 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "International Biotechnology Trust holding KalVista agrees to Chiesi bid - Proactive financial news",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYkFnaTFSRWxqTEx4b1JKaFZBWHlwb1AtTXVRTkhVa09SVTJibUpEeTJkbEw5MVNMMS1fYVpNVHNaWlE3MU1hemo0ejlPOWo1MlJqS1ducHZFSTBjQkJSUTJZWV9tTWw2VW9LNTlGMzd6OFhNNUJrUm9kTkoxT0J1bXhVZm96dl9yZ01sTVVRRXUzeWxDb2l4VEpVYjA2SXVTeXl6UTdvWW9Fck04UmFDSU1fZ1BpZDAxTmxQQUFJRTkyRHZrS3otb3I1bElVUEFlNHA2OEtXbmxyUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 15:30:00 GMT",
    "vu_le": "2026-12-11T15:40:36.686264+00:00"
   }
  ],
