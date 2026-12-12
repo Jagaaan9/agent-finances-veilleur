@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44461.99 EUR, jour 2.08 %, mois -33.32 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44451.48 EUR, jour 2.05 %, mois -33.34 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,15 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Faute de financement, Nscale suspend un projet de centre de données IA aux États-Unis - IDNFinancials
+- [Anthropic (FR)] OpenAI dévoile GPT-6.3 Astra alors qu’elle cherche à rester au niveau d’Anthropic - Zonebourse
+- [Marchés mondiaux] Wall Street rebounds Friday as falling oil offsets AI-selloff fears, Fed jitters - CEO Economy
+- [Bourse de Paris et Europe] AMUNDI Cours Action AMUN, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] SODEXO Cours Action SW, Cotation Bourse Euronext Paris - Boursorama
+- [Résultats d'entreprises] Weekly Equities Outlook: Oracle, Micron Technology & Nike - FOREX.com
+- [Défense, énergie, matières premières] The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock - Yahoo Finance
+- [Défense, énergie, matières premières] Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission - Yahoo! Finance Canada
 - [Marchés mondiaux] Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff - 24/7 Wall St.
 - [Marchés mondiaux] Energy Stocks Slide, Airlines Rally as Growth Concerns Hit Oil - Bloomberg.com
 - [Marchés mondiaux] Dow Jones, S&P 500 and Nasdaq Forecast: Is the Santa Claus Rally in Trouble? - Coinpaper
@@ -455,12 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic stock rises as CEO takes aim at Jensen Huang and Mark Zuckerberg over AI safety - Yahoo Finance
 - [Anthropic] Anthropic’s IPO pop goes into reverse as shares fall below $83 - Digg
 - [Anthropic (FR)] Pari inédit des Etats-Unis sur l’IA : les voyants sont au rouge - l'Opinion
-- [Anthropic (FR)] OpenAI devrait faire son entrée en bourse à New York au premier semestre 2027 - La Libre.be
-- [Intelligence artificielle] Gulf AI Ambitions Face New US Chip Rule Ahead of G20 Summit - الحرة
-- [Intelligence artificielle] Why Rivian CEO RJ Scaringe bet that winning in self-driving will be the key to winning in electric vehicles - Fortune
-- [Pays émergents] SpaceSail Misses Brazil Satellite Target - Briefs Finance
-- [Pays émergents] India bonds ride Treasury rally before new 10-year sale - ETCFO.com
-- [Pays émergents] Prio S.A. (PTRRY) Analyst/Investor Day - Slideshow (OTCMKTS:PTRRY) 2026-12-11 - Seeking Alpha
-- [Pays émergents] CAF issues first green bond on Colombia’s stock exchange - IntelliNews
-- [Crypto] Is the Bitcoin Crash a Buying Opportunity? - Yahoo Finance
-- [Intelligence artificielle] Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail
