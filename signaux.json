@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T03:30:35.602486+00:00",
+ "mis_a_jour": "2026-12-12T03:40:44.531813+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44010.56,
+   "prix": 44041.18,
    "devise": "EUR",
-   "jour_pct": 1.04,
-   "mois_pct": -34.0,
-   "volume": 13.40318177,
+   "jour_pct": 1.11,
+   "mois_pct": -33.95,
+   "volume": 13.61283423,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les Bourses européennes terminent en baisse - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmpUNGQ0dzdWMklkVHRqWWFjOEs2UDZiTTBHckRFOHVfQjVyc3o3X3JlUzAwVmREcTRQbDVIOXFCTFRybEVRSzljM2xJZ2xZTG9maTAyWmljWUEwRkJPbzNCRGp1WDFBdTN2cXlDMUxTLU5XZkNoY1d1cjY0NEpWRGJZOE0tVFJsSVk1T3FIb0tmSGVyTjN0Z3dwS1RPelpISk9ndFFNTQ?oc=5",
+   "date": "Fri, 11 Dec 2026 16:49:22 GMT",
+   "vu_le": "2026-12-12T03:40:44.531813+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRjRGcXA5Nk1vMlBGeDVPY1BWSGN1NzF4YWtUYVVXN0xucVFNYlZHeEtsQkYtckZzR2hpTU52TDV4cmVldjRDaFp0czI1ZFNaOHU4RXFXQXZib3QxRHZVNGR5TlVXXzJ6eXE2aTJVUk1NUWVwZHg3R20xOVhxS0tiaGhQVXNIZzYyc0ZWamotSHV6TGlLSWEzdlRTTDlUNGY5T2c?oc=5",
+   "date": "Sat, 12 Dec 2026 01:30:00 GMT",
+   "vu_le": "2026-12-12T03:40:44.531813+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Actualité high-tech du 11 décembre 2026 : Anthropic à l’honneur, cybersécurité en Suisse, DeepSeek et Game Awards - s2pmag",
@@ -6496,20 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGhBSFFpcFpfcWRfSGZKZDhBak9pTXV3eWUyblFONnJqRnhkUEpZU3dBenFtN0lQVE1NaHA2M2duT25QMHVOMXVxcXFuRFFKZ09LT09qNThwd041YURhTkNqbk9hWlJSYlQtdE5rMkk2OTNRdmhCam96b0VFQmpjY2ZhQW0xQURqNTAxSlpPc1I3dWZCcjN1TjZrZUUzendp?oc=5",
    "date": "Fri, 11 Dec 2026 13:45:00 GMT",
    "vu_le": "2026-12-11T14:30:36.912503+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Goldman Sachs Cancels Bitcoin Income ETF Before It Launches - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU09iVkh0cEFoUmxFSXdNTmtfUHZIbFUtQllwa29HSFRlbFRTRlJRQnZTc05mb2JoNENiQ3pKLXIwMlhuX2dNVlBoYXFuZnRGbXRRV0FNc1RSRFB0WHBFQjV4ajA1WkNqSEgyVnZSdlNEb0F4WXp5SkFzdXV1OXFVOTMxRmczTzlRYm9sbWJJU3ZiRzR4Vi1HREpMcnRISTktQ2ww?oc=5",
-   "date": "Fri, 11 Dec 2026 14:12:00 GMT",
-   "vu_le": "2026-12-11T14:30:36.912503+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris flanche après la Fed - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSm5JZzNsNndMY2VtNGo3TGpJMHBhWThWdUN2aFZuYUpRNXR2UFFnZi1yQVlBRTdYd21IeGZQNk90ZEhucExEdjJsRGJheGVxVnl2d3h1cllwZ1ZGUllFN0RsUmhSSUZXckxGRERacEJKZTc2dHVXUzFCOFg5UkJjZjlHUDQya1JReXcyNl8wbUpBUW9IWXg0cVg1bXpUTlRqa05STXpBQ2NCRGx6SFgteTVxX3NlVDdG0gG-AUFVX3lxTE9oeG5Fb0puWDVRdV9ibU9zZzAtdVJLeWNhUU5nMGZ2b3pTR01aakUzVDd0MkNHWWdRZGVuTi1EUHdhbjJ0VHZQNGFBWDFYVk1GcFFRVzMyQ3N0NVR6QTdwaUh4Q2hnQkZzSXpSN3pueTFJSUFrblJLYm9LVm1rTDd1bklpNFNVSlk2RVRSS2RuQXZIYzFkd1VYblRKSVFWUXlPRmYzbFpTN0oxZTdPRXhHY3FlOHhLYzNxODBSN2c?oc=5",
-   "date": "Thu, 10 Dec 2026 18:30:55 GMT",
-   "vu_le": "2026-12-11T14:20:37.746012+00:00"
   }
  ],
  "erreurs": []
