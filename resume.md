@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44194.94 EUR, jour 1.46 %, mois -33.72 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44220.85 EUR, jour 1.52 %, mois -33.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] OpenAI in China? ChatGPT-maker sets up Shanghai unit despite Washington's chip curbs - The Week
+- [Pays émergents] Nu Holdings Gains Customers: Can Engagement Drive Growth? - TradingView
+- [Pays émergents] South Korean savers swap stocks, bitcoin for bank deposits - IntelliNews
+- [Pays émergents] India bonds ride Treasury rally before new 10-year sale - cfo.economictimes.indiatimes.com
+- [Pays émergents] Sensex jumps 765 points, Nifty reclaims 25,900 on lower crude oil prices; auto, bank stocks rally - bfsi.economictimes.indiatimes.com
+- [Pays émergents] Citigroup injects record $2.4 billion into India operations - ETCFO.com
 - [Anthropic] This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You) - Yahoo Finance
 - [Anthropic] Countdown Begins for Anthropic's IPO Next Week - marketscreener.com
 - [Chine et Asie] HESAI-W (02525.HK) Repurchases Shares in US and Hong Kong on Thu and Fri, Involving USD2.21 million and HKD3.82 million Respectively - AAstocks
@@ -456,9 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin and Crypto ‘Belong’ to Their Users: Cynthia Lummis Introduces New Bill to Protect ETF Investors in Case of Blockchain Forks - Yahoo Finance
 - [Anthropic (FR)] Actualité high-tech du 11 décembre 2026 : Anthropic à l’honneur, cybersécurité en Suisse, DeepSeek et Game Awards - s2pmag
 - [Pays émergents] EAM Jaishankar visits packed Rogers Centre ahead of PM Modi’s Toronto address - The Economic Times
-- [Crypto] HYPE price on Dec 11, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Résultats d'entreprises] Planet Labs Beat the Quarter. Guidance Still Cut the Stock About 17%. - Money Morning
-- [Bourse de Paris et Europe] CAC 40 : quelles perspectives pour les investisseurs à l’approche de 2027 ? - Patrimoine Magazine
-- [Petites valeurs en croissance] 10 Best Undervalued Cryptocurrencies to Watch in 2027 - Bitcoin Foundation
-- [Résultats d'entreprises] The PNC Financial Services Group Sees Loan Growth, Holds Guidance as AI Payoff Nears - Nasdaq
-- [Défense, énergie, matières premières] Government Cybersecurity Stocks Facing New Scrutiny After State Syste
+- [Crypto] HYPE pri

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T09:50:35.386754+00:00",
+ "mis_a_jour": "2026-12-12T10:00:38.149003+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44194.94,
+   "prix": 44220.85,
    "devise": "EUR",
-   "jour_pct": 1.46,
-   "mois_pct": -33.72,
-   "volume": 32.85545573,
-   "volume_relatif": 0.04,
+   "jour_pct": 1.52,
+   "mois_pct": -33.68,
+   "volume": 33.16636991,
+   "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI in China? ChatGPT-maker sets up Shanghai unit despite Washington's chip curbs - The Week",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXVzem9PeVZVdk5zUjNZcmJ2TW5wc3Q1STd6dVZMUmQzY05hT2drUHFjTGZvYjJJMFNfS19Oams5R2hXMjdHR2VUNkc4UDVSNHNHVGR5MjZKbHV4ZXpmMFBhbDNZeTgxWG5IdWlmdUhMMVpGbWNUa3I0U0tZUkZmS1I0dDNtMXlOWVdpMjQ5T3BGOVlleVpvVnJpdnVJZS01Nm5Sa09RcXB0NTNLa0NuLXNYX3pqbTBKd05aX3RHR3hnOWx1X1NLUzVGVklkVGdV0gHWAUFVX3lxTFA5aGxUQ1BQeFhabzc2WGVJMnVfWHlENzdVYm5YX3JvMWlZeGNSNXFNTkpzSlp0WDZwUm1hcEZNeFRQel9CZ1BXcEJFbkVPTXZNSzFEM09TTWJ0c0VaWkxHTjBpSVhpcjJ6cmszV0hyVUFmbDNiU09GOTNkWmM2WVY0Wm1yamFtdVhqMkF2ZmFCNVpuTmZTcGhLQzVIYk5QdGZRcTN0T3RncHBQTVllNFNoOGM2Y1EzS1ZGVkl3QnlMeDM3RTBjeUlrenFXMFVHTHAwUnlfWEE?oc=5",
+   "date": "Sat, 12 Dec 2026 09:46:43 GMT",
+   "vu_le": "2026-12-12T10:00:38.149003+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nu Holdings Gains Customers: Can Engagement Drive Growth? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0VkSTJaM2hrR2ZyREh5WjhDa0s5SUxlazVmS2xoMVVBU18yNW1XVzFjc3RiSS1uMGRlUG05eDRkWUNYb3VPa19ZRDBkYXQ0UktJVi1qczdfQTd5SzFqV25PNFg5X1FHcE5JN084WWkwcjJvR29MYWoxb0JhUV8xMms1WmRsa0FhRjBPZ0d1RjF6aUNzRzdGSWFwRzJKYzhqYS0wa2tBbnpCbnJxYmgtYQ?oc=5",
+   "date": "Fri, 11 Dec 2026 14:11:00 GMT",
+   "vu_le": "2026-12-12T10:00:38.149003+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "South Korean savers swap stocks, bitcoin for bank deposits - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb0xtaFdaZ0xqeV90V3VNX1Rib29pX3ppYkFXYnluM0o3UVV3WHhoVndVMjVFSGQ4Um9nemo5Rk1oUkhUeDRfSlJwM3o0N0FpeU5Bai1jblZwLWxCWFpjdGxCR0FNSmE2dmUwYi1uYy1mQ2Qza2FWU2tsZnd4dUFuYzQzdWZwbFFLMmhqRkdvZw?oc=5",
+   "date": "Sat, 12 Dec 2026 00:45:37 GMT",
+   "vu_le": "2026-12-12T10:00:38.149003+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India bonds ride Treasury rally before new 10-year sale - cfo.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMjJzQklJb1lCQ05PMUNYMVR1WFJNQzVrMVJDeGpDRDZXY0lEOGxaTDBvZmlXYlY1d2lGSnYxQngtVzNSTmt6VUpod0JmcVUtRTJpSTBBekpVdmR1dml2anRTTlZJbWJ5V2ZwUzZnQ0p0QzBHV1VuSTZFUkhzc3I5R3IzeWl5MmFFZnFBTDFtT01OQzZPbmJGYzkzU094MG9RSmFsNXVLTzl0S1IwemxMdk93cUV1WHNnQmliZ25GY3U0TTJSaVdENnppakpyNmRBdDF4YnVOQmFDQ09ONjllM2ZkdjR0QTd4NjdzZjFrNmk5VzdERXRVTtIBtgFBVV95cUxNQjEteUpjdFBoVkpsWV9Vc2gzMG41QVY2TlE5NHEzVTRyeklISDM2dFZxSERrLWJlNXpnLW5jdFNwVms5SGRlcFRWY3dERmZZaS1fTkc4UHQxY3Ewc3NNRmp0d2d0TnFIOVdoUnZrNTFobElTSlU2Wnc3Um9IZHo1U2JtaFdkcFNFQy1CUWdQdE1DVFRCYW9aRTFpdW5FQTVqVlAxNi01ZTZmVTV4OVVMd0NGRzRXQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 03:00:00 GMT",
+   "vu_le": "2026-12-12T10:00:38.149003+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Sensex jumps 765 points, Nifty reclaims 25,900 on lower crude oil prices; auto, bank stocks rally - bfsi.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMHlLVkcxUVJ4cWlPb2ktRFBXaXhmMkZNMUg1U2pJVkcwSkxtYlZZUVB6cVR4bmVRZ1dpR3lhTFNINzljN1M3NHRiV25VWkpObHUwTzJpUDBBNGNjTEJXcmxQR0wtVXV6M1JTZEZoQ1hsZWtQSUtjdC1zUkhaV2JCM0NGQWN1VGQtZ1FydHAxMEhvTXB4Tm15NS1hTzliX0F5MUZFRjRHNUp0MHczUmFHRUNBZnc5R3BNTmFUMXFPcjFROWo1WmxTdE4yRS0zaE5WUFZiX3BaalNFNFhMNlpuTFhZZE9oODJmV0HSAe8BQVVfeXFMUDkwSF9JUWFlZExNV2pqT05HckcySVF4Ujc2cWhVMDJ4eEgyOW9nemhxTHNwLWE1RTJvdmdCWEcyTVdGTjdvOUZuZ2dOcGVtZGVCUWpveVROSFkxT2Zuam5NRVFhRWVqWkd3b0ZPZ1FSRmEtU0NfMmI2NWwxSUozdlpxaFYtcDdzRkUzTVBNUURTUUR2N0xycnNXS3Q2aEd3T1JpTEtJNncySlZaUXZKNnpqam9kQnR3XzhYaFVkZGRrTS1zMU8tTzloNEw0UDgxelhyLWxoVDhPUG1od3k2Z2Q5WWVkcWw0VG5qZW44NVU?oc=5",
+   "date": "Fri, 11 Dec 2026 12:33:02 GMT",
+   "vu_le": "2026-12-12T10:00:38.149003+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Citigroup injects record $2.4 billion into India operations - ETCFO.com",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT1N2R3ZkdlU0bjNrYm93Y29lUEg3c1ZUTjZUMG4tRGpzckdEMnVMVi1KdmtXU0tid3JhRkxSWXZRSkpBNWZhbXhZcTNaOURGVVpWMFQ5czR2N0t2Z2RucDVxTTI1dUVIR0NsLTZWQXNlNVdaLXg1WjVQcVdHb3JnLTVOVjY4MXNCQzZ1MjhrVWV5SVhTN293MzJjZG9EY2NQdFZBT0VtaVNja0JXXzFoT2hrTTQwS3FraW83aHVqMXc1Tmpxc3pTV2NZVU1mY2_SAdQBQVVfeXFMT1ZVZlNWa3lLanVtNGdMMFVIUXhnaTlvOGNNOENvLUwtSVZLaXpZenBqajl6dTRKQ1RBM2VvOTc3TnR3aHNNd1lXYnRHVDZxVlUydDJkRExOWjBRanpTOERGYTNGTWI2aGVMZEwybGZwYlVrWmYxSXgxNlZkbXo3Y3BlNDEySG54ekVrVXl3OXFBbHVfbEdybFJ1VDdPMEJCVHlOWUw4Yy1aR05wN0UtVmRNRlhxb3pvM1lfMzEyZ0R1S052Zndsc0VaVVBKX0pBZUYyRnc?oc=5",
+   "date": "Sat, 12 Dec 2026 06:25:35 GMT",
+   "vu_le": "2026-12-12T10:00:38.149003+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You) - Yahoo Finance",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWFhWa19WWWFldUFZOWNqSFNqQ1RqeWRsWVFsN2ktTmFTa0hua0dDNjNLNVE3dEVkVUEtLTlwZ2NicWpHMTVocVYzWHBxNDZBLS1uai1IaDhrbzVEWWJ5QnVlN1RocEJybnE5d3BjendpV3F4Y0lPS3FBdjJtY1lJQTc4b1pPSHA4aTdSM3RZdnQyTE45YW5RTWFXal93QmxxZ0Q5eEdjQUh6QnJaX2VhYzJWZ2ZXeTBhVWRCLTg4Mzc?oc=5",
    "date": "Fri, 11 Dec 2026 18:00:00 GMT",
    "vu_le": "2026-12-11T18:10:36.899449+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "GameStop Eyes $15B Share Sale as Its eBay Takeover Bid Heats Up - The Coin Republic",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUnhUTzh0Mktoa3pjUDM0VU1xbDJfYWYzUkxvZXlORktsWjJNM1JyYUIyUDZWT1oxTjE1V1ZBTl9QXzBic2hCS1VjcTc3eUVKcUVWT3htSFV0dWtkUzRVdUctbHllQTNYLS0zOWQ5QV96a05DeU0tamdFeEhLUERqcVI3VDlUMktfOWpFcnFyS0xkWHp0WVZCWWQtdFRNNDcwVXRnSGRSTlNhd9IBrwFBVV95cUxQbmhXblVZVWkzVjBwaDhBMGZDMUNjTXVmRDM2ei05QTZVNzhNbWtiZENiY1J2TlZEdlotaW4xSnMtR0c2Z1F5SVo1aUMwTHJJSnNEaHc5X2RGZHZCZ194QkdVamg3WEluZXktcDdad2w2STJRM2ttUlhfbW5Obml4cjlfVl9WTWFDaG5ldkZLUE5DYkNrYTNtNWtKcy1FVUZmSUNPczYtU0U3YkZCWUVn?oc=5",
-   "date": "Fri, 11 Dec 2026 03:31:11 GMT",
-   "vu_le": "2026-12-11T18:10:36.899449+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 11, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQXzBlSlF6clBUVmEzYnQySkpGeDZNMEM2YVFOQzZaZERVVWJMOVJBd3pyMWxJQzB3dWJRcGROeTN3c29PQnVaQTFHT1dVNWhhTGZ4WmhWUHVZOEllQ196MGpjQnZsaEJKZTdFc0NiTGxhYlJ6V01ZZ0puU1NFR2RzZ3Zfc040R3ZWRTE3eTJZcC1hcllYUkszWFJjQlVGN1pxYk5Odmg4ZVRlVmJGSE1N?oc=5",
-   "date": "Fri, 11 Dec 2026 16:05:15 GMT",
-   "vu_le": "2026-12-11T18:10:36.899449+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "RÉSUMÉ 1-Les responsables de la Fed expriment leurs inquiétudes quant à l'évolution de l'inflation - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTHdlbDl6N3pPZmdFNEZlVENqeTdnMWdMeWtqNU96OTMzc29vTU1CQnd2cVB4SWh2NVlZREFrMENMeUhuY1gzTGQ1ZVlvLUI1ZkRTUGpibnZ2dFVBUU9zQjNLWFRaRC1ZTG5pUkZOSzhZaUZrLW1TZ0hVcW5uQ2dBWnlBVllJeHpWWjVCM1FhNjM5TjFOQ2pPTWJ6cDlDTVFQdXh3TDBpMmdsQjJzR0oteXh3d3NWSlcxaGZVbHc2amtJZWxiVDl2NDVDTGVuX1QzQlNuZW10dllFQ1FvV0MxaUhXMHpKWUdTc2g1N3BWRU9sMlJQQXoxTVJ5SlBJb0lyVzVKZ1ZJUdIBjAJBVV95cUxPMDE1aWR1YXRUc1l0bzVkeXlaV1p4R2NkYURlMFhxZTlFM0Y1Y0xRaU9GVFhIS2NNTHBXZHgtNWM4ZVdJdGNYRW5UeUlxX21QblRFSFV0VHZWQnJkWVBqSmxpRVdqcVBiNzgzTVBiaEZjT3gyejM0aW1zYzVIY1c2N1UzemZlVk5IeWM3cVp6MHlHMlZkSlFzd1R3QVlXYVpWQXNHTDA4amNHUXFqMDZ1WXpubldKZ0lwUll3Yl9HRHZmajVOazVEeW1tY0RNd3ExdUJOaG5QQWFRaGJjUXpabk5IbHhvSDRvS1B5RW1vMWFPMEROSVUwbGMwMkpPYW9fSnZ3RXdiWURwTDN4?oc=5",
-   "date": "Fri, 11 Dec 2026 17:53:50 GMT",
-   "vu_le": "2026-12-11T18:00:37.435042+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom Is Emerging as Wall Street’s New Favorite AI Chip Stock - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdjREYlprQW9KcmxSTkkxcmpFdmt6RnUxOWF0eVBWMm1qRElLOW5IaHU5MVh4NVlIcGNUcTRwSUV1OUR5WDA1bFY2bXR4cENac0NzWk9qR1JMZjRzT282dkoxQVB0ZzVBcUdnMmgwN1UzNDNLR1QwdHkwTEJDVzluU1U4ckZVM1ll?oc=5",
-   "date": "Fri, 11 Dec 2026 17:56:00 GMT",
-   "vu_le": "2026-12-11T18:00:37.435042+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Hinge Health's Strong Q3 Performance Prompts 2026 Revenue Outlook Hike - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNTRnUXFCeTk3ekFPQXVhdVRpTHJaal9fRVJuRUQ1eDFwTnZDTHRPc1NFd1hYMHh3bEh0TC1UdEQ0MUM4MF9XX1dveHhWS2l2ZFQ2YVRWa2JZX3dGaFJGSk9BTXE0OXdSWmlxMlhBXzNUM2dpbjA5X0laaG02LWVqSlgxSFBidHYzdzRuYUt1NFBIY1pIZHNaQ3NjQU4?oc=5",
-   "date": "Fri, 11 Dec 2026 16:28:00 GMT",
-   "vu_le": "2026-12-11T18:00:37.435042+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Why CACI Stock And Defense Tech Contractors Merit A Closer Look - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRV9OUGxRR19PWVpxX1VxZ2U4SXNTXzhhSHNjQWhXWGRKTWFuZnZBVmRzUm5RcFVGVGxWOGdKUzgtX0k0TmZ0MDgza2tCcWd5Sm9QanJGb0FJS19kR21jaUxLMWFHcXFuQnR0eXRQdUZXbWktRHAtblRGaFFUZGNENVptbGFET2tSYW1HV3c4T0FYaGJlSEFR?oc=5",
-   "date": "Fri, 11 Dec 2026 17:14:24 GMT",
-   "vu_le": "2026-12-11T18:00:37.435042+00:00"
   }
  ],
  "erreurs": []
