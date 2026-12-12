@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T12:50:36.663285+00:00",
+ "mis_a_jour": "2026-12-12T13:00:35.415796+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44253.22,
+   "prix": 44338.54,
    "devise": "EUR",
-   "jour_pct": 1.6,
-   "mois_pct": -33.63,
-   "volume": 42.27925034,
+   "jour_pct": 1.79,
+   "mois_pct": -33.51,
+   "volume": 42.61519516,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQkgwclpZelp4dXVhekFvZC1mbDR4TjJFVkJ3UlRDZHlBYVJNYlhKdnJBWV9CV2U5dXZFVFBLVWt2VENSRGMyTjN0aUpORnZZeUttMDk0S2dfRGNHN1BrM01Ncl9FemhDRHFQRFJtbXIzUVdYbEZDNUFlR1VnOWxWNWRmRDVIcHFWelpKYVBtSFZoVHNTNi1mSk1YNVU5bnk4WmN3aTJfV2lEUlF1ZFJpbnF1VF9IRFlUMFZ1S3pjbDN2dm5Edm9IUjB4cGtXR2oyVDAtTWNxTDMwMkQ5YU5GMw?oc=5",
+   "date": "Sat, 12 Dec 2026 12:23:15 GMT",
+   "vu_le": "2026-12-12T13:00:35.415796+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObWZ6R2k2ekRwSzliRGhVQzNvRkh1RTlNTDNjVXhCZmxBdzNsTUE4aERGNGdWTnhmVll3X2gzYzN2eHg0OTdNRF9TRlZYNGdaclpzdmtsWk85OU1WdHJ4ZllnNUg3M0Mxa2pCVW1scm9peVFsRklRT0MtNHNTcUN6ZmlOcDA4YzBsU1NpTk8yZlZjaFRoQnA0eFZ1NFZ0Qmd3NzNwN2FVTjAxcnF0ajU5dU9EX3NHYm5jc2Zld3ZkM3JhUVRWT1VWV2oydnNMT1BpNmxKTEZNUG1NMFhO0gHiAUFVX3lxTE92SU1QcjRoM1JyMXBKcC1zdVV4dDI1WmxSZUFkR1ZpRi1EclU5XzRZVU5YVjdncmZQMlRsblhFSHZTcUcwQTRNZ0tHcjRPbkF1MmhZNE1FdFJEM1BMdzF2S1FWN0NmVUJ3anpjQmZpaWJVZlpMOF92al9NelBtLVcxeV94bFRzdy1fbFQ0SU42M0QyLUYwOEdjNnJqR3dZNzRoZU9mR2ZtVkNUckZpdXZBLW5lWU9kS3NHOGNSSWhVQzltWHU3MVM4UzNDZTZyVWV2UUhSMC11N00tVkJsYXJ0REE?oc=5",
+   "date": "Fri, 11 Dec 2026 15:31:36 GMT",
+   "vu_le": "2026-12-12T13:00:35.415796+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "L3Harris, General Dynamics, Lockheed Martin Land Over $15B In Pentagon Deals, But Shares Remain Flat – A Look At This Week’s Defense Contracts - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHplSWZaUlV2M0w1NTNlM0cxclNzM0QyMG45aWN5VjY5aGxNc0xQek02NlF6cnkzVWp5RUFWZ09Ja1lDcDl5SnhqcmZJcVF6OU5uSmh6R29wa1llc2tOeHhJRFF1aGlaSzNhQ3Z1NHJlamxLb2dkSzNDbHJ2MGJGQ2QyeHpPM3ZzYmFleEtMSnNuRklVYWVlSzBpYmlLeVBBZzJib2NFc0RFZw?oc=5",
+   "date": "Sat, 12 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-12T13:00:35.415796+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Is the Bitcoin Crash a Buying Opportunity? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzRBdjJuTnI0cUJzcFh1QWxPdFdtcG5fcEE5Q3A0ZzU5c1BBTTc2WHhjSUlQblBSWmxTYVVUeFlEMWoyM0tXVHloRVNmeGFKbHY0Z2M2TDUwQl9Kalc1YThqRXN3MFE2RkRsRXQyTV9FNWkxQVZ0OUpCSnRHR3ZJS0c2WHhJRE1ReS1uMw?oc=5",
+   "date": "Sat, 12 Dec 2026 12:40:01 GMT",
+   "vu_le": "2026-12-12T13:00:35.415796+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
@@ -6481,34 +6509,6 @@
    "titre": "Can Anthropic stock continue its recent climb? - Invezz",
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRV9HRTJFcHZwUi11bDNtamZsbThHNXJvZVBUcmZNUk9Ucjh2aklZVEJxQVB0WklIMWtmX1JGYkY3RGw2UXlXNEZrYWtGaXhjOXBleVFtY1ZWR190ZFpzZ3JuU1hnYTY4V01RWFo3MVkzOE5JSW1wckJ0czNZYTBoYkUwUVhjR1M2TEhJYQ?oc=5",
    "date": "Fri, 11 Dec 2026 15:56:11 GMT",
-   "vu_le": "2026-12-11T20:40:44.076173+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: These Will Be Nvidia's and Anthropic's Stock Prices by the End of 2027 (Hint: Only One Is a Buy) - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOTW5RY1FUeXczTXg4Y2QydVNldnUtQUNlR2lBdTFEQW0yQURDX1RYSHl6a2RkUV8wVGpvYUdfTk1LcVkxaVRSY1JCajJtS3Z0MEUtSktJczlpc0ZOZTlhZXl0OGNfbU5sb3lweHFJQXkyRVhFc3lYdnZjZ1pPYmZWdW9TNjhFelNPdG9SVVpYX3RrVTVZMHdCMjNfTWUwMTJCdmVUamNZa1Iyc1ljOWdyRXJfREFpUEhQVm4tc2ljMHd3Q1JJNm5ZUGY0THhiQlJ4MXZhODN2T3hEMEtiR2ZuaWtHOTBBUG5XOXBPMkZXV3ZRcmpLVkhpb1F1UFZmMy04c0pMckFnM25FclIxY1lMMEhIQVdVQQ?oc=5",
-   "date": "Thu, 10 Dec 2026 20:57:30 GMT",
-   "vu_le": "2026-12-11T20:40:44.076173+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic et OpenAI déposent leurs réponses auprès du Bureau de l’IA de l’Union européenne - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYWFfUEVNb1YxY3BvVmpfMjNYbEN4YWlOOHZkcHNhaGo4ZjFUQmtVWlpwTk1nR2I1eXVGOWoxTWowQW91cEdReEZHN1hDbk5RTm04R1FlYXFpbWsyUjRpS0R4R3poZy1Mc25aM0JGTmh0T1k1blBoNWJVZTVtUklPMmt3VGFIODgwc3Z3dS1UMC03LU9TRG5sOE9ERXctMTczZmNvRXpvSFptMnZYeFZfNTNpaU1wdUZnOVEwSlVEZ2xGNE1oenhVMElsbmdiR2ZmeUFlR3JSNnJGWHZwNThYT3BxcmlzRjA?oc=5",
-   "date": "Fri, 11 Dec 2026 14:24:14 GMT",
-   "vu_le": "2026-12-11T20:40:44.076173+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Why Broadcom’s Latest Earnings Beat Could Restore Confidence in the AI Trade - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbVllcUhBOGxpTzZCb3hPcS1qYVJNeF9XQUY5Mjc1V042cC0xblRla05uNXI1NXZnS3lCWktTQTlCbDEzbFY1bEd1UkJlbXQ0RTVVTDZGMFVTeUpGNFdBZnUzVHpvY3hTZG9TODZHcFJuSnc3OVZPOU8wUmRISFNpRWd6Y2tVdTZBWjVwdTlPUUJnMGhLRWYzdHl3ZzVGaUtUVEE?oc=5",
-   "date": "Fri, 11 Dec 2026 13:45:00 GMT",
-   "vu_le": "2026-12-11T20:40:44.076173+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Docusign (NASDAQ:DOCU) Signs Off On A Beat And Hits A Fresh Annual High - Kalkine Media",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjV5b2w4YkZHVzVObEctZkxfNHc3cGJ5SlhOTV9hcWNjWXZlNnVNZXlwelNTVHN4eDM2RHNLa2VNOHFOMVUzT2JUZ1pPeUt3VnUweXpJbTRlLVU4Mzl2ZjRJZUZqMHlFTEdYbEl4QWJGbUJxVWhkVGR5VVhmbXNNWEk4bGN4eXVDRVcxLXlITzBDQnNITlVuZVc1MmNzTjlZS09kWWlCWWx6N2R3ekpB?oc=5",
-   "date": "Fri, 11 Dec 2026 20:26:00 GMT",
    "vu_le": "2026-12-11T20:40:44.076173+00:00"
   }
  ],
