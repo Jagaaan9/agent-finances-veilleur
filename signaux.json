@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T18:50:36.297353+00:00",
+ "mis_a_jour": "2026-12-12T19:00:40.389152+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44271.61,
+   "prix": 44230.14,
    "devise": "EUR",
-   "jour_pct": 1.64,
-   "mois_pct": -33.61,
-   "volume": 89.11728069,
+   "jour_pct": 1.55,
+   "mois_pct": -33.67,
+   "volume": 89.33505567,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Is Anthropic a Millionaire-Maker Stock? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlU4d0E5NXlkbG1CY0NOS3h2dzlQMmlYYWtiRUtHZzhfT1RVYUhfTVVLLTIxMUZvRkJOdElUdUhjUC0tdlQ2Qlk3RnQwdGloZHFqRm95ZGtJeTd5SXNMTlJXbTBCOUJjeG5sV2RLcDZOX2tNZHAtb0NKcXkzdWhxSXVoa1VpU2Z6WHh3OTM0RXUzS2V3SWNrWGtIdDVMcDZOOVFCRTFsTjl6U2JzMDkyVTZ2dnc2VW5LU21NaHowSlQ?oc=5",
+   "date": "Sat, 12 Dec 2026 10:30:01 GMT",
+   "vu_le": "2026-12-12T19:00:40.389152+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bill Gates Says AI Can Break Bitcoin’s Encryption. Is He Right? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNko3OWtpYThoWkwyUkx2VjdPY284dFdRVjNwZFdqMnNtdmYtYnpqSE9UaUltSHRGejg5eklYaDJBVHlXckZhS3hYaG14Y3JPd0pQRDJBbVpKbnNVZU8xVnB2ZS1vSWJXWGpaRTRDV3FBTUEzVFpHUjZ5aVJLcm9ObDVIcDY0Z0EyelpxQU96dWNXNms?oc=5",
+   "date": "Sat, 12 Dec 2026 16:31:03 GMT",
+   "vu_le": "2026-12-12T19:00:40.389152+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQWR1c3ZxaTZnUXlGbXpXanhTeXdsS1VWbUQzYXFrdnBJc2FtN0dxWlZBMGdVUjZZTC1QYVRCVWVXYllTV2puaTB4dmx2MlEwY3FYTmNJNXVXdDFSOG0teWtoSGEteVdneHpkU2x1WWhGcFpCc1VUWU1jSGRPS1FncGUtTHNRcTlsU0NCQWY1TGRLaGYxakZpbl80NVZhMG5TUXhITmJTdUc3MHM0eXN1VllhVGNaMVJ5TURTTjE4Yw?oc=5",
@@ -6495,20 +6509,6 @@
    "titre": "Nasdaq Adds Anthropic, General Motors, Hilton, Kimberly-Clark, and Medline to Nasdaq-100 - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa1M2Q0piOElQcDExQjNEU2ZJMHZKaGlnSU5SYUxNdng4eDNyWVFacUJON0c2WFhGSzRIZDBCQ2VSUkhrM3BzYko0M2JfNVo1UFBxVEJsOFNleVFSZ2JVajBOZVV4ZmpGZWgyZEpHM3RVXzlSeE5SYS1QQVI0dDVpTjYtM1BSSDZZV3lYcFB6MWNqa3kwSlJYbnYzbENPdG93YTRJTDBiQUFvQ1VhX0d6c1gyVEVRZmxOUnpIWWN0dmEwSXBlT0hhbzlVemFmQU9yclo1cE1WQm84UUp1Nkdn?oc=5",
    "date": "Fri, 11 Dec 2026 17:06:00 GMT",
-   "vu_le": "2026-12-12T05:10:36.290954+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Canada household debt-to-income ratio rises to 175.6% in Q3 - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGVHMXFNYkJRR2l5ZXNyYW9jUGZpWmRpZkJncm5UMFhmZWpPVnhENzBCUEdZRHlsdWtvS3JZUEk1c2hLc2VwZ0hicmkxN3luaC1YQjRKeVM4REl0M09JWHQ4TWxPZWxFaWlzVzVvY1Iya1JnRFBabHpjalJrbEFMRU5vbXpPVUtwWDFGMENwX0FHRHpveGtvZDB4OGI?oc=5",
-   "date": "Fri, 11 Dec 2026 14:04:37 GMT",
-   "vu_le": "2026-12-12T05:10:36.290954+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise - ETLegalWorld",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOanQwNFhhYzNrcXBWWC05Z1hhSjFlMUVHV2FtZkNsN3owZTBKRHo4czhZekJIcmgtaktxaHVFb1huQk5ER3JDem81QkltRW9CY0ZoU0xKRTNqaWxhd1ZZS2pLSnlXclpjV00wVW9xNlNCd2hhdWhtZkdxbGtKWm5LSU9sSEdJeUFBYVc1UU1RdVlLSTc2VmtMaFUzYklXdkxvN0pXMVo0cklKWnFrY3Q5SGtXa2UzZ3JpTUxkd2ladTQtdWltcUREZzdnOF9qTl9FRW5IblMyREJwODgxS0tDT3FEVlVLbkJqeVV2aUNuLU9GSllOMnhFa0JUc3RuX01DMng0YmlzU23SAY4CQVVfeXFMTnYxbnVlOTI1LWFVcTlFZnRiVzNXUmtISzFwMk9BWkltcU5zMURCYXBiVHdhRVJPRXJfY0ZOb3hweVZjaThIakdJOWVEejlLOHY2alh3ejVMY1ZaWUZjclp2Q0xNN0FUaWNpbDFhX1BsOVZFQTdsVGJrYTk2TXJfRlBGMm5NVUZBMGRSdktEMnRQa2J0RnFXeXJNaWtxaTdNMnNhMC1adnQxaUpOdks5VGEyMlhFaXJNTk4wWUF6UmdSZUJlQmU3ajRTQWo2X3l2ZHZ4Zm9iVEg5SE94SFVmWDNObUlmaloxZHdaUW9uUWhaLWJ4eGZtZDhwa29SZk9iaFdHb1FCcnBaM1c5Q2ln?oc=5",
-   "date": "Sat, 12 Dec 2026 04:02:26 GMT",
    "vu_le": "2026-12-12T05:10:36.290954+00:00"
   }
  ],
