@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T20:30:35.955297+00:00",
+ "mis_a_jour": "2026-12-12T20:50:34.937514+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44378.93,
+   "prix": 44379.25,
    "devise": "EUR",
    "jour_pct": 1.89,
    "mois_pct": -33.45,
-   "volume": 91.95809306,
-   "volume_relatif": 0.12,
+   "volume": 92.75488045,
+   "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,104 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS0NzZ1lxY2NHUDFwMjVxNk1kOUZTWmMxVXcxME5FclVVdUdGTXJtQ0lCTkd2b1BNdUQ2ZGdSQUgyNThjaVVSbGd5S2dtakk5T09taGFSTlpYZk0wV2FVSXB2UERqMzkzM2dsdGpBT1JpQTVrQWdpdHZiWUthcHY0UndWOWpNelJ5Ny1HeGt2c0NRaDk1blpEZVQ0RUF4UE9FX2VvZ0JydDZQUDhyU1pyR2hEX2o1TlQ1VnltaFFvbWo3VUx5WVlVNFdhTm1CczhFcDE4Q2dyMC1KVFU5UGRLV21TNVhVV0xGNG1GaW5vRXJaRFhSbnZZbWlqQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 20:20:15 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Sonova relève ses prévisions annuelles après un très bon semestre - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQQWVMNzFpQ295YV9ycElPc2Y1ZVFwNXhKTU1lNjcyWlJ3dFM2eHdiVXJDVGdGdkpsYUh4X0x1OHVJQkxQejVnWnFucTFFMGdqLWxKUWhQM3VCVTBNczVzLTk0aW5BdjNNVXJzZkVRUEJNeWoxMk94RjU1YmYzdlI3VzdhdzVJVmlzak0waUxqWndmX3IxTmJIOWxmSmc3VkJRY2JJNUhCSWF3Z1pMa2l0TzFSbTFwbVE4U0N6SHNFbGNxMnVCNWloNzJHWmM0RnhCeGYyVGY5UnBuSGY1VVhkaWJkOTg4Mk9pajg2M19Qc3RXSmczS19QdE5IZkNhMC1UREpkTk5ndkdmWEx2MnNLWTBrN25pZE9fMWUyWS1YSmw0THlNUEdlNS1kLVhVRE53d2VucHowcC1hR3ZlRUR2V0xzSjA1dw?oc=5",
+   "date": "Sat, 12 Dec 2026 19:05:00 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Maintenir l’attractivité des flux de capitaux tout en préservant l’équilibre des taux d’intérêt. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0VDbnlkYlFSem9tX2lFNDlyOWwxWWl5VXFUalN5aU1PMlQyYmV6dEpsUTc0TmM2U1JiMERRbTlxaHRFa1BzMlcyTG0yQ3h4OUFiVEgxc0xwN0VkRk4yVExCZUtRaFhhSDBUb2xmbEZqVnNnUFNRTXVhX2R4aWswbg?oc=5",
+   "date": "Sat, 12 Dec 2026 15:44:21 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRmZDeDgwbnYxRDNhWE5sai04YXZiendoMWxBc0c3dlNnSkZocjd1Zm5BR05BNkZ5MXRJMnZkOF81Y096U0VxMm5JQ0ktRWlVZ2xzSF94QXFvTVMybkZ6MDRXaDdWU3M4RnJmTjZwalhSNFJ2LTNfRnNIcEFLend6SUtyODFUcG16YkxSUE55RjJXZXRwNjNENWk0RUQtbEM5c1hiYkFhQkhjaHRmNUFTcGl1eGV1MDFYSXRWRVNLMFUtSnYtSllUN0xzSkYxTVE?oc=5",
+   "date": "Sat, 12 Dec 2026 10:19:40 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "MARA Sinks 7% as Bitcoin Extends Slide After Hawkish Fed - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORHExTi1xNWRRLWlxd1dyYlJ6aUh5cjNrNzJBZXlicFNEOVQxeVBLN2d5aDBHUUlUUGg5WGFaeGJ3ZEJId2FZNEUyd2V0UGVTTjZYVkNJd2pUZXJPWlZ3UjZOcm81bU02VWpSNUhvaTIzMGl4dWZqYUJ4Y3NDb0ZvUUROMTZFUEg4Ym5saA?oc=5",
+   "date": "Fri, 11 Dec 2026 22:07:30 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les prix du pétrole s'effondrent, ceux de l'or flambent, alors pourquoi la Fed hésite-t-elle encore à baisser les taux d'intérêt ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFRJbDBpZExKMmRiY29UTDJRNTdPRTNiTGo4d1dWLWpzMDE1bEY0MDJzUS0yVC1RNTNqUWtJNnNvVGZJRTdGZ2t3RWl2dmhJNXFieUtTM3h0aWtPM0M1Y3Q0ekpVR3M3bktMUVhwaFRzallZR0tqVlZCNW1tR19INHdxc0ZBT3F1N0E?oc=5",
+   "date": "Fri, 11 Dec 2026 23:31:07 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Goodman Group and Digital Realty seek to increase NextDC stake to 19.9% - PropNewsTime",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORmF4cDhDRExQSENXWjJiaXRvV3Flc0NQVUJVT3pCNFRaUndwVFJKTE5TOGlZYi1JMlhuTGpxNkZKZUU0QUhqQ0ROd200OVpKMmRpWlZxVDhOTzg5RTFBS0F0REZhVnR5ajhITUl4ZEg3QWtFMnhrSHZ2aklSU1VVdkN3dzB5X3l5cHVXelUtQjQ0T0VULWc2bTQ5NkJpeTZTQm9oS2UtQzRXY2hMa21UdlB3UkpkNE5JWkFPZ1ptcU8?oc=5",
+   "date": "Sat, 12 Dec 2026 20:45:19 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Details of the massive Saudi plan for a full takeover of Manchester United! - Foot-Africa.com",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjJxUkQxZzZXTi0wZ1JvRFR5emtNUERSWGhuWmNjTHptMTBmR3Q5RldrQ0lobTkwSWh3QnZvZEZ2TzhtMkw4d1FWZXR1dkxydE01MDJnVVExYWZFLTE5Vy1Pams0WmhTd0pXSjhLdXBma1JsYVJVQS1DV0U2dHZmWS1LWWdBbGJBNUJMcEJJb0UzQlVnLWVXUElxaVg5Y1I2UnpRcmZKMmFKNDFsM3E2SFVPU2Jpdw?oc=5",
+   "date": "Sat, 12 Dec 2026 20:03:47 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Turkey moves to sell Russian S-400s to Indonesia to secure US F-35 fighter jets - Bankingnews",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWlJWNHQyR3dvQjZYZHFNSnN3UVF5UTB5VEJ5OGJ0cDBoVjJzZ184b2ZKN29tQ1dEeTVXMkxrSU00V0RMUGlTZWZPYzNMelNKbjhESDJRbFJjekI2a0RVcUtOOENXSE5oOEZRUmhCYUl4aWtYdXpPLVZ6aVhhRWE1cGFNdnhia0R0eDRFN2hMUWdaU1piaHFBTU5UOG1HZm5XRDQ0NEptOFhLdWRsSm80Rk1OYmJRN25WaVZJbmViTVRqUW9WTlAzUG84Y2ppWGM3MUZDYkk0QXRHc3pmZWZBV2FRdjA0cGFwejd4TlV3a2xsNEto?oc=5",
+   "date": "Sat, 12 Dec 2026 15:10:46 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defensive Stocks With At Least 25% Return On Equity - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX2w1a1A4aTk1UnV4WG1EWF9UMUQta3k1eGJXa0gzRDhFT1F5STZ5QTJyTnNqWUVmWm1CUWZMNkstQlNrcDlzbEdnZG1xQWhZWGV3bERTazNJbzB5ZVBrcUhPcUg1bDQzUzFEdFBIdngwYmcxVnYyRWsteDNCZXMxMGlLYkpYVHBXZl93X05hSjBZNUxxUU93?oc=5",
+   "date": "Sat, 12 Dec 2026 20:09:04 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Top 3 Space Stocks To Watch In December 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDVkc1FqMzdiZ2NKZUpqMWc1Znd4NGdfeW5CUklYMW1rbnY5b3pTNG92SDZqSEpmZ21YNl84Z2JUdlNyVHVnRnhwdlFkQXN2cUVHLURJd3BYbUQwYnVDTkE5YnE3NWcxVlRUTHllVlpPNUxxZE14aUQ0NnFBNU5JOWRCNmhldGFQaWc3V3hPcWp4TlE?oc=5",
+   "date": "Sat, 12 Dec 2026 18:13:20 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defensive Growth Stocks for Investors Looking Past AI Hype - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR21JVm45UGJWUW5pOUdhM2NCa203QmFtN1BJel9sMGJCdk92SVp4ZE1aS1FWdnJZZmZMaFk0TnVrbGVpMkhhaE1sVklkR2Y4UGl2QWdjTXJockF1RWJqU21oQWk1eFA2TG1DeEktS2QwVDczN2FwQ3BBdkFMRFplMG5Pb3NvakZDU3Uxbm5FR1YzREE1WjA0WXVWUEpMZ21EMWc?oc=5",
+   "date": "Sat, 12 Dec 2026 20:09:36 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 12, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGVvX0VjSUpCSkQ5b2ZKTi0zeGZBVnNQallSamRiSzh5RzJoSzY5aGxiMGxhMTY5QWluRGhvNTNFSGZCbEhlZmZsd0VieE9IcjZjRkdLem5kclpudFV6QUZyVTZGanJTdDhHUzNFMWJlcTVGa2RfZnliU0QxU1NGUUxqN3lFMHo0eVRtajE5SFFLNTcxemlxUW1ONUJxXzU5Ykwtd0c2bDVOOWE1Tnc?oc=5",
+   "date": "Sat, 12 Dec 2026 20:02:36 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Can Tron and Solana Benefit From Ethereum’s Shrinking Stablecoin Market Share? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnhvaTVOQkJTa1o5OGQ5RU1qdjJRNzA0Q2xmVVl5SjFaTU9RSHdXSTFzYXVXalY0dFFlRDVvbHZtM0ZseXZyWjRyajdRNkE3OS1PQzNUdlotQmx2aG1GSWpxWDBOaDFNeFhPci12ZEFiOVNxQTlkWE05TDVPX1FZX1RKSldTcEpuM3VNdmdSWVRlMlVKbjFFcjRrV2lZNGx5OWJvUmVkVm1FbWZkYUZrcldnWkt6UU9INTIwLVA1ZG1VdEd6N1JaUDl2R3lUOVdr?oc=5",
+   "date": "Sat, 12 Dec 2026 20:41:00 GMT",
+   "vu_le": "2026-12-12T20:50:34.937514+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Selon Kaplan, d’Anthropic, l’IA sera à l’origine de presque toutes les grandes découvertes scientifiques d’ici 2027 - news.lavx.hu",
@@ -6412,104 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQzhwSHVpNFdvdXN6enAxc3ZtUWJsYWstcDk1NUpaUnRIZEM4REVRR1NVc3lIOXVQSkJfUG1VakpIXzUydENWZUhpWFR2ZFpuS0RzS0tiNVc2MVUzZ1JLQzBpLUF4T1hrenpuYlp1Tl9ObEs4T0E5S2xRQ0JjWFh6YjNEUFJQRjFWUUU0QWx5NkZvZy1RTU0yR3RaWF9iQXRLdXBjWmJiRmJIV0l4SlVlVkc0SVVxZDhO?oc=5",
    "date": "Fri, 11 Dec 2026 21:44:37 GMT",
    "vu_le": "2026-12-12T08:20:36.518898+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "‘Modi Toh Modi Ka Kaam Karta Rahega’: PM Modi says ‘today’s India dreams big, delivers’ - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVjJQTTgzWmNxTHdmZ2J3SGdyamNXaXdZSWRlM2FSTnFXOTBzSjZQMER0cW1yQzZMQ05RbHpBLU1Bb2NwM3piWDdlRE1WY3VBa1M0RWUzWGtpZE1nb1NmNkVmNXFJbld6UjVmczRWNEo0TjhhaktocjNXSVg4cXFITlozc0VOWjVreWlWVmI0ajYzeThPakJnREk1QUpCSjh6aWRoS0VGSk05bmVaRkR5ZDFwOUR0dVV0aFlZNVlEb3ljM0RnMkNkdnluTDIwSVZmVmZCWFN5T0ZpOXo0VGtPQ2tRaUHSAeoBQVVfeXFMTmhjVjloMmVSQ29wNG8xU21TcEdVeVdzalltZnJPMkN3SFNyaVVQaERWNnMxYmotWVNxSFhSVm04VGVnZ0xUMDVzblZvYWxWeGJZdDZrX3g4NFIzQ1NsbUREb1R3WXlPM1oxZ0p2R0JmdVhGSTFpaDVQUUJfVV9zcDFTY1R4UEo3YlcxTXBlVnNjUE8wVEhDTW43QnNPNFlqX0tpQ1NoRTdJOGVDNmpxTXZoZDZNUmpIcjJBWFE3d2g5TFZ1SDdYb2dVcFE1YWlYUVJNeHlxUllzUTkxYlQyTUFQN05na3lIdnlR?oc=5",
-   "date": "Sat, 12 Dec 2026 05:04:00 GMT",
-   "vu_le": "2026-12-12T08:20:36.518898+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 11, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM3BFbVZMUE1RVnRvZmY0ZzJxSU5oZy1zRWhwdEVxTkZFTGtxNmVrSFFhaHlmNjFiYTJBSkJFeHN3Ukswd0ZaeWgzaGZHamJoMWtkN1NxZllod2I1ZFNFeEVIWFQ4WTk1VHFPcGVLSWJNa3ZBNEZkbDJaTElJOWhyM2M4UnI4MzFJNFBDM1QyRWtqa0lUZE1yTDNSeGJ2TTVhWUZEWVEyaEhyUWdqWlhtQUVFeXdfUQ?oc=5",
-   "date": "Sat, 12 Dec 2026 02:10:36 GMT",
-   "vu_le": "2026-12-12T08:20:36.518898+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le cours de l’action Anthropic s’envole alors que son cofondateur s’engage à offrir des actions à 20 millions d’enfants - The Coin Republic",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMVl0MzEzS01QUEEyS0xCTE5fNUNfbEtXQmlteVdrUGVzMnM4OElFMUFXczZIajlOdzVBYmdSc25YaGw4ZXNMNGc4MEE0WU1SbmxRZnluQXZSR25fUk1vWk96eHF6enlxS2hJQnFyblBtNVctUmx3VjAyd041OHhMTDUzUUkwTTBBbnhsWXlSWmphYUxUODVfeHhVcnhrVi13cE15TGUxZmhsems5QWJteG9jU2dtU0pDdjBiT3lJajl1NVdQVHdCbDlCZHExWExyZnRfY2tnc1pDTU01STl2aHA1T1Z1c2FLa3BFVzh0dnl5c2ptbS1VWWJB0gH6AUFVX3lxTFAxWXQzMTNLTVBQQTJLTEJMTl81Q19sS1dCaW15V2tQZXMyczg4SUUxQVdzNkhqOU53NUFiZ1JzblhobDhlc0w0ZzgwQTRZTVJubFFmeW5BdlJHbl9STW9aT3p4cXp6eXFLaElCcXJuUG01Vy1SbHdWMDJ3TjU4eExMNTNRSTBNMEFueGxZeVJaamFhTFQ4NV94eFVyeGtWLXdwTXlMZTFmaGx6azlBYm14b2NTZ21TSkN2MGJPeUlqOXU1V1BUd0JsOUJkcTFYTHJmdF9ja2dzWkNNTTVJOXZocDVPVnVzYUtrcEVXOHR2eXlzam1tLVVZYkE?oc=5",
-   "date": "Sat, 12 Dec 2026 06:23:22 GMT",
-   "vu_le": "2026-12-12T08:10:42.377366+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "OpenAI sets up first mainland China subsidiary - ET Manufacturing",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUlBFdktCem80RE9kVWxIa3BvdlZNUkY2QS1aVTY4LW1pRkQteVplOVJWc1ZlalVIUTZRVDBObzJlOEdIdEI4dHd0elFYVF9JM2xIUlhXek00MGtUVmVUV3kzQ0IxWlFmLUV3UzhfZjFVZm9xOVVDek0zb2h3alVGdzlqMkJSTUo1ek5kOGRKMXgxYnhSSnVhTWZJRHJsSHJHcm9ldzFyZ3JKeGxRdjc3R3ZpdDdFbGpTUnV3T3VkVE1EQdIBwgFBVV95cUxQUlBFdktCem80RE9kVWxIa3BvdlZNUkY2QS1aVTY4LW1pRkQteVplOVJWc1ZlalVIUTZRVDBObzJlOEdIdEI4dHd0elFYVF9JM2xIUlhXek00MGtUVmVUV3kzQ0IxWlFmLUV3UzhfZjFVZm9xOVVDek0zb2h3alVGdzlqMkJSTUo1ek5kOGRKMXgxYnhSSnVhTWZJRHJsSHJHcm9ldzFyZ3JKeGxRdjc3R3ZpdDdFbGpTUnV3T3VkVE1EQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 05:25:08 GMT",
-   "vu_le": "2026-12-12T08:10:42.377366+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "OpenAI gets a Shanghai subsidiary. Don’t call it a ChatGPT launch - Digg",
-   "lien": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBGWlN6VG1nd294NVEzLUpqbzhEUWRBbENzcDdJXy02YndUUTY5VjlnMmZLUXZOeGthNHVtdTJlMFNtbUVq?oc=5",
-   "date": "Fri, 11 Dec 2026 12:34:01 GMT",
-   "vu_le": "2026-12-12T08:10:42.377366+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cook, de la Fed, affirme que l’inflation est la priorité absolue de la banque centrale et qu’elle a guidé la décision sur les taux - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYVM0eTZXZ25zeHVOVW9YQmtKVmE3RC1iUlpJeS0zRnduMHlMaXVGWWt1T3JNeUpaQTRFLTFGQmYwMjhfcGotOHBSNW9GMXJfdGlVU1k2Q0hBOHZ4NXRMMDNfTnRlQVVZbmRxNTRldVkwMU5VSkVVLXh6LWtiYnlOUmltbUtfQ2ozNjl5VThnZE9Sd2RGb0wyUTloTlI2VU9lS0cyTmxPVVEzWFV4cGhMUTJtTUNHUVVSSjhoZGJQNHNxM0E0bUlPdFZZcEplMHFsY2p6TU13Y05xOWV1dXk0VHVrM252VWlSd0hUZg?oc=5",
-   "date": "Fri, 11 Dec 2026 19:47:04 GMT",
-   "vu_le": "2026-12-12T08:00:38.271816+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "68-year-old Denny’s rival dining chain closes 132 restaurants - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6bnRfdERTOUhTaHJEbnlVWi1YOFFCOFpreWZiRmszdU93Mng0QjY5WWhncDJRWVU2ZElXUHpkZzZYbnp2NzVJUVNJYXQxeG84X3dYejR4VUxnV2hkRXRwOTZ0bDZFemlfeHEyU0pIN25yQ3FXMkl2dVNiRTliU2c?oc=5",
-   "date": "Fri, 11 Dec 2026 23:50:00 GMT",
-   "vu_le": "2026-12-12T08:00:38.271816+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Imerys (ENXTPA:NK) Stock Could Be A Bargain Based On Cash Flow - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWlp0OTJiX04wNm5MT2tPb29COGQ2cXIzU2wxaGFtZHY2dlJzUlhNY2MzQS1nWTRqTFlSblhvOGFfTmFOQ3RHMmNTcXZWSHl3Q0lSV3Z6clNlb2xDZGRaX2hBeGcyNzg1a2R0TjBuU001UV9MeXdnOW5uNHdHcU41REFXSml6XzlWVWZDYTdveC1GWDJQaUJhaw?oc=5",
-   "date": "Sat, 12 Dec 2026 07:13:00 GMT",
-   "vu_le": "2026-12-12T08:00:38.271816+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Is This Stock Emerging as a Key Player in India's Cybersecurity Market? - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc1JYTzJZblkzSkJ0OU54ZERzaDVQU3FyR1A2T0JEYTU1MVdyd1NudXUwWkpOVW9LVEhHTy1OZkVrU2tLX29Dcl9IajJrOHgwY1R6czYzWEpaLWtBUnZUWWttanNsYlIzWVYxcWw3dV9kNDFUZGtCTDJ3MUVNVjNtTmMxSVh1UG1wRVdMRzFFZ3BHaWQxb2FGNmFhcGhjTGNQLTR6QjQyekwzSXVGWVNIaDZQejBNSVpBNi1ubC10clpUSmN3Y0dMcHNwTEMxZkM3UG4ydTJR?oc=5",
-   "date": "Sat, 12 Dec 2026 02:30:00 GMT",
-   "vu_le": "2026-12-12T08:00:38.271816+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPclZVTG1mNXZVaU1TdDJobl9lMWFhSDJRTEF1OVB1TVB2MWd5ZkhRN3JnaUpWLVBfMExRWTdpalN6WGk3QWJxSGU4UWV6Qmlia1R5SUppMVNCZjRjTjFHM3RlMGlWeTZLbnltam9xalBYcDhtSTVIUlQycEFpQnRIZ3VIMVJmZE50SmVmdnNHaE1WUndNM085VXFlN2lCQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 06:15:00 GMT",
-   "vu_le": "2026-12-12T08:00:38.271816+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "CAC 40, Thales, Pernod-Ricard, TF1, Palantir… les actions en Bourse au programme de Momentum - Capital.fr",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1ozLUJ3ZTZkT1ZJZ0dES0RBeFFhV3dXX1d5LTI2ZWxpWXJSNTVIbU13WTdHU0lPUEdJRXA3Ul91NlhJZGU3UW10WWZ2TWpnTDdZYW5aOTVfQVBhbWY1Sm4tajItaGxFTEhGSzNwMFJuejZGLVBDajVhNEdZS1RsSHZWMjh1R3VITEVDa1ZlMmZpTU9zRUtLdENxRlEzaDFnS3kteE5NSk5ycFY1UjJFbkZUMHJMclRoaTQ1dWtIRzNDNFBuUlRsOGM5ZGw1ZjZJQXV3TQ?oc=5",
-   "date": "Sat, 12 Dec 2026 07:30:00 GMT",
-   "vu_le": "2026-12-12T07:50:35.470866+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "First Hawaiian, Inc. and TriCo Bancshares Announce Regulatory Approvals and Expected Closing Date for Acquisition - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeXExZkFTcVpROU1LOHRER1JVS0wtXzBRd1F1cTRMUUI5bXhBRkI4NFc1QXd5QlBNM3c1OWhsME03NGtLU1JJcFJWQWpKQXlwQmE0bmtxN2VBMGc5aVV4OUozejR4S19jc2VyY1FUQ2k4Ynk1Q1NveDZkRFRDQkVEaThhaFV3WXZzckRvTW5CVXFxLVlBLVlKNlAySHczY2RBQmhjVXpKNlhTUElGSWViblZWeHUwUms?oc=5",
-   "date": "Sat, 12 Dec 2026 00:45:40 GMT",
-   "vu_le": "2026-12-12T07:50:35.470866+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Capital One (COF) Stock May Be 46% Undervalued On Capital Returns - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVUY1MkFoWjBPZ1hudE5na1poSENvZXpJQnd1NnhmZ0xxQlFPcW40cmRjUHF0ZlJoYnNHeS1SU01Ma3VSdV9pdGJtMlFjc2pwazlIbjF3d0tOX1FyMXFLMkNMV1lOeGJGWVROUnhUa3RxRWF3Nl9pVGhMYXBQRV82eS1WOVFNZTdDVzRTN3ZfNjh1ZWNQ?oc=5",
-   "date": "Sat, 12 Dec 2026 07:12:00 GMT",
-   "vu_le": "2026-12-12T07:50:35.470866+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 12, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWThUQzdpNEt1VElXbHg4aVpUSHJvZDM4VnY2dUE4OWVnb21VMmNBcGlmSXhSelJxSVVMUVYxenp1VnV5MkZENm5MR21OX1paaG5sUl9iQjdxeWpsRm8xeHd6WTlIcXJoa2UwdnZ4SEJWcUMzcDlNRDZMTTV1STlnZTNBVXpqMDNpU2Y3azM3WWFwZjZVWS1RSEJBcVBxM1F1VjNSa2ptX2s4MzVUbk1fVzNoZWk?oc=5",
-   "date": "Sat, 12 Dec 2026 05:05:39 GMT",
-   "vu_le": "2026-12-12T07:50:35.470866+00:00"
   }
  ],
  "erreurs": []

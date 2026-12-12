@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44378.93 EUR, jour 1.89 %, mois -33.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44379.25 EUR, jour 1.89 %, mois -33.45 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,20 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail
+- [Bourse de Paris et Europe] Sonova relève ses prévisions annuelles après un très bon semestre - Bourse Direct
+- [Banques centrales et taux] Maintenir l’attractivité des flux de capitaux tout en préservant l’équilibre des taux d’intérêt. - Vietnam.vn
+- [Banques centrales et taux] Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy? - TIKR.com
+- [Banques centrales et taux] MARA Sinks 7% as Bitcoin Extends Slide After Hawkish Fed - TIKR.com
+- [Banques centrales et taux] Les prix du pétrole s'effondrent, ceux de l'or flambent, alors pourquoi la Fed hésite-t-elle encore à baisser les taux d'intérêt ? - Vietnam.vn
+- [Rachats et fusions] Goodman Group and Digital Realty seek to increase NextDC stake to 19.9% - PropNewsTime
+- [Rachats et fusions] Details of the massive Saudi plan for a full takeover of Manchester United! - Foot-Africa.com
+- [Rachats et fusions] Turkey moves to sell Russian S-400s to Indonesia to secure US F-35 fighter jets - Bankingnews
+- [Défense, énergie, matières premières] 3 Defensive Stocks With At Least 25% Return On Equity - Yahoo Finance
+- [Défense, énergie, matières premières] Top 3 Space Stocks To Watch In December 2026 - Yahoo Finance
+- [Défense, énergie, matières premières] 3 Defensive Growth Stocks for Investors Looking Past AI Hype - Yahoo Finance
+- [Crypto] SOL price on Dec 12, 2026 at 4pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Can Tron and Solana Benefit From Ethereum’s Shrinking Stablecoin Market Share? - 24/7 Wall St.
 - [Anthropic (FR)] Selon Kaplan, d’Anthropic, l’IA sera à l’origine de presque toutes les grandes découvertes scientifiques d’ici 2027 - news.lavx.hu
 - [Bourse de Paris et Europe] ABB envisage une introduction en Bourse de sa robotique face au blocage chinois du rachat par SoftBank - Bourse Direct
 - [Rachats et fusions] Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail
@@ -450,17 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] First Hawaiian and TriCo Bancshares Receive Regulatory Approvals for All-Stock Merger - Quiver Quantitative
 - [Petites valeurs en croissance] Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In? - Yahoo! Finance Canada
 - [Défense, énergie, matières premières] Barclays Sees Limited Prospects for Year-End Equity Rally as Defence Spending Supports 2027 Sector Outlook - Yahoo Finance UK
-- [Anthropic] OpenAI Reportedly Eyes IPO In First Half Of 2027 - TradingView
-- [Marchés mondiaux] Wall Street Tech Stocks Bounce Back As Oil Prices Slide - BusinessToday Malaysia
-- [Bourse de Paris et Europe] TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com
-- [Banques centrales et taux] Goolsbee dit que la Fed pourrait avoir besoin d'une position plus agressive sur l'inflation. - fr.qz.com
-- [Chine et Asie] UK downplays China’s suggestions of new military ties: What that means - Al Jazeera
-- [Intelligence artificielle] U.S. Lawmakers Blast Nvidia Despite Its New Move to Fight Chip Smuggling - SupplyChainBrain
-- [Résultats d'entreprises] Weekly Equities Outlook: Oracle, Micron Technology & Nike - FOREX.com
-- [Pays émergents] Calamos Emerging Economies Strategy Q3 2026 Commentary - Seeking Alpha
-- [Défense, énergie, matières premières] The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock - 24/7 Wall St.
-- [Crypto] Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington - Yahoo Finance
-- [Anthropic] Attys In $1.5B Anthropic Deal Say Other Firm Wants Money - Law360
-- [Anthropic] Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle - Yahoo Finance
-- [Chine et Asie] US Probe Traces Nvidia Servers Routed to China - Briefs Finance
