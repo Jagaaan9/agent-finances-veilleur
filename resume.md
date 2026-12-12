@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44372.97 EUR, jour 1.87 %, mois -33.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44397.57 EUR, jour 1.93 %, mois -33.42 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,16 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Wall Street termine en ordre dispersé - Les Echos
+- [Marchés mondiaux] SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail
+- [Bourse de Paris et Europe] La présidentielle, une élection toujours compliquée pour les Ecologistes - Bourse Direct
+- [Intelligence artificielle] Projected Neocloud Spending Was Just Slashed by 40%. These 3 AI Stocks Are the Biggest Winners. - Nasdaq
+- [Petites valeurs en croissance] Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News
+- [Crypto] XRP price at Dec 13, 2026 at 5pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Could XRP Ever Be as Big as Bitcoin? - 24/7 Wall St.
+- [Crypto] HYPE price on Dec 13, 2026 at 5pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Nasdaq
+- [Crypto] Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - Yahoo Finance
 - [Anthropic] Is Anthropic a Millionaire-Maker Stock? - The Motley Fool
 - [Marchés mondiaux] SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail
 - [Bourse de Paris et Europe] Turquie : manifestation contre la pauvreté et pour la démocratie - Bourse Direct
@@ -454,13 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Ciena Grew Sales 33% and Still Sank About 11% on an Inventory Charge - Money Morning
 - [Crypto] SOL price on Dec 12, 2026 at 1pm EST Crypto Prediction Market - Robinhood
 - [Crypto] XRP price at Dec 12, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo - CoinDesk
-- [Chine et Asie] Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Chine et Asie] Chinese chef Jacky Liang’s death in New York only tip of the iceberg - South China Morning Post
-- [Rachats et fusions] ZETA: Zeta registers 1,369,144 shares for Tealium plan - Quantisnow
-- [Intelligence artificielle] Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com
-- [Rachats et fusions] Portuguese billionaire footballer Cristiano Ronaldo linked to Al-Nassr takeover bid with Qatari investors - Billionaires.Africa
-- [Rachats et fusions] Netflix Wins U.S. World Cup Rights for 2030 and 2034 With Roughly $3.8 Billion Bid, Beating Fox and Amazon - BigGo Finance
-- [Petites valeurs en croissance] Is Chord Energy (CHRD) Undervalued After UBS Turned Neutral? - Yahoo Finance
-- [Défense, énergie, matières premières] Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission - Yahoo Finance
-- [Crypto] HYPE price on Dec 12, 2026 at 8am EST Crypto Prediction Market - Robinhood
