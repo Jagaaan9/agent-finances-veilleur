@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T15:00:39.986685+00:00",
+ "mis_a_jour": "2026-12-12T15:10:41.068983+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44549.58,
+   "prix": 44641.94,
    "devise": "EUR",
-   "jour_pct": 2.28,
-   "mois_pct": -33.19,
-   "volume": 60.65036089,
+   "jour_pct": 2.49,
+   "mois_pct": -33.03,
+   "volume": 61.33258178,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOENwSERsanNRS1hsa0hUSEFiank2WkUta0o0SGt4RmNlRF8wSy0tNVZCUURmdmxBNFFPTElYVDBjcHZZTzNfX2hnd2JSYkYyamxwNUhGUTkxeG5JWFdQZTUwS1cxQ2ZzTEdVOU0wSmFWaWR5N0tEZnBCQ1VUdjJ2MnUyaTktb2xLWUcxcmpaRE1IUmxWd050bjBLMWxsQzhVVnQ0YzRaS0hiR3lFRV84?oc=5",
+   "date": "Sat, 12 Dec 2026 15:07:35 GMT",
+   "vu_le": "2026-12-12T15:10:41.068983+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 12, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX01fbm1CYXhlWnpJd1hYTUdpc3NzeFhTX05qaWlnOHR6NV9vMHM5MVhSSXBWNVlmQTlLdVRDTHpBZGJxLTdaVWUtQUxZWC03TVpZWGptTkRfR1NCZy1qWHhWYXQzSGdTcHhDbjVucG52aW5aQi1JcG5zSFhPUGotelVBbTlnRTV4bkV0eHlqRjdfLXFELXN6UHdVSTBMQktIYzlqeHZVSzRJQ29qdlRmOA?oc=5",
+   "date": "Sat, 12 Dec 2026 15:07:34 GMT",
+   "vu_le": "2026-12-12T15:10:41.068983+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "OpenAI présente GPT-6.3 Astra, toujours plus intelligent… en principe - MacGeneration",
@@ -6496,20 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1loQXN0aWp1NFMtcWcwLTEwelJHakQtSVdUcVo0Z3RBRkt2QXM0Ymt3T0pVcnJxTlZOY29Tbk9kV1ZDNW5fZUFfZVFJNG9xZUVQTjdpWjctYjRSSzYyMldSLXdqNnhkMllXNEIzVzRTTk1ONjhrNGd6WVZDejlLRlRmTms0eTVlZjUtbmRSSVBCbW1sRjJtWjROWVVveFBReFVJQ2J3?oc=5",
    "date": "Fri, 11 Dec 2026 22:17:00 GMT",
    "vu_le": "2026-12-11T22:40:42.542849+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI envisage une introduction en Bourse début 2027 après le succès de celle d'Anthropic - Business Insider - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIaFlva3hxYjNWemw0RkNGQmNiRlRwTkxLTHlFOWRmaDhaYWZFLXUwVm1UdFVaaXdtcE1zWFAxMlVpSGJMXzlqdHczUDJMdVpacmozUXp2NFdhT09vMzJ6UTZObHoxVC1XM00yd2VVZWIxUXRuS3Uw?oc=5",
-   "date": "Fri, 11 Dec 2026 22:12:23 GMT",
-   "vu_le": "2026-12-11T22:30:36.354499+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Western Union hits legal wall in bid to exit $500M Intermex deal - The Business Journals",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmdJT25adDZDUk04MFE2aHF1NjFtcXRlZ0pjVlUtR3lSUjNLY1FGWHZLTDFpa3dYQWM4OGlXVmhkMkxnRVFJa3VRZ2R5eldkamxaRXBObkRwZVc2RnZDdjZCUklkNFpqdGRQTWlaUXh0Rk9WZ2pwVmk2MWVqSFhNRks0ZkluUVV3X2hZZGlaTlN4QUp2WGpVR1M5MHBPelQ0Ullob2xkVFNOWFNENFdZ?oc=5",
-   "date": "Fri, 11 Dec 2026 20:38:00 GMT",
-   "vu_le": "2026-12-11T22:30:36.354499+00:00"
   }
  ],
  "erreurs": []
