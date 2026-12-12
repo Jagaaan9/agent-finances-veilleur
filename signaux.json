@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T12:20:36.124132+00:00",
+ "mis_a_jour": "2026-12-12T12:30:35.930828+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44292.06,
+   "prix": 44220.51,
    "devise": "EUR",
-   "jour_pct": 1.69,
-   "mois_pct": -33.58,
-   "volume": 40.23795924,
+   "jour_pct": 1.52,
+   "mois_pct": -33.68,
+   "volume": 40.311714,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI vise la Bourse en 2027 malgré ses objectifs manqués - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRkM2NGlqR18takVRT1lsTWJBZFNYbHU5cm5jc1prRU5JM3NMLTZ6SHNrZmNoN2JId3l2MnRBWV9zV1FodWxIbFc1Ujk5Qy1Xd1k5bks4VDd3dkhwSHJER1dmSDhxdHZkWWZwVjMtd092MTR4VWd6REtPTk5GOThzZUtfQktRaldfbVFwbTNqUzVhOEE?oc=5",
+   "date": "Sat, 12 Dec 2026 12:11:13 GMT",
+   "vu_le": "2026-12-12T12:30:35.930828+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
+   "date": "Sat, 12 Dec 2026 11:21:55 GMT",
+   "vu_le": "2026-12-12T12:30:35.930828+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Exclusive: Turkey agrees to sell Russian S-400s to Indonesia in bid to secure US F-35s - Middle East Eye",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUzU3eG9aelVjU0NtZ2FpVm52eUtlNDBLbUJrcGZ1VXB3R042dE54eXJhOC1QdHpKLUdMLS1DWVdnSEdYYzBnNElLWC1lbVpCaVZNZXkwcjlFNkhFaUlCenFmSjVHNS1waEx5OTlRQmdTS0ZFS1BOS0l3UU5JTURPWFln?oc=5",
+   "date": "Sat, 12 Dec 2026 12:22:00 GMT",
+   "vu_le": "2026-12-12T12:30:35.930828+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Defensive stocks after a plunge, guarding that restless heart - Longbridge",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EUmIyak9HYlBvWjZBNzFXcmQzX0ZKUkFjVzdPS2c1aVZ3TXhIYmtZZzVZN2RheUJ3NWpqZm4tVjVmRm5kLUZrVF9tQXYxMk1mSWJ3?oc=5",
+   "date": "Fri, 11 Dec 2026 13:14:26 GMT",
+   "vu_le": "2026-12-12T12:30:35.930828+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0hCYlBrNldwWFRza21TMFVPeU5uTmdOWDFJd0N3Y21wN0RvSWpaWXYwUVFKMDR4YXU3eHhISW1DYzRNcFlCMHIxQ3N1ZElMLW4tY2QtZGFTNXJsMmpTd0lYNXJ2SnozMFFzZ19TRGxxV0ViSWw4dXZoNTZiaTk3OUFZSElUaXphTm4ybnctV0xzZw?oc=5",
+   "date": "Sat, 12 Dec 2026 11:18:00 GMT",
+   "vu_le": "2026-12-12T12:30:35.930828+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin at $50,000: Is AI a Real Threat to Its Encryption? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHpZb09kUGFzeFJzYjBQWUZicGxCbElNUnp0UHN6V0ZLQjdxODRxeEZ3LUgyMHZfWlJwYXhSQXRrSkwzZFNuMTZlQlJXUXUxWnIxZEZjUGFiQzJCMzVyZTlQdHNwSlpIajVuRklZdFhQRXowdTc2akZacm1PWHE1Z25sQWNRT1FSdXNSRWZ0T1E?oc=5",
+   "date": "Sat, 12 Dec 2026 12:07:02 GMT",
+   "vu_le": "2026-12-12T12:30:35.930828+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "GPT 6.3 Astra Launches With Triple Usage and 24-Hour Tasks - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHhjbHpkam80bUlMTkdodDdJYW5sUlB2U1ZvSHVGWFMtLUttOXlNX1Vnc055TFNXZUJEbVhzYkFOTXIxczBZc1FDMHZlaUF3NlpPQUFMcnkxZ1hEMFFIRkN1R0t1WnEzbnRDei1vQ2RUTjRBTnVfVzF2cm9zNlFDUFF6cnpVMnFCNmcycmFvczVVMTItUEhpSkdaVFMtQlg0WWxvYVFZVQ?oc=5",
+   "date": "Sat, 12 Dec 2026 12:22:33 GMT",
+   "vu_le": "2026-12-12T12:30:35.930828+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "South Korea life insurance ownership shifts to domestic buyers - Insurance Business",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVktueENVQ19VSDc5TGxVWVdmZE5nbEFFODUtaE1uM284Q0s1ZFVLMkoxd2hyeFF2VDBSSGFuRDlGcklkRTdUVFYwQTVEVEZVNFdkZThWdXViYThfOXNnRjhoVl82R08yMHhyNjVFZmFQQWRpTjVoaDhnRGZpR2tuQ2tLUjVHbDR0M29WbWFEQ0VLQjBldWpwX2VnaFlDcnZJQlBIcmhUT2QzaXd0dE9XTE1QeHYtVzZUU3lDbkowR0F1VnBtdlZ1QWNfODlLbXZaU1FiSU5GODJLR1hPeGUxT0ROdEFTQndkcnVHM0hDQjdkU3doVVlLWk1NeXI5dFdE?oc=5",
    "date": "Fri, 11 Dec 2026 19:29:53 GMT",
    "vu_le": "2026-12-11T20:30:36.397757+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AMD Is Down 19% in a Month as NVIDIA's Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa3ZPNDZueVM1STk4VWZLUGJ3eHZmbV92SUVvbHYtb1R4VlhfVDlqZzFHSmVBNDR4eTZOZzJTVjBySlZQNzlsTHpKWGlPZFhjNnBiQlUwMkZJQnFNRjM3dkNlTEpRMG82MWdhRFlNejNRUzFPWGFaTi01eG1fdGlNQjRfOEpsMDBkSVlRVnhpVjItdXQzMTNIcFBqSzFXdklyUlc2Xy1BYlBNYWsxdlZZWndfc2JqNHJqZ3p2VGJlZ1NqcjF6R0NsU1lTZExjT1o3WWZldTZIRXNtMWF4NFBocVdJcWI4ZkwtLXVN?oc=5",
-   "date": "Fri, 11 Dec 2026 20:09:00 GMT",
-   "vu_le": "2026-12-11T20:20:37.362830+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Prabowo Leads Indonesia Toward the Abyss - Council on Foreign Relations",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vVTVzazRpMUZ2TGFRZklaZnZsVDBldVlFTXFmLW16RXlWalNTSEJKbXFKdHFEVHkxYXBaZkFkZDlRNktaRTA4SFdONEI4NXE1NUgwazlUdUdVQ2lBNElHSVBiMHZuMHQyUEpnSHpHdWtuUDd2amNqRA?oc=5",
-   "date": "Fri, 11 Dec 2026 05:00:00 GMT",
-   "vu_le": "2026-12-11T20:20:37.362830+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Will Bitcoin Retest $40,000? 2018 Bear Market Echoes Say 'Maybe' - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbTdvanA2OWkxZGEzZGNkbEJydWlWR0ZTbk1UY2pHSXh5c1ktRXk4QzNKZlZEc0p6dzNBeGpCcVprQUU0ZFYyQ3FuVldHdWxUeUFoM2RJVFlQZXpVU2dJcmVZYzhMNTVXZlZqVk9lbDdvaE5qeGtkV2ZpczRwZmNXXzM4V2h1LVltbW1UUHVZdjZsSGExYnhQZzZIeHEzZzlZaGdYR2JxUGZmd3QxM1dKNXdMVkt1Wkd0WjcyVVJn?oc=5",
-   "date": "Fri, 11 Dec 2026 20:11:05 GMT",
-   "vu_le": "2026-12-11T20:20:37.362830+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock At $116: Is The Index Buying Priced In? - Trefis",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2daU3lrOHYtOEdoYWxBVDBsa1htRkp6dWxHZEFQWDhMWTlmeGMtWUNuYnVkSWY2RTBYbER5M21GeTRrRnlsY1BXN05LX2EzOVZ1RW53WlFoMmVKSXNlOGdYcFZmdFNBWDUwQjItdVowUkJvRDdGcHhyRURtSHFQNmxiRDVHTWw4VWcybVRPVjR0SjA3eXhSU1owa0NDVkNUZnVLY3NxRjd0eDNsMmQ2ZDBac09idWN6Vk56QXVGcS1TNUpCZmc?oc=5",
-   "date": "Fri, 11 Dec 2026 07:45:45 GMT",
-   "vu_le": "2026-12-11T20:10:43.316214+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Short sellers significantly retreat from Hong Kong-listed tech stocks; Alibaba's short interest drops by over 70% - 富途牛牛",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHJlTWpKU1U3d2lSUzN0Z3J5TlhYOGxBQ3V3YVlJTzRwSlROYml3RmtXWDZHX3lLa1hBQURWSTB5SWFobmhSRVROTmNQLTBZV2NERnZLRGNoZk5PME9jTWlmZ2ZDRnVMT0IwTDBNTnBOeXo2U3FUcjEzYnBnb0tZRXBGZVZzVmNrT3IwOWFlQm9ZMGR1VmpzRDhFYm5od0RGMlc5STJ6XzA5TnJoLVhaRlR3?oc=5",
-   "date": "Fri, 11 Dec 2026 04:32:05 GMT",
-   "vu_le": "2026-12-11T20:10:43.316214+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year” - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVFE3d19FRnppMDRqNUVMNENTUENEa2U5WkpHT3ZuT3JUdHNac2VrZ1EzODZTbFlFLTFEYmFibUhzQkZidG9lY1k2VFpkamJia3dkLVNURXI2YTRTUTNKaV93T0RWNXNPSDJLa09ORUZCb1FZT3VpWndYZ3lSay10Q0FPWDNWSWtvVk5aMGVzVER5WXcteE9DQTBoZDcydm9hUndhb0oyOENSNzU5dHdQSllDWVRoS0g5cUZKUzNSTXNCOWJ2N1BHNjUzeDg4djBrVzhfa3VvdnVOZ1lFVDNTeXc2UQ?oc=5",
-   "date": "Fri, 11 Dec 2026 20:03:10 GMT",
-   "vu_le": "2026-12-11T20:10:43.316214+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "OpenAI's Revenue Growth Slowed Down, and AI Stocks Took a Big Hit. Here's Why It's a Buying Opportunity. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNMk0yeWRaRU4ydlNBUWJHaVlmZXdidFBlQVhMalpZenVCcExhb0ZmQU0wck95VXFyR1ZSdTVqUnZQbWlGTUtzZ0hFNFI0MjR0WjlTcktzdU8xczFzUmVUdEhTVWtSckVLa3hRcmZsVkxwN0RlS09ORXJBd0lzMjlBdmVkLUNKaWNHYjl5YVhkVm9WeHVDZmprak1DdTFZb1p3am9Pa09WQmhnQndkdXVGVUtxdHlWY2NheUFuSXNwYkZYYkdoYWtMMnlKcWx0Q2tJOS12b3pDRkZoUWJfekFYNmFIaHg4dHdpdDM5Ykcydkg2Q2FoVnEyRTJUQ0FtaklEVjVWRXd1UnF2N2ZCV0E?oc=5",
-   "date": "Fri, 11 Dec 2026 19:17:36 GMT",
-   "vu_le": "2026-12-11T20:10:43.316214+00:00"
   }
  ],
  "erreurs": []
