@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T05:00:36.723239+00:00",
+ "mis_a_jour": "2026-12-12T05:10:36.290954+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44139.07,
+   "prix": 44199.05,
    "devise": "EUR",
-   "jour_pct": 1.34,
-   "mois_pct": -33.81,
-   "volume": 17.06445306,
+   "jour_pct": 1.47,
+   "mois_pct": -33.72,
+   "volume": 17.28929474,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Nasdaq Adds Anthropic, General Motors, Hilton, Kimberly-Clark, and Medline to Nasdaq-100 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa1M2Q0piOElQcDExQjNEU2ZJMHZKaGlnSU5SYUxNdng4eDNyWVFacUJON0c2WFhGSzRIZDBCQ2VSUkhrM3BzYko0M2JfNVo1UFBxVEJsOFNleVFSZ2JVajBOZVV4ZmpGZWgyZEpHM3RVXzlSeE5SYS1QQVI0dDVpTjYtM1BSSDZZV3lYcFB6MWNqa3kwSlJYbnYzbENPdG93YTRJTDBiQUFvQ1VhX0d6c1gyVEVRZmxOUnpIWWN0dmEwSXBlT0hhbzlVemFmQU9yclo1cE1WQm84UUp1Nkdn?oc=5",
+   "date": "Fri, 11 Dec 2026 17:06:00 GMT",
+   "vu_le": "2026-12-12T05:10:36.290954+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Canada household debt-to-income ratio rises to 175.6% in Q3 - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGVHMXFNYkJRR2l5ZXNyYW9jUGZpWmRpZkJncm5UMFhmZWpPVnhENzBCUEdZRHlsdWtvS3JZUEk1c2hLc2VwZ0hicmkxN3luaC1YQjRKeVM4REl0M09JWHQ4TWxPZWxFaWlzVzVvY1Iya1JnRFBabHpjalJrbEFMRU5vbXpPVUtwWDFGMENwX0FHRHpveGtvZDB4OGI?oc=5",
+   "date": "Fri, 11 Dec 2026 14:04:37 GMT",
+   "vu_le": "2026-12-12T05:10:36.290954+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise - ETLegalWorld",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOanQwNFhhYzNrcXBWWC05Z1hhSjFlMUVHV2FtZkNsN3owZTBKRHo4czhZekJIcmgtaktxaHVFb1huQk5ER3JDem81QkltRW9CY0ZoU0xKRTNqaWxhd1ZZS2pLSnlXclpjV00wVW9xNlNCd2hhdWhtZkdxbGtKWm5LSU9sSEdJeUFBYVc1UU1RdVlLSTc2VmtMaFUzYklXdkxvN0pXMVo0cklKWnFrY3Q5SGtXa2UzZ3JpTUxkd2ladTQtdWltcUREZzdnOF9qTl9FRW5IblMyREJwODgxS0tDT3FEVlVLbkJqeVV2aUNuLU9GSllOMnhFa0JUc3RuX01DMng0YmlzU23SAY4CQVVfeXFMTnYxbnVlOTI1LWFVcTlFZnRiVzNXUmtISzFwMk9BWkltcU5zMURCYXBiVHdhRVJPRXJfY0ZOb3hweVZjaThIakdJOWVEejlLOHY2alh3ejVMY1ZaWUZjclp2Q0xNN0FUaWNpbDFhX1BsOVZFQTdsVGJrYTk2TXJfRlBGMm5NVUZBMGRSdktEMnRQa2J0RnFXeXJNaWtxaTdNMnNhMC1adnQxaUpOdks5VGEyMlhFaXJNTk4wWUF6UmdSZUJlQmU3ajRTQWo2X3l2ZHZ4Zm9iVEg5SE94SFVmWDNObUlmaloxZHdaUW9uUWhaLWJ4eGZtZDhwa29SZk9iaFdHb1FCcnBaM1c5Q2ln?oc=5",
+   "date": "Sat, 12 Dec 2026 04:02:26 GMT",
+   "vu_le": "2026-12-12T05:10:36.290954+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "'One extra time zone': PM Modi's relatable IST and WhatsApp joke strikes a chord in Toronto - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX2FRQS16N2pkT3pYSFlIdkFwNTBSdnlpVUdMQ1BOR251S0ExR2w1SnBiRGdnb0RQNWRKVnBORU56WjlTSEpFazRLMHhpQTFqN1Y3bjJndzdIV3VTQUNqRVhYeDJUWklBWjVOZHVUZlI1UW0zM2dscE5yTWdNZ2VlTGExZExxcTY3VHFMVm40eG5kMXNwWm4xZldzTEtsZHEydi1QVF84TjMxT2kzM2o3WUw2RTlQVEwwRjRzREVXLTJvOHlQemFEUno2M0czVnBncWJuN0ctekVVTUk3VW9ndHp4WElzTmFRakNSZGJ3?oc=5",
+   "date": "Sat, 12 Dec 2026 04:57:58 GMT",
+   "vu_le": "2026-12-12T05:10:36.290954+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PM Modi connects with Indian Diaspora over masala chai, filter coffee & maple syrup - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSlB6Zk00Zm9VWHJLZHU5dVA3WUVmY0tXWDloT3Y3RzNFTTdmeWR2MzJkRFoyTmpadFdmM2VqbG5WQkZWMnRVSF9wSUd0cV9IQVpRWDh6N0JtY20tdkVqem5PbGg1YWRvTl83eV9qd0lfbWNwX2hPMkhTUFNqZWw0Yk5XNklYUDhOTGtpMk1BZmJORXIxOG03Q2VVc2d4eThua1FON1d4T2x0UHYxRnU0NDZfcm54cVo5czhaNkItMnNSSmNrMHJZVzZaY0pBRkF6Wl9FNEJHdUJiOFgtZEFoY1d3MHbSAeoBQVVfeXFMTnd2QUJTS1pBcjNPYkVqLXh5WTFwUXJrWkNKbmNyNmhzRWpHSXJGeTM1NXpYRVhCdjgzY242NmdsRnRMc3poclQ2aV9Xc2p6LUw3ZXhWZjc0SnIwMFlveEUtc3R5TnQ0Y2VFYzJLZ3ZxZW1hN3ZpemdwRnFFeHZDcE1xMVpBTGx2djRlcFpEdmtNVHMxeVZOdGlodEoycWh0U203dzdWcTlDOG1MeFBnZjdzWEpzVU9kdmhjWGdsNzFyMks5bmlxNU11ckNqeTFTX2g0UWJKUWtzNlU3eTN1THYyWklTOUNiU0pB?oc=5",
+   "date": "Sat, 12 Dec 2026 02:11:42 GMT",
+   "vu_le": "2026-12-12T05:10:36.290954+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "iShares US Aerospace & Defense ETF (ITA) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Makk4My1PX2VJbFVJdFdtNGVFejhqcmYxZXo3RDBNQk9SOVFOMXRmV3dpMk0tMUU5eTBPQWJuZDhDRkVlSDBybEhyOXVVZHJz?oc=5",
+   "date": "Fri, 11 Dec 2026 10:47:57 GMT",
+   "vu_le": "2026-12-12T05:10:36.290954+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 12, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDVDY1A1b3Nya2RlUzNGbXBJajdscjFVN0Z0eHRvWkZGelZ5YTEtcnhIdTdjSFVDMGJvZlpfOTRabUdpdlVraGF4Mm12RFhTTW9oSXI4M1hEYTQ1RHBHN0tGMFRremV4dGRiS1BCUlZ1SndnQnhmOV9KeFNhTUdweHhxLTVEek1TS0R2V0lUY2xNZ1NROWVxaGoxSDZUNUU2RXJRWlVRNVhNdVBzZ2Qw?oc=5",
+   "date": "Sat, 12 Dec 2026 05:05:39 GMT",
+   "vu_le": "2026-12-12T05:10:36.290954+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic IPO targets around $1 trillion valuation, half the $2 trillion once whispered - investingLive",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWs5MEkyVVBOdU1DUVJxU3J5NGl1ZE9zMXJYcndRQVloeXZwRzB4cWJkQXhDMmFBZGZfTDhlNXdoUm5kWVJuY3MyY2hwVl9NZVY1bHNXSHl6cTh1RWdLZVAzREtjcXozcTRFQlVQY0c4UzQ1UmhyRTlqT3o4MnZ3aHpRcnYwYmF0REpGampOb0NOMGkzMklIVDAyS2hReVE3aTNRMl9xdFc0SXRvRVVHajRn?oc=5",
    "date": "Fri, 11 Dec 2026 14:41:06 GMT",
    "vu_le": "2026-12-11T15:00:42.390543+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Current price of Bitcoin for Dec. 11, 2026 - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FR3EtalNIdlBTUy1CWDRKVGRmUkQxV3lady1QdDlSWUt3SVJReU9xZmxIT0d3RUNMbExzZFlROE83OHFHcFFwMEswQXQ5V2o1dGF4VGFtYlhxald0cFpEbzlTbW8wS1U?oc=5",
-   "date": "Fri, 11 Dec 2026 13:15:00 GMT",
-   "vu_le": "2026-12-11T15:00:42.390543+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 11, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWWNCZFJXY0dUMlJ6TkNjamktVGxvUGxONG1OcUhyVHk3NGtEVHJ4bWxKdzI4Zl9wakdUcEQzZVFuTF81cjdiM1VHMzNGaExLWVUyYVZvVWVZdnJOUDFBUDVTMmgzYlBRZmVRN3lDaHRkZFhWUXpSa182WWo5ZlJwbl9Falp6dXJfbk02T3Jpd05taDF4NGhBUDU2aTFBYk9GOVA1Q01tNWhnTDl3cm4w?oc=5",
-   "date": "Fri, 11 Dec 2026 14:07:40 GMT",
-   "vu_le": "2026-12-11T15:00:42.390543+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Reports of bitcoin's death have always been greatly exaggerated - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNXzJSbFhWa1loQmNPNkVrNkZCQTROU2w5VFdYVDNKTjdkNEQ0Mm9PWDFCSFdrTUI3dnA5SE1jMHN5MkRMdWVsck56UnRrZlh3MjhuWUhuV0VoTWZ0U1czZ2dwY1hEOWplU0NKZG5VRkttemhiOGloNlBOLWtOUEtfVGNkVXlYMHM5ZGhzOWFPNW9YNzBwOFFXX3pRb2ZZRS04RV93S2JlWG11ejg?oc=5",
-   "date": "Fri, 11 Dec 2026 14:45:41 GMT",
-   "vu_le": "2026-12-11T15:00:42.390543+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic et OpenAI ont répondu aux questions de l’Union européenne, selon un porte-parole de la Commission européenne - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOHJpRDRuX2I1ekw3STItX1FiVzhIXzdxVU1QSWw0MDk3YUpOMGV5OEpIcHJVYW1jZW92UHFDVkJzYWY3YkFxZUh4RmRBd1AwTE1jdTFoTU50eFlCdWI1WTVsVEFUZl9CSGE1dmhpdzF5SWdHLUFMMUx1VU5udC1xYUVpY2ROdkp0VFRXcWF3MmNxRmdZV1dWT3VoMlpGUUItdE9sSUZMa3VSVlR1dlk4TVc2ekxhYk1OMlRkbE9FSE5UU2xrenJXSG9GUUZtbGZBVU53blV3dkNRT1FnbkxIdXdScmlNeExod3VzRA?oc=5",
-   "date": "Fri, 11 Dec 2026 11:42:18 GMT",
-   "vu_le": "2026-12-11T14:50:37.384356+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris emportée par l'aversion pour le risque - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZnlGdmZMOFpMUFp1aGgybXd6dElHN3hsUFVuTGViRUJSblVhcjdOc21Mbk5SWS1MY1B0bk92OWFwSzR5bGFDMzZVVnFtdUI3YktULVl5SHQtdGxkb01wRDM2S2lzWkt2ZGI2UGpBQzRXUkVGMGdxLXAyU1c3cTZRdldDaWotTzlMMUFMLTMtdC1wUEJrdUdORVJvOHZTM0Z4bTB0cThaQ25EWGxFR04xejFDNGRyclJVY1pYWEZ4enVsZUhLeWphRUlwQjdaSDNESS1BY0VlS2o4dFhxVFVod1kyRjROblJsWkctMg?oc=5",
-   "date": "Fri, 11 Dec 2026 11:22:00 GMT",
-   "vu_le": "2026-12-11T14:50:37.384356+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Fed illisible, BCE prudente : le feuilleton des taux décrypté par Candriam - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUUtzYVVFOXJDWEppRGVtT0Y5bFNkQ3JDTE1GWk82VXVFWnNNMlNDQndkMkVVY05qTW1wakkwbExTcngwYkZMUWFJR29FNHdmelJKaWhLSVlYV2lkNjBxVnUyRHNnM1BTSzlDeWhiaWxKQWtpUENfZHhWWUtCYi1nVE5ScktrbXpHd2RIMGtFSmNVNDY3aXhTd3h2MC1ydmphYzM0QVdmbU9DR29BZmZfWnA0ZUtYU2puYkktamhLVkZCZUMtbGk0cEpfRQ?oc=5",
-   "date": "Fri, 11 Dec 2026 14:45:20 GMT",
-   "vu_le": "2026-12-11T14:50:37.384356+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "5 Blue-Chip Stocks Smart Money Is Buying While Retail Investors Fall for This Market Trick - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY2JDM253MkJxTWF1WTVWSWc5UEQ2V2x6TEE0TTJQdjhqaXZDMnlPLUhSeldwV1FkNWlnY3ZEdnN0SVlYVUJpRVVJcUdfWUpQSGlQMVI3UWg5enVybjhpTWNrakVyTFlKc21WcGVUNktjdEJaMXI1X3V0YTVRRXV6aVpmQ01NZy1xNWVDQzczc3ZpdVU?oc=5",
-   "date": "Fri, 11 Dec 2026 14:35:48 GMT",
-   "vu_le": "2026-12-11T14:50:37.384356+00:00"
   }
  ],
  "erreurs": []
