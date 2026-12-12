@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T22:10:36.131770+00:00",
+ "mis_a_jour": "2026-12-12T22:20:35.977228+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44552.58,
+   "prix": 44602.45,
    "devise": "EUR",
-   "jour_pct": 2.29,
-   "mois_pct": -33.19,
-   "volume": 100.36271377,
+   "jour_pct": 2.4,
+   "mois_pct": -33.11,
+   "volume": 101.47230923,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic entre au Nasdaq-100 le 21 décembre - Libnanews",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMS2UyZndRSWJ5bkMzV0VkY2E4MTNxdHFaZ3FPWWJlazZEQ3doYU9lUG1oS0lBaFBxdDVmSG5jbzhHeDVENDdMS0RmbkJQWlExbFEzbnRDel80S2tKZWZRSXlKWElKbWUwamFpNDI5djBPdXhYZXc?oc=5",
+   "date": "Sat, 12 Dec 2026 22:10:52 GMT",
+   "vu_le": "2026-12-12T22:20:35.977228+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Trump affirme que Poutine a accepté une « trêve des fêtes » - Forbes Belgique",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56cXlGNVFqUmlvdHBpOUs4NmxFUGVaUUFUUDFkVGNPVXNKYW5SX3FvcjgyRzRfRm10SEs5Qk5RZTlfUHZOUy0yak1yREJnTHM0Y3p1YnBTOERGZE9FZmd1MGJWYWk0dw?oc=5",
+   "date": "Sat, 12 Dec 2026 07:04:59 GMT",
+   "vu_le": "2026-12-12T22:20:35.977228+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Contrat naval historique pour TKMS, un potentiel boursier encore sous-estimé ? - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZ3dDUWdiREVCUHd3WjhVZ0cxYkFteDc4NmVJOWFCVGR0SXlXM3hEdE9OS0RqTzV2Q2VxeXRxY056TU5hRXpnU0xIb3J5M0FNLS1wR3dlQUpieWVRTmNrdXJiSEQyOXZOQWp2QzhzNEdpZGdYRTJIWVI3SC1RNUQ5MEM4eGZIbU9yMnk3NWJVeVNndVlZVks4Y2hzaG8yMjBBSjJMekE3SDBUNXVib1R4eVNDOEEyOVdLYVNtS1E0MHNINGtpMjdrOFlOY0Rscjh4Q3hPTngtSGVLZGpvSnREVEI0bUZwVXVBb1dZLXQxVnJuMTU5ZjFIRmhsZzlOX2ZvVmo5NmI4emZ0WWpwamFqNG45QmFqb0dkS0hIRGU0cUR1cjBJZlhMd21hc1ZhQ3FNcTJmdnNqRjdNaF9jcHBDX1o3YUtBT0xsU1R1QXV4d0hfT0U?oc=5",
+   "date": "Sat, 12 Dec 2026 17:34:00 GMT",
+   "vu_le": "2026-12-12T22:20:35.977228+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Pop Mart International Group Limited (9992.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZbWZ3TTY4UTNNaF8wR1pYV1l6djVPbUdFUnFKOTJUMTBTRHc0c2dFOWJrSFlPSDRsVFdDeVRTTTRMeVFhckJvVWF1cmRqR3Z3ZUFMb093?oc=5",
+   "date": "Sat, 12 Dec 2026 08:30:50 GMT",
+   "vu_le": "2026-12-12T22:20:35.977228+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom’s AI semiconductor revenue surges 245% in fiscal Q4 2026 - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5STzBqRkNXaGU2LVBKR2puZTNWN0tJU25LQ2p1cDNGaFpvTVdDLV9EVzdWTzlpLTdKdF9GMlVfSDJhbUZtbUl0MDNMRllwbDNZZVZ0X1BOc05zV3BrSlloMXBpN19pOWo5cnlCWG5tdHRGdlhmOXpzRy1tOEw?oc=5",
+   "date": "Sat, 12 Dec 2026 17:06:02 GMT",
+   "vu_le": "2026-12-12T22:20:35.977228+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Weekly Market Wrap in Resources: One takeover bid, two sales and 94 gold announcements - Discovery Alert",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU3BHSTFVaFNxMDlCNG1OZ01BMi16cXQwNVJIaldfT2JGT19PTDBxMkxjaWw4ZDRpbEFrQUVjaDBXeFFMV0ZqWWlKRnVOdW9URmd0N2xUZm9FR25ORFlCTTNQeVI4YWJPcEE2d0c5eC0wMWhFRy16QThsYVd6NDZHaFF3bDBrVWhOZVRB?oc=5",
+   "date": "Sat, 12 Dec 2026 00:31:31 GMT",
+   "vu_le": "2026-12-12T22:20:35.977228+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "MarketBeat Week in Review - 12/7 - 12/11 - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxObktra3lWbWdFSHdCN0RTZFp1SDA0aGhlRTBXTXFESUQ1ZDNobnJnTUQ3UnJEWThvaWRzenhMSzFBZ2E2QVJGRGgyRng3NTRLQ1JoMkRxWUc0UzlUMjRiREdKTzFwTlNtOHhYX0lsVEx4bmNYaEsya3RiZGhJVnhXbURvU2Mxa0ZrcEtpOUtpT1QwTkhsdzB3OEdkZXFLQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 12:14:03 GMT",
+   "vu_le": "2026-12-12T22:20:35.977228+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Une semaine de fluctuations continues des cours mondiaux de l'or. - Vietnam.vn",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8taVFPTGQxTGVid2tXTDYwellmRDROZ0RUTW9kb2doZm9FcTJXRzhHd1E3a3lYNXF0M0U0Y09JQXBuRGNXNnM2eFhhVGxDNDVk?oc=5",
    "date": "Sat, 12 Dec 2026 09:31:39 GMT",
    "vu_le": "2026-12-12T10:40:39.795694+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "MARKET ACTION - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdUlaR3hsWmM0NzRsdTdYd1VvWVYzakIwV01LRU9SU01mUXBQR3hLbkoxdU9jRE5IX3dzZENhT3A2SW02d0pN?oc=5",
-   "date": "Fri, 11 Dec 2026 20:11:19 GMT",
-   "vu_le": "2026-12-12T10:40:39.795694+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Electro Optic Systems Holdings Limited (GP6.F) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DMDRQZGVCamEySlZYTmNfQUFLQnhjWmQyMGQ5YWdVWS1NWnV6NzJMZFdZQmpfaENhSVJRMC14d1lkN0R1ZkpZVWFxOWZmYzAwWGZJ?oc=5",
-   "date": "Sat, 12 Dec 2026 08:31:16 GMT",
-   "vu_le": "2026-12-12T10:40:39.795694+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Prediction: Can BTC Recover After Its 2026 Crash? - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSFBGRVBGQkF1WnczUnNtWjlHTV9iRkJWdGRwM2VZMVY2bDFZNVJ1dk1PaWI1ZTd3cjNIZl9mTE1DMzJ4bzdldkVlaUp5eFZVM1JodlBVZ2JJc0tRQ3JJcm1TZWpVOTlpaDVNeEY1UEFVVTZwdTJpM1ZLSGt5d1Byd0xyZFNXNElNbERNbjZfNjJoQmp4MU5DSXpPa0tYejhl?oc=5",
-   "date": "Sat, 12 Dec 2026 03:49:23 GMT",
-   "vu_le": "2026-12-12T10:40:39.795694+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You) - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUks2UkprU2poNVNYZTJQMGxJSVpqTnNkTVNkNUE1NDF4VnRDNEZieHBnTHBIeUM1MlNpRk01T2pjTkIta3l0QnlTR1h6aHd2bWpXVnQzQmxQcTRqTGFNTXcxbnoyMkJVN21iOWNCa0R2eUZJSTlMb3VpcUg0VUlSTnloQW1Ta2hGbU1GWGlveFdLemVyRGdUZzlYbi1JNG9RazRCanA4YjdrcnpTaktPdXhYTDhwM1B2dmY4VW00WUJxMTMyWmxYT2JUTFQyMVVNNFZfX2dRUTA0TzlPTG1fbzBpQkZwbUI4TXdIZWpJZzlRTVNrdXJXd1lwWnZQZVpoMGlLaFJpamU?oc=5",
-   "date": "Fri, 11 Dec 2026 10:33:16 GMT",
-   "vu_le": "2026-12-12T10:30:37.829202+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "OpenAI sets up its first mainland China unit to run hardware supply chain - MLQ.ai",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWjA3Qk41TTZPMVdyUVQ3SzJvWll6WFRWNk9QVEpxb29KNlNxRzIwRXgxOFNWT0NiMnpWYndqUWRPZzZGcFJUd0x1OTg5QjRaNGVsQ3UtVzM2T1JqT3ZkSUZGSVZ0bC1mZ1A4ZWU5eXRzekhZMndNTVBvR0pqMzJkY0pxTTAzdmhZUHBqeTNlWkdVSFRjSEgzZE53?oc=5",
-   "date": "Fri, 11 Dec 2026 10:42:30 GMT",
-   "vu_le": "2026-12-12T10:30:37.829202+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Globavend Advances Malaysian Expansion With Two Acquisition Deals... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWG1EZzZlRTBSTVNzZHlFTUxMMnhtNHd2ck92eHh0Mks4RUpyRTQzOHFtWUoxT2lDMFdPVjE1bGR1NTJqdm90VGdEMTFWUUtSUVpncndqN2wzc3B4TENvaGFqaHVDWFAwNEJ1S3JiU2JHMlNHRkNrTFRLQnhpcW1sU3g2VmdIWnZmdUxGZHVXTmFyY0FyUU9uZG5VQkhqNnlUN1NlUVRoX2VGb2Y2T1hkejFFdmw?oc=5",
-   "date": "Fri, 11 Dec 2026 11:51:01 GMT",
-   "vu_le": "2026-12-12T10:30:37.829202+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Fed hike: domestic buyers, resilient consumption, solid growth to cushion Indian markets - MorungExpress",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUlB5b29DXzJLS2NqTHI1WEo5LTdTV3JfcDk4ejA2RWxyR3dNamVIZC1YZEFPbU1GVFZBTVR2NTVNQ01STlQzSjgtVUUyczFaOWFiak5WS19WYTBmLWkxUmhNcHdzVFJhYkFwLXBvRUJKTzBPTlVoUmdHM0xpOThWd296X3hJMW5QNS04cTIyQXlwdEpTcWhQRFFwbWpFQXpBMjNfWXZsTThWWnN6d184T2t2QktuUQ?oc=5",
-   "date": "Sat, 12 Dec 2026 05:16:49 GMT",
-   "vu_le": "2026-12-12T10:30:37.829202+00:00"
   }
  ],
  "erreurs": []
