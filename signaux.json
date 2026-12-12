@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T11:20:35.579916+00:00",
+ "mis_a_jour": "2026-12-12T11:30:36.236542+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44336.7,
+   "prix": 44305.36,
    "devise": "EUR",
-   "jour_pct": 1.79,
-   "mois_pct": -33.51,
-   "volume": 38.86262522,
+   "jour_pct": 1.72,
+   "mois_pct": -33.56,
+   "volume": 39.30879736,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Daily Digest: Anthropic co-founder Tom Brown donates stock as company raises 'catastrophic' AI risk assessment - The Business Journals",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTExWRFBxTkpFSHVqS3VnSFNsUWpBWFRDbnFKNXdGZUF4a28xbnh1Q3NQUWZKeWprM1pSdzlWcTgwcmF5NkRmNVlBbUJZclp0amRRTF9kOG5uWTZoOUZab0RhbEdPYjJ1bVA2VmlwODZwQXdPYjN5VmxMZmNjYVZNeVFRNmM2Q1h6RDE0S0dteTd6R0lSUVZqd09PV083OXd6UXQwV0tLbEhTUmlkV1RleUVNZkEwVWhYMGdCSWxB?oc=5",
+   "date": "Fri, 11 Dec 2026 22:22:00 GMT",
+   "vu_le": "2026-12-12T11:30:36.236542+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Oil prices plunge as US House votes to curb Iran war, Netanyahu ousted - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEFYLUN6akJmYjAtSC1FSDNsX05OaVZtblZDNktYT3J4NGVXMndibmR1NEhVZHE1clBNY2FXdXluc1dGaHNEaUFHREtjRVZjenFDN2s3MkJqYlQ0X1piRnJxd3o1RS1tS0dkYzY4cjI2YXN5ckxvNm5QTmU5Szhjekd1blAyYjVrdEhSMEF6M3FyZEpRRGpGdjNraXpHcEk?oc=5",
+   "date": "Fri, 11 Dec 2026 21:24:46 GMT",
+   "vu_le": "2026-12-12T11:30:36.236542+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVpVZHQzRzBTLWpjSDBOUl9wNFZSZlBoZFhfM0FUY0xaRmdGb0s2bUhFS1R2a3QwdDlzcDE3VlN0Y1BuZ19IMUJDbXliN2lEQ3EzV2VOSnd5WUlGblpfY3pNVHFWUjM1NEw4dzBCQ0tJcEZFRThyYWNJUTBVUkFiXzZVekdjdzNvZVM2bDExek85dHN2djN5cDlmc2lVUU1CdjNUTmxR?oc=5",
+   "date": "Sat, 12 Dec 2026 11:18:01 GMT",
+   "vu_le": "2026-12-12T11:30:36.236542+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top 12 Bank Stocks To Buy In India December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVTJGTjNBTndCWnlCMVF4am9OclFTVEN0clJWVXBKc3BWX0E4bDhwTUxlVWFKd0xReUJWSVl6T0M3UnExVHowUHZHdkExQ016S1MtX1lJdjNKYUNoRzBpM19fbTZYeTNOVGpNY0NPMTQydUdvWDZWMGFveE12Umh4eVRkVC02b1FMYVJhZQ?oc=5",
+   "date": "Sat, 12 Dec 2026 06:51:09 GMT",
+   "vu_le": "2026-12-12T11:30:36.236542+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "CORPWATCH: Russian stocks sink to three-month low as oil slumps - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ2NvM1RHa0UteEVDbk5EWU41U2dpRWs3QU5vVFRyMF9TUE9XM3JtNHZSVUhSaG1XOE9jRU9XaFVpMHAxZ0kzWndKY25MVjBCTlp5cUR4VVlIdlZhQ0VIUnBoNWhZSC15RGIxR0pJeUd0d3k2dzlmUUtUMktacTUxOW5PRXFaQjZEYWRfSzdJaFZneTZqY0E?oc=5",
+   "date": "Sat, 12 Dec 2026 11:20:17 GMT",
+   "vu_le": "2026-12-12T11:30:36.236542+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONTZKWi01TDBZX1Y0cExzNHVoOTJQSURtTm1pU1gtN2NDSXBZUF9DdzVKV3VXekpQamN6VUljWi1hWk5MTTdYMXN6WWRtUTNaOWxxNnUwMDV3SnBkZXZWMlk1YW5HUnVKc1VrOWZ6Y3hlUUVvMzdZUUdUR1lVa0d1djhzbTdPV05NOTJCQ1RFcGtOdng3bmN0OA?oc=5",
+   "date": "Sat, 12 Dec 2026 11:18:01 GMT",
+   "vu_le": "2026-12-12T11:30:36.236542+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Arthur Hayes Altcoin Bets: Risk Doubles on $10B Fed Plan - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWVpQS1dIajJ0X3ZUR2JhWFZjLVZabHVBSS1pY1k0eHZ2NDlIaXJMV2xYb1VUOTlKNTNmd3drU3pWQjNPSUxhNkhXNDFJYmRzTUZweGsxRlNSTTV4czZxMTNOOWp3b0dka081VzNEYlpKcUc4ZHBwT3BTWDV4ejBvYmFBczRhaHhjdHhISkNTd25uYWd1bEdmTEZpR29IV29LZnYwRDBidERGQ3F0UmNOa19jWm0?oc=5",
+   "date": "Sat, 12 Dec 2026 11:22:28 GMT",
+   "vu_le": "2026-12-12T11:30:36.236542+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTNTM3R6V2F2Y1lSUGdrVjJDZXp6SDc4SmxSUXY5QzgwVFRDdTZqOW9ZUzY1MWszX0ppbmQwQ0t3STU0RnZneVU0MWsxczhtT2lEQWgwV2ZTZk51RVhWY2tvUkc4LVBOWEVpZkl4NUc5TmNsazJsQTZfNE8xZzJjSmZMRDBwejFkbHBSM0ttRWE3cWJiRWphRlNpMGN4X0U?oc=5",
+   "date": "Sat, 12 Dec 2026 11:08:51 GMT",
+   "vu_le": "2026-12-12T11:30:36.236542+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Wai Yuen Tong data breach may affect over 427,000 members - China Labour Bulletin",
@@ -6454,62 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPemppQ2htSmpUcFNhOFhTTlNla1pWM1hUOUptdjcwV05QZFJWY0xpaXc5Zzh6UE50ZnhMbHF1LWRIc0ZxUDR2OXExMlNyb0tVcmQ1My1GUlZJMnI2NTM5OVBKQU5YdUxISkpZbzM1TnE1aEd1V3JlU0RDLVlXT29XRWJDV2VBTndPM2VHbzVtb0g0c1RmRUNwNEdkdUI4OHlQUW43NXQ2T01CRldZZkVZU2M3YzYwQmVlVUVNZ3ozNFhzT2VSeDBPU1JSeVo3WW5rQWwyTFNJZXlWcXI5VHR2MnlPVQ?oc=5",
    "date": "Fri, 11 Dec 2026 18:10:56 GMT",
    "vu_le": "2026-12-11T19:20:39.042375+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "TSMC just sent a loud message about AI chip demand - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVkhMMHpNdGZxTXJPMjd2cnk0T1BQYklFMDlJLVBORW1qRHBEV2thakpjR3I0dUhidUNaSk0yQ3J1cTc5UUcyTS02MDhoWHpPNGJXUEFXczhTb3VxNU5uU2xDVHhpdDlOdlh4U05mOWJPT015NTJjWk0yUXFEZ1BNNVllajJQXzYzd1V4bU1BM3FYUzQ1TlE?oc=5",
-   "date": "Fri, 11 Dec 2026 17:17:00 GMT",
-   "vu_le": "2026-12-11T19:20:39.042375+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Did Amazon's Slide and RH's Guidance Cut Pull Retail Trade Stocks Down 4.41% Over the Month? - kalkine.ca",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUJpSjlHZmJrTUpJMUx4SG8yODFtTzFZQkdvcW1HeXp3bXBQaUlWWi1PWm9qb3ItdUhWRzc1VTQyaWI3R053UWotWnotRXh3LWJsZktkcnpJcDJ0cVE3OFp1UDRzZ2lZdWJ5Tjh0UjlNSkN4eUZpaWNsOTE3a0JOcEc2VHRHckplWlFlejlrWnlCcm9qVldnV3VRRDJISUpiZ0lBbFZmZVF2V1VGVTZFWG1NS1c5THNWVGc?oc=5",
-   "date": "Fri, 11 Dec 2026 18:32:00 GMT",
-   "vu_le": "2026-12-11T19:20:39.042375+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic’s IPO banks set to reveal their stock verdicts on Monday - Business Post",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU2NtSU53YWdDNEFqa21lTUZYQ3BhMGZmT2FYWXdkaUpXVDVRVXdkSWNOREcyUlFyaGxMeVFiSWpLVEZubGJWZHlOS0JhdXZ3SG9ucWVKcjJjanNzaHhRc19NQjd5VlRHaHU5RzI0OE1KVXdoUC1tR09PSlUxeDF3UG9NQkxMRUFQTElYbTNnVnRYZlBISmJIQ1MtMmduM011WTY4?oc=5",
-   "date": "Fri, 11 Dec 2026 18:04:28 GMT",
-   "vu_le": "2026-12-11T19:10:42.989631+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI dévoile GPT-6.3 Astra afin de rester dans la course face à Anthropic - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTWpEYmRod3pSY25qR0VjZFRWTmZMSW5aMm16Qmo4SkVXQTJKWlVBZ3VvVTlzODdoekR5X0VzVnJHNVctS2hLcEtnOWtIN25HVUlrRk1hSWhReTRSY2c5R083R25PMDVlSEN1eTJ0akJGYU1pOU81WUJ5Q0VaMzdPbTM5XzF5Q1dlZ0prTU5yV05CUnNvcU9WbFNZX3RmMkcwRzZvMmhnekU1TnpFRDNUZ3B5OWU3cDBIUU1zWmN1c0ZYd2dmRUplbC1PWWNwWmtLSTdjX2ZTejhVQ1EwWkM2NE5WWmtENm5u0gHuAUFVX3lxTE05S0RYOGUxLTdqVnVaZGRmX3gtOWt1NEtTS191ZXcwRFdPNHdhSnR3S1pFMTU1OVcwak1tRHF1R25mX1czQTFlQWgzLWpTdUM2OFlnaDZ5TlJLR01nNGgwMjVia1U0Sy1nd1otbXgtZ1RFYUN2SlN0NEx6TUtyQVFKbGk1cnQ2a0R1VTBRb1RmaTZ5Z290enY3OTVlTlZ6Ykh6TFo1MUowamlQQTlXVE1PX1NXLW1DeFFoUWFTZTRPZ3IzM09pUXRQRGNXdEI5Vk9aUl9YZEpGZWVKZ3lGQXlnb2w1S2lQMGhXQ0FhU1E?oc=5",
-   "date": "Fri, 11 Dec 2026 19:00:14 GMT",
-   "vu_le": "2026-12-11T19:10:42.989631+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "SanDisk Is Down 20% in a Month as TrendForce Forecasts NAND Prices Will Start Falling in 2027. What Will It Take to Get SNDK Stock Back to $100? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNMGV5Z0p6ck1UZlRIU3NsODI2MU9DazEtQ1dqMDhPYnRBaDIybk5CdllBU2VkUHZZbENYM2lEWWc4ODM4d2ZvVm9TZXhVZUtEM2RLZkQzOTV3Wi1nYlpXN2otM3NIbXRZdUNZV09iRGdxNnV5QWVtMWNWVzZhSkNVN2pFNkdUNnRpRERDWnIxT3BoY0hhckF0dy1RcjF6UURVcTJRM0ljSDZQTXA3aGxCZVlQT0swRm9XQ09SQzBVSS1ZZ1lYTFBTR0J1am44R19QLUc2ZUJXcXFGZXVXVW8xZ1p0UzNZY010cU4wd3RYWXRpa0Rza2Z6a3V4MzNQanQxRWFieEdWeHc0MWg2WnVlWklB?oc=5",
-   "date": "Fri, 11 Dec 2026 19:07:00 GMT",
-   "vu_le": "2026-12-11T19:10:42.989631+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 11, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbWVyN2VfQ1ZyZm5GZFhCVzloQ2lod1ZuTmFJUXhYTm9lYmVmR0JXWmJkT2tnejFPdFdmYUdkQ3lBNncxcEpVWTRWdnZBX3hWX3BxRlZIdHBoN2xBMlhqcnhwZjJLZDRZVzlZSnZkc3pfdHpTUXJ5M0ladXY5RHl1ZGl3Y0hHNUM1MVhMS3hINFBOd3ZxZEJhaUdJQ3lzdmp0dXl0bjRDSk9wMGpxOFE?oc=5",
-   "date": "Fri, 11 Dec 2026 19:08:09 GMT",
-   "vu_le": "2026-12-11T19:10:42.989631+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Hall Chadwick Acquisition (HCAC): Shareholders approve REEcycle merger; 20.7M HCAC shares redeemed - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQUdoY3J4d0R6NEFqT1UxaEE5U3hrcXR4dWdBRzVxR0xiOWdoZnJobnMyeWxkX3RnbjdaMl9pa2lPVm1oY2hVX1dGMjVaVmYtLWRRdkd0b1ZBZXZkcjhPaGdRZTJYeDNKdVZZaGwxQllpRGtvUWd2UmJPTXdlRks3eUpPSVNRSGxvTXBqd1pTLU9SRVRqdG5lN2ZMWQ?oc=5",
-   "date": "Thu, 10 Dec 2026 22:36:57 GMT",
-   "vu_le": "2026-12-11T19:00:36.526787+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPenZHdllOMHV3U0hMMGR4TDg5aTFVaFBBUHZKTWo2c1BONGFtNVUwR0lpZ0MzMWZnY1ZjMlVaOEpmMzY4YWNFM2Rhd21jemg4M3BqU3RKYzZGYWlFUl9kMkJ2NTVNRTNqTzBtTlN2bl9Oa1B4bEZFb094em5DdURsNG9NNFJtY1k4cG4zNEFrUV9acWpQd3VrSFZ0dnFfMjZkUU1xdXdpTnByZlhPeWE2cm5KTWFsbElaRS1pSHlnNUU3b1laLXppeVh3eGZkU0I4NkhKTTB6Z2Z0M1VzbS0ybWxCNWRsck5mSHh0YlZ1ODZyMEJLVEhmaV9IWV8yVHFfV1FjS091M3NCRngzdk5hTjlhbHJkTndCV0VfU0hmWmYtZkhxT2lXdNIB0AFBVV95cUxQWEdiRjhGbHhSd1h0bkhxWTFRMXpQVzV2V0ZiSDl5UG1IWlZWSmFzaS1fYlhEcU1yOWszQnZUWWtzWlRYWVFsNW1xU2hfWEhsLURxaGh4SlV1Q1RrMS11cXRUOTNJYWtyOGQtY3V5MHRGVk9UNEtfSk9ySlBhTkZjTTBGTGthSHBZeFlWcl92ZDZFX0JZTFBaRkU3ZTdPLVFCSjRJZHRpLWlIcEE1U3BtOXFYcE5RZF94VDFXS3BvUGJkSlBKczFZaTl4cG00SHlI?oc=5",
-   "date": "Fri, 11 Dec 2026 14:42:25 GMT",
-   "vu_le": "2026-12-11T19:00:36.526787+00:00"
   }
  ],
  "erreurs": []
