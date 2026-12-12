@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T08:30:36.366117+00:00",
+ "mis_a_jour": "2026-12-12T08:40:35.498372+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44101.44,
+   "prix": 44033.05,
    "devise": "EUR",
-   "jour_pct": 1.25,
-   "mois_pct": -33.86,
-   "volume": 24.21909812,
+   "jour_pct": 1.09,
+   "mois_pct": -33.96,
+   "volume": 24.426024,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse de Paris : la BCE et les indicateurs économiques au cœur de la semaine - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPakNtZ2x0Z1RTeThOSDJyV3lTdmxIdHF3QUVyWTcwMzZiR3NJSUVIUXNsd3NlY1VnYnFoam5MRWtJOGNqYTQ5QzRTeGVLREdmcmxMMmt3SEZJMmxfcGtWUmMtZXZ2d3FQdGVNdkJMdDdTUlRSbmYwWTVkMHJoNC01WWFhTVBiY2wtMlFkNlhBQS1uS0lvQ280WHR4VXNSVm92VzBpd0VMVGpIdEJwYk1LQkpmaWlLcS0wdGpxbm1YY3RVSVpJX0YzbTZadw?oc=5",
+   "date": "Sat, 12 Dec 2026 08:36:00 GMT",
+   "vu_le": "2026-12-12T08:40:35.498372+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Brian Wong on Hong Kong’s Definitive Role in Global AI Governance amidst Geopolitical Flux - Pekingnology",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LZGhXZDZzMmlLd1pqZWhwVzE3WGNRcXF0azBGdkN3Vkl5TC03aU9KbE82NU9yam1DczF0MVg1dzM1ZzVQVGRjMlgxZ19mYWdzZGk5LVczQlFmeUVjYjhGeDVla28zQWF1VW4yeUE4YXNPeVlv?oc=5",
+   "date": "Fri, 11 Dec 2026 16:12:42 GMT",
+   "vu_le": "2026-12-12T08:40:35.498372+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong builds next generation of surgical robotics startups - BioWorld News",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaGp5N1pGVUFadmRmcE81emRoWmhUNUkxZVlQYllTVlo2bDFJMDYweTFrbnFFemNaY0Q1Q2lscnRleXpHUHBHWFlCTy13LWk4dlFsaERTOWt0akJrZDRYLVNhVmdFcjg3WXZ2dUE1X0xMVUhuZThvd3JuTTMwNlkxcEJEempza1RtNlB1QjA2emt4WGRlODRYVzlzLUhaMWxOZ1BkY2lB?oc=5",
+   "date": "Fri, 11 Dec 2026 17:00:00 GMT",
+   "vu_le": "2026-12-12T08:40:35.498372+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI sets up first mainland China subsidiary - The Edge Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14ZWtqQjM4X3JSSzAtS29sS19xQk1FeW9vUlNGYnVCSWtjcmc0SGVJcEJrSW1tOHlmelkySWVWWHdSNWtOcjAwcGdaX3JKNWZZ?oc=5",
+   "date": "Fri, 11 Dec 2026 09:34:46 GMT",
+   "vu_le": "2026-12-12T08:40:35.498372+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Coherent Soars 5% as Broadcom CEO Says AI Chip Revenue “Increased 245% Year-Over-Year” - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzhHNVlYVTZsdVYtUG9pbm1qRmg3enJEQkdaeUYtWUVOUnNpaER4TmctdHFqTFh2V1p3X2ZYU240ZGdFMHF2VUdYdUk5cnlpcGl4dmRSTzRaVmVPOHdvb2gzQVB4aDBrQzdiRjdzZm05LThvZUVDUGg2a0FJM251MlRzaUp4eS1Nb0NTLW9tNzk5VkpMTjRKVw?oc=5",
+   "date": "Fri, 11 Dec 2026 19:51:41 GMT",
+   "vu_le": "2026-12-12T08:40:35.498372+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM0dFckVSS3BGbHdBZ1hZWnJsMTRVX09pTDhvUzFOa2ZUdXFxRmFaRVN1cWh5VjkxWERZVmgxRF83Y1FMbE82WkNDd1p0dUdpU1NoOG5VY3BPX3hhR0gwY1hHZV94Z2ZjLVlsQWxLRWthYnZ1V2M3UHI3UDduYUZKSnlZeURTemVhRDVkeXgta0ZqWGhaR1FxWHNtWjNESUMtWnp6UEJWYVVLUlY4N0E?oc=5",
+   "date": "Sat, 12 Dec 2026 07:04:07 GMT",
+   "vu_le": "2026-12-12T08:40:35.498372+00:00"
+  },
   {
    "sujet": "Résultats d'entreprises",
    "titre": "Cybersecurity Stocks Face Less Multiple Expansion In 2027, Jefferies Says — Agentic AI Offers Estimate Upside - NewsBreak: Local News & Alerts",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHlEQkVJWHNmQ1FfR2hlb2UtMGVKcTZyanZkY09VNHhkNlJ1a0lUSVF4OFcxOF9vSUkwQWVGNldDZDRhbWlrOTdIMWhLUUFFOUlSSFgxUDlkSVAtUTRWRVNtN1ZWV29kQ05aZU1wMHhtUjEzV19XSzhPMTd6VERvcTVhNEo3Q2tscUdoZnlnZVd6UldZV2NnTTN6QjRtTXdLZE1YU1Nnd2tZelhyLUFyaA?oc=5",
    "date": "Fri, 11 Dec 2026 14:30:00 GMT",
    "vu_le": "2026-12-11T17:10:54.203977+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 11, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ0Mwa2Vka1ltc3Z1LVZKTk52QlhSMWhZZUdudUJhSkpnR3RvRDN5djRoZWZGcENFM3JnWGJ6ZzFfTk1MbWg2dTQtWTdOVUQ3WnBXVmNzeUtCc2N1NWstTGI0eV9URWpoMjZPQTI0TERYamhGN2VjdlJnSDhabV82eFh3OXgzSFBXZGtDbG02MHRfTGFkdk84NjNyTGNUTGhkM2g1a0VHeGxUc01YYkE?oc=5",
-   "date": "Fri, 11 Dec 2026 17:03:28 GMT",
-   "vu_le": "2026-12-11T17:10:54.203977+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaG5YeWliTmhHUUxhTDNWR3NHTHFwbkpSa1JZaUd1STAyN1FyTmVQNHEwNl9jOHBtVU9qWFlScWdyOGlUbzJidVZpdGJuNS1rM3lhVUE2LUZ2b0RrS25yOHNsa1pGeF85VXRlVXFpRlV3M1VvSUd2OXh4VndWekM0c2dTcVJIY1RzaC05dFEteTN6VjZfaTJpbzVES21VWi1YNFUxYkJZUnVPdmNpeHd5UFZLdw?oc=5",
-   "date": "Fri, 11 Dec 2026 16:48:02 GMT",
-   "vu_le": "2026-12-11T17:10:54.203977+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNY3NsMHlOcnZJVFBENE5IbUxpRWhieVJZY0dBXzdaSWtKdjFwaVJ5ZllnTFJxQjU3Y3Itc3h3ZTFzVEFWSktBcEFEZzR6bTFBZlo3eE5id3lBVmRXV29IZ0FRb0JVS1NQX19ZTTB1ZFhBVnc4U1FONmxBdGhVZW5MTnJnOW11cUYtNjlQN2tpSEllTWV6cGtySll4aUMtZzhUTzhlNnVvTW5CTTBuMTJfQjlrX0pYdGxkbmpyV3ZaLWIwNllsSUM2aUxsdUJnbndUYm5ka1gxaw?oc=5",
-   "date": "Fri, 11 Dec 2026 17:00:00 GMT",
-   "vu_le": "2026-12-11T17:10:54.203977+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stock futures inch lower after AI, rate-hike bets drive selloff - Modesto Bee",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kWXAxeW9rai00ck5UWEUxeGczMDVPVHRBbHZxUFFlUlMtMVoxZ3NzU0VLRWJoNk4wMDEzVXl5SFBUbDM0NlE4Tm80TDI4WklHblhod05JODdPVTE0SXpENXRzSTd3d3NQMTg3WVB5S1J4LU5FMThfVFZIRQ?oc=5",
-   "date": "Fri, 11 Dec 2026 11:02:06 GMT",
-   "vu_le": "2026-12-11T17:00:37.566243+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stock futures inch lower after AI, rate-hike bets drive selloff - Bellingham Herald",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMVVdXVUVfTWpBanV2eG5qVXJKaFoyRWZpdTE0SUdvc0FUUWtFNHpwbG5URVhBRE02WVNiTWFoV1JtVlFoT1JmSnhrVW85Tzc1TDI3bmRTaTJodUtzWHdfd2g4WjhRemQwa3pNRTljamo5M21idVJ3?oc=5",
-   "date": "Fri, 11 Dec 2026 10:46:00 GMT",
-   "vu_le": "2026-12-11T17:00:37.566243+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le président de la Fed de Chicago déclare que l'inflation s'aggrave, en pointant du doigt le développement de l'IA. - fr.qz.com",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEl2VlpVMEVtQndGUDZ4RnhBc1VGSmpVWGVibDl5T3NvT1UwM29KcVd6a2ZvVDFvV1pjZFVTVU0wS0kwcXkxZzlZXzI5cGN6dmlYOTNkN0E4dENJbGJiN0h4bkt3T2NDbGFFVllhTWhwdXkwUC1aRm53X3ZfalhQWXg2cw?oc=5",
-   "date": "Fri, 11 Dec 2026 16:52:58 GMT",
-   "vu_le": "2026-12-11T17:00:37.566243+00:00"
   }
  ],
  "erreurs": []
