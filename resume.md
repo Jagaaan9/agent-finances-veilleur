@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44602.45 EUR, jour 2.4 %, mois -33.11 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44672.77 EUR, jour 2.56 %, mois -33.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Up to 303 million Anthropic shares can hit the market Tuesday - RuntimeWire
+- [Anthropic] Anthropic raises a red flag weeks before training its next model - TheStreet
+- [Anthropic (FR)] Décès de Ginette Kolinka : comment continuer de transmettre la mémoire de la Shoah ? - Boursorama
+- [Marchés mondiaux] Goldman Executive Says the AI Selloff Is “An Opportunity,” Not a Reason to Sell - Yahoo Finance
+- [Marchés mondiaux] BBY 261211 118.00P (BBY261211P118000) Stock Options Chain | Quotes & News - Moomoo
+- [Défense, énergie, matières premières] Applied Aerospace & Defense (AADX) Stock Fair Value Edges Lower After Analyst Target Cuts - Yahoo Finance
 - [Anthropic (FR)] Anthropic entre au Nasdaq-100 le 21 décembre - Libnanews
 - [Anthropic (FR)] Trump affirme que Poutine a accepté une « trêve des fêtes » - Forbes Belgique
 - [Bourse de Paris et Europe] Contrat naval historique pour TKMS, un potentiel boursier encore sous-estimé ? - Bourse Direct
@@ -457,10 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] UniCredit sort le grand jeu et emballe Milan - Bourse Direct
 - [Intelligence artificielle] Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail
 - [Pays émergents] European stocks risk lagging U.S. equities in 2027 as AI trade recovers - Investing.com India
-- [Anthropic] Anthropic Stock in Focus as OpenAI Launches GPT-6.3 Astra and Nasdaq 100 Inclusion Nears - Benzinga
-- [Anthropic] What you Need to Know AboutClaude's Maker, Anthropic IPO - TradingKey
-- [Anthropic (FR)] Wall Street: l'action Nvidia a effacé tous les gains enregistrés avec le retour de Jensen Huang - Pèse sur start
-- [Marchés mondiaux] Wall Street rally faces reality check - The Star
-- [Bourse de Paris et Europe] Aux portes d’une relance haussière - Bourse Direct
-- [Bourse de Paris et Europe] Un repli de 3 % se profile - Bourse Direct
-- [Rachats et fusions] ISS backs Proofpoint's $6.3 billion Varonis buyout ahead of Dec. 22 vote - MLQ.ai
+- [Anthropic] Anthr

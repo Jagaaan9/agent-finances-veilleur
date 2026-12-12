@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T22:20:35.977228+00:00",
+ "mis_a_jour": "2026-12-12T22:30:36.974105+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44602.45,
+   "prix": 44672.77,
    "devise": "EUR",
-   "jour_pct": 2.4,
-   "mois_pct": -33.11,
-   "volume": 101.47230923,
+   "jour_pct": 2.56,
+   "mois_pct": -33.01,
+   "volume": 102.00133842,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Up to 303 million Anthropic shares can hit the market Tuesday - RuntimeWire",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR01SY1kyQzllN05kVmx3VG1IS3p6ZENORzY0eTBCc054WjRwNThFS0ZvdE9MWlREVzU3eGs1b1B2SXB3bFhYUnQ4YVNYeVQ5X2tNT0l6N1JBRFlQM3hYZ2FCQXA5VkdpcG5wSXpJNFEyckNPckxyWDNyUzIzNEpSWnMzeGZTN3lacmpHZ2hSOXk0RWpNR0ZvUQ?oc=5",
+   "date": "Sat, 12 Dec 2026 19:13:26 GMT",
+   "vu_le": "2026-12-12T22:30:36.974105+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic raises a red flag weeks before training its next model - TheStreet",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNG9YQ1hlbDhpcE1mQ056Mm8xV3l0RHRUb0lRa3c2LVdlVkZabjZzMXhYVWVXZFdRdGVlT2pXVEhTVzdBdjBlWC1ILVRjNXQ5MHN4V1RDTlVrRUtLQ1IzOFQxd0NUaGhSSXh5dHZiMy1IWXhNUmhZR3gzcmF5Rm4tdVhDZi1xVWNKYXN3Tm5XZHBZZw?oc=5",
+   "date": "Sat, 12 Dec 2026 21:37:00 GMT",
+   "vu_le": "2026-12-12T22:30:36.974105+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Décès de Ginette Kolinka : comment continuer de transmettre la mémoire de la Shoah ? - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMGdETW9BS3hqUmhVelAtTFpBa1U3ZHhuVFB3YU5tblVNNjJUek52WWJyMXB3am4tNUFFdjhWV0VORjhBVlEzRzdpcVJ2OU9OalJxN0NxSUJKZGt4dHlWUndsLVJ4Q3EtdGJ6YmJDZjNGMnBMa3NWUDhSQVdEMWl0N3dZNks1QjJRUEp1VXpLUHlNZlVfaUo5NFNDTmE0akNMQ0swQVFJR0VwbGFmR2VxRG9uWl85WlFfMFNFTVFXcC1FMVhjZGVTRWd6MU1yT09BbkdTbzR1WENtdXd4alRub2R6NWZoejZVNTVENWVaSdIB9AFBVV95cUxOX0NMaHJwbmRSZjR5bEVmaGFBZTNSVTh5SVhiNTh1blI4NmNFTDlGZEluUEw5OE4wRFc5amJqcGFqYjFqM0VkbjM1aEJJeWJrZFhCTm56SFBrMGwtelU3UzZlTHpNYjlkVUtkUU5oVzJiV1JzaDViT05WdVdNbnFqRVFlY3BJWm8xRFRfSFVXMmNqejNWMjNPenBwZjg2S0xXVnRzVjFPMVJPUTR0LWpCT0ZMTXEySFF5U3U0LWd1Ylg1Uk5yZ0JKVVgyQjU3OUpHdkpfNlNaTWtrQ1IyaDZWRG03VHJLVGJQdk4xOE1uM08wRU8z?oc=5",
+   "date": "Sat, 12 Dec 2026 16:49:43 GMT",
+   "vu_le": "2026-12-12T22:30:36.974105+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Goldman Executive Says the AI Selloff Is “An Opportunity,” Not a Reason to Sell - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkRGQlAyX19xMnNHcnNhZ2VDbEdlcGdxN2hrVzRtTGdMbnZqeHZJZzAwU1l4Z1ZPRWg4YTd0SVg0a2tTWVVhdjRTS1pLVjB0QmwyS3hZNTY1VWg5ZHJOTzVlaTdjbGpKdmRDSlRuYURmVG9lWUtreWRYbXg5VXZpSENXSDRRM0JweDJRTFJ1d2o3dUVYVFVxamZSX1ZwUQ?oc=5",
+   "date": "Sat, 12 Dec 2026 16:48:45 GMT",
+   "vu_le": "2026-12-12T22:30:36.974105+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "BBY 261211 118.00P (BBY261211P118000) Stock Options Chain | Quotes & News - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BUDdka0JDVUNvV2E0V1lyOFN1WGFYZERwT3JuY3pxQkJsX09heVRUWUtlalI2dnh2R21Fd1RIaVYzNmNUUm1iRzcxOHVfejdfY1V1TXc4dTh1XzA4emkw?oc=5",
+   "date": "Sat, 12 Dec 2026 01:09:42 GMT",
+   "vu_le": "2026-12-12T22:30:36.974105+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Applied Aerospace & Defense (AADX) Stock Fair Value Edges Lower After Analyst Target Cuts - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdHpBREZpNlFrSFpCa3l0WmNEck42YWVPQ2t2c3V3d0Q1RFhHY3c5WEVQeU1PSGQ5MGFJVnVYUVFrZERXQ1l5RjlWV0VTYkxDQWR0RkFvbDV1dmtkNWREWkhZZ3Zlcy11S210N1JkV3docWR3ZzJ6eVRwOXp0MzFQdW5OWjRSTlZTT3FpdVdSbmpMNXpVaFEzSkZKMm1MMzFQdzR3?oc=5",
+   "date": "Sat, 12 Dec 2026 20:08:31 GMT",
+   "vu_le": "2026-12-12T22:30:36.974105+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic entre au Nasdaq-100 le 21 décembre - Libnanews",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbjZPV1NTQXpuY2xaRy1pTXp2M3h4bW1uS3dURUVwTEs1MzBOcE9vdWNTaDFPeURNQ1dNUnozblVlYkpzdkViRkZPbUdNVFl1anEtYS1BaTBQbFNYc3EzelQzMVhLa0ZWYldFSG5pVXRXbmtfS2toTDJMYTdCRnpvV0U5ZEwzWnh2WVh1YVl5aEFMUGtRZFN2ZG1saw?oc=5",
    "date": "Sat, 12 Dec 2026 10:13:16 GMT",
    "vu_le": "2026-12-12T11:00:36.846181+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Pourquoi Arthur Hayes achète des altcoins quelques jours après une hausse des taux de la Fed ? - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RdnQxT3U5b1NzWEplMFNkZGFmaWdpbkdfczJSSWpTZE5CVlo4cF81cUFrbklMMjdSazhWcmVCWWQxaUpOanFiYlR6aGJraFY0SWUxeHNzeWtSMmg5Sy1pM2hXSXNNSW5mREp6Z2hTd0RuR3Uy?oc=5",
-   "date": "Sat, 12 Dec 2026 10:26:00 GMT",
-   "vu_le": "2026-12-12T10:50:36.056835+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Zcloud Technology Construction (SEHK:9900) Stock Could Be Overvalued On Sales Expectations - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ3pkdVZsYW5qZVJmcVNyVWlaYkZlcE1fSGs0X3RsLWx1WThscENza0ZrZHUzUDk1TmdSNVpnVUx2WXFxWHdLSm5tbkFGSFpiOV9hcno2TV9VSjVKRENPeGl5ZjAzT3BHeTFfblV6aHhoYUJvbnpvaTVmbDREU2tjcmlGZlNRTWo2OWdXRjVqUUR0UmpycFhLTE9OUkljWFd0SjVTR09UbzA?oc=5",
-   "date": "Sat, 12 Dec 2026 09:14:49 GMT",
-   "vu_le": "2026-12-12T10:50:36.056835+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Ant Group to boost frontier AI investments in Hong Kong - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdC1KUUFlcnlGU1RiZjJDUHRaSVhVU3ZWMlZITUpGOVhEUzZoVmZ6R3B2SWtTYnJQZG5aRnFFLXBYMDBwZkR1dS00ZC1ac2F0NFo4TUhadU1fX3RETUM3SjdiQllENDVrVTc2YjR4MWh2UkFNdDNDSlp5M1ZxSzZ1T3VjS0RpSjFSZk5NVXRKVWFuNV82Mll1cGJRTnJMSHBGSXFWY01mZzJobTc0QWR1S05FZzE1cUN1S01RWENWdzl2cktodkJPNzJB0gHKAUFVX3lxTE50LUpRQWVyeUZTVGJmMkNQdFpJWFVTdlYyVkhNSkY5WERTNmhWZnpHcHZJa1NiclBkblpGcUUtcFgwMHBmRHV1LTRkLVpzYXQ0WjhNSFp1TV9fdERNQzdKN2JCWUQ0NWtVNzZiNHgxaHZSQU10M0NKWnkzVnFLNnVPdWNLRGlKMVJmTk1VdEpVYW41XzYyWXVwYlFOckxIcEZJcVZjTWZnMmhtNzRBZHVLTkVnMTVxQ3VLTVFYQ1Z3OXZyS2h2Qk83MkE?oc=5",
-   "date": "Sat, 12 Dec 2026 09:22:23 GMT",
-   "vu_le": "2026-12-12T10:50:36.056835+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Overseas mutual funds in India: 10 funds open for investment, returns and SIP limits - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPWTRzOTJUNXg3YlZ1bmJQbUlTRWl2TTIyeVlmUlVBQ0hVUWVsak41REROTXFfR0NrT2ZiTC0yZU53M2RmaXZjYUIwUk9jTm5VN3JSVmNjNTdtYUIybG1tWllhOUhVLTRQYVdjUFo4SUNxUVkxcFRvTXJXeFdWWDAtWHFWdTF2UElWVS1VcFlJSWR1c1dpMzVjbl9kZ2lUS1hEdGpfZmQ3WGFYQzRucG1UMTI3MHRndTUycmRZMDNjbHByVVphVGFMX2ZGU2pqY3ZHXzlmM0k2WWlTaVplUkFKRklrQ0NaWDhNQ1VLMmg2WVpfOEo5dEtaQ0hJMXR6TWlmT3VhYWJoZzViOXRUVWVNZzdrd2pjRVVkdm5jX0VxVGY3QVpDZUlMY0VCWDAzbEpkMzRfcA?oc=5",
-   "date": "Fri, 11 Dec 2026 12:18:33 GMT",
-   "vu_le": "2026-12-12T10:50:36.056835+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street’s Hopes For a December Rally Fade With the Winter Sunlight... - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT3phdjRNOTd3ZGZCbm1SWDZEcE04NzU4a01ValZIWWRrLWM2cjMzYmNLSmNWQjVBd2FlXzl2V3ZfQ2ZnSTVaa2RlSXowZGVkZE8yM3VyblFMeHdldTBlNXQ3ZFN2TVVDMVh1Tm1waFE3M2ZYR3ZJQ2V0Si1LY2dzMGdySGF5VUE?oc=5",
-   "date": "Fri, 11 Dec 2026 21:08:00 GMT",
-   "vu_le": "2026-12-12T10:40:39.795694+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Choice Hotels International, Inc. (CHH) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8taVFPTGQxTGVid2tXTDYwellmRDROZ0RUTW9kb2doZm9FcTJXRzhHd1E3a3lYNXF0M0U0Y09JQXBuRGNXNnM2eFhhVGxDNDVk?oc=5",
-   "date": "Sat, 12 Dec 2026 09:31:39 GMT",
-   "vu_le": "2026-12-12T10:40:39.795694+00:00"
   }
  ],
  "erreurs": []
