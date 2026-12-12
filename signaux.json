@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T05:40:37.431987+00:00",
+ "mis_a_jour": "2026-12-12T05:50:35.349950+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44100.42,
+   "prix": 44076.78,
    "devise": "EUR",
-   "jour_pct": 1.25,
-   "mois_pct": -33.86,
-   "volume": 17.389059,
+   "jour_pct": 1.19,
+   "mois_pct": -33.9,
+   "volume": 17.55983606,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asia stocks slip as Nvidia turmoil clouds AI trade; China chipmakers rally - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObkhRRWxYR0ZtcTF0bEQ0RnFWSEhmaXhzbTVFQ0pHQU1iUHFaUlNkS1VNTHg3YjVwVE1KakMxV1hsaUUwbVZuWUJMOHNpT0lwYmFHek52OW9JTWFZc05TTGdwOWRiSVNZS21heUM5aWlYLWJPR0VXdDJJSUhMbldyR0MzN3lWMFZNeXZ4Yno3MllJNXhxeGdON1EzZkhGTnhrWEtGMzlhaURTQnFlSVJDaUxWYlVXeHpKQktN?oc=5",
+   "date": "Sat, 12 Dec 2026 02:04:44 GMT",
+   "vu_le": "2026-12-12T05:50:35.349950+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
@@ -6502,13 +6509,6 @@
    "titre": "US Stock Futures Point to Flat Open Following Wall Street Sell-Off as Rate and AI Financing Concerns Persist: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnZBeDk4OS1nd2JpR3A3cTJ1WGNtcHUwVml0ZWRockZnNkp4WXFJdm9GMTRCTV9SZ2xLcGhQZXBnbVl4V1F1djFjbWU2YktsMFNiUzQ5YXFQRk1rYm16TVByVkRIV3dLZzJKcjJLN2o3dlJKandGUWRfNG1IWUNsbnVmOHJUWlVJa2xYRlduNV9DcGZyY1lZ?oc=5",
    "date": "Fri, 11 Dec 2026 14:16:50 GMT",
-   "vu_le": "2026-12-11T15:30:36.584221+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stock Market Today: Wall Street In Green As Dow, Nasdaq Rise On AI Trade Recovery - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcVQ4bXp3ZmJvbVBEUWVFVThSZXFJUWIzaGtQYmtkSHhFWUxQZlFlOUZiM1FhQ0loTlYydjZzYWZ5ZjlPRzRtZ1l3U1MtYWFGT0lMRlNHT0J0N0dsdS1PamxBeWRGc3kwdkhNSEFqa2NSVzV0MEM1dHFtS3hnM3dlenhQUldGTWFtNGRqZllWM2d2eTQycXBQVVYwTUFzajkxOXRXQ28wamVoZF9uRnJRdlMyV2pWTFcycy1sMHlHMXN4ZUNS?oc=5",
-   "date": "Fri, 11 Dec 2026 14:42:38 GMT",
    "vu_le": "2026-12-11T15:30:36.584221+00:00"
   }
  ],
