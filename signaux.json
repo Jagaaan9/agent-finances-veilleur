@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T23:20:35.887529+00:00",
+ "mis_a_jour": "2026-12-12T23:30:35.535084+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44151.63,
+   "prix": 44114.24,
    "devise": "EUR",
-   "jour_pct": 1.37,
-   "mois_pct": -33.79,
-   "volume": 105.50712596,
+   "jour_pct": 1.28,
+   "mois_pct": -33.84,
+   "volume": 105.72210801,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les Bourses européennes reculent sur fond de craintes liées à l’IA et aux taux - www.prudencia.media",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUjFrSk92czYyMjcyTnJDcXpMWGctZm1GR0trcGlZWUZVclJnWTFiUmtDNklNcnpJdjg2QWhndEhXNE1aTDdYd2xpc0FuM256VldkV2N4RWdDOFE5T2syZGZzMzI5Um1BcDlRV3MwY05iOVdULW41TzB2eWRHY3F1RFpQckY4ejRjQm5UTmZZUHE2WmhpRExCSE5weF8way1oZDRhWDg5VURRUlFJZXdzMkFINWZOeVZaTlp0QklCTVJGQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 00:50:07 GMT",
+   "vu_le": "2026-12-12T23:30:35.535084+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Should GameStop (GME) Stock Worry About 600 Million New Shares? - Simply Wall St",
@@ -6502,13 +6509,6 @@
    "titre": "Wai Yuen Tong data breach may affect over 427,000 members - China Labour Bulletin",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeHpkbEYzWFNwWEs5ZGdTTU1yMkk2a0xualFIaHVRbGdWUU8wWGRTUEpZZ3hhZU11SG9ZVGJLbV9jRmhIUHJfLVJXY09zQ1BQc2tIOWdUUmlIbWpEelhscmw1Zmp1RjZUd0xGTFVIYXJESTI2M0RrMWRiWWkzZE1XT0N4MEo0R2o2RUdIejBZN0ctdTFtNUpyeTh6Ui0?oc=5",
    "date": "Fri, 11 Dec 2026 21:02:47 GMT",
-   "vu_le": "2026-12-12T11:20:35.579916+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "OpenAI Opens Its First Mainland China Subsidiary to Feed Its Hardware Push - أراجيك - Arageek",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWdJbThKQW9WNWU5ZlZLV3Vpc2FaZEJBMFRVMG1ZR2Rmck41eFM4UHRYYWpCUHRnemJIT1EyNWlZRHA2TUI5UUVuTktzRE5IU25QZmlFeUZFUTNGd0Uzd01TSzRuNkVOSHFuZkdfT25wUkU5LS0xWXkteGt5MFB1ZEpna0dVdW81akxfcW85S2VSa3otLTVkem9qcnN1QkcwUWx3?oc=5",
-   "date": "Fri, 11 Dec 2026 20:21:34 GMT",
    "vu_le": "2026-12-12T11:20:35.579916+00:00"
   }
  ],
