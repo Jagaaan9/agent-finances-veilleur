@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44335.22 EUR, jour 1.79 %, mois -33.51 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44336.7 EUR, jour 1.79 %, mois -33.51 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Wai Yuen Tong data breach may affect over 427,000 members - China Labour Bulletin
+- [Chine et Asie] OpenAI Opens Its First Mainland China Subsidiary to Feed Its Hardware Push - أراجيك - Arageek
+- [Intelligence artificielle] “Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power - Yahoo Finance
+- [Résultats d'entreprises] BofA raises Humana stock price target to $538 on EPS guidance beat - Investing.com
+- [Crypto] Bitcoin falls nearly 7.5% in a week as death cross puts $37,500 in focus - PrimeXBT
 - [Bourse de Paris et Europe] HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris - Boursorama
 - [Chine et Asie] Youibot Passes Hong Kong Stock Exchange Hearing, Posts Cumulative Loss of Nearly 1 Billion Yuan Over Three and a Half Years - BigGo Finance
 - [Intelligence artificielle] Cathie Wood Goes Bargain Hunting: 3 AI Stocks She’s Buying Before the New Year. - Yahoo Finance
@@ -459,8 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] 2027 WAIC HONG KONG Global AI Conference explores industry trends, fosters cross-boundary collaboration - York Daily Record
 - [Pays émergents] Moneycontrol Pro Weekender | The two risks reshaping global markets - Moneycontrol.com
 - [Marchés mondiaux] More inflation data, AI earnings next week as hopes of a year-end rally dim - CNBC
-- [Bourse de Paris et Europe] La Bourse de Paris emportée par l'aversion pour le risque... - Fortuneo
-- [Chine et Asie] Chinese institute accused of spying funded global research, review finds - China Labour Bulletin
-- [Anthropic (FR)] Nasdaq Adds Anthropic, General Motors, Hilton, Kimberly-Clark, and Medline to Nasdaq-100 - TradingView
-- [Chine et Asie] Canada household debt-to-income ratio rises to 175.6% in Q3 - China Labour Bulletin
-- [Rachats et fusions] Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise - ETLegalWorld

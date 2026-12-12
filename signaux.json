@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T11:10:39.688743+00:00",
+ "mis_a_jour": "2026-12-12T11:20:35.579916+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44335.22,
+   "prix": 44336.7,
    "devise": "EUR",
    "jour_pct": 1.79,
    "mois_pct": -33.51,
-   "volume": 38.82214723,
+   "volume": 38.86262522,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Wai Yuen Tong data breach may affect over 427,000 members - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeHpkbEYzWFNwWEs5ZGdTTU1yMkk2a0xualFIaHVRbGdWUU8wWGRTUEpZZ3hhZU11SG9ZVGJLbV9jRmhIUHJfLVJXY09zQ1BQc2tIOWdUUmlIbWpEelhscmw1Zmp1RjZUd0xGTFVIYXJESTI2M0RrMWRiWWkzZE1XT0N4MEo0R2o2RUdIejBZN0ctdTFtNUpyeTh6Ui0?oc=5",
+   "date": "Fri, 11 Dec 2026 21:02:47 GMT",
+   "vu_le": "2026-12-12T11:20:35.579916+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI Opens Its First Mainland China Subsidiary to Feed Its Hardware Push - أراجيك - Arageek",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWdJbThKQW9WNWU5ZlZLV3Vpc2FaZEJBMFRVMG1ZR2Rmck41eFM4UHRYYWpCUHRnemJIT1EyNWlZRHA2TUI5UUVuTktzRE5IU25QZmlFeUZFUTNGd0Uzd01TSzRuNkVOSHFuZkdfT25wUkU5LS0xWXkteGt5MFB1ZEpna0dVdW81akxfcW85S2VSa3otLTVkem9qcnN1QkcwUWx3?oc=5",
+   "date": "Fri, 11 Dec 2026 20:21:34 GMT",
+   "vu_le": "2026-12-12T11:20:35.579916+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdWFMb0tmRWxta2ZzaW1jN2tKb3BGN3N4OTI4eVRKekM2OW1jV1Etc0kxWnZBUG1jTXpQeW5obXFlczZDejBlV20tUmlUOXRoVkduOElIVXJDeFUwSzA3bnhlZmNYcnE3OERYZHNRREp0MExfTThRdWJ0LXBpMEx5YlVNMXZRZWxxdk9CN29XMjI2ZVFEME1uY1d0QQ?oc=5",
+   "date": "Sat, 12 Dec 2026 10:05:39 GMT",
+   "vu_le": "2026-12-12T11:20:35.579916+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "BofA raises Humana stock price target to $538 on EPS guidance beat - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLW1nRzgwNGRJR2JjQS16MzM5dWxHLVFOS1cxaFVHN0VjRFc2ZW5MdmxnTm1McTBTV0RPWEpzVnBodUtwUHR6ZU1pTzQwcDUxSVA5OURmYk5xN3FWWXAwdEIxUTI2VUd4T0JGZm5ZSEFLR3FqUzdwSUpKaXJKN3BIY2ZNWlNQRzRDbS1XcWxDZFYzek81cnVIdWJ2ckhTaTVqX253ekp5YzVNS1BUNXl6ZFNTbEFMblUwdXVrV29xZGtXb3c?oc=5",
+   "date": "Fri, 11 Dec 2026 11:24:28 GMT",
+   "vu_le": "2026-12-12T11:20:35.579916+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin falls nearly 7.5% in a week as death cross puts $37,500 in focus - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWmV0S0UwbW1kWVZjRWc4U2MyeUY0VFU3WUd4LXlVR2QtZVpQMXR3LVVqQmNvaVZ1QTZJNDBlQld2Z2RpX1VkRmROQWZSZkVuUXpGNjI4STNFQ0p0TDE4V20teDByRzRYdlFELUhiYU80WnIxRVNpZGhvZWtRemN5MVRLVFU2czM4XzdMNlNTSGF3Rzl0SFNLcjJqWDk?oc=5",
+   "date": "Sat, 12 Dec 2026 11:01:41 GMT",
+   "vu_le": "2026-12-12T11:20:35.579916+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris - Boursorama",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPenZHdllOMHV3U0hMMGR4TDg5aTFVaFBBUHZKTWo2c1BONGFtNVUwR0lpZ0MzMWZnY1ZjMlVaOEpmMzY4YWNFM2Rhd21jemg4M3BqU3RKYzZGYWlFUl9kMkJ2NTVNRTNqTzBtTlN2bl9Oa1B4bEZFb094em5DdURsNG9NNFJtY1k4cG4zNEFrUV9acWpQd3VrSFZ0dnFfMjZkUU1xdXdpTnByZlhPeWE2cm5KTWFsbElaRS1pSHlnNUU3b1laLXppeVh3eGZkU0I4NkhKTTB6Z2Z0M1VzbS0ybWxCNWRsck5mSHh0YlZ1ODZyMEJLVEhmaV9IWV8yVHFfV1FjS091M3NCRngzdk5hTjlhbHJkTndCV0VfU0hmWmYtZkhxT2lXdNIB0AFBVV95cUxQWEdiRjhGbHhSd1h0bkhxWTFRMXpQVzV2V0ZiSDl5UG1IWlZWSmFzaS1fYlhEcU1yOWszQnZUWWtzWlRYWVFsNW1xU2hfWEhsLURxaGh4SlV1Q1RrMS11cXRUOTNJYWtyOGQtY3V5MHRGVk9UNEtfSk9ySlBhTkZjTTBGTGthSHBZeFlWcl92ZDZFX0JZTFBaRkU3ZTdPLVFCSjRJZHRpLWlIcEE1U3BtOXFYcE5RZF94VDFXS3BvUGJkSlBKczFZaTl4cG00SHlI?oc=5",
    "date": "Fri, 11 Dec 2026 14:42:25 GMT",
    "vu_le": "2026-12-11T19:00:36.526787+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Germany Spends €3 billion Replenish Military Stocks, Including GEM-T Missile Inventories Restoration Following Transfers to Ukraine - Defense Express",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOEdiNmlfMHZMZjJwMjlLUzBGVnVNNXdCRzdJOVVzSmVFSng1RUZGcklZYTlsRzJHNmpWUzhkNGFkeUhadFJCZFFNS19POXRWUW15TENNdVNiaHhlOTJKZG5GTVlQQi1mS2szVWluTXo4Nlhjb2s1VFktZTgycVpVNzJDVjVndVJ3ZTlGNFluSjR4X3VQSktqODdSeGVZOWU2dENmeUtKLVpQYS1CWDdZUEJHWE1zNnhpTktsVlNybEI0Wk1pZDVCN2k1QW9GUWZteE9tVmNDc1Z6eU42VndUUDBCalc4VlNBYU1XYzlnQzVGZGRQRUxKVDNIUy1hbFJq?oc=5",
-   "date": "Fri, 11 Dec 2026 16:45:24 GMT",
-   "vu_le": "2026-12-11T19:00:36.526787+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "ANT Stock Forecast: Anthropic Stock Rises Amid News of an AI Model Escaping Its Sandbox During a Test - TipRanks",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYUdETV9aT3dsNVFHdkM2ZWlKSXBYbGtaVTNvX3c0d1JEa3VzVk96dmpUeU1zU0txdFlubWRGYTZxcXJBSEVuRFp2ZHVyNG5abm02UFI0MUJ3aVVKM1lhamdvN3daT0VpNmtFOUlHVVMxeXlaTDB5aVBaX0RCNXV6bVhSeFU2NmMtdVd6Z0VlbzY1aFJISGRnMVp4MmlyMVpCSGFMUURsVndHdV9WU2l6WUYtSXA2Q3dDMUpTZTEtNkctckVnWTFDaFBn?oc=5",
-   "date": "Fri, 11 Dec 2026 18:39:41 GMT",
-   "vu_le": "2026-12-11T18:50:42.777814+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Trump blames the Federal Reserve for stocks slumping. Is he right? - CBS News",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5",
-   "date": "Fri, 11 Dec 2026 18:17:28 GMT",
-   "vu_le": "2026-12-11T18:50:42.777814+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris flanche après la Fed - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNazRDT3MzMU5DdGFXYkZDSmxsMkRPRzdoWXRjWFZnUGJSeTZtb252WWdsNHI1RGNpUmpVX3owVm1ERDdYN2lhNUpXTkczTUlfUWRSalJINU5wWUVtNUdBZ0VZc2lRR01UTEdJUUtTMXNJamd6Zm8wOXJkSnhfQUUxMHR4RDljaWhBNEVpWFpMN2F2UV9jdU83LUNmbGFzV1pnT0IyenMtcXo5RVplR1U5VllOa3dxNUVUeVFHY1pOYzRtcEVPdi1Qbl83RTVYT1otN2kzME5XWUpSWlh3TUE?oc=5",
-   "date": "Fri, 11 Dec 2026 18:36:00 GMT",
-   "vu_le": "2026-12-11T18:50:42.777814+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "TotalEnergies, plus forte baisse d'un Cac 40 qui préserve les 8.200 points - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMERPT1lKd0F2NEpZWTZUSW83ME5KdnBaQi01Y1pSR3ZnMXQtazNnem0zRHdPejlDWmdPZkNLYzlEc1JadWRLakphQ29CeXRZU09XdEM4STFJbENxN185NU1XYW1LMHRmUVRXV0ItMWtFZUlQUWVkazJJS3ljZ0dEamItejVBTzNvb184djJjMktMVlh5RWN5b2o0d3I5bVdOTzJvSkg0MzdLVE1MQ3VKcjBhdTd6VGViYUpZdlNpNW5vdXBxVkNvcGNZNUFkSVBYaDlDMlhCVXBSZw?oc=5",
-   "date": "Fri, 11 Dec 2026 16:56:50 GMT",
-   "vu_le": "2026-12-11T18:50:42.777814+00:00"
   }
  ],
  "erreurs": []
