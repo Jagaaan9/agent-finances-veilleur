@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T05:30:36.286275+00:00",
+ "mis_a_jour": "2026-12-12T05:40:37.431987+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44160.28,
+   "prix": 44100.42,
    "devise": "EUR",
-   "jour_pct": 1.39,
-   "mois_pct": -33.77,
-   "volume": 17.37318741,
+   "jour_pct": 1.25,
+   "mois_pct": -33.86,
+   "volume": 17.389059,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWTFIaGRxZC1DcjNVRVBzSFN6eFp6dHBFTmR4NWx6T2s5TWtIdElJeHB0bTBEbFIyZTVSM1lmVko1czBVUTdzYUpsbWZwMTRzVks3Y2ZVUzFNNHJXSVoxb0liaVZYOV9hNHdULWlUcVRjYnIwR1U0b2txdmprOEhsRTl0dW9TVlFLUTZhd1JHeVhoYUJSWTJOd0NqdmYyaGludzFySjNMNHI5MmF0eEQ5SHV3?oc=5",
+   "date": "Sat, 12 Dec 2026 05:30:02 GMT",
+   "vu_le": "2026-12-12T05:40:37.431987+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed ne votera pas sur les taux lors de sa réunion d’octobre 2027 - Investing.com France",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMkFaakNaeHBGakNKT3E0VnBIWDFVenhQWExsWWV3XzlzN2J0YzFjaGJ6ZWhHN2gxbzRfRzRnUXA5S0tSeVA2Z05GVGRMQ09SajlXTkVBbkV3Wnp3YzdBWm5uamtSdDFCQmVyemduWXctT1Zpb3g0LTY5SldFUTRhTjRodVI5bUNTalQ2dzZsaXZnYzh3WmdFZ05odzl1WWdIVC1XWENxSnRoSFJFdGVhRGVwTmNBbFF6?oc=5",
+   "date": "Fri, 11 Dec 2026 15:30:41 GMT",
+   "vu_le": "2026-12-12T05:40:37.431987+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "FTSE 100 suffers heavy losses as UK growth stalls - Share Talk",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNE4xRFZYaUJuZ1FwRjZGM2U0cVNTY2VOQTI4SzFBSkY5QXpzV25FQko5M25aN0RfdDNOMjRrajJCX01ZODhkSHpmcUJWVDhIUVVTRG1fODd5V2NtOU5EQ096bnFVVEkwMHBnT05NNmZ3dldDclJXMVBTaXVrNlRrMkgxUQ?oc=5",
+   "date": "Fri, 11 Dec 2026 10:03:31 GMT",
+   "vu_le": "2026-12-12T05:40:37.431987+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "2027 WAIC HONG KONG Global AI Conference explores industry trends, fosters cross-boundary collaboration - York Daily Record",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUmtkNkRuTzhycDIwX0JVRmJ2T3JJOENmOXl3VVdTUzVvLWg1bUVmeV9PV0NEMkZRcGlQTG10aURydUdzNDYteUtlbEl1amJJT1ZaZmlLY19ZQnEzV3h5cnAwTXluajVRYW9TMzUzbG9sSlRXMTF4N1pNYzR5OVZxVkFaQzZnYlRzcDFCTmRnZXl1eWw5bTV0cTQ3S3NoRVM0WGdna0Q5X1BERGVESk91WThNM082YkVxMl9nMXJDREZWMGNFVzAxWC14TF9DU293dklrUUdPSXVmaHczQUU1b1hXa2U?oc=5",
+   "date": "Fri, 11 Dec 2026 11:05:02 GMT",
+   "vu_le": "2026-12-12T05:40:37.431987+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Moneycontrol Pro Weekender | The two risks reshaping global markets - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcnY4R0d6VjZnVTJjb25xMXNLOXVPZHZKQnEtQTByZVE2bmJyM251QS1ZNWJuUm5SVVVNeWQ2LUR1YnFCd1p4dTlubHdadWZjY3lmci1RNWFLZng5WHFZZnh5NFlqTjBrcjlMdEZpakttcy1ySGtobzUyZ0xrOElPOXVKZk5qVVpYUHZvdUlUN0RZNjhJRkNsRGF2UHdVcXg2S0ZrR2h4VnVBZ0U5ZmNlWGFzNWVreDJRNVNIVDlJSDlZQnNuWF9sMmVR0gHPAUFVX3lxTE9OSFdrSF81RXNiTk4yZGZVS3Y5WjJnNVU5eTFrQU1hMVpveERza3N3eVBpU1RUbk9LNV92bS1zbmlKTHNuVnhONzYzYU5BT0s2N0lkUWZwZnFSRGxQNFBzbjFvWXJxbUw2S1Etekdka05HalYzQ2ozc0lLeEdGVmRDcF94Z0hmYW81S0w5RjVWbHlDNG1hOFhRTVFGZWNnbjJRRlBOdGJqN2V5Z04wOEtwUDZsb3RXNThzbU9teXhVQ3RzcE9CNnpOVEhtdmxidw?oc=5",
+   "date": "Sat, 12 Dec 2026 04:30:14 GMT",
+   "vu_le": "2026-12-12T05:40:37.431987+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "More inflation data, AI earnings next week as hopes of a year-end rally dim - CNBC",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcVQ4bXp3ZmJvbVBEUWVFVThSZXFJUWIzaGtQYmtkSHhFWUxQZlFlOUZiM1FhQ0loTlYydjZzYWZ5ZjlPRzRtZ1l3U1MtYWFGT0lMRlNHT0J0N0dsdS1PamxBeWRGc3kwdkhNSEFqa2NSVzV0MEM1dHFtS3hnM3dlenhQUldGTWFtNGRqZllWM2d2eTQycXBQVVYwTUFzajkxOXRXQ28wamVoZF9uRnJRdlMyV2pWTFcycy1sMHlHMXN4ZUNS?oc=5",
    "date": "Fri, 11 Dec 2026 14:42:38 GMT",
    "vu_le": "2026-12-11T15:30:36.584221+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "TE Connectivity (TEL): Unpacking the Fund’s Latest Buy - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMWVKMmhzTTA3SFRSRVpFM2x3Y0RJNl9RdThYX2xsczJCb2diNHFkdUIyZmx6eGwxcldzV3VWUjVHQTNvcnViN29aNm11RUU3cDRPWFVVUjRkdXE4T1RHZm5QRTdmX0U5czBKYlp5WVM2SVJZQlJ0NnpKaXp2TThDMXhjWGZMVy0xVFpodzhwdWJLcnVnM1BlNW9NWDlHbkVf?oc=5",
-   "date": "Fri, 11 Dec 2026 15:14:20 GMT",
-   "vu_le": "2026-12-11T15:30:36.584221+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU21mdjZvamFQMktYay1NTFo2MTdIUHd0WHlsM1Bid1NfWUxmRXF2Vk9BbWdwWk1uRGJZZ2dVS081d3FMVmU3cE1sVTd5T3hKX2dibXUxS2FPOGVFWXF3YlByZ01YN2xoU1FMWHhHQTJGWUplU3MzWFhzRjc4b3RLUWZjQnNIbWdyY2lHRFdmZWZrdk5rTzZidHFCS0J0cFZiZmI0VXF5VEVNNXJVMkR4VUhWMzBzSVlpeGk3UEc5YjBiX01YNFhCX3I1cmpKRzBGZUg5Y2F0bkt6QQ?oc=5",
-   "date": "Fri, 11 Dec 2026 15:24:33 GMT",
-   "vu_le": "2026-12-11T15:30:36.584221+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le décrochage de Wall Street et des valeurs technologiques va se répercuter sur le Cac 40, les obstacles s'accumulent sur la croissance de l'IA - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOWFh6TEhsZ2dyVW1KcEZ0SVhtMFgycGlVRlhtQTFXTTQ0U0pZcjN6LWRGbmVtdFdxMFFram5VTXhuUUo2Vl9XNGVOMkNiZWFrTS1jSy04WDUxRkpqb3JMQTJGS0RrME03U3RGemZMYmFSNXJTYWxkUlJIUlFjeEJvaW5Ya3FvSEwxRW1rWjRSTDVqQVBicFEtcHdNU1lFc3dVeS00UXExWl9EN1hMSVNQZjlaREZ5V0RoZW5RNV9xdVVPQ0JMd3ZOZkJoQWgyS2N0TnRPRWQwdzNGSnNUMXBWcThUX0NlU3dMekdqNldTUEpDMzdYMFc2dUhIZTNWTVdBNjVUYndkRXdaS3lRN1o5djN6Znl5Uk1idVNKcEpHVnc1dU12aHY2dk5PakNEYkNGV1N0R1Bn?oc=5",
-   "date": "Fri, 11 Dec 2026 07:32:36 GMT",
-   "vu_le": "2026-12-11T15:10:35.784542+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Electro Optic Systems Holdings Limited (EOS.AX) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uYVc1U3JzQ3lOVC01RXBuZGRBOE1jWjV3RzlPYW84Mm11cWRRSXV3VFpMdEpxR2JWYUlMWnMzWmlsd0dBT2ZMNjZzQWVHQ3NNeklTSQ?oc=5",
-   "date": "Fri, 11 Dec 2026 04:45:15 GMT",
-   "vu_le": "2026-12-11T15:10:35.784542+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Fed : Austan Goolsbee en faveur de la hausse des taux - Boursier.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW1HTlN1cFBGQ0xtYlZLbHlwYzRmZ01PT19Qd19sUk8wdGk5SDBxc0dsR2tkT2xfM2JyN0JnVkh2dW5ZWTlEZnpvTU9lZ3k0S0U2YTBrYy10bURCdmxQc2xES0RNQTJ5aDBmZkdTemhTelZZNUMydk9vQU5aRWxwbFNkZEdRRWxCSkpaMjFlZU93SEl3cnlXZjlQaWlkZWMwajlWcVpoTExrTlBTc2JEcjNDY0o?oc=5",
-   "date": "Fri, 11 Dec 2026 14:46:00 GMT",
-   "vu_le": "2026-12-11T15:00:42.390543+00:00"
   }
  ],
  "erreurs": []
