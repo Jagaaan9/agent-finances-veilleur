@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T19:30:36.019788+00:00",
+ "mis_a_jour": "2026-12-12T19:40:42.021300+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44300.48,
+   "prix": 44294.09,
    "devise": "EUR",
-   "jour_pct": 1.71,
-   "mois_pct": -33.56,
-   "volume": 89.85258766,
+   "jour_pct": 1.69,
+   "mois_pct": -33.57,
+   "volume": 90.10309743,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Is Anthropic a Millionaire-Maker Stock? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10RE1BbFVJMEQ1QVFQY1RaalpCLW5qaVJuM2hrVkFxVzJJT2hjZXVEZE1CdXB5ZGdGQ1h3ZlFVVVhTbXpLVDdCUmtLNEU5eGJZaV9Dd2VZZDZSVm9uOElQVnVIX0tFVjgxY2dNTXFON3doUms?oc=5",
+   "date": "Sat, 12 Dec 2026 10:20:00 GMT",
+   "vu_le": "2026-12-12T19:40:42.021300+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia turns landlord, renting rather than selling AI chips - Daily Times Of Bangladesh",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFJkNFNuUFlEa1R1cVZzcTRrRDliRUY5X3FVUGVubUdja25zQ1FIQWxCWFUzU1hzM3Rrd2g5aWVlY1dpYkZnSzdfTEd2alVuc3RhVHptTmNaUkJWdkZGeHpYSVZzT29TQXo0b2dleTZIazlrenRNY2hqb3ZyTEpIb2x3?oc=5",
+   "date": "Sat, 12 Dec 2026 17:20:08 GMT",
+   "vu_le": "2026-12-12T19:40:42.021300+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Affle 3i Limited Reports Competing Proposal for Perion - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2NWZDQySWhFUnZnUi10VGExSVN1cFZOSUgyRmJ1X2RaN3FsOXNzOU00QzF1RUw4aVEwM0g5RHA0Tnd2eHBEeTdPdHNXc3B2TGVZUGVUcUpYdUU5cEN4YVMyTl83dGJNeE5va2g1Z0ptUVNZT2pMN09kRDd6VDRhVE92d1RXSVpiem95bXNwSWNuaUZudmg5YW1rby00VUdYMmNvVlpSaw?oc=5",
+   "date": "Sat, 12 Dec 2026 16:25:47 GMT",
+   "vu_le": "2026-12-12T19:40:42.021300+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India stands out in GDP growth & EPS correlation: Report | Financial Express Mumbai - newspaper - Magzter",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNmI3MWRRcXNVb1FRaXhBS2prSUlKVjY2UGFOcElxaGU1Y1drbERIajgtN1pNOHZmckZUbThHU1pSeUstbDJoc0pQSnBJWUxUbkQzUmZadW9OOUE1YzRlbndrbWJvcVU3SVRPcFFQOTM2RHA2aFBOSmdrcXN3cXpWZ2FhcGJNUUdCR29ldFdxb2RQRkJ1UzdIQWhoTWtrRmRObkVaU2E1QzFhaWc2WE9rVUV4czBwMG1pVW5JLU90VjR0VWVTcnc?oc=5",
+   "date": "Sat, 12 Dec 2026 06:21:16 GMT",
+   "vu_le": "2026-12-12T19:40:42.021300+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Retail Buys 17,400 BTC, FTX Bottom Saw 3x the Rush - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZVZkQ2J4X20wQkhDaVdPalhtU2NiaUpPRm1GejRHb0Z6Q0l5OG9sdDgzNG01Z1Jvd3hpUklxN2pDYzVtaXQ2NjktQnNneVNoWG1nVEN4d2s2ZjRYSHQ1VkRXWmtpcDl4RUstQXNvTXdlTTZ6dENZaFczXzRGNWVLd2xETHJvZnF6OGcxLQ?oc=5",
+   "date": "Sat, 12 Dec 2026 19:30:12 GMT",
+   "vu_le": "2026-12-12T19:40:42.021300+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic’s First Major Investor Reportedly Warns AI Labs Are Putting Profits Over Safety — ‘We Just Need To Stop’ - Yahoo Finance",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kUXFxY3d3bXBKTDZNeGNNdGNRSF9XaWl6c0pEY043N0dma2JxVU11T25CMmtSbmNHSk5OOXBPdGxHMzV6LUJvX1VKQVhPQXBpUlE?oc=5",
    "date": "Fri, 11 Dec 2026 10:55:17 GMT",
    "vu_le": "2026-12-12T06:50:36.549708+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin holds near $47,600 as crypto markets face pressure - UkrMedia News",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0yUWUwUXJXT085U29ReXFwWF9Tck9JYXo0MmxUUFljSTF6NEo4OEJuZXZhc3hHZ3NtbFZQZTJGOGVZUFdyR05UOXN0b0dZWDl6Q2xjNWNFbUxxZXFVOF83SklpV09UQ2wzOFVqVmZJZVVWbkVpWXJCUHFoUGZPQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 06:31:59 GMT",
-   "vu_le": "2026-12-12T06:50:36.549708+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "U.S. stocks close mixed as tech shares rebound - 巴士的報",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEVMYjhyS3ZSV3JyQkZGVmpBTUlsRWNOYmZtamlZTlJlNXFDQlF2dzQwMDJxUktpbWVoN21aQ2xhWXZwUnllSzVqRjNBS3RfalEtQlF0Yzh4YXRXYXdNZXFNc0R1YUFlSGRHbFZWTE9WeURISDFzNUQ2U2w4T3JpaXphOVpqODB0ODBmSktiM1cxbXlGQ2huVHVLeV9FUmNT?oc=5",
-   "date": "Sat, 12 Dec 2026 02:49:00 GMT",
-   "vu_le": "2026-12-12T06:40:36.308983+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le Slip Français : Introduction en Bourse sur Euronext Growth Paris - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQWEpTZHRsVENoaG5pYl9GLTdOeUQxUnBRdHgzaEpwdy1kbWstSnExdDBlNVVWUTFSV2x2amZucXVFclktQnVjbE5EVEZIMHc5a0sxaUpJNjE3YWxOaFlOdFkyODBHTXVUOS1RWi1jZHJTZ2RnVUh4TTlOam1XRkhXNXc3YVp4YldJcEUxcTJSMnZlUTdkdnI5MkRlYXNZTEViT2dSbHRVTUx0NFVsV0k1TmFOMnZubks4NEhMc2pIN2FhcFd2QjdOclFaMHcya3pZM2Z3SnVlbEhmTEdrelAyUHNVTGtqalIxVkl2UEJKWkIxMkN2YjhiYi1vcVVzdVZoaG5oclFjRjd2R1p1djNiRkNhS00?oc=5",
-   "date": "Fri, 11 Dec 2026 19:01:00 GMT",
-   "vu_le": "2026-12-12T06:30:35.164088+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Valbiotis : Augmentation de Capital - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPckFiUldrZm9ZaG0yUEtKUTkxcDJVc0hSUVhNZ2xrMUdVSnAxaFdmUWxVVVZMcUZ0Q0xsMnRCMWs0OWNCNDdjTExLNHVXQXpIOVJBb0puQ3NSNXpUbEVfSXBrNUQtUEdaYXhENjhLc1NObEtfY1hBV3NxRENEVFVWZXZ4SEVSN3NUejdxZnQ5Zks0WDM3NmozRmtlcmxXclB2VmJqQmRfRkRBQ2xzTmtqYUdRd29nTjdONTRaRGVIS0tma19VUUJRanRiNjRRQXI1cWFjLUR0cXlJSDFEektTRVZhaVBUeGgzVnc?oc=5",
-   "date": "Fri, 11 Dec 2026 17:46:00 GMT",
-   "vu_le": "2026-12-12T06:30:35.164088+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "OpenAI sets up first mainland China subsidiary, China News - AsiaOne.com",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCM1BEeXl0RndWa1BKZGVRRGJOV3Y1R19kd2dxZl83SDBfSi1maVhBU1VSbjQ3NHU1SlhOY25EM29GUURsekE2Y1hCY19hUjloWjgwV0djTE1LMWlNdDBlUXd5ekVHVkJNMmxteWhVaFgyeUYyQWFtN3JadWd6QQ?oc=5",
-   "date": "Sat, 12 Dec 2026 06:10:15 GMT",
-   "vu_le": "2026-12-12T06:30:35.164088+00:00"
   }
  ],
  "erreurs": []
