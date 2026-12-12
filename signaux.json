@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T13:10:35.118549+00:00",
+ "mis_a_jour": "2026-12-12T13:20:37.460633+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44317.07,
+   "prix": 44298.74,
    "devise": "EUR",
-   "jour_pct": 1.75,
-   "mois_pct": -33.54,
-   "volume": 42.78260145,
+   "jour_pct": 1.7,
+   "mois_pct": -33.57,
+   "volume": 43.42150101,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Nvidia garde la main sur ses puces louées aux clouders étrangers... - Fortuneo",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUVFLd1pRdXhhNE03d0lrRmFUdGtpN2xkQnZ2YkRwdDdSeFltZWZhQkJpUl9jVGcwZVp4aGozd2ZWVEZqcmN5bjBKVHRubFJvN0h3M2g5cWFMdnc0NVBNbDItbGE3MUtkSkVucDBqMmxreWlnWE1PanNUaFFLNTl2MGk4aW04LU9MYzBIaXZXOVVtUUstM2p5cVBvNUJvVEIxMVkzYjBaN0dlNUhadmpsNEJ3eljSAbQBQVVfeXFMTVFRS3daUXV4YTRNN3dJa0ZhVHRraTdsZEJ2dmJEcHQ3UnhZbWVmYUJCaVJfY1RnMGVaeGhqM3dmVlRGanJjeW4wSlR0bmxSbzdIdzNoOXFhTHZ3NDVQTWwyLWxhNzFLZEpFbnAwajJsa3lpZ1hNT2pzVGhRSzU5djBpOGltOC1PTGMwSGl2VzlVbVFLLTNqeXFQbzVCb1RCMTFZM2IwWjdHZTVIWnZqbDRCd3pY?oc=5",
+   "date": "Fri, 11 Dec 2026 21:06:00 GMT",
+   "vu_le": "2026-12-12T13:20:37.460633+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Plus qu’un simple jeu ? Un Ukrainien transpose la défense du ciel de Kyiv sur les écrans d’ordinateur - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdmZiX3RlNmlZSjdfN25vV3R2aTBWNU9PX2RpdHk2WXY3M0J6TXBpNENRcFBzQkc1QzMzZlgtTVVISWQ2ZnFuVlc4SVk1LXR4UU1CUFp4WjU5YVBvVmFDTVM1VHRkWHNSWnB1ZElBbE1kWDlKZE02NFZEbkRfczJoTzA3SW9vNThMLTFnd3pLZ2poV3NYYnF1MUdDc0N0Z1dsMnc0WFhSeG0tdGFkU0NpM0Y5SWFJcldrUGVZU1AtNWZtV3hBTmY3ZFdFSVRYb0JJR3BnMGM4WGNvU1BROWJvc0R1QTM3TlNORkpQWg?oc=5",
+   "date": "Sat, 12 Dec 2026 09:01:13 GMT",
+   "vu_le": "2026-12-12T13:20:37.460633+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
+   "date": "Sat, 12 Dec 2026 10:42:22 GMT",
+   "vu_le": "2026-12-12T13:20:37.460633+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaU1RZEFIUFl5eXNJX0xpWnptUmNRNnVmMzd2QTJSalF6bjBpenFXSkhiRktlbnN2amFOTFE4b3JJM1ZNVlJVVnBwSHJ6RzQ5bW56LWlDSmZDeXhyeEkxVmJHZTNVTjZVcnZUTXZwZEVNMklneGZPemNyVGx3dy1Sd0F4NXgyN3pLX2NoWjNibFVVZ0hPMlFfdlZreGM?oc=5",
+   "date": "Sat, 12 Dec 2026 12:23:01 GMT",
+   "vu_le": "2026-12-12T13:20:37.460633+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Ashish Kacholia sells 0.54% stake in Faze Three; GQG halves holding in JSW Energy - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX01fYXNtOXNXOGJsWktKSmN1ZzVIRk8ySjFkV09QUEpreWZiT3NTeXR4b3E5RW9SZ3h6LUtEb3lFTktfb1hZS0ZkTFp2MUZhVlhCNzZLT0R3d3hBeW1OUnZIcldHVXZfWHRxNVNXa3o0dHh2cXVUN0xmOHA2cTBGMDZKU2N6Ui1xMlZUYjBYOHBSYW9kWTBzOVREQm5HaGxabTRneXNuZHhPc2RPQndEcl9LMEpacm9UX1V5Z3hEdklFUV9BM2pwOFNra2Y0YmI1YzFLSGtJN2xIaEVRejEweHRB0gHiAUFVX3lxTFBfTV9hc205c1c4YmxaS0pKY3VnNUhGTzJKMWRXT1BQSmt5ZmJPc1N5dHhvcTlFb1JneHotS0RveUVOS19vWFlLRmRMWnYxRmFWWEI3NktPRHd3eEF5bU5SdkhyV0dVdl9YdHE1U1drejR0eHZxdVQ3TGY4cDZxMEYwNkpTY3pSLXEyVlRiMFg4cFJhb2RZMHM5VERCbkdobFptNGd5c25keE9zZE9Cd0RyX0swSlpyb1RfVXlneER2SUVRX0EzanA4U2trZjRiYjVjMUtIa0k3bEhoRVF6MTB4dEE?oc=5",
+   "date": "Fri, 11 Dec 2026 19:29:47 GMT",
+   "vu_le": "2026-12-12T13:20:37.460633+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "EXCLUSIVE: India's markets regulator probes SpiceJet as airline fights for survival - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONDNwLWxtandUVmV4RGJPTTNPb21kRjRmQmxuT2M0aUNFMEN0a3U5LU1LZm5ocVp0Q1NYVUM2ank4cXZDZ1pIZ29EbmNwYWEwMzVjMWwtbnc1ZkZGZUdra19BQ19xV2xOSnVIV2djUUdRSEhXVXJHNW5WNHR3V0ppWnJRQWIyNVl5R0U5Q1hhR3U0TDQ2M2N3UlBUUnlQcy04c2tuTGhJV1FsVGxjZTZCTHNnVjNFT3Vh?oc=5",
+   "date": "Fri, 11 Dec 2026 18:04:01 GMT",
+   "vu_le": "2026-12-12T13:20:37.460633+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Beyond the AI trade: what emerging markets have to offer - FT Adviser",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11S3FZSFBzZExvelhDbUp2Xy1MOHFRQXo2LW9qUUR2MEJLcmZ5U1U0cGFlSWk1dXExb3Fra1NDOER0MUJ2NzZ4R3RlWDYtUDAzU3VVQ0xTUThfdFZRTjAxaVk3aGxKLXlIaWc4Rlh1VXMzUmFPaXBFV2pB?oc=5",
+   "date": "Fri, 11 Dec 2026 14:15:53 GMT",
+   "vu_le": "2026-12-12T13:20:37.460633+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "These 3 Funds (VDC, VB, and VYM) Could Be the Antidote to Another AI Stock Sell-off. Should You Invest? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQX0JCT285S2pqOWdUbFlpTVRxMlV6dXhHeFUyZDBNb0E5aVhscnh5NWIyME9MZzVJcHRIeGlkNjVyalBqS0Y0enhfc3dMeEJnNHhncnpqa3liWjBHUnlzZWNENXpKVElWV0dJQnplWk91eENZMmxvbjE1bHE1TFZ4SVlvZWFIejI3ZFdqeGJLODBnWmVtWGw0ejZaNGdicXh1ZDRuWmtDcmhEbnl4YW1kSWNreFY3V0FQX19zNUkxU0JnX3MxbERyc3hDSTc1ME9PWTd0aEhpaDAxaEVWYmRHSUR5OUZCcG02Tm1JSGdRRUc4c25XcmE2dEI4Q3JmemMzb1hGWDhJT0FjSlFxeTkwSjdn?oc=5",
+   "date": "Sat, 12 Dec 2026 11:06:58 GMT",
+   "vu_le": "2026-12-12T13:20:37.460633+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Are Investors Favoring Defensive Or Cyclical Equity Factors? - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMzc2NVpWNmVfSkhaWjJSNUt1WGxGSTlua0taS0ZBTEJWcUtBUkcyaUZsTFNSQmNJUTJXV25Bd3R2OElqZlM4T2tocVRyWUpZRkVINUJLcW51dkxyOU5IR0RoZUZVM0ljMUZzbVRVd1pTWG1tRnYtYVVoeDU0MHB6OHdHTHhqR2I0bHZPd2w3Rlg0SFQ2Zk9EYWg0M0h0emk5U0E?oc=5",
+   "date": "Sat, 12 Dec 2026 05:30:00 GMT",
+   "vu_le": "2026-12-12T13:20:37.460633+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "'Bitcoin Changes You,' Anthony Scaramucci Says Amid Market Rebound - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSFoxQVRMYzYyN1RwTEJWX0dtYUM2cXUwb2xWeGNBcUpzczNRTnQ1TUZ0SG8yZDRJZVUtUHN1M240RUJCVEJETDMtOHdBeFM4N25VdEhvTm9XZWJMMGxDN3h4Ymd5a3hRQ2dkZ2Q1SkRrRWp2R0M4VjhkYjZtLWxtSUROVnpDVXJHVFlDdkN5ZnlaODRmME82OTd2ekFzOF9obTBVZms1QnhCcFlhbG9BZ2E5NUxFeGdIS0hhMGRB?oc=5",
+   "date": "Sat, 12 Dec 2026 10:46:45 GMT",
+   "vu_le": "2026-12-12T13:20:37.460633+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes - Investor's Business Daily",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
+   "date": "Sat, 12 Dec 2026 13:18:00 GMT",
+   "vu_le": "2026-12-12T13:20:37.460633+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic stock rises as CEO takes aim at Jensen Huang and Mark Zuckerberg over AI safety - Yahoo Finance",
@@ -6433,83 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ25KV1BNYjd6ZU1QNUxqSlQxQzRYUVVZcXliaXNlRW03YXlWNEtNTGNuOE8xSHh0cWxkMU5ja3o4ZUZBRU82R2xXNFN5SHIwb2d6bUkwUmdIVkI1XzhrcFBad2Yyc0NNaE9EaDB2UzVuQ0xTaUNpOG9WVVJqNF9Wc1VvaW5TTUEzUDhIckxxb2Y?oc=5",
    "date": "Fri, 11 Dec 2026 20:58:20 GMT",
    "vu_le": "2026-12-11T21:10:42.925417+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe dans le rouge, Paris limite la casse... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVmhuYlIxeGpJOGdnZy1aVm9LWGZUTFVaV2NYeGo2ZzhqTVF5d2ZBQ1pNZTltcXNuUFhjZ2kwanpWQXQxd1JYcXR2S1I3d2Nlb2VUWTlhSWdKSFJqdmNTM3hkUVlCcW5udmtOY2tmbWNGUzd0QjBXNVVwQ3MtZV9hckczODYtbU5fWUExVkVzbDZlSFZwLXRZOVdn0gGaAUFVX3lxTE1WaG5iUjF4akk4Z2dnLVpWb0tYZlRMVVpXY1h4ajZnOGpNUXl3ZkFDWk1lOW1xc25QWGNnaTBqelZBdDF3UlhxdHZLUjd3Y2VvZVRZOWFJZ0pIUmp2Y1MzeGRRWUJxbm52a05ja2ZtY0ZTN3RCMFc1VXBDcy1lX2FyRzM4Ni1tTl9ZQTFWRXNsNmVIVnAtdFk5V2c?oc=5",
-   "date": "Fri, 11 Dec 2026 17:04:00 GMT",
-   "vu_le": "2026-12-11T21:10:42.925417+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le gouverneur de la Fed, Christopher Waller, déclare qu'il a supprimé l'email de Trump sur la réduction des taux. - Quartz en Français",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mRXJMN2xaX0Y4OVZSeVp5RldWMkZwNHVQQl9QbnllbFFrOE5aVDJ4NndVM1AzRGNxSnFCS0pybFUzSVo3TzhLcm9IQnozQ0FBZGI5UzZaLUNFaEctMy05Q2p0djREbHpZanBveXBCUkYtN28?oc=5",
-   "date": "Fri, 11 Dec 2026 21:05:28 GMT",
-   "vu_le": "2026-12-11T21:10:42.925417+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin's bear market is brutal, but one major technical pattern is still intact. - investingLive",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVDA3aEZzenp2M1d1aUJPUW5qck4waHNQSnNSdWktMHkxV2lCN1JYZzVGTEZBaVFUWnBvcnJnMWIwSTZURUhDU084Mm5hR1JRV0NSMnJzQjJJZUpnNUIwMmNqNmVySkhQWDNBQ3k1M1BLRDhqQndVdGVIRHFPeUltdHFXaWFwQXYzVUhNTldMRjFtZlo4cHRLNUdXX0FjSnpfd0s2QXhhLWlKRFY0bEVISExWY1Z2Q01HMGRlUm9R?oc=5",
-   "date": "Fri, 11 Dec 2026 20:49:00 GMT",
-   "vu_le": "2026-12-11T21:10:42.925417+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWFJrenNESEVYNW9leWNITlpWNC1PdjVGa0hJMmpqcmNFNWZUOVJNSHl2cXFCb1RxcDBucG5Mb3AyNlhIbmlNRDRHU2xPQVYxRExVWFFfLWlSLXFJekd3eVQ4a1FNTTg3YWJXaWxHV3dvTnlrTldFMEo3cFB5ZTdWWWNOOXdxTHptYS0tRDVsQ3pxY3hWWlozYg?oc=5",
-   "date": "Fri, 11 Dec 2026 20:52:00 GMT",
-   "vu_le": "2026-12-11T21:10:42.925417+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWng5X2xPektHTk1BS3VvQ1BOZi1GcFJlMDZaRjhUV2l1Mk83UUNFOUFKaDFPTzNveUJ4N1VIM2Q0bmF1bWp0emdCYi13VGg5T2lxSFBCLTk2TzNKVFVMQ0NPRFh3LVptTGxlUDltMGZpSkxKSl9VaHlfcHZkdWhTMUdya1p3SDdzb1RWSHBQZWI3TkNIZ1U2NW5QR1pPM1dJZEFST3J0aVVCbXI1VldxMGdoX3hhNmhYU1RyeTVZbktNdUYtQUsxTWZWeUZ1M0JGY25OS2lhdDVsdm0yOWtSbWpfc1R6SnNoQXpBMzVGeGREVTM0Mllyb0FyMFJsaERR?oc=5",
-   "date": "Fri, 11 Dec 2026 19:29:53 GMT",
-   "vu_le": "2026-12-11T21:10:42.925417+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Forecast After Nscale's Pause: Will ANT Hold $107.45 Support? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmcyREpzc3R3RjNNSVNHY19RLUk5NDVBUkR2Tk1KLUtOSEtCZ1FhZ3NtTGhTWXJUYzk4aHFxR1o4SXRJemZpM0VfUC1HMW03WFVKdjgyN2trVy1mYkZrWEg3eXk1NXRtcExrTTV0V0pkSC01VHhxWUNMclIzTjMtZ2VEbUY0NEZ4WnZONTY1UmZuUGQzMXZUWC1Ea1ZTd0RIUEtmaXpobnhxcVJoSmxlMXZ3RkNzeU1SOWRrXzBPQmE1QjhicXRfbHNjQk80ME0?oc=5",
-   "date": "Fri, 11 Dec 2026 08:10:03 GMT",
-   "vu_le": "2026-12-11T21:00:37.277572+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les banques chefs de file d’Anthropic publieront leurs recommandations d’investissement lundi - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTE1qd2JBRnlGbkpRRUJwMmlJb0o5dWplWFpCOHl6TUQ5UldXbkE5SU8tcHZ2U1NRZWQxY1BaNmd2dzhodHBVWHpBcEh1NlZLdW1aS1lyVDdMQUFJRE9JbnpyRV80cUZ5Y1R1a1h0MmIwNFF4ZjJ5eE1lMnhNWWNnWFlXZVBPdWY3dW1DZ0M3blBtVklhYU1EdGRVZDlXQ0tSTTQ3Y2JfWWxIVUpta0tSeHVITXlWSkVrMzJ1Mm5SUzJJQ2JLZnVxZ0JZRHdmdUZSR1drcVBMdkJGQVNVOFhqT1RfRi1WT09nejF2cA?oc=5",
-   "date": "Fri, 11 Dec 2026 12:17:22 GMT",
-   "vu_le": "2026-12-11T21:00:37.277572+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTF9aNWNHRVJkTW9ZNFBCaGhpaFZEbFBoRGthTWFVUGx6M2s0MHctNGpTWTVBQVhCWldLX2pqMFh1YkxZS21fbkpuUUtLamd0RlZ5QkNsTXZDS05jcDQ4Y1pVWnNBN3hTcEFjSnlya1VkR1VHRjlPNE1SX0thSXNMc3hKWjBGUGl3Q2hmd3NIRDJ3eFZGbWYzcDJiaU5tWVpYM01MY2RRVEpSRmt5dUZ5TUN3bGZNNWtPenBCOV8tb1ozREtYcFd3MUI1N0ZnNDl0TVJHQkpFY3pkODM0UmVoRGItTF9CREhBcEFPOVhmWFRrLWo2RlRLYk1LQdIBgAJBVV95cUxPb1JYS0ZGS2RiaXFOZEhmX1dxeXAxWEhJbjZWZUVLaE5MdnZQdlNiMTFYRjMzcGZELXhFOTlQYWhmYTg0UGN6cTJBT2xNTmlISnlEd1JfRDBWaU9ib1lvQ291eXR4ZmdsNDBwZm5lRUQ3Q0NsdWdfOXNzdnpmNHlPbWZUcnJBaEp4RDRnSVpTMDZVNEZlb0F4QmxvQVpVVFAxNUZpeW81cE9VbHBjVVR1Q2ZneE9vV2FtR1N5MUdEclVJdTgzVFZDc3doYXc2aWhtaTlHLVBNRDBDVjBfQ2lyNnVlcklKOXZBUVNDZUJxSzRaUmExaHVIbWlSdm9PTTJl?oc=5",
-   "date": "Fri, 11 Dec 2026 20:42:26 GMT",
-   "vu_le": "2026-12-11T21:00:37.277572+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Lisa Cook, de la Fed, estime que la Fed n'est pas allée assez loin en matière de taux d'intérêt et que deux ou - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPZ1g4dDlWYXdUTXhnUDFoUTljdVdNNDNETnBhREJiY2U4aWdEZWswbUNxbXByUlh0a0VNQTBFckJqMVhnTzBQMEhNWnZoVGpEelNIdkUyMm0xVDNwZThKa2RNUzAyOHdjZWs0dTlUY291ZWRnZUZLMU04QkxVUzRKWnRqMWt3WnJvWUptdTlwSG4zbGNYZHJSNldqZ2xSNS0xRENtNmRTVDhmUGx4bFRsaTRyZHBsX1VtU3Q1YllGckVHZUdmZmNGdWVwY1lydGVsTHpHMEZwMUxQM2VMaUtaRnRyX0JPY21na0FoQmo0SUdlNmtpVUlrZTI1WlR0eU5JTXR4ZFBvLWtvblotek5hX09zU0lOUndsc3FDNXlDRW9zVnUwaUNlQ3pvNWNsVzhpZVE3b0ctU2JQOVFSSzg3OHhXRTNmMG9ta1FXNE1yTE9lZjVPYkpHMU8yVFdQcHFfamkxa2d0dU3SAe4CQVVfeXFMUFdmTkVEYlZWOHJfcmVEV3F2eFJrMDUyeURfVGhtdTRHVm5oQVpmajZ0WmNraXlocW9ZZE5sa0tpLU55Y2RvaW5ralM3NGFwcnJTY1k0Z1NtVFpVZjNIbm5ldVJVZ21CbDRFV0pNbXRkNUZ1NWtoOWFTeGZpUFlmMl84bGtyTnZtSmJ6WnlzcFZ6aGdWVjBOVndhNVZUR0VxS0pJNG5ZR1dSS1VjdzlmN24xM2pRdC16ZTFBMVpEbHNTYi1rb2NBZnJUUVdWU3BMalN3ajJJbUVGSG9maVg5dDFQbFVOanpzb0ppM29Rb2diZWV3NGRySWEwdGd3amF3V0lta3NLZEJ0ak15cjBYa25vRE12ZEZkZHRzN3UtTGY5WnFJVW1vdV93dzFvR0tDMEFoM0RWRy04OE5zRURjeVd1MEhsQUVLSDRwbzlpOU11ZUdyMlNfbC1hN1RQNzkxNGRLeVV6YVBlQUtfNWhB?oc=5",
-   "date": "Fri, 11 Dec 2026 20:13:01 GMT",
-   "vu_le": "2026-12-11T21:00:37.277572+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La gouverneure de la Fed Cook estime que la banque centrale devra encore relever ses taux - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUlFucWVvMkdmSFZYcjN4dnBSMjhfOEdJQUk0eTRkOE1jSDV5bXNGcDYzeTVBek5Nam1fd0RnbGp2NHVGeXphTWMwYUl4eXBJNDR1cWplSWtXZkltUXY0bXpGWVBEalhFOXh6SHgwc3NvSWk0MHNZVHFrT0JRTkVZXzJQRDJPSXFLS2x0alFTLVlkRlhwTU52Y2UzMk1OUVJWQUM2enhFb1BLTUFrdE9KRzF6ZWZsNzV6T1R3cVI4b3llcENzV1VucUdQY1hLb0haeXBydVJqaDdreTAxa1JFSHlWUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 20:46:13 GMT",
-   "vu_le": "2026-12-11T21:00:37.277572+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Exchange proposes merging GEM into main board, adding new chapter for SMEs - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDdEc0ZUeF9Ga1RMb2psZnVnSnNIVWdSQkI5Y1BiOHRraHJEOTJkTjFWb2ZSamQwT0k1U3NGSXZDZUc5SU1WdDBBeTMxZEwtWm1LTmFSdWNkUTREMVpOaW9TQ1p4X3Z2VFBMSjR0TGdjY1lWbEFXaWtmVkMyZzhzOVJ4LXgzMEg2Rk5RMTkxUGRmbXpPTDJmc05HcmJVZXM?oc=5",
-   "date": "Fri, 11 Dec 2026 09:55:13 GMT",
-   "vu_le": "2026-12-11T21:00:37.277572+00:00"
   }
  ],
  "erreurs": []
