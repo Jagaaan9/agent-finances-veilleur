@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44079.38 EUR, jour 1.2 %, mois -33.9 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44066.5 EUR, jour 1.17 %, mois -33.91 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Cook, de la Fed, affirme que l’inflation est la priorité absolue de la banque centrale et qu’elle a guidé la décision sur les taux - Zonebourse Suisse
+- [Résultats d'entreprises] 68-year-old Denny’s rival dining chain closes 132 restaurants - Yahoo Finance Singapore
+- [Petites valeurs en croissance] Imerys (ENXTPA:NK) Stock Could Be A Bargain Based On Cash Flow - Yahoo Finance
+- [Pays émergents] Is This Stock Emerging as a Key Player in India's Cybersecurity Market? - Equitymaster
+- [Crypto] Bitcoin rebounds above $47k as miner distress and capital outflows weigh - Yahoo Finance
 - [Banques centrales et taux] CAC 40, Thales, Pernod-Ricard, TF1, Palantir… les actions en Bourse au programme de Momentum - Capital.fr
 - [Rachats et fusions] First Hawaiian, Inc. and TriCo Bancshares Announce Regulatory Approvals and Expected Closing Date for Acquisition - Quantisnow
 - [Petites valeurs en croissance] Capital One (COF) Stock May Be 46% Undervalued On Capital Returns - Yahoo Finance
@@ -458,8 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Le stress sur l'IA et les hausses de taux font flancher les Bourses d'Asie - Les Echos
 - [Banques centrales et taux] Fed policymakers express concerns about inflation path - TradingView
 - [Banques centrales et taux] Les responsables de la Réserve fédérale américaine (Fed) s’inquiètent de la trajectoire de l’inflation - Zonebourse
-- [Rachats et fusions] Poundland administration: AlixPartners seeks rescue deal bids as 11,000 jobs at risk - Business Live
-- [Résultats d'entreprises] Stitch Fix Q1 Earnings Call Highlights - NewsBreak: Local News & Alerts
-- [Petites valeurs en croissance] Blackrod First Oil Could Reshape The Case For International Petroleum Stock - Yahoo Finance
-- [Défense, énergie, matières premières] HAL Vs BEL vs Shipbuilders: Where Should You Invest In Defense Stocks Now? Expert Decodes Strategy - Business Today
-- [Anthropic (FR)] OpenAI envisage une introduction en Bourse début 2027 après le succès de celle d'Anthropic - Business Insider 
+- [Rachats et fusio

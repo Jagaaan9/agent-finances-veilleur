@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T07:50:35.470866+00:00",
+ "mis_a_jour": "2026-12-12T08:00:38.271816+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44079.38,
+   "prix": 44066.5,
    "devise": "EUR",
-   "jour_pct": 1.2,
-   "mois_pct": -33.9,
-   "volume": 20.24965998,
+   "jour_pct": 1.17,
+   "mois_pct": -33.91,
+   "volume": 20.5175135,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cook, de la Fed, affirme que l’inflation est la priorité absolue de la banque centrale et qu’elle a guidé la décision sur les taux - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNYVM0eTZXZ25zeHVOVW9YQmtKVmE3RC1iUlpJeS0zRnduMHlMaXVGWWt1T3JNeUpaQTRFLTFGQmYwMjhfcGotOHBSNW9GMXJfdGlVU1k2Q0hBOHZ4NXRMMDNfTnRlQVVZbmRxNTRldVkwMU5VSkVVLXh6LWtiYnlOUmltbUtfQ2ozNjl5VThnZE9Sd2RGb0wyUTloTlI2VU9lS0cyTmxPVVEzWFV4cGhMUTJtTUNHUVVSSjhoZGJQNHNxM0E0bUlPdFZZcEplMHFsY2p6TU13Y05xOWV1dXk0VHVrM252VWlSd0hUZg?oc=5",
+   "date": "Fri, 11 Dec 2026 19:47:04 GMT",
+   "vu_le": "2026-12-12T08:00:38.271816+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "68-year-old Denny’s rival dining chain closes 132 restaurants - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6bnRfdERTOUhTaHJEbnlVWi1YOFFCOFpreWZiRmszdU93Mng0QjY5WWhncDJRWVU2ZElXUHpkZzZYbnp2NzVJUVNJYXQxeG84X3dYejR4VUxnV2hkRXRwOTZ0bDZFemlfeHEyU0pIN25yQ3FXMkl2dVNiRTliU2c?oc=5",
+   "date": "Fri, 11 Dec 2026 23:50:00 GMT",
+   "vu_le": "2026-12-12T08:00:38.271816+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Imerys (ENXTPA:NK) Stock Could Be A Bargain Based On Cash Flow - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWlp0OTJiX04wNm5MT2tPb29COGQ2cXIzU2wxaGFtZHY2dlJzUlhNY2MzQS1nWTRqTFlSblhvOGFfTmFOQ3RHMmNTcXZWSHl3Q0lSV3Z6clNlb2xDZGRaX2hBeGcyNzg1a2R0TjBuU001UV9MeXdnOW5uNHdHcU41REFXSml6XzlWVWZDYTdveC1GWDJQaUJhaw?oc=5",
+   "date": "Sat, 12 Dec 2026 07:13:00 GMT",
+   "vu_le": "2026-12-12T08:00:38.271816+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Is This Stock Emerging as a Key Player in India's Cybersecurity Market? - Equitymaster",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc1JYTzJZblkzSkJ0OU54ZERzaDVQU3FyR1A2T0JEYTU1MVdyd1NudXUwWkpOVW9LVEhHTy1OZkVrU2tLX29Dcl9IajJrOHgwY1R6czYzWEpaLWtBUnZUWWttanNsYlIzWVYxcWw3dV9kNDFUZGtCTDJ3MUVNVjNtTmMxSVh1UG1wRVdMRzFFZ3BHaWQxb2FGNmFhcGhjTGNQLTR6QjQyekwzSXVGWVNIaDZQejBNSVpBNi1ubC10clpUSmN3Y0dMcHNwTEMxZkM3UG4ydTJR?oc=5",
+   "date": "Sat, 12 Dec 2026 02:30:00 GMT",
+   "vu_le": "2026-12-12T08:00:38.271816+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPclZVTG1mNXZVaU1TdDJobl9lMWFhSDJRTEF1OVB1TVB2MWd5ZkhRN3JnaUpWLVBfMExRWTdpalN6WGk3QWJxSGU4UWV6Qmlia1R5SUppMVNCZjRjTjFHM3RlMGlWeTZLbnltam9xalBYcDhtSTVIUlQycEFpQnRIZ3VIMVJmZE50SmVmdnNHaE1WUndNM085VXFlN2lCQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 06:15:00 GMT",
+   "vu_le": "2026-12-12T08:00:38.271816+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "CAC 40, Thales, Pernod-Ricard, TF1, Palantir… les actions en Bourse au programme de Momentum - Capital.fr",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPekkwM3ptakxoOGpWaWJTNnowTGFZZ0JBSlc2WnhMb3ZDb2IxR1FJd0VYY3ppYlFtWks4RGdUeHl1aXpFSFpNaHBtVEEzaldoRm5nZU03ZG1fRnc4YUQ5ZXB2d0hRdG1Pa1RyeFkwM05iWHQ4dm9fdUFyeHJ4c0c0Y3R6YS1UNC1aZ2dBNXYtR3A2VDNVUDljYzBpQ1JJYWQyeUIxS1RLUHRNQ0N4c083V0lGMEZtUFk?oc=5",
    "date": "Fri, 11 Dec 2026 16:42:16 GMT",
    "vu_le": "2026-12-11T16:50:36.408722+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Why Is Artiva Biotherapeutics Stock Gaining Friday? - Artiva Biotherapeutics (NASDAQ:ARTV) - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb201NWczWG8tX3ZHN01PM1JIZ1lEMUlSSW5TUk9vRk5hb0FFT3JHc2NvOUJBdzd3azhORWtCU3ZleTJfZ3FSSWFPdFJRSzgwdzhtM3o0OFpselRhMWY1b3oySmUySTg5MF92cmRDZm9VTFlOWkYzMEp3WGpBNWpQM3BIYUlqZS12dmE0NjhRVVFMVEhsQ1lycUQxWTBfUkplLVlQYnBWWktnV0JTYk5tSWRtWVNuZlE?oc=5",
-   "date": "Fri, 11 Dec 2026 15:52:40 GMT",
-   "vu_le": "2026-12-11T16:40:40.119946+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "After a 70% Crash, Leopold Aschenbrenner’s 5.6% Stake Makes Nebius a Buy Under $95 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaWlkNWtLN0hCdlFkRHdad0RWbXdWMkZPZ0VlYjY2LVhBZFZVNGg0eHNHSk13ZVY0UTZUa3dmdDBlcGxjSXVrODVLOEFfMURxNzhEWWhBRktHdUF5a3RIYUFkOVlWczV2WjBmSUdQVTc3WGhXM3RBZzY2S1R4YnNLRlg1RDhscVdfbGc2TWVWeEhJb3JzRnVyd01IcWZEZHFnSnlpLU55bkRwMF9BYjJYUEdONkdKYUlhdGgwSVd3?oc=5",
-   "date": "Fri, 11 Dec 2026 13:45:00 GMT",
-   "vu_le": "2026-12-11T16:40:40.119946+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Broadcom: Stellar AI Growth At An Undervalued Price (NASDAQ:AVGO) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUktaQ0h6N0NDOFdld3B2eWlrcXNtRXVvenVuLWVYVzJ5alMwa2Rjcm5Qbk5SMUUybXFTMzl6TnNtX2FnOFhMR0g4N1NHWkdWNVJRNGp5ZjlxN095Tm40VFN2aEp4NjFzQUVSSEplNEI1cjZSaVI5VWRlWG5PMG9QcXBRbk5WeFJvQjJHVWlNakVILWEtX0E?oc=5",
-   "date": "Fri, 11 Dec 2026 14:54:50 GMT",
-   "vu_le": "2026-12-11T16:30:36.052313+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Pre-Markets Fight for Gains After Big Thursday Selloff - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTzVNcDBOb3NJYk5Vdm04NjhCV0RoM09YM2wxUGY5QWt2Z3ZjOGNuVWhwTmFUM00xd2MwTEkzcS1QSkZkcFQzc1pRZ0lqc3NWdC1jRXR0OE5uRVRCTG5vWHRVTWhpZ3hkVlV2V001R01Rdi14LXlkMDdVVFZDMU9Gd3R3?oc=5",
-   "date": "Fri, 11 Dec 2026 14:23:00 GMT",
-   "vu_le": "2026-12-11T16:20:41.037222+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Today: Could the S&P 500 Fall Below 7,000 Before Christmas? - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS05Sbk9BS0tBZXFTWFpjQm93WktrbGxKWWNQSkRseThQLUx0SG5oTFZKdW1PMDlLNTEyT1JIZUhqTnJOX0JQU2dqdUF3OHlYQXZQRFhCWWtSMkJkNWpram5kcUlJd0NNOFlkbjBlSk11b0hjN3JTTW1hZThqTDNqS0xlMGZLTFNzNTNQR1FaSm5rRWF4VWNja2RqN241Vl9ENnBlcg?oc=5",
-   "date": "Fri, 11 Dec 2026 16:12:56 GMT",
-   "vu_le": "2026-12-11T16:20:41.037222+00:00"
   }
  ],
  "erreurs": []
