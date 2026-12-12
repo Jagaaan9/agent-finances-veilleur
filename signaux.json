@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T08:50:36.325716+00:00",
+ "mis_a_jour": "2026-12-12T08:57:40.448036+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44070.08,
+   "prix": 44110.9,
    "devise": "EUR",
-   "jour_pct": 1.18,
-   "mois_pct": -33.91,
-   "volume": 24.8904692,
+   "jour_pct": 1.27,
+   "mois_pct": -33.85,
+   "volume": 24.89990626,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic intégrera le Nasdaq 100 un mois seulement après son introduction en Bourse - Traders Union",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFk1OGtmYV9JVXhlYlJPVjBGN0FrOVhXTGxZSEZwdzZqRzAweEZmZzNWVE9jT0xETl9fa3BMSlNKSWZGLXRJUFZDUE1ENmFQZFBtUFBYRzFIeS1ORDBXcTVQWk56c2NFNXFRLVJnSlN0Q2ZVRmpQbW03Zi1NVWswN3NVVE1jdHZW?oc=5",
+   "date": "Sat, 12 Dec 2026 08:32:21 GMT",
+   "vu_le": "2026-12-12T08:57:40.448036+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI sets up first mainland China subsidiary - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRngtMzl6U09MMUZHVEZQZEZNanlaNExFY092RTZKSjVUT1BiaWRjcnBTdTdJVENwZWY4UU1jcGp0U1dYWTl0RTVWX2tPel9BaHJrbldVcHAyTnBkRXRuai1UNzhESmV3bGNFT3dldTdtMzJLSmZCb0s1MmZjM3dpQlJTMjlyRDR6SWFibEUtam1fNE5DcjBvTE5JQmtSaEpSYmZubEZKWjlJbGQ2S1dhbjhLZ0ZZRk4wTDI0bFB2VkdYc2lWaDU3bNIBzgFBVV95cUxPcUEwNU11YW56Tm1ZaDBCMDAxYkhzMDB5am9KdDZBRUlhRlFJZUpSZG9vYUdBczRfRUlBRmZIRDdZT3Z1T2p4dmNJMlhxNEE5OHIzZXNkYXVZWTlnZlo1d2d0aGozYzNUN2xTOW5zRjJOMnlxekhZSk1QMnowaHFYREJHSjVGTkh0WDdTTlctT2RkTU1sLTlHTktQOEJhYktBbDN1c3dyUU1BNm5oLUhXN05NWjlhTEx6MUZzWVl2Z1VQd1RnQ3FVS3FYUjRyZw?oc=5",
+   "date": "Sat, 12 Dec 2026 04:53:44 GMT",
+   "vu_le": "2026-12-12T08:57:40.448036+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 charged with allegedly diverting Nvidia chips to China for Megaspeed in elaborate scheme - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3lQeXMtRDI4UldPd2dhVmUxZXhScmk2S0JLTFc2cHg3c1hQNm84Zmh2X1N6UlhwQ1VYVzhVOXZmaC1ZN1N0TThBVnh4VExSODNwd3FnOGhwM19rRjFibjJTeHNydktEbmVxRVVHenhJeUloa2U3YUw0RDljTWl0VmZPNzZkaHMzVTdSR2JLaFBzZ2ZYUi1QbkZRd29xUFVDS0ZSZGJn0gGrAUFVX3lxTE5pQV9Lel9XVHRuaUFUSG9oeHg2SlJxSlZVdzg1cGJWUmNYR0h6emg3UnMwQXBGRURhN2lldktYWUdQZ01rNjg3dWlWVkZGMzhybm8tbU5KMEExREhyNzUzTmM4VW9ua0lmeDliRkRfLW5iQnVHRTl6ZHE4U0MxSlI0V29idDhhbFZVdUlMeHZmNFY1cFFuSGtrejRjU1JfMWFGNUxIMGpITnAtTQ?oc=5",
+   "date": "Sat, 12 Dec 2026 08:04:51 GMT",
+   "vu_le": "2026-12-12T08:57:40.448036+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India, Canada target $70 billion trade by 2030, says PM Modi - www.indiagazette.com",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORDVVZzhiaC1hYV9YTjJTWUUtWTdCY0xwdlhIQjVhNDdibk1QVmZNcmpVWXJrS0xGaW9RU3pfV21DWXM3MDJ6NWtmVWxWNHlMeFEtbWp1eEE2MXI1bTdiXzhadGZnN1RrekJ4cHRPZUxuVC1ZTTk4ZzQwakswUWtIN3A0RThoUXN5S3hfcUZuekMybG10TTlMbFAzOElYUDJOVFlB?oc=5",
+   "date": "Fri, 11 Dec 2026 23:30:00 GMT",
+   "vu_le": "2026-12-12T08:57:40.448036+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 12, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlN2UElnclFUQVVjZ3NJTFJ3bUpPanFVdENnSHJwWW9ON0R5Z0FWS1FiUmxsODJCZFNkVXNxMkhOZ3pBUDdQUDdKakIxbldQY0NWeEVLRmlrcDBSU2NHUUpULVVsZEJkMTFoWDJZdHFxUm14OTFzZURqU3Z4U29ZVlhkcDZkNk1ZbWJTY1EwRE1oQnpYLVlKcTNCaUVGQ2ZnVUJOWGlVUzRBN2VLNWc?oc=5",
+   "date": "Sat, 12 Dec 2026 07:04:07 GMT",
+   "vu_le": "2026-12-12T08:57:40.448036+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto’s Next Bull Run Is Being Built While Market Watches in Fear - Coinpedia",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNlZHdDl5cGUzNUo3Y2R4RTdNT3NQVWJzb09wWG1XOVdUSFJ0T1ZXUkNfc0xHX1JlWXhmZ0VBU1Z0Y1lEYVl1SE5HaVlIcG1IbkJRTTFVa3gyMm5BMmZJai1pTkQzdnR0VzZwcVFUZ3JyZnhDQzNOZ2xaVElBQUJ1cFUyR2QxeW5rVGw3dUM3TWVxRTlucENtQUxoeUhaZ9IBngFBVV95cUxNNlZHdDl5cGUzNUo3Y2R4RTdNT3NQVWJzb09wWG1XOVdUSFJ0T1ZXUkNfc0xHX1JlWXhmZ0VBU1Z0Y1lEYVl1SE5HaVlIcG1IbkJRTTFVa3gyMm5BMmZJai1pTkQzdnR0VzZwcVFUZ3JyZnhDQzNOZ2xaVElBQUJ1cFUyR2QxeW5rVGw3dUM3TWVxRTlucENtQUxoeUhaZw?oc=5",
+   "date": "Sat, 12 Dec 2026 08:51:41 GMT",
+   "vu_le": "2026-12-12T08:57:40.448036+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZG9EWXdkaUZObENOMEUteVU3N2R0UEx1RzktVHYwMHItbmxtbzJIeW1rUWNoZnh5aGF0OF9rSm9xRml2OWs5WVY2emxxOEFRbkYtTkxjdVNObUFxSFZ2REJIcUZPZE53Q3Q5SXVodWJraWc0MWFGZVhzdDVsdExwQnpidzZHekJra1FaUGxza1cwMjhzcEN3ZC15c1dFalE1aElDT1RB?oc=5",
+   "date": "Sat, 12 Dec 2026 07:38:00 GMT",
+   "vu_le": "2026-12-12T08:57:40.448036+00:00"
+  },
+  {
    "sujet": "Petites valeurs en croissance",
    "titre": "COSOL And 2 Other Australian Undervalued Tech Stocks To Own - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRHNibjBibThMS3JqblpsZF9EaGlHUGhtWl9UNW9vNHVRWWZLbUhVMHl4SV9mRUJ0TzZhWHpiZDQ0SlBXTVltbk1VZ1YzTmhza1NGcXdOZUthZ1BHckZVMXF2Ny1ZcldhOWRYQTFJQTVPcmkxeUMwWWlZY1JLaU9RaHFXcFhEd3BxT0dobndrb3BKcTV2Wm5XUnpleTVyUQ?oc=5",
@@ -6460,55 +6509,6 @@
    "titre": "L'Europe dans le rouge, Paris limite la casse - Zonebourse Suisse",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTkhrR2U2c2ZvZWlJRlZYMWVCSHRpcXROUXdFeFg5ZHdsRFU2TFhjOExPNGtTVHlBOUdvXzFvYjNQUG44UW5vR2JXZ3dxRm85QWNKbktGR1JHeE43RHNXZV94ODE5Y0JFRW5ibjVWOXBwQXU0NjY3NVU2UFJvQUNSMllyTTVEZVpTYlFpcDduLU4zOEVpRC1LMHI5Qm1RZkpmWWxHSzUxWQ?oc=5",
    "date": "Fri, 11 Dec 2026 17:06:20 GMT",
-   "vu_le": "2026-12-11T17:20:41.363922+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "VERALLIA Cours Action VRLA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ibG9MWUdwY2RrVkxXVzJYZkh6cUpyZXdOSHpwZ2tMUl9QcEdadnhTZ2VDX2tReWpPcFpwUk1lX0ZjbEItVzdqQXFIU1B0a0tlVV9J?oc=5",
-   "date": "Fri, 11 Dec 2026 16:11:31 GMT",
-   "vu_le": "2026-12-11T17:20:41.363922+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Ces 5 grandes entreprises françaises figurent dans la liste des valeurs européennes favorites d'Oddo BHF pour 2027 - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPcVAzVGlMMzg0Q1NjYUlrZFNfaXJiSFhWZ3NJSHBlWFJ5cklWYWxUQXZCa3RVVHJmYlJmUTVPUm9RMERNcVFsbmRwRlZxU2RBYnFqcjd1enBGaVliWW5wWGplbDdWMVZuNG5hVlZvM3JtbVYyTmNJaWZKaTFlUXhmTHRqSDlQY09iRUdKd292NE80UmdSUmJYdnMtbTNJUllNYXVvcHJzbHh6V01IVXlpMnNpTlFmOThJRWdQZmJTMk9laGhjNkM3azZrdmhmelc1VFg3M1FHODNndXZyV1FWYkJOR2VsWFp4cldMN3VrZmUzYWZHZHE3VWdWcmNIYnVCUVRSNkZyUk5BZXVZdTdlOFJkZTJ4SEx5YWJ5SGNqbVpEWUFaN3p2SmxGeXk3d1lDVVJvX2VXcjY?oc=5",
-   "date": "Fri, 11 Dec 2026 09:38:39 GMT",
-   "vu_le": "2026-12-11T17:20:41.363922+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Western Union can’t halt Intermex deal, court says - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3A0N25VSkxXSmh2emFMVmtmRVphaTNINF9sbVVOM0x2ME5MTnJ5VVFpOUpONzltczk5dDY5YjZMdVdIc3poazlPRWRFVEU4WlVndjdhM1hwck1pTWU4YTMwcmNCYTBIT1JiQ2FWUWVWd0VybU1sRlNDOXYwTHdsQjEzeXFCdUVpc0pNeXJJYlVzWXI0d2xWeUR3?oc=5",
-   "date": "Fri, 11 Dec 2026 15:52:00 GMT",
-   "vu_le": "2026-12-11T17:20:41.363922+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Cerebras raises 2026 outlook, sees revenue tripling in 2027 as $26bn backlog builds - investingLive",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUFdRSWdkSDRzVkxIc2lqMm8ycjVRNmdJM2JTcTh0ejRuQUhremFaSEJSOHhWeXVMR1d5NUVFVUJ3VjJYLVUzOHlxNWtZbDZtZ1FWcnBYSTN2dVRTYVcxX1dBcTVoRHoxc2pxRk56RWVIVF9kNG55bTloZFJxME1JU3NvUzlSZC0xYkdOSUtnTFNjV2JqTDNqeVdocGtNNW54Vk1wREJFdUFiQ0E3MUVKX1VlZDVuUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 08:20:00 GMT",
-   "vu_le": "2026-12-11T17:20:41.363922+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "BofA raises Humana stock price target to $538 on EPS guidance beat - Investing.com UK",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSUtMSEt3TVQ3a2psWEhMcmtoVFNvVnBCTTNYeldQTzg0Z0x4b01yS2kzbkhzWXdHZmVpZ0RETGFTakVrMDFoZjVWTTF5Zng3LUFNNDBENWlhcUtPc2NpUkZnNTQxbmFQXzJnVi1ycm16RTBDXzJBSU5tb09jR282YVhncjVHSkxJMmk1ZHZfOXE0bVB6WGVjY1Z3N3RnLVBkOGNHQTdUSExUN0pzeWN4c21pNElnZGNaWWlwdTJYUmJZNGF6?oc=5",
-   "date": "Fri, 11 Dec 2026 11:06:00 GMT",
-   "vu_le": "2026-12-11T17:20:41.363922+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "COP vs. WHD: Which Stock Is the Better Value Option? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOXzNmb2liSFZBRm51TXl0am84N05rSElWUjluVHB3dnc1eUJYZnBGbWxkNS1nNTFDMENsUG9pSDhlcHB4QVNUdWhNRUZ4UnhtbEVCNmk3dXZsV1pGa1ZvVVpjRV80U01Rcnd5X2lNZ0pENUdqbHpJWTl0OGZIYXVMQUZ4Zy15QzJsQkxRUDJSSXZSQQ?oc=5",
-   "date": "Fri, 11 Dec 2026 15:40:02 GMT",
-   "vu_le": "2026-12-11T17:20:41.363922+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Promising Defense Stocks To Keep An Eye On - December 11th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3RmZFBMaHVfUWdTd0prOEV0NUhnRHFLazdMVDM2aTVSemRSZ0FlRTVycldVUEdTTzlHcGp6ZnNnbjdoQmQyU1g0Q3Y3SXJuSG1aVVdHN0cxeFdoN3YxU2VlbVdkU05oREZPT0hRaHhJWEJ2a3hZemRESEc4eHR5OUtxblV1MmE5b2ljNTJqVnAtQ09nUldlTVlNSzB5QXktYkVqNHR3azhXUkNubXQ0WmVDUWVDdw?oc=5",
-   "date": "Fri, 11 Dec 2026 17:17:54 GMT",
    "vu_le": "2026-12-11T17:20:41.363922+00:00"
   }
  ],

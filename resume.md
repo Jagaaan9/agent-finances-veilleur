@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44070.08 EUR, jour 1.18 %, mois -33.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44110.9 EUR, jour 1.27 %, mois -33.85 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic intégrera le Nasdaq 100 un mois seulement après son introduction en Bourse - Traders Union
+- [Chine et Asie] OpenAI sets up first mainland China subsidiary - The Economic Times
+- [Intelligence artificielle] 3 charged with allegedly diverting Nvidia chips to China for Megaspeed in elaborate scheme - ABC News - Breaking News, Latest News and Videos
+- [Pays émergents] India, Canada target $70 billion trade by 2030, says PM Modi - www.indiagazette.com
+- [Crypto] SOL price on Dec 12, 2026 at 3am EST Crypto Prediction Market - Robinhood
+- [Crypto] Crypto’s Next Bull Run Is Being Built While Market Watches in Fear - Coinpedia
+- [Crypto] Goldman Sachs Abandons Its Bitcoin Premium Income ETF, Says ‘No Plans To Proceed’ — BTC On Track To Post Second Worst Month This Year - Yahoo Finance
 - [Petites valeurs en croissance] COSOL And 2 Other Australian Undervalued Tech Stocks To Own - Yahoo Finance
 - [Petites valeurs en croissance] Alamo Group (ALG) Starts A $100 Million Buyback, Is The Stock Still Undervalued? - Yahoo Finance
 - [Bourse de Paris et Europe] Bourse de Paris : la BCE et les indicateurs économiques au cœur de la semaine - Le Revenu
@@ -457,10 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Institutional crypto investment: dollar liquidity sets the pace - 21Shares
 - [Anthropic (FR)] Nasdaq ajoute Anthropic, General Motors, Hilton, Kimberly-Clark et Medline à l’indice Nasdaq-100 et en retire Alnylam, CoreWeave et Dexcom - Zonebourse Suisse
 - [Marchés mondiaux] "Markets hate uncertainty." Should investors expect a Santa Claus rally? - Oninvest
-- [Petites valeurs en croissance] Slate Path Capital LP Adds 16.8 Million Cleveland-Cliffs Inc (CLF) Shares -- Stock Looks 10% Undervalued on GF Value - GuruFocus
-- [Petites valeurs en croissance] Kewaunee Scientific (KEQU) CFO Donald Gardner to Step Down; Summer Raub Named Interim CFO - GuruFocus
-- [Petites valeurs en croissance] Coliseum Capital Management, LLC Adds Universal Technical Institute Inc (UTI) -- Shares Look 27% Undervalued on GF Value - GuruFocus
-- [Crypto] Crypto news: Litecoin rallies 13% while the rest of the market falls - CryptoTicker.io
-- [Bourse de Paris et Europe] EUTELSAT Cours Action ETL, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] FED GOV COOK Q&A/NYABE: GREATEST FEAR IS THAT INFLATION EXPECTATIONS BECOME UNANCHORED; NOT SEEING THAT YET - TradingView
-- [Chine et Asie] Hong Kong S
