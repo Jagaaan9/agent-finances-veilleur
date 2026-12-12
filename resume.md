@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44622.54 EUR, jour 2.45 %, mois -33.08 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44743.3 EUR, jour 2.72 %, mois -32.9 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic’s Tom Brown Gifts Company Stock To 20 Million Kids’ Trump Accounts - Yahoo! Finance Canada
+- [Bourse de Paris et Europe] La Bourse de Paris emportée par l'aversion pour le risque - Bourse Direct
+- [Rachats et fusions] Pail makers Norton Packaging, M&M Industries to merge - Plastics News
+- [Crypto] Bitcoin rebounds toward $48,000 as it nears the end of a nine-week slide - PrimeXBT
 - [Anthropic] OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Nasdaq
 - [Anthropic] OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Yahoo Finance
 - [Anthropic] Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Karur Vysya Bank to join Citi's 2026 India Financials Investor Tour - scanx.trade
 - [Crypto] Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? - Yahoo Finance
 - [Banques centrales et taux] Pourquoi Arthur Hayes achète des altcoins quelques jours après une hausse des taux de la Fed ? - BeInCrypto
-- [Chine et Asie] Hong Kong Zcloud Technology Construction (SEHK:9900) Stock Could Be Overvalued On Sales Expectations - Yahoo Finance
-- [Chine et Asie] Ant Group to boost frontier AI investments in Hong Kong - South China Morning Post
-- [Pays émergents] Overseas mutual funds in India: 10 funds open for investment, returns and SIP limits - The Economic Times
-- [Marchés mondiaux] Wall Street’s Hopes For a December Rally Fade With the Winter Sunlight... - Barron's

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T15:20:35.737113+00:00",
+ "mis_a_jour": "2026-12-12T15:30:35.771510+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44622.54,
+   "prix": 44743.3,
    "devise": "EUR",
-   "jour_pct": 2.45,
-   "mois_pct": -33.08,
-   "volume": 62.5864234,
-   "volume_relatif": 0.08,
+   "jour_pct": 2.72,
+   "mois_pct": -32.9,
+   "volume": 63.76292573,
+   "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3713,6 +3713,34 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic’s Tom Brown Gifts Company Stock To 20 Million Kids’ Trump Accounts - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTW1FWEI3YjhlLWZoblFncWotdE9QYS1FLTFGV2FTTk43YkhxOUlmenJybkJUZ21leXhuanl6ZTZacDRYNTllUnFlcGgwaW5mLUFoOW9jblBLZkRnX3h6OEEtUkcySU1UbnB0dmlyZUxtNlFOZDhJU0xJSmdYbkdPN1BpbDhaWDNLNVE?oc=5",
+   "date": "Fri, 11 Dec 2026 15:56:00 GMT",
+   "vu_le": "2026-12-12T15:30:35.771510+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris emportée par l'aversion pour le risque - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT1dBR2dQb1VpRUk5MHJVVi1VbGQzaEp2UVBQNXMyNmZqc2NnUTdrMURmNFpINlEtT2xPak9reWtYMlpBYVMxNkQ1S244VUd2V0dLMlZZNWF1WThRXzFFbTNIY1FkTXY4YnhZMjJFOXZRd29xeUNSTWdaV0VvZHFmbDJHNUlRSTAyR3hQTGVnU01zSTJoaXRUUndQX0NCS09kUmE1N20xMkh2UFZnYVotcXhoOGJremllWkhmRHUzOXFUT0FxWXJTVTB0Y3p5dXEwX2pZZDdYeVJ3Y3I5enNrOWNDOFNORlRfR2o4eG1tMHhwWk52cEE?oc=5",
+   "date": "Fri, 11 Dec 2026 21:47:00 GMT",
+   "vu_le": "2026-12-12T15:30:35.771510+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Pail makers Norton Packaging, M&M Industries to merge - Plastics News",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNG8wRG82UGt1Szg4OC1rVzFPQWpKOGVoYzEwaW0wVUVFRmJrV0I0WjMxclIyZktEd0xyX2w5SkZESkVQeVdQSVdRbnRYbEg5ak1vYk1nNUkxcXh0TjhxdkoxNjVTU1pKY3M5Q1hNbXRwSHZScVNoVVJfWm9vd1d6NU9KRVpDNnRDOEpBTFR6VjBkWl96a3BaSWZXNkhsdzU3cS1GV00zcnJxblN5c3BRVzVFYS1HZw?oc=5",
+   "date": "Fri, 11 Dec 2026 16:49:00 GMT",
+   "vu_le": "2026-12-12T15:30:35.771510+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin rebounds toward $48,000 as it nears the end of a nine-week slide - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTUhrS2E2ajVSWjZCNElxZmpMNkxCVVg5NWJBTXRfUmdZbDhiUUE0T1FMTTNxTlVwdDlkQU10OGlJZ2NaU2Myck51eGVsc1JvYmxWOTYxZ0NRQkdYSWh2M1UyenNFdUtFcU1TQmJMOGlNcTBjVkhnN3BmZ2J0TjIzNzk4cHNDWWY2RUl4aU50eHdhU1NIMnVCYUU4Zld1dw?oc=5",
+   "date": "Sat, 12 Dec 2026 14:02:08 GMT",
+   "vu_le": "2026-12-12T15:30:35.771510+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVk1zQk90VHhfbXRxbVlORnRMMUJvZzBnYmZJQVpwck9DU2tWb1dNUVRPOWYxZFBuOWduX05DdVA1eElvRFNaNEVzMlRHTUQzVUIzcXZfS1FqMTZicHd0emF5Ylg4VHY5WGVCUHJQXzRhbHMtZndhWlhjdzRHNHJSSWhyWjVWdlpzeGZj?oc=5",
    "date": "Sat, 12 Dec 2026 14:50:00 GMT",
@@ -6481,34 +6509,6 @@
    "titre": "Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMVZwbjFNMmZoR3pGdkVScXo4MG5Ob3djVjI3WWRwM2I0a0I5UzNqUGRxaWNBSk9jaUdWWk5lWVNYWXdvcWJJbHhjV0tfcTJvMloxVVYwTVp1dG5WLURkeERtbDNydENqVTBYQWlmcDVGckZCaGFQUncwcE5yZC1PN2VuWThiWUtnUjluc1FEd1NuaXNtRUpQMWJyaHpSdExIanQtVi1IWU43SE1feEp4SVR0TlBPVVU0cENvOWRaaGs1dVpBSnU2Wm9GYWh5UWIxWEVyamVVb3V3X2V5SlFVZQ?oc=5",
    "date": "Fri, 11 Dec 2026 00:07:00 GMT",
-   "vu_le": "2026-12-11T23:00:35.660182+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Himax Technologies (HIMX) Stock Looks Undervalued Even With Near Term Earnings Pressure - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOHRZd1kwejZUMUItUlpCNFNfV2djXzJVbko0U1ctek15QUc5MkkxQ1hzeVdfWl9xZ0lGUUZNdGt6aXoyb0FMbUpHWVRJMXB1QUFjLVczR1RFLVhtYjVuU1VmOFYyemNTTGtYYUZhYW1oSFYwWlBId3NxUzZXYk5ZWkh6b3JuczhrdV9DSnRGZGdjVEhpRFlkRjJmc1d1OE5NZXc?oc=5",
-   "date": "Fri, 11 Dec 2026 21:17:05 GMT",
-   "vu_le": "2026-12-11T23:00:35.660182+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Why Is Micron (NASDAQ:MU) Stock Rising Today? MU Surges 7% as New AI Memory Technology Debuts - Stocks Down Under",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zczh3ZjM2dlpJc0hGMFRoWFFSU01zUGhQMWUwMGptODVUcW5TSE02MGVKendzbVNNdDZDd1UxYmRROHk5dUoxOHN1d1ZRUEFwNmxUc1hFNnkxdG05THFWcHY3NExCTloyQVRZbU5QTW5hTHphNzhpaWQwWll2Y1U?oc=5",
-   "date": "Fri, 11 Dec 2026 18:43:00 GMT",
-   "vu_le": "2026-12-11T23:00:35.660182+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 18, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV0ZOVXpOWUFwclVCX3ZUYzRGbUJUaTRiZk1sMEFjbU5nd3FNMWRaTk5aNmRNU1RfR0J4RC1DMDdVRWN2ZGNTMnIwSVBUUzd2bUttS2RpdnVpbGlQTEZqYjN6YWs1RUt5X1NiMUNjSXJyd2NJNFVYRHVrX1hjTHk0XzYtNkc1VnpxMGlOa3Q2cGlPV3NIYmdyNjVFdXhqblR5WjdWQUNJSVJuOHVmcFE?oc=5",
-   "date": "Fri, 11 Dec 2026 21:04:36 GMT",
-   "vu_le": "2026-12-11T23:00:35.660182+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Has Bitcoin Finally Bottomed? Three Market Signals to Watch - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLU9Jd2hHdzd2OXV0aDVGYUh4NklVYkU4VTRHRWxsaXhZLXgyaXVpWURLMktFMnFyVnlGZjViTFJKVnpNXzBKRVB3dEUxM2VMeGgyd01NQ19vVUZuT0RZTk1PYU15bm9VWnkyWnFuaUhNN2t0eEp6cG02OG44Sk5WQW4tR0l2QmxDdFlBb1pfaXlJQzlId0FMb3NWeklPZnZaQ2VMZg?oc=5",
-   "date": "Fri, 11 Dec 2026 21:18:00 GMT",
    "vu_le": "2026-12-11T23:00:35.660182+00:00"
   }
  ],
