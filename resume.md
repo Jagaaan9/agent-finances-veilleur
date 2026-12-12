@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44477.7 EUR, jour 2.11 %, mois -33.3 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44556.01 EUR, jour 2.29 %, mois -33.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic joins the Nasdaq 100 on December 21 as CoreWeave is dropped - Startup Fortune
+- [Intelligence artificielle] Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China - Fortune
+- [Défense, énergie, matières premières] Nvidia Stock Puts Defense And Cybersecurity Contractors In Focus - Simply Wall St
+- [Crypto] XRP price at Dec 12, 2026 at 10am EST Crypto Prediction Market - Robinhood
+- [Crypto] Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - FOREX.com
+- [Crypto] SOL price on Dec 12, 2026 at 9am EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 12, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic co-founder pledges stock to nearly 20 million children via Trump Accounts - Quartz
 - [Petites valeurs en croissance] AZZ (AZZ) Stock May Be 17% Undervalued As Cash Flow Builds - Yahoo Finance
 - [Pays émergents] Deere: Some Progress On Volumes, But Only For Patient Investors; Hold Maintained (NYSE:DE) - Seeking Alpha
@@ -457,10 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Top 3 Space Stocks To Watch In December 2026 - Yahoo Finance
 - [Crypto] What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume - Bitcoin Foundation
 - [Crypto] HYPE price on Dec 12, 2026 at 2am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Co-Founder Donating Shares To Nearly 20 Million Trump Accounts - Yahoo Finance Singapore
-- [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Index Drops 0.88% to 22,227.41 as Geely Surges and AI Hardware Slides - BBN Times
-- [Pays émergents] 'One extra time zone': PM Modi's relatable IST and WhatsApp joke strikes a chord in Toronto - The Economic Times
-- [Crypto] Bitcoin falls below $47,000 after Fed rate hike as SEC proposes crypto custody rules - PrimeXBT
-- [Anthropic (FR)] « Capex IA : ce que la dynamo et les chemins de fer nous rappellent » - Les Echos
-- [Banques centrales et taux] Goolsbee Sees Risk Fed Is Behind on Inflation and Rate Hikes - TradingView
-- [Chine et Asie] [Weekend Money] "China Stocks: Exports to Peak in First Half... Focus on Domestic-Demand Stocks in Second Half" - 아시아경제

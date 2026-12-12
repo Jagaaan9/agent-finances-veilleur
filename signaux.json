@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T14:10:41.580132+00:00",
+ "mis_a_jour": "2026-12-12T14:20:40.323177+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44477.7,
+   "prix": 44556.01,
    "devise": "EUR",
-   "jour_pct": 2.11,
-   "mois_pct": -33.3,
-   "volume": 48.02621773,
-   "volume_relatif": 0.07,
+   "jour_pct": 2.29,
+   "mois_pct": -33.18,
+   "volume": 55.33075947,
+   "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3713,6 +3713,55 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic joins the Nasdaq 100 on December 21 as CoreWeave is dropped - Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUl9LV09hSFdBWGs4UHRSTHFoZ0ZoQzJtcExkOVFBMi16Zk9sNGVaS254VllMZUdqQUN3SlR5MF9RdGdMb0dBd2U0S19lekh3b1pmS0o4S1N0eE9zemQtZW9rUGVkNlBkb2RTZFhILUk4cmtSRnlwTS10Y1diUFMyQ0treWdCWnRRSjRHVzRkM3RibWxEM2ROVVpWdnZWdw?oc=5",
+   "date": "Sat, 12 Dec 2026 10:46:12 GMT",
+   "vu_le": "2026-12-12T14:20:40.323177+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Anthropic's Daniela Amodei took Nvidia's $10 billion—and is still fighting Jensen Huang over chips for China - Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORENjQXRtS2dDNWdHT1Z3eW1DNHJpdUlSSXVGRzlaX2JCWjhTWmtTMU15SWd3aURwXzFPSjFVVmZOUU1aVW9GTDRaM1czRWRNTVJOZFc2bWlqdTdjSHdMZFVNU1JIWkdZNFlkdzBfWmF2WGhOOW9MT2lxR2RKbUp4ZXVXVDdMczlwVDlqMk5oSzZDZw?oc=5",
+   "date": "Sat, 12 Dec 2026 10:17:00 GMT",
+   "vu_le": "2026-12-12T14:20:40.323177+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Nvidia Stock Puts Defense And Cybersecurity Contractors In Focus - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdUZwd2tJdlBicGdZU05ZM0tlSVJsa2k5TnYta3pYY1N5emM2Sk5RajJQWTk3N3RrajROZXVSX0I2QUdIM2pvbTJROFFnMFVLdnliczNFcmt2UTVFVU5ETFJnTk5mczJBRmdLaUQzcEg5M19PZTVXNTB3WnhSZ2NYbHRPQ3NtbW9Ua0VJaXZEYTRwZUpEeFhiT1RFWWF6OG5HWlBESmM4VUI2QlRFVmhXNFhnZTRxZzFGNkZTeWlxNzBFNVhuQmp2aF9vakJ3MjFlMGpv0gHYAUFVX3lxTFBnX0xTX1BNY1BZYmZicWhNZC1Kb3ZjdG5fUjJSSGIzQVFRVlhVek4zVlNlTFcxcEl3bW9Mb0xuS2FZSzV1dV9icHVwT3liRTY4VUhCRUMyRUk1dndLcDVPcEtGLXlkSmJWN3Q0TWlCdk9odmxjSXJCWjhZcTRiVDFHUVJ5c0dsY0xnTU5vTEkwZVBGMUZSQ2tnQmdWc1BrMnRQRFFiaUFQc0JfSW51Q0hPNXlIYlhTQzZjT21iTXVvRG1rQXBtancySVRFMFkwdUUyMVk4emladg?oc=5",
+   "date": "Sat, 12 Dec 2026 13:13:20 GMT",
+   "vu_le": "2026-12-12T14:20:40.323177+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNakEtX3k0RWl2Z0NVTVN1TFZ2UWJ0SVVmMFBDZ3BENDB1WlRMbUtmZVRxNHVGWERzY1FnLV9Ua1lnZUdPMHZMcG1ralNwR0JUZU1qUVZYSkdCdFFGc3BKVzFxQXV6MjFfY3pMXzA1VFhvMzVaTWE1azZZTGN0dnNYazdpcFFvTHJpdkQzUmxGRkJUdWpWeEtGZlc1eDRPZ0lSbWg1UWVrTGxMNEF5em1v?oc=5",
+   "date": "Sat, 12 Dec 2026 14:11:26 GMT",
+   "vu_le": "2026-12-12T14:20:40.323177+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQakFMa2JRMVk2NGVIS2ZBbDhBTWRieWZKWUZBZHIzdkFTeVNGNDJPazlPQ1VEaE5ESC11SGF6VVQ3U1Y5YVE0SEFRNDZ5aHk1UUFyWV9xLUsyWGp3VU5aTGhsWlJEVG01VkxlV1dRWjZKU3BkQUIzUFpBUnhUbHFuejZ3Z1pZQTA3bzNLV2FoaTJYZHMtR1V3RXc3a3ZGeHR5c1HSAa4BQVVfeXFMTWtXYXVrcXFaUVZkQjV1UFRjWFRPdWwtUk85SHd3eUJBNnhqdHU1aDNVQUt6S09faWVpNi1haEhEWjFvbUlCdVdjeTM5TnJ3MUdYZ0dOSEh5VzdZM29tZXl3enUySmRjOXJDQjhmeWpEZ2hPNG1SblJJV19OQmJkc2hzeWFmUi16ZnByTnAwZnpwR3pqUTB0RkZ3bmlqeFpuTHFFdG1VR182R1A5Szdn?oc=5",
+   "date": "Sat, 12 Dec 2026 13:36:28 GMT",
+   "vu_le": "2026-12-12T14:20:40.323177+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 12, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNam5mVk5QdUpVbDlKbkNPdUJNcWN5MVRudldZRWZzVHdBX1EwM000anFURTc3WVVlNG1XMDhHdFFTOWVkeERVQXBDSVRfTVRnLUxkQ3praFItZ2x0djB3Z2VWM3c5dkc4YnFTSEpZbEhvMURBLVl3aGUtekdieUxoVmNPeHJXSTNzT29lSjZ2dWtIZWpaN0NTQ292b3ZMV0VuLXZuQTJEOWFpY28zSEE?oc=5",
+   "date": "Sat, 12 Dec 2026 13:03:15 GMT",
+   "vu_le": "2026-12-12T14:20:40.323177+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 12, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2NPZ3FzWk9LSjI2UXB4U3RBWmN6OERvUTJLYThTZ0pEOWo3Wk1sMTFaTGVkNUFCMjJQaU50dEVLY09GQWRpVndMa00tTHVlUklZdnc1NVRDY0NFd3dUSmVhTlFnUDVPeVBFLS02YlRjZjJWNUxpNHVRMzljdkIwYW1mNUJnNnAtb29SOVRlWXRNS1JrcnBzazRZY25xYkFMbzl1MjBmUUNQVjU0cnBiXw?oc=5",
+   "date": "Sat, 12 Dec 2026 14:15:26 GMT",
+   "vu_le": "2026-12-12T14:20:40.323177+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic co-founder pledges stock to nearly 20 million children via Trump Accounts - Quartz",
    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ19DUWRwS1ZwbXdPQ3IyczRjQmRaMVg1ekx1OGdkV1FXRDF1ejlkOGlhM3VBLUtpam5HRFBBR2JQNHd4VW1pWHhKZHlnb1VOM1Q0Y1hTaFJ3eGlqZDlvUmlYVW9nRVVJcXNjenQtdEdTZ2s1MUZ3MDhhVGVwVUNiZHJsd3JDZw?oc=5",
    "date": "Fri, 11 Dec 2026 18:44:50 GMT",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT0VwdGZmZ0dDUkJFVk5NSzJBeWlCRTVVQkw3c09IRDhsT1pXQWtndG1CSUk0NmRLSHFqN3oxMC1XcWt5MkRoQjZVUTVfMExLSzlIZmNJMEc1MTZUeEdKdnJyUTVKWDI3RUhMNEZMOXo0V3BZYTVPamNZYy04ZTd2bW1Nc1NaeHdhMDBCNzJBUkQtdl90SlRpTzE0a3hRT1p2ZjZHNUZ0R1NYTnA4SjNLdkVITTRJcG16QnZVSjZ5QWlWVVhVNndEX2VHUlcyaHBJOGZTWll1bmZDaTktbkJrVW44Z1ZWVXViUjlz?oc=5",
    "date": "Fri, 11 Dec 2026 21:16:05 GMT",
    "vu_le": "2026-12-11T22:00:43.207099+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "RNST: Renasant to acquire Commercial Holding in 0.8798-share stock deal - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOTdxeG9nVVVzZEhqNmF1VExUV3lzQ1YwSGpSMzRPWmZ4ZWxiOFdJbFN1UGQxbXBpM1lNWFdEZmptVDlnSFBmNTVjcV9LeXdsd0liZWQtYTFRYkhLZURHVzRGTklnSnNQV0J0TDBMdmhwdk14WVhkdVFIZDhubzBESnEtUUlWX3RUT1Rj?oc=5",
-   "date": "Fri, 11 Dec 2026 21:58:17 GMT",
-   "vu_le": "2026-12-11T22:00:43.207099+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 12, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcFAyUWdsbnZCMlJ2SmhEUjJndjhvYU1FcXdvRVQ2ODl5eUJmRDJmdmQzaF8wS2Q5ZC1Qb3JZMG5CV1l1WHFPbGYxMnRWWmtqUzFpQi10NUVNMWtlT0czQVZNVFVvQUxQaE1LSXVCaEJCb1JSWTdoQlZaVUhWYmp6X0NtNFJOR251U1FNXzQta2RMOF8zajB1eXBmQWc2QV8yaUtiNmxvT2x6amJ1Y2NCZm9xWWc?oc=5",
-   "date": "Fri, 11 Dec 2026 21:04:37 GMT",
-   "vu_le": "2026-12-11T22:00:43.207099+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSTRtOTdPa2NVb28tZ2lEZ3B2NHpvclFRWGUzT2NrTFBlODV5Vk1FR2NPMFd6eHdlWVQzbS1DamRRRG1jNlFzb0E0SWpYQm02eTlUUmZTa3VEakR6NFVUY0VPRjhmbmEwbUVhQmdxTGVCc1hPRWRtc1lfN3RodXFxM3NLQl9uTkptOWktaEtzRDB4VXJMbVNva3VjUHNWMVpVUlhWNlpUN1c5SzlPRGhjN0lJcnM5OWhNOHA0?oc=5",
-   "date": "Fri, 11 Dec 2026 21:06:00 GMT",
-   "vu_le": "2026-12-11T22:00:43.207099+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Hugging Face CEO: Anthropic Went “From Zero to $1.3 Trillion in Six Years.” That’s His Warning on AI Power - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc2VKM3A2cm1JaHIwYVo0UjdCZkpkOVpDVnkwNkxGNVFPRnQ3QjdKbjJ6VmVZNnJhYllfS2xISDVBTmg3T1BIcmVuVXB5akVmWWUzRE4zOE1aUU1BMVBUaWs5eXItcWNUZUpEWmlzNjVaano0RWJWMGVZWGJMMHAweWRCQi1BMUhZRUc4U0FDZEZnLVYtSUFWbDYweGljZ3dJcjhmaXhCcjVfTHlFVzhjODFCaWZVcXRZWUhjX1NxOW90Z2xfcFA1a0hDaHF6VHNZTEVUWll3?oc=5",
-   "date": "Fri, 11 Dec 2026 08:26:15 GMT",
-   "vu_le": "2026-12-11T21:50:35.429850+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Xlence prepares for Anthropic’s anticipated IPO - investingLive",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWpZNzl0eE1FcF9rdURfSDBnQlNDdDlpVFU5ZjhSVFVJX2ZXdmdyTWlOYTRrZXJnLURaU01ldlJRN0Ztb2hxNklTZTM1N1luaDJLSUtNRkxPUXhnMngzeFptdkhkVnN4MS1JT3IwVVN1Zi1WTjIwdzVjTzRWVm5MTHVldTcwdGdQUHFiTA?oc=5",
-   "date": "Fri, 11 Dec 2026 20:14:35 GMT",
-   "vu_le": "2026-12-11T21:50:35.429850+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Shifts to AI Chip Rentals, Balancing Revenue and Risk - Global Banking & Finance Review",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWtQVUF1OVlGTDBLT2gyM0pzaU1lejd2VC1KSEJ4em9VdHJQcFExWDhuY1RreV85VFpTNEVVbF9nMVA1enl2YUllbTNGUlVvYm1MbWNzRm5LT0JwM1JZNHlEU1hsZGtzMFF4LXdIWEFxYW9GUGlFZG9GWTRRQy1CT2IwNEJobnppalF4NEZGUnFUejJRRmdUa0xmZ2hxM1MtdFRB?oc=5",
-   "date": "Fri, 11 Dec 2026 20:12:41 GMT",
-   "vu_le": "2026-12-11T21:50:35.429850+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Starlink AI Signs $250M Merger Deal With Spider Digital - StockTitan",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOWE3ZURCOGNnSnVUaUoxQzUtVUhQY2RSNWRBNjlnellxMEd1Z1l5VTJhSm9OVnZRdWx5djh6aGVCbUNQcmtvc0xreWVxNlZiNEFZalRyT2FGMWtaWkFKLVlqNHIybWhoWlBvRTBaVnZSV1NjWkkxdUdNMU5QS2tucC1KbGlhcm1lVzBwd3Y2NDJxSHJTOE9HZjl3TWZkTE5aM1M0SmladGV1QVRRR29ESmtSTnAwUW1BTlVFaWJR?oc=5",
-   "date": "Fri, 11 Dec 2026 20:55:59 GMT",
-   "vu_le": "2026-12-11T21:50:35.429850+00:00"
   }
  ],
  "erreurs": []
