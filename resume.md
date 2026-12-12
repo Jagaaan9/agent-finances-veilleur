@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43545.79 EUR, jour -0.03 %, mois -34.7 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43782.56 EUR, jour 0.52 %, mois -34.34 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -293,7 +293,7 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.27 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.31 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 4.97 %, mois 5.91 %, prix 54.44 USD, capi 1659869634633, PER 1.9, volume x0.41 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 6.62 %, mois -2.62 %, prix 756.75 USD, capi 969347078004.5067, PER 10.2, volume x1.19 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Waller, de la Fed, dit avoir lu puis « supprimé » le courriel de Trump réclamant une baisse des taux - Zonebourse Suisse
+- [Chine et Asie] Nasdaq and S&P 500 rebound as tech selloff eases and oil prices fall - clb.org.hk
+- [Crypto] A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading - CryptoSlate
+- [Crypto] SOL price on Dec 11, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs? - Yahoo Finance
 - [Anthropic] Anthropic cofounder Tom Brown is giving stock to nearly 20 million kids - Fortune
 - [Anthropic (FR)] Le stress sur l'IA et les hausses de taux font flancher les Bourses d'Asie - Les Echos
 - [Banques centrales et taux] Fed policymakers express concerns about inflation path - TradingView
@@ -451,8 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] MacroGenics: Negative EV Despite Growing Partnered Assets And Emerging ADC/TCE Portfolio - Seeking Alpha
 - [Intelligence artificielle] Fact-check: Trump says US was 'on track to lose' the AI chip race under Biden - WRAL
 - [Intelligence artificielle] Tech Rout Calms as Nvidia Lifts Chip Stocks - Bloomberg.com
-- [Intelligence artificielle] Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow - Bloomberg.com
-- [Résultats d'entreprises] Investing.com’s stocks of the week - StreetInsider
-- [Crypto] AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 - CoinDesk
-- [Anthropic (FR)] Anthropic en hausse alors que les banques de son introduction en Bourse s'apprêtent à entamer le suivi du titr - Boursorama
-- [Bourse de Paris et Europe] CAC 40: La Bourse de Paris en hausse, soutenue par le luxe - AB
+- [Intelligence artificielle] Wa
