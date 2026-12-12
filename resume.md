@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44743.28 EUR, jour 2.72 %, mois -32.9 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44732.05 EUR, jour 2.7 %, mois -32.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,17 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] OpenAI Reportedly Eyes IPO In First Half Of 2027 - TradingView
+- [Marchés mondiaux] Wall Street Tech Stocks Bounce Back As Oil Prices Slide - BusinessToday Malaysia
+- [Bourse de Paris et Europe] TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com
+- [Banques centrales et taux] Goolsbee dit que la Fed pourrait avoir besoin d'une position plus agressive sur l'inflation. - fr.qz.com
+- [Chine et Asie] UK downplays China’s suggestions of new military ties: What that means - Al Jazeera
+- [Intelligence artificielle] U.S. Lawmakers Blast Nvidia Despite Its New Move to Fight Chip Smuggling - SupplyChainBrain
+- [Résultats d'entreprises] Weekly Equities Outlook: Oracle, Micron Technology & Nike - FOREX.com
+- [Pays émergents] Calamos Emerging Economies Strategy Q3 2026 Commentary - Seeking Alpha
+- [Défense, énergie, matières premières] The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock - 24/7 Wall St.
+- [Crypto] Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington - Yahoo Finance
 - [Anthropic] Attys In $1.5B Anthropic Deal Say Other Firm Wants Money - Law360
 - [Anthropic] Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle - Yahoo Finance
 - [Chine et Asie] US Probe Traces Nvidia Servers Routed to China - Briefs Finance
@@ -453,14 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] The Fed is raising rates as America loses jobs, trapping Bitcoin in a different kind of bear market - CryptoSlate
 - [Anthropic] Daily Digest: Anthropic co-founder Tom Brown donates stock as company raises 'catastrophic' AI risk assessment - The Business Journals
 - [Chine et Asie] Oil prices plunge as US House votes to curb Iran war, Netanyahu ousted - China Labour Bulletin
-- [Petites valeurs en croissance] 2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027 - The Motley Fool
-- [Pays émergents] Top 12 Bank Stocks To Buy In India December 2026 - Samco
-- [Pays émergents] CORPWATCH: Russian stocks sink to three-month low as oil slumps - IntelliNews
-- [Crypto] Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027. - Yahoo Finance
-- [Crypto] Arthur Hayes Altcoin Bets: Risk Doubles on $10B Fed Plan - Bitcoin Foundation
-- [Crypto] Bitcoin Looks Like A 'Nothing Burger,' Says Analyst After BTC ETF Inflows End Six-Week Outflow Streak - Yahoo Finance
-- [Chine et Asie] Wai Yuen Tong data breach may affect over 427,000 members - China Labour Bulletin
-- [Chine et Asie] OpenAI Opens Its First Mainland China Subsidiary to Feed Its Hardware Push - أراجيك - Arageek
-- [Intelligence artificielle] “Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power - Yahoo Finance
-- [Résultats d'entreprises] BofA raises Humana stock price target to $538 on EPS guidance beat - Investing.com
-- [Crypto] Bitcoin falls nearly 7.5% in a week as death cross puts $37,500 in focus - PrimeXBT
