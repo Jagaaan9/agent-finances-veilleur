@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T12:00:38.276087+00:00",
+ "mis_a_jour": "2026-12-12T12:10:35.187082+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44241.18,
+   "prix": 44235,
    "devise": "EUR",
-   "jour_pct": 1.57,
-   "mois_pct": -33.65,
-   "volume": 39.79541457,
+   "jour_pct": 1.56,
+   "mois_pct": -33.66,
+   "volume": 39.85978861,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les investisseurs ont injecté 769 millions de dollars dans l’ETF Bitcoin de Fidelity avant la hausse des taux de la Fed - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fellFS3RuVmRLMXFqN0tFc05PYlI4VHVIcjJKV2duNzhvTzZlSVR4VDZTZWtieEZFbmk1cC0zTEQ1Q1FPekVYSTRBeGJNdEZUeWl5UEEwU3BFSUkwX3ZQU09rYXFKeVdxRDMwQUNPQzVfWS1T?oc=5",
+   "date": "Sat, 12 Dec 2026 10:26:45 GMT",
+   "vu_le": "2026-12-12T12:10:35.187082+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI sets up first mainland China subsidiary - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
+   "date": "Sat, 12 Dec 2026 03:13:23 GMT",
+   "vu_le": "2026-12-12T12:10:35.187082+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "HKEX options are now available on TradingView - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tOUQ2R25HcTdYVDU2TmJSQWVBOFZRWUZ0LUZWVzcxeGlxekRQV3dhSmtOcjFYdGltUEJ1UGdLMTN2VkxMekJ2VWZ2bWxJOTZFUl9PLTRtcTA3amxDNzJWTnBWVUVXdFg0UDRfS2RMMFZaNXdxS25jYjcwSjZ1TFU?oc=5",
+   "date": "Fri, 11 Dec 2026 14:14:36 GMT",
+   "vu_le": "2026-12-12T12:10:35.187082+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Silicon Valley Acquisition Sets Dec. 23 Vote on EigenQ Deal | SVAQ SEC Filing - Form 425 - StockTitan",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS2dxaUlOMFEtcTgyaTdieXVOdEFycXI2RGhDbk1KSWtQbFh6ZU1vNUItejFKU1kxU2tQTzlZNzB3Wm9IU3FCWUZLRy0zbjVESkVudExPNlpFT19PSGctM3VUOW4wVjlrYm5ZSjdEMG1ReGtZbGR4MTkydm1MTllIV2dmeVFvSUVqcWFnNDVYRURaWEpaS3E5V3o2NDlKYWplRmtndDJ4UWp3a25PbXF3OGkzcjZqTEp4TlVoRlNLdjVTSU1ESHRQSGdCcw?oc=5",
+   "date": "Fri, 11 Dec 2026 13:30:35 GMT",
+   "vu_le": "2026-12-12T12:10:35.187082+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Stock Market Week in Review - 12/7 - 12/11 - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRHFVYlN3NFNhb3FuT2c3RGM3UmwzSngxcTRueWxSUWJ6cXNJX0Y5cTRzT0ttMVFwbG9kNUdZMm1QdFM3MUQ3UXlfNTJ2Z3NwdkJhRkx2Vl9oc3BlU25TQmJycWYxc0xVT3BlWkN5emFaVUZUT2pxMW9GTm1ObDB4RWRvTXY?oc=5",
+   "date": "Sat, 12 Dec 2026 12:02:25 GMT",
+   "vu_le": "2026-12-12T12:10:35.187082+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcmlNcFE2ZFk3SzJvZ1BtWElQR3dkbTlMNk5fUko3cGdycWI1UnZRbGVaejQxSXBxNTVhR2YyWFkxVnlkTXhFUjZYWFBaQzFJNXNGb2xYY1Atejd6cUJvYzNxeDQ5b29wZkhQelgwYVJfSExnTWVWSVFVeDJGdnNnWERkeGZBWkFCekE4Tkk2b1NsbERvVFE5Y3J1ck1pRHJmWGtob3BhTU9tMHh5bzl0akFuUFVmZ3VvVVdBUU13TkNPSmtlb2J1NXlfQ0s5aTVnaExISURLQTAwamhTVHdZ?oc=5",
+   "date": "Sat, 12 Dec 2026 11:39:56 GMT",
+   "vu_le": "2026-12-12T12:10:35.187082+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 12, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFZpdEw1M0ZvbjBZOV9YUEVyRDdDSVFUdFVBUGdQcEh2dTY5azZSSlc5TmFhUHN6bE5LSWlnZXY1a2htQ3dOTUxubHZpYTBPY0JBUEx6MFhFTmIzcjZ6VW5mV1AxS2NoVkZsbWxHaEE2UTNmWnpVQmRIUGxKQ3FNaS1BajdBZHAyOEU4TU10VzI3WGdZQmhHc0lGQ2U5c0EwS0xJclVPNWdGV1lIanc?oc=5",
+   "date": "Sat, 12 Dec 2026 12:03:05 GMT",
+   "vu_le": "2026-12-12T12:10:35.187082+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQ0lySlU5UUVYbEt6cmJlREdMR2tSWWpqSkpYS3RPczBpTVdRSUJxYV9yQ2dUZ3ZpZ0xoVjhvY29WTmpOZ252YklNbmhWVFNxbU1UeGhqcGJCbFVySENwV0NzakdpeVQtLWdycThxd2tJVXZsVHh2YzZkUmNTYVdDbnNZd3NXRjk0NDBTbUdvamd1c0dTbHQtNE1yWlJ3eV9XUGp2YkF2eGtWOVBYWXVGZUdHUHdzLVVMT1hQSWpUZFdoUDJnQ1RqRmp0eDRmckFXY3Y5RlRXUFk0VVBYR2hvRzE5TUh0UDc5NmtNYkVTenpRdGdKTWdBMld0a2s?oc=5",
+   "date": "Sat, 12 Dec 2026 11:55:00 GMT",
+   "vu_le": "2026-12-12T12:10:35.187082+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbG9QVy1YbDl6M1BPZUhzcnpheVJJQ1liWWo0dlA4d01POWtPN1NPMzA2ODh5NndHNzNsTWhIRUVIZWMyblQ5QzN6SVRoTGQyNkxaYjhtR0xnVExsaGwyWmJKdkRiWmNSRzZrSDJfY3dqMjVPbF9vb3FoNmd5Vkd0R2Vzc2xoV3U2ZlhidWo0TTBfNGlhRlRBS3BtZ01jZ2N5dU9mYms5bTl3MlljZ2c?oc=5",
+   "date": "Sat, 12 Dec 2026 12:03:03 GMT",
+   "vu_le": "2026-12-12T12:10:35.187082+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "MiniMax keeps M4 public, opens limited tests of a stronger AI model - Crypto Briefing",
@@ -6447,69 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSFZwbVFsY0wwTnBCSWNsSmszM2dMMmVGWkVEay1BRFU4Y19wZzM2WGh6ZDRWOUFZdHVNdDVQa1VlMjRDMThMVnk0dzhFUmFPbXd1d3lDV2ZTaWdlVzk0N2hxR3paLUNjZTFJUVJpQ0hCQUpHcjZncWYxZzVtMTlnaWkwOHVPdjBoYjhRc19mb01uek82eEdNbmtoWXRacFhKeEw3V2ZReUlOV3hhS1dqV3k2S0g?oc=5",
    "date": "Fri, 11 Dec 2026 08:10:03 GMT",
    "vu_le": "2026-12-11T20:10:43.316214+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Why the Cryptocurrency XRP Is Down Today - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzFJci01bTFKUDNWNFdoSmhXZXBsT190SUtpeHozWk5jRmVxV3ZSbjJBcHNCY283YjVNM2xnOWpZbVhMVi1ET0NLQ0tvM1lXbEwxZ2VnV0R1YUNDV05lN2xWc0l4Uk9MMzRfZjd6UWh2UWhxdEVwS0FoZVh3YnlibnItS3J6ZHRmbmZ0Z0thaTUtVEJEckh2RDNnbjZQQWs?oc=5",
-   "date": "Fri, 11 Dec 2026 19:50:01 GMT",
-   "vu_le": "2026-12-11T20:10:43.316214+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI dévoile GPT-6.3 Astra afin de rester dans la course face à Anthropic - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcWxtMV82U0JIUkx1eGVuUm1ZdU9FUURULTFZWmZRTi1FVW43ZS04ald6bWxyeEJnQ0pnR0FhOTNTM3dRSUo4ZzdzbEFRU2NiT0ktZlJlRkppRnY1ZGJVTnBGMlVKMHB5Y3B6U2ZiNVNtRDJXVFR4MUk0Z19LNExYUlF3TkVZV0pOTEVpZE4zanpEVjlBLXJfVWNBanQ1Q3ZWM2FURFBjSkk2TjNXUWJ2dDFRTHNYR25UZEpSbkNlZ0p0Q056R05VazRmUllSOTJsUHJSM1ZyZThTSkw5M1RWenFDdXFmTGg30gHuAUFVX3lxTE95ODAwT1ZBdmt4UUpFS0ZrUDd3MHQ5d21ud1BodU44aFFEZ2w4a3hocE9WTHNJeVlOVUo3cFVlUnlxRFVJM3gyUWRxeGRjVmdnWVNCWFNvTUdFZWFmOFlDajVxekJqMHlDOW5yMFI5RjhXa25sVFFaRFkwT1FTdTB5OGlYX0xKNkJydmY1eGg3N3dNZnB1RWdZdUI0N0J6X0lucGoxVEJUN1BINHRSU2JhRlN1NkZwbmRURnBnd2NVNEswRWg1bThpeWQ0MlFUNlJpalgtSWdMWTFXU1BiVUlwLUNxUGNSZENGcHVYbGc?oc=5",
-   "date": "Fri, 11 Dec 2026 19:49:10 GMT",
-   "vu_le": "2026-12-11T20:00:41.095238+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Chinese AI Firms Eye US Nvidia Chip Rentals: WSJ - The Defiant",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcEdDSXNPVHZEZnNoS0ZRNXRMYS00OHNFdUNmT1NrZkdiTGVhLTUxYzl4a3FTY3Z6a2tyR1JzcjFVQ0xTRDFjelhMcHZkM1V0NXQzeEVCa3hDYnRfZFM2TWdhZlg5aFRfeVVnbE5LN3dqMHJRYk5hWmhxemRKS2p2UXlSOFlsckRZ?oc=5",
-   "date": "Fri, 11 Dec 2026 19:54:08 GMT",
-   "vu_le": "2026-12-11T20:00:41.095238+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock looks overvalued after record IPO, Motley Fool says - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5icHZXeDZ6UkZQV3VBcUQ4RzJxdVlKNWlTcWlXZU5od09jNzAtWU82YWd2YVRCRjh6NjYtVXcwVE1BVUhkU3d2cHM0UUxDRVRCMHdYazhIR0hTTXFpcEFkYmh6Z2kzd3NnV0JNNjhkcXlfcVI5TnpSTXBLMA?oc=5",
-   "date": "Fri, 11 Dec 2026 19:14:06 GMT",
-   "vu_le": "2026-12-11T19:50:37.177556+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "MacroGenics: Negative EV Despite Growing Partnered Assets And Emerging ADC/TCE Portfolio - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa2RMYWMtc3kyNW9PUnhKLWtNR1FYelZBc1p0Y1NVU1FwdFhWbEVzZTdWQkcycEVua01Ncm9nRDhCTWYtU1pRQmZpS2VFX1c4V0E3blNzbW1fSVlhWVc3ZGhCUEhmRnh2bDBieVg0QnNaeFZyUVcxZFJUNm9CVDhwcXFDeDhsU000NExuNERmZl9mOWN1RzA1WktlMnJRRGJJSXNzNlJCOFJ3LVd0UDN1bzBjMWVMRXpfNHdKRndrM0t4TmRxdFE?oc=5",
-   "date": "Fri, 11 Dec 2026 19:48:24 GMT",
-   "vu_le": "2026-12-11T19:50:37.177556+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Fact-check: Trump says US was 'on track to lose' the AI chip race under Biden - WRAL",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbk50TEpBczNLdnNfME9GazI1VF9XSXNzRHVhT1RJVWU3UmVLWDVRbTRON1doLWRhV19TTUVmanhhX0tfQS1nSjFVTTlxWDFXLW42UnVoQzhkQTN0RzJoMWtlV1h3cG5CZV9nYmlnb3ROTGxGX2ZwRDBGcV8ya2ZPMHdwNnBfb3o1eC0xTDJwczdCdw?oc=5",
-   "date": "Fri, 11 Dec 2026 19:37:35 GMT",
-   "vu_le": "2026-12-11T19:40:36.830162+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Tech Rout Calms as Nvidia Lifts Chip Stocks - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHVpbXNWWFF4VnIyVmNLVnVpbDZaUzVDRVktdmVKOE5aN2hVUUtvbTBMX05fRFA3QVllZ1lOVFFiLUdrVUhRSW1MZnlPSmYtQUtPZjR4X1BFdzlLdDE1dWFmcWdCODlId3d4SFJOTDNMWTZLSlhoTVZqQ0pJOVpsaWpObjZvV0ZYdmtEc21rSDJpdlZWWTRUcE56Z3pfZw?oc=5",
-   "date": "Fri, 11 Dec 2026 18:11:46 GMT",
-   "vu_le": "2026-12-11T19:40:36.830162+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Watch Nvidia Tightens Chip Controls, AI Safety Warnings Grow - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSEI5dng2ejhRNEZMVjl5dzFmSXV4RjF4aGhTMUY4SFp1bkVHNHN5OS1Sb3R6M1VtdFZMbmhaeEoyVnNxMUktMTY1MzZGTDNNZzExZF8tc0tUMFp1NC02Zkk2bkxQV0NTM21iZERBckZDanVYanl5TTdqcFJKZDNVek9NX09kOHc?oc=5",
-   "date": "Fri, 11 Dec 2026 19:38:03 GMT",
-   "vu_le": "2026-12-11T19:40:36.830162+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Investing.com’s stocks of the week - StreetInsider",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcU01QW5DcTZnM1J0LW1HbnoyaEJsMHZiNmk4VlZhdk9wRElxZDg2dGtlTDFmRFFFa2hqbjV5Sm4teWRLM3h1LWpmOTZQendqQWhaaXZlNzE1UXl2XzNDcEM0ajhCMUYxY1JXd1Q5SEdFVFdxLV9RM2VfeEJsMENjbWhZVXdQUlQ4QnM0bFlZMS1QSHJheGppeS1MY3o?oc=5",
-   "date": "Fri, 11 Dec 2026 19:32:54 GMT",
-   "vu_le": "2026-12-11T19:40:36.830162+00:00"
   }
  ],
  "erreurs": []
