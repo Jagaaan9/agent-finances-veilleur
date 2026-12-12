@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44262 EUR, jour 1.62 %, mois -33.62 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44260.62 EUR, jour 1.62 %, mois -33.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You) - The Globe and Mail
+- [Chine et Asie] OpenAI sets up its first mainland China unit to run hardware supply chain - MLQ.ai
+- [Rachats et fusions] Globavend Advances Malaysian Expansion With Two Acquisition Deals... - Quantisnow
+- [Pays émergents] Fed hike: domestic buyers, resilient consumption, solid growth to cushion Indian markets - MorungExpress
+- [Crypto] Scaramucci says Bitcoin may drop into the low-$30,000 range - PrimeXBT
 - [Crypto] HYPE price on Dec 12, 2026 at 6am EST Crypto Prediction Market - Robinhood
 - [Crypto] Crypto’s Next Bull Run Is Being Built While Market Watches in Fear - TradingView
 - [Petites valeurs en croissance] Capital Southwest: 11% Yield With A Powerful Growth Engine (NASDAQ:CSWC) - Seeking Alpha
@@ -457,10 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Did Air Defense Contract Just Shift Kratos Stock Investment Narrative? - Yahoo Finance
 - [Anthropic (FR)] Anthropic rejoindra les poids lourds de la technologie au sein du Nasdaq 100 le 21 décembre - Zonebourse Suisse
 - [Chine et Asie] China blue-chips head for weekly loss as AI jitters hit tech - Business Recorder
-- [Pays émergents] Indian equity market outperformed global peers in November - Multibagg AI
-- [Pays émergents] A Nifty rebound for India? - The Star
-- [Crypto] SOL price on Dec 11, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Stocks rise after Anthropic IPO pricing sets stage for blockbuster debut - DD News
-- [Rachats et fusions] RNST: Renasant to acquire Commercial Holding in 0.8798-share stock deal - Quantisnow
-- [Petites valeurs en croissance] Mitsui Fudosan Retail Fund Investment (TSE:8964) Stock May Be 37% Undervalued On Cash Flow - Yahoo Finance
-- [Bourse de Paris et Europe] Les Bourses européennes ter
+- [Pays émergents] Indian equity market outperformed global peers in November - Multibagg A

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T10:20:40.073562+00:00",
+ "mis_a_jour": "2026-12-12T10:30:37.829202+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44262,
+   "prix": 44260.62,
    "devise": "EUR",
    "jour_pct": 1.62,
    "mois_pct": -33.62,
-   "volume": 34.74238208,
+   "volume": 35.09438676,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You) - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUks2UkprU2poNVNYZTJQMGxJSVpqTnNkTVNkNUE1NDF4VnRDNEZieHBnTHBIeUM1MlNpRk01T2pjTkIta3l0QnlTR1h6aHd2bWpXVnQzQmxQcTRqTGFNTXcxbnoyMkJVN21iOWNCa0R2eUZJSTlMb3VpcUg0VUlSTnloQW1Ta2hGbU1GWGlveFdLemVyRGdUZzlYbi1JNG9RazRCanA4YjdrcnpTaktPdXhYTDhwM1B2dmY4VW00WUJxMTMyWmxYT2JUTFQyMVVNNFZfX2dRUTA0TzlPTG1fbzBpQkZwbUI4TXdIZWpJZzlRTVNrdXJXd1lwWnZQZVpoMGlLaFJpamU?oc=5",
+   "date": "Fri, 11 Dec 2026 10:33:16 GMT",
+   "vu_le": "2026-12-12T10:30:37.829202+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI sets up its first mainland China unit to run hardware supply chain - MLQ.ai",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWjA3Qk41TTZPMVdyUVQ3SzJvWll6WFRWNk9QVEpxb29KNlNxRzIwRXgxOFNWT0NiMnpWYndqUWRPZzZGcFJUd0x1OTg5QjRaNGVsQ3UtVzM2T1JqT3ZkSUZGSVZ0bC1mZ1A4ZWU5eXRzekhZMndNTVBvR0pqMzJkY0pxTTAzdmhZUHBqeTNlWkdVSFRjSEgzZE53?oc=5",
+   "date": "Fri, 11 Dec 2026 10:42:30 GMT",
+   "vu_le": "2026-12-12T10:30:37.829202+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Globavend Advances Malaysian Expansion With Two Acquisition Deals... - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWG1EZzZlRTBSTVNzZHlFTUxMMnhtNHd2ck92eHh0Mks4RUpyRTQzOHFtWUoxT2lDMFdPVjE1bGR1NTJqdm90VGdEMTFWUUtSUVpncndqN2wzc3B4TENvaGFqaHVDWFAwNEJ1S3JiU2JHMlNHRkNrTFRLQnhpcW1sU3g2VmdIWnZmdUxGZHVXTmFyY0FyUU9uZG5VQkhqNnlUN1NlUVRoX2VGb2Y2T1hkejFFdmw?oc=5",
+   "date": "Fri, 11 Dec 2026 11:51:01 GMT",
+   "vu_le": "2026-12-12T10:30:37.829202+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Fed hike: domestic buyers, resilient consumption, solid growth to cushion Indian markets - MorungExpress",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUlB5b29DXzJLS2NqTHI1WEo5LTdTV3JfcDk4ejA2RWxyR3dNamVIZC1YZEFPbU1GVFZBTVR2NTVNQ01STlQzSjgtVUUyczFaOWFiak5WS19WYTBmLWkxUmhNcHdzVFJhYkFwLXBvRUJKTzBPTlVoUmdHM0xpOThWd296X3hJMW5QNS04cTIyQXlwdEpTcWhQRFFwbWpFQXpBMjNfWXZsTThWWnN6d184T2t2QktuUQ?oc=5",
+   "date": "Sat, 12 Dec 2026 05:16:49 GMT",
+   "vu_le": "2026-12-12T10:30:37.829202+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Scaramucci says Bitcoin may drop into the low-$30,000 range - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzhEVmdHQjRzZVZuZGNYWXlqdjg5MUo0N1dtOHRZMWZlR1dNeHd3WkV1VEp4Y0o4bUpaYXRWeUI2azR3eDNVU3dJWG02V0tmZFdORG9xcVVlRkV1cjI3ZWdSb0U5VnhzNGhOVDlVTzhzdmZvLXYtQkZ4aHJGblFGUTJiZ1FhRTFINWlFVw?oc=5",
+   "date": "Sat, 12 Dec 2026 10:02:10 GMT",
+   "vu_le": "2026-12-12T10:30:37.829202+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "HYPE price on Dec 12, 2026 at 6am EST Crypto Prediction Market - Robinhood",
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaDEwRzg1WXRyLUpLeFRKNFJmbGJhaURlZWRmWEY5enk2bmJnb0daY3RTSjZteXVFQTA1Um9Dc1hhWGVDOFdpdmxkaDV1UTNWZWpaNnpwWkp6UXVhUG14MzBuWFZ0ME5od3RUeDR5WDFraFJiR1Ixc00zdXBEUm91ZV9UdEcyWmtCZ1Y5NXJrZGV3c0Vja2Nad3hRemIxTXJxU2RZYW9pN2lmQTE1aGkw?oc=5",
@@ -6474,41 +6509,6 @@
    "titre": "Stocks tumble as investors shift away from AI - NPR",
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ0hqSmE3c0hBZVNLWEtLZWhYeU1IU2FBUElNNnNoTm03NXpZeWJzejk5d21Qb2dUMGpOTE9Zd0xyejhqYTRtMS0zd2E1ZGp2TWpIRU55alZXZTFKNDRaa3lxaFlUZlJidUpCM3pRWDFkWVgwNDdwdUVfY185cUNrS0NIM3pFc25Pc1l0aHpnSXpCaDc1?oc=5",
    "date": "Fri, 11 Dec 2026 09:41:03 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Axon Enterprise vs. Synopsys: Which Stock Is a Better Buy for 2027? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDV5aWh2VEZxZTVrQnd1WU1wZnFvZXdWMWdUTTUwZGxKY0tzSF8xWnlDX1hCQ1BBZlM5LXR4dC0tam4xTEZVWkZaWm9yZFdXV3Ezb2NOOXF3cWM4QmJ4cE93dEZnOVBCX2RkRnFLTUpvQUNNbElJbU9kUWhyYlk2bTNTRTExWDdLWmFuMzBXbHA?oc=5",
-   "date": "Fri, 11 Dec 2026 14:23:00 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Elbit Systems Ltd. (ESLT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxd0JPWnRUYkVpeUJHTUlNdExrWnlOcFlYSEZvS2pPQTdqRTdOeXhFUUZwaEhEMTktbGMwNlRCTVVZd2ZpcFdZelBXdlFxT0dFa0E?oc=5",
-   "date": "Fri, 11 Dec 2026 11:21:49 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "CAE Inc. (CAE.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3dEVLTVMwdThDME9Bd2NkcXBKbkxPVzBlbFRMODhzYXJab20tWms5Q3I4cnNKMzVuajcwNTJLOVhHZkhmUlUtdnZ3aV9mQ1B0Q3RTXw?oc=5",
-   "date": "Fri, 11 Dec 2026 01:57:32 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 11, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUVZLVl2UkdWSkZBcGF0Wmx5N3lLR3BuZmpnRUpKSHpBNEZGSU9nN0xDb3hJSWtKcTRiS3NoNEM4SHFidW1YMUZod3dySHZuaU9vZ0NJcF9RUGFhakxHQlFEN3IyZXlWcWtfaVNxdkdrb0NyRXRDQkZMbmlrMVl2Z19tbGpjZklPQTZYNTdxWDluT2hzM3pFMGhHaTFNcHBuNVN1Nnd2QUdNRm5tVGc?oc=5",
-   "date": "Fri, 11 Dec 2026 18:09:53 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "ChatGPT Predicts Ethereum and Solana Prices if Crypto Enters a Bull Market in 2027 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMktFeVdGb3dPd012YlNzV1V6TjRhMDRjV29vU0hrd0R1dl95ZU56ZGVFdDd4SWVoTE9vZFRrWVplY2Q4R3RaeWxlX1Jvc25ybTN6b2tQVUxobERnZ1ljS1VjY1A2aldPNk5ROWh3RkJ1R05UWHNNdDktNXZ2NG1CRVpyQVU3R0dkSTZWZDNTcVRaLXYtS0owY3Z0TFYzLUJ6eXRMaGtXOGZCYV9pTS1ITkkzd2Rfd1JRVEQtdUZvc2hOT0lyVV9yZmRTQ3RyYnJOWGx2YjBrbGU?oc=5",
-   "date": "Fri, 11 Dec 2026 18:07:00 GMT",
    "vu_le": "2026-12-11T18:20:37.659260+00:00"
   }
  ],
