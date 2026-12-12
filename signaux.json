@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T06:00:36.920021+00:00",
+ "mis_a_jour": "2026-12-12T06:10:35.952830+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44047.08,
+   "prix": 44043.93,
    "devise": "EUR",
-   "jour_pct": 1.13,
-   "mois_pct": -33.94,
-   "volume": 17.75535642,
+   "jour_pct": 1.12,
+   "mois_pct": -33.95,
+   "volume": 17.78273316,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China blue-chips register weekly loss as AI jitters hit tech - Business Recorder",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVpWRlVhZFFNaFMxVmFSempPMW5HMEM2OWU5TlRHQWp6SldXNWdPNFlwc0hjRjJSTWJfdkNVY1g5c3ctMU5WSXBwMlJtazhkdVBSNVktSkw0M3dUQ0hPWnl4R3pseHVMcnBsRjR5WWVjdlpUaGhmQVBWZ29oenMyNEplVS1mT2Fac2QyNVpoa2JSVEcyVWU2emhiZnVWb29ib2fSAVZBVV95cUxPWjFSVElxZEFWZnphb1dEMEJrZDhGU096elExUWwteTI2MG5ZeWdDWGltc1BfQ3h0UjJVcUNkdXVWZVVjVmtXRXpaWnBoVl9Ra0dLbC0wZw?oc=5",
+   "date": "Sat, 12 Dec 2026 00:56:16 GMT",
+   "vu_le": "2026-12-12T06:10:35.952830+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China industrial CT maker Limab Precision completes multimillion-yuan Series B, with nearly ten listed-company controllers investing - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iS2d6LUMxZm0tY09ZNTRpWDYzZXFqTzVBREliZWVvNm5XZXRBYjVhNTl3LVdROUZoRENMNzFveVBPWHFMb1k1dFNKbVc4M0lSWjUwR21sMzhwVFl2aGxQSVJNc2FTM1dManJfSjBwd3U0c1ItQWc?oc=5",
+   "date": "Fri, 11 Dec 2026 09:35:00 GMT",
+   "vu_le": "2026-12-12T06:10:35.952830+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 12, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNDdxTWs0Q0JPQzlQM29pUDhNOTZWeEdnZUVseWxnZHFILTh4Y200MHN2cmZTSm0zMXZoTElFVUdkTTBlc1BNZ3duM0lOMTVPWlFSSkJfQ2xmZ0FIaWd2X3FOaDlUYmpSMzlaQjdQa1FHSHNyYlgwNmJMRl9RZnJmbzZvUFo4R1o5dGFqQUR3UGtSYTNRTnlIS3ZUSC1qS2JScmEzLXhYanZCX1Q2WlE?oc=5",
+   "date": "Sat, 12 Dec 2026 06:03:52 GMT",
+   "vu_le": "2026-12-12T06:10:35.952830+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Robinhood Crypto Trading Volume Nearly Halves as Prediction Markets Surge 117% - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNandfcTVoVm9ZMzI1b0pkQ2lQekFMZUNzZ2Q3TllpMDBpdXpQUHVZZEpXcEdNM05QZ1VYLUhISXZvb0FueEtXUWhuSUdwekZna0ZreEx5TW5KR0Y2QVZsRi1JY21lLVhiVUFFLUVrVWE4YjFwOU5sVlU5VndtT0VEcGRFWHV6Yk9vNHNnLXZlRmdVeTd0eHZoRER0aEMzMjg1UUxNVWJITFg3UlBQRmxMdWhn?oc=5",
+   "date": "Sat, 12 Dec 2026 01:30:00 GMT",
+   "vu_le": "2026-12-12T06:10:35.952830+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1JkcWsxMlhrazVFNTFnTDFzRThCOFQwSE91UUlVRnpMTU5HVGxKbnFrMGhXUGJveVNKeklPcDFQaUNzVl9SVTU0V2doSXJtOFpKV0JQaW1lc0czMFp1WU5qQVMtWVVKZlI3clYwWHNNOWhMZDlpemdZRTE5MkVIYTlhNFpUUkJkbXpxMkJMU3p5Sm5TSFpIV0JpYzNKNk1ZbzBoLUZzZ1FqLW5ZMVE?oc=5",
+   "date": "Sat, 12 Dec 2026 06:03:50 GMT",
+   "vu_le": "2026-12-12T06:10:35.952830+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Set for Wall Street's Verdict as Post-IPO Doubts Fade - Yahoo Finance",
@@ -6474,41 +6509,6 @@
    "titre": "International Biotechnology Trust holding KalVista agrees to Chiesi bid - Proactive financial news",
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYkFnaTFSRWxqTEx4b1JKaFZBWHlwb1AtTXVRTkhVa09SVTJibUpEeTJkbEw5MVNMMS1fYVpNVHNaWlE3MU1hemo0ejlPOWo1MlJqS1ducHZFSTBjQkJSUTJZWV9tTWw2VW9LNTlGMzd6OFhNNUJrUm9kTkoxT0J1bXhVZm96dl9yZ01sTVVRRXUzeWxDb2l4VEpVYjA2SXVTeXl6UTdvWW9Fck04UmFDSU1fZ1BpZDAxTmxQQUFJRTkyRHZrS3otb3I1bElVUEFlNHA2OEtXbmxyUQ?oc=5",
    "date": "Fri, 11 Dec 2026 15:30:00 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Kamada (KMDA) Stock Undervalued Right Now? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZzB1OFkxRmVzMkU0RWhwRGhZZmpOY0pMVEprQ2podE5BMmxHQ25xWTM3RjFJM3NOeWJVcF9JbE5mU0Y2TlhuTXQ3amZnSWNlOVk5WExoUmpmWk16X2UxbG1SQXNvRDk5N2tpVXBiQXNfVkVWendISnU0emRBR2IwbUZNS1BIMnRfY0JTdExwSDZXdUt6aGFNbEZRNHc2Qkk?oc=5",
-   "date": "Fri, 11 Dec 2026 13:40:02 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Japanese SMEs Emerging as Key to India's Next Phase of Industrial Collaboration with Japan - https://www.indiagazette.com/",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOG9pd1YweTVRMm9GTjZIM04xTmx2TmxWVmJUdDlzejk1TG5seWc1SHdjRUI4MGVoUWlJLUdGUklFQTd4NVpiTW56eXVubHlHWHBWYXZuUVFhS2hhdUpheldzal9zVVI2a2I0VlpMM2V0MW1HVmdiLVlDdEdKUkJiZElrRWgxMDFQcUhKSF9hT00xNzltS1o5ajRIeVQwaVRxTjlYWXRJaDdHMkU5ekFFRXl6S0xjaXdITThzaEd5WVJkNGFBSnlCOW9lNUU?oc=5",
-   "date": "Fri, 11 Dec 2026 05:14:00 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Defense And Aerospace Stocks To Watch And Industry News - Investor's Business Daily",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORjd0emVpMjhDLXNuUjJCZzZ0eXM4NjhrZjNrdTVZTU9yTjBBUHdKQi1tNFYzbFBjMEZvdmdfZ2tyTHM2bHBMRWNmeUFlNnY4a1pnWXozYTVyRFVZOGpNYm1WM0NuWmN4ZUZlbTVKcnZmTDJBcUYwV1ZORmdUZnkxVGE2UFA0d3BkemdKak13bVk?oc=5",
-   "date": "Thu, 10 Dec 2026 17:24:00 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "U.S. stocks plunge but bonds see no buying interest; Bank of America: Hard landing risks remain underestimated, crowded defensive stocks may face catch-up declines - 富途牛牛",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOazVsaUUtOWV0VjVvc2djcVdOZFJjTnB6Vk5xRWdFR2UtR1lYQkw1blJBeXBFQkgyclNYWGJmWlRWNXFIdUxRdDhwTm5EaWQ3NEFES2tJbEd2emdkN3diMnhjZFh4Q0EwZmhwNVhZbzlSamsxSUVyZXgybHZjMFZkWkNEZ0pmUmF2OTBDaU5xbDROSmhicndjYUt3SzQ3dw?oc=5",
-   "date": "Fri, 11 Dec 2026 10:21:00 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Market Breadth: Looking Beyond Bitcoin's Price for WHITEBIT:BTCUSDT by WhiteBIT - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaEszY0ZNbU5yU2xVQkVTakJGeGQ0b1poLTFLTVRiRE9oY1lIQ0xUU0RQRHdTRW9RR2FRX2ppZFJGVjlvWkRwLU1EcE5VeFlSVS1MMUFHeVB6elhIN0huS18wWFR2dmZCZ2h2RGp5Sl9yUFRwZVFhQUxyR0JNY0piUHNVSzRfWlZ6REdjZEVUbHV5Q2ZxcENOT21vZ19pUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 15:15:03 GMT",
    "vu_le": "2026-12-11T15:40:36.686264+00:00"
   }
  ],
