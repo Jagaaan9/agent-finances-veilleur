@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43514.58 EUR, jour -0.22 %, mois -34.03 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43545.79 EUR, jour -0.03 %, mois -34.7 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,14 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic cofounder Tom Brown is giving stock to nearly 20 million kids - Fortune
+- [Anthropic (FR)] Le stress sur l'IA et les hausses de taux font flancher les Bourses d'Asie - Les Echos
+- [Banques centrales et taux] Fed policymakers express concerns about inflation path - TradingView
+- [Banques centrales et taux] Les responsables de la Réserve fédérale américaine (Fed) s’inquiètent de la trajectoire de l’inflation - Zonebourse
+- [Rachats et fusions] Poundland administration: AlixPartners seeks rescue deal bids as 11,000 jobs at risk - Business Live
+- [Résultats d'entreprises] Stitch Fix Q1 Earnings Call Highlights - NewsBreak: Local News & Alerts
+- [Petites valeurs en croissance] Blackrod First Oil Could Reshape The Case For International Petroleum Stock - Yahoo Finance
+- [Défense, énergie, matières premières] HAL Vs BEL vs Shipbuilders: Where Should You Invest In Defense Stocks Now? Expert Decodes Strategy - Business Today
 - [Anthropic (FR)] OpenAI envisage une introduction en Bourse début 2027 après le succès de celle d'Anthropic - Business Insider - TradingView
 - [Intelligence artificielle] Why the U.S. wants to keep advanced AI chips out of China's hands - PBS
 - [Bourse de Paris et Europe] Deep Tech & Défense : D.A.T.E. fait son entrée en Bourse - Bourse Direct
@@ -447,13 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Investing.com’s stocks of the week - StreetInsider
 - [Crypto] AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 - CoinDesk
 - [Anthropic (FR)] Anthropic en hausse alors que les banques de son introduction en Bourse s'apprêtent à entamer le suivi du titr - Boursorama
-- [Bourse de Paris et Europe] CAC 40: La Bourse de Paris en hausse, soutenue par le luxe - ABC Bourse
-- [Résultats d'entreprises] Ulta Beauty Targets Faster Profit Growth as It Bets on Fragrance and AI - Nasdaq
-- [Petites valeurs en croissance] GEE Ltd Upgraded to Hold as Valuation and Financial Trends Improve - MarketsMojo
-- [Défense, énergie, matières premières] 3 UK Defence Stocks With Long Term Contract Revenue Investors Should Watch - Simply Wall St
-- [Banques centrales et taux] Le Cac 40, plombé par l'IA et par la Fed, abandonne 1,4 % sur la semaine - Les Echos
-- [Intelligence artificielle] Nvidia Makes Changes To Block China's Access To Its AI Chips - Investor's Business Daily
-- [Intelligence artificielle] Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - The Globe and Mail
-- [Intelligence artificielle] TSMC just sent a loud message about AI chip demand - Yahoo Finance
-- [Résultats d'entreprises] Did Amazon's Slide and RH's Guidance Cut Pull Retail Trade Stocks Down 4.41% Over the Month? - kalkine.ca
-- [A
+- [Bourse de Paris et Europe] CAC 40: La Bourse de Paris en hausse, soutenue par le luxe - AB
