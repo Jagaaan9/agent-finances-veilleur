@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T01:30:35.371478+00:00",
+ "mis_a_jour": "2026-12-12T01:40:35.572028+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44002.29,
+   "prix": 43959.04,
    "devise": "EUR",
-   "jour_pct": 1.02,
-   "mois_pct": -34.01,
-   "volume": 9.78068488,
-   "volume_relatif": 0.01,
+   "jour_pct": 0.92,
+   "mois_pct": -34.08,
+   "volume": 11.23637283,
+   "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic stock gift for kids: Brown's planned gift - NeoTeo",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWF9VQ2dCMU54RGJSc01rQXhqb1BnWXEyc09ERDJpR3NXM252ZUtLWnktYUd1b05QUzQ2dWpQLU5VTzhUdFk1VWFvdWstZC0wMElrRDFIaGJNcUJCS1dPZlZYTWhzcXdzTThrZVNFZlBGbzVramo1TmhMaFlDOFF1QTJpVS11WkRiZ1Z0N0dQNFBkcE0?oc=5",
+   "date": "Sat, 12 Dec 2026 01:27:31 GMT",
+   "vu_le": "2026-12-12T01:40:35.572028+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Five9 (FIVN) Wins At Americor, Is A 32% Undervaluation Still Credible? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONjRnOFJYN2thNzZOR0Vaa3o0RmJZVFkxaWU4SkRJbnlkWkc5eHh5dTVicEFlZXVDcWlsejdKYmQ2elVMTXRYR1RRd3RGUEFXVWNSQmoyMnQyTkEza2tsaldPT05OTEM0TTdITm9pX01reE1Ibk5zYjNzSEN2WnFZdlBMUWtoc21wdW1sWnZSYXN4dVJOQjh3?oc=5",
+   "date": "Sat, 12 Dec 2026 01:12:00 GMT",
+   "vu_le": "2026-12-12T01:40:35.572028+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Can Fin Homes Ltd. is Rated Hold by MarketsMOJO - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMHJOQ3RoOVVTenpzRVJMNGVlYVFfVjhVUDZkQTRTOTlFaEw2NHFKTlZLQXhzZEZGcTl4eC1KNVhvbWNpVy12OHh2Q1ptQVdVRXREQU5FTkRxWU1iY2tPXzdsM3NOczJTampiZHduRjZ3SXFjY2JXWUU4bm9PUGhUMFdCbDRyLU56YVhEeXhTR3dKc1hHbFJraXc5b3BxeTdudzdoeDdWd2sxYWRD?oc=5",
+   "date": "Fri, 11 Dec 2026 13:45:31 GMT",
+   "vu_le": "2026-12-12T01:40:35.572028+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris - Boursorama",
@@ -6488,27 +6509,6 @@
    "titre": "2 Unstoppable AI Stocks to Buy After the Nasdaq Correction - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdWM0b000NzZWSmREUW4yQktnME0xaGNaSHJtc1pub3J1dVpnOTVpSHhHckp4b1piZURzc1pCNVFBT3I0N2JTSmd2bDJCUmlSMzdnU0JTckR4am4zRnhicFhWQjltbFZvYlJyN1FzQ1Q4cjZBSC1HdDVKdDI4T2IxdDBjUUZkVzMxendrcE9iekhHby0xQk9ydlVn?oc=5",
    "date": "Fri, 11 Dec 2026 08:55:02 GMT",
-   "vu_le": "2026-12-11T13:40:36.840613+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Announces New Chip Export Safeguards as US Lawmakers Raise National Security Concerns - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzNQUEN1YzE2cDVXbE41dFk4WE9xVXUyMklPMElxc0dmUXc4YlpoaDRJa0ZlUFVnYmo3Y1hTejhJblpyVVpGQ1BQNmxDTzF1Z1NHMjF1TTFjcldlNVRkaFlGVGZSQjNqZnpkRkUtQzk0NEE3OEU3SHpTWGRfQUJBNXlfWlFkZTE5dGtCTHpYUWdnQUhiZ3FzWUtlUUhLcjg5ak9CSm1n?oc=5",
-   "date": "Fri, 11 Dec 2026 10:58:59 GMT",
-   "vu_le": "2026-12-11T13:40:36.840613+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Carborundum Universal Ltd Surges 13.66% to Day's High of ... - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQN1ZhSFhxQWh3LVlMRHc3emJYVlZpNGRhS09uLXdJN1VzdW0yOFR3YUxvNHFhWXY0cUNRRHRlVzJvMGZ3N2xKSE9qNUNHbl9KdmcxVEZSb0FGY29BT0RqRGV6UnlXYlZRMTdKX0VnODU0OE5pRFp6cC02eGFLODNYTFlQM0ZIOUF0QVU4V2l4U19iSk1Yay1uVklROGhIRmNGVFloSGtLZ0lxc0hfaG1MUVhWM0x4TUJOeEN1LVVudEk4SjlnU1FiQ1QyRTJSdw?oc=5",
-   "date": "Fri, 11 Dec 2026 12:03:45 GMT",
-   "vu_le": "2026-12-11T13:40:36.840613+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin, Silver Outlook: Have They Finally Reached a Bottom? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVk2WVZJUmVfRmxPVE1OWUFDOUFZRGZDd1l4XzNKcmVNQUZvTTdGRkprNkpPZGFNV0hWd0hBVFhRZXBSMDJod3VaSG8tdFFoY0tSa1RKaVk2MXBfbGtMcU1UYng4a2dIVWxQYVliU1EtZnlKSkVpa2Y2X19WTWhoSEVqd3Z5NUVYcHRJejRpRUxDU3dnS0VuOFJDNjFOcWdPWVdvVXI2Y9IBswFBVV95cUxQVEgzejdMSjg1YmJjMVp2WlgxQl9EWVVOLXdlWXphVG1UeXFEWlJVUUZReVNNVmhUTl8xdVl5YjZoUm45Tkx0MzNVekxacU1VX2ZXcnFGWnpZRWZiVlRveXFFQTJ4Uk5oMWhvTGNrU0ZBb0NVYWRwem9MWjFvcmZZNXVfcWJVZ1lKbzZCbkNQWnRPRlJzdUNocmw3RjJjeGJaMkVsU1NoM0tINmhMQzQ2QTk2SQ?oc=5",
-   "date": "Fri, 11 Dec 2026 11:44:27 GMT",
    "vu_le": "2026-12-11T13:40:36.840613+00:00"
   }
  ],
