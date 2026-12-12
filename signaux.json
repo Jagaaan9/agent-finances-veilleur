@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T02:40:35.344130+00:00",
+ "mis_a_jour": "2026-12-12T02:50:38.668166+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43920.17,
+   "prix": 43980.68,
    "devise": "EUR",
-   "jour_pct": 0.83,
-   "mois_pct": -34.13,
-   "volume": 12.55945478,
+   "jour_pct": 0.97,
+   "mois_pct": -34.04,
+   "volume": 12.81396945,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40 : quelles perspectives pour les investisseurs à l’approche de 2027 ? - Patrimoine Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObU1RUUs4N1kyZ0JjZ2hLeTFINjExakI2d0UzZ0dsNm5icDdOV3JKNEl2NVJDQ196cGtPd1BZal94N2ZPcHFqYmJzamhZWFlnM2I3aGtFYzBHZWpNZ1Bnc2xEc3lsUlE2MlAyVkdsMmltdlRONDU5MVUxSUkxdEVPcmxKZjdZQzByR3pCMXkxZTctaS1wdEFwdVAwaDFoZ1c3cWtGX1Fub3QyVGM1VWNONFZLYUR1aV81S1R5UnM3Y2g?oc=5",
+   "date": "Fri, 11 Dec 2026 17:11:45 GMT",
+   "vu_le": "2026-12-12T02:50:38.668166+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "10 Best Undervalued Cryptocurrencies to Watch in 2027 - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTS14dFRrZE9PcDJtWGVrSUlad0paeEZKeC1TVHdzSU0wZm9IZ3VIbVd1bDVmRmp4SmNYOXN5NHlUQ2xrMllRYXZ5SHlnZ0l4R3BURkdpYjZSU0xldVNfVlc5ZllySmlNMkhlODAzbEI3SlV1QTkxTnJpN2MwUUxUUHNra3U4UGVDZXJNNTZnMlZOcy1wTnJUR0Q4THN2QkEzTi1sYi1tLUNHaDhDNUZz?oc=5",
+   "date": "Fri, 11 Dec 2026 23:04:05 GMT",
+   "vu_le": "2026-12-12T02:50:38.668166+00:00"
+  },
   {
    "sujet": "Résultats d'entreprises",
    "titre": "The PNC Financial Services Group Sees Loan Growth, Holds Guidance as AI Payoff Nears - Nasdaq",
@@ -6495,20 +6509,6 @@
    "titre": "'Foreign forces helped Modi to become PM': Rahul Gandhi sounds poll bugle in UP's Mathura - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcjZQM0VEOHlyRHpYOEluMnlMc2M5ZUlpRFh3TWxjd3ItXzYzWE1XU3Q2Z1RlWllXMmZKM2JlWVRxZVQ0NUE0REtyQU90b050QmRXTEZlc19kSGk0Mmx4YkZWNGVvZEFiUGl6UkJGbWpheU1zTVB3YTlMY1lfS0JTN2lReUVpQWIzVXFPVXptbjhmam1pYUY3YmtEcUFtQWdIYzAzSGdpX3VZYzRhS01oaF9KYnY4bGtrTUJCa3pNMWdlRW9Oc2lMM2Rsa1hrY0FIMndvU0FmU0hNdjdYbU92OUFxQQ?oc=5",
    "date": "Fri, 11 Dec 2026 10:48:23 GMT",
-   "vu_le": "2026-12-11T14:20:37.746012+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "JUST IN: World's largest crypto exchange Binance says \"there is no public evidence that today's quantum computers can break the signatures that secure Bitcoin\" 👀 \"Users do not need to move their assets\" - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnRCSmFTTlB4eFYxMjVYYV9fLUhXZ3JNWElIXzh3bVU5Sjh3T251eVZMYy04OXRiSWtYY2tFYkV4VGxobEpuYjlURWx4VG4yWWF3TGszcFVtM2V3dXJrdUtxSy1vdXRpbk93NjJSTXdINEpGLVVEYmZfZjZKUzFsdWRnMzdKWmZOdDFVSUpLUmcxay0xT1ZvdzczMVU0dkZJN19aTUNGRzFkYU5ic0ZQT3FB?oc=5",
-   "date": "Fri, 11 Dec 2026 13:51:42 GMT",
-   "vu_le": "2026-12-11T14:20:37.746012+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 11, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSTZhRktqaWxaMld6WlREcl82R0JpanQ3Q1pqWXZSQ0pubDlIUlVoQV9HUDdLNnVQandFbWpKT2VORFo3b1o5UVFNZk9aVHJYQmJydDNhczhGNl90Q094a1kybjdieW5sTzVEVmQ0QldZN2NPU3l2cjU1aGl1VXJqTHNOaUhyTEJvdXJvX19kLTdhdHE2dmo4aElEd0hVZi1aZzdkMHYtQmx0TW1LVkFN?oc=5",
-   "date": "Fri, 11 Dec 2026 14:15:43 GMT",
    "vu_le": "2026-12-11T14:20:37.746012+00:00"
   }
  ],
