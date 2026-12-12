@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T21:50:36.521412+00:00",
+ "mis_a_jour": "2026-12-12T22:00:35.237096+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44561.65,
+   "prix": 44565.05,
    "devise": "EUR",
    "jour_pct": 2.31,
    "mois_pct": -33.17,
-   "volume": 99.44950514,
+   "volume": 99.93560532,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia at $130 Is “Still Wildly Overpriced,” per George Noble. Its Forward P/E Disagrees. Who’s Right? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeXdrMFBBYkdlZm9BaWJhS3c0TlRzclpIeHhnMWR2NTk3QjFhekx0ZGJWeUljSFdIV3dGeDR1d3BYbHdlS2VDaEtaNjdCWlVMdkFJbmlrQUhhd2d6Yk5XbWhsNS1fTWZqSUsxSjNmdkdtT19MVFdOWGxoYWdSdVd4Ym9JeV9ScGZBYWpXZDNVOFI3bVNaNVhrTllsZEhHTU1V?oc=5",
+   "date": "Sat, 12 Dec 2026 18:51:26 GMT",
+   "vu_le": "2026-12-12T22:00:35.237096+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Netflix Beats Fox Sports For FIFA World Cup Rights: What Changes For Fans In 2030, 2034? - ABP Live English",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONUU1bDltYmR6NUhpek1fOVR5MXZOanV0NFZnSERBMUhpTFNyQjNzcjZnaHBNZzVuYnMteHdyOEFTZDYwUXpkT0Y5Ri03U1JiUDlWbHc5NzBpNW5UaFBVYTFZalRnZG5VMnlhQWpvN3pLVVVXalVweWRhcU9SZ09yRjFFSHgzalJSX0FuSlZKcFNzNmJfRVYwYmcwWXFKZzlMOUpDUkVUc1k5cEFmWVHSAa4BQVVfeXFMTjVFNWw5bWJkejVIaXpNXzlUeTF2Tmp1dDRWZ0hEQTFIaUxTckIzc3I2Z2hwTWc1bmJzLXh3cjhBU2Q2MFF6ZE9GOUYtN1NSYlA5Vmx3OTcwaTVuVGhQVWExWWpUZ2RuVTJ5YUFqbzd6S1VVV2pVcHlkYXFPUmdPckYxRUh4M2pSUl9BbkpWSnBTczZiX0VWMGJnMFlxSmc5TDlKQ1JFVHNZOXBBZllR?oc=5",
+   "date": "Sat, 12 Dec 2026 07:01:55 GMT",
+   "vu_le": "2026-12-12T22:00:35.237096+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Sandisk Sees Strong AI Data Center Demand as Consumer Market Softens - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS19JVXRYQnZla3Z3VFVCUm9FbG5mN1Y0SHlpRlBnTExtUlkxeFJ1clV0YmRZeGtCd3RabUF4Qm5aTjNMamVSVnc5d040LUFpYTE4TFl1UDFuelJPRFdPc0MtdWFXcnpDQ2R2NXI0S1Rzam1OZHVBR1BJOEVPMkdjUlhaSGt4UENOTkdNRFg0Y240QlU1c0tZZWZkTERySkotM09KZlNuZ083emRkVW1iT2RpYm1UQ3E3a1RwdVNheV90a0lRaWVpUw?oc=5",
+   "date": "Sat, 12 Dec 2026 21:12:07 GMT",
+   "vu_le": "2026-12-12T22:00:35.237096+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Tech Stocks Drive Wall Street Gains As Oil Tumbles: Markets Wrap - NDTV Profit",
@@ -6488,27 +6509,6 @@
    "titre": "Nu Holdings Gains Customers: Can Engagement Drive Growth? - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0VkSTJaM2hrR2ZyREh5WjhDa0s5SUxlazVmS2xoMVVBU18yNW1XVzFjc3RiSS1uMGRlUG05eDRkWUNYb3VPa19ZRDBkYXQ0UktJVi1qczdfQTd5SzFqV25PNFg5X1FHcE5JN084WWkwcjJvR29MYWoxb0JhUV8xMms1WmRsa0FhRjBPZ0d1RjF6aUNzRzdGSWFwRzJKYzhqYS0wa2tBbnpCbnJxYmgtYQ?oc=5",
    "date": "Fri, 11 Dec 2026 14:11:00 GMT",
-   "vu_le": "2026-12-12T10:00:38.149003+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "South Korean savers swap stocks, bitcoin for bank deposits - IntelliNews",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb0xtaFdaZ0xqeV90V3VNX1Rib29pX3ppYkFXYnluM0o3UVV3WHhoVndVMjVFSGQ4Um9nemo5Rk1oUkhUeDRfSlJwM3o0N0FpeU5Bai1jblZwLWxCWFpjdGxCR0FNSmE2dmUwYi1uYy1mQ2Qza2FWU2tsZnd4dUFuYzQzdWZwbFFLMmhqRkdvZw?oc=5",
-   "date": "Sat, 12 Dec 2026 00:45:37 GMT",
-   "vu_le": "2026-12-12T10:00:38.149003+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India bonds ride Treasury rally before new 10-year sale - cfo.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMjJzQklJb1lCQ05PMUNYMVR1WFJNQzVrMVJDeGpDRDZXY0lEOGxaTDBvZmlXYlY1d2lGSnYxQngtVzNSTmt6VUpod0JmcVUtRTJpSTBBekpVdmR1dml2anRTTlZJbWJ5V2ZwUzZnQ0p0QzBHV1VuSTZFUkhzc3I5R3IzeWl5MmFFZnFBTDFtT01OQzZPbmJGYzkzU094MG9RSmFsNXVLTzl0S1IwemxMdk93cUV1WHNnQmliZ25GY3U0TTJSaVdENnppakpyNmRBdDF4YnVOQmFDQ09ONjllM2ZkdjR0QTd4NjdzZjFrNmk5VzdERXRVTtIBtgFBVV95cUxNQjEteUpjdFBoVkpsWV9Vc2gzMG41QVY2TlE5NHEzVTRyeklISDM2dFZxSERrLWJlNXpnLW5jdFNwVms5SGRlcFRWY3dERmZZaS1fTkc4UHQxY3Ewc3NNRmp0d2d0TnFIOVdoUnZrNTFobElTSlU2Wnc3Um9IZHo1U2JtaFdkcFNFQy1CUWdQdE1DVFRCYW9aRTFpdW5FQTVqVlAxNi01ZTZmVTV4OVVMd0NGRzRXQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 03:00:00 GMT",
-   "vu_le": "2026-12-12T10:00:38.149003+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sensex jumps 765 points, Nifty reclaims 25,900 on lower crude oil prices; auto, bank stocks rally - bfsi.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMHlLVkcxUVJ4cWlPb2ktRFBXaXhmMkZNMUg1U2pJVkcwSkxtYlZZUVB6cVR4bmVRZ1dpR3lhTFNINzljN1M3NHRiV25VWkpObHUwTzJpUDBBNGNjTEJXcmxQR0wtVXV6M1JTZEZoQ1hsZWtQSUtjdC1zUkhaV2JCM0NGQWN1VGQtZ1FydHAxMEhvTXB4Tm15NS1hTzliX0F5MUZFRjRHNUp0MHczUmFHRUNBZnc5R3BNTmFUMXFPcjFROWo1WmxTdE4yRS0zaE5WUFZiX3BaalNFNFhMNlpuTFhZZE9oODJmV0HSAe8BQVVfeXFMUDkwSF9JUWFlZExNV2pqT05HckcySVF4Ujc2cWhVMDJ4eEgyOW9nemhxTHNwLWE1RTJvdmdCWEcyTVdGTjdvOUZuZ2dOcGVtZGVCUWpveVROSFkxT2Zuam5NRVFhRWVqWkd3b0ZPZ1FSRmEtU0NfMmI2NWwxSUozdlpxaFYtcDdzRkUzTVBNUURTUUR2N0xycnNXS3Q2aEd3T1JpTEtJNncySlZaUXZKNnpqam9kQnR3XzhYaFVkZGRrTS1zMU8tTzloNEw0UDgxelhyLWxoVDhPUG1od3k2Z2Q5WWVkcWw0VG5qZW44NVU?oc=5",
-   "date": "Fri, 11 Dec 2026 12:33:02 GMT",
    "vu_le": "2026-12-12T10:00:38.149003+00:00"
   }
  ],
