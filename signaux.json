@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T04:10:35.692844+00:00",
+ "mis_a_jour": "2026-12-12T04:20:35.789668+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44110.25,
+   "prix": 44024.8,
    "devise": "EUR",
-   "jour_pct": 1.27,
-   "mois_pct": -33.83,
-   "volume": 15.17765363,
+   "jour_pct": 1.07,
+   "mois_pct": -33.98,
+   "volume": 16.44898103,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic rejoindra les géants de la technologie du Nasdaq 100 le 21 décembre - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ0h4Wms3ekZweTk3MTM5aVhIbFFENU5wbTlEeGFqdGJNTEJhYmthZWthTUhPRVpRd29idlNOMlNaMlZxZVZpVWpuQWVpdkREX2ZfZjNjekx5LXFHbGVjc3NlbmR1U2NuYXZEbS1hZVMtZlhKd0FHektqMUZHVUpLcWthaHpKdHhGSHhxVFlBNU5MSE1SWG9udjRWR21US1JyR0NGb0NoY01FZjFhcTFtWklvNWNpd1RmMjFQSHJPQThHSjA2MngyLVFkc3J3YzN4RDhhN21kUU1EcUxUaUZ4VjVqcFZySDhkLUdN0gHwAUFVX3lxTE01dmZfaENYVEJVMUJpYXJvel9lb1lsYXNVZHVwVEZTYkI1T3paTnNfdXF5eHhFdWJlNWxyenJLS1J6MWRyQVJLYldaRFcyX0NpcjhlLXMyZ29ZcWF1bkwyeS1wSVdMdzFlc3BIV2pXUmEzZE9mdEc4aDQwNXNxWU9ERmw0VVFrdkNnc1lTMk52YjJicUVHQkdKNHFNd25fUnJwM25NWTVWZWp6WmlaZHpnTU1SN3R2ZjBFVDU5YkVnYXNCdVczdnRZaEtILVFNcTZoanRyYmJwdWNvc0JDUUllVWduMmc1T3ZiUmstY1gwTg?oc=5",
+   "date": "Sat, 12 Dec 2026 04:02:16 GMT",
+   "vu_le": "2026-12-12T04:20:35.789668+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Did Air Defense Contract Just Shift Kratos Stock Investment Narrative? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeVJYSFZYUlNlNFFKcjBUQm5pbHB4X1lfeGxKekx4NUFLand3RVF2UzJkQTk4TlZKZk9GVWV2NXpuWTlDczk3YjUteWRSZGt5QW1GekZsVVp2djMyT28yRGRQaEV5dERyVEVHbFpvMGl3ZXAyNElzS0xMMkxCaFdTVW51YkdSNExaQjgwYlE0dUg4dzBQNlpJUzRR?oc=5",
+   "date": "Fri, 11 Dec 2026 14:13:50 GMT",
+   "vu_le": "2026-12-12T04:20:35.789668+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic rejoindra les poids lourds de la technologie au sein du Nasdaq 100 le 21 décembre - Zonebourse Suisse",
@@ -6495,20 +6509,6 @@
    "titre": "Elon Musk debt crisis warning puts AI stocks and Bitcoin in focus - Beinsure",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMllCQjRMVEFNZkJ0MTJqZWFiTmRWd1pxSk1HNUUtRWdaTG1CNVdBUm8wYVBUU3BnLTAzYndBb0RiRlp5UGp6VHZIUVN4RjFJaDZLbWpfaU9vbGJlLVRqMkIzRTR3ckRxc3hzLWZfbkNnWkFFZDdjYi1zWTZveW9ZakNTc2VXMTdzR0NLRF81NkJaVndTUVJz?oc=5",
    "date": "Fri, 11 Dec 2026 10:16:08 GMT",
-   "vu_le": "2026-12-11T14:40:37.855100+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Why Casey's Growth Story Is Increasingly About Pizza, Not Gasoline - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRDJMbmE5cXpVaHdGRGF3dVNVTC0zMXY0cmwwdWpITEFsQ2JTU1V1V2hjRVBRSllTQzk0SGhxME5nZHJOazByUzJTUnZxQjB1WUgwdzhXOF9zSmVsaklKUW5aSW56aTZZaXVraE15Wm9JS1FXc0xCT3U5V2NENkNseXNrMDJGbkdES0VBSm4tRThyZ1g3NGx5UXdHQTllNkQzQXM2VkcyNF9sR19CMm5JdlZ0TWY3YzZubVpPVTQwcWxzMDB3?oc=5",
-   "date": "Thu, 10 Dec 2026 19:00:42 GMT",
-   "vu_le": "2026-12-11T14:40:37.855100+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin, Silver Outlook: Have They Finally Reached a Bottom? - www.stonex.com",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSkNoN1FlSTFOWV83aVE2bE9Rb3lBa3RmSkUyNVV4NEQxRV9pbmRzM0xGNWJ1UmxfUmNpNFdpQjBhbmxKOTBGVlk5X01EeVhUN1BkcW50SmxRcWw4WXhUcnlWNklSTUpzeU1jc19KSS1TbEkzdFNMcG05V2hzeDExYmpNZ1lXOWp1VzRfUVZYUzFvTXgycHZQN0wweFNFeWVRa21aaUwyNHJVU29US3BXckZmYkhJbjA?oc=5",
-   "date": "Fri, 11 Dec 2026 13:45:23 GMT",
    "vu_le": "2026-12-11T14:40:37.855100+00:00"
   }
  ],
