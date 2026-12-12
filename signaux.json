@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T02:20:41.279686+00:00",
+ "mis_a_jour": "2026-12-12T02:30:39.380207+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43926.32,
+   "prix": 43987.59,
    "devise": "EUR",
-   "jour_pct": 0.85,
-   "mois_pct": -34.12,
-   "volume": 11.69065658,
+   "jour_pct": 0.99,
+   "mois_pct": -34.03,
+   "volume": 12.46972742,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - The Business Journals",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUUlwdGRqbTdMODZuM3RSeTZDQ3ZTdlphMWZHdGZJNl94WVZzRTU3cVRwWHh2LU5LRVg1UjZxR1c1TGw4bHZrMDhjUEtpcGZFUHF2aFNWd3BVUkFvWDc0T3p6SmQ2Z3JlOWhTbDM4U2RIRV9OOWc2UkNuVHFwR3VnOUdCWWFiSE5qRGNmU0dmSGc0UGdYMGN6NUxldkhKWklidllyQg?oc=5",
+   "date": "Fri, 11 Dec 2026 20:23:00 GMT",
+   "vu_le": "2026-12-12T02:30:39.380207+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is L'Oréal (ENXTPA:OR) Priced For Dermocosmetics Growth Or Too High? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc2NHRWhPZ1hHZTFPeHVyZ2Q0OEIzWEh4ZzhJc0pHX2pZTXV6Ym9Ceml4dTIxZHdWLUttX3VJX3lsMU1SNk1jQW9rcl83elQxM1h1RmpGdC13dUNyd3d4THk3U1lpYUFpalY1VFR5U2RQTW94WHNIM3hNbFRKSFpSSDhxNDh3T2FsQ3BrSllldXpmSzFwbU1HSGhOZldlVUZHdHc?oc=5",
+   "date": "Fri, 11 Dec 2026 10:15:47 GMT",
+   "vu_le": "2026-12-12T02:30:39.380207+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "European Stocks Fall Most in Three Weeks on Mounting AI Fears - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVZSaWM3TUlZWUVUOVVVeTlNeUtkNXFPbzI5TFlNRmE2UTNHcTZPMjR6UE1QTWN5Q3hrODk1cERYTkRRUlFNd0NhQm52VnRSdmNya2NvdGpOcVYyOHA2NWtCOVR6QTkzTzB3ZEVLMHVnRlcwcEdkUS1iTERua2VkUUlZdWpOZzRsTjJKb1Y4eFkwWVVZWVFIUFVCRjJFRXAzend0dllHNUtDbnVvYU9qNkpn?oc=5",
+   "date": "Fri, 11 Dec 2026 16:50:10 GMT",
+   "vu_le": "2026-12-12T02:30:39.380207+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - AP News",
@@ -6488,27 +6509,6 @@
    "titre": "Hong Kong Stocks Midday Review | All three major indices declined, with the tech index's losses narrowing to 0.27% - 富途牛牛",
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSFpUb2wtTGtud2N0WkVsbUhpdk8zSkJ2LVByTWRDREFUdS1uRmhGMEZBemFYbGpJWnUwOVM2c0NjVW5xLXMwM2UwMmFNT19GSEF3QVJEVE9OUUh0emtDMjJtQUJUSk9Gc2ZrVTQ3SnIweTZ2eEktcmVOSUFwVXBjTE1xdWxjU1VFNTFxUnZNbEduWURBOVNGWWhHUEQydTBUaFNkWDJZd29JUQ?oc=5",
    "date": "Fri, 11 Dec 2026 04:07:09 GMT",
-   "vu_le": "2026-12-11T14:10:42.616591+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Video Nvidia CEO faces classified House hearing over China AI chip scrutiny - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wNk5xWWpnS3lzOTlqdW5GNk5YRHU2NldGUUxlNXBWU1BtdDduSW5QNVQwUkFhckhXY21ZVlg3eXJOdVdNMEE1WFVMZGQ?oc=5",
-   "date": "Fri, 11 Dec 2026 11:39:26 GMT",
-   "vu_le": "2026-12-11T14:10:42.616591+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Jim Cramer: Hyperscalers Use Broadcom and Marvell So They “Don’t Have to Buy Expensive Chips” From Nvidia - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeHluSzVGRGRsd2FFZUhUZmwyRGpuU2JlRW54SWxXR1RUeGlsLTJURGJHc2ZqcURtMmNPaXloMC1pRHJVTGZvM1pRanNlWnkwajNZc2k5SktnaktvWEFXb0xTZ1RZMEFkQm1wcDdOb2RDSDN3ZHNHMjBlTHJGRk1nME5FNlFVc2xOYndpSzNiRjRkcjBPLUFiSUMtWmVKcVE5TmtYNW5NYmk?oc=5",
-   "date": "Fri, 11 Dec 2026 13:20:38 GMT",
-   "vu_le": "2026-12-11T14:10:42.616591+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Merck Surges 33% YTD: Should Investors Hold the Stock in 2027? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeld1Y21kb183MDlNQnFtRkZBekFpNW5WRFl3MFBtWDJETGF1UVUwSm43Rnd4VmpkdGd5Y01RWDc2U0g5cmNRaHNSVEN0dzU4SEZaalN0NlVFVXhFVk5IbjBvaHllOXZCUmphVEZkM3Y2aHZrMVJISVJvV01Za3cxNmpYVDFJRVJOWGRLblpNam85RllM?oc=5",
-   "date": "Fri, 11 Dec 2026 12:32:00 GMT",
    "vu_le": "2026-12-11T14:10:42.616591+00:00"
   }
  ],
