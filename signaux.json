@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T10:10:40.421361+00:00",
+ "mis_a_jour": "2026-12-12T10:20:40.073562+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44234.45,
+   "prix": 44262,
    "devise": "EUR",
-   "jour_pct": 1.56,
-   "mois_pct": -33.66,
-   "volume": 33.62417107,
+   "jour_pct": 1.62,
+   "mois_pct": -33.62,
+   "volume": 34.74238208,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 12, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaDEwRzg1WXRyLUpLeFRKNFJmbGJhaURlZWRmWEY5enk2bmJnb0daY3RTSjZteXVFQTA1Um9Dc1hhWGVDOFdpdmxkaDV1UTNWZWpaNnpwWkp6UXVhUG14MzBuWFZ0ME5od3RUeDR5WDFraFJiR1Ixc00zdXBEUm91ZV9UdEcyWmtCZ1Y5NXJrZGV3c0Vja2Nad3hRemIxTXJxU2RZYW9pN2lmQTE1aGkw?oc=5",
+   "date": "Sat, 12 Dec 2026 10:02:40 GMT",
+   "vu_le": "2026-12-12T10:20:40.073562+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto’s Next Bull Run Is Being Built While Market Watches in Fear - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFJsMGRkOXQ3OG0zTmJ2czRsbXlWaTVMY2NYUXF0Q2lTTXdyOGhuWm1YSVdsaXdFdng1MUZ0d0kxZm1FTElnZW4yalhoUEtna3dEWlhhakFBRm1hRVJtYUY5WEZTUUVzQTBsTXpTM1hRbnVqNDBneVJBWnhoMENfd2gxdGhMcEUyN1FWdlJDUWhRajRvS1A4Uy0wLVZQS0poWTZoRUxRX2toOWFrZGRVejNwX09wVW02Sks5bGx0c0xEYV9k?oc=5",
+   "date": "Sat, 12 Dec 2026 08:49:36 GMT",
+   "vu_le": "2026-12-12T10:20:40.073562+00:00"
+  },
   {
    "sujet": "Petites valeurs en croissance",
    "titre": "Capital Southwest: 11% Yield With A Powerful Growth Engine (NASDAQ:CSWC) - Seeking Alpha",
@@ -6496,23 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMktFeVdGb3dPd012YlNzV1V6TjRhMDRjV29vU0hrd0R1dl95ZU56ZGVFdDd4SWVoTE9vZFRrWVplY2Q4R3RaeWxlX1Jvc25ybTN6b2tQVUxobERnZ1ljS1VjY1A2aldPNk5ROWh3RkJ1R05UWHNNdDktNXZ2NG1CRVpyQVU3R0dkSTZWZDNTcVRaLXYtS0owY3Z0TFYzLUJ6eXRMaGtXOGZCYV9pTS1ITkkzd2Rfd1JRVEQtdUZvc2hOT0lyVV9yZmRTQ3RyYnJOWGx2YjBrbGU?oc=5",
    "date": "Fri, 11 Dec 2026 18:07:00 GMT",
    "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 11, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbFpRZ0FwaGhOWG51MzhldWUtTmNqLVFLYXdkazlJY1JXQmVteVFOcjNYY1NaVmJ3bzhPRDlBSVB5UVVxR2ZzZlFMYWpYeXlqVHlreW5SLVh4VXRUSzNJTjlaS1BSajBGWUVWTmpfelBTQzduWVoya2diMXVJaUZxTlg5TTNhZWZpUTIzMXl1Ml9Qakx1TmhuaVNfTTZFQ2pQd3hMaHlPSTU0X0hSbVZDdk5xSDc?oc=5",
-   "date": "Fri, 11 Dec 2026 18:09:54 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street temporise après les secousses de la veille - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUlIUnJId0dFNnc0VEVwZFNDaTVwc0lmeUxzS2NVTmUyT2RCR0xqUzdZelRCeXpReFlGVnVlMHROZW00SDl4a0RIWkVfWENnamVMLWhIN3VWTjJwUktPTkIyQ1BPN2hXLTFVc0hHV0pWbHRDUENiRG11RnA3UTVJelA3bk11REF6ZHBveDRmTUtuZVdmWnRzZzItRHNvQQ?oc=5",
-   "date": "Fri, 11 Dec 2026 14:39:27 GMT",
-   "vu_le": "2026-12-11T18:10:36.899449+00:00"
   }
  ],
- "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
