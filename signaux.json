@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T16:50:35.569155+00:00",
+ "mis_a_jour": "2026-12-12T17:00:37.030902+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44500.08,
+   "prix": 44502.61,
    "devise": "EUR",
    "jour_pct": 2.17,
    "mois_pct": -33.26,
-   "volume": 76.17873675,
-   "volume_relatif": 0.1,
+   "volume": 77.91490863,
+   "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3712,6 +3712,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94emluMjJkSFktU253UDhMcjdOWFFCX3dSX3BBcUFESU0tOWJmVG9wMEZ2bXB5LTJ6eHh6eHNtcXBRdmFhZW5ScS02LWlFMFpDTXNUZVNn?oc=5",
+   "date": "Sat, 12 Dec 2026 02:02:59 GMT",
+   "vu_le": "2026-12-12T17:00:37.030902+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese chef Jacky Liang’s death in New York only tip of the iceberg - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjBxUzVkc203RWF6WFA4Q0FrWER3aGxzYWNDSDZ3OFdKV0F1MEJfUktZMW5Kd2JMX05SNzVVUzExdjE5aG1ZYktwN2NNUnBCRWwwSDJxczgzQk1xTWh4a3Uwa3MwMExNZzhleEZJX1RTZ1JYdDBNLWxMNnM1Y3p1VkdkdWFQZ0xTYTVRdnJPZ2ozY0RCazhlSjdBYkdNWTdFSWktSmh2bVU0UjRjNkRR0gGvAUFVX3lxTE5hRHlIdUlzQ1ZaWU1DZ3hGZzU5U3B4eEZhVUJSemhiWU5pbVdVYldEbXNGMXFqYUpmZ3BhNmk1ZlhubFUwaDA5RUxfbFp0S1JycE8zMldNclpVVk1ZenAwWGxMWkVaSmQ5RDZDT204YWZVcXNCUHFySHYxOTE3RjJvQmpjcWV5S2pLUk5SQlVRazk5MEEtaVhLdDU0MUl0NTl2eG9OTnlzUllBQndqVkk?oc=5",
+   "date": "Sat, 12 Dec 2026 03:30:06 GMT",
+   "vu_le": "2026-12-12T17:00:37.030902+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "ZETA: Zeta registers 1,369,144 shares for Tealium plan - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeHBaOER4a3F1U3ZNUmJWWUkzb3IxOF9QWlRubThHNS1Ib0dSb0ozVjRzNnU1VUxzYmtwOF8tQzF3VFpBdy1feXhqMGNWOW5UUDkwU0xvVWNNTDVqXzhLTTYwdmw1MkNrREphWlljcTZSU2pvWm9tb3hvNmdKMkJldXk3cDAxalplWG9qU1c2ZGV3UDJx?oc=5",
+   "date": "Fri, 11 Dec 2026 22:02:30 GMT",
+   "vu_le": "2026-12-12T17:00:37.030902+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0NmZGlkSnVNSGJ5bXVGU3lfR2RELVRWdnFwTzVQTlotSEsxM1Z5dWRJaWNlc3djdk5fcEhxVVpKYjA1R00zdGVjUFFic1lRbW1kWUhzNVFVX3lrLUExS1pYMGRQOTNIYXd4dkFKbkZQNTdIRTA0eVFLZm1yV1VQOGVOZjNCaUE?oc=5",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BYUtsN3dyVFM3b2l6ajZmc0xDMkJ2cHlvRC1rOTAxYjNWVHEyaEd4MWFacnZlS3FsX0tsVHVDV0JoTFNyMWlkMnQ4d3FiQXFOenVxSVA4UE1OSkZKaDhVREt3QUJHQ0lJTjZCWU5ZTTNQNWc?oc=5",
    "date": "Fri, 11 Dec 2026 18:50:22 GMT",
    "vu_le": "2026-12-12T01:10:48.625066+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "EUTELSAT Cours Action ETL, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WRU5JRXJEOGFQWk94cFB5TVlIM2xYMG1ZX2NmRGV6dVpnTDZOc0tKWVlFcEVLWG91SjVHZ2RqZEgwNFhpZFNsQ2NlNXprbEc5Tnc?oc=5",
-   "date": "Sat, 12 Dec 2026 00:04:44 GMT",
-   "vu_le": "2026-12-12T01:00:40.021383+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "FED GOV COOK Q&A/NYABE: GREATEST FEAR IS THAT INFLATION EXPECTATIONS BECOME UNANCHORED; NOT SEEING THAT YET - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPU2VuRmVFYzRXd2Ixc2ljRnFMTFpYQkphWnQ2ZVRYZ1hOYUxEaDBIbU1NWnZCa2pSNEdxb0VJbDZEWDVmYzhyRGx1aGF3RFV1VTVsbVY4TGl6cUw1QVFNUjF4N0l0TF9tNnNLT19CVGpQb3B0REFfcm1WUHlRTFVTYzQ3bFMwdzZIX2dCX3dMbHNGbzgyMkV4S2REWjkwTll4WndVT21QSFNwck1FcHdFWll1YlBIRDg1dktBVFpFZGhMc2p4VVYtcVZwY2NneHh2a1pTRUJvUTBiZFk3QUQ5Q0x3UWJTX0k4TWxkNGY3UDgyOUVZUGc?oc=5",
-   "date": "Fri, 11 Dec 2026 19:54:00 GMT",
-   "vu_le": "2026-12-12T01:00:40.021383+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stock Exchange: Hang Seng Index Drops 0.88% to 22,227.41 as Geely Surges and AI Hardware Slides - BBN Times",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMk5yZTlZODFPM3dHdmVPR1V4bkVWQjZTdXNEZDNNMVRQSzMtdTdFZFhKVzh4Y2RVU090a1VWX2VWT1VUaGtuc1BncHphd0laNVdPdjNjeDliVlFheFJpTFNFeWVERzNFT1lWUWNLNWpfNnU3aU05ZDdta3VGNm1URXQ1cWZTcGxpMWVaajYxS2g0TzNQMTltMVRrOTlPYjl4ZmxwOWt3Q0JvaDNSd3ZSTGgyNUtIb3BtRmpPTjlSWDhtQzZoUEUzMkxmbjVRYkxINmJz?oc=5",
-   "date": "Fri, 11 Dec 2026 21:10:57 GMT",
-   "vu_le": "2026-12-12T01:00:40.021383+00:00"
   }
  ],
  "erreurs": []

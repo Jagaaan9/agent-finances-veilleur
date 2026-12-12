@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44500.08 EUR, jour 2.17 %, mois -33.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44502.61 EUR, jour 2.17 %, mois -33.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Chine et Asie] Chinese chef Jacky Liang’s death in New York only tip of the iceberg - South China Morning Post
+- [Rachats et fusions] ZETA: Zeta registers 1,369,144 shares for Tealium plan - Quantisnow
 - [Intelligence artificielle] Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com
 - [Rachats et fusions] Portuguese billionaire footballer Cristiano Ronaldo linked to Al-Nassr takeover bid with Qatari investors - Billionaires.Africa
 - [Rachats et fusions] Netflix Wins U.S. World Cup Rights for 2030 and 2034 With Roughly $3.8 Billion Bid, Beating Fox and Amazon - BigGo Finance
@@ -461,6 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Nigerian bank stocks shed $4bn as returns on new capital come into question - IntelliNews
 - [Banques centrales et taux] Les investisseurs ont injecté 769 millions de dollars dans l’ETF Bitcoin de Fidelity avant la hausse des taux de la Fed - BeInCrypto
 - [Chine et Asie] OpenAI sets up first mainland China subsidiary - Reuters
-- [Chine et Asie] HKEX options are now available on TradingView - TradingView
-- [Rachats et fusions] Silicon Valley Acquisition Sets Dec. 23 Vote on EigenQ Deal | SVAQ SEC Filing - Form 425 - StockTitan
-- [Résultats d'entreprises] Stock Market Week in Review - 12/7 - 12/11 - MarketBeat
