@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T01:20:34.700971+00:00",
+ "mis_a_jour": "2026-12-12T01:30:35.371478+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43812.17,
+   "prix": 44002.29,
    "devise": "EUR",
-   "jour_pct": 0.59,
-   "mois_pct": -34.3,
-   "volume": 8.98045168,
+   "jour_pct": 1.02,
+   "mois_pct": -34.01,
+   "volume": 9.78068488,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhQnhpaFNXNzBFZzZLUHNkdjRKUnJHaTZBQVFOeDhaQTBMd1pFWllJVUgzQkVlNTZXTlNPV2ludU94Z1ZzdVc2Z3oyTEVsNVdMelE?oc=5",
+   "date": "Sat, 12 Dec 2026 00:14:50 GMT",
+   "vu_le": "2026-12-12T01:30:35.371478+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "33 Undervalued Stocks to Buy in 2027: Morningstar - ThinkAdvisor",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd1gtUFI4R3VLbFNjVXhmN214RGhHYmFrTkZncjJJVWJRMmZLSl9iOHRpRTUxN0RSZVNiZDZMLUVnZ0hyV2tFUGk4aW9UNC1XdF9wWlllVlRwbDE4OFF5MDMtc090cHhQTENoLWpQbUFISUxuVkVqNmUtTEtORW5CWFlGX1NOTzFNa0xLQXJ3?oc=5",
+   "date": "Fri, 11 Dec 2026 19:16:27 GMT",
+   "vu_le": "2026-12-12T01:30:35.371478+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg",
@@ -6496,20 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVk2WVZJUmVfRmxPVE1OWUFDOUFZRGZDd1l4XzNKcmVNQUZvTTdGRkprNkpPZGFNV0hWd0hBVFhRZXBSMDJod3VaSG8tdFFoY0tSa1RKaVk2MXBfbGtMcU1UYng4a2dIVWxQYVliU1EtZnlKSkVpa2Y2X19WTWhoSEVqd3Z5NUVYcHRJejRpRUxDU3dnS0VuOFJDNjFOcWdPWVdvVXI2Y9IBswFBVV95cUxQVEgzejdMSjg1YmJjMVp2WlgxQl9EWVVOLXdlWXphVG1UeXFEWlJVUUZReVNNVmhUTl8xdVl5YjZoUm45Tkx0MzNVekxacU1VX2ZXcnFGWnpZRWZiVlRveXFFQTJ4Uk5oMWhvTGNrU0ZBb0NVYWRwem9MWjFvcmZZNXVfcWJVZ1lKbzZCbkNQWnRPRlJzdUNocmw3RjJjeGJaMkVsU1NoM0tINmhMQzQ2QTk2SQ?oc=5",
    "date": "Fri, 11 Dec 2026 11:44:27 GMT",
    "vu_le": "2026-12-11T13:40:36.840613+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le patron d’Anthropic sacré personnalité de l'année par le magazine Time - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN041OEdzWmk2Zmo0UXhBYWthNFd2UGxwTkx4Z29kbVBRNldBYzJXdUUzbS1SX05kSklaeE80S2FxV0lJN3pQTkNmczJ0NGFKZV8taVFKMlgydkJnbER4SUh4emt5Mlc5OEFNVElDZVRiUVdZV1NJWnJEeF9zREdQTkFyc0F0eXYwZVMwenBGNHhsYUNlc2Facl9KVEY5bU5oTkd0Q1hjbURpeVFmQ2hsWHNESWdPN3pxUmRoQXFDQ1VQYTQ?oc=5",
-   "date": "Fri, 11 Dec 2026 13:15:00 GMT",
-   "vu_le": "2026-12-11T13:30:36.191980+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic et OpenAI répondent au Bureau de l’IA de l’Union européenne - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN2x4VGZ4RlNRSGF2MEd6dWpHamJpeVhBM09DMmRiWTZpY3NZd3hQeXdSOVhLc2gxS2tEb3QyUWc3dGxjQU5NbG1YdzV4UFctd0k0N2dwUjMxVzJFaHptdjdaV2k0WlZxdGt3cjZuaUFxVHR6Qy1rUDRTX05SazRQT25xTFFjVW9ERUFDUjhLTDlYVklUQkpBekxOeDd3MWhSb0VuYllNbHk4eDRsYUo5S0x5V0VNMjJNajZKY1NyczN4RXZqQ0k5NUdRTQ?oc=5",
-   "date": "Fri, 11 Dec 2026 13:17:32 GMT",
-   "vu_le": "2026-12-11T13:30:36.191980+00:00"
   }
  ],
  "erreurs": []
