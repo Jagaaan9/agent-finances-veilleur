@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T13:00:35.415796+00:00",
+ "mis_a_jour": "2026-12-12T13:10:35.118549+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44338.54,
+   "prix": 44317.07,
    "devise": "EUR",
-   "jour_pct": 1.79,
-   "mois_pct": -33.51,
-   "volume": 42.61519516,
+   "jour_pct": 1.75,
+   "mois_pct": -33.54,
+   "volume": 42.78260145,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,83 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic stock rises as CEO takes aim at Jensen Huang and Mark Zuckerberg over AI safety - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUFRIQmk0NlJpS2RtREZjT0FPYzFGM2ZtMVFSa2JmSi1RcEY4WVB6bDdoREp3TF94eEZiVzhQZ0t1YnRNcVBMdy1GQ241aWMwRUZnbFJDMUdFRlRhRjRIMldJZlZhQVUxUS11U1p0ODA5b0FxbEF0Q2Z1U2Y3N3JXRkJfODVCODJlSXpHWTd3QS1RcHFYZnhxR0JYUQ?oc=5",
+   "date": "Fri, 11 Dec 2026 16:39:38 GMT",
+   "vu_le": "2026-12-12T13:10:35.118549+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic’s IPO pop goes into reverse as shares fall below $83 - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBscmxLV0ZiUlZvUG0zaXZnMXlKT3NqYjFPWXVPYmk3aGdoYzlob3NURktCRjl0SlF5OHNXaUFzbkVGdm5jTi1raFhHTFlnX2V6RUE?oc=5",
+   "date": "Sat, 12 Dec 2026 08:17:14 GMT",
+   "vu_le": "2026-12-12T13:10:35.118549+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Pari inédit des Etats-Unis sur l’IA : les voyants sont au rouge - l'Opinion",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjBmeXc3eTg1WWVDa0N1QVFYRHlGYkZJX3AtQldiYUs1YS0wbzhNV2d1RnlQMzRERUNhV3dLSk5rOHUwUnJ4MS1UQXNqMUFBTVFBRUxXY21JR2FJUmt1TzU0T18yX3R6MFNGTk53LUpvcTlLT0sxemNBd01pRUhhcmNrZmZnOUNQUlRETG1QV1VlR1R1eFhHWg?oc=5",
+   "date": "Sat, 12 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-12T13:10:35.118549+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI devrait faire son entrée en bourse à New York au premier semestre 2027 - La Libre.be",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVWl1eXJoYTBrdW9kZTFRNWhNV05HNkFYaGl4ZnhzNUhacW5RMEhCVTBPZGNOaWszNFJiNEVFNnJFX0M5TjNfOXZiU2ZsZ09lVG5LVVdNSXVrNTdVMU5qT21Yb3VBZjFZWEtSWUxMWTAwSF9FUzM0eTVveE56X2VsUTExMWRkN2hDbko5OTBYaXFKeUhmQ081WVR4V2VBN0pWeWZlNmRjaGxpSkE5MEJJYTVoanl5bmNsOXBIZVZYdEx1WG9xUHVsa082V3FUWS1GZHpMcV9GUDZBbWpIdDQ0c0dQNjFZZE8ycUVudnFxOA?oc=5",
+   "date": "Sat, 12 Dec 2026 10:04:00 GMT",
+   "vu_le": "2026-12-12T13:10:35.118549+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Gulf AI Ambitions Face New US Chip Rule Ahead of G20 Summit - الحرة",
+   "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1nT0gwVXczS2ZTQ0Exbl9JOElFQmgwUzNtN1l4Uk1acjM2VDdXMjR3cGJzNzBrbHdyQ0gyaWNoUVd5QQ?oc=5",
+   "date": "Sat, 12 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-12T13:10:35.118549+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why Rivian CEO RJ Scaringe bet that winning in self-driving will be the key to winning in electric vehicles - Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fVTY3T1ViWUx3dGltMC1wZ0ltRjZqODl4N1BLblFpZlFoVU5GTjNITGJfNlU3aVVxZFluZ0xmQkk0d2JjS003UXU0SUFubkJzODVxYlNQUW1Lb2Fmd1loUGZjc2I?oc=5",
+   "date": "Sat, 12 Dec 2026 12:20:00 GMT",
+   "vu_le": "2026-12-12T13:10:35.118549+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "SpaceSail Misses Brazil Satellite Target - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWThDZHdfZDAyNmJGeDVCTUVFRUZhVDNIWnA1cFIxczdMRFZ0eHFuNVdUSGRGaS1LT1dabjZ3RHZaLXRVdEpRQ2gtcHE4eG5BTUZtMml0Q2pPZ3YtNmdwajBRbWttOGl0Uno5MEZ3YUJEUmZ4SlJzX3o3YS14VDFFNXRCMEN5UEZ1WjJBNlotWkU?oc=5",
+   "date": "Sat, 12 Dec 2026 04:58:00 GMT",
+   "vu_le": "2026-12-12T13:10:35.118549+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India bonds ride Treasury rally before new 10-year sale - ETCFO.com",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ2FYVWUtOVVPVE03VzZuc3dnRmNqMlVSVnAyRnU0cmJsZ1ByeU1rRGY1OVhUZjlXS0RyMDJhZWt0Yk9jSTdFOGczZUpDdkl1R0ZUanBOZFI1T0Z1ekVJNnpRcFp3TnJuNVNBTzN2dGJpYlNGUDlncXV1MnE5QzU0U0o3WGZScDhRVHhmcmozQ254dEQ0N0ROVUw4dmxjTXpobFAtNXlMTXlRMHFnT3hzLdIBtgFBVV95cUxNQjEteUpjdFBoVkpsWV9Vc2gzMG41QVY2TlE5NHEzVTRyeklISDM2dFZxSERrLWJlNXpnLW5jdFNwVms5SGRlcFRWY3dERmZZaS1fTkc4UHQxY3Ewc3NNRmp0d2d0TnFIOVdoUnZrNTFobElTSlU2Wnc3Um9IZHo1U2JtaFdkcFNFQy1CUWdQdE1DVFRCYW9aRTFpdW5FQTVqVlAxNi01ZTZmVTV4OVVMd0NGRzRXQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 06:16:11 GMT",
+   "vu_le": "2026-12-12T13:10:35.118549+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Prio S.A. (PTRRY) Analyst/Investor Day - Slideshow (OTCMKTS:PTRRY) 2026-12-11 - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVJ2d3JUSjd1RzJWakFJaHR5RGJZbFdyYk9waUFycWNmeDdpM2l4bVV1a3VFYTZfU1Zwa0NNdDRpU25XZ20wYnMyVGZ0QmYwV3FhLWRFLUVqU0NqYjZWckd4LVRKcm1TOTNEZ3Z3Q09PUXZmZmlNOXQ0STBYaWt0NkNPTXlFMlpCSnFCYUtJWQ?oc=5",
+   "date": "Fri, 11 Dec 2026 23:13:48 GMT",
+   "vu_le": "2026-12-12T13:10:35.118549+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "CAF issues first green bond on Colombia’s stock exchange - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNzB2MU9yU0E1aXN2X3JjMENIWWpxUlJsbkVpeDJudkNOdnlRendUQ3RlQVB4RTJLUXNIZ1pDVldoaFBaN0F5X0U5X2h0SHliZUlkc19ocjBnaDh0dnNFbm44Rk83M2lRcFMyeGNsTXJlSnhTZm5BcmdxNXhmZUFnYmZucXJPWWhXN3BWbA?oc=5",
+   "date": "Sat, 12 Dec 2026 04:01:38 GMT",
+   "vu_le": "2026-12-12T13:10:35.118549+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Is the Bitcoin Crash a Buying Opportunity? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLU5jWkd5dVVQUzk0M1dKaHVVNW9EcHJlNnk3d2drUGZDX3RlSzNpM1dJWkJCeTF1TFlEanZyU2ZQZnpuZGxKOHBCUThXYmgzdG1HbENTV1Z0d292blB4Z1h5S3JNRXVQWEFJdlctZ2oxRlc0bTNDekdCYTBGakdTdHhWdG5yQ0dEWWJUVGtCYWpGbHVRZ0V3cWwzdHVVdw?oc=5",
+   "date": "Sat, 12 Dec 2026 13:00:01 GMT",
+   "vu_le": "2026-12-12T13:10:35.118549+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQkgwclpZelp4dXVhekFvZC1mbDR4TjJFVkJ3UlRDZHlBYVJNYlhKdnJBWV9CV2U5dXZFVFBLVWt2VENSRGMyTjN0aUpORnZZeUttMDk0S2dfRGNHN1BrM01Ncl9FemhDRHFQRFJtbXIzUVdYbEZDNUFlR1VnOWxWNWRmRDVIcHFWelpKYVBtSFZoVHNTNi1mSk1YNVU5bnk4WmN3aTJfV2lEUlF1ZFJpbnF1VF9IRFlUMFZ1S3pjbDN2dm5Edm9IUjB4cGtXR2oyVDAtTWNxTDMwMkQ5YU5GMw?oc=5",
@@ -6433,83 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaDdEc0ZUeF9Ga1RMb2psZnVnSnNIVWdSQkI5Y1BiOHRraHJEOTJkTjFWb2ZSamQwT0k1U3NGSXZDZUc5SU1WdDBBeTMxZEwtWm1LTmFSdWNkUTREMVpOaW9TQ1p4X3Z2VFBMSjR0TGdjY1lWbEFXaWtmVkMyZzhzOVJ4LXgzMEg2Rk5RMTkxUGRmbXpPTDJmc05HcmJVZXM?oc=5",
    "date": "Fri, 11 Dec 2026 09:55:13 GMT",
    "vu_le": "2026-12-11T21:00:37.277572+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMzM1SklRTUgtUzNwb0JIbzFCeEgxMEJ6cTlUZ2JONWNia3F0YzdhOW9TOWJpdkJiSlBycUotMGk0eFJNR3BrZWdKeDZzZENKMHp4blpZQlZ1Uzc0NEkyeTNpa3h2SUZpQW1zY1JJQW5FRExfNjJLbVgweHZId2hVa1J0YmhRa0VjWVlnNlFCczRsaHJNTE92TExHaV9MMFBnb2VZX1NsdGF1ZnFTWWYyLVhNZDM?oc=5",
-   "date": "Fri, 11 Dec 2026 17:13:07 GMT",
-   "vu_le": "2026-12-11T21:00:37.277572+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Did Nvidia Just Change Its Business Model? - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb3g1MVVEQ0kzMmN1Y2JjbERiYzFERFlicDNvcWE3RkVXZWNIazJLWVZ2VnVtR0pKQmpWUGZLNXB0R2lTbmJMUmstY2xqNUhTUGsyS3VwU2hXVEpPLUROZXM3TzJuZTlIdGNLbjk0eE5PcTJNUjVFWHAzbG13ZFEzT2J4dUxlcUYwRFRr?oc=5",
-   "date": "Fri, 11 Dec 2026 17:45:00 GMT",
-   "vu_le": "2026-12-11T21:00:37.277572+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is MongoDB (MDB) Below Fair Value After Its Customer Growth Slowdown? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTF9lMkJtNk1jbkZldzFNRUZEcm41Z09sNnlqSzJaSURpMDl3UlRxZUExQXUzQVNyMGFxLUVVQ1M0V1VXSkNMT3RRTjRWMnJWVThiVE5Qb0oyc1Y2UktFdlpVZl9od0pKTzFWLTJNSzluYkRzdnQzZjRaVGxpaU5DQmlWX0RGTWlqYVZSampwSTNPbkxQUk1BUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 20:20:54 GMT",
-   "vu_le": "2026-12-11T21:00:37.277572+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "EnerSys (ENS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QZ0llUmlhQ1oyTUxXaVdETHNpbkJ0WEd0OUpsUEdwT2I1bzBYLUN6Z2JEWnVWQUd2ck9YLVdTRW5VYmlKeXhHVjV5T0RXaGIt?oc=5",
-   "date": "Fri, 11 Dec 2026 15:38:32 GMT",
-   "vu_le": "2026-12-11T21:00:37.277572+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Space Industry News And Top Aerospace Stocks - Investor's Business Daily",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeXZzTFpqc0FFYjFTMVBQRTBoZ0NXSjN3aWpLMTFac3J2ckJqZmE0NExtUlV0MjFNRlQ3bXJtLUR2UDJXRzRhN0p1aVVyb1hBdUgzVXlKYTVtZVpPR1EwR0pIYmY4T0dMZ0tmcVVpbkw0TUpsY0pRd0V6bjRka19tVG1mejRObGVNLWctZ3pmMmVtWHJZNWxVUzgzSi1oWVNI?oc=5",
-   "date": "Fri, 11 Dec 2026 17:23:00 GMT",
-   "vu_le": "2026-12-11T21:00:37.277572+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them — ‘end-to-end compliance business model’ means Nvidia will retain ownership of chips for entire useful lifespan, starting with Vera Rubin - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR2JzR2RNcEdRbGVTOXJ3cVNsdEFDUDhMMWZpRU9QYWMzME1HYk5Sam9yajdTaUNwX2JrQXZKS3laRC1va0dEVkNMX1V3VENrZVNSZmlvdUFycWIyZU1xZTU0cm5iZmw5SVQxMVpJQjdsdHF3ZkZxWU9LdnJocUZDVmZwNUdCM1dTRHVQTlQtR1NfcXZKbW5henFrR2xiQkNVekE?oc=5",
-   "date": "Fri, 11 Dec 2026 17:49:54 GMT",
-   "vu_le": "2026-12-11T20:50:37.681956+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "This week’s earnings: AI infrastructure wins while consumer and software guidance disappoints - Investing.com UK",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPb3hBNFlVN1RRYXFzWWxLdGI5VU1iRUhWdXQwa3VrVTdSUE1qQWI1cmc5QXZPR1poVWs2bE8tTmRhUzJfYzM1WWFsbVJ5T3hoZWNzeGJWWjA2WXRGU2FyRVMyOTRKVDdxZ2JnNDV0NjJESzNGcFF6M0FyT3BGcVRyNnhyUDBHT19JRnVHdURPbmQ0VlFfVTZiNkFtdFJiT1c1QWM3X3dTZFhndmdjblloTzZTdFp5RDZXNUJQcDdjdGd5REVNdUxBVWh4SDhDb0xNTWxFdmg5NEwxVDlQcWJyeXlsamRJQ0E?oc=5",
-   "date": "Fri, 11 Dec 2026 20:38:00 GMT",
-   "vu_le": "2026-12-11T20:50:37.681956+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Maurel And Prom (ENXTPA:MAU) Stock May Be Undervalued As Earnings Stay Strong - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbHc5aXh6TXN2WlBOeWdKS18xd19LZjZHcnE2SGtjQlNtWUd6WVlod2Y2SWluSkEtNnZYSDQ3TFpfUV9JTWM1aDRyaF9iZDlnQVNDRGtUN19XbEh1aVd2S0Z1R2VOSG5QajRYb0tLV2VhSTc0UHhiaUFhWFJRVnhuN3FvRDhtOTVjUnRjc282d0laUXYyYTBJMA?oc=5",
-   "date": "Fri, 11 Dec 2026 20:20:51 GMT",
-   "vu_le": "2026-12-11T20:50:37.681956+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Want Dependable Retirement Dividend Income? 4 Industrial Stocks Backed by Missile Contracts, Freight Rail and Trash Collection - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQkRYVDBDYXBTbndBLTd4NDRsTDNST1hpTllzWEFrbkVpMXpPMXRVdV9sOWhDUHVwZTlxbHExX1Vya1NIZEdoVTdTYWNQamU0bENuLW0yREx0NGg5YUswSlRtQnN3WVl4djZodFo5cTZ0ajYydGkzSzJjcUkwN2MyM1pJdS1VLXYxTWd0d2RfV2JHM0JQSmtFUUtGeGg3cXRLS05QakVVZEVyY2VSb2tOdnltbVk5cG5mY3M4OFRVS2k3UlhZUzRHM0tuYVgwQzV6RjVKVEthTXBDaUIyUmNMR09EQktSelNvMG9kdVJ3RHYxUi1hamsxbm5pZUU?oc=5",
-   "date": "Fri, 11 Dec 2026 20:37:00 GMT",
-   "vu_le": "2026-12-11T20:50:37.681956+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSnpKc3N2cUZjVEtSdTYwdDg3Z2twYTc5MmJ1ZkJIUWhYdXZmeWkyQmlBVHJ2cnJFZHU0X2xNY3FYUkd6SV9IVU9jOUxMMURWOUNEUnY4bUFseDBRdThNd1BPc3puR3JiUXhqX2pxTDZtRzdkQjVZUmh3c1EtOUtXYXB0Mk1Qc3NITXhwSklHRDZWMjdZeHEtdUpERHVTYUIzZlY0RnF1Q0cwTnJuOW9BM3RKQmxvTHNxRThtY0lMeEg4aHA2cWtvbGlLNmhscHF0VHhjYmxCVQ?oc=5",
-   "date": "Fri, 11 Dec 2026 20:46:53 GMT",
-   "vu_le": "2026-12-11T20:50:37.681956+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Can Anthropic stock continue its recent climb? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRV9HRTJFcHZwUi11bDNtamZsbThHNXJvZVBUcmZNUk9Ucjh2aklZVEJxQVB0WklIMWtmX1JGYkY3RGw2UXlXNEZrYWtGaXhjOXBleVFtY1ZWR190ZFpzZ3JuU1hnYTY4V01RWFo3MVkzOE5JSW1wckJ0czNZYTBoYkUwUVhjR1M2TEhJYQ?oc=5",
-   "date": "Fri, 11 Dec 2026 15:56:11 GMT",
-   "vu_le": "2026-12-11T20:40:44.076173+00:00"
   }
  ],
  "erreurs": []

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44338.54 EUR, jour 1.79 %, mois -33.51 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44317.07 EUR, jour 1.75 %, mois -33.54 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,17 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic stock rises as CEO takes aim at Jensen Huang and Mark Zuckerberg over AI safety - Yahoo Finance
+- [Anthropic] Anthropic’s IPO pop goes into reverse as shares fall below $83 - Digg
+- [Anthropic (FR)] Pari inédit des Etats-Unis sur l’IA : les voyants sont au rouge - l'Opinion
+- [Anthropic (FR)] OpenAI devrait faire son entrée en bourse à New York au premier semestre 2027 - La Libre.be
+- [Intelligence artificielle] Gulf AI Ambitions Face New US Chip Rule Ahead of G20 Summit - الحرة
+- [Intelligence artificielle] Why Rivian CEO RJ Scaringe bet that winning in self-driving will be the key to winning in electric vehicles - Fortune
+- [Pays émergents] SpaceSail Misses Brazil Satellite Target - Briefs Finance
+- [Pays émergents] India bonds ride Treasury rally before new 10-year sale - ETCFO.com
+- [Pays émergents] Prio S.A. (PTRRY) Analyst/Investor Day - Slideshow (OTCMKTS:PTRRY) 2026-12-11 - Seeking Alpha
+- [Pays émergents] CAF issues first green bond on Colombia’s stock exchange - IntelliNews
+- [Crypto] Is the Bitcoin Crash a Buying Opportunity? - Yahoo Finance
 - [Intelligence artificielle] Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail
 - [Rachats et fusions] Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity - Moneycontrol.com
 - [Défense, énergie, matières premières] L3Harris, General Dynamics, Lockheed Martin Land Over $15B In Pentagon Deals, But Shares Remain Flat – A Look At This Week’s Defense Contracts - Yahoo Finance
@@ -453,14 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic Stock Forecast After Nscale's Pause: Will ANT Hold $107.45 Support? - NewsBreak: Local News & Alerts
 - [Anthropic (FR)] Time désigne Dario Amodei, patron d'Anthropic, personnalité de l'année - Mediaterranee
 - [Chine et Asie] Nvidia to rent AI chips abroad, taking on hardware risk amid US export curbs - China Labour Bulletin
-- [Chine et Asie] 2027 WAIC HONG KONG Global AI Conference explores industry trends, fosters cross-boundary collaboration | Corporate - EQS News
-- [Petites valeurs en croissance] Caris Life Sciences (CAI) Stock Sees Modest Fair Value Cut As Analysts Split On Growth - Yahoo Finance
-- [Pays émergents] Craft Emerging Market Fund acquires 3.55% stake in Pashupati Cotspin - scanx.trade
-- [Pays émergents] ‘Modi Toh Modi Ka Kaam Karta Rahega’: PM Modi says ‘today’s India dreams big, delivers’ - The Economic Times
-- [Crypto] Dogecoin price on Dec 11, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Le cours de l’action Anthropic s’envole alors que son cofondateur s’engage à offrir des actions à 20 millions d’enfants - The Coin Republic
-- [Chine et Asie] OpenAI sets up first mainland China subsidiary - ET Manufacturing
-- [Chine et Asie] OpenAI gets a Shanghai subsidiary. Don’t call it a ChatGPT launch - Digg
-- [Banques centrales et taux] Cook, de la Fed, affirme que l’inflation est la priorité absolue de la banque centrale et qu’elle a guidé la décision sur les taux - Zonebourse Suisse
-- [Résultats d'entreprises] 68-year-old Denny’s rival dining chain closes 132 restaurants - Yahoo Finance Singapore
-- [Petites valeurs en croissance] Imerys (ENXTPA:NK) Stock Could Be A Bargain Based On Cash Flow - Yahoo Finance
