@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T20:20:35.681224+00:00",
+ "mis_a_jour": "2026-12-12T20:30:35.955297+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44362.36,
+   "prix": 44378.93,
    "devise": "EUR",
-   "jour_pct": 1.85,
-   "mois_pct": -33.47,
-   "volume": 91.43133477,
+   "jour_pct": 1.89,
+   "mois_pct": -33.45,
+   "volume": 91.95809306,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Selon Kaplan, d’Anthropic, l’IA sera à l’origine de presque toutes les grandes découvertes scientifiques d’ici 2027 - news.lavx.hu",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc2Q5Mjg1UW9BakZzOTV4c0xOWmpaa2tJUFNncGx1c1ZZN09OUjlQOUszby1VSW5PZjlwMVNuTGI4Zm1UcC04WlIzV3FJS3AzbmFlNExlRDR4Q0UxUlBXWGRlY2RBNTdfSVd3d0xlV3JsU2hVNVJSREpqMnJYTkNqWm5xbVc2ckUwWkx0VWFpcVZKM1JYM2NJa0tGa0N1Ump0U2RzWXBTRlJSc0s4VjExd2k3SUZUdTBXanRjRWFsdTExRWV0eTFNNmRfVUdlOGpSMmJackIyY1ZhOHdSbmc?oc=5",
+   "date": "Sat, 12 Dec 2026 13:08:41 GMT",
+   "vu_le": "2026-12-12T20:30:35.955297+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ABB envisage une introduction en Bourse de sa robotique face au blocage chinois du rachat par SoftBank - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOVUUwUXdJNV9yOUxabDduQm9qWTNxckh0eUZNR2I1S3N5MFBvNWxyUURhT0RwMXNPVU9rTGVPbF9qY0ZkUjZRaTdWWWE0UjNrLW8tSlRJYmc4bEdFWWR5bTdsRzA4R25na0MtOUVyY2FSajZrTFZFSmI4MHN4SDRDVlVNRGlSWkI3TF9aeWhpamtjeDg2SENmWWRrQmVqN01pTVhDMzNVRUlYNWE2TFZrMHlnSV8tS3BNeHk5Ymk4YUFLRGlPQV9LTDZLTk42amhfUHllRjVFbFEyNmU1dlBsVjUtTUdlU0JEWHBZaEZrbnZQZlFMazVjeUNxT2hUdzVTcl9WbFlUUHhKR3h0S2FEWVRpUVJMSVJBdFM4QWtRTThQQnRKQWZLbU5nLWM0R2U0YXMySW9GVXdnOTdRWEVaWTUwUDE3UQ?oc=5",
+   "date": "Sat, 12 Dec 2026 03:28:23 GMT",
+   "vu_le": "2026-12-12T20:30:35.955297+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPY2pUMTRpU25YaXJlWkJ6ZnZDeUlDeGVwZUVUU1JVcTRWd1dlY2pBUlBJMjRKSE42SURvZ3IyME9YR0hLZ21fTGNPX2RZWnNQUnBIUXltNERaaXY1S3Fmb2VoaWFwZHRibmo2bVhCWFZnTkYxdnA2aXZOcmlJWlg4SDRreDlwZlJKTUN1cmFJNktxYzk5cXVkX3Z3dG5wZGliYlhmMnA4bklCQWR2dDkxR2cwb1BZRUoxamJJclpaN1RKTE5lMS04R1VENjNicVdrTXJ1b1RUQ2hyMDQ5bUNTV0NTYTBDT1pVNXc?oc=5",
+   "date": "Sat, 12 Dec 2026 19:50:35 GMT",
+   "vu_le": "2026-12-12T20:30:35.955297+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Gopal Sponge and Power Completes 55.56 Lakh Share Acquisition in Vraj Iron - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSEhOUXpMWU5fSkI2aTczY1JTNFdqakpOanF1bGpESjZYVnRIRk1BNDlmRDJhSlhiLVdyMXk2cmpFUGM5cHZ0Y0s3b1FhZlEwMTJfVUZtckxVckpMXzJ6NHVXcGlIRDNLQl9tY1NoNnR0SHBpREJxZnc5MnNTWGdTMEo3ZF9vZ0xXalNxWThLNll4aVBwWVJoLWVZVk1ReHpzZHd6Ui11SnNObE42eGNpOXEtN2ZlVVEtUkpkY3YzTC05eXdwNHUtOGY2RnJtN2pMeGdBSnlxSU53bDg5?oc=5",
+   "date": "Sat, 12 Dec 2026 01:05:01 GMT",
+   "vu_le": "2026-12-12T20:30:35.955297+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4VkZMMU9DUG5Tb2xQLWlDeV9fN19IaVhONThPa0ZqMFNoc1lCV2F5bFhGVi0xYVBRUXRETUNXV0NCQ3pxQVAtdTQxMTJ6bWRNckxCZEU2UFprQzhuNWQ2TWYwUWxVMFd4aFRhdmRQVUROSXh4cU1N?oc=5",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWThUQzdpNEt1VElXbHg4aVpUSHJvZDM4VnY2dUE4OWVnb21VMmNBcGlmSXhSelJxSVVMUVYxenp1VnV5MkZENm5MR21OX1paaG5sUl9iQjdxeWpsRm8xeHd6WTlIcXJoa2UwdnZ4SEJWcUMzcDlNRDZMTTV1STlnZTNBVXpqMDNpU2Y3azM3WWFwZjZVWS1RSEJBcVBxM1F1VjNSa2ptX2s4MzVUbk1fVzNoZWk?oc=5",
    "date": "Sat, 12 Dec 2026 05:05:39 GMT",
    "vu_le": "2026-12-12T07:50:35.470866+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Saba Capital Management, L.P. Adds to Gabelli Ellsworth Growth & Income Fund Ltd (ECF) -- Shares Look 42% Undervalued on GF Value - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTVBTRlpyOTBaUFR6cFI0eVpCYjM2WlZPUzl5dE1GZDd6QmMxbTZMS1VrWTZzekpnRnllbjZKWFBxdzRXN3NhUUVMOHJaUjVucUZ3bmtEZU9UeGhQcy1sWW1SaS1jVC1RYjNIc2xXWXhjY3UwLVJ1YmJPVzU1eEFMU1haNHhlS1o5VVlqT2lZaDdSMG5hLTJqM0RzQ0p1UzR4SzJ4engxWWdxOHJ0UFZkNThrYUFwYjgyYlpXTlc4QW5HUVBfZS10VHEwdFptZ3RLa0hhbW9PX2hfaDV5aUtDVVZJckFjVDMwRVdQcW5B?oc=5",
-   "date": "Sat, 12 Dec 2026 03:05:19 GMT",
-   "vu_le": "2026-12-12T07:40:40.143452+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Mainova (DB:MNV6) Stock Could Be 15% Above Fair Value On Dividends - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1BURFE3WjdGek1xWEpYTmZueWUyN1lIS3JDNkp3ck1BN2dZXzlycFB1cjZ2MDh1MEIxVlZqYmdKSldqLWNzWGNfTUVhN3dmdkRtNjRuc2tiWDROMWxvZnRtamQ5Q1lyYkVpZW1tMm9Wc2V0MjgxejdkeFA3WWN6WUhtUXdwZHpzOXpKX0g5VlVXYnpvYzhB?oc=5",
-   "date": "Fri, 11 Dec 2026 22:13:48 GMT",
-   "vu_le": "2026-12-12T07:40:40.143452+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0tqdnBaNW5VemxoMTE2SnpXdXZfYkxHTUNEQlpKSGhfMG84TXRpZ0tkczV1NDBNZUhPWEE3dkRkd3FibVN6Y2NEeUR6cjc3NzBSWGZMSmNrdzVHX3FyY2Q4NTJmQmZtTjdMejl0X0dYZVBWZm5kZU1oTV9pbTBIQy1yUmJWWHVPOXdnWDNUdw?oc=5",
-   "date": "Sat, 12 Dec 2026 06:22:00 GMT",
-   "vu_le": "2026-12-12T07:40:40.143452+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXTSAcwBQVVfeXFMTk85YndrS2xKX2NoQ3k1bWFHY09HVzN2VGU5R0oxNlZUcEg2bjdHR3IwRElkbkYxUGRJaHJhTExSUU9rYkdCYXBFWmlIUmtTTkNfWmk2SUFXZFR0eGRad2hxejY5VF94ck1pMnB0bXJxbldsV0tkX0VQM2g5UlZtdGlvWlMtRHo0TWlYdnpQMVBIeXlqV3V2SkFRU2NadHVycUk1WkRaRVZ3MUNlS3ZzTVExMTBDUERDdFJnOHJhX01EV0xkOGVBTFRxUC1K?oc=5",
-   "date": "Sat, 12 Dec 2026 07:19:18 GMT",
-   "vu_le": "2026-12-12T07:30:40.952070+00:00"
   }
  ],
  "erreurs": []

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44362.36 EUR, jour 1.85 %, mois -33.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44378.93 EUR, jour 1.89 %, mois -33.45 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Selon Kaplan, d’Anthropic, l’IA sera à l’origine de presque toutes les grandes découvertes scientifiques d’ici 2027 - news.lavx.hu
+- [Bourse de Paris et Europe] ABB envisage une introduction en Bourse de sa robotique face au blocage chinois du rachat par SoftBank - Bourse Direct
+- [Rachats et fusions] Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail
+- [Rachats et fusions] Gopal Sponge and Power Completes 55.56 Lakh Share Acquisition in Vraj Iron - scanx.trade
 - [Banques centrales et taux] Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - TradingView
 - [Banques centrales et taux] Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - TradingView
 - [Marchés mondiaux] Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Attys In $1.5B Anthropic Deal Say Other Firm Wants Money - Law360
 - [Anthropic] Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle - Yahoo Finance
 - [Chine et Asie] US Probe Traces Nvidia Servers Routed to China - Briefs Finance
-- [Petites valeurs en croissance] Tinna Rubber Gains 2.50%: Key Upgrades and Technical Shifts Drive Momentum - MarketsMojo
-- [Défense, énergie, matières premières] Stock of the day GE Aerospace surges. Analysts tout these markets. - MSN
-- [Défense, énergie, matières premières] Kratos Defense And Security Solutions (KTOS) Stock Looks Above Fair Value After New Contracts - Simply Wall St
-- [Crypto] XRP price at Dec 12, 2026 at 12pm EST Crypto Prediction Market - Robinhood
