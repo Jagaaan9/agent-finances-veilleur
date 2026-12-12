@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44292.56 EUR, jour 1.69 %, mois -33.58 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44147.77 EUR, jour 1.36 %, mois -33.79 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] « Capex IA : ce que la dynamo et les chemins de fer nous rappellent » - Les Echos
+- [Banques centrales et taux] Goolsbee Sees Risk Fed Is Behind on Inflation and Rate Hikes - TradingView
+- [Chine et Asie] [Weekend Money] "China Stocks: Exports to Peak in First Half... Focus on Domestic-Demand Stocks in Second Half" - 아시아경제
+- [Chine et Asie] 2027 WAIC HONG KONG Global AI Conference explores industry trends, fosters cross-boundary collaboration - Thailand Business News
+- [Pays émergents] Corteva Has Divided: Preferreds Now Have Different Ratings (NYSE:CTVA) - Seeking Alpha
+- [Défense, énergie, matières premières] BlackRock, Pictet See European Stocks Trailing in AI Revival - Bloomberg
 - [Bourse de Paris et Europe] Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse
 - [Chine et Asie] OpenAI sets up 1st mainland China subsidiary amid consumer electronics push - Business Standard
 - [Intelligence artificielle] Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post
@@ -455,12 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] German parliament approves €3 billion in military purchases, mostly Patriot missiles - Defense News
 - [Défense, énergie, matières premières] Stock Of The Day GE Aerospace Flashes Buy Signal - Investor's Business Daily
 - [Défense, énergie, matières premières] Is Howmet Aerospace Stock Outperforming the Nasdaq? - Yahoo Finance
-- [Défense, énergie, matières premières] RTX and Huntington Ingalls Have a Combined $426 Billion Backlog, but Their Dividends Tell Different Stories - Yahoo Finance
-- [Crypto] Why Do People Think XRP Will Reach $10,000? - 24/7 Wall St.
-- [Crypto] HYPE price on Dec 11, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Can Anthropic stock continue its recent climb? - Invezz
-- [Anthropic] Should Long-Term Investors Wait for an Anthropic Pullback Before Buying? - AOL.com
-- [Anthropic] Anthropic stock gift for kids: Brown's planned gift - NeoTeo
-- [Petites valeurs en croissance] Five9 (FIVN) Wins At Americor, Is A 32% Undervaluation Still Credible? - Yahoo Finance
-- [Petites valeurs en croissance] Can Fin Homes Ltd. is Rated Hold by MarketsMOJO - MarketsMojo
-- [Bourse de Paris et Europe] RENAULT Cou
+- [Défense, énergie, matières premières] RTX and Huntington Ingalls Have a Combined $426 Billion Backlog, but T

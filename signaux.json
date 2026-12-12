@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T09:10:40.942165+00:00",
+ "mis_a_jour": "2026-12-12T09:20:37.169021+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44292.56,
+   "prix": 44147.77,
    "devise": "EUR",
-   "jour_pct": 1.69,
-   "mois_pct": -33.58,
-   "volume": 25.32559407,
-   "volume_relatif": 0.03,
+   "jour_pct": 1.36,
+   "mois_pct": -33.79,
+   "volume": 32.1982097,
+   "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3712,6 +3712,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "« Capex IA : ce que la dynamo et les chemins de fer nous rappellent » - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSWhNSng2NFdKRW03TklXanB0dW9Xdk5Fc1BEV09ENnA5anp3ZWVxMUFFZ1A0c1JpSW40M09GTnVTNjJLN3h4ZXRPai0yZzJNdmhUS3JOeE50WXRONmZkbmhXa1FkSTZfa0pLS2ZqM1U0TFQ4TnNDSGViZmd3LTZXUmZpVXZ5TVpkdVF0bEFxZExFODFtUS1wRDlwQjNtWE9Mb3JOX190LWtNLW9EWUlGN3FUMnpMX09PZW5UbEt6RE02cHIwV1kyWWNObTJBUnpkeUE?oc=5",
+   "date": "Sat, 12 Dec 2026 08:00:35 GMT",
+   "vu_le": "2026-12-12T09:20:37.169021+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Goolsbee Sees Risk Fed Is Behind on Inflation and Rate Hikes - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTVVLaWd0bHJONWdhNnJTOHVQXzRTZ3BaekdXS3lLelhpcWpOR3NhcHVOQTBTa1E1cXdwT3c3N3NEOVdKaWtOdkNlNk9YOE1jLVZPaWZ2c193Y0tyYy14VE51TnJ0MzRQcHoxTkUwcldNZU5iNENMUWgxVEdoT3JBTHllRUJBM1p3cHBodlBXeHdncloyTDJ1V1MtNGhaRnBTSGJDcmZRMFZISnlxODZlSTJmV2lGa2UxUFg4U0p5dw?oc=5",
+   "date": "Fri, 11 Dec 2026 21:41:26 GMT",
+   "vu_le": "2026-12-12T09:20:37.169021+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "[Weekend Money] \"China Stocks: Exports to Peak in First Half... Focus on Domestic-Demand Stocks in Second Half\" - 아시아경제",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zMkJfYUhITTRZMWgwZHQwZEEzZDZxYV94Nl9rSUxDM3NqNGswNkpMMFZLNFEtNWJzMUdsTk9Jay1BZTh4OXE5MUxiWi01RWI4RjVuWTVHaWlHSVhIaDZwUVVHUlM?oc=5",
+   "date": "Sat, 12 Dec 2026 09:02:00 GMT",
+   "vu_le": "2026-12-12T09:20:37.169021+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "2027 WAIC HONG KONG Global AI Conference explores industry trends, fosters cross-boundary collaboration - Thailand Business News",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaS1zcEVYOW1GRWM5VHpNeFZqTDBqeGJncmpLVDMwMWZaOHRDV2lxQS1nbDBRdTY0STFwSmJ4WXVjTDRfT2F4Z2E0Y3BqdnZTX2FuMEhIZHMxSDJIMVJmcklhUHc4Y3M2Y0JxZmkyNEt4MFZZR1hpQVBJZ0tXVlYxbmd5Vjkxci00eUFibGRXeHp0UENDQ3RSU0VNd3FsVDZtMm5RVUdfLS1iNFQ0YjlWLUtXUTZOeF9KLS1xQURUaDJCMUFiSmk5OHZVczhFb29zeEJhSDQwQUpVVW0yd0dJUkNiMA?oc=5",
+   "date": "Fri, 11 Dec 2026 10:38:00 GMT",
+   "vu_le": "2026-12-12T09:20:37.169021+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Corteva Has Divided: Preferreds Now Have Different Ratings (NYSE:CTVA) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa192R0ZvM2o5VmlSNHIwMVkxakFVa1NYeTRfbC14ZHF4LTJDQkFTOWE5dDhtWjhsM1R1UDBDMkxGd3l1dGFQXzZVOE50MTFORHlVN2QzTVZZa3ZvaUx3X0hWUGVpS0x0WjJpVGhKVjM3QjNIQ2JVVlNETEFhWUozbVo3ZzJSZ1I4cFBzcVkxUjdXYThnUzQzeklvUzF4ZmM?oc=5",
+   "date": "Fri, 11 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-12T09:20:37.169021+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "BlackRock, Pictet See European Stocks Trailing in AI Revival - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd04tRXBsZDY1RG01Y1ZkV2N2UVZ0UktBN1NMbjMtU2g0T1JnSTBOUUZvcXFkS2RxcFhPLWRSVHd2MXZWbnlPWlZXUWdsOWdfdEJkRDdCdUxGM011OF9HQ2FyNWxTajNZWjlxLTlleExLSG11c2tPN01wLUVDc0xNYVlXcXlSRzhDM1R2NzFIR3ZOcTJ6QWhzMUgwMzg2N3IzX3ktR0lDcEoxbG5mZWZZ?oc=5",
+   "date": "Sat, 12 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-12T09:20:37.169021+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
    "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNlNoWkpmVFQ1Zy1tRXFVbXNmd3pCR2xIcDZJMjJNMFcxZ05SNnl0bUctc1Vjd2tWNWc2ZDExWmhnTGkyeE0zOTFMQnZiS3QtMFpHb0lnRHI2ZWQyVEVRa011NXVxbDFBSmpvT1NvZUpNTmpaci0zRXZFOTdFWTVIMGxpMWppMk04OWIzb3REQzZ4ZzR2cnN1djgzMnlYSWtmTWxJTXg0dFpmQ3gtcS1uZHF4NEdaWm9yeWdNNXZoc1BOVzg4OUI0RmJtbnNkZmlDdlp0QlBHWWVIUHh6ZEFBTXpBajlzWHlXQ3c?oc=5",
    "date": "Fri, 11 Dec 2026 16:36:22 GMT",
    "vu_le": "2026-12-11T17:40:44.688839+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "IKIO Technologies Downgraded to Sell Amid Mixed Financials and Bearish Technicals - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWmdhWTVvNXRXVi1XNDJpVU1IZ0c2ZjVOZW12X0tEckd1SHJXUmk3SVN1SVhMUDVsNkFMdTdXX3hDWVFwOWpPSTNKLVdwTnNCU0FXQXkycWJESWRqMVlhTmJWUVlXaElyenRiTEgwTXhBb3liRGloRUdkMzliQy1yamhaMUk1c3Q1MzlMeHBhdTNjMDNIMW4yQkZUNS1mN3hndnNvOXlPX3VBZFZPdFIydUVIbHppaVFIVFBMY3QyV2syOXliSGtoczg5clBMX0ViUVRFQWJmRHN0SUE?oc=5",
-   "date": "Fri, 11 Dec 2026 03:37:54 GMT",
-   "vu_le": "2026-12-11T17:40:44.688839+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "It Will Soon Be Possible to Add Crypto to Your 401(k). But Is It Really Worth the Risk? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ0Zrc3hUWEpmWklXMFVEZGhlYXdsMFI5d0dFdUIxblBQQkE0SVR1bVJtbWJGRjZ3UDZVd1RyeEpDZ2UxN0V3bnpGVThzR01QaVEzUktjOGVZUUVmN2NydmdCV2JmdlZEejMxTHpiQkRiTXYwS19qMmpJdVVvdFhSNWhmTUktLS1tNFY5NTlwbEcyWVNmODR6TA?oc=5",
-   "date": "Fri, 11 Dec 2026 17:29:01 GMT",
-   "vu_le": "2026-12-11T17:40:44.688839+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "This Billionaire Says Bitcoin Goes to Zero, but Its Past Says Otherwise - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNDl2TTZGTDBacmVVV0ItY2pibXpob2dsY3VoNG9kNnBYRWNsUEJxeTVqT1RKYnRWWUtOR2dBVjA4NGR6MFhGeS1ZVkp1NjNjeEJyZWgyWFNicnRUejlsQWNKQTc5VGRxNVJCU3IxdU1oUDNYVXREQ3FBSkQ1RnZQdVJqLVktMjBHT3dvR1NrTHZObzdyeHdLZE5YLVN5cUQ4?oc=5",
-   "date": "Fri, 11 Dec 2026 17:08:02 GMT",
-   "vu_le": "2026-12-11T17:40:44.688839+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Today, December 11 : Wall Street Rebounds After the Year’s Broadest Selloff, Gold at $ 3,726 - Eurasia Business News",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUFd3N1h6WENmQ0UtcWh6OTBHMWlWdHY4dkNBU2hreDJEeDZwd2hJeUpkSlpYamFhQlFMOWxfUkhYblF3N2FvS3VBT1NTdnZ5c01aN21Xak1qZ2QxUmZzODdSTW1KTzFqVU44UFFJVHlzZ20xOHB6elFzbFVkdTdOY1RFSi1lTTdjU1BfYV9CZUMwZjlBWHh2aUw5X1l1TkViaUlHMk5jTng3ZkRhQkRfa0FjS05rSFowaGRyYXI2VkxERnc5M29RVjVnMXZ5NUQzeG5lYzNiWHQ?oc=5",
-   "date": "Fri, 11 Dec 2026 17:26:42 GMT",
-   "vu_le": "2026-12-11T17:30:36.963884+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe dans le rouge, Paris limite la casse - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVU11SjJyUFNmTWg4NUxGdFIyWWZKX1hLbmh1RExxSWNVNlJMMU9OeXgwWDh4b1RoU2RQSW9mVmVaMnI5M0RSTDVQN3huSDdkcVdBMWRzSVM2YkI0YUtNTnNuYU9uaE5OSXZvdmZhRXI3N2ZxREItd0pjSEZ6Y3ZjOXgtSkdhdGhBTkw2ZkZ2TkhUdGo4d1Vkb1dBdGpCQzVoYmtXOVRNLWc?oc=5",
-   "date": "Fri, 11 Dec 2026 17:06:20 GMT",
-   "vu_le": "2026-12-11T17:30:36.963884+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSm10bEhiZ3ZHb1o1WVo3bGRWNFdYWXFiaHRPZkI0czBLSnhlcXc1ZmZKN0ZvQTJzTGpNellTaWE4dDJpVHZVWkQxVHk4MTBtS05hOWNjREVWNUhlQlMwLTFkb1FFMXdodE0wQk1wMnNsQ21oZGMzUVdYdFRoX0RlS3l0T18tdmNuR0xDNUtJbkVtOG0waEN4YXY0Q2FWblplSkIyZUlfRHBlNW1DeTQwUw?oc=5",
-   "date": "Fri, 11 Dec 2026 17:17:00 GMT",
-   "vu_le": "2026-12-11T17:30:36.963884+00:00"
   }
  ],
  "erreurs": []
