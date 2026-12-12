@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T19:50:37.641919+00:00",
+ "mis_a_jour": "2026-12-12T20:00:36.973037+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44311.14,
+   "prix": 44340.09,
    "devise": "EUR",
-   "jour_pct": 1.73,
-   "mois_pct": -33.55,
-   "volume": 90.27077181,
+   "jour_pct": 1.8,
+   "mois_pct": -33.5,
+   "volume": 90.36604197,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "FTSE 100 sinks as global stock market rout dashes hopes of Santa rally - This is Money",
+   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQ3ptQm40R05tb2VJNWpFVkRsTEZPVGNBSDVMVmRSWUhLZVFJMUhNSHNxVWtkZERrMHpwV1pVZEdOMG4zdVZlcDd5NUJvdmRORlRGZnlsemhVc2F0M2FCekFyOUtfUGpyX2pGdGdMbVcwaGkxSVc0X3BIcUFPallEbE44ZDRwM0l2NV9uTGItZ3hfdVFIR2JSSlpwNTBfZE52OWcxb05DY0VuTUtXVnlaak9NSHJtUURGaFJvY2FUSU85ZG5YcW1DRm9hWEtkY2pJOWZBOG5qWkVXc3dlaENmbHpReHUxYnkzWFJsQVVXVDYtSl8ya2tzSl9nM0hkM256aGVlZHZBOG1hclR4QkpYbEVaZw?oc=5",
+   "date": "Fri, 11 Dec 2026 20:05:51 GMT",
+   "vu_le": "2026-12-12T20:00:36.973037+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "L'économie vietnamienne s'adapte à la hausse des taux d'intérêt de la Fed. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT2RYZjZJVUEtWmQxVk1WWUJDOWRjR2NmdnhiaHIxQWVZVDE5YlhRWXpjVVFtUDlSWWNHT3picHNzRHBxOG54aDVPTDZRQmY2NFpxUGExa3V6Qm13YVNoLU5SamxlMXBTZjk3d1JSQ0JrQ09laFZzUFkzbXhVMUlRQjY2TXd0bkdt?oc=5",
+   "date": "Sat, 12 Dec 2026 03:30:00 GMT",
+   "vu_le": "2026-12-12T20:00:36.973037+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "actualites ACA PUT 5 09/27 (100) (CR1U275) - Option | FREX04002934 - Cotation EURONEXT PARIS MONEP - Bourse Direct",
@@ -6495,20 +6509,6 @@
    "titre": "Beijing Moves to Bar Humanoid Robots From Stealing Hearts - Bloomberg",
    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNThLekZVN19DSW5yT2JSM1BnVl85Y3dQTHA3LXpXYUVrTGNCaDd5OU1RdmpyWXhFRWRteUN0Uzd6NWRZUDl4Rmd3VlFVQ2lPTTRGeUxMY3RwT3VkYTl5b0RzdzZ0c0piUlNzSXZVcTFUZUtyTlZPRXVUZWpkLWo1OGEzdlZoTVJyMDQwU2RKZWNxNDhobWhuVVR3SW1MMEEzSnh3SHYzckJSU1Q4akhXQlFMNXRJdjEzU2s4VEttQXJKckFFQ1Jr?oc=5",
    "date": "Fri, 11 Dec 2026 23:29:49 GMT",
-   "vu_le": "2026-12-12T07:20:35.597933+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "2027 WAIC HONG KONG Global AI Conference Explores Industry Trends, Fosters Cross-Boundary Collaboration - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQM0QxT0dHNlJpZFpNZERyZjg4UUFvUEFrUks2MXJsa0xGaENoQjJvMVFzTUdUV29pQ2wzNjJKckM1V0t5YmIyaGZUcGpLNDRHOHhWRnh1NXU1OHFadHcybWo0bVhzbkdBdHJZYWx3dkQtQzlibDZXM2ZZa3hRM3Zaa3dKcUp1N09UaXV6b3pvM2tnbTBNdm1pLWQ0MnB4RHJ2U3BBdUx5aHdMZEZ0SFNhQjRjOElKazhZVFprWXFlSVdqVzlzVHNrNnVxVklqa19JOVVWd0hDOUc4WEcxam1KXy1FZnBkNGVCMzhVMlFLeHptNy0tQXNwZkJ6eWJESWk2MFlkNFVleVE4NFJOdlJZaw?oc=5",
-   "date": "Fri, 11 Dec 2026 11:31:30 GMT",
-   "vu_le": "2026-12-12T07:20:35.597933+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Tech stocks lead Asian rout as AI funding fears grow - Kuwait Times",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTk1mSjA0UWFzUE5qQ1lIdmVOU3RiZkU4aEtWZUpSMXBDNHZkRVdyc3lIWlhCZDlhVFJVXzB2dEJBT09Pa2tldlVrbkIzc1p4RmRRa2ZyaV9UVE9nVWhWTGVFeWc5T09uZ09obzh0SnVSVzdWT014TEpqd21aR3pOY3RJTHJfSXFxZTFHUkhiNEh3ZlM2NzkyYjVaQTRLWjRrVFHSAaYBQVVfeXFMTkM5LXV3c0hTME1hbmRjYkFNUmx0Yk1waUw3WVh0eFdaVklVYWZtNnRTdXVDUVZjTldsQWFqdVg2cG80b3pRR04xbkQ2bGxMcnd4a2dLaTgyNHB3MmNOQlg4Q09OX2ZtTzVsVzNmdHI1N1RjdksxMGJCNjBhU3F3ZERhNFFvX2VNYjJNS3BqWE5WNmxETEgxRHNFR3BLaWdVN2JhazhJQQ?oc=5",
-   "date": "Fri, 11 Dec 2026 09:21:08 GMT",
    "vu_le": "2026-12-12T07:20:35.597933+00:00"
   }
  ],
