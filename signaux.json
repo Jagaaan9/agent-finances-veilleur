@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T17:00:37.030902+00:00",
+ "mis_a_jour": "2026-12-12T17:10:35.793280+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44502.61,
+   "prix": 44438.12,
    "devise": "EUR",
-   "jour_pct": 2.17,
-   "mois_pct": -33.26,
-   "volume": 77.91490863,
+   "jour_pct": 2.02,
+   "mois_pct": -33.36,
+   "volume": 79.28784552,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic rejoint le Russell 1000 et le Top 200… intégration aux indices dès le 14 - 재경일보",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wUjVYZjdxS2VQUXRDWElZdlJYWUNOYmZkZnc2eF9VS1dTclI2Qk93VmFMTDY5aF9MZGF3OENnd2tJSkFTZWp2aWxLWWdfSkNlWmJOeng2c3hYVDRNN1cxTQ?oc=5",
+   "date": "Sat, 12 Dec 2026 02:21:14 GMT",
+   "vu_le": "2026-12-12T17:10:35.793280+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ELIS Cours Action ELIS, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TcWU1bTVVUWRvT19wNVFKWkh1QVR4X3p6ZXR6Tk9DSDBRN1c3NExRMjZ3MTBfcnVMTkhQQTJnNHk1YWlKNkxURzJ2RGRPMngzQ0dr?oc=5",
+   "date": "Sat, 12 Dec 2026 11:36:07 GMT",
+   "vu_le": "2026-12-12T17:10:35.793280+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Grand Pharmaceutical Group - The Pharma Letter",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TREJPbExsdl9VLXZQNlQ2QktBRGFWbWUzdGFyVG1tT3owX2x1bW14V2M1ZWFlOGR6YTY3WU4tQmg2dmxuZG9oS2dEVllueHlYTml1Y2kxc0xMWHY3MUFmMGZjQjM1S09nZ3JRM1FYSE91QmlibEpaTlptVlk?oc=5",
+   "date": "Sat, 12 Dec 2026 17:02:57 GMT",
+   "vu_le": "2026-12-12T17:10:35.793280+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Ciena Grew Sales 33% and Still Sank About 11% on an Inventory Charge - Money Morning",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHB6b1hXWFFJMDVIRWtkdnkyVEtqeUZfX2VWQTFWbVc1LVkwUDQ0d3lfUUtrVko2WDB6a1AwMm1BME0zRUp2TGVJLWtRVGJ6WmJQemJlanczM2M2ZXVPZVhfeGh5SHp0NTd3LWY1azVybVdxNm5IaUF3dkFZT0xIZ3IyNnhQTHlBcnl0QUlYeE8?oc=5",
+   "date": "Sat, 12 Dec 2026 01:47:42 GMT",
+   "vu_le": "2026-12-12T17:10:35.793280+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 12, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObUZLaUJYZlE0VkdNYmEwc3hvZGpkdXdLWVhJYnBvbXJUUVpmV1c4dkNiNFBBV3VBZHpDWklJZHk5Qk9SalRRV3FVUGJwVTFSNnp4ZFF6cnFzSXRzZElGTEZ6MHpzR3p4QU1xQkRJN1ZpODE2OVI0NFFKeUNVY2I5V1VWUDdxREZ0RWRfS29yN193REQtWVlvUGFtTThVeVVXaUh5am51alB4a2pnM1E?oc=5",
+   "date": "Sat, 12 Dec 2026 17:07:58 GMT",
+   "vu_le": "2026-12-12T17:10:35.793280+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVExOWGRtMXlHVkpVUUs0UXU4c1BCLThmcUlwR3JHaVJLcU04Ni1JYWpDLUdOdUE1Rkc4Y2RNRGlLRnlmSlVNY3RkVHV2b1dDcE9ZQlM1Yzl5eV9oTHY1NWhuYnhHQjMwT0xyNzI1dVZBQ1JhdXFhc0NDZ1hCbThNN3BoR3FZUFRkeVZrSTA4eUsyeXlUQ1YzZkk0X041cVA1Nlc0NlZfNTloSDVLWlE?oc=5",
+   "date": "Sat, 12 Dec 2026 17:03:55 GMT",
+   "vu_le": "2026-12-12T17:10:35.793280+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaC0tRE1GN3Y4cF9lVHd4WGpnOEhRMDQtbFJBSHZ4U2x1dEtqZmVWR01CVEdMcUxObzVXN3h3eVcxVkJvb05JUGNkVVpCeWo0cE9pS21Xa0lHcXhTTG9yazJKNG90V2RSRG1uVHNUdjBUX3E1ZVlWY2FrSkJiSmozWV9uRHIxOEdEdnZrTFpyNUQ5NjA2WFR3X2VRd3poSDByMTJQOUJDcEVFaUZHaXNpSWJEOXNXNVBXdjQ5Z2lPY0hfV3ZHNkZmNWlSRmNfa1BUSkRtXzA4NWlfRW9N?oc=5",
+   "date": "Sat, 12 Dec 2026 16:55:48 GMT",
+   "vu_le": "2026-12-12T17:10:35.793280+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc25kTWdha3BvdFA4RnRVdXQtM0ROWDl6T2ptajZfemVMejBxamlFTmRjT3RiR2xNSno5MFNpLUxfV3ZOLXZidXA4azNkUjNYaUFfckNGenpQZjZNVTIzSFAyM2Nza3FUOGY1RHE1NlFCYk91ZEk1TGhjQm9mNjY2Y3dhVGhNR0k?oc=5",
    "date": "Sat, 12 Dec 2026 00:32:05 GMT",
    "vu_le": "2026-12-12T01:20:34.700971+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Institutional crypto investment: dollar liquidity sets the pace - 21Shares",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xako0S3lRS29CLVZpVE1xOF9nTWpqb29OVXVTTVUzQ3ZGVDVOV2xKVFZzamh0UGZtd1BLU1JGMzJsaU1rQ2dGV3NyYUlsNW5FOHQ1LTBvWlVtWWlWTDZTcl9vaEFqSHdqcjRMV2FjdmFtX1pUM0xmQkVzOA?oc=5",
-   "date": "Fri, 11 Dec 2026 18:18:34 GMT",
-   "vu_le": "2026-12-12T01:20:34.700971+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Nasdaq ajoute Anthropic, General Motors, Hilton, Kimberly-Clark et Medline à l’indice Nasdaq-100 et en retire Alnylam, CoreWeave et Dexcom - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRWJrQ2ljcGZGUFlFMWxlWDRnOElxSWpyVW9KMmtoOXkzRWt2NC1HTF9acTVUMUo5S1NyMFNlUnVBZTZpWGlkOU1sR0o2bGg5MzJtZTFwWWk1bzZXZFU0T1dwbzlINmpkZWhlaUpZT21QaENRVHUtODlvU2JOOHhhY2ZFTldFUUdJQjk5UEtobGRyYzNYWlY2VWtzaW1PRlhYYUU0QnNGeVBod0txN3ZzN1J3Qy1IbHBXd1p3ekpLdUNxWmllMHE0WW5CV09rV3Mxa1BQT3pJemJ3VGdFbWlFX3lHd19ZY2ZWMnI1Zw?oc=5",
-   "date": "Sat, 12 Dec 2026 01:05:04 GMT",
-   "vu_le": "2026-12-12T01:10:48.625066+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "\"Markets hate uncertainty.\" Should investors expect a Santa Claus rally? - Oninvest",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ2lGdXp5Qk9IN2d5d0ZSUFNReFZHRndwYlU1YzgyODJsclFYWHBFT3JYR3NKN2lmR2xnNk9XLTJwUkRtN2ZteEp1Rkk4OVNmd0pTNkJyWVgyOTdNTFBIX1dhOHlDaWpDelJCVjJXRzZaaDUyRVVBYWtMQ2QxR1FqLXBjTTUzS2l3QnVnNk1palNhdk92VGdXRDVvZU5HX3M5UGc?oc=5",
-   "date": "Fri, 11 Dec 2026 21:22:11 GMT",
-   "vu_le": "2026-12-12T01:10:48.625066+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Slate Path Capital LP Adds 16.8 Million Cleveland-Cliffs Inc (CLF) Shares -- Stock Looks 10% Undervalued on GF Value - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOTdPQVk5UGFKeHgzeWNGeHA0Um5nNmt0Q3Fhbk01REdjNHgxc1N1bm1sSzI4WDNsMW5EV2NibG40YUpEZHRkeDAtNHdSMnRnVV9oRUhtNDA2dElqZ3pCaUlURUZuR1phazRIUjJjVi1rRENnZ0hyYlVQbmlFNG9Sd2tqdWZYakREV2p3NkZNUTg1QXNiaUlVbmVsOHh4RjFMX2VvYklXa3NvVk5lNnhYVW01c0lTdjdmSFJHTGFzTWtkRlVndkVzZTFKZThpUGtTeXlhWXBtTzdtNFV5eGo4bw?oc=5",
-   "date": "Fri, 11 Dec 2026 22:42:11 GMT",
-   "vu_le": "2026-12-12T01:10:48.625066+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Kewaunee Scientific (KEQU) CFO Donald Gardner to Step Down; Summer Raub Named Interim CFO - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPay1RakNHSTg4dTl5OWF1aWpocFlQQlh6Q2ZqZkNiNDV4OEhfR2JWRG9VTHJUQnZ2Z3pzZzdzV0tyV2ZfcV8wa1U0Q2RldE8weXVKZTBuQzdYYi1vOUI3TVVDd08zbm50ZlFmMHlEdXd2dUhXNUk2VXZwd0hoMndNWVN4a1RWSTBDdVdqSnBrT19ZQXc2M09WV3RHczhSWWlIVU9uMzlGMHNQODZWc29rbWJ3OUdVN1lCVjRMX3Q3cy1VWE0?oc=5",
-   "date": "Fri, 11 Dec 2026 22:09:59 GMT",
-   "vu_le": "2026-12-12T01:10:48.625066+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Coliseum Capital Management, LLC Adds Universal Technical Institute Inc (UTI) -- Shares Look 27% Undervalued on GF Value - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYkp3SlFXMUxhdnRldFNFT0tZeG43NEpwMnI3aW9hYnptb3p1b0o2cTRxMWNwZkJTN0M0VWxrR3k4T1FVakRrZE9sZlpRX2hPOFB6dE1qdDdFbWI1SlpBc0ZZZ1FRS2ZXU2tmUi1YRGlJRVY1b1p5cW5wTE0tYkpGRmpTU2dIUTh2aTZIend2TjRRQ21qaFBqV3Y4SmdLZWVxemttcV9ZMWZQMnlCME9ycWhjem9GSnhqU3Y2VFl6YmVOTjlaSk9vYkJaeDdmTlB4d1V2N0RhaUR6RTNiLWxVdWpUVmFjdlU?oc=5",
-   "date": "Fri, 11 Dec 2026 02:49:04 GMT",
-   "vu_le": "2026-12-12T01:10:48.625066+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto news: Litecoin rallies 13% while the rest of the market falls - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BYUtsN3dyVFM3b2l6ajZmc0xDMkJ2cHlvRC1rOTAxYjNWVHEyaEd4MWFacnZlS3FsX0tsVHVDV0JoTFNyMWlkMnQ4d3FiQXFOenVxSVA4UE1OSkZKaDhVREt3QUJHQ0lJTjZCWU5ZTTNQNWc?oc=5",
-   "date": "Fri, 11 Dec 2026 18:50:22 GMT",
-   "vu_le": "2026-12-12T01:10:48.625066+00:00"
   }
  ],
  "erreurs": []

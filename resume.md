@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44502.61 EUR, jour 2.17 %, mois -33.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44438.12 EUR, jour 2.02 %, mois -33.36 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic rejoint le Russell 1000 et le Top 200… intégration aux indices dès le 14 - 재경일보
+- [Bourse de Paris et Europe] ELIS Cours Action ELIS, Cotation Bourse Euronext Paris - Boursorama
+- [Chine et Asie] Grand Pharmaceutical Group - The Pharma Letter
+- [Résultats d'entreprises] Ciena Grew Sales 33% and Still Sank About 11% on an Inventory Charge - Money Morning
+- [Crypto] SOL price on Dec 12, 2026 at 1pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 12, 2026 at 1pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo - CoinDesk
 - [Chine et Asie] Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Chine et Asie] Chinese chef Jacky Liang’s death in New York only tip of the iceberg - South China Morning Post
 - [Rachats et fusions] ZETA: Zeta registers 1,369,144 shares for Tealium plan - Quantisnow
@@ -457,10 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com
 - [Rachats et fusions] Exclusive: Turkey agrees to sell Russian S-400s to Indonesia in bid to secure US F-35s - Middle East Eye
 - [Défense, énergie, matières premières] Defensive stocks after a plunge, guarding that restless heart - Longbridge
-- [Crypto] Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027. - Nasdaq
-- [Crypto] Bitcoin at $50,000: Is AI a Real Threat to Its Encryption? - Yahoo Finance
-- [Crypto] GPT 6.3 Astra Launches With Triple Usage and 24-Hour Tasks - Bitcoin Foundation
-- [Rachats et fusions] South Korea life insurance ownership shifts to domestic buyers - Insurance Business
-- [Pays émergents] Nigerian bank stocks shed $4bn as returns on new capital come into question - IntelliNews
-- [Banques centrales et taux] Les investisseurs ont injecté 769 millions de dollars dans l’ETF Bitcoin de Fidelity avant la hausse des taux de la Fed - BeInCrypto
-- [Chine et Asie] OpenAI sets up first mainland China subsidiary - Reuters
