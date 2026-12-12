@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T13:40:35.914435+00:00",
+ "mis_a_jour": "2026-12-12T13:50:36.201970+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44339.53,
+   "prix": 44421.43,
    "devise": "EUR",
-   "jour_pct": 1.8,
-   "mois_pct": -33.51,
-   "volume": 45.99577669,
+   "jour_pct": 1.98,
+   "mois_pct": -33.38,
+   "volume": 46.35475218,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPemVKcE1DSi1pYW94SjNLSDdtY1dEX2ZOUlFjMmhiRDB5Z1ZOak9SYVotV2hhM1NiOThrOVpRdHlJNVJGV3VIMzBhclB2VERxOF85dFhha1RuS2pOZTQ2MTFOTmZQS1BwMXNKTmhMcEFGUjNCMVZrZFpJc1RPc01sTHJ1RERhdzFuaDEyWTMyamRESWJiTUFMTUhBRGp4QU9CRl9MQjZLSzFrUG02YkVIYi1OelF0TXE5eDRucmNn?oc=5",
+   "date": "Sat, 12 Dec 2026 13:38:00 GMT",
+   "vu_le": "2026-12-12T13:50:36.201970+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "QNB : la BCE portera ses taux à 2,75 % en décembre, puis marquera une pause - Actualités et statistiques - IndexBox",
@@ -6502,13 +6509,6 @@
    "titre": "SanDisk Is Down 20% in a Month as TrendForce Forecasts NAND Prices Will Start Falling in 2027. What Will It Take to Get SNDK Stock Back to $100? - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNRE50TGF5WWlPa2lJbW83S2xNbEQ3dVhHT0pWVXpWaGw0aTBLWmpvV2FmelBlVVREZm5mam55UGRVcnNMdnllWUtrUEhlbDNoMHhOcHdOZEN1aFZSMENvTGxkaWlJc00yTVhENXAtaGcxMVZnNDg4c09XUFZkZzgzMVhGcy1weEdDdFVlY0pmcVB6N0hmSU5iRFJYcGhHOHNZSEZERmxfekQ2b1pCa3JncmUyZXY2NzhJYkNreFN6RmR6alhFSFItd080ZFlGb2RJMTRCNEl4Tk5xc3RVYUhxR3hndjlEZ25yRUU2WFpJOWs3Nno0RnZ4bU4wcEtZbWpYYlBjUUF0M0RkeV9wYmR1SHVPVnlXU2dSTGExenp5TVlFLVNvS3c?oc=5",
    "date": "Fri, 11 Dec 2026 19:07:00 GMT",
-   "vu_le": "2026-12-11T21:20:38.317175+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Planet Labs stock plummets despite Q3 beat as guidance disappoints By Investing.com - Investing.com Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS0VqX1hyN0lVOXFVMzRPaW1KbWlpelY0bmNGeXd0NHFxMS04OG42SUlzek02alBaZmh6QnBYbXpQdW5IU29FNkEtaGhoTW4ybHNYdVZGNHpacWVSYmFQZjJHTzhPV1BRSEtXNEZmN2NmVlQ3NHBIWjN4djZyY1F3X0hrc2I3OTRCZkp3R0daelFIbjFiR3RMd205X1Y2ckZoMWFxOTN6eVJvb2t0dTVCVXc1OA?oc=5",
-   "date": "Thu, 10 Dec 2026 21:22:15 GMT",
    "vu_le": "2026-12-11T21:20:38.317175+00:00"
   }
  ],
