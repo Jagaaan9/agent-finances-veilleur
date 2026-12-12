@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T21:30:40.546044+00:00",
+ "mis_a_jour": "2026-12-12T21:40:36.863745+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44498.04,
+   "prix": 44505.39,
    "devise": "EUR",
-   "jour_pct": 2.16,
-   "mois_pct": -33.27,
-   "volume": 98.60968969,
+   "jour_pct": 2.18,
+   "mois_pct": -33.26,
+   "volume": 99.08083853,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,76 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5",
+   "date": "Sat, 12 Dec 2026 18:00:00 GMT",
+   "vu_le": "2026-12-12T21:40:36.863745+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Afrique : comment se soigner sans se ruiner ? Le défi de la couverture santé universelle - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNM1ptcmhZWlc1bENJVTVYVEdzZEwxT3lrZy15N2JpTmRFdHJKOXN3MkxDNWtDa21TdXQ5R1o0eDFERVQ5RTYyTk5vSFk2aXhnaTNLWkZtWHNGclk1M0pYV0NtWHEtc2NxN0g0cnhFQ19CV2dYLWthVmlSREFoRV8xUVZidjFmS3ZGeHJLdkxkMnEzVVE4S2ZNTEdiM2FMaG9MVTFOX1JyWWJ2djZPUHkwbFdCOWd2c19TdzRqMlZlQUJvVGkxd3k1dmY1d1VEUk12RU1lT0R2TTdJcHpHbDVIMUNHSTlMSmJPMFoxcFdJUUkzamRv0gH6AUFVX3lxTE9GOEEyMkNXRFdYSlZ5cjFkYWI5aGpJaFBiRXQ3NV95T2s1NV80N2pSbjI5M2p5bl9HRjQ0d3A1b3p3bmw3N1lzUHdwWkU0S0poUVl4dnMzTVZ5RDFXeEVSY1hCeXZOSDBqMzZqOU4zdllXNTFSZnVJY3pEdDRNcjZ1Nk10QUlsYVlWUWFwQ0p2a1pDRDREdnhSN0pvMnJkeFhRd1lkZjNnd2FpR0QwSWdBNjA2M1QzTHFETGhrcjRlYm1xYy1SNnhFLVVjTWpab29DeFd5amQyZWhJOENjLXQ5UWJka1pMbE40TzBSSkFkZVhPUllkR21mdHc?oc=5",
+   "date": "Sat, 12 Dec 2026 21:13:21 GMT",
+   "vu_le": "2026-12-12T21:40:36.863745+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5",
+   "date": "Sat, 12 Dec 2026 21:35:00 GMT",
+   "vu_le": "2026-12-12T21:40:36.863745+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRHB2N1EwTHlrV3ZGcFNjWDFsaVVFUG5VZkpfU3VtMVBpUmo0S0hiQzdqUHlxME9wbkNlc0I2VDNMUXFxX0hXWWlsSFdBV29tVEUzSTBEVEZpMi1OeVY2UGpTb3ZaaFZzTDdIUTdoc2x3dnNUY3ZWTkdHLXRMMDhiSHNoQUFVQ0dtSllZd2hkVDlfSk9YMXc?oc=5",
+   "date": "Sat, 12 Dec 2026 16:00:00 GMT",
+   "vu_le": "2026-12-12T21:40:36.863745+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "When Wall Street Trades on Singapore Time - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa2dTODBjOHJCRVd1Q3VVWE5RcThUbXRHT3R3TUtha3I3dElab3ZuOVI2cGlyY1d4ZXQ5ZWc2SXlNMmd2U3dfdlRqWThzV25sdFpZOF9zQTd5eXEzWWlkanV1bXJBLU5qTUtHbkNVUFlSZmdRNWpWR2Z3SnZWU1llSUZVNW1IcW13TXBRbldGbVVPUE1LdkxpVGl0STZmdnEwbVNaNVQ0OUdsaTJBUzR4Y3VhMHRYUXRmMXdxSFVrRQ?oc=5",
+   "date": "Sat, 12 Dec 2026 01:00:00 GMT",
+   "vu_le": "2026-12-12T21:40:36.863745+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Icahn Enterprises (IEP) Just Pulled Off a Surprising Rally - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZXNFZG9YcmJsTjdEMV9sT0MzSzhCSDNDeFEydHk0bXhfSC1ZcjhxX0pnNmR5ZFlDTzV3Y3QwN0JrNXhRbUVrOWptSlEwUEFZdWJnV2dSVl9SNGktWk53ZUZSc3piOWV4T3VpS2wwaHFob2lVN0hxVVJBX3cyNzFyNFJ4aHRxenRydl93YUMyNlBPSW5MRFJOaTdfS2VvZ0E?oc=5",
+   "date": "Sat, 12 Dec 2026 02:22:00 GMT",
+   "vu_le": "2026-12-12T21:40:36.863745+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Ayvens CALL 13.59 06/27 (103) - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQREl5NXZoWG01aEVTcG90UWJzLTJGQ3N3aEFmWlg1ZzBBczRKLWVvSFN6VjV5S1hIM2ZaS0d4cVZ2TzBXNW9MamRUMER0dno5OHBuUGhwb2JHQkVfUDY1bFdiQllxMXFmSDNQUkxVMWRNSUNzcmlIX3lJbjdkQkNtNmlLQlNKNXVHeXRoV0VpNS1PRzZrT3R5M0tsNjYyMzRlS0lTZ3BXQ3pnRDFwUkYwV2pWZ253WTlOeEZUVVdzYmxJeGZPTEw5dWZKdGc?oc=5",
+   "date": "Sat, 12 Dec 2026 18:13:11 GMT",
+   "vu_le": "2026-12-12T21:40:36.863745+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Musk Comments After Tesla and SpaceX Merger Talks End Without Agreement - gadget.qoo10.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNazVBNElxdXBiNHlkSGtLaU12R2gwRGpLX0NoMDhJdW91ODhCaWdCa3FLd1hyU1QzNWxkUnB6OVFqcGlXZ01XX1k1UjZPcHRWWTcwUWdWUTlQN3QzM0N4ZVdsVmZlN1BLTjVxaVdPakdhTzlFMUJuT2FKZjlUalpjOXVvTk9XUQ?oc=5",
+   "date": "Sat, 12 Dec 2026 10:05:31 GMT",
+   "vu_le": "2026-12-12T21:40:36.863745+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Posco International Poised to Acquire Harbour Energy's 20% Stake in Indonesia's South Andaman Contract - Wisevoter",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQN2c1Njc1YWZKUndNcmNteFhIc3hZckt0VUFaX1RvUXNvc0hxZHIwSVpqZ0JUcmh0RTNGOEs1V25GZUY5Qkt1azdSX2c4YjJPeVhhLV94ZHFXbDdJX0NEc254ZjJFbFVBXzAzSE44cDZoS0dWdXBaYl9WVmRXRnk0QjhZeWNScVFjLWE4MnRzR3pNUQ?oc=5",
+   "date": "Sat, 12 Dec 2026 02:04:00 GMT",
+   "vu_le": "2026-12-12T21:40:36.863745+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Intuitive Machines, Inc. (LUNR) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UVjRMZk1rTlRmdVUxaHh6RzRXWkpZRGRWS3ZoLU5sRmxqTmZQWVhvSElFN0E4N3JTZ3NYX2R0TmxvSDlVWW5qbGR5b013TUJKMVl5UUVNVUlOQV9zWmhrR29n?oc=5",
+   "date": "Sat, 12 Dec 2026 19:53:02 GMT",
+   "vu_le": "2026-12-12T21:40:36.863745+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Stock markets rally in early trade on foreign fund inflows, easing crude oil prices - DD News",
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNDA3bjh2V0pFY1FRYVluVlZpWVZ6Q3loTC1ydU53VlhnRGdrZ0lsRkZOSmo5M3YxYVNsUnN0SDl4SE1PY3c2RWQwN0xsMVNZR21PV19hOF9jdnZUdXljNEY2Ql81MUs2QS0xREpHTndVUE8zMk1iQU9CT3EtMnB5UHFxMzFFUHFPcTE5TFRvNlFiZGVObVc2Z1hyTzZ6WG1qeFZNM2xiRzBpc2VK?oc=5",
@@ -6440,76 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQVA1QjZ1ZTdYMjgyQWFJMllPSVBlclpRSlp3VEh6Q2lzYjBhNVR0NUZxb1M1S3BzNDEwTFRmbmhuM25qSnc3TzZwalBqWnRtdHB6RENqNk1Eang3eEQyZWZ0SENmRzJTWGxRd1htMTdZbXNtYWZBZVZQcWZJUzZqcERKNXU?oc=5",
    "date": "Fri, 11 Dec 2026 10:21:00 GMT",
    "vu_le": "2026-12-12T09:50:35.386754+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "UPM (HLSE:UPM) Stock Looks Below Fair Value Following Its 24% Slide - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT3hHWEZwX3o2akxHN0xnMXlqbGpTQ2xJR1A3Zmw2WE1RT2c0cUdQM1JRRzIwVUpnWGJTSGNrRHEzaDhnOW1VTFAtbE9yTm51RnRxc1Y2TWhhQVNTREN5dmZuODR0RUp4QUk1Mk1ZTC1vRnA4X29XQllUdEZrWTNUbVBZTmp6Nlhwczh1UkgzcFo3cjQ?oc=5",
-   "date": "Sat, 12 Dec 2026 09:14:10 GMT",
-   "vu_le": "2026-12-12T09:50:35.386754+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Goldman Sachs: Maintain overweight on Japan; favor India as a diversification play away from AI-related tech hardware; prefer Korean non-memory stocks, among others - 富途牛牛",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkFzNWdENzQ5ckZ0S3h0djFxd2FhNjBOTUl6S1RscVZ6NUVqQTltZU1zanJTRWhDd1NpRV9WVjRLMDJGWGhTcjl1Zi1LSEtRTnVBVkdmUlZkMEp1UXZkc0ZwaW5JSk9iSUVrUFZ3eXRMNVprc3dwMGlFWUJQRE03TjRrd0JvcVVQTUc1TVl4cjIxVEZhb0FNWjJmaU9faEN2Vl96Vw?oc=5",
-   "date": "Fri, 11 Dec 2026 20:25:24 GMT",
-   "vu_le": "2026-12-12T09:50:35.386754+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUtsd1I3X2JwZExGVlBQZnZtODkyQ1diQVNwSXQ2X1A3aUhRXzJOcTAyN1pXM1NFMS12djRFLTJqcDRkelRFSG56MnQtcUVMM1BVUllmcGhpRktOa3pUbVpnTWhRYW1FUWlsbkxFcEFlU3hVN3FHTjdyRkdwYzFkTFhwLXdRbzI3cDNabGpzWQ?oc=5",
-   "date": "Sat, 12 Dec 2026 05:50:00 GMT",
-   "vu_le": "2026-12-12T09:40:39.278074+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "OpenAI sets up first mainland China subsidiary - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSnFMNDhtSGhMYUNlMEVCYzlpMUhVTER3Y2tJUzJvb3NJMXZhd0lMV2ZMekktRG9HamQ0RHMyWXhRLXZCWGtvT0dMa2U4OVp0SmZ0c2M0M3VBaHRPeVE5Si1ZajFrRzNITDE3WXZDQzRPT0xyQ3ZCSnNSQ0NYVUZNMGtPenh2djFGbUFGc2d4SnVJWFVJejF4RHprT1VkV3Y2RFowRUFLS0txQkQ2ZFVWSFBlaFp3aHFQTlJXcDF5Wk1abFFMZjVmNtIBzgFBVV95cUxQaVJyTjJpU25mM0Y3MWNHTXJsdVd6UGpFeEtLWG5FbzItMjJnQnp5bHJHWm5QQnloZ0h1MHpYWGtERDB1eHlwRFQ0d2EwR2R1NzhFaEtjU3R2SHh5R2duNm1mZXN2WWdmTGtxWVBKZjRJYmhaZWJMTEJKdktiQ3E4eVNaZUM5Tlh5SmxLLXVrX0pBNDdXYTBPMTBhZ1dBaEk2ZkhtWTduZlE2enRvVE54MkVPRGcyY1lpc0tPY25sSGNQc01sTk1TV1VKUzBzUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 09:56:56 GMT",
-   "vu_le": "2026-12-12T09:40:39.278074+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Fox-Wizel (TASE:FOX) Stock May Be 5% Undervalued On Cash Flow - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uMVE3S042enhmU0hUbDZuWDlSNDNCUXdwVDlaM1hxWlVsX3RqcW5nX2kxa0FHTGg5VUN4ZU52VmpCUk90emFfRzQtclBHZjYwUjVxZDFCeEhnUnM1LTBwQU9na1ZOc2ptamVsZnZTLW1Panh6bkd2N1lYWHYxdw?oc=5",
-   "date": "Sat, 12 Dec 2026 09:14:06 GMT",
-   "vu_le": "2026-12-12T09:40:39.278074+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Top 3 Space Stocks To Watch In December 2026 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVFqUFJ5WUkyMHZNaTRaVTlSYjlOLXdYLWpXZlZYeFpoaHdHV050ejJoc2ZUVEF6bDhIVzllZXhldV9Rb1h6X0I0bGYtVVNuTTFHdDM5YkNTSWZwd2VDNVpOb1FPS0F3bUp4Z21PdlRpU29NT0JLWUVoc3B3QjZqU0dtRk1RRUM1UU9YbnpzTUVyRXM?oc=5",
-   "date": "Sat, 12 Dec 2026 09:10:28 GMT",
-   "vu_le": "2026-12-12T09:40:39.278074+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0FTcmZsX2w2ZzNMdGtpbFktd2FWZjdCRG11QnIxQmdMNE0wZHFkb0Z6dEVoNGFvUXRUd0JWWHRUUjB2Slk1RkR0MWNNal80MkpDSHJiNEdmV0JTMXlpWnMtVUVtNk91T2paZzRvSjd3RXZhX0NlWmRwRE5GMURJMzVLZjMxdm9ybUtVMFBhQ0NsRWFjX0l1VXhhd3Rvb0xuVUVmZjk4YUc?oc=5",
-   "date": "Fri, 11 Dec 2026 23:49:20 GMT",
-   "vu_le": "2026-12-12T09:40:39.278074+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 12, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV25Bc0owenJnaWN6dnQySkY5R0V5NnVQOEdJSU01VGxrLVFQeVFucjdzbmNac3VkTndib1Q3b0pWWlVLR1EtY3BNSUhtLWRkc0dtM3MyMDRjMV9na3JHTDRxdEVKVDRIRThnTlQ3NGZzQUxzSlktMEpwdDhfeGlLQ0txNWhyMHZnVkdnRkRIODBqbDg1SXZOZkU1MWptQko1WXlleElNSGFJWE5aSV84?oc=5",
-   "date": "Sat, 12 Dec 2026 06:03:52 GMT",
-   "vu_le": "2026-12-12T09:40:39.278074+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Co-Founder Donating Shares To Nearly 20 Million Trump Accounts - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZ3J0eDdIcXc2ekV3ZVZsSkNKOVpRaG1qOUpJOS1KbGdEc2VGTzdLa2Z5Z2lTMlB6OTFIdDdiMXRKX3dwSTkyMXJaN1ZKR3dqVzNXTXNRM0VJbWZLSGJoZ2haSERpckZpb2I5ZXZ3Vi1hdU9scmlXdEdoWE4wZFBBR05Ec1h0Z2pRc2s1blp3?oc=5",
-   "date": "Fri, 11 Dec 2026 17:15:20 GMT",
-   "vu_le": "2026-12-12T09:30:37.122303+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stock Exchange: Hang Seng Index Drops 0.88% to 22,227.41 as Geely Surges and AI Hardware Slides - BBN Times",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVg2cG9tM0pKZ0ExOEFib0lkR3UtNENRZzNsenBzTHh1MHFHOERiNm5UeEg2dFpuUEgwcDlTZzdpTWhCdHgzU3l6b010eVZHNkppS0QwRkhSZml1ZjRZMlY3U3FNeW1Fcm9MNnozLTJxaWJSay11UWhhQVRGdTh6RV9oSVpjMnJ5ektzRW5oS2dKQk1HbFR0R0hlWEtZWUk2S1VtUW1EeHRJX1UzRHZhcXFLd09rblA4cmVBY1QxeDFBelhKNGlMWkE4RUdkVmxrTEc3Sw?oc=5",
-   "date": "Fri, 11 Dec 2026 21:10:16 GMT",
-   "vu_le": "2026-12-12T09:30:37.122303+00:00"
   }
  ],
  "erreurs": []

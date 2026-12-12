@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44498.04 EUR, jour 2.16 %, mois -33.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44505.39 EUR, jour 2.18 %, mois -33.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,16 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch
+- [Anthropic (FR)] Afrique : comment se soigner sans se ruiner ? Le défi de la couverture santé universelle - Boursorama
+- [Marchés mondiaux] Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune
+- [Marchés mondiaux] Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500 - Yahoo Finance
+- [Marchés mondiaux] When Wall Street Trades on Singapore Time - Bloomberg
+- [Marchés mondiaux] Icahn Enterprises (IEP) Just Pulled Off a Surprising Rally - Yahoo Finance
+- [Bourse de Paris et Europe] Ayvens CALL 13.59 06/27 (103) - Bourse Direct
+- [Rachats et fusions] Musk Comments After Tesla and SpaceX Merger Talks End Without Agreement - gadget.qoo10.co.id
+- [Rachats et fusions] Posco International Poised to Acquire Harbour Energy's 20% Stake in Indonesia's South Andaman Contract - Wisevoter
+- [Défense, énergie, matières premières] Intuitive Machines, Inc. (LUNR) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore
 - [Marchés mondiaux] Stock markets rally in early trade on foreign fund inflows, easing crude oil prices - DD News
 - [Marchés mondiaux] Wall Street ends volatile week higher as tech stocks rebound, oil prices slump - CNBC TV18
 - [Marchés mondiaux] F&O Talk: 26,150 is the immediate hurdle for Nifty, says Sudeep Shah; gives Swiggy, Eternal, and 5 stocks - The Economic Times
@@ -453,14 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error - CoinDesk
 - [Anthropic (FR)] Faute de financement, Nscale suspend un projet de centre de données IA aux États-Unis - IDNFinancials
 - [Anthropic (FR)] OpenAI dévoile GPT-6.3 Astra alors qu’elle cherche à rester au niveau d’Anthropic - Zonebourse
-- [Marchés mondiaux] Wall Street rebounds Friday as falling oil offsets AI-selloff fears, Fed jitters - CEO Economy
-- [Bourse de Paris et Europe] AMUNDI Cours Action AMUN, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] SODEXO Cours Action SW, Cotation Bourse Euronext Paris - Boursorama
-- [Résultats d'entreprises] Weekly Equities Outlook: Oracle, Micron Technology & Nike - FOREX.com
-- [Défense, énergie, matières premières] The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock - Yahoo Finance
-- [Défense, énergie, matières premières] Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission - Yahoo! Finance Canada
-- [Marchés mondiaux] Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff - 24/7 Wall St.
-- [Marchés mondiaux] Energy Stocks Slide, Airlines Rally as Growth Concerns Hit Oil - Bloomberg.com
-- [Marchés mondiaux] Dow Jones, S&P 500 and Nasdaq Forecast: Is the Santa Claus Rally in Trouble? - Coinpaper
-- [Bourse de Paris et Europe] EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama
+- [Marchés mondiaux] Wall Street rebounds Friday as falling oil offsets AI-selloff fears, Fed
