@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T19:40:42.021300+00:00",
+ "mis_a_jour": "2026-12-12T19:50:37.641919+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44294.09,
+   "prix": 44311.14,
    "devise": "EUR",
-   "jour_pct": 1.69,
-   "mois_pct": -33.57,
-   "volume": 90.10309743,
+   "jour_pct": 1.73,
+   "mois_pct": -33.55,
+   "volume": 90.27077181,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites ACA PUT 5 09/27 (100) (CR1U275) - Option | FREX04002934 - Cotation EURONEXT PARIS MONEP - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcUpab1ktUmJ3ekdPX1M1Y1lnZnM1aDkzcDFKTTEyOXQwNUNxTm80V1pWRDdDekg1VUppVVFrSlhRRmFXeEh0N1RJT19oMXRKVEQtYXBBQ2JKTU1IeC04Nm91REhPUEhVQW5Ea1VGS1JPLWhVRVZaOThyRVpXNzljNzRDdmg5NDdvdkJMdzJWSW9mNENfR1JsMXZwSHVMQUFnblFmdEVLQW5QLV9vRm1XbXhPRTVkR1M2WXpqc2xZdElYdkNLUzBj?oc=5",
+   "date": "Sat, 12 Dec 2026 17:28:07 GMT",
+   "vu_le": "2026-12-12T19:50:37.641919+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "ATTACK SHARK's Santa Shark Christmas: Wishlist, Giveaways and Up to 50% Off - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa1d4b21kcDN6UEg2bE5XX0VaMGZCSThJOTk2cGg4M1l6U25KelZTcHd0VV93eVJ0UUZ6Nzc3ZmhtYXpBSVZ6aTFNRy1HUEs4a05QbFNPX1dETTdWcnJ4akw0NmpDQzdoTnljYkhtMnBBbGVoNFZ6cXlkUWg5V21hWS05N0ZlSjN0am9uTnRGd1N3STh6THFxeG54QlVSOThTa1dtUEFOeFpoWlQySThxWmlwQ1JyTmU0Z21kNkxKNVRoeEVWcXFMVEJmTnJQa2FYWkoyOGZZN1pmdngyRzRQaEFEMTZrRTg?oc=5",
+   "date": "Sat, 12 Dec 2026 16:44:00 GMT",
+   "vu_le": "2026-12-12T19:50:37.641919+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHUzVHNJMExib2VyQ1lUdThmNUM5V1FKZmFCTUJWOEM5SXFlWUVSdXpENDlCQzVyeVNvQWczZlE2RjdpZ2NBSE5UV1IyT3hsSGg0OEZqSGF2TmhabFZGdjk5NUNGV0lpdGZJU09UQlV0TE92NzA3clV5NVJuZE9KakVZbDBleENaUWhMam94eHppMUV5VGhlYmRTd2tFWURwM0VLZFpnS3J4NUlJMDlMckY1LXR5WEFxMTBOOFNYLU8?oc=5",
+   "date": "Sat, 12 Dec 2026 16:10:24 GMT",
+   "vu_le": "2026-12-12T19:50:37.641919+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Cronos Group (TSX:CRON) Undervalued On Its Push Into Israel And Other Higher Margin Markets? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTdRdVJnUENFUGZ3WWtvNHo3MFZjWnlxWDJlUFNpSzB3Ul9hd3RwMG4wYjN0QU1HZkJoMFo1QnZPU1JGTmVKRVVRdXc2M3NDYmc5R0huY3RZc2N3NXUtbmt5OEI2aFAxWldRWV94V2R5Yy00MkFCT1l4bzZvZEFiRGlFNllfbEQ2MXk2cS03RjROdEZBaGxNTVNFVE5kYzQ?oc=5",
+   "date": "Sat, 12 Dec 2026 18:10:42 GMT",
+   "vu_le": "2026-12-12T19:50:37.641919+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Stocks Trade Flat as US Rate Concerns Offset Relief From Lower Oil Prices - Tekedia",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlctQzFQb3VpbTM5ZklqZTRVMURwOFI4TlhPVUNUUkp0bVM1LUlHUUNkTW54eU8wYTJabGNGTjdKeWwtOE9ObERTUmZnT2Jya2dySl9DbDI3dERFQXZycG5VRU1CTU5wM09hMHVkejBleWtLRG4yVzJkSEFqVU91TmtWU0UyLTNxSWJnWHBTamdSTFdvS1hYYXExU2dySjAyN2JDaHNWOEQ?oc=5",
+   "date": "Sat, 12 Dec 2026 07:17:49 GMT",
+   "vu_le": "2026-12-12T19:50:37.641919+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObUpQa0NLaDE3bjZKdnZQX1drVWpqcGthZmJIQkJ1T2lSV3RpYkFDRTN6Ri1UbG9PMk1la3NDNmVKb2JleWt6NjNWdHV4eUp0MTE5dl9PTWZ2T241NVk1eE9lTFBLajlMWlhTbllQUzF3RmE3YVpGbEpzaDdMenRkTkZuRFVCTlFxa0xOckd0d1F2YmgtSzlrdTdGNk5rSXNUQjNfeWwtVmZULTEteWc?oc=5",
+   "date": "Sat, 12 Dec 2026 18:08:04 GMT",
+   "vu_le": "2026-12-12T19:50:37.641919+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Is Anthropic a Millionaire-Maker Stock? - Nasdaq",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTk1mSjA0UWFzUE5qQ1lIdmVOU3RiZkU4aEtWZUpSMXBDNHZkRVdyc3lIWlhCZDlhVFJVXzB2dEJBT09Pa2tldlVrbkIzc1p4RmRRa2ZyaV9UVE9nVWhWTGVFeWc5T09uZ09obzh0SnVSVzdWT014TEpqd21aR3pOY3RJTHJfSXFxZTFHUkhiNEh3ZlM2NzkyYjVaQTRLWjRrVFHSAaYBQVVfeXFMTkM5LXV3c0hTME1hbmRjYkFNUmx0Yk1waUw3WVh0eFdaVklVYWZtNnRTdXVDUVZjTldsQWFqdVg2cG80b3pRR04xbkQ2bGxMcnd4a2dLaTgyNHB3MmNOQlg4Q09OX2ZtTzVsVzNmdHI1N1RjdksxMGJCNjBhU3F3ZERhNFFvX2VNYjJNS3BqWE5WNmxETEgxRHNFR3BLaWdVN2JhazhJQQ?oc=5",
    "date": "Fri, 11 Dec 2026 09:21:08 GMT",
    "vu_le": "2026-12-12T07:20:35.597933+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Sydney gets a rare glimpse inside China’s AI industry - Capital Brief",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZVUxUzNGOC1rY3dESUd2WWNrS21JOE9qd21VNXVnTUQtS0hYenFpZTNfWW5hS3Q0c3Q0WkZvdHVyZU1MMDJOUnhvZnZQcXdCX2J6Rllyb0JLbkI1dmg3cDZJLWhzc2NVR21WSTdHSkRNdk0yd1pQSEg2QWtxR3ZjWl92SWo1Q2VycWpGY1Y0bXBYVkFFVHcxalNMdnpLZVpndnpxZGhQcm1yVnctbW5VbEhaazh0TlhQendPSG5rc0c5OW45VlE?oc=5",
-   "date": "Fri, 11 Dec 2026 18:00:00 GMT",
-   "vu_le": "2026-12-12T07:10:43.385687+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Bank of China Group to provide 120 bil yuan financing support to Malaysia over five years - The Edge Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83bDdtMlBIdTF3NzAwemZWZEswaFBld3c1cWNqZnpVNWNkUkxsQ2k5MGwtV2dkR1lROE4ySjdiTnVaNGxOQzFUbk5kcndrQ3Zs?oc=5",
-   "date": "Fri, 11 Dec 2026 17:23:18 GMT",
-   "vu_le": "2026-12-12T07:10:43.385687+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 12, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lXd1dIcWt1WC10bzRoZnNtNjZaT0lLNUJXSGtmUVlxak9HSWkySlYyU0wwVTdnN2ZZMHZDNTlrRWo5MnBzaUdiQzBzdXRoY2Y5WF9KX1IyZ0NUNzVjdm96ZVliMEcwamJFUGV3ckRwQnVqZ2pnSWZYNHpwN0FFQ0JYc1dkNUNmQmNZWFA4UzYyM3pvOThrLTFQQnBVaEdYdFZUc2tqd2lsQ3VPVGhB?oc=5",
-   "date": "Sat, 12 Dec 2026 07:06:08 GMT",
-   "vu_le": "2026-12-12T07:10:43.385687+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Is the market bottom in? Yardeni weighs in on \"capitulation\" selloff - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0h5WU1SNk1KMF90WmxiTHpKX1lQQ2FoVDM5LURwLS1QOG14OUdjNmlYWl96c0F2RmFHZkE4eFpSZ1FGcnB0QWtLYTlDYk9pVjVKREstLWJVUmdJeUhiLU56VE4tLU16RnozRThadTB4TjR2NGw3VUI5Wk9rOVkyMGJaUnB1c3VaMjBaaVoxNDlkRjdIb2xHUjRlLTkzN2hZT1V5dzNDRjVzdw?oc=5",
-   "date": "Fri, 11 Dec 2026 12:04:25 GMT",
-   "vu_le": "2026-12-12T07:00:36.412033+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "\"From boardrooms of Toronto's Bay Street to startups in Bengaluru\": PM Modi highlights India-Canada CEPA - www.indiagazette.com",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNN1ZjSjlQbjdobzJ2a2EzNFJoTU5FTHhJM2FvZ0U1ay1lNFpaVTkxNFAzRVU3NEhmU0pPUXZBaVNzb2s2Z2ljQlhtbnpXMVZYSmw0bEpQRUkwd3QyQWRBTTBQcUtxb1V6VDVDbFd6QktmZVJGRWtOX3NCaGVyTDNnUGZYOEx3ZTJ3WHBxeTJSUWswNE9kRnd2TnhMMHVPODg1S1B0Z2xVV3EwUWhaR1FLWlIyaXpkRzdRU2pUY3Z1enUyY24wUWE5MlZXQ3duVTJTeUxqcVNrMF94Mkk?oc=5",
-   "date": "Fri, 11 Dec 2026 23:29:00 GMT",
-   "vu_le": "2026-12-12T06:50:36.549708+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Draganfly Inc. (DPRO) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1kUXFxY3d3bXBKTDZNeGNNdGNRSF9XaWl6c0pEY043N0dma2JxVU11T25CMmtSbmNHSk5OOXBPdGxHMzV6LUJvX1VKQVhPQXBpUlE?oc=5",
-   "date": "Fri, 11 Dec 2026 10:55:17 GMT",
-   "vu_le": "2026-12-12T06:50:36.549708+00:00"
   }
  ],
  "erreurs": []

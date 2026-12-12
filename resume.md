@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44294.09 EUR, jour 1.69 %, mois -33.57 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44311.14 EUR, jour 1.73 %, mois -33.55 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] actualites ACA PUT 5 09/27 (100) (CR1U275) - Option | FREX04002934 - Cotation EURONEXT PARIS MONEP - Bourse Direct
+- [Chine et Asie] ATTACK SHARK's Santa Shark Christmas: Wishlist, Giveaways and Up to 50% Off - Business Insider
+- [Intelligence artificielle] Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring - WSJ
+- [Petites valeurs en croissance] Is Cronos Group (TSX:CRON) Undervalued On Its Push Into Israel And Other Higher Margin Markets? - Yahoo Finance
+- [Pays émergents] Indian Stocks Trade Flat as US Rate Concerns Offset Relief From Lower Oil Prices - Tekedia
+- [Crypto] XRP price at Dec 12, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Is Anthropic a Millionaire-Maker Stock? - Nasdaq
 - [Intelligence artificielle] Nvidia turns landlord, renting rather than selling AI chips - Daily Times Of Bangladesh
 - [Rachats et fusions] Affle 3i Limited Reports Competing Proposal for Perion - Multibagg AI
@@ -458,9 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Alibaba Cloud Just Announced New WhatsApp Messaging Rates For 2027, And Here's What Happens To Your Texts On Its Asian Servers - ChinaTechNews.com - Howl.Link
 - [Intelligence artificielle] Rivian says its four-year, nine-figure AI chip is the key to winning in EVs - Startup Fortune
 - [Intelligence artificielle] Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand - Yahoo Finance
-- [Crypto] Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - FOREX.com
-- [Anthropic] Anthropic’s Tom Brown Gifts Company Stock To 20 Million Kids’ Trump Accounts - Yahoo! Finance Canada
-- [Bourse de Paris et Europe] La Bourse de Paris emportée par l'aversion pour le risque - Bourse Direct
-- [Rachats et fusions] Pail makers Norton Packaging, M&M Industries to merge - Plastics News
-- [Crypto] Bitcoin rebounds toward $48,000 as it nears the end of a nine-week slide - PrimeXBT
-- [Anthropic] OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Nasdaq
