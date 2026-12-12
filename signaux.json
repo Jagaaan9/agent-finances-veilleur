@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T14:20:40.323177+00:00",
+ "mis_a_jour": "2026-12-12T14:30:37.115271+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44556.01,
+   "prix": 44696.58,
    "devise": "EUR",
-   "jour_pct": 2.29,
-   "mois_pct": -33.18,
-   "volume": 55.33075947,
+   "jour_pct": 2.62,
+   "mois_pct": -32.97,
+   "volume": 56.64750954,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Dario Amodei, directeur général d'Anthropic, désigné “Personnalité de l'année” par le magazine Time - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQ0tkLVJtWHZYTU9Ed3dpUlZLNU5laHRnWEo3QmJLb2dsRVhqRV9sOXhwbFlzeHZMUno3RDBMOUE4R2NQMHhmVGJOOTE1and1YXBwdnVkQ1U3dW5SU08xcHNxNzFOMXNKUE9mYXhvQkVtdklKZmdDYUpRb0taeFV5VVBpUGFQSWdaa0xwaEhGbUVPdlZhd1VBb0FGU2x5RWluLUJwSXNWTzNEMkVwOENSM21EVzdWZ3pKcDgtMF8wbGRSV01IcFdwSjRhMmFtaEdTMGFMUl9mNXV3dVhCTXQxSThPaXM2WlNlblN1M1M5dkxfcl9aaTg3VGpReU1CWWptN1cw0gGIAkFVX3lxTE12bldRUC1ncUZfcVc3ZVFpejRxSFlvMElLRGZncDNyTTFlNzNjek54SUVJd2h4ZDUxZFhCdUVvRmEzb1ZsYWpvUVJUdnc1OERIdmtNS2FhNnV5dFB5Mkp5Y0dHZjdhc3BielduUW1yalg4allPWklwUW1EZ0pWUFdIU2EzWTlxQkcxdHVzZWRjbnlsMFVjQlczMHdpZ3J0MHlHVGFLQnBuX0NxV3ZrN01HcDhHUW4zY2F1SGVxMWRjVm1BY0JKNndRUHR3QXJheHNQZlRWa0ZoUm5ZT2p6UkFnMml1eFRIckRZWWJFN2VtOEh5cW4tdEpzRUk1Z0hkVm1KUmt1TjJ0YQ?oc=5",
+   "date": "Fri, 11 Dec 2026 15:29:57 GMT",
+   "vu_le": "2026-12-12T14:30:37.115271+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China threatens ‘countermeasures’ if US passes sweeping new tech controls - The Star",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjdjOFkwOVlpSkxHVXdvQ2Fnb3ljbkZyRlZySnJDMW92bVp0VzFmNF9qWmJUcUJyV0duZDVqSkpuSlh5RWdwb1ZJMlcxZXVtemdRbEtuUGc1SkhteDlyLWpOYmtiYThuV2JrQUJjVzhqbzBiYXoxanBIQlNjWjQ1YXNqMUc0WkI4S3lnYTNVUFVEZWZueXYzbmpMUU03QkFXWTJ3YWh4U0xFRGN1bmZfcFpRbzRDbkpKTUkzODllalVfMVNMbDc5YmJLYWQ3LTQ?oc=5",
+   "date": "Sat, 12 Dec 2026 12:35:00 GMT",
+   "vu_le": "2026-12-12T14:30:37.115271+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Stocks Just Got Some Good News. Is It Enough? - InvestorPlace",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQllhYzR5SThiQUI3azNMN1A0d041elpMX2lzQlZkSThjcHJYSnpiSlVDd3BrMHNGc1RSOGE3cW5pVmhDWmFFT2NyOU1ZMk1HSDRGS0VpcDZYV3VSYURBeFBocnZEMlo5MUt4Um90UVVjQ3F0WUdJVzJqMU9OZ1g3anVwcUJaU3VuT1JfZW05cWJsWTFPNWpDTmxSTjI2Sk1rUVBhcA?oc=5",
+   "date": "Sat, 12 Dec 2026 14:05:54 GMT",
+   "vu_le": "2026-12-12T14:30:37.115271+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTVQZVZMNC1tQ0U5X0hFNFpxck5CT2IwUE9ncnpkbjI3YmdUamltR1RKakpMNk56bVVjYlgzTnJUQS12ZEN5NWhORm14V2g5cEpCOWN4Y2tPSGRKYmZDWmNMWUVyc24wMUtVVU4tN1hGNVZwamRjNVBjTi1GRGNzOUxVRTI5dGFaYmdtV2F6UHU5WGwzR1MwWV85WEJGMmptakpUQTlCdU1TdjdscHJXX2tzSHM2LVM0bTRGdzNNNEU5VWpHclczTEJsMmhERHZLZkpRVzdESTloMHFS?oc=5",
+   "date": "Sat, 12 Dec 2026 11:38:25 GMT",
+   "vu_le": "2026-12-12T14:30:37.115271+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF (EZSX) recent insider transactions - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBydzBUQlZPWUpGajROeXFLYUFMX3ZFcnBKdExVNkF5SUl0dE1fNmNxN3lIWTREM1NKREc1WGxIQm5fNmdzMXRESlpVZHlIODV6aUxlUGtiaXJ3c2hIdjgzaTBvYUV1M2E3V2djSFp3?oc=5",
+   "date": "Fri, 11 Dec 2026 19:25:24 GMT",
+   "vu_le": "2026-12-12T14:30:37.115271+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic joins the Nasdaq 100 on December 21 as CoreWeave is dropped - Startup Fortune",
@@ -6475,42 +6510,9 @@
    "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOREhHeFZwM0tuajFFRnNmRUh6eDFRWjVOYURMdmEtSlAzbnhiOXdEaXcwbjFwV2RWNUx0SUIwS0J4bDlxNnhuaHNMNVlDV2FqNlJHV2M2V2xYUnRPZVdCS1ZlQ2N2UlpOTjNMdU5BVUlSMFNYVjV1ZndFczRDWUtTY21zaE5MMVNrTGRkclpRWXZYVmJSODF6YzhEUkJ0d3dZQS1LX1VwNE8wNEVrYm1UaWNsLVRaQVRFcUp2TnlXWnZZUXVFZzJwejRQLXkwZlV1eHh4aEl1SmdqanFINlBrNDkyd0JWWkxZS1BLUjFFZC1QdHJhMnVTczA4Mi04N2k1R19SM3V6VjEweG9FalB3Wk1xWEl5bC1oYzRZQ3Jwclp2NXBSWGFkLXFfRWhFS05FeHFyZUQ4RQ?oc=5",
    "date": "Fri, 11 Dec 2026 17:31:00 GMT",
    "vu_le": "2026-12-11T22:10:35.240587+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "VWO: Less AI Than EEM, But A Comparably Cheap P/E (NYSEARCA:VWO) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTGZKemZPQ0xvdWxKUm9ZTDc1dldlSlZnbHVJV1ZFeXFQdzFRUlJLVks0eTczekJIaXRJR0V5RUhsMnRFY0ZvWmFIdVJISjFmaVZNTmhYYjh1V3Q0Q3ctbzZ5VzBLODhta0FaTmVXWU5WcU94ZGk4ZFAwbG9mT3JNQWhZazRxRzZ5bHZTUkdYZ00?oc=5",
-   "date": "Fri, 11 Dec 2026 16:42:16 GMT",
-   "vu_le": "2026-12-11T22:10:35.240587+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Kraken owner Payward offered to buy FalconX for around $2 billion last year - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTFdWcGZxS011d2hLMWdQOGgtZWFvSVViQVNOOUJGdGRsaDRraHZJTngxOHhhcGdyaTFJVzI1TXg2YzRmd1hWOTBBRjFRaXVjZF9NS1h0WklEX0FIcW1fbWw1bXRYS2UzZ1F5NEgzRmFSMjVQVW01d1FhdEdTUjIyaXRjMjJvZnNmOUVHc01aQ0ZncHYwTlQxck5WZ2lEQUxnLXFJM3ZoSFROWFNPc05FV0FTNUQ2S181Ym95RUhfSQ?oc=5",
-   "date": "Fri, 11 Dec 2026 21:08:05 GMT",
-   "vu_le": "2026-12-11T22:10:35.240587+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets - CNN",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00NTVvVnItOVpDTDNRdWZTemNQa2l1UjcxVjE4cWhFUmFRTmZPSlBSSnZNUFphMTdDZHZCOE1IeVZWM0lIeTdNN3JvSXZEV2RHV1BxVUZSOEtOR0d4V1pFZFU5Y3psUXdIUmVFYm5idU9HOWc4ZUE?oc=5",
-   "date": "Fri, 11 Dec 2026 11:22:26 GMT",
-   "vu_le": "2026-12-11T22:00:43.207099+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "EUROFINS SCIENTIFIC Cours Action ERF, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5UE5kM1R4c1FFdWI2c1F3eENoZWhCbm4yeUhGdHp4VVhtREctSG8zU3cwTWNrMGZSdVRmSkdNT1FreHpPY0ZUWnBiWHR2US1wUGc?oc=5",
-   "date": "Fri, 11 Dec 2026 20:29:50 GMT",
-   "vu_le": "2026-12-11T22:00:43.207099+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Baidu Stock Price Forecast — NASDAQ:BIDU ($63.85) $72 Upside Target on First Dividend and $82 Cash per ADS - TradingNEWS",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT0VwdGZmZ0dDUkJFVk5NSzJBeWlCRTVVQkw3c09IRDhsT1pXQWtndG1CSUk0NmRLSHFqN3oxMC1XcWt5MkRoQjZVUTVfMExLSzlIZmNJMEc1MTZUeEdKdnJyUTVKWDI3RUhMNEZMOXo0V3BZYTVPamNZYy04ZTd2bW1Nc1NaeHdhMDBCNzJBUkQtdl90SlRpTzE0a3hRT1p2ZjZHNUZ0R1NYTnA4SjNLdkVITTRJcG16QnZVSjZ5QWlWVVhVNndEX2VHUlcyaHBJOGZTWll1bmZDaTktbkJrVW44Z1ZWVXViUjlz?oc=5",
-   "date": "Fri, 11 Dec 2026 21:16:05 GMT",
-   "vu_le": "2026-12-11T22:00:43.207099+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests"
+ ]
 }
