@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43782.56 EUR, jour 0.52 %, mois -34.34 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43798.51 EUR, jour 0.55 %, mois -34.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -290,14 +290,14 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.27 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 4.97 %, mois 5.91 %, prix 54.44 USD, capi 1659869634633, PER 1.9, volume x0.41 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 6.62 %, mois -2.62 %, prix 756.75 USD, capi 969347078004.5067, PER 10.2, volume x1.19 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.09 %, mois -11.66 %, prix 302.9 USD, capi 804384134205.6034, PER 12.7, volume x1.15 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -0.09 %, mois -11.66 %, prix 302.9 USD, capi 804384134205.6034, PER 12.7, volume x1.16 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 3.39 %, mois -7.72 %, prix 128.85 USD, capi 669724642989.7463, PER 7.2, volume x0.92 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 1.78 %, mois -14.4 %, prix 44.77 USD, capi 401630995657.49146, PER 12.0, volume x0.86 la normale
 
@@ -314,6 +314,8 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic stock rises as CEO takes aim at Jensen Huang and Mark Zuckerberg over AI safety - GuruFocus
+- [Crypto] Zcash Is Up 46% This Year While Bitcoin Is Down 46%. Can It Hold On? - 24/7 Wall St.
 - [Banques centrales et taux] Waller, de la Fed, dit avoir lu puis « supprimé » le courriel de Trump réclamant une baisse des taux - Zonebourse Suisse
 - [Chine et Asie] Nasdaq and S&P 500 rebound as tech selloff eases and oil prices fall - clb.org.hk
 - [Crypto] A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading - CryptoSlate
@@ -454,6 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Chinese AI Firms Eye US Nvidia Chip Rentals: WSJ - The Defiant
 - [Anthropic] Anthropic stock looks overvalued after record IPO, Motley Fool says - Crypto Briefing
 - [Petites valeurs en croissance] MacroGenics: Negative EV Despite Growing Partnered Assets And Emerging ADC/TCE Portfolio - Seeking Alpha
-- [Intelligence artificielle] Fact-check: Trump says US was 'on track to lose' the AI chip race under Biden - WRAL
-- [Intelligence artificielle] Tech Rout Calms as Nvidia Lifts Chip Stocks - Bloomberg.com
-- [Intelligence artificielle] Wa
+- [Intelligence artificie
