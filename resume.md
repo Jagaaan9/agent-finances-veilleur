@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43975.56 EUR, jour 0.96 %, mois -34.05 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43963.22 EUR, jour 0.93 %, mois -34.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Actualité high-tech du 11 décembre 2026 : Anthropic à l’honneur, cybersécurité en Suisse, DeepSeek et Game Awards - s2pmag
+- [Pays émergents] EAM Jaishankar visits packed Rogers Centre ahead of PM Modi’s Toronto address - The Economic Times
+- [Crypto] HYPE price on Dec 11, 2026 at 11pm EST Crypto Prediction Market - Robinhood
 - [Résultats d'entreprises] Planet Labs Beat the Quarter. Guidance Still Cut the Stock About 17%. - Money Morning
 - [Bourse de Paris et Europe] CAC 40 : quelles perspectives pour les investisseurs à l’approche de 2027 ? - Patrimoine Magazine
 - [Petites valeurs en croissance] 10 Best Undervalued Cryptocurrencies to Watch in 2027 - Bitcoin Foundation
@@ -459,7 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Bulle de l’IA : pourquoi la tech chute en Bourse - Valeurs actuelles
 - [Bourse de Paris et Europe] L'Europe dans le rouge, Paris limite la casse... - Fortuneo
 - [Banques centrales et taux] Le gouverneur de la Fed, Christopher Waller, déclare qu'il a supprimé l'email de Trump sur la réduction des taux. - Quartz en Français
-- [Crypto] Bitcoin's bear market is brutal, but one major technical pattern is still intact. - investingLive
-- [Crypto] TD Cowen Trims Bitcoin, Ether Forecasts After Quantum Selloff, Cuts Crypto Treasury Targets - Yahoo Finance
-- [Crypto] AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 - CoinDesk
-- [Anthropic] Anthropic Stock Forecast After Nscale's Pa
+- [Crypto] Bitcoin's bear market is brutal, but one major technical pattern is still 

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T03:10:35.410658+00:00",
+ "mis_a_jour": "2026-12-12T03:20:35.231504+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43975.56,
+   "prix": 43963.22,
    "devise": "EUR",
-   "jour_pct": 0.96,
-   "mois_pct": -34.05,
-   "volume": 13.0232514,
+   "jour_pct": 0.93,
+   "mois_pct": -34.07,
+   "volume": 13.06172925,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Actualité high-tech du 11 décembre 2026 : Anthropic à l’honneur, cybersécurité en Suisse, DeepSeek et Game Awards - s2pmag",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLU9zTzVmUnF0OWRWR2pMWFNsSXBoNkZVZW9kTGE1bVFTVGhWZzFHSlVwMUlKOGt1RVd6Yi03QjFYa1RxZ2pyVTFsYmRsbGNWVE9XbGJ6WEFXZjVseHh4V3dIMWJvbkpyVHFCemI2ZXZ2XzUzV2FTenFrYVh0RDN5OXU3VVJ5Q1FscXVmVTFVemgyYTh3YkVzeEN5WERTb29YQ3BHMlktenlZSnRoTHZLeUROYWhOaUNjMnZRM2daZFpMWjMyWmc?oc=5",
+   "date": "Fri, 11 Dec 2026 09:17:46 GMT",
+   "vu_le": "2026-12-12T03:20:35.231504+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "EAM Jaishankar visits packed Rogers Centre ahead of PM Modi’s Toronto address - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeFlPWU5xY3Z0M0ZpVTNKVlU0aUxZODZjbUxiY3F3cFhvdEhqTFU2SG13bWYxMm5kRmtUR0MxcVFzdXdxUDgwWndQbW1oYl9CMktjUVM2SXRaU3ZKOUptbjJBSy1pOEpXZS1HbTJqZ0Z3Q1gySUthamk4d253RkhjX2ZzbXpIOVQ1MjhnaDlGdXhBMjZFWWx6S2cwTFVFNENaTUN1cFdpZGhHMFFDejVVajA1YkNfRmJtcnNocHN2VDJzVEg3WjRuZExxTUdTaTRQVzlTLThQN0VOSDA3bkdV0gHkAUFVX3lxTE5uYlVfUjVGczZOTWNjaWV5eTV2MUxhazBCeHJZUTRSMDJwRUEydVlDYnJSeFVPOEZPak1QeGlXNm1mWGFMTFdLckVaTXhQcWRqLU5XUkYtSzU2aWk1NVB3R2M3dk5XdHgtY1lBeDZLV3MyUTZvUVFXVEtOelNsU3hkVXBuRXpZbExFT08xNHVLMUFjTnVTaXg1UF9VQzh4RGdJRlBpdTNpUHVtUWFxNGM1T290RUpjR3BmZHpzdm1tMjV6OWhaRDlDSVBCUDZ0enBKU0MzVGhRM1NNRGJGeW9XNk5sbQ?oc=5",
+   "date": "Sat, 12 Dec 2026 02:27:43 GMT",
+   "vu_le": "2026-12-12T03:20:35.231504+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 11, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1JxQWJtTGliRC1FSWtXQ1Y4SzJJaXh0YkZOZ0tvU1V4dTRqM1dXUVFUTDJxVWdyd3FYV3E4VHhxZXBYbDhuZFd0S3BlR293anktVlVrNjNXU2wtTnp0OHhCM285SE9Zdk4yUVlIVTViZ3FjLTVMLUh4M05ZMWNtV21Mc05Rb0R3eE5OZVozTzdsMFJlamRKcVU4VVdERjlMajI4R2NMZEpqR3NoVmlkWg?oc=5",
+   "date": "Sat, 12 Dec 2026 03:09:20 GMT",
+   "vu_le": "2026-12-12T03:20:35.231504+00:00"
+  },
   {
    "sujet": "Résultats d'entreprises",
    "titre": "Planet Labs Beat the Quarter. Guidance Still Cut the Stock About 17%. - Money Morning",
@@ -6488,27 +6509,6 @@
    "titre": "La Bourse de Paris flanche après la Fed - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSm5JZzNsNndMY2VtNGo3TGpJMHBhWThWdUN2aFZuYUpRNXR2UFFnZi1yQVlBRTdYd21IeGZQNk90ZEhucExEdjJsRGJheGVxVnl2d3h1cllwZ1ZGUllFN0RsUmhSSUZXckxGRERacEJKZTc2dHVXUzFCOFg5UkJjZjlHUDQya1JReXcyNl8wbUpBUW9IWXg0cVg1bXpUTlRqa05STXpBQ2NCRGx6SFgteTVxX3NlVDdG0gG-AUFVX3lxTE9oeG5Fb0puWDVRdV9ibU9zZzAtdVJLeWNhUU5nMGZ2b3pTR01aakUzVDd0MkNHWWdRZGVuTi1EUHdhbjJ0VHZQNGFBWDFYVk1GcFFRVzMyQ3N0NVR6QTdwaUh4Q2hnQkZzSXpSN3pueTFJSUFrblJLYm9LVm1rTDd1bklpNFNVSlk2RVRSS2RuQXZIYzFkd1VYblRKSVFWUXlPRmYzbFpTN0oxZTdPRXhHY3FlOHhLYzNxODBSN2c?oc=5",
    "date": "Thu, 10 Dec 2026 18:30:55 GMT",
-   "vu_le": "2026-12-11T14:20:37.746012+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "2027 WAIC HONG KONG Global AI Conference explores industry trends, fosters cross-boundary collaboration - FinancialContent",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZTNGdDJQSDN0LWlMdHJJaF9LVkk0YjdLYnhtQXhCZXI1bkEwaGpxZnM3R2N2WHZXWkxWM0xVTXUwRVI5WUtXMzBEVGdoeHRTRVA2Ums0SmRxSmR2cFVoRlpIS1pUVWZkYXZjdmVmdWI1Wkg3akp3UFdJQ0Vsd1JnUHU0QThRUlZLTXdMQ2E1dmx1ZlFmbGRoWlY1VDZlakphcnZYMG5uV2xOWV9hal9EREN1UDB1cmgwcDBIQ3BTUUVOZ0RjX3RfeHVOQkUyOVpweGZzc29fQzlhU0lnMFlGZmFPUkVHbFpjTENZczFwVFB4d3RpSy0xajBTUjM?oc=5",
-   "date": "Fri, 11 Dec 2026 10:38:00 GMT",
-   "vu_le": "2026-12-11T14:20:37.746012+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SBI’s Investment in Evernorth’s XRP Treasury Devalues by $111 Million - ForkLog",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTnBGLTR0cTNjNFJpam9iRWxta2tsTFBxWnlDZ2daTDdtN3hOaUpFcFFBSi1OeUhsanFsenlDalp3TGUyQTh0MXpiYmM5bU0yNC14cS16T1NkZkhaM21oTGo3R0YwcnhpVWJ0NkV0Mk1lMG5GUnJBN01ydlQ3Z2FlaDVoeGkwcmMxTERaYWQzdnJjOF9S?oc=5",
-   "date": "Fri, 11 Dec 2026 09:10:00 GMT",
-   "vu_le": "2026-12-11T14:20:37.746012+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Overseas mutual funds in India: 10 funds open for investment, returns and SIP limits - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNNW11VzExdzdEVlFkOUpFZ3BtOUFJZVZyZHZFajNBVjBXa1NXMzdKdE93b2p1Mm5Cc250M0VITHJ1SXZBU2hwbzBRS1NSaHktNmxqdkJUNUZRUmY5X2RtLThLZ1RzWGdXZVBZRDhWUkFUbWhzbXRBakFaaXNmNmxHUmFmX1NTNGYzT3RJaHpMYWx6UWtTeFUxTFRhY05FZ1dDWG11LWFBQXpHN19TX3NEMW1qZlJhSS1pT3N4U2tiX0kyQ0kxamtqY3pqajRSTmlzdXNnbXM4TFQwTnQ1VFF2Q3hmNUJfWGFUZERUcXVkV0ZscjhNckVSN1dQWFJNQVN2bkpVZWxhS25VMUhaNlA4M0dLU3ZWc3ZqNE1rUmFIbkk2Njk1S2I0VW5XQ2NscDh2bi1weE1pYlRxa01Ua2xodHQ2NmxOLXZRTVE?oc=5",
-   "date": "Fri, 11 Dec 2026 08:48:45 GMT",
    "vu_le": "2026-12-11T14:20:37.746012+00:00"
   }
  ],
