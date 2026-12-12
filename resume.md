@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44666.28 EUR, jour 2.55 %, mois -33.01 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44653.87 EUR, jour 2.52 %, mois -33.03 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,8 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Primer: Theon (THEON NA) - Dec 2026 - Smartkarma
+- [Petites valeurs en croissance] Optiemus Infracom Ltd’s Mixed Week: -0.33% Price Change Amid Bullish Technical Shifts - MarketsMojo
 - [Chine et Asie] Alibaba Cloud Just Announced New WhatsApp Messaging Rates For 2027, And Here's What Happens To Your Texts On Its Asian Servers - ChinaTechNews.com - Howl.Link
 - [Intelligence artificielle] Rivian says its four-year, nine-figure AI chip is the key to winning in EVs - Startup Fortune
 - [Intelligence artificielle] Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand - Yahoo Finance
@@ -462,5 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Why Bitwise Is Publishing Its ETF Addresses - CoinDesk
 - [Crypto] SOL price on Dec 12, 2026 at 7am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Tom Lee Drops Bold 12-Month Forecast for Tech Stocks - Yahoo Finance
-- [Chine et Asie] Chinese AI firms halt IPO plans after Shanghai party chief's downfall - The Standard (HK)
-- [Chine et Asie] Asian shares sink after inflation report sends US stocks tumbling - WHEC.com

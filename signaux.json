@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T15:40:36.275920+00:00",
+ "mis_a_jour": "2026-12-12T15:50:41.590328+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44666.28,
+   "prix": 44653.87,
    "devise": "EUR",
-   "jour_pct": 2.55,
-   "mois_pct": -33.01,
-   "volume": 64.57331802,
+   "jour_pct": 2.52,
+   "mois_pct": -33.03,
+   "volume": 65.55658726,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,20 @@
  },
  "actualites": [
   {
+   "sujet": "Rachats et fusions",
+   "titre": "Primer: Theon (THEON NA) - Dec 2026 - Smartkarma",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU2pmR2FKelVWSmdKM2FlZlNjVl9PSlpfTlJXNWhvNEJJVDgwb0E1b2JTRXpWSzVpQ2RpZDNNcVFJRVA2Y2FITDJrZjZ6SXpLU201UmJWZ3FMdkhEVUV5SGVRUG1UVzFlVElhQkFJREtLWE84VzlJZzducjhtbjMtY210ZU42R2VzcEt0N290cnhGdmJuTHIzbmFPOEZadw?oc=5",
+   "date": "Fri, 11 Dec 2026 23:20:22 GMT",
+   "vu_le": "2026-12-12T15:50:41.590328+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Optiemus Infracom Ltd’s Mixed Week: -0.33% Price Change Amid Bullish Technical Shifts - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaUF0VWxVYTdxMjQyVVFUclUycno5YkloVHBQWFlQRTV0Znp0NEk3LVlTZW5PRDBjRWpHSGRDU3Axd0xibURxZk41YjlHbFcyTW1RczVtdWpUamwzT1NmNGxuaE1zUElEZTRwY2JtNENzel9na0RzeTBWWWhXY2x1NnB4Y3JLNVFMem5xLTdsZnpMcE11SW9oSkFuT0JYMDJJYzZ0YWZBc0VIMC1JWkZ1TXZ4ZWRYVWVnbllFWFFfcmpsQWkzTGl0UzBnMHVUOENFMXo2YmpR?oc=5",
+   "date": "Sat, 12 Dec 2026 08:39:04 GMT",
+   "vu_le": "2026-12-12T15:50:41.590328+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Alibaba Cloud Just Announced New WhatsApp Messaging Rates For 2027, And Here's What Happens To Your Texts On Its Asian Servers - ChinaTechNews.com - Howl.Link",
    "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tdXhFVEpJYkFTX25EXzR4aXRmVGFSTEVFMU9SMHM2QkNucHdiZkJ0WUlkNm9iRVJ6WGZn?oc=5",
@@ -6495,20 +6509,6 @@
    "titre": "Vontier Corp (VNT): Improving Operating Results and Healthy Demand Drive Addition - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWXhQeWVRR2xmcXQ5VURpYzk4V0JWU012OWVrWVJuWWFla21fZGN1SVMxcVh2aER4LWZTcE1pQ3lKVmZrWUwtQnZWZmtobjhvX0RPRy1sVVJiYU4xT1oycU13eWhWNDJOSERKWmdEbmdib3F3TXlCNXpqWWNuRnFTNE1qV1lyS24tZjNaZjU3VUlpaWxFeUxMUlhJUEVWMEJUbjdj?oc=5",
    "date": "Fri, 11 Dec 2026 16:43:57 GMT",
-   "vu_le": "2026-12-11T23:20:38.096202+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Indus Finance Ltd Surges to All-Time High of Rs 335 Amidst Strong Multi-Year Rally - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNanpTTUxZeUNfNVBCYUJGRkxPRWlsOU9UcHVCN0RIZUdrS3M4Z1ZLSGhPNlZGcHBlTmd1cjdGT3JPc0Z0d0Q2SC04WUlIRkxhZ0dxeXNVY0xNM3dRdENld1ZKMVpnRDV0Uk9IYlJsd2J5UFJEMWxhSzdtNHM2YTIyUk9MWmY3cU1pN1h2VnlkWTF4cmczOFhCYzRoeTRaTDRHSjduUS1ZYzg2dUdkR2piejJCTmJ5U3NQWTJyMjU0eDM3ZURT?oc=5",
-   "date": "Fri, 11 Dec 2026 06:27:57 GMT",
-   "vu_le": "2026-12-11T23:20:38.096202+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Bank of America Warns Apple, Walmart and Costco Investors of More Pain After $4T US Household Wealth Hit - International Business Times UK",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGt6TEg1T2tHa1lWc3pfRmxjdjNnS2VnRkVpbF9UM3BjelhmcV8xdFNxMEZURXo4VkFKeEpnQnhOOWxnMXZieGtIb1p3cjhuYkE2OVRuaFlnaHF0ZldaMzYxcml0UkduQ1VEckpFb2FWeGFxUGxFbXNleHFlbFo2WDdGamo?oc=5",
-   "date": "Fri, 11 Dec 2026 14:54:40 GMT",
    "vu_le": "2026-12-11T23:20:38.096202+00:00"
   }
  ],
