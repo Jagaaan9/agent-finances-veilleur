@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44438.12 EUR, jour 2.02 %, mois -33.36 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44421.63 EUR, jour 1.99 %, mois -33.38 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry - Yahoo Finance
+- [Anthropic (FR)] Anthropic entrera au Nasdaq 100 le 21 décembre - Brief IA
+- [Marchés mondiaux] Euro-area investors face EUR 1.4tn loss in a 30% US equity sell-off - CEO Magazyn
+- [Bourse de Paris et Europe] CAC 40 : la revanche du rouge à lèvres sur le sac à main - Le Revenu
+- [Rachats et fusions] OGN: Organon & Co. filed SEC Form 8-K: Termination of a Material... - Quantisnow
+- [Défense, énergie, matières premières] Lockheed Martin Has Gained More Than 25% This Year, but $1,000 From a Decade Ago Is Worth Less Than $3,300 - 24/7 Wall St.
 - [Anthropic (FR)] Anthropic rejoint le Russell 1000 et le Top 200… intégration aux indices dès le 14 - 재경일보
 - [Bourse de Paris et Europe] ELIS Cours Action ELIS, Cotation Bourse Euronext Paris - Boursorama
 - [Chine et Asie] Grand Pharmaceutical Group - The Pharma Letter
@@ -458,9 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail
 - [Rachats et fusions] Affle 3i receives competing proposal for Perion acquisition, termination fee set - scanx.trade
 - [Petites valeurs en croissance] Broadcom: A Dividend Growth Machine Coming For Nvidia - Seeking Alpha
-- [Crypto] Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle - Yahoo Finance
-- [Crypto] Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked - Yahoo Finance
-- [Anthropic (FR)] OpenAI vise la Bourse en 2027 malgré ses objectifs manqués - Brief IA
-- [Chine et Asie] Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com
-- [Rachats et fusions] Exclusive: Turkey agrees to sell Russian S-400s to Indonesia in bid to secure US F-35s - Middle East Eye
-- [Défense, énergie, matières premières] Defensive stocks after a plunge, guarding that restless heart - Longbridge

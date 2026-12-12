@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T17:10:35.793280+00:00",
+ "mis_a_jour": "2026-12-12T17:20:40.095046+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44438.12,
+   "prix": 44421.63,
    "devise": "EUR",
-   "jour_pct": 2.02,
-   "mois_pct": -33.36,
-   "volume": 79.28784552,
+   "jour_pct": 1.99,
+   "mois_pct": -33.38,
+   "volume": 80.04614456,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORTZJQ3Q1WWFKZXZmb1dTVUVFTmd6ZTh3MkRwVzFxajY4MEVXTFdvN3B2ZzRPSHpFMVRCemRrbzcwRUNHYkxxRWlwZ2VGMFZ5WDB3Rkd5azAyZy10RWV5UlduQ2Y4Rzk3dlhGaFJjY2JXYWRtUF8xVjFZV0E3MUdpcHhRVHhzd3JpSFlOdlRjYlJ6OHRkcE9DU1lwWlJmRWtTZTBB?oc=5",
+   "date": "Sat, 12 Dec 2026 15:38:00 GMT",
+   "vu_le": "2026-12-12T17:20:40.095046+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic entrera au Nasdaq 100 le 21 décembre - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWmgyVWFqMURpbHdfcDFaR3FXUDdtOHI5SFZDa1pTZi02NXdySlhobkhNYnZxNnpnV1hXN0ZuX2owRFFYMzRGRzlwZzd5RklIUk9ZWXozeHJqazY3MzFkRDlCSWtDb1dKX29ZRTZpMVR5UWhlRExnbElicHg2QTFMajhhdE84Zw?oc=5",
+   "date": "Sat, 12 Dec 2026 11:07:05 GMT",
+   "vu_le": "2026-12-12T17:20:40.095046+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Euro-area investors face EUR 1.4tn loss in a 30% US equity sell-off - CEO Magazyn",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sQXZZQnlodDlrWXM5bjY1X2VLaXNCTFdtdGFtWXZ5UWVBVW4zb0s1MkhhSWhaUElyNTZlaUMyX25uX08zdUZHY0pGOFV6TUl5UmZ5bjFRVGFCUjJ0SGtLT2NqU3Nhc2lEVTZrdy1LdGVudw?oc=5",
+   "date": "Sat, 12 Dec 2026 14:49:01 GMT",
+   "vu_le": "2026-12-12T17:20:40.095046+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40 : la revanche du rouge à lèvres sur le sac à main - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3dDeFZuUzhadURSNG5qN0NDenRNRnpjVFA3aURTWUJDUmt1Vzk2MWdMWjVod1AwbnZTNG9idWVLWVpvZHVGNW9RaTFaTVZmeVVMZUZMS1ZkZmZwNU15REhIa1NDZE4tTmQ0NVYzQndBNlphRHpRSFBENHFCck9Idmx3MzRSbXlvenpzdGJlekdLa2tISUJTR25VTQ?oc=5",
+   "date": "Sat, 12 Dec 2026 06:17:00 GMT",
+   "vu_le": "2026-12-12T17:20:40.095046+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "OGN: Organon & Co. filed SEC Form 8-K: Termination of a Material... - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV3lBRUpYVmFIeWxVclhpc045OG9ZeDlZM0IyU3JrWlZQb21QZ0RudjZMelJxV1IxdHZkY01ROWFoYS02WXZpUktFcHBKdnUtdWFjLUQ2TkZlcnA4SzZrOGpMYXZWdWpJTUtlSzU4NGN6U3E0SVp5MXZ3aHhJY1Z4OHhRWXp1N2tsQkZycUM2SWV1T1Q2b2FsTHkwd1l1SDg?oc=5",
+   "date": "Fri, 11 Dec 2026 19:17:29 GMT",
+   "vu_le": "2026-12-12T17:20:40.095046+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin Has Gained More Than 25% This Year, but $1,000 From a Decade Ago Is Worth Less Than $3,300 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTDRFMzhabWRfSllqZEtCSTZwYkVLVEpjRllqdUNfSVZOZzRoZmR6WkRUQmFFOGhMTEFsVGVTWGZ5UjB5ZG5PQlYzdDFjeUkxVndFcnFoWTFtZ0hrcGpfZ091Ri1fX0Y2dXN6MTZRWXJBNXZFSjdfNUYwN0FyZHdoU3I5enh3TnduR2syMElmMnBfNFN0YzA4aExlcjZvY2x3SWhZaFNaN2FXbkNVR0k4M3UyX0xYNXN6Z0ZSUnRBOHd3YVpYNjVPRHBMaVBIbWR1MkdNVDI2YXlKb1BXZTNYWWQ3d1FPWHMwN1d4WjRkTGE1dDhMbFZreHhhUXh6dDZXZk5BQkFITEF5amM?oc=5",
+   "date": "Sat, 12 Dec 2026 14:34:00 GMT",
+   "vu_le": "2026-12-12T17:20:40.095046+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic rejoint le Russell 1000 et le Top 200… intégration aux indices dès le 14 - 재경일보",
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wUjVYZjdxS2VQUXRDWElZdlJYWUNOYmZkZnc2eF9VS1dTclI2Qk93VmFMTDY5aF9MZGF3OENnd2tJSkFTZWp2aWxLWWdfSkNlWmJOeng2c3hYVDRNN1cxTQ?oc=5",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONjRnOFJYN2thNzZOR0Vaa3o0RmJZVFkxaWU4SkRJbnlkWkc5eHh5dTVicEFlZXVDcWlsejdKYmQ2elVMTXRYR1RRd3RGUEFXVWNSQmoyMnQyTkEza2tsaldPT05OTEM0TTdITm9pX01reE1Ibk5zYjNzSEN2WnFZdlBMUWtoc21wdW1sWnZSYXN4dVJOQjh3?oc=5",
    "date": "Sat, 12 Dec 2026 01:12:00 GMT",
    "vu_le": "2026-12-12T01:40:35.572028+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Can Fin Homes Ltd. is Rated Hold by MarketsMOJO - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMHJOQ3RoOVVTenpzRVJMNGVlYVFfVjhVUDZkQTRTOTlFaEw2NHFKTlZLQXhzZEZGcTl4eC1KNVhvbWNpVy12OHh2Q1ptQVdVRXREQU5FTkRxWU1iY2tPXzdsM3NOczJTampiZHduRjZ3SXFjY2JXWUU4bm9PUGhUMFdCbDRyLU56YVhEeXhTR3dKc1hHbFJraXc5b3BxeTdudzdoeDdWd2sxYWRD?oc=5",
-   "date": "Fri, 11 Dec 2026 13:45:31 GMT",
-   "vu_le": "2026-12-12T01:40:35.572028+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhQnhpaFNXNzBFZzZLUHNkdjRKUnJHaTZBQVFOeDhaQTBMd1pFWllJVUgzQkVlNTZXTlNPV2ludU94Z1ZzdVc2Z3oyTEVsNVdMelE?oc=5",
-   "date": "Sat, 12 Dec 2026 00:14:50 GMT",
-   "vu_le": "2026-12-12T01:30:35.371478+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "33 Undervalued Stocks to Buy in 2027: Morningstar - ThinkAdvisor",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd1gtUFI4R3VLbFNjVXhmN214RGhHYmFrTkZncjJJVWJRMmZLSl9iOHRpRTUxN0RSZVNiZDZMLUVnZ0hyV2tFUGk4aW9UNC1XdF9wWlllVlRwbDE4OFF5MDMtc090cHhQTENoLWpQbUFISUxuVkVqNmUtTEtORW5CWFlGX1NOTzFNa0xLQXJ3?oc=5",
-   "date": "Fri, 11 Dec 2026 19:16:27 GMT",
-   "vu_le": "2026-12-12T01:30:35.371478+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHhzRGlONU0zNC02SlRicmNxbUVVZGx0ZkpGYjA3UV9aRzBXYWxJY3N1VjlzV0V6MVJnV0lXVTI4NENaakRkdVBaZHNla285TGRpNWZmaFFnN0pwRGc2Z2U5cDFDSVFEMHd1eXM0S3ZkOUZFb2xhUnJDRzB2UDJ2STd5TWM2TmZDZVVRRlk0QjdPa3FHeXNKQ2M2cDBQakE0N0FWQzljdDhIUXVkeGFDYmx3?oc=5",
-   "date": "Fri, 11 Dec 2026 21:21:28 GMT",
-   "vu_le": "2026-12-12T01:20:34.700971+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 11, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdHFSRF8ydWM5R3JGMEZfYm9ENmZQZ2lsWVpkOXUtRUdBQWdMVzlRRjJGOWhYSEpuUktMRVRxUzR0ZW94cXR3ZVRJalRLZXFDbm5JdHNJMkNnT1RIVHJqdVp6MzZzMmZuS0gyZU1odXFyM3dLSTZOZWlCX2tlVXE5RTlkMk9JM3FhZ1hfR2N5NU9ReEpCM0paOUo3X0Z2Y21WQjYzX3dvVUdodDA0NHc?oc=5",
-   "date": "Sat, 12 Dec 2026 01:14:23 GMT",
-   "vu_le": "2026-12-12T01:20:34.700971+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Goldman Sachs Scraps Bitcoin ETF - PYMNTS.com",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc25kTWdha3BvdFA4RnRVdXQtM0ROWDl6T2ptajZfemVMejBxamlFTmRjT3RiR2xNSno5MFNpLUxfV3ZOLXZidXA4azNkUjNYaUFfckNGenpQZjZNVTIzSFAyM2Nza3FUOGY1RHE1NlFCYk91ZEk1TGhjQm9mNjY2Y3dhVGhNR0k?oc=5",
-   "date": "Sat, 12 Dec 2026 00:32:05 GMT",
-   "vu_le": "2026-12-12T01:20:34.700971+00:00"
   }
  ],
  "erreurs": []
