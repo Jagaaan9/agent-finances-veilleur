@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T06:50:36.549708+00:00",
+ "mis_a_jour": "2026-12-12T07:00:36.412033+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44108.92,
+   "prix": 44132.09,
    "devise": "EUR",
-   "jour_pct": 1.27,
-   "mois_pct": -33.85,
-   "volume": 19.04707496,
+   "jour_pct": 1.32,
+   "mois_pct": -33.82,
+   "volume": 19.16869312,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Is the market bottom in? Yardeni weighs in on \"capitulation\" selloff - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS0h5WU1SNk1KMF90WmxiTHpKX1lQQ2FoVDM5LURwLS1QOG14OUdjNmlYWl96c0F2RmFHZkE4eFpSZ1FGcnB0QWtLYTlDYk9pVjVKREstLWJVUmdJeUhiLU56VE4tLU16RnozRThadTB4TjR2NGw3VUI5Wk9rOVkyMGJaUnB1c3VaMjBaaVoxNDlkRjdIb2xHUjRlLTkzN2hZT1V5dzNDRjVzdw?oc=5",
+   "date": "Fri, 11 Dec 2026 12:04:25 GMT",
+   "vu_le": "2026-12-12T07:00:36.412033+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "\"From boardrooms of Toronto's Bay Street to startups in Bengaluru\": PM Modi highlights India-Canada CEPA - www.indiagazette.com",
@@ -6502,13 +6509,6 @@
    "titre": "Xi Jinping to attend G20 Summit in Miami from Dec 13-16, China says - www.indiagazette.com",
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV2l4NXR3cHVPMVJaVkdGYkctUFF1WDlHenNUelltb2JraWp2V1hJQVRPcU54M3FEc2ZnM1Nnbjh3RlZZTEozbEp3anFzZU9UR3pjNW5qVExfWEk4SHdDSnl2UWVhSmlKT3ZrcEJsMmFSc1VXU1ZJLTFweGo4Y0hsbGt2MHZ5SzFLOGp3dTY5ZTAwd3JyUFduZUczanhEMnA0SXl5MVQ1Z0liZk1KZmFJ?oc=5",
    "date": "Fri, 11 Dec 2026 05:13:00 GMT",
-   "vu_le": "2026-12-11T16:00:37.364298+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027? - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVGZFTUVJbXdkVGJETllCVjVPU3pJNkM2RmNFOXNweHd3U3hEYm1laTRBUTBMczRHOGpscTBqVlRrNU1yUFZzVXdnaGJ1Y2FYUngwN2pyakcwTU5UclhMNVI4RFN1blN6cFppelY2RFZJRVZWOFA1cUFBeV9oOWxQZ1lSWlE4a1RTU3ZyYXFOSHdoaDlNbmZfdkJmT1NXTkRCOFZydTRCU2lBajJOcVBvZ1JJVTZzbkJKWENUYTdGRVJnQW9iSzlLY1VYSQ?oc=5",
-   "date": "Fri, 11 Dec 2026 15:54:34 GMT",
    "vu_le": "2026-12-11T16:00:37.364298+00:00"
   }
  ],
