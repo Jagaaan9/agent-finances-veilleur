@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T04:20:35.789668+00:00",
+ "mis_a_jour": "2026-12-12T04:30:44.679539+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44024.8,
+   "prix": 44106.85,
    "devise": "EUR",
-   "jour_pct": 1.07,
-   "mois_pct": -33.98,
-   "volume": 16.44898103,
+   "jour_pct": 1.26,
+   "mois_pct": -33.85,
+   "volume": 16.92096229,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Crypto",
+   "titre": "Robert Kiyosaki Sells All Crypto: Lessons For Indian Investors - Howl.Link",
+   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96bTIyR1FGY3RubHRvRlhFNWRSSXZTRHBRUHU4eDltcWhwVk9KTmFtNWozVE5hdEdlOXdz?oc=5",
+   "date": "Sat, 12 Dec 2026 04:07:31 GMT",
+   "vu_le": "2026-12-12T04:30:44.679539+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Breaking Bitcoin requires computing power that doesn’t exist yet - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0w2WGJkaTZ6c2JnOVVzX0xRT3V4TkI2NkpSQ3ZqdzZEX2J4VzhldmxaYU55UGtDSmE3cklOTTRqWmp0QjJkcVZhelVYa2V5V05ibzhRX1JfVnJsTGRIWmZodWs3WEFYa3NwajV5X1BMa2syZ0h4cUtxbnJOaDJWdVNRWHZ6aWJReEhtWTE3VWZMNXlCOFIteDRkeVdwMExqbnE5cThyYWI1QQ?oc=5",
+   "date": "Sat, 12 Dec 2026 02:13:00 GMT",
+   "vu_le": "2026-12-12T04:30:44.679539+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic rejoindra les géants de la technologie du Nasdaq 100 le 21 décembre - Boursorama",
@@ -6495,20 +6509,6 @@
    "titre": "How Did a USD 5.30 Cash Deal Lift Nu Skin Enterprises (NYSE:NUS) 27.72% in a Week? - kalkine.com",
    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNG1XMzJZV21WNFFkdmZXTmJrZ3NUZV83S3ZBbW82MkxOREVEeXRJVlRLWmpaeU1QZm9JZzNLTXBTaTg1eU8xYzN1MUZfa2JXaVRfejYybmVUZE9lSlFRakdjeW1RMmNlcUpCc1RqS0NGZEFxcGRKeEJ6TU5fY0ZXQnhOV0hKdGl6WEU1UXZUOVpfaWZpOU4yRElsNXFGaWpwZzhRem5SdzlfemhoLWlINFZ1MDYyOGcxS1VOMDBuQnM2QzhZVlhwOGJ6SlloRjQ?oc=5",
    "date": "Thu, 10 Dec 2026 16:13:00 GMT",
-   "vu_le": "2026-12-11T14:40:37.855100+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Enghouse Systems (TSX:ENGH) Deal for MIND CTI Heads to a January Vote - Kalkine Media",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeU1LUnZfRWE3NVd1XzEzbTlEM2w5SjROdHlPVnhYR2hLRzNGVmVzSjU2dkRyWUJINkJZUGRrQ20xb2M1QkFiUUE1di1vQUI2SnE3cWNVSzZoT1ZxWFdpNnZVeW92WTNvV0V5aHlfNXhpSG1YcEpXSzg3Tnltbk1BaUZid25lYVhMQzBSQmZrTDJ3cktOVDRGMDB6MUMzVnFVWC1OY3VoV1ROa29mRThLQmY5NGFGZw?oc=5",
-   "date": "Thu, 10 Dec 2026 15:53:00 GMT",
-   "vu_le": "2026-12-11T14:40:37.855100+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Elon Musk debt crisis warning puts AI stocks and Bitcoin in focus - Beinsure",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMllCQjRMVEFNZkJ0MTJqZWFiTmRWd1pxSk1HNUUtRWdaTG1CNVdBUm8wYVBUU3BnLTAzYndBb0RiRlp5UGp6VHZIUVN4RjFJaDZLbWpfaU9vbGJlLVRqMkIzRTR3ckRxc3hzLWZfbkNnWkFFZDdjYi1zWTZveW9ZakNTc2VXMTdzR0NLRF81NkJaVndTUVJz?oc=5",
-   "date": "Fri, 11 Dec 2026 10:16:08 GMT",
    "vu_le": "2026-12-11T14:40:37.855100+00:00"
   }
  ],
