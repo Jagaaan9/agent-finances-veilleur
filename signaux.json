@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T21:10:41.088670+00:00",
+ "mis_a_jour": "2026-12-12T21:20:35.405756+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44397.57,
+   "prix": 44405.85,
    "devise": "EUR",
-   "jour_pct": 1.93,
-   "mois_pct": -33.42,
-   "volume": 96.13775257,
+   "jour_pct": 1.95,
+   "mois_pct": -33.41,
+   "volume": 97.19003051,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3713,6 +3713,69 @@
  "actualites": [
   {
    "sujet": "Anthropic (FR)",
+   "titre": "Plaid : une introduction en Bourse à 15 milliards de dollars en 2027 ? Les dessous du pari sur l’open banking - www.leconseilpatrimoine.fr",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVZ5U3dpdVJoNVJRMy0wV0lGWS1JeDYzdWpoZFNJZEJDWVlyVE4tQXFOZ251azJxWTJ0VnVCT1k4Mm40TktKdTlCRl9XUVllaW1hSFhScjRSQld3Z191UmpxS2RCWUtRYmtRWXhRalVET1RVdE5iM0R5amxKa1hSSmZqX1FROXB1V1VnVTBzU1JRSW5WYVR0Vjh5RzIzMTF0bE04MUoxVWpuQjVaZHc?oc=5",
+   "date": "Sat, 12 Dec 2026 17:33:49 GMT",
+   "vu_le": "2026-12-12T21:20:35.405756+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbzA4V0JZVTRWSjVqQ1JwOTlnM3BKRkRZOTVTeF9LRzVMT2dkeUR3NW55Qks4ZHJ3bk9RUzluX1gzZ3dscEFETXVHT0d3WE1HQU1KdlZCeEY4c3VlbEgxMUlvSUdCeXgzbUhqQ08yTmVFVVBodEVuTmtKNlBoQkFjZFludVFQTkNZOC1QeGtvWVNhdk9FQ0VjbVpaVy1LSVM2ZkJrZVM4bDR1cWFtMUpKRDJsVk52M0xSYWYwVlFVY2dHYmItYTU2U1BlZ3RTQWRmeUcxeThhSXgwU3EzVFhPUTNRMUN1UXJISHA0WktvU3NlMVVXblE?oc=5",
+   "date": "Sat, 12 Dec 2026 20:25:15 GMT",
+   "vu_le": "2026-12-12T21:20:35.405756+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "The stock market is losing its most important asset. Investors should be worried. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGtJeDBxUW9jRUYxaHQyVDE4U1NLVzJJNDB5Qlk1czhtLVprQzNTUjNuX0cyVUp2ODhxZW9jZFozX19NYUl0T2FhQ0tUaXd4WXlxSXhJalExdUhBb1k4Ml82OWhLVTgyOFdaOGM3S25aUzdzVXIxZHlvVzVIUDhHbW9SMl91X1VBakxNNEJSMmRyQ1JyWEptbWF3OTVnZkJTY1VhSWdHWHpTRmxmYUhZZ3FMZ3JpbTM2OVZsakk1cC16aFRDLW96NThkYVBGOW13dFE?oc=5",
+   "date": "Sat, 12 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-12T21:20:35.405756+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian Markets Reel Under Pressure as Wall Street Sell-Off Triggers Sharp Weekly Losses in Nikkei and KOSPI - Hindusthan Samachar English",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjZCUmhSbkJEd1VDX1BqVHZ5QlFKRFVFV1B0RlZwZDBSWl9hR3ZWNEV2bUp0YmlPdkdDTWZobHFpOHBlWDBkSlFLZ3N4U3ZXQ25fMWxMM3hPdV9HMWgwNFRKNktrSW5ibGl3MGJMYU9zV1RucVlxVDBGNnZoZl9uUnIzdmlfR052SEo2dW13?oc=5",
+   "date": "Sat, 12 Dec 2026 10:12:54 GMT",
+   "vu_le": "2026-12-12T21:20:35.405756+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Industrial and Commercial Bank of China Limited (1398.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zUXJWQzZfUkkxMW40UDQyWVZlMHJYSS1tWHQwc0hyX2FEdFNpZTNKTi1Ha1MzcU1xbmNRa1RkS2NVN29DNE42ZFNaOUtDRE9JTG1yYW5B?oc=5",
+   "date": "Sat, 12 Dec 2026 05:54:46 GMT",
+   "vu_le": "2026-12-12T21:20:35.405756+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "1 Reason to Buy Nike Stock Before the New Year - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1dmQklHUndUU0JtWjNZbVlHalhYRThBNnBiSE4zWFFWQi1CUmQxSVJCYTF0ZTVXOUtjeXVEeExFSmg4bVNNMzI0bVVSNUlUbk1jaUI3VktNX1pmV3JIdU4xYTJ0ekcyb2FYeTVEYWZuUVFpZGk5WTk0d1NsUkxCUlJ3Ti1HY3BGN2hmRUhJYlJBZw?oc=5",
+   "date": "Sat, 12 Dec 2026 17:35:01 GMT",
+   "vu_le": "2026-12-12T21:20:35.405756+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority' - The Block",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWXNNc2pyakJ3Tk9fNVJlY080cXlYWG9ITE5EdVlZU0V2eU0zaE85cndGNmFxenBVR25LekZzaXZQTl9iM1JTbWtqSTV1UjZ3Nks2NGc0OUtDZDlvZmxFbWtKbHgwc2pVUVJRMDFDRXNhUVlGdDZ4SzJGOE5RQU9RV3hFdlVXc0hqNVRwUzBFeERnbVJJOUdiWE5oc21GY3VfQURWTDgtdEpxQWRNZ24xamhHTkgzZzczcGFKbVItLVVuV195NkdpY2Zpd2hyRDYzRmg2TWdVRmV1dzVCNUdIS25wdWRzdkZO?oc=5",
+   "date": "Sat, 12 Dec 2026 21:12:00 GMT",
+   "vu_le": "2026-12-12T21:20:35.405756+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "These investors didn’t blink when their retirement accounts fell 30% - MarketWatch",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkpMQ2x5SC10Q3diMDFLeEgwaGxBQzBuMDlFUmRQd2Z4bkNwLXhmeU85cFZWSWQxS29lZ19EcU1VcEg4djd0TG1RaUJwVXB6d1R1VlE2eXZCemYtekFDZk1vdHUwdWl1b2M3N09hVDRjTTk2N3lIakNjT2JpdDF6MV8xVkxMblBkTUNNMzlnclh0Qm9DWUR4NzAxSjdqbG8?oc=5",
+   "date": "Sat, 12 Dec 2026 18:41:00 GMT",
+   "vu_le": "2026-12-12T21:20:35.405756+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmt0d1JtcG9KUFlNQ0VhWHdfcC1zai1ZNUR2bVN0T2NzRVdVQmpUWFhuS0h2ZjFzX05McHRKWEFZR21TWXhheEgxT3dHOXAwVS1XSVBkLVpORTNxS2x3ano4OFFsSV9ydGxvYlFoYnNHaXI3OHFKNVplZHl0eVl1Y2c1cDY3LUFtYzdiMzE4cFd2WjBfY2NRTUs5TzRLQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 20:54:02 GMT",
+   "vu_le": "2026-12-12T21:20:35.405756+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
    "titre": "Wall Street termine en ordre dispersé - Les Echos",
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZFpfRk5wRkprTF93M19GeDhjMHAyT0NKUXFqYXpZNU5fOTF2b1BMcTJjcXIxbEl4aUZXamJHZmhhVlIwUUtXT0hJUVNOc3p0bV9FdjNnVDNWRS1BdVg3TlAxTHVuQ2toMzBYRU9BeDRRU0xPeWw2ZnRUeFZRUFlNSm9USE92eDd6c2xwWlJ3aDdpNUU5TktsWDc3d0kwTHFGWGwyazMwUkNic21RRmQ4?oc=5",
    "date": "Fri, 11 Dec 2026 21:18:52 GMT",
@@ -6447,69 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
    "date": "Sat, 12 Dec 2026 08:12:05 GMT",
    "vu_le": "2026-12-12T09:10:40.942165+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "OpenAI sets up 1st mainland China subsidiary amid consumer electronics push - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQ2Ntd3BKQzJxem5lVFdhaXo2MWd1amxxUnJ4MmlJQ2NvVU9WLU1rbDFoYmVHZ3R6WDJZdm9oYXRrQnJGbF9INWR6Z2oySnlleGFWSHJaSkZPOW9mNTVFS3FOOE5GbnNhSzh4LVpMakJoTmZCem9iZnNOT0dDa0huUGp1aldnT1dBcXUtSzYtdTVudUQyYVZ6alQ1dHdSVTFGYUFEeW9uc1hjeWtVOFF4TGVEeXl5ZXpKTUp2Q2NkZW5mZjlCZzN1VWdBYTZhRFRPM25ydGo5NmxydmhHRTZELUl1b01MLXQ3QlHSAeoBQVVfeXFMT0NjbXdwSkMycXpuZVRXYWl6NjFndWpscVJyeDJpSUNjb1VPVi1Na2wxaGJlR2d0elgyWXZvaGF0a0JyRmxfSDVkemdqMkp5ZXhhVkhyWkpGTzlvZjU1RUtxTjhORm5zYUs4eC1aTGpCaE5mQnpvYmZzTk9HQ2tIblBqdWpXZ09XQXF1LUs2LXU1bnVEMmFWempUNXR3UlUxRmFBRHlvbnNYY3lrVThReExlRHl5eWV6Sk1KdkNjZGVuZmY5QmczdVVnQWE2YURUTzNucnRqOTZscnZoR0U2RC1JdW9NTC10N0JR?oc=5",
-   "date": "Sat, 12 Dec 2026 06:28:22 GMT",
-   "vu_le": "2026-12-12T09:10:40.942165+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXQ?oc=5",
-   "date": "Sat, 12 Dec 2026 07:19:18 GMT",
-   "vu_le": "2026-12-12T09:10:40.942165+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Corteva Q3 2026 slides: Brazil woes offset new product gains By Investing.com - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZnFRb0p4aHE1STBJZ0cza1hrbk1wX1ZWZVdCa1BUQV9aX2JLb1dxYVhJZGFDUVdZLWVBSHNMTnJvYjhibzlfa1pMVnVzZGJRVWt1RmRybENSdXFNWDNLQWE4b282ZEE1MF8xbWFmUlhwbUhCZFFxTTdKZ2FaU0RGVUpTQUl5b2JKOTZQek5PV3JDdXR0TGw3REY4SGlUTkpucGVVLWJjdFJwRlRJYmpGWllrZkc1WHRHTnJWMg?oc=5",
-   "date": "Fri, 11 Dec 2026 14:12:46 GMT",
-   "vu_le": "2026-12-12T09:10:40.942165+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE55XzBtOXEycF9yVUtYZ2tIR0x4dGZYZVRZX2tyQ1dBVGVuajdJcmw1R2xuQXJYWElWbjZWbV9zcmNDUkVWRDRVOE1KcDFYLXY2T3RUUE9oa3VXcWdpY05oUkFvQ25PWDFTVE5UcDNOdkJIem1PaWNHWFI0SUI1Qk9hekRKbGtjbzJtY2E2T1BabndkLXZxcS1oeWdOWm54WnFNZ1ZxaWtiRXlIOEE?oc=5",
-   "date": "Sat, 12 Dec 2026 08:04:13 GMT",
-   "vu_le": "2026-12-12T09:10:40.942165+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "MICROSOFT Cours Action MSFT, Cotation Bourse NASDAQ - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qVl8taWpqb3ZoZnNzWmJTVDE0c08zY2JqSGh3VFJnekVaSzg2Mm8xWThrTDBCWHFDY2cyN3o3V3hoWFU5OWVFOGFmOEN6TjQ?oc=5",
-   "date": "Sat, 12 Dec 2026 07:24:58 GMT",
-   "vu_le": "2026-12-12T09:00:35.222446+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazil's Congress advances Lula's fiscal package with spending, tax measures - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2p2M2xvM2lBNzdabkhmbktlMHZBdWdEV2NYeXE1OHhIN0tYbktWSHUyckV5WXhaejh1ckNRTTFrSE55eTFNR3R5UlRyWm5lcEVUWXJsUThDMWNEdUdZRzBpVENtTXZBYUsyS3NqY3pVRnJOSU5NWkw2OWx5T1I1UVhsZ3N4XzVySDdZSUdEQ3U0Rmk1eWpNUGxZalJrdmdTaXc?oc=5",
-   "date": "Fri, 11 Dec 2026 17:45:30 GMT",
-   "vu_le": "2026-12-12T09:00:35.222446+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic intégrera le Nasdaq 100 un mois seulement après son introduction en Bourse - Traders Union",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFk1OGtmYV9JVXhlYlJPVjBGN0FrOVhXTGxZSEZwdzZqRzAweEZmZzNWVE9jT0xETl9fa3BMSlNKSWZGLXRJUFZDUE1ENmFQZFBtUFBYRzFIeS1ORDBXcTVQWk56c2NFNXFRLVJnSlN0Q2ZVRmpQbW03Zi1NVWswN3NVVE1jdHZW?oc=5",
-   "date": "Sat, 12 Dec 2026 08:32:21 GMT",
-   "vu_le": "2026-12-12T08:57:40.448036+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "OpenAI sets up first mainland China subsidiary - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRngtMzl6U09MMUZHVEZQZEZNanlaNExFY092RTZKSjVUT1BiaWRjcnBTdTdJVENwZWY4UU1jcGp0U1dYWTl0RTVWX2tPel9BaHJrbldVcHAyTnBkRXRuai1UNzhESmV3bGNFT3dldTdtMzJLSmZCb0s1MmZjM3dpQlJTMjlyRDR6SWFibEUtam1fNE5DcjBvTE5JQmtSaEpSYmZubEZKWjlJbGQ2S1dhbjhLZ0ZZRk4wTDI0bFB2VkdYc2lWaDU3bNIBzgFBVV95cUxPcUEwNU11YW56Tm1ZaDBCMDAxYkhzMDB5am9KdDZBRUlhRlFJZUpSZG9vYUdBczRfRUlBRmZIRDdZT3Z1T2p4dmNJMlhxNEE5OHIzZXNkYXVZWTlnZlo1d2d0aGozYzNUN2xTOW5zRjJOMnlxekhZSk1QMnowaHFYREJHSjVGTkh0WDdTTlctT2RkTU1sLTlHTktQOEJhYktBbDN1c3dyUU1BNm5oLUhXN05NWjlhTEx6MUZzWVl2Z1VQd1RnQ3FVS3FYUjRyZw?oc=5",
-   "date": "Sat, 12 Dec 2026 04:53:44 GMT",
-   "vu_le": "2026-12-12T08:57:40.448036+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 charged with allegedly diverting Nvidia chips to China for Megaspeed in elaborate scheme - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3lQeXMtRDI4UldPd2dhVmUxZXhScmk2S0JLTFc2cHg3c1hQNm84Zmh2X1N6UlhwQ1VYVzhVOXZmaC1ZN1N0TThBVnh4VExSODNwd3FnOGhwM19rRjFibjJTeHNydktEbmVxRVVHenhJeUloa2U3YUw0RDljTWl0VmZPNzZkaHMzVTdSR2JLaFBzZ2ZYUi1QbkZRd29xUFVDS0ZSZGJn0gGrAUFVX3lxTE5pQV9Lel9XVHRuaUFUSG9oeHg2SlJxSlZVdzg1cGJWUmNYR0h6emg3UnMwQXBGRURhN2lldktYWUdQZ01rNjg3dWlWVkZGMzhybm8tbU5KMEExREhyNzUzTmM4VW9ua0lmeDliRkRfLW5iQnVHRTl6ZHE4U0MxSlI0V29idDhhbFZVdUlMeHZmNFY1cFFuSGtrejRjU1JfMWFGNUxIMGpITnAtTQ?oc=5",
-   "date": "Sat, 12 Dec 2026 08:04:51 GMT",
-   "vu_le": "2026-12-12T08:57:40.448036+00:00"
   }
  ],
  "erreurs": []

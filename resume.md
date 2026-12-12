@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44397.57 EUR, jour 1.93 %, mois -33.42 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44405.85 EUR, jour 1.95 %, mois -33.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,15 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Plaid : une introduction en Bourse à 15 milliards de dollars en 2027 ? Les dessous du pari sur l’open banking - www.leconseilpatrimoine.fr
+- [Marchés mondiaux] SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail
+- [Marchés mondiaux] The stock market is losing its most important asset. Investors should be worried. - Yahoo Finance
+- [Chine et Asie] Asian Markets Reel Under Pressure as Wall Street Sell-Off Triggers Sharp Weekly Losses in Nikkei and KOSPI - Hindusthan Samachar English
+- [Chine et Asie] Industrial and Commercial Bank of China Limited (1398.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Petites valeurs en croissance] 1 Reason to Buy Nike Stock Before the New Year - Yahoo Finance
+- [Crypto] Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority' - The Block
+- [Crypto] These investors didn’t blink when their retirement accounts fell 30% - MarketWatch
+- [Crypto] Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
 - [Anthropic (FR)] Wall Street termine en ordre dispersé - Les Echos
 - [Marchés mondiaux] SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail
 - [Bourse de Paris et Europe] La présidentielle, une élection toujours compliquée pour les Ecologistes - Bourse Direct
@@ -455,12 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry - Yahoo Finance
 - [Anthropic (FR)] Anthropic entrera au Nasdaq 100 le 21 décembre - Brief IA
 - [Marchés mondiaux] Euro-area investors face EUR 1.4tn loss in a 30% US equity sell-off - CEO Magazyn
-- [Bourse de Paris et Europe] CAC 40 : la revanche du rouge à lèvres sur le sac à main - Le Revenu
-- [Rachats et fusions] OGN: Organon & Co. filed SEC Form 8-K: Termination of a Material... - Quantisnow
-- [Défense, énergie, matières premières] Lockheed Martin Has Gained More Than 25% This Year, but $1,000 From a Decade Ago Is Worth Less Than $3,300 - 24/7 Wall St.
-- [Anthropic (FR)] Anthropic rejoint le Russell 1000 et le Top 200… intégration aux indices dès le 14 - 재경일보
-- [Bourse de Paris et Europe] ELIS Cours Action ELIS, Cotation Bourse Euronext Paris - Boursorama
-- [Chine et Asie] Grand Pharmaceutical Group - The Pharma Letter
-- [Résultats d'entreprises] Ciena Grew Sales 33% and Still Sank About 11% on an Inventory Charge - Money Morning
-- [Crypto] SOL price on Dec 12, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP price at Dec 12, 2026 at 1pm EST Crypto Prediction Market - Robinhood
