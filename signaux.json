@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T09:30:37.122303+00:00",
+ "mis_a_jour": "2026-12-12T09:40:39.278074+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44226.26,
+   "prix": 44210.92,
    "devise": "EUR",
-   "jour_pct": 1.54,
-   "mois_pct": -33.67,
-   "volume": 32.63052261,
+   "jour_pct": 1.5,
+   "mois_pct": -33.7,
+   "volume": 32.74619993,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUtsd1I3X2JwZExGVlBQZnZtODkyQ1diQVNwSXQ2X1A3aUhRXzJOcTAyN1pXM1NFMS12djRFLTJqcDRkelRFSG56MnQtcUVMM1BVUllmcGhpRktOa3pUbVpnTWhRYW1FUWlsbkxFcEFlU3hVN3FHTjdyRkdwYzFkTFhwLXdRbzI3cDNabGpzWQ?oc=5",
+   "date": "Sat, 12 Dec 2026 05:50:00 GMT",
+   "vu_le": "2026-12-12T09:40:39.278074+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI sets up first mainland China subsidiary - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSnFMNDhtSGhMYUNlMEVCYzlpMUhVTER3Y2tJUzJvb3NJMXZhd0lMV2ZMekktRG9HamQ0RHMyWXhRLXZCWGtvT0dMa2U4OVp0SmZ0c2M0M3VBaHRPeVE5Si1ZajFrRzNITDE3WXZDQzRPT0xyQ3ZCSnNSQ0NYVUZNMGtPenh2djFGbUFGc2d4SnVJWFVJejF4RHprT1VkV3Y2RFowRUFLS0txQkQ2ZFVWSFBlaFp3aHFQTlJXcDF5Wk1abFFMZjVmNtIBzgFBVV95cUxQaVJyTjJpU25mM0Y3MWNHTXJsdVd6UGpFeEtLWG5FbzItMjJnQnp5bHJHWm5QQnloZ0h1MHpYWGtERDB1eHlwRFQ0d2EwR2R1NzhFaEtjU3R2SHh5R2duNm1mZXN2WWdmTGtxWVBKZjRJYmhaZWJMTEJKdktiQ3E4eVNaZUM5Tlh5SmxLLXVrX0pBNDdXYTBPMTBhZ1dBaEk2ZkhtWTduZlE2enRvVE54MkVPRGcyY1lpc0tPY25sSGNQc01sTk1TV1VKUzBzUQ?oc=5",
+   "date": "Fri, 11 Dec 2026 09:56:56 GMT",
+   "vu_le": "2026-12-12T09:40:39.278074+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Fox-Wizel (TASE:FOX) Stock May Be 5% Undervalued On Cash Flow - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uMVE3S042enhmU0hUbDZuWDlSNDNCUXdwVDlaM1hxWlVsX3RqcW5nX2kxa0FHTGg5VUN4ZU52VmpCUk90emFfRzQtclBHZjYwUjVxZDFCeEhnUnM1LTBwQU9na1ZOc2ptamVsZnZTLW1Panh6bkd2N1lYWHYxdw?oc=5",
+   "date": "Sat, 12 Dec 2026 09:14:06 GMT",
+   "vu_le": "2026-12-12T09:40:39.278074+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Top 3 Space Stocks To Watch In December 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbVFqUFJ5WUkyMHZNaTRaVTlSYjlOLXdYLWpXZlZYeFpoaHdHV050ejJoc2ZUVEF6bDhIVzllZXhldV9Rb1h6X0I0bGYtVVNuTTFHdDM5YkNTSWZwd2VDNVpOb1FPS0F3bUp4Z21PdlRpU29NT0JLWUVoc3B3QjZqU0dtRk1RRUM1UU9YbnpzTUVyRXM?oc=5",
+   "date": "Sat, 12 Dec 2026 09:10:28 GMT",
+   "vu_le": "2026-12-12T09:40:39.278074+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR0FTcmZsX2w2ZzNMdGtpbFktd2FWZjdCRG11QnIxQmdMNE0wZHFkb0Z6dEVoNGFvUXRUd0JWWHRUUjB2Slk1RkR0MWNNal80MkpDSHJiNEdmV0JTMXlpWnMtVUVtNk91T2paZzRvSjd3RXZhX0NlWmRwRE5GMURJMzVLZjMxdm9ybUtVMFBhQ0NsRWFjX0l1VXhhd3Rvb0xuVUVmZjk4YUc?oc=5",
+   "date": "Fri, 11 Dec 2026 23:49:20 GMT",
+   "vu_le": "2026-12-12T09:40:39.278074+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 12, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV25Bc0owenJnaWN6dnQySkY5R0V5NnVQOEdJSU01VGxrLVFQeVFucjdzbmNac3VkTndib1Q3b0pWWlVLR1EtY3BNSUhtLWRkc0dtM3MyMDRjMV9na3JHTDRxdEVKVDRIRThnTlQ3NGZzQUxzSlktMEpwdDhfeGlLQ0txNWhyMHZnVkdnRkRIODBqbDg1SXZOZkU1MWptQko1WXlleElNSGFJWE5aSV84?oc=5",
+   "date": "Sat, 12 Dec 2026 06:03:52 GMT",
+   "vu_le": "2026-12-12T09:40:39.278074+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Co-Founder Donating Shares To Nearly 20 Million Trump Accounts - Yahoo Finance Singapore",
@@ -6468,49 +6510,9 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaE9IbWVTWDN5TGozU3VSYVZ2NFlmY3B5Ry1jcmRvUXBIVWlPTFJSenNFcmdnMllTQnZJWXlyM2trSkNDSEdBeDhwN0w0RHVSTnBBaHkyaFRveGtVSHlyVEVDcjVhYUNXcWx5OFNNMWFmYjRUVXlmOE9KZDlqNWFTWjJEcmM1emV1LVlqbnJrOV9HT0hnOFZkWUgtbThSV1BscmdQSVlB?oc=5",
    "date": "Fri, 11 Dec 2026 15:17:45 GMT",
    "vu_le": "2026-12-11T17:50:39.994104+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 11, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS0Zuc2xXeVE0OXo1RzZuN2JXTGxReXpYUC1jcHBBMjdDSDB0dnpDaFFrbGEwRG1lb2N1X1pVRHU1SXdkYVZJTnZXa1pvTXdDYmUyNkhGbVpQWDJaQk9aNFVrd3RWcXBUMXJzelJlYXBSU0Z1STdDU1R6czBneC02NzNBa0tncXpVMmh4NEpMc0RkQzIwcjVyQXloRUNqS21vdmVtY2JpVko1WDlDN2pB?oc=5",
-   "date": "Fri, 11 Dec 2026 16:05:15 GMT",
-   "vu_le": "2026-12-11T17:50:39.994104+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Austrian Regulator Targets Crypto Market Abuse and Unlicensed Platforms in 2027 - Finance Magnates",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTGlCei1VZThUa2tSSXpzVGlsNzN3Y0ZiV1Q1STJJSkZGZDVFY3RwMnRnUjRhUWI3RDBzZVFxNlNFOUltcUcyaUFmVXdYSDdSeXphT0ktSy1fbEMxcnJyWldRNC1HOVJpeHpJRHVhQ0pJU1N6MWJ5VnJudEpVeTltTFdBcGo4TzJIcGttaGdmVzJHcU14U0o5M182eEtDN3FfNUpDUF9KRXRrUExQSkVIMlhTY0lSQ2ZhWnVuLTVMdklTOWxnbnhvc084SXhYeHlETGJVaA?oc=5",
-   "date": "Fri, 11 Dec 2026 15:36:17 GMT",
-   "vu_le": "2026-12-11T17:50:39.994104+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Michael Saylor's Strategy Slides 4% Even as the Stock Market Rebounds, Leaving MSTR Down 49% in a Month After a Fed Rate Hike Rattled Crypto Stocks - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOVFJRN2cta1NuaGp5Si00cFczQzdheVFkSkt6dFZRSjF0dGtwQkVXUVR1elRRT3A1ZjM2MXppbERlcmR5SXpyMnB2RU5jS2hDVjBfblNNejNGY2JrRXBta1pGQTk4Qzl2Wi00d2c5dnlFREk3S0VYN291dWxhXzFvcUY2ZDQzMG5vTGR1VFh6dTJMQk41NktyQ29VdW44SVpDT3BURTRzOUJhQUNIZm52akM3dnRQQ1VVNkVtSUtNU0pXQ3hmYno4dFRWT2xRTTZFLU1obkZEc3M5WmVyYTJnZXF1OXB4LXBrQXVzTHRzbGNiNXNqblFVS1hHcXJmeElvXzNRT2Q2cG1MOGZlT2JqXzRVR2RyQQ?oc=5",
-   "date": "Fri, 11 Dec 2026 17:17:00 GMT",
-   "vu_le": "2026-12-11T17:50:39.994104+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company - www.aap.com.au",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZcmpaZDV5NE0wWmFpeDFqYXRBNkRvc2l6ZXZYbEZmSUczMXgtbU1qZGpDcTd2Vk5ENlJGWktfNkx1QmU5SXNwSjdZbGRZTHpIblpjWjRZcldfTWxsdFV3T3FPRFItbnVi?oc=5",
-   "date": "Fri, 11 Dec 2026 16:31:18 GMT",
-   "vu_le": "2026-12-11T17:45:10.919392+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Bloom Energy Stock Is Up Over 83%. Here’s the Next Price Target - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWmptVkZVaVozSXk3aTdKTUtlQ0MxWERsbm9wR2JmUWZNSWtYNWlybFRrWlgwSlJpS1NEa1F0Z0czVGVlYW9RMldzYTJPQS1jMjE5S3ctd0I4UzBBMEppYzRBSjNhd2ZZYW1UdHhvRV8xUURQUlNNVmZGeE4tX0NTcmVWR0xpclg0Ulg1Z2tFU3NvcWo3MlZsclY5R0kzYzE3MWt6bDNGLUdkU3JjUWVsZ1JNWDd1Wk51bEtvVENZLXh5dWJFb3RScll3RHdZME5XbVpqY0FB?oc=5",
-   "date": "Fri, 11 Dec 2026 12:47:00 GMT",
-   "vu_le": "2026-12-11T17:45:10.919392+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Satia Industries surges 62% after InvestingPro Fair Value call By Investing.com - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLTVpXzI2ZmpBcEZMVnR3NTZPdmxTQ2pkNHg5aHFhc3NwSTNrc1VYLV9qcXNQYUlFQkwteW1nWi16M3FYRjRoUlpIa2swWm94NDVsNEdveEFXQXZqdnNpUmpUTmhDVUx5QXV2RDZmUTh4cGV4TDc1SURybUpyZlVzN0gxc3VkRTNKd2pNMTRPSkQtY1BiVlRZcVZBdEk5ei1CLV9SWUlkanRFbVk3cFB0Z0tBdzhrWjMxTEEtd0xn?oc=5",
-   "date": "Fri, 11 Dec 2026 15:21:29 GMT",
-   "vu_le": "2026-12-11T17:45:10.919392+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests"
+ ]
 }

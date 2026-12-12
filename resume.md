@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44226.26 EUR, jour 1.54 %, mois -33.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44210.92 EUR, jour 1.5 %, mois -33.7 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - Nasdaq
+- [Chine et Asie] OpenAI sets up first mainland China subsidiary - The Economic Times
+- [Petites valeurs en croissance] Fox-Wizel (TASE:FOX) Stock May Be 5% Undervalued On Cash Flow - Yahoo Finance Singapore
+- [Défense, énergie, matières premières] Top 3 Space Stocks To Watch In December 2026 - Yahoo Finance
+- [Crypto] What Is NBR Crypto? $880M Market Cap Meets $290 in Daily Volume - Bitcoin Foundation
+- [Crypto] HYPE price on Dec 12, 2026 at 2am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Co-Founder Donating Shares To Nearly 20 Million Trump Accounts - Yahoo Finance Singapore
 - [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Index Drops 0.88% to 22,227.41 as Geely Surges and AI Hardware Slides - BBN Times
 - [Pays émergents] 'One extra time zone': PM Modi's relatable IST and WhatsApp joke strikes a chord in Toronto - The Economic Times
@@ -456,9 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] European Stocks Fall Most in Three Weeks on Mounting AI Fears - Bloomberg
 - [Marchés mondiaux] Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - AP News
 - [Chine et Asie] Nasdaq Golden Dragon China Index Jumps Over 2% as Popular Chinese ADRs Rally Across the Board - BigGo Finance
-- [Crypto] XRP price at Dec 11, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 11, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic IPO reportedly guided toward top of range, with market chatter about a roughly $1 trillion valuation - Digg
-- [Chine et Asie] Global markets fall on US inflation and tech stock sell-off — Anadolu Agency - UA.NEWS
-- [Petites valeurs en croissance] Axis Capital Holdings Ltd (AXS) Stock Down 4.8% -- Now Undervalued? GF Score: 86/100 - GuruFocus
-- [Pays émergents] India, Czech Republic exchange MoUs during PM Modi’s Prague visit - The Econom
+- [Crypto] XRP price at Dec 11, 2026 at 10pm EST Cryp
