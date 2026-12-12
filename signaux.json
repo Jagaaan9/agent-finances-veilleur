@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T08:57:40.448036+00:00",
+ "mis_a_jour": "2026-12-12T09:00:35.222446+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44110.9,
+   "prix": 44139.99,
    "devise": "EUR",
-   "jour_pct": 1.27,
-   "mois_pct": -33.85,
-   "volume": 24.89990626,
+   "jour_pct": 1.34,
+   "mois_pct": -33.8,
+   "volume": 24.90854462,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3713,6 +3713,20 @@
  "actualites": [
   {
    "sujet": "Anthropic (FR)",
+   "titre": "MICROSOFT Cours Action MSFT, Cotation Bourse NASDAQ - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qVl8taWpqb3ZoZnNzWmJTVDE0c08zY2JqSGh3VFJnekVaSzg2Mm8xWThrTDBCWHFDY2cyN3o3V3hoWFU5OWVFOGFmOEN6TjQ?oc=5",
+   "date": "Sat, 12 Dec 2026 07:24:58 GMT",
+   "vu_le": "2026-12-12T09:00:35.222446+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Brazil's Congress advances Lula's fiscal package with spending, tax measures - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2p2M2xvM2lBNzdabkhmbktlMHZBdWdEV2NYeXE1OHhIN0tYbktWSHUyckV5WXhaejh1ckNRTTFrSE55eTFNR3R5UlRyWm5lcEVUWXJsUThDMWNEdUdZRzBpVENtTXZBYUsyS3NqY3pVRnJOSU5NWkw2OWx5T1I1UVhsZ3N4XzVySDdZSUdEQ3U0Rmk1eWpNUGxZalJrdmdTaXc?oc=5",
+   "date": "Fri, 11 Dec 2026 17:45:30 GMT",
+   "vu_le": "2026-12-12T09:00:35.222446+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
    "titre": "Anthropic intégrera le Nasdaq 100 un mois seulement après son introduction en Bourse - Traders Union",
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFk1OGtmYV9JVXhlYlJPVjBGN0FrOVhXTGxZSEZwdzZqRzAweEZmZzNWVE9jT0xETl9fa3BMSlNKSWZGLXRJUFZDUE1ENmFQZFBtUFBYRzFIeS1ORDBXcTVQWk56c2NFNXFRLVJnSlN0Q2ZVRmpQbW03Zi1NVWswN3NVVE1jdHZW?oc=5",
    "date": "Sat, 12 Dec 2026 08:32:21 GMT",
@@ -6495,20 +6509,6 @@
    "titre": "US futures bounce but AI selloff knocks Asia and Europe - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzM3WmRkTVFjZzhtNm5RVy1KQVpOS3k3TVB5eXdOczliSjBxZkE4OERtR2hSVkJROUZnT05TS3hBcmxWNURGYWRNcm9TcWNPN1hzb2dhLThleTFlWDdXV0hyanlxQWtPWWpyLXRJUDVIR3ZlYmhWUThMZDJxREdLMUxNd1IzUDdrbkJmWDZBYlkyUE9wRzZDVVViMzZVMkE?oc=5",
    "date": "Fri, 11 Dec 2026 12:12:26 GMT",
-   "vu_le": "2026-12-11T17:20:41.363922+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le CAC 40 en franche baisse en milieu d'après-midi, plombé par l'onde de choc de l'inflation américaine - Idéal Investisseur",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVkdRMmlwV1VfdXFwWHpvN0l4cndvcG9KWjhDTS00M2pRcUJCS2tndmlWZ1hLTUJsTE9Xd3lObktxOTNmQWpNY29Va1BUTnlJR0xvU0tzZGVGcUg0OGlCalVBSUllcDVsUjNfU2psUERjQzJEREl6S1BSSjlWbkt2WTljaFRMMjJ4Y2gwd2loWksxR3dGWkZ6LU9xOXNyNTMySTRocmF5cU50M28yZFNFT2lXeVBPcFVydXZ1SkVQQWIxRXZoWE9lMlAyRFMxVklZLWtDM2plTlEwN2JROU9KczBWc0FYS2RxUEZlUnR2VmY?oc=5",
-   "date": "Fri, 11 Dec 2026 14:50:00 GMT",
-   "vu_le": "2026-12-11T17:20:41.363922+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe dans le rouge, Paris limite la casse - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTkhrR2U2c2ZvZWlJRlZYMWVCSHRpcXROUXdFeFg5ZHdsRFU2TFhjOExPNGtTVHlBOUdvXzFvYjNQUG44UW5vR2JXZ3dxRm85QWNKbktGR1JHeE43RHNXZV94ODE5Y0JFRW5ibjVWOXBwQXU0NjY3NVU2UFJvQUNSMllyTTVEZVpTYlFpcDduLU4zOEVpRC1LMHI5Qm1RZkpmWWxHSzUxWQ?oc=5",
-   "date": "Fri, 11 Dec 2026 17:06:20 GMT",
    "vu_le": "2026-12-11T17:20:41.363922+00:00"
   }
  ],
