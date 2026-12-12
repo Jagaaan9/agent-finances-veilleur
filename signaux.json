@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T04:00:40.662845+00:00",
+ "mis_a_jour": "2026-12-12T04:10:35.692844+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44011.65,
+   "prix": 44110.25,
    "devise": "EUR",
-   "jour_pct": 1.04,
-   "mois_pct": -34.0,
-   "volume": 14.80711262,
+   "jour_pct": 1.27,
+   "mois_pct": -33.83,
+   "volume": 15.17765363,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic rejoindra les poids lourds de la technologie au sein du Nasdaq 100 le 21 décembre - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVGhHaTFGZWxCTFZqeE1Calg2V200dThOQWZNMGZaU2t0VmNlS01wRUU4Tkw0S3VhZGZNS2FRVnp1Y090YTduQnVfVnBXMlhqOWxYcGRyQmxlYzBkWUloR3lfLWFfNEZBWUVscW9IX21TVTB2Wm9qblhrWGVaZVNwZXl1ZDJ6dmRrczRhZFgwUHNJdW5YUUtsNUx3Qjg2MVNfemVrQkxWMTh2RmRaSm1kOXkwa3pUVDMyaHQyS3dvWVBVNnJRRkJFank0ajN4MXRDdFdYYm1JdWlfODF4UlQyRGI4VE5SZw?oc=5",
+   "date": "Sat, 12 Dec 2026 04:03:17 GMT",
+   "vu_le": "2026-12-12T04:10:35.692844+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China blue-chips head for weekly loss as AI jitters hit tech - Business Recorder",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRUVIZWdMYUxZY25YLTFxa3JoQTlaeUhhRjlMQjYwdlhwZXo1WHFJdm5XRy1YVXVGeUlWRmQ5MW9rdy1TOTFGa1k1U3ktZkZ2X01PWU5CVGx0VWFXb21JMThENUFCck9wTjhsSzMxd0F0OXNoVUxncDh0MU1qVldTWDFhVTdWTUFvLVhCRjlCaEJoOGU1Y1FTZnJtRklqX1YwcGfSAVZBVV95cUxOZEwzeUR1NGVGdTJIWDlidlAwMDg3NFBpbTZKS2JVZEdSVmFKXzNLX1JpSGRZMHN5clJZS29QMFJYaUJ2TVRETmRIWGFFV0lyWVMyWm1aUQ?oc=5",
+   "date": "Fri, 11 Dec 2026 06:44:23 GMT",
+   "vu_le": "2026-12-12T04:10:35.692844+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian equity market outperformed global peers in November - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdnNGc3dFdEktU2FIRWxQc3RtblpFaHl2NjcxSUdzaU5lWGJta3l2QTVsVlQ0Q2NsZVpIXzZPbW54a29lOHZsTzJ1dUwtM2hhcnNSNmJHeUk5NGZTRVY3OWE1WlpyUHpBQzRXb0h1bWdwMHNOOEcxNzlrb1oweFh3dy1nNlFOOFUxaHN6elNXS3hacFJWV1ZpWWt5djFxOXZkWjRuWkZBUXNtb0lrd3R3OXM5ZjVWbWVoZXVv?oc=5",
+   "date": "Sat, 12 Dec 2026 04:00:41 GMT",
+   "vu_le": "2026-12-12T04:10:35.692844+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "A Nifty rebound for India? - The Star",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZmh1M2FoN20tQjNJUnlNbUhfVXBWSEY2ajdFMW5PcWFrRGxmR2YzdWhIV1E4cV9QdTllRGQzSFowN1MxSEp3dzc4YzJNdTVQVGNLaGJGeWNJVmNaYmxMcnF4Q25QVlc4WHdwenRGTjBsVExRM0FuQi1ERkpCc1VMdG5lRTAwY3FtZHphODd0OA?oc=5",
+   "date": "Fri, 11 Dec 2026 23:04:15 GMT",
+   "vu_le": "2026-12-12T04:10:35.692844+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 11, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbHltLWcwdFVCRGVMUE1WcmRGM1ZzcjVLWE5rMDFWWEVmZWZBVlg2MWpnSU1lY1dNXzZaakotQVlYcUFRZ1gwWU5qVEZNTnRocDQ4Q2wzWmFkRTJYbWt0c045YkJhLXpva2w0UGpRUG9pLTVrTzJXYjVETEpNUXVFWmFVV19XY2Y4RVA2N256V1lQcGhWMFdrMlVKTjZTTVpNR01sMnNwUTFEZlBjV3JJ?oc=5",
+   "date": "Sat, 12 Dec 2026 03:09:18 GMT",
+   "vu_le": "2026-12-12T04:10:35.692844+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Stocks rise after Anthropic IPO pricing sets stage for blockbuster debut - DD News",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSkNoN1FlSTFOWV83aVE2bE9Rb3lBa3RmSkUyNVV4NEQxRV9pbmRzM0xGNWJ1UmxfUmNpNFdpQjBhbmxKOTBGVlk5X01EeVhUN1BkcW50SmxRcWw4WXhUcnlWNklSTUpzeU1jc19KSS1TbEkzdFNMcG05V2hzeDExYmpNZ1lXOWp1VzRfUVZYUzFvTXgycHZQN0wweFNFeWVRa21aaUwyNHJVU29US3BXckZmYkhJbjA?oc=5",
    "date": "Fri, 11 Dec 2026 13:45:23 GMT",
    "vu_le": "2026-12-11T14:40:37.855100+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's IPO Underwriters to Launch Coverage Next Monday, Lockup Expirations Loom as Valuation Pressure Mounts - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9raE9tVFRoWkl4TFk0NllCSk9FdENaV0xhZFJrVmw4clEzNUtaWURpMFBBRHhYNDBqclkwVUhfcVdjM285cjlWQ2k5MFhMZ1JBc2w4Vk03a0lhUURrUDdVQ1Q4bUtrTFN1NlhSYndGOEcteGI0SVE?oc=5",
-   "date": "Fri, 11 Dec 2026 14:05:00 GMT",
-   "vu_le": "2026-12-11T14:30:36.912503+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom posts record Q4 revenue driven by booming AI chip and software demand - SDxCentral",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzVveThhS2M4RUlsVjhITVNkRW1vcFRERWVNZHRtTGJtWWlhS3RLNDFWb0swUzg5RHB6ZlJiUU82eWVRNWZPa3pvbWRNVnpEdEdyQWdTODlwWVF0c2tsd0dDdVBGX1U3Z0xZaFZlTXVBQlFHbm9GcTB3YTNfSGtYNGhrbWlPZjVGRnFxX2V1M0ptMkVxTjVXQzNYZWxURENoa1BQdVhyVlJ5ZmEyd1pKRg?oc=5",
-   "date": "Fri, 11 Dec 2026 14:24:17 GMT",
-   "vu_le": "2026-12-11T14:30:36.912503+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia stock stabilizes as chip sector attempts rebound - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRXRCREpLek1LRDJySzNhY1M3TFhMMnBXVUU2TGJnV2lrU0dzX0FBb2Rwc2t0VFZMWmZmYy1TbnpicEY4U3VLSEZ3cklZNnZRY1BMX0ZjNVBRRVI3SkV3ZmlXN2lDMXVvclF6WmEzTXFBNTY4NDJ5S0xTbUppOFY1ZGkxOUlCSTVuQmhuRE1XTlRtSFpvUENMM2NjOVoxU0NJVUdZM2Q1T0Jvd2ZUT1RZNWJn?oc=5",
-   "date": "Fri, 11 Dec 2026 14:15:57 GMT",
-   "vu_le": "2026-12-11T14:30:36.912503+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Permanent TSB Group Holdings Agrees to Appeal High Court Scheme Rejection as BAWAG PSK Takeover Bid Continues - kalkine.co.uk",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdVcwalNRd1I2N2tXbEtTQ1hKZktVV09RWmZEc0pBYVI1bUYxeFdlVkR1UkV1d2VtdEdYdEQxVHpQNnBIaUl4UDJMY0hsaEFSem1GUDdhc1FmVkkxdUxPUi1fY3hZaXFTWHJtdmQwQUF1MWZxWUY3V05MNlE1OTYxUG05SW5ETTBSWURycTNfdlQ2WEVVc19IS3o5SDZ0emdEZGRQUlVmMGpZRDUtdy05WWZpMmh0clFpQ1BwR2djQWVrU0tCMlp6VW80WXM3blJkUDhzaHFKWFdYSTloUWxqOV80Vjc?oc=5",
-   "date": "Fri, 11 Dec 2026 10:15:00 GMT",
-   "vu_le": "2026-12-11T14:30:36.912503+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Brookfield Asset Management: An Inflation-Resistant Dividend Growth Story - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSmRvaVpXVjRjWFJIbnFlMHhRLXFpcEZJeTJXemxjTEpWTFZESkVPbGpORlE0Y2FYVUhKMFZ2aUlGNFJJclFiUF9wRVJqWXl5dXFhSm8tRmE3QkdXTV9jNllIaU9lMUVXeGVJQlY4am42Nnozb3lhN2NEaUR0aW1sMDdjRnB1em4zWVR5ckw4R3dtaXl6VmlxTXEzUjJrOHFNVEJMQUExLTJKSzJkeUdQQUt6Yw?oc=5",
-   "date": "Fri, 11 Dec 2026 02:48:10 GMT",
-   "vu_le": "2026-12-11T14:30:36.912503+00:00"
   }
  ],
  "erreurs": []
