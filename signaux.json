@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T10:40:39.795694+00:00",
+ "mis_a_jour": "2026-12-12T10:50:36.056835+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44222.6,
+   "prix": 44225.53,
    "devise": "EUR",
    "jour_pct": 1.53,
    "mois_pct": -33.68,
-   "volume": 35.59279208,
+   "volume": 37.42396985,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Pourquoi Arthur Hayes achète des altcoins quelques jours après une hausse des taux de la Fed ? - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RdnQxT3U5b1NzWEplMFNkZGFmaWdpbkdfczJSSWpTZE5CVlo4cF81cUFrbklMMjdSazhWcmVCWWQxaUpOanFiYlR6aGJraFY0SWUxeHNzeWtSMmg5Sy1pM2hXSXNNSW5mREp6Z2hTd0RuR3Uy?oc=5",
+   "date": "Sat, 12 Dec 2026 10:26:00 GMT",
+   "vu_le": "2026-12-12T10:50:36.056835+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Zcloud Technology Construction (SEHK:9900) Stock Could Be Overvalued On Sales Expectations - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQ3pkdVZsYW5qZVJmcVNyVWlaYkZlcE1fSGs0X3RsLWx1WThscENza0ZrZHUzUDk1TmdSNVpnVUx2WXFxWHdLSm5tbkFGSFpiOV9hcno2TV9VSjVKRENPeGl5ZjAzT3BHeTFfblV6aHhoYUJvbnpvaTVmbDREU2tjcmlGZlNRTWo2OWdXRjVqUUR0UmpycFhLTE9OUkljWFd0SjVTR09UbzA?oc=5",
+   "date": "Sat, 12 Dec 2026 09:14:49 GMT",
+   "vu_le": "2026-12-12T10:50:36.056835+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Ant Group to boost frontier AI investments in Hong Kong - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdC1KUUFlcnlGU1RiZjJDUHRaSVhVU3ZWMlZITUpGOVhEUzZoVmZ6R3B2SWtTYnJQZG5aRnFFLXBYMDBwZkR1dS00ZC1ac2F0NFo4TUhadU1fX3RETUM3SjdiQllENDVrVTc2YjR4MWh2UkFNdDNDSlp5M1ZxSzZ1T3VjS0RpSjFSZk5NVXRKVWFuNV82Mll1cGJRTnJMSHBGSXFWY01mZzJobTc0QWR1S05FZzE1cUN1S01RWENWdzl2cktodkJPNzJB0gHKAUFVX3lxTE50LUpRQWVyeUZTVGJmMkNQdFpJWFVTdlYyVkhNSkY5WERTNmhWZnpHcHZJa1NiclBkblpGcUUtcFgwMHBmRHV1LTRkLVpzYXQ0WjhNSFp1TV9fdERNQzdKN2JCWUQ0NWtVNzZiNHgxaHZSQU10M0NKWnkzVnFLNnVPdWNLRGlKMVJmTk1VdEpVYW41XzYyWXVwYlFOckxIcEZJcVZjTWZnMmhtNzRBZHVLTkVnMTVxQ3VLTVFYQ1Z3OXZyS2h2Qk83MkE?oc=5",
+   "date": "Sat, 12 Dec 2026 09:22:23 GMT",
+   "vu_le": "2026-12-12T10:50:36.056835+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Overseas mutual funds in India: 10 funds open for investment, returns and SIP limits - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPWTRzOTJUNXg3YlZ1bmJQbUlTRWl2TTIyeVlmUlVBQ0hVUWVsak41REROTXFfR0NrT2ZiTC0yZU53M2RmaXZjYUIwUk9jTm5VN3JSVmNjNTdtYUIybG1tWllhOUhVLTRQYVdjUFo4SUNxUVkxcFRvTXJXeFdWWDAtWHFWdTF2UElWVS1VcFlJSWR1c1dpMzVjbl9kZ2lUS1hEdGpfZmQ3WGFYQzRucG1UMTI3MHRndTUycmRZMDNjbHByVVphVGFMX2ZGU2pqY3ZHXzlmM0k2WWlTaVplUkFKRklrQ0NaWDhNQ1VLMmg2WVpfOEo5dEtaQ0hJMXR6TWlmT3VhYWJoZzViOXRUVWVNZzdrd2pjRVVkdm5jX0VxVGY3QVpDZUlMY0VCWDAzbEpkMzRfcA?oc=5",
+   "date": "Fri, 11 Dec 2026 12:18:33 GMT",
+   "vu_le": "2026-12-12T10:50:36.056835+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street’s Hopes For a December Rally Fade With the Winter Sunlight... - Barron's",
@@ -6482,37 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rQUFGNDNCRjlqV1h5Z0xwRG9PSnoteHBBNFhiTUp1VWJUUlp3M0FnQUtDWkprV2NORDAtZ1V2ZHU5ZExMeFFxYWVWNGk1YWtqY1RV?oc=5",
    "date": "Fri, 11 Dec 2026 12:19:35 GMT",
    "vu_le": "2026-12-11T18:30:36.989112+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Texas’ $10 Million Bitcoin Reserve Has Lost About Half Its Value. What Now? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObDRzNHIxWUZITHdCbUlXb1k2aEFpYWJLdWNYUEYxeFItemdoTFRHYmR5cy1EVm9sVmNLajJiXzM0V3lGX1BjWi1DT2ZqT3VyaVN0VnVRQnJtS1ZMeEFxOUNfNGRrZEV5MHZyR1hiX0dhSmJvc2ZmbnV6dzV3a1VEcWNyZGZzZURwcGtHRkEtajZSbEk1Q1hCVmJn?oc=5",
-   "date": "Fri, 11 Dec 2026 17:49:12 GMT",
-   "vu_le": "2026-12-11T18:30:36.989112+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock rises as CEO takes aim at Jensen Huang and Mark Zuckerberg over AI safety - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTEg5akVUc3ViZW5DbE5mWGZYX2cydDFPNzFPajV0MDVJTXBLeFc0c29PblBtVWRwTHRrbE1TeDlhREJhODJ6NWZEbzI0VnA0Wk9zSkFfenNYVkNhYzRwV0FRUHVEdzI4bHdlRmk0TGlWdDhjd0Y4Slo0OFVLT0xZN21KdmZMTXlncFppb1FoZmVkcTlSM21pM1YybDN2TzN0M1VGUGZsYnFIaTBsZUppRVpYbEFYcHRIakZqVDBReTIwUFpxWnVTUXdISEhaeHhwREdpY2gyNUQ5dHdHUVJMRUdHVQ?oc=5",
-   "date": "Fri, 11 Dec 2026 16:39:38 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTmdsZHlLdXMwaGVTSU95ZVpIMjNVaG5UM2Q3TWFZaU0xWmNkbEZNSzdNNHdvNFhUdU1WSk9YSnBoaEFSYjJRRTUwVUdSZU1keG4wMEdoQVhtUlFjaGxORkp0Z0dQSWZMQVBHUkNaeDFuN1RqMVRJMjB6TjdDM09pTm42dlVKcmk0VUJxa292UHVGVGpHQmkzVlpKT1M5LU0wVEljRDd6ZVBFdG5RNVJnYi1jc0FsZGktdzRRUFBnRWgzMTl5R2R5LS04WTk2YWhPY0trakQ1WFpiSGhHdEhfQ3dETkM?oc=5",
-   "date": "Fri, 11 Dec 2026 17:43:44 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2026.50: Apple, Apps, and AI - Stratechery by Ben Thompson",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85Z3RRWGNzNEpJbko3dk4wWXhtWnlRMWkyVUl1djhJdTBYdjBzcW52eGJMaFdjLUJzck5uSHNaQjdjaE9IRGdUaGZCYlctM3dWRzJqN0hla09MNlU?oc=5",
-   "date": "Fri, 11 Dec 2026 18:03:41 GMT",
-   "vu_le": "2026-12-11T18:20:37.659260+00:00"
   }
  ],
- "erreurs": [
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
