@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T16:20:36.850185+00:00",
+ "mis_a_jour": "2026-12-12T16:30:38.053730+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44732.05,
+   "prix": 44751.05,
    "devise": "EUR",
-   "jour_pct": 2.7,
-   "mois_pct": -32.92,
-   "volume": 70.66275523,
+   "jour_pct": 2.74,
+   "mois_pct": -32.89,
+   "volume": 71.89163169,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGdIUU1mc3E2ZURELTRuajl3VlR0TlNBLV8zVDFpeVRlWkVIXzltSEJpMzN5YXBrcXFBRmtXWEozbWdSbVpmUHRfc2hrTzluWWpIVGJBMzNYS3JuTFg3STRwMXgydjJqckJtN1pQN1RwSU1pamxtVTltRGl4Yy1pc1gyZzhlRmZpQmxRbVZmaEFkMjM1WHZFOURrX0hvNzQwRENIejB5ejdYemhFcS1aakY1bkN4VHBnRWF0eHYwZHk0OU9TZEVJLXhSOXJOUVZRa0diaWw1eWVuTW5Ia3c?oc=5",
+   "date": "Sat, 12 Dec 2026 16:18:45 GMT",
+   "vu_le": "2026-12-12T16:30:38.053730+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "First Hawaiian and TriCo Bancshares Receive Regulatory Approvals for All-Stock Merger - Quiver Quantitative",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWJIQ1dYazFqY0ZhVk1JVWV6ZTBhcm5QRUtUbnRMc05rVHpsMURMNUxlS2JsZDdlVzdqaFdUbm5ZS3dKdWZ3cDRZWW4tLU12aTlDdFJwU0lCWlcwYVRONGJ6dWx1THFzSFRSMU9LZDQzNFBJaXN2YnVibEcyVEJMRFFJdnJoVzIxbVlXbHJEbnJaVE1feXlENUpLVTBfd0Z5VnRFTHZOUEVXS0RhZlFhMkp5aUE0OEloaHhYUHB3?oc=5",
+   "date": "Sat, 12 Dec 2026 00:50:00 GMT",
+   "vu_le": "2026-12-12T16:30:38.053730+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In? - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa0phT3FQcmZrLXdTcVROYzdSZGdyMTQ3RTFpTEpNM3VMUGpCZUtIcGI2TjNkSVI2dkFTQnBuWEZTVHQtdFFOUkQzR2labUF6THUwb2h4UnUzZG5kcTlaNVdlY0xYN0M1cTJsWXNIV2dkRXF6ZnMwVkRTNmhZbnV4OHRzOA?oc=5",
+   "date": "Sat, 12 Dec 2026 16:07:42 GMT",
+   "vu_le": "2026-12-12T16:30:38.053730+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Barclays Sees Limited Prospects for Year-End Equity Rally as Defence Spending Supports 2027 Sector Outlook - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTRDSV9lSG9RamU3bGZObWlGcWM4LVZXZFc2cXU4WUNZX2psdnJEcnZLeG1QYzZRTVBfejl6YzFaMEZ1ZHpDcjU0enBVOVNtbXo0aG1MLVhzN0txcDNaVlBfZUdYRUVPa0pXa1FLVGhIdVZHalMwX2JEUW1PRW9paEtPNDZZWURUbl9MeA?oc=5",
+   "date": "Sat, 12 Dec 2026 14:24:00 GMT",
+   "vu_le": "2026-12-12T16:30:38.053730+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "OpenAI Reportedly Eyes IPO In First Half Of 2027 - TradingView",
@@ -6481,34 +6509,6 @@
    "titre": "Waller, de la Fed, dit avoir lu puis « supprimé » le courriel de Trump réclamant une baisse des taux - Zonebourse Suisse",
    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ2VfVVZTNkZSNWExbHRXdjZ4akhPT0xhaUxpSU1LLTBick8zSDFYYjVsQU1ZTnJWMW5PZFBwMEV1b3FadTlPMjdDTDhoTUtuVVBWNjliZHc0bjhHTE5ILXNLVURsdEx6M3B2MTV6TmxSRlpGcko3WE1BMGc2c0JoOXJzdXdzMi1RTU5JM09IdlVkbVpQbENtNXZuc2ZCcGVwbnladVlDcDNKMFVScGw5bHJkM1VIQmFESmFURk1GeXRhYjF3YXdHbm82VTNOS2laTUZDNndNNV85X0YtZ1ZpU0VVMGZweGZvelE?oc=5",
    "date": "Fri, 11 Dec 2026 19:44:14 GMT",
-   "vu_le": "2026-12-12T00:10:35.912041+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nasdaq and S&P 500 rebound as tech selloff eases and oil prices fall - clb.org.hk",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSEVvN1ZGUGlRd3BZam9RQVlaTFc5dFpzYXloNWxmUFBNY0JtTmFScFk4LXM2aVZ5ZnF1VXhhVVdxYkdFZDZjSjlwWlg2d0R5ZmpxVm5TSXdIanVaWWxQS0lpVlFyUzFMUmZjY2VNRjJFTzlMXzJkTmRsT0NCZGdGYko4c1R2MERNSkVWWnRKRmUxYU16VkF0ZnJPNDd6eE0?oc=5",
-   "date": "Fri, 11 Dec 2026 21:19:54 GMT",
-   "vu_le": "2026-12-12T00:10:35.912041+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "A Dec. 31 rule change in the US Treasury market could reshape Bitcoin trading - CryptoSlate",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVXlPbUhOdVdheTJvdVBvVzZqMExtSzkyaEJwbklsWC1zMzNqRk82ekI3MXI3ZFVEZDlvY2pIT1ZhVWlrZnhGaW0zV2xQdzBqMDBTS1I2eWVpRE9GM3dOQ1pLUi1mWWd2WG5hZjQ4WWxIS0lUb2ZoV0UycmduRFpUSXpvYWdJNXNUMmNHUl9PckdPTmk0djdjQW1mcTRwal9OMVRJ?oc=5",
-   "date": "Fri, 11 Dec 2026 23:30:24 GMT",
-   "vu_le": "2026-12-12T00:10:35.912041+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 11, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSktlWjhSX2pFREV3cC1aLUV6cDlmNGs4b2RSSkJ3bEZOcmZ1YzVvZi1pS2o1MmFKYXlNUUxXWjV0SzMzT0pHMEN4VGhnVjJWNGdpTG1ITWVzUm1oZnF4dXE0T3RoYUdpRFRlU2RHSFJaRWRBOGlTTklEV0ZtdkZXTXVialZQaVVrN3ZQSGMyWTBRcGo2Q2NtdTM2NWIxdkZpXy15eWMxS1dNSFNZeVE?oc=5",
-   "date": "Sat, 12 Dec 2026 00:03:11 GMT",
-   "vu_le": "2026-12-12T00:10:35.912041+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZlRGWmhkaUY4RzVzVUZGODlNQ2dkT2RzVFJhaVdCUjVkUnhaTldSV2doeVpYdHdaQlBWM2lRQkRkaUpTejlHcnhOSGotR2FNSU1NNEVteUItMXZyNTZyUGxqRzlRbnF5YTFyX2VRWFdHZkxEX1pmTHVrY18ya1Axd24tbHJqWUt3Q1hhaTVQWVRPMXhWNHJ3YUJkeEJzTjVyTGM5Tw?oc=5",
-   "date": "Fri, 11 Dec 2026 17:43:33 GMT",
    "vu_le": "2026-12-12T00:10:35.912041+00:00"
   }
  ],
