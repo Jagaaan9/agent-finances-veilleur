@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T08:20:36.518898+00:00",
+ "mis_a_jour": "2026-12-12T08:30:36.366117+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44046.39,
+   "prix": 44101.44,
    "devise": "EUR",
-   "jour_pct": 1.12,
-   "mois_pct": -33.94,
-   "volume": 23.69545777,
+   "jour_pct": 1.25,
+   "mois_pct": -33.86,
+   "volume": 24.21909812,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Cybersecurity Stocks Face Less Multiple Expansion In 2027, Jefferies Says — Agentic AI Offers Estimate Upside - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNLXdybHN0dk1lamVKcjJacElJTzdyaGlYR3JocG02ZGtjWnpJczlDOWhrQ3oxd29keG9zc3FSUmpHNlIxeVdGZEJaNm9wQnlqT3lsc2gzcmUxalJ1X0VxQjVuZ0NOVVJISzZ4U2x4OWR3VVFTakRhbDFNdDNtOGZxTE5MeTVoSnBJd1l6NDN2dW9RQlo5eFdabDhrY3gyZFExQTJXbG5yc2RRWnJaRnBjX3ZGYThxdEVwQ0ZhbTV2eTJUQ1dKQlU1ajVzdFRUSVh5N2VxT1NJX1E3WlhuT2FsbENJU00zSmdZNkFaRTkxd01KSHhueHloaUZPNA?oc=5",
+   "date": "Fri, 11 Dec 2026 13:23:09 GMT",
+   "vu_le": "2026-12-12T08:30:36.366117+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Forecast After Nscale's Pause: Will ANT Hold $107.45 Support? - NewsBreak: Local News & Alerts",
@@ -6502,13 +6509,6 @@
    "titre": "Le président de la Fed de Chicago déclare que l'inflation s'aggrave, en pointant du doigt le développement de l'IA. - fr.qz.com",
    "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEl2VlpVMEVtQndGUDZ4RnhBc1VGSmpVWGVibDl5T3NvT1UwM29KcVd6a2ZvVDFvV1pjZFVTVU0wS0kwcXkxZzlZXzI5cGN6dmlYOTNkN0E4dENJbGJiN0h4bkt3T2NDbGFFVllhTWhwdXkwUC1aRm53X3ZfalhQWXg2cw?oc=5",
    "date": "Fri, 11 Dec 2026 16:52:58 GMT",
-   "vu_le": "2026-12-11T17:00:37.566243+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Vanke seeks second extension on yuan note due 28 December - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcFR4TzFKUVoxMThMNUpHNjNWNkpkczNJaXNYd1FBb1Nyc0x2MGJ2eGNkaHY0NGRCVTVtRlRtSUdubm9GaWxCendkclY2QThiZVB5MGN1ZjZPS01VZTFIUVFYczhOUUNsQ0g2ckhTeVp0bTZ4YS1RSF9EVUtKN1gycEwxLVhTQ0dtRmtfYUt5R0NPVDZCWlQ4Wmo3QVp1MkU?oc=5",
-   "date": "Fri, 11 Dec 2026 08:18:18 GMT",
    "vu_le": "2026-12-11T17:00:37.566243+00:00"
   }
  ],
