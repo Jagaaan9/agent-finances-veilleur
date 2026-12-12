@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T07:20:35.597933+00:00",
+ "mis_a_jour": "2026-12-12T07:30:40.952070+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44260.59,
+   "prix": 44172.9,
    "devise": "EUR",
-   "jour_pct": 1.62,
-   "mois_pct": -33.62,
-   "volume": 19.54380201,
+   "jour_pct": 1.41,
+   "mois_pct": -33.75,
+   "volume": 19.77707535,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXTSAcwBQVVfeXFMTk85YndrS2xKX2NoQ3k1bWFHY09HVzN2VGU5R0oxNlZUcEg2bjdHR3IwRElkbkYxUGRJaHJhTExSUU9rYkdCYXBFWmlIUmtTTkNfWmk2SUFXZFR0eGRad2hxejY5VF94ck1pMnB0bXJxbldsV0tkX0VQM2g5UlZtdGlvWlMtRHo0TWlYdnpQMVBIeXlqV3V2SkFRU2NadHVycUk1WkRaRVZ3MUNlS3ZzTVExMTBDUERDdFJnOHJhX01EV0xkOGVBTFRxUC1K?oc=5",
+   "date": "Sat, 12 Dec 2026 07:19:18 GMT",
+   "vu_le": "2026-12-12T07:30:40.952070+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Destination XL urges shareholders to vote against merger with FullBeauty - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR29abTFmSnU4Qk5RcHk0ZS1iRVU2N2JHUTU0eTNCazBlQjh4NTJzZ1hMYXNkdkgxX0VwWTFXN05IbTByWlJuaHU2VGlmd0Z5Q0ZlNkE4emJPak9wSlozWGp6UFlPeHNrZ2FSSkJiUm9MbzBuamExZ1psNkFQb1BfTXJHbjNNYzR5YmVENUtWYWRLSGZKVV9HRzdqOThWZ0Jhd0lZZmgzTlVBUk9mVl9IMVlYRDNyZFpuUDRpaUdHOHNGRGJzRTRWNzdySFBUNVhP?oc=5",
+   "date": "Fri, 11 Dec 2026 12:18:00 GMT",
+   "vu_le": "2026-12-12T07:30:40.952070+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Why Nvidia, AMD, Intel stocks are rising premarket after Thursday’s steep sell-off - Invezz",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUFOdjdzUzRiNDZoVUdTRkkyNXR2aHJRekRPZ3dIUjhKU2NuRDh5WUJhdHo5X195TjFCZzhTXzAyNFdLWEQyZ29nVGdyOUJ0MTY1dGdUa0ZpNTNBZkRKbkFQek9XZ2FtV1BHbXpTWTZEbmFPQTlrRUQzZEpaWWRJUnBlUk9hVm13TTNvYVN1TzVTOVBYWDhremtLajhfbUdrY0p6WTBGV2RRaEF1QXlpR2djVnBZSElCUGc?oc=5",
+   "date": "Fri, 11 Dec 2026 13:04:26 GMT",
+   "vu_le": "2026-12-12T07:30:40.952070+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin forecast: quantum computing fears drag BTC to $50,000 - www.stonex.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWl9LWjFNdXRoNmxjSEJlS2Y5a0d0Ui1lZ2JsOHNSQWxxVlVTOXl6RWVIaWFKV1dwZGZxeE10SXJveDJobWdtdHdidGpyV29UODR6akRJQlVFaXhKYmU3dVRtVEVpaGN0S21Sa0RpTzBKdW1qWFU1OG4zMTMyMzl4UUJiNFJWd1pXS3dJeVVjdTY1NVpBcGlyTU9mWDlLX3JHa09lcWVFRzd3YVU?oc=5",
+   "date": "Fri, 11 Dec 2026 16:14:50 GMT",
+   "vu_le": "2026-12-12T07:30:40.952070+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Samsung and SK Hynix Shares Tumble After Wall Street’s Tech Selloff on AI Financing Concerns - Yahoo Finance",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlBIWUpIaGJFWEhsTGprV240SWR3SnUtNnNZTWdtWHRobUR0bjhDQjhxbWRsMmxXVG1XUnlJQ1BFUUNaOFlYYXBRWHNrZ1FRMXM3TXFGZ0VfVW9WVTNfR0kzYWROdmJqNHJuTDNkOV96a0tzdVNMUkpSS1dLMV93bXpqVjhtT0IteUw0d1BjNDRlXzFDbFdoY3gwMF9UOVlKVDBmbkwtZjBaNG4wOWJJ?oc=5",
    "date": "Fri, 11 Dec 2026 15:49:40 GMT",
    "vu_le": "2026-12-11T16:10:44.324867+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Eurozone Utility Stocks for Defensive Dividend Income - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcVhjWWFucUYyVUljbXQ4VlpZRDNOZ0NLYXJSRUQ0c25CTGlyc0FqbDRVRk84ekxZWEt2Um1mNG9hS2ZlZGxXWHdDRGNqMUs2YTNDQl80OW02WG1TOWpodmFVYzA1dktPRjBrcGRKdGVNb0RRWDlDVVMySFhyTDMtM1NBdVV5MXUzZnktMVJyYmhnc3Z1U0JhVjJFWHVJTTJnUmc?oc=5",
-   "date": "Fri, 11 Dec 2026 12:13:00 GMT",
-   "vu_le": "2026-12-11T16:10:44.324867+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Tom Brown Giving 20 Million Kids Anthropic Stock - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVF9EMDM0ZmZGVFZjUUdxZjJVTGdjOU9hZ3JRUW9rV1htZ3l4NDVIS2tIU3Nadk0xQjJLb1F5RnNTUkt5X3JXdUFBU1pVUk1YU0VQaUMyZUZVTDlFVUNWRHVrOWRKU2JlX01qbV85V2pBcEJHSHFrNTBIaTI4dmV2TEJvTFY3SU9UMnExYlVGT29qUnM1akJiNWl5T0pxQ25mTkZQQ2x0SGZBSTNOSUZhVENRNXZqRG9CWEJZWFBCc011dw?oc=5",
-   "date": "Fri, 11 Dec 2026 15:56:00 GMT",
-   "vu_le": "2026-12-11T16:00:37.364298+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "DeepSeek Plans a $250 Billion Shanghai IPO. It’s No Reason for Anthropic Stock Investors to Panic. - Barchart.com",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbVlfWmQwM1gzaDl2NlhaRExQNlN4bFV3R256c2dzVVROMmhyc2tzVUlZbENrV29Tdnk5UUpSQ0dwM01XUmtUcVFmcUFyRXlJMGFjNGtFWVR6WWxDZXVROXpUc1VrcWpJOEhvNjRvdnZEUS1jV0c0VFIyMWszM0VSelRCZnp5cVJseF9hQmd5T3FmUXk2RC0xNl9VYkFmMXdTN0VleUNnUHdtdGRWMGh1ZDBBN0lfRFJMdVo5SGVhOW5xQ250WWpOeXktX2JJYWFjSWtncg?oc=5",
-   "date": "Fri, 11 Dec 2026 15:47:53 GMT",
-   "vu_le": "2026-12-11T16:00:37.364298+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "AGENDA DU 14 AU 18 DECEMBRE: Après la Fed, c'est au tour de la BCE de monter sur scène - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSVdzREFIRHgwMDg0c291WGZQd3pKWGlBZi1NNnhBTkNtM3JjV1RNU3RXNDd3OEJvclp1UUxWakZWWVVuVFhLVFNXZHZ4ZDg0dzl0NS1YT0xaNEQ5M2ZkNm1Wb1U5NWd2eGYwYkZqR3hvT3FDRlpWUS1UTkVBRU96QkQ4LUM0OWI4NjVheUJkVGpBeUotV0J0WkFkaFFSZ19BbVJrWjduLWV3NGFiSC1RVWdjMFFHR3pIOEY0?oc=5",
-   "date": "Fri, 11 Dec 2026 15:53:30 GMT",
-   "vu_le": "2026-12-11T16:00:37.364298+00:00"
   }
  ],
  "erreurs": []
