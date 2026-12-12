@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T22:30:36.974105+00:00",
+ "mis_a_jour": "2026-12-12T22:40:35.499622+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44672.77,
+   "prix": 44610.78,
    "devise": "EUR",
-   "jour_pct": 2.56,
-   "mois_pct": -33.01,
-   "volume": 102.00133842,
+   "jour_pct": 2.42,
+   "mois_pct": -33.1,
+   "volume": 102.35417569,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Is Anthropic a Millionaire-Maker Stock? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXZwY3V0NEZ6bUdLbF84R2hySUdvNXhVbEppc1NFNEtHTFBSdGVwRUQxU2h5cUNxUkhqak5zN204d1V6TDl3ZUlQN2hmVGFhVmxDTncwVldEN0R0Rmo5cGFJU0JWV2t6enhBR0dHcHFmUndzMG9SUm5vZjFMeUk4cmJiLVlEd1FPS2lCUmRqYmwzemZtQWZLdFNmNGhBdEE?oc=5",
+   "date": "Sat, 12 Dec 2026 10:20:02 GMT",
+   "vu_le": "2026-12-12T22:40:35.499622+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong convicts Tiananmen vigil leaders - DW.com",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3NSdGl0T1MwMU4wa1JsYzU5RV81SXBXRldXZ1hYeUJtdnFQMjE4VFpsWHFmcFZnVG81M29GdjVuQW1NQ1BYbUdoR1RJR1RjNFU5bzlEdGhPZGpqV1dfZXdHRFl4ak9Sd1RzVDVDYjVkXzRydGtNZFVpN2JwMDdlUtIBgAFBVV95cUxQZGU0Q09aRXhqMzBrSFRDRTB6VC1DUVQ0UmRIeFpLMndMWlFDNFdRak8tdDlDbUNLSm9VZWxGU3UxYWI4dHdVTnN6SkI0YVRpNXV5WW9ta29RNnlSTmpWNTlwZTVXTlJKQzMtTmJsQjFzdEtIY0dqS2RCMTBESnozUw?oc=5",
+   "date": "Sat, 12 Dec 2026 00:14:50 GMT",
+   "vu_le": "2026-12-12T22:40:35.499622+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Shriram Finance Q1FY27 PAT surges 59.79% on strong NII growth - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZm9SN2xqTDZxT0dXZERTZkM2ZUwyX0RKcWVadFM1am5pdXIwVld4N2VrNzBma0drTTZrVi1DcTZEdTE2OTk4NGpTN3hFUDRlQkdMTHRfUEhYTkhGSVRJblRJOGxIV1dITFNQN05PNFpFWTY2SzVKNHVKY1FoSnBOc081c1RBcjRBN3FreW5GWlc5ZF81MTVFV1pNNGZ0NUlLLUtxd0NJei1yeHNwR09tZHFyWC10dWNGVXNJ?oc=5",
+   "date": "Sat, 12 Dec 2026 01:23:26 GMT",
+   "vu_le": "2026-12-12T22:40:35.499622+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Rheinmetall AG (RHM.DE) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EaTZLeF9PV0h0QnhtcWMta21Wai1oZXpCU0ZjWUVaY29ZMFM3RGswUmRTNzJvTUVIYU52a016WTV0TG9vSVEwY2tIM1BxbUlHNF9MWg?oc=5",
+   "date": "Sat, 12 Dec 2026 11:12:00 GMT",
+   "vu_le": "2026-12-12T22:40:35.499622+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Tether Price (USDT - USD) price chart - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1abkFiRTNKSjFZUUpGTWM5U0V0TjJiUlBGd19QMzI4VVBkU0xUdG9MVGtrWjZRUVhMcjhCc3ZVLW05V2Nob1NkZ3dFam80X2U3V20xYUxUNlAyZ2hpZndUcldZRnk4dw?oc=5",
+   "date": "Sat, 12 Dec 2026 21:28:12 GMT",
+   "vu_le": "2026-12-12T22:40:35.499622+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Which Cryptos Could Be the Biggest Winners in 2027? Here Are 5 Cryptos With the Potential for Huge Gains - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPbmdLeUxNdFhacmg4YVhqSXBuUllNTjdILUVyeE1pWTQybWJrbThfVlVXd2k3QjB0aXVtbmc5ZWo3eWpOQ0swR2NEb0xISmF4TVNCSERaMl9IajFFRnUtMjU3SlY4VjJ3Qm8yVTBMZnBxSG5ZTjlaYk1xcEY3dE5wdF9jb2NGNzgtS2pGUHBZMHU4RzJmTWhtR3ZQdnNzbkFWZmo3QWFMcThnQkhPajhCS3I2OUxybFkwQnJ2NlhNSnNjZFJKZnRIWkhTMlFmYU91djNiYmZCVE5UTDQzWXhfY2dpTVU0VWhNSnZvNVBGRkpMZUxZUk9QOUtSdGd4V1hmbld6QnRRQVhJRmMwZ1MtTjdrU0xWaTZwcnlKQWdfVmtxSVk?oc=5",
+   "date": "Sat, 12 Dec 2026 21:47:00 GMT",
+   "vu_le": "2026-12-12T22:40:35.499622+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Up to 303 million Anthropic shares can hit the market Tuesday - RuntimeWire",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMC00VlkyQlZva3BSS3BEZVdRZ3N1WERXSlVWNDN1YVRLSWRKd3FVanFiandHbHJTd0pZc1pOWjNXZWFubXZENWdjVVV6MGREQi1XSkdQeG1UOFhXTklDSXlUUU84WktsYXVXemlyM3pJMzlLZ2pzdzRMWkpQdVN0QlVra2t5bWp3bkJkTHRDTlhEY1RNb19zaG5fVF9wb20xWTlTZDVaX2hrRTNrNWc?oc=5",
    "date": "Sat, 12 Dec 2026 11:04:52 GMT",
    "vu_le": "2026-12-12T11:10:39.688743+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Tom Lee Drops Bold 12-Month Forecast for Tech Stocks - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV1lfT3dyUkpkNnlJRzNCQ2JFNlhyUHFXbGU4NDMzbm9xajkzVlJFNXZfdk1kQmpmSlJsUk9pU1JqX3pSX09YNFdfZ0x6VzNfRzRVcGpEYUFFZ0ZCbzlZYzdSTklaZjNMSmFqQ3dCRkVaYXd5NW8xclVjenFTLTBLbWNTNUp5ei1WQW9hcjdaRQ?oc=5",
-   "date": "Fri, 11 Dec 2026 17:38:57 GMT",
-   "vu_le": "2026-12-12T11:00:36.846181+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese AI firms halt IPO plans after Shanghai party chief's downfall - The Standard (HK)",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWZGN01uM0p5SGRUb29HNWZYWVZpRUtBeXJhd3ZGYWpmel9Sd25YREhwQmRjMjVXOW1PNjNfZDZIWjlIVkJoVkhONlRRRm1tOUJiQnBRdDhpUWxmSlRnbm5EM0tpQWZmZEVmU1ZqYy1tdkgwMGRhaG1yTlp1MjBzR0RrX3RsT3BneVQ0aXVmRUFmNjQwYktqVHBXTlljUTFEMHdfaHZfc0JPbkt3LWVWZGJ0LVhDbXZ3WUp1SFBCYw?oc=5",
-   "date": "Sat, 12 Dec 2026 09:45:07 GMT",
-   "vu_le": "2026-12-12T11:00:36.846181+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian shares sink after inflation report sends US stocks tumbling - WHEC.com",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFZZVHgzYjVuWjVOVnptamVVVVhTTTB1ekl1Z094TDM2WVVIT0NjYUY4b2pXWmJzRlJEakdMY2NEOFNnQU1BVFRZamd5ZXlyMkRmbTBhUkVJaFRfUmhkWG9DS0JnZFdqYmhxdjhKMVZXQ0VCYloxcExQekw3WFJYMWJ4Y2hScEtDRnhvVHhtdDNETVhua3ltenVxUXp1R21V?oc=5",
-   "date": "Fri, 11 Dec 2026 21:32:23 GMT",
-   "vu_le": "2026-12-12T11:00:36.846181+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Viral Hong Kong-born doctor of Chinese medicine on its ‘transformative’ power - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNXd5czZzX0QtcGdMS19zZWIzM3ZIWlVlQXJsV1o2SWRqVDNMby0xVk16dHNKcklYbndFT0pvT0NpV0dyNTBGWWZTS21PYkJ5Q1lNSy1oYWNGc0hlcE5ZMWRNTHFIV28tdnVWekcwQzByVm5FeC12RDV6cWg1WXpJcG4wUUpNZmFFZlItZHRKUkFxYVdBdWJZU0pDZzlMLTJoREVpdEVuYkRTMnlxc29tMzg4M2RLRWRKNlRQZ3RiWENyVUtXZHR4YW9hRy05b0g1SHFMVmNXbWNEeWE2NnfSAd4BQVVfeXFMUG5IOFk5VGZWV09BLW5OZUtXR1VQbGF6d0xqT3hXeE5BSXF2X2hNUmZfMVM5cnBFRC0ySW9FX2lkLWtjTVRIckVsM1NzdjhWZnlMaFFpYU5UMmtrOWsxU21LT1Via3ZvZkJabl92eTNqbGpfeFhlVmR3bUN2MXBIS0g2OWxUMFF3Vkw5d1VZeTlmNnFoVFBkNjlrVDkxUEJSaS1fUWh1V0ZUMjVObmZ5UWg1UVhLbzBFOVJqcXZPZnU0Y1BXLUdzMjhocXBTdmtnNFRmNjdCRnViaVlhcmFn?oc=5",
-   "date": "Fri, 11 Dec 2026 23:15:06 GMT",
-   "vu_le": "2026-12-12T11:00:36.846181+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Karur Vysya Bank to join Citi's 2026 India Financials Investor Tour - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkV0ajZ2ZEp6amZWeFlVby0taXZWY29sNDBhYzlyN3ZFR1hPUHJwZjlKakJhZUhYU3UzUHkwVEwxa2REbjNmdEp4YVV3M1htbC1hLUF4Mk5OZmxleVNJSF9HeUdUSXdnS2RQU2Q2bDdxOEExZEltLXNZdzdUMlJoQmZ6Ql8tQ0ZfaElDTkxHbEMxWElJWThLX05SZ1ZDUTI5MHp3c09Nb2xBUDdlSmdfYlh3LTkyZHhfd08tS29n?oc=5",
-   "date": "Fri, 11 Dec 2026 14:49:37 GMT",
-   "vu_le": "2026-12-12T11:00:36.846181+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbjZPV1NTQXpuY2xaRy1pTXp2M3h4bW1uS3dURUVwTEs1MzBOcE9vdWNTaDFPeURNQ1dNUnozblVlYkpzdkViRkZPbUdNVFl1anEtYS1BaTBQbFNYc3EzelQzMVhLa0ZWYldFSG5pVXRXbmtfS2toTDJMYTdCRnpvV0U5ZEwzWnh2WVh1YVl5aEFMUGtRZFN2ZG1saw?oc=5",
-   "date": "Sat, 12 Dec 2026 10:13:16 GMT",
-   "vu_le": "2026-12-12T11:00:36.846181+00:00"
   }
  ],
  "erreurs": []

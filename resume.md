@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44672.77 EUR, jour 2.56 %, mois -33.01 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44610.78 EUR, jour 2.42 %, mois -33.1 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Is Anthropic a Millionaire-Maker Stock? - Yahoo Finance
+- [Chine et Asie] Hong Kong convicts Tiananmen vigil leaders - DW.com
+- [Petites valeurs en croissance] Shriram Finance Q1FY27 PAT surges 59.79% on strong NII growth - scanx.trade
+- [Défense, énergie, matières premières] Rheinmetall AG (RHM.DE) stock price, news, quote and history - Yahoo Finance Singapore
+- [Crypto] Tether Price (USDT - USD) price chart - Business Insider
+- [Crypto] Which Cryptos Could Be the Biggest Winners in 2027? Here Are 5 Cryptos With the Potential for Huge Gains - 24/7 Wall St.
 - [Anthropic] Up to 303 million Anthropic shares can hit the market Tuesday - RuntimeWire
 - [Anthropic] Anthropic raises a red flag weeks before training its next model - TheStreet
 - [Anthropic (FR)] Décès de Ginette Kolinka : comment continuer de transmettre la mémoire de la Shoah ? - Boursorama
@@ -457,10 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Appels à manifester dans plusieurs villes de France samedi pour "débrancher CNews" - Bourse Direct
 - [Intelligence artificielle] “Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power - TIKR.com
 - [Pays émergents] Digital Asset Hacking Risks Mount, Physical Gold Holdings in London Vaults Hit 10-Year High - BigGo Finance
-- [Défense, énergie, matières premières] Jefferies Cut Its AeroVironment Target After a Record Quarter. It Still Sees 29% Upside - TIKR.com
-- [Crypto] XRP’s Support at $0.73: What Could Break It and What Is Sustaining It? - Yahoo Finance
-- [Anthropic] California man on day 19 of hunger strike protests outside Anthropic over AI dangers - 13WMAZ
-- [Bourse de Paris et Europe] UniCredit sort le grand jeu et emballe Milan - Bourse Direct
-- [Intelligence artificielle] Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail
-- [Pays émergents] European stocks risk lagging U.S. equities in 2027 as AI trade recovers - Investing.com India
-- [Anthropic] Anthr
+- [Défense, énergie, matières premières] Jefferies Cut Its AeroVironment Target After a Record Quarter. It 
