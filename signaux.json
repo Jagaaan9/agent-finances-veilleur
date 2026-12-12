@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T04:50:35.728947+00:00",
+ "mis_a_jour": "2026-12-12T05:00:36.723239+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44167.91,
+   "prix": 44139.07,
    "devise": "EUR",
-   "jour_pct": 1.4,
-   "mois_pct": -33.76,
-   "volume": 17.05074725,
+   "jour_pct": 1.34,
+   "mois_pct": -33.81,
+   "volume": 17.06445306,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic IPO targets around $1 trillion valuation, half the $2 trillion once whispered - investingLive",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUJhaGkxYXVVenU5LURFQjVvY19xWVgtRHFUczBNUk42TzREYTYxcFNPeG9RU18yZnhCRFpZdzdDaTBYZkdSWkVha2JoQzZ6RHFfZzU4aGdncnBzdEV4UmFyZHhuMm5jNV9TamVVQ2ZZX0daZjN1aklvY2pYRHFrZHhkZWMzeW03MHMzTTdDMkRPSDR6aThUZGJUUnE2R2tyc0xPYUFxVmh4Rk1DQTI2QUZBalRyZjZlSlE?oc=5",
+   "date": "Fri, 11 Dec 2026 22:37:00 GMT",
+   "vu_le": "2026-12-12T05:00:36.723239+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Bourse : quand la Fed les détruit toutes, Paris résiste - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUxKdGVHSlhkMVNPQ2xtZWZzR1FfVlMxRU9fMTB4alJ1WFp2clUybkJoakdab29WVHh6alNndkdfdm5SM25BQ2FxV2d2NTdCUldKZTl0a1ppbldZVzVnaXFReWduZkhwZVJMRVVQV19nbU5teWZlbE1xVEVNX0VwakZydU1JTmlLeWVING1KSDlUSWFmREtrTA?oc=5",
+   "date": "Sat, 12 Dec 2026 04:50:00 GMT",
+   "vu_le": "2026-12-12T05:00:36.723239+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "US stock futures fall as November CPI cools; GME down 14%, COST up - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV1JvSUE2RFFkUVNaQkx1eldsYXFrQWltWkw5dFBhdGRnLWhhZTN3QTI1QmhmeW8wUVRhRExncy1FUE5SNUgwOFZCQ0hDUGFhaXZSdWNvQ1BiSWJTTzJWX2UzS1dKVW9JX19KMnVUWUQzNWJfY2xyX1J1eGVFRW5OUk5rbThULUFueVg2XzZNaGR5RHpMZFRoNEJOckxqYVgxbmdpWmFlQ1BpWWVWemw0VzF1Mm0?oc=5",
+   "date": "Sat, 12 Dec 2026 03:42:01 GMT",
+   "vu_le": "2026-12-12T05:00:36.723239+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Robeco’s Joshua Crabb Says Korea Stocks Offer More Than AI, With Defense and Finance Also Attractive - bloomingbit",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10c1cxSy1HSWV4MUtFVnh3ZmpDLWg0bUdGRE9QdFRMd0NjUnVFUkUtVmlrN21qb21PQmpYaU9wbVhzOUhJSWdEWFhZeGEydWMxU3U2ZA?oc=5",
+   "date": "Fri, 11 Dec 2026 23:46:28 GMT",
+   "vu_le": "2026-12-12T05:00:36.723239+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY2JDM253MkJxTWF1WTVWSWc5UEQ2V2x6TEE0TTJQdjhqaXZDMnlPLUhSeldwV1FkNWlnY3ZEdnN0SVlYVUJpRVVJcUdfWUpQSGlQMVI3UWg5enVybjhpTWNrakVyTFlKc21WcGVUNktjdEJaMXI1X3V0YTVRRXV6aVpmQ01NZy1xNWVDQzczc3ZpdVU?oc=5",
    "date": "Fri, 11 Dec 2026 14:35:48 GMT",
    "vu_le": "2026-12-11T14:50:37.384356+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Sun Pharmaceutical completes acquisition of US-based Organon & Co - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPa01pbXNvZm9SVU44elFKTmR5WFByZGthbG54ZllxTk9jaUphclVsMW5aekhEeFZvMzRyYkJTMnBvU0xNZU5va1R2RWVpRWlueTBHeUV0Y2JsS3NkTjlBUGFXcG1xT1B4Q1VQRGI0UDRiQUkxQ2FjN2F3enkxMWNOelRoNkdWem1XSlhSQ0JrbXc1dHpjMUg2WDc5dEFyVUJIaHdTdlJjc0I5VmQxbGU4NHBGV1lJMWxoSEpkZ2ZBdk85T0poNEh1ZHFjdHAyU25JTFd0am1LZnBwSjhCQTIzOU56WHJta3lFY2JKV2NQc0diXzTSAfgBQVVfeXFMTjVfbTJZN0N0TjFIa2QyNXpBVUQySmMwajRzcW9VX3p4QkoyaUFCYncxMW1zZlFlbndZNGs5N2VKU3FEYmt5ZFJmeWVQMlR5a3lJalozM2g5Xy05X2hGdHVuTnZfclQwTGlkejJ2MnFCUkxRd0pCZ1YyN3lwZEYyenZPUWk4cl9leHcxRVl5YlNDamVBVnc5UUpCaVNrTTZDaWVRN3BIV1JpYkpkV0duTXEwUFNqVXd6V0xXYmdGLWYxaGVpSEd0RFhJYmsxUTRJWXpqajZnWFNiRXRldmNXWUppajUxUEVJaUx3eWU3cC04Vmtxd1FxSU4?oc=5",
-   "date": "Fri, 11 Dec 2026 14:32:02 GMT",
-   "vu_le": "2026-12-11T14:50:37.384356+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "On Holding AG (ONON) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uVUdjcWZwNlhmQnJLWDItT09nODhGSFNRSDR6RGNpNzZDcW4tMUtiMDF3a1poVmhIWHppRldXYmlhX3B3NlFOSmZoSGJ3dnU1M3ZKNHhxTEY5S094ZEpZalhn?oc=5",
-   "date": "Fri, 11 Dec 2026 04:04:51 GMT",
-   "vu_le": "2026-12-11T14:50:37.384356+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "SK hynix Inc. (SKHY): Smart Money Sees an Opportunity in This Undervalued AI Semiconductor Stock - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeURZTkpqN0llemFVaVFScmRiZC00MW1JTnBRSnNzVEVPRmNlenZBVk5zeHppcEhzV2pXMXFfVS1vbThpakZ0N0ZQY2w2bjB4WFR3bUg2bU13QklId01RZS1ocDY4TjI3TVlFTHVaSTRiRVFDM0sxTnYzZVpObXB3NjQ4WmFtX0xCdFFvLUNneXlpUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 14:30:12 GMT",
-   "vu_le": "2026-12-11T14:50:37.384356+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nvidia’s $952 Billion Rally Fades as Markets Turn - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUk4M3N3YXFrRS01VHBkYUNlUnFHblNKM2lzWS03RHVEcWMxWU1hbm5zTE5GV1NrNXllOEFYdWUwdTdXZjEwSVBrQjZtMmVYaU94RGhuLUNOeXdWYlJleDNld3o0ME1TMk1KMk5CNUJTUXVBa0RjS3pWMm53U1doaXlrSTlWRDYyX0VCaDZDUnZneThGTmdBYnFYbEI4cW5KVXRsbA?oc=5",
-   "date": "Fri, 11 Dec 2026 11:41:46 GMT",
-   "vu_le": "2026-12-11T14:40:37.855100+00:00"
   }
  ],
  "erreurs": []
