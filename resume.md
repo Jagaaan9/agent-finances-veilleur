@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44220.51 EUR, jour 1.52 %, mois -33.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44169.44 EUR, jour 1.41 %, mois -33.76 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Prediction: Anthropic Will Become a $3 Trillion Company in 2027 - Yahoo Finance
+- [Intelligence artificielle] Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail
+- [Rachats et fusions] Affle 3i receives competing proposal for Perion acquisition, termination fee set - scanx.trade
+- [Petites valeurs en croissance] Broadcom: A Dividend Growth Machine Coming For Nvidia - Seeking Alpha
+- [Crypto] Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle - Yahoo Finance
+- [Crypto] Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked - Yahoo Finance
 - [Anthropic (FR)] OpenAI vise la Bourse en 2027 malgré ses objectifs manqués - Brief IA
 - [Chine et Asie] Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com
 - [Rachats et fusions] Exclusive: Turkey agrees to sell Russian S-400s to Indonesia in bid to secure US F-35s - Middle East Eye
@@ -458,9 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Capital One (COF) Stock May Be 46% Undervalued On Capital Returns - Yahoo Finance
 - [Crypto] Dogecoin price on Dec 12, 2026 at 1am EST Crypto Prediction Market - Robinhood
 - [Petites valeurs en croissance] Saba Capital Management, L.P. Adds to Gabelli Ellsworth Growth & Income Fund Ltd (ECF) -- Shares Look 42% Undervalued on GF Value - GuruFocus
-- [Petites valeurs en croissance] Mainova (DB:MNV6) Stock Could Be 15% Above Fair Value On Dividends - Yahoo Finance
-- [Crypto] Tom Lee Says He's 'Very Confident' On Bitcoin, Bets Crypto Will Beat Banks To Quantum-Proof Security - Yahoo Finance
-- [Intelligence artificielle] Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post
-- [Rachats et fusions] Destination XL urges shareholders to vote against merger with FullBeauty - TradingView
-- [Pays émergents] Why Nvidia, AMD, Intel stocks are rising premarket after Thursday’s steep sell-off - Invezz
-- [Crypto] Bitcoin forecast: quantum computing fears drag BTC to $50,000 - www.stonex.com

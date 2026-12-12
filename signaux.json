@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T12:30:35.930828+00:00",
+ "mis_a_jour": "2026-12-12T12:40:35.315284+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44220.51,
+   "prix": 44169.44,
    "devise": "EUR",
-   "jour_pct": 1.52,
-   "mois_pct": -33.68,
-   "volume": 40.311714,
-   "volume_relatif": 0.05,
+   "jour_pct": 1.41,
+   "mois_pct": -33.76,
+   "volume": 42.12130358,
+   "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3712,6 +3712,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Prediction: Anthropic Will Become a $3 Trillion Company in 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcXFVQUdlTzcxc3IwNHFZUHl6OTF4NVdKbFU4NU5yYThYbUhKaHVKN3RibUpJN1Fyejlqa0d4TDVEcVJpaGkwMjZRQkJiSVpfMXFEN0g4eWR6UHZiR2twTjc5VDNwZi0wUENWaWl0LWcybGVLdXIteTdodFVfZkctWmg5eWZTWlNkR3E0UFdkVi1kMm01bTZBMk5pOFRsZFFfYWpQSUN3?oc=5",
+   "date": "Fri, 11 Dec 2026 15:51:01 GMT",
+   "vu_le": "2026-12-12T12:40:35.315284+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmx5S3V3VkJISDlmUTg0MzNoZk12aWZfckw3OGU2MnZNQUZEcElOTW5CWXVHazYyczhGc3pEMmF6YzhPUUxCTmhLcUhzUGczMzh2RFd1QjlRTlByYUdtSzlfd3h4RFIwck5FdmdZTTlMbTlzd3BPS3cyLUFhUjF1MEQwU3lSOGgtVUtpLWU2QmpNS0xHS0RCRFVDOXlWQ0FVN2I0aWdyQ0Z3LUZVbXZEUURzSVhUQTZKeGoyQVlPZk9XTk44SmtXQXpkUVUtcU1kSVZqN0FUZ2V6VWxRZS0wOUphd0E?oc=5",
+   "date": "Sat, 12 Dec 2026 12:26:50 GMT",
+   "vu_le": "2026-12-12T12:40:35.315284+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Affle 3i receives competing proposal for Perion acquisition, termination fee set - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONldhZkg1SllwV3Y1MkhRRG1lWDZwZnIyUnVuRGRtVTJzZVpWZks2Q1V3V2dGd3kwaG5jdzA0UGIwUFBlczF4TTFid193LVZjWlFhcUJoUUpKOVZxVkpqV0V4TFVfVlo0R0ZGMGE1OFMyTDVwNmpHWXRZNmxma2FwelhsNW9SU3RlTG5nMFNPV2E4NHRwSzU0SUQxeHpMUDhqdk1NSWJMTG5rU0pVXzRiZ3ZBbVd2LUZwRWlJaTJMOG1nZw?oc=5",
+   "date": "Sat, 12 Dec 2026 12:38:42 GMT",
+   "vu_le": "2026-12-12T12:40:35.315284+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Broadcom: A Dividend Growth Machine Coming For Nvidia - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVU0eXRDZFBpQmhSU2kySGd4dktQdnBhY0tDQ01PMzJqSjhlOUg2YXFob3JKSkpxVE5JR3psZGFWejZZc3R1WndlcUQ5NlJacFhsVjI4cVlQaG9DTHM5V3NxV2o5Tl9pQkJNajhuV1phaThlMzhZRnBlS0Q4TlhwVUVYak9PemEyMlQyZXpBdkQtZ2tKWmc?oc=5",
+   "date": "Sat, 12 Dec 2026 09:22:08 GMT",
+   "vu_le": "2026-12-12T12:40:35.315284+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZExiV2pXY0NSVEs0Sjl4dEV1VXQ1MVZwSXR3Y3h6QmdaelpDb0JsdDV0TVdfSUdIZzBmdGxmRFZoNUpyNURueGFQTXhobTBVcHNUUmdlczlwUUhoQ3RmYTE1ZjV6dzhCZ2tlMUhaN2lvVUk1ODZmbHFQdGJJZklJUE5qbDR4ZE1WbkxKeEp6M1VCTzJoZmFpendPOA?oc=5",
+   "date": "Sat, 12 Dec 2026 11:55:00 GMT",
+   "vu_le": "2026-12-12T12:40:35.315284+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHJ4Y3NLSmpSamJ2V0NkQnUwXzBCTmNrMVV6U2h3MVVxemJyTG8zMk00VC0zcW5tbWZvM1Y1UmNTQ0g0Rm11NnlxeWloaDVmY05va25XY1NfX3RKcXFtN2NKbGpZSUQtNjdJRk02dHNmVFE2LUtRcmQxeHZ1QUROOTktek5LMnM3bkt1NXZZMUdVbkUwM1BfMEpGMU91RHN4MnMwUzhB?oc=5",
+   "date": "Sat, 12 Dec 2026 11:50:51 GMT",
+   "vu_le": "2026-12-12T12:40:35.315284+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "OpenAI vise la Bourse en 2027 malgré ses objectifs manqués - Brief IA",
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRkM2NGlqR18takVRT1lsTWJBZFNYbHU5cm5jc1prRU5JM3NMLTZ6SHNrZmNoN2JId3l2MnRBWV9zV1FodWxIbFc1Ujk5Qy1Xd1k5bks4VDd3dkhwSHJER1dmSDhxdHZkWWZwVjMtd092MTR4VWd6REtPTk5GOThzZUtfQktRaldfbVFwbTNqUzVhOEE?oc=5",
@@ -6467,48 +6509,6 @@
    "titre": "La demande pour l’introduction en bourse d’Anthropic atteint six fois l’offre disponible - Investing.com France",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQa3Z1VEliVkN0c3h2WFhzdU5DLVk5M1RZVW1VbUhLY1BnWVUzZE5nWHJXcWxTZms4bXlMNHJqT1VfNjVjLVFLWmF5Sk90TV9XbjEyV0RVZS1NbVhEaVVjdURkR0kxUGRkWV9yRkdqS29uNmIzRkV4V1B5aGliVXhfYmlOai1rLUh2UFkzNHNDV25vVGE3YTBoSmt4aFpHeTZqZndpM0hydzNQbC1WQVNDOFZSS3l6Umk0MUdfMmJyOHF2RkpCZ0Z5eEJPM21sNmpXWHY0M1pCS0g?oc=5",
    "date": "Fri, 11 Dec 2026 07:16:15 GMT",
-   "vu_le": "2026-12-11T20:30:36.397757+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "N4 Group s’introduit en Bourse sur Euronext Growth Paris - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNM0lkNkFQbFUxYUstYzYwbTNJckdPTkR4bmRick9TTU1oTVcwaUFKNjByRWVFN09DejRnVTA2SEtCR2JiSnowS1Nfc3NIR1FaMW9nSUlEODVaNFZ2ZEdMOFozTXQ3V0xYcmZHUEplYXZQRElqOTBNWm5LQVQxVkFDSEhYYzJJeHZrbU1xeURTUTBTTjhqUWdOVlF6QXB1X2tTNmkzS3ZRMHBmeDhrRjdXQ0ZxMlpJckJfY3FwQ3loMlFsN2syd3AtQ1ZJaEFEZF9iUUkyMmNFempacGZiZ2NjOGZUY25DcGFLdTQwd1ZZRFZJVkwtd2ZRbUNpRXJVV21NR0U3c1RpTmI?oc=5",
-   "date": "Fri, 11 Dec 2026 17:31:00 GMT",
-   "vu_le": "2026-12-11T20:30:36.397757+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "VEOLIA Cours Action VIE, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3X2xHSUdDQmNGajdkdTRNUXZFZU5tTGpDcnFUU2p1S2JucGVpYVFrbTNuSk1Vc2hiYkx5VjJlZU9yYnZVVThpT2o1NG01NGxfR1E?oc=5",
-   "date": "Fri, 11 Dec 2026 19:22:59 GMT",
-   "vu_le": "2026-12-11T20:30:36.397757+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Lisa Cook, de la Fed, estime que la Fed n'est pas allée assez loin en matière de taux d'intérêt et que deux ou trois hausses supplémentaires sont envisageables - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zMlJTSm05a21Xek0zaEYyYUpJbVFHUDJMMTgxSmRQbFFjeTg4NHp1a1k1Y0N3eExpaDhwZDhJeklCRzNJbERjcERSUWI3Y085c1VlYzNONXVNV21ESFdtWGQxZnBHTl9JWXZBUGRtWjhaMUxJbjNB?oc=5",
-   "date": "Fri, 11 Dec 2026 20:13:01 GMT",
-   "vu_le": "2026-12-11T20:30:36.397757+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "UBS expects Hang Seng Index to rebound to 26,000 next year; Hong Kong IPO fundraising to rank among global top three - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOWo5b0g1ekZycU9QVDFUODhRY0VmSkdkclBrUVFwdHJCeUd5b2FWVVlkaE5OYWVRSm1SUHpPSGRpRDEwNGZHSlA4UmpyNXJlMUxlMzNiUzd2WHRBMDhIZWlKeWFZbG45ZVNhQ0NSS19XSXpwTk50OXJZUDBoVFJCVVdyNVVsX1NCVXJXS0Q2VUcyX1Q4eENzdWY1dXZ5UFk?oc=5",
-   "date": "Fri, 11 Dec 2026 09:52:50 GMT",
-   "vu_le": "2026-12-11T20:30:36.397757+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Cable One surges after it tries to avert default with $10M interest payment; can proceed with Mega Broadband (update) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOUtjem5QNVA4TnpFZ2hkOHh1M0xwSjVoVmg3eVd3T0x0bjhmem1WdGFNUi1SMVgyN0s3NlA1S2s1c09kRDBuNXpqZERVV3MwSHFEclVDVnpCcDFuRDZrZnUyQ0xnUVcwODBlWlZFZ21vVGc5ZHYxa01rV2d2eVUxOHI3bThtc0lvbWtJUGJJVWZSYnBUY21NbnBYS0pENzFYVG5jVlhJeGRfVUhnVFdfdGZB?oc=5",
-   "date": "Fri, 11 Dec 2026 17:23:12 GMT",
-   "vu_le": "2026-12-11T20:30:36.397757+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVktueENVQ19VSDc5TGxVWVdmZE5nbEFFODUtaE1uM284Q0s1ZFVLMkoxd2hyeFF2VDBSSGFuRDlGcklkRTdUVFYwQTVEVEZVNFdkZThWdXViYThfOXNnRjhoVl82R08yMHhyNjVFZmFQQWRpTjVoaDhnRGZpR2tuQ2tLUjVHbDR0M29WbWFEQ0VLQjBldWpwX2VnaFlDcnZJQlBIcmhUT2QzaXd0dE9XTE1QeHYtVzZUU3lDbkowR0F1VnBtdlZ1QWNfODlLbXZaU1FiSU5GODJLR1hPeGUxT0ROdEFTQndkcnVHM0hDQjdkU3doVVlLWk1NeXI5dFdE?oc=5",
-   "date": "Fri, 11 Dec 2026 19:29:53 GMT",
    "vu_le": "2026-12-11T20:30:36.397757+00:00"
   }
  ],
