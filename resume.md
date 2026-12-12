@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44405.85 EUR, jour 1.95 %, mois -33.41 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44498.04 EUR, jour 2.16 %, mois -33.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,15 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock markets rally in early trade on foreign fund inflows, easing crude oil prices - DD News
+- [Marchés mondiaux] Wall Street ends volatile week higher as tech stocks rebound, oil prices slump - CNBC TV18
+- [Marchés mondiaux] F&O Talk: 26,150 is the immediate hurdle for Nifty, says Sudeep Shah; gives Swiggy, Eternal, and 5 stocks - The Economic Times
+- [Bourse de Paris et Europe] Klea Holding développe sa filiale pharmaceutique en Irak - Bourse Direct
+- [Banques centrales et taux] Les investisseurs ont injecté 769 millions de dollars dans l’ETF Bitcoin de Fidelity avant la hausse des taux de la Fed - Yahoo Finance France
+- [Banques centrales et taux] Le cours mondial du cuivre touche son plus bas niveau depuis deux semaines - IDNFinancials
+- [Chine et Asie] OpenAI Sets up First Subsidiary in Mainland China: Is ChatGPT Coming? - Tempo.co English
+- [Défense, énergie, matières premières] Jefferies Cut Its AeroVironment Target After a Record Quarter. It Still Sees 29% Upside - TIKR.com
+- [Crypto] Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - Yahoo! Finance Canada
 - [Anthropic (FR)] Plaid : une introduction en Bourse à 15 milliards de dollars en 2027 ? Les dessous du pari sur l’open banking - www.leconseilpatrimoine.fr
 - [Marchés mondiaux] SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail
 - [Marchés mondiaux] The stock market is losing its most important asset. Investors should be worried. - Yahoo Finance
@@ -455,12 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Energy Stocks Slide, Airlines Rally as Growth Concerns Hit Oil - Bloomberg.com
 - [Marchés mondiaux] Dow Jones, S&P 500 and Nasdaq Forecast: Is the Santa Claus Rally in Trouble? - Coinpaper
 - [Bourse de Paris et Europe] EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama
-- [Chine et Asie] NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Pays émergents] Brazil Leads Opposition To Trump’s Energy And Trade Proposals Ahead Of G20 Summit - Arise News
-- [Défense, énergie, matières premières] Best Defense Stocks To Keep An Eye On - December 12th - MarketBeat
-- [Défense, énergie, matières premières] Cybersecurity stocks surge on bets that AI will drive up defence spending - Traders Union
-- [Crypto] Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - FOREX.com
-- [Crypto] Bitcoin $45,000 Dip Odds Hit 64% on Polymarket After a Near Miss and a Cryptography Scare - shattered.io
-- [Anthropic] Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry - Yahoo Finance
-- [Anthropic (FR)] Anthropic entrera au Nasdaq 100 le 21 décembre - Brief IA
-- [Marchés mondiaux] Euro-area investors face EUR 1.4tn loss in a 30% US equity sell-off - CEO Magazyn
