@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T05:10:36.290954+00:00",
+ "mis_a_jour": "2026-12-12T05:20:36.179137+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44199.05,
+   "prix": 44079.3,
    "devise": "EUR",
-   "jour_pct": 1.47,
-   "mois_pct": -33.72,
-   "volume": 17.28929474,
+   "jour_pct": 1.2,
+   "mois_pct": -33.9,
+   "volume": 17.36628247,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,20 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris emportée par l'aversion pour le risque... - Fortuneo",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdlItWXNhV2dLalhZM3pTcEF3YndnSndTdDMwdC1TZWpQR1l2VUxvdUllVzhnTm5QanpDLVhBM2hsZ2RGQlpxVHdwVUpvaFA5eUpRajJ2SWtRRDNxOENMdUhvUE9IamdvQVdOMlNfSExtS3A4ei1fN1NfN0NpZU9haTBwcVY5SUxUc2V3OWZtSEt2ekRXT0o3TFJOR2daYi1NWnA1WmVB0gGrAUFVX3lxTE1FVU9oVGw5NVR6N3RmSGFjTWZWZU5Sb1EyS2NLaU1udTFpTWxYVlExT0Z5RlRLaDRkV05wQUVwMXpCMWFjMy13cUFVMHN6WUx4TnM2cklwYy1fcXN1UWJVekhzNW9ZM3poWjBvdjlLNmhtTVRoZ0ZORlNxQjVubVFlYUstX1lQYkJWQ1pSaUxLVTJId1pjcmhLam1IX3ZDRnhHVkhGMEZUM181dw?oc=5",
+   "date": "Fri, 11 Dec 2026 08:48:00 GMT",
+   "vu_le": "2026-12-12T05:20:36.179137+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese institute accused of spying funded global research, review finds - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeTBzc1M1Nkw0eXEtZ2h2cExqWjE2enRwblAteklTaFo1UjBoZXoyQlhYZmMtUEs1S0k3bkl1OUhabHVPSWFTdkV0dnUxUGVISkRsZlgwa3RiVHhkR0VacVZWaVpucUZvOXRMMFNrM2dmRWVyY2JFWERSTXkxNVdaanplXzczVXFFejJVaVIyT080dlZzMzdUcEtiVQ?oc=5",
+   "date": "Fri, 11 Dec 2026 06:35:57 GMT",
+   "vu_le": "2026-12-12T05:20:36.179137+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Nasdaq Adds Anthropic, General Motors, Hilton, Kimberly-Clark, and Medline to Nasdaq-100 - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa1M2Q0piOElQcDExQjNEU2ZJMHZKaGlnSU5SYUxNdng4eDNyWVFacUJON0c2WFhGSzRIZDBCQ2VSUkhrM3BzYko0M2JfNVo1UFBxVEJsOFNleVFSZ2JVajBOZVV4ZmpGZWgyZEpHM3RVXzlSeE5SYS1QQVI0dDVpTjYtM1BSSDZZV3lYcFB6MWNqa3kwSlJYbnYzbENPdG93YTRJTDBiQUFvQ1VhX0d6c1gyVEVRZmxOUnpIWWN0dmEwSXBlT0hhbzlVemFmQU9yclo1cE1WQm84UUp1Nkdn?oc=5",
@@ -6495,20 +6509,6 @@
    "titre": "L'or hésite après le tour de vis de la Fed, la volatilité proche de celle de 2008 - ABC Bourse",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYkE1MlNpN09kLW9KTnRzdnN6MEZyaUE4R1phQ2tqSW5CeGlMdVBuQ0pPT0tFb1JFUzhucUpYOWdtdDBTazZaNGhBWXk2SUhQcHBpYzVodzAwLU5Yb2d2cF9kaTh2bmVzRmtKYnAzU3UzeGRpYUVKVFhSaUt3U0J1WVo2MWtEZWZaN0JLeVA3eno0ekZyczVSTmR3TTdtYlROTEdCZXJPZDdTSXFTVG52ZjZLZmpvYnV5eXd3dg?oc=5",
    "date": "Fri, 11 Dec 2026 14:55:52 GMT",
-   "vu_le": "2026-12-11T15:00:42.390543+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les fonds d'actions mondiaux enregistrent de nouvelles sorties de capitaux en raison des inquiétudes liées à l'IA et des anticipations de hausse des taux de la Fed - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WSDItemUtMWZZY1hQUTNfeWt6RVo1WlZzQ1lQaEdRa2JyTzhSZ1BZbmdWODByOC1WdDU4VVR5NzQ2MGN6dXdxaDhmRTJoTVM1TXNVcE1KRmNuaS02MVU4ZFhnakVkSUl5ZkRSRXg3S251dC1CYUk4?oc=5",
-   "date": "Fri, 11 Dec 2026 11:01:36 GMT",
-   "vu_le": "2026-12-11T15:00:42.390543+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia stock slips as chip sector attempts to stabalize - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWs5MEkyVVBOdU1DUVJxU3J5NGl1ZE9zMXJYcndRQVloeXZwRzB4cWJkQXhDMmFBZGZfTDhlNXdoUm5kWVJuY3MyY2hwVl9NZVY1bHNXSHl6cTh1RWdLZVAzREtjcXozcTRFQlVQY0c4UzQ1UmhyRTlqT3o4MnZ3aHpRcnYwYmF0REpGampOb0NOMGkzMklIVDAyS2hReVE3aTNRMl9xdFc0SXRvRVVHajRn?oc=5",
-   "date": "Fri, 11 Dec 2026 14:41:06 GMT",
    "vu_le": "2026-12-11T15:00:42.390543+00:00"
   }
  ],

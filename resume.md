@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44199.05 EUR, jour 1.47 %, mois -33.72 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44079.3 EUR, jour 1.2 %, mois -33.9 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,8 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] La Bourse de Paris emportée par l'aversion pour le risque... - Fortuneo
+- [Chine et Asie] Chinese institute accused of spying funded global research, review finds - China Labour Bulletin
 - [Anthropic (FR)] Nasdaq Adds Anthropic, General Motors, Hilton, Kimberly-Clark, and Medline to Nasdaq-100 - TradingView
 - [Chine et Asie] Canada household debt-to-income ratio rises to 175.6% in Q3 - China Labour Bulletin
 - [Rachats et fusions] Sun Pharma completes Organon acquisition; White & Case, Freshfields, AZB, Sullivan & Cromwell and CAM advise - ETLegalWorld
@@ -459,6 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Fed, IA, inflation... les ingrédients d'une séance indigeste - Bourse Direct
 - [Banques centrales et taux] UBS sees further Fed tightening in 2027 as inflation pressures persist - TradingView
 - [Intelligence artificielle] Wall Street halts sell-off as oil falls, AI stocks recover - thebusinessjournal.com
-- [Résultats d'entreprises] Columbia Sportswear (COLM) Stock Looks Reasonable As It Sits 16% Below Fair Value - Yahoo Finance
-- [Anthropic] Anthropic's $2.3 Billion Gift to US Kids Differs From SpaceX's in One Costly Way - BeInCrypto
-- [Bourse de Paris et Europe] Petite
+- [Résultats d'entreprises] Columbia Sportswear (COLM) S
