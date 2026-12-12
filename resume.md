@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43882.08 EUR, jour 0.75 %, mois -34.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43812.17 EUR, jour 0.59 %, mois -34.3 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -31,7 +31,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : plus fortes baisses :
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -62.25 %, mois 9.2 %, prix 0.5021 USD, capi 273200164, PER None, volume x2.57 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.88 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.89 la normale
 - SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour -31.66 %, mois -19.71 %, prix 0.6014 USD, capi 323989229.58101, PER None, volume x0.68 la normale
 - Johnson Outdoors Inc. Class A (NASDAQ:JOUT, secteur Consumer Durables) jour -27.8 %, mois -36.25 %, prix 30.375 USD, capi 314992006.991324, PER None, volume x5.82 la normale
 - RH (NYSE:RH, secteur Retail Trade) jour -22.61 %, mois -51.75 %, prix 64.46 USD, capi 1220431434.4723253, PER 19.1, volume x5.84 la normale
@@ -270,7 +270,7 @@ POSITIONS ET INDICES :
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour -0.66 %, mois 251.46 %, prix 6.01 USD, capi 679947026.2214876, PER None, volume x16.15 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 0.73 %, mois 133.9 %, prix 2.76 USD, capi 723920426.1897808, PER None, volume x8.33 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0 %, mois 131.39 %, prix 253 USD, capi 13460141624, PER 106.1, volume x0.91 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.88 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.89 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.86 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -0.59 %, mois 121.71 %, prix 3.37 USD, capi 782041571.7286136, PER None, volume x0.38 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 8.99 %, mois 108.27 %, prix 1.94 USD, capi 508051878.8876404, PER None, volume x1.9 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] US Stock Index Futures Drop as AI Selloff Extends Into Friday - Bloomberg
+- [Crypto] XRP price at Dec 11, 2026 at 9pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Goldman Sachs Scraps Bitcoin ETF - PYMNTS.com
+- [Crypto] Institutional crypto investment: dollar liquidity sets the pace - 21Shares
 - [Anthropic (FR)] Nasdaq ajoute Anthropic, General Motors, Hilton, Kimberly-Clark et Medline à l’indice Nasdaq-100 et en retire Alnylam, CoreWeave et Dexcom - Zonebourse Suisse
 - [Marchés mondiaux] "Markets hate uncertainty." Should investors expect a Santa Claus rally? - Oninvest
 - [Petites valeurs en croissance] Slate Path Capital LP Adds 16.8 Million Cleveland-Cliffs Inc (CLF) Shares -- Stock Looks 10% Undervalued on GF Value - GuruFocus
@@ -452,7 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Docusign (NASDAQ:DOCU) Signs Off On A Beat And Hits A Fresh Annual High - Kalkine Media
 - [Crypto] AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 - CoinDesk
 - [Anthropic (FR)] Nscale suspend un data center géant dédié à Anthropic L'arrêt du chantier révèle les difficultés de financement qui fragilisent les fournisseurs de cloud dédiés à l'IA, et plusieurs valeurs du secteur en Bourse en pâtissent dans son sillage. Nscale - Bourse Direct
-- [Anthropic (FR)] La demande pour l’introduction en bourse d’Anthropic atteint six fois l’offre disponible - Investing.com France
-- [Bourse de Paris et Europe] N4 Group s’introduit en Bourse sur Euronext Growth Paris - Bourse Direct
-- [Bourse de Paris et Europe] VEOLIA Cours Action VIE, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et
+- [Anthropic (FR)] La demande pour
