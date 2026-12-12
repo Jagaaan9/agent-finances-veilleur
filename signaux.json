@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T21:40:36.863745+00:00",
+ "mis_a_jour": "2026-12-12T21:50:36.521412+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44505.39,
+   "prix": 44561.65,
    "devise": "EUR",
-   "jour_pct": 2.18,
-   "mois_pct": -33.26,
-   "volume": 99.08083853,
-   "volume_relatif": 0.13,
+   "jour_pct": 2.31,
+   "mois_pct": -33.17,
+   "volume": 99.44950514,
+   "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Tech Stocks Drive Wall Street Gains As Oil Tumbles: Markets Wrap - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDFtM1NYcWdDZmhabWc4VnJLQlY2ZzAyTFV4ejRrdDVFVXR4MThFRUR1a0V1RkxWR21vSmxtSXh3NzM0T2NEdUN3a0Uwenh6TXozdllqLUdudnJjYWxzdy1TTlU4cWFOMzJMUlBiNWVhdGNPazlOQ0dmVXEyQmRtZ19mX2RjeDFMdGtiV0FVM3JWb2hmNkN5dEM1eUUyTWtHOTgyM2hGYjlHMVnSAbMBQVVfeXFMTld0V3p3dlJnbmgtT3JsTFBqWFpjcTBSeFBMTE9xVHdXd29JVlZLZWloVzY2b1d3LWlIcENUZF9fYzdGc1BTQ3VDS3VVUXBkV1pSdm9DYlNkYW9ZbklsbkhwTGZRNzZNdnFJRU5FOHFoc1RrSmU3a3lyQ09MR2ZkeGNCbjl6eDhDTnpnbm1FNWZLQ0FFOU5oVS1zUWw2Vm85S3ktaC1GMzdNLXQ2Y2owWVJ6c3M?oc=5",
+   "date": "Sat, 12 Dec 2026 01:11:25 GMT",
+   "vu_le": "2026-12-12T21:50:36.521412+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Qui contrôle les entreprises françaises ? Le point en 2026 - Revue économique de France",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XZGpXQXRqdXZFMVhHZU1MQzB0cTJRQ3gyVWF1WnRfMzJFZHNPWTJqSlNLZFBQdmlQNUxnYmVHWVRCY2xralBGSVJ4bEt0ME5iRnVCczNHcS02YTE3OHRNNENB?oc=5",
+   "date": "Sat, 12 Dec 2026 09:07:17 GMT",
+   "vu_le": "2026-12-12T21:50:36.521412+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "«Le yen est moins vulnérable que par le passé face au resserrement monétaire américain» - L'Agefi",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkFwY1NNU0IxZUlGdE5QVUNQYWtzQUxXSGlnWVhud05fQTZjZ3hOVTZnU1htTHlLR2g3Y2gyczFOMzhDRUZwczVPNVJ2Q1F1TVZBdVRTZ2F1ZnBIOWJLMS15bUZWWnBkaEpQd3J2UDMwS08yc2VZczBLWmpPbjdZX1FlUDRwdlJ1VDVBd2VIUHZIVVhUMEFEVlFVN2JqdXRybUNPUGdhVVFjcmxhcFlQY0FlU005bkxPTHU2SDEzX3VuTkpIdFZn?oc=5",
+   "date": "Sat, 12 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-12T21:50:36.521412+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Which Cryptos Could Be the Biggest Winners in 2027? Here Are 5 Cryptos With the Potential for Huge Gains - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWG5tZGJBSDQ3QjBLSi14TXVJZmNiYVNVTjc4Mnk4TXRVNlpxclAxVkhpQWhxMDlTeUhUYnlEZ0xHVVRab1pCWFRLa2pBMU1mWDQ4RWtpR1lLQmJIZll2ZlFaa0Vpa2xvOTNQckhBeWdtdFVjS2dBUmpITjJ6clZNYWVZcEZZalZYeFpQSWI4Ry15bE5ZbU52YS0xWTQ5ZkJpUU4yNWVkaU5LaTRMWTZmcjh5ZTBXUktnNzA4c0llWk51QU5jZ1dhbUtYV2pmMGVBZnZZRTVxQm5CTEJwaHljbmZxckxQdlh5MmZQQ3FXWVJYOGNY?oc=5",
+   "date": "Sat, 12 Dec 2026 21:47:00 GMT",
+   "vu_le": "2026-12-12T21:50:36.521412+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMHlLVkcxUVJ4cWlPb2ktRFBXaXhmMkZNMUg1U2pJVkcwSkxtYlZZUVB6cVR4bmVRZ1dpR3lhTFNINzljN1M3NHRiV25VWkpObHUwTzJpUDBBNGNjTEJXcmxQR0wtVXV6M1JTZEZoQ1hsZWtQSUtjdC1zUkhaV2JCM0NGQWN1VGQtZ1FydHAxMEhvTXB4Tm15NS1hTzliX0F5MUZFRjRHNUp0MHczUmFHRUNBZnc5R3BNTmFUMXFPcjFROWo1WmxTdE4yRS0zaE5WUFZiX3BaalNFNFhMNlpuTFhZZE9oODJmV0HSAe8BQVVfeXFMUDkwSF9JUWFlZExNV2pqT05HckcySVF4Ujc2cWhVMDJ4eEgyOW9nemhxTHNwLWE1RTJvdmdCWEcyTVdGTjdvOUZuZ2dOcGVtZGVCUWpveVROSFkxT2Zuam5NRVFhRWVqWkd3b0ZPZ1FSRmEtU0NfMmI2NWwxSUozdlpxaFYtcDdzRkUzTVBNUURTUUR2N0xycnNXS3Q2aEd3T1JpTEtJNncySlZaUXZKNnpqam9kQnR3XzhYaFVkZGRrTS1zMU8tTzloNEw0UDgxelhyLWxoVDhPUG1od3k2Z2Q5WWVkcWw0VG5qZW44NVU?oc=5",
    "date": "Fri, 11 Dec 2026 12:33:02 GMT",
    "vu_le": "2026-12-12T10:00:38.149003+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Citigroup injects record $2.4 billion into India operations - ETCFO.com",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPT1N2R3ZkdlU0bjNrYm93Y29lUEg3c1ZUTjZUMG4tRGpzckdEMnVMVi1KdmtXU0tid3JhRkxSWXZRSkpBNWZhbXhZcTNaOURGVVpWMFQ5czR2N0t2Z2RucDVxTTI1dUVIR0NsLTZWQXNlNVdaLXg1WjVQcVdHb3JnLTVOVjY4MXNCQzZ1MjhrVWV5SVhTN293MzJjZG9EY2NQdFZBT0VtaVNja0JXXzFoT2hrTTQwS3FraW83aHVqMXc1Tmpxc3pTV2NZVU1mY2_SAdQBQVVfeXFMT1ZVZlNWa3lLanVtNGdMMFVIUXhnaTlvOGNNOENvLUwtSVZLaXpZenBqajl6dTRKQ1RBM2VvOTc3TnR3aHNNd1lXYnRHVDZxVlUydDJkRExOWjBRanpTOERGYTNGTWI2aGVMZEwybGZwYlVrWmYxSXgxNlZkbXo3Y3BlNDEySG54ekVrVXl3OXFBbHVfbEdybFJ1VDdPMEJCVHlOWUw4Yy1aR05wN0UtVmRNRlhxb3pvM1lfMzEyZ0R1S052Zndsc0VaVVBKX0pBZUYyRnc?oc=5",
-   "date": "Sat, 12 Dec 2026 06:25:35 GMT",
-   "vu_le": "2026-12-12T10:00:38.149003+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You) - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGRlVmdUS29fQk4zcWdvVVBQQ3U2bW9LaFFaY1dhUW40UTBrR01GNUxtZlRETnZOdEk3dHJ3Y0VobDROcTUwVmx5UDJ2bUNlMkJFYVoyc2JTNXR6UkRKcHFmN25Qa3czSGtCMEJfMzFnNWYxVEpwRlAzSUQwdU16OTNlSzFlTGptd2Z6YXZESHRwREZOVjBhaTA0ZGtRVlk?oc=5",
-   "date": "Fri, 11 Dec 2026 10:26:01 GMT",
-   "vu_le": "2026-12-12T09:50:35.386754+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Countdown Begins for Anthropic's IPO Next Week - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVZneEtrOWdWb2x6VjJHd19iajBXQ1BvVmVOMHRYYjlfb2F2bzFWUUhDSENCeE9yT0s0bjEwZlZzaV8yVmdzMVhsYTdIU2REVFBvYldYQW1nOUZsMHhrQmJ1MmpLOTVjMDFWMm44WWNlWG52cjVMaWNCa2RoaDRvZHAwb2pOeVFhazN3eXZxZkpmTUNhWUZrd2ZzbE9EcWxo?oc=5",
-   "date": "Fri, 11 Dec 2026 10:10:00 GMT",
-   "vu_le": "2026-12-12T09:50:35.386754+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "HESAI-W (02525.HK) Repurchases Shares in US and Hong Kong on Thu and Fri, Involving USD2.21 million and HKD3.82 million Respectively - AAstocks",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQVA1QjZ1ZTdYMjgyQWFJMllPSVBlclpRSlp3VEh6Q2lzYjBhNVR0NUZxb1M1S3BzNDEwTFRmbmhuM25qSnc3TzZwalBqWnRtdHB6RENqNk1Eang3eEQyZWZ0SENmRzJTWGxRd1htMTdZbXNtYWZBZVZQcWZJUzZqcERKNXU?oc=5",
-   "date": "Fri, 11 Dec 2026 10:21:00 GMT",
-   "vu_le": "2026-12-12T09:50:35.386754+00:00"
   }
  ],
  "erreurs": []
