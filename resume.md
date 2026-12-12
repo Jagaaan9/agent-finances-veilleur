@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44103.07 EUR, jour 1.25 %, mois -33.86 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44167.91 EUR, jour 1.4 %, mois -33.76 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos
+- [Chine et Asie] Facing U.S. restrictions, Beijing’s AI sector turns to a familiar label: Made in China - NBC News
+- [Pays émergents] Fed hike: domestic buyers, resilient consumption, solid growth to cushion Indian markets - Telangana Today
+- [Pays émergents] Sensex Surges 765 Points, Nifty Tops 25,900 as Auto and Banking Stocks Rally - INDIA New England News
+- [Défense, énergie, matières premières] Want Dependable Retirement Dividend Income? 4 Industrial Stocks Backed by Missile Contracts, Freight Rail and Trash Collection - 24/7 Wall St.
+- [Crypto] Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis - Yahoo Finance
 - [Marchés mondiaux] Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips - Yahoo Finance
 - [Crypto] Robert Kiyosaki Sells All Crypto: Lessons For Indian Investors - Howl.Link
 - [Crypto] Breaking Bitcoin requires computing power that doesn’t exist yet - Yahoo Finance
@@ -456,11 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Hugging Face CEO: Anthropic Went “From Zero to $1.3 Trillion in Six Years.” That’s His Warning on AI Power - TIKR.com
 - [Anthropic] Xlence prepares for Anthropic’s anticipated IPO - investingLive
 - [Intelligence artificielle] Nvidia Shifts to AI Chip Rentals, Balancing Revenue and Risk - Global Banking & Finance Review
-- [Rachats et fusions] Starlink AI Signs $250M Merger Deal With Spider Digital - StockTitan
-- [Petites valeurs en croissance] Weekly Markets Wrap: Stocks Lose 3.27% as Energy and Utilities Fall - Morningstar
-- [Petites valeurs en croissance] Bank of America (BAC) Stock Still Looks Reasonable Following Its 43% Run - Yahoo Finance
-- [Crypto] Bitcoin Price Drops Below $46K as Analysts Warn of Another Move Lower - Bitcoin News
-- [Marchés mondiaux] Here’s what Wall Street is saying about the stock selloff - Crain's New York Business
-- [Marchés mondiaux] Wall Street’s Hopes For a December Rally Fade With the Winter Sunlight... - Barron's
-- [Crypto] Inverse Cramer Strikes Again? Bitcoin Traders Fear the Worst After His Buy Call - BeInCrypto
-- [Anthropic] Anthropic co-founder Tom Brown is giving kids a piece of the AI boom - TechCrunch
+- [Rachats et fusions] Starlink AI Signs $250M Merger Deal

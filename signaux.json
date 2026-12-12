@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T04:40:40.294950+00:00",
+ "mis_a_jour": "2026-12-12T04:50:35.728947+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44103.07,
+   "prix": 44167.91,
    "devise": "EUR",
-   "jour_pct": 1.25,
-   "mois_pct": -33.86,
-   "volume": 16.97898077,
+   "jour_pct": 1.4,
+   "mois_pct": -33.76,
+   "volume": 17.05074725,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
+   "date": "Fri, 11 Dec 2026 13:45:50 GMT",
+   "vu_le": "2026-12-12T04:50:35.728947+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Facing U.S. restrictions, Beijing’s AI sector turns to a familiar label: Made in China - NBC News",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQejBsSVN3V0s2WE5lM2d5ZUNWNFAybkRQb2dmZDg5NHVjV3NPWVBKZkRPRXdmTTRlSTNkclVOOUNuanNZUU5uY2t4dlF0Rnl2X2FoZHFtaXpfN0tjdkhRNklUeUpma0I4c25sWUhVSjdrNHFvSDJhVnltQmpOT28wazZkSW1Xbk1rRmFha1ZLX0tNRGkyU3IwRndPU0RIQThZTkRQVEZlcGZEcnZFdUFtUTBEQkg?oc=5",
+   "date": "Fri, 11 Dec 2026 18:00:41 GMT",
+   "vu_le": "2026-12-12T04:50:35.728947+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Fed hike: domestic buyers, resilient consumption, solid growth to cushion Indian markets - Telangana Today",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1INjh2TUtrRkkzQW1za0ZURHRoRU9GWkRuaWVNUDZhSGh1b0xRdEkwTnVCbXJoZXNoMVZEbHlGc2JWeEZKenRJdFBtRHdVY1o4TnJlX2hZQ0o0WUVMT1cxejdPZ1d1YnVrQV9Kb0V0SQ?oc=5",
+   "date": "Sat, 12 Dec 2026 04:47:08 GMT",
+   "vu_le": "2026-12-12T04:50:35.728947+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Sensex Surges 765 Points, Nifty Tops 25,900 as Auto and Banking Stocks Rally - INDIA New England News",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObzZOWG4wM01qal9DckxkWUNXa01TTDJjcktCbFRJQlBJaE01eVJRbjVlLTMwQTZRSk5UakJLZmotRUhoUFFTZ2tjdi1jQWdkZGdXUlF1WmlMYjZxRUZqYnFkT09TTnp0VE9BdktKYkNod2xudkNFMXhLMWF3MzJibnltQklBaDU5ZG5IZndfeVRzQm1fYUx0c3RRRHlPRHBrVkdfSXpR?oc=5",
+   "date": "Fri, 11 Dec 2026 16:13:22 GMT",
+   "vu_le": "2026-12-12T04:50:35.728947+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Want Dependable Retirement Dividend Income? 4 Industrial Stocks Backed by Missile Contracts, Freight Rail and Trash Collection - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUXdwN294UC10WjkyZXA2bFRZazZVTW51Z2Z3MGRialg0YkhLT1drVHpVUWU3QVlrZTdiSVJJSTcxcjJDM29ubHZId3NHUTZUajQxNms0S3hfX1hZYmI0Z0RiUUQyZEFkaWR0bVpKZHM0dmJjQjE2WFA5R0t2SFdUMHU3dHpDaFlkSXJHT0FLaDlWZHhFODBHWmNzTXdSRW1Jc09WRGUzYXBGcjlTQ09qSTdlNlFrcDJDVWtEbTFWSExDenMzNV9yV2xyNkpSeDhWS3FIRHJ0NGVRSy1qV2VOUjdNTXNJN3dXNEN3WWpacWdsSFN4TXRmX0Jhci1QNS1Wc2x6bF9BejE0ZDZzOS02d3l6ckFudVpEbHVBNV90VktzTkhfMVV6SzhySQ?oc=5",
+   "date": "Fri, 11 Dec 2026 20:37:00 GMT",
+   "vu_le": "2026-12-12T04:50:35.728947+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZW5tNHdJX21oTzlKS1JEOFFNdDJ2aW5OcERrYnNrbjhmcUl2RzFNN0hDaHZyLTUzeHFBVUQ2XzFBallzY1ZicUFCUk1hWWZFYmNabVBOSFpfWlNEWVRTRlpIcWVlbmlqREV3M0F2Znkwc0NBbDdkMmE4U1FtbWw4ckY2bm04OVhXUXBOektMZFpWOTdqWWpsQVR6bk1vLUE?oc=5",
+   "date": "Sat, 12 Dec 2026 04:11:00 GMT",
+   "vu_le": "2026-12-12T04:50:35.728947+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips - Yahoo Finance",
@@ -6467,48 +6509,6 @@
    "titre": "Nvidia’s $952 Billion Rally Fades as Markets Turn - Bloomberg",
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYUk4M3N3YXFrRS01VHBkYUNlUnFHblNKM2lzWS03RHVEcWMxWU1hbm5zTE5GV1NrNXllOEFYdWUwdTdXZjEwSVBrQjZtMmVYaU94RGhuLUNOeXdWYlJleDNld3o0ME1TMk1KMk5CNUJTUXVBa0RjS3pWMm53U1doaXlrSTlWRDYyX0VCaDZDUnZneThGTmdBYnFYbEI4cW5KVXRsbA?oc=5",
    "date": "Fri, 11 Dec 2026 11:41:46 GMT",
-   "vu_le": "2026-12-11T14:40:37.855100+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Fed, IA, inflation... les ingrédients d'une séance indigeste... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbTdKRmstNlVzcURtczVLRUhmdnI2M2VuaDB6WDMzWWhlVmFTakN4VzlGVWYwZzRxeUNBekZRRmJlYjVEeDdBV0djSGF0UjlTZ3dJblYyblNzQ2lmSmRKM1l6R0lJd1l3Z0tiX2dpZWVfd3g1bVB2M3BORWc1SjlxMzFuTll2by1DZGZaVE1sQ0FaMXlfc3FxcW84eGtPcTJ3X25NQzlIZXbSAagBQVVfeXFMT203SkZrLTZVc3FEbXM1S0VIZnZyNjNlbmgwelgzM1loZVZhU2pDeFc5RlVmMGc0cXlDQXpGUUZiZWI1RHg3QVdHY0hhdFI5U2d3SW5WMm5Tc0NpZkpkSjNZekdJSXdZd2dLYl9naWVlX3d4NW1QdjNwTkVnNUo5cTMxbk5Zdm8tQ2RmWlRNbENBWjF5X3NxcXFvOHhrT3Eyd19uTUM5SGV2?oc=5",
-   "date": "Fri, 11 Dec 2026 10:48:00 GMT",
-   "vu_le": "2026-12-11T14:40:37.855100+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed défie Donald Trump et maintient le cap sur de nouvelles hausses de taux en 2027 - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaWdoelVvd1RWWXdYWGZ2SjhxRzZsd2dZdWNQNS1GT0xOZFVRNTBVWlhxMzNLVUVTUEZoeHZ1N0xSQzNoQV9CRGlOMlRRajlpUFFZdW0yWGM4ZGE4b2JBWlBOZHU1Ykx4Qk10aURsQjNNYmt5MHNFUHlIWlptTlExUWhvN0N2ejBHSHNJUVBfZ3FYLXgzOTRWZVBleWRlRHZBbmZGOFFLM0xNWlEyQWxYQU9lRnlxRU9iWV9xZ1hTSnppc0VsNi14OVl6YzE3SnFKSE9YQnZWVlpCcXhzN0dyZkgybk1VVkVOUVJ4am53RQ?oc=5",
-   "date": "Fri, 11 Dec 2026 08:35:03 GMT",
-   "vu_le": "2026-12-11T14:40:37.855100+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "UBS Global Wealth Management anticipe deux nouvelles hausses des taux de la Fed en 2027 - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOal9XcTBSWW5saVVKU05EVk13ckFscDk1UjFMTnVWdmV6ZDJKNUhxQkd0MVZKc01DRWhLRXp5RXN6eG9jMEZVcWtFaHpjbnhLM0hzVmFpZnFON05KRFB5eGlyXy1kenh1azA0NU01OWtWbFpNVnNIMWoybE1kTUIxVGJ2Q1l1X09MQVV4alh3S2xyZFdSTEF2Rk9pekIzbkRXWERTeFZDWXdrN0tQd185U2JsNkdac01zWENVNUstTV9aU2lzb0lFM292RGgxUVczY3l0SXBKX2JiRE1hOXdxag?oc=5",
-   "date": "Fri, 11 Dec 2026 08:23:38 GMT",
-   "vu_le": "2026-12-11T14:40:37.855100+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asia stocks slip as Nvidia turmoil clouds AI trade; China chipmakers rally - Investing.com Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU1VQTU9KTUpNVDRJRF9HYnI0YnRlY203Qy16bkNqek95RDBhWjU0VEpoTFRTcDI1b2luZHgtLVhEa3BQUDJfZFNyanlyQXp5YnJjSm9hX0w4VGJYTXd2TmEwdWdxN0thdXhJY25Xem8zMWVqckxHcnozQzhTdXh0RzJubVdtWGZQN2hzdVpha2YxRlR6YXgtV3lHeS1UTFdCZG15Y1ROcGNoekJZUEtuQ28wSzM0aEZReE9N?oc=5",
-   "date": "Fri, 11 Dec 2026 10:34:05 GMT",
-   "vu_le": "2026-12-11T14:40:37.855100+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Mounting technology sector worries weigh on regional sentiment, sending Asian stocks lower - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNLXJxLW1MajJDZi1rbk9yMWpkWnM1a3FXamZ5ZEJHVDQ1SzV4NVQtMjBFQ2RnS2swdUxJUXhjTy1wY2QtOU92dXdiaHBEbXRLZEhqVHRLZnBpR2p0MzhwWmVFNHNrZnF4ZVFDVEdCczR1NW1QTGZmMFlYSVFnRlZsVTZMWmZJN0psME94Z05UQ2tiV0JuZm0xd3NDX2o3eHdzY04wbzlydFkyeFJpaXdwMHc0cFVTb1RIc3dFXzNPNWNFVUpPTjM1WDdEQklKUDJMWE40NENOMTJMS28wdEkxZVBPTXNwdHJXZUpiclFGU1A?oc=5",
-   "date": "Fri, 11 Dec 2026 04:12:13 GMT",
-   "vu_le": "2026-12-11T14:40:37.855100+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom’s AI Revenue Is “on Track to Double in 2027 and 2028,” per Analysts. Nvidia Has a Rival - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZlFmclVUUTRkSjY1dkVYQ2g0R1V1Q1VZMC1iNDNjNzNxOWY4eTRiV2RrYmJRUzFOM0RNaTk3M2F5OEdFaFdqUTEyZHp4cm5aalFOd19NOE9faDZsbjhxYUg4b3B1bDFZWDN6MDRBT2NjYURXRjRmZ1FtX3hnUGQxT0gzVGJCOUpWTl80OUJLMFZ6Y3paaDZtZlVPODZBTVcxeDd4SEUxOXJKQXJvRS1tMnZDT2s4bWZVYnZ3a1B5ZEVJYTlJTFZHajBOMHYzTTl0MTlLZmtMU2w4QVhKNjY3aVVLb3ZONzlkMkpZclVqSQ?oc=5",
-   "date": "Fri, 11 Dec 2026 14:10:09 GMT",
    "vu_le": "2026-12-11T14:40:37.855100+00:00"
   }
  ],
