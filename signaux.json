@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T07:00:36.412033+00:00",
+ "mis_a_jour": "2026-12-12T07:10:43.385687+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44132.09,
+   "prix": 44116.25,
    "devise": "EUR",
-   "jour_pct": 1.32,
-   "mois_pct": -33.82,
-   "volume": 19.16869312,
+   "jour_pct": 1.28,
+   "mois_pct": -33.84,
+   "volume": 19.19384194,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Sydney gets a rare glimpse inside China’s AI industry - Capital Brief",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZVUxUzNGOC1rY3dESUd2WWNrS21JOE9qd21VNXVnTUQtS0hYenFpZTNfWW5hS3Q0c3Q0WkZvdHVyZU1MMDJOUnhvZnZQcXdCX2J6Rllyb0JLbkI1dmg3cDZJLWhzc2NVR21WSTdHSkRNdk0yd1pQSEg2QWtxR3ZjWl92SWo1Q2VycWpGY1Y0bXBYVkFFVHcxalNMdnpLZVpndnpxZGhQcm1yVnctbW5VbEhaazh0TlhQendPSG5rc0c5OW45VlE?oc=5",
+   "date": "Fri, 11 Dec 2026 18:00:00 GMT",
+   "vu_le": "2026-12-12T07:10:43.385687+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Bank of China Group to provide 120 bil yuan financing support to Malaysia over five years - The Edge Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83bDdtMlBIdTF3NzAwemZWZEswaFBld3c1cWNqZnpVNWNkUkxsQ2k5MGwtV2dkR1lROE4ySjdiTnVaNGxOQzFUbk5kcndrQ3Zs?oc=5",
+   "date": "Fri, 11 Dec 2026 17:23:18 GMT",
+   "vu_le": "2026-12-12T07:10:43.385687+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 12, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1lXd1dIcWt1WC10bzRoZnNtNjZaT0lLNUJXSGtmUVlxak9HSWkySlYyU0wwVTdnN2ZZMHZDNTlrRWo5MnBzaUdiQzBzdXRoY2Y5WF9KX1IyZ0NUNzVjdm96ZVliMEcwamJFUGV3ckRwQnVqZ2pnSWZYNHpwN0FFQ0JYc1dkNUNmQmNZWFA4UzYyM3pvOThrLTFQQnBVaEdYdFZUc2tqd2lsQ3VPVGhB?oc=5",
+   "date": "Sat, 12 Dec 2026 07:06:08 GMT",
+   "vu_le": "2026-12-12T07:10:43.385687+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Is the market bottom in? Yardeni weighs in on \"capitulation\" selloff - Yahoo Finance",
@@ -6488,27 +6509,6 @@
    "titre": "This AI Infrastructure Bottleneck Will Get Bigger in 2027. 1 Stock to Buy Hand Over Fist Before It Skyrockets (Hint: It’s Not Micron or Sandisk) - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTm1EaFRHWGEyaXNWd2xrUXJyU1VJalVaVDJmTko2Z1k3MjZ5T0c2S0E3X05iX2p5U2lkT0pGYnNJX1dHaXlYRm50UEZEeGtCVWV5c05fVER4RFBZdHVMVWxiTnptVmRJRTJzc3dyMFhjTW1WODJGWktPaklXSE5pbGZUUzBPYU14QThtRVJONlRSY2tqU1V0SXFXRHhxYzUzUjB6SlpjbnB3SGFJRUphV1V4bV9ZbEhYWmJ3dzNDYw?oc=5",
    "date": "Fri, 11 Dec 2026 14:35:00 GMT",
-   "vu_le": "2026-12-11T16:00:37.364298+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Verizon Is Up 20% in a Year. Carriers Are “Freaked Out,” Says SpaceX’s CFO. Should Investors Be? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdEZsT3F4NEhqektfR0NKWTFUbmZZN3luVGxjenZ1V0hVeGZEbUhNUEJNTi1PeUxPSS04THluMEJYTFFocnI4aFdYV212NFhUZFZJSVE2ZlpiU3BTNnhEeDgzVVNyV1ZRVVpFYjBsVXBCNExhdDN1STl3eFBTeGJxX1BkMXU5YlNzNzlrSEJzR2R5UXR0YkRiSmx5dmdqZw?oc=5",
-   "date": "Fri, 11 Dec 2026 15:06:52 GMT",
-   "vu_le": "2026-12-11T16:00:37.364298+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "LionGlobal India SGD Class A (0P00006FZ2.SI) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wLWxoQlJfN3haV0ZTQm5MQXJ5dVQ5OEpoWHV6bnRndWNuYkg2OUJGeTUzRUYtejFiWDQwQUQ3XzhveVpwU1JLZF9kYV9taHRlNnBfME1fZmZpdDlWZ3c?oc=5",
-   "date": "Fri, 11 Dec 2026 02:48:48 GMT",
-   "vu_le": "2026-12-11T16:00:37.364298+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Xi Jinping to attend G20 Summit in Miami from Dec 13-16, China says - www.indiagazette.com",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV2l4NXR3cHVPMVJaVkdGYkctUFF1WDlHenNUelltb2JraWp2V1hJQVRPcU54M3FEc2ZnM1Nnbjh3RlZZTEozbEp3anFzZU9UR3pjNW5qVExfWEk4SHdDSnl2UWVhSmlKT3ZrcEJsMmFSc1VXU1ZJLTFweGo4Y0hsbGt2MHZ5SzFLOGp3dTY5ZTAwd3JyUFduZUczanhEMnA0SXl5MVQ1Z0liZk1KZmFJ?oc=5",
-   "date": "Fri, 11 Dec 2026 05:13:00 GMT",
    "vu_le": "2026-12-11T16:00:37.364298+00:00"
   }
  ],
