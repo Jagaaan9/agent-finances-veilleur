@@ -14,13 +14,13 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43786.01 EUR, jour 0.53 %, mois -34.34 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43735.46 EUR, jour 0.41 %, mois -34.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500435.4909091, PER 0.1, volume x6.29 la normale
 - Stitch Fix, Inc. Class A (NASDAQ:SFIX, secteur Retail Trade) jour 55.41 %, mois 21.48 %, prix 3.45 USD, capi 436274315.81081086, PER None, volume x10.34 la normale
-- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.85 la normale
+- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.86 la normale
 - Alumis Inc. (NASDAQ:ALMS, secteur Health Technology) jour 27.36 %, mois -35.24 %, prix 4.19 USD, capi 543949852.4559271, PER None, volume x3.86 la normale
 - RGC Resources, Inc. (NASDAQ:RGCO, secteur Utilities) jour 20.19 %, mois 10.69 %, prix 25.36 USD, capi 264877626.85497627, PER 19.2, volume x11.19 la normale
 - Artiva Biotherapeutics, Inc. (NASDAQ:ARTV, secteur Health Technology) jour 17.56 %, mois 12.68 %, prix 4.62 USD, capi 228377461.11450383, PER None, volume x17.44 la normale
@@ -271,7 +271,7 @@ POSITIONS ET INDICES :
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 0.73 %, mois 133.9 %, prix 2.76 USD, capi 723920426.1897808, PER None, volume x8.33 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0 %, mois 131.39 %, prix 253 USD, capi 13460141624, PER 106.1, volume x0.91 la normale
 - Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -36.06 %, mois 128.84 %, prix 21.74 USD, capi 620139919.0547059, PER None, volume x1.88 la normale
-- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.85 la normale
+- Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour 51.79 %, mois 122.71 %, prix 5.1 USD, capi 300438908.39285713, PER None, volume x7.86 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -0.59 %, mois 121.71 %, prix 3.37 USD, capi 782041571.7286136, PER None, volume x0.38 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 8.99 %, mois 108.27 %, prix 1.94 USD, capi 508051878.8876404, PER None, volume x1.9 la normale
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour -3.06 %, mois 95.33 %, prix 11.72 USD, capi 328220952.7245658, PER None, volume x0.86 la normale
@@ -292,7 +292,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.27 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 4.97 %, mois 5.91 %, prix 54.44 USD, capi 1659869634633, PER 1.9, volume x0.41 la normale
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] EUTELSAT Cours Action ETL, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] FED GOV COOK Q&A/NYABE: GREATEST FEAR IS THAT INFLATION EXPECTATIONS BECOME UNANCHORED; NOT SEEING THAT YET - TradingView
+- [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Index Drops 0.88% to 22,227.41 as Geely Surges and AI Hardware Slides - BBN Times
 - [Introductions en bourse] OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut - Business Insider
 - [Petites valeurs en croissance] Lifetime Brands' Drop Is Understandable, But The Thesis Remains Unchanged (NASDAQ:LCUT) - Seeking Alpha
 - [Pays émergents] Amazon Emerging markets Lead Amit Agarwal shares India's success story | ET Conversations - The Economic Times
@@ -451,8 +454,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Cable One surges after it tries to avert default with $10M interest payment; can proceed with Mega Broadband (update) - Seeking Alpha
 - [Crypto] AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 - CoinDesk
 - [Intelligence artificielle] AMD Is Down 19% in a Month as NVIDIA's Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500? - 24/7 Wall St.
-- [Pays émergents] Prabowo Leads Indonesia Toward the Abyss - Council on Foreign Relations
-- [Crypto] Will Bitcoin Retest $40,000? 2018 Bear Market Echoes Say 'Maybe' - Benzinga
-- [Anthropic] Anthropic Stock At $116: Is The Index Buying Priced In? - Trefis
-- [Chine et Asie] Short sellers significantly retreat from Hong Kong-listed tech stocks; Alibaba's short interest drops by over 70% - 富途牛牛
-- [Intelligence arti
+- [Pays émergents] Prabowo 
