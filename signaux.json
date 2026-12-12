@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T15:30:35.771510+00:00",
+ "mis_a_jour": "2026-12-12T15:40:36.275920+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44743.3,
+   "prix": 44666.28,
    "devise": "EUR",
-   "jour_pct": 2.72,
-   "mois_pct": -32.9,
-   "volume": 63.76292573,
+   "jour_pct": 2.55,
+   "mois_pct": -33.01,
+   "volume": 64.57331802,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,34 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Alibaba Cloud Just Announced New WhatsApp Messaging Rates For 2027, And Here's What Happens To Your Texts On Its Asian Servers - ChinaTechNews.com - Howl.Link",
+   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tdXhFVEpJYkFTX25EXzR4aXRmVGFSTEVFMU9SMHM2QkNucHdiZkJ0WUlkNm9iRVJ6WGZn?oc=5",
+   "date": "Sat, 12 Dec 2026 15:38:33 GMT",
+   "vu_le": "2026-12-12T15:40:36.275920+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Rivian says its four-year, nine-figure AI chip is the key to winning in EVs - Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWlQZVkzWGpuVXdzeUxrQXh3T0ZWOXRTQ1VfbXRUUmZvTkZIUFh2TDlyZF8xTTg3c0wtWFh0ZHdiNkZ1b3U2d3VlczU1ZFpQSzBfVnB5aldzdjhqLWhLRW5VVnkwSmg2WmY1TndsOHdwYnVxNVQ0eGZXcjJZRzFpRUhhaTh3MVNYOS1oYWRZNVZoaXJRNEFEclRZQVNvS0JYMHhxUQ?oc=5",
+   "date": "Sat, 12 Dec 2026 14:07:20 GMT",
+   "vu_le": "2026-12-12T15:40:36.275920+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1R5cWNOSUxZaGh6U3lCZXRqcGdpd2pBdzl0aDNoNGREUmU5VkhpN2d1dEJ0MVhPd2Y2MmNTa1FmUkx6TmNOT0lBdVhZMzNnazB2b2s5dGVqSG5kd1FfQnlfSDY3dllxZFZtN0VZN2hFMjMtbi1pRTlwVVJqUWM5WlA5RWdITEpjVnRNNkRsRUN3TlhmTk9uWFFOYkJiZkU?oc=5",
+   "date": "Sat, 12 Dec 2026 15:12:22 GMT",
+   "vu_le": "2026-12-12T15:40:36.275920+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYWdVXzZBRV9RLVBtbVNPVjZKXzV5UnZNUk53MmRxeGlBUVpMc3pMYktlSC11cWp5TUw0R0hPTlBmb0UwYW95ZmZYVm9uZXlXbHZkVFhGbU9CZ1djWmdINFNKNzBXd0F5YkZ4M1ZGM1o2S2VmdWxDbTktQ3Z0V3U2UDlhQWRvOFBtMWk1VDYyd0lrc3lDRS1pWkNoNXZhemF4dGlodlNB0gGyAUFVX3lxTE94M2FRN1Y2M2MtTUdvZmVxTDdrckFhdENjbW01T0JaeVJXWTUyakhWeXJRWGdWTzlRTWJSWmJwS2NlRFIwTWEtRWFieS00c1lNMV9ucGtxdUxpZHpuT2pnM0NlcHpxeUN4U0pFV28xRTN0Wjc3cDFUa0d6MV9uMktVcWhmbzRvWVZGQWZUSkFFd3FaYUpoR0FxaVBrVzZkT05qRVRqRkxDVEx6cllkM0Fla0E?oc=5",
+   "date": "Sat, 12 Dec 2026 14:28:18 GMT",
+   "vu_le": "2026-12-12T15:40:36.275920+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic’s Tom Brown Gifts Company Stock To 20 Million Kids’ Trump Accounts - Yahoo! Finance Canada",
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTW1FWEI3YjhlLWZoblFncWotdE9QYS1FLTFGV2FTTk43YkhxOUlmenJybkJUZ21leXhuanl6ZTZacDRYNTllUnFlcGgwaW5mLUFoOW9jblBLZkRnX3h6OEEtUkcySU1UbnB0dmlyZUxtNlFOZDhJU0xJSmdYbkdPN1BpbDhaWDNLNVE?oc=5",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcGt6TEg1T2tHa1lWc3pfRmxjdjNnS2VnRkVpbF9UM3BjelhmcV8xdFNxMEZURXo4VkFKeEpnQnhOOWxnMXZieGtIb1p3cjhuYkE2OVRuaFlnaHF0ZldaMzYxcml0UkduQ1VEckpFb2FWeGFxUGxFbXNleHFlbFo2WDdGamo?oc=5",
    "date": "Fri, 11 Dec 2026 14:54:40 GMT",
    "vu_le": "2026-12-11T23:20:38.096202+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 11, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUEtMaEJfZkJKSkwyUjJYbDllZkpIUk1zY3pZUlc2X2tpTjRJd0VKQ2NteXk2Sk1fb21HUTdZNFNYM2dpZjVUd0lnWjVmOHktODlUMk0xWFNqSW8yUmlJa3FURUV4aXRNQUtqRmNCNjUtNHU1aGwtZWRob2R6Z3p3V09PenNVTm5tVHVfc1pWeDFFWUpVQzljcXBCTUpuNzVXRjlsSkpBcm0wbTUwSXc?oc=5",
-   "date": "Fri, 11 Dec 2026 23:03:00 GMT",
-   "vu_le": "2026-12-11T23:20:38.096202+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bill Gates Just Said AI Broke Bitcoin’s Algorithm. Here’s Why That’s Wrong - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUVRscUUxZ2s0amx5dHVPZWtDdy01X1h5MlhvMFVsVE5sVWdNcE1vTjZxQTV5dnByRWQyLWJMSEVwLWdIX0VON3h2TjhLeXRENzFhZy0zYlRtUkhMd3ZJMGdrUHJuU3VfVHN2YnRpYjJSYllQU21mbFlYV1Q4SVVPSUMxamFtcUpnSnc2QW9BeUFIZw?oc=5",
-   "date": "Fri, 11 Dec 2026 22:42:00 GMT",
-   "vu_le": "2026-12-11T23:20:38.096202+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Mobix Labs terminates merger agreement with Vision Aerial - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQXJCNkotSUVMSmoxdVVrY0ZRWnR4Ny11aG95elZFTzFfbHYzUjZyRzhaamMwZ0MzaWl6blJBc0VsaG15ZXJ3Y2lodEc5U05tZDY4NzJaZkpiaTlLcDBCYTFxZ1FJU3VEZGlFNDhrUE5rUmR4ZlZ0V0xhb250c3NUdy0xVVFaeVZXWnNSOWNYLVpZSWkyaTdGeWdNQzNGSkJIM1c1cDR1NUpEbXliRWc?oc=5",
-   "date": "Fri, 11 Dec 2026 19:29:55 GMT",
-   "vu_le": "2026-12-11T23:00:35.660182+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMVZwbjFNMmZoR3pGdkVScXo4MG5Ob3djVjI3WWRwM2I0a0I5UzNqUGRxaWNBSk9jaUdWWk5lWVNYWXdvcWJJbHhjV0tfcTJvMloxVVYwTVp1dG5WLURkeERtbDNydENqVTBYQWlmcDVGckZCaGFQUncwcE5yZC1PN2VuWThiWUtnUjluc1FEd1NuaXNtRUpQMWJyaHpSdExIanQtVi1IWU43SE1feEp4SVR0TlBPVVU0cENvOWRaaGs1dVpBSnU2Wm9GYWh5UWIxWEVyamVVb3V3X2V5SlFVZQ?oc=5",
-   "date": "Fri, 11 Dec 2026 00:07:00 GMT",
-   "vu_le": "2026-12-11T23:00:35.660182+00:00"
   }
  ],
  "erreurs": []

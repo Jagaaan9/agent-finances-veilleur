@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44743.3 EUR, jour 2.72 %, mois -32.9 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44666.28 EUR, jour 2.55 %, mois -33.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Alibaba Cloud Just Announced New WhatsApp Messaging Rates For 2027, And Here's What Happens To Your Texts On Its Asian Servers - ChinaTechNews.com - Howl.Link
+- [Intelligence artificielle] Rivian says its four-year, nine-figure AI chip is the key to winning in EVs - Startup Fortune
+- [Intelligence artificielle] Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand - Yahoo Finance
+- [Crypto] Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - FOREX.com
 - [Anthropic] Anthropic’s Tom Brown Gifts Company Stock To 20 Million Kids’ Trump Accounts - Yahoo! Finance Canada
 - [Bourse de Paris et Europe] La Bourse de Paris emportée par l'aversion pour le risque - Bourse Direct
 - [Rachats et fusions] Pail makers Norton Packaging, M&M Industries to merge - Plastics News
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Tom Lee Drops Bold 12-Month Forecast for Tech Stocks - Yahoo Finance
 - [Chine et Asie] Chinese AI firms halt IPO plans after Shanghai party chief's downfall - The Standard (HK)
 - [Chine et Asie] Asian shares sink after inflation report sends US stocks tumbling - WHEC.com
-- [Chine et Asie] Viral Hong Kong-born doctor of Chinese medicine on its ‘transformative’ power - South China Morning Post
-- [Pays émergents] Karur Vysya Bank to join Citi's 2026 India Financials Investor Tour - scanx.trade
-- [Crypto] Bitcoin Drop Has The Bull Case Changed For Strategy Stock (MSTR)? - Yahoo Finance
-- [Banques centrales et taux] Pourquoi Arthur Hayes achète des altcoins quelques jours après une hausse des taux de la Fed ? - BeInCrypto
