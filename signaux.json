@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T22:40:35.499622+00:00",
+ "mis_a_jour": "2026-12-12T22:50:36.216196+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44610.78,
+   "prix": 44563.37,
    "devise": "EUR",
-   "jour_pct": 2.42,
-   "mois_pct": -33.1,
-   "volume": 102.35417569,
+   "jour_pct": 2.31,
+   "mois_pct": -33.17,
+   "volume": 102.71065848,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic investor wants an AI training timeout, not a shutdown - Digg",
+   "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9UOHFqekRhLVRTU0x0U2JRNTRyendkU1JlZTZTN1ZEZXNONlJxdzRMWTE5a1hEeWE5eFdWMDRDc2hhQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 16:11:01 GMT",
+   "vu_le": "2026-12-12T22:50:36.216196+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Samsung Electronics Trapped in Supply-Demand Vacuum - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUIxdFd5QjAzQXhKYlN5N0k3SjJiYmRDeWJSUXZRTXlnd2RRbTNncFRPZVB4X0JsTkVNdURXNTM4djAtYTBxUUQwdk5MeWNXZTFLaHlId0J4WUFFRWZCOTlyRGtBSTZMallTTXVJQlV2YW9vYTcxUGtJZHpydU9NZGtlS29PY1ZuUzhxRXRB?oc=5",
+   "date": "Sat, 12 Dec 2026 22:42:03 GMT",
+   "vu_le": "2026-12-12T22:50:36.216196+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Samsung Electronics Trapped in Supply-Demand Vacuum as Buyers Disappear - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOODhJZ1BlQnc4RUpkb1FTRmRnMDNZVWtaOWRSNnpub3VxTWdCWlRRMjY1TEFmYVFWZElXbFFXZDJKeXk4SUtsMWRsU0dSSE1iRUNkamZwZ2lsWHh5blhmdmI5emNvWGtnTkMyRG05SmRhcWxnM1RubGFOYUZrS3Q1Vnh3YzhaSVJOczNzT2dR?oc=5",
+   "date": "Sat, 12 Dec 2026 22:46:11 GMT",
+   "vu_le": "2026-12-12T22:50:36.216196+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - www.stonex.com",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGl0dHp2RFFSTllubWZtYUlIQzJQLUVndlVtaW9mbDFIQWJMV1FDbl9wZmp5SkFGQUhCZmVwNnVEcDJtMkRNcjJVVFN0TVR1d2RQRWh5VXVoQ0o5Z0w5dUZUNi1xVEdFWHNMdXdiUUxhckxyclEzV0dPSGRKT3RCN1RPc1FHTERTTi0yQkJSR1R1cjJEdHU1XzdMcHV4WHNEcVp0QkhUWQ?oc=5",
+   "date": "Sat, 12 Dec 2026 13:20:31 GMT",
+   "vu_le": "2026-12-12T22:50:36.216196+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Is Anthropic a Millionaire-Maker Stock? - Yahoo Finance",
@@ -6481,34 +6509,6 @@
    "titre": "BofA raises Humana stock price target to $538 on EPS guidance beat - Investing.com Canada",
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTnBsdWNUWXFkenVldk1MTnl4cnBlSzRVUkt3SEV0V3BGZ2d4M1J1S1pJb0pRc0JYeDhGR0pVdzJIVFdQR3liQk85MGk2SERYMTNNcFVNSnFJMmE0eWtBeFJDUmtvcFV2eHVMaVQ3cHRFdGhNWVUtY0VaaWdseGxhajRYeWJhWE5OMDBGTnZhalVVSnh1V0ExelZnZnhwT2JFaVpLekI5TWEzbms3OHJkNTVDQk93Z2NKTXMtdVpCcEtQM1pC?oc=5",
    "date": "Fri, 11 Dec 2026 11:13:02 GMT",
-   "vu_le": "2026-12-12T11:10:39.688743+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQlE3eVJ5ak9fMzZkbDQzRzJSUEp0OXBrTzlIT21JMk5ub2tnQ2s5dnpSMmJQWmRVQXNhRExFcVBXYlZnZEhwYjlyOUlIeV9JRWVrNnlLTFA5VlBpZmFDVFNqLVplQVM3Q1AxTFRqV09HdG1ZX3pJMzdncTRSR0ZKMjZYN1lqajM5T2N2WTFjS2V0Qks2Q2FiWDN3UGxubk9Hd3hCamF5V2pHV0k1SXc?oc=5",
-   "date": "Sat, 12 Dec 2026 11:04:51 GMT",
-   "vu_le": "2026-12-12T11:10:39.688743+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ0VBbDlzZTRRUHZXUW55bUNyTFFicXFzQ3ZqeUphczJ3aVlqdzZZb0Q4eVlCcm9NZmtaNUVibzRjMlJTSGl5cHk5ZUFYZkdXc25YT3N6UlpWUm54Q2ZtZ2ZzZVRmdG1UZXJpbXkzdU1SQThsRDZwMm9MMjBnV2NDeUNWQXkyNnA5b0lKV2hlelVXMFZPV01TR1NxTVZWODNPWUJzUVRiTmhMRWNRV0ZNWA?oc=5",
-   "date": "Sat, 12 Dec 2026 10:58:01 GMT",
-   "vu_le": "2026-12-12T11:10:39.688743+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Why Bitwise Is Publishing Its ETF Addresses - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSVZyNzJ1OHRjV195LTdyXzFfMXgzMjk4bXl6cmRwaTJoeFo2TlNtY2UxOFFDQjloM2J2VWVNSExINVFnXy1VNWctdEVPdlllQld1a2FkcUFFWmtCd0Z1RzNEdHFzcklab1BEbHlWaGhOMUdHYmZhSndYbGpHX3RzYlJRQWRRc1Jia0tGY2VB?oc=5",
-   "date": "Sat, 12 Dec 2026 06:59:12 GMT",
-   "vu_le": "2026-12-12T11:10:39.688743+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 12, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMC00VlkyQlZva3BSS3BEZVdRZ3N1WERXSlVWNDN1YVRLSWRKd3FVanFiandHbHJTd0pZc1pOWjNXZWFubXZENWdjVVV6MGREQi1XSkdQeG1UOFhXTklDSXlUUU84WktsYXVXemlyM3pJMzlLZ2pzdzRMWkpQdVN0QlVra2t5bWp3bkJkTHRDTlhEY1RNb19zaG5fVF9wb20xWTlTZDVaX2hrRTNrNWc?oc=5",
-   "date": "Sat, 12 Dec 2026 11:04:52 GMT",
    "vu_le": "2026-12-12T11:10:39.688743+00:00"
   }
  ],
