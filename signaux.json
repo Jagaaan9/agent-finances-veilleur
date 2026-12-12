@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T11:50:35.688383+00:00",
+ "mis_a_jour": "2026-12-12T12:00:38.276087+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44282.21,
+   "prix": 44241.18,
    "devise": "EUR",
-   "jour_pct": 1.67,
-   "mois_pct": -33.59,
-   "volume": 39.44819377,
+   "jour_pct": 1.57,
+   "mois_pct": -33.65,
+   "volume": 39.79541457,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "MiniMax keeps M4 public, opens limited tests of a stronger AI model - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCN3lTb0cxNFZjWDMxSHFJV0g4Rk1RZEQtaEUwWFVqbVlJZE9EN3lLc1d3cXNFcWhWQ2piOThId2NnQ19QTHRBX1pwaG1lMDhJZ3Y1MTFhNVFKbm9IMnNMeGlKUjhBQXZvWktkMkhxMDEwU09DczhKb29mV3Z3X2s?oc=5",
+   "date": "Sat, 12 Dec 2026 11:36:49 GMT",
+   "vu_le": "2026-12-12T12:00:38.276087+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "GalaxyEdge Acquisition Corp amends merger agreement and updates shareholder structure - Investing.com Australia",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYVVmMmdSMDBtZ0N5V05xb1BtcTFoVWZaSkZnSzdaZjNZb0Zza1FuWUJ1M2o3NmJLM0g2Q0tvOGRtT25Bd0kyMGxvQV81TzhWcy1pcXpJY1Z2VEpGdENWMkpVWmlKNWdEMEJKNzg4dHJqdVZ2UDhNVEN6bC1ua0paNUJlZnc4M2lGR0Zza1BpR0NFT3RyU29Yblg3TmNaeUhfSHlNR3hWbmtVZmkyd0hvSmZreVFCY1NNSnR1VkM3TVRiVE0zckgzeVF4UWoyUEw2UEktNlFMNHJPc05DSlZr?oc=5",
+   "date": "Fri, 11 Dec 2026 23:22:18 GMT",
+   "vu_le": "2026-12-12T12:00:38.276087+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Blueport Acquisition Plans Dec. 30 Vote on SINGAUTO Deal - StockTitan",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVExDQkx6ZHlIcjJFeGVLTDB5cU5vZDIzQ01oemgyR0tMNmpGb08zMnRmcnRoM2hmNVo0c3pCdFBhbHZnZkY1bjZjcERIaTR6Wi1lcDlEekU5NXFhbWNZRVVHM0RxX1c4ZWZRRS1rUmd0VHJIX2Z0TXR3TVd3d005b1NVaVFkQ3F2bVMxRWRMYWFJaDlrcXRpb01reGVVVU9GY2dQRmREMU1tMm9YSUZlaWU3QQ?oc=5",
+   "date": "Fri, 11 Dec 2026 21:31:22 GMT",
+   "vu_le": "2026-12-12T12:00:38.276087+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Weekly Review: Global equity markets under pressure, India holds firm on domestic buying - The New Indian Express",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmZaN1RLRXJ2WE1pVDNYdVRLd295WmdFYVF5RG9MSExJRFR6aEdCM29GQkV0bVRnVFNuZVVHN2cySXVaNmp3b3FOeS1BVUMyTHNCeDQwbzdYd01XX0hoMlh3YzhkSmdXQWs2WmlfdkdDTGoxUjlSdHpVUlR6UHViWnRUdTVCcHVMemFKT3F0VVVmQk9pWTY3VUN5MF9sRlNNcE8zbElqQUtSN2RsWFBBcDVDZENkdlh5WjdWQzBTMGtWMUdac3dFdHVCSmlYNHN3UDdoX3RzY9IB5AFBVV95cUxNeHpjaEZERmx6UDlkNkFLTnJ1eDVnVXJCMkc5Z04yRFg5RFV5X2dpTWJRZWJiOWlhSDM0YzZONGo2ZW1udjlNb3hoRWhIMzVDRjFNSW1FVE85OVZFYVB3aEIyMUlWWFFfWHBVcC1BSTBFYkZBRXBhblBsVWtkN2dRM0h4N3I0TGdybW9kYkN4azhYX2Uzd216NmdLSHlnMmV0U2dmQlZKcDJqLVpSMmlveUxPQklyN2ViR0t2WEtTSnNEQWxJZ2daU05vWEdWeFV4SUhxUkRLQ3ljZFFGdVZpVlJyVnU?oc=5",
+   "date": "Sat, 12 Dec 2026 11:44:35 GMT",
+   "vu_le": "2026-12-12T12:00:38.276087+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin at $50,000: Is AI a Real Threat to Its Encryption? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWDktNHc0Yzc1ajVldkc1SUJkelpvdHFlQXlSQmJwV2gwbElGNGk1VHVOMkktckc5cUhESlN1NjhYV3BhVG05NTRLYnkxa2RldEFXcFRXLU8zblc5NGxfSUVVWGZZRFVlNDNjZWJLZUswdGFCbTJUeWV3T2xzamwwNlpxNU5lV0FJWVI5bnpBS0lNdFY3ekZCUEh5QktmT2lNYUtB?oc=5",
+   "date": "Sat, 12 Dec 2026 11:47:02 GMT",
+   "vu_le": "2026-12-12T12:00:38.276087+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Stock Market at Close, December 11, 2026: Nasdaq Rebounds 1.1% but Wall Street Ends a Rough Week - Eurasia Business News",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcU01QW5DcTZnM1J0LW1HbnoyaEJsMHZiNmk4VlZhdk9wRElxZDg2dGtlTDFmRFFFa2hqbjV5Sm4teWRLM3h1LWpmOTZQendqQWhaaXZlNzE1UXl2XzNDcEM0ajhCMUYxY1JXd1Q5SEdFVFdxLV9RM2VfeEJsMENjbWhZVXdQUlQ4QnM0bFlZMS1QSHJheGppeS1MY3o?oc=5",
    "date": "Fri, 11 Dec 2026 19:32:54 GMT",
    "vu_le": "2026-12-11T19:40:36.830162+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027 - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxORnA4MzNpZWlWZVFVWW8yaGtiNlZBakNzV1owSU1WTTJMallRSmd4YUp1TDN3bU96N3ZVRnlMcnREWUZFTTZxQ2JqRFQxSTEyVGJ0U2VWZ2wxSHF3cmxrNnd4N2dtdnpqRG1IMGl0ZHZJM2kxU21STUxQaUh1a3pUNGw1YW1JMkFBVUJPTkhwRWgxSWYxTWVlbTV4WG13c1JfdXFXeGRSTXVXU1R4b3k3ZGJmV1hVb2MtdG54U191YnVucTFQS0pOMm1XcWRjVUF5SjJmYS1LMjJpYmM3UDg1Vk5lSllNTVVIZURWSmhkMEFtZ0NQd0dOUWE4cE0?oc=5",
-   "date": "Fri, 11 Dec 2026 19:29:53 GMT",
-   "vu_le": "2026-12-11T19:40:36.830162+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic en hausse alors que les banques de son introduction en Bourse s'apprêtent à entamer le suivi du titr - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOd2R0dHd4WWhVZFhjbTlVSElHSU04SVpPQXlicWt0eTJVSXM0XzQ3Yk1VdnNPSk9xVzJlR2VTQTl4MkxFNFJNOFVpUUx2Z2taTzZzZE1FUW1FOE91U29tWWxaNjhpejkzeVdqd2lQSE5VeGJoTDVzMGwyazF3b3VjbzMwZTZDTjV6cHQ2WmRHT2gtc2ZvSmkxeVpPbUV5WUF0QVFyNGlfTWJuRlRXa0pvS2YtUE8xTTBSMkFLc1B2aFJEWDR6SWhKT0hFeTcyTlc4QVEwNTFxVVFxU3VlX3JEYkRHcDkyT1d1Q3ZtNjdadW1QejF1dF9GcHhNNk9iVmNSYno4V2h2QTZfLXU0UEIzVWtXcElFTHlfcU9LdVFTdmVKSTRKWFZEa1FXa3p1VTRackhlbUpkWkJldGVxRkHSAcMCQVVfeXFMT1EzYTl4cXNJd1V6Vk9JeUFpMmFINXdqSkk2V0MxeGdyeTdtTG5rSjJPUmZib05FUUw2WkdiTkgtenZkNFZDaUFOZEpMTWtwaHF1Z0pFbGdrZU42UEE4LVJLSXRzVUlqdzFSSW9va0JScUFjYVo4TU54aDdWS2ptcmtFZFZtRXhKTmkyZWdZeklMVU5FcnNHOW5JMUFiZnIwRmZsUjVkWWJPU0JSbW5TTWhSQUQwbHotWktEaFd2TG4ycXdldnBOYjFIQUdIT29iU3NNTXlYVFlBUkZwOGhBbk9HSXJVZDV3TDgzWElzSWRublYzRE1TdlU1OXQ5TFAwNktCQlhoZHVhVFR3MXNxS2VBckJOeTN0ZjVUeVJCbEsyYzZmTVZQYVFzaHVSeWM0VnlGVHNGbHNFMEY3dlpaeG15R3c?oc=5",
-   "date": "Fri, 11 Dec 2026 19:13:46 GMT",
-   "vu_le": "2026-12-11T19:30:36.141611+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40: La Bourse de Paris en hausse, soutenue par le luxe - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOak43QlM1YkhxU1VLN1hUbkt3Y2hhMElqN0w4bnBoQThMSWNWREF1SnZuMzdZZ0hlcHJXck9xWTlJT2h2WnhuaE90WFQ1emNLR1RPWDZnMHhXYXI0TzM5Q3VxYmtDSk1uUi1FZDVpRVc1UUppZlVyRi14Y19VcjBNMW5wR3g4SnExSzhZODNwTXNva29ETUZDTFhYVWFzUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 08:13:00 GMT",
-   "vu_le": "2026-12-11T19:30:36.141611+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Ulta Beauty Targets Faster Profit Growth as It Bets on Fragrance and AI - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0pFRHVWay1sczQ1ekNhTWtJZGFfOXVzZjhIbU5vRlFSd3hoRUxYN2JZcHEzR2ZJSGJRVXE2WWpOWFZkM2pfWFM3RlhVUmV6REVKc1VISEVLMldrUnRMNXFNN2thT21Eb2RPSjNWNkVHcUl3dnhwVlJqQ0ZYai1zeHlsUi1USzVhMi02TnlIWUNWbURJb0dVRTRyZnM4QQ?oc=5",
-   "date": "Fri, 11 Dec 2026 07:12:00 GMT",
-   "vu_le": "2026-12-11T19:30:36.141611+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "GEE Ltd Upgraded to Hold as Valuation and Financial Trends Improve - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObHYxeVRJVEktVGhWV253TW11enNnRXFFMGZYTzJLQkJpYXJrS1hCY3NQbElRNDlXMlR4cTcyWFhuTXRMQWxVRnl6OUFBdFpUWGZmbkhnMlVCWEt1UFFkQ0RsdU1sN2hoM1hfNzJxQkFUWmJWMHY2aFAwQ2RwVjRzUXYwVXpmc0VZVXZNOTVrck1OSy1YdWZ4amt4NWVRQmp4Q3B0dHBhemkwQlFLQS1ZMzFGa21ZMWJTSmlkTzZEQVJDczFsUFFV?oc=5",
-   "date": "Fri, 11 Dec 2026 09:17:17 GMT",
-   "vu_le": "2026-12-11T19:30:36.141611+00:00"
   }
  ],
  "erreurs": []
