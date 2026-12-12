@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44411.28 EUR, jour 1.96 %, mois -33.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44263.92 EUR, jour 1.62 %, mois -33.59 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,16 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock in Focus as OpenAI Launches GPT-6.3 Astra and Nasdaq 100 Inclusion Nears - Benzinga
+- [Anthropic] What you Need to Know AboutClaude's Maker, Anthropic IPO - TradingKey
+- [Anthropic (FR)] Wall Street: l'action Nvidia a effacé tous les gains enregistrés avec le retour de Jensen Huang - Pèse sur start
+- [Marchés mondiaux] Wall Street rally faces reality check - The Star
+- [Bourse de Paris et Europe] Aux portes d’une relance haussière - Bourse Direct
+- [Bourse de Paris et Europe] Un repli de 3 % se profile - Bourse Direct
+- [Rachats et fusions] ISS backs Proofpoint's $6.3 billion Varonis buyout ahead of Dec. 22 vote - MLQ.ai
+- [Petites valeurs en croissance] Realty Income (O) Stock May Be 48% Undervalued After $10b Investment Plan - Yahoo Finance
+- [Pays émergents] GQG EXITING. INDIA TAKES OVER ADANI. - BW Businessworld
+- [Crypto] Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire
 - [Anthropic] $200 Claude Plans Get “$6,000 to $12,000” of API Usage Monthly, per a Podcast Guest. So How Profitable Is Anthropic? - TIKR.com
 - [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
 - [Chine et Asie] Chinese Stocks Fare Better Than Other Asian Markets Hit by Third Friday Selloff - www.citynewsservice.cn
@@ -454,13 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Nexo Seeks Two Crypto Exchange Acquisitions - Briefs Finance
 - [Anthropic] Time names Anthropic CEO Dario Amodei Person of the Year - Hürriyet Daily News
 - [Banques centrales et taux] Le Bitcoin va-t-il se redresser ? Les projections de la Fed et les craintes liées au quantique pèsent sur son cours - CoinMarketCap
-- [Intelligence artificielle] Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com
-- [Rachats et fusions] Exclusive | Netflix wins rights to FIFA World Cup — as rival says deal puts US soccer momentum in ‘jeopardy’ - New York Post
-- [Rachats et fusions] Permira's AltamarCAM exit delivers attractive return, sources say; IK Partners to acquire Dutch financial services intermediary - PEI Private Equity
-- [Rachats et fusions] Artiva, Pinnacle Merge in $190M Deal to Advance Oral Peptide Pipeline - Contract Pharma
-- [Rachats et fusions] Pinnacle Medicines Takes Its Oral Peptide Push Public in Reverse Merger With Artiva - MedCity News
-- [Rachats et fusions] Skadden, Gibson Dunn guide Samsung’s USD14.5bn Modexus deal - Law.asia
-- [Rachats et fusions] International Biotechnology Trust’s Apogee agrees to AbbVie buyout - Yahoo Finance UK
-- [Pays émergents] Deere: Some Progress On Volumes, But Only For Patient Investors; Hold Maintained (NYSE:DE) - Seeking Alpha
-- [Crypto] Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide - CoinDesk
-- [Banques centrales et taux] QNB : la BCE portera ses taux à 2,75 % en décembre, puis marquera une pause - Actualités et statistiques - IndexBox
