@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T06:20:36.752847+00:00",
+ "mis_a_jour": "2026-12-12T06:30:35.164088+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44120.67,
+   "prix": 44139.12,
    "devise": "EUR",
-   "jour_pct": 1.29,
-   "mois_pct": -33.83,
-   "volume": 17.99162314,
+   "jour_pct": 1.34,
+   "mois_pct": -33.81,
+   "volume": 18.13608656,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le Slip Français : Introduction en Bourse sur Euronext Growth Paris - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQWEpTZHRsVENoaG5pYl9GLTdOeUQxUnBRdHgzaEpwdy1kbWstSnExdDBlNVVWUTFSV2x2amZucXVFclktQnVjbE5EVEZIMHc5a0sxaUpJNjE3YWxOaFlOdFkyODBHTXVUOS1RWi1jZHJTZ2RnVUh4TTlOam1XRkhXNXc3YVp4YldJcEUxcTJSMnZlUTdkdnI5MkRlYXNZTEViT2dSbHRVTUx0NFVsV0k1TmFOMnZubks4NEhMc2pIN2FhcFd2QjdOclFaMHcya3pZM2Z3SnVlbEhmTEdrelAyUHNVTGtqalIxVkl2UEJKWkIxMkN2YjhiYi1vcVVzdVZoaG5oclFjRjd2R1p1djNiRkNhS00?oc=5",
+   "date": "Fri, 11 Dec 2026 19:01:00 GMT",
+   "vu_le": "2026-12-12T06:30:35.164088+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Valbiotis : Augmentation de Capital - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPckFiUldrZm9ZaG0yUEtKUTkxcDJVc0hSUVhNZ2xrMUdVSnAxaFdmUWxVVVZMcUZ0Q0xsMnRCMWs0OWNCNDdjTExLNHVXQXpIOVJBb0puQ3NSNXpUbEVfSXBrNUQtUEdaYXhENjhLc1NObEtfY1hBV3NxRENEVFVWZXZ4SEVSN3NUejdxZnQ5Zks0WDM3NmozRmtlcmxXclB2VmJqQmRfRkRBQ2xzTmtqYUdRd29nTjdONTRaRGVIS0tma19VUUJRanRiNjRRQXI1cWFjLUR0cXlJSDFEektTRVZhaVBUeGgzVnc?oc=5",
+   "date": "Fri, 11 Dec 2026 17:46:00 GMT",
+   "vu_le": "2026-12-12T06:30:35.164088+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI sets up first mainland China subsidiary, China News - AsiaOne.com",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCM1BEeXl0RndWa1BKZGVRRGJOV3Y1R19kd2dxZl83SDBfSi1maVhBU1VSbjQ3NHU1SlhOY25EM29GUURsekE2Y1hCY19hUjloWjgwV0djTE1LMWlNdDBlUXd5ekVHVkJNMmxteWhVaFgyeUYyQWFtN3JadWd6QQ?oc=5",
+   "date": "Sat, 12 Dec 2026 06:10:15 GMT",
+   "vu_le": "2026-12-12T06:30:35.164088+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia To Tighten Grip On AI Hardware, Retaining Ownership To Curb China Chip Smuggling: NVDA Stock Erases Gains From Huang’s Return - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQLUF2cEdRclI5ZXpNTnRVWWFSWFd2eDRpNDUxMWtScUFacUNIb0NXbkU2Q0xKOW9ibHdBZmtWTy1ldC1rT19rRlM1Mm45bExnM2VrODhvYzJSS2ZkWTdueGZhX1FyU2pwcG1mT253ZTZlUVRXZC0tazlnaFVDMjF6bE1vOEgxeUYzemlQRU9OaWpyNjh1UEZCVzY3OE96U3MweGJreXdSbTgxcUFvOWpmbHZtLWhhRjQ3Rm52UE9HRW50VnpBamhHLS1paUNmQ2dzX0NWZVBsN0doNTYwWUJOa1dFTWdDQkFCZFhoZmpqZ29jNUUwV0Zrd2RiUjJONVZHdUZ0b2tEU2Fnd0U2Q2lXOEVidFRCc21KNXVrSXQyaw?oc=5",
+   "date": "Sat, 12 Dec 2026 03:59:04 GMT",
+   "vu_le": "2026-12-12T06:30:35.164088+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "'One extra time zone': PM Modi's relatable IST and WhatsApp joke strikes a chord in Toronto - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRy1zRGVFMk95eUVTVnF6WGlNRnVXakV1TmxnaWpyeWF4QkItODNpU2FHdmZIS0hHeUhrYUtfYW5mNGtHajNhVjVZRTN5M3ExblpaUjJaYS1MYkFYbDJ1VTVoUU10cWc4Y1pxLVJnWTRKanNpVUJSbmdieDBRQ3J1R3ljTWlxRDlaQ1pmT2xQMnJSUlhTZ3VuS0V0NEpqaWs4T05SZmNaTEZHT3FCTGphc2RhaUtQNU1fYkowRjhNQUhMZmxfM0h4bVhnbHN0cl9neWViRzMzMTFMOEVaanZQNGVNSDVSc1R4UXdMT29hbVNUaURoTURsbXVB?oc=5",
+   "date": "Sat, 12 Dec 2026 04:50:00 GMT",
+   "vu_le": "2026-12-12T06:30:35.164088+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "HEICO: A Premium Stock Worth Buying Despite The Risks (NYSE:HEI) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVlczcnhudUxLSFdvVjQwaGFJYVVkcENkTk1rWDhEZTBfTUdDcWtKbVg5RFE3MjF5Z0JGdEd5ekRVREZ0TmhJOEc4cE9FQmhjYVJrOWV6TU1DZ2NmQnJkM3FVc3hielNQa1NKdFU4bTJFREhqT0VFUVFhRjg5SU5taWgtWFRDcUU4MWdvTUV6LTE?oc=5",
+   "date": "Fri, 11 Dec 2026 14:30:00 GMT",
+   "vu_le": "2026-12-12T06:30:35.164088+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Bipartisan AI safeguards jammed by Congress - Axios",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnhvZ2J2SnpOR1hQSWZibUUtNWVRVldzaC1PU0NWc2dDdXd5RmJzSEV1ZC1Xdkl5MGl3REdkT1BBalBnbFhqQnpnbjFrVW5NUEl3RVRhdjFrV0VVZ29CSnNwV09hMlZBZ21JeGFORFR2U1VHYk5MZ2QxUDZaeWU4emRhT1JKeWR4MFBzc3otU3ltZw?oc=5",
    "date": "Fri, 11 Dec 2026 12:43:58 GMT",
    "vu_le": "2026-12-11T15:50:36.036506+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "International Biotechnology Trust holding KalVista agrees to Chiesi bid - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFNNZnFoWnZzcGpmVnN0bFJNMG1pZmNNdmhIU2ZpNXc4MU1aVHQ2WmVEeGtRRlIya3RHZ1Z2UW1oT2hJQXpCazFzRnBnRTJUdVc1dDhuVW1BOXVXSzhISDA3U181UHozbk5KaXoxM1Z1cnFiVzdIOTVteFNUWVNDNHdVZTE2Yk16R01iZjB0TzdVbFg0LS1mXzdQY1pkVVBa?oc=5",
-   "date": "Fri, 11 Dec 2026 15:30:00 GMT",
-   "vu_le": "2026-12-11T15:50:36.036506+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Amazon quick commerce fast-growing in India, learnings help serve other markets: Amit Agarwal - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPLTFEZlRLZU5ZR25pNkg3d1JvNURuWGVtRTByV3ZRYkhmXzIzRVlDWEZzZFExSVE0QzlLMXNEODF5YV9HallvLWVIR05wQ3duMVZyVVRDcDRoaXFUWDAyME14R0V6Sk5GX2xRNzdmekRXYl9sRnVHc2xPX2U4ek5XTmc4ZWtXN0xEZzN6ZFVCU3dLQnVTTDh0OWxma2VRVWdOV003cTFoNGNiUWdWSHlhVmZnRERVV2ZSWHNpVkk5Z2RydUhOZm9ld09vajlVU0o2N3Rtb0pBOWtVcXBlbGhmYV9WSWI4SVlhUmVXdmZUc1d4NnFTRmc?oc=5",
-   "date": "Fri, 11 Dec 2026 13:20:00 GMT",
-   "vu_le": "2026-12-11T15:50:36.036506+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Can Anthropic stock continue its recent climb? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMjFudnBPeWFrTVdfQkZsRm91OVdQaTVoXzhkWUNnbWJvY3JBalFHd05LcEh2S25nTWtLS3ExQWk3VVFIZTJ5YlVZOTV2Ym80QmxkMGV1VGZ1em9mTk5zSUk2S05zTnNnRnVNRFZtdHRMSlZoOGNiRGxBT1RxaDNIYnktN3Q2M0pzenR2Xw?oc=5",
-   "date": "Fri, 11 Dec 2026 15:27:24 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le PDG d’Anthropic, Dario Amodei, nommé « personnalité de l’année » par Time - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVdDYzM5cTVGU3ptTTg1LTBwYVNyX1JRNzhRZ2F2RzItc05Vc1NUaDUzSG5qYndpTUk4WERLWnZJTVJBMTZyWXZDb1RzQUd4LUhLNlBzQnUzTXh4SG1ITkFFeGQwOFlJVVlyVGM4eGxJMUlmc2VXU1BxN1p4TjhkWUIzN29tZWtHOHNIR1FxNURtMWxNZ24tQ1ZzdTcwYWwyT1Q5TVktdlc0dGYxbV81XzRzMXRQek0wQy1HdWRndEhkWmZoSE1WX2tXSXQ?oc=5",
-   "date": "Fri, 11 Dec 2026 15:30:53 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "BCE et Banque d’Angleterre: nouvelles hausses de taux attendues - allnews.ch",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObG45dFNheC0wSUlHcG5oUDNteHFBcGZ6T2Q0TE9KMzE5M0doZ2ZrR1A3WWZ1ZmdNbFBMcHZiRTVIalJwd0F4WlZGRy02THJUYVBWNjU2OWF1MGp6ekRrNF9qSXRCcGpqTWpmNFlHaWJWQzNsdVR6RnQtRG1OUGM5OVo3UnlldUtPN1o4ZEFNNWlDanRyWVNBV191dUplZUpTYWY5cWlycUU1YXNIMU9oZw?oc=5",
-   "date": "Fri, 11 Dec 2026 10:18:28 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asia stocks slip as Nvidia turmoil clouds AI trade; China chipmakers rally - Investing.com UK",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUY1Q0ZsdmRnRklXT3lpd1dLX1pidS1Ra2dPR1RlVDNPTXZxRDZxUjBKcTJaRWFGdGJsZGxXcXBSY0ZPdzJlbzhtbUFSNFNXWnpSWVlkQUZkQzNFdUJXRmx1dS1DamppWVNxZW1jdzB5VTB6NkVaWHA5UDFBWmRHMkdoNjgwRDY2d0VMNU1fYm95eEJ4NXJiZHlIUy1hYl9DZ3R6Y3JTZVIzYXlDeGZkVkFRWVNDbTJnSk5N?oc=5",
-   "date": "Fri, 11 Dec 2026 04:12:00 GMT",
-   "vu_le": "2026-12-11T15:40:36.686264+00:00"
   }
  ],
  "erreurs": []
