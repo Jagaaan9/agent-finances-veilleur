@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44305.37 EUR, jour 1.72 %, mois -33.56 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44362.36 EUR, jour 1.85 %, mois -33.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,8 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - TradingView
+- [Banques centrales et taux] Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - TradingView
 - [Marchés mondiaux] Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo
 - [Intelligence artificielle] Forensic Analysis Reveals Chip Origins of Open-Weight AI Models - IEEE Spectrum
 - [Rachats et fusions] Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail
@@ -462,5 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Stock of the day GE Aerospace surges. Analysts tout these markets. - MSN
 - [Défense, énergie, matières premières] Kratos Defense And Security Solutions (KTOS) Stock Looks Above Fair Value After New Contracts - Simply Wall St
 - [Crypto] XRP price at Dec 12, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] OpenAI's Annualized Revenue Just Went Flat. Here's What It Means for Anthropic's $1.5 Trillion Valuation. - Yahoo Finance
-- [Anthropic] Why is CoreWeave leaving the Nasdaq-100? Its market value shrank below the cut, six months after it joined - Nacionale

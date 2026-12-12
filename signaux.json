@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T20:10:37.066719+00:00",
+ "mis_a_jour": "2026-12-12T20:20:35.681224+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44305.37,
+   "prix": 44362.36,
    "devise": "EUR",
-   "jour_pct": 1.72,
-   "mois_pct": -33.56,
-   "volume": 91.32175588,
+   "jour_pct": 1.85,
+   "mois_pct": -33.47,
+   "volume": 91.43133477,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,20 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4VkZMMU9DUG5Tb2xQLWlDeV9fN19IaVhONThPa0ZqMFNoc1lCV2F5bFhGVi0xYVBRUXRETUNXV0NCQ3pxQVAtdTQxMTJ6bWRNckxCZEU2UFprQzhuNWQ2TWYwUWxVMFd4aFRhdmRQVUROSXh4cU1N?oc=5",
+   "date": "Fri, 11 Dec 2026 20:42:26 GMT",
+   "vu_le": "2026-12-12T20:20:35.681224+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04NEFGMGVERk1fQ3R4ck1Ub0VESUJ6QmlTd3Mzb3B0eHVGVVF1UXJ1VHBFdzhUcVdOdnVud0hTVWxZTW15NjJxMTBSS0NFWDI4VzB6YWVSWV96U1BLdzlCdmpURXY1UkR2STBmUFhBanpRMmJIUVR2dg?oc=5",
+   "date": "Fri, 11 Dec 2026 20:42:26 GMT",
+   "vu_le": "2026-12-12T20:20:35.681224+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
    "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
@@ -6495,20 +6509,6 @@
    "titre": "Huawei projects tenfold surge in Ascend AI chip shipments despite US restrictions - South China Morning Post",
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUEFNVHNzS1dqejVndy0zOHM3WmppcFNTdzJybE5LTUQ0VnB2cG4yWHVpYk1DOVNibUkzX1FHWEd1OE5uWldMVzZlVEEwNkIta1dKMUF5Z2ZhSmR4azVPb0E4OGtwSF9Hcnk4YWFJWEgwWU5hYkxjRXM2aGhkZWZIQVlWbG0zRnAxclBHQmV3SHdUWENwd3lqV1oyTHNCdW5NWmI4NzVWZmlXUjA4TFVlZFQ3cjhkd0xrbkRzcGdvdzdxTHQ4LVhacVVfbXTSAcwBQVVfeXFMTk85YndrS2xKX2NoQ3k1bWFHY09HVzN2VGU5R0oxNlZUcEg2bjdHR3IwRElkbkYxUGRJaHJhTExSUU9rYkdCYXBFWmlIUmtTTkNfWmk2SUFXZFR0eGRad2hxejY5VF94ck1pMnB0bXJxbldsV0tkX0VQM2g5UlZtdGlvWlMtRHo0TWlYdnpQMVBIeXlqV3V2SkFRU2NadHVycUk1WkRaRVZ3MUNlS3ZzTVExMTBDUERDdFJnOHJhX01EV0xkOGVBTFRxUC1K?oc=5",
    "date": "Sat, 12 Dec 2026 07:19:18 GMT",
-   "vu_le": "2026-12-12T07:30:40.952070+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Destination XL urges shareholders to vote against merger with FullBeauty - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQR29abTFmSnU4Qk5RcHk0ZS1iRVU2N2JHUTU0eTNCazBlQjh4NTJzZ1hMYXNkdkgxX0VwWTFXN05IbTByWlJuaHU2VGlmd0Z5Q0ZlNkE4emJPak9wSlozWGp6UFlPeHNrZ2FSSkJiUm9MbzBuamExZ1psNkFQb1BfTXJHbjNNYzR5YmVENUtWYWRLSGZKVV9HRzdqOThWZ0Jhd0lZZmgzTlVBUk9mVl9IMVlYRDNyZFpuUDRpaUdHOHNGRGJzRTRWNzdySFBUNVhP?oc=5",
-   "date": "Fri, 11 Dec 2026 12:18:00 GMT",
-   "vu_le": "2026-12-12T07:30:40.952070+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Why Nvidia, AMD, Intel stocks are rising premarket after Thursday’s steep sell-off - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZUFOdjdzUzRiNDZoVUdTRkkyNXR2aHJRekRPZ3dIUjhKU2NuRDh5WUJhdHo5X195TjFCZzhTXzAyNFdLWEQyZ29nVGdyOUJ0MTY1dGdUa0ZpNTNBZkRKbkFQek9XZ2FtV1BHbXpTWTZEbmFPQTlrRUQzZEpaWWRJUnBlUk9hVm13TTNvYVN1TzVTOVBYWDhremtLajhfbUdrY0p6WTBGV2RRaEF1QXlpR2djVnBZSElCUGc?oc=5",
-   "date": "Fri, 11 Dec 2026 13:04:26 GMT",
    "vu_le": "2026-12-12T07:30:40.952070+00:00"
   }
  ],
