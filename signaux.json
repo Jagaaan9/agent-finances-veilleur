@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T16:40:41.306540+00:00",
+ "mis_a_jour": "2026-12-12T16:50:35.569155+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44679.47,
+   "prix": 44500.08,
    "devise": "EUR",
-   "jour_pct": 2.58,
-   "mois_pct": -33.0,
-   "volume": 72.37917895,
+   "jour_pct": 2.17,
+   "mois_pct": -33.26,
+   "volume": 76.17873675,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0NmZGlkSnVNSGJ5bXVGU3lfR2RELVRWdnFwTzVQTlotSEsxM1Z5dWRJaWNlc3djdk5fcEhxVVpKYjA1R00zdGVjUFFic1lRbW1kWUhzNVFVX3lrLUExS1pYMGRQOTNIYXd4dkFKbkZQNTdIRTA0eVFLZm1yV1VQOGVOZjNCaUE?oc=5",
+   "date": "Sat, 12 Dec 2026 15:45:00 GMT",
+   "vu_le": "2026-12-12T16:50:35.569155+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Portuguese billionaire footballer Cristiano Ronaldo linked to Al-Nassr takeover bid with Qatari investors - Billionaires.Africa",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTFhhLWZ1OUZnVk5fUU5pTVc5TWtCNjQ5UnpyRVBtQnFwdWVFblJDRl9WRF9ydEJVZ0tHalpBNHRVRmxZVlR1eGhLLTJQaDFuTGJJOWFKeTc5M0dLUllwVUxqdWs5SGcxc3pFajM5eXNlMWltV0lVNGwtS1JqcHN5S0lYMVBLSHFuUVl1WWpjZ0RQbnZ1T2dKTFR6QXY3ZDlPZTY3Y1d3M2trcnRpZWpzb3VsM01nUVZWa2ZnSW1lWFlpRXV3LTVxZEY3elNTejBBbmZwU2s0bWZqNEpyQWVlTGdWZw?oc=5",
+   "date": "Fri, 11 Dec 2026 19:43:51 GMT",
+   "vu_le": "2026-12-12T16:50:35.569155+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Netflix Wins U.S. World Cup Rights for 2030 and 2034 With Roughly $3.8 Billion Bid, Beating Fox and Amazon - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ILUo3VEtKRkdoOVF2NUU3bjhvcm40dE9FcFp0VGo0cWVDRTNaR0JoTFo4cUo4MVBHYWtpRmRGRUNUM2Z0Zm5EVWt6bE1Cc2owZHVXSmdFLUpORTRzM05RelRxaUEwR3F6TFVUVFFxbkFhRVZqZVE?oc=5",
+   "date": "Fri, 11 Dec 2026 18:25:00 GMT",
+   "vu_le": "2026-12-12T16:50:35.569155+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Chord Energy (CHRD) Undervalued After UBS Turned Neutral? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdl8tTFFpdnFsUWtDZkpxN3c2dTZraDhMMGtMTDkwM0UtUDBaY3JlTjk4c014UFFXa0d4MlZVbGZBQjFKM055MExBcWFaWXhLeEg4bUVxZnRVZXBGVnQxQ2g3TlFXTHVKT0NkcVNJZXFvR1VwTWs5Z2ZpSFo1bGVndVdsUktBNXBjS04zZ1U2bml1UC12V2xBRjdIVl83b3c?oc=5",
+   "date": "Sat, 12 Dec 2026 14:11:51 GMT",
+   "vu_le": "2026-12-12T16:50:35.569155+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXE5dlN0aVVMcXdJNk9FZVhkXzN6b2t3ZUJ6VTd3RGd4Z0YzMFZsd3hNTHFjWWxNcGJSd3MteGFLMGZaYW1fRTlQRnBqVk1YaVZKSDVzYUg0VDZ6SXVFYzhLMGY2dGthN1BhYVJmSXl6bDFUQW8tOFZhNk44eGZfaE96WkwxZDVQTHN5ZlBOQUNOUE51WWc?oc=5",
+   "date": "Sat, 12 Dec 2026 16:11:51 GMT",
+   "vu_le": "2026-12-12T16:50:35.569155+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 12, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVXJycUU5X0dmUDIxZWNFOVdFbjhVR2dLbWFRaDd3SENNN1VTZHJuQm5BYTlCQlNOQldYbHVOQzUwMFA2b0dDcUdHU1EzUk5KYUpQNTdkajBZRjJDX3lfdlI4dWhOQnRFSER3WkVaaU84b19ROUpsdW9WMm9VWGpTbDJmclRxVzU0NDh1NHloZDhSZGZSNFB6Y0hVeGJhV3pnM01VSDBncWhmWjZTcTZF?oc=5",
+   "date": "Sat, 12 Dec 2026 12:12:22 GMT",
+   "vu_le": "2026-12-12T16:50:35.569155+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnhyQ1lJbWc2VGwtcXdTcC1UVnN5VzJsbjRjYlJwRWdia2JTU3RYSnVjUXk2MGNMTV83TWlYX1VVYjlmTWpHaW43RDNIREZnbVh5amxrckRmSkotT1dVbUFnbVdxMUY0SXN3Ylg0ZHFqY1JtYURvOElwVllhZ2pTWnIwN2V1dw?oc=5",
+   "date": "Sat, 12 Dec 2026 15:19:18 GMT",
+   "vu_le": "2026-12-12T16:50:35.569155+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic co-founder Tom Brown to gift shares worth about $2.4B to nearly 20M children via Trump Accounts, he announces - Dealroom",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMk5yZTlZODFPM3dHdmVPR1V4bkVWQjZTdXNEZDNNMVRQSzMtdTdFZFhKVzh4Y2RVU090a1VWX2VWT1VUaGtuc1BncHphd0laNVdPdjNjeDliVlFheFJpTFNFeWVERzNFT1lWUWNLNWpfNnU3aU05ZDdta3VGNm1URXQ1cWZTcGxpMWVaajYxS2g0TzNQMTltMVRrOTlPYjl4ZmxwOWt3Q0JvaDNSd3ZSTGgyNUtIb3BtRmpPTjlSWDhtQzZoUEUzMkxmbjVRYkxINmJz?oc=5",
    "date": "Fri, 11 Dec 2026 21:10:57 GMT",
    "vu_le": "2026-12-12T01:00:40.021383+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "OpenAI Eyes Early 2027 IPO After Anthropic's Successful Debut - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWVCQjBnam1yaXF5WGhjRy1VX21QMTEzWDlyVnlzWTd1OHJaY3c2NlBEY0RTY20xdnBaZ3FUS2dPc3h4LXVyS1g5YmNyUmp1YzJfVzFnVURFLWNGenJuRVRJRElmZ2hvNmdjYkFZZVRGcU9uQ3dIN01UbFljLTVqdXJnOTA?oc=5",
-   "date": "Fri, 11 Dec 2026 22:01:00 GMT",
-   "vu_le": "2026-12-12T00:40:35.976592+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Lifetime Brands' Drop Is Understandable, But The Thesis Remains Unchanged (NASDAQ:LCUT) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWFlhbDRYdjBSRjZoeHFnQUdCOE42MERsUjcwSk5YdHNfaWlURFM0UF9remZpTnMtYXhUQW53czlTMWJxSkZNRW9IUVpTcC1MNVl4cDlVeWlaTjV5VHdqbGRQdUFwY2VBdHh1dXdYamdFU3lsZXZFY0pVUVhsa19iX0w4aWwxa1ljQ21OOGlpcjAzQkl3OE9UcFVkai1JRUV6MXRaMHdPV3BpdDhXNUNET19R?oc=5",
-   "date": "Fri, 11 Dec 2026 20:27:35 GMT",
-   "vu_le": "2026-12-12T00:40:35.976592+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Amazon Emerging markets Lead Amit Agarwal shares India's success story | ET Conversations - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSXhad256UVNMR1RaWEwzTTNpUVhGaTh3aFFTcU1BZW9RZHh0SE1uMm50V1RJdVRzVVUtbEt3SWtmQVNMNmdZYVg5dmZwQXFMT2VhRFdZOGMzQ29aMGw4VXVhQWtNV3pBWFdTdDNCbTZWenJZdEtaaE81RzNMa1NWcTRSSWJJalNJdkEtdWJHU094eE91Qkp1REtVdklmY0VTbi1VZkU1eUw3dngycWdtSWNlSGljWGZsOGdwLW9sN3BXd2FCNEhWZ1lXbWZvOUY0bkJhNDRqbFJ2M3JrQTVMaEJ4Z1A?oc=5",
-   "date": "Fri, 11 Dec 2026 09:44:19 GMT",
-   "vu_le": "2026-12-12T00:40:35.976592+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street’s Great Money Machine Cracks as Fed Turns the Screws - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1FOTmlYSE4xbU9KLTg1dkFUS2pqak9qRU04dTM1cmFfODAyc0xwWW4tVFlBQllzVU9nYzFHVzY5aXM3bmozSWlGWkdoT0ZHd2J1NTltQURiajVQQ1prZDU2ZGlqMTJfblh6Rmk5MmtwLV9ZeG9zSlk3QlFIUDllX0sxcHdBVEVlQ1Z6Z1FMeE1EUHFSYUpCcV96UFRDZS12ckNNLWo2WHRsMUVzNUlrRmdsbHlCQQ?oc=5",
-   "date": "Fri, 11 Dec 2026 21:12:01 GMT",
-   "vu_le": "2026-12-12T00:30:35.619417+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "AIR FRANCE-KLM Cours Action AF, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oZGRqT0RwNDhIdzJYcEN1XzdPa3VfRzlGcmI0OGlhOHk3aVJjdUU5aDE3NUVJS0g5aUdHR3dCaTQtSW9xeVFLUFZCcHVNVkRY?oc=5",
-   "date": "Fri, 11 Dec 2026 23:13:59 GMT",
-   "vu_le": "2026-12-12T00:30:35.619417+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia's leasing plan could slow AI chip sales, market expert says - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnQTBBZXFQNEFOd25DejBocDdCQWZ4dEllYWFPSXFqQ2p6S3loNVF3eUF6U1d2YjRXaDFLMlNldzVkQkpnRmxBSWJJUXJCM0RVWmhKQXV6UmxxNlg1cm4xS1dHeTctdnMxTGRMSUw0V3dkMzFheHFMcjZn?oc=5",
-   "date": "Fri, 11 Dec 2026 23:06:49 GMT",
-   "vu_le": "2026-12-12T00:30:35.619417+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Why Is Dell Stock Trading at Such a Discount Despite Its Record AI Backlog? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzg3c3YwLUVLdTBac0VqSTV1dXhOd25CRXd5bzl0UlhiWDFDbkxDVTVrNzdiY2JpY1o5OW80TUNWWVI1WEtabFJXQlNRUmNrbkdyczU0ZU1NbVZzQTd1MW85ZTFrV3B4MC1nQ3BNX3d6YUFURGE0MWk2S1o4TkVPZU9HeGpqbW9vS0MwcWQ1dmwwenZ2Wm5rQ0JuSHAxcEk?oc=5",
-   "date": "Fri, 11 Dec 2026 12:35:00 GMT",
-   "vu_le": "2026-12-12T00:30:35.619417+00:00"
   }
  ],
  "erreurs": []
