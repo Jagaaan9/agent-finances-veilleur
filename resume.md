@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44751.05 EUR, jour 2.74 %, mois -32.89 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44679.47 EUR, jour 2.58 %, mois -33.0 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic co-founder Tom Brown to gift shares worth about $2.4B to nearly 20M children via Trump Accounts, he announces - Dealroom
+- [Banques centrales et taux] Vers un « marché darwinien » sous l’effet de la Fed - CoinDesk
+- [Petites valeurs en croissance] Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In? - Yahoo Finance
+- [Défense, énergie, matières premières] What Does General Dynamics (GD) $5.35 Billion Abrams Contract Mean For Investors? - Yahoo Finance
 - [Banques centrales et taux] There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com
 - [Rachats et fusions] First Hawaiian and TriCo Bancshares Receive Regulatory Approvals for All-Stock Merger - Quiver Quantitative
 - [Petites valeurs en croissance] Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In? - Yahoo! Finance Canada
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] MiniMax keeps M4 public, opens limited tests of a stronger AI model - Crypto Briefing
 - [Rachats et fusions] GalaxyEdge Acquisition Corp amends merger agreement and updates shareholder structure - Investing.com Australia
 - [Rachats et fusions] Blueport Acquisition Plans Dec. 30 Vote on SINGAUTO Deal - StockTitan
-- [Pays émergents] Weekly Review: Global equity markets under pressure, India holds firm on domestic buying - The New Indian Express
-- [Crypto] Bitcoin at $50,000: Is AI a Real Threat to Its Encryption? - The Motley Fool
-- [Marchés mondiaux] Stock Market at Close, December 11, 2026: Nasdaq Rebounds 1.1% but Wall Street Ends a Rough Week - Eurasia Business News
-- [Anthropic] Tom Brown Giving 20 Million Kids Anthropic Stock - Forbes Middle East

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T16:30:38.053730+00:00",
+ "mis_a_jour": "2026-12-12T16:40:41.306540+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44751.05,
+   "prix": 44679.47,
    "devise": "EUR",
-   "jour_pct": 2.74,
-   "mois_pct": -32.89,
-   "volume": 71.89163169,
+   "jour_pct": 2.58,
+   "mois_pct": -33.0,
+   "volume": 72.37917895,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic co-founder Tom Brown to gift shares worth about $2.4B to nearly 20M children via Trump Accounts, he announces - Dealroom",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZllkdVl4MWx0cHUwSkhMOUU3NHdqOXozUDA5LVhxSGljc29vaWhLeFR1M1I4aWZ1T1Jic1VieEQzdzJLaWN1dHlrUlFmX0F2WTM2V1FPdi1BM3NOY281MVFnV29IcEFYWjFlS0dYMzlCZ0ZIZHpoaVNCTFVtLVFJTXFWd1QwQl9jcGhIY1Nhd2dfakVNa2VLc3laV01IUEhnTmdQVmlCaFhIMFJGazF2UEJmT19CcHBzaVlXR0lCR2UxSnM1cGxGNkpDOE92dWJRa3NsV3R1SG9ZeVF5QzhaVGd2c2ladw?oc=5",
+   "date": "Fri, 11 Dec 2026 20:15:57 GMT",
+   "vu_le": "2026-12-12T16:40:41.306540+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Vers un « marché darwinien » sous l’effet de la Fed - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd0RsWU55OXd5VEMyWVdaZVp1TjZha1phTk5uNFpiZHJnT1RmSG1qemhOOWMxRGw4c0dZeXgwOUNEZzdtbGRhdGhWR1dFcDlpbDFmSm5RUlR0TTNmVGZhVmJ0RFBReWV3UC1LTFlna21SNnN3cnE3UGdEZGZXNlRGQmxFSTdsa2VjWGZDbGQxT3NqeDdzUmQ1WDdXOFlsdw?oc=5",
+   "date": "Sat, 12 Dec 2026 15:00:00 GMT",
+   "vu_le": "2026-12-12T16:40:41.306540+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXU2REdHM0RFWGlqMEJnU2RaSnJkNEU0cDljdWR0N2ZOZVJ3d3p0ODQ2VDdhR0lTbTdKZVhzRGk5ZVBpZ0U2QUdXOWptaGo1LVkwWlVFLTE2NFk0TTdWQmg0aXh3azZEbGdRczFlZ0F1eXBxbnJaeERUcnFYeXBpeUl2RnJlb1JFVFgtRFR2X1RnRTJuZ2MzXw?oc=5",
+   "date": "Sat, 12 Dec 2026 16:07:42 GMT",
+   "vu_le": "2026-12-12T16:40:41.306540+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "What Does General Dynamics (GD) $5.35 Billion Abrams Contract Mean For Investors? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZllQOUVvZ0kwakhEdXMteFBwZkRvSjFuQkdKdnEwRVBtMDZ5bXdzNDBpZDBEcFVUa1NsMEZ1TUFHSng4LS1QZ0tkTGNRWkR0SU92T1liS2V1NFIxc005ZXhMYkk4SVF4Um05UmFQSzVYZ0RxTjZJMXUtLVJpVXVpcnFzTGl2bUFHMFBLVG02ajB6aGI5X2c?oc=5",
+   "date": "Sat, 12 Dec 2026 07:12:00 GMT",
+   "vu_le": "2026-12-12T16:40:41.306540+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzg3c3YwLUVLdTBac0VqSTV1dXhOd25CRXd5bzl0UlhiWDFDbkxDVTVrNzdiY2JpY1o5OW80TUNWWVI1WEtabFJXQlNRUmNrbkdyczU0ZU1NbVZzQTd1MW85ZTFrV3B4MC1nQ3BNX3d6YUFURGE0MWk2S1o4TkVPZU9HeGpqbW9vS0MwcWQ1dmwwenZ2Wm5rQ0JuSHAxcEk?oc=5",
    "date": "Fri, 11 Dec 2026 12:35:00 GMT",
    "vu_le": "2026-12-12T00:30:35.619417+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQmVLRGdmN2xuU1YwX2JWaEl6cmJfN0phUG9rbHZRaU1NcjMwdTN0ZXh5OW1iZUh4b042aEgwYm5pUE90UE1QdGRyQnIzZG15dFlHdGh5YkJSRHU5aUtDRENpX2N1eDJWT3c3ckk5aFY2VVlGSlhBV1ppckhON21iOF9ZeFNYS1RoWWtfakV6ZjVHMmdKVVhEQWFnQlA?oc=5",
-   "date": "Fri, 11 Dec 2026 23:58:15 GMT",
-   "vu_le": "2026-12-12T00:30:35.619417+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock rises as CEO takes aim at Jensen Huang and Mark Zuckerberg over AI safety - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSVNvdmROTThIM3czajZ3aG9PczNHNWxzLXBzejlQNmtLWDlzV3Mwc09aX0QwM2U5TXFxZW9LUDlFZEd2ZVNnRkdnQUlZcVJsY0RSNzlWS2U2THg0a0lIcHB3RTZLRzgzOVQ1dm4tRzAxZmdWNUxNbEFVRV9yb3pYOXZrWjlVR2Q1U1BUOHlsS2ZQeUlRSmZmTTVJTEVmRkZQUnlpMlRUOG14Ykt1c3YwVmNoSTF2T3l4Y1J6c0dmcjZCbmU0Mzd3?oc=5",
-   "date": "Fri, 11 Dec 2026 17:00:23 GMT",
-   "vu_le": "2026-12-12T00:20:41.088318+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Zcash Is Up 46% This Year While Bitcoin Is Down 46%. Can It Hold On? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdkllb00tdnh3RS1mTVMwcDdYeHBJSkFuZF9KbUVqQVN0YTJRYWd6YmtSNk9UT1VqSWFKa0d0RjBranRrT1JLQ3Zidzl4eXpUQnZmbmlrTVRrZkRzcTRwMjlVZlFaTjd4TXZsbzNRRmJfTEE2Wm5HNlJPdm5qQV9NakxHR1hBV2lZZUZxcEF4SldCSGxGLXEwaWllYW1TcHRrSEc4bC1zZ0JxeUEzU3FZeDZxOEdUVlFyMENsRVdSUTA?oc=5",
-   "date": "Fri, 11 Dec 2026 22:37:00 GMT",
-   "vu_le": "2026-12-12T00:20:41.088318+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Waller, de la Fed, dit avoir lu puis « supprimé » le courriel de Trump réclamant une baisse des taux - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQ2VfVVZTNkZSNWExbHRXdjZ4akhPT0xhaUxpSU1LLTBick8zSDFYYjVsQU1ZTnJWMW5PZFBwMEV1b3FadTlPMjdDTDhoTUtuVVBWNjliZHc0bjhHTE5ILXNLVURsdEx6M3B2MTV6TmxSRlpGcko3WE1BMGc2c0JoOXJzdXdzMi1RTU5JM09IdlVkbVpQbENtNXZuc2ZCcGVwbnladVlDcDNKMFVScGw5bHJkM1VIQmFESmFURk1GeXRhYjF3YXdHbm82VTNOS2laTUZDNndNNV85X0YtZ1ZpU0VVMGZweGZvelE?oc=5",
-   "date": "Fri, 11 Dec 2026 19:44:14 GMT",
-   "vu_le": "2026-12-12T00:10:35.912041+00:00"
   }
  ],
  "erreurs": []
