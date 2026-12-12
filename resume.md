@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44210.92 EUR, jour 1.5 %, mois -33.7 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44194.94 EUR, jour 1.46 %, mois -33.72 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You) - Yahoo Finance
+- [Anthropic] Countdown Begins for Anthropic's IPO Next Week - marketscreener.com
+- [Chine et Asie] HESAI-W (02525.HK) Repurchases Shares in US and Hong Kong on Thu and Fri, Involving USD2.21 million and HKD3.82 million Respectively - AAstocks
+- [Petites valeurs en croissance] UPM (HLSE:UPM) Stock Looks Below Fair Value Following Its 24% Slide - Yahoo Finance
+- [Pays émergents] Goldman Sachs: Maintain overweight on Japan; favor India as a diversification play away from AI-related tech hardware; prefer Korean non-memory stocks, among others - 富途牛牛
 - [Anthropic] Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - Nasdaq
 - [Chine et Asie] OpenAI sets up first mainland China subsidiary - The Economic Times
 - [Petites valeurs en croissance] Fox-Wizel (TASE:FOX) Stock May Be 5% Undervalued On Cash Flow - Yahoo Finance Singapore
@@ -456,10 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] CAC 40 : quelles perspectives pour les investisseurs à l’approche de 2027 ? - Patrimoine Magazine
 - [Petites valeurs en croissance] 10 Best Undervalued Cryptocurrencies to Watch in 2027 - Bitcoin Foundation
 - [Résultats d'entreprises] The PNC Financial Services Group Sees Loan Growth, Holds Guidance as AI Payoff Nears - Nasdaq
-- [Défense, énergie, matières premières] Government Cybersecurity Stocks Facing New Scrutiny After State System Hacks - Yahoo Finance
-- [Rachats et fusions] D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - The Business Journals
-- [Petites valeurs en croissance] Is L'Oréal (ENXTPA:OR) Priced For Dermocosmetics Growth Or Too High? - Yahoo Finance
-- [Défense, énergie, matières premières] European Stocks Fall Most in Three Weeks on Mounting AI Fears - Bloomberg
-- [Marchés mondiaux] Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - AP News
-- [Chine et Asie] Nasdaq Golden Dragon China Index Jumps Over 2% as Popular Chinese ADRs Rally Across the Board - BigGo Finance
-- [Crypto] XRP price at Dec 11, 2026 at 10pm EST Cryp
+- [Défense, énergie, matières premières] Government Cybersecurity Stocks Facing New Scrutiny After State Syste

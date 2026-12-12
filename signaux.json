@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T09:40:39.278074+00:00",
+ "mis_a_jour": "2026-12-12T09:50:35.386754+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44210.92,
+   "prix": 44194.94,
    "devise": "EUR",
-   "jour_pct": 1.5,
-   "mois_pct": -33.7,
-   "volume": 32.74619993,
+   "jour_pct": 1.46,
+   "mois_pct": -33.72,
+   "volume": 32.85545573,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -3713,6 +3713,41 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "This Could Be Anthropic's Stock Price in 2030 According to Wall Street (Hint: It Might Shock You) - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWGRlVmdUS29fQk4zcWdvVVBQQ3U2bW9LaFFaY1dhUW40UTBrR01GNUxtZlRETnZOdEk3dHJ3Y0VobDROcTUwVmx5UDJ2bUNlMkJFYVoyc2JTNXR6UkRKcHFmN25Qa3czSGtCMEJfMzFnNWYxVEpwRlAzSUQwdU16OTNlSzFlTGptd2Z6YXZESHRwREZOVjBhaTA0ZGtRVlk?oc=5",
+   "date": "Fri, 11 Dec 2026 10:26:01 GMT",
+   "vu_le": "2026-12-12T09:50:35.386754+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Countdown Begins for Anthropic's IPO Next Week - marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdVZneEtrOWdWb2x6VjJHd19iajBXQ1BvVmVOMHRYYjlfb2F2bzFWUUhDSENCeE9yT0s0bjEwZlZzaV8yVmdzMVhsYTdIU2REVFBvYldYQW1nOUZsMHhrQmJ1MmpLOTVjMDFWMm44WWNlWG52cjVMaWNCa2RoaDRvZHAwb2pOeVFhazN3eXZxZkpmTUNhWUZrd2ZzbE9EcWxo?oc=5",
+   "date": "Fri, 11 Dec 2026 10:10:00 GMT",
+   "vu_le": "2026-12-12T09:50:35.386754+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "HESAI-W (02525.HK) Repurchases Shares in US and Hong Kong on Thu and Fri, Involving USD2.21 million and HKD3.82 million Respectively - AAstocks",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQVA1QjZ1ZTdYMjgyQWFJMllPSVBlclpRSlp3VEh6Q2lzYjBhNVR0NUZxb1M1S3BzNDEwTFRmbmhuM25qSnc3TzZwalBqWnRtdHB6RENqNk1Eang3eEQyZWZ0SENmRzJTWGxRd1htMTdZbXNtYWZBZVZQcWZJUzZqcERKNXU?oc=5",
+   "date": "Fri, 11 Dec 2026 10:21:00 GMT",
+   "vu_le": "2026-12-12T09:50:35.386754+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "UPM (HLSE:UPM) Stock Looks Below Fair Value Following Its 24% Slide - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT3hHWEZwX3o2akxHN0xnMXlqbGpTQ2xJR1A3Zmw2WE1RT2c0cUdQM1JRRzIwVUpnWGJTSGNrRHEzaDhnOW1VTFAtbE9yTm51RnRxc1Y2TWhhQVNTREN5dmZuODR0RUp4QUk1Mk1ZTC1vRnA4X29XQllUdEZrWTNUbVBZTmp6Nlhwczh1UkgzcFo3cjQ?oc=5",
+   "date": "Sat, 12 Dec 2026 09:14:10 GMT",
+   "vu_le": "2026-12-12T09:50:35.386754+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Goldman Sachs: Maintain overweight on Japan; favor India as a diversification play away from AI-related tech hardware; prefer Korean non-memory stocks, among others - 富途牛牛",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkFzNWdENzQ5ckZ0S3h0djFxd2FhNjBOTUl6S1RscVZ6NUVqQTltZU1zanJTRWhDd1NpRV9WVjRLMDJGWGhTcjl1Zi1LSEtRTnVBVkdmUlZkMEp1UXZkc0ZwaW5JSk9iSUVrUFZ3eXRMNVprc3dwMGlFWUJQRE03TjRrd0JvcVVQTUc1TVl4cjIxVEZhb0FNWjJmaU9faEN2Vl96Vw?oc=5",
+   "date": "Fri, 11 Dec 2026 20:25:24 GMT",
+   "vu_le": "2026-12-12T09:50:35.386754+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSUtsd1I3X2JwZExGVlBQZnZtODkyQ1diQVNwSXQ2X1A3aUhRXzJOcTAyN1pXM1NFMS12djRFLTJqcDRkelRFSG56MnQtcUVMM1BVUllmcGhpRktOa3pUbVpnTWhRYW1FUWlsbkxFcEFlU3hVN3FHTjdyRkdwYzFkTFhwLXdRbzI3cDNabGpzWQ?oc=5",
    "date": "Sat, 12 Dec 2026 05:50:00 GMT",
@@ -6475,44 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRV9OUGxRR19PWVpxX1VxZ2U4SXNTXzhhSHNjQWhXWGRKTWFuZnZBVmRzUm5RcFVGVGxWOGdKUzgtX0k0TmZ0MDgza2tCcWd5Sm9QanJGb0FJS19kR21jaUxLMWFHcXFuQnR0eXRQdUZXbWktRHAtblRGaFFUZGNENVptbGFET2tSYW1HV3c4T0FYaGJlSEFR?oc=5",
    "date": "Fri, 11 Dec 2026 17:14:24 GMT",
    "vu_le": "2026-12-11T18:00:37.435042+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Michael Saylor’s Strategy Slides 4% Even as the Stock Market Rebounds, Leaving MSTR Down 49% in a Month After a Fed Rate Hike Rattled Crypto Stocks - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPV3EycHJnOXIxV0VOOTlBYWx4ZUJqYXJMb0t0ZGlIenFyUC1DMEwwUmV4VHhqX0Q3TkNCaWlrYU55el9rNTdNZ1czVDBRQ3BqcGhqaHkzbzB0VTVfbHk1UlRHWENPMTEyTHpmbXZuZzl0XzBkYzdrYVR6OHc5aFV5YkRHUWdTdGhraURCOXNsbjRxbE9WU2pmdlF5MmxOWldZVktPaThfUnQtUHdyV1psV212aGdKUjlkMDI5Z3M0RUp0V05PZHJCeUZyTXR5cHRmTzY0dUpmNVMzZnU2Q1o0LS1zZThjZjF2c2RxXzcxaFZTUVgxTU41WkJHdUZDT1N0RVZEcy1tM0U1UGVQUXJYZFdpZVRKcmxPNDNLUEhsTzdRMzhHSk1wUm90VndGUEVmdDc5TTI2THlmaGFuZXNZV2hlUzV4V3liOGpNOA?oc=5",
-   "date": "Fri, 11 Dec 2026 17:27:54 GMT",
-   "vu_le": "2026-12-11T18:00:37.435042+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic et OpenAI ont répondu aux questions de l’Union européenne, selon un porte-parole de la Commission européenne - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQW9HcGk1ZzNyOW9qUGsyMlpUZnVEQThyVUxmbWlkNlBWM0M2eXlYZUJQZVp3QUdjM1RVSkJBejhwdHRDcDZNMjZLVlY4V1ltSDBJY3NqbEFmWHBHeVRHWTdSNVl5NmVmakFkUlhzMl9kVlRXSkFjN0FqUWpFQk5nNDNJeGlYd3lfeEZ0dWw5M1huUEd0OHhtblhTTEs5VElFT0J6cTVrXzRHSVBWOHRJLWxOYUptdXFNYWh3RFBWUl9iTWVuWUE5akFqRnZHX1FOZDRyeDNGN2N0SEd2aWVGN2F3OU5MYzRoazBF?oc=5",
-   "date": "Fri, 11 Dec 2026 11:42:18 GMT",
-   "vu_le": "2026-12-11T17:50:39.994104+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street’s Hopes For a December Rally Fade With the Winter Sunlight... - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU200RWdDcm5WdEVXZFlxSTJHSnNoMGNqNXJQVEVpc3ZtcEdxUkc0d0kwYzdfajFJMHI5TmEybTQ4SGZYak1zUlBJdS1TV2ZHbk9LZ1lJdVkyOWlPZWZNMmE5eVdRUWtWQk1KQnFaTThVTl9hczhJZ1Z2TFlQRzViMEZ1NWdQMzJKMmtCYl92V3RqLWZUeG8ydmxxYVR5MXpmQjdDWERvZzhXZ21aSEh0Uw?oc=5",
-   "date": "Fri, 11 Dec 2026 17:47:45 GMT",
-   "vu_le": "2026-12-11T17:50:39.994104+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Super Micro Is Down 14% in a Week on the AI Selloff and China Chip Probes. Time to Load Up? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1VudnVlMFRERGp4STh2VlZHUmZ5U1cyY20tcklSUnVoTkYtUDRhU0dSWS00alYtM3FKY2pOVTBmRW9Gb09ibk5kcFJUR1NSTjFYcVNQc3VLNHNMb2YxaTJONFVuTG9BUjBrR2xsMmZKd0M4M2lEY2FNVkk2RDhzaHE0MmtRNDVIekNUUzdKaGg4cDQ?oc=5",
-   "date": "Fri, 11 Dec 2026 17:08:21 GMT",
-   "vu_le": "2026-12-11T17:50:39.994104+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Ionis Pharmaceuticals (IONS) Stock Could Stay Above Fair Value On FUS ALS Trial News - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaE9IbWVTWDN5TGozU3VSYVZ2NFlmY3B5Ry1jcmRvUXBIVWlPTFJSenNFcmdnMllTQnZJWXlyM2trSkNDSEdBeDhwN0w0RHVSTnBBaHkyaFRveGtVSHlyVEVDcjVhYUNXcWx5OFNNMWFmYjRUVXlmOE9KZDlqNWFTWjJEcmM1emV1LVlqbnJrOV9HT0hnOFZkWUgtbThSV1BscmdQSVlB?oc=5",
-   "date": "Fri, 11 Dec 2026 15:17:45 GMT",
-   "vu_le": "2026-12-11T17:50:39.994104+00:00"
   }
  ],
- "erreurs": [
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
