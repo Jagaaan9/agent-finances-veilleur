@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T17:40:41.034681+00:00",
+ "mis_a_jour": "2026-12-13T17:50:36.566124+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44416.79,
+   "prix": 44422.7,
    "devise": "EUR",
-   "jour_pct": 0.53,
-   "mois_pct": -31.29,
-   "volume": 75.46155343,
+   "jour_pct": 0.54,
+   "mois_pct": -31.28,
+   "volume": 76.70995309,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQc3NReWw2WWFSQXpqSGlZVnAtZlZsbE1RSkpTRHpXS2ZEX015ZFZNRlhKS1hwWWM4R0ctMC10M0VtMGZFUjAtTk9VQ1FhNXBIV2NpZjJCTEpCck5vMXF6bXZ3QTFIelB6TkxrdnYzSFQtdVhJeGxkanA4SGhaWVRoYW5DT0hWSVRzTEJnR21sTmN6M3V3aG5GQllaaWtVWUJxaERFbkY4QjRnVUZ4ZTJmRjV4QWp5Y0VKZklMckd3OFg2blJ3dkxqSWxpZVdSc0R1eXlzaFFDYUMxZ3k0RkRLY1gwSTd5bDhwRDUtdlFvaks3RS1nNGcyaG5n0gH_AUFVX3lxTFBOdFdTZlptVFZ1MjUxQWJFNWNCZ3gxUmlzazVGbmZEcWd1dVBYSHVDVVBlM050OW5xd21jWmhMeUNOdGUyOWlBRFdXVFZpQ1MwZllIeERzcnFQclJNMW5oLWxmaVhpRTFNY3IwYVpETFExZXlUcHZuOHBCWDFIZGo4R2J2c0hYeVRabDF5bHVCVlFraHEwdjVWVDkxNWhoSmVLdnpLcUVIUlZ5b0NMaFJEblZxWlUzcjRWMGFQTmhmZlNCVlpqRG8zVXJhbWdMQWw3d1puX0oxLVZ3WVk3ZHFoNG9tWUg3amRSeG44MnZxLUNucUxpQ3lzVzFqZm9jaw?oc=5",
+   "date": "Sun, 13 Dec 2026 04:21:36 GMT",
+   "vu_le": "2026-12-13T17:50:36.566124+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia Chip Test: 1 Millisecond Puts a GPU Within 100 km - FourWeekMBA",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0k3THJmX3QxV1NPTmM0V2F2N2RTN0VwMHR6OC1EYm5iZXU4NVdYMDRneVkwQnBoTFZVQTBpMVA1TE5aOXZZY2hWUlF5b185bUtyNXdsQk5TcWg3VHZITDNaRFJySE1hcWMyQUd1MHNWX2RJUzAzaWxfbF9FbVJqc1o3NXdRZ2FZQUxN?oc=5",
+   "date": "Sun, 13 Dec 2026 17:45:36 GMT",
+   "vu_le": "2026-12-13T17:50:36.566124+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Is Broadcom Stock a Buy Right Now? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcDFpYWZQRllhZ21jcXl4ZEtraFhiM0MxMFdPN25vbkExdU1rNml6LVV6ZUlVRVkzaEo4OFYxeS1qc1QzN3h6dDRINTZONDBpZnh2dElidGFnZHNvdXNZNzdMVzJMdER2b011Tnh1eUN2Y1Zfd2w0N3MwNUx6a1htOXJTdndWSkdfeE1TaTBObkJwSnJBYXBsb2hUR0dMdFlnVTJPdE5YVzRqcWZBckRHTV83b2hyYXlndmc?oc=5",
+   "date": "Sun, 13 Dec 2026 16:52:02 GMT",
+   "vu_le": "2026-12-13T17:50:36.566124+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Top Defense Stocks To Consider - December 13th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEJnYmpzZkZSYlo0RXRfRlhvSHF6ZTJtcGpYWVBndnp5RmFuVElJRXhnMTVzN2g1dUk5ckpGWEdXLWtqVHlmSUZBNVpPbklpY1BoX0pUUG9XXzFqWnNzeV9RZmhKbEVYQ1o3Z1g0WjRZZ09RYklfdWxoVS1YaUpJUTVTQWtKemY0RllPcTJnald1azZmaVZ1eXdzTWY5ci01TDRsUmNn?oc=5",
+   "date": "Sun, 13 Dec 2026 17:22:00 GMT",
+   "vu_le": "2026-12-13T17:50:36.566124+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM2h4UVpTU0RIbFJxb2JGRUluY1gzY0xfUTdGc19sb3AxYkxCdVJxUjFLd0dvOGJmLWwtZUdOVEVTRTBUcXdvSlBIQ2Mwc29nMnVTdVVaYzloUklad0VxekR2Y2lzOTVFWVBWN3R3aG1iYlNLTHo0S2ZKZUhFdDZjMzBtMXJrUThhM3UwRW9qTGhrM0Mzb1RyTnVyd1I1UWphYXc?oc=5",
+   "date": "Sun, 13 Dec 2026 16:44:37 GMT",
+   "vu_le": "2026-12-13T17:50:36.566124+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia - NPR",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnQ1UzNvOXMxeHFuWVFLek5FV0tYQVB3QlJmVlV0Ylh3R08zSlo4OENJWlBLOUNyTE5IRnRVdUg3VThZT0pmX3M1c2dMa2tEN2x5cDR6RmdQcms3dnVXNUFaOVdYSEgwdjUyMnlLM1lSRGo0MV93bTExVmRNNVc1T3RQdE4zNS1GTlE0THlleS1Xd09NOVdmb0xPeXVhTXFYMnJFbUU4VnQ4NWdjSWllWXZCaTY?oc=5",
    "date": "Sun, 13 Dec 2026 00:00:00 GMT",
    "vu_le": "2026-12-13T05:30:36.178153+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "About 600 firms apply for AI security scans after spate of Hong Kong cyber incidents - 联合早报",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQWVVN0JhWXgxNG55TnBYTUFpbWl1eE4wYmdaTkRRbV9ad2FjZUdvRXE3cUpLWG1RN3VDcWhGT3VQbnlEMXI5QUN3R1d0UFdiOGh2c05jR0tDOW9veDlvbkRwYmVuejMxVjdSbEZ0MWZYb09zSkh6N1lDeExoTjZpcVdWQmt1UnFfNlZrUS1iTWN5MGZ0LWNDSHlZTFJEYWo0UEVpWnkycE5Cc0lxVzluSjM4MmRmVEd6?oc=5",
-   "date": "Sun, 13 Dec 2026 05:18:22 GMT",
-   "vu_le": "2026-12-13T05:30:36.178153+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Struggling to pay off mortgages, investors are turning to selling stocks. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSzhlTk1yNG9BeldYZHZLYkVlekM1VUhBT1RRNEkwS283cjlCMTF0MFFES0k3a0FndmdIeXh1RHNxcVVLOXpKQ0NvTmMxaGR4V0pSM3JVQzlmR3MyeURYM2Z2ZEM1X2lSNzhlR3Z5M2lWVVc2SzhhZUx5ZkQzNkUwMk1wZU9pWTZmcGZMOXJR?oc=5",
-   "date": "Sun, 13 Dec 2026 05:29:38 GMT",
-   "vu_le": "2026-12-13T05:30:36.178153+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "BlackRock, Fidelity to defend Bitcoin against AI, quantum threats: WSJ - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUUZRaFpnODNndXY1alROV1JHd2ptVk5QbHExanQxcDhXaEpVa29ObWdEdy1aTFlVMlpEc1VMUHVGZ0kzb0NMeHR3WDZoWkNWMW8tSExrSllocHRwWFltcVZLS1d3alFYc1AzXzVaTTB5eVdYZ3BPSkRrcFVOLW4zaWJyNVhVdlJpaVRZS05tQVpxMW8xUkNjd0FDRQ?oc=5",
-   "date": "Sun, 13 Dec 2026 02:14:23 GMT",
-   "vu_le": "2026-12-13T05:30:36.178153+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Intuitive Surgical (ISRG) Down 30% This Year; Can Tonight’s Q2 Earnings Reverse the Bearish Channel? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZTVzVTNjbnlwcWhybkVTU2tnbEZlU1haWVJnQVBSYmdPSFQtV0FJU3d6V3pwV1pKa2k3TzVCUDcyNFpvTUlqTFFmVXZlNUNScFRjZGlXUW5nMU55cnoySUV6WWtyYlNkSjRLYkRVTkFOUFk5QUc0b1FldUd6MnIxY2pTTnpEMnN6dzE1TGFld29tV1lBUVVtSGdqQVlsZzRyaUdGZGxMN0ZhdHBHVGVLZGpvd0dEUndFaFppRXdLV0RhVktFVTl1YzJHaG9qSWNRLWEwUw?oc=5",
-   "date": "Sat, 12 Dec 2026 14:43:02 GMT",
-   "vu_le": "2026-12-13T05:20:35.497195+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India Maintains Highest G-10 Tariff Rate at 16.2% Level - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa2dMeDdIcVcyMFJtWjhOaHNydXhxd0otT2d2RzlfT09rYmptN1Z0ZkNiMmdraWhuYlJ1YlF2eEM1YVdRYmJMR3ZuSk9hSkN2MlNpSXRKazM2QWFGWVdQelJzX0NZVW5TRWZmWWhBb0ExWXkzTE4zeWg0d2dPNUtJMWEzZ0V3cVE?oc=5",
-   "date": "Sun, 13 Dec 2026 01:00:50 GMT",
-   "vu_le": "2026-12-13T05:20:35.497195+00:00"
   }
  ],
  "erreurs": []
