@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T02:30:37.272461+00:00",
+ "mis_a_jour": "2026-12-13T02:40:34.759708+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44473.54,
+   "prix": 44442.35,
    "devise": "EUR",
-   "jour_pct": 0.66,
-   "mois_pct": -31.2,
-   "volume": 4.44951196,
+   "jour_pct": 0.59,
+   "mois_pct": -31.25,
+   "volume": 4.49957846,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "AI Stock Retreat Drives Capital Outflow; US Value Stocks' Full-Year Lead Over Growth Is Largest Since 2000 - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4aTlMZzBxenV1Yl9iUmNQcDJDajRjXzQ0aGNWYWw0d1BSb0w3YVRhaVlYa0lJNDl2T185ZzY0V2lmX1Q1QlNLX2hBRHhNYVhFbjNCYlpKYnNLbHFUVXJhS3UtNmQzYmJOZFlSUHR1TS1pYWFkTWc?oc=5",
+   "date": "Sun, 13 Dec 2026 02:25:00 GMT",
+   "vu_le": "2026-12-13T02:40:34.759708+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Two World Cups, one streaming platform: Netflix's expensive bet on football's biggest tournament - TechTrendsKE",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnQXJtbEdzT3FBYlNJV1N3eDRKSlA3bkNrd0YwZDNyRHExS2RwczNxOU5XM2o2VkZCUVk4ajBZcnIwRHhyVU9uM2ZuUVVwNDg2OS1Ra2lHeXpKc2g1cmx0ZzhBa001alUtLWNvQk40eEk?oc=5",
+   "date": "Sat, 12 Dec 2026 13:28:05 GMT",
+   "vu_le": "2026-12-13T02:40:34.759708+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "3 Engineering stocks eye robotics and physical AI. One already has Rs 900 cr in orders - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUHpKNTZ0VXl1WWpENGNOelB1MXktTzdyWWdhVDFjM2U4SmQ4eVpmbS0yM1dwbmg2bzlvQ2d0cFpXZDJjd241TDhMMGdhNUYtaHdvMDAwWFdxSmFFUzhOMTZqNlJ6cS1mWTZNVURaa2dDVTVjUm14OWozM2FmWXpTRnp2SHBUQTRzZGRzcGZyMHVJSXY3WHFMQjVCeEQyQTVQNU5GaERSTVRIdG1RWS1TZUdOak9idHJlLUhaNks5ZFJkOTNqUDdIUU1uZzh4VjdmVTVVcHFseDBoOS1OT3QzRWdWY9IB6gFBVV95cUxPeEpQNW45S002WE1zMzFVaWxCNDk4RWZ0QVhMTXZPZWM1OFFjMlRyN3pTYjN4czhTTUI2WmJ2WkNfWHh4dGpSbEpyVGQtbFZLdDFQUlhFSlBxREpXbkFPU0V3OWNKQTBwaVIwVW1oWi1zM0NMQ1c1czU5WnBkV1dabTFpY2p0UmVBS29wVFVwRExGdXkxeVFudmllbGx0Z1FhLTQzNHlocnAtSGxvOEtGZm9aVGlOcmdsSmxaUzEzT21FLUp4ZWx5Ym5sRWxDbWgyNzV1STUwR3h0TjB4RE9xNlJxazUxM3hpcEE?oc=5",
+   "date": "Sat, 12 Dec 2026 23:45:00 GMT",
+   "vu_le": "2026-12-13T02:40:34.759708+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Lolita Abraham, la Belge qui a fait du marketing d’influence un empire international - Forbes Belgique",
@@ -6488,27 +6509,6 @@
    "titre": "Time names Anthropic CEO Dario Amodei Person of the Year - Hürriyet Daily News",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd3Z4YmdZaktTUXY1eVJfbXNPREVxR0sydXhVeXRaTVhrOWplVnRNQUhTSjNuTFhBZTZpbFlnbUNCVDhaMEM1ZDlFTkJmeHc0VXJjZU03MGZ1LVhTb254Tl9namJSOG9BbUNtOHRwVkVmX2hTOTRzeUNpWHZyZnRCV2JqMFpuX1RGS1RGMHpldmlhRG9iRnJxcWJFTEJUQQ?oc=5",
    "date": "Sat, 12 Dec 2026 04:59:58 GMT",
-   "vu_le": "2026-12-12T14:00:41.448498+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le Bitcoin va-t-il se redresser ? Les projections de la Fed et les craintes liées au quantique pèsent sur son cours - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRzh6VU1LMC1kMGVzVnpINkpJYnh3U3diVDdtUjYyeFY5V0hKd0FTVTh5MHhaN1VzZW5BejczX2d5d2tLamxTWmtUeUx4ZGZFNTFiek85Ri1uOFJSVllMNTNvUDlpaDhzNXZhR3h2cHhOM083M0dRbGtrLTJfY1R4dDd2ZnJId05MZjR5S1N3?oc=5",
-   "date": "Sat, 12 Dec 2026 12:26:54 GMT",
-   "vu_le": "2026-12-12T14:00:41.448498+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMU9KeTNBRThDZUthM1dOcGswNHgyeUJYOXZPeGl6Z3B2eENSOTF1YXFlRExhTlJrV3JRMm9TaXN5NUVBN2dCV3N1bkVSRjBwdWtXcUtlVS1Eak9CVlBKazZ0bEowOWtYWmJySWRRSXo4OTk3ekY3U1ZEV3hSQnB0clpBUWp4LWxqbkNOZkljTTBzWkIwcUZfYklnQmwxbmlmZlItdDQxTjh1MWgw?oc=5",
-   "date": "Sat, 12 Dec 2026 13:57:37 GMT",
-   "vu_le": "2026-12-12T14:00:41.448498+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Exclusive | Netflix wins rights to FIFA World Cup — as rival says deal puts US soccer momentum in ‘jeopardy’ - New York Post",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm1VMldqUDkzS2ZNNi0wbldNVXo4b2JZekRyeUVjYUVCeVN0THNxcG1SVFJ5dW5fV0xXQkxpM1ZDNC00Y0o0Zmdpd0FNb3BZLVF6WUp3N0ZZMDdlVE9ZSjNlREpzU1JHWlVYWUlxUUw0LWZuWFVqakhHVW5jTC1MVGtnRzg3WXB3TjBUVGpJUF9KQVBjOUVneXVHNy1QMVBUZnRsVTdBZk45SXIzeEtXS09hcHRsdjBUenVWR0tiU1p2UlRLZ2xNMzRIc18?oc=5",
-   "date": "Fri, 11 Dec 2026 16:29:00 GMT",
    "vu_le": "2026-12-12T14:00:41.448498+00:00"
   }
  ],
