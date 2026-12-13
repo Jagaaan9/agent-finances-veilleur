@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T15:40:41.095668+00:00",
+ "mis_a_jour": "2026-12-13T15:50:36.054344+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44445.33,
+   "prix": 44297.54,
    "devise": "EUR",
-   "jour_pct": 0.59,
-   "mois_pct": -31.29,
-   "volume": 62.25573586,
+   "jour_pct": 0.26,
+   "mois_pct": -31.47,
+   "volume": 63.33670405,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Economic sector performance dashboards - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YUHUwZEFuSDBGdjFiRFV1NnlOSjFKYWczbndyUkM4amNNNFNfZU9jakpQMkFJR1h5WkRPZ3RxSHM3T29BMDh5MWRoUlF4dw?oc=5",
+   "date": "Sun, 13 Dec 2026 01:58:36 GMT",
+   "vu_le": "2026-12-13T15:50:36.054344+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "WhatsApp's new Scam Alert feature flags investment scams: How to protect yourself from losing money - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVWFXMXpEYXpMTUN0UXFkQ3lteGU0Y0tja19ZdmlGYXpZWEgtRDBlSzhxY29lU05CNzRCUnhoTjdNVDNuUEZVNndFRzc0YWt6eGZBT2tEWVQ2VnJkUURwWVd3ZVlmMllfZHFwenVyNDZZSVgwU1NaNGdHTGhtYmpEQjIxemQ0dEJXaVNid0o2aHNGaG9iWG1mMHNlYXlLeWtkVGhJYXROZ2hOUGdfSXNMZ1lHbGtKMEZuZHJXOElvdEpCNlR0SUdBZ2hBWkx1S0JuOU5hdWZDNF80V2tDbFBQel84MGlheWdk0gHuAUFVX3lxTFBxVDdxa0lkVjVlM0NZQUdmdFNVbS1QM0htTERDU2pOc2ZpSVhjcUJROGgwLVNHYU14YlFUWlhRU2p3c3RIUk81cjR6bUtyRU12Q090MV91LXVQbDk5MFVzOGtsUEt3XzhjYUlaSExHRVFMZDluTk5JazVJa01DWWEzaXFOLVYtSTVGeWFJVVdPaUxMZGlqOXhfRVBkdWdwYm43MzRLWUZLdDFnMkhDOFBwS0FWWWtyZVZCTEZ2Qk1HSWV6TmhSeGd3eE1RcXhScW1JWUg5cFRJYjZ2WUttX2JRalBGQ1hvUWVMcHZCUlE?oc=5",
+   "date": "Sun, 13 Dec 2026 14:34:53 GMT",
+   "vu_le": "2026-12-13T15:50:36.054344+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "BTC news: Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTG9zbU05MnZtcWNyM0pINGdObGNzb2w2MWxtTS0xY0w2ZjVtRmJBeEVyUW16cTByajl4X3I1Wl94OE93c05pc3BmTWptcUktT1ktRXNsV2pTQy1pYTd1aUJickxYZ1h5djJMaVFYNUZXZ0hucXltU1IxTXZoUVhPdVpYNm5ZQk13bUFjOC1MNlViTDVrYkVqeTY5WTNTa1lMSGhoOUZwZHZDczVkUDZGbExrSXRXLVVudWktV3dpYzc?oc=5",
+   "date": "Sun, 13 Dec 2026 15:31:17 GMT",
+   "vu_le": "2026-12-13T15:50:36.054344+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "After Nvidia, short-seller sets sights on AppLovin - Ink.com",
@@ -6488,27 +6509,6 @@
    "titre": "Stocks slide as Fed raises rates and AI worries deepens: Weekly Market Recap - Beansprout",
    "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50dlllRFlHbDNLOHJDYm5HS0ljWl83MnZ3dmJ3QTV1TGpOZHJFOWNyU0laWC1RalQ3UFFka2UwOTJUOHlkZ3I2UkF3WnM4VHN6WGhkcHdiekxOSUtKam40YzFR?oc=5",
    "date": "Sun, 13 Dec 2026 02:57:27 GMT",
-   "vu_le": "2026-12-13T03:00:35.715015+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPUVFJcFhfbGNaRWdPMmFVZEhMdlc2VDdfUkZ5UzN0aVpNQ2w5TnpqSTZ2QkhwV0Vtb1Z3cW1nSmRQc2NZS1ZKd3Z4TkxZOURsX0FvTFBwQW5MU1FhNC1qZjctSmhyZHQ3ZFRFS0phUUR0X3VjZkstU0hkQ1pLWXE4dVRmdnpkZUNNSkVxeDVGUU1rLWFRaFBJRWJSTEoxZjVpZDNHYW5TWG0wbFI2akxseUk1U2pHZW1BS1JzcktHMUlZTWNnRjBpS2xhVWVqcF93QXBfUnJESkF6Qk54NnBHVE5QeXluQm5FSWd3U2VBOFItRE1yTlFlWXhqbDhuWWQxYjR6YkRMb2ZRc0VkUTJTQzRRSnoxY0lsN1hmUjU0eE9rSEp1R1FYcHZR?oc=5",
-   "date": "Sat, 12 Dec 2026 12:30:00 GMT",
-   "vu_le": "2026-12-13T03:00:35.715015+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Blackstone Inc. (BX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1GRy1LYmI1NFNmbVNvUU9ncTJ4VFRHdzFDMDNGNmptX0o2dzNlYk44dTFSYzJ1SGFGVGxETFdITzlpeVVQclFHVl9uRmg5RVU?oc=5",
-   "date": "Sat, 12 Dec 2026 03:06:01 GMT",
-   "vu_le": "2026-12-13T03:00:35.715015+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlFpLVRrNHZlNUZoMkpkVm9qSWZBc3A4dGRTOVAyWmF4SUJxcU1UUF9OalJraWxxLXhTVjJBay1CZmFCblg5MWxfZ1k3RjFGOEhRb1E2NXRvTnBDb2NfRHdYSzF6bVJhdWlkSXRxUktPTTFnbEh4MkFWZkhTZWp1YlBjNWstNFo1VnJlbThrdHliQVdiWi1oTXJ2WnlwREx2X1FJS2lIYlJsOFpCWjJz?oc=5",
-   "date": "Sun, 13 Dec 2026 02:12:50 GMT",
    "vu_le": "2026-12-13T03:00:35.715015+00:00"
   }
  ],
