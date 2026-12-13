@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44289.7 EUR, jour 0.24 %, mois -31.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44346.12 EUR, jour 0.37 %, mois -31.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - The Globe and Mail
+- [Chine et Asie] China Petroleum & Chemical Corporation (0386.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Intelligence artificielle] Is Broadcom Stock a Buy Right Now? - The Globe and Mail
+- [Intelligence artificielle] US-China AI dialogue hits impasse before Trump-Xi meeting in Miami: Report - Anadolu Ajansı
+- [Petites valeurs en croissance] BlackLine, Inc. (BL) Could Be a Deep-Value Activist Play as Engaged Capital and Fivespan Push for Change - Yahoo Finance
+- [Crypto] Bitcoin transfers of 340,526 BTC may say little about selling pressure - PrimeXBT
+- [Crypto] Ethereum Co-Founder Buterin Stakes Personal Net Worth On Ethereum Survival In AI 'Cybersecurity Apocalypse' - Yahoo Finance
 - [Anthropic] Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t - Yahoo Finance
 - [Chine et Asie] iFAST Corporation Ltd. (AIY.SI) stock price, news, quote and history - Yahoo Finance UK
 - [Rachats et fusions] Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027 - The Globe and Mail
@@ -454,11 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027 - The Motley Fool
 - [Anthropic (FR)] L’IA ne prendra peut-être pas le pouvoir. Nous pourrions le lui donner - Trends-Tendances
 - [Marchés mondiaux] Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - Yahoo Finance
-- [Marchés mondiaux] Near-5% Crude Oil Collapse Sends Wall Street Sharply Higher After Days Of Losses - Foreign Policy Journal
-- [Bourse de Paris et Europe] CAC 40 : recul de 1,4 %, trois banques centrales à surveiller - https://www.leconseilpatrimoine.fr/
-- [Bourse de Paris et Europe] Nouvelle-Calédonie : le FLNKS mise sur Mélenchon pour obtenir l'indépendance en 2028 - Bourse Direct
-- [Banques centrales et taux] Budget, BCE et le duel Dune-Avengers… Les rendez-vous à ne pas manquer la semaine du 14 décembre - Les Echos
-- [Crypto] The 5 Best Crypto ETFs to Buy for 2027 - Yahoo Finance
-- [Marchés mondiaux] Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - 24/7 Wall St.
-- [Bourse de Paris et Europe] Les Ecologistes se rallient à Jean-Luc Mélenchon pour la présidentielle - Bourse Direct
-- [Bourse de Paris et 
+- [Marchés 
