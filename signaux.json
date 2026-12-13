@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T03:40:35.877389+00:00",
+ "mis_a_jour": "2026-12-13T03:50:35.440256+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44641.78,
+   "prix": 44544.79,
    "devise": "EUR",
-   "jour_pct": 1.04,
-   "mois_pct": -30.94,
-   "volume": 9.05257135,
+   "jour_pct": 0.82,
+   "mois_pct": -31.09,
+   "volume": 9.66547853,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "RBC Capital Sticks to Its Hold Rating for McDonald’s (MCD) - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJsdzhTOGViNDRQQnk1V0RwalBGT25aTFA0X05DcHlXWDBLc2wwS3N0WFlvWm5JX2l6RHNJb1Q1aF9FMzNQaEZkNXV2Vjdkc0cxYmljSUdyX04yTnBnblgybXpqZlRCVFBsRTRDZnVEaHpyN25Gc2t6X0V4eUl0LTBRSThaVEYzWHdQQTY3cXhSWDlZZzJiM1VRSUM0aFNEMXB0NVA3TUJLeGUwN0YzV0hlMUNyY2cyS1R1VWcxYUpTZEx4QlF1TmdIQzFuVlJ5bWc?oc=5",
+   "date": "Sun, 13 Dec 2026 02:00:48 GMT",
+   "vu_le": "2026-12-13T03:50:35.440256+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0JocU8xMXF3d0JPRTIyX3M5WnE1MWRwN0JHUVBsTkZBb204czNCZ3dHQ1dSRElpYm5zT256WVFiVVlvVXFKR0FwdEI3ZFItZWppOVJscWlad1NWbC05MXQxdnd2RFI5alNMaFpjT25IUF9ndDRMemdIU2ptNXdyRF9IcFFjdzhPVkpyekFZMkVVX3ltb3hDUnFZdmdEamFXaUFxaUN6aG9OT0poZ1ptTEE1eDEycUlG?oc=5",
+   "date": "Sun, 13 Dec 2026 02:18:00 GMT",
+   "vu_le": "2026-12-13T03:50:35.440256+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Le prix de l'or se redresse mais il est toujours difficile de percer - Laodong.vn",
@@ -6496,20 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGVfMnduVk9yRFdtcUpGYzY1RFltcklMSm0zbEtZSU5CNmdyck9rR3I3WkJfNklNT3Vqa1FGMDdma3FTWFVKVndZa2tSenlIajRyU2hEOXNlbjdtQnBTZ2VCeDhmSERsOE05NkE0REp0dENpUWw3UEZzX1pzSmhMbzlybXR5WEo2Z0Uxa1l3?oc=5",
    "date": "Sat, 12 Dec 2026 14:53:33 GMT",
    "vu_le": "2026-12-12T15:00:39.986685+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 AI Chip Stocks Retail Investors May Watch as Funding Risks Hit Infrastructure - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON3VlaHNBb0ZQc29BWGk2eV9Da1VJaTFJMm1wU2xSaUc1dHMtbDdxOEJualpiR0UzUF8xZ3pORDJ2TXRJYTRMeENiMkNuWjJGNGN2UnhMWndLUTYxRHFNeFhHajdCS19zZTNpRl9Bd29fQkswR1ViblRob0JCRXQ4cW91M3RzY1E4SThjZkhhZVc?oc=5",
-   "date": "Sat, 12 Dec 2026 14:10:41 GMT",
-   "vu_le": "2026-12-12T14:50:34.912850+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUpieG9Cdm5OOHJlSC1MNzg2Ny15LWdoUVJkY2hLT3BNaVE2RGtYODBRQ3N3aXZfemdUajBqbWliejZhdlJoT3RIemtvbEF5ZmtVeHZHaEtveGNlUmRlRjA5dFBLT2dOT0xDdnZYaGE0WHdTY0N6ODN5Yk05WkV5RGRLQlAtN0pVVXlMaEpCWVBGZ3doZXUxeW1HYmphUlJpajRjLTlkaW5XcUNmeFpEMktHbE1oOUN5OVN4UXhCbjRNWUxnbFAtWUhqaUtJWEJRZWhzWGl5dHNxZw?oc=5",
-   "date": "Sat, 12 Dec 2026 12:43:01 GMT",
-   "vu_le": "2026-12-12T14:50:34.912850+00:00"
   }
  ],
  "erreurs": []
