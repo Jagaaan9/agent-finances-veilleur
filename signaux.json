@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T06:20:41.142659+00:00",
+ "mis_a_jour": "2026-12-13T06:30:41.637894+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45041.88,
+   "prix": 45097.14,
    "devise": "EUR",
-   "jour_pct": 1.94,
-   "mois_pct": -30.32,
-   "volume": 23.4700256,
+   "jour_pct": 2.07,
+   "mois_pct": -30.23,
+   "volume": 24.06968023,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI sets up first mainland China subsidiary amid hardware push - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaGNnVzJJQnozQ25nbWFFZWZSdVBRdUw1VV91bWRoTmVnQUxheUQ1R3c0YjhrdjF2TTdJTWp1c2UwdkFINlZjalBtREZkREw5ZUhjVm43Wm1xV1dmekRKVDRZYmtpZFJrUFVQLVlwTXdmZzdXRFdzZmRpaFRCbFFWWXRtcGNXV3A1aHEzLU93Y3NlVndBcy1vQ0szX3pyaWx5Sy1mM25kYks0TFRleklMTC1SREFhNGtnRkx4YmxzS3NWRVNxbVFQazNmMFoyUVJ1cmU1cUk5TdIB3AFBVV95cUxOemFLVm1rX2NHbUY5ZGxpdlh3OWxhbUpUVTFueXVuUDJTN3RCbTZGNE81MWFmWW9aWE1qc3ZxN2lNR1Y5MU9mb1BtTXFWUjZRMmV0QjI4UFNDYlFoLWJCR0U2SlNSMURwT2Q4dzhuajFKalhOeE40VTJPMnhJaXd0N3diM2l4Uk5sdUVIVnpKSUlaMHp1MjlrajkzVU5BazcxaE9sVDFjeUdka25xNm9TUXBFYmt2R0c0bmYtRjNLdE9jR1FhMEItbUQwTF9aQWg3Q2NVZ3QtUW5VR2J5?oc=5",
+   "date": "Sun, 13 Dec 2026 03:49:51 GMT",
+   "vu_le": "2026-12-13T06:30:41.637894+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "MGE Energy: Watch This Dividend King For Now (NASDAQ:MGEE) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTFprZGctU2JlcXBnUWZJTWhGQmN5TFYwd05VckdTb2NuSEVxSkdOckpZeTRwZG5UYmJxT0l6c2V2M3dJeWg2UWNVUWN1Mm1wQ2lYWkQtU1llRGJNNHFhcUZ6aEZaRXdMSkFXbURPOXh0ZEhJdnVVeV9zNDJnSjgwYTg3RlBCelJPS25YZw?oc=5",
+   "date": "Sat, 12 Dec 2026 13:30:00 GMT",
+   "vu_le": "2026-12-13T06:30:41.637894+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - https://www.indiagazette.com/",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM1F6UnVLOFJOSTBsd3F4aV9iLUNwRXRoTGhYdHlrZnNPdzI0OW5sUTVmbUtQcDZSU1Z1LU52OGk3c2xEMm1JTVNGNml1MEJNcndnRUZrMWVBejgzcjY4VmZMMmI0OWwwQXo0a3duQU9pNzR6dzR5ZVZrdllpYktzdDVoR3hYMVZfalQ4eU8zQzE4VTlPVXVyam52SDQ4cWV6ZUZUdUZ6TElwczJXdXk1VjJJbnJCcEJqQzJ4dFNmMDdNeU5WNmpOQUdHMjJtQzNROFp0TFpUdVM5UQ?oc=5",
+   "date": "Sat, 12 Dec 2026 09:41:00 GMT",
+   "vu_le": "2026-12-13T06:30:41.637894+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77% - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa3Jxamt0dHVwbnd6VUU0QS1sYXZwOUNSWjFvNzUtNzlOX1daU21CUmYyZTB3V3F6dGphQmMzY0JtWDM3c21BQ3RDNGpWUUxPZ201MmN5TG9VU2tfUXE2YnR1azBNakItZG1uZEd6eTVsZEY3eVFIc1RaaVlLZWpzYmpnNWxWS1EzdFdyZGpDQmNudW55Rjl0dEpkWERWX0NKcG1tbmtCd1gtM2ZiRE10b3hKbk5PdzdhWndSSHdNZw?oc=5",
+   "date": "Sun, 13 Dec 2026 03:53:00 GMT",
+   "vu_le": "2026-12-13T06:30:41.637894+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYkFqbTBic1l5bEI1aG9nY3FPMlo0TjREdjc1T2oycjNOYmFSdTYwcjlRNHRZR0RFclBtQkh1VGM0QnBuQk9yY3hsU3M4aFl4djJMaHhETWo0RjBTdHp6eHpkcnJ2YTgwQW54Tnd3NS03ODBaMUVLdnlrQlRkUXQ4Snk0bGpwZzJZWmZ0bVdUVzFxWTFpNGJmc1Ntcl9WaGUxRHBLY2JqempBQVhEcFJxLXBPbmRmUDRvb1FjVGtxUHZUcG5UbllYajJ3NF9WcUVyV3Vad3NPVjJWaEtWUEx6VnNCY2dkZWtWNS1UOHBtQS1nZw?oc=5",
+   "date": "Sun, 13 Dec 2026 06:07:00 GMT",
+   "vu_le": "2026-12-13T06:30:41.637894+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail",
@@ -6474,41 +6509,6 @@
    "titre": "Anthropic rejoint le Russell 1000 et le Top 200… intégration aux indices dès le 14 - 재경일보",
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wUjVYZjdxS2VQUXRDWElZdlJYWUNOYmZkZnc2eF9VS1dTclI2Qk93VmFMTDY5aF9MZGF3OENnd2tJSkFTZWp2aWxLWWdfSkNlWmJOeng2c3hYVDRNN1cxTQ?oc=5",
    "date": "Sat, 12 Dec 2026 02:21:14 GMT",
-   "vu_le": "2026-12-12T17:10:35.793280+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ELIS Cours Action ELIS, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TcWU1bTVVUWRvT19wNVFKWkh1QVR4X3p6ZXR6Tk9DSDBRN1c3NExRMjZ3MTBfcnVMTkhQQTJnNHk1YWlKNkxURzJ2RGRPMngzQ0dr?oc=5",
-   "date": "Sat, 12 Dec 2026 11:36:07 GMT",
-   "vu_le": "2026-12-12T17:10:35.793280+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Grand Pharmaceutical Group - The Pharma Letter",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TREJPbExsdl9VLXZQNlQ2QktBRGFWbWUzdGFyVG1tT3owX2x1bW14V2M1ZWFlOGR6YTY3WU4tQmg2dmxuZG9oS2dEVllueHlYTml1Y2kxc0xMWHY3MUFmMGZjQjM1S09nZ3JRM1FYSE91QmlibEpaTlptVlk?oc=5",
-   "date": "Sat, 12 Dec 2026 17:02:57 GMT",
-   "vu_le": "2026-12-12T17:10:35.793280+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Ciena Grew Sales 33% and Still Sank About 11% on an Inventory Charge - Money Morning",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdHB6b1hXWFFJMDVIRWtkdnkyVEtqeUZfX2VWQTFWbVc1LVkwUDQ0d3lfUUtrVko2WDB6a1AwMm1BME0zRUp2TGVJLWtRVGJ6WmJQemJlanczM2M2ZXVPZVhfeGh5SHp0NTd3LWY1azVybVdxNm5IaUF3dkFZT0xIZ3IyNnhQTHlBcnl0QUlYeE8?oc=5",
-   "date": "Sat, 12 Dec 2026 01:47:42 GMT",
-   "vu_le": "2026-12-12T17:10:35.793280+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 12, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObUZLaUJYZlE0VkdNYmEwc3hvZGpkdXdLWVhJYnBvbXJUUVpmV1c4dkNiNFBBV3VBZHpDWklJZHk5Qk9SalRRV3FVUGJwVTFSNnp4ZFF6cnFzSXRzZElGTEZ6MHpzR3p4QU1xQkRJN1ZpODE2OVI0NFFKeUNVY2I5V1VWUDdxREZ0RWRfS29yN193REQtWVlvUGFtTThVeVVXaUh5am51alB4a2pnM1E?oc=5",
-   "date": "Sat, 12 Dec 2026 17:07:58 GMT",
-   "vu_le": "2026-12-12T17:10:35.793280+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVExOWGRtMXlHVkpVUUs0UXU4c1BCLThmcUlwR3JHaVJLcU04Ni1JYWpDLUdOdUE1Rkc4Y2RNRGlLRnlmSlVNY3RkVHV2b1dDcE9ZQlM1Yzl5eV9oTHY1NWhuYnhHQjMwT0xyNzI1dVZBQ1JhdXFhc0NDZ1hCbThNN3BoR3FZUFRkeVZrSTA4eUsyeXlUQ1YzZkk0X041cVA1Nlc0NlZfNTloSDVLWlE?oc=5",
-   "date": "Sat, 12 Dec 2026 17:03:55 GMT",
    "vu_le": "2026-12-12T17:10:35.793280+00:00"
   }
  ],
