@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T10:40:35.423681+00:00",
+ "mis_a_jour": "2026-12-13T10:50:35.632690+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44307.62,
+   "prix": 44240.68,
    "devise": "EUR",
-   "jour_pct": 0.28,
-   "mois_pct": -31.45,
-   "volume": 41.13808904,
+   "jour_pct": 0.13,
+   "mois_pct": -31.56,
+   "volume": 41.6433486,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0NWODlFbnhxVFNEekxDWU1RNUozamNiSE1CV2g3OFAxbmVlUlNYU1ZhdXRkTTk0Wng5dVB6U1hiOFUxaDBGWjk5S0RKUFJuNE9IWEJuajdoR2RPMERkZnJ0d2N6cGtkdDBsSGRjTHE3SmpPRjB5T3VFcVRuNHllMFItdnl5aTh1Vk16OWc2X21kYklXRDRGX1kyZw?oc=5",
+   "date": "Sun, 13 Dec 2026 00:20:00 GMT",
+   "vu_le": "2026-12-13T10:50:35.632690+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "SCHB: The Value Rally Is Unlikely To Last (NYSEARCA:IVE) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRVh0bl9rU0c5SkticS03aFNaTU9rdEFNc1IyQXRKd0ZuYzRkTXBkQ1JfV094OWNkeU1uSFhZMUY2R2tzVEhtdWlFbGJoS3JrbXpnVXhLeHNQeW5IdE1hS0FfWDlqaXF1eXd1cDF2QXZZRDg2c3JHLVFBbHVGTFZyaGJrZnVOcmY2?oc=5",
+   "date": "Sun, 13 Dec 2026 07:26:02 GMT",
+   "vu_le": "2026-12-13T10:50:35.632690+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Reflect pauses eHYUSD market after $9.86 million exploit - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNdmRzcEtEX0ZtTWc4dThRVl9ZOEZERjV2UGt5QkNYM2l1cTBpLXFxWWQ3dmxPSVhXNUMwRHlzajRoSmVMSUtuZ3lIazBURTFXaEEwaDNCdWJNTkVVU3E4TmJZbzhHQjZ5bWhDclJfc0tiS3J1aElSbHh3?oc=5",
+   "date": "Sun, 13 Dec 2026 10:27:03 GMT",
+   "vu_le": "2026-12-13T10:50:35.632690+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeTR5UmJXNngxajRqSGxBdEZlMXRZRGNrUlVPS3VlajJtVW44MlNFZFRWZjJickQxTTQ1VkVjWGw3SHc4TjhIRy02UDBZaXgtV0NKNlNiS203Z2tXRHBzVDc5bEdudE9iazZDNUJkbVYwdXZXRUdMaXZXd0FFZXJOaEpGMFlCZjQyTUgzRkIya2JKRVdqNm5Xdjl5aXBlWlhsUEtja2FtNmo3Rkc2UGZ0cmYyX3BNS2otaGV5MVRSaU5JbGh3SU95QlRISEYzQzc2WHVzTXZmalkzNkYySWJBcU1PSGpac05ZQTNCeVE3eExfTjY2dXc?oc=5",
+   "date": "Sun, 13 Dec 2026 10:43:21 GMT",
+   "vu_le": "2026-12-13T10:50:35.632690+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "L’inflation persistante expose la BCE au risque d’une troisième hausse des taux d’intérêt. - Vietnam.vn",
@@ -6481,34 +6509,6 @@
    "titre": "Turkey moves to sell Russian S-400s to Indonesia to secure US F-35 fighter jets - Bankingnews",
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWlJWNHQyR3dvQjZYZHFNSnN3UVF5UTB5VEJ5OGJ0cDBoVjJzZ184b2ZKN29tQ1dEeTVXMkxrSU00V0RMUGlTZWZPYzNMelNKbjhESDJRbFJjekI2a0RVcUtOOENXSE5oOEZRUmhCYUl4aWtYdXpPLVZ6aVhhRWE1cGFNdnhia0R0eDRFN2hMUWdaU1piaHFBTU5UOG1HZm5XRDQ0NEptOFhLdWRsSm80Rk1OYmJRN25WaVZJbmViTVRqUW9WTlAzUG84Y2ppWGM3MUZDYkk0QXRHc3pmZWZBV2FRdjA0cGFwejd4TlV3a2xsNEto?oc=5",
    "date": "Sat, 12 Dec 2026 15:10:46 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Defensive Stocks With At Least 25% Return On Equity - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX2w1a1A4aTk1UnV4WG1EWF9UMUQta3k1eGJXa0gzRDhFT1F5STZ5QTJyTnNqWUVmWm1CUWZMNkstQlNrcDlzbEdnZG1xQWhZWGV3bERTazNJbzB5ZVBrcUhPcUg1bDQzUzFEdFBIdngwYmcxVnYyRWsteDNCZXMxMGlLYkpYVHBXZl93X05hSjBZNUxxUU93?oc=5",
-   "date": "Sat, 12 Dec 2026 20:09:04 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Top 3 Space Stocks To Watch In December 2026 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRDVkc1FqMzdiZ2NKZUpqMWc1Znd4NGdfeW5CUklYMW1rbnY5b3pTNG92SDZqSEpmZ21YNl84Z2JUdlNyVHVnRnhwdlFkQXN2cUVHLURJd3BYbUQwYnVDTkE5YnE3NWcxVlRUTHllVlpPNUxxZE14aUQ0NnFBNU5JOWRCNmhldGFQaWc3V3hPcWp4TlE?oc=5",
-   "date": "Sat, 12 Dec 2026 18:13:20 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Defensive Growth Stocks for Investors Looking Past AI Hype - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR21JVm45UGJWUW5pOUdhM2NCa203QmFtN1BJel9sMGJCdk92SVp4ZE1aS1FWdnJZZmZMaFk0TnVrbGVpMkhhaE1sVklkR2Y4UGl2QWdjTXJockF1RWJqU21oQWk1eFA2TG1DeEktS2QwVDczN2FwQ3BBdkFMRFplMG5Pb3NvakZDU3Uxbm5FR1YzREE1WjA0WXVWUEpMZ21EMWc?oc=5",
-   "date": "Sat, 12 Dec 2026 20:09:36 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 12, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGVvX0VjSUpCSkQ5b2ZKTi0zeGZBVnNQallSamRiSzh5RzJoSzY5aGxiMGxhMTY5QWluRGhvNTNFSGZCbEhlZmZsd0VieE9IcjZjRkdLem5kclpudFV6QUZyVTZGanJTdDhHUzNFMWJlcTVGa2RfZnliU0QxU1NGUUxqN3lFMHo0eVRtajE5SFFLNTcxemlxUW1ONUJxXzU5Ykwtd0c2bDVOOWE1Tnc?oc=5",
-   "date": "Sat, 12 Dec 2026 20:02:36 GMT",
    "vu_le": "2026-12-12T20:50:34.937514+00:00"
   }
  ],

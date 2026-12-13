@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44307.62 EUR, jour 0.28 %, mois -31.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44240.68 EUR, jour 0.13 %, mois -31.56 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI? - Yahoo Finance
+- [Marchés mondiaux] SCHB: The Value Rally Is Unlikely To Last (NYSEARCA:IVE) - Seeking Alpha
+- [Crypto] Reflect pauses eHYUSD market after $9.86 million exploit - Crypto Briefing
+- [Crypto] Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail
 - [Banques centrales et taux] L’inflation persistante expose la BCE au risque d’une troisième hausse des taux d’intérêt. - Vietnam.vn
 - [Banques centrales et taux] Le manuel FX de Citi après la Fed : 2 devises à vendre face au dollar - Investing.com France
 - [Petites valeurs en croissance] CIBC (TSX:CM) Stock Looks Undervalued Even After a 176% Run - Yahoo Finance
@@ -459,7 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Struggling to pay off mortgages, investors are turning to selling stocks. - Vietnam.vn
 - [Crypto] BlackRock, Fidelity to defend Bitcoin against AI, quantum threats: WSJ - Crypto Briefing
 - [Résultats d'entreprises] Intuitive Surgical (ISRG) Down 30% This Year; Can Tonight’s Q2 Earnings Reverse the Bearish Channel? - TradingKey
-- [Pays émergents] India Maintains Highest G-10 Tariff Rate at 16.2% Level - Multibagg AI
-- [Défense, énergie, matières premières] 3 Defence stocks grew sales 46%+ a year. Two burned cash. Are they overpriced? - The Financial Express
-- [Marchés mondiaux] India's $814 billion stock market comeback faces fresh tests in 2027 - Business Standard
-- [Marchés mondiaux] SPY, QQQ, DIA Fall Amid Tech Decline This Week As Chinese Stocks Hold 
+-
