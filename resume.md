@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44408.47 EUR, jour 0.51 %, mois -31.3 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44391.65 EUR, jour 0.47 %, mois -31.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] HAMISH MCRAE: This isn't a crash so investors shouldn't panic - the stock market is just letting off steam - This is Money
+- [Intelligence artificielle] Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond) - The Globe and Mail
+- [Petites valeurs en croissance] How ETF Inflows At Invesco (IVZ) Has Changed Its Investment Story - Yahoo Finance
+- [Pays émergents] SPDR Barclays 1-3 Month T-Bill (^BIL-SO) charts, data and news - Yahoo Finance Australia
 - [Anthropic] Anthropic: Luke Hallard Still Refuses to Buy the Stock - Brief IA
 - [Anthropic] Lawmakers introduce TRACE Act to establish user registration for foundation models - TechGig
 - [Anthropic (FR)] L’entrée d’Anthropic au Nasdaq-100 déclenche jusqu’à 12 milliards de dollars d’achats indiciels, mais le faible flottant limite sa pondération alors qu’un milliard d’actions sont débloquées - news.lavx.hu
@@ -457,7 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail
 - [Crypto] XRP price at Dec 13, 2026 at 6am EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] ODIOT SA – AUGMENTATION DE CAPITAL - Bourse Direct
-- [Chine et Asie] Weekly Outlook | U.S. PPI and retail sales are due! The G20 summit is being held in Miami; Oracle and Micron's earnings reports test the AI market, and U.S. stocks face the year's final "quadruple witching" day; the U.S. Commerce Secretary will testify on NVIDI - 富途牛牛
-- [Chine et Asie] Why scrapping late penalties hasn’t eased pressure on China’s food couriers - South China Morning Post
-- [Anthropic] OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI? - Yahoo Finance
-- [Marchés mondiaux] SCHB: The Value Rally Is Unlikel
+- [Chine et Asie] Weekly Outlook | U.S. PPI and retail sales are due! The 

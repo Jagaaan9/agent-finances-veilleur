@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T14:20:35.871574+00:00",
+ "mis_a_jour": "2026-12-13T14:23:10.121618+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44408.47,
+   "prix": 44391.65,
    "devise": "EUR",
-   "jour_pct": 0.51,
-   "mois_pct": -31.3,
-   "volume": 55.71410617,
+   "jour_pct": 0.47,
+   "mois_pct": -31.32,
+   "volume": 55.72715272,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "HAMISH MCRAE: This isn't a crash so investors shouldn't panic - the stock market is just letting off steam - This is Money",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5oVy1PLUwxcHdvaGNNd2xIUFJiOUxuNXBJQmFwaWlxNDE5WEJTRG5JNXdfbFVNMlBVUlJWbXZ0LUlMN0k1OGMyWDB6Z1BXVzBCY2pVR1lzay04RTBLX2tRMmR6TFY0UEhuYWNSLTloREx1R0prUmtKcmdYcmJMSXM3RUkza0h4eXBiaEI0bXNqeDJ4eFdOT3JJTjNtaWVmN0ZYcWpkaVBwS3A2WDJj?oc=5",
+   "date": "Sat, 12 Dec 2026 23:59:02 GMT",
+   "vu_le": "2026-12-13T14:23:10.121618+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond) - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNOVpveEpGVko4dVJYLUZQN3JNZTZqT2J5OGd2QjNEcjBRT05BemZkMFZ5N3BLWmJ2SXJOS2NRcmpkMU13OUpRMDM1dDY2OE5UVUZxS1B4NWMwTld5X2N4Q3lMd1lHVDU0b1hhWlhZQzN0WlFYRVFseFkzVDUwNTN4QWg3TjM1QkJxTHBjRFExSmx0dUZmZVhVTWRpdEdiZFlEZU5jNmllcGwybmZKbHN1TEZlejNxUWExU0dqVWNuV29JRDZCMUNZTk16Nnhka0xSZkFHYXRRaGtrUWJHSzM5eG1UVktKVTRrdHdhemlFZVYyaUpmRlJpLWdHNHJjNDRSb0JhTkc3YUhMT1JSWG1jLXBkY0U?oc=5",
+   "date": "Sun, 13 Dec 2026 10:38:21 GMT",
+   "vu_le": "2026-12-13T14:23:10.121618+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "How ETF Inflows At Invesco (IVZ) Has Changed Its Investment Story - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTVNellGYjNQU1ZSZjRZeHV4aGVaM1M2VlUxMlZJcVg3SXRicjhSd01JaExWTmJDc29Rd1cyVXZ4bDN0bWRwVHR5THk2ZENqYW8zbUZwUHcxelFrWndZRWRja3ZuVVBOX1ZONmoxMGthWHprQkRnN3dKR2NzRjlic3h6cXBlZzc3RjlBOXBTU29FRTBNWU1Rc2pyakE?oc=5",
+   "date": "Sat, 12 Dec 2026 22:10:46 GMT",
+   "vu_le": "2026-12-13T14:23:10.121618+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "SPDR Barclays 1-3 Month T-Bill (^BIL-SO) charts, data and news - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DVFE5cG1WRTAyT0RzX0Q3cFBjRE5oS29VQTAydlEyZXA5b2dFZHF6MHRmdV96eFlERVdhanptSzlrRUFhc1N3QkwzcEtudHV3Tm9ISVdGb2E?oc=5",
+   "date": "Sun, 13 Dec 2026 05:07:50 GMT",
+   "vu_le": "2026-12-13T14:23:10.121618+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic: Luke Hallard Still Refuses to Buy the Stock - Brief IA",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1dMTTN3OXVkNU5Jd2pCR1NMdjZ4QjNzbVc2WVZTbUdwWkoxVTVZWUp1cnY4N3hkNkFJbUNIVFJENWtOSlFnWS0xN1hlZktNZEVrRlMwaDdKNThDLXFlLWNVLXlVNVhhY181NnQzZHYtcVRsMEtTNU1taFdENGZvUF82d3RWWTR3aVQtam02NGNNX3diMGVyaUJHell1dlFlQVd1T3hYaVpCSUZWbGJGd1NJWWE5ZXNDQnJlRA?oc=5",
    "date": "Sun, 13 Dec 2026 01:00:00 GMT",
    "vu_le": "2026-12-13T01:40:36.190535+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How Much Bitcoin Would You Need to Become a Millionaire? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZjBkVy1rRTk4LU1ZLXZLNXpoVFdaU2hLczUzaXN2bWJISHJteG1HZDByeDVFZ2FaS2diekpURjl5RmkwY3dZT2FnSDRhUUR4S1NfY2wyTk9EUF9LNkNfOTl5RVpCS0F2SHFvVE9WSW1CUmlZQk81UDJmeko4WGpLUlJZVlFnYzBYLS1yTUtNYkpxS2JzbnBNN0o3amU?oc=5",
-   "date": "Sat, 12 Dec 2026 22:09:25 GMT",
-   "vu_le": "2026-12-13T01:40:36.190535+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "$200 Claude Plans Get “$6,000 to $12,000” of API Usage Monthly, per a Podcast Guest. So How Profitable Is Anthropic? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT29hNUZESnhCWUlyd01qdm9QRTBNX3E5djM4dDlUcFdCWkh5cnRUUmhSbm1NOVAwcHFnS3VRZnhkbmlfQnJBT2xmV245Q1gxb2laclJ4c211QUF5R19WN0lkYUkxdmFiUW4wZHhwUGQ0ME5nZDZiQmQtXzFMUHM0TnRETDYwMF9HXy1qMXdYbw?oc=5",
-   "date": "Sat, 12 Dec 2026 17:51:42 GMT",
-   "vu_le": "2026-12-13T01:30:36.195425+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Arcus Biosciences (RCUS) Stock Looks Undervalued On Future Cash Flow Estimates - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObFRUMm9HRGpoSXJDaXZsNWxodVJyZTFKZjBlMUYydXNOWDFpc0RGaDFuVDBpUXBhZVYtZ214dlFKYjFUZTg4cnpPcnl4akZraGkwa0JwQjBOX1dtczl1RTltOFJGY0RJX3k3Z09ucjRCc2VsSG9XTjdyT2xKZi13dU4xU3BzNU9wZ2FiRURIUml6cDVLcWhGeWtCSzczQk4z?oc=5",
-   "date": "Sat, 12 Dec 2026 23:15:11 GMT",
-   "vu_le": "2026-12-13T01:30:36.195425+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "NICE (TASE:NICE) Stock Looks Undervalued Despite Fresh AI Customer Service News - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlhoUVpudUw2aTgtdW94WG1wdmFnVnFsTkNNMkhTZzFaSEFLd1plV0tjVUNpdDFVUVVMYVBIZzNqLU1tMkVtTnJZQ013UGlBcm50ZHp4bDMycll6UHFsVmRFb0hfTzRnd3FyNFBjZTFYQlJmVzdlSUVnQ21JV0lYMGx4ZDcxaUg0R0dlUmVxVC0tbEdoU0E?oc=5",
-   "date": "Sat, 12 Dec 2026 13:13:15 GMT",
-   "vu_le": "2026-12-13T01:30:36.195425+00:00"
   }
  ],
  "erreurs": []
