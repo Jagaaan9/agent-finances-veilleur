@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44751.53 EUR, jour 1.29 %, mois -30.77 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44791 EUR, jour 1.38 %, mois -30.71 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,7 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Yahoo Finance
 - [Banques centrales et taux] Euro numérique : ce que l’accord européen va changer pour les banques et les commerçants - business-times.fr
 - [Chine et Asie] How China became the skyscraper capital of the world - Newsweek
 - [Intelligence artificielle] NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - TradingView
@@ -458,6 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027 - Bourse Direct
 - [Banques centrales et taux] Hawkish US Fed clouds global outlook; SBI sees rupee at 90-92, RBI pause in FY27 - TradingView
 - [Banques centrales et taux] Crypto : Arthur Hayes renforce ses positions sur 4 altcoins - TradingView
-- [Crypto] XRP price at Dec 13, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Dec 13, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Intelligence ar
+- [Crypto] XRP price at Dec 13, 2026 at 12am EST Cr
