@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44936.85 EUR, jour 1.71 %, mois -30.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44992.02 EUR, jour 1.83 %, mois -30.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] L’or peut-il poursuivre son évolution dans son canal ascendant ? pour OANDA:XAUUSD par XAU_Macro_Pulse - TradingView
+- [Banques centrales et taux] Avec l'émergence de nouveaux achats à la recherche de bonnes affaires, les cours de l'or vont-ils se redresser la semaine prochaine ? - Vietnam.vn
+- [Chine et Asie] China's Wang Chuqin, Sun Yingsha win mixed doubles title at WTT Finals - CGTN
+- [Pays émergents] Brazil Expands Meat Export Access to China, Raising Competitive Pressure on U.S. Producers - AgroLatam
+- [Pays émergents] India’s $814 billion stock market makes a strong comeback: Here’s what could make or break the rally in 2027 - Business Today
 - [Chine et Asie] China-linked StormBamboo used flood lures to target Tibetan groups, Volexity says - Crypto Briefing
 - [Intelligence artificielle] Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com
 - [Rachats et fusions] AGH Stock Rises 20% In Pre-Market – What’s The Trump, Drone Manufacturing, Pentagon Connection? - Stocktwits
@@ -452,11 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] World Squash Team Championships 2026: Full schedule, all results and how to watch live - Olympics
 - [Intelligence artificielle] Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn - TIKR.com
 - [Intelligence artificielle] Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire - Fortune
-- [Résultats d'entreprises] Oracle Stock Drops Over 60% From Peak as Investors Eye Q2 Earnings for New Rebound Catalyst - TradingKey
-- [Crypto] Is the Bitcoin Bottom In? Key Metric Nears Its 2022 Low - TradingView
-- [Crypto] SOL price on Dec 12, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] Bercy de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor - Bourse Direct
-- [Rachats et fusions] No final Saudi nuclear power deal until Riyadh recognises Israel, US says - The Straits Times
-- [Bourse de Paris et Europe] Paris entame octobre dans le rouge - Bourse Direct
-- [Bourse de Paris et Europe] BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris - Boursorama
-- [Intelligence artificielle] Huawei expects revenu
+- [Résultats d'entreprises] Oracle Stock Drops Over 60% From Peak as Investors Eye Q2 Earnings for New 

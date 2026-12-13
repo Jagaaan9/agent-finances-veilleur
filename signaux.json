@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T07:10:35.988589+00:00",
+ "mis_a_jour": "2026-12-13T07:20:35.399409+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44936.85,
+   "prix": 44992.02,
    "devise": "EUR",
-   "jour_pct": 1.71,
-   "mois_pct": -30.48,
-   "volume": 26.02460161,
+   "jour_pct": 1.83,
+   "mois_pct": -30.4,
+   "volume": 26.64201872,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,41 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "L’or peut-il poursuivre son évolution dans son canal ascendant ? pour OANDA:XAUUSD par XAU_Macro_Pulse - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuNFhXQmJEQy0xbnFFTkx6cVJua3dzamtpX09EYzJhZXZYTUVvdFRFS01PczB2RDRzZ2NWV3AxQnhyamQ0Q2dybzFfdU5oUlFQRFg4LTJ0WVJYeVNicEE?oc=5",
+   "date": "Sat, 12 Dec 2026 10:45:10 GMT",
+   "vu_le": "2026-12-13T07:20:35.399409+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Avec l'émergence de nouveaux achats à la recherche de bonnes affaires, les cours de l'or vont-ils se redresser la semaine prochaine ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ2hpcWVzN2YtSE9EUTJScjh6cTBWb2M3bjRQMnNkVTlVV3lYRlQ2Ukw4RWV3aFBsZUQ0VS1IS3pRSlJmcDRkR3RybGNuVHNSQWl5djl6ek40VVdldzZUNlRCcUpGXzc0cklzV01lWjBkbF9kbll0cFhUV1BlbUZmTV8wQ2Ffa3hIdUo3X1NGVQ?oc=5",
+   "date": "Sun, 13 Dec 2026 06:27:48 GMT",
+   "vu_le": "2026-12-13T07:20:35.399409+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China's Wang Chuqin, Sun Yingsha win mixed doubles title at WTT Finals - CGTN",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY19udFlKQmRiYVpMemY1ajZIUnE1NzY2YVNTNmtxbm9rQnFqeGxEeVVza1IyRUs5aFhpT01Ed21nRmRURFRZUTUtbnlPc1ZXUHJXQzZwY0lSbDNMZENCZExMbUVRdlZxVnVNRGNNWGVsSERndURwbXlRcGtodU1wOHdpY3UxbGpkTXBHZVJJUmFqVFlmekNWUE1DNkl2VlNQR2hhNXNtd0V2alJsd21WazNOQTJobTJieHprS2lwMmdSdkxP?oc=5",
+   "date": "Sun, 13 Dec 2026 06:38:47 GMT",
+   "vu_le": "2026-12-13T07:20:35.399409+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Brazil Expands Meat Export Access to China, Raising Competitive Pressure on U.S. Producers - AgroLatam",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcVkxWDNxd2VadEkwQ1pTUTNPalBDNmFjMGhWNnkxZEF0RVFkQkVFXzI4R1ZvSkR6Y2JjRjdnWERWTzBJSGs4amNGUTktMC1rSm5QQnFSMUtqUm1aeHR3elRoNHdXRi1CVm9sbDIzcC1XSGM4NGxHTm5yWmIteGZfNVFUOWUwbEhINFhxc1RKSS1oT3dpd0RZckdlOGJNOTVaQVl4SVo5UGVfYXFnSFZscUhtZ0s0bjd3R09DM1I3ejdIalVlNGN0Nw?oc=5",
+   "date": "Sat, 12 Dec 2026 15:58:53 GMT",
+   "vu_le": "2026-12-13T07:20:35.399409+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India’s $814 billion stock market makes a strong comeback: Here’s what could make or break the rally in 2027 - Business Today",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPOFdrb2I0TGFEZlFnWlpvdVlfaGhtd1BmREpOZUhTRkJPTFRVWll3UFFXZURDNU5xRGtqeW5oOGtXLVprYTJtMm5yRExpeUJ3U2cyVmxIVnNvV2x4NlFDMlIxTHozTnU0VkpKaXljd1pFUi1TZXBXaEZFd3RlT2pVZWF1cUZFM2JaazVaYUxfWVF5UlBvQ0UzVFhaaHM2dktncHNWWUd0NVBHblV5YWlSS2xCX0tZN09SVmRSMDRjZExNalkyTE9iUzBDZWsyMDFETThuaU1SS09naE02dFVtc19vS0ZUSTZTSl9uQ0o5VUxYNzg3X1ppcllwNzR2QlBvdWfSAYcCQVVfeXFMTnlaUWIwbFRQVnFoMXE4cnl3VUlSLS1HVDNvSnRMUWZYaTc4NzlVelJqcVZrcW55UGhnT0lKSXY2MGFqRXdla2xEUlNDaXlEOFBha3dGRXNVUjVoaGdjTFRPdHlpeENIZm5zeEpMXzA5QmlIXzVqM1p1UW9jRzVyRlVQWEdzLXViT1RWSDYzNW5TMnJLcEtQQXNJQXFBRUZFUjh4NEtMRy02RmdfVk5sckFScFNCOUZyUzZuZzUxMmFZUkxHUTRtT0dySmcyTHd4TlJ1bWJpWDAwaWlRN1YxUlZyN0x4Y0VnNXQxYVR6dW84aUU2WDN6VGdYcndsZ29iWnRqREFSRnc?oc=5",
+   "date": "Sun, 13 Dec 2026 06:21:48 GMT",
+   "vu_le": "2026-12-13T07:20:35.399409+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "China-linked StormBamboo used flood lures to target Tibetan groups, Volexity says - Crypto Briefing",
    "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTXM0OTBpZDJDaHZJWUtOUktsaTVYYjRycXhPUDZEYTdUNWVWcHhSM2ZsNjlCT09GWHAwTnlFdVZNUFJZWFZGTTBlaDhRQTJFNmtHejItakNuSjVwcFlJTXB2TU52Y0pBVlRMcS1uUFNtdU5SZ3loWkl1eTM1VGY2eXhB?oc=5",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb040MEl5ZzhHLV9fT1NzLV80aExuRi0wZEZocnpXYkQ0dHdzRFN5eUc0ZlItY1drX1hoeXJwcU5INnVGb285b3lqdGk5ZVNTLXFXRzJ6N011MXpmZUVYenhabGxmZVhRMnZPWkVKRmI2cGpvOTAtdldfd2luYm5pZnFJbHFzRW5kS0VGcl9mSndKemljSDdHZ0hfdWRFQXhvVE12Q0VEYk8tR2FhWWdHeGRvbWsxOGxRVVZmSzdRY01EZ1N2?oc=5",
    "date": "Fri, 11 Dec 2026 17:51:09 GMT",
    "vu_le": "2026-12-12T17:50:36.400407+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2RtTW9xMHdXU3phZTNMbHE1QXQ5TDZLZ2tCTzJGM1JSOW9zVjU3MFpvam1zU1Z5ZlhyLUVvMGdPN0o1VFhDQklUdUZ0ZTM2R3k2M0ZraDA5RnBDOHAxakRxVzBXNFBjOFpIQWIzUDY0UWNBWTBuSHZUY3JMZGt4bUhRelpJX2FULWVpejA4Z1VZRWNvb3A2RElVY2U3Zk0?oc=5",
-   "date": "Sat, 12 Dec 2026 00:29:00 GMT",
-   "vu_le": "2026-12-12T17:50:36.400407+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Huntington Ingalls Industries, Inc. (HII) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB2X1VBUWhNUlo2cV92ZTFBVnEzZ1ZVbjRhOUIzUHphZExjNUdHYkZXT2pmZGlOelNqLU5wTjB6T2ZOWTFoNDFEb1NwU0Q3YnNK?oc=5",
-   "date": "Sat, 12 Dec 2026 10:52:19 GMT",
-   "vu_le": "2026-12-12T17:50:36.400407+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVViekViNUhraUtFTHBqQUt3R29GVTJZeWI5Mlpjbm9QQ0VsaUhPR2VQcGlNekxjTFFwRDZfR1c3LUVSX3Vwcm12dXF2V0VoRlppMlJpYzNEdS1Ra0lneU5TWUVWNGpnUmpnbGJqSHlIT2RhaDd0c2hranhXazJ0MGl2alBQRndjSmk0b3FONndYNFJDOVgxbmtoYzJMYmxRU0xnM1plNTVPVEI1dGRCV2FILTFSRWN5U3BkRTNpdjVYa09lMjlCanZqX3c?oc=5",
-   "date": "Sat, 12 Dec 2026 17:43:48 GMT",
-   "vu_le": "2026-12-12T17:50:36.400407+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Faute de financement, Nscale suspend un projet de centre de données IA aux États-Unis - IDNFinancials",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSjFONEhCamtqcTBRNTJ3ZFctb0lDZFVPQmpuMy0yZk83NDBZQTFXNmMzR3hKWUVSeFo5c3liLTh0VUx3RGNpQjdKMlZtNUlOWjU0NzlEcWY2Y0ZZQXd3M0JNVXFCODM1ZHVIUDMtemdERDIyRU1zVHlxejRranRFLXdxc00wcGRYVmtZdjhDdFJ1TVFFa1llQ1g4QkVvS2pmUGJaaHJEeDlwY1FGVWxkeDR3Y3psRFN1UTMtM0RhejVfVjUzVzh2aWktMUU1R2dKaGNvMw?oc=5",
-   "date": "Sat, 12 Dec 2026 12:00:00 GMT",
-   "vu_le": "2026-12-12T17:40:37.695103+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI dévoile GPT-6.3 Astra alors qu’elle cherche à rester au niveau d’Anthropic - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVTF4YUs3TDR5X0ZzZTREMUFBR1ozOHJkYkZfRFlzVUhHWUdwMUpnOGsxeVBNVDBHVTNrWFQzSVR6ZXNpSUhhODVBRnlxR3RsQlgwVWU4OWtDZm9CT3FkUFdBSW1LV1IxN2g1RklTS1hPMnZWMWxJVGtBb09lcUtMbDBJRnI3NWx5OEE0N0sxOTNSc3M0X3QtMEU3M2J1S3lWOEd3UTJ4Z0s3VGxlc282cVNYWmp5bnhORkJMc0FmWVQyNnpsNGlERzFuQkxBc0k?oc=5",
-   "date": "Fri, 11 Dec 2026 19:01:15 GMT",
-   "vu_le": "2026-12-12T17:40:37.695103+00:00"
   }
  ],
  "erreurs": []
