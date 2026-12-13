@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T00:50:43.070330+00:00",
+ "mis_a_jour": "2026-12-13T01:00:38.324131+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44285.25,
+   "prix": 44287.61,
    "devise": "EUR",
-   "jour_pct": 0.23,
+   "jour_pct": 0.24,
    "mois_pct": -31.49,
-   "volume": 1.10600292,
+   "volume": 1.31327601,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Buying Power Behind S&P 500 Rally Is Drying Up, Bank of America Warns - CoinCodex",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbjNISzBVTjlJRW05aEgzMEUyU0RWSW1wX0NrV3RyNmxQeF9tX1RpLWRTRHNLejJCNzdCV0UzNVpzQmtiOEtmN1R2YUIzdnhycV9BQm01cHQ0QzF1NDBTVEhjaXVMcy1tMTFkeTdtaS1JLTlnNWNwbTdqMHdkSEkwNzVMTDdHbHlvaml0YWR4ZHlObVEzX2xUci11TnBua3NLQjB2Nm1Kaw?oc=5",
+   "date": "Sat, 12 Dec 2026 08:17:00 GMT",
+   "vu_le": "2026-12-13T01:00:38.324131+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5",
+   "date": "Sat, 12 Dec 2026 23:53:13 GMT",
+   "vu_le": "2026-12-13T01:00:38.324131+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "THALES Cours Action HO, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpRFpKYkphLVVKSlV6Z1NNTUNMdXlwV0lwQ2NOUm93YXNaOTVRcWtmSDN5ZmE3cmVGcDdPeE54aG9KQUs1NFplU19ZZ2Qyc0VZ?oc=5",
+   "date": "Sat, 12 Dec 2026 23:32:53 GMT",
+   "vu_le": "2026-12-13T01:00:38.324131+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "America's AI advantage relies on hard power, not better tech - The Korea Times",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREx1d2JJT2dMMkNxaGE5NFhzUW5pTU1WSTFETk1McjQ0bkNpMVM4ZWZid2hIaHRzc05oZkE0UEtYeG55enpZbU54Y3A3M3Qxcko1eG9QQUtrX0JMQllUT3FyOGI5b3F4M1FrUzdmY19qSmM1MldGek0zYkF0WFRPdkREZGxFLXdsM3gyS3NsVHBlOHotRHdqTHJDeDlMbDhQLUQ3SnZSSdIBrAFBVV95cUxNZ2ZUSGY4RkhvYW5Lb0VqSEI0ZzVYejFoUlRSRHNINUlIdDNxcWJUekRGRlBWYjFZbkw4OEtLV2hCRDAxY2RJQ2d2OFBRMGhzdnJTQzVvVjk1eEQ0SGlOdk1YLVd0NFNtQkt0X013ZWdKOFl6YmpwOEdtS3FjZk42bkwzNURFdjRHajgwRFA4TUtnTDBWc0dTZTNZTzNtVnc3WXJsN01PbDVsTjE3?oc=5",
+   "date": "Sun, 13 Dec 2026 00:50:03 GMT",
+   "vu_le": "2026-12-13T01:00:38.324131+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Fractal Analytics Limited (FRACTAL.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56X1J3UUphUmk5VFFRemZfWm5wNjlSN0c1Q3Q0ZUZXZENyUEtsbndIZ1ZvQWRUYmQ1aEUxYXhQTFRrb2FXeWY3RWx6NFBsdEpxcFdhcDhsRkZtZw?oc=5",
+   "date": "Sat, 12 Dec 2026 08:12:02 GMT",
+   "vu_le": "2026-12-13T01:00:38.324131+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "ANT Stock Faces a $35 Billion Test Before Joining the Nasdaq-100. Here’s Why December 15 Matters More Than December 21. - Yahoo Finance",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUzU3eG9aelVjU0NtZ2FpVm52eUtlNDBLbUJrcGZ1VXB3R042dE54eXJhOC1QdHpKLUdMLS1DWVdnSEdYYzBnNElLWC1lbVpCaVZNZXkwcjlFNkhFaUlCenFmSjVHNS1waEx5OTlRQmdTS0ZFS1BOS0l3UU5JTURPWFln?oc=5",
    "date": "Sat, 12 Dec 2026 12:22:00 GMT",
    "vu_le": "2026-12-12T12:30:35.930828+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Defensive stocks after a plunge, guarding that restless heart - Longbridge",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5EUmIyak9HYlBvWjZBNzFXcmQzX0ZKUkFjVzdPS2c1aVZ3TXhIYmtZZzVZN2RheUJ3NWpqZm4tVjVmRm5kLUZrVF9tQXYxMk1mSWJ3?oc=5",
-   "date": "Fri, 11 Dec 2026 13:14:26 GMT",
-   "vu_le": "2026-12-12T12:30:35.930828+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Not Bitcoin. Not Ethereum. This Will Be the Top Cryptocurrency of 2027. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd0hCYlBrNldwWFRza21TMFVPeU5uTmdOWDFJd0N3Y21wN0RvSWpaWXYwUVFKMDR4YXU3eHhISW1DYzRNcFlCMHIxQ3N1ZElMLW4tY2QtZGFTNXJsMmpTd0lYNXJ2SnozMFFzZ19TRGxxV0ViSWw4dXZoNTZiaTk3OUFZSElUaXphTm4ybnctV0xzZw?oc=5",
-   "date": "Sat, 12 Dec 2026 11:18:00 GMT",
-   "vu_le": "2026-12-12T12:30:35.930828+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin at $50,000: Is AI a Real Threat to Its Encryption? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUHpZb09kUGFzeFJzYjBQWUZicGxCbElNUnp0UHN6V0ZLQjdxODRxeEZ3LUgyMHZfWlJwYXhSQXRrSkwzZFNuMTZlQlJXUXUxWnIxZEZjUGFiQzJCMzVyZTlQdHNwSlpIajVuRklZdFhQRXowdTc2akZacm1PWHE1Z25sQWNRT1FSdXNSRWZ0T1E?oc=5",
-   "date": "Sat, 12 Dec 2026 12:07:02 GMT",
-   "vu_le": "2026-12-12T12:30:35.930828+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "GPT 6.3 Astra Launches With Triple Usage and 24-Hour Tasks - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHhjbHpkam80bUlMTkdodDdJYW5sUlB2U1ZvSHVGWFMtLUttOXlNX1Vnc055TFNXZUJEbVhzYkFOTXIxczBZc1FDMHZlaUF3NlpPQUFMcnkxZ1hEMFFIRkN1R0t1WnEzbnRDei1vQ2RUTjRBTnVfVzF2cm9zNlFDUFF6cnpVMnFCNmcycmFvczVVMTItUEhpSkdaVFMtQlg0WWxvYVFZVQ?oc=5",
-   "date": "Sat, 12 Dec 2026 12:22:33 GMT",
-   "vu_le": "2026-12-12T12:30:35.930828+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "South Korea life insurance ownership shifts to domestic buyers - Insurance Business",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbUFZUlllVUlNdXhmVTFybFd0emRzdUlxa2I2d2cyamFrODJBcHRTanNHVmwtOU4tdnQ4dHdvVkIwX21GMXA3UnMzbzMxN2VaNVpJVUFwdFBhRUVfSXFZcm5ub0c4OWM5QlcxenVTV2xRMVpJaEh6dnpuQ3BkTFh1bUEwS3lPd25CYURBTk4wQl9faTNnY2FaVmZCNlgzRS1tWmFlRVNPSU9YcU5BR1NsYU1CVVdLNThCSGhLWHJzTXNHbWlUOEJFblM3OWk5V3YtOVE?oc=5",
-   "date": "Fri, 11 Dec 2026 14:48:28 GMT",
-   "vu_le": "2026-12-12T12:20:36.124132+00:00"
   }
  ],
  "erreurs": []
