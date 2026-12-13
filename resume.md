@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44938.74 EUR, jour 1.71 %, mois -30.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44913.15 EUR, jour 1.65 %, mois -30.52 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,7 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] India allows duty-free raw sugar imports until July 2027 - www.marketscreener.com
 - [Bourse de Paris et Europe] La "robe de la vengeance" de Diana acquise par un musée chilien - Bourse Direct
 - [Chine et Asie] Retry tax: the real economics of cheap Chinese AI video generators - South China Morning Post
 - [Petites valeurs en croissance] India's $814 billion stock market comeback faces a bigger test in 2027 - The Economic Times
@@ -457,5 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] CAE Stock And 2 Aviation Plays Tied To Canada India Trade Changes - Yahoo Finance
 - [Anthropic] Ex-OpenAI, Ex-Anthropic Safety Staff Join Encode to Lobby for AI Bills - AI Weekly
 - [Banques centrales et taux] Le prix des lingots d'or SJC a chuté de 2 millions de VND/once après la hausse des taux d'intérêt décidée cette semaine par la Fed. - Vietnam.vn
-- [Intelligence artificielle] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Globe and Mail
-- [Pays émergents] India tightens SIM-binding rules for messaging apps like Wh
+- [Intelligence artificielle] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027
