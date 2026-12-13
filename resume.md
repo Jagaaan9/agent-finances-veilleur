@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44346.12 EUR, jour 0.37 %, mois -31.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44416.79 EUR, jour 0.53 %, mois -31.29 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Former Commerce Secretary says U.S. is risking its AI lead over Nvidia - NPR
+- [Intelligence artificielle] Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - The Globe and Mail
+- [Intelligence artificielle] Is Broadcom Stock a Buy Right Now? - The Globe and Mail
+- [Rachats et fusions] Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027 - The Globe and Mail
+- [Petites valeurs en croissance] Baker Hughes (BKR) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth And Risks - Yahoo Finance
+- [Crypto] If bitcoin's (BTC) cryptography is at risk, so is your bank's - CoinDesk
 - [Marchés mondiaux] Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - The Globe and Mail
 - [Chine et Asie] China Petroleum & Chemical Corporation (0386.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Intelligence artificielle] Is Broadcom Stock a Buy Right Now? - The Globe and Mail
@@ -455,10 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week - The Economic Times
 - [Banques centrales et taux] Ces pressions empêchent une baisse généralisée des taux d'intérêt. - Vietnam.vn
 - [Chine et Asie] Primer: Changchun High-Tech Industry (CHT HK) - Dec 2026 - Smartkarma
-- [Petites valeurs en croissance] Down 21%, here’s a high-growth UK stock to consider buying before Christmas - Yahoo Finance UK
-- [Petites valeurs en croissance] ABB (SWX:ABBN) Stock May Be 9% Undervalued Despite Grid Automation Forecasts - Yahoo Finance
-- [Crypto] HYPE price on Dec 13, 2026 at 9am EST Crypto Prediction Market - Robinhood
-- [Crypto] Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027 - The Motley Fool
-- [Anthropic (FR)] L’IA ne prendra peut-être pas le pouvoir. Nous pourrions le lui donner - Trends-Tendances
-- [Marchés mondiaux] Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - Yahoo Finance
-- [Marchés 
+- [Petites valeurs en croissance] Down 21

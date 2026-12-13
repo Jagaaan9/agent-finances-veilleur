@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T17:30:35.827911+00:00",
+ "mis_a_jour": "2026-12-13T17:40:41.034681+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44346.12,
+   "prix": 44416.79,
    "devise": "EUR",
-   "jour_pct": 0.37,
-   "mois_pct": -31.4,
-   "volume": 72.99381276,
+   "jour_pct": 0.53,
+   "mois_pct": -31.29,
+   "volume": 75.46155343,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia - NPR",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNnd2SHRyc0dwR1hfZWtsVDdkYms4NHZwVE5Va2tFbDlFR0xZT3FYYTVjM25YQlp3eDNYZVZkRWNDWDUwMGJzYjFlWlhPd0g2NFdIYWg3NURIdWpGMS05MjJWLWZDZXFtQUhWVUEtSVNSX3JOYW9jVE1FSWxDZjM4UUJ0MGk0MjlBN3NsaFdhNnhUdnJUYkg2TzF3LWtjMHBRVlo2TEQxZmEzX2ZmbDRLTzJBM00?oc=5",
+   "date": "Sun, 13 Dec 2026 12:15:47 GMT",
+   "vu_le": "2026-12-13T17:40:41.034681+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPR1VVb3FlcnRZeGxoR0U4SWFyMWFQMzlFcTgxQkNzNExmVTdfeUlXM2o4YXA2Z2ptUXJHWWp3V0xUdjZRUFN0NGhya19zZ1dXNTBkN2xXQ1VOZ1ZhemJCUng0V3pNZEhXbDQyR2tINjhlNy0zSTlOSDlMX3ZVbDcwc3RZc1pRUEtMZmhCNTVmRkZoWGg1OGxpYWVkWkpZeWFhWDZNV2NnSWhJUzZBYzRDdXgzdkZNRkdEMW9RN25GVVlhM08wdnpyQzFRWHdibTM0WFUzYUZPYVRVUGpybXN6MXJnZEc?oc=5",
+   "date": "Sun, 13 Dec 2026 15:58:40 GMT",
+   "vu_le": "2026-12-13T17:40:41.034681+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Is Broadcom Stock a Buy Right Now? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMV9NSl9SNGo5SDdGVnpFNTcyMENRVHpZNzdtdFRpN0RZa01RZFo5QVZBSEJWRFZOUWJwN0Q2MzlzRVhkM2tvNHgxUThFY0ROVkRoSHN0b240c0lDTU9FVUNwN1E3RUtOMlNYY1VnNlJTYUhtNG5sS2t6R3F6SGJGX2hSa0F3U1lhdjU3SmxjNTdXd2RGcHBUbVFMNnpRSFp2VGFNU1dmaTdDaXNTVXlMbGlKejhhakwzOVE?oc=5",
+   "date": "Sun, 13 Dec 2026 17:11:58 GMT",
+   "vu_le": "2026-12-13T17:40:41.034681+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQaWN0TVZtWTd2UVRfRG1qMHh0WFMzWFZ5b0pkM25uT3pET2JyZVRaMDlqcFM4ekp0RklUZzBaZy1PN25LdGdzcVVaNk9fQ1hMSXJSVXo1OXliUW56RHktRjZac0NreWpNd25yM1hRZmRfOEk2cHlVaEJUSEI3LXBmVlpncldvQUxNTm5GX1JoRS1xU0tnS0JIT24tWC05OG5aV0NQajVXYnZsNjZoRnpXSGwwRmxnd0tQRTBvS2hya3dfMjhabE11d1dFbmhJeXN0Qk9vMGUwMUJoMTh1eElnQXZNRzg4RWc?oc=5",
+   "date": "Sun, 13 Dec 2026 17:09:01 GMT",
+   "vu_le": "2026-12-13T17:40:41.034681+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Baker Hughes (BKR) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth And Risks - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUUlmaUIxRjZ6WW9JVEJYTnVqSTJVMl9PeXUwaXQ3STM5UUQ4cFBab1VGTFdzc0w4R3hLTlpnUjJMbFBPamlWYkY1d1NwY1RrQk9YeW4zQmdteVRXNEp4eFRLUXczR3F2cEpsN1Zybm0wWWxlUVQxeTJQMExLVnY3cTdacnlkNENaeldnTUNHNXJnZlpGWVRn?oc=5",
+   "date": "Sun, 13 Dec 2026 11:07:37 GMT",
+   "vu_le": "2026-12-13T17:40:41.034681+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "If bitcoin's (BTC) cryptography is at risk, so is your bank's - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZDhlcnFrTmhqcE90RXJpVkpkUXVITmdVRkRTRElwYlBRc2xzRXVHU1BzZkVkQU1GV2RuODhGMVFpeS0wWVp2WHI2ZjZydUFubHJ1RDZLM01iRjNHNEZsbXRzY1pjZnczaVA2bzZWamZ1YmJORjNtT3VEWm56UFZ0X2NWbjdUYWI5UVpCYjFsMWxMdERUYXNMNDB0ckpMRXhrX2lXbmdjTmxDM240MnliMGtMZVRtU0YwaG11dDZpVFhRbTBo?oc=5",
+   "date": "Sun, 13 Dec 2026 17:35:40 GMT",
+   "vu_le": "2026-12-13T17:40:41.034681+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - The Globe and Mail",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa2dMeDdIcVcyMFJtWjhOaHNydXhxd0otT2d2RzlfT09rYmptN1Z0ZkNiMmdraWhuYlJ1YlF2eEM1YVdRYmJMR3ZuSk9hSkN2MlNpSXRKazM2QWFGWVdQelJzX0NZVW5TRWZmWWhBb0ExWXkzTE4zeWg0d2dPNUtJMWEzZ0V3cVE?oc=5",
    "date": "Sun, 13 Dec 2026 01:00:50 GMT",
    "vu_le": "2026-12-13T05:20:35.497195+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Defence stocks grew sales 46%+ a year. Two burned cash. Are they overpriced? - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa0IteHlvODg5S0dRNE5Vb1p0aXJPVnFab3REYlVIWTBxT2xaakVwaWt4S0Z3a0R0M2haeXV5X1Z6emRSbUhtN0doOEYxa0tOREUtbElwamJyc2dFbkNBR1JHcTZVdVFwZUlOSGxFeXZhM0MxTUY3LUFtbmNzWHR6YlNWbDA1d1VuR3VIUHRxTmcxd3pVNml3bHcya21iLWI4dkxSQl9MWmtISTNRS0k3MFlZWkNwRURzTWx4TWFVZ0Q2SWRhZEtGREdTbHVlQUpmQmcw0gHaAUFVX3lxTFBGODFkNGJNd2hUUUY5WktYZ1dJNGZVZy1veEVaTWtsQW5hQTQtdkUyRWZfZE84VXoxMWdjaXpKWERObWNVYjZKcWNWeDhheVBqQmltUUEtaURyRVRranFWMHhsV2xVcU1SRlN2b0xrRjN6WFFVb1NqNWhLelpQOElpeXdZN0NLU0lseWxrMU5MUVh0LTFlLVNhaEk1VVdNeE9XSGYya0FZVnZnUzdNZEVGS2JxaEQ5MnowTmU0ZVBhS2dFUDdXOEVLbExmNzBPSWFqb0VZc0tBaGFn?oc=5",
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "vu_le": "2026-12-13T05:20:35.497195+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "India's $814 billion stock market comeback faces fresh tests in 2027 - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaVdxcGR2U05RTmJDbHRsMHRYcWhMNUU4T3lmQllEMDhESi1LX3lrOXNaVUtieWdkaFZzdG9HSTJiTFphMWJ6RG5rNElSRDBERnFIaWZId0hsNG9JX3l1THNfaF9DcWtqb3R4MmtnMm1OTzRoNlZ1TVlRS05LTU10UXJsNXh4bWdIVFFQcW1tamV6WENXcHJoWkQzcVI4OVh1TDVVYU9tN2NvdGNMaWlXbGc2UFhkZnJnVzUxNW1zNmFqamRyRVdRS1NtdlJTam_SAdQBQVVfeXFMTlYwamlGTzRaUk9rdmRiWmVSbFdqdHdxSDNwYjNOZWpWT0VkOFU5SXNyeVFEUFJJTnNFbWZ1VjVBVVpJbERONW96bUVaVWtTS2hHdnVUQkNKQTk5d1E5NU1DQlhIalVEUUZ6c0wxMzFBZUpKTFk5SzU1NjRiU0wtc0ZWaDRwbURHSTZOZnpjajBfc3dwNjJaeHJhdmJGNXhOTzR0MHR1YmtYbERncWNjblkzSUJBVlJMeHE4ZGZvT3VqZVloeW8ydzgwZExPLXh2Q1dLX1Y?oc=5",
-   "date": "Sun, 13 Dec 2026 04:59:44 GMT",
-   "vu_le": "2026-12-13T05:10:36.831297+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "SPY, QQQ, DIA Fall Amid Tech Decline This Week As Chinese Stocks Hold Up Among Asian Peers - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd1AyeUs3aDhJSEdQbWdYa3kzVkZJZzNzMWw0TUtnM0F6WDdoQW0yd21mam5NVWduUTVYbnpnVUEyelZuTEU2anBrNDRHZHBrd2NVYXE0NzVxZzE3NDd4VE92UWdMZHE4bE5aMkx3UFB2QS1hWFdONXBDYjJ3c0hmVlBiUV9RTDZkZG95b3llaEFBcWVhV2UxNFlFMlBkd2p6blY1eHNsY3E4d1dEX0RsTVFlTXk?oc=5",
-   "date": "Sat, 12 Dec 2026 13:36:14 GMT",
-   "vu_le": "2026-12-13T05:10:36.831297+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "TSLA Stock Up 7% Ahead Of Cybercab Launch Event — Fund Manager Sees Selloff Ahead, Citing Past Patterns - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWkU4MHpqWkkzN2V1NC1MeW1PaXRiV1hBUk43MVh3bW5Za0l4cm5NZWJhUUFvS3FGb1ExdVA5dXU1VHMwZFNzLU9nVm44dTN3U1c0S19SQ1hXZFZLSGFnWGNaZF9tcVR0bDhFa2R6UjVDMnNLenpSOS03Z2t6MTNkRVNXbXdpWkpQcXlPNzBWUEQ1ZXotZXFqRVBfME1KYkRXbXRnZ25yWV8tVF9YcmNmWjlRdGRXT2poLVExcTE4aVdGcXc1YXpNd0hLQ2V0UWFoUTE0aFRQV1A4MFp2c0xSelVhUWFRalJQMHgyR1VudEVkR2diM3c?oc=5",
-   "date": "Sat, 12 Dec 2026 14:58:14 GMT",
-   "vu_le": "2026-12-13T05:10:36.831297+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Une police de caractères créée pour frustrer l'IA - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT3lXTk1IX0prYXdtZ2V6aHdxdVNzX1JyYTltWUZrZ3FJNF9YN0szdGhwYkpETERzcU9YeGFzQzd4X1BScWJuSV83bXFsTWw4YlVYYUdyd1RHYXVWQlJfVzJQdllGSVBiZFdMVlhaRU9kU1c2RWo5Um1hTnRWTExlamM1QVR1Nkp1SGNOeTAzVjFSS2EtbmU2YkRCNzFMR0xGZWtCQ3BaRU1EdE14Z01mTnNzNlQwT1MwRjZ3UHloWG9iWVIxWjBxZnh0NlZWSUhWZVR0dUZEVTg0WXk4UVBFcjBKTW9yRFNWTlpjVEpaUXNSaktV?oc=5",
-   "date": "Sun, 13 Dec 2026 00:23:00 GMT",
-   "vu_le": "2026-12-13T05:10:36.831297+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Perspective macroéconomique de la semaine prochaine : le Royaume-Uni, la BCE et la BOJ devraient augmenter les taux ; les PPI américains et les résultats d'Oracle et Micron sont attendus - KuCoin",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHVaWU04Sk5pSUl5WVRnQmdGNkg1MHUxX0owMVk3LXM2VF9QZVZoOEJ4QVllRDVQZjFzSUU1Qm9zUkd4ZGZNUWNZX2xfajJrWkYtdjZDZll0Z2Z1MU9Hek1nVXo2NjJOQ2cyd0lMYW9VYm1PUGphNTlJWllMRUp0dHZIdklYQkZZbDNNOHk2M3ZPWXRndms3c0JBNlIybDhkVVdkLU9IOEs5T29qWldCOFVFelppMUlhM09mb2JGN2JhbUdSYUtOdHdKcFZfWTQ?oc=5",
-   "date": "Sat, 12 Dec 2026 18:36:46 GMT",
-   "vu_le": "2026-12-13T05:10:36.831297+00:00"
   }
  ],
  "erreurs": []
