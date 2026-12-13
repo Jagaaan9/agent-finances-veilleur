@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44532.62 EUR, jour 0.79 %, mois -31.11 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44582.77 EUR, jour 0.91 %, mois -31.03 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,14 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic joins the Nasdaq 100 just one month after its IPO. - Vietnam.vn
+- [Anthropic (FR)] Le cofondateur de Skype, Jaan Tallinn, premier grand investisseur d’Anthropic, réclame l’arrêt de l’entraînement des IA et reconnaît l’échec de son pari - Martin Cid Magazine
+- [Bourse de Paris et Europe] actualites Orange CALL 9.6 01/27 (100) (FT1A279.6) - Option | FREX04192495 - Cotation EURONEXT PARIS MONEP - Bourse Direct
+- [Banques centrales et taux] Wall Street se montre prudente quant aux cours de l'or la semaine prochaine. - Vietnam.vn
+- [Banques centrales et taux] [Calendrier des marchés mondiaux — troisième semaine de décembre] Résultats d’Oracle et de Micron, décisions de taux de trois banques centrales - www.theconnectmoney.com
+- [Petites valeurs en croissance] Ryder System (R) Stock Looks Stretched After Its 300% Five Year Run - Yahoo Finance
+- [Pays émergents] India’s $814 billion stock market rebound faces major tests in 2027 - Investing.com UK
+- [Défense, énergie, matières premières] Intuitive Machines, Inc. (LUNR) stock price, news, quote and history - Yahoo Finance Singapore
 - [Anthropic] How to manage a post-IPO workforce that just became fabulously wealthy - Fast Company
 - [Pays émergents] India’s $814 billion stock market rebound faces major tests in 2027 - Investing.com
 - [Pays émergents] Fed hike: Domestic buyers, consumption, resilient growth to push Indian markets - The Shillong Times
@@ -456,11 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Hong Kong convicts Tiananmen vigil leaders - DW.com
 - [Petites valeurs en croissance] Shriram Finance Q1FY27 PAT surges 59.79% on strong NII growth - scanx.trade
 - [Défense, énergie, matières premières] Rheinmetall AG (RHM.DE) stock price, news, quote and history - Yahoo Finance Singapore
-- [Crypto] Tether Price (USDT - USD) price chart - Business Insider
-- [Crypto] Which Cryptos Could Be the Biggest Winners in 2027? Here Are 5 Cryptos With the Potential for Huge Gains - 24/7 Wall St.
-- [Anthropic] Up to 303 million Anthropic shares can hit the market Tuesday - RuntimeWire
-- [Anthropic] Anthropic raises a red flag weeks before training its next model - TheStreet
-- [Anthropic (FR)] Décès de Ginette Kolinka : comment continuer de transmettre la mémoire de la Shoah ? - Boursorama
-- [Marchés mondiaux] Goldman Executive Says the AI Selloff Is “An Opportunity,” Not a Reason to Sell - Yahoo Finance
-- [Marchés mondiaux] BBY 261211 118.00P (BBY261211P118000) Stock Options Chain | Quotes & News - Moomoo
-- [Défense, énergie, matières premières] Applied Aerospace & Defense (AADX) Stock Fair Value Edges Lower After Analyst Target Cuts - Yahoo Finance

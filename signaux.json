@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T04:40:36.481229+00:00",
+ "mis_a_jour": "2026-12-13T04:50:36.649222+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44532.62,
+   "prix": 44582.77,
    "devise": "EUR",
-   "jour_pct": 0.79,
-   "mois_pct": -31.11,
-   "volume": 11.90473718,
+   "jour_pct": 0.91,
+   "mois_pct": -31.03,
+   "volume": 12.01906484,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic joins the Nasdaq 100 just one month after its IPO. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZHJpWFJGcUZZNnlKR3liWVZwWnM5SHVSRGtTQk9uNjVHRVJiTU1OdDdXUV85a1FiRFZUZ2xqdFFCZlpON0xqZUMyRFRRdl8zYWQtN1ZrblhXMkh0WS05UFRmeVF1OWxFQ3owMFNhNkpLaEtfRDgtNEd1TzRRWUU0Wm1SNVMxUkpV?oc=5",
+   "date": "Sun, 13 Dec 2026 04:41:27 GMT",
+   "vu_le": "2026-12-13T04:50:36.649222+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le cofondateur de Skype, Jaan Tallinn, premier grand investisseur d’Anthropic, réclame l’arrêt de l’entraînement des IA et reconnaît l’échec de son pari - Martin Cid Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOcE9HX2tTZGZWekUtbTdzRmxBZkZOd3hIbXktWF85aU9Xcm93OEdraWRmVlB1c2NpTVdmQTVRNkZIY1o4Z1Y5YVg1M3dPQ1BlaTdzNXpuMEVPVjBUb3ZYREtKTU14UkJSZ0E5cjhfUTVDOGtySlNsSXQteFR1SDhETXgtQ1BzTUE4ZGVqZU1RTzZhaHpWNTZackQ1T1B2c01KVF9nT3k3YmZkSHpTQkI1akRHNDBVRHYtVVQyb1BULW9NWDhubWU4N2FNdXhNV1dqaURXcVBFaUpZai0zaVFWRHFZLVk4bmZMQjVXX0xRZlVOS3daWXJRWG1iVFZKQmVnUGd3T3o5RERGc19BUXRFT3plRGhiSUkwLWxlM2tYbw?oc=5",
+   "date": "Sat, 12 Dec 2026 22:41:27 GMT",
+   "vu_le": "2026-12-13T04:50:36.649222+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites Orange CALL 9.6 01/27 (100) (FT1A279.6) - Option | FREX04192495 - Cotation EURONEXT PARIS MONEP - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSldwRHF4WWd0QzhOT0xlVm9QcVF6cWs2alZVdkxsaC05aUdRUVRNdzlRcU9sclhZYnQ4VmJOdGlNZFVTQ0JQUUpMay1aUEFkNVdJaWpBeUJOVFRsZW4tYkhKcWdvMUVjZFgzbXRvZXQ3MFlZQkJITTRIWGFPREhRdU5tcmxFVm84LXdDTmJqYlN2Q3d4ZnZ1U3Q3YXpCeWk3eFZjaEV4czlGLVNSLTdMZWJOclhPQ3lod2tuUUNKRlI1eEZtWlB6Z1F3?oc=5",
+   "date": "Sat, 12 Dec 2026 21:23:37 GMT",
+   "vu_le": "2026-12-13T04:50:36.649222+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Wall Street se montre prudente quant aux cours de l'or la semaine prochaine. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KMnFjd1Z5ZXV3SDRxY2JpQ1BlblhWRUlPTmltNG91ekt0cW0xTkJuVGtDdVdnRWw0VkY1MmRhdS0tRU5ZMkdqczVfc01NTUxicXNxazZpUGNweV9UZ1p0TGtuVTJlR0dDLWc0UnA4SzN4WTlobWc?oc=5",
+   "date": "Sun, 13 Dec 2026 04:49:31 GMT",
+   "vu_le": "2026-12-13T04:50:36.649222+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "[Calendrier des marchés mondiaux — troisième semaine de décembre] Résultats d’Oracle et de Micron, décisions de taux de trois banques centrales - www.theconnectmoney.com",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tai0xTnkwYzE2bjExOXZpUDdtWnVYREh1OFk0T2dHNEhnampmdmhacEF2MFRCRFFCRFVlQUQ3ajFBdWpXMHktT3VDR3d3WkNvV1NBVFA3NGVjQ0ZNVWFtNw?oc=5",
+   "date": "Sat, 12 Dec 2026 06:48:00 GMT",
+   "vu_le": "2026-12-13T04:50:36.649222+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Ryder System (R) Stock Looks Stretched After Its 300% Five Year Run - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzRxbFU2RGtnRHZ1TjB1d1czaDU1WTVqS2gwTXJlRHRuUkUxYUdWcldvUXhURnhYQ2Q3ZnhfdHlwYzBEbGZRdHk3TGNnY2JPM3BXb1EyZUxBbS1FTzBtRXd1LVVUQjgyQWl3R2Z3eFAzaUxMQnAyUTJzbmtJMTBFRGN2cFMzeVBkX3NOalh4bzdJaC1MMnc?oc=5",
+   "date": "Sat, 12 Dec 2026 22:13:57 GMT",
+   "vu_le": "2026-12-13T04:50:36.649222+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India’s $814 billion stock market rebound faces major tests in 2027 - Investing.com UK",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWm9zN1dVa3Ixby1ZR0RkM0pGNmZBMGRKdUhhV3pMbUx2NlpPcWdmWGh5NU5oOWo3TFBVQkd2aEd3enFYeUF0ZFVJVVpWR0ZSaDgwdE92bHZKWXRURThUTFc1TzFGOEM4M2FYY2ItMWxRbTMyYzFZVzZRNHFQUlJTQTIwcndjLW5YUGJCdlFZQmxQTWNJSHFsTkZFeS1Zbk1XaWx4Nm5CM0dkRXhWRGxLajM4N2lRcGR0Tk15VXB3?oc=5",
+   "date": "Sun, 13 Dec 2026 04:42:00 GMT",
+   "vu_le": "2026-12-13T04:50:36.649222+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Intuitive Machines, Inc. (LUNR) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBpZ0FNaXV4N01DMWU2eHZGVlRJdk8zWDhic2VMVDNKUmJ6cU1NbFU1YkZ5dVUxM1FLVUxKcWxiQjFPc3M1enNqcUJ3ckR0UDBmNnc?oc=5",
+   "date": "Sat, 12 Dec 2026 19:26:09 GMT",
+   "vu_le": "2026-12-13T04:50:36.649222+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "How to manage a post-IPO workforce that just became fabulously wealthy - Fast Company",
@@ -6454,62 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8tdXhFVEpJYkFTX25EXzR4aXRmVGFSTEVFMU9SMHM2QkNucHdiZkJ0WUlkNm9iRVJ6WGZn?oc=5",
    "date": "Sat, 12 Dec 2026 15:38:33 GMT",
    "vu_le": "2026-12-12T15:40:36.275920+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Rivian says its four-year, nine-figure AI chip is the key to winning in EVs - Startup Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSWlQZVkzWGpuVXdzeUxrQXh3T0ZWOXRTQ1VfbXRUUmZvTkZIUFh2TDlyZF8xTTg3c0wtWFh0ZHdiNkZ1b3U2d3VlczU1ZFpQSzBfVnB5aldzdjhqLWhLRW5VVnkwSmg2WmY1TndsOHdwYnVxNVQ0eGZXcjJZRzFpRUhhaTh3MVNYOS1oYWRZNVZoaXJRNEFEclRZQVNvS0JYMHhxUQ?oc=5",
-   "date": "Sat, 12 Dec 2026 14:07:20 GMT",
-   "vu_le": "2026-12-12T15:40:36.275920+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1R5cWNOSUxZaGh6U3lCZXRqcGdpd2pBdzl0aDNoNGREUmU5VkhpN2d1dEJ0MVhPd2Y2MmNTa1FmUkx6TmNOT0lBdVhZMzNnazB2b2s5dGVqSG5kd1FfQnlfSDY3dllxZFZtN0VZN2hFMjMtbi1pRTlwVVJqUWM5WlA5RWdITEpjVnRNNkRsRUN3TlhmTk9uWFFOYkJiZkU?oc=5",
-   "date": "Sat, 12 Dec 2026 15:12:22 GMT",
-   "vu_le": "2026-12-12T15:40:36.275920+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYWdVXzZBRV9RLVBtbVNPVjZKXzV5UnZNUk53MmRxeGlBUVpMc3pMYktlSC11cWp5TUw0R0hPTlBmb0UwYW95ZmZYVm9uZXlXbHZkVFhGbU9CZ1djWmdINFNKNzBXd0F5YkZ4M1ZGM1o2S2VmdWxDbTktQ3Z0V3U2UDlhQWRvOFBtMWk1VDYyd0lrc3lDRS1pWkNoNXZhemF4dGlodlNB0gGyAUFVX3lxTE94M2FRN1Y2M2MtTUdvZmVxTDdrckFhdENjbW01T0JaeVJXWTUyakhWeXJRWGdWTzlRTWJSWmJwS2NlRFIwTWEtRWFieS00c1lNMV9ucGtxdUxpZHpuT2pnM0NlcHpxeUN4U0pFV28xRTN0Wjc3cDFUa0d6MV9uMktVcWhmbzRvWVZGQWZUSkFFd3FaYUpoR0FxaVBrVzZkT05qRVRqRkxDVEx6cllkM0Fla0E?oc=5",
-   "date": "Sat, 12 Dec 2026 14:28:18 GMT",
-   "vu_le": "2026-12-12T15:40:36.275920+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic’s Tom Brown Gifts Company Stock To 20 Million Kids’ Trump Accounts - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTW1FWEI3YjhlLWZoblFncWotdE9QYS1FLTFGV2FTTk43YkhxOUlmenJybkJUZ21leXhuanl6ZTZacDRYNTllUnFlcGgwaW5mLUFoOW9jblBLZkRnX3h6OEEtUkcySU1UbnB0dmlyZUxtNlFOZDhJU0xJSmdYbkdPN1BpbDhaWDNLNVE?oc=5",
-   "date": "Fri, 11 Dec 2026 15:56:00 GMT",
-   "vu_le": "2026-12-12T15:30:35.771510+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris emportée par l'aversion pour le risque - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOT1dBR2dQb1VpRUk5MHJVVi1VbGQzaEp2UVBQNXMyNmZqc2NnUTdrMURmNFpINlEtT2xPak9reWtYMlpBYVMxNkQ1S244VUd2V0dLMlZZNWF1WThRXzFFbTNIY1FkTXY4YnhZMjJFOXZRd29xeUNSTWdaV0VvZHFmbDJHNUlRSTAyR3hQTGVnU01zSTJoaXRUUndQX0NCS09kUmE1N20xMkh2UFZnYVotcXhoOGJremllWkhmRHUzOXFUT0FxWXJTVTB0Y3p5dXEwX2pZZDdYeVJ3Y3I5enNrOWNDOFNORlRfR2o4eG1tMHhwWk52cEE?oc=5",
-   "date": "Fri, 11 Dec 2026 21:47:00 GMT",
-   "vu_le": "2026-12-12T15:30:35.771510+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Pail makers Norton Packaging, M&M Industries to merge - Plastics News",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNG8wRG82UGt1Szg4OC1rVzFPQWpKOGVoYzEwaW0wVUVFRmJrV0I0WjMxclIyZktEd0xyX2w5SkZESkVQeVdQSVdRbnRYbEg5ak1vYk1nNUkxcXh0TjhxdkoxNjVTU1pKY3M5Q1hNbXRwSHZScVNoVVJfWm9vd1d6NU9KRVpDNnRDOEpBTFR6VjBkWl96a3BaSWZXNkhsdzU3cS1GV00zcnJxblN5c3BRVzVFYS1HZw?oc=5",
-   "date": "Fri, 11 Dec 2026 16:49:00 GMT",
-   "vu_le": "2026-12-12T15:30:35.771510+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin rebounds toward $48,000 as it nears the end of a nine-week slide - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTUhrS2E2ajVSWjZCNElxZmpMNkxCVVg5NWJBTXRfUmdZbDhiUUE0T1FMTTNxTlVwdDlkQU10OGlJZ2NaU2Myck51eGVsc1JvYmxWOTYxZ0NRQkdYSWh2M1UyenNFdUtFcU1TQmJMOGlNcTBjVkhnN3BmZ2J0TjIzNzk4cHNDWWY2RUl4aU50eHdhU1NIMnVCYUU4Zld1dw?oc=5",
-   "date": "Sat, 12 Dec 2026 14:02:08 GMT",
-   "vu_le": "2026-12-12T15:30:35.771510+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVk1zQk90VHhfbXRxbVlORnRMMUJvZzBnYmZJQVpwck9DU2tWb1dNUVRPOWYxZFBuOWduX05DdVA1eElvRFNaNEVzMlRHTUQzVUIzcXZfS1FqMTZicHd0emF5Ylg4VHY5WGVCUHJQXzRhbHMtZndhWlhjdzRHNHJSSWhyWjVWdlpzeGZj?oc=5",
-   "date": "Sat, 12 Dec 2026 14:50:00 GMT",
-   "vu_le": "2026-12-12T15:20:35.737113+00:00"
   }
  ],
  "erreurs": []
