@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T21:40:35.248733+00:00",
+ "mis_a_jour": "2026-12-13T21:50:34.632289+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44432.22,
+   "prix": 44391.78,
    "devise": "EUR",
-   "jour_pct": 0.57,
-   "mois_pct": -31.26,
-   "volume": 90.41548749,
-   "volume_relatif": 0.12,
+   "jour_pct": 0.47,
+   "mois_pct": -31.32,
+   "volume": 91.69795007,
+   "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdFd0UUZpT21wQkljeHI1ZDZHX212UE42YnlzV1QtWHItb0l3OEFoQXc0amp1S1ZiZmhjQ0hhSkJlWnRaLW83LXBIT0g4NjVlcGRzaEJIWklQY1JnQ2tqOWpIaWF1S2pVYzEzbW5pYU5KRWNKSmtYbXJreklaS293bEl2SjE5TjFiUktzMjA4MEdwU1dReFRGcHlrZW9rTjRMckVGcDBrazVPYWt0XzBILUNsbmRpRzFGU09pS0VrNWRCeUY0X0dxQUlkSjdEeGdsQ3Y4STZwNkFtSzlp?oc=5",
+   "date": "Sun, 13 Dec 2026 21:24:55 GMT",
+   "vu_le": "2026-12-13T21:50:34.632289+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Bank Stocks Could Get Crushed By More Fed Hikes, RBC Analyst Warns — ‘Very Damaging’ - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVlEzT2laeVV1bHE0aEJtTTU2cXFHTFJXR0NnWHdHSWQyRVVMVmZEZmY2cWVRcFVDdTl6UDgxbzVBQ1d6UUxLLWtocTA4bkFfTGEyUW1HWGNkdVprUXVkUHU0NWtDdVU2a19xS3ZPOU9WX3dBVHFxeXBjTjA2YU82dkxuMDJuQWNMM2V5a3JYLThtVWw3U2lHR1o4bm01OVBoaTFqYmd4ODJMN2U3ZmxDbHgtRkdrcjFJLUZWbEtISlQ1OU54emwxSUwzNFNUbDNERWJqcHRR?oc=5",
+   "date": "Sun, 13 Dec 2026 09:07:45 GMT",
+   "vu_le": "2026-12-13T21:50:34.632289+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "F&G Annuities & Life (FG) Stock Looks Cheap On Current Returns - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVFhBOXlxY1ZLZGp2Q2E5TjYyeE5TZXlPRG1CMVI3VE9HaERobUVTaTVBbklFOFBsSzFxdnhYeUZqLVJ0Ui1PWnZrMDctV2IxYlk1NlhMV3ZnSFg3Z0xDY3h1VlM4Zjl1UjZ2RmIzb2ZDamxzTzVNZk5taGMxVzF6ektpMGZqVzI0YkZuRE9uVQ?oc=5",
+   "date": "Sat, 12 Dec 2026 23:12:29 GMT",
+   "vu_le": "2026-12-13T21:50:34.632289+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - Yahoo Finance",
@@ -6488,27 +6509,6 @@
    "titre": "Indian Markets Show Resilience Amid Global Pressure and US Rate Hike - India News Network",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0lWY19hb1Q5WUJEcVI0QXNTMEp2VEhQeUt6MDNjV3YtUFNXUVNtN2ZFUlpyS3V3TFEzdXRzbHdNYW1VeG9VMV9Hdjl4RXQwMFlsT210dWVGUkN3dE1seGFPMUdvUGlJYXFqQTNzZnZCc1hwRlpIdEpqaGtHUFE2TkR3Y0dZU214N2FUdkl6Y1duTVlLNVZiamVWVjZCcEFYT3lUN0t6M25qdjg5b3c?oc=5",
    "date": "Sun, 13 Dec 2026 10:01:35 GMT",
-   "vu_le": "2026-12-13T10:10:37.130239+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Dalal Street Week Ahead: Inflation data, FII activity among other key factors to watch - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ09WcElHV1BSZWpzUFZObG9OaXdicDA0Vnk3bGpXTTNScXdLNnNqNHhtR21ZbkljZHJzTWtfUDloam5GSWdDQW9Sc1YwOHM2RzItTXhhcmYyOFdISHJQaTd6Z2ROelJkMms3OU1tOE5RVkFwLURzZlNpZDVEUUoyRndzaHY5SHBRWlVwZF9ldjR4b0dNb1ppb24tQW56WkZEVzczVXpsbThIRFNXV3pJWDVkeG5GZWR6ZHF6cHRVaERIVTE4STljV2tlWk1aaVJxVEVDVGdET01ncjFlZ1ZZak5Dc9IB6AFBVV95cUxPVHFFWlJkd195OFdBQ3pwNkJMM3kxOWE0aDlVRFdBZzh1ZlFXMWFJRUthREVEZThrODl0NGF3MkVPV3gtZmdneTYzdUF2bDJmbVhaZWpmQ21CclNVVm9kWEVpRkZxcjl3S2l6QWVZLUJDelc3b3hyZ1NORVlkWkxYTHdPT3FOUFBYbzQ0czdNQjF3QzRzUlVDcENtelI3Z1JUb2EyVEpHMkN3bC1XS1Jrc19TclJzZ05US2lRNU9EaGFiSWk2dFlFRjVIQ3FBWVVodk8zeHUzRWxDaC15OFFmbDRNbXk1OWt3?oc=5",
-   "date": "Sun, 13 Dec 2026 09:58:00 GMT",
-   "vu_le": "2026-12-13T10:10:37.130239+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWldFNU5aUGRRNnpMdUt5UmZCampJZ0lpajZDRWdmZTVLSGZGajhiWFByY0hDS1lRdDhwSXhiTVJqdEtuRWdaZDBJSUZRZndPTlp2aGpsMDdNeG56WGdjbTBEVVB4Si1Yc2pMd09KMGV5SmVXYkdyVFpyN1lETjh4OEtEX21lZGltY3lybHpGRGNsb1I5WkUtdTU4UW9iaU55V1FSTnJB0gGyAUFVX3lxTE1oVXY0ZktQaHZSZUFkWGZHcVN1UW96eE5HS0pRYUJaUEs2RWxESFhRWF9uVmgzRE80eVFtSVhGMG9ESDY5Skg1eE16el9zYjdPWnBaYTZhYVZnQ25nbFQxbGVJdG01S282TzJNZ2ItR244dzF2OXVHUXVRbUxyZDgtVVZleWRZQW4yRVc2N2pWSC1vSHd5cVFOQjdYT1BCZ3NzN1ZQcDFJcEd6UHJPR0pXRkE?oc=5",
-   "date": "Sun, 13 Dec 2026 09:08:34 GMT",
-   "vu_le": "2026-12-13T10:10:37.130239+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Grayscale Named Key Trends and Promising Crypto Projects for 2027 - Incrypted",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRk9jNkxJMlZraXFVc2ZoZUppbjRJRUZoUUFpNWFZTmVIUlp0MmxHZVRKTGZJeTlPWXVBV1owWFhET3NuUl9xeUdDS2FIVjlIamxGSXlRVWY4TkNQUWpxUVRmRERmOF9CTV9ZQV9EbkhnLUhONkRHSnJVUWFyWW5MU3BqUDZGSEd2eG5zN3psQzhTOUN6VXc?oc=5",
-   "date": "Sun, 13 Dec 2026 10:06:15 GMT",
    "vu_le": "2026-12-13T10:10:37.130239+00:00"
   }
  ],
