@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T03:30:35.340583+00:00",
+ "mis_a_jour": "2026-12-13T03:40:35.877389+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44548.26,
+   "prix": 44641.78,
    "devise": "EUR",
-   "jour_pct": 0.83,
-   "mois_pct": -31.08,
-   "volume": 5.66662207,
+   "jour_pct": 1.04,
+   "mois_pct": -30.94,
+   "volume": 9.05257135,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le prix de l'or se redresse mais il est toujours difficile de percer - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRm95Q1FJcDVOSXh2anAtU2lob2F0YlVoeXU5c1JNZXdtS0t4amlSQ0NtUEJST1R0bXdSWEpVTkJXakFpT1htOXVOaWpHOUVDOFVEdEh5RFl4SjdXNlZZY0puQzB1VVNtdlpaRlBRdS16SzF0dVB4Qk85NlRVOXczUnJ1OWJOc0ZSZklUSktKY21EZw?oc=5",
+   "date": "Sun, 13 Dec 2026 03:22:08 GMT",
+   "vu_le": "2026-12-13T03:40:35.877389+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "CAE Stock And 2 Aviation Plays Tied To Canada India Trade Changes - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFhnS3NobEszUHZwV2N5bF9sQk5qaGRidjN2dlNZX01UeHdEM25tZkpva0lsVWpTbDktOGJCaUdKaG5PdkJpaU0zajlRUnZTYkdEbGh6RWw5RUE3X2J0blVuWnh3am9aR0MxWGpRRWVKaEFhZ19WRlV1YnJDbUJTTlZZV0hlYzN1dnp0U2ZMQlpuVDJOMGc?oc=5",
+   "date": "Sun, 13 Dec 2026 03:13:00 GMT",
+   "vu_le": "2026-12-13T03:40:35.877389+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Ex-OpenAI, Ex-Anthropic Safety Staff Join Encode to Lobby for AI Bills - AI Weekly",
@@ -6495,20 +6509,6 @@
    "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOUpieG9Cdm5OOHJlSC1MNzg2Ny15LWdoUVJkY2hLT3BNaVE2RGtYODBRQ3N3aXZfemdUajBqbWliejZhdlJoT3RIemtvbEF5ZmtVeHZHaEtveGNlUmRlRjA5dFBLT2dOT0xDdnZYaGE0WHdTY0N6ODN5Yk05WkV5RGRLQlAtN0pVVXlMaEpCWVBGZ3doZXUxeW1HYmphUlJpajRjLTlkaW5XcUNmeFpEMktHbE1oOUN5OVN4UXhCbjRNWUxnbFAtWUhqaUtJWEJRZWhzWGl5dHNxZw?oc=5",
    "date": "Sat, 12 Dec 2026 12:43:01 GMT",
-   "vu_le": "2026-12-12T14:50:34.912850+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "GME Stock On Track For Worst Day In 18 Months: Dilution Selloff Follows Fundraising Plan Ives Says Could Force eBay Talks - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQWHZhREt1LTYzMkFsekhqVGNJMUN5S0hmUmx6SFRfcVZRN1FkeFprQ0hZZ1NIdC1qVnlveEE1Nkh4T0tzVERNY29ueXlsOGV2dzlaX3Fjc2g1ZkdjZ2llNk0waWd1MmVPY3JGUC1ZeDFJTTFsWlJ1WmFXUkU4RHdPSml3aEZlcW42NjBTdHo5ZUZ0al9FM0M1N2xuYjlvcUdJMlBvS1ZkTmtmTUI1OUdvVU9STEViV2hsUE05dmF2U1dESzFYU3NWOE5INmtDdFBOdzRaSkExeXN2Nkx2cm12VHNDZmxoalcyVkh0cDVyaGdOSFJoZF9wU09KLWsxQkZYUndPUDhHcUJzM0hjY3c?oc=5",
-   "date": "Fri, 11 Dec 2026 19:44:30 GMT",
-   "vu_le": "2026-12-12T14:50:34.912850+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "French Regulator Drops Live Nation Arena Review Despite Unresolved Competition Concerns - TicketNews",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZUphRDRCNTVxVDh5ZW5fVElXY3Fkb3N5U3UzV3JIZmVPVkZOWkwwZ2E4elBuSUt0X041SWF4Mnc2TXpmQ3AyUzJJemxXVTFtSG5CRjFKNGVtTWN4R2lCMUdYVmRaeHlvSk5iVHRJWVFMZmJmT0NyY3ZBelhCcjhjREc4eWxPVGRhSlE?oc=5",
-   "date": "Fri, 11 Dec 2026 17:51:34 GMT",
    "vu_le": "2026-12-12T14:50:34.912850+00:00"
   }
  ],
