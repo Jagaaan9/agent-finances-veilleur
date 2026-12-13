@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T20:20:36.122035+00:00",
+ "mis_a_jour": "2026-12-13T20:30:35.308012+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44512.83,
+   "prix": 44507.38,
    "devise": "EUR",
-   "jour_pct": 0.75,
-   "mois_pct": -31.14,
-   "volume": 84.3376452,
+   "jour_pct": 0.74,
+   "mois_pct": -31.15,
+   "volume": 85.28535104,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMmxzNkdJaEpHaU96aU00OGpZVFpMRHM0N1dxUURaMFVDbDRObFJsWDAxOHU5dHhPN3BZcFBsdzRQQnJNWHdPRU5iWU82R3MtaGR4c01wRDE3ZFBPWEZ4Q1ZnaFhGOWo0UExDYXA4VklJQ0xnUENnRFBQOUVJWjFaNU44ZE5DNk9yYUo2Z3BpZnMyZFRUb0tCS0JmUlRrSTE0RXVLQ2IxV2lPNExQZG5HOWtBT1lYclpYbEpNZENqZE5kaVFaVkFWVkFKQ1BzN0lrQnVreEpUMi0?oc=5",
+   "date": "Sun, 13 Dec 2026 19:41:15 GMT",
+   "vu_le": "2026-12-13T20:30:35.308012+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Congress advances AI chip-tracking legislation to combat smuggling into China (NVDA) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYjRielM5eVVaNjdqYWZOZHAwM2t2cXMtUktqcXZGcEtsUUZwdmtWWVBuSE9fcW1DQ0pLYnFMT2VpU0c0TnBpZEwzaGxYbEhlakZHRUdSUzR3MW5MekpoaUtTSk44NG9zaHdSLUpqdHU4SkZkZzNJSThSeXVqNE5hM3FSODZHWUVKOV80S2luVzN5QktHTmpiWnNmNFVjN25sYzE3SG1kVmVmcmNBb3ZLQ2I1Ulpldw?oc=5",
+   "date": "Sun, 13 Dec 2026 20:24:35 GMT",
+   "vu_le": "2026-12-13T20:30:35.308012+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Carrier’s Data Center Orders Surged 300%. These 3 HVAC Stocks Keep Raising Their Dividends - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakdRTzlZbjBBb1lSRzZ4bm9iNm5jWUlCdXR4d3QxdHU5Y0tDa0hjUTNQbVY2S0IzS0ZMQlpIZWhzN1RpVWhLMFVYSmpheUxXa0llUjJ2QmViQ0VFQ1VwTW5ncVZ0NDI5VkZ6dHBDVXNOaVFZazBSeWhqQ0hlOGFFOHI2RWt1QzBDMTdUdFNwR1hvbG8yZ2NubFVQbnlpNUE?oc=5",
+   "date": "Sun, 13 Dec 2026 20:07:20 GMT",
+   "vu_le": "2026-12-13T20:30:35.308012+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Binance cold-wallet transfers drove most of Bitcoin’s Dec. 6 coin days destroyed spike - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWW9jOHV1R3VHTUd5dHJ4TUZYT3htYTJIdi1ScWp0bjhHUlhYQnBna3ppQk5SblhWdHFmWUllb015ZW83TGd2TjZxNi1KVFJMQzJlbWdLTTFVMm1meERNNUJWbHV6blFIcVNXZW5aTXFUSFJMRU5xV3FnZDBHZS1pbmRQMEdmOEJMcGg2bXZXSU96VWRqYlVxUXpKVG5aT2YwaXpzOTFmd2t5VjQ?oc=5",
+   "date": "Sun, 13 Dec 2026 20:01:40 GMT",
+   "vu_le": "2026-12-13T20:30:35.308012+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Strategy spends $2.02 billion on STRC buybacks versus $378.3 million on bitcoin in Q4 - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR09OUE5oeDhZUGplemFhN1g1bF90T25jREc4Y2cyVU5tTjY1bFJhUzladFNDS3VzV3pXRUgtYWtobFF0UldmWWdtb3U1aVJKb3hSalpudmlOQ3NHWW9FaEJhUDBCTzJnSkVXSzhKTHZhU0NtMDFwT08xZVVOYk5WUnRCbFBsY2NEZlVGQWZrdTVRTmR6bTBZblJOTVRhOVVuV05YZkE1d3Rnemc?oc=5",
+   "date": "Sun, 13 Dec 2026 20:01:39 GMT",
+   "vu_le": "2026-12-13T20:30:35.308012+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Asian shares fall before Nvidia earnings, Anthropic IPO test tech rally - DD News",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95YW9TZllJbWJVQnhWUkJVXzVZQkpTczVmbjhzSlNqY0FKMGxXaHYwd05seEV2Yy1aSmNqbmUwU3psQmJwNzRlZ2g5WHU4MHp6S0Vxc1dRM3FLalptNzVpdU1hcmpoVGxlRW53?oc=5",
    "date": "Sun, 13 Dec 2026 06:27:22 GMT",
    "vu_le": "2026-12-13T08:30:36.465481+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Agenda du jour - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUkpHSWx5bU4tNm5hbzR5ZTlscXFkUmpveTQtc0sxdFFMbWp0eDgzdU44ZDA2V2xRRlBQLUZtckxjVzFkVHJzMWEweWxjeFh6b213Sm1lUzNVaGRzcWtoSTlGWElnSnA4dG5wWUV3LWNjX2U1MTduQklCR3pfc253QTlZUXdoaGZWMUg0MkZsWGV1cjVDaFRHS1BqQTRjdlRVdWNYY3Nqb0d6QU9jcmFqMEJFYWZSd09ERTVVUg?oc=5",
-   "date": "Sun, 13 Dec 2026 03:24:00 GMT",
-   "vu_le": "2026-12-13T08:20:34.549361+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI and the battle over the world’s smartest chips - Guyana Chronicle",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZVZXX2NpTkN3a2I5blFLYzIxaWc0b3RzNm1NWlhZTGg3ZGp2dHVmU01LbjVRek1CQTEtUVpGdjJhQVJFR0tmU0lCbEEwYWVKN2JxUlVCQnBrWEhJS0YteWlhTUI5dmViRXpYUHRUVVJfczVtU0Q0WXFyaGhIbFRGWlVFVDM0cW9neXNRb0pXT19oUQ?oc=5",
-   "date": "Sun, 13 Dec 2026 08:00:10 GMT",
-   "vu_le": "2026-12-13T08:20:34.549361+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Raymond James Financial (RJF) Below Fair Value After Its $2b Buyback? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblMzUlpMcVcySkZZVnNRLXVTTlNXbnRfQzFaZEtRV3VBNHRkWmNHTGtJWnl4YzJFYkJxUVEwLVhPcHB2SUxfMGlDamhTSXJBX3QxR0NZc1VNSWJUa2NiX1d0cGU1NWpFMG5Id1V4QXAzZEVvNUdmS2EyV3J5VUxHSHZISEZrVTdKcXlCaTFiYTZJN1hUQlFEZUZtS2FoZWM?oc=5",
-   "date": "Sat, 12 Dec 2026 15:15:42 GMT",
-   "vu_le": "2026-12-13T08:20:34.549361+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Non, l’IA n’a pas (encore) tué les maths - The Conversation",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WVDkxODZPaUlZZ3VaVHJoR3NCV2pnalNtMWJTSTFwaFpzTXlmOGVFdzNRMkt0eG1ZMTVwNzZkY3dQbDA4WGJuOS1WNFc5eXVYdDFlU20wMmNoWEFlV1Bzb01mcmNZamxuMmVmczFiTlU2MWlaczViTEZn?oc=5",
-   "date": "Sun, 13 Dec 2026 08:07:28 GMT",
-   "vu_le": "2026-12-13T08:10:36.831898+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "« Nous avons partiellement réduit notre exposition aux actions et renforçons notre diversification » - L'Agefi",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWVN5cTdHa2UyVVZSOUhIOVREWUVmMm93bm44dm96Yno0MmdJUGNYZTVNU0xYOTZDbl9zMk1NaTZuQ0VWX0twYzNzVXhMQ3dKUDZmd2EtaWExVzdmMjd1YnZDUlVWd0xlblVFZmp5RmlTM3hweTZkQVJuVEM0M2p4YWNVV0dZcnBDSk5ZdjhVTHNVZDJ3VllfVG9ZOEJuV00xWjZDdzFiLTlmXzBFNHhVdXNYaDRDM3d2RFhieGJKRzVMdmt3ZzZiNEN1UFBSZzZMT2U0Vm5R?oc=5",
-   "date": "Sun, 13 Dec 2026 07:00:00 GMT",
-   "vu_le": "2026-12-13T08:10:36.831898+00:00"
   }
  ],
  "erreurs": []
