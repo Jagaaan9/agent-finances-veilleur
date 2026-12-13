@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T05:10:36.831297+00:00",
+ "mis_a_jour": "2026-12-13T05:20:35.497195+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44903.84,
+   "prix": 44892.79,
    "devise": "EUR",
-   "jour_pct": 1.63,
-   "mois_pct": -30.53,
-   "volume": 19.82717018,
+   "jour_pct": 1.61,
+   "mois_pct": -30.55,
+   "volume": 20.2697295,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Intuitive Surgical (ISRG) Down 30% This Year; Can Tonight’s Q2 Earnings Reverse the Bearish Channel? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZTVzVTNjbnlwcWhybkVTU2tnbEZlU1haWVJnQVBSYmdPSFQtV0FJU3d6V3pwV1pKa2k3TzVCUDcyNFpvTUlqTFFmVXZlNUNScFRjZGlXUW5nMU55cnoySUV6WWtyYlNkSjRLYkRVTkFOUFk5QUc0b1FldUd6MnIxY2pTTnpEMnN6dzE1TGFld29tV1lBUVVtSGdqQVlsZzRyaUdGZGxMN0ZhdHBHVGVLZGpvd0dEUndFaFppRXdLV0RhVktFVTl1YzJHaG9qSWNRLWEwUw?oc=5",
+   "date": "Sat, 12 Dec 2026 14:43:02 GMT",
+   "vu_le": "2026-12-13T05:20:35.497195+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India Maintains Highest G-10 Tariff Rate at 16.2% Level - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa2dMeDdIcVcyMFJtWjhOaHNydXhxd0otT2d2RzlfT09rYmptN1Z0ZkNiMmdraWhuYlJ1YlF2eEM1YVdRYmJMR3ZuSk9hSkN2MlNpSXRKazM2QWFGWVdQelJzX0NZVW5TRWZmWWhBb0ExWXkzTE4zeWg0d2dPNUtJMWEzZ0V3cVE?oc=5",
+   "date": "Sun, 13 Dec 2026 01:00:50 GMT",
+   "vu_le": "2026-12-13T05:20:35.497195+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defence stocks grew sales 46%+ a year. Two burned cash. Are they overpriced? - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNa0IteHlvODg5S0dRNE5Vb1p0aXJPVnFab3REYlVIWTBxT2xaakVwaWt4S0Z3a0R0M2haeXV5X1Z6emRSbUhtN0doOEYxa0tOREUtbElwamJyc2dFbkNBR1JHcTZVdVFwZUlOSGxFeXZhM0MxTUY3LUFtbmNzWHR6YlNWbDA1d1VuR3VIUHRxTmcxd3pVNml3bHcya21iLWI4dkxSQl9MWmtISTNRS0k3MFlZWkNwRURzTWx4TWFVZ0Q2SWRhZEtGREdTbHVlQUpmQmcw0gHaAUFVX3lxTFBGODFkNGJNd2hUUUY5WktYZ1dJNGZVZy1veEVaTWtsQW5hQTQtdkUyRWZfZE84VXoxMWdjaXpKWERObWNVYjZKcWNWeDhheVBqQmltUUEtaURyRVRranFWMHhsV2xVcU1SRlN2b0xrRjN6WFFVb1NqNWhLelpQOElpeXdZN0NLU0lseWxrMU5MUVh0LTFlLVNhaEk1VVdNeE9XSGYya0FZVnZnUzdNZEVGS2JxaEQ5MnowTmU0ZVBhS2dFUDdXOEVLbExmNzBPSWFqb0VZc0tBaGFn?oc=5",
+   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
+   "vu_le": "2026-12-13T05:20:35.497195+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "India's $814 billion stock market comeback faces fresh tests in 2027 - Business Standard",
@@ -6488,27 +6509,6 @@
    "titre": "U.S. Lawmakers Blast Nvidia Despite Its New Move to Fight Chip Smuggling - SupplyChainBrain",
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS0poSldGUHhfb0dOUUc0R3lCclJXZDg5Z1pTTVJkWEZYeGpVaG9DOHlVTHlHY1JnT3FRMm5rNzBXYUFGbTJ1bTJHMDlTVEZldXVVbjNoU3FxVFFWS1k0Njc3Q1ZSaFI4SXo5NF9HSTNXYWo0T2JWcENMLXEzNGsxYi1XUEtzYW1pZ2YwQ0xzMFBHT05zR00zTUsyaklZNWFFTDBmTU1ZeU14ZkhjUGJmOHFyOS00czd6cjlZcnhXVTNFQXBSYmJOQnJwWWlIaFluU0dCWlh5bzBBdmw0S3R2enV2TnJVN1ZQ?oc=5",
    "date": "Sat, 12 Dec 2026 09:52:21 GMT",
-   "vu_le": "2026-12-12T16:20:36.850185+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Weekly Equities Outlook: Oracle, Micron Technology & Nike - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmd2Yzd4cWhQdm1GZzNWcDhhNE1ybjRjUGJHUDNGckxXY19WTXRmcEtzTW9hOHdLdHpFbUM0My1WNlcxOFdJV1lzODN1NldRRUtYUzRIVWg3ODRad2ZRYktaMEN5QWM3VTB3OVNtRHRpZ2lWUEw4bGtPYWhQdHJVbGF2b1RlaXFyWjVMWkVIaGt0SmxmRnZWRGVlNWxtcXRaTHVsaHBRVdIBswFBVV95cUxQa2lKVEhpUTZ0VlVqY0xEbXJnenRXWTlDY3k3d19mOVJUTnZhdE9rTW9ibnJpT1lxZWJyUTlOQm9aTjRoS1cyVVJtTkttM2kydXpjenU1cDZ5QUlLMGcxREs5UXhYRkdjUm5IZ3VHaVJ0UGdsS3l4bmt3a2RJR3dySzRhM25IWndXZVhNeUFRTXlKS3hDNm4wWTM5RF9icGdlS1VPRk1EZWJvcVg3UXloVmdYQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 15:15:15 GMT",
-   "vu_le": "2026-12-12T16:20:36.850185+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Calamos Emerging Economies Strategy Q3 2026 Commentary - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPREc1UU1zVS1SSEJBaklyelN1YjduQnhhYk15TVN1OVJWV0xlQ3EtY1NWS0tfQmdZcTBYcVEyWnpsUF9WN3dmVG51RGFrRVVYaG5EQUhfcUxfWHBzbUVGNEh1dUNtU0FSek52UjlIOFdfQjBoRFcxWm1RUElNYWVaUEpqcXVzVGExeVlPWWsyeTdfS19QZGUzeVl1RQ?oc=5",
-   "date": "Sat, 12 Dec 2026 16:05:00 GMT",
-   "vu_le": "2026-12-12T16:20:36.850185+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN0g2ZWZrWU9SMTNSVWFEZFB0ZHVmUHpVYUJZMm02OFFrVmFxTjNOU1Q2NVphMmNFN1ljOF9aZFJxWVRDTzd0S0FEa3Z3cl9nNDNDVWVqQm8wb3BHbHRNVzFpM1BaZDI0OC03NktRRTVEZTRaV0ZnTExQdVMwLU15UXotaVg5ZFh3dVFUT0ZTdHFDUVhtUTNjYlZRWHRiU3dCUnVWYjJBWEJUZTlBMmZFb2w0d0lhblE?oc=5",
-   "date": "Sat, 12 Dec 2026 16:12:00 GMT",
    "vu_le": "2026-12-12T16:20:36.850185+00:00"
   }
  ],
