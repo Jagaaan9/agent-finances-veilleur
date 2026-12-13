@@ -1,4 +1,4 @@
-PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 121.64 USD, jour 4.68 %, mois 9.09 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44961.73 EUR, jour 1.76 %, mois -30.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44830.57 EUR, jour 1.47 %, mois -30.65 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,16 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Avec une hausse de près de 87 milliards de dollars des réserves bancaires américaines, comment les prix de l'or et de l'argent vont-ils fluctuer ? - Vietnam.vn
+- [Petites valeurs en croissance] HubSpot (NYSE:HUBS) Looks Undervalued on Decent Value, Growth, and Cash Generation - ChartMill
+- [Petites valeurs en croissance] Wyndham Hotels And Resorts (WH) Stock Looks Below Fair Value On A 7% Three Year Run - Yahoo Finance
+- [Petites valeurs en croissance] How Investors May Respond To Roblox (RBLX) Stronger User Retention - Yahoo Finance
+- [Petites valeurs en croissance] Is Électricite De Strasbourg Société Anonyme (ENXTPA:ELEC) Still Undervalued After A 109% Run? - Yahoo Finance
+- [Petites valeurs en croissance] Lucid Group (LCID) Stock Fair Value Falls As Analysts Cut Growth And Margin Views - Yahoo Finance
+- [Pays émergents] ITC takes Dark Fantasy beyond metros, taps quick commerce for growth - Business Standard
+- [Défense, énergie, matières premières] Leonardo DRS, Inc. (DRS) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] Applied Aerospace & Defense, Inc. (AADX) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] QDVO: 3 Strong Reasons For A Positive 2027 - Seeking Alpha
 - [Anthropic] Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry - TIKR.com
 - [Anthropic (FR)] Anthropic intègre le Nasdaq 100 un mois seulement après son introduction en bourse. - Vietnam.vn
 - [Intelligence artificielle] Samsung Electronics Bets $200 Million on Rebellions, Expanding AI Chip Push via NPUs - BigGo Finance
@@ -448,16 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO - The Decoder
 - [Anthropic (FR)] OpenAI : une introduction en Bourse dès le premier semestre 2027 ? - www.leconseilpatrimoine.fr
 - [Bourse de Paris et Europe] UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] Achat du Turbo infini Best PUT NASDAQ100 IW55V à 20,03 EUR - Bourse Direct
-- [Intelligence artificielle] America's AI advantage relies on hard power, not better tech - The Korea Times
-- [Intelligence artificielle] What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership? - Yahoo Finance
-- [Résultats d'entreprises] ANYCOLOR (TSE:5032) Raised Its Guidance, Is The Stock Still Cheap? - Yahoo Finance
-- [Crypto] AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street - WSJ
-- [Crypto] How Much Bitcoin Would You Need to Become a Millionaire? - Yahoo Finance
-- [Anthropic] $200 Claude Plans Get “$6,000 to $12,000” of API Usage Monthly, per a Podcast Guest. So How Profitable Is Anthropic? - Yahoo Finance
-- [Petites valeurs en croissance] Arcus Biosciences (RCUS) Stock Looks Undervalued On Future Cash Flow Estimates - Yahoo Finance
-- [Petites valeurs en croissance] NICE (TASE:NICE) Stock Looks Undervalued Despite Fresh AI Customer Service News - Yahoo Finance
-- [Crypto] Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - The Globe and Mail
-- [Anthropic (FR)] Anthropic : entrée prévue au Nasdaq-100 le 21 décembre - NeoTeo
-- [Marchés mondiaux] Barclays’ $300 Target Says Credo’s 71% Selloff Went Too Far - Yahoo Finance
-- [Bourse de P
+- [Bourse de Paris et Europe] Achat du Turbo infini Best

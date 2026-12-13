@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T06:50:35.435833+00:00",
+ "mis_a_jour": "2026-12-13T07:00:40.916248+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44961.73,
+   "prix": 44830.57,
    "devise": "EUR",
-   "jour_pct": 1.76,
-   "mois_pct": -30.44,
-   "volume": 24.50912539,
+   "jour_pct": 1.47,
+   "mois_pct": -30.65,
+   "volume": 24.99272507,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Avec une hausse de près de 87 milliards de dollars des réserves bancaires américaines, comment les prix de l'or et de l'argent vont-ils fluctuer ? - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0dqb1NfOGRSNjQ2QWd6REdBMkkxay1xaDh3YnRUd1NVbGgxZndPTC1rQVdpcVJVVDFGR1ViSXhQZGFxb0FHLUEyUnh5WnBWR0dySXBYdkEzNWVGNkpKMmRQaXBldGxZZ09OOFBJaGdENlh0YlRZUUx1SWpxLXhEMW13ejJxY2RtZHRGSGc2Y3ZRbmNrYTlXSzJ6SW8?oc=5",
+   "date": "Sun, 13 Dec 2026 02:22:59 GMT",
+   "vu_le": "2026-12-13T07:00:40.916248+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "HubSpot (NYSE:HUBS) Looks Undervalued on Decent Value, Growth, and Cash Generation - ChartMill",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbTdLa3lGdTdWcnc2enBESnZvY2NzdFVIdzBucXI5dVZCMXlNS1JiZENtcU1SbFU1cll1MC10cTdXYnFHSUg5dTllSDlIU2NSU2k4WnlrbnVfQ21WSXpEMWsxdkdYYjZqOGRKSTgwSmVXNWZMYnVDN1NTY2pKdDJGbDV5M3FOZEVkNktvWnNrT2o4UEdRa0tfTmxYRExJWDlDLUpEVVhPWEFwU19NdHZWMXJTMVR5VHE4ZzhVS0hGQndpdllqVlc4Vg?oc=5",
+   "date": "Sat, 12 Dec 2026 12:10:43 GMT",
+   "vu_le": "2026-12-13T07:00:40.916248+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Wyndham Hotels And Resorts (WH) Stock Looks Below Fair Value On A 7% Three Year Run - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2FsakI2WENkcC01WVFtMi1JVzNMd3lBLV9ibDFnaGpKbGZqRHBSdzdaUHM0VVd3QkJ5Sm1OT19aejhzVmI0enJOZ2dpT0QzWDlnQXd3S2FOeXJfclJ5cXdzVDFUU0JyN3B6SFIwMkctT3g5VnlxN3ZjNkR2elhmZ0M5TXlvNndTZ3lMdzhRUHFlTlhqbzg0R09WeU4?oc=5",
+   "date": "Sat, 12 Dec 2026 22:14:23 GMT",
+   "vu_le": "2026-12-13T07:00:40.916248+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "How Investors May Respond To Roblox (RBLX) Stronger User Retention - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlBoWFozR191LVplNlJUV3R5MU9PSk5md0NGRGdrMDZPQnhsUlhmb2pzQkc5dkhXUmI4Y2FjNGRMQ3dRQkx2a01QNGdieG9HbVRsSHlHVHhWTzEybjFtMXNCOWRDV196VmZFOTM0LXRtQlRXRXQ3Q0FKSG1ORHBDdnBIVHVrYmRZbklKUy1Eb2hTdkpKX0RlbTh5d1hpSXc?oc=5",
+   "date": "Sat, 12 Dec 2026 21:13:13 GMT",
+   "vu_le": "2026-12-13T07:00:40.916248+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Électricite De Strasbourg Société Anonyme (ENXTPA:ELEC) Still Undervalued After A 109% Run? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3I3bXJyb2o5R3dBYVVuSkl4OVpQV3pNc3RzOHFjZFJ4SlViMXVMWjBtOGxIcVVibGkzd2EzcExuUXVudEp1cll4NnBlLVFnWFJ1eDNwdnRXVkVLdVhhWkNPZW1KdkI2cGUwYlg0U2FYbE12d002ak1WRlZrYzBGaTlwMmYyOTB3VTdfRlBYWDR0akFIYUVWQWtVYkFLZ3YwazhV?oc=5",
+   "date": "Sat, 12 Dec 2026 14:13:48 GMT",
+   "vu_le": "2026-12-13T07:00:40.916248+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Lucid Group (LCID) Stock Fair Value Falls As Analysts Cut Growth And Margin Views - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSWV4ZzYwTk1KYTBPMEpVMjNTYlBfdGExMVNDdjc4S3ZyS3J3UmV2UkhtYWRaX0pqeTRfOUxxaXlfOGJtWnJkRC1jQlNHenpnclhwSkVUYzVFU1k2UThfZXJ0Q3RSRVdsUk44bWxXZ3p6QkNUaEplbmhaNU5XU09oYzBzVW1KeG5PTExNMFNyWU1WMHFpc3NJ?oc=5",
+   "date": "Sat, 12 Dec 2026 10:09:41 GMT",
+   "vu_le": "2026-12-13T07:00:40.916248+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "ITC takes Dark Fantasy beyond metros, taps quick commerce for growth - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOckJ3TmdsOEdQcWQ5ek0zaDRZWVdpRVpQMFJsbVgxSm1LMFR2eUNaN2FUQnEwa195RGZxVUk3M2F5dG5QeWNqZVhDTWhJRnVvTWxWSWtZSVRxT29BXzhvbWlTS3FUV0JFU211bFgzOW9CWWlhd3hZaTNnUXhOcXJwRVVNVENIUldDd2lqMlg5QmljV2lwNm5PQVg4Rm41LUlJV1hWNWZVOU5YQ01IV0tReURaa2YyUjFHYzM5c3JwVzV2ZG9oeWJwVWxaVHVyZW9DUEHSAdcBQVVfeXFMTWgwY3hyYjNfVENSRk45aFc4RTBYOUo4V3lyYk9hZ2lxUTFTam5DRzM2aFpOYWNmOGVucFY5d3Vzak1oYURpcmo5bF9vZUpIZ1F2U3doMlFveWdlb1VfWmtMa1hLcWQ4UDQ1dzl6UkV6YjFmTnp6YmxaMFJwd09KWFpKdlpyaEFiWk56d1l1WWxnU0NWTHdRcEpZdWNkNnJNSXVHMXpfM0I0aGNUTzVGSkM4c0N1QkJZM1hUYkd6ajNhal9OUHhlSDBvUWlrOTFOMDliV2ZFb1k?oc=5",
+   "date": "Sun, 13 Dec 2026 06:45:01 GMT",
+   "vu_le": "2026-12-13T07:00:40.916248+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Leonardo DRS, Inc. (DRS) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoRTVnMjlFYVp2V1cwaEE4R2lSVUVxTUdnakhIQzA0TGI1TUlVU0dWWHVkNU5WZ1JLMU5pT2hVem13bGt0WndtaEZYdS0yZHhpdVlpS1I4TQ?oc=5",
+   "date": "Sat, 12 Dec 2026 18:49:15 GMT",
+   "vu_le": "2026-12-13T07:00:40.916248+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Applied Aerospace & Defense, Inc. (AADX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DZVo1d3Y1Zi1MUjdVNWlEajJPNzRPNUZ2WEFSczNyREtVVFhZblZKTFJDZkJPaExhOVBxR2gwblo1UnUxbWZYTEZqVlpmV3dYdlE?oc=5",
+   "date": "Sun, 13 Dec 2026 00:37:39 GMT",
+   "vu_le": "2026-12-13T07:00:40.916248+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "QDVO: 3 Strong Reasons For A Positive 2027 - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVZXRjBNeFlxLWxkMG5IUkppWXFRQ01fWmVTZkZNNUczM2Jsc0Ftb3RvdlQyTE5xRGxfZUVLSFdVamVQZmo3X1hkUFRmdHN1Z01qbGFNUlFGOGg0TTFkUDJwU3ozRXZqdENBYUszRVk5UThMa1pBNU1ObVV2QkJxWlpOZ0Y0UVNfWURBOXVZSVlZUF9Jc3lFeUZROHFSS3ZpeU9yQ0pjOVF0Z1k?oc=5",
+   "date": "Sun, 13 Dec 2026 06:13:58 GMT",
+   "vu_le": "2026-12-13T07:00:40.916248+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry - TIKR.com",
@@ -6440,76 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjk5SDFMckZVNzNucGNsWUJtWm5sbWxuWWlPMmFTM1NvODh0VVl1bmZCU3FkS2FwZmlFajNZRkFlYm1TY3ZxcDVBMmVsTC1odVphMDZBS3ptV3p1ZzIxVk5OVFF3Wi1BQUFlZi1iN3ZRNmh1Z0k3TnR4ZG9VUVFMd3B1aXN0YmdMbTVNcmREUW5GX3BhTlFhMWstX3NWVE5JTjcydlp4VmIxNkVZeWlUcHNB?oc=5",
    "date": "Fri, 11 Dec 2026 21:21:17 GMT",
    "vu_le": "2026-12-12T17:30:36.896906+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Dow Jones, S&P 500 and Nasdaq Forecast: Is the Santa Claus Rally in Trouble? - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdHZIdjExTnlYcG5kUzI1Y1VZbzBUVHM5UlQzTU9HU2l4aXR2RzItOHRteHF6eEZfS3gwbTN0RWR1czgxTzAxMDlhajJIcFdsczJGQ01ocndwaERxNkFXZ1VNWHNtNERXRUR2U1RPZG1iLVJoWEs0LWduMkJ6VjJQV2V4eWlhLUg0S0l4ZkNUNkpoSFVTNmhmZ0N2ZmgxZ0xacWw5NWlCUGc?oc=5",
-   "date": "Fri, 11 Dec 2026 22:48:11 GMT",
-   "vu_le": "2026-12-12T17:30:36.896906+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01QXBrSTFmMWRDV3pZTWNNeVhndE5ReFFsS0lYUGN1ak5saEIyRk1YYm9fdWppTy03UW9ROF9MdlIwU3paSzdxaFplblN3ZnRN?oc=5",
-   "date": "Sat, 12 Dec 2026 08:09:19 GMT",
-   "vu_le": "2026-12-12T17:30:36.896906+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51M3YyYUhDNzU1Y2Rjb1RZakJNc2s1NWlnbHBYS1RWTTJyNnpzNUFiUEVJQmRoSElldkd0Z3Bva0s1UURoUFpJcDVxZnRJZXdDcGc?oc=5",
-   "date": "Fri, 11 Dec 2026 23:55:16 GMT",
-   "vu_le": "2026-12-12T17:30:36.896906+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazil Leads Opposition To Trump’s Energy And Trade Proposals Ahead Of G20 Summit - Arise News",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUWlqNXF5OEVsbzhadTRuQWJmSFZvUVdxYVlHMVRXT0FieE9SbVNSdWRNUmZ4MTNmQ2NPQ3hyd3I1SHEzRlVPeE85VXotU2d5SDRSYTRjQ0U1ejRxMHFFU2VrckpjWHRXNGtsVVE1SXBTeWxhN2V6Z2RPNGl3TU4zdDVaNjZCd2lwUHJrUGRoOGQ5dnlMWDV5MUxfMThBSDVqOTVGVw?oc=5",
-   "date": "Sat, 12 Dec 2026 17:20:40 GMT",
-   "vu_le": "2026-12-12T17:30:36.896906+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Best Defense Stocks To Keep An Eye On - December 12th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVFZWLVg5ZmtvNnlyd0hwdnNKSjRpRGtlajdPdVNtNm5VbGJRdEpGd1U1eXc4Z2ZWcV85eGtydjVqWXNpdFZjUV9QNmZqVXZxSVZjM1ZLMk9xc2JoMGtaZDZZS3I4SFB5Vm1KRm1RZXhQRFJWNnZPNmpUMDdsQW1uaGJDVm9KMVpndTdIakI3OHc3T3UyVDlUeHM2R3NBVl9nd1czbjBUYy1IX1ZjWEQw?oc=5",
-   "date": "Sat, 12 Dec 2026 17:16:45 GMT",
-   "vu_le": "2026-12-12T17:30:36.896906+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Cybersecurity stocks surge on bets that AI will drive up defence spending - Traders Union",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRkNaNHM2Q3phVWN3YVhpZ0daWFhBc1NEaEVRX3pxS1BQUF9WY3hERS1jalpoYmlfX1Y2bzdtYXZnS0VBTUdoVkpKeEZ2QnFycHlYT2pjd0Iwb0dZc3pzanFjVmFEWm4tUmlnUk9OamdodWo2UGw2WTRncWZwS3JDbVJiZ2tjaVVGTDV0ZzNTR1p5RzBWX3c?oc=5",
-   "date": "Sat, 12 Dec 2026 07:39:31 GMT",
-   "vu_le": "2026-12-12T17:30:36.896906+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa09wLTBxVkJtamItTlIwb2hTVE5JS3lSMi03dWR5S2l4MERRdUQ5dU5JVTlxd0k3RlFvYkxPcjlsUDFkVG9KTVlxTVRTa29TQU5NMmx3Z3NVSnY2UHB1UTV4MGEwTXFpRmh2ZU0yNUlSMXQzXzNVWG5kVXk1STVSS3NyZ3lfb2lyS0Z3TXlvaU5Zd2JSUzFPRmdYZnFPUjVHcG80Wk53?oc=5",
-   "date": "Sat, 12 Dec 2026 15:44:22 GMT",
-   "vu_le": "2026-12-12T17:30:36.896906+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin $45,000 Dip Odds Hit 64% on Polymarket After a Near Miss and a Cryptography Scare - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkgzdGJYOHNQdlJVTnV1eDVmZmdVYkhPdjQ4Nl9qdEhiZG1zZFVMYmNJeHdRaTFnaVBrYVBYbTNpcTJsM2RDOVNPOHo0eHljSTlvWXQ1YWx5aUh2cFowTE9RYVR0Q29reXkyWHRaS3pHT2IxZ096UkxkbXZVM3RaNG1SR0E?oc=5",
-   "date": "Sat, 12 Dec 2026 15:25:21 GMT",
-   "vu_le": "2026-12-12T17:30:36.896906+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORTZJQ3Q1WWFKZXZmb1dTVUVFTmd6ZTh3MkRwVzFxajY4MEVXTFdvN3B2ZzRPSHpFMVRCemRrbzcwRUNHYkxxRWlwZ2VGMFZ5WDB3Rkd5azAyZy10RWV5UlduQ2Y4Rzk3dlhGaFJjY2JXYWRtUF8xVjFZV0E3MUdpcHhRVHhzd3JpSFlOdlRjYlJ6OHRkcE9DU1lwWlJmRWtTZTBB?oc=5",
-   "date": "Sat, 12 Dec 2026 15:38:00 GMT",
-   "vu_le": "2026-12-12T17:20:40.095046+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic entrera au Nasdaq 100 le 21 décembre - Brief IA",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWmgyVWFqMURpbHdfcDFaR3FXUDdtOHI5SFZDa1pTZi02NXdySlhobkhNYnZxNnpnV1hXN0ZuX2owRFFYMzRGRzlwZzd5RklIUk9ZWXozeHJqazY3MzFkRDlCSWtDb1dKX29ZRTZpMVR5UWhlRExnbElicHg2QTFMajhhdE84Zw?oc=5",
-   "date": "Sat, 12 Dec 2026 11:07:05 GMT",
-   "vu_le": "2026-12-12T17:20:40.095046+00:00"
   }
  ],
  "erreurs": []
