@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T04:00:36.391329+00:00",
+ "mis_a_jour": "2026-12-13T04:10:34.900226+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44483.02,
+   "prix": 44477.91,
    "devise": "EUR",
-   "jour_pct": 0.68,
-   "mois_pct": -31.18,
-   "volume": 10.51361499,
+   "jour_pct": 0.67,
+   "mois_pct": -31.19,
+   "volume": 10.87370201,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Guerre en Ukraine : une trêve de Noël en discussion - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxON2ktQ21YYXRKbUEwQVF3aUh1WkRUZHBHQlFFOGdiWElIcUdwM1d6UnR2OERMVWdHY1I1QWZjUGVrV0JndlFiMzRoOW1PMnFPZ0h3bHNuT1lubUstSUt6blRvQUs4QlE2LWJXVWlvaDhsYVBuX2E2X1JObnBCaGVpV1JpOWVCT2I3ZURKcFJOWl81UF8wLUpyZkhEb3ROenRDMXdvd1RRWlJDWmFhV2JQSXBudkh1OEdNS1VzN3phQ0dGRXBZNEHSAcsBQVVfeXFMT1p5SkwxYTI4R3RpSmZPTDlUeUlLSGxScV9ubnFlVzN1SF80OWRXdmJPdUl1alBxU1JndnU0bm5oUG44VXVtLTNfN1pfclRpampMUl9aZFVJODF2LXJtN3VrQWlxajNlZ29NSnZhWjFfOW13cG5nbFM4czZyWHM2Q0l2RmY1WmRKOG9xLXlKR2Zpb3h4Z09PLXg4d2E3RFJHUUlFWllJdDRqbE1nY1BTV2p6SWxnc09SMUdWX3V0VUJlbkYzcXFZdHNKLVk?oc=5",
+   "date": "Sat, 12 Dec 2026 14:37:16 GMT",
+   "vu_le": "2026-12-13T04:10:34.900226+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "The Next Stock-market Winners Are Already Revealing Themselves. Here's Where to Look. - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQelhUVkxLdU1BUmJtOVdHQVdYeVN2OVlwTl9laFNOTjJpX3ktRDB5dU5FanpGbkJWYnVPa0VGZDRwcldYRHh4R0lTUGRhOXFfLU9lVEtBbFJOOGtSNUtySEdXR0FMOVJSVmdwMkc4SXRDYjBrZmtYcDBOMjZGRmFoU1VBeDFTaXBPTTVWMzBlaFlxNFNnVHlzcjNKdTg3Ml83Y2JEdGdxVy1aUUVoTUt2dA?oc=5",
+   "date": "Sat, 12 Dec 2026 13:33:43 GMT",
+   "vu_le": "2026-12-13T04:10:34.900226+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027 - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNZVlONFBoeDI5YUE0TXdXNXNNSjkwOWdPWFRzS0k5Q05maUNpZVcxckxlZ25YVnQzMUpPeXZKRC16RXFlMk9URWx0TjFvb0NxRjdJSmp6cTlCT2RHMk5zWmo1SXNZdklNUjFBZ0l5bk9RRXp1QUpLUmdKdkd5M2Z6Vk5IczNEUXRQdk90d2tITFlHOTFsbzFJRUVEQ0lOZFIyNGxHUnUxNG1sNnBJSi1EU2wyaUl5MGdWUkNjOUJUZ0FzTWFkT2xIeHVJZmFZRjUxcG5Kd3N4U2ZSQ1lnSmJJWGh1eFA4UEhMYnBTTEQ5ekh4UW9KRERtRGMySkMyeDZTMWJTZnV3?oc=5",
+   "date": "Sun, 13 Dec 2026 01:29:00 GMT",
+   "vu_le": "2026-12-13T04:10:34.900226+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Hawkish US Fed clouds global outlook; SBI sees rupee at 90-92, RBI pause in FY27 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZFJ1YWRzcFd4QWUxUUVNdEx1WWQ0TUVueG9yWnFUUGlydDZuV2NxcmthZHdSUUk1eVgxaVN3NlBDUEpIdS1vZmw4MWwtWG5xODVmMUwzOTdZNzF1VE53cXpUM0tLUXB0djNXbURSTnJ2TTI4RnhmOTUwVnRYcEU0YVY5ZlJ6SHlrSXJKOVA3czBGN2FNeklOTkk4NFhJU3ZMVnM1Z2JyWVdYallYalZjQjlIc1kxemFuMUFGYURjY2IyNlRENWdycXM1SFYzX1E?oc=5",
+   "date": "Sat, 12 Dec 2026 10:20:52 GMT",
+   "vu_le": "2026-12-13T04:10:34.900226+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Crypto : Arthur Hayes renforce ses positions sur 4 altcoins - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OVDZCbFQxZFYwUXczNHdOWVJHT2ZnWEM5Q3IxUFNPRVVpeDAxdDI3MHd5LWlQMTF0YTZVUUp3U2Vna3BnZEZTdmdXM2xDSlZTVWVvdzV2dlFCcEsyZElGOEZuSXItYUxQVVZZOQ?oc=5",
+   "date": "Sat, 12 Dec 2026 14:00:00 GMT",
+   "vu_le": "2026-12-13T04:10:34.900226+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 13, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNWJHMUZjTzQ3UGhiOTNDWnN3RFRCMmhsUS1sR1Jkd1V2UFlqZHd1VlBYX2l3YXNpVE5YN2xXdXBYU0llYS1JTkZXQzdib2x3REhBWUZoNjBpbjhicUxxb1dGYVFLLWVVU05qOXladC1CSkJ2VWFxdU5QNUI0N0tWNVphX0p3azluTS1YekxFUzF6bFZPSktjVkNTUWhoOGwtdjhHeDNMVjYyS1VDdE9B?oc=5",
+   "date": "Sun, 13 Dec 2026 04:03:24 GMT",
+   "vu_le": "2026-12-13T04:10:34.900226+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 13, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS2FVTDNXVFRtN0F4UGJoZUphck9qSkhqb0ZWV3daVzVMelBvalZfZlZMdUpnMjVTRlhBYnVoSlkxYXlMZkxZUUN5SWNYdjNJUGI4Y0dJekdhMHVFYjAwd3k1X29BWk1iNTN6RU56TGZtUVRETHdTbUJaNHY4OThVWnBjUU5LbDBGenBTVC1jN2psMTliTEVyb3VSWHU1Y195M3YwYU00UnNOemd2LUhNUw?oc=5",
+   "date": "Sun, 13 Dec 2026 04:03:24 GMT",
+   "vu_le": "2026-12-13T04:10:34.900226+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNc2oxVjVGOFhhYk53SFFXN3pkQW1WSmpwZjRXSTRib0ZwVnowbGQwcjRJNnVEVlFqVkhaS2pNV2JGTXVJR3Y2ck95eVBKMWVIMk9SN3FKZDdqZ3VuTFU2eVJNQWliYVlXUDlYWmYtUmZYYjgzTFVwNURzZFRHR0FsaHI0cDVIc3FhZ2pRZURraEhhUm93dGxmYzNXaVVoYUpYdXV4YWUzcmNkUl9Qc2ptbTZzRXc3dWpwcFp4N1hfb01HWXZhakI0enFkVkdMVFg5YTd5SWt0OWZsZUlHNU1WcDYzLW11STFOQmF4alpwMGJDcWZzMFd3?oc=5",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVE1mT1BkU05md29IelIyUF9BalBGbzdteXZKaTNtZm9xcnpvWkF6ZzhJSDVtTHFuTDJFYnpDaVJJZHJoNmlZakhBdHhGaTFYT0sxZEo4b09mOXE3eFVxU1lxczY0YndmRWJzYWpJY3BvOHpxM0ZjQzUwRDM3OGdHSFJqRWZ4NHcwWVVRQkc5WTI4NFFpc3huVjYwdVlIR24wUXFiUUd4Tkc0MGkyRHBsM0RxY0lLSmI3QXRfaUt2MVk5TVQyMmlaREN3RHFfcUt2eFByWDV2NlNwZG9z?oc=5",
    "date": "Sat, 12 Dec 2026 14:34:00 GMT",
    "vu_le": "2026-12-12T15:20:35.737113+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 12, 2026 at 11am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYUVINThmeUpEZ0RkNW9KVE5oSk9LZFFLcC11ai11Nk9KN0ZrVDFsb0x5VGQwS3VOUVpxQURwUWtVd1hjMlJhX0p1WG8wbGFNNFp5bzFiOTAtOF9nampsQS0tNWhWWG1qd3JDN0tEd3VLeG9LY2x6ZnpMZmZNUHJZajRZVDY5MktlaGxMOEItc29lZzRfNnVoeXBXYWVaNUJGT185R2pDNjhlbnRVcHhr?oc=5",
-   "date": "Sat, 12 Dec 2026 15:11:36 GMT",
-   "vu_le": "2026-12-12T15:20:35.737113+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 11am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOENwSERsanNRS1hsa0hUSEFiank2WkUta0o0SGt4RmNlRF8wSy0tNVZCUURmdmxBNFFPTElYVDBjcHZZTzNfX2hnd2JSYkYyamxwNUhGUTkxeG5JWFdQZTUwS1cxQ2ZzTEdVOU0wSmFWaWR5N0tEZnBCQ1VUdjJ2MnUyaTktb2xLWUcxcmpaRE1IUmxWd050bjBLMWxsQzhVVnQ0YzRaS0hiR3lFRV84?oc=5",
-   "date": "Sat, 12 Dec 2026 15:07:35 GMT",
-   "vu_le": "2026-12-12T15:10:41.068983+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 12, 2026 at 11am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX01fbm1CYXhlWnpJd1hYTUdpc3NzeFhTX05qaWlnOHR6NV9vMHM5MVhSSXBWNVlmQTlLdVRDTHpBZGJxLTdaVWUtQUxZWC03TVpZWGptTkRfR1NCZy1qWHhWYXQzSGdTcHhDbjVucG52aW5aQi1JcG5zSFhPUGotelVBbTlnRTV4bkV0eHlqRjdfLXFELXN6UHdVSTBMQktIYzlqeHZVSzRJQ29qdlRmOA?oc=5",
-   "date": "Sat, 12 Dec 2026 15:07:34 GMT",
-   "vu_le": "2026-12-12T15:10:41.068983+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI présente GPT-6.3 Astra, toujours plus intelligent… en principe - MacGeneration",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMVlVcHlKTEtfekw5c3hmZnBnWHI4ekhXYk00V1N5WkRzMjk0c2puajZDdlU5Nk03VENFSmNCTTBudUVMUERfRkVRYWYwQXFwcUZ4cHltOHJrQ0F0cVdmY1J1c3l1WUg3NVEyNVpXTUR5R0w0OEx6bnVMbC1nQmFXbHpZUEtQb3NxZEJOM0t4ZDhubkx6NFJkS2VtbHp6eEJTR0Rnc0d1VVhHN2FrcXZiUmo3UUlfX0pGODR3SDlwR2FRTXktV19nSkdkOA?oc=5",
-   "date": "Fri, 11 Dec 2026 20:30:00 GMT",
-   "vu_le": "2026-12-12T15:00:39.986685+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Hitachi Energy India Q2 FY27 slides: revenue surges 64% on grid demand - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdVRqaUswZ3RXbFZPanlGeWsxN1l3d0dEajJwaV9MdHdaRXBtV05mM2JpaWpWRWpqaFJMcTg2blRNTzhTQW5ZLV83empOdkV0OE9FY0cxcDRUTVAxMUZJM0JjZFJySjhLd3FsendmNFRCT0dCbWpIdjNCSVJ2ZVhuVHR0elFHR21RR0dpSmtnNkJ2bmpERnNNaWhWZWZVaFpmcXRHdmRpVGg3bFBYUTUxcy1vVFg2VFA1WDU2M0Z2UkMtZTZ0Yk9oWA?oc=5",
-   "date": "Sat, 12 Dec 2026 03:26:11 GMT",
-   "vu_le": "2026-12-12T15:00:39.986685+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Are Investors Favoring Defensive or Cyclical Equity Factors? - CME Group",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmg3RUpYRHhqdlBRQ3o0eGJzNmg1aXpMNGZhZ1Fnb2E5WTcyT2lKTXhPWU5jczJaZU9qZTJFa3ZnODJuM25wZG5QNkdzU29RQzJ0cnlFTjlCY0FwX2o3U2FZMk5abDRqUC1rckNCOVNNbkVEMzNJYVlQdGp0R2hNUl9ENU16TFd3bk5UaXFlY2UydHpjUmFTbTR5dkZHSkxtSE81VFFQU3RpUlpnN2Y4Vmh6Zm81N01Hb0FV?oc=5",
-   "date": "Fri, 11 Dec 2026 22:42:38 GMT",
-   "vu_le": "2026-12-12T15:00:39.986685+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "FTSE 100 snaps two-week rally as energy, bank stocks fall - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMDd1aGo2WHQzTm51ZmNpWWNtR003V2J4cXlxQTNqWk4ydEk2cEQ1UTl5bV9MNC1hQncwLUZKa2F1d3FmeWhuaU1VVkFxNnlXSmMzQXVabVJPcjBVOElkY3dNRXhJVFl3WXQ5c3dfVmZDaTQzTklRczBwR2NHR25PMlJsaUZZc3NTdVozX0ZFeU1LS3RhNk1LVg?oc=5",
-   "date": "Fri, 11 Dec 2026 17:44:21 GMT",
-   "vu_le": "2026-12-12T15:00:39.986685+00:00"
   }
  ],
  "erreurs": []

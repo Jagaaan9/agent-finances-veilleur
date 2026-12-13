@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44483.02 EUR, jour 0.68 %, mois -31.18 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44477.91 EUR, jour 0.67 %, mois -31.19 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Guerre en Ukraine : une trêve de Noël en discussion - Boursorama
+- [Marchés mondiaux] The Next Stock-market Winners Are Already Revealing Themselves. Here's Where to Look. - Moomoo
+- [Bourse de Paris et Europe] Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027 - Bourse Direct
+- [Banques centrales et taux] Hawkish US Fed clouds global outlook; SBI sees rupee at 90-92, RBI pause in FY27 - TradingView
+- [Banques centrales et taux] Crypto : Arthur Hayes renforce ses positions sur 4 altcoins - TradingView
+- [Crypto] XRP price at Dec 13, 2026 at 12am EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 13, 2026 at 12am EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Globe and Mail
 - [Marchés mondiaux] RBC Capital Sticks to Its Hold Rating for McDonald’s (MCD) - The Globe and Mail
 - [Crypto] Bitcoin Whales Stay Active Below $50,000, but Are They Buying? - TradingView
@@ -457,10 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] MarketBeat Week in Review - 12/7 - 12/11 - NewsBreak: Local News & Alerts
 - [Banques centrales et taux] Une semaine de fluctuations continues des cours mondiaux de l'or. - Vietnam.vn
 - [Chine et Asie] VCPlus Subsidiary Agrees to 51.002% ZMM Stake - TipRanks
-- [Chine et Asie] OpenAI sets up first mainland China subsidiary - The Economic Times
-- [Intelligence artificielle] CIT targets AI chip packaging with ultra-flat copper technology - Chosunbiz
-- [Défense, énergie, matières premières] 3 Drone Defense Stocks To Own In December 2026 - Yahoo Finance
-- [Crypto] HYPE price on Dec 12, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin’s market cap adds $26 billion in a single day - Crypto Briefing
-- [Crypto] XRP price at Dec 12, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Nvidia at $130 Is “Still Wildly Overpriced,” per George Noble. Its Forward P/E Disagrees. Who’s Right? - Yahoo Finance
