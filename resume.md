@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44306.22 EUR, jour 0.28 %, mois -31.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44285.25 EUR, jour 0.23 %, mois -31.49 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] ANT Stock Faces a $35 Billion Test Before Joining the Nasdaq-100. Here’s Why December 15 Matters More Than December 21. - Yahoo Finance
+- [Anthropic (FR)] Serbie : au moins 11 morts et plus de 1.600 blessés dans une usine d'explosifs - Boursorama
+- [Banques centrales et taux] Christine Lagarde et la BCE : quelles perspectives pour les taux d’intérêt en 2027 ? - focuSur.fr
+- [Intelligence artificielle] NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool
+- [Crypto] Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - The Motley Fool
 - [Anthropic] Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk - BigGo Finance
 - [Intelligence artificielle] Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Motley Fool
 - [Petites valeurs en croissance] 13 Best Low P/E Ratio Stocks In India December 2026 - Samco
@@ -459,8 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] ATTACK SHARK's Santa Shark Christmas: Wishlist, Giveaways and Up to 50% Off - Business Insider
 - [Intelligence artificielle] Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring - WSJ
 - [Petites valeurs en croissance] Is Cronos Group (TSX:CRON) Undervalued On Its Push Into Israel And Other Higher Margin Markets? - Yahoo Finance
-- [Pays émergents] Indian Stocks Trade Flat as US Rate Concerns Offset Relief From Lower Oil Prices - Tekedia
-- [Crypto] XRP price at Dec 12, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Is Anthropic a Millionaire-Maker Stock? - Nasdaq
-- [Intelligence artificielle] Nvidia turns landlord, renting rather than selling AI chips - Daily Times Of Bangladesh
-- [Rachats et fusions] Affle 3i Limited Reports Competing Proposal for Perion - Multibagg AI

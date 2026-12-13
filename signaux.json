@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T00:40:36.516548+00:00",
+ "mis_a_jour": "2026-12-13T00:50:43.070330+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44306.22,
+   "prix": 44285.25,
    "devise": "EUR",
-   "jour_pct": 0.28,
-   "mois_pct": -31.46,
-   "volume": 0.88392798,
+   "jour_pct": 0.23,
+   "mois_pct": -31.49,
+   "volume": 1.10600292,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3713,6 +3713,41 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "ANT Stock Faces a $35 Billion Test Before Joining the Nasdaq-100. Here’s Why December 15 Matters More Than December 21. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVUh5bVZhd1BjU205azc5eHh1UVMwSl9HekFTN3B3anViQk1FMHZzTmE1MmJFdGZQRVVaaUthSlB2OVlBeW5GZUNFejliOHlPcUJ1ZlZUMDdmMFQ2NEUya1F4QWljVG9BX3phVFpUUzZnamN0SEFwQnpwQ0FROUtyOUpwYVNMcGc5UzFNd3N5THdIdEJBdlE?oc=5",
+   "date": "Sat, 12 Dec 2026 18:30:02 GMT",
+   "vu_le": "2026-12-13T00:50:43.070330+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Serbie : au moins 11 morts et plus de 1.600 blessés dans une usine d'explosifs - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOUhqZGRiRmhtN1FFa25feGdPUTZsOWZjRXYxUFp6UUVYdlJqV1dZSDdOSkZwaElqaEhxV1otenJic0ZSS0MtV0xjMmZiUGZwb0haQ2hsZGNOcjNnTU1RYTRSTEdzQlpING5vME9NeDc3bVlhdS1xTVlTNjk0VXlHUUZKeUpTRzYwbmVsNHZEdmVRZ1JER2Z6enpiVVBiUzl6NzVMYXpiVDhtZVNVMTFveHBhRTd0TWs0eGlTc3ItbEh1akszVG8xX0VKVndVeWVXNjh6ZmNYSVhEZ3RKODJzOWg3RDBmSnNvVkHSAe8BQVVfeXFMUEpOOWZyY2otSmU1aHFiVVExTDRaTTBsMVpGZExRS1BQZmF5U3JxR2RaVlhVS0s0ZXllSC1GYUdTUEp5SEFwS2haM1VQQ1JlVEh5Q1VFMFlyZm9obTdhOWlCc0dPSHFRTy1pMDZHWWdpWGszTk1XeTUzWlB1VkFpbG94Tzk1SmF5NjU0WE1XWTE3Yk82NGh4R0RlRUt5Z1FJaWctQmVacWg5ZDZpbUcyS2dyOExoaDdMLXd6ZjR2RVF6TThvT0lPcW04VGtvVzRoTE1NdkxkVkdzWjFUXzNFbWRIdUwxZmFFR2VkdlZRaEE?oc=5",
+   "date": "Sat, 12 Dec 2026 16:49:12 GMT",
+   "vu_le": "2026-12-13T00:50:43.070330+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Christine Lagarde et la BCE : quelles perspectives pour les taux d’intérêt en 2027 ? - focuSur.fr",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTVfbFBsTzZFeUhlVnNTZk9VTGtHYkFSVzR1VHFMb3g2UFpCRENJeGxoRW1rWjd3aXdpRk8yaURJQm1LU2pJZlc1ME5PeEhsZjVRR243dXk3Ym0wWGpHNGFWYWhBVGtNTTF5Z0RHc1lpWHBkelJ2dERBeXpzNXRnbVJWMF9sZ0lYT2kwcGh6Z0p0X3hyTGhveFBkQ0tjUHdTZHNSaU16eVc1MWduNk9abmJXQ21nNW5ScjdzRVFOZjI?oc=5",
+   "date": "Sat, 12 Dec 2026 02:45:00 GMT",
+   "vu_le": "2026-12-13T00:50:43.070330+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5",
+   "date": "Sat, 12 Dec 2026 21:15:46 GMT",
+   "vu_le": "2026-12-13T00:50:43.070330+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb1F0ZVhTd3NDVjdRVlE2MS1vdkUxT3Q3RmFtMU0xRWt6N1kxX2RVSFlyVlVBaV9UVVNSeTlhUGp2ejlyMHN3Z19SSU1EODZaVEZ0WDBJaXM2NDYwRGdmdjdJa0lqZUt2OEVqbDI3a2lsTlRtcmFlY1ZXMXRmQzUtSmpuYjMwSDdoNWhQUUNyZHpKQ1hoOElWMndvaHRnc1RucE90N1BST0pTZWgzbXhMRTJVTHZabU5MYjh6WkRhZ2ljZHVF?oc=5",
+   "date": "Sun, 13 Dec 2026 00:45:00 GMT",
+   "vu_le": "2026-12-13T00:50:43.070330+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk - BigGo Finance",
    "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SbVBLZ09UOEpsazJ1Rl9McXRvMnVSV1d4NE5wSkRQdU9sOUUxZDdXZFRoc0RPSkhtZFh2U2xiSmhOQWdVNm1EbEc3WkxrVktHUGQ0eHNpT3ZPVFFvWW1B?oc=5",
    "date": "Sat, 12 Dec 2026 22:25:55 GMT",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbUFZUlllVUlNdXhmVTFybFd0emRzdUlxa2I2d2cyamFrODJBcHRTanNHVmwtOU4tdnQ4dHdvVkIwX21GMXA3UnMzbzMxN2VaNVpJVUFwdFBhRUVfSXFZcm5ub0c4OWM5QlcxenVTV2xRMVpJaEh6dnpuQ3BkTFh1bUEwS3lPd25CYURBTk4wQl9faTNnY2FaVmZCNlgzRS1tWmFlRVNPSU9YcU5BR1NsYU1CVVdLNThCSGhLWHJzTXNHbWlUOEJFblM3OWk5V3YtOVE?oc=5",
    "date": "Fri, 11 Dec 2026 14:48:28 GMT",
    "vu_le": "2026-12-12T12:20:36.124132+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Nigerian bank stocks shed $4bn as returns on new capital come into question - IntelliNews",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYkUwVWxVRTROM2RGTW5UaGNmZ0FZelNpcHlYQTBxZzBFTGJtVjBMeUZHNkVVbDhaWFVCS1I1UGhXTTdSZVA4V1ZkTW9OaW56THlGaURoWVZzdmhZanJfLUdxbDVJTXJsRVhZZUdhQzhuMlMwWjZNOEZyOGtZTk9qVnE1czNwMmo4elp3NjR1bklHSFJpR0V0c296ZUM5QXNKc3Q1WUJ3?oc=5",
-   "date": "Sat, 12 Dec 2026 12:14:51 GMT",
-   "vu_le": "2026-12-12T12:20:36.124132+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les investisseurs ont injecté 769 millions de dollars dans l’ETF Bitcoin de Fidelity avant la hausse des taux de la Fed - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fellFS3RuVmRLMXFqN0tFc05PYlI4VHVIcjJKV2duNzhvTzZlSVR4VDZTZWtieEZFbmk1cC0zTEQ1Q1FPekVYSTRBeGJNdEZUeWl5UEEwU3BFSUkwX3ZQU09rYXFKeVdxRDMwQUNPQzVfWS1T?oc=5",
-   "date": "Sat, 12 Dec 2026 10:26:45 GMT",
-   "vu_le": "2026-12-12T12:10:35.187082+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "OpenAI sets up first mainland China subsidiary - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
-   "date": "Sat, 12 Dec 2026 03:13:23 GMT",
-   "vu_le": "2026-12-12T12:10:35.187082+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "HKEX options are now available on TradingView - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tOUQ2R25HcTdYVDU2TmJSQWVBOFZRWUZ0LUZWVzcxeGlxekRQV3dhSmtOcjFYdGltUEJ1UGdLMTN2VkxMekJ2VWZ2bWxJOTZFUl9PLTRtcTA3amxDNzJWTnBWVUVXdFg0UDRfS2RMMFZaNXdxS25jYjcwSjZ1TFU?oc=5",
-   "date": "Fri, 11 Dec 2026 14:14:36 GMT",
-   "vu_le": "2026-12-12T12:10:35.187082+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Silicon Valley Acquisition Sets Dec. 23 Vote on EigenQ Deal | SVAQ SEC Filing - Form 425 - StockTitan",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQS2dxaUlOMFEtcTgyaTdieXVOdEFycXI2RGhDbk1KSWtQbFh6ZU1vNUItejFKU1kxU2tQTzlZNzB3Wm9IU3FCWUZLRy0zbjVESkVudExPNlpFT19PSGctM3VUOW4wVjlrYm5ZSjdEMG1ReGtZbGR4MTkydm1MTllIV2dmeVFvSUVqcWFnNDVYRURaWEpaS3E5V3o2NDlKYWplRmtndDJ4UWp3a25PbXF3OGkzcjZqTEp4TlVoRlNLdjVTSU1ESHRQSGdCcw?oc=5",
-   "date": "Fri, 11 Dec 2026 13:30:35 GMT",
-   "vu_le": "2026-12-12T12:10:35.187082+00:00"
   }
  ],
  "erreurs": []
