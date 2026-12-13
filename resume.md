@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44267.97 EUR, jour 0.19 %, mois -31.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44273.9 EUR, jour 0.21 %, mois -31.51 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Ralentissement des revenus, levée de fonds difficile… OpenAI en zone de turbulences - Les Echos
+- [Bourse de Paris et Europe] Bye bye, Mister American Pie : Don McLean est mort - Bourse Direct
+- [Banques centrales et taux] Cours de l’argent : baisse de 5,5 % après la hausse de la Fed, avec la BCE jeudi - FinanceFeeds
+- [Chine et Asie] Zhuhai air show: what did the world make of China’s latest military technology? - South China Morning Post
+- [Chine et Asie] NIO Inc. (9866.HK) stock price, news, quote and history - Yahoo Finance Singapore
+- [Crypto] 2027 Will Be Unlike Anything We’ve ‘Ever Seen’—Bitcoin Is Suddenly Hurtling Toward A Massive $10.8 Trillion Price ‘Game-Changer’ - Forbes
 - [Anthropic] Missed the Anthropic IPO? Here's a Plan for the Next Time a Private Company Goes Public - The Motley Fool
 - [Anthropic] OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - AOL.com
 - [Anthropic] What OpenAI's Revenue Shortfall Means for Amazon and Alphabet - Yahoo Finance
@@ -456,10 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Le Conseil mondial de l'or prévoit que le prix de l'or en 2027 pourrait augmenter jusqu'à 20% - Laodong.vn
 - [Intelligence artificielle] Samsung Weighs 300 Billion Won Stake in AI Chip Designer Rebellions - BigGo Finance
 - [Crypto] Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto
-- [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
-- [Intelligence artificielle] AI and the battle over the world’s smartest chips - Guyana Chronicle
-- [Petites valeurs en croissance] Is Raymond James Financial (RJF) Below Fair Value After Its $2b Buyback? - Yahoo Finance
-- [Anthropic (FR)] Non, l’IA n’a pas (encore) tué les maths - The Conversation
-- [Banques centrales et taux] « Nous avons partiellement réduit notre exposition aux actions et renforçons notre diversification » - L'Agefi
-- [Intelligence artificielle] Samsung mulls investing US$226 mil in AI chip designer Rebellions, Yonhap says - The Edge Malaysia
-- [Intelligence artificielle] AI Supremacy Shifts From 'Training' to 'Inference' — AMD, Dell, SanDisk, Bloom Energy and 
+- [Bourse de Paris et Europe] Agenda du j

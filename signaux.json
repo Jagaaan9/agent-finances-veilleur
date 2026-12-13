@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T12:40:36.371007+00:00",
+ "mis_a_jour": "2026-12-13T12:50:35.851323+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44267.97,
+   "prix": 44273.9,
    "devise": "EUR",
-   "jour_pct": 0.19,
-   "mois_pct": -31.52,
-   "volume": 49.84796798,
+   "jour_pct": 0.21,
+   "mois_pct": -31.51,
+   "volume": 49.93328995,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Ralentissement des revenus, levée de fonds difficile… OpenAI en zone de turbulences - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVDd0Q1ZBN3oxR2wtQ1R2emFTeXMzcl94V3FMbVFkdEFTWjRoUW5nSmdnc05ZMFB3SnFwNEw0cGJfMFliaV9WaEFsd1NyTWVJLWpWd3ZpYktEc0FnUlJEY2JmbnRsQnRIM0lmZEpocmVKZXFEczZzWlRTT3RVb0hHUEhkYzBNZ19BX3ljSmk4T3hpUldtY3kzdXIzWGc3WG44T1BKcnFad0lTUl85RHJXTTlHQlNPeG90OW9rclpBREZWTXZmYVZYMm5xY3o2R2VLa09iVl9FbmhuSGU5aU90OWhMaU1WUQ?oc=5",
+   "date": "Sun, 13 Dec 2026 12:43:44 GMT",
+   "vu_le": "2026-12-13T12:50:35.851323+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bye bye, Mister American Pie : Don McLean est mort - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc1lQR3RuOVZ0ZHdhdFhUZDBBYTBSaUU2TmpSTVVnTUY5am5aOWJsX2N3aFA1czlLMHhJYVhpM3o0YnVOcWRQbXVJTUtWeU9pLUQ4aV9JOGxkdkhLZVd2QzVqWThHenJyVFFYRGlIdVh4UnhKQzlsaVAxenpWX3VacEdfNVJZRHh2S0ZKc3hNODF4R2NEYmFhUTZURHRDTUtCcFRjS2VXR0JuaGI2NXNuSXAtZUZLQjFmZGxFOHFpSVd3ekI1WVhTQmYtNU5ZX1p5OHJEWjY1S3c4TVVo?oc=5",
+   "date": "Sat, 12 Dec 2026 22:04:00 GMT",
+   "vu_le": "2026-12-13T12:50:35.851323+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l’argent : baisse de 5,5 % après la hausse de la Fed, avec la BCE jeudi - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CM0NSSkkwNE1LVS1fY0c5cUlVakQxMTZCaVdXbUw1cXc0czVUMktrUFpYNzFpdEdJZ2VRaEVSSUlmelpDaUt4bG41U3RDdGVaRFNXeS1ZVjJwYTNQU2xWNGs5OHdXc1QtNlVkMm82SDVqTVE?oc=5",
+   "date": "Sun, 13 Dec 2026 10:26:30 GMT",
+   "vu_le": "2026-12-13T12:50:35.851323+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Zhuhai air show: what did the world make of China’s latest military technology? - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSzBDS1A2cVZaeW94My1fcVJJNFZsdThnTUVfYkZ3a3RsczJTVzlWeTFrZnFnd3RTdjJ1TjlYbGpqT3ktMWxxN1Y5Y2J5TmtTT0pjUFh4eGI5R3hHZkdWaFJTUVYxcmR3dmlvcXFmWUZlZzBtaENYaE1nY1k2TnktNnU5b1RBUFA4TGlCUEI3SnhSRTdvSkpRWkRvallXTFRsX3RoVXBhclJqMDg1S3Fpd3ZoaWF2Q3dva1dxRzNFZl9sVWdX0gHEAUFVX3lxTFBLMENLUDZxVlp5b3gzLV9xUkk0Vmx1OGdNRV9iRndrdGxzMlNXOVZ5MWtmcWd3dFN2MnVOOVhsampPeS0xbHE3VjljYnlOa1NPSmNQWHh4YjlHeEdmR1ZoUlNRVjFyZHd2aW9xcWZZRmVnMG1oQ1hoTWdjWTZOeS02dTlvVEFQUDhMaUJQQjdKeFJFN29KSlFaRG9qWVdMVGxfdGhVcGFyUmowODVLcWl3dmhpYXZDd29rV3FHM0VmX2xVZ1c?oc=5",
+   "date": "Sun, 13 Dec 2026 11:00:30 GMT",
+   "vu_le": "2026-12-13T12:50:35.851323+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "NIO Inc. (9866.HK) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OajhEMnZkQU5GTnlRd1JHVlphM0ltTGc5a2tkX3R6N0dqTThMal9TTWdCeGFhc2ZxTnI2aW11bV9wOFNXV01WaGxxdVdJelFuZTVqQWJn?oc=5",
+   "date": "Sun, 13 Dec 2026 04:45:51 GMT",
+   "vu_le": "2026-12-13T12:50:35.851323+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "2027 Will Be Unlike Anything We’ve ‘Ever Seen’—Bitcoin Is Suddenly Hurtling Toward A Massive $10.8 Trillion Price ‘Game-Changer’ - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVXExZS1fdjdhRWVwSWRNbXRhMjZFbEktTkJvYnlETHBXT2xkMncwOUVHazVPblhIZUtLbF9YTEhpeUVlbGF4c2xsbHFGYU1rYmh1cFIwbEdKVXNSd0x2OUhMU0d2dHNjVDhZZGRzZTZUaWhxaTlZQk1UeklmYmJ1QlhVZzd6OHdoYVZMaVZFbWhhdGVOT19LUzRQNWdrU3RET25YaWxDUTlQbVVSYmxHQ1VYbGdtV3k1TmlLNU05cEloOENSQ0FjSFR2WWwtbGZFaVpqaUVXQjB4ZjFPZExMd1pNSl9YbU5NeEN6UEY4YXlxMHNreS1rYVFBdUJxMVZkZG44cHprMTE?oc=5",
+   "date": "Sun, 13 Dec 2026 12:18:50 GMT",
+   "vu_le": "2026-12-13T12:50:35.851323+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Missed the Anthropic IPO? Here's a Plan for the Next Time a Private Company Goes Public - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa0dmVjQyRzg1OTktSG1jVG0xLXVmdmFmaGVVd1FlZURzVkpLQTRfRmtWS3cyWWxOWnFVN2JFRG5WRzAxWG9sN2RMTjdBMDh0WkZyWnA1TzZGRVpUVnFKcS0yTWVNek9qeWxfTVRMZ2xkQ2ZTeXJ2WUJ0QXd0YVB6dU9XUE9lQnV4SkZYTDU1REN0R2dWYXlUS0FJWlV3Zng3SEtFd3YyamZ3aU5sMzNscVRac0MxRXpSVTZIVFB1eFgyVHdUa01sa2pwSkEyNHd2cWc?oc=5",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1abkFiRTNKSjFZUUpGTWM5U0V0TjJiUlBGd19QMzI4VVBkU0xUdG9MVGtrWjZRUVhMcjhCc3ZVLW05V2Nob1NkZ3dFam80X2U3V20xYUxUNlAyZ2hpZndUcldZRnk4dw?oc=5",
    "date": "Sat, 12 Dec 2026 21:28:12 GMT",
    "vu_le": "2026-12-12T22:40:35.499622+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Which Cryptos Could Be the Biggest Winners in 2027? Here Are 5 Cryptos With the Potential for Huge Gains - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPbmdLeUxNdFhacmg4YVhqSXBuUllNTjdILUVyeE1pWTQybWJrbThfVlVXd2k3QjB0aXVtbmc5ZWo3eWpOQ0swR2NEb0xISmF4TVNCSERaMl9IajFFRnUtMjU3SlY4VjJ3Qm8yVTBMZnBxSG5ZTjlaYk1xcEY3dE5wdF9jb2NGNzgtS2pGUHBZMHU4RzJmTWhtR3ZQdnNzbkFWZmo3QWFMcThnQkhPajhCS3I2OUxybFkwQnJ2NlhNSnNjZFJKZnRIWkhTMlFmYU91djNiYmZCVE5UTDQzWXhfY2dpTVU0VWhNSnZvNVBGRkpMZUxZUk9QOUtSdGd4V1hmbld6QnRRQVhJRmMwZ1MtTjdrU0xWaTZwcnlKQWdfVmtxSVk?oc=5",
-   "date": "Sat, 12 Dec 2026 21:47:00 GMT",
-   "vu_le": "2026-12-12T22:40:35.499622+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Up to 303 million Anthropic shares can hit the market Tuesday - RuntimeWire",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR01SY1kyQzllN05kVmx3VG1IS3p6ZENORzY0eTBCc054WjRwNThFS0ZvdE9MWlREVzU3eGs1b1B2SXB3bFhYUnQ4YVNYeVQ5X2tNT0l6N1JBRFlQM3hYZ2FCQXA5VkdpcG5wSXpJNFEyckNPckxyWDNyUzIzNEpSWnMzeGZTN3lacmpHZ2hSOXk0RWpNR0ZvUQ?oc=5",
-   "date": "Sat, 12 Dec 2026 19:13:26 GMT",
-   "vu_le": "2026-12-12T22:30:36.974105+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic raises a red flag weeks before training its next model - TheStreet",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNG9YQ1hlbDhpcE1mQ056Mm8xV3l0RHRUb0lRa3c2LVdlVkZabjZzMXhYVWVXZFdRdGVlT2pXVEhTVzdBdjBlWC1ILVRjNXQ5MHN4V1RDTlVrRUtLQ1IzOFQxd0NUaGhSSXh5dHZiMy1IWXhNUmhZR3gzcmF5Rm4tdVhDZi1xVWNKYXN3Tm5XZHBZZw?oc=5",
-   "date": "Sat, 12 Dec 2026 21:37:00 GMT",
-   "vu_le": "2026-12-12T22:30:36.974105+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Décès de Ginette Kolinka : comment continuer de transmettre la mémoire de la Shoah ? - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMGdETW9BS3hqUmhVelAtTFpBa1U3ZHhuVFB3YU5tblVNNjJUek52WWJyMXB3am4tNUFFdjhWV0VORjhBVlEzRzdpcVJ2OU9OalJxN0NxSUJKZGt4dHlWUndsLVJ4Q3EtdGJ6YmJDZjNGMnBMa3NWUDhSQVdEMWl0N3dZNks1QjJRUEp1VXpLUHlNZlVfaUo5NFNDTmE0akNMQ0swQVFJR0VwbGFmR2VxRG9uWl85WlFfMFNFTVFXcC1FMVhjZGVTRWd6MU1yT09BbkdTbzR1WENtdXd4alRub2R6NWZoejZVNTVENWVaSdIB9AFBVV95cUxOX0NMaHJwbmRSZjR5bEVmaGFBZTNSVTh5SVhiNTh1blI4NmNFTDlGZEluUEw5OE4wRFc5amJqcGFqYjFqM0VkbjM1aEJJeWJrZFhCTm56SFBrMGwtelU3UzZlTHpNYjlkVUtkUU5oVzJiV1JzaDViT05WdVdNbnFqRVFlY3BJWm8xRFRfSFVXMmNqejNWMjNPenBwZjg2S0xXVnRzVjFPMVJPUTR0LWpCT0ZMTXEySFF5U3U0LWd1Ylg1Uk5yZ0JKVVgyQjU3OUpHdkpfNlNaTWtrQ1IyaDZWRG03VHJLVGJQdk4xOE1uM08wRU8z?oc=5",
-   "date": "Sat, 12 Dec 2026 16:49:43 GMT",
-   "vu_le": "2026-12-12T22:30:36.974105+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Goldman Executive Says the AI Selloff Is “An Opportunity,” Not a Reason to Sell - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkRGQlAyX19xMnNHcnNhZ2VDbEdlcGdxN2hrVzRtTGdMbnZqeHZJZzAwU1l4Z1ZPRWg4YTd0SVg0a2tTWVVhdjRTS1pLVjB0QmwyS3hZNTY1VWg5ZHJOTzVlaTdjbGpKdmRDSlRuYURmVG9lWUtreWRYbXg5VXZpSENXSDRRM0JweDJRTFJ1d2o3dUVYVFVxamZSX1ZwUQ?oc=5",
-   "date": "Sat, 12 Dec 2026 16:48:45 GMT",
-   "vu_le": "2026-12-12T22:30:36.974105+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "BBY 261211 118.00P (BBY261211P118000) Stock Options Chain | Quotes & News - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BUDdka0JDVUNvV2E0V1lyOFN1WGFYZERwT3JuY3pxQkJsX09heVRUWUtlalI2dnh2R21Fd1RIaVYzNmNUUm1iRzcxOHVfejdfY1V1TXc4dTh1XzA4emkw?oc=5",
-   "date": "Sat, 12 Dec 2026 01:09:42 GMT",
-   "vu_le": "2026-12-12T22:30:36.974105+00:00"
   }
  ],
  "erreurs": []
