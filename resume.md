@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 121.64 USD, jour 4.68 %, mois 9.09 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44391.78 EUR, jour 0.47 %, mois -31.32 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44416.17 EUR, jour 0.53 %, mois -31.29 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] The 5 Best Stocks to Buy for 2027 - Yahoo Finance
+- [Petites valeurs en croissance] GeeCee Ventures surges 62% after InvestingPro Fair Value call By Investing.com - Investing.com India
+- [Défense, énergie, matières premières] 3 Aerospace Stocks Retail Investors Are Watching After The India Canada Trade Deal - Simply Wall St
 - [Anthropic] Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - The Globe and Mail
 - [Banques centrales et taux] Bank Stocks Could Get Crushed By More Fed Hikes, RBC Analyst Warns — ‘Very Damaging’ - TradingView
 - [Petites valeurs en croissance] F&G Annuities & Life (FG) Stock Looks Cheap On Current Returns - Yahoo Finance
@@ -461,6 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] AI’s financial risks revealed - Taipei Times
 - [Marchés mondiaux] Looking Beyond Wall Street: 3 ETFs for a Potential European Stock Rebound - NewsBreak: Local News & Alerts
 - [Bourse de Paris et Europe] actualites ACA CALL 11.5 01/27 (100) (CR4A2711.5) - Option | FREX04248388 - Cotation EURONEXT PARIS MONEP - Bourse Direct
-- [Banques centrales et taux] «L’aplatissement de la courbe des taux se produira, mais de façon limitée» - L'Agefi
-- [Intelligence artificielle] The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China - WSJ
-- [Intelligence artificielle] Is Broadcom Stock a Buy Right Now? - The Globe and Mail

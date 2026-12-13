@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T21:50:34.632289+00:00",
+ "mis_a_jour": "2026-12-13T22:00:38.246645+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44391.78,
+   "prix": 44416.17,
    "devise": "EUR",
-   "jour_pct": 0.47,
-   "mois_pct": -31.32,
-   "volume": 91.69795007,
+   "jour_pct": 0.53,
+   "mois_pct": -31.29,
+   "volume": 91.86003244,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,27 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "The 5 Best Stocks to Buy for 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeGVmRktyM1c3N2NvWUJXRHZlNHIxVFZhX2VBeDItN3MzUE5GUnRoMGJBQ1FvMElYR3dOcVRsNmZjbmpiTkJqOEdCRG5Kc2NpVU14TzFGdm02ZmwtTldXY1dXd0dfM3N5Z19qeHZjTDFNVno3NmJfRWZQWElMVXhfVURWeVNBWEhEMTlaSEI0Mlc?oc=5",
+   "date": "Sun, 13 Dec 2026 18:05:01 GMT",
+   "vu_le": "2026-12-13T22:00:38.246645+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "GeeCee Ventures surges 62% after InvestingPro Fair Value call By Investing.com - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUjZoRTh4LWJvQllNZm1mSnozQXlkVG95aWR0T1NVeXBicnZQVjlNMnBXdlZDdDdYeXBHQVgycWFOSzE3NWJ5NFZGVDA4OUJfclFTLTE5WDdRd0pyVUhzLWppSUpZME5VdkJHUVR0N05ET2ViQUR6STYydnhfYktUb1dQSTh4b01IQk9fcmg5Y3ZObXRYUDlHZDB5ZkZ1eFJlcXJrZ2VfSi1JM213b2RJeUJWNTI5dFJvaG1Gag?oc=5",
+   "date": "Sun, 13 Dec 2026 13:28:24 GMT",
+   "vu_le": "2026-12-13T22:00:38.246645+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Aerospace Stocks Retail Investors Are Watching After The India Canada Trade Deal - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQR09IS25kejc1ZjZQMkRTcFFoSXRFNjNmazBfZ2l3amdjZ0l5V1Y0WS1iZzJhVktkeXFQajVuVGpwQkQycXNRSzFsdW1ubTBFdkdUczBvZV9ad2Q0MjJVb1I0RkwyREpJcjMtQnpUaDl6Wk1oaWluQlFLek9TUUIwbUxjeWpWTDhsWHFRX0FzT3RnYTdjRzZnbUE4X0I3VHZNY1h0c3ZjcUYtSEhlbmExNmZPM2NROTl1M2JpS3kzQ0dXSHZiOE9uRndOcWkwZkVfRFhRTGx5RkI0X0UxNUFDcl9YbVZlYlhEQXJ6N3VBbW94eW9mRGRjSDZR0gH_AUFVX3lxTE85TEgwWm5TTFI5SDVMRkFMUHBVNVp3WmZFNlZ6NUVBT1VIRkdtaUtzWm5JLWpSZ3RicG1MTlhxT3hZSFFjWmx2TndacGM0VW4ySEFnQ3MtWmlwWlpfMzhwLUtQME1jbjk4QkVMT09xcndkR3pvWUV3RWFha3pNUGZJUFJzZWNDZVVBZHVfcEtjMGx2aUowM1c2NGprWVJsazBJenk2dU8yNC05RGxxYzhCMWJ6ZXdXTk1lcWlFZmhiZkNFZnB4R3RNelJvOW1hdlhMY3dzSVNSR05qUVdYbkhMbTBQZTJDLVgycUVpTEhwSGVWUmNZMDkweTVWX1Y3QQ?oc=5",
+   "date": "Sun, 13 Dec 2026 21:11:33 GMT",
+   "vu_le": "2026-12-13T22:00:38.246645+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdFd0UUZpT21wQkljeHI1ZDZHX212UE42YnlzV1QtWHItb0l3OEFoQXc0amp1S1ZiZmhjQ0hhSkJlWnRaLW83LXBIT0g4NjVlcGRzaEJIWklQY1JnQ2tqOWpIaWF1S2pVYzEzbW5pYU5KRWNKSmtYbXJreklaS293bEl2SjE5TjFiUktzMjA4MEdwU1dReFRGcHlrZW9rTjRMckVGcDBrazVPYWt0XzBILUNsbmRpRzFGU09pS0VrNWRCeUY0X0dxQUlkSjdEeGdsQ3Y4STZwNkFtSzlp?oc=5",
@@ -6488,27 +6509,6 @@
    "titre": "Nvidia en 2026, qui la dirige, quelles puces elle vend et ce qu'elle pèse en Bourse - Pasquale Pillitteri",
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV2dUTmRYZ0RYSW55VUNYNzAyeDQ5UXpROFBJYnR5eF9XeVJDZkVXQTdhTU5meTkzWkE0ZlJkY3dpaDBlLV9hLTZMTEgxSWJLMFJEQTE0MS1rZDRFcU9TaTIyb19mSm5aVUZTYkhWaXBYTUF6cHI0anNnZE5IX0p2MlRqdDV2VTdEc1RXa0xFZ2NhYUNzUGc?oc=5",
    "date": "Sun, 13 Dec 2026 10:08:39 GMT",
-   "vu_le": "2026-12-13T10:10:37.130239+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE relèvera le taux de dépôt à 2,75 % ce jeudi, selon le consensus des analystes - Demócrata",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzRrb1VtNy1sSU4wTVpXaHAtdG10cXdZdWJwTlVPMFhCUlpCSUExU1B4VGJfQVEwX2R6NFV5WGZLdkdhc09iWEtTUDVIemtOSlVoaE1odTBlcDVpeFZwLWNab1hZMDBLX2tvMHpSTmc2NHZQLUotRXo1OGxGRDcwMlNWSHQ0OF9qZy1ZaWNMekxJR1g1eDcwc1VTR2Zmb2h4a3BKM3JZcnNDZE90WnhZNElJeG05Sk0waXow0gHAAUFVX3lxTFB2dmJBODF1WktWeW1DbDJUTFNOV08zRXJNZGxYcEt2NktoNlZJNW8tS0dmRlg4VHFKNHpKeHh3OVh0Yy1hZ3U0U05tdThTa25Sb29vSlczYjZvNkZfOXJ2cW8tSmt6TEpTTVhIVG5XdUhYMXpQNlpMbXJJRUFOZEtqRE5MUWRJbnRRaWZSNnlGN282VmJ4dXBSSXNIZlpLVUZyQkZKLVhhSkZIc3QwT3lmUVhXcDlseWhQZlFzVGM5aA?oc=5",
-   "date": "Sun, 13 Dec 2026 09:58:31 GMT",
-   "vu_le": "2026-12-13T10:10:37.130239+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100 - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTRQZEVBYzJNekhNS2NEYThtTnBoNEJCcWRZTS1SSFVXYnVfNjdpNndfd2xrWklfM2JvakdWTUdQNjdWaVFDaHl3bEo5WnpwUWZZQWlwdUpfUTZqbUR4R1hHdDhhLVowZU5IYnllc3ZkVTBHcDhGbzg0SERudlh6TVlNc3JPb2FjdkNjNFo1SmkzMFZHcmk0d1A5OERwMlFFeVhrQ1RuSVJVMmd1U3E1Z0toZWN6RWE2c1NkeU9ZejM5cGhJV0pxSg?oc=5",
-   "date": "Sat, 12 Dec 2026 18:25:03 GMT",
-   "vu_le": "2026-12-13T10:10:37.130239+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Markets Show Resilience Amid Global Pressure and US Rate Hike - India News Network",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0lWY19hb1Q5WUJEcVI0QXNTMEp2VEhQeUt6MDNjV3YtUFNXUVNtN2ZFUlpyS3V3TFEzdXRzbHdNYW1VeG9VMV9Hdjl4RXQwMFlsT210dWVGUkN3dE1seGFPMUdvUGlJYXFqQTNzZnZCc1hwRlpIdEpqaGtHUFE2TkR3Y0dZU214N2FUdkl6Y1duTVlLNVZiamVWVjZCcEFYT3lUN0t6M25qdjg5b3c?oc=5",
-   "date": "Sun, 13 Dec 2026 10:01:35 GMT",
    "vu_le": "2026-12-13T10:10:37.130239+00:00"
   }
  ],
