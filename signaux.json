@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T19:00:37.025363+00:00",
+ "mis_a_jour": "2026-12-13T19:10:35.474369+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44513.36,
+   "prix": 44499.17,
    "devise": "EUR",
-   "jour_pct": 0.75,
-   "mois_pct": -31.14,
-   "volume": 80.32414794,
+   "jour_pct": 0.72,
+   "mois_pct": -31.16,
+   "volume": 80.77624495,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Beijing Should Give K-Pop Another Chance - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTRKOGNYQkdxTXJxc1ZmX1VDNjB4amQtSlZ3dWwzVjFRUWZIZDJmM3paX0ZrRDJDWnB3TU5yS1gtaEFUT2J1akliR1QwZFN2SzlEQ1VwVHpSLWlfWnhWQktMVmVERloxM1JUcVVqQ1BTVUVaN1VSUzExWVExQi1qOWg2V2tNY1ZxejlYc2ZsWDZjQ3BOZ0JvZHBB?oc=5",
+   "date": "Sun, 13 Dec 2026 19:00:17 GMT",
+   "vu_le": "2026-12-13T19:10:35.474369+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s Competitors Are Trying to Close the Chip Gap. Investors Want In - The Daily Upside",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPci1FZHVYNjkxcUtFMzNNM1pWR19sQk1SeE1nZlhwU1J0dDBBSVhQakQ0TDFBcEdkRXBOYWlLZnBibmk2aXJXMk1xUGREYUhZaXN3YmRIZlhYdzI2dzhUcF8wUzZ3aU5JSWVZTmhHcjhrYzVxWVpLaVczdEw3Q3c3bmlLTlZOTWJxdHpPeGJrZjA3QmN1aDBZc2owa3RfSGJIbWtXOC02OVZnYjRXZFpZaGNpcG5TWHVoaXdkbzIyLWFseXk0dGhBeVNHVQ?oc=5",
+   "date": "Sun, 13 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-13T19:10:35.474369+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The 5 Best Stocks to Buy for 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMmdZVjViV1h6Y00xRTJYLWVsSnlubkVYaTBPLVhpeGxQemJVT3RrcDF3Q1VjcmVIQl9pWkpWOVVwSkJlNTBwOENhLU9fYVBvS2hIRzBPd3FaNlhJWW96RjdESXlXNFNWVzVjdi1idzFCNElrWGVmREZuZDJtVGcyX1ZpcEEwR19lbW95eEtrSUhlTWtpQzdCeXB4Z212ZC1qdXlRRjlrbjJzVTBZM0JxcGZ0OG9LR0E?oc=5",
+   "date": "Sun, 13 Dec 2026 18:07:46 GMT",
+   "vu_le": "2026-12-13T19:10:35.474369+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "I-ATIC, INZCCI sign pact to drive India-New Zealand trade and investment - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWmRPbjBuRmNjUXFzcU1PeGhpVmJqM3BKdG1xNXdEOF9kQXNIQTFXRC1QVE5panVScm04YXh5N1dSQm5RSGg4ZFZPN3l3YzdtS2pWbHd2S19DSGMyZ0w3VUl2ZUFXTDFlQTZZZEZOZ3BxOU1FdDJ4MEZ4MTBFLUppU0dZWjlJOFE1N0ItRzktdlFBeFFrWDB0MDNmTXJITktybXdWSEpoRWUwbFZvQ2JFUllMOWZNSFlSaHhhRmo3MXVUanZfd0tQUlc3Y2YzdXRFQ1NTT3FQYkFnZ9IB2gFBVV95cUxOWmRPbjBuRmNjUXFzcU1PeGhpVmJqM3BKdG1xNXdEOF9kQXNIQTFXRC1QVE5panVScm04YXh5N1dSQm5RSGg4ZFZPN3l3YzdtS2pWbHd2S19DSGMyZ0w3VUl2ZUFXTDFlQTZZZEZOZ3BxOU1FdDJ4MEZ4MTBFLUppU0dZWjlJOFE1N0ItRzktdlFBeFFrWDB0MDNmTXJITktybXdWSEpoRWUwbFZvQ2JFUllMOWZNSFlSaHhhRmo3MXVUanZfd0tQUlc3Y2YzdXRFQ1NTT3FQYkFnZw?oc=5",
+   "date": "Sun, 13 Dec 2026 17:42:54 GMT",
+   "vu_le": "2026-12-13T19:10:35.474369+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - Nasdaq",
@@ -6481,34 +6509,6 @@
    "titre": "Wyndham Hotels And Resorts (WH) Stock Looks Below Fair Value On A 7% Three Year Run - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2FsakI2WENkcC01WVFtMi1JVzNMd3lBLV9ibDFnaGpKbGZqRHBSdzdaUHM0VVd3QkJ5Sm1OT19aejhzVmI0enJOZ2dpT0QzWDlnQXd3S2FOeXJfclJ5cXdzVDFUU0JyN3B6SFIwMkctT3g5VnlxN3ZjNkR2elhmZ0M5TXlvNndTZ3lMdzhRUHFlTlhqbzg0R09WeU4?oc=5",
    "date": "Sat, 12 Dec 2026 22:14:23 GMT",
-   "vu_le": "2026-12-13T07:00:40.916248+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "How Investors May Respond To Roblox (RBLX) Stronger User Retention - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZlBoWFozR191LVplNlJUV3R5MU9PSk5md0NGRGdrMDZPQnhsUlhmb2pzQkc5dkhXUmI4Y2FjNGRMQ3dRQkx2a01QNGdieG9HbVRsSHlHVHhWTzEybjFtMXNCOWRDV196VmZFOTM0LXRtQlRXRXQ3Q0FKSG1ORHBDdnBIVHVrYmRZbklKUy1Eb2hTdkpKX0RlbTh5d1hpSXc?oc=5",
-   "date": "Sat, 12 Dec 2026 21:13:13 GMT",
-   "vu_le": "2026-12-13T07:00:40.916248+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Électricite De Strasbourg Société Anonyme (ENXTPA:ELEC) Still Undervalued After A 109% Run? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb3I3bXJyb2o5R3dBYVVuSkl4OVpQV3pNc3RzOHFjZFJ4SlViMXVMWjBtOGxIcVVibGkzd2EzcExuUXVudEp1cll4NnBlLVFnWFJ1eDNwdnRXVkVLdVhhWkNPZW1KdkI2cGUwYlg0U2FYbE12d002ak1WRlZrYzBGaTlwMmYyOTB3VTdfRlBYWDR0akFIYUVWQWtVYkFLZ3YwazhV?oc=5",
-   "date": "Sat, 12 Dec 2026 14:13:48 GMT",
-   "vu_le": "2026-12-13T07:00:40.916248+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Lucid Group (LCID) Stock Fair Value Falls As Analysts Cut Growth And Margin Views - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSWV4ZzYwTk1KYTBPMEpVMjNTYlBfdGExMVNDdjc4S3ZyS3J3UmV2UkhtYWRaX0pqeTRfOUxxaXlfOGJtWnJkRC1jQlNHenpnclhwSkVUYzVFU1k2UThfZXJ0Q3RSRVdsUk44bWxXZ3p6QkNUaEplbmhaNU5XU09oYzBzVW1KeG5PTExNMFNyWU1WMHFpc3NJ?oc=5",
-   "date": "Sat, 12 Dec 2026 10:09:41 GMT",
-   "vu_le": "2026-12-13T07:00:40.916248+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "ITC takes Dark Fantasy beyond metros, taps quick commerce for growth - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOckJ3TmdsOEdQcWQ5ek0zaDRZWVdpRVpQMFJsbVgxSm1LMFR2eUNaN2FUQnEwa195RGZxVUk3M2F5dG5QeWNqZVhDTWhJRnVvTWxWSWtZSVRxT29BXzhvbWlTS3FUV0JFU211bFgzOW9CWWlhd3hZaTNnUXhOcXJwRVVNVENIUldDd2lqMlg5QmljV2lwNm5PQVg4Rm41LUlJV1hWNWZVOU5YQ01IV0tReURaa2YyUjFHYzM5c3JwVzV2ZG9oeWJwVWxaVHVyZW9DUEHSAdcBQVVfeXFMTWgwY3hyYjNfVENSRk45aFc4RTBYOUo4V3lyYk9hZ2lxUTFTam5DRzM2aFpOYWNmOGVucFY5d3Vzak1oYURpcmo5bF9vZUpIZ1F2U3doMlFveWdlb1VfWmtMa1hLcWQ4UDQ1dzl6UkV6YjFmTnp6YmxaMFJwd09KWFpKdlpyaEFiWk56d1l1WWxnU0NWTHdRcEpZdWNkNnJNSXVHMXpfM0I0aGNUTzVGSkM4c0N1QkJZM1hUYkd6ajNhal9OUHhlSDBvUWlrOTFOMDliV2ZFb1k?oc=5",
-   "date": "Sun, 13 Dec 2026 06:45:01 GMT",
    "vu_le": "2026-12-13T07:00:40.916248+00:00"
   }
  ],
