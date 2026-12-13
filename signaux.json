@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T08:00:35.541836+00:00",
+ "mis_a_jour": "2026-12-13T08:10:36.831898+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45141.32,
+   "prix": 45091.95,
    "devise": "EUR",
-   "jour_pct": 2.17,
-   "mois_pct": -30.17,
-   "volume": 31.65720548,
+   "jour_pct": 2.06,
+   "mois_pct": -30.24,
+   "volume": 32.58315749,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Non, l’IA n’a pas (encore) tué les maths - The Conversation",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WVDkxODZPaUlZZ3VaVHJoR3NCV2pnalNtMWJTSTFwaFpzTXlmOGVFdzNRMkt0eG1ZMTVwNzZkY3dQbDA4WGJuOS1WNFc5eXVYdDFlU20wMmNoWEFlV1Bzb01mcmNZamxuMmVmczFiTlU2MWlaczViTEZn?oc=5",
+   "date": "Sun, 13 Dec 2026 08:07:28 GMT",
+   "vu_le": "2026-12-13T08:10:36.831898+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "« Nous avons partiellement réduit notre exposition aux actions et renforçons notre diversification » - L'Agefi",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWVN5cTdHa2UyVVZSOUhIOVREWUVmMm93bm44dm96Yno0MmdJUGNYZTVNU0xYOTZDbl9zMk1NaTZuQ0VWX0twYzNzVXhMQ3dKUDZmd2EtaWExVzdmMjd1YnZDUlVWd0xlblVFZmp5RmlTM3hweTZkQVJuVEM0M2p4YWNVV0dZcnBDSk5ZdjhVTHNVZDJ3VllfVG9ZOEJuV00xWjZDdzFiLTlmXzBFNHhVdXNYaDRDM3d2RFhieGJKRzVMdmt3ZzZiNEN1UFBSZzZMT2U0Vm5R?oc=5",
+   "date": "Sun, 13 Dec 2026 07:00:00 GMT",
+   "vu_le": "2026-12-13T08:10:36.831898+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Samsung mulls investing US$226 mil in AI chip designer Rebellions, Yonhap says - The Edge Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kVERZOEQxS0tseU5QTDN0MmlIOVByTjdfZDhiYjZna1FaRGpyaDJZbGtOdEVOdGttZS1WengwYjMtMm1TeG1GbnUxT2pSUWho?oc=5",
+   "date": "Sun, 13 Dec 2026 07:36:29 GMT",
+   "vu_le": "2026-12-13T08:10:36.831898+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Supremacy Shifts From 'Training' to 'Inference' — AMD, Dell, SanDisk, Bloom Energy and Anthropic Rise - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52aE9DU2ZMaVlzSDdndUJ6eG1rMlRYb09IRUVzdnI5d0drdFJ1ZURxNHJpMGRVOVpxYW9tRmNJT3F3bUlrVGRWeEwyMC1jb2RCYWFpVUswdVNDRXBZdzJsZWRqZ29rN18zZGZ2UzNXdkFOSXRZUXc?oc=5",
+   "date": "Sun, 13 Dec 2026 07:55:00 GMT",
+   "vu_le": "2026-12-13T08:10:36.831898+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "How Record Defense Contract Will Impact Planet Labs Stock (PL) Investors - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcnJYeGMzUGc0MEJfeHR1bzlmVUxvLUkyUVYzV0d0cXVYQWREd0ppVHJNQ3R5SHJjdnJkd0ptcUxlb2Z6RmRqbHZjNjZjYnNPd1BVY1BmZUZXNXlQbjQyb0NVOElVcGUzX0lSd21CaHhBcmFVZE1NT0FhTXNsdGdwTGMxV3Y3QVRodTFaOTBZU2VoRVZVSlp2cXFoZ0dUeEpYUnI2dWxzc1VYVTdKOHlVZVRDc2xLSDRCaUdfb0NFY1RfbUZ0eC1lOTJhd2U4NUEtblhXcE04RFbSAd4BQVVfeXFMUEhRX21KX0VDYmtqdmhja21hRXcyWTBxNVRmNk5jM2FQOVZMTlBPU09UcW12R19SZ2NlazFSNDlRUXpDYW02aThmSVA3UElkZkMyalUtNVlwYU5ZVkZmTVFfWnZRaUxQWVVmQ3ZSc3p5b0pTZEhuNVFSbU9XOFppc0RwTkt6UFhKbVZNcXZ6emdnMWlJSGNLcGE3dE56MVVkU00xX05nbHc2dlJMNnVKcHIwWEk2Y3Ayc3ZMbVFncFZJZXE5U1VVcmdMZlg1emVfdTNudEI1ZXpEcFNuN0RR?oc=5",
+   "date": "Sun, 13 Dec 2026 06:14:26 GMT",
+   "vu_le": "2026-12-13T08:10:36.831898+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 13, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVdiOHo2ZGNZajluMWdzYmFkYlZsYXF6Tk1tTkZXdWJVZTF6anZDN0lkTXhGU0FCQllMRGpjLThFN0xfakpUcy1rdUtXWEY1bFhuYUUwNzFQWDdjQkRTS3R1WmxHWVp6NlNMTlZGbjJzNm9oWGJpUU93ck5PRkl3MWFIaG8tOVZfZzZ1dkRpUnBrdzlTd2hoV3NfRWs1QWJYV1BWOW5DWVFZWURzOXc?oc=5",
+   "date": "Sun, 13 Dec 2026 08:03:03 GMT",
+   "vu_le": "2026-12-13T08:10:36.831898+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
@@ -6467,48 +6509,6 @@
    "titre": "Anthropic Stock in Focus as OpenAI Launches GPT-6.3 Astra and Nasdaq 100 Inclusion Nears - Benzinga",
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOFpldzZ0bFIzbEtWQlBkeWFTZHpwY0RoVnVlNlpMMmZydkdsdkNXWm5xYV9xdmlBNWtvamNkZGdVU0MzZlZqcTBwWXN3cm4tQ3dtT1BlX0hPRWlXU1lHbVUzOWZLcUxvejlZQkxUNTc4SUZqZDBsTGNkSVhnaFI1WkQxQVVic3Zya2pMNndDOWx2c1VLbEJZM0RuOFRKblQtcWpmVnFTYVE2ZmhRVjN1cU5sYTBkMTJ0V3FQWTNteGhfV0ZKOEUtc253WHo2Ujl3MEQ3YzZMUHJWTXk0UXc?oc=5",
    "date": "Sat, 12 Dec 2026 18:15:04 GMT",
-   "vu_le": "2026-12-12T18:20:35.980719+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "What you Need to Know AboutClaude's Maker, Anthropic IPO - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa28tTl93WVB4VlNSanNWbTJpaFFyVzFqV1poNkFtRkc2cG93ZDVmaTZkdDhNSTcxdzNTZml3NW9NLXNuc3ViZlZPTkZTc0tGZmFCRGkwOXpYb0g0aG1zVzRuRVJFYTFDWmROQm5LSmlfd0Zrd19kblFBczMySkJ3RFNNekRicWlDcXNZc1NvcVZvOFZ1Tk93clhBYVF4dw?oc=5",
-   "date": "Sat, 12 Dec 2026 11:08:15 GMT",
-   "vu_le": "2026-12-12T18:20:35.980719+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street: l'action Nvidia a effacé tous les gains enregistrés avec le retour de Jensen Huang - Pèse sur start",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQmpBc2hiSmhTVnNUVmVDOWROQWx3U3ZjU195WnY0Zk9qUm1qcU5MTUpjWS1oeUQ4Tm5zTWo1WVNpM3A3Y0RHai1qMnhwaFVwU0VsX1JLV2lQY3I2ejdCa3NHVUxZTGxJN09kZTdySmxIcnAzeFdtY0RlZkFoeHdmZWV1azl3YXhvazVxT180Z0FNZUJVSVJlbWVCZklFTE9hMXZUb3Z2YlBEUmxDWENUMVpEeWRtLV8tVVBtQTRhNTNkdDJrWUhSVkVQaDFhUnNT?oc=5",
-   "date": "Fri, 11 Dec 2026 19:29:13 GMT",
-   "vu_le": "2026-12-12T18:20:35.980719+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street rally faces reality check - The Star",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPclo5RjVYbE1Ncl9Nb040RDcwa1hNclBDTmQ3V2F4NEZYWU00YjJFZi1hN1VnaW5salI2a2VOQUpmMFZNdjRTMXBHWm9nc1drZzFRUFN4cEdCSGdPVUllcFZIbWxNMy1Ka0VGbUxtUGN3ZHFiUDlkQVRrdVloRFFSN1hrMVB3V2tYTlBKTHBHZUJIMkUwb0tvMjk4Y2Z4a0E?oc=5",
-   "date": "Fri, 11 Dec 2026 23:04:41 GMT",
-   "vu_le": "2026-12-12T18:20:35.980719+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Aux portes d’une relance haussière - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYVRPU182cHR5OWVXZzZKOEJYN0ZfcDJOTWdlaU9BcWpyWFgwWkRzRzcxbnJPRWNvdmg0UnRSdWphWENLNVQ4SVdTYTJuQU1HV0pHZWIyLTVHT1JfY0dBWFB1ajJPQW1pOTFFa3NQeGQzdm5HczZJSGVzaW8ybVZVMHo0S18ybXBMa1NUM0M5YWRKQU4yU0h5dDY2U0xZa282VzQ2Znk2N29mVG55LTVCZlM2Nkcyc2gxODZsVkc0Z0FSM1JpRl9aQlZXVEkwdC1Od1gwWGhlVmFFZEpLeWlWc2VKY1k?oc=5",
-   "date": "Sat, 12 Dec 2026 03:34:06 GMT",
-   "vu_le": "2026-12-12T18:20:35.980719+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Un repli de 3 % se profile - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSjJqbENWRmlrb0hUakJ2WXRYVDBXRFVTSE9BSFVudVJHMVBnaHZ0ZGRVdkdIUVA4NHE5OG1JbFF4MVIwdmhjanhrSDdNeVkxWnZ3ZjAycDZmOVlWQjl3MkktRHU0UXdpM091NTRyNVdHSVIxRXRUTnVDTlQ4N3ZMdVhjWHllNldYdjNydkdMNURLeWNLS3g5QzZLWmdXNWRYQS10Tm16bTV6Wl9IWEdFWkNWYy0xWWFKUDFFQkI1MjdLUl9CODQ5MEo0QlRJekszOXBCWFBsSlExWjJYR2ZDRQ?oc=5",
-   "date": "Fri, 11 Dec 2026 19:01:00 GMT",
-   "vu_le": "2026-12-12T18:20:35.980719+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "ISS backs Proofpoint's $6.3 billion Varonis buyout ahead of Dec. 22 vote - MLQ.ai",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMkpnX3FDeFVsbTNNRU9UX3VxeFBOOFJkbERxbk1rcmRsdldLdW55VjBHSWRDeXN3cUVLUlpsUVRzNHpzWmRvQUQzamxMMTRoWHk5bzZpQTVRQUxOU1dReWs5MUFqX0dMMDh0eHJNY3ozWGRtUjNCa19rWkpTQ0xRZE1nRWxEbzljdGV0Tk1IQW96dWc?oc=5",
-   "date": "Sat, 12 Dec 2026 18:17:42 GMT",
    "vu_le": "2026-12-12T18:20:35.980719+00:00"
   }
  ],
