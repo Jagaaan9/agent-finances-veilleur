@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T16:20:41.472662+00:00",
+ "mis_a_jour": "2026-12-13T16:30:36.295900+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44309.94,
+   "prix": 44284.66,
    "devise": "EUR",
-   "jour_pct": 0.29,
-   "mois_pct": -31.45,
-   "volume": 65.92077122,
+   "jour_pct": 0.23,
+   "mois_pct": -31.49,
+   "volume": 66.60838751,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese refiner says oil demand has peaked: What it means for Gulf, others - Al Jazeera",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLUlYSVBtWVpXcE9nM3F3MHljVEY4WTJFdFEwWXhOWkFxSHZ2eG5PM0huZFdQaGxidW1nNHEzWm5tY3c1cmFHODNfTUppc2I3UWloejI3MEMzNmtPOGlMN3FXRVVfaVo3ZTYyblRid2stTWVhZkZtSlpIOGRsUU1YZHUzOEtSeVQ1cTR0NnZPaTBuUzFDRkFfSk5GTWRsUjY2aWJyNk1VcjlfWTlYTVFYWVB5VlDSAboBQVVfeXFMUGlTY3ZaOWJoV0hMTFd0MEFSTkRRMlBiVUE1U1FEWnJKSkc5UHQ4enBCY3ZWd3pxYzJDb2REcllfQWttTkxhNmxHeEtEVGtXUnlkMWV4VmJza2NsUWdPOG1OM21tSzJaZ2ZsZk5JUEhLZS10OFVIWU9GTnVfMGd6VTF3Vkx5UEw1OWtybk9zQk85Q2lrZEVHMnhUUm13SU15SjNiQ0J6a1NFX003Tm5ISlI5ZG1Bank2Yy13?oc=5",
+   "date": "Sun, 13 Dec 2026 10:47:08 GMT",
+   "vu_le": "2026-12-13T16:30:36.295900+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Marathon Petroleum (MPC) Stock May Be Undervalued Given Its Earnings Power - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQkFTZUJEcjQ4R0RGcHV5bXdURkNhVXEzY1BseXhRck1IMWtJRklmTnNUakpiMmJfbDljS2FEY3J3TzNkZFRBM1dEalRlNTMtQmZnMGRod3dMRU42SkFaUkpCcDRBOU9uZ2lCaTR2MzZ1S3AtMjhJOUZ4dHpwRUhfT1A0OUZXRDdJNVRkODVmTlE1dmxLWFhvaExOcERFQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 07:08:00 GMT",
+   "vu_le": "2026-12-13T16:30:36.295900+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "3 Major Macro Events & Key Crypto Catalysts This Week for BINANCE:BTCUSDT by forexcitypro_leemeenal - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUzhxaEJkWnhUSnh5YkVfaFlNdm1LRExlRW1ZMlZxazhBXzEyNFE1a0h4bVVvMU5pYUt5VlotUEVqUUhqM08tZmhobzB6dWVoY0xiM0JoYmNvSUVndkVxZWtpb1VscGUtcUUxOGlhX1ZHU2d1ZXNYTXJfbGFrRXVPb05yNHpuWnFTRkJpLTVOTEM4Ui0zMnhsY0ZGQmtXbHRQYW0wSm93?oc=5",
+   "date": "Sun, 13 Dec 2026 16:07:07 GMT",
+   "vu_le": "2026-12-13T16:30:36.295900+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound - Bloomberg",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFhnS3NobEszUHZwV2N5bF9sQk5qaGRidjN2dlNZX01UeHdEM25tZkpva0lsVWpTbDktOGJCaUdKaG5PdkJpaU0zajlRUnZTYkdEbGh6RWw5RUE3X2J0blVuWnh3am9aR0MxWGpRRWVKaEFhZ19WRlV1YnJDbUJTTlZZV0hlYzN1dnp0U2ZMQlpuVDJOMGc?oc=5",
    "date": "Sun, 13 Dec 2026 03:13:00 GMT",
    "vu_le": "2026-12-13T03:40:35.877389+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Ex-OpenAI, Ex-Anthropic Safety Staff Join Encode to Lobby for AI Bills - AI Weekly",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYU1rMV9BTC1CQnYxcTZ6M1ZKOVdnTzJoNVlyNlpqZHVXUmp1bzdsY3lwV2FidTVMcHFfMzVGcVYzUi0wQW1hSVRvOTdfNkljeVZpVWVLa005ZTNPc3FSSU9kZ1J1R1B3NW5RUnA1TVctUWd2R0FpcnR2TDZEbW1jUTZwaHRjM2dldFZHQ09IeUtqUWNIbVZiajI0TVY?oc=5",
-   "date": "Sat, 12 Dec 2026 21:28:47 GMT",
-   "vu_le": "2026-12-13T03:30:35.340583+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix des lingots d'or SJC a chuté de 2 millions de VND/once après la hausse des taux d'intérêt décidée cette semaine par la Fed. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdGJrdExoNEJJZS1oWHoxa0JUU3dtSXp3ZkU5RDkzUTRMcHEtaWYycHJ0bGhNcXdxRTBhZUdEcEU0RGxRUlJSZE5iYmU1MzE5Mm1HYzNUdW0zbDdkdGUxRS13TDVJOXozNHB2ck1XbVVVMTV1Yk9HYmpLd3lmMHdoN3dUejNxUUNqSVRKUmp4SC1ubTBncDN0QjhR?oc=5",
-   "date": "Sun, 13 Dec 2026 03:27:04 GMT",
-   "vu_le": "2026-12-13T03:30:35.340583+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTEFFc2lHeFBvRngzblEzWnFRNmRtSGJhMTU2U2VucG56Z1J3THNheEVMaThLSUk0NEtiMEtlMDB1VVlTbVduSXgxSlNud0ZnOXd5TzYxMGRuOHAtdnhzQ0JfRV9nbjJKX3ZfVGxqVngzd2ZoV0JDZG5ubEtsV3ZyQjRFOS12YlRYNTQ1NGxmU2ZhSlJ3UjNEUlBHWUs5SzJvUlNKX3BDUDhtbExybE96RFNTdmV2Ul8zS3Fkd053anRQV3VTX25DOHFLNFgyZzJfVUdQamo2dFhJQ3RfX1FPeEpEMzVpYmtFSktjZ1RfNHdWUVZBQXNwSnRGaUVzbnNk?oc=5",
-   "date": "Sun, 13 Dec 2026 03:20:23 GMT",
-   "vu_le": "2026-12-13T03:30:35.340583+00:00"
   }
  ],
  "erreurs": []
