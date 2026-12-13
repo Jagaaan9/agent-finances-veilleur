@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44507.51 EUR, jour 0.74 %, mois -31.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44555.12 EUR, jour 0.84 %, mois -31.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Is Near Its High. Rosenblatt Sees Another 19% - TIKR.com
+- [Anthropic (FR)] Expiration du lock-up d’Anthropic : 303 millions d’actions débloquées mardi, un quart du flottant d’ANT - FinanceFeeds
+- [Bourse de Paris et Europe] Jolt Capital renforce son expertise en transformation organisationnelle - Bourse Direct
+- [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore
+- [Crypto] Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Motley Fool
 - [Anthropic (FR)] Anthropic Is Near Its High. Rosenblatt Sees Another 19% - TIKR.com
 - [Anthropic (FR)] Nvidia en 2026, qui la dirige, quelles puces elle vend et ce qu'elle pèse en Bourse - Pasquale Pillitteri
 - [Banques centrales et taux] La BCE relèvera le taux de dépôt à 2,75 % ce jeudi, selon le consensus des analystes - Demócrata
@@ -456,9 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Why Are Nasdaq Futures Tumbling Premarket? MU, AMD, NVDA, ORCL, RUM, TSLA, SPCX Stocks In Focus - Stocktwits
 - [Rachats et fusions] PYPL Stock Rises After Report Says Stripe And Advent May Be Ready To Raise Their PayPal Bid - Stocktwits
 - [Crypto] HYPE price on Dec 13, 2026 at 1am EST Crypto Prediction Market - Robinhood
-- [Crypto] An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027 - The Motley Fool
-- [Banques centrales et taux] Grands titres et actualités sur les capital-actions Dow Jones Industrial Average (Derivatives) USD (DJIA-USD) - Yahoo Finance France
-- [Pays émergents] India’s $814 billion stock market rebound faces major tests in 2027 - Investing.com India
-- [Pays émergents] Stock Market Liquidity Is Draining: What 36 Years of Data Reveal - Investing.com India
-- [Anthropic] Anthropic joins the Nasdaq 100 just one month after its IPO. - Vietnam.vn
-- [Anthropic (FR)] Le cofondateur de Sk
+- [Crypto] An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Pro
