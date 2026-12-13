@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T06:10:35.253143+00:00",
+ "mis_a_jour": "2026-12-13T06:20:41.142659+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44968.1,
+   "prix": 45041.88,
    "devise": "EUR",
-   "jour_pct": 1.78,
-   "mois_pct": -30.43,
-   "volume": 22.24100737,
+   "jour_pct": 1.94,
+   "mois_pct": -30.32,
+   "volume": 23.4700256,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,41 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaENBYXQ3LVlXNGFRZWtsNHpzTmY5eUk1N213MUN0Y0JvQkFoeUtlQU1PUmhydjd3eU5uU3dZSFRQdmU5T3Y2UVY0R1RjR0FBcVNMd1diWjV0QzhrY1E0TlRfd2Q0SkJxeUN0a2FXODJTNFg1VWMtWktqSFo3YlNjSXpEd190cC00dmxhRXYxV1g5VFAzMFQwdXdoWHE1RUN3czNDZzNKNXoxbE11cTF0Z0VJQjdHRkRYUjg0b3RFZHlzTldpaG96Vm9mQ3FkT0VHaWw5OTBfOEMzbTROX0ZkUElFSXdvWTFFeEE?oc=5",
+   "date": "Sat, 12 Dec 2026 06:24:11 GMT",
+   "vu_le": "2026-12-13T06:20:41.142659+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "ANTHROPIC CDR (CAD HEDGED) (ANTH.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1eTlxb0ZqNWNvTkhNcTVkd0FSY1hsWW9DZWpTaGNsZzFIMkFyemtkMGR1QzZsdFNuSFJrMGE5RDZfV01iQUtOUm9EdVVOS21JNThMb01n?oc=5",
+   "date": "Sat, 12 Dec 2026 21:14:51 GMT",
+   "vu_le": "2026-12-13T06:20:41.142659+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Amdocs (DOX) Stock May Still Be Undervalued On Earnings - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT19Sc2xWbHI1c1Uwd000ZmR6bm03dE1oSHU5aW1FcVpQSzd5ZFBURE1RWmVZd1V1Z1NJOUgyVmp1X0toYTE3TjhtdTFmRDNvMHdoUUx1cXBaZkV6S2RiSVZ2eXk0WDNSQ3ZUb290MnlvU010dS1mdUFkcUw1b29QRTRITWViQVY5WWtzV2JpLXBKaGJ4MFE?oc=5",
+   "date": "Sat, 12 Dec 2026 22:11:44 GMT",
+   "vu_le": "2026-12-13T06:20:41.142659+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Thomasville Bancshares (THVB) Stock May Be Below Fair Value On Strong Excess Returns - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMUlhcE52cUlRZDhCWDQ3M3dFWi11djF1aE5DblNxYWdFcVZUR0lWSDFmTkxibFU2bElhd3hHYTZjV2MxRG9YbTlpenRWRkxhTl9TQnBjMnE1Wm51V0dFSHJ5d1VsQ293S25tdjhpVXN5SVJhbGRHT1dQRjNPLVZkT1pzWlU1QTQxc3VrTEtwX1ptcDRoQ0xocF9tQm5oNGdmOGNCdg?oc=5",
+   "date": "Sun, 13 Dec 2026 05:14:00 GMT",
+   "vu_le": "2026-12-13T06:20:41.142659+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What is Nano (XNO)? Fee-free crypto transfers explained - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jRGVRN3RxOGV2R1VDcUVtY293ZHRYYWxoYkx6amRqaFdaWk5qMEdMajE0OUxOY3RweTd3ZzEzNUpDejRRZVpJOEhOaC02bXNzYXY2M3JqNA?oc=5",
+   "date": "Sun, 13 Dec 2026 05:14:35 GMT",
+   "vu_le": "2026-12-13T06:20:41.142659+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end repriev - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbW1xbjVOeWFtem0tVEFFOWlJbHVlYXA3cndORVBibU4zUUVqTEQ0OWFoaFNOYkpSa29UQkc4bzlVTEVLc1VQS1JkdTRlRkFTeGtBQmlocm83amlUbG5EOGVCREIwU05YYzlERmFFU05QVE5sUENlT1lKS0hjbGV3SkZvY0VBWG5KeDNfVE44YlRtOVZlamJpdHlOdnlZRlN1RS00YnFEa0tidGUzdlBnMzhfZzkyVzcyRUNMTTlfVVVabWRpSHZzT2ZnSDJDbDFyMmFyNjRTYi1NdDRNNVg3RjFRUk4zcHlnckRGSDlUSEVGUXFramZDOHhwN0N6UlRFS1pXS05kMXRsenPSAZACQVVfeXFMTUM2RnpFQ2FSOWFEaFJxRE5ONUF0SXVXcUIwNDZOVHhpYkhmYjNYc3RWQWtyRjBfM1hISEZMdk81TVcwMzV2bk1sbUdRMjZjaV9WMXlCQl9YbXB4aXhkSmg5SUpVOUtwUVRIVVZYX0loYUk4X29VUVlhVG42cHgzb1JUNmo5S0VHVy1TNUdJdjFQYnNSc2MyYmRaSlRCdHh3S2MtUE9JZk45OHduWEg2ZzM5Mzk3STU2T2V6Si1FdXk0dURPS2tySDN4WkZsY1VqeDJHNV9Pd0E1ZmNIa0Z5RTZ1eGJjZUtvem4yQkpucWRnM0ZBdFdMbzVmS0lOblJRUFdYZVFoRVdaWjVkcG14Wm8?oc=5",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVExOWGRtMXlHVkpVUUs0UXU4c1BCLThmcUlwR3JHaVJLcU04Ni1JYWpDLUdOdUE1Rkc4Y2RNRGlLRnlmSlVNY3RkVHV2b1dDcE9ZQlM1Yzl5eV9oTHY1NWhuYnhHQjMwT0xyNzI1dVZBQ1JhdXFhc0NDZ1hCbThNN3BoR3FZUFRkeVZrSTA4eUsyeXlUQ1YzZkk0X041cVA1Nlc0NlZfNTloSDVLWlE?oc=5",
    "date": "Sat, 12 Dec 2026 17:03:55 GMT",
    "vu_le": "2026-12-12T17:10:35.793280+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaC0tRE1GN3Y4cF9lVHd4WGpnOEhRMDQtbFJBSHZ4U2x1dEtqZmVWR01CVEdMcUxObzVXN3h3eVcxVkJvb05JUGNkVVpCeWo0cE9pS21Xa0lHcXhTTG9yazJKNG90V2RSRG1uVHNUdjBUX3E1ZVlWY2FrSkJiSmozWV9uRHIxOEdEdnZrTFpyNUQ5NjA2WFR3X2VRd3poSDByMTJQOUJDcEVFaUZHaXNpSWJEOXNXNVBXdjQ5Z2lPY0hfV3ZHNkZmNWlSRmNfa1BUSkRtXzA4NWlfRW9N?oc=5",
-   "date": "Sat, 12 Dec 2026 16:55:48 GMT",
-   "vu_le": "2026-12-12T17:10:35.793280+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94emluMjJkSFktU253UDhMcjdOWFFCX3dSX3BBcUFESU0tOWJmVG9wMEZ2bXB5LTJ6eHh6eHNtcXBRdmFhZW5ScS02LWlFMFpDTXNUZVNn?oc=5",
-   "date": "Sat, 12 Dec 2026 02:02:59 GMT",
-   "vu_le": "2026-12-12T17:00:37.030902+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese chef Jacky Liang’s death in New York only tip of the iceberg - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjBxUzVkc203RWF6WFA4Q0FrWER3aGxzYWNDSDZ3OFdKV0F1MEJfUktZMW5Kd2JMX05SNzVVUzExdjE5aG1ZYktwN2NNUnBCRWwwSDJxczgzQk1xTWh4a3Uwa3MwMExNZzhleEZJX1RTZ1JYdDBNLWxMNnM1Y3p1VkdkdWFQZ0xTYTVRdnJPZ2ozY0RCazhlSjdBYkdNWTdFSWktSmh2bVU0UjRjNkRR0gGvAUFVX3lxTE5hRHlIdUlzQ1ZaWU1DZ3hGZzU5U3B4eEZhVUJSemhiWU5pbVdVYldEbXNGMXFqYUpmZ3BhNmk1ZlhubFUwaDA5RUxfbFp0S1JycE8zMldNclpVVk1ZenAwWGxMWkVaSmQ5RDZDT204YWZVcXNCUHFySHYxOTE3RjJvQmpjcWV5S2pLUk5SQlVRazk5MEEtaVhLdDU0MUl0NTl2eG9OTnlzUllBQndqVkk?oc=5",
-   "date": "Sat, 12 Dec 2026 03:30:06 GMT",
-   "vu_le": "2026-12-12T17:00:37.030902+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "ZETA: Zeta registers 1,369,144 shares for Tealium plan - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeHBaOER4a3F1U3ZNUmJWWUkzb3IxOF9QWlRubThHNS1Ib0dSb0ozVjRzNnU1VUxzYmtwOF8tQzF3VFpBdy1feXhqMGNWOW5UUDkwU0xvVWNNTDVqXzhLTTYwdmw1MkNrREphWlljcTZSU2pvWm9tb3hvNmdKMkJldXk3cDAxalplWG9qU1c2ZGV3UDJx?oc=5",
-   "date": "Fri, 11 Dec 2026 22:02:30 GMT",
-   "vu_le": "2026-12-12T17:00:37.030902+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0NmZGlkSnVNSGJ5bXVGU3lfR2RELVRWdnFwTzVQTlotSEsxM1Z5dWRJaWNlc3djdk5fcEhxVVpKYjA1R00zdGVjUFFic1lRbW1kWUhzNVFVX3lrLUExS1pYMGRQOTNIYXd4dkFKbkZQNTdIRTA0eVFLZm1yV1VQOGVOZjNCaUE?oc=5",
-   "date": "Sat, 12 Dec 2026 15:45:00 GMT",
-   "vu_le": "2026-12-12T16:50:35.569155+00:00"
   }
  ],
  "erreurs": []

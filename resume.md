@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44968.1 EUR, jour 1.78 %, mois -30.43 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45041.88 EUR, jour 1.94 %, mois -30.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail
+- [Anthropic] ANTHROPIC CDR (CAD HEDGED) (ANTH.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Petites valeurs en croissance] Amdocs (DOX) Stock May Still Be Undervalued On Earnings - Yahoo Finance
+- [Petites valeurs en croissance] Thomasville Bancshares (THVB) Stock May Be Below Fair Value On Strong Excess Returns - Yahoo Finance
+- [Crypto] What is Nano (XNO)? Fee-free crypto transfers explained - CryptoTicker.io
 - [Pays émergents] FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end repriev - The Economic Times
 - [Anthropic] Anthropic Co-Founder Donates $2.4 Billion in Stock to 20 Million U.S. Children - 조선일보
 - [Anthropic] OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me. - The Motley Fool
@@ -457,8 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] THALES Cours Action HO, Cotation Bourse Euronext Paris - Boursorama
 - [Intelligence artificielle] America's AI advantage relies on hard power, not better tech - The Korea Times
 - [Pays émergents] Fractal Analytics Limited (FRACTAL.NS) stock price, news, quote and history - Yahoo Finance Singapore
-- [Anthropic] ANT Stock Faces a $35 Billion Test Before Joining the Nasdaq-100. Here’s Why December 15 Matters More Than December 21. - Yahoo Finance
-- [Anthropic (FR)] Serbie : au moins 11 morts et plus de 1.600 blessés dans une usine d'explosifs - Boursorama
-- [Banques centrales et taux] Christine Lagarde et la BCE : quelles perspectives pour les taux d’intérêt en 2027 ? - focuSur.fr
-- [Intelligence artificielle] NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool
-- [Crypto] Bitcoin's Bear Market Coul
+- [Anthropic] ANT Stock Faces a $35 Bill
