@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44424.46 EUR, jour 0.55 %, mois -31.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44505.13 EUR, jour 0.73 %, mois -31.15 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,15 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - The Motley Fool
+- [Marchés mondiaux] Wall Street Sees Deeper Stock Selloff Before Market Rebound - Limapagi
+- [Marchés mondiaux] Wall Street Strategists Warn Stocks Need Deeper Selloff to Rebound - Peradaban.id
+- [Bourse de Paris et Europe] Budget : l'État et ses opérateurs à nouveau à contribution, détaille Lescure - Bourse Direct
+- [Banques centrales et taux] Citi anticipe des baisses de taux de la Fed avant fin 2027 après une hausse hawkish - Actualités et statistiques - IndexBox
+- [Résultats d'entreprises] ONEOK: 3 Guidance Raises In 2026 And The Market Still Isn't Paying For It - Seeking Alpha
+- [Crypto] XRP price at Dec 13, 2026 at 3pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 13, 2026 at 3pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Prediction: What Could $2,000 in Bitcoin Be Worth by 2030? - 24/7 Wall St.
 - [Marchés mondiaux] Should You Buy Nvidia Stock After A $2.8 Trillion Wipeout? AI Giant Sinks To 2026 Low At 2008-Level Valuation - International Business Times Australia
 - [Bourse de Paris et Europe] Budget UE: Le Pen réaffirme que Macron "n'a plus la légitimité" pour signer un accord - Bourse Direct
 - [Bourse de Paris et Europe] Vol habité: à Rome, l'Europe amorce le financement de son autonomie - Boursorama
@@ -455,12 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - The Globe and Mail
 - [Intelligence artificielle] Elon Musk And SemiAnalysis See Signs Of Cheaper RAM — Beth Kindig Eyes New Highs For AI Stocks After Chip Rout - Stocktwits
 - [Défense, énergie, matières premières] Defensive stock rally hinges on earnings outlook and AI sentiment: Goldman Sachs (NVDA) - Seeking Alpha
-- [Chine et Asie] Chinese refiner says oil demand has peaked: What it means for Gulf, others - Al Jazeera
-- [Petites valeurs en croissance] Marathon Petroleum (MPC) Stock May Be Undervalued Given Its Earnings Power - Yahoo Finance
-- [Crypto] 3 Major Macro Events & Key Crypto Catalysts This Week for BINANCE:BTCUSDT by forexcitypro_leemeenal - TradingView
-- [Marchés mondiaux] Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound - Bloomberg
-- [Marchés mondiaux] Wall Street Strategists See More Frequent U.S. Volatility Spikes in 2027, With AI Selloff a Key Risk - TradingView
-- [Intelligence artificielle] Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - The Globe and Mail
-- [Intelligence artificielle] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Motley Fool
-- [Petites valeurs en croissance] AEVEX (NYSE:AVEX) - Stock Analysis - Simply Wall St
-- [Crypto] U.S. $10.8 Trillion Retirement Market May Open to Crypto Under Rule Taking Effect 

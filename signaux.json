@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T21:00:35.030024+00:00",
+ "mis_a_jour": "2026-12-13T21:10:36.578952+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44424.46,
+   "prix": 44505.13,
    "devise": "EUR",
-   "jour_pct": 0.55,
-   "mois_pct": -31.27,
-   "volume": 86.72359385,
+   "jour_pct": 0.73,
+   "mois_pct": -31.15,
+   "volume": 88.51206922,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,69 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZThCQ0FYN0hrVm1xdDNFYkFtNHJhNTIwMjNKQjF4aGxqMnNNY1hWQXJZMW5SQXI0X1ZSUjB2N2sySm5qU1pvR21QSnFlYTJ6ZGpMMUhnRkQ5RVZUR3h2dWkxWlgzZDZLNlpJdHAweG5nb2djSkVuSlMzeUk0UE8yVlotbFY1QzlQV0FRMEYtZ1J1bzVtOFJSS1BNajQ3YXh2WmlUbURpMkhvMkk?oc=5",
+   "date": "Sun, 13 Dec 2026 21:04:01 GMT",
+   "vu_le": "2026-12-13T21:10:36.578952+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Sees Deeper Stock Selloff Before Market Rebound - Limapagi",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xZFRVeGJlVzVfdVFsaUxYeWkxekhLT1dpNmR5VFYydGh4OHZxMnlsU3U4SExNY1BGWXhrWVY2akVjZUR2X1JjMWdSMTBEN2ZUVlBLaTc2ZTVSclRRanlFQkxjRXVpRGZkVFpyMg?oc=5",
+   "date": "Sun, 13 Dec 2026 20:42:00 GMT",
+   "vu_le": "2026-12-13T21:10:36.578952+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Strategists Warn Stocks Need Deeper Selloff to Rebound - Peradaban.id",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92MGpzZzRsczhPNnVlc0FMOXpUSldTa1RpaFpnblE4dDBPaTNZal9WaDB3S1FUWVVIWURNelp4T0RPd3phd2VXZ29yS0RYUTh3T21OTldFWXJJQURURGVSY0cxREZCSS1k?oc=5",
+   "date": "Sun, 13 Dec 2026 20:33:00 GMT",
+   "vu_le": "2026-12-13T21:10:36.578952+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Budget : l'État et ses opérateurs à nouveau à contribution, détaille Lescure - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQVUVBS2k1UDdTcE81Y0N4NXBaTE5MU2NsaEhLb1ZtbmFNREVHblQ3Yi1TTU15RVJibU1kbXZqWWpPV3Nac296UVJTZVA0OF9HclRmMTJxX1BoRF8xSVNibDRsb2taZVd2cVlocG9HZU5JZkFvb3JWQkw0UGM4S0hDSGxJT2NWYmdUa25wNDd6TWlfb1VkWVdRXzhOMjR4TW5GYTVMMWRRZXR1c2YwUExHdndPWjVFbnRQblZKS29RZmo1aEstQ1hNekxXMF9wcXJUM0RCbDVpbDFSWE02T2YySlFWRFh1b3FiZzJPZXNpd1JqV05mT19xT09LUW1xaVZsREE?oc=5",
+   "date": "Sun, 13 Dec 2026 17:25:00 GMT",
+   "vu_le": "2026-12-13T21:10:36.578952+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Citi anticipe des baisses de taux de la Fed avant fin 2027 après une hausse hawkish - Actualités et statistiques - IndexBox",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTVuUFI4bU5MR1dWV0FRUXFoSFZ1TFgwZkFsMW83RVRJOXVDYlBoVmYxREc0bC1kTHZMck9GWUlYRWdMTHVmMThtQWNlNVJveE1WZU9rbjhwZFVaeWw4ZjRLSE9GbncwTl9ZT2ZnQXpxZS1reHVadE9HTVJtZkRMVkJwcDVScEdCYkdDZGJ4bXBEUFJmN1MweWpoUnBEZEZ1VkE?oc=5",
+   "date": "Sun, 13 Dec 2026 18:20:18 GMT",
+   "vu_le": "2026-12-13T21:10:36.578952+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "ONEOK: 3 Guidance Raises In 2026 And The Market Still Isn't Paying For It - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVJkUVk1enNEc0VPMVRXd2VEZG1PVUxYbjNnc0EwX2U4djVSLWItZlcyaU84QVZHR2ZHZ2djelppZkNMVGcxM196S0hTbUlEU0Q4ZGRheXBfUkxVQWpOUUw1UUJ6enFHWkZxS2M5RG4wM0loaG85ZHlmb1ZuanNaTHo3ODUyWUk0TEF5LURIN3E4bm5zSVI1X05LUTRHQktaOWs2aWx3?oc=5",
+   "date": "Sun, 13 Dec 2026 13:30:00 GMT",
+   "vu_le": "2026-12-13T21:10:36.578952+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 13, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmxSZ0RYYnl5NDBEeFF6QjlZOU1WY1BRZHRXQ3A3WnRmOVlOOUoxeWtRa3BENTJoQVZScEpFSG0zdTlKSXA4U1pMSm1ZdldHS1Y1bGNha1JFNmhneUdZWGJaV3ZReXpKc0tNMEhWSjV5VkMxMkV4V0JfQ3ZYN1BxSmRwNkw0LWNneDFDWi1FMGtfQnFKM1k5M21vMlVJMlJHLWNnV05UT1N6SVBtU1E?oc=5",
+   "date": "Sun, 13 Dec 2026 19:56:00 GMT",
+   "vu_le": "2026-12-13T21:10:36.578952+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 13, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObk1KN0tReS1VUGJKTmdHMTZuWi1rLTMtQ3J6bmRQM0NqcnF2aWgtWDRsODlnSGJLN3RBUWpieTVuNldsWml3SmtaRlpsSE1mYUxRTU1odi1HTWpmQUh5UFdKajRLRURPdVF3RVdhUTFfNmVOQWxHRUp4aTQ3UnFEU2lTYUxoSzZJWGNKeW1vNUFLSzZ2TV81bTlMS20zX2twalV2S2kwS0RZb0pBc1RJ?oc=5",
+   "date": "Sun, 13 Dec 2026 19:04:37 GMT",
+   "vu_le": "2026-12-13T21:10:36.578952+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: What Could $2,000 in Bitcoin Be Worth by 2030? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYWlMQy1IQl9FMEM4Z2RhZ3ZWVXF5djBTZXZUelo0VkQyQ0NtVm12MV9OWC03S0tlaWFucFBtWk1xb2cxc1dubUJxRlozeXJyd1dUeDlHM2t3Sm9GdjhXWV9lQlVLTGVpUC1CQmlqX1o4TXVOckZNejlSVy1BbURBVWpnS2xIdzlJWFI1cER1bmxHOERyeENadXVPVy11YUpvdzcxd05RX0RtcmtwclNzR0YyMA?oc=5",
+   "date": "Sun, 13 Dec 2026 21:07:00 GMT",
+   "vu_le": "2026-12-13T21:10:36.578952+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Should You Buy Nvidia Stock After A $2.8 Trillion Wipeout? AI Giant Sinks To 2026 Low At 2008-Level Valuation - International Business Times Australia",
    "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeHVvQUdOcmZqSmFXekRwVkI5ZHhmVWFOMklRZVNFR1hfaC1oN3I4cmJVWkltRG1SejZjVVBLV2xBSy1KSnJTM1ZwUUpJT3F1a21oMnJSNnBjVVZZYXA2eko1Mkk5a18wTC1Hbkp3cXlDV0lUSkEyZzVxWkRzZ3k3cg?oc=5",
@@ -6447,69 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV21XUVJqNnZQN1FrbkhBNVktaU00Zk9sLVAzeHFPQ2hkWHloS2JSdGhtTXdkWUQ5QWt3dGFlczIxd2hfLTNXWlBtNy0ySXBTQ3FRV2ZNN2U5TVpDMjFSS213TjJVTjMwcEd6XzA1dlpySUdXQ3pTV2gzREpzcHBlVm5Cdw?oc=5",
    "date": "Sun, 13 Dec 2026 09:07:00 GMT",
    "vu_le": "2026-12-13T09:10:36.635776+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "How China became the skyscraper capital of the world - Newsweek",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLXcwRXA0ZDZOWm1rSDJia2JnWEdtaUxaYjR1TUVWbFZHQWZPNnkzVF9JcTZIRkZqX3E4ZVRVV3NxQkZHb2JoaTFqRHVHTm04dGVxT3NHU0Nua0FIbTdwR2s1MEwxNjJ2UXM4SzlaakdZRjdwR1BHLTBTcU9BNi1UbHF3?oc=5",
-   "date": "Sun, 13 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-13T09:10:36.635776+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcUtYZmNpMTdaZ2V5QVRmRXloRFFCT2gwT1U3SzMxaG5RamV5WXBYSHlLdWR4NTZjcl84aUxUQnQyWjU0dkZyQWJXRzdOZWN4Ujh5WkVqbHdlU2RTLXQ1V1RDandPenhTbzBfZUlrbTViZTFkbk1ZaU13VWc4N01fYmRaR3d4SnJfaHMzSlA2UG1EbVMyaTdlcFZxQ1BQeklTb3RfLWc5b2k5VWJlYXRybC1NSGUyUkVJbFhUWVFfdXpNWnJzbmMycVJoOXBycGFTZFZjQkpEcWYtWEoxQ0Q5aTFEcHBENTNI?oc=5",
-   "date": "Sun, 13 Dec 2026 08:30:50 GMT",
-   "vu_le": "2026-12-13T09:10:36.635776+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "IFF invests $9.3 mn in Mumbai fragrance centre, targets India among its top five markets - Fortune India",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObUNEOGlkTl9ZQ0hIVkFmdm9Ud1hNel95bUJXZDUtT2t0cVJyMU1ta3BFOWhlckJleDBORk0yb3gxX19CQjRBZHR6dWx5cUVxMGp3SGdKSVdGMDRMU1BPN284ejFkTWZfcUNhMDhRYTBlOGc0Rk8zSVhGSklYYTI4MXFmaUdqSDU4NDFWLVNFVFFSd2dXX094X0drQWU2bU4xTGRkSmFlMzgzbm5UcXlidXBuX21BWE16SVlFc1BybnFQNmVxLUgwbERLSdIB2AFBVV95cUxOWnN4aE1Mb0NsYmI3OWFmdVJlTWd2SHpUOVdJZTdHZTBUMlRoSXl5Smw0QXd5Y2dWLWVrckpSZGREXzhpemV3QWpxRmVqX2M1aEp3ek15WVBuOHdwa2V4by1vc1ZzUDl5dzE0UHoyWGw2SU4xOE1EM0FxS2owS3FMd0E0TE5QbG1adTh3N0txWVN6YnNQVHRMSl9mMmNUcHZIajNRRi1tSVZMVUNQMXBySVZMZ3gzYkRGNXo5WGVxME42T0JtS3JnbU8xeFl2OTBCUENkUXJ3Z2Y?oc=5",
-   "date": "Sun, 13 Dec 2026 09:03:04 GMT",
-   "vu_le": "2026-12-13T09:10:36.635776+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnJOenEyVlhZUmNaY0hwYk1qTWZMLUdNa2dqRW1yWnpqczBmeHptNHF1YWFYR08tZVJFeWVCQ1hSMjhETHRNLVVrRWtFbE1YNHRHTHI1TlZZXzBkaDI1cHJjUkhnM2VGQjY2X3lKckVvaFZyS3JEWEN0WWtxWDlobmNsSjZSSEhCR0o4aEhwUFo4N2Z5TXM2LTlNS1JLNUlvRkhPYjI1OUZ1V3E4Z1E?oc=5",
-   "date": "Sun, 13 Dec 2026 09:07:10 GMT",
-   "vu_le": "2026-12-13T09:10:36.635776+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP Falls to $0.65 Amid Crypto Selloff - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVjR4LV9jbVV3MXdhQW83YzR1bE5xejUxWWtqUmNyNVlDeVAwekQwbC1BR1FLbF93SzBGNDJXRzNsN002U3ZWZnB5bGwtRVlVcFdiNUt4eWVJajNoejFVb0EtZTh5UjlpdEdVMkpfNTRXelN0amZ0MWRhM0hFTlpQQTF5bWN1Qk5XcFVweWh3bExLTzhteTdIXy1uNFhMQm01Z1hMUUd2em5lcmVTTFhKRQ?oc=5",
-   "date": "Sun, 13 Dec 2026 09:04:31 GMT",
-   "vu_le": "2026-12-13T09:10:36.635776+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVndac1plaGxzTUpFN1N6Uk42MEhXWEZBa0twNHU3YjA2a200Yy16Vm5IRHQ3eUxfdThPZUg2aXBpR1lzNGs0aHdVcXVHWjkzZXJtYlR4OXYySlNkQ2FsUEJrcTRUNi1qZk9kTjV4VjlWdnFFQnpKMmtHWUJJVGVtWHJsaE5jZzV4QVdKY25iaTNqb25XcjB2VENYdy0yMkdBODJMSmRtSFpNN2pIT0E?oc=5",
-   "date": "Sun, 13 Dec 2026 09:03:10 GMT",
-   "vu_le": "2026-12-13T09:10:36.635776+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Burkina Faso expands Chinese-made arsenal with rocket and air-defence systems - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU2dDOWV2M1AtTjhzWWpVTHI4V2VZb0tqUVVmcWNXb1FUeU1Vd0hrX3hiblBDcUR2TUxqTmlKX3hZOVJCTktDZWhFcGI3eWJmQ19YNy1VUE9LZmhBMHZHU0VLM1dOQzBvbnlGWkw1anE4clRlTkplTDNIbFVkQXRrYTdOMzhSWHBRZFdqWU55czU0RWUyX0FhZXRiOEx4Yk9zS1Q4RjVjdEdKbzRVdEFQaW8xcGtUWkM4RUNQb1VpNDIweGtNeFdfVNIByAFBVV95cUxOU2dDOWV2M1AtTjhzWWpVTHI4V2VZb0tqUVVmcWNXb1FUeU1Vd0hrX3hiblBDcUR2TUxqTmlKX3hZOVJCTktDZWhFcGI3eWJmQ19YNy1VUE9LZmhBMHZHU0VLM1dOQzBvbnlGWkw1anE4clRlTkplTDNIbFVkQXRrYTdOMzhSWHBRZFdqWU55czU0RWUyX0FhZXRiOEx4Yk9zS1Q4RjVjdEdKbzRVdEFQaW8xcGtUWkM4RUNQb1VpNDIweGtNeFdfVA?oc=5",
-   "date": "Sun, 13 Dec 2026 07:19:32 GMT",
-   "vu_le": "2026-12-13T09:00:35.797090+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "The Mirage of Chinese Trade Unionism - International Viewpoint",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tdE1lazZSUkYzUTlyYXZaQnc2bTc0eENlTlMwRGRCQW90V0N0YWlfdG43cm96bGhtcXVQQk1HNnNtUDFJamdHazFWSmVqYjFtdl9lRTNVZlg5OURtSExiODAwa0RDSVlYRE5uTW9LSG9HcFM5ano0eWNUQQ?oc=5",
-   "date": "Sun, 13 Dec 2026 08:27:22 GMT",
-   "vu_le": "2026-12-13T09:00:35.797090+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India allows duty-free raw sugar imports until July 2027 - www.marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxObVVRdTJQNjNVUnh6a2g2MmtxVnJ5NnppdGIzWEU5TXB4RllKZ3NSdi1mY09HUEFNX2hMY0tpaTJhQWVndHJpRkUxcTh4U084QS1yOVB3RmJNczk4NDh5NzhlV1FjZVpXSmhkZU1YVTQwZEszc2hVc05ZampfdGo1VVdSc3hxZnVXZEpOMUNqcVJZWnBBNUZSOFBrRmU5ZXFZVDRPdmlFUWFNVmZwYURhWWd2WUJfZWlNZHdLWmpRTTAyaDhHQWlpdGV1aGFVZU9QOXNYazkyQkVGV1h3SHFTQnVqYlROMVdKVFpINmhLTlhRRGFKdWljRDZGSk5adEI1eE11czBoR2h0UUJXNGVpYjZtTENvTUtOTWZvczY2TzU0NGJnVTNJckQwaUdJRkFT?oc=5",
-   "date": "Sat, 12 Dec 2026 16:09:15 GMT",
-   "vu_le": "2026-12-13T08:50:35.766664+00:00"
   }
  ],
  "erreurs": []
