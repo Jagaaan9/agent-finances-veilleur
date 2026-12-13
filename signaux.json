@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T08:50:35.766664+00:00",
+ "mis_a_jour": "2026-12-13T09:00:35.797090+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44913.15,
+   "prix": 44767.87,
    "devise": "EUR",
-   "jour_pct": 1.65,
-   "mois_pct": -30.52,
-   "volume": 34.61835123,
+   "jour_pct": 1.32,
+   "mois_pct": -30.74,
+   "volume": 35.09986102,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Burkina Faso expands Chinese-made arsenal with rocket and air-defence systems - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU2dDOWV2M1AtTjhzWWpVTHI4V2VZb0tqUVVmcWNXb1FUeU1Vd0hrX3hiblBDcUR2TUxqTmlKX3hZOVJCTktDZWhFcGI3eWJmQ19YNy1VUE9LZmhBMHZHU0VLM1dOQzBvbnlGWkw1anE4clRlTkplTDNIbFVkQXRrYTdOMzhSWHBRZFdqWU55czU0RWUyX0FhZXRiOEx4Yk9zS1Q4RjVjdEdKbzRVdEFQaW8xcGtUWkM4RUNQb1VpNDIweGtNeFdfVNIByAFBVV95cUxOU2dDOWV2M1AtTjhzWWpVTHI4V2VZb0tqUVVmcWNXb1FUeU1Vd0hrX3hiblBDcUR2TUxqTmlKX3hZOVJCTktDZWhFcGI3eWJmQ19YNy1VUE9LZmhBMHZHU0VLM1dOQzBvbnlGWkw1anE4clRlTkplTDNIbFVkQXRrYTdOMzhSWHBRZFdqWU55czU0RWUyX0FhZXRiOEx4Yk9zS1Q4RjVjdEdKbzRVdEFQaW8xcGtUWkM4RUNQb1VpNDIweGtNeFdfVA?oc=5",
+   "date": "Sun, 13 Dec 2026 07:19:32 GMT",
+   "vu_le": "2026-12-13T09:00:35.797090+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "The Mirage of Chinese Trade Unionism - International Viewpoint",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tdE1lazZSUkYzUTlyYXZaQnc2bTc0eENlTlMwRGRCQW90V0N0YWlfdG43cm96bGhtcXVQQk1HNnNtUDFJamdHazFWSmVqYjFtdl9lRTNVZlg5OURtSExiODAwa0RDSVlYRE5uTW9LSG9HcFM5ano0eWNUQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 08:27:22 GMT",
+   "vu_le": "2026-12-13T09:00:35.797090+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "India allows duty-free raw sugar imports until July 2027 - www.marketscreener.com",
@@ -6496,20 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTUJFRVI1U2dtMUpfam5oTVRiR3QxNDVCUG1iMXNIOWQyNHV0Rmo4OEttUnZiQV9tYW1kM3NEZkhzQlladS13bEVkMllXMFo5OS1laGVYdzNvTVBmR1JfNmRLM1FOeHB3RDU1alpxLXpvMXZxSHZwa0JvTmRIRW14SXR5RmxETTY1ZmM5MA?oc=5",
    "date": "Fri, 11 Dec 2026 20:47:11 GMT",
    "vu_le": "2026-12-12T19:10:35.947226+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 12, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRkRYSU9rVWY4bWtock8tdTJoYXNycHJXMWIzUXlYTERVRkFjZjdwSEF6UkVTZ1VoZkhOaVZDSXlQVkZfbWRWRUlUU05CTjNhZmowZzJNRzUzdXdfZmFGNVltU0NYUmV6a2FYeGFCMXBWOUJGci01NEo2cGRvd1F0RzNnTG9SX2t2OE1pdjZURUMwSUN5elJMbmFNelJBWGl5ekNOVmRHMlZiUzNiU0E?oc=5",
-   "date": "Sat, 12 Dec 2026 19:04:11 GMT",
-   "vu_le": "2026-12-12T19:10:35.947226+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Is Anthropic a Millionaire-Maker Stock? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRlU4d0E5NXlkbG1CY0NOS3h2dzlQMmlYYWtiRUtHZzhfT1RVYUhfTVVLLTIxMUZvRkJOdElUdUhjUC0tdlQ2Qlk3RnQwdGloZHFqRm95ZGtJeTd5SXNMTlJXbTBCOUJjeG5sV2RLcDZOX2tNZHAtb0NKcXkzdWhxSXVoa1VpU2Z6WHh3OTM0RXUzS2V3SWNrWGtIdDVMcDZOOVFCRTFsTjl6U2JzMDkyVTZ2dnc2VW5LU21NaHowSlQ?oc=5",
-   "date": "Sat, 12 Dec 2026 10:30:01 GMT",
-   "vu_le": "2026-12-12T19:00:40.389152+00:00"
   }
  ],
  "erreurs": []
