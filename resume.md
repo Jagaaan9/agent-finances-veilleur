@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44195.46 EUR, jour 0.03 %, mois -31.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44224.64 EUR, jour 0.1 %, mois -31.58 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] L'État va accorder un prêt de quatre millions d'euros à Duralex - Bourse Direct
+- [Bourse de Paris et Europe] Chute du gouvernement belge, faute d'accord sur le budget - Bourse Direct
+- [Chine et Asie] Exclusive | Cathay Pacific eyes 50 new destinations by 2035 as it boosts North America links - South China Morning Post
+- [Rachats et fusions] Intertek stock clears EU hurdle in EQT takeover - ad-hoc-news.de
+- [Petites valeurs en croissance] Hamilton Lane (HLNE) Stock Still Trades Below Fair Value Following 43% YTD Fall - Yahoo Finance
 - [Anthropic] Skype co-founder Jaan Tallinn, Anthropic’s first big investor, calls for a halt to AI training and admits his safety bet fell short - Martin Cid Magazine
 - [Anthropic (FR)] Bitcoin et IA : ce risque majeur sur le chiffrement de vos portefeuilles qui pousse le Congrès américain à intervenir - Bourse Inside
 - [Marchés mondiaux] Oracle's Stock May See A Big Rally After It Reports Quarterly Results (NYSE:ORCL) - Seeking Alpha
@@ -456,9 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Le gouverneur de la Fed, M. Waller, déclare que l'ère d'une DeFi sans tiers de confiance est révolue depuis longtemps - Bitcoin News
 - [Pays émergents] India’s $814 billion stock market rebound faces major tes... - London School of Business and Research (LSBR)
-- [Crypto] XRP price at Dec 13, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Crypto] REALITY CHECK | Bitcoin HashPrice Falls Below 2022 Bear-Market Lows as Miners Face Revenue Squeeze - BitKE
-- [Crypto] Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance
-- [Anthropic (FR)] "Automobile européenne : le plan de survie des constructeurs - Sud Radio
-- [Marchés mondiaux] India's $814 billion stock market comeback faces fresh tests in 2027 - Business Standard
-- [Intelligence artificielle] Samsung weighs $226 million investment in AI chipmaker
+- [Crypto] XRP price at Dec 13, 2026 at 3am EST Crypto Predic

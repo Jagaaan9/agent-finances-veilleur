@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T12:20:36.007893+00:00",
+ "mis_a_jour": "2026-12-13T12:30:36.917028+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44195.46,
+   "prix": 44224.64,
    "devise": "EUR",
-   "jour_pct": 0.03,
-   "mois_pct": -31.63,
-   "volume": 48.61544708,
+   "jour_pct": 0.1,
+   "mois_pct": -31.58,
+   "volume": 49.2069696,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,41 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L'État va accorder un prêt de quatre millions d'euros à Duralex - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa2RNcF83cnlGX3lYa2VORXI4VC1QX24xaGJEcjVMd3NTaGJRRGluYWlSUll3eUYxeVVVZk1TR0lxVEpvS1ZubHlxRzdMZzF4bVBtd2xFUzBSdGt3QkpYaTcxU2dLMmVIaWRkVGRqVlBtZEdzNUFSRVB3OUo3YTRsRnBtUEo5RmpLd2ljSEpDZGZjYThyeTB1UFFCekREOXBrbE1Ncmhnem53SzR1LTlpUTB6bDIxcUI4cmFTVHNsbEZiaXpEREdRd0pVWks0WjFsRHdvSzgwV0hwOUhDNkRaYVJkUHd3V0xWZkdZOTBQQlFUbmlM?oc=5",
+   "date": "Sun, 13 Dec 2026 10:28:00 GMT",
+   "vu_le": "2026-12-13T12:30:36.917028+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Chute du gouvernement belge, faute d'accord sur le budget - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaTY3Y3d2MnhqTTdVajc5WV85YzUtWjhyVkVBZ2lPbmdVSU5TOFk0RmkzcFJwSThnWlBzM1l0Wi1IOEwxZ1hjWFJGWGU5dFN5YTdEYmZPUTlVNEJvLW80ZjFGRUQ5N3ZmQmRyajluTHdOd2NCMDAwMDkxTkotT0RlWFRJNE9VZWdtaU5ORXFjZ3E0aWJYNXd1bThYU2Z5THcxSHo4ZFcwZHIxSmpRZ0NvdExnLWZKdmNHamR3ODVsMnliemNFRFdFODRrUnFhdU5fcWlkWklpNkVBMjBWQ0dtbUhPaS1US1RUOG1r?oc=5",
+   "date": "Sun, 13 Dec 2026 10:28:00 GMT",
+   "vu_le": "2026-12-13T12:30:36.917028+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Exclusive | Cathay Pacific eyes 50 new destinations by 2035 as it boosts North America links - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdE1DQnlINDROY3ZGZTlwSVI2akpnbXl3eVVVZEt2MFVScFlsenBWcDAtdFd2N3kxdTJFdFAzdDZ2VnREOXpYYnZ5RmUyY2dFbGR3NDRGMHFIajBJLWRsb0NfMDhBWk5kbXV5bWtRckUyeS1rOWF5Q1dxT0lYcTQ4T093MGNrR0s1b001S3lRWG5CTVgxcllseEVtWG9iVHlpUkpxb1JkVEhvSzhLSGJpZEdMRXhHZWc2MU9ZN0kwTTl5dXNVZFRrRTN6ajhYYTRYUzltaExtTi1Td0U30gHcAUFVX3lxTE10TUNCeUg0NE5jdkZlOXBJUjZqSmdteXd5VVVkS3YwVVJwWWx6cFZwMC10V3Y3eTF1MkV0UDN0NnZWdEQ5elhidnlGZTJjZ0VsZHc0NEYwcUhqMEktZGxvQ18wOEFaTmRtdXlta1FyRTJ5LWs5YXlDV3FPSVhxNDhPT3cwY2tHSzVvTTVLeVFYbkJNWDFyWWx4RW1Yb2JUeWlSSnFvUmRUSG9LOEtIYmlkR0xFeEdlZzYxT1k3STBNOXl1c1VkVGtFM3pqOFhhNFhTOW1oTG1OLVN3RTc?oc=5",
+   "date": "Sun, 13 Dec 2026 11:00:06 GMT",
+   "vu_le": "2026-12-13T12:30:36.917028+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Intertek stock clears EU hurdle in EQT takeover - ad-hoc-news.de",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ3d2eDktRHNKTy1wVFdvVzdocVFtWWpIekNZVmhyRzg5T1lpRHExVUFETXZfQ04yZmdQZEtFT3lra2M3czdtSUQyZWRvZldBNVRkdFJCQkFicmhqekJBZl80NFJWekstT2V2VU4wODk4NktxT01IaXo4Z21sU3V6V1RGbEFIajZhSVdtaVoyM3piQ3BabkRBZjhZNTJCUGR3LV9VRmxpME5idE5mSHhN?oc=5",
+   "date": "Sun, 13 Dec 2026 12:13:57 GMT",
+   "vu_le": "2026-12-13T12:30:36.917028+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Hamilton Lane (HLNE) Stock Still Trades Below Fair Value Following 43% YTD Fall - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOXVzLS1talN4OWRhc3Budmw2amRJRnFYOHZxZmRPUlZ2UVUyU2dDTW84ekxLX3RYX0JMdzc5WUdjekVhRUROczEtTXFZMGJSTEhnX05PWERpWHhRUkZFOE5IT2RYZWhlUFZOaTdhdXlQUlBfOW5CZTV6VFRhVzkxd2oyT01nQkM0M0JTQU5aZVNSVVBwa0NIcFBZdw?oc=5",
+   "date": "Sun, 13 Dec 2026 09:07:40 GMT",
+   "vu_le": "2026-12-13T12:30:36.917028+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Skype co-founder Jaan Tallinn, Anthropic’s first big investor, calls for a halt to AI training and admits his safety bet fell short - Martin Cid Magazine",
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1lidUM4VFd4VG83NnAydkgxN0kxUFNOa000dHRvUnF2cGxKWFVrOXRxdnpDUi1GNXJ6MDNaS0JETVZnVGI5MzcxeEV6c3EtVGV1YkpQMzItNkpYc1doWExlUDkyMkQxZms3TXZ0M1ZXZ0p0RWNBTHFCM09CcEF4SWNNTkRMWlZmNURLWnU5anZmbzF5SVdDOHliSVh2RnhtMkE?oc=5",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU3BHSTFVaFNxMDlCNG1OZ01BMi16cXQwNVJIaldfT2JGT19PTDBxMkxjaWw4ZDRpbEFrQUVjaDBXeFFMV0ZqWWlKRnVOdW9URmd0N2xUZm9FR25ORFlCTTNQeVI4YWJPcEE2d0c5eC0wMWhFRy16QThsYVd6NDZHaFF3bDBrVWhOZVRB?oc=5",
    "date": "Sat, 12 Dec 2026 00:31:31 GMT",
    "vu_le": "2026-12-12T22:20:35.977228+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "MarketBeat Week in Review - 12/7 - 12/11 - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxObktra3lWbWdFSHdCN0RTZFp1SDA0aGhlRTBXTXFESUQ1ZDNobnJnTUQ3UnJEWThvaWRzenhMSzFBZ2E2QVJGRGgyRng3NTRLQ1JoMkRxWUc0UzlUMjRiREdKTzFwTlNtOHhYX0lsVEx4bmNYaEsya3RiZGhJVnhXbURvU2Mxa0ZrcEtpOUtpT1QwTkhsdzB3OEdkZXFLQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 12:14:03 GMT",
-   "vu_le": "2026-12-12T22:20:35.977228+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Une semaine de fluctuations continues des cours mondiaux de l'or. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXdFV25Kc29Gc25GdzVUaklxZUJuUTRCR19qYjd2V1RBcEpITkxNSTFQUkZPRHU4eEhwcEdGMG9ZWlZ2YWhCSnFVZGZwWlhQYmYyYVR3WlRCU0hoMWdLOTJCSENtRl9Qbk5fWDA0UGFaT0tXT1RrOTFwOEx1TTdoag?oc=5",
-   "date": "Sat, 12 Dec 2026 05:07:26 GMT",
-   "vu_le": "2026-12-12T22:10:36.131770+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "VCPlus Subsidiary Agrees to 51.002% ZMM Stake - TipRanks",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUC1hMnB3aXIxZFpnS3U4LVJlRExaRlZtbXd6b1JtVGNMaFNMdVZ6MEVaaFhOLWpKSmlsb3JqVE0yNU85YVRvRkg0amhEdDNod0ZrUDc0TXhLaEx5M2ctTV9nWk8yUDlrbWtCZmxzcU5BaVh1blJJeGNENkVCWVFvOURvNndpNUxVZ2l2NUhid2tQdTN4RTNUY0dHWU8?oc=5",
-   "date": "Sat, 12 Dec 2026 13:50:16 GMT",
-   "vu_le": "2026-12-12T22:10:36.131770+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "OpenAI sets up first mainland China subsidiary - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNdUJGdm04R1pCZHBuOFpSOHhBM2p0NUtBaVZmYU04SDlFOTNkM2U3QmRQdGRRUzlmSUQ5TnZCZDZybURhbkFscXJzQzNaN0tTZjl6NWxiVFJjbGFUSWJDRzJiZ3VXLUE3eEtFTDkyUFFBV21OZmFZT1JjM1d6RV9IRXcxaWh4NGFCZC10bjhQSXBBNVhvTGxrbDR2dTRMN1VzZGRIeHVMTWdoa25MN1hiblZJMGdwNGxRbWFGbFZUeGl0RDd5Wkk0UXlXZ2tLb3lHR2VPcVdmeTVsNTN6QUZwUEp2eXltWGJIVW56blUtSWRoc3U0VHYtT2RGWHNscVdSZ2RxLTR0ajYwa1FqTFhnanY5RkJDRmktUXNQNUEweXhadjlaeFHSAc4BQVVfeXFMT3FBMDVNdWFuek5tWWgwQjAwMWJIczAweWpvSnQ2QUVJYUZRSWVKUmRvb2FHQXM0X0VJQUZmSEQ3WU92dU9qeHZjSTJYcTRBOThyM2VzZGF1WVk5Z2ZaNXdndGhqM2MzVDdsUzluc0YyTjJ5cXpIWUpNUDJ6MGhxWERCR0o1Rk5IdFg3U05XLU9kZE1NbC05R05LUDhCYWJLQWwzdXN3clFNQTZuaC1IVzdOTVo5YUxMejFGc1lZdmdVUHdUZ0NxVUtxWFI0cmc?oc=5",
-   "date": "Sat, 12 Dec 2026 04:53:44 GMT",
-   "vu_le": "2026-12-12T22:10:36.131770+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "CIT targets AI chip packaging with ultra-flat copper technology - Chosunbiz",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TRHQxU3prQWpSNkpNNnlLc2FPbWZleW1Pa1lxdG1waW1LVnozUnVHbVhHcnhsZG1EbzVMdFRkYVZVNDdaMFRzQ3NpS21GZjExRHhscHRTT0I3Q2ZNZGxsQWhzV3p0bENPcUVySTZGZ2xwRXhmejZCZnVR0gGOAUFVX3lxTE14bnhlbDkycHJiMVBIQ3NBR0oxVnFkNGpqd3FSOTRoVGZJTDJtNzZ6QXVqMGROQlBMYTdtaWZlSm1QU1dhZWJjQVF5aUEtU0h4S1BGMGFDZ2c4LVFKSG52ckNpUHVZU1lraGRnTDBxa3FfcFpYc05rZzZhcC1fQ3ROQnJiOHhNdUNpUDNFd2c?oc=5",
-   "date": "Sat, 12 Dec 2026 21:00:00 GMT",
-   "vu_le": "2026-12-12T22:10:36.131770+00:00"
   }
  ],
  "erreurs": []
