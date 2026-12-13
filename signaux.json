@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T01:50:35.232501+00:00",
+ "mis_a_jour": "2026-12-13T02:00:37.134915+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44367.56,
+   "prix": 44431.84,
    "devise": "EUR",
-   "jour_pct": 0.42,
-   "mois_pct": -31.36,
-   "volume": 2.39988206,
-   "volume_relatif": 0.0,
+   "jour_pct": 0.56,
+   "mois_pct": -31.26,
+   "volume": 3.91675258,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bercy de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbFoxTU54MGl0OTU5MWg4V2ZZNDdMTGZkSlBZcEZlRFdLUlRNdUxDOUlNdlI4MXNJaGszSWdCcmFPY1c2dWlSZjdqRE1tRUJxSGthZlpSTS1kMnhDREQ4cDBJMjJjc2JDN0NvS0NrVS1KQlV4OS1lZVl0UkFydkJtcFZnV3V6eTV3U3lYM0pOUHFQNVFTWE9DOThLaXR6RnV2UTl4eGZDb1piZklKNngtd2tJbXp3SzRZMC1WT0xOLUdrRkJUTUM0ZmxsVEpsMDdmQmwtVDBLcmNNMl9ma3Q1RUk1VnNRNmFwR3Q0UUpReWx1UlU5TkpZRDBtOFVHcERxTjFTNmV1dFplVVkxY0VNek0xTE54QQ?oc=5",
+   "date": "Sat, 12 Dec 2026 17:34:00 GMT",
+   "vu_le": "2026-12-13T02:00:37.134915+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "No final Saudi nuclear power deal until Riyadh recognises Israel, US says - The Straits Times",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFVvYzhIQldpdzNyQXZITm0xOUJ3YzN2akw0REhmaVUycHVMN0V0Ym4zdGppcnVKZ2Nya0k1VFdkTjdHNVFfQ1VjRjlKYlExa1poVERKb2lEZ3ppdlU5UlM1WDdTUFlEcEo1M3ItUUxGU1BmNk5FX0k3b0RfaUpmalh2UHlFMUhnUTVSQ1FSLWxFS0tkU001QlJkZVA5WGxsYW54a1dxYWJfTGRiS1dGcmR5RjdOUVk2QjBz?oc=5",
+   "date": "Sat, 12 Dec 2026 16:49:00 GMT",
+   "vu_le": "2026-12-13T02:00:37.134915+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Paris entame octobre dans le rouge - Bourse Direct",
@@ -6495,20 +6509,6 @@
    "titre": "Beyond the AI trade: what emerging markets have to offer - FT Adviser",
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11S3FZSFBzZExvelhDbUp2Xy1MOHFRQXo2LW9qUUR2MEJLcmZ5U1U0cGFlSWk1dXExb3Fra1NDOER0MUJ2NzZ4R3RlWDYtUDAzU3VVQ0xTUThfdFZRTjAxaVk3aGxKLXlIaWc4Rlh1VXMzUmFPaXBFV2pB?oc=5",
    "date": "Fri, 11 Dec 2026 14:15:53 GMT",
-   "vu_le": "2026-12-12T13:20:37.460633+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "These 3 Funds (VDC, VB, and VYM) Could Be the Antidote to Another AI Stock Sell-off. Should You Invest? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQX0JCT285S2pqOWdUbFlpTVRxMlV6dXhHeFUyZDBNb0E5aVhscnh5NWIyME9MZzVJcHRIeGlkNjVyalBqS0Y0enhfc3dMeEJnNHhncnpqa3liWjBHUnlzZWNENXpKVElWV0dJQnplWk91eENZMmxvbjE1bHE1TFZ4SVlvZWFIejI3ZFdqeGJLODBnWmVtWGw0ejZaNGdicXh1ZDRuWmtDcmhEbnl4YW1kSWNreFY3V0FQX19zNUkxU0JnX3MxbERyc3hDSTc1ME9PWTd0aEhpaDAxaEVWYmRHSUR5OUZCcG02Tm1JSGdRRUc4c25XcmE2dEI4Q3JmemMzb1hGWDhJT0FjSlFxeTkwSjdn?oc=5",
-   "date": "Sat, 12 Dec 2026 11:06:58 GMT",
-   "vu_le": "2026-12-12T13:20:37.460633+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Are Investors Favoring Defensive Or Cyclical Equity Factors? - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMzc2NVpWNmVfSkhaWjJSNUt1WGxGSTlua0taS0ZBTEJWcUtBUkcyaUZsTFNSQmNJUTJXV25Bd3R2OElqZlM4T2tocVRyWUpZRkVINUJLcW51dkxyOU5IR0RoZUZVM0ljMUZzbVRVd1pTWG1tRnYtYVVoeDU0MHB6OHdHTHhqR2I0bHZPd2w3Rlg0SFQ2Zk9EYWg0M0h0emk5U0E?oc=5",
-   "date": "Sat, 12 Dec 2026 05:30:00 GMT",
    "vu_le": "2026-12-12T13:20:37.460633+00:00"
   }
  ],
