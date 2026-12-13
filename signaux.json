@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T23:40:35.786182+00:00",
+ "mis_a_jour": "2026-12-13T23:50:36.752519+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3736.64,
+   "prix": 3733.74,
    "devise": "USD",
-   "jour_pct": 0.18,
-   "mois_pct": -3.61,
+   "jour_pct": 0.1,
+   "mois_pct": -3.68,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 84.98,
+   "prix": 84.92,
    "devise": "USD",
-   "jour_pct": 0.57,
-   "mois_pct": -11.33,
+   "jour_pct": 0.5,
+   "mois_pct": -11.39,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0786,
+   "prix": 1.07869,
    "devise": "USD",
-   "jour_pct": 0.03,
-   "mois_pct": -2.43,
-   "volume": 7250,
-   "volume_relatif": 0.03,
+   "jour_pct": 0.04,
+   "mois_pct": -2.42,
+   "volume": 7708,
+   "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44248.87,
+   "prix": 44134.96,
    "devise": "EUR",
-   "jour_pct": 0.15,
-   "mois_pct": -31.55,
-   "volume": 108.35778601,
+   "jour_pct": -0.11,
+   "mois_pct": -31.72,
+   "volume": 108.56335614,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "BinDawood Holding Closes €135 Million Purchase of Bankrupt Estonian Dairy Maker E-Piim - Wisevoter",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWlpLZEZyem5fSTZKNUxXYnFLQmpsSUhZbWFtWHRhRXFrWE5CU3duazVVTnp0YzVSS3RmZXdmbXR6Qk9VeWVNZjhucUJrUUlnbUU4S0hmazVyNnRrTDU3ZXlxdXZndmtnZDhPZmJsVDNWdU9tQlc0eTFqeloyYkp6alRnZ2N5azZOZmV5VnFjRQ?oc=5",
+   "date": "Sun, 13 Dec 2026 23:41:00 GMT",
+   "vu_le": "2026-12-13T23:50:36.752519+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Hinge Health (HNGE) Could Be 21% Undervalued After Raising 2026 Revenue Outlook - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHpyQzJ5ZjJZN3REWWRkc2VwelBBRUN2aWM4dUJFM2QyTHo5SGNteWVycXdWaVByLWR0LWZpd3lVV3dxRmhRTl9ZRmxVZWFIOHNMc1ZhaVJuOTBGc09tQXhBcEY5STZlbkRKaHNUaVIxZjRpRWZKLW53N3RYaEZOcjEwYzBGakFzSVN5bjZYWU9WT2wzV0E1ZEpnTW85TDYwUExHdFgxWmFIRmZYT241MHFGMFRUZWZlYlNib1RrN2hMWVd1bHQyYUFXRdIB0AFBVV95cUxPd2tBRUJpeFN1dktWVE5IUHNtbWNydXJfUW5NWGIzOTlfSVFKUDhZQnlvekZadGNhdHE1azROZ1g0MXFLZVMwcTNmLUdOalVZWGtUX0czV1UwdFJyWi0zZ1IwYUV1RGtSTld5WjZIbjNiX0dXMGwzT3RtTUJKOW1HQi1NU1pLNlFqUWVlN1N2aGplWk51RGFoM0I3OGNmUGVTYWxUeGpyQXRLTldyZHlpN2dkZnRMNUo4VGd0cVh3RWQ5dmJxdzB4a2FUMHJKWWZa?oc=5",
+   "date": "Sun, 13 Dec 2026 15:13:16 GMT",
+   "vu_le": "2026-12-13T23:50:36.752519+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India’s US$814bil comeback faces a test - The Star",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU2ctLU02S2xnOTNhVXZmc09acWlCR1pnbl9IMXRWVUhTVy14NkM0cThoSW5zc2Q5cUxJNF9NbERaZmxSVTB6cDhoTzdoZWtXbW8yMXZOMkk2TW50ZzMyMUVaYk91MGVyaUxXQUxRVVFRSURHaW1ZVTY3RjVjaFBHSXJ6ZktCMEhDZGpQNENMN2RwZ0h1MWJRMC1veFRVUm8?oc=5",
+   "date": "Sun, 13 Dec 2026 23:44:33 GMT",
+   "vu_le": "2026-12-13T23:50:36.752519+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Minneapolis Fed President Neel Kashkari: \"If there's a bubble, it's crypto. There is no actual use case for it.\" - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXhoWEh2T3JRLW9EZXd1M2thZU1LckJNN3g1dXZTNlpZOFNLNk5TVFFSWUhNU1M1dnFZVmI0RnBPME5UdVpMRTV5cXBrLURoaTNQUWZWM1VCb2JrX1pVWlFWbDVDZ3p6Y2ItcF9aRExmdDVIS3F1MVJ4MzhMWEw4anNpYlBEMmd4VXFhRWRqZVRaMnlQaWtOVmlNSXhPNllwNVliRzNsb2pWQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 23:19:04 GMT",
+   "vu_le": "2026-12-13T23:50:36.752519+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Greater Bay Area MBAs: how Hong Kong universities bridge the region - South China Morning Post",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMEhNa1J3RnUxMkV1NUFXakp3bE0xcUlteFhrOEFERWZZZERUNzZEa2tjM2h1VkZJcHRhWVktWlgwd3ltUHRTNUdUWE5lQmUxcDBmS3RXWloxWHRPZHA5QXV5Tl9kdHdURW01dE45WU4tb2hfeXdUemdReHJ2NGhxdkFYV2hDZHZ0NGpFOHRXbVI4ckJlakVtTk9WT21YUVZyMVhDb0pWRzNJbWFUWUhWQndBZDA?oc=5",
    "date": "Sun, 13 Dec 2026 07:04:50 GMT",
    "vu_le": "2026-12-13T11:40:35.649550+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Is Near Its High. Rosenblatt Sees Another 19% - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHlqOF9LY1pRaTVGbEM0RVNuaTZwZFFhUmZweGZzUWJiOUdMV0V3WmtWUWtFSG0zWG94UlRNcHpsaFBSSXBqdkxEa0R6c2R6cjRfRlVSdWFNVHFvU3piMFRWN2t6dEVENWZLVm5sc1BMU1YxbnhfcndtbnVqdU1QeUhvU3NhcEhhYkhEb2lfbXp1ZmktclU0V2pNdGQ4U3V3TFE?oc=5",
-   "date": "Sun, 13 Dec 2026 02:36:00 GMT",
-   "vu_le": "2026-12-13T11:30:35.282789+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI Can Alter Speech in Live Broadcasts - National Review",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRk1BUkRaa1F4b1UzUlNqLVVqaVF1eU0zNDVfM1Q1U3MwNkl3ZFV1dGoxbDBFREVMZnBuS2JhREM3S2M0MTF1Mjcxd29ZMFg4clA4Zk4tOVFHdy1qRTFseG9sTWRBZmF1X3hnSmtDcFp5cG02U2hScXpCclo1enBsUEtn?oc=5",
-   "date": "Sun, 13 Dec 2026 11:00:00 GMT",
-   "vu_le": "2026-12-13T11:30:35.282789+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Huawei VP Zhang Xiwei Foresees China’s Grand AI Scale Without NVIDIA GPUs; Domestic LLMs To Jump From 1T To 10T Parameters Using Ascend Chips In 2027 - Wccftech",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeURFdUtVcDZGOFdDdWZoX3NaTVZEanNpR3pzMDR5RFhHNkFKcG50UERFYVQybnlSakJucWl5YTBkOFlibXpXYU5ZUGhxTlhMZnFHaEd0UEZuUTR0ZEFLR3g1VC13c1h0RFJSRHRidlhNMGlxczZneGRiUFozV1dzc0pObkFqVnlKMy1BV0tvNUt2VnBQNE9iWThRcWFMUzRFdENKSU1zc9IBrAFBVV95cUxQaUZVQmczRHI0Tm5sRW1lVTZzZUdVTGk1Z3NmOERibE9XMmYwMFhodC1qT0gwX3cyUEFwbU9NQ2N5QVZ6WHZ4TmotcDg2bGlqc3lndGdIdk1YOU5IcWdIWGlHSGUzUGJPdVhyU2FManpGY2hnUkpmeHJhVXVEOHlUd3d6emVxVGRrWnl3Q1BVS2dORWg5bW1tUGl6d2NjbHpycmgtYnRNc1lqVGlI?oc=5",
-   "date": "Sun, 13 Dec 2026 09:11:24 GMT",
-   "vu_le": "2026-12-13T11:30:35.282789+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Perion Network Ltd. (PERI) Receives Non-Binding Competing Proposal - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRzJpUDk1Rm9DYkppY0hxRkhBN3Y1RWd6SmRGYkk1TnJVNXJvTFdWM2lvNkZpbEFvZnlESG5MaloxYmM3cEUtWElDUFZhUGZkRzdlaGJ0TmYtc0JKa3hZVGhuU0Q2eWVvYVo3WWN1elVDR18zMjZsMGlPWjd2eGhhaWJMOG5kTzhJdVBscGZvVUw5anRRV0xOMjBvM0k4V2ZtcTlNd1UybE9TdlR1UTB5XzJJRzdKMU40V0tKbXZoYXllR00?oc=5",
-   "date": "Sun, 13 Dec 2026 11:00:00 GMT",
-   "vu_le": "2026-12-13T11:30:35.282789+00:00"
   }
  ],
  "erreurs": []
