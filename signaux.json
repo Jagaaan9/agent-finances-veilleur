@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T18:00:38.322580+00:00",
+ "mis_a_jour": "2026-12-13T18:10:35.298992+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44483.8,
+   "prix": 44472.66,
    "devise": "EUR",
-   "jour_pct": 0.68,
-   "mois_pct": -31.18,
-   "volume": 77.34350362,
+   "jour_pct": 0.66,
+   "mois_pct": -31.2,
+   "volume": 77.60340873,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites MC PUT 460 01/27 (100) (MC1M27460) - Option | FREX04170749 - Cotation EURONEXT PARIS MONEP - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOREJ0d29NbjB6Y3RLZlRtakRMOXoxenlKUE11Y2w3dHl6RWVSTkt3UlNVNkhDa2U3Y1c4R0dmbXR1MFdhOUdVUHVwQm1zbDZiVENLaExEZ0JqRjByckp5aWpCbnhMRHcyZ193aUxOSnowY3hVYUdrOU5SWkhGejh3czZ2UHJ6RzM1YzNfbk1tX3ZuMFczVTFKdUZMaWVwQ1NKdDllUXNLY0ZjM2dhZmI2Y2NnektpTGJxTUFEd0VIcUlWZlZXV1E?oc=5",
+   "date": "Sun, 13 Dec 2026 06:38:54 GMT",
+   "vu_le": "2026-12-13T18:10:35.298992+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "HK lawmaker expects more resources for innovation and AI in upcoming budget - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0xlajNrU1J0WnpoaElrLVcxczhkVG42S2E5ajVEQ1JReWR3clg2WktLSWgtbHpIZGpGaGdIRnN1eHd3Sl83Z1VUZW1yZFNDa3BzU1VzWHB3Ni1nbE9IdUc4U2ZsaFEzZ2tVOW9pQkRhV3Q4R0hodEhxM1pHVm9odGlLZG9RcWMyZXlweGUwb1oyMi1POHFaYzBIZ2RBQkE?oc=5",
+   "date": "Sun, 13 Dec 2026 10:00:21 GMT",
+   "vu_le": "2026-12-13T18:10:35.298992+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "BYD Company Limited (BYDDF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FNDVCMFpGS3VnaWNraWNnUmFnbVM0T3VaWk1yR0dWOThPMzVkeGdtZjI1RUFYSTJFaDZkSVc4SjhfZTBNUDROVWRzVGVOMHJvWERF?oc=5",
+   "date": "Sun, 13 Dec 2026 10:46:30 GMT",
+   "vu_le": "2026-12-13T18:10:35.298992+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMzU0WXFwa3FLME5qUngzaklYY3pSLTdxLUpPQjhhRm9zSGlJc2pqck1qRVdYZEpGZUF4ZkcwVUxVVUs4SHdtMEpHbzdqakoxa0VJc1laMjd2UmdJeVNBWW80ZlBRUGVZc1F2UUhiSmJTTXhQbVRYZXFhcUQ1c3hVWlBqZkZkUEs1dVJBNW1vbjAwM2ROLU1wR0ZXMlhsS2kwTi1MTm5YR0YtOUxsRE1ySjJjdlBlSTBkbExrNXdjYmVZVGNoVVgzaTc0OHVuY3FtZXF3dldPLUNkUk5QVGxzcXYyRE80N3BDOEE?oc=5",
+   "date": "Sun, 13 Dec 2026 16:58:32 GMT",
+   "vu_le": "2026-12-13T18:10:35.298992+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTWRhYjRFSzZYUldnaktzY3lySTFQcG1kU3c0RWZsZnNtZ3RaUi1GVXdnTnVseWlFT2ZYM0JVSXJ3Wk1JSFY5cGRlaThwOGpiYlAzZ3hlY251d2pWMDItZXB3RXpsdWJzN2dOUHF1ck4wN3M3NHRxY3RIdlB2NUdIeENJT2gyQ3B5SGF4MGpDNUdSUUJNZ2xlbGNPbUVLVkhSc19FWnR2MXZzMHdfWThXQlBxY2bSAbQBQVVfeXFMT01kYWI0RUs2WFJXZ2pLc2N5ckkxUHBtZFN3NEVmbGZzbWd0WlItRlV3Z051bHlpRU9mWDNCVUlyd1pNSUhWOXBkZWk4cDhqYmJQM2d4ZWNudXdqVjAyLWVwd0V6bHViczdnTlBxdXJOMDdzNzR0cWN0SHZQdjVHSHhDSU9oMkNweUhheDBqQzVHUlFCTWdsZWxjT21FS1ZIUnNfRVp0djF2czB3X1k4V0JQcWNm?oc=5",
+   "date": "Sun, 13 Dec 2026 13:42:03 GMT",
+   "vu_le": "2026-12-13T18:10:35.298992+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5",
+   "date": "Sun, 13 Dec 2026 18:00:00 GMT",
+   "vu_le": "2026-12-13T18:10:35.298992+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Nvidia’s Shift to Renting Chips Could Slow Neocloud Shakeout - The Information",
@@ -6468,51 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
    "date": "Sun, 13 Dec 2026 03:42:00 GMT",
    "vu_le": "2026-12-13T05:40:35.966878+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ADP Cours Action ADP, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PVTN6aXJJNGxMbmE2RDFEMWdiRWNzU0hZU1hxTkFGTVNCdXBPX2hDQTdSSGI2N1hmLVpwUS0zRUhlYThrbjdRVThKTHNZc2Yza2c?oc=5",
-   "date": "Sun, 13 Dec 2026 05:34:17 GMT",
-   "vu_le": "2026-12-13T05:40:35.966878+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vcmRTeE9nVWlNRVMtRTlucjdHZnVSZF9jbGllNUE4NlllQVJhaW53VW8wZURSWjJ1VU00WFJPc1phdEphdEpuQksxaVZGTlZOeVZr?oc=5",
-   "date": "Sun, 13 Dec 2026 05:34:16 GMT",
-   "vu_le": "2026-12-13T05:40:35.966878+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Dell stock falls 9% as Nvidia shifts to AI server leasing - Beinsure",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1lfdk1rT3EzZnV0cEFYNEtlZmtzREs1SXQ3Y0hfdFlfVEVhTGlqLXhGRC04d0tpT05oTEE4RkVQZzZwWnExWER4Z1dtNHNtSE8wM3FkeGp1d2l6TXgtNE1sRk9oejZNUnNSck1keDg2VFhaWEE4VDZBanF0X19la29WSnFwNTNXdDFz?oc=5",
-   "date": "Sat, 12 Dec 2026 17:01:12 GMT",
-   "vu_le": "2026-12-13T05:40:35.966878+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La dynastie de la pierre bleue creuse pour sa sixième génération - Forbes Belgique",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS0R0bFlyUTZfMzVQdzd6Z0hfLVd5eHFtZ2U3WDZZenFSM1AwczNSbm9VckFiSllHeldkcFIxa0tqN2ZvUENSanN3dlNrX1ZVaFo1LUlZcU5WQUQ1X0FBUjFCcG9Ic2ZzRlp6aEZva3g5OUpLYVBxSFlqaGVUbnUycjNBV1Frckk?oc=5",
-   "date": "Sun, 13 Dec 2026 05:13:37 GMT",
-   "vu_le": "2026-12-13T05:30:36.178153+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall St week ahead: Investors look to tech earnings after bruising week - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTlJseDNuQkNtUUFvbndCTVp1WlRwVmk3cFNLTFRTZU9aY1FfWURLNFZOZ0JocGdWaUMyUHlGNUgwYzc5RHo5cVpGeWhYSExfSDBUNU90bjdZMldYUm96QUlYMEhFNDZXUE5aTXZKMExKTGNFNVZrd1dEVGZLWGJwd2s2YW9JdWxISHBKNFphVi10QUYyU19MVDF1TkNuZWZPQUJfWlFGM1lCdzh5ZnhRWXFMeTdNcWtENlZKYmsyYXFnSmNEWWdvOUN0elFYMVltRHRv0gHYAUFVX3lxTE9sUGxSRXRYeUdoLTJBaUZlS1Q2QTViWERjS09vcjU2V2JrUzBVcGRIVjZpbHMzcW9TbGNlcEN6Y2txWFlCeGZET1BIcEdCVlBYdmtDTmtnR2FjOGROM1lmLUJVbnBxMmFOaU5yVnpEOXJUNl9rd3BaRFJyaEkxbHRoeUdPMnJUdnRUVkxsRzdaV2tNRmlmR1YycmFYdVlkQWpsdVgxM29ObGZUU21TX25HdGVMMlZ2Sk5YdW9EbHpaRkxtd0RkVlZkZDBaUkdxQnEtc2s4VjgtNw?oc=5",
-   "date": "Sun, 13 Dec 2026 04:52:41 GMT",
-   "vu_le": "2026-12-13T05:30:36.178153+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "VALNEVA Cours Action VLA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FTHkyZWhJRkFQRVVIM3R0WlhkRWR4YVZjbVp3RHFHVTZHYVJna2sxUFd2aldYR1ZlMGFibW8xRjlWbmxzeVQ1TUdLN2hONGRSaEE?oc=5",
-   "date": "Sun, 13 Dec 2026 04:50:51 GMT",
-   "vu_le": "2026-12-13T05:30:36.178153+00:00"
   }
  ],
- "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
