@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44156.24 EUR, jour 1.38 %, mois -33.78 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44186.66 EUR, jour 0.01 %, mois -31.64 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] actualites GSEI-GSAEEEIAUE 10DLD (GQEI) - Tracker | IE000DO580S2 - Cotation EURONEXT PARIS - Bourse Direct
+- [Bourse de Paris et Europe] Le traîneau du Père Noël se remplit malgré la crise du pouvoir d'achat - Bourse Direct
 - [Chine et Asie] ‘Disgraceful’ British MPs lying about Jimmy Lai, says Hong Kong - Yahoo
 - [Résultats d'entreprises] How Strong Logistics Demand Will Impact Prologis Stock Ahead Of Earnings - Yahoo Finance
 - [Petites valeurs en croissance] Top 15 Low-Price Stocks In India To Buy In December 2026 - Samco
@@ -461,8 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] 3 Dividend Stocks With Reliable Cash Flow for Uncertain Markets - Yahoo Finance
 - [Crypto] Goldman Drops Bitcoin Income ETF Filing - Briefs Finance
 - [Bourse de Paris et Europe] Wall Street : les banques s'effondrent, alors que le système fait tout pour éviter - Le Revenu
-- [Bourse de Paris et Europe] L'enseigne Relay affirme respecter "le pluralisme" après des actions de militants anti-Bolloré - Bourse Direct
-- [Bourse de Paris et Europe] L'UE va taxer le vapotage au nom de la santé publique - Bourse Direct
-- [Intelligence artificielle] Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - Yahoo Finance
-
-Sources indisponibles ce passage : 1 (exemple : actu Pays émergents: HTTP Error 429: Too Many Requests)

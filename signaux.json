@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-12T23:50:40.764077+00:00",
+ "mis_a_jour": "2026-12-13T00:00:34.842212+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44156.24,
+   "prix": 44186.66,
    "devise": "EUR",
-   "jour_pct": 1.38,
-   "mois_pct": -33.78,
-   "volume": 106.06691207,
-   "volume_relatif": 0.14,
+   "jour_pct": 0.01,
+   "mois_pct": -31.64,
+   "volume": 0.012,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3712,6 +3712,27 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
+   "date": "Sat, 12 Dec 2026 23:04:47 GMT",
+   "vu_le": "2026-12-13T00:00:34.842212+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites GSEI-GSAEEEIAUE 10DLD (GQEI) - Tracker | IE000DO580S2 - Cotation EURONEXT PARIS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcTRZdlNzU2ltenBVaUs5b05ibUU4dWt0Y0IxT2dBc0trcE1hR29sbGdDdnhmTUdvOWl0cGFkMlZzWHBCZS14RTlVMF9kbEVkSUlUTFR4YkdEWXI1eGhUekVSWGVKSXdhM0JvTElmOS1iWU4xMmgwZEpCM1lOZ2ZUUzc1VmJVYVVxU2J4SmY1M0ZTaVE2dmQzVTFYRFhRdS1JbmRuNzFFLXBYWG14RjFwTE1n?oc=5",
+   "date": "Sat, 12 Dec 2026 22:04:14 GMT",
+   "vu_le": "2026-12-13T00:00:34.842212+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le traîneau du Père Noël se remplit malgré la crise du pouvoir d'achat - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORTU4eFQxVjRncjlUS3g4MTZNeUQ0SHJqaHVXdjFaTnQ1V0JBUkt6S0QwQkdkQm9rN1hQS1ZXdkJ4WENMdWJTSndORW9XT1dEUThQWURRZ2Z5RVo1R2puQU1mZ2dBcmNXblViQkx6ZEdZbmNCOGZ0NUYxOWJvTHpvaDN3M2tDUHdyUVdNaE1oNjBnbV84M1ZxUS1BamJQLTdRSTg2c21jTTBBMmZYaHRSRDlSZlYtZnFuRGc1eFl4SzhNQlZDc0VSUFdKX3p6SG9YV0RLdDF6NGkzY1VfR0xucTVnek1VS2ptOGZPWXJ3aU9WMmNXQmlFREd0Z1FxQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 17:34:00 GMT",
+   "vu_le": "2026-12-13T00:00:34.842212+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "‘Disgraceful’ British MPs lying about Jimmy Lai, says Hong Kong - Yahoo",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONDdMUndGTmlvNUVTMUJjcXpTN25RVGs5ZjhURGpzaGxsY0RVT2ZZdHVrWTRTb3VxN0hodzBrOS1MemdJNFBuMmFZYThpaGNHUXFsSWtVeFFKRHI5R2RiNWdHTFVHZ2ZjcWRFemVFby1Hcl9zdlVIMUg4OWZpb0RycFhaTXA0TWI2dWYtam1GSHdpUU1tMnVv?oc=5",
@@ -6489,30 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZHpocEFyVGdKZ25SRktmUjlsSWI0UzlfMXZ3WUlNakFVcUJnMUhtOG1nME5qVVcxM3FzbTlNS1hoaXYtTUFJT1doc1RfcTNwODJuRDlxTjZzaU5RSkx3QWQ4SUswTWdraml6TWFFQXB2MF8zMkVHSFBaYzM4MW1UXw?oc=5",
    "date": "Sat, 12 Dec 2026 11:30:40 GMT",
    "vu_le": "2026-12-12T11:40:37.315843+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Daily Digest: Anthropic co-founder Tom Brown donates stock as company raises 'catastrophic' AI risk assessment - The Business Journals",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTExWRFBxTkpFSHVqS3VnSFNsUWpBWFRDbnFKNXdGZUF4a28xbnh1Q3NQUWZKeWprM1pSdzlWcTgwcmF5NkRmNVlBbUJZclp0amRRTF9kOG5uWTZoOUZab0RhbEdPYjJ1bVA2VmlwODZwQXdPYjN5VmxMZmNjYVZNeVFRNmM2Q1h6RDE0S0dteTd6R0lSUVZqd09PV083OXd6UXQwV0tLbEhTUmlkV1RleUVNZkEwVWhYMGdCSWxB?oc=5",
-   "date": "Fri, 11 Dec 2026 22:22:00 GMT",
-   "vu_le": "2026-12-12T11:30:36.236542+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Oil prices plunge as US House votes to curb Iran war, Netanyahu ousted - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcEFYLUN6akJmYjAtSC1FSDNsX05OaVZtblZDNktYT3J4NGVXMndibmR1NEhVZHE1clBNY2FXdXluc1dGaHNEaUFHREtjRVZjenFDN2s3MkJqYlQ0X1piRnJxd3o1RS1tS0dkYzY4cjI2YXN5ckxvNm5QTmU5Szhjekd1blAyYjVrdEhSMEF6M3FyZEpRRGpGdjNraXpHcEk?oc=5",
-   "date": "Fri, 11 Dec 2026 21:24:46 GMT",
-   "vu_le": "2026-12-12T11:30:36.236542+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVpVZHQzRzBTLWpjSDBOUl9wNFZSZlBoZFhfM0FUY0xaRmdGb0s2bUhFS1R2a3QwdDlzcDE3VlN0Y1BuZ19IMUJDbXliN2lEQ3EzV2VOSnd5WUlGblpfY3pNVHFWUjM1NEw4dzBCQ0tJcEZFRThyYWNJUTBVUkFiXzZVekdjdzNvZVM2bDExek85dHN2djN5cDlmc2lVUU1CdjNUTmxR?oc=5",
-   "date": "Sat, 12 Dec 2026 11:18:01 GMT",
-   "vu_le": "2026-12-12T11:30:36.236542+00:00"
   }
  ],
- "erreurs": [
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
