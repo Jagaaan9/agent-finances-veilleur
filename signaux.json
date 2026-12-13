@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T01:10:35.068933+00:00",
+ "mis_a_jour": "2026-12-13T01:20:42.091588+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44283.48,
+   "prix": 44306.63,
    "devise": "EUR",
-   "jour_pct": 0.23,
-   "mois_pct": -31.49,
-   "volume": 1.51701736,
+   "jour_pct": 0.28,
+   "mois_pct": -31.46,
+   "volume": 2.19749917,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic : entrée prévue au Nasdaq-100 le 21 décembre - NeoTeo",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXN0NVVwdlJES0FlQk9jRzFqeUc1NS0yTW5kVzBmQ1BZYThvQUFkSHFWT1lRWUpEdU9QVXJ0NnRsWEdzYnJ5SVhmUmgtOUpIQlF2d2JxMU1fR1lWdThPdF9Rd21IeE9YbU1jcW5oTEdHckJSVElkQ2IzaERESFZyX29rTkw4YXpJU3otOUJIb1R1R0xfeWNnSUMxcw?oc=5",
+   "date": "Sun, 13 Dec 2026 01:06:33 GMT",
+   "vu_le": "2026-12-13T01:20:42.091588+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Barclays’ $300 Target Says Credo’s 71% Selloff Went Too Far - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZzEtaWdaWjJuVElOdkcxZmdobDNUUFBzeVZROGdEOWtQZkZpbE15SEFBZ3Q4d2xZSzlsYUpFTFlfTWlGRUQzUkd4OERwc3BVSVgyb2dBd08tcFlQUUNvemxvUE1TOWxHM3l6Szh6d0dnZ1pFZFlKeWszc1lKQ0FmRWRKakRNY0xxZER3NFMzTkgxa2JWV1VnclI5VQ?oc=5",
+   "date": "Sat, 12 Dec 2026 15:51:08 GMT",
+   "vu_le": "2026-12-13T01:20:42.091588+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Agenda du jour - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTE4clk1STJVREk0cDJhMXlLWEM4M2pkS2kzQ2lVUEpocVYzOWNGS1gydjJHemstNk82STItTE5FRnBjUkp4RnhUTmNsZHJCLWpBZ3RBNGhpUUdKYUNMQ1NEQUR5Y0xPZGRHbF9DS0ZrbEJGWWIxZnhYZlRjd1FQa3hpdm85eUxQOS1MeGlKVnppSG1OT0F4ak9QMFB5b0VPWTV0ZFQyUTdBaW9yTXk5ZkFjTWxLckVzNWhKdQ?oc=5",
@@ -6496,20 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSDdvaTVGSkNvdmc0cUYxTEhodU9mN3FteFM2Tk1zcG1VeFY3T0tvU1V5aTNCM3NRbHdHSFN1d2I0NGwwQkxGSHB5WU52Rnd2SDVZVWlxbWtjMmpnbTFURUVKZ29Vd1ZfOHAteWJMdVRIemZ6Z1BNQThQbXlCOFh0WQ?oc=5",
    "date": "Sat, 12 Dec 2026 12:07:00 GMT",
    "vu_le": "2026-12-12T12:50:36.663285+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: Anthropic Will Become a $3 Trillion Company in 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcXFVQUdlTzcxc3IwNHFZUHl6OTF4NVdKbFU4NU5yYThYbUhKaHVKN3RibUpJN1Fyejlqa0d4TDVEcVJpaGkwMjZRQkJiSVpfMXFEN0g4eWR6UHZiR2twTjc5VDNwZi0wUENWaWl0LWcybGVLdXIteTdodFVfZkctWmg5eWZTWlNkR3E0UFdkVi1kMm01bTZBMk5pOFRsZFFfYWpQSUN3?oc=5",
-   "date": "Fri, 11 Dec 2026 15:51:01 GMT",
-   "vu_le": "2026-12-12T12:40:35.315284+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmx5S3V3VkJISDlmUTg0MzNoZk12aWZfckw3OGU2MnZNQUZEcElOTW5CWXVHazYyczhGc3pEMmF6YzhPUUxCTmhLcUhzUGczMzh2RFd1QjlRTlByYUdtSzlfd3h4RFIwck5FdmdZTTlMbTlzd3BPS3cyLUFhUjF1MEQwU3lSOGgtVUtpLWU2QmpNS0xHS0RCRFVDOXlWQ0FVN2I0aWdyQ0Z3LUZVbXZEUURzSVhUQTZKeGoyQVlPZk9XTk44SmtXQXpkUVUtcU1kSVZqN0FUZ2V6VWxRZS0wOUphd0E?oc=5",
-   "date": "Sat, 12 Dec 2026 12:26:50 GMT",
-   "vu_le": "2026-12-12T12:40:35.315284+00:00"
   }
  ],
  "erreurs": []

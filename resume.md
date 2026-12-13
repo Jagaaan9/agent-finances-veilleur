@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44283.48 EUR, jour 0.23 %, mois -31.49 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44306.63 EUR, jour 0.28 %, mois -31.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,8 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic : entrée prévue au Nasdaq-100 le 21 décembre - NeoTeo
+- [Marchés mondiaux] Barclays’ $300 Target Says Credo’s 71% Selloff Went Too Far - Yahoo Finance
 - [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
 - [Chine et Asie] Editorial | Drug regulation milestone advances Hong Kong’s hi-tech growth - South China Morning Post
 - [Crypto] XRP price at Dec 12, 2026 at 9pm EST Crypto Prediction Market - Robinhood
@@ -462,5 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 12, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Can Tron and Solana Benefit From Ethereum’s Shrinking Stablecoin Market Share? - 24/7 Wall St.
 - [Anthropic (FR)] Selon Kaplan, d’Anthropic, l’IA sera à l’origine de presque toutes les grandes découvertes scientifiques d’ici 2027 - news.lavx.hu
-- [Bourse de Paris et Europe] ABB envisage une introduction en Bourse de sa robotique face au blocage chinois du rachat par SoftBank - Bourse Direct
-- [Rachats et fusions] Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail
