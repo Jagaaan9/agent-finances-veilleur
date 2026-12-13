@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T20:50:35.619918+00:00",
+ "mis_a_jour": "2026-12-13T21:00:35.030024+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44497.61,
+   "prix": 44424.46,
    "devise": "EUR",
-   "jour_pct": 0.71,
-   "mois_pct": -31.16,
-   "volume": 85.97652154,
+   "jour_pct": 0.55,
+   "mois_pct": -31.27,
+   "volume": 86.72359385,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Should You Buy Nvidia Stock After A $2.8 Trillion Wipeout? AI Giant Sinks To 2026 Low At 2008-Level Valuation - International Business Times Australia",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeHVvQUdOcmZqSmFXekRwVkI5ZHhmVWFOMklRZVNFR1hfaC1oN3I4cmJVWkltRG1SejZjVVBLV2xBSy1KSnJTM1ZwUUpJT3F1a21oMnJSNnBjVVZZYXA2eko1Mkk5a18wTC1Hbkp3cXlDV0lUSkEyZzVxWkRzZ3k3cg?oc=5",
+   "date": "Sun, 13 Dec 2026 13:48:27 GMT",
+   "vu_le": "2026-12-13T21:00:35.030024+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Budget UE: Le Pen réaffirme que Macron \"n'a plus la légitimité\" pour signer un accord - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNSC1JaVFKSDNCU0ZndTQwdF8zd0hwbzBKN0pZTnJEWkdGVkx6S1JEaXVLZG05THpyQ3pCMk5RaVN3UUYwMUJDYUlfV01qMkJjME1MTTlLcTdUdG0wVVNYazVRTVE1eHhUR0NiS3NWRlVPMmhKRWt5U2pneDdHcmN4VzN3QXNOU2VPRHBKVkp4QVRmbWR2ZjRRYVZuWTh2MmhmbUVBdmlfZnFVcjF5SEhyb1dVdlhmZWZqbjk3VGxXb3NzRjdiYzl5RUpxQXBWZW5oUEpMakh1X3A0ekdFLXJkT1dPMXFYdlRLUmZIXzlrRVBWcEFaSF9BSlNDaWl3aklUTVRGZWpRN3lHS0lTT01QYjdBRlByVGNN?oc=5",
+   "date": "Sun, 13 Dec 2026 18:16:00 GMT",
+   "vu_le": "2026-12-13T21:00:35.030024+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Vol habité: à Rome, l'Europe amorce le financement de son autonomie - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdU0zdHV3emJtcVF4V25BV1NfcnZRQlBqbW1HbEpkWEhoOVpRVE81N0ZCYl9PNi0zUU92QnRjbEhTT1NIWHRiV2dfMWdiNjZaUnhTREhWaFExejNhenlTeHhxdW4xb3VPMzRQVkNxMTNCRUpMRnBoTDQycWw3TkxxeE5JdTkwRkQ2QjN4RGNxUjk2LW9HNWwyU3lJcFVMZnYxTnlJYm94R2ZXUFFyNHFDb0M5d09VYm90ZHRwZUUzZXJHT1pMYWNQSkk5R0pNX0FDdjZzUFJ0NkJxTHfSAeABQVVfeXFMTVdQdk1Xd0gtT1hsNzdmdy1tM1FEcGJnWERTWmluMXdxOHNFOE85N19Xak1UMUtaQ0kxMzM1UzIxeHFVUlN5VFBmMlBxYUlaTVZrQ01TQjJwYU9BaEhhVjFycl9wU1ptaGRsNHNod0R0YzFQOFhIeHpzNThHdVR0N280RHd2TlZZZTJLODdzSk5YV1R1bnhLX3pZdENUb3U0UjNVdzNMRDlOUEptMldObGg4MDEwSFM5T0R1WTZyTG9CNFRJaWtCSVJiS3FHTk40TTVJMGhLZEpwbUhac043TTA?oc=5",
+   "date": "Sun, 13 Dec 2026 18:10:43 GMT",
+   "vu_le": "2026-12-13T21:00:35.030024+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Panorama de l'économie mondiale: la Fed laisse entrevoir de nouvelles hausses des taux d'intérêt en 2027 - Business AM",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTk9EVHJLMFhXbWR4TDk4N0dLUERSalRZUjFNMjRaNzVGQzhLbXZNbFF3d0d3TEhPcGVNa3RnTmVsSkZNR29VZUluMHZMTU9tcXV5Rk0tSDdqelU3dUJkR2RpbjdXQ3l3dm8wQ3V4eEZtMFBSMWNrWkhnMG1xZUVOTE5CcDBoMEZvcXJyVmt6Q0h5aktrMmRraTBya0JRenc0SVctcGZkRlBmX182ckVsdktoc2xwLTA5SEFqcjc1b2NBOEttX3c?oc=5",
+   "date": "Sun, 13 Dec 2026 20:47:00 GMT",
+   "vu_le": "2026-12-13T21:00:35.030024+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PM Narendra Modi arrives in Miami for G20 meeting, Trump tete-a-tete also on cards - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQnBFdi1kVHNQRGVfLWN1VUdpMldqMm9GcFpjc2lFT1piOG1OOE9salg1cU1ESlZrVzdnbFFFb2R0aVZuVVFjcTN4OTJVR1JrQ2UwOGViZDJsUm50V3BWRUZwTlB5b0lsd3Qxdzl2TmRUUzJoU0NPbEVULXZxTXdJM1FlclBaVkt3NUUtV0JoQTExRmE0emtZUkVXLTlLa0RPbnJOSGF3THVDdjh5S0RXbkJBTDdNd19mM0RFaHBGd0lOejZONkh1dzFn0gHKAUFVX3lxTE9CcEV2LWRUc1BEZV8tY3VVR2kyV2oyb0ZwWmNzaUVPWmI4bU44T2xqWDVxTURKVmtXN2dsUUVvZHRpVm5VUWNxM3g5MlVHUmtDZTA4ZWJkMmxSbnRXcFZFRnBOUHlvSWx3dDF3OXZOZFRTMmhTQ09sRVQtdnFNd0kzUWVyUFpWS3c1RS1XQmhBMTFGYTR6a1lSRVctOUtrRE9uck5IYXdMdUN2OHlLRFduQkFMN013X2YzREVocEZ3SU56Nk42SHV3MWc?oc=5",
+   "date": "Sun, 13 Dec 2026 19:10:32 GMT",
+   "vu_le": "2026-12-13T21:00:35.030024+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Zscaler Files Merger Notice With SEC as CrowdStrike Deal Valued Near $44 Billion - Wisevoter",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxObVVRdTJQNjNVUnh6a2g2MmtxVnJ5NnppdGIzWEU5TXB4RllKZ3NSdi1mY09HUEFNX2hMY0tpaTJhQWVndHJpRkUxcTh4U084QS1yOVB3RmJNczk4NDh5NzhlV1FjZVpXSmhkZU1YVTQwZEszc2hVc05ZampfdGo1VVdSc3hxZnVXZEpOMUNqcVJZWnBBNUZSOFBrRmU5ZXFZVDRPdmlFUWFNVmZwYURhWWd2WUJfZWlNZHdLWmpRTTAyaDhHQWlpdGV1aGFVZU9QOXNYazkyQkVGV1h3SHFTQnVqYlROMVdKVFpINmhLTlhRRGFKdWljRDZGSk5adEI1eE11czBoR2h0UUJXNGVpYjZtTENvTUtOTWZvczY2TzU0NGJnVTNJckQwaUdJRkFT?oc=5",
    "date": "Sat, 12 Dec 2026 16:09:15 GMT",
    "vu_le": "2026-12-13T08:50:35.766664+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La \"robe de la vengeance\" de Diana acquise par un musée chilien - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWGY2VUlrNnBhUER3azhER09rR1BoUzBDMWs0dGZzTlR0MXJKN1ZpV1BxU210bTR2Yjc4NEM1akpTRDBrY3FOMklZcGlZaWE5SGFaZFZWSXE3aURaeE1XNm1mNFZNWDMzWkhNZXNkVVN5SW1UUy1lYmpxYkRRbnVzV2ZJQjQwbTFOV1NzRmo4Qll0M1YtRVF6cnpUOFdHdVAtdEZsdXJyRVZwLURCZVRFWFNJczBaUTVZdTcxLUYzdVItWnRjQk9mbUxTYlZZMnZ1cS1Mc3hZWHhNQmtmY1g3cG95MWg1dEVvTGRYUi0wN0tITE5SOFExOGhCb1U?oc=5",
-   "date": "Sun, 13 Dec 2026 03:24:00 GMT",
-   "vu_le": "2026-12-13T08:40:36.366231+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Retry tax: the real economics of cheap Chinese AI video generators - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdGYxaDk0X05QY1N3R2U1M0p5R1JQa3JhcUthVDhselVYODBIY2RISXpEX21NNnFHN1VuOUszX0hmXzVHZlhZNHU2Yy1POWNDZzRTVDcyb2x0YTRkaS1tZXVjQzExanIycWZXUkItdC1QVTMzanNtbWxFZE1VTUw2aTVFcDB2b3VtZFZIOFAtMTZ6V0huVUxoeXVrYmc2RHBzWm9JbkhQeUtkUXZDakdRNl9OY3pYNXJJS2NpUjk1QdIBvwFBVV95cUxPdGYxaDk0X05QY1N3R2U1M0p5R1JQa3JhcUthVDhselVYODBIY2RISXpEX21NNnFHN1VuOUszX0hmXzVHZlhZNHU2Yy1POWNDZzRTVDcyb2x0YTRkaS1tZXVjQzExanIycWZXUkItdC1QVTMzanNtbWxFZE1VTUw2aTVFcDB2b3VtZFZIOFAtMTZ6V0huVUxoeXVrYmc2RHBzWm9JbkhQeUtkUXZDakdRNl9OY3pYNXJJS2NpUjk1QQ?oc=5",
-   "date": "Sun, 13 Dec 2026 06:00:09 GMT",
-   "vu_le": "2026-12-13T08:40:36.366231+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "India's $814 billion stock market comeback faces a bigger test in 2027 - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM0o4cE1ZZHdOeWMweVpxSktaTmlqaTFlb2FPSmExOWx0N3pRWmplcjUtYXVEcUdrbVdKbHBfN2sxU0RkOVQwNnhLUVRpX1E0VDZUdWVuN2RidHc5X0ZCLUplVThMWVB0SnRMcmNDSkMyVm9INVZ0TXROd19fUlZ2QVBWLXhwNF9UdmprdXFQS2FrUTZXcnlIbEZKN1lHN3JQeTRhd19mYm9ZSWVkSUo5MS1QbGFaZjNPZXRaaGx1TGwwazZzRE10NUJzSmjSAdIBQVVfeXFMTldITzZwcDNHcUF4TjllZjBIS2x5T3lUWHlkUDJ0ME9FWGtla2wwalRwdl9jbFlDcjNqVkdlNlRRSnJjV3NyT2JkWVNYQTNrbWRqR2ZWdS1NTHFGcHRqS0l3dm1VdjZEcUtxNHJld0VRX1M1R215OTJiOVBwVjVpczR0MlVUQVpxWUdublhlaGppdkNwQ0ZvY0ZuZHRCN0ZUZ0hZUFJhb0tocURfTXJDS3dtdkt1LUd1MzhIU2dXVWl2dG9xdlhiWHpuY0NvNS0yOGJ3?oc=5",
-   "date": "Sun, 13 Dec 2026 05:22:54 GMT",
-   "vu_le": "2026-12-13T08:40:36.366231+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Leonardo DRS, Inc. (DRS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fdllEQzJpRDFOTktJOHhzZzh6dXQtcjJodmdfQWxvNTF5X1BtNkxlcmxwcEtEYTByWkdMUXZ6Q2o3TWFKOWJTYnAxZWZuT3l6?oc=5",
-   "date": "Sun, 13 Dec 2026 02:33:51 GMT",
-   "vu_le": "2026-12-13T08:40:36.366231+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56Z3BrMHlxcE1yTmxBVHhrTGVLOW1zaVpOSDhCUkc4VzctdVVYcmtGWXdjMmc0dGNMbnU1djJuSzJneG5XZmdQZDB5U0VrOXN6SEJIOXRLY0MtSHZnQnJ1aW8wNkczZ2RMOXc0YlJSeVo?oc=5",
-   "date": "Sun, 13 Dec 2026 06:27:22 GMT",
-   "vu_le": "2026-12-13T08:40:36.366231+00:00"
   }
  ],
  "erreurs": []
