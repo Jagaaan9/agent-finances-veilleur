@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45000.73 EUR, jour 1.85 %, mois -30.38 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45072 EUR, jour 2.01 %, mois -30.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool
+- [Banques centrales et taux] Barkin : alerte inflation, Goolsbee pro-hausse des taux | 12 déc. 2026 - www.tmgm.com
+- [Crypto] Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future - Yahoo Finance
 - [Bourse de Paris et Europe] actualites STMPA CALL 51 12/26 (100) (ST4L2651) - Option | FREX04087620 - Cotation EURONEXT PARIS MONEP - Bourse Direct
 - [Chine et Asie] Chan: HK Budget public consultation launched - chinadailyhk
 - [Défense, énergie, matières premières] Hochschild Mining And 2 Other British Quality Stocks - Yahoo Finance
@@ -455,7 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Les experts prévoient des surprises sur le prix de l'or pour la semaine du 14 au 18 décembre - Laodong.vn
 - [Chine et Asie] Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right? - Yahoo Finance
 - [Crypto] Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - Nasdaq
-- [Anthropic] OpenAI targets IPO in 2027 - jawlah.co
-- [Anthropic (FR)] Forum SpaceX (SPCX) | Commentaires et discussions sur l'action Space Exploration Technologies Corp - Investing.com France
-- [Bourse de Paris et Europe] "On ne fera pas notre quota" : les producteurs de lait en souffrance après un été caniculaire - Bourse Direct
-- [Chine et Asie] World Squash Team Championships 202
+- [Anthropi

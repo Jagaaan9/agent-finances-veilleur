@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T07:30:37.673281+00:00",
+ "mis_a_jour": "2026-12-13T07:40:41.399000+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45000.73,
+   "prix": 45072,
    "devise": "EUR",
-   "jour_pct": 1.85,
-   "mois_pct": -30.38,
-   "volume": 27.42825611,
+   "jour_pct": 2.01,
+   "mois_pct": -30.27,
+   "volume": 27.89215598,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBxcUk5MnVENTBOSkFxSTJUb1llXzhzbWtUVExKNkduRVhLUmNaN2F3WVZxQXpyeWZUT2RaZVdoWE4wMnJ0SmF4SDYtaDQyRThVeTB4YUxxVldULW9fV25QSlo3MEY3c18zSVlvU0VnTDdzdEFFSGdvcDNzZThDZ3J5T3h4ekMyR00tTkdhclotWWVUcTRzQ05Ua2F2YnVFTEJfWTNoNWNYVG9waDFFOVZFTk5vOTJGOVpHLUw0dlFBb20yWFh1c2lSckdhbXRwV0E?oc=5",
+   "date": "Sun, 13 Dec 2026 07:27:01 GMT",
+   "vu_le": "2026-12-13T07:40:41.399000+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Barkin : alerte inflation, Goolsbee pro-hausse des taux | 12 déc. 2026 - www.tmgm.com",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oMUxzdnFIRW9ILTEzRUhDMjkzcTNYNUVnQU9Dd2dZVVVnODR1cU8wSjd5ai1WaUlmZzZFeGNfS3c3NjZzUmZBeENFamN1bno2MG5hdV8xZk45WVczNVJReU02S3VLNlhNYUw0eFY5R3NIQ282M3QtLWRvZmg?oc=5",
+   "date": "Sun, 13 Dec 2026 07:37:55 GMT",
+   "vu_le": "2026-12-13T07:40:41.399000+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWRvUlkzYTZXSlpDYUdDZ2I2aE53UDR6OFF5UU9YUTlON3JQTHJuLUl5Y21iU2QtbHZmR3JuVlpTTFlfTVQ0WEVXOU1lX2hyWHd2VDZVdUFqUVhzT290ZGR3TlFqY1l6R2k5RmVOY2U2UjJsV0NXWXQyeWNOZnJpLXVHbWdLVHNWM0JYaEo0UllGN2xzVWNiSGFyaW8yUQ?oc=5",
+   "date": "Sun, 13 Dec 2026 06:07:00 GMT",
+   "vu_le": "2026-12-13T07:40:41.399000+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "actualites STMPA CALL 51 12/26 (100) (ST4L2651) - Option | FREX04087620 - Cotation EURONEXT PARIS MONEP - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUG42a2pVVWtKbTRtam5ObFVyRHk5eDh5eU9IMGt6eXdnck1jTUdpU09mM0JFRldkV09xckxycDhDNWhaWEkyTHlGeXFrSGlDWTdfOUlGVl9jWFlqX3g5eEFKR1YwX2paZDgxSHp5YmxXRW5GOVVRSGpOZzlZZDNpZFVHc0hNbUFqd2VKNzdoWmVzQ0Q2MTNkc1I3S1poYkpuLTZfb3FsQTBPOHJhYlBzeTNtN213T2hrSm1jY3JvMzlZaGwwelpVWA?oc=5",
@@ -6489,28 +6510,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLWx2UHJERzF4cm5XX2VlSS1TNzFCajF1TEFKLVg2Mjdra2c5dkdRTDZ6R0JIZXJaOHlIOFZZaTA3eUduQTA2N2MwczR3bWljQW9EcVJRNWZnZUFGN1hkWlZ1bHVYWFAtcG10c1Y5ZnI1amd6clpZODhBRV95aWticjN3Z0ctSlVnX0ZLNzl4ZW1neDZ4SVhtMy1McUJvZkxYVEw4anQyVkFiN21WeS14S2tOWnY4Vy1r?oc=5",
    "date": "Sat, 12 Dec 2026 17:00:02 GMT",
    "vu_le": "2026-12-12T18:10:36.676398+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 12, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnN1QlVGem15eHp4cWQtQnN6dklsbkxjbmgyMjliT3lUd01EdS1PVi1PNFFVUkdCeGh3MjlobWlWSU84dHhuNkJrTFNXSlEwWEFwdkNfVjFyRWxvVEpVeGlhWFJ5XzRDTGg1SzBRcFVXc2xiRE0ya1Q5VDEwYTNod3pBaEJhZEphQ3VWLWhNRHlxbFFaZEp4bjVaWVBZRGE1eFpZWjFOWFhlaVZBZlE?oc=5",
-   "date": "Sat, 12 Dec 2026 18:06:03 GMT",
-   "vu_le": "2026-12-12T18:10:36.676398+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 12, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVzRyaWwxR2ZnTTNkVEVyTDNzMXN3MUw2MHlMLXc5NXk5Yk9jU1Q1VUk4c2pyZmRuQ1lqQzRFMW1aVG5zQmo5eThaQ0dKUHQyMXlsaF9EN3Rpd1NOUWlKVWdaR0xYR1BjNVI4azVULXN2UThjR0NTTEFtcVg0bEF5STZQWmo2cVhYa3p5UkVIQXVkMTJGTV90UU9QS1lxYWh0VzZPUE1RSVZMenBqVWdSOGw5OW0?oc=5",
-   "date": "Sat, 12 Dec 2026 18:08:03 GMT",
-   "vu_le": "2026-12-12T18:10:36.676398+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La présidentielle, une élection toujours compliquée pour les Ecologistes - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcFR5RjVSV0pPbkh3V0czbmVrcXNHZVRKRGcxei1TUUhKRjU3YmZQaFZmZlRFNTRzTElYakNQNzFmc3RUcnpkM3VnVDdJdjR1WlZQQkJsQ2UyU3ZuWi1lVnlNVm5kd2t1XzE5TU5rTnBLQ0FRTjd2TEVFbno4ajNLX3BWYnl2cHJ1aGNDNmhLUENXU1YxcmVMOEZiMkRVNXJVcVdGcjJJU2hfS2R4SVZuMVFVeW01cTd0MS1hNlZkeFR6VWs1TnZaTlNnVTZTbUxwOWFLbk1Pcms1REFxRC14dG1xYTdXTDM0OWhPTU5CTWt5ZGtIYkV5b2VYbkFLaGha?oc=5",
-   "date": "Sat, 12 Dec 2026 13:48:00 GMT",
-   "vu_le": "2026-12-12T18:00:35.207597+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
