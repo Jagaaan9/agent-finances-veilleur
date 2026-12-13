@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T19:40:40.011053+00:00",
+ "mis_a_jour": "2026-12-13T19:50:36.824455+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44483.31,
+   "prix": 44465.17,
    "devise": "EUR",
-   "jour_pct": 0.68,
-   "mois_pct": -31.18,
-   "volume": 81.58162157,
+   "jour_pct": 0.64,
+   "mois_pct": -31.21,
+   "volume": 81.91565939,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,62 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic CEO: AI is unpredictable, industry leaders must focus on safety - Ticker News",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnAwLVZFV3duek5BQkhPWXhDTGZYLWd6aHd0YVEwZjRXWkUyeU4xRzVCTnlsWHRfazVMWFhRZDJkTTJ6OGZncDhYTjB4WEdhOEhCLUtDamN0a0xUR0EtTmR3c3dzaUdacjRreEd6TVY3dk51SG5qYUJucWtPWmp5Qlo5QjlZeFRiRmx0eFBHUlIwTVdpQXc?oc=5",
+   "date": "Sun, 13 Dec 2026 19:31:35 GMT",
+   "vu_le": "2026-12-13T19:50:36.824455+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Istanbul-listed Vakifbank rolls syndicated loan, introduces Chinese yuan tranche - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZF9IMnBsWG03V0ZxVXJEeUVaWkRLbnZjZVpGZldROFNHcElxYzZKeWN3akowNFZ1dEswV3VjWG50WFExQ3UwenFoeHBUZHoxZTVPWXhTRUxxZkJJSUtDSWN2amgtdW9hQXczOWtqX1lsUW9mOEgzRzM4bkRCMS1UZXRldWV0akE0SVpfZ2N1REpaWGpjbVVCbFN5WVgxbXVpRDlmNDkxLUtWT0o5cG1rMQ?oc=5",
+   "date": "Sun, 13 Dec 2026 19:21:15 GMT",
+   "vu_le": "2026-12-13T19:50:36.824455+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 13, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSXdHRmE5OGtzaTRrOTE0U2hpTjdkbEUxZG91c3o5a2YtUGhtbHhBaElVWFFiaHhFSnZnb2NjMTEyZ1pPcE9PMHNBZFAwUUh1MDk1aFRQcVdHckdscFJMMXhPVG9takNzc1JMQWFWaC15RWE1VkFoeWZKQTgteEt4YTAwdDZJa2V1Zk5ta1NKaElsOHljakVmZWFQZmE1NUdTUkxWYmp1Z3FZaGp5Ni1GYlpZMkg?oc=5",
+   "date": "Sun, 13 Dec 2026 18:05:57 GMT",
+   "vu_le": "2026-12-13T19:50:36.824455+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "If bitcoin's (BTC) cryptography is at risk, so is your bank's - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTG13MGR2dmxYT2p3emZIbE5MNnJPcUJsT2g1RmkzWExNcjhuN1h4RzhPTWgtRU1UYnp2aXV1b2l6U2lOeG4telhuWEhoTnk1RmQ2M2l3U3hxalRfYjlNUWJDR1Zva0FUU1JtcmJocnpYXzQ5N1lZR0lXXzBwWlRQU2pmWm14Q0xGeElTdHZpWXQzby0yV1Y4OVZ1cHNQQ3p4QzhsQ0kyQ1JROEFHd0Fib3BVSWxpaDVrR2JiWDRjZDBwV2tkZjZwcg?oc=5",
+   "date": "Sun, 13 Dec 2026 17:35:40 GMT",
+   "vu_le": "2026-12-13T19:50:36.824455+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Is AU79 Crypto? Gold-Themed Solana Token Falls 13% - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY2FZX0drVGlPaE9jZ3lSbzJOYXpZd3dwWTNqUGFPTXdYUWhXenBob1lPQjY1SllndXI3RG9GV1BENHQ1b2JyMnNrZEQzckVWUWpKbnhwTXpOTGJtalpUQmc0U2xsdmZCSEtlbXdHb0lxWjRkX2JfMk5GTmhPY1QzUTFNSEU0c3JyT3NYQlcwV1Ita0pHSDBBSUhwSFR4Z0E?oc=5",
+   "date": "Sun, 13 Dec 2026 19:39:20 GMT",
+   "vu_le": "2026-12-13T19:50:36.824455+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Best Web3 Wallets 2027: Top Crypto Wallets for DeFi - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeU9mZ0tNcUdYYjJzLUhHTHNwVXJiSmtlcGx6WUJhU0RGLXlEb0dSeUVERHRJODMxTHFKVkRNOWpNQWNhclJwWWkxTHY5MUVQMFNhMnpNc3VRT00tbTRyMy01Uk42cG1BZE12b0tDUEpVZTVpSTRlTHJ2cDRzbVpNZXVTTQ?oc=5",
+   "date": "Sun, 13 Dec 2026 19:39:19 GMT",
+   "vu_le": "2026-12-13T19:50:36.824455+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "AI Mining in Crypto: Best AI Mining Platforms in 2026 - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdXgxVmR4ZFhZREdZVVJBdXJPejRCaHd3emFCYld6TUZsWk4yeTRQeFhrZ0VmQm1UczI4NHV0VmYwU0ZBVVJXaDNSV09NUmNDMWJNZXI5WVZXSVUwS3gxOWdIbzJHa2tBTUdpT19YdVp3cUN6djVxMkdOMElFRlRCY29UNWZTRFI4NmtVM1JHTkRoNmdvMDN4SWtub3lqLXBZ?oc=5",
+   "date": "Sun, 13 Dec 2026 19:23:46 GMT",
+   "vu_le": "2026-12-13T19:50:36.824455+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Kalshi asks SCOTUS not to step in yet: State of Crypto - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVWFjV2JfR0ZCQ3hNYVNObWttaDRWZEFfcHFUdXdDc09mamVfS0Q4MHB1Q09YbGlKRElXVHRVTnZCSDNCbmlVZW1TYkRMZURkMHh6WmQxd19vcXNDQ1RoS092YjJLSU9KVnJQMXhvYURIckh3Q1gxRjR0eHFtbVRPeWdVUUdjb2txR2NCYTY5d05lRW5raWN3VkFObnQ?oc=5",
+   "date": "Sun, 13 Dec 2026 19:30:00 GMT",
+   "vu_le": "2026-12-13T19:50:36.824455+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Broadcom: un chiffre d’affaires en hausse de 97% en glissement annuel - Les Affaires",
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjh4SzhCWkRqTktETXdybElQYU8zTmQ1NVF5ZGt4UmZnOUh3R3dKT0RRcXJDRm84T3ZyZTV1QlJBQUQ2bTluaXpTUWcyLVMwR3d1VV9zZ3RKMy1rOE5OeHhFZmFGcUJrMkQ4dElxQy1rd25PWC1IX0tUNDhoSXgzTkRoZFBXbGN0VFlSQkw5QXhBb2RhaWRFc1d2TVBCeHhEV2dpaWl4anRNc2s4TzZZaV9ZV1RxMFJORnFDSzYyS0Vmdw?oc=5",
@@ -6454,78 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSGw4NUl6X0FDYUdfazlpTmZ4WmRXZFJBV0xHZE5VTm1RRmhPWi02Mk5HbVZBSE8tZmQ1WUJMakVJLUE3Qm5YcjUwLXl6Zk9kUlM4Mlp4MDhQQQ?oc=5",
    "date": "Sun, 13 Dec 2026 07:46:00 GMT",
    "vu_le": "2026-12-13T07:50:41.068520+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "India's $814 billion stock market comeback faces fresh tests in 2027 - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjBqaUZPNFpST2t2ZGJaZVJsV2p0d3FIM3BiM05lalZPRWQ4VTlJc3J5UURQUklOc0VtZnVWNUFVWklsRE41b3ptRVpVa1NLaEd2dVRCQ0pBOTl3UTk1TUNCWEhqVURRRnpzTDEzMUFlSkpMWTlLNTU2NGJTTC1zRlZoNHBtREdJNk5memNqMF9zd3A2Mlp4cmF2YkY1eE5PNHQwdHVia1hsRGdxY2NuWTNJQkFWUkx4cThkZm9PdWplWWh5bzJ3ODBkTE8teHZDV0tfVtIB1AFBVV95cUxOVjBqaUZPNFpST2t2ZGJaZVJsV2p0d3FIM3BiM05lalZPRWQ4VTlJc3J5UURQUklOc0VtZnVWNUFVWklsRE41b3ptRVpVa1NLaEd2dVRCQ0pBOTl3UTk1TUNCWEhqVURRRnpzTDEzMUFlSkpMWTlLNTU2NGJTTC1zRlZoNHBtREdJNk5memNqMF9zd3A2Mlp4cmF2YkY1eE5PNHQwdHVia1hsRGdxY2NuWTNJQkFWUkx4cThkZm9PdWplWWh5bzJ3ODBkTE8teHZDV0tfVg?oc=5",
-   "date": "Sun, 13 Dec 2026 04:59:44 GMT",
-   "vu_le": "2026-12-13T07:50:41.068520+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap By Investing.com - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRnJ6MDhPcUp3eXRDT3Yza2xyOXdYMExFVDVZUUZmZFU4d21QTUdPMGNwUGY0eldScmJjUWFyekJWMkVsclYybHdBS3ZPM2daa1Y1WGROOHhBTElVWVp0WUhiT080VDR6czYxei1qcmtwOFVSSHQ2TkphYXNUcXh0V1BRWVRrUV8xWkx0ZFRlaTQwcmdQS0JMWTZQb2I5MjdFOC1MTGZYaTZvanlNVkxESGE5bkg4VEtkX0poNDZHU2JiZw?oc=5",
-   "date": "Sun, 13 Dec 2026 07:41:15 GMT",
-   "vu_le": "2026-12-13T07:50:41.068520+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVjBxcUk5MnVENTBOSkFxSTJUb1llXzhzbWtUVExKNkduRVhLUmNaN2F3WVZxQXpyeWZUT2RaZVdoWE4wMnJ0SmF4SDYtaDQyRThVeTB4YUxxVldULW9fV25QSlo3MEY3c18zSVlvU0VnTDdzdEFFSGdvcDNzZThDZ3J5T3h4ekMyR00tTkdhclotWWVUcTRzQ05Ua2F2YnVFTEJfWTNoNWNYVG9waDFFOVZFTk5vOTJGOVpHLUw0dlFBb20yWFh1c2lSckdhbXRwV0E?oc=5",
-   "date": "Sun, 13 Dec 2026 07:27:01 GMT",
-   "vu_le": "2026-12-13T07:40:41.399000+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Barkin : alerte inflation, Goolsbee pro-hausse des taux | 12 déc. 2026 - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oMUxzdnFIRW9ILTEzRUhDMjkzcTNYNUVnQU9Dd2dZVVVnODR1cU8wSjd5ai1WaUlmZzZFeGNfS3c3NjZzUmZBeENFamN1bno2MG5hdV8xZk45WVczNVJReU02S3VLNlhNYUw0eFY5R3NIQ282M3QtLWRvZmg?oc=5",
-   "date": "Sun, 13 Dec 2026 07:37:55 GMT",
-   "vu_le": "2026-12-13T07:40:41.399000+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWRvUlkzYTZXSlpDYUdDZ2I2aE53UDR6OFF5UU9YUTlON3JQTHJuLUl5Y21iU2QtbHZmR3JuVlpTTFlfTVQ0WEVXOU1lX2hyWHd2VDZVdUFqUVhzT290ZGR3TlFqY1l6R2k5RmVOY2U2UjJsV0NXWXQyeWNOZnJpLXVHbWdLVHNWM0JYaEo0UllGN2xzVWNiSGFyaW8yUQ?oc=5",
-   "date": "Sun, 13 Dec 2026 06:07:00 GMT",
-   "vu_le": "2026-12-13T07:40:41.399000+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "actualites STMPA CALL 51 12/26 (100) (ST4L2651) - Option | FREX04087620 - Cotation EURONEXT PARIS MONEP - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUG42a2pVVWtKbTRtam5ObFVyRHk5eDh5eU9IMGt6eXdnck1jTUdpU09mM0JFRldkV09xckxycDhDNWhaWEkyTHlGeXFrSGlDWTdfOUlGVl9jWFlqX3g5eEFKR1YwX2paZDgxSHp5YmxXRW5GOVVRSGpOZzlZZDNpZFVHc0hNbUFqd2VKNzdoWmVzQ0Q2MTNkc1I3S1poYkpuLTZfb3FsQTBPOHJhYlBzeTNtN213T2hrSm1jY3JvMzlZaGwwelpVWA?oc=5",
-   "date": "Sun, 13 Dec 2026 00:19:13 GMT",
-   "vu_le": "2026-12-13T07:30:37.673281+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chan: HK Budget public consultation launched - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10ZF9PWXZmR3RVdlBmbnJYRGpXVzNFU1doRnRuUjlkbVJpUTgtb0RkNXBmbzBici00cU0tWU5qVEQ5b0hUN2xvNXd0MFk2cWo5M1gxTFZiU2Y?oc=5",
-   "date": "Sun, 13 Dec 2026 07:27:38 GMT",
-   "vu_le": "2026-12-13T07:30:37.673281+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Hochschild Mining And 2 Other British Quality Stocks - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWhzb0dGWFN6OUo2OWlYeWFKTzcyY3YtcF8zZ3hlWTdVYkx1dU94UHFtYWRPNWwxWnhvWFhyRjdkek9YWnZTamZYeUZmV3RmY2dSNlFVQ2RRQXVNWmV3eUItSEMtY1F1aXpYSk1uZzdjemdRSkdkMzVmSWFENEp6YjhkOWljUGo4NG5Mb0JfQm02WDZlckF5ZUlQQ2NVQzQ?oc=5",
-   "date": "Sun, 13 Dec 2026 07:07:00 GMT",
-   "vu_le": "2026-12-13T07:30:37.673281+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }

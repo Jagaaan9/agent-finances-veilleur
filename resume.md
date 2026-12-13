@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44483.31 EUR, jour 0.68 %, mois -31.18 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44465.17 EUR, jour 0.64 %, mois -31.21 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,14 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic CEO: AI is unpredictable, industry leaders must focus on safety - Ticker News
+- [Chine et Asie] Istanbul-listed Vakifbank rolls syndicated loan, introduces Chinese yuan tranche - Yahoo Finance
+- [Crypto] Dogecoin price on Dec 13, 2026 at 2pm EST Crypto Prediction Market - Robinhood
+- [Crypto] If bitcoin's (BTC) cryptography is at risk, so is your bank's - CoinDesk
+- [Crypto] What Is AU79 Crypto? Gold-Themed Solana Token Falls 13% - Bitcoin Foundation
+- [Crypto] Best Web3 Wallets 2027: Top Crypto Wallets for DeFi - Bitcoin Foundation
+- [Crypto] AI Mining in Crypto: Best AI Mining Platforms in 2026 - Bitcoin Foundation
+- [Crypto] Kalshi asks SCOTUS not to step in yet: State of Crypto - CoinDesk
 - [Anthropic (FR)] Broadcom: un chiffre d’affaires en hausse de 97% en glissement annuel - Les Affaires
 - [Chine et Asie] Foreign-brand phone shipments in China drop 32.2 per cent in November - clb.org.hk
 - [Intelligence artificielle] The 5 Best Stocks to Buy for 2027 - The Globe and Mail
@@ -456,10 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog
 - [Anthropic] The AI race's ultimate endgame: One company - Yahoo Finance
 - [Chine et Asie] Sun Life Financial Inc. (SLF) stock price, news, quote and history - Yahoo Finance Singapore
-- [Résultats d'entreprises] Microchip Technology (MCHP) Could Be 31% Undervalued After DCS Spin Out And Raised Guidance - Yahoo Finance
-- [Crypto] Coinbase Plans Quantum-Resistant Bitcoin Cold Wallet Upgrade by January 19 - PrimeXBT
-- [Anthropic] Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code - Yahoo Finance
-- [Marchés mondiaux] CPI, WPI inflation, crude oil prices, FII flows to guide markets this week - Business Standard
-- [Crypto] I'm Sitting Out This Bitcoin Crash (BTC-USD) - Seeking Alpha
-- [Anthropic] Anthropic CEO Dario Amodei Thinks AI Could End Humanity: He Turns to Horses to Calm Himself - ‘It Sounds - Benzinga
-- [Anthropic (FR)] OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Become
