@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T14:40:35.691108+00:00",
+ "mis_a_jour": "2026-12-13T14:50:37.515586+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44450.44,
+   "prix": 44428.88,
    "devise": "EUR",
-   "jour_pct": 0.61,
-   "mois_pct": -31.23,
-   "volume": 56.78891218,
+   "jour_pct": 0.56,
+   "mois_pct": -31.27,
+   "volume": 58.69534106,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQWxLRTZtbk4xb3cxRVAwVnB2dE1FaUNKa3E2c2tJLUpBRUNOT2RhQW9RekJKcGVEZHZQV1kzWEg3eVlMendNenBHNFZISlpFakVRV0xBbWlUUWc5Z0huUUhFT28zdVZlOVZ3T215WllWd2doLXF3NUZTeTNVZEtvTjUxUmZCZkVYbFJ3WDRtT1Q2aEJCV3Awa0NrcnNqOHN1NzJr?oc=5",
+   "date": "Sun, 13 Dec 2026 13:15:00 GMT",
+   "vu_le": "2026-12-13T14:50:37.515586+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CPI, WPI inflation, crude oil prices, FII flows to guide markets this week - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMU9oZjZvQTZrTW4yZF9PbWdVdlRRMHVpcHBScW1JQl9IMFpiTFhHVGZBWmd1UVdNWDNQMUJuMjlQeUZFNldMUkZFUy0xb3A5cmNDTUJSQmtkd1dsT3RfWGcyMDZNdmRDX0tMSTNsXzhxVUluMTBQeXVyclgtSWRNMEhjS2x0NVZ4VG9BSmUxUnlwWkpNdW1oai10Q3hkYnpFeGVvZXNYakw5UjFrRDV1bElCbVhiTEZfeGY2OHAxb1BTZ01qV19kY2NsaWlybS1HQXk4V9IB2gFBVV95cUxObjZQWE5seWEyWFZQMklSYWNhajdDSnNjMnhZYW5DQWhKcVBZUjVZcy1vdzd5U19tMEZTRzk0NTVfLWMtWHlFY01rTER4cnNyNXByVG4xQ0h1eFlPWDlPQjRteXB5d1VrUko3NGxMZXpEZzdiMHk4aGY4aHpxUnJoR0JHTWR2SnF1V1NMV1RnaUdoR3VGRkcxQ3FOSjdmQ2FSTW5uSDZvMnlTeUR3MFJRWU9kQ3FmcEdmWVJUS1BsN1pHQzJYVENUOXZCQThyVDRJMnJIUmpzSDVndw?oc=5",
+   "date": "Sun, 13 Dec 2026 09:18:40 GMT",
+   "vu_le": "2026-12-13T14:50:37.515586+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "I'm Sitting Out This Bitcoin Crash (BTC-USD) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tY28tZGVoSk1pZDB1Z25SV0VQTTRVekZqTjVVOHc4MzAtY0FwTXVINm9nc2tTcm53RkJuSTBaZFhYYXZlWVlCR1JnN045TnNDcmM0VWQ4YWVKRG5FSjE4cE5hNDBQRmRiN21BdkhqNUdpWjJfbkZIUlRSUi00SHM?oc=5",
+   "date": "Sun, 13 Dec 2026 12:55:05 GMT",
+   "vu_le": "2026-12-13T14:50:37.515586+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic CEO Dario Amodei Thinks AI Could End Humanity: He Turns to Horses to Calm Himself - ‘It Sounds - Benzinga",
@@ -6488,27 +6509,6 @@
    "titre": "Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire - Fortune",
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYzMtb1ppV1BEUE9CZm5QOENjR2VOUW5zcjBFUGhVbEFLU2tWNFhJM2dPX2g1MElna18zRzhkcHd0MG80Y0ZzcDFBdzU5QWhaMWwwVFpZTjg2a0pkNk9PVFMtTE1rMllYamZZcllfRnNPMW8yVDFsaFlRSHhobEtvUGlEeXlqSWliYW9Pdk5ESXhUbmc?oc=5",
    "date": "Sat, 12 Dec 2026 10:00:00 GMT",
-   "vu_le": "2026-12-13T02:10:41.324275+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Oracle Stock Drops Over 60% From Peak as Investors Eye Q2 Earnings for New Rebound Catalyst - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUlBZdlktYlFmeUd5Y0F0dlVUZWN5ZlhpalhQTnJJbkxuejZaRndNbnRuTndCWlN0X1pQRzBtODFiRlQ5cXd4Qno1c3FaMkVyZzc1bFlhV2NkNnB3STN0LS1rWmVqZWFjMGFGaE1IUEFOQWVQUVVsR1lnSi1PcDVBR0hlX2RzQlQzYzB0RWNZZ3ZvSGJXZHIxdlo4ZXRyVllfcm1lS3pIajJIZFZwQlVUaTZ3N3ZmWVNwLTRqNlJWMndCTmdNeWpRalBNWFJQQTl4ZUtEN3U3ZXI3V0kxbzczdG51TQ?oc=5",
-   "date": "Sat, 12 Dec 2026 20:05:45 GMT",
-   "vu_le": "2026-12-13T02:10:41.324275+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Is the Bitcoin Bottom In? Key Metric Nears Its 2022 Low - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZGMwWVpockhNX1pmN0M3RDFTaTJzS3hZZHc4a1dfWkFvbGZVWnpDWm5adHhSd2V1MUxYOUs5ci1UcE1CdDJ3U0k2eUsyWTJZRDVybGlXMWQ0SlZaTjMzZDNCNFMxQkZQUnh5Z1pyS013dmRpaDRtM0N2T3I5Q1dyOWNsTV91X2l2RjQ4RFRuM1dOX3VKWjFFYlFOVXgxYjVyUjJZV0doVGxZRUFwdm9nV2Vn?oc=5",
-   "date": "Sun, 13 Dec 2026 01:53:00 GMT",
-   "vu_le": "2026-12-13T02:10:41.324275+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 12, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOW5seHpyYXVFc1I2TzZoWkU3YWFyZWRNeFo0MnR4aDFCMVNLNnpVWkV6ZWJIVWI3TF9XT1ZOSHkyU0x1M25oUVhSYlVtOEt2RDJWeTY2eXc5UmNtci1YeVEyeUsxWXVrOEZJN1pDTUxZRm9CZjhCUkc4Q3JsdU90Sy1wWXpXYU5CbDNfQXNkWmZJaW9LNDBMSExLejMxaG1BZS1uN1VrS1l4Qmw5dnZZ?oc=5",
-   "date": "Sun, 13 Dec 2026 02:06:47 GMT",
    "vu_le": "2026-12-13T02:10:41.324275+00:00"
   }
  ],
