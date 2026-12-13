@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44485.45 EUR, jour 0.69 %, mois -31.18 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44597.47 EUR, jour 0.94 %, mois -31.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Taux immobilier 2026 : Barème, évolution et simulateur - MySweetImmo
+- [Intelligence artificielle] What could federal AI regulation look like? - The Center Square
+- [Défense, énergie, matières premières] Israel’s Eisenkot seeks reset in EU relations, urges removal of sanctions proposals (EUAD) - Seeking Alpha
+- [Crypto] Bitcoin hits two-year low on cryptography warning as Wall Street presses on with tokenized stocks - PrimeXBT
 - [Anthropic] Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t - TIKR.com
 - [Intelligence artificielle] The 5 Best Stocks to Buy for 2027 - The Globe and Mail
 - [Petites valeurs en croissance] Talos Energy (TALO) Stock Could Be A Bargain On Sales Alone - Yahoo Finance
@@ -457,8 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Fractal Analytics Limited (FRACTAL.NS) stock price, news, quote and history - Yahoo Finance UK
 - [Défense, énergie, matières premières] The “Next Elon” Wants an American-Made Laptop. RTX Shows What It Takes. - InvestorPlace
 - [Marchés mondiaux] Micron Shares Rally as Analysts Debate Memory Market Outlook - Demokratis.co.id
-- [Bourse de Paris et Europe] Nexans nomme Marie Ollier au poste de directrice des Ressources Humaines et ESG - Bourse Direct
-- [Rachats et fusions] Paramount+ and HBO Max plan to unify into one service over time - Online Tech Tips
-- [Pays émergents] India, Canada Seal Landmark Trade Deal, Target $48 Billion In Trade By 2030 - NDTV Profit
-- [Crypto] XRP price at Dec 13, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] China Inc. Globalization Weekly: Yuanji Food Lists on HKEX, Thund
+- [Bourse de Paris et Europe] Nexans nomme Marie

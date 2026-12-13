@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T18:20:41.854217+00:00",
+ "mis_a_jour": "2026-12-13T18:30:36.595817+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44485.45,
+   "prix": 44597.47,
    "devise": "EUR",
-   "jour_pct": 0.69,
-   "mois_pct": -31.18,
-   "volume": 78.00480057,
+   "jour_pct": 0.94,
+   "mois_pct": -31.01,
+   "volume": 78.6240429,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,34 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux immobilier 2026 : Barème, évolution et simulateur - MySweetImmo",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWYW1GWno1aGlfTDJxdHktRk9CUHk3Vi1ibWtSM1gzaGFtZ0hZODUwV09zZ3hydzBwd3I5OFNQeTJnWG9JWElELU1YZ2l5a1I3TXUwOUxlaw?oc=5",
+   "date": "Sun, 13 Dec 2026 08:39:06 GMT",
+   "vu_le": "2026-12-13T18:30:36.595817+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "What could federal AI regulation look like? - The Center Square",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcm5FanN2VndKem1ha2R1RmpCTHo5WHBZMm9KbTd6cl9hTlVTMERmV3htN19ab0UtRmg5Um9EWmkyeTFXWjhKcWg0Um5KSFdEWWZDQmJmcGhRRlRnX0YxS3VvUW9USVZ4VDM1clRvTXVMeHdsa2t4THhYOE81N3ZJb0tzZFI4ZlREU1VXZlBxTkRuUnh40gGaAUFVX3lxTE0yZXVOaEV6T1VsRU8za2RRVV9FRWVSOEZtcGh5RF9XU1hHeTY4RFRDLS02NkNoNElnaUZpVmdBRnBfSkwtUUJHYmZ6Mjg1M29hSFl1NmxtVExkY29OODdHaFRkSnd4aEVkOXFBdGo3dUx0bkRZd094amw0NEp1UWUtdk03aEVkU0xrZENWclBzWEtHZVFYVlgxX3c?oc=5",
+   "date": "Sun, 13 Dec 2026 16:27:00 GMT",
+   "vu_le": "2026-12-13T18:30:36.595817+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Israel’s Eisenkot seeks reset in EU relations, urges removal of sanctions proposals (EUAD) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOENtUFBSaWlnM2JRbjlVbVV4YXN4WnRNa3dnR0JlVUJ1NTBpQ2VJeUoxRWo0N1dNN0lnRk54WVdjTmo5SHVhM0hqWmE5QmtEWFgxWkhOV3VKOGlUUGtPNjNnUV9nOVBvRDc3YVVRemV5amJ1bDgtUFdERmMtRTJmWUc3cy1aUzBhc1JWVE4zb3JBY1NmSGJ3QUo0c0htT0o2RktxeEc0NFhPelplNWZHMlNRWWRZYTRscEJ2VzlwdjQ4STF5dmNrQ2xtbFdXSkhIaGpMdzln?oc=5",
+   "date": "Sun, 13 Dec 2026 18:22:26 GMT",
+   "vu_le": "2026-12-13T18:30:36.595817+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin hits two-year low on cryptography warning as Wall Street presses on with tokenized stocks - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXFQejM0NUNZZXNVa05rY3ZxVDU2ZDExZWZxNjhLNXpUYk9rbFdVeTdpVHlUelpsR3QwNVE4dUt0Vm1lal85R1ZTLU94UnRtOEJpMGRtNS02T2RyRGg1SG5kMWttaTlrcmlOZ0NxSm1iT0RBSnlXOTF1cU5hcUtmYk5sLU9EYmRtMkJLZlNvTS14ZVRmQ2RSVmlxTlNYc3g5b1pERVNlQzFocWc?oc=5",
+   "date": "Sun, 13 Dec 2026 18:01:58 GMT",
+   "vu_le": "2026-12-13T18:30:36.595817+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMjNmSC1QcmFhTFd6ajNHd2p6X01mQTg1OUV4MmdvQ2NnYlFRVmFQTk95Y3dxbW4zMnFreVRIUkd2MXRYbHRzd1pXQ2NGWVF2MGtkdGlxUkhQUk5HRXRucV9UNUw5OWJiaDhXbE9GczJsajA1ZUtSSS1zUGQ0Qk45X2QzcDRTaHB3bHA4cjFQUHdCaEFWRlB2c3ZoZ2FzTGZaQUNYN0VxTkRMRFBjMmtMUEJWS0JiS3pvaXp3TnlhUXd3VWttdWZrU21jcEVnNVUzMUN0U0JSMks1UHUxajJzbC0xMzYtZDVWUzBNallB?oc=5",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeVgwVWczVVVhVnV2VnJBVE1zeDgyUGpKaHBTU0FFTnpTLVFoX3l1emxfeHNrYjZsbk5mUkpYVkIwbTRWZW5DTU5XVEk4QVdqMU01cTJVVWR2ZjI1cGR5d1hTN1pGTjNXNi11elRWRFR2T2Z6WWVCOEw2aEcxc0E2ejRGWE9tZl8zTHZNYWR3QnBidks1bFpDbm1SeUFvMWFRUWFnUFYwYU5TbGxfbGFUV3ZDQjNmSTRFcmE1TTVoX0RoR3h5c3NNV25PRThqbTg?oc=5",
    "date": "Sat, 12 Dec 2026 13:11:02 GMT",
    "vu_le": "2026-12-13T06:00:37.518608+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India-Canada CEPA to open new markets, boost MSMEs and investment ties: PM Modi - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQU5jYkkzV0puNnRKVEMweFVGOHR3bjJZNGhqWkVkRGF2QVVVMDFmV2FQMkFQQXBzbFc3dUZSSlRidnpiUTNGWTltYWpZVU9oOXBKY0hLUGJwZmwwcHB5aGNSQmpuZjFxcEpaZjkwVUhDVGp5ZC1TbmhoQ2llcEhSOXNlVWZRbEZMY0EzV0g2VHZ5YUI2OVFob3FvSVowYzZzOHJyUkNTUHY5SFRJQmJhVDhRQXlTa1ZaZVh2emJHYzBLOXZyUUtldWJmY2R0VFhBTEMxVHlCX1ZqSmlTZW5R?oc=5",
-   "date": "Sun, 13 Dec 2026 05:47:17 GMT",
-   "vu_le": "2026-12-13T06:00:37.518608+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU1RhM2pfcDRrc0RLRHdLR0x2VHctTGtsNXRGU3JxZm8wNWdTSTlXRkUybkFNT1FQRWZoUTdlQ2RCM3dkeTA0WV9MeGt0OXFEVG1McmVITWNZZHlPVi1RMGZHMFRUaUx1SVhXT0FVUUdpLVIzXzZjbnVZQWFMclk5TlNlenZFOUZNekt5MTRPVmdXa29nY2lxMGdibWlsQ3hnRFEyZlFqOUpXbjVtd1hvSHB2NVdkbVV1UmNFeUduTXlwVTR4WlBGMm1mS2RJNF92b092M0M3d1JFcVNWdjY2M21B?oc=5",
-   "date": "Sat, 12 Dec 2026 06:19:12 GMT",
-   "vu_le": "2026-12-13T05:50:36.865198+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Un rebond fragilisé - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcEszNmkzQkU5Z3Roalo4bEVzLU4zZnBBZ2kzRVdvRmRKZGU5Z09CZGVKTUNTdGhhbTQ1VUw0ZTFVSDEtVUlWMUlOUWV6RjlNbGduYkcwS3R5Q0tEcXVESngzeUF0VUdLWmdWa1VQUkxsRExIaVhNTEtOSk83Ujl0ell6SlNuSzltOTRlS2RQYy1HSDl3U1FUcEpoYTRsUmM5MW5XM3c4QjZURUV2Qy1MNzJKSnlPdnpSSHMzRHBHNWE4c1hFVkpCWXVxNGlSM0dU?oc=5",
-   "date": "Sat, 12 Dec 2026 22:04:00 GMT",
-   "vu_le": "2026-12-13T05:50:36.865198+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower - 朝日新聞",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0QWhWbUJTeWF0QlVKS1JERGtVYy1TTW5Yb0ppYTVSQldlX29WV3ZkMTF0Z3BHVUF2R3FVaVlCb1Q2TklJNUJRU3ZVQkpVaE9IZzgwZ0REQjI4NkxHd3c?oc=5",
-   "date": "Sun, 13 Dec 2026 05:11:21 GMT",
-   "vu_le": "2026-12-13T05:50:36.865198+00:00"
   }
  ],
  "erreurs": []
