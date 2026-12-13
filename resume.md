@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44297.54 EUR, jour 0.26 %, mois -31.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44396.27 EUR, jour 0.48 %, mois -31.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] “The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon - TIKR.com
+- [Anthropic] Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t - TIKR.com
+- [Marchés mondiaux] Looking Beyond Wall Street: 3 ETFs for a Potential European Stock Rebound - MarketBeat
+- [Banques centrales et taux] La BCE va-t-elle suivre la Fed et relever ses taux ? - Trends-Tendances
+- [Banques centrales et taux] Private Equity Has 32,000 “Stranded Companies” Worth $3.8 Trillion, per Steve Eisman. Goldman and Morgan Stanley Need Those Exits - TIKR.com
 - [Petites valeurs en croissance] Economic sector performance dashboards - Yahoo Finance UK
 - [Pays émergents] WhatsApp's new Scam Alert feature flags investment scams: How to protect yourself from losing money - Livemint
 - [Crypto] BTC news: Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate - CoinDesk
@@ -456,10 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Intelligence artificielle] Samsung mulls 300 billion won investment in South Korean AI chip startup Rebellions - China Labour Bulletin
 - [Intelligence artificielle] US futures head lower as markets weigh Fed rate hike and more increases to come - The Jerusalem Post
-- [Pays émergents] Canada, India clinch trade deal with farm tariff concessions, investment pledges - marketscreener.com
-- [Crypto] Dogecoin price on Dec 13, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] La Serbie entre en deuil national après l'explosion meurtrière - Bourse Direct
-- [Bourse de Paris et Europe] Présidentielle : après "L'Heure de vérité", Lisnard compte ses troupes à Lyon - Bourse Direct
-- [Bourse de Paris et Europe] Daimler Truck dans le rouge, malgré une amélioration des résultats - Bourse Direct
-- [Bourse de Paris et Europe] PolyPeptide relève ses prévisions pour 2026 - Bourse Direct
-- [Bourse de Paris et Europe] Le Canada et l'Inde scellent leur réconciliation avec un accord de libre-échange - Bourse 
+- [Pays émergents] Canada, India clinch trade deal with farm tariff concessions, investment p

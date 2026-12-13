@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T15:50:36.054344+00:00",
+ "mis_a_jour": "2026-12-13T16:00:36.094841+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44297.54,
+   "prix": 44396.27,
    "devise": "EUR",
-   "jour_pct": 0.26,
-   "mois_pct": -31.47,
-   "volume": 63.33670405,
+   "jour_pct": 0.48,
+   "mois_pct": -31.32,
+   "volume": 63.97901764,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmg5dF9UWGl2enE2T0ZmZVBURjYweV9UdDI2OXZ5OElOOGZNZVNWaWs4Q29pWDVrMXJJdlVXSXY2MHFGVXNqV3BJekg0b3FXNVB3cE9BWlRvSkZMQkxqUERPVTFadlQ2X1JNa0VFQVdBNldMX1VDaGtlR2FYQ2dLLXZCUWstdzVyeFhncEJNZzJCUmxYbkZIRXlMdk1nZGt6UzB0V0RVdDFHMHJ4OFVHaGlXQ05HVW5RWHNnOTNYTk4?oc=5",
+   "date": "Sun, 13 Dec 2026 15:56:11 GMT",
+   "vu_le": "2026-12-13T16:00:36.094841+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOUnVKUWduTTFDY3FsblhpU2VvdUFvaHlFQXczMkRDamZMUlhnODNUTGIwbXpocEFMR2xLOG9ncm9Eck5CSWZrc0U3OW5DbHVBNFJoNWZ2Q1loODJvdGI1WVNnVjNFRndPenc0VUZialFtdzJiSHNfOXR2MlBzU1RHVk1zb0stTWxuLVBadzAyRVZMdktJRExJd1E0SXhKLVJTNEZUQ0dQV3F2UlJXZ1F3bFpsRkl6OGtkN1NLWV9wVlUxUXVYMjhmTDJKemJwUXFfZDVhQTY3WlVmUGZ0cm9BZElsWUluYklWd1dYSExkdw?oc=5",
+   "date": "Sun, 13 Dec 2026 15:56:09 GMT",
+   "vu_le": "2026-12-13T16:00:36.094841+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Looking Beyond Wall Street: 3 ETFs for a Potential European Stock Rebound - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEdzSGRSNnlEYmRESWZ0d2NfZlEzbURsM3hCRFJncFplc3dEWXpTaVlZbEx3YVBzeVZZczRLbnJLUTZVb2ExNG8zOUZ4VWJ1dWItQU9uZF96WEJPZDVuUDJ1SzZIY2JFdjVMdUxpaURNZ05PcU9CdzdVN19ZR1k0RDVHYWlIeno3alU5dUcxb2IyR2R2WTZpcTRkQXhTVEpoRkdCRzVEbC1JNmc3TGc?oc=5",
+   "date": "Sun, 13 Dec 2026 15:47:57 GMT",
+   "vu_le": "2026-12-13T16:00:36.094841+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE va-t-elle suivre la Fed et relever ses taux ? - Trends-Tendances",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSGt2WmJTdmtYdUxaZkpSU2t5c0Nfb3liRDBfVXN4WnNOSGZSUUtVY0sxX0hOQXpjT1ZfX0NsQ3NQaXFwaTl6R1I1Uzk5Xy1Ra3ZDSE5aaGtINFVxMWJsNjVQUE9wNy1DdHdwSm1kd3NaSURWUWJ3cnFyOHpEaEptMmlic2N3R3F2YUE?oc=5",
+   "date": "Sun, 13 Dec 2026 15:50:00 GMT",
+   "vu_le": "2026-12-13T16:00:36.094841+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Private Equity Has 32,000 “Stranded Companies” Worth $3.8 Trillion, per Steve Eisman. Goldman and Morgan Stanley Need Those Exits - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSEFHMmtCVzFyYU9Ja3dZdHNveGpDNjI1Q0JUOFRFRDU4RGpHMXRMZ2NyLVZ4Ul93U1BxV3hYWUVUaG0yQmd5RUNrQzBVNjExM29XNFgxSHFsRkREUGZLQUNqcFVIbUhMSzVnbTdSTTNubFBwT01GOE1VTkdDYVBYc2pJNmFpMDFXT2JreVRXbW1TZG5OaGdSV0huSDdNVHBZM1QxQXduMzZjMFVOMDlWRFk3Yy03c3Y2cDJ0d0hnMGFmeGVBYnlzal9CWUVRTHRmcDhLc2hCTGszdEhzT0ZIZlBNTFE3VTA?oc=5",
+   "date": "Sun, 13 Dec 2026 14:26:15 GMT",
+   "vu_le": "2026-12-13T16:00:36.094841+00:00"
+  },
   {
    "sujet": "Petites valeurs en croissance",
    "titre": "Economic sector performance dashboards - Yahoo Finance UK",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wcHFXVS10TFdsZWJYTEJHZ3lMZTZxUHA3VUVUc1ZsSjhQU3ROdXVIT21FSGN5TUFKUWFXMk51cGR6RHZMc0NJT0RNTEVrcHktRU1DcUhkeUM?oc=5",
    "date": "Sun, 13 Dec 2026 03:01:48 GMT",
    "vu_le": "2026-12-13T03:10:35.880914+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOc1V6TUpCd3BtNE52RC1qcWtic3lQLWJhcHBzV2p6d2wydFZxSE1abmVQVmd1MS15a0ItMjJfVTRtcmNkQkc1Tm1Sd1g3eTE1UWJxTno5MmVJLWdxaUVYV1NVWHdOMWRzLXFiYUhSQ1NsY3N2ZjhpZWtYVXUzV01qSVpKRmoxQ25wVXJ1Q2RXYm9rMlBQZkNRYXI3b19hOVdYSXlYaUJkRFV6NjdQOW5sMHFrMXBqQ0pGR2tMUmNuamFjNkFZajhrUS16YVlmVjVOTTdNVmN0N083WHBWaVJQN0JJbHFtSjNLWXpJM190cUhHQlBYOUZHR1RVNnJKTDB6SlE?oc=5",
-   "date": "Sun, 13 Dec 2026 03:00:36 GMT",
-   "vu_le": "2026-12-13T03:10:35.880914+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "RKLB Stock Jumps After-Hours: Rocket Lab Lands Its Biggest-Ever Commercial Electron Deal With 20 New Launches - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeHF2RVRySGptZjc3XzdwODU3NVRWaWd2S2l5ekw2WUJuNkJzNVNFQXRCZkhlOC1Tb25FcTl3OWRaaTh4ZXlidmh3dDA0NjhkZ2NpalhxWFJkS0d5cE1idjdaZ3N6ZFZxWGZLR1d1RzMxX1BiVmxUYzNpSURIRmFDMFhaX2xudnEzSlJ0SVg3RVVubkNYdWNENjk3czFxQUVlUTA0OUU3ZTA4TTRaRGZiTDlyanVvS1VfcHk2azdsZ1gxZDhQNWdQRFJhZ0xnZw?oc=5",
-   "date": "Sat, 12 Dec 2026 14:35:15 GMT",
-   "vu_le": "2026-12-13T03:10:35.880914+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYl94UHlvMU5JTWZ4QnRhaTBQRTNyYTB4cXBNa2xoc0wzbE9obU4yZEVMYmxHSlRKc0FvSVAwZkY4eTdlRmdWbTY1eGl2c192SmlPcUdiejZVa0RuNEhGZjRRQWJnbnJwUzNrcmpaRDRIS05TMThRV1FiaE5OU0VmYW5HRHpkbU5SWmcyVWgtU21WZGc2X3E2cXdldExReHVkU1E?oc=5",
-   "date": "Sun, 13 Dec 2026 02:57:00 GMT",
-   "vu_le": "2026-12-13T03:10:35.880914+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdmMwR0JRdl9CSDVwd2QwOHlWclFzZHhvcGVRTjFjMkpSNUUtYmozNXZ1VVRtalpNYmpsc2l4blFhZ2ZlSlUwTVhmWHVWdkRRX1RwWmZwcE12bk5pZWtfdXVfOFhTWlFWRjRyNUNYeFVJdndRRlY5aDJHVnpPd1owVjlwWFdFbWdpbkZHSzgyNE15VmlMbS1Mcy02RHUtQjYwVW1FT0lpVE9BQVdaTzBV?oc=5",
-   "date": "Sun, 13 Dec 2026 03:05:02 GMT",
-   "vu_le": "2026-12-13T03:10:35.880914+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Stocks slide as Fed raises rates and AI worries deepens: Weekly Market Recap - Beansprout",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50dlllRFlHbDNLOHJDYm5HS0ljWl83MnZ3dmJ3QTV1TGpOZHJFOWNyU0laWC1RalQ3UFFka2UwOTJUOHlkZ3I2UkF3WnM4VHN6WGhkcHdiekxOSUtKam40YzFR?oc=5",
-   "date": "Sun, 13 Dec 2026 02:57:27 GMT",
-   "vu_le": "2026-12-13T03:00:35.715015+00:00"
   }
  ],
  "erreurs": []
