@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T07:00:40.916248+00:00",
+ "mis_a_jour": "2026-12-13T07:10:35.988589+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44830.57,
+   "prix": 44936.85,
    "devise": "EUR",
-   "jour_pct": 1.47,
-   "mois_pct": -30.65,
-   "volume": 24.99272507,
-   "volume_relatif": 0.03,
+   "jour_pct": 1.71,
+   "mois_pct": -30.48,
+   "volume": 26.02460161,
+   "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China-linked StormBamboo used flood lures to target Tibetan groups, Volexity says - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTXM0OTBpZDJDaHZJWUtOUktsaTVYYjRycXhPUDZEYTdUNWVWcHhSM2ZsNjlCT09GWHAwTnlFdVZNUFJZWFZGTTBlaDhRQTJFNmtHejItakNuSjVwcFlJTXB2TU52Y0pBVlRMcS1uUFNtdU5SZ3loWkl1eTM1VGY2eXhB?oc=5",
+   "date": "Sun, 13 Dec 2026 06:57:43 GMT",
+   "vu_le": "2026-12-13T07:10:35.988589+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4VDlPMkxGMnlIZUpYQVBQbkZ4QmNwLWZWNGhOUEJnOVdjVFhzcjVOLUlZdTRNbGZIUWRxS0lnR2NPVkpQc291bjkyVlNiTHluSGJ1QnMxUlFUYm9qTWt0QXMtcDI0dk13YU02OHpHX21tQXhGR1E?oc=5",
+   "date": "Sat, 12 Dec 2026 19:07:06 GMT",
+   "vu_le": "2026-12-13T07:10:35.988589+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "AGH Stock Rises 20% In Pre-Market – What’s The Trump, Drone Manufacturing, Pentagon Connection? - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWpOOFEtdno1dDFhWDBrX3FRTGJpUXd0N254NE5JeWIwQlZjTWp4NUR2dmJiemxNOWFiNVlNVXhYVFo2V2lEQUlhYUVZLXZtSENqcGgxWThQekk0SmxlU1BiSUlCMjdzakFyMGp4TVNuWHd2STMtMzBpUmlDN1RfTTFNQzVNVl9TelFNR3lReDByM09nNVV1a1JhOTdRQXVQM08ta2x4d0JvcTlzdUdiMQ?oc=5",
+   "date": "Sat, 12 Dec 2026 16:39:14 GMT",
+   "vu_le": "2026-12-13T07:10:35.988589+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Sandisk Sees Strong AI Data Center Demand as Consumer Market Softens - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ1F6UExLMEVnbzRZck0wS2o3aThuVGsyUTI2UzNWN1VVTzZzSEVpdHRzMFVSSWxHRi05OWt2REoycGcxZVM4WnpFbG5oVjljaDFxVkoxaEY4aHFMX0IybHJQV1R2b25LcFktQndIdG1PeGpNaU55TWxyQV83S2Rwc0tkclI2RUpSRDMxcG0xRnBpSE95WVlPM09SZjE0dw?oc=5",
+   "date": "Sat, 12 Dec 2026 21:12:00 GMT",
+   "vu_le": "2026-12-13T07:10:35.988589+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Pradeep Metals Ltd is Rated Hold - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdzctcl9WTkJqTFNnRVNnclNyd1BHT2tLZ2ZVeTBoLUVRci1BVWdWSGFROVVmcU13RUZmU0duN0x5NkxHcHJnaHNsNlJpWDVQMDBBRERIckMxa0ZrQXl0RnNXcU53d19FaW1mam50M2FLV3poMW42ZjZfQU90Nk9xeDIycHVLZHVtSHdqcVpwNHR0QmhZS3Z2cmNn?oc=5",
+   "date": "Sun, 13 Dec 2026 04:40:45 GMT",
+   "vu_le": "2026-12-13T07:10:35.988589+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India allows unrestricted duty-free raw sugar imports until July 2027 - marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdEFxNmhRMGZYQ3R3RXZHTHlNc3h6RkFJTUZZcVg0S0l4NnpsMWZuUXlVVjNZWkc2QVdzU0lmODFXanFrZXZrSVJsVFBScS14VlFuRkJsN2Q2ZkJrUXdlQUpWMENKTW51cDkxT1RiR1pKVUxLT1FNZDJFa1ByWjd6NFNGemtVeDBJWG9taFpLa1B6OVdsaXhGMXpxQUhwcUZHc1NzYWNDbGJnMlBRWWY5UGxrY1ZYTTRrd3ZvenV3RQ?oc=5",
+   "date": "Sat, 12 Dec 2026 17:31:17 GMT",
+   "vu_le": "2026-12-13T07:10:35.988589+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "BWX Technologies, Inc. (BWXT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GLUp3Rlh5WTRhTEs3MWVOMlVUQXp5enRkUFFrS1NPZTU4QV9JM0VKRzQ3S0NKQ2JTQnBoVklXaVc2S2FndGZ2VkNXVzFsV0lYTWc?oc=5",
+   "date": "Sat, 12 Dec 2026 08:36:33 GMT",
+   "vu_le": "2026-12-13T07:10:35.988589+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 13, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2s4LTVWYmp2UVNrM3lpdGoyWkN1dTZZdklTZ0t0ZWg3LTE2Q3hONzQxLTJDenZFeDB6WllpcDhPREdZOGNRWnF6MmJfS0dZbVJWSTBESGRRYThEMDJDTm83c0NSNkJxOWJVZWRXYTBiZENTVlhPLTVTYkhzWTdoUmxsMDBJRUNwMi0zWk9pSDhka2U1TUtDTm83U05jUHdUSm9MWlREOW1CUWFTQnc?oc=5",
+   "date": "Sun, 13 Dec 2026 07:06:50 GMT",
+   "vu_le": "2026-12-13T07:10:35.988589+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObHpsb3JLb0FlQThoaXBxcjVUWDVlREttVmNXX24zQ0lUN0VlRi1HVUJPZV81TVo3T2RXcHkyc1Q4VlV0WlJaUmZfdzd2UW1jaUJHekRmbXRKV0tUbXRDRzdVWkZDblFtTnF0NU85X21fb0IwdTZkdWMtQTVFZ1Y3S0pTOVlOYUJMUnFoeVdqMjdQVzR3alJKWA?oc=5",
+   "date": "Sun, 13 Dec 2026 06:27:00 GMT",
+   "vu_le": "2026-12-13T07:10:35.988589+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Avec une hausse de près de 87 milliards de dollars des réserves bancaires américaines, comment les prix de l'or et de l'argent vont-ils fluctuer ? - Vietnam.vn",
@@ -6447,69 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVTF4YUs3TDR5X0ZzZTREMUFBR1ozOHJkYkZfRFlzVUhHWUdwMUpnOGsxeVBNVDBHVTNrWFQzSVR6ZXNpSUhhODVBRnlxR3RsQlgwVWU4OWtDZm9CT3FkUFdBSW1LV1IxN2g1RklTS1hPMnZWMWxJVGtBb09lcUtMbDBJRnI3NWx5OEE0N0sxOTNSc3M0X3QtMEU3M2J1S3lWOEd3UTJ4Z0s3VGxlc282cVNYWmp5bnhORkJMc0FmWVQyNnpsNGlERzFuQkxBc0k?oc=5",
    "date": "Fri, 11 Dec 2026 19:01:15 GMT",
    "vu_le": "2026-12-12T17:40:37.695103+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street rebounds Friday as falling oil offsets AI-selloff fears, Fed jitters - CEO Economy",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOejU5VGo2WV9jalYwUGY3SVEwejUwMks2bHVjUGJXVFJBRHBNaC1wQS1JTFBrSlhyVWFOdm1ITEJSMjNiLW0yalowOUlCSzFKbnZES0ZaSUt0WW1RSXZTdklOOFI1LUhJNlN6VUNFcXhBX0xZZ2xfb242dTZtVkZjdDRDNW1NSkZNYVYwQmktZXhGU3o2a2NWTVkyanBORThUelJv?oc=5",
-   "date": "Fri, 11 Dec 2026 19:27:11 GMT",
-   "vu_le": "2026-12-12T17:40:37.695103+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "AMUNDI Cours Action AMUN, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aNk9jNWFDR3JXdHhEUlpXdEJMbWJKckYwSEpwak5uT0Zhek44ZGV4LXY2U0IwR3lENjFWOWF4dU5jdXRaNmNaZHdxUlZmcmJYczM4?oc=5",
-   "date": "Sat, 12 Dec 2026 11:55:24 GMT",
-   "vu_le": "2026-12-12T17:40:37.695103+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QTTV1b2RQZVFaMVMxdW5rSnNuZm14Vm94TDJyRktmbm03SkFTZDRWbmM2MXBXV0loN19nUmdzaUFLc25FaE5nOWFlWHZNOUY3QlE?oc=5",
-   "date": "Sat, 12 Dec 2026 10:53:19 GMT",
-   "vu_le": "2026-12-12T17:40:37.695103+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SODEXO Cours Action SW, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUN2E1bkNnSFpOUS1Ud2VPUU81QWFPX0lDY3RRVUhNeG9IUEg2NWJ0aUNVQnFxRkxfVmduWEtjSHJsRnpGMzJHaDZkWHM0alBD?oc=5",
-   "date": "Sat, 12 Dec 2026 07:03:57 GMT",
-   "vu_le": "2026-12-12T17:40:37.695103+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Weekly Equities Outlook: Oracle, Micron Technology & Nike - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbi1aOXZWMm53WERBUVJOUm5uTmw1U2FGRjduRHdPVU9uWGFxdGFxanUxNXI2R0JITnpMRTVrYnpNNmtOVmc0N2ZzazVWWVhGdjY3cU5FVlNBT3pwSzU1c2xRYkxKN2UzdGpfUjZMc1NSRS1OanNRZUcwT1ZMZE00SkNucGY2U0lRQ3ZKM2ZjUnlTOUtmTHZUT0ozbVJDdzk0bkVv?oc=5",
-   "date": "Sat, 12 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-12T17:40:37.695103+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "The New Drone Tariff Rule That Could Help AeroVironment and Kratos Stock - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOXk5blg0STlrWFVPTWg1N2NmaWE1RWN4RXpXZmdfMnpHbVBhLTM2MXBJTGxJQlY3UGQ2Nzkxc3BLSU5VNzJDTGxJd1luWXgxNG5PMmRWalg0Rm9IUXBXZjJhalVnUE9LMDNRdHJrNFBFYktDcThPWk9McGxRSFh3VVI2R2txdm1FajFHV1BwRm9nLXVGWWs2Yw?oc=5",
-   "date": "Sat, 12 Dec 2026 16:12:25 GMT",
-   "vu_le": "2026-12-12T17:40:37.695103+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Rocket Lab (RKLB) Set To Launch A HASTE Missile Defense Mission - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVEpCbjE1U2REQmg4UTRpbHZfWkJXWlJwTXY3UXNkVlZOVE0zMTdJUFpmQldyLWFqQVRxRF9uQ1lfOTIzXzlscXN0NUhvZmFEc0hROHVXUzRUOUZOQ0d0QllFeklyblNjZWdSOEUwMzVRZ21YS0c1M0pIdHlneG9WLQ?oc=5",
-   "date": "Sat, 12 Dec 2026 16:11:51 GMT",
-   "vu_le": "2026-12-12T17:40:37.695103+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTTVGdHRXd3A2NGlhMVlkbE0xYmRQSi1QUk9rSC1mODJPZG5uN2VRS2MxTmVhOFNYSHZfZktZVy1BZnBxX3FrLUotZm11WHRmcHJmOWJ4bXpfRlhYQ3RpSFlfMm1NWG81NEtVZWUzVmtVb0pEWG93UTRJMUJSSkpDWWkwTmdpSlJ0Z1NqU2FVaS10Nll6UU53clZaV0R3cWJYM29IcHFDTTJLRGNuUnNrUDh3S25hbWtOQ0VBXzVpN2phdkFwY0s0Tk1CdXE?oc=5",
-   "date": "Sat, 12 Dec 2026 00:07:00 GMT",
-   "vu_le": "2026-12-12T17:30:36.896906+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Energy Stocks Slide, Airlines Rally as Growth Concerns Hit Oil - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjk5SDFMckZVNzNucGNsWUJtWm5sbWxuWWlPMmFTM1NvODh0VVl1bmZCU3FkS2FwZmlFajNZRkFlYm1TY3ZxcDVBMmVsTC1odVphMDZBS3ptV3p1ZzIxVk5OVFF3Wi1BQUFlZi1iN3ZRNmh1Z0k3TnR4ZG9VUVFMd3B1aXN0YmdMbTVNcmREUW5GX3BhTlFhMWstX3NWVE5JTjcydlp4VmIxNkVZeWlUcHNB?oc=5",
-   "date": "Fri, 11 Dec 2026 21:21:17 GMT",
-   "vu_le": "2026-12-12T17:30:36.896906+00:00"
   }
  ],
  "erreurs": []
