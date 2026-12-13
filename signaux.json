@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T16:00:36.094841+00:00",
+ "mis_a_jour": "2026-12-13T16:10:41.608839+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44396.27,
+   "prix": 44336.68,
    "devise": "EUR",
-   "jour_pct": 0.48,
-   "mois_pct": -31.32,
-   "volume": 63.97901764,
+   "jour_pct": 0.35,
+   "mois_pct": -31.41,
+   "volume": 65.47524349,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJ2VlRkdWVnVWE5MnFzR2dYZ2JMOFFzVk5Qc0hhZE9kWnNiYmRtVHF6MGpsVnVjdHFHSU0xc0s2U3h3NHZZUXA2Tk4wb3FpTEQtUEF4T0pKUWVleTAxb3lnSUhDVWRvdmRpbE1TWkFIaDRnRTljRE1qWWpfbm90NF84SGJuWGMycGN4Y3BrV21hNE1rWGdmOS1oUzd1dUlIdFBnbE9Ia1VMV19EeFF0WEpB?oc=5",
+   "date": "Sun, 13 Dec 2026 16:00:00 GMT",
+   "vu_le": "2026-12-13T16:10:41.608839+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Strategists See More Frequent U.S. Volatility Spikes in 2027, With AI Selloff a Key Risk - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPVktKTXVOMm5NNU91TTd1Rkt2aE1xS1NnRDdVdTN0VzZNMWlEc1Zha0l2SXNPdXNKdFBmUE1UUGI3UzhUaFN0X1RvQmpwcWNseU4tUVNqdW5MVERfWXMzOUV0aS1pSFQ0akpUSHg4dlJpbV9uQU5Dd1FuT3phVmROdEpIR0IzZVh6eFc0UjlTMXBpd2hOcF9faU1PT3BQSGtuMEdYSlk2Y1FxT1NxbUZjdHpZdFNPb1N0eFprSncwdXVibHBBQTgtcGZhVFFRTmtyTF83UUFDM1FvV1VDV2lrRnFaazdKQlFTX3RaZ1ozRzVKcG8?oc=5",
+   "date": "Sun, 13 Dec 2026 15:21:14 GMT",
+   "vu_le": "2026-12-13T16:10:41.608839+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUVhoQUlYVzd4VERNc1h5YWh4dGVtN0hTYzR0bjJGeDdmeDRscWY1MUdjaHg2Z2RSVEZOWFZBdTZLdkVxZ1A4dzR2TWN1a3RvWUhzMHdPNEJ4N0Y2OHhjNWVIelQycnZHSmJHaFlrTENyV3pQTlZJdXY5cDVSYTk0alZCaVYzLVR2MkJxY3FqSFJLbG5selJkV2M2Y0F5aHkwR1VCN3ZySl9DWHo3anFyMnFMSFduVF90dU9hQ2x2SS1MRzRKM1RDTldhUHBRVWQwRlgxWndDLVFlYjhkQ01odDNpSWk?oc=5",
+   "date": "Sun, 13 Dec 2026 15:59:54 GMT",
+   "vu_le": "2026-12-13T16:10:41.608839+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRnU5YWtsc2FmS2gtakhHVmtaOW1lMnZjOGl4REFUVGRpT1hVWTVkaFpCNEdBYVRzV3NJbzN6Z1NSbVVxakZsaXprWnBPb2syUXY2d0w1dmozZU1PbWI1MFF5Wk0zeDdELVh3SGV4VDFMYkZsdnVpWklKOGpoUWxrMGVzOEVoM0RGcHRoNDNweHc0VFhhZXJvQzJORThIN0Q3SVdWTlFNblZBNklCSjNVZTYtYW9TM1hrb2daSl9OWFBBOU9ieE5R?oc=5",
+   "date": "Sun, 13 Dec 2026 02:37:00 GMT",
+   "vu_le": "2026-12-13T16:10:41.608839+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "AEVEX (NYSE:AVEX) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQ3NVbExSdUt5eDJhVzU5LXYzVDd6djF6WFBGNWpNT0RVNHREMEpGYUFqMkc3eEF0LU5hMnJYTi0tNWxkVlJIVmN6WTlSV1hEelRpb2RiMFdTbTVHQlZ4bTFYdDh0NjlUYjlKaS1B?oc=5",
+   "date": "Sun, 13 Dec 2026 09:46:19 GMT",
+   "vu_le": "2026-12-13T16:10:41.608839+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "U.S. $10.8 Trillion Retirement Market May Open to Crypto Under Rule Taking Effect in February 2027 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblVXcUdYN3k4RmVyck1WWlk5dl9VZVdSQ3EzN0xLOUNsR0liY1hLM003X1l5VEVnTmVxYS1sMlF0M0p6TG40UHlxSDgyZXNZd0c0dUlYQ19Ld3A0MWNWMGptUzFaaldESHVLVFV1ck1wX0FTS1JvcDRYeGZXYV9iTXdSd2lleTEzZEdwRlcyeFFWb3QzeVpGZmlHekFHZ01hbWtKMUppc1JrNlprWmNDNFRZaEpjcXdXZEU5WHJZby1RMWJ3OGVISkg3cHJ1RUx6RHZ1SFFrcU9MbzE3aXotWFk3aDZqT1VxUXdOcmVPT2Q?oc=5",
+   "date": "Sun, 13 Dec 2026 14:20:06 GMT",
+   "vu_le": "2026-12-13T16:10:41.608839+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "ARK Invest: Bitcoin’s Fall to Realized Price Typically Signals a Market Bottoming Phase - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPaERRT1RFUFNGVUhoU085X1BudmhWbU9BWjB5TERjZmdleEwzOWNKUzBXSndnRHFBX1VuWENlNzVmZXlnWGo3Y19TRTZscDltUkluYUdkTjJjNXhncGNpTldDUTlzSHkzRjdFV1UzWkNNbE90SjJCV2t1Uml3YmdDQkZJblZyM3NTRlRVMWdPWTMxY3pWX3hqSUZxUWFtaHJabkt3OWlpM0hXSlo2M2lUcmZFaTZxNTluZDlxcGdScG1vOV9vOGtHYzhBako2dVVYZEVVZThqeEptSE1KSm51SW9ONA?oc=5",
+   "date": "Sun, 13 Dec 2026 14:46:18 GMT",
+   "vu_le": "2026-12-13T16:10:41.608839+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon - TIKR.com",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOTEFFc2lHeFBvRngzblEzWnFRNmRtSGJhMTU2U2VucG56Z1J3THNheEVMaThLSUk0NEtiMEtlMDB1VVlTbVduSXgxSlNud0ZnOXd5TzYxMGRuOHAtdnhzQ0JfRV9nbjJKX3ZfVGxqVngzd2ZoV0JDZG5ubEtsV3ZyQjRFOS12YlRYNTQ1NGxmU2ZhSlJ3UjNEUlBHWUs5SzJvUlNKX3BDUDhtbExybE96RFNTdmV2Ul8zS3Fkd053anRQV3VTX25DOHFLNFgyZzJfVUdQamo2dFhJQ3RfX1FPeEpEMzVpYmtFSktjZ1RfNHdWUVZBQXNwSnRGaUVzbnNk?oc=5",
    "date": "Sun, 13 Dec 2026 03:20:23 GMT",
    "vu_le": "2026-12-13T03:30:35.340583+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY0hidGxjcjlNN3JMMG01elNxMTZnejlUbUxuZUdtZXdkTnJlSDVvMkZJaVFGd1NtR3dKRmtqejRYbkUzUW9WQm5KMGpqNExTUWFiX29TU3lVQ25ENjk1U0RUNnVMZ0VpZ1NKQXNZVjc3YjZyQWg4cXFTUGhIWUhxcnBHekVaeVl3VXlyOVFrai1OQ05qT3hUenl1QkNFTkI3TXZrMHZnVlhSZ0M3QXhFNWpuUXItRk5PMG9OaWs1OXpqWW5EU2l3VVFzcm9mQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 15:19:12 GMT",
-   "vu_le": "2026-12-13T03:30:35.340583+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "The 1-Minute Market Report, December 12, 2026 (NYSEARCA:VOO) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU2swYWc5LVZDSDl6b19xSVhVZ0JxZVNMQ2ppVE84LVh4YTNFSnd1VWV1Q1pOcTlZVll5UzBBTU1vTUdjTXNQVnAyWHdJai12V08xV0lMaDBkdllHU2NELUZ3aUpnVWpvOW9NbEhGVE9rZmlFUlJPaF9KZHR0dFZwTWFrNFpManhDT0hjbw?oc=5",
-   "date": "Sat, 12 Dec 2026 12:57:12 GMT",
-   "vu_le": "2026-12-13T03:30:35.340583+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Dividend Stocks Investors Are Watching As The Fed Pushes Money Toward Value - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkw4cUc4U2d3Q1JQTUp2Wm1lUS1TRFVheGRsTHdLcXYzYjloTTJrb21Hd2xtX2VyMGd0ZVBaa01heTd3MVpBY0hpWmRlaGk0VHMwODdoRTRQazNMWnR5ZExlS3pPQ3d6WTlYSEhXdDZ3TWpNbnM2TTVNb0piX2pVcE5zeWtZLUtnNGczREFtWURMNHc4OHpRZVRKUFZkWEV1X0o0?oc=5",
-   "date": "Sun, 13 Dec 2026 02:07:00 GMT",
-   "vu_le": "2026-12-13T03:30:35.340583+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
-   "date": "Sun, 13 Dec 2026 02:20:25 GMT",
-   "vu_le": "2026-12-13T03:20:42.364314+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours de l'or aujourd'hui, 13 décembre : l'or SJC est supérieur de 18 millions de VND/once aux cours mondiaux. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT2FVc3RrWWpXYmZSSFFlVFhieE1McXBWRmpDMG9ZdFE3ZUtJZW1zUlptcmpvUElBOFZ1d1kzVFh6LWZhZ1Mwcmp1TG4xRy12Um5wNVBERlBCRVFKeEl0NWk3NFRUTVp3SERreWhrTGhtS1AwQ2pKcUl4dU1HTkgxbFdFMUVvWExrakR1ZGxTUnJBNDg?oc=5",
-   "date": "Sun, 13 Dec 2026 00:16:45 GMT",
-   "vu_le": "2026-12-13T03:20:42.364314+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Huawei's Ascend AI Chip Shipments Top 1 Million; Targets 10x Revenue Growth in Five Years - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HMlRvVlR3U041RVV2aGxNLU9MLVRDQ28wcVdkOVdMRDZaYTFIUEFHMzJvQUxuQkVkQ2QtRXZlMVpaX21fQXQ1dllncnM1dExwdWRXcnNaUUNiQlVTSGRHeEFVSFRMSGttUlhWaHpncWMtNkNMcFE?oc=5",
-   "date": "Sun, 13 Dec 2026 03:05:00 GMT",
-   "vu_le": "2026-12-13T03:20:42.364314+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Sun/Wang win WTT Finals mixed doubles title in HK - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5wcHFXVS10TFdsZWJYTEJHZ3lMZTZxUHA3VUVUc1ZsSjhQU3ROdXVIT21FSGN5TUFKUWFXMk51cGR6RHZMc0NJT0RNTEVrcHktRU1DcUhkeUM?oc=5",
-   "date": "Sun, 13 Dec 2026 03:01:48 GMT",
-   "vu_le": "2026-12-13T03:10:35.880914+00:00"
   }
  ],
  "erreurs": []
