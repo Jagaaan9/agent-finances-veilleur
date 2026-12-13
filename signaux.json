@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T22:30:34.535305+00:00",
+ "mis_a_jour": "2026-12-13T22:40:35.730789+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -178,7 +178,7 @@
    "devise": "USD",
    "jour_pct": 0.04,
    "mois_pct": -2.42,
-   "volume": 1555,
+   "volume": 2076,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44238.56,
+   "prix": 44317.2,
    "devise": "EUR",
-   "jour_pct": 0.13,
-   "mois_pct": -31.56,
-   "volume": 102.31903146,
+   "jour_pct": 0.3,
+   "mois_pct": -31.44,
+   "volume": 103.80717042,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVU9aSFB6bWNlMkdvak85c3lZNVJCQzM1NEl5WENJR3FRZURycVV5bHMzVDJZVXBwcThyQ0h1eF9IeUY1WTJzblBnUC1JN2lXYThTYjNnUWx1c1dIUW5VVFF5ZnZUSzhrYVJjX3IxRHZDcmRKSXFDa2tBb29fRWo0QVVfT0N2MWxWY2R4LUJUd2tVVVcyTWZsaGFHUC1SSVlic2VzREFn?oc=5",
+   "date": "Sun, 13 Dec 2026 21:09:28 GMT",
+   "vu_le": "2026-12-13T22:40:35.730789+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Integra LifeSciences Holdings Corporation (IART) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUTTR5S1d1NW84YzFZS01LYllLbXRKQ2o1UFd6V1N3SWxKOTRYaEdtTDdENFBJU0gwRTc0V3F6T2hSQ0pGSlhwLXlhZXc5RmpLYVE?oc=5",
+   "date": "Sun, 13 Dec 2026 10:59:26 GMT",
+   "vu_le": "2026-12-13T22:40:35.730789+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Defensive stock rally hinges on earnings outlook and AI sentiment: Goldman Sachs - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVDhLRE01ZTBIRE1KTmR1WERSLWsxeGxrNkduSTlXc2V3b0k5Q2xoS2NfQjk2dmtfaFRfTTlHbHlOdV9mTTl4cEVfTXZXNF95Zl9jd0RWZktycXFHWFdQSVFISzZCNndSZ0EwSi1JUXE5NDdWdWpMQ1FiOHhOYk9Db1dxeW9wSDZBZDduOEZkRVpiT0MtajdLMVd4VUtSUXVTSzV0MlcyXzI0TW5oYXpGMU9UN2FaLTItdUtUSTlLZkFiNkl6RDJkVzl0eF83anFGdm02ZzZ5UTg?oc=5",
+   "date": "Sun, 13 Dec 2026 16:33:10 GMT",
+   "vu_le": "2026-12-13T22:40:35.730789+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Volatus Aerospace Inc. (FLT.TO) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkRldsRFVDcmZMYVlQczVFQWtYVS1PWDR0cjh4VUswd1o2bl84RjZOX2dERGM4OWQxM21TZDVWUnhsNmI1MGh1N3dfN2hmWWlPTTM4NQ?oc=5",
+   "date": "Sun, 13 Dec 2026 14:22:23 GMT",
+   "vu_le": "2026-12-13T22:40:35.730789+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - Nasdaq",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONkg2ZkFxV1lrT0VvanljUFh1S3c0LXVCSi1IcjlvLXZpcEo0R3QyZkd6T2ZVRmVXNThQMDA4bWlETnRDTEZRdDIzNE1Vem8tWjcwM3FqUWxVUXhVVHB0UW14RTRyUHV1bU1JeFlBZVB6N3lldGxGUVNTdnU2SjAteVlvUTRwMXY0Y0VHNzlkWmZWZUxxTDhUeA?oc=5",
    "date": "Sun, 13 Dec 2026 07:52:00 GMT",
    "vu_le": "2026-12-13T11:00:35.017032+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Why scrapping late penalties hasn’t eased pressure on China’s food couriers - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObTI0cXlnbVk0aE5Sc3NranpxYzhDcXVLaGRiVGwwSFJVUkZScnhjb3A4TVNDSHIzZzh1ZFV6QUkzMHRjNGVuRm1RcmlaZlZoM0JQZXFjV0poa1JzVmVQd2J4TVJ6U3dPWXJ6cG9DR25uMDd6R1BORVdQZ0lIQi1rRTR2VDdzVnlzVmUycEVEVDA2RmNaUlgzaGNQLXlyd2JGVWF2RC1meWVndV9XZG90QXJBbkNpeEhQVlZ0YmZpSTJaSTVla2p2LU1WNXY0T2w3SGJHWFF6Qk5MbFpBQ1NFQ9IB4AFBVV95cUxObTI0cXlnbVk0aE5Sc3NranpxYzhDcXVLaGRiVGwwSFJVUkZScnhjb3A4TVNDSHIzZzh1ZFV6QUkzMHRjNGVuRm1RcmlaZlZoM0JQZXFjV0poa1JzVmVQd2J4TVJ6U3dPWXJ6cG9DR25uMDd6R1BORVdQZ0lIQi1rRTR2VDdzVnlzVmUycEVEVDA2RmNaUlgzaGNQLXlyd2JGVWF2RC1meWVndV9XZG90QXJBbkNpeEhQVlZ0YmZpSTJaSTVla2p2LU1WNXY0T2w3SGJHWFF6Qk5MbFpBQ1NFQw?oc=5",
-   "date": "Sun, 13 Dec 2026 09:00:07 GMT",
-   "vu_le": "2026-12-13T11:00:35.017032+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0NWODlFbnhxVFNEekxDWU1RNUozamNiSE1CV2g3OFAxbmVlUlNYU1ZhdXRkTTk0Wng5dVB6U1hiOFUxaDBGWjk5S0RKUFJuNE9IWEJuajdoR2RPMERkZnJ0d2N6cGtkdDBsSGRjTHE3SmpPRjB5T3VFcVRuNHllMFItdnl5aTh1Vk16OWc2X21kYklXRDRGX1kyZw?oc=5",
-   "date": "Sun, 13 Dec 2026 00:20:00 GMT",
-   "vu_le": "2026-12-13T10:50:35.632690+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "SCHB: The Value Rally Is Unlikely To Last (NYSEARCA:IVE) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRVh0bl9rU0c5SkticS03aFNaTU9rdEFNc1IyQXRKd0ZuYzRkTXBkQ1JfV094OWNkeU1uSFhZMUY2R2tzVEhtdWlFbGJoS3JrbXpnVXhLeHNQeW5IdE1hS0FfWDlqaXF1eXd1cDF2QXZZRDg2c3JHLVFBbHVGTFZyaGJrZnVOcmY2?oc=5",
-   "date": "Sun, 13 Dec 2026 07:26:02 GMT",
-   "vu_le": "2026-12-13T10:50:35.632690+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Reflect pauses eHYUSD market after $9.86 million exploit - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNdmRzcEtEX0ZtTWc4dThRVl9ZOEZERjV2UGt5QkNYM2l1cTBpLXFxWWQ3dmxPSVhXNUMwRHlzajRoSmVMSUtuZ3lIazBURTFXaEEwaDNCdWJNTkVVU3E4TmJZbzhHQjZ5bWhDclJfc0tiS3J1aElSbHh3?oc=5",
-   "date": "Sun, 13 Dec 2026 10:27:03 GMT",
-   "vu_le": "2026-12-13T10:50:35.632690+00:00"
   }
  ],
  "erreurs": []
