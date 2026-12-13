@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T00:10:35.747754+00:00",
+ "mis_a_jour": "2026-12-13T00:20:34.540437+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44201.86,
+   "prix": 44332.08,
    "devise": "EUR",
-   "jour_pct": 0.04,
-   "mois_pct": -31.62,
-   "volume": 0.16856196,
+   "jour_pct": 0.34,
+   "mois_pct": -31.42,
+   "volume": 0.84149689,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Petites valeurs : Rebond, alerte biotech et opportunités à ne pas manquer - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQR2NzYThpci1PQ0sxUmFqUlpuczRXYmdFMGtLUkFqNW9PTkZvdkVKeVNxNGd3NEZydmVMTFhYRWp1TWJUeHF0a2RPWTNqeVVjVVFZTHEtU0NUeHRja251OEFqVlN0ZDlnTWFnTHNxbHUwTlNiUXh4MlRSd0gwM3ZOY2lWYklNX2M1V3dYLW9ZUVI5SnNpa29qNy1XRGY3eDRYTEdHT0ZoZ2NIZFBvTWdldHNXOXJsR294UGczbzNGTmlhbHZPSWNqeVRKczF6Nmtic0w4NmwxUUoyTzdRTDVIdTAzc1JvLXpqX1R5aFE2cndtaUliMU5QOVlPZ3NJamItUjN1Q19HWVA3cVFNbkgwSjNfanR6UQ?oc=5",
+   "date": "Sat, 12 Dec 2026 21:05:00 GMT",
+   "vu_le": "2026-12-13T00:20:34.540437+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
+   "date": "Sat, 12 Dec 2026 23:22:50 GMT",
+   "vu_le": "2026-12-13T00:20:34.540437+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Sun Life Financial Inc. (SLF.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KS0ZGVkJ6aGc4enRna2MzeTB6QklsZjBqQVV2Wk0wdm1kQmhKelF5NnZUdGFMeGRfZWQtU19vOWc0bjBNRkd3bzZ4UWFzNXk3a2dONA?oc=5",
+   "date": "Sat, 12 Dec 2026 16:18:03 GMT",
+   "vu_le": "2026-12-13T00:20:34.540437+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Indian Hume Pipe Surges 8.25%: Mixed Technical Signals Shape Weekly Momentum - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEoyN3ZFZDdRbS1zakg1M3Y1dC0tZHhORkxvaGJzOHNHay1JdHF5SUlSREQ0c29rSll2SU1DY2UydUVjUzc0YVBPaEllT3hjcmF5cTNFRjJNQWZiUmhRTkNKVnNmUFpDa2JKTC1BdnJGMW5RcGhPTV8yb19aNmZpTHNFRFVrd3d3cmp5Rm8zZDNmM21XbWpzaDZFSDA4TDAzamNRenZzd09iOThMWXpYUEJaeXlwOE1NZFFGd1N1bGJ2ZmxXdllhcGVnYw?oc=5",
+   "date": "Sat, 12 Dec 2026 08:40:04 GMT",
+   "vu_le": "2026-12-13T00:20:34.540437+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy - Bloomberg",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbG9QVy1YbDl6M1BPZUhzcnpheVJJQ1liWWo0dlA4d01POWtPN1NPMzA2ODh5NndHNzNsTWhIRUVIZWMyblQ5QzN6SVRoTGQyNkxaYjhtR0xnVExsaGwyWmJKdkRiWmNSRzZrSDJfY3dqMjVPbF9vb3FoNmd5Vkd0R2Vzc2xoV3U2ZlhidWo0TTBfNGlhRlRBS3BtZ01jZ2N5dU9mYms5bTl3MlljZ2c?oc=5",
    "date": "Sat, 12 Dec 2026 12:03:03 GMT",
    "vu_le": "2026-12-12T12:10:35.187082+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "MiniMax keeps M4 public, opens limited tests of a stronger AI model - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCN3lTb0cxNFZjWDMxSHFJV0g4Rk1RZEQtaEUwWFVqbVlJZE9EN3lLc1d3cXNFcWhWQ2piOThId2NnQ19QTHRBX1pwaG1lMDhJZ3Y1MTFhNVFKbm9IMnNMeGlKUjhBQXZvWktkMkhxMDEwU09DczhKb29mV3Z3X2s?oc=5",
-   "date": "Sat, 12 Dec 2026 11:36:49 GMT",
-   "vu_le": "2026-12-12T12:00:38.276087+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "GalaxyEdge Acquisition Corp amends merger agreement and updates shareholder structure - Investing.com Australia",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYVVmMmdSMDBtZ0N5V05xb1BtcTFoVWZaSkZnSzdaZjNZb0Zza1FuWUJ1M2o3NmJLM0g2Q0tvOGRtT25Bd0kyMGxvQV81TzhWcy1pcXpJY1Z2VEpGdENWMkpVWmlKNWdEMEJKNzg4dHJqdVZ2UDhNVEN6bC1ua0paNUJlZnc4M2lGR0Zza1BpR0NFT3RyU29Yblg3TmNaeUhfSHlNR3hWbmtVZmkyd0hvSmZreVFCY1NNSnR1VkM3TVRiVE0zckgzeVF4UWoyUEw2UEktNlFMNHJPc05DSlZr?oc=5",
-   "date": "Fri, 11 Dec 2026 23:22:18 GMT",
-   "vu_le": "2026-12-12T12:00:38.276087+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Blueport Acquisition Plans Dec. 30 Vote on SINGAUTO Deal - StockTitan",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVExDQkx6ZHlIcjJFeGVLTDB5cU5vZDIzQ01oemgyR0tMNmpGb08zMnRmcnRoM2hmNVo0c3pCdFBhbHZnZkY1bjZjcERIaTR6Wi1lcDlEekU5NXFhbWNZRVVHM0RxX1c4ZWZRRS1rUmd0VHJIX2Z0TXR3TVd3d005b1NVaVFkQ3F2bVMxRWRMYWFJaDlrcXRpb01reGVVVU9GY2dQRmREMU1tMm9YSUZlaWU3QQ?oc=5",
-   "date": "Fri, 11 Dec 2026 21:31:22 GMT",
-   "vu_le": "2026-12-12T12:00:38.276087+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Weekly Review: Global equity markets under pressure, India holds firm on domestic buying - The New Indian Express",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmZaN1RLRXJ2WE1pVDNYdVRLd295WmdFYVF5RG9MSExJRFR6aEdCM29GQkV0bVRnVFNuZVVHN2cySXVaNmp3b3FOeS1BVUMyTHNCeDQwbzdYd01XX0hoMlh3YzhkSmdXQWs2WmlfdkdDTGoxUjlSdHpVUlR6UHViWnRUdTVCcHVMemFKT3F0VVVmQk9pWTY3VUN5MF9sRlNNcE8zbElqQUtSN2RsWFBBcDVDZENkdlh5WjdWQzBTMGtWMUdac3dFdHVCSmlYNHN3UDdoX3RzY9IB5AFBVV95cUxNeHpjaEZERmx6UDlkNkFLTnJ1eDVnVXJCMkc5Z04yRFg5RFV5X2dpTWJRZWJiOWlhSDM0YzZONGo2ZW1udjlNb3hoRWhIMzVDRjFNSW1FVE85OVZFYVB3aEIyMUlWWFFfWHBVcC1BSTBFYkZBRXBhblBsVWtkN2dRM0h4N3I0TGdybW9kYkN4azhYX2Uzd216NmdLSHlnMmV0U2dmQlZKcDJqLVpSMmlveUxPQklyN2ViR0t2WEtTSnNEQWxJZ2daU05vWEdWeFV4SUhxUkRLQ3ljZFFGdVZpVlJyVnU?oc=5",
-   "date": "Sat, 12 Dec 2026 11:44:35 GMT",
-   "vu_le": "2026-12-12T12:00:38.276087+00:00"
   }
  ],
  "erreurs": []
