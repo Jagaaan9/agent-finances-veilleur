@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T09:30:35.412634+00:00",
+ "mis_a_jour": "2026-12-13T09:40:35.740322+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44797.55,
+   "prix": 44751.5,
    "devise": "EUR",
-   "jour_pct": 1.39,
-   "mois_pct": -30.7,
-   "volume": 37.14298299,
+   "jour_pct": 1.29,
+   "mois_pct": -30.77,
+   "volume": 37.26341524,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Marché crypto semaine 50 : gagnants et perdants - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ad1NVRnJUMVBuSXNVaWZ3eXFxRnZlVjdGU1prMG9zZ0VWRHZNX0ZtSGRIVkswTTRVa2F5UURrazM0YjNYS1oxY2VHb254UGtzYnExNThSRl9pd3FNSzFvRk9XeXFydjRSbC1IWkRhRDRLVUdFSWR1ZEhXVXU4alU?oc=5",
+   "date": "Sun, 13 Dec 2026 09:33:55 GMT",
+   "vu_le": "2026-12-13T09:40:35.740322+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le prix de l'or mondial clôture la semaine dans le vert, les investisseurs restent prudents quant à la Fed - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZnhKeFh4bzBoT3A2eUJNY2pfcDNoSk9fcjk0YWttYjg5cWxZcGRva0pRcXFlcVdTbkV5dE1tUEtCb3U1THNJVlhWZXczcVRpZkZBNjRRQkNFcW90SnA0TGhGRFBYaVRiaXhqa05UQUYtMXR1a3VEdEZTakVybG9tS3M0X0swSmVGdldVUHB4Vmw1cmtjdDN3eGFSQWJoSDl4VVp5Y3lUZ3lmMmZ2dDh6c2ctbXlGVTJQMmgw?oc=5",
+   "date": "Sun, 13 Dec 2026 09:30:00 GMT",
+   "vu_le": "2026-12-13T09:40:35.740322+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Fomo App Referral Code \"rohit40\" – How to Read Charts and Analyze Crypto Market Movements - Steady",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0VCWlJMUWhXM19yVEdqUDFjYVp3N1I2aEozZkdDNUl1WDAyTFQxbXBxQy10ZW8zbU5hM0laZTI5VlBJelQ3VFNsUk51bjlJVHFROXlOcG0wOHliSTNkMmNiUlBZSDFDRGpjYndCdkZtY054NWpwNDg1YV8xYXktWF9sM1pnYlNBTTk4bXVQb0VwV2dGcFgtdW1adGdqR0kyQWxlVQ?oc=5",
+   "date": "Sun, 13 Dec 2026 08:58:31 GMT",
+   "vu_le": "2026-12-13T09:40:35.740322+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Exclusive: Edinburgh-founded encyclopedia firm steps up legal fight against AI giants - The Scotsman",
@@ -6489,28 +6510,9 @@
    "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcXN0ZWZmQ3B5TlpqUWJ0Si0tSTByeEFXLUtndHZxbm5IUWNGUEZaYnY5Ym01cU9JZ1hMaDhYbmVuX19rVzZtai1wWm0yS2k3bmxlOGFrVDhfSEQ4dHpoY0MxenpvT0Z6YUtMSDgwLS1hZHZ0ZEEwcWQtWWMzU2FJUkJ0bnhwcVRVQ21XY1VLYU92aFl0Ymc1ZVRkT013Z1BjbGRXY1Y1bC1HMDA0T1BoZnVvbzBOT1NjZWdUQ1NhSlhQZ0RfYm5XMjE2ejd1M2Q0WThyVEY0VFVuVnRQeERNYUIzcF9RNUF2bGtUd1pBanUwdDhFZGlMRWJVQ0R4WXZzcFVzYUVJbXk5UUlFbkJhYmxCbw?oc=5",
    "date": "Fri, 11 Dec 2026 22:46:00 GMT",
    "vu_le": "2026-12-12T19:30:36.019788+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Ace Green Holdings’ McGlynn Gets 165,645-Share Option in Deal - StockTitan",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObktBUWpMaGdwSnIyRDg1a09GNGZPamlKb29yOXplRXdYUVZQa0Q0QVhjbVhadjRKMnFrLUt2T0RSXzJBdGdFTC1pVUhpVkNUNlFPY2hwQkNWSWctaUJRWlFaMWZEbmxiRkhaSGl5VC05dVNRd3lma1dDOEJpMFYxLVJYcGk4SURJMEItblFJay1RSVQ5Vlg4Z0lsc3NxSmJmQ18wdzJWVWhzM0JJUVl3RkxYbzRoYm8?oc=5",
-   "date": "Fri, 11 Dec 2026 23:26:12 GMT",
-   "vu_le": "2026-12-12T19:30:36.019788+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Volatus Aerospace (TSX:FLT) Stock May Be Overvalued After A 33% Slide - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUGl4cThGVldRNjEtalJiNkJlUm85c3YzNjdoQVhBY2Zja2dSYlpVVHdXSm9OQUNhVHJpWklQTENDZHFqTVkxMGQ0YWdiWU1zLWZaTXpha3E1NHp1R0UyenlUYWpvS19mQ1NKbnJwUUprNjNsSWVVSUtLUWpfSlRWUURMQXZzT2RJZzdqRmdrWWZRWmVXUDFPeHowd05QcWRiYXVzRU5KMmVuNXZmcG9qREp6QjBjWVFBNy1qUVR5cmM1bWpzTlR4djFSVnJGQXpheGgtRzBqRDFvRGvSAeABQVVfeXFMTlRreWFTZ0IwNzlDMHZQaUl2dVJLWGl5SHlLRjFfM1MtR3RreG9rZmFVWUo0RmlWeTAwTjRVYUpTWGFvNFFRM2hhbk5BYUxpUWxJZTVEM0dYX0xwRmEyaURqWlNQeWdod1RNaHJDYlRJcFRNQTN0YW5Ya0dRQ3ljLXpidDkxUHBuVHpjRWVwY3VyV2RrTVNodW5SeGNIQ21JRkxwVzYyN2xNamFyNUdFM2FXeFB5UEQ3UnI5ZHNwcXEzU1Bqbkg2ak14ampLdTgyMmdmVVVqZXAxTTNLVlp0bHI?oc=5",
-   "date": "Sat, 12 Dec 2026 19:10:46 GMT",
-   "vu_le": "2026-12-12T19:30:36.019788+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Chemplast Sanmar Ltd Surges 20.98%: 7 Key Events Driving the Rally - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR0tmcmhDeXB4UnMwUVlLQTdlb1IteFdxM3k5UENfazFaSThwMlN6UTg1N2lhQVppbDEyMkd6WEpPSmV4Y0lRN2ZDcC1pQzM1dklZZEFfcjdJMTRJU3RJOW9pZGRhWGlYZnBSeFBfSGs3WGgteWxTLWp2aktDdzRYYjJuUldRSlpLZ09OMTBKbTNxeGh5amFFeUxXRXR4Y2ZnUFd2d0JjYXRyRkdTWlRZTV9Yb2tNbEUtZTRLcmFn?oc=5",
-   "date": "Sat, 12 Dec 2026 12:28:15 GMT",
-   "vu_le": "2026-12-12T19:30:36.019788+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ]
 }
