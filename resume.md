@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44266.43 EUR, jour 0.19 %, mois -31.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44283.48 EUR, jour 0.23 %, mois -31.49 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
+- [Chine et Asie] Editorial | Drug regulation milestone advances Hong Kong’s hi-tech growth - South China Morning Post
+- [Crypto] XRP price at Dec 12, 2026 at 9pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 12, 2026 at 9pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me. - AOL.com
 - [Marchés mondiaux] Barclays’ $1,250 Target Says Seagate’s Selloff Went Too Far - Yahoo Finance
 - [Crypto] SOL price on Dec 12, 2026 at 6pm EST Crypto Prediction Market - Robinhood
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Selon Kaplan, d’Anthropic, l’IA sera à l’origine de presque toutes les grandes découvertes scientifiques d’ici 2027 - news.lavx.hu
 - [Bourse de Paris et Europe] ABB envisage une introduction en Bourse de sa robotique face au blocage chinois du rachat par SoftBank - Bourse Direct
 - [Rachats et fusions] Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail
-- [Rachats et fusions] Gopal Sponge and Power Completes 55.56 Lakh Share Acquisition in Vraj Iron - scanx.trade
-- [Banques centrales et taux] Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - TradingView
-- [Banques centrales et taux] Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - TradingView
-- [Marchés mondiaux] Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo

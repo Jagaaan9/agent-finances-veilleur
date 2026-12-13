@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T01:04:22.863026+00:00",
+ "mis_a_jour": "2026-12-13T01:10:35.068933+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44266.43,
+   "prix": 44283.48,
    "devise": "EUR",
-   "jour_pct": 0.19,
-   "mois_pct": -31.52,
-   "volume": 1.48181587,
+   "jour_pct": 0.23,
+   "mois_pct": -31.49,
+   "volume": 1.51701736,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Agenda du jour - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTE4clk1STJVREk0cDJhMXlLWEM4M2pkS2kzQ2lVUEpocVYzOWNGS1gydjJHemstNk82STItTE5FRnBjUkp4RnhUTmNsZHJCLWpBZ3RBNGhpUUdKYUNMQ1NEQUR5Y0xPZGRHbF9DS0ZrbEJGWWIxZnhYZlRjd1FQa3hpdm85eUxQOS1MeGlKVnppSG1OT0F4ak9QMFB5b0VPWTV0ZFQyUTdBaW9yTXk5ZkFjTWxLckVzNWhKdQ?oc=5",
+   "date": "Sat, 12 Dec 2026 21:34:29 GMT",
+   "vu_le": "2026-12-13T01:10:35.068933+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Editorial | Drug regulation milestone advances Hong Kong’s hi-tech growth - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlM1VmZrQnBjNE02LVNmSFRLdUJNOUN5LUdrSFg1TGxDTU9sV3lpcTZSZjd3NXd1R3RIVU5ZZHJpa3FBWG00QWRoMXBPUlZuRXNQWDd3eWJkcF83dUNqaUFsS0Z2VGo0b1NfQXRYRUpBck1ZX2hlTUpLNnFmYWNjWEZYZzVyeVFreU8xQVNVVi1oTlg5X0kxcTFYM0RCYTdIWmlFUkloU1pGZkFYX1FKblNKQdIBswFBVV95cUxQWlM1VmZrQnBjNE02LVNmSFRLdUJNOUN5LUdrSFg1TGxDTU9sV3lpcTZSZjd3NXd1R3RIVU5ZZHJpa3FBWG00QWRoMXBPUlZuRXNQWDd3eWJkcF83dUNqaUFsS0Z2VGo0b1NfQXRYRUpBck1ZX2hlTUpLNnFmYWNjWEZYZzVyeVFreU8xQVNVVi1oTlg5X0kxcTFYM0RCYTdIWmlFUkloU1pGZkFYX1FKblNKQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 23:15:11 GMT",
+   "vu_le": "2026-12-13T01:10:35.068933+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 12, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMm5lWU9Ea1M4b0ZLM1RQczBpc3hLbDh1WDhEd0hvUmJPdjU3YVFRZlBJcnoyd1FXbHNTTmc4SmRORlkwTU5NM1Q5MlkzT1N1VU5KaEloUUFsR0lZWkFkcURTSG84d3Vib21GTXlrWnZtcWNsSHU4SHBjMXkxUlhkLTFDcTN2QTkwSlZfWDJsZWQtMHA3R0Ztb3pLY0l0bkd5alhydTdLOXFzbXNfZGc?oc=5",
+   "date": "Sun, 13 Dec 2026 01:03:57 GMT",
+   "vu_le": "2026-12-13T01:10:35.068933+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 12, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOenppeUUyR1hWeWlwWG9reUlXTnVxaC1wV1FDTERZTGFVX2VEd1lQUDVGTWJnWkk5U3FBV096aDhQWmwtVUtNVmhjeWZMYnhQdG1wdVJrWmh4QXJFTlZTNHBNSG02U2FlWkJkOVZta3JCbUEzRGhIZGNfdHZVR0dSR20wQmdjYkRHSlRUZnU4UWxxd0lKdGxZeGJ0WEVVbzBaVWlVVC1uYjBkRjhDR2c?oc=5",
+   "date": "Sun, 13 Dec 2026 01:08:19 GMT",
+   "vu_le": "2026-12-13T01:10:35.068933+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me. - AOL.com",
@@ -6481,34 +6509,6 @@
    "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmx5S3V3VkJISDlmUTg0MzNoZk12aWZfckw3OGU2MnZNQUZEcElOTW5CWXVHazYyczhGc3pEMmF6YzhPUUxCTmhLcUhzUGczMzh2RFd1QjlRTlByYUdtSzlfd3h4RFIwck5FdmdZTTlMbTlzd3BPS3cyLUFhUjF1MEQwU3lSOGgtVUtpLWU2QmpNS0xHS0RCRFVDOXlWQ0FVN2I0aWdyQ0Z3LUZVbXZEUURzSVhUQTZKeGoyQVlPZk9XTk44SmtXQXpkUVUtcU1kSVZqN0FUZ2V6VWxRZS0wOUphd0E?oc=5",
    "date": "Sat, 12 Dec 2026 12:26:50 GMT",
-   "vu_le": "2026-12-12T12:40:35.315284+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Affle 3i receives competing proposal for Perion acquisition, termination fee set - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONldhZkg1SllwV3Y1MkhRRG1lWDZwZnIyUnVuRGRtVTJzZVpWZks2Q1V3V2dGd3kwaG5jdzA0UGIwUFBlczF4TTFid193LVZjWlFhcUJoUUpKOVZxVkpqV0V4TFVfVlo0R0ZGMGE1OFMyTDVwNmpHWXRZNmxma2FwelhsNW9SU3RlTG5nMFNPV2E4NHRwSzU0SUQxeHpMUDhqdk1NSWJMTG5rU0pVXzRiZ3ZBbVd2LUZwRWlJaTJMOG1nZw?oc=5",
-   "date": "Sat, 12 Dec 2026 12:38:42 GMT",
-   "vu_le": "2026-12-12T12:40:35.315284+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Broadcom: A Dividend Growth Machine Coming For Nvidia - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWVU0eXRDZFBpQmhSU2kySGd4dktQdnBhY0tDQ01PMzJqSjhlOUg2YXFob3JKSkpxVE5JR3psZGFWejZZc3R1WndlcUQ5NlJacFhsVjI4cVlQaG9DTHM5V3NxV2o5Tl9pQkJNajhuV1phaThlMzhZRnBlS0Q4TlhwVUVYak9PemEyMlQyZXpBdkQtZ2tKWmc?oc=5",
-   "date": "Sat, 12 Dec 2026 09:22:08 GMT",
-   "vu_le": "2026-12-12T12:40:35.315284+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZExiV2pXY0NSVEs0Sjl4dEV1VXQ1MVZwSXR3Y3h6QmdaelpDb0JsdDV0TVdfSUdIZzBmdGxmRFZoNUpyNURueGFQTXhobTBVcHNUUmdlczlwUUhoQ3RmYTE1ZjV6dzhCZ2tlMUhaN2lvVUk1ODZmbHFQdGJJZklJUE5qbDR4ZE1WbkxKeEp6M1VCTzJoZmFpendPOA?oc=5",
-   "date": "Sat, 12 Dec 2026 11:55:00 GMT",
-   "vu_le": "2026-12-12T12:40:35.315284+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHJ4Y3NLSmpSamJ2V0NkQnUwXzBCTmNrMVV6U2h3MVVxemJyTG8zMk00VC0zcW5tbWZvM1Y1UmNTQ0g0Rm11NnlxeWloaDVmY05va25XY1NfX3RKcXFtN2NKbGpZSUQtNjdJRk02dHNmVFE2LUtRcmQxeHZ1QUROOTktek5LMnM3bkt1NXZZMUdVbkUwM1BfMEpGMU91RHN4MnMwUzhB?oc=5",
-   "date": "Sat, 12 Dec 2026 11:50:51 GMT",
    "vu_le": "2026-12-12T12:40:35.315284+00:00"
   }
  ],
