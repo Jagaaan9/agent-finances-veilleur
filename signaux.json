@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T04:30:37.115318+00:00",
+ "mis_a_jour": "2026-12-13T04:40:36.481229+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44493.32,
+   "prix": 44532.62,
    "devise": "EUR",
-   "jour_pct": 0.7,
-   "mois_pct": -31.17,
-   "volume": 11.77356172,
+   "jour_pct": 0.79,
+   "mois_pct": -31.11,
+   "volume": 11.90473718,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "How to manage a post-IPO workforce that just became fabulously wealthy - Fast Company",
+   "lien": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPeWVZUmViWGtxZ1FpNnF0OWkyN3pwWTFESlNxM1dTemVwdEZ6bERXZFBESjg1VVlIX3Rpc1AwakdlaVJOWUtKcEc1UE1ldUFDX0RfdnowaVBMbTZtSXJVZXQ3RERYRUpQTGRTdTlRdDk3SnRjZEZ4OVp6bnNyWUstVHhLRTBIREd2R1hzMmMzUlZzOEVmbk5COWhjMUVmeGlhckc5NEhQWTlDYXFibmIwZW1SX212d2VkQzQ3VHBaQl9CclJVeURkQ3ZXZGk4MmZVd3laMm1MMXloU2FhcmUtZXFrM0U0NnNQb2FsT01wTk1ROGhIbEpfaXBaZ2NoclNFeW5rRFdvT1ptTlhmNTFFbkk1R1RHNzZCNzFXRmtacXU0RHRaUjBPMmNQQkNMa09BNF85b2NNYjY?oc=5",
+   "date": "Sat, 12 Dec 2026 17:15:28 GMT",
+   "vu_le": "2026-12-13T04:40:36.481229+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India’s $814 billion stock market rebound faces major tests in 2027 - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQekRZd0xBZWxXbTRTaXVuRWRRMGdvWVhNZTVXUExLVDF6azJ3UTgyMklmWEdoUklTMTNxajExRndWZ0VNYUo1ZWwtZDAxS3p6Mk9kSU9fcGpNaWg1UWtvby1OZkJJMHZiN2FnX01OTVAzdGVHQlo1cFhNR1lfTUtncDdHeTZaVHhBRnAtTkN3S3FlczNWZk11YVZ0RUhmQVhKMjVXV21NbjNRakRxQzMxblFjZF90YTRGWW05LVdrNA?oc=5",
+   "date": "Sun, 13 Dec 2026 04:35:58 GMT",
+   "vu_le": "2026-12-13T04:40:36.481229+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Fed hike: Domestic buyers, consumption, resilient growth to push Indian markets - The Shillong Times",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzV4Y08zYlc1Tkw1UDVwX0lKQ0FKaXAtdFhKZHFJblVrazBSV3FBWGFvRjRSMUxoTGczVXRtaVQ1UzFDNEZNejVPUF9NSV9CYWJLMHR3cGJ4SF9XWXpNbjM2X0d6UTNPWHNHYzUzV1VKb3dXNFVNWTFOS3JWV0wzUGFacmluN1BsUU51V0NoZnZPVkJjYjJHdU04eVRPUXAxSzJ5bWdDM0FBUTFydjZvWWhQS2pFVG9T?oc=5",
+   "date": "Sun, 13 Dec 2026 01:50:22 GMT",
+   "vu_le": "2026-12-13T04:40:36.481229+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSHVDbEFZS1J6SXB6eWg3UDBEb2RkY24wa3F6SFhja210VUhRWktFMWswUGpTc2pVMmlBdE1sTWFNdlBvQTM3b1pXRTExY0V6cnZZcVptQk5SN1hYc1BPRDlUM2RpWTZUeWQxcTl2VkQ2TFBObTJzbklGR05JMGZvUGhKYVJfMGhQWFg2N3dtczJGbmZFYmE3NXIxOUtnRHM?oc=5",
+   "date": "Sun, 13 Dec 2026 04:22:00 GMT",
+   "vu_le": "2026-12-13T04:40:36.481229+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Le premier mouvement a menti : BTC −20 % après l'emploi US pour BINANCE:BTCUSDT par AuricVerse_HQ - TradingView",
@@ -6481,34 +6509,6 @@
    "titre": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVk1zQk90VHhfbXRxbVlORnRMMUJvZzBnYmZJQVpwck9DU2tWb1dNUVRPOWYxZFBuOWduX05DdVA1eElvRFNaNEVzMlRHTUQzVUIzcXZfS1FqMTZicHd0emF5Ylg4VHY5WGVCUHJQXzRhbHMtZndhWlhjdzRHNHJSSWhyWjVWdlpzeGZj?oc=5",
    "date": "Sat, 12 Dec 2026 14:50:00 GMT",
-   "vu_le": "2026-12-12T15:20:35.737113+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT29DNnh6R1hNQnZ2QXN2RzR4ZS1aaEMtN213anc3eGMzdzhWMFZNSWxMc2kwYlgxSXZweU1xQjExVFVxYTM2dWptVDZMNWwwNzV3RkI1SUQ3Qy1BX2VWbWc4b1RZZmhuQzdZQkRvVnB4cEsxSzFBZ0VXYWZlX0ZiVGppSllVMHhMZWM3bE5XUDhlQXJvX0FqNTBFZVM?oc=5",
-   "date": "Sat, 12 Dec 2026 14:50:02 GMT",
-   "vu_le": "2026-12-12T15:20:35.737113+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNU5hT19SeC1CcFFMWjQyVjlvVjNJdzdKX0k0OHdmLWF4dTFTZDhWSXZBNDVoazh1aTNKNktTQkYtcXF0Q3U0X3hJMW9GYXRuWUpBZkY4WERlZjEwcTJZR3NqeW1XZ3FHdktGOEJPVlFqOXBHZWJPSV9YcTFXQ0NtOWtrVTNYVjU2VU1tMmpYVUtrc2pQbVdTM21ubTZEZ1dJd2ZqVkhWVGZwcEQ5TVB6Uk5nRmFycW55bUxPak94bDFXbVZUWXVCcmo0QXNxdjdEY1dtMWpPQVAwMV84TVRubzNmR3R6QmdFUEdaYw?oc=5",
-   "date": "Sat, 12 Dec 2026 06:10:00 GMT",
-   "vu_le": "2026-12-12T15:20:35.737113+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "LEGRAND Cours Action LR, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ad1dZVGJtUmR1Q0NOSEl4dHY3akowT25ncm1LcVJEVEVZSGJZRXlVS09Wc1FGMC1rSG9zZlNHTEN5M1c0NnE0cVpWeWhSQUJH?oc=5",
-   "date": "Sat, 12 Dec 2026 11:42:02 GMT",
-   "vu_le": "2026-12-12T15:20:35.737113+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "REMX: You're Buying China To Bet Against China - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQanJEclBDTVFLbnFUZE9wV3RtYi01dFVsemdHYXdjOVFCeF8xVVQtWGhiaDdsekRieFRId2hQU3VaVE8zdGh3Z091R0k3Sm44ZElRYWtfR2xfU0VFc2c3aGpELWo4Q1ROVEZGVXk0RjZCc1haNDBDTThaRnc1TU1CV3M2LTNMMmxRT2pzM1BR?oc=5",
-   "date": "Sat, 12 Dec 2026 13:20:03 GMT",
    "vu_le": "2026-12-12T15:20:35.737113+00:00"
   }
  ],
