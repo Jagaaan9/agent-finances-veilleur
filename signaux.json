@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T23:30:36.592794+00:00",
+ "mis_a_jour": "2026-12-13T23:40:35.786182+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3736.994,
+   "prix": 3736.64,
    "devise": "USD",
-   "jour_pct": 0.19,
-   "mois_pct": -3.6,
+   "jour_pct": 0.18,
+   "mois_pct": -3.61,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 85.04,
+   "prix": 84.98,
    "devise": "USD",
-   "jour_pct": 0.64,
-   "mois_pct": -11.27,
+   "jour_pct": 0.57,
+   "mois_pct": -11.33,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0784,
+   "prix": 1.0786,
    "devise": "USD",
-   "jour_pct": 0.01,
-   "mois_pct": -2.45,
-   "volume": 6792,
+   "jour_pct": 0.03,
+   "mois_pct": -2.43,
+   "volume": 7250,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44231.78,
+   "prix": 44248.87,
    "devise": "EUR",
-   "jour_pct": 0.11,
-   "mois_pct": -31.57,
-   "volume": 108.29222571,
+   "jour_pct": 0.15,
+   "mois_pct": -31.55,
+   "volume": 108.35778601,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Greater Bay Area MBAs: how Hong Kong universities bridge the region - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNm5LQ3FPZVVfcG9oMGVJaVZhRUZOc09VdHdjX190dWw0RlpycllKa2pTSDVWbVpVaTVtU0ZCUW82M0UwQ3RieVJ5R0JpZzBvclNSUXZEZ0wzNV9fcHhtbWRIRDBhWVZGRmYwNm1NeFh6UGgtRjdLbHhHSGx3OHV3Vk15QllSVlpkOWNVZGtSR1Brbm42b0FYaUNDU1dRZG1seHpfYi1abTZnWXR5NnkyVlV0ejZ0c2hXVmNUdVFTZDdTT29hSVVoN9IByAFBVV95cUxQNm5LQ3FPZVVfcG9oMGVJaVZhRUZOc09VdHdjX190dWw0RlpycllKa2pTSDVWbVpVaTVtU0ZCUW82M0UwQ3RieVJ5R0JpZzBvclNSUXZEZ0wzNV9fcHhtbWRIRDBhWVZGRmYwNm1NeFh6UGgtRjdLbHhHSGx3OHV3Vk15QllSVlpkOWNVZGtSR1Brbm42b0FYaUNDU1dRZG1seHpfYi1abTZnWXR5NnkyVlV0ejZ0c2hXVmNUdVFTZDdTT29hSVVoNw?oc=5",
+   "date": "Sun, 13 Dec 2026 22:00:16 GMT",
+   "vu_le": "2026-12-13T23:40:35.786182+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia investors may be walking into a dangerous trap - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5",
+   "date": "Sun, 13 Dec 2026 17:00:00 GMT",
+   "vu_le": "2026-12-13T23:40:35.786182+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Iridex CFO buys $3,468 in company stock - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNi1jM0lqbjQyMlhxTU5ydW1HUGM3cVJ0dEZGWU05Vi1mcVR2LVJ4NGtwLWMtem1wYmczV1hiUk1aVC1HRDJvMDNpUjFONThwOWZ2Nk91WDcwd1ctSzMwNE5wMXdJRkYyVzRNQV92dDZtSGxyb0VZRk9pYklPMXdMS2FXY3RZQVpxOWV2THpuUnpfODNVS3FHVnlJOXZzdW5obld0MA?oc=5",
+   "date": "Sun, 13 Dec 2026 23:39:38 GMT",
+   "vu_le": "2026-12-13T23:40:35.786182+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stock Market Today: All You Need To Know Going Into Trade On Dec 14 - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT1BDVzlSTW56V3hWVXRWajZfNDlJU1RJLU1nZkpncEVxWEJzdlRPTGotdHpTeDd2SVdtdWxIZFk4RjVRR1Jfa3daMmFFa2JPV3JEMl9lMDdVYUdHTXdjT3AtNFJJMHBPZ1l3Q05uSnV2NGNaQkhUSHRPMjF5eDl0X2xDWTYwNEJIeEdYdERDRlprSVQtb2VOeW1FUUFRdFZ2UkdaRkN4bVBnTXNvTGhV0gG3AUFVX3lxTFBuY3pSSGN3WTg1ekt2MzlNTGVha3JaM0o3Z1FnYkw1anc0aUhOZ0RTbUZzUUExY3laTkxYWmRYX1ZjZVUyYzZ5c3N6aHBDN3pKbnA1RkRNbzRXR0l3el94NWpOSjU0ZF9Hdy00LXE3UHhjam9LVWlia2FwSWdIc2JpMUFidWZjSDZUblNlcmlobnFRYU5FbmhaS2tsS1p5M2JfTzhxeF9TQVZicEFrWGtyUW14ZnU3SQ?oc=5",
+   "date": "Sun, 13 Dec 2026 23:30:01 GMT",
+   "vu_le": "2026-12-13T23:40:35.786182+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Could Chainlink, Avalanche and Hedera Be Worth if Bitcoin Hits $70,000? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSUhFVktrY1o5dWt4a0pENTQwT2MycTFHR3ZVbUxLSy0xbU9DX2VJRGpqZEV5SlJHS3kyaDNfVEdIMUJiNHhoNTlUMTZfMFhQYlJaNWlVUDNaSWJmZndLb2pOQWZKZlp0S2NqTVJic2ZJX1BLSzNtdGdXTWg1LXc5LWFGY0Q3djltWVQ3NHRSYVVwRWJzcmxaX0llT2RkWDZiU3JYTDdlZzF0eFFHb21iS09seE9tU0dseEllVHVFV3EzNTJrTC1DZUhjOA?oc=5",
+   "date": "Sun, 13 Dec 2026 23:17:00 GMT",
+   "vu_le": "2026-12-13T23:40:35.786182+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Would Pepe and TRUMP Meme Coins Be Worth at Shiba Inu’s Market Cap? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNGJlTndpWHROTlViUXpDOHZNeTc4dVdtcWF6LWZhVnZGaWRGamhzT1hNTjZtWHJtSzFudVpxNkdmcVRSb1Y3ZWVDQjY2cVpIYmNfVUVIaHlxTm5taFVoelNhbU0yRHRKa09vRVVuZTNKZ2lOeUN1Yms0M0lZZ3lMQllBc1dNcTZsc1NFVEg4WUNTZWZzdk1sN3ZOTnQ0cHkwLTJHMEtYNWN1YlpoM00tOVJYa1hBVXZvQlN4T1ZzSDZ2QjZSNnpkMg?oc=5",
+   "date": "Sun, 13 Dec 2026 22:59:00 GMT",
+   "vu_le": "2026-12-13T23:40:35.786182+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Is the Santa Claus Rally Coming? Here's What History Says About Stocks in the Last Days of 2026 and the First Days of 2027. - The Globe and Mail",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRzJpUDk1Rm9DYkppY0hxRkhBN3Y1RWd6SmRGYkk1TnJVNXJvTFdWM2lvNkZpbEFvZnlESG5MaloxYmM3cEUtWElDUFZhUGZkRzdlaGJ0TmYtc0JKa3hZVGhuU0Q2eWVvYVo3WWN1elVDR18zMjZsMGlPWjd2eGhhaWJMOG5kTzhJdVBscGZvVUw5anRRV0xOMjBvM0k4V2ZtcTlNd1UybE9TdlR1UTB5XzJJRzdKMU40V0tKbXZoYXllR00?oc=5",
    "date": "Sun, 13 Dec 2026 11:00:00 GMT",
    "vu_le": "2026-12-13T11:30:35.282789+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Cloudflare Q2 2026 Earnings Preview: NET at a Record High, Can a Beat Justify It? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzFrWUtPMEx3Y2dtcl9sWWJZa0JSbTBWUU5Qd2ZVczVrYW42czBLYzl6VWdOTkwwenFGSUZZenE5TE40SndaekxTZk1VNGV1MUg2ZG1td2duUGgwNGpaUmFZd3ZpVW5GaUk3ZG4yUzE2b2FqNWl1SDIzemRZNzZCZ2c1SGI1SVVnLThPNTk5OHNkUkVhUnRheWE3OUdjZTdxY0R5NUVFS0xVQ0JOQktoYk5pTQ?oc=5",
-   "date": "Sat, 12 Dec 2026 16:49:29 GMT",
-   "vu_le": "2026-12-13T11:30:35.282789+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Salesforce (CRM) Stock Still Reasonable After Weaker Guidance? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQi04aGNkVlZPcGNDZjhrc0tMeXE0ZXZyWFJMUW41bXA0bmFua3dpZUpnTUxMTGU5ejZxM0JmMlNGQ2l2LVpSeDJxX3FSVGw2cG93aDFTRURMcU4yWnhTV3RmWGhJaUZ0MUpsMXp2VTJrR2tDU1dOalZicWVjUm5DWVU3YmE2Ynk5NXlmVjd1bmwzdXE3V3gtLTZJOE1QMDBFN1BFeEJZWV9BVUFnaWVOZ0RhRkcwWVl6MWN6M3A1cktlbFdi0gHKAUFVX3lxTE5ubVdpMHhxR002RW1jYWR3VmlXZDJXS2R3WEczRF9NZ2pLUkJiYmFOUGpOd0x0ZDB3ejNPVk50N3FSMUN6V3duQ2Y0RlNaenlwbXc2ZF9pVEllUW5CVXZmYnlJc0hXNkxrQTRIR1htaE1OS2NYR09mMk16NFNEQ0Y3bnV2ZWVLZVpodkhkSHpVZmxINFg4dy1SOTlkRU9BcmR6cXF0cTVLdzlscDI4T0oyald1SWFIYkZVNmFuT2t0TmdGY1EwQlVTekE?oc=5",
-   "date": "Sun, 13 Dec 2026 02:13:50 GMT",
-   "vu_le": "2026-12-13T11:30:35.282789+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin (LMT) Stock Could Trade Below Fair Value On Missile Defense Test - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVjg4aF9ZVkNuNlk5aG1rMVpKeDZJb1VBU2VoZU5FR1VXRHdVTUwxMW9tS0JMQ2phU0NLZkVWeTdWbWM1eHFaMk1TckMwV09UVXhSMGp3dGhtY2JCMG5WS05DTG5NVzc4bzVaU29HLW1xY0tpRzJWa2YzSnJ4RmlxeUFPdjdLcUMyS2V3VU4tSE5yTXp5OXgxYW9mWkZHZzVlU2djUUNxaVpsLVExcHczbUhaZkZJWERuMWlqdGo1UlBUc1NZRUdvOTQzVjZaR0l0UWfSAdcBQVVfeXFMT0c0NXBRY1hueFBSLVBiMmhTaFI5SVZhMVJJZE1mcHdTRmhsaEJVZURaVXpTcXJ1R0VEU3FEQjR5MElRaVN0amRJWHh0Uk0yZE81RDZSTU5VY3E3bmJPZ0RQb1h4a2JNSVFRdFJuNFVUOUdlenhnMW0xTm9WOEtXb2VmT1NzYzh6OHVBQzB4dERudV95dXhLc1BYUlYyRnoxMUdDRmdnUWJ4M0Y4Q3lsc0o5eDR5eFgzMnhZWEtaTlpSOFZONkhzbzNod1I3bVQ4T2s1MHhWWTA?oc=5",
-   "date": "Sun, 13 Dec 2026 06:14:45 GMT",
-   "vu_le": "2026-12-13T11:30:35.282789+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin's MVRV falls to 0.93, putting the average holder below cost - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVWxzZEszVFVNZS15QVRDeGFiRHFldW5fYWFQTVVLVlNIaHZZampsTHlONi1mb2IxUi04UnhnQ2RPTFJOdWtsT1BLbWp4M0tQVjExeF92eVJSMTYxRjVvdzFOZ1JqbHh3cC1wZ3VxMVJJeDItcllrMmxiNUtKSTM2NU1WQ2tEX25XYkV5STBVOUFYT1NQSkpjbGttdUl3ajlxaWJZcE1hOVh3OTFTOVVaYlNScS05Zi1zMjJHcnI2aExPcVAtd0ZDek5KYw?oc=5",
-   "date": "Sun, 13 Dec 2026 11:03:26 GMT",
-   "vu_le": "2026-12-13T11:30:35.282789+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVXoxNUZGVHhMQW1JTjZ6YUxuLU11dFVLa0FJanZkZ2dXbzZ4SUZtTWpteEJTMkI1UU9CT2dKb1cxaC1aT0NKMEtXMXRobzBRekJ1cUsxdE5xdWVOSV9icXUxYVdMLWxXWHFrZVMyZmpFWkREX0lubGFSU1VaQmhhMHY2TUp6SDRtRkltN1JrTFRMSEpjTTJlZ00yZDdYdw?oc=5",
-   "date": "Sun, 13 Dec 2026 10:47:50 GMT",
-   "vu_le": "2026-12-13T11:30:35.282789+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
-   "date": "Sun, 13 Dec 2026 08:51:15 GMT",
-   "vu_le": "2026-12-13T11:20:34.706722+00:00"
   }
  ],
  "erreurs": []
