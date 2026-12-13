@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T10:20:35.803242+00:00",
+ "mis_a_jour": "2026-12-13T10:30:36.016312+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44555.12,
+   "prix": 44340.38,
    "devise": "EUR",
-   "jour_pct": 0.84,
-   "mois_pct": -31.07,
-   "volume": 40.29763709,
+   "jour_pct": 0.36,
+   "mois_pct": -31.4,
+   "volume": 40.68611028,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Greg Brockman, président d'OpenAI, considère qu'une introduction en bourse en 2027 est le scénario le plus probable - Business AM",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbjhHT0ZpcHlyN3ZzSnFQZk94YmVsTF9Yd2VxRlFVQkVaam9XMTk3SF9vNWZVSU1xUUsyQkZvY0p4OEFEOF9INlNNazl5dmxndXZET29VOG9vZDVuTmhLMkRZNjVfZDZZcWp1WlFSVkpRTXFycDJKYTFRN3hXYnh6WHpXWk9KcnZPRzVYcHBwSXJnNFJWZ1pWcmliT1g0V05PZDhsRERNS1ljQVJob2RaQ0VSRTFKeXZiUTVhXy1CR296aHdobklJcHN3UnB5VjFsaVZV?oc=5",
+   "date": "Sun, 13 Dec 2026 10:14:00 GMT",
+   "vu_le": "2026-12-13T10:30:36.016312+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUThIMkVHRzcwUXVDY0c5QzhFbzRoRDR6endMZnBiSXY0c19rSWQ2bEkyM1l6MWp0UnFQdXhTb042VVFWMU9aWE1YM0xpUGV2VThsWDVrbDhJQU81WVNVSEd2bkRxeF82MnpzNWR2QTJVMFZTS3NBbDFUcHItdEJ0aF82NV9kYWp5VlZ6WThZcV93TG1seXZpSHBERE42RC1yRWl3YWZTYlJ5N00zUV93WERpUW43MWM?oc=5",
+   "date": "Sun, 13 Dec 2026 09:12:46 GMT",
+   "vu_le": "2026-12-13T10:30:36.016312+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFhEMExQYTJGTlQwaTk1RXNNN0xFS0ZLMV9xc3JiaDNIVE9mYTJyRHJnRldid3hhOTRQUkZfNGJNQUxqeVZkSS1SRWdXbDZwdnVpelBWNkQwQldFRHpqS1g4Q09mbmY4TFA4a2FmdVNqMXdJUGdkdXNyRUJLbVZScVNZOU9uOGdUR0RqNEh0SGpodlNhZTMwOHZUSmlGaHRhZUhXVlZyb2dNcWwzSGZj?oc=5",
+   "date": "Sun, 13 Dec 2026 09:03:12 GMT",
+   "vu_le": "2026-12-13T10:30:36.016312+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Pi Network’s PI Continues to Defy Market Sluggishness, BTC Taps $48K: Weekend Watch - CryptoPotato",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc21GcmdINkFNWmd5LXFlS1kybFphMXlZaGpoUmtXOGI3bmFlZENQM3doNVRNOURjaWJKNGZFTEMtQUlBRDNBdWQ4Z1dLMmdEc0ExRmsxRWZuenZHRFF6bEwyMjRZLUZPbXJpcTNldUx0eUNHZ1lKWl9DTkF4V2RncXVCbkUyS3QteEJkNFhzOVgzdjVxQjB5b0tUVVdGN2VsOHZBaUlnang?oc=5",
+   "date": "Sun, 13 Dec 2026 09:58:00 GMT",
+   "vu_le": "2026-12-13T10:30:36.016312+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Is Near Its High. Rosenblatt Sees Another 19% - TIKR.com",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSEhOUXpMWU5fSkI2aTczY1JTNFdqakpOanF1bGpESjZYVnRIRk1BNDlmRDJhSlhiLVdyMXk2cmpFUGM5cHZ0Y0s3b1FhZlEwMTJfVUZtckxVckpMXzJ6NHVXcGlIRDNLQl9tY1NoNnR0SHBpREJxZnc5MnNTWGdTMEo3ZF9vZ0xXalNxWThLNll4aVBwWVJoLWVZVk1ReHpzZHd6Ui11SnNObE42eGNpOXEtN2ZlVVEtUkpkY3YzTC05eXdwNHUtOGY2RnJtN2pMeGdBSnlxSU53bDg5?oc=5",
    "date": "Sat, 12 Dec 2026 01:05:01 GMT",
    "vu_le": "2026-12-12T20:30:35.955297+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4VkZMMU9DUG5Tb2xQLWlDeV9fN19IaVhONThPa0ZqMFNoc1lCV2F5bFhGVi0xYVBRUXRETUNXV0NCQ3pxQVAtdTQxMTJ6bWRNckxCZEU2UFprQzhuNWQ2TWYwUWxVMFd4aFRhdmRQVUROSXh4cU1N?oc=5",
-   "date": "Fri, 11 Dec 2026 20:42:26 GMT",
-   "vu_le": "2026-12-12T20:20:35.681224+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les responsables de la Fed expriment leurs inquiétudes quant à l’évolution de l’inflation - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04NEFGMGVERk1fQ3R4ck1Ub0VESUJ6QmlTd3Mzb3B0eHVGVVF1UXJ1VHBFdzhUcVdOdnVud0hTVWxZTW15NjJxMTBSS0NFWDI4VzB6YWVSWV96U1BLdzlCdmpURXY1UkR2STBmUFhBanpRMmJIUVR2dg?oc=5",
-   "date": "Fri, 11 Dec 2026 20:42:26 GMT",
-   "vu_le": "2026-12-12T20:20:35.681224+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-   "date": "Sat, 12 Dec 2026 01:28:37 GMT",
-   "vu_le": "2026-12-12T20:10:37.066719+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Forensic Analysis Reveals Chip Origins of Open-Weight AI Models - IEEE Spectrum",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwcDB6bm5iRTU4U0l1Y09tdF9vd2JtdGIzZ254NDkxdkJKOWxuRnNCSUd5S2xFeXR3ODZ1RU9HdnZJVnZQaU1hRTJHOVItc3VCMjJBeXJ1eHJ2Mzd2bjVEaXRDQzJ1cDRf?oc=5",
-   "date": "Sat, 12 Dec 2026 14:04:27 GMT",
-   "vu_le": "2026-12-12T20:10:37.066719+00:00"
   }
  ],
  "erreurs": []
