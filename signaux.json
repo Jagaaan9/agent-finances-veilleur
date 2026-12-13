@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T03:50:35.440256+00:00",
+ "mis_a_jour": "2026-12-13T04:00:36.391329+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44544.79,
+   "prix": 44483.02,
    "devise": "EUR",
-   "jour_pct": 0.82,
-   "mois_pct": -31.09,
-   "volume": 9.66547853,
+   "jour_pct": 0.68,
+   "mois_pct": -31.18,
+   "volume": 10.51361499,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNc2oxVjVGOFhhYk53SFFXN3pkQW1WSmpwZjRXSTRib0ZwVnowbGQwcjRJNnVEVlFqVkhaS2pNV2JGTXVJR3Y2ck95eVBKMWVIMk9SN3FKZDdqZ3VuTFU2eVJNQWliYVlXUDlYWmYtUmZYYjgzTFVwNURzZFRHR0FsaHI0cDVIc3FhZ2pRZURraEhhUm93dGxmYzNXaVVoYUpYdXV4YWUzcmNkUl9Qc2ptbTZzRXc3dWpwcFp4N1hfb01HWXZhakI0enFkVkdMVFg5YTd5SWt0OWZsZUlHNU1WcDYzLW11STFOQmF4alpwMGJDcWZzMFd3?oc=5",
+   "date": "Sun, 13 Dec 2026 03:14:40 GMT",
+   "vu_le": "2026-12-13T04:00:36.391329+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "RBC Capital Sticks to Its Hold Rating for McDonald’s (MCD) - The Globe and Mail",
@@ -6502,13 +6509,6 @@
    "titre": "FTSE 100 snaps two-week rally as energy, bank stocks fall - Reuters",
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMDd1aGo2WHQzTm51ZmNpWWNtR003V2J4cXlxQTNqWk4ydEk2cEQ1UTl5bV9MNC1hQncwLUZKa2F1d3FmeWhuaU1VVkFxNnlXSmMzQXVabVJPcjBVOElkY3dNRXhJVFl3WXQ5c3dfVmZDaTQzTklRczBwR2NHR25PMlJsaUZZc3NTdVozX0ZFeU1LS3RhNk1LVg?oc=5",
    "date": "Fri, 11 Dec 2026 17:44:21 GMT",
-   "vu_le": "2026-12-12T15:00:39.986685+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Tops $48k As US Labor Rule Eases 401k Access To BTC - MarketForces Africa",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGVfMnduVk9yRFdtcUpGYzY1RFltcklMSm0zbEtZSU5CNmdyck9rR3I3WkJfNklNT3Vqa1FGMDdma3FTWFVKVndZa2tSenlIajRyU2hEOXNlbjdtQnBTZ2VCeDhmSERsOE05NkE0REp0dENpUWw3UEZzX1pzSmhMbzlybXR5WEo2Z0Uxa1l3?oc=5",
-   "date": "Sat, 12 Dec 2026 14:53:33 GMT",
    "vu_le": "2026-12-12T15:00:39.986685+00:00"
   }
  ],
