@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22227.42 HKD, jour -0.88 %, mois -8.73 %
 - SSE Composite Index (SSE:000001) : 3629.0979 , jour -0.65 %, mois -0.73 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.24 USD, jour -11.37 %, mois 23.55 %
-- Gold (TVC:GOLD) : 3730.88 USD, jour 0.02 %, mois -3.75 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 85 USD, jour 0.59 %, mois -11.31 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07849 USD, jour 0.02 %, mois -2.44 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44237.83 EUR, jour 0.13 %, mois -31.56 %
+- Gold (TVC:GOLD) : 3736.994 USD, jour 0.19 %, mois -3.6 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 85.04 USD, jour 0.64 %, mois -11.27 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0784 USD, jour 0.01 %, mois -2.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44231.78 EUR, jour 0.11 %, mois -31.57 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Is the Santa Claus Rally Coming? Here's What History Says About Stocks in the Last Days of 2026 and the First Days of 2027. - The Globe and Mail
+- [Chine et Asie] CICC Bests Morgan Stanley, Goldman as Top Hong Kong Dealmaker - Bloomberg
+- [Intelligence artificielle] Chip-backed AI debt passes $200bn as lenders bet GPUs hold their value - Startup Fortune
+- [Défense, énergie, matières premières] Consumer Defensive Stocks Are Soaring. Is It Time to Invest? - The Motley Fool
 - [Banques centrales et taux] La BCE prête à boucler une année mouvementée par une hausse des taux - TradingView
 - [Chine et Asie] Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap - Bloomberg
 - [Résultats d'entreprises] Marvell posts record $3.155 billion quarter and raises fiscal 2028 revenue target above $22 billion - PrimeXBT
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] 3 British Defensive Stocks With ROE Over 22% - Yahoo Finance
 - [Crypto] If bitcoin's (BTC) cryptography is at risk, so is your bank's - CoinDesk
 - [Banques centrales et taux] Taux immobilier 2026 : Barème, évolution et simulateur - MySweetImmo
-- [Intelligence artificielle] What could federal AI regulation look like? - The Center Square
-- [Défense, énergie, matières premières] Israel’s Eisenkot seeks reset in EU relations, urges removal of sanctions proposals (EUAD) - Seeking Alpha
-- [Crypto] Bitcoin hits two-year low on cryptography warning as Wall Street presses on with tokenized stocks - PrimeXBT
-- [Anthropic] Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t - TIKR.com

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T23:20:42.178107+00:00",
+ "mis_a_jour": "2026-12-13T23:30:36.592794+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3730.88,
+   "prix": 3736.994,
    "devise": "USD",
-   "jour_pct": 0.02,
-   "mois_pct": -3.75,
+   "jour_pct": 0.19,
+   "mois_pct": -3.6,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 85,
+   "prix": 85.04,
    "devise": "USD",
-   "jour_pct": 0.59,
-   "mois_pct": -11.31,
+   "jour_pct": 0.64,
+   "mois_pct": -11.27,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.07849,
+   "prix": 1.0784,
    "devise": "USD",
-   "jour_pct": 0.02,
-   "mois_pct": -2.44,
-   "volume": 6397,
+   "jour_pct": 0.01,
+   "mois_pct": -2.45,
+   "volume": 6792,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44237.83,
+   "prix": 44231.78,
    "devise": "EUR",
-   "jour_pct": 0.13,
-   "mois_pct": -31.56,
-   "volume": 108.04545584,
+   "jour_pct": 0.11,
+   "mois_pct": -31.57,
+   "volume": 108.29222571,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Is the Santa Claus Rally Coming? Here's What History Says About Stocks in the Last Days of 2026 and the First Days of 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOcUJyTHVlaUNoeFIxWkdtVEo2U3Z1YTdpTGJVX2lUZHJCMnVVZzF5VFBVTkdwZHB0ODc5Z0FqMG1Gd0xuLTdFeE56eEtqSzkzQ3Y5RkNRVktVV0hCbUxTc2FHWERNX3VZTS10NnVWVDdTOG80aWdYd3JVY0xTVjI3LVVicDUtYy1JQVJDcTdmb2ZpbGU5dV9zY2g0dEw4ZUU1RUhraDJMWDhSVUlpMDMxX1VLOU5RQVdqU0NpVjlRZkY2R3FSS2ZMeGRWajNWMEQ4ODRhYU01TnViMUZyYzh0WnIzamIzZTUxenl4MFZTLXdHVHNVeXVpOUxVdEFkZlpnWmduaG93cGp4NU42ZVVDSmF6ZnlwMThjblN1TFZjeUlEa1oxSWRZ?oc=5",
+   "date": "Sun, 13 Dec 2026 23:23:25 GMT",
+   "vu_le": "2026-12-13T23:30:36.592794+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "CICC Bests Morgan Stanley, Goldman as Top Hong Kong Dealmaker - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcm02V2hkQlFOMlhacjNQSF9sVXJuZFFScFUtN25vX0otV1pFZF80MFlhNHdPUW14YnhWUWotd2hMN01CVW1PSVFJRmV1UC1tVE5DYnh1SmE0RmhISkpzM1UwNkNZeHE5Y2FIUjdhdVFFOFBnM0lPN2xFZTFmWGlEWngzNE5xTTJlZzF0Vmc4TGZENTFXVnk1Nk11X0k5b1J5Q05qMmxVZWdNMWZzSUxLcA?oc=5",
+   "date": "Sun, 13 Dec 2026 23:00:00 GMT",
+   "vu_le": "2026-12-13T23:30:36.592794+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Chip-backed AI debt passes $200bn as lenders bet GPUs hold their value - Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMG0tSXR0VU1RZnJxZm5fcGY1Z3pXQUlJOFg2YjdwenUtdU8xLU41VUNBTFRtM0FjY3B3dzJpMlhpT2g5M2pReERMTHM5T21iQ1hBb2E2b2RpNzlSbXZoOHZ2QlFGWVljcnRmWDBJZVNaaHZjRjZmUWlxRk1FeVV4LWlJRTVlVGVONnZkeUlYamItTmR2ZjJMMlRab3dZUQ?oc=5",
+   "date": "Sun, 13 Dec 2026 23:23:52 GMT",
+   "vu_le": "2026-12-13T23:30:36.592794+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Consumer Defensive Stocks Are Soaring. Is It Time to Invest? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMldrN1oteWE4WG5lbzdranFWRjFiZjY3aEJSNFB5Q2hrNE5QZ0F5RVJ3NTlhQUtzVWJYOW83a3RQWXZMSHNxOVFXelFLREdHOE4zdGV0LXpPTnlTMFNXM2xHR2UxR204Q29JUDdqbGd3S2FtdTE5LXlDS1h1N1llVll1S2Q5WlIxLUhTdkRCNGF1S1JmYmEyMTh5UQ?oc=5",
+   "date": "Sun, 13 Dec 2026 23:23:01 GMT",
+   "vu_le": "2026-12-13T23:30:36.592794+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "La BCE prête à boucler une année mouvementée par une hausse des taux - TradingView",
@@ -6481,34 +6509,6 @@
    "titre": "OpenAI eyes early 2027 IPO after rival Anthropic's public debut - China Labour Bulletin",
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk4R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw?oc=5",
    "date": "Sun, 13 Dec 2026 08:51:15 GMT",
-   "vu_le": "2026-12-13T11:20:34.706722+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic Is Near Its High. Rosenblatt Sees Another 19% - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkNlUE1kZ05pODZBdHRhRm9xSXBubXQ3b2dSTWx1QjZfRjFiM3VSSnVxOFZYMEJ1YmdIQktHVTAxcVRCYy0tTDdNaVhIeU41c0dfMFJsRC1NNGs5czVKMlk3dXFTcjItYUliY2R6NFlGbnh5ck4wUTlhM1ltNFhDSlNib0tkSWpiM3c?oc=5",
-   "date": "Sun, 13 Dec 2026 10:18:45 GMT",
-   "vu_le": "2026-12-13T11:20:34.706722+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic : Luke Hallard refuse encore d’acheter l’action - Brief IA",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQjNFOWpkMVlTdklWbWtSMEFweDdndzJ3LUVnclBMc3BNRWNsOVVVdmxkQU1SSUNnQVlaRUpZUDdVWXFORGZGMFRLUC1hYm9uYU9ac3R5QVhHN2d3Z1NkOGswWm1CQUFjeHFMM0VLWno2QUFwS2V6ODBpTXE1ZGZxaVJ4U0pXN2xfbmdmR3JQYw?oc=5",
-   "date": "Sun, 13 Dec 2026 11:05:14 GMT",
-   "vu_le": "2026-12-13T11:20:34.706722+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUE1DTV9qaFhtWk9NdjZZbzMyVUo4dXNMb3NESWw3RmI5R2V4UEswOFdaandYcTdJbDJIT1JuNDJkWE1OTFF5R05CNXVkcnFJWnhIMGFSbVRBRGJyUkYzdjJyaHNadU10S1kyVFc3c05hc0FyY2gydGVHVEw2NUc1aS1sVDlUWEZaR2ExTTJFenEzT1hER2k0aXhZVGxhUVJyYVVub0J5OWpfbmFpaGVyVEk2dEMzQkFJM0RMTlRyYW5aOTd4WXVqcTNyR3lub3hhYTNtbw?oc=5",
-   "date": "Sun, 13 Dec 2026 09:38:00 GMT",
-   "vu_le": "2026-12-13T11:20:34.706722+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Ahead of Market: 10 things that will decide stock market action on Monday - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSEtCWFRsQTZGLTdaYzJ6cHpvbFAySy1KanFub05tOWZCRVlsM1o3anhPYUJ3TEZvTHNrVnpHNEhhTGJpU1owREhZdkpJMTV2TDJoZjRPdEpPRjdrdEJJSUdZQnhzdDlOTWpQQjZ1dy1rTWtyLWJ3SkUzVTRGc2hwMl9wZDB6ZEVGQTBlN0Y5ZkRtNWtqV2FuRlIyaTFDb0duTmRLTmxnUEk0R3YtX1N5RHduNUdsZHNKN3FzTzhlTm9xUzEzR25uMUhPay05Z3RwS3MxX0N3V2VueVh6VS1v0gHkAUFVX3lxTE9RTEM3WDJ4TGp5MFRhYTI1S2pMbElmcks5cW9lSEZMQkU3ZkZ3eGU3TzV3Z1dKa3d6dHM4ektEeERaSVlIV2ExbHVYbUk2dlA0MlA3UVhRdVFHelRXX1pqLTdaZzRxUFpUdHh3UG9MX2Jsbkl4UUM0cFo1TjIyVlZtV3pjTkItdXlzRms5YU9iRHM5TzQ5bnphVUxIWVBaWjJGS3dQNG44aEhnZno4cENka1hySHo1VTlIYmhyZVVTV0RfUG1NcF9zdHQ5VDZ1OHNYQkFnMlp6RFJETzU4c1V6WWFCTA?oc=5",
-   "date": "Sun, 13 Dec 2026 10:25:13 GMT",
    "vu_le": "2026-12-13T11:20:34.706722+00:00"
   }
  ],
