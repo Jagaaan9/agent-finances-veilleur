@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44232.92 EUR, jour 0.11 %, mois -31.57 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44232.57 EUR, jour 0.11 %, mois -31.57 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,18 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] La Serbie entre en deuil national après l'explosion meurtrière - Bourse Direct
+- [Bourse de Paris et Europe] Présidentielle : après "L'Heure de vérité", Lisnard compte ses troupes à Lyon - Bourse Direct
+- [Bourse de Paris et Europe] Daimler Truck dans le rouge, malgré une amélioration des résultats - Bourse Direct
+- [Bourse de Paris et Europe] PolyPeptide relève ses prévisions pour 2026 - Bourse Direct
+- [Bourse de Paris et Europe] Le Canada et l'Inde scellent leur réconciliation avec un accord de libre-échange - Bourse Direct
+- [Intelligence artificielle] AI Stocks Take a Beating, but Foreign Media Singles Out TSMC: A 14.5x P/E Is Too Cheap to Ignore - BigGo Finance
+- [Petites valeurs en croissance] Vipshop: An Undervalued Retail Business With Hidden Real Estate Value (NYSE:VIPS) - Seeking Alpha
+- [Petites valeurs en croissance] SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock. - Yahoo Finance
+- [Pays émergents] Foreign Net Selling in Indonesian Stocks Tops $5.7 Billion as Market Cap Halves to $477 Billion - InvestorTrust
+- [Crypto] Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying. - Yahoo Finance
+- [Crypto] SOL price on Dec 13, 2026 at 6am EST Crypto Prediction Market - Robinhood
+- [Crypto] Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com
 - [Bourse de Paris et Europe] Au salon de Dubaï, les Emirats maintiennent leurs ambitions dans l'IA malgré le conflit - Bourse Direct
 - [Petites valeurs en croissance] 2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027 - The Globe and Mail
 - [Petites valeurs en croissance] Should Earnings Revisions Require Action From PayPal Stock Investors? - Yahoo Finance
@@ -450,15 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Pradeep Metals Ltd is Rated Hold - MarketsMojo
 - [Pays émergents] India allows unrestricted duty-free raw sugar imports until July 2027 - marketscreener.com
 - [Défense, énergie, matières premières] BWX Technologies, Inc. (BWXT) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] SOL price on Dec 13, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Crypto] A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis - Yahoo Finance
-- [Banques centrales et taux] Avec une hausse de près de 87 milliards de dollars des réserves bancaires américaines, comment les prix de l'or et de l'argent vont-ils fluctuer ? - Vietnam.vn
-- [Petites valeurs en croissance] HubSpot (NYSE:HUBS) Looks Undervalued on Decent Value, Growth, and Cash Generation - ChartMill
-- [Petites valeurs en croissance] Wyndham Hotels And Resorts (WH) Stock Looks Below Fair Value On A 7% Three Year Run - Yahoo Finance
-- [Petites valeurs en croissance] How Investors May Respond To Roblox (RBLX) Stronger User Retention - Yahoo Finance
-- [Petites valeurs en croissance] Is Électricite De Strasbourg Société Anonyme (ENXTPA:ELEC) Still Undervalued After A 109% Run? - Yahoo Finance
-- [Petites valeurs en croissance] Lucid Group (LCID) Stock Fair Value Falls As Analysts Cut Growth And Margin Views - Yahoo Finance
-- [Pays émergents] ITC takes Dark Fantasy beyond metros, taps quick commerce for growth - Business Standard
-- [Défense, énergie, matières premières] Leonardo DRS, Inc. (DRS) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada
-- [Défense, énergie, matières premières] Applied Aerospace & Defense, Inc. (AADX) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Défense, énergie, matières pre
+- [Crypto] SOL price on D
