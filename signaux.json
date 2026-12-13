@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T23:10:41.191194+00:00",
+ "mis_a_jour": "2026-12-13T23:20:42.178107+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3729.34,
+   "prix": 3730.88,
    "devise": "USD",
-   "jour_pct": -0.02,
-   "mois_pct": -3.79,
+   "jour_pct": 0.02,
+   "mois_pct": -3.75,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 84.9,
+   "prix": 85,
    "devise": "USD",
-   "jour_pct": 0.47,
-   "mois_pct": -11.41,
+   "jour_pct": 0.59,
+   "mois_pct": -11.31,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0788,
+   "prix": 1.07849,
    "devise": "USD",
-   "jour_pct": 0.05,
-   "mois_pct": -2.41,
-   "volume": 6036,
+   "jour_pct": 0.02,
+   "mois_pct": -2.44,
+   "volume": 6397,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44381.73,
+   "prix": 44237.83,
    "devise": "EUR",
-   "jour_pct": 0.45,
-   "mois_pct": -31.34,
-   "volume": 107.77179124,
+   "jour_pct": 0.13,
+   "mois_pct": -31.56,
+   "volume": 108.04545584,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE prête à boucler une année mouvementée par une hausse des taux - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3bGg5dHhPTUxpOEVLa2JMR3dmQzJHT0FHWUhINmJhbUZUOWpEekJmTkRKSWRXTlc3SUExV0t6ajFrLXNYVUV5TXphY0FPeHliYkFuVW1Xb05qOEtTa2NBNXl3?oc=5",
+   "date": "Sun, 13 Dec 2026 23:01:03 GMT",
+   "vu_le": "2026-12-13T23:20:42.178107+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asia Stocks Set for Tight Range as AI Fears Linger: Markets Wrap - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
+   "date": "Sun, 13 Dec 2026 22:06:20 GMT",
+   "vu_le": "2026-12-13T23:20:42.178107+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Marvell posts record $3.155 billion quarter and raises fiscal 2028 revenue target above $22 billion - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUGN4SmE2VG9Ta3phSjgxTWUwbnFDb24ta3l6VzlSME5SbzNDdFBLdWFZUE44b0F3Uk5ocDJuOHg5RFNaNXhwY0FFLVR0d216elhMXzVJdzZZQlREcGowM2ZSeE5lVXB2WXg0dElpYy1qZFVabU8wWTRxaUx4SDV6T2RyTTBNbmFySDJwQ2NLcjBaUXBYMjFDT1Q3ZF91UnJYcW5NUmcwYldpdUE?oc=5",
+   "date": "Sun, 13 Dec 2026 23:02:03 GMT",
+   "vu_le": "2026-12-13T23:20:42.178107+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Global Asset Managers: \"Korean and Asian Stocks Are at Record-Low Valuations; Now Is the Time to Overweight\" - 아시아경제",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Fa1RtOFBOTnRtaDhudlBYMHVoR3BrTnl4dE80NU1KR1A2dEYyQlY3UHREVDlCOEI0eWZIVlM5WG9vVmpCd2U4NG9wVnlLUWxSWU5NTXdxTEdBbzhuUTJFZExpUjY?oc=5",
+   "date": "Sun, 13 Dec 2026 22:52:47 GMT",
+   "vu_le": "2026-12-13T23:20:42.178107+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’ - The Hill",
@@ -6482,50 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSEtCWFRsQTZGLTdaYzJ6cHpvbFAySy1KanFub05tOWZCRVlsM1o3anhPYUJ3TEZvTHNrVnpHNEhhTGJpU1owREhZdkpJMTV2TDJoZjRPdEpPRjdrdEJJSUdZQnhzdDlOTWpQQjZ1dy1rTWtyLWJ3SkUzVTRGc2hwMl9wZDB6ZEVGQTBlN0Y5ZkRtNWtqV2FuRlIyaTFDb0duTmRLTmxnUEk0R3YtX1N5RHduNUdsZHNKN3FzTzhlTm9xUzEzR25uMUhPay05Z3RwS3MxX0N3V2VueVh6VS1v0gHkAUFVX3lxTE9RTEM3WDJ4TGp5MFRhYTI1S2pMbElmcks5cW9lSEZMQkU3ZkZ3eGU3TzV3Z1dKa3d6dHM4ektEeERaSVlIV2ExbHVYbUk2dlA0MlA3UVhRdVFHelRXX1pqLTdaZzRxUFpUdHh3UG9MX2Jsbkl4UUM0cFo1TjIyVlZtV3pjTkItdXlzRms5YU9iRHM5TzQ5bnphVUxIWVBaWjJGS3dQNG44aEhnZno4cENka1hySHo1VTlIYmhyZVVTV0RfUG1NcF9zdHQ5VDZ1OHNYQkFnMlp6RFJETzU4c1V6WWFCTA?oc=5",
    "date": "Sun, 13 Dec 2026 10:25:13 GMT",
    "vu_le": "2026-12-13T11:20:34.706722+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Miss Nord-Pas-de-Calais Shana Mendes devient, à 19 ans, Miss France 2027 - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRzhiZTd1QU84Yy16dE12TjhIYldLMVFoWG10d3N2SEdUMlc3V2ViaFhnM0hwNm40eTdPLThmMElqU3ZicEFmaHRWendQZkx2aVRBUFdaUTNaVDN5U19YTTNDN05vNVNmVWFjQkdheHBCRkpBZXZXX2xEbnVrZGN2SkNmUHJaUEtvUXNBaUVGcmlGZVo2bEJfd01zYUIxODg1dFQzVkJCa3RuR1V6d0VJSllGTTlBazEyZ3o4UDd6V2U5a0pIZlA5T1NNOEo5ZHlWdXZSMTdIWEl4cDY2cTk1RmJneFUzUnJwVnlUR3NvTmRzNEQ3ZDJWNWdGaGtNNl84MEg1blJ4RXV3Y0dyMmFuVnpwRWhZMEJ4YXc?oc=5",
-   "date": "Sun, 13 Dec 2026 01:29:00 GMT",
-   "vu_le": "2026-12-13T11:20:34.706722+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond) - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQRC1Sbm9MdExGTUVWUkR3cXRiWlhJbEdBZEFYLWRSOEJsVmhfX3Jkckk0dGNNTHZoQjlEYkJYbDdNLTd5a212SGkwcXd3b2RrY0xIZnY3aWItc0xjcHB4NE9EMGJ5MWdlaWszY3dSYXR0azJFSTdPV2J6Z09BQWJXNWJjemJOUmtWMHoySncyOGhwc0VxdkIyay1jUjdNclBRb1VmaTByTDFLVHZEUEdqZGtoZ0E0X0JINVpndjI2MkNUdjA0QjlmVUhjSlhnR2V2eTVUQUJYUjJZU0ZYcFZwVXN2NVd1M0hsNm5lbi03TWZRYnJYeVRET2dxNHJuZUZ5N21aNGlpNVBpZVJMWFI0?oc=5",
-   "date": "Sun, 13 Dec 2026 10:38:30 GMT",
-   "vu_le": "2026-12-13T11:20:34.706722+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "META_TITLE_QUOTE - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LRXk3WmZ5Y1MwZVR2TUhJNEJYakk2Z3ZPbHkyWklVNkdJTnB3bjBpb0ctRzhrUzNhUmstaFJfUkJ0SVZ3VmRGTVJGS3F3aG95?oc=5",
-   "date": "Sun, 13 Dec 2026 09:24:36 GMT",
-   "vu_le": "2026-12-13T11:20:34.706722+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "FTSE JPN-PUBLISHING (WIJPN5557.FGI) charts, data and news - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sR2pzMEcwVGxBbUxJakw3cFRtQ3ctRHJYSFB6YUhjRmVHOENubFN1UmpFckRJVmFnNGJIci15MmNiLUlQWjZHZ0RJamwyQVZWdFpXN1JsOUVvcXFxU0RIaGdyY2ViaUp3cHhn?oc=5",
-   "date": "Sun, 13 Dec 2026 06:19:10 GMT",
-   "vu_le": "2026-12-13T11:20:34.706722+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
