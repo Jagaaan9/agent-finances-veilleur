@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T04:10:34.900226+00:00",
+ "mis_a_jour": "2026-12-13T04:20:35.949584+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44477.91,
+   "prix": 44482.91,
    "devise": "EUR",
-   "jour_pct": 0.67,
-   "mois_pct": -31.19,
-   "volume": 10.87370201,
-   "volume_relatif": 0.01,
+   "jour_pct": 0.68,
+   "mois_pct": -31.18,
+   "volume": 11.63304392,
+   "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "OpenAI sets up first mainland China subsidiary amid hardware push - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOemFLVm1rX2NHbUY5ZGxpdlh3OWxhbUpUVTFueXVuUDJTN3RCbTZGNE81MWFmWW9aWE1qc3ZxN2lNR1Y5MU9mb1BtTXFWUjZRMmV0QjI4UFNDYlFoLWJCR0U2SlNSMURwT2Q4dzhuajFKalhOeE40VTJPMnhJaXd0N3diM2l4Uk5sdUVIVnpKSUlaMHp1MjlrajkzVU5BazcxaE9sVDFjeUdka25xNm9TUXBFYmt2R0c0bmYtRjNLdE9jR1FhMEItbUQwTF9aQWg3Q2NVZ3QtUW5VR2J50gHcAUFVX3lxTE56YUtWbWtfY0dtRjlkbGl2WHc5bGFtSlRVMW55dW5QMlM3dEJtNkY0TzUxYWZZb1pYTWpzdnE3aU1HVjkxT2ZvUG1NcVZSNlEyZXRCMjhQU0NiUWgtYkJHRTZKU1IxRHBPZDh3OG5qMUpqWE54TjRVMk8yeElpd3Q3d2IzaXhSTmx1RUhWekpJSVowenUyOWtqOTNVTkFrNzFoT2xUMWN5R2RrbnE2b1NRcEVia3ZHRzRuZi1GM0t0T2NHUWEwQi1tRDBMX1pBaDdDY1VndC1RblVHYnk?oc=5",
+   "date": "Sun, 13 Dec 2026 03:49:51 GMT",
+   "vu_le": "2026-12-13T04:20:35.949584+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "DRAM Shortage May Add $300 to Each 2027 Car - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZUl1bUYwSmItMlVEX05vMk9kNVNYNHd4VHhzdjhIZkVjUUtSeG5VNUtVT3l0dGJkMUpIbDRfZW5LM0VNZTBmZEkxd2d0WndfeEo0RkxuMzRtcnNtVEpHczBrV056RVMzNmkydTJMdnc0UndqanRMVEw1S2trTTNZblZuUk1tOFdEU3NVa0docXA4cXFQd3RXbTFkaEptTUc1?oc=5",
+   "date": "Sun, 13 Dec 2026 02:18:10 GMT",
+   "vu_le": "2026-12-13T04:20:35.949584+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Guerre en Ukraine : une trêve de Noël en discussion - Boursorama",
@@ -6495,20 +6509,6 @@
    "titre": "Tipco Engineering India Partners with LexaMix Germany for Global Machinery Manufacturing - scanx.trade",
    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbEpOejRqLXNIUzhjd3B3aU1oWU50b0ZNQjdpemQxQjI3ZFhLeWhidXBrZGZfeEVpZC1yZ2Nmb2hvSnlxUzJwMkxCWmpoOVpDWk5SUmNPd3ZlbUV6dC1idXkxdDNIWk0wZG5rYWF1Wms1VDl2UGxJMDdDczluelFTdFBQVlgtR0ZidmYxdmxtanAyYjI1Y3F1TS14WUxFUmNmYWNWMGQ2RExqU0h1YWozU3BzQ2VpWXozb0p6bzA2dVdzd0Q5S2JfeDhhUEswMnlGY2hwWWRvNUJLcEd2QVdwY2tycksxdUU?oc=5",
    "date": "Sat, 12 Dec 2026 01:43:04 GMT",
-   "vu_le": "2026-12-12T15:20:35.737113+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "A 'Darwinian market' is coming, and Fed is the reason - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUZESTJ0UnVXOVN3YkdZdWp4R2EyY05vUGlRRUNydl91VGE3bWhZM3lqRi14clpqSjhNMFdFRTNrYkU5bWoyd1dwVEphUE9VM2FKZC1nSDNCSnRVUmVCZmdLaFdtQWlfdl92Z0NSQ3RwODd0anhwTGk5dUR6aGM4ck5PWkF2aG96WnRNbzVRdjQyWkgwZm80aVlR?oc=5",
-   "date": "Sat, 12 Dec 2026 15:00:00 GMT",
-   "vu_le": "2026-12-12T15:20:35.737113+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin Has Gained More Than 25% This Year, but $1,000 From a Decade Ago Is Worth Less Than $3,300 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVE1mT1BkU05md29IelIyUF9BalBGbzdteXZKaTNtZm9xcnpvWkF6ZzhJSDVtTHFuTDJFYnpDaVJJZHJoNmlZakhBdHhGaTFYT0sxZEo4b09mOXE3eFVxU1lxczY0YndmRWJzYWpJY3BvOHpxM0ZjQzUwRDM3OGdHSFJqRWZ4NHcwWVVRQkc5WTI4NFFpc3huVjYwdVlIR24wUXFiUUd4Tkc0MGkyRHBsM0RxY0lLSmI3QXRfaUt2MVk5TVQyMmlaREN3RHFfcUt2eFByWDV2NlNwZG9z?oc=5",
-   "date": "Sat, 12 Dec 2026 14:34:00 GMT",
    "vu_le": "2026-12-12T15:20:35.737113+00:00"
   }
  ],
