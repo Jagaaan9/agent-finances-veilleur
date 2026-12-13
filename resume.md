@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44505.13 EUR, jour 0.73 %, mois -31.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44483.19 EUR, jour 0.68 %, mois -31.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Fears the Worst May Not Be Over as Farmers Reassess Their 2027 Budgets - AgroLatam
+- [Bourse de Paris et Europe] Ile-de-France: fin du ticket de métro carton, hausse des tarifs en 2027 - Bourse Direct
+- [Intelligence artificielle] Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - Nasdaq
+- [Rachats et fusions] SK shieldus considers sale of unmanned parking business - Chosunbiz
+- [Pays émergents] Dabur India Q2FY27 Results: Global growth high teens, margins under pressure - scanx.trade
 - [Anthropic] Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - The Motley Fool
 - [Marchés mondiaux] Wall Street Sees Deeper Stock Selloff Before Market Rebound - Limapagi
 - [Marchés mondiaux] Wall Street Strategists Warn Stocks Need Deeper Selloff to Rebound - Peradaban.id
@@ -459,8 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond) - The Motley Fool
 - [Petites valeurs en croissance] Eastman (EMN) Stock May Be 42% Undervalued On Cash Flow View - Yahoo Finance
 - [Crypto] XRP price at Dec 13, 2026 at 11am EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Is Now A Good Time To Buy Intel Stock? Chipmaker Tumbles As Wall Street Splits Over Its Costly Turnaround Bet - International Business Times Australia
-- [Intelligence artificielle] NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Stocktwits
-- [Intelligence artificielle] Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - The Globe and Mail
-- [Intelligence artificielle] Elon Musk And SemiAnalysis See Signs Of Cheaper RAM — Beth Kindig Eyes New Highs For AI Stocks After Chip Rout - Stocktwits
-- [Défense, énergie, matières premières] Defensive stock rally hinges on earnings outlook and AI sentiment: Goldman Sachs (NVDA) - Seeking Alpha

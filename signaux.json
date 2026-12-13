@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T21:10:36.578952+00:00",
+ "mis_a_jour": "2026-12-13T21:20:36.466317+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44505.13,
+   "prix": 44483.19,
    "devise": "EUR",
-   "jour_pct": 0.73,
-   "mois_pct": -31.15,
-   "volume": 88.51206922,
+   "jour_pct": 0.68,
+   "mois_pct": -31.18,
+   "volume": 89.42046043,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Fears the Worst May Not Be Over as Farmers Reassess Their 2027 Budgets - AgroLatam",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVE1lWW12TVAybGpralFaaFphYmxiT3U2MnNWbUN3a0dweS03aUJIYldmYmdKSHVPRDlwQXFjNFZWOUxwendTOG5iX19MQnpGWWRPbDJVdTdFMjc4Q1FuZG9JWVpWTHJHUjRkM3RSOTZaclJLVnhNWnR4dzFmWHFvSndMQk8zOWlqZTMyVGVDbGwwb19uVW91a1FtSVNGZXc1cEVaT0pMdlNSWlE4MmktME9PYzhiMjBjZ3c?oc=5",
+   "date": "Sun, 13 Dec 2026 20:46:55 GMT",
+   "vu_le": "2026-12-13T21:20:36.466317+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Ile-de-France: fin du ticket de métro carton, hausse des tarifs en 2027 - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOb0FVZXpwbmpmTnlXYzBPdWxRWExfNmlrRF9WOFpMdXVlWGw5MGhZUC1yNHpCblFxOHdwa244bFhWVzctakRPYlg1aXBjSWxlMzhhV2g0STFQTWR0TjNXTGVRZ1dHWjZUZXRYZTctWVVQb3p3UWcydWdqNVFnVVJyclVzVmMtT3hnQlBrdzZxdzVpdVBkVEE1dkFiYU9lWS1US1M3NktWb2RqMEs5TF9hbnJPRHd0R3lfejhyaEZ2Ykw0V09CQlhnRmgyYTlLMlh4RDMzSjM5OEpIbXBrQVNGcmxGVmJZcThkZnNwckswRFkwWlRIT2pNaXZscEo?oc=5",
+   "date": "Sun, 13 Dec 2026 17:25:00 GMT",
+   "vu_le": "2026-12-13T21:20:36.466317+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcExnWksxUEdjeW1TNFpBRllzenNBVHlPYVBoMWtLSlROV1dnNlNwZEdLc2d1VTlKRlFNSjBVWUhLWGlSQjVZQzlvYkhNLVJRX3BSNWxiblAxdGxNVWdvS2U5WW4xc2phdktxTmtWb1RRckhiRWtCWFZTX3JJLWZfcFZlTklkX01PWXVxU3h4dExGUQ?oc=5",
+   "date": "Sun, 13 Dec 2026 15:58:00 GMT",
+   "vu_le": "2026-12-13T21:20:36.466317+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SK shieldus considers sale of unmanned parking business - Chosunbiz",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclo5NG8wNDJnWDFYNFJiQmp4OGwyUlJ5eWxHQ3lKVUNfNTl6NUFIY0IxMm9LYVBIYVRnWGdaY3VqY3ZTbjNiSUpDZE1YeUZFWUZSWGo2elE5VnBpVk03OWFiWTFkdDRLVi1Dd1NSeUhUVnpiM1dDRTRucFduSllyU9IBlAFBVV95cUxONWhWN0dXekRfU1d1NWtrWi1VOUFmUWdWYVlKclppQXhjNnUtSlFuWGZNU2ZMemJYS2NSWUNQRlZNQUpnakxpblJDLXlBTGktVE9aZjdKUTh6MHBwWU5KeTBKcFdlTGZSczg3cmZIZFB6SGo0SEE2Wllad285RXhocmJpaGZiSzN6cDVUeTJTWFY0NWg1?oc=5",
+   "date": "Sun, 13 Dec 2026 21:00:00 GMT",
+   "vu_le": "2026-12-13T21:20:36.466317+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Dabur India Q2FY27 Results: Global growth high teens, margins under pressure - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlR0RFBlSVd2QTFrQjVmSEZxYkhnUDVLWEdhc0lTdWlyM1UydTloWHlwOE1DU3BudkNLSFA0ZGN6WVJQcV9NdEZhQ1I2MEJzUjJvOWRuclM5NjN0N1F3clhLOHhnRGsteGpoWkRaRG9LaVNJTzlhQjU5YnhSQm9xR1lTRkEta093anVjaGYyYWE2V1NtMEViWGFEVV9jQnlqeGxTZVAxTF9fVThDaFFPUk9NV0k3dEFrWDV0ZlZENA?oc=5",
+   "date": "Sun, 13 Dec 2026 06:33:33 GMT",
+   "vu_le": "2026-12-13T21:20:36.466317+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - The Motley Fool",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQUQtSzg1Vmh0dHZidVFFWlhzZnFOaXpHTFpDMmFsUUVKbGFhbk5aWnJIeURoU3VGbm1BczJ3bUs3cFpMQ0Uwb2Y2Uk4zaDJTLWdOUXFaMWVaN25KdFFsc1QyV1VLQklqeGFhdDkwTDFTSDZJenlWUVJUdUZENWVEeGtWMWMtd0JaRzBFTzB4WVdQU3dRZUlsSVYzZU9XUmduTkd3TnNxRlo0VWlfSUljak5reEZkYUw3THF6Y3hxQlpqQVk?oc=5",
    "date": "Sun, 13 Dec 2026 09:07:05 GMT",
    "vu_le": "2026-12-13T09:30:35.412634+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Nifty 50 to hit 29,000? Macquarie flags two key drivers; bullish on banks, autos and power stocks - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNWdDWEdwZ3pBNkZYeEw4SE1RTXhNLXAzOUFjanV1d01aeE9zUmhHa2RvdF9qcTBTMGZDVGNUR1BtQks2YUl3Z3NtREFqYWJMXzdTSndyenNtaWJLbWQ5Rmw5cTNLenlDLW1XRUhxOHhzSFRoZm82UHRXcVRkaTdmaVliUC1LNlhXLUtSRmdOR3J2S1dfSVFic2JJLWNNWFZBWEZiclpQRVdMVkIxRkp5SXVvYndYWWowODlrVi1PN1lEWnVrYlN4WjNQbGp2Nm9KSnh0T1hsVmJRd29iVkRsWTEtVGZZWm5DUmdybzJvNEUxeWdjS2dv0gH8AUFVX3lxTFB6eHQtY012amN4VFhFSWRhWl82TEViT2ZEZGRKUllYS1N2ZGVLd1ZqYlRSc3NsdklpaUlHc3ZWZkpYX2ZkZUdMdUo5ajJvRmVQNDRyNnJrVDBFUURkVTB2a0dDNGtnZTU4ZFNfLTlzQUN6dExTWVY2Q0JQNUZDM1NYTmR3SU9yZlNlZ2ptUkNlSTF1UUxVRDNmOUpuUFEwZktIOHBaanBPcU5JLWlFbWtLMnhuNXZKTDhYc2RqOFVaX09CeVFSWjByQ2EzanZweGd0M2hZb1pUOTU0bTVtQXdoRmZaSXg5Nm5abmpSc0d0VkVQaVFqRnl0Zi1ZUg?oc=5",
-   "date": "Sun, 13 Dec 2026 07:25:47 GMT",
-   "vu_le": "2026-12-13T09:30:35.412634+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Charting the global economy: Fed signals more rate hikes in 2027 - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaDJqaENSN2RXQkRjbnJzYTRoNUJSSlBZRm10QU9oMEstR2ZCZ09vSU5QMlFmZy1NdFhEVFo1eVJpR29Fb2VCUmhxZGxZYTZDYUZna3RZb0o2WHg2WXVXMUZ0UWJqaTN6ZnJRT0xac1ZwdEd6OFR4ZlhrdVBVZDhiSWdhOTRnNlhnVXNMRE5pTkp2SkFHLUpFd3NLLWZVWU82aXEwbHdjekNjUlhMNklYVjJVREdBemdXei1IcTktNW9XMkFudWRLT2h5dktNT2xFQTRVNTN4WHB0YWFrSGVJakRsY0PSAeoBQVVfeXFMT1pDQkVlcGg3cmhUbldIRlFrV3NNRUNlcVdUMV9JUFc2MDNkb3R1Yl9nNWR3MWZvLTE1ZGJJMFpSRGhFeGZXUVNQTUJhVVdSMGFLX05SWVJCRHdGQUpiSmRtNlA2aDVzcWhQZGhfa3JWNm1zVzBNYnNZUXBzclpEZjU0TGd2a3hWdzlid0VYakE1TkJRdVktTGs1WHRvMkRMZjQzeVNNWmtFREF6cnlWV0prVVB1cy1pYjJZLUZnV1Y4QTktT3Jzck5TdzF1ZjZGNTI0MUdlM2Q2dXRYa2pwUHV6amgtR0d3ek9n?oc=5",
-   "date": "Sun, 13 Dec 2026 05:14:27 GMT",
-   "vu_le": "2026-12-13T09:30:35.412634+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Applied Aerospace & Defense, Inc. (AADX) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuWmJUekI2ZnBYbm5qMDdFZ1JjUTZjejU3ZzBIS3d0STEzeTJFbVRBdjNtb3NSWDFFU1pmQWZIU184b0Z2UDlrek5SSlJKOExqZXc?oc=5",
-   "date": "Sun, 13 Dec 2026 04:50:51 GMT",
-   "vu_le": "2026-12-13T09:30:35.412634+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc215dW5NMGVqOGJGSTlDYnFCSXdlbUNoWW9kUmJSMW10ellqMGxuSEpQUzdraWVWVTIyc1duVjJKOEgyUkZCWFBJUFFtdVZlSnVCc0g0dUI2WExUa18yTF9SYmY1TE9BTndzUjVhZWwwQ29KejhTNlp5eGJyMWpSbXNTNzNaa2Z4cE1JSUFkNGlRZG9N?oc=5",
-   "date": "Sun, 13 Dec 2026 08:30:50 GMT",
-   "vu_le": "2026-12-13T09:20:35.916119+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Euro numérique : ce que l’accord européen va changer pour les banques et les commerçants - business-times.fr",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV21XUVJqNnZQN1FrbkhBNVktaU00Zk9sLVAzeHFPQ2hkWHloS2JSdGhtTXdkWUQ5QWt3dGFlczIxd2hfLTNXWlBtNy0ySXBTQ3FRV2ZNN2U5TVpDMjFSS213TjJVTjMwcEd6XzA1dlpySUdXQ3pTV2gzREpzcHBlVm5Cdw?oc=5",
-   "date": "Sun, 13 Dec 2026 09:07:00 GMT",
-   "vu_le": "2026-12-13T09:10:36.635776+00:00"
   }
  ],
  "erreurs": []
