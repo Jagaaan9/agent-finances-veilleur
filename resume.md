@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44290.73 EUR, jour 0.24 %, mois -31.49 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44362.1 EUR, jour 0.41 %, mois -31.37 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,15 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Is Near Its High. Rosenblatt Sees Another 19% - Yahoo Finance
+- [Intelligence artificielle] AI Can Alter Speech in Live Broadcasts - National Review
+- [Intelligence artificielle] Huawei VP Zhang Xiwei Foresees China’s Grand AI Scale Without NVIDIA GPUs; Domestic LLMs To Jump From 1T To 10T Parameters Using Ascend Chips In 2027 - Wccftech
+- [Rachats et fusions] Perion Network Ltd. (PERI) Receives Non-Binding Competing Proposal - TradingView
+- [Résultats d'entreprises] Cloudflare Q2 2026 Earnings Preview: NET at a Record High, Can a Beat Justify It? - TradingKey
+- [Petites valeurs en croissance] Is Salesforce (CRM) Stock Still Reasonable After Weaker Guidance? - Simply Wall St
+- [Défense, énergie, matières premières] Lockheed Martin (LMT) Stock Could Trade Below Fair Value On Missile Defense Test - Simply Wall St
+- [Crypto] Bitcoin's MVRV falls to 0.93, putting the average holder below cost - TradingView
+- [Crypto] Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report - Yahoo Finance
 - [Anthropic] OpenAI eyes early 2027 IPO after rival Anthropic's public debut - China Labour Bulletin
 - [Anthropic (FR)] Anthropic Is Near Its High. Rosenblatt Sees Another 19% - TIKR.com
 - [Anthropic (FR)] Anthropic : Luke Hallard refuse encore d’acheter l’action - Brief IA
@@ -452,13 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Confidence Petroleum India Ltd is Rated Buy - MarketsMojo
 - [Pays émergents] PM Modi calls CEPA with Canada 'win-win partnership': 'New momentum + New markets + New... - Moneycontrol.com
 - [Chine et Asie] OpenAI sets up first mainland China subsidiary amid hardware push - Business Standard
-- [Petites valeurs en croissance] MGE Energy: Watch This Dividend King For Now (NASDAQ:MGEE) - Seeking Alpha
-- [Pays émergents] Hawkish Fed outlook, AI policy and geopolitical risks to shape global markets in 2027: Goldman Sachs - https://www.indiagazette.com/
-- [Crypto] Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77% - TradingView
-- [Crypto] Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future - TradingView
-- [Anthropic] Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail
-- [Anthropic] ANTHROPIC CDR (CAD HEDGED) (ANTH.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Petites valeurs en croissance] Amdocs (DOX) Stock May Still Be Undervalued On Earnings - Yahoo Finance
-- [Petites valeurs en croissance] Thomasville Bancshares (THVB) Stock May Be Below Fair Value On Strong Excess Returns - Yahoo Finance
-- [Crypto] What is Nano (XNO)? Fee-free crypto transfers explained - CryptoTicker.io
-- [Pays émergents] FII sell Rs 1,500 
+- [
