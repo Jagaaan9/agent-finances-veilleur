@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T21:30:41.149235+00:00",
+ "mis_a_jour": "2026-12-13T21:40:35.248733+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44463.66,
+   "prix": 44432.22,
    "devise": "EUR",
-   "jour_pct": 0.64,
-   "mois_pct": -31.24,
-   "volume": 89.69699667,
+   "jour_pct": 0.57,
+   "mois_pct": -31.26,
+   "volume": 90.41548749,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUDVkWGhhSEZiRDBuUUJacjViaGtkX2pzeDVHTlYtWE1aR0V6TlI0eEg2OHJSSnFHMlQ2aEVtWWo3LURKeE5zUGIwTnZxVUNMRGZTSHpCV2hZclpLM0Vob3daOFM5bFo4dXJ4ZzhmVWdnX0RfZW1XSmo5eEJTcjJKTXNOZzZETFl1UjlYUmhsWTRXZTRNS2tr?oc=5",
+   "date": "Sun, 13 Dec 2026 21:24:01 GMT",
+   "vu_le": "2026-12-13T21:40:35.248733+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMkZ0ckI0a09nc1FGZmNjY1ktcWlHcHBOWEllUzJkUVdjOGxOLXVVcTdwLWJ1R2h0Ym16TjlnNW9oWlRoQzFQN3JMdTNVc2pITEJ4OVB4bjdTTXFfMnFyTXFqUGZMLXljZmlERVcyMWZGcmYzQklHOGlPUl9zTk9lVkZNckJXcVprVHE5Nlp1VWh2VjhGVXEyeUNBM1FVbVVqWHlqaDU0aW8xbHVYaUJsMDVQMWxXZXhzVFNSc2RTLUU3QVUtUWIwRWt5SXBiY2VFN204?oc=5",
+   "date": "Sun, 13 Dec 2026 21:27:41 GMT",
+   "vu_le": "2026-12-13T21:40:35.248733+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMVdNMTJxdmM0SmlJeVVYT2FkODZtcm03NldDaWl5WHBvdXZQMDBaOTc1NW9qMXRmdDNqVXZmalVEelBfZnF0ODhrLWkxS2YyZzEzRTZnUU9Pb3BSS0JHTUNkamljMkcyaGxrcjJ5YlJHZ0RRYVVKLXVxUjM0NW9FdDdoc21melhmYjhSaGNSQjJFdk9FM3ptUEk2NWdJMXMyLTNxNllMSEVwd0NfUXlxcEVWZkdMVkljOE0xV0ZGeWotQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 15:56:11 GMT",
+   "vu_le": "2026-12-13T21:40:35.248733+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic raises a red flag weeks before training its next model - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeTNyYmh4REV1Z3JiTG5DR2RlWVZOejY1VHNxOGRFVDJDRHk1bEl1ZXVmM1VsVm4tLXVwODdjVWJsdlpOMXdaZGp0V25rY2Q2dGFsNU9UM2FCQTJKVlIxbk5QSG8xRm1aeEhuUkFnbWQ3YlVvaWxMSWtSMTdzWk5kaExIRk5FYzd5ZzEwQ1VqV3puMFVMcEZuLW9mMA?oc=5",
+   "date": "Sun, 13 Dec 2026 00:37:00 GMT",
+   "vu_le": "2026-12-13T21:40:35.248733+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Treasury Yields Are Falling Friday, but Don't Blame the Ugly Jobs Report - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTnBpcTJhTktsSWNMWEpaWnJsUVRMdERHSG02VGVDcmZNVXRDYmIySHJvRnJsaFZRaGdZUC1IdlhfdVdRZzhjWnRQdzliN0tGMHQ5LWFWVTNjdHUyMHlaaG1kcThtRW9YUlhSNWlOeEM1NnhSMkJoMnFNTEdZS1I4N1ZsdFZqOHl0b3dhSEd3OV8tUmVzeVBWZjhybW11Smc?oc=5",
+   "date": "Sun, 13 Dec 2026 12:07:18 GMT",
+   "vu_le": "2026-12-13T21:40:35.248733+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites AI PUT 120 01/27 (100) (AI4M27120) - Option | FREX04174642 - Cotation EURONEXT PARIS MONEP - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONEdSYzhKQnQzVThaTTRvc0ZSdGVPc0ZjRVRBbDdQZkI3NTlCUUhXOFNMbjdkNlFGXzFXOEJtZlJ6Uy1wRlBHaTFVOG9RZFVHZ2NRTzNZWjBsa01ORUN0bWtjd2pnOUZvT3kweHlvem5aQXJVZG5CazNyZldRTG9FVTFnX3dmamJDeVlzaHF3ZUxPM1BmZnU4ekdFWWlMTWpscjZNaFZxMVlIUE5vTjF0NkVudmZSdmF4bjhDN2FTN2dLb1JpT0xMbmd3?oc=5",
+   "date": "Sun, 13 Dec 2026 19:19:06 GMT",
+   "vu_le": "2026-12-13T21:40:35.248733+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Publication contrastée pour QinetiQ qui se sépare de ses activités aux USA - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQRXI3UVozd0F6Tk5RVmpoOS0zOWgtUGFyUVFMc1EtMGZJeUJwNk95aEtiYzVETjIyRmFEV1FVWVdRcFcwQkp0ZjFrLUpBdkx3bDNHRGJreU1NZmtVQXI3SmlzWElOaWpGaGtqV0M3QVAzelJxWVhrQmg5WGRWWURrb3lQc05Fc3N3amZqZFp5M3hKQTh2ZzhDU2pOQWZFLXI0QW1xTk9NQlJIb0NMT3RQNFJGNC1xb0lkVEx4dmZpaVE1ZVY5UDF3Q255U3ZCdGJGbkt3d0daa3hWQkJOR1l6S3ZOMDlmWmJWUjZCUmpuMllac0xxbEl5aTFkZWJNYkJ4dS1MckJaT1dLV2prSG1yQ3p3Q252WlpGNzBYZ2pwQ2M2VkUzaHE5SE9nTHZvSkIzc1JCTVh1ZjRKYmFYZEE2dmZaM1pVbE82d053el9FR2JhZw?oc=5",
+   "date": "Sun, 13 Dec 2026 14:54:00 GMT",
+   "vu_le": "2026-12-13T21:40:35.248733+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Xi Arrives for G20 as US Shrugs Off China’s Chip Threats - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRlZlamNfZ2l2clFHWEhrQXg2NDI0SHBudFhZbHE3TW5DWFl3MDN5U1d2QUxJek1HeGEwU0lpQldjYnlUc1VBMXp1enhYQlc1b0ZBWW1YUEYybU4zY2luNGNGaVRkRXpXYmM1VXlpMlhSQ3ZNWF9TdjZZVEZKSm9BbkdLazJZalVTdVJmeFltTFcxY1pqSjNsOUhJZVJPR1ZjVTdITU5mUFFpdElHOXV3?oc=5",
+   "date": "Sun, 13 Dec 2026 21:34:24 GMT",
+   "vu_le": "2026-12-13T21:40:35.248733+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Ryanair Stock Holds Steady Demand As Data Breach Raises New Risk - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQVR6emlrSjMySGhGQUQ0MXlZT0pRUUZtOWJCdXhiM3Z0T3pOdkdndXlHaXlWZjVJdURRYXp0czZYYmVfd3dxZGhKVDhteTFKZUk1cUk0b2g2aFRxVkRtRk5hRTJ1UUJjaHhuQ1FEd1hGNERWWFhCVktjTG5GMV9DNkVTaVlvZ3hhRU5yRzVkenZlekRfTW93eVRCU3NhT0E?oc=5",
+   "date": "Sun, 13 Dec 2026 21:08:15 GMT",
+   "vu_le": "2026-12-13T21:40:35.248733+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Automate Claude Code reviews: choose a workflow - NeoTeo",
@@ -6447,69 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRk9jNkxJMlZraXFVc2ZoZUppbjRJRUZoUUFpNWFZTmVIUlp0MmxHZVRKTGZJeTlPWXVBV1owWFhET3NuUl9xeUdDS2FIVjlIamxGSXlRVWY4TkNQUWpxUVRmRERmOF9CTV9ZQV9EbkhnLUhONkRHSnJVUWFyWW5MU3BqUDZGSEd2eG5zN3psQzhTOUN6VXc?oc=5",
    "date": "Sun, 13 Dec 2026 10:06:15 GMT",
    "vu_le": "2026-12-13T10:10:37.130239+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Ratings Monday, 303 Million Shares Unlock Tuesday: Anthropic's Biggest Week Since Its IPO - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRFItQ2pNS0pxWEE3UUpLRVBYYWtuR29EN3dhZWJqY2ZBRU5wb2ozdUctYlVReVE5STFrc1MzeXRyZHdvNlB4STNYSXVPd1lXaUFDbUpVay15cnRSVU5selRqSk1EdWlyQXl2Rl9KcGdyTjAwZEVIdDRWM2FySW9DRVNPOVphODRFbU44T29B?oc=5",
-   "date": "Sun, 13 Dec 2026 07:47:03 GMT",
-   "vu_le": "2026-12-13T10:00:38.691073+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…' - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOUx5MzJqM1VrNUpnOENFWTN0Vm10anRxTkxWcHdpVExmMENMMzljeU9OTG1WNHRVNmF3VktYaHBFY0VXaU5oQkZ5MDh3M2RyRkxQbHFQYTVuZ0dlcVJGVENmNzZydmdvVEVPcmxsNDlmNGJzWkpyUUJJbnVUNTBlcmR0UUszbDR2Rm1hQXN3ZmlTQnBmQVBCdGZsZjNOQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 12:30:05 GMT",
-   "vu_le": "2026-12-13T10:00:38.691073+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia's Grip Wanes as Five Inference Heavyweights Rise to Reshape AI - 매일경제",
-   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03Q3A3M1ZuTi1jWUs2dzNGSTRMd3M3clFWNmZ2dExkVV83WVpTZE1QTGlLb3RLOWFuMWQxLUhfS0k0b01lb21WN1RKWQ?oc=5",
-   "date": "Sun, 13 Dec 2026 07:03:51 GMT",
-   "vu_le": "2026-12-13T10:00:38.691073+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Lowe's Companies, Inc. (LOW) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84RF95T0hJSzhTV1NFMmZLRG9RbWFRWkFNUWU1T3ZzMGpaRkppQ0VsdG5nOHY1V0xHRzdYNEtLMVU4OVRuUkZDUGFLcWJmaVNiS3hJckhvcnN0S1VVdW9xcQ?oc=5",
-   "date": "Sun, 13 Dec 2026 08:30:43 GMT",
-   "vu_le": "2026-12-13T10:00:38.691073+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Are Chinese Stocks a Bargain or a Value Trap? January Brings Two Tests - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVh5N1daMzRTTjRISDkwN2dhREwtN1RxdkZoeDRBS1IyQ3NRV2ZlQjFydzBhTi1xSjZrTzE0X2hSZG1IalVfZmRNSEZnYW9hd1FFeFRSWFBuX0pZZ2VOZU96QkRpeVlLa0VVWGpqTmcyVVhUSk03S2hkZUZua0hYbU9VMjBJbzZ6d29EdGZ0bUlHRjZYM3pUb1JFeHFKaVE?oc=5",
-   "date": "Sun, 13 Dec 2026 09:38:35 GMT",
-   "vu_le": "2026-12-13T09:50:35.482951+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYTd1UVZ5eDdFa2otWFZtem9meVFsN250YlZ0WTUyMzhvVHBja1AySHpOWXpXa21FT2h4RjljLU93QnR3cTl5SVFkV1NsNlhFdmtJRnJJejhnZXhNR3NtRzJHbGd6WHJ6cG9TanFtZEhxbUJsRkt1UzBmWFUzSnNFYTQ5NHI3UjR2TTJ5RkVTQVZPU0NhZllNR1VVNUR6T0JMYkHSAa4BQVVfeXFMTld0SWNKX1JQTHktNWFWYzRVVzc4MUk2NVVZRjktN3RwZFRadm5oU0ZGR2ZDQ2V4Y09kNXp2NldUZ3lZaFBVUDYxQ0ZGdENiTHk3QmZCRGhEd3FVRUhGNkZsSFhpTUdSWl9BM3lFR0lLMGZnZ0xCOFAzN0NrYkU0MWdFTVZaODhUQ3lvNkh6cW0yX2ZVcXdSdGRKQzhZYWtPc1liQ2lJUU5HbER0THRB?oc=5",
-   "date": "Sun, 13 Dec 2026 09:17:16 GMT",
-   "vu_le": "2026-12-13T09:50:35.482951+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHpLeXYtTzRoNXp2QTZrN09vR0o1YjZ0VjBqbzlPZUdFMzRSZVlqanNfcm5TSnAzaVJlYUFnM0w2LWw5NGhmaUdOVWRpNXBrVW82eDdLd0tZR1B1ZTBwYWRBWHNyalhkTEJHZERLS1BiV0NpblBIeXBYS1BWUkV5NHdtTmlxdVVzLV9BZXRTNjh4WU83b2pOWlJJR2tRaXM?oc=5",
-   "date": "Sun, 13 Dec 2026 09:49:06 GMT",
-   "vu_le": "2026-12-13T09:50:35.482951+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Marché crypto semaine 50 : gagnants et perdants - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ad1NVRnJUMVBuSXNVaWZ3eXFxRnZlVjdGU1prMG9zZ0VWRHZNX0ZtSGRIVkswTTRVa2F5UURrazM0YjNYS1oxY2VHb254UGtzYnExNThSRl9pd3FNSzFvRk9XeXFydjRSbC1IWkRhRDRLVUdFSWR1ZEhXVXU4alU?oc=5",
-   "date": "Sun, 13 Dec 2026 09:33:55 GMT",
-   "vu_le": "2026-12-13T09:40:35.740322+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or mondial clôture la semaine dans le vert, les investisseurs restent prudents quant à la Fed - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZnhKeFh4bzBoT3A2eUJNY2pfcDNoSk9fcjk0YWttYjg5cWxZcGRva0pRcXFlcVdTbkV5dE1tUEtCb3U1THNJVlhWZXczcVRpZkZBNjRRQkNFcW90SnA0TGhGRFBYaVRiaXhqa05UQUYtMXR1a3VEdEZTakVybG9tS3M0X0swSmVGdldVUHB4Vmw1cmtjdDN3eGFSQWJoSDl4VVp5Y3lUZ3lmMmZ2dDh6c2ctbXlGVTJQMmgw?oc=5",
-   "date": "Sun, 13 Dec 2026 09:30:00 GMT",
-   "vu_le": "2026-12-13T09:40:35.740322+00:00"
   }
  ],
  "erreurs": []
