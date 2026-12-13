@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44273.9 EUR, jour 0.21 %, mois -31.51 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44298.52 EUR, jour 0.26 %, mois -31.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - 24/7 Wall St.
+- [Bourse de Paris et Europe] Les Ecologistes se rallient à Jean-Luc Mélenchon pour la présidentielle - Bourse Direct
+- [Bourse de Paris et Europe] Hôpital pédiatrique, port de pêche: à Mayotte, Le Pen multiplie les promesses - Bourse Direct
+- [Banques centrales et taux] La BCE prévoit une troisième hausse des taux d'intérêt en 2026. - Vietnam.vn
+- [Pays émergents] Nasdaq US Benchmark Containers (^NQUSB50203030N) charts, data and news - Yahoo Finance Australia
+- [Crypto] Quantitative Models Say Bitcoin's Volatility Is Forecastable, Directional Drift Is Not - Seeking Alpha
+- [Crypto] Pi Network’s PI Continues to Defy Market Sluggishness, BTC Taps $48K: Weekend Watch - CryptoRank
 - [Anthropic (FR)] Ralentissement des revenus, levée de fonds difficile… OpenAI en zone de turbulences - Les Echos
 - [Bourse de Paris et Europe] Bye bye, Mister American Pie : Don McLean est mort - Bourse Direct
 - [Banques centrales et taux] Cours de l’argent : baisse de 5,5 % après la hausse de la Fed, avec la BCE jeudi - FinanceFeeds
@@ -455,11 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Retry tax: the real economics of cheap Chinese AI video generators - South China Morning Post
 - [Petites valeurs en croissance] India's $814 billion stock market comeback faces a bigger test in 2027 - The Economic Times
 - [Défense, énergie, matières premières] Leonardo DRS, Inc. (DRS) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In - BeInCrypto
-- [Crypto] Holders of 14- to 17-year-old Bitcoin moved 6,132 BTC in a week, analyst says - Crypto Briefing
-- [Marchés mondiaux] Wall Street Ends Week In Red Despite Chip-Led Friday Rebound - BusinessToday Malaysia
-- [Banques centrales et taux] Arthur Hayes renforce ses positions sur quatre altcoins, affirmant que la Fed a « recommencé à imprimer de la monnaie - Bitcoin News
-- [Banques centrales et taux] Le Conseil mondial de l'or prévoit que le prix de l'or en 2027 pourrait augmenter jusqu'à 20% - Laodong.vn
-- [Intelligence artificielle] Samsung Weighs 300 Billion Won Stake in AI Chip Designer Rebellions - BigGo Finance
-- [Crypto] Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto
-- [Bourse de Paris et Europe] Agenda du j
+- [Crypto] Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Po

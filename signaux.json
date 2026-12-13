@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T12:50:35.851323+00:00",
+ "mis_a_jour": "2026-12-13T13:00:35.219026+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44273.9,
+   "prix": 44298.52,
    "devise": "EUR",
-   "jour_pct": 0.21,
-   "mois_pct": -31.51,
-   "volume": 49.93328995,
+   "jour_pct": 0.26,
+   "mois_pct": -31.47,
+   "volume": 50.14532163,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR2hYX1JxbEg2WGtNWndweUZKNTFDOVJXc01PV21TaXZwa2hGLTMyY3J4UUVQZVBFbUEtdlZZbWU4NnJXNXg3cVhzeDdpLTBqUDB0WjJuTmdacEh4QWpncE9GcmtyY18wdXpkZUZCMFhzSWdlMlNRdnRoOGpPMDZHYlBtbW1qNDhCaUp6a2dlMFV5NzB2enJTMzAwcVVIMXpHWEV2NVVpdDBMRmlueWs4UGJ1c1BRS0ZXRGc?oc=5",
+   "date": "Sun, 13 Dec 2026 12:47:00 GMT",
+   "vu_le": "2026-12-13T13:00:35.219026+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les Ecologistes se rallient à Jean-Luc Mélenchon pour la présidentielle - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORURFSm5wcXRhbGc1YllxNEpPLU1QUG9MWi1CM0pTTGFGX3o5TDJBTDQ4WmVwZ3YtT0VIQWJsTEQ2QjlQbEhMMFVacTJrell5VDZFSnhfOVlySzRndmJIOEM0QUVxYnNaMk40QV82THZSc2ZMeUlOZW1IUkVqeWVRQWNoT0phSDlteG91SExheG13RGVEbzJId3k4bW9YdEp4azJIM1hhbk16THE5QUNHVXA0dEU3bU1FdXQySHhBclJxcGZYWklzMXpKcmpQSXVSUy04RzlnQWVIaU1IejN5ek1Sdi1seXhobUhkR3VjXzlITUN3dmVtbVNjTnhHajh1?oc=5",
+   "date": "Sun, 13 Dec 2026 10:19:00 GMT",
+   "vu_le": "2026-12-13T13:00:35.219026+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Hôpital pédiatrique, port de pêche: à Mayotte, Le Pen multiplie les promesses - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNbTJpNFk2aXpJWG5sX2I4M0FhUlR4c0dCTUtSbkp2VnNGTUlFYktESEMxc1hqd3hkRGVTVTZaNGhDNDdQRlkwbDFTRGZmdC1ONUhLeEZDTjc1dlFCRlU4RDZDNGFnY29oa1hMS3J4NUJ6VkFESE5jeVljU3BoS3o1TVpzNW5oLVpOOTRVYnNOcGNMdzdKVm5KMzNST0R3dlNTU3M1M0kxdWctTU0xN0VxdVFwblE0cmxzVU5INUk1b0haWXY1dEIteUl1WHMtODlwTFZERWFtbk54LWRYTl9GMDdXM1h3QldETFV0QzhTdnAtUG9aQlVQWTYxa1dYOElSZG5JeC1teEdZS21maFE?oc=5",
+   "date": "Sun, 13 Dec 2026 11:51:00 GMT",
+   "vu_le": "2026-12-13T13:00:35.219026+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE prévoit une troisième hausse des taux d'intérêt en 2026. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR3dWcTBXVU5SR1FPSFQ0c1Body1JdXZCUFF1ZHN3aFcyc0g1QW5SV1dYdWUzSzRLRDEtaV82MGw4dzNIX1lRUlhhWTdSNUZBU3lHdXpZazdyNTJVYWFkNHFKdHlJa3BMbmJnZEFYZk4yVjZWR1pVV2tNUEk1ZU50MGtHbw?oc=5",
+   "date": "Sun, 13 Dec 2026 12:13:20 GMT",
+   "vu_le": "2026-12-13T13:00:35.219026+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nasdaq US Benchmark Containers (^NQUSB50203030N) charts, data and news - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XV2FQRUJDN2Zzdk51eENTRWN4MlRBZERFdjJ2TVlBa2hJQ0tvYXk1aFhKb3VZSUk5WmpVa2FGMGpZV2x4bTNZMDEwQ1Vpc0hlVVVMYXBhRjdYSC1odEtBSmwyOXl4Qzdxd1o0NUJBaEo?oc=5",
+   "date": "Sun, 13 Dec 2026 06:43:39 GMT",
+   "vu_le": "2026-12-13T13:00:35.219026+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Quantitative Models Say Bitcoin's Volatility Is Forecastable, Directional Drift Is Not - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMVpQNi1xeDBmLTFQeDZOWFNwMzdpeUZ1bGpVdERlenVXOEdoblo4dWFPSjdkdDkzNFpxVmtjVHR6UzNiTzN3UUpxaEdwY0d1eFMxeUNPekt4SkQ5Q3ktbjZuNFRqUTFzNHk2VmMwZklpQzlLY2JvZXY3UWpUWnd2SlhMb1V0VW0yeElMbXZqSWVlN3V4dXpsMDIzTlk1VUJoMDVfT2tlVm93WjNDZ2d4T0t6cnNmcjdCRDhKTFJOUV9fSEk?oc=5",
+   "date": "Sun, 13 Dec 2026 11:30:56 GMT",
+   "vu_le": "2026-12-13T13:00:35.219026+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Pi Network’s PI Continues to Defy Market Sluggishness, BTC Taps $48K: Weekend Watch - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTEktQm5SNC1mbG9JZzNNeEtjVHFLTXU0aTFUS216dkg4QzhBb1d1WXgxODNKak13OHAxZGdXZkpXSFBwRUQ0dFB6cTk4NXQ5Y1FmV0UzZUhWdUtfZ2hnRklxNDlUdy1VamFMNlZTN2xnQksxLXJGeDVDN0pFWVJEdE5wOFlfN19xLUl2WUxjUjE1YXRKY0tPOFJHMGVQWW1Td1owRnE3THpxVDdidm92ODRyMGtnaFlT?oc=5",
+   "date": "Sun, 13 Dec 2026 12:03:33 GMT",
+   "vu_le": "2026-12-13T13:00:35.219026+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Ralentissement des revenus, levée de fonds difficile… OpenAI en zone de turbulences - Les Echos",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUIxdFd5QjAzQXhKYlN5N0k3SjJiYmRDeWJSUXZRTXlnd2RRbTNncFRPZVB4X0JsTkVNdURXNTM4djAtYTBxUUQwdk5MeWNXZTFLaHlId0J4WUFFRWZCOTlyRGtBSTZMallTTXVJQlV2YW9vYTcxUGtJZHpydU9NZGtlS29PY1ZuUzhxRXRB?oc=5",
    "date": "Sat, 12 Dec 2026 22:42:03 GMT",
    "vu_le": "2026-12-12T22:50:36.216196+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Samsung Electronics Trapped in Supply-Demand Vacuum as Buyers Disappear - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOODhJZ1BlQnc4RUpkb1FTRmRnMDNZVWtaOWRSNnpub3VxTWdCWlRRMjY1TEFmYVFWZElXbFFXZDJKeXk4SUtsMWRsU0dSSE1iRUNkamZwZ2lsWHh5blhmdmI5emNvWGtnTkMyRG05SmRhcWxnM1RubGFOYUZrS3Q1Vnh3YzhaSVJOczNzT2dR?oc=5",
-   "date": "Sat, 12 Dec 2026 22:46:11 GMT",
-   "vu_le": "2026-12-12T22:50:36.216196+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - www.stonex.com",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGl0dHp2RFFSTllubWZtYUlIQzJQLUVndlVtaW9mbDFIQWJMV1FDbl9wZmp5SkFGQUhCZmVwNnVEcDJtMkRNcjJVVFN0TVR1d2RQRWh5VXVoQ0o5Z0w5dUZUNi1xVEdFWHNMdXdiUUxhckxyclEzV0dPSGRKT3RCN1RPc1FHTERTTi0yQkJSR1R1cjJEdHU1XzdMcHV4WHNEcVp0QkhUWQ?oc=5",
-   "date": "Sat, 12 Dec 2026 13:20:31 GMT",
-   "vu_le": "2026-12-12T22:50:36.216196+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Is Anthropic a Millionaire-Maker Stock? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYXZwY3V0NEZ6bUdLbF84R2hySUdvNXhVbEppc1NFNEtHTFBSdGVwRUQxU2h5cUNxUkhqak5zN204d1V6TDl3ZUlQN2hmVGFhVmxDTncwVldEN0R0Rmo5cGFJU0JWV2t6enhBR0dHcHFmUndzMG9SUm5vZjFMeUk4cmJiLVlEd1FPS2lCUmRqYmwzemZtQWZLdFNmNGhBdEE?oc=5",
-   "date": "Sat, 12 Dec 2026 10:20:02 GMT",
-   "vu_le": "2026-12-12T22:40:35.499622+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong convicts Tiananmen vigil leaders - DW.com",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOd3NSdGl0T1MwMU4wa1JsYzU5RV81SXBXRldXZ1hYeUJtdnFQMjE4VFpsWHFmcFZnVG81M29GdjVuQW1NQ1BYbUdoR1RJR1RjNFU5bzlEdGhPZGpqV1dfZXdHRFl4ak9Sd1RzVDVDYjVkXzRydGtNZFVpN2JwMDdlUtIBgAFBVV95cUxQZGU0Q09aRXhqMzBrSFRDRTB6VC1DUVQ0UmRIeFpLMndMWlFDNFdRak8tdDlDbUNLSm9VZWxGU3UxYWI4dHdVTnN6SkI0YVRpNXV5WW9ta29RNnlSTmpWNTlwZTVXTlJKQzMtTmJsQjFzdEtIY0dqS2RCMTBESnozUw?oc=5",
-   "date": "Sat, 12 Dec 2026 00:14:50 GMT",
-   "vu_le": "2026-12-12T22:40:35.499622+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Shriram Finance Q1FY27 PAT surges 59.79% on strong NII growth - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZm9SN2xqTDZxT0dXZERTZkM2ZUwyX0RKcWVadFM1am5pdXIwVld4N2VrNzBma0drTTZrVi1DcTZEdTE2OTk4NGpTN3hFUDRlQkdMTHRfUEhYTkhGSVRJblRJOGxIV1dITFNQN05PNFpFWTY2SzVKNHVKY1FoSnBOc081c1RBcjRBN3FreW5GWlc5ZF81MTVFV1pNNGZ0NUlLLUtxd0NJei1yeHNwR09tZHFyWC10dWNGVXNJ?oc=5",
-   "date": "Sat, 12 Dec 2026 01:23:26 GMT",
-   "vu_le": "2026-12-12T22:40:35.499622+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Rheinmetall AG (RHM.DE) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EaTZLeF9PV0h0QnhtcWMta21Wai1oZXpCU0ZjWUVaY29ZMFM3RGswUmRTNzJvTUVIYU52a016WTV0TG9vSVEwY2tIM1BxbUlHNF9MWg?oc=5",
-   "date": "Sat, 12 Dec 2026 11:12:00 GMT",
-   "vu_le": "2026-12-12T22:40:35.499622+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Tether Price (USDT - USD) price chart - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1abkFiRTNKSjFZUUpGTWM5U0V0TjJiUlBGd19QMzI4VVBkU0xUdG9MVGtrWjZRUVhMcjhCc3ZVLW05V2Nob1NkZ3dFam80X2U3V20xYUxUNlAyZ2hpZndUcldZRnk4dw?oc=5",
-   "date": "Sat, 12 Dec 2026 21:28:12 GMT",
-   "vu_le": "2026-12-12T22:40:35.499622+00:00"
   }
  ],
  "erreurs": []
