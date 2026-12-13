@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44481.7 EUR, jour 0.68 %, mois -31.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44542.89 EUR, jour 0.82 %, mois -31.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Sun/Wang win WTT Finals mixed doubles title in HK - chinadailyhk
+- [Intelligence artificielle] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Globe and Mail
+- [Rachats et fusions] RKLB Stock Jumps After-Hours: Rocket Lab Lands Its Biggest-Ever Commercial Electron Deal With 20 New Launches - Stocktwits
+- [Petites valeurs en croissance] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - Yahoo Finance
+- [Crypto] XRP price at Dec 12, 2026 at 11pm EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Stocks slide as Fed raises rates and AI worries deepens: Weekly Market Recap - Beansprout
 - [Rachats et fusions] Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week - TradingView
 - [Pays émergents] Blackstone Inc. (BX) Stock Price, News, Quote & History - Yahoo! Finance Canada
@@ -459,8 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Icahn Enterprises (IEP) Just Pulled Off a Surprising Rally - Yahoo Finance
 - [Bourse de Paris et Europe] Ayvens CALL 13.59 06/27 (103) - Bourse Direct
 - [Rachats et fusions] Musk Comments After Tesla and SpaceX Merger Talks End Without Agreement - gadget.qoo10.co.id
-- [Rachats et fusions] Posco International Poised to Acquire Harbour Energy's 20% Stake in Indonesia's South Andaman Contract - Wisevoter
-- [Défense, énergie, matières premières] Intuitive Machines, Inc. (LUNR) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore
-- [Marchés mondiaux] Stock markets rally in early trade on foreign fund inflows, easing crude oil prices - DD News
-- [Marchés mondiaux] Wall Street ends volatile week higher as tech stocks rebound, oil prices slump - CNBC TV18
-- [Marchés mondiaux] F&O Talk: 26,150 is the immediate hurdle for Nifty, says Sudeep Shah; gives Swiggy, Eternal, and 5 stocks - The Economic Times
