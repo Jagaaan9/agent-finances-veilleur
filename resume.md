@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44984.78 EUR, jour 1.82 %, mois -30.41 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44906.29 EUR, jour 1.64 %, mois -30.53 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Ends Week In Red Despite Chip-Led Friday Rebound - BusinessToday Malaysia
+- [Banques centrales et taux] Arthur Hayes renforce ses positions sur quatre altcoins, affirmant que la Fed a « recommencé à imprimer de la monnaie - Bitcoin News
+- [Banques centrales et taux] Le Conseil mondial de l'or prévoit que le prix de l'or en 2027 pourrait augmenter jusqu'à 20% - Laodong.vn
+- [Intelligence artificielle] Samsung Weighs 300 Billion Won Stake in AI Chip Designer Rebellions - BigGo Finance
+- [Crypto] Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto
 - [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
 - [Intelligence artificielle] AI and the battle over the world’s smartest chips - Guyana Chronicle
 - [Petites valeurs en croissance] Is Raymond James Financial (RJF) Below Fair Value After Its $2b Buyback? - Yahoo Finance
@@ -453,9 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Cours de l'or aujourd'hui, 13 décembre : l'or SJC est supérieur de 18 millions de VND/once aux cours mondiaux. - Vietnam.vn
 - [Intelligence artificielle] Huawei's Ascend AI Chip Shipments Top 1 Million; Targets 10x Revenue Growth in Five Years - BigGo Finance
-- [Chine et Asie] Sun/Wang win WTT Finals mixed doubles title in HK - chinadailyhk
-- [Intelligence artificielle] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Globe and Mail
-- [Rachats et fusions] RKLB Stock Jumps After-Hours: Rocket Lab Lands Its Biggest-Ever Commercial Electron Deal With 20 New Launches - Stocktwits
-- [Petites valeurs en croissance] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - Yahoo Finance
-- [Crypto] XRP price at Dec 12, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Stocks slide as Fed
+- [Chine et

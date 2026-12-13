@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T08:20:34.549361+00:00",
+ "mis_a_jour": "2026-12-13T08:30:36.465481+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44984.78,
+   "prix": 44906.29,
    "devise": "EUR",
-   "jour_pct": 1.82,
-   "mois_pct": -30.41,
-   "volume": 33.52385712,
+   "jour_pct": 1.64,
+   "mois_pct": -30.53,
+   "volume": 34.06022924,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Ends Week In Red Despite Chip-Led Friday Rebound - BusinessToday Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM2pWRFVxS25NcEVyY0ZuRHdkZnVXeUk2c3kzVEQ2MmM5T3VYeVJ0blpBNEVYdnRVR1R6SjBhQjdfM19Md0hPMlVwR2hPSVhkVFlCUGs3NHB4c3FLNURtRzNRTjRNLTJmV3VtWDNva2xBSkN6NHdQOUlSaTd1WHpsOU9EWTFHRGlaOVVqbkhzaExzemt3ak44bEhyTEh0OHNFZlh3aVRRMDY?oc=5",
+   "date": "Sun, 13 Dec 2026 01:55:00 GMT",
+   "vu_le": "2026-12-13T08:30:36.465481+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Arthur Hayes renforce ses positions sur quatre altcoins, affirmant que la Fed a « recommencé à imprimer de la monnaie - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZF91S1FaeEFNTzhvX082Tjl1WHg3MTk4V1E0WkdONm5qSUcwTnZ1VThKMlFWeUNUU3l3bGRsRUVsT1lkMUpZakF5VWZJeUhmZ1EyaWdyTHM2VGMzZ3UyanRNbjVOZ19uX2FOX05KTHhfMzRBQW9jNXhUWWQtajhUQzdSTkNBVHFwZ0JLbGR5N1pzUnRWMW5zMUlLUkVoM1BReV9McmJhc0RDdjMzNWpoWW5fWE9rQkRseUo4cEV5R19rMVN2WWc0bDNCbFltNWxIS0FtekVkTG82V2VnY21IMnhZMHplNnBfcFBNdmJJU2lTRGM?oc=5",
+   "date": "Sat, 12 Dec 2026 15:16:54 GMT",
+   "vu_le": "2026-12-13T08:30:36.465481+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le Conseil mondial de l'or prévoit que le prix de l'or en 2027 pourrait augmenter jusqu'à 20% - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb2w4RV9HU2ZyOGVjS0ZHck5BaWhMWE1ueVNMM25VWFd6YVQtbkxrZkJERzFoR0tzQ2xGdmM1ekxMcGFrU0tQQjNwM1k4bWxMWUxuVUZjN0tFYUZHemJXY3B6SUJYTS1LSUZ2ZUxmN0QtWmVTUmJPSzhmRmRWSVhkLWswZU43Wk05NDZfb1dxNUNaOUVYZi1sVkR4NnljdXNJWGJ2NUxkb3dRVmVualE?oc=5",
+   "date": "Sun, 13 Dec 2026 08:14:09 GMT",
+   "vu_le": "2026-12-13T08:30:36.465481+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Samsung Weighs 300 Billion Won Stake in AI Chip Designer Rebellions - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ObmRiZWFuelRIU2lVOENMU3JCS2pIR05OODE1MVFXZ3lGUE0yTks1SXQ1ajlINGdCRW12VjhjYllFZjhoS3lUNVlJeld5eTUzY1FUS0YtNFBocTNYRXc3elNsOGMxbFhzZ2xYcElvUEtkUWs1cVE?oc=5",
+   "date": "Sun, 13 Dec 2026 08:05:00 GMT",
+   "vu_le": "2026-12-13T08:30:36.465481+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95YW9TZllJbWJVQnhWUkJVXzVZQkpTczVmbjhzSlNqY0FKMGxXaHYwd05seEV2Yy1aSmNqbmUwU3psQmJwNzRlZ2g5WHU4MHp6S0Vxc1dRM3FLalptNzVpdU1hcmpoVGxlRW53?oc=5",
+   "date": "Sun, 13 Dec 2026 06:27:22 GMT",
+   "vu_le": "2026-12-13T08:30:36.465481+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Agenda du jour - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUkpHSWx5bU4tNm5hbzR5ZTlscXFkUmpveTQtc0sxdFFMbWp0eDgzdU44ZDA2V2xRRlBQLUZtckxjVzFkVHJzMWEweWxjeFh6b213Sm1lUzNVaGRzcWtoSTlGWElnSnA4dG5wWUV3LWNjX2U1MTduQklCR3pfc253QTlZUXdoaGZWMUg0MkZsWGV1cjVDaFRHS1BqQTRjdlRVdWNYY3Nqb0d6QU9jcmFqMEJFYWZSd09ERTVVUg?oc=5",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3pILV96a1FGcE1DUXpqanJQZDJTRGQwaU1SZ3pHcWNLeTNoLUpiZ0hlS0VfS0ZBNzB0a0tKWnhnaEZMU3BFSkhQdlM1WnB3N293bUpFZy1tSHBMWDdJTGVQUFdGQnZjNWs5NjZyQTJTekp3amVJTHd1UzQyeWt4bVI4dWpYWXc1ekhJQ0pEclRfN3NiZ0ZfREdWeG8zbEJmaE9nQTZEVkZkZHMxQVR2M3ZRQlVLd25WSGZB?oc=5",
    "date": "Sat, 12 Dec 2026 13:52:30 GMT",
    "vu_le": "2026-12-12T18:40:36.307874+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Digital Asset Hacking Risks Mount, Physical Gold Holdings in London Vaults Hit 10-Year High - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00eV9rc3RaZkprRXh4alBlWXZfcC1EQ2kxLXdBTEd5MTB1SmRoaUhLWTQyemxpanE1cW00ems5a3ltb3lWcHg1WV9CWlZDNlN4bFpqa3B2cTd2cXJibkh4c1BfRWZIOWh6RXNIUjcyV3ViMTN0a1E?oc=5",
-   "date": "Fri, 11 Dec 2026 20:05:00 GMT",
-   "vu_le": "2026-12-12T18:40:36.307874+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Jefferies Cut Its AeroVironment Target After a Record Quarter. It Still Sees 29% Upside - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYTkzblBudXFaWDhkNlZUMFBCbjhQYWtyNUdUV1ZzTnNua1R4cjFDTGFpbzliNVhYeVhQTkdmal9DT3luWkY1RVhHcno5a2dMX0R1TlQta0Zsd2xTcTBVVzBTU0JnVTAwbVV6THc0Ui11c3ZlWW5YN2tIbkcxZlBWTF96d1pSeENzTXg4ZGtxUzRJOHBLUXNfUFQtMlNkNXVmT3lDT3hGanVRcVE0QjlsY0M4UUltQU9UOHlWTkVRdWhpT1JQaC15eU5vSEs3MXhmZFNmQkhSaFN1VTVoakc5WUo0UVAwLWM?oc=5",
-   "date": "Sat, 12 Dec 2026 18:34:31 GMT",
-   "vu_le": "2026-12-12T18:40:36.307874+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP’s Support at $0.73: What Could Break It and What Is Sustaining It? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkVMYmVpQktmN2dQMTBEQnVSLV9kYjRjc3NjeWU5U0dvSXd4QWcwVVdWQzhveXRwbjIwMUNRYmlaOXVtbGhIZGlJTUF1TXBORjhGS3U5UjhkNzNRYnlaQ1dMajlySm1uaHR3MEtndTk0bUd6dVVUZTdxUW9fZGFId2xaaFlyZlEyeHFnNllMdF8?oc=5",
-   "date": "Sat, 12 Dec 2026 18:31:55 GMT",
-   "vu_le": "2026-12-12T18:40:36.307874+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "California man on day 19 of hunger strike protests outside Anthropic over AI dangers - 13WMAZ",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZ3o2bG90VVAxWnU4Yzk3RUljU19EeVJvS1JRTnBhZ0tSYk13TWRSU3JoZzN6YjZVMVVWWkZlT0FKdVJsOHZTQktZZmx3eV9WcjVtek9oS2ltM0FNOENuRkNRSHVPNjdGalBLS0prUjVwZUdFRlFRWE5TZlRqQU9OYmE1dTROamxJRXpqVEZuMkJpZlFzaUJVeGZtX0E5VzdqbUpwRUt3QjRMaW1qcHYzU3A5NmdKWWFqQjIzdU5vX0RlWUJuMVQyQWlGSkZXTnk5NkZpMmJfYzFwa1ZtQ3VHaDYxcUJFeTFELVc4VEp2VWlQbWh1bnZsVk1XQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 18:22:00 GMT",
-   "vu_le": "2026-12-12T18:30:36.489884+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "UniCredit sort le grand jeu et emballe Milan - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWlY4dE5yZkRJYVM2SWdCWGs2cnRZcDRqdG5YRnNaNGIyQTZLMGNGVm1ubng0NExEcG5ZRXp1VS1KSTZSLW1SLTNabVBpUEV6LVJIOUxGOFhEcThiYlRLVjlLQkZOS0VmS2NhWHVVb2JZaXBubExhamJ0TG02bnh3aExTdXhlX0l3aHZQanZHaE9hWkZNVU5CTUdsRl9lS00zOVM0Z19nNmM4ZnU5NUNJLVJveGFfSFJSYVlDbGFxWWU5UWhQVFpyTm56VjROMWJMN0lMTGdsY09iMUFpN2ZUWnNQOEM5YmYwYUxGYnhzUGx6VkVzR2tJZ3MyajQyZ1l3OVhncEZmQzMtaWstdDFQbw?oc=5",
-   "date": "Sat, 12 Dec 2026 09:01:00 GMT",
-   "vu_le": "2026-12-12T18:30:36.489884+00:00"
   }
  ],
  "erreurs": []
