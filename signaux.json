@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T10:30:36.016312+00:00",
+ "mis_a_jour": "2026-12-13T10:40:35.423681+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44340.38,
+   "prix": 44307.62,
    "devise": "EUR",
-   "jour_pct": 0.36,
-   "mois_pct": -31.4,
-   "volume": 40.68611028,
+   "jour_pct": 0.28,
+   "mois_pct": -31.45,
+   "volume": 41.13808904,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "L’inflation persistante expose la BCE au risque d’une troisième hausse des taux d’intérêt. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb1ZpdXJUN2F4RnhZN0xqamMzV0cwRmhXdmp5NktWQVRxcGVVUWdUSGFabFlKVDFMcWptcUgyUFJySldueFp5SmxxSmJUVkwxNEZkOVJtSkt1d1pUcEdxbnR6NFJtTVFxX0l5a2pmb1ZXbFlmZDJVVXA4VnZLWUphdUFmUFl5TVlZN0NoVEJSNUowTFFDTlE?oc=5",
+   "date": "Sun, 13 Dec 2026 10:34:51 GMT",
+   "vu_le": "2026-12-13T10:40:35.423681+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le manuel FX de Citi après la Fed : 2 devises à vendre face au dollar - Investing.com France",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGxxMjRXdUZlN0JqRWtIby1ucGNLZnYyYzFib2RLaG9lSDRFU0VtTnJ6TjA0TzhlbVE4Z28wYWk4YV95TlE4MTRBbm9VdG9jNWU4SHIzTE9uazd2QkNzYk9tNVZBZ0N4TnE3QThiWVI2aDloZEhqamMxbVVmNjVOMTJNZ2loQW1VOTZyX2hlOU1YWFdyVWNmWnFqTlMtdlI5VlZrNHhPSl8wTjhpWFpjcU9Ic3AtQ3NT?oc=5",
+   "date": "Sun, 13 Dec 2026 10:23:00 GMT",
+   "vu_le": "2026-12-13T10:40:35.423681+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "CIBC (TSX:CM) Stock Looks Undervalued Even After a 176% Run - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYk5WVHJraGN3Q2VFcERnMGFNSEhmLXB2NnVwSERjR0dUWi1OdTBmNG5tNm8yWDRsdGJNLUduR2lMM2dyRmQzbk9lT05YaUVYZDgwYVd0QV9JNWdkMjBXdVlmeDQ4NTA1WENuU3M0WUg2WTlvQjJGanVOZGRYWnlUZlplNVhjMFNUVUJOTEVhU0tVZw?oc=5",
+   "date": "Sun, 13 Dec 2026 08:07:55 GMT",
+   "vu_le": "2026-12-13T10:40:35.423681+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Airtel tops wealth creators as listed firms generate Rs 122 lakh crore in 5 years: Study - The Federal",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd0hPN3E0Y2J6cjM2R0lOT2NhRHR4UXNGbkozV2YyWGZGblFkeUc5V3Z2ekxJZHlFNWdPbFROaXYxZHp4N2d2ak5Obk41V3lzNklYcG94Z1k1TDItTklGODhPcE5INXUwbjkzb3MwSVk2UnBKQVpITWhEeVQ2ZFhDelNJN3ozNllwQ0c1WnhZc3gwemhIRzdmLXdBMC04SkNRNzlKcjJaR2JiQ2FhYlFCbnI5TEJsQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 10:30:10 GMT",
+   "vu_le": "2026-12-13T10:40:35.423681+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZnpQcnBwZjMxVXdTdlJQZnB6WWUtRlNoWW0wZ0hNdE52T2I5STBKRHJfVmJLLUstSV9yYVFnNDlJUTFXME9QUnJXNzR1SEw1bEo3b3Z2aGdpcVlpaEVSalRCRzRHUkVESnJuNWJLSUJQdnJnV0x4eDRrTlZ6YVAtOFM2WUxteC1HRDNqbnUwLTdVdFc3QXl6LXlScTlXaEVBSVBQMjU3Yndfdm5haVJHcmQwRDFWdEdaSVpqMzV3OV9ONVpXcGhjOWhYTHUyZDh6VzNZeVN3UDhZN3c3RnM5WU1tUTdXSGNETFBCUkd1Qlh5bDNHa19HTGxFMlVUS3BI?oc=5",
+   "date": "Sun, 13 Dec 2026 10:34:32 GMT",
+   "vu_le": "2026-12-13T10:40:35.423681+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Greg Brockman, président d'OpenAI, considère qu'une introduction en bourse en 2027 est le scénario le plus probable - Business AM",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeGVvX0VjSUpCSkQ5b2ZKTi0zeGZBVnNQallSamRiSzh5RzJoSzY5aGxiMGxhMTY5QWluRGhvNTNFSGZCbEhlZmZsd0VieE9IcjZjRkdLem5kclpudFV6QUZyVTZGanJTdDhHUzNFMWJlcTVGa2RfZnliU0QxU1NGUUxqN3lFMHo0eVRtajE5SFFLNTcxemlxUW1ONUJxXzU5Ykwtd0c2bDVOOWE1Tnc?oc=5",
    "date": "Sat, 12 Dec 2026 20:02:36 GMT",
    "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Can Tron and Solana Benefit From Ethereum’s Shrinking Stablecoin Market Share? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnhvaTVOQkJTa1o5OGQ5RU1qdjJRNzA0Q2xmVVl5SjFaTU9RSHdXSTFzYXVXalY0dFFlRDVvbHZtM0ZseXZyWjRyajdRNkE3OS1PQzNUdlotQmx2aG1GSWpxWDBOaDFNeFhPci12ZEFiOVNxQTlkWE05TDVPX1FZX1RKSldTcEpuM3VNdmdSWVRlMlVKbjFFcjRrV2lZNGx5OWJvUmVkVm1FbWZkYUZrcldnWkt6UU9INTIwLVA1ZG1VdEd6N1JaUDl2R3lUOVdr?oc=5",
-   "date": "Sat, 12 Dec 2026 20:41:00 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Selon Kaplan, d’Anthropic, l’IA sera à l’origine de presque toutes les grandes découvertes scientifiques d’ici 2027 - news.lavx.hu",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPc2Q5Mjg1UW9BakZzOTV4c0xOWmpaa2tJUFNncGx1c1ZZN09OUjlQOUszby1VSW5PZjlwMVNuTGI4Zm1UcC04WlIzV3FJS3AzbmFlNExlRDR4Q0UxUlBXWGRlY2RBNTdfSVd3d0xlV3JsU2hVNVJSREpqMnJYTkNqWm5xbVc2ckUwWkx0VWFpcVZKM1JYM2NJa0tGa0N1Ump0U2RzWXBTRlJSc0s4VjExd2k3SUZUdTBXanRjRWFsdTExRWV0eTFNNmRfVUdlOGpSMmJackIyY1ZhOHdSbmc?oc=5",
-   "date": "Sat, 12 Dec 2026 13:08:41 GMT",
-   "vu_le": "2026-12-12T20:30:35.955297+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ABB envisage une introduction en Bourse de sa robotique face au blocage chinois du rachat par SoftBank - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOVUUwUXdJNV9yOUxabDduQm9qWTNxckh0eUZNR2I1S3N5MFBvNWxyUURhT0RwMXNPVU9rTGVPbF9qY0ZkUjZRaTdWWWE0UjNrLW8tSlRJYmc4bEdFWWR5bTdsRzA4R25na0MtOUVyY2FSajZrTFZFSmI4MHN4SDRDVlVNRGlSWkI3TF9aeWhpamtjeDg2SENmWWRrQmVqN01pTVhDMzNVRUlYNWE2TFZrMHlnSV8tS3BNeHk5Ymk4YUFLRGlPQV9LTDZLTk42amhfUHllRjVFbFEyNmU1dlBsVjUtTUdlU0JEWHBZaEZrbnZQZlFMazVjeUNxT2hUdzVTcl9WbFlUUHhKR3h0S2FEWVRpUVJMSVJBdFM4QWtRTThQQnRKQWZLbU5nLWM0R2U0YXMySW9GVXdnOTdRWEVaWTUwUDE3UQ?oc=5",
-   "date": "Sat, 12 Dec 2026 03:28:23 GMT",
-   "vu_le": "2026-12-12T20:30:35.955297+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPY2pUMTRpU25YaXJlWkJ6ZnZDeUlDeGVwZUVUU1JVcTRWd1dlY2pBUlBJMjRKSE42SURvZ3IyME9YR0hLZ21fTGNPX2RZWnNQUnBIUXltNERaaXY1S3Fmb2VoaWFwZHRibmo2bVhCWFZnTkYxdnA2aXZOcmlJWlg4SDRreDlwZlJKTUN1cmFJNktxYzk5cXVkX3Z3dG5wZGliYlhmMnA4bklCQWR2dDkxR2cwb1BZRUoxamJJclpaN1RKTE5lMS04R1VENjNicVdrTXJ1b1RUQ2hyMDQ5bUNTV0NTYTBDT1pVNXc?oc=5",
-   "date": "Sat, 12 Dec 2026 19:50:35 GMT",
-   "vu_le": "2026-12-12T20:30:35.955297+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Gopal Sponge and Power Completes 55.56 Lakh Share Acquisition in Vraj Iron - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSEhOUXpMWU5fSkI2aTczY1JTNFdqakpOanF1bGpESjZYVnRIRk1BNDlmRDJhSlhiLVdyMXk2cmpFUGM5cHZ0Y0s3b1FhZlEwMTJfVUZtckxVckpMXzJ6NHVXcGlIRDNLQl9tY1NoNnR0SHBpREJxZnc5MnNTWGdTMEo3ZF9vZ0xXalNxWThLNll4aVBwWVJoLWVZVk1ReHpzZHd6Ui11SnNObE42eGNpOXEtN2ZlVVEtUkpkY3YzTC05eXdwNHUtOGY2RnJtN2pMeGdBSnlxSU53bDg5?oc=5",
-   "date": "Sat, 12 Dec 2026 01:05:01 GMT",
-   "vu_le": "2026-12-12T20:30:35.955297+00:00"
   }
  ],
  "erreurs": []

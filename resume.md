@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44340.38 EUR, jour 0.36 %, mois -31.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44307.62 EUR, jour 0.28 %, mois -31.45 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] L’inflation persistante expose la BCE au risque d’une troisième hausse des taux d’intérêt. - Vietnam.vn
+- [Banques centrales et taux] Le manuel FX de Citi après la Fed : 2 devises à vendre face au dollar - Investing.com France
+- [Petites valeurs en croissance] CIBC (TSX:CM) Stock Looks Undervalued Even After a 176% Run - Yahoo Finance
+- [Pays émergents] Airtel tops wealth creators as listed firms generate Rs 122 lakh crore in 5 years: Study - The Federal
+- [Crypto] Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail
 - [Anthropic (FR)] Greg Brockman, président d'OpenAI, considère qu'une introduction en bourse en 2027 est le scénario le plus probable - Business AM
 - [Chine et Asie] Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - FOREX.com
 - [Crypto] HYPE price on Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood
@@ -457,8 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] India Maintains Highest G-10 Tariff Rate at 16.2% Level - Multibagg AI
 - [Défense, énergie, matières premières] 3 Defence stocks grew sales 46%+ a year. Two burned cash. Are they overpriced? - The Financial Express
 - [Marchés mondiaux] India's $814 billion stock market comeback faces fresh tests in 2027 - Business Standard
-- [Marchés mondiaux] SPY, QQQ, DIA Fall Amid Tech Decline This Week As Chinese Stocks Hold Up Among Asian Peers - Stocktwits
-- [Marchés mondiaux] TSLA Stock Up 7% Ahead Of Cybercab Launch Event — Fund Manager Sees Selloff Ahead, Citing Past Patterns - Stocktwits
-- [Bourse de Paris et Europe] Une police de caractères créée pour frustrer l'IA - Bourse Direct
-- [Banques centrales et taux] Perspective macroéconomique de la semaine prochaine : le Royaume-Uni, la BCE et la BOJ devraient augmenter les taux ; les PPI américains et les résultats d'Oracle et Micron sont attendus - KuCoin
-- [Banques centrales et taux] Janus Henderson Investors Warns Bull Market Shows Late-Cycle Signs as Growth Concern
+- [Marchés mondiaux] SPY, QQQ, DIA Fall Amid Tech Decline This Week As Chinese Stocks Hold 
