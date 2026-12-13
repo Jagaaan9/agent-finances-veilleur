@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44332.08 EUR, jour 0.34 %, mois -31.42 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44290.75 EUR, jour 0.24 %, mois -31.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,7 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Western Union (WU) Court Order Keeps $500 Million Deal Alive - Simply Wall St
 - [Bourse de Paris et Europe] Petites valeurs : Rebond, alerte biotech et opportunités à ne pas manquer - Bourse Direct
 - [Bourse de Paris et Europe] NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama
 - [Chine et Asie] Sun Life Financial Inc. (SLF.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
@@ -463,4 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Retail Buys 17,400 BTC, FTX Bottom Saw 3x the Rush - shattered.io
 - [Anthropic] Anthropic’s First Major Investor Reportedly Warns AI Labs Are Putting Profits Over Safety — ‘We Just Need To Stop’ - Yahoo Finance
 - [Anthropic (FR)] Anthropic maintient sa ligne sur les contrôles de puces - NeoTeo
-- [Bourse de Paris et Europe] Les analystes saluent une réglementation européenne favorable à Valbiotis - Bourse Direct

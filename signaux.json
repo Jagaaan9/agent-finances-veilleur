@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T00:20:34.540437+00:00",
+ "mis_a_jour": "2026-12-13T00:30:35.922368+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44332.08,
+   "prix": 44290.75,
    "devise": "EUR",
-   "jour_pct": 0.34,
-   "mois_pct": -31.42,
-   "volume": 0.84149689,
+   "jour_pct": 0.24,
+   "mois_pct": -31.48,
+   "volume": 0.87628148,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,13 @@
  },
  "actualites": [
   {
+   "sujet": "Rachats et fusions",
+   "titre": "Western Union (WU) Court Order Keeps $500 Million Deal Alive - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY0E2cGl2ak5wcUF0UjR5Q3pmemZtWXZpRlVaSjV2NHpLQnI1SVNMcDZxMnZUc2p5LXZRYnJrQk95MVJXdmh3bjlDMnp4ZGpFX1lrQ081YjFaWjVIUVZPTEsyYmFSMkhEUThzYk1fYjJ0V2RvWG5BWWg5eWxzTU9qYWwyVWxnNG0wUHVDSjB0eEVPeEdURUFEZ0NWSVVLYlNCc2NzdlpyanFYbDgzSmdJbDNFbDFDZUNqb2dZTUlVZjI1M2hza1I1V0tWb3RLY0dMdUg1czl30gHbAUFVX3lxTFBxNjNKYVg5dTBMRlFrWnllc2xHOV90Y2x0XzlMdnlaa3Z1Q29TdzlhSHRmd1lCWHA2UlZLTjNyZlRZaWZRWFJwM21fQjB4Q1FWM1p2Z1YxSFBHXzdKeUlzckR2TV9mTWxoYWtiTlUxZzNKc0VTaVV1bEtTb0UzWldveWdIS1JoRUlmUVZ0X0pRd2FhUTlhNWJaOXprTlF1YmhUZURDTk5VZDVEN1o1NmY4OWFfSlNOOEdBTGJTRzZod3ctcHFsZHBkcDdMbmFteDJzUFhsMTNXUVVOSQ?oc=5",
+   "date": "Sun, 13 Dec 2026 00:15:20 GMT",
+   "vu_le": "2026-12-13T00:30:35.922368+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Petites valeurs : Rebond, alerte biotech et opportunités à ne pas manquer - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQR2NzYThpci1PQ0sxUmFqUlpuczRXYmdFMGtLUkFqNW9PTkZvdkVKeVNxNGd3NEZydmVMTFhYRWp1TWJUeHF0a2RPWTNqeVVjVVFZTHEtU0NUeHRja251OEFqVlN0ZDlnTWFnTHNxbHUwTlNiUXh4MlRSd0gwM3ZOY2lWYklNX2M1V3dYLW9ZUVI5SnNpa29qNy1XRGY3eDRYTEdHT0ZoZ2NIZFBvTWdldHNXOXJsR294UGczbzNGTmlhbHZPSWNqeVRKczF6Nmtic0w4NmwxUUoyTzdRTDVIdTAzc1JvLXpqX1R5aFE2cndtaUliMU5QOVlPZ3NJamItUjN1Q19HWVA3cVFNbkgwSjNfanR6UQ?oc=5",
@@ -6502,13 +6509,6 @@
    "titre": "Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQ0lySlU5UUVYbEt6cmJlREdMR2tSWWpqSkpYS3RPczBpTVdRSUJxYV9yQ2dUZ3ZpZ0xoVjhvY29WTmpOZ252YklNbmhWVFNxbU1UeGhqcGJCbFVySENwV0NzakdpeVQtLWdycThxd2tJVXZsVHh2YzZkUmNTYVdDbnNZd3NXRjk0NDBTbUdvamd1c0dTbHQtNE1yWlJ3eV9XUGp2YkF2eGtWOVBYWXVGZUdHUHdzLVVMT1hQSWpUZFdoUDJnQ1RqRmp0eDRmckFXY3Y5RlRXUFk0VVBYR2hvRzE5TUh0UDc5NmtNYkVTenpRdGdKTWdBMld0a2s?oc=5",
    "date": "Sat, 12 Dec 2026 11:55:00 GMT",
-   "vu_le": "2026-12-12T12:10:35.187082+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbG9QVy1YbDl6M1BPZUhzcnpheVJJQ1liWWo0dlA4d01POWtPN1NPMzA2ODh5NndHNzNsTWhIRUVIZWMyblQ5QzN6SVRoTGQyNkxaYjhtR0xnVExsaGwyWmJKdkRiWmNSRzZrSDJfY3dqMjVPbF9vb3FoNmd5Vkd0R2Vzc2xoV3U2ZlhidWo0TTBfNGlhRlRBS3BtZ01jZ2N5dU9mYms5bTl3MlljZ2c?oc=5",
-   "date": "Sat, 12 Dec 2026 12:03:03 GMT",
    "vu_le": "2026-12-12T12:10:35.187082+00:00"
   }
  ],
