@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T11:00:35.017032+00:00",
+ "mis_a_jour": "2026-12-13T11:10:36.891898+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44278.2,
+   "prix": 44262.48,
    "devise": "EUR",
-   "jour_pct": 0.22,
-   "mois_pct": -31.5,
-   "volume": 42.07095547,
+   "jour_pct": 0.18,
+   "mois_pct": -31.52,
+   "volume": 42.17670959,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQamJJRlQ3d3VmZUd3eXctcC1MUnk3OFVyTzFkNnkzWFZNTjFKWnZ2R0RZUC1VcDNKODB2WVhBN0lka2VIVWdtT3Y1b0YyaHdMVXFGZm5EQkdlb0xNVEVtamJINDB3ajB0U1J3dzMxQ01ZTlM3bFRoYm0ydGJtQklTbjlzclJseFV6RHBjOVAyaEZZWHYwSUdSY1J6TnRMYzZzZ1czN0d1REFSMElHUWVDT19senA0OWJmZW5NNWxIWndNcnVPaFRSbkhB?oc=5",
+   "date": "Sun, 13 Dec 2026 11:00:06 GMT",
+   "vu_le": "2026-12-13T11:10:36.891898+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE relèvera le taux de dépôt à 2,75 % ce jeudi, selon le consensus des analystes - Demócrata",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdnZiQTgxdVpLVnltQ2wyVExTTldPM0VyTWRsWHBLdjZLaDZWSTVvLUtHZkZYOFRxSjR6Snh4dzlYdGMtYWd1NFNObXU4U2tuUm9vb0pXM2I2bzZGXzlydnFvLUprekxKU01YSFRuV3VIWDF6UDZaTG1ySUVBTmRLakROTFFkSW50UWlmUjZ5RjdvNlZieHVwUklzSGZaS1VGckJGSi1YYUpGSHN0ME95ZlFYV3A5bHloUGZRc1RjOWjSAcABQVVfeXFMUHZ2YkE4MXVaS1Z5bUNsMlRMU05XTzNFck1kbFhwS3Y2S2g2Vkk1by1LR2ZGWDhUcUo0ekp4eHc5WHRjLWFndTRTTm11OFNrblJvb29KVzNiNm82Rl85cnZxby1Ka3pMSlNNWEhUbld1SFgxelA2WkxtcklFQU5kS2pETkxRZEludFFpZlI2eUY3bzZWYnh1cFJJc0hmWktVRnJCRkotWGFKRkhzdDBPeWZRWFdwOWx5aFBmUXNUYzlo?oc=5",
+   "date": "Sun, 13 Dec 2026 09:58:31 GMT",
+   "vu_le": "2026-12-13T11:10:36.891898+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Perion Announces Expiration of “Go-Shop” Period Under Merger Agreement with Affle - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1dIR2dJME1CQ0NjVDRtMDF3bVNSa2hVanZTSkpYNzl2anFReVk0X2U1YlpkTUpXcGJtbGw3UFl2RjJPclhtbGxnNWlhVmZGS0Z6ODlhNkhBbE5PWmF3YlhBX2h2UndYSm8zVlZLTDBmeXg4X2Z0dnZvcmFCUk1TS0lYS0FjaXlaLU5PMUZUMEI0Y0VtTGR2cHpvR0s5MS1PRzkyWDFodXFyUDJJbXF0Wmdn?oc=5",
+   "date": "Sun, 13 Dec 2026 11:08:13 GMT",
+   "vu_le": "2026-12-13T11:10:36.891898+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaEZNZnFtaVJxalJ1aTh4UFMzYUE2LWVFTjhGVzZTd01QVUdYT2ZScGFDdjVYMmZodjgwZ1IxVkZQdFZUcmNWWFZqV3RZcWFSQnM1eVZDY2RrY1FBNXlmM0xMejV1blZjZkE5STFqT2h6elZLRzQ2MUdMZ2pIOThPOUFXdFZjaEZjSTJaLXktUXAxTEtuUHR5VVdyeHdjMkN3dlpoOTJpMVZlU3ZTcmUwS09wNkN4YlZsZlhqVHNPaDJVRVB0Z1Q2VXlZaGd4aFJkSHdkdHVIcERBb1pyYjhFdnZxamRweVVjelBBbU5FdUdwTFNHUVhLbnBVVUZvVEwy?oc=5",
+   "date": "Sun, 13 Dec 2026 10:25:26 GMT",
+   "vu_le": "2026-12-13T11:10:36.891898+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 13, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPampZcXpwbEk2Q2dsLTk3QUFWNEQwY1lqb0ZTQzR4dGNqay1tWDNod0RVQ1ZJQ2JwLU9NeFhtSU43R3Nwa0tZSkNISDNfTWVvS01Od25NRzQ1Ql8yRTNQVXVjTWdoUXVfU0ZSYzNZMUZ6Qk83ZmYydkhLVWZiUWpLcktWbzVPa3gteUtDVnlMa2xqQ28zVGRlRXFBcXh1ZkRmcVZyOGVDTzVCWlMwQVE?oc=5",
+   "date": "Sun, 13 Dec 2026 10:16:56 GMT",
+   "vu_le": "2026-12-13T11:10:36.891898+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "ODIOT SA – AUGMENTATION DE CAPITAL - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ25jaHlha3lQYTMwSHRJbEp4QW1JbUJGQkxfZG5QTmZzNGNiZ01McU9jWWZLQXNFcVFSVXhoZVBNOUNBVHJ2NWZfM1hMMGk2Ymdfak9EYW4zUjJKTzVseHVPMHBrbno2dERIdXY1MXZSeGVYMzJMVUlweHFESm8wMmVtcnY2MklIYjlyOFhTTjMwOGZjRzZFNEFKM3ZUU3NjWlZKWFo1MkU0blpUWTVYdUpLOGZfQ1pKZTh3c2h2a1RxMUE1VUFnQTN4QWFuV0ZUTkNCcXg3WW1pdUYyUmlGb2FPVkhDcFQ1?oc=5",
@@ -6474,41 +6509,6 @@
    "titre": "SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQS0NzZ1lxY2NHUDFwMjVxNk1kOUZTWmMxVXcxME5FclVVdUdGTXJtQ0lCTkd2b1BNdUQ2ZGdSQUgyNThjaVVSbGd5S2dtakk5T09taGFSTlpYZk0wV2FVSXB2UERqMzkzM2dsdGpBT1JpQTVrQWdpdHZiWUthcHY0UndWOWpNelJ5Ny1HeGt2c0NRaDk1blpEZVQ0RUF4UE9FX2VvZ0JydDZQUDhyU1pyR2hEX2o1TlQ1VnltaFFvbWo3VUx5WVlVNFdhTm1CczhFcDE4Q2dyMC1KVFU5UGRLV21TNVhVV0xGNG1GaW5vRXJaRFhSbnZZbWlqQQ?oc=5",
    "date": "Sat, 12 Dec 2026 20:20:15 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Sonova relève ses prévisions annuelles après un très bon semestre - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQQWVMNzFpQ295YV9ycElPc2Y1ZVFwNXhKTU1lNjcyWlJ3dFM2eHdiVXJDVGdGdkpsYUh4X0x1OHVJQkxQejVnWnFucTFFMGdqLWxKUWhQM3VCVTBNczVzLTk0aW5BdjNNVXJzZkVRUEJNeWoxMk94RjU1YmYzdlI3VzdhdzVJVmlzak0waUxqWndmX3IxTmJIOWxmSmc3VkJRY2JJNUhCSWF3Z1pMa2l0TzFSbTFwbVE4U0N6SHNFbGNxMnVCNWloNzJHWmM0RnhCeGYyVGY5UnBuSGY1VVhkaWJkOTg4Mk9pajg2M19Qc3RXSmczS19QdE5IZkNhMC1UREpkTk5ndkdmWEx2MnNLWTBrN25pZE9fMWUyWS1YSmw0THlNUEdlNS1kLVhVRE53d2VucHowcC1hR3ZlRUR2V0xzSjA1dw?oc=5",
-   "date": "Sat, 12 Dec 2026 19:05:00 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Maintenir l’attractivité des flux de capitaux tout en préservant l’équilibre des taux d’intérêt. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0VDbnlkYlFSem9tX2lFNDlyOWwxWWl5VXFUalN5aU1PMlQyYmV6dEpsUTc0TmM2U1JiMERRbTlxaHRFa1BzMlcyTG0yQ3h4OUFiVEgxc0xwN0VkRk4yVExCZUtRaFhhSDBUb2xmbEZqVnNnUFNRTXVhX2R4aWswbg?oc=5",
-   "date": "Sat, 12 Dec 2026 15:44:21 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRmZDeDgwbnYxRDNhWE5sai04YXZiendoMWxBc0c3dlNnSkZocjd1Zm5BR05BNkZ5MXRJMnZkOF81Y096U0VxMm5JQ0ktRWlVZ2xzSF94QXFvTVMybkZ6MDRXaDdWU3M4RnJmTjZwalhSNFJ2LTNfRnNIcEFLend6SUtyODFUcG16YkxSUE55RjJXZXRwNjNENWk0RUQtbEM5c1hiYkFhQkhjaHRmNUFTcGl1eGV1MDFYSXRWRVNLMFUtSnYtSllUN0xzSkYxTVE?oc=5",
-   "date": "Sat, 12 Dec 2026 10:19:40 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "MARA Sinks 7% as Bitcoin Extends Slide After Hawkish Fed - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORHExTi1xNWRRLWlxd1dyYlJ6aUh5cjNrNzJBZXlicFNEOVQxeVBLN2d5aDBHUUlUUGg5WGFaeGJ3ZEJId2FZNEUyd2V0UGVTTjZYVkNJd2pUZXJPWlZ3UjZOcm81bU02VWpSNUhvaTIzMGl4dWZqYUJ4Y3NDb0ZvUUROMTZFUEg4Ym5saA?oc=5",
-   "date": "Fri, 11 Dec 2026 22:07:30 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les prix du pétrole s'effondrent, ceux de l'or flambent, alors pourquoi la Fed hésite-t-elle encore à baisser les taux d'intérêt ? - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFRJbDBpZExKMmRiY29UTDJRNTdPRTNiTGo4d1dWLWpzMDE1bEY0MDJzUS0yVC1RNTNqUWtJNnNvVGZJRTdGZ2t3RWl2dmhJNXFieUtTM3h0aWtPM0M1Y3Q0ekpVR3M3bktMUVhwaFRzallZR0tqVlZCNW1tR19INHdxc0ZBT3F1N0E?oc=5",
-   "date": "Fri, 11 Dec 2026 23:31:07 GMT",
    "vu_le": "2026-12-12T20:50:34.937514+00:00"
   }
  ],
