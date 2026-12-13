@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44190.05 EUR, jour 0.02 %, mois -31.64 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44206.03 EUR, jour 0.05 %, mois -31.61 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] “The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon - Yahoo Finance
+- [Anthropic (FR)] IA : Claude a annulé la modification apportée par un chercheur dans son fichier de mémoire, admet Anthropic - Epoch Times
+- [Chine et Asie] Asia's Largest Comprehensive Travel Mart Opens in Hainan - FinancialContent
+- [Intelligence artificielle] 3 AI Infrastructure Stocks Retail Investors Are Watching For Data Center Growth - Yahoo Finance
+- [Intelligence artificielle] Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond) - The Motley Fool
+- [Petites valeurs en croissance] Eastman (EMN) Stock May Be 42% Undervalued On Cash Flow View - Yahoo Finance
+- [Crypto] XRP price at Dec 13, 2026 at 11am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Is Now A Good Time To Buy Intel Stock? Chipmaker Tumbles As Wall Street Splits Over Its Costly Turnaround Bet - International Business Times Australia
 - [Intelligence artificielle] NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Stocktwits
 - [Intelligence artificielle] Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - The Globe and Mail
@@ -454,11 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Rocket Lab stock slides 5.3% after $1.94B ATM offering dilutes shares - scanx.trade
 - [Crypto] A7 USDT Inflows Hit $10B in Six Months, FT Reports - Bitcoin Foundation
 - [Crypto] The 5 Best Crypto ETFs to Buy for 2027 - The Motley Fool
-- [Bourse de Paris et Europe] L'État va accorder un prêt de quatre millions d'euros à Duralex - Bourse Direct
-- [Bourse de Paris et Europe] Chute du gouvernement belge, faute d'accord sur le budget - Bourse Direct
-- [Chine et Asie] Exclusive | Cathay Pacific eyes 50 new destinations by 2035 as it boosts North America links - South China Morning Post
-- [Rachats et fusions] Intertek stock clears EU hurdle in EQT takeover - ad-hoc-news.de
-- [Petites valeurs en croissance] Hamilton Lane (HLNE) Stock Still Trades Below Fair Value Following 43% YTD Fall - Yahoo Finance
-- [Anthropic] Skype co-founder Jaan Tallinn, Anthropic’s first big investor, calls for a halt to AI training and admits his safety bet fell short - Martin Cid Magazine
-- [Anthropic (FR)] Bitcoin et IA : ce risque majeur sur le chiffrement de vos portefeuilles qui pousse le Congrès américain à intervenir - Bourse Inside
-- [Marchés mondiaux] Oracle's Stock May Se
+- [Bourse de Paris et Europe] L'État va accorder un prêt de quatre millions d'euros à Dura
