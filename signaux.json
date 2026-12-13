@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T01:00:38.324131+00:00",
+ "mis_a_jour": "2026-12-13T01:04:22.863026+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44287.61,
+   "prix": 44266.43,
    "devise": "EUR",
-   "jour_pct": 0.24,
-   "mois_pct": -31.49,
-   "volume": 1.31327601,
+   "jour_pct": 0.19,
+   "mois_pct": -31.52,
+   "volume": 1.48181587,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me. - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RdDc0Vnl3YkNuanpzall1X2FRMXhDU1hUM0FUVnFMUWEta29XZEl3Z0RjQ2dCWGxvZWlyQlZJX04zeFl0REpWeGRMUFJkcng4THAzbHkyZDBxTXNlWXNfWUQ1cG84Mk1TdXFtdFFkQm1kaW1ldGVvcC1Rc1dGZw?oc=5",
+   "date": "Sat, 12 Dec 2026 13:31:02 GMT",
+   "vu_le": "2026-12-13T01:04:22.863026+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Barclays’ $1,250 Target Says Seagate’s Selloff Went Too Far - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOY3lINlFUdldYSHdXNXRkb0EwMHRHT01qYXZySFdFRVppWGpuOVZLWUpPdmktVUdHZ2NvSl9abDBDaFRWaUQxbndXZzJvUG55NW9iRUticjNVS01OZ2FFczBoRFdkekhWdk15VmZFMk1iRmpSNEpURGdkdl9kRDhyNW9Ga2NSWk16d1V1aFMya0RSNXRCRHc?oc=5",
+   "date": "Sat, 12 Dec 2026 13:59:40 GMT",
+   "vu_le": "2026-12-13T01:04:22.863026+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 12, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd1E1bVpORzd1dHdFd0d6WTA1eFBJYWVIekdDaHdZbzdaS1FqbVh6ZFBZWi1ET08yZTRzSmN1dFFQV0ZVZnFmSEs5VGNTR3lGS1FtT3RWU1RFLS01dldPSGNlVzZGV2ZYakdhUW1OWVllNWhZSTlJWlhiSDRBaW5WWTh2NVA4eUZ6bG9jckFkcVVOSXhaeFJNdU41U2NuVTloMmI4NTV0TENVdGQ4U1E?oc=5",
+   "date": "Sat, 12 Dec 2026 22:05:31 GMT",
+   "vu_le": "2026-12-13T01:04:22.863026+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Buying Power Behind S&P 500 Rally Is Drying Up, Bank of America Warns - CoinCodex",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHJ4Y3NLSmpSamJ2V0NkQnUwXzBCTmNrMVV6U2h3MVVxemJyTG8zMk00VC0zcW5tbWZvM1Y1UmNTQ0g0Rm11NnlxeWloaDVmY05va25XY1NfX3RKcXFtN2NKbGpZSUQtNjdJRk02dHNmVFE2LUtRcmQxeHZ1QUROOTktek5LMnM3bkt1NXZZMUdVbkUwM1BfMEpGMU91RHN4MnMwUzhB?oc=5",
    "date": "Sat, 12 Dec 2026 11:50:51 GMT",
    "vu_le": "2026-12-12T12:40:35.315284+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI vise la Bourse en 2027 malgré ses objectifs manqués - Brief IA",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRkM2NGlqR18takVRT1lsTWJBZFNYbHU5cm5jc1prRU5JM3NMLTZ6SHNrZmNoN2JId3l2MnRBWV9zV1FodWxIbFc1Ujk5Qy1Xd1k5bks4VDd3dkhwSHJER1dmSDhxdHZkWWZwVjMtd092MTR4VWd6REtPTk5GOThzZUtfQktRaldfbVFwbTNqUzVhOEE?oc=5",
-   "date": "Sat, 12 Dec 2026 12:11:13 GMT",
-   "vu_le": "2026-12-12T12:30:35.930828+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
-   "date": "Sat, 12 Dec 2026 11:21:55 GMT",
-   "vu_le": "2026-12-12T12:30:35.930828+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Exclusive: Turkey agrees to sell Russian S-400s to Indonesia in bid to secure US F-35s - Middle East Eye",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUzU3eG9aelVjU0NtZ2FpVm52eUtlNDBLbUJrcGZ1VXB3R042dE54eXJhOC1QdHpKLUdMLS1DWVdnSEdYYzBnNElLWC1lbVpCaVZNZXkwcjlFNkhFaUlCenFmSjVHNS1waEx5OTlRQmdTS0ZFS1BOS0l3UU5JTURPWFln?oc=5",
-   "date": "Sat, 12 Dec 2026 12:22:00 GMT",
-   "vu_le": "2026-12-12T12:30:35.930828+00:00"
   }
  ],
  "erreurs": []
