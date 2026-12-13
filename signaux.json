@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T12:10:41.304113+00:00",
+ "mis_a_jour": "2026-12-13T12:20:36.007893+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44123.78,
+   "prix": 44195.46,
    "devise": "EUR",
-   "jour_pct": -0.13,
-   "mois_pct": -31.74,
-   "volume": 47.81023985,
+   "jour_pct": 0.03,
+   "mois_pct": -31.63,
+   "volume": 48.61544708,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,97 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Skype co-founder Jaan Tallinn, Anthropic’s first big investor, calls for a halt to AI training and admits his safety bet fell short - Martin Cid Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU1lidUM4VFd4VG83NnAydkgxN0kxUFNOa000dHRvUnF2cGxKWFVrOXRxdnpDUi1GNXJ6MDNaS0JETVZnVGI5MzcxeEV6c3EtVGV1YkpQMzItNkpYc1doWExlUDkyMkQxZms3TXZ0M1ZXZ0p0RWNBTHFCM09CcEF4SWNNTkRMWlZmNURLWnU5anZmbzF5SVdDOHliSVh2RnhtMkE?oc=5",
+   "date": "Sat, 12 Dec 2026 22:41:27 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Bitcoin et IA : ce risque majeur sur le chiffrement de vos portefeuilles qui pousse le Congrès américain à intervenir - Bourse Inside",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOWlVzSzRXbXN4TTNxRGVaSkt2dnV3cUE2SFdVWERZdVRlNnNGbFBWQnhweFFLdkRsRkFkV2Y0cUt2eHlYc3VpeExIZG1qLTRZdTBpQ1ZsR28xaE01ODhLMW5yR3lidjJOWDQxaGlqVFVqN1lZZFBydDZ3cHNuekZRT0ZyX0RCLUtnWEsxN1M5TXBKX2Uxa0FVYzRzQU9DU0JDWlRwRTFSV0p2NHlFbTItU3Rwc1FaMnNEVWRVTUNvdUVMcUhkZjhfUVhIQndyVWF2U0lzX1dDa3oxQVZLWjJKYg?oc=5",
+   "date": "Sun, 13 Dec 2026 02:29:01 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Oracle's Stock May See A Big Rally After It Reports Quarterly Results (NYSE:ORCL) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQekgtNTBpMEJTczB2MlFVSmY4d0NDMW5RZWF0SlhIY3hTMkZYa0wwOHhDRUtxMjJKWE1STGUzRWprb3RDMTVtZ2hnalU5XzJyX2ZGVUN6Q0l0NmpSVkVYUFJiZEFRV2lHemZObEhvTDJCYVpSa2VWeENKOXlyRXhIS1ppclItMk9zMWNQWGVFYjgzZWtyNjFUYi1fblpwRUFzb1ZvemFiUGxVUQ?oc=5",
+   "date": "Sun, 13 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le Pen justifie la non-censure du RN par des \"avancées\" sur les budgets - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQTJKMGxqLTk4SlJ1a2JObWlhRS1lVlJfRjMxcHhnYUtJY0dpZWtRTjNoc2UtWVZiSzBpUTh2VEVJQnVOV3VyNHN0OWxJV3VCMXgwTUN4OXNHRzhhNWMtS29wcWVPaFp6bWtMT0ZHdHQ5dURyS0ZGWWRtWTgxMnJBUWtpdHN2VUE2Y2tFalNXalpnZXR0WXNlQ0E3b21GX3hmS3FoYklKSTIwVFFjUWl0dkxIY3kwVEpvbHJXYkhIRUFKdnhSOWhmUDRXM1pNRlNWbkFuQXkyUVY0UG1YTjIyZ0VNemdKRmYzTDhrZ216RVBvcXB6Vml1SURoV0V4Zw?oc=5",
+   "date": "Sun, 13 Dec 2026 08:54:00 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Private Equity Has 32,000 “Stranded Companies” Worth $3.8 Trillion, per Steve Eisman. Goldman and Morgan Stanley Need Those Exits - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQkI4WmFMTzd5YU9rd2FydHRaX1JWa042eGs5bFpJTENCRERZV01MS3V1UHJHTXpwQVNDTHVFeFdCVkRtaFVnNkJQZXFkcUNjd1JHek9JdFktOU5IZWhDaWx1WnZ0VTQwLWYzeG5KTDE0WnVrbWdHdGhJMkdjcXU0NGI2WF9iNWY3Q012TjZ1QVlwb3JIRWJWeU5GajVlWUZQQmdOQlA4QThKbXR1V1J5Si1KVGh3SWdnOEZiY0hvWGNhQWUtY2F2WThLSnd0dEpJZE4tRzVRc3EzM0V6TFU1ODdCT1NqQWRP?oc=5",
+   "date": "Sun, 13 Dec 2026 12:00:39 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Beijing summons US carmakers over bill to ban Chinese cars, tech - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHVsSHRkZ0diSkJ6dVFHMGdDb0s3Z2hQMktxX0ZUTmNsVWptRDM5RnJ0bVl1UzBwS01pYm1jTTlqY1ZIUUc5MkRoZndXbzU5YjFXYzM1QlB4Szh1cnFkYXpSWTc2SElUTkpEUU1yYld5ZEE2akJ3SG5PaWxYeFlZd1RHRVltdE5ZbmZ1YnFCZC1rZkY2Y1I4Yktudnc3dy1FWVM1U1ljWjVSbVVG0gGsAUFVX3lxTE94dWxIdGRnR2JKQnp1UUcwZ0NvSzdnaFAyS3FfRlROY2xVam1EMzlGcnRtWXVTMHBLTWlibWNNOWpjVkhRRzkyRGhmd1dvNTliMVdjMzVCUHhLOHVycWRhelJZNzZISVROSkRRTXJiV3lkQTZqQndIbk9pbFh4WVl3VEdFWW10TlluZnVicUJkLWtmRjZjUjhiS252dzd3LUVZUzVTWWNaNVJtVUY?oc=5",
+   "date": "Sun, 13 Dec 2026 11:06:19 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Zhuhai air show: what did the world make of China’s latest military technology? - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVFvazhWM1NJeVBFR1FidUlMaFdmZDd4UTRzUy1GMlExNE45eDF4OV9JR0JueHpfSWN1QXpVaWVWYl8yLTdkeVRUaWk3c1RzMjB5ZFhyTmtpRjk4SElRMFVQVXNsMEFxQkwyQTFPWmJkbW9qRmROQnhGYTBnaVRCUkFWWmlZeDljSGd4QUV6ZERCUFJfOUFoSHpFSktyUUNlcHdQQ0hKWWtFUTdaa0JFdUlfcGxYQzJtZHBTS2MzOXJrMV840gHEAUFVX3lxTFBLMENLUDZxVlp5b3gzLV9xUkk0Vmx1OGdNRV9iRndrdGxzMlNXOVZ5MWtmcWd3dFN2MnVOOVhsampPeS0xbHE3VjljYnlOa1NPSmNQWHh4YjlHeEdmR1ZoUlNRVjFyZHd2aW9xcWZZRmVnMG1oQ1hoTWdjWTZOeS02dTlvVEFQUDhMaUJQQjdKeFJFN29KSlFaRG9qWVdMVGxfdGhVcGFyUmowODVLcWl3dmhpYXZDd29rV3FHM0VmX2xVZ1c?oc=5",
+   "date": "Sun, 13 Dec 2026 11:00:30 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Apple Weekly Recap: AI Apps, Chip Competition, Insider Buying And Rising Short Interest - Apple (NASDAQ:A - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUm9ZZGMwWmphVUNDaElOd3lZRjFOa0t2VkdMNlFaVGdubzVERzZGQU9yV1lkb0dvWjNjNllBb2ZlZmU3M3VLRFhQbmRNaFZjWTlNRzFYQVVzN2RSTTdfV1ZpZFBHTHYxMVZSZXZLOTd1Rk4xWlFibk1jUDJZRnNZanluQUcyRnlzbXdnd09ZWWZ6djk1bUNEemZwSWJ2a3dVSlc4NVJvNUJvdE9kcDFEaUp0NlJNbUk?oc=5",
+   "date": "Sun, 13 Dec 2026 12:00:08 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Imperial Brands stock faces joint bid plan from Altria and Japan Tobacco - ad-hoc-news.de",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmJJQUs0WXVHWnJIaGhvZlNtRl94ZHFXMlZSWE9zMUtxT1NVMTRuYjFIZ0U5RTZuUUtOdWhYVG1YZW1lVmJYUzFfUXgzUmFfR3ZIdHZKQ2ZVNnZnN3hUaXFVY2drdWdTRXZmaGxrVnZ3SGk1Z2pPY0pCTjZkTFk1REpuV0ljQlE4eHcweE84SFF2N2J5TGZvSVgxQXZtbV82Q0ZTeS16RGNfaklkQmZDT0RDcHBxbnR2VVcwdkVLMFJaeDduODIxdVVKOWYzallw?oc=5",
+   "date": "Sun, 13 Dec 2026 12:11:53 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Learn Why The Bull Case For Kraft Heinz Stock Could Change Following Earnings Beat - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVzNvZzlRZGtPbTZxR0l5SDA0Y1ZGdXVWQmNzNzEwQU5STkFIT0JRUjMtdUdReFlXQmgyamtHQmY4dklTTVNMbHpIbDROOGZXMmJSV0tIOWw0eVF6QTZOcG1qNkh0Vml4Q2w0QkQ0ZzZCLTJvUVJhNldlQ2I2UHF6OVQ3VlVZNUhWVWxDZmRJY3hGY01uSjMzaGFlbFN4ZnNRYzA1WUtpU1VzLVpDVV9TeWhjTjdGQkJNV0hCVzd2c0dySC1xaEpVLTJ3QWZTNW44WUlDVW8yUdIB3AFBVV95cUxNLXlPV3B2ZWJ0NU5WS2d2RHhFVTFEc1NsN045N3VUc2tjNHplRVdMZU9wMUtnUTRzMVZ1cWdVTkFvUlEtbWpralQ4VExoMEExVXR5NjBDVUt0c1c3WTRFckpORlp5bTBtWmQxRmE1LUN1V1BzZzRXYWZ3N1E2cElpcFZPVmVicGlRLU5QWUtING5zckNYYU5HZzNkM0ZicGg5a0JhNUFtdGIxYmhLbUVfOFZEeklic0lUWDFnSlBaWjVHdGdTMk5YS3cyTUI3VHBNY1pwMW1YekpzSlNm?oc=5",
+   "date": "Sun, 13 Dec 2026 12:09:18 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "MARA Holdings, Inc. (MARA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56UmZHMlpjQUhSbmFmdS1scTVUdmRtU2hEVmpNMjVSd2h3RWZHdUNneE5TM2dwZzRNSm9GdFhyVXZyWkZuUThsYnB2TUJobUloMmc?oc=5",
+   "date": "Sat, 12 Dec 2026 22:56:36 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "NSE participates in India-UK financial dialogue, discusses capital markets and fintech cooperation - ANI News",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSGtzR0dNM3Z0NUFyYVJKTXE3WFRfLTN4Z3p0SGxjUlpWM19sbzVib01rNDJRUm5tdksyS3RQeFZPZFlPT1dTc2xFQzlrVXlqemxtNjdOamJZQVpQNFFuZmpLcGJFa1Vpa2hncXh3ZnA5ZVJwVTA1S1hFbzZFbWxxVHNVVUtiS2FyVm1Xb3JOejJKRno1SWpvZ0hGcGNKS3pBYkpMN0cwNHBsczNkb3FKSzg5Zm9ZVnFRUDI3Z194RUgwVVBSX3BXM3BwS3c3VFR4WE5iOGR0cmpfQUNqb2pGZ2k5QQ?oc=5",
+   "date": "Sun, 13 Dec 2026 11:54:00 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 13, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGZESlBncU9IT3RaOVZjemRDSGNrWS13RWMtYm1KdWlFOVFiWlNqX1ZCUGlNdnBacDNFWkxIWEZPMDJCNDBqU1VRYmw1UFJ5WXl3bzBzQ01MdEFKWlV4S1RjTThabWxxNjB1ZW9YekY5cmM3OFNBdGlndFRseDBQM3B1TUZzTWEyV0xJQktrSlhwQWp3eWdnR1N0ZmRPYnNRdkFDMFk5UkhMNjI5bEE?oc=5",
+   "date": "Sun, 13 Dec 2026 12:09:47 GMT",
+   "vu_le": "2026-12-13T12:20:36.007893+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "A Chinese aviation pioneer's legacy bridges the Pacific - https://www.indiagazette.com/",
@@ -6419,113 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5TRHQxU3prQWpSNkpNNnlLc2FPbWZleW1Pa1lxdG1waW1LVnozUnVHbVhHcnhsZG1EbzVMdFRkYVZVNDdaMFRzQ3NpS21GZjExRHhscHRTT0I3Q2ZNZGxsQWhzV3p0bENPcUVySTZGZ2xwRXhmejZCZnVR0gGOAUFVX3lxTE14bnhlbDkycHJiMVBIQ3NBR0oxVnFkNGpqd3FSOTRoVGZJTDJtNzZ6QXVqMGROQlBMYTdtaWZlSm1QU1dhZWJjQVF5aUEtU0h4S1BGMGFDZ2c4LVFKSG52ckNpUHVZU1lraGRnTDBxa3FfcFpYc05rZzZhcC1fQ3ROQnJiOHhNdUNpUDNFd2c?oc=5",
    "date": "Sat, 12 Dec 2026 21:00:00 GMT",
    "vu_le": "2026-12-12T22:10:36.131770+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Drone Defense Stocks To Own In December 2026 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON2pIMnNUSWFmZ081LUdKREFvcHgydk5XNFdfaUJUcVBIUkpxWjB0VXVBakpKRWxrY2lmaTQ1QmtEZUlFTjhaa3hndDhCczE3bm5SR0w5bGxVd2hkaEV2OFFVNFB5dl93MGcxZFRDWUJEY0FWSEhBdmc2WEZWemhBMDczVDV6dGFCLWVkZTgwZ1NNeGhUUmc?oc=5",
-   "date": "Sat, 12 Dec 2026 19:17:01 GMT",
-   "vu_le": "2026-12-12T22:10:36.131770+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 12, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOazlWMDAxMThBUjR5M1RQZUh0X3BVREZMM2xzUVl6RXBVdENQbEJmcTdKRGpXZTZFU3Jra2t4aDlQZTdVRjhrdDFWSlI4U210SFloZ0UxbEZLa1BBSVBpNHRxUnMtSlZDX2VKTnpIWlFsY1RGUDRXN19DUi02Z1Z2bE9XVTZLYUNfWDBzMHl2TkJPOVZDcmdXZ3UtaEJ0cFhKcHdNb1NtYzBUWHZRZmZr?oc=5",
-   "date": "Sat, 12 Dec 2026 22:05:30 GMT",
-   "vu_le": "2026-12-12T22:10:36.131770+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s market cap adds $26 billion in a single day - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZUF81OUVZQ1V3VG9wUXZOa0puRFZaWXBUb19WYVJIN3h5dnJMdEVBbDgzNnpuU0Y4SGhCQUtNb3BHNlpTdjFNS05jMm1jMkZqa2FRNTJfcHNGejNtRnp4eHZlZ0pVMHMySGNEMDBzSQ?oc=5",
-   "date": "Sat, 12 Dec 2026 21:56:21 GMT",
-   "vu_le": "2026-12-12T22:10:36.131770+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEFHbVh0SmV0YUhEMWhGWWFRa0ZVcnBKOUxSOWR3c2FvSEhna2MtMzVGODdrLUwySkxaRVJyQzMweUhzYUdJbi1XN2NSRkdkdmNrQ08yTy05cmpZeERMUFZQTTlRTUVveXdqUDd0Ri1RLXlZX0JDbmxOanE1eDZITlNPMkpaaGV3QldEaTNuaGhhMjFpbEI0ZVlsS01pS2VGVWNKLXVXdXVZeUpqWEE?oc=5",
-   "date": "Sat, 12 Dec 2026 22:05:31 GMT",
-   "vu_le": "2026-12-12T22:10:36.131770+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia at $130 Is “Still Wildly Overpriced,” per George Noble. Its Forward P/E Disagrees. Who’s Right? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeXdrMFBBYkdlZm9BaWJhS3c0TlRzclpIeHhnMWR2NTk3QjFhekx0ZGJWeUljSFdIV3dGeDR1d3BYbHdlS2VDaEtaNjdCWlVMdkFJbmlrQUhhd2d6Yk5XbWhsNS1fTWZqSUsxSjNmdkdtT19MVFdOWGxoYWdSdVd4Ym9JeV9ScGZBYWpXZDNVOFI3bVNaNVhrTllsZEhHTU1V?oc=5",
-   "date": "Sat, 12 Dec 2026 18:51:26 GMT",
-   "vu_le": "2026-12-12T22:00:35.237096+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Netflix Beats Fox Sports For FIFA World Cup Rights: What Changes For Fans In 2030, 2034? - ABP Live English",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONUU1bDltYmR6NUhpek1fOVR5MXZOanV0NFZnSERBMUhpTFNyQjNzcjZnaHBNZzVuYnMteHdyOEFTZDYwUXpkT0Y5Ri03U1JiUDlWbHc5NzBpNW5UaFBVYTFZalRnZG5VMnlhQWpvN3pLVVVXalVweWRhcU9SZ09yRjFFSHgzalJSX0FuSlZKcFNzNmJfRVYwYmcwWXFKZzlMOUpDUkVUc1k5cEFmWVHSAa4BQVVfeXFMTjVFNWw5bWJkejVIaXpNXzlUeTF2Tmp1dDRWZ0hEQTFIaUxTckIzc3I2Z2hwTWc1bmJzLXh3cjhBU2Q2MFF6ZE9GOUYtN1NSYlA5Vmx3OTcwaTVuVGhQVWExWWpUZ2RuVTJ5YUFqbzd6S1VVV2pVcHlkYXFPUmdPckYxRUh4M2pSUl9BbkpWSnBTczZiX0VWMGJnMFlxSmc5TDlKQ1JFVHNZOXBBZllR?oc=5",
-   "date": "Sat, 12 Dec 2026 07:01:55 GMT",
-   "vu_le": "2026-12-12T22:00:35.237096+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Sandisk Sees Strong AI Data Center Demand as Consumer Market Softens - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOS19JVXRYQnZla3Z3VFVCUm9FbG5mN1Y0SHlpRlBnTExtUlkxeFJ1clV0YmRZeGtCd3RabUF4Qm5aTjNMamVSVnc5d040LUFpYTE4TFl1UDFuelJPRFdPc0MtdWFXcnpDQ2R2NXI0S1Rzam1OZHVBR1BJOEVPMkdjUlhaSGt4UENOTkdNRFg0Y240QlU1c0tZZWZkTERySkotM09KZlNuZ083emRkVW1iT2RpYm1UQ3E3a1RwdVNheV90a0lRaWVpUw?oc=5",
-   "date": "Sat, 12 Dec 2026 21:12:07 GMT",
-   "vu_le": "2026-12-12T22:00:35.237096+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Tech Stocks Drive Wall Street Gains As Oil Tumbles: Markets Wrap - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcDFtM1NYcWdDZmhabWc4VnJLQlY2ZzAyTFV4ejRrdDVFVXR4MThFRUR1a0V1RkxWR21vSmxtSXh3NzM0T2NEdUN3a0Uwenh6TXozdllqLUdudnJjYWxzdy1TTlU4cWFOMzJMUlBiNWVhdGNPazlOQ0dmVXEyQmRtZ19mX2RjeDFMdGtiV0FVM3JWb2hmNkN5dEM1eUUyTWtHOTgyM2hGYjlHMVnSAbMBQVVfeXFMTld0V3p3dlJnbmgtT3JsTFBqWFpjcTBSeFBMTE9xVHdXd29JVlZLZWloVzY2b1d3LWlIcENUZF9fYzdGc1BTQ3VDS3VVUXBkV1pSdm9DYlNkYW9ZbklsbkhwTGZRNzZNdnFJRU5FOHFoc1RrSmU3a3lyQ09MR2ZkeGNCbjl6eDhDTnpnbm1FNWZLQ0FFOU5oVS1zUWw2Vm85S3ktaC1GMzdNLXQ2Y2owWVJ6c3M?oc=5",
-   "date": "Sat, 12 Dec 2026 01:11:25 GMT",
-   "vu_le": "2026-12-12T21:50:36.521412+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Qui contrôle les entreprises françaises ? Le point en 2026 - Revue économique de France",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XZGpXQXRqdXZFMVhHZU1MQzB0cTJRQ3gyVWF1WnRfMzJFZHNPWTJqSlNLZFBQdmlQNUxnYmVHWVRCY2xralBGSVJ4bEt0ME5iRnVCczNHcS02YTE3OHRNNENB?oc=5",
-   "date": "Sat, 12 Dec 2026 09:07:17 GMT",
-   "vu_le": "2026-12-12T21:50:36.521412+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "«Le yen est moins vulnérable que par le passé face au resserrement monétaire américain» - L'Agefi",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNkFwY1NNU0IxZUlGdE5QVUNQYWtzQUxXSGlnWVhud05fQTZjZ3hOVTZnU1htTHlLR2g3Y2gyczFOMzhDRUZwczVPNVJ2Q1F1TVZBdVRTZ2F1ZnBIOWJLMS15bUZWWnBkaEpQd3J2UDMwS08yc2VZczBLWmpPbjdZX1FlUDRwdlJ1VDVBd2VIUHZIVVhUMEFEVlFVN2JqdXRybUNPUGdhVVFjcmxhcFlQY0FlU005bkxPTHU2SDEzX3VuTkpIdFZn?oc=5",
-   "date": "Sat, 12 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-12T21:50:36.521412+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Which Cryptos Could Be the Biggest Winners in 2027? Here Are 5 Cryptos With the Potential for Huge Gains - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWG5tZGJBSDQ3QjBLSi14TXVJZmNiYVNVTjc4Mnk4TXRVNlpxclAxVkhpQWhxMDlTeUhUYnlEZ0xHVVRab1pCWFRLa2pBMU1mWDQ4RWtpR1lLQmJIZll2ZlFaa0Vpa2xvOTNQckhBeWdtdFVjS2dBUmpITjJ6clZNYWVZcEZZalZYeFpQSWI4Ry15bE5ZbU52YS0xWTQ5ZkJpUU4yNWVkaU5LaTRMWTZmcjh5ZTBXUktnNzA4c0llWk51QU5jZ1dhbUtYV2pmMGVBZnZZRTVxQm5CTEJwaHljbmZxckxQdlh5MmZQQ3FXWVJYOGNY?oc=5",
-   "date": "Sat, 12 Dec 2026 21:47:00 GMT",
-   "vu_le": "2026-12-12T21:50:36.521412+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2NYMS1Kd3V1UG40Vjk3RkNDZFpxelhrUTJwLXg2RElzQkdDNUhyNnRQcVdXdDd0bTY4ckZsOVZYRnlwZHdaRGxkWTJJakhDWEdNUGhmZngxQVE3QjByRFNqaTR4ZVBFdnJ5TGt0SXA2OTlyb3dKNGFNVzNfMFp5TEgteVZNUjRYTXRqcXVJWExQSmVYSmwxdVZYamJKS0JXVnowUDYxdkhUWm80LVQtYjZhbm1UaGRwa2dtMg?oc=5",
-   "date": "Sat, 12 Dec 2026 18:00:00 GMT",
-   "vu_le": "2026-12-12T21:40:36.863745+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Afrique : comment se soigner sans se ruiner ? Le défi de la couverture santé universelle - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNM1ptcmhZWlc1bENJVTVYVEdzZEwxT3lrZy15N2JpTmRFdHJKOXN3MkxDNWtDa21TdXQ5R1o0eDFERVQ5RTYyTk5vSFk2aXhnaTNLWkZtWHNGclk1M0pYV0NtWHEtc2NxN0g0cnhFQ19CV2dYLWthVmlSREFoRV8xUVZidjFmS3ZGeHJLdkxkMnEzVVE4S2ZNTEdiM2FMaG9MVTFOX1JyWWJ2djZPUHkwbFdCOWd2c19TdzRqMlZlQUJvVGkxd3k1dmY1d1VEUk12RU1lT0R2TTdJcHpHbDVIMUNHSTlMSmJPMFoxcFdJUUkzamRv0gH6AUFVX3lxTE9GOEEyMkNXRFdYSlZ5cjFkYWI5aGpJaFBiRXQ3NV95T2s1NV80N2pSbjI5M2p5bl9HRjQ0d3A1b3p3bmw3N1lzUHdwWkU0S0poUVl4dnMzTVZ5RDFXeEVSY1hCeXZOSDBqMzZqOU4zdllXNTFSZnVJY3pEdDRNcjZ1Nk10QUlsYVlWUWFwQ0p2a1pDRDREdnhSN0pvMnJkeFhRd1lkZjNnd2FpR0QwSWdBNjA2M1QzTHFETGhrcjRlYm1xYy1SNnhFLVVjTWpab29DeFd5amQyZWhJOENjLXQ5UWJka1pMbE40TzBSSkFkZVhPUllkR21mdHc?oc=5",
-   "date": "Sat, 12 Dec 2026 21:13:21 GMT",
-   "vu_le": "2026-12-12T21:40:36.863745+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }

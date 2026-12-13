@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44123.78 EUR, jour -0.13 %, mois -31.74 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44195.46 EUR, jour 0.03 %, mois -31.63 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,19 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Skype co-founder Jaan Tallinn, Anthropic’s first big investor, calls for a halt to AI training and admits his safety bet fell short - Martin Cid Magazine
+- [Anthropic (FR)] Bitcoin et IA : ce risque majeur sur le chiffrement de vos portefeuilles qui pousse le Congrès américain à intervenir - Bourse Inside
+- [Marchés mondiaux] Oracle's Stock May See A Big Rally After It Reports Quarterly Results (NYSE:ORCL) - Seeking Alpha
+- [Bourse de Paris et Europe] Le Pen justifie la non-censure du RN par des "avancées" sur les budgets - Bourse Direct
+- [Banques centrales et taux] Private Equity Has 32,000 “Stranded Companies” Worth $3.8 Trillion, per Steve Eisman. Goldman and Morgan Stanley Need Those Exits - TIKR.com
+- [Chine et Asie] Beijing summons US carmakers over bill to ban Chinese cars, tech - South China Morning Post
+- [Chine et Asie] Zhuhai air show: what did the world make of China’s latest military technology? - South China Morning Post
+- [Intelligence artificielle] Apple Weekly Recap: AI Apps, Chip Competition, Insider Buying And Rising Short Interest - Apple (NASDAQ:A - Benzinga
+- [Rachats et fusions] Imperial Brands stock faces joint bid plan from Altria and Japan Tobacco - ad-hoc-news.de
+- [Résultats d'entreprises] Learn Why The Bull Case For Kraft Heinz Stock Could Change Following Earnings Beat - Simply Wall St
+- [Petites valeurs en croissance] MARA Holdings, Inc. (MARA) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Pays émergents] NSE participates in India-UK financial dialogue, discusses capital markets and fintech cooperation - ANI News
+- [Crypto] SOL price on Dec 13, 2026 at 8am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] A Chinese aviation pioneer's legacy bridges the Pacific - https://www.indiagazette.com/
 - [Chine et Asie] CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Intelligence artificielle] Samsung mulls 300 billion won investment in South Korean AI chip startup Rebellions - China Labour Bulletin
@@ -448,18 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance
 - [Anthropic (FR)] "Automobile européenne : le plan de survie des constructeurs - Sud Radio
 - [Marchés mondiaux] India's $814 billion stock market comeback faces fresh tests in 2027 - Business Standard
-- [Intelligence artificielle] Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap By Investing.com - Investing.com
-- [Anthropic] SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool
-- [Banques centrales et taux] Barkin : alerte inflation, Goolsbee pro-hausse des taux | 12 déc. 2026 - www.tmgm.com
-- [Crypto] Jordi Visser Says AI Uncertainty Has Turned The S&P 500 Into A 'Meme Coin' — Sees Bitcoin As The Future - Yahoo Finance
-- [Bourse de Paris et Europe] actualites STMPA CALL 51 12/26 (100) (ST4L2651) - Option | FREX04087620 - Cotation EURONEXT PARIS MONEP - Bourse Direct
-- [Chine et Asie] Chan: HK Budget public consultation launched - chinadailyhk
-- [Défense, énergie, matières premières] Hochschild Mining And 2 Other British Quality Stocks - Yahoo Finance
-- [Défense, énergie, matières premières] QDVO: 3 Strong Reasons For A Positive 2027 - Seeking Alpha
-- [Banques centrales et taux] L’or peut-il poursuivre son évolution dans son canal ascendant ? pour OANDA:XAUUSD par XAU_Macro_Pulse - TradingView
-- [Banques centrales et taux] Avec l'émergence de nouveaux achats à la recherche de bonnes affaires, les cours de l'or vont-ils se redresser la semaine prochaine ? - Vietnam.vn
-- [Chine et Asie] China's Wang Chuqin, Sun Yingsha win mixed doubles title at WTT Finals - CGTN
-- [Pays émergents] Brazil Expands Meat Export Access to China, Raising Competitive Pressure on U.S. Producers - AgroLatam
-- [Pays émergents] India’s $814 billion stock market makes a strong comeback: Here’s what could make or break the rally in 2027 - Business Today
-- [Chine et Asie] China-linked StormBamboo used flood lures to target Tibetan groups, Volexity says - Crypto Briefing
-- [Intell
+- [Intelligence artificielle] Samsung weighs $226 million investment in AI chipmaker
