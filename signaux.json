@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T01:40:36.190535+00:00",
+ "mis_a_jour": "2026-12-13T01:50:35.232501+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44344.95,
+   "prix": 44367.56,
    "devise": "EUR",
-   "jour_pct": 0.37,
-   "mois_pct": -31.4,
-   "volume": 2.37401373,
+   "jour_pct": 0.42,
+   "mois_pct": -31.36,
+   "volume": 2.39988206,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Paris entame octobre dans le rouge - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMkdkSl93V1RWb3JGRFhVamhLZl9NZ25xeS1WeXVaWEJ5M292a0xEVjFqNzdKZl9SYk9WVDdPMXRPeGRCTTlfczVXcW44Q2gtV3BzRHJldkxPRXo3ZHJjV09ZOExEbzFHMjgzTlc4OVhBd2kzaUpwVU9zNmNQaG03RzljcDZTY3JKYThkbWwyakh5YjBCU1FOakZwc3FfamFCUkdpQlpCOGVDYTBmVmpfMTdmMDFibGlkXzkxZldQRmhlYUFzY1hORFE4Y20xejZaR19MSlBqQVg3N21ZNEg1cFJMeTc?oc=5",
+   "date": "Sat, 12 Dec 2026 19:19:38 GMT",
+   "vu_le": "2026-12-13T01:50:35.232501+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uYlMtclJJQjJfa19vbGVCdEZVYzk4akZZbjM0Snpocy1LUnRxWWJPUWdhRG45a0o2YnBuZWxTcHdJazQ2c0owMjFteVI5T0xENWc?oc=5",
+   "date": "Sun, 13 Dec 2026 00:03:43 GMT",
+   "vu_le": "2026-12-13T01:50:35.232501+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Huawei expects revenue above 1 trillion yuan, says Ascend AI chip shipments top one million - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvYzNBXzBqaXlCQmRobC0xdERJSFB5cGZWVzZmbTQ3dVJpZy1ncndrVlhzUnBMc0JYM0pCckk0T3hWN3ZGaTZITUpGa2R3VjJWNjdQRDhUVzBiZEZ6R3RPVTJUYndOa3QwZDFFQ3BaNy1ERFRNaDJYSFpuVDE?oc=5",
+   "date": "Sun, 13 Dec 2026 01:35:16 GMT",
+   "vu_le": "2026-12-13T01:50:35.232501+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SpaceX’s Tesla Merger Math Could Send SPCX Shares Below $100, Says Gary Black — And JPMorgan Sees A Potential Reward - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWVxbHFCZ1hEOXJtSDl0SVMzSllrNDNDU0hQOGk2bEtGenhYWnc4VmVVWFRteXlGdU1YOFFJYkVtV3IzMWZyZEwtX3RORlJPeVEtTHNZd0lMWUpEYU1HQjVpMlBvcE9jQksydHdTdDRpZS1ZaW1IRnhpVHVXVE9yLUh0MnZzMXhmWG5kRndOa2JmTTlocnk5V2ROU0RJd1o0d29MajJmcEZraGdYY3VweGNvTnRZd0V1YnE1bTJ3?oc=5",
+   "date": "Sat, 12 Dec 2026 13:44:09 GMT",
+   "vu_le": "2026-12-13T01:50:35.232501+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Teck Resources Stock And 2 Exporters Tied To Canada India Trade Growth - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY2pfa2pBS2d1NlM1ajcxdkRhbkYxOEJtbHRNc09SSUZRRS1ZUXNEbE1mbFRhVWhvaC1LODdnV2d6ejV6QndjY0ZyT0ZNdWc1NHlQcFpaSWV2cG9Gbm0wZ1lPbVFkUXk0UnY1QmJjSWlRREhrQ3lKZnJycm5FMEE4QlJSM1liNHBWZVY5THAwY1JvUmgyZUNfZlBUUUkzVW91aHJNbg?oc=5",
+   "date": "Sun, 13 Dec 2026 01:11:00 GMT",
+   "vu_le": "2026-12-13T01:50:35.232501+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Honeywell Aerospace Inc. (HONA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1halBycnBVRVVOazU2R1lsdkFOT3hvNFAzalFtREwxamVfUExxUkp4ZVlWMGtNeWF4SW5uUGNBUlM3WU9EcF9jYVRvbURROS15cXc?oc=5",
+   "date": "Sat, 12 Dec 2026 09:34:32 GMT",
+   "vu_le": "2026-12-13T01:50:35.232501+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMzc2NVpWNmVfSkhaWjJSNUt1WGxGSTlua0taS0ZBTEJWcUtBUkcyaUZsTFNSQmNJUTJXV25Bd3R2OElqZlM4T2tocVRyWUpZRkVINUJLcW51dkxyOU5IR0RoZUZVM0ljMUZzbVRVd1pTWG1tRnYtYVVoeDU0MHB6OHdHTHhqR2I0bHZPd2w3Rlg0SFQ2Zk9EYWg0M0h0emk5U0E?oc=5",
    "date": "Sat, 12 Dec 2026 05:30:00 GMT",
    "vu_le": "2026-12-12T13:20:37.460633+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "'Bitcoin Changes You,' Anthony Scaramucci Says Amid Market Rebound - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSFoxQVRMYzYyN1RwTEJWX0dtYUM2cXUwb2xWeGNBcUpzczNRTnQ1TUZ0SG8yZDRJZVUtUHN1M240RUJCVEJETDMtOHdBeFM4N25VdEhvTm9XZWJMMGxDN3h4Ymd5a3hRQ2dkZ2Q1SkRrRWp2R0M4VjhkYjZtLWxtSUROVnpDVXJHVFlDdkN5ZnlaODRmME82OTd2ekFzOF9obTBVZms1QnhCcFlhbG9BZ2E5NUxFeGdIS0hhMGRB?oc=5",
-   "date": "Sat, 12 Dec 2026 10:46:45 GMT",
-   "vu_le": "2026-12-12T13:20:37.460633+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Trump Media Bet The House On Bitcoin Just Before 'Holy Grail' Nuke Merger Closes - Investor's Business Daily",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWlWUE5iclVDV0VYaV9mOHdMc0EzanJIQU5Hakl3T3ppZk5qN3Q4OHc4UnowSTBxUmR4VGpMLUl3U1BkaTZqMnJNcHQtLTZxTnFHR05KTkpQbWNtZXctLXZEb012bXRBNENXckoyNjlXR3pqMGtEM1k5dUdDOFJoUjFXMHpMdWhNcnRVMHhHbw?oc=5",
-   "date": "Sat, 12 Dec 2026 13:18:00 GMT",
-   "vu_le": "2026-12-12T13:20:37.460633+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock rises as CEO takes aim at Jensen Huang and Mark Zuckerberg over AI safety - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUFRIQmk0NlJpS2RtREZjT0FPYzFGM2ZtMVFSa2JmSi1RcEY4WVB6bDdoREp3TF94eEZiVzhQZ0t1YnRNcVBMdy1GQ241aWMwRUZnbFJDMUdFRlRhRjRIMldJZlZhQVUxUS11U1p0ODA5b0FxbEF0Q2Z1U2Y3N3JXRkJfODVCODJlSXpHWTd3QS1RcHFYZnhxR0JYUQ?oc=5",
-   "date": "Fri, 11 Dec 2026 16:39:38 GMT",
-   "vu_le": "2026-12-12T13:10:35.118549+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic’s IPO pop goes into reverse as shares fall below $83 - Digg",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBscmxLV0ZiUlZvUG0zaXZnMXlKT3NqYjFPWXVPYmk3aGdoYzlob3NURktCRjl0SlF5OHNXaUFzbkVGdm5jTi1raFhHTFlnX2V6RUE?oc=5",
-   "date": "Sat, 12 Dec 2026 08:17:14 GMT",
-   "vu_le": "2026-12-12T13:10:35.118549+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Pari inédit des Etats-Unis sur l’IA : les voyants sont au rouge - l'Opinion",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWjBmeXc3eTg1WWVDa0N1QVFYRHlGYkZJX3AtQldiYUs1YS0wbzhNV2d1RnlQMzRERUNhV3dLSk5rOHUwUnJ4MS1UQXNqMUFBTVFBRUxXY21JR2FJUmt1TzU0T18yX3R6MFNGTk53LUpvcTlLT0sxemNBd01pRUhhcmNrZmZnOUNQUlRETG1QV1VlR1R1eFhHWg?oc=5",
-   "date": "Sat, 12 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-12T13:10:35.118549+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI devrait faire son entrée en bourse à New York au premier semestre 2027 - La Libre.be",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVWl1eXJoYTBrdW9kZTFRNWhNV05HNkFYaGl4ZnhzNUhacW5RMEhCVTBPZGNOaWszNFJiNEVFNnJFX0M5TjNfOXZiU2ZsZ09lVG5LVVdNSXVrNTdVMU5qT21Yb3VBZjFZWEtSWUxMWTAwSF9FUzM0eTVveE56X2VsUTExMWRkN2hDbko5OTBYaXFKeUhmQ081WVR4V2VBN0pWeWZlNmRjaGxpSkE5MEJJYTVoanl5bmNsOXBIZVZYdEx1WG9xUHVsa082V3FUWS1GZHpMcV9GUDZBbWpIdDQ0c0dQNjFZZE8ycUVudnFxOA?oc=5",
-   "date": "Sat, 12 Dec 2026 10:04:00 GMT",
-   "vu_le": "2026-12-12T13:10:35.118549+00:00"
   }
  ],
  "erreurs": []
