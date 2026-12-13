@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T08:10:36.831898+00:00",
+ "mis_a_jour": "2026-12-13T08:20:34.549361+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45091.95,
+   "prix": 44984.78,
    "devise": "EUR",
-   "jour_pct": 2.06,
-   "mois_pct": -30.24,
-   "volume": 32.58315749,
-   "volume_relatif": 0.04,
+   "jour_pct": 1.82,
+   "mois_pct": -30.41,
+   "volume": 33.52385712,
+   "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3712,6 +3712,27 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Agenda du jour - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUkpHSWx5bU4tNm5hbzR5ZTlscXFkUmpveTQtc0sxdFFMbWp0eDgzdU44ZDA2V2xRRlBQLUZtckxjVzFkVHJzMWEweWxjeFh6b213Sm1lUzNVaGRzcWtoSTlGWElnSnA4dG5wWUV3LWNjX2U1MTduQklCR3pfc253QTlZUXdoaGZWMUg0MkZsWGV1cjVDaFRHS1BqQTRjdlRVdWNYY3Nqb0d6QU9jcmFqMEJFYWZSd09ERTVVUg?oc=5",
+   "date": "Sun, 13 Dec 2026 03:24:00 GMT",
+   "vu_le": "2026-12-13T08:20:34.549361+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI and the battle over the world’s smartest chips - Guyana Chronicle",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZVZXX2NpTkN3a2I5blFLYzIxaWc0b3RzNm1NWlhZTGg3ZGp2dHVmU01LbjVRek1CQTEtUVpGdjJhQVJFR0tmU0lCbEEwYWVKN2JxUlVCQnBrWEhJS0YteWlhTUI5dmViRXpYUHRUVVJfczVtU0Q0WXFyaGhIbFRGWlVFVDM0cW9neXNRb0pXT19oUQ?oc=5",
+   "date": "Sun, 13 Dec 2026 08:00:10 GMT",
+   "vu_le": "2026-12-13T08:20:34.549361+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Raymond James Financial (RJF) Below Fair Value After Its $2b Buyback? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblMzUlpMcVcySkZZVnNRLXVTTlNXbnRfQzFaZEtRV3VBNHRkWmNHTGtJWnl4YzJFYkJxUVEwLVhPcHB2SUxfMGlDamhTSXJBX3QxR0NZc1VNSWJUa2NiX1d0cGU1NWpFMG5Id1V4QXAzZEVvNUdmS2EyV3J5VUxHSHZISEZrVTdKcXlCaTFiYTZJN1hUQlFEZUZtS2FoZWM?oc=5",
+   "date": "Sat, 12 Dec 2026 15:15:42 GMT",
+   "vu_le": "2026-12-13T08:20:34.549361+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Non, l’IA n’a pas (encore) tué les maths - The Conversation",
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WVDkxODZPaUlZZ3VaVHJoR3NCV2pnalNtMWJTSTFwaFpzTXlmOGVFdzNRMkt0eG1ZMTVwNzZkY3dQbDA4WGJuOS1WNFc5eXVYdDFlU20wMmNoWEFlV1Bzb01mcmNZamxuMmVmczFiTlU2MWlaczViTEZn?oc=5",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWlY4dE5yZkRJYVM2SWdCWGs2cnRZcDRqdG5YRnNaNGIyQTZLMGNGVm1ubng0NExEcG5ZRXp1VS1KSTZSLW1SLTNabVBpUEV6LVJIOUxGOFhEcThiYlRLVjlLQkZOS0VmS2NhWHVVb2JZaXBubExhamJ0TG02bnh3aExTdXhlX0l3aHZQanZHaE9hWkZNVU5CTUdsRl9lS00zOVM0Z19nNmM4ZnU5NUNJLVJveGFfSFJSYVlDbGFxWWU5UWhQVFpyTm56VjROMWJMN0lMTGdsY09iMUFpN2ZUWnNQOEM5YmYwYUxGYnhzUGx6VkVzR2tJZ3MyajQyZ1l3OVhncEZmQzMtaWstdDFQbw?oc=5",
    "date": "Sat, 12 Dec 2026 09:01:00 GMT",
    "vu_le": "2026-12-12T18:30:36.489884+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVWtRbkxnWTZiVWlzT3RWR0UxV1BXODFvNjFISzdRSmZ3MUctY0JYalFTSF9YYkRpMS1Nd1N4Qkd0b1FUdVg1X29uWDVHeVd0MDN4d2IyQTNuMHNRWTJLX1p2bFg0N0FVMlp3amNSWFc2TWxuV0taMkNha09mYnhUVlhiX290V3gxenhWTlFQbWpOYUFNLUNHSi0wbmx3M2RLYXk1OEt6LWhtOHY1aEEtSFNuTUx5N3ZrRlVfQzhrcF9pazZNZGFkbDdIbklETFJ5UFF3UTBXNWRQamxmNWNRcg?oc=5",
-   "date": "Sat, 12 Dec 2026 12:31:02 GMT",
-   "vu_le": "2026-12-12T18:30:36.489884+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers - Investing.com India",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbVRfTXcxUXU4UEFGWVJBZGJyQkRJc0YtMzVZeFk3RHFBcktZaWVNczl4VHdUd1VaWl9VYV9lQnhsNjlQWnMxZ3gzM3N0VlRKaDRGd3ozd2d4VUFjTnNCUmw0QlNDVVhIS0NUdU5rSXoxNWVxVTZudElBNDAwYnBqdUlsa080R3ppV3ctOWRGZkpBTF9fWTNvR2V3OFBPNXZmUlFtdC15V0hHcXJ3eHk3a3Y0ODM3MVFEOXV6LVpxb0I5Y1k?oc=5",
-   "date": "Sat, 12 Dec 2026 11:09:59 GMT",
-   "vu_le": "2026-12-12T18:30:36.489884+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock in Focus as OpenAI Launches GPT-6.3 Astra and Nasdaq 100 Inclusion Nears - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOFpldzZ0bFIzbEtWQlBkeWFTZHpwY0RoVnVlNlpMMmZydkdsdkNXWm5xYV9xdmlBNWtvamNkZGdVU0MzZlZqcTBwWXN3cm4tQ3dtT1BlX0hPRWlXU1lHbVUzOWZLcUxvejlZQkxUNTc4SUZqZDBsTGNkSVhnaFI1WkQxQVVic3Zya2pMNndDOWx2c1VLbEJZM0RuOFRKblQtcWpmVnFTYVE2ZmhRVjN1cU5sYTBkMTJ0V3FQWTNteGhfV0ZKOEUtc253WHo2Ujl3MEQ3YzZMUHJWTXk0UXc?oc=5",
-   "date": "Sat, 12 Dec 2026 18:15:04 GMT",
-   "vu_le": "2026-12-12T18:20:35.980719+00:00"
   }
  ],
  "erreurs": []

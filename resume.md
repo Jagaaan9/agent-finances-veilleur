@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45091.95 EUR, jour 2.06 %, mois -30.24 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44984.78 EUR, jour 1.82 %, mois -30.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
+- [Intelligence artificielle] AI and the battle over the world’s smartest chips - Guyana Chronicle
+- [Petites valeurs en croissance] Is Raymond James Financial (RJF) Below Fair Value After Its $2b Buyback? - Yahoo Finance
 - [Anthropic (FR)] Non, l’IA n’a pas (encore) tué les maths - The Conversation
 - [Banques centrales et taux] « Nous avons partiellement réduit notre exposition aux actions et renforçons notre diversification » - L'Agefi
 - [Intelligence artificielle] Samsung mulls investing US$226 mil in AI chip designer Rebellions, Yonhap says - The Edge Malaysia
@@ -455,6 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] RKLB Stock Jumps After-Hours: Rocket Lab Lands Its Biggest-Ever Commercial Electron Deal With 20 New Launches - Stocktwits
 - [Petites valeurs en croissance] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - Yahoo Finance
 - [Crypto] XRP price at Dec 12, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Stocks slide as Fed raises rates and AI worries deepens: Weekly Market Recap - Beansprout
-- [Rachats et fusions] Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week - TradingView
-- [Pays émergents] Blackstone Inc. (BX) Stock Pri
+- [Chine et Asie] Stocks slide as Fed
