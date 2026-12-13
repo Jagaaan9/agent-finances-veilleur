@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.24 USD, jour -11.37 %, mois 23.55 %
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44416.17 EUR, jour 0.53 %, mois -31.29 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07858 USD, jour 0.03 %, mois -2.43 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44300.57 EUR, jour 0.27 %, mois -31.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Au Liban, des rescapés des bipeurs piégés du Hezbollah montent sur scène - Bourse Direct
+- [Chine et Asie] Shao Shuwei, Megaspeed’s Alleged Partner-in-Crime - The Wire China
+- [Pays émergents] Exxon nears approval of $45B LNG expansion in Mozambique, Papua New Guinea (XOM) - Seeking Alpha
+- [Pays émergents] Primer: Vaishali Pharma (VAISHALI IN) - Dec 2026 - Smartkarma
+- [Pays émergents] Istanbul-listed Vakifbank rolls syndicated loan, introduces Chinese yuan tranche - IntelliNews
+- [Pays émergents] WhatsApp's new Scam Alert feature flags investment scams: How to protect yourself from losing money - Livemint
+- [Pays émergents] Week Ahead: Inflation Data, IPOs And Listings, Global Central Banks’ Decisions In Focus - HDFC Sky
 - [Intelligence artificielle] The 5 Best Stocks to Buy for 2027 - Yahoo Finance
 - [Petites valeurs en croissance] GeeCee Ventures surges 62% after InvestingPro Fair Value call By Investing.com - Investing.com India
 - [Défense, énergie, matières premières] 3 Aerospace Stocks Retail Investors Are Watching After The India Canada Trade Deal - Simply Wall St
@@ -457,10 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] BlackLine, Inc. (BL) Could Be a Deep-Value Activist Play as Engaged Capital and Fivespan Push for Change - Yahoo Finance
 - [Crypto] Bitcoin transfers of 340,526 BTC may say little about selling pressure - PrimeXBT
 - [Crypto] Ethereum Co-Founder Buterin Stakes Personal Net Worth On Ethereum Survival In AI 'Cybersecurity Apocalypse' - Yahoo Finance
-- [Anthropic] Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t - Yahoo Finance
-- [Chine et Asie] iFAST Corporation Ltd. (AIY.SI) stock price, news, quote and history - Yahoo Finance UK
-- [Rachats et fusions] Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027 - The Globe and Mail
-- [Défense, énergie, matières premières] 4 Industrial Dividend Stocks for the Week Ahead - Yahoo Finance
-- [Anthropic] AI’s financial risks revealed - Taipei Times
-- [Marchés mondiaux] Looking Beyond Wall Street: 3 ETFs for a Potential European Stock Rebound - NewsBreak: Local News & Alerts
-- [Bourse de Paris et Europe] actualites ACA CALL 11.5 01/27 (100) (CR4A2711.5) - Option | FREX04248388 - Cotation EURONEXT PARIS MONEP - Bourse Direct

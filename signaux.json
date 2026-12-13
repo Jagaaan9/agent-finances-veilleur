@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T22:00:38.246645+00:00",
+ "mis_a_jour": "2026-12-13T22:10:36.400174+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.07828,
+   "prix": 1.07858,
    "devise": "USD",
-   "jour_pct": 0.18,
-   "mois_pct": -2.76,
-   "volume": 211028,
-   "volume_relatif": 0.98,
+   "jour_pct": 0.03,
+   "mois_pct": -2.43,
+   "volume": 4,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44416.17,
+   "prix": 44300.57,
    "devise": "EUR",
-   "jour_pct": 0.53,
-   "mois_pct": -31.29,
-   "volume": 91.86003244,
+   "jour_pct": 0.27,
+   "mois_pct": -31.47,
+   "volume": 92.98702093,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,55 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Au Liban, des rescapés des bipeurs piégés du Hezbollah montent sur scène - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNXBZRnpNXzR5cUdXSThHY3Q4eVdjeEVvU0N4UnJINUlKZm1FMEtnUENwT1lFeEdvV3JNTmI0Tk1uYXhKRGdUX1dja21fdkduWUxUMnNpM21VcHJUaS1JNlNuc2Rsb0RaN2lfWExtVWNERVRhakhGVEhVa1lpYW1BZE5IRXR0alhMZ2RpckExRmpzTGlxbk5mREQ4cVNIZTJXTmlXRElZQW9JeVJqd0RvLU1FSUFlbjBielRTZ21BeXVUaGlqVnZ6U1VsazExS3ZXbkgxTmx3Ukp6QlJ2dHUxOWM2UGJJczVQLVE5aHhycF9GX01ydGRDZlVCWDZkMVk?oc=5",
+   "date": "Sun, 13 Dec 2026 16:01:00 GMT",
+   "vu_le": "2026-12-13T22:10:36.400174+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shao Shuwei, Megaspeed’s Alleged Partner-in-Crime - The Wire China",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUDhwVHhoVWFFckxJWFgwY1RFMTlEYmNrN1NQdS1JT0N5MUdDUnVFTFQyOU1tb2RTel9Da3BtZ2t5TUs2QmRRVlNPdC1QeDc0WWx2NVBESDVXZGVfb2VDZVRQeFBvSjlJQld3Uk5QeW9JblhPWFZQWDFTNUpJY0RXbElDNnFmZzdXQkQ5eXZhZVNSQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 22:08:31 GMT",
+   "vu_le": "2026-12-13T22:10:36.400174+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Exxon nears approval of $45B LNG expansion in Mozambique, Papua New Guinea (XOM) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd1g1cnFia181cWZCRUg4VmhMeVFCZ1IzVDl1M2FfcV9SeGJpelZVNmFWSDhScUt2UGladkhpSzYtUlF2YjVfUHgxMlpwbEhPZmZSRE9Hc29OV0xzTVNQalpsUzV4QjFnRzhURC1Bd2wxcWxHV1pxMXV6OEJDWXNxek9WTmFQLVVhTVNmTWpKVGk1WWcxX1BkS1gxOHZXdFRKQ0xoQUJPQVI5MjJsMkJR?oc=5",
+   "date": "Sun, 13 Dec 2026 14:30:02 GMT",
+   "vu_le": "2026-12-13T22:10:36.400174+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Primer: Vaishali Pharma (VAISHALI IN) - Dec 2026 - Smartkarma",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWDdlOG81T1FXR2NLOWpLRmpwNFRaZ3QtR2NfSmtwQ0JJUEF1blk0VzRlNzhSWFhPa2JRYXlEd081V3lydHdXTFFVUy14UHZhdEgxbTNGTENyY21kQVJoa0pMb0FXeDc3MVl2T19WNEZSeGJubF9seWo2X3Y4Mjk1d3k0c3RtSGd3V1c5cFZuMDV1X3pJUnItUGdUc3pkQXpwcm8wbWh5MXg0d21EZHdR?oc=5",
+   "date": "Sun, 13 Dec 2026 15:57:05 GMT",
+   "vu_le": "2026-12-13T22:10:36.400174+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Istanbul-listed Vakifbank rolls syndicated loan, introduces Chinese yuan tranche - IntelliNews",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUlzcjBhYVBMbnllUmlRSzNPR090UE1wdm1KZkExZ3lvOHVVazU0TURaN1FFVERULUw3Q0RwZ1ZVeXA3WWFvem9mRXY0RmlJUjBPV3pZSDhyNzFEUWc0b2R3Zk1hcGN2dDNWMEV5cU5YZVVyd2FHZjB4ZXBiM0FJNUFkOXNZRkFRQmJiYVd1VnhrQlBBelIyclVBWDVDSjBZSzBieFZKZWkyZmpu?oc=5",
+   "date": "Sun, 13 Dec 2026 18:57:29 GMT",
+   "vu_le": "2026-12-13T22:10:36.400174+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "WhatsApp's new Scam Alert feature flags investment scams: How to protect yourself from losing money - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcVQ3cWtJZFY1ZTNDWUFHZnRTVW0tUDNIbUxEQ1NqTnNmaUlYY3FCUThoMC1TR2FNeGJRVFpYUVNqd3N0SFJPNXI0em1LckVNdkNPdDFfdS11UGw5OTBVczhrbFBLd184Y2FJWkhMR0VRTGQ5bk5OSWs1SWtNQ1lhM2lxTi1WLUk1RnlhSVVXT2lMTGRpajl4X0VQZHVncGJuNzM0S1lGS3QxZzJIQzhQcEtBVllrcmVWQkxGdkJNR0llek5oUnhnd3hNUXF4UnFtSVlIOXBUSWI2dllLbV9iUWpQRkNYb1FlTHB2QlJR0gHuAUFVX3lxTFBxVDdxa0lkVjVlM0NZQUdmdFNVbS1QM0htTERDU2pOc2ZpSVhjcUJROGgwLVNHYU14YlFUWlhRU2p3c3RIUk81cjR6bUtyRU12Q090MV91LXVQbDk5MFVzOGtsUEt3XzhjYUlaSExHRVFMZDluTk5JazVJa01DWWEzaXFOLVYtSTVGeWFJVVdPaUxMZGlqOXhfRVBkdWdwYm43MzRLWUZLdDFnMkhDOFBwS0FWWWtyZVZCTEZ2Qk1HSWV6TmhSeGd3eE1RcXhScW1JWUg5cFRJYjZ2WUttX2JRalBGQ1hvUWVMcHZCUlE?oc=5",
+   "date": "Sun, 13 Dec 2026 14:34:53 GMT",
+   "vu_le": "2026-12-13T22:10:36.400174+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Week Ahead: Inflation Data, IPOs And Listings, Global Central Banks’ Decisions In Focus - HDFC Sky",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRVJKSDY0X0xYLWhHZzNXWml0WjJZc2hZeFV1RlkzWUJUMHQybUd2N2xZVTBSMk1ELVUxQjBTWk9HM1M5dW5qeHhkd3dGdko1MEQyU0VSWXc5X083S2xETUdPMTM1TEhtWmptZFZfcVZzTmgweXhkM1EtVkwyRGRwZjRNZGRHdXR4Vng1Q3V4aVpvSXMtb2gyUmFRcWFsWGltS2ZfdXVUNnFvdUtl?oc=5",
+   "date": "Sun, 13 Dec 2026 12:41:15 GMT",
+   "vu_le": "2026-12-13T22:10:36.400174+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "The 5 Best Stocks to Buy for 2027 - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeGVmRktyM1c3N2NvWUJXRHZlNHIxVFZhX2VBeDItN3MzUE5GUnRoMGJBQ1FvMElYR3dOcVRsNmZjbmpiTkJqOEdCRG5Kc2NpVU14TzFGdm02ZmwtTldXY1dXd0dfM3N5Z19qeHZjTDFNVno3NmJfRWZQWElMVXhfVURWeVNBWEhEMTlaSEI0Mlc?oc=5",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc21GcmdINkFNWmd5LXFlS1kybFphMXlZaGpoUmtXOGI3bmFlZENQM3doNVRNOURjaWJKNGZFTEMtQUlBRDNBdWQ4Z1dLMmdEc0ExRmsxRWZuenZHRFF6bEwyMjRZLUZPbXJpcTNldUx0eUNHZ1lKWl9DTkF4V2RncXVCbkUyS3QteEJkNFhzOVgzdjVxQjB5b0tUVVdGN2VsOHZBaUlnang?oc=5",
    "date": "Sun, 13 Dec 2026 09:58:00 GMT",
    "vu_le": "2026-12-13T10:30:36.016312+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Is Near Its High. Rosenblatt Sees Another 19% - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVFc5azBTMm05XzhRSUphWGxHdE40Zl96dFpVU3Nabk5QQjBhdDEzV3NONG9BSGxoTTlCb2FRZTFPM3hXSFFMQUxDX0ZEdUx1bnFrMEltTXZOTkJaVW05SldFSV9lMnk4M3FhNG4zbkU5T0s5LVZkdm5NUFBCMlZ6SVBVNGRXekdkVjJvbGcxNFlXblU4eUstTnVIUEwtay1TN2x5RjlhdzZveUtUMjFYcFdsTlZVSGlEc3Y0MzhZb0JCbEh5Sl8zRl93?oc=5",
-   "date": "Sun, 13 Dec 2026 10:10:33 GMT",
-   "vu_le": "2026-12-13T10:20:35.803242+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Expiration du lock-up d’Anthropic : 303 millions d’actions débloquées mardi, un quart du flottant d’ANT - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0E1TERHOU5CSkpUdldOR1ZWSk9lQURlWEV0Qmo2R05rRkJ4SVBUMC1KQ0RwUjBoaWF0bzFxWk44RG9JWjRmV09UbnJUdGVYTEtHbEJRY3FxWDN5djh2elV5SkVDUUZmTzJhWEVid0phYXQ5X1dwbC1IYTVZQ0JGTGc2R2I?oc=5",
-   "date": "Sun, 13 Dec 2026 08:55:14 GMT",
-   "vu_le": "2026-12-13T10:20:35.803242+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Jolt Capital renforce son expertise en transformation organisationnelle - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNcjlMMjdMRWxZVUpYYk1NUlBRbUc5NFNPNXBIczBfNFZhNlJTdFlmMTNSVmFZOE81NUJNcENhYktLSXZCTm15eWxPVGNqTHlZT0w2T2RVRXIwb1NsblhPbkxSVG9SajM5RkJ0VUU4c0Z6SnRXSFNRMXVVM3FOOVZsZXdwRWZNRUdPZnE3WVV2VmMtNVMyaFZUYUoyVG5VQmtNR2phaXRTYTU3MmJob1g4VUdLbjljM2FPbnZ1N21PakxXRXJKbGhxR1I1bGtoYUd5bldqX3N6ZkFvdUlFOGhzcFZEQ05MWGpfNnBucWxKZWRGemZCR01CdkFyMGFYYWM5aXpJVkRJTnRBLTUtVEFaLVFMRmZkOVBVOVlBNg?oc=5",
-   "date": "Sat, 12 Dec 2026 20:23:00 GMT",
-   "vu_le": "2026-12-13T10:20:35.803242+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwR3dOYjE3WFNiWHJyVlFBM0NSRklETno5Mjh3YjFQbEhXVDNuU2FQWURiX2pPWjhXUjhkLURpSWE2X0hNZFVSb1RyNUxoX09HZ3c?oc=5",
-   "date": "Sun, 13 Dec 2026 09:34:45 GMT",
-   "vu_le": "2026-12-13T10:20:35.803242+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ05oYWVNV2otQWp3ZWtMQVl5cXdxSURNbGRJS19PVERpU081bEsxd1dwcEFzVzlXdkJ6VlpCSXd2NlVrRU9ISUctME4xamhjWS1vYkRMV3hhYkxGTHNCaVJTNWk3d0dFVlBMeXVsM0lYaUNmRzRnbmhINkxZck8tZmlOeE9WQVF1aG1qdHVJd09lVWVhdUlHdlp6N0VTWkppQjFxR3Q4ODBINDF5MHpoam5XZV9XM0x2RDdjMGl4NGU1elJYZUE?oc=5",
-   "date": "Sun, 13 Dec 2026 10:05:01 GMT",
-   "vu_le": "2026-12-13T10:20:35.803242+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic Is Near Its High. Rosenblatt Sees Another 19% - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVZDcGpJZzV2NEtkVFhxeUpDbGtaZUMyRW5qVDhqRENvSWd5c2FYNkhMOE5UTWd3MlVJdHhwOGkzNURUN296UEItaHNxbHFlT2VUTmtTM3dzcnJmb3NKWHBJYjZidXFub011RUdMXzJoNWFTeWtrZkI3dTFQZ2lNRWp0Tlh0bmprQWpF?oc=5",
-   "date": "Sun, 13 Dec 2026 10:08:28 GMT",
-   "vu_le": "2026-12-13T10:10:37.130239+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Nvidia en 2026, qui la dirige, quelles puces elle vend et ce qu'elle pèse en Bourse - Pasquale Pillitteri",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV2dUTmRYZ0RYSW55VUNYNzAyeDQ5UXpROFBJYnR5eF9XeVJDZkVXQTdhTU5meTkzWkE0ZlJkY3dpaDBlLV9hLTZMTEgxSWJLMFJEQTE0MS1rZDRFcU9TaTIyb19mSm5aVUZTYkhWaXBYTUF6cHI0anNnZE5IX0p2MlRqdDV2VTdEc1RXa0xFZ2NhYUNzUGc?oc=5",
-   "date": "Sun, 13 Dec 2026 10:08:39 GMT",
-   "vu_le": "2026-12-13T10:10:37.130239+00:00"
   }
  ],
  "erreurs": []
