@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44324.8 EUR, jour 0.32 %, mois -31.43 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44344.95 EUR, jour 0.37 %, mois -31.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,16 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers - TechCrunch
+- [Anthropic] OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO - The Decoder
+- [Anthropic (FR)] OpenAI : une introduction en Bourse dès le premier semestre 2027 ? - www.leconseilpatrimoine.fr
+- [Bourse de Paris et Europe] UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] Achat du Turbo infini Best PUT NASDAQ100 IW55V à 20,03 EUR - Bourse Direct
+- [Intelligence artificielle] America's AI advantage relies on hard power, not better tech - The Korea Times
+- [Intelligence artificielle] What Is Broadcom (AVGO) Really Building With Its New AI Chip Partnership? - Yahoo Finance
+- [Résultats d'entreprises] ANYCOLOR (TSE:5032) Raised Its Guidance, Is The Stock Still Cheap? - Yahoo Finance
+- [Crypto] AI Fears Push Bitcoin’s Rebels Into an Unlikely Alliance With Wall Street - WSJ
+- [Crypto] How Much Bitcoin Would You Need to Become a Millionaire? - Yahoo Finance
 - [Anthropic] $200 Claude Plans Get “$6,000 to $12,000” of API Usage Monthly, per a Podcast Guest. So How Profitable Is Anthropic? - Yahoo Finance
 - [Petites valeurs en croissance] Arcus Biosciences (RCUS) Stock Looks Undervalued On Future Cash Flow Estimates - Yahoo Finance
 - [Petites valeurs en croissance] NICE (TASE:NICE) Stock Looks Undervalued Despite Fresh AI Customer Service News - Yahoo Finance
@@ -454,13 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Yes Bank Gains 2.79%: Key Upgrades and Mixed Technical Signals Shape the Week - MarketsMojo
 - [Crypto] Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - The Motley Fool
 - [Marchés mondiaux] SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail
-- [Bourse de Paris et Europe] Sonova relève ses prévisions annuelles après un très bon semestre - Bourse Direct
-- [Banques centrales et taux] Maintenir l’attractivité des flux de capitaux tout en préservant l’équilibre des taux d’intérêt. - Vietnam.vn
-- [Banques centrales et taux] Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy? - TIKR.com
-- [Banques centrales et taux] MARA Sinks 7% as Bitcoin Extends Slide After Hawkish Fed - TIKR.com
-- [Banques centrales et taux] Les prix du pétrole s'effondrent, ceux de l'or flambent, alors pourquoi la Fed hésite-t-elle encore à baisser les taux d'intérêt ? - Vietnam.vn
-- [Rachats et fusions] Goodman Group and Digital Realty seek to increase NextDC stake to 19.9% - PropNewsTime
-- [Rachats et fusions] Details of the massive Saudi plan for a full takeover of Manchester United! - Foot-Africa.com
-- [Rachats et fusions] Turkey moves to sell Russian S-400s to Indonesia to secure US F-35 fighter jets - Bankingnews
-- [Défense, énergie, matières premières] 3 Defensive Stocks With At Least 25% Return On Equity - Yahoo Finance
-- [Défense, énergie, matières premières] Top 3 Space Stocks To Watch In December 2026 - Yahoo Finance
