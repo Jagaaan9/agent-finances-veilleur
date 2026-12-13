@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T15:30:35.948759+00:00",
+ "mis_a_jour": "2026-12-13T15:40:41.095668+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44402.8,
+   "prix": 44445.33,
    "devise": "EUR",
-   "jour_pct": 0.5,
-   "mois_pct": -31.31,
-   "volume": 61.40921842,
-   "volume_relatif": 0.08,
+   "jour_pct": 0.59,
+   "mois_pct": -31.29,
+   "volume": 62.25573586,
+   "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3712,6 +3712,13 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "After Nvidia, short-seller sets sights on AppLovin - Ink.com",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVTdBOGRiRnQ1SnhwWG5zd1hlaGxvcW96Y1RiaFZ3czRvSnMyUE5ESmZjOXJmR0xFRHJSMlJmU3JPZ2hYNk9NbUI0SjZIeUFpODFMWl8zelFJaWxKLVYybGxxbS1IcjFvZ0ZxZm1meC1QT2hHVzVkaC1NY1pIeHlGT0lFNDlkZ3dL?oc=5",
+   "date": "Sun, 13 Dec 2026 08:31:00 GMT",
+   "vu_le": "2026-12-13T15:40:41.095668+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3 - Tom's Hardware",
    "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQS2xZMTZucVlpS0ZTTmEyYUFiUk5ka3dNbTNVX2VIQWVqY2lUZ2NVVnZ0WVdsbmZ1X3l4dWJxcEhzZjRSNjZiaWh4WDNUNkVWQWVtUU1oMU9jamVobENkTDgwa01xeWFnekNiVzVwTXJlSmg2b09oeGV0YzdWNzJycjUwZkNvbmh3VlJBa0M2U1Uyb1dlcUZOM2tncmZud3hxR0FSYS1BZFFWUzZPTVZGeEE5bERLRDNPaXdMY1BBNTRmaFljLTVaSmNGNGtBLWtMb2lSeWNOYTZqRDU4bXl1UzVkWHBOaklyV1BVbDR2MkRteW83X0MxUFdNYnBFUGpvRnJJMkNwZUV5R1lWTmxfdmg4RDZ5MHVSUm9VTnowTThqTlg5SE02NlBaMFZXUEYxYjRmRmFYS2t1VWFoNmFxLVFoTV9uRjYwVkE?oc=5",
@@ -6503,13 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlFpLVRrNHZlNUZoMkpkVm9qSWZBc3A4dGRTOVAyWmF4SUJxcU1UUF9OalJraWxxLXhTVjJBay1CZmFCblg5MWxfZ1k3RjFGOEhRb1E2NXRvTnBDb2NfRHdYSzF6bVJhdWlkSXRxUktPTTFnbEh4MkFWZkhTZWp1YlBjNWstNFo1VnJlbThrdHliQVdiWi1oTXJ2WnlwREx2X1FJS2lIYlJsOFpCWjJz?oc=5",
    "date": "Sun, 13 Dec 2026 02:12:50 GMT",
    "vu_le": "2026-12-13T03:00:35.715015+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Robinhood UK opens Anthropic IPO access to retail investors - The Fintech Times",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRlJEQzBaU0Fybk05YTg4OWJEZXF6ZXlQMDdGYXpRRjFkSEtyVkZTdkNGeTRQcWQ5bUJtSTQ0Y1o1R19TV0g0Z2x6MEl0U2V6M1VpTnkwaEhScWl4SlhzMlBHM01NVU92SzZZMDFrN1hRNXVRSzhJSndFRDFyRWp0T21aa2RtR3BNYjNFX3hjdHBwR1NvQVVr?oc=5",
-   "date": "Sat, 12 Dec 2026 10:17:02 GMT",
-   "vu_le": "2026-12-13T02:50:37.489447+00:00"
   }
  ],
  "erreurs": []

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44402.8 EUR, jour 0.5 %, mois -31.31 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44445.33 EUR, jour 0.59 %, mois -31.29 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,7 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] After Nvidia, short-seller sets sights on AppLovin - Ink.com
 - [Intelligence artificielle] Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3 - Tom's Hardware
 - [Résultats d'entreprises] Take-Two Stock Prediction: Can GTA 6 Push TTWO Above $250 Again? - TradingKey
 - [Pays émergents] Broader indices extend winning streak but underperform benchmarks; Swiggy surges over 20% - Moneycontrol.com
@@ -461,4 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Le Canada et l'Inde scellent leur réconciliation avec un accord de libre-échange - Bourse Direct
 - [Intelligence artificielle] AI Stocks Take a Beating, but Foreign Media Singles Out TSMC: A 14.5x P/E Is Too Cheap to Ignore - BigGo Finance
 - [Petites valeurs en croissance] Vipshop: An Undervalued Retail Business With Hidden Real Estate Value (NYSE:VIPS) - Seeking Alpha
-- [Petites valeurs en croissance] SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026
+- [Petites valeurs en croissance] SpaceX's 4.3-Gigawa
