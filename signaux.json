@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T18:50:36.304322+00:00",
+ "mis_a_jour": "2026-12-13T19:00:37.025363+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44570.1,
+   "prix": 44513.36,
    "devise": "EUR",
-   "jour_pct": 0.88,
-   "mois_pct": -31.05,
-   "volume": 79.26311271,
+   "jour_pct": 0.75,
+   "mois_pct": -31.14,
+   "volume": 80.32414794,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSVNPeEJXYTFnUU1WRW1PNTUzS1VncTFSdmhxOXVnR2xMSDNDSjVFVzFWOHRDODAwS2FTRFBQUGhqQTdMZDJ5UlBfTlkyTGlPLV9la3RxNkZzZExZbVVLbENHVkpWUm9rQzZKa0l0N2YtRGJtelBoc2RhVEZmQUtVc2hhSmpMRUphREwwX2dDSEw3QVJEWVh0RTIzRGxuSVF2ZnlQdGNHMA?oc=5",
+   "date": "Sun, 13 Dec 2026 02:57:00 GMT",
+   "vu_le": "2026-12-13T19:00:37.025363+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US Senate may summon Rubio, Bessent over Nvidia chip scandal - Anadolu Ajansı",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1A5X0wtU1B0R3BPMjlDY2NST0pYNENPaC1haDI2VGQ4cV9KdldGVXluTm9MUC1MYndaUmFwMDlMY1ZHZ3g3VFNBeUM1cnVKaGtLbllIUWtjX1hKSGx4QlBDTVVyR0FteUI1TjQwRlQxLVFXeEtTMnNVcEJtSGllaXZPSGlXeGdrY09PbUpDYnJVNVJrYTRNLVhQNmdCUHM?oc=5",
+   "date": "Sun, 13 Dec 2026 15:53:14 GMT",
+   "vu_le": "2026-12-13T19:00:37.025363+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "No rival signed, but Perion's board says one could still beat $11.70, and the Dec. 31 vote stays on the calendar - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb013ak1pTzJDNnNMWkp2S09qblVGdmR6bTFmMl8zX0JnREF4Uk5OQ3MzNTB2c0hhVlRmdzA2NlA1aHdCV2xrb3FKM1MtSEVob2FWdHY4MDdnV2gyZzVHaWJ4T1F0dllvUW9TNklVVmZHdnFIY24zUGlNNDhNNXFWQVBVRGVTazJyUkV3bmd0dU41R241WE8xTVQ3d1Z4a011VmZxSlQ3MllrbHhvSkJvM1RqMXFYb2dFT1R5c3BmWXkydjd2ak1sYw?oc=5",
+   "date": "Sun, 13 Dec 2026 11:08:56 GMT",
+   "vu_le": "2026-12-13T19:00:37.025363+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Perion (PERI) Closes Go-Shop Window on $11.70 Cash Affle Merger Deal - GuruFocus",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWGhzRzNyQnE2RjBaWGJTVVVRR3RUU1hMeTB2dFZxREszVlJPOGdoaEhTd196X2FRTmlLSExjQkt0ZmFldHZPUjgzSjlIT3lmanFEX2VFZlA0eVdTbTYwcS1iS2tZS2dyY0g2aWN1eTU5OE9yeDE1Z0ZKV1FHejdudnVfUHZ1VXlYMVl0UzlUX1MwTFdFZllMakIwN0EyZ0Q0NHo2VQ?oc=5",
+   "date": "Sun, 13 Dec 2026 18:53:32 GMT",
+   "vu_le": "2026-12-13T19:00:37.025363+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Former White House AI Chief Accuses Anthropic of \"Regulatory Capture\" in Washington, Open-Source Ecosystem Faces Siege - BigGo Finance",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOckJ3TmdsOEdQcWQ5ek0zaDRZWVdpRVpQMFJsbVgxSm1LMFR2eUNaN2FUQnEwa195RGZxVUk3M2F5dG5QeWNqZVhDTWhJRnVvTWxWSWtZSVRxT29BXzhvbWlTS3FUV0JFU211bFgzOW9CWWlhd3hZaTNnUXhOcXJwRVVNVENIUldDd2lqMlg5QmljV2lwNm5PQVg4Rm41LUlJV1hWNWZVOU5YQ01IV0tReURaa2YyUjFHYzM5c3JwVzV2ZG9oeWJwVWxaVHVyZW9DUEHSAdcBQVVfeXFMTWgwY3hyYjNfVENSRk45aFc4RTBYOUo4V3lyYk9hZ2lxUTFTam5DRzM2aFpOYWNmOGVucFY5d3Vzak1oYURpcmo5bF9vZUpIZ1F2U3doMlFveWdlb1VfWmtMa1hLcWQ4UDQ1dzl6UkV6YjFmTnp6YmxaMFJwd09KWFpKdlpyaEFiWk56d1l1WWxnU0NWTHdRcEpZdWNkNnJNSXVHMXpfM0I0aGNUTzVGSkM4c0N1QkJZM1hUYkd6ajNhal9OUHhlSDBvUWlrOTFOMDliV2ZFb1k?oc=5",
    "date": "Sun, 13 Dec 2026 06:45:01 GMT",
    "vu_le": "2026-12-13T07:00:40.916248+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Leonardo DRS, Inc. (DRS) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoRTVnMjlFYVp2V1cwaEE4R2lSVUVxTUdnakhIQzA0TGI1TUlVU0dWWHVkNU5WZ1JLMU5pT2hVem13bGt0WndtaEZYdS0yZHhpdVlpS1I4TQ?oc=5",
-   "date": "Sat, 12 Dec 2026 18:49:15 GMT",
-   "vu_le": "2026-12-13T07:00:40.916248+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Applied Aerospace & Defense, Inc. (AADX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DZVo1d3Y1Zi1MUjdVNWlEajJPNzRPNUZ2WEFSczNyREtVVFhZblZKTFJDZkJPaExhOVBxR2gwblo1UnUxbWZYTEZqVlpmV3dYdlE?oc=5",
-   "date": "Sun, 13 Dec 2026 00:37:39 GMT",
-   "vu_le": "2026-12-13T07:00:40.916248+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "QDVO: 3 Strong Reasons For A Positive 2027 - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVZXRjBNeFlxLWxkMG5IUkppWXFRQ01fWmVTZkZNNUczM2Jsc0Ftb3RvdlQyTE5xRGxfZUVLSFdVamVQZmo3X1hkUFRmdHN1Z01qbGFNUlFGOGg0TTFkUDJwU3ozRXZqdENBYUszRVk5UThMa1pBNU1ObVV2QkJxWlpOZ0Y0UVNfWURBOXVZSVlZUF9Jc3lFeUZROHFSS3ZpeU9yQ0pjOVF0Z1k?oc=5",
-   "date": "Sun, 13 Dec 2026 06:13:58 GMT",
-   "vu_le": "2026-12-13T07:00:40.916248+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaW9Zb3FtRU1mTFJwR0c5UGtaTmcwb0ktQXlrb3NXYjNLZm9TNEFNcW1vaWJVa2otVElCcmlJZmhJbmZnN2R0OFJkOEFlTHFENkJXUlpTZGdNUlFlaTE2enREVk9aU2MzVUNLaF9hejBfcnkySEZ4SjRBX0trUTZnMVZFR2JHS0RVYUJFandUZFNxRDkybnNGTTQzSjBoVTB3U1UzYTVIMFd3MlhnS2pkRHpWRU1wQ3lNMlZDT0VHcXgyb05QNllpMy1Ld28wZlZrbXM1Zg?oc=5",
-   "date": "Sat, 12 Dec 2026 16:44:24 GMT",
-   "vu_le": "2026-12-13T06:50:35.435833+00:00"
   }
  ],
  "erreurs": []
