@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T07:40:41.399000+00:00",
+ "mis_a_jour": "2026-12-13T07:50:41.068520+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45072,
+   "prix": 45111.54,
    "devise": "EUR",
-   "jour_pct": 2.01,
-   "mois_pct": -30.27,
-   "volume": 27.89215598,
+   "jour_pct": 2.1,
+   "mois_pct": -30.21,
+   "volume": 30.3084991,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "\"Automobile européenne : le plan de survie des constructeurs - Sud Radio",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSGw4NUl6X0FDYUdfazlpTmZ4WmRXZFJBV0xHZE5VTm1RRmhPWi02Mk5HbVZBSE8tZmQ1WUJMakVJLUE3Qm5YcjUwLXl6Zk9kUlM4Mlp4MDhQQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 07:46:00 GMT",
+   "vu_le": "2026-12-13T07:50:41.068520+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "India's $814 billion stock market comeback faces fresh tests in 2027 - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjBqaUZPNFpST2t2ZGJaZVJsV2p0d3FIM3BiM05lalZPRWQ4VTlJc3J5UURQUklOc0VtZnVWNUFVWklsRE41b3ptRVpVa1NLaEd2dVRCQ0pBOTl3UTk1TUNCWEhqVURRRnpzTDEzMUFlSkpMWTlLNTU2NGJTTC1zRlZoNHBtREdJNk5memNqMF9zd3A2Mlp4cmF2YkY1eE5PNHQwdHVia1hsRGdxY2NuWTNJQkFWUkx4cThkZm9PdWplWWh5bzJ3ODBkTE8teHZDV0tfVtIB1AFBVV95cUxOVjBqaUZPNFpST2t2ZGJaZVJsV2p0d3FIM3BiM05lalZPRWQ4VTlJc3J5UURQUklOc0VtZnVWNUFVWklsRE41b3ptRVpVa1NLaEd2dVRCQ0pBOTl3UTk1TUNCWEhqVURRRnpzTDEzMUFlSkpMWTlLNTU2NGJTTC1zRlZoNHBtREdJNk5memNqMF9zd3A2Mlp4cmF2YkY1eE5PNHQwdHVia1hsRGdxY2NuWTNJQkFWUkx4cThkZm9PdWplWWh5bzJ3ODBkTE8teHZDV0tfVg?oc=5",
+   "date": "Sun, 13 Dec 2026 04:59:44 GMT",
+   "vu_le": "2026-12-13T07:50:41.068520+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap By Investing.com - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRnJ6MDhPcUp3eXRDT3Yza2xyOXdYMExFVDVZUUZmZFU4d21QTUdPMGNwUGY0eldScmJjUWFyekJWMkVsclYybHdBS3ZPM2daa1Y1WGROOHhBTElVWVp0WUhiT080VDR6czYxei1qcmtwOFVSSHQ2TkphYXNUcXh0V1BRWVRrUV8xWkx0ZFRlaTQwcmdQS0JMWTZQb2I5MjdFOC1MTGZYaTZvanlNVkxESGE5bkg4VEtkX0poNDZHU2JiZw?oc=5",
+   "date": "Sun, 13 Dec 2026 07:41:15 GMT",
+   "vu_le": "2026-12-13T07:50:41.068520+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "SpaceX, Anthropic, or Nvidia: Which Is the Best Artificial Intelligence (AI) Stock to Buy for 2027? - The Motley Fool",
@@ -6489,30 +6510,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbGZoRVVDWEYyYWtjTzgtcWVlYXEtM3J4WVRfaUlUaGxSWlhnc1NxYXl5SGRSQURqdUVIajRrNVdtWXlHUHhzdFd5c0dza3lwX2hPVl82aGJtYnUyV3ZEMWk5ZU9WbW1zVWI0TkoyY2d6Q21NRXN0Rm5tbC1WbjBtSWhCWmVmRHJkWk9tWlFOM0lvR2IzRm5LeGpsclZyQWxVRDIxUm04STBsSjFfS085ZFBJcUduMF83cTVzcGlBYmI2NjgtMFE2RW5xZXliekZKZl9qWFgzTDB0MTQ3RnpGVWZUWQ?oc=5",
    "date": "Sat, 12 Dec 2026 06:56:20 GMT",
    "vu_le": "2026-12-12T18:10:36.676398+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "BNY to sell Russian receipt shares; JPMorgan deals point to steep discounts - IntelliNews",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVGdfM01LWnRwVEdCWVhDMTB3UWdnSFM1UFVHYXlMdllMNkFHMHFrb2ZFYjlhUWI2anZVMnQ5dHl1al9uQnR0eU1hWGdsejJYaHNTVnlrQWItS0VtTWNtMlFhT0xNNm56WEhSSktFYTY2cnh0d2FYS0g4U0hvcGRfLXVrVmZ2ek5zT0l2VWxiTTZPT3VQNGEyODhXaXhMbzNEVkFCTG5B?oc=5",
-   "date": "Sat, 12 Dec 2026 11:34:04 GMT",
-   "vu_le": "2026-12-12T18:10:36.676398+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Global X Defense Tech ETF (SHLD) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50OWRhV21qajR4T0RpdzRMU1lMV0RMWVlidHlCZDJqODJjY0wtTlBqbUhwdDN3UlNrQU0tN3QzdjYtSGlmTEpZcEFMWk1TbTVNMXc?oc=5",
-   "date": "Sat, 12 Dec 2026 10:55:45 GMT",
-   "vu_le": "2026-12-12T18:10:36.676398+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Cybersecurity Stocks to Buy Now for an Era of Post-Quantum Cryptography - Barchart.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLWx2UHJERzF4cm5XX2VlSS1TNzFCajF1TEFKLVg2Mjdra2c5dkdRTDZ6R0JIZXJaOHlIOFZZaTA3eUduQTA2N2MwczR3bWljQW9EcVJRNWZnZUFGN1hkWlZ1bHVYWFAtcG10c1Y5ZnI1amd6clpZODhBRV95aWticjN3Z0ctSlVnX0ZLNzl4ZW1neDZ4SVhtMy1McUJvZkxYVEw4anQyVkFiN21WeS14S2tOWnY4Vy1r?oc=5",
-   "date": "Sat, 12 Dec 2026 17:00:02 GMT",
-   "vu_le": "2026-12-12T18:10:36.676398+00:00"
   }
  ],
  "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
  ]
 }
