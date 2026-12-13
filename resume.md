@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44262.48 EUR, jour 0.18 %, mois -31.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44290.73 EUR, jour 0.24 %, mois -31.49 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,18 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] OpenAI eyes early 2027 IPO after rival Anthropic's public debut - China Labour Bulletin
+- [Anthropic (FR)] Anthropic Is Near Its High. Rosenblatt Sees Another 19% - TIKR.com
+- [Anthropic (FR)] Anthropic : Luke Hallard refuse encore d’acheter l’action - Brief IA
+- [Marchés mondiaux] Wall Street’s Bitcoin ETF Holdings Hit Record High Before December’s Brutal Selloff: Report - Stocktwits
+- [Marchés mondiaux] Ahead of Market: 10 things that will decide stock market action on Monday - The Economic Times
+- [Bourse de Paris et Europe] La Miss Nord-Pas-de-Calais Shana Mendes devient, à 19 ans, Miss France 2027 - Bourse Direct
+- [Intelligence artificielle] Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond) - The Globe and Mail
+- [Pays émergents] META_TITLE_QUOTE - Yahoo Finance
+- [Pays émergents] FTSE JPN-PUBLISHING (WIJPN5557.FGI) charts, data and news - Yahoo Finance Australia
+- [Pays émergents] Infineon Technologies (XTRA:IFX) Backs A Silicon Carbide Wafer Plant In India - Simply Wall St
+- [Crypto] Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail
+- [Crypto] Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying. - The Motley Fool
 - [Marchés mondiaux] Market Weekend Recap: Fed Rate Hike, Nasdaq Selloff, AI Risks And Debt Warnings - Benzinga
 - [Banques centrales et taux] La BCE relèvera le taux de dépôt à 2,75 % ce jeudi, selon le consensus des analystes - Demócrata
 - [Rachats et fusions] Perion Announces Expiration of “Go-Shop” Period Under Merger Agreement with Affle - Quantisnow
@@ -449,16 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Amdocs (DOX) Stock May Still Be Undervalued On Earnings - Yahoo Finance
 - [Petites valeurs en croissance] Thomasville Bancshares (THVB) Stock May Be Below Fair Value On Strong Excess Returns - Yahoo Finance
 - [Crypto] What is Nano (XNO)? Fee-free crypto transfers explained - CryptoTicker.io
-- [Pays émergents] FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end repriev - The Economic Times
-- [Anthropic] Anthropic Co-Founder Donates $2.4 Billion in Stock to 20 Million U.S. Children - 조선일보
-- [Anthropic] OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me. - The Motley Fool
-- [Pays émergents] India-Canada CEPA to open new markets, boost MSMEs and investment ties: PM Modi - Moneycontrol.com
-- [Anthropic] Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail
-- [Anthropic (FR)] Un rebond fragilisé - Bourse Direct
-- [Marchés mondiaux] Asian stocks advance after Nvidia and other AI stocks drag Wall St lower - 朝日新聞
-- [Banques centrales et taux] Les responsables de la Fed restent préoccupés par l'inflation et envisagent de relever les taux d'intérêt deux à trois fois de plus. - Vietnam.vn
-- [Chine et Asie] Wong Luen Hei Net Worth: $1.7 billion (December 2026) - CEOWORLD magazine
-- [Pays émergents] Indian Unicorn Tracker: Funding, Investors, Revenue And More - Inc42
-- [Anthropic] Futures: After Ugly Week, Oracle And Micron Due - Investor's Business Daily
-- [Bourse de Paris et Europe] ADP Cours Action ADP, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Euro
+- [Pays émergents] FII sell Rs 1,500 
