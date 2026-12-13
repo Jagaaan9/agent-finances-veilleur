@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44767.87 EUR, jour 1.32 %, mois -30.74 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44751.53 EUR, jour 1.29 %, mois -30.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Euro numérique : ce que l’accord européen va changer pour les banques et les commerçants - business-times.fr
+- [Chine et Asie] How China became the skyscraper capital of the world - Newsweek
+- [Intelligence artificielle] NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - TradingView
+- [Pays émergents] IFF invests $9.3 mn in Mumbai fragrance centre, targets India among its top five markets - Fortune India
+- [Crypto] SOL price on Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP Falls to $0.65 Amid Crypto Selloff - Bitcoin Foundation
+- [Crypto] XRP price at Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Burkina Faso expands Chinese-made arsenal with rocket and air-defence systems - South China Morning Post
 - [Chine et Asie] The Mirage of Chinese Trade Unionism - International Viewpoint
 - [Pays émergents] India allows duty-free raw sugar imports until July 2027 - www.marketscreener.com
@@ -453,10 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Crypto : Arthur Hayes renforce ses positions sur 4 altcoins - TradingView
 - [Crypto] XRP price at Dec 13, 2026 at 12am EST Crypto Prediction Market - Robinhood
 - [Crypto] HYPE price on Dec 13, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Intelligence artificielle] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Globe and Mail
-- [Marchés mondiaux] RBC Capital Sticks to Its Hold Rating for McDonald’s (MCD) - The Globe and Mail
-- [Crypto] Bitcoin Whales Stay Active Below $50,000, but Are They Buying? - TradingView
-- [Banques centrales et taux] Le prix de l'or se redresse mais il est toujours difficile de percer - Laodong.vn
-- [Défense, énergie, matières premières] CAE Stock And 2 Aviation Plays Tied To Canada India Trade Changes - Yahoo Finance
-- [Anthropic] Ex-OpenAI, Ex-Anthropic Safety Staff Join Encode to Lobby for AI Bills - AI Weekly
-- [Banques centrales et taux] Le prix des lingots d'or SJC a chuté de 2 millions de VN
+- [Intelligence ar

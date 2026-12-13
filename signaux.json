@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T09:00:35.797090+00:00",
+ "mis_a_jour": "2026-12-13T09:10:36.635776+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44767.87,
+   "prix": 44751.53,
    "devise": "EUR",
-   "jour_pct": 1.32,
-   "mois_pct": -30.74,
-   "volume": 35.09986102,
+   "jour_pct": 1.29,
+   "mois_pct": -30.77,
+   "volume": 36.08789592,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,55 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Euro numérique : ce que l’accord européen va changer pour les banques et les commerçants - business-times.fr",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV21XUVJqNnZQN1FrbkhBNVktaU00Zk9sLVAzeHFPQ2hkWHloS2JSdGhtTXdkWUQ5QWt3dGFlczIxd2hfLTNXWlBtNy0ySXBTQ3FRV2ZNN2U5TVpDMjFSS213TjJVTjMwcEd6XzA1dlpySUdXQ3pTV2gzREpzcHBlVm5Cdw?oc=5",
+   "date": "Sun, 13 Dec 2026 09:07:00 GMT",
+   "vu_le": "2026-12-13T09:10:36.635776+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "How China became the skyscraper capital of the world - Newsweek",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLXcwRXA0ZDZOWm1rSDJia2JnWEdtaUxaYjR1TUVWbFZHQWZPNnkzVF9JcTZIRkZqX3E4ZVRVV3NxQkZHb2JoaTFqRHVHTm04dGVxT3NHU0Nua0FIbTdwR2s1MEwxNjJ2UXM4SzlaakdZRjdwR1BHLTBTcU9BNi1UbHF3?oc=5",
+   "date": "Sun, 13 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-13T09:10:36.635776+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcUtYZmNpMTdaZ2V5QVRmRXloRFFCT2gwT1U3SzMxaG5RamV5WXBYSHlLdWR4NTZjcl84aUxUQnQyWjU0dkZyQWJXRzdOZWN4Ujh5WkVqbHdlU2RTLXQ1V1RDandPenhTbzBfZUlrbTViZTFkbk1ZaU13VWc4N01fYmRaR3d4SnJfaHMzSlA2UG1EbVMyaTdlcFZxQ1BQeklTb3RfLWc5b2k5VWJlYXRybC1NSGUyUkVJbFhUWVFfdXpNWnJzbmMycVJoOXBycGFTZFZjQkpEcWYtWEoxQ0Q5aTFEcHBENTNI?oc=5",
+   "date": "Sun, 13 Dec 2026 08:30:50 GMT",
+   "vu_le": "2026-12-13T09:10:36.635776+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "IFF invests $9.3 mn in Mumbai fragrance centre, targets India among its top five markets - Fortune India",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObUNEOGlkTl9ZQ0hIVkFmdm9Ud1hNel95bUJXZDUtT2t0cVJyMU1ta3BFOWhlckJleDBORk0yb3gxX19CQjRBZHR6dWx5cUVxMGp3SGdKSVdGMDRMU1BPN284ejFkTWZfcUNhMDhRYTBlOGc0Rk8zSVhGSklYYTI4MXFmaUdqSDU4NDFWLVNFVFFSd2dXX094X0drQWU2bU4xTGRkSmFlMzgzbm5UcXlidXBuX21BWE16SVlFc1BybnFQNmVxLUgwbERLSdIB2AFBVV95cUxOWnN4aE1Mb0NsYmI3OWFmdVJlTWd2SHpUOVdJZTdHZTBUMlRoSXl5Smw0QXd5Y2dWLWVrckpSZGREXzhpemV3QWpxRmVqX2M1aEp3ek15WVBuOHdwa2V4by1vc1ZzUDl5dzE0UHoyWGw2SU4xOE1EM0FxS2owS3FMd0E0TE5QbG1adTh3N0txWVN6YnNQVHRMSl9mMmNUcHZIajNRRi1tSVZMVUNQMXBySVZMZ3gzYkRGNXo5WGVxME42T0JtS3JnbU8xeFl2OTBCUENkUXJ3Z2Y?oc=5",
+   "date": "Sun, 13 Dec 2026 09:03:04 GMT",
+   "vu_le": "2026-12-13T09:10:36.635776+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWnJOenEyVlhZUmNaY0hwYk1qTWZMLUdNa2dqRW1yWnpqczBmeHptNHF1YWFYR08tZVJFeWVCQ1hSMjhETHRNLVVrRWtFbE1YNHRHTHI1TlZZXzBkaDI1cHJjUkhnM2VGQjY2X3lKckVvaFZyS3JEWEN0WWtxWDlobmNsSjZSSEhCR0o4aEhwUFo4N2Z5TXM2LTlNS1JLNUlvRkhPYjI1OUZ1V3E4Z1E?oc=5",
+   "date": "Sun, 13 Dec 2026 09:07:10 GMT",
+   "vu_le": "2026-12-13T09:10:36.635776+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP Falls to $0.65 Amid Crypto Selloff - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVjR4LV9jbVV3MXdhQW83YzR1bE5xejUxWWtqUmNyNVlDeVAwekQwbC1BR1FLbF93SzBGNDJXRzNsN002U3ZWZnB5bGwtRVlVcFdiNUt4eWVJajNoejFVb0EtZTh5UjlpdEdVMkpfNTRXelN0amZ0MWRhM0hFTlpQQTF5bWN1Qk5XcFVweWh3bExLTzhteTdIXy1uNFhMQm01Z1hMUUd2em5lcmVTTFhKRQ?oc=5",
+   "date": "Sun, 13 Dec 2026 09:04:31 GMT",
+   "vu_le": "2026-12-13T09:10:36.635776+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVndac1plaGxzTUpFN1N6Uk42MEhXWEZBa0twNHU3YjA2a200Yy16Vm5IRHQ3eUxfdThPZUg2aXBpR1lzNGs0aHdVcXVHWjkzZXJtYlR4OXYySlNkQ2FsUEJrcTRUNi1qZk9kTjV4VjlWdnFFQnpKMmtHWUJJVGVtWHJsaE5jZzV4QVdKY25iaTNqb25XcjB2VENYdy0yMkdBODJMSmRtSFpNN2pIT0E?oc=5",
+   "date": "Sun, 13 Dec 2026 09:03:10 GMT",
+   "vu_le": "2026-12-13T09:10:36.635776+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Burkina Faso expands Chinese-made arsenal with rocket and air-defence systems - South China Morning Post",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU2dDOWV2M1AtTjhzWWpVTHI4V2VZb0tqUVVmcWNXb1FUeU1Vd0hrX3hiblBDcUR2TUxqTmlKX3hZOVJCTktDZWhFcGI3eWJmQ19YNy1VUE9LZmhBMHZHU0VLM1dOQzBvbnlGWkw1anE4clRlTkplTDNIbFVkQXRrYTdOMzhSWHBRZFdqWU55czU0RWUyX0FhZXRiOEx4Yk9zS1Q4RjVjdEdKbzRVdEFQaW8xcGtUWkM4RUNQb1VpNDIweGtNeFdfVNIByAFBVV95cUxOU2dDOWV2M1AtTjhzWWpVTHI4V2VZb0tqUVVmcWNXb1FUeU1Vd0hrX3hiblBDcUR2TUxqTmlKX3hZOVJCTktDZWhFcGI3eWJmQ19YNy1VUE9LZmhBMHZHU0VLM1dOQzBvbnlGWkw1anE4clRlTkplTDNIbFVkQXRrYTdOMzhSWHBRZFdqWU55czU0RWUyX0FhZXRiOEx4Yk9zS1Q4RjVjdEdKbzRVdEFQaW8xcGtUWkM4RUNQb1VpNDIweGtNeFdfVA?oc=5",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFVad3d0Y0JtazhROUZfZFlYWDMtdU13SnQ5ajAtQldJRkJGNmJJd2loenktaW9RcW9ZVm9jbGhPWE5SRTc3UmV5RndxRWdxR19jVGdsZ29zdTBhTHFsbGNNUHFpdDhCUW41ajRXSGZoc01pNEV2QnJydEEyVUFWRk85dGZYSjFzOW9ZQm11enhjUQ?oc=5",
    "date": "Sat, 12 Dec 2026 18:59:02 GMT",
    "vu_le": "2026-12-12T19:20:36.129314+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Unity (U) Stock Looks Hard To Call On Current Sales - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNnZzR3dUUzRBRGZaYVJtVVE1OEs0WldEVUlQOGlOcjdIcG5pNXpiUUZTNEM4MWxOc2lNOFhFUXc3eEhodHZzUlU2ZHk4VEl1aDdpdmYxSWlfa0ZGZExCWGhiZ3A3RnJla1BEbHRJN18yRmZrbjFwNkF3NEl3WkJVeVV0WE0xeXBYcVltRy1vdFN2ZGc?oc=5",
-   "date": "Sat, 12 Dec 2026 18:10:18 GMT",
-   "vu_le": "2026-12-12T19:20:36.129314+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Don d’actions Anthropic : la promesse de Tom Brown - NeoTeo",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVBQb2tJd3dVMThFN0M5X3JKcjJKR1JSWW1XWTJEVmVuNXpvZUpJS3d2aUEzRG84TzhLdHZ6SXdHSk1LZmJWeGJYcnFkYl9TVWtMd2Z6WDhyak5mdVg0aEVLTjhMYm5EMU1qb0N6TjkzMVVSTU1LTlVnQ3N6TDhRQWhJY0Y5Vjc1cVE0ZE81akpsR09yLUZuc0IzSmE?oc=5",
-   "date": "Sat, 12 Dec 2026 01:27:34 GMT",
-   "vu_le": "2026-12-12T19:10:35.947226+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Stocks This Week: Broadcom, Chewy, AVAV Rally - HDFC Sky",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd05Ra3c5RTFNUmhhVGNUUzk0TnVxalNjbVF6UEQxMVdhX3dUVWZNSTJuQlR5VU9kc1Y3VHhNOXhGRmhfVWJpSDVaaFdjQ1FGaWVfc1Y4QWJ1cnpPWkEzbWtFMTIyNkdjenJ2NmZaclRfUDlPbG85Y2ZDYTMxSkZ2RXVrUnR4ODFKX2ZRWXE3eUVXa2RMU3lFMzBWT1RoNEhZdWRUWnoybTlwNncteUpRd1hUR1hVV20xUUhaRU5qbVZiUHNxd1VMUDc3X0ptc3VSaDJBUDhpa0M2aUE5S3pLRWV6dUxFbzFFbldkeGNiYw?oc=5",
-   "date": "Sat, 12 Dec 2026 13:00:22 GMT",
-   "vu_le": "2026-12-12T19:10:35.947226+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La décision de la Fed laisse entrevoir de nouvelles baisses de taux d'intérêt : réduire le coût du capital tout en préservant l'attractivité des dépôts. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTjA3ZGpkdGRCM0N0cEpLRS11eGtJblhnQ1lQeUVQYUUzVklrcE5DSmtsN184SFRJbTZjZ2l6SUFRZDhQZjd5ZjJIY3ZMVWl5OXFmUmJYc2ZaVi1wMVhJOThQLXhRY3Zkbk94YVA0Vy1HNTNBQWhwTEw3WDJSYlpoRHBTazlOSWVLUnJPanFOcm1JNWhDQnpJNm1yblo0SnN5R0JIdHpBYlMyeU1tekxGNTJtUnVMNjVYS0RjT2l1R1ZUNklE?oc=5",
-   "date": "Sat, 12 Dec 2026 02:26:27 GMT",
-   "vu_le": "2026-12-12T19:10:35.947226+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours de l'or la semaine prochaine : Wall Street divisée, les investisseurs individuels prévoient toujours une hausse. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDBUTXRGOG5oenVhOWJRZkFGS3p6TW5RRHdqQ212YnlNOU9aY2FlUUtCX0wtRllMQ3BHWEFoOEtPbmUtV2M0bDk3TUFGN0tiT2V0SV9VVkdVWlhaMkN0cWh1bmc0WUwwX3pSZXNoZ2J5anFNM2E3Vk56Z3hHU0JfU2s1aV9zRkVoWFlfc0JhUmtZR2FqN1BBSnVZVQ?oc=5",
-   "date": "Sat, 12 Dec 2026 12:11:14 GMT",
-   "vu_le": "2026-12-12T19:10:35.947226+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "XPENG Establishes Hong Kong R&D Centre for Physical AI Research, Poised to Be Its Largest International R&D Centre and to Accelerate Global Strategy - CleanTechnica",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZXhvTG51amJFS3RYNGdlOFByOEN1MGJnOTBKVjdmSno4N0tjS2ltemxGdUZCRFZTcHFqa1JPU28za05DOU5yTTNIRUIyTEJWbElpMHlJT3VyUHpneUlFMUNiVVZxUzFuTmhyaDc4a253MDVpTWozQ1EtcnpVcGhvc3ZQTUx4MlJQTlVfNjdseXhibXRPRGJpb1YydUdFVUZYNEd4bTExaFVsSHhoSkFMQXUzOXpZT0hXRzdCR3dlYnNvUzZJSjAyZGtoa21ha0Z1QkdYdHltTEhoYnM0VXozc0U0Q0VubG53eE1qNlMxcUNCS0xxTjN0QlpuS0ZzbDVRTWRPaFU0XzFaSWloVjk4Vw?oc=5",
-   "date": "Sat, 12 Dec 2026 04:51:57 GMT",
-   "vu_le": "2026-12-12T19:10:35.947226+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Oakland Arena Sale Draws Potential Bidding Fight Between Legends, OVG - TicketNews",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTUJFRVI1U2dtMUpfam5oTVRiR3QxNDVCUG1iMXNIOWQyNHV0Rmo4OEttUnZiQV9tYW1kM3NEZkhzQlladS13bEVkMllXMFo5OS1laGVYdzNvTVBmR1JfNmRLM1FOeHB3RDU1alpxLXpvMXZxSHZwa0JvTmRIRW14SXR5RmxETTY1ZmM5MA?oc=5",
-   "date": "Fri, 11 Dec 2026 20:47:11 GMT",
-   "vu_le": "2026-12-12T19:10:35.947226+00:00"
   }
  ],
  "erreurs": []
