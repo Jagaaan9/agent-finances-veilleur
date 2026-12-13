@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T10:00:38.691073+00:00",
+ "mis_a_jour": "2026-12-13T10:10:37.130239+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44721.33,
+   "prix": 44507.51,
    "devise": "EUR",
-   "jour_pct": 1.22,
-   "mois_pct": -30.81,
-   "volume": 37.67859068,
+   "jour_pct": 0.74,
+   "mois_pct": -31.15,
+   "volume": 39.93161124,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic Is Near Its High. Rosenblatt Sees Another 19% - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLVZDcGpJZzV2NEtkVFhxeUpDbGtaZUMyRW5qVDhqRENvSWd5c2FYNkhMOE5UTWd3MlVJdHhwOGkzNURUN296UEItaHNxbHFlT2VUTmtTM3dzcnJmb3NKWHBJYjZidXFub011RUdMXzJoNWFTeWtrZkI3dTFQZ2lNRWp0Tlh0bmprQWpF?oc=5",
+   "date": "Sun, 13 Dec 2026 10:08:28 GMT",
+   "vu_le": "2026-12-13T10:10:37.130239+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Nvidia en 2026, qui la dirige, quelles puces elle vend et ce qu'elle pèse en Bourse - Pasquale Pillitteri",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQV2dUTmRYZ0RYSW55VUNYNzAyeDQ5UXpROFBJYnR5eF9XeVJDZkVXQTdhTU5meTkzWkE0ZlJkY3dpaDBlLV9hLTZMTEgxSWJLMFJEQTE0MS1rZDRFcU9TaTIyb19mSm5aVUZTYkhWaXBYTUF6cHI0anNnZE5IX0p2MlRqdDV2VTdEc1RXa0xFZ2NhYUNzUGc?oc=5",
+   "date": "Sun, 13 Dec 2026 10:08:39 GMT",
+   "vu_le": "2026-12-13T10:10:37.130239+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE relèvera le taux de dépôt à 2,75 % ce jeudi, selon le consensus des analystes - Demócrata",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVzRrb1VtNy1sSU4wTVpXaHAtdG10cXdZdWJwTlVPMFhCUlpCSUExU1B4VGJfQVEwX2R6NFV5WGZLdkdhc09iWEtTUDVIemtOSlVoaE1odTBlcDVpeFZwLWNab1hZMDBLX2tvMHpSTmc2NHZQLUotRXo1OGxGRDcwMlNWSHQ0OF9qZy1ZaWNMekxJR1g1eDcwc1VTR2Zmb2h4a3BKM3JZcnNDZE90WnhZNElJeG05Sk0waXow0gHAAUFVX3lxTFB2dmJBODF1WktWeW1DbDJUTFNOV08zRXJNZGxYcEt2NktoNlZJNW8tS0dmRlg4VHFKNHpKeHh3OVh0Yy1hZ3U0U05tdThTa25Sb29vSlczYjZvNkZfOXJ2cW8tSmt6TEpTTVhIVG5XdUhYMXpQNlpMbXJJRUFOZEtqRE5MUWRJbnRRaWZSNnlGN282VmJ4dXBSSXNIZlpLVUZyQkZKLVhhSkZIc3QwT3lmUVhXcDlseWhQZlFzVGM5aA?oc=5",
+   "date": "Sun, 13 Dec 2026 09:58:31 GMT",
+   "vu_le": "2026-12-13T10:10:37.130239+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100 - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTRQZEVBYzJNekhNS2NEYThtTnBoNEJCcWRZTS1SSFVXYnVfNjdpNndfd2xrWklfM2JvakdWTUdQNjdWaVFDaHl3bEo5WnpwUWZZQWlwdUpfUTZqbUR4R1hHdDhhLVowZU5IYnllc3ZkVTBHcDhGbzg0SERudlh6TVlNc3JPb2FjdkNjNFo1SmkzMFZHcmk0d1A5OERwMlFFeVhrQ1RuSVJVMmd1U3E1Z0toZWN6RWE2c1NkeU9ZejM5cGhJV0pxSg?oc=5",
+   "date": "Sat, 12 Dec 2026 18:25:03 GMT",
+   "vu_le": "2026-12-13T10:10:37.130239+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Markets Show Resilience Amid Global Pressure and US Rate Hike - India News Network",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT0lWY19hb1Q5WUJEcVI0QXNTMEp2VEhQeUt6MDNjV3YtUFNXUVNtN2ZFUlpyS3V3TFEzdXRzbHdNYW1VeG9VMV9Hdjl4RXQwMFlsT210dWVGUkN3dE1seGFPMUdvUGlJYXFqQTNzZnZCc1hwRlpIdEpqaGtHUFE2TkR3Y0dZU214N2FUdkl6Y1duTVlLNVZiamVWVjZCcEFYT3lUN0t6M25qdjg5b3c?oc=5",
+   "date": "Sun, 13 Dec 2026 10:01:35 GMT",
+   "vu_le": "2026-12-13T10:10:37.130239+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Dalal Street Week Ahead: Inflation data, FII activity among other key factors to watch - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZ09WcElHV1BSZWpzUFZObG9OaXdicDA0Vnk3bGpXTTNScXdLNnNqNHhtR21ZbkljZHJzTWtfUDloam5GSWdDQW9Sc1YwOHM2RzItTXhhcmYyOFdISHJQaTd6Z2ROelJkMms3OU1tOE5RVkFwLURzZlNpZDVEUUoyRndzaHY5SHBRWlVwZF9ldjR4b0dNb1ppb24tQW56WkZEVzczVXpsbThIRFNXV3pJWDVkeG5GZWR6ZHF6cHRVaERIVTE4STljV2tlWk1aaVJxVEVDVGdET01ncjFlZ1ZZak5Dc9IB6AFBVV95cUxPVHFFWlJkd195OFdBQ3pwNkJMM3kxOWE0aDlVRFdBZzh1ZlFXMWFJRUthREVEZThrODl0NGF3MkVPV3gtZmdneTYzdUF2bDJmbVhaZWpmQ21CclNVVm9kWEVpRkZxcjl3S2l6QWVZLUJDelc3b3hyZ1NORVlkWkxYTHdPT3FOUFBYbzQ0czdNQjF3QzRzUlVDcENtelI3Z1JUb2EyVEpHMkN3bC1XS1Jrc19TclJzZ05US2lRNU9EaGFiSWk2dFlFRjVIQ3FBWVVodk8zeHUzRWxDaC15OFFmbDRNbXk1OWt3?oc=5",
+   "date": "Sun, 13 Dec 2026 09:58:00 GMT",
+   "vu_le": "2026-12-13T10:10:37.130239+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWldFNU5aUGRRNnpMdUt5UmZCampJZ0lpajZDRWdmZTVLSGZGajhiWFByY0hDS1lRdDhwSXhiTVJqdEtuRWdaZDBJSUZRZndPTlp2aGpsMDdNeG56WGdjbTBEVVB4Si1Yc2pMd09KMGV5SmVXYkdyVFpyN1lETjh4OEtEX21lZGltY3lybHpGRGNsb1I5WkUtdTU4UW9iaU55V1FSTnJB0gGyAUFVX3lxTE1oVXY0ZktQaHZSZUFkWGZHcVN1UW96eE5HS0pRYUJaUEs2RWxESFhRWF9uVmgzRE80eVFtSVhGMG9ESDY5Skg1eE16el9zYjdPWnBaYTZhYVZnQ25nbFQxbGVJdG01S282TzJNZ2ItR244dzF2OXVHUXVRbUxyZDgtVVZleWRZQW4yRVc2N2pWSC1vSHd5cVFOQjdYT1BCZ3NzN1ZQcDFJcEd6UHJPR0pXRkE?oc=5",
+   "date": "Sun, 13 Dec 2026 09:08:34 GMT",
+   "vu_le": "2026-12-13T10:10:37.130239+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Grayscale Named Key Trends and Promising Crypto Projects for 2027 - Incrypted",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRk9jNkxJMlZraXFVc2ZoZUppbjRJRUZoUUFpNWFZTmVIUlp0MmxHZVRKTGZJeTlPWXVBV1owWFhET3NuUl9xeUdDS2FIVjlIamxGSXlRVWY4TkNQUWpxUVRmRERmOF9CTV9ZQV9EbkhnLUhONkRHSnJVUWFyWW5MU3BqUDZGSEd2eG5zN3psQzhTOUN6VXc?oc=5",
+   "date": "Sun, 13 Dec 2026 10:06:15 GMT",
+   "vu_le": "2026-12-13T10:10:37.130239+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Ratings Monday, 303 Million Shares Unlock Tuesday: Anthropic's Biggest Week Since Its IPO - FinanceFeeds",
@@ -6454,62 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa1d4b21kcDN6UEg2bE5XX0VaMGZCSThJOTk2cGg4M1l6U25KelZTcHd0VV93eVJ0UUZ6Nzc3ZmhtYXpBSVZ6aTFNRy1HUEs4a05QbFNPX1dETTdWcnJ4akw0NmpDQzdoTnljYkhtMnBBbGVoNFZ6cXlkUWg5V21hWS05N0ZlSjN0am9uTnRGd1N3STh6THFxeG54QlVSOThTa1dtUEFOeFpoWlQySThxWmlwQ1JyTmU0Z21kNkxKNVRoeEVWcXFMVEJmTnJQa2FYWkoyOGZZN1pmdngyRzRQaEFEMTZrRTg?oc=5",
    "date": "Sat, 12 Dec 2026 16:44:00 GMT",
    "vu_le": "2026-12-12T19:50:37.641919+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHUzVHNJMExib2VyQ1lUdThmNUM5V1FKZmFCTUJWOEM5SXFlWUVSdXpENDlCQzVyeVNvQWczZlE2RjdpZ2NBSE5UV1IyT3hsSGg0OEZqSGF2TmhabFZGdjk5NUNGV0lpdGZJU09UQlV0TE92NzA3clV5NVJuZE9KakVZbDBleENaUWhMam94eHppMUV5VGhlYmRTd2tFWURwM0VLZFpnS3J4NUlJMDlMckY1LXR5WEFxMTBOOFNYLU8?oc=5",
-   "date": "Sat, 12 Dec 2026 16:10:24 GMT",
-   "vu_le": "2026-12-12T19:50:37.641919+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Cronos Group (TSX:CRON) Undervalued On Its Push Into Israel And Other Higher Margin Markets? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeTdRdVJnUENFUGZ3WWtvNHo3MFZjWnlxWDJlUFNpSzB3Ul9hd3RwMG4wYjN0QU1HZkJoMFo1QnZPU1JGTmVKRVVRdXc2M3NDYmc5R0huY3RZc2N3NXUtbmt5OEI2aFAxWldRWV94V2R5Yy00MkFCT1l4bzZvZEFiRGlFNllfbEQ2MXk2cS03RjROdEZBaGxNTVNFVE5kYzQ?oc=5",
-   "date": "Sat, 12 Dec 2026 18:10:42 GMT",
-   "vu_le": "2026-12-12T19:50:37.641919+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Stocks Trade Flat as US Rate Concerns Offset Relief From Lower Oil Prices - Tekedia",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUlctQzFQb3VpbTM5ZklqZTRVMURwOFI4TlhPVUNUUkp0bVM1LUlHUUNkTW54eU8wYTJabGNGTjdKeWwtOE9ObERTUmZnT2Jya2dySl9DbDI3dERFQXZycG5VRU1CTU5wM09hMHVkejBleWtLRG4yVzJkSEFqVU91TmtWU0UyLTNxSWJnWHBTamdSTFdvS1hYYXExU2dySjAyN2JDaHNWOEQ?oc=5",
-   "date": "Sat, 12 Dec 2026 07:17:49 GMT",
-   "vu_le": "2026-12-12T19:50:37.641919+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObUpQa0NLaDE3bjZKdnZQX1drVWpqcGthZmJIQkJ1T2lSV3RpYkFDRTN6Ri1UbG9PMk1la3NDNmVKb2JleWt6NjNWdHV4eUp0MTE5dl9PTWZ2T241NVk1eE9lTFBLajlMWlhTbllQUzF3RmE3YVpGbEpzaDdMenRkTkZuRFVCTlFxa0xOckd0d1F2YmgtSzlrdTdGNk5rSXNUQjNfeWwtVmZULTEteWc?oc=5",
-   "date": "Sat, 12 Dec 2026 18:08:04 GMT",
-   "vu_le": "2026-12-12T19:50:37.641919+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Is Anthropic a Millionaire-Maker Stock? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10RE1BbFVJMEQ1QVFQY1RaalpCLW5qaVJuM2hrVkFxVzJJT2hjZXVEZE1CdXB5ZGdGQ1h3ZlFVVVhTbXpLVDdCUmtLNEU5eGJZaV9Dd2VZZDZSVm9uOElQVnVIX0tFVjgxY2dNTXFON3doUms?oc=5",
-   "date": "Sat, 12 Dec 2026 10:20:00 GMT",
-   "vu_le": "2026-12-12T19:40:42.021300+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia turns landlord, renting rather than selling AI chips - Daily Times Of Bangladesh",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFJkNFNuUFlEa1R1cVZzcTRrRDliRUY5X3FVUGVubUdja25zQ1FIQWxCWFUzU1hzM3Rrd2g5aWVlY1dpYkZnSzdfTEd2alVuc3RhVHptTmNaUkJWdkZGeHpYSVZzT29TQXo0b2dleTZIazlrenRNY2hqb3ZyTEpIb2x3?oc=5",
-   "date": "Sat, 12 Dec 2026 17:20:08 GMT",
-   "vu_le": "2026-12-12T19:40:42.021300+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Affle 3i Limited Reports Competing Proposal for Perion - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2NWZDQySWhFUnZnUi10VGExSVN1cFZOSUgyRmJ1X2RaN3FsOXNzOU00QzF1RUw4aVEwM0g5RHA0Tnd2eHBEeTdPdHNXc3B2TGVZUGVUcUpYdUU5cEN4YVMyTl83dGJNeE5va2g1Z0ptUVNZT2pMN09kRDd6VDRhVE92d1RXSVpiem95bXNwSWNuaUZudmg5YW1rby00VUdYMmNvVlpSaw?oc=5",
-   "date": "Sat, 12 Dec 2026 16:25:47 GMT",
-   "vu_le": "2026-12-12T19:40:42.021300+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India stands out in GDP growth & EPS correlation: Report | Financial Express Mumbai - newspaper - Magzter",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNmI3MWRRcXNVb1FRaXhBS2prSUlKVjY2UGFOcElxaGU1Y1drbERIajgtN1pNOHZmckZUbThHU1pSeUstbDJoc0pQSnBJWUxUbkQzUmZadW9OOUE1YzRlbndrbWJvcVU3SVRPcFFQOTM2RHA2aFBOSmdrcXN3cXpWZ2FhcGJNUUdCR29ldFdxb2RQRkJ1UzdIQWhoTWtrRmRObkVaU2E1QzFhaWc2WE9rVUV4czBwMG1pVW5JLU90VjR0VWVTcnc?oc=5",
-   "date": "Sat, 12 Dec 2026 06:21:16 GMT",
-   "vu_le": "2026-12-12T19:40:42.021300+00:00"
   }
  ],
  "erreurs": []

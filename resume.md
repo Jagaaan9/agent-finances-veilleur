@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44721.33 EUR, jour 1.22 %, mois -30.81 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44507.51 EUR, jour 0.74 %, mois -31.15 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,14 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic Is Near Its High. Rosenblatt Sees Another 19% - TIKR.com
+- [Anthropic (FR)] Nvidia en 2026, qui la dirige, quelles puces elle vend et ce qu'elle pèse en Bourse - Pasquale Pillitteri
+- [Banques centrales et taux] La BCE relèvera le taux de dépôt à 2,75 % ce jeudi, selon le consensus des analystes - Demócrata
+- [Résultats d'entreprises] Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100 - TradingKey
+- [Pays émergents] Indian Markets Show Resilience Amid Global Pressure and US Rate Hike - India News Network
+- [Pays émergents] Dalal Street Week Ahead: Inflation data, FII activity among other key factors to watch - Moneycontrol.com
+- [Crypto] Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com
+- [Crypto] Grayscale Named Key Trends and Promising Crypto Projects for 2027 - Incrypted
 - [Anthropic] Ratings Monday, 303 Million Shares Unlock Tuesday: Anthropic's Biggest Week Since Its IPO - FinanceFeeds
 - [Anthropic] Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…' - Yahoo Finance
 - [Intelligence artificielle] Nvidia's Grip Wanes as Five Inference Heavyweights Rise to Reshape AI - 매일경제
@@ -453,10 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] India’s $814 billion stock market rebound faces major tests in 2027 - Investing.com India
 - [Pays émergents] Stock Market Liquidity Is Draining: What 36 Years of Data Reveal - Investing.com India
 - [Anthropic] Anthropic joins the Nasdaq 100 just one month after its IPO. - Vietnam.vn
-- [Anthropic (FR)] Le cofondateur de Skype, Jaan Tallinn, premier grand investisseur d’Anthropic, réclame l’arrêt de l’entraînement des IA et reconnaît l’échec de son pari - Martin Cid Magazine
-- [Bourse de Paris et Europe] actualites Orange CALL 9.6 01/27 (100) (FT1A279.6) - Option | FREX04192495 - Cotation EURONEXT PARIS MONEP - Bourse Direct
-- [Banques centrales et taux] Wall Street se montre prudente quant aux cours de l'or la semaine prochaine. - Vietnam.vn
-- [Banques centrales et taux] [Calendrier des marchés mondiaux — troisième semaine de décembre] Résultats d’Oracle et de Micron, décisions de taux de trois banques centrales - www.theconnectmoney.com
-- [Petites valeurs en croissance] Ryder System (R) Stock Looks Stretched After Its 300% Five Year Run - Yahoo Finance
-- [Pays émergents] India’s $814 billion stock market rebound faces major tests in 2027 - Investing.com UK
-- [Défense, éne
+- [Anthropic (FR)] Le cofondateur de Sk
