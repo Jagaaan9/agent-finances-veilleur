@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T10:50:35.632690+00:00",
+ "mis_a_jour": "2026-12-13T11:00:35.017032+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44240.68,
+   "prix": 44278.2,
    "devise": "EUR",
-   "jour_pct": 0.13,
-   "mois_pct": -31.56,
-   "volume": 41.6433486,
+   "jour_pct": 0.22,
+   "mois_pct": -31.5,
+   "volume": 42.07095547,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,27 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ODIOT SA – AUGMENTATION DE CAPITAL - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQ25jaHlha3lQYTMwSHRJbEp4QW1JbUJGQkxfZG5QTmZzNGNiZ01McU9jWWZLQXNFcVFSVXhoZVBNOUNBVHJ2NWZfM1hMMGk2Ymdfak9EYW4zUjJKTzVseHVPMHBrbno2dERIdXY1MXZSeGVYMzJMVUlweHFESm8wMmVtcnY2MklIYjlyOFhTTjMwOGZjRzZFNEFKM3ZUU3NjWlZKWFo1MkU0blpUWTVYdUpLOGZfQ1pKZTh3c2h2a1RxMUE1VUFnQTN4QWFuV0ZUTkNCcXg3WW1pdUYyUmlGb2FPVkhDcFQ1?oc=5",
+   "date": "Sun, 13 Dec 2026 06:59:00 GMT",
+   "vu_le": "2026-12-13T11:00:35.017032+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Weekly Outlook | U.S. PPI and retail sales are due! The G20 summit is being held in Miami; Oracle and Micron's earnings reports test the AI market, and U.S. stocks face the year's final \"quadruple witching\" day; the U.S. Commerce Secretary will testify on NVIDI - 富途牛牛",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONkg2ZkFxV1lrT0VvanljUFh1S3c0LXVCSi1IcjlvLXZpcEo0R3QyZkd6T2ZVRmVXNThQMDA4bWlETnRDTEZRdDIzNE1Vem8tWjcwM3FqUWxVUXhVVHB0UW14RTRyUHV1bU1JeFlBZVB6N3lldGxGUVNTdnU2SjAteVlvUTRwMXY0Y0VHNzlkWmZWZUxxTDhUeA?oc=5",
+   "date": "Sun, 13 Dec 2026 07:52:00 GMT",
+   "vu_le": "2026-12-13T11:00:35.017032+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Why scrapping late penalties hasn’t eased pressure on China’s food couriers - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObTI0cXlnbVk0aE5Sc3NranpxYzhDcXVLaGRiVGwwSFJVUkZScnhjb3A4TVNDSHIzZzh1ZFV6QUkzMHRjNGVuRm1RcmlaZlZoM0JQZXFjV0poa1JzVmVQd2J4TVJ6U3dPWXJ6cG9DR25uMDd6R1BORVdQZ0lIQi1rRTR2VDdzVnlzVmUycEVEVDA2RmNaUlgzaGNQLXlyd2JGVWF2RC1meWVndV9XZG90QXJBbkNpeEhQVlZ0YmZpSTJaSTVla2p2LU1WNXY0T2w3SGJHWFF6Qk5MbFpBQ1NFQ9IB4AFBVV95cUxObTI0cXlnbVk0aE5Sc3NranpxYzhDcXVLaGRiVGwwSFJVUkZScnhjb3A4TVNDSHIzZzh1ZFV6QUkzMHRjNGVuRm1RcmlaZlZoM0JQZXFjV0poa1JzVmVQd2J4TVJ6U3dPWXJ6cG9DR25uMDd6R1BORVdQZ0lIQi1rRTR2VDdzVnlzVmUycEVEVDA2RmNaUlgzaGNQLXlyd2JGVWF2RC1meWVndV9XZG90QXJBbkNpeEhQVlZ0YmZpSTJaSTVla2p2LU1WNXY0T2w3SGJHWFF6Qk5MbFpBQ1NFQw?oc=5",
+   "date": "Sun, 13 Dec 2026 09:00:07 GMT",
+   "vu_le": "2026-12-13T11:00:35.017032+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI? - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS0NWODlFbnhxVFNEekxDWU1RNUozamNiSE1CV2g3OFAxbmVlUlNYU1ZhdXRkTTk0Wng5dVB6U1hiOFUxaDBGWjk5S0RKUFJuNE9IWEJuajdoR2RPMERkZnJ0d2N6cGtkdDBsSGRjTHE3SmpPRjB5T3VFcVRuNHllMFItdnl5aTh1Vk16OWc2X21kYklXRDRGX1kyZw?oc=5",
@@ -6488,27 +6509,6 @@
    "titre": "Les prix du pétrole s'effondrent, ceux de l'or flambent, alors pourquoi la Fed hésite-t-elle encore à baisser les taux d'intérêt ? - Vietnam.vn",
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeFRJbDBpZExKMmRiY29UTDJRNTdPRTNiTGo4d1dWLWpzMDE1bEY0MDJzUS0yVC1RNTNqUWtJNnNvVGZJRTdGZ2t3RWl2dmhJNXFieUtTM3h0aWtPM0M1Y3Q0ekpVR3M3bktMUVhwaFRzallZR0tqVlZCNW1tR19INHdxc0ZBT3F1N0E?oc=5",
    "date": "Fri, 11 Dec 2026 23:31:07 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Goodman Group and Digital Realty seek to increase NextDC stake to 19.9% - PropNewsTime",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORmF4cDhDRExQSENXWjJiaXRvV3Flc0NQVUJVT3pCNFRaUndwVFJKTE5TOGlZYi1JMlhuTGpxNkZKZUU0QUhqQ0ROd200OVpKMmRpWlZxVDhOTzg5RTFBS0F0REZhVnR5ajhITUl4ZEg3QWtFMnhrSHZ2aklSU1VVdkN3dzB5X3l5cHVXelUtQjQ0T0VULWc2bTQ5NkJpeTZTQm9oS2UtQzRXY2hMa21UdlB3UkpkNE5JWkFPZ1ptcU8?oc=5",
-   "date": "Sat, 12 Dec 2026 20:45:19 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Details of the massive Saudi plan for a full takeover of Manchester United! - Foot-Africa.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRjJxUkQxZzZXTi0wZ1JvRFR5emtNUERSWGhuWmNjTHptMTBmR3Q5RldrQ0lobTkwSWh3QnZvZEZ2TzhtMkw4d1FWZXR1dkxydE01MDJnVVExYWZFLTE5Vy1Pams0WmhTd0pXSjhLdXBma1JsYVJVQS1DV0U2dHZmWS1LWWdBbGJBNUJMcEJJb0UzQlVnLWVXUElxaVg5Y1I2UnpRcmZKMmFKNDFsM3E2SFVPU2Jpdw?oc=5",
-   "date": "Sat, 12 Dec 2026 20:03:47 GMT",
-   "vu_le": "2026-12-12T20:50:34.937514+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Turkey moves to sell Russian S-400s to Indonesia to secure US F-35 fighter jets - Bankingnews",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOWlJWNHQyR3dvQjZYZHFNSnN3UVF5UTB5VEJ5OGJ0cDBoVjJzZ184b2ZKN29tQ1dEeTVXMkxrSU00V0RMUGlTZWZPYzNMelNKbjhESDJRbFJjekI2a0RVcUtOOENXSE5oOEZRUmhCYUl4aWtYdXpPLVZ6aVhhRWE1cGFNdnhia0R0eDRFN2hMUWdaU1piaHFBTU5UOG1HZm5XRDQ0NEptOFhLdWRsSm80Rk1OYmJRN25WaVZJbmViTVRqUW9WTlAzUG84Y2ppWGM3MUZDYkk0QXRHc3pmZWZBV2FRdjA0cGFwejd4TlV3a2xsNEto?oc=5",
-   "date": "Sat, 12 Dec 2026 15:10:46 GMT",
    "vu_le": "2026-12-12T20:50:34.937514+00:00"
   }
  ],

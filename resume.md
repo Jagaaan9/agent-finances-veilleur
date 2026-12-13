@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44240.68 EUR, jour 0.13 %, mois -31.56 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44278.2 EUR, jour 0.22 %, mois -31.5 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] ODIOT SA – AUGMENTATION DE CAPITAL - Bourse Direct
+- [Chine et Asie] Weekly Outlook | U.S. PPI and retail sales are due! The G20 summit is being held in Miami; Oracle and Micron's earnings reports test the AI market, and U.S. stocks face the year's final "quadruple witching" day; the U.S. Commerce Secretary will testify on NVIDI - 富途牛牛
+- [Chine et Asie] Why scrapping late penalties hasn’t eased pressure on China’s food couriers - South China Morning Post
 - [Anthropic] OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI? - Yahoo Finance
 - [Marchés mondiaux] SCHB: The Value Rally Is Unlikely To Last (NYSEARCA:IVE) - Seeking Alpha
 - [Crypto] Reflect pauses eHYUSD market after $9.86 million exploit - Crypto Briefing
@@ -458,9 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] La dynastie de la pierre bleue creuse pour sa sixième génération - Forbes Belgique
 - [Marchés mondiaux] Wall St week ahead: Investors look to tech earnings after bruising week - Business Standard
 - [Bourse de Paris et Europe] VALNEVA Cours Action VLA, Cotation Bourse Euronext Paris - Boursorama
-- [Chine et Asie] AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning - Bloomberg.com
-- [Chine et Asie] About 600 firms apply for AI security scans after spate of Hong Kong cyber incidents - 联合早报
-- [Pays émergents] Struggling to pay off mortgages, investors are turning to selling stocks. - Vietnam.vn
-- [Crypto] BlackRock, Fidelity to defend Bitcoin against AI, quantum threats: WSJ - Crypto Briefing
-- [Résultats d'entreprises] Intuitive Surgical (ISRG) Down 30% This Year; Can Tonight’s Q2 Earnings Reverse the Bearish Channel? - TradingKey
--
+- [Chine et Asie] AI Boom’s Biggest Leveraged ETF Bet Ends in Crash an
