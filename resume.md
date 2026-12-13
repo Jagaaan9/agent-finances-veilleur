@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44278.93 EUR, jour 0.22 %, mois -31.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44304.73 EUR, jour 0.28 %, mois -31.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,14 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Le magazine Time nomme le patron d'Anthropic, Dario Amodei, "personnalité de l'année" - Mode de vie - Société - Ahraminfo
+- [Marchés mondiaux] Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week - The Economic Times
+- [Banques centrales et taux] Ces pressions empêchent une baisse généralisée des taux d'intérêt. - Vietnam.vn
+- [Chine et Asie] Primer: Changchun High-Tech Industry (CHT HK) - Dec 2026 - Smartkarma
+- [Petites valeurs en croissance] Down 21%, here’s a high-growth UK stock to consider buying before Christmas - Yahoo Finance UK
+- [Petites valeurs en croissance] ABB (SWX:ABBN) Stock May Be 9% Undervalued Despite Grid Automation Forecasts - Yahoo Finance
+- [Crypto] HYPE price on Dec 13, 2026 at 9am EST Crypto Prediction Market - Robinhood
+- [Crypto] Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027 - The Motley Fool
 - [Anthropic (FR)] L’IA ne prendra peut-être pas le pouvoir. Nous pourrions le lui donner - Trends-Tendances
 - [Marchés mondiaux] Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - Yahoo Finance
 - [Marchés mondiaux] Near-5% Crude Oil Collapse Sends Wall Street Sharply Higher After Days Of Losses - Foreign Policy Journal
@@ -453,13 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Bitget Stock Futures: New Dividend Rules Could Squeeze Short Sellers - TradingView
 - [Pays émergents] Nifty 50 to hit 29,000? Macquarie flags two key drivers; bullish on banks, autos and power stocks - Livemint
 - [Pays émergents] Charting the global economy: Fed signals more rate hikes in 2027 - The Economic Times
-- [Défense, énergie, matières premières] Applied Aerospace & Defense, Inc. (AADX) stock price, news, quote and history - Yahoo Finance UK
-- [Intelligence artificielle] NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Yahoo Finance
-- [Banques centrales et taux] Euro numérique : ce que l’accord européen va changer pour les banques et les commerçants - business-times.fr
-- [Chine et Asie] How China became the skyscraper capital of the world - Newsweek
-- [Intelligence artificielle] NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - TradingView
-- [Pays émergents] IFF invests $9.3 mn in Mumbai fragrance centre, targets India among its top five markets - Fortune India
-- [Crypto] SOL price on Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP Falls to $0.65 Amid Crypto Selloff - Bitcoin Foundation
-- [Crypto] XRP price at Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Burkina Faso expands Ch
+- [Défense, énergie, matières premières] Applied Aerospace & Defense, Inc. (AADX) stock price, news, quote and history

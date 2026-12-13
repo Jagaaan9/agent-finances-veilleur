@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T13:10:35.652812+00:00",
+ "mis_a_jour": "2026-12-13T13:20:35.800693+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44278.93,
+   "prix": 44304.73,
    "devise": "EUR",
-   "jour_pct": 0.22,
-   "mois_pct": -31.5,
-   "volume": 50.21075779,
+   "jour_pct": 0.28,
+   "mois_pct": -31.46,
+   "volume": 51.15094172,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3713,6 +3713,62 @@
  "actualites": [
   {
    "sujet": "Anthropic (FR)",
+   "titre": "Le magazine Time nomme le patron d'Anthropic, Dario Amodei, \"personnalité de l'année\" - Mode de vie - Société - Ahraminfo",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWTFnN1ZxbkVDOGJWZ1l0X080RGNBZEJJRDduVTRSUzAyUGZVa2hJLUthNW9tZFJuZVFKLXZPVDU3ZzN6dHpwWkxTT0V4Y1BpWlcxNWttd29Dc3dZbXVLVVdYUklsam1yVHRGMzhFRHVGR0dHcDgzU2E2cE5TMDY3LXl6ZEJOMklqOUgzSnBBOVBWQmRYbExpNVphRG5tUVB2TWstZU5tWVVNZVRQQ2QxaFVONmUxVngxYmRJWUM2aUtFczY4TWgtbEhMcy1NN0tkRDNHVw?oc=5",
+   "date": "Sat, 12 Dec 2026 15:07:48 GMT",
+   "vu_le": "2026-12-13T13:20:35.800693+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQS3gwN2hTTGFqYlE5SUxtNGZJUGlSX19OOGt3dmYxUDFOcEJJdnBycnlxWnpyMnk4Y2xVNzM5TFY5b0x4TUQtY1FkaXh6Tm11Mk1XOWZ1VTQwLXVpWnJtMmp1MFpiY1Z4VU5Bd2N0SElCU2F6LURBY19jb1RtWUdpbnlzZFBPdFR0Vm5Gd1NNb0tLbUhkeUZmRjN1V1A3X2JGZDRObkluMHI4VDV5MENOMzBUZTdLb1pPQWZyQno2Zk9vRktKNGRSanRkd1prSTNwOElhaDEyM2txTEdMYmQ1d2ExdUpJNmttUXR6NUVFSnhfWl8yS2xESnB3eGVJYUdWbHNqc3RB?oc=5",
+   "date": "Sun, 13 Dec 2026 04:21:36 GMT",
+   "vu_le": "2026-12-13T13:20:35.800693+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Ces pressions empêchent une baisse généralisée des taux d'intérêt. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOERfWEpSd0p1TTFVUkl6eEpqU1dTR3o3T0FqckRBTE5wZGtwUnpVLXBMamRJTnFJOWFMaDBIY1ZPemRCUUhmNEJKRWNJOXlFX1I3ZnVYTjlKOHEtZjZ4VUVHdzBSRWJFTnh6cHRTQTlWMkNmNXIxUWJfNGJ3MXYxdWh2SQ?oc=5",
+   "date": "Sun, 13 Dec 2026 13:15:26 GMT",
+   "vu_le": "2026-12-13T13:20:35.800693+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Primer: Changchun High-Tech Industry (CHT HK) - Dec 2026 - Smartkarma",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdU83RDFMcTlTOU1iVkYyQnkxRUxqc2tiVVk2Zlh4ekR4LVVyWGJuVkNpUzZ4ZFQwUUo1bGpNaGtVMHZwSE5USU5aNzZ6TXJmZTByZ1hCUjBzTHpld05keGs4RVRiZmhLb3pBOXVPaGtZOS1YUkpMVTRRVFNjZmlwdEJDX0dENkszS2pHc2RmelVnclY3eDNhc2FTckUwUUtWdTc0WmhFWTdteTNmeE1BSUtlZnJrVDA1eWc?oc=5",
+   "date": "Sun, 13 Dec 2026 13:10:42 GMT",
+   "vu_le": "2026-12-13T13:20:35.800693+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Down 21%, here’s a high-growth UK stock to consider buying before Christmas - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBDOXl3Y1BKWXpDWXZpdkhtQTF4OXRNTzBHbTdoc1pMby1HU2J1NFpISkgtSHFJTnV4azFQR3Nzdy02dENYTU01ckk0aGQ0Y3JSTTM3Z1c5dWFqeF9VY2tiMXJXWVkzWHhTbmhZcVd5dzJVeUJrY245MnBsUQ?oc=5",
+   "date": "Sun, 13 Dec 2026 10:40:58 GMT",
+   "vu_le": "2026-12-13T13:20:35.800693+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ABB (SWX:ABBN) Stock May Be 9% Undervalued Despite Grid Automation Forecasts - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWDlMY2l2ZFh5ODVxRmVKWVdLaDJSZzJPMWJzN2dteUJCZnd6aGtJbkJEeVNHNFNTWWcxZGRUOVJvS0c3Z1l4N0tlbV9zX0szcDV3OTVOMndGdGdaYnZpb25qNTBSYldPWkN5NWNXMVp5RzBCRzh2Zmcybi0yNUttQnZKcnBJaDFadmlqcWV0TDM?oc=5",
+   "date": "Sat, 12 Dec 2026 16:11:54 GMT",
+   "vu_le": "2026-12-13T13:20:35.800693+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 13, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVHVyaWlnWXV1azlTd3FLSThUdVVuNGxPS1FiUEFCN0U4aWhvazhhSVVac2hsV2I4SVk3WjZ3eWVFalpxMGdtQWNRM1dNQzVqRnZfekcwdW5qb0pXNERBSFBMbzZhRXl3NHJRaEZXRkJWVkk0MFhMeFUwRFZXTjJfRUpfX0FWaS1ZcnNLVGo1ejF4WUZQTV9iTzB6LXR2Vzc1ZGhoZGZTNzk4ZkR0UnZ3?oc=5",
+   "date": "Sun, 13 Dec 2026 13:09:59 GMT",
+   "vu_le": "2026-12-13T13:20:35.800693+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWTJWamNPb0UxdzlQdk5ZQ0tSZTdVRk5XOFBENjlRU2pWbHNibENJZUI4VGRmbGtHS3F4S0dQMHN5MEdrZVpsUUhsd2F2cGlPQ1lPYXdvcU12S0RhZk51a2NRWmpva2I5Rlp0M2pQTmQxQkZxdXBqTkpEdkFvNjBaREFKcExPMG5SZ1pqNnU4djhjZWlzLS1OT2NtSHlrVWJlcktzMUIxUHUtZ19FSDl5aTRpNkRpVjg4TDF0ZnlsQ1RDOVE?oc=5",
+   "date": "Sun, 13 Dec 2026 13:07:01 GMT",
+   "vu_le": "2026-12-13T13:20:35.800693+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
    "titre": "L’IA ne prendra peut-être pas le pouvoir. Nous pourrions le lui donner - Trends-Tendances",
    "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92aE5JUHRMeXpjSm51aDJhUGl6c1lLTFZwdHZPVE1wbWpJNWV6TFF5dy1RX0dFVnFoakJ0b0lWUG9laE9KY0VhbmVxUDZQOXNybWlXUmlNSkNDUnNvczNHQ3h3ODlUOWUtcF9qaXdiejA?oc=5",
    "date": "Sun, 13 Dec 2026 13:00:00 GMT",
@@ -6454,62 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONDdMUndGTmlvNUVTMUJjcXpTN25RVGs5ZjhURGpzaGxsY0RVT2ZZdHVrWTRTb3VxN0hodzBrOS1MemdJNFBuMmFZYThpaGNHUXFsSWtVeFFKRHI5R2RiNWdHTFVHZ2ZjcWRFemVFby1Hcl9zdlVIMUg4OWZpb0RycFhaTXA0TWI2dWYtam1GSHdpUU1tMnVv?oc=5",
    "date": "Sat, 12 Dec 2026 16:36:31 GMT",
    "vu_le": "2026-12-12T23:50:40.764077+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "How Strong Logistics Demand Will Impact Prologis Stock Ahead Of Earnings - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd180Tm5DLTN1TXl5YTg0XzN0UXdPTG0teExOdTg3alpnWWV2V3l5SUhrLXhYOWQ0Sm0wc1c2cDlNYVRLNi1FeEdVYTZncWhLTGRYUmxpaVZOMnJwU3FUbGdRd0lzRGo3SzRIUmtqNUdJanV2TkxndC1KY1pXR2VEaG14OU5qRXF0NDhOakZvRjMzdkNZNlgzRm5QbU1zQjV4Y0phbHByOA?oc=5",
-   "date": "Sat, 12 Dec 2026 23:13:10 GMT",
-   "vu_le": "2026-12-12T23:50:40.764077+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Top 15 Low-Price Stocks In India To Buy In December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGN1MTZSOXVGTTdPYmlrSl8zMWdmNFV5RVhaVnNBQzdvM2o4MUs3WHhoZ0VzdEF1a2lUX0xYQmh0VnJTZ3RLNFplTXN1MzF0SnM0N3dNeGdsOUtYMVVsRnJwSTQ3dEhtem5wcTNMTm80QzM2b3hvck5BNUdiTFRLNld3?oc=5",
-   "date": "Sat, 12 Dec 2026 06:51:25 GMT",
-   "vu_le": "2026-12-12T23:50:40.764077+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Indian Markets Open Nearly 1% Higher; IT Stocks Lead Rally - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ2dZYlVZSzFZLUZjejg0WTBfMWFZZzljVGRvSU9qVGltSnlHa2NJYlUwTk5fTDAwdUZjcmF5cWVzV2ZIWDZoV0NoWnh1T0ZST0FLdEM1UFRaYjBITm5XQVRNWFhRU2hId01qSFZxaklXRW5mUzJaUkt3YVJianVMRE9HcFM0dl9BOWc?oc=5",
-   "date": "Sat, 12 Dec 2026 18:38:19 GMT",
-   "vu_le": "2026-12-12T23:40:42.800277+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNTlEYXpHVWFKY28yaFlDeGl1MjczQ3hKQ0ZYTW1aNXdPUExoT3BudUMyMnY2cmIzNGdUbld4ajV6eElfRFVxVzVjTUQzalczb0RuUFNTRmFpSkRUR0ZsaGpsYUJPdW5lUVJxVFJOanRkOXNKU09YS0ZTUWU2MlpjaE1BampFTDFidHVSakJoQW9HcHA3VUwtcGI2ZkRwNWVEd1VyWXdR?oc=5",
-   "date": "Sat, 12 Dec 2026 20:00:02 GMT",
-   "vu_le": "2026-12-12T23:40:42.800277+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Sun Communities (SUI) Stock Could Be 32% Undervalued On Rental Cash Flow Strength - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVE3SmVldXRvdzJnUnRBTl9oTERCVE1YUVU1ZTJfdUlCdkpKMFpnZk1haEdPZWRnS2ZQYVcxT0tGNzEzalZ5SkdoNmJaWU5ZcGl3cVcxVjZtOW4zd1pkZ1dVTUM2SDZPdkJQb2R3Y2l4d2RMT2lfTjd4TUZleXdmVjdvQVF2Q3ZFRnBwTWZ5b0hhOGVmaEduZmdZOE4?oc=5",
-   "date": "Sat, 12 Dec 2026 22:14:46 GMT",
-   "vu_le": "2026-12-12T23:40:42.800277+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes reculent sur fond de craintes liées à l’IA et aux taux - www.prudencia.media",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUjFrSk92czYyMjcyTnJDcXpMWGctZm1GR0trcGlZWUZVclJnWTFiUmtDNklNcnpJdjg2QWhndEhXNE1aTDdYd2xpc0FuM256VldkV2N4RWdDOFE5T2syZGZzMzI5Um1BcDlRV3MwY05iOVdULW41TzB2eWRHY3F1RFpQckY4ejRjQm5UTmZZUHE2WmhpRExCSE5weF8way1oZDRhWDg5VURRUlFJZXdzMkFINWZOeVZaTlp0QklCTVJGQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 00:50:07 GMT",
-   "vu_le": "2026-12-12T23:30:35.535084+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Should GameStop (GME) Stock Worry About 600 Million New Shares? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHU2emxMb1I0QzhoM2k3Z3lPYjdTR1RRQzJrMGZTVUV5VTVpUURNSHg5bF9IeDhUaGZVdVRYOVg5STVPQkxFZEVUX2pWaGdEbURHNV9Pa3RBNi1YWnN1UWx3YVJtdGxJUnJCSzhlWVJMckdPU2pzYnBkVnZvaEtjZHczT0RUR0E1N29rcTJYWmRUckFJcVBEUXdIUDlBbE1xclpHY0NnbGhjalVuRmlGOEFlZlUwVHE5dHZvc2JuQdIBxAFBVV95cUxNX1J3ZF9LTnhVSm9SVzBPdHgyZXlvdjd4YnlqNGZDWndlRlNGQnZ2S2pGQ0M4VVVXUmg5Z3pWMUdFM2JSZ3NqZWl2ZmRDWVZuTEZPLTdMdnYtU2pWYldzUDNDRjg1U1YwaXdIeVpDaGZZczhlSnlPUUVDdWE1djVyT0pPQTZIVUZKOWhFWFpGTUg4UlllVFJNdWUzeGdISWgxU3h2SXIxVjVMNWhSVWFtQlpmWTd5Um9JV2lZZHJqcVgyT2RF?oc=5",
-   "date": "Sat, 12 Dec 2026 23:12:09 GMT",
-   "vu_le": "2026-12-12T23:20:35.887529+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkdQTUZNUDhJcEE5b1FKWm5QQXYzWkk0bWJjZHdQa0oydVJtVXRCcU56X1JkNTVMeFBabEZkYUVxQm9HU1l6VzJkaDNtdFIwY3hZUUx5emdLcER2WXBpTDVtdnVlaTkwZEdKV0JUMFdzTVZ6NTNyeGJIMmtMX3o0dXIyZ1JBUm1qT29zV0I1a0JHSmJTMnptdUM5VlZtV0JwQWZYaGxDQkFoUHFSaFE?oc=5",
-   "date": "Sat, 12 Dec 2026 13:33:00 GMT",
-   "vu_le": "2026-12-12T23:10:35.128764+00:00"
   }
  ],
  "erreurs": []
