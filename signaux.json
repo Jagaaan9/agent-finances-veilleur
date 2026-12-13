@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T14:30:35.720873+00:00",
+ "mis_a_jour": "2026-12-13T14:40:35.691108+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44380.92,
+   "prix": 44450.44,
    "devise": "EUR",
-   "jour_pct": 0.45,
-   "mois_pct": -31.34,
-   "volume": 56.44605782,
+   "jour_pct": 0.61,
+   "mois_pct": -31.23,
+   "volume": 56.78891218,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic CEO Dario Amodei Thinks AI Could End Humanity: He Turns to Horses to Calm Himself - ‘It Sounds - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVEQ1YUZ6Sk5QWHdJcWdYTTdqWVNXaWVJT0JlSGNoaTR6QVF3ODNNODdabWlTc1YzSEZZcG1jVEdjZ05KdjNtY1FEQS1MWmV3d0J3eElOc1RELW9ocGZpX1hOblhoY3lxSV9jZm45cDdfcWNsMVc0NU1vZGw2VXJrdTBCOTMyUlZ1MlZRbmI5REl4bUVQdTUzY1c1T2I5WkdrVzhCU3dPRDJvS3V1b0JtcEN6UFZPN0xpLXpWNDh3WDNnY3F3RFh2eXBEaXp1NFRiNmoySFJXNmp0TUNCRVdfT1pDMHdCZEpwUUZFZEZBS3p6QXYwMG9ZRGRnTGdZOVBWVmpSU2hZaXNKSjNWdnVNazBTcEQ3RHpFTWc?oc=5",
+   "date": "Sun, 13 Dec 2026 14:30:06 GMT",
+   "vu_le": "2026-12-13T14:40:35.691108+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR3I5MkZHXzdKd2NpQjNKR21fazh3WmFONWdCNXNWZi1kTVFaQU9zSk8tb2dVZHMzWDlaUlV1SG1qbTRIZVpwQ00yVlB1aFNBVHl4bXpoc3hOMWI3cWVSYzJ0SkstcmE3WmdQakNraFY3U0FuX3JWMVZxSDhQZnpKNFlLaWd4c3ZzN3QwYVh2S0d1dDdzbWNqOGFqWFJMVURyc1UwU2JBazVVX3JhZ253aGVpZklOLVExUmpHQzJHV1NUVzlsVXBBdA?oc=5",
+   "date": "Sun, 13 Dec 2026 14:35:38 GMT",
+   "vu_le": "2026-12-13T14:40:35.691108+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That’s Great News for Alphabet - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUVFReFlFMTBaRDR5RldfVHBZcWY0eDdzVXFNcUZRYzFwLWluaEUzc1Y5U2NUemp0WEE3OTR3ZDZSdDNkdlFOeFoxNUlmdWJPS19Wc0VXVUNJUGRvVWl6TlFIa1RKNEl5T1BlakM1T0tpX0FfZkFHajZxZFdJUVp6ekZkbkg1VkRqOFpqWGNRa2NReU94Q1AtMDQ0ZnBJcFNzVGUyVmZwX2t5bUJTODNxbV83SlVRdVZYUUhPOW5R?oc=5",
+   "date": "Sun, 13 Dec 2026 14:26:15 GMT",
+   "vu_le": "2026-12-13T14:40:35.691108+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeFVsaENJTi03QlJYWEdMUFprRTJlVk4ycEcyTWZyV3huZzdHMU9Xenp2MjRVTUNYYlhuUE45bG9YWU03bzY3Q1NYQmhOUVBYbkFDbU9PbFotQ0pwZDE5WTFSS0pIdDJHTUNHM3UzYXNnT3dmVWtiMHJmLUM1WmpCNjRMWXJxcERtMjRXRlNhN3l0bWdLbnhJTXZzWEYyNGpLbS1hcXVaZklTUjd5blBQcUdkeDZxMUdRY2Q5VlBqMVNDeWZzcTlORDJab0h6bGd2TDZVWFRoZVNKZThpRjRXNmNkVzhYOXpTeTRPek5mSDJRVWhOTkhlUFllSFo5dw?oc=5",
+   "date": "Sun, 13 Dec 2026 14:25:37 GMT",
+   "vu_le": "2026-12-13T14:40:35.691108+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why the US lags Taiwan in AI chips - Modern Ghana",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwUUc2MTQ2ZmozQ2VZcDY4QjZxZmVjY1pCUW1DY1hJSFR0Mk8zQmtqSnN2ODVTd25SWnlQQ3VFS3JreXo2cWVrR3IxMWxNTG9vZHZzTE5sdlhRRXNiOGlR0gFcQVVfeXFMT0tkbU5PendJQW9kMWxOOXcwa0N4NzhwYUMwajlZQkhUUGRpMWZweUlkRHo2TmRyN0xrWVVMdVJucExsNFFPRkxPNEZ1RDhVa2UyUS00V09LeFp1ZU8?oc=5",
+   "date": "Sun, 13 Dec 2026 14:30:00 GMT",
+   "vu_le": "2026-12-13T14:40:35.691108+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Canadian Stocks Linked To Canada India Trade Changes - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXZjT21nWGxDOXVqNXRDckN6TzIyaTdfVDFTNm1SZkJxZTZWa2czQ3c2bk81bUpReHpZeWx1aHFBSWk2dER4RnFlRVFmWlJGLUlaWjBIaTQ4WUo2X3hBaWZXMnMxS2llOHlMSGhGeWExTnJvblpuZWlHS19VUkp2a3E2MVFhMDRxMHdyZWNkd2VUdkRuTzY3dlpHNVc?oc=5",
+   "date": "Sun, 13 Dec 2026 14:06:43 GMT",
+   "vu_le": "2026-12-13T14:40:35.691108+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Whales Cut Holdings by About 40,000 BTC in a Week, Ali Martinez Says - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdDZBUE5FcGV0dEZZZ2YxVUFCWHZhaVd3UWs4aF9lcTgzZm1aOTVITDBXUEY1ai1kYms0T2Y1WE5RVlEyR1M3eXdrOVVJak5iaWwwSUZITmNjNDFlWmpYRUQ5dC1CamZOMmFSU1Z0dUc1dWt4NkU0UUUwY0dpbVhFdy0wWXZaRkRnOWkyZnptcVd0Zlp4em9sVXZVSFhjRGU1dGFF?oc=5",
+   "date": "Sun, 13 Dec 2026 14:01:57 GMT",
+   "vu_le": "2026-12-13T14:40:35.691108+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia - Yahoo Finance",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOW5seHpyYXVFc1I2TzZoWkU3YWFyZWRNeFo0MnR4aDFCMVNLNnpVWkV6ZWJIVWI3TF9XT1ZOSHkyU0x1M25oUVhSYlVtOEt2RDJWeTY2eXc5UmNtci1YeVEyeUsxWXVrOEZJN1pDTUxZRm9CZjhCUkc4Q3JsdU90Sy1wWXpXYU5CbDNfQXNkWmZJaW9LNDBMSExLejMxaG1BZS1uN1VrS1l4Qmw5dnZZ?oc=5",
    "date": "Sun, 13 Dec 2026 02:06:47 GMT",
    "vu_le": "2026-12-13T02:10:41.324275+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bercy de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbFoxTU54MGl0OTU5MWg4V2ZZNDdMTGZkSlBZcEZlRFdLUlRNdUxDOUlNdlI4MXNJaGszSWdCcmFPY1c2dWlSZjdqRE1tRUJxSGthZlpSTS1kMnhDREQ4cDBJMjJjc2JDN0NvS0NrVS1KQlV4OS1lZVl0UkFydkJtcFZnV3V6eTV3U3lYM0pOUHFQNVFTWE9DOThLaXR6RnV2UTl4eGZDb1piZklKNngtd2tJbXp3SzRZMC1WT0xOLUdrRkJUTUM0ZmxsVEpsMDdmQmwtVDBLcmNNMl9ma3Q1RUk1VnNRNmFwR3Q0UUpReWx1UlU5TkpZRDBtOFVHcERxTjFTNmV1dFplVVkxY0VNek0xTE54QQ?oc=5",
-   "date": "Sat, 12 Dec 2026 17:34:00 GMT",
-   "vu_le": "2026-12-13T02:00:37.134915+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "No final Saudi nuclear power deal until Riyadh recognises Israel, US says - The Straits Times",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFVvYzhIQldpdzNyQXZITm0xOUJ3YzN2akw0REhmaVUycHVMN0V0Ym4zdGppcnVKZ2Nya0k1VFdkTjdHNVFfQ1VjRjlKYlExa1poVERKb2lEZ3ppdlU5UlM1WDdTUFlEcEo1M3ItUUxGU1BmNk5FX0k3b0RfaUpmalh2UHlFMUhnUTVSQ1FSLWxFS0tkU001QlJkZVA5WGxsYW54a1dxYWJfTGRiS1dGcmR5RjdOUVk2QjBz?oc=5",
-   "date": "Sat, 12 Dec 2026 16:49:00 GMT",
-   "vu_le": "2026-12-13T02:00:37.134915+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Paris entame octobre dans le rouge - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMkdkSl93V1RWb3JGRFhVamhLZl9NZ25xeS1WeXVaWEJ5M292a0xEVjFqNzdKZl9SYk9WVDdPMXRPeGRCTTlfczVXcW44Q2gtV3BzRHJldkxPRXo3ZHJjV09ZOExEbzFHMjgzTlc4OVhBd2kzaUpwVU9zNmNQaG03RzljcDZTY3JKYThkbWwyakh5YjBCU1FOakZwc3FfamFCUkdpQlpCOGVDYTBmVmpfMTdmMDFibGlkXzkxZldQRmhlYUFzY1hORFE4Y20xejZaR19MSlBqQVg3N21ZNEg1cFJMeTc?oc=5",
-   "date": "Sat, 12 Dec 2026 19:19:38 GMT",
-   "vu_le": "2026-12-13T01:50:35.232501+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "BNP PARIBAS Cours Action BNP, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uYlMtclJJQjJfa19vbGVCdEZVYzk4akZZbjM0Snpocy1LUnRxWWJPUWdhRG45a0o2YnBuZWxTcHdJazQ2c0owMjFteVI5T0xENWc?oc=5",
-   "date": "Sun, 13 Dec 2026 00:03:43 GMT",
-   "vu_le": "2026-12-13T01:50:35.232501+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Huawei expects revenue above 1 trillion yuan, says Ascend AI chip shipments top one million - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvYzNBXzBqaXlCQmRobC0xdERJSFB5cGZWVzZmbTQ3dVJpZy1ncndrVlhzUnBMc0JYM0pCckk0T3hWN3ZGaTZITUpGa2R3VjJWNjdQRDhUVzBiZEZ6R3RPVTJUYndOa3QwZDFFQ3BaNy1ERFRNaDJYSFpuVDE?oc=5",
-   "date": "Sun, 13 Dec 2026 01:35:16 GMT",
-   "vu_le": "2026-12-13T01:50:35.232501+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SpaceX’s Tesla Merger Math Could Send SPCX Shares Below $100, Says Gary Black — And JPMorgan Sees A Potential Reward - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWVxbHFCZ1hEOXJtSDl0SVMzSllrNDNDU0hQOGk2bEtGenhYWnc4VmVVWFRteXlGdU1YOFFJYkVtV3IzMWZyZEwtX3RORlJPeVEtTHNZd0lMWUpEYU1HQjVpMlBvcE9jQksydHdTdDRpZS1ZaW1IRnhpVHVXVE9yLUh0MnZzMXhmWG5kRndOa2JmTTlocnk5V2ROU0RJd1o0d29MajJmcEZraGdYY3VweGNvTnRZd0V1YnE1bTJ3?oc=5",
-   "date": "Sat, 12 Dec 2026 13:44:09 GMT",
-   "vu_le": "2026-12-13T01:50:35.232501+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Teck Resources Stock And 2 Exporters Tied To Canada India Trade Growth - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY2pfa2pBS2d1NlM1ajcxdkRhbkYxOEJtbHRNc09SSUZRRS1ZUXNEbE1mbFRhVWhvaC1LODdnV2d6ejV6QndjY0ZyT0ZNdWc1NHlQcFpaSWV2cG9Gbm0wZ1lPbVFkUXk0UnY1QmJjSWlRREhrQ3lKZnJycm5FMEE4QlJSM1liNHBWZVY5THAwY1JvUmgyZUNfZlBUUUkzVW91aHJNbg?oc=5",
-   "date": "Sun, 13 Dec 2026 01:11:00 GMT",
-   "vu_le": "2026-12-13T01:50:35.232501+00:00"
   }
  ],
  "erreurs": []
