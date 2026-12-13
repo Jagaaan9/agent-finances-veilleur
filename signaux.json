@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T02:20:36.460834+00:00",
+ "mis_a_jour": "2026-12-13T02:30:37.272461+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44441.85,
+   "prix": 44473.54,
    "devise": "EUR",
-   "jour_pct": 0.59,
-   "mois_pct": -31.25,
-   "volume": 4.36515024,
+   "jour_pct": 0.66,
+   "mois_pct": -31.2,
+   "volume": 4.44951196,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Lolita Abraham, la Belge qui a fait du marketing d’influence un empire international - Forbes Belgique",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fcnVfUjI5MEhrcE9JejJuTzkteTliQm1uLXhOZTU2Tmx6aWZqdjJQcUd2RUhIS2VVZDJuQ0RwUFpvOGF0X3JGeTRGUTBoOE5wZ1JyM2R1SFotalJpTDdqOE5DbENFaFZ3WlQ5ekJjZWllR2JJV1Aw?oc=5",
+   "date": "Sat, 12 Dec 2026 09:01:56 GMT",
+   "vu_le": "2026-12-13T02:30:37.272461+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "This Fed Rate Hike May Be A Policy Mistake - Real Investment Advice",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBqZ1dXZGs2bzE0Q3JPanI3WU9JNFpWRjBoYlpOOGNCMFRrV3c4SXJWTTFkOHZXd2twTjQxdFdJU3ltZFlyamVPeG9EYTZUNElNZW9UZHUxQ2FYM1VfUFFlcXB1Zl8yTjZWUExieERDVk4yT3poNGt0eXkzV1BrcnoxN1FWMm1IbjAxdXg1SUFLcFp1dnc?oc=5",
+   "date": "Sat, 12 Dec 2026 14:21:18 GMT",
+   "vu_le": "2026-12-13T02:30:37.272461+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US-China AI safety talks stall amid new chip export curbs - AI Weekly",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeG1teU1La1QtYWVDRF9Jb3VlRV9samlrQTYyNlZta1loR2ZOdEdudC1uaUhVa2J1VEN1aGpicVJiUVVGM085bVZNRG1HR1RzaWZtWWpqTU1Sb214OG9IT3FaLUV3SnhGSzZNOFk1d0VZaDdkbEdjVnFlTUJ0cjlNM01WdVlFNGxkbkhwNA?oc=5",
+   "date": "Sun, 13 Dec 2026 00:29:59 GMT",
+   "vu_le": "2026-12-13T02:30:37.272461+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Why did Sensex rise despite US rate hikes and foreign selling? - NewsDrum",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3VVT0xzZmpTTzkyQjZtS00tV3lpLU5UdGNlOUMyTVBYSVlqd25xaWRSRmFLMDVTWVFidGlyc0phd2xxM2UxY0dORVdybk9lam43QXdqbm9OU0dpNVFnLXQzVGFKdmtmYUZReUt1eDh3OXBJNWFzdXhNN0xFRVhVOG94aGZodVNZLVc2aFY5cWZxTmU0ZWpIY3VRVFdrQnNRZVEwclRsLTFWaDEwSFIwaWROSHpFTEJsakI2ckRreUh4Z9IBwgFBVV95cUxQQ3VVT0xzZmpTTzkyQjZtS00tV3lpLU5UdGNlOUMyTVBYSVlqd25xaWRSRmFLMDVTWVFidGlyc0phd2xxM2UxY0dORVdybk9lam43QXdqbm9OU0dpNVFnLXQzVGFKdmtmYUZReUt1eDh3OXBJNWFzdXhNN0xFRVhVOG94aGZodVNZLVc2aFY5cWZxTmU0ZWpIY3VRVFdrQnNRZVEwclRsLTFWaDEwSFIwaWROSHpFTEJsakI2ckRreUh4Zw?oc=5",
+   "date": "Sat, 12 Dec 2026 05:50:46 GMT",
+   "vu_le": "2026-12-13T02:30:37.272461+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy? - TIKR.com",
@@ -6481,34 +6509,6 @@
    "titre": "Exclusive | Netflix wins rights to FIFA World Cup — as rival says deal puts US soccer momentum in ‘jeopardy’ - New York Post",
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm1VMldqUDkzS2ZNNi0wbldNVXo4b2JZekRyeUVjYUVCeVN0THNxcG1SVFJ5dW5fV0xXQkxpM1ZDNC00Y0o0Zmdpd0FNb3BZLVF6WUp3N0ZZMDdlVE9ZSjNlREpzU1JHWlVYWUlxUUw0LWZuWFVqakhHVW5jTC1MVGtnRzg3WXB3TjBUVGpJUF9KQVBjOUVneXVHNy1QMVBUZnRsVTdBZk45SXIzeEtXS09hcHRsdjBUenVWR0tiU1p2UlRLZ2xNMzRIc18?oc=5",
    "date": "Fri, 11 Dec 2026 16:29:00 GMT",
-   "vu_le": "2026-12-12T14:00:41.448498+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Permira's AltamarCAM exit delivers attractive return, sources say; IK Partners to acquire Dutch financial services intermediary - PEI Private Equity",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQc2VyTnhqbmtxUzVDN2NzX2hDeGtlTXZoUG5qTlE1VGtHNGY5dl9Xc1FFNF9qb2NITEZWTTFxRXZpd1VBOXhxS3JFNUNJMnRnTmdWTHZOQUFzN05DWVZnTzZoeWNRaWo2TlFVM3FGR3dvVF96VEc1RWtCbVhkX25nYlBXZnY0c1ZWTEwyNXRxa0g1aU1PMVpxTGNFc3ZiVlZENldHeV82NVpIWEpFcW9jR0VnZHF2VlhYOVFiSFVhQUgydUdCOElaS2FVTXFXNl82d0lIY3hSTzZyQ2FYOUpPcTVfQ3drTjZzZXluWHFKMXlhU3o4TDNBYzdoSkk?oc=5",
-   "date": "Sat, 12 Dec 2026 09:56:08 GMT",
-   "vu_le": "2026-12-12T14:00:41.448498+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Artiva, Pinnacle Merge in $190M Deal to Advance Oral Peptide Pipeline - Contract Pharma",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT1JtMFB0N0ZIdllLTHdfbm1ZM3ItLW12SERROE1Xc2VtV1dROEQtN2NPVTJmS2RuRm9fYUZaZFluT2pjMlQ3VUs5cFY4bGQzWXhDXzF3aGppZlB4U3ltNS0yRm8zN1Rtd2xSbXc4dVpIQ1pGVkVYc2JJSmJPY1plUm1uQVI1VzJ0bjRlcUw1V2dBVWNDQUo2c3gxUF85TGdvQkI3RTFFV2FTS1ZOT3k1Mm9Bdw?oc=5",
-   "date": "Fri, 11 Dec 2026 16:48:14 GMT",
-   "vu_le": "2026-12-12T14:00:41.448498+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Pinnacle Medicines Takes Its Oral Peptide Push Public in Reverse Merger With Artiva - MedCity News",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEthY1FDS252LWFzUUFDOFhwVFJMdmRRN20tZG1lSERhV1dDdGhER2wyOWJPOXBwVWRmRENnUEd6S19GQ0tvQkhoOFBuenVLdEg1XzJDdndDTmgyN3JiVUxuT3l4ZzFrNVJFb195MldzMkhOc1l6aVhkV09NZFNxZ051WDViZXRSSXZabHdxMlFTcUhsYXFqN0ZsM3h0MHlLSHZDX001eTFZbWE3aV9HdWUzTEtpaVJXSEVVcw?oc=5",
-   "date": "Sat, 12 Dec 2026 01:29:44 GMT",
-   "vu_le": "2026-12-12T14:00:41.448498+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Skadden, Gibson Dunn guide Samsung’s USD14.5bn Modexus deal - Law.asia",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xU2VHZnMtMEhwb1hzeDVxUDBBLW9OMEtqVzFfMGc2VGo0ZExkVG1KV0lFWjZ0aWdEVUJiSEdQNmVSWk9wYzlKWnFrN0NZRXF0b3I3ODY2X3RWQ2VKeXhSNlRPendjdw?oc=5",
-   "date": "Fri, 11 Dec 2026 15:29:09 GMT",
    "vu_le": "2026-12-12T14:00:41.448498+00:00"
   }
  ],

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44441.85 EUR, jour 0.59 %, mois -31.25 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44473.54 EUR, jour 0.66 %, mois -31.2 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Lolita Abraham, la Belge qui a fait du marketing d’influence un empire international - Forbes Belgique
+- [Marchés mondiaux] This Fed Rate Hike May Be A Policy Mistake - Real Investment Advice
+- [Intelligence artificielle] US-China AI safety talks stall amid new chip export curbs - AI Weekly
+- [Pays émergents] Why did Sensex rise despite US rate hikes and foreign selling? - NewsDrum
 - [Banques centrales et taux] Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy? - TIKR.com
 - [Banques centrales et taux] Les experts prévoient des surprises sur le prix de l'or pour la semaine du 14 au 18 décembre - Laodong.vn
 - [Chine et Asie] Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right? - Yahoo Finance
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail
 - [Marchés mondiaux] The stock market is losing its most important asset. Investors should be worried. - Yahoo Finance
 - [Chine et Asie] Asian Markets Reel Under Pressure as Wall Street Sell-Off Triggers Sharp Weekly Losses in Nikkei and KOSPI - Hindusthan Samachar English
-- [Chine et Asie] Industrial and Commercial Bank of China Limited (1398.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Petites valeurs en croissance] 1 Reason to Buy Nike Stock Before the New Year - Yahoo Finance
-- [Crypto] Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority' - The Block
-- [Crypto] These investors didn’t blink when their retirement accounts fell 30% - MarketWatch
