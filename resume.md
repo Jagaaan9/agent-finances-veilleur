@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44298.52 EUR, jour 0.26 %, mois -31.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44278.93 EUR, jour 0.22 %, mois -31.5 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] L’IA ne prendra peut-être pas le pouvoir. Nous pourrions le lui donner - Trends-Tendances
+- [Marchés mondiaux] Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - Yahoo Finance
+- [Marchés mondiaux] Near-5% Crude Oil Collapse Sends Wall Street Sharply Higher After Days Of Losses - Foreign Policy Journal
+- [Bourse de Paris et Europe] CAC 40 : recul de 1,4 %, trois banques centrales à surveiller - https://www.leconseilpatrimoine.fr/
+- [Bourse de Paris et Europe] Nouvelle-Calédonie : le FLNKS mise sur Mélenchon pour obtenir l'indépendance en 2028 - Bourse Direct
+- [Banques centrales et taux] Budget, BCE et le duel Dune-Avengers… Les rendez-vous à ne pas manquer la semaine du 14 décembre - Les Echos
+- [Crypto] The 5 Best Crypto ETFs to Buy for 2027 - Yahoo Finance
 - [Marchés mondiaux] Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - 24/7 Wall St.
 - [Bourse de Paris et Europe] Les Ecologistes se rallient à Jean-Luc Mélenchon pour la présidentielle - Bourse Direct
 - [Bourse de Paris et Europe] Hôpital pédiatrique, port de pêche: à Mayotte, Le Pen multiplie les promesses - Bourse Direct
@@ -455,11 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood
 - [Crypto] XRP Falls to $0.65 Amid Crypto Selloff - Bitcoin Foundation
 - [Crypto] XRP price at Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Burkina Faso expands Chinese-made arsenal with rocket and air-defence systems - South China Morning Post
-- [Chine et Asie] The Mirage of Chinese Trade Unionism - International Viewpoint
-- [Pays émergents] India allows duty-free raw sugar imports until July 2027 - www.marketscreener.com
-- [Bourse de Paris et Europe] La "robe de la vengeance" de Diana acquise par un musée chilien - Bourse Direct
-- [Chine et Asie] Retry tax: the real economics of cheap Chinese AI video generators - South China Morning Post
-- [Petites valeurs en croissance] India's $814 billion stock market comeback faces a bigger test in 2027 - The Economic Times
-- [Défense, énergie, matières premières] Leonardo DRS, Inc. (DRS) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Po
+- [Chine et Asie] Burkina Faso expands Ch

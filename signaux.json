@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T13:00:35.219026+00:00",
+ "mis_a_jour": "2026-12-13T13:10:35.652812+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44298.52,
+   "prix": 44278.93,
    "devise": "EUR",
-   "jour_pct": 0.26,
-   "mois_pct": -31.47,
-   "volume": 50.14532163,
+   "jour_pct": 0.22,
+   "mois_pct": -31.5,
+   "volume": 50.21075779,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L’IA ne prendra peut-être pas le pouvoir. Nous pourrions le lui donner - Trends-Tendances",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92aE5JUHRMeXpjSm51aDJhUGl6c1lLTFZwdHZPVE1wbWpJNWV6TFF5dy1RX0dFVnFoakJ0b0lWUG9laE9KY0VhbmVxUDZQOXNybWlXUmlNSkNDUnNvczNHQ3h3ODlUOWUtcF9qaXdiejA?oc=5",
+   "date": "Sun, 13 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-13T13:10:35.652812+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeEl4QXE0a3EyXzdjUnRiYkpwbFhfcU56MUUxOTNvTHpSdndLdVd3OHRGNEN5dWxiekE3dk5LYkJSX0RRZFVIVHAzT1pOTXRLUXVPNmRETFUwanpzYlp5ZHN5WlY5VG1oUndhZFJJNzlta2NpMW1LSWN4ZW5uWkpHc1M2NEN2YlV0WXc0TlNHb1dHNlZELTRuSXlxZXNpZw?oc=5",
+   "date": "Sun, 13 Dec 2026 12:47:49 GMT",
+   "vu_le": "2026-12-13T13:10:35.652812+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Near-5% Crude Oil Collapse Sends Wall Street Sharply Higher After Days Of Losses - Foreign Policy Journal",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNam1QNFVkaFBMUzhpVGx4Y090V3RHWWlTeFM4UnNiUktPOVdXLU5tMjQtSWVNZmZ1VGg1QldmOVVNd0JPQTltU29KZnRpTjI1SGVNUXdYS2ZqbWhPRUFzZlZyVjR2aUhQS19hSUdka1dTY3N6UEVwSjZPMWp1bkNfZTFVQVBMazhrS2hvVS1SZlBoLTRwYlNrSDFGX1JCc3V4b0xSdWt5akFxSko3bkpXbnhLUHlGZEJZNVVJcHY3LVlQMHZFNGE4?oc=5",
+   "date": "Sun, 13 Dec 2026 02:22:00 GMT",
+   "vu_le": "2026-12-13T13:10:35.652812+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40 : recul de 1,4 %, trois banques centrales à surveiller - https://www.leconseilpatrimoine.fr/",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb2U1UzNPLTZnaUR0WjVTaFk0SjJramxFUFl2bms4b0MwV1RIdUFaRnY3anE3NTlZN0lyOWNqdUpvZEVlNTJVaWZHOVA4VnhEWWc0U3RDVWNSR0lRbHIxSGtneHZwZFNtZEU3M0J1M3FWQXZ4THdvcGJQeGRqdHFqLTUzMUxyaXV4cmUxUzlFRHFKQXZfTVAyMjhMWXRva3l6ei1Cc3dlUTctS2RnN2dwUFQzcWUta0lLeGc?oc=5",
+   "date": "Sun, 13 Dec 2026 13:04:55 GMT",
+   "vu_le": "2026-12-13T13:10:35.652812+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Nouvelle-Calédonie : le FLNKS mise sur Mélenchon pour obtenir l'indépendance en 2028 - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORjYzMm51OC1nc0UyNDNWdl9IbG5QcWtvTWJjQkd6dE5sVGRwaWxDNnRlYjdQeUlMdUY5a0dhaXo5VFBMeGEyMWM0NlkyNUNwU2gzek1LRTlsdW9TRnBndjNEcGdfbWtxTVY2MWk5Z2RjVmZtLU5ZT1RJRmkzTmFSUzdzRk5HMUhqTlFuckdNSzJpSFluVC1qRm5wdDZxSU5Fd1BUOEVBQjZmemNMWFA2NVRjYnd0ckdzanNBWWRPRXlPV3dtaGl0WlI2dkdxQktvUlNOVTVrRVlxVW5uRU5CZnBLaWdsUkY3cEdiemdxZHdCaTNkanoydXNSWngzZWw0YndYa2h0U3VoVlJRVTZZ?oc=5",
+   "date": "Sun, 13 Dec 2026 08:42:00 GMT",
+   "vu_le": "2026-12-13T13:10:35.652812+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Budget, BCE et le duel Dune-Avengers… Les rendez-vous à ne pas manquer la semaine du 14 décembre - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNT3RsOVVzWHNwazNRUWdsdnVnUXRieGV3XzhJeGI2RnRjMV90TEI2SXpvQUlIUTdLdEZxVU1COXZVYlRVNDZIY1pocWFPY0RUSVAybTJ4NHZsZUp1dTZlY0pickJJN1pHQ2RqVVVWcWV0Uk03NVNsZElnZmxoS3dCXy05LTl0YUU5eDlzRTM4UGRna3lEaU4xcmY2WHVuNUZoTDFiWDJIYjlrTWdIVng5ckFCVURfUExwMzE4c0c0cVF2SGlwR2lqVE1UeWthQzFFblNWWGlQVlF2cG9TUUU2b2loWkN3LWFnbzFLdndkdw?oc=5",
+   "date": "Sun, 13 Dec 2026 12:58:26 GMT",
+   "vu_le": "2026-12-13T13:10:35.652812+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "The 5 Best Crypto ETFs to Buy for 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZGxnNTJ1Ym1iUEZ1Szk4ODFJbWl0SF9hUThDVVRDUWdNUHFONXA2bERlV1djNVJxTnh1Tk9uc1FBRzRhZ2NGNEdfNl91SjllSkdPOXJ4c2NlWkdjcjk4NFkydGRfMm9PZUhGOWxiSDhQRkJHWVN2Ym84TnFydzhCcmM5Q2VZeXNodkROdUdrZV8?oc=5",
+   "date": "Sun, 13 Dec 2026 12:52:02 GMT",
+   "vu_le": "2026-12-13T13:10:35.652812+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - 24/7 Wall St.",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbkdQTUZNUDhJcEE5b1FKWm5QQXYzWkk0bWJjZHdQa0oydVJtVXRCcU56X1JkNTVMeFBabEZkYUVxQm9HU1l6VzJkaDNtdFIwY3hZUUx5emdLcER2WXBpTDVtdnVlaTkwZEdKV0JUMFdzTVZ6NTNyeGJIMmtMX3o0dXIyZ1JBUm1qT29zV0I1a0JHSmJTMnptdUM5VlZtV0JwQWZYaGxDQkFoUHFSaFE?oc=5",
    "date": "Sat, 12 Dec 2026 13:33:00 GMT",
    "vu_le": "2026-12-12T23:10:35.128764+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Analysts Update SpaceX Stock Price Target for 2027 - Coinpedia",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEFPU2ltelpHWm11eml2TVRFSm83MXk1WEpjSmFHSUkyV2JYR080a2FoYzdrbUlhdl92Z3ZEOUlvWDJ0Z0VCLVYtS19SQmUwaU4yUzF1cTR3S1dxbXp0eWUta1BjMVdya3JkQlM4UlV3YkU1TnJicWo5R2plQzVnM3lpM21sNktJWllaRGpwbFhyeUpOR2l0VE1PVWhjai1fcnfSAacBQVVfeXFMTnRMNFVzV044TkZrdExkLVJGeFZuUTM0OHVnR2dkUTRWUl8tM0M3V0N1dnRWMklqLTMteVBaNWRoY080dHVzWGxDNDJmZDlVNVFJWmpOcDdOakpKUFRXMDdvVmNidlY4dUhFMmJwYlJ5dkJ6aE15VU5DbWFqblNwWVNvakQ0SkUxOWRtazNWejVMWUxKdTBoTGtleWJ2bmZWeHpHSHhfanM?oc=5",
-   "date": "Sat, 12 Dec 2026 10:36:27 GMT",
-   "vu_le": "2026-12-12T23:10:35.128764+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "2027 Market Outlook: AI Faces Its Moment Of Truth; Be Wary Of Index Funds And Consumer Staples - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORk9kLVJ2UTVnR2NHMTVjaVFjbVhncExyY1pHSDExNjIwdS10aTdwN25WX2ZGWVcxa0RFbEE2SEgzczZ0Z2N2akluNDFmRUVXVU56dHVIcUotM3o4amhNa1BkLUN6dHVxZFdrRU1vRC04c0N5NVV0eFRfeWFqZmVSbXFSejJUUy1SS1g3QzB4QUtpdmpMdW9jWFpKSV9XUGFEcmpCdVNuUUk0TWE0cUtSWHRJRWV4VnlDZ0xENXRyX2hUWEdxc0xhTw?oc=5",
-   "date": "Sat, 12 Dec 2026 13:30:00 GMT",
-   "vu_le": "2026-12-12T23:10:35.128764+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMEMzMV80TlZvOWNXRFQ3M3VwVzg1YTYwTDEwemZvRGliOXBfdndTclVJUnNyUUJCTEU1MVVDSlBPUUZlN0VkdHd3OTlTdnIyWkxFOGVNMy1ZcHNMMHE1cTZFS2xJM2cyNXlldU92S1ZmUnM2ZTJGdVlZTW5CY0Q5MzFmZ21ISEQ2cnF5S0tENDA0ZlpRQnBGNm9qdWZDOWVuM1cxaWhB?oc=5",
-   "date": "Sat, 12 Dec 2026 23:05:05 GMT",
-   "vu_le": "2026-12-12T23:10:35.128764+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Goldman Executive Says the AI Selloff Is \"An Opportunity,\" Not a Reason to Sell - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNEJnXzQyMDdQZ2plWWpnQndXSjMwMkRHQWdaaHI3VThLWFVuWFpwbGNfbHktR2JCRWp2dDlKeHJ3VEdRVkRBRUloNkdvdExPMWFmWFUxaS1lbXVOSXo0UXhJTkE1eGJ2WUxDd2txU3Vlclo4VDM5ZjRVcUtmMGc5U2ZMQ3N6OEhNa3dlOGxYUmtGZncxczRubkpRWTBHUU9OLXpid3JYRF9uUVdVbnQ4UjdzY1NtZW0tQ3g3NQ?oc=5",
-   "date": "Sat, 12 Dec 2026 16:48:00 GMT",
-   "vu_le": "2026-12-12T23:00:36.628574+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin falls about 45% in 2026 while gold slips about 14% - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcUpJNVlHM1ZUYWNaZ1hUcnpVakxxYmlRZUR2cWp0SWppLWw4REtNNkdLODZXaW1UX2hBeXBQalZjMEtSTEwwRUd1RFlxYkx4U3dNNERMWC02azgzR3F2ejBRcjFMLTFEaEtRWUJBOVpKaFh3akdkOFVRTXFvR082Vkw4MlpaNlhIS1Q0?oc=5",
-   "date": "Sat, 12 Dec 2026 22:01:55 GMT",
-   "vu_le": "2026-12-12T23:00:36.628574+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic investor wants an AI training timeout, not a shutdown - Digg",
-   "lien": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9UOHFqekRhLVRTU0x0U2JRNTRyendkU1JlZTZTN1ZEZXNONlJxdzRMWTE5a1hEeWE5eFdWMDRDc2hhQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 16:11:01 GMT",
-   "vu_le": "2026-12-12T22:50:36.216196+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Samsung Electronics Trapped in Supply-Demand Vacuum - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUIxdFd5QjAzQXhKYlN5N0k3SjJiYmRDeWJSUXZRTXlnd2RRbTNncFRPZVB4X0JsTkVNdURXNTM4djAtYTBxUUQwdk5MeWNXZTFLaHlId0J4WUFFRWZCOTlyRGtBSTZMallTTXVJQlV2YW9vYTcxUGtJZHpydU9NZGtlS29PY1ZuUzhxRXRB?oc=5",
-   "date": "Sat, 12 Dec 2026 22:42:03 GMT",
-   "vu_le": "2026-12-12T22:50:36.216196+00:00"
   }
  ],
  "erreurs": []
