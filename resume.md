@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44507.38 EUR, jour 0.74 %, mois -31.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44521.64 EUR, jour 0.77 %, mois -31.12 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] AI Stocks Face Fed Pressure After November Selloff - Demokratis.co.id
+- [Intelligence artificielle] Congress advances AI chip-tracking legislation to combat smuggling into China - TradingView
+- [Petites valeurs en croissance] Nutrien Ltd. (NTR) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Pays émergents] PowerShares Dividend Achievers (^FKO-SO) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] All About The Hyperscalers - Seeking Alpha
 - [Intelligence artificielle] Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia - TIKR.com
 - [Intelligence artificielle] Congress advances AI chip-tracking legislation to combat smuggling into China (NVDA) - Seeking Alpha
 - [Défense, énergie, matières premières] Carrier’s Data Center Orders Surged 300%. These 3 HVAC Stocks Keep Raising Their Dividends - Yahoo Finance
@@ -458,9 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic’s Dario Amodei “Has Achieved Regulatory Capture of Washington,” Says David Sacks. Anthropic Can Afford the Rules. Startups Can’t - TIKR.com
 - [Marchés mondiaux] Looking Beyond Wall Street: 3 ETFs for a Potential European Stock Rebound - MarketBeat
 - [Banques centrales et taux] La BCE va-t-elle suivre la Fed et relever ses taux ? - Trends-Tendances
-- [Banques centrales et taux] Private Equity Has 32,000 “Stranded Companies” Worth $3.8 Trillion, per Steve Eisman. Goldman and Morgan Stanley Need Those Exits - TIKR.com
-- [Petites valeurs en croissance] Economic sector performance dashboards - Yahoo Finance UK
-- [Pays émergents] WhatsApp's new Scam Alert feature flags investment scams: How to protect yourself from losing money - Livemint
-- [Crypto] BTC news: Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate - CoinDesk
-- [Chine et Asie] After Nvidia, short-seller sets sights on AppLovin - Ink.com
-- [Intelligence artificielle] Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banne
+- [Banques centrales et taux] Private Equity Has 32,000 “Stranded Companies” Worth $3.8 Trillion, per Steve Eisman. Goldman and Morgan Stanley Need Those 

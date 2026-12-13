@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T20:30:35.308012+00:00",
+ "mis_a_jour": "2026-12-13T20:40:35.059836+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44507.38,
+   "prix": 44521.64,
    "devise": "EUR",
-   "jour_pct": 0.74,
-   "mois_pct": -31.15,
-   "volume": 85.28535104,
+   "jour_pct": 0.77,
+   "mois_pct": -31.12,
+   "volume": 85.59897456,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "AI Stocks Face Fed Pressure After November Selloff - Demokratis.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yX2VhNU90d3h3eE0wR3hsYmhVaDYydFR1R0VUYWloY0ZQWER0dXBJX0ZjRzR5aDVXdVJ0a3d0MGp5Z0I0bzRzM1VzUmlfajBJcVNaVzNlV3E3c3lTVm0xRUJRMnE2LUNFMFBTUGhSV1NpbHU0NFE?oc=5",
+   "date": "Sun, 13 Dec 2026 20:33:00 GMT",
+   "vu_le": "2026-12-13T20:40:35.059836+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Congress advances AI chip-tracking legislation to combat smuggling into China - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWEdSSXRDWllKbGIweW01c05NbWhmWmRKMGRubWcwX3IxRkxwbG4zYmtJRTlacjlraG9qOEtGa09lcWo2aTFqRHNabnpyYmdfanZ5UFBxcG5PR21MMzVveC1OSGFwTmNnTkRabk1KNUhuWDFNS2Z4ZTM4Mmt6SmNfVUhuTmd6SHltYWVZTTFOYnJ4NmRzV1ZobVpXZHVTVHF0Mk5vVHRtMmhqd0wxZGJUY3RPTWppaFA1bVFLVTJzaWhxOUtCbU1abTEwaFNIRUlsNFlwUWFVSQ?oc=5",
+   "date": "Sun, 13 Dec 2026 20:24:35 GMT",
+   "vu_le": "2026-12-13T20:40:35.059836+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Nutrien Ltd. (NTR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zS2ZCYk9jT2liZ3ZsVHB0VUR2eXpDTlQ1cnZWRFVvYVd4T0ZXNXA3dUtqbFBzRFllR0lwZWpRV010cndXX0xWRzZZbjJWZkFL?oc=5",
+   "date": "Sun, 13 Dec 2026 02:00:44 GMT",
+   "vu_le": "2026-12-13T20:40:35.059836+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PowerShares Dividend Achievers (^FKO-SO) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBQQmhraXVBM2dhdjdsZXJzT05ORkh4bHoyaTBCYk1vUWM4T0owaG9sdHNsTVltSURCSkJoTUc1SkNZeENLS3VUQXdNUE5KMHJPaTVFMk9ULWc3ekpGQ2h3?oc=5",
+   "date": "Sun, 13 Dec 2026 11:09:19 GMT",
+   "vu_le": "2026-12-13T20:40:35.059836+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "All About The Hyperscalers - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMkZ6WTVMOTdGSnNsX21UZmxaT3lRVmFPNWpITFJhc0NHQU51WDhTeFNoMUFoREI0U183Yk5SVGxXVHhDQlBDanNycXBjck92VUFtYzVROTM4YnBoR01heXNFamxFRkppMTFMOFo0MUF2VkthRnI0M2UyYndnSGNuZWJKak92SGUyTTQ2VkMxRQ?oc=5",
+   "date": "Sun, 13 Dec 2026 20:30:00 GMT",
+   "vu_le": "2026-12-13T20:40:35.059836+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMmxzNkdJaEpHaU96aU00OGpZVFpMRHM0N1dxUURaMFVDbDRObFJsWDAxOHU5dHhPN3BZcFBsdzRQQnJNWHdPRU5iWU82R3MtaGR4c01wRDE3ZFBPWEZ4Q1ZnaFhGOWo0UExDYXA4VklJQ0xnUENnRFBQOUVJWjFaNU44ZE5DNk9yYUo2Z3BpZnMyZFRUb0tCS0JmUlRrSTE0RXVLQ2IxV2lPNExQZG5HOWtBT1lYclpYbEpNZENqZE5kaVFaVkFWVkFKQ1BzN0lrQnVreEpUMi0?oc=5",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LUjRuZjdVdmN1ZGRqYnJpOEZFM2lJUk9GZFhqakd1bVhVTU5KcEVqWUdiU05SdTNsYlVael9HT3BqaUV4Tzk1SW5sVTBIUk9XRkFVbnU2UTIxT1gtRW9uLUgweGZRWGR2bGVqZDNOQQ?oc=5",
    "date": "Sun, 13 Dec 2026 07:40:21 GMT",
    "vu_le": "2026-12-13T08:40:36.366231+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Ends Week In Red Despite Chip-Led Friday Rebound - BusinessToday Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOM2pWRFVxS25NcEVyY0ZuRHdkZnVXeUk2c3kzVEQ2MmM5T3VYeVJ0blpBNEVYdnRVR1R6SjBhQjdfM19Md0hPMlVwR2hPSVhkVFlCUGs3NHB4c3FLNURtRzNRTjRNLTJmV3VtWDNva2xBSkN6NHdQOUlSaTd1WHpsOU9EWTFHRGlaOVVqbkhzaExzemt3ak44bEhyTEh0OHNFZlh3aVRRMDY?oc=5",
-   "date": "Sun, 13 Dec 2026 01:55:00 GMT",
-   "vu_le": "2026-12-13T08:30:36.465481+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Arthur Hayes renforce ses positions sur quatre altcoins, affirmant que la Fed a « recommencé à imprimer de la monnaie - Bitcoin News",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZF91S1FaeEFNTzhvX082Tjl1WHg3MTk4V1E0WkdONm5qSUcwTnZ1VThKMlFWeUNUU3l3bGRsRUVsT1lkMUpZakF5VWZJeUhmZ1EyaWdyTHM2VGMzZ3UyanRNbjVOZ19uX2FOX05KTHhfMzRBQW9jNXhUWWQtajhUQzdSTkNBVHFwZ0JLbGR5N1pzUnRWMW5zMUlLUkVoM1BReV9McmJhc0RDdjMzNWpoWW5fWE9rQkRseUo4cEV5R19rMVN2WWc0bDNCbFltNWxIS0FtekVkTG82V2VnY21IMnhZMHplNnBfcFBNdmJJU2lTRGM?oc=5",
-   "date": "Sat, 12 Dec 2026 15:16:54 GMT",
-   "vu_le": "2026-12-13T08:30:36.465481+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le Conseil mondial de l'or prévoit que le prix de l'or en 2027 pourrait augmenter jusqu'à 20% - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb2w4RV9HU2ZyOGVjS0ZHck5BaWhMWE1ueVNMM25VWFd6YVQtbkxrZkJERzFoR0tzQ2xGdmM1ekxMcGFrU0tQQjNwM1k4bWxMWUxuVUZjN0tFYUZHemJXY3B6SUJYTS1LSUZ2ZUxmN0QtWmVTUmJPSzhmRmRWSVhkLWswZU43Wk05NDZfb1dxNUNaOUVYZi1sVkR4NnljdXNJWGJ2NUxkb3dRVmVualE?oc=5",
-   "date": "Sun, 13 Dec 2026 08:14:09 GMT",
-   "vu_le": "2026-12-13T08:30:36.465481+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Samsung Weighs 300 Billion Won Stake in AI Chip Designer Rebellions - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ObmRiZWFuelRIU2lVOENMU3JCS2pIR05OODE1MVFXZ3lGUE0yTks1SXQ1ajlINGdCRW12VjhjYllFZjhoS3lUNVlJeld5eTUzY1FUS0YtNFBocTNYRXc3elNsOGMxbFhzZ2xYcElvUEtkUWs1cVE?oc=5",
-   "date": "Sun, 13 Dec 2026 08:05:00 GMT",
-   "vu_le": "2026-12-13T08:30:36.465481+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95YW9TZllJbWJVQnhWUkJVXzVZQkpTczVmbjhzSlNqY0FKMGxXaHYwd05seEV2Yy1aSmNqbmUwU3psQmJwNzRlZ2g5WHU4MHp6S0Vxc1dRM3FLalptNzVpdU1hcmpoVGxlRW53?oc=5",
-   "date": "Sun, 13 Dec 2026 06:27:22 GMT",
-   "vu_le": "2026-12-13T08:30:36.465481+00:00"
   }
  ],
  "erreurs": []
