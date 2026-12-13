@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44206.03 EUR, jour 0.05 %, mois -31.61 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44198.43 EUR, jour 0.04 %, mois -31.62 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,20 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] AI’s financial risks revealed - Taipei Times
+- [Marchés mondiaux] Looking Beyond Wall Street: 3 ETFs for a Potential European Stock Rebound - NewsBreak: Local News & Alerts
+- [Bourse de Paris et Europe] actualites ACA CALL 11.5 01/27 (100) (CR4A2711.5) - Option | FREX04248388 - Cotation EURONEXT PARIS MONEP - Bourse Direct
+- [Banques centrales et taux] «L’aplatissement de la courbe des taux se produira, mais de façon limitée» - L'Agefi
+- [Intelligence artificielle] The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China - WSJ
+- [Intelligence artificielle] Is Broadcom Stock a Buy Right Now? - The Globe and Mail
+- [Intelligence artificielle] Code Clues Suggest Baidu Used Restricted Nvidia Chips to Train AI Model - Dawan Africa
+- [Intelligence artificielle] Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - The Globe and Mail
+- [Rachats et fusions] Perion Announces Expiration of “Go-Shop” Period Under Merger Agreement with Affle - Quantisnow
+- [Pays émergents] India's stock returns tell little about how its economy compares with China - Business Standard
+- [Pays émergents] Share Prices, Stock Quotes, Charts, Trade History, Share Chat, Financial News - London South East - London South East
+- [Défense, énergie, matières premières] Defensive stock rally hinges on earnings outlook and AI sentiment: Goldman Sachs - TradingView
+- [Crypto] SOL price on Dec 13, 2026 at 1pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 13, 2026 at 1pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] “The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Amazon - Yahoo Finance
 - [Anthropic (FR)] IA : Claude a annulé la modification apportée par un chercheur dans son fichier de mémoire, admet Anthropic - Epoch Times
 - [Chine et Asie] Asia's Largest Comprehensive Travel Mart Opens in Hainan - FinancialContent
@@ -447,18 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] La BCE prévoit une troisième hausse des taux d'intérêt en 2026. - Vietnam.vn
 - [Pays émergents] Nasdaq US Benchmark Containers (^NQUSB50203030N) charts, data and news - Yahoo Finance Australia
 - [Crypto] Quantitative Models Say Bitcoin's Volatility Is Forecastable, Directional Drift Is Not - Seeking Alpha
-- [Crypto] Pi Network’s PI Continues to Defy Market Sluggishness, BTC Taps $48K: Weekend Watch - CryptoRank
-- [Anthropic (FR)] Ralentissement des revenus, levée de fonds difficile… OpenAI en zone de turbulences - Les Echos
-- [Bourse de Paris et Europe] Bye bye, Mister American Pie : Don McLean est mort - Bourse Direct
-- [Banques centrales et taux] Cours de l’argent : baisse de 5,5 % après la hausse de la Fed, avec la BCE jeudi - FinanceFeeds
-- [Chine et Asie] Zhuhai air show: what did the world make of China’s latest military technology? - South China Morning Post
-- [Chine et Asie] NIO Inc. (9866.HK) stock price, news, quote and history - Yahoo Finance Singapore
-- [Crypto] 2027 Will Be Unlike Anything We’ve ‘Ever Seen’—Bitcoin Is Suddenly Hurtling Toward A Massive $10.8 Trillion Price ‘Game-Changer’ - Forbes
-- [Anthropic] Missed the Anthropic IPO? Here's a Plan for the Next Time a Private Company Goes Public - The Motley Fool
-- [Anthropic] OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - AOL.com
-- [Anthropic] What OpenAI's Revenue Shortfall Means for Amazon and Alphabet - Yahoo Finance
-- [Bourse de Paris et Europe] Allemagne : manifestations contre l'arrivée au pouvoir de l'extrême droite dans une région - Bourse Direct
-- [Rachats et fusions] Rocket Lab stock slides 5.3% after $1.94B ATM offering dilutes shares - scanx.trade
-- [Crypto] A7 USDT Inflows Hit $10B in Six Months, FT Reports - Bitcoin Foundation
-- [Crypto] The 5 Best Crypto ETFs to Buy for 2027 - The Motley Fool
-- [Bourse de Paris et Europe] L'État va accorder un prêt de quatre millions d'euros à Dura
+- [Crypto] Pi Network’s PI Continues to Defy Market Sl
