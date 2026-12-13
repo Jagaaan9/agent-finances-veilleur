@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T13:50:36.518246+00:00",
+ "mis_a_jour": "2026-12-13T14:00:36.286111+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44544.59,
+   "prix": 44412.55,
    "devise": "EUR",
-   "jour_pct": 0.82,
-   "mois_pct": -31.09,
-   "volume": 53.29190319,
+   "jour_pct": 0.52,
+   "mois_pct": -31.29,
+   "volume": 53.72880424,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That’s Great News for Alphabet - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3VpaDhxN0FNX0tpVU9UcUtteWVrekdWUE11MW1xS0dIeUFSNkFEYjZsZC1JbXI2bG5iYzZFZ1IwSU51NGh5a09yWWxqWnA0UGIzdFFSZ2Z1SUNpbHc3UWN5czQ3LXhhWDdYY3ZNSm1mRnpIZFdtOTNteUhfVHlUYTJaekZyb3RBcTJlZFBKRzhjc0FhXzNGRU1ic1JxMG5xdlFXcTU0RTNDY0NzRHJMVHZiSlEtRTR3SHJsV2NOYw?oc=5",
+   "date": "Sun, 13 Dec 2026 13:58:49 GMT",
+   "vu_le": "2026-12-13T14:00:36.286111+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Fractal Analytics Limited (FRACTAL.NS) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4Q011N1JwUHByVS1ScEJaN25rbU9fM3VRT2x6cFhQRVdfeld1Slk3NkxSY3NMTkIwX1R4eFBoQ2VoOHk0NXVOWU9DaHpOUERUWFVITUd1MHhUdw?oc=5",
+   "date": "Sat, 12 Dec 2026 20:11:15 GMT",
+   "vu_le": "2026-12-13T14:00:36.286111+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "The “Next Elon” Wants an American-Made Laptop. RTX Shows What It Takes. - InvestorPlace",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONlhxS003cG8xSkY0azM3cUdEbGlMQUR0ODRmaDN2U2RsTHFvbjB5bS1jODhnUzBhYnNiQ3dYc1VrLWxGNHdJQkcwTHVMZWNVcVRzcVppT1doY2tZOHVDZ3JNb3NPckM2NjlnMGlrVzE3YjRTLTk3OXZDeUp3RXdwbHhiLThLVi1iR25MYXhoeDhCT2FfOE5LZ0xKX1c4VE1XQWVFUmtCNkY4YUpHallyQlc1TDBwRmlm?oc=5",
+   "date": "Sun, 13 Dec 2026 13:00:18 GMT",
+   "vu_le": "2026-12-13T14:00:36.286111+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Micron Shares Rally as Analysts Debate Memory Market Outlook - Demokratis.co.id",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVTVfbFBsTzZFeUhlVnNTZk9VTGtHYkFSVzR1VHFMb3g2UFpCRENJeGxoRW1rWjd3aXdpRk8yaURJQm1LU2pJZlc1ME5PeEhsZjVRR243dXk3Ym0wWGpHNGFWYWhBVGtNTTF5Z0RHc1lpWHBkelJ2dERBeXpzNXRnbVJWMF9sZ0lYT2kwcGh6Z0p0X3hyTGhveFBkQ0tjUHdTZHNSaU16eVc1MWduNk9abmJXQ21nNW5ScjdzRVFOZjI?oc=5",
    "date": "Sat, 12 Dec 2026 02:45:00 GMT",
    "vu_le": "2026-12-13T00:50:43.070330+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5",
-   "date": "Sat, 12 Dec 2026 21:15:46 GMT",
-   "vu_le": "2026-12-13T00:50:43.070330+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb1F0ZVhTd3NDVjdRVlE2MS1vdkUxT3Q3RmFtMU0xRWt6N1kxX2RVSFlyVlVBaV9UVVNSeTlhUGp2ejlyMHN3Z19SSU1EODZaVEZ0WDBJaXM2NDYwRGdmdjdJa0lqZUt2OEVqbDI3a2lsTlRtcmFlY1ZXMXRmQzUtSmpuYjMwSDdoNWhQUUNyZHpKQ1hoOElWMndvaHRnc1RucE90N1BST0pTZWgzbXhMRTJVTHZabU5MYjh6WkRhZ2ljZHVF?oc=5",
-   "date": "Sun, 13 Dec 2026 00:45:00 GMT",
-   "vu_le": "2026-12-13T00:50:43.070330+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SbVBLZ09UOEpsazJ1Rl9McXRvMnVSV1d4NE5wSkRQdU9sOUUxZDdXZFRoc0RPSkhtZFh2U2xiSmhOQWdVNm1EbEc3WkxrVktHUGQ0eHNpT3ZPVFFvWW1B?oc=5",
-   "date": "Sat, 12 Dec 2026 22:25:55 GMT",
-   "vu_le": "2026-12-13T00:40:36.516548+00:00"
   }
  ],
  "erreurs": []
