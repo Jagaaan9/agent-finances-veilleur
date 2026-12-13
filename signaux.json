@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T11:50:38.679648+00:00",
+ "mis_a_jour": "2026-12-13T12:00:36.966330+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44232.57,
+   "prix": 44233.23,
    "devise": "EUR",
    "jour_pct": 0.11,
    "mois_pct": -31.57,
-   "volume": 45.72023291,
+   "volume": 46.25106592,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,48 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "A Chinese aviation pioneer's legacy bridges the Pacific - https://www.indiagazette.com/",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTG9zbmZfdURRa0RNRWpYekQxRVdmSDd5dGg2ME1JQ2t2V0RxRWU1a2NQWkVVNUpScEhzNDdQNXJoUkMwUTBOMnZFNG9BQzVsWHM2NnBsSDVsTTd2cGJyMjNEVmZZVGhPMHRtZno2WlJfSlNWcHB0VHQzTHE5UUxoQUZuUWY4YldPWnF2VUxfVTVGSFFmWlNZc3kyQkJnQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 05:59:00 GMT",
+   "vu_le": "2026-12-13T12:00:36.966330+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByOXE0LXlYa3RCb1dKZVV6TUk1OTBfblZwTG9lNDA2TnNmODNnSlVEOGo1Rjgxd0tQUUVaSHA0QlJPanhMTmpndUMtVWpaNFdkUFNicF9n?oc=5",
+   "date": "Sun, 13 Dec 2026 11:09:48 GMT",
+   "vu_le": "2026-12-13T12:00:36.966330+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Samsung mulls 300 billion won investment in South Korean AI chip startup Rebellions - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUFQeGZwMkl1ZnRnT2pCQm50UGx5eG05SlplMHhpVzdDaU1qbHpNV2MxZkUyWVFHUmRtNGtEbGFCRkFTOFd1UjhlMVVlNjlLaUtUQ3VsR2JvMmc2X1ZMLVdjeF8xa0UtQXJjR1JhdWdTZTRzNG9iMFZwTWhraDczbTJaOFRxcGxiOS1jUktzbGs2TFFCLU1ZcUFuRWt0Z1NsVHZ1QlJPN3NxSXNiSm5JRWl3?oc=5",
+   "date": "Sun, 13 Dec 2026 08:33:32 GMT",
+   "vu_le": "2026-12-13T12:00:36.966330+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US futures head lower as markets weigh Fed rate hike and more increases to come - The Jerusalem Post",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2k3aldnYXhtNElQOVI3UWx2SUtucWUzcWRIMllTZ0Q0VG1jNDJXX3dDUF9OLXBhcUFkZXUycUYwczU3ZExzQ0NXSlZoQkRYLUowUlp5WmoybFNteWhsNHM3eTViakJFTjZZQktkaTVLa2NjdFF1VnRScTlDdEs4M05TMUpESGM?oc=5",
+   "date": "Sun, 13 Dec 2026 09:20:19 GMT",
+   "vu_le": "2026-12-13T12:00:36.966330+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTlhDRW9OWW82S3hTcDdfWXlvcHVBVktvYnR3UmtnS0pIOGRlSlRXUkpUZEJSOS1pQXJ0cWhyTmhYcHNLQkg5eEJ4SHBDcURfakNHUWlpUUU4ZkhVOWltUzMxTU9PZ2dfaEVoNkUzdUNxdGVtdVY5am9kQVFXVTZlUDJYMTJoSlZJZS1iUnZhOHVaT1dfTmlRbVRNNXVlQ3N0X3Jxa2gzZkx3UzJ3cE5mSHdYajV2ZEVTR3NOS3lsQVhEQnBabVljV2otTQ?oc=5",
+   "date": "Sun, 13 Dec 2026 08:16:00 GMT",
+   "vu_le": "2026-12-13T12:00:36.966330+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 13, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOEdNcDdydG5WVzRJVG1GZDJIRGhUaEtGNGU1NDJjUjRST3VHc2RWdUVCelFYV2tWVE5kcmtKV2xOWGI2SDUxaW45c0duenpBZHNsR2tHX3FzMnE3Vm44X3VTSjYzOTgwcTBlWHdMdEFmMzIyWUVyZTdqSm1OOGRVUWZfeHZkQUczN3h5NFZqTGl0YS14aV9aemhONU9jS3g1bnpCOVVLU2l1MTFpbzYwMktkRVk?oc=5",
+   "date": "Sun, 13 Dec 2026 10:03:24 GMT",
+   "vu_le": "2026-12-13T12:00:36.966330+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "La Serbie entre en deuil national après l'explosion meurtrière - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ1RkcHN5MGdXWF9zUkVWMExNNVJwQUZMaHVZZ3pkQXJsWGJvam1Ba0s3cll2VUpWT3doMWJiRFhtZEg2ZldkVGVpUzhueTF3VlI4RHlRTmtpclFkamRhc1I1YjY1dDhsbkZUaFVHYlRtVERJeWktdFhyczRVQ0VBVV9DelNfcG5HV3ozQk5IMC1lcER4MkF1S283YjFYVjdJMjV3UWR1eUZoZmh1aTdWY1Ywb2hhdE0xTzNySzVkSU9WeklCdWRYaTB6dVF6SnBzNF9jdmgtNjRfNV83UUF6c0d6ZVpsSGlhamp3WWJoUERZVUk?oc=5",
@@ -6468,49 +6510,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNM1ptcmhZWlc1bENJVTVYVEdzZEwxT3lrZy15N2JpTmRFdHJKOXN3MkxDNWtDa21TdXQ5R1o0eDFERVQ5RTYyTk5vSFk2aXhnaTNLWkZtWHNGclk1M0pYV0NtWHEtc2NxN0g0cnhFQ19CV2dYLWthVmlSREFoRV8xUVZidjFmS3ZGeHJLdkxkMnEzVVE4S2ZNTEdiM2FMaG9MVTFOX1JyWWJ2djZPUHkwbFdCOWd2c19TdzRqMlZlQUJvVGkxd3k1dmY1d1VEUk12RU1lT0R2TTdJcHpHbDVIMUNHSTlMSmJPMFoxcFdJUUkzamRv0gH6AUFVX3lxTE9GOEEyMkNXRFdYSlZ5cjFkYWI5aGpJaFBiRXQ3NV95T2s1NV80N2pSbjI5M2p5bl9HRjQ0d3A1b3p3bmw3N1lzUHdwWkU0S0poUVl4dnMzTVZ5RDFXeEVSY1hCeXZOSDBqMzZqOU4zdllXNTFSZnVJY3pEdDRNcjZ1Nk10QUlsYVlWUWFwQ0p2a1pDRDREdnhSN0pvMnJkeFhRd1lkZjNnd2FpR0QwSWdBNjA2M1QzTHFETGhrcjRlYm1xYy1SNnhFLVVjTWpab29DeFd5amQyZWhJOENjLXQ5UWJka1pMbE40TzBSSkFkZVhPUllkR21mdHc?oc=5",
    "date": "Sat, 12 Dec 2026 21:13:21 GMT",
    "vu_le": "2026-12-12T21:40:36.863745+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock selloff is 'a feature, not a bug' of rate hikes as the Fed needs negative wealth effects - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5",
-   "date": "Sat, 12 Dec 2026 21:35:00 GMT",
-   "vu_le": "2026-12-12T21:40:36.863745+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRHB2N1EwTHlrV3ZGcFNjWDFsaVVFUG5VZkpfU3VtMVBpUmo0S0hiQzdqUHlxME9wbkNlc0I2VDNMUXFxX0hXWWlsSFdBV29tVEUzSTBEVEZpMi1OeVY2UGpTb3ZaaFZzTDdIUTdoc2x3dnNUY3ZWTkdHLXRMMDhiSHNoQUFVQ0dtSllZd2hkVDlfSk9YMXc?oc=5",
-   "date": "Sat, 12 Dec 2026 16:00:00 GMT",
-   "vu_le": "2026-12-12T21:40:36.863745+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "When Wall Street Trades on Singapore Time - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa2dTODBjOHJCRVd1Q3VVWE5RcThUbXRHT3R3TUtha3I3dElab3ZuOVI2cGlyY1d4ZXQ5ZWc2SXlNMmd2U3dfdlRqWThzV25sdFpZOF9zQTd5eXEzWWlkanV1bXJBLU5qTUtHbkNVUFlSZmdRNWpWR2Z3SnZWU1llSUZVNW1IcW13TXBRbldGbVVPUE1LdkxpVGl0STZmdnEwbVNaNVQ0OUdsaTJBUzR4Y3VhMHRYUXRmMXdxSFVrRQ?oc=5",
-   "date": "Sat, 12 Dec 2026 01:00:00 GMT",
-   "vu_le": "2026-12-12T21:40:36.863745+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Icahn Enterprises (IEP) Just Pulled Off a Surprising Rally - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZXNFZG9YcmJsTjdEMV9sT0MzSzhCSDNDeFEydHk0bXhfSC1ZcjhxX0pnNmR5ZFlDTzV3Y3QwN0JrNXhRbUVrOWptSlEwUEFZdWJnV2dSVl9SNGktWk53ZUZSc3piOWV4T3VpS2wwaHFob2lVN0hxVVJBX3cyNzFyNFJ4aHRxenRydl93YUMyNlBPSW5MRFJOaTdfS2VvZ0E?oc=5",
-   "date": "Sat, 12 Dec 2026 02:22:00 GMT",
-   "vu_le": "2026-12-12T21:40:36.863745+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Ayvens CALL 13.59 06/27 (103) - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQREl5NXZoWG01aEVTcG90UWJzLTJGQ3N3aEFmWlg1ZzBBczRKLWVvSFN6VjV5S1hIM2ZaS0d4cVZ2TzBXNW9MamRUMER0dno5OHBuUGhwb2JHQkVfUDY1bFdiQllxMXFmSDNQUkxVMWRNSUNzcmlIX3lJbjdkQkNtNmlLQlNKNXVHeXRoV0VpNS1PRzZrT3R5M0tsNjYyMzRlS0lTZ3BXQ3pnRDFwUkYwV2pWZ253WTlOeEZUVVdzYmxJeGZPTEw5dWZKdGc?oc=5",
-   "date": "Sat, 12 Dec 2026 18:13:11 GMT",
-   "vu_le": "2026-12-12T21:40:36.863745+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Musk Comments After Tesla and SpaceX Merger Talks End Without Agreement - gadget.qoo10.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNazVBNElxdXBiNHlkSGtLaU12R2gwRGpLX0NoMDhJdW91ODhCaWdCa3FLd1hyU1QzNWxkUnB6OVFqcGlXZ01XX1k1UjZPcHRWWTcwUWdWUTlQN3QzM0N4ZVdsVmZlN1BLTjVxaVdPakdhTzlFMUJuT2FKZjlUalpjOXVvTk9XUQ?oc=5",
-   "date": "Sat, 12 Dec 2026 10:05:31 GMT",
-   "vu_le": "2026-12-12T21:40:36.863745+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests"
+ ]
 }

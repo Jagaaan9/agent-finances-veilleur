@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44232.57 EUR, jour 0.11 %, mois -31.57 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44233.23 EUR, jour 0.11 %, mois -31.57 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] A Chinese aviation pioneer's legacy bridges the Pacific - https://www.indiagazette.com/
+- [Chine et Asie] CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Intelligence artificielle] Samsung mulls 300 billion won investment in South Korean AI chip startup Rebellions - China Labour Bulletin
+- [Intelligence artificielle] US futures head lower as markets weigh Fed rate hike and more increases to come - The Jerusalem Post
+- [Pays émergents] Canada, India clinch trade deal with farm tariff concessions, investment pledges - marketscreener.com
+- [Crypto] Dogecoin price on Dec 13, 2026 at 6am EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] La Serbie entre en deuil national après l'explosion meurtrière - Bourse Direct
 - [Bourse de Paris et Europe] Présidentielle : après "L'Heure de vérité", Lisnard compte ses troupes à Lyon - Bourse Direct
 - [Bourse de Paris et Europe] Daimler Truck dans le rouge, malgré une amélioration des résultats - Bourse Direct
@@ -456,10 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Brazil Expands Meat Export Access to China, Raising Competitive Pressure on U.S. Producers - AgroLatam
 - [Pays émergents] India’s $814 billion stock market makes a strong comeback: Here’s what could make or break the rally in 2027 - Business Today
 - [Chine et Asie] China-linked StormBamboo used flood lures to target Tibetan groups, Volexity says - Crypto Briefing
-- [Intelligence artificielle] Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com
-- [Rachats et fusions] AGH Stock Rises 20% In Pre-Market – What’s The Trump, Drone Manufacturing, Pentagon Connection? - Stocktwits
-- [Résultats d'entreprises] Sandisk Sees Strong AI Data Center Demand as Consumer Market Softens - Nasdaq
-- [Petites valeurs en croissance] Pradeep Metals Ltd is Rated Hold - MarketsMojo
-- [Pays émergents] India allows unrestricted duty-free raw sugar imports until July 2027 - marketscreener.com
-- [Défense, énergie, matières premières] BWX Technologies, Inc. (BWXT) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] SOL price on D
+- [Intelli
