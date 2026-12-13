@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T06:30:41.637894+00:00",
+ "mis_a_jour": "2026-12-13T06:40:38.308831+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45097.14,
+   "prix": 45019.49,
    "devise": "EUR",
-   "jour_pct": 2.07,
-   "mois_pct": -30.23,
-   "volume": 24.06968023,
+   "jour_pct": 1.89,
+   "mois_pct": -30.35,
+   "volume": 24.41962041,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic intègre le Nasdaq 100 un mois seulement après son introduction en bourse. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcWZCdkFsV0NnWEFJOExPWW9QSTI3enExWlUzUTVzZWNsSDdKTnY0cXB3bml4Ymcydm5CR0N1ekcyaHFFZTFwdTN2N2FCa2NXalNTZVlER0xqYUlRUGUyUVpBRzA3U2RUd0RteWQxdXJmV3M0N096UjJxbjlnYVVCbTFNSWhUbm0y?oc=5",
+   "date": "Sun, 13 Dec 2026 05:10:07 GMT",
+   "vu_le": "2026-12-13T06:40:38.308831+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Samsung Electronics Bets $200 Million on Rebellions, Expanding AI Chip Push via NPUs - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sWl9IcDdCWVEzRTE0THVzZ1hiTVFwZUNQaHcxOU1PZWVwM1phMkg4Z2c0eHRyWEtaVnRUWm9Gc2xHVHZkYWR2d3g4OEdTa0htNDR2RERoWFBOR0NaQkx3SFZIQ2owSnpjY2tsdXNsdzNQOE1Ucmc?oc=5",
+   "date": "Sun, 13 Dec 2026 05:55:00 GMT",
+   "vu_le": "2026-12-13T06:40:38.308831+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Confidence Petroleum India Ltd is Rated Buy - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNWRBM0VOYVZCOFRVazBIUkpZdUpZQ29KUFE3azRlWS1rR3EybmxsY0I2VmlYWU9TVWI1dEd1OFpCdnNseDhiLXU2UnZnbEdWVjJrZ0dlR3hjblVTWHdIeVBtUERNUnJ2MC0xdVltTERnLXA1SWpiTFhqalh1YnJhd29MblRkT0w3d3JWWDlZN2ExbUZMZDRnUEdHa0pyVS1wb0VaVFpCYzM?oc=5",
+   "date": "Sun, 13 Dec 2026 04:40:45 GMT",
+   "vu_le": "2026-12-13T06:40:38.308831+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PM Modi calls CEPA with Canada 'win-win partnership': 'New momentum + New markets + New... - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa0RLc3dCSWhiWEdoZEFQeDJZWDJycXh2WDR3c2Y5ZU53SUdmRVdzX3pRbDExMktVdk5ld1hMVWNwSmZkRk1ncFdObVZIQmtxV1FUdTFJaEQ2cWJPdjk4Vm1qTUE0bW1LcTM0QjI1M0d5aHVkZ1ZpUnp1SlpSUmRiY0NRZTJtSXZncHgwd3BXejd5ZUZVaHRYMmZZQXVYMDBraktJMDcyUnFkMDduTk4td240VWdjMU0zNEt0M1NUMnEteExOSWFocnVWVUpkVGhQTDVGanpjZXkwVUZnUkxaYdIB5gFBVV95cUxPTkw0YkZqYkV4UmRhRGwyX2FPenVvZ2tXZEExeEs4MVpUalJzMFd2dnhFLU5iZWFTaW5ULS1ac3M3VUNocV85azk1Wm92Y0xqSlRLUFdHUWNmcW1tNlE3dWtZYnNSbjJKLWE4V2pFT1BuRmFEMFJIdmtyWUstd0IzVVMxczdlOVB2UEE4OThsQnN4d1FYWFVPMXBadjhoMkJMOG1CNVc2WWVTREF5b3JkLXZ3Vmk5R2RwUkZfYUozSnBJUGJwY0tQV0d6X3ZENjhjWmJ1OHlJUHVWdEZYYXlucU1IVWY1Zw?oc=5",
+   "date": "Sun, 13 Dec 2026 02:58:13 GMT",
+   "vu_le": "2026-12-13T06:40:38.308831+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "OpenAI sets up first mainland China subsidiary amid hardware push - Business Standard",
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaGNnVzJJQnozQ25nbWFFZWZSdVBRdUw1VV91bWRoTmVnQUxheUQ1R3c0YjhrdjF2TTdJTWp1c2UwdkFINlZjalBtREZkREw5ZUhjVm43Wm1xV1dmekRKVDRZYmtpZFJrUFVQLVlwTXdmZzdXRFdzZmRpaFRCbFFWWXRtcGNXV3A1aHEzLU93Y3NlVndBcy1vQ0szX3pyaWx5Sy1mM25kYks0TFRleklMTC1SREFhNGtnRkx4YmxzS3NWRVNxbVFQazNmMFoyUVJ1cmU1cUk5TdIB3AFBVV95cUxOemFLVm1rX2NHbUY5ZGxpdlh3OWxhbUpUVTFueXVuUDJTN3RCbTZGNE81MWFmWW9aWE1qc3ZxN2lNR1Y5MU9mb1BtTXFWUjZRMmV0QjI4UFNDYlFoLWJCR0U2SlNSMURwT2Q4dzhuajFKalhOeE40VTJPMnhJaXd0N3diM2l4Uk5sdUVIVnpKSUlaMHp1MjlrajkzVU5BazcxaE9sVDFjeUdka25xNm9TUXBFYmt2R0c0bmYtRjNLdE9jR1FhMEItbUQwTF9aQWg3Q2NVZ3QtUW5VR2J5?oc=5",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sQXZZQnlodDlrWXM5bjY1X2VLaXNCTFdtdGFtWXZ5UWVBVW4zb0s1MkhhSWhaUElyNTZlaUMyX25uX08zdUZHY0pGOFV6TUl5UmZ5bjFRVGFCUjJ0SGtLT2NqU3Nhc2lEVTZrdy1LdGVudw?oc=5",
    "date": "Sat, 12 Dec 2026 14:49:01 GMT",
    "vu_le": "2026-12-12T17:20:40.095046+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : la revanche du rouge à lèvres sur le sac à main - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3dDeFZuUzhadURSNG5qN0NDenRNRnpjVFA3aURTWUJDUmt1Vzk2MWdMWjVod1AwbnZTNG9idWVLWVpvZHVGNW9RaTFaTVZmeVVMZUZMS1ZkZmZwNU15REhIa1NDZE4tTmQ0NVYzQndBNlphRHpRSFBENHFCck9Idmx3MzRSbXlvenpzdGJlekdLa2tISUJTR25VTQ?oc=5",
-   "date": "Sat, 12 Dec 2026 06:17:00 GMT",
-   "vu_le": "2026-12-12T17:20:40.095046+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "OGN: Organon & Co. filed SEC Form 8-K: Termination of a Material... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV3lBRUpYVmFIeWxVclhpc045OG9ZeDlZM0IyU3JrWlZQb21QZ0RudjZMelJxV1IxdHZkY01ROWFoYS02WXZpUktFcHBKdnUtdWFjLUQ2TkZlcnA4SzZrOGpMYXZWdWpJTUtlSzU4NGN6U3E0SVp5MXZ3aHhJY1Z4OHhRWXp1N2tsQkZycUM2SWV1T1Q2b2FsTHkwd1l1SDg?oc=5",
-   "date": "Fri, 11 Dec 2026 19:17:29 GMT",
-   "vu_le": "2026-12-12T17:20:40.095046+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin Has Gained More Than 25% This Year, but $1,000 From a Decade Ago Is Worth Less Than $3,300 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPTDRFMzhabWRfSllqZEtCSTZwYkVLVEpjRllqdUNfSVZOZzRoZmR6WkRUQmFFOGhMTEFsVGVTWGZ5UjB5ZG5PQlYzdDFjeUkxVndFcnFoWTFtZ0hrcGpfZ091Ri1fX0Y2dXN6MTZRWXJBNXZFSjdfNUYwN0FyZHdoU3I5enh3TnduR2syMElmMnBfNFN0YzA4aExlcjZvY2x3SWhZaFNaN2FXbkNVR0k4M3UyX0xYNXN6Z0ZSUnRBOHd3YVpYNjVPRHBMaVBIbWR1MkdNVDI2YXlKb1BXZTNYWWQ3d1FPWHMwN1d4WjRkTGE1dDhMbFZreHhhUXh6dDZXZk5BQkFITEF5amM?oc=5",
-   "date": "Sat, 12 Dec 2026 14:34:00 GMT",
-   "vu_le": "2026-12-12T17:20:40.095046+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic rejoint le Russell 1000 et le Top 200… intégration aux indices dès le 14 - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wUjVYZjdxS2VQUXRDWElZdlJYWUNOYmZkZnc2eF9VS1dTclI2Qk93VmFMTDY5aF9MZGF3OENnd2tJSkFTZWp2aWxLWWdfSkNlWmJOeng2c3hYVDRNN1cxTQ?oc=5",
-   "date": "Sat, 12 Dec 2026 02:21:14 GMT",
-   "vu_le": "2026-12-12T17:10:35.793280+00:00"
   }
  ],
  "erreurs": []
