@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.24 USD, jour -11.37 %, mois 23.55 %
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0787 USD, jour 0.04 %, mois -2.42 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44317.2 EUR, jour 0.3 %, mois -31.44 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07897 USD, jour 0.06 %, mois -2.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44318.61 EUR, jour 0.31 %, mois -31.44 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,15 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Tom Brown promises shares to nearly 20 million children - Brief IA
+- [Bourse de Paris et Europe] actualites AXA PUT 36 02/27 (100) (CS1N2736) - Option | FREX04398902 - Cotation EURONEXT PARIS MONEP - Bourse Direct
+- [Intelligence artificielle] Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. - Yahoo Finance
+- [Intelligence artificielle] Greer waves off concern about China retaliation with export controls - The Hill
+- [Petites valeurs en croissance] StoneX Group (SNEX) Stock May Trade At A Discount On Australia Deal - Yahoo Finance
+- [Défense, énergie, matières premières] Stocks sidestepping AI-driven volatility - Goldman (IWB:NYSEARCA) - Seeking Alpha
+- [Crypto] Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally - Bitcoin News
+- [Crypto] Prediction: Could Ethereum Get Back to $3,000 in 2027 if Bitcoin Hits $100K? - 24/7 Wall St.
+- [Crypto] Bitcoin Gains 2.6% in Week as Fed Hike and Hot Inflation Cap Rally; Zcash Reverses - PrimeXBT
 - [Intelligence artificielle] 3 Semiconductor Stocks Retail Investors Are Watching For AI Infrastructure Exposure - Yahoo Finance
 - [Petites valeurs en croissance] Integra LifeSciences Holdings Corporation (IART) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Défense, énergie, matières premières] Defensive stock rally hinges on earnings outlook and AI sentiment: Goldman Sachs - TradingView
@@ -455,12 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Amova Singapore Equity SGD (0P00006FY5.SI) stock price, news, quote and history - Yahoo Finance Singapore
 - [Bourse de Paris et Europe] actualites MC PUT 460 01/27 (100) (MC1M27460) - Option | FREX04170749 - Cotation EURONEXT PARIS MONEP - Bourse Direct
 - [Chine et Asie] HK lawmaker expects more resources for innovation and AI in upcoming budget - China Labour Bulletin
-- [Chine et Asie] BYD Company Limited (BYDDF) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Rachats et fusions] Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027 - The Globe and Mail
-- [Pays émergents] Emerging-Market Rally Has Room to Run, Wall Street Banks Say - Livemint
-- [Crypto] Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market - WSJ
-- [Intelligence artificielle] Nvidia’s Shift to Renting Chips Could Slow Neocloud Shakeout - The Information
-- [Marchés mondiaux] Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week - The Economic Times
-- [Intelligence artificielle] Nvidia Chip Test: 1 Millisecond Puts a GPU Within 100 km - FourWeekMBA
-- [Intelligence artificielle] Is Broadcom Stock a Buy Right Now? - The Globe and Mail
-- [Défense, énergie, matières premières] Top Defense Stocks To Consider - December 13th - MarketBeat
