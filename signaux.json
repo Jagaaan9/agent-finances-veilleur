@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T23:00:41.437227+00:00",
+ "mis_a_jour": "2026-12-13T23:10:41.191194+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3730.16,
+   "prix": 3729.34,
    "devise": "USD",
-   "jour_pct": 0.0,
-   "mois_pct": -3.77,
+   "jour_pct": -0.02,
+   "mois_pct": -3.79,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 84.47,
+   "prix": 84.9,
    "devise": "USD",
-   "jour_pct": -0.04,
-   "mois_pct": -11.86,
+   "jour_pct": 0.47,
+   "mois_pct": -11.41,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0784,
+   "prix": 1.0788,
    "devise": "USD",
-   "jour_pct": 0.01,
-   "mois_pct": -2.45,
-   "volume": 5517,
+   "jour_pct": 0.05,
+   "mois_pct": -2.41,
+   "volume": 6036,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44322.95,
+   "prix": 44381.73,
    "devise": "EUR",
-   "jour_pct": 0.32,
-   "mois_pct": -31.43,
-   "volume": 105.34208735,
-   "volume_relatif": 0.14,
+   "jour_pct": 0.45,
+   "mois_pct": -31.34,
+   "volume": 107.77179124,
+   "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -6513,6 +6513,19 @@
   }
  ],
  "erreurs": [
-  "actu Crypto: HTTP Error 429: Too Many Requests"
+  "actu Anthropic: HTTP Error 503: Service Unavailable",
+  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
+  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
+  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
+  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
+  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
+  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
+  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
+  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
+  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
+  "actu Pays émergents: HTTP Error 503: Service Unavailable",
+  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
+  "actu Crypto: HTTP Error 503: Service Unavailable"
  ]
 }
