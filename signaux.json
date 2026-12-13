@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T05:30:36.178153+00:00",
+ "mis_a_jour": "2026-12-13T05:40:35.966878+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44939.29,
+   "prix": 44941.02,
    "devise": "EUR",
-   "jour_pct": 1.71,
+   "jour_pct": 1.72,
    "mois_pct": -30.48,
-   "volume": 20.41740005,
+   "volume": 20.55081519,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Futures: After Ugly Week, Oracle And Micron Due - Investor's Business Daily",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
+   "date": "Sun, 13 Dec 2026 03:42:00 GMT",
+   "vu_le": "2026-12-13T05:40:35.966878+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ADP Cours Action ADP, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PVTN6aXJJNGxMbmE2RDFEMWdiRWNzU0hZU1hxTkFGTVNCdXBPX2hDQTdSSGI2N1hmLVpwUS0zRUhlYThrbjdRVThKTHNZc2Yza2c?oc=5",
+   "date": "Sun, 13 Dec 2026 05:34:17 GMT",
+   "vu_le": "2026-12-13T05:40:35.966878+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vcmRTeE9nVWlNRVMtRTlucjdHZnVSZF9jbGllNUE4NlllQVJhaW53VW8wZURSWjJ1VU00WFJPc1phdEphdEpuQksxaVZGTlZOeVZr?oc=5",
+   "date": "Sun, 13 Dec 2026 05:34:16 GMT",
+   "vu_le": "2026-12-13T05:40:35.966878+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Dell stock falls 9% as Nvidia shifts to AI server leasing - Beinsure",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1lfdk1rT3EzZnV0cEFYNEtlZmtzREs1SXQ3Y0hfdFlfVEVhTGlqLXhGRC04d0tpT05oTEE4RkVQZzZwWnExWER4Z1dtNHNtSE8wM3FkeGp1d2l6TXgtNE1sRk9oejZNUnNSck1keDg2VFhaWEE4VDZBanF0X19la29WSnFwNTNXdDFz?oc=5",
+   "date": "Sat, 12 Dec 2026 17:01:12 GMT",
+   "vu_le": "2026-12-13T05:40:35.966878+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "La dynastie de la pierre bleue creuse pour sa sixième génération - Forbes Belgique",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZllQOUVvZ0kwakhEdXMteFBwZkRvSjFuQkdKdnEwRVBtMDZ5bXdzNDBpZDBEcFVUa1NsMEZ1TUFHSng4LS1QZ0tkTGNRWkR0SU92T1liS2V1NFIxc005ZXhMYkk4SVF4Um05UmFQSzVYZ0RxTjZJMXUtLVJpVXVpcnFzTGl2bUFHMFBLVG02ajB6aGI5X2c?oc=5",
    "date": "Sat, 12 Dec 2026 07:12:00 GMT",
    "vu_le": "2026-12-12T16:40:41.306540+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZGdIUU1mc3E2ZURELTRuajl3VlR0TlNBLV8zVDFpeVRlWkVIXzltSEJpMzN5YXBrcXFBRmtXWEozbWdSbVpmUHRfc2hrTzluWWpIVGJBMzNYS3JuTFg3STRwMXgydjJqckJtN1pQN1RwSU1pamxtVTltRGl4Yy1pc1gyZzhlRmZpQmxRbVZmaEFkMjM1WHZFOURrX0hvNzQwRENIejB5ejdYemhFcS1aakY1bkN4VHBnRWF0eHYwZHk0OU9TZEVJLXhSOXJOUVZRa0diaWw1eWVuTW5Ia3c?oc=5",
-   "date": "Sat, 12 Dec 2026 16:18:45 GMT",
-   "vu_le": "2026-12-12T16:30:38.053730+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "First Hawaiian and TriCo Bancshares Receive Regulatory Approvals for All-Stock Merger - Quiver Quantitative",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYWJIQ1dYazFqY0ZhVk1JVWV6ZTBhcm5QRUtUbnRMc05rVHpsMURMNUxlS2JsZDdlVzdqaFdUbm5ZS3dKdWZ3cDRZWW4tLU12aTlDdFJwU0lCWlcwYVRONGJ6dWx1THFzSFRSMU9LZDQzNFBJaXN2YnVibEcyVEJMRFFJdnJoVzIxbVlXbHJEbnJaVE1feXlENUpLVTBfd0Z5VnRFTHZOUEVXS0RhZlFhMkp5aUE0OEloaHhYUHB3?oc=5",
-   "date": "Sat, 12 Dec 2026 00:50:00 GMT",
-   "vu_le": "2026-12-12T16:30:38.053730+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In? - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa0phT3FQcmZrLXdTcVROYzdSZGdyMTQ3RTFpTEpNM3VMUGpCZUtIcGI2TjNkSVI2dkFTQnBuWEZTVHQtdFFOUkQzR2labUF6THUwb2h4UnUzZG5kcTlaNVdlY0xYN0M1cTJsWXNIV2dkRXF6ZnMwVkRTNmhZbnV4OHRzOA?oc=5",
-   "date": "Sat, 12 Dec 2026 16:07:42 GMT",
-   "vu_le": "2026-12-12T16:30:38.053730+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Barclays Sees Limited Prospects for Year-End Equity Rally as Defence Spending Supports 2027 Sector Outlook - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTRDSV9lSG9RamU3bGZObWlGcWM4LVZXZFc2cXU4WUNZX2psdnJEcnZLeG1QYzZRTVBfejl6YzFaMEZ1ZHpDcjU0enBVOVNtbXo0aG1MLVhzN0txcDNaVlBfZUdYRUVPa0pXa1FLVGhIdVZHalMwX2JEUW1PRW9paEtPNDZZWURUbl9MeA?oc=5",
-   "date": "Sat, 12 Dec 2026 14:24:00 GMT",
-   "vu_le": "2026-12-12T16:30:38.053730+00:00"
   }
  ],
  "erreurs": []
