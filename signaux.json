@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T11:30:35.282789+00:00",
+ "mis_a_jour": "2026-12-13T11:40:35.649550+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44362.1,
+   "prix": 44232.92,
    "devise": "EUR",
-   "jour_pct": 0.41,
-   "mois_pct": -31.37,
-   "volume": 43.04063722,
+   "jour_pct": 0.11,
+   "mois_pct": -31.57,
+   "volume": 43.62297416,
    "volume_relatif": 0.06,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,55 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Au salon de Dubaï, les Emirats maintiennent leurs ambitions dans l'IA malgré le conflit - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNc250MFBFQlhuOG5mVElFZ2c5XzRUNzZoY0UwRF9qb1lBa2UwXzNiakFFWS15R0V1REUwSE9MaURIeThoUDhsYTJIU1pDdnBVWG5NdTBtTVNlekhXSVpWNFg1ZXh3SUY0M3NUdHZxcHpsOXdhY1BMSkdtSnVESlhJTmR2N3BCSnBSYUFKQlJVQzNTSWQ1QXpUUXlUOGo3Z1ljcHNpSTd3U0pVRUtFZVpmOGR3NUhRT0dleTM0WUhpR3V3SmE0YnBZclN3OXdxcnlOSFZEdVlGMGdwczlsQ2R1NUdDQ0I0QkV3dnBjekcxWEwzQVJXa3pIX0Q2R01XRm5kOHhEMWJCbW83ekROTkRQRFlrRQ?oc=5",
+   "date": "Sat, 12 Dec 2026 17:34:00 GMT",
+   "vu_le": "2026-12-13T11:40:35.649550+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSW1ybGE1ZUR0azlMak50Y0E0RWR6MVlnaGF6U0dxaGtjLXZ6YzVwd0czVTFIaDdhY2tnOUthOEpVUV9Eclh5NkM0RGtfVHZjLTFsUkRsVFVncnhJV1FBZ2pBZ29DNDRwVndNc2ptbFQ5UEJlTmFYVFg5Nlh4Y0pkMzdhbWs0QkRLenQxRUZ3OHlhRXgtaVBQZkwxZHZsVVB1dm93NEI4dzFLSnlvUHRvNndzSnZvanpFNld2LVZQQ1FmSlhBMWxXQTY3UHlQZHY4aG1xODJB?oc=5",
+   "date": "Sat, 12 Dec 2026 11:47:46 GMT",
+   "vu_le": "2026-12-13T11:40:35.649550+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Should Earnings Revisions Require Action From PayPal Stock Investors? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdhYnBSVVRTbXM0a3lOZUhzX1EtQUFFTTJtRGFrOGNqdUhISVo4ME4tVWtoNGRnWkdTc3NFWUZUYnEyUG9hQWN6UXNFSUtQWDltbGQ4OEVOWUJDRGZCNlJYYTFjaUZsdXdFTjdVX1NvdXhSdkVMRW50bW9rcjV1RlM4X3lwcllCS2pZanNHblNVWEhwcXNqSXNWOF9WSmpJeUo3NnNpM0M?oc=5",
+   "date": "Sat, 12 Dec 2026 21:12:02 GMT",
+   "vu_le": "2026-12-13T11:40:35.649550+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "UBS Group (SWX:UBSG) Leadership Changes Leave Its Undervalued Narrative In Focus - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa0ZKOEpiekxqU3pWd1FjQ1Y4VHpabkVYdm9aX1hTQzZ3c1RxajhyZFlOdnBtaE5xaEtfZktzTUFTekZsS1pHOVVINmtyVEJuRWRYUDVwUDBUTlgxVTltMTZicjBwbGxHUmtHUi1CVlVNSzhURU9VV0VNRFhlM1JsSWVZYkQ2dVN1ZnlNaFlxNTVRWTlyNEd1LVBn?oc=5",
+   "date": "Sat, 12 Dec 2026 18:15:41 GMT",
+   "vu_le": "2026-12-13T11:40:35.649550+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto market week 50: Bitcoin winners and losers - CryptoTicker.io",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVDdqSXRrZ1FXM1c3Yi15MGhWTVNLbllmWVp1NmVaTzdxZi1nUkZ3Z3ZBT1Z1TkUxdnVYUWJJUlBHRFlucl9KWUhPSDl5blNnM1h4dXBNcmxYTEJqZFZiV1BxZ2c2QXNBOU0tSVN1b09Kbmtt?oc=5",
+   "date": "Sun, 13 Dec 2026 11:15:26 GMT",
+   "vu_le": "2026-12-13T11:40:35.649550+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZm90MnhZT2o5Tnhoek83MjF3NUUydkhZR184azBISnZ3S291WjRiYUtZNk5QM0pOXzdnekdTNFB6LVVwdGx1bHpmcnhMQ0RlVGZWeXNVVy1XNF9zMndWeWlJd3NhVm5qcThSUjRtOHRPalRrVmVDODhDaVJlTDJPSnJfV0JPTHJoOFg5NW9USWs0NXhQRWxJaTNORUgtS0VsMTFvX2liZkQ?oc=5",
+   "date": "Sun, 13 Dec 2026 10:25:01 GMT",
+   "vu_le": "2026-12-13T11:40:35.649550+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 13, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMEhNa1J3RnUxMkV1NUFXakp3bE0xcUlteFhrOEFERWZZZERUNzZEa2tjM2h1VkZJcHRhWVktWlgwd3ltUHRTNUdUWE5lQmUxcDBmS3RXWloxWHRPZHA5QXV5Tl9kdHdURW01dE45WU4tb2hfeXdUemdReHJ2NGhxdkFYV2hDZHZ0NGpFOHRXbVI4ckJlakVtTk9WT21YUVZyMVhDb0pWRzNJbWFUWUhWQndBZDA?oc=5",
+   "date": "Sun, 13 Dec 2026 07:04:50 GMT",
+   "vu_le": "2026-12-13T11:40:35.649550+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Is Near Its High. Rosenblatt Sees Another 19% - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHlqOF9LY1pRaTVGbEM0RVNuaTZwZFFhUmZweGZzUWJiOUdMV0V3WmtWUWtFSG0zWG94UlRNcHpsaFBSSXBqdkxEa0R6c2R6cjRfRlVSdWFNVHFvU3piMFRWN2t6dEVENWZLVm5sc1BMU1YxbnhfcndtbnVqdU1QeUhvU3NhcEhhYkhEb2lfbXp1ZmktclU0V2pNdGQ4U3V3TFE?oc=5",
@@ -6460,55 +6509,6 @@
    "titre": "Plaid : une introduction en Bourse à 15 milliards de dollars en 2027 ? Les dessous du pari sur l’open banking - www.leconseilpatrimoine.fr",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVZ5U3dpdVJoNVJRMy0wV0lGWS1JeDYzdWpoZFNJZEJDWVlyVE4tQXFOZ251azJxWTJ0VnVCT1k4Mm40TktKdTlCRl9XUVllaW1hSFhScjRSQld3Z191UmpxS2RCWUtRYmtRWXhRalVET1RVdE5iM0R5amxKa1hSSmZqX1FROXB1V1VnVTBzU1JRSW5WYVR0Vjh5RzIzMTF0bE04MUoxVWpuQjVaZHc?oc=5",
    "date": "Sat, 12 Dec 2026 17:33:49 GMT",
-   "vu_le": "2026-12-12T21:20:35.405756+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbzA4V0JZVTRWSjVqQ1JwOTlnM3BKRkRZOTVTeF9LRzVMT2dkeUR3NW55Qks4ZHJ3bk9RUzluX1gzZ3dscEFETXVHT0d3WE1HQU1KdlZCeEY4c3VlbEgxMUlvSUdCeXgzbUhqQ08yTmVFVVBodEVuTmtKNlBoQkFjZFludVFQTkNZOC1QeGtvWVNhdk9FQ0VjbVpaVy1LSVM2ZkJrZVM4bDR1cWFtMUpKRDJsVk52M0xSYWYwVlFVY2dHYmItYTU2U1BlZ3RTQWRmeUcxeThhSXgwU3EzVFhPUTNRMUN1UXJISHA0WktvU3NlMVVXblE?oc=5",
-   "date": "Sat, 12 Dec 2026 20:25:15 GMT",
-   "vu_le": "2026-12-12T21:20:35.405756+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The stock market is losing its most important asset. Investors should be worried. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGtJeDBxUW9jRUYxaHQyVDE4U1NLVzJJNDB5Qlk1czhtLVprQzNTUjNuX0cyVUp2ODhxZW9jZFozX19NYUl0T2FhQ0tUaXd4WXlxSXhJalExdUhBb1k4Ml82OWhLVTgyOFdaOGM3S25aUzdzVXIxZHlvVzVIUDhHbW9SMl91X1VBakxNNEJSMmRyQ1JyWEptbWF3OTVnZkJTY1VhSWdHWHpTRmxmYUhZZ3FMZ3JpbTM2OVZsakk1cC16aFRDLW96NThkYVBGOW13dFE?oc=5",
-   "date": "Sat, 12 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-12T21:20:35.405756+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian Markets Reel Under Pressure as Wall Street Sell-Off Triggers Sharp Weekly Losses in Nikkei and KOSPI - Hindusthan Samachar English",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcjZCUmhSbkJEd1VDX1BqVHZ5QlFKRFVFV1B0RlZwZDBSWl9hR3ZWNEV2bUp0YmlPdkdDTWZobHFpOHBlWDBkSlFLZ3N4U3ZXQ25fMWxMM3hPdV9HMWgwNFRKNktrSW5ibGl3MGJMYU9zV1RucVlxVDBGNnZoZl9uUnIzdmlfR052SEo2dW13?oc=5",
-   "date": "Sat, 12 Dec 2026 10:12:54 GMT",
-   "vu_le": "2026-12-12T21:20:35.405756+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Industrial and Commercial Bank of China Limited (1398.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zUXJWQzZfUkkxMW40UDQyWVZlMHJYSS1tWHQwc0hyX2FEdFNpZTNKTi1Ha1MzcU1xbmNRa1RkS2NVN29DNE42ZFNaOUtDRE9JTG1yYW5B?oc=5",
-   "date": "Sat, 12 Dec 2026 05:54:46 GMT",
-   "vu_le": "2026-12-12T21:20:35.405756+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "1 Reason to Buy Nike Stock Before the New Year - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1dmQklHUndUU0JtWjNZbVlHalhYRThBNnBiSE4zWFFWQi1CUmQxSVJCYTF0ZTVXOUtjeXVEeExFSmg4bVNNMzI0bVVSNUlUbk1jaUI3VktNX1pmV3JIdU4xYTJ0ekcyb2FYeTVEYWZuUVFpZGk5WTk0d1NsUkxCUlJ3Ti1HY3BGN2hmRUhJYlJBZw?oc=5",
-   "date": "Sat, 12 Dec 2026 17:35:01 GMT",
-   "vu_le": "2026-12-12T21:20:35.405756+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority' - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWXNNc2pyakJ3Tk9fNVJlY080cXlYWG9ITE5EdVlZU0V2eU0zaE85cndGNmFxenBVR25LekZzaXZQTl9iM1JTbWtqSTV1UjZ3Nks2NGc0OUtDZDlvZmxFbWtKbHgwc2pVUVJRMDFDRXNhUVlGdDZ4SzJGOE5RQU9RV3hFdlVXc0hqNVRwUzBFeERnbVJJOUdiWE5oc21GY3VfQURWTDgtdEpxQWRNZ24xamhHTkgzZzczcGFKbVItLVVuV195NkdpY2Zpd2hyRDYzRmg2TWdVRmV1dzVCNUdIS25wdWRzdkZO?oc=5",
-   "date": "Sat, 12 Dec 2026 21:12:00 GMT",
-   "vu_le": "2026-12-12T21:20:35.405756+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "These investors didn’t blink when their retirement accounts fell 30% - MarketWatch",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbkpMQ2x5SC10Q3diMDFLeEgwaGxBQzBuMDlFUmRQd2Z4bkNwLXhmeU85cFZWSWQxS29lZ19EcU1VcEg4djd0TG1RaUJwVXB6d1R1VlE2eXZCemYtekFDZk1vdHUwdWl1b2M3N09hVDRjTTk2N3lIakNjT2JpdDF6MV8xVkxMblBkTUNNMzlnclh0Qm9DWUR4NzAxSjdqbG8?oc=5",
-   "date": "Sat, 12 Dec 2026 18:41:00 GMT",
    "vu_le": "2026-12-12T21:20:35.405756+00:00"
   }
  ],

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44362.1 EUR, jour 0.41 %, mois -31.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44232.92 EUR, jour 0.11 %, mois -31.57 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Au salon de Dubaï, les Emirats maintiennent leurs ambitions dans l'IA malgré le conflit - Bourse Direct
+- [Petites valeurs en croissance] 2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027 - The Globe and Mail
+- [Petites valeurs en croissance] Should Earnings Revisions Require Action From PayPal Stock Investors? - Yahoo Finance
+- [Petites valeurs en croissance] UBS Group (SWX:UBSG) Leadership Changes Leave Its Undervalued Narrative In Focus - Yahoo Finance
+- [Crypto] Crypto market week 50: Bitcoin winners and losers - CryptoTicker.io
+- [Crypto] Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - Yahoo Finance
+- [Crypto] Dogecoin price on Dec 13, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Is Near Its High. Rosenblatt Sees Another 19% - Yahoo Finance
 - [Intelligence artificielle] AI Can Alter Speech in Live Broadcasts - National Review
 - [Intelligence artificielle] Huawei VP Zhang Xiwei Foresees China’s Grand AI Scale Without NVIDIA GPUs; Domestic LLMs To Jump From 1T To 10T Parameters Using Ascend Chips In 2027 - Wccftech
@@ -454,11 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] ITC takes Dark Fantasy beyond metros, taps quick commerce for growth - Business Standard
 - [Défense, énergie, matières premières] Leonardo DRS, Inc. (DRS) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada
 - [Défense, énergie, matières premières] Applied Aerospace & Defense, Inc. (AADX) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Défense, énergie, matières premières] QDVO: 3 Strong Reasons For A Positive 2027 - Seeking Alpha
-- [Anthropic] Opinion: Anthropic Is “Trying to Be the Last Company of All Time,” per Jason Calacanis. Software Holders Should Worry - TIKR.com
-- [Anthropic (FR)] Anthropic intègre le Nasdaq 100 un mois seulement après son introduction en bourse. - Vietnam.vn
-- [Intelligence artificielle] Samsung Electronics Bets $200 Million on Rebellions, Expanding AI Chip Push via NPUs - BigGo Finance
-- [Petites valeurs en croissance] Confidence Petroleum India Ltd is Rated Buy - MarketsMojo
-- [Pays émergents] PM Modi calls CEPA with Canada 'win-win partnership': 'New momentum + New markets + New... - Moneycontrol.com
-- [Chine et Asie] OpenAI sets up first mainland China subsidiary amid hardware push - Business Standard
-- [
+- [Défense, énergie, matières pre
