@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T06:00:37.518608+00:00",
+ "mis_a_jour": "2026-12-13T06:10:35.253143+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -51,9 +51,9 @@
    "prix": 23587.9616,
    "devise": "",
    "jour_pct": 1.09,
-   "mois_pct": -7.31,
+   "mois_pct": -5.99,
    "volume": 9811018983,
-   "volume_relatif": 1.19,
+   "volume_relatif": 1.21,
    "capitalisation": null,
    "per": null,
    "bourse": "NASDAQ",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44963,
+   "prix": 44968.1,
    "devise": "EUR",
-   "jour_pct": 1.77,
-   "mois_pct": -30.44,
-   "volume": 21.2089415,
+   "jour_pct": 1.78,
+   "mois_pct": -30.43,
+   "volume": 22.24100737,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end repriev - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbW1xbjVOeWFtem0tVEFFOWlJbHVlYXA3cndORVBibU4zUUVqTEQ0OWFoaFNOYkpSa29UQkc4bzlVTEVLc1VQS1JkdTRlRkFTeGtBQmlocm83amlUbG5EOGVCREIwU05YYzlERmFFU05QVE5sUENlT1lKS0hjbGV3SkZvY0VBWG5KeDNfVE44YlRtOVZlamJpdHlOdnlZRlN1RS00YnFEa0tidGUzdlBnMzhfZzkyVzcyRUNMTTlfVVVabWRpSHZzT2ZnSDJDbDFyMmFyNjRTYi1NdDRNNVg3RjFRUk4zcHlnckRGSDlUSEVGUXFramZDOHhwN0N6UlRFS1pXS05kMXRsenPSAZACQVVfeXFMTUM2RnpFQ2FSOWFEaFJxRE5ONUF0SXVXcUIwNDZOVHhpYkhmYjNYc3RWQWtyRjBfM1hISEZMdk81TVcwMzV2bk1sbUdRMjZjaV9WMXlCQl9YbXB4aXhkSmg5SUpVOUtwUVRIVVZYX0loYUk4X29VUVlhVG42cHgzb1JUNmo5S0VHVy1TNUdJdjFQYnNSc2MyYmRaSlRCdHh3S2MtUE9JZk45OHduWEg2ZzM5Mzk3STU2T2V6Si1FdXk0dURPS2tySDN4WkZsY1VqeDJHNV9Pd0E1ZmNIa0Z5RTZ1eGJjZUtvem4yQkpucWRnM0ZBdFdMbzVmS0lOblJRUFdYZVFoRVdaWjVkcG14Wm8?oc=5",
+   "date": "Sun, 13 Dec 2026 05:29:34 GMT",
+   "vu_le": "2026-12-13T06:10:35.253143+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Co-Founder Donates $2.4 Billion in Stock to 20 Million U.S. Children - 조선일보",
@@ -6502,13 +6509,6 @@
    "titre": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT0NmZGlkSnVNSGJ5bXVGU3lfR2RELVRWdnFwTzVQTlotSEsxM1Z5dWRJaWNlc3djdk5fcEhxVVpKYjA1R00zdGVjUFFic1lRbW1kWUhzNVFVX3lrLUExS1pYMGRQOTNIYXd4dkFKbkZQNTdIRTA0eVFLZm1yV1VQOGVOZjNCaUE?oc=5",
    "date": "Sat, 12 Dec 2026 15:45:00 GMT",
-   "vu_le": "2026-12-12T16:50:35.569155+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Portuguese billionaire footballer Cristiano Ronaldo linked to Al-Nassr takeover bid with Qatari investors - Billionaires.Africa",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTFhhLWZ1OUZnVk5fUU5pTVc5TWtCNjQ5UnpyRVBtQnFwdWVFblJDRl9WRF9ydEJVZ0tHalpBNHRVRmxZVlR1eGhLLTJQaDFuTGJJOWFKeTc5M0dLUllwVUxqdWs5SGcxc3pFajM5eXNlMWltV0lVNGwtS1JqcHN5S0lYMVBLSHFuUVl1WWpjZ0RQbnZ1T2dKTFR6QXY3ZDlPZTY3Y1d3M2trcnRpZWpzb3VsM01nUVZWa2ZnSW1lWFlpRXV3LTVxZEY3elNTejBBbmZwU2s0bWZqNEpyQWVlTGdWZw?oc=5",
-   "date": "Fri, 11 Dec 2026 19:43:51 GMT",
    "vu_le": "2026-12-12T16:50:35.569155+00:00"
   }
  ],
