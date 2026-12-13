@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T09:40:35.740322+00:00",
+ "mis_a_jour": "2026-12-13T09:50:35.482951+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44751.5,
+   "prix": 44754.07,
    "devise": "EUR",
    "jour_pct": 1.29,
-   "mois_pct": -30.77,
-   "volume": 37.26341524,
+   "mois_pct": -30.76,
+   "volume": 37.53597687,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Are Chinese Stocks a Bargain or a Value Trap? January Brings Two Tests - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVh5N1daMzRTTjRISDkwN2dhREwtN1RxdkZoeDRBS1IyQ3NRV2ZlQjFydzBhTi1xSjZrTzE0X2hSZG1IalVfZmRNSEZnYW9hd1FFeFRSWFBuX0pZZ2VOZU96QkRpeVlLa0VVWGpqTmcyVVhUSk03S2hkZUZua0hYbU9VMjBJbzZ6d29EdGZ0bUlHRjZYM3pUb1JFeHFKaVE?oc=5",
+   "date": "Sun, 13 Dec 2026 09:38:35 GMT",
+   "vu_le": "2026-12-13T09:50:35.482951+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYTd1UVZ5eDdFa2otWFZtem9meVFsN250YlZ0WTUyMzhvVHBja1AySHpOWXpXa21FT2h4RjljLU93QnR3cTl5SVFkV1NsNlhFdmtJRnJJejhnZXhNR3NtRzJHbGd6WHJ6cG9TanFtZEhxbUJsRkt1UzBmWFUzSnNFYTQ5NHI3UjR2TTJ5RkVTQVZPU0NhZllNR1VVNUR6T0JMYkHSAa4BQVVfeXFMTld0SWNKX1JQTHktNWFWYzRVVzc4MUk2NVVZRjktN3RwZFRadm5oU0ZGR2ZDQ2V4Y09kNXp2NldUZ3lZaFBVUDYxQ0ZGdENiTHk3QmZCRGhEd3FVRUhGNkZsSFhpTUdSWl9BM3lFR0lLMGZnZ0xCOFAzN0NrYkU0MWdFTVZaODhUQ3lvNkh6cW0yX2ZVcXdSdGRKQzhZYWtPc1liQ2lJUU5HbER0THRB?oc=5",
+   "date": "Sun, 13 Dec 2026 09:17:16 GMT",
+   "vu_le": "2026-12-13T09:50:35.482951+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSHpLeXYtTzRoNXp2QTZrN09vR0o1YjZ0VjBqbzlPZUdFMzRSZVlqanNfcm5TSnAzaVJlYUFnM0w2LWw5NGhmaUdOVWRpNXBrVW82eDdLd0tZR1B1ZTBwYWRBWHNyalhkTEJHZERLS1BiV0NpblBIeXBYS1BWUkV5NHdtTmlxdVVzLV9BZXRTNjh4WU83b2pOWlJJR2tRaXM?oc=5",
+   "date": "Sun, 13 Dec 2026 09:49:06 GMT",
+   "vu_le": "2026-12-13T09:50:35.482951+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Marché crypto semaine 50 : gagnants et perdants - CryptoTicker.io",
    "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ad1NVRnJUMVBuSXNVaWZ3eXFxRnZlVjdGU1prMG9zZ0VWRHZNX0ZtSGRIVkswTTRVa2F5UURrazM0YjNYS1oxY2VHb254UGtzYnExNThSRl9pd3FNSzFvRk9XeXFydjRSbC1IWkRhRDRLVUdFSWR1ZEhXVXU4alU?oc=5",
@@ -6489,30 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPWHlIS3Rwa1FKWDNteHdGVTBadGtfY1BMdGo1VlhkcFFRVGZuaktRYXJXVFE1d0VweXJHNmZXRzJkOFdEMl9qbmdaSTB3cjU3ckk2R0lveXFpc3hpUnV4S1NvREItSE4yLU1oUG81a3N0MXdpTHhSRXVyb25IWWZ3U1lSUzFDQkFDLXhkc0Npa1NvTU1RbjJDNlp2TV9UMnZPZnlhb0oybFdrdGk4eG04S1RHZW9RR01KNGpaYU02aWlRNHRCVm5xaU82RGE1ZVVSV2IyUG1iRHViY1llLXgtUFZtQmhhWlZ4T0ZCTjF2TEtVNjJZeWdpZFRPNGNCQmZkWkxmUC1qbF8yTGtNc21UXzVkeVpfR0h6c2FtU1VKcFFHWk1hUFV6THNLakZKaHZPM1RqMVZNbHJzV05EcEh6eE9LclNvX2Z4MUoxNXc2UjRZUGFDOGdxVE1B?oc=5",
    "date": "Fri, 11 Dec 2026 20:32:00 GMT",
    "vu_le": "2026-12-12T19:30:36.019788+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "BlackRock lance trois nouveaux ETF iShares ouverts aux marchés émergents - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxORkgxRXhGcl9MQzhDZUNxQnQ2Zl9IRF84SS1fcFZUdkdWUHMwQWFfZFBKRFNJT0NNbEFCaDlHN2VBX0Z5NU1TUUt5WWhKM2U5MllmOTgzZlZfVkhyZGxoRVRiclI0d1RlRHAzWXVuUVVrc1JUQThxZ1cyT0pFNUtHRGF2OGwtUFJ3N3YyZ3AtbW9oTmM1bGJZaGdBbUNteHhNa2h2R2dwV3RTWmJ0Q0stcWlVaGxydkgxcFY1OFh3QUhrVWJYb1pZMzRnSjMzVWNtNklwR3Q5ajd6b0dHZU9tejlMT000bkpkeUdBYzZPVi1sZU1sX2Y2cFZSako4RkhYWkhKOHV6Rm5Jd1ZuNEVUWFNpSmI3dDlLYkZvTDBVNVpGNkRmeGFF?oc=5",
-   "date": "Sat, 12 Dec 2026 08:10:00 GMT",
-   "vu_le": "2026-12-12T19:30:36.019788+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Tout comprendre aux TACs et quotas de pêche dans l'Union européenne - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQY2JycWw4TkFxTkJqZV9CX0xJV3VEY21RaElLVXRMSGJrNGo3dG5HUmJ6SXJGRWtYYnNsNW80OVBSNVNsZXZQa1lSR0tWZFZlTW1GeXp1ak1HVnZIRjBrRjNJVkJuRUNTa2FMNldMUGtxSUgyYXhvMGlGUld4TVh6NzFjNDUzMzJJU2pROENfb2V3S2paZTZ1bzlkbHBYZVJxWlpQdVJCWFF6UHpYQ0NvTm42U2U0Vl9oT2R5STBnNWtBX0hKaTFBWWlDTXVIRzZkVmE5Si1jaGxHTDNfbnE3NWc5cEpLbWhhclJRdWFBWTlfaG5jaWhwT2YwMnZMUVFwN19N?oc=5",
-   "date": "Fri, 11 Dec 2026 20:32:00 GMT",
-   "vu_le": "2026-12-12T19:30:36.019788+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Paris presse à son tour Pékin sur le déficit commercial et la guerre en Ukraine - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcXN0ZWZmQ3B5TlpqUWJ0Si0tSTByeEFXLUtndHZxbm5IUWNGUEZaYnY5Ym01cU9JZ1hMaDhYbmVuX19rVzZtai1wWm0yS2k3bmxlOGFrVDhfSEQ4dHpoY0MxenpvT0Z6YUtMSDgwLS1hZHZ0ZEEwcWQtWWMzU2FJUkJ0bnhwcVRVQ21XY1VLYU92aFl0Ymc1ZVRkT013Z1BjbGRXY1Y1bC1HMDA0T1BoZnVvbzBOT1NjZWdUQ1NhSlhQZ0RfYm5XMjE2ejd1M2Q0WThyVEY0VFVuVnRQeERNYUIzcF9RNUF2bGtUd1pBanUwdDhFZGlMRWJVQ0R4WXZzcFVzYUVJbXk5UUlFbkJhYmxCbw?oc=5",
-   "date": "Fri, 11 Dec 2026 22:46:00 GMT",
-   "vu_le": "2026-12-12T19:30:36.019788+00:00"
   }
  ],
- "erreurs": [
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

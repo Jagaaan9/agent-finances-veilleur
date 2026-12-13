@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44751.5 EUR, jour 1.29 %, mois -30.77 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44754.07 EUR, jour 1.29 %, mois -30.76 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Are Chinese Stocks a Bargain or a Value Trap? January Brings Two Tests - Yahoo Finance
+- [Crypto] Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com
+- [Crypto] Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation
 - [Banques centrales et taux] Marché crypto semaine 50 : gagnants et perdants - CryptoTicker.io
 - [Banques centrales et taux] Le prix de l'or mondial clôture la semaine dans le vert, les investisseurs restent prudents quant à la Fed - Laodong.vn
 - [Crypto] Fomo App Referral Code "rohit40" – How to Read Charts and Analyze Crypto Market Movements - Steady
@@ -456,6 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] How to manage a post-IPO workforce that just became fabulously wealthy - Fast Company
 - [Pays émergents] India’s $814 billion stock market rebound faces major tests in 2027 - Investing.com
 - [Pays émergents] Fed hike: Domestic buyers, consumption, resilient growth to push Indian markets - The Shillong Times
-- [Crypto] Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger - Yahoo Finance
-- [Banques centrales et taux] Le premier mouvement a menti : BTC −20 % après l'emploi US pour BINANCE:BTCUSDT par AuricVerse_HQ - TradingView
-- [Petites valeurs en croissance] Docusign: An Undervalued AI-Dr
+- [Crypto] Michael Saylor Fires Back At Bi
