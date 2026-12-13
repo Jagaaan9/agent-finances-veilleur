@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T18:30:36.595817+00:00",
+ "mis_a_jour": "2026-12-13T18:40:37.045874+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44597.47,
+   "prix": 44580.7,
    "devise": "EUR",
-   "jour_pct": 0.94,
-   "mois_pct": -31.01,
-   "volume": 78.6240429,
+   "jour_pct": 0.9,
+   "mois_pct": -31.03,
+   "volume": 79.0834309,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic raises assessment of catastrophic AI risk - NewsNation",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcVhlYzhWU0FueTdHTnNld01fcW5FMEFDUFJmeTNJMjdLTzhDZ3JpMndCX0hmVGlCYXZoMGRkeDVrN0RZWHd6OFkyaVJ4QjZLRkFzekJJbUIwN2FYalR6VnJZWHBEVkxZOURPVGhHNGp0dUhybHV3YjU5aU1jOS15bDZSdDhLNknSAYwBQVVfeXFMT2lnVUp2T1VGV2RqNEJvX2J3ckFVOHlGZHZ1ejlQSThzWWdxQkFVN29qMm84TTVORnpZc2cyY1paS3J3bkg3eEhSNDBkTUNzSnhMYUU2ZGFxRjNNT21SaGZWOW9hZzE4SF9FR2cyYkdjQW5KSHVVWmlRTWNyZHJkMUt2MVlBQVU0TnZ0SFY?oc=5",
+   "date": "Sat, 12 Dec 2026 21:59:33 GMT",
+   "vu_le": "2026-12-13T18:40:37.045874+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic CEO Dario Amodei turns to Claude for business advice, says final decisions must remain human - Storyboard18",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPN2RkWXFscmU4VmJwVVhRaWEyTnJWN3ZjSjk1NUR5NDBQekgwckQwYnZsOW8ySDJwbEpOeWtWY3JQTDg1b3FUUEV3T0Y0VFB0ZEloSVN0bDlPNlQ2SU16SjZJbHRwSG5Ub3N3djBidmpLUlFYcGt1Q2dzZEhCdEp2UmMzdHE2b2JpVjh6SFdnN0dGam5LOWd0MUZfd0xsSE5sdTZWTEpkSUJSSUVkVUZtVWR0Y2pmSnBSWm1TbDVYb0Nvd0NmdXV6T1NDd0RhUXZLMlRHb09vajM5ZEdwSXRrT0ltbnE3bzZYNlE?oc=5",
+   "date": "Sun, 13 Dec 2026 10:31:02 GMT",
+   "vu_le": "2026-12-13T18:40:37.045874+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Is Broadcom Stock a Buy Right Now? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRjRxelpQRDl5X1lyVUU4aWpZWjhRWU81aUk4NDdHNl9TN1I1SWdTS2k0S0JKeTRxLWdpbFVnWFJnYWpVWHZ3Z1lyb0VZdEE3SWE0SWhacDExR2E0RWZUbHVuTmluc3FKSGJWTTVRREdQTG05dVpMQW5MLUVBTjVVcGNLYUtqb21VclM3UEJkNUdzTmhsMU50Z2VEc2NBam13OVRtOXRnVFA2bU5DQnd1Z1hvckZtXzVTS0Ztaw?oc=5",
+   "date": "Sun, 13 Dec 2026 16:59:59 GMT",
+   "vu_le": "2026-12-13T18:40:37.045874+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The 5 Best Stocks to Buy for 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb29rcC1NakgtTThyQWxNU0dmV09QRGl3XzNCOUZ5elBwSXJBdDRVOEYxRzRNQV9sMTZCdnU1OGFOa3JESFV6VW1jdG9hUWxIZzZwdjFSRV91Um95TlBrZDNja0d6Nm5JU21KZFd2a2JFVHJ2bFN1Tm45elprWmdZVmFGNG9TYTVwTGp4TVN3cVlrNlMxV3JHNDJiMU15SDI4Q2dDRm1yMWhUb3BKRGtFZ1l3?oc=5",
+   "date": "Sun, 13 Dec 2026 18:29:11 GMT",
+   "vu_le": "2026-12-13T18:40:37.045874+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQY3lGLVlBd20tNm5VRVJ4N3JLRVhfRm84X2VmYkItdDJEMkl6dzBTSTE1dEtrSUw0YmdLX1dOUWx4VkFITlNIYmdiU2tEdlB2YlE5aWk4eEhiTGRNY0pGYlVZY3F3aVZPajdEZkhBdUFhWmFMOVplTjB6TmN4TnNfTWhFV1lucnNUVzBPRUg0TURySVVmZzNoOS1KYzRLRF93LUZCZmwwdklTOERPd3ZxUzdjcF9vUVFWdFVYbGtqNE0xdldnWFlVajBRX3dBb0sxUHdIUnhoSWlyb21OR2FuRVYwV3MyU0h6?oc=5",
+   "date": "Sun, 13 Dec 2026 17:06:12 GMT",
+   "vu_le": "2026-12-13T18:40:37.045874+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PROSHARES ULTRA QQQ MEGA INTRAD (^QQUP-IV) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83N0dTQ2hnUGJtNm11SkRScXJqdWVQZ1pVNjFleHBuNHJVSnp4LTdVVGg3Z1BWNEVJb3ZWWWJyZlQwSzNqeGRDeHRFeUhVc2d6R3Y1R2dFTWVpeDlLWTZLa0NB?oc=5",
+   "date": "Sun, 13 Dec 2026 05:18:16 GMT",
+   "vu_le": "2026-12-13T18:40:37.045874+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 British Defensive Stocks With ROE Over 22% - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjlaOWJzcnR1dTdCcGFQdnJDODE1cHBPY0tOd2t1bUxOSjZ5dk5uVHRnYU1taGtva29zcWg4aXpQaVBhOEgwSENuRXR2YU90WDRMWm5abE90QmlycjdnWEFiQm92R2N4bUVfeXIwSkg1VFR0TWRTaC14ZGNzYUhVR3c0bmtNRnNPTXpYcG5CcjdTUEpVSV9HeHJUVQ?oc=5",
+   "date": "Sun, 13 Dec 2026 16:06:59 GMT",
+   "vu_le": "2026-12-13T18:40:37.045874+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "If bitcoin's (BTC) cryptography is at risk, so is your bank's - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbXBUNmhJVXMzb3dqazRZOGkxbjdrdGFlNHlYOFRGWGh5VGJmZ3J0dEo2aXZES1ExSFNvVE0yU0IzRzVqaXZ5ZDZKaDFKTVBZbDhMY1ZxMWUxM1pQWEttZFRqNDQ0RTloaGF5WVFzZHJXRFU1eFhibHdtY3kwVUo5TEY0V0xJYTMydFd1RjVfMHIxclJld25YUnJHSjZvUDZHWUxhcjRLMEdQMzRLVmw1SzR4c01kRXV0UHR5ZlpZcGEtZXdEMWY2ejFTNzI?oc=5",
+   "date": "Sun, 13 Dec 2026 17:35:40 GMT",
+   "vu_le": "2026-12-13T18:40:37.045874+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Taux immobilier 2026 : Barème, évolution et simulateur - MySweetImmo",
@@ -6454,62 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYkFqbTBic1l5bEI1aG9nY3FPMlo0TjREdjc1T2oycjNOYmFSdTYwcjlRNHRZR0RFclBtQkh1VGM0QnBuQk9yY3hsU3M4aFl4djJMaHhETWo0RjBTdHp6eHpkcnJ2YTgwQW54Tnd3NS03ODBaMUVLdnlrQlRkUXQ4Snk0bGpwZzJZWmZ0bVdUVzFxWTFpNGJmc1Ntcl9WaGUxRHBLY2JqempBQVhEcFJxLXBPbmRmUDRvb1FjVGtxUHZUcG5UbllYajJ3NF9WcUVyV3Vad3NPVjJWaEtWUEx6VnNCY2dkZWtWNS1UOHBtQS1nZw?oc=5",
    "date": "Sun, 13 Dec 2026 06:07:00 GMT",
    "vu_le": "2026-12-13T06:30:41.637894+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaENBYXQ3LVlXNGFRZWtsNHpzTmY5eUk1N213MUN0Y0JvQkFoeUtlQU1PUmhydjd3eU5uU3dZSFRQdmU5T3Y2UVY0R1RjR0FBcVNMd1diWjV0QzhrY1E0TlRfd2Q0SkJxeUN0a2FXODJTNFg1VWMtWktqSFo3YlNjSXpEd190cC00dmxhRXYxV1g5VFAzMFQwdXdoWHE1RUN3czNDZzNKNXoxbE11cTF0Z0VJQjdHRkRYUjg0b3RFZHlzTldpaG96Vm9mQ3FkT0VHaWw5OTBfOEMzbTROX0ZkUElFSXdvWTFFeEE?oc=5",
-   "date": "Sat, 12 Dec 2026 06:24:11 GMT",
-   "vu_le": "2026-12-13T06:20:41.142659+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "ANTHROPIC CDR (CAD HEDGED) (ANTH.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1eTlxb0ZqNWNvTkhNcTVkd0FSY1hsWW9DZWpTaGNsZzFIMkFyemtkMGR1QzZsdFNuSFJrMGE5RDZfV01iQUtOUm9EdVVOS21JNThMb01n?oc=5",
-   "date": "Sat, 12 Dec 2026 21:14:51 GMT",
-   "vu_le": "2026-12-13T06:20:41.142659+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Amdocs (DOX) Stock May Still Be Undervalued On Earnings - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT19Sc2xWbHI1c1Uwd000ZmR6bm03dE1oSHU5aW1FcVpQSzd5ZFBURE1RWmVZd1V1Z1NJOUgyVmp1X0toYTE3TjhtdTFmRDNvMHdoUUx1cXBaZkV6S2RiSVZ2eXk0WDNSQ3ZUb290MnlvU010dS1mdUFkcUw1b29QRTRITWViQVY5WWtzV2JpLXBKaGJ4MFE?oc=5",
-   "date": "Sat, 12 Dec 2026 22:11:44 GMT",
-   "vu_le": "2026-12-13T06:20:41.142659+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Thomasville Bancshares (THVB) Stock May Be Below Fair Value On Strong Excess Returns - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMUlhcE52cUlRZDhCWDQ3M3dFWi11djF1aE5DblNxYWdFcVZUR0lWSDFmTkxibFU2bElhd3hHYTZjV2MxRG9YbTlpenRWRkxhTl9TQnBjMnE1Wm51V0dFSHJ5d1VsQ293S25tdjhpVXN5SVJhbGRHT1dQRjNPLVZkT1pzWlU1QTQxc3VrTEtwX1ptcDRoQ0xocF9tQm5oNGdmOGNCdg?oc=5",
-   "date": "Sun, 13 Dec 2026 05:14:00 GMT",
-   "vu_le": "2026-12-13T06:20:41.142659+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What is Nano (XNO)? Fee-free crypto transfers explained - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jRGVRN3RxOGV2R1VDcUVtY293ZHRYYWxoYkx6amRqaFdaWk5qMEdMajE0OUxOY3RweTd3ZzEzNUpDejRRZVpJOEhOaC02bXNzYXY2M3JqNA?oc=5",
-   "date": "Sun, 13 Dec 2026 05:14:35 GMT",
-   "vu_le": "2026-12-13T06:20:41.142659+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end repriev - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbW1xbjVOeWFtem0tVEFFOWlJbHVlYXA3cndORVBibU4zUUVqTEQ0OWFoaFNOYkpSa29UQkc4bzlVTEVLc1VQS1JkdTRlRkFTeGtBQmlocm83amlUbG5EOGVCREIwU05YYzlERmFFU05QVE5sUENlT1lKS0hjbGV3SkZvY0VBWG5KeDNfVE44YlRtOVZlamJpdHlOdnlZRlN1RS00YnFEa0tidGUzdlBnMzhfZzkyVzcyRUNMTTlfVVVabWRpSHZzT2ZnSDJDbDFyMmFyNjRTYi1NdDRNNVg3RjFRUk4zcHlnckRGSDlUSEVGUXFramZDOHhwN0N6UlRFS1pXS05kMXRsenPSAZACQVVfeXFMTUM2RnpFQ2FSOWFEaFJxRE5ONUF0SXVXcUIwNDZOVHhpYkhmYjNYc3RWQWtyRjBfM1hISEZMdk81TVcwMzV2bk1sbUdRMjZjaV9WMXlCQl9YbXB4aXhkSmg5SUpVOUtwUVRIVVZYX0loYUk4X29VUVlhVG42cHgzb1JUNmo5S0VHVy1TNUdJdjFQYnNSc2MyYmRaSlRCdHh3S2MtUE9JZk45OHduWEg2ZzM5Mzk3STU2T2V6Si1FdXk0dURPS2tySDN4WkZsY1VqeDJHNV9Pd0E1ZmNIa0Z5RTZ1eGJjZUtvem4yQkpucWRnM0ZBdFdMbzVmS0lOblJRUFdYZVFoRVdaWjVkcG14Wm8?oc=5",
-   "date": "Sun, 13 Dec 2026 05:29:34 GMT",
-   "vu_le": "2026-12-13T06:10:35.253143+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Co-Founder Donates $2.4 Billion in Stock to 20 Million U.S. Children - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaFVjNWk3cUdMQVVGM0pHVTFZajZFZnlUdERiTy1MckdSU1ZfLWpJZ1Q2VnJtRVZqMl9WaFh4VzVXNm1FMjFDMGNURlRTNjNjdTZGeHJTeUV4UmozeGUtb1FvbmVxY3lWVXpLMmNPNFd0VXlhbFVoVXJjeUItdHBYbXoxal85NU5V?oc=5",
-   "date": "Sun, 13 Dec 2026 05:50:19 GMT",
-   "vu_le": "2026-12-13T06:00:37.518608+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeVgwVWczVVVhVnV2VnJBVE1zeDgyUGpKaHBTU0FFTnpTLVFoX3l1emxfeHNrYjZsbk5mUkpYVkIwbTRWZW5DTU5XVEk4QVdqMU01cTJVVWR2ZjI1cGR5d1hTN1pGTjNXNi11elRWRFR2T2Z6WWVCOEw2aEcxc0E2ejRGWE9tZl8zTHZNYWR3QnBidks1bFpDbm1SeUFvMWFRUWFnUFYwYU5TbGxfbGFUV3ZDQjNmSTRFcmE1TTVoX0RoR3h5c3NNV25PRThqbTg?oc=5",
-   "date": "Sat, 12 Dec 2026 13:11:02 GMT",
-   "vu_le": "2026-12-13T06:00:37.518608+00:00"
   }
  ],
  "erreurs": []
