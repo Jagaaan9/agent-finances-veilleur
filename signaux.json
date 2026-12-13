@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T19:10:35.474369+00:00",
+ "mis_a_jour": "2026-12-13T19:20:35.188396+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44499.17,
+   "prix": 44445.81,
    "devise": "EUR",
-   "jour_pct": 0.72,
-   "mois_pct": -31.16,
-   "volume": 80.77624495,
+   "jour_pct": 0.6,
+   "mois_pct": -31.24,
+   "volume": 80.94590587,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,76 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Au cas où le monde s’effondrerait… » : les nouveaux riches de l’IA se font construire des bunkers familiaux en Californie - Le Parisien",
+   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbTg0dTlLNFR2d1R0Wm9PVUF2WmVTV0hmVk5jeFRwd1I4VE9Sb1BlMDNOV25PaXBDaWduWUtka0dURThXR2lRREUtRlhsRDZCV2dFdEVKcm9ZeU4wbUw4bGpkbl9ZaFg2MGtCNFNvdVI1cU5EYnk4UmdnTERjNDdyNlFJOE53U1NhdUt6Um1TNUxzamJqUWp0QVZCSEducEFuOHBkMVNRdVFoeDhkZXoxSEFsX3dmWll4cXBpZjhuM0pqOEZJbEtKN0tULXYxREdQSFhSSG5mSFpSOFJUX1lhUFZFdFJYcnoxVlZmOTYwa1hJMWpVdmNia3Vmc2c4dDlaOUNKTWExNjNzMnhfSml2SWNBU25sWHJGMVdyQw?oc=5",
+   "date": "Sun, 13 Dec 2026 19:18:54 GMT",
+   "vu_le": "2026-12-13T19:20:35.188396+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Tom Brown promet des actions à près de 20 millions d'enfants - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVVKR0NwSEp2NjN1UEh0TmRWQ2djQkU4c2Q5aVJFR0dmQTNqYXVCbDRFLUJ2X3hLZ3d5dFdiZUF4Zm1YblM2VjZJRlFTbVJzVWxwWXF2RE12OWtBakVzU1NKd19qMDhoUllyNnpBV2theDJEUlVKa0F0eHBOVlNSRGRTYWI1WEZSaWxiTGZEcG9fLXZNYlE?oc=5",
+   "date": "Sun, 13 Dec 2026 19:04:57 GMT",
+   "vu_le": "2026-12-13T19:20:35.188396+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le CAC 40 recule de 1,4 % sur la semaine, pénalisé par le pétrole et les inquiétudes sur l’IA - Zoom Invest",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONDJqdnk0Nms2SzNRTFZuRVBleFNUdjk2TTdqaHpXUU04Y2VacVNkay1DTFZVb0xUajMzUEZncXBEZWMyTjY1cHFmVkxuQnJpekItMjVFTVVnUDF4RlNuUDZSWjBoMjlYcmVZTzJ6RkMxX3VHY29ZcFZ4TjJnYk8teVNtR0Z0SlNtbVpVOWl2RjFhaVBFSVlIQWdNc2ZsYlRxczNUZWtXcGNiQmpma0hhUlZQTG9PdGpkMzg3b1lON2xRbklxamE2SkI2X2hwdWdJVkNIUQ?oc=5",
+   "date": "Sun, 13 Dec 2026 18:01:00 GMT",
+   "vu_le": "2026-12-13T19:20:35.188396+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Pour Villepin, \"le phénomène Lisnard\" est \"un malentendu\" - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPV082SzF6Rng0RTVBM01TNGFLa1ZWN2tNV3RMLUxFMHNTUktkdTFIb2FFdjAyWGUtWWhCOUZaMEkxQjZMX3kyZVRmWHlZTmtYd2Q3RXRkLTRjcVFkRWliMHpRQnA3Q05aSHpYd3NLbTJIbXhpYnRoaXFoa01EbThYRjhvWEprOFhFQVR4amFBRmY4OENDcjBZMndKcTBodTVPaWZDZFZsU21ETkZMeEdnVWtPN3R1Q2ZoOWtLUWdhN09QNDl6TGtsOHY3Mmk4b3dCSnpxX2JmclFINHdidkprUl93YndURTA?oc=5",
+   "date": "Sun, 13 Dec 2026 14:21:00 GMT",
+   "vu_le": "2026-12-13T19:20:35.188396+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les dirigeants du G20 arrivent à Miami, Poutine attendu en visioconférence - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNX2xxT2RtOXJabU5DVUVyWGRxQXRTZVZUMUdBQUVEWDlqUzNvV08yZjhLd3E0cVVkazdlclJXY2FZbS1URDhpbzdtZTdSN0FzQWZxZHZwTkw4S0QwaWdUUDVfWXhtZTY4dWw2bWtfYlZGR0VCUW5uSElNWnpoTm5jQmZVRTlvdGNQa24tRUFkYm5SYVV3S0JIMjNYS2ItNXJpS1NBTlZhRnEwUjI3MmJKbXRGZl9VbldfY0sxSURXYVA5OFJzalNCdnVYajhCUUVTWXl6NmNaTnUtMERwRC1BbFJrOWd5ODVpak9FaHh4RmJOTlRObG9WMkRYdHktMlVDTHBaRFh3WmpGeENH?oc=5",
+   "date": "Sun, 13 Dec 2026 15:54:00 GMT",
+   "vu_le": "2026-12-13T19:20:35.188396+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "South Florida Dirt: Terra wins Seaquarium vote, but the legal fight isn’t over - The Real Deal",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcjd4YS1VaUZJVU53RGRwaFhqLVE3ZjVhb2xlRUpZVWVMT1AwbUU5dnVKNVh2OGVoR2hxR1lRNVF4aXZHa19VaURKSFlGSjBLQ3ItMDRlaW5oZ3FTbnQ1eWxuOTY4RVA4RGdvcHpnV3c4RG1nWkNrdzJjYUpTb01wYU9wOGNZZTUwUVd5b1FHSGVLZEItRzI3TS1OMV9wUQ?oc=5",
+   "date": "Sun, 13 Dec 2026 18:00:00 GMT",
+   "vu_le": "2026-12-13T19:20:35.188396+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "What Is Unilever (LSE:ULVR) Signaling With Its New Beauty Leadership Hires? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWjVZY0J5bjBxY3E4eXdjdFc0anNsc0dKVUNPSTJ2ZkNxdW1UZmhTcUJJc2ZaZ29rWjlPZVI1aHZCODhieW5RdmNWeGcyNjNQanZjR1I5eXhLenlRRmxsbGM5dVBRcm9hZHlJbTZlQkpsZmUtSkdlTXJnQ0pCQ1ZQbmlVSWZjZjE5Mk5LazBaSE9PS2N3M3BBYjNUaGFZbU5CaXFERW5LN243N1daQ1FEX0N2cnd4dEpMclhIRWVFOFVqYzlZQV9RM3lhZDjSAdIBQVVfeXFMTU53eE9WQ1lSNC1ZYnBpZmR2NHp5cEhMSEJFSlNTTVZ3ci1qZ0ttLWRoemY2dUNTb1hhUW9rRWpOM0YtS09NVTA1NzZIbXRIU3NKMUFSQ1VqS0ZsRG9qQ3ItX0FfMmpLTU82SENTLTNQR3B6Z2FzT0RxSnNmUFpZT085RE9kUi01YzdtQnhpeGFGYkdzLXBSTnJjLXdYb1Y1ZUx4UTVZVDFwVEtPbHM3UF9VRGZDRmJhQUg2ZWF3cG5CNnBMdnUtb3ctcTU0MnRUUW1B?oc=5",
+   "date": "Sun, 13 Dec 2026 19:07:09 GMT",
+   "vu_le": "2026-12-13T19:20:35.188396+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Themes Transatlantic Defense ETF (NATO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0tWHpOY0lYb1hsb0VmMnZYOVBqaGhEbUdDczY1MDBEZzN3Y0V4SUxWNWZyRHFYU29PSjFJQldOVXJ3YloyUERzc0NCTjYzcW8ya2c?oc=5",
+   "date": "Sun, 13 Dec 2026 11:21:15 GMT",
+   "vu_le": "2026-12-13T19:20:35.188396+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 13, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR2ZWZDlGNW9PNDFDSHI1UDRGRG1XbHFxT1RfVHVrNkRCeEk5Ny00LTg2Q2lMOTYzMjg3Y19hNmNoVHo4UGNiQVNCUkxhZ2FqWWVZSWNSZXc2N0M1MGxCNVAzZ2tZYml1cEpvVTJTWjdSUEpwVVpwYmhSbUNBMzBOdWpWbHFKSkhldEJDb2xjU1d3cHFlc2p0N3RTdEtEdzBiWGxvcWwydVlVa0tDV3c?oc=5",
+   "date": "Sun, 13 Dec 2026 19:04:37 GMT",
+   "vu_le": "2026-12-13T19:20:35.188396+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnZnRnFEaFp2d0VFTG9xZkFtbzQtNElrR0VpUE41QmhlNzRUZ1RGRTdfd08wd0RMVVFJQ2x4WVd2YnNET2NKY3VvQi1OYmMtWGpITzJvV1JfY3FyOS1fZE41UnlEamlRRVQyS1d2c1JYSE50clVHcnZzcjJBXzdiTDBiaklrUjc1MlE2eVdOQ2w3TTgzcUVtaU15RQ?oc=5",
+   "date": "Sun, 13 Dec 2026 18:57:37 GMT",
+   "vu_le": "2026-12-13T19:20:35.188396+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Beijing Should Give K-Pop Another Chance - Bloomberg.com",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcTRKOGNYQkdxTXJxc1ZmX1VDNjB4amQtSlZ3dWwzVjFRUWZIZDJmM3paX0ZrRDJDWnB3TU5yS1gtaEFUT2J1akliR1QwZFN2SzlEQ1VwVHpSLWlfWnhWQktMVmVERloxM1JUcVVqQ1BTVUVaN1VSUzExWVExQi1qOWg2V2tNY1ZxejlYc2ZsWDZjQ3BOZ0JvZHBB?oc=5",
@@ -6440,76 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4VDlPMkxGMnlIZUpYQVBQbkZ4QmNwLWZWNGhOUEJnOVdjVFhzcjVOLUlZdTRNbGZIUWRxS0lnR2NPVkpQc291bjkyVlNiTHluSGJ1QnMxUlFUYm9qTWt0QXMtcDI0dk13YU02OHpHX21tQXhGR1E?oc=5",
    "date": "Sat, 12 Dec 2026 19:07:06 GMT",
    "vu_le": "2026-12-13T07:10:35.988589+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "AGH Stock Rises 20% In Pre-Market – What’s The Trump, Drone Manufacturing, Pentagon Connection? - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdWpOOFEtdno1dDFhWDBrX3FRTGJpUXd0N254NE5JeWIwQlZjTWp4NUR2dmJiemxNOWFiNVlNVXhYVFo2V2lEQUlhYUVZLXZtSENqcGgxWThQekk0SmxlU1BiSUlCMjdzakFyMGp4TVNuWHd2STMtMzBpUmlDN1RfTTFNQzVNVl9TelFNR3lReDByM09nNVV1a1JhOTdRQXVQM08ta2x4d0JvcTlzdUdiMQ?oc=5",
-   "date": "Sat, 12 Dec 2026 16:39:14 GMT",
-   "vu_le": "2026-12-13T07:10:35.988589+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Sandisk Sees Strong AI Data Center Demand as Consumer Market Softens - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ1F6UExLMEVnbzRZck0wS2o3aThuVGsyUTI2UzNWN1VVTzZzSEVpdHRzMFVSSWxHRi05OWt2REoycGcxZVM4WnpFbG5oVjljaDFxVkoxaEY4aHFMX0IybHJQV1R2b25LcFktQndIdG1PeGpNaU55TWxyQV83S2Rwc0tkclI2RUpSRDMxcG0xRnBpSE95WVlPM09SZjE0dw?oc=5",
-   "date": "Sat, 12 Dec 2026 21:12:00 GMT",
-   "vu_le": "2026-12-13T07:10:35.988589+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Pradeep Metals Ltd is Rated Hold - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdzctcl9WTkJqTFNnRVNnclNyd1BHT2tLZ2ZVeTBoLUVRci1BVWdWSGFROVVmcU13RUZmU0duN0x5NkxHcHJnaHNsNlJpWDVQMDBBRERIckMxa0ZrQXl0RnNXcU53d19FaW1mam50M2FLV3poMW42ZjZfQU90Nk9xeDIycHVLZHVtSHdqcVpwNHR0QmhZS3Z2cmNn?oc=5",
-   "date": "Sun, 13 Dec 2026 04:40:45 GMT",
-   "vu_le": "2026-12-13T07:10:35.988589+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India allows unrestricted duty-free raw sugar imports until July 2027 - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdEFxNmhRMGZYQ3R3RXZHTHlNc3h6RkFJTUZZcVg0S0l4NnpsMWZuUXlVVjNZWkc2QVdzU0lmODFXanFrZXZrSVJsVFBScS14VlFuRkJsN2Q2ZkJrUXdlQUpWMENKTW51cDkxT1RiR1pKVUxLT1FNZDJFa1ByWjd6NFNGemtVeDBJWG9taFpLa1B6OVdsaXhGMXpxQUhwcUZHc1NzYWNDbGJnMlBRWWY5UGxrY1ZYTTRrd3ZvenV3RQ?oc=5",
-   "date": "Sat, 12 Dec 2026 17:31:17 GMT",
-   "vu_le": "2026-12-13T07:10:35.988589+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "BWX Technologies, Inc. (BWXT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GLUp3Rlh5WTRhTEs3MWVOMlVUQXp5enRkUFFrS1NPZTU4QV9JM0VKRzQ3S0NKQ2JTQnBoVklXaVc2S2FndGZ2VkNXVzFsV0lYTWc?oc=5",
-   "date": "Sat, 12 Dec 2026 08:36:33 GMT",
-   "vu_le": "2026-12-13T07:10:35.988589+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 13, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2s4LTVWYmp2UVNrM3lpdGoyWkN1dTZZdklTZ0t0ZWg3LTE2Q3hONzQxLTJDenZFeDB6WllpcDhPREdZOGNRWnF6MmJfS0dZbVJWSTBESGRRYThEMDJDTm83c0NSNkJxOWJVZWRXYTBiZENTVlhPLTVTYkhzWTdoUmxsMDBJRUNwMi0zWk9pSDhka2U1TUtDTm83U05jUHdUSm9MWlREOW1CUWFTQnc?oc=5",
-   "date": "Sun, 13 Dec 2026 07:06:50 GMT",
-   "vu_le": "2026-12-13T07:10:35.988589+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "A Company Holding $18.5 Million of Customer Investments Suddenly Has a Liquidity Crisis - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObHpsb3JLb0FlQThoaXBxcjVUWDVlREttVmNXX24zQ0lUN0VlRi1HVUJPZV81TVo3T2RXcHkyc1Q4VlV0WlJaUmZfdzd2UW1jaUJHekRmbXRKV0tUbXRDRzdVWkZDblFtTnF0NU85X21fb0IwdTZkdWMtQTVFZ1Y3S0pTOVlOYUJMUnFoeVdqMjdQVzR3alJKWA?oc=5",
-   "date": "Sun, 13 Dec 2026 06:27:00 GMT",
-   "vu_le": "2026-12-13T07:10:35.988589+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Avec une hausse de près de 87 milliards de dollars des réserves bancaires américaines, comment les prix de l'or et de l'argent vont-ils fluctuer ? - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb0dqb1NfOGRSNjQ2QWd6REdBMkkxay1xaDh3YnRUd1NVbGgxZndPTC1rQVdpcVJVVDFGR1ViSXhQZGFxb0FHLUEyUnh5WnBWR0dySXBYdkEzNWVGNkpKMmRQaXBldGxZZ09OOFBJaGdENlh0YlRZUUx1SWpxLXhEMW13ejJxY2RtZHRGSGc2Y3ZRbmNrYTlXSzJ6SW8?oc=5",
-   "date": "Sun, 13 Dec 2026 02:22:59 GMT",
-   "vu_le": "2026-12-13T07:00:40.916248+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "HubSpot (NYSE:HUBS) Looks Undervalued on Decent Value, Growth, and Cash Generation - ChartMill",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbTdLa3lGdTdWcnc2enBESnZvY2NzdFVIdzBucXI5dVZCMXlNS1JiZENtcU1SbFU1cll1MC10cTdXYnFHSUg5dTllSDlIU2NSU2k4WnlrbnVfQ21WSXpEMWsxdkdYYjZqOGRKSTgwSmVXNWZMYnVDN1NTY2pKdDJGbDV5M3FOZEVkNktvWnNrT2o4UEdRa0tfTmxYRExJWDlDLUpEVVhPWEFwU19NdHZWMXJTMVR5VHE4ZzhVS0hGQndpdllqVlc4Vg?oc=5",
-   "date": "Sat, 12 Dec 2026 12:10:43 GMT",
-   "vu_le": "2026-12-13T07:00:40.916248+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Wyndham Hotels And Resorts (WH) Stock Looks Below Fair Value On A 7% Three Year Run - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2FsakI2WENkcC01WVFtMi1JVzNMd3lBLV9ibDFnaGpKbGZqRHBSdzdaUHM0VVd3QkJ5Sm1OT19aejhzVmI0enJOZ2dpT0QzWDlnQXd3S2FOeXJfclJ5cXdzVDFUU0JyN3B6SFIwMkctT3g5VnlxN3ZjNkR2elhmZ0M5TXlvNndTZ3lMdzhRUHFlTlhqbzg0R09WeU4?oc=5",
-   "date": "Sat, 12 Dec 2026 22:14:23 GMT",
-   "vu_le": "2026-12-13T07:00:40.916248+00:00"
   }
  ],
  "erreurs": []

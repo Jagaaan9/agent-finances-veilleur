@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44499.17 EUR, jour 0.72 %, mois -31.16 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44445.81 EUR, jour 0.6 %, mois -31.24 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,16 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Au cas où le monde s’effondrerait… » : les nouveaux riches de l’IA se font construire des bunkers familiaux en Californie - Le Parisien
+- [Anthropic (FR)] Tom Brown promet des actions à près de 20 millions d'enfants - Brief IA
+- [Bourse de Paris et Europe] Le CAC 40 recule de 1,4 % sur la semaine, pénalisé par le pétrole et les inquiétudes sur l’IA - Zoom Invest
+- [Bourse de Paris et Europe] Pour Villepin, "le phénomène Lisnard" est "un malentendu" - Bourse Direct
+- [Bourse de Paris et Europe] Les dirigeants du G20 arrivent à Miami, Poutine attendu en visioconférence - Bourse Direct
+- [Rachats et fusions] South Florida Dirt: Terra wins Seaquarium vote, but the legal fight isn’t over - The Real Deal
+- [Pays émergents] What Is Unilever (LSE:ULVR) Signaling With Its New Beauty Leadership Hires? - Simply Wall St
+- [Défense, énergie, matières premières] Themes Transatlantic Defense ETF (NATO) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] SOL price on Dec 13, 2026 at 3pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery? - Yahoo Finance
 - [Chine et Asie] Beijing Should Give K-Pop Another Chance - Bloomberg.com
 - [Intelligence artificielle] Nvidia’s Competitors Are Trying to Close the Chip Gap. Investors Want In - The Daily Upside
 - [Intelligence artificielle] The 5 Best Stocks to Buy for 2027 - The Globe and Mail
@@ -452,14 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Whales Cut Holdings by About 40,000 BTC in a Week, Ali Martinez Says - PrimeXBT
 - [Anthropic] SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia - Yahoo Finance
 - [Anthropic] Anthropic’s China chip export stance remains unchanged - NeoTeo
-- [Bourse de Paris et Europe] Kone décroche un contrat dans la City de Londres - Bourse Direct
-- [Banques centrales et taux] All I Want for Christmas… - Les Echos
-- [Chine et Asie] Global top stories this week: Broadcom's AI boom, rate hike, AVGO in focus - TradingView
-- [Chine et Asie] A transformed Shenzhen becomes a favorite destination for Hong Kong residents - Le Monde.fr
-- [Intelligence artificielle] Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia - Yahoo Finance
-- [Pays émergents] Northern Trust iBoxx 5-Year Tar (^NQ5HANDLT) charts, data and news - Yahoo Finance Australia
-- [Crypto] ‘It always comes back’: Bitcoin’s crash wiped out one investor's $425,000 savings. The brutal reality of leverage - Yahoo Finance
-- [Crypto] How a Bitcoin ETF can record an inflow without a new market purchase - CryptoSlate
-- [Marchés mondiaux] HAMISH MCRAE: This isn't a crash so investors shouldn't panic - the stock market is just letting off steam - This is Money
-- [Intelligence artificielle] Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond) - The Globe and Mail
-- [Petites valeurs en croissance]
+- [Bourse de Paris et Europe] Kone décroche un contrat dans
