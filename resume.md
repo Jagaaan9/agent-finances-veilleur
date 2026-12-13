@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44321.89 EUR, jour 0.32 %, mois -31.43 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44468.42 EUR, jour 0.65 %, mois -31.21 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] China Inc. Globalization Weekly: Yuanji Food Lists on HKEX, Thunderbird Innovation Secures Hundreds of Millions Yuan Series C Financing - 36Kr
+- [Chine et Asie] Li Auto Inc. (2015.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Pays émergents] Emerging-Market Rally Has Room to Run, Wall Street Banks Say - Bloomberg.com
+- [Pays émergents] NSE participates in India-UK financial dialogue, discusses capital markets and fintech cooperation - https://www.indiagazette.com/
+- [Défense, énergie, matières premières] Auto industry slump gives booming defense sector a hiring boost - CNBC
+- [Défense, énergie, matières premières] Top Canadian Rare Earth Stocks For December 2026 - Yahoo Finance
 - [Anthropic (FR)] GPT-6.3 Astra révèle la dépendance économique d’OpenAI au lancement de nouveaux modèles - MacGeneration
 - [Intelligence artificielle] Apple's AI App Surge, Chip Rivalry and a Surprise Stock Purchase: This Week in Appleverse - TradingView
 - [Crypto] Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying. - Nasdaq
@@ -455,11 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Grayscale Named Key Trends and Promising Crypto Projects for 2027 - Incrypted
 - [Anthropic] Ratings Monday, 303 Million Shares Unlock Tuesday: Anthropic's Biggest Week Since Its IPO - FinanceFeeds
 - [Anthropic] Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…' - Yahoo Finance
-- [Intelligence artificielle] Nvidia's Grip Wanes as Five Inference Heavyweights Rise to Reshape AI - 매일경제
-- [Résultats d'entreprises] Lowe's Companies, Inc. (LOW) stock price, news, quote and history - Yahoo Finance UK
-- [Chine et Asie] Are Chinese Stocks a Bargain or a Value Trap? January Brings Two Tests - Yahoo Finance
-- [Crypto] Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com
-- [Crypto] Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation
-- [Banques centrales et taux] Marché crypto semaine 50 : gagnants et perdants - CryptoTicker.io
-- [Banques centrales et taux] Le prix de l'or mondial clôture la semaine dans le vert, les investisseurs restent prudents quant à la Fed - Laodong.vn
-- [Crypto] Fomo App Referral Cod
+- [Intelligence artificielle] Nvidia's Grip Wanes 

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T13:30:35.275096+00:00",
+ "mis_a_jour": "2026-12-13T13:40:37.284212+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44321.89,
+   "prix": 44468.42,
    "devise": "EUR",
-   "jour_pct": 0.32,
-   "mois_pct": -31.43,
-   "volume": 51.40695925,
+   "jour_pct": 0.65,
+   "mois_pct": -31.21,
+   "volume": 52.33746233,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Inc. Globalization Weekly: Yuanji Food Lists on HKEX, Thunderbird Innovation Secures Hundreds of Millions Yuan Series C Financing - 36Kr",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zakRZX1JQZzZiMzN0UzdvWktPWTQ3cncxUFNPMi1URGY3LUFvZVEzVTVQUDBoSmdEUlJiTm15Y1Q0ajhwcWxGalpzbXpBT1J6dnhR?oc=5",
+   "date": "Sun, 13 Dec 2026 01:30:40 GMT",
+   "vu_le": "2026-12-13T13:40:37.284212+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Li Auto Inc. (2015.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kbUs1VGxJSWV6RHVIRS1GR2hHa2NOVEtCcnF6cjFIY0Y2STN6VW8yWkVSX2tQd3NrMGVFLTk3SE93VVkwNHRmQmQ2WFc3Z2dxUDllMjhn?oc=5",
+   "date": "Sun, 13 Dec 2026 05:20:34 GMT",
+   "vu_le": "2026-12-13T13:40:37.284212+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSVlfZ0Q0d05BckR5dExrYXYyanN0ZXpOdHVoMktiRVY2bWh4UTJqR24ySmNrbC1vdkdKWk85bFZLb3FfOUNxQ29WczgtbDhZcDRHZ3phZjlGVFlobEN6S1ZWeFhadllvRi1aS1ZrYjhON3ZyN0lfVEFubXp1c1l4em5jNHJqZy1lS2VNV2NCT1EtU05TbjJvMjVObU9TczRfcXktazhEeTJneFNEMThN?oc=5",
+   "date": "Sun, 13 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-13T13:40:37.284212+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "NSE participates in India-UK financial dialogue, discusses capital markets and fintech cooperation - https://www.indiagazette.com/",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNTZjUk5hNFByOXdJWU45Ym5UNURMYVlieEduZ05UY1pFMjI2alk1T1JDTWx1WlliMzR0S0pWTUUxMWZjM19haFJHTXROWDRHbUlxUHl3RzBRcHZfS3VOUS0zN0NtbDd0QlFFU0xsYkszTFFXX09uX3NjYUpJSlZuOXhEUUJubW1VRjdDSlNmbS1lWXN2aEVXMHc3MTBhTEpvbXExd1lybjg5TVFfdTJPOEFmc3VOeDktczdWV1pzUjY1RUJjZU1zSml6ajVmc3ZLaVBHMU5RbDM?oc=5",
+   "date": "Sun, 13 Dec 2026 08:13:00 GMT",
+   "vu_le": "2026-12-13T13:40:37.284212+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Auto industry slump gives booming defense sector a hiring boost - CNBC",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2YTNscDJVQ0NhQWlyUm1vdVRVZ0UweVZGakF3X3k5blc4b2RVWnRQeE1HQ0kwYlNWZG83eUhqSFczTkY0Qk50LTlTMHRvSlV6RTNIZTlheFBPWEpDX3U1VDNZOGdhNTRXMUVhNtIBckFVX3lxTE92cVFvQndYdjJjQk1ja09ZN1VhdnBpa3FyWm5BOFJyLW1SVXhzdUl5clR2NFdHVkJQcjJIS1o2RHIta29jM2FLVUVtU18zb2RDa0p6MlNJLWlRd3JkZExPTUp4eUVjWE1WclQwaGczS0hzQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 06:00:01 GMT",
+   "vu_le": "2026-12-13T13:40:37.284212+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Top Canadian Rare Earth Stocks For December 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR05RNzNkUXhOcXFJcmlVQ3RTZXRocFVqM3ZrVHo5M2cyX3RpY2ZFc1NQT0lsLVJ6OXhPU1ZnQWhXdzdENGNZbWw4V1BKekVLX1l6M1hOOUpuQ3BHSnp1TWV3T3paTHZSdUM4Q05BM0k3ZlhXSlg5OWxiUTRnZHlMdTdDYVkzVmRxT280cU80NHU2NmhLWFdpLUdqNA?oc=5",
+   "date": "Sun, 13 Dec 2026 07:08:00 GMT",
+   "vu_le": "2026-12-13T13:40:37.284212+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "GPT-6.3 Astra révèle la dépendance économique d’OpenAI au lancement de nouveaux modèles - MacGeneration",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQR2NzYThpci1PQ0sxUmFqUlpuczRXYmdFMGtLUkFqNW9PTkZvdkVKeVNxNGd3NEZydmVMTFhYRWp1TWJUeHF0a2RPWTNqeVVjVVFZTHEtU0NUeHRja251OEFqVlN0ZDlnTWFnTHNxbHUwTlNiUXh4MlRSd0gwM3ZOY2lWYklNX2M1V3dYLW9ZUVI5SnNpa29qNy1XRGY3eDRYTEdHT0ZoZ2NIZFBvTWdldHNXOXJsR294UGczbzNGTmlhbHZPSWNqeVRKczF6Nmtic0w4NmwxUUoyTzdRTDVIdTAzc1JvLXpqX1R5aFE2cndtaUliMU5QOVlPZ3NJamItUjN1Q19HWVA3cVFNbkgwSjNfanR6UQ?oc=5",
    "date": "Sat, 12 Dec 2026 21:05:00 GMT",
    "vu_le": "2026-12-13T00:20:34.540437+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
-   "date": "Sat, 12 Dec 2026 23:22:50 GMT",
-   "vu_le": "2026-12-13T00:20:34.540437+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Sun Life Financial Inc. (SLF.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KS0ZGVkJ6aGc4enRna2MzeTB6QklsZjBqQVV2Wk0wdm1kQmhKelF5NnZUdGFMeGRfZWQtU19vOWc0bjBNRkd3bzZ4UWFzNXk3a2dONA?oc=5",
-   "date": "Sat, 12 Dec 2026 16:18:03 GMT",
-   "vu_le": "2026-12-13T00:20:34.540437+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Indian Hume Pipe Surges 8.25%: Mixed Technical Signals Shape Weekly Momentum - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUEoyN3ZFZDdRbS1zakg1M3Y1dC0tZHhORkxvaGJzOHNHay1JdHF5SUlSREQ0c29rSll2SU1DY2UydUVjUzc0YVBPaEllT3hjcmF5cTNFRjJNQWZiUmhRTkNKVnNmUFpDa2JKTC1BdnJGMW5RcGhPTV8yb19aNmZpTHNFRFVrd3d3cmp5Rm8zZDNmM21XbWpzaDZFSDA4TDAzamNRenZzd09iOThMWXpYUEJaeXlwOE1NZFFGd1N1bGJ2ZmxXdllhcGVnYw?oc=5",
-   "date": "Sat, 12 Dec 2026 08:40:04 GMT",
-   "vu_le": "2026-12-13T00:20:34.540437+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmloZUx5QWJsbHN0LXBSOFpNRktDTVcwQ093UVVKSTB5WVRSaGtwaFJOR3QwbFl5bV9pMDhVSkJpdjVRZ0wtcnowdlFZWGJ0VEdqTnJFRFZjS1dVY0JOYm1LVWFleWo0OF9Pc215NkEwOHV4VWMya2g4UWtESmltSjRiOEhqSlhWcVV0SW5RMVowSzdMN1NwdkRMSWZYUGFLeGVXbkFCUWRTQldwbHJwS0hraE8xQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 18:14:21 GMT",
-   "vu_le": "2026-12-13T00:10:35.747754+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmc4M190bm42S2JJRXBNNW9RdndWY09pU0ZXOU1FMC1wdksyT0hIeVlGU1h0aTZKSGFTOHA0MlhCS2tYSkZSeUpwblJnX2l0Z0E?oc=5",
-   "date": "Sat, 12 Dec 2026 23:08:46 GMT",
-   "vu_le": "2026-12-13T00:10:35.747754+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "TP ICAP Midcap à l'achat sur Stef malgré une consommation en berne - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOSml2VWhmVzFCX0ttT3EtbW5fQWdEY29CUWtDV2JkaU5GSVFlWG1SNG12YlFibTk3cVR3U2Q0VnhWWVJlczFZNHp2QmlaWkpDUDlyT1VxUTRScmZSUzdwemMzOEFTN2pNc1d1ZzBWNnN6U0Z0UXBKVE9qSWN2aHJveXNhVkRVNWpiOFowRG5OMlZzVFF6RlRQMWJESy0xNUlDZGlGa2ZHWXBmaFJGT0twQ0pvS1pKWG1XWlZOUWpZemxONlRlZHdpdW56RUtSbjdBdzNMelhHcUo3b2hUYUplYmtqdG9LVnQ1aTNERFpDbGNVVEZidHBKM2lOZEdWOEEzVkszbk1sc3hHeHN5VldGNGdfQnlTeXhUY3lSdzB3RDhITjBjN05LM25HSHBGN2NaQmhNcW5GLV9sS1B3RXNIaDBQdFp4Ukk?oc=5",
-   "date": "Sat, 12 Dec 2026 22:04:00 GMT",
-   "vu_le": "2026-12-13T00:10:35.747754+00:00"
   }
  ],
  "erreurs": []
