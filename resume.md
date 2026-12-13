@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44892.79 EUR, jour 1.61 %, mois -30.55 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44939.29 EUR, jour 1.71 %, mois -30.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,13 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] La dynastie de la pierre bleue creuse pour sa sixième génération - Forbes Belgique
+- [Marchés mondiaux] Wall St week ahead: Investors look to tech earnings after bruising week - Business Standard
+- [Bourse de Paris et Europe] VALNEVA Cours Action VLA, Cotation Bourse Euronext Paris - Boursorama
+- [Chine et Asie] AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning - Bloomberg.com
+- [Chine et Asie] About 600 firms apply for AI security scans after spate of Hong Kong cyber incidents - 联合早报
+- [Pays émergents] Struggling to pay off mortgages, investors are turning to selling stocks. - Vietnam.vn
+- [Crypto] BlackRock, Fidelity to defend Bitcoin against AI, quantum threats: WSJ - Crypto Briefing
 - [Résultats d'entreprises] Intuitive Surgical (ISRG) Down 30% This Year; Can Tonight’s Q2 Earnings Reverse the Bearish Channel? - TradingKey
 - [Pays émergents] India Maintains Highest G-10 Tariff Rate at 16.2% Level - Multibagg AI
 - [Défense, énergie, matières premières] 3 Defence stocks grew sales 46%+ a year. Two burned cash. Are they overpriced? - The Financial Express
@@ -454,11 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] ORANGE Cours Action ORA, Cotation Bourse Euronext Paris - Boursorama
 - [Bourse de Paris et Europe] TP ICAP Midcap à l'achat sur Stef malgré une consommation en berne - Bourse Direct
 - [Bourse de Paris et Europe] Nouvelle-Calédonie : accord de principe pour la reprise d'une usine de nickel dans le sud - Bourse Direct
-- [Pays émergents] Shankar Sharma Says China Does Not Want High Stock Returns. What the Data Show - NDTV Profit
-- [Bourse de Paris et Europe] VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] actualites GSEI-GSAEEEIAUE 10DLD (GQEI) - Tracker | IE000DO580S2 - Cotation EURONEXT PARIS - Bourse Direct
-- [Bourse de Paris et Europe] Le traîneau du Père Noël se remplit malgré la crise du pouvoir d'achat - Bourse Direct
-- [Chine et Asie] ‘Disgraceful’ British MPs lying about Jimmy Lai, says Hong Kong - Yahoo
-- [Résultats d'entreprises] How Strong Logistics Demand Will Impact Prologis Stock Ahead Of Earnings - Yahoo Finance
-- [Petites valeurs en croissance] Top 15 Low-Price Stocks In India To Buy In December 2026 - Samco
-- [Marchés mondiaux] 
+- [Pays émergents] Shankar Sharma Says China Does Not Want High S

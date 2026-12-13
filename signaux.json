@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T05:20:35.497195+00:00",
+ "mis_a_jour": "2026-12-13T05:30:36.178153+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44892.79,
+   "prix": 44939.29,
    "devise": "EUR",
-   "jour_pct": 1.61,
-   "mois_pct": -30.55,
-   "volume": 20.2697295,
+   "jour_pct": 1.71,
+   "mois_pct": -30.48,
+   "volume": 20.41740005,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "La dynastie de la pierre bleue creuse pour sa sixième génération - Forbes Belgique",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS0R0bFlyUTZfMzVQdzd6Z0hfLVd5eHFtZ2U3WDZZenFSM1AwczNSbm9VckFiSllHeldkcFIxa0tqN2ZvUENSanN3dlNrX1ZVaFo1LUlZcU5WQUQ1X0FBUjFCcG9Ic2ZzRlp6aEZva3g5OUpLYVBxSFlqaGVUbnUycjNBV1Frckk?oc=5",
+   "date": "Sun, 13 Dec 2026 05:13:37 GMT",
+   "vu_le": "2026-12-13T05:30:36.178153+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall St week ahead: Investors look to tech earnings after bruising week - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTlJseDNuQkNtUUFvbndCTVp1WlRwVmk3cFNLTFRTZU9aY1FfWURLNFZOZ0JocGdWaUMyUHlGNUgwYzc5RHo5cVpGeWhYSExfSDBUNU90bjdZMldYUm96QUlYMEhFNDZXUE5aTXZKMExKTGNFNVZrd1dEVGZLWGJwd2s2YW9JdWxISHBKNFphVi10QUYyU19MVDF1TkNuZWZPQUJfWlFGM1lCdzh5ZnhRWXFMeTdNcWtENlZKYmsyYXFnSmNEWWdvOUN0elFYMVltRHRv0gHYAUFVX3lxTE9sUGxSRXRYeUdoLTJBaUZlS1Q2QTViWERjS09vcjU2V2JrUzBVcGRIVjZpbHMzcW9TbGNlcEN6Y2txWFlCeGZET1BIcEdCVlBYdmtDTmtnR2FjOGROM1lmLUJVbnBxMmFOaU5yVnpEOXJUNl9rd3BaRFJyaEkxbHRoeUdPMnJUdnRUVkxsRzdaV2tNRmlmR1YycmFYdVlkQWpsdVgxM29ObGZUU21TX25HdGVMMlZ2Sk5YdW9EbHpaRkxtd0RkVlZkZDBaUkdxQnEtc2s4VjgtNw?oc=5",
+   "date": "Sun, 13 Dec 2026 04:52:41 GMT",
+   "vu_le": "2026-12-13T05:30:36.178153+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "VALNEVA Cours Action VLA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FTHkyZWhJRkFQRVVIM3R0WlhkRWR4YVZjbVp3RHFHVTZHYVJna2sxUFd2aldYR1ZlMGFibW8xRjlWbmxzeVQ1TUdLN2hONGRSaEE?oc=5",
+   "date": "Sun, 13 Dec 2026 04:50:51 GMT",
+   "vu_le": "2026-12-13T05:30:36.178153+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnQ1UzNvOXMxeHFuWVFLek5FV0tYQVB3QlJmVlV0Ylh3R08zSlo4OENJWlBLOUNyTE5IRnRVdUg3VThZT0pmX3M1c2dMa2tEN2x5cDR6RmdQcms3dnVXNUFaOVdYSEgwdjUyMnlLM1lSRGo0MV93bTExVmRNNVc1T3RQdE4zNS1GTlE0THlleS1Xd09NOVdmb0xPeXVhTXFYMnJFbUU4VnQ4NWdjSWllWXZCaTY?oc=5",
+   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
+   "vu_le": "2026-12-13T05:30:36.178153+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "About 600 firms apply for AI security scans after spate of Hong Kong cyber incidents - 联合早报",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQWVVN0JhWXgxNG55TnBYTUFpbWl1eE4wYmdaTkRRbV9ad2FjZUdvRXE3cUpLWG1RN3VDcWhGT3VQbnlEMXI5QUN3R1d0UFdiOGh2c05jR0tDOW9veDlvbkRwYmVuejMxVjdSbEZ0MWZYb09zSkh6N1lDeExoTjZpcVdWQmt1UnFfNlZrUS1iTWN5MGZ0LWNDSHlZTFJEYWo0UEVpWnkycE5Cc0lxVzluSjM4MmRmVEd6?oc=5",
+   "date": "Sun, 13 Dec 2026 05:18:22 GMT",
+   "vu_le": "2026-12-13T05:30:36.178153+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Struggling to pay off mortgages, investors are turning to selling stocks. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSzhlTk1yNG9BeldYZHZLYkVlekM1VUhBT1RRNEkwS283cjlCMTF0MFFES0k3a0FndmdIeXh1RHNxcVVLOXpKQ0NvTmMxaGR4V0pSM3JVQzlmR3MyeURYM2Z2ZEM1X2lSNzhlR3Z5M2lWVVc2SzhhZUx5ZkQzNkUwMk1wZU9pWTZmcGZMOXJR?oc=5",
+   "date": "Sun, 13 Dec 2026 05:29:38 GMT",
+   "vu_le": "2026-12-13T05:30:36.178153+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "BlackRock, Fidelity to defend Bitcoin against AI, quantum threats: WSJ - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUUZRaFpnODNndXY1alROV1JHd2ptVk5QbHExanQxcDhXaEpVa29ObWdEdy1aTFlVMlpEc1VMUHVGZ0kzb0NMeHR3WDZoWkNWMW8tSExrSllocHRwWFltcVZLS1d3alFYc1AzXzVaTTB5eVdYZ3BPSkRrcFVOLW4zaWJyNVhVdlJpaVRZS05tQVpxMW8xUkNjd0FDRQ?oc=5",
+   "date": "Sun, 13 Dec 2026 02:14:23 GMT",
+   "vu_le": "2026-12-13T05:30:36.178153+00:00"
+  },
+  {
    "sujet": "Résultats d'entreprises",
    "titre": "Intuitive Surgical (ISRG) Down 30% This Year; Can Tonight’s Q2 Earnings Reverse the Bearish Channel? - TradingKey",
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZTVzVTNjbnlwcWhybkVTU2tnbEZlU1haWVJnQVBSYmdPSFQtV0FJU3d6V3pwV1pKa2k3TzVCUDcyNFpvTUlqTFFmVXZlNUNScFRjZGlXUW5nMU55cnoySUV6WWtyYlNkSjRLYkRVTkFOUFk5QUc0b1FldUd6MnIxY2pTTnpEMnN6dzE1TGFld29tV1lBUVVtSGdqQVlsZzRyaUdGZGxMN0ZhdHBHVGVLZGpvd0dEUndFaFppRXdLV0RhVktFVTl1YzJHaG9qSWNRLWEwUw?oc=5",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQTRDSV9lSG9RamU3bGZObWlGcWM4LVZXZFc2cXU4WUNZX2psdnJEcnZLeG1QYzZRTVBfejl6YzFaMEZ1ZHpDcjU0enBVOVNtbXo0aG1MLVhzN0txcDNaVlBfZUdYRUVPa0pXa1FLVGhIdVZHalMwX2JEUW1PRW9paEtPNDZZWURUbl9MeA?oc=5",
    "date": "Sat, 12 Dec 2026 14:24:00 GMT",
    "vu_le": "2026-12-12T16:30:38.053730+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "OpenAI Reportedly Eyes IPO In First Half Of 2027 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPazZRMjlYLTJyVEhyY0ZESDdJT0szc3FKUWhJNTN3QWU1MUl4NHliYVB3SUc4RGJpd1hWb1hvUlk5YVkzVDZVcEp3dXhBS0VoRm5BUjVHVlFRQ2NMZTlSTkVQMHVKeWR4Wm1yMEpwTlMtTTQxRWx3a3VKYWJXZ3ZxRktOQ1hodklVeVRnVFNWVy1mQ2pwNmdKLUQ0QUIySlJidW0ybzgzNHV4NUxxSUE?oc=5",
-   "date": "Sat, 12 Dec 2026 00:50:00 GMT",
-   "vu_le": "2026-12-12T16:20:36.850185+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Tech Stocks Bounce Back As Oil Prices Slide - BusinessToday Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTVhsX2tFZ1ViMWhBTUdfaVpCSEc5bUN5N0t5V0gxcEl0SUtId2kyNmpJTV9mbmptbG9vTHVZaWRtSEFTR2h0emxpWHhROUE4YlVMQlVaWlhmZTE0dFBJZ3RBdktnOS1QQzgzN0VreENyQXFPZ0QzRVNJd1pPX19aTlJzbWxmQ2llY3RFLVpxalctaVpGYzdlVzdITHRmb3N5S0E?oc=5",
-   "date": "Sat, 12 Dec 2026 01:00:00 GMT",
-   "vu_le": "2026-12-12T16:20:36.850185+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "TELEPERFORMANCE Cours Action TEP, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qTm15NEw5c0NZVzI1N0gyd1FRZlZSWmZWazNZcjZzRXdYSVBDaGhadFY1bHlwOHE2dEZQb2Y1TnBOY01pU3Y5VEh3TjZyemZEVVE?oc=5",
-   "date": "Sat, 12 Dec 2026 05:28:36 GMT",
-   "vu_le": "2026-12-12T16:20:36.850185+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "There “Wasn’t Supposed to Be Any Interest Rate Sensitivity” to AI Spending. A Fed Hike Could Say Otherwise for Microsoft - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYy1HbzFDc2Q4TmozMUdNWm5YZkFnUUVBM3lfSXNXSzZ5Z29tTkYzOElkVlBZSzhKWHVYdjVNQzJSQjRZX1AySk1UUElnV1lMWVg1MGNMRm9kNm9IbjVYZGhFM1JTYlVLSE5YWmdUUWJyWWluY0dVbjVhem1RdG1tc3RURVNVTW5tZkcwOEo2bGxPTEhPUkJwVnFCeDlxcm1pWVVxUHlpSHRwT21ON0lEdFhwZVVCV2V5TnotN2JENlF0d2owNkJ4b3hLdUx0NU14U1pRWDZJVDQwdEQyZHhn?oc=5",
-   "date": "Sat, 12 Dec 2026 16:18:07 GMT",
-   "vu_le": "2026-12-12T16:20:36.850185+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Goolsbee dit que la Fed pourrait avoir besoin d'une position plus agressive sur l'inflation. - fr.qz.com",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbkN5enhuNTUwQjhWdlpnd3kyTmZhMTU4RHJFSmtla04zM29uZXpxR2JkZGRERlhnUENsTjBpa2JMeG1FSGh2SFIxcXFqRy1SNlpfSVpEa3dhZ3dPWGpkb2c5TGlzX1NSeTJGN2djNTg4cG04VVFZWG9EX0l5azZiOE9McDJQaEVXaExBV1R6WHJ4Zw?oc=5",
-   "date": "Fri, 11 Dec 2026 22:38:49 GMT",
-   "vu_le": "2026-12-12T16:20:36.850185+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "UK downplays China’s suggestions of new military ties: What that means - Al Jazeera",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT1EzZEpjVm5lZUlkSUZvVzRxNldscTFtb0dWbFlMSjBRV3BGQnpucExKbVZrQng3alFWNnFYaUZzMDlEaksxbHR1MFdGVWV1bUJyeWloY2VzMDRGN0U0VUpWdWlGeTlJMTJJMHR0M0ZaTm80TElFSGtTNzhwU3d5YWh3NXFERDJEUE5zc3VRQVZUdEpqSkNvZTFLRm5qekxtVHJHZDJhMVTSAa4BQVVfeXFMT3NUSWU3ZmVmc09UdzF4RmUwXzlWNFNXSnJrWGtNaVo5YnBjVEJRaFNnaGdZN1JNbVlHZmd2alA1aUFHeERHdzloZU81bmdRelRkTmphOVlrN3VpeUJtYXoyTTFpM1dwWjFUMHY0aE50WG1hbFZzdmN5b0ZHZVg4VV9XVGFVYXhaYThadjQwV29QM2hfcE5uZHBFQmR5S1N2QzJ3WU40WWJBZm9OWnR3?oc=5",
-   "date": "Sat, 12 Dec 2026 14:01:19 GMT",
-   "vu_le": "2026-12-12T16:20:36.850185+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "U.S. Lawmakers Blast Nvidia Despite Its New Move to Fight Chip Smuggling - SupplyChainBrain",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPS0poSldGUHhfb0dOUUc0R3lCclJXZDg5Z1pTTVJkWEZYeGpVaG9DOHlVTHlHY1JnT3FRMm5rNzBXYUFGbTJ1bTJHMDlTVEZldXVVbjNoU3FxVFFWS1k0Njc3Q1ZSaFI4SXo5NF9HSTNXYWo0T2JWcENMLXEzNGsxYi1XUEtzYW1pZ2YwQ0xzMFBHT05zR00zTUsyaklZNWFFTDBmTU1ZeU14ZkhjUGJmOHFyOS00czd6cjlZcnhXVTNFQXBSYmJOQnJwWWlIaFluU0dCWlh5bzBBdmw0S3R2enV2TnJVN1ZQ?oc=5",
-   "date": "Sat, 12 Dec 2026 09:52:21 GMT",
-   "vu_le": "2026-12-12T16:20:36.850185+00:00"
   }
  ],
  "erreurs": []
