@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44754.07 EUR, jour 1.29 %, mois -30.76 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44721.33 EUR, jour 1.22 %, mois -30.81 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Ratings Monday, 303 Million Shares Unlock Tuesday: Anthropic's Biggest Week Since Its IPO - FinanceFeeds
+- [Anthropic] Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…' - Yahoo Finance
+- [Intelligence artificielle] Nvidia's Grip Wanes as Five Inference Heavyweights Rise to Reshape AI - 매일경제
+- [Résultats d'entreprises] Lowe's Companies, Inc. (LOW) stock price, news, quote and history - Yahoo Finance UK
 - [Chine et Asie] Are Chinese Stocks a Bargain or a Value Trap? January Brings Two Tests - Yahoo Finance
 - [Crypto] Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com
 - [Crypto] Bitcoin ETFs Pull In $570M, Ending Six-Week Outflow Streak - Bitcoin Foundation
@@ -455,8 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] [Calendrier des marchés mondiaux — troisième semaine de décembre] Résultats d’Oracle et de Micron, décisions de taux de trois banques centrales - www.theconnectmoney.com
 - [Petites valeurs en croissance] Ryder System (R) Stock Looks Stretched After Its 300% Five Year Run - Yahoo Finance
 - [Pays émergents] India’s $814 billion stock market rebound faces major tests in 2027 - Investing.com UK
-- [Défense, énergie, matières premières] Intuitive Machines, Inc. (LUNR) stock price, news, quote and history - Yahoo Finance Singapore
-- [Anthropic] How to manage a post-IPO workforce that just became fabulously wealthy - Fast Company
-- [Pays émergents] India’s $814 billion stock market rebound faces major tests in 2027 - Investing.com
-- [Pays émergents] Fed hike: Domestic buyers, consumption, resilient growth to push Indian markets - The Shillong Times
-- [Crypto] Michael Saylor Fires Back At Bi
+- [Défense, éne
