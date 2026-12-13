@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T15:00:40.515599+00:00",
+ "mis_a_jour": "2026-12-13T15:10:42.013315+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44480.34,
+   "prix": 44516.63,
    "devise": "EUR",
-   "jour_pct": 0.67,
-   "mois_pct": -31.19,
-   "volume": 59.33388747,
+   "jour_pct": 0.76,
+   "mois_pct": -31.13,
+   "volume": 60.32327512,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Qui est Alberto Musalem ? Président et CEO de la Fed de St. Louis - Phemex",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5eXpmY1hhZlhsbE5rbnRsbFJFLUYyX0lhTWdfd0RDbEFxR0NaLUtfUzd2dGZsNm1LeGN6SjVxdEFGYzN2SU4zNm9yellnYTd0VUppWFY5dmIxZndlN2NwY1R3?oc=5",
+   "date": "Sun, 13 Dec 2026 02:24:10 GMT",
+   "vu_le": "2026-12-13T15:10:42.013315+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Tesla autonome, BCE, billets de banque… Les rendez-vous à suivre cette semaine - L'Echo",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYkxjeUhNVkM4THFMak9ORXhJd01URjJxaGxNczg5RTV4Vy1KYUFDN01ZbHBjblhRU24yTTJxQnBiN0xjcTBFZlVlSnhCSDFfcnFfRjR5ejAwRnh0TS1HY0loQThUY0thVWpPRXY0TlhfU0p1YmNUTGdwLU9vV05rMDhmSWxiWUdIR0djVFd5ajNkMXI1eTVQclFxV2xUZlpWeURqV0lPVTlJcDZOZTc2WkExSjJfTGxSclpsZWF6TFNuY3FGNHZTLWJER1JadjNlT3J0UW4zRmtQQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 15:01:54 GMT",
+   "vu_le": "2026-12-13T15:10:42.013315+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 13, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNblZyLTBCTnNKcmg5MTdRc0dfcm9TSW9tNjRTbWNyY3RrdEE0Z196UzBNMXhIbHdKcFlxcmNyLV95REE0X3VrMENuQlZ6MTVnNmhYZFQweDVmV0x6NWxTaVN1MXY5a1Q5Ujg0SEltcUhLV3YzRi00QmxlNG9WQjA2cmI1Q1k1SjhEdjRhZ1dQZncwdHV5TU43ZTk1bDFqWHZzQWtNMnVfWFdIVmh5bkdTcw?oc=5",
+   "date": "Sun, 13 Dec 2026 15:04:22 GMT",
+   "vu_le": "2026-12-13T15:10:42.013315+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV1gtNElnazU3MDd0RnM4M3dwMloxZDMwdVlHSWNrYmk3MThLRWFwQS1rZDVVZWVMV0dPOHlfWW5UWEhjZHcyMWNmTjhETlFNOW1hZS1fWVd3S0c5c1lwLVdTcExZSVMxcER1eGJjS2FnZTgyYzhFSmY2d2pxRGZtOVFrNGhSMUZPTmtIMzdPOA?oc=5",
+   "date": "Sun, 13 Dec 2026 14:23:40 GMT",
+   "vu_le": "2026-12-13T15:10:42.013315+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "The AI race's ultimate endgame: One company - Yahoo Finance",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2NOd3F2dXVLeGtTQmhZX0p5SXY3ckVHd2lGTjdJeEE3WDFBOVpQTGliRnlSUVNKMTJKV0RnRkdfZkJkY3JuWFRJcXBqamxZZ2szNkg0VllfMDRyZTNBZ0VIeXdVVzZmZ2hBcVMtb0hXZk9lVTRwYnVyOW0xUXo5R0NWYjdrajhFUkR3MDdmcWQ3dU51OGFoVWhHaHJzcTRR?oc=5",
    "date": "Sat, 12 Dec 2026 03:32:33 GMT",
    "vu_le": "2026-12-13T02:20:36.460834+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0FEa1lhUDU1Rmo5LVVaZ1FBUjh0ai1CNDQ0MURHLVlUX05NWDB3cXBkV0pkSEFmVmplWlFMTksyOGpMM2NIMk9HaWphYV90WHNPUUo1aTBUcWUtWUNHdm9ZOHNTNGlnbzNHNHlTQm5LMEVpR2FFS1BhNFpUUkVEQjBNV2R2dWY3aG5BdE9DOVo2bElrY2sxdWV1Zw?oc=5",
-   "date": "Sun, 13 Dec 2026 00:35:00 GMT",
-   "vu_le": "2026-12-13T02:20:36.460834+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclJ3R0dhQlp6X1V1c0IweFAxVGg0WjRNc2VKUUR5TW5yTEF3aEdGdk9IMHhvUVJGMzhsNVkzeGpnaTNwMUNVMU9TOVlXRHRPamM5UXkzS183RFdJNDdsRDVTZUZ1Z183T0l5RkJxTEZNZHBPLXZqVUdWRW1zQlBBMFFELU54cGh1dWNqY3ZLQXJKcjd0bnQ5cVhVSjNaYU52VWRjYUFDaUJEdEpw?oc=5",
-   "date": "Sun, 13 Dec 2026 01:05:00 GMT",
-   "vu_le": "2026-12-13T02:20:36.460834+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "OpenAI targets IPO in 2027 - jawlah.co",
-   "lien": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5GcS1FdmJxZUYzSm1TdGhsc2FaakxiLTdBZG50UmN0QjZGZnpvb0E3Zm1wZ0hwOHUwbmktWEhSRQ?oc=5",
-   "date": "Sat, 12 Dec 2026 13:40:41 GMT",
-   "vu_le": "2026-12-13T02:10:41.324275+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Forum SpaceX (SPCX) | Commentaires et discussions sur l'action Space Exploration Technologies Corp - Investing.com France",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BQjI1V1h4SE5QMjF6aWk4ek14WHVDWlVJZFEwWjQxWVhVU1kzdXhPNlh1Ti01WS1FZmEyaExydjd2OGp4b1NaOGczMXd2Y1p1NGotdlJXaVk5SW1yZHFSZA?oc=5",
-   "date": "Sat, 12 Dec 2026 05:35:08 GMT",
-   "vu_le": "2026-12-13T02:10:41.324275+00:00"
   }
  ],
  "erreurs": []
