@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T19:50:36.824455+00:00",
+ "mis_a_jour": "2026-12-13T20:00:34.997385+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44465.17,
+   "prix": 44494.02,
    "devise": "EUR",
-   "jour_pct": 0.64,
-   "mois_pct": -31.21,
-   "volume": 81.91565939,
+   "jour_pct": 0.7,
+   "mois_pct": -31.17,
+   "volume": 82.25725033,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,27 @@
  },
  "actualites": [
   {
+   "sujet": "Rachats et fusions",
+   "titre": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUW44YlpIODVUZHZWdnNOc1ZQTGs2a3QwTDVQQy1OWDV5ZzFCdUJxckRabnlZNHc3Q1l5NWc1ZnY3OEVxc3lKd1dzRFFaUUxMaGlJOGt3UVQ3NGxlR1JBQWhVcno3QTQ1Umx1ZUFMVFJfNklYdlFOWmdid0NUS3FqbmpJSWx4cnMwZVJtWG4yMXlpMFJjUGRkeHhRRU1qMU1zWjkxVTJKeFlsZGFRT01aVGxnb2VFOXVOTkwtMFUwd2hHQi0wV2V2b1ZYdHR6UVRGY1p5QmZFYmRZU1VFX2hIV0swU0NnTXBp?oc=5",
+   "date": "Sat, 12 Dec 2026 20:35:19 GMT",
+   "vu_le": "2026-12-13T20:00:34.997385+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PowerShares Dividend Achievers (^FKO-SO) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9KbV9rcVRxUlpaSUNsbldhc0tkMHVSSy1lUWJ1aTJMUWZPVjRTTW05bXZDcW5sYUlNTVo1TDkxM1l6UVBFZUh1RkFYZmk4Rk5KRTNGTDJqNjhjZzk4aXlORw?oc=5",
+   "date": "Sun, 13 Dec 2026 11:10:01 GMT",
+   "vu_le": "2026-12-13T20:00:34.997385+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVXoxN2V4a0JKc2VDakJxZ3h3Q0lHNkZJNnpnS3hSVjJyX0FoaE1xVGdpZ1hFMFpzMGtqMHVzTnVUU3dPUXZYOXU0T1FNZld3aS1uUFBDb0Z1Y2VPczVtdk8ybG1yQVRJdGRhQUlYUV8waWN6VmNtR2VTN0M2TjFwOGRCeV9PSmUwYzBuS25UNkdRVEdQY3M5eVd1dlphLThGMEEyNWp3TGtnN3VfTmYtUnFrOFZVRGtXZ2ZESw?oc=5",
+   "date": "Sun, 13 Dec 2026 18:57:00 GMT",
+   "vu_le": "2026-12-13T20:00:34.997385+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic CEO: AI is unpredictable, industry leaders must focus on safety - Ticker News",
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWnAwLVZFV3duek5BQkhPWXhDTGZYLWd6aHd0YVEwZjRXWkUyeU4xRzVCTnlsWHRfazVMWFhRZDJkTTJ6OGZncDhYTjB4WEdhOEhCLUtDamN0a0xUR0EtTmR3c3dzaUdacjRreEd6TVY3dk51SG5qYUJucWtPWmp5Qlo5QjlZeFRiRmx0eFBHUlIwTVdpQXc?oc=5",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGc3QXZNTTFuUWtWZEJzSEJST3hKb0xNX0JNM0EwWDd4eGNpNFBlTTZmamMwWGRfVmViTXN0TTN2X3F2eVJwSlBETHotWDlCeHhFbXhfZFBCVk9kM1NtS1NDQ3Y4bFp2NDdmbExWTGlwdGZNQ09rLU5SMU9BRXU2TTBudzBRQ0dKTnBKb3g2WlhJV21oLXRqYU5xYVh2b0NkcVZsS1l1cV9wQWtXdkE?oc=5",
    "date": "Sun, 13 Dec 2026 07:24:13 GMT",
    "vu_le": "2026-12-13T08:00:35.541836+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "REALITY CHECK | Bitcoin HashPrice Falls Below 2022 Bear-Market Lows as Miners Face Revenue Squeeze - BitKE",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc3h4eURVWHpLaU1QV2EwbWpSZTBaemU4LTRWRkhrSXFRVHo2T0gxUm1kQ0xZel9YR0s5Nl9ldlJjVmZGeW1zT1NDVGJMdDYwTnUzYy1iSWlYb19RT1JTVE56WWRwVWdPVFBmWW1rQ0F1Yi1ONDJfdEctWnF0ckFidDFwQTlEV18y?oc=5",
-   "date": "Sun, 13 Dec 2026 07:00:14 GMT",
-   "vu_le": "2026-12-13T08:00:35.541836+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5",
-   "date": "Sun, 13 Dec 2026 07:41:00 GMT",
-   "vu_le": "2026-12-13T08:00:35.541836+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "\"Automobile européenne : le plan de survie des constructeurs - Sud Radio",
-   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSGw4NUl6X0FDYUdfazlpTmZ4WmRXZFJBV0xHZE5VTm1RRmhPWi02Mk5HbVZBSE8tZmQ1WUJMakVJLUE3Qm5YcjUwLXl6Zk9kUlM4Mlp4MDhQQQ?oc=5",
-   "date": "Sun, 13 Dec 2026 07:46:00 GMT",
-   "vu_le": "2026-12-13T07:50:41.068520+00:00"
   }
  ],
  "erreurs": []

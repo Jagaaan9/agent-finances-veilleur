@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44465.17 EUR, jour 0.64 %, mois -31.21 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44494.02 EUR, jour 0.7 %, mois -31.17 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail
+- [Pays émergents] PowerShares Dividend Achievers (^FKO-SO) Interactive Stock Chart - Yahoo Finance - Yahoo! Finance Canada
+- [Crypto] Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery? - 24/7 Wall St.
 - [Anthropic] Anthropic CEO: AI is unpredictable, industry leaders must focus on safety - Ticker News
 - [Chine et Asie] Istanbul-listed Vakifbank rolls syndicated loan, introduces Chinese yuan tranche - Yahoo Finance
 - [Crypto] Dogecoin price on Dec 13, 2026 at 2pm EST Crypto Prediction Market - Robinhood
@@ -460,7 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Faces a $12B Christmas Options Expiry as Traders Turn Defensive - Bitcoin News
 - [Banques centrales et taux] Qui est Alberto Musalem ? Président et CEO de la Fed de St. Louis - Phemex
 - [Banques centrales et taux] Tesla autonome, BCE, billets de banque… Les rendez-vous à suivre cette semaine - L'Echo
-- [Crypto] HYPE price on Dec 13, 2026 at 11am EST Crypto Prediction Market - Robinhood
-- [Crypto] Weekly Recap: Bitcoin Fails $50,000 Test Amid Fed’s Hawkish Stance - ForkLog
-- [Anthropic] The AI race's ultimate endgame: One company - Yahoo Finance
-- [Chine et Asie] Sun Life Financial Inc. (SLF) stock price, news, quote and history - Yahoo Finance Singapore
+- [Crypto] HYPE price on Dec 13, 2026 at 11am EST Crypto Predict
