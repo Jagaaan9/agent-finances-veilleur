@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44233.23 EUR, jour 0.11 %, mois -31.57 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44123.78 EUR, jour -0.13 %, mois -31.74 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -462,4 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Brazil Expands Meat Export Access to China, Raising Competitive Pressure on U.S. Producers - AgroLatam
 - [Pays émergents] India’s $814 billion stock market makes a strong comeback: Here’s what could make or break the rally in 2027 - Business Today
 - [Chine et Asie] China-linked StormBamboo used flood lures to target Tibetan groups, Volexity says - Crypto Briefing
-- [Intelli
+- [Intell
