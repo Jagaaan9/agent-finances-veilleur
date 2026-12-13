@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T03:10:35.880914+00:00",
+ "mis_a_jour": "2026-12-13T03:20:42.364314+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44542.89,
+   "prix": 44537.34,
    "devise": "EUR",
-   "jour_pct": 0.82,
-   "mois_pct": -31.09,
-   "volume": 4.57630927,
+   "jour_pct": 0.8,
+   "mois_pct": -31.1,
+   "volume": 4.62629063,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
+   "date": "Sun, 13 Dec 2026 02:20:25 GMT",
+   "vu_le": "2026-12-13T03:20:42.364314+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or aujourd'hui, 13 décembre : l'or SJC est supérieur de 18 millions de VND/once aux cours mondiaux. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOT2FVc3RrWWpXYmZSSFFlVFhieE1McXBWRmpDMG9ZdFE3ZUtJZW1zUlptcmpvUElBOFZ1d1kzVFh6LWZhZ1Mwcmp1TG4xRy12Um5wNVBERlBCRVFKeEl0NWk3NFRUTVp3SERreWhrTGhtS1AwQ2pKcUl4dU1HTkgxbFdFMUVvWExrakR1ZGxTUnJBNDg?oc=5",
+   "date": "Sun, 13 Dec 2026 00:16:45 GMT",
+   "vu_le": "2026-12-13T03:20:42.364314+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Huawei's Ascend AI Chip Shipments Top 1 Million; Targets 10x Revenue Growth in Five Years - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HMlRvVlR3U041RVV2aGxNLU9MLVRDQ28wcVdkOVdMRDZaYTFIUEFHMzJvQUxuQkVkQ2QtRXZlMVpaX21fQXQ1dllncnM1dExwdWRXcnNaUUNiQlVTSGRHeEFVSFRMSGttUlhWaHpncWMtNkNMcFE?oc=5",
+   "date": "Sun, 13 Dec 2026 03:05:00 GMT",
+   "vu_le": "2026-12-13T03:20:42.364314+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Sun/Wang win WTT Finals mixed doubles title in HK - chinadailyhk",
@@ -6488,27 +6509,6 @@
    "titre": "China threatens ‘countermeasures’ if US passes sweeping new tech controls - The Star",
    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdjdjOFkwOVlpSkxHVXdvQ2Fnb3ljbkZyRlZySnJDMW92bVp0VzFmNF9qWmJUcUJyV0duZDVqSkpuSlh5RWdwb1ZJMlcxZXVtemdRbEtuUGc1SkhteDlyLWpOYmtiYThuV2JrQUJjVzhqbzBiYXoxanBIQlNjWjQ1YXNqMUc0WkI4S3lnYTNVUFVEZWZueXYzbmpMUU03QkFXWTJ3YWh4U0xFRGN1bmZfcFpRbzRDbkpKTUkzODllalVfMVNMbDc5YmJLYWQ3LTQ?oc=5",
    "date": "Sat, 12 Dec 2026 12:35:00 GMT",
-   "vu_le": "2026-12-12T14:30:37.115271+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI Stocks Just Got Some Good News. Is It Enough? - InvestorPlace",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQllhYzR5SThiQUI3azNMN1A0d041elpMX2lzQlZkSThjcHJYSnpiSlVDd3BrMHNGc1RSOGE3cW5pVmhDWmFFT2NyOU1ZMk1HSDRGS0VpcDZYV3VSYURBeFBocnZEMlo5MUt4Um90UVVjQ3F0WUdJVzJqMU9OZ1g3anVwcUJaU3VuT1JfZW05cWJsWTFPNWpDTmxSTjI2Sk1rUVBhcA?oc=5",
-   "date": "Sat, 12 Dec 2026 14:05:54 GMT",
-   "vu_le": "2026-12-12T14:30:37.115271+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUTVQZVZMNC1tQ0U5X0hFNFpxck5CT2IwUE9ncnpkbjI3YmdUamltR1RKakpMNk56bVVjYlgzTnJUQS12ZEN5NWhORm14V2g5cEpCOWN4Y2tPSGRKYmZDWmNMWUVyc24wMUtVVU4tN1hGNVZwamRjNVBjTi1GRGNzOUxVRTI5dGFaYmdtV2F6UHU5WGwzR1MwWV85WEJGMmptakpUQTlCdU1TdjdscHJXX2tzSHM2LVM0bTRGdzNNNEU5VWpHclczTEJsMmhERHZLZkpRVzdESTloMHFS?oc=5",
-   "date": "Sat, 12 Dec 2026 11:38:25 GMT",
-   "vu_le": "2026-12-12T14:30:37.115271+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "AlphaDroid Sweet 16 Stocks & Defensive Asset Rotation ETF (EZSX) recent insider transactions - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBydzBUQlZPWUpGajROeXFLYUFMX3ZFcnBKdExVNkF5SUl0dE1fNmNxN3lIWTREM1NKREc1WGxIQm5fNmdzMXRESlpVZHlIODV6aUxlUGtiaXJ3c2hIdjgzaTBvYUV1M2E3V2djSFp3?oc=5",
-   "date": "Fri, 11 Dec 2026 19:25:24 GMT",
    "vu_le": "2026-12-12T14:30:37.115271+00:00"
   }
  ],
