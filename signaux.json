@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T22:10:36.400174+00:00",
+ "mis_a_jour": "2026-12-13T22:20:35.512658+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.07858,
+   "prix": 1.0787,
    "devise": "USD",
-   "jour_pct": 0.03,
-   "mois_pct": -2.43,
-   "volume": 4,
+   "jour_pct": 0.04,
+   "mois_pct": -2.42,
+   "volume": 673,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44300.57,
+   "prix": 44194.62,
    "devise": "EUR",
-   "jour_pct": 0.27,
-   "mois_pct": -31.47,
-   "volume": 92.98702093,
-   "volume_relatif": 0.13,
+   "jour_pct": 0.03,
+   "mois_pct": -31.63,
+   "volume": 101.3187206,
+   "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Opus 5.5 Is “Just 3% of the Token Traffic” but No. 1 on Spend, per Peter Diamandis. Anthropic Still Wins - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmdyUE9NMS1tSlhGVHpjN3oxTUktN0YwUjR1U1VpVERhQ2ZyYjExS291ZVdLUk91cXJkeXQwMWp1bGdBME9MMWhIYUQ0TDMtZDNOQzVGclM2Q1dUYmtEaFNaVVJibGp4eGxfZVNHOG9SR1kzU1lib2hVQThfMHhmcXFCSlVfQWRyc1NBaFRBSVlxclhyMFdhLVU5aGp2OVJMaWlEN0dSODRWcHAtclItMktFX3R2eXQ4UkhmOVpicDZQQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 15:34:19 GMT",
+   "vu_le": "2026-12-13T22:20:35.512658+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQWgwX2xpMnRJbEtNOWx6ajhHMDJEa1dpY25neXd5eG12QjlsVTBhbkktSXk2emtwbGRmM1NWZDFoRmR2ZnVlVk45cGJoQk00UUg3bFN1ai1rMGNtM281WGF0RjJORTBrQ1czZU9kY1JqWFdvVG11SHdxZmNRN1ZXTTJ1WnhrakdWU0FxaXFyckRrMWxPX25UNWdhRnltNVE4Qk9fakNEV0pHa200VnhxVGNTeFZoNkhnQlJqQnRDNEdVUmFaQ0w5dw?oc=5",
+   "date": "Sun, 13 Dec 2026 22:10:02 GMT",
+   "vu_le": "2026-12-13T22:20:35.512658+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Capital One (COF) Stock May Trade At A Discount On Returns - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOem1BZFJxV1dmbVRHTG9yMUtnVDVvcmxQdGlrM25HN1l1c1RHbkFrMWc2ZUdzMk10Ukk1QklJOG5lQ0dmdW9ZT1lpX01FM183dWJUWWJSUzBCQmpJTmRVd0xvaXV2cWh6d0tVUjZWOUNPUzFGdjJmZEMyQ21rLVVDZVVrWEJDRGljZDVxLWRtcnktQkpsbno3elVJX1FNeDdRNEZ6VENlSFJIaDJQZUxiMUp5SmcwVjhkREloekE0NThRTzNNNHIwQ3lWVy1IaEM2QWFtV2lIR0Y5VzhIMXFOa9IB5gFBVV95cUxQR0hZX09kbzJ2X0h0cENubGJEZ3NNYnNDME5mWEY5QmVlLUtmN0d0ZjRySFpNN2xxUjE5Qm5OUXlNTXQ4Um1udm1UOUFUN2xudC1ZdjhYMVhLUkFzUE1TLWlYNFowdVg2MkRER20zeU1UcW9pSEJHZlFSZ3ZVTGxIaU8wSkpvT3ltbGhWdFp5ZzVuSVNNZXVxOGlaTVdwYUNpWW9Hd0w5N0tlQlp4Z0FwV0tWcl92R0tvaXVpMzFTWXU4WFlkR21VZmJxSFppRnMzTDJOM3NOTWwwS1U5ZXQ5Y3V4eFFCQQ?oc=5",
+   "date": "Sat, 12 Dec 2026 23:11:35 GMT",
+   "vu_le": "2026-12-13T22:20:35.512658+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "What Is Behind The Fresh Attention On Kratos Defense & Security Solutions (KTOS)? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaW9NZFZEaGpiR2FQUkxIVzZtV213V2RtQVc1bmQzZ0xGcHNBM2o0MWpXSWpCRWhKQ0VOOUl0RGlWSzY5M1ktYzEycXdVR3dsV1E3SlZHWDROSGZsZndyT0Q3TjhiYVhfcEltSzI2Q0ZQYVBPYXdZYjZFVXc1N0t2WVllX2p2cm9LdUdnNHJsSlA2WGQ1U2FsQ3kxV29BY3BEWmZBd09NYUg3dE1uS2VHTnp2SW40N2l3NlI4eGFVQ0dwOVFLbjBEcXlhdExjdTNkZV9EYlMwaFNCZXhQaEVvMmhWRTBYNFhOLVEyc0p30gHzAUFVX3lxTE1aM1RYOFlkczV5V2hCUU1vLS1MdlRPRGJLWTdLSzhEQlVZY2xVUjFnM3JwcUhiYXVzQ1plX3lLV1FOWDZYZmp3U05iMGlkX2pRTEFnd3RfRFIxdHNIMnN5TmtFRm5rZUgxdk11VE1SUHl1R3ZJclBma0hxNGs4U3Bob1ZHTHlfWEtmSkg5UzhWQkliR2JqeFd4bUktYW9sMW5OUFF1Z0wybi1jZU8wNS1LNFBpM0dZYmRoOE1iREo1d2hwRzhwdzlPOEphTG5ROGlSQVFmdUFaLW5TUHJubG1laDVCSmVqdFJPengzUjFmalFhWQ?oc=5",
+   "date": "Sun, 13 Dec 2026 22:09:23 GMT",
+   "vu_le": "2026-12-13T22:20:35.512658+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Today, Dec. 13: Bitcoin Hovers Near $48,000 as Historic 10-Week Losing Streak Looms - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZTBsXzNlSGJLellVcWhZXzlFMURlalZrcFB2dlRVdk1JbVdESFNZaXBhXzlTM01veGVFWkJrN2t1bldXb0F0aXVPRXQzbmtpT3QxdUNuUFNnSWVoRXg3aWpXMDUtWnZfUjF3V0t5c3ltQVphN2VPN2s4VWp4YjZMNmJUVGU2MlUtV3Z1Umlhdm83a3lLVkF0Q0VCdGVTeXBKT2s5a1F2VFJhYXNjVEdFSThZaXFoUnFOUnVtMHoxRVF6MVlzdzdoWnNzRVRMSDRqVzUteGxDY0pKaTVMV2FqbFE3U0VCMVQzSXR4UWp3?oc=5",
+   "date": "Sun, 13 Dec 2026 22:04:05 GMT",
+   "vu_le": "2026-12-13T22:20:35.512658+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 13, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3hMNU12TnViOVg3QUk1WEFsVGY2R1V0U1BFdmVfWkFWSmdoRTNWQnhGcjM2ZkVERDVfTFBHalBOMlk4TktTb2xrNGtiN19iZExDdE03SHMtLUpYbGZ5NHlxVUZLQlV1U0k2aWFxWE5ZcE1YN016cW9NNEIxeFB5bTd1bmNwcmJfd1FiWnU3NFoyZ1FPWmE0VE9TeXNPNTdTNmRNR3luakF2RFhGbVE?oc=5",
+   "date": "Sun, 13 Dec 2026 20:25:18 GMT",
+   "vu_le": "2026-12-13T22:20:35.512658+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Au Liban, des rescapés des bipeurs piégés du Hezbollah montent sur scène - Bourse Direct",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYk5WVHJraGN3Q2VFcERnMGFNSEhmLXB2NnVwSERjR0dUWi1OdTBmNG5tNm8yWDRsdGJNLUduR2lMM2dyRmQzbk9lT05YaUVYZDgwYVd0QV9JNWdkMjBXdVlmeDQ4NTA1WENuU3M0WUg2WTlvQjJGanVOZGRYWnlUZlplNVhjMFNUVUJOTEVhU0tVZw?oc=5",
    "date": "Sun, 13 Dec 2026 08:07:55 GMT",
    "vu_le": "2026-12-13T10:40:35.423681+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Airtel tops wealth creators as listed firms generate Rs 122 lakh crore in 5 years: Study - The Federal",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd0hPN3E0Y2J6cjM2R0lOT2NhRHR4UXNGbkozV2YyWGZGblFkeUc5V3Z2ekxJZHlFNWdPbFROaXYxZHp4N2d2ak5Obk41V3lzNklYcG94Z1k1TDItTklGODhPcE5INXUwbjkzb3MwSVk2UnBKQVpITWhEeVQ2ZFhDelNJN3ozNllwQ0c1WnhZc3gwemhIRzdmLXdBMC04SkNRNzlKcjJaR2JiQ2FhYlFCbnI5TEJsQQ?oc=5",
-   "date": "Sun, 13 Dec 2026 10:30:10 GMT",
-   "vu_le": "2026-12-13T10:40:35.423681+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZnpQcnBwZjMxVXdTdlJQZnB6WWUtRlNoWW0wZ0hNdE52T2I5STBKRHJfVmJLLUstSV9yYVFnNDlJUTFXME9QUnJXNzR1SEw1bEo3b3Z2aGdpcVlpaEVSalRCRzRHUkVESnJuNWJLSUJQdnJnV0x4eDRrTlZ6YVAtOFM2WUxteC1HRDNqbnUwLTdVdFc3QXl6LXlScTlXaEVBSVBQMjU3Yndfdm5haVJHcmQwRDFWdEdaSVpqMzV3OV9ONVpXcGhjOWhYTHUyZDh6VzNZeVN3UDhZN3c3RnM5WU1tUTdXSGNETFBCUkd1Qlh5bDNHa19HTGxFMlVUS3BI?oc=5",
-   "date": "Sun, 13 Dec 2026 10:34:32 GMT",
-   "vu_le": "2026-12-13T10:40:35.423681+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Greg Brockman, président d'OpenAI, considère qu'une introduction en bourse en 2027 est le scénario le plus probable - Business AM",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbjhHT0ZpcHlyN3ZzSnFQZk94YmVsTF9Yd2VxRlFVQkVaam9XMTk3SF9vNWZVSU1xUUsyQkZvY0p4OEFEOF9INlNNazl5dmxndXZET29VOG9vZDVuTmhLMkRZNjVfZDZZcWp1WlFSVkpRTXFycDJKYTFRN3hXYnh6WHpXWk9KcnZPRzVYcHBwSXJnNFJWZ1pWcmliT1g0V05PZDhsRERNS1ljQVJob2RaQ0VSRTFKeXZiUTVhXy1CR296aHdobklJcHN3UnB5VjFsaVZV?oc=5",
-   "date": "Sun, 13 Dec 2026 10:14:00 GMT",
-   "vu_le": "2026-12-13T10:30:36.016312+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUThIMkVHRzcwUXVDY0c5QzhFbzRoRDR6endMZnBiSXY0c19rSWQ2bEkyM1l6MWp0UnFQdXhTb042VVFWMU9aWE1YM0xpUGV2VThsWDVrbDhJQU81WVNVSEd2bkRxeF82MnpzNWR2QTJVMFZTS3NBbDFUcHItdEJ0aF82NV9kYWp5VlZ6WThZcV93TG1seXZpSHBERE42RC1yRWl3YWZTYlJ5N00zUV93WERpUW43MWM?oc=5",
-   "date": "Sun, 13 Dec 2026 09:12:46 GMT",
-   "vu_le": "2026-12-13T10:30:36.016312+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 13, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTFhEMExQYTJGTlQwaTk1RXNNN0xFS0ZLMV9xc3JiaDNIVE9mYTJyRHJnRldid3hhOTRQUkZfNGJNQUxqeVZkSS1SRWdXbDZwdnVpelBWNkQwQldFRHpqS1g4Q09mbmY4TFA4a2FmdVNqMXdJUGdkdXNyRUJLbVZScVNZOU9uOGdUR0RqNEh0SGpodlNhZTMwOHZUSmlGaHRhZUhXVlZyb2dNcWwzSGZj?oc=5",
-   "date": "Sun, 13 Dec 2026 09:03:12 GMT",
-   "vu_le": "2026-12-13T10:30:36.016312+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Pi Network’s PI Continues to Defy Market Sluggishness, BTC Taps $48K: Weekend Watch - CryptoPotato",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc21GcmdINkFNWmd5LXFlS1kybFphMXlZaGpoUmtXOGI3bmFlZENQM3doNVRNOURjaWJKNGZFTEMtQUlBRDNBdWQ4Z1dLMmdEc0ExRmsxRWZuenZHRFF6bEwyMjRZLUZPbXJpcTNldUx0eUNHZ1lKWl9DTkF4V2RncXVCbkUyS3QteEJkNFhzOVgzdjVxQjB5b0tUVVdGN2VsOHZBaUlnang?oc=5",
-   "date": "Sun, 13 Dec 2026 09:58:00 GMT",
-   "vu_le": "2026-12-13T10:30:36.016312+00:00"
   }
  ],
  "erreurs": []
