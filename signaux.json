@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T05:40:35.966878+00:00",
+ "mis_a_jour": "2026-12-13T05:50:36.865198+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44941.02,
+   "prix": 44995.22,
    "devise": "EUR",
-   "jour_pct": 1.72,
-   "mois_pct": -30.48,
-   "volume": 20.55081519,
+   "jour_pct": 1.84,
+   "mois_pct": -30.39,
+   "volume": 20.94006135,
    "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU1RhM2pfcDRrc0RLRHdLR0x2VHctTGtsNXRGU3JxZm8wNWdTSTlXRkUybkFNT1FQRWZoUTdlQ2RCM3dkeTA0WV9MeGt0OXFEVG1McmVITWNZZHlPVi1RMGZHMFRUaUx1SVhXT0FVUUdpLVIzXzZjbnVZQWFMclk5TlNlenZFOUZNekt5MTRPVmdXa29nY2lxMGdibWlsQ3hnRFEyZlFqOUpXbjVtd1hvSHB2NVdkbVV1UmNFeUduTXlwVTR4WlBGMm1mS2RJNF92b092M0M3d1JFcVNWdjY2M21B?oc=5",
+   "date": "Sat, 12 Dec 2026 06:19:12 GMT",
+   "vu_le": "2026-12-13T05:50:36.865198+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Un rebond fragilisé - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcEszNmkzQkU5Z3Roalo4bEVzLU4zZnBBZ2kzRVdvRmRKZGU5Z09CZGVKTUNTdGhhbTQ1VUw0ZTFVSDEtVUlWMUlOUWV6RjlNbGduYkcwS3R5Q0tEcXVESngzeUF0VUdLWmdWa1VQUkxsRExIaVhNTEtOSk83Ujl0ell6SlNuSzltOTRlS2RQYy1HSDl3U1FUcEpoYTRsUmM5MW5XM3c4QjZURUV2Qy1MNzJKSnlPdnpSSHMzRHBHNWE4c1hFVkpCWXVxNGlSM0dU?oc=5",
+   "date": "Sat, 12 Dec 2026 22:04:00 GMT",
+   "vu_le": "2026-12-13T05:50:36.865198+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Asian stocks advance after Nvidia and other AI stocks drag Wall St lower - 朝日新聞",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0QWhWbUJTeWF0QlVKS1JERGtVYy1TTW5Yb0ppYTVSQldlX29WV3ZkMTF0Z3BHVUF2R3FVaVlCb1Q2TklJNUJRU3ZVQkpVaE9IZzgwZ0REQjI4NkxHd3c?oc=5",
+   "date": "Sun, 13 Dec 2026 05:11:21 GMT",
+   "vu_le": "2026-12-13T05:50:36.865198+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les responsables de la Fed restent préoccupés par l'inflation et envisagent de relever les taux d'intérêt deux à trois fois de plus. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTRKTEJDcERSTF9kZy1Fdk1XSnE5aWZtTkNfYlZZdVlFTTAxSlNiaTBRMVUtVmtwRlJXSXNWSy0yWWhyNTRoSTNiMDY0VGlMTXo1ZUhBbHNZYjVsOEh3SHlfY2hIdElsU00zWEpKdllhNUJqc0FaWDFXaC0xNUdKcVV6SXdlRThZRjhocFhZX1dxU3ZJT0gzQkRIV3ZCYkE?oc=5",
+   "date": "Sat, 12 Dec 2026 22:35:33 GMT",
+   "vu_le": "2026-12-13T05:50:36.865198+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Wong Luen Hei Net Worth: $1.7 billion (December 2026) - CEOWORLD magazine",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NOHB0ZmZUZFhPWXk1TC02d0RBRldBSlN2b0RfVUhDUW9iOXNsZ2dtZENUek93cVdOWWFhUkVXY3U3ZXJleEJGZ1NJZy1rT1I4UnR4NmlsUTVZeEVDNVhpYw?oc=5",
+   "date": "Sat, 12 Dec 2026 23:13:21 GMT",
+   "vu_le": "2026-12-13T05:50:36.865198+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian Unicorn Tracker: Funding, Investors, Revenue And More - Inc42",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGlucWtaMDZGQkxrME5jMVZuY0E2UDYtc2F5Y3pYc2RKcjVXdm4zSVYwN1VaRFhGS2dVUjJiakNscEtOOGZqTmJEbWlRM3dTTnhYM09HY2Jub2pRZnA0OHgwNmw0MFlJQnphSEJLNTZHV05vMkVJbFMzWTJkSFlvR1dJM2xLT0lIc3JFQm9n?oc=5",
+   "date": "Sun, 13 Dec 2026 01:02:24 GMT",
+   "vu_le": "2026-12-13T05:50:36.865198+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Futures: After Ugly Week, Oracle And Micron Due - Investor's Business Daily",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXE5dlN0aVVMcXdJNk9FZVhkXzN6b2t3ZUJ6VTd3RGd4Z0YzMFZsd3hNTHFjWWxNcGJSd3MteGFLMGZaYW1fRTlQRnBqVk1YaVZKSDVzYUg0VDZ6SXVFYzhLMGY2dGthN1BhYVJmSXl6bDFUQW8tOFZhNk44eGZfaE96WkwxZDVQTHN5ZlBOQUNOUE51WWc?oc=5",
    "date": "Sat, 12 Dec 2026 16:11:51 GMT",
    "vu_le": "2026-12-12T16:50:35.569155+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 12, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVXJycUU5X0dmUDIxZWNFOVdFbjhVR2dLbWFRaDd3SENNN1VTZHJuQm5BYTlCQlNOQldYbHVOQzUwMFA2b0dDcUdHU1EzUk5KYUpQNTdkajBZRjJDX3lfdlI4dWhOQnRFSER3WkVaaU84b19ROUpsdW9WMm9VWGpTbDJmclRxVzU0NDh1NHloZDhSZGZSNFB6Y0hVeGJhV3pnM01VSDBncWhmWjZTcTZF?oc=5",
-   "date": "Sat, 12 Dec 2026 12:12:22 GMT",
-   "vu_le": "2026-12-12T16:50:35.569155+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Scaramucci says Bitcoin sell-off could reach low $30K: Bloomberg - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnhyQ1lJbWc2VGwtcXdTcC1UVnN5VzJsbjRjYlJwRWdia2JTU3RYSnVjUXk2MGNMTV83TWlYX1VVYjlmTWpHaW43RDNIREZnbVh5amxrckRmSkotT1dVbUFnbVdxMUY0SXN3Ylg0ZHFqY1JtYURvOElwVllhZ2pTWnIwN2V1dw?oc=5",
-   "date": "Sat, 12 Dec 2026 15:19:18 GMT",
-   "vu_le": "2026-12-12T16:50:35.569155+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic co-founder Tom Brown to gift shares worth about $2.4B to nearly 20M children via Trump Accounts, he announces - Dealroom",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZllkdVl4MWx0cHUwSkhMOUU3NHdqOXozUDA5LVhxSGljc29vaWhLeFR1M1I4aWZ1T1Jic1VieEQzdzJLaWN1dHlrUlFmX0F2WTM2V1FPdi1BM3NOY281MVFnV29IcEFYWjFlS0dYMzlCZ0ZIZHpoaVNCTFVtLVFJTXFWd1QwQl9jcGhIY1Nhd2dfakVNa2VLc3laV01IUEhnTmdQVmlCaFhIMFJGazF2UEJmT19CcHBzaVlXR0lCR2UxSnM1cGxGNkpDOE92dWJRa3NsV3R1SG9ZeVF5QzhaVGd2c2ladw?oc=5",
-   "date": "Fri, 11 Dec 2026 20:15:57 GMT",
-   "vu_le": "2026-12-12T16:40:41.306540+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Vers un « marché darwinien » sous l’effet de la Fed - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd0RsWU55OXd5VEMyWVdaZVp1TjZha1phTk5uNFpiZHJnT1RmSG1qemhOOWMxRGw4c0dZeXgwOUNEZzdtbGRhdGhWR1dFcDlpbDFmSm5RUlR0TTNmVGZhVmJ0RFBReWV3UC1LTFlna21SNnN3cnE3UGdEZGZXNlRGQmxFSTdsa2VjWGZDbGQxT3NqeDdzUmQ1WDdXOFlsdw?oc=5",
-   "date": "Sat, 12 Dec 2026 15:00:00 GMT",
-   "vu_le": "2026-12-12T16:40:41.306540+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Shopify (SHOP) Jumps 10%, Is The Upside Already Priced In? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYXU2REdHM0RFWGlqMEJnU2RaSnJkNEU0cDljdWR0N2ZOZVJ3d3p0ODQ2VDdhR0lTbTdKZVhzRGk5ZVBpZ0U2QUdXOWptaGo1LVkwWlVFLTE2NFk0TTdWQmg0aXh3azZEbGdRczFlZ0F1eXBxbnJaeERUcnFYeXBpeUl2RnJlb1JFVFgtRFR2X1RnRTJuZ2MzXw?oc=5",
-   "date": "Sat, 12 Dec 2026 16:07:42 GMT",
-   "vu_le": "2026-12-12T16:40:41.306540+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "What Does General Dynamics (GD) $5.35 Billion Abrams Contract Mean For Investors? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZllQOUVvZ0kwakhEdXMteFBwZkRvSjFuQkdKdnEwRVBtMDZ5bXdzNDBpZDBEcFVUa1NsMEZ1TUFHSng4LS1QZ0tkTGNRWkR0SU92T1liS2V1NFIxc005ZXhMYkk4SVF4Um05UmFQSzVYZ0RxTjZJMXUtLVJpVXVpcnFzTGl2bUFHMFBLVG02ajB6aGI5X2c?oc=5",
-   "date": "Sat, 12 Dec 2026 07:12:00 GMT",
-   "vu_le": "2026-12-12T16:40:41.306540+00:00"
   }
  ],
  "erreurs": []
