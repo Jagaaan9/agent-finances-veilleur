@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.0787 USD, jour 0.04 %, mois -2.42 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44194.62 EUR, jour 0.03 %, mois -31.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44238.56 EUR, jour 0.13 %, mois -31.56 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - Nasdaq
+- [Bourse de Paris et Europe] Rheinmetall : à quoi s'attendre avant les résultats ? - Bourse Direct
+- [Intelligence artificielle] Chip Security Act Advances: AI Chip Tracking Plan Puts NVDA in Focus - GuruFocus
+- [Crypto] Bitcoin’s 66% drawdown looks mild, but volatility-adjusted it is the deepest bear market yet - PrimeXBT
 - [Anthropic] Opus 5.5 Is “Just 3% of the Token Traffic” but No. 1 on Spend, per Peter Diamandis. Anthropic Still Wins - TIKR.com
 - [Intelligence artificielle] Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook. - The Motley Fool
 - [Petites valeurs en croissance] Capital One (COF) Stock May Trade At A Discount On Returns - Simply Wall St
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Former Commerce Secretary says U.S. is risking its AI lead over Nvidia - NPR
 - [Intelligence artificielle] Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - The Globe and Mail
 - [Intelligence artificielle] Is Broadcom Stock a Buy Right Now? - The Globe and Mail
-- [Rachats et fusions] Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027 - The Globe and Mail
-- [Petites valeurs en croissance] Baker Hughes (BKR) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth And Risks - Yahoo Finance
-- [Crypto] If bitcoin's (BTC) cryptography is at risk, so is your bank's - CoinDesk
-- [Marchés mondiaux] Prediction: Meta Stock Could Have More Room to Run Despite Its Recent Rally - The Globe and Mail

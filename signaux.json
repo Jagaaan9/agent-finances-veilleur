@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T22:20:35.512658+00:00",
+ "mis_a_jour": "2026-12-13T22:30:34.535305+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -178,8 +178,8 @@
    "devise": "USD",
    "jour_pct": 0.04,
    "mois_pct": -2.42,
-   "volume": 673,
-   "volume_relatif": 0.0,
+   "volume": 1555,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44194.62,
+   "prix": 44238.56,
    "devise": "EUR",
-   "jour_pct": 0.03,
-   "mois_pct": -31.63,
-   "volume": 101.3187206,
+   "jour_pct": 0.13,
+   "mois_pct": -31.56,
+   "volume": 102.31903146,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Chasing Anthropic at $116? What $1,000 Could Be Worth in 2031. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYU1JMFktU1FmSEFxdXphMThNREtSUExDdG85QnMybUluM1NtOUpRLUg0LTR0NlI5SElrMXkyV1F2ZEZMR3U0LS1hcVBFWER4N3JBQzZDRWVTUUhxUkdmZUpIWGZobFlHZWVSNlBod2lUSlJrUWdCX0Vzc0U4eGJNMURWQVBLdDB3NGtV?oc=5",
+   "date": "Sun, 13 Dec 2026 21:24:00 GMT",
+   "vu_le": "2026-12-13T22:30:34.535305+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Rheinmetall : à quoi s'attendre avant les résultats ? - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPR01vVFg4eVJtaFRsTnplOVVfRWdwaUN6S2Zxa2EyLTdHLXJWYkFaSFBPTUZqTnNSSmR1R2hQNXJnTkR2MTBuQl9hWXlaeE5lMjdvaFNqQXh6X3N5cG9HM28tdHVSX2U2MF9Vd2pyNTJrSXVZY043aThEeGJNQVJRa1lXb21TNDVxbUZmU3VUM0JIRnZESHVHNUd6cnZPeDNoRzVNME5LeWlnNDVjZ1NmTy1JSV9yVXZ4VEJfdTdTRDVkTWdldkpjQ0JwU3dCOF9zTHM4TkIyNGxRMU4tMjlfaUtpSTZyYy1XUldIMEZjeF9lMDRXS25mbFkwV05zNWpwTFhDUElFb0xZYTl3eDJBbXJKcUttM00tSnRsU3RWcHlZOF9hVEZDSGhIa3RzSFct?oc=5",
+   "date": "Sun, 13 Dec 2026 20:46:00 GMT",
+   "vu_le": "2026-12-13T22:30:34.535305+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Chip Security Act Advances: AI Chip Tracking Plan Puts NVDA in Focus - GuruFocus",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGlET3UtN1U3N0pBdVIzdlZMRGFJSVdNWmJQYkpXQXVSX3dmcnA5VkRoXzVJT0w3MW5XYl8wNFhQcGtTQkRNT0ZKSGFmS2JRS0c5bC1BZ0JNTDE5NWJrYjh4OWVjd3U4UnhNMFc0REF5S0Zjb25taUd4bkpJUmNUY1hHOVF3M3ptOUNCeVVuYWE3ZlBZbUlaUkVGOGVIa1QyYWxESnRqdHB0Zw?oc=5",
+   "date": "Sun, 13 Dec 2026 21:04:14 GMT",
+   "vu_le": "2026-12-13T22:30:34.535305+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s 66% drawdown looks mild, but volatility-adjusted it is the deepest bear market yet - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVDVtbjBiQXFRVjJXNWVWQnZPNzhzbUR4MDFRNHVLZ1ZhTjdWTkVqWjc1ZVdIazZmZkdyakdTOURkTFk4eU1YWnRBbTdPMVJNdlNhQ3hteF9YMEk3Z3NEeG1mM0pxZWV0NzBiZlZ4SGtaQnZ1VmctZll5VTVaX2x1RmVNMkVfWEhZMkh6S1o3NUxSTDg0eHQxVUFkSXBydWgyZG1WNDlCckFWOU0?oc=5",
+   "date": "Sun, 13 Dec 2026 22:01:44 GMT",
+   "vu_le": "2026-12-13T22:30:34.535305+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Opus 5.5 Is “Just 3% of the Token Traffic” but No. 1 on Spend, per Peter Diamandis. Anthropic Still Wins - TIKR.com",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNdmRzcEtEX0ZtTWc4dThRVl9ZOEZERjV2UGt5QkNYM2l1cTBpLXFxWWQ3dmxPSVhXNUMwRHlzajRoSmVMSUtuZ3lIazBURTFXaEEwaDNCdWJNTkVVU3E4TmJZbzhHQjZ5bWhDclJfc0tiS3J1aElSbHh3?oc=5",
    "date": "Sun, 13 Dec 2026 10:27:03 GMT",
    "vu_le": "2026-12-13T10:50:35.632690+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeTR5UmJXNngxajRqSGxBdEZlMXRZRGNrUlVPS3VlajJtVW44MlNFZFRWZjJickQxTTQ1VkVjWGw3SHc4TjhIRy02UDBZaXgtV0NKNlNiS203Z2tXRHBzVDc5bEdudE9iazZDNUJkbVYwdXZXRUdMaXZXd0FFZXJOaEpGMFlCZjQyTUgzRkIya2JKRVdqNm5Xdjl5aXBlWlhsUEtja2FtNmo3Rkc2UGZ0cmYyX3BNS2otaGV5MVRSaU5JbGh3SU95QlRISEYzQzc2WHVzTXZmalkzNkYySWJBcU1PSGpac05ZQTNCeVE3eExfTjY2dXc?oc=5",
-   "date": "Sun, 13 Dec 2026 10:43:21 GMT",
-   "vu_le": "2026-12-13T10:50:35.632690+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L’inflation persistante expose la BCE au risque d’une troisième hausse des taux d’intérêt. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb1ZpdXJUN2F4RnhZN0xqamMzV0cwRmhXdmp5NktWQVRxcGVVUWdUSGFabFlKVDFMcWptcUgyUFJySldueFp5SmxxSmJUVkwxNEZkOVJtSkt1d1pUcEdxbnR6NFJtTVFxX0l5a2pmb1ZXbFlmZDJVVXA4VnZLWUphdUFmUFl5TVlZN0NoVEJSNUowTFFDTlE?oc=5",
-   "date": "Sun, 13 Dec 2026 10:34:51 GMT",
-   "vu_le": "2026-12-13T10:40:35.423681+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le manuel FX de Citi après la Fed : 2 devises à vendre face au dollar - Investing.com France",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcGxxMjRXdUZlN0JqRWtIby1ucGNLZnYyYzFib2RLaG9lSDRFU0VtTnJ6TjA0TzhlbVE4Z28wYWk4YV95TlE4MTRBbm9VdG9jNWU4SHIzTE9uazd2QkNzYk9tNVZBZ0N4TnE3QThiWVI2aDloZEhqamMxbVVmNjVOMTJNZ2loQW1VOTZyX2hlOU1YWFdyVWNmWnFqTlMtdlI5VlZrNHhPSl8wTjhpWFpjcU9Ic3AtQ3NT?oc=5",
-   "date": "Sun, 13 Dec 2026 10:23:00 GMT",
-   "vu_le": "2026-12-13T10:40:35.423681+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "CIBC (TSX:CM) Stock Looks Undervalued Even After a 176% Run - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYk5WVHJraGN3Q2VFcERnMGFNSEhmLXB2NnVwSERjR0dUWi1OdTBmNG5tNm8yWDRsdGJNLUduR2lMM2dyRmQzbk9lT05YaUVYZDgwYVd0QV9JNWdkMjBXdVlmeDQ4NTA1WENuU3M0WUg2WTlvQjJGanVOZGRYWnlUZlplNVhjMFNUVUJOTEVhU0tVZw?oc=5",
-   "date": "Sun, 13 Dec 2026 08:07:55 GMT",
-   "vu_le": "2026-12-13T10:40:35.423681+00:00"
   }
  ],
  "erreurs": []
