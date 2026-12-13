@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T13:40:37.284212+00:00",
+ "mis_a_jour": "2026-12-13T13:50:36.518246+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44468.42,
+   "prix": 44544.59,
    "devise": "EUR",
-   "jour_pct": 0.65,
-   "mois_pct": -31.21,
-   "volume": 52.33746233,
+   "jour_pct": 0.82,
+   "mois_pct": -31.09,
+   "volume": 53.29190319,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SSE:688798",
-    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
-    "prix": 66,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": 6.45,
-    "volume": 12253852,
-    "volume_relatif": 2.01,
-    "capitalisation": 18178302569,
-    "per": 103.5,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:300338",
     "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
     "prix": 1.44,
@@ -1919,6 +1905,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Process Industries"
+   },
+   {
+    "symbole": "SSE:688798",
+    "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
+    "prix": 66,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": 6.45,
+    "volume": 12253852,
+    "volume_relatif": 2.01,
+    "capitalisation": 18178302569,
+    "per": 103.5,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Micron Shares Rally as Analysts Debate Memory Market Outlook - Demokratis.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fTjVIZEpsQmVLVjA2TEVvb0dSaWprUllEY1VCVUtCX3Rqa1N0WXJmMTV2QUhoc1lldnl0SUs4aDMxQXBQcFNURXZ6OE1DMVhiOHo0alZUeGZ3dExhSV9ZdVA3X1Ezdzg?oc=5",
+   "date": "Sun, 13 Dec 2026 12:30:09 GMT",
+   "vu_le": "2026-12-13T13:50:36.518246+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Nexans nomme Marie Ollier au poste de directrice des Ressources Humaines et ESG - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQTjc3di1SQV9EWUlZYU80Qml5WENqeDZ1Wm5JdExJWFJBN19qeVFmUFVzQ00wMEFaVTR2VXRJc0xacW1PSGNpUkI3cVBYZTZocmh3SWR6QTZNMFlVU01MS0JKczBCSldPTXJCWEtkd252UkRtc2Y4Mi1UcWxybzBKdnpZVV9GaVFkcmNFdXhwdVRMRklfNVg3NWgxS2NIbkFoS3hDWTZfdEgyNkU2bWU2djBQbFQ0aFQ5UklwTy1Xenc5bjdEb3B0enlLTVRKR05UbmNGN0l3UENzYnhFN1pwQzBab3VQUHpxdUgyQXRiWk9OYmt2TklUdHdBbWtESDA4amtrSUVLQ09OZHc0NW5Ed204MWUyMmExaUdtMTFMUjgySFBaMVRJ?oc=5",
+   "date": "Sun, 13 Dec 2026 10:28:00 GMT",
+   "vu_le": "2026-12-13T13:50:36.518246+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Paramount+ and HBO Max plan to unify into one service over time - Online Tech Tips",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEZnoxbkV0cTY3OEZDWnJXaVNydmRsTGtrcWNkMmNleUJRLVFUZVh0U2tmY2UtZTRUOXlZSzhPb1pzLTVmLXBkaU5qOWRULTRTbVdjVjFNM0dTOENEVjZxaEUySzU1UWxHQjRMeHlXNFo?oc=5",
+   "date": "Sun, 13 Dec 2026 13:43:47 GMT",
+   "vu_le": "2026-12-13T13:50:36.518246+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India, Canada Seal Landmark Trade Deal, Target $48 Billion In Trade By 2030 - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUy1DODQyVDNTWWhBdVNtR2RMVTd3aVBSUWNtY3gwb3V2Q3ZpU3lmb1B0eTkta3NrRHZLTnBUTDlZSnlsdFRvMW5oVTR4aVFQcmhYY3VxS2VLcVZOZVA5RHlQMTdnS05WTlV5M0dMNFpWMnpYUVdkcGZBZ3NOcGx3RFV1NUdUTWJSYUo1VlVLWDNXT3JKSTZsY1pVMnlvY04wbUNoV3RLS2hOam40ci1ucXZn0gG6AUFVX3lxTE13aFJ3a0JoVDdVQjlKSnJZS2ZKeTZEODVDOUVRb044aFN0bm1NeHkyMmczRTBuS0VIbTlFdTE2MS02X3hQVXg4elJfMGJERTBKM0ZMYTlXVkM3Qk9zRGdYQk51S1JkX1lYQzNLM0FFQWpvdUZIUWtZLU9qWEFUNUlCandNSEhYcVQ2TVRXNFBfTUpVekNFUmhlWnkxTGtWLXFFd05iTVVPWGFxTXZYamZlZWIwSmVBUE1uZw?oc=5",
+   "date": "Sun, 13 Dec 2026 00:51:19 GMT",
+   "vu_le": "2026-12-13T13:50:36.518246+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 13, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0RpRzl3LVVNYzRoT3l4UkJKc3ljdXVYS2x1UVA2S21jMXZUU2FEamJkVGU2OExLdDNmcldQTzctcFhXRDRFVS1YdFlDX2gyNUZFZDhRU2FGamFYLUxkcTdCV3hlMG01Yzk2S1d3LXJrQXlWeG5BZDdnckdhejNiR19Hdm5RdXo3bEVuWmlBWWFZUGZUTXdCWGxBMlpLY3dUWGpCX2lwcEdkbXl5LUE?oc=5",
+   "date": "Sun, 13 Dec 2026 12:32:24 GMT",
+   "vu_le": "2026-12-13T13:50:36.518246+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "China Inc. Globalization Weekly: Yuanji Food Lists on HKEX, Thunderbird Innovation Secures Hundreds of Millions Yuan Series C Financing - 36Kr",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SbVBLZ09UOEpsazJ1Rl9McXRvMnVSV1d4NE5wSkRQdU9sOUUxZDdXZFRoc0RPSkhtZFh2U2xiSmhOQWdVNm1EbEc3WkxrVktHUGQ0eHNpT3ZPVFFvWW1B?oc=5",
    "date": "Sat, 12 Dec 2026 22:25:55 GMT",
    "vu_le": "2026-12-13T00:40:36.516548+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmtZMFV3WV9XQ012OVV5bmpQQ3dXU3RJblNmVjlkTG1pSWwyYkJUQUdHeW03X1AtSlFZUXBjYzVwVUw3bHdTd3VYVW5Zblc2cl9LTjZDRFA4VjV0OUE5ZkJLbFhlMWgxVmN3T1BaeGFOYlNQQ3hGeWhkRnU1U2hseFJWZHBDZ0tEWlVmU1h1eV9YMDE4YUpwbzRkM3RfR0VKS1pXZThlYVlRQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 12:03:01 GMT",
-   "vu_le": "2026-12-13T00:40:36.516548+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "13 Best Low P/E Ratio Stocks In India December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb3ZXVFlEbHJybWpqVTRDaHlVd1pDRUdKbG5oTHFoM3FkT2ZqVWlnQXppYXNSU0ozTlVSX0NNQkpFUnRiSWQ5TmhLeUtUbzlzaFdKTmJSVnZzOUlnRkR4OGVfMEJtNFdhWENzcHF4alpUaTR2ZmlHMUpwdUp1VzRxSnFB?oc=5",
-   "date": "Sat, 12 Dec 2026 06:51:34 GMT",
-   "vu_le": "2026-12-13T00:40:36.516548+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORXI5RjllVEkwa0xsQUxPRWM3Ql9uMVZfaDQzenNWZzV3YkpUZmlhY09mOEV4aHk2RU84dVhQWi1lTDl2VzdCZW1CaHdWdEZsYUQtU0x0UXFYYnlhQzVUNUxmQmhKdWZKLTJ1ZE03V0p1VkpVS2VLbXNmRUhGalJnV1JDS3k1aWV0S2lBVS1NVDZSNlh2NURXRENELUZpaXplM1Vwd2FvYVo4WjJJTEE?oc=5",
-   "date": "Sat, 12 Dec 2026 23:03:53 GMT",
-   "vu_le": "2026-12-13T00:40:36.516548+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Western Union (WU) Court Order Keeps $500 Million Deal Alive - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY0E2cGl2ak5wcUF0UjR5Q3pmemZtWXZpRlVaSjV2NHpLQnI1SVNMcDZxMnZUc2p5LXZRYnJrQk95MVJXdmh3bjlDMnp4ZGpFX1lrQ081YjFaWjVIUVZPTEsyYmFSMkhEUThzYk1fYjJ0V2RvWG5BWWg5eWxzTU9qYWwyVWxnNG0wUHVDSjB0eEVPeEdURUFEZ0NWSVVLYlNCc2NzdlpyanFYbDgzSmdJbDNFbDFDZUNqb2dZTUlVZjI1M2hza1I1V0tWb3RLY0dMdUg1czl30gHbAUFVX3lxTFBxNjNKYVg5dTBMRlFrWnllc2xHOV90Y2x0XzlMdnlaa3Z1Q29TdzlhSHRmd1lCWHA2UlZLTjNyZlRZaWZRWFJwM21fQjB4Q1FWM1p2Z1YxSFBHXzdKeUlzckR2TV9mTWxoYWtiTlUxZzNKc0VTaVV1bEtTb0UzWldveWdIS1JoRUlmUVZ0X0pRd2FhUTlhNWJaOXprTlF1YmhUZURDTk5VZDVEN1o1NmY4OWFfSlNOOEdBTGJTRzZod3ctcHFsZHBkcDdMbmFteDJzUFhsMTNXUVVOSQ?oc=5",
-   "date": "Sun, 13 Dec 2026 00:15:20 GMT",
-   "vu_le": "2026-12-13T00:30:35.922368+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Petites valeurs : Rebond, alerte biotech et opportunités à ne pas manquer - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQR2NzYThpci1PQ0sxUmFqUlpuczRXYmdFMGtLUkFqNW9PTkZvdkVKeVNxNGd3NEZydmVMTFhYRWp1TWJUeHF0a2RPWTNqeVVjVVFZTHEtU0NUeHRja251OEFqVlN0ZDlnTWFnTHNxbHUwTlNiUXh4MlRSd0gwM3ZOY2lWYklNX2M1V3dYLW9ZUVI5SnNpa29qNy1XRGY3eDRYTEdHT0ZoZ2NIZFBvTWdldHNXOXJsR294UGczbzNGTmlhbHZPSWNqeVRKczF6Nmtic0w4NmwxUUoyTzdRTDVIdTAzc1JvLXpqX1R5aFE2cndtaUliMU5QOVlPZ3NJamItUjN1Q19HWVA3cVFNbkgwSjNfanR6UQ?oc=5",
-   "date": "Sat, 12 Dec 2026 21:05:00 GMT",
-   "vu_le": "2026-12-13T00:20:34.540437+00:00"
   }
  ],
  "erreurs": []

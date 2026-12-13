@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44468.42 EUR, jour 0.65 %, mois -31.21 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44544.59 EUR, jour 0.82 %, mois -31.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Micron Shares Rally as Analysts Debate Memory Market Outlook - Demokratis.co.id
+- [Bourse de Paris et Europe] Nexans nomme Marie Ollier au poste de directrice des Ressources Humaines et ESG - Bourse Direct
+- [Rachats et fusions] Paramount+ and HBO Max plan to unify into one service over time - Online Tech Tips
+- [Pays émergents] India, Canada Seal Landmark Trade Deal, Target $48 Billion In Trade By 2030 - NDTV Profit
+- [Crypto] XRP price at Dec 13, 2026 at 8am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] China Inc. Globalization Weekly: Yuanji Food Lists on HKEX, Thunderbird Innovation Secures Hundreds of Millions Yuan Series C Financing - 36Kr
 - [Chine et Asie] Li Auto Inc. (2015.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Pays émergents] Emerging-Market Rally Has Room to Run, Wall Street Banks Say - Bloomberg.com
@@ -456,9 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] La BCE relèvera le taux de dépôt à 2,75 % ce jeudi, selon le consensus des analystes - Demócrata
 - [Résultats d'entreprises] Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100 - TradingKey
 - [Pays émergents] Indian Markets Show Resilience Amid Global Pressure and US Rate Hike - India News Network
-- [Pays émergents] Dalal Street Week Ahead: Inflation data, FII activity among other key factors to watch - Moneycontrol.com
-- [Crypto] Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com
-- [Crypto] Grayscale Named Key Trends and Promising Crypto Projects for 2027 - Incrypted
-- [Anthropic] Ratings Monday, 303 Million Shares Unlock Tuesday: Anthropic's Biggest Week Since Its IPO - FinanceFeeds
-- [Anthropic] Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to Walk Soon: 'We Expect Them to Be Independent…' - Yahoo Finance
-- [Intelligence artificielle] Nvidia's Grip Wanes 
+- [Pays émergents] Dalal Street Week Ahead: Inflation data, FII activity among other
