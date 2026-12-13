@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44791 EUR, jour 1.38 %, mois -30.71 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44797.55 EUR, jour 1.39 %, mois -30.7 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Exclusive: Edinburgh-founded encyclopedia firm steps up legal fight against AI giants - The Scotsman
+- [Chine et Asie] Bitget Stock Futures: New Dividend Rules Could Squeeze Short Sellers - TradingView
+- [Pays émergents] Nifty 50 to hit 29,000? Macquarie flags two key drivers; bullish on banks, autos and power stocks - Livemint
+- [Pays émergents] Charting the global economy: Fed signals more rate hikes in 2027 - The Economic Times
+- [Défense, énergie, matières premières] Applied Aerospace & Defense, Inc. (AADX) stock price, news, quote and history - Yahoo Finance UK
 - [Intelligence artificielle] NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Yahoo Finance
 - [Banques centrales et taux] Euro numérique : ce que l’accord européen va changer pour les banques et les commerçants - business-times.fr
 - [Chine et Asie] How China became the skyscraper capital of the world - Newsweek
@@ -453,10 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Docusign: An Undervalued AI-Driven Software Stock - Seeking Alpha
 - [Défense, énergie, matières premières] 3 Consumer Staples Stocks Retail Investors May Want As Defensive Picks - Simply Wall St
 - [Chine et Asie] OpenAI sets up first mainland China subsidiary amid hardware push - Business Standard
-- [Intelligence artificielle] DRAM Shortage May Add $300 to Each 2027 Car - shattered.io
-- [Anthropic (FR)] Guerre en Ukraine : une trêve de Noël en discussion - Boursorama
-- [Marchés mondiaux] The Next Stock-market Winners Are Already Revealing Themselves. Here's Where to Look. - Moomoo
-- [Bourse de Paris et Europe] Shana Mendes, Miss Nord-Pas-de-Calais, élue Miss France 2027 - Bourse Direct
-- [Banques centrales et taux] Hawkish US Fed clouds global outlook; SBI sees rupee at 90-92, RBI pause in FY27 - TradingView
-- [Banques centrales et taux] Crypto : Arthur Hayes renforce ses positions sur 4 altcoins - TradingView
-- [Crypto] XRP price at Dec 13, 2026 at 12am EST Cr
+- [Intelligence artificielle] DRAM Shortage May Add $300 to Each 2027 Car - shattered.i

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T09:20:35.916119+00:00",
+ "mis_a_jour": "2026-12-13T09:30:35.412634+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44791,
+   "prix": 44797.55,
    "devise": "EUR",
-   "jour_pct": 1.38,
-   "mois_pct": -30.71,
-   "volume": 36.8461115,
+   "jour_pct": 1.39,
+   "mois_pct": -30.7,
+   "volume": 37.14298299,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Exclusive: Edinburgh-founded encyclopedia firm steps up legal fight against AI giants - The Scotsman",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjcxSVhuX196Q3lpNi1FZlF6V2IzdUV5ZU9SMWF2RHVCOHA5dTJEU2ZBSVN2eWNQcUlnWWlUYUxobDU2eklzZjJ5eTVVaWtGeGl3QUFuZkZzbWp0czN4ZzljSVhYWVlYdDJ5NEg2V21wQjd3T1F5aFUyR2o1ZDVWbnFzNXV2MTlabnlhWENMNVNLcE9Za0s2Y3dHWkhaWk5KaFdwNnpSS2xuUC1KXzEtck9n?oc=5",
+   "date": "Sun, 13 Dec 2026 06:00:00 GMT",
+   "vu_le": "2026-12-13T09:30:35.412634+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Bitget Stock Futures: New Dividend Rules Could Squeeze Short Sellers - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQUQtSzg1Vmh0dHZidVFFWlhzZnFOaXpHTFpDMmFsUUVKbGFhbk5aWnJIeURoU3VGbm1BczJ3bUs3cFpMQ0Uwb2Y2Uk4zaDJTLWdOUXFaMWVaN25KdFFsc1QyV1VLQklqeGFhdDkwTDFTSDZJenlWUVJUdUZENWVEeGtWMWMtd0JaRzBFTzB4WVdQU3dRZUlsSVYzZU9XUmduTkd3TnNxRlo0VWlfSUljak5reEZkYUw3THF6Y3hxQlpqQVk?oc=5",
+   "date": "Sun, 13 Dec 2026 09:07:05 GMT",
+   "vu_le": "2026-12-13T09:30:35.412634+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nifty 50 to hit 29,000? Macquarie flags two key drivers; bullish on banks, autos and power stocks - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNNWdDWEdwZ3pBNkZYeEw4SE1RTXhNLXAzOUFjanV1d01aeE9zUmhHa2RvdF9qcTBTMGZDVGNUR1BtQks2YUl3Z3NtREFqYWJMXzdTSndyenNtaWJLbWQ5Rmw5cTNLenlDLW1XRUhxOHhzSFRoZm82UHRXcVRkaTdmaVliUC1LNlhXLUtSRmdOR3J2S1dfSVFic2JJLWNNWFZBWEZiclpQRVdMVkIxRkp5SXVvYndYWWowODlrVi1PN1lEWnVrYlN4WjNQbGp2Nm9KSnh0T1hsVmJRd29iVkRsWTEtVGZZWm5DUmdybzJvNEUxeWdjS2dv0gH8AUFVX3lxTFB6eHQtY012amN4VFhFSWRhWl82TEViT2ZEZGRKUllYS1N2ZGVLd1ZqYlRSc3NsdklpaUlHc3ZWZkpYX2ZkZUdMdUo5ajJvRmVQNDRyNnJrVDBFUURkVTB2a0dDNGtnZTU4ZFNfLTlzQUN6dExTWVY2Q0JQNUZDM1NYTmR3SU9yZlNlZ2ptUkNlSTF1UUxVRDNmOUpuUFEwZktIOHBaanBPcU5JLWlFbWtLMnhuNXZKTDhYc2RqOFVaX09CeVFSWjByQ2EzanZweGd0M2hZb1pUOTU0bTVtQXdoRmZaSXg5Nm5abmpSc0d0VkVQaVFqRnl0Zi1ZUg?oc=5",
+   "date": "Sun, 13 Dec 2026 07:25:47 GMT",
+   "vu_le": "2026-12-13T09:30:35.412634+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Charting the global economy: Fed signals more rate hikes in 2027 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQaDJqaENSN2RXQkRjbnJzYTRoNUJSSlBZRm10QU9oMEstR2ZCZ09vSU5QMlFmZy1NdFhEVFo1eVJpR29Fb2VCUmhxZGxZYTZDYUZna3RZb0o2WHg2WXVXMUZ0UWJqaTN6ZnJRT0xac1ZwdEd6OFR4ZlhrdVBVZDhiSWdhOTRnNlhnVXNMRE5pTkp2SkFHLUpFd3NLLWZVWU82aXEwbHdjekNjUlhMNklYVjJVREdBemdXei1IcTktNW9XMkFudWRLT2h5dktNT2xFQTRVNTN4WHB0YWFrSGVJakRsY0PSAeoBQVVfeXFMT1pDQkVlcGg3cmhUbldIRlFrV3NNRUNlcVdUMV9JUFc2MDNkb3R1Yl9nNWR3MWZvLTE1ZGJJMFpSRGhFeGZXUVNQTUJhVVdSMGFLX05SWVJCRHdGQUpiSmRtNlA2aDVzcWhQZGhfa3JWNm1zVzBNYnNZUXBzclpEZjU0TGd2a3hWdzlid0VYakE1TkJRdVktTGs1WHRvMkRMZjQzeVNNWmtFREF6cnlWV0prVVB1cy1pYjJZLUZnV1Y4QTktT3Jzck5TdzF1ZjZGNTI0MUdlM2Q2dXRYa2pwUHV6amgtR0d3ek9n?oc=5",
+   "date": "Sun, 13 Dec 2026 05:14:27 GMT",
+   "vu_le": "2026-12-13T09:30:35.412634+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Applied Aerospace & Defense, Inc. (AADX) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBuWmJUekI2ZnBYbm5qMDdFZ1JjUTZjejU3ZzBIS3d0STEzeTJFbVRBdjNtb3NSWDFFU1pmQWZIU184b0Z2UDlrek5SSlJKOExqZXc?oc=5",
+   "date": "Sun, 13 Dec 2026 04:50:51 GMT",
+   "vu_le": "2026-12-13T09:30:35.412634+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Yahoo Finance",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR0tmcmhDeXB4UnMwUVlLQTdlb1IteFdxM3k5UENfazFaSThwMlN6UTg1N2lhQVppbDEyMkd6WEpPSmV4Y0lRN2ZDcC1pQzM1dklZZEFfcjdJMTRJU3RJOW9pZGRhWGlYZnBSeFBfSGs3WGgteWxTLWp2aktDdzRYYjJuUldRSlpLZ09OMTBKbTNxeGh5amFFeUxXRXR4Y2ZnUFd2d0JjYXRyRkdTWlRZTV9Yb2tNbEUtZTRLcmFn?oc=5",
    "date": "Sat, 12 Dec 2026 12:28:15 GMT",
    "vu_le": "2026-12-12T19:30:36.019788+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Dividend Stocks With Reliable Cash Flow for Uncertain Markets - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYjc0ZGJwSjFjWmFoV1cxdHVHMG83NGRvb0FpX2lCdVNrcnphZDF6NWR6cnB3TW1ZLVRUSkZnOXRCc0ZPM3FraDNUU2xZT2x0ckU4TER0YUFMeC1zMlNVQ3AxeGhfRzZVSngyeGh4d2FzMWQwZTlZWnQ2NnU0RjJIZTdMT3VRajFDd3BGWlhGMzhuUFdNcE9rREMySmo?oc=5",
-   "date": "Sat, 12 Dec 2026 18:13:20 GMT",
-   "vu_le": "2026-12-12T19:30:36.019788+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Goldman Drops Bitcoin Income ETF Filing - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUC0zM3NMZUc4aW9nZnZUVkdha0xLMXBjV2F0OFZVZElkb3FCYXAtclFSeW5kSDROYkNoVzJCRnFNZ2gwOVlOMWE0R3plb2V3N2pJVWhuQ2U2bFVpNEFvcVVRY3haS0VaRTUyZDFpTXpHTFhlTWJXX1JwNDdxVDhMdU9vd0l2Z1dPZmp2YXZzbFdNUQ?oc=5",
-   "date": "Sat, 12 Dec 2026 18:15:00 GMT",
-   "vu_le": "2026-12-12T19:30:36.019788+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Wall Street : les banques s'effondrent, alors que le système fait tout pour éviter - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVmoxRERmXzhYV3JqRE01WjQzc2V4RVIzMmVTZ3pfS0l5NENsenMyZ3QtUU80ekNxak01X256MGt2cXoxajEzbkQxc21yQVg1SkNBMzdhZTlzaDZwdFBHM052clRCeHh3YkVPU1BYeTZXbF9sRkhQWFdocEowaEF4ZmFFcVFyR3ZVei10LU12LUNFZExHcGUxQTV5SW9NdGNrX09NNVYyckRZTDRQUUZOOGxkblFXYjBma3A1bGc1bXMzaGNYNzZXbzlWTTBodHRZ?oc=5",
-   "date": "Sat, 12 Dec 2026 05:20:00 GMT",
-   "vu_le": "2026-12-12T19:20:36.129314+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'enseigne Relay affirme respecter \"le pluralisme\" après des actions de militants anti-Bolloré - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQZmdLMERhajFOMmk2RkczdlB5U0diWFhxTmRqaFpNaHhtb003RmtHejV3MmdsN2k0LTB0SV9CRV9wVjRBYTNqTFZsMGpiTlM1UjBjbTFKZW9WaTZEZ0hWNkxabWR2Y2x3ZUpTaEVZLVZtbWNFdS1uOXhfUkNmNDM2RFpVSXk4TmRJNlZzZUI1NjhjYzFQWm8xSWNScGFpOXZvVUlsU0ZNZFJkQ2dHTDRfcDhYYTYwc2VTMVR4NUZrQzVlUUVZMldHbktqYlhkQzVjRUZXaEh5TUJtX2xVbnJfUDRGSkFhb3N2OEpDWGFWNnQ0cUstdUxiOVpoOHhBN0NnSUNwLVY1YnNKMUpBX0tJXzZqMUJyMEFqTzBTUVVERG1HZGRFY3Z5YU05bw?oc=5",
-   "date": "Fri, 11 Dec 2026 23:30:00 GMT",
-   "vu_le": "2026-12-12T19:20:36.129314+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'UE va taxer le vapotage au nom de la santé publique - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWm9MTlFyVzN6cm9SbEJ0aWdvSkZRUmdrVnZFOHh2UmhMeDVMWm5EV29yc3plNkhIT2NlTDMzVzhkeHdyLXZIajNMa25vR0NxQkVtVHA0dkpPVHhycXFrcDEyUERxMXRVNlVpRVNaaTlsWFVxQTFOYkZ3N00yQ0IzVDlzZ2dwb0VhNzlWcGxzOGlnaW5jZ1NYa1ByakZ1alZaeG1aMWRtZXFHeHV1V3QtXzJOYk1iTGxab2otZE0zYjJMTTEtOXd3aV9TNHViUlY5WDlkbkRhOWRWU3AtTHR5VnRvZm1uQTRJWDhkR3pseXRNRFU5NmthQWRUcVNfYi1uUzRPcmhTel8tYlR3NU9GXzFjZkE?oc=5",
-   "date": "Fri, 11 Dec 2026 23:30:00 GMT",
-   "vu_le": "2026-12-12T19:20:36.129314+00:00"
   }
  ],
  "erreurs": []
