@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T12:30:36.917028+00:00",
+ "mis_a_jour": "2026-12-13T12:40:36.371007+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44224.64,
+   "prix": 44267.97,
    "devise": "EUR",
-   "jour_pct": 0.1,
-   "mois_pct": -31.58,
-   "volume": 49.2069696,
+   "jour_pct": 0.19,
+   "mois_pct": -31.52,
+   "volume": 49.84796798,
    "volume_relatif": 0.07,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Missed the Anthropic IPO? Here's a Plan for the Next Time a Private Company Goes Public - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOa0dmVjQyRzg1OTktSG1jVG0xLXVmdmFmaGVVd1FlZURzVkpLQTRfRmtWS3cyWWxOWnFVN2JFRG5WRzAxWG9sN2RMTjdBMDh0WkZyWnA1TzZGRVpUVnFKcS0yTWVNek9qeWxfTVRMZ2xkQ2ZTeXJ2WUJ0QXd0YVB6dU9XUE9lQnV4SkZYTDU1REN0R2dWYXlUS0FJWlV3Zng3SEtFd3YyamZ3aU5sMzNscVRac0MxRXpSVTZIVFB1eFgyVHdUa01sa2pwSkEyNHd2cWc?oc=5",
+   "date": "Sun, 13 Dec 2026 12:31:18 GMT",
+   "vu_le": "2026-12-13T12:40:36.371007+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "OpenAI’s Growth Is Stalling. Is That Good or Bad for Anthropic Stock? - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYVVuUkhoSmVTQVhFVUNDQUFvMzlwUTB4V0FYYmZBWFFrY0h2UktnVmExMHI3RnY3Wk12WDFFZzNNXzBIalFLOWNySDVGbXZzZmhwZFJvQ2hxSXNteHJidE5DMlFGVXBMdWdqc2lISUEtbk1aMjJueVhJN2ZueGQyMQ?oc=5",
+   "date": "Sat, 12 Dec 2026 14:50:02 GMT",
+   "vu_le": "2026-12-13T12:40:36.371007+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "What OpenAI's Revenue Shortfall Means for Amazon and Alphabet - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORno4dFBVODZZMEhwUE14OW5qXzFwLW9KdXF6MFZJR2F4UUJXaGhNZHZjZzBzV1hnR2hsR1lwV2J0dHpFeTlWVVp0MG16Y29EemRGSGZsMEplQkFTTTh2Zk5Gb1k5TXZja2Z2V2VzTzdxTExmODBDMk9BUmRKdjJXMF9PVFlPSFNOUXh2V29XOUwyM1ExS0cyazJPSXZZTzlfbGg2WA?oc=5",
+   "date": "Sun, 13 Dec 2026 12:25:01 GMT",
+   "vu_le": "2026-12-13T12:40:36.371007+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Allemagne : manifestations contre l'arrivée au pouvoir de l'extrême droite dans une région - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOekN1ZnJwcUJ3UFNuZXJPU1FqZGdRMnc3VUlGVmlDM0ZwNXlWV292Um9fVFE3REVNLW5sOF9uWHl0dGI3OUhlRnY1TVQ3R2dZdFBTOFhMWmUwM2p1Tl9rSXF1MTlzQm5mMWVBaVFOTnAtY2ZPYm14NDV0aHJ3SHV5bWxqMXBWRW1NYlA4M3dzSWg1X1M1Nl9Ba3RMcmR5TnJFMGVLeXVEai1sWlRtcWNjM1dPeF9RSjNXMjRLVDhIaUdaeWNjMTdLTzJiam9lb0Q3X2FFRlBJX3JBLUJDU0x4RVpMTG5zUjE4b1o0QWl4bmR3Q1RnSXRMN0NrSl85WUpmYkVPQXFiZVBoVDVXemxKREVaRXVndw?oc=5",
+   "date": "Sat, 12 Dec 2026 17:34:00 GMT",
+   "vu_le": "2026-12-13T12:40:36.371007+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Rocket Lab stock slides 5.3% after $1.94B ATM offering dilutes shares - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUUlGRjFUVHJDV0lSdldwc1BBYUlnVVpFRzJXSlByZ192RjFkWjZoLS1aOWZkNE9HS3VkWWVfNkpXZkt4T0RoNkVHRm1tcmtLVEh1VzFUYk15TkRlVkl2a1A2TjRnc1p2b2R4Mm92X3lBT2E0ZUtSSXBRU0psNTZHZ1ZEdEdYMHlEWXloM3hfcWIxSWpFSEFBaXpEMXVUUDhMUFRuMEJzbGNOVUhPbjc0UHJRMDVPQVcybkpwcnR3?oc=5",
+   "date": "Sat, 12 Dec 2026 19:27:08 GMT",
+   "vu_le": "2026-12-13T12:40:36.371007+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "A7 USDT Inflows Hit $10B in Six Months, FT Reports - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFNyMkZaZTVHTDlMdEpnYUV5d253a3VfQVdhYW5aOUprTjlheTFON0dZVUowVmttaXRPeGlqSmdkYU93Y3FqNlVGMm5LTHF3OGNydDdlOXdLWUVuWmJDaXpuV0FtV3JRNWtpRGZhc21qdDZIVTJrdWJFRWQ2b1NyaGQxbVZZUTFPWnFsNmpoZ25NMVBwVTY0SlhKaUpsODRkeEpNWElTWFA?oc=5",
+   "date": "Sun, 13 Dec 2026 12:19:12 GMT",
+   "vu_le": "2026-12-13T12:40:36.371007+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "The 5 Best Crypto ETFs to Buy for 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR3Jpdjc0al9xSHltOEtXY1RyaWdtaUNGRDRpeDRQTnBfU3VqRDA3WkxWOEtOQ0hYX0FVRU9ldndvVkExUmkzbWVWejdFZW53N3RKXzlwNHJscUowVTlaaGVKVmtZejNjczZxd1luQXhQU3JhUFVnaXlVRm81TVdvMmRWRQ?oc=5",
+   "date": "Sun, 13 Dec 2026 12:32:02 GMT",
+   "vu_le": "2026-12-13T12:40:36.371007+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "L'État va accorder un prêt de quatre millions d'euros à Duralex - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOa2RNcF83cnlGX3lYa2VORXI4VC1QX24xaGJEcjVMd3NTaGJRRGluYWlSUll3eUYxeVVVZk1TR0lxVEpvS1ZubHlxRzdMZzF4bVBtd2xFUzBSdGt3QkpYaTcxU2dLMmVIaWRkVGRqVlBtZEdzNUFSRVB3OUo3YTRsRnBtUEo5RmpLd2ljSEpDZGZjYThyeTB1UFFCekREOXBrbE1Ncmhnem53SzR1LTlpUTB6bDIxcUI4cmFTVHNsbEZiaXpEREdRd0pVWks0WjFsRHdvSzgwV0hwOUhDNkRaYVJkUHd3V0xWZkdZOTBQQlFUbmlM?oc=5",
@@ -6461,55 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BUDdka0JDVUNvV2E0V1lyOFN1WGFYZERwT3JuY3pxQkJsX09heVRUWUtlalI2dnh2R21Fd1RIaVYzNmNUUm1iRzcxOHVfejdfY1V1TXc4dTh1XzA4emkw?oc=5",
    "date": "Sat, 12 Dec 2026 01:09:42 GMT",
    "vu_le": "2026-12-12T22:30:36.974105+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Applied Aerospace & Defense (AADX) Stock Fair Value Edges Lower After Analyst Target Cuts - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdHpBREZpNlFrSFpCa3l0WmNEck42YWVPQ2t2c3V3d0Q1RFhHY3c5WEVQeU1PSGQ5MGFJVnVYUVFrZERXQ1l5RjlWV0VTYkxDQWR0RkFvbDV1dmtkNWREWkhZZ3Zlcy11S210N1JkV3docWR3ZzJ6eVRwOXp0MzFQdW5OWjRSTlZTT3FpdVdSbmpMNXpVaFEzSkZKMm1MMzFQdzR3?oc=5",
-   "date": "Sat, 12 Dec 2026 20:08:31 GMT",
-   "vu_le": "2026-12-12T22:30:36.974105+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic entre au Nasdaq-100 le 21 décembre - Libnanews",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMS2UyZndRSWJ5bkMzV0VkY2E4MTNxdHFaZ3FPWWJlazZEQ3doYU9lUG1oS0lBaFBxdDVmSG5jbzhHeDVENDdMS0RmbkJQWlExbFEzbnRDel80S2tKZWZRSXlKWElKbWUwamFpNDI5djBPdXhYZXc?oc=5",
-   "date": "Sat, 12 Dec 2026 22:10:52 GMT",
-   "vu_le": "2026-12-12T22:20:35.977228+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Trump affirme que Poutine a accepté une « trêve des fêtes » - Forbes Belgique",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56cXlGNVFqUmlvdHBpOUs4NmxFUGVaUUFUUDFkVGNPVXNKYW5SX3FvcjgyRzRfRm10SEs5Qk5RZTlfUHZOUy0yak1yREJnTHM0Y3p1YnBTOERGZE9FZmd1MGJWYWk0dw?oc=5",
-   "date": "Sat, 12 Dec 2026 07:04:59 GMT",
-   "vu_le": "2026-12-12T22:20:35.977228+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Contrat naval historique pour TKMS, un potentiel boursier encore sous-estimé ? - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZ3dDUWdiREVCUHd3WjhVZ0cxYkFteDc4NmVJOWFCVGR0SXlXM3hEdE9OS0RqTzV2Q2VxeXRxY056TU5hRXpnU0xIb3J5M0FNLS1wR3dlQUpieWVRTmNrdXJiSEQyOXZOQWp2QzhzNEdpZGdYRTJIWVI3SC1RNUQ5MEM4eGZIbU9yMnk3NWJVeVNndVlZVks4Y2hzaG8yMjBBSjJMekE3SDBUNXVib1R4eVNDOEEyOVdLYVNtS1E0MHNINGtpMjdrOFlOY0Rscjh4Q3hPTngtSGVLZGpvSnREVEI0bUZwVXVBb1dZLXQxVnJuMTU5ZjFIRmhsZzlOX2ZvVmo5NmI4emZ0WWpwamFqNG45QmFqb0dkS0hIRGU0cUR1cjBJZlhMd21hc1ZhQ3FNcTJmdnNqRjdNaF9jcHBDX1o3YUtBT0xsU1R1QXV4d0hfT0U?oc=5",
-   "date": "Sat, 12 Dec 2026 17:34:00 GMT",
-   "vu_le": "2026-12-12T22:20:35.977228+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Pop Mart International Group Limited (9992.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZbWZ3TTY4UTNNaF8wR1pYV1l6djVPbUdFUnFKOTJUMTBTRHc0c2dFOWJrSFlPSDRsVFdDeVRTTTRMeVFhckJvVWF1cmRqR3Z3ZUFMb093?oc=5",
-   "date": "Sat, 12 Dec 2026 08:30:50 GMT",
-   "vu_le": "2026-12-12T22:20:35.977228+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom’s AI semiconductor revenue surges 245% in fiscal Q4 2026 - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5STzBqRkNXaGU2LVBKR2puZTNWN0tJU25LQ2p1cDNGaFpvTVdDLV9EVzdWTzlpLTdKdF9GMlVfSDJhbUZtbUl0MDNMRllwbDNZZVZ0X1BOc05zV3BrSlloMXBpN19pOWo5cnlCWG5tdHRGdlhmOXpzRy1tOEw?oc=5",
-   "date": "Sat, 12 Dec 2026 17:06:02 GMT",
-   "vu_le": "2026-12-12T22:20:35.977228+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Weekly Market Wrap in Resources: One takeover bid, two sales and 94 gold announcements - Discovery Alert",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU3BHSTFVaFNxMDlCNG1OZ01BMi16cXQwNVJIaldfT2JGT19PTDBxMkxjaWw4ZDRpbEFrQUVjaDBXeFFMV0ZqWWlKRnVOdW9URmd0N2xUZm9FR25ORFlCTTNQeVI4YWJPcEE2d0c5eC0wMWhFRy16QThsYVd6NDZHaFF3bDBrVWhOZVRB?oc=5",
-   "date": "Sat, 12 Dec 2026 00:31:31 GMT",
-   "vu_le": "2026-12-12T22:20:35.977228+00:00"
   }
  ],
  "erreurs": []
