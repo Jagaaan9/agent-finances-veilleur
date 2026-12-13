@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T21:20:36.466317+00:00",
+ "mis_a_jour": "2026-12-13T21:30:41.149235+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44483.19,
+   "prix": 44463.66,
    "devise": "EUR",
-   "jour_pct": 0.68,
-   "mois_pct": -31.18,
-   "volume": 89.42046043,
+   "jour_pct": 0.64,
+   "mois_pct": -31.24,
+   "volume": 89.69699667,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Automate Claude Code reviews: choose a workflow - NeoTeo",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQam9SRnk5N29TQ1RTZnFBYWhXbWQ0a3BlUnpVQ1ZEMFkzclJRcEo1YlhZalFUY1JQbHhlSjF3eHdYZnVqSERQVzMwR1hmdHM2Sno3YldBVlpsZG1PalpNOUNSb3luQTY0MlpKcWpsNmU1M3VIVHRmUnNHdzg2S3dSZUZGVzNjR2lCbjhQWkp3?oc=5",
+   "date": "Sun, 13 Dec 2026 21:11:32 GMT",
+   "vu_le": "2026-12-13T21:30:41.149235+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Australian shares to open higher as chipmakers lead Wall St rebound - Capital Brief",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVW9mdC1OM2FJUWlaZGJFX2Z3SEc5MTZsSWo5TXEtOFZjUWRLSXVydGpXczBJSmFJVFpwUXA5UHZoaTVyS0ZJaWQtMzVzZF9xQUZIZjNKRk01dVBmR2tRdjFGY1lzUGE3ME92SlU5NE5rSUpGVlkxbDB5dll2UTMtNy1rTVlWWW91V1FqQk00c3JWT1pGNEwzVVpaUk1vcDlEVnduZnB0UGNrVnByNmQ1Rk0tZ201T1BaMk55Q2tjR05adF81eWtkT1pFVVdNdjhwWDNfWlFGb3huVXc?oc=5",
+   "date": "Sun, 13 Dec 2026 20:57:00 GMT",
+   "vu_le": "2026-12-13T21:30:41.149235+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Budget UE: Le Pen réaffirme que Macron \"n'a plus la légitimité\" pour signer un accord - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQbG1Zc3VNX3p5eW9SekpzTGhxQm0wWVFTaW9qU3EzUDFnbHp1T2t5M1NQQm5EY0hGdE9MQ3lkSDY4OWlvT3RpQm9RX3pteVR3akNSeFFBaGVCaGxvSW1Qc3F3YjFJeXdVanZpN0RKaXJ1Wm9vX0ZvUHlRRDVkbGlBUlNZOHJ4M1JxZmd6VkI3U1QwODlVRGFqT1JmUjd4WElRQW1PQVVWRWVYa1dGdnpmWVVDdWdycjVOWllOQ0F2S1hJYTVLcnMyakhYaGExRlBUZ1lOeGhrX1V6ekZHNVl1cGFnYk1mOWMyR0tPLWZyUTRoY2VZbFFNSGlpQzZxaGhQMEEwMWFnQ2hXNkxHY2t3?oc=5",
+   "date": "Sun, 13 Dec 2026 17:25:00 GMT",
+   "vu_le": "2026-12-13T21:30:41.149235+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Fears the Worst May Not Be Over as Farmers Reassess Their 2027 Budgets - AgroLatam",
@@ -6489,27 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZnhKeFh4bzBoT3A2eUJNY2pfcDNoSk9fcjk0YWttYjg5cWxZcGRva0pRcXFlcVdTbkV5dE1tUEtCb3U1THNJVlhWZXczcVRpZkZBNjRRQkNFcW90SnA0TGhGRFBYaVRiaXhqa05UQUYtMXR1a3VEdEZTakVybG9tS3M0X0swSmVGdldVUHB4Vmw1cmtjdDN3eGFSQWJoSDl4VVp5Y3lUZ3lmMmZ2dDh6c2ctbXlGVTJQMmgw?oc=5",
    "date": "Sun, 13 Dec 2026 09:30:00 GMT",
    "vu_le": "2026-12-13T09:40:35.740322+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Fomo App Referral Code \"rohit40\" – How to Read Charts and Analyze Crypto Market Movements - Steady",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0VCWlJMUWhXM19yVEdqUDFjYVp3N1I2aEozZkdDNUl1WDAyTFQxbXBxQy10ZW8zbU5hM0laZTI5VlBJelQ3VFNsUk51bjlJVHFROXlOcG0wOHliSTNkMmNiUlBZSDFDRGpjYndCdkZtY054NWpwNDg1YV8xYXktWF9sM1pnYlNBTTk4bXVQb0VwV2dGcFgtdW1adGdqR0kyQWxlVQ?oc=5",
-   "date": "Sun, 13 Dec 2026 08:58:31 GMT",
-   "vu_le": "2026-12-13T09:40:35.740322+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Exclusive: Edinburgh-founded encyclopedia firm steps up legal fight against AI giants - The Scotsman",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUjcxSVhuX196Q3lpNi1FZlF6V2IzdUV5ZU9SMWF2RHVCOHA5dTJEU2ZBSVN2eWNQcUlnWWlUYUxobDU2eklzZjJ5eTVVaWtGeGl3QUFuZkZzbWp0czN4ZzljSVhYWVlYdDJ5NEg2V21wQjd3T1F5aFUyR2o1ZDVWbnFzNXV2MTlabnlhWENMNVNLcE9Za0s2Y3dHWkhaWk5KaFdwNnpSS2xuUC1KXzEtck9n?oc=5",
-   "date": "Sun, 13 Dec 2026 06:00:00 GMT",
-   "vu_le": "2026-12-13T09:30:35.412634+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Bitget Stock Futures: New Dividend Rules Could Squeeze Short Sellers - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQUQtSzg1Vmh0dHZidVFFWlhzZnFOaXpHTFpDMmFsUUVKbGFhbk5aWnJIeURoU3VGbm1BczJ3bUs3cFpMQ0Uwb2Y2Uk4zaDJTLWdOUXFaMWVaN25KdFFsc1QyV1VLQklqeGFhdDkwTDFTSDZJenlWUVJUdUZENWVEeGtWMWMtd0JaRzBFTzB4WVdQU3dRZUlsSVYzZU9XUmduTkd3TnNxRlo0VWlfSUljak5reEZkYUw3THF6Y3hxQlpqQVk?oc=5",
-   "date": "Sun, 13 Dec 2026 09:07:05 GMT",
-   "vu_le": "2026-12-13T09:30:35.412634+00:00"
   }
  ],
  "erreurs": []
