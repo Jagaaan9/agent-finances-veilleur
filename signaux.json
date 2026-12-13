@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T16:30:36.295900+00:00",
+ "mis_a_jour": "2026-12-13T16:40:35.433693+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44284.66,
+   "prix": 44096.59,
    "devise": "EUR",
-   "jour_pct": 0.23,
-   "mois_pct": -31.49,
-   "volume": 66.60838751,
+   "jour_pct": -0.19,
+   "mois_pct": -31.78,
+   "volume": 68.72004022,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Is Now A Good Time To Buy Intel Stock? Chipmaker Tumbles As Wall Street Splits Over Its Costly Turnaround Bet - International Business Times Australia",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM0prZmpIR2loUTVnRWM3SEoxTmdGTHhxaEVBdnFHOXVyMkt3NGVKSV9IZHp0dkRleElkV1VTeDZod3NKU0cxTDhNWEJXUHdOZmFEUFg1NXJSYnZxcXd5MzlGbGVTYzF3WTRhUlVqMFJtdGVXbzZDT0czbTdNc0NqY0RZd0dycFRsR3ZOWA?oc=5",
+   "date": "Sun, 13 Dec 2026 13:47:51 GMT",
+   "vu_le": "2026-12-13T16:40:35.433693+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVEl2VUY3WF8ycFY5aFktUW5HUlBtejItT1N3N0swdGNRLUVSUGJoX0REMXp2dDlHNXJFQTBqaFNxUkx1VU5ydk05X1d2cmctRzZTazh2ZC15VHNFaWFvdGdaOEJCN0hfSVJrSUlEcXEwVWpFVTRqdmRsSjBKaHJ3SjJkd3pYOThWWkdPdlc5dURBUURDc3B3QUxnUGNFYlJkSndqZFJPU3IzV1IzbXg2Y1RmaHJ2SDd3dDl4Vzk2R0Vwbk1VWWN2NA?oc=5",
+   "date": "Sun, 13 Dec 2026 08:30:00 GMT",
+   "vu_le": "2026-12-13T16:40:35.433693+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRk1ydWVkOXl0UU5HbVpiMXdvMno4YTU3SHZGR0dhN1Y1VlBlWjJwM0twMFQ3dFQ4RTBfdkNwYTl6c0JmNFlLOTdmaU16X3ptaGNMS09tTzRqMVRaSTI0VlE4ZUJNbXBTb0dOeWFQdkdHVWdXM2J1YWI1ek5kUThpNjVYT25ZRTVYT0pFZkdwVlRsZjA3M3N6Yi05WjZrZTB2R25naWZGVm1fY1ZSOU1xOFBGQVNjRVc3VFBDMmYwcmNrYVpxY3pqWVFyM0VBeGZuMTdpb3VQRFA3dw?oc=5",
+   "date": "Sun, 13 Dec 2026 16:30:47 GMT",
+   "vu_le": "2026-12-13T16:40:35.433693+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Elon Musk And SemiAnalysis See Signs Of Cheaper RAM — Beth Kindig Eyes New Highs For AI Stocks After Chip Rout - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObEU2MVJBN1Z0bWwzdWg0VzdSdnd6eGN4RGYzUzV2NlljSVVlc0ROZGRfMXJ6bnNjTjB1UXdlZDdRdVJtanJ5N3ZROFQ3cXdnZjRVR19Cd3AxSkVsSVNyR1dYMnl5R21pakM5X1B2cVFjcGNydVpWZENCTk9DRjVZcTFsbXhaUURoVjJ1SDZ2eHVqaVhqWXV2N2ZLU0xydnNSVmhIckY3c3NhNWtVTUdtbHQwRV9HSU5lMi1Fb3MwM0tQTlE2b3picXdfbl9SZjNjcXl0dWRxVQ?oc=5",
+   "date": "Sun, 13 Dec 2026 11:23:59 GMT",
+   "vu_le": "2026-12-13T16:40:35.433693+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Defensive stock rally hinges on earnings outlook and AI sentiment: Goldman Sachs (NVDA) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZERFbDBubkw4ZlFfeWR0dlI1N2NjZ1dOZFlGVFhOa0tETVpBcEVtUGtXSU9STjFOWlczN3JPbWlNWTlvYnl4TUprcDBoOFpXdVh0aXlPRzFnRFo3WUVhWUozOWVydHhNLWVqZzZOOExlNTljSnhjZndKZHNHTjR5ekZXaE9TZW9TN2VyeHJEczlHTU14R25XUnpLQWNtZ2pSbUg3bC05QWNObjRmbkpOQTgtOWtnek5R?oc=5",
+   "date": "Sun, 13 Dec 2026 16:33:10 GMT",
+   "vu_le": "2026-12-13T16:40:35.433693+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Chinese refiner says oil demand has peaked: What it means for Gulf, others - Al Jazeera",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLUlYSVBtWVpXcE9nM3F3MHljVEY4WTJFdFEwWXhOWkFxSHZ2eG5PM0huZFdQaGxidW1nNHEzWm5tY3c1cmFHODNfTUppc2I3UWloejI3MEMzNmtPOGlMN3FXRVVfaVo3ZTYyblRid2stTWVhZkZtSlpIOGRsUU1YZHUzOEtSeVQ1cTR0NnZPaTBuUzFDRkFfSk5GTWRsUjY2aWJyNk1VcjlfWTlYTVFYWVB5VlDSAboBQVVfeXFMUGlTY3ZaOWJoV0hMTFd0MEFSTkRRMlBiVUE1U1FEWnJKSkc5UHQ4enBCY3ZWd3pxYzJDb2REcllfQWttTkxhNmxHeEtEVGtXUnlkMWV4VmJza2NsUWdPOG1OM21tSzJaZ2ZsZk5JUEhLZS10OFVIWU9GTnVfMGd6VTF3Vkx5UEw1OWtybk9zQk85Q2lrZEVHMnhUUm13SU15SjNiQ0J6a1NFX003Tm5ISlI5ZG1Bank2Yy13?oc=5",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS2FVTDNXVFRtN0F4UGJoZUphck9qSkhqb0ZWV3daVzVMelBvalZfZlZMdUpnMjVTRlhBYnVoSlkxYXlMZkxZUUN5SWNYdjNJUGI4Y0dJekdhMHVFYjAwd3k1X29BWk1iNTN6RU56TGZtUVRETHdTbUJaNHY4OThVWnBjUU5LbDBGenBTVC1jN2psMTliTEVyb3VSWHU1Y195M3YwYU00UnNOemd2LUhNUw?oc=5",
    "date": "Sun, 13 Dec 2026 04:03:24 GMT",
    "vu_le": "2026-12-13T04:10:34.900226+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNc2oxVjVGOFhhYk53SFFXN3pkQW1WSmpwZjRXSTRib0ZwVnowbGQwcjRJNnVEVlFqVkhaS2pNV2JGTXVJR3Y2ck95eVBKMWVIMk9SN3FKZDdqZ3VuTFU2eVJNQWliYVlXUDlYWmYtUmZYYjgzTFVwNURzZFRHR0FsaHI0cDVIc3FhZ2pRZURraEhhUm93dGxmYzNXaVVoYUpYdXV4YWUzcmNkUl9Qc2ptbTZzRXc3dWpwcFp4N1hfb01HWXZhakI0enFkVkdMVFg5YTd5SWt0OWZsZUlHNU1WcDYzLW11STFOQmF4alpwMGJDcWZzMFd3?oc=5",
-   "date": "Sun, 13 Dec 2026 03:14:40 GMT",
-   "vu_le": "2026-12-13T04:00:36.391329+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "RBC Capital Sticks to Its Hold Rating for McDonald’s (MCD) - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJsdzhTOGViNDRQQnk1V0RwalBGT25aTFA0X05DcHlXWDBLc2wwS3N0WFlvWm5JX2l6RHNJb1Q1aF9FMzNQaEZkNXV2Vjdkc0cxYmljSUdyX04yTnBnblgybXpqZlRCVFBsRTRDZnVEaHpyN25Gc2t6X0V4eUl0LTBRSThaVEYzWHdQQTY3cXhSWDlZZzJiM1VRSUM0aFNEMXB0NVA3TUJLeGUwN0YzV0hlMUNyY2cyS1R1VWcxYUpTZEx4QlF1TmdIQzFuVlJ5bWc?oc=5",
-   "date": "Sun, 13 Dec 2026 02:00:48 GMT",
-   "vu_le": "2026-12-13T03:50:35.440256+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT0JocU8xMXF3d0JPRTIyX3M5WnE1MWRwN0JHUVBsTkZBb204czNCZ3dHQ1dSRElpYm5zT256WVFiVVlvVXFKR0FwdEI3ZFItZWppOVJscWlad1NWbC05MXQxdnd2RFI5alNMaFpjT25IUF9ndDRMemdIU2ptNXdyRF9IcFFjdzhPVkpyekFZMkVVX3ltb3hDUnFZdmdEamFXaUFxaUN6aG9OT0poZ1ptTEE1eDEycUlG?oc=5",
-   "date": "Sun, 13 Dec 2026 02:18:00 GMT",
-   "vu_le": "2026-12-13T03:50:35.440256+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le prix de l'or se redresse mais il est toujours difficile de percer - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRm95Q1FJcDVOSXh2anAtU2lob2F0YlVoeXU5c1JNZXdtS0t4amlSQ0NtUEJST1R0bXdSWEpVTkJXakFpT1htOXVOaWpHOUVDOFVEdEh5RFl4SjdXNlZZY0puQzB1VVNtdlpaRlBRdS16SzF0dVB4Qk85NlRVOXczUnJ1OWJOc0ZSZklUSktKY21EZw?oc=5",
-   "date": "Sun, 13 Dec 2026 03:22:08 GMT",
-   "vu_le": "2026-12-13T03:40:35.877389+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "CAE Stock And 2 Aviation Plays Tied To Canada India Trade Changes - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWFhnS3NobEszUHZwV2N5bF9sQk5qaGRidjN2dlNZX01UeHdEM25tZkpva0lsVWpTbDktOGJCaUdKaG5PdkJpaU0zajlRUnZTYkdEbGh6RWw5RUE3X2J0blVuWnh3am9aR0MxWGpRRWVKaEFhZ19WRlV1YnJDbUJTTlZZV0hlYzN1dnp0U2ZMQlpuVDJOMGc?oc=5",
-   "date": "Sun, 13 Dec 2026 03:13:00 GMT",
-   "vu_le": "2026-12-13T03:40:35.877389+00:00"
   }
  ],
  "erreurs": []

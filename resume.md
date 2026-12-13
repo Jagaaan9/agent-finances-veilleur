@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44284.66 EUR, jour 0.23 %, mois -31.49 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44096.59 EUR, jour -0.19 %, mois -31.78 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Is Now A Good Time To Buy Intel Stock? Chipmaker Tumbles As Wall Street Splits Over Its Costly Turnaround Bet - International Business Times Australia
+- [Intelligence artificielle] NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Stocktwits
+- [Intelligence artificielle] Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027 - The Globe and Mail
+- [Intelligence artificielle] Elon Musk And SemiAnalysis See Signs Of Cheaper RAM — Beth Kindig Eyes New Highs For AI Stocks After Chip Rout - Stocktwits
+- [Défense, énergie, matières premières] Defensive stock rally hinges on earnings outlook and AI sentiment: Goldman Sachs (NVDA) - Seeking Alpha
 - [Chine et Asie] Chinese refiner says oil demand has peaked: What it means for Gulf, others - Al Jazeera
 - [Petites valeurs en croissance] Marathon Petroleum (MPC) Stock May Be Undervalued Given Its Earnings Power - Yahoo Finance
 - [Crypto] 3 Major Macro Events & Key Crypto Catalysts This Week for BINANCE:BTCUSDT by forexcitypro_leemeenal - TradingView
@@ -456,9 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Hamilton Lane (HLNE) Stock Still Trades Below Fair Value Following 43% YTD Fall - Yahoo Finance
 - [Anthropic] Skype co-founder Jaan Tallinn, Anthropic’s first big investor, calls for a halt to AI training and admits his safety bet fell short - Martin Cid Magazine
 - [Anthropic (FR)] Bitcoin et IA : ce risque majeur sur le chiffrement de vos portefeuilles qui pousse le Congrès américain à intervenir - Bourse Inside
-- [Marchés mondiaux] Oracle's Stock May See A Big Rally After It Reports Quarterly Results (NYSE:ORCL) - Seeking Alpha
-- [Bourse de Paris et Europe] Le Pen justifie la non-censure du RN par des "avancées" sur les budgets - Bourse Direct
-- [Banques centrales et taux] Private Equity Has 32,000 “Stranded Companies” Worth $3.8 Trillion, per Steve Eisman. Goldman and Morgan Stanley Need Those Exits - TIKR.com
-- [Chine et Asie] Beijing summons US carmakers over bill to ban Chinese cars, tech - South China Morning Post
-- [Chine et Asie] Zhuhai air show: what did the world make of China’s latest military technology? - South China Morning Post
-- [Intelligence artificielle] Apple Weekly Recap: AI Apps, Chip Competition, Insider Buying And Rising Short Interest - Apple (
+- [Marchés mondiaux] Oracle's Stock May S
