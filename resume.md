@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44582.77 EUR, jour 0.91 %, mois -31.03 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44629.81 EUR, jour 1.01 %, mois -30.96 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
+- Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,9 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Grands titres et actualités sur les capital-actions Dow Jones Industrial Average (Derivatives) USD (DJIA-USD) - Yahoo Finance France
+- [Pays émergents] India’s $814 billion stock market rebound faces major tests in 2027 - Investing.com India
+- [Pays émergents] Stock Market Liquidity Is Draining: What 36 Years of Data Reveal - Investing.com India
 - [Anthropic] Anthropic joins the Nasdaq 100 just one month after its IPO. - Vietnam.vn
 - [Anthropic (FR)] Le cofondateur de Skype, Jaan Tallinn, premier grand investisseur d’Anthropic, réclame l’arrêt de l’entraînement des IA et reconnaît l’échec de son pari - Martin Cid Magazine
 - [Bourse de Paris et Europe] actualites Orange CALL 9.6 01/27 (100) (FT1A279.6) - Option | FREX04192495 - Cotation EURONEXT PARIS MONEP - Bourse Direct
@@ -461,6 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Samsung Electronics Trapped in Supply-Demand Vacuum as Buyers Disappear - 조선일보
 - [Crypto] Crypto Outlook: Is the Fed Limiting the Market’s Recovery? - www.stonex.com
 - [Anthropic] Is Anthropic a Millionaire-Maker Stock? - Yahoo Finance
-- [Chine et Asie] Hong Kong convicts Tiananmen vigil leaders - DW.com
-- [Petites valeurs en croissance] Shriram Finance Q1FY27 PAT surges 59.79% on strong NII growth - scanx.trade
-- [Défense, énergie, matières premières] Rheinmetall AG (RHM.DE) stock price, news, quote and history - Yahoo Finance Singapore
