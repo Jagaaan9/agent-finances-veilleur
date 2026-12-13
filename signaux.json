@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T22:50:35.708594+00:00",
+ "mis_a_jour": "2026-12-13T23:00:41.437227+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3730.06,
+   "prix": 3730.16,
    "devise": "USD",
-   "jour_pct": 1.29,
-   "mois_pct": -7.5,
+   "jour_pct": 0.0,
+   "mois_pct": -3.77,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 84.5,
+   "prix": 84.47,
    "devise": "USD",
-   "jour_pct": -5.63,
-   "mois_pct": -8.15,
+   "jour_pct": -0.04,
+   "mois_pct": -11.86,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.07897,
+   "prix": 1.0784,
    "devise": "USD",
-   "jour_pct": 0.06,
-   "mois_pct": -2.4,
-   "volume": 3543,
-   "volume_relatif": 0.02,
+   "jour_pct": 0.01,
+   "mois_pct": -2.45,
+   "volume": 5517,
+   "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44318.61,
+   "prix": 44322.95,
    "devise": "EUR",
-   "jour_pct": 0.31,
-   "mois_pct": -31.44,
-   "volume": 105.05473622,
+   "jour_pct": 0.32,
+   "mois_pct": -31.43,
+   "volume": 105.34208735,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Raimondo blasts Lutnick over chip export controls: ‘China’s laughing at us’ - The Hill",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeDVRZ1VlMEZWQXRsZl9Dd0RVaXFjT0JiZlZFTWptZmkwYXc1MWtWOVppQXVuNU9Hc3NnQ0JNUW5JcXlyb0stV1h6QlNVc3FHQWNSalJCbTZ4UXFJRXk0R1JjZnpycXkzYTdWS081VzRiUkl4Zk9ydi1XaEd6OHF2VG1DX1h6YTJidnfSAY8BQVVfeXFMTTEzSG9vVHJUR2gwQ1RJanJWYS05UWlvQnF0N1gzR0FEb0RUWVhfWFV6Ykd0bE4wYkhodEhwYklYQUxwVTdNOXVMSGl3WGFkMG5YZWRnZmxfMFZuWi13ajFhMVFheklJeUhpZExWc2ZpbDhuZ2V0OHBTeUVCV29PeVFfX1V3VWM1eU9iUV8yUTA?oc=5",
+   "date": "Sun, 13 Dec 2026 22:51:00 GMT",
+   "vu_le": "2026-12-13T23:00:41.437227+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Tom Brown promises shares to nearly 20 million children - Brief IA",
@@ -6503,14 +6510,9 @@
    "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sR2pzMEcwVGxBbUxJakw3cFRtQ3ctRHJYSFB6YUhjRmVHOENubFN1UmpFckRJVmFnNGJIci15MmNiLUlQWjZHZ0RJamwyQVZWdFpXN1JsOUVvcXFxU0RIaGdyY2ViaUp3cHhn?oc=5",
    "date": "Sun, 13 Dec 2026 06:19:10 GMT",
    "vu_le": "2026-12-13T11:20:34.706722+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Infineon Technologies (XTRA:IFX) Backs A Silicon Carbide Wafer Plant In India - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSTlDYlhBQjlLazB3R19Wc3ItNDlWbXFZdWx0ZnRhYzZqMlgxS0l3UGZEakZfR0lzSlhyQndJaFpfTDBldm9BZURtRzRPNVJWOWlYS1VMNXRLbEwwZVNIVkRWOEkzOW94TzBUTEo1NlJXT01rdnZ1WTJTWGVzcGRIbXNfeGpTTTNiU2x2bXdSdEhzU1VILWo4eF9FZG85Q0tfRXlRVE5Nek50aWU5MGJ2YmFrSW1LQlFQY0t2VElhNGpjc3VMQVJHbXl1TEdTZEhCMXFFaDIzQjlMcXJvaDUwUHdn0gHnAUFVX3lxTE80R1Fkang5M1l4OTRXNWRrWFJGeEo3cEdWaUlpVXNhNVMwWTlrUDRSaUV6UVhvQjRwTk1iZllyNnlTTVRZLVg2SEkyWGE2MU1YSkI5dE1lZ0ZCcE1vSUZwdF9xVU1jSlJqelRSdzVlcVk1RWhCYlBBYkltQTJSdmJpUnJlMkZoX0Y3QWg5NzBCYVBYUE1ZbGZzQUgwczdRVWNWUV82T1FhbC1CMEZQZGlNNHFrWXV1ZVJwcnJTeV84M1ltak1hQmEyWFVzZHk2dV9pSVZTUHpZeTdrR0xBOEo2aFZUR2Y2NA?oc=5",
-   "date": "Sun, 13 Dec 2026 11:12:03 GMT",
-   "vu_le": "2026-12-13T11:20:34.706722+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
