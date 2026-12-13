@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T08:30:36.465481+00:00",
+ "mis_a_jour": "2026-12-13T08:40:36.366231+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44906.29,
+   "prix": 44938.74,
    "devise": "EUR",
-   "jour_pct": 1.64,
-   "mois_pct": -30.53,
-   "volume": 34.06022924,
+   "jour_pct": 1.71,
+   "mois_pct": -30.48,
+   "volume": 34.23720277,
    "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La \"robe de la vengeance\" de Diana acquise par un musée chilien - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQWGY2VUlrNnBhUER3azhER09rR1BoUzBDMWs0dGZzTlR0MXJKN1ZpV1BxU210bTR2Yjc4NEM1akpTRDBrY3FOMklZcGlZaWE5SGFaZFZWSXE3aURaeE1XNm1mNFZNWDMzWkhNZXNkVVN5SW1UUy1lYmpxYkRRbnVzV2ZJQjQwbTFOV1NzRmo4Qll0M1YtRVF6cnpUOFdHdVAtdEZsdXJyRVZwLURCZVRFWFNJczBaUTVZdTcxLUYzdVItWnRjQk9mbUxTYlZZMnZ1cS1Mc3hZWHhNQmtmY1g3cG95MWg1dEVvTGRYUi0wN0tITE5SOFExOGhCb1U?oc=5",
+   "date": "Sun, 13 Dec 2026 03:24:00 GMT",
+   "vu_le": "2026-12-13T08:40:36.366231+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Retry tax: the real economics of cheap Chinese AI video generators - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdGYxaDk0X05QY1N3R2U1M0p5R1JQa3JhcUthVDhselVYODBIY2RISXpEX21NNnFHN1VuOUszX0hmXzVHZlhZNHU2Yy1POWNDZzRTVDcyb2x0YTRkaS1tZXVjQzExanIycWZXUkItdC1QVTMzanNtbWxFZE1VTUw2aTVFcDB2b3VtZFZIOFAtMTZ6V0huVUxoeXVrYmc2RHBzWm9JbkhQeUtkUXZDakdRNl9OY3pYNXJJS2NpUjk1QdIBvwFBVV95cUxPdGYxaDk0X05QY1N3R2U1M0p5R1JQa3JhcUthVDhselVYODBIY2RISXpEX21NNnFHN1VuOUszX0hmXzVHZlhZNHU2Yy1POWNDZzRTVDcyb2x0YTRkaS1tZXVjQzExanIycWZXUkItdC1QVTMzanNtbWxFZE1VTUw2aTVFcDB2b3VtZFZIOFAtMTZ6V0huVUxoeXVrYmc2RHBzWm9JbkhQeUtkUXZDakdRNl9OY3pYNXJJS2NpUjk1QQ?oc=5",
+   "date": "Sun, 13 Dec 2026 06:00:09 GMT",
+   "vu_le": "2026-12-13T08:40:36.366231+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "India's $814 billion stock market comeback faces a bigger test in 2027 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM0o4cE1ZZHdOeWMweVpxSktaTmlqaTFlb2FPSmExOWx0N3pRWmplcjUtYXVEcUdrbVdKbHBfN2sxU0RkOVQwNnhLUVRpX1E0VDZUdWVuN2RidHc5X0ZCLUplVThMWVB0SnRMcmNDSkMyVm9INVZ0TXROd19fUlZ2QVBWLXhwNF9UdmprdXFQS2FrUTZXcnlIbEZKN1lHN3JQeTRhd19mYm9ZSWVkSUo5MS1QbGFaZjNPZXRaaGx1TGwwazZzRE10NUJzSmjSAdIBQVVfeXFMTldITzZwcDNHcUF4TjllZjBIS2x5T3lUWHlkUDJ0ME9FWGtla2wwalRwdl9jbFlDcjNqVkdlNlRRSnJjV3NyT2JkWVNYQTNrbWRqR2ZWdS1NTHFGcHRqS0l3dm1VdjZEcUtxNHJld0VRX1M1R215OTJiOVBwVjVpczR0MlVUQVpxWUdublhlaGppdkNwQ0ZvY0ZuZHRCN0ZUZ0hZUFJhb0tocURfTXJDS3dtdkt1LUd1MzhIU2dXVWl2dG9xdlhiWHpuY0NvNS0yOGJ3?oc=5",
+   "date": "Sun, 13 Dec 2026 05:22:54 GMT",
+   "vu_le": "2026-12-13T08:40:36.366231+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Leonardo DRS, Inc. (DRS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fdllEQzJpRDFOTktJOHhzZzh6dXQtcjJodmdfQWxvNTF5X1BtNkxlcmxwcEtEYTByWkdMUXZ6Q2o3TWFKOWJTYnAxZWZuT3l6?oc=5",
+   "date": "Sun, 13 Dec 2026 02:33:51 GMT",
+   "vu_le": "2026-12-13T08:40:36.366231+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56Z3BrMHlxcE1yTmxBVHhrTGVLOW1zaVpOSDhCUkc4VzctdVVYcmtGWXdjMmc0dGNMbnU1djJuSzJneG5XZmdQZDB5U0VrOXN6SEJIOXRLY0MtSHZnQnJ1aW8wNkczZ2RMOXc0YlJSeVo?oc=5",
+   "date": "Sun, 13 Dec 2026 06:27:22 GMT",
+   "vu_le": "2026-12-13T08:40:36.366231+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Holders of 14- to 17-year-old Bitcoin moved 6,132 BTC in a week, analyst says - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LUjRuZjdVdmN1ZGRqYnJpOEZFM2lJUk9GZFhqakd1bVhVTU5KcEVqWUdiU05SdTNsYlVael9HT3BqaUV4Tzk1SW5sVTBIUk9XRkFVbnU2UTIxT1gtRW9uLUgweGZRWGR2bGVqZDNOQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 07:40:21 GMT",
+   "vu_le": "2026-12-13T08:40:36.366231+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Ends Week In Red Despite Chip-Led Friday Rebound - BusinessToday Malaysia",
@@ -6468,48 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNko3OWtpYThoWkwyUkx2VjdPY284dFdRVjNwZFdqMnNtdmYtYnpqSE9UaUltSHRGejg5eklYaDJBVHlXckZhS3hYaG14Y3JPd0pQRDJBbVpKbnNVZU8xVnB2ZS1vSWJXWGpaRTRDV3FBTUEzVFpHUjZ5aVJLcm9ObDVIcDY0Z0EyelpxQU96dWNXNms?oc=5",
    "date": "Sat, 12 Dec 2026 16:31:03 GMT",
    "vu_le": "2026-12-12T19:00:40.389152+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQWR1c3ZxaTZnUXlGbXpXanhTeXdsS1VWbUQzYXFrdnBJc2FtN0dxWlZBMGdVUjZZTC1QYVRCVWVXYllTV2puaTB4dmx2MlEwY3FYTmNJNXVXdDFSOG0teWtoSGEteVdneHpkU2x1WWhGcFpCc1VUWU1jSGRPS1FncGUtTHNRcTlsU0NCQWY1TGRLaGYxakZpbl80NVZhMG5TUXhITmJTdUc3MHM0eXN1VllhVGNaMVJ5TURTTjE4Yw?oc=5",
-   "date": "Sat, 12 Dec 2026 18:39:02 GMT",
-   "vu_le": "2026-12-12T18:50:36.297353+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The AI boom's debt bonanza is drying up amid Fed rate hikes, raising fears of a credit bust and contagion - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPV2JjSWo0RHRNRW00WGRzdEh0YnBGMUpEMnpQWHM5QURNbkNUMXNYWnR1X1RfVGhMeWxBQVNRUzJ2T0hjNjVsa2hra3N3RC1abC1RWm1nM1p2cVduTmgtSkxoaWU1ekdpSGVQb09RUXREeklOYWM4Q1FPV2RlMEpoLUdQLWxTUDZJVFhtX0xna2tGN1g3SHdQNkVLQVhGSEZMcWk2NFpjVXBDYkVIWWpMTzdjN05tMmx1NzhRWE9acGVVamtVLVJXSFBzTy1IZw?oc=5",
-   "date": "Sat, 12 Dec 2026 16:49:00 GMT",
-   "vu_le": "2026-12-12T18:50:36.297353+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Après la dégringolade, Wall Street guette un rebond - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWl9uR3k3R2FKdkduNHhNcUx5alhJeHBrNmQ0eDFVaVd3NVp4eUxZRE81NGVYekVFaEVaeE4tUEJqT25DLXQ5SkJ1VVI5T08zbUNaa0tENU40cjRNNEFNaV9EaGw1cHZpeU5MakZ6SUk4TFppc0ZOWWtiMVpPUElGbkg4N21JMzFtWWFXQUc4aEM1LUhZcW8ydTJBVXo1bVFjRmt6c1BvMVVySU5wS3B3QW9NRmJ0VG5tVTZlVFVKMDRuWURqU2g1cmU0MlBZdE5mYWRVbVBDNDVtQUpZc0UyV1o3VEI0dENKdGZJdEJJWHdWZ3hZdVhsbWVVcS1vVmRCd1A0TFNWTW05RnNyRkZWRERyZ3BQMmMxdkE?oc=5",
-   "date": "Sat, 12 Dec 2026 00:21:00 GMT",
-   "vu_le": "2026-12-12T18:40:36.307874+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "APPLE Cours Action AAPL, Cotation Bourse NASDAQ - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CNEk1My1WQlM4QzdlX0c3NW9LUnVTa2dCSzQ1S0Z4dHI3MjdhSzA1UTBSSWotOUhwNXJXV2Q4SFBQc0ZkSDJ6UG9rWU9ZcDA?oc=5",
-   "date": "Sat, 12 Dec 2026 10:30:12 GMT",
-   "vu_le": "2026-12-12T18:40:36.307874+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Appels à manifester dans plusieurs villes de France samedi pour \"débrancher CNews\" - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNazZYWGlrdXhwRWNsSVJpR2IyWmhZT0dfbHM4QkRGeUxXWUJCMmMtM1Z1VlpTMWN2Qmg5Mkc4WUF3UmljRy1RSFhQNVowdVIxZFhHV1BYWXdwanlGZnRBTGFqVUtGVmRfZlpzTjA4R2I2N09KUG1HTGU2RERXY2EwZGwxOGc2SVpYTURHY3hFdVZvNk9XVmNJbFBOWHR0cFRSbHFaVjFfS3FWU1pSTUJNbWZWNWowX0MwV0sxS1o0b2RZUWY0d1hWU1FMVGJXRVkyRmpjTlFZN0JFaTlyWEx0TlF5ZUFVQWtsM09yZ000dUExZERITlUxRHp1bEEwSXFOQW1lQ2RuLXRNWE0?oc=5",
-   "date": "Sat, 12 Dec 2026 02:03:00 GMT",
-   "vu_le": "2026-12-12T18:40:36.307874+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "“Look Who’s Laughing Now,” Says Broadcom’s Chip Chief. Custom Chips Now Give Broadcom Pricing Power - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc3pILV96a1FGcE1DUXpqanJQZDJTRGQwaU1SZ3pHcWNLeTNoLUpiZ0hlS0VfS0ZBNzB0a0tKWnhnaEZMU3BFSkhQdlM1WnB3N293bUpFZy1tSHBMWDdJTGVQUFdGQnZjNWs5NjZyQTJTekp3amVJTHd1UzQyeWt4bVI4dWpYWXc1ekhJQ0pEclRfN3NiZ0ZfREdWeG8zbEJmaE9nQTZEVkZkZHMxQVR2M3ZRQlVLd25WSGZB?oc=5",
-   "date": "Sat, 12 Dec 2026 13:52:30 GMT",
-   "vu_le": "2026-12-12T18:40:36.307874+00:00"
   }
  ],
  "erreurs": []

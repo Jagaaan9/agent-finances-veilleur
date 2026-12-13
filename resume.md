@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44906.29 EUR, jour 1.64 %, mois -30.53 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44938.74 EUR, jour 1.71 %, mois -30.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] La "robe de la vengeance" de Diana acquise par un musée chilien - Bourse Direct
+- [Chine et Asie] Retry tax: the real economics of cheap Chinese AI video generators - South China Morning Post
+- [Petites valeurs en croissance] India's $814 billion stock market comeback faces a bigger test in 2027 - The Economic Times
+- [Défense, énergie, matières premières] Leonardo DRS, Inc. (DRS) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] Is the S&P 500 Heading Into a Bear Market? Bank of America's 10-Point Checklist Weighs In - BeInCrypto
+- [Crypto] Holders of 14- to 17-year-old Bitcoin moved 6,132 BTC in a week, analyst says - Crypto Briefing
 - [Marchés mondiaux] Wall Street Ends Week In Red Despite Chip-Led Friday Rebound - BusinessToday Malaysia
 - [Banques centrales et taux] Arthur Hayes renforce ses positions sur quatre altcoins, affirmant que la Fed a « recommencé à imprimer de la monnaie - Bitcoin News
 - [Banques centrales et taux] Le Conseil mondial de l'or prévoit que le prix de l'or en 2027 pourrait augmenter jusqu'à 20% - Laodong.vn
@@ -452,10 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Ex-OpenAI, Ex-Anthropic Safety Staff Join Encode to Lobby for AI Bills - AI Weekly
 - [Banques centrales et taux] Le prix des lingots d'or SJC a chuté de 2 millions de VND/once après la hausse des taux d'intérêt décidée cette semaine par la Fed. - Vietnam.vn
 - [Intelligence artificielle] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - The Globe and Mail
-- [Pays émergents] India tightens SIM-binding rules for messaging apps like WhatsApp in new setback - marketscreener.com
-- [Pays émergents] The 1-Minute Market Report, December 12, 2026 (NYSEARCA:VOO) - Seeking Alpha
-- [Défense, énergie, matières premières] 3 Dividend Stocks Investors Are Watching As The Fed Pushes Money Toward Value - Yahoo Finance
-- [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Cours de l'or aujourd'hui, 13 décembre : l'or SJC est supérieur de 18 millions de VND/once aux cours mondiaux. - Vietnam.vn
-- [Intelligence artificielle] Huawei's Ascend AI Chip Shipments Top 1 Million; Targets 10x Revenue Growth in Five Years - BigGo Finance
-- [Chine et
+- [Pays émergents] India tightens SIM-binding rules for messaging apps like Wh
