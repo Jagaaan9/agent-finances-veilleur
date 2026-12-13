@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T20:10:36.493987+00:00",
+ "mis_a_jour": "2026-12-13T20:20:36.122035+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44411.91,
+   "prix": 44512.83,
    "devise": "EUR",
-   "jour_pct": 0.52,
-   "mois_pct": -31.29,
-   "volume": 83.44653695,
-   "volume_relatif": 0.11,
+   "jour_pct": 0.75,
+   "mois_pct": -31.14,
+   "volume": 84.3376452,
+   "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Asian shares fall before Nvidia earnings, Anthropic IPO test tech rally - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa24wNEprejZQWGI5aUN5MDd0WXJ3SGVuR3VWTXlIMzFOWHZpM0Z0QV9KRjRFZDBKTHBKN3h5dVY0MFJFaG9tVFNNWklRYndlWTRnSnczRWowTHprb2QtUVduYmNFUER3ZlIwUEU2ZlRDNUNYbmFFQ0VxZ2NOWV9QYmxIM2xYTV9ZUS1faGRBWXNuREVJNjY5bGxYRWo?oc=5",
+   "date": "Sun, 13 Dec 2026 18:52:29 GMT",
+   "vu_le": "2026-12-13T20:20:36.122035+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Jefferies Rates SpaceX a Buy With a $210 Target. Is SpaceX’s Selloff Overdone? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeXBsRlB0Y3NkYmZ0QjVVcndXSVJTdWMzRkh4MlQ3Qnk4YkFXRTRGX3hyYnVtYjlBLUlNWC04R3RjUm9XRXR1RlhMZUZOWW9KZzVER00xcjNVazJXajBQejU2VDFzSDJvS0NnTGQ5eE9jZ0t1Zk8tN3lmMktKR0N2c1kyWmZDc0VNR2txV2FYa3JFZDB5V2RXMjdvNGhIa3lnaVE?oc=5",
+   "date": "Sun, 13 Dec 2026 16:50:47 GMT",
+   "vu_le": "2026-12-13T20:20:36.122035+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "U.S. Threatens to Raise Travel Alert for China to Win Prisoner Releases - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTG1xazZrSHFpQTZMMllUU0paTmJ6aTg4Rzh5VHRXVkU5TnI4Vkt3a2xRSnJwR1ZDU0R4T0FiQzkxeDZNdzd0T0QtQnY1eW9zZkh0NmdCOEdQVXNpWVllNHd2TVJPM196Ulc2emQ3QV9ha0dCX0d2RllQYVU4SWZkVUoybVhkNmhycEZncHEwdzJNQ09pd1I4bXln?oc=5",
+   "date": "Sun, 13 Dec 2026 20:00:00 GMT",
+   "vu_le": "2026-12-13T20:20:36.122035+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia CEO Jensen Huang Overhauls AI Chip Security and Accepts $1 Salary Amid Congressional Scrutiny - Crowdfund Insider",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS2J4OXBscEk2bzlmR1VSbnJic3JaWmF2bzNGSS0yYm5ZY1h2dS1abEwzSkY3TkRCbl9mRnhrSm5Hdy12Y3EwTHBuSFBSOVdCZ0NHa0prdjFON3hFdklZS2RFMXh1OWpJYmgzWi1BQU9PcmNsTGloenhiWkc1alBJUEdQU29fUDlXRlF6cG9UNGdVRGpwZW9QVWQtM0JGQm8yUXJKOERRT1NOcDByMEEzQVRJc0o2TkhNWjBXa0dnWkNfUWZjVnlxRTJ6bnVHZ0lPTl83RThBNjQ5NXpPQXYySG1B?oc=5",
+   "date": "Sun, 13 Dec 2026 20:07:47 GMT",
+   "vu_le": "2026-12-13T20:20:36.122035+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US-China AI dialogue hits impasse before Trump-Xi meeting in Miami: Report - Anadolu Ajansı",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPel9DNHo4UHZQOTBTSnJObWprakRlZFVrZExBZkk4T2dWMTduOTl2aUtHUTVITmxwczZWTHAxM1dReS1GV0toM1FObFRwN3UtUU5Ca2lIdkxrWXdlRTBNanV6dko4Q3ZudWxvT2NqRTlXUEdOeC1vTFBsOGg3X0p2RzZUWVBnSUF5YXJNLVByeU9GdVE5MUJ3QUZRY1JObWxFSm9CWmVJM1dCNjlVS1RYdkUtUW1XUQ?oc=5",
+   "date": "Sun, 13 Dec 2026 16:24:17 GMT",
+   "vu_le": "2026-12-13T20:20:36.122035+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Defense Stocks Depend on Government Budgets – Hold a Small Slice in a Broad Fund - Money Crashers",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rVjVPZzFHYmdmLWtsU0VtakEwY1VxVFhlWk8tNDMtSndfRjRkZVBwdW5qZ0RyVkFIQk5pVkJJa2tQbUlMNTVlMFpVNnVQblp5ZzBzeDBBT2NUemRNaFVLbEpXVXlvZGxz?oc=5",
+   "date": "Sun, 13 Dec 2026 20:00:00 GMT",
+   "vu_le": "2026-12-13T20:20:36.122035+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 13, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdzdzMUM3MFo4d2VmZXM0N0toTDhRd25hN1hERFJyRktEUXlldjE2bHFfLWZiNm53QU5STXZfSFhCNzVGa1RucEVVQk9WSXl6R3hMN3Z6OWtsdFdZZ2J1eU9fVHZJS1FRS2xDcUgwcTZCWWxUOWpIejhUaEJvLUF5dG5BZVRwc09ad2tYdUxTdXBFekNRcGdTV0xrVVNzYVBvZ0ZucnBjZmNTU1NaT202a3MyQ0Q?oc=5",
+   "date": "Sun, 13 Dec 2026 20:02:43 GMT",
+   "vu_le": "2026-12-13T20:20:36.122035+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb2N1RnBPRGJySXBvMVZyeFFMRHZNeHhFS0tDdjQweUNMejQ1ZUtMTWxaNjRtYWtVX3pmUkVmQU5zdkd5MlREbUZBRXpXcTRoVVFQRVZtbVg4cThWc1hnM0pWV3JJcktxRGlqMjlvOTQ1VW56S1g3aEZmRGZPX1dER1lWVGVVV2RCS1A3dnNiSHk4SGxUWGpHNDFadWhiTnBpX3RhNmt0Z0dReUtEQnBwalQwSWo4bDNU?oc=5",
+   "date": "Sun, 13 Dec 2026 19:00:32 GMT",
+   "vu_le": "2026-12-13T20:20:36.122035+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Globe and Mail",
@@ -6454,78 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWVN5cTdHa2UyVVZSOUhIOVREWUVmMm93bm44dm96Yno0MmdJUGNYZTVNU0xYOTZDbl9zMk1NaTZuQ0VWX0twYzNzVXhMQ3dKUDZmd2EtaWExVzdmMjd1YnZDUlVWd0xlblVFZmp5RmlTM3hweTZkQVJuVEM0M2p4YWNVV0dZcnBDSk5ZdjhVTHNVZDJ3VllfVG9ZOEJuV00xWjZDdzFiLTlmXzBFNHhVdXNYaDRDM3d2RFhieGJKRzVMdmt3ZzZiNEN1UFBSZzZMT2U0Vm5R?oc=5",
    "date": "Sun, 13 Dec 2026 07:00:00 GMT",
    "vu_le": "2026-12-13T08:10:36.831898+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Samsung mulls investing US$226 mil in AI chip designer Rebellions, Yonhap says - The Edge Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kVERZOEQxS0tseU5QTDN0MmlIOVByTjdfZDhiYjZna1FaRGpyaDJZbGtOdEVOdGttZS1WengwYjMtMm1TeG1GbnUxT2pSUWho?oc=5",
-   "date": "Sun, 13 Dec 2026 07:36:29 GMT",
-   "vu_le": "2026-12-13T08:10:36.831898+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI Supremacy Shifts From 'Training' to 'Inference' — AMD, Dell, SanDisk, Bloom Energy and Anthropic Rise - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52aE9DU2ZMaVlzSDdndUJ6eG1rMlRYb09IRUVzdnI5d0drdFJ1ZURxNHJpMGRVOVpxYW9tRmNJT3F3bUlrVGRWeEwyMC1jb2RCYWFpVUswdVNDRXBZdzJsZWRqZ29rN18zZGZ2UzNXdkFOSXRZUXc?oc=5",
-   "date": "Sun, 13 Dec 2026 07:55:00 GMT",
-   "vu_le": "2026-12-13T08:10:36.831898+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "How Record Defense Contract Will Impact Planet Labs Stock (PL) Investors - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcnJYeGMzUGc0MEJfeHR1bzlmVUxvLUkyUVYzV0d0cXVYQWREd0ppVHJNQ3R5SHJjdnJkd0ptcUxlb2Z6RmRqbHZjNjZjYnNPd1BVY1BmZUZXNXlQbjQyb0NVOElVcGUzX0lSd21CaHhBcmFVZE1NT0FhTXNsdGdwTGMxV3Y3QVRodTFaOTBZU2VoRVZVSlp2cXFoZ0dUeEpYUnI2dWxzc1VYVTdKOHlVZVRDc2xLSDRCaUdfb0NFY1RfbUZ0eC1lOTJhd2U4NUEtblhXcE04RFbSAd4BQVVfeXFMUEhRX21KX0VDYmtqdmhja21hRXcyWTBxNVRmNk5jM2FQOVZMTlBPU09UcW12R19SZ2NlazFSNDlRUXpDYW02aThmSVA3UElkZkMyalUtNVlwYU5ZVkZmTVFfWnZRaUxQWVVmQ3ZSc3p5b0pTZEhuNVFSbU9XOFppc0RwTkt6UFhKbVZNcXZ6emdnMWlJSGNLcGE3dE56MVVkU00xX05nbHc2dlJMNnVKcHIwWEk2Y3Ayc3ZMbVFncFZJZXE5U1VVcmdMZlg1emVfdTNudEI1ZXpEcFNuN0RR?oc=5",
-   "date": "Sun, 13 Dec 2026 06:14:26 GMT",
-   "vu_le": "2026-12-13T08:10:36.831898+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 13, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVdiOHo2ZGNZajluMWdzYmFkYlZsYXF6Tk1tTkZXdWJVZTF6anZDN0lkTXhGU0FCQllMRGpjLThFN0xfakpUcy1rdUtXWEY1bFhuYUUwNzFQWDdjQkRTS3R1WmxHWVp6NlNMTlZGbjJzNm9oWGJpUU93ck5PRkl3MWFIaG8tOVZfZzZ1dkRpUnBrdzlTd2hoV3NfRWs1QWJYV1BWOW5DWVFZWURzOXc?oc=5",
-   "date": "Sun, 13 Dec 2026 08:03:03 GMT",
-   "vu_le": "2026-12-13T08:10:36.831898+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-   "date": "Sun, 13 Dec 2026 06:57:03 GMT",
-   "vu_le": "2026-12-13T08:00:35.541836+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le gouverneur de la Fed, M. Waller, déclare que l'ère d'une DeFi sans tiers de confiance est révolue depuis longtemps - Bitcoin News",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcm92VEp3Q1NNTFp4MUJaNGpFXzVrXzh6a0Y2bHQzcEVoS2Q2YzJFX2kwSnhUZGFGdmRlaHFldkdEeVFMbE1qeHdBa29yV29OdGVON3ltWTRKLVc4eE9LUllUVWlUYWd6WnV6aDBHdmhZRXpOZWY3TndyQWw2ZUFYaXB5QjBQUkNZajlBaGNyRzFEUE1DdXNkVXZQamRFNGRIUVZDdVk3TEI4NTBESFBnNWJSLXlQN1R1U3dfc09nQXFYMDVFWTlxaVFTMkpfR2tlX1dFQ2R0aTFNeTloZFBXRDlVNElNUQ?oc=5",
-   "date": "Sat, 12 Dec 2026 21:46:00 GMT",
-   "vu_le": "2026-12-13T08:00:35.541836+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India’s $814 billion stock market rebound faces major tes... - London School of Business and Research (LSBR)",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0d6UVgtOW5vV0h0ZEgyeE5qVVRsYXJjSFBXUEI4M2JaUVhOQjV4US1GTk0zbFNLUm1FRl9GN1NEZFhNeEJpeDJRd2IwYmxFeG53YnlqQlFVODZ2Nld6aDFwQV9ib1dWeUpVbnV0WU0xZFFqS2JuR3EwTnRKQjNyZmU3alhGRkx3a0VsOF96aTM2MXo5Mnc?oc=5",
-   "date": "Sun, 13 Dec 2026 05:02:00 GMT",
-   "vu_le": "2026-12-13T08:00:35.541836+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 13, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGc3QXZNTTFuUWtWZEJzSEJST3hKb0xNX0JNM0EwWDd4eGNpNFBlTTZmamMwWGRfVmViTXN0TTN2X3F2eVJwSlBETHotWDlCeHhFbXhfZFBCVk9kM1NtS1NDQ3Y4bFp2NDdmbExWTGlwdGZNQ09rLU5SMU9BRXU2TTBudzBRQ0dKTnBKb3g2WlhJV21oLXRqYU5xYVh2b0NkcVZsS1l1cV9wQWtXdkE?oc=5",
-   "date": "Sun, 13 Dec 2026 07:24:13 GMT",
-   "vu_le": "2026-12-13T08:00:35.541836+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
