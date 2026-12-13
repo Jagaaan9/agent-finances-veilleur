@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44431.84 EUR, jour 0.56 %, mois -31.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44439.5 EUR, jour 0.58 %, mois -31.25 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,15 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] OpenAI targets IPO in 2027 - jawlah.co
+- [Anthropic (FR)] Forum SpaceX (SPCX) | Commentaires et discussions sur l'action Space Exploration Technologies Corp - Investing.com France
+- [Bourse de Paris et Europe] "On ne fera pas notre quota" : les producteurs de lait en souffrance après un été caniculaire - Bourse Direct
+- [Chine et Asie] World Squash Team Championships 2026: Full schedule, all results and how to watch live - Olympics
+- [Intelligence artificielle] Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn - TIKR.com
+- [Intelligence artificielle] Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire - Fortune
+- [Résultats d'entreprises] Oracle Stock Drops Over 60% From Peak as Investors Eye Q2 Earnings for New Rebound Catalyst - TradingKey
+- [Crypto] Is the Bitcoin Bottom In? Key Metric Nears Its 2022 Low - TradingView
+- [Crypto] SOL price on Dec 12, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] Bercy de nouveau victime d'une cyberattaque, cette fois à la direction générale du Trésor - Bourse Direct
 - [Rachats et fusions] No final Saudi nuclear power deal until Riyadh recognises Israel, US says - The Straits Times
 - [Bourse de Paris et Europe] Paris entame octobre dans le rouge - Bourse Direct
@@ -455,12 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Wall Street termine en ordre dispersé - Les Echos
 - [Marchés mondiaux] SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail
 - [Bourse de Paris et Europe] La présidentielle, une élection toujours compliquée pour les Ecologistes - Bourse Direct
-- [Intelligence artificielle] Projected Neocloud Spending Was Just Slashed by 40%. These 3 AI Stocks Are the Biggest Winners. - Nasdaq
-- [Petites valeurs en croissance] Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News
-- [Crypto] XRP price at Dec 13, 2026 at 5pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Could XRP Ever Be as Big as Bitcoin? - 24/7 Wall St.
-- [Crypto] HYPE price on Dec 13, 2026 at 5pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Nasdaq
-- [Crypto] Is Bitcoin Mining Still Profitable? Miner Pay Just Hit an All-Time Low - Yahoo Finance
-- [Anthropic] Is Anthropic a Millionaire-Maker Stock? - The Motley Fool
-- [Marchés mondiaux] SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail
