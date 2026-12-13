@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T17:50:36.566124+00:00",
+ "mis_a_jour": "2026-12-13T18:00:38.322580+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44422.7,
+   "prix": 44483.8,
    "devise": "EUR",
-   "jour_pct": 0.54,
-   "mois_pct": -31.28,
-   "volume": 76.70995309,
-   "volume_relatif": 0.1,
+   "jour_pct": 0.68,
+   "mois_pct": -31.18,
+   "volume": 77.34350362,
+   "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s Shift to Renting Chips Could Slow Neocloud Shakeout - The Information",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOURFYmxCNnZKd2d5UXBYTVlPaVotVko3ZnRlY19kaGNsNkwyaWxMdGxwRERqUmRWd3NWT19LeW5YMnJ5ZERPajVFX3JIVDBRSHhySXRib3Uwb1pCem5vQ2NEVFkwRDloWU1xaFBJMXl6R09FcU1Zc0dFdWFnWW5KNGhVZTBlNlZ0cnBtZmkxeWEzajh0N0haX3NPOU1kRjV3N0tUbGstVjlkcy04dmprWg?oc=5",
+   "date": "Sun, 13 Dec 2026 17:31:00 GMT",
+   "vu_le": "2026-12-13T18:00:38.322580+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Can Sensex, Nifty close 2026 on a strong note? 4 big factors that can steer D-Street this week - The Economic Times",
@@ -6503,14 +6510,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FTHkyZWhJRkFQRVVIM3R0WlhkRWR4YVZjbVp3RHFHVTZHYVJna2sxUFd2aldYR1ZlMGFibW8xRjlWbmxzeVQ1TUdLN2hONGRSaEE?oc=5",
    "date": "Sun, 13 Dec 2026 04:50:51 GMT",
    "vu_le": "2026-12-13T05:30:36.178153+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "AI Boom’s Biggest Leveraged ETF Bet Ends in Crash and Reckoning - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnQ1UzNvOXMxeHFuWVFLek5FV0tYQVB3QlJmVlV0Ylh3R08zSlo4OENJWlBLOUNyTE5IRnRVdUg3VThZT0pmX3M1c2dMa2tEN2x5cDR6RmdQcms3dnVXNUFaOVdYSEgwdjUyMnlLM1lSRGo0MV93bTExVmRNNVc1T3RQdE4zNS1GTlE0THlleS1Xd09NOVdmb0xPeXVhTXFYMnJFbUU4VnQ4NWdjSWllWXZCaTY?oc=5",
-   "date": "Sun, 13 Dec 2026 00:00:00 GMT",
-   "vu_le": "2026-12-13T05:30:36.178153+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
