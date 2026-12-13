@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44445.81 EUR, jour 0.6 %, mois -31.24 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44476.55 EUR, jour 0.67 %, mois -31.19 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,14 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Broadcom: un chiffre d’affaires en hausse de 97% en glissement annuel - Les Affaires
+- [Chine et Asie] Foreign-brand phone shipments in China drop 32.2 per cent in November - clb.org.hk
+- [Intelligence artificielle] The 5 Best Stocks to Buy for 2027 - The Globe and Mail
+- [Rachats et fusions] Rainier Acquisition Corp. Agrees to Merge With Epicrispr Biotechnologies, Inc. - Wisevoter
+- [Pays émergents] Nasdaq US Small Cap Property an (^NQUSS30302025T) charts, data and news - Yahoo Finance Australia
+- [Crypto] Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027 - Yahoo Finance
+- [Crypto] Bitcoin Options Worth $12.4 Billion Expire on Christmas With Max Pain at $64,000 - PrimeXBT
+- [Crypto] Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - Yahoo Finance
 - [Anthropic (FR)] Au cas où le monde s’effondrerait… » : les nouveaux riches de l’IA se font construire des bunkers familiaux en Californie - Le Parisien
 - [Anthropic (FR)] Tom Brown promet des actions à près de 20 millions d'enfants - Brief IA
 - [Bourse de Paris et Europe] Le CAC 40 recule de 1,4 % sur la semaine, pénalisé par le pétrole et les inquiétudes sur l’IA - Zoom Invest
@@ -454,12 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] CPI, WPI inflation, crude oil prices, FII flows to guide markets this week - Business Standard
 - [Crypto] I'm Sitting Out This Bitcoin Crash (BTC-USD) - Seeking Alpha
 - [Anthropic] Anthropic CEO Dario Amodei Thinks AI Could End Humanity: He Turns to Horses to Calm Himself - ‘It Sounds - Benzinga
-- [Anthropic (FR)] OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI? - TIKR.com
-- [Anthropic (FR)] Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That’s Great News for Alphabet - TIKR.com
-- [Intelligence artificielle] Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia - TIKR.com
-- [Intelligence artificielle] Why the US lags Taiwan in AI chips - Modern Ghana
-- [Défense, énergie, matières premières] 3 Canadian Stocks Linked To Canada India Trade Changes - Yahoo Finance
-- [Crypto] Bitcoin Whales Cut Holdings by About 40,000 BTC in a Week, Ali Martinez Says - PrimeXBT
-- [Anthropic] SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia - Yahoo Finance
-- [Anthropic] Anthropic’s China chip export stance remains unchanged - NeoTeo
-- [Bourse de Paris et Europe] Kone décroche un contrat dans
+- [Anthropic (FR)] OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Become

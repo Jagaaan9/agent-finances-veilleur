@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T19:20:35.188396+00:00",
+ "mis_a_jour": "2026-12-13T19:30:35.817590+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44445.81,
+   "prix": 44476.55,
    "devise": "EUR",
-   "jour_pct": 0.6,
-   "mois_pct": -31.24,
-   "volume": 80.94590587,
+   "jour_pct": 0.67,
+   "mois_pct": -31.19,
+   "volume": 81.28764671,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Broadcom: un chiffre d’affaires en hausse de 97% en glissement annuel - Les Affaires",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbjh4SzhCWkRqTktETXdybElQYU8zTmQ1NVF5ZGt4UmZnOUh3R3dKT0RRcXJDRm84T3ZyZTV1QlJBQUQ2bTluaXpTUWcyLVMwR3d1VV9zZ3RKMy1rOE5OeHhFZmFGcUJrMkQ4dElxQy1rd25PWC1IX0tUNDhoSXgzTkRoZFBXbGN0VFlSQkw5QXhBb2RhaWRFc1d2TVBCeHhEV2dpaWl4anRNc2s4TzZZaV9ZV1RxMFJORnFDSzYyS0Vmdw?oc=5",
+   "date": "Sun, 13 Dec 2026 18:44:43 GMT",
+   "vu_le": "2026-12-13T19:30:35.817590+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Foreign-brand phone shipments in China drop 32.2 per cent in November - clb.org.hk",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTnp2NWlrbnYzZmZfWjQwazdsVVRNYmNiaWV6bGs4S2dKaVRjUTNFTXMzOXhkSE9lRmZUdnRrUTZJNEpfOHYwSndkMHladzJNMGFKank2NklBUmtIdTJrVFZMU0xmQTFpWmVOeURacWZlNjVmb3hZTGI1NVBUalMxcnlCLV9qLTNjUDV3Y3V1U1FIcVNLUGtaTDlITGN0NVk?oc=5",
+   "date": "Sun, 13 Dec 2026 10:56:28 GMT",
+   "vu_le": "2026-12-13T19:30:35.817590+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The 5 Best Stocks to Buy for 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM3BfVWZPU3VJUXZHR1otTy16NnA5ZURNYjJkSWUxOTZpZXlQWVhGNzEwdEZXSGdtWGxBZzkzbS1MNVBfWUJZZTRpaUlVbVdTWDRJa1VuOUtFZ19BNnRzT3c3Sl9oMWcwV3lRU2xjM0tEeHRnNnRyb2ZlS0NOR0JtYVg3SmZNMnRvakJKNFN5QWtyVXM2Ri1wd01BM3BSbmtydkNmdTI5Umw5MDU4ZTZKSzlVdzl5dWRvbmpr?oc=5",
+   "date": "Sun, 13 Dec 2026 18:24:24 GMT",
+   "vu_le": "2026-12-13T19:30:35.817590+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Rainier Acquisition Corp. Agrees to Merge With Epicrispr Biotechnologies, Inc. - Wisevoter",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNellnZEpCaU9MOURVOWthQ1Y4S2gwaXJ6UnRhdzRqbl8wSklqanFnbXV3ZVJ4bUhxd3ZqVGU1THlhQVVRYlJ0MEdQTHhhcVczOVpzTXdaUVdsR1NPbmYtNnFqM1RJV1hhRkpvOXpvWlBhY3NUd1phdDRwbkRKSHFvVVAtWW9hUEpjTzh6WHd4dEVQR2MyVXlj?oc=5",
+   "date": "Sun, 13 Dec 2026 19:22:00 GMT",
+   "vu_le": "2026-12-13T19:30:35.817590+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nasdaq US Small Cap Property an (^NQUSS30302025T) charts, data and news - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPQjRHdFJoYzRWTHE4UTBSNWxHbk5wMkI3UGhfdnlRbFdoRVNmSUx4M1pEeWRsQlhiYVFBNnFuNUJYRXYwTlJpVG40V0tMTDQ1dk1HNTdMMW1nSHdWVHVMMGFkWQ?oc=5",
+   "date": "Sun, 13 Dec 2026 10:44:35 GMT",
+   "vu_le": "2026-12-13T19:30:35.817590+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto’s Quantum Crash Could Set Up Big Gains for These 3 Cryptocurrencies in 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1h2WHFISVFKVWFwWWs0VFAzMkxkNGVMQ0hiVUw2YkpBZG96RGtMNy1DVGhMSVoxdzFrZjBlQzd3NzFsVXd4VjhsTEpUR19wZmZRLUdUb1JweWRsRWFyQmVKMzdqcFRzZE9Rc3hVSEdXU3BDb2Rsa3U3bDhrcHJfVHJhYThCaHRaOWVLQUZNbHBFR3JDbndTTkZwQQ?oc=5",
+   "date": "Sun, 13 Dec 2026 13:27:01 GMT",
+   "vu_le": "2026-12-13T19:30:35.817590+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Options Worth $12.4 Billion Expire on Christmas With Max Pain at $64,000 - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0NtQTZDM253MUY5MmNtSHowWU84YXhHSnVWWHl1T0NCcEotdF9uSlk0NzdHNjlKYVNkOWhGSTd2WTY0NlE3MkhvdFFoY1pqQ2VqX0xySVlHcVpMMVVZdXk0UF8zb1JmVUlJSV9QMk5LWnhVLVF6Y1ZaZHU1MFp6d21GVXJYYjJTbzB4bUdUdnplSTVXWmxNNmFPWk5JaWJVV1hHZ3dFOA?oc=5",
+   "date": "Sun, 13 Dec 2026 19:01:42 GMT",
+   "vu_le": "2026-12-13T19:30:35.817590+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdnU3RW95c2Y2LWtHbVVLUERaVWNSLWtqXy1yZU56QzVJbW1POFRWalhJRHlSTnJCVkJNVGYxbUhQNTFuY3ZNdTlTOEJwX3hweWFGMVk0OERkbWRBdXpPRGg5UmJVTk1wczAtb0ExSVBYZzRlTGVwbDI3VzVxcWNWMkJwZDNyYTc1SVkzbElFY015a1B3?oc=5",
+   "date": "Sun, 13 Dec 2026 18:01:48 GMT",
+   "vu_le": "2026-12-13T19:30:35.817590+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Au cas où le monde s’effondrerait… » : les nouveaux riches de l’IA se font construire des bunkers familiaux en Californie - Le Parisien",
@@ -6454,62 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWhzb0dGWFN6OUo2OWlYeWFKTzcyY3YtcF8zZ3hlWTdVYkx1dU94UHFtYWRPNWwxWnhvWFhyRjdkek9YWnZTamZYeUZmV3RmY2dSNlFVQ2RRQXVNWmV3eUItSEMtY1F1aXpYSk1uZzdjemdRSkdkMzVmSWFENEp6YjhkOWljUGo4NG5Mb0JfQm02WDZlckF5ZUlQQ2NVQzQ?oc=5",
    "date": "Sun, 13 Dec 2026 07:07:00 GMT",
    "vu_le": "2026-12-13T07:30:37.673281+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "QDVO: 3 Strong Reasons For A Positive 2027 - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNjYzaEhFX1JhNmNSa19EZkc5a003U3hTNlhSbVp1TURoVzBUdlVlSWNVRDZmQ0N1akZnOF9SVWVPVk1yeVdSbWZoOUZGb3NZdTZCOTRabVNCbzlHU2ZXZGRiVW8wSnVYcy1jMmxybFNCRDVpYTRpa0xpb1ROUU04REdjYTQwMUdwZUE?oc=5",
-   "date": "Sun, 13 Dec 2026 06:13:58 GMT",
-   "vu_le": "2026-12-13T07:30:37.673281+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L’or peut-il poursuivre son évolution dans son canal ascendant ? pour OANDA:XAUUSD par XAU_Macro_Pulse - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuNFhXQmJEQy0xbnFFTkx6cVJua3dzamtpX09EYzJhZXZYTUVvdFRFS01PczB2RDRzZ2NWV3AxQnhyamQ0Q2dybzFfdU5oUlFQRFg4LTJ0WVJYeVNicEE?oc=5",
-   "date": "Sat, 12 Dec 2026 10:45:10 GMT",
-   "vu_le": "2026-12-13T07:20:35.399409+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Avec l'émergence de nouveaux achats à la recherche de bonnes affaires, les cours de l'or vont-ils se redresser la semaine prochaine ? - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ2hpcWVzN2YtSE9EUTJScjh6cTBWb2M3bjRQMnNkVTlVV3lYRlQ2Ukw4RWV3aFBsZUQ0VS1IS3pRSlJmcDRkR3RybGNuVHNSQWl5djl6ek40VVdldzZUNlRCcUpGXzc0cklzV01lWjBkbF9kbll0cFhUV1BlbUZmTV8wQ2Ffa3hIdUo3X1NGVQ?oc=5",
-   "date": "Sun, 13 Dec 2026 06:27:48 GMT",
-   "vu_le": "2026-12-13T07:20:35.399409+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China's Wang Chuqin, Sun Yingsha win mixed doubles title at WTT Finals - CGTN",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY19udFlKQmRiYVpMemY1ajZIUnE1NzY2YVNTNmtxbm9rQnFqeGxEeVVza1IyRUs5aFhpT01Ed21nRmRURFRZUTUtbnlPc1ZXUHJXQzZwY0lSbDNMZENCZExMbUVRdlZxVnVNRGNNWGVsSERndURwbXlRcGtodU1wOHdpY3UxbGpkTXBHZVJJUmFqVFlmekNWUE1DNkl2VlNQR2hhNXNtd0V2alJsd21WazNOQTJobTJieHprS2lwMmdSdkxP?oc=5",
-   "date": "Sun, 13 Dec 2026 06:38:47 GMT",
-   "vu_le": "2026-12-13T07:20:35.399409+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazil Expands Meat Export Access to China, Raising Competitive Pressure on U.S. Producers - AgroLatam",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcVkxWDNxd2VadEkwQ1pTUTNPalBDNmFjMGhWNnkxZEF0RVFkQkVFXzI4R1ZvSkR6Y2JjRjdnWERWTzBJSGs4amNGUTktMC1rSm5QQnFSMUtqUm1aeHR3elRoNHdXRi1CVm9sbDIzcC1XSGM4NGxHTm5yWmIteGZfNVFUOWUwbEhINFhxc1RKSS1oT3dpd0RZckdlOGJNOTVaQVl4SVo5UGVfYXFnSFZscUhtZ0s0bjd3R09DM1I3ejdIalVlNGN0Nw?oc=5",
-   "date": "Sat, 12 Dec 2026 15:58:53 GMT",
-   "vu_le": "2026-12-13T07:20:35.399409+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India’s $814 billion stock market makes a strong comeback: Here’s what could make or break the rally in 2027 - Business Today",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPOFdrb2I0TGFEZlFnWlpvdVlfaGhtd1BmREpOZUhTRkJPTFRVWll3UFFXZURDNU5xRGtqeW5oOGtXLVprYTJtMm5yRExpeUJ3U2cyVmxIVnNvV2x4NlFDMlIxTHozTnU0VkpKaXljd1pFUi1TZXBXaEZFd3RlT2pVZWF1cUZFM2JaazVaYUxfWVF5UlBvQ0UzVFhaaHM2dktncHNWWUd0NVBHblV5YWlSS2xCX0tZN09SVmRSMDRjZExNalkyTE9iUzBDZWsyMDFETThuaU1SS09naE02dFVtc19vS0ZUSTZTSl9uQ0o5VUxYNzg3X1ppcllwNzR2QlBvdWfSAYcCQVVfeXFMTnlaUWIwbFRQVnFoMXE4cnl3VUlSLS1HVDNvSnRMUWZYaTc4NzlVelJqcVZrcW55UGhnT0lKSXY2MGFqRXdla2xEUlNDaXlEOFBha3dGRXNVUjVoaGdjTFRPdHlpeENIZm5zeEpMXzA5QmlIXzVqM1p1UW9jRzVyRlVQWEdzLXViT1RWSDYzNW5TMnJLcEtQQXNJQXFBRUZFUjh4NEtMRy02RmdfVk5sckFScFNCOUZyUzZuZzUxMmFZUkxHUTRtT0dySmcyTHd4TlJ1bWJpWDAwaWlRN1YxUlZyN0x4Y0VnNXQxYVR6dW84aUU2WDN6VGdYcndsZ29iWnRqREFSRnc?oc=5",
-   "date": "Sun, 13 Dec 2026 06:21:48 GMT",
-   "vu_le": "2026-12-13T07:20:35.399409+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China-linked StormBamboo used flood lures to target Tibetan groups, Volexity says - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTXM0OTBpZDJDaHZJWUtOUktsaTVYYjRycXhPUDZEYTdUNWVWcHhSM2ZsNjlCT09GWHAwTnlFdVZNUFJZWFZGTTBlaDhRQTJFNmtHejItakNuSjVwcFlJTXB2TU52Y0pBVlRMcS1uUFNtdU5SZ3loWkl1eTM1VGY2eXhB?oc=5",
-   "date": "Sun, 13 Dec 2026 06:57:43 GMT",
-   "vu_le": "2026-12-13T07:10:35.988589+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom’s AI Chips Beat by $600 Million. Nothing Else Moved the Needle - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4VDlPMkxGMnlIZUpYQVBQbkZ4QmNwLWZWNGhOUEJnOVdjVFhzcjVOLUlZdTRNbGZIUWRxS0lnR2NPVkpQc291bjkyVlNiTHluSGJ1QnMxUlFUYm9qTWt0QXMtcDI0dk13YU02OHpHX21tQXhGR1E?oc=5",
-   "date": "Sat, 12 Dec 2026 19:07:06 GMT",
-   "vu_le": "2026-12-13T07:10:35.988589+00:00"
   }
  ],
  "erreurs": []
