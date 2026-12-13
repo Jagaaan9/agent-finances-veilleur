@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44516.63 EUR, jour 0.76 %, mois -31.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44524.44 EUR, jour 0.77 %, mois -31.12 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,11 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Opus 5.5 Is “Just 3% of the Token Traffic” but No. 1 on Spend, per Peter Diamandis. Anthropic Still Wins - TIKR.com
+- [Marchés mondiaux] Will the Stock Market Soar or Sink in 2027? Here's What History Shows - Yahoo Finance
+- [Bourse de Paris et Europe] Saab signe un accord de licence pour produire des munitions de mortier en Pologne - Bourse Direct
+- [Intelligence artificielle] Tillis says 'all roads lead to Lutnick' in Nvidia chip scandal - MLQ.ai
+- [Crypto] Bitcoin Faces a $12B Christmas Options Expiry as Traders Turn Defensive - Bitcoin News
 - [Banques centrales et taux] Qui est Alberto Musalem ? Président et CEO de la Fed de St. Louis - Phemex
 - [Banques centrales et taux] Tesla autonome, BCE, billets de banque… Les rendez-vous à suivre cette semaine - L'Echo
 - [Crypto] HYPE price on Dec 13, 2026 at 11am EST Crypto Prediction Market - Robinhood
@@ -457,10 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com
 - [Bourse de Paris et Europe] Au salon de Dubaï, les Emirats maintiennent leurs ambitions dans l'IA malgré le conflit - Bourse Direct
 - [Petites valeurs en croissance] 2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027 - The Globe and Mail
-- [Petites valeurs en croissance] Should Earnings Revisions Require Action From PayPal Stock Investors? - Yahoo Finance
-- [Petites valeurs en croissance] UBS Group (SWX:UBSG) Leadership Changes Leave Its Undervalued Narrative In Focus - Yahoo Finance
-- [Crypto] Crypto market week 50: Bitcoin winners and losers - CryptoTicker.io
-- [Crypto] Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - Yahoo Finance
-- [Crypto] Dogecoin price on Dec 13, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Is Near Its High. Rosenblatt Sees Another 19% - Yahoo Finance
-- [Intelligence artif
+- [Petites valeurs en croissance] Should Earnings Revisions Require Action 

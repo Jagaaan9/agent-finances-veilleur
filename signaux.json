@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T15:10:42.013315+00:00",
+ "mis_a_jour": "2026-12-13T15:20:36.492636+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44516.63,
+   "prix": 44524.44,
    "devise": "EUR",
-   "jour_pct": 0.76,
-   "mois_pct": -31.13,
-   "volume": 60.32327512,
+   "jour_pct": 0.77,
+   "mois_pct": -31.12,
+   "volume": 60.78018105,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Opus 5.5 Is “Just 3% of the Token Traffic” but No. 1 on Spend, per Peter Diamandis. Anthropic Still Wins - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTC1BM3c4bmRGTkdEWlkyenpaWTRTSDB4VUFvYTBMOWg4Vks2aXhJRFp5cUZNUm5kaHRpOFRVSVVrVFZMLUIwc05kS2hVLUliOTBPM09lWDFtN3hWVkNPbkZ1MWQ2Zy1NakNIUFd0MGdTcDJYZEtSRHFfTExodWlBVF9Wb0E5bHdLdHhoelZHUEpCYXl1Wk5QOHNReWNROUxEM21rN1N4SmdwUVVyQ0FvMUZXaE11OUUwaEtIMWdvQlhUQlE?oc=5",
+   "date": "Sun, 13 Dec 2026 15:13:54 GMT",
+   "vu_le": "2026-12-13T15:20:36.492636+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Will the Stock Market Soar or Sink in 2027? Here's What History Shows - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUctUktqZUlud3FUX2JBZE9FYWNOMUl1UXJ0UnFwX1Azd3U3Z3B3X2dXN1VzZU5HXzNPRHN4Q0sxdzVsWVRFb1RObHhtZzFTbDhCOFJJVE84X3h0c256ejF4UzBJSVo0Vy1xV254aVNhLW9zYlRIV0kzM2xLdmNOb05yRnhkUVg2OERSWGpEc252WG1xYnNR?oc=5",
+   "date": "Sun, 13 Dec 2026 10:04:02 GMT",
+   "vu_le": "2026-12-13T15:20:36.492636+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Saab signe un accord de licence pour produire des munitions de mortier en Pologne - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOYk9kOXJ1LWl5aEoydUF5eXdxLXotWmtpdHZuN21oSEJaektrcjNFdjM5QlhUVktTcU1zV1pjWDBtOTB3eUVWMi1FeTRWTmFrT0VmeUEtZ0lUM0Z4TFFiRU5lM3VJMGhrcG55Z00za0dqMVRwdS1VanVIQVUxRF83ZDladUhjbHBVenFRUllWUmhtdFpKUURQeG5XMFo0UFN6OXdEbVZVRnFRSFdzWkYyUzdPVmNDN0ZteG5nbjY3bzFTRjdpbE82T082WkZtNHYtYzQtc2hDd0pLUVBFWkM0YWZnRXJ5Z2xTRk9kSkkzdDV2OTdOV285Q1N6enhwaW03Z3Y1QkJXc01PcDVQUEJWNjZzVU05V3RnOWxZT3c0eHdWek16UFZhU2h3?oc=5",
+   "date": "Sun, 13 Dec 2026 10:19:00 GMT",
+   "vu_le": "2026-12-13T15:20:36.492636+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Tillis says 'all roads lead to Lutnick' in Nvidia chip scandal - MLQ.ai",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTk15anJrRFRrWnRvNVNVbnppSWs2R19Xa1JVMmh6OG84UUwzdmVTNzlGVXJEN0RMcWVXOFZXdTV3YXhJUlZsMGoxS3VrZVJsLTJGQlhiZTlGOXBPbVpjUWM3bU1NSFlDemJUOGJUTGtTNmRtNHpaOEFkNjhrZ1o2QTlnUWtrb3Iz?oc=5",
+   "date": "Sun, 13 Dec 2026 15:17:41 GMT",
+   "vu_le": "2026-12-13T15:20:36.492636+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Faces a $12B Christmas Options Expiry as Traders Turn Defensive - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0sxMXpfN285TWtYWnZPR3l4THhmcW5oZkl6cEdGY2FCeTJna1IwaEF4dE43WTBtdkFNN2g3UTdvVVVQMHhTT1J5eTM2TTNpZXM1d0ROZUFoWFNrckVYLTdMajhFMS1NM0ZmU1lYU01nNzJvTUJZLUVWUE0zWUR4VHVDc2FWRjMxejUtNDRFU3p3Wl81MVZMNGduem5kMWZEMmpCY0FmMWVHV25RX1hOTA?oc=5",
+   "date": "Sun, 13 Dec 2026 15:10:17 GMT",
+   "vu_le": "2026-12-13T15:20:36.492636+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Qui est Alberto Musalem ? Président et CEO de la Fed de St. Louis - Phemex",
@@ -6475,41 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1fcnVfUjI5MEhrcE9JejJuTzkteTliQm1uLXhOZTU2Tmx6aWZqdjJQcUd2RUhIS2VVZDJuQ0RwUFpvOGF0X3JGeTRGUTBoOE5wZ1JyM2R1SFotalJpTDdqOE5DbENFaFZ3WlQ5ekJjZWllR2JJV1Aw?oc=5",
    "date": "Sat, 12 Dec 2026 09:01:56 GMT",
    "vu_le": "2026-12-13T02:30:37.272461+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "This Fed Rate Hike May Be A Policy Mistake - Real Investment Advice",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBqZ1dXZGs2bzE0Q3JPanI3WU9JNFpWRjBoYlpOOGNCMFRrV3c4SXJWTTFkOHZXd2twTjQxdFdJU3ltZFlyamVPeG9EYTZUNElNZW9UZHUxQ2FYM1VfUFFlcXB1Zl8yTjZWUExieERDVk4yT3poNGt0eXkzV1BrcnoxN1FWMm1IbjAxdXg1SUFLcFp1dnc?oc=5",
-   "date": "Sat, 12 Dec 2026 14:21:18 GMT",
-   "vu_le": "2026-12-13T02:30:37.272461+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "US-China AI safety talks stall amid new chip export curbs - AI Weekly",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeG1teU1La1QtYWVDRF9Jb3VlRV9samlrQTYyNlZta1loR2ZOdEdudC1uaUhVa2J1VEN1aGpicVJiUVVGM085bVZNRG1HR1RzaWZtWWpqTU1Sb214OG9IT3FaLUV3SnhGSzZNOFk1d0VZaDdkbEdjVnFlTUJ0cjlNM01WdVlFNGxkbkhwNA?oc=5",
-   "date": "Sun, 13 Dec 2026 00:29:59 GMT",
-   "vu_le": "2026-12-13T02:30:37.272461+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Why did Sensex rise despite US rate hikes and foreign selling? - NewsDrum",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ3VVT0xzZmpTTzkyQjZtS00tV3lpLU5UdGNlOUMyTVBYSVlqd25xaWRSRmFLMDVTWVFidGlyc0phd2xxM2UxY0dORVdybk9lam43QXdqbm9OU0dpNVFnLXQzVGFKdmtmYUZReUt1eDh3OXBJNWFzdXhNN0xFRVhVOG94aGZodVNZLVc2aFY5cWZxTmU0ZWpIY3VRVFdrQnNRZVEwclRsLTFWaDEwSFIwaWROSHpFTEJsakI2ckRreUh4Z9IBwgFBVV95cUxQQ3VVT0xzZmpTTzkyQjZtS00tV3lpLU5UdGNlOUMyTVBYSVlqd25xaWRSRmFLMDVTWVFidGlyc0phd2xxM2UxY0dORVdybk9lam43QXdqbm9OU0dpNVFnLXQzVGFKdmtmYUZReUt1eDh3OXBJNWFzdXhNN0xFRVhVOG94aGZodVNZLVc2aFY5cWZxTmU0ZWpIY3VRVFdrQnNRZVEwclRsLTFWaDEwSFIwaWROSHpFTEJsakI2ckRreUh4Zw?oc=5",
-   "date": "Sat, 12 Dec 2026 05:50:46 GMT",
-   "vu_le": "2026-12-13T02:30:37.272461+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbjYtSW1PODNXT3VxOVcxR0poZzA1WWlnNjN3RU43V1pqRFFBVHFhZEhlTjFyU0R5SXdoc2VkZWZzUFBzZkJMR0hrNjBpYjdQTmlKZmlFbUcydUduSnlVak53aXNGTzdZMjlGMFh4eHhoVjdfYjN1WnFFUm9zdjc2ZVJ3cU9zaVptYUN2MVZXRWlWZE9jT3IwYzY4enZvNWxjMjJIcTI2OTNBQnNfWUkwRnV3a014bTY1VGNYOEc5X2lLa01ENGttdnplM28wdw?oc=5",
-   "date": "Sat, 12 Dec 2026 18:16:52 GMT",
-   "vu_le": "2026-12-13T02:20:36.460834+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les experts prévoient des surprises sur le prix de l'or pour la semaine du 14 au 18 décembre - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2NOd3F2dXVLeGtTQmhZX0p5SXY3ckVHd2lGTjdJeEE3WDFBOVpQTGliRnlSUVNKMTJKV0RnRkdfZkJkY3JuWFRJcXBqamxZZ2szNkg0VllfMDRyZTNBZ0VIeXdVVzZmZ2hBcVMtb0hXZk9lVTRwYnVyOW0xUXo5R0NWYjdrajhFUkR3MDdmcWQ3dU51OGFoVWhHaHJzcTRR?oc=5",
-   "date": "Sat, 12 Dec 2026 03:32:33 GMT",
-   "vu_le": "2026-12-13T02:20:36.460834+00:00"
   }
  ],
  "erreurs": []
