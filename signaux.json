@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T07:50:41.068520+00:00",
+ "mis_a_jour": "2026-12-13T08:00:35.541836+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45111.54,
+   "prix": 45141.32,
    "devise": "EUR",
-   "jour_pct": 2.1,
-   "mois_pct": -30.21,
-   "volume": 30.3084991,
+   "jour_pct": 2.17,
+   "mois_pct": -30.17,
+   "volume": 31.65720548,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,48 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
+   "date": "Sun, 13 Dec 2026 06:57:03 GMT",
+   "vu_le": "2026-12-13T08:00:35.541836+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le gouverneur de la Fed, M. Waller, déclare que l'ère d'une DeFi sans tiers de confiance est révolue depuis longtemps - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcm92VEp3Q1NNTFp4MUJaNGpFXzVrXzh6a0Y2bHQzcEVoS2Q2YzJFX2kwSnhUZGFGdmRlaHFldkdEeVFMbE1qeHdBa29yV29OdGVON3ltWTRKLVc4eE9LUllUVWlUYWd6WnV6aDBHdmhZRXpOZWY3TndyQWw2ZUFYaXB5QjBQUkNZajlBaGNyRzFEUE1DdXNkVXZQamRFNGRIUVZDdVk3TEI4NTBESFBnNWJSLXlQN1R1U3dfc09nQXFYMDVFWTlxaVFTMkpfR2tlX1dFQ2R0aTFNeTloZFBXRDlVNElNUQ?oc=5",
+   "date": "Sat, 12 Dec 2026 21:46:00 GMT",
+   "vu_le": "2026-12-13T08:00:35.541836+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India’s $814 billion stock market rebound faces major tes... - London School of Business and Research (LSBR)",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0d6UVgtOW5vV0h0ZEgyeE5qVVRsYXJjSFBXUEI4M2JaUVhOQjV4US1GTk0zbFNLUm1FRl9GN1NEZFhNeEJpeDJRd2IwYmxFeG53YnlqQlFVODZ2Nld6aDFwQV9ib1dWeUpVbnV0WU0xZFFqS2JuR3EwTnRKQjNyZmU3alhGRkx3a0VsOF96aTM2MXo5Mnc?oc=5",
+   "date": "Sun, 13 Dec 2026 05:02:00 GMT",
+   "vu_le": "2026-12-13T08:00:35.541836+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 13, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGc3QXZNTTFuUWtWZEJzSEJST3hKb0xNX0JNM0EwWDd4eGNpNFBlTTZmamMwWGRfVmViTXN0TTN2X3F2eVJwSlBETHotWDlCeHhFbXhfZFBCVk9kM1NtS1NDQ3Y4bFp2NDdmbExWTGlwdGZNQ09rLU5SMU9BRXU2TTBudzBRQ0dKTnBKb3g2WlhJV21oLXRqYU5xYVh2b0NkcVZsS1l1cV9wQWtXdkE?oc=5",
+   "date": "Sun, 13 Dec 2026 07:24:13 GMT",
+   "vu_le": "2026-12-13T08:00:35.541836+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "REALITY CHECK | Bitcoin HashPrice Falls Below 2022 Bear-Market Lows as Miners Face Revenue Squeeze - BitKE",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc3h4eURVWHpLaU1QV2EwbWpSZTBaemU4LTRWRkhrSXFRVHo2T0gxUm1kQ0xZel9YR0s5Nl9ldlJjVmZGeW1zT1NDVGJMdDYwTnUzYy1iSWlYb19RT1JTVE56WWRwVWdPVFBmWW1rQ0F1Yi1ONDJfdEctWnF0ckFidDFwQTlEV18y?oc=5",
+   "date": "Sun, 13 Dec 2026 07:00:14 GMT",
+   "vu_le": "2026-12-13T08:00:35.541836+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0xUaElJRWsyVVJBSXBNejE5NUxvdUJJM2tyWDFBSDJITFVsc1dpdThOemMySlFXUDlxcmpFcjFVaUMxYnZZX1h1dklVeVF3MGYwMy0tQmFIbzV4RXotMUVXOHJyb0tZdFRFVEc0YXZ5VUlqbXBwRDN5RU1pRWtiaUtuOWhRV0Nac2RQTjd1bWZ4ZnBDcGNkYlNCZGxYbjg?oc=5",
+   "date": "Sun, 13 Dec 2026 07:41:00 GMT",
+   "vu_le": "2026-12-13T08:00:35.541836+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "\"Automobile européenne : le plan de survie des constructeurs - Sud Radio",
    "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSGw4NUl6X0FDYUdfazlpTmZ4WmRXZFJBV0xHZE5VTm1RRmhPWi02Mk5HbVZBSE8tZmQ1WUJMakVJLUE3Qm5YcjUwLXl6Zk9kUlM4Mlp4MDhQQQ?oc=5",
@@ -6468,51 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMkpnX3FDeFVsbTNNRU9UX3VxeFBOOFJkbERxbk1rcmRsdldLdW55VjBHSWRDeXN3cUVLUlpsUVRzNHpzWmRvQUQzamxMMTRoWHk5bzZpQTVRQUxOU1dReWs5MUFqX0dMMDh0eHJNY3ozWGRtUjNCa19rWkpTQ0xRZE1nRWxEbzljdGV0Tk1IQW96dWc?oc=5",
    "date": "Sat, 12 Dec 2026 18:17:42 GMT",
    "vu_le": "2026-12-12T18:20:35.980719+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Realty Income (O) Stock May Be 48% Undervalued After $10b Investment Plan - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS1Vkb0hVU0s2ajhLZzhSTXJVTWZUb2xvdUZJRjVUNzBDVDFkMGNUdW8xZnlEUGYzQ2tFbFc1MEN6bEw5WjFXOXotbDJYVEU5ZWJXZmxCYl83STJLbkNTcVJHS2MwZVMyb2NoVy1Fb1V3R2s5QnhEa2hWZ1lTZlZvQ0d1cTU4Ni0zcm5hV1BCTERQeExG?oc=5",
-   "date": "Sat, 12 Dec 2026 17:16:03 GMT",
-   "vu_le": "2026-12-12T18:20:35.980719+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "GQG EXITING. INDIA TAKES OVER ADANI. - BW Businessworld",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeTd0YV85dHpuVEh3MUJNR0FkWjVFcWdkX3V2WUotS19kdWs1RVp6RUZyS04zR3prMXAzMGczVkdBcjBDMlpJd2wyN2ZsbzU3Vnl5T1otOE9IRzZMSUpyNWZndDBCdmNYTDRST1JxRUhwdl9lZnVyUlJCSHozb0VqdXNpLUc?oc=5",
-   "date": "Fri, 11 Dec 2026 23:59:52 GMT",
-   "vu_le": "2026-12-12T18:20:35.980719+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Prediction: BTC Could Rally to $60K as ETF Inflows Turn Positive - FXEmpire",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzYxTWtrRzJUOEpPcjEycExCeEFSdnhfVnBLS0dlZ284S20xNG5lZHVkMGtrdmFuMFNCV09iM2t6VGVyUURGZWE4WE1UbU1DN09SOGhPYzE4dGlzSlM4bkVLTkNzR2duTFRqWkxfamhHZzlRRFlzZjd0YVFmNVNxclY3Yk9MQ195c0Roa09UWDdzUmNCb3FkVHBkSEM5T0FWRTlUNXNjTTdTemNRZHRhQ1FnYlpjazZHeVFQLUkwc2RKR3B6Y2c?oc=5",
-   "date": "Sat, 12 Dec 2026 15:54:06 GMT",
-   "vu_le": "2026-12-12T18:20:35.980719+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "$200 Claude Plans Get “$6,000 to $12,000” of API Usage Monthly, per a Podcast Guest. So How Profitable Is Anthropic? - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd2paRE9YQVJvNDlVc2tnMmVXanJlaTltblRGRWVzeUFURXV4YUZ2NS1nVVBMbENaOExJcTZ6UTR5cmw0TVZ1YkctRUl2VXlVcU4wS0xkbjVNQWU2ZTZxYnNQWTZVZmJGSVJaZWZ3UXFsNURQZnB1S0NfTk1QRDJ1cDViUVUxbzhldjNINVFPc2xmQ3MxUjlPRlBRMWVsM01ZcGlobDZNcC1XRTlGVDFqUjg5NzFWTjJRVlZvWEZCenhxS1hLZTRpbEU5THo?oc=5",
-   "date": "Sat, 12 Dec 2026 18:06:27 GMT",
-   "vu_le": "2026-12-12T18:10:36.676398+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Agenda du jour - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2piQ3B4TllnTjkxdHJranlKQTBEbXAzd3pmVmM5MFFUWWhYZ2xLNUI0V00wS2puTHRFb1pacmROYzIybjd0Q25GSmw2ODZUMzhVcks5UVVHNjl0R3FzaWJMOHFNVExsMncyR1B6bzFoMTBhdzJvSVI1a2E1T0VfMklyVEFuUGhLVDJRYml1Smxlc0UzUnFFZTEwdUJSUXIyNVlZN2RIbnQ1dUVqdTFITDdRMzZxOEZadm12ZA?oc=5",
-   "date": "Fri, 11 Dec 2026 23:30:00 GMT",
-   "vu_le": "2026-12-12T18:10:36.676398+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese Stocks Fare Better Than Other Asian Markets Hit by Third Friday Selloff - www.citynewsservice.cn",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbGZoRVVDWEYyYWtjTzgtcWVlYXEtM3J4WVRfaUlUaGxSWlhnc1NxYXl5SGRSQURqdUVIajRrNVdtWXlHUHhzdFd5c0dza3lwX2hPVl82aGJtYnUyV3ZEMWk5ZU9WbW1zVWI0TkoyY2d6Q21NRXN0Rm5tbC1WbjBtSWhCWmVmRHJkWk9tWlFOM0lvR2IzRm5LeGpsclZyQWxVRDIxUm04STBsSjFfS085ZFBJcUduMF83cTVzcGlBYmI2NjgtMFE2RW5xZXliekZKZl9qWFgzTDB0MTQ3RnpGVWZUWQ?oc=5",
-   "date": "Sat, 12 Dec 2026 06:56:20 GMT",
-   "vu_le": "2026-12-12T18:10:36.676398+00:00"
   }
  ],
- "erreurs": [
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

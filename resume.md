@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45111.54 EUR, jour 2.1 %, mois -30.21 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45141.32 EUR, jour 2.17 %, mois -30.17 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,12 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] Le gouverneur de la Fed, M. Waller, déclare que l'ère d'une DeFi sans tiers de confiance est révolue depuis longtemps - Bitcoin News
+- [Pays émergents] India’s $814 billion stock market rebound faces major tes... - London School of Business and Research (LSBR)
+- [Crypto] XRP price at Dec 13, 2026 at 3am EST Crypto Prediction Market - Robinhood
+- [Crypto] REALITY CHECK | Bitcoin HashPrice Falls Below 2022 Bear-Market Lows as Miners Face Revenue Squeeze - BitKE
+- [Crypto] Mike McGlone Sounds Alarm On Bitcoin, Warns Of A Silver-Style Crash: Could BTC Fall Back Below 2021 Price Levels? - Yahoo Finance
 - [Anthropic (FR)] "Automobile européenne : le plan de survie des constructeurs - Sud Radio
 - [Marchés mondiaux] India's $814 billion stock market comeback faces fresh tests in 2027 - Business Standard
 - [Intelligence artificielle] Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap By Investing.com - Investing.com
@@ -451,11 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] L'équipe de France fixée sur son sort après le tirage du Mondial féminin 2027 - Boursorama
 - [Chine et Asie] Chinese Study Claims 90% of Global Rare Earth Reserves, Far Above U.S. Estimate - 매일경제
 - [Marchés mondiaux] AI Stock Retreat Drives Capital Outflow; US Value Stocks' Full-Year Lead Over Growth Is Largest Since 2000 - BigGo Finance
-- [Rachats et fusions] Two World Cups, one streaming platform: Netflix's expensive bet on football's biggest tournament - TechTrendsKE
-- [Pays émergents] 3 Engineering stocks eye robotics and physical AI. One already has Rs 900 cr in orders - The Financial Express
-- [Anthropic (FR)] Lolita Abraham, la Belge qui a fait du marketing d’influence un empire international - Forbes Belgique
-- [Marchés mondiaux] This Fed Rate Hike May Be A Policy Mistake - Real Investment Advice
-- [Intelligence artificielle] US-China AI safety talks stall amid new chip export curbs - AI Weekly
-- [Pays émergents] Why did Sensex rise despite US rate hikes and foreign selling? - NewsDrum
-- [Banques centrales et taux] Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy? - TIKR.com
-- [Banques centrales et taux] Les experts pr
+- [Rachats et fusions] Two World Cups, one streaming platform: Netflix's expensive bet on football's biggest tournament - TechT
