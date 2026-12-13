@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T07:20:35.399409+00:00",
+ "mis_a_jour": "2026-12-13T07:30:37.673281+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44992.02,
+   "prix": 45000.73,
    "devise": "EUR",
-   "jour_pct": 1.83,
-   "mois_pct": -30.4,
-   "volume": 26.64201872,
+   "jour_pct": 1.85,
+   "mois_pct": -30.38,
+   "volume": 27.42825611,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "actualites STMPA CALL 51 12/26 (100) (ST4L2651) - Option | FREX04087620 - Cotation EURONEXT PARIS MONEP - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUG42a2pVVWtKbTRtam5ObFVyRHk5eDh5eU9IMGt6eXdnck1jTUdpU09mM0JFRldkV09xckxycDhDNWhaWEkyTHlGeXFrSGlDWTdfOUlGVl9jWFlqX3g5eEFKR1YwX2paZDgxSHp5YmxXRW5GOVVRSGpOZzlZZDNpZFVHc0hNbUFqd2VKNzdoWmVzQ0Q2MTNkc1I3S1poYkpuLTZfb3FsQTBPOHJhYlBzeTNtN213T2hrSm1jY3JvMzlZaGwwelpVWA?oc=5",
+   "date": "Sun, 13 Dec 2026 00:19:13 GMT",
+   "vu_le": "2026-12-13T07:30:37.673281+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chan: HK Budget public consultation launched - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10ZF9PWXZmR3RVdlBmbnJYRGpXVzNFU1doRnRuUjlkbVJpUTgtb0RkNXBmbzBici00cU0tWU5qVEQ5b0hUN2xvNXd0MFk2cWo5M1gxTFZiU2Y?oc=5",
+   "date": "Sun, 13 Dec 2026 07:27:38 GMT",
+   "vu_le": "2026-12-13T07:30:37.673281+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Hochschild Mining And 2 Other British Quality Stocks - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYWhzb0dGWFN6OUo2OWlYeWFKTzcyY3YtcF8zZ3hlWTdVYkx1dU94UHFtYWRPNWwxWnhvWFhyRjdkek9YWnZTamZYeUZmV3RmY2dSNlFVQ2RRQXVNWmV3eUItSEMtY1F1aXpYSk1uZzdjemdRSkdkMzVmSWFENEp6YjhkOWljUGo4NG5Mb0JfQm02WDZlckF5ZUlQQ2NVQzQ?oc=5",
+   "date": "Sun, 13 Dec 2026 07:07:00 GMT",
+   "vu_le": "2026-12-13T07:30:37.673281+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "QDVO: 3 Strong Reasons For A Positive 2027 - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNjYzaEhFX1JhNmNSa19EZkc5a003U3hTNlhSbVp1TURoVzBUdlVlSWNVRDZmQ0N1akZnOF9SVWVPVk1yeVdSbWZoOUZGb3NZdTZCOTRabVNCbzlHU2ZXZGRiVW8wSnVYcy1jMmxybFNCRDVpYTRpa0xpb1ROUU04REdjYTQwMUdwZUE?oc=5",
+   "date": "Sun, 13 Dec 2026 06:13:58 GMT",
+   "vu_le": "2026-12-13T07:30:37.673281+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "L’or peut-il poursuivre son évolution dans son canal ascendant ? pour OANDA:XAUUSD par XAU_Macro_Pulse - TradingView",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQcFR5RjVSV0pPbkh3V0czbmVrcXNHZVRKRGcxei1TUUhKRjU3YmZQaFZmZlRFNTRzTElYakNQNzFmc3RUcnpkM3VnVDdJdjR1WlZQQkJsQ2UyU3ZuWi1lVnlNVm5kd2t1XzE5TU5rTnBLQ0FRTjd2TEVFbno4ajNLX3BWYnl2cHJ1aGNDNmhLUENXU1YxcmVMOEZiMkRVNXJVcVdGcjJJU2hfS2R4SVZuMVFVeW01cTd0MS1hNlZkeFR6VWs1TnZaTlNnVTZTbUxwOWFLbk1Pcms1REFxRC14dG1xYTdXTDM0OWhPTU5CTWt5ZGtIYkV5b2VYbkFLaGha?oc=5",
    "date": "Sat, 12 Dec 2026 13:48:00 GMT",
    "vu_le": "2026-12-12T18:00:35.207597+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 CALL 8000 02/27 (10) - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSjFTWFBSUWdLWXVkZEpjSWtmV3k3Qm91NmdMcXlNTVI0bWpKUXZfLWVoSXg0c2hkYjkzb0Q5eHVTcXZJOVNRM0JqdXNYa01PbHpKWFdMdlN0aDIyMHZIeVBnNmo1MjNndWtua1kycVUxODVpT2t5ZkFsSEVlOHIzS2lQbWpVYzBqWWItX3p3N0FLbmVDbjJpN0FZTzNVUmxOc1dtWDEyWFVQTnRMWk5WWXpZR0FRNm52NzRYbEpXQ2NldGE1Y0szdTJRRnlDQQ?oc=5",
-   "date": "Fri, 11 Dec 2026 20:17:51 GMT",
-   "vu_le": "2026-12-12T18:00:35.207597+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed met en garde contre la montée des pressions inflationnistes, laissant présager de nouvelles hausses des taux d'intérêt. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjFaSkw5OHROR2NMRGVOd1pIbnZkWTdyc19HYlFPVlFXamN0c0lnZUl4emJmUG1pMlQxX0Z5bzV0RUEwZ1czSERta1FEdUZfek1mTURtTUI0TzAySFJsQUpfcXEtaGJkd2dITG41NGdNV1N5V25DX19HdFB3M1RCaEw4bHpRRmFOYjA5TFFJLVFLN1J5X3B0amU1aXNjQUZhUXc?oc=5",
-   "date": "Sat, 12 Dec 2026 07:44:35 GMT",
-   "vu_le": "2026-12-12T18:00:35.207597+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Calamos Emerging Economies Strategy Q3 2026 Commentary - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOXZVZ3V4WEdQT3NkNHpUTGRyRTl3UVFab253UGt5N1ZnLVU0SGd4U2VCcnVVWTBHMDhSRE5PMHRXMm5rakNPaC1EcWQzMXRYOWJPRU1vZk5PRnNtT2FWaFFVNUhVaG4tU0RyYUZXVHhXcXUzdWhpN05odTA3TDRvQnRwZXFWc1d2N1I1SzhlenVVQkV2SENWQ3Z6bHAtTFp1YlFuTnVZTEVNaTJTT3hhakdNLS00OXBoRDYxWg?oc=5",
-   "date": "Sat, 12 Dec 2026 16:05:00 GMT",
-   "vu_le": "2026-12-12T17:50:36.400407+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazil's Congress advances Lula's fiscal package with spending, tax measures - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb040MEl5ZzhHLV9fT1NzLV80aExuRi0wZEZocnpXYkQ0dHdzRFN5eUc0ZlItY1drX1hoeXJwcU5INnVGb285b3lqdGk5ZVNTLXFXRzJ6N011MXpmZUVYenhabGxmZVhRMnZPWkVKRmI2cGpvOTAtdldfd2luYm5pZnFJbHFzRW5kS0VGcl9mSndKemljSDdHZ0hfdWRFQXhvVE12Q0VEYk8tR2FhWWdHeGRvbWsxOGxRVVZmSzdRY01EZ1N2?oc=5",
-   "date": "Fri, 11 Dec 2026 17:51:09 GMT",
-   "vu_le": "2026-12-12T17:50:36.400407+00:00"
   }
  ],
  "erreurs": []

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44992.02 EUR, jour 1.83 %, mois -30.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45000.73 EUR, jour 1.85 %, mois -30.38 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] actualites STMPA CALL 51 12/26 (100) (ST4L2651) - Option | FREX04087620 - Cotation EURONEXT PARIS MONEP - Bourse Direct
+- [Chine et Asie] Chan: HK Budget public consultation launched - chinadailyhk
+- [Défense, énergie, matières premières] Hochschild Mining And 2 Other British Quality Stocks - Yahoo Finance
+- [Défense, énergie, matières premières] QDVO: 3 Strong Reasons For A Positive 2027 - Seeking Alpha
 - [Banques centrales et taux] L’or peut-il poursuivre son évolution dans son canal ascendant ? pour OANDA:XAUUSD par XAU_Macro_Pulse - TradingView
 - [Banques centrales et taux] Avec l'émergence de nouveaux achats à la recherche de bonnes affaires, les cours de l'or vont-ils se redresser la semaine prochaine ? - Vietnam.vn
 - [Chine et Asie] China's Wang Chuqin, Sun Yingsha win mixed doubles title at WTT Finals - CGTN
@@ -454,7 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] OpenAI targets IPO in 2027 - jawlah.co
 - [Anthropic (FR)] Forum SpaceX (SPCX) | Commentaires et discussions sur l'action Space Exploration Technologies Corp - Investing.com France
 - [Bourse de Paris et Europe] "On ne fera pas notre quota" : les producteurs de lait en souffrance après un été caniculaire - Bourse Direct
-- [Chine et Asie] World Squash Team Championships 2026: Full schedule, all results and how to watch live - Olympics
-- [Intelligence artificielle] Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn - TIKR.com
-- [Intelligence artificielle] Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire - Fortune
-- [Résultats d'entreprises] Oracle Stock Drops Over 60% From Peak as Investors Eye Q2 Earnings for New 
+- [Chine et Asie] World Squash Team Championships 202
