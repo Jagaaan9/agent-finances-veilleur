@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44306.63 EUR, jour 0.28 %, mois -31.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44324.8 EUR, jour 0.32 %, mois -31.43 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] $200 Claude Plans Get “$6,000 to $12,000” of API Usage Monthly, per a Podcast Guest. So How Profitable Is Anthropic? - Yahoo Finance
+- [Petites valeurs en croissance] Arcus Biosciences (RCUS) Stock Looks Undervalued On Future Cash Flow Estimates - Yahoo Finance
+- [Petites valeurs en croissance] NICE (TASE:NICE) Stock Looks Undervalued Despite Fresh AI Customer Service News - Yahoo Finance
+- [Crypto] Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - The Globe and Mail
 - [Anthropic (FR)] Anthropic : entrée prévue au Nasdaq-100 le 21 décembre - NeoTeo
 - [Marchés mondiaux] Barclays’ $300 Target Says Credo’s 71% Selloff Went Too Far - Yahoo Finance
 - [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Turkey moves to sell Russian S-400s to Indonesia to secure US F-35 fighter jets - Bankingnews
 - [Défense, énergie, matières premières] 3 Defensive Stocks With At Least 25% Return On Equity - Yahoo Finance
 - [Défense, énergie, matières premières] Top 3 Space Stocks To Watch In December 2026 - Yahoo Finance
-- [Défense, énergie, matières premières] 3 Defensive Growth Stocks for Investors Looking Past AI Hype - Yahoo Finance
-- [Crypto] SOL price on Dec 12, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Can Tron and Solana Benefit From Ethereum’s Shrinking Stablecoin Market Share? - 24/7 Wall St.
-- [Anthropic (FR)] Selon Kaplan, d’Anthropic, l’IA sera à l’origine de presque toutes les grandes découvertes scientifiques d’ici 2027 - news.lavx.hu

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T01:20:42.091588+00:00",
+ "mis_a_jour": "2026-12-13T01:30:36.195425+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44306.63,
+   "prix": 44324.8,
    "devise": "EUR",
-   "jour_pct": 0.28,
-   "mois_pct": -31.46,
-   "volume": 2.19749917,
+   "jour_pct": 0.32,
+   "mois_pct": -31.43,
+   "volume": 2.22727581,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 40.38,
-    "devise": "USD",
-    "jour_pct": -0.64,
-    "mois_pct": -4.63,
-    "volume": 1147522,
-    "volume_relatif": 0.84,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 39.97,
@@ -3449,6 +3435,20 @@
     "mois_pct": -5.08,
     "volume": 4972659,
     "volume_relatif": 3.85,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 40.38,
+    "devise": "USD",
+    "jour_pct": -0.64,
+    "mois_pct": -4.63,
+    "volume": 1147522,
+    "volume_relatif": 0.84,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "$200 Claude Plans Get “$6,000 to $12,000” of API Usage Monthly, per a Podcast Guest. So How Profitable Is Anthropic? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT29hNUZESnhCWUlyd01qdm9QRTBNX3E5djM4dDlUcFdCWkh5cnRUUmhSbm1NOVAwcHFnS3VRZnhkbmlfQnJBT2xmV245Q1gxb2laclJ4c211QUF5R19WN0lkYUkxdmFiUW4wZHhwUGQ0ME5nZDZiQmQtXzFMUHM0TnRETDYwMF9HXy1qMXdYbw?oc=5",
+   "date": "Sat, 12 Dec 2026 17:51:42 GMT",
+   "vu_le": "2026-12-13T01:30:36.195425+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Arcus Biosciences (RCUS) Stock Looks Undervalued On Future Cash Flow Estimates - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObFRUMm9HRGpoSXJDaXZsNWxodVJyZTFKZjBlMUYydXNOWDFpc0RGaDFuVDBpUXBhZVYtZ214dlFKYjFUZTg4cnpPcnl4akZraGkwa0JwQjBOX1dtczl1RTltOFJGY0RJX3k3Z09ucjRCc2VsSG9XTjdyT2xKZi13dU4xU3BzNU9wZ2FiRURIUml6cDVLcWhGeWtCSzczQk4z?oc=5",
+   "date": "Sat, 12 Dec 2026 23:15:11 GMT",
+   "vu_le": "2026-12-13T01:30:36.195425+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "NICE (TASE:NICE) Stock Looks Undervalued Despite Fresh AI Customer Service News - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlhoUVpudUw2aTgtdW94WG1wdmFnVnFsTkNNMkhTZzFaSEFLd1plV0tjVUNpdDFVUVVMYVBIZzNqLU1tMkVtTnJZQ013UGlBcm50ZHp4bDMycll6UHFsVmRFb0hfTzRnd3FyNFBjZTFYQlJmVzdlSUVnQ21JV0lYMGx4ZDcxaUg0R0dlUmVxVC0tbEdoU0E?oc=5",
+   "date": "Sat, 12 Dec 2026 13:13:15 GMT",
+   "vu_le": "2026-12-13T01:30:36.195425+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPV2YwajN0TnIyNDBBNUlQdXNwaDJ1d0E1ZEp3N3V6aENkN2ZqeVBQajVVcmVtdTVMTllfenN6dXVjQzI5aVV1YkNiOXp4Tzh1YWw2WUpmVFlzbnAwZVlSbEtSUDdiVkRUVmhRZnE2cTEya0s0UGM0Zi1VYTlEOFVPQTU1MTlGR0hjd3B1TFhmbXJEc2l5M0ROc1BzQzRuNjZuWE1JbmRxLVBSVE9KODNXUFJtMzluTGlzRTBCWC0wSUppZXVtQlRUb3RwbVM5MHNlS1F1LXJhNkdtTmozTTFnVlBXMlFBR3BIYTV5QXVWZw?oc=5",
+   "date": "Sun, 13 Dec 2026 01:07:04 GMT",
+   "vu_le": "2026-12-13T01:30:36.195425+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic : entrée prévue au Nasdaq-100 le 21 décembre - NeoTeo",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbHplSWZaUlV2M0w1NTNlM0cxclNzM0QyMG45aWN5VjY5aGxNc0xQek02NlF6cnkzVWp5RUFWZ09Ja1lDcDl5SnhqcmZJcVF6OU5uSmh6R29wa1llc2tOeHhJRFF1aGlaSzNhQ3Z1NHJlamxLb2dkSzNDbHJ2MGJGQ2QyeHpPM3ZzYmFleEtMSnNuRklVYWVlSzBpYmlLeVBBZzJib2NFc0RFZw?oc=5",
    "date": "Sat, 12 Dec 2026 12:00:00 GMT",
    "vu_le": "2026-12-12T13:00:35.415796+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Is the Bitcoin Crash a Buying Opportunity? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzRBdjJuTnI0cUJzcFh1QWxPdFdtcG5fcEE5Q3A0ZzU5c1BBTTc2WHhjSUlQblBSWmxTYVVUeFlEMWoyM0tXVHloRVNmeGFKbHY0Z2M2TDUwQl9Kalc1YThqRXN3MFE2RkRsRXQyTV9FNWkxQVZ0OUpCSnRHR3ZJS0c2WHhJRE1ReS1uMw?oc=5",
-   "date": "Sat, 12 Dec 2026 12:40:01 GMT",
-   "vu_le": "2026-12-12T13:00:35.415796+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Broadcom Just Proved Why It's a Better Buy Than Nvidia for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNa2VwWmlxdVo0eFMxYzRhb3dqN2xMWV9LUVpLVjIzSlBVbzFlWi0ybTY1ODNGZTM0cEFHR2tSWFRHY1JHd2ZSSlBMVWxldHBXZXhUSmUxTEM1NnhNN2U4Rm5WUm9mSWZmRzB6QklxYUhjQkJrRU9qTGVPTXE0dktwOWJ3QlgxVERueHRCeENlSVlONHN5enJXUkduRnZaWG9XZVVPd0t4ZWJ5NXhqQ2NObVVSRkJ3cE5TVEdSZHVNbHRqVnkzby1LTE10WXIyQllzRkRoZktqNF85UXppOUwtbjlHYw?oc=5",
-   "date": "Sat, 12 Dec 2026 12:39:05 GMT",
-   "vu_le": "2026-12-12T12:50:36.663285+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Bombardier Inc. (BDRBF) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hdWhmbWpEdE1lQlgtQlZvZE50Q3pJcWx3dkJXb1RsX0JKRi1fSWFDZnh0a29BaVh6bWQxT1FvcGVWZTBnTVpUUTA2NkF3NTA2SC1j?oc=5",
-   "date": "Sat, 12 Dec 2026 11:31:38 GMT",
-   "vu_le": "2026-12-12T12:50:36.663285+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin at $50,000: Is AI a Real Threat to Its Encryption? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSDdvaTVGSkNvdmc0cUYxTEhodU9mN3FteFM2Tk1zcG1VeFY3T0tvU1V5aTNCM3NRbHdHSFN1d2I0NGwwQkxGSHB5WU52Rnd2SDVZVWlxbWtjMmpnbTFURUVKZ29Vd1ZfOHAteWJMdVRIemZ6Z1BNQThQbXlCOFh0WQ?oc=5",
-   "date": "Sat, 12 Dec 2026 12:07:00 GMT",
-   "vu_le": "2026-12-12T12:50:36.663285+00:00"
   }
  ],
  "erreurs": []
