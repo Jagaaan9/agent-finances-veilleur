@@ -1,4 +1,4 @@
-PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 121.64 USD, jour 4.68 %, mois 9.09 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44428.88 EUR, jour 0.56 %, mois -31.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44480.34 EUR, jour 0.67 %, mois -31.19 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] The AI race's ultimate endgame: One company - Yahoo Finance
+- [Chine et Asie] Sun Life Financial Inc. (SLF) stock price, news, quote and history - Yahoo Finance Singapore
+- [Résultats d'entreprises] Microchip Technology (MCHP) Could Be 31% Undervalued After DCS Spin Out And Raised Guidance - Yahoo Finance
+- [Crypto] Coinbase Plans Quantum-Resistant Bitcoin Cold Wallet Upgrade by January 19 - PrimeXBT
 - [Anthropic] Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code - Yahoo Finance
 - [Marchés mondiaux] CPI, WPI inflation, crude oil prices, FII flows to guide markets this week - Business Standard
 - [Crypto] I'm Sitting Out This Bitcoin Crash (BTC-USD) - Seeking Alpha
@@ -458,7 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] AI Can Alter Speech in Live Broadcasts - National Review
 - [Intelligence artificielle] Huawei VP Zhang Xiwei Foresees China’s Grand AI Scale Without NVIDIA GPUs; Domestic LLMs To Jump From 1T To 10T Parameters Using Ascend Chips In 2027 - Wccftech
 - [Rachats et fusions] Perion Network Ltd. (PERI) Receives Non-Binding Competing Proposal - TradingView
-- [Résultats d'entreprises] Cloudflare Q2 2026 Earnings Preview: NET at a Record High, Can a Beat Justify It? - TradingKey
-- [Petites valeurs en croissance] Is Salesforce (CRM) Stock Still Reasonable After Weaker Guidance? - Simply Wall St
-- [Défense, énergie, matières premières] Lockheed Martin (LMT) Stock Could Trade Below Fair Value On Missile Defense Test - Simply Wall St
-- [Crypto] Bitcoi
+- [Résultats d'entreprises] Cloudflar

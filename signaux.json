@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T14:50:37.515586+00:00",
+ "mis_a_jour": "2026-12-13T15:00:40.515599+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44428.88,
+   "prix": 44480.34,
    "devise": "EUR",
-   "jour_pct": 0.56,
-   "mois_pct": -31.27,
-   "volume": 58.69534106,
+   "jour_pct": 0.67,
+   "mois_pct": -31.19,
+   "volume": 59.33388747,
    "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
@@ -3713,6 +3713,34 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "The AI race's ultimate endgame: One company - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHFjTzJmNEpqVnBWQWpMYmFxVkJqWG5FTmcyYjZ2NVlBRDhaVWxDbnJzYzZhWlkwMzlDVHpVajZzbGJra05RNHlVTXV0WVN0TUVFaEFHdWVFZHg2ZWhheXlNSXh4YjNuNzFodE80SnFCN2JpM1d2aEZUbS1xNWVGbXRVUkJoNkNlcGdob2FGNU81bV9jd2tJdg?oc=5",
+   "date": "Sun, 13 Dec 2026 13:53:53 GMT",
+   "vu_le": "2026-12-13T15:00:40.515599+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Sun Life Financial Inc. (SLF) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GYmpoUlhCZkt0Mnhwd3JlOGhiMk5feWprMWZuaERDdlBKM21IMm1fS3FVNUlZY2R2Rk9QN1ZTeElGYV9tSGpsc3RJdWg0dnNa?oc=5",
+   "date": "Sun, 13 Dec 2026 01:03:58 GMT",
+   "vu_le": "2026-12-13T15:00:40.515599+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Microchip Technology (MCHP) Could Be 31% Undervalued After DCS Spin Out And Raised Guidance - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZHV0YUJoNzRkVmZrUGUwTFNfb29Rc25MZ2JncHRnaHFZTnl5Y3dyNDZNLURvek5NRWx3YXh0V3Q4cUpROGpxdEJRMmsxbDM1Unk4RTZUempST2wxVWpZazctSGpFMGFRN3JhN0R0SGhHTUNRZ2c2TG1IcVVnd01wX19uVkJQYTJPMnBmVUx2ZjZ4UTVNaXBPbnZjdHV0T2ot?oc=5",
+   "date": "Sun, 13 Dec 2026 14:07:31 GMT",
+   "vu_le": "2026-12-13T15:00:40.515599+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Coinbase Plans Quantum-Resistant Bitcoin Cold Wallet Upgrade by January 19 - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ05GNXRIU3JpdkFiRFJ1SkVpWTk1QWtWR3BDRGQxZjFpY1JzMC1WeG5qN0F0RWQwS3QycUNxSFpQS2o5X1dWUkFSS0I1MUxaa3ZNM3FEdHN4WERQbUM3VjZ4aUdNZWRiVXRLOXRpbHVMQ3JqX3JLTGZHLTkzeHNnNENiX3hKbUJ4Z2tiZGFwRGw1TmpJV1ZLeDV0Vnl3Q3FKT09r?oc=5",
+   "date": "Sun, 13 Dec 2026 14:01:58 GMT",
+   "vu_le": "2026-12-13T15:00:40.515599+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQWxLRTZtbk4xb3cxRVAwVnB2dE1FaUNKa3E2c2tJLUpBRUNOT2RhQW9RekJKcGVEZHZQV1kzWEg3eVlMendNenBHNFZISlpFakVRV0xBbWlUUWc5Z0huUUhFT28zdVZlOVZ3T215WllWd2doLXF3NUZTeTNVZEtvTjUxUmZCZkVYbFJ3WDRtT1Q2aEJCV3Awa0NrcnNqOHN1NzJr?oc=5",
    "date": "Sun, 13 Dec 2026 13:15:00 GMT",
@@ -6481,34 +6509,6 @@
    "titre": "Forum SpaceX (SPCX) | Commentaires et discussions sur l'action Space Exploration Technologies Corp - Investing.com France",
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BQjI1V1h4SE5QMjF6aWk4ek14WHVDWlVJZFEwWjQxWVhVU1kzdXhPNlh1Ti01WS1FZmEyaExydjd2OGp4b1NaOGczMXd2Y1p1NGotdlJXaVk5SW1yZHFSZA?oc=5",
    "date": "Sat, 12 Dec 2026 05:35:08 GMT",
-   "vu_le": "2026-12-13T02:10:41.324275+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "\"On ne fera pas notre quota\" : les producteurs de lait en souffrance après un été caniculaire - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPbkdUMGI0b1ppaFo1OGE4cDEzX3BnMXJTNzcxbUxDOHNJd1ZYUDU3bHctejlJd09IY0tjZlBscFAzYUxIR1FjSlRaUHJ5SWFDdmR2MUJRNURNNnBjeGZnVmhqeTFsV29wd3FqNUtMLXE5SFZuSnZMdnF4bFpXOEVYTHYtRFhkTkhKNktWQXppTEVVRjdJRE1ZejlLTW1uaTBnOHZXT3gtS2Z1Mk5xS21qdll4QUJBWmJsbmhWZXMwQ1ZRbjN4Mks3ak8zWUo0SVAzVkZBZ3gydlBVVl9XUmtvRlMwYlpUTnNQOTdJamYwWVB0NUtNeTdsbC1teExMazV3SlBoQzlaampaNDI3ZjNXbGFNU3hEM1k?oc=5",
-   "date": "Sat, 12 Dec 2026 17:34:00 GMT",
-   "vu_le": "2026-12-13T02:10:41.324275+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "World Squash Team Championships 2026: Full schedule, all results and how to watch live - Olympics",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZGpzV1JEQ1NmVGh3N2YwQ2pudEstOWxQYmZ0V1R2MTBUNE5QZnJuRHdVYzBSUUtzVXgwWEN6Vm02U3BUZVJQSGgtTjNPdjZYc3FRekRpaG42czZ1Y1Zva1BHY0d4Wkp5T2p4d0dUVmxybDM5MGJjaUw1X3FBZWdEWlFYLUhGc1gxaENSRHhxYw?oc=5",
-   "date": "Sat, 12 Dec 2026 13:35:00 GMT",
-   "vu_le": "2026-12-13T02:10:41.324275+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbHNOOGJZZGtKR2YzbV9KbEsyWWE3bjk5SlpVUkwxS2J0R2w1RmR4a3dhb3cxdTFkTXBvN3ZaNVJSY0U1NktIeXoyNy1tRVV5a1g2UURtSTkxeE9Odk1uNUwtYzZZNndXTkVSZTIwaGlzV1Q5TFZRM1JtRHZLd0xqdUotd3FBUGdGc2dxQjFDWng0UEdNRFZERlZCYkN1bk1ZakY3dU92Ml9UX19jM2N5SWthQnhoeFkyUmc?oc=5",
-   "date": "Sat, 12 Dec 2026 20:06:43 GMT",
-   "vu_le": "2026-12-13T02:10:41.324275+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nscale’s Anthropic data center stall exposes the weakest link in Nvidia’s AI financing empire - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYzMtb1ppV1BEUE9CZm5QOENjR2VOUW5zcjBFUGhVbEFLU2tWNFhJM2dPX2g1MElna18zRzhkcHd0MG80Y0ZzcDFBdzU5QWhaMWwwVFpZTjg2a0pkNk9PVFMtTE1rMllYamZZcllfRnNPMW8yVDFsaFlRSHhobEtvUGlEeXlqSWliYW9Pdk5ESXhUbmc?oc=5",
-   "date": "Sat, 12 Dec 2026 10:00:00 GMT",
    "vu_le": "2026-12-13T02:10:41.324275+00:00"
   }
  ],
