@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44417.97 EUR, jour 0.53 %, mois -31.28 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44408.47 EUR, jour 0.51 %, mois -31.3 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -314,6 +314,14 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic: Luke Hallard Still Refuses to Buy the Stock - Brief IA
+- [Anthropic] Lawmakers introduce TRACE Act to establish user registration for foundation models - TechGig
+- [Anthropic (FR)] L’entrée d’Anthropic au Nasdaq-100 déclenche jusqu’à 12 milliards de dollars d’achats indiciels, mais le faible flottant limite sa pondération alors qu’un milliard d’actions sont débloquées - news.lavx.hu
+- [Marchés mondiaux] Emerging-Market Rally Has Room to Run, Wall Street Banks Say - Livemint
+- [Marchés mondiaux] Chainlink Price Prediction: Can LINK Reclaim $20 Before a $75 Rally? - CryptoRank
+- [Pays émergents] Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism - Livemint
+- [Pays émergents] Nifty 50 vs Nikkei 225: Can Indian stock market replicate Japan's 12-year winning streak and deliver sustained gains? - Livemint
+- [Crypto] Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - Nasdaq
 - [Anthropic] SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia - BeInCrypto
 - [Anthropic (FR)] « Après l’orage » : Les nouveaux philanthropes - Le Soir
 - [Marchés mondiaux] 'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows - Yahoo Finance
@@ -452,12 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Weekly Outlook | U.S. PPI and retail sales are due! The G20 summit is being held in Miami; Oracle and Micron's earnings reports test the AI market, and U.S. stocks face the year's final "quadruple witching" day; the U.S. Commerce Secretary will testify on NVIDI - 富途牛牛
 - [Chine et Asie] Why scrapping late penalties hasn’t eased pressure on China’s food couriers - South China Morning Post
 - [Anthropic] OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founder. So Who Becomes the Microsoft of AI? - Yahoo Finance
-- [Marchés mondiaux] SCHB: The Value Rally Is Unlikely To Last (NYSEARCA:IVE) - Seeking Alpha
-- [Crypto] Reflect pauses eHYUSD market after $9.86 million exploit - Crypto Briefing
-- [Crypto] Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail
-- [Banques centrales et taux] L’inflation persistante expose la BCE au risque d’une troisième hausse des taux d’intérêt. - Vietnam.vn
-- [Banques centrales et taux] Le manuel FX de Citi après la Fed : 2 devises à vendre face au dollar - Investing.com France
-- [Petites valeurs en croissance] CIBC (TSX:CM) Stock Looks Undervalued Even After a 176% Run - Yahoo Finance
-- [Pays émergents] Airtel tops wealth creators as listed firms generate Rs 122 lakh crore in 5 years: Study - The Federal
-- [Crypto] Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - The Globe and Mail
-- [Anthropic (FR)] Greg Brockman, président d'OpenAI, considère qu'une introduction en bourse en 2027 est le scénario le plus probable - Bu
+- [Marchés mondiaux] SCHB: The Value Rally Is Unlikel

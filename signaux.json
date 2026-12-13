@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T14:10:36.200926+00:00",
+ "mis_a_jour": "2026-12-13T14:20:35.871574+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44417.97,
+   "prix": 44408.47,
    "devise": "EUR",
-   "jour_pct": 0.53,
-   "mois_pct": -31.28,
-   "volume": 53.94966001,
-   "volume_relatif": 0.07,
+   "jour_pct": 0.51,
+   "mois_pct": -31.3,
+   "volume": 55.71410617,
+   "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3711,6 +3711,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic: Luke Hallard Still Refuses to Buy the Stock - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFdEbEZydmhKZXowZmpMTWNBSEptOGMzSS1SWUN5dXJfU21KLWxrblFEWlBrRUVMODd5ZWZMY3dIVjdYRWRSdElTQTVNSXNjcVB6aGJYZ1J4OF85QkxRaGgwd2V5RFZHSnhmdVFMU2FtLUNrN1UwMU1oNi1GZUsxTm50dGZKVUpRNUxxOTFNLUlJb2c?oc=5",
+   "date": "Sun, 13 Dec 2026 11:05:14 GMT",
+   "vu_le": "2026-12-13T14:20:35.871574+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Lawmakers introduce TRACE Act to establish user registration for foundation models - TechGig",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTGJkOUZLLWZRbHJYaTF4bURpeThMQnBqdThYNUhzb19GcTVwQ3VVaGxXb2R4NXlvQjM0STJybzNfRVEtWURoZnhUZ1hhSkNaSEtLQnF1VG82YlptZkVPLWdXTUxZbXZPX29sZk1oSGFxRE1NbW9pUmx4TlJwTU5zemdWV1MxUW5fZWFXc3d4b0ljanlQXzFmLThqTEdaOV91ZE1PUEQyWHFIWWJZb2VKTG1ZTWNHS3o1dHdGOS0xQThIUmlfZE8tYnJGaWZyT1N6YU9MLW1n0gHWAUFVX3lxTFBMYmQ5RkstZlFsclhpMXhtRGl5OExCcGp1OFg1SHNvX0ZxNXBDdVVobFdvZHg1eW9CMzRJMnJvM19FUS1ZRGhmeFRnWGFKQ1pIS0tCcXVUbzZiWm1mRU8tZ1dNTFltdk9fb2xmTWhIYXFETU1tb2lSbHhOUnBNTnN6Z1ZXUzFRbl9lYVdzd3hvSWNqeVBfMWYtOGpMR1o5X3VkTU9QRDJYcUhZYllvZUpMbVlNY0dLejV0d0Y5LTFBOEhSaV9kTy1ickZpZnJPU3phT0wtbWc?oc=5",
+   "date": "Sun, 13 Dec 2026 01:20:27 GMT",
+   "vu_le": "2026-12-13T14:20:35.871574+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L’entrée d’Anthropic au Nasdaq-100 déclenche jusqu’à 12 milliards de dollars d’achats indiciels, mais le faible flottant limite sa pondération alors qu’un milliard d’actions sont débloquées - news.lavx.hu",
+   "lien": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNdXJCLVJEbWNTRUpYaVV5UU90dXNkV3NlV2locTM5VHBQeE00UERCUGk1Q2E2bG9JT2k2b2QySFNQLUNKRUo4cU1NTGpXMFJVUkRpU3psRGJ6VFc2YWpXaDFsZEtLckprODdNMVBELURudkhyUm1fOGF6cmNmMlZmdHJoRmtUWGRJcDFlRHJHN1JvM2V1ZzdxRm41RTE0Mlk3MDBBWnlZRGt1TGZxUnp4U25uMl83c3pfM093d01jdzZOWWpQaWxLSm1TUVN4RXY3djdoSEVkMnU2YmJSdUxPVE9XY25KX0t3Zml5S3NhYzhjeTFHVnRLc05PNXc0MWtTaXlqaUpkSW12cFFQS2hnRzd3UGt2OW4yV0FBS3lSOF90a25neDZNSVVCN2otOC02eWxKYU1MUlhreDdseHhtdFRn?oc=5",
+   "date": "Sun, 13 Dec 2026 14:08:28 GMT",
+   "vu_le": "2026-12-13T14:20:35.871574+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd0czSVpLX2dPOG5xUGtNdWhmQlN5dG5TMGY0M2pjZDhxRWJCMDlCQm5NWndzVV9mTHZrek84LWFnTF9jbE5KUFNoX3ZRNlJoNmZyeDBuWWFuTjdQSDVwa25TZFpHbVVQTWVITGoyZWktOVZ2Rl85RjUxc2VRUVdEbEV6cEtuV0JKZm82eE40LXFvSURGMFZ6YWREZXpqTDZ1NnRSZ2FpTFRfNVVzN1dV0gG0AUFVX3lxTE9NZGFiNEVLNlhSV2dqS3NjeXJJMVBwbWRTdzRFZmxmc21ndFpSLUZVd2dOdWx5aUVPZlgzQlVJcndaTUlIVjlwZGVpOHA4amJiUDNneGVjbnV3alYwMi1lcHdFemx1YnM3Z05QcXVyTjA3czc0dHFjdEh2UHY1R0h4Q0lPaDJDcHlIYXgwakM1R1JRQk1nbGVsY09tRUtWSFJzX0VadHYxdnMwd19ZOFdCUHFjZg?oc=5",
+   "date": "Sun, 13 Dec 2026 13:42:03 GMT",
+   "vu_le": "2026-12-13T14:20:35.871574+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Chainlink Price Prediction: Can LINK Reclaim $20 Before a $75 Rally? - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMWI2TGY1MmJubzJjYnlDZ241Y18ySHhzbmxQUURTdDJOUlpqUjlpdWg2am1VZnY5d2w5Y05qTHJrdE5DMFZoSXlKdlF4VU1JcEZ5bXJhRUYwVkZNQkNhRTJQNGZKdTRCTTZfdlZtNHRTYXpXMEpjWFZqSkFuaW5vdDZiWEE1NUJVWDZicUJUZlBlX1Vma05rcmpaaklsWklhZkw2RQ?oc=5",
+   "date": "Sat, 12 Dec 2026 23:31:59 GMT",
+   "vu_le": "2026-12-13T14:20:35.871574+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indian stocks eye 12th consecutive annual gain in 2027 as $814 billion rally revives market optimism - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQbmdwdUE0QVQ2aWU1SWR1d05IN3RoejVDbFJIQ18zQWpaaU96cjlRejFTc1l4TTEwRGlEM0RabnVPWFRpVXBhcjI4VjNtNWM5YUROYkRUUjBVREV0ekcyeno3OXFJeGd6Sy14cXRTdVgzSjdxc1dmaUk5N3l4Uk85ME11dXFYUG9lT3Z6N2lQcEg0VUFEMjRSTGZheUlkNGdmTlZyM0Y2TnlNRWdNR09BU0hqajFhNG0zZV9GcGVKMExUVGtMbU1WbzA1QldTdFJLNEFNdEpjVXhYeHk1bWxVY0JYR19pZWtDcWZOeHEtMXZwRnpTbVh6cGpQTG5vd9IBgwJBVV95cUxPLWQxcHNSdUZGNzdpcjFRX1AtYVZFRUtvVFVaNUdvaXctemlwV1RhREhPN2pNUDl0V0liTWRndGtpMkhGaFh0YU1mV1V4RFBUQ1hUN1paYlA5SC1qLUlNNHFPQ3UyZVdueGVvRkNjOVBEVDcxRTdUSnhsaGdnTXBPUlpQUnlRaDluRFVQWHYwSUpPcjMzcjRQRVNFY0taMU9qaEpxRFExY2ZVUHNqZy13aE5uWlRmWDZ6aGFCajFSZ05Tb3BESzhDVE1IR090OFppUHlDdTlmb00xQW9iQm9lSG5OOXk0eDNQdjBZNlRObUNWQUZtVk5VVTh3WVNIX2tJX1Iw?oc=5",
+   "date": "Sun, 13 Dec 2026 13:08:06 GMT",
+   "vu_le": "2026-12-13T14:20:35.871574+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Nifty 50 vs Nikkei 225: Can Indian stock market replicate Japan's 12-year winning streak and deliver sustained gains? - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQZDc0TGdrci1yZ3AzWHJDODBUQW9JN3psWE5FUFBQZEx1NWJ2b2xFSncwV2dJeEViTk8zeTdjWVZ2em5mcE5IU2tUZ2NUWXlPYllaVDVjNmhEcERnTTNWaDE4NTVnRVZkamtFa0Nja0NnLVBRN0pQT0dqMDkxV0I4aGpwUzR3UW1HZ1Q3dzlfRXJaZkI5Y0thQ1hsU3BEb3JISl9UXzE2RVd4NC1fOVNRYkVuTVBKTG9HTmRpellrLThlWmxhalhZZm9VUi1XUERjaU9OQWRORGhhdXdGREE1YUZqZmdtdGViWFF1eFIwLU04RjVqOUtscTdrcEhjZS1kMlUtM2Z6bHU3Qml1bWNYZVp30gGXAkFVX3lxTE9yUUhVbFlUZE50TGQ5RnFWWm12OTYtTW5qWV84Z0R4bGpsWGZBTFVLR3hYbmhfLTBibllBM3FpU0Z2RTJqeXRsUHdVMjF6YlUxNWNhUHV2QkxBYXV1SkFTYTFiNXBnMV9rQ2Nqa1AwaEwwTUZIa1hUMzBIMTM1aGlTSE1KUVQxZVU3aFdBRGNMbmU3aTdiTHVoZnE4NzZXMlVqQTZkYkhvOWRhZzhrSDMtUWhWa3RjQXdhdVBTZEprbmlQNGZTTTNfRGVlWjBVMkMwU0I3THpjT1U0X1lVci1lU19qR053elBCM1BaY0NwZkVKNlJ6NE40OFNFMW5WYUpLUkhoWW1PQUpUUWU0ZUZCaHJYZWZvVQ?oc=5",
+   "date": "Sun, 13 Dec 2026 12:02:35 GMT",
+   "vu_le": "2026-12-13T14:20:35.871574+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRURFMDdmVmtPclZWVVNyc0k2TzJhNTVMRFN2cjVyTFNOR0lWXy1XbFREeVNrdFM3ckg3eUhLYm12WWJ6U0RMc1pCS1VZQUZNbmFXb2lldnR5a09iZ0UzVWJHaF9UcnRNbVBxcm53YVFrWHpVdURwTFFfZ2xvVXAwRzdFQm9nU2xEYWRvaDV6ZGVjQ3ZFaTdEcEpQSDdXZDB4RHZF?oc=5",
+   "date": "Sun, 13 Dec 2026 10:25:00 GMT",
+   "vu_le": "2026-12-13T14:20:35.871574+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia - BeInCrypto",
@@ -6454,62 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRlhoUVpudUw2aTgtdW94WG1wdmFnVnFsTkNNMkhTZzFaSEFLd1plV0tjVUNpdDFVUVVMYVBIZzNqLU1tMkVtTnJZQ013UGlBcm50ZHp4bDMycll6UHFsVmRFb0hfTzRnd3FyNFBjZTFYQlJmVzdlSUVnQ21JV0lYMGx4ZDcxaUg0R0dlUmVxVC0tbEdoU0E?oc=5",
    "date": "Sat, 12 Dec 2026 13:13:15 GMT",
    "vu_le": "2026-12-13T01:30:36.195425+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPV2YwajN0TnIyNDBBNUlQdXNwaDJ1d0E1ZEp3N3V6aENkN2ZqeVBQajVVcmVtdTVMTllfenN6dXVjQzI5aVV1YkNiOXp4Tzh1YWw2WUpmVFlzbnAwZVlSbEtSUDdiVkRUVmhRZnE2cTEya0s0UGM0Zi1VYTlEOFVPQTU1MTlGR0hjd3B1TFhmbXJEc2l5M0ROc1BzQzRuNjZuWE1JbmRxLVBSVE9KODNXUFJtMzluTGlzRTBCWC0wSUppZXVtQlRUb3RwbVM5MHNlS1F1LXJhNkdtTmozTTFnVlBXMlFBR3BIYTV5QXVWZw?oc=5",
-   "date": "Sun, 13 Dec 2026 01:07:04 GMT",
-   "vu_le": "2026-12-13T01:30:36.195425+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic : entrée prévue au Nasdaq-100 le 21 décembre - NeoTeo",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTXN0NVVwdlJES0FlQk9jRzFqeUc1NS0yTW5kVzBmQ1BZYThvQUFkSHFWT1lRWUpEdU9QVXJ0NnRsWEdzYnJ5SVhmUmgtOUpIQlF2d2JxMU1fR1lWdThPdF9Rd21IeE9YbU1jcW5oTEdHckJSVElkQ2IzaERESFZyX29rTkw4YXpJU3otOUJIb1R1R0xfeWNnSUMxcw?oc=5",
-   "date": "Sun, 13 Dec 2026 01:06:33 GMT",
-   "vu_le": "2026-12-13T01:20:42.091588+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Barclays’ $300 Target Says Credo’s 71% Selloff Went Too Far - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZzEtaWdaWjJuVElOdkcxZmdobDNUUFBzeVZROGdEOWtQZkZpbE15SEFBZ3Q4d2xZSzlsYUpFTFlfTWlGRUQzUkd4OERwc3BVSVgyb2dBd08tcFlQUUNvemxvUE1TOWxHM3l6Szh6d0dnZ1pFZFlKeWszc1lKQ0FmRWRKakRNY0xxZER3NFMzTkgxa2JWV1VnclI5VQ?oc=5",
-   "date": "Sat, 12 Dec 2026 15:51:08 GMT",
-   "vu_le": "2026-12-13T01:20:42.091588+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Agenda du jour - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYTE4clk1STJVREk0cDJhMXlLWEM4M2pkS2kzQ2lVUEpocVYzOWNGS1gydjJHemstNk82STItTE5FRnBjUkp4RnhUTmNsZHJCLWpBZ3RBNGhpUUdKYUNMQ1NEQUR5Y0xPZGRHbF9DS0ZrbEJGWWIxZnhYZlRjd1FQa3hpdm85eUxQOS1MeGlKVnppSG1OT0F4ak9QMFB5b0VPWTV0ZFQyUTdBaW9yTXk5ZkFjTWxLckVzNWhKdQ?oc=5",
-   "date": "Sat, 12 Dec 2026 21:34:29 GMT",
-   "vu_le": "2026-12-13T01:10:35.068933+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Editorial | Drug regulation milestone advances Hong Kong’s hi-tech growth - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWlM1VmZrQnBjNE02LVNmSFRLdUJNOUN5LUdrSFg1TGxDTU9sV3lpcTZSZjd3NXd1R3RIVU5ZZHJpa3FBWG00QWRoMXBPUlZuRXNQWDd3eWJkcF83dUNqaUFsS0Z2VGo0b1NfQXRYRUpBck1ZX2hlTUpLNnFmYWNjWEZYZzVyeVFreU8xQVNVVi1oTlg5X0kxcTFYM0RCYTdIWmlFUkloU1pGZkFYX1FKblNKQdIBswFBVV95cUxQWlM1VmZrQnBjNE02LVNmSFRLdUJNOUN5LUdrSFg1TGxDTU9sV3lpcTZSZjd3NXd1R3RIVU5ZZHJpa3FBWG00QWRoMXBPUlZuRXNQWDd3eWJkcF83dUNqaUFsS0Z2VGo0b1NfQXRYRUpBck1ZX2hlTUpLNnFmYWNjWEZYZzVyeVFreU8xQVNVVi1oTlg5X0kxcTFYM0RCYTdIWmlFUkloU1pGZkFYX1FKblNKQQ?oc=5",
-   "date": "Sat, 12 Dec 2026 23:15:11 GMT",
-   "vu_le": "2026-12-13T01:10:35.068933+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 12, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMm5lWU9Ea1M4b0ZLM1RQczBpc3hLbDh1WDhEd0hvUmJPdjU3YVFRZlBJcnoyd1FXbHNTTmc4SmRORlkwTU5NM1Q5MlkzT1N1VU5KaEloUUFsR0lZWkFkcURTSG84d3Vib21GTXlrWnZtcWNsSHU4SHBjMXkxUlhkLTFDcTN2QTkwSlZfWDJsZWQtMHA3R0Ztb3pLY0l0bkd5alhydTdLOXFzbXNfZGc?oc=5",
-   "date": "Sun, 13 Dec 2026 01:03:57 GMT",
-   "vu_le": "2026-12-13T01:10:35.068933+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 12, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOenppeUUyR1hWeWlwWG9reUlXTnVxaC1wV1FDTERZTGFVX2VEd1lQUDVGTWJnWkk5U3FBV096aDhQWmwtVUtNVmhjeWZMYnhQdG1wdVJrWmh4QXJFTlZTNHBNSG02U2FlWkJkOVZta3JCbUEzRGhIZGNfdHZVR0dSR20wQmdjYkRHSlRUZnU4UWxxd0lKdGxZeGJ0WEVVbzBaVWlVVC1uYjBkRjhDR2c?oc=5",
-   "date": "Sun, 13 Dec 2026 01:08:19 GMT",
-   "vu_le": "2026-12-13T01:10:35.068933+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me. - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RdDc0Vnl3YkNuanpzall1X2FRMXhDU1hUM0FUVnFMUWEta29XZEl3Z0RjQ2dCWGxvZWlyQlZJX04zeFl0REpWeGRMUFJkcng4THAzbHkyZDBxTXNlWXNfWUQ1cG84Mk1TdXFtdFFkQm1kaW1ldGVvcC1Rc1dGZw?oc=5",
-   "date": "Sat, 12 Dec 2026 13:31:02 GMT",
-   "vu_le": "2026-12-13T01:04:22.863026+00:00"
   }
  ],
  "erreurs": []
