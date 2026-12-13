@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3730.06 USD, jour 1.29 %, mois -7.5 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.5 USD, jour -5.63 %, mois -8.15 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07828 USD, jour 0.18 %, mois -2.76 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44439.5 EUR, jour 0.58 %, mois -31.25 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44441.85 EUR, jour 0.59 %, mois -31.25 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -314,6 +314,10 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy? - TIKR.com
+- [Banques centrales et taux] Les experts prévoient des surprises sur le prix de l'or pour la semaine du 14 au 18 décembre - Laodong.vn
+- [Chine et Asie] Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right? - Yahoo Finance
+- [Crypto] Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - Nasdaq
 - [Anthropic] OpenAI targets IPO in 2027 - jawlah.co
 - [Anthropic (FR)] Forum SpaceX (SPCX) | Commentaires et discussions sur l'action Space Exploration Technologies Corp - Investing.com France
 - [Bourse de Paris et Europe] "On ne fera pas notre quota" : les producteurs de lait en souffrance après un été caniculaire - Bourse Direct
@@ -460,7 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] 1 Reason to Buy Nike Stock Before the New Year - Yahoo Finance
 - [Crypto] Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority' - The Block
 - [Crypto] These investors didn’t blink when their retirement accounts fell 30% - MarketWatch
-- [Crypto] Strategy's 853,000 Bitcoins Are Worth 37% Less Than What It Paid for Them - Yahoo Finance
-- [Anthropic (FR)] Wall Street termine en ordre dispersé - Les Echos
-- [Marchés mondiaux] SCHD Is Up 33% in 2026. Here's Where Wall Street Analysts Think It's Going in 2027. - The Globe and Mail
-- [Bourse de Paris et Europe] La présidentielle, une élection toujours compliquée pour les Ecologistes - Bourse Direct

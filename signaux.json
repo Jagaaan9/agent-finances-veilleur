@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-13T02:10:41.324275+00:00",
+ "mis_a_jour": "2026-12-13T02:20:36.460834+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44439.5,
+   "prix": 44441.85,
    "devise": "EUR",
-   "jour_pct": 0.58,
+   "jour_pct": 0.59,
    "mois_pct": -31.25,
-   "volume": 4.26982713,
+   "volume": 4.36515024,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3712,6 +3712,34 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Trump: “The Fed Is Killing the Market.” Eight of America’s Biggest Banks Are Now in a Bear Market. Time to Buy? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbjYtSW1PODNXT3VxOVcxR0poZzA1WWlnNjN3RU43V1pqRFFBVHFhZEhlTjFyU0R5SXdoc2VkZWZzUFBzZkJMR0hrNjBpYjdQTmlKZmlFbUcydUduSnlVak53aXNGTzdZMjlGMFh4eHhoVjdfYjN1WnFFUm9zdjc2ZVJ3cU9zaVptYUN2MVZXRWlWZE9jT3IwYzY4enZvNWxjMjJIcTI2OTNBQnNfWUkwRnV3a014bTY1VGNYOEc5X2lLa01ENGttdnplM28wdw?oc=5",
+   "date": "Sat, 12 Dec 2026 18:16:52 GMT",
+   "vu_le": "2026-12-13T02:20:36.460834+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les experts prévoient des surprises sur le prix de l'or pour la semaine du 14 au 18 décembre - Laodong.vn",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV2NOd3F2dXVLeGtTQmhZX0p5SXY3ckVHd2lGTjdJeEE3WDFBOVpQTGliRnlSUVNKMTJKV0RnRkdfZkJkY3JuWFRJcXBqamxZZ2szNkg0VllfMDRyZTNBZ0VIeXdVVzZmZ2hBcVMtb0hXZk9lVTRwYnVyOW0xUXo5R0NWYjdrajhFUkR3MDdmcWQ3dU51OGFoVWhHaHJzcTRR?oc=5",
+   "date": "Sat, 12 Dec 2026 03:32:33 GMT",
+   "vu_le": "2026-12-13T02:20:36.460834+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Opinion: Nvidia “Might Only Earn $1.25 a Share,” per George Noble. Wall Street Disagrees. Who’s Right? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX0FEa1lhUDU1Rmo5LVVaZ1FBUjh0ai1CNDQ0MURHLVlUX05NWDB3cXBkV0pkSEFmVmplWlFMTksyOGpMM2NIMk9HaWphYV90WHNPUUo1aTBUcWUtWUNHdm9ZOHNTNGlnbzNHNHlTQm5LMEVpR2FFS1BhNFpUUkVEQjBNV2R2dWY3aG5BdE9DOVo2bElrY2sxdWV1Zw?oc=5",
+   "date": "Sun, 13 Dec 2026 00:35:00 GMT",
+   "vu_le": "2026-12-13T02:20:36.460834+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclJ3R0dhQlp6X1V1c0IweFAxVGg0WjRNc2VKUUR5TW5yTEF3aEdGdk9IMHhvUVJGMzhsNVkzeGpnaTNwMUNVMU9TOVlXRHRPamM5UXkzS183RFdJNDdsRDVTZUZ1Z183T0l5RkJxTEZNZHBPLXZqVUdWRW1zQlBBMFFELU54cGh1dWNqY3ZLQXJKcjd0bnQ5cVhVSjNaYU52VWRjYUFDaUJEdEpw?oc=5",
+   "date": "Sun, 13 Dec 2026 01:05:00 GMT",
+   "vu_le": "2026-12-13T02:20:36.460834+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "OpenAI targets IPO in 2027 - jawlah.co",
    "lien": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5GcS1FdmJxZUYzSm1TdGhsc2FaakxiLTdBZG50UmN0QjZGZnpvb0E3Zm1wZ0hwOHUwbmktWEhSRQ?oc=5",
@@ -6482,34 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xU2VHZnMtMEhwb1hzeDVxUDBBLW9OMEtqVzFfMGc2VGo0ZExkVG1KV0lFWjZ0aWdEVUJiSEdQNmVSWk9wYzlKWnFrN0NZRXF0b3I3ODY2X3RWQ2VKeXhSNlRPendjdw?oc=5",
    "date": "Fri, 11 Dec 2026 15:29:09 GMT",
    "vu_le": "2026-12-12T14:00:41.448498+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "International Biotechnology Trust’s Apogee agrees to AbbVie buyout - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTmlpTTk5V3FxdmMycUYtQ25Gc3BpM0VKaTFFeGtsZ1dMMFlzYmU1XzkxZ1JxV0taZHRkQ1lLMVFfVmh6MUpOblZPV2s0bzZtMFpDaGhOMXR0ZjBnYW9TdjZoOG5Rek9na1JMQU5ndkt5R0hRUTNKM29pOGYxY0pqSUFZaGZNQU9DY3M2M0FtcFViWWE4U1JkODVzcDM?oc=5",
-   "date": "Fri, 11 Dec 2026 14:30:00 GMT",
-   "vu_le": "2026-12-12T14:00:41.448498+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Deere: Some Progress On Volumes, But Only For Patient Investors; Hold Maintained (NYSE:DE) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdU9DeGN6cDdkR1A0eW96LVNWd0lPSWFqVkdVcVFrckEzNm1XMHlmSkJaLTJXYzZPdmljRDVoYzg2SXpXSnpHRlhRbTdPNFNFcS1hVDloSGUzdE1oeFQ2eWJJQjkxNi1KNHlRaWkxa0dFRlJ2LUtnTnU2S2RFcGN0emRJTnB4T2hmeXRETUF0TVNsUWRzYUt6dndlM1FmdnFfT3dCRjFSRUdmS281WVo2SUQxV25JQXpJdVAyNGhDNFF4c2RzTjdEQmRMemlKRUdvRE5UNUcyU3piWkk?oc=5",
-   "date": "Sat, 12 Dec 2026 13:47:03 GMT",
-   "vu_le": "2026-12-12T14:00:41.448498+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPemVKcE1DSi1pYW94SjNLSDdtY1dEX2ZOUlFjMmhiRDB5Z1ZOak9SYVotV2hhM1NiOThrOVpRdHlJNVJGV3VIMzBhclB2VERxOF85dFhha1RuS2pOZTQ2MTFOTmZQS1BwMXNKTmhMcEFGUjNCMVZrZFpJc1RPc01sTHJ1RERhdzFuaDEyWTMyamRESWJiTUFMTUhBRGp4QU9CRl9MQjZLSzFrUG02YkVIYi1OelF0TXE5eDRucmNn?oc=5",
-   "date": "Sat, 12 Dec 2026 13:38:00 GMT",
-   "vu_le": "2026-12-12T13:50:36.201970+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "QNB : la BCE portera ses taux à 2,75 % en décembre, puis marquera une pause - Actualités et statistiques - IndexBox",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS0p0UFJxQUFMNm1iT1JfNTdlV29ZZXVlMTRTUUZQRWVmUXJlX2JQelNyUzlobk1JcmJiVmhnb3J0bXAzeF9ZOHdrUThhd2hvbXg1UUpXaTZtbmJETWdFdkwzRU5HaHp2UjlqNzkwRS1fWUdUNGZpZG9lWUplcFp4bkw3bnk4dVRwa0pwWXlzbGVGT3kzeTdmQzlxcW4?oc=5",
-   "date": "Sat, 12 Dec 2026 10:10:28 GMT",
-   "vu_le": "2026-12-12T13:40:35.914435+00:00"
   }
  ],
  "erreurs": []
