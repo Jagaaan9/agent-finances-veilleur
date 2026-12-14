@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-14T00:10:37.876932+00:00",
+ "mis_a_jour": "2026-12-14T00:20:35.552430+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -90,10 +90,10 @@
   {
    "nom": "Japan 225 Index",
    "symbole": "TVC:NI225",
-   "prix": 58735.18,
+   "prix": 58726.97,
    "devise": "JPY",
-   "jour_pct": 2.03,
-   "mois_pct": -4.06,
+   "jour_pct": 2.02,
+   "mois_pct": -4.08,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3742.05,
+   "prix": 3747.545,
    "devise": "USD",
-   "jour_pct": 0.32,
-   "mois_pct": -3.47,
+   "jour_pct": 0.47,
+   "mois_pct": -3.32,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 85.04,
+   "prix": 85.13,
    "devise": "USD",
-   "jour_pct": 0.64,
-   "mois_pct": -11.27,
+   "jour_pct": 0.75,
+   "mois_pct": -11.17,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.07832,
+   "prix": 1.07842,
    "devise": "USD",
-   "jour_pct": 0.0,
-   "mois_pct": -2.46,
-   "volume": 9654,
-   "volume_relatif": 0.04,
+   "jour_pct": 0.01,
+   "mois_pct": -2.45,
+   "volume": 10677,
+   "volume_relatif": 0.05,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44209.04,
+   "prix": 44403.58,
    "devise": "EUR",
-   "jour_pct": 0.09,
-   "mois_pct": -28.69,
-   "volume": 1.75000385,
+   "jour_pct": 0.53,
+   "mois_pct": -28.38,
+   "volume": 2.60149529,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -2291,20 +2291,6 @@
   ],
   "Japon : plus fortes hausses": [
    {
-    "symbole": "TSE:3133",
-    "nom": "Kaihan Co., Ltd.",
-    "prix": 40,
-    "devise": "JPY",
-    "jour_pct": 42.86,
-    "mois_pct": 29.03,
-    "volume": 11573200,
-    "volume_relatif": 10.32,
-    "capitalisation": 1948961884,
-    "per": null,
-    "bourse": "TSE",
-    "secteur": "Consumer Services"
-   },
-   {
     "symbole": "TSE:2216",
     "nom": "KANRO Co., Ltd.",
     "prix": 1450,
@@ -2317,20 +2303,6 @@
     "per": 20.9,
     "bourse": "TSE",
     "secteur": "Consumer Non-Durables"
-   },
-   {
-    "symbole": "TSE:215A",
-    "nom": "Timee, Inc.",
-    "prix": 1615,
-    "devise": "JPY",
-    "jour_pct": 22.81,
-    "mois_pct": 10.09,
-    "volume": 6844800,
-    "volume_relatif": 5.61,
-    "capitalisation": 132705854759.00002,
-    "per": null,
-    "bourse": "TSE",
-    "secteur": "Technology Services"
    },
    {
     "symbole": "TSE:4438",
@@ -2347,34 +2319,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "TSE:4598",
-    "nom": "Delta-Fly Pharma, Inc.",
-    "prix": 121,
-    "devise": "JPY",
-    "jour_pct": 21,
-    "mois_pct": 92.06,
-    "volume": 32384800,
-    "volume_relatif": 4.81,
-    "capitalisation": 2285480309,
-    "per": null,
-    "bourse": "TSE",
-    "secteur": "Health Technology"
-   },
-   {
-    "symbole": "TSE:4582",
-    "nom": "Symbio Pharmaceuticals Limited",
-    "prix": 123,
-    "devise": "JPY",
-    "jour_pct": 20.59,
-    "mois_pct": 127.78,
-    "volume": 45590700,
-    "volume_relatif": 1.36,
-    "capitalisation": 13072114929,
-    "per": null,
-    "bourse": "TSE",
-    "secteur": "Health Technology"
-   },
-   {
     "symbole": "TSE:657A",
     "nom": "HiJoJo Partners Inc.",
     "prix": 659,
@@ -2387,20 +2331,6 @@
     "per": null,
     "bourse": "TSE",
     "secteur": "Finance"
-   },
-   {
-    "symbole": "TSE:5255",
-    "nom": "Monstarlab Inc.",
-    "prix": 89,
-    "devise": "JPY",
-    "jour_pct": 14.1,
-    "mois_pct": 48.33,
-    "volume": 15901300,
-    "volume_relatif": 4.53,
-    "capitalisation": 5043279144,
-    "per": null,
-    "bourse": "TSE",
-    "secteur": "Technology Services"
    },
    {
     "symbole": "TSE:1433",
@@ -2429,23 +2359,79 @@
     "per": null,
     "bourse": "TSE",
     "secteur": "Technology Services"
-   }
-  ],
-  "Japon : plus fortes baisses": [
+   },
    {
-    "symbole": "TSE:4370",
-    "nom": "Mobilus Corporation",
-    "prix": 270,
+    "symbole": "TSE:669A",
+    "nom": "M&A Loyal Advisory Co.,Ltd.",
+    "prix": 252,
     "devise": "JPY",
-    "jour_pct": -22.86,
-    "mois_pct": 0.75,
-    "volume": 1371300,
-    "volume_relatif": 31.0,
-    "capitalisation": 2148761296,
+    "jour_pct": 6.33,
+    "mois_pct": -8.03,
+    "volume": 2573300,
+    "volume_relatif": null,
+    "capitalisation": 7927650181,
     "per": null,
+    "bourse": "TSE",
+    "secteur": "Finance"
+   },
+   {
+    "symbole": "TSE:186A",
+    "nom": "Astroscale Holdings Inc.",
+    "prix": 894,
+    "devise": "JPY",
+    "jour_pct": 4.44,
+    "mois_pct": -12.78,
+    "volume": 227000,
+    "volume_relatif": 0.11,
+    "capitalisation": 122421361725,
+    "per": null,
+    "bourse": "TSE",
+    "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "TSE:350A",
+    "nom": "DIGITAL GRID Corporation",
+    "prix": 474,
+    "devise": "JPY",
+    "jour_pct": 4.41,
+    "mois_pct": -11.57,
+    "volume": 870200,
+    "volume_relatif": 2.16,
+    "capitalisation": 19227436188,
+    "per": 11.2,
     "bourse": "TSE",
     "secteur": "Technology Services"
    },
+   {
+    "symbole": "TSE:7777",
+    "nom": "3-D Matrix, Ltd.",
+    "prix": 359,
+    "devise": "JPY",
+    "jour_pct": 3.76,
+    "mois_pct": 13.25,
+    "volume": 349100,
+    "volume_relatif": 0.15,
+    "capitalisation": 39935357300,
+    "per": 19.0,
+    "bourse": "TSE",
+    "secteur": "Health Technology"
+   },
+   {
+    "symbole": "TSE:290A",
+    "nom": "Synspective Inc.",
+    "prix": 749,
+    "devise": "JPY",
+    "jour_pct": 3.03,
+    "mois_pct": -40.56,
+    "volume": 2166500,
+    "volume_relatif": 1.08,
+    "capitalisation": 97876668045,
+    "per": null,
+    "bourse": "TSE",
+    "secteur": "Electronic Technology"
+   }
+  ],
+  "Japon : plus fortes baisses": [
    {
     "symbole": "TSE:2991",
     "nom": "Landnet Co., Ltd.",
@@ -2489,48 +2475,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "TSE:5132",
-    "nom": "pluszero,Inc.",
-    "prix": 1011,
-    "devise": "JPY",
-    "jour_pct": -14.03,
-    "mois_pct": -41.93,
-    "volume": 640000,
-    "volume_relatif": 8.22,
-    "capitalisation": 9290444973,
-    "per": 18.0,
-    "bourse": "TSE",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "TSE:9556",
-    "nom": "INTLOOP, Inc.",
-    "prix": 1529,
-    "devise": "JPY",
-    "jour_pct": -14.0,
-    "mois_pct": -14.58,
-    "volume": 368700,
-    "volume_relatif": 4.98,
-    "capitalisation": 16742974635.999998,
-    "per": 31.1,
-    "bourse": "TSE",
-    "secteur": "Commercial Services"
-   },
-   {
-    "symbole": "TSE:3563",
-    "nom": "FOOD & LIFE COMPANIES LTD.",
-    "prix": 5055,
-    "devise": "JPY",
-    "jour_pct": -13.49,
-    "mois_pct": -11.78,
-    "volume": 9205400,
-    "volume_relatif": 2.54,
-    "capitalisation": 1327661088898,
-    "per": 32.8,
-    "bourse": "TSE",
-    "secteur": "Consumer Services"
-   },
-   {
     "symbole": "TSE:4840",
     "nom": "TriIs Incorporated",
     "prix": 753,
@@ -2545,48 +2489,104 @@
     "secteur": "Commercial Services"
    },
    {
-    "symbole": "TSE:2983",
-    "nom": "Arr Planner Co., Ltd.",
-    "prix": 1156,
+    "symbole": "TSE:8918",
+    "nom": "LAND Co., Ltd.",
+    "prix": 8,
     "devise": "JPY",
-    "jour_pct": -13.08,
-    "mois_pct": -22.68,
-    "volume": 250000,
-    "volume_relatif": 6.91,
-    "capitalisation": 14362478189,
-    "per": 4.0,
+    "jour_pct": -11.11,
+    "mois_pct": -11.11,
+    "volume": 75161500,
+    "volume_relatif": 0.45,
+    "capitalisation": 13840946411,
+    "per": 10.5,
     "bourse": "TSE",
-    "secteur": "Consumer Durables"
+    "secteur": "Finance"
    },
    {
-    "symbole": "TSE:4441",
-    "nom": "Tobila Systems, Inc.",
-    "prix": 1350,
+    "symbole": "TSE:4004",
+    "nom": "Resonac Holdings Corporation",
+    "prix": 12835,
     "devise": "JPY",
-    "jour_pct": -12.85,
-    "mois_pct": -8.85,
-    "volume": 109200,
-    "volume_relatif": 4.31,
-    "capitalisation": 16433107915,
-    "per": 20.7,
+    "jour_pct": -9.87,
+    "mois_pct": 6.96,
+    "volume": 3980400,
+    "volume_relatif": 0.95,
+    "capitalisation": 2677096967773,
+    "per": 21.6,
+    "bourse": "TSE",
+    "secteur": "Process Industries"
+   },
+   {
+    "symbole": "TSE:3858",
+    "nom": "Ubiquitous AI Corporation",
+    "prix": 619,
+    "devise": "JPY",
+    "jour_pct": -9.64,
+    "mois_pct": 15.7,
+    "volume": 13876700,
+    "volume_relatif": 2.23,
+    "capitalisation": 7164335051,
+    "per": null,
+    "bourse": "TSE",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "TSE:4475",
+    "nom": "HENNGE K.K.",
+    "prix": 2984,
+    "devise": "JPY",
+    "jour_pct": -9.44,
+    "mois_pct": 14.77,
+    "volume": 1356600,
+    "volume_relatif": 0.83,
+    "capitalisation": 111939198456,
+    "per": 52.4,
+    "bourse": "TSE",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "TSE:150A",
+    "nom": "JSH Co.,Ltd.",
+    "prix": 683,
+    "devise": "JPY",
+    "jour_pct": -9.3,
+    "mois_pct": 10.34,
+    "volume": 145200,
+    "volume_relatif": 2.53,
+    "capitalisation": 4266573319,
+    "per": 38.2,
+    "bourse": "TSE",
+    "secteur": "Commercial Services"
+   },
+   {
+    "symbole": "TSE:446A",
+    "nom": "Northsand,Inc.",
+    "prix": 2887,
+    "devise": "JPY",
+    "jour_pct": -8.78,
+    "mois_pct": 16.55,
+    "volume": 1242400,
+    "volume_relatif": 0.81,
+    "capitalisation": 218385000000,
+    "per": 38.6,
     "bourse": "TSE",
     "secteur": "Technology Services"
    }
   ],
   "Japon : volumes anormaux": [
    {
-    "symbole": "TSE:5945",
-    "nom": "Tenryu Saw Manufacturing Co., Ltd.",
-    "prix": 2160,
+    "symbole": "TSE:1770",
+    "nom": "Fujita Engineering Co., Ltd.",
+    "prix": 2181,
     "devise": "JPY",
-    "jour_pct": -5.1,
-    "mois_pct": -6.45,
-    "volume": 175800,
-    "volume_relatif": 156.96,
-    "capitalisation": 23218127655,
-    "per": 25.4,
+    "jour_pct": 0.74,
+    "mois_pct": 11.39,
+    "volume": 251600,
+    "volume_relatif": 60.92,
+    "capitalisation": 19875130196,
+    "per": 8.4,
     "bourse": "TSE",
-    "secteur": "Consumer Durables"
+    "secteur": "Industrial Services"
    },
    {
     "symbole": "TSE:4438",
@@ -2598,20 +2598,6 @@
     "volume": 1298200,
     "volume_relatif": 54.96,
     "capitalisation": 2407025671,
-    "per": null,
-    "bourse": "TSE",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "TSE:4370",
-    "nom": "Mobilus Corporation",
-    "prix": 270,
-    "devise": "JPY",
-    "jour_pct": -22.86,
-    "mois_pct": 0.75,
-    "volume": 1371300,
-    "volume_relatif": 31.0,
-    "capitalisation": 2148761296,
     "per": null,
     "bourse": "TSE",
     "secteur": "Technology Services"
@@ -2673,44 +2659,58 @@
     "secteur": "Finance"
    },
    {
-    "symbole": "TSE:9399",
-    "nom": "Beat Holdings Ltd.",
-    "prix": 7,
+    "symbole": "TSE:340A",
+    "nom": "zig-zag,Inc.",
+    "prix": 220,
     "devise": "JPY",
-    "jour_pct": -12.5,
-    "mois_pct": -22.22,
-    "volume": 4495868,
-    "volume_relatif": 12.21,
-    "capitalisation": 1466684448,
+    "jour_pct": -1.79,
+    "mois_pct": -13.39,
+    "volume": 112500,
+    "volume_relatif": 10.26,
+    "capitalisation": 1712126245,
+    "per": 8.0,
+    "bourse": "TSE",
+    "secteur": "Consumer Durables"
+   },
+   {
+    "symbole": "TSE:4088",
+    "nom": "Air Water Inc.",
+    "prix": 2771,
+    "devise": "JPY",
+    "jour_pct": -14.48,
+    "mois_pct": -2.26,
+    "volume": 2608600,
+    "volume_relatif": 5.42,
+    "capitalisation": 732777000732,
+    "per": null,
+    "bourse": "TSE",
+    "secteur": "Process Industries"
+   },
+   {
+    "symbole": "TSE:3903",
+    "nom": "gumi, Inc.",
+    "prix": 116,
+    "devise": "JPY",
+    "jour_pct": -1.69,
+    "mois_pct": -20.55,
+    "volume": 3028700,
+    "volume_relatif": 4.56,
+    "capitalisation": 6360322166,
     "per": null,
     "bourse": "TSE",
     "secteur": "Technology Services"
    },
    {
-    "symbole": "TSE:2375",
-    "nom": "GiG Works, Inc.",
-    "prix": 194,
+    "symbole": "TSE:3193",
+    "nom": "Eternal Hospitality Group Co.,Ltd.",
+    "prix": 1240,
     "devise": "JPY",
-    "jour_pct": 1.04,
-    "mois_pct": 7.78,
-    "volume": 377000,
-    "volume_relatif": 11.33,
-    "capitalisation": 3939741943,
-    "per": 21.1,
-    "bourse": "TSE",
-    "secteur": "Commercial Services"
-   },
-   {
-    "symbole": "TSE:3358",
-    "nom": "Trailhead Global Holdings,Inc",
-    "prix": 86,
-    "devise": "JPY",
-    "jour_pct": -4.44,
-    "mois_pct": 4.88,
-    "volume": 761100,
-    "volume_relatif": 10.68,
-    "capitalisation": 3356178017,
-    "per": 36.5,
+    "jour_pct": -5.27,
+    "mois_pct": -6.63,
+    "volume": 346600,
+    "volume_relatif": 3.73,
+    "capitalisation": 30381674084,
+    "per": 21.7,
     "bourse": "TSE",
     "secteur": "Consumer Services"
    }
@@ -3711,6 +3711,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le cours de l'or SJC chute à 136 millions de VND/once, le marché attend une tendance haussière après la vague de ventes. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNckVYNEV3TnNvblRGZ1VDXzBzejVFT1BnaW04S282NWswLXdwTGRLblR3QVEtTmdOMXgtLVpGSTdqVkZ0TzF6N1BsVmdEUUhMQ1UybThCU3ZISmVjYm5XR3BBZ3JaUTZodjBEQWJZUXBRM2hac1otSDRZRHBNN2ltdlpnTDBuYlFxVmY4ZnhOOGlzMkJoa3NYT0EwNHQ1Ykpr?oc=5",
+   "date": "Mon, 14 Dec 2026 00:13:24 GMT",
+   "vu_le": "2026-12-14T00:20:35.552430+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Sandboxed AI Agents Discover GPU Side Channels For Communication - Semiconductor Engineering",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQjl2SFRqSUEyZGtRbDR5UFo5NWhsS2lTNE5HMlI5cG9ZOFA1SXg4QTJLOTZLb19qaUYzN3l5Z0ZTampjdnVWVnJ4cm04Ykt0ZVE0dWRNTWV6MTkwclNjTXhZcXlZZ1BIRUE3S1RMNS0wRy1JUzk4bWZCR1dUU3BBUFhVcHdyT3F5SWxvMzV1ZkRBS3BiaWowSg?oc=5",
+   "date": "Mon, 14 Dec 2026 00:17:49 GMT",
+   "vu_le": "2026-12-14T00:20:35.552430+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Is Broadcom Stock a Buy Right Now? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10OHJia1NYenpPa1Y2VVlPeVVEcXppYkJnZ3d1Q3NUalVweW1HQzNRc21NYVNULTkzZ3paM0hyc3pXaFN5WDVWY25vaGF6TEQ4UjR3NFdFdzM4TFlrWlI4dWtNeU1MTjhQREptUQ?oc=5",
+   "date": "Sun, 13 Dec 2026 16:52:00 GMT",
+   "vu_le": "2026-12-14T00:20:35.552430+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "GoPro Vote on Sale Hinges on Nicholas Woodman - Fstoppers",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRnE0MUFCb3lheWI0TFZ3UkREV21lTWs1bFhnNXdNcVJtZ1RzR3BrYVlic1ZVakhncmxuX0l1bEhlSHRfb3NVNTVkYlFyeXBQY3pwa09YVHBOLS1vbmFFQ0gxYmRqWGVkVFlNcWVaTmNrbHdpQjFIUlRaYURpLUZ5X0t1RXhaRllTN3J3cV9COHNaN0QwTTBfWnFDdHJGeXhOb0ZJOV9kUXBQa00?oc=5",
+   "date": "Sun, 13 Dec 2026 23:18:30 GMT",
+   "vu_le": "2026-12-14T00:20:35.552430+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Iridex CFO buys $3,468 in company stock By Investing.com - Investing.com Canada",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWEtpd0xYQlRadjNZWHZRQzB5aUxKWmdkRnJ5bmpHTWUwbGw0RnFBdm10VmtpdXg2cnVjdU1XaXJmRzUwTXlDTS1BbnQ5SGhHQ1RlcjROMm5ualBmTFJrV2hrQ0h6MFpRbU55Z2hsWHhSNU1kSHlab0VUSjNPNU02UEVvbFBqa2Rtczl5dUd5LUJRNEZrdi1DNy0xM0dGYWs?oc=5",
+   "date": "Sun, 13 Dec 2026 23:33:57 GMT",
+   "vu_le": "2026-12-14T00:20:35.552430+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Western Digital stock drops 12% as AI memory trade unwinds - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzRpTTFBN09NS3ktbmliSm9ROGM3eDNTdjdrSmdOSEY1TThCdFBTbkJUcTNCREpjN1ZwQlRObEgtU1JPcFNpdnljQVpLcWI2ODZvazh0MjFnYXlfNDlGTndIZjVvNThzOFhSUkxQNlJUNUFIclhEbk91MFE4dXl2b3k4YzVnT2cxcmY2YXVRTHlPRXRfSXNpX1RoNmJMNFBMVGpEU1RtMGpxZnBHY3ZkZFJqaGlvbTlGOFE?oc=5",
+   "date": "Sun, 13 Dec 2026 09:57:05 GMT",
+   "vu_le": "2026-12-14T00:20:35.552430+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "A Sage (LSE:SGE) Executive Sold £2.8m. What Do They Still Hold? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ3NqUDFXUHQzVWJtTm56ZU4wUlVLZF9QM3RqWXRWZkJzV3Y0Q0o5Q3ZwV05abmlwb2JNWkFjdHpIenF5UlhobVlnSEg4elVEVU5NWkdudVJxLTZHYXlKN0dmckpLUEl5MXNoeWFGVWpoU2dhRWFkUnZ4Tk51eG55TVdqQzlMNDI3QXEwQnR2cWtjYjBsTDljOHV2Nkw3T3NFWGh6QTRsZ185Mlp5ZU0wbWZjMmJiTWE5QWNEMFJfVEpHVV81NExv0gHMAUFVX3lxTE02emxxVjd3cHA3QTBBS2x2RVJ5enNrYmZsR1FxdTd2cGRCRE5sMGs2MlRYamtucDlndjh1LVB6T2NYMTMwbFktdmRIYVdRQVhST09yajZiV01DN0o1aGU2eUZaUUx6OG5QcFRoQUxpeXdReVZScEJuem1UeS13S1lRaUdGOERJVG5ZZ2xkbVBrRlhoSGZyalV4cUg4THFOcVBFV1NZdXpPLU9JUDlJUVpPdENaY0ZORnp2NWwxdXh4a1pobXgySnFyWGhzdw?oc=5",
+   "date": "Sun, 13 Dec 2026 06:15:14 GMT",
+   "vu_le": "2026-12-14T00:20:35.552430+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Emerging markets set for broader earnings growth in 2027 as investors look beyond tech - AdviserVoice",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWFmaDFkUGNnanZNdkphaFc0ZHNxbVFCdG9aS1ZoenV5Z2VXWFJtaGFYUGdvOFo3OTJpVGhOWVVBeDdHTEtReG9La3g2ZVQzVEZIZUdoVW9qYUxMNTVSRFhkOGpxQVgtYjJFbWRPRzg3YUo0dW1hbV9mekhrSVFSLWVUbF9PYVNmVjFncU11elc2Y2w0MXRxLVFPdG1CV3hnWm1jNHhtNFZ4cHFBV3IwZ29hVUlhMkFBOWpRbjh0RzdqV2lkbUE?oc=5",
+   "date": "Sun, 13 Dec 2026 20:34:29 GMT",
+   "vu_le": "2026-12-14T00:20:35.552430+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "How Fed Rate Hike Hit Indian IT, Banks, Realty, Metals - HDFC Sky",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNS1dzYkpUV3pOaTExbGlpMk9vWDFCUGF6X3lSS0NIN0dTaHFNblBCMXEtSmpRelg1VVFNWS0wNmlpZ3V1WDdSQ0NQajctdlZrQ0N6bmVKekNSMEZQLW5vRndhZ09kY1ZMbDlXbkRwanU0eVFDcFNBXzdwampXMlBhVll2SjFaYzNr?oc=5",
+   "date": "Sun, 13 Dec 2026 10:00:22 GMT",
+   "vu_le": "2026-12-14T00:20:35.552430+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally - Cryptonews.net",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KZTREOHRaSGVJbjJQZHZ0dFRtTEVPMVF6MVMwcERpenNTZE51XzdGbDBkT2ItZ3pKU3k4UkQ4dE9zZkt0RThuTjFYYjg2X3gzdk80c0UtVVpZS1E?oc=5",
+   "date": "Sun, 13 Dec 2026 23:52:23 GMT",
+   "vu_le": "2026-12-14T00:20:35.552430+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "AI Spending, Triple Withing and Other Key Things to Watch this Week - Yahoo Finance",
@@ -6440,76 +6510,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZUFQeGZwMkl1ZnRnT2pCQm50UGx5eG05SlplMHhpVzdDaU1qbHpNV2MxZkUyWVFHUmRtNGtEbGFCRkFTOFd1UjhlMVVlNjlLaUtUQ3VsR2JvMmc2X1ZMLVdjeF8xa0UtQXJjR1JhdWdTZTRzNG9iMFZwTWhraDczbTJaOFRxcGxiOS1jUktzbGs2TFFCLU1ZcUFuRWt0Z1NsVHZ1QlJPN3NxSXNiSm5JRWl3?oc=5",
    "date": "Sun, 13 Dec 2026 08:33:32 GMT",
    "vu_le": "2026-12-13T12:00:36.966330+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "US futures head lower as markets weigh Fed rate hike and more increases to come - The Jerusalem Post",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU2k3aldnYXhtNElQOVI3UWx2SUtucWUzcWRIMllTZ0Q0VG1jNDJXX3dDUF9OLXBhcUFkZXUycUYwczU3ZExzQ0NXSlZoQkRYLUowUlp5WmoybFNteWhsNHM3eTViakJFTjZZQktkaTVLa2NjdFF1VnRScTlDdEs4M05TMUpESGM?oc=5",
-   "date": "Sun, 13 Dec 2026 09:20:19 GMT",
-   "vu_le": "2026-12-13T12:00:36.966330+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Canada, India clinch trade deal with farm tariff concessions, investment pledges - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTlhDRW9OWW82S3hTcDdfWXlvcHVBVktvYnR3UmtnS0pIOGRlSlRXUkpUZEJSOS1pQXJ0cWhyTmhYcHNLQkg5eEJ4SHBDcURfakNHUWlpUUU4ZkhVOWltUzMxTU9PZ2dfaEVoNkUzdUNxdGVtdVY5am9kQVFXVTZlUDJYMTJoSlZJZS1iUnZhOHVaT1dfTmlRbVRNNXVlQ3N0X3Jxa2gzZkx3UzJ3cE5mSHdYajV2ZEVTR3NOS3lsQVhEQnBabVljV2otTQ?oc=5",
-   "date": "Sun, 13 Dec 2026 08:16:00 GMT",
-   "vu_le": "2026-12-13T12:00:36.966330+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 13, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOEdNcDdydG5WVzRJVG1GZDJIRGhUaEtGNGU1NDJjUjRST3VHc2RWdUVCelFYV2tWVE5kcmtKV2xOWGI2SDUxaW45c0duenpBZHNsR2tHX3FzMnE3Vm44X3VTSjYzOTgwcTBlWHdMdEFmMzIyWUVyZTdqSm1OOGRVUWZfeHZkQUczN3h5NFZqTGl0YS14aV9aemhONU9jS3g1bnpCOVVLU2l1MTFpbzYwMktkRVk?oc=5",
-   "date": "Sun, 13 Dec 2026 10:03:24 GMT",
-   "vu_le": "2026-12-13T12:00:36.966330+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Serbie entre en deuil national après l'explosion meurtrière - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQ1RkcHN5MGdXWF9zUkVWMExNNVJwQUZMaHVZZ3pkQXJsWGJvam1Ba0s3cll2VUpWT3doMWJiRFhtZEg2ZldkVGVpUzhueTF3VlI4RHlRTmtpclFkamRhc1I1YjY1dDhsbkZUaFVHYlRtVERJeWktdFhyczRVQ0VBVV9DelNfcG5HV3ozQk5IMC1lcER4MkF1S283YjFYVjdJMjV3UWR1eUZoZmh1aTdWY1Ywb2hhdE0xTzNySzVkSU9WeklCdWRYaTB6dVF6SnBzNF9jdmgtNjRfNV83UUF6c0d6ZVpsSGlhamp3WWJoUERZVUk?oc=5",
-   "date": "Sun, 13 Dec 2026 10:28:00 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Présidentielle : après \"L'Heure de vérité\", Lisnard compte ses troupes à Lyon - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTUdSczZwQ1ZWYjRGdFFDcU1uVzlhQUJMdUlHTndFX0tOYk94a0tNYV9KUE5yR0J1QmRoWjJucTBwbk9EbkhUcmExa3VaSTFlUW9VYU1FemxOSGZMXzdWbU1nRkx0RWNKdGc5ZEc2LWpHbFFldjdPWDBsUUhLWE1VVmF4Z0MzTVJ3TnhMcHBzZ2dnLVZRV1VuNGliUVhuZlExYU9wSjkyTjEzMmtGNEpiLTdQWDlscEpuN3kweTA5eUttaXBxeWUtOC1XcVc4X3oyN0ZfbXlDR1l5UXZ4T2pEa0JiWFQ1WlpPa1dUazVDeTBxakdvV20wMXFDaDFvZWxYbHc?oc=5",
-   "date": "Sun, 13 Dec 2026 10:28:00 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Daimler Truck dans le rouge, malgré une amélioration des résultats - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNSWI3R2xBOVZTTE91MzItWU1vYjBEZnJQR1IxeW5pSEN6UDFJOFZJMnhTU0ZGb3NKMXozTm56SEtJcTdnRl9FdmtNRVg1U2dqZmtINXY1dC1ERzlEY0xGaXpzbVJyRGhsa0ZjSEduWGVkQ2o5bHdERWVNSlIwOUxlRzE0S0w1OFZ5bWJiRGdGZWZWYk15Mks2clhjWnIwS0J1U1prd3UwelZtRFo1Vlg2S2lDXzVIX0cyVkdrYWh5aFd1RWFTeldIbHNscDVUMFRzY1VJVEJmQ21SWXVOVm1jRHNmZWx2bzA4eThmanZsZlFwSzN0X01raHBfZkczbXJsOEtRWGtSTGFTN0pHanJYb2gzVnFRNTJWblRCZ3p6dWNjbUszdVBkYnk0Q3lQRHZOQWtqeEtPZktjNFJId3BhWWZydlEtdw?oc=5",
-   "date": "Sat, 12 Dec 2026 22:04:00 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "PolyPeptide relève ses prévisions pour 2026 - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOandWUmRqQm4tQXJXNGF2U3phVm1hUFJOUDJ2a3V5UW9ReU9POHpHRWVERTAwVTNEaEh2RWZtblg5b180d0FHalRlVUFZQWNWbVN4NlllS1NZZ1Z5WVRHOEMxNHFtZ25zcmJJaERwV19sb1NPckE4dTJOMWxCYVR4cjVxWmNtTmZLOVpCd2tyQjltV19SbUlSNWdLdnhKTWIyNElLaWZnR1RtbU9lMENVZW9WRy1fZldHb3hnWWZ0aF83NmxZTlJJZ0FVUXlCaGxjVGJKU0ZVbS1NbW9hVWw5SnY5T1FHTlFRcDkySk0tam1TSFVzcGdr?oc=5",
-   "date": "Sat, 12 Dec 2026 22:04:00 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le Canada et l'Inde scellent leur réconciliation avec un accord de libre-échange - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcGlDMlRHSF83NDctOUc1NWpnNWtsYXN0ZE5DVUpDMVRMVkJkQUJZRHU0WXFHdmgycncyUDdoN0NMQlZQejdmV21JczdkZ2IxbHk0WFpMVU1XejJIRGNqRnZJNWdmRGZqcy1Ic3FxZjR0VDk0TlBkdGxvcXBNRVJoWVJab1RXb283Uk9mTXo1OXZHbUM2YW00N2N0bFQweDhjUTVpZTBDM3VuNlZVYVpxREI1dVNWTWpiUzZmVmNnM3dBanV4TmhMeVFQR19QQllsWFMzZHRUWFlab29sU3Y5UzlwaUtWS0RMcnVLUmo2T1BnVWU2dW9DZnBnWHF3cno0VHlnVkZDWU9zcGs?oc=5",
-   "date": "Sun, 13 Dec 2026 10:28:00 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI Stocks Take a Beating, but Foreign Media Singles Out TSMC: A 14.5x P/E Is Too Cheap to Ignore - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HOFRpUWZTcU40QThkRzBxVnpBbmlxcGFQZ3hPVW4wWlpGZHFFb0RkSzJzR1gxUldLTERoeGtWSDgwSmNfM2JRV0JGcWRYbDJ0dkk4azVha2pxOHQ3cC05NHBxRko2RnR1LXRrc3ZuR2xkVkJpbEE?oc=5",
-   "date": "Sun, 13 Dec 2026 10:35:00 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Vipshop: An Undervalued Retail Business With Hidden Real Estate Value (NYSE:VIPS) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3BOMmlIV21oa2oxTy00TFRVZEsySWRlemJnX1llTjFPRUkyRXBvMVZZc19BNVRPdEo5bWRQSHJaa0VxeVZiRmg4Tnl3bFN6bzk3VUpmUHVwRUIzU2l6UVNNc2tqeEhhdEV2YUNORXpkQ1hCd1Z1WnJTa2M3bG91ZkE5cHJ2aWZUMGx0UXdKazBqVXU3Umc1M1E2cjIxZG50YUNrQ1I2UHpXU0hEQmc?oc=5",
-   "date": "Sun, 13 Dec 2026 10:51:50 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
   }
  ],
  "erreurs": []
