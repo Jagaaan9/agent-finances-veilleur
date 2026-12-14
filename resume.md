@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22332.38 HKD, jour 0.47 %, mois -6.45 %
 - SSE Composite Index (SSE:000001) : 3632.585 , jour 0.1 %, mois -0.71 %
 - VOLATILITY S&P 500 (TVC:VIX) : 24.6 USD, jour 5.85 %, mois 30.99 %
-- Gold (TVC:GOLD) : 3658.85 USD, jour -0.18 %, mois -5.61 %
+- Gold (TVC:GOLD) : 3658.46 USD, jour -0.19 %, mois -5.62 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.45 USD, jour -0.06 %, mois -11.88 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0741 USD, jour -0.02 %, mois -2.84 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42318.88 EUR, jour -4.19 %, mois -31.74 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07413 USD, jour -0.01 %, mois -2.83 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42514.84 EUR, jour -3.75 %, mois -31.43 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.847 , jour -1.02 %, mois -5.5 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -33,12 +33,12 @@ POSITIONS ET INDICES :
 - Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.98 la normale
 - Silver Mines Limited (OTC:SLVMF, secteur Non-Energy Minerals) jour -35.65 %, mois -40.43 %, prix 0.0361 USD, capi 242660787.9066, PER None, volume x67.01 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -34.73 %, mois -25.2 %, prix 0.3277 USD, capi 273200164, PER None, volume x1.44 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -33.3 %, mois 52.63 %, prix 14.5 USD, capi 969860039, PER None, volume x2.07 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -33.3 %, mois 52.63 %, prix 14.5 USD, capi 969860039, PER None, volume x2.09 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour -21.57 %, mois 93.24 %, prix 4 USD, capi 235638359.52380952, PER None, volume x0.97 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415271.9840145, PER 5.3, volume x13.33 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344341.054094, PER 6.4, volume x1.04 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -18.04 %, mois 82.44 %, prix 1.59 USD, capi 416393034.75842696, PER None, volume x3.86 la normale
-- Johnson Outdoors Inc. Class A (NASDAQ:JOUT, secteur Consumer Durables) jour -17.4 %, mois -47.26 %, prix 25.09 USD, capi 260185990.30164012, PER None, volume x4.14 la normale
+- Johnson Outdoors Inc. Class A (NASDAQ:JOUT, secteur Consumer Durables) jour -17.4 %, mois -47.26 %, prix 25.09 USD, capi 260185990.30164012, PER None, volume x4.16 la normale
 - Ocugen Inc (NASDAQ:OCGN, secteur Health Technology) jour -17.08 %, mois -8.55 %, prix 0.812 USD, capi 275516951.00550455, PER None, volume x1.02 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
@@ -289,14 +289,14 @@ POSITIONS ET INDICES :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour -1.83 %, mois 20.22 %, prix 107 GBX, capi 522162606, PER None, volume x1.59 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.52 %, mois -7.68 %, prix 40.17 USD, capi 3304293313324, PER 2.1, volume x0.89 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.13 %, mois -8.73 %, prix 39.92 USD, capi 3304293313324, PER 2.1, volume x0.32 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.52 %, mois -7.68 %, prix 40.17 USD, capi 3304293313324, PER 2.1, volume x0.89 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -0.66 %, mois -12.29 %, prix 263.04 USD, capi 3239030010944.12, PER 13.7, volume x0.81 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -0.84 %, mois -12.01 %, prix 266.59 USD, capi 3238810038969.9434, PER 13.9, volume x0.89 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -3.07 %, mois -27.24 %, prix 123.62 USD, capi 2966879992789.7363, PER 13.3, volume x0.78 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -3.49 %, mois 3.85 %, prix 52.54 USD, capi 1659869634633, PER 1.8, volume x0.47 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -2.26 %, mois -5.5 %, prix 739.65 USD, capi 947443100424.2264, PER 10.0, volume x1.1 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -2.91 %, mois -15.1 %, prix 294.09 USD, capi 780988214026.1667, PER 12.3, volume x1.89 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -2.91 %, mois -15.1 %, prix 294.09 USD, capi 780988214026.1667, PER 12.3, volume x1.9 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -3.66 %, mois -7.34 %, prix 124.14 USD, capi 669724642989.7463, PER 6.9, volume x0.8 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.01 %, mois -10.12 %, prix 44.32 USD, capi 401630995657.49146, PER 11.9, volume x0.9 la normale
 
@@ -313,6 +313,8 @@ POSITIONS ET INDICES :
 - Louis Hachette Group SA (EURONEXT:ALHG, secteur Miscellaneous) jour 1.67 %, mois 6.2 %, prix 1.884 EUR, capi 1855033499, PER 81.2, volume x0.86 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] U.S. Stock market down: S&P 500, Dow Jones, Nasdaq crash driven by a few Wall Street stocks. Details here - The Economic Times
+- [Petites valeurs en croissance] Sinotrans (SEHK:598) Stock Looks Fairly Valued As Cash Flow Questions Remain - Yahoo Finance
 - [Crypto] Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule - CoinDesk
 - [Intelligence artificielle] Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027? - Yahoo Finance
 - [Petites valeurs en croissance] PennyMac Financial Services (PFSI) Stock May Be 39% Undervalued As Capital Returns Stay In Focus - Yahoo Finance
@@ -461,7 +463,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Crypto Hacks Jump 210% to Reach Record $9 Billion - PYMNTS.com
 - [Crypto] Dogecoin price on Dec 14, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Stock Market Today: Wall Street Sinks at Midday, Anthropic Bucks the Selloff Ahead of Oracle Earnings - Benzinga
-- [Marchés mondiaux] Wall Street Stocks Reverse Gains as Tech and Banks Retreat - Demokratis.co.id
-- [Banques centrales et taux] La BCE devrait relever ses taux, sans préciser la suite du resserrement - Zoom Invest
 
-Sources indisponibles ce passage : 1 (exemple : actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests)
+Sources indisponibles ce passage : 1 (exemple : actu Chine et Asie: HTTP Error 429: Too Many Requests)
