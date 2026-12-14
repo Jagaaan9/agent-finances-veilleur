@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22332.38 HKD, jour 0.47 %, mois -6.45 %
 - SSE Composite Index (SSE:000001) : 3632.585 , jour 0.1 %, mois -0.71 %
 - VOLATILITY S&P 500 (TVC:VIX) : 24.6 USD, jour 5.85 %, mois 30.99 %
-- Gold (TVC:GOLD) : 3658.46 USD, jour -0.19 %, mois -5.62 %
+- Gold (TVC:GOLD) : 3656.831 USD, jour -0.24 %, mois -5.66 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.45 USD, jour -0.06 %, mois -11.88 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07413 USD, jour -0.01 %, mois -2.83 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42514.84 EUR, jour -3.75 %, mois -31.43 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07425 USD, jour -0.0 %, mois -2.82 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42499.59 EUR, jour -3.78 %, mois -31.45 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.847 , jour -1.02 %, mois -5.5 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -23,7 +23,7 @@ POSITIONS ET INDICES :
 - Vogenx, Inc. (NASDAQ:VOGX, secteur Health Technology) jour 32.64 %, mois -19.26 %, prix 14.71 USD, capi 218518328.44159073, PER None, volume x3.03 la normale
 - Pasqal Holding SA (NASDAQ:PSQL, secteur Electronic Technology) jour 29.73 %, mois 53.69 %, prix 6.24 USD, capi 1324712611.0493274, PER None, volume x8.44 la normale
 - Treace Medical Concepts, Inc. (NASDAQ:TMCI, secteur Health Technology) jour 28.71 %, mois 2.82 %, prix 5.47 USD, capi 358610971.3811881, PER None, volume x1.26 la normale
-- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour 26.37 %, mois 63.87 %, prix 2.54 USD, capi 310286811.65517247, PER None, volume x0.98 la normale
+- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour 26.37 %, mois 63.87 %, prix 2.54 USD, capi 310286811.65517247, PER None, volume x0.99 la normale
 - Braveheart Bio, Inc. (NASDAQ:BRVE, secteur Health Technology) jour 24.45 %, mois 67.86 %, prix 34.26 USD, capi 3078958191, PER None, volume x2.37 la normale
 - Damora Therapeutics, Inc. (NASDAQ:DMRA, secteur Health Technology) jour 22.81 %, mois 44.64 %, prix 31.98 USD, capi 1979713745.1000001, PER None, volume x2.39 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3441746955.7213926, PER 13.5, volume x2.58 la normale
@@ -33,7 +33,7 @@ POSITIONS ET INDICES :
 - Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.98 la normale
 - Silver Mines Limited (OTC:SLVMF, secteur Non-Energy Minerals) jour -35.65 %, mois -40.43 %, prix 0.0361 USD, capi 242660787.9066, PER None, volume x67.01 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -34.73 %, mois -25.2 %, prix 0.3277 USD, capi 273200164, PER None, volume x1.44 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -33.3 %, mois 52.63 %, prix 14.5 USD, capi 969860039, PER None, volume x2.09 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -33.3 %, mois 52.63 %, prix 14.5 USD, capi 969860039, PER None, volume x2.1 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour -21.57 %, mois 93.24 %, prix 4 USD, capi 235638359.52380952, PER None, volume x0.97 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415271.9840145, PER 5.3, volume x13.33 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344341.054094, PER 6.4, volume x1.04 la normale
@@ -175,8 +175,8 @@ POSITIONS ET INDICES :
 - Colorlight Cloud Tech Ltd. Class A (SZSE:301391, secteur Electronic Technology) jour -11.84 %, mois 116.22 %, prix 74.9 CNY, capi 4164273269.9999995, PER 913.4, volume x0.98 la normale
 - Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.34 %, mois -25 %, prix 0.78 CNY, capi 9602251174, PER 0.2, volume x2.8 la normale
 - China Western Power Industrial Co., Ltd. Class A (SZSE:002630, secteur Producer Manufacturing) jour -10.29 %, mois -36.13 %, prix 1.22 CNY, capi 1783008062, PER None, volume x0.42 la normale
-- EGing Photovoltaic Technology Co., Ltd. Class A (SSE:600537, secteur Electronic Technology) jour -10.11 %, mois -56.04 %, prix 0.8 CNY, capi 958809125, PER None, volume x2.4 la normale
 - CASIN Real Estate Development Group Co., Ltd. Class A (SZSE:000838, secteur Finance) jour -10.11 %, mois -45.58 %, prix 0.8 CNY, capi 1088402677, PER None, volume x0.29 la normale
+- EGing Photovoltaic Technology Co., Ltd. Class A (SSE:600537, secteur Electronic Technology) jour -10.11 %, mois -56.04 %, prix 0.8 CNY, capi 958809125, PER None, volume x2.4 la normale
 - Jiangsu Boamax Technologies Group Co. Ltd. Class A (SZSE:002514, secteur Producer Manufacturing) jour -10.1 %, mois -8.33 %, prix 1.87 CNY, capi 1548073686, PER None, volume x1.83 la normale
 - Grand Sunergy Tech Co., Ltd. Class A (SSE:603778, secteur Commercial Services) jour -10.08 %, mois -52.86 %, prix 3.3 CNY, capi 2682829300, PER None, volume x3.68 la normale
 
@@ -289,8 +289,8 @@ POSITIONS ET INDICES :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour -1.83 %, mois 20.22 %, prix 107 GBX, capi 522162606, PER None, volume x1.59 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.13 %, mois -8.73 %, prix 39.92 USD, capi 3304293313324, PER 2.1, volume x0.32 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.52 %, mois -7.68 %, prix 40.17 USD, capi 3304293313324, PER 2.1, volume x0.89 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.13 %, mois -8.73 %, prix 39.92 USD, capi 3304293313324, PER 2.1, volume x0.32 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -0.66 %, mois -12.29 %, prix 263.04 USD, capi 3239030010944.12, PER 13.7, volume x0.81 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -0.84 %, mois -12.01 %, prix 266.59 USD, capi 3238810038969.9434, PER 13.9, volume x0.89 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -3.07 %, mois -27.24 %, prix 123.62 USD, capi 2966879992789.7363, PER 13.3, volume x0.78 la normale
@@ -313,6 +313,9 @@ POSITIONS ET INDICES :
 - Louis Hachette Group SA (EURONEXT:ALHG, secteur Miscellaneous) jour 1.67 %, mois 6.2 %, prix 1.884 EUR, capi 1855033499, PER 81.2, volume x0.86 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] U.S. Stock market down: S&P 500, Dow Jones, Nasdaq crash driven by a few Wall Street stocks. Details here - The Economic Times
+- [Résultats d'entreprises] Bank of America Sends a Chilling Warning to Nvidia Stock Investors - TradingView
+- [Pays émergents] Stock Market Today: All You Need To Know Going Into Trade On Dec 15 - NDTV Profit
 - [Marchés mondiaux] U.S. Stock market down: S&P 500, Dow Jones, Nasdaq crash driven by a few Wall Street stocks. Details here - The Economic Times
 - [Petites valeurs en croissance] Sinotrans (SEHK:598) Stock Looks Fairly Valued As Cash Flow Questions Remain - Yahoo Finance
 - [Crypto] Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule - CoinDesk
@@ -460,8 +463,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Civista (CIVB) to Acquire Farmers Financial in $33.75 Million Cash Deal - GuruFocus
 - [Petites valeurs en croissance] Empowering Investor Success - Morningstar
 - [Défense, énergie, matières premières] If a Stock Market Crash Is Coming, This Dividend King Could Be the Smartest Place to Park Your Money - The Globe and Mail
-- [Crypto] Crypto Hacks Jump 210% to Reach Record $9 Billion - PYMNTS.com
-- [Crypto] Dogecoin price on Dec 14, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Stock Market Today: Wall Street Sinks at Midday, Anthropic Bucks the Selloff Ahead of Oracle Earnings - Benzinga
-
-Sources indisponibles ce passage : 1 (exemple : actu Chine et Asie: HTTP Error 429: Too Many Requests)
