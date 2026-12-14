@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 24.6 USD, jour 5.85 %, mois 30.99 %
 - Gold (TVC:GOLD) : 3665.5 USD, jour -1.73 %, mois -5.44 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.55 USD, jour 0.06 %, mois -11.78 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07418 USD, jour -0.01 %, mois -2.83 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42161.97 EUR, jour -4.55 %, mois -32.0 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07415 USD, jour -0.01 %, mois -2.83 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42177.17 EUR, jour -4.51 %, mois -31.97 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.847 , jour -1.02 %, mois -5.5 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -33,7 +33,7 @@ POSITIONS ET INDICES :
 - Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.9 la normale
 - Silver Mines Limited (OTC:SLVMF, secteur Non-Energy Minerals) jour -35.65 %, mois -40.43 %, prix 0.0361 USD, capi 242660787.9066, PER None, volume x67.01 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -34.73 %, mois -25.2 %, prix 0.3277 USD, capi 273200164, PER None, volume x1.43 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -33.3 %, mois 52.63 %, prix 14.5 USD, capi 969860039, PER None, volume x1.95 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -33.3 %, mois 52.63 %, prix 14.5 USD, capi 969860039, PER None, volume x1.97 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour -21.57 %, mois 93.24 %, prix 4 USD, capi 235638359.52380952, PER None, volume x0.97 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415271.9840145, PER 5.3, volume x13.33 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344341.054094, PER 6.4, volume x1.04 la normale
@@ -51,7 +51,7 @@ POSITIONS ET INDICES :
 - PUMA SE Unsponsored ADR (OTC:PUMSY, secteur Consumer Non-Durables) jour -5.07 %, mois -26.95 %, prix 2.06 USD, capi 3541092228.4708, PER None, volume x35.66 la normale
 - Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.9 la normale
 - Daifuku Co., Ltd. (OTC:DAIUF, secteur Producer Manufacturing) jour -0.23 %, mois -6.98 %, prix 27.925 USD, capi 10557228280.640795, PER 20.4, volume x33.61 la normale
-- Legal & General Group Plc (OTC:LGGNF, secteur Finance) jour -3.18 %, mois -11.0 %, prix 3.72 USD, capi 19644910756.4257, PER 24.9, volume x25.77 la normale
+- Chorus Aviation Inc. (OTC:CHRRF, secteur Transportation) jour 1.21 %, mois 3.05 %, prix 26 USD, capi 564170726.1931188, PER 16.5, volume x29.51 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Nexity SA (EURONEXT:NXI, secteur Finance) jour 8.42 %, mois 25.39 %, prix 5.6 EUR, capi 272378119, PER None, volume x1.47 la normale
@@ -289,8 +289,8 @@ POSITIONS ET INDICES :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour -1.83 %, mois 20.22 %, prix 107 GBX, capi 522162606, PER None, volume x1.59 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.52 %, mois -7.68 %, prix 40.17 USD, capi 3304293313324, PER 2.1, volume x0.89 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.13 %, mois -8.73 %, prix 39.92 USD, capi 3304293313324, PER 2.1, volume x0.32 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.52 %, mois -7.68 %, prix 40.17 USD, capi 3304293313324, PER 2.1, volume x0.89 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -0.66 %, mois -12.29 %, prix 263.04 USD, capi 3239030010944.12, PER 13.7, volume x0.81 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -0.84 %, mois -12.01 %, prix 266.59 USD, capi 3238810038969.9434, PER 13.9, volume x0.89 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -3.07 %, mois -27.24 %, prix 123.62 USD, capi 2966879992789.7363, PER 13.3, volume x0.78 la normale
@@ -313,6 +313,7 @@ POSITIONS ET INDICES :
 - Louis Hachette Group SA (EURONEXT:ALHG, secteur Miscellaneous) jour 1.67 %, mois 6.2 %, prix 1.884 EUR, capi 1855033499, PER 81.2, volume x0.86 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] CAC 40 : La Bourse de Paris entame la semaine avec prudence, la BCE en ligne de mire - Zonebourse
 - [Marchés mondiaux] Wall Street indexes fall 1% as AI concerns persist By Reuters - Investing.com
 - [Banques centrales et taux] La BCE se prépare à l’un de ses derniers tours de vis - L'Agefi
 - [Rachats et fusions] SMHI: SEACOR Marine agrees to be acquired by Britoil Offshore - Quantisnow
@@ -462,4 +463,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] If a Stock Market Crash Is Coming, This Dividend King Could Be the Smartest Place to Park Your Money - The Globe and Mail
 - [Anthropic] Why Anthropic stock is rising despite 303M shares lockup expiry concerns? - Invezz
 - [Bourse de Paris et Europe] La Bourse de Paris termine en légère baisse, dans une séance sans relief - France 24
-- [Petites valeurs en croissance] SITC International Holdings (SEHK:1308) Stock May Be 42% Undervalued On Cash Flow - Yahoo Finance
