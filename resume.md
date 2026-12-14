@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 123.21 USD, jour 1.29 %, mois 10.5 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22332.38 HKD, jour 0.47 %, mois -6.45 %
 - SSE Composite Index (SSE:000001) : 3632.585 , jour 0.1 %, mois -0.71 %
 - VOLATILITY S&P 500 (TVC:VIX) : 24.6 USD, jour 5.85 %, mois 30.99 %
-- Gold (TVC:GOLD) : 3665.5 USD, jour -1.73 %, mois -5.44 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 84.55 USD, jour 0.06 %, mois -11.78 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07415 USD, jour -0.01 %, mois -2.83 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42177.17 EUR, jour -4.51 %, mois -31.97 %
+- Gold (TVC:GOLD) : 3665.405 USD, jour -0.0 %, mois -5.44 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 84.45 USD, jour -0.06 %, mois -11.88 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07424 USD, jour -0.0 %, mois -2.82 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42142.98 EUR, jour -4.59 %, mois -32.03 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.847 , jour -1.02 %, mois -5.5 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,10 +30,10 @@ POSITIONS ET INDICES :
 - IRulya Therapeutics Inc. (NASDAQ:IRLA, secteur Health Technology) jour 21.65 %, mois 47.71 %, prix 59.01 USD, capi 639755140.2210625, PER None, volume x1.23 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.9 la normale
+- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.93 la normale
 - Silver Mines Limited (OTC:SLVMF, secteur Non-Energy Minerals) jour -35.65 %, mois -40.43 %, prix 0.0361 USD, capi 242660787.9066, PER None, volume x67.01 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -34.73 %, mois -25.2 %, prix 0.3277 USD, capi 273200164, PER None, volume x1.43 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -33.3 %, mois 52.63 %, prix 14.5 USD, capi 969860039, PER None, volume x1.97 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -33.3 %, mois 52.63 %, prix 14.5 USD, capi 969860039, PER None, volume x2.01 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour -21.57 %, mois 93.24 %, prix 4 USD, capi 235638359.52380952, PER None, volume x0.97 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415271.9840145, PER 5.3, volume x13.33 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344341.054094, PER 6.4, volume x1.04 la normale
@@ -49,7 +49,7 @@ POSITIONS ET INDICES :
 - Crown Reserve Acquisition Corp. I Class A (NASDAQ:CRAC, secteur Finance) jour 0.1 %, mois 0.97 %, prix 10.39 USD, capi 232411305.9874639, PER 41.6, volume x48.99 la normale
 - Helix Acquisition Corp. III Class A (NASDAQ:HLXC, secteur Finance) jour 0 %, mois 0 %, prix 10.29 USD, capi 226997388.0348837, PER None, volume x46.93 la normale
 - PUMA SE Unsponsored ADR (OTC:PUMSY, secteur Consumer Non-Durables) jour -5.07 %, mois -26.95 %, prix 2.06 USD, capi 3541092228.4708, PER None, volume x35.66 la normale
-- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.9 la normale
+- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.93 la normale
 - Daifuku Co., Ltd. (OTC:DAIUF, secteur Producer Manufacturing) jour -0.23 %, mois -6.98 %, prix 27.925 USD, capi 10557228280.640795, PER 20.4, volume x33.61 la normale
 - Chorus Aviation Inc. (OTC:CHRRF, secteur Transportation) jour 1.21 %, mois 3.05 %, prix 26 USD, capi 564170726.1931188, PER 16.5, volume x29.51 la normale
 
@@ -175,8 +175,8 @@ POSITIONS ET INDICES :
 - Colorlight Cloud Tech Ltd. Class A (SZSE:301391, secteur Electronic Technology) jour -11.84 %, mois 116.22 %, prix 74.9 CNY, capi 4164273269.9999995, PER 913.4, volume x0.98 la normale
 - Jinke Property Group Co., Ltd Class A (SZSE:000656, secteur Finance) jour -10.34 %, mois -25 %, prix 0.78 CNY, capi 9602251174, PER 0.2, volume x2.8 la normale
 - China Western Power Industrial Co., Ltd. Class A (SZSE:002630, secteur Producer Manufacturing) jour -10.29 %, mois -36.13 %, prix 1.22 CNY, capi 1783008062, PER None, volume x0.42 la normale
-- CASIN Real Estate Development Group Co., Ltd. Class A (SZSE:000838, secteur Finance) jour -10.11 %, mois -45.58 %, prix 0.8 CNY, capi 1088402677, PER None, volume x0.29 la normale
 - EGing Photovoltaic Technology Co., Ltd. Class A (SSE:600537, secteur Electronic Technology) jour -10.11 %, mois -56.04 %, prix 0.8 CNY, capi 958809125, PER None, volume x2.4 la normale
+- CASIN Real Estate Development Group Co., Ltd. Class A (SZSE:000838, secteur Finance) jour -10.11 %, mois -45.58 %, prix 0.8 CNY, capi 1088402677, PER None, volume x0.29 la normale
 - Jiangsu Boamax Technologies Group Co. Ltd. Class A (SZSE:002514, secteur Producer Manufacturing) jour -10.1 %, mois -8.33 %, prix 1.87 CNY, capi 1548073686, PER None, volume x1.83 la normale
 - Grand Sunergy Tech Co., Ltd. Class A (SSE:603778, secteur Commercial Services) jour -10.08 %, mois -52.86 %, prix 3.3 CNY, capi 2682829300, PER None, volume x3.68 la normale
 
@@ -313,6 +313,10 @@ POSITIONS ET INDICES :
 - Louis Hachette Group SA (EURONEXT:ALHG, secteur Miscellaneous) jour 1.67 %, mois 6.2 %, prix 1.884 EUR, capi 1855033499, PER 81.2, volume x0.86 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Clôture Wall Street : en forte baisse malgré Anthropic - Boursier.com
+- [Bourse de Paris et Europe] CAC 40 : La Bourse de Paris entame la semaine avec prudence, la BCE en ligne de mire - Zonebourse Suisse
+- [Bourse de Paris et Europe] Les Bourses européennes terminent sans direction claire - Bourse Direct
+- [Crypto] Crypto Market Today, Dec. 14: Crypto Slides as Risk-Off Mood Prevails - Yahoo Finance
 - [Bourse de Paris et Europe] CAC 40 : La Bourse de Paris entame la semaine avec prudence, la BCE en ligne de mire - Zonebourse
 - [Marchés mondiaux] Wall Street indexes fall 1% as AI concerns persist By Reuters - Investing.com
 - [Banques centrales et taux] La BCE se prépare à l’un de ses derniers tours de vis - L'Agefi
@@ -459,7 +463,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Le travail reste la principale opportunité de marché d’Anthropic, qui développe une plateforme intégrée, selon RBC - Zonebourse Suisse
 - [Chine et Asie] Oppenheimer sees S&P 500 rallying to 8,550 by end of 2027, flags earnings growth - The Economic Times
 - [Rachats et fusions] Sar Televentures Acquires 62% Stake in Tikona Infinet - Rediff MoneyWiz
-- [Défense, énergie, matières premières] European shares edge lower as miners, defence stocks drag; Puma tumbles By Reuters - Investing.com
-- [Défense, énergie, matières premières] If a Stock Market Crash Is Coming, This Dividend King Could Be the Smartest Place to Park Your Money - The Globe and Mail
-- [Anthropic] Why Anthropic stock is rising despite 303M shares lockup expiry concerns? - Invezz
-- [Bourse de Paris et Europe] La Bourse de Paris termine en légère baisse, dans une séance sans relief - France 24
