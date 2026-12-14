@@ -11,11 +11,11 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22332.38 HKD, jour 0.47 %, mois -6.45 %
 - SSE Composite Index (SSE:000001) : 3632.585 , jour 0.1 %, mois -0.71 %
 - VOLATILITY S&P 500 (TVC:VIX) : 24.6 USD, jour 5.85 %, mois 30.99 %
-- Gold (TVC:GOLD) : 3662.375 USD, jour -1.81 %, mois -5.52 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 84.72 USD, jour 0.26 %, mois -11.6 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0742 USD, jour -0.38 %, mois -2.83 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43200 EUR, jour -2.2 %, mois -30.32 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.847 , jour -1.02 %, mois -5.5 %
+- Gold (TVC:GOLD) : 3661.605 USD, jour -1.83 %, mois -5.54 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 84.74 USD, jour 0.28 %, mois -11.58 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07408 USD, jour -0.39 %, mois -2.84 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43151.69 EUR, jour -2.31 %, mois -30.4 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.851 , jour -0.94 %, mois -5.42 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500435.4909091, PER 0.1, volume x6.29 la normale
@@ -30,7 +30,7 @@ POSITIONS ET INDICES :
 - IRulya Therapeutics Inc. (NASDAQ:IRLA, secteur Health Technology) jour 21.65 %, mois 47.71 %, prix 59.01 USD, capi 639755140.2210625, PER None, volume x1.23 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.69 la normale
+- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.72 la normale
 - Silver Mines Limited (OTC:SLVMF, secteur Non-Energy Minerals) jour -35.65 %, mois -40.43 %, prix 0.0361 USD, capi 242660787.9066, PER None, volume x67.01 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -34.73 %, mois -25.2 %, prix 0.3277 USD, capi 273200164, PER None, volume x1.41 la normale
 - Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -33.3 %, mois 52.63 %, prix 14.5 USD, capi 969860039, PER None, volume x1.49 la normale
@@ -49,7 +49,7 @@ POSITIONS ET INDICES :
 - Crown Reserve Acquisition Corp. I Class A (NASDAQ:CRAC, secteur Finance) jour 0.1 %, mois 0.97 %, prix 10.39 USD, capi 232411305.9874639, PER 41.6, volume x48.99 la normale
 - Helix Acquisition Corp. III Class A (NASDAQ:HLXC, secteur Finance) jour 0 %, mois 0 %, prix 10.29 USD, capi 226997388.0348837, PER None, volume x46.93 la normale
 - PUMA SE Unsponsored ADR (OTC:PUMSY, secteur Consumer Non-Durables) jour -5.07 %, mois -26.95 %, prix 2.06 USD, capi 3541092228.4708, PER None, volume x35.66 la normale
-- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.69 la normale
+- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x34.72 la normale
 - Daifuku Co., Ltd. (OTC:DAIUF, secteur Producer Manufacturing) jour -0.23 %, mois -6.98 %, prix 27.925 USD, capi 10557228280.640795, PER 20.4, volume x33.61 la normale
 - Legal & General Group Plc (OTC:LGGNF, secteur Finance) jour -3.18 %, mois -11.0 %, prix 3.72 USD, capi 19644910756.4257, PER 24.9, volume x25.77 la normale
 
@@ -85,6 +85,7 @@ POSITIONS ET INDICES :
 - Rubis SCA (EURONEXT:RUI, secteur Distribution Services) jour -4.38 %, mois -6.2 %, prix 34.52 EUR, capi 3805719405, PER 10.6, volume x2.02 la normale
 
 ÉCRAN Allemagne : plus fortes hausses :
+- DroneShield Limited (GETTEX:DRH, secteur Electronic Technology) jour 6.9 %, mois 9.85 %, prix 0.7964 EUR, capi 770086170.9243956, PER None, volume x0.54 la normale
 - Vulcan Energy Resources Ltd. (XETR:VUL, secteur Non-Energy Minerals) jour 5.79 %, mois 3.42 %, prix 0.7405 EUR, capi 347317746.2609567, PER None, volume x1.66 la normale
 - Gerresheimer AG (XETR:GXI, secteur Process Industries) jour 5.64 %, mois 13.0 %, prix 35.98 EUR, capi 1183340373, PER None, volume x1.58 la normale
 - Vulcan Energy Resources Ltd. (TRADEGATE:VUL, secteur Non-Energy Minerals) jour 5.37 %, mois 5.0 %, prix 0.7455 EUR, capi 347317746.2609567, PER None, volume x1.11 la normale
@@ -92,9 +93,8 @@ POSITIONS ET INDICES :
 - Bayer AG (TRADEGATE:BAYN, secteur Health Technology) jour 4.85 %, mois -0.99 %, prix 55.76 EUR, capi 52913361132, PER None, volume x2.06 la normale
 - Bayer AG (XETR:BAYN, secteur Health Technology) jour 4.84 %, mois -1.03 %, prix 55.94 EUR, capi 52913361132, PER None, volume x1.92 la normale
 - Porsche AG (XETR:P911, secteur Consumer Durables) jour 4.34 %, mois 2.4 %, prix 46.85 EUR, capi 40556388729, PER 19.4, volume x2.46 la normale
-- BYD Company Limited Class H (GETTEX:BY6, secteur Producer Manufacturing) jour 4.15 %, mois -7.14 %, prix 7.027 EUR, capi 72086369965.3194, PER 15.8, volume x2.07 la normale
+- BYD Company Limited Class H (GETTEX:BY6, secteur Producer Manufacturing) jour 4.16 %, mois -7.12 %, prix 7.028 EUR, capi 72086369965.3194, PER 15.8, volume x2.08 la normale
 - Nemetschek SE (XETR:NEM, secteur Technology Services) jour 4.07 %, mois -16.69 %, prix 53.65 EUR, capi 6017549824, PER 26.1, volume x0.76 la normale
-- Almonty Industries Inc. (TRADEGATE:ALI1, secteur Non-Energy Minerals) jour 3.98 %, mois -0.74 %, prix 6.948 EUR, capi 1921625319.3087907, PER 28.9, volume x0.67 la normale
 
 ÉCRAN Allemagne : plus fortes baisses :
 - Silver Mines Limited (GETTEX:SWQ, secteur Non-Energy Minerals) jour -62.53 %, mois -59.17 %, prix 0.0296 EUR, capi 225079804.3860089, PER None, volume x133.47 la normale
@@ -289,15 +289,15 @@ POSITIONS ET INDICES :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour -1.83 %, mois 20.22 %, prix 107 GBX, capi 522162606, PER None, volume x1.59 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.52 %, mois -7.68 %, prix 40.17 USD, capi 3304293313324, PER 2.1, volume x0.89 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.13 %, mois -8.73 %, prix 39.92 USD, capi 3304293313324, PER 2.1, volume x0.32 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.52 %, mois -7.68 %, prix 40.17 USD, capi 3304293313324, PER 2.1, volume x0.89 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -0.66 %, mois -12.29 %, prix 263.04 USD, capi 3239030010944.12, PER 13.7, volume x0.76 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -0.84 %, mois -12.01 %, prix 266.59 USD, capi 3238810038969.9434, PER 13.9, volume x0.85 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -3.07 %, mois -27.24 %, prix 123.62 USD, capi 2966879992789.7363, PER 13.3, volume x0.77 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -3.49 %, mois 3.85 %, prix 52.54 USD, capi 1659869634633, PER 1.8, volume x0.47 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -2.26 %, mois -5.5 %, prix 739.65 USD, capi 947443100424.2264, PER 10.0, volume x1.08 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -2.91 %, mois -15.1 %, prix 294.09 USD, capi 780988214026.1667, PER 12.3, volume x1.87 la normale
-- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -3.66 %, mois -7.34 %, prix 124.14 USD, capi 669724642989.7463, PER 6.9, volume x0.77 la normale
+- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -3.66 %, mois -7.34 %, prix 124.14 USD, capi 669724642989.7463, PER 6.9, volume x0.78 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.01 %, mois -10.12 %, prix 44.32 USD, capi 401630995657.49146, PER 11.9, volume x0.9 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
@@ -313,6 +313,17 @@ POSITIONS ET INDICES :
 - Louis Hachette Group SA (EURONEXT:ALHG, secteur Miscellaneous) jour 1.67 %, mois 6.2 %, prix 1.884 EUR, capi 1855033499, PER 81.2, volume x0.86 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] S&P 500 - Les actions en vue lundi: Anthropic, Boeing, Nvidia, Microsoft, Meta, Oracle, Rhythm Pharma - ABC Bourse
+- [Anthropic (FR)] S&P 500 - Les actions en vue lundi : Anthropic, Boeing, Nvidia, Microsoft, Meta, Oracle, Rhythm Pharma - Zonebourse Suisse
+- [Marchés mondiaux] Is the Santa Claus Rally Coming? Here's What History Says About Stocks in the Last Days of 2026 and the First Days of 2027. - Yahoo Finance
+- [Bourse de Paris et Europe] Bourse indécise : 11 actions et petites valeurs à surveiller pour jouer le rebond - Bourse Direct
+- [Petites valeurs en croissance] SoftBank (TSE:9984) Stock May Be 27% Undervalued As Credit Risk Climbs - Yahoo Finance
+- [Pays émergents] Weekly market commentary - BlackRock
+- [Pays émergents] Vinland sees flat Ibovespa, further small-cap losses in 2027 - Valor International
+- [Pays émergents] J.P. Morgan iDex U.S. Healthcare Momentum Bottom Rank USD Index (PR Series 1) (DE000SLA97K9.SG) - Yahoo! Finance Canada
+- [Pays émergents] When One Chipmaker Outweighs Four Countries: TSMC's Grip on Vanguard FTSE Emerging Markets All Cap Index ETF (TSX:VEE) - kalkine.ca
+- [Crypto] U.S. application window opens for stablecoin issuers, and OCC urges rapid action - CoinDesk
+- [Crypto] Eric Trump loses $1bn as his family’s crypto empire collapses - The Times
 - [Anthropic] Morgan Stanley Sees Anthropic Stock Up 44% Despite an Expected $20 Billion Loss in 2027 - Yahoo Finance
 - [Anthropic (FR)] Clôture Wall Street : en forte baisse malgré Anthropic - Boursier.com
 - [Marchés mondiaux] US stocks sink after an early gain quickly evaporates - Boston Herald
@@ -452,14 +463,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Seen Supported by Leverage -- Market Talk - Moomoo
 - [Crypto] SOL price on Dec 14, 2026 at 1pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Fed's Kashkari says crypto has 'no actual use case' while touting AI - The Block
-- [Anthropic] Why Is Anthropic Stock Gaining Monday? - TradingView
-- [Bourse de Paris et Europe] Séance globalement calme à la Bourse de Paris où le Cac 40 finit en légère baisse - Investir Les Echos
-- [Bourse de Paris et Europe] L'Europe boursière en ordre dispersé, la BCE en ligne de mire - Bourse Direct
-- [Petites valeurs en croissance] Year-end stock picks: Financial companies with A or better valuation grades (XLF) - Seeking Alpha
-- [Pays émergents] TCW Emerging Markets Income Fund Q3 2026 Commentary (TGEIX) - Seeking Alpha
-- [Crypto] HYPE price on Dec 14, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin (BTC-USD) Today: What’s Driving the Cryptocurrency’s Price and What Investors Should Watch Next - Yahoo Finance
-- [Bourse de Paris et Europe] Les Bourses européennes terminent sans direction claire - Boursorama
-- [Bourse de Paris et Europe] CAC 40: La Bourse de Paris entame la semaine avec prudence, la BCE en ligne de mire - ABC Bourse
-- [Banques centrales et taux] BCE: la dernière décision de Lagarde - allnews.ch
-- [Petites valeurs en croissance] Tencent Music: Cheap, But The Cash Pile Decides The Upside (NYSE:TME) - Seeking Alpha
