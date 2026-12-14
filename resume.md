@@ -7,15 +7,15 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 23587.9616 , jour 1.09 %, mois -5.99 %
 - CAC 40 Index (EURONEXT:PX1) : 8230.29 , jour -0.37 %, mois -1.15 %
 - STOXX 50 (TVC:SX5E) : 6075.44 EUR, jour -0.74 %, mois -4.12 %
-- Japan 225 Index (TVC:NI225) : 58118.9 JPY, jour 0.96 %, mois -5.07 %
+- Japan 225 Index (TVC:NI225) : 58735.18 JPY, jour 2.03 %, mois -4.06 %
 - Hang Seng Index (TVC:HSI) : 22227.42 HKD, jour -0.88 %, mois -8.73 %
 - SSE Composite Index (SSE:000001) : 3629.0979 , jour -0.65 %, mois -0.73 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.24 USD, jour -11.37 %, mois 23.55 %
-- Gold (TVC:GOLD) : 3737.73 USD, jour 0.21 %, mois -3.58 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 85 USD, jour 0.59 %, mois -11.31 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0785 USD, jour 0.02 %, mois -2.44 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44119.34 EUR, jour -0.11 %, mois -28.84 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour -0.29 %, mois 0.43 %
+- Gold (TVC:GOLD) : 3742.05 USD, jour 0.32 %, mois -3.47 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 85.04 USD, jour 0.64 %, mois -11.27 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07832 USD, jour 0.0 %, mois -2.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44209.04 EUR, jour 0.09 %, mois -28.69 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.903 , jour 0.12 %, mois -4.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500435.4909091, PER 0.1, volume x6.29 la normale
@@ -160,8 +160,8 @@ POSITIONS ET INDICES :
 ÉCRAN Chine continentale : plus fortes hausses :
 - Jiangsu Kangliyuan Sports Technology Co., Ltd. Class A (SZSE:301287, secteur Consumer Durables) jour 20.01 %, mois 25.68 %, prix 44.15 CNY, capi 2439495297, PER 109.5, volume x4.86 la normale
 - Xinjiang Tianshan Animal Husbandry Bio-engineering Co., Ltd. Class A (SZSE:300313, secteur Process Industries) jour 20.0 %, mois 3.73 %, prix 11.4 CNY, capi 2277900566, PER None, volume x2.59 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Shanghai Awinic Technology Co., Ltd. Class A (SSE:688798, secteur Electronic Technology) jour 20 %, mois 6.45 %, prix 66 CNY, capi 18178302569, PER 103.5, volume x2.01 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 20 %, mois -24.21 %, prix 1.44 CNY, capi 434999059, PER None, volume x1.31 la normale
 - Merit Interactive Co., Ltd. Class A (SZSE:300766, secteur Technology Services) jour 20.0 %, mois 16.26 %, prix 24.24 CNY, capi 8610827944, PER 891.2, volume x4.27 la normale
 - Anhui Korrun Co., Ltd. Class A (SZSE:300577, secteur Consumer Non-Durables) jour 15.53 %, mois 26.39 %, prix 23.66 CNY, capi 4889000203, PER 15.5, volume x8.29 la normale
 - Zhejiang Hengwei Battery Co., Ltd. CLass A (SZSE:301222, secteur Producer Manufacturing) jour 14.37 %, mois 10.76 %, prix 24.2 CNY, capi 2969557170, PER 38.4, volume x4.51 la normale
@@ -290,8 +290,8 @@ POSITIONS ET INDICES :
 - Michael Page PLC (LSE:PAGE, secteur Commercial Services) jour -3.07 %, mois 16.96 %, prix 233.8 GBX, capi 761765347, PER 57.7, volume x0.78 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.64 %, mois -4.63 %, prix 40.38 USD, capi 3304293313324, PER 2.1, volume x0.84 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.99 %, mois -5.08 %, prix 39.97 USD, capi 3304293313324, PER 2.1, volume x3.85 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.15 %, mois -7.33 %, prix 268.85 USD, capi 3266266847882.7764, PER 14.0, volume x1.28 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.32 %, mois -7.92 %, prix 264.8 USD, capi 3260702352866.495, PER 13.8, volume x1.32 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 1.56 %, mois -26.2 %, prix 127.53 USD, capi 3060719992561.681, PER 13.7, volume x1.04 la normale
@@ -314,6 +314,18 @@ POSITIONS ET INDICES :
 - SCOR SE (EURONEXT:SCR, secteur Finance) jour -1.07 %, mois 5.48 %, prix 36.96 EUR, capi 6688776920, PER None, volume x0.96 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] AI Spending, Triple Withing and Other Key Things to Watch this Week - Yahoo Finance
+- [Chine et Asie] Chinese tech boosts clean energy transition - China Daily
+- [Chine et Asie] Hong Kong holds commemoration for Nanjing Massacre victims - CGTN
+- [Intelligence artificielle] Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China - Inc.com
+- [Rachats et fusions] STIC and Miri Capital agree to acquire Eusu Holdings, seek delisting - Chosunbiz
+- [Rachats et fusions] Public Companies Spend $224 Billion Acquiring Venture-Backed Startups in 2026, Crunchbase Reports - Wisevoter
+- [Petites valeurs en croissance] Production Setback Might Change The Case For Investing In Cameco Stock - Yahoo Finance
+- [Défense, énergie, matières premières] Consumer Defensive Stocks Are Soaring. Is It Time to Invest? - Yahoo Finance
+- [Défense, énergie, matières premières] Consumer Defensive Stocks Are Soaring. Is It Time to Invest? - Nasdaq
+- [Crypto] XRP price at Dec 13, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 13, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Kevin O’Leary Predicts Quantum Computing Will Become ‘Major Part’ of Crypto Conversation in 2027: ‘I’d Suggest Finding a Way to Own Some’ - Yahoo Finance
 - [Rachats et fusions] BinDawood Holding Closes €135 Million Purchase of Bankrupt Estonian Dairy Maker E-Piim - Wisevoter
 - [Petites valeurs en croissance] Hinge Health (HNGE) Could Be 21% Undervalued After Raising 2026 Revenue Outlook - Simply Wall St
 - [Pays émergents] India’s US$814bil comeback faces a test - The Star
@@ -452,17 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Nvidia’s Competitors Are Trying to Close the Chip Gap. Investors Want In - The Daily Upside
 - [Intelligence artificielle] The 5 Best Stocks to Buy for 2027 - The Globe and Mail
 - [Pays émergents] I-ATIC, INZCCI sign pact to drive India-New Zealand trade and investment - Business Standard
-- [Intelligence artificielle] Could Nvidia Be the Most Undervalued Stock in AI Right Now and Ready to Surge in 2027? - Nasdaq
-- [Intelligence artificielle] US Senate may summon Rubio, Bessent over Nvidia chip scandal - Anadolu Ajansı
-- [Rachats et fusions] No rival signed, but Perion's board says one could still beat $11.70, and the Dec. 31 vote stays on the calendar - Quantisnow
-- [Rachats et fusions] Perion (PERI) Closes Go-Shop Window on $11.70 Cash Affle Merger Deal - GuruFocus
-- [Anthropic] Former White House AI Chief Accuses Anthropic of "Regulatory Capture" in Washington, Open-Source Ecosystem Faces Siege - BigGo Finance
-- [Marchés mondiaux] Wealth transition, earnings key themes for families, markets: Rohit Sarin - Business Standard
-- [Bourse de Paris et Europe] Les abonnements et les volumes commerciaux n'y sont plus pour Shopify - Bourse Direct
-- [Banques centrales et taux] Opinion: AI Borrowers Will Pay “11%, 12%, 13%, 14%, 15%,” per Chamath Palihapitiya. CoreWeave’s Bonds Already Do - TIKR.com
-- [Banques centrales et taux] Le pouvoir de Trump s'effrite à toute vitesse - Watson
-- [Intelligence artificielle] Raimondo: Lutnick ‘enabled China to gain ground on us’ in AI race - ABC News - Breaking News, Latest News and Videos
-- [Intelligence artificielle] The 5 Best Stocks to Buy for 2027 - The Globe and Mail
-- [Intelligence artificielle] No Nvidia Chip Renter Should “Trade at Valuations Higher Than Nvidia,” Says Jim Chanos. A Warning for AMD and Broadcom - TIKR.com
-
-Sources indisponibles ce passage : 14 (exemple : actu Anthropic: HTTP Error 503: Service Unavailable)

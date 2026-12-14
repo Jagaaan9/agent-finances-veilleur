@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-14T00:00:40.239076+00:00",
+ "mis_a_jour": "2026-12-14T00:10:37.876932+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -90,10 +90,10 @@
   {
    "nom": "Japan 225 Index",
    "symbole": "TVC:NI225",
-   "prix": 58118.9,
+   "prix": 58735.18,
    "devise": "JPY",
-   "jour_pct": 0.96,
-   "mois_pct": -5.07,
+   "jour_pct": 2.03,
+   "mois_pct": -4.06,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3737.73,
+   "prix": 3742.05,
    "devise": "USD",
-   "jour_pct": 0.21,
-   "mois_pct": -3.58,
+   "jour_pct": 0.32,
+   "mois_pct": -3.47,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 85,
+   "prix": 85.04,
    "devise": "USD",
-   "jour_pct": 0.59,
-   "mois_pct": -11.31,
+   "jour_pct": 0.64,
+   "mois_pct": -11.27,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0785,
+   "prix": 1.07832,
    "devise": "USD",
-   "jour_pct": 0.02,
-   "mois_pct": -2.44,
-   "volume": 8180,
+   "jour_pct": 0.0,
+   "mois_pct": -2.46,
+   "volume": 9654,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44119.34,
+   "prix": 44209.04,
    "devise": "EUR",
-   "jour_pct": -0.11,
-   "mois_pct": -28.84,
-   "volume": 0.00029132,
+   "jour_pct": 0.09,
+   "mois_pct": -28.69,
+   "volume": 1.75000385,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -202,10 +202,10 @@
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 4.897,
+   "prix": 4.903,
    "devise": "",
-   "jour_pct": -0.29,
-   "mois_pct": 0.43,
+   "jour_pct": 0.12,
+   "mois_pct": -4.41,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -1893,20 +1893,6 @@
     "secteur": "Process Industries"
    },
    {
-    "symbole": "SZSE:300338",
-    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
-    "prix": 1.44,
-    "devise": "CNY",
-    "jour_pct": 20,
-    "mois_pct": -24.21,
-    "volume": 55831200,
-    "volume_relatif": 1.31,
-    "capitalisation": 434999059,
-    "per": null,
-    "bourse": "SZSE",
-    "secteur": "Process Industries"
-   },
-   {
     "symbole": "SSE:688798",
     "nom": "Shanghai Awinic Technology Co., Ltd. Class A",
     "prix": 66,
@@ -1919,6 +1905,20 @@
     "per": 103.5,
     "bourse": "SSE",
     "secteur": "Electronic Technology"
+   },
+   {
+    "symbole": "SZSE:300338",
+    "nom": "Kaiyuan Education Technology Group Co., Ltd. Class A",
+    "prix": 1.44,
+    "devise": "CNY",
+    "jour_pct": 20,
+    "mois_pct": -24.21,
+    "volume": 55831200,
+    "volume_relatif": 1.31,
+    "capitalisation": 434999059,
+    "per": null,
+    "bourse": "SZSE",
+    "secteur": "Process Industries"
    },
    {
     "symbole": "SZSE:300766",
@@ -3427,20 +3427,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.97,
-    "devise": "USD",
-    "jour_pct": -0.99,
-    "mois_pct": -5.08,
-    "volume": 4972659,
-    "volume_relatif": 3.85,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.38,
@@ -3449,6 +3435,20 @@
     "mois_pct": -4.63,
     "volume": 1147522,
     "volume_relatif": 0.84,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.97,
+    "devise": "USD",
+    "jour_pct": -0.99,
+    "mois_pct": -5.08,
+    "volume": 4972659,
+    "volume_relatif": 3.85,
     "capitalisation": 3304293313324,
     "per": 2.1,
     "bourse": "NASDAQ",
@@ -3711,6 +3711,90 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "AI Spending, Triple Withing and Other Key Things to Watch this Week - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSTB4ajZFSmNERldjOU55Q2hDeDJoZVRnUmFTU09ieU9ZOGFweUZMaFpLbGp0eGNJZEwyallPQ3hzem9TRVFxejJrU1NWMlVoZXZSYVJ2ZnBDejRIT09DTWVVdUs0RXRIZXJodEJxU2JhUmdtZm8wVjVGbGtJczZxQTBkdkZYbDk1MFprWmRQMjJ0Z05vbml0dHRfT1U?oc=5",
+   "date": "Sun, 13 Dec 2026 18:00:02 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese tech boosts clean energy transition - China Daily",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JV21Ub3Rrc21VeUlHeEJYZ016cjU5N2dDWk8zb2o0T2VxXzlSbHVPd2NFYlBuNWo2WEgxcU02MUdWaGZLNWctTm5Lb1NEYTNVY2lWWkh5YkNfX3JsUkpleDExTGJMNjNBN216VE9DMGQ1LXktYm5oeXZmbVROdw?oc=5",
+   "date": "Sun, 13 Dec 2026 23:37:20 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong holds commemoration for Nanjing Massacre victims - CGTN",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNySmZJUHRXZWlpR0hnQmNuSGF4a3ZrMWQzaDZacXk2UG1Sc052OE85RE44dGZLdlNBMl8wWmRPNzlMUXYtdlN1eTg3MlVmTzhycTZ3OXpCcUZoWDVJbXFZMVVnVklpQVdFeVFMQlJmTW91Y2lsd2VweXhyVmp0UVN0eWNlU2dDSmptT0U4NFRLZHBSWVlfT25ERUxQVW1ISTJBTDZWUjgwMWRBQlBIeHd5aWtTdw?oc=5",
+   "date": "Sun, 13 Dec 2026 23:31:02 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China - Inc.com",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEVHdU5xNTJhcldqOXBkN3VtMWRENDFCLWNGNGhnb3JDRUtqeGtXREpTSTdmU0FqS3YzSVIwaEhlNGQ4WXVDd01jaHJacXN4SGtjUXdlS3VJaWxwXzRYemVVZXBDNC1ReC1CSTBOR2cwVm1KTnV5dXFOYlJlNGxhbmQ3eHJ3MXNDaFBXelZBb1ZsN1BJd1Fyc1JNZS05UEtHenBod0tyWUFQbWZSRzdWNmNKM1hWXzA?oc=5",
+   "date": "Sun, 13 Dec 2026 23:57:14 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "STIC and Miri Capital agree to acquire Eusu Holdings, seek delisting - Chosunbiz",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQTVURmtWZ05BMzR2dDVKM1A2ZVp4VXd3NUc1UWpHZGw3YkdxWk5NTzNEV01TQlotNmlyMHBaSDNxeVVCWW1LcUFUZlNydmx2YlkxY1dSbHdiVFF1T3ZQX2JDWWY0V3h6Z0lfelhGVGk5S2NnWWE2Z1lMOG9hN2ZISdIBlAFBVV95cUxOOEtmVzRfSG9SY0JZMVZCcmRSTkFWT1NGNVRXbmpJTTU2dWdtdmRiWFVMUlhzWHFxbmVFQzdMS2dSVHNhUEJiTG14SXJqSHBsMVhHdzEwaTdCVklGeU9MTFFUbjYzSGpMSGtULUtlOElMN3d4OWlCZXMzUEhWcDZlcGFjNmxFWVJCdi10cXJFN0xOS2NZ?oc=5",
+   "date": "Sun, 13 Dec 2026 23:52:00 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Public Companies Spend $224 Billion Acquiring Venture-Backed Startups in 2026, Crunchbase Reports - Wisevoter",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1BZZ3FOeTFlNTVKOWo0YXh0TlJhS3JiamRJZFpXSW5kei11cEFURXhBU3ZrX0ZHU3ZNM3hLVUE3ZlNVQ2hkUDVsdGd2YTZHNkppTVE5U0RIZ1ljWjY3c1pTdDdzWC1ySGcxOUxiN1ZwaXhjR0lnZ0lpSkdKOTlIUk9lemZ5c0dW?oc=5",
+   "date": "Sun, 13 Dec 2026 19:21:00 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Production Setback Might Change The Case For Investing In Cameco Stock - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRFhWTjhNblY3Q0xBaVI0TjR5a1doVE9TMkdYd2s5c0RqZU9jNXlTU05laXpNU1o0Vmd2d2JybnR5eWZxczJKUzhaVjNzYU9YUzlWdFpIOVJUdFRLSkhiM0dzNTlxaTR0UnBLZEJyVWVaUTNTM0QteXNYUHNYcEZ3cFR2cDJqWHIwTW9Ba18xbjVzUDhyRzFOaTFONndUckc4MVJR?oc=5",
+   "date": "Sun, 13 Dec 2026 23:19:07 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Consumer Defensive Stocks Are Soaring. Is It Time to Invest? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcTZXYXNtVGhGYlZidXRzOEJoUGU3VjYzaEF1UFJmMXRRWkNkaTlGNXZJbjByMmx0UkhlYmtYWlN5M0lyWTM4NFlWLUtRMlVaaFZzUndiQjZ6eVNpZUlHWWRMQlpsLWcxcWpNSDlCVERVd09MZDlNV2w3M0c0ZWV5T0FwN0VvYkE5WW9wUzVVemc5c3hzNXNYWG1NbW1KVlBoLXdjSGdB?oc=5",
+   "date": "Sun, 13 Dec 2026 23:43:01 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Consumer Defensive Stocks Are Soaring. Is It Time to Invest? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZGdVTVRoUWtkTzQ3OXlrUy0tRDhTS3NCRGhPOGxtRXJHcXhPOXgwVHp6dkNiQ0N5bjl6LTBvdFNIbjUyZzE2QmRadmwxb3BWdFRfNi00YVZPSEdKLWw3enhCSzF5a0xkbXFURXpJZGRwYkFNMVhCdVJsNDdTdEZhN3BvLUs3X0ZEZ0dMRw?oc=5",
+   "date": "Sun, 13 Dec 2026 23:43:00 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 13, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWFp6MDExWHk2cEswTEgteHNmdDlSbkY4RHFGNEJiTXl4TGhIUi1iX3NFakhRczVtak1wVVQxdU9STTNJM1c5R3liLXdfNEJrSUdwcFMtUXN3aWxhSkZZV1V5V1Y3RmI4LWpXZHRXLUt4dzVMZTVreWZNR2xfUlpPNzg5TEppUlROQ0taZFI0YUMwX2Q1SnlzN1VuV0hJU2ZQYlZOaVlXT1IwOU54enc?oc=5",
+   "date": "Mon, 14 Dec 2026 00:03:39 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 13, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTVpPclVpSTFFNFRJZXNpSnRmNlBCckV6YVUxRmFlYkhOMV8tRExXVXhOTGktVEpaUXJCVzZnTGhLRUhMMEg1VkZKLVJ6RnVnMWJmc3A5aWJSQ0kyRWhBNXQ2aGZwY2daMjJtaGpDclRORVo4TDczVEl1TEJOSy1uM2d2WjZrQVJnMDVmc3RFVFozZk9YZTJVOG51M0pGeU94Tk5TYXBFbHdGOVIxdVIw?oc=5",
+   "date": "Mon, 14 Dec 2026 00:03:40 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Kevin O’Leary Predicts Quantum Computing Will Become ‘Major Part’ of Crypto Conversation in 2027: ‘I’d Suggest Finding a Way to Own Some’ - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRElBekF1Y3Njc2FyN0pMUzNoZ3J4NmZOVDRieGFRUzFlaFhJRWxRbGpjVDIxeDhIa0JoX2FPTDdJQ1k1a2w2T2pMeTNQT1E0TFFDejkxTkxEd29vMVYtZklVWUI0RkJLSkFtRDVMb3liMy1La2JGZ1ZfVWdGUzVlR2ZnOVRScXZsRzc0TnZOTEhCS3dOeG93bWpOaw?oc=5",
+   "date": "Sun, 13 Dec 2026 22:30:06 GMT",
+   "vu_le": "2026-12-14T00:10:37.876932+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "BinDawood Holding Closes €135 Million Purchase of Bankrupt Estonian Dairy Maker E-Piim - Wisevoter",
@@ -6426,106 +6510,7 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc3BOMmlIV21oa2oxTy00TFRVZEsySWRlemJnX1llTjFPRUkyRXBvMVZZc19BNVRPdEo5bWRQSHJaa0VxeVZiRmg4Tnl3bFN6bzk3VUpmUHVwRUIzU2l6UVNNc2tqeEhhdEV2YUNORXpkQ1hCd1Z1WnJTa2M3bG91ZkE5cHJ2aWZUMGx0UXdKazBqVXU3Umc1M1E2cjIxZG50YUNrQ1I2UHpXU0hEQmc?oc=5",
    "date": "Sun, 13 Dec 2026 10:51:50 GMT",
    "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "SpaceX's 4.3-Gigawatt Bloom Energy Plan Could Be Worth $14 Billion -- More Than 3 Times Bloom's 2026 Revenue. Here's Why I'm Still Not Chasing the Stock. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFVhYlhQQl9FYWV0SzBvd05PdkFQNjNkTlNCeDFFa1lXM01ZcWh2YjZ0WW5HUmJjZjFtWTY3c0VrMmMyMEY4UEFrS21JazE4bTllZlNxWHVNaTRJOE9hOVNvbXpzVjNlRGYyUEtMX1hENi1jckZnYkswTi1acXFaVmlPNmVsRWxRYVZuRFFNUWpQaXdEWlE?oc=5",
-   "date": "Sun, 13 Dec 2026 03:35:00 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Foreign Net Selling in Indonesian Stocks Tops $5.7 Billion as Market Cap Halves to $477 Billion - InvestorTrust",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ21OTDIzUW9HWEFMWXkyNG83SFRyaHdTMFoxUzJicFVYbmJfYjh1TmxnVEhQQ0c5by1wdl9QYU50RmZ6UzBWSTVlYWZKeUdSNlNhVWx3cjR3ZFhQVEJCNXZLM1RRQWJIMXpKd2JTdWtHQkZkNTEtX3RfVGVsRGtXdlRoQXBiRDE2LWRlbEFMVWI2aC1ZZ0pKeTZlYTljNkxuR3Rvc3lQTUxyUllsY05IS3Qtb05wS09xbHJjSVNONFYwUGlPS1R4aF9JQQ?oc=5",
-   "date": "Sun, 13 Dec 2026 09:32:00 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Unprecedented Fear Is Gripping the Crypto Market. Here's What I'm Buying. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNXR3clVFQ3B2NG5sVnByTUtZWHUxdXRhTjNRVXBwbHZNM1dCcmtYRmlfbzltZ1AwM3M3cFNUTllfLU1kSVFYU1lNbHh5VjA5VWMyams2cWh4bU05NlFMeE5xQmZlNng4Vlg2QlYzRjctZk5YMFFPVS1OVEZHQ095bm5yNGVYYmM0T0poSUJMNVFERmp4bHlGRHJfNEt2MExBc2RhMEtVbkVmZw?oc=5",
-   "date": "Sun, 13 Dec 2026 11:26:02 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 13, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ01YZ29YVlpCV282Mm1fR213NHQ3RV83ZGxBYi00cjdYUUI2dlp4M2E5MUg2UHYybWkzUFdsNktsUnZIcC1MVDFkUzNOOEx4R2tSX0dvblBjQ1Jvc2ZXclJXd2pkbXdueGd4a29YY0wwckx6N0pqTnVyejJiQ1d0WG9VajBiM0IwSldrRkZGRjNJbXNBSGw2bHp3bzlfYlNwWlNyOHcxckhCeklSZkE?oc=5",
-   "date": "Sun, 13 Dec 2026 10:05:18 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Analysis: Bitcoin Struggles as Litecoin Stands Out - FOREX.com",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNElmcnVWSC1rUW14RURRSnFVSWhlZUUzRmhWUUd3T2wweVhTVEYxQ0VQNUdlMkliSEFTbUNmZWhWeXh2SEUzNmQzYWxKOTVqZWdVQnBpRjlzLTNiOUhsVDNUVGZCUFJjYW5qM3FoZWQwT3dnZFM5Wk5YeUZuZkVqWk1OeHdlejcxeUJZNDFOTWZCOE5BY01icEdreGZEQ3Z1MG1hZGF3?oc=5",
-   "date": "Sun, 13 Dec 2026 10:22:29 GMT",
-   "vu_le": "2026-12-13T11:50:38.679648+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Au salon de Dubaï, les Emirats maintiennent leurs ambitions dans l'IA malgré le conflit - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNc250MFBFQlhuOG5mVElFZ2c5XzRUNzZoY0UwRF9qb1lBa2UwXzNiakFFWS15R0V1REUwSE9MaURIeThoUDhsYTJIU1pDdnBVWG5NdTBtTVNlekhXSVpWNFg1ZXh3SUY0M3NUdHZxcHpsOXdhY1BMSkdtSnVESlhJTmR2N3BCSnBSYUFKQlJVQzNTSWQ1QXpUUXlUOGo3Z1ljcHNpSTd3U0pVRUtFZVpmOGR3NUhRT0dleTM0WUhpR3V3SmE0YnBZclN3OXdxcnlOSFZEdVlGMGdwczlsQ2R1NUdDQ0I0QkV3dnBjekcxWEwzQVJXa3pIX0Q2R01XRm5kOHhEMWJCbW83ekROTkRQRFlrRQ?oc=5",
-   "date": "Sat, 12 Dec 2026 17:34:00 GMT",
-   "vu_le": "2026-12-13T11:40:35.649550+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "2 Vanguard Index Funds to Buy Now to Beat the S&P 500 in 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSW1ybGE1ZUR0azlMak50Y0E0RWR6MVlnaGF6U0dxaGtjLXZ6YzVwd0czVTFIaDdhY2tnOUthOEpVUV9Eclh5NkM0RGtfVHZjLTFsUkRsVFVncnhJV1FBZ2pBZ29DNDRwVndNc2ptbFQ5UEJlTmFYVFg5Nlh4Y0pkMzdhbWs0QkRLenQxRUZ3OHlhRXgtaVBQZkwxZHZsVVB1dm93NEI4dzFLSnlvUHRvNndzSnZvanpFNld2LVZQQ1FmSlhBMWxXQTY3UHlQZHY4aG1xODJB?oc=5",
-   "date": "Sat, 12 Dec 2026 11:47:46 GMT",
-   "vu_le": "2026-12-13T11:40:35.649550+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Should Earnings Revisions Require Action From PayPal Stock Investors? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdhYnBSVVRTbXM0a3lOZUhzX1EtQUFFTTJtRGFrOGNqdUhISVo4ME4tVWtoNGRnWkdTc3NFWUZUYnEyUG9hQWN6UXNFSUtQWDltbGQ4OEVOWUJDRGZCNlJYYTFjaUZsdXdFTjdVX1NvdXhSdkVMRW50bW9rcjV1RlM4X3lwcllCS2pZanNHblNVWEhwcXNqSXNWOF9WSmpJeUo3NnNpM0M?oc=5",
-   "date": "Sat, 12 Dec 2026 21:12:02 GMT",
-   "vu_le": "2026-12-13T11:40:35.649550+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "UBS Group (SWX:UBSG) Leadership Changes Leave Its Undervalued Narrative In Focus - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa0ZKOEpiekxqU3pWd1FjQ1Y4VHpabkVYdm9aX1hTQzZ3c1RxajhyZFlOdnBtaE5xaEtfZktzTUFTekZsS1pHOVVINmtyVEJuRWRYUDVwUDBUTlgxVTltMTZicjBwbGxHUmtHUi1CVlVNSzhURU9VV0VNRFhlM1JsSWVZYkQ2dVN1ZnlNaFlxNTVRWTlyNEd1LVBn?oc=5",
-   "date": "Sat, 12 Dec 2026 18:15:41 GMT",
-   "vu_le": "2026-12-13T11:40:35.649550+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto market week 50: Bitcoin winners and losers - CryptoTicker.io",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByVDdqSXRrZ1FXM1c3Yi15MGhWTVNLbllmWVp1NmVaTzdxZi1nUkZ3Z3ZBT1Z1TkUxdnVYUWJJUlBHRFlucl9KWUhPSDl5blNnM1h4dXBNcmxYTEJqZFZiV1BxZ2c2QXNBOU0tSVN1b09Kbmtt?oc=5",
-   "date": "Sun, 13 Dec 2026 11:15:26 GMT",
-   "vu_le": "2026-12-13T11:40:35.649550+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: 3 Cryptocurrencies That Will Be Worth More Than Ethereum 5 Years From Now - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZm90MnhZT2o5Tnhoek83MjF3NUUydkhZR184azBISnZ3S291WjRiYUtZNk5QM0pOXzdnekdTNFB6LVVwdGx1bHpmcnhMQ0RlVGZWeXNVVy1XNF9zMndWeWlJd3NhVm5qcThSUjRtOHRPalRrVmVDODhDaVJlTDJPSnJfV0JPTHJoOFg5NW9USWs0NXhQRWxJaTNORUgtS0VsMTFvX2liZkQ?oc=5",
-   "date": "Sun, 13 Dec 2026 10:25:01 GMT",
-   "vu_le": "2026-12-13T11:40:35.649550+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 13, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMEhNa1J3RnUxMkV1NUFXakp3bE0xcUlteFhrOEFERWZZZERUNzZEa2tjM2h1VkZJcHRhWVktWlgwd3ltUHRTNUdUWE5lQmUxcDBmS3RXWloxWHRPZHA5QXV5Tl9kdHdURW01dE45WU4tb2hfeXdUemdReHJ2NGhxdkFYV2hDZHZ0NGpFOHRXbVI4ckJlakVtTk9WT21YUVZyMVhDb0pWRzNJbWFUWUhWQndBZDA?oc=5",
-   "date": "Sun, 13 Dec 2026 07:04:50 GMT",
-   "vu_le": "2026-12-13T11:40:35.649550+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
