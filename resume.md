@@ -11,15 +11,15 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22126.37 HKD, jour -0.92 %, mois -7.31 %
 - SSE Composite Index (SSE:000001) : 3627.5643 , jour -0.14 %, mois -0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 25.39 USD, jour 3.21 %, mois 35.2 %
-- Gold (TVC:GOLD) : 3710.25 USD, jour 1.22 %, mois -4.29 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 83.27 USD, jour -1.4 %, mois -13.12 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07721 USD, jour 0.27 %, mois -2.56 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41981.69 EUR, jour -1.36 %, mois -27.93 %
+- Gold (TVC:GOLD) : 3707.37 USD, jour 1.14 %, mois -4.36 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 83.18 USD, jour -1.5 %, mois -13.21 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07644 USD, jour 0.2 %, mois -2.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41968.76 EUR, jour -1.39 %, mois -27.96 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.835 , jour -0.25 %, mois -5.73 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500428.47706425, PER 0.1, volume x6.29 la normale
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x258.34 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x268.42 la normale
 - Eneva S.A. Sponsored ADR (OTC:ENEVY, secteur Utilities) jour 54.25 %, mois 54.25 %, prix 9.44 USD, capi 9141604446.965899, PER 50.8, volume x90.46 la normale
 - Beyond Meat, Inc. (NASDAQ:BYND, secteur Consumer Non-Durables) jour 36.18 %, mois 96.15 %, prix 10.69 USD, capi 200498788.42547768, PER None, volume x1.49 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3441746835.8976, PER 13.5, volume x2.58 la normale
@@ -30,9 +30,9 @@ POSITIONS ET INDICES :
 - Kyverna Therapeutics, Inc. (NASDAQ:KYTX, secteur Health Technology) jour 16.67 %, mois -16.61 %, prix 4.62 USD, capi 292085502.3333334, PER None, volume x2.51 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295830539.704332, PER None, volume x164.13 la normale
+- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.16 la normale
 - Silver Mines Limited (OTC:SLVMF, secteur Non-Energy Minerals) jour -36.29 %, mois -62.05 %, prix 0.023 USD, capi 222411128.7591, PER None, volume x1.29 la normale
-- Absci Corporation (NASDAQ:ABSI, secteur Health Technology) jour -33.32 %, mois -26.84 %, prix 6.855 USD, capi 1184172559.0243194, PER None, volume x19.68 la normale
+- Absci Corporation (NASDAQ:ABSI, secteur Health Technology) jour -33.32 %, mois -26.84 %, prix 6.855 USD, capi 1184172559.0243194, PER None, volume x19.7 la normale
 - Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour -24.55 %, mois -52.65 %, prix 2.32 USD, capi 1756150109.996748, PER None, volume x1.21 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour -22.72 %, mois 77.47 %, prix 4.49 USD, capi 507980369.51807237, PER None, volume x0.65 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415312.500364, PER 5.3, volume x13.33 la normale
@@ -42,9 +42,9 @@ POSITIONS ET INDICES :
 - Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour -15.51 %, mois -45.44 %, prix 3.05 USD, capi 221120293.19944596, PER None, volume x0.54 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x257.71 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x268.42 la normale
 - Irenic Acquisition Corp. Class A (NASDAQ:IACQ, secteur Finance) jour 2.3 %, mois 2.82 %, prix 10.22 USD, capi 329815230.78000003, PER None, volume x214.81 la normale
-- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295830539.704332, PER None, volume x164.13 la normale
+- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.16 la normale
 - Gulf Marine Services PLC (OTC:GLMSF, secteur Industrial Services) jour 8.88 %, mois -4.9 %, prix 0.233 USD, capi 268454691.3937093, PER 878.8, volume x131.53 la normale
 - Origin Energy Limited Unsponsored ADR (OTC:OGFGY, secteur Energy Minerals) jour 0.53 %, mois -1.97 %, prix 8.0725 USD, capi 13692252177.558899, PER 12.9, volume x124.15 la normale
 - Eneva S.A. Sponsored ADR (OTC:ENEVY, secteur Utilities) jour 54.25 %, mois 54.25 %, prix 9.44 USD, capi 9141604446.965899, PER 50.8, volume x90.46 la normale
@@ -102,14 +102,14 @@ POSITIONS ET INDICES :
 ÉCRAN Allemagne : plus fortes baisses :
 - Silver Mines Limited (LSX:A0LEFD, secteur Non-Energy Minerals) jour -36.45 %, mois -75.38 %, prix 0.0197 EUR, capi 207046228.16683885, PER None, volume x4.83 la normale
 - Silver Mines Limited (GETTEX:SWQ, secteur Non-Energy Minerals) jour -32.43 %, mois -72.41 %, prix 0.02 EUR, capi 207046228.16683885, PER None, volume x5.06 la normale
-- Silver Mines Limited (LS:A0LEFD, secteur Non-Energy Minerals) jour -31.23 %, mois -72.39 %, prix 0.0196 EUR, capi 207046228.16683885, PER None, volume x2.48 la normale
+- Silver Mines Limited (LS:A0LEFD, secteur Non-Energy Minerals) jour -29.82 %, mois -71.83 %, prix 0.02 EUR, capi 207046228.16683885, PER None, volume x3.19 la normale
 - Heidelberg Materials AG (XETR:HEI, secteur Non-Energy Minerals) jour -7.12 %, mois -5.51 %, prix 169.05 EUR, capi 31995947693, PER 15.0, volume x2.79 la normale
+- NEL ASA (GETTEX:D7G, secteur Producer Manufacturing) jour -6.73 %, mois -10.92 %, prix 0.1664 EUR, capi 329618062.29731613, PER None, volume x0.33 la normale
 - Arafura Rare Earths Limited (GETTEX:REB, secteur Non-Energy Minerals) jour -6.03 %, mois -18.2 %, prix 0.0764 EUR, capi 474387104.47426474, PER None, volume x1.43 la normale
 - Pfizer Inc. (TRADEGATE:PFE, secteur Health Technology) jour -5.04 %, mois -5.78 %, prix 24.7 EUR, capi 148358234496.97916, PER 40.0, volume x2.51 la normale
 - Sandisk Corporation (TRADEGATE:BW9, secteur Electronic Technology) jour -4.97 %, mois -23.65 %, prix 76.5 EUR, capi 91344089100.82758, PER 5.6, volume x0.83 la normale
 - NVIDIA Corporation (XETR:NVD, secteur Electronic Technology) jour -4.64 %, mois -25.19 %, prix 112.72 EUR, capi 2761918122078.5503, PER 13.5, volume x0.73 la normale
 - Prospect Capital Corporation (TRADEGATE:RK8, secteur Miscellaneous) jour -4.52 %, mois -17.84 %, prix 1.036 EUR, capi 619591088.3346831, PER None, volume x2.26 la normale
-- NVIDIA Corporation (GETTEX:NVD, secteur Electronic Technology) jour -4.37 %, mois -25.36 %, prix 110.6 EUR, capi 2761918122078.5503, PER 13.3, volume x0.99 la normale
 
 ÉCRAN Allemagne : volumes anormaux :
 - PUMA SE (TRADEGATE:PUM, secteur Consumer Non-Durables) jour -3.67 %, mois -27.61 %, prix 18.895 EUR, capi 2881038749, PER None, volume x15.11 la normale
@@ -292,15 +292,15 @@ POSITIONS ET INDICES :
 - CTS Eventim AG & Co. KGaA (LSIN:0EEE, secteur Consumer Services) jour 0.14 %, mois 20.92 %, prix 72.55 EUR, capi 5765255342.67018, PER 23.3, volume x4.9 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.2 %, mois -9.83 %, prix 39.44 USD, capi 3238908742706, PER 2.1, volume x1.64 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.12 %, mois -8.71 %, prix 39.72 USD, capi 3238908742706, PER 2.1, volume x0.75 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.2 %, mois -9.83 %, prix 39.44 USD, capi 3238908742706, PER 2.1, volume x1.77 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.51 %, mois -13.34 %, prix 262.57 USD, capi 3190068151739.8047, PER 13.7, volume x0.87 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.57 %, mois -13.66 %, prix 258.92 USD, capi 3188177659905.0996, PER 13.5, volume x0.91 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -3.56 %, mois -29.83 %, prix 119.22 USD, capi 2861280063571.784, PER 12.8, volume x1.11 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.04 %, mois 3.81 %, prix 52.52 USD, capi 1684920765758, PER 1.8, volume x0.2 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 0.49 %, mois -5.04 %, prix 743.26 USD, capi 952067278696.114, PER 10.0, volume x1.09 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -1.25 %, mois -16.17 %, prix 290.41 USD, capi 771215579891.2542, PER 12.2, volume x1.59 la normale
-- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -5.38 %, mois -12.33 %, prix 117.46 USD, capi 630734964600.9525, PER 6.5, volume x1.1 la normale
+- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -5.38 %, mois -12.33 %, prix 117.46 USD, capi 630734964600.9525, PER 6.5, volume x1.11 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -2.01 %, mois -11.9 %, prix 43.44 USD, capi 403700094566.7573, PER 11.7, volume x1.01 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
@@ -316,6 +316,13 @@ POSITIONS ET INDICES :
 - SPIE SA (EURONEXT:SPIE, secteur Commercial Services) jour 0.58 %, mois 6.8 %, prix 48.7 EUR, capi 8487200553.000001, PER 27.4, volume x2.28 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] History says this year’s run-up in stocks warrants a 30% plunge in the Nasdaq - Business Insider
+- [Intelligence artificielle] The 3 Best Artificial Intelligence (AI) Stocks to Own Alongside Anthropic - The Motley Fool
+- [Pays émergents] Omdia: India’s PC Market Declines 8.8% in 3Q26 as Early Buying Unwinds and Component Costs Rise - FinancialContent
+- [Pays émergents] EM Bonds: 'Macro Is Back' - Seeking Alpha
+- [Pays émergents] Petrobras revives Albacora production in Brazil’s Campos Basin (PBR:NYSE) - Seeking Alpha
+- [Défense, énergie, matières premières] Electro Optic Systems Holdings Limited (EOS.AX) stock price, news, quote and history - Yahoo Finance Singapore
+- [Crypto] Strategy Bought Another 500 Bitcoin. Who Else Is Buying BTC During the Crypto Crash? - 24/7 Wall St.
 - [Marchés mondiaux] Dow falls over 700 pts as energy shares slide, Oracle rally fails to lift tech sentiment - The Economic Times
 - [Rachats et fusions] Air Industries Group (AIRI): Tenax sues Air Industries over terminated merger deal - Quantisnow
 - [Petites valeurs en croissance] Clorox (CLX) Stock May Be 49% Undervalued On Cash Flow - Simply Wall St
@@ -453,11 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] HYPE price on Dec 15, 2026 at 1pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Should You Buy Anthropic Stock Before It Joins the Nasdaq-100 on Dec. 21? - The Globe and Mail
 - [Bourse de Paris et Europe] Les Bourses européennes terminent dans le rouge - Zonebourse Suisse
-- [Défense, énergie, matières premières] MIB below 48,700 points, defense stocks hold up, luxury stocks down - marketscreener.com
-- [Crypto] XRP price at Dec 15, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product - CoinDesk
-- [Anthropic] Should You Buy Anthropic Stock Before It Joins the Nasdaq-100 on Dec. 21? - The Globe and Mail
-- [Bourse de Paris et Europe] Le Cac 40 finit en baisse de plus de 1%, les valeurs liées à l'IA dans le rouge malgré le bond d'Oracle à Wall Street - Les Echos
-- [Bourse de Paris et Europe] Les Bourses européennes terminent dans le rouge - Yahoo Finance France
-- [Bourse de Paris et Europe] Les Bourses européennes terminent dans le rouge - tv5monde
-- [Banques centrales et taux] BCE : la hausse de décembre devrait m
+- [Défense, énergie, matières premières] MIB below 48,700 points, defense stoc
