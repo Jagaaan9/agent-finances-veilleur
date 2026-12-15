@@ -7,14 +7,14 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 23308.7494 , jour -1.18 %, mois -8.26 %
 - CAC 40 Index (EURONEXT:PX1) : 8216.08 , jour -0.17 %, mois -1.53 %
 - STOXX 50 (TVC:SX5E) : 6075.16 EUR, jour -0.0 %, mois -4.94 %
-- Japan 225 Index (TVC:NI225) : 58683.34 JPY, jour 1.94 %, mois -4.15 %
+- Japan 225 Index (TVC:NI225) : 58363 JPY, jour -0.55 %, mois -4.67 %
 - Hang Seng Index (TVC:HSI) : 22332.38 HKD, jour 0.47 %, mois -6.45 %
 - SSE Composite Index (SSE:000001) : 3632.585 , jour 0.1 %, mois -0.71 %
 - VOLATILITY S&P 500 (TVC:VIX) : 24.6 USD, jour 5.85 %, mois 30.99 %
-- Gold (TVC:GOLD) : 3662.61 USD, jour -0.08 %, mois -5.52 %
+- Gold (TVC:GOLD) : 3664.011 USD, jour -0.04 %, mois -5.48 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 84.45 USD, jour -0.06 %, mois -11.88 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07437 USD, jour 0.01 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42647.82 EUR, jour -3.45 %, mois -31.21 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07423 USD, jour -0.0 %, mois -2.83 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42523.48 EUR, jour -0.09 %, mois -27.0 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.847 , jour -1.02 %, mois -5.5 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,16 +30,16 @@ POSITIONS ET INDICES :
 - IRulya Therapeutics Inc. (NASDAQ:IRLA, secteur Health Technology) jour 21.65 %, mois 47.71 %, prix 59.01 USD, capi 639755140.2210625, PER None, volume x1.23 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x35.02 la normale
+- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x35.03 la normale
 - Silver Mines Limited (OTC:SLVMF, secteur Non-Energy Minerals) jour -35.65 %, mois -40.43 %, prix 0.0361 USD, capi 242660787.9066, PER None, volume x67.01 la normale
 - LiveWire Group, Inc. (NYSE:LVWR, secteur Consumer Durables) jour -34.73 %, mois -25.2 %, prix 0.3277 USD, capi 273200164, PER None, volume x1.44 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -33.3 %, mois 52.63 %, prix 14.5 USD, capi 969860039, PER None, volume x2.14 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -33.3 %, mois 52.63 %, prix 14.5 USD, capi 969860039, PER None, volume x2.15 la normale
 - Deep Fission, Inc. (NASDAQ:FISN, secteur Producer Manufacturing) jour -21.57 %, mois 93.24 %, prix 4 USD, capi 235638359.52380952, PER None, volume x0.97 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415271.9840145, PER 5.3, volume x13.33 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344341.054094, PER 6.4, volume x1.04 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -18.04 %, mois 82.44 %, prix 1.59 USD, capi 416393034.75842696, PER None, volume x3.86 la normale
 - Johnson Outdoors Inc. Class A (NASDAQ:JOUT, secteur Consumer Durables) jour -17.4 %, mois -47.26 %, prix 25.09 USD, capi 260185990.30164012, PER None, volume x4.16 la normale
-- Ocugen Inc (NASDAQ:OCGN, secteur Health Technology) jour -17.08 %, mois -8.55 %, prix 0.812 USD, capi 275516951.00550455, PER None, volume x1.02 la normale
+- Ocugen Inc (NASDAQ:OCGN, secteur Health Technology) jour -17.08 %, mois -8.55 %, prix 0.812 USD, capi 275516951.00550455, PER None, volume x1.03 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
 - Gulf Marine Services PLC (OTC:GLMSF, secteur Industrial Services) jour 8.88 %, mois -4.9 %, prix 0.233 USD, capi 268454678.7459979, PER 878.8, volume x131.53 la normale
@@ -49,7 +49,7 @@ POSITIONS ET INDICES :
 - Crown Reserve Acquisition Corp. I Class A (NASDAQ:CRAC, secteur Finance) jour 0.1 %, mois 0.97 %, prix 10.39 USD, capi 232411305.9874639, PER 41.6, volume x48.99 la normale
 - Helix Acquisition Corp. III Class A (NASDAQ:HLXC, secteur Finance) jour 0 %, mois 0 %, prix 10.29 USD, capi 226997388.0348837, PER None, volume x46.93 la normale
 - PUMA SE Unsponsored ADR (OTC:PUMSY, secteur Consumer Non-Durables) jour -5.07 %, mois -26.95 %, prix 2.06 USD, capi 3541092228.4708, PER None, volume x35.66 la normale
-- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x35.02 la normale
+- Cabaletta Bio, Inc. (NASDAQ:CABA, secteur Health Technology) jour -70.78 %, mois -79.97 %, prix 0.2684 USD, capi 201180848, PER None, volume x35.03 la normale
 - Daifuku Co., Ltd. (OTC:DAIUF, secteur Producer Manufacturing) jour -0.23 %, mois -6.98 %, prix 27.925 USD, capi 10557228280.640795, PER 20.4, volume x33.61 la normale
 - Chorus Aviation Inc. (OTC:CHRRF, secteur Transportation) jour 1.21 %, mois 3.05 %, prix 26 USD, capi 564170726.1931188, PER 16.5, volume x29.51 la normale
 
@@ -313,6 +313,10 @@ POSITIONS ET INDICES :
 - Louis Hachette Group SA (EURONEXT:ALHG, secteur Miscellaneous) jour 1.67 %, mois 6.2 %, prix 1.884 EUR, capi 1855033499, PER 81.2, volume x0.86 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Banks and AI chip stocks drag Wall Street lower - CommBank
+- [Intelligence artificielle] House Approves AI, Chip Control Legislation in Lame-Duck Push - Bloomberg Government News
+- [Petites valeurs en croissance] Kirin (TSE:2503) Stock Could Be Undervalued Based On Cash Flow - Yahoo Finance
+- [Crypto] The Crypto Market Is Quietly Melting - Investing.com
 - [Anthropic] Analysts Set Anthropic Stock Price Target for 12 Months - Coinpedia
 - [Anthropic (FR)] Anthropic bénéficiera de l’impact de l’IA de pointe sur l’humanité, selon Deutsche Bank - Zonebourse Suisse
 - [Marchés mondiaux] Wall Street makes bold call on Anthropic stock after 46% rally - TheStreet
@@ -459,7 +463,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Hercules Capital: Powerful 12% Yield With Hidden Growth Engine (NYSE:HTGC) - Seeking Alpha
 - [Petites valeurs en croissance] Japan's Nikkei Average Briefly Reclaims 59,000 Level, Closes Up 1,118 Points on Semiconductor Rally; Gains Capped - BigGo Finance
 - [Pays émergents] Indian Stocks Eye A Higher Open As Oil Prices Ease - Finimize
-- [Défense, énergie, matières premières] European shares edge lower as miners, defence stocks drag; Puma tumbles - Reuters
-- [Crypto] SOL price on Dec 14, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Intelligence artificielle] Can Congress Stop Nvidia From Selling AI Chips to China? - No Labels
-- [Intelligence artificielle] Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025? - The Globe and Mail
