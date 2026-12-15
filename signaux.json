@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-15T00:00:36.329304+00:00",
+ "mis_a_jour": "2026-12-15T00:10:35.466306+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -8,7 +8,7 @@
    "devise": "USD",
    "jour_pct": 1.29,
    "mois_pct": 10.5,
-   "volume": 153513365,
+   "volume": 153544311,
    "volume_relatif": 0.98,
    "capitalisation": 1646903952547.3286,
    "per": null,
@@ -52,7 +52,7 @@
    "devise": "",
    "jour_pct": -1.18,
    "mois_pct": -8.26,
-   "volume": 7642172560,
+   "volume": 7648820307,
    "volume_relatif": 0.89,
    "capitalisation": null,
    "per": null,
@@ -90,10 +90,10 @@
   {
    "nom": "Japan 225 Index",
    "symbole": "TVC:NI225",
-   "prix": 58363,
+   "prix": 58266.77,
    "devise": "JPY",
-   "jour_pct": -0.55,
-   "mois_pct": -4.67,
+   "jour_pct": -0.71,
+   "mois_pct": -4.83,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3664.011,
+   "prix": 3664.44,
    "devise": "USD",
-   "jour_pct": -0.04,
-   "mois_pct": -5.48,
+   "jour_pct": -0.03,
+   "mois_pct": -5.47,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.07423,
+   "prix": 1.07407,
    "devise": "USD",
-   "jour_pct": -0.0,
-   "mois_pct": -2.83,
-   "volume": 2710,
+   "jour_pct": -0.02,
+   "mois_pct": -2.84,
+   "volume": 3525,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 42523.48,
+   "prix": 42645.57,
    "devise": "EUR",
-   "jour_pct": -0.09,
-   "mois_pct": -27.0,
-   "volume": 0.0006,
+   "jour_pct": 0.2,
+   "mois_pct": -26.79,
+   "volume": 0.604517,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -202,10 +202,10 @@
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 4.847,
+   "prix": 4.853,
    "devise": "",
-   "jour_pct": -1.02,
-   "mois_pct": -5.5,
+   "jour_pct": 0.12,
+   "mois_pct": -5.38,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -251,7 +251,7 @@
     "devise": "USD",
     "jour_pct": 32.64,
     "mois_pct": -19.26,
-    "volume": 517638,
+    "volume": 517670,
     "volume_relatif": 3.03,
     "capitalisation": 218518328.44159073,
     "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 28.71,
     "mois_pct": 2.82,
-    "volume": 1072178,
+    "volume": 1072189,
     "volume_relatif": 1.26,
     "capitalisation": 358610971.3811881,
     "per": null,
@@ -365,8 +365,8 @@
     "devise": "USD",
     "jour_pct": -70.78,
     "mois_pct": -79.97,
-    "volume": 158082646,
-    "volume_relatif": 35.03,
+    "volume": 158165192,
+    "volume_relatif": 35.04,
     "capitalisation": 201180848,
     "per": null,
     "bourse": "NASDAQ",
@@ -407,8 +407,8 @@
     "devise": "USD",
     "jour_pct": -33.3,
     "mois_pct": 52.63,
-    "volume": 241127,
-    "volume_relatif": 2.15,
+    "volume": 241627,
+    "volume_relatif": 2.16,
     "capitalisation": 969860039,
     "per": null,
     "bourse": "NASDAQ",
@@ -463,7 +463,7 @@
     "devise": "USD",
     "jour_pct": -18.04,
     "mois_pct": 82.44,
-    "volume": 1757240,
+    "volume": 1757342,
     "volume_relatif": 3.86,
     "capitalisation": 416393034.75842696,
     "per": null,
@@ -491,7 +491,7 @@
     "devise": "USD",
     "jour_pct": -17.08,
     "mois_pct": -8.55,
-    "volume": 17574554,
+    "volume": 17575718,
     "volume_relatif": 1.03,
     "capitalisation": 275516951.00550455,
     "per": null,
@@ -605,8 +605,8 @@
     "devise": "USD",
     "jour_pct": -70.78,
     "mois_pct": -79.97,
-    "volume": 158082646,
-    "volume_relatif": 35.03,
+    "volume": 158165192,
+    "volume_relatif": 35.04,
     "capitalisation": 201180848,
     "per": null,
     "bourse": "NASDAQ",
@@ -2077,20 +2077,6 @@
     "secteur": "Producer Manufacturing"
    },
    {
-    "symbole": "SSE:600537",
-    "nom": "EGing Photovoltaic Technology Co., Ltd. Class A",
-    "prix": 0.8,
-    "devise": "CNY",
-    "jour_pct": -10.11,
-    "mois_pct": -56.04,
-    "volume": 142545547,
-    "volume_relatif": 2.4,
-    "capitalisation": 958809125,
-    "per": null,
-    "bourse": "SSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "SZSE:000838",
     "nom": "CASIN Real Estate Development Group Co., Ltd. Class A",
     "prix": 0.8,
@@ -2103,6 +2089,20 @@
     "per": null,
     "bourse": "SZSE",
     "secteur": "Finance"
+   },
+   {
+    "symbole": "SSE:600537",
+    "nom": "EGing Photovoltaic Technology Co., Ltd. Class A",
+    "prix": 0.8,
+    "devise": "CNY",
+    "jour_pct": -10.11,
+    "mois_pct": -56.04,
+    "volume": 142545547,
+    "volume_relatif": 2.4,
+    "capitalisation": 958809125,
+    "per": null,
+    "bourse": "SSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "SZSE:002514",
@@ -3177,7 +3177,7 @@
     "devise": "USD",
     "jour_pct": 17.8,
     "mois_pct": 198.5,
-    "volume": 64048736,
+    "volume": 64075630,
     "volume_relatif": 0.82,
     "capitalisation": 921277459.8702066,
     "per": null,
@@ -3261,7 +3261,7 @@
     "devise": "USD",
     "jour_pct": -18.04,
     "mois_pct": 82.44,
-    "volume": 1757240,
+    "volume": 1757342,
     "volume_relatif": 3.86,
     "capitalisation": 416393034.75842696,
     "per": null,
@@ -3413,20 +3413,6 @@
   ],
   "États-Unis : grosses sociétés à PER bas": [
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 39.92,
-    "devise": "USD",
-    "jour_pct": -0.13,
-    "mois_pct": -8.73,
-    "volume": 553112,
-    "volume_relatif": 0.32,
-    "capitalisation": 3304293313324,
-    "per": 2.1,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 40.17,
@@ -3441,13 +3427,27 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 39.92,
+    "devise": "USD",
+    "jour_pct": -0.13,
+    "mois_pct": -8.73,
+    "volume": 553112,
+    "volume_relatif": 0.32,
+    "capitalisation": 3304293313324,
+    "per": 2.1,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOG",
     "nom": "Alphabet Inc. Class C",
     "prix": 263.04,
     "devise": "USD",
     "jour_pct": -0.66,
     "mois_pct": -12.29,
-    "volume": 19667202,
+    "volume": 19674189,
     "volume_relatif": 0.82,
     "capitalisation": 3239030010944.12,
     "per": 13.7,
@@ -3461,7 +3461,7 @@
     "devise": "USD",
     "jour_pct": -0.84,
     "mois_pct": -12.01,
-    "volume": 33486446,
+    "volume": 33498304,
     "volume_relatif": 0.89,
     "capitalisation": 3238810038969.9434,
     "per": 13.9,
@@ -3475,7 +3475,7 @@
     "devise": "USD",
     "jour_pct": -3.07,
     "mois_pct": -27.24,
-    "volume": 212384198,
+    "volume": 212532647,
     "volume_relatif": 0.78,
     "capitalisation": 2966879992789.7363,
     "per": 13.3,
@@ -3489,7 +3489,7 @@
     "devise": "USD",
     "jour_pct": -3.49,
     "mois_pct": 3.85,
-    "volume": 2391116,
+    "volume": 2391136,
     "volume_relatif": 0.47,
     "capitalisation": 1659869634633,
     "per": 1.8,
@@ -3503,7 +3503,7 @@
     "devise": "USD",
     "jour_pct": -2.26,
     "mois_pct": -5.5,
-    "volume": 41863840,
+    "volume": 41902684,
     "volume_relatif": 1.1,
     "capitalisation": 947443100424.2264,
     "per": 10.0,
@@ -3517,7 +3517,7 @@
     "devise": "USD",
     "jour_pct": -2.91,
     "mois_pct": -15.1,
-    "volume": 13959108,
+    "volume": 13961514,
     "volume_relatif": 1.9,
     "capitalisation": 780988214026.1667,
     "per": 12.3,
@@ -3531,7 +3531,7 @@
     "devise": "USD",
     "jour_pct": -3.66,
     "mois_pct": -7.34,
-    "volume": 14875662,
+    "volume": 14896555,
     "volume_relatif": 0.8,
     "capitalisation": 669724642989.7463,
     "per": 6.9,
@@ -3697,6 +3697,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic monte en Bourse, porté par les banques - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTTBscEZmUW1EbzVYT3VobXp6RmwxLTdpVDAwY0tFVHRmY0lMdEhZY2JCLU5feGVmRkVCT3lkd3V2dDJXdkFISlB1MXA1MGVjT1FOcE90S2otWTFFZWZQdzA5M0dneHN0Ql9pbU9rTEZ2N3VwQWtyMzBMM3Y1VzJJeVBfVmE?oc=5",
+   "date": "Mon, 14 Dec 2026 23:06:54 GMT",
+   "vu_le": "2026-12-15T00:10:35.466306+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "World Stocks Rally as Investors Expect More Political Certainty After Democrats’ Win - EnergyNow.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlNNa2ExMjYyV20tOGNzbGY1QVpDUlVPY3paVzdFV0cyWWhndldEY09SQVNPWDM2T1dMRFN0aEExNmIySUR2bHRXNjVlalpQZWFyVnFqZWtFTjNoNWZaSU9TMGZBd2ZOdmh2Nm5Ed3luVDRCZWxHY2x6cTZ6X2pRZEI2X2JpS21tMjloa0NiRlAyTVp1cUdib0lJTDEzalBTbzJ1WDMzNlZkQWw0TGxtYkZ1NEQ?oc=5",
+   "date": "Mon, 14 Dec 2026 20:11:38 GMT",
+   "vu_le": "2026-12-15T00:10:35.466306+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Future Vision II Extends Deal Deadline to Jan. 13, 2027 - StockTitan",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVVBtb2tzOVRrRmtRN2RoNGRLNmtFQUlsZEc3QnhnZ3EtczBNOF9OeS1NRlF3Qy0xUVRLa19kd0JvZ2R1d0FORXlMR0FObmVLQ3hzX2VjMHpsNU04OWFjaUJDVURVZHNDVFUweXplT3UzWU1EZk43OFNIMlh2Q3BHM0FmdWVjSnJ1YXY3eUw5c1Y1eXRud0R6TEZCZmFicWZCTWpTZnQ4QmtaVTlLSkRpbkFTeDJnT3owbjJPbWNR?oc=5",
+   "date": "Mon, 14 Dec 2026 14:37:08 GMT",
+   "vu_le": "2026-12-15T00:10:35.466306+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Empowering Investor Success - Morningstar",
+   "lien": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOYkx1NGtXQXItc1NPbjZBVjJjRXFIUDJmSUNrTnhpYVFWNjZ4Y3Q0VF91Q2dHZFN4UG9jSGtjektvZUVtR3FzT2tYSm5CaDI1Rm1vbnJ2RkxmVGZVSm5Ob3JhbXVLS0hPT2YxN05BcVlYamcxVkJvbnpQZlJHeURWTk5SQ2pKaVpUa3gzelN6TGZDRjdReWJ1Mlo4UUVvQTF6ZGJ6YS1qUnl2R2xwdE4xSUJJMU42U2FOZFhhNE8wbzBHc0hMU2lUTXlLb2NmUDZnU0pmV0xvTjY2NzRweHhaU3FFTjdrTWgybFV0dnd1TUxhdVNWVnJnUHJyM1FabS1UUmYxdzJERmVudWVxTTdnRG1DTnctbkNFX3puaFJiWHNheVRTY0c3Mms4ZW5zaXgtZFZQSmJuRkZYYzl0SS1wVTR6LWMwUDRyTFNxUXo3dkNreVNRZVZxM1hNanczN1NhbnlFTTFXSFY3OVY5?oc=5",
+   "date": "Mon, 14 Dec 2026 16:07:08 GMT",
+   "vu_le": "2026-12-15T00:10:35.466306+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Bic Camera (TSE:3048) Stock Could Be 30% Undervalued On Cash Flow - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOHJ5amJuUEktaEMtakZIbHBDRGtLbVhoY2wybzhMUkJDYUlJR251YjgwY01UZG1oaWcxZWE4VzNHb1A2QVpFam1PMWNkWUlvaDJxMEszWnp0Zmg4M2VFTlk3Vk5YbVRQejNjUWxFOEh6R215WldWNzctcFEzZU1fMjB4QldDWmJEOFQ1YlcwQlBEbVR5?oc=5",
+   "date": "Mon, 14 Dec 2026 23:20:19 GMT",
+   "vu_le": "2026-12-15T00:10:35.466306+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Shizuoka Financial GroupInc (TSE:5831) Stock May Be 42% Undervalued On Return Strength - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbFdEcHZkcmtwREEyckRkTUVnOFVweGNpMEh4QU43azByRkNFUkZZSWpwTWc2LWtGNzdQRVlRNWhZSkJHWVEwSHYzWDl1b3hGYmd4TkZnOUFhR3U4NVNzcUZKcHpHQV9tU2E5RUZzYUFmYU9oMVlDSWR5N2loTkV3czE4R1ktUkQzOVVsdlBFZFVNNmV2SFpBb0FqSWFEcE10N05r?oc=5",
+   "date": "Mon, 14 Dec 2026 20:10:19 GMT",
+   "vu_le": "2026-12-15T00:10:35.466306+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 14, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZGZka1YzdThRT2I5QVdLbmFwNURFam5OeDRDQjVhWHJQdGV3MkZMYXVaOFVZN3QyaWZuYzdYc2hMckYxVVdTTWdlUDlmcGJuX0hXaEY5VENINXBEdVl6MkNNV3hZMmh1NTREdjVSZ0Zob3AyLUVwWkp1SDUyNGlkd2FGbkd4amJmTWFrY3lsUExXVEVBWWZBZHg3X2xWOTZFZU1pSnlGVmZCdlhZTHc?oc=5",
+   "date": "Tue, 15 Dec 2026 00:08:39 GMT",
+   "vu_le": "2026-12-15T00:10:35.466306+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 14, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnRkY2lIR1lrWU01Z1NMeUxWbTVwSU5hWHlVdkRXelZySlNXbEtsYWVBZmRuWE1UNWZGa2gydmpoT2JDd1lKMXZkbTlRTmZnWUEtSDZnUDRmOVVYWE1nN0VGZmQwbFo2dWVIS0w4SFJ3UG1ZSjJ2ak5Iemppb21SYUNEZkxnTmptMFRMRGNOZ2dVMTF3bGNGdVpLZVdONF9Odi1LOUp0R1NzdllFTDFj?oc=5",
+   "date": "Tue, 15 Dec 2026 00:08:40 GMT",
+   "vu_le": "2026-12-15T00:10:35.466306+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Banks and AI chip stocks drag Wall Street lower - CommBank",
@@ -6440,62 +6496,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnpicVoxbUlwOUdEbVlBNE9DaUVjWENsZEk1R0s4Y3NTQXY0bHdXRmIybjNJSEwzU3NaTTM4VFhNbGlBQUdIYktSeWJ4V1FxU3BpYmo3S19YZm0wTG1oa1pEdXdVaFFkZWRyYUg0VlJmemdFaTk5SFZKT0UwZFU0LUpmeVhuWnVjd1JadGhKUEVHVjczR28tQjhPV3ZxUWs2Zks4MUxSX1E?oc=5",
    "date": "Mon, 14 Dec 2026 13:17:45 GMT",
    "vu_le": "2026-12-14T13:30:36.038413+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc3plVWNueFdmTUVzYWZjNmV2T2h4ZU14ZWpnUmNhNmprSThUanV4Ny0wNGUwdU1IdVZRZFNjdjJKdTM1NHpmOFJHdGQzQlk1eUphd3ptbE1rTmRrZkktMUFDc0JtTDUtM1FpMjNoc1k3TDdSNHdGZUtaazZQUUZ1QTFQOTFkdm5r?oc=5",
-   "date": "Mon, 14 Dec 2026 13:05:00 GMT",
-   "vu_le": "2026-12-14T13:30:36.038413+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "ReposiTrak, Inc.(NYSE: TRAK) dropped from Russell Small Cap Comp Growth Benchmark - www.marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOeXpxSnV0a3YtamJueU5nSERMbFBqNUpkQkNzWGtCMEszSktWM2dKMDE0RE90Nmc3WG5id2lJSExfM19ZVWJYQ1lfYWlpNy1nVDVzUU9LWFh0Yk1yWE5VUGJiN3ZBSUsxbnljV0pHY2RZTXM5VGxhWjlrZ0t4TkpaWktQOUxXTkNaaDRGTkphLWNFQUJEanduUjFMQTFJY1dEM2RwWjQxS3lVV200WV9PZjdJbEhXUlhSMG1saXFNS0JvQVVlMS1yZ3JOc2pWQWVRVy00LWxVV1RSN0YtbHo5aGdoRXFma2Q4VzdWT1BjR0I2NFoyejB4SU5vb1l1TWNZdUEzN1B5N1NXNW05OXFDb0tOb21WRDNiUjdka1FFUHk2Y1V0djJnQUJDSFo3Y1h6ZE1SbzRHeFRzaHJuRFE?oc=5",
-   "date": "Mon, 14 Dec 2026 10:15:59 GMT",
-   "vu_le": "2026-12-14T13:30:36.038413+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Unicycive Therapeutics, Inc.(NasdaqCM:UNCY) dropped from Russell Small Cap Comp Growth Benchmark - www.marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNVEszSGtNM1lMa3paUWJaU0VJa1RQNk1CcFR0bk5BNzh2XzE1ZUZPeGwtRGUwVTFIa1JMTjlaa1pObGpyeklVXzNCMFdhTjlINTBMV2puaTN4SHFrUnZEVldKZmtRdFBIcGFOQWpyampaaUFZQnh2dUdFdldfWVZiNjVyUFpHMWxrS1FIdzhpZ0Z2RG5GTUpfVnNyeHlmYzJJdWxRM2oxU3J6YlRaa3hVVjhQeV8xTXhQbXpxQU9RUG9mMDkyQ2owQkQ3emRpU01CSVFRSlRFYllmalNxSVZFSXFIZUhJQkRfVjZYWjVUYWxlWk9aNHRRR0ZqRm9jZ25GOWFicTlFRjRjalJGUWdpSzZkSDlDVkFfNlk2TlRrbmo0aXIyZ0RNOEFGRThnSTAxNWJNOWwxVGdVZ3I4X2M4NXVPZFVRVVhXb19BWlgzQ1FKdnRkWG43NU1CbHFGNjlZUHZj?oc=5",
-   "date": "Mon, 14 Dec 2026 06:16:55 GMT",
-   "vu_le": "2026-12-14T13:30:36.038413+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "META_TITLE_SECTORS - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tb1FiOVFHSTJsYWQxMU9Ma21WWnpmRVhNUHVlc2hLZ01iU0ZOUWFWUUJDQWo4dDdST2JTazZ6Z3A0N2pnT2hDTlRWYm11NWpzMFRKZE9lQ3pGUnBzaHIyckh6b2MwQ2pxYkRscy15UEw?oc=5",
-   "date": "Mon, 14 Dec 2026 10:40:41 GMT",
-   "vu_le": "2026-12-14T13:30:36.038413+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase’s Biggest Opportunity May Have Little to Do With Bitcoin - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWkc2UDhwTkZSR01EelRtNDBySEZITEI2MkdsS0Vfd1FRZW1GVk9OVlZISTdMUVgxcUNEZ01hWXFTcFktOUlzNUlmUTltT08xak5UdjVCa3F4MVo0OUx1SjF4VnNoU1dIVURoZ2FGX2dNbGZ5SWJOa2p2dXlQUnVhM2lsM2RDa1RDM0pZQkpTV3ZfXzFLRjUxdm1WUnpqSFh1UkNiLTd6OA?oc=5",
-   "date": "Mon, 14 Dec 2026 12:17:45 GMT",
-   "vu_le": "2026-12-14T13:30:36.038413+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock falls ahead of lockup release as OpenAI closes the gap - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMzU0MTB2bDJOS3RBb0ljb0FYYnRYMjRkRnpYUUdJX2NEVjl0d3VSUTNNN3A2SzF5S2Z0QzBRUmJPRERzdlVXOWlTZldJX0Vwd2VwOEF4eGRKT1BfS0xkUkpmZVVyU0hiTnp3TWlWazl6ckhKdmc3XzJzNlQybU9lZzZka3cxOGtEbGd6ZWp0cUFIQVdCMnNYTFJxRFl0dUZLTjY2OFhKZVBGdFc5TTFEd091WkpSTXJxV2tkOGV5LUtFX0QtZVJwdmpR?oc=5",
-   "date": "Mon, 14 Dec 2026 13:04:00 GMT",
-   "vu_le": "2026-12-14T13:20:37.554741+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Une semaine à trois hausses de taux - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSnlOUXRpQnYxdHRNb2JuT0F0RDRtR1lHMGhRcTV1U2hWZEgtUnFyNjhWRjBwdUlNMjVUMVVvanQtU01reXR0d3lzVldCTnJOTS1wV1ZEWjY5TFpPbFVzN2RIVF9mT2hVMU1aaDVFM2gxMEJxU0gtNGFKbF9WMXh6RzBlNlYxLTkyR2VfM3hnYUQzT080OHRRclpkWQ?oc=5",
-   "date": "Mon, 14 Dec 2026 06:46:38 GMT",
-   "vu_le": "2026-12-14T13:20:37.554741+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Lisa Cook : la Fed doit relever ses taux deux à trois fois - IDNFinancials",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVHJpSDB3MzkzUGVyWnRSN25RU1VYaWtSelU3SnFtMGVkR0U3SUo1VTJEeDRCdDB3UVd1elJrTXVzQVhibzEzY3RQV0JZVFZ0YjhORGxUUmxiSExTa1h2Uk4wNnJaR0ZBX01STThuVnVhWVF3WGNIU3EteFd1ZXB5MkNqMV9EYlVoVE1DZWNUWmduQl9VVE92U2UzX3Jabm9leUtpeVExSUw?oc=5",
-   "date": "Mon, 14 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-14T13:20:37.554741+00:00"
   }
  ],
  "erreurs": []
