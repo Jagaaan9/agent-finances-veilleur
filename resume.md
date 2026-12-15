@@ -11,15 +11,15 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22126.37 HKD, jour -0.92 %, mois -7.31 %
 - SSE Composite Index (SSE:000001) : 3627.5643 , jour -0.14 %, mois -0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 25.39 USD, jour 3.21 %, mois 35.2 %
-- Gold (TVC:GOLD) : 3697.977 USD, jour -0.15 %, mois -4.68 %
+- Gold (TVC:GOLD) : 3697.08 USD, jour -0.17 %, mois -4.7 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 83.36 USD, jour -1.29 %, mois -13.02 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07629 USD, jour 0.01 %, mois -2.35 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41242.91 EUR, jour -3.1 %, mois -29.2 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07627 USD, jour 0.01 %, mois -2.35 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41219.55 EUR, jour -3.15 %, mois -29.24 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.839 , jour -0.17 %, mois -5.65 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500428.47706425, PER 0.1, volume x6.29 la normale
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.7 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.77 la normale
 - Eneva S.A. Sponsored ADR (OTC:ENEVY, secteur Utilities) jour 54.25 %, mois 54.25 %, prix 9.44 USD, capi 9141604446.965899, PER 50.8, volume x90.46 la normale
 - Beyond Meat, Inc. (NASDAQ:BYND, secteur Consumer Non-Durables) jour 36.18 %, mois 96.15 %, prix 10.69 USD, capi 200498788.42547768, PER None, volume x1.52 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3441746835.8976, PER 13.5, volume x2.58 la normale
@@ -42,7 +42,7 @@ POSITIONS ET INDICES :
 - Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour -15.51 %, mois -45.44 %, prix 3.05 USD, capi 221120293.19944596, PER None, volume x0.54 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.7 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.77 la normale
 - Irenic Acquisition Corp. Class A (NASDAQ:IACQ, secteur Finance) jour 2.3 %, mois 2.82 %, prix 10.22 USD, capi 329815230.78000003, PER None, volume x214.88 la normale
 - Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.44 la normale
 - Gulf Marine Services PLC (OTC:GLMSF, secteur Industrial Services) jour 8.88 %, mois -4.9 %, prix 0.233 USD, capi 268454691.3937093, PER 878.8, volume x131.53 la normale
@@ -292,8 +292,8 @@ POSITIONS ET INDICES :
 - CTS Eventim AG & Co. KGaA (LSIN:0EEE, secteur Consumer Services) jour 0.14 %, mois 20.92 %, prix 72.55 EUR, capi 5765255342.67018, PER 23.3, volume x4.9 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.2 %, mois -9.83 %, prix 39.44 USD, capi 3238908742706, PER 2.1, volume x1.77 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.12 %, mois -8.71 %, prix 39.72 USD, capi 3238908742706, PER 2.1, volume x0.75 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.2 %, mois -9.83 %, prix 39.44 USD, capi 3238908742706, PER 2.1, volume x1.77 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.51 %, mois -13.34 %, prix 262.57 USD, capi 3190068151739.8047, PER 13.7, volume x0.88 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.57 %, mois -13.66 %, prix 258.92 USD, capi 3188177659905.0996, PER 13.5, volume x0.92 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -3.56 %, mois -29.83 %, prix 119.22 USD, capi 2861280063571.784, PER 12.8, volume x1.13 la normale
@@ -316,6 +316,14 @@ POSITIONS ET INDICES :
 - SPIE SA (EURONEXT:SPIE, secteur Commercial Services) jour 0.58 %, mois 6.8 %, prix 48.7 EUR, capi 8487200553.000001, PER 27.4, volume x2.28 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List - Yahoo Finance
+- [Résultats d'entreprises] Genasys Reports 50% Fiscal 2026 Revenue Growth and $3.7 Million Operating Income - TradingView
+- [Résultats d'entreprises] ORCL Stock Rises as Oracle Delivers Stronger-Than-Expected Quarterly Results - CoinCodex
+- [Petites valeurs en croissance] Charles Schwab (SCHW) Stock May Be 34% Undervalued Despite Record New Assets - Simply Wall St
+- [Petites valeurs en croissance] Oracle (ORCL) Stock Jumps As Q2 Results Highlight AI Growth Cash Strain - Simply Wall St
+- [Petites valeurs en croissance] Lendlease (ASX:LLC) Shares May Be Undervalued On Its Sales Base - Simply Wall St
+- [Défense, énergie, matières premières] Why the Defense Sector Has Multiple Growth Engines - ETF Database
+- [Crypto] Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry’s BTC Valuation Criticism - Yahoo Finance
 - [Banques centrales et taux] Trump estime que la Fed devrait « entendre raison » et abaisser ses taux - Zonebourse Suisse
 - [Intelligence artificielle] 2 AI Stocks That Could Be the Next NVIDIA by 2027 - TradingView
 - [Intelligence artificielle] Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - The Motley Fool
@@ -449,13 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Flutterwave Opens in Hong Kong to Court Chinese Businesses - Tech Labari
 - [Intelligence artificielle] Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Motley Fool
 - [Petites valeurs en croissance] Alumis: A Brutal Selloff Has Left Its Psoriasis Opportunity Undervalued (NASDAQ:ALMS) - Seeking Alpha
-- [Petites valeurs en croissance] Is Ormat Technologies (ORA) Undervalued After Its New Equity Offerings? - Simply Wall St
-- [Crypto] Bitcoin's average daily realized losses hit record $5.15B, highest since 2016 - Anadolu Ajansı
-- [Anthropic] Should You Buy Anthropic Stock Before It Joins the Nasdaq-100 on Dec. 21? - Nasdaq
-- [Anthropic] Morgan Stanley initiates Anthropic at Overweight with $175 target, names it a Top Pick - Blockspace Media
-- [Marchés mondiaux] Nvidia Stock Erases Its Comeback Rally and Hits a New Low For the Year. Some in Wall Street Still See a Big 86% Upside. - International Business Times
-- [Chine et Asie] European shares open lower as tech and bank stocks decline; STOXX 600 slips - The Economic Times
-- [Chine et Asie] Banks write down part of US$940m Parkview loan backed by Beijing mall - China Labour Bulletin
-- [Petites valeurs en croissance] TradingKey - TradingKey
-- [Pays émergents] BlackRock Emerging Markets Fund Q3 2026 Commentary - Seeking Alpha
-- [Crypto] Dogecoin price on Dec 15, 2026 at 2pm EST Crypto Prediction Mar
+- [Petites valeurs en croissance] Is Ormat Technologies (ORA) Undervalued After Its New Equity
