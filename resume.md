@@ -11,15 +11,15 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22126.37 HKD, jour -0.92 %, mois -7.31 %
 - SSE Composite Index (SSE:000001) : 3627.5643 , jour -0.14 %, mois -0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 25.39 USD, jour 3.21 %, mois 35.2 %
-- Gold (TVC:GOLD) : 3703.797 USD, jour 0.01 %, mois -4.53 %
+- Gold (TVC:GOLD) : 3701.82 USD, jour -0.04 %, mois -4.58 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 83.36 USD, jour -1.29 %, mois -13.02 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07641 USD, jour 0.02 %, mois -2.34 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41850.82 EUR, jour -1.67 %, mois -28.16 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07632 USD, jour 0.02 %, mois -2.35 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41710.63 EUR, jour -2.0 %, mois -28.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.839 , jour -0.17 %, mois -5.65 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500428.47706425, PER 0.1, volume x6.29 la normale
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.11 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.51 la normale
 - Eneva S.A. Sponsored ADR (OTC:ENEVY, secteur Utilities) jour 54.25 %, mois 54.25 %, prix 9.44 USD, capi 9141604446.965899, PER 50.8, volume x90.46 la normale
 - Beyond Meat, Inc. (NASDAQ:BYND, secteur Consumer Non-Durables) jour 36.18 %, mois 96.15 %, prix 10.69 USD, capi 200498788.42547768, PER None, volume x1.51 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3441746835.8976, PER 13.5, volume x2.58 la normale
@@ -32,7 +32,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : plus fortes baisses :
 - Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.44 la normale
 - Silver Mines Limited (OTC:SLVMF, secteur Non-Energy Minerals) jour -36.29 %, mois -62.05 %, prix 0.023 USD, capi 222411128.7591, PER None, volume x1.29 la normale
-- Absci Corporation (NASDAQ:ABSI, secteur Health Technology) jour -33.32 %, mois -26.84 %, prix 6.855 USD, capi 1184172559.0243194, PER None, volume x19.97 la normale
+- Absci Corporation (NASDAQ:ABSI, secteur Health Technology) jour -33.32 %, mois -26.84 %, prix 6.855 USD, capi 1184172559.0243194, PER None, volume x19.98 la normale
 - Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour -24.55 %, mois -52.65 %, prix 2.32 USD, capi 1756150109.996748, PER None, volume x1.22 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour -22.72 %, mois 77.47 %, prix 4.49 USD, capi 507980369.51807237, PER None, volume x0.65 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415312.500364, PER 5.3, volume x13.33 la normale
@@ -42,7 +42,7 @@ POSITIONS ET INDICES :
 - Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour -15.51 %, mois -45.44 %, prix 3.05 USD, capi 221120293.19944596, PER None, volume x0.54 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.11 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.51 la normale
 - Irenic Acquisition Corp. Class A (NASDAQ:IACQ, secteur Finance) jour 2.3 %, mois 2.82 %, prix 10.22 USD, capi 329815230.78000003, PER None, volume x214.88 la normale
 - Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.44 la normale
 - Gulf Marine Services PLC (OTC:GLMSF, secteur Industrial Services) jour 8.88 %, mois -4.9 %, prix 0.233 USD, capi 268454691.3937093, PER 878.8, volume x131.53 la normale
@@ -316,6 +316,14 @@ POSITIONS ET INDICES :
 - SPIE SA (EURONEXT:SPIE, secteur Commercial Services) jour 0.58 %, mois 6.8 %, prix 48.7 EUR, capi 8487200553.000001, PER 27.4, volume x2.28 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Dow Jones Just Wiped Out Its Entire 2026 Gain as Extreme Fear Grips Wall Street - BeInCrypto
+- [Bourse de Paris et Europe] Cac 40 : Plombé par le recul des valeurs du luxe et de Totalenergies, le CAC 40 termine en repli de 1,1% - BFM Bourse
+- [Bourse de Paris et Europe] Les Bourses européennes terminent dans le rouge - Zonebourse
+- [Chine et Asie] Oracle surges but US stocks close lower as energy shares weigh - clb.org.hk
+- [Intelligence artificielle] Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell - Decrypt
+- [Intelligence artificielle] Oracle AI cloud backlog takes a hit from US chip restrictions - The Register
+- [Crypto] SOL price on Dec 15, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 15, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Hong Kong stocks near 3-week low on AI investment, China data angst - South China Morning Post
 - [Crypto] HYPE price on Dec 15, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Wall Street stocks strive to rebound, again - Yahoo Finance
@@ -451,12 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] HYPE price on Dec 15, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Strategy's weak stock close tests Saylor's patience during bitcoin bear market - Yahoo Finance
 - [Anthropic] Anthropic stock jumps to record high as more analysts set lofty targets - Yahoo Finance
-- [Chine et Asie] State Street explores potential UBS deals amid Swiss capital rule push - China Labour Bulletin
-- [Intelligence artificielle] Nvidia Reportedly Pausing Legal AI Chip Sales to China Amid Congressional Scrutiny - Gizmodo
-- [Pays émergents] Can Coca-Cola's Emerging Markets Offset North America Weakness? - TradingView
-- [Anthropic] Why Anthropic Stock Was Climbing Again Today - Yahoo Finance
-- [Anthropic] Anthropic stock jumps to record high as more analysts set lofty targets - Yahoo! Finance Canada
-- [Anthropic (FR)] Anthropic engrange les louanges des courtiers - L'Agefi
-- [Bourse de Paris et Europe] Le CAC 40 aligne quatre baisses, la BCE concentre les regards - Zonebourse
-- [Bourse de Paris et Europe] Rima Hassan sanctionnée par le Parlement européen pour avoir perturbé une exposition sur le 7-Octobre - Bourse Direct
-- [Banques centrales et taux] La Fed hausse le ton, au risque d’en fa
+- [Chine et Asie] State Street explores potential UBS deals amid Swiss capital 
