@@ -12,27 +12,27 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3627.5643 , jour -0.14 %, mois -0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 25.39 USD, jour 3.21 %, mois 35.2 %
 - Gold (TVC:GOLD) : 3703.44 USD, jour 1.04 %, mois -4.46 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 83.31 USD, jour -1.35 %, mois -13.07 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07601 USD, jour -0.01 %, mois -2.38 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41919.29 EUR, jour -1.51 %, mois -28.04 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 83.35 USD, jour -1.3 %, mois -13.03 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07613 USD, jour -0.0 %, mois -2.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41977.06 EUR, jour -1.37 %, mois -27.94 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.839 , jour -0.17 %, mois -5.65 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500428.47706425, PER 0.1, volume x6.29 la normale
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x275.59 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x275.95 la normale
 - Eneva S.A. Sponsored ADR (OTC:ENEVY, secteur Utilities) jour 54.25 %, mois 54.25 %, prix 9.44 USD, capi 9141604446.965899, PER 50.8, volume x90.46 la normale
-- Beyond Meat, Inc. (NASDAQ:BYND, secteur Consumer Non-Durables) jour 36.18 %, mois 96.15 %, prix 10.69 USD, capi 200498788.42547768, PER None, volume x1.5 la normale
+- Beyond Meat, Inc. (NASDAQ:BYND, secteur Consumer Non-Durables) jour 36.18 %, mois 96.15 %, prix 10.69 USD, capi 200498788.42547768, PER None, volume x1.51 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3441746835.8976, PER 13.5, volume x2.58 la normale
 - Aston Martin Lagonda Global Holdings Plc (OTC:AMGDF, secteur Consumer Durables) jour 20.16 %, mois -7.41 %, prix 0.4137 USD, capi 420035924.6708334, PER None, volume x6.33 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 20.08 %, mois 97.93 %, prix 2.87 USD, capi 752772357.6401674, PER None, volume x0.56 la normale
-- Dave & Buster's Entertainment, Inc. (NASDAQ:PLAY, secteur Consumer Services) jour 18.63 %, mois -23.13 %, prix 6.05 USD, capi 210725383.8627451, PER None, volume x4.12 la normale
+- Dave & Buster's Entertainment, Inc. (NASDAQ:PLAY, secteur Consumer Services) jour 18.63 %, mois -23.13 %, prix 6.05 USD, capi 210725383.8627451, PER None, volume x4.13 la normale
 - Xanadu Quantum Technologies Limited Class B (NASDAQ:XNDU, secteur Electronic Technology) jour 17.56 %, mois 21.26 %, prix 3.08 USD, capi 971243710.9007634, PER None, volume x2.13 la normale
 - Kyverna Therapeutics, Inc. (NASDAQ:KYTX, secteur Health Technology) jour 16.67 %, mois -16.61 %, prix 4.62 USD, capi 292085502.3333334, PER None, volume x2.51 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.32 la normale
+- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.34 la normale
 - Silver Mines Limited (OTC:SLVMF, secteur Non-Energy Minerals) jour -36.29 %, mois -62.05 %, prix 0.023 USD, capi 222411128.7591, PER None, volume x1.29 la normale
-- Absci Corporation (NASDAQ:ABSI, secteur Health Technology) jour -33.32 %, mois -26.84 %, prix 6.855 USD, capi 1184172559.0243194, PER None, volume x19.94 la normale
+- Absci Corporation (NASDAQ:ABSI, secteur Health Technology) jour -33.32 %, mois -26.84 %, prix 6.855 USD, capi 1184172559.0243194, PER None, volume x19.96 la normale
 - Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour -24.55 %, mois -52.65 %, prix 2.32 USD, capi 1756150109.996748, PER None, volume x1.22 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour -22.72 %, mois 77.47 %, prix 4.49 USD, capi 507980369.51807237, PER None, volume x0.65 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415312.500364, PER 5.3, volume x13.33 la normale
@@ -42,9 +42,9 @@ POSITIONS ET INDICES :
 - Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour -15.51 %, mois -45.44 %, prix 3.05 USD, capi 221120293.19944596, PER None, volume x0.54 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x275.59 la normale
-- Irenic Acquisition Corp. Class A (NASDAQ:IACQ, secteur Finance) jour 2.3 %, mois 2.82 %, prix 10.22 USD, capi 329815230.78000003, PER None, volume x214.81 la normale
-- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.32 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x275.95 la normale
+- Irenic Acquisition Corp. Class A (NASDAQ:IACQ, secteur Finance) jour 2.3 %, mois 2.82 %, prix 10.22 USD, capi 329815230.78000003, PER None, volume x214.88 la normale
+- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.34 la normale
 - Gulf Marine Services PLC (OTC:GLMSF, secteur Industrial Services) jour 8.88 %, mois -4.9 %, prix 0.233 USD, capi 268454691.3937093, PER 878.8, volume x131.53 la normale
 - Origin Energy Limited Unsponsored ADR (OTC:OGFGY, secteur Energy Minerals) jour 0.53 %, mois -1.97 %, prix 8.0725 USD, capi 13692252177.558899, PER 12.9, volume x124.15 la normale
 - Eneva S.A. Sponsored ADR (OTC:ENEVY, secteur Utilities) jour 54.25 %, mois 54.25 %, prix 9.44 USD, capi 9141604446.965899, PER 50.8, volume x90.46 la normale
@@ -136,6 +136,7 @@ POSITIONS ET INDICES :
 - In Construction Holdings Ltd (HKEX:1500, secteur Industrial Services) jour 16.99 %, mois 24.31 %, prix 0.895 HKD, capi 634949988, PER 17.6, volume x1.83 la normale
 
 ÉCRAN Hong Kong / Chine : plus fortes baisses :
+- Nuobikan Artificial Intelligence Technology (Chengdu) Co. Ltd. Class H (HKEX:2635, secteur Technology Services) jour -80.14 %, mois -84.8 %, prix 4.165 HKD, capi 1657673235, PER 10.8, volume x3.74 la normale
 - Zhaoke Ophthalmology Ltd. (HKEX:6622, secteur Health Technology) jour -39.89 %, mois -47.62 %, prix 1.1 HKD, capi 1004540058, PER None, volume x60.2 la normale
 - Dingyi Group Investment Limited (HKEX:508, secteur Finance) jour -20.97 %, mois 0 %, prix 0.245 HKD, capi 287316626, PER 10.0, volume x3.58 la normale
 - Kaisacore Group Limited (HKEX:936, secteur Finance) jour -19.22 %, mois -8.04 %, prix 0.206 HKD, capi 263939998, PER 42.9, volume x3.69 la normale
@@ -145,7 +146,6 @@ POSITIONS ET INDICES :
 - Regal Partners Holdings Limited (HKEX:1575, secteur Consumer Durables) jour -16.98 %, mois -13.73 %, prix 0.044 HKD, capi 200561961, PER None, volume x2.84 la normale
 - Weigang Environmental Technology Holding Group Ltd. (HKEX:1845, secteur Industrial Services) jour -15.9 %, mois -3.37 %, prix 0.201 HKD, capi 268000334, PER None, volume x1.74 la normale
 - Renze Harvest International Limited (HKEX:1282, secteur Finance) jour -13.79 %, mois -35.9 %, prix 0.05 HKD, capi 289999992, PER None, volume x0.13 la normale
-- China Health Group Ltd (HKEX:673, secteur Distribution Services) jour -13.79 %, mois -20.63 %, prix 0.25 HKD, capi 346784576, PER None, volume x3.77 la normale
 
 ÉCRAN Hong Kong / Chine : volumes anormaux :
 - Fullshare Holdings Limited (HKEX:607, secteur Producer Manufacturing) jour 61.67 %, mois 97.15 %, prix 0.485 HKD, capi 207372774, PER None, volume x167.8 la normale
@@ -275,7 +275,7 @@ POSITIONS ET INDICES :
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour 11.23 %, mois 117.54 %, prix 13.27 USD, capi 371629018.4601844, PER None, volume x2.38 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 10.06 %, mois 100.8 %, prix 1.75 USD, capi 458294237.4213836, PER None, volume x1.9 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 20.08 %, mois 97.93 %, prix 2.87 USD, capi 752772357.6401674, PER None, volume x0.56 la normale
-- Beyond Meat, Inc. (NASDAQ:BYND, secteur Consumer Non-Durables) jour 36.18 %, mois 96.15 %, prix 10.69 USD, capi 200498788.42547768, PER None, volume x1.5 la normale
+- Beyond Meat, Inc. (NASDAQ:BYND, secteur Consumer Non-Durables) jour 36.18 %, mois 96.15 %, prix 10.69 USD, capi 200498788.42547768, PER None, volume x1.51 la normale
 - Modexus Solutions, Inc. (NYSE:MOD, secteur Producer Manufacturing) jour 0.1 %, mois 78.31 %, prix 253.2 USD, capi 13470781890.04151, PER 106.2, volume x0.42 la normale
 - Bgin Blockchain Ltd. Class A (NASDAQ:BGIN, secteur Technology Services) jour -22.72 %, mois 77.47 %, prix 4.49 USD, capi 507980369.51807237, PER None, volume x0.65 la normale
 
@@ -292,8 +292,8 @@ POSITIONS ET INDICES :
 - CTS Eventim AG & Co. KGaA (LSIN:0EEE, secteur Consumer Services) jour 0.14 %, mois 20.92 %, prix 72.55 EUR, capi 5765255342.67018, PER 23.3, volume x4.9 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.2 %, mois -9.83 %, prix 39.44 USD, capi 3238908742706, PER 2.1, volume x1.77 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -1.12 %, mois -8.71 %, prix 39.72 USD, capi 3238908742706, PER 2.1, volume x0.75 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -1.2 %, mois -9.83 %, prix 39.44 USD, capi 3238908742706, PER 2.1, volume x1.77 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour -1.51 %, mois -13.34 %, prix 262.57 USD, capi 3190068151739.8047, PER 13.7, volume x0.88 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.57 %, mois -13.66 %, prix 258.92 USD, capi 3188177659905.0996, PER 13.5, volume x0.91 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -3.56 %, mois -29.83 %, prix 119.22 USD, capi 2861280063571.784, PER 12.8, volume x1.12 la normale
@@ -316,6 +316,11 @@ POSITIONS ET INDICES :
 - SPIE SA (EURONEXT:SPIE, secteur Commercial Services) jour 0.58 %, mois 6.8 %, prix 48.7 EUR, capi 8487200553.000001, PER 27.4, volume x2.28 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Another ugly day on Wall Street as rally fizzles out - Yahoo Finance Singapore
+- [Marchés mondiaux] Nasdaq-100 forms ‘death cross’ in worrying sign for tech stocks - MarketWatch
+- [Marchés mondiaux] BofA survey signals investors still bullish despite high volatility, selloff - The Economic Times
+- [Banques centrales et taux] Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - TradingView
+- [Intelligence artificielle] Nvidia halts China shipments of AI chips allowed under US export rules - The American Bazaar
 - [Rachats et fusions] RF Acquisition Corp III Signs HCC Healthcare Merger Deal - StockTitan
 - [Crypto] Bitcoin bear market deepens as 60.7% of supply sits at a loss — K33 - FXStreet
 - [Crypto] HYPE price on Dec 15, 2026 at 6pm EST Crypto Prediction Market - Robinhood
@@ -454,10 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Nvidia Stock Hits New Low On Relaxed Chip Financing - Investor's Business Daily
 - [Résultats d'entreprises] Oracle Stock Price Forecast — ORCL ($101.24) $116 Upside Target on $42B Contracts and 146% Cloud Growth - TradingNEWS
 - [Crypto] Bitcoin Is Now Down 64% From Its Peak: What Happens Next? - Yahoo Finance
-- [Marchés mondiaux] S&P 500 Today: What Investors Need to Know as the Stock Market Opens - 24/7 Wall St.
-- [Banques centrales et taux] BCE : des paysages fluviaux et des espèces d'oiseaux pour les nouveaux billets en euros - Le Revenu
-- [Résultats d'entreprises] Oracle Stock Explodes After Earnings: Is ORCL’s AI Comeback Finally Here? - CryptoRank
-- [Crypto] Bitcoin $42,500 Dip Market Hits 71% on Polymarket as BTC Breaks $44,000 - shattered.io
-- [Crypto] Pi Network (PI) Plunges 15%, Bitcoin (BTC) Loses $45K: Market Watch - CryptoRank
-- [Anthropic] Why Anthropic Stock Was Climbing Again Today - Nasdaq
-- [Marchés mo
+- [Marchés mondia
