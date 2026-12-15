@@ -11,15 +11,15 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22126.37 HKD, jour -0.92 %, mois -7.31 %
 - SSE Composite Index (SSE:000001) : 3627.5643 , jour -0.14 %, mois -0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 25.39 USD, jour 3.21 %, mois 35.2 %
-- Gold (TVC:GOLD) : 3697.08 USD, jour -0.17 %, mois -4.7 %
+- Gold (TVC:GOLD) : 3700.44 USD, jour -0.08 %, mois -4.61 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 83.36 USD, jour -1.29 %, mois -13.02 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07627 USD, jour 0.01 %, mois -2.35 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41219.55 EUR, jour -3.15 %, mois -29.24 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07612 USD, jour -0.0 %, mois -2.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41126.41 EUR, jour -3.37 %, mois -29.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.839 , jour -0.17 %, mois -5.65 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500428.47706425, PER 0.1, volume x6.29 la normale
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.77 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.89 la normale
 - Eneva S.A. Sponsored ADR (OTC:ENEVY, secteur Utilities) jour 54.25 %, mois 54.25 %, prix 9.44 USD, capi 9141604446.965899, PER 50.8, volume x90.46 la normale
 - Beyond Meat, Inc. (NASDAQ:BYND, secteur Consumer Non-Durables) jour 36.18 %, mois 96.15 %, prix 10.69 USD, capi 200498788.42547768, PER None, volume x1.52 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3441746835.8976, PER 13.5, volume x2.58 la normale
@@ -42,7 +42,7 @@ POSITIONS ET INDICES :
 - Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour -15.51 %, mois -45.44 %, prix 3.05 USD, capi 221120293.19944596, PER None, volume x0.54 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.77 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.89 la normale
 - Irenic Acquisition Corp. Class A (NASDAQ:IACQ, secteur Finance) jour 2.3 %, mois 2.82 %, prix 10.22 USD, capi 329815230.78000003, PER None, volume x214.88 la normale
 - Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.44 la normale
 - Gulf Marine Services PLC (OTC:GLMSF, secteur Industrial Services) jour 8.88 %, mois -4.9 %, prix 0.233 USD, capi 268454691.3937093, PER 878.8, volume x131.53 la normale
@@ -316,6 +316,13 @@ POSITIONS ET INDICES :
 - SPIE SA (EURONEXT:SPIE, secteur Commercial Services) jour 0.58 %, mois 6.8 %, prix 48.7 EUR, capi 8487200553.000001, PER 27.4, volume x2.28 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock Market today, December 15, 2026: Dow Erases 2026 Gains as Oracle’s Rally Fails to Lift Wall Street, Gold at $3,695 - Eurasia Business News
+- [Bourse de Paris et Europe] Les Bourses européennes ouvrent en léger recul - Bourse Direct
+- [Intelligence artificielle] The WPI Conversation: How memory chips stay front and center in AI - WP Intelligence
+- [Intelligence artificielle] 3 AI Chip Stocks Investors May Watch Outside China - Yahoo Finance
+- [Défense, énergie, matières premières] Kratos Defense & Security Solutions, Inc. (KTOS) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] Is Bitcoin Really Worth Less Than $1,000? Claude Responds to Michael Burry's BTC Valuation Criticism - 24/7 Wall St.
+- [Crypto] Bitcoin Outlook: Is $50K Still Out of Reach? - FOREX.com
 - [Marchés mondiaux] JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List - Yahoo Finance
 - [Résultats d'entreprises] Genasys Reports 50% Fiscal 2026 Revenue Growth and $3.7 Million Operating Income - TradingView
 - [Résultats d'entreprises] ORCL Stock Rises as Oracle Delivers Stronger-Than-Expected Quarterly Results - CoinCodex
@@ -451,10 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Le président de la Fed, Williams, estime qu’un « nouveau resserrement » de la politique monétaire américaine sera probablement nécessaire - Zonebourse Suisse
 - [Crypto] Bitcoin Could Bottom Within Weeks, but 'Worse 2018' Looms, Analyst Warns - Benzinga
 - [Anthropic] Anthropic stock jumps to record intraday high as more analysts set lofty targets - Yahoo Finance
-- [Marchés mondiaux] Nvidia Stock Erases Its Comeback Rally and Hits a New Low For the Year. Some in Wall Street Still See a Big 86% Upside. - Yahoo Finance
-- [Bourse de Paris et Europe] La Bourse de Paris termine dans le rouge, la BCE dans le viseur - TradingView
-- [Banques centrales et taux] Le président de la Fed, Williams, estime qu’un « nouveau resserrement » de la politique monétaire américaine sera probablement nécessaire - Zonebourse
-- [Chine et Asie] Flutterwave Opens in Hong Kong to Court Chinese Businesses - Tech Labari
-- [Intelligence artificielle] Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Motley Fool
-- [Petites valeurs en croissance] Alumis: A Brutal Selloff Has Left Its Psoriasis Opportunity Undervalued (NASDAQ:ALMS) - Seeking Alpha
-- [Petites valeurs en croissance] Is Ormat Technologies (ORA) Undervalued After Its New Equity
+- [Marchés mondiaux] Nvidia Stock Erases Its Comeback Rally and Hits a New Low For the Year. Some in Wall Street Still See a Big 86%
