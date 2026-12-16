@@ -7,19 +7,19 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 23106.4269 , jour -0.87 %, mois -9.06 %
 - CAC 40 Index (EURONEXT:PX1) : 8124.02 , jour -1.12 %, mois -2.63 %
 - STOXX 50 (TVC:SX5E) : 6008.31 EUR, jour -1.1 %, mois -5.99 %
-- Japan 225 Index (TVC:NI225) : 57486.67 JPY, jour -1.22 %, mois -6.29 %
+- Japan 225 Index (TVC:NI225) : 56812.96 JPY, jour -2.38 %, mois -7.39 %
 - Hang Seng Index (TVC:HSI) : 22126.37 HKD, jour -0.92 %, mois -7.31 %
 - SSE Composite Index (SSE:000001) : 3627.5643 , jour -0.14 %, mois -0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 25.39 USD, jour 3.21 %, mois 35.2 %
-- Gold (TVC:GOLD) : 3693.79 USD, jour -0.26 %, mois -4.78 %
+- Gold (TVC:GOLD) : 3687.23 USD, jour -0.44 %, mois -4.95 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 83.36 USD, jour -1.29 %, mois -13.02 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07589 USD, jour -0.02 %, mois -2.39 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41125.32 EUR, jour -3.38 %, mois -30.61 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.839 , jour -0.17 %, mois -5.65 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07608 USD, jour -0.01 %, mois -2.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41044.94 EUR, jour -0.2 %, mois -30.75 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.823 , jour -0.33 %, mois -6.49 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500428.47706425, PER 0.1, volume x6.29 la normale
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x279.04 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x279.11 la normale
 - Eneva S.A. Sponsored ADR (OTC:ENEVY, secteur Utilities) jour 54.25 %, mois 54.25 %, prix 9.44 USD, capi 9141604446.965899, PER 50.8, volume x90.46 la normale
 - Beyond Meat, Inc. (NASDAQ:BYND, secteur Consumer Non-Durables) jour 36.18 %, mois 96.15 %, prix 10.69 USD, capi 200498788.42547768, PER None, volume x1.52 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3441746835.8976, PER 13.5, volume x2.58 la normale
@@ -38,12 +38,12 @@ POSITIONS ET INDICES :
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415312.500364, PER 5.3, volume x13.33 la normale
 - SELLAS Life Sciences Group, Inc. (NASDAQ:SLS, secteur Health Technology) jour -19.6 %, mois 30.96 %, prix 11.38 USD, capi 2319917212.8223243, PER None, volume x2.16 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911345016.798529, PER 6.4, volume x1.04 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -16.28 %, mois 27.79 %, prix 12.14 USD, capi 346297084.23034483, PER None, volume x2.5 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -16.28 %, mois 27.79 %, prix 12.14 USD, capi 346297084.23034483, PER None, volume x2.51 la normale
 - Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour -15.51 %, mois -45.44 %, prix 3.05 USD, capi 221120293.19944596, PER None, volume x0.54 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x279.04 la normale
-- Irenic Acquisition Corp. Class A (NASDAQ:IACQ, secteur Finance) jour 2.3 %, mois 2.82 %, prix 10.22 USD, capi 329815230.78000003, PER None, volume x214.88 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x279.11 la normale
+- Irenic Acquisition Corp. Class A (NASDAQ:IACQ, secteur Finance) jour 2.3 %, mois 2.82 %, prix 10.22 USD, capi 329815230.78000003, PER None, volume x214.89 la normale
 - Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.45 la normale
 - Gulf Marine Services PLC (OTC:GLMSF, secteur Industrial Services) jour 8.88 %, mois -4.9 %, prix 0.233 USD, capi 268454691.3937093, PER 878.8, volume x131.53 la normale
 - Origin Energy Limited Unsponsored ADR (OTC:OGFGY, secteur Energy Minerals) jour 0.53 %, mois -1.97 %, prix 8.0725 USD, capi 13692252177.558899, PER 12.9, volume x124.15 la normale
@@ -298,7 +298,7 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -1.57 %, mois -13.66 %, prix 258.92 USD, capi 3188177659905.0996, PER 13.5, volume x0.92 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -3.56 %, mois -29.83 %, prix 119.22 USD, capi 2861280063571.784, PER 12.8, volume x1.13 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.04 %, mois 3.81 %, prix 52.52 USD, capi 1684920765758, PER 1.8, volume x0.2 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 0.49 %, mois -5.04 %, prix 743.26 USD, capi 952067278696.114, PER 10.0, volume x1.1 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 0.49 %, mois -5.04 %, prix 743.26 USD, capi 952067278696.114, PER 10.0, volume x1.11 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour -1.25 %, mois -16.17 %, prix 290.41 USD, capi 771215579891.2542, PER 12.2, volume x1.83 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -5.38 %, mois -12.33 %, prix 117.46 USD, capi 630734964600.9525, PER 6.5, volume x1.12 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -2.01 %, mois -11.9 %, prix 43.44 USD, capi 403700094566.7573, PER 11.7, volume x1.01 la normale
@@ -316,6 +316,8 @@ POSITIONS ET INDICES :
 - SPIE SA (EURONEXT:SPIE, secteur Commercial Services) jour 0.58 %, mois 6.8 %, prix 48.7 EUR, capi 8487200553.000001, PER 27.4, volume x2.28 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Pays émergents] Axiata, CIMB and plantation giants in the firing line as Indonesia faces MSCI downgrade risk - KLSE Screener
+- [Crypto] XRP price at Dec 15, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] The 2027 AI Stock Playbook: What to Buy, Hold, and Avoid - The Globe and Mail
 - [Résultats d'entreprises] Pfizer Stocks Fall 3.25% After 2027 Guidance Points to Lower Revenue and Earnings - Yahoo Finance
 - [Défense, énergie, matières premières] DroneShield Stock And 2 Defense AI Plays Backed By Rising Military Software Demand - Yahoo Finance
@@ -457,5 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Nscale Woes and Stabilization Fund Burden... 'Defensive' Financial Stocks Fall Further - 파이낸셜뉴스
 - [Anthropic (FR)] Anthropic paierait les intérêts de TeraWulf au-delà de 8,6 % - Brief IA
 - [Marchés mondiaux] U.S. Stocks Fall Despite Oracle Rally - WSJ
-- [Intelligence artificielle] Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - Yahoo Finance
-- [Crypto] Saylor’s Strategy Is Now $25 Billion Und
+- [Intelligence 
