@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 131.4 USD, jour 1.69 %, mois 17.85 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 21956.82 HKD, jour -0.77 %, mois -7.39 %
 - SSE Composite Index (SSE:000001) : 3622.139 , jour -0.15 %, mois 0.29 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
-- Gold (TVC:GOLD) : 3657.81 USD, jour -1.24 %, mois -5.71 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 86.5 USD, jour 3.78 %, mois -9.75 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06678 USD, jour 0.01 %, mois -2.99 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41208.81 EUR, jour 0.19 %, mois -30.47 %
+- Gold (TVC:GOLD) : 3657.68 USD, jour -0.0 %, mois -5.13 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 86.51 USD, jour 3.79 %, mois -9.73 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06679 USD, jour 0.01 %, mois -2.99 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41098.89 EUR, jour -0.08 %, mois -30.66 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.903 , jour 1.32 %, mois -4.94 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -31,7 +31,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour -44.4 %, mois -60.51 %, prix 1.54 USD, capi 293776522.75090253, PER None, volume x5.52 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -26.52 %, mois -6.11 %, prix 8.92 USD, capi 254445640.73146623, PER None, volume x1.27 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -26.52 %, mois -6.11 %, prix 8.92 USD, capi 254445640.73146623, PER None, volume x1.28 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -25.09 %, mois 150 %, prix 3 USD, capi 696179438.9513109, PER None, volume x1.01 la normale
 - ECARX Holdings, Inc. (NASDAQ:ECX, secteur Technology Services) jour -24.15 %, mois -11.8 %, prix 0.7585 USD, capi 289033991.796, PER None, volume x0.97 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415312.500364, PER 5.3, volume x13.33 la normale
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 1.31 %, mois -9.47 %, prix 266 USD, capi 3230881044089.6826, PER 13.9, volume x1.05 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.17 %, mois -9.84 %, prix 261.96 USD, capi 3226664561355.8843, PER 13.7, volume x0.99 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.91 %, mois -6.25 %, prix 40.08 USD, capi 3189219683258, PER 2.1, volume x0.43 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.91 %, mois -6.68 %, prix 39.8 USD, capi 3189219683258, PER 2.1, volume x0.72 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.91 %, mois -6.25 %, prix 40.08 USD, capi 3189219683258, PER 2.1, volume x0.43 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 3.41 %, mois -22.47 %, prix 123.28 USD, capi 2958720030294.7, PER 13.2, volume x1.13 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.67 %, mois 4.74 %, prix 53.92 USD, capi 1681290791126, PER 1.8, volume x0.45 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.87 %, mois 9.21 %, prix 801.79 USD, capi 1027040346875.9333, PER 10.8, volume x1.1 la normale
@@ -317,6 +317,27 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] US stocks rally as tech shares surge on chip deal and trade hopes - China Labour Bulletin
+- [Intelligence artificielle] Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic - Bloomberg
+- [Intelligence artificielle] SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia. - Barron's
+- [Intelligence artificielle] Exclusive-SpaceX developing in-house AI chip with Broadcom, sources say - Charlotte Observer
+- [Introductions en bourse] KKR-backed InCred Holdings Makes muted debut, valued at $1.03 billion - Reuters
+- [Introductions en bourse] Africa’s richest man expands his $20 billion refinery’s reach into Southern Africa after record-breaking IPO - Business Insider Africa
+- [Introductions en bourse] SmartNews drops on Tokyo debut as Japan’s IPO market struggles - FinanceAsia
+- [Introductions en bourse] KKR-backed InCred valued at $1.03bn following muted IPO debut - Private Equity Wire
+- [Introductions en bourse] Aliko Dangote Expands $20 Billion Refinery Into Southern Africa With Botswana Stock Exchange Listing - The Voice of Africa
+- [Introductions en bourse] Veritas IPO: Shares Make Disappointing Market Debut, But Surge 6% After Listing - NDTV Profit
+- [Introductions en bourse] InCred IPO Makes Stock Market Debut, Shares Jump 6%. What Investors Should Know - NDTV
+- [Introductions en bourse] Veritas Finance Shares List at a 7% Discount on the Exchanges After 1.06x Subscription During Bidding - Kotak Neo
+- [Introductions en bourse] A record year for new listings, counted by the exchange that won them - Quantisnow
+- [Introductions en bourse] 2026 IPOs: Sedemac Mechatronics, NSE, AceVector among best and worst performers; check full list - Upstox
+- [Introductions en bourse] InCred Holdings makes subdued market debut — should you buy, sell or hold? - Moneycontrol.com
+- [Introductions en bourse] InCred Holdings shares make stock market debut at discount to IPO price - CNBC TV18
+- [Introductions en bourse] InCred shares debut at near-issue price after 4.41X IPO subscription - Entrackr
+- [Introductions en bourse] InCred Holdings Lists Little Changed Against Issue Price After 4.41 Times IPO Subscription - NDTV Profit
+- [Introductions en bourse] KKR-backed InCred Holdings shares rise up to 9% on debut day after muted listing - Moneycontrol.com
+- [Introductions en bourse] Veritas Finance shares list at 7% discount on BSE, NSE — should you buy, sell or hold? - Moneycontrol.com
+- [Introductions en bourse] InCred Holdings Shares Fall 0.77% On BSE Debut - HDFC Sky
 - [Anthropic] Anthropic Stock (ANT) Rises; Piper Sandler Assigns Buy Rating, Cites “Rapid Innovation” - Yahoo Finance
 - [Marchés mondiaux] S&P 500 climbs 1.17% as chipmakers lead broad Wall Street rally - CEO Economy
 - [Marchés mondiaux] Does IRHYTHM HLDGS (IRTC) Have the Potential to Rally 31.86% as Wall Street Analysts Expect? - Nasdaq
@@ -439,25 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Options Action: Anthropic bears creep in - CNBC
 - [Rachats et fusions] Imperial Brands rejects takeover bid for Altria and Japan Tobacco. - Grande Consumo
 - [Crypto] Why The Cryptocurrency XRP Is Falling Again - Nasdaq
-- [Crypto] XRP price at Dec 16, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] She Flips $100,000 of Anthropic IPO Shares at the $111.50 Open for a $34,300 Gain. The Quick Sale Could Bar Her From Future IPOs and Makes $22,700 More of Her Social Security Taxable - The Globe and Mail
-- [Chine et Asie] World stocks fall after losses in major technology stocks deepen on Wall St - The Herald Journal
-- [Défense, énergie, matières premières] DroneShield Limited (DRH.F) stock price, news, quote and history - Yahoo Finance Australia
-- [Crypto] Bitcoin hovers above $42,000 as Fed rate hikes and AI jitters hit crypto - Yahoo Finance
-- [Crypto] Why Bitcoin Is Down Again - Yahoo Finance
-- [Intelligence artificielle] Michael Burry switches Nvidia bearish bets for calls as AI rebound hedge - Yahoo Finance UK
-- [Rachats et fusions] Reservoir Media To Be Acquired By Wesbild And Richmond Hill For $1.2 Billion - Pulse 2.0
-- [Crypto] SOL price on Dec 16, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Why Bitcoin Is Down Again - The Motley Fool
-- [Crypto] For the first time in three years, bitcoin is falling harder than other coins - CoinDesk
-- [Intelligence artificielle] Nvidia CUDA 2006 to AlexNet 2012: 6 Years to AI Dominance - shattered.io
-- [Crypto] Is bitcoin’s slump an AI-driven existential threat or just normal market noise? - MarketWatch
-- [Anthropic] She Flips $100,000 of Anthropic IPO Shares at the $111.50 Open for a $34,300 Gain. The Quick Sale Could Bar Her From Future IPOs and Makes $22,700 More of Her Social Security Taxable - The Globe and Mail
-- [Bourse de Paris et Europe] CAC 40 : pourquoi la Bourse de Paris menace de perdre les 8 000 points - Actu Crypto .info
-- [Intelligence artificielle] How China Obtained Billions of Dollars of Export-Controlled AI Chips—and How to Stop It - Council on Foreign Relations
-- [Intelligence artificielle] 3 Unstoppable AI Stocks to Buy Hand Over Fist in December - Yahoo Finance
-- [Anthropic (FR)] Anthropic prépare un emprunt géant pour s'offrir des puces Nvidia - Zonebourse Suisse
-- [Marchés mondiaux] Emerging markets lose their shine as Fed tests two-year rally - Reuters
-- [Chine et Asie] Michael Burry Says 2027 Bear Market Warning ‘Sounds Familiarish’ — Jim Cramer Shares 3 Rules To Survive The Rout - TradingView
-- [Rachats et fusions] Harmony Biosciences to Acquire Neurelis for $585 Million Upfront Plus Milestones - TradingView
-- [Rachats et fusions] Motherson signs deals worth up to $
+- [Crypto]
