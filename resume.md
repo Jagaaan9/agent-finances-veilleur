@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 131.4 USD, jour 1.69 %, mois 17.85 %
@@ -11,11 +11,11 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 21956.82 HKD, jour -0.77 %, mois -7.39 %
 - SSE Composite Index (SSE:000001) : 3622.139 , jour -0.15 %, mois 0.29 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
-- Gold (TVC:GOLD) : 3658.82 USD, jour -1.21 %, mois -5.69 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 86.49 USD, jour 3.77 %, mois -9.76 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06685 USD, jour -0.86 %, mois -3.21 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41212.73 EUR, jour 0.19 %, mois -30.47 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.903 , jour 1.32 %, mois -4.94 %
+- Gold (TVC:GOLD) : 3657.81 USD, jour -1.24 %, mois -5.71 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 86.47 USD, jour 3.74 %, mois -9.78 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06667 USD, jour 0 %, mois -3.0 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41174.44 EUR, jour 0.1 %, mois -30.53 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.907 , jour 1.41 %, mois -4.87 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500572.22222227, PER 0.1, volume x6.29 la normale
@@ -31,7 +31,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour -44.4 %, mois -60.51 %, prix 1.54 USD, capi 293776522.75090253, PER None, volume x5.52 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -26.52 %, mois -6.11 %, prix 8.92 USD, capi 254445640.73146623, PER None, volume x1.25 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -26.52 %, mois -6.11 %, prix 8.92 USD, capi 254445640.73146623, PER None, volume x1.26 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -25.09 %, mois 150 %, prix 3 USD, capi 696179438.9513109, PER None, volume x1.0 la normale
 - ECARX Holdings, Inc. (NASDAQ:ECX, secteur Technology Services) jour -24.15 %, mois -11.8 %, prix 0.7585 USD, capi 289033991.796, PER None, volume x0.96 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415312.500364, PER 5.3, volume x13.33 la normale
@@ -214,8 +214,8 @@ POSITIONS ET INDICES :
 - CellSource Co., Ltd. (TSE:4880, secteur Health Technology) jour -15.09 %, mois -20.21 %, prix 225 JPY, capi 5260478563, PER None, volume x4.4 la normale
 - GENDA Inc. (TSE:9166, secteur Consumer Services) jour -14.35 %, mois -39.14 %, prix 412 JPY, capi 90666841278, PER 40.3, volume x9.17 la normale
 - Wellco Holdings Corp. (TSE:7831, secteur Commercial Services) jour -14.29 %, mois -16.28 %, prix 36 JPY, capi 649721506, PER 1.6, volume x14.59 la normale
-- WIZE Inc. (TSE:3664, secteur Electronic Technology) jour -12.5 %, mois 7.69 %, prix 14 JPY, capi 1914212891, PER None, volume x0.48 la normale
 - Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour -12.5 %, mois -12.5 %, prix 7 JPY, capi 1466684448, PER None, volume x0.42 la normale
+- WIZE Inc. (TSE:3664, secteur Electronic Technology) jour -12.5 %, mois 7.69 %, prix 14 JPY, capi 1914212891, PER None, volume x0.48 la normale
 - Beyont Ltd. (TSE:674A, secteur Technology Services) jour -12.0 %, mois 25.18 %, prix 2575 JPY, capi 10275526948, PER None, volume xNone la normale
 - tripla Co.,Ltd. (TSE:5136, secteur Technology Services) jour -11.86 %, mois -12.52 %, prix 2326 JPY, capi 15675695385, PER 14.9, volume x8.65 la normale
 - JN Group Inc. (TSE:6634, secteur Retail Trade) jour -10.81 %, mois 11.86 %, prix 66 JPY, capi 3416317055, PER None, volume x0.57 la normale
@@ -317,6 +317,13 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] AI chip stocks lead Wall Street rally - Iron Mountain Daily News
+- [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Los Angeles Times
+- [Rachats et fusions] META BIOMED shareholders seek 26% stake to negotiate amid takeover bid - Chosunbiz
+- [Rachats et fusions] International Media Extends Deal Deadline by 18 Months - StockTitan
+- [Défense, énergie, matières premières] Honeywell Aerospace Inc. (HONA) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] Market Awaits CFTC Proposed Framework for Crypto Retail as Comment Period Draws to a Close - www.fintechanddigitalassets.com
+- [Crypto] HYPE price on Dec 16, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Pittsburgh Post-Gazette
 - [Crypto] Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember - Yahoo Finance
 - [Marchés mondiaux] US stocks rally, powered by tech shares - Reuters
@@ -454,11 +461,4 @@ Video by Cade Metz, Chris Whitworth, June Kim and Karl Mollohan/The New York Tim
 - [Intelligence artificielle] 3 Unstoppable AI Stocks to Buy Hand Over Fist in December - The Motley Fool
 - [Rachats et fusions] Cloudastructure Signs Merger Deal With Paramount Helium | CSAI 8-K Filing - StockTitan
 - [Crypto] Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News
-- [Crypto] HYPE price on Dec 16, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] AI companies sued by 4 states seeking more safety measures before ‘high-risk’ technology is released - myMotherLode.com
-- [Anthropic (FR)] Wall Street sans conviction, malgré les records d'Anthropic... - Fortuneo
-- [Anthropic (FR)] Quatre États poursuivent Anthropic, Meta et d’autres entreprises d’intelligence artificielle afin de suspendre le développement de modèles avancés - Zonebourse
-- [Bourse de Paris et Europe] L'Europe finit dans le rouge, plombée par les craintes sur la croissance - Zonebourse
-- [Bourse de Paris et Europe] Les valeurs à suivre à Paris et en Europe - Boursorama
-- [Banques centrales et taux] Wall Street : Jabil bondit, les indices hésitent avant la Fed - Le Revenu
-- [Intelligence artificielle] Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finan
+- [Crypto] HYPE price on Dec 16, 2026 at 12pm EST Crypto Prediction Market - Robi
