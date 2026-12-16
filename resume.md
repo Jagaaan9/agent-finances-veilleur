@@ -1,7 +1,7 @@
 PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
-- Anthropic, PBC Class A (NASDAQ:ANT) : 130.87 USD, jour 1.28 %, mois 17.37 %
+- Anthropic, PBC Class A (NASDAQ:ANT) : 131.4 USD, jour 1.69 %, mois 17.85 %
 - iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 124.04 EUR, jour -0.23 %, mois -5.07 %
 - S&P 500 (SP:SPX) : 6974.08 , jour 1.17 %, mois -7.19 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 23448.4985 , jour 1.48 %, mois -5.65 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 21956.82 HKD, jour -0.77 %, mois -7.39 %
 - SSE Composite Index (SSE:000001) : 3622.139 , jour -0.15 %, mois 0.29 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
-- Gold (TVC:GOLD) : 3658.02 USD, jour -1.23 %, mois -5.71 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 86.54 USD, jour 3.83 %, mois -9.7 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06677 USD, jour -0.87 %, mois -3.21 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 40996.59 EUR, jour -0.33 %, mois -30.83 %
+- Gold (TVC:GOLD) : 3659.171 USD, jour -1.2 %, mois -5.68 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 86.57 USD, jour 3.86 %, mois -9.67 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06678 USD, jour -0.87 %, mois -3.21 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41216.38 EUR, jour 0.2 %, mois -30.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour 1.2 %, mois -5.06 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -293,14 +293,14 @@ POSITIONS ET INDICES :
 - Saipem S.p.A. (LSIN:0RPI, secteur Industrial Services) jour 0.82 %, mois 18.11 %, prix 4.9395 EUR, capi 8164378698.504146, PER 37.7, volume x0.37 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 1.31 %, mois -9.47 %, prix 266 USD, capi 3230881044089.6826, PER 13.9, volume x1.02 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.17 %, mois -9.84 %, prix 261.96 USD, capi 3226664561355.8843, PER 13.7, volume x0.98 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.91 %, mois -6.68 %, prix 39.8 USD, capi 3189219683258, PER 2.1, volume x0.71 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 1.31 %, mois -9.47 %, prix 266 USD, capi 3230881044089.6826, PER 13.9, volume x1.03 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.17 %, mois -9.84 %, prix 261.96 USD, capi 3226664561355.8843, PER 13.7, volume x0.99 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.91 %, mois -6.25 %, prix 40.08 USD, capi 3189219683258, PER 2.1, volume x0.43 la normale
-- NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 3.41 %, mois -22.47 %, prix 123.28 USD, capi 2958720030294.7, PER 13.2, volume x1.11 la normale
-- Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.67 %, mois 4.74 %, prix 53.92 USD, capi 1681290791126, PER 1.8, volume x0.44 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.91 %, mois -6.68 %, prix 39.8 USD, capi 3189219683258, PER 2.1, volume x0.71 la normale
+- NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 3.41 %, mois -22.47 %, prix 123.28 USD, capi 2958720030294.7, PER 13.2, volume x1.12 la normale
+- Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.67 %, mois 4.74 %, prix 53.92 USD, capi 1681290791126, PER 1.8, volume x0.45 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.87 %, mois 9.21 %, prix 801.79 USD, capi 1027040346875.9333, PER 10.8, volume x1.09 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.55 %, mois -15.5 %, prix 292.01 USD, capi 775464574664.2063, PER 12.3, volume x1.25 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.55 %, mois -15.5 %, prix 292.01 USD, capi 775464574664.2063, PER 12.3, volume x1.26 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 9.27 %, mois 2.97 %, prix 128.35 USD, capi 604339662440.1858, PER 7.1, volume x1.0 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.16 %, mois -13.7 %, prix 42.935 USD, capi 397001931850.1324, PER 11.5, volume x1.1 la normale
 
@@ -317,6 +317,11 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Will Santa come to Wall Street’s rescue? Why the next seven trading days could set up 2027 - Switzer.com.au
+- [Intelligence artificielle] Will Nvidia Be a $5 Trillion Stock Again in 2027? - Nasdaq
+- [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - The News-Item
+- [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - dailyrecordnews.com
+- [Défense, énergie, matières premières] BWX Technologies, Inc. (BWXT) stock price, news, quote and history - Yahoo Finance Singapore
 - [Anthropic (FR)] Anthropic serait en pourparlers pour obtenir un financement de 17 milliards de dollars afin d'acheter des puce - Boursorama
 - [Anthropic (FR)] Goldman et Apollo en discussions pour un financement de 17 milliards de dollars destiné à l’achat de puces par Anthropic, rapporte Bloomberg News - Zonebourse
 - [Marchés mondiaux] Doug Kass Turns Buyer Amid SPY And QQQ Selloff — Here’s Why Wall Street Hasn’t Given Up On A Santa Claus Rally - Stocktwits
@@ -455,9 +460,4 @@ Video by Cade Metz, Chris Whitworth, June Kim and Karl Mollohan/The New York Tim
 - [Bourse de Paris et Europe] L'Europe finit dans le rouge, plombée par les craintes sur la croissance - Zonebourse Suisse
 - [Bourse de Paris et Europe] CAC40 : Paris recule encore, Stellantis et Forvia décrochent - Le Revenu
 - [Bourse de Paris et Europe] Bourse : Nvidia a perdu la moitié de sa valeur en deux mois, l'IA et l'inflation continuent de miner les marchés - Les Echos
-- [Banques centrales et taux] La Fed durcit le ton pour 2027 et refroidit les marchés déjà fragilisés par l'IA - Zoom Invest
-- [Banques centrales et taux] Fed: Les directeurs financiers anticipent une inflation plus élevée en 2027 - enquête - Zonebourse Suisse
-- [Intelligence artificielle] $200 million worth of Nvidia chips found in stolen tractor-trailers in California - CNBC
-- [Résultats d'entreprises] West Pharma Stock Gains More Than 33% YTD: What's Behind the Rally? - TradingView
-- [Petites valeurs en croissance] Is IREN (IREN) Undervalued After Fresh Coverage Put Funding Risks Back In Focus? - Simply Wall St
-- [Défense, énergie, matières premières] General Dynamic
+- [Banques centrales et taux] La Fed durcit le ton pour 2027 et refroidit les 
