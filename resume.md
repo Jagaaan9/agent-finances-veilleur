@@ -7,19 +7,19 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 23106.4269 , jour -0.87 %, mois -9.06 %
 - CAC 40 Index (EURONEXT:PX1) : 8124.02 , jour -1.12 %, mois -2.63 %
 - STOXX 50 (TVC:SX5E) : 6008.31 EUR, jour -1.1 %, mois -5.99 %
-- Japan 225 Index (TVC:NI225) : 58197.99 JPY, jour -0.83 %, mois -4.94 %
+- Japan 225 Index (TVC:NI225) : 57486.67 JPY, jour -1.22 %, mois -6.29 %
 - Hang Seng Index (TVC:HSI) : 22126.37 HKD, jour -0.92 %, mois -7.31 %
 - SSE Composite Index (SSE:000001) : 3627.5643 , jour -0.14 %, mois -0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 25.39 USD, jour 3.21 %, mois 35.2 %
-- Gold (TVC:GOLD) : 3695.78 USD, jour -0.21 %, mois -4.73 %
+- Gold (TVC:GOLD) : 3693.79 USD, jour -0.26 %, mois -4.78 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 83.36 USD, jour -1.29 %, mois -13.02 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07596 USD, jour -0.02 %, mois -2.38 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41062.55 EUR, jour -3.52 %, mois -29.51 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07589 USD, jour -0.02 %, mois -2.39 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41125.32 EUR, jour -3.38 %, mois -30.61 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.839 , jour -0.17 %, mois -5.65 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500428.47706425, PER 0.1, volume x6.29 la normale
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.95 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x279.04 la normale
 - Eneva S.A. Sponsored ADR (OTC:ENEVY, secteur Utilities) jour 54.25 %, mois 54.25 %, prix 9.44 USD, capi 9141604446.965899, PER 50.8, volume x90.46 la normale
 - Beyond Meat, Inc. (NASDAQ:BYND, secteur Consumer Non-Durables) jour 36.18 %, mois 96.15 %, prix 10.69 USD, capi 200498788.42547768, PER None, volume x1.52 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3441746835.8976, PER 13.5, volume x2.58 la normale
@@ -30,7 +30,7 @@ POSITIONS ET INDICES :
 - Kyverna Therapeutics, Inc. (NASDAQ:KYTX, secteur Health Technology) jour 16.67 %, mois -16.61 %, prix 4.62 USD, capi 292085502.3333334, PER None, volume x2.53 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.44 la normale
+- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.45 la normale
 - Silver Mines Limited (OTC:SLVMF, secteur Non-Energy Minerals) jour -36.29 %, mois -62.05 %, prix 0.023 USD, capi 222411128.7591, PER None, volume x1.29 la normale
 - Absci Corporation (NASDAQ:ABSI, secteur Health Technology) jour -33.32 %, mois -26.84 %, prix 6.855 USD, capi 1184172559.0243194, PER None, volume x20.0 la normale
 - Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour -24.55 %, mois -52.65 %, prix 2.32 USD, capi 1756150109.996748, PER None, volume x1.22 la normale
@@ -42,9 +42,9 @@ POSITIONS ET INDICES :
 - Teamshares Inc. (NASDAQ:TMS, secteur Finance) jour -15.51 %, mois -45.44 %, prix 3.05 USD, capi 221120293.19944596, PER None, volume x0.54 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x278.95 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour 60.99 %, mois 70.65 %, prix 1.05 USD, capi 321699782.00688994, PER None, volume x279.04 la normale
 - Irenic Acquisition Corp. Class A (NASDAQ:IACQ, secteur Finance) jour 2.3 %, mois 2.82 %, prix 10.22 USD, capi 329815230.78000003, PER None, volume x214.88 la normale
-- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.44 la normale
+- Slate Medicines, Inc. (NASDAQ:SLTE, secteur None) jour -99.7 %, mois -99.69 %, prix 10.4 USD, capi 295829766, PER None, volume x164.45 la normale
 - Gulf Marine Services PLC (OTC:GLMSF, secteur Industrial Services) jour 8.88 %, mois -4.9 %, prix 0.233 USD, capi 268454691.3937093, PER 878.8, volume x131.53 la normale
 - Origin Energy Limited Unsponsored ADR (OTC:OGFGY, secteur Energy Minerals) jour 0.53 %, mois -1.97 %, prix 8.0725 USD, capi 13692252177.558899, PER 12.9, volume x124.15 la normale
 - Eneva S.A. Sponsored ADR (OTC:ENEVY, secteur Utilities) jour 54.25 %, mois 54.25 %, prix 9.44 USD, capi 9141604446.965899, PER 50.8, volume x90.46 la normale
@@ -316,6 +316,11 @@ POSITIONS ET INDICES :
 - SPIE SA (EURONEXT:SPIE, secteur Commercial Services) jour 0.58 %, mois 6.8 %, prix 48.7 EUR, capi 8487200553.000001, PER 27.4, volume x2.28 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] The 2027 AI Stock Playbook: What to Buy, Hold, and Avoid - The Globe and Mail
+- [Résultats d'entreprises] Pfizer Stocks Fall 3.25% After 2027 Guidance Points to Lower Revenue and Earnings - Yahoo Finance
+- [Défense, énergie, matières premières] DroneShield Stock And 2 Defense AI Plays Backed By Rising Military Software Demand - Yahoo Finance
+- [Défense, énergie, matières premières] Two 9-13% Yields Built For Defense In 2027 - Seeking Alpha
+- [Crypto] Hyperliquid’s Open Playbook Unnerves DRW Founder Don Wilson - Bloomberg
 - [Intelligence artificielle] Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China - PBS
 - [Intelligence artificielle] Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Nasdaq
 - [Rachats et fusions] Integra Capital Announces Intention to Make All-Cash Takeover Bid to Acquire Outstanding Common Shares of Resouro Strategic Metals for C$0.24 Per Common Share - The Manila Times
@@ -453,9 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Anthropic paierait les intérêts de TeraWulf au-delà de 8,6 % - Brief IA
 - [Marchés mondiaux] U.S. Stocks Fall Despite Oracle Rally - WSJ
 - [Intelligence artificielle] Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - Yahoo Finance
-- [Crypto] Saylor’s Strategy Is Now $25 Billion Underwater on Its Bitcoin - Yahoo Finance
-- [Marchés mondiaux] Nvidia Is Dragging the S&P 500 Lower: Is the AI Rally Finally Breaking? - CryptoRank
-- [Petites valeurs en croissance] Cloudflare (NYSE:NET) Stock Surges 11.5% After Securing $8.6 Billion AI Infrastructure Deal - Stocks Down Under
-- [Anthropic (FR)] La collecte nette des ETF en Europe a atteint un nouveau record mensuel - Morningstar
-- [Bourse de Paris et Europe] CAC40 : Paris perd 1,12 %, Nexity chute et Abivax bondit - Le Revenu
-- [Banques centrales et taux] La Fed appelle à de nouvelles ha
+- [Crypto] Saylor’s Strategy Is Now $25 Billion Und
