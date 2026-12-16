@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
 - Gold (TVC:GOLD) : 3657.81 USD, jour -1.24 %, mois -5.71 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 86.5 USD, jour 3.78 %, mois -9.75 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06676 USD, jour 0.01 %, mois -2.99 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41364.28 EUR, jour 0.56 %, mois -30.21 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06678 USD, jour 0.01 %, mois -2.99 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41208.81 EUR, jour 0.19 %, mois -30.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.903 , jour 1.32 %, mois -4.94 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -36,7 +36,7 @@ POSITIONS ET INDICES :
 - ECARX Holdings, Inc. (NASDAQ:ECX, secteur Technology Services) jour -24.15 %, mois -11.8 %, prix 0.7585 USD, capi 289033991.796, PER None, volume x0.97 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415312.500364, PER 5.3, volume x13.33 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344539.434864, PER 6.4, volume x1.04 la normale
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour -17.82 %, mois 91.76 %, prix 0.8629 USD, capi 317628453.06611997, PER None, volume x0.25 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour -17.82 %, mois 91.76 %, prix 0.8629 USD, capi 317628453.06611997, PER None, volume x0.26 la normale
 - Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour -15.52 %, mois -51.72 %, prix 1.96 USD, capi 1483643992.5517242, PER None, volume x1.45 la normale
 - iQIYI, Inc. Sponsored ADR Class A (NASDAQ:IQ, secteur Technology Services) jour -13.44 %, mois -42.66 %, prix 0.4501 USD, capi 501812844, PER None, volume x0.78 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour -13.24 %, mois 84.44 %, prix 2.49 USD, capi 653102095.662021, PER None, volume x0.82 la normale
@@ -214,8 +214,8 @@ POSITIONS ET INDICES :
 - CellSource Co., Ltd. (TSE:4880, secteur Health Technology) jour -15.09 %, mois -20.21 %, prix 225 JPY, capi 5260478563, PER None, volume x4.4 la normale
 - GENDA Inc. (TSE:9166, secteur Consumer Services) jour -14.35 %, mois -39.14 %, prix 412 JPY, capi 90666841278, PER 40.3, volume x9.17 la normale
 - Wellco Holdings Corp. (TSE:7831, secteur Commercial Services) jour -14.29 %, mois -16.28 %, prix 36 JPY, capi 649721506, PER 1.6, volume x14.59 la normale
-- Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour -12.5 %, mois -12.5 %, prix 7 JPY, capi 1466684448, PER None, volume x0.42 la normale
 - WIZE Inc. (TSE:3664, secteur Electronic Technology) jour -12.5 %, mois 7.69 %, prix 14 JPY, capi 1914212891, PER None, volume x0.48 la normale
+- Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour -12.5 %, mois -12.5 %, prix 7 JPY, capi 1466684448, PER None, volume x0.42 la normale
 - Beyont Ltd. (TSE:674A, secteur Technology Services) jour -12.0 %, mois 25.18 %, prix 2575 JPY, capi 10275526948, PER None, volume xNone la normale
 - tripla Co.,Ltd. (TSE:5136, secteur Technology Services) jour -11.86 %, mois -12.52 %, prix 2326 JPY, capi 15675695385, PER 14.9, volume x8.65 la normale
 - JN Group Inc. (TSE:6634, secteur Retail Trade) jour -10.81 %, mois 11.86 %, prix 66 JPY, capi 3416317055, PER None, volume x0.57 la normale
@@ -277,7 +277,7 @@ POSITIONS ET INDICES :
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 13.34 %, mois 99.09 %, prix 19.63 USD, capi 8680785885.314087, PER None, volume x1.46 la normale
 - Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 5.45 %, mois 97.73 %, prix 1.74 USD, capi 400866263.02978724, PER None, volume x0.73 la normale
 - TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour 8.12 %, mois 94.04 %, prix 2.93 USD, capi 357929285.4501846, PER None, volume x1.37 la normale
-- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour -17.82 %, mois 91.76 %, prix 0.8629 USD, capi 317628453.06611997, PER None, volume x0.25 la normale
+- SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour -17.82 %, mois 91.76 %, prix 0.8629 USD, capi 317628453.06611997, PER None, volume x0.26 la normale
 - IQM Quantum Computers Oyj Sponsored ADR (NASDAQ:IQMX, secteur Electronic Technology) jour 4.39 %, mois 91.36 %, prix 12.84 USD, capi 3244671208, PER None, volume x1.37 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 1.31 %, mois -9.47 %, prix 266 USD, capi 3230881044089.6826, PER 13.9, volume x1.05 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.17 %, mois -9.84 %, prix 261.96 USD, capi 3226664561355.8843, PER 13.7, volume x0.99 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.91 %, mois -6.68 %, prix 39.8 USD, capi 3189219683258, PER 2.1, volume x0.72 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.91 %, mois -6.25 %, prix 40.08 USD, capi 3189219683258, PER 2.1, volume x0.43 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.91 %, mois -6.68 %, prix 39.8 USD, capi 3189219683258, PER 2.1, volume x0.72 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 3.41 %, mois -22.47 %, prix 123.28 USD, capi 2958720030294.7, PER 13.2, volume x1.13 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.67 %, mois 4.74 %, prix 53.92 USD, capi 1681290791126, PER 1.8, volume x0.45 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.87 %, mois 9.21 %, prix 801.79 USD, capi 1027040346875.9333, PER 10.8, volume x1.1 la normale
@@ -317,6 +317,8 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock (ANT) Rises; Piper Sandler Assigns Buy Rating, Cites “Rapid Innovation” - Yahoo Finance
+- [Marchés mondiaux] S&P 500 climbs 1.17% as chipmakers lead broad Wall Street rally - CEO Economy
 - [Marchés mondiaux] Does IRHYTHM HLDGS (IRTC) Have the Potential to Rally 31.86% as Wall Street Analysts Expect? - Nasdaq
 - [Marchés mondiaux] Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes - Yahoo Finance
 - [Bourse de Paris et Europe] 5e séance de baisse consécutive pour le CAC 40 ! Le journal de la bourse du mercredi 16 décembre 2026 - MoneyVox
@@ -458,6 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Emerging markets lose their shine as Fed tests two-year rally - Reuters
 - [Chine et Asie] Michael Burry Says 2027 Bear Market Warning ‘Sounds Familiarish’ — Jim Cramer Shares 3 Rules To Survive The Rout - TradingView
 - [Rachats et fusions] Harmony Biosciences to Acquire Neurelis for $585 Million Upfront Plus Milestones - TradingView
-- [Rachats et fusions] Motherson signs deals worth up to $533 million to acquire Philippines-based IMI, Japan's Akebono - ET Auto
-- [Rachats et fusions] Motherson to acquire Philippines’ IMI, Japan’s Akebono Brake in $533 mn deals - Fortune India
-- [Rachats et fusions] CRTO:
+- [Rachats et fusions] Motherson signs deals worth up to $
