@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
 - Gold (TVC:GOLD) : 3657.81 USD, jour -1.24 %, mois -5.71 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 86.49 USD, jour 3.77 %, mois -9.76 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06668 USD, jour 0.0 %, mois -3.0 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41194.57 EUR, jour 0.15 %, mois -30.5 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06697 USD, jour 0.03 %, mois -2.97 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41193.46 EUR, jour 0.15 %, mois -30.5 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.903 , jour 1.32 %, mois -4.94 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -31,7 +31,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour -44.4 %, mois -60.51 %, prix 1.54 USD, capi 293776522.75090253, PER None, volume x5.52 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -26.52 %, mois -6.11 %, prix 8.92 USD, capi 254445640.73146623, PER None, volume x1.26 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -26.52 %, mois -6.11 %, prix 8.92 USD, capi 254445640.73146623, PER None, volume x1.27 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -25.09 %, mois 150 %, prix 3 USD, capi 696179438.9513109, PER None, volume x1.0 la normale
 - ECARX Holdings, Inc. (NASDAQ:ECX, secteur Technology Services) jour -24.15 %, mois -11.8 %, prix 0.7585 USD, capi 289033991.796, PER None, volume x0.96 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415312.500364, PER 5.3, volume x13.33 la normale
@@ -276,7 +276,7 @@ POSITIONS ET INDICES :
 - Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour -6.18 %, mois 124.53 %, prix 12.45 USD, capi 348664756.88771665, PER None, volume x2.83 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 13.34 %, mois 99.09 %, prix 19.63 USD, capi 8680785885.314087, PER None, volume x1.46 la normale
 - Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 5.45 %, mois 97.73 %, prix 1.74 USD, capi 400866263.02978724, PER None, volume x0.73 la normale
-- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour 8.12 %, mois 94.04 %, prix 2.93 USD, capi 357929285.4501846, PER None, volume x1.2 la normale
+- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour 8.12 %, mois 94.04 %, prix 2.93 USD, capi 357929285.4501846, PER None, volume x1.37 la normale
 - SaverOne 2014 Ltd. ADR (NASDAQ:SVRE, secteur Technology Services) jour -17.82 %, mois 91.76 %, prix 0.8629 USD, capi 317628453.06611997, PER None, volume x0.25 la normale
 - IQM Quantum Computers Oyj Sponsored ADR (NASDAQ:IQMX, secteur Electronic Technology) jour 4.39 %, mois 91.36 %, prix 12.84 USD, capi 3244671208, PER None, volume x1.37 la normale
 
@@ -293,7 +293,7 @@ POSITIONS ET INDICES :
 - Saipem S.p.A. (LSIN:0RPI, secteur Industrial Services) jour 0.82 %, mois 18.11 %, prix 4.9395 EUR, capi 8164378698.504146, PER 37.7, volume x0.37 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 1.31 %, mois -9.47 %, prix 266 USD, capi 3230881044089.6826, PER 13.9, volume x1.03 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 1.31 %, mois -9.47 %, prix 266 USD, capi 3230881044089.6826, PER 13.9, volume x1.04 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.17 %, mois -9.84 %, prix 261.96 USD, capi 3226664561355.8843, PER 13.7, volume x0.99 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.91 %, mois -6.25 %, prix 40.08 USD, capi 3189219683258, PER 2.1, volume x0.43 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.91 %, mois -6.68 %, prix 39.8 USD, capi 3189219683258, PER 2.1, volume x0.72 la normale
@@ -317,6 +317,10 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - AP News
+- [Intelligence artificielle] Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - The Motley Fool
+- [Petites valeurs en croissance] Ciena (CIEN) Just Gave Investors Something To Think About - Simply Wall St
+- [Crypto] Market Awaits CFTC Proposed Framework for Crypto Retail as Comment Period Draws to a Close - https://www.globalfinregblog.com/
 - [Marchés mondiaux] Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal - Invezz
 - [Intelligence artificielle] AI, Chip Stocks Lead Strong Market Rebound: F5, Agilent, Exelixis In Focus - Investor's Business Daily
 - [Intelligence artificielle] Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says - Bloomberg
@@ -457,9 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 
 Read our guide to Nvidia chips' crucial role in the A.I. race: https://nytimes.visitlink.me/1NlLsx
 
-Video by Cade Metz, Chris Whitworth, June Kim and Karl Mollohan/The New York Times - Facebook
-- [Intelligence artificielle] The AI honeymoon is over. How to invest in tech for 2027 - CNBC
-- [Rachats et fusions] Bass Pro Shops Parent Company Expected to Buy Sportsman’s Warehouse - Wired2Fish
-- [Crypto] Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto - CoinDesk
-- [Bourse de Paris et Europe] La Bourse de Paris recule nettement, entre ralentissement économique et BCE - TradingView
-- [Intellig
+Video by Cade Metz, Chr
