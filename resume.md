@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 21956.82 HKD, jour -0.77 %, mois -7.39 %
 - SSE Composite Index (SSE:000001) : 3622.139 , jour -0.15 %, mois 0.29 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
-- Gold (TVC:GOLD) : 3662.691 USD, jour 0.13 %, mois -5.0 %
+- Gold (TVC:GOLD) : 3662.26 USD, jour 0.12 %, mois -5.01 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 86.51 USD, jour 3.79 %, mois -9.73 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06703 USD, jour 0.03 %, mois -2.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41125.2 EUR, jour -0.02 %, mois -30.61 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06711 USD, jour 0.04 %, mois -2.96 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41215.97 EUR, jour 0.2 %, mois -30.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.903 , jour 1.32 %, mois -4.94 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -22,7 +22,7 @@ POSITIONS ET INDICES :
 - Eneva S.A. Sponsored ADR (OTC:ENEVY, secteur Utilities) jour 54.25 %, mois 54.25 %, prix 9.44 USD, capi 9108967139.0318, PER 50.8, volume x90.46 la normale
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour 43.07 %, mois 10.94 %, prix 5.88 USD, capi 569679389.2846715, PER None, volume x1.6 la normale
 - Alkermes Public Limited Company (NASDAQ:ALKS, secteur Health Technology) jour 27.2 %, mois 44.43 %, prix 67.91 USD, capi 11411837253.454956, PER None, volume x5.92 la normale
-- Electra Therapeutics Inc. (NASDAQ:ETRA, secteur Health Technology) jour 26.68 %, mois 23.81 %, prix 10.92 USD, capi 686505387.5916473, PER None, volume x1.58 la normale
+- Electra Therapeutics Inc. (NASDAQ:ETRA, secteur Health Technology) jour 26.68 %, mois 23.81 %, prix 10.92 USD, capi 686505387.5916473, PER None, volume x1.59 la normale
 - Xenon Pharmaceuticals Inc. (NASDAQ:XENE, secteur Health Technology) jour 24.88 %, mois 31.1 %, prix 52.86 USD, capi 5195331403.603118, PER None, volume x8.73 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 24.29 %, mois 154.98 %, prix 2.175 USD, capi 569594254.7999998, PER None, volume x2.09 la normale
 - Fervo Energy Company Class A (NASDAQ:FRVO, secteur Utilities) jour 22.59 %, mois 51.42 %, prix 16.55 USD, capi 4882594990.266666, PER None, volume x2.9 la normale
@@ -31,7 +31,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour -44.4 %, mois -60.51 %, prix 1.54 USD, capi 293776522.75090253, PER None, volume x5.53 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -26.52 %, mois -6.11 %, prix 8.92 USD, capi 254445640.73146623, PER None, volume x1.3 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -26.52 %, mois -6.11 %, prix 8.92 USD, capi 254445640.73146623, PER None, volume x1.32 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -25.09 %, mois 150 %, prix 3 USD, capi 696179438.9513109, PER None, volume x1.01 la normale
 - ECARX Holdings, Inc. (NASDAQ:ECX, secteur Technology Services) jour -24.15 %, mois -11.8 %, prix 0.7585 USD, capi 289033991.796, PER None, volume x0.97 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415312.500364, PER 5.3, volume x13.33 la normale
@@ -214,8 +214,8 @@ POSITIONS ET INDICES :
 - CellSource Co., Ltd. (TSE:4880, secteur Health Technology) jour -15.09 %, mois -20.21 %, prix 225 JPY, capi 5260478563, PER None, volume x4.4 la normale
 - GENDA Inc. (TSE:9166, secteur Consumer Services) jour -14.35 %, mois -39.14 %, prix 412 JPY, capi 90666841278, PER 40.3, volume x9.17 la normale
 - Wellco Holdings Corp. (TSE:7831, secteur Commercial Services) jour -14.29 %, mois -16.28 %, prix 36 JPY, capi 649721506, PER 1.6, volume x14.59 la normale
-- WIZE Inc. (TSE:3664, secteur Electronic Technology) jour -12.5 %, mois 7.69 %, prix 14 JPY, capi 1914212891, PER None, volume x0.48 la normale
 - Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour -12.5 %, mois -12.5 %, prix 7 JPY, capi 1466684448, PER None, volume x0.42 la normale
+- WIZE Inc. (TSE:3664, secteur Electronic Technology) jour -12.5 %, mois 7.69 %, prix 14 JPY, capi 1914212891, PER None, volume x0.48 la normale
 - Beyont Ltd. (TSE:674A, secteur Technology Services) jour -12.0 %, mois 25.18 %, prix 2575 JPY, capi 10275526948, PER None, volume xNone la normale
 - tripla Co.,Ltd. (TSE:5136, secteur Technology Services) jour -11.86 %, mois -12.52 %, prix 2326 JPY, capi 15675695385, PER 14.9, volume x8.65 la normale
 - JN Group Inc. (TSE:6634, secteur Retail Trade) jour -10.81 %, mois 11.86 %, prix 66 JPY, capi 3416317055, PER None, volume x0.57 la normale
@@ -317,6 +317,20 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic négocie 17 milliards pour des puces Nvidia - Brief IA
+- [Marchés mondiaux] Nasdaq Composite (IXIC) today: Chip stocks rally as Fed rate risks persist - Beinsure
+- [Banques centrales et taux] ROI-Les baisses de taux de la Fed en 2027 pourraient être extrêmement sous-évaluées : McGeever - Boursorama
+- [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Idaho State Journal
+- [Intelligence artificielle] Apollo and Goldman discuss new way to fund Nvidia chip purchases: who holds the risk? - investingLive
+- [Rachats et fusions] Cloudastructure (CSAI) agrees to acquire Paramount Helium - Mugglehead Investment Magazine
+- [Rachats et fusions] argenx Completes Acquisition of Unnatural Products, Inc. - Quantisnow
+- [Résultats d'entreprises] Earnings Beat Might Change The Case For Investing In Veeva Stock (VEEV) - Simply Wall St
+- [Défense, énergie, matières premières] Why Lockheed Martin Stock Dropped Today - The Motley Fool
+- [Défense, énergie, matières premières] Why Lockheed Martin Stock Dropped Today - Yahoo Finance
+- [Défense, énergie, matières premières] Why Stocks Are Slipping into a Bear Market – and 4 Inverse ETFs You Can Use to Protect Yourself and Profit - Barchart.com
+- [Défense, énergie, matières premières] Wednesday Sector Laggards: Defense, Precious Metals - Nasdaq
+- [Défense, énergie, matières premières] Textron Inc. (TXT) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] Draganfly Inc. (DPRO) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore
 - [Rachats et fusions] Freebee expands in South Florida with $1.46M contract following Beep acquisition - The Business Journals
 - [Petites valeurs en croissance] Reddit (RDDT) Moved, What Is Drawing Fresh Attention Now? - Simply Wall St
 - [Crypto] Is This Bitcoin’s Worst Bear Market Since 2015? - 24/7 Wall St.
@@ -444,18 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Dogecoin price on Dec 16, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Anthropic en discussion pour un financement de 17 milliards de dollars destiné à acheter des puces Nvidia, selon une source - Zonebourse Suisse
 - [Rachats et fusions] Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval - Nasdaq
-- [Rachats et fusions] Statement from the independent bid committee of Qliro in relation to Svea Bank’s public cash offer - TradingView
-- [Pays émergents] Emerging markets lose their shine as Fed tests two-year rally - Bellingham Herald
-- [Pays émergents] Bank of America Gets Nod for $1.9B Jio Credit Deal: What's Next? - TradingView
-- [Rachats et fusions] AppLovin makes $1.5 billion binding offer for Criteo - MarkHub24
-- [Pays émergents] Emerging markets lose their shine as Fed tests two-year rally - Belleville News-Democrat
-- [Crypto] The CFTC Cannot Give Itself the Power to Regulate Spot Crypto Transactions - Better Markets
-- [Bourse de Paris et Europe] Les marchés européens sous pression avant les PMI et la BCE... - Fortuneo
-- [Intelligence artificielle] What Does Amazon.com (AMZN) Gain From Its Laser AI Chip Deal? - Yahoo Finance Singapore
-- [Pays émergents] Emerging markets lose their shine as Fed tests two-year rally - Tacoma News Tribune
-- [Anthropic (FR)] Quatre États poursuivent Anthropic, Meta et d’autres entreprises d’intelligence artificielle afin de suspendre le développement de modèles avancés - Zonebourse Suisse
-- [Bourse de Paris et Europe] La Bourse de Paris recule nettement, entre ralentissement économique et BCE - TradingView
-- [Rachats et fusions] Sportsman's Warehouse Stock Soars 95% on $3.05 Acquisition Deal - scanx.trade
-- [Petites valeurs en croissance] Can Rezolve AI (RZLV) Stay Below Fair Value After Cost Cuts? - Simply Wall St
-- [Petites valeurs en croissance] Chevron (CVX) Stock May Trade At A Discount As Iraq Oilfield Deal Lands - Simply Wall St
-- [Petites valeurs en croissance] Leidos Holdings (LDOS) Faces A Valuation Test Following New Missile Seeker Flight
+- [Rachats et fusions] Statement from the independent bid committee of Qliro in re

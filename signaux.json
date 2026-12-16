@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-16T23:40:42.334247+00:00",
+ "mis_a_jour": "2026-12-16T23:50:36.453894+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -8,7 +8,7 @@
    "devise": "USD",
    "jour_pct": 1.69,
    "mois_pct": 17.85,
-   "volume": 142766163,
+   "volume": 142807957,
    "volume_relatif": 1.07,
    "capitalisation": 1756376812697.185,
    "per": null,
@@ -52,7 +52,7 @@
    "devise": "",
    "jour_pct": 1.48,
    "mois_pct": -5.65,
-   "volume": 8647961618,
+   "volume": 8654793722,
    "volume_relatif": 1.04,
    "capitalisation": null,
    "per": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3662.691,
+   "prix": 3662.26,
    "devise": "USD",
-   "jour_pct": 0.13,
-   "mois_pct": -5.0,
+   "jour_pct": 0.12,
+   "mois_pct": -5.01,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06703,
+   "prix": 1.06711,
    "devise": "USD",
-   "jour_pct": 0.03,
-   "mois_pct": -2.97,
-   "volume": 3818,
+   "jour_pct": 0.04,
+   "mois_pct": -2.96,
+   "volume": 4364,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 41125.2,
+   "prix": 41215.97,
    "devise": "EUR",
-   "jour_pct": -0.02,
-   "mois_pct": -30.61,
-   "volume": 302.01163342,
+   "jour_pct": 0.2,
+   "mois_pct": -30.46,
+   "volume": 302.11485193,
    "volume_relatif": 0.9,
    "capitalisation": null,
    "per": null,
@@ -265,7 +265,7 @@
     "devise": "USD",
     "jour_pct": 27.2,
     "mois_pct": 44.43,
-    "volume": 11739324,
+    "volume": 11739595,
     "volume_relatif": 5.92,
     "capitalisation": 11411837253.454956,
     "per": null,
@@ -279,8 +279,8 @@
     "devise": "USD",
     "jour_pct": 26.68,
     "mois_pct": 23.81,
-    "volume": 892640,
-    "volume_relatif": 1.58,
+    "volume": 892842,
+    "volume_relatif": 1.59,
     "capitalisation": 686505387.5916473,
     "per": null,
     "bourse": "NASDAQ",
@@ -293,7 +293,7 @@
     "devise": "USD",
     "jour_pct": 24.88,
     "mois_pct": 31.1,
-    "volume": 10337601,
+    "volume": 10337662,
     "volume_relatif": 8.73,
     "capitalisation": 5195331403.603118,
     "per": null,
@@ -307,7 +307,7 @@
     "devise": "USD",
     "jour_pct": 24.29,
     "mois_pct": 154.98,
-    "volume": 1436992,
+    "volume": 1437001,
     "volume_relatif": 2.09,
     "capitalisation": 569594254.7999998,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 22.59,
     "mois_pct": 51.42,
-    "volume": 22278279,
+    "volume": 22289247,
     "volume_relatif": 2.9,
     "capitalisation": 4882594990.266666,
     "per": null,
@@ -365,7 +365,7 @@
     "devise": "USD",
     "jour_pct": -44.4,
     "mois_pct": -60.51,
-    "volume": 42525206,
+    "volume": 42529064,
     "volume_relatif": 5.53,
     "capitalisation": 293776522.75090253,
     "per": null,
@@ -379,8 +379,8 @@
     "devise": "USD",
     "jour_pct": -26.52,
     "mois_pct": -6.11,
-    "volume": 221374,
-    "volume_relatif": 1.3,
+    "volume": 225019,
+    "volume_relatif": 1.32,
     "capitalisation": 254445640.73146623,
     "per": null,
     "bourse": "NASDAQ",
@@ -393,7 +393,7 @@
     "devise": "USD",
     "jour_pct": -25.09,
     "mois_pct": 150,
-    "volume": 74958481,
+    "volume": 74999286,
     "volume_relatif": 1.01,
     "capitalisation": 696179438.9513109,
     "per": null,
@@ -463,7 +463,7 @@
     "devise": "USD",
     "jour_pct": -15.52,
     "mois_pct": -51.72,
-    "volume": 5439935,
+    "volume": 5439979,
     "volume_relatif": 1.45,
     "capitalisation": 1483643992.5517242,
     "per": null,
@@ -477,7 +477,7 @@
     "devise": "USD",
     "jour_pct": -13.44,
     "mois_pct": -42.66,
-    "volume": 7226750,
+    "volume": 7226858,
     "volume_relatif": 0.78,
     "capitalisation": 501812844,
     "per": null,
@@ -491,7 +491,7 @@
     "devise": "USD",
     "jour_pct": -13.24,
     "mois_pct": 84.44,
-    "volume": 4530162,
+    "volume": 4530981,
     "volume_relatif": 0.82,
     "capitalisation": 653102095.662021,
     "per": null,
@@ -633,7 +633,7 @@
     "devise": "USD",
     "jour_pct": 0.2,
     "mois_pct": 1.09,
-    "volume": 2336266,
+    "volume": 2336267,
     "volume_relatif": 30.85,
     "capitalisation": 297115768.07000005,
     "per": null,
@@ -2545,20 +2545,6 @@
     "secteur": "Commercial Services"
    },
    {
-    "symbole": "TSE:3664",
-    "nom": "WIZE Inc.",
-    "prix": 14,
-    "devise": "JPY",
-    "jour_pct": -12.5,
-    "mois_pct": 7.69,
-    "volume": 1817700,
-    "volume_relatif": 0.48,
-    "capitalisation": 1914212891,
-    "per": null,
-    "bourse": "TSE",
-    "secteur": "Electronic Technology"
-   },
-   {
     "symbole": "TSE:9399",
     "nom": "Beat Holdings Ltd.",
     "prix": 7,
@@ -2571,6 +2557,20 @@
     "per": null,
     "bourse": "TSE",
     "secteur": "Technology Services"
+   },
+   {
+    "symbole": "TSE:3664",
+    "nom": "WIZE Inc.",
+    "prix": 14,
+    "devise": "JPY",
+    "jour_pct": -12.5,
+    "mois_pct": 7.69,
+    "volume": 1817700,
+    "volume_relatif": 0.48,
+    "capitalisation": 1914212891,
+    "per": null,
+    "bourse": "TSE",
+    "secteur": "Electronic Technology"
    },
    {
     "symbole": "TSE:674A",
@@ -3205,7 +3205,7 @@
     "devise": "USD",
     "jour_pct": 24.29,
     "mois_pct": 154.98,
-    "volume": 1436992,
+    "volume": 1437001,
     "volume_relatif": 2.09,
     "capitalisation": 569594254.7999998,
     "per": null,
@@ -3219,7 +3219,7 @@
     "devise": "USD",
     "jour_pct": -25.09,
     "mois_pct": 150,
-    "volume": 74958481,
+    "volume": 74998884,
     "volume_relatif": 1.01,
     "capitalisation": 696179438.9513109,
     "per": null,
@@ -3289,7 +3289,7 @@
     "devise": "USD",
     "jour_pct": 8.12,
     "mois_pct": 94.04,
-    "volume": 2137715,
+    "volume": 2137716,
     "volume_relatif": 1.37,
     "capitalisation": 357929285.4501846,
     "per": null,
@@ -3317,7 +3317,7 @@
     "devise": "USD",
     "jour_pct": 4.39,
     "mois_pct": 91.36,
-    "volume": 1443352,
+    "volume": 1443432,
     "volume_relatif": 1.37,
     "capitalisation": 3244671208,
     "per": null,
@@ -3475,7 +3475,7 @@
     "devise": "USD",
     "jour_pct": 1.31,
     "mois_pct": -9.47,
-    "volume": 34348853,
+    "volume": 34357559,
     "volume_relatif": 1.06,
     "capitalisation": 3230881044089.6826,
     "per": 13.9,
@@ -3489,7 +3489,7 @@
     "devise": "USD",
     "jour_pct": 1.17,
     "mois_pct": -9.84,
-    "volume": 20493784,
+    "volume": 20548644,
     "volume_relatif": 1.0,
     "capitalisation": 3226664561355.8843,
     "per": 13.7,
@@ -3531,7 +3531,7 @@
     "devise": "USD",
     "jour_pct": 3.41,
     "mois_pct": -22.47,
-    "volume": 310072300,
+    "volume": 310604524,
     "volume_relatif": 1.14,
     "capitalisation": 2958720030294.7,
     "per": 13.2,
@@ -3559,7 +3559,7 @@
     "devise": "USD",
     "jour_pct": 7.87,
     "mois_pct": 9.21,
-    "volume": 42911422,
+    "volume": 42999474,
     "volume_relatif": 1.11,
     "capitalisation": 1027040346875.9333,
     "per": 10.8,
@@ -3573,7 +3573,7 @@
     "devise": "USD",
     "jour_pct": 0.55,
     "mois_pct": -15.5,
-    "volume": 11020738,
+    "volume": 11021720,
     "volume_relatif": 1.27,
     "capitalisation": 775464574664.2063,
     "per": 12.3,
@@ -3587,7 +3587,7 @@
     "devise": "USD",
     "jour_pct": 9.27,
     "mois_pct": 2.97,
-    "volume": 17229863,
+    "volume": 17238956,
     "volume_relatif": 1.02,
     "capitalisation": 604339662440.1858,
     "per": 7.1,
@@ -3753,6 +3753,104 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic négocie 17 milliards pour des puces Nvidia - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGthRk5RVGctYlJRQ0RtUThzU01sR2R0TUNEUzBMYTVPLXpHWE01N1JvbGhBZUFDVGRLY2FvUURIeThBQm5zY181VjdwUEhkM1ZHRUxiLVpzZUI3eGRwOThrd0pJZzBzR0ZBNTQzNGg3VmFoTW1HOF9KTVFJSENJNVFNUUFScV9JMVhB?oc=5",
+   "date": "Wed, 16 Dec 2026 17:21:33 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nasdaq Composite (IXIC) today: Chip stocks rally as Fed rate risks persist - Beinsure",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3h5dUFGUVE0V1RkT0NiMmdTN1kydHJMRFhfLXlNeHdKb1pxNG5Rc283X3dfN2ZGanBHQUR0WkcxVHl0akp3ZjdPbW9xVHhkRkN5NUhOTGhhTlJEbU1jekFTVGlvbS1MMGFBSGdpaEp2dFRyazRHSHpEUGtVSFJpWkxlNGpucE9CZDVwR0hhUHh2WEk0SndZX3VVdlZmUHM?oc=5",
+   "date": "Wed, 16 Dec 2026 23:48:15 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "ROI-Les baisses de taux de la Fed en 2027 pourraient être extrêmement sous-évaluées : McGeever - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWHYtQmlyR0loRl9TLXRDOWJ5a2kxajJObWFMYkhFUkR0UHRMcHMzTUpDd19lczlrUmU0eTVnblhKOHBoRGljYzlwbUhVNDNFQ0t3SzVubDc0SFBsSGp5SjdhYWpYR3lQQjVub1B0Ymdjc3Y4WlpIRjVqREJJcmFlNy1DcFkwaUNvNExrMmtZdGNXX3NVWGJ3cFE4OXhTTm1hZWhUYWo5czM1MXJMQjlJUHpCX2xpZHNPNHhETS02NlJBNWFLY0hGSmpOZ0JSMWZTV1B2VWdGVmxjRnVGeTFFWURpOFRJWEs3LVRCQmRqVDRpVDZQM2lCV3FCeWhWeGPSAYQCQVVfeXFMTndXUDg1WFF2eXZmTm54cDJkZnd1V3ZVcWhscXRZcnFkOG9hOVdMQXlhYy13V0x6cXFhT2JCNUR6eEdXRnNSelBaZzh0YW1SVjZJUllfeC1peGlMTXVhZVNpVTMzRkJmbmtrVnN3c3hfTEVxQjNyeXBiMTZDZ3dRYV9KSDBORDdXN0FBeTIxNHBCMElXWWJ4TjBHQ1M5YTctMl95a2FqMF9MMmZMT1VQbDVpSzJMeWk5N2NFZ2gyYW02REUwX1JVYVRENFg3c0NLSks2aHR6bGE1ZWl2VENHdk1WcjhZQTBibHFHeFBxdlNldzEtekttbXBYX3NrcDVqUC01SlY?oc=5",
+   "date": "Wed, 16 Dec 2026 23:30:24 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Idaho State Journal",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbWx6N0d6X2xzckllTXk4bXBsclNVS21haWlVWE43ekkzeTBZa0tJZkJwM2hSMjFXaGtUMFlvSHdPRDdrM2xEYlhuQ1REanVUUWQ1OGdfTGxobWhKR1NXT3lOVUppelQ5Q29NeF9yTGhwNVNqUHNrNFRjR2Q1WDkxdld3OFg4ekxmaFREZzlVR0swdm5fbElOUDFpeEFudkR3OW81R2hoMG5qS1RHbjFJOXg1UmZ3UEU2Z0NMVE9GRzA5WnJON2JmZVYzOG0wcTcwNXI5QUl4VjVHTE5uQUhPakVrNUswTzBZaFh1bGs2SHI2dw?oc=5",
+   "date": "Wed, 16 Dec 2026 21:44:46 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Apollo and Goldman discuss new way to fund Nvidia chip purchases: who holds the risk? - investingLive",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNzNsNXR5VGowSGE3Z3VUOHRBZXhMczBwXzhZdzBzSmh3NWd1MDhUYkFRX2NlazlJY2R1dTR6RGFoYVFCQ0lscFREbWRmcEs4VnhjTlZTMWl5VVNQS3BOWG5qOHJTU25QblhDcXlDSHF4bzNiekM2SVJNU1BaMkhsUTNjM2NvMU8zWFM5cHdWc3JZWDd1UHowemQ2cHZZNU93Um8wcE5WUGg4NXF2cmk2ZnFhQnM2NDc4?oc=5",
+   "date": "Wed, 16 Dec 2026 22:52:53 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Cloudastructure (CSAI) agrees to acquire Paramount Helium - Mugglehead Investment Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yNWl1VGx1OFZRYThpbTZITUo4TGt5RXRGVzA2VmFfWmxRYVFDVnBkdTJKX2dlV2hldjRZeG1ueGdPaUZLaVVNdE5acENxWEVOMy11RHBLQm9KS1l3ZFBlZFowVmg3RWROYUF6WUdFV2tyZUo4Y3ZlV1JsX29zUQ?oc=5",
+   "date": "Wed, 16 Dec 2026 23:22:07 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "argenx Completes Acquisition of Unnatural Products, Inc. - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxORVp2Q05XVXhGdmpzb0lVTG52MzJXQ3N1WnhfLTdCOEw3SGlOVUM3M0Z2Sm9yTW50WDY2SEdPZmZTeGdReUpiV1lQUExHWVM0SV9sLUs5OUpCWTJwQzZqYndGSjlIN2lhbEt2dTZydU9XWXNTekJVNXRVc0NRR2swVkphMU5kb2p4aExhcmVfVWxlOW9VYnpJODlXQWYydw?oc=5",
+   "date": "Wed, 16 Dec 2026 23:06:01 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Earnings Beat Might Change The Case For Investing In Veeva Stock (VEEV) - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV2xtRFZSYjZTdWl5eS1rSjZZandJMnJtVU9fRTJmMi1IU2pFVlo0N2ZibU9RVDJZbkJVa3JCZDhtWnJSMkxaSGRDUU9vRkhfaDZzUGVtMmVtUGFpNVJrc3R3S09mN0k5UXczVmZLZkVjT3Ffal9ZWnNUbFQwY0RfcWZObVplWVVQaERwRUdWczhtbG04Wk9UekdqWEsteFF0dUxqS1U5eUdpQWlpZ3RjQ2ZWaTFYRktmVkZ4SHN4bTN0cHB5SFpaOGRtbVnSAdIBQVVfeXFMTmpKeXZ2OWJOX2ZUU1dKV21OdXJxM1B1WHJacWlOSHB5OHpWblJ1QURwWlVEN21RNXpCTWZFYUxxcFNnRTVOblZUZXVuMUxvVjc0bl9icXZtR3Y4c3Y1VzdyenhCcWFMSkxRSWFYOG1LdmhtaVM4Yml1b1RicDFFUlI5ZWNZakpYWFVydGpQT0Nlc2dkMkpFMThITXlVNE9WTllha3dnakdMc1FfV2VKUmtOUmxWdl9xVHRvV0t4M0pIZ2ljMy1TdDQwZEw2dXhDZXNR?oc=5",
+   "date": "Wed, 16 Dec 2026 23:15:13 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why Lockheed Martin Stock Dropped Today - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObE9lUWtDajVVODFrOWlFRFNYalZwd3J2Q2lnaFdnZ1p1UWpXSFNyUmVZTURmd256QkQ2VEpYeEdIcDViMHdJR2oxTGVFNmJrOEYyOTM2LVdGaU5ET0FvOVlRclVGTkVReDNvMFhnNk10cEhEekVsYlVuU3c5VTZGWl9HN1NvUWhpVmc?oc=5",
+   "date": "Wed, 16 Dec 2026 19:01:47 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why Lockheed Martin Stock Dropped Today - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS3Zlb3NObmthUkgtV3dOakJZTmFRWDdLVWJFdG5tT1MtNndXWkk3TUFyc29RQlMwZXZmalRIS0tIZnJLLU04eWZiSjJMWGFra2ExdzBOaVpndkFKTDBRQnU0Mnkza3dzdTRSMVZLZXdiZ2J1R2VVaWVmbmVUaEpCZ1BpVjNNTEd6YzVaMDhxT0J5VmZZbUZVdV92OXdMLWM?oc=5",
+   "date": "Wed, 16 Dec 2026 19:21:47 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Why Stocks Are Slipping into a Bear Market – and 4 Inverse ETFs You Can Use to Protect Yourself and Profit - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZFBOYWdoMTRxYUJfLXRfTS1NVVNySTl3T040WUFoOWYyQm41X0pxY0t6cWkxLWVRR3dCTVpobnBodnJGdHJweko3VzlsWXF1RGw5NEIwMmxzUWJ3Zm15Y3lSWEUzNlNrVU9BeFNLc1pVQlYyQy1wdXhMVm5NNEpObjJWd2M4QUthYjk0NGZSekVCdTVxeWI3c0JETkYyaFRTMkt2c0J6eW9Jd0d1aEFJX0VjOXhQUi1mSi1yR18tQTlqTU92SGhtY3pjX0h6c3d1UkM2eDV2RlpZcURaVFBCWnR3?oc=5",
+   "date": "Wed, 16 Dec 2026 20:18:12 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Wednesday Sector Laggards: Defense, Precious Metals - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHBWM244ajdjUkFPRk9jSG1KekxHU0RFTVpmVEsyTDJoR1NIT2V4bWMxeXpnMXFsSTZUZTFuY01tZEJkZjhxMXZlY28zWE50N1hTdGJfTkM1SUhKLTBTLUFjQjVsR3NVNUZrd05mdXhodGNBU25aSjQyWkFTNzZyanZIVnh1djl3?oc=5",
+   "date": "Wed, 16 Dec 2026 18:58:00 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Textron Inc. (TXT) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9iTUtmNjJaUzM0aWVmXzEwUldTLWo2YUR5M3dubXRjaE5jNk9ldUczc0JENjhGYmZYM0gwQzJuWkJrZkdRMXNLSTJ6M2lGV1Nq?oc=5",
+   "date": "Wed, 16 Dec 2026 19:16:39 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Draganfly Inc. (DPRO) stock price, news, quote and history - Yahoo Finance - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kLXEwSkd3WXp2WVplbEdxaU8xX0NyX1RBMURTdFlqbkh6U0hGdWtHR2lsT0RYQ0NrdWpQY0hSWmpQbXdzMktuYTlWMnkwMFgxQVB0Q2lJU0RrYm5PUks3ZG9B?oc=5",
+   "date": "Wed, 16 Dec 2026 11:45:16 GMT",
+   "vu_le": "2026-12-16T23:50:36.453894+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Freebee expands in South Florida with $1.46M contract following Beep acquisition - The Business Journals",
@@ -6454,120 +6552,7 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXZxd1VHUVZ4VUR2U2d5b2VIYXZLcnVOcjVWLUs1bU5NeERpN015MXU4TXZ3ZnBMZTUxamY2elFsSzZOeTBTcmxuYUFCSnJjcGtXUF9ZektDZWFrRlgzSDZRc3lkMS01dHZCVUdnaWtIRUtid3JVTWtIV04xSU5xeWY3djEzNEl2NGYxU2R2YXVQMTZsV2RiUlVFaldlWXJhVWpoVFhnd2QwbGFmNlE?oc=5",
    "date": "Wed, 16 Dec 2026 13:10:39 GMT",
    "vu_le": "2026-12-16T13:20:37.929591+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock climbs 4% even as states sue to halt advanced AI development - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaW8tSEhNX19Qb251RDd0X3Q3Tm1hNVdTZ1pBUXpuWm91VVhKTDZydXA4bnphbFNSVzdscGp3MkNWVk5MVjBWR2ItcHdhb3J5V3I3RE9VYmFRSXRrdTZOMGNyMG9qTkJEVkpZajE0TEtySnJRMzNOd3BXdlVBQ0xOZ3Q2VWNTTlhSdzlobTFCRFFFQzdkcnBfV1Qxaml1bEpMY1F1T2NwMTFqbTd6a0FrWEt4TWQzRERTSF9KWVdKRGxQUQ?oc=5",
-   "date": "Wed, 16 Dec 2026 13:06:47 GMT",
-   "vu_le": "2026-12-16T13:10:40.138930+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'agenda du jour pour les sociétés cotées - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWFJQWnE1VHJUZ1A5Z3cwcHliMXRaN25ramEtOWpVd1BrYlEwODF3aGtlNllzZG02Z1JVdW1jOU0zV1RxSl9TTXVublR1d3JITGxDX0lrTzJaRnlTNDlsOTNmOFN6ZGFBX1BadDQzS25GbUZYYVRPdjZTMVJBeENTYjNpcVNXUVkwRHc?oc=5",
-   "date": "Wed, 16 Dec 2026 07:00:09 GMT",
-   "vu_le": "2026-12-16T13:10:40.138930+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Crédit immobilier : la BCE menace jeudi les nouveaux prêts et les taux variables - stephanelarue.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdEx2VnZiQlNjRTlJNWgtVHdqWDRGNWNneWVUM0xWdWU3bVc5NjVmUmZXN1ZWVEhHUWYwLS1NWE1XRTIzRldBRjA5N3pqNjNYZ24yeUpNM2sxVGxSRlV4SVZha1djcEJGLXdndVVqbmFpSUZGeFNCYWVjTXVSeTZQMFp2QVo5Um5Wa3RBZ1MtV2VhZnhDQ3hyR2FGa3Nod0twclpuemh3SHk?oc=5",
-   "date": "Wed, 16 Dec 2026 12:55:14 GMT",
-   "vu_le": "2026-12-16T13:10:40.138930+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Buy AI Stocks for 2027? 1 Reason For and 1 Reason Against - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZHlBYUJLdHlQeng1OWNScGxuRHlfWXVCVXdGbzRUaXJHRjZzcWZzdVROeXExbG1MTmtDZGNSZkVLUC1NUXk5VnVYdFNUWklKbHltbVotVmhCNTRkMlRsSmFpS3c4RkVfT21MUThLNk40OHFrU1VFbkFFZWFIUFQ0cUNLejNSVTRxZElvUE84UDBnZzBVUDN0cVhIRnZNQ0VaUlBMSm5CQUhsSkJNM0pVWFlZdVZweEMyOGZZcUltdko3REZLRmEweGg5eEpYOEdRVU43ZHlna25MTmpTVnRZVnA3aHBfaU0?oc=5",
-   "date": "Wed, 16 Dec 2026 09:50:58 GMT",
-   "vu_le": "2026-12-16T13:10:40.138930+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "First Majestic To Acquire Endeavour Silver In $2.6B Deal — Here Are The Takeaways - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMm5FbkxNTDREcGNjZmMwT19nRkdJV0o4U0VTUWhmMFFmUDY5NWRVSWVIQm16aFNBRWt5NUdoMTZ2eEJfSmhLTmNteDZGblJBMEttUkNLRjI0Z1M2SHU3eVJ4RndJZXptSjhQSDJWa01iMnNQT1pscGNpTlowaTR6Q2VkRXZYUVczallBOWltMVdxVmFDMHp0Szd6Sl9UcFFwMzc1M3ZuWFlDN2V0Z1ZtR0pVYW8wdUk5ekhoX1pSTXpONXpkNFJUWlB1bXhreXZlMTFNM3ZR?oc=5",
-   "date": "Wed, 16 Dec 2026 12:29:12 GMT",
-   "vu_le": "2026-12-16T13:10:40.138930+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 16, 2026 at 9am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONUZpOVdBNVFab2RENjBoMHhXeHdKMVozNlhpTE94MDdwYXkzZ3hMU3JGdHIyc3RlYkNHa2liOHlKUnRmaEFZd0xBWGhkMGpISFNOSXNiTE4xSVVMRzktblV0REQ0anN0SFBKdmhBV2RzZWliNHUwdFVjc000bkFhd0dRZ3E0VVBWeXJjU0FzOXhhd3RqVnZlMEJxdG9LRTBRa2w1dVBMV2lWY2V5ZGc?oc=5",
-   "date": "Wed, 16 Dec 2026 13:06:37 GMT",
-   "vu_le": "2026-12-16T13:10:40.138930+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase (COIN) brings BlackRock's (BLK) iShares ETFs to crypto investors - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPX2xrc01Bc2xZRThlbmJ5U0xlaTc3cll0a1NyYzBqVXhxR2k4VUhOSVlybUQ1S0NNbEN2SmZtWnoyQnVaVDJEZ0xMV1ljQlRNU1hodWhfQng1VElUNTlCVWk1dzRXQU9fMUU1LXN5REtJUklhbkpnSWdGLWhXSnV4TEZBTFdBeHU0WWtxMU5hS1pHQ1RybXRxdGhnRHIyX1lBODFyYUFTeEVvSUJRTnROSm1henJ0VGlGQ1g2Z1ZZYTNLUlBiSW9B?oc=5",
-   "date": "Wed, 16 Dec 2026 13:00:00 GMT",
-   "vu_le": "2026-12-16T13:10:40.138930+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Prediction: Anthropic Stock Will Be Worth This Much by the End of 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWVAxVlNNWHdYRFV2V3cxTnRwZ0JpX1M0S0pjWEljSzRkMW9COFk0bjRCQ01HYVZyd2JRQktIcE12RGJjSjB5WXoxZWlJNGJXc3dVOWxuS1VSdUFJc3VDMGJwTVdVSTcza1c1R0h6SjBrVTh0VVNpdnY1OC1HV1JhaUduWElLSEd4ZXRXdTNDVFp1TWw0dWZZcVltMnU5TWtFMFl1VFcyUU9qeDUzVmVHcFFXR3V5T0xKQUNEVWhreUNtb1h4REJLM3g0ZzNPM0RFWk9pRy1WQUdZTTdHY0FraF9qR25PZEFoMGloUA?oc=5",
-   "date": "Wed, 16 Dec 2026 06:20:10 GMT",
-   "vu_le": "2026-12-16T13:00:37.298894+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Jumps Nearly 4% on ‘Fable Next’ Rumors - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONTUtYm9VUG9sUHF6eVZTYmxYQkN0a0d5cjRiN05GbUdKSlNmOGRjLXlJUkZiVVU2UVY5OWVJckpPa19NWERjM1RZR3B0NFY0WHJEWURVS29pT2RhXzc5aVVxZmF4LUh3M3pZV3BZdV9OWkI2STl1YnhOSVo5RVlWUEFmVnFwcklGYWhWelMwTmZUWTNzdVRMTkhB?oc=5",
-   "date": "Wed, 16 Dec 2026 12:57:07 GMT",
-   "vu_le": "2026-12-16T13:00:37.298894+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "A Once-in-a-Decade Opportunity: 3 AI Stocks to Buy Before 2027 Arrives - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOcVItbGZXaElTYzRMOHVxYVkxSTNHQlZuVVlUWGhrcHNQdXV1OVJnRUZ5U2VuUEdWekhuaDYxQURoQ2N3MlpTdXp2X2RzWVJic251Q0dhYXMwT0JQVEtYdHlMV1FJMmRzT1pGMUEySVJ2eXdaRGpXLUdNaFRxci1ySGdUam5Qc0sxN3JKTFdjLWFXRHdkRWxYMk5uN0dVT0tDMW5NbENXNk8xejRTRGNLN3Q5azRyNkVWaFJaRTJXOG9rbDVMMU9SYkUwc2NuQlN5Y3diWjdvUFc4LTQ3NXBfclV1V1J1YkZyMVNoTQ?oc=5",
-   "date": "Wed, 16 Dec 2026 11:20:26 GMT",
-   "vu_le": "2026-12-16T13:00:37.298894+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why Is Nvidia Walking Away From Legal Chip Sales in China? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmR1TWE5UnNwVzlXeENhM2U5Sjh1WGhyZTgzYlp0LVVzaW1sMC1nQlJDblNYbjNCbzFwSXFfTktZUUR1RG1MVDhPdWtjdm9LQWpIc3NFVDRXQVp4alpzcVVjdWQ3YklMMnBzVFhVNmdxSDlKZGhONm5VUEI1U3pRYTZMbW9wNEJuNUZpVU1XTEpQamlWUXRkWWJCT3EwazBTMFFv?oc=5",
-   "date": "Wed, 16 Dec 2026 12:32:00 GMT",
-   "vu_le": "2026-12-16T13:00:37.298894+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Barlow’s Research Roundup: CIBC analyst recommends defensive approach to bank stocks for 2027 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc09CU2RtdHRUcEg5Qy1QZnNNdGlDUEJXMktCNjZZR2dKdjVyeDk4bGZmRm1KcGQzQUhJdmZnaDQ2d1hySWNmeWM1dlZZSFJTSERZS3ptUDdkUllMMWpNZWdMUlZYR05CSmlqenZqLWdScWhRYkZPR2pIWjMyTlcwV3laY0tpVXFLc3d2RFctYm9JT1ZNV2U2ME5jbHh3Sm5tU1htVkRDZ2dRendrNXg3TnI1Zmx2YXRRMEQ2S2laa1B6NjlDeldYeDZ5U214bkk1Y3UtWC1XSVhiUWgxcHV0Qw?oc=5",
-   "date": "Wed, 16 Dec 2026 12:46:20 GMT",
-   "vu_le": "2026-12-16T13:00:37.298894+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "BWX Technologies, Inc. (BWXT) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vWDNiRXl0MUlVb3lpc3NZNGE2OGl0QXN1YlJMdUcyZlBfcjE0cjhXUHJYTWpUSlNxb0x6LXpRcEhrSXNXUGg4SllBczllekJpQmc?oc=5",
-   "date": "Tue, 15 Dec 2026 20:35:23 GMT",
-   "vu_le": "2026-12-16T13:00:37.298894+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Chez Anthropic, 43 000 agents d’IA travaillent aux côtés de 5 300 employés - Mon Carnet – de l'actualité numérique",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPXzlsT3pDejJUbTBfMGxfeTFmdU9qUlRUclVxalB4ZGRDMktaSnlxMEFZdkxjYlhjdmE2Z0pvYkpKYkI3N3YzODZvRVNwQ2Q2cHRMb1l0ZzNqRXNmeFlMb0F5VUprZVZTdEZmclR5S29iU0YwbDJRZWJxd3NUOU02MW9ueTVfY0dIang3b21sTjZTSGw2Vy15QmUzaVFmREVNSUI4aDRNOVFsUQ?oc=5",
-   "date": "Wed, 16 Dec 2026 11:00:00 GMT",
-   "vu_le": "2026-12-16T12:50:37.512039+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
