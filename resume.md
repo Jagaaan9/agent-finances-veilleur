@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 21956.82 HKD, jour -0.77 %, mois -7.39 %
 - SSE Composite Index (SSE:000001) : 3622.139 , jour -0.15 %, mois 0.29 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
-- Gold (TVC:GOLD) : 3665.5 USD, jour 0.21 %, mois -4.93 %
+- Gold (TVC:GOLD) : 3668.88 USD, jour 0.3 %, mois -4.84 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 86.51 USD, jour 3.79 %, mois -9.73 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06689 USD, jour 0.02 %, mois -2.98 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41210.21 EUR, jour 0.19 %, mois -30.47 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06702 USD, jour 0.03 %, mois -2.97 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41190.96 EUR, jour 0.14 %, mois -30.5 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.903 , jour 1.32 %, mois -4.94 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -214,8 +214,8 @@ POSITIONS ET INDICES :
 - CellSource Co., Ltd. (TSE:4880, secteur Health Technology) jour -15.09 %, mois -20.21 %, prix 225 JPY, capi 5260478563, PER None, volume x4.4 la normale
 - GENDA Inc. (TSE:9166, secteur Consumer Services) jour -14.35 %, mois -39.14 %, prix 412 JPY, capi 90666841278, PER 40.3, volume x9.17 la normale
 - Wellco Holdings Corp. (TSE:7831, secteur Commercial Services) jour -14.29 %, mois -16.28 %, prix 36 JPY, capi 649721506, PER 1.6, volume x14.59 la normale
-- WIZE Inc. (TSE:3664, secteur Electronic Technology) jour -12.5 %, mois 7.69 %, prix 14 JPY, capi 1914212891, PER None, volume x0.48 la normale
 - Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour -12.5 %, mois -12.5 %, prix 7 JPY, capi 1466684448, PER None, volume x0.42 la normale
+- WIZE Inc. (TSE:3664, secteur Electronic Technology) jour -12.5 %, mois 7.69 %, prix 14 JPY, capi 1914212891, PER None, volume x0.48 la normale
 - Beyont Ltd. (TSE:674A, secteur Technology Services) jour -12.0 %, mois 25.18 %, prix 2575 JPY, capi 10275526948, PER None, volume xNone la normale
 - tripla Co.,Ltd. (TSE:5136, secteur Technology Services) jour -11.86 %, mois -12.52 %, prix 2326 JPY, capi 15675695385, PER 14.9, volume x8.65 la normale
 - JN Group Inc. (TSE:6634, secteur Retail Trade) jour -10.81 %, mois 11.86 %, prix 66 JPY, capi 3416317055, PER None, volume x0.57 la normale
@@ -317,6 +317,14 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] BCE : probable dernier tour de vis monétaire sous la présidence Lagarde - France 24
+- [Banques centrales et taux] La BCE devrait à nouveau relever ses taux, les investisseurs se tournant déjà vers 2027 - Zonebourse Suisse
+- [Banques centrales et taux] BCE : probable dernier tour de vis monétaire sous la présidence Lagarde - TradingView
+- [Chine et Asie] Nearly half of Hong Kong equity investors lost money in 2026, survey finds - China Labour Bulletin
+- [Chine et Asie] HKU Shanghai tech graduates face mainland accreditation rejections - China Labour Bulletin
+- [Intelligence artificielle] 3 AI Chip Stocks Investors Are Considering Beyond Nvidia Stock - Yahoo Finance
+- [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Toledo Blade
+- [Petites valeurs en croissance] Does Hedge Fund Buying Change The Bull Case For Union Pacific Stock (UNP)? - Simply Wall St
 - [Anthropic] Nvidia may bankroll Anthropic's massive IPO - Mashable
 - [Marchés mondiaux] Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, Extending Its Rally as AI Cloud Demand Accelerates - The Globe and Mail
 - [Crypto] XRP price at Dec 16, 2026 at 7pm EST Crypto Prediction Market - Robinhood
@@ -451,12 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] A massive trade just happened in Anthropic. Watch Options Action Live - CNBC
 - [Bourse de Paris et Europe] La Bourse de Paris en baisse avant la BCE - Bourse Direct
 - [Banques centrales et taux] BCE : le dernier tour de vis consensuel - Boursorama
-- [Intelligence artificielle] Citi Sees No AI Chip Slowdown Through 2028: Is the Selloff in Semiconductor ETFs Overdone? - TradingView
-- [Crypto] Gold vs. Bitcoin: Why Physical Assets Win on Security - ETF Database
-- [Intelligence artificielle] 3 AI Optical Connectivity Stocks Investors Are Watching After Amazon’s Laser Chip Deal - Yahoo Finance
-- [Rachats et fusions] Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval - The Motley Fool
-- [Résultats d'entreprises] Expedia and THOR Industries have been highlighted as Zacks Bull and Bear of the Day - TradingView
-- [Crypto] XRP price at Dec 16, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 16, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Why The Cryptocurrency XRP Is Falling Again - Yahoo Finance
-- [Banques centrales et taux] Face à une inflation galopante, la BCE fait le choix d’augmenter les taux - Le Fig
+- [Intelligence artifici
