@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 21956.82 HKD, jour -0.77 %, mois -7.39 %
 - SSE Composite Index (SSE:000001) : 3622.139 , jour -0.15 %, mois 0.29 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
-- Gold (TVC:GOLD) : 3668.88 USD, jour 0.3 %, mois -4.84 %
+- Gold (TVC:GOLD) : 3670.63 USD, jour 0.35 %, mois -4.8 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 86.51 USD, jour 3.79 %, mois -9.73 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06702 USD, jour 0.03 %, mois -2.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41190.96 EUR, jour 0.14 %, mois -30.5 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06708 USD, jour 0.04 %, mois -2.96 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41207.23 EUR, jour 0.18 %, mois -30.48 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.903 , jour 1.32 %, mois -4.94 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -214,8 +214,8 @@ POSITIONS ET INDICES :
 - CellSource Co., Ltd. (TSE:4880, secteur Health Technology) jour -15.09 %, mois -20.21 %, prix 225 JPY, capi 5260478563, PER None, volume x4.4 la normale
 - GENDA Inc. (TSE:9166, secteur Consumer Services) jour -14.35 %, mois -39.14 %, prix 412 JPY, capi 90666841278, PER 40.3, volume x9.17 la normale
 - Wellco Holdings Corp. (TSE:7831, secteur Commercial Services) jour -14.29 %, mois -16.28 %, prix 36 JPY, capi 649721506, PER 1.6, volume x14.59 la normale
-- Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour -12.5 %, mois -12.5 %, prix 7 JPY, capi 1466684448, PER None, volume x0.42 la normale
 - WIZE Inc. (TSE:3664, secteur Electronic Technology) jour -12.5 %, mois 7.69 %, prix 14 JPY, capi 1914212891, PER None, volume x0.48 la normale
+- Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour -12.5 %, mois -12.5 %, prix 7 JPY, capi 1466684448, PER None, volume x0.42 la normale
 - Beyont Ltd. (TSE:674A, secteur Technology Services) jour -12.0 %, mois 25.18 %, prix 2575 JPY, capi 10275526948, PER None, volume xNone la normale
 - tripla Co.,Ltd. (TSE:5136, secteur Technology Services) jour -11.86 %, mois -12.52 %, prix 2326 JPY, capi 15675695385, PER 14.9, volume x8.65 la normale
 - JN Group Inc. (TSE:6634, secteur Retail Trade) jour -10.81 %, mois 11.86 %, prix 66 JPY, capi 3416317055, PER None, volume x0.57 la normale
@@ -273,7 +273,7 @@ POSITIONS ET INDICES :
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 24.29 %, mois 154.98 %, prix 2.175 USD, capi 569594254.7999998, PER None, volume x2.09 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -25.09 %, mois 150 %, prix 3 USD, capi 696179438.9513109, PER None, volume x1.01 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour 0 %, mois 140.74 %, prix 2.6 USD, capi 384105283, PER 12.1, volume x0.87 la normale
-- Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour -6.18 %, mois 124.53 %, prix 12.45 USD, capi 348664756.88771665, PER None, volume x2.83 la normale
+- Enigmatig Limited Class A (AMEX:EGG, secteur Commercial Services) jour -6.18 %, mois 124.53 %, prix 12.45 USD, capi 348664756.88771665, PER None, volume x2.84 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 13.34 %, mois 99.09 %, prix 19.63 USD, capi 8680785885.314087, PER None, volume x1.46 la normale
 - Quantum eMotion Corp. (AMEX:QNC, secteur Electronic Technology) jour 5.45 %, mois 97.73 %, prix 1.74 USD, capi 400866263.02978724, PER None, volume x0.73 la normale
 - TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour 8.12 %, mois 94.04 %, prix 2.93 USD, capi 357929285.4501846, PER None, volume x1.37 la normale
@@ -294,7 +294,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 1.31 %, mois -9.47 %, prix 266 USD, capi 3230881044089.6826, PER 13.9, volume x1.05 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.17 %, mois -9.84 %, prix 261.96 USD, capi 3226664561355.8843, PER 13.7, volume x0.99 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.17 %, mois -9.84 %, prix 261.96 USD, capi 3226664561355.8843, PER 13.7, volume x1.0 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.91 %, mois -6.68 %, prix 39.8 USD, capi 3189219683258, PER 2.1, volume x0.72 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.91 %, mois -6.25 %, prix 40.08 USD, capi 3189219683258, PER 2.1, volume x0.43 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 3.41 %, mois -22.47 %, prix 123.28 USD, capi 2958720030294.7, PER 13.2, volume x1.14 la normale
@@ -317,6 +317,9 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Freebee expands in South Florida with $1.46M contract following Beep acquisition - The Business Journals
+- [Petites valeurs en croissance] Reddit (RDDT) Moved, What Is Drawing Fresh Attention Now? - Simply Wall St
+- [Crypto] Is This Bitcoin’s Worst Bear Market Since 2015? - 24/7 Wall St.
 - [Banques centrales et taux] BCE : probable dernier tour de vis monétaire sous la présidence Lagarde - France 24
 - [Banques centrales et taux] La BCE devrait à nouveau relever ses taux, les investisseurs se tournant déjà vers 2027 - Zonebourse Suisse
 - [Banques centrales et taux] BCE : probable dernier tour de vis monétaire sous la présidence Lagarde - TradingView
@@ -455,8 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Sportsman's Warehouse Stock Soars 95% on $3.05 Acquisition Deal - scanx.trade
 - [Petites valeurs en croissance] Can Rezolve AI (RZLV) Stay Below Fair Value After Cost Cuts? - Simply Wall St
 - [Petites valeurs en croissance] Chevron (CVX) Stock May Trade At A Discount As Iraq Oilfield Deal Lands - Simply Wall St
-- [Petites valeurs en croissance] Leidos Holdings (LDOS) Faces A Valuation Test Following New Missile Seeker Flight Results - Simply Wall St
-- [Anthropic] A massive trade just happened in Anthropic. Watch Options Action Live - CNBC
-- [Bourse de Paris et Europe] La Bourse de Paris en baisse avant la BCE - Bourse Direct
-- [Banques centrales et taux] BCE : le dernier tour de vis consensuel - Boursorama
-- [Intelligence artifici
+- [Petites valeurs en croissance] Leidos Holdings (LDOS) Faces A Valuation Test Following New Missile Seeker Flight
