@@ -12,10 +12,10 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3622.139 , jour -0.15 %, mois 0.29 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
 - Gold (TVC:GOLD) : 3657.81 USD, jour -1.24 %, mois -5.71 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 86.47 USD, jour 3.74 %, mois -9.78 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06667 USD, jour 0 %, mois -3.0 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41174.44 EUR, jour 0.1 %, mois -30.53 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.907 , jour 1.41 %, mois -4.87 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 86.49 USD, jour 3.77 %, mois -9.76 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06668 USD, jour 0.0 %, mois -3.0 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41194.57 EUR, jour 0.15 %, mois -30.5 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.903 , jour 1.32 %, mois -4.94 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500572.22222227, PER 0.1, volume x6.29 la normale
@@ -299,8 +299,8 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.91 %, mois -6.68 %, prix 39.8 USD, capi 3189219683258, PER 2.1, volume x0.72 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 3.41 %, mois -22.47 %, prix 123.28 USD, capi 2958720030294.7, PER 13.2, volume x1.12 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.67 %, mois 4.74 %, prix 53.92 USD, capi 1681290791126, PER 1.8, volume x0.45 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.87 %, mois 9.21 %, prix 801.79 USD, capi 1027040346875.9333, PER 10.8, volume x1.09 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.55 %, mois -15.5 %, prix 292.01 USD, capi 775464574664.2063, PER 12.3, volume x1.26 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.87 %, mois 9.21 %, prix 801.79 USD, capi 1027040346875.9333, PER 10.8, volume x1.1 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.55 %, mois -15.5 %, prix 292.01 USD, capi 775464574664.2063, PER 12.3, volume x1.27 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 9.27 %, mois 2.97 %, prix 128.35 USD, capi 604339662440.1858, PER 7.1, volume x1.01 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -1.16 %, mois -13.7 %, prix 42.935 USD, capi 397001931850.1324, PER 11.5, volume x1.1 la normale
 
@@ -317,6 +317,11 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal - Invezz
+- [Intelligence artificielle] AI, Chip Stocks Lead Strong Market Rebound: F5, Agilent, Exelixis In Focus - Investor's Business Daily
+- [Intelligence artificielle] Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says - Bloomberg
+- [Crypto] XRP price at Dec 16, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 16, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] AI chip stocks lead Wall Street rally - Iron Mountain Daily News
 - [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Los Angeles Times
 - [Rachats et fusions] META BIOMED shareholders seek 26% stake to negotiate amid takeover bid - Chosunbiz
@@ -457,8 +462,4 @@ Video by Cade Metz, Chris Whitworth, June Kim and Karl Mollohan/The New York Tim
 - [Rachats et fusions] Bass Pro Shops Parent Company Expected to Buy Sportsman’s Warehouse - Wired2Fish
 - [Crypto] Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto - CoinDesk
 - [Bourse de Paris et Europe] La Bourse de Paris recule nettement, entre ralentissement économique et BCE - TradingView
-- [Intelligence artificielle] Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports - Reuters
-- [Intelligence artificielle] 3 Unstoppable AI Stocks to Buy Hand Over Fist in December - The Motley Fool
-- [Rachats et fusions] Cloudastructure Signs Merger Deal With Paramount Helium | CSAI 8-K Filing - StockTitan
-- [Crypto] Bitcoin Price Slides Toward $42K as $485 Million in Crypto Bets Wiped Out - Bitcoin News
-- [Crypto] HYPE price on Dec 16, 2026 at 12pm EST Crypto Prediction Market - Robi
+- [Intellig
