@@ -11,11 +11,11 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 21956.82 HKD, jour -0.77 %, mois -7.39 %
 - SSE Composite Index (SSE:000001) : 3622.139 , jour -0.15 %, mois 0.29 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
-- Gold (TVC:GOLD) : 3659.171 USD, jour -1.2 %, mois -5.68 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 86.57 USD, jour 3.86 %, mois -9.67 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06678 USD, jour -0.87 %, mois -3.21 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41216.38 EUR, jour 0.2 %, mois -30.46 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.897 , jour 1.2 %, mois -5.06 %
+- Gold (TVC:GOLD) : 3657.96 USD, jour -1.24 %, mois -5.71 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 86.49 USD, jour 3.77 %, mois -9.76 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06695 USD, jour -0.85 %, mois -3.2 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41208.64 EUR, jour 0.18 %, mois -30.47 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.901 , jour 1.28 %, mois -4.98 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500572.22222227, PER 0.1, volume x6.29 la normale
@@ -31,7 +31,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Annexon, Inc. (NASDAQ:ANNX, secteur Health Technology) jour -44.4 %, mois -60.51 %, prix 1.54 USD, capi 293776522.75090253, PER None, volume x5.5 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -26.52 %, mois -6.11 %, prix 8.92 USD, capi 254445640.73146623, PER None, volume x1.23 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -26.52 %, mois -6.11 %, prix 8.92 USD, capi 254445640.73146623, PER None, volume x1.24 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -25.09 %, mois 150 %, prix 3 USD, capi 696179438.9513109, PER None, volume x0.9 la normale
 - ECARX Holdings, Inc. (NASDAQ:ECX, secteur Technology Services) jour -24.15 %, mois -11.8 %, prix 0.7585 USD, capi 289033991.796, PER None, volume x0.96 la normale
 - Guaranty Trust Holding Company Plc (OTC:GTRHF, secteur Finance) jour -20.0 %, mois -20.0 %, prix 0.08 USD, capi 2923415312.500364, PER 5.3, volume x13.33 la normale
@@ -214,8 +214,8 @@ POSITIONS ET INDICES :
 - CellSource Co., Ltd. (TSE:4880, secteur Health Technology) jour -15.09 %, mois -20.21 %, prix 225 JPY, capi 5260478563, PER None, volume x4.4 la normale
 - GENDA Inc. (TSE:9166, secteur Consumer Services) jour -14.35 %, mois -39.14 %, prix 412 JPY, capi 90666841278, PER 40.3, volume x9.17 la normale
 - Wellco Holdings Corp. (TSE:7831, secteur Commercial Services) jour -14.29 %, mois -16.28 %, prix 36 JPY, capi 649721506, PER 1.6, volume x14.59 la normale
-- Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour -12.5 %, mois -12.5 %, prix 7 JPY, capi 1466684448, PER None, volume x0.42 la normale
 - WIZE Inc. (TSE:3664, secteur Electronic Technology) jour -12.5 %, mois 7.69 %, prix 14 JPY, capi 1914212891, PER None, volume x0.48 la normale
+- Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour -12.5 %, mois -12.5 %, prix 7 JPY, capi 1466684448, PER None, volume x0.42 la normale
 - Beyont Ltd. (TSE:674A, secteur Technology Services) jour -12.0 %, mois 25.18 %, prix 2575 JPY, capi 10275526948, PER None, volume xNone la normale
 - tripla Co.,Ltd. (TSE:5136, secteur Technology Services) jour -11.86 %, mois -12.52 %, prix 2326 JPY, capi 15675695385, PER 14.9, volume x8.65 la normale
 - JN Group Inc. (TSE:6634, secteur Retail Trade) jour -10.81 %, mois 11.86 %, prix 66 JPY, capi 3416317055, PER None, volume x0.57 la normale
@@ -317,6 +317,13 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] US stocks rally, powered by tech shares - Reuters
+- [Marchés mondiaux] Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal - Invezz
+- [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - crossroadstoday.com
+- [Intelligence artificielle] SpaceX Developing An in-House AI Chip With Broadcom: Reuters - Bloomberg
+- [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Clinton Herald
+- [Rachats et fusions] Why Is MarketAxess (NASDAQ:MKTX) Pinned Near USD 167 as the Intercontinental Exchange Cash Deal Nears? - kalkine.com
+- [Crypto] Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000 - CNBC
 - [Marchés mondiaux] Will Santa come to Wall Street’s rescue? Why the next seven trading days could set up 2027 - Switzer.com.au
 - [Intelligence artificielle] Will Nvidia Be a $5 Trillion Stock Again in 2027? - Nasdaq
 - [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - The News-Item
@@ -454,10 +461,4 @@ Video by Cade Metz, Chris Whitworth, June Kim and Karl Mollohan/The New York Tim
 - [Banques centrales et taux] Wall Street : Jabil bondit, les indices hésitent avant la Fed - Le Revenu
 - [Intelligence artificielle] Anthropic in talks to buy $17 billion in Nvidia chips - Yahoo Finance
 - [Résultats d'entreprises] Seagate Technology vs. Unity: Why Stanley Druckenmiller Just Tripled One Bet and 5x'd the Other - 24/7 Wall St.
-- [Résultats d'entreprises] JBL: AI-led demand drove a strong Q1 and a substantial FY2027 outlook increase - TradingView
-- [Anthropic (FR)] Anthropic serait en pourparlers pour obtenir un financement de 17 milliards de dollars en vue d'acheter des pu - Boursorama
-- [Bourse de Paris et Europe] La Bourse de Paris recule nettement, entre ralentissement économique et Banque centrale européenne - Le Figaro
-- [Bourse de Paris et Europe] L'Europe finit dans le rouge, plombée par les craintes sur la croissance - Zonebourse Suisse
-- [Bourse de Paris et Europe] CAC40 : Paris recule encore, Stellantis et Forvia décrochent - Le Revenu
-- [Bourse de Paris et Europe] Bourse : Nvidia a perdu la moitié de sa valeur en deux mois, l'IA et l'inflation continuent de miner les marchés - Les Echos
-- [Banques centrales et taux] La Fed durcit le ton pour 2027 et refroidit les 
+- [Résultats d'entreprises] JBL: AI-led demand drove a strong Q1 and a substantial FY2027 outlook 
