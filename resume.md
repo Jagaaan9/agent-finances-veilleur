@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 20.37 USD, jour -14.27 %, mois -11.86 %
 - Gold (TVC:GOLD) : 3694.16 USD, jour 1.07 %, mois -4.19 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 89.4 USD, jour 3.34 %, mois -2.67 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07235 USD, jour -0.01 %, mois -2.49 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42482.54 EUR, jour 3.06 %, mois -27.97 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07233 USD, jour -0.02 %, mois -2.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42555.55 EUR, jour 3.24 %, mois -27.85 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.989 , jour 1.75 %, mois -2.65 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -292,10 +292,10 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 5.23 %, mois -1.23 %, prix 279.92 USD, capi 3397964531076.4595, PER 14.6, volume x1.11 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 5.09 %, mois -2.04 %, prix 275.29 USD, capi 3393298010327.5464, PER 14.4, volume x1.35 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 5.09 %, mois -2.04 %, prix 275.29 USD, capi 3393298010327.5464, PER 14.4, volume x1.36 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 11.75 %, mois -12.19 %, prix 137.77 USD, capi 3306479967259.51, PER 14.8, volume x1.36 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.31 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 4.27 %, mois -0.17 %, prix 41.5 USD, capi 3228988872772, PER 2.2, volume x4.78 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.31 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.86 %, mois 10.15 %, prix 55.46 USD, capi 1732901304247, PER 1.9, volume x1.78 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.24 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 3.04 %, mois -9.79 %, prix 300.9 USD, capi 799072961122.6914, PER 12.6, volume x0.99 la normale
@@ -315,6 +315,8 @@ POSITIONS ET INDICES :
 - Alten SA (EURONEXT:ATE, secteur Industrial Services) jour 4.03 %, mois 11.49 %, prix 95.55 EUR, capi 3221457971, PER 23.7, volume x1.92 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] 4 key takeaways from Howard Lutnick’s testimony about Nvidia, AI and China - PBS
+- [Petites valeurs en croissance] Xenora Minerals Executive Chairman Acquires 320% More Stock - Simply Wall St
 - [Marchés mondiaux] Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge - Invezz
 - [Chine et Asie] Premia China STAR50 ETF (3151.HK) stock price, news, quote and history - Yahoo Finance Singapore
 - [Chine et Asie] HKEX welcomes first leveraged and inverse products tracking HKEX Tech 100 Index - The Standard (HK)
@@ -460,6 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism - Nasdaq
 - [Bourse de Paris et Europe] Les valeurs à suivre à Paris et en Europe - Boursorama
 - [Banques centrales et taux] La BCE surprend en anticipant une inflation persistante - Les Echos
-- [Intelligence artificielle] 5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs - Yahoo Finance
-- [Intelligence artificielle] What senators learned from Lutnick's testimony on Nvidia AI chip exports - NBC News
-- [Marchés mondiaux] Does Vir Biotechnology (VIR) Have the Potential to Rally 142
+- [Intelligence artificielle] 5 Unstoppable AI and Chip Stocks with Massive Upside According to Gold
