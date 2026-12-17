@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 20.37 USD, jour -14.27 %, mois -11.86 %
 - Gold (TVC:GOLD) : 3694.16 USD, jour 1.07 %, mois -4.19 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 89.4 USD, jour 3.34 %, mois -2.67 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07233 USD, jour -0.02 %, mois -2.5 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42555.55 EUR, jour 3.24 %, mois -27.85 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07228 USD, jour -0.02 %, mois -2.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42595.44 EUR, jour 3.34 %, mois -27.78 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.989 , jour 1.75 %, mois -2.65 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,7 +30,7 @@ POSITIONS ET INDICES :
 - Innovative Solutions and Support, Inc. (NASDAQ:IA, secteur Electronic Technology) jour 29.38 %, mois 31.01 %, prix 25.98 USD, capi 465020531.5667331, PER 24.8, volume x5.88 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- trivago N.V. Sponsored ADR Class A (NASDAQ:TRVG, secteur Technology Services) jour -29.14 %, mois -7.14 %, prix 3.77 USD, capi 376843941, PER 33.5, volume x9.55 la normale
+- trivago N.V. Sponsored ADR Class A (NASDAQ:TRVG, secteur Technology Services) jour -29.14 %, mois -7.14 %, prix 3.77 USD, capi 376843941, PER 33.5, volume x9.59 la normale
 - T1 Energy Inc. (NYSE:TE, secteur Producer Manufacturing) jour -27.96 %, mois -47.79 %, prix 0.778 USD, capi 233868000.85740742, PER None, volume x8.13 la normale
 - MillerKnoll, Inc. (NASDAQ:MLKN, secteur Producer Manufacturing) jour -21.45 %, mois -36.46 %, prix 13 USD, capi 894397320.6646525, PER 9.6, volume x5.12 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344535.707598, PER 6.4, volume x1.04 la normale
@@ -135,7 +135,6 @@ POSITIONS ET INDICES :
 - Trio Industrial Electronics Group Limited (HKEX:1710, secteur Electronic Technology) jour 20.73 %, mois 4.48 %, prix 1.165 HKD, capi 964999974, PER None, volume x1.97 la normale
 
 ÉCRAN Hong Kong / Chine : plus fortes baisses :
-- Sigenergy Technology Co., Ltd. Class H (HKEX:6656, secteur Producer Manufacturing) jour -65.88 %, mois -73.65 %, prix 19.48 HKD, capi 14208351220, PER None, volume x1.61 la normale
 - China NT Pharma Group Co., Ltd. (HKEX:1011, secteur Health Technology) jour -21.94 %, mois 21.0 %, prix 0.242 HKD, capi 556934720, PER None, volume x2.94 la normale
 - COFCO Joycome Foods Limited (HKEX:1610, secteur Distribution Services) jour -18.64 %, mois -26.34 %, prix 0.895 HKD, capi 5040198498, PER None, volume x24.2 la normale
 - SR Medical Technology Company Limited (HKEX:108, secteur Finance) jour -16.8 %, mois -10.96 %, prix 2.6 HKD, capi 10379293823, PER None, volume x1.54 la normale
@@ -145,6 +144,7 @@ POSITIONS ET INDICES :
 - Powerlong Real Estate Holdings Ltd. (HKEX:1238, secteur Finance) jour -14.29 %, mois -60.58 %, prix 0.054 HKD, capi 341000241, PER None, volume x9.16 la normale
 - China Health Group Ltd (HKEX:673, secteur Distribution Services) jour -13.79 %, mois -20.63 %, prix 0.25 HKD, capi 346784576, PER None, volume x3.77 la normale
 - Zhonghua Gas Holdings Ltd. (HKEX:8246, secteur Industrial Services) jour -11.95 %, mois 23.89 %, prix 0.7 HKD, capi 479116338, PER None, volume x5.6 la normale
+- EverChina Int'l Holdings Company Ltd (HKEX:202, secteur Utilities) jour -11.86 %, mois -16.13 %, prix 0.052 HKD, capi 379307229, PER None, volume x5.63 la normale
 
 ÉCRAN Hong Kong / Chine : volumes anormaux :
 - Weihai Bank Co., Ltd. Class H (HKEX:9677, secteur Finance) jour 0 %, mois 0 %, prix 3.08 HKD, capi 21157099979, PER 7.2, volume x71004 la normale
@@ -294,8 +294,8 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 5.23 %, mois -1.23 %, prix 279.92 USD, capi 3397964531076.4595, PER 14.6, volume x1.11 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 5.09 %, mois -2.04 %, prix 275.29 USD, capi 3393298010327.5464, PER 14.4, volume x1.36 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 11.75 %, mois -12.19 %, prix 137.77 USD, capi 3306479967259.51, PER 14.8, volume x1.36 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 4.27 %, mois -0.17 %, prix 41.5 USD, capi 3228988872772, PER 2.2, volume x4.78 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.31 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 4.27 %, mois -0.17 %, prix 41.5 USD, capi 3228988872772, PER 2.2, volume x4.78 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.86 %, mois 10.15 %, prix 55.46 USD, capi 1732901304247, PER 1.9, volume x1.78 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.24 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 3.04 %, mois -9.79 %, prix 300.9 USD, capi 799072961122.6914, PER 12.6, volume x0.99 la normale
@@ -315,6 +315,11 @@ POSITIONS ET INDICES :
 - Alten SA (EURONEXT:ATE, secteur Industrial Services) jour 4.03 %, mois 11.49 %, prix 95.55 EUR, capi 3221457971, PER 23.7, volume x1.92 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic déploie un outil de dictée pour ordinateur et étend la prise en charge des langues - Zonebourse Suisse
+- [Marchés mondiaux] S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump - KWKT - FOX 44
+- [Chine et Asie] Why China’s Year of the Goat could reward investors - Investors' Chronicle
+- [Rachats et fusions] OptimumBank Signs Merger Deal With Florida Bancshares - StockTitan
+- [Résultats d'entreprises] Nvidia Stock Now Trades at 8.3 Times Forward Earnings: Is NVDA Undervalued? - CryptoRank
 - [Intelligence artificielle] 4 key takeaways from Howard Lutnick’s testimony about Nvidia, AI and China - PBS
 - [Petites valeurs en croissance] Xenora Minerals Executive Chairman Acquires 320% More Stock - Simply Wall St
 - [Marchés mondiaux] Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge - Invezz
@@ -458,8 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 17, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Dec 17, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 17, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Un bond de l'action de 80% en trois semaines… Après des débuts en dents de scie, Anthropic s'envole à Wall Street, ses revenus pourraient atteindre 1.000 milliards de dollars en 2031 (mais cette hyper-croissance aura un prix) - BFM Bourse
-- [Marchés mondiaux] Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism - Nasdaq
-- [Bourse de Paris et Europe] Les valeurs à suivre à Paris et en Europe - Boursorama
-- [Banques centrales et taux] La BCE surprend en anticipant une inflation persistante - Les Echos
-- [Intelligence artificielle] 5 Unstoppable AI and Chip Stocks with Massive Upside According to Gold
+- [Anthropic (FR)] Un bond de l'action de 80% en trois semaines… Après des débuts en dents de scie, Anthrop
