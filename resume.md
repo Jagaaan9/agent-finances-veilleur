@@ -11,17 +11,17 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 21872.68 HKD, jour -0.38 %, mois -7.01 %
 - SSE Composite Index (SSE:000001) : 3616.0424 , jour -0.17 %, mois 0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 20.37 USD, jour -14.27 %, mois -11.86 %
-- Gold (TVC:GOLD) : 3696.543 USD, jour 0.06 %, mois -3.96 %
+- Gold (TVC:GOLD) : 3692.2 USD, jour -0.05 %, mois -4.07 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 89.47 USD, jour 3.42 %, mois -2.59 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07276 USD, jour 0.02 %, mois -2.46 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42593.39 EUR, jour 3.33 %, mois -27.79 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07277 USD, jour 0.02 %, mois -2.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42404.69 EUR, jour 2.87 %, mois -28.11 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.989 , jour 1.75 %, mois -2.65 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500565.23364484, PER 0.1, volume x6.29 la normale
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 400 %, mois -25.04 %, prix 0.008 USD, capi 2970683250, PER 15.2, volume x3.69 la normale
 - Methode Electronics, Inc. (NYSE:MEI, secteur Electronic Technology) jour 37.74 %, mois -32.15 %, prix 7.81 USD, capi 278764901.6525573, PER None, volume x1.63 la normale
-- Wolfspeed Inc (NYSE:WOLF, secteur Electronic Technology) jour 36.69 %, mois 28.5 %, prix 29.58 USD, capi 1584951926.7449167, PER None, volume x6.84 la normale
+- Wolfspeed Inc (NYSE:WOLF, secteur Electronic Technology) jour 36.69 %, mois 28.5 %, prix 29.58 USD, capi 1584951926.7449167, PER None, volume x6.85 la normale
 - Terra Innovatum Global N.V. (NASDAQ:NKLR, secteur Producer Manufacturing) jour 33.33 %, mois -14.81 %, prix 1.84 USD, capi 203428640.00000006, PER 0.3, volume x1.88 la normale
 - Hall Chadwick Acquisition Corp. Class A (NASDAQ:HCAC, secteur Finance) jour 31.52 %, mois -25.4 %, prix 7.6542 USD, capi 223481919.7386598, PER None, volume x0.79 la normale
 - BlossomHill Therapeutics, Inc. (NASDAQ:BLSM, secteur Health Technology) jour 30.13 %, mois -5.04 %, prix 13 USD, capi 413203798.8988989, PER None, volume x1.1 la normale
@@ -31,13 +31,13 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : plus fortes baisses :
 - trivago N.V. Sponsored ADR Class A (NASDAQ:TRVG, secteur Technology Services) jour -29.14 %, mois -7.14 %, prix 3.77 USD, capi 376843941, PER 33.5, volume x9.59 la normale
-- T1 Energy Inc. (NYSE:TE, secteur Producer Manufacturing) jour -27.96 %, mois -47.79 %, prix 0.778 USD, capi 233868000.85740742, PER None, volume x8.15 la normale
+- T1 Energy Inc. (NYSE:TE, secteur Producer Manufacturing) jour -27.96 %, mois -47.79 %, prix 0.778 USD, capi 233868000.85740742, PER None, volume x8.16 la normale
 - MillerKnoll, Inc. (NASDAQ:MLKN, secteur Producer Manufacturing) jour -21.45 %, mois -36.46 %, prix 13 USD, capi 894397320.6646525, PER 9.6, volume x5.12 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344535.707598, PER 6.4, volume x1.04 la normale
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour -14.4 %, mois -43.88 %, prix 2.2 USD, capi 673256875.5642024, PER None, volume x2.29 la normale
 - Gyre Therapeutics Inc (NASDAQ:GYRE, secteur Health Technology) jour -14.34 %, mois -17.65 %, prix 3.615 USD, capi 416885446.69549763, PER None, volume x1.64 la normale
 - Liberty Capital Corporation Class C (NASDAQ:GLIBK, secteur Technology Services) jour -14.31 %, mois -17.44 %, prix 22.82 USD, capi 909793899.0341719, PER 11.8, volume x3.98 la normale
-- Liberty Capital Corporation Class A (NASDAQ:GLIBA, secteur Technology Services) jour -13.87 %, mois -18.69 %, prix 22.66 USD, capi 914402919.4465983, PER 11.7, volume x1.72 la normale
+- Liberty Capital Corporation Class A (NASDAQ:GLIBA, secteur Technology Services) jour -13.87 %, mois -18.69 %, prix 22.66 USD, capi 914402919.4465983, PER 11.7, volume x1.73 la normale
 - Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -12.67 %, mois -18 %, prix 7.79 USD, capi 222212052.06726456, PER None, volume x1.12 la normale
 - ECARX Holdings, Inc. (NASDAQ:ECX, secteur Technology Services) jour -11.3 %, mois -12.98 %, prix 0.6728 USD, capi 256377144.93764004, PER None, volume x0.36 la normale
 
@@ -177,8 +177,8 @@ POSITIONS ET INDICES :
 - Shenzhen L&A Design Holding Limited Class A (SZSE:300949, secteur Commercial Services) jour -12.78 %, mois -10.3 %, prix 42.65 CNY, capi 4254300132.9999995, PER None, volume x1.22 la normale
 - Xiong'an New Power Technology Co., Ltd. Class A (SZSE:300152, secteur Producer Manufacturing) jour -10.64 %, mois -31.71 %, prix 0.84 CNY, capi 670031987, PER None, volume x2.34 la normale
 - Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -10.42 %, mois -70.14 %, prix 0.43 CNY, capi 681757267, PER None, volume x0.01 la normale
-- Long Yuan Construction Group Co., Ltd. Class A (SSE:600491, secteur Industrial Services) jour -10.28 %, mois -19.33 %, prix 0.96 CNY, capi 1636841201, PER None, volume x2.08 la normale
 - Hubei Fuxing Science and Technology Co., Ltd. Class A (SZSE:000926, secteur Finance) jour -10.28 %, mois -38.06 %, prix 0.96 CNY, capi 1654634654, PER None, volume x2.15 la normale
+- Long Yuan Construction Group Co., Ltd. Class A (SSE:600491, secteur Industrial Services) jour -10.28 %, mois -19.33 %, prix 0.96 CNY, capi 1636841201, PER None, volume x2.08 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour -10.27 %, mois -20.61 %, prix 1.31 CNY, capi 529248847.99999994, PER None, volume x0.65 la normale
 - China Zhonghua Geotechnical Engineering Group Co., Ltd. Class A (SZSE:002542, secteur Industrial Services) jour -10.26 %, mois 14.75 %, prix 1.4 CNY, capi 2816810691, PER None, volume x1.1 la normale
 
@@ -297,9 +297,9 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 4.27 %, mois -0.17 %, prix 41.5 USD, capi 3228988872772, PER 2.2, volume x4.78 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.31 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.86 %, mois 10.15 %, prix 55.46 USD, capi 1732901304247, PER 1.9, volume x1.78 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.25 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 3.04 %, mois -9.79 %, prix 300.9 USD, capi 799072961122.6914, PER 12.6, volume x1.0 la normale
-- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.6 %, mois 10.79 %, prix 136.82 USD, capi 608693395857.4215, PER 7.6, volume x1.13 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.26 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 3.04 %, mois -9.79 %, prix 300.9 USD, capi 799072961122.6914, PER 12.6, volume x1.01 la normale
+- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.6 %, mois 10.79 %, prix 136.82 USD, capi 608693395857.4215, PER 7.6, volume x1.14 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 1.62 %, mois -9.35 %, prix 43.63 USD, capi 393522896212.6669, PER 11.7, volume x0.98 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
@@ -315,6 +315,14 @@ POSITIONS ET INDICES :
 - Alten SA (EURONEXT:ATE, secteur Industrial Services) jour 4.03 %, mois 11.49 %, prix 95.55 EUR, capi 3221457971, PER 23.7, volume x1.92 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] La Bourse de Paris finit en hausse, entre IA et BCE - France 24
+- [Chine et Asie] China's CXMT to buy 3% stake in telecom supplier ZTE - Nikkei Asia
+- [Intelligence artificielle] Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - Nasdaq
+- [Rachats et fusions] PAAC: Proem and Astro Digital agree to a $ merger, pending approvals - Quantisnow
+- [Rachats et fusions] Byline Bancorp to acquire FNBC Bank & Trust in $66.5M deal - Investing.com India
+- [Crypto] XRP price at Dec 17, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 17, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 17, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - The Motley Fool
 - [Marchés mondiaux] 5 Low-Leverage Stocks to Bet on as Tech-Led Rally Boosts Wall Street - Nasdaq
 - [Intelligence artificielle] Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings - Nasdaq
@@ -456,11 +464,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] En réponse à une inflation persistante, la BCE porte son taux de dépôt à 2,75 % - Zoom Invest
 - [Intelligence artificielle] Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News
 - [Intelligence artificielle] 3 European AI Stocks For Data Center Chip Demand - Yahoo Finance
-- [Résultats d'entreprises] Cintas Q2 Earnings Call Highlights - Yahoo Finance
-- [Résultats d'entreprises] Accenture (ACN) Earnings Beat Keeps Its Fair Value Debate Alive - Simply Wall St
-- [Petites valeurs en croissance] Chubb (CB) Stock May Be 47% Undervalued On Dividend News - Simply Wall St
-- [Défense, énergie, matières premières] Defense Goes High-Tech: Where AI, Cybersecurity and Military Spending Meet - www.thewealthadvisor.com
-- [Crypto] Real investors who kept buying crypto through booms and crashes - HeraldNet.com
-- [Anthropic] Anthropic IPO gives America its new richest self-made woman, the 39-year-old who has pledged to donate 80 - The Times of India
-- [Anthropic (FR)] Daniela Amodei : sa fortune portée par Anthropic - Le Revenu
-- [Anthropic (FR)] Anthropic prépare u
