@@ -12,9 +12,9 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3616.0424 , jour -0.17 %, mois 0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 20.37 USD, jour -14.27 %, mois -11.86 %
 - Gold (TVC:GOLD) : 3694.16 USD, jour 1.07 %, mois -4.19 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 89.43 USD, jour 3.38 %, mois -2.63 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0722099999999999 USD, jour -0.03 %, mois -2.51 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42648.05 EUR, jour 3.46 %, mois -27.69 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 89.4 USD, jour 3.34 %, mois -2.67 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07235 USD, jour -0.01 %, mois -2.49 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42482.54 EUR, jour 3.06 %, mois -27.97 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.989 , jour 1.75 %, mois -2.65 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,15 +30,15 @@ POSITIONS ET INDICES :
 - Innovative Solutions and Support, Inc. (NASDAQ:IA, secteur Electronic Technology) jour 29.38 %, mois 31.01 %, prix 25.98 USD, capi 465020531.5667331, PER 24.8, volume x5.88 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- trivago N.V. Sponsored ADR Class A (NASDAQ:TRVG, secteur Technology Services) jour -29.14 %, mois -7.14 %, prix 3.77 USD, capi 376843941, PER 33.5, volume x9.41 la normale
-- T1 Energy Inc. (NYSE:TE, secteur Producer Manufacturing) jour -27.96 %, mois -47.79 %, prix 0.778 USD, capi 233868000.85740742, PER None, volume x8.12 la normale
+- trivago N.V. Sponsored ADR Class A (NASDAQ:TRVG, secteur Technology Services) jour -29.14 %, mois -7.14 %, prix 3.77 USD, capi 376843941, PER 33.5, volume x9.55 la normale
+- T1 Energy Inc. (NYSE:TE, secteur Producer Manufacturing) jour -27.96 %, mois -47.79 %, prix 0.778 USD, capi 233868000.85740742, PER None, volume x8.13 la normale
 - MillerKnoll, Inc. (NASDAQ:MLKN, secteur Producer Manufacturing) jour -21.45 %, mois -36.46 %, prix 13 USD, capi 894397320.6646525, PER 9.6, volume x5.12 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344535.707598, PER 6.4, volume x1.04 la normale
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour -14.4 %, mois -43.88 %, prix 2.2 USD, capi 673256875.5642024, PER None, volume x2.29 la normale
 - Gyre Therapeutics Inc (NASDAQ:GYRE, secteur Health Technology) jour -14.34 %, mois -17.65 %, prix 3.615 USD, capi 416885446.69549763, PER None, volume x1.63 la normale
 - Liberty Capital Corporation Class C (NASDAQ:GLIBK, secteur Technology Services) jour -14.31 %, mois -17.44 %, prix 22.82 USD, capi 909793899.0341719, PER 11.8, volume x3.98 la normale
 - Liberty Capital Corporation Class A (NASDAQ:GLIBA, secteur Technology Services) jour -13.87 %, mois -18.69 %, prix 22.66 USD, capi 914402919.4465983, PER 11.7, volume x1.72 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -12.67 %, mois -18 %, prix 7.79 USD, capi 222212052.06726456, PER None, volume x1.11 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -12.67 %, mois -18 %, prix 7.79 USD, capi 222212052.06726456, PER None, volume x1.12 la normale
 - ECARX Holdings, Inc. (NASDAQ:ECX, secteur Technology Services) jour -11.3 %, mois -12.98 %, prix 0.6728 USD, capi 256377144.93764004, PER None, volume x0.36 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
@@ -291,15 +291,15 @@ POSITIONS ET INDICES :
 - Abenojar Tungsten SA (LSE:ABT, secteur Non-Energy Minerals) jour 1.82 %, mois 22.94 %, prix 112 GBX, capi 522162606, PER None, volume x2.73 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 5.23 %, mois -1.23 %, prix 279.92 USD, capi 3397964531076.4595, PER 14.6, volume x1.08 la normale
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 5.09 %, mois -2.04 %, prix 275.29 USD, capi 3393298010327.5464, PER 14.4, volume x1.33 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 5.23 %, mois -1.23 %, prix 279.92 USD, capi 3397964531076.4595, PER 14.6, volume x1.11 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 5.09 %, mois -2.04 %, prix 275.29 USD, capi 3393298010327.5464, PER 14.4, volume x1.35 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 11.75 %, mois -12.19 %, prix 137.77 USD, capi 3306479967259.51, PER 14.8, volume x1.36 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.31 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 4.27 %, mois -0.17 %, prix 41.5 USD, capi 3228988872772, PER 2.2, volume x4.78 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.86 %, mois 10.15 %, prix 55.46 USD, capi 1732901304247, PER 1.9, volume x1.78 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.22 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.24 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 3.04 %, mois -9.79 %, prix 300.9 USD, capi 799072961122.6914, PER 12.6, volume x0.99 la normale
-- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.6 %, mois 10.79 %, prix 136.82 USD, capi 608693395857.4215, PER 7.6, volume x1.12 la normale
+- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.6 %, mois 10.79 %, prix 136.82 USD, capi 608693395857.4215, PER 7.6, volume x1.13 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 1.62 %, mois -9.35 %, prix 43.63 USD, capi 393522896212.6669, PER 11.7, volume x0.98 la normale
 
 ÉCRAN France : meilleures performances sur 1 mois :
@@ -315,6 +315,14 @@ POSITIONS ET INDICES :
 - Alten SA (EURONEXT:ATE, secteur Industrial Services) jour 4.03 %, mois 11.49 %, prix 95.55 EUR, capi 3221457971, PER 23.7, volume x1.92 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Nasdaq jumps 4.1% as Nvidia leads Wall Street rally, chip stocks surge - Invezz
+- [Chine et Asie] Premia China STAR50 ETF (3151.HK) stock price, news, quote and history - Yahoo Finance Singapore
+- [Chine et Asie] HKEX welcomes first leveraged and inverse products tracking HKEX Tech 100 Index - The Standard (HK)
+- [Intelligence artificielle] Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings - Yahoo Finance
+- [Intelligence artificielle] Wells Fargo Slashes Chip Stock Targets. Wall Street Is Looking Beyond the AI Boom. - Barron's
+- [Rachats et fusions] BY: Byline Bancorp Inc. filed SEC Form 8-K: Regulation FD Disclosure, Other Events, Financial Statements and Exhibits - Quantisnow
+- [Défense, énergie, matières premières] Bombardier Inc. (BBD-B.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack - Yahoo Finance
 - [Anthropic (FR)] Box et Anthropic élargissent leur collaboration pour accélérer le déploiement d’agents d’intelligence artificielle en entreprise - Zonebourse Suisse
 - [Anthropic (FR)] La start-up spécialisée dans l'IA Mercor confirme une deuxième cyberattaque cette année après la suspension pa - Boursorama
 - [Pays émergents] J O Hambro Launches First Two U.S. ETFs Through SEI Platform - Securities.io
@@ -454,13 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] La BCE surprend en anticipant une inflation persistante - Les Echos
 - [Intelligence artificielle] 5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs - Yahoo Finance
 - [Intelligence artificielle] What senators learned from Lutnick's testimony on Nvidia AI chip exports - NBC News
-- [Marchés mondiaux] Does Vir Biotechnology (VIR) Have the Potential to Rally 142.69% as Wall Street Analysts Expect? - Nasdaq
-- [Bourse de Paris et Europe] La Bourse de Paris finit en hausse, entre IA et BCE - TradingView
-- [Bourse de Paris et Europe] Les Bourses profitent du rebond de la tech, en attendant la BCE et la BoE - Zonebourse
-- [Banques centrales et taux] La BCE relève à nouveaux ses taux, évoque un climat d'incertitude - Boursorama
-- [Marchés mondiaux] Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism - The Motley Fool
-- [Marchés mondiaux] S&P 500 leaps toward one of its best days of the year as Nvidia and other AI stocks rally again - Stamford Advocate
-- [Bourse de Paris et Europe] La Bourse de Paris finit en hausse, entre IA et BCE - Yahoo Finance France
-- [Bourse de Paris et Europe] L'Europe portée par Wall Street, la BCE relève ses taux - ABC Bourse
-- [Bourse de Paris et Europe] Inde: les actions progressent de 0,1% - ABC Bourse
-- [Bourse de Paris et Europe] La Bourse de Paris re
+- [Marchés mondiaux] Does Vir Biotechnology (VIR) Have the Potential to Rally 142
