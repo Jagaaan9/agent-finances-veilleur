@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 21872.68 HKD, jour -0.38 %, mois -7.01 %
 - SSE Composite Index (SSE:000001) : 3616.0424 , jour -0.17 %, mois 0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 20.37 USD, jour -14.27 %, mois -11.86 %
-- Gold (TVC:GOLD) : 3688.6 USD, jour -0.15 %, mois -4.17 %
+- Gold (TVC:GOLD) : 3694.69 USD, jour 0.01 %, mois -4.01 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 89.47 USD, jour 3.42 %, mois -2.59 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0729 USD, jour 0.04 %, mois -2.44 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42010.63 EUR, jour 1.92 %, mois -28.77 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07306 USD, jour 0.05 %, mois -2.43 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41541.49 EUR, jour 0.78 %, mois -29.57 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.989 , jour 1.75 %, mois -2.65 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -35,10 +35,10 @@ POSITIONS ET INDICES :
 - MillerKnoll, Inc. (NASDAQ:MLKN, secteur Producer Manufacturing) jour -21.45 %, mois -36.46 %, prix 13 USD, capi 894397320.6646525, PER 9.6, volume x5.12 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344535.707598, PER 6.4, volume x1.04 la normale
 - Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour -14.4 %, mois -43.88 %, prix 2.2 USD, capi 673256875.5642024, PER None, volume x2.29 la normale
-- Gyre Therapeutics Inc (NASDAQ:GYRE, secteur Health Technology) jour -14.34 %, mois -17.65 %, prix 3.615 USD, capi 416885446.69549763, PER None, volume x1.64 la normale
+- Gyre Therapeutics Inc (NASDAQ:GYRE, secteur Health Technology) jour -14.34 %, mois -17.65 %, prix 3.615 USD, capi 416885446.69549763, PER None, volume x1.65 la normale
 - Liberty Capital Corporation Class C (NASDAQ:GLIBK, secteur Technology Services) jour -14.31 %, mois -17.44 %, prix 22.82 USD, capi 909793899.0341719, PER 11.8, volume x3.98 la normale
 - Liberty Capital Corporation Class A (NASDAQ:GLIBA, secteur Technology Services) jour -13.87 %, mois -18.69 %, prix 22.66 USD, capi 914402919.4465983, PER 11.7, volume x1.73 la normale
-- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -12.67 %, mois -18 %, prix 7.79 USD, capi 222212052.06726456, PER None, volume x1.12 la normale
+- Ace Green Holdings, Inc. (NASDAQ:AGXI, secteur Miscellaneous) jour -12.67 %, mois -18 %, prix 7.79 USD, capi 222212052.06726456, PER None, volume x1.13 la normale
 - ECARX Holdings, Inc. (NASDAQ:ECX, secteur Technology Services) jour -11.3 %, mois -12.98 %, prix 0.6728 USD, capi 256377144.93764004, PER None, volume x0.36 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
@@ -294,10 +294,10 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 5.23 %, mois -1.23 %, prix 279.92 USD, capi 3397964531076.4595, PER 14.6, volume x1.12 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 5.09 %, mois -2.04 %, prix 275.29 USD, capi 3393298010327.5464, PER 14.4, volume x1.38 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 11.75 %, mois -12.19 %, prix 137.77 USD, capi 3306479967259.51, PER 14.8, volume x1.37 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.31 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 4.27 %, mois -0.17 %, prix 41.5 USD, capi 3228988872772, PER 2.2, volume x4.78 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.31 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.86 %, mois 10.15 %, prix 55.46 USD, capi 1732901304247, PER 1.9, volume x1.78 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.27 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.28 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 3.04 %, mois -9.79 %, prix 300.9 USD, capi 799072961122.6914, PER 12.6, volume x1.01 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.6 %, mois 10.79 %, prix 136.82 USD, capi 608693395857.4215, PER 7.6, volume x1.14 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 1.62 %, mois -9.35 %, prix 43.63 USD, capi 393522896212.6669, PER 11.7, volume x0.98 la normale
@@ -315,6 +315,16 @@ POSITIONS ET INDICES :
 - Alten SA (EURONEXT:ATE, secteur Industrial Services) jour 4.03 %, mois 11.49 %, prix 95.55 EUR, capi 3221457971, PER 23.7, volume x1.92 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Should You Buy Nvidia Stock Before Jan. 5? - Nasdaq
+- [Introductions en bourse] OpenAI eyes retail investors in new job posting ahead of expected IPO - CNBC
+- [Rachats et fusions] TPG Mortgage Investment Trust Stockholders Approve Common Stock... - Quantisnow
+- [Résultats d'entreprises] Sandisk Sinks 7% After Hours as Micron Slides Despite 366% Revenue Surge - TIKR.com
+- [Résultats d'entreprises] BlackBerry (NYSE:BB) Announces FY 2027 Earnings Guidance - MarketBeat
+- [Défense, énergie, matières premières] 2027 Outlook: Tech Rebound To Power S&P 500 Past 8,500 (SP500) - Seeking Alpha
+- [Défense, énergie, matières premières] Why Wells Fargo Just Slashed Its Micron Stock Price Target by 39% - Barchart.com
+- [Défense, énergie, matières premières] Hawkeye 360 Inc (367.DU) stock price, news, quote and history - Yahoo Finance UK
+- [Défense, énergie, matières premières] Brixmor Property: Stock Up On Income While Tech Stocks Wobble (NYSE:BRX) - Seeking Alpha
+- [Crypto] Bitcoin Surges as Wider Crypto Market Bounces -- 2nd Update - Moomoo
 - [Marchés mondiaux] Nvidia and other AI stocks lead Wall Street higher again - KSN.com
 - [Marchés mondiaux] Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism - Yahoo Finance
 - [Marchés mondiaux] Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Yahoo Finance
@@ -455,13 +465,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] HYPE price on Dec 17, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] US futures poised to extend rally after Wall Street posts its best day in weeks - The Virginian-Pilot
 - [Bourse de Paris et Europe] Wall Street se réchauffe, l'Europe grelotte - Zonebourse
-- [Crypto] Coinbase’s Base forms 33-member group to ready wallets for quantum threats - CoinDesk
-- [Anthropic (FR)] Box, Inc. étend son partenariat avec Anthropic pour permettre un travail agentique sécurisé sur les contenus des entreprises - Zonebourse Suisse
-- [Anthropic (FR)] Box et Anthropic élargissent leur collaboration pour accélérer le déploiement d’agents d’intelligence artificielle en entreprise - Zonebourse
-- [Anthropic (FR)] Anthropic offre aux scientifiques jusqu'à 100 millions de dollars de subventions pour tester des “conjectures” - Boursorama
-- [Marchés mondiaux] US futures poised to extend rally after Wall Street posts its best day in weeks - The Mercury
-- [Banques centrales et taux] La BCE compte sur une inflation toujours élevée en 2027 - Le Figaro
-- [Intelligence artificielle] Nvidia shares jump as Lutnick defends China chip controls - Reuters
-- [Rachats et fusions] DAAQ stock jumps 43% after terminating Old Glory merger deal - scanx.trade
-- [Résultats d'entreprises] Rapala VMC raises 2026 operating profit outlook to €14-16 million - scanx.trade
-- [Anthropic (FR)] Anthropic propose aux scientifiques jusqu’à 100 millions de dollars de subventions pour tester des « conject
