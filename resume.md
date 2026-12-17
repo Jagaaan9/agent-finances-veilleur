@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 21872.68 HKD, jour -0.38 %, mois -7.01 %
 - SSE Composite Index (SSE:000001) : 3616.0424 , jour -0.17 %, mois 0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 20.37 USD, jour -14.27 %, mois -11.86 %
-- Gold (TVC:GOLD) : 3689.89 USD, jour -0.12 %, mois -4.13 %
+- Gold (TVC:GOLD) : 3688.6 USD, jour -0.15 %, mois -4.17 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 89.47 USD, jour 3.42 %, mois -2.59 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07307 USD, jour 0.05 %, mois -2.43 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42246.51 EUR, jour 2.49 %, mois -28.37 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0729 USD, jour 0.04 %, mois -2.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42010.63 EUR, jour 1.92 %, mois -28.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.989 , jour 1.75 %, mois -2.65 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,7 +30,7 @@ POSITIONS ET INDICES :
 - Innovative Solutions and Support, Inc. (NASDAQ:IA, secteur Electronic Technology) jour 29.38 %, mois 31.01 %, prix 25.98 USD, capi 465020531.5667331, PER 24.8, volume x5.88 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- trivago N.V. Sponsored ADR Class A (NASDAQ:TRVG, secteur Technology Services) jour -29.14 %, mois -7.14 %, prix 3.77 USD, capi 376843941, PER 33.5, volume x9.59 la normale
+- trivago N.V. Sponsored ADR Class A (NASDAQ:TRVG, secteur Technology Services) jour -29.14 %, mois -7.14 %, prix 3.77 USD, capi 376843941, PER 33.5, volume x9.6 la normale
 - T1 Energy Inc. (NYSE:TE, secteur Producer Manufacturing) jour -27.96 %, mois -47.79 %, prix 0.778 USD, capi 233868000.85740742, PER None, volume x8.17 la normale
 - MillerKnoll, Inc. (NASDAQ:MLKN, secteur Producer Manufacturing) jour -21.45 %, mois -36.46 %, prix 13 USD, capi 894397320.6646525, PER 9.6, volume x5.12 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344535.707598, PER 6.4, volume x1.04 la normale
@@ -297,7 +297,7 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.31 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 4.27 %, mois -0.17 %, prix 41.5 USD, capi 3228988872772, PER 2.2, volume x4.78 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.86 %, mois 10.15 %, prix 55.46 USD, capi 1732901304247, PER 1.9, volume x1.78 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.26 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.27 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 3.04 %, mois -9.79 %, prix 300.9 USD, capi 799072961122.6914, PER 12.6, volume x1.01 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.6 %, mois 10.79 %, prix 136.82 USD, capi 608693395857.4215, PER 7.6, volume x1.14 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 1.62 %, mois -9.35 %, prix 43.63 USD, capi 393522896212.6669, PER 11.7, volume x0.98 la normale
@@ -315,6 +315,11 @@ POSITIONS ET INDICES :
 - Alten SA (EURONEXT:ATE, secteur Industrial Services) jour 4.03 %, mois 11.49 %, prix 95.55 EUR, capi 3221457971, PER 23.7, volume x1.92 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Nvidia and other AI stocks lead Wall Street higher again - KSN.com
+- [Marchés mondiaux] Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism - Yahoo Finance
+- [Marchés mondiaux] Nasdaq rises 4% as AI-linked shares rally, euro up after ECB hike - Yahoo Finance
+- [Banques centrales et taux] Hausse des taux de la BCE: en France, le marché immobilier reste bloqué - RFI
+- [Intelligence artificielle] Watch AI Rally Accelerates as Chip Stocks Stage Historic Comeback - Bloomberg.com
 - [Résultats d'entreprises] Sandisk Sinks 7% After Hours as Micron Slides Despite 366% Revenue Surge - TIKR.com
 - [Crypto] Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Nasdaq
 - [Crypto] HYPE price on Dec 17, 2026 at 2pm EST Crypto Prediction Market - Robinhood
@@ -459,9 +464,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Nvidia shares jump as Lutnick defends China chip controls - Reuters
 - [Rachats et fusions] DAAQ stock jumps 43% after terminating Old Glory merger deal - scanx.trade
 - [Résultats d'entreprises] Rapala VMC raises 2026 operating profit outlook to €14-16 million - scanx.trade
-- [Anthropic (FR)] Anthropic propose aux scientifiques jusqu’à 100 millions de dollars de subventions pour tester des « conjectures » en biologie - Zonebourse
-- [Anthropic (FR)] Anthropic lance un outil de dictée pour ordinateur et élargit la prise en charge linguistique - Boursorama
-- [Marchés mondiaux] Wall Street Analysts Believe Advanced Energy (AEIS) Could Rally 63.26%: Here's is How to Trade - Nasdaq
-- [Marchés mondiaux] S&P 500 rallies 2% as Nvidia and other AI stocks lead Wall Street higher again - Sun Sentinel
-- [Bourse de Paris et Europe] PUBLICIS GROUPE Cours Action PUB, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et t
+- [Anthropic (FR)] Anthropic propose aux scientifiques jusqu’à 100 millions de dollars de subventions pour tester des « conject
