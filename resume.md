@@ -7,15 +7,15 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 23448.4985 , jour 1.48 %, mois -5.65 %
 - CAC 40 Index (EURONEXT:PX1) : 8012.95 , jour -1.37 %, mois -4.44 %
 - STOXX 50 (TVC:SX5E) : 5948.73 EUR, jour -0.99 %, mois -6.9 %
-- Japan 225 Index (TVC:NI225) : 59525.03 JPY, jour 2.57 %, mois 0.39 %
-- Hang Seng Index (TVC:HSI) : 21898.31 HKD, jour -0.27 %, mois -6.9 %
-- SSE Composite Index (SSE:000001) : 3624.1288 , jour 0.05 %, mois 1.07 %
+- Japan 225 Index (TVC:NI225) : 59524.86 JPY, jour 2.57 %, mois 0.39 %
+- Hang Seng Index (TVC:HSI) : 21925.55 HKD, jour -0.14 %, mois -6.78 %
+- SSE Composite Index (SSE:000001) : 3625.6687 , jour 0.1 %, mois 1.12 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
-- Gold (TVC:GOLD) : 3677.19 USD, jour 0.53 %, mois -4.63 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.41 USD, jour 1.04 %, mois -4.83 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0681 USD, jour 0.13 %, mois -2.87 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41893.64 EUR, jour 1.63 %, mois -28.97 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.921 , jour 0.37 %, mois -3.98 %
+- Gold (TVC:GOLD) : 3682.44 USD, jour 0.67 %, mois -4.49 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.35 USD, jour 0.97 %, mois -4.9 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0682 USD, jour 0.14 %, mois -2.86 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42021.92 EUR, jour 1.95 %, mois -28.75 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.927 , jour 0.49 %, mois -3.86 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500572.22222227, PER 0.1, volume x6.29 la normale
@@ -125,112 +125,112 @@ POSITIONS ET INDICES :
 - First Majestic Silver Corp. (TRADEGATE:FMV, secteur Non-Energy Minerals) jour -10.16 %, mois -19.14 %, prix 9.82 EUR, capi 5390538940.337037, PER 14.4, volume x6.49 la normale
 
 ÉCRAN Hong Kong / Chine : plus fortes hausses :
-- OrbusNeich Medical Group Holdings Limited (HKEX:6929, secteur Health Technology) jour 66.32 %, mois 61.64 %, prix 6.32 HKD, capi 3130488620, PER 15.3, volume x79.66 la normale
+- OrbusNeich Medical Group Holdings Limited (HKEX:6929, secteur Health Technology) jour 66.18 %, mois 61.51 %, prix 6.315 HKD, capi 3130488620, PER 15.3, volume x85.76 la normale
 - China NT Pharma Group Co., Ltd. (HKEX:1011, secteur Health Technology) jour 37.17 %, mois 49.76 %, prix 0.31 HKD, capi 406023366, PER None, volume x5.03 la normale
-- A-Living Smart City Services Co., Ltd. Class H (HKEX:3319, secteur Finance) jour 31.87 %, mois 28.34 %, prix 2.4 HKD, capi 2584401238, PER 36.8, volume x11.56 la normale
+- A-Living Smart City Services Co., Ltd. Class H (HKEX:3319, secteur Finance) jour 31.04 %, mois 27.54 %, prix 2.385 HKD, capi 2584401238, PER 36.5, volume x12.1 la normale
 - Yue Da International Holdings Limited (HKEX:629, secteur Finance) jour 22.64 %, mois 8.33 %, prix 0.26 HKD, capi 303842870, PER 14.0, volume x1.07 la normale
 - XinKong International Capital Holdings Limited (HKEX:993, secteur Finance) jour 19.72 %, mois 2.41 %, prix 0.085 HKD, capi 740314812, PER None, volume x3.77 la normale
+- Fibocom Wireless, Inc. Class H (HKEX:638, secteur Electronic Technology) jour 18.35 %, mois 6.0 %, prix 6.45 HKD, capi 12448565805, PER 25.0, volume x14.53 la normale
+- Renrui Human Resources Technology Holdings Limited (HKEX:6919, secteur Technology Services) jour 17.09 %, mois -32.73 %, prix 1.85 HKD, capi 308688944, PER 2.3, volume x0.5 la normale
 - Summi (Group) Holdings Limited (HKEX:756, secteur Consumer Non-Durables) jour 16.85 %, mois 79.17 %, prix 1.075 HKD, capi 311610813, PER None, volume x10.74 la normale
-- Fibocom Wireless, Inc. Class H (HKEX:638, secteur Electronic Technology) jour 16.79 %, mois 4.6 %, prix 6.365 HKD, capi 12448565805, PER 24.6, volume x13.15 la normale
 - Le Saunda Holdings Limited (HKEX:738, secteur Consumer Non-Durables) jour 15.38 %, mois 11.11 %, prix 0.3 HKD, capi 202990529, PER None, volume x4.94 la normale
-- Vision Synergy Holdings Limited (HKEX:627, secteur Finance) jour 14.89 %, mois -40.98 %, prix 0.54 HKD, capi 667716411, PER None, volume x2.83 la normale
-- Shenzhen Camsense Technologies Co., Ltd. Class H (HKEX:6802, secteur Electronic Technology) jour 13.14 %, mois 50 %, prix 133.5 HKD, capi 10784819016, PER None, volume x0.59 la normale
+- Riverine China Holdings Limited (HKEX:1417, secteur Finance) jour 13.61 %, mois 16.22 %, prix 4.55 HKD, capi 1394642583, PER None, volume x0.8 la normale
 
 ÉCRAN Hong Kong / Chine : plus fortes baisses :
-- Sigenergy Technology Co., Ltd. Class H (HKEX:6656, secteur Producer Manufacturing) jour -65.41 %, mois -73.29 %, prix 19.75 HKD, capi 43707522402, PER None, volume x0.55 la normale
-- CA Cultural Technology Group Ltd. (HKEX:1566, secteur Consumer Services) jour -16.48 %, mois -33.42 %, prix 2.66 HKD, capi 14400841636, PER 1.2, volume x0.93 la normale
-- Powerlong Real Estate Holdings Ltd. (HKEX:1238, secteur Finance) jour -15.87 %, mois -61.31 %, prix 0.053 HKD, capi 454666974, PER None, volume x4.68 la normale
+- Sigenergy Technology Co., Ltd. Class H (HKEX:6656, secteur Producer Manufacturing) jour -65.74 %, mois -73.54 %, prix 19.56 HKD, capi 43707522402, PER None, volume x0.65 la normale
+- Powerlong Real Estate Holdings Ltd. (HKEX:1238, secteur Finance) jour -19.05 %, mois -62.77 %, prix 0.051 HKD, capi 454666974, PER None, volume x5.63 la normale
 - China Health Group Ltd (HKEX:673, secteur Distribution Services) jour -13.79 %, mois -20.63 %, prix 0.25 HKD, capi 346784576, PER None, volume x3.77 la normale
+- CA Cultural Technology Group Ltd. (HKEX:1566, secteur Consumer Services) jour -13.19 %, mois -30.79 %, prix 2.765 HKD, capi 14400841636, PER 1.3, volume x0.99 la normale
 - EverChina Int'l Holdings Company Ltd (HKEX:202, secteur Utilities) jour -11.86 %, mois -16.13 %, prix 0.052 HKD, capi 430367811, PER None, volume x5.63 la normale
 - Digital Domain Holdings Limited (HKEX:547, secteur Consumer Services) jour -11.48 %, mois 0.62 %, prix 0.162 HKD, capi 1460202469, PER None, volume x1.12 la normale
 - MOS House Group Limited (HKEX:1653, secteur Retail Trade) jour -11.11 %, mois -23.44 %, prix 1.6 HKD, capi 462267194, PER None, volume x1.91 la normale
 - Kai Yuan Holdings Limited (HKEX:1215, secteur Consumer Services) jour -11.11 %, mois -15.79 %, prix 0.016 HKD, capi 217240970, PER None, volume x0.73 la normale
-- SENASIC Electronics Technology Co., Ltd. Class H (HKEX:6675, secteur Electronic Technology) jour -10.37 %, mois -17.37 %, prix 13.22 HKD, capi 6110361600, PER None, volume x0.42 la normale
-- Fullshare Holdings Limited (HKEX:607, secteur Producer Manufacturing) jour -9.72 %, mois 30.52 %, prix 0.325 HKD, capi 335252648, PER None, volume x0.39 la normale
+- Asset Chain Limited (HKEX:616, secteur Distribution Services) jour -10.71 %, mois 52.44 %, prix 0.125 HKD, capi 255823424, PER None, volume x0.01 la normale
+- SENASIC Electronics Technology Co., Ltd. Class H (HKEX:6675, secteur Electronic Technology) jour -10.51 %, mois -17.5 %, prix 13.2 HKD, capi 6110361600, PER None, volume x0.46 la normale
 
 ÉCRAN Hong Kong / Chine : volumes anormaux :
 - Weihai Bank Co., Ltd. Class H (HKEX:9677, secteur Finance) jour 0 %, mois 0 %, prix 3.08 HKD, capi 21157099979, PER 7.2, volume x71004 la normale
-- IMAX China Holding Inc (HKEX:1970, secteur Electronic Technology) jour -0.71 %, mois -0.12 %, prix 8.385 HKD, capi 2880422262, PER 16.7, volume x218.71 la normale
-- OrbusNeich Medical Group Holdings Limited (HKEX:6929, secteur Health Technology) jour 66.32 %, mois 61.64 %, prix 6.32 HKD, capi 3130488620, PER 15.3, volume x79.66 la normale
+- IMAX China Holding Inc (HKEX:1970, secteur Electronic Technology) jour -3.49 %, mois -2.92 %, prix 8.15 HKD, capi 2880422262, PER 16.2, volume x218.96 la normale
+- OrbusNeich Medical Group Holdings Limited (HKEX:6929, secteur Health Technology) jour 66.18 %, mois 61.51 %, prix 6.315 HKD, capi 3130488620, PER 15.3, volume x85.76 la normale
 - China AI Infrastructure Group Limited (HKEX:2349, secteur Consumer Non-Durables) jour 1.09 %, mois -2.11 %, prix 0.093 HKD, capi 287801628, PER None, volume x53.5 la normale
 - Best Food Holding Co. Ltd. (HKEX:1488, secteur Consumer Services) jour 8.25 %, mois 14.13 %, prix 1.05 HKD, capi 1578663818, PER 700, volume x26.8 la normale
 - Zhongzheng International Company Limited (HKEX:943, secteur Distribution Services) jour 6.18 %, mois 32.17 %, prix 0.189 HKD, capi 387393035, PER None, volume x20.03 la normale
 - Southeast Asia Properties & Finance Limited (HKEX:252, secteur Process Industries) jour 0 %, mois 17.07 %, prix 2.4 HKD, capi 541008090, PER None, volume x17.42 la normale
 - Aceso Life Science Group Limited (HKEX:474, secteur Process Industries) jour -2.86 %, mois 0.74 %, prix 0.136 HKD, capi 1240137779, PER 22.7, volume x15.09 la normale
-- Fibocom Wireless, Inc. Class H (HKEX:638, secteur Electronic Technology) jour 16.79 %, mois 4.6 %, prix 6.365 HKD, capi 12448565805, PER 24.6, volume x13.15 la normale
+- Fibocom Wireless, Inc. Class H (HKEX:638, secteur Electronic Technology) jour 18.35 %, mois 6.0 %, prix 6.45 HKD, capi 12448565805, PER 25.0, volume x14.53 la normale
 - Baozun, Inc. Class A (HKEX:9991, secteur Retail Trade) jour 0.37 %, mois -6.99 %, prix 8.18 HKD, capi 1349364531, PER None, volume x12.82 la normale
 
 ÉCRAN Chine continentale : plus fortes hausses :
-- Shantou Institute of Ultrasonic Instruments Co. Ltd. (SZSE:301602, secteur Health Technology) jour 20.02 %, mois 4.44 %, prix 14.57 CNY, capi 5268454612, PER 60.6, volume x4.35 la normale
-- SI-TECH Information Technology Co. Ltd. Class A (SZSE:300608, secteur Technology Services) jour 20.0 %, mois 38.41 %, prix 12.9 CNY, capi 3506974026, PER None, volume x2.02 la normale
-- NSFOCUS Technologies Group Co., Ltd. Class A (SZSE:300369, secteur Electronic Technology) jour 19.99 %, mois 84.36 %, prix 16.15 CNY, capi 10474752380, PER None, volume x0.87 la normale
-- New Universal Science Technology Co., Ltd. Class A (SZSE:300472, secteur Producer Manufacturing) jour 19.5 %, mois -5.0 %, prix 5.7 CNY, capi 1353497378, PER None, volume x3.52 la normale
-- Fibocom Wireless, Inc. Class A (SZSE:300638, secteur Electronic Technology) jour 19.14 %, mois 7.6 %, prix 21.1 CNY, capi 10653500984.024141, PER 93.9, volume x3.78 la normale
-- Minami Acoustics Limited Class A (SZSE:301383, secteur Electronic Technology) jour 14.47 %, mois 9.66 %, prix 26.1 CNY, capi 3664236690, PER None, volume x4.32 la normale
-- WebRAY Tech Group Inc. Class A (SSE:688651, secteur Technology Services) jour 14.07 %, mois 56.13 %, prix 30.32 CNY, capi 2648510136, PER None, volume x0.76 la normale
-- MGI Tech Co., Ltd. Class A (SSE:688114, secteur Health Technology) jour 12.56 %, mois 3.81 %, prix 56.09 CNY, capi 20417336884, PER None, volume x1.7 la normale
-- QingDao Kutesmart Co., Ltd. Class A (SZSE:300840, secteur Consumer Non-Durables) jour 12.15 %, mois 14.27 %, prix 16.34 CNY, capi 3489599991, PER 149.1, volume x2.05 la normale
-- Ceyear Technologies Co., Ltd. Class A (SZSE:301689, secteur Electronic Technology) jour 12.1 %, mois 6.87 %, prix 47.45 CNY, capi 2414703072, PER None, volume x1.3 la normale
+- Shantou Institute of Ultrasonic Instruments Co. Ltd. (SZSE:301602, secteur Health Technology) jour 20.02 %, mois 4.44 %, prix 14.57 CNY, capi 5268454612, PER 60.6, volume x4.51 la normale
+- SI-TECH Information Technology Co. Ltd. Class A (SZSE:300608, secteur Technology Services) jour 20.0 %, mois 38.41 %, prix 12.9 CNY, capi 3506974026, PER None, volume x2.04 la normale
+- Fibocom Wireless, Inc. Class A (SZSE:300638, secteur Electronic Technology) jour 19.99 %, mois 8.36 %, prix 21.25 CNY, capi 10653500984.024141, PER 94.6, volume x4.29 la normale
+- NSFOCUS Technologies Group Co., Ltd. Class A (SZSE:300369, secteur Electronic Technology) jour 19.99 %, mois 84.36 %, prix 16.15 CNY, capi 10474752380, PER None, volume x0.9 la normale
+- New Universal Science Technology Co., Ltd. Class A (SZSE:300472, secteur Producer Manufacturing) jour 19.92 %, mois -4.67 %, prix 5.72 CNY, capi 1353497378, PER None, volume x3.99 la normale
+- Shenzhen Pacific Union Precision Manufacturing Co. Ltd. Class A (SSE:688210, secteur Producer Manufacturing) jour 19.66 %, mois 16.92 %, prix 27.02 CNY, capi 3507086512, PER None, volume x1.92 la normale
+- WebRAY Tech Group Inc. Class A (SSE:688651, secteur Technology Services) jour 18.17 %, mois 61.74 %, prix 31.41 CNY, capi 2648510136, PER None, volume x0.98 la normale
+- Minami Acoustics Limited Class A (SZSE:301383, secteur Electronic Technology) jour 14.96 %, mois 10.13 %, prix 26.21 CNY, capi 3664236690, PER None, volume x4.67 la normale
+- Ceyear Technologies Co., Ltd. Class A (SZSE:301689, secteur Electronic Technology) jour 14.88 %, mois 9.53 %, prix 48.63 CNY, capi 2414703072, PER None, volume x1.41 la normale
+- Guangzhou Anyka Microelectronics Co., Ltd. Class A (SSE:688620, secteur Electronic Technology) jour 13.49 %, mois 18.5 %, prix 14.22 CNY, capi 2927197880, PER 566.5, volume x2.29 la normale
 
 ÉCRAN Chine continentale : plus fortes baisses :
 - Hangzhou SDIC Microelectronics, Inc. Class A (SSE:688130, secteur Electronic Technology) jour -20.02 %, mois -47.71 %, prix 7.31 CNY, capi 1132405194, PER None, volume x0.07 la normale
-- Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -18.39 %, mois -49.1 %, prix 1.42 CNY, capi 1608082258, PER None, volume x1.86 la normale
+- Zhejiang Narada Power Source Co., Ltd. Class A (SZSE:300068, secteur Producer Manufacturing) jour -18.97 %, mois -49.46 %, prix 1.41 CNY, capi 1608082258, PER None, volume x1.92 la normale
 - Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -10.42 %, mois -70.14 %, prix 0.43 CNY, capi 752773625, PER None, volume x0.01 la normale
-- Cloud Live Technology Group Co., Ltd. Class A (SZSE:002306, secteur Technology Services) jour -10.24 %, mois -27.39 %, prix 1.14 CNY, capi 1094887468, PER None, volume x1.82 la normale
-- Shandong Ruyi Woolen Garment Group Co. Ltd. Class A (SZSE:002193, secteur Process Industries) jour -10.1 %, mois -19.58 %, prix 2.67 CNY, capi 777299633, PER None, volume x2.01 la normale
-- China Western Power Industrial Co., Ltd. Class A (SZSE:002630, secteur Producer Manufacturing) jour -10.1 %, mois -49.72 %, prix 0.89 CNY, capi 1298880082, PER None, volume x0.2 la normale
-- Nanjing Central Emporium (Group) Stocks Co.,Ltd. Class A (SSE:600280, secteur Retail Trade) jour -10.06 %, mois -0.33 %, prix 3.04 CNY, capi 3513421137, PER None, volume x0.56 la normale
-- Suzhou Institute of Building Science Group Co., Ltd. Class A (SSE:603183, secteur Industrial Services) jour -10.02 %, mois -12.31 %, prix 4.13 CNY, capi 2281933536, PER 330.4, volume x0.25 la normale
-- Jilin Liyuan Precision Manufacturing Co., Ltd. Class A (SZSE:002501, secteur Consumer Durables) jour -10.0 %, mois -33.94 %, prix 0.72 CNY, capi 3159499949, PER None, volume x0.68 la normale
-- SHANGHAI HILE BIO-TECHNOLOGY CO LTD Class A (SSE:603718, secteur Health Technology) jour -10.0 %, mois -9.38 %, prix 2.61 CNY, capi 1888530911, PER None, volume x2.57 la normale
+- Long Yuan Construction Group Co., Ltd. Class A (SSE:600491, secteur Industrial Services) jour -10.28 %, mois -19.33 %, prix 0.96 CNY, capi 1606245887, PER None, volume x1.78 la normale
+- Hubei Fuxing Science and Technology Co., Ltd. Class A (SZSE:000926, secteur Finance) jour -10.28 %, mois -38.06 %, prix 0.96 CNY, capi 1731953953, PER None, volume x1.46 la normale
+- Cloud Live Technology Group Co., Ltd. Class A (SZSE:002306, secteur Technology Services) jour -10.24 %, mois -27.39 %, prix 1.14 CNY, capi 1094887468, PER None, volume x2.06 la normale
+- China Western Power Industrial Co., Ltd. Class A (SZSE:002630, secteur Producer Manufacturing) jour -10.1 %, mois -49.72 %, prix 0.89 CNY, capi 1298880082, PER None, volume x0.24 la normale
+- Nanjing Central Emporium (Group) Stocks Co.,Ltd. Class A (SSE:600280, secteur Retail Trade) jour -10.06 %, mois -0.33 %, prix 3.04 CNY, capi 3513421137, PER None, volume x0.62 la normale
+- Suzhou Institute of Building Science Group Co., Ltd. Class A (SSE:603183, secteur Industrial Services) jour -10.02 %, mois -12.31 %, prix 4.13 CNY, capi 2281933536, PER 330.4, volume x0.26 la normale
+- Jilin Liyuan Precision Manufacturing Co., Ltd. Class A (SZSE:002501, secteur Consumer Durables) jour -10.0 %, mois -33.94 %, prix 0.72 CNY, capi 3159499949, PER None, volume x0.71 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
-- ERA Co., Ltd. Class A (SZSE:002641, secteur Producer Manufacturing) jour 2.83 %, mois 8.36 %, prix 3.63 CNY, capi 3905747954, PER 270.9, volume x7.43 la normale
-- Jinyuan EP Co.,Ltd. Class A (SZSE:000546, secteur Industrial Services) jour 3.82 %, mois 8.22 %, prix 4.08 CNY, capi 3065170921, PER None, volume x5.43 la normale
-- Fujian Raynen Technology Co., Ltd. Class A (SSE:603933, secteur Producer Manufacturing) jour 0.11 %, mois 9.03 %, prix 17.99 CNY, capi 3391278321, PER 43.3, volume x5.08 la normale
-- Beijing Capital Development Co., Ltd. Class A (SSE:600376, secteur Finance) jour 9.15 %, mois 34.11 %, prix 3.46 CNY, capi 7429148030, PER None, volume x5.02 la normale
-- Shenzhen Huakong Seg Co. Ltd. Class A (SZSE:000068, secteur Distribution Services) jour -1.03 %, mois 2.85 %, prix 2.89 CNY, capi 2667679594, PER None, volume x4.66 la normale
-- Shantou Institute of Ultrasonic Instruments Co. Ltd. (SZSE:301602, secteur Health Technology) jour 20.02 %, mois 4.44 %, prix 14.57 CNY, capi 5268454612, PER 60.6, volume x4.35 la normale
-- Minami Acoustics Limited Class A (SZSE:301383, secteur Electronic Technology) jour 14.47 %, mois 9.66 %, prix 26.1 CNY, capi 3664236690, PER None, volume x4.32 la normale
-- Cosmos Group Co., Ltd. Class A (SZSE:002133, secteur Finance) jour -5.78 %, mois 6.97 %, prix 2.61 CNY, capi 1950843281, PER None, volume x3.93 la normale
-- Fibocom Wireless, Inc. Class A (SZSE:300638, secteur Electronic Technology) jour 19.14 %, mois 7.6 %, prix 21.1 CNY, capi 10653500984.024141, PER 93.9, volume x3.78 la normale
-- New Universal Science Technology Co., Ltd. Class A (SZSE:300472, secteur Producer Manufacturing) jour 19.29 %, mois -5.17 %, prix 5.69 CNY, capi 1353497378, PER None, volume x3.5 la normale
+- ERA Co., Ltd. Class A (SZSE:002641, secteur Producer Manufacturing) jour 3.12 %, mois 8.66 %, prix 3.64 CNY, capi 3905747954, PER 271.6, volume x7.52 la normale
+- Beijing Capital Development Co., Ltd. Class A (SSE:600376, secteur Finance) jour 8.83 %, mois 33.72 %, prix 3.45 CNY, capi 7429148030, PER None, volume x5.84 la normale
+- Jinyuan EP Co.,Ltd. Class A (SZSE:000546, secteur Industrial Services) jour 3.05 %, mois 7.43 %, prix 4.05 CNY, capi 3065170921, PER None, volume x5.81 la normale
+- Fujian Raynen Technology Co., Ltd. Class A (SSE:603933, secteur Producer Manufacturing) jour 0.78 %, mois 9.76 %, prix 18.11 CNY, capi 3391278321, PER 43.6, volume x5.37 la normale
+- Shenzhen Huakong Seg Co. Ltd. Class A (SZSE:000068, secteur Distribution Services) jour -1.71 %, mois 2.14 %, prix 2.87 CNY, capi 2667679594, PER None, volume x4.84 la normale
+- Minami Acoustics Limited Class A (SZSE:301383, secteur Electronic Technology) jour 14.96 %, mois 10.13 %, prix 26.21 CNY, capi 3664236690, PER None, volume x4.67 la normale
+- Shantou Institute of Ultrasonic Instruments Co. Ltd. (SZSE:301602, secteur Health Technology) jour 20.02 %, mois 4.44 %, prix 14.57 CNY, capi 5268454612, PER 60.6, volume x4.51 la normale
+- Fibocom Wireless, Inc. Class A (SZSE:300638, secteur Electronic Technology) jour 19.99 %, mois 8.36 %, prix 21.25 CNY, capi 10653500984.024141, PER 94.6, volume x4.29 la normale
+- Cosmos Group Co., Ltd. Class A (SZSE:002133, secteur Finance) jour -5.05 %, mois 7.79 %, prix 2.63 CNY, capi 1950843281, PER None, volume x4.12 la normale
+- New Universal Science Technology Co., Ltd. Class A (SZSE:300472, secteur Producer Manufacturing) jour 19.92 %, mois -4.67 %, prix 5.72 CNY, capi 1353497378, PER None, volume x3.99 la normale
 
 ÉCRAN Japon : plus fortes hausses :
 - Medrx Co., Ltd. (TSE:4586, secteur Health Technology) jour 45.05 %, mois 312.82 %, prix 161 JPY, capi 8452769668.999999, PER None, volume x2.34 la normale
-- D.Western Therapeutics Institute, Inc. (TSE:4576, secteur Health Technology) jour 29.55 %, mois 23.91 %, prix 57 JPY, capi 2954976379, PER None, volume x18.5 la normale
-- ImageONE Co., Ltd. (TSE:2667, secteur Technology Services) jour 25.25 %, mois 65.33 %, prix 124 JPY, capi 1333067467, PER None, volume x3.53 la normale
-- PRISM BioLab Co. LTD (TSE:206A, secteur Health Technology) jour 22.81 %, mois -27.84 %, prix 70 JPY, capi 2037145081, PER None, volume x6.17 la normale
-- monoAI technology Co.,Ltd. (TSE:5240, secteur Technology Services) jour 15.27 %, mois 23.77 %, prix 151 JPY, capi 1462114833, PER None, volume x3.51 la normale
-- Axel Mark Inc. (TSE:3624, secteur Commercial Services) jour 14.63 %, mois 168.57 %, prix 188 JPY, capi 8882591309, PER None, volume x1.79 la normale
-- Silicon Studio Corp. (TSE:3907, secteur Technology Services) jour 14.51 %, mois 10.53 %, prix 1081 JPY, capi 2407345663, PER None, volume x7.12 la normale
-- Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour 14.29 %, mois 0 %, prix 8 JPY, capi 1466684448, PER None, volume x0.18 la normale
-- LAYERED Inc. (TSE:634A, secteur Technology Services) jour 14.27 %, mois -5.47 %, prix 1297 JPY, capi 3355642457, PER None, volume x6.78 la normale
-- HEPHAIST CO.,LTD (TSE:6433, secteur Producer Manufacturing) jour 13.28 %, mois 16.57 %, prix 964 JPY, capi 4548084343, PER None, volume x9.87 la normale
+- D.Western Therapeutics Institute, Inc. (TSE:4576, secteur Health Technology) jour 29.55 %, mois 23.91 %, prix 57 JPY, capi 2954976379, PER None, volume x19.71 la normale
+- ImageONE Co., Ltd. (TSE:2667, secteur Technology Services) jour 27.27 %, mois 68 %, prix 126 JPY, capi 1333067467, PER None, volume x3.69 la normale
+- PRISM BioLab Co. LTD (TSE:206A, secteur Health Technology) jour 26.32 %, mois -25.77 %, prix 72 JPY, capi 2037145081, PER None, volume x6.24 la normale
+- LAYERED Inc. (TSE:634A, secteur Technology Services) jour 16.39 %, mois -3.72 %, prix 1321 JPY, capi 3355642457, PER None, volume x6.95 la normale
+- Silicon Studio Corp. (TSE:3907, secteur Technology Services) jour 15.15 %, mois 11.15 %, prix 1087 JPY, capi 2407345663, PER None, volume x7.5 la normale
+- monoAI technology Co.,Ltd. (TSE:5240, secteur Technology Services) jour 13.74 %, mois 22.13 %, prix 149 JPY, capi 1462114833, PER None, volume x3.56 la normale
+- HEPHAIST CO.,LTD (TSE:6433, secteur Producer Manufacturing) jour 13.28 %, mois 16.57 %, prix 964 JPY, capi 4548084343, PER None, volume x10.14 la normale
+- Meiko Electronics Co., Ltd. (TSE:6787, secteur Electronic Technology) jour 13.1 %, mois 42.68 %, prix 10530 JPY, capi 501709867859, PER 25.3, volume x0.52 la normale
+- Axel Mark Inc. (TSE:3624, secteur Commercial Services) jour 12.2 %, mois 162.86 %, prix 184 JPY, capi 8882591309, PER None, volume x1.86 la normale
 
 ÉCRAN Japon : plus fortes baisses :
-- Akebono Brake Industry Co., Ltd. (TSE:7238, secteur Producer Manufacturing) jour -21.93 %, mois -11.88 %, prix 89 JPY, capi 27412262421, PER 13.6, volume x4.75 la normale
-- EYEZ INC. (TSE:5242, secteur Technology Services) jour -19.33 %, mois -47.37 %, prix 1519 JPY, capi 2444783916, PER None, volume x2.62 la normale
-- Emimen Co.,Ltd. (TSE:9237, secteur Finance) jour -15.95 %, mois -18.3 %, prix 643 JPY, capi 3723373010, PER 32.8, volume x10.48 la normale
+- Akebono Brake Industry Co., Ltd. (TSE:7238, secteur Producer Manufacturing) jour -21.05 %, mois -10.89 %, prix 90 JPY, capi 27412262421, PER 13.7, volume x4.77 la normale
+- EYEZ INC. (TSE:5242, secteur Technology Services) jour -17.74 %, mois -46.33 %, prix 1549 JPY, capi 2444783916, PER None, volume x2.83 la normale
+- Emimen Co.,Ltd. (TSE:9237, secteur Finance) jour -17.25 %, mois -19.57 %, prix 633 JPY, capi 3723373010, PER 32.3, volume x11.26 la normale
 - LAND Co., Ltd. (TSE:8918, secteur Finance) jour -11.11 %, mois 0 %, prix 8 JPY, capi 12303063477, PER 10.5, volume x0.45 la normale
-- Bitcoin Japan Corporation (TSE:8105, secteur Process Industries) jour -10.53 %, mois 8.51 %, prix 51 JPY, capi 4411701294, PER None, volume x0.8 la normale
-- SMS Co., Ltd. (TSE:2175, secteur Commercial Services) jour -9.4 %, mois 12 %, prix 2688 JPY, capi 220653827820, PER None, volume x2.7 la normale
-- Beyont Ltd. (TSE:674A, secteur Technology Services) jour -8.35 %, mois 14.73 %, prix 2360 JPY, capi 10275526948, PER None, volume xNone la normale
-- ASULINA Co., Ltd. (TSE:3647, secteur Industrial Services) jour -7.45 %, mois -1.14 %, prix 87 JPY, capi 2033931141, PER None, volume x1.23 la normale
-- CellSeed Inc. (TSE:7776, secteur Health Technology) jour -7.21 %, mois 22.93 %, prix 193 JPY, capi 6265137215, PER None, volume x4.86 la normale
+- SMS Co., Ltd. (TSE:2175, secteur Commercial Services) jour -9.23 %, mois 12.21 %, prix 2693 JPY, capi 220653827820, PER None, volume x2.73 la normale
+- Bitcoin Japan Corporation (TSE:8105, secteur Process Industries) jour -8.77 %, mois 10.64 %, prix 52 JPY, capi 4411701294, PER None, volume x0.8 la normale
+- Beyont Ltd. (TSE:674A, secteur Technology Services) jour -8 %, mois 15.17 %, prix 2369 JPY, capi 10275526948, PER None, volume xNone la normale
 - Solasia Pharma KK (TSE:4597, secteur Health Technology) jour -6.9 %, mois 17.39 %, prix 27 JPY, capi 7370307861, PER None, volume x0.44 la normale
+- SmartNews,Inc. (TSE:676A, secteur Technology Services) jour -6.68 %, mois -28.8 %, prix 922 JPY, capi 34169746636.999996, PER None, volume xNone la normale
+- OncoTherapy Science, Inc. (TSE:4564, secteur Health Technology) jour -6.67 %, mois -12.5 %, prix 14 JPY, capi 5785411560, PER None, volume x0.54 la normale
 
 ÉCRAN Japon : volumes anormaux :
-- D.Western Therapeutics Institute, Inc. (TSE:4576, secteur Health Technology) jour 29.55 %, mois 23.91 %, prix 57 JPY, capi 2954976379, PER None, volume x18.5 la normale
-- Emimen Co.,Ltd. (TSE:9237, secteur Finance) jour -15.95 %, mois -18.3 %, prix 643 JPY, capi 3723373010, PER 32.8, volume x10.48 la normale
-- Perseus Proteomics, Inc. (TSE:4882, secteur Health Technology) jour 7.29 %, mois -12.71 %, prix 103 JPY, capi 1713943554, PER None, volume x10.38 la normale
+- D.Western Therapeutics Institute, Inc. (TSE:4576, secteur Health Technology) jour 29.55 %, mois 23.91 %, prix 57 JPY, capi 2954976379, PER None, volume x19.71 la normale
+- Emimen Co.,Ltd. (TSE:9237, secteur Finance) jour -17.25 %, mois -19.57 %, prix 633 JPY, capi 3723373010, PER 32.3, volume x11.26 la normale
+- Perseus Proteomics, Inc. (TSE:4882, secteur Health Technology) jour 5.21 %, mois -14.41 %, prix 101 JPY, capi 1713943554, PER None, volume x10.8 la normale
 - Howtelevision, Inc. (TSE:7064, secteur Technology Services) jour -3.48 %, mois -18.7 %, prix 748 JPY, capi 2260675986, PER 78.5, volume x10.36 la normale
-- HEPHAIST CO.,LTD (TSE:6433, secteur Producer Manufacturing) jour 13.28 %, mois 16.57 %, prix 964 JPY, capi 4548084343, PER None, volume x9.87 la normale
-- Silicon Studio Corp. (TSE:3907, secteur Technology Services) jour 14.51 %, mois 10.12 %, prix 1081 JPY, capi 2407345663, PER None, volume x7.15 la normale
+- HEPHAIST CO.,LTD (TSE:6433, secteur Producer Manufacturing) jour 13.28 %, mois 16.57 %, prix 964 JPY, capi 4548084343, PER None, volume x10.14 la normale
+- Silicon Studio Corp. (TSE:3907, secteur Technology Services) jour 15.15 %, mois 11.15 %, prix 1087 JPY, capi 2407345663, PER None, volume x7.7 la normale
+- LAYERED Inc. (TSE:634A, secteur Technology Services) jour 16.39 %, mois -3.72 %, prix 1321 JPY, capi 3355642457, PER None, volume x6.95 la normale
 - AGORA Hospitality Group Co., Ltd. (TSE:9704, secteur Consumer Services) jour 0 %, mois -9.52 %, prix 19 JPY, capi 5078887939, PER None, volume x6.82 la normale
-- LAYERED Inc. (TSE:634A, secteur Technology Services) jour 14.27 %, mois -5.47 %, prix 1297 JPY, capi 3355642457, PER None, volume x6.78 la normale
-- PRISM BioLab Co. LTD (TSE:206A, secteur Health Technology) jour 22.81 %, mois -27.84 %, prix 70 JPY, capi 2037145081, PER None, volume x6.17 la normale
-- Asian Star Co. (TSE:8946, secteur Finance) jour 2.99 %, mois 9.52 %, prix 69 JPY, capi 1630225023, PER None, volume x5.21 la normale
+- PRISM BioLab Co. LTD (TSE:206A, secteur Health Technology) jour 26.32 %, mois -25.77 %, prix 72 JPY, capi 2037145081, PER None, volume x6.24 la normale
+- Asian Star Co. (TSE:8946, secteur Finance) jour 4.48 %, mois 11.11 %, prix 70 JPY, capi 1630225023, PER None, volume x5.46 la normale
 
 ÉCRAN Inde : plus fortes hausses :
 - Arcotech Limited (NSE:ARCOTECH, secteur Producer Manufacturing) jour 339.09 %, mois 339.09 %, prix 9.66 INR, capi 245699991, PER None, volume x1.41 la normale
@@ -317,6 +317,11 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Hong Kong Stock Exchange Today: Hang Seng Falls 0.77% to 21,956.81, Closing Below 22,000 on Fed Rate Fears - BBN Times
+- [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Index Drops 0.88% to 22,227.41 as Geely Surges and AI Hardware Slides - BBN Times
+- [Petites valeurs en croissance] This 5-Star Stock Looks 44% Undervalued - Morningstar
+- [Petites valeurs en croissance] RH (RH) Stock May Be 42% Undervalued Following Cut Guidance - Simply Wall St
+- [Petites valeurs en croissance] Lockheed Martin (LMT) Readies 17 Month Space Interceptor Test After Rapid Development - Simply Wall St
 - [Anthropic (FR)] graphiques MULTI ANTHROPIC SOCIETE GENER (Z5866) - Warrant | DE000FH0WRF2 - Cotation BOLSA DE MADRID - Bourse Direct
 - [Marchés mondiaux] Stocks rally ahead on cues from Wall Street, central banks loom - Durham Herald Sun
 - [Banques centrales et taux] La BCE devrait relever ses taux, les investisseurs tournés vers 2027 - TradingView
@@ -453,11 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Market Awaits CFTC Proposed Framework for Crypto Retail as Comment Period Draws to a Close - https://www.globalfinregblog.com/
 - [Marchés mondiaux] Nasdaq closes 1.4% higher as chipmakers rally, Micron jumps on Apple deal - Invezz
 - [Intelligence artificielle] AI, Chip Stocks Lead Strong Market Rebound: F5, Agilent, Exelixis In Focus - Investor's Business Daily
-- [Intelligence artificielle] Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says - Bloomberg
-- [Crypto] XRP price at Dec 16, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 16, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] AI chip stocks lead Wall Street rally - Iron Mountain Daily News
-- [Intelligence artificielle] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - Los Angeles Times
-- [Rachats et fusions] META BIOMED shareholders seek 26% stake to negotiate amid takeover bid - Chosunbiz
-- [Rachats et fusions] International Media Extends Deal Deadline by 18 Months - StockTitan
-- [Défense, énergie, matières premières] Honeywell Aerospace Inc. (HONA) Stock Price, News, Quote & History - Yahoo! Finance 
+- [Intelligence artificielle] Nvidia Chip Smuggling May Have Been Broader Problem, Warner Says - Bloom
