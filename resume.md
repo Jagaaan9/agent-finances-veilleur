@@ -7,15 +7,15 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 23448.4985 , jour 1.48 %, mois -5.65 %
 - CAC 40 Index (EURONEXT:PX1) : 8012.95 , jour -1.37 %, mois -4.44 %
 - STOXX 50 (TVC:SX5E) : 5948.73 EUR, jour -0.99 %, mois -6.9 %
-- Japan 225 Index (TVC:NI225) : 58525.82 JPY, jour 0.85 %, mois -1.3 %
+- Japan 225 Index (TVC:NI225) : 58835.62 JPY, jour 1.38 %, mois -0.78 %
 - Hang Seng Index (TVC:HSI) : 21956.82 HKD, jour -0.77 %, mois -7.39 %
 - SSE Composite Index (SSE:000001) : 3622.139 , jour -0.15 %, mois 0.29 %
 - VOLATILITY S&P 500 (TVC:VIX) : 23.76 USD, jour -6.42 %, mois 18.8 %
-- Gold (TVC:GOLD) : 3659.671 USD, jour 0.05 %, mois -5.08 %
+- Gold (TVC:GOLD) : 3660.41 USD, jour 0.07 %, mois -5.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 86.51 USD, jour 3.79 %, mois -9.73 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06711 USD, jour 0.04 %, mois -2.96 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41215.64 EUR, jour -0.01 %, mois -30.12 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.903 , jour 1.32 %, mois -4.94 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06729 USD, jour 0.06 %, mois -2.94 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41189.46 EUR, jour -0.07 %, mois -30.17 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.907 , jour 0.08 %, mois -4.25 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500572.22222227, PER 0.1, volume x6.29 la normale
@@ -25,7 +25,7 @@ POSITIONS ET INDICES :
 - Electra Therapeutics Inc. (NASDAQ:ETRA, secteur Health Technology) jour 26.68 %, mois 23.81 %, prix 10.92 USD, capi 686505387.5916473, PER None, volume x1.59 la normale
 - Xenon Pharmaceuticals Inc. (NASDAQ:XENE, secteur Health Technology) jour 24.88 %, mois 31.1 %, prix 52.86 USD, capi 5195331403.603118, PER None, volume x8.73 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 24.29 %, mois 154.98 %, prix 2.175 USD, capi 569594254.7999998, PER None, volume x2.09 la normale
-- Fervo Energy Company Class A (NASDAQ:FRVO, secteur Utilities) jour 22.59 %, mois 51.42 %, prix 16.55 USD, capi 4882594990.266666, PER None, volume x2.9 la normale
+- Fervo Energy Company Class A (NASDAQ:FRVO, secteur Utilities) jour 22.59 %, mois 51.42 %, prix 16.55 USD, capi 4882594990.266666, PER None, volume x2.91 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3441746714.5947614, PER 13.5, volume x2.58 la normale
 - Chaince Digital Holdings Inc. (NASDAQ:CD, secteur Technology Services) jour 21.38 %, mois 28.47 %, prix 5.28 USD, capi 580820048.2206898, PER None, volume x0.93 la normale
 
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 1.31 %, mois -9.47 %, prix 266 USD, capi 3230881044089.6826, PER 13.9, volume x1.06 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.17 %, mois -9.84 %, prix 261.96 USD, capi 3226664561355.8843, PER 13.7, volume x1.0 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.91 %, mois -6.68 %, prix 39.8 USD, capi 3189219683258, PER 2.1, volume x0.72 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.91 %, mois -6.25 %, prix 40.08 USD, capi 3189219683258, PER 2.1, volume x0.43 la normale
-- NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 3.41 %, mois -22.47 %, prix 123.28 USD, capi 2958720030294.7, PER 13.2, volume x1.14 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.91 %, mois -6.68 %, prix 39.8 USD, capi 3189219683258, PER 2.1, volume x0.72 la normale
+- NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 3.41 %, mois -22.47 %, prix 123.28 USD, capi 2958720030294.7, PER 13.2, volume x1.15 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.67 %, mois 4.74 %, prix 53.92 USD, capi 1681290791126, PER 1.8, volume x0.45 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.87 %, mois 9.21 %, prix 801.79 USD, capi 1027040346875.9333, PER 10.8, volume x1.12 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.55 %, mois -15.5 %, prix 292.01 USD, capi 775464574664.2063, PER 12.3, volume x1.27 la normale
@@ -317,6 +317,14 @@ POSITIONS ET INDICES :
 - Bureau Veritas SA (EURONEXT:BVI, secteur Commercial Services) jour -0.18 %, mois 6.41 %, prix 32.53 EUR, capi 14454967952, PER 28.9, volume x1.79 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] She Flips $100,000 of Anthropic IPO Shares at the $111.50 Open for a $34,300 Gain. The Quick Sale Could Bar Her From Future IPOs and Makes $22,700 More of Her Social Security Taxable - Yahoo Finance
+- [Banques centrales et taux] Les baisses de taux de la Fed en 2027 pourraient être extrêmement sous-évaluées : McGeever - TradingView
+- [Chine et Asie] Wall Street rallies to its best day in weeks as AI chip stocks lead the way - News4JAX
+- [Intelligence artificielle] State Dept. cable revealed "systemic, industrial-scale diversion" of Nvidia chips to China - CBS News
+- [Intelligence artificielle] Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters
+- [Rachats et fusions] Energy Fuels Files Financials for $1.4 Billion VAC Deal - Gotrade
+- [Crypto] XRP price at Dec 16, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 16, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia - Stocktwits
 - [Résultats d'entreprises] Learn Why The Bull Case For Klaviyo (KVYO) Could Change Following Slower Growth Guidance - Yahoo Finance
 - [Petites valeurs en croissance] ERock (NYSE:EROC) - Stock Analysis - Simply Wall St
@@ -449,14 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] European stocks hit a three-week low as defense and luxury slide - MLQ.ai
 - [Marchés mondiaux] US stock market outlook 2027: Can S&P 500 hit 9,000 next year? 8 Wall Street banks reveal their targets an - The Economic Times
 - [Bourse de Paris et Europe] La Bourse de Paris recule nettement, entre ralentissement économique et BCE - tv5monde
-- [Intelligence artificielle] Citi Sees AI Chip Boom Lasting Through 2028: Is the SMH, SOXX Selloff Overdone? - VanEck Semiconductor ET - Benzinga
-- [Défense, énergie, matières premières] DroneShield Limited (DRO.AX) stock price, news, quote and history - Yahoo Finance Australia
-- [Crypto] SOL price on Dec 16, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Jumps on $1.9B Sydney Data Center Deal - Briefs Finance
-- [Anthropic (FR)] Anthropic inarrêtable, intègre les 7 Magnifiques (en capitalisation) - BFM
-- [Bourse de Paris et Europe] Les Bourses européennes terminent en baisse - Boursorama
-- [Banques centrales et taux] Retour sur la politique monétaire de la Fed en 2026 - Les Affaires
-- [Défense, énergie, matières premières] Why Lockheed Martin Stock Dropped Today - The Globe and Mail
-- [Crypto] XRP price at Dec 16, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 16, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Anth
+- [Intelligence artificielle] Citi Sees AI Chip
