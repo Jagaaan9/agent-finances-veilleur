@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42868.55 EUR, jour 2.86 %, mois -27.36 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42888.86 EUR, jour 2.91 %, mois -27.33 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,8 +30,8 @@ POSITIONS ET INDICES :
 - Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 25.55 %, mois 65.34 %, prix 21.18 USD, capi 368583073.05275637, PER None, volume x2.87 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour -83.4 %, mois -53.97 %, prix 0.58 USD, capi 426949759, PER None, volume x7.61 la normale
-- Nanobiotix SA Sponsored ADR (NASDAQ:NBTX, secteur Health Technology) jour -39.12 %, mois -28.34 %, prix 19.7 USD, capi 1595294544.36872, PER None, volume x8.05 la normale
+- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour -83.4 %, mois -53.97 %, prix 0.58 USD, capi 426949759, PER None, volume x7.66 la normale
+- Nanobiotix SA Sponsored ADR (NASDAQ:NBTX, secteur Health Technology) jour -39.12 %, mois -28.34 %, prix 19.7 USD, capi 1595294544.36872, PER None, volume x8.06 la normale
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour -38.39 %, mois -35.38 %, prix 2.52 USD, capi 1501914186.8388002, PER None, volume x9.19 la normale
 - Chaince Digital Holdings Inc. (NASDAQ:CD, secteur Technology Services) jour -24.63 %, mois 0.85 %, prix 3.58 USD, capi 393813601.7389474, PER None, volume x1.19 la normale
 - Indaptus Therapeutics, Inc. (NASDAQ:INDP, secteur Health Technology) jour -24.59 %, mois 26.22 %, prix 4.14 USD, capi 635914675.0163934, PER None, volume x2.2 la normale
@@ -272,7 +272,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374539863.3142857, PER 0.1, volume x6.29 la normale
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour 4.24 %, mois 358.67 %, prix 253 USD, capi 828321744.6234344, PER None, volume x2.01 la normale
-- Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 12.68 %, mois 227.37 %, prix 3.11 USD, capi 814454310.1992755, PER None, volume x10.84 la normale
+- Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 12.68 %, mois 227.37 %, prix 3.11 USD, capi 814454310.1992755, PER None, volume x10.85 la normale
 - Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 32.32 %, mois 201.26 %, prix 14.37 USD, capi 351326834.5359116, PER 83.5, volume x0.13 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 12.41 %, mois 188.5 %, prix 3.26 USD, capi 756514992.9655173, PER None, volume x2.01 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -1.05 %, mois 173.08 %, prix 2.84 USD, capi 419561152.989547, PER 13.3, volume x0.81 la normale
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3436826538995.5156, PER 14.5, volume x2.23 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3427050451536.7915, PER 14.7, volume x1.73 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1799082422579, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 1032907009662.7184, PER 7.3, volume x1.69 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916098043.3633, PER 12.8, volume x1.51 la normale
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic bondit de 13 % à un niveau record, tandis que Wall Street prolonge son rallye de trois jours | Clôture - Zonebourse Suisse
+- [Intelligence artificielle] Howard Lutnick wants Nvidia to install the equivalent of GPS in its AI chips and shut them down if they reach China - Fortune
+- [Rachats et fusions] Endeavour Silver (TSX:EDR) Agrees To Merger That Creates A Silver Giant - Webull
+- [Défense, énergie, matières premières] 'Defense and dividends' the 2027 stock strategy for this market expert - Reuters
 - [Anthropic (FR)] L'action d'Anthropic s'envole, clôturant au-dessus d'une capitalisation boursière de 2 000 milliards de dollars. - fr.qz.com
 - [Rachats et fusions] Jupiter Neurosciences Completes Vibes Therapeutics Acquisition - StockTitan
 - [Rachats et fusions] Imperial Tobacco rebuffs three takeover bids from Altria & Japan Tobacco - CCentral
@@ -455,9 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Anthropic AI Lab Ecosystem ETF - USD - Graphique Cours en différé | ETF | ANTW | US41151J4976 - Zonebourse
 - [Anthropic (FR)] Daniela Amodei engrange 43 000 milliards de wons avec l'introduction en bourse d'Anthropic... et rejoint le rang des femmes les plus riches des États-Unis - 재경일보
 - [Marchés mondiaux] Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14% - Nasdaq
-- [Bourse de Paris et Europe] Les Bourses européennes terminent dans le vert - Bourse Direct
-- [Résultats d'entreprises] Wall St rises as megacaps, financials offset Micron warning impact - Mahoning Matters
-- [Crypto] XRP price at Dec 18, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Hits All-Time High as Wall Street Sinks, Hours Before $18.7 Billion Index Buy - BeInCrypto
-- [Bourse de Paris et Europe] La Bourse de Paris termine en petite hausse - France 24
-- [Banques centrales et taux] Paris fait face à la hausse des taux de la BCE - Bourse Dire
+- [Bourse de Paris et Europe] Les Bourses europée
