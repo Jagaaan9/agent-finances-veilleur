@@ -14,15 +14,15 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42822.32 EUR, jour 2.75 %, mois -27.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42794.8 EUR, jour 2.68 %, mois -27.49 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374539863.3142857, PER 0.1, volume x6.29 la normale
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 400 %, mois -25.04 %, prix 0.008 USD, capi 2970683250, PER 15.2, volume x3.69 la normale
-- Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 61.36 %, mois -11.47 %, prix 3.55 USD, capi 1086391828.8181818, PER None, volume x4.89 la normale
+- Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 61.36 %, mois -11.47 %, prix 3.55 USD, capi 1086391828.8181818, PER None, volume x4.9 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 54.82 %, mois 115.08 %, prix 13.98 USD, capi 1045863466.4385382, PER None, volume xNone la normale
-- York Space Systems, Inc. (NYSE:YSS, secteur Electronic Technology) jour 36.88 %, mois -2.37 %, prix 4.12 USD, capi 558545914.3122923, PER None, volume x4.39 la normale
+- York Space Systems, Inc. (NYSE:YSS, secteur Electronic Technology) jour 36.88 %, mois -2.37 %, prix 4.12 USD, capi 558545914.3122923, PER None, volume x4.4 la normale
 - trivago N.V. Sponsored ADR Class A (NASDAQ:TRVG, secteur Technology Services) jour 34.75 %, mois 21.53 %, prix 5.08 USD, capi 267049174, PER 45.1, volume x4.23 la normale
 - Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 32.32 %, mois 201.26 %, prix 14.37 USD, capi 351326834.5359116, PER 83.5, volume x0.13 la normale
 - Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour 29.44 %, mois -13.17 %, prix 2.77 USD, capi 2096782745.3411214, PER None, volume x1.75 la normale
@@ -30,15 +30,15 @@ POSITIONS ET INDICES :
 - Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 25.55 %, mois 65.34 %, prix 21.18 USD, capi 368583073.05275637, PER None, volume x2.87 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour -83.4 %, mois -53.97 %, prix 0.58 USD, capi 426949759, PER None, volume x7.76 la normale
-- Nanobiotix SA Sponsored ADR (NASDAQ:NBTX, secteur Health Technology) jour -39.12 %, mois -28.34 %, prix 19.7 USD, capi 1595294544.36872, PER None, volume x8.14 la normale
+- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour -83.4 %, mois -53.97 %, prix 0.58 USD, capi 426949759, PER None, volume x7.77 la normale
+- Nanobiotix SA Sponsored ADR (NASDAQ:NBTX, secteur Health Technology) jour -39.12 %, mois -28.34 %, prix 19.7 USD, capi 1595294544.36872, PER None, volume x8.15 la normale
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour -38.39 %, mois -35.38 %, prix 2.52 USD, capi 1501914186.8388002, PER None, volume x9.19 la normale
 - Chaince Digital Holdings Inc. (NASDAQ:CD, secteur Technology Services) jour -24.63 %, mois 0.85 %, prix 3.58 USD, capi 393813601.7389474, PER None, volume x1.19 la normale
 - Indaptus Therapeutics, Inc. (NASDAQ:INDP, secteur Health Technology) jour -24.59 %, mois 26.22 %, prix 4.14 USD, capi 635914675.0163934, PER None, volume x2.2 la normale
 - Green Thumb Industries Inc. (OTC:GTBIF, secteur Process Industries) jour -24.27 %, mois -22.24 %, prix 4.65 USD, capi 1019791587.8450227, PER 11.3, volume x12.43 la normale
 - Curaleaf Holdings, Inc. (OTC:CURLF, secteur Process Industries) jour -22.54 %, mois -37.76 %, prix 4.88 USD, capi 1293062664.237624, PER None, volume x6.42 la normale
 - MMTec, Inc. (NASDAQ:MTC, secteur Technology Services) jour -22.04 %, mois -28.57 %, prix 3.75 USD, capi 373454299.1164242, PER None, volume x8.95 la normale
-- Progress Software Corporation (NASDAQ:PRGS, secteur Technology Services) jour -21.74 %, mois -30.06 %, prix 29.16 USD, capi 1191891364.4347827, PER 13.4, volume x7.92 la normale
+- Progress Software Corporation (NASDAQ:PRGS, secteur Technology Services) jour -21.74 %, mois -30.06 %, prix 29.16 USD, capi 1191891364.4347827, PER 13.4, volume x7.93 la normale
 - Trulieve Cannabis Corp. (NYSE:TRLV, secteur Process Industries) jour -19.33 %, mois -11.5 %, prix 8.85 USD, capi 1706403483.719234, PER None, volume x3.42 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3436826538995.5156, PER 14.5, volume x2.32 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3427050451536.7915, PER 14.7, volume x1.78 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1799082422579, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 1032907009662.7184, PER 7.3, volume x1.69 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916098043.3633, PER 12.8, volume x1.51 la normale
@@ -318,6 +318,12 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] S&P 500 - Les actions à suivre vendredi : Micron, Anthropic, Qualcomm, Nvidia, Sandisk, Novo Nordisk, Nike - Zonebourse Suisse
+- [Intelligence artificielle] Nvidia is making AI cloud providers police their customers’ customers, documents show - CNBC
+- [Rachats et fusions] Brink’s to sell UK unit ahead of NCR Atleos deal - grafa.com
+- [Crypto] Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline. - Nasdaq
+- [Crypto] Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett - The Motley Fool
+- [Crypto] SOL price on Dec 18, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] Cac 40 : Fin de semaine positive pour le CAC 40 qui repasse au-dessus des 8.100 points - BFM Bourse
 - [Intelligence artificielle] Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet - CNBC
 - [Intelligence artificielle] Jim Cramer: AI Suppliers From Chips to Gas Turbines “More Than Quadrupled Their Earnings.” The Selloff Ignores That - Yahoo Finance
@@ -453,9 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Tom Lee Says Wall Street’s Buyer Strike Is ‘Largely Over’ As Chip Stocks Post Best 2-Day Rally In 24 Years — Warns Against Playing Defense - TradingView
 - [Anthropic (FR)] Anthropic offre 120 000 $ pour tester les idées de son IA - Brief IA
 - [Marchés mondiaux] Stocks mixed as tech-driven Wall Street rally pauses - France 24
-- [Bourse de Paris et Europe] Amoéba : AMM d’AXPERA obtenue dans 5 nouveaux pays européens - Bourse Direct
-- [Rachats et fusions] Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval - Webull
-- [Résultats d'entreprises] Wall St rises as megacaps, financials offset Micron warning impact - Fresno Bee
-- [Résultats d'entreprises] Darden Restaurants (NYSE:DRI) Releases FY 2027 Earnings Guidance - MarketBeat
-- [Pays émergents] Commerce Department adds 47 new names to Entity List, including Megaspeed Indonesia - Seeking Alpha
-- [Défense, énergie, matières premières] Rs 4,033 cr order book. One stock won a BrahMos order. The other sells parts for chipmaking - The Fi
+- [Bourse de Paris et Europe] Amoéba :
