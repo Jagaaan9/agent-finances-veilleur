@@ -7,15 +7,15 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24420.1752 , jour 4.14 %, mois -0.44 %
 - CAC 40 Index (EURONEXT:PX1) : 8074.45 , jour 0.77 %, mois -2.92 %
 - STOXX 50 (TVC:SX5E) : 6051.29 EUR, jour 1.72 %, mois -4.3 %
-- Japan 225 Index (TVC:NI225) : 60333.76 JPY, jour 0.95 %, mois 2.25 %
+- Japan 225 Index (TVC:NI225) : 60345.12 JPY, jour 0.97 %, mois 2.27 %
 - Hang Seng Index (TVC:HSI) : 21872.68 HKD, jour -0.38 %, mois -7.01 %
 - SSE Composite Index (SSE:000001) : 3616.0424 , jour -0.17 %, mois 0.85 %
 - VOLATILITY S&P 500 (TVC:VIX) : 20.37 USD, jour -14.27 %, mois -11.86 %
-- Gold (TVC:GOLD) : 3691.58 USD, jour -0.07 %, mois -4.09 %
+- Gold (TVC:GOLD) : 3691.8 USD, jour -0.06 %, mois -4.08 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 89.47 USD, jour 3.42 %, mois -2.59 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.073 USD, jour 0.05 %, mois -2.44 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41723.85 EUR, jour 0.11 %, mois -29.3 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.989 , jour 1.75 %, mois -2.65 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07257 USD, jour 0.01 %, mois -2.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42054.56 EUR, jour 0.9 %, mois -28.74 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.983 , jour -0.12 %, mois -2.69 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500565.23364484, PER 0.1, volume x6.29 la normale
@@ -23,7 +23,7 @@ POSITIONS ET INDICES :
 - Methode Electronics, Inc. (NYSE:MEI, secteur Electronic Technology) jour 37.74 %, mois -32.15 %, prix 7.81 USD, capi 278764901.6525573, PER None, volume x1.63 la normale
 - Wolfspeed Inc (NYSE:WOLF, secteur Electronic Technology) jour 36.69 %, mois 28.5 %, prix 29.58 USD, capi 1584951926.7449167, PER None, volume x6.88 la normale
 - Terra Innovatum Global N.V. (NASDAQ:NKLR, secteur Producer Manufacturing) jour 33.33 %, mois -14.81 %, prix 1.84 USD, capi 203428640.00000006, PER 0.3, volume x1.89 la normale
-- Hall Chadwick Acquisition Corp. Class A (NASDAQ:HCAC, secteur Finance) jour 31.52 %, mois -25.4 %, prix 7.6542 USD, capi 223481919.7386598, PER None, volume x0.81 la normale
+- Hall Chadwick Acquisition Corp. Class A (NASDAQ:HCAC, secteur Finance) jour 31.52 %, mois -25.4 %, prix 7.6542 USD, capi 223481919.7386598, PER None, volume x0.82 la normale
 - BlossomHill Therapeutics, Inc. (NASDAQ:BLSM, secteur Health Technology) jour 30.13 %, mois -5.04 %, prix 13 USD, capi 413203798.8988989, PER None, volume x1.1 la normale
 - Boost Run Inc. Class A (NASDAQ:BRUN, secteur Technology Services) jour 30.07 %, mois -18.78 %, prix 3.85 USD, capi 324097388.4797297, PER None, volume x3.31 la normale
 - Iambic Therapeutics, Inc. (NASDAQ:IAM, secteur Health Technology) jour 29.9 %, mois 104.34 %, prix 24.46 USD, capi 1196922696.4864578, PER None, volume x1.42 la normale
@@ -177,8 +177,8 @@ POSITIONS ET INDICES :
 - Shenzhen L&A Design Holding Limited Class A (SZSE:300949, secteur Commercial Services) jour -12.78 %, mois -10.3 %, prix 42.65 CNY, capi 4254300132.9999995, PER None, volume x1.22 la normale
 - Xiong'an New Power Technology Co., Ltd. Class A (SZSE:300152, secteur Producer Manufacturing) jour -10.64 %, mois -31.71 %, prix 0.84 CNY, capi 670031987, PER None, volume x2.34 la normale
 - Tus Environmental Science & Technology Development Co., Ltd. Class A (SZSE:000826, secteur Industrial Services) jour -10.42 %, mois -70.14 %, prix 0.43 CNY, capi 681757267, PER None, volume x0.01 la normale
-- Long Yuan Construction Group Co., Ltd. Class A (SSE:600491, secteur Industrial Services) jour -10.28 %, mois -19.33 %, prix 0.96 CNY, capi 1636841201, PER None, volume x2.08 la normale
 - Hubei Fuxing Science and Technology Co., Ltd. Class A (SZSE:000926, secteur Finance) jour -10.28 %, mois -38.06 %, prix 0.96 CNY, capi 1654634654, PER None, volume x2.15 la normale
+- Long Yuan Construction Group Co., Ltd. Class A (SSE:600491, secteur Industrial Services) jour -10.28 %, mois -19.33 %, prix 0.96 CNY, capi 1636841201, PER None, volume x2.08 la normale
 - Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour -10.27 %, mois -20.61 %, prix 1.31 CNY, capi 529248847.99999994, PER None, volume x0.65 la normale
 - China Zhonghua Geotechnical Engineering Group Co., Ltd. Class A (SZSE:002542, secteur Industrial Services) jour -10.26 %, mois 14.75 %, prix 1.4 CNY, capi 2816810691, PER None, volume x1.1 la normale
 
@@ -294,10 +294,10 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 5.23 %, mois -1.23 %, prix 279.92 USD, capi 3397964531076.4595, PER 14.6, volume x1.12 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 5.09 %, mois -2.04 %, prix 275.29 USD, capi 3393298010327.5464, PER 14.4, volume x1.39 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 11.75 %, mois -12.19 %, prix 137.77 USD, capi 3306479967259.51, PER 14.8, volume x1.38 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.32 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 4.27 %, mois -0.17 %, prix 41.5 USD, capi 3228988872772, PER 2.2, volume x4.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.32 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.86 %, mois 10.15 %, prix 55.46 USD, capi 1732901304247, PER 1.9, volume x1.78 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.29 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.3 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 3.04 %, mois -9.79 %, prix 300.9 USD, capi 799072961122.6914, PER 12.6, volume x1.01 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 6.6 %, mois 10.79 %, prix 136.82 USD, capi 608693395857.4215, PER 7.6, volume x1.15 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 1.62 %, mois -9.35 %, prix 43.63 USD, capi 393522896212.6669, PER 11.7, volume x0.98 la normale
@@ -315,6 +315,10 @@ POSITIONS ET INDICES :
 - Alten SA (EURONEXT:ATE, secteur Industrial Services) jour 4.03 %, mois 11.49 %, prix 95.55 EUR, capi 3221457971, PER 23.7, volume x1.92 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Défense, énergie, matières premières] Ondas Inc. (ONDS) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] General Dynamics Corporation (GD) stock price, news, quote and history - Yahoo Finance UK
+- [Crypto] XRP price at Dec 17, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 17, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Prediction: Could Bitcoin Fall to $25,000 Before It Reaches $100,000 Again? - The Globe and Mail
 - [Crypto] You Don’t Need to Own Bitcoin to Get Burned by the AI Panic - Barron's
 - [Crypto] How New Federal Rules Are Shaping Bitcoin and Stablecoins - Times Herald-Record
@@ -461,7 +465,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] 3 AI Infrastructure Stocks Retail Investors Are Watching Beyond Nvidia - Simply Wall St
 - [Crypto] XRP price at Dec 17, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Crypto] HYPE price on Dec 17, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Chinese DRAM maker CXMT to buy a 3% stake in ZTE for $340 million - MLQ.ai
-- [Rachats et fusions] Velocity Completes Acquisition of Toorak’s Operating Platform - Quantisnow
-- [Résultats d'entreprises] FactSet shares rise after a profit beat and a $1 billion buyback plan - Yahoo Finance
-- [Défense, énergie, matières premières] For Individual Investors, the Thrill is Gone from the Stock Market - Investopedia
