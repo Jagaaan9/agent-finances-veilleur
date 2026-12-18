@@ -7,15 +7,15 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24420.1752 , jour 4.14 %, mois -0.44 %
 - CAC 40 Index (EURONEXT:PX1) : 8074.45 , jour 0.77 %, mois -2.92 %
 - STOXX 50 (TVC:SX5E) : 6051.29 EUR, jour 1.72 %, mois -4.3 %
-- Japan 225 Index (TVC:NI225) : 60497.56 JPY, jour 1.22 %, mois 2.53 %
-- Hang Seng Index (TVC:HSI) : 22131.26 HKD, jour 1.18 %, mois -5.54 %
+- Japan 225 Index (TVC:NI225) : 60563.03 JPY, jour 1.33 %, mois 2.64 %
+- Hang Seng Index (TVC:HSI) : 22115.6 HKD, jour 1.11 %, mois -5.6 %
 - SSE Composite Index (SSE:000001) : 3625.9458 , jour 0.27 %, mois 1.12 %
 - VOLATILITY S&P 500 (TVC:VIX) : 20.37 USD, jour -14.27 %, mois -11.86 %
-- Gold (TVC:GOLD) : 3704.34 USD, jour 0.28 %, mois -3.76 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 89.47 USD, jour 0 %, mois -4.17 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07365 USD, jour 0.11 %, mois -2.38 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42285 EUR, jour 1.46 %, mois -28.35 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.977 , jour -0.24 %, mois -2.81 %
+- Gold (TVC:GOLD) : 3708.27 USD, jour 0.38 %, mois -3.66 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 89.52 USD, jour 0.06 %, mois -4.11 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0735999999999999 USD, jour 0.1 %, mois -2.38 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42214.8 EUR, jour 1.29 %, mois -28.47 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.979 , jour -0.2 %, mois -2.77 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374500565.23364484, PER 0.1, volume x6.29 la normale
@@ -195,40 +195,40 @@ POSITIONS ET INDICES :
 - Shanxi Guoxin Energy Corporation Limited. Class B (SSE:900913, secteur Process Industries) jour -0.5 %, mois -1.0 %, prix 0.199 USD, capi 5266625746.47395, PER None, volume x2.05 la normale
 
 ÉCRAN Japon : plus fortes hausses :
-- Intelligent Wave Inc. (TSE:4847, secteur Technology Services) jour 37.02 %, mois 133.94 %, prix 3605 JPY, capi 56017911369, PER 52.3, volume x8.49 la normale
-- AUN Consulting, Inc. (TSE:2459, secteur Commercial Services) jour 34.09 %, mois 49.37 %, prix 118 JPY, capi 660246399, PER None, volume x4.33 la normale
-- Manabi-aid Co.,Ltd. (TSE:184A, secteur Technology Services) jour 31.04 %, mois 117.65 %, prix 629 JPY, capi 1365400028, PER 20.4, volume x74.65 la normale
-- ImageONE Co., Ltd. (TSE:2667, secteur Technology Services) jour 29.46 %, mois 125.68 %, prix 167 JPY, capi 1736495779, PER None, volume x2.35 la normale
-- baby calendar Inc. (TSE:7363, secteur Technology Services) jour 21.26 %, mois 19.3 %, prix 1403 JPY, capi 1038394886.9999999, PER 61.3, volume x51.39 la normale
-- HOUSEI Inc. (TSE:5035, secteur Technology Services) jour 16.9 %, mois -0.4 %, prix 249 JPY, capi 1546535629, PER None, volume x108.5 la normale
-- Wintest Corp. (TSE:6721, secteur Electronic Technology) jour 14.93 %, mois 48.08 %, prix 154 JPY, capi 8974867828, PER None, volume x1.7 la normale
-- Double Standard, Inc. (TSE:3925, secteur Technology Services) jour 14.29 %, mois 12.11 %, prix 1416 JPY, capi 16783832005, PER 17.8, volume x8.0 la normale
-- Asukanet Company, Limited (TSE:2438, secteur Consumer Services) jour 13.64 %, mois 9.56 %, prix 275 JPY, capi 4097719408, PER 22.2, volume x10.39 la normale
-- Chordia Therapeutics Inc. (TSE:190A, secteur Health Technology) jour 12.24 %, mois 27.91 %, prix 55 JPY, capi 3701644798, PER None, volume x8.18 la normale
+- Intelligent Wave Inc. (TSE:4847, secteur Technology Services) jour 37.02 %, mois 133.94 %, prix 3605 JPY, capi 56017911369, PER 52.3, volume x8.65 la normale
+- AUN Consulting, Inc. (TSE:2459, secteur Commercial Services) jour 34.09 %, mois 49.37 %, prix 118 JPY, capi 660246399, PER None, volume x4.6 la normale
+- Manabi-aid Co.,Ltd. (TSE:184A, secteur Technology Services) jour 33.75 %, mois 122.15 %, prix 642 JPY, capi 1365400028, PER 20.9, volume x76.1 la normale
+- ImageONE Co., Ltd. (TSE:2667, secteur Technology Services) jour 28.68 %, mois 124.32 %, prix 166 JPY, capi 1736495779, PER None, volume x2.37 la normale
+- baby calendar Inc. (TSE:7363, secteur Technology Services) jour 22.13 %, mois 20.15 %, prix 1413 JPY, capi 1038394886.9999999, PER 61.8, volume x51.74 la normale
+- HOUSEI Inc. (TSE:5035, secteur Technology Services) jour 20.19 %, mois 2.4 %, prix 256 JPY, capi 1546535629, PER None, volume x126.86 la normale
+- Wintest Corp. (TSE:6721, secteur Electronic Technology) jour 15.67 %, mois 49.04 %, prix 155 JPY, capi 8974867828, PER None, volume x1.72 la normale
+- Double Standard, Inc. (TSE:3925, secteur Technology Services) jour 14.61 %, mois 12.43 %, prix 1420 JPY, capi 16783832005, PER 17.9, volume x8.1 la normale
+- Asukanet Company, Limited (TSE:2438, secteur Consumer Services) jour 12.81 %, mois 8.76 %, prix 273 JPY, capi 4097719408, PER 22.1, volume x10.68 la normale
+- Chordia Therapeutics Inc. (TSE:190A, secteur Health Technology) jour 12.24 %, mois 27.91 %, prix 55 JPY, capi 3701644798, PER None, volume x8.3 la normale
 
 ÉCRAN Japon : plus fortes baisses :
-- Symbio Pharmaceuticals Limited (TSE:4582, secteur Health Technology) jour -32.39 %, mois 31.51 %, prix 96 JPY, capi 17813960541, PER None, volume x0.67 la normale
-- Skymark Airlines Inc. (TSE:9204, secteur Transportation) jour -12.02 %, mois 4.98 %, prix 527 JPY, capi 36077031601, PER 11.3, volume x1.62 la normale
-- PLAID Inc. (TSE:4165, secteur Technology Services) jour -11.05 %, mois -65.52 %, prix 161 JPY, capi 7062066994, PER 14.7, volume x1.0 la normale
-- PRISM BioLab Co. LTD (TSE:206A, secteur Health Technology) jour -8.82 %, mois -33.33 %, prix 62 JPY, capi 2111223082.9999998, PER None, volume x0.42 la normale
+- Symbio Pharmaceuticals Limited (TSE:4582, secteur Health Technology) jour -33.1 %, mois 30.14 %, prix 95 JPY, capi 17813960541, PER None, volume x0.68 la normale
+- Skymark Airlines Inc. (TSE:9204, secteur Transportation) jour -11.69 %, mois 5.38 %, prix 529 JPY, capi 36077031601, PER 11.4, volume x1.66 la normale
+- PLAID Inc. (TSE:4165, secteur Technology Services) jour -11.6 %, mois -65.74 %, prix 160 JPY, capi 7062066994, PER 14.6, volume x1.01 la normale
+- PRISM BioLab Co. LTD (TSE:206A, secteur Health Technology) jour -10.29 %, mois -34.41 %, prix 61 JPY, capi 2111223082.9999998, PER None, volume x0.45 la normale
+- BrightPath Biotherapeutics Co.Ltd. (TSE:4594, secteur Health Technology) jour -8.89 %, mois 7.89 %, prix 41 JPY, capi 6011801147, PER None, volume x0.97 la normale
+- Wel-Dish. Incorporated (TSE:2901, secteur Retail Trade) jour -8.77 %, mois -14.75 %, prix 52 JPY, capi 1630348097, PER None, volume x3.14 la normale
+- ERTH Group Co.,Ltd. (TSE:6072, secteur Industrial Services) jour -8.7 %, mois -16.24 %, prix 913 JPY, capi 22757718006, PER 161.8, volume x0.53 la normale
 - Kaihan Co., Ltd. (TSE:3133, secteur Consumer Services) jour -8.11 %, mois 36 %, prix 34 JPY, capi 2645019699, PER None, volume x0.5 la normale
-- ERTH Group Co.,Ltd. (TSE:6072, secteur Industrial Services) jour -8.1 %, mois -15.69 %, prix 919 JPY, capi 22757718006, PER 162.8, volume x0.5 la normale
-- Carna Biosciences, Inc. (TSE:4572, secteur Health Technology) jour -7.23 %, mois -0.62 %, prix 321 JPY, capi 8308909475, PER None, volume x0.42 la normale
-- Wel-Dish. Incorporated (TSE:2901, secteur Retail Trade) jour -7.02 %, mois -13.11 %, prix 53 JPY, capi 1630348097, PER None, volume x3.14 la normale
-- CellSeed Inc. (TSE:7776, secteur Health Technology) jour -6.84 %, mois 14.19 %, prix 177 JPY, capi 8247775573.999999, PER None, volume x0.72 la normale
-- WIZE Inc. (TSE:3664, secteur Electronic Technology) jour -6.67 %, mois 7.69 %, prix 14 JPY, capi 1674936279, PER None, volume x0.16 la normale
+- CellSeed Inc. (TSE:7776, secteur Health Technology) jour -7.89 %, mois 12.9 %, prix 175 JPY, capi 8247775573.999999, PER None, volume x0.73 la normale
+- GNI Group Ltd. (TSE:2160, secteur Health Technology) jour -7.52 %, mois 8.0 %, prix 2485 JPY, capi 186001331970, PER None, volume x1.09 la normale
 
 ÉCRAN Japon : volumes anormaux :
-- HOUSEI Inc. (TSE:5035, secteur Technology Services) jour 16.9 %, mois -0.4 %, prix 249 JPY, capi 1546535629, PER None, volume x108.5 la normale
-- Manabi-aid Co.,Ltd. (TSE:184A, secteur Technology Services) jour 31.04 %, mois 117.65 %, prix 629 JPY, capi 1365400028, PER 20.4, volume x74.65 la normale
-- baby calendar Inc. (TSE:7363, secteur Technology Services) jour 21.26 %, mois 19.3 %, prix 1403 JPY, capi 1038394886.9999999, PER 61.3, volume x51.39 la normale
-- Nareru Group Inc. (TSE:9163, secteur Commercial Services) jour 10.67 %, mois 57.42 %, prix 3205 JPY, capi 20988574383, PER 15.9, volume x31.79 la normale
-- Ishin Co.,Ltd. (TSE:143A, secteur Technology Services) jour 4.88 %, mois 23.44 %, prix 774 JPY, capi 1233062548, PER None, volume x28.37 la normale
-- Asukanet Company, Limited (TSE:2438, secteur Consumer Services) jour 13.64 %, mois 9.56 %, prix 275 JPY, capi 4097719408, PER 22.2, volume x10.39 la normale
+- HOUSEI Inc. (TSE:5035, secteur Technology Services) jour 20.19 %, mois 2.4 %, prix 256 JPY, capi 1546535629, PER None, volume x126.86 la normale
+- Manabi-aid Co.,Ltd. (TSE:184A, secteur Technology Services) jour 33.96 %, mois 122.49 %, prix 643 JPY, capi 1365400028, PER 20.9, volume x76.07 la normale
+- baby calendar Inc. (TSE:7363, secteur Technology Services) jour 22.13 %, mois 20.15 %, prix 1413 JPY, capi 1038394886.9999999, PER 61.8, volume x51.74 la normale
+- Nareru Group Inc. (TSE:9163, secteur Commercial Services) jour 10.67 %, mois 57.42 %, prix 3205 JPY, capi 20988574383, PER 15.9, volume x31.8 la normale
+- Ishin Co.,Ltd. (TSE:143A, secteur Technology Services) jour 5.01 %, mois 23.6 %, prix 775 JPY, capi 1233062548, PER None, volume x28.39 la normale
+- Asukanet Company, Limited (TSE:2438, secteur Consumer Services) jour 12.81 %, mois 8.76 %, prix 273 JPY, capi 4097719408, PER 22.1, volume x10.68 la normale
 - Shirohato Co., Ltd. (TSE:3192, secteur Retail Trade) jour 0 %, mois -4.66 %, prix 184 JPY, capi 1218041044, PER None, volume x9.21 la normale
-- Intelligent Wave Inc. (TSE:4847, secteur Technology Services) jour 37.02 %, mois 133.94 %, prix 3605 JPY, capi 56017911369, PER 52.3, volume x8.49 la normale
-- Chordia Therapeutics Inc. (TSE:190A, secteur Health Technology) jour 12.24 %, mois 27.91 %, prix 55 JPY, capi 3701644798, PER None, volume x8.18 la normale
-- Double Standard, Inc. (TSE:3925, secteur Technology Services) jour 14.29 %, mois 12.11 %, prix 1416 JPY, capi 16783832005, PER 17.8, volume x8.0 la normale
+- Intelligent Wave Inc. (TSE:4847, secteur Technology Services) jour 37.02 %, mois 133.94 %, prix 3605 JPY, capi 56017911369, PER 52.3, volume x8.65 la normale
+- Chordia Therapeutics Inc. (TSE:190A, secteur Health Technology) jour 12.24 %, mois 27.91 %, prix 55 JPY, capi 3701644798, PER None, volume x8.3 la normale
+- Double Standard, Inc. (TSE:3925, secteur Technology Services) jour 14.61 %, mois 12.43 %, prix 1420 JPY, capi 16783832005, PER 17.9, volume x8.1 la normale
 
 ÉCRAN Inde : plus fortes hausses :
 - Manaksia Limited (NSE:MANAKSIA, secteur Non-Energy Minerals) jour 20.0 %, mois 36.46 %, prix 78.48 INR, capi 4289203372, PER 8.2, volume x5.14 la normale
@@ -294,8 +294,8 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 5.23 %, mois -1.23 %, prix 279.92 USD, capi 3397964531076.4595, PER 14.6, volume x1.12 la normale
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 5.09 %, mois -2.04 %, prix 275.29 USD, capi 3393298010327.5464, PER 14.4, volume x1.39 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour 11.75 %, mois -12.19 %, prix 137.77 USD, capi 3306479967259.51, PER 14.8, volume x1.39 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.32 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 4.27 %, mois -0.17 %, prix 41.5 USD, capi 3228988872772, PER 2.2, volume x4.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 4.99 %, mois 1.11 %, prix 42.08 USD, capi 3228988872772, PER 2.2, volume x6.32 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 2.86 %, mois 10.15 %, prix 55.46 USD, capi 1732901304247, PER 1.9, volume x1.78 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour 7.24 %, mois 18.4 %, prix 859.81 USD, capi 1101360112803.8079, PER 11.6, volume x1.33 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 3.04 %, mois -9.79 %, prix 300.9 USD, capi 799072961122.6914, PER 12.6, volume x1.01 la normale
