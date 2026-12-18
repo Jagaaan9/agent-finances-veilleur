@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 155.07 USD, jour 12.78 %, mois 39.08 %
@@ -12,9 +12,9 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3619.74 , jour 0.1 %, mois 0.64 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.4 USD, jour -14.58 %, mois -28.16 %
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 90.61 USD, jour 1.27 %, mois -2.95 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42947.86 EUR, jour 3.05 %, mois -27.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42789.85 EUR, jour 2.67 %, mois -27.5 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,8 +30,8 @@ POSITIONS ET INDICES :
 - Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 25.55 %, mois 65.34 %, prix 21.18 USD, capi 368583073.05275637, PER None, volume x2.87 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour -83.4 %, mois -53.97 %, prix 0.58 USD, capi 426949759, PER None, volume x7.69 la normale
-- Nanobiotix SA Sponsored ADR (NASDAQ:NBTX, secteur Health Technology) jour -39.12 %, mois -28.34 %, prix 19.7 USD, capi 1595294544.36872, PER None, volume x8.06 la normale
+- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour -83.4 %, mois -53.97 %, prix 0.58 USD, capi 426949759, PER None, volume x7.73 la normale
+- Nanobiotix SA Sponsored ADR (NASDAQ:NBTX, secteur Health Technology) jour -39.12 %, mois -28.34 %, prix 19.7 USD, capi 1595294544.36872, PER None, volume x8.14 la normale
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour -38.39 %, mois -35.38 %, prix 2.52 USD, capi 1501914186.8388002, PER None, volume x9.19 la normale
 - Chaince Digital Holdings Inc. (NASDAQ:CD, secteur Technology Services) jour -24.63 %, mois 0.85 %, prix 3.58 USD, capi 393813601.7389474, PER None, volume x1.19 la normale
 - Indaptus Therapeutics, Inc. (NASDAQ:INDP, secteur Health Technology) jour -24.59 %, mois 26.22 %, prix 4.14 USD, capi 635914675.0163934, PER None, volume x2.2 la normale
@@ -39,7 +39,7 @@ POSITIONS ET INDICES :
 - Curaleaf Holdings, Inc. (OTC:CURLF, secteur Process Industries) jour -22.54 %, mois -37.76 %, prix 4.88 USD, capi 1293062664.237624, PER None, volume x6.42 la normale
 - MMTec, Inc. (NASDAQ:MTC, secteur Technology Services) jour -22.04 %, mois -28.57 %, prix 3.75 USD, capi 373454299.1164242, PER None, volume x8.95 la normale
 - Progress Software Corporation (NASDAQ:PRGS, secteur Technology Services) jour -21.74 %, mois -30.06 %, prix 29.16 USD, capi 1191891364.4347827, PER 13.4, volume x7.92 la normale
-- Trulieve Cannabis Corp. (NYSE:TRLV, secteur Process Industries) jour -19.33 %, mois -11.5 %, prix 8.85 USD, capi 1706403483.719234, PER None, volume x3.41 la normale
+- Trulieve Cannabis Corp. (NYSE:TRLV, secteur Process Industries) jour -19.33 %, mois -11.5 %, prix 8.85 USD, capi 1706403483.719234, PER None, volume x3.42 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
 - Market Technology Acquisition Corporation Units Cons of 1 Sh -A- + 1/2 Red Wt (NASDAQ:MTAKU, secteur Finance) jour 0.3 %, mois 0.4 %, prix 9.99 USD, capi 278635369, PER None, volume x491.22 la normale
@@ -274,7 +274,7 @@ POSITIONS ET INDICES :
 - Sol-Gel Technologies Ltd. (NASDAQ:SLGL, secteur Health Technology) jour 4.24 %, mois 358.67 %, prix 253 USD, capi 828321744.6234344, PER None, volume x2.01 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 12.68 %, mois 227.37 %, prix 3.11 USD, capi 814454310.1992755, PER None, volume x10.86 la normale
 - Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 32.32 %, mois 201.26 %, prix 14.37 USD, capi 351326834.5359116, PER 83.5, volume x0.13 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 12.41 %, mois 188.5 %, prix 3.26 USD, capi 756514992.9655173, PER None, volume x2.01 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour 12.41 %, mois 188.5 %, prix 3.26 USD, capi 756514992.9655173, PER None, volume x2.02 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -1.05 %, mois 173.08 %, prix 2.84 USD, capi 419561152.989547, PER 13.3, volume x0.81 la normale
 - TRex Bio, Inc. (NASDAQ:TRXB, secteur Health Technology) jour 4.59 %, mois 134.37 %, prix 23.46 USD, capi 675381839.3446277, PER None, volume x3.17 la normale
 - Pasqal Holding SA (NASDAQ:PSQL, secteur Electronic Technology) jour 5.86 %, mois 129.41 %, prix 7.41 USD, capi 1573096212.2014287, PER None, volume x8.06 la normale
@@ -458,4 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Wall St rises as megacaps, financials offset Micron warning impact - Tacoma News Tribune
 - [Défense, énergie, matières premières] S&P 500 Sector Outlook 2027: Stay Defensive In Staples And Healthcare, Sell Energy - Seeking Alpha
 - [Défense, énergie, matières premières] Trump admin uses Defense Production Act to expand Delek refinery in Texas - scanx.trade
-- [Anthropic (FR)] IA : Le Financial Times nomme les frères et sœurs Dario et Daniela Amodei Personnalité
+- [Anthropic (FR)] IA : Le Financial Times nomme les frères et sœurs Dario et Daniela Amodei Personnalité de l’année. - Agenzia Nova
+- [Anthropic (FR)] Anthropic A
