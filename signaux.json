@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T20:35:26.145741+00:00",
+ "mis_a_jour": "2026-12-19T20:40:56.441879+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44072.39,
+   "prix": 44044.36,
    "devise": "EUR",
-   "jour_pct": 2.87,
-   "mois_pct": -23.25,
-   "volume": 84.2595247,
-   "volume_relatif": 0.33,
+   "jour_pct": 2.8,
+   "mois_pct": -23.3,
+   "volume": 85.14257638,
+   "volume_relatif": 0.34,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Sanofi, une source d'inspiration pour Novo Nordisk ? - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNVU05SnRmV3RFbF9ycXZnS1VVRHFfSjV3TkxVZ3JXVV9BcUpDeE9fMmxURTVsejRiRnJhYVRIT1E1QUk1UnZkRXdia3o1R1dHZ01OZ2NjSlN5clhvY2hGNkU4djRMQUswWE40MHlEdG1mWERaNzNLdGp3bW03MkNhNDlmbkpBVmI5NjRYQ3hBcnc0SF9yRFNvbjRQNElzYXVOZ3JaV09TWlM4ZFZ6WktBcU93dUFoVk9IdHo0Tl9iLXlQMXdpODNQYVljNVZGUVlFem5qd0p6cVpoODRLYk05R1h2QjhuYXJfSndjbHoydU4xdGpxbjRUYU5PZVFZTHR3NDg0MEt6NzJyMk1MS3VFdG9qMGtUUjV1VWFyc3RaRWFlWVBackVmdXREMWlWZ0ZZ?oc=5",
+   "date": "Sat, 19 Dec 2026 14:19:00 GMT",
+   "vu_le": "2026-12-19T20:40:56.441879+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Moody's abaisse à négative la perspective d'Alstom - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNTUZxU0oxeDBLVHFFU0NqZ05semloelE5elZyV21VQlRxeTJFYWM4Vkl0eUY2eVRNRHVKejRuYmNxREZUREE0VWJoUlBqRWtLUUhrbFNyUmJYNHpZMkRGUGxfQnBGTXl4TTN3YlNJTlpackt0QWh3QUszQklUQ0liUmE4anBSTEdXdkVlcFJiMEY3SHpoU3ZMdEJjVnAzdnJrcV82Wm5DRnE1ckpXSVFVOFkwbzZISFR3WnVHM21rUDFTU1lBOGZEa3JNcmpMSDJ6Q1RsNXpvcVFxRG5ac21RcFJ0bnVXNzNPeGJsMWE2UmJtUm1qM2RDaTdKZU1MeHpvaW5iVXpZLVFxZnZXNGtBdTgtQXJLLTB3SHNyWU9qY1F0NFE1VXBRNFNBcUlDRTdnS0E?oc=5",
+   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
+   "vu_le": "2026-12-19T20:40:56.441879+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "A surprisingly simple way to stop the AI race - Vox",
@@ -6552,21 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1Zab2lkMzNxaEp6MjRwdDBDTGFDbkRmTTV4ZjdpT2tEY2RnUVBDQmtSVjM1Mi10SFl0S2pQOVVWRnB3Sks0a1A1Z1Rwa19kbFhWanBxTEtVY1BpRk5VYk9tRXdCWjliQ2xiX2lUc0hMUjNCU0xFdlVOSlVsVUp0WmVFQU5VLXFkRmlKOWdvREc5T3RjSDVMY0F5Q0U?oc=5",
    "date": "Fri, 18 Dec 2026 14:38:19 GMT",
    "vu_le": "2026-12-19T07:00:40.939764+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazil expects slower soybean area growth of 24% in the next 10 years - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcXJZdXpWdjNzQzF4RjJlNmF1VGJ3cmZUN0R1Y0VvdHVGcG02ZU4tYUpHVXhaSkVDVEktbDZtcDlYSVFIUl84U0Q0M0c4bFZRd1RJc1pjUl9sRUxFUzRST2gtMFRkR19aYTViZnk2aV9nR0FTLUs1Q3FJT1d5S1NYOHRmSy1WMVVhQ0w2bjc5QVVla3A3OTFhdzBPcnFaRFVPN0JJYmt4QUpoYzEtM0FHQVUwemRyMU00X1dzV09R?oc=5",
-   "date": "Fri, 18 Dec 2026 20:07:15 GMT",
-   "vu_le": "2026-12-19T07:00:40.939764+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "IIF's Conditional Tender Offer - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IVTJ0c2dYOUxfa1lrYWpyblF3SGdMY001aXhOSjAxTENGSEpVU2FMdllYYkdBWV94QjJWcnRUYTRkYnFyeGRXdHJ0SnNvUjg5VG80OFI2azg2YVJvWHBqOU1WcVg4OGhyTFlvOVBqU3Zhd2cxUGVkaVlR?oc=5",
-   "date": "Sat, 19 Dec 2026 02:21:43 GMT",
-   "vu_le": "2026-12-19T07:00:40.939764+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
