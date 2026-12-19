@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T15:50:38.251835+00:00",
+ "mis_a_jour": "2026-12-19T16:00:39.804757+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44408.36,
+   "prix": 44281.95,
    "devise": "EUR",
-   "jour_pct": 3.65,
-   "mois_pct": -22.66,
-   "volume": 70.92341878,
+   "jour_pct": 3.36,
+   "mois_pct": -22.88,
+   "volume": 70.96940757,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3519,20 +3533,6 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOHlBV2JtRndyNFFCZFBESFJkX0ZRMEg0dG9WNnJDRnVESk9FVHJZeXBrbUJlOXJyWWZlNTVXS0VzOEg1WUh1eWxCSml5TGoxM2xiTndram9LNVBLa3Y0UUFDeTJhR2RwUDcxdjdqdXhUUzlfMlRXeGtDbDVneGJtd082ZUpJWWJOYUtwdzBucVVOeXlEcWFOWlI4T0txS1ZDSzdfNEpkeDdLMHdDRzFfR09QWTBUd1ZjN1VNME1IaGVBUzNreG1sMQ?oc=5",
+   "date": "Sat, 19 Dec 2026 13:51:09 GMT",
+   "vu_le": "2026-12-19T16:00:39.804757+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "What Moved Markets This Week - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5MR0lzSVVjS1VyWkZKTURzNmQyV2NIVGpXajdscEFWMXFjMWtWSENjTHBjU2lPa0MxNlZDVzBTd2VzdUdhX2U3WFpDdjFzNWdBMFU0OEZiZVFFb3hUVWlHcFN1T2ItdWNRbzZzcTljOVJNQkRRTW50SQ?oc=5",
+   "date": "Sat, 19 Dec 2026 13:24:32 GMT",
+   "vu_le": "2026-12-19T16:00:39.804757+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy - ET Enterprise AI",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQOXJOZ19BSUZuY1FPbzVicnU0bEV5Vm5md01XQ2FncVo2VzJWMlVHYjAxTXczZ0YwdzRfNlBGTDg3aldCWnhwUlNVVHNzR1FqZmhOdGJ6c3NkME9KQ3RjZlZzNm15LVV0ZnZCQkRLRGlKSmZRdlM5b2JLQ1YzX192R3RMZWZwS0xvVnZUYm1icjN3T2xZbE9EUFVfWVQ0OUtmZzRPSmdzSy02Y2Exa09JUUluUnpNRVFOSDFwajI1UVVXZHpabGhidkFjQmNUQ2JQdVZwbVJWQkhtMzQ2X0luWFNyY19nenNXcTVPeW5xRW7SAfYBQVVfeXFMTlpxVFQtNkhabUd2bGM1SGNMcU5MR1UyY1dsdnBXQklTd0Q4Xzh4MlF0a0Q5M1ZJWUQzTEZONFE5ZXNtSXo4Z2pob2FQZHRGa2M3eHlBYW1zd0lOZXJ0cm9jNU5FMEdsSlpuSnJIR0Q1Q2FyTUdZZlZ4QzQxSURucm9OMHYyWFYtQlMwSElVQnJqOUctUm9YSUExVURsNDlVR2JYcUVDeEY3cEhZRGxpdG5PTFhiU2RrZlR0aVVlX01KbElXQmVrejY5bDRJdUdzY3I2NGFmYkJ2dTFYV0N4N1ZzeUxsdTYyQ3p5OGZZcmxCTk1RMG1B?oc=5",
+   "date": "Sat, 19 Dec 2026 14:37:30 GMT",
+   "vu_le": "2026-12-19T16:00:39.804757+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Sprott–Yellow Cake Deal Could Create $10 Billion Uranium Fund - News and Statistics - IndexBox",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVF0cmtxLWFObkJ4SnZubXl6aTZidW52bzhBYjZmUndaaGNBd2xxSFFqajhZZFV4SlVmbUVvd2NRR2llR19BdGtvcUpHTzJway12SnpxN0RGOTNST05DSkFlSEk2bHF4SkE0NzdjYTFGNFZNNWg0bmpHdlY5Um1SNlQ4aHk4cXAzNzNUeFhUNHhBOGs0NVVsZ2VhV2lsVENUbDBmVGIzdVV6UF9pN2c?oc=5",
+   "date": "Fri, 18 Dec 2026 18:52:14 GMT",
+   "vu_le": "2026-12-19T16:00:39.804757+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Air Industries Group names Michael Taglich as Chairman ahead of 2026 meeting - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1RySHZEc2N0U0ZlLUZQcnB4RHpoMEdUQ2FPNmhoS2dWNDNJMDlHOWJsSWhBaXBHaHNEX21RM3p5X1U4V0U5NGtScGFNX3hKQjlUWkJ2MW9uV083bEkzbW42YXdFeFdXTmdSZkNtMGRqVHg1cGh1UDBMUGRZaWNMNDVIUUc1SmtCakd5WklqWXZBNTBIeWZJNkRDbXFNNWktWEFmZ0FWZmlRNG1oajNNNmpFMUFOdUZJZVJJejlfLS1TNVk1UkE?oc=5",
+   "date": "Sat, 19 Dec 2026 00:55:05 GMT",
+   "vu_le": "2026-12-19T16:00:39.804757+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1EtXzlTaXYyZ0JsWlpQYlpKejBvS3lrSXY3QTVoN3NoZHlxSjhsaEp2NG9abE00WHRSSHl1OXhCaTdsTFNMUTlnY0g5b1lrQUpueUFpT3h4cm83eTBwV0xYVkNyMUZleG42VFlMVkdQTkFtd2J0ZllhMUFrelphbmlselRqYk9VR1Vfalo4LVM2YXdnd0Zub1dqM042NlhKOFZYaXU4VHJ2Xzdj?oc=5",
+   "date": "Fri, 18 Dec 2026 16:32:18 GMT",
+   "vu_le": "2026-12-19T16:00:39.804757+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Will Seeker Test Win Change Lockheed Martin Stock Narrative - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeFBJT2pzOXZCMnNBQlB0LW00TFpEVGFrby1yMFpDOFdKNy1CdVBMQmNoWVZmSEJiaFV6czU0N1JkZnZLdFNJNENTQWpuVnNGNFItSGd2VnBXNWtyZVVma0l3NkN0SFZGZnU3eEJka2pEbk13Mzdua2dUVXdONl9SOVBibzUzZHlYSjFrM0YxNHlPdFhKOThPWWdidWo?oc=5",
+   "date": "Sat, 19 Dec 2026 15:09:14 GMT",
+   "vu_le": "2026-12-19T16:00:39.804757+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Oracle founder Larry Ellison told lawmakers that the company inherited flawed project for modernizing the - The Times of India",
@@ -6517,55 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWExGYUNMVXItVVY2SXJLWDJrQ3cwMmVBZGJVSEh0RGVpbDdvR3JZdHJxR2Y5ME90THJNemRMODJVSzZyWnRrbnQ2d0k2S01iakYyUnRqUDJsR29HRUk0R05qYVR4X0ZMRmlxUmhhVG5RTkxUalF0aVZoU0N1YVNIcXlCS1NCLWVWR080YUFRNXVsMnFoams0RHFfdnB2cnJsaWVTanRxWkNheDFJSVZ4NUQ3TUtxdEROQUxialFtdDNOdEwyaFp4clo5a1ZHdnhYLURocWJRRVBuSnc5TlUzSmU3OHlWcHlVenB0QmZXWQ?oc=5",
    "date": "Fri, 18 Dec 2026 22:45:01 GMT",
    "vu_le": "2026-12-18T23:20:39.067364+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 18, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWWk1Znhfdzlta1RYYVlIQzlKeEYyS3FSbVR2bDBwdHNSS3NIb1MtRmFfNWNmYlBiN2tONHMtMGhlMEJIWkt3OFlCUzhuWFR6bjBrVG1Za1YtekRvV09EdDZWZjhaVDJaMVpWWVVlNHNRNTBlRUVBVjFLd3N1RXRMSlh0eEVaVnhPdWlJZ0w4WXloSEN6M3JEWDhGdFIwQ1R5ODY0cEhNOVRkb19qVkE?oc=5",
-   "date": "Fri, 18 Dec 2026 22:06:26 GMT",
-   "vu_le": "2026-12-18T23:20:39.067364+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Cac 40 : Fin de semaine positive pour le CAC 40 qui repasse au-dessus des 8.100 points - BFM Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUm4xVGlncld3Q3Eta1FSU3dVXzBqQ3RIRS1Gd1g2ZnNIbVdyTkVYT01lNHhjdlhSNVZCQl9MZnFHLUp6X2ZQWDZlLXY1RzRRR3RGS1gzdHFETDFtTmVVRmhlRkFadEV4Qmo2ekZyU2wzME1PSkQzQ2xqYXhVMHJIMTFUeDU5MmhZdi1Ua05SVklVYXhoUVpwaGRVX2ZWVkJLQThaOHlCWGdKbFE1Y1R6REx0bHFGMlQ2Wlotc3p2RGFqN182RDdZYTNNNmV1Rmk4WXJlMkpxSGF3cnhxUUZ3TVRlckVOWF84c2c?oc=5",
-   "date": "Fri, 18 Dec 2026 16:59:00 GMT",
-   "vu_le": "2026-12-18T23:10:40.163379+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdy10dF91Tjg1SjFJS21JWEs4Q0JLMVczd0hDYjA2WHAtY01sZTRpWUNuSjZMdVpONl9LaUJmdWNfa0R3TUpLMndqcHN2QW11aFZ2OExsV3VDZVVYT2h5VFZxX1ZhNEFRWnZqZkw2SlFIVllxZl9UckNwN1J0X3FWOGxqOEF5dkMwQ2ZJb1A2MzlXeVZrQmZNNEw5Q3hPWjA?oc=5",
-   "date": "Fri, 18 Dec 2026 12:30:01 GMT",
-   "vu_le": "2026-12-18T23:10:40.163379+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Jim Cramer: AI Suppliers From Chips to Gas Turbines “More Than Quadrupled Their Earnings.” The Selloff Ignores That - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR2FSdVVTZXdpQUNUS0xBb3VZazdmNHZ4cEdtRjV6WS1Vd2FpdmNhODh1VFh6TmYtTjIwLTFHUGhmZ2NkNERiSDFKSTgxZ1prTElFWEZSTy1fWEtnNmd3aWZQbnpQNTUwYTVGcmduM0pOTzhLWXNqX1hqZnV4YmNjZG1KaWF1YkZwQWgwZzdVOGJnOFh0N2NqUg?oc=5",
-   "date": "Fri, 18 Dec 2026 21:36:46 GMT",
-   "vu_le": "2026-12-18T23:10:40.163379+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Melrose Attracts MTU Acquisition Interest Amid Advent and Bain Bid - Global Banking & Finance Review",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2RmT0NZWnJIUzJLMVdBbl92ay1fcFdBRmNEem83dTE1V1V1dU1EWjJyWkZTYkRvTGFMMmR6S2YwdkNUS0ZVQWNZLVQxdkctOVR1dGVTdXlUY01pOVBxMXBrbTcwNy1UMFo5R2p1Y0pzVjRBMFhUdGVXaXpqaS1ici1VSXBwRG8zZlhUZkhwMVloN3I1VzNWa185U21GYmJGN0E?oc=5",
-   "date": "Fri, 18 Dec 2026 16:21:11 GMT",
-   "vu_le": "2026-12-18T23:10:40.163379+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Bitcoin's Recent Price Swings Show About How the Market Is Built - San Angelo Standard Times",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVzk5Z0xKS0FrT1k2Mjl3UGVUc3dCVGRPU0ZCa3QzYWFKdm5ScGFhOURqNTFDM3dlRjNZLUcydEplQUpGVG5FVWtxSVpVZGhybnFma1hFWWZVdXJGVXRkWHJQT2xXSjIycHh2dl9fa2thRGFfVnBrTklMQ0stR1RfV3JQbmdESU90bjR4Wllac3dhT3lqMnhOX1RkaGJIYTdLVW12YjZNeVNmT0h4Ti1aWjZudDF0aUc4YXBxSEZXbUp3WFE1LUhENEFuNXBqeUNhU21JUGJzUEVWMExEa0U2WGM3N2dzT3JFeUE?oc=5",
-   "date": "Fri, 18 Dec 2026 23:06:00 GMT",
-   "vu_le": "2026-12-18T23:10:40.163379+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 18, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY2o2ZnZQSVAtcjR4YWlkNTg0SVJ6Q0p2Mkg4S3E4LS1DNlBGLVViTEZlZ1Z2bGhtM3J5aTBKcS1rVUk0OFI4YjIyckxvd2tBXzRlU0h2ZTZoaTlfVEMxN0ZCRkJ2QWVHWGpJMFlnR0Fiblg1QTZBaG1OWXV1TTVwcEMwbTBCbEYzRV9LalNpTzJJdExxd2M0cHFKM3NOSVZobFZHUUlaZUJxR3VxOGc?oc=5",
-   "date": "Fri, 18 Dec 2026 23:04:36 GMT",
-   "vu_le": "2026-12-18T23:10:40.163379+00:00"
   }
  ],
  "erreurs": []
