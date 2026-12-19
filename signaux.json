@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T14:20:38.802956+00:00",
+ "mis_a_jour": "2026-12-19T14:30:40.986878+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44325.68,
+   "prix": 44286.53,
    "devise": "EUR",
-   "jour_pct": 3.46,
-   "mois_pct": -22.77,
-   "volume": 61.4186428,
+   "jour_pct": 3.37,
+   "mois_pct": -22.88,
+   "volume": 61.90690198,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3497,14 +3497,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3525,14 +3525,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500 prediction: 1941 ghost haunts US Stock Market benchmark index as Wall Street investors hope for Ch - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOd0s5aHA5N1VhcXR4UGhtUlVWX2NYcEFScF83SnEzd29GejJQc0JPN25sWE1idklEUW5mNk9JeUg1a3BjVnhIdGpNZG1JOURjRG9sQUF4aW9BeHVucnVfTHJwVnpTbWJRWkxyQ1ZOUUY1cU5xZzhNTnJIS0xzNzRVTDROZ2p4X3ZRY0YyRWkyUlVzMWZCV3JVT0ZiQjRSbE5EeTZSMDBPQ21XMi1YVEtTVmF1REtYdW1TcHhGWEwzOWpxTHVjNlc0THVPTWdtR2ZPZVNZR25STFFSZ3FUeDBkalQ4VzA2djVVcTdWQjZXLWRadlZ0dlZGQVZFMXpINzV4azZFcG1iaHBCMUpoV2dkQXVlZHM5WTlZX2t2eHVzSDR0d3VOZmprd2ZMOHNqdHI10gG2AkFVX3lxTFBoTHdWeUpDUklWQ2JtbXp4S1dUdXg2a0VIZmVKelpiNDhvWVhCVFYyTFVCUEx0T21qNTl5WS01SUtiZEthRHpzeEJ2cjQ0X0tzMzF3TFhOeEw0SXozQ0h0cmVUb0EzVFFzZmgtR3RnSWFhVTRLWWNpNk5TcnNxQjRUVmFkbEdvaHFmX3hvb2Q3WjhNU2xZMGhXVnpkOExoLTFYSnQ2V3lGZXF4WVFhYUpyVHpVZEpBSzA3SHZiY25SRTkxeGVSLUJWVzZlTjRzMmRsVWlIUUpZNnlTM2hTWTFjUEQ0YnY1V2dmU3JhT0pBdVV6TFZLaEhrU3ZsVzFKYUlNTThqN1RDOUFTcFpNRDNrUE1Udm1oelgtNFhQYXZPbHU2aHlpQnR3YWxBU1NhVGwxWkUtdFE?oc=5",
+   "date": "Sat, 19 Dec 2026 14:13:15 GMT",
+   "vu_le": "2026-12-19T14:30:40.986878+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "An FAA Whistleblower, AI Chips Smuggled to China, Amazon in NYC - NPR",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT3NxdExOTHl5WmVreFQ5cVJPRzVMN0tqMEhMVEhLaTZJWU1MR0hOTktEWUxIUTlMM0tvck03Z21IYktpbUFyNWVYMVZBZVZkUk51YXNJZk1OZnl3QjE5enFLdFk4THAwbkVGeXBWU1VRVlpDazhqQlc4RWhBdVhRTjFXZ2NXbEdIdlNWM1A2T2VxdkdBLUpsM25VSE40RnprWHk1TVhyRUZndw?oc=5",
+   "date": "Sat, 19 Dec 2026 13:50:10 GMT",
+   "vu_le": "2026-12-19T14:30:40.986878+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "TD Cowen’s $1,200 Target Says Micron’s Selloff Went Too Far - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQS1hQ0NuN1BFNmxpVExDWUtfY08wNFl2Y3FTcnRuZUVyZ1lYY3c5TFVVNy1xWDJmZnhmMzhwZGRzMXh2cjFkaXhTS2R6bjlCWFdtV2EtNDlybjFkRmxKZFAzcmxGQWdvZTBEcjJ2X0c5VGNzYkVBa2t3RXVKNW9nZUlkXy1jdmg3?oc=5",
+   "date": "Sat, 19 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-19T14:30:40.986878+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top 20 Shares For Long-Term Investment In India For December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19lTDRSSlBMY0kzOUhFc2JXTGxaaE9FWld6VlNwMVZ6N3BENjZRa1FZdFFJbjdDQ1MwMHZ5eHFheS1abWJBZGRJMFJZM3h5OVNxYW04eE1WUjhLN0VBT0ktMDA1c21NMUc2TkJIb3ZpTUFXOFdYWUlWWDd5QlJtalRacl91WlVDOGgzUkxtUXNzUEd6WVB1NVZsZEtJZnpxZjBKbjBHN1F1ajZ1Sk9EZlpEX0JYYWNi?oc=5",
+   "date": "Sat, 19 Dec 2026 06:51:35 GMT",
+   "vu_le": "2026-12-19T14:30:40.986878+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "If the Market Has Bottomed... Which Stocks Should You Buy? [Weekend Money] - 아시아경제",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vb0pLbF9kN19RYnV5LXBxeFR5dEFqWHgwV2xYRDZ2X1ZRMzVpYmVYaW9ocVcxelNDakkyUnNVaXZEblhSbFhyUWRxaXRoUko5Tm1FdGVicWVGRlluNlZYR0Q1V3Jnd3E1MDR0Z0NnX1JUMkZVcWd5aWtRWQ?oc=5",
+   "date": "Fri, 18 Dec 2026 22:25:00 GMT",
+   "vu_le": "2026-12-19T14:30:40.986878+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzdaVGhWTzdySUcwWHNQV0xKdEViV3ZfYTdfeDYzaTJqRnpWOGl4N0c3LWdSN0xXeWh2TGZrdG8wRkt2WWpabDVUX0VWMl95cHdfdG9YMHAwWVlCUnZEMW1IX3dhSnNubVNHYnBuUklPRHI5ODdDSGxQRDJXYlY3aXlTR3Q4RFNiV0cxTnBUYUs2U0hjUjAzRHNSVlVWSEQz?oc=5",
+   "date": "Sat, 19 Dec 2026 13:20:00 GMT",
+   "vu_le": "2026-12-19T14:30:40.986878+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity's Jurrien Timmer - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRjVEdDJhY1dHOXVwN3dFWTZxZEVmMENMNmNJUmNVV0dFdGl6MU5VTnNoNlNiZ2g3N3FqaF9NY2RaekZldWIydTZaTE82U3ZIbU9uaTBtb1FxRC1jbm5KSVMxZm1YU1d3Z2w2QXVBeXVlT2xLM2lDdWFwWlZVcW81dUZwQUowQ1EyWEFHUmNNMVJwSm10YXNuTnhoZUNHeVI2TXRYb1dkdS0wT29FTXBLd0RLZEdtTVVTdVlQNVZIaFhSSkdfdXhjRVJ0VFFucnZWOGxXQ0xDUlJFZVNFckRDWVkxYk9oZw?oc=5",
+   "date": "Sat, 19 Dec 2026 14:01:00 GMT",
+   "vu_le": "2026-12-19T14:30:40.986878+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "L'Europe entame décembre avec optimisme - Bourse Direct",
@@ -6517,55 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeldJUHg2eDNUTjJZSWN5QjBFM3hYYmFqWFNfdTdhV2NfcWhCSlpkakE5NWFzSWI0Z3NCYkgtZFd1ZkdLQ2I2TDU2dzZHRE0wYUVPODEtMEVIaFNMQVNTYU54ZVFFRmNWS1ZIN014VjNxNU5iMHVOY3IxQkJBYUpmWmlvc1FLUDNET1d4NktuWjVWZw?oc=5",
    "date": "Fri, 18 Dec 2026 19:52:00 GMT",
    "vu_le": "2026-12-18T21:40:40.685439+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "US Blacklists Megaspeed’s Indonesia Affiliate to Widen Crackdown - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWY4VGNWdFUtVW8zVE1BZ1N1MWk3aHAtSFkxcGdkbVBmQzV4d1l3eWN0cWx6ZTNtSUNJQjBxV0JhaVh5QzFqZ29MRjRlR3RJOVlFMmJQWEh3ZUlPRHUyb2oxMS14SFNMTk1ZVXplWnVTZ1VEMHFmX3o1S01UUUJSOGtHMWxiMVFQN2o4WHMtdXBlT000MjdqWnB6Wml6VWFoMTk0UXRfOS1WUUdoUmZaZnNUNGxkUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 19:34:16 GMT",
-   "vu_le": "2026-12-18T21:30:40.903919+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "ImmunityBio Stock Faces Share Count Expansion As Founder Pushes Blockchain Trading - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaV9WT1oyUFZTNmU5bmZsTnppSVVlZ0pfYUp5TTlvN1FXbXFZQnhZRS1UZElyTnBnSWpsaUNXOFZQWXJhY2JlOWJEQ3JlSnJIWlRLZ3I0OWhUUzJCOE9ZZ0lUM0lpSUl1RWg0bjZ6VThIdWFFdXVKeDh6alVtV3hWYS1MNHhiaXBheUNXR1M5Wno5SS11c2Q2NnJfTlZaTmU3RVFDMVFVeXdvYThQWjZKaXhLMkNJUWlzSjJFMThEczNubW9tbEpzdHlleXdJQ2R4bnlDX1k2WFQ4bFZRaWfSAeMBQVVfeXFMUFJ1eHc5c3JOX0FzN2ZUcldieG5zTEQ1dDlaQkd2SEQxQnp2SUpsM0JuZlM2MU95dDlRWFBUY2F4c21RdXkyTllFN21XRndEX1h4YzdDZGVsNTlCN1hNQXhxN0pnb1RVWkF4MHZzZVA4Sy1qQ3ZmRUl5VUE2Z1ZaV1YzQWwwSVp1VjROOTE4akVZNk9SdW9iSElCVkppUGlOd2dVX2VCWnh2bnZFTlgySWlVV3FmUXJlZEVkLTBWbnUwbmxtTk9zRGk2aDJRaW1qQVE3dlpZbTVDVlhaZ3MxYTR5R2s?oc=5",
-   "date": "Fri, 18 Dec 2026 21:11:29 GMT",
-   "vu_le": "2026-12-18T21:30:40.903919+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OVVM4T2NUcXA1MDZwV2hCX1kzd3c2dGZUVlBBNDZfdGdVZXY2NnFNOXRTYXpEWXBZTm13dldsSFhkeksxelFEN1lnQlJabl9x?oc=5",
-   "date": "Fri, 18 Dec 2026 15:23:46 GMT",
-   "vu_le": "2026-12-18T21:20:39.583069+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Wary of Anthropic Stock? Invest in These 4 ETFs Instead - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN1J2Sms4Y0FqS0ZjWklFTEJJandidFVNRWpiZkFmNC1uUGRvVXFLdkJmQlFyazFITHdyYzhicHp6R0U3UzFpR2lSYi1CWTRneXhNSkxETURBX3RwUnhkYmp6QVNvLXFQZ1o2Q0EyYWVPMFIyMkROWjNaYVN5NWQweHc5RFc5UEk?oc=5",
-   "date": "Fri, 18 Dec 2026 12:01:00 GMT",
-   "vu_le": "2026-12-18T21:20:39.583069+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street clôture en hausse malgré le repli de Micron - Le Figaro",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVUNUYWVSTzYtQm9jaGxQMzRzUEdySHJSNXR4bUZIbkFpQWJqbk5rZE44bmVRN05KNlNiS0sweVloeGFrZWNHcl9YMDhuSDZyUGk3RXdKZ19aMzl1ZjRHMXN6bmRMQmN2TlZIZEhsNGxuYW1LQXJyS0dwUjZvd2taU21hMlVmZkIwVVplb2JKWGF2bXpSYkJ3dVZCUllDVG8?oc=5",
-   "date": "Fri, 18 Dec 2026 21:09:27 GMT",
-   "vu_le": "2026-12-18T21:20:39.583069+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Commerce Secretary Lutnick Shifts Blame Over Nvidia AI Chip Sales in Combative Senate Hearing - Chapelboro.com",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQM2NYREV3anZrQUtONThmRFZEYUZnVTlGenROdXN6TEprWWM4UUF3NjJuSkVPeEthak1vemRySmhORldyOEMtclNzbDI3QW9JN29EelpXN0dDdWJPWGJIaFFSb0FSX1RsekZxcEs4UWR2ZmJRa2xJa09abDZMT3dZZG12WlBxNkwyaVNuOWZhQUVjNzg0TkNvUUJ5V3BDLU9XR05zemMyMlZ6djU1enpJTEdaTnZGLWlmQVJqZmJpcE80ZHBzSkE?oc=5",
-   "date": "Fri, 18 Dec 2026 15:23:39 GMT",
-   "vu_le": "2026-12-18T21:20:39.583069+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "CrowdStrike (NASDAQ:CRWD) Stock Surges Nearly 6% as Wells Fargo Names It a Top Cybersecurity Pick for 2027 - Stocks Down Under",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90S3dMaUFyMERZYmRaRFBlcEhldHVzNkM1Q0dfT3BuOG5NN25DZzV4eVFWcnJHYmpzR0RTSXJaNU43MmI4N0RIY2VQa2RQS09NWDJySmZpNUNsWlBiOFlwSWxKdk1oVU1zeDRLanpBeDJWeE1zLUg1VWhISQ?oc=5",
-   "date": "Fri, 18 Dec 2026 21:11:40 GMT",
-   "vu_le": "2026-12-18T21:20:39.583069+00:00"
   }
  ],
  "erreurs": []
