@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44004.15 EUR, jour 2.71 %, mois -23.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44179.76 EUR, jour 3.12 %, mois -23.06 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,8 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] ‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal - Yahoo Finance
+- [Petites valeurs en croissance] Empowering Investor Success - Morningstar
 - [Anthropic] Anthropic Stock Jumps 12%, Breaks $2 Trillion Valuation Ahead of Nasdaq-100 Debut - BigGo Finance
 - [Rachats et fusions] NVIDIA/Run:ai—General Court Confirms Call-In Route for EU Merger Referrals but Finds Italy's Request Too Late - The National Law Review
 - [Rachats et fusions] CONSUMER ADVOCATE GROUPS ASKING STATE OFFICIALS TO STOP MERGER OF GIANT EAGLE, KROGER - WCCS AM1160 & 101.1FM
@@ -470,6 +472,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Rachats et fusions] Intercontinental Exchange Completes Acquisition of MarketAxess, Creating a Premier Fixed Income Marketplace - Quantisnow
 - [Rachats et fusions] SMHI: SEACOR Marine Holdings Inc. filed SEC Form 8-K: Entry into a... - Quantisnow
 - [Défense, énergie, matières premières] If a Bear Market Comes, These Defense Dividend Stocks Are the Safe Place to Be - Yahoo Finance
-- [Crypto] HYPE price on Dec 25, 2026 at 5pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic stock soars as the company closes above a $2 trillion market cap for the first time - Quartz
-- [Marchés mondiaux] US stocks are drifting higher a day aft
+- [Crypto] HYPE price on Dec 25, 2026 at 5pm EST Crypto Prediction Ma

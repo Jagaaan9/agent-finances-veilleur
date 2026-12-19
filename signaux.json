@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T05:40:39.841511+00:00",
+ "mis_a_jour": "2026-12-19T05:50:53.452946+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44004.15,
+   "prix": 44179.76,
    "devise": "EUR",
-   "jour_pct": 2.71,
-   "mois_pct": -23.37,
-   "volume": 31.59463109,
-   "volume_relatif": 0.12,
+   "jour_pct": 3.12,
+   "mois_pct": -23.06,
+   "volume": 31.90620018,
+   "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3768,6 +3768,20 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNanROZnNXMFRYdjE4S0RDaHJya1BEcFZDVE1iYUpzMXBjMmRlX1FFdGZPV3dpN2ZoNUtYWktoOEZRNGFSRHZmamRxT3ItQmNCNWRIeDcxUjZkWDlQdEdSb29tR3AzeHlsUVVSdTd6LWppX1c1czJ2MjJHRENCbXJsenByZXNrX01VMjUxeGZyc1BCZw?oc=5",
+   "date": "Sat, 19 Dec 2026 04:30:00 GMT",
+   "vu_le": "2026-12-19T05:50:53.452946+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Empowering Investor Success - Morningstar",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeVpJOUhHZV9UV2gyTGRxUVV3QVFxTzdPcWVqTV9FOS1NSW9qRzdHaXZPMVQ3Y1hibnk4U294T1BJUkg5dThmUFZaNUpQSjlvcHlzd3BwU2NjZWNiN1JCeWZkSF9NR0FUc0YtaGdEeW91YkY5ZEtwc1Z5QlJiSFlFTDhSWGNKMjdjTXFYQjM0bzZqcjZWVnB4cmFhQ0NVeGZZZmdpbGZ2eDVtSVBTU201REMwT3VUakN2R1NLX1BLY0NjTGxEcTdhcG1xRVNodm13aGJ6LV9OalBXNHJ1dGJBczl4eUZrQzk2VGVHR1QyVQ?oc=5",
+   "date": "Fri, 18 Dec 2026 22:15:01 GMT",
+   "vu_le": "2026-12-19T05:50:53.452946+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Jumps 12%, Breaks $2 Trillion Valuation Ahead of Nasdaq-100 Debut - BigGo Finance",
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQXpnN05zdmJvYVdEMXZDNmlMaVpJVVNJOUt6MWVhVW1SVk80b2duN0taOUxfeVBMQWxqWm50RnVDdDdVN19scm1lVE83anVGOUxXWVdMSVIyM2pBSVdmXzZaMklSTXpXcWNrWkFRQ1JXNlkzdUE?oc=5",
@@ -6552,21 +6566,11 @@
    "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxObzI0Q0ZoaG1mQXJPdXQzUlpnOFBweTJfSDV5Uml5V1ZzeUppRnFRbzhvYlFGQUlGbWg4LUZkQUtndzFGcWM0bFI3NktMZjlrTUc1NVBPMENTSnpvM0MwYmZuUm5oQTZJeTE1WVhKaFRvWDlncE1FMFZXVVd1QV8wYWdBVGxIRzhDQ3Vhb1FKYmtxMmUyZlJ6OG1aQ3VwRzQzbDU1SXFjdDhSc0FZZUNoRTlqQmJaTnRHNFFJNWZuQnN6Y3U2M2dxNFhHNFhLOVF6eGFCWGcyVlVYMHNrR0lwR0ZkOVI0Y2oweFFEdUpfRUw0NHRKS1g3QkNmMkN0bHBMMk5UMFhUblhka2c5bnNIdmNGaDFDV0s2YTZvbFp4Y2Zld0Z0UGVFUDBLSURfMXVHd0RUZ1REOHRLMXN50gHCAkFVX3lxTE4yNU0wT3l0dEx6MXNxa2xDVVMzNE92bEw2clVRSFlramhIUU14UVR4Qmt2em4yaWhPS085NDQ3clM4dGlRaFB6dkNwZkJaWkpHWVFiVzBVTTJzak5QdDZ3NTExeFpQMjZ1ZTJRUFNNN0NRMTNXSno3WFRtZGpWVnEtaU9yaTVTdzN6WGpUZjhIZ3dKSHBnNGRUUmhIVDVpeU9WNDU1cFpIcnk2cEVGVXhxWk53aC1TUFY4UkJmaHZYa2VIWk9sYklya3JhajRLM2YzWF9fbkkxMUd1UlpJWnJsdGphV3R4NWJ0MUdiVEIyRkc0TnVxY2dabFQ2YkpNMHlGLUNLS014TXlWSjlFZndCTDQ1WENEWmFmR1FkNEtOVmtId0Y5aGp2bFVyNDAxRWR4b0NkYzVkU3AxZWs5X1BCVmc?oc=5",
    "date": "Fri, 18 Dec 2026 15:16:11 GMT",
    "vu_le": "2026-12-18T15:30:42.473690+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "F&F Drops TaylorMade Bid, Clearing Way for U.S. Buyer - Seoul Economic Daily",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYU5UNFJSd2ZtZjNWd21YYW9LQjZEZDJhX0JBOS12REF6c21Ga1BnSVpIYXRycWl5QmUyY0xGQUpHU01ORll5cXo2SjNxRWFjdVJYSHFBeEw2Ym1pYlpsUVhwLWwteUhJeHRRYXJZdkNKbFNNT2N4MVp5cEROd3BRVHVWa0NSQmJFOFVacFRoUUxSWDJyNlE0bmN3?oc=5",
-   "date": "Fri, 18 Dec 2026 08:32:40 GMT",
-   "vu_le": "2026-12-18T15:30:42.473690+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Wary of Anthropic Stock? Invest in These 4 ETFs Instead - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQXFaeUNDMzhnMUE1Y1pWOFdoOTJXWlpLdEZiX1ZMckZtMDc5TjlVMFV4T2V3V1RlSW1LdFpfZk1ueDFmTDZ5eXVDVDBJTVB6VDFEQVpvUG8zVS1QUmZyMGtPa3dzeFNQakxYbVV4NGltdndGZjhjT293Sl9zMV9iYWpEVFE4aURDcU91S3NUSS1lSVZSQkdpTzlUUkhxM0NiN1c3OGI5TGY0REFjR1pocVd5VXpvaVFaZWkwMEw2V3BzOHU5TTZCQ3E1am01djJHaDhGRA?oc=5",
-   "date": "Fri, 18 Dec 2026 14:14:30 GMT",
-   "vu_le": "2026-12-18T15:20:41.525373+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ]
 }
