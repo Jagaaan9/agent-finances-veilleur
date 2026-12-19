@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44071.25 EUR, jour 2.87 %, mois -23.25 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44163.6 EUR, jour 3.08 %, mois -23.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3436826538995.5156, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3427050451536.7915, PER 14.7, volume x1.79 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1799082422579, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 1032907009662.7184, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916098043.3633, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Hong Kong Stocks Rise as US Tech Rally Lifts Sentiment; Rayson HI-TECH Shines on Debut - marketscreener.com
+- [Pays émergents] 221 companies in IPO pipeline: Nuvama's Shiv Sehgal on Dalal Street's next big liquidity test - The Economic Times
+- [Pays émergents] Emerging market stocks rise, boosting hopes for year-end rally - The Star
+- [Crypto] HYPE price on Dec 19, 2026 at 2am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin trades above $47k as custody risks reshape crypto market - Investing.com
 - [Anthropic] Anthropic Stock Puts AI Infrastructure Leaders Back In Focus - Webull
 - [Intelligence artificielle] ‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal - Yahoo Finance
 - [Petites valeurs en croissance] Empowering Investor Success - Morningstar
@@ -467,9 +472,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Défense, énergie, matières premières] 'Defense and dividends' the 2027 stock strategy for this market expert - Reuters
 - [Anthropic (FR)] L'action d'Anthropic s'envole, clôturant au-dessus d'une capitalisation boursière de 2 000 milliards de dollars. - fr.qz.com
 - [Rachats et fusions] Jupiter Neurosciences Completes Vibes Therapeutics Acquisition - StockTitan
-- [Rachats et fusions] Imperial Tobacco rebuffs three takeover bids from Altria & Japan Tobacco - CCentral
-- [Rachats et fusions] MTN, IHS extend acquisistion deadline - Africa Business Communities
-- [Rachats et fusions] BMBL: Bumble agrees to be taken private by Ithaca Holdco - Quantisnow
-- [Rachats et fusions] Intercontinental Exchange Completes Acquisition of MarketAxess, Creating a Premier Fixed Income Marketplace - Quantisnow
-- [Rachats et fusions] SMHI: SEACOR Marine Holdings Inc. filed SEC Form 8-K: Entry into a... - Quantisnow
-- [Défense, énergie, matières premières] If a Bear Market Comes, Th
+- [Rachats et fusions] Imperial Tobacco rebuffs three takeover bids from Altri

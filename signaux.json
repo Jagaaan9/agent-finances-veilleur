@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T06:00:42.212413+00:00",
+ "mis_a_jour": "2026-12-19T06:10:38.600181+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44071.25,
+   "prix": 44163.6,
    "devise": "EUR",
-   "jour_pct": 2.87,
-   "mois_pct": -23.25,
-   "volume": 32.01064175,
+   "jour_pct": 3.08,
+   "mois_pct": -23.01,
+   "volume": 32.0329384,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Stocks Rise as US Tech Rally Lifts Sentiment; Rayson HI-TECH Shines on Debut - marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaENKSzFrYWw2TUc5UUxmWG11bW1RRG84aG9OX0YwTmVNN3o3M0Z6ZFNLRndBNHlkbE13NUpwbGM4WWlCNzdWSHNxbm5URFZyMnBRT2FGR3V5cWdZQXBCZWtVU3h6c1lkMktyTmpDNmlBdzNqS29RX0tsUDNRSE56eDlybDA4VlRCcGc4YVd2dTdvMVprZFRGSzExZWgxNm9Fd0tSdEJRYlRYdS1aZ0dmQTlYV2VaVURNOGFmVWZpOVFkV01yaElTWTEwS3Y5Vm05TlNOQw?oc=5",
+   "date": "Fri, 18 Dec 2026 08:30:20 GMT",
+   "vu_le": "2026-12-19T06:10:38.600181+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "221 companies in IPO pipeline: Nuvama's Shiv Sehgal on Dalal Street's next big liquidity test - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNckhLZ3E5UjFDVUF5Z242eVIzakdQa2pIc2MzUEw5cjAzcUpJY216M1dDbUlWbUxtdzR3bklPaWhOdUNxdHZPSi1mVnVZYmZqYWRiYmtqNEdBT242UG56Vld1RXJnU3huS0NjV044LW9hemlCd2ZGRHdTUTlKdFlnUTU5d1o3b2Z6SlQ3QkJYSVE3NkIzeE83MzI1VFI3TmJIQm5tckJuYTdJSXFGdDk0MEtKNTItRnl0MEYyaXFoYktmdlNCQzRqMkZPSldEWGNZcEgtRzJwVkZERXY5R09YZHdVNmxwS2VWRXZEYnMyRzk4MTRsV2gw0gH8AUFVX3lxTE1EZ1JUeXRWQW9mdGp0d3dBY2JmMkhhMDZ5TVVoZWROdEN2VEM0R1luZnJMVnRkMmhZektWZ1RQRmh1NmlvXzNDUXZaRmVWWUhqN2VrelRRb2p5dktKRmx6V0lHN1dZeDlDdTVfMVcxYnhqUTlHY1hzYnJRNHJmSC1uZXl6ZXd6U3V4NG5OQXY2LUU4WGF0bHRqZGJTMG5RRThLai1fcm4wcVkxQ3UydFRIX3BsN2hWS3QyZEYzYTNieXJzQVc5VXV1VmdkcHNFYXg5bURCeDRESS1fRDNBS2RUcnd2N19fenByZkRrYl9XMlY0TnlqdU0zY3V4aA?oc=5",
+   "date": "Sat, 19 Dec 2026 05:54:01 GMT",
+   "vu_le": "2026-12-19T06:10:38.600181+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Emerging market stocks rise, boosting hopes for year-end rally - The Star",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRTRoeGNYZ0gxZkdyZXFQZkRCdnNhamtXbVJjSWtmMjVPMTY1WFBpNzFvLVlhcTB0cTRTLUZ1ak1oQ09qUFNTRE5ETlVKbjl4aEZxUm10R0VTeFNwdlNscHI1VTNPVElEU3dEUUF3d3hVTTJoeE9YQ0xjdG11dS1uYlI0ei12ekRpcmlvcVk1ZlVHLVhLYmo3RWRib094YjRoR1VHeXIwaUFuVGczakNFMHJ5dmo2clJQQ1lvaWdTTnRpZw?oc=5",
+   "date": "Fri, 18 Dec 2026 14:24:00 GMT",
+   "vu_le": "2026-12-19T06:10:38.600181+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 19, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVJuZXFXamZlOC1ORmc1RkwwZnRPdnJadThaY0k1R1FXeTdVVnBuRHlLUGE1b1VTV3BQSWhtX2MxTXpTdmdhZnNqS0VTUFVPYnhXZjU0eHhqc0M5QUNNUTNkOHgzcE5wT09OU3YweUZrRDJxdVl2WFdabm12ZW5vNnd5ZnNXM3VubXVwSWd2QlgtTlNYS1ltWlZpVXFRX3dENnBYTlRPazFZdmVlYmVn?oc=5",
+   "date": "Sat, 19 Dec 2026 06:06:22 GMT",
+   "vu_le": "2026-12-19T06:10:38.600181+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin trades above $47k as custody risks reshape crypto market - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcU9jQXNEY3paNVRZcXhaNkl1b3U2RC0xWW84MUtjUGx1QUc5Z0p6clJuNVN2NXhQbkx3cEF6LVo1aXNiZDh4OWFiaFY5Z2I3TE42Q2gza0g2LW9FWHA3bUJaQ2xXZ0tsaFdqOV91RHBVaGg4LU45bWR3WHlYVExGd0R3bGRUN0t3VDdEdTF6bVVTSHFLQlRfc0Q1UUhRZlBsTHVkWGcxbVlzRVFVdDBaTnEycEJiOGZpZWlDUEpDUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 06:01:57 GMT",
+   "vu_le": "2026-12-19T06:10:38.600181+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Puts AI Infrastructure Leaders Back In Focus - Webull",
@@ -6531,44 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGtxSXRQbE1BelNfSklVT2lPeWRHY1Atb2hvbktEZWI4MjQwSmNxUHVmRjYyYVJzQWx6M0ZNYzFmMHpxM0hjR3R4WTQ2dFNadzItQzhJTGY5NTBlQ0M4YU5zTXlkdFVyWFlzZHpMckpUa1ZmTEtkb0w5akF5YWhtc1RGbGZXN1M0T0FTYURzcHQ?oc=5",
    "date": "Fri, 18 Dec 2026 11:51:12 GMT",
    "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Defense Startup Anduril Is Raising at Over $105 Billion - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDZlSTdIWV9HNF9sazBTcHhrM0k2cFhTQUdqU1NlOVhXWlREOHl1dE1oTklDd0dMYnJMMk05Zkx4Wll2cUVvVE5rTEFJelZhd3M1ZHhGWTZGMGREenhoMjNCVUZTblZia1czX3E0eEF4OFQyMGdaaW9CTW5rNkNtbTAyUklTQl9HZXRKZVpYaGl1bHVvdmx6dWYycVYxcHFsaS1j?oc=5",
-   "date": "Fri, 18 Dec 2026 15:23:04 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Stabilizes as Risk Appetite Improves - Barchart.com",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQlBVLWtFaFc1cWl0MkcwTlMtT0IybjVDWG81OGlXOUhIR0FGWV8teHRraWxkcXNOS2lEdjV0SVJET2szZWU0YTlNbXh1UHByZHlSVGE2bUVPV0g3NDg3cmVJb2I4R0FBYUlxdGpqano0QkV0dEUxUm80WndvUmJaLWdCcVVyU2pOaVhvOUR4SnFuX0E0eDJWWnZn?oc=5",
-   "date": "Fri, 18 Dec 2026 10:53:48 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Kevin O’Leary Says Bitcoin Could ‘Easily’ Fall to $25,000. Today Michael Saylor’s Strategy Is Down 4% as Citi Slashes Its Target to $105 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeU9nZld1UjFwN0owWERmZlc5WHFYZUpHdVJWb0hKVTY1TlU1LXRYc1ZadkVLdENIVlNDWTBEUDh1U3JvYk05N1NEbUlkaUxwaGlqVS1WM2dEVU1mZzVnY0pXc2JmWFRlcmxMMnVkcUVITWNLNnlpWWRzMktSRGpjSXZpLXJBa0tNWUZMRG12RkRQYUxWLWc?oc=5",
-   "date": "Fri, 18 Dec 2026 14:53:13 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique interactif du cours des capital-actions Coinsilium Group Ltd (5CT.HA) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0TExyMDhYd3JQOW1Za3lCM2Rkb3NOUTNjWDZmT3c4eGhid2hfbkpxRjduV0JZb1BlNUJTNllEd25qVXp1OXdSZklXWFVDYXNOOUc1SUh2azBMeEty?oc=5",
-   "date": "Thu, 17 Dec 2026 21:32:59 GMT",
-   "vu_le": "2026-12-18T15:30:42.473690+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Chip stocks' blistering $1.6 trillion rally has a dot-com echo — here's what history says comes next: Chart of the Day - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNX2hRbjJIUGVDTGd5WVhNWE1wWU5nZlNKVFFXbDh5c3BiWDcxZkM0SE1MVXhFLXlDWVVLYWdiaGFqWVZjc0xjUV9meUZOd1R5SWhiMlVhZTBGWmZGZTBzRFZycVlUVmxzMks4Sk9ZNnU0V3VqbEZoYXJDS2JlTW5YbkE2TF9leGc4VExITkoxazdkVGZ0aGs0Z2JnbGdKdGJJX2Exa2dKX25jQTA4UU8tb1JVNEEtU3p1WTFtbWdNTU9TcGZ4U3RRbUNtM3VWV3A3RjMxTl80U1Exa2J5S0dBU0VVZ0FxMkZYNkh3ZjlWUG9Mb21TZUh6ZnZScDdIWGtVUmc?oc=5",
-   "date": "Fri, 18 Dec 2026 15:04:13 GMT",
-   "vu_le": "2026-12-18T15:30:42.473690+00:00"
   }
  ],
  "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
  ]
 }
