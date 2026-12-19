@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T12:00:49.908760+00:00",
+ "mis_a_jour": "2026-12-19T12:10:52.440273+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44195.48,
+   "prix": 44206.83,
    "devise": "EUR",
-   "jour_pct": 3.16,
-   "mois_pct": -23.03,
-   "volume": 50.64729577,
-   "volume_relatif": 0.2,
+   "jour_pct": 3.18,
+   "mois_pct": -23.02,
+   "volume": 52.26454245,
+   "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic referme ses modèles les plus puissants pour asseoir sa domination dans l'IA - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONzNmcms4bXNzeTBtek9NQjRTdVc5Y1NKZzF6RExaU2tkellkVTU5U1RFTUtlanJjS3VxbnRiZWVveXRqUjhJckgzaE4wUEVtODJPc1hQZ3NuYm5KVnBFcUF3bEtqTllBaXZzclVLLWJrNUxUYUNtdWI4a1VsanhFcFIxN2xEclNVdi1xQ0Z1SlRlQWNZMUZHQU5vbUdfNHhuLU5fbmJ0LURZQW5jeG9Bd1pydG93NV94dnhsa3dndDRmVk93M0xIT0FKZWJ5M0lVYjc3aUJmaHdrTEZQNkZOZElJV2g4SWZHMmc?oc=5",
+   "date": "Sat, 19 Dec 2026 10:51:05 GMT",
+   "vu_le": "2026-12-19T12:10:52.440273+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Livret A : pourquoi une remontée du taux se profile début 2027 - 24matins",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWHUwQUhaZG1uNG9mZGhQWjNNMEZSTFdyVFZUZHptYzdwai1DRHZoeF80VVRrVFRaVHFVT1dkUUNmTm83djRhbGlPTWYwOVdyQVkwRmpLYmxQdGdwREhzTklSMmhwSS1URU80aDNqS3NPVmV1UDJXcmE4OW5uQjROZ1BKekJQdThfOG1JV2tTZzdMR3BqY18w?oc=5",
+   "date": "Sat, 19 Dec 2026 12:00:41 GMT",
+   "vu_le": "2026-12-19T12:10:52.440273+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "J-20 designers win Chinese supreme court battle over vertical take-off tech patent - The Star",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVmNOejJycWNmeWNWVmJQUi1kZXZOUjBkNS04LU5rWFo2Vl9xSWl4b1NtdmNGYndFbDBMOVUwdmFseG1PME0xTUEyNzlya3dQYzUzMW9vMW9naXFyNnlaMWlrNUgyc3NuUjlBWi1naE9RTGV3SDhWRW14S1VDYndXM2kwZmVkVm9oRmRsSU40MFFNemI2MjVTekJMSVlnTjlvdmItdTJ2QkdNcFl4X3JmUEpsUlZKVlJxU1RHRWw3SGpQX1NyOGFUeEtZVHEtaHl3YmNVLXBYWVJuQXVad2c?oc=5",
+   "date": "Sat, 19 Dec 2026 10:57:00 GMT",
+   "vu_le": "2026-12-19T12:10:52.440273+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Taiwan's Foxconn helping with a probe into theft of computer chips sold in China - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYVJBRktmWnN2eWl2RVJBeGNLSWFScXBELTVwLU81d2h4czNkOXU2Z3psYmFwQ1pYUGQ1WFdnUXRzZnU3RlJqS1RZSVlucjhlNE91c0JFOVVMQ3Q1d1lxVHFENm9JNjV2NUdLTDRWNXpJbUdNc2JROW52OFd0Q0hTUTVOcnFOSV81SmcwSHBDY09RNV91cEVEVG44OFp3QUg3bUxITDlkUXNuSS1RODc2dURQZHJBVXowdkk1c2tfVWlaQ19RbFg5WHM2NU5nS0lFRmp3cG81UlVjRXBPb0YzNFRJQmEyZk9RZzBOdTljYS1OOGlhRmloZw?oc=5",
+   "date": "Fri, 18 Dec 2026 15:12:29 GMT",
+   "vu_le": "2026-12-19T12:10:52.440273+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Flutterwave Launches in Hong Kong, to Connect Chinese Businesses to Africa - THISDAYLIVE",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPem54by13TE1CN0ZjT1QxTi1yZmZVTGlHUDdaVWg5M2VOVWhXbURNc21JMVViSG9jcDhYLUMwVUMweFVsY3NzeFl6bUZ1Y2h5UDRESUVRU050TTJCSGRrNU9SODhKLWxzQkVaRmFhRWFlUXFzOFJ1dW5vbk8xVVZfYmVBenlOMnVNdkhrajBqcTdCNVJwVFQteGdnT3pIVkMtQk81TkFIc3NOZmJ3SHUzcXc5dw?oc=5",
+   "date": "Sat, 19 Dec 2026 03:16:39 GMT",
+   "vu_le": "2026-12-19T12:10:52.440273+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Indonesia, Japan, Philippines paying price for hawkish Fed turn - Asia Times",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPal95UFVJU1lIanJWWHFrYnJRUnZSczk5cmRSYmcwajB3S1RoSHpqaHNTcks4enRWWE9pWUZaWldrS2NYWlg1TnBNZVZ4ajhaQURBWDJ2UjZqNnAyOHBaUEJBc0VkNmF3QXcwQUZvOF9Wc0ZQUExqMkRvbVpnNWlPNnBTWC1DZG5wZV9HQVFUQnNjWVRWOW1ISElsUQ?oc=5",
+   "date": "Fri, 18 Dec 2026 15:20:19 GMT",
+   "vu_le": "2026-12-19T12:10:52.440273+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYUFVM2RZOVVpN09SVEc1SXZhd1JUUWdYU3ZTbUpaU1BpZVdMU2Y4MlVObEhOVkc4TjJGN3Yza2dPaFVaRVlpYlpCUWgtMFV4b1duSWlKS0RSSkVCM08xaEVSTm43UTJVcTVfdE1KWjFhU0MzUzBoTl9IWTFhZHJOU2NJSS1qcExoMTgwSEVfeldBU1hmOXRzNGlvSUllZkRMdmlla3RfTjg3VTR6bUM3RlVjQ1VMdjFkc3JQQ1FFU29lZDdIOVlVU2VfOUFfNmpaeWg2QV91T05tODczdXhWVjhOcXJJNjlIcmI1UmJGTllYUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-19T12:10:52.440273+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Hausse des taux de la BCE : ce que le nouveau calcul officiel va changer pour votre Livret A et votre épargne dès le 1er février - Bourse Inside",
@@ -6517,62 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkZpWGhjVVY5NVVIei10Mm8xcG1SYUtLYzR4SkwxSnFpbXBYQ09yckRUejRYajJWbEZ5MnJyNkN2VmRkOGZnc2hHZDduLXdMU2t6Y0Ewak9DSEppdXdTcG5vYllTOFJRck5oV2hjNjVzSUdCVTVNM0p3UUdLLVhKNzdkQTgybUFWUGlYM2pXVnNId1RZN3kyOW9lU2ZwQUhhYmRxVg?oc=5",
    "date": "Fri, 18 Dec 2026 18:17:58 GMT",
    "vu_le": "2026-12-18T18:50:40.709395+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street extends rally, Anthropic resets record high - AFR",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObWdKRXo3WUZPYW1MSWNDS2tQcmxqWVA1cUcxOWNjWnZZbElXUjNfUzZ5WUNxa21JMkEwOFZWd2pNMVd4a3VIVXpFeDJCU0phU3BhTVpCdGNBYmlTdlZ1WW9zTnhmV05teEZBMER3d0lxclpTZWhFZjRtUW1FRVVHWW82TjVqcVhIb3lZbFBMX1p6NkhWOFdFamxfZkxPbWFVQkFIcGFDSlNEekRGbXd5LVY3SQ?oc=5",
-   "date": "Fri, 18 Dec 2026 17:38:00 GMT",
-   "vu_le": "2026-12-18T18:40:41.819551+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI Industry Powers Through Nvidia Scandal Even as the Drama Heats Up - Newcomer | Substack",
-   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nOHZsUWZ2RnlZR1RtSUt3WkhZbE8wMmlwUEtKZDFWQnA4R1JKRlEwQW1rWVA3S1QxVUxYRUdMRUJIVTNFVlNnak5OWlhRNDB2eXRLXzVUZ2ZvUzlvWWxZOVA3bllMQmFPa004?oc=5",
-   "date": "Fri, 18 Dec 2026 15:29:54 GMT",
-   "vu_le": "2026-12-18T18:40:41.819551+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Accenture Earnings: Q1 Beat, but Weak Outlook Sends Shares Lower - BBN Times",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxbGxycE5RNGtOdUVLNE12aG9iXzdxcnRTcDJGSUNpZ2NpNzFFSDFJOEFMaG5EYTk3bGlNdnJkalpWc0UwaUN4UGwzUUZwOEpYZjhRbkE4a3Y4a2EzaEMtMVgtcG9DZmMzWU9zT0tyc2hqY3U2T1V2RGZR?oc=5",
-   "date": "Thu, 17 Dec 2026 23:50:39 GMT",
-   "vu_le": "2026-12-18T18:40:41.819551+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Will Loan Automation Gains Change Upstart Stock Narrative - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWxPNHJEOTFLYXR4TnBGS0ZXUUdFaE1fVG4yaGlYWVJmNURhTVNBWW81V2pCeFdDc1RBX1JBLXFaTlZ6aTd2Nmk1cmJScnRtT1Q0NXh5Z2h5cURmcHh2aFJ5NUpMVzFNTEszMVk1cGJPaGFvejFzdWpSbS0yZlpybGpCdGVMTHQzQ3JhUk5zLTd1VDRqckZQYWxteDB2WW9HRVVlNXBJWWZMODhBOWZhTGtUUS1QNV9saXFXNmY2aE9sWXhTRGZWZzBmQVFYWnpOdWtwWkZrZnlUenhtOHhv0gHkAUFVX3lxTFBIc1J0WVNveEVQOVB2TlMwRWFjS3o4YjlDa1NzYk56T0JGRVRFMy05ZkdUT3FDWUJzbTFPYzEzZWgwcFk3YjNyWk8tWUtJX1RkdDBlb0JxNkE1LW9hLWdtOTlsQVFseFNNd0ZkVWRoV1hGOXViZjU0TUhSSy1GSm15RW1ON3dlSWRpLWJLV1NMRUhram9zeWxuWkkwdmtOblhxLTNtcHJfZzNQLWl5R2NCWEVRbk1tOVg5TE9MN3hralFoTFFDWGlmcGNNdm9vNjY3SUVVaUJxNFhaT2Z3N3Rsai1iRA?oc=5",
-   "date": "Fri, 18 Dec 2026 16:12:41 GMT",
-   "vu_le": "2026-12-18T18:40:41.819551+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Tom Lee Says Wall Street’s Buyer Strike Is ‘Largely Over’ As Chip Stocks Post Best 2-Day Rally In 24 Years — Warns Against Playing Defense - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPNU1fR0Y2dDh6NGpmVnNUN1VsVmo2Z2cxSXlDRVRxQ0tkbFhLblN3TlFEb2ZJTXVSeHBQSDdoTnpUTVp1NkdGdG1VWnItZ2pJVU9nd3p1VExTX0JfZHBFbVBSUi1UQnVGeTVRYUU3bFhzcmk5MWdNNjBCTWFLT3JZY25obnNxRXl2R1Q0OVdIWVRWeEhQbGdvWlpaNHpYdWNmczdTY1JrR0RHODlEWjBwckR4WTNLM2tOcXBTbTZENUowbDVfYWg1RGoxdGZ1RnEzTzZNb3pIZGhDd3RweVVqNW5abVNfZUMwTWpWNlFVRWQtTjRmWi1VOUEtdXJ1M0xJb2xpMUxTekRmR2VHbkpnX2FNV3Rrakh0RUQ2UV9FZXQ?oc=5",
-   "date": "Fri, 18 Dec 2026 02:31:00 GMT",
-   "vu_le": "2026-12-18T18:40:41.819551+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic offre 120 000 $ pour tester les idées de son IA - Brief IA",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOVZhbVhZVFNWYlZlZDVOQzNSWlFHX095NFRqeGw5c0owWWhYdVRqY3AxdnFuZ1NGdV9ZSUpLREczUlZVUU1Ra2ltdkpiQkRLZWZsNUlGVlVsRFUwVEpFVk8wbTN6QmFaWmV3MmtLYi1KSk9EVUlESjQ1alpKbWlNcGREdHRMN2N6YUQ0enJINA?oc=5",
-   "date": "Thu, 17 Dec 2026 19:13:07 GMT",
-   "vu_le": "2026-12-18T18:30:39.265571+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks mixed as tech-driven Wall Street rally pauses - France 24",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnRXeThFNmlxM1ptUDU3eVNHc2oya1NGektsVS1hQXBvcXZYSUFuZlNmRHlEcG91cDJVTTk5RGEyZVF0TE1ZYmNha015b2RxckJmUGd4SUxrb2RPWHFRQ2RXME55UXZlUmUxZEpvS1NPQVNwbS1JRmNrcnNtUHpkanRGZDZDVkZCRzZ3cVU0NkJpeWZGNGJkMEdpT2V2aGtod2hORWtR?oc=5",
-   "date": "Fri, 18 Dec 2026 02:45:34 GMT",
-   "vu_le": "2026-12-18T18:30:39.265571+00:00"
   }
  ],
  "erreurs": [
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
   "actu Crypto: HTTP Error 429: Too Many Requests"
  ]
 }
