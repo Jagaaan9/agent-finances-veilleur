@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44008.28 EUR, jour 2.72 %, mois -23.36 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43987.67 EUR, jour 2.67 %, mois -23.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,7 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] AI: Nvidia in DC, OpenAI’s To-Dos, Token Meters & More. AI-RTZ #1305 - AI: Reset to Zero
 - [Anthropic] Anthropic Stock Surge Adds $7.4 Billion to Amodeis’ Holdings on Paper - CEOWORLD magazine
 - [Anthropic] Why is Anthropic stock up today? Shares jumped 12% to a record, topping $2 trillion - Nacionale
 - [Bourse de Paris et Europe] CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama
@@ -471,5 +472,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Crypto] What Bitcoin's Recent Price Swings Show About How the Market Is Built - San Angelo Standard Times
 - [Crypto] SOL price on Dec 18, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] US stocks are drifting higher a day after Wall Street's euphoric rally - The Sun Chronicle
-- [Chine et Asie] Year-End Review | Hong Kong Stocks' Top 10 Gainers Revealed! New Issues Dominate the List, with Sugon Technology Soaring Nearly 13-Fold to Become the Strongest "King of Speculation"; AI-Era Earnings Stocks Attract Capital, Lenovo and GenScript Dou - 富途牛牛
-- [Chine et Asie] Geely Automobile Holdings Limited (0175.HK) stock price, news, quote and history - Yahoo Finance 
+- [Chine et Asie] Year-End Review | Hong Kong Stocks' Top 10 Gainers Revealed! New Issues Dominate the List, with Sugon Technology Soaring Nearly 13-Fold to Become the Strongest "King of Speculation"; AI-Era Earnings Stocks Attract Capital, Lenovo and GenScript Dou - 富途

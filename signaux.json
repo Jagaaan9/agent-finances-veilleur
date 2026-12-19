@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T06:20:41.437898+00:00",
+ "mis_a_jour": "2026-12-19T06:30:40.979224+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44008.28,
+   "prix": 43987.67,
    "devise": "EUR",
-   "jour_pct": 2.72,
-   "mois_pct": -23.36,
-   "volume": 34.12787628,
-   "volume_relatif": 0.13,
+   "jour_pct": 2.67,
+   "mois_pct": -23.4,
+   "volume": 34.55445416,
+   "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3768,6 +3768,13 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI: Nvidia in DC, OpenAI’s To-Dos, Token Meters & More. AI-RTZ #1305 - AI: Reset to Zero",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WM3Jaa0haem51d0JqR1FNVjNmYlRkUDY0cDZ5dkFQZzg1Z3J6NjFMU3JBZWVFTVV6QlFCd05yam04RW11cU03NjVhOVpQN0NfNmEwQl9LV1BVMUVjS3lUOGFYM1RHWVdjVDdONXh4aGNFUkdNZVgzLVU0VVk3Zw?oc=5",
+   "date": "Sat, 19 Dec 2026 06:02:30 GMT",
+   "vu_le": "2026-12-19T06:30:40.979224+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Surge Adds $7.4 Billion to Amodeis’ Holdings on Paper - CEOWORLD magazine",
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUlRaNmVtbVV1akh4YWcyRU5oSWI1RlNRSGlHRTVuMEk1Sk1CU0tTeTdIcEllU3RGdGlRZ1V4Nktvb0NFWEJDWGZWdE4wWi1OWWJkX29mMVFsYjA0NFpQcGFxaXMyTmUwNWNjM1oxa1UwVk1Mc1B4QW8xYzlTaVJpRVRPS0pDOEh0UEhUc0dMZXhXR1RyMEFLNkxpdFdDbmROTHc?oc=5",
@@ -6558,13 +6565,6 @@
    "titre": "Anthropic entre au Nasdaq 100 ce lundi, « une étape importante dans l'histoire de l'investissement dans l'IA - Les Echos",
    "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQX0xQc2p4SHdtbzdBcndJUVlHa1l1X1hrdm1ydHpEcUx5cmxjdVl5TVE3V2FPSFhaRjVySVJvaXVfNjlJRkE1UWZncWRuZjZoM1RBR1cxSTJENW4xdkdiclMtaEFHLWFLX3dIdDFPRHg2UkQtYmVzSHNkMTAxTVh0dldwakFzbnZ6dzlXcFAtYnpDTHlFVWlESEFCX1RNZFZKMFFfR0YtSC05dTdERTlnRTgtRGNVV09jY3V3RUQwWTRTdFNDcURJamVXVnJNd3hwQzI3Z1FJQXM5VFZicnJpRk9ka3pPU1o4WVk5bjhtaGdwSm10Z1ZxVGE4SU00c0VzSUpn?oc=5",
    "date": "Fri, 18 Dec 2026 14:55:15 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic aurait presque doublé sa rémunération au Royaume-Uni - Brief IA",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RHaVlkU2QyTmlIY3lsWFl2QzRwc3FfMUxmTURhcVQzUTRfeEhEOVZOclRxTzBCczk0T0ZhSU9iZGFodlV4cDhaM0oyRUhOUHhDb2FrRDQ3MmM4bE0wQk5FOWVlYkJDdlRMRXNsY2dmSkJnRDI3WW5MTGFGa01HODlqdVJTc29GUW1EWUlzMW1tMWctamlPNA?oc=5",
-   "date": "Fri, 18 Dec 2026 15:09:03 GMT",
    "vu_le": "2026-12-18T15:40:43.217282+00:00"
   }
  ],
