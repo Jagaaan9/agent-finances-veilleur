@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T14:30:40.986878+00:00",
+ "mis_a_jour": "2026-12-19T14:40:40.015771+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44286.53,
+   "prix": 44338.18,
    "devise": "EUR",
-   "jour_pct": 3.37,
-   "mois_pct": -22.88,
-   "volume": 61.90690198,
-   "volume_relatif": 0.24,
+   "jour_pct": 3.49,
+   "mois_pct": -22.79,
+   "volume": 62.81708953,
+   "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE relève ses taux face à un choc énergétique plus durable qu'anticipé - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOX2g0VEJhOW9YS0ZxdUt0N1EyaEVnX1VMZ2hvUU1hSUJfc1JHeHFaQzYwYm16cE1JLU04MTJyUHpzc2VRdDRNZWFYNkNRYkp6RXkwS2hHV3pJMFd5bTFwZkloZXE2QVlZcVBLMDJXRm1rQ2Q4bFNCS3FZS1RlOUdLcThZanZOSGVXcUFxeEN2RWFheTVraWpFczNzcFlKeG5SX3ByWjdhc3drTk1NMHU1cjZMcmFUUGc0RFZfaENyZWVqT2d3a195elpCYU1TZ09wNi1qOG0xdVN0cGRlWTRDZmcwbVZjc3ViMEhoQ05zRy1oMWZuaFB2VzAyMFhybzhPTmFuckZR?oc=5",
+   "date": "Fri, 18 Dec 2026 18:43:00 GMT",
+   "vu_le": "2026-12-19T14:40:40.015771+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Beyond Meat founder Ethan Brown steps down as CEO - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGhMRmRFeW1lSUY5bExNSVZMbFAyMXlNMmpaTDBCaTZsdUlyRExwbEVfSjZPWnNEdjBOZ3VQZEhQNm13VGQwNEItRnZsU3FWWUxURW4tN1pCemlTYTFHU0ZtSVd5MU9NSmRNNEQ0R3F4ODBobDE5TzNCSnJ3MWZBUldJajBqU21DS0huOHRxbDZYT2hIVTJWdUROcWdFR1p5?oc=5",
+   "date": "Fri, 18 Dec 2026 16:17:21 GMT",
+   "vu_le": "2026-12-19T14:40:40.015771+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "European shares gain as investors digest ECB rate decision - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVWZhREVXaGtKZ3FGMllIZ1ZGMzloLWphM1Brc000LVJheFROUjdFTG9RUzBBVnRmdnhiLU95clUwZ0QtR01BTmNVZDdGVjVIRlEyWG10QnFpczRyZWtyMkE0MUlGcDEyMnFPZU9MUENqWjd6RG9zYlJmZjZuU3hnRmxsaWlZVlRPNzJjZ1NLLTRpNmZHeWViOXh6TVRhMG1mVWIyeVRaYUlLR2V5TGVsQlYyR0hOVkw2UzIxc1NOeHJPVG8ya2JIY2taR0tWM1VT0gHWAUFVX3lxTE5QVG9ZWUM5M3BGMW5rUm1NMTR4U1ZGSndZNVpuRlFFRDU0Q1B0Wk1MdktJRW5TemV4RlBiZzBFZHJpOWZPVklTbGswNVVlZG5NdTZ5TUhIdVR2ZDdtdFhmZm92TDcyZjhNWVFjOGd3RF84U3JuaGl0M1pGV3lCM0VNNDVkM0gwaDgwUEtPSnNIRVZRYjExREVFR1F6b1lrU0JrTXpqekNUc0NNbVMwNUFubTdJVHp4WEJuWWQ2NjNVcUNtM21JSk9DVk1xckNtUnRFVDNacWc?oc=5",
+   "date": "Sat, 19 Dec 2026 04:18:43 GMT",
+   "vu_le": "2026-12-19T14:40:40.015771+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVkJ2VEtVdUEtSGdDbVlGZUxGRzh6WDdYSzQyVmk3OEc2ekxQRV9aMkJnUjFZM1A1NUxLZXFMYjlpLVpfaHNOb1U5cFpiNHQ1R3VTTEtTajhzdkVKUWVrWjIzU0NvSnJuZXBzM0hNUGdlTFVzd1IzZFZ3NGZ4UmN4QTFqUVdZaElfOFBJT203S3hiakJobWdCdnBlQUlSZ21JWTF1MEt4WFJwY1p5U3dSZm5LeWpIRy1wUk1XMjVfYUoyUG15TVhnV0Z6YlZ3aWpzRENQZ2VB0gHbAUFVX3lxTE1iNm1PUk1KQVpmRExXVFdzaGUxNmh0Z3pzdGFQd0NRZ1ZaQURHbGV1eEVjV3p6NjNHOHBvRDEzX3R6cGd3RUpBRm1qb2hwLW96UFY5SGRxSnNGbE9WRVVuMnpMU3FOM0ZDUm1ral9SNmktMHNkSmtoQWt0Y1R1M0c3U2dXUjc4MkN1RHV0c0JSSTd5bEd1NmV4SGtoYWdWMVhHT25FRnRBbm0xVTl5OUkyTzZYRGI4ZWlIYl9lS2FJaUg2WmljWW5lcEJzVWphR093LXZkaC1Wa01WSQ?oc=5",
+   "date": "Sat, 19 Dec 2026 04:13:14 GMT",
+   "vu_le": "2026-12-19T14:40:40.015771+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Foreign Investors Shift India Bets to Factories, Hospitals and Quick Commerce - Industry Odisha",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbk8xeVRxc2lIRWxRMlBVVDJpS0w3UkpselBsMGJ6ejR0LW9vV0lGU21ubktGZWgzRDFEMFpHcDh0bThWVnFrVmZ1eFdHYi1VSjZWeW9mcmxDck05Z0NJQThrd0RfOEtYOVV3LURWZ0MzR1JEZVNsZW5xTGV3ZDRGWTI4cU5uZDJCMGpEVXJpcWJQZlY0blpKT3VmeGhiR0Y0aUQ4R1dwWXRQajRPYnVWLWpZaW1RVVU?oc=5",
+   "date": "Sat, 19 Dec 2026 14:00:05 GMT",
+   "vu_le": "2026-12-19T14:40:40.015771+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMGxRWVMzWVlLcTVtREU3bkJTcXQzQWZqTS1pTVc5dDBkR0FUUTBRVkxUa3pENlRkQld1WU1wNVpLVEFBdllmUWdDbGo5R0tZS0x0R3dIeEdBTWpQdi1zLVc1VmFReTc3dE03VW8zYldUem45OW1JMkIyRHFDenZTMVFZRDI1X0hwSmEyOU1OLXJQTno4bGxNT0sxYjNJc01hVWx2MUwwaWpWaUVNQm9MQmVuT2hLVFBnZGNabVZkcXRiVWxNR0E5SG81MUMzY3RtTlp4WWs0d0o5THJxWEdDWi1qLXQ0cENpbkZEaU8tLXljZllEeWtqZWtCbVNnXzlIc2pYY0tPd2o2cnRvd3g0YzZrNjQtVnfSAZwCQVVfeXFMT2ZiUmxWX2wxbl9pUmxWa2dvTXlPYkI2SUZlWVY0OWUzVHBJRkxRQkdBd0FVd0hnSFFyc3lvWkIwRVo5eHhPRi1ZV0NmbTNPb1d4SWR0UHpPV2tjRWtkZDhFOUhBUy1TbTlXQlBEZjNvbURfOWVYeVBMN0g2bHI0V211UW9MdVBIbklLUGc2ZjJwMUFpYmFvYmV1Mm1fWkNMMjg1dkFpM3k3eEZIdUI4eHdqVXpjWkRRVVJKY04zb2s4aWh3M2c1MFY3TGxNRjFzRDF6ZUFzNENvc2VoYU15YTM0Umhpak1ad0dtVVNuc1UydjFqMDhpc0RPdUo5QVB1ZndoVDR5Zy1taWYzSWtwVmNSUWNSZ3dkNzk4QVE?oc=5",
+   "date": "Sat, 19 Dec 2026 11:23:14 GMT",
+   "vu_le": "2026-12-19T14:40:40.015771+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "General Dynamics Corporation (GD) Stock Price and Data - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvcnV6Mjhqa3dzU2pPNmpXV3NzTXdJcEZQXy0tdHEzaGlSTmVDcnVYSS1sdmNuUTNQMlpScUVESU9Ja2MzYlBYYVNZREJCVmx5Q3JCNWlIeEtqRmVYdXFIYTE4ejdrQQ?oc=5",
+   "date": "Sat, 19 Dec 2026 01:13:53 GMT",
+   "vu_le": "2026-12-19T14:40:40.015771+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Will Bitcoin Crash in 2027? What the Data Says. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX05abEtVNThqaHlzM2xLdE0tdnp4Qks4X2FrekFRNmxiSm5nUmhWUkllUHM5d3I3RjFqY0NYUl91bVJLSFlDNE1MQmw1TVVkU3h4cXAwQzdBZGV6YWFYYkZydUpDSVVic2FZdGppWGRJRlNoVHRDMjk1Ym1KRDdKaTJNTXdkUEE4UTdKWDFxRlJ0MnhvWkFWUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 12:20:02 GMT",
+   "vu_le": "2026-12-19T14:40:40.015771+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "S&P 500 prediction: 1941 ghost haunts US Stock Market benchmark index as Wall Street investors hope for Ch - The Economic Times",
@@ -6510,62 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeW5jbkhyTWVCdE9IY1NCWklseHpkQTJmZkFFMW5EQ3BBaWhkd0RTdC1zREhIbVFrVUsxYTZVTHlRRkJ6YkhIWl9PNE9jNTYwelowbE1pTGEzM2NSV2p3eTVGbF84NkY0cVQ5MFcwSmFKU09VWjZDS1JvNGd5clVkV1ItYW5yN0k3SnR2VnI2QlV2S3RMYm03UnR5UTFtTDA1WTFaT0JXenNGNWw3bHlQY1hxZ2dENTRFM0s4emF0cW9neXJqWVJQQVZJZUZkQ3hjeXpBSnFLZ202cUxy0gHiAUFVX3lxTFBmaE9yemNWX2F5Q2JDb1JtUURmaGRFQ2wtU1ZXbTFUb3QxVFdSYzFrWW12N01udlNIdC1NYWZYNTJWM09NaEVCS0dfb3dlN0xHejVoeUtwdXFCSnlzdU5iSG5fTE9feVJrYXU4V19qcXBvQ1V2U1NKeVB1dnhuMnlPc0ROU0RDRzlTYnZyVVdqclF0NVBpMGxMOUlrU2k0Yl9JM3NCX05lSHd6LXgwa3NkbVRQMm56RzByRkttY3lvdkN4R2FZZWphN3RSbTE3MUFMRXRGdmZ4R1A1T1lrbE0zUmc?oc=5",
    "date": "Fri, 18 Dec 2026 09:10:25 GMT",
    "vu_le": "2026-12-18T21:50:41.171092+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Atomberg shares list at 31% premium to IPO price - Entrackr",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVVxY1ZZLUNWU1VFeXZvZWhZZldDLVpHNE5ZOUJNZVowWGFVejFkc3FDTGRfaHNnRWZaZmFUekt4NlJPVzZETHN2TDRRUmYtQVptOVp0NTI4eDdoT2VlaTZoa1N6a3VzR3BaZXZBNUl2R040MVlNX1VhNUJQUmlmVFpkZkVXMHpzSmfSAYoBQVVfeXFMTmVVcWNWWS1DVlNVRXl2b2VoWWZXQy1aRzROWTlCTWVaMFhhVXoxZHNxQ0xkX2hzZ0VmWmZhVHpLeDZST1c2RExzdkw0UVJmLUFabTladDUyOHg3aE9lZWk2aGtTemt1c0dwWmV2QTVJdkdONDFZTV9VYTVCUFJpZlRaZGZFVzB6c0pn?oc=5",
-   "date": "Fri, 18 Dec 2026 05:33:24 GMT",
-   "vu_le": "2026-12-18T21:50:41.171092+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Sillverton Industries and Svantantra Microfin IPOs Day 3: Check subscription status, allotment date and ot - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQa2FieUNUZTRzbVdydGticTZReTM4UGNqLWdiMHlaSV9ER25xUGRHQjl2QmQxVmR0QWxUUVhuNVpGUjl1d29mYlJoMzhEbjdXa2Eya3NuTWNselVVTHJNU1R0TVU5TEh5QzZJdUFia2x5STFCRUVrWGVRZ09NVnNSSUUyUW1IMm9tOExlbUVqNUdVRFJFbEgwZi1QczQtT20tSlBFM1E3MUNCRHpfaG1kWDVzR3ZCMVZOMG5zLVhFUURGVWc5ZDRub2NQSzhGVnE3SGFCWklzZ05KYm5EZDFpZy13cUY0c2VXaEhMZ0pQYVpPaC1Zd0hLVnJiVExLZWVKb2ctQkdDX1JNV1JjMGJxOURSNUl6UdIBmwJBVV95cUxPdGlqdlVqYklqY0FHSUdOWnI0WlRGa05jRTBCM2VSLVk0Z2UzcHltakJ0QkNlOE11VlBrS1RGX3JNeEJCem41Rnp3TnZEa2ZiOXVTOV9lLXE2R3NUQmxmcDFfQkI0S3l6dlEyVWpydWJJWXlQY0NrbkZCREduR095OWdjTGF4ek1aam9oSFQ0UG5DU1BIaHg1cUYteGY4WGlVWGNkeW1FWmFSVzlDYll6OXdzOGtvcE1MWEotd1NzTjNpb2plNk1OMzgtay12V3hDcS15V0tka0h2WTMyamFMMjVXb0RVYWxqYmlnWjlfUGwwMzk4QVBTQ3F3RC16SjZ3TFFQci04cVZGdnFKenBWcVhPNWlMZXpTTTFj?oc=5",
-   "date": "Fri, 18 Dec 2026 14:13:10 GMT",
-   "vu_le": "2026-12-18T21:50:41.171092+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wall Street rises as megacaps, financials offset Micron warning impact - The Detroit News",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeUpTSjVZNzZIbGkzTFdVbzVlSkRzZzhEQUgyM3hxWFdGOHpMWTJuNFRybDR5UmhQVVhuVUJvZ0F5TFJyS0U0ZlBTc2dNQS1FajBIQkhzeEsxMmtHUUlrbERjanlPNW9zYnhIUjBIbEpGMnFzWFpMNXpNbm15d2lQTlpMRjhTYWpBaFhPZWxER2F0X0JoUUxPeGpXZHJwSl82UjlvYW11WXg3VWJMcmlWcHdWdEZ6VXhiTXpSVl9uUUNRZi1DOWJGNEN3TjZnWElkTnc?oc=5",
-   "date": "Fri, 18 Dec 2026 16:13:00 GMT",
-   "vu_le": "2026-12-18T21:50:41.171092+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Defense And Aerospace Stocks To Watch And Industry News - Investor's Business Daily",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORjd0emVpMjhDLXNuUjJCZzZ0eXM4NjhrZjNrdTVZTU9yTjBBUHdKQi1tNFYzbFBjMEZvdmdfZ2tyTHM2bHBMRWNmeUFlNnY4a1pnWXozYTVyRFVZOGpNYm1WM0NuWmN4ZUZlbTVKcnZmTDJBcUYwV1ZORmdUZnkxVGE2UFA0d3BkemdKak13bVk?oc=5",
-   "date": "Fri, 18 Dec 2026 17:16:00 GMT",
-   "vu_le": "2026-12-18T21:50:41.171092+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Rally: Dow, S&P 500 and Nasdaq Surge - Eurasia Business News",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSDcyeng1VWl6S0MzRWpvU1M1NEJsMkNjODBFdkxUY3J3Wml2QWdxVXdoN2R1VmVOeDFyd0xwdHBzWVNqMU5selVpb1BnNnh5TE0zc2VTVHJSRFhhZmdBUWVzSnFSaTZJVVZuNjVocEVDN3pSUlhKRFYxb1ZleUMxWEZ0QmhweEt5M2l6dXlFakVuVWM2Ul8tWTVjS1VwUFFGeXNmdlowYzlScWRKSkNaR2NKNmU0WU1zUjd3MzJNbjVFRDA1X2lWVWJyMHAtUFRISXJOb1ZNeWh6TWQzLXc?oc=5",
-   "date": "Fri, 18 Dec 2026 21:37:15 GMT",
-   "vu_le": "2026-12-18T21:40:40.685439+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Opinion | China isn’t losing the investment race – it’s running a different one - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUFjeks3M2NXVjRiU2R6VlNSalFqaXZxTVJRRXo5UFdvX1ZCcUxkUDQzd0hDX21xWE83X3pPU1ZfTUh1TXRLaEd5TW41TmVPMGxyRVBkT1VwbXc0Z0tzRTNnWWZMRGNaYVJwdzFpTFdUYnBoWkdaNTUyOEJSYVlDTkV4aUZVYkx3LWdMUmNwMmVYOFlpN0FhODF1YzVDa3RlUlNnNWNEc2JvNkMzdnpwaDNGcHB4ZDFLdmc?oc=5",
-   "date": "Fri, 18 Dec 2026 21:30:08 GMT",
-   "vu_le": "2026-12-18T21:40:40.685439+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why Securing AI Chips Requires Knowing the End User - The National Interest",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPakQxemV2YmNOZDB3NlNUaHZRaTZnQkg3d3lVaFJOeDlxRC10N3hFQWk0TmJqLXpRaXZiTmUwbVdsaFJnOWpyeHpob3c2bHczWW0yWFRRQU8tNTNaWGZWdXFJM3hXSTF4ZHVXLTFmbW5meVZoZmY0ZVR4Y3hZaWJmejBFWE55MWtGU3A5MW9kcEVqTTRLWmRNdUpB?oc=5",
-   "date": "Fri, 18 Dec 2026 20:12:37 GMT",
-   "vu_le": "2026-12-18T21:40:40.685439+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Stocks Settle Sharply Higher as Chipmakers Soar on AI Optimism - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeldJUHg2eDNUTjJZSWN5QjBFM3hYYmFqWFNfdTdhV2NfcWhCSlpkakE5NWFzSWI0Z3NCYkgtZFd1ZkdLQ2I2TDU2dzZHRE0wYUVPODEtMEVIaFNMQVNTYU54ZVFFRmNWS1ZIN014VjNxNU5iMHVOY3IxQkJBYUpmWmlvc1FLUDNET1d4NktuWjVWZw?oc=5",
-   "date": "Fri, 18 Dec 2026 19:52:00 GMT",
-   "vu_le": "2026-12-18T21:40:40.685439+00:00"
   }
  ],
  "erreurs": []
