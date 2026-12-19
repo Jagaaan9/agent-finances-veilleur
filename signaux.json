@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T13:00:39.956534+00:00",
+ "mis_a_jour": "2026-12-19T13:10:38.819073+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44230.64,
+   "prix": 44313.76,
    "devise": "EUR",
-   "jour_pct": 3.24,
-   "mois_pct": -22.97,
-   "volume": 54.0209692,
-   "volume_relatif": 0.21,
+   "jour_pct": 3.43,
+   "mois_pct": -22.83,
+   "volume": 55.10762536,
+   "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "Glenmark Q2FY27 Results: Transcript uploaded after audio release - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUlybzNiVHlybUhhclN4WGluVDhQdXoyNE1XRU5lb0p4a1c5STJ3bHFtS040dnhhc3ZYdzlqLUhRcEhYSElNSGdvdnlMbGIyYVQ0YWphSUJCQ2s1ZW52MHdTQjBqX1ozRFdLTDJUaWhqNEwzX0hNN0VnYkZZOWZuX2E1d0lpamwzNHpxNld1MkZVS1FSWkZ2RnlVbFZNU19teG5SV0czakJSSlczeEZGRldmeE0?oc=5",
+   "date": "Fri, 18 Dec 2026 18:37:31 GMT",
+   "vu_le": "2026-12-19T13:10:38.819073+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "47 Best Hotel Stocks To Watch In India For December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ic3FzeFQyaEpjMXNXdENnNzR3SU5YdE8xTDR5RjZMVXJHTEhidkpKUGZ2NXhVNWplVVFuZDFZN0tZLWw0MzZGY05QQ1ByYzFDTFlMQTZWeUcxd2tmeURFeWdtc2hYbXZIVW9CWA?oc=5",
+   "date": "Sat, 19 Dec 2026 06:51:39 GMT",
+   "vu_le": "2026-12-19T13:10:38.819073+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Retirees Who Want Dividends Backed by Federal Contracts Should Look at These Stocks for 2027 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZTRNVXJDQVlKcTRuenhQeHRBT1RZZnN3TU5lSEtidUNIVlZrOWFXQmF6d0RhT0plUlJVRkFDSFJRUVlNZGY5WlNUZW9NNEdsN1N1S1NNYnFreDEtUklCVTFoSkxlLVZLTWdaMk02akQ5cDFPWS02VXE1NldoS04yeE9KQWxjUWVzWVpkSEs1ZFhFU2NfX3JJTjg2VE4tYTRibEFMT2RsSlZLQTRlVzhCdHJZXzA3WFBPNUowSDY0OTRwZGxDdzVYTHNBUVRHbDgwRmc?oc=5",
+   "date": "Sat, 19 Dec 2026 13:07:00 GMT",
+   "vu_le": "2026-12-19T13:10:38.819073+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Update: Wall Street Notches Weekly Gains as Rally Extends to Third Day - Moomoo",
@@ -6545,28 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93R294eTlMNnN0akVmX1pBQnViandRNHdPUzhvZ2hBdXR4T0ZRa2FaRjNMRV93anVXcTR3TTV3VGU5OTNaNG1RanFfd1kyUVBVTUlyeldCN3NOU295MlE?oc=5",
    "date": "Thu, 17 Dec 2026 21:28:08 GMT",
    "vu_le": "2026-12-18T19:40:42.859630+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wall St rises as megacaps, financials offset Micron warning impact - Merced Sun-Star",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd2xqWUtUR1FDTVhrNjJQVmRNQkl3aElWUnhKc3ZUR0FmQjRtdnBOVXJ4Nlh6Wm1HN3BFVmVaZ242a05fT3d0MHRsSUptYWhQYUNNczhRQS05emZmOENsU2ZXdEdUOHFEemdnc2QzRDdXV2R6cVdWYlo3SG9Vbm5FNmJwZmk?oc=5",
-   "date": "Fri, 18 Dec 2026 10:54:00 GMT",
-   "vu_le": "2026-12-18T19:40:42.859630+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wall Street Rose, But Micron’s Warning Hit Chip Stocks - Finimize",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMk1zYzc5a0FVQ2xwR0VwYUpsZ0xKMHlvTGNGXzJzMHV1ZTEySU95eGdySlYxTElVTWtDZTZNZk5waHNRdk1kNnktMzZfY0JvS0JIV3cyc3JwV0x5WlNRU05hRGZicTFaREVtMEdSeGM0cHJUaVRTUURoQUhmOEVJeVZyVERva1Y4?oc=5",
-   "date": "Fri, 18 Dec 2026 19:06:06 GMT",
-   "vu_le": "2026-12-18T19:40:42.859630+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Coherent (COHR) Stock Could Be Pricey On Fresh AI Data Center Deal News - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdzBYc1RYcndNQURDeDJPaHFKV1RoYnRIamNzMnAwSms5cWRQTngtbE5uanRzYW5GRHBZR3lfZG45cU96U1UwVWZfUGo4QVotUThPMFdTYVRmVHlmLXBMOUs5T0tyYk9JdUJrZ09hTUxtT1RwdUMyd3RyRDRLT2lsMEwwOHloQnNuVXVTalROdHUyQTZnTk9BT0p2YThkMW04OVE0b0NBOHJFWkRoeEEtSTNoOV9CVUJiTndjatIBwgFBVV95cUxPZ3plckpIRDFLR0ZNNzhWWlNLTzFvOWxyajh0N2tHVUF2MWwzemZDb0VfcEtWbDY2UVNTdmc0Sy1sZmtESzFjVy1Da3RlVHY1eklZam5TNF9RZDVQU1NRdUJtemM2NlI3Sy0zOUpnMkpBNjRydlFmcTdCbWFvR2ZvNkppdTdVT2hIR29rXzhrWFJQLXJlOHhTTEMxLXMxN0QyTzd3a0Q0X3ZFclVxemRXb0Z4OXA4a1BCRTlNSFZGc3hxUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 19:14:31 GMT",
-   "vu_le": "2026-12-18T19:40:42.859630+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
