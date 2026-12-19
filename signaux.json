@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T20:30:38.442632+00:00",
+ "mis_a_jour": "2026-12-19T20:35:26.145741+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44024.91,
+   "prix": 44072.39,
    "devise": "EUR",
-   "jour_pct": 2.76,
-   "mois_pct": -23.33,
-   "volume": 83.84974177,
+   "jour_pct": 2.87,
+   "mois_pct": -23.25,
+   "volume": 84.2595247,
    "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "A surprisingly simple way to stop the AI race - Vox",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVjBkLVJGdnVUa214QmhRVHBYTUxXZmprcnlGSFlDOFdXd3JrcXIxS1FuVVA5dEZHcUFmNVRGQ1lsNWh3bnNFQzB6MFJGRXZUWWxCWDZxTlZ3X0NlU0kzSm5meFRZdWp6Sm5uWGZlSW82M3VBcm92T2IwdDNONVFULVBqMC1ybldZ?oc=5",
+   "date": "Sat, 19 Dec 2026 12:40:00 GMT",
+   "vu_le": "2026-12-19T20:35:26.145741+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Cleveland Cliffs (CLF) Undervalued After A 43% Fall? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc1BtRzFaY1pQODZ2bTdfckxHVDBKTkhaLXFvRDhmZnNpQ1pfaGFEMWE5RXZwY3lwWG9tel9hWFdGSkNDZWo5ZUlQaHlDZGJzYW9PZnllampFODZjandKYklYMDQ5bEhBZ0lyMzhzbERfMm8zRDRWSVhjWVJsLVRwN0U5TWZDZmtXby1MemZNcHBmSXlhTUtJMGNiWmxwbkd4cWoxVzQ3ZzdJMFJKZG5yTURldEhhanY4TUZVcHZWM3VvZ9IBxwFBVV95cUxPNzRBaDJhejNsNXV5RTVhRl9KODQzczlIcFFhYlhaS3E3c1M0R2JUZ0R5Tk8tM1hyb3g3dDdQSE9LYmtkUzY2Y2FkQmE4NEFSejZxdjZOV09RamYySl9WdXRyYUhzQUJ6cDRUMzJXaTljbjY5WUtWalFTVWt3YldjTmdBdTIyaDhMNV81N0llSVU5YzE2SGxHQldvWC1PeEZ6aVR2V1lMMjNJZWJXckVMVVYyaDFHMFNUUlVSVmpsSF8tUDFFeW1V?oc=5",
+   "date": "Sat, 19 Dec 2026 20:09:17 GMT",
+   "vu_le": "2026-12-19T20:35:26.145741+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "How much is Dario Amodei worth now? About $36.8 billion after Anthropic's record close - Nacionale",
@@ -6552,20 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IVTJ0c2dYOUxfa1lrYWpyblF3SGdMY001aXhOSjAxTENGSEpVU2FMdllYYkdBWV94QjJWcnRUYTRkYnFyeGRXdHJ0SnNvUjg5VG80OFI2azg2YVJvWHBqOU1WcVg4OGhyTFlvOVBqU3Zhd2cxUGVkaVlR?oc=5",
    "date": "Sat, 19 Dec 2026 02:21:43 GMT",
    "vu_le": "2026-12-19T07:00:40.939764+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 18, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmpreXdRTUd2NVhRUkdNM0JkcC11Q1VCa1EyRDdnNWhlYkFxUWxJdWZCNXo1ZTRHZm02Vld6YzZkdVZMZmFaVmlPd3NTR1RqUExxS3U0NENoNTh5STBtWi01M0tyNHlCUXNjTkpsT2VCZkZTZVBiTDF2Tm9TUng2Vk5tVTVNSUtuUzA0Z1k4azBfT2xyTXpXTEVTalc0a3d5alktZnJSTmxIN1Ixa29heg?oc=5",
-   "date": "Sat, 19 Dec 2026 02:07:01 GMT",
-   "vu_le": "2026-12-19T07:00:40.939764+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic mobilise 100 M$ pour faire tester ses découvertes scientifiques par des chercheurs - Hespress Français - Actualités du Maroc",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ2FHNDcwQkdhOWc5d2NNMlhyR0l2UHJ6VnVMSjcteWFJNDFLeUZNRFkwalhFcVFmbENybEJpeTJFMTNxU2M2Ymd5UUJISTc2Zi1KQXZsenhfUHRWeDQ2Zk9BeUJhMm4tMWNRaGhHTDlmMjZHQjdDSGhuYVJzcmR6YlJ2RTZjLXY3cWFGYmt0Rl9fcXFLWGk2bFp1SFpVOUdLM2RyQW04enRkbTgtbjRyekxEWXBwTEVLX3pyd1k4TzJxZ1h6bmc?oc=5",
-   "date": "Sat, 19 Dec 2026 03:22:00 GMT",
-   "vu_le": "2026-12-19T06:50:39.474978+00:00"
   }
  ],
  "erreurs": []
