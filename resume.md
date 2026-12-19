@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44156.95 EUR, jour 3.07 %, mois -23.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44201.92 EUR, jour 3.17 %, mois -23.02 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3436826538995.5156, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3427050451536.7915, PER 14.7, volume x1.79 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1799082422579, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726391819.4818, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916098043.3633, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] CAC 40 : une année pour rien - Le Revenu
+- [Chine et Asie] Hong Kong Stock Brokerage Ratings for Year-End Released: China Securities Backs HSBC Holdings, Target Prices Issued Across the Board - BigGo Finance
+- [Pays émergents] Invesco India - Invesco Global Consumer Trends Fund of Fund - Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times
+- [Défense, énergie, matières premières] Peter Thiel's AI Bet Signals Shift for Software Stocks - TradingView
 - [Petites valeurs en croissance] Lattice Semiconductor (LSCC) Stock Looks Overvalued On Current Sales - Simply Wall St
 - [Pays émergents] ETMarkets Smart Talk| NRIs can tap India's corporate bonds for 8-9% yields, but currency risk remains key: - The Economic Times
 - [Défense, énergie, matières premières] No More New Wars (Except With Cuba) (CAC:IND) - Seeking Alpha
@@ -471,8 +475,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Intelligence artificielle] U.S. Blacklists Megaspeed Unit as Chip Crackdown Expands. What It Means for Nvidia. - Barron's
 - [Rachats et fusions] Research Solutions Signs $3.25-a-Share Cash Merger Deal | RSSS SEC Filing - Form PREM14A - StockTitan
 - [Crypto] XRP price at Dec 18, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] S&P 500 - Les actions à suivre vendredi : Micron, Anthropic, Qualcomm, Nvidia, Sandisk, Novo Nordisk, Nike - Zonebourse Suisse
-- [Intelligence artificielle] Nvidia is making AI cloud providers police their customers’ customers, documents show - CNBC
-- [Rachats et fusions] Brink’s to sell UK unit ahead of NCR Atleos deal - grafa.com
-- [Crypto] Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline. - Nasdaq
-- [Crypto] Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett - The Motl
+- [Anthrop

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T07:30:40.612087+00:00",
+ "mis_a_jour": "2026-12-19T07:40:40.976328+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44156.95,
+   "prix": 44201.92,
    "devise": "EUR",
-   "jour_pct": 3.07,
-   "mois_pct": -23.1,
-   "volume": 36.35093075,
-   "volume_relatif": 0.14,
+   "jour_pct": 3.17,
+   "mois_pct": -23.02,
+   "volume": 37.55306164,
+   "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40 : une année pour rien - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2gzMmZ4elBleV9HMnFjQndpYXc1a2RaN0NsRmhITEVUMmx3RFBMVVE4NkpJeDNxN0FndS1vZG1KUWljTnpBZjBfeVh3R0Izb1JoSV91bjNLNG9lR05XQlRjaFJpVGNmX3FoN0NPV0lKdlFHaDk3VEdnbTlQSk5fVnpLWnlTdw?oc=5",
+   "date": "Sat, 19 Dec 2026 07:19:00 GMT",
+   "vu_le": "2026-12-19T07:40:40.976328+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Stock Brokerage Ratings for Year-End Released: China Securities Backs HSBC Holdings, Target Prices Issued Across the Board - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TSF81bFFmYkhCUmFHZjhnTmx2OHgxS2QySFlMREx1c0VHSmVkV2U4b3BSYmJ0eVVGdV80SlM0OUpEX2VzaXZkSGpoSjdac0ppZnd2QkYzeDFvMW5JdlhVMVh6Q3N4YXpVaHlEZHNMWm9IbXFjeXc?oc=5",
+   "date": "Fri, 18 Dec 2026 07:55:00 GMT",
+   "vu_le": "2026-12-19T07:40:40.976328+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Invesco India - Invesco Global Consumer Trends Fund of Fund - Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOOGdyelc3RWdXeXNyNmlobnh5VXV0VUJsdjJnaUFybF9sa3JIZG5IUlJwV1lOUGZscnJuYUswVlcxX2Z2VzI4MHltNW1HUjlwSzlZOGJOZi1TTmx5YzJLcndoOTZ1ZXJwa1lKbGlibWFGdkhZYml3OEx3b2ZkRjNTYWgtN0pEU0VCenRpMEpOMER0WlpDT3lRMUFRa2xUV1Z4M2RONkdCMGJDUzBVWnFGWTlsT3l5TFRGM2NWTmxQMU9FVHk1ZHppRGJtQW5lMk12czdCTWVTSEx4d1pNVGJVdFdWUVE2N0NOdHBxVVlhUzZ1cFQ3VUM0bEh2MGg2VEtxcFpvb2dZZXRFRTVKcHNnaG1SR3UzZnBQRkRsZ0FZNTRyX3VqNE1GdkhTcDZZR2ljcWphQ1kyVkFOMHdfRlZuaUVJN1VMYjI5bzA2NUZfc19vM09xVFJlT0NEY1ZtZWhqV01oT1FrWQ?oc=5",
+   "date": "Sat, 19 Dec 2026 06:33:28 GMT",
+   "vu_le": "2026-12-19T07:40:40.976328+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Peter Thiel's AI Bet Signals Shift for Software Stocks - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSTc4Rk05eVdRZlgyQUN3Z25XUkQ0UUFzQWNOanpsVXFnSU1pLUJES0QzOFd2VUpGNm5pNndaRkktTF9lb0wzTUVZQUV6Ni1sTTVueHB4VkVxcENkY1M3V2l5bHRRcnJFUEFwOGdRZjlGNWNCYkZsZHN5UTBqMWM5bEloYXpDRHlqVFZHRkQ5UjdwSDZJblhiRy1YZnNnZnlBeTNwT1FCZGFScUhUa1JEbGNVVVY?oc=5",
+   "date": "Fri, 18 Dec 2026 13:22:11 GMT",
+   "vu_le": "2026-12-19T07:40:40.976328+00:00"
+  },
   {
    "sujet": "Petites valeurs en croissance",
    "titre": "Lattice Semiconductor (LSCC) Stock Looks Overvalued On Current Sales - Simply Wall St",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNako0Y2gxR203ZUpSOUJobzlrMGhicFRJcU1DRXR0X0hJRXdXaWNXTGdENDVBTTREU3NCTk9NTGRSenQ4RWhSa0c5X05nTmo0cFNZdEFUM09NUUVVMmxVdEpZOTZQMGFwVVI5N3Q3dWZyaGxoOTBIbzZGVk1PTzBBc0tYdGwydl80eHQyazNibUVGRG5jZnVBODFOak1HYWJVMGVuYlg1VU5iQjVNLURUM0JCNFh0Z3FuQlRsX0FrLTdqeFlvZVE?oc=5",
    "date": "Thu, 17 Dec 2026 23:02:02 GMT",
    "vu_le": "2026-12-18T16:00:41.963440+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Carnival (CCL): Q4 adj. EPS $0.24 beat September guidance by 20%... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcXhYYUwzTlRRMjdzSk9mQm0xbGVlaFJkTEJrR3dIaGRyRXdhVE1SZktGaUFGbG9WclB3YUt2SktLTzlvRkY1UmgzUGFQYmJRYXhVUGhTU280QXFDQlBZME04MHNkamdXcEtOUHhGcWFFRjlGN25yV0gtOGx1MUl3U1BTcjNkRTBlUl9QS3lPdHJqRUZhMWVMV0JDYnl1aHg3a1pOY1lXbw?oc=5",
-   "date": "Fri, 18 Dec 2026 14:20:57 GMT",
-   "vu_le": "2026-12-18T16:00:41.963440+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Micron Beats Earnings Estimates as Revenue More Than Quadruples, but Shares Fall - Binance",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85Ukh4VWkzZm5WT0Y0Z0UxVFZ6em9jZGpyUFlJcXVRVEFHOGR6OVJUaFcyR0tOclgxWWUyeHl2NWt6TTR5ZDlLWF9oWU1SYkxnQWlBeXpGSjhmQXUzSzQ4WTVncXQ?oc=5",
-   "date": "Fri, 18 Dec 2026 03:52:39 GMT",
-   "vu_le": "2026-12-18T16:00:41.963440+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2NhdnlwN2VxalVOQVozaFRsTkRkaWRWeHlib3J4UGFVUXNwM2tKWWViLTh2WjcwZlVKeDcxSF9CSFkxVjdRNkppWGN0QUUwQXJTR1M2LUxvd3FodjBkMUVTd002TE9JQURULUwzcUlQVlBoZV9mUkJHVU5UUFdqYVROcXRQYmpGOHJJQk5ZLV90QQ?oc=5",
-   "date": "Fri, 18 Dec 2026 12:00:00 GMT",
-   "vu_le": "2026-12-18T16:00:41.963440+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks are drifting higher a day after Wall Street's euphoric rally - The Joplin Globe",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdGdveEFLQVZHSlJoU2tweEZVSW5tRkdvcmlma0c1Tkh5dFg5VjZUZE05LU00QXJfdUNzVklCd2hGVXpndjRJLU84WmRBeW9CT3liX3hlRnZ5SlFiZ1BqUUhlZXROb2hES2tLX1VnVmdwcUJyRVp6dnVhTGhoUDRwMTNfLVVaYkdJZ2R5cjI0c2l2N3cxUGZVbDFhd1NOelUtNXRPQnVnV1NMV0hhNmgtZlJEMVF5aENEX2dTNTFraG5Xb3FKRWhhR093aGpmalJRMDVLZm90TmE3RHFrd0NZM2dpZGtqS3EzZmpKQ01GdWpob2JueHlPeVJob2oyUV9OS3c?oc=5",
-   "date": "Fri, 18 Dec 2026 15:25:19 GMT",
-   "vu_le": "2026-12-18T15:50:41.996984+00:00"
   }
  ],
  "erreurs": []
