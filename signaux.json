@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T03:50:41.097019+00:00",
+ "mis_a_jour": "2026-12-19T04:00:42.416909+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43925.63,
+   "prix": 43959.98,
    "devise": "EUR",
-   "jour_pct": 2.53,
-   "mois_pct": -23.5,
-   "volume": 28.36574888,
+   "jour_pct": 2.61,
+   "mois_pct": -23.45,
+   "volume": 28.46874006,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "La société d'intelligence artificielle Anthropic dépasse pour la première fois les 2 000 milliards de dollars de capitalisation boursière. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb1ZVZHFNVUpteS1aQmF2UG82ZGNtUS1qNl9SMGFMYjlWTXNJM3RVY1cxZi1zWm9IRnhkOVRWXzN4cGoyRFJMVWQ0VG45ay1pUmJ6TG1ZdlRfN1NIcE9CTWo2UFkzTGc0RUstblc2N1F1bHZIZTR1VWgwV3JyOV9BY29rQmNVRmkwS0FIYQ?oc=5",
+   "date": "Sat, 19 Dec 2026 02:03:18 GMT",
+   "vu_le": "2026-12-19T04:00:42.416909+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Stocks close higher for third day but Micron weighs on chip rally - The Standard (HK)",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWFUxWWd1UU96WFdualNrRmNxWXpHbHZvUjNUSDN2QzNKRWJPZHg4WjYwMmNRb3dSdTRVRUVTZnVDM2tmMXlhY1llZmc5VDZ6U2ZianFBS04yVzBISG03Y3RQZVJDNlVQOXpCcWFZMlpKNTdFd1QxQS1ZUWlNcnE2MmdlS0xvQUN3T0dQZ1duZW45UWlCZXpEYUxMUjR3TWZQR3IzaVpERmVlYkp2d3RwVWtham1sRUtBRnIw?oc=5",
+   "date": "Fri, 18 Dec 2026 21:48:53 GMT",
+   "vu_le": "2026-12-19T04:00:42.416909+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWUlGelBwOHkyYWZiMlE3QzNJangtc2ZuMThCSHNPR211WFVveWhBRmllOWdhNkZKT194ZEhQUzloUkFBenMyTmwzaW55TVVhdWZ4QWpsSENqcWNrMnlCM0dDUC1zNVFicWhWZGx5T1NCc3BIeE4xYkhHWnpmNGN2VVdzVk4yX1lQaVB4TEdJcWpWdlVCZGt4Q1M4ajFLRUhrZGpfVXZmUTlGRTJGN1gzekFTRVQ1M1dyY3ZNUjRFbkZZMDdaSjhIOGhwa3V2WTlneFRSdmJ1Y1JweXlaRk5FTFMtTmlkZVdLbldyWk1lQnRpZEFxbFYyRTVjT2FBUWhjZVNjWUFfUdIBjAJBVV95cUxNSGlZZmJRb1NqZEg4OTVYa2ZWU1BETVZYQnhsTGVsQy1ma0hnNnFFRHQzeHlCLU5IU01vRG91Y3I4NTQtMkRqYTJ6UnpHek9EYlJ6Y05ZX01pVnhrS1dodkZSN3ZEYkoteDJQYnNfOEdRYzVIQlRKUko2Z2kyMnE4UkNWR295QnVQc1V1UjNzYl9tY3BES1ZjMm1zZUhZV2F5ZUpSRnVDU1Myel9JaUZNSmRtb1ItS081VDVFVFVMb3NjRGhUaXp0aE5TbU5iRXBmWVBHSE9lT3pIVzRwc3Q4bzRJZk1ob3RkVG11ZHlSMFJTUjhoaElzNllDQV9tZkk2RDlaVE1aaXVUZlp0?oc=5",
+   "date": "Sat, 19 Dec 2026 03:49:09 GMT",
+   "vu_le": "2026-12-19T04:00:42.416909+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUE11WGRsc29nenp5LUlreHlqb0JsWUw5bXhwQndxX2Y5OHJsaVEya0pjM0NKRm1OeFhjZ0dhTkl1bExaRS1fVFVuUGxLeVN3UGFCckhKZTFza3B4ci1faFJyM2pfblFrZnE1bDZXY01WbVByeTVUclMtYThtZHBwOFpMV3V1OGlyUlVELW1TejVfbGhNY3dTTDhHU1B2a3k4MkxTdnNZc3VhUGtvWVM4ZWNQbmVJbzBJaG5hNTNGd2JtY2NXaDVSN1J0M0RBZkliSExoQ3M4R1BXV1J5Qmc5QlFJTXJfcnRfSElmd2FVckFpTXhBNjNtLWt5OA?oc=5",
@@ -6544,27 +6565,6 @@
    "titre": "Carnival (NYSE:CCL) Issues FY 2027 Earnings Guidance - MarketBeat",
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnZrNm1OZDIzYWdiYUZSYWtGNnR5RkZRdy00U2Z5bjZ6X2p4TTA2REtJZXRrcmxTQ1R6aTlrWF9GLXg4aWdTYU5WdDI1a0V2NTI0Q3FmWlJHNnBoSzFhTE9sWkRoVmN0SGZxMzYxSnBTYmlia29lOUFnQVRjMWNubWoxNGN5QmEybmRSYXAzdFgyTUVBR2NrMzdOd2wxVUt0YndFM0JCTV9oa1RpZzR6ZE9DQQ?oc=5",
    "date": "Fri, 18 Dec 2026 14:54:28 GMT",
-   "vu_le": "2026-12-18T15:00:45.458519+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Carnival (NYSE:CCL) Issues Q1 2027 Earnings Guidance - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUG5iQmRXSUFDZEtIdEQ1RGtOaGlkVU1nRnB4TTg3RmxfZzFYb2tIeE5LcmNzbmRBZEFxWUtBMmV2ajBWTWltbm9USU5JMDRqelVzQ0lObTF6eWl5aVVNaGFvS0JlcVptS1ZadEU4QWtRRXVNMVNwQ3ZhUEEtMWljUERMMjRwV1lmYmxyN1c2SWliTWlhVVpIWm1NRzlxS2dWVmZkZklSMmh4UGgtYk55TDJmNA?oc=5",
-   "date": "Fri, 18 Dec 2026 14:54:28 GMT",
-   "vu_le": "2026-12-18T15:00:45.458519+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Pernod Ricard To File IPO Draft Papers For Its India Business - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdkNNa3pKa1RHNXVGc0t3cXBQU2hSQTJOS090eFgzNjVGT0NQZC1YQmxqeDAwcldCMWExNUV2X0hDd0ZTM3NtQjJfVzRmZEM1QzRiakNFUnUyVVV0TVdMNEt6b2dzdjkzUkdBUnNkY2VYYTg3RHV0c3k1eGFjZ3Fvb3dLam1LU1FHT3JuMnQ0eTJRTXBpRWZFdk5UckFwcEdBWkxNbHZLZG_SAbABQVVfeXFMTUNVdFUxa1JWTHJpSVh3MlZCemw4S2lKX3RteU1ERmlSbDExQVVpNGh6ZTBMVHo1dlpVREN4Sk5BODNrWHg4TFh1dmJBVnJjZFJqM0VFSTJOZ1BsYk1aSmRDSGplTXVlNXdPZ2NrM3I3cmJwbWNDWlBMdmQ0bHV5YndRREpiakZrVkF6Um8tUk1nS3ZyMWtsd1I2QnFZU04yckxWTnkwWjZHTEQ0eWFyV3M?oc=5",
-   "date": "Fri, 18 Dec 2026 14:05:20 GMT",
-   "vu_le": "2026-12-18T15:00:45.458519+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Tom Lee Says Wall Street’s Buyer Strike Is ‘Largely Over’ As Chip Stocks Post Best 2-Day Rally In 24 Years — Warns Against Playing Defense - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTi1Md3p3cnRBV0NueEJNcnZ5MUNhZnl4YTREYTBrellwRi14bGYwcXZBNWVvVFFZeFNpNU0yM1RZZVVCQnc5eE5QOUpyb2c3TFkzdzNpQ1FJOF9iOXA5UlJmTXAwVXBIZ01NblJuUTc2VkxtUk8wSnNhUW9RM3F0OGR5REU5UkNsX3FEY0h3X0cyOHc?oc=5",
-   "date": "Fri, 18 Dec 2026 02:31:00 GMT",
    "vu_le": "2026-12-18T15:00:45.458519+00:00"
   }
  ],

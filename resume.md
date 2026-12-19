@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43925.63 EUR, jour 2.53 %, mois -23.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43959.98 EUR, jour 2.61 %, mois -23.45 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] La société d'intelligence artificielle Anthropic dépasse pour la première fois les 2 000 milliards de dollars de capitalisation boursière. - Vietnam.vn
+- [Chine et Asie] Stocks close higher for third day but Micron weighs on chip rally - The Standard (HK)
+- [Pays émergents] Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook - Livemint
 - [Intelligence artificielle] Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - The Globe and Mail
 - [Petites valeurs en croissance] Fervo Energy (FRVO) Stock May Be Overvalued Following Its DOE Loan Win - Simply Wall St
 - [Pays émergents] Zee Business. . STOCK OF THE DAY 
@@ -469,8 +472,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Introductions en bourse] Sillverton Industries and Svantantra Microfin IPOs Day 3: Check subscription status, allotment date and ot - The Economic Times
 - [Résultats d'entreprises] Wall Street rises as megacaps, financials offset Micron warning impact - The Detroit News
 - [Défense, énergie, matières premières] Defense And Aerospace Stocks To Watch And Industry News - Investor's Business Daily
-- [Marchés mondiaux] Wall Street Rally: Dow, S&P 500 and Nasdaq Surge - Eurasia Business News
-- [Chine et Asie] Opinion | China isn’t losing the investment race – it’s running a different one - South China Morning Post
-- [Intelligence artificielle] Why Securing AI Chips Requires Knowing the End User - The National Interest
-- [Intelligence artificielle] Stocks Settle Sharply Higher as Chipmakers Soar on AI Optimism - Nasdaq
-- [Intelligence artificielle] US Bla
+- [Marchés mondiaux] Wall Street Rally: Dow
