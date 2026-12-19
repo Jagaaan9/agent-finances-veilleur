@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T18:40:39.707477+00:00",
+ "mis_a_jour": "2026-12-19T18:50:40.555378+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43847.65,
+   "prix": 43924,
    "devise": "EUR",
-   "jour_pct": 2.34,
-   "mois_pct": -23.64,
-   "volume": 79.52283404,
-   "volume_relatif": 0.31,
+   "jour_pct": 2.52,
+   "mois_pct": -23.51,
+   "volume": 79.98822864,
+   "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3768,6 +3768,34 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris termine en petite hausse - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFJ3eUdQR05sQUZMTUpkV2VLN0RxVUNLOFJsQkhKcG1ueFZTOWhnYmlZMWFsNmJTLVVaOTJZVU9Bc3pzSFlLanVwdGhnODBodnkzdmZWSGJLY2lxLUpfTVVubGNoVkRDOEFiWEIwWUpKeGVxSzZDRXU5azZ3WWNrMmtrZWxZYUVGaGZVMGM0a0l6eHRjTFJkMG5JS293LTBNMjN4dnBOQmdfU3NlRF85SW44YlUwOWxCR2Nlay1mVzJJYlM1OFZsalRWaE1OYmlaSldmVk9VSTZIcW12bnZUQzRGVQ?oc=5",
+   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
+   "vu_le": "2026-12-19T18:50:40.555378+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Christine Lagarde peut-elle surprendre en 2027? - Les Affaires",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOU0tOUJ3NlJPS1dGaDJNRVViQ1B6NnNDMkhuZkFyc1JXTHlTc1JIV3NDTFRaVkVsZkQyZHo2VFVRRHd1RzNkU0tIbm1WV1dJa09XR0Rya0p4a1RQQnJSQ0dBOUdDOHcyYlh2eUFhTnMwMmhiclE5cEtrajd5MXVPRWF3WEFMelZzaWlIXw?oc=5",
+   "date": "Fri, 18 Dec 2026 21:59:34 GMT",
+   "vu_le": "2026-12-19T18:50:40.555378+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "HeartSciences Finalizes Debt Exchange Deal for Partitioned Note Ahead of Merger with Fortitude Mining - Kalkine Media",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUFF6enZpNk5EMjBWaUw4cm40cTRyOEFCVENzQTZhUldoX2lneHhrMlQ0eXZOUldVUEgwQW5RYlp0YTUzdFQ4TWdsRk1yS2dlTWI3R01scnhiMWprY0x6UmNzMmVUQXZhSVF3b3FTcmJnNGRwWkpfblBINXJUSTZyQ1dubjJ0S3AxTTl6b0ZnSzFZVHM3b0dTRlZrU2t2VUhwbFg5azZZSnVtb2hYWjRTZDdoV1hqd2x1UmNTVUt1eUpyTkluTDFaTk5Mdzd1UXlIZzRSazNRRXBycVFJanBKMFp3?oc=5",
+   "date": "Fri, 18 Dec 2026 22:25:57 GMT",
+   "vu_le": "2026-12-19T18:50:40.555378+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "ChatGPT Predicts Dogecoin, Cardano and Stellar Prices if Bitcoin Hits $58,000 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWDFOVnFtdjlGekdvQ3dvdFZrMFRQcUR2ZUxTMWYtT3Blb003SUswRjFlRzYyUmEzNmdmdmpPdGJQMm80SksyTXQ1c05zZmlNc0FJQXR3d2tMN2RrRXc3eHhlNzhaNF9MU3c4NDAtM2EtTXlqdmM5dXJsRjZvaGFJWW1qZzdTXzVhTS1iVVpVTHJTOVJEdkJKTDB0SmF0U2xaODJEV0lwMjl4dXNwR1VqcjJsTURjNGxUT0VFcUprZ18wNEZKR29DOHJzZFB2QQ?oc=5",
+   "date": "Sat, 19 Dec 2026 18:01:00 GMT",
+   "vu_le": "2026-12-19T18:50:40.555378+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Livret A : le taux pourrait être revalorisé à environ 2,5 %, selon la Banque de France - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQeUN5ckU1VTVUV1J2Qk9SUGgzZWFMZGx5cXFYemJWOExuX3NTTjRsZUp5UllEODNPUGZ3dTAwY2pIM3QxZGxoQjZWTHd6OUxGWkpseWkxaXZESVNGb3NTc2c0ZlFUeFZyV3gxcm1EQko0a0xuMWEyZzdMUWlCbTJOakM5OW9Iczc1TXMyYkFsdzU4NHhVQncyNHREUUl5NzNMemFTV096Tm4tQWRYVGZQWlpOQTNwRWk1M1pHRGYxYW9OQnpHcVUzZEJoRXNCRzl3ZGtzNG5ORnl5cVNuLWVidUxQbDJ3aG5uM2lGbGhZV0E2c2RXTnY0ZXlBYWp3aW0xZmRLM0lIZHFiUUlY?oc=5",
@@ -6538,35 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclJ2WUJkd0dDYnRGU1lWV1JoSEtEQ0xHZFdIZ3VKeFVORzV2R0F3ME1JT2FKU3poOFF5ZnFNZFFWNVBOdFU3OXZ1T0F4S0tXUmFHRFRrQUJFa3BhdGNJc2h2MFl0bVR3blZ1bXRxTS1QWG9nUTloMC1mVEdlVDhRS3hnSHNuQVdmb3VVbzU4eW1haFB0NG5ndVlR?oc=5",
    "date": "Fri, 18 Dec 2026 22:07:59 GMT",
    "vu_le": "2026-12-19T04:20:40.195414+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wall Street ends higher, Nasdaq jumps 1.9%; Micron drops over 6% - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcml6RTFrMExnNXUwbmlQakFhNFBWeFg0TVdzUXdVT1VxWHFuUy1yY00xY2EwdkRqbVY0STNIYmllek1ZMlpQOUM0ZHpHQUx3cHd5Ukt2RzYxMVJlMDllakJVZXdKQXo3cTB5UmpTalVKWlVKbXUxbTJoRjFVakpQck1PX2t6Sl9WZFJtcGdGOFZ5b19GZkI3NHNMY0NUOE0?oc=5",
-   "date": "Fri, 18 Dec 2026 22:16:29 GMT",
-   "vu_le": "2026-12-19T04:10:39.392293+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "CarMax Stock Gains Attention After Earnings Beat - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXBVNzYzODVXa0hFRHY1MlFoVlNHVmx3SjlaNmtoMGRWQVVfTXZ3V0cyeU90SjVNa0NxZG1jUklvYWJObXFFR0pROVM3cWdWbHFNOVIycVlqNmFGOG93QkY0YmZITG9teDVyX3lhT3VZeHNWdlc4ZGV4dFJnVTNjRTZhQkQ2MmpvbWZ2NlBYSHlmU1U0cTNzOGtQd0txS0VaTmpzUg?oc=5",
-   "date": "Sat, 19 Dec 2026 02:11:00 GMT",
-   "vu_le": "2026-12-19T04:10:39.392293+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 19, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUklhTXNNWUtpeUVMczlwbWVPREpZVUxVVG1QYXdRNUM4V0F1ak9JanlVQWhxZzE1SjZDemNaX1A0OVBiLVNFTHV1dHU3SWJ3SDBXX3RfQVVXeWtjc2RzTHYxLXU4WU9zMlZmQU5zeHBTZEYtMEIwWDJYUVRhSlhCWXJ4QmRtb1FQbjB0R1dSVlN4WFhrdDU1MFR6cGxDMTQxWGRJa2xObWpWUlF4THdr?oc=5",
-   "date": "Sat, 19 Dec 2026 04:05:11 GMT",
-   "vu_le": "2026-12-19T04:10:39.392293+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQempUaU5ONFJMRm1YbzNLSUtGQ3lieG82dTFHbU9CVW51czFPU3ZtOUV1dUZoc0RGcWg4MV9CdkdkLW94R1JKWU1pQnZ4UndHaklsUmZhNmdBSWYzLXlzZDZHV2ptM0s2R1RtRkNGdHFmVDFNX3VsR1paVXFhZ2FqRk5RelVEZDc5LS1yMU4wdHNaYmZrZnlxS21fY3VvOFBZ?oc=5",
-   "date": "Sat, 19 Dec 2026 03:52:00 GMT",
-   "vu_le": "2026-12-19T04:10:39.392293+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
+ ]
 }

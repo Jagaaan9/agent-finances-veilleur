@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43847.65 EUR, jour 2.34 %, mois -23.64 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43924 EUR, jour 2.52 %, mois -23.51 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] La Bourse de Paris termine en petite hausse - Bourse Direct
+- [Banques centrales et taux] Christine Lagarde peut-elle surprendre en 2027? - Les Affaires
+- [Rachats et fusions] HeartSciences Finalizes Debt Exchange Deal for Partitioned Note Ahead of Merger with Fortitude Mining - Kalkine Media
+- [Crypto] ChatGPT Predicts Dogecoin, Cardano and Stellar Prices if Bitcoin Hits $58,000 - 24/7 Wall St.
 - [Banques centrales et taux] Livret A : le taux pourrait être revalorisé à environ 2,5 %, selon la Banque de France - Bourse Direct
 - [Banques centrales et taux] L'avenir du Bitcoin : une épreuve face au dollar américain, à la Fed et à la révolution technologique. - Vietnam.vn
 - [Rachats et fusions] News: Paramount-WBD, FIFA World Cup, NFL and more - Sports Media Watch
@@ -450,8 +454,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Shalimar Paints acquires control of Infra.Market through a Rs 4,054-cr share swap - The Economic Times
 - [Pays émergents] Moneycontrol Pro Weekender | The red queen's market - Moneycontrol.com
 - [Défense, énergie, matières premières] Frequency Electronics Stock Gets $19 Million Space Contract What Changes Now - Yahoo Finance
-- [Crypto] Dogecoin Cofounder Reacts to Crypto Market Surge, DOGE Rises 10% - TradingView
-- [Banques centrales et taux] La BCE relève ses taux face à un choc énergétique plus durable qu'anticipé - Bourse Direct
-- [Introductions en bourse] Beyond Meat founder Ethan Brown steps down as CEO - The Globe and Mail
-- [Pays émergents] European shares gain as investors digest ECB rate decision - The Economic Times
-- [Pays émergents] Stocks jump more than 1%; yen briefly 
+- [Crypto] Dogecoin Cofounder Reacts to 
