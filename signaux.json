@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T18:00:40.143063+00:00",
+ "mis_a_jour": "2026-12-19T18:10:38.731533+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43854.86,
+   "prix": 43809.21,
    "devise": "EUR",
-   "jour_pct": 2.36,
-   "mois_pct": -23.63,
-   "volume": 77.6395068,
+   "jour_pct": 2.25,
+   "mois_pct": -23.71,
+   "volume": 78.84608954,
    "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Hits $2 Trillion: What Would It Take to Reach $3 Trillion? - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXROQ3ZQbTJuVVV1R1dpamRCeWt2SW5IVWpURGFtZDdUQmk5M1h2T3U1OWRudkhoRXVxOHV6QlhKXzZ3ZTIybkxYVzhZNnJHTmVtU0dYdFI0VHVDLXR1TlNWaXF6ZVF1SHJQNDE0V0JodXNFNzNVNG9hYWRabjZvSHZBNHI4RnlRNjFrUTcxdjhiYmFMQ1JCYjgtSnhScEU?oc=5",
+   "date": "Sat, 19 Dec 2026 18:05:02 GMT",
+   "vu_le": "2026-12-19T18:10:38.731533+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDRXQ1otTXlkaWE5VEt3X0VjUHBJLWsxN0tLRTM3X3RnRjc2ZWw0eTJWamp0bjhhQUMzbmE0Z0ljS1lrdVZBb1QybE1DT1psdWx4emlrLVphckVqa2hTNGpFMW1kNndrMjB5Rmc3eHUwc3JXMjJON3BwYWpSZHN6QnJpQjZVSzJm?oc=5",
+   "date": "Sat, 19 Dec 2026 17:29:54 GMT",
+   "vu_le": "2026-12-19T18:10:38.731533+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - SME & Entrepreneurship Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTng2SUtZQ3JuYTVtT2h2VVBjd0F5bl9pTHQ2QXFWZVZNamRnZ3ctZnJwQ2lIRWc0Z2hucGFaVllaWDFyZ1dVMVRxSmNlZlZMSV90bk5XZEFjZnFlQzdTdEkzQ1lWVUJ1NXpRbXBvNzhCQncxQmJ6ZzVGZ293aG5nTXI5cE9yZFFPcUV2aHVzQTd4LVdrb1pZdlFPXzE3UzhuZlA1U0gtZHBidEFxdEE?oc=5",
+   "date": "Sat, 19 Dec 2026 15:55:00 GMT",
+   "vu_le": "2026-12-19T18:10:38.731533+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Empowering Investor Success - Morningstar",
+   "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVVRsY1BrWDVUVkxHYmkwSm9vUUxFMlBGdDJwWWU4Q3d4ZnpWenlOa0ZwdUE5TzZlMFo3OXc2djhJYndJQ1dKajdoM2dDRk81ZHltWU0wcXRSTzFOMkNja1Y0M2ZiU2lVd0x4VWdrdGcyZkdoY0VQcUMwbkNwcGgwVXRfc3JLYlhGY3JsakRuZWdRNWNvai1sUmZVRWpPdmdBTnUxbUNZMl9qdmtUbGFEczZVQ1FqNG9MdHh0MGFrb3VIcW8wMjNTekFzMmhkRDU0aXRLZ0NKV1BLekJrVWVhTjJEZ2dRZkVMTkZCNGRGTFlQczdpWTVmN1dBZTBWZkFDam5mZmxhRGRFUXF4X2hwVm9FS1gzUFBMSUU5Z2dyTUl3emxHNDFqYmdVVUdPc1hGeWYxd0lFdi01endMbkpZb3ZsaURIa0lqV05KVg?oc=5",
+   "date": "Fri, 18 Dec 2026 23:16:01 GMT",
+   "vu_le": "2026-12-19T18:10:38.731533+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "African Electric Vehicle (EV) platform Spiro raises $215M in equity to scale electric mobility and energy infrastructure across Africa - Africa.com",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdzlhRzhHTmxueS14TUQ2NFVocHJBY19LbTVwZ0xkVXZxZkxrZVhZc0xXUE9nWkw4aDlpMHczTmdLbFprT1Z1aWZORGxpWW1XQlV5NTFybHZIYnI5LWJlWFJWejcwNlY0ZENkYUZoQmt4YXV1N0ZrYmhIUnZsVnAxMUktUDdmall4bW50c3B3NWRyWWpmeGpPbkpBYnZDcHV5N1EwVUxjZ2hFa1hIWkpXbVl6QWgxN0pUeXZWM0szM2ZIY1NCeWFQbjEyQ2xITnFPOHkwZlRyVVJDSU1BajF4QjAxRVNRMy1jdEE?oc=5",
+   "date": "Sat, 19 Dec 2026 03:22:30 GMT",
+   "vu_le": "2026-12-19T18:10:38.731533+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Below $40,000 in 2026? Manifold Odds Fall to 21% After BTC Came Within $782 of the Trigger - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iTnMzWkFWZmo2QWw2bWdMeGcxdy1RRXhBbzNMTWhuNTV5Z3NWZUl2VERTWEE5OUNFeGtFaVhoRkY3b05GSEdBaU9WbC1tZ0VLQVJhMkVzWHNjMlAzLUVKaDJncnFyODhOUTI4RHVvOHpnOWg4VGNF?oc=5",
+   "date": "Sat, 19 Dec 2026 15:23:14 GMT",
+   "vu_le": "2026-12-19T18:10:38.731533+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOU1MX2owcDJwaFlkNE80dGRGSjRQTnBPclFNd3hGMnBCcmNraklMTncwQTBrblBQUW9rSXlDMmMwbVRYVzJ1OTJ0QWNkX25PRGEyY1FPTjl6N3NUR2FOLXpKUUx6NDczMXdycDVnY1FVR3JwRUQ1NklSY2JpM2xnZ3ktU0RMaUFCMG1kVG1mQldTUi00QzVhMEpGTW90UGFfOXBUQUpNVk03N2dqa19Z?oc=5",
    "date": "Sat, 19 Dec 2026 03:07:06 GMT",
    "vu_le": "2026-12-19T03:10:39.641668+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Stocks: Research Stocks from China Stock Market - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZQXNudlNZNEFXVlktR1diTjJnSDQ1bTFBa2R6SGpNemxsT3YxWE04bEpCWmZLdVg5alJrajBSS3g0OVA3bXNBaTdTTm9XcDhMdFhhWlNXVVlBSERIbXlqTHB2M3NZZjB6TUNR?oc=5",
-   "date": "Fri, 18 Dec 2026 04:22:33 GMT",
-   "vu_le": "2026-12-19T03:00:38.239519+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTVJwWk4yOUd1N0QzMFNMRTk5QUdQS1h0NjViUDNncXl3QldWLTVLUnlneWFGUTNsdkVtTTNyZDY1c1pzQmJlQ2xreGRYSjVUMXA2eHhhZm1Fd3NNQTBVSVVQZDhhOUIweDExbkVZeXdENG0xNGVERm5OREhYMU9xSkVvZWlGMzVEaVBQRmY0Mno3bnVsNHo1OGZYVHdfaTRBaThGd3daMmVTV3l6cnRrUXFfb3Y5el91UEl0bHBTeTN4YXYwcHFpa0ZGQ28yRVdKWWcyM1VhcnpwXzlpeTlYWVhSUVV4UQ?oc=5",
-   "date": "Sat, 19 Dec 2026 01:01:12 GMT",
-   "vu_le": "2026-12-19T02:50:41.250756+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic renforce les garde-fous de Claude pour bloquer la recherche sur le pré-entraînement - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYmg1eUFMdTVWeEN5c2hkQmRDOWNTQk1UN1IwR2FVQXNjQWZhNlNyZVlZajB3Q3V1ZEpOWFZsOHZsTUpUV3l2NEZWQ1BUTVJhZHBBbDJxMVlzWWVyWDNiYVhjUUNPb3ktQkxUQ1Mxcl9VaGFtcE10bWpDYmR2bFFRUU1qVWJSd3duREF5MTNfdVpNbUs5YXF5QktqWkxhYktvY1BVZlg5Yk95OTZGZkVDaFhDSVdLTVoyU1ZuX1FsSDZWQnROUXlPbVZWYzNTNk1hZ285Q1ZxNEJUQ05TdUhORFo5ZEFlNDhReWc3bzR2aldCRzhKQzF2WHd2ci1lamhq0gGGAkFVX3lxTE1GdzRwazc5d0docERyNk44RlV3VHRxSHU5clBuWTZnMFp5RUxvVTlzX09tRlY2VTdXMUIyTmRZWnhJLXBYRDJTbGp1VF9HSk5aMk5fOG00WDU0VVY1QnNsSmVoU3dzeGhiek5UbjE0OUVrTE90RTNyUHpMWG1QbzVRZlEySnUxQjJXUE9Bcm96MVNfLXU2QVlRNno3N195ZEpXNTZRNk5HOGVfUngxNERTZDJuYTdVcUlxajUtR3QyRS1JYzJCNnZuUC1OSDB6c1JJUjRyUmNVX0RqZ1dCT3BiXzdUaFFtekZUV3ZLdDdkOGZiSTJNMXdmYjZQZG9vbUpUaHpNYVE?oc=5",
-   "date": "Sat, 19 Dec 2026 02:27:26 GMT",
-   "vu_le": "2026-12-19T02:40:40.223376+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdjc3ZqOTVwSDBIR3JadHRjdVR5RXBUcWFhNHFPT2VHb3dObWprT2ZnM2t4bm14dGU3Z244LTRXMzc0ZVJzR1BxS3k0azU0X3M1b2dkaE5Cajkyb2xkTTlVRlNtWXV1Tmh6dW1zT1FDajVFTjRiaVJZcVlvdFpyajNpMTNESVA3OS1fWVd1cndVd0ZX?oc=5",
-   "date": "Fri, 18 Dec 2026 22:33:01 GMT",
-   "vu_le": "2026-12-19T02:40:40.223376+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "City Union Bank Raises Net Interest Margin Guidance For FY27 And FY28 - Sahi",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHE0U1l3cnBPYWdzY1RtVW43Sl83T0V4VE85RmZRZ1ZZVWxkQzAtd3I1QllFb0lCcXFZRkR3cThwN1B0ZVhZOFY4LVhWRWlaTW5LaFlYYWtCOHE1NDhzcy0xeUstRFViM0lFb2s4U2I3RjVxY1VBM05DRVRGTVdnR2MxMWpDWUN2MUE4eElValhHV0diZXBsZnRMMA?oc=5",
-   "date": "Fri, 18 Dec 2026 08:14:54 GMT",
-   "vu_le": "2026-12-19T02:40:40.223376+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 ETFs For Elbit Systems That Change The Bet In Different Ways - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFRJdDk0RW0yOXNySzRHWEpmWTQ5SXNWc1Eza09Pc0dEY0lSTEJCS3ZuZ3F2WldrZFhBdlBPNHVqSlNqVlBRTlBhOUI3bHQzU0VPY0Q0bVByWUQtN3hTVEZiTlk4VzEzWWtuTmRkUnNYNXAyZUw1NkpMTDNadW1wSzZnQ0k5bUJBRVVrMXhWN2J4SVg0R2JB?oc=5",
-   "date": "Fri, 18 Dec 2026 16:10:33 GMT",
-   "vu_le": "2026-12-19T02:40:40.223376+00:00"
   }
  ],
  "erreurs": []
