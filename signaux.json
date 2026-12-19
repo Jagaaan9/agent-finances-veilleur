@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T11:50:39.016178+00:00",
+ "mis_a_jour": "2026-12-19T12:00:49.908760+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44287.35,
+   "prix": 44195.48,
    "devise": "EUR",
-   "jour_pct": 3.37,
-   "mois_pct": -22.87,
-   "volume": 50.23458803,
+   "jour_pct": 3.16,
+   "mois_pct": -23.03,
+   "volume": 50.64729577,
    "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Hausse des taux de la BCE : ce que le nouveau calcul officiel va changer pour votre Livret A et votre épargne dès le 1er février - Bourse Inside",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOX3M3ZjVJQUcxVUlwRU52SVRRZHVuN1VUMVFBWW9XR1R4elNfSjNHeTJ2UWRmMTJ5RTg1ekQzMFZTZ0hKRDJhZ3U0dEgzQUswWWxHNk5Mb092aDVKUXhRb29fcjdNbGJtLTFKVkt3WXFmSmVqeV9oSlRIT0JxUnBtTE9IVUNSOW5wUnZ5SzJVOGM4ZF8zcVAtSURBQ0lkZHpOMlFFcnFrWllhUnJoNzd4WGEwWl83QjdHbHZFS3VaRExDZENfcUR4ZWtvNk1Xak1YdW9BYUhjOVJ5anRTeU91R09Rc05qS2tuV2VGXzhhTQ?oc=5",
+   "date": "Sat, 19 Dec 2026 09:09:17 GMT",
+   "vu_le": "2026-12-19T12:00:49.908760+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy, World News - AsiaOne.com",
@@ -6559,14 +6566,13 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSnRXeThFNmlxM1ptUDU3eVNHc2oya1NGektsVS1hQXBvcXZYSUFuZlNmRHlEcG91cDJVTTk5RGEyZVF0TE1ZYmNha015b2RxckJmUGd4SUxrb2RPWHFRQ2RXME55UXZlUmUxZEpvS1NPQVNwbS1JRmNrcnNtUHpkanRGZDZDVkZCRzZ3cVU0NkJpeWZGNGJkMEdpT2V2aGtod2hORWtR?oc=5",
    "date": "Fri, 18 Dec 2026 02:45:34 GMT",
    "vu_le": "2026-12-18T18:30:39.265571+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Amoéba : AMM d’AXPERA obtenue dans 5 nouveaux pays européens - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVWlubE5Ja0JKTVdvbVppbEZ1bm8wY3YtaUE4cHdFOENWZVhfTDdfbmFGRDZySFV2anVnUDIxVlBtbmMzbXFMalA4bmd1Vlo1THNVMUFKNEs4YzhUdmZuX1FRRS1RYWtkMkJzWmJtbVh3a0oxOXdYdEJqZ3VrNnhNNVMxTmZNY1RaVGg4MmE0Z3ZtcE1tRGRBVGNNQmN5U0h1VlBPckV5YVpxbFRYbXI4ZEY2cFN2YjE2Y3pKM3BuV1piSkFWOW1aU3Q4Y0xDVlJiSmFYY2pZU3k1UGt4SEVXOXlReDBiand1UUxta01lVHFmQ2doMEJwdlJhRHJFODVnOXJGWE9OVzR2ZjZGZlE?oc=5",
-   "date": "Fri, 18 Dec 2026 12:35:00 GMT",
-   "vu_le": "2026-12-18T18:30:39.265571+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
+  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
