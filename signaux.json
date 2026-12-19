@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T06:40:38.975359+00:00",
+ "mis_a_jour": "2026-12-19T06:50:39.474978+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44059.16,
+   "prix": 44075.7,
    "devise": "EUR",
-   "jour_pct": 2.84,
-   "mois_pct": -23.27,
-   "volume": 34.70125077,
+   "jour_pct": 2.88,
+   "mois_pct": -23.24,
+   "volume": 34.87683201,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -1303,7 +1303,7 @@
     "mois_pct": 13.49,
     "volume": 131063,
     "volume_relatif": 1.76,
-    "capitalisation": 1027158229369.3575,
+    "capitalisation": 906652058249.0859,
     "per": 7.4,
     "bourse": "TRADEGATE",
     "secteur": "Electronic Technology"
@@ -3561,7 +3561,7 @@
     "mois_pct": 12.23,
     "volume": 70193364,
     "volume_relatif": 1.7,
-    "capitalisation": 1032907009662.7184,
+    "capitalisation": 911726391819.4818,
     "per": 7.3,
     "bourse": "NASDAQ",
     "secteur": "Electronic Technology"
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic mobilise 100 M$ pour faire tester ses découvertes scientifiques par des chercheurs - Hespress Français - Actualités du Maroc",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ2FHNDcwQkdhOWc5d2NNMlhyR0l2UHJ6VnVMSjcteWFJNDFLeUZNRFkwalhFcVFmbENybEJpeTJFMTNxU2M2Ymd5UUJISTc2Zi1KQXZsenhfUHRWeDQ2Zk9BeUJhMm4tMWNRaGhHTDlmMjZHQjdDSGhuYVJzcmR6YlJ2RTZjLXY3cWFGYmt0Rl9fcXFLWGk2bFp1SFpVOUdLM2RyQW04enRkbTgtbjRyekxEWXBwTEVLX3pyd1k4TzJxZ1h6bmc?oc=5",
+   "date": "Sat, 19 Dec 2026 03:22:00 GMT",
+   "vu_le": "2026-12-19T06:50:39.474978+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Micron warning stalls chip rally as Wall Street opens flat - qz.com",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ0JJQTBsakZoWDRQRG5Ebzd0MHV1Z2ZRRXlseHY1cDQtUVNxUWhXVkdKWWdvYTBqWmhjY1plOEtDdzdzaXI1S3pIeV9ldWRfV1dwWW1HbDQ1N1lfdGVBRFdWVFBSNVVBZTJXbGZqQUxzeTNaNFlhZlczSThNVW1UaTJYa3ZCT2prTERBMkFoYzJKZUhUV2IzcTZzcmpWUDVOMlU0X0FYRnQxWkthRmV5VnFISDNQcGxHOUlaeUVEOUp6dE9kRDdFcFVkcw?oc=5",
+   "date": "Sat, 19 Dec 2026 06:43:40 GMT",
+   "vu_le": "2026-12-19T06:50:39.474978+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "ETMarkets Smart Talk| NRIs can tap India's corporate bonds for 8-9% yields, but currency risk remains key: - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTkgxQm0zUjZBU2V1YUhGNzFiY2NfV0VnQ2x3WTJQVkdiTk5nMEpxUEV5SUNudjBMdWt0VnhaNEpncjlMNTNpX0xYcHRkMkdVdUVHYVJROTZOQUtOakdadXllMGZNYkdGR3ZmWDgxZXBpc2R4RFFTZUlOdGpmZG92YWtYNGk3Y083ZURnSTNXNmdmaVM0Vlp3eHJtWGpQSDFuOHBobURUYmQ3LUpZRkpJNWRDOGd1XzA5S2RuWThvUGt6XzZFbGNsa0xJYU9NZWlLWTJMTmJKMHA5alVfRU81STZubzE4dWk5dkRXWU1PSnZkU3Ruckx4bXhQZzRuV2lsLWo1TmFUejZXRktmTnJvbGZGai1ldnhtNkHSAZ8CQVVfeXFMUHhxNm9RdVJxLW5xQk1EOXN4d2ZsTGtBU1VnX2JzQV9PM0ZyamxHUkVrZFJzZk00R2kwQ1k4Z2xwYkpOQjhEdDQ3ZzdRNXBQeDJab296bkpDVEVZRFc0M2I2WDcya1FCc3JNZWZDTHFjM3B3NHl3dVpHbVNYYU1FdG1IME5DaFlsV0YycWN3VzdENHVrbThUYkhaLUlMZERjZ09hNTJJTzVrVGlDc1RMVnFfb3c0N09iZ2hSQnBpUVlseVZRZUtvZ0paS3lPTWhjYmNUSFdpX3NmTTlKU09uYjVuRU9WZGtrRU1WNUtQNW45alVHZ1RiWmc0V2h3Y3dEYU9yUmpNRDJ5N0hXNEJJS05pUE5FdVhMWUc3S3VTcTA?oc=5",
+   "date": "Sat, 19 Dec 2026 06:37:37 GMT",
+   "vu_le": "2026-12-19T06:50:39.474978+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "AI: Nvidia in DC, OpenAI’s To-Dos, Token Meters & More. AI-RTZ #1305 - AI: Reset to Zero",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTlhzLXR3TlA5d1hJcUtaTW5vT1V3WmFob3lqVUg5X2RoNGZBVnU4SnhGWW8yNmtlZ195LTZsM3g1SktKbGN2dlU1UnAzMWhLc0F6VDcwSHhKQVdtLXd5ZVRWUkh1UEoxaFBRNzhZbXdXa2VYNV9GUG1BQV9Gd1E2S0FMNTY3aUxfMTNUZ0pZT2d6WlFm?oc=5",
    "date": "Fri, 18 Dec 2026 15:39:15 GMT",
    "vu_le": "2026-12-18T15:50:41.996984+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaFpJNFk0R3hJczctaUpQSXNzaWFCa0otMHJjcU16bm14RmwyNDF5Z2FmNThxaUFlSEtPX3g1dTRIRmN4WTBGREFGVHVUSGI1Q3ZWdVhGejRQR2NoWThEaWZNTFg4T0hWNDR0R0ZzMEZPeXhZeEE1XzBadDBuVlNqM1M3M0VuYThSaWJ5bWNkb2pPdnUzUF9XNktfVXIteFlCT3g5eHc2SkhNV0VWamgxcHpqTkRZYWxDVUVRTXZTMFZSM1dBbmQyc0hXenFIbndsOWlVTUd2QTE5ekZfa2VpV19oOG1Sc1VVeFhDTzlJcw?oc=5",
-   "date": "Fri, 18 Dec 2026 15:39:00 GMT",
-   "vu_le": "2026-12-18T15:50:41.996984+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic co-founder Daniela Amodei is now the richest self-made woman in America - CBS News",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZndZMGpITFBwN21PMFgxd0h2NEtjVWZRLXY5Y2RNZmpLNGIydU5FT3F4aFRXcWVBeW9JZHF6U1ZZQ3pXRFcySG5OV2xSeEstcEhpemE3X2NfN2JMRDQ5ZDRnYWloTXhveHRfYkdoMlZaMU1JQnBjTUhZUG43aElQUDBDS0FMNzZFaElUektHUTZldw?oc=5",
-   "date": "Fri, 18 Dec 2026 15:15:00 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic entre au Nasdaq 100 ce lundi, « une étape importante dans l'histoire de l'investissement dans l'IA - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQX0xQc2p4SHdtbzdBcndJUVlHa1l1X1hrdm1ydHpEcUx5cmxjdVl5TVE3V2FPSFhaRjVySVJvaXVfNjlJRkE1UWZncWRuZjZoM1RBR1cxSTJENW4xdkdiclMtaEFHLWFLX3dIdDFPRHg2UkQtYmVzSHNkMTAxTVh0dldwakFzbnZ6dzlXcFAtYnpDTHlFVWlESEFCX1RNZFZKMFFfR0YtSC05dTdERTlnRTgtRGNVV09jY3V3RUQwWTRTdFNDcURJamVXVnJNd3hwQzI3Z1FJQXM5VFZicnJpRk9ka3pPU1o4WVk5bjhtaGdwSm10Z1ZxVGE4SU00c0VzSUpn?oc=5",
-   "date": "Fri, 18 Dec 2026 14:55:15 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
   }
  ],
  "erreurs": []
