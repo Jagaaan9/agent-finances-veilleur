@@ -14,19 +14,19 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42890.01 EUR, jour 2.91 %, mois -27.33 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42843.56 EUR, jour 2.8 %, mois -25.39 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374539863.3142857, PER 0.1, volume x6.29 la normale
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 400 %, mois -25.04 %, prix 0.008 USD, capi 2970683250, PER 15.2, volume x3.69 la normale
-- Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 61.36 %, mois -11.47 %, prix 3.55 USD, capi 1086391828.8181818, PER None, volume x4.94 la normale
+- Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 61.36 %, mois -11.47 %, prix 3.55 USD, capi 1086391828.8181818, PER None, volume x4.96 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 54.82 %, mois 115.08 %, prix 13.98 USD, capi 1045863466.4385382, PER None, volume xNone la normale
-- York Space Systems, Inc. (NYSE:YSS, secteur Electronic Technology) jour 36.88 %, mois -2.37 %, prix 4.12 USD, capi 558545914.3122923, PER None, volume x4.41 la normale
+- York Space Systems, Inc. (NYSE:YSS, secteur Electronic Technology) jour 36.88 %, mois -2.37 %, prix 4.12 USD, capi 558545914.3122923, PER None, volume x4.42 la normale
 - trivago N.V. Sponsored ADR Class A (NASDAQ:TRVG, secteur Technology Services) jour 34.75 %, mois 21.53 %, prix 5.08 USD, capi 267049174, PER 45.1, volume x4.23 la normale
 - Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour 32.32 %, mois 201.26 %, prix 14.37 USD, capi 351326834.5359116, PER 83.5, volume x0.13 la normale
 - Icahn Enterprises L.P. (NASDAQ:IEP, secteur Energy Minerals) jour 29.44 %, mois -13.17 %, prix 2.77 USD, capi 2096782745.3411214, PER None, volume x1.76 la normale
-- Soren Acquisition Corp. Class A (NASDAQ:SORN, secteur Finance) jour 28.36 %, mois 28.61 %, prix 12.99 USD, capi 451186001.2810651, PER 77.3, volume x2.94 la normale
+- Soren Acquisition Corp. Class A (NASDAQ:SORN, secteur Finance) jour 28.36 %, mois 28.61 %, prix 12.99 USD, capi 451186001.2810651, PER 77.3, volume x2.95 la normale
 - Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 25.55 %, mois 65.34 %, prix 21.18 USD, capi 368583073.05275637, PER None, volume x2.87 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
@@ -38,7 +38,7 @@ POSITIONS ET INDICES :
 - Green Thumb Industries Inc. (OTC:GTBIF, secteur Process Industries) jour -24.27 %, mois -22.24 %, prix 4.65 USD, capi 1019791587.8450227, PER 11.3, volume x12.43 la normale
 - Curaleaf Holdings, Inc. (OTC:CURLF, secteur Process Industries) jour -22.54 %, mois -37.76 %, prix 4.88 USD, capi 1293062664.237624, PER None, volume x6.42 la normale
 - MMTec, Inc. (NASDAQ:MTC, secteur Technology Services) jour -22.04 %, mois -28.57 %, prix 3.75 USD, capi 373454299.1164242, PER None, volume x8.95 la normale
-- Progress Software Corporation (NASDAQ:PRGS, secteur Technology Services) jour -21.74 %, mois -30.06 %, prix 29.16 USD, capi 1191891364.4347827, PER 13.4, volume x7.93 la normale
+- Progress Software Corporation (NASDAQ:PRGS, secteur Technology Services) jour -21.74 %, mois -30.06 %, prix 29.16 USD, capi 1191891364.4347827, PER 13.4, volume x7.94 la normale
 - Trulieve Cannabis Corp. (NYSE:TRLV, secteur Process Industries) jour -19.33 %, mois -11.5 %, prix 8.85 USD, capi 1706403483.719234, PER None, volume x3.43 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
@@ -318,6 +318,8 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Watch Wall Street Rally Broadens as Consumer & Energy Stocks Lead - Bloomberg
+- [Résultats d'entreprises] Does Earnings Beat Change The Bull Case For General Mills Stock (GIS)? - Simply Wall St
 - [Marchés mondiaux] U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ
 - [Intelligence artificielle] Amtech Systems Sees AI Chip Demand Fueling Growth, but 2028 Outlook Is Less Clear - Yahoo Finance
 - [Crypto] Dogecoin price on Dec 18, 2026 at 2pm EST Crypto Prediction Market - Robinhood
@@ -457,6 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Power Upp closes 320-acre Bravo site for 200 MW - grafa.com
 - [Rachats et fusions] Burtech Acquisition Corp II Reports Power Upp's Bravo Deal | BRKH SEC Filing - Form 425 - StockTitan
 - [Crypto] HYPE price on Dec 18, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen - Yahoo Finance
-- [Crypto] SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws - PYMNTS.com
-- [Chine et Asie] Hong Kong Stocks Rise as US Tech Rally Lifts Sentiment; Rayson HI-TECH Shines on Debut - Moo
+- [Marchés mondiaux] Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen - Yaho
