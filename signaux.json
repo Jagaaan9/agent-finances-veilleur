@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T03:00:38.239519+00:00",
+ "mis_a_jour": "2026-12-19T03:10:39.641668+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43835.7,
+   "prix": 43820.09,
    "devise": "EUR",
-   "jour_pct": 2.32,
-   "mois_pct": -23.66,
-   "volume": 26.37823858,
+   "jour_pct": 2.28,
+   "mois_pct": -23.69,
+   "volume": 26.46947426,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,13 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 18, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOU1MX2owcDJwaFlkNE80dGRGSjRQTnBPclFNd3hGMnBCcmNraklMTncwQTBrblBQUW9rSXlDMmMwbVRYVzJ1OTJ0QWNkX25PRGEyY1FPTjl6N3NUR2FOLXpKUUx6NDczMXdycDVnY1FVR3JwRUQ1NklSY2JpM2xnZ3ktU0RMaUFCMG1kVG1mQldTUi00QzVhMEpGTW90UGFfOXBUQUpNVk03N2dqa19Z?oc=5",
+   "date": "Sat, 19 Dec 2026 03:07:06 GMT",
+   "vu_le": "2026-12-19T03:10:39.641668+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "China Stocks: Research Stocks from China Stock Market - GuruFocus",
    "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZQXNudlNZNEFXVlktR1diTjJnSDQ1bTFBa2R6SGpNemxsT3YxWE04bEpCWmZLdVg5alJrajBSS3g0OVA3bXNBaTdTTm9XcDhMdFhhWlNXVVlBSERIbXlqTHB2M3NZZjB6TUNR?oc=5",
@@ -6558,13 +6565,6 @@
    "titre": "MiniMax stock has rebounded nearly 150%: is China's AI trade back? - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcVhwMF9OV2FjUHdwa3h5NFEyRERrYUg1bW01MXpMSVpUbVBUSlBma2JjaXIwelI1ci1HT0JLSk4tQjhrYTFvSXZVTUd6YW1relRZT0VKd29UM0g3ZVU2M2VhYWhGdnlMZjctV19MVlFUZk1BbEs3NTFqM25sdTJNOHVURmxfdHZRYVY0NGk1VkxtQVJ1c1ZaUDJDT01mNkJVR1RhV1hqQUI0X0FINVM5RE94cGE1ZG5OaHpLdw?oc=5",
    "date": "Fri, 18 Dec 2026 08:16:27 GMT",
-   "vu_le": "2026-12-18T14:40:40.416585+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Rallies 12%, but Huawei Targets 2M China AI Chips - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYlFnWWNaMTJpMGFxZ1V2MnVWZHFjTkJLOFVocnRNTHdwRDM2YVR0SmpzbVJJeEt0Y1N0YUE1b2ZfdWJxaE5GRVRNQzk2Q0s0dTluUG5rS0ItWUtxelZPR3pvbmZxSkFWNHgwdFBxTXVIUnNESENqRnRBbU5YSkppUzFBRGl2akcySnI5ZF8xOEdLTGRWOFlxYXVWWQ?oc=5",
-   "date": "Fri, 18 Dec 2026 14:17:19 GMT",
    "vu_le": "2026-12-18T14:40:40.416585+00:00"
   }
  ],
