@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T12:10:52.440273+00:00",
+ "mis_a_jour": "2026-12-19T12:20:41.765569+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44206.83,
+   "prix": 44227.21,
    "devise": "EUR",
-   "jour_pct": 3.18,
-   "mois_pct": -23.02,
-   "volume": 52.26454245,
+   "jour_pct": 3.23,
+   "mois_pct": -22.98,
+   "volume": 52.40143738,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Export Controls Aren’t Keeping AI Chips From China - The Atlantic",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUk9sZXg4MlVfNGxRX0F2QWE0ZXRZMEt2QVlrd3U1eUh1NHA0X2RxNTg0M0Z6SjQ1MWhrakdlS2JMYV9qdDUzOWVSWl9hMXQ5RmxJaXR3WTAtaV9KeWtFZGh1MmpjdXM3MGxEbHVveFBZbmZGZkpZeUcwbXFnWElhZDRvMHZ5MU1xY1hRRA?oc=5",
+   "date": "Sat, 19 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-19T12:20:41.765569+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Will Bitcoin Crash in 2027? What the Data Says. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTTN5ckF5MGVsVE5hcWtubVRub3B1VFlzVFZqVkdNZ0VudUZ0LWxoTmF0aHU4ajgyU3RhcC1Hb1ZlaDZnbFd6dnRqaHpTZ1BCOTdYTW1aeUNvdEhFUk9VUkdqcnJlZC1JQ1IzNFdsZWRvRzNVdmF4M0ZQUktLYk9yRXB0ZVpOal9qT25ZX0RCaTJuZw?oc=5",
+   "date": "Sat, 19 Dec 2026 12:00:02 GMT",
+   "vu_le": "2026-12-19T12:20:41.765569+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdDNqcEpyZXhPZ2NZYWRQWlJsczQzbjZyTVJtd0hUVVVEWHVhcWdDOUY5cjRHNkQ0Z1dPNVh3THVlNjVkc09GcU1hNXRIVHFyeUhPX3FtdEFYRk52eXNMUzFCMEtMaWFVNkxmemU3a0IzYUVBTXFzOTEwOG5NUEY2RHlCdEthZ1F4MlVjdVVfUnBhQQ?oc=5",
+   "date": "Sat, 19 Dec 2026 10:20:00 GMT",
+   "vu_le": "2026-12-19T12:20:41.765569+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Down 65% From All-Time High: Could a US Dollar Reversal Signal a Market Bottom? - CCN.com",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9RWlpGSGstQ0xrVzlZZHQyaWo1UkItSl9EZEtmMnVoWlktZ3VYYVdZN1BqREJSOE9NM1N2a0ZVaHhTRHNZa01yU3hCLUFTWDViNk5LMGh3Wjc4T1ZPcUlrQm9Tek9ucUlPQ0ZWbU13UFIyRjRzeHlFOTA4UEQ?oc=5",
+   "date": "Sat, 19 Dec 2026 12:07:16 GMT",
+   "vu_le": "2026-12-19T12:20:41.765569+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 19, 2026 at 5am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVnh4bEJwcHhPZHJ1V1FSRDc1aTF0aG1fRkFsRVRYZ0ltblhQeFJ4SEd5Q3pza0dfNTdMYlBuRjFEaThqUmxjRy1hNnZGLTdGZnBLVVlMZllfcTdIQWY1MjZDWE1MTWsySmVFS3lDWHh3WUc1eUl0c0RKcEJod1pLTzdhSGJBOUZGSUFvQkxHYmw0MUFiaDJuUzU0NUNSekpUQzEwcnhsZ0RkdTF6X2ZrZ0Q2ano?oc=5",
+   "date": "Sat, 19 Dec 2026 09:11:28 GMT",
+   "vu_le": "2026-12-19T12:20:41.765569+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic referme ses modèles les plus puissants pour asseoir sa domination dans l'IA - Les Echos",
@@ -6531,45 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWlNzZDUxNW5rTXlvUDZMbkVkNFotSGdZRWU3OUNKa1lZdGhpZVBqWFE2VjNlWWl1ZjQ1UlNlS0dmMV9DT3hCeHJDZVVMUlRQcU9FVno2MW9BNEVQc0RIdVBBd1RfVGRta3NBRjR3TmJSa1R6OTFEX05sRGMzZlJSTUJiRktlS1lxajJGdENvVG5UaW1iV2N5MVY5bGpudw?oc=5",
    "date": "Fri, 18 Dec 2026 13:03:00 GMT",
    "vu_le": "2026-12-18T19:00:22.248320+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SEC Staff Says Some Crypto Lending Pools Fall Outside Securities Laws - PYMNTS.com",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1hoSUxCbnUxclVTOUVqZnQxX21OVnNIS2FneUxwMlVURzM4U3huWHV2VHk4emFEeksxUUwxRFI3aFpKQXlfZGU0NGFlaXVJWVlmRVNJUWJnenVXWDkwOWNXQ2pvbEd2d3NEQkhBT1pnUHBhMlJabW1JNjFHRFllM2h3OG9YR2drTjhzRjR3WVZyU2FWMEtmRUluLUMzU2NlaFJFM1pXZ3E0clVxVXZyLUZEZw?oc=5",
-   "date": "Fri, 18 Dec 2026 18:42:11 GMT",
-   "vu_le": "2026-12-18T19:00:22.248320+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stocks Rise as US Tech Rally Lifts Sentiment; Rayson HI-TECH Shines on Debut - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQlNYbG9YV1VzQl9HYkhVZ0wwZUp6bHRieXloRVo0T0tNYkowc3V3V2xZVE5PR0QxbEQ4T0tHZ3hUaXU1TWswdmZJX055OFVQYnRNNUVYZlhzQ0RzczVlWGxYbFdQRXZPSXRNa2RCVzl0M1RnMGRNNk1RQ3NIMVFTOERLbUhjNG9xLTlSU242QkFIMXB2WTR6c2ZSTU14c3M?oc=5",
-   "date": "Fri, 18 Dec 2026 12:59:42 GMT",
-   "vu_le": "2026-12-18T18:50:40.709395+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wall St rises as megacaps, financials offset Micron warning impact - Merced Sun-Star",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwRVhZSU1Jd3hNSTNTakZlbHp4czRCVFFFT2dELW14YnV4OFJQYlBHUTl1UlVGSktrQnJzcGJXdGZHNjg5b2ZjWVQzT0hIZXJZT1U2a0k2RUZpV25xOGFHdHBrU1Zzb3pRYWJMc05yUk5Lc1E?oc=5",
-   "date": "Fri, 18 Dec 2026 10:54:00 GMT",
-   "vu_le": "2026-12-18T18:50:40.709395+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "PHLX Semiconductor Index(.SOX) Stock Price Today | Quotes & News - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxOT0xzMTZVa25pTlpCRVNMRlhjTjc0TEJObDlrV2hOWjdUZGxTQno5cHNWeXRvV19mLTltQlVlX1U1ZXlrc0dkUDFLb2o5RVpiWTBXT3VxcUNwTmFGbUc1T1pPR25YOEREMloxb0JaVnlGSWFWMUtXVm5nVktvM1ZfWmxjNkt1Qng0Z0w4T3cwREZGbms4QWxRZGgtMWV1RDAwZEdWcU5hREVxQXdBclB1d3VSaS1NV1dZZzBDUDl2aEJMN2pnR3ZtQ0FIaWlsRHByYWdfd2lpUkpQbnBNM3lYY1c3bUx3RE96WEdqcTY0WFNwWHJrWl8tQ3Zvdl93bnBoNUZ0ZEduYi1iMkF0ckFMaWFJVElwdWhEWlpEcC00dHRCV2NiYzBQaUFhUl9jWXVjazRvUEtiQlFHUHBod3VyUURkd3U5UUxwanRSR2hFb0RtY3RaMzNfanVfVGdwQU5EeG91THN3c2U?oc=5",
-   "date": "Fri, 18 Dec 2026 17:51:20 GMT",
-   "vu_le": "2026-12-18T18:50:40.709395+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "General Dynamics Just Suffered a Double Downgrade While Lockheed Martin Extends Its 24-Year Dividend Growth Streak - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkZpWGhjVVY5NVVIei10Mm8xcG1SYUtLYzR4SkwxSnFpbXBYQ09yckRUejRYajJWbEZ5MnJyNkN2VmRkOGZnc2hHZDduLXdMU2t6Y0Ewak9DSEppdXdTcG5vYllTOFJRck5oV2hjNjVzSUdCVTVNM0p3UUdLLVhKNzdkQTgybUFWUGlYM2pXVnNId1RZN3kyOW9lU2ZwQUhhYmRxVg?oc=5",
-   "date": "Fri, 18 Dec 2026 18:17:58 GMT",
-   "vu_le": "2026-12-18T18:50:40.709395+00:00"
   }
  ],
- "erreurs": [
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
