@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T23:29:41.803823+00:00",
+ "mis_a_jour": "2026-12-19T23:30:40.187387+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44140.56,
+   "prix": 44142.4,
    "devise": "EUR",
    "jour_pct": 3.03,
    "mois_pct": -23.13,
-   "volume": 93.91256841,
+   "volume": 93.92388699,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "DZ Bank salue la résilience des marges d'Inditex et rehausse sa cible - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNzZwSnR5MmdjM3RtMncyZGg2aXZDeFRWRHE5cld3RU10bmRwUjFMczgydUdJSy0zTV9TeXVJcTFKNC1nS1hSVjBDUGdSUkRZMDUxc2UzNzRIa3hNcWxlWDFDUzdkMzdRSzFxZXVKNmpNS2FMejZMaE5wbjg2OW9xU1FFVjNldkc5LXBvd2lXMHRTVWNzcDlWbkJ2aV9hRmpMcnpnOURKTnkwMDVtODZHQW8ydWFoTXdkSkFLRVB1d185VkVPZFZ3TC15d3dfajlCbGFwVC1pcXg2dFczSTNkdWlUclpKa0pWQlQwNzlIX24wT1FRQmkwQnM2cDRhU012OFNUbkU5R1U5Zi1vbEdQVg?oc=5",
+   "date": "Sat, 19 Dec 2026 18:39:00 GMT",
+   "vu_le": "2026-12-19T23:30:40.187387+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La \"Silicon Valley\" promue par Macron ne masque pas une recherche française fragilisée - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOXZFV0JxZlZ3RG4xM0RUMlhJaHNlZ1E5RjFKSk82dWNSQzVIcFdvY1ptNUxnUHRXLWJZWHhwZjlXUFBPZDA2bmNnamtNajFhQ3duNW9POFotUElqUm9wa24xSUdTTGRZLTdzN3RpZ2RjUWpMRktjWGRGNVZqUGhyc01HcW5SUjd2dXJUVWxUUEhYYnVZbXlLMUxrNVA5bTF1aFBUMTF3YjdpamhLOUZDQnBOWU92RVNreEFpakJrMWpSeF90OWN1Qy1qUTRUZzFIZHk4emJzWVIwY3piaC1hSHA3bk5hbW5iZGxCdzZ5bVFJaWE1eDNOUGhfdktGdWZzVVdXU2puVTBUUFFvRzhFMQ?oc=5",
+   "date": "Sat, 19 Dec 2026 09:18:00 GMT",
+   "vu_le": "2026-12-19T23:30:40.187387+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Paris : les tarifs de stationnement en surface vont exploser pour les visiteurs - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRmVZckZFX1VvYzZ5YlhYU1llVUFQbjNMX3ZZeVNVVnppcHRUVjRxeE1POHZXbTlydkNsbDZDR3VHcTA0VUs4akhYN2ExVDJHY2RIcmdHc3diSkMwQWxBSFp0bEVISWh5MnpPLU91LXRsSW5XZEU4VDJUWVZyY25Sbko2M3VUaThCbkRIb2Racl9EWi1ERnM4b0V1VVZXYl9TNWpuUzZKcmNsYW5XUDJEekt4NjR5TDhKcDB1ZVVvd2J0d3V0YXRNUUhXMWtBX0M3dUhGOWFOOXFZb0U2RloyUG03N1VmdXRPQVY0VVQ5czd0aW9QeXF4NlZmc3YySk1BVXAxN2ZVLUc?oc=5",
+   "date": "Sat, 19 Dec 2026 18:39:00 GMT",
+   "vu_le": "2026-12-19T23:30:40.187387+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or le 19 décembre : les cours mondiaux de l'or baissent de 2 %, les cours nationaux se stabilisent. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObVN4aW9xSW9wZ1k2UTF5VTVNamx4VFEyUlRuWGtkVUNOWEotQUlOdkctMk1XVWZ0ZTNvM1RzV2Z3N01FTFhud3FnX2t0dWZ3V0xPWkQ3M1VuMTNJRmtncWZJQXl6UEdFS29xRi1LclhWTC1FTE5GN2NfZzFFUk9WSWpWLWxqWWNxRFo5dTJOVXpvZWo4RGc?oc=5",
+   "date": "Sat, 19 Dec 2026 10:36:34 GMT",
+   "vu_le": "2026-12-19T23:30:40.187387+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Invesco Exchange-Traded Fund Trust II - Invesco RAFI Emerging Markets ETF (ARCA:PXH) Stock Price - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96dmxRS0RuS1ZRTS16LXB3OHJxN0d3Q1pwbmRMRDA2N2J4dGhHdG4yaEhaSnh5M29wSzE1eGkwc0ZUSW8zSGxtTEh3?oc=5",
+   "date": "Sat, 19 Dec 2026 02:58:17 GMT",
+   "vu_le": "2026-12-19T23:30:40.187387+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin Stock And 2 Defense Contractors With Long Term Revenue Visibility - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYlE4Z0p1RTFPNmdoU3VvcUFpZVJzY0tnTHJ6eUpmMHpOZ2FZZHo3MWxSaGZPR2JzTm5PSUxxcFhBd1dSZ3Jkckp5Q29acDRyZXNSZXIxaEF1MGdzY2FKOUI0bERFR0ZmRUVrNzlZYVF5Y2w4d2U5d04tMDZkM1dFWmVuY0Z1YUtLTHpIQ0tPV0NJV3hqSktqa0Yyb0o?oc=5",
+   "date": "Sat, 19 Dec 2026 22:09:46 GMT",
+   "vu_le": "2026-12-19T23:30:40.187387+00:00"
+  },
   {
    "sujet": "Petites valeurs en croissance",
    "titre": "Cigna (CI) Stock Looks Undervalued Despite Pressure On Earnings - Simply Wall St",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQd0JSNEFoczZxRDd3LTVYamhZU09YUjB3RmYwRlZIck01bEVwa05iM19TUnhkWDBObHd3c1lkN3pfNkQ5dDRGako2Y2huV0dCV2ExM1hvX3hIYWRCV3E1SDJMODc1MllvUFZaSUlEaHpKWkl6Zk5Ha0tzY3B1MnpjWXNEWV9BTHVhVUc3LWhhUVdDOHRWRng5a1I1RHZMS2FydE1CQllINkJvNGhZdHJJcDJ2bnloY2d5Z2hsbFRtTjdsT2h5RFhZY21NRGxmNFh3UW5oamYxSm5aMmIzVXFQS1lmTG15d3VfWndWV3JiaElpRXJ0VXBn0gH8AUFVX3lxTE43dFgwLTBCaU1pbVdaOTFEVENkSmFmWTlTaEl3SjlJeUJCQXUwUk9ZNEtYRXN4Vjc4RDF6UEJsUFBVazYwMmpfR1ZIMHRSSVVsUzkxNURRUWw0WG5vNU5lM2diaHUwUmV2dzF3V3FubmJTbHdvMUFtYXQ4cDFUa3lVTnAwUFF6VkxkM0paWkhsNmgxRFhpTVdLODVwQWpIeGM1aGY4ZDFEdl93SzV5bFVvakQxMUxaRXk2WHZPUWNxdXU2c1lUelp3OFpJWDFnVUN1MHZKRWRDSG42YVMwOHFwOVhzdklYbFZHeUhibkxFWlZVWWtxYkw3MVNKNA?oc=5",
    "date": "Fri, 18 Dec 2026 18:19:17 GMT",
    "vu_le": "2026-12-19T11:20:52.551828+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Micron Beat Its 86.25% Margin Guide and Guided 87% Again. Its Margin Has Stopped Climbing - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQThiUWZ1LTg4WWltekYwd3kybDRvY1JPMDU5cy1nTGd0ZzNTSlMzeXNMTklnT3ZfTUZmb3Eyd1JYMlVGckxrRG51b1dfWF9qWXY5Tjh4QW5ZMDlvUXNFYmFaX0xvR2ljRmZqTFRVVVRZMzAwTHpleDVwQkptUENDak95dU1HaTl6NWFzdUdaSFdLUWoyZFJlSlJXQU1zbkVPbFBiOXJPUEJsaXNXTzB5ZC1KYU43UQ?oc=5",
-   "date": "Fri, 18 Dec 2026 16:29:26 GMT",
-   "vu_le": "2026-12-19T11:20:52.551828+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "'I Want To Buy This New India': Foreign Funds Are Ditching IT And FMCG For These Stocks - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd0QwWmZ3WW5XclFmeWNKTFl5QjZKSDloaklxVGpReF9NVHlsSTl1Vm9DNF84T243TFljc2swSy1fbmNSMzRINmthb1pHM1hpYWh2VDk0OGQzT1BHUUN5Y3dPMXhZejBZcmd4R3M4bmJMNGFOb2JzWUlHZ290X2lRSFBTTU1jTG1XbkJVcEtGRVJzOW44ZDd4aDRQYXktYnhVWC1CQTlrRmdubnBkMm5nUWp0VW9zOFVaYWFwakJKekNxVEl0NG5aStIB0AFBVV95cUxPQW91b2JPWHlHbUFkZnNiNzV2SzFodFRla1cxTmNtb3hTZUtWMWVrVXJ3QkJaczdfVE5aR1hVR3ktNkRuVzliSU9FZ0NxTWlfd1dLQUdKRjA2WEg4SVdOQ29GNEp0YUxQT1c4NXNwNkJrYzRsMmtDZmxDaXdmUjZfdU82UF9tQ09fR3QybjN6RmxvNGdMRWxIQThKQ2FKZUFmZ0UwWlpYVlZaLWs4NUZxbENXdHM0M01sOUdkSXd1cE1GLS1fVXluMzBVT3ZDd3pl?oc=5",
-   "date": "Sat, 19 Dec 2026 10:07:25 GMT",
-   "vu_le": "2026-12-19T11:20:52.551828+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Soars on Nasdaq-100 Eve -- WSJ - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZzhiNkV4NTdQT3RUOWRER2ZkNE9TQzFtNnVJU3dYMUJxX29mQ2Y1Y3ExRndmSFZHTTVzMkZac1NLSFpjX3A1NUJVYkpDMjNiOXp4dFhBWGxHNFpuNW00MDdvNVBMTUJnLWRkU2lOejBKTDU3LXBOS1pfdHJYVkN4NlhjVzJZRlptTF80enUxcU4?oc=5",
-   "date": "Fri, 18 Dec 2026 21:15:00 GMT",
-   "vu_le": "2026-12-19T11:10:39.003809+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Malgré les introductions en Bourse record de SpaceX et d'Anthropic, pourquoi l'année 2026 est moins exceptionnelle qu'elle n'y paraît et que faut-il attendre de 2027? - BFM Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQU1VXYjVGRl9scGJtU01GWXJXaGM0WTNpcmhUcV9XU1pzLUtpV18zbHRJRHpjVGw2M0ROMWtVYW84RFlZbVZxRFd1eUdlQ1VzVHRKSG5HaVpwOWh5WUtQTElzWmxDcW5veU00MVBCN1Y2TlFvUkUxYkFXczNOSmNVNVVBMHF0OFg4UWQ3Y0hrMFVma01ubGJpR0IzaVZKeDduNV9ETTFTR1lxWWRaa3FaRUliWkViRE1MQjJNQXRDT1NvLTFlZGl0cWZOTlRJZFZxRkZBTzZnd2FRX2V0SnJfVlhCSzE3cXNzVjVHTnBKb2Q4SlQyVXFBUGtyaU5IdU5SV3l4bHotdldMcF9wQ1d2blotc3BQLTM5M2tmdld6VVJmTmpZQkJXZXVWZlJHcThFa2JXTG1iZWJ2dlZuUDlIWTJwSlJiRWdqTXVUcGlrYktrdzZPcXhZag?oc=5",
-   "date": "Sat, 19 Dec 2026 11:00:00 GMT",
-   "vu_le": "2026-12-19T11:10:39.003809+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
-   "date": "Sat, 19 Dec 2026 09:27:48 GMT",
-   "vu_le": "2026-12-19T11:10:39.003809+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wells Fargo Sends Stark Warning on Micron Stock - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUWdkN1hjNlVocFE1TV9yLWRPSDNkSXY3ekFOZkkyM3dCdEtGNktUcnBvazdpTDQwc0g2eEpMOWt5aHZBbXZ3TVVrNVo0Zk9kV3gtMUx6NE01QjI1TlhlNXBkcTVLeWJjOUl4TXV1R1c0NWhPR1ZKRDctNFFiMHYyQmw4RWpWeFV2S1pLbEJURkMtYllaS0tUZl9EZ3VoOU55dWNyYW81U1R6RzA?oc=5",
-   "date": "Fri, 18 Dec 2026 13:53:55 GMT",
-   "vu_le": "2026-12-19T11:10:39.003809+00:00"
   }
  ],
  "erreurs": []
