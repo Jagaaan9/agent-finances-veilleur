@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T19:20:40.566901+00:00",
+ "mis_a_jour": "2026-12-19T19:30:38.807293+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44027.57,
+   "prix": 44027.93,
    "devise": "EUR",
    "jour_pct": 2.76,
-   "mois_pct": -23.33,
-   "volume": 81.75695419,
+   "mois_pct": -23.26,
+   "volume": 82.04084153,
    "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "[Calendrier des marchés mondiaux — 4e semaine de décembre] Les prix, facteur clé du rallye de Noël… Les indicateurs économiques américains se concentrent juste avant les fêtes - www.theconnectmoney.com",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wOURPejhyZVJiQjgxanoySHVzZkhYMzBmc0g5UjBObnJwOVozLWVXYXJCQVdablpYZlktSE4tREZtSW85QUZlZEZBNWNFSjNVMEw3UFptNlBrd3kyMndwRw?oc=5",
+   "date": "Sat, 19 Dec 2026 03:25:00 GMT",
+   "vu_le": "2026-12-19T19:30:38.807293+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "What Moved Markets This Week - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82U1kydDdoNVpIbFBsTER6OHVPTUZpdjA1d1BwaDExb1M2OHlBc2dtb3JSaEJXMXh5WjJDWmU3UGhFdnRkWWZOS1k2V05NVy1OSGNZZ3ZiQW41dS1fbG5zck9yRnlwc1l4cUZMM2tQLUlmakUyZG45QQ?oc=5",
+   "date": "Sat, 19 Dec 2026 19:00:28 GMT",
+   "vu_le": "2026-12-19T19:30:38.807293+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Swarmer Inc (Z4B.DU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9raV9lRHZOQzA4elRXcEt2cUxRQ2dIREJjNnJHRlhjUmg2S3VZT0hnXzBmVUJyT3JZME5DX2dkMmgxa3d1VFFQaTN4YnBYS0h6SHVtWXJQajJqbnpUTjRldGZqN2N1dnZy?oc=5",
+   "date": "Sat, 19 Dec 2026 14:51:37 GMT",
+   "vu_le": "2026-12-19T19:30:38.807293+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wZ2NvWnRhOTVrbGEtQnVuLVNNcTNveHpKNTBnYVJJSlg2RXFlVDNNeXh6WW5vMldSYU81TXM3Ykw1eExSazExWVlnbGdPRlI2NWlERUIwLUdFa09pY3R4cW94bExOWTQ5WjctOEk5LVozM2VpVU5B?oc=5",
+   "date": "Sat, 19 Dec 2026 15:17:07 GMT",
+   "vu_le": "2026-12-19T19:30:38.807293+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream - Scripps News",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX0YteDFzSEpnMmVsTXBjTlV1YUZXend5NVdpN3l1VnFCbmhmT3VnLWYzQm9venVOTG52eTB5LWxERVN1cGp5cUl2c3dMaS1hODA0M2c0d092anZzNFlBbHI1XzVJYVJyMlNOUmh0S3RaM2paUm9qamhJQmFTbEhpMkg4TEt6NlV6aDUxd1FpeTVRT2pCYUl1VUVoMWU4Y25NTW5sRkp3dmpqRmxvYUI0?oc=5",
    "date": "Sat, 19 Dec 2026 04:05:12 GMT",
    "vu_le": "2026-12-19T05:30:39.988502+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - WTOP News",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaUQ1dUdXLTVlU0Y1S1hoVEQwcDNrZ3NmR0FEdUVpUVpJeXRUczJBenFjdGZ0YjhTSG5kczZBM29KbHN2TmxGOG92TC13Z05vc29wNTUzM045YmhoLWdTUzk3TTYzMWxsWnlHSG9aSlJvck1iSHVmODRNWEtaSVZxV1FlNnRZZi1Wa0dXYWt6ZXhaVFYwSnc1c1Qwb3llVGRTYmJydzBHLVRLRXhwUkV1b3A2c3Z5dFR2Mm9lZg?oc=5",
-   "date": "Sat, 19 Dec 2026 05:01:36 GMT",
-   "vu_le": "2026-12-19T05:20:39.816915+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed prévoit de nouvelles hausses progressives des taux d’intérêt - Finance et Investissement",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbjhCblNIVW03b0JuQUNUWVdOemhYaHh2dHo2b2w3Q3VvUE93RG9qT2JpejZvVzFMbThzVGYzQWQzWWV5YXoxTHRoYWFYcE1rMmlGYlFfQ1ZhM2Y1RjgweE1KUXBCSExnSU91SWVOUWxvSnF5LVR3WENmMFVwd1Q5UTFyd0pJNG5vc01VaVJZQ0U3TU5WY2ZyWWVSYlQyVm1GaUdMeUlzZDZmWjk4R0xuSnRDUEIyQnJm?oc=5",
-   "date": "Fri, 18 Dec 2026 13:11:25 GMT",
-   "vu_le": "2026-12-19T05:10:40.266494+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks extend gains after one-day surge - Financial Times",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd21NWHB2bXA2dk9XZzFESlY4QnNVMy1yTkdhTkR0aXItWkktUFVqS3Jha1VSN21Lc0JiSU1WS2FIakZ4QmxNbFROVVQ4aHN5T1pSMGVVMWtTUDE5N3l3T3hLSW9zMDltc1lVU05qU3NBdUhlYUFpU1U2U0xEV3ZsRjBlc2w?oc=5",
-   "date": "Fri, 18 Dec 2026 21:06:15 GMT",
-   "vu_le": "2026-12-19T05:00:38.596991+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Could This Forgotten Cryptocurrency Ever Reach $1,000 Again? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZXlDZV9CbnRIdEZpS2xHYWNlSW5wRnlKdFBRSEt6ZlRtbC1qTlI5dFhVSU5lNC04cjNJQnNHZVRuOG9pNjc3WjNXTlJydnM5aThacHloaTBDeGFETFBvRFlUMlZ5SmRvbjFha0VQMjFjTGp3Z2NhQklpc1B0cHFGQUNuWklfTU5aOVQ0dGNMVm5PVnVMRDFjVjZUS0ZxOTZteXMxWGhZOXJTSGZHN3RqMTJtNkFRUTA?oc=5",
-   "date": "Sat, 19 Dec 2026 04:13:00 GMT",
-   "vu_le": "2026-12-19T05:00:38.596991+00:00"
   }
  ],
  "erreurs": []
