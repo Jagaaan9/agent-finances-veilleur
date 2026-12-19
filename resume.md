@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43734.81 EUR, jour 2.08 %, mois -23.84 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43908.48 EUR, jour 2.49 %, mois -23.53 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Paris engagée sur la bonne voie - Bourse Direct
+- [Banques centrales et taux] Les pressions énergétiques influencent une série de décisions relatives aux taux d'intérêt en fin d'année. - Vietnam.vn
+- [Chine et Asie] Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships - South China Morning Post
 - [Défense, énergie, matières premières] 3 Defensive Dividend Stocks Retail Investors Are Adding For Higher Rates - Yahoo Finance
 - [Bourse de Paris et Europe] SPIE Cours Action SPIE, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Le dollar américain s'apprécie pour la huitième semaine consécutive, le yen reste faible malgré la hausse des taux d'intérêt de la Banque du Japon. - Vietnam.vn
@@ -452,7 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week - Yahoo Finance
 - [Crypto] SOL price on Dec 19, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Crypto] Bitcoin Tops $47,000 in 6% Jump as Crypto Rally Wipes Out $313M in BTC, ETH Shorts - Moomoo
-- [Banques centrales et taux] La Fed envisage de nouvelles hausses de taux en 2027 contre l'inflation - Bitcoin News
-- [Banques centrales et taux] Hausse des taux de la BCE : votre prêt à taux fixe est protégé, mais ces 2 formules risquent de gonfler vos mensualités - Bourse Inside
-- [Rachats et fusions] Dubai Islamic Bank shareholders approve proposed acquisition of Emirates Islamic Bank - Gulf News
-- [Rachats et fus
+- [Banques centrales et taux] La Fed envisage de nouvelles hausses

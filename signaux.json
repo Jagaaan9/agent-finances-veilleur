@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T17:41:34.323630+00:00",
+ "mis_a_jour": "2026-12-19T17:50:41.092972+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43734.81,
+   "prix": 43908.48,
    "devise": "EUR",
-   "jour_pct": 2.08,
-   "mois_pct": -23.84,
-   "volume": 75.46399992,
+   "jour_pct": 2.49,
+   "mois_pct": -23.53,
+   "volume": 76.64084455,
    "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,27 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Paris engagée sur la bonne voie - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUWNiRlA2ZUlCS2tVMFhud0pNdVRtbE1SMkpQRm1RZl83ZDh4eWU2MjQ4R1gzZFltM2VMOG9WUFRCQjBrYnRZeHNmY0NVOEJPUUFyTFNUYWo1aDJQN3JjZFdoVW1WNlpaVklna3JZaVJQNllWRERfZ2g5SlRLT2wtR1NsMi1ZcTVoNDRJeVJTR0h1cHRwVzRyWXExUC1kVzVGM0VtUXIxNFd3d2Q4RmJtUXEtVFNqYmZHLVo5Tmluc05NMTYzMmJCNWhDN1ctV3RlT0lxTGpoY3h0MHlSdkFVcQ?oc=5",
+   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
+   "vu_le": "2026-12-19T17:50:41.092972+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les pressions énergétiques influencent une série de décisions relatives aux taux d'intérêt en fin d'année. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMDlsbEo2QUlhSC05RXhFZ0FuckRTZTVDVDlxMXdGeHg0QW5CcC1vSGNyVnZEOTRwMWxqZ0dWOXBNWmpJeFhpZ2VEdnI4MVI1U204WTRfM2lzLUR5dXFSdWU3aGI5cHItNHVWQmJjLVlMM3VOVEJIVXo4QTBJWEh5SW9iOWlSSG82RDl3LTE1dw?oc=5",
+   "date": "Sat, 19 Dec 2026 02:49:35 GMT",
+   "vu_le": "2026-12-19T17:50:41.092972+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRWxNWkZHT0dScGFtQUUzY1JURjg5UUlxV1JDdWw1bjRXRmRBVWpwamJTcENJeUFETks0a1FSc0lvLU02MGNRT2w3c0lEV0dpYmZxZWVHdjN3alpuVHN0QU1yUFhjdHUtZHlTcVFpUFI1Q2xQWm0wcHhRQjBhRUtYSnl5M3VIaHlxSEJOZ0JwdjJURW1xTlZoelc0RHJzN09BQTl6bHFnNDRrb0M1WDBEZEMzQld6QVJYSU5oYXk3UnhTdEg2NjF1S2JR0gHKAUFVX3lxTE9FbE1aRkdPR1JwYW1BRTNjUlRGODlRSXFXUkN1bDVuNFdGZEFVanBqYlNwQ0l5QUROSzRrUVJzSW8tTTYwY1FPbDdzSURXR2liZnFlZUd2M3dqWm5Uc3RBTXJQWGN0dS1keVNxUWlQUjVDbFBabTBweFFCMGFFS1hKeXkzdUhoeXFIQk5nQnB2MlRFbXFOVmh6VzREcnM3T0FBOXpscWc0NGtvQzVYMERkQzNCV3pBUlhJTmhheTdSeFN0SDY2MXVLYlE?oc=5",
+   "date": "Sat, 19 Dec 2026 04:18:57 GMT",
+   "vu_le": "2026-12-19T17:50:41.092972+00:00"
+  },
+  {
    "sujet": "Défense, énergie, matières premières",
    "titre": "3 Defensive Dividend Stocks Retail Investors Are Adding For Higher Rates - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjNMUkp4Z3c0MnlSR2VuUzg1aTFOMnVhdnctSFRkNUN0cC1ia0NkX0phRUFUSFlfUWtmZVpMaVRfa0tYY2pGYzROQVlNWGtORmVnWm1XeTNlQktoU3FUYTVvV3NvVzk3dkJRQXRVcHlLc1Jad2JpS1pBajlCV3dvOXlia0Y4WFEybk93aVFQdjdjVjlrRlBCemktenFkNjZC?oc=5",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUE0OXBNWVI1dE5Da2s0R2hrTTFZOVh2VGFPS2JWQmV4S3NUMS1paVFUdGVVQUdGd3lMTG5jbkJpWS1HOVd2SU5oZ3R0UkhsRl9QV1FmV1FSZDJhWldKa0ZFd2VlZ1VCWnQwejBUVF9LbVRkazNFYVgzcDE2V3otQ01COHJfY3RwcC1SbE41YVl3Ty1GeVpmZEluR0xqdlZKVFRaTXc1SEQyb2dGUTNZ?oc=5",
    "date": "Sat, 19 Dec 2026 02:07:01 GMT",
    "vu_le": "2026-12-19T02:10:39.010789+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 18, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlNLNHhYLW5Sb08yVGp1Qnp4U2gzVkoyUWFlQ2pNX2txdGk4c1drRF9QZFRvTWdlZnJ5UGFaWktPOUdfNlpXNVYwRm5UZnJmSmdqOFJKZ1pudGlXX2tHQkRZRE1yZkJKWFZtOUJWY3lCcWpua2ZhTEVuZnZyXzlHYlpwVmk2WXZsMVRrNEczdDY1R3VXSHBSZVZWbXJHSlZjc0ZqWWU3bHA0UnhNWk1N?oc=5",
-   "date": "Sat, 19 Dec 2026 02:09:03 GMT",
-   "vu_le": "2026-12-19T02:10:39.010789+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbmdRSmg3UjVzcTBJUEs4bWREMjdaWGxVal9qdTVFRXNRN2ZKcXJqeUFnTkdYS0hHdk1ZRU1BTmNpWVhlcExwRzc2dDVIMnltSVBaM0c3ZHRTZk4xbGdBTnMzSFV1MGVVa2tGZGw5blpQQjJicEk5RVgyMERPbzRXS1ZnU0VNNF9qclQ2WUpCWXJYbzBjTjFaM29VNUxwRG9PWHpPWERWYW1BY1NKRnpKc3plYzJrblQ4aFp5Y0xTNy1QQkxTTFJrTjRFdWJhWDU2TVZ2UWJNd0pfMzRTUFBrWU1R?oc=5",
-   "date": "Sat, 19 Dec 2026 01:17:21 GMT",
-   "vu_le": "2026-12-19T02:00:38.937502+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "AUB to sell Tysers Live to Jencap for up to £74m - Insurance Business",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWDFtT1ljcXd3dUYtVGNmNkFiUF8wVXBlWjliWlJyYThhcVFSb1lFT2R6RDVWckREeHhGbGQycWpXeEtYSnZMTWdlWS0zaERkY0tyY0Z3cWxqYlFGclVabzlydUktR1lNNzhVV1JodHRpVHRuTktvbF85VFA2RnEwNVJfaUtrX1VhLUd6UVhIT25GRGxaNkNnMV84Wng0VXJKb2VvS3FRZjh3alhqUVdSMWdfaER0UnVtT09KZEhiOHZoMVk?oc=5",
-   "date": "Fri, 18 Dec 2026 14:50:03 GMT",
-   "vu_le": "2026-12-19T02:00:38.937502+00:00"
   }
  ],
  "erreurs": []
