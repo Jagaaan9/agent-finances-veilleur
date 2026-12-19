@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T18:20:41.390445+00:00",
+ "mis_a_jour": "2026-12-19T18:30:40.558158+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43799.61,
+   "prix": 43753.77,
    "devise": "EUR",
-   "jour_pct": 2.23,
-   "mois_pct": -23.72,
-   "volume": 79.17469282,
+   "jour_pct": 2.12,
+   "mois_pct": -23.8,
+   "volume": 79.44778727,
    "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "News: Paramount-WBD, FIFA World Cup, NFL and more - Sports Media Watch",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1Q1VUVhOWVXbmpRaWFDOWg0U1dtNkozcjJ5WkJObUIwSDgzMDFWSTdrMk5oZHlwVkJ2Z0NHdzJFOTQwbUNvNWVGVGRrUTE3SkpoMTktSDZzXzA0MVVMZFlrZHBSOG43MlRyMmpjYzFFMy1IcjdnMFNESTAtbWhBTkFTOUNzVFRpUGdXNHB6V1lBdFk1R3VnVVlwdWlEbEF1clcxNjRoTQ?oc=5",
+   "date": "Sat, 19 Dec 2026 08:04:15 GMT",
+   "vu_le": "2026-12-19T18:30:40.558158+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Voyager Technologies (VOYG) Stock Soars 15.2% Today - GuruFocus",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdmJXQUZzQ0xWWkFYNHRYV3R3dldBZ3NXMWlIMmsyQmFGaFFZX2RLWXVVcnhrT1NBQ2tOX1ZicVdpeUhFSkNvMGNsbVFENGpfU25uOUVhUnZmblIyYWEyNWtBUFVBelhDTlBCQ0cxb0ZPbm5YN3RXQnRWRFdLTklrZ0pYR1ZfdjE5SDJMdGItQQ?oc=5",
+   "date": "Fri, 18 Dec 2026 21:08:09 GMT",
+   "vu_le": "2026-12-19T18:30:40.558158+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "What Is AEVEX (AVEX) Gaining From Its Government Backed Composite Manufacturing Deal? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWRvN0t6VnJyWEJPVzBNTHJiRUxoZVZ0M3RMVEdRZ3VHQVRoNnlGeDJ6NVdMcUNnV2lEN0poM1FSbUNOTkVkQVhzSFhnRkdKRFBPZFBZeFJXWURscVdFRk1Ec21KX202N1F3T0hZVV9HdURSOU1Ba2R5R0xOLVJlMUgtNjlXOVFGS05vc0JRTWQ5bDk5REloOUw5X1FZQUdZVlM0Q2Qtd3pxS2pNZ1F0VG51LTVUVzZBMmdNSmlzS0FCRFNnY1HSAcsBQVVfeXFMUFZQb1ZCQU5QZ0pxZVo4c3pQV1VBYmExdXM3Q3ZYQk9DdUdxNWJMSjc5LTllSUdfc0NIYXNpeUVRWWZYdzZZN0VLMHZ0c0FDeEJWdkRqYUFlYW92NHR2TUt0M2twakZ1ZGVocWNfQnZCVDJ6WU80NWRqZm90R1lfSFlTTTRoT3FBZUFPWWMwYi1LN3puQldodUktTGpaa3ZiRFEtenhGWnlPMldibmt2WFBiRExQVE14S0ZwR1VuMzdreXlSNjFHejd6S1U?oc=5",
+   "date": "Fri, 18 Dec 2026 21:10:58 GMT",
+   "vu_le": "2026-12-19T18:30:40.558158+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Is Recovering, but These 5 Cryptocurrencies Have Rebounded Even Higher - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzd5VHNwTzQzMTRrQjVTNUo5Y3dyTW1VaF8ySDJCM2tCVVBTckU1eTdJaFIySTVoWVF4MzVJblNZSlloNFc3Q3dPR0d0MU9xbWN6cHpQMUxzOFI3UlY3aURjUXVHYzdXN2RwMzEtVG1qbDhTWnViNUxHYU9TUGY4VFJLQThTd0Z0aVl3MkFQVHNNOUYxci1qamJ5VmYybVZENmcwbXVmMDlkNVA1ME1KSkNWVEM3NHBuOElTRTdya1BZWENsaTJHRzNqTGludmYxR3c?oc=5",
+   "date": "Sat, 19 Dec 2026 18:19:00 GMT",
+   "vu_le": "2026-12-19T18:30:40.558158+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic’s IPO Turned Its Safety Story Into a Villain Narrative, The Verge’s Hayden Field Says - BigGo Finance",
@@ -6538,37 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWFUxWWd1UU96WFdualNrRmNxWXpHbHZvUjNUSDN2QzNKRWJPZHg4WjYwMmNRb3dSdTRVRUVTZnVDM2tmMXlhY1llZmc5VDZ6U2ZianFBS04yVzBISG03Y3RQZVJDNlVQOXpCcWFZMlpKNTdFd1QxQS1ZUWlNcnE2MmdlS0xvQUN3T0dQZ1duZW45UWlCZXpEYUxMUjR3TWZQR3IzaVpERmVlYkp2d3RwVWtham1sRUtBRnIw?oc=5",
    "date": "Fri, 18 Dec 2026 21:48:53 GMT",
    "vu_le": "2026-12-19T04:00:42.416909+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWUlGelBwOHkyYWZiMlE3QzNJangtc2ZuMThCSHNPR211WFVveWhBRmllOWdhNkZKT194ZEhQUzloUkFBenMyTmwzaW55TVVhdWZ4QWpsSENqcWNrMnlCM0dDUC1zNVFicWhWZGx5T1NCc3BIeE4xYkhHWnpmNGN2VVdzVk4yX1lQaVB4TEdJcWpWdlVCZGt4Q1M4ajFLRUhrZGpfVXZmUTlGRTJGN1gzekFTRVQ1M1dyY3ZNUjRFbkZZMDdaSjhIOGhwa3V2WTlneFRSdmJ1Y1JweXlaRk5FTFMtTmlkZVdLbldyWk1lQnRpZEFxbFYyRTVjT2FBUWhjZVNjWUFfUdIBjAJBVV95cUxNSGlZZmJRb1NqZEg4OTVYa2ZWU1BETVZYQnhsTGVsQy1ma0hnNnFFRHQzeHlCLU5IU01vRG91Y3I4NTQtMkRqYTJ6UnpHek9EYlJ6Y05ZX01pVnhrS1dodkZSN3ZEYkoteDJQYnNfOEdRYzVIQlRKUko2Z2kyMnE4UkNWR295QnVQc1V1UjNzYl9tY3BES1ZjMm1zZUhZV2F5ZUpSRnVDU1Myel9JaUZNSmRtb1ItS081VDVFVFVMb3NjRGhUaXp0aE5TbU5iRXBmWVBHSE9lT3pIVzRwc3Q4bzRJZk1ob3RkVG11ZHlSMFJTUjhoaElzNllDQV9tZkk2RDlaVE1aaXVUZlp0?oc=5",
-   "date": "Sat, 19 Dec 2026 03:49:09 GMT",
-   "vu_le": "2026-12-19T04:00:42.416909+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUE11WGRsc29nenp5LUlreHlqb0JsWUw5bXhwQndxX2Y5OHJsaVEya0pjM0NKRm1OeFhjZ0dhTkl1bExaRS1fVFVuUGxLeVN3UGFCckhKZTFza3B4ci1faFJyM2pfblFrZnE1bDZXY01WbVByeTVUclMtYThtZHBwOFpMV3V1OGlyUlVELW1TejVfbGhNY3dTTDhHU1B2a3k4MkxTdnNZc3VhUGtvWVM4ZWNQbmVJbzBJaG5hNTNGd2JtY2NXaDVSN1J0M0RBZkliSExoQ3M4R1BXV1J5Qmc5QlFJTXJfcnRfSElmd2FVckFpTXhBNjNtLWt5OA?oc=5",
-   "date": "Sat, 19 Dec 2026 02:15:05 GMT",
-   "vu_le": "2026-12-19T03:50:41.097019+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Fervo Energy (FRVO) Stock May Be Overvalued Following Its DOE Loan Win - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQVIwZGJrNDBNbHR2R1JrMjZsanRkZG5xeV94ZG1EcHczc1Y1a3RQWmFKQUFpNmhDQ0RCbVI3dnVzeUFjQ2hOdG9WcllDVWNzbnVYSFdtYklsTGpqRkNieTY4aWo5VEtURGs1TW9ZQ3F2ZWpFbGFUb1BiWmVfcVNiaVhOUGVDZ29vNC1RRUVpSzk4Z3hXM0t3MEN2MDFPcGxKNVp6TkY4M3A0NUVVOU9QNkxPck1TcG02SkIzN1Q3dS1nNk9JeXg5a05GTdIB0AFBVV95cUxPTFFHRnpsa3FIaFdieEVJMGYzajUwbUdhdFZDQ2RVMVFNdW5BRUh4bzVvUG1maUNkQi1JV3VaUG5kdVB1M3lYTXJMcUFtQUg2OUlaMlBkNmNPNS1YbUs2TGF1VHRWWlFQQTlwTVk4THV6UTY3el96M2pLaE1pcDNrOVJOZmJ3MHhlc0loRjNrZ1kxczFWLXRvVS05SFVMVHRzUG1yQzhZLXpZdUdyVTg5STBnSjFBQ253VFdzMklKV1p1ZzFZN3dvX3k0UVB5NTNO?oc=5",
-   "date": "Sat, 19 Dec 2026 03:18:27 GMT",
-   "vu_le": "2026-12-19T03:50:41.097019+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Zee Business. . STOCK OF THE DAY \n\nBuy BSE Futures:\nSL 3925 Tgt 4025, 4075, 4150\n\nBuy Shriram Fin Futures: \nSL 865 Tgt 883, 890, 900\n\nBuy Hind Copper (Cash):\nSL 378 Tgt 387, 391, 395\n\nBuy Vedanta Aluminium (Cash):\nSL 360 Tgt 370, 375, 380\n\nSell Indigo Futures:\nStrict SL 5800 Tgt 5690, 5540, 5500\n\n#StockOfTheDay #BSE #ShriramFinance #HindustanCopper #Vedanta #IndiGo #AnilSinghvi - Facebook",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMzNhNGFEV3hMZ19iZEZLVEJhMDlwSVpEUGJqSDc1cDU4T0JCbFRjbXRQQ20zQ0hEbWZTZ0V2aWFVa0Rxc2lha0M1Q3BJcHJGNHVBWVlJaDFOQTlaR0dOb0IwejA2Yl9JdjdVOEExVlppZ1I1Y0c3R3h4UkV0a0JPdlBrdnV5dGRITlc5RTBXMEdIbnQ1eHRYNnRSSkYtdjBfS2FLbGtZbU9MTzZJWkFFODRDdnRod2l6LVpOVnA2VG1VOGJkVm9FYy1uTDlXYl9VNlItSHQzZEJveTJTcGl1VFJR?oc=5",
-   "date": "Fri, 18 Dec 2026 04:07:18 GMT",
-   "vu_le": "2026-12-19T03:50:41.097019+00:00"
   }
  ],
- "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
