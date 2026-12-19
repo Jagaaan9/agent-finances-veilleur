@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44032.96 EUR, jour 2.78 %, mois -23.32 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44261.23 EUR, jour 3.31 %, mois -22.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Macau Business
+- [Introductions en bourse] Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era - Nikkei Asia
+- [Rachats et fusions] Bawag stock: Scotchstone seeks backers for possible PTSB bid - AD HOC NEWS
+- [Défense, énergie, matières premières] 5 Defensive US Stocks Worth Buying in 2027 - TradingKey
+- [Défense, énergie, matières premières] What Trump Accounts Can Teach Investors About Surviving the AI Selloff - USFunds
 - [Anthropic] Anthropic tops $2tn as Micron shares slide after record sales - Antigua News
 - [Résultats d'entreprises] Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint - Investing.com India
 - [Crypto] Dogecoin price on Dec 19, 2026 at 2pm EST Crypto Prediction Market - Robinhood
@@ -453,8 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Allemagne : la Bundesbank prévoit une nouvelle accélération de l'inflation en 2027 - Le Revenu
 - [Petites valeurs en croissance] Is Ouster (OUST) A Bargain After Strong Revenue Growth And Q4 Guidance? - Simply Wall St
-- [Défense, énergie, matières premières] 3 Defensive Stocks With Cash Rich Balance Sheets As Rates Stay Higher - Simply Wall St
-- [Chine et Asie] Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Thailand Business News
-- [Pays émergents] Polestar appoints Arek Nowinski to board of directors - scanx.trade
-- [Défense, énergie, matières premières] Amprius Technologies Stock Opens Fremont Battery Line And Locks In US Defense Supply - Simply Wall St
-- [Banques centrales et taux] La Fed de New York, par la voix de John Williams, juge que les tau
+- [Défense, énergie, matières 

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T21:00:45.708380+00:00",
+ "mis_a_jour": "2026-12-19T21:10:56.922076+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44032.96,
+   "prix": 44261.23,
    "devise": "EUR",
-   "jour_pct": 2.78,
-   "mois_pct": -23.32,
-   "volume": 85.93751187,
-   "volume_relatif": 0.34,
+   "jour_pct": 3.31,
+   "mois_pct": -22.92,
+   "volume": 87.82943395,
+   "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3519,20 +3533,6 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Macau Business",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSU5LbkgzSWZ2amtxNUNoRWtlSkxDQ1FiRnYxNmE3d3gydjF6OE5IOEJPaVB5d0NBMEFaM20tU0RHZnZJeTRvVTd5NU9UYTkzM0ttM0lJYVloQkQ5NmdTa2kwMzJUSmZtWmdwUnMyTnNUZTE3UmZJMlJrUkJfSWlud2dxdlZsY0FMcHladUZ1NXd5MXE3WnpWTkVOejVFaExCaThsYnl3WlB3T0FVTU16UWl5cENubDNKRlE?oc=5",
+   "date": "Sat, 19 Dec 2026 16:16:55 GMT",
+   "vu_le": "2026-12-19T21:10:56.922076+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era - Nikkei Asia",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2pmSmxRN2FpYkVGaUVnOFZOWlloQ2FrdjVrZXFqSzBjUU8yMUZ1T2tlQWhJZ1c3cXcwUjdTQUQxZC1qRXEzeklUeE1jMGdYUzBBdWFUSk9KMUd4ZG8tUUNqTFNlVGlFN2JqQm5FYndtS1E4UURqRlNzc3dUWUxhMzFEWnl3SDNkUzhhUWY5LTRacmNYZW8wbjFuYU83MDYwdEN5dkJxRFNmZzYyRXJra0JZUWc4THRK?oc=5",
+   "date": "Sat, 19 Dec 2026 21:01:00 GMT",
+   "vu_le": "2026-12-19T21:10:56.922076+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Bawag stock: Scotchstone seeks backers for possible PTSB bid - AD HOC NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa1RXdVlKejB4SWJTS3NkYk9VeDM3QWNIdEMtZkkweHBpckczVDhlTXkxWTZ1TDBaWjV3YUp5eW53VHVQcWo2UnFFZVEzdC1pUjFOTmtCeWhnZk9OYTJLaHZmX25YSnloakJQYThvZVNRYjV3Y21vV1M3Z1RPb1U0QmREdk9WZGFjdlNRTFNzZk02NEItdF9UYzdqV2dTZHdZRTBlaDlrNEpPb01vQzRWRDBQUEhqa2R3M0F4My1WRQ?oc=5",
+   "date": "Sat, 19 Dec 2026 10:28:55 GMT",
+   "vu_le": "2026-12-19T21:10:56.922076+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "5 Defensive US Stocks Worth Buying in 2027 - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSkZCN1FEYWNWTk10dDdvR3RDZDNQekJsem1qUHMyRm9WNWtyWF9tVmJEZU1qOGVuaXBjWno0WnBRcGpXckoyR2stRlk2d0hoX1dhUGNUaHYxbmptaHlUcUhSNWtvMHYxSkVtSDFMTWpJN3ZuWmpFam5EbVd4TVN6MnRBaGExZ0xfWThNdkkwN0FnekxLNGxBQkM3WWxQWVlWTUFYWnd3eUVuQ3RsNy10dE1rUVVnT3lSVUVYNkpaa2J0VkZiSTFF?oc=5",
+   "date": "Sat, 19 Dec 2026 21:06:54 GMT",
+   "vu_le": "2026-12-19T21:10:56.922076+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "What Trump Accounts Can Teach Investors About Surviving the AI Selloff - USFunds",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWlJ5M29ibV9XMW1tcGlESWM5N0RjazBPeVdTRkJ2UUNlTDkzUXVSSUFFd0RLOWlRYzVZbjdVVzJHaTRCWEdLZ1BVNTBKYUIyNmZ1Y2lwV19nLTdVRXVCSmJ4aWREOWNuOWdUMjlKU2hZVmYwaEwzTm9mX0VZSWlKVVJaMHRPeVo1Q2cwLW43OTVONF8tMk5zbFdmUXo5aE1CR2E4Y1M0dw?oc=5",
+   "date": "Sat, 19 Dec 2026 01:10:06 GMT",
+   "vu_le": "2026-12-19T21:10:56.922076+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic tops $2tn as Micron shares slide after record sales - Antigua News",
@@ -6531,42 +6566,11 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSm5SSDJpeTdwZGZjR3FUel96VFZ4MU94Y3NKODNpUUlXZW56b1pwbUNNX2R1aFFYRDF0dkpvSXN6YWdFQ2hEVzN3dVliOF9QUTVCZ21CWVFjNG02d0RHWU9pMklsTTlVUHVkLTJXbkZYSVVZQ2RQeFh6Rll0LUlIN0NCQXVheGJjTnFGVS01VVhOYzNOdVBScmZIZUdEOEpXcFR3YzBfZ1RzaXdVTENESEhB?oc=5",
    "date": "Fri, 18 Dec 2026 17:04:09 GMT",
    "vu_le": "2026-12-19T08:10:40.813359+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stock Exchange Today: Hang Seng Rebounds 0.61% to 22,006.64 Amid US-Iran Negotiations and Russia-Ukraine War - BBN Times",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWWlCTHdmeHVPSmgwMHRELWRjTmJQazVzSTB4dnprZ1JOMlRSVWRCdEpQd0F0TTV0cnNYdUZjekQxZ3pFaWc3b2ZyaDlKSVQwWDhidEdPYkw4NkQ0NDk3c1hhN1R4d213NklCME1BZEFFZzU0elhORnkzQXNROTBuSnRCNzRmalNWUUR0ejF4eVpud3B2Nk5BVkpFanJoX3E3MFNtSFNCdV9GVU90TU8zanhmbFhVTUxwS09IdG41WUZ1WVo0cXFmczVXZENPblJ5YkY5amtKZEtkcmNITGxVc29iSDdZQQ?oc=5",
-   "date": "Sat, 19 Dec 2026 00:32:21 GMT",
-   "vu_le": "2026-12-19T08:10:40.813359+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ2t6WjVNbFctT25hSmhPS3NrSFlZdl84bG1Gc2RfWjBoeDMwcmZ1dTYzdlMwcFFSRzJLQlJmNENGR21jTXEyVjgyU09fUVQySE5ueGd1TmZFWHNGRks0TkdZdEswMWIzRmdnT1FGYjI3WTNUcm83TWhiVUctelI0czFaYWlTMlc2TGdBV2JRVjdYX1czQnBrbEFSSloyRVpXbWJLSmUydkFGQ1RkSnc?oc=5",
-   "date": "Sat, 19 Dec 2026 08:02:35 GMT",
-   "vu_le": "2026-12-19T08:10:40.813359+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic clôture pour la première fois au-dessus des 2.000 milliards de dollars de capitalisation boursière - La Libre.be",
-   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPT0NlNm16N05aeVRfdXBKemxFNXUyY1p3dlhselpoeFE0dHlLZ2R5NGs5Tm1EaTU2SFJUZjVab0UxWFh6cURLM2IxMWxkTTZjazZiUmJ1aGVZUjJQa1Yzd0V3Yk9ZT3NqZ3l1REhtOEU0VmZyMW1DQjg5UDVwOGdBTzNwbEdnSVY2OWsyTXlaVXJNSFpqMmhJX0ZPRDFyeDFnM01rbmgwNjhBNGFzbUFNbmJhYmEtLVo4bDRXbnA5b0hPcXBGV0JWR1VXSHFFVEZQclJ1VnBXWWd5WWNiakxCZ1ZEN2pOQy1NWFhQY0ZRT1p6Uy1EUXdFNk9zMTVlTHdYZjR2ZlA4MGJqOUJVbW44VGsyZFBNTWYtcFVPQmdxWHJ6bzdV?oc=5",
-   "date": "Sat, 19 Dec 2026 06:24:00 GMT",
-   "vu_le": "2026-12-19T08:00:46.595660+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic clôture pour la première fois au-dessus des 2.000 milliards de dollars de capitalisation boursière - Le Soir",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWQ2QldQTVhrRW1yRnV6cXJHNmktZk82cVRaZE82bkpOcG9BZ3ZzN3dLOFpXbTRPQXJWSEhndnNFUTFweXZSdXA2ZG9DQjRaQ0p1TS1EeERkZmlnVkNkRVFWb0F1T3ZEaUZkR25PMTF6dEQ2aWlSaXJibU5ITnd2TExLWkFnOVlIX0NTR2IxQ2l0blZwYV9YcHZ4ZE5YZFBrdXg5M1dmOGlidlFHRUhkM2xleWx0RGJSTFhmNUpkYWd0U3Jxd3c?oc=5",
-   "date": "Sat, 19 Dec 2026 07:49:17 GMT",
-   "vu_le": "2026-12-19T08:00:46.595660+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "META_TITLE_QUOTE - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-   "date": "Fri, 18 Dec 2026 21:56:34 GMT",
-   "vu_le": "2026-12-19T08:00:46.595660+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
