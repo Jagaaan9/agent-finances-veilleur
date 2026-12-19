@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T23:00:39.925732+00:00",
+ "mis_a_jour": "2026-12-19T23:10:38.305359+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44180.77,
+   "prix": 44197.55,
    "devise": "EUR",
-   "jour_pct": 3.12,
-   "mois_pct": -23.06,
-   "volume": 91.90432785,
-   "volume_relatif": 0.36,
+   "jour_pct": 3.16,
+   "mois_pct": -23.03,
+   "volume": 93.09394772,
+   "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Soaring Anthropic Closes in on SpaceX Just a Month After IPO - news.sbs.co.kr",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96YUFVejJORVdIU0lldmNGbXZja3JWSi1HX0NNRFJjUmduRGpDNVkydFphT0JsR1ZialE2dnBuRGlLSUt0TVRHZ2xwVlo0MGVaajd3dGdrOHl4WEd5eFBLTXc4UWZyRFVCVFhkc193?oc=5",
+   "date": "Sat, 19 Dec 2026 02:05:45 GMT",
+   "vu_le": "2026-12-19T23:10:38.305359+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic stock jumps 12.78%; RSI is overbought across three timeframes - The Cryptonomist",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNGthbTd4UlpnbzFqS1E3VF9nYkRqSE9rVXA5VlBTd1B3WEM1cUxzUnpLbFd1MlZPejNoeXk1T0hZbFJuR2dIQTl5bHhtOGZPYU9GZ2RHNFZ4bE80dkpMdmpOMnFlbXU1OVF3b0U2Y0Y4ck14ZVBVQUdoNkJWRy1LT05hd0pEdw?oc=5",
+   "date": "Sat, 19 Dec 2026 14:41:05 GMT",
+   "vu_le": "2026-12-19T23:10:38.305359+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin Stock And 2 Defense Contractors With Long Term Revenue Visibility - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWY3WHJXOXJLX2pPN0dTcXZWOU9VWlVzWS02LVBHbHZwWWJSZlhkdkdqYUNvUU1kS0ZRTXJaQnhUS2VEZWtqc2hFTDFicFdJVHNsRGpvaWFESXdScjY2OGZJSDhXQ0dDQ18yTHdFNGRqU1RtV0ZzeEtZYV94STlGdjJTdlhtYmM?oc=5",
+   "date": "Sat, 19 Dec 2026 22:09:46 GMT",
+   "vu_le": "2026-12-19T23:10:38.305359+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 19, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYl8xLXotSTlLcm93dmZ1cExoTHYxVkVQTTM1NUZFdDlwNjVTaTFOTVhmZHlBOE1PLXZDa2p2SlROMUxucUgwZVlNWDVPRlFmcktiYkYtYi1OMEhnQWVKM19mTnFYeHI0bV9qRk5zSTdHaFhvanhLMDdQdEZzZ0FxWUt3Xy0xODNGNGMweDlvQ1FsQUhlNEdLdkFMTFRjbFBDdEJ6NExCMk5odWc1M1Vv?oc=5",
+   "date": "Sat, 19 Dec 2026 23:04:25 GMT",
+   "vu_le": "2026-12-19T23:10:38.305359+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 19, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbFctZ0hGQ0FsRFF5Y2MzT1NGXzloc0xITTRwcFQ2QVFLNzR0ZFBHNGpaQTJQNkdMSFk1WC1rcXhhUU1wT1R5RXZLTFlhdjBhR0dFUmtXYlVyZFVDcndrM296UXF0bVlGXzYxOC11Tm5udWUtWlA4MTZMbzNjdzRoRW5OeXJROHY5OFRUdEwxSTRSWlpkdUdQTGRiNEZFOGc1d1JiSnRoYVhoNTZ1d3c?oc=5",
+   "date": "Sat, 19 Dec 2026 23:04:25 GMT",
+   "vu_le": "2026-12-19T23:10:38.305359+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Faces 2027 With Rate Hikes and Fund Outflows Against Fixed Supply and Corporate Buying - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnotbGFvbVktUjVvV2k3bHFFbVYtQ0UydC1MNzFveGcxSjhlZEVTMjJiN01wUE96NUd5TXNFMjU0dGdhMi1jVmNPUTc3WDRzV3VkaTJPaHN1cUlFZlRqOWctR3hDcm5MQUlTcFRmckRiU0c2dlprZXZRM0JabXFWb2FzUUJCb1lOMWozdnl1bnJPT2NiZF9rM2ZKYUVzS05DQUlWbWJaRmx5MXc?oc=5",
+   "date": "Sat, 19 Dec 2026 23:01:48 GMT",
+   "vu_le": "2026-12-19T23:10:38.305359+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "San Francisco native Daniela Amodei is now America’s richest self-made woman - San Francisco Chronicle",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWkVNWVp4YWR5b3RURGtKaEEtSWhCeG9CT09tWFZZanV4MGN3LWpfeFQyenNpWHZzU3V5NEdtWS02NVlVZ1V5QWZFTHNoRHVkMEp6YmVYYXhzd0xJRWdHMEhCNGdOcnNDNE1fOWNvcGJBVHM4UENqU3lVZ0hqdXJWV19ESUUtbDJPZV9LX25hcThGcUhGSkkwQkhCa01aVW16MG1LNnMzZFVxRU1sT19mb2NmS1A4MDRKbm9LTVBCUTBfM1lMc3NtVDR1SlQtMDhVQnIwNFhSaFFNeE8weXZrREV1MjNnYmNS?oc=5",
    "date": "Fri, 18 Dec 2026 20:56:27 GMT",
    "vu_le": "2026-12-19T11:00:40.698809+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "8 Best Drone Stocks To Buy In India For December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GWkNrYml5YmhUSVJ2Y2pDNkFZYmg5dTJwOGxoYjczRGptT2dFeTFzQmczeFNXeXBLNm5OeWkxYjBaaHp6SERLVlg3cXhXS0dkYnJNTkV2M0cyNkxybVBrc283WlBMMlFUSmJlVWhvX2F0UVFu?oc=5",
-   "date": "Sat, 19 Dec 2026 06:51:38 GMT",
-   "vu_le": "2026-12-19T11:00:40.698809+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 19, 2026 at 5am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORGQwUmI0ejI1cW52Z3d3Nng0SlFJZUdwdnZoMjZsMUxIcDl0Z2hDMTc1TmlkbXFDeVhsUGdtVktIWjNzSkh3RUdXUGF5ZFNXQVZNVzU5U0dPeUFuWHRqdFNuVlFvTnNhYmhBWXV5NVRwcU5ZWkVEdkl3c25JRDBHRlFPVjUxT2FmRTUybXB0dWZKYWtPR29PblhZQVdHZElaeWtvUno4c0VSTDVicGc?oc=5",
-   "date": "Sat, 19 Dec 2026 09:04:43 GMT",
-   "vu_le": "2026-12-19T11:00:40.698809+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcGdLaHhGQ1d5MTF3M21xc3lmVVI3VlNEaEwwVm1ldUdKaEZHejZQQ0JMdUhnTlNwNHB3WUtaaXRVZV9LdDJiTHdmcUFZam05WDJSXzU3SDk5Nk1YT3hCb2JwVW1mZm9Tb1BYampKUHVjejh5bk50cFp5M2EwZWh6U0RDQktteUdtcklkZ0JWSnRVYTdmQjFvRzhBdVpWNllmaUlISXVRTVRvQzkzQ1E?oc=5",
-   "date": "Sat, 19 Dec 2026 10:07:47 GMT",
-   "vu_le": "2026-12-19T10:50:39.930354+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Un crédit conso coûte 6 % par an en France : c'est le taux le plus bas des grands pays de la zone euro - JeChange",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSVVuVWJUei1GQ1NMekJ3VHlPMzAySTZfSDlsbmloOWRtX0thaW9zaUd6Mm1nb3Jmdzc1cXM0OGVXT3FNeDV1X0RHcTZOYWpaNHVtQ2N5UkJGeUNvaG51NjZNdFNCUGJTcUlZNlVBYzkxdW0xdU10T2NFNzZhSmk2S3lIcExsUFg2OTZrZGJvQ2VRMkJ5MmdUY2xYZUw5eWtTMFJUbg?oc=5",
-   "date": "Sat, 19 Dec 2026 10:31:00 GMT",
-   "vu_le": "2026-12-19T10:40:39.531794+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "US stocks rise for third day but Micron stalls chip rally - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVEtMTUFxTkw1SjBqMENhOGU3Y3lEOUFwQW9Ibm5Bbnhic3RlQk1FX0xJUUFZbEkwc09hMU1nS0ttOXZZUjQ4Z0N1WVl2djk2c05MNjl4VVNGa3pWdEdsbFpTZzh6TUQ5ZF92d0loNkxTckNhaU1TNVFLMUFya09PMHBOWTBaQlhSNDNYaVBINnJLRV9hSHV3YW02dVppN1JOLVhIOEdxaHJZNHZHZmE2WmJRTENJeG12d09zN1JQMXhGSDZFWDZFaG9ILTJ3UnPSAdQBQVVfeXFMTm9WOTU3TzBhWk5DeUdzbUF3cm5veVlmV2Q5Q2ZURi1md3gwUmc4VFJieFRHWXdISktKZm5xQXRVa19GanQ2N0dqSklPRWhmV0ZESDJVbEo0TmZRWHYzT1NmdjVnUzNJcndpSHRuTjBWZlFGN29DU3RLcm51VmR2VTQ2ZGRMblpLRG00c3B3dk9JcDctR3ZmMUJrbUVEd1hMMk02MGJKS01kR25EQ3h3ajMtTC1PUXRaaEQwTVJXWDlQOFFOZDVEeHEyY0stazhNaHNOd0M?oc=5",
-   "date": "Fri, 18 Dec 2026 21:17:41 GMT",
-   "vu_le": "2026-12-19T10:40:39.531794+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUWNjeWw1QmdUZ1NnR1R4Xzc3OHF1b2pCdV9UYzdpakRlTUljY2d4T1FpV2VjRWZydzN5Nkh2bHBGYTNRTU5Za2tlMC0yaVRVUmtxbHhTRWJfRE9iay1rTzVUMUFUQ1ZUUVM0WnNsU2hGYkVCOTVaZXExX0JIcUwxNGQ2bTVYZi1aRGdQZGR4ejlXcHdR?oc=5",
-   "date": "Sat, 19 Dec 2026 10:20:02 GMT",
-   "vu_le": "2026-12-19T10:40:39.531794+00:00"
   }
  ],
  "erreurs": []
