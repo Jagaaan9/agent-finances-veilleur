@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T16:40:40.498023+00:00",
+ "mis_a_jour": "2026-12-19T16:50:41.517183+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44210.22,
+   "prix": 44252.42,
    "devise": "EUR",
-   "jour_pct": 3.19,
-   "mois_pct": -23.01,
-   "volume": 72.74496053,
+   "jour_pct": 3.29,
+   "mois_pct": -22.94,
+   "volume": 72.82104834,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3519,20 +3533,6 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
+   "date": "Sat, 19 Dec 2026 08:53:28 GMT",
+   "vu_le": "2026-12-19T16:50:41.517183+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Playbooks Unravel in Year of Reversals, Rotations - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFRDcUgwU28yZkVtOHp3V21nQXJ0Nl8yc0dYSDJwV3g0NUxvT2phZXMydWNfWXQ3SU05TWFTRVBBQ3RFajJLOWF3dnBmWVJOWlZkOHBFYk9UYzlYeDZFTHozWF85RFVfN0UtSDh1U1VVbEhxVzFqV211b3czN3pCbXNEV0F6VGdNdG1pa3ZhUk5BcWpHRWZscUZ0Z1NjdGp0R1U5OEhuTFFKUkdFRTRTRg?oc=5",
+   "date": "Fri, 18 Dec 2026 21:23:53 GMT",
+   "vu_le": "2026-12-19T16:50:41.517183+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Earnings Beat At General Mills Stock Has Changed Its Investment Story - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1lLQ01ZS3Q4a3VyM1BqR2xuaTdXWUFpWXVJTGk4RGZoajlxYVA2aGw5VHAydXE3dGVzc01UVi12SVF1ZS1vYTBnZmYwc0xwOUlRZVpiOVh5MnZTUEVjTWJIR21kUDRsRG82RWE3ZmcyeU9qa1hqOHFHV2NSTWwyUUVlSTJUcXpoMWZRNWVGMjdUV1E2NEhaanAteHlOSlk?oc=5",
+   "date": "Sat, 19 Dec 2026 13:06:09 GMT",
+   "vu_le": "2026-12-19T16:50:41.517183+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "La Bourse de Paris dans le vert, profite du regain d'optimisme - Bourse Direct",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XbGpwYVAxc1ZiUkYyZ0J1bVJVN3JqQ1duOTlpZl83a1dlZXc1Zk90Ulo4OUplZ2pFNzJITFBLRVpwaHJlU1VMSnNTNWxIVndIWEhwMTJqOFY0a3k2QXRMenBB?oc=5",
    "date": "Fri, 18 Dec 2026 16:23:00 GMT",
    "vu_le": "2026-12-19T00:50:38.854452+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hang Seng higher Friday, tech index flat on mixed tech stocks: analyst - 巴士的報",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTEdfNGxXdmlwNkJ5WkFOQUhMMkVJSWNXYzRMWFNaa1Y1eTdncEs3SXBHcF9HN1pmM3lzelRXZzJpdFBSc3lqU1NVWERKbE9nazlFTkI0YjBRaHppS2NvZzdleTNZSzg4a2VwY1l3bWpQS2QtREk1ZFNNQm9hM3pOcUloYVVENlNyOHc5OTM3a2RMbloycGllczJJOXRTaG1zOVNkR2g5Z0E0Vk9ucjdlQUJsQU50aEhZLTZEUg?oc=5",
-   "date": "Fri, 18 Dec 2026 12:58:00 GMT",
-   "vu_le": "2026-12-19T00:50:38.854452+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 18, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVU1mdW9PbTRjak1xT3hqaVJ3Q1dnTGhzM0VBeFlDTFpseDFudVM2czdpMUI1MEI0cUdtOGZHZmxnU1NTbzYzSmY3OWJpR2tZSjRQbDBCd2l5ZmU5RUM4YUdJX0hCdXNBMEdPTTJZZXVHR2cybUN0TXdtaTRlZG5GQUNDQkMydDZxemtrWDJPNnBPREpnWE5PT3R4TmJHbEV4bnVHVk40MGZLRDcwdmUw?oc=5",
-   "date": "Fri, 18 Dec 2026 18:07:58 GMT",
-   "vu_le": "2026-12-19T00:50:38.854452+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxONWE4NFhoTTBCaXdGQVE3cXUxaGkyNkJXRmt6RVBOYTVieDBIeThsbDhSLVV3TzRDNk5xUE4tSHRIQ2NEd1M1RXVQV3U1OVZQRTB1cGpHOGxBUzdVUW83TTBxeDVJdDZ1YmdESl91TGJnTFFZOGlfTllVVW9aVzE3aEVXX1VwbmNYVVpnRTJRUlpOT05PQW83S0d5aVh2QQ?oc=5",
-   "date": "Fri, 18 Dec 2026 23:37:02 GMT",
-   "vu_le": "2026-12-19T00:40:54.341034+00:00"
   }
  ],
  "erreurs": []
