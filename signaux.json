@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T14:10:39.721757+00:00",
+ "mis_a_jour": "2026-12-19T14:20:38.802956+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44286.75,
+   "prix": 44325.68,
    "devise": "EUR",
-   "jour_pct": 3.37,
-   "mois_pct": -22.88,
-   "volume": 61.10190134,
+   "jour_pct": 3.46,
+   "mois_pct": -22.77,
+   "volume": 61.4186428,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,55 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L'Europe entame décembre avec optimisme - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSHk0ZTJlTHpoLUFReTNMZkdHbEV4YUx1NnFqOF9SX25Xc0YySlZSOWhsbjkzOHdYcTdvejdMVUliUk5IME1yRlpDWlhaZlctV1p0a0NZVUdWZlNRd0lCMnRLTmFFODFUamhzdkE3aVJVaWFGY0tOOC16SS01c1d0M1RnLWRGOTE0Wnh3bXF0VEdIWGQtVTl1Rl84dmlqY2FIcTBmTUQzelU0SDFYaDJ1RXNZeGJRbFMtc3ZKdmZramxNdjF1VGE5M0kxU1hnWWhVUDNmNTlsYnotQ0lNcVlNWm5BdVJwNzd5UHJEV05zTnlOVkJyX3JPaWo0TGRhVE0tRmc?oc=5",
+   "date": "Sat, 19 Dec 2026 08:49:00 GMT",
+   "vu_le": "2026-12-19T14:20:38.802956+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "BCE : les taux immobiliers pourraient encore grimper - Meilleurtaux",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTk5qZTZxeWE0R3RndHh2OGZNZXV5cEFtU3pxcmsyU3FOMzBQYWJvX0R2SkJZTmpRb2V5aWtTVUNEQ005VmdISTZaQnJfOTc2V1h1YmxJYUJneUNpelRDcnVGZG5fQURQX2pnMi01U3VsVHRLNVlzVndWWGdFRjMwYjBLQ2dXRmN5TkdOWFRlZWI0Q3NiZ3FDU1RkQ1BFN21NcHZIQnVLclZyTEpNRXdMRUNFenRDQ18xTFp2ZWl4aU1LZFV3MlE?oc=5",
+   "date": "Sat, 19 Dec 2026 08:31:08 GMT",
+   "vu_le": "2026-12-19T14:20:38.802956+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Why BlackBerry Stock Is Soaring—And Why Analysts Say Upside May Be Limited? - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSUI5RFhGWUYxdHpwcXctbDQ0QWJiT19VSEVZSjItSmYySWlPWDkzcFhaVEJjbnBLdFJYUVZiS0l2TUE3WHQtNnkzTEtJdmV4eDMtakRIQl9ZcXZVVUtnLVVQN2Y3dFI3V2pYQi0yUU9WeklpMHRKZkUtTWtlWEExV04xWlRBbGtfYjdsUGpyZWp6dENpcGN0TVdUcVUwdDMtUW9MSzF5Z1NWWW4yajc3Znd3eEhkdmZwaUN2S3MwS0lmdlEtQmVqQjd3?oc=5",
+   "date": "Fri, 18 Dec 2026 18:57:10 GMT",
+   "vu_le": "2026-12-19T14:20:38.802956+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "3 AI Stocks Leading the Market Rebound (META, APP, ANET) - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdWlqZXdpSmVlM0VHb1ZDdzlnNUNqMEZVdnNiaXJjQUFUSm5pSnhOWnJaUzg4WDZ3V0pfbnB3LVFVdWRLSlB0MXhYZmhYMGhGdWNIT3dnWUtxWTlMVDNXQU10MURLVW1sYWxBZUxVdHFGblVQUmgtUmhha25rNGozMlI5LUdKZXhiMHI3MVhOX3AwX3VCMGJtaTB3NDl6ZTFmUTZFc3M5aXZGMTQw?oc=5",
+   "date": "Fri, 18 Dec 2026 18:33:00 GMT",
+   "vu_le": "2026-12-19T14:20:38.802956+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "International Seaways (INSW) Stock Looks Reasonable Based On Earnings - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM2g1OHQ1R0RnbTZoLTZ5dzF2NjBEVDNRd2JYeEpaeTVva2ZHSU8zNWlGRDNwWkhhZDJINWV0TGhGMlVRdU9pUjZSa29YMkhWbkk0WkIxcm5hWTVjcmN4eDJHSHowOEoxRFJNTFQxMGRrS2hhRmc3YVFrNWFjTnl6aWRlTXQ0QUIyaWh6RUt0Q2Q3T1NzSW84Y1FCTDZRMUNOZXZJb2lKejBVOThsdUtiMnc5WGNRUkRtSjhsNERFTWlZQ3hiX0xqUEZrSk92V0EyVEHSAdcBQVVfeXFMUEpWR1BQRVhUM2RSUDFkWGpYNkdCNFdxbzh4YWk3SUpxRGxWUVYzNmNsNE5yZjhLUU9ZWG5VTzV1QTNSemUzdlplMjd2T1RCZ2x4TV8wUHQ0Z3lmVXd2SUZ3UERMMXdvOEdyVjZHVmJJZEc1cjFmNlV3OEFNZ1NoYkdZSDVLcjFKZERFRExnVjNZMTJUZXMyRlhlbVpfU2VPejlGei1tU0hKUW1wUldmd3dVVVR4SC1VZjVFT09oamxlT2xPTWVwN25vcEpxdG41d18tM19vSkk?oc=5",
+   "date": "Sat, 19 Dec 2026 01:12:15 GMT",
+   "vu_le": "2026-12-19T14:20:38.802956+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 French Defense Stocks with Export Backlogs Worth Watching - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeWVrRmZfemhzSkp0SVctOXpqTHNTZEl6QWN2ZlVja0V0VTFzbTNXTEdZTXEySlA2dU1UUE5fX3dtR20xWFl4VHlLRThBOGczRDR0NGp2NWRvNVMxbTY0M1FNdThibk9YRHlvQ2R0RjhuTGdwVExTUERrQ3Y5LU5VTmFmZGVPQ2QxRThFTXFtSVp2dkVfdWMtcnpHcDRwT2xxRzF6dzRmTnNRbFRDVWZFcmFJdTVseDc2U2N3UjF5SnQ?oc=5",
+   "date": "Fri, 18 Dec 2026 18:52:00 GMT",
+   "vu_le": "2026-12-19T14:20:38.802956+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto market shows signs of recovery as Ethereum and Solana outpace Bitcoin - Latest news from Azerbaijan",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTS1KNjNONFV2R25aenVSVTE1UTQyb29WdDZobWtUREk2bmZuUGY3dkpmODN4dlBBcUxzSmhtTTVQRndBSmVhVGszYndjTW9VMGV5LVFUeXRXT1dTOE9kakJNUE90VHJxd19tMWpzX0FLUnhOM1BfVEFTUE5EYVRFamk5blVGVFRKdmVOYUtZU1FiaFo5aGRMaG5UUktjUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 14:14:11 GMT",
+   "vu_le": "2026-12-19T14:20:38.802956+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX2hCQ255RjJPQWNUaTR1VkdUSUZ4U2o4bUN4S2NmVlhSa3ZUSHliNHdoOXpfS21lMFp0SjVRQmYzVFY3Wl9VNFVianRkaHl0RmQ0Ui16Sm9RbTZFWkU5cTJhWFBIdi1YdGNVOGlWazhIWWV6VzZRRnVCeEs5czBNUW4xMGl1ZzdLWkNtS29rYVdzYlQyVVd6VHloU3pGWmcyZEdIOEl4T1pWQjItRnptQXJhakE1NVRBQ2xr?oc=5",
@@ -6517,55 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90S3dMaUFyMERZYmRaRFBlcEhldHVzNkM1Q0dfT3BuOG5NN25DZzV4eVFWcnJHYmpzR0RTSXJaNU43MmI4N0RIY2VQa2RQS09NWDJySmZpNUNsWlBiOFlwSWxKdk1oVU1zeDRLanpBeDJWeE1zLUg1VWhISQ?oc=5",
    "date": "Fri, 18 Dec 2026 21:11:40 GMT",
    "vu_le": "2026-12-18T21:20:39.583069+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Has Bitcoin's Bottoming Process Begun? ‘$40,000 Is Enough,’ Analyst Says - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPelVXT1paQlNOZHVZV0pNVWw1Ukl5b0hNeEc2LXY4NFVPdHpyRVh1YjJqQ0pBdktldW1hdFdsUzJESm1xYmRIVHU1TXFyazM0NjV1aU9rVnB1X2thamx3NklfRkhzQ01zaWNnRnVRVXBiR1F1OEMxUmRkZjJKTndIaFctUlIyQmdLZVdLT1NOeW9fT0xPQTM1Skt5OG5mRnZhRktkeTcwY29NTUdQeDBxbW9JVF9sdE5jVGo5cC1LTjluQ3VmdVE?oc=5",
-   "date": "Fri, 18 Dec 2026 20:00:07 GMT",
-   "vu_le": "2026-12-18T21:20:39.583069+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONmhPeGo2ckRCbnlydFd1Y2hqSU9aNVB1ajNRU0dPOHNEUnZSTlVnczRRWHlSRU8tU2hYTk1CSkh0ZkN2TWlqSUJFS3VIVW9RZWtmcHhqMHltMU1fLUNfQ05kdEQ3eS1qdnJJZnNNZ3F1cDlIYVROY3lzVHQ2blVtYnhXZ0JxMl9sam9LZXVQblZ1Sjd2WG9CZ2xiQWx6SHZxYzRXSHFrTTNkclJPX3c?oc=5",
-   "date": "Fri, 18 Dec 2026 21:08:20 GMT",
-   "vu_le": "2026-12-18T21:20:39.583069+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les bourses en direct | Wall Street reprend de la hauteur, Micron chute après ses résultats - L'Echo",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT09UVnUxMHVFUHA5LWVCaEdEaGpNZnNoYUp1WEJwb1J6OXBCUllxVTJnWktwME9jbXdCelZfdXhUaW1MZ29QR01vTWZFNEtLX2t5bW40cVhjVTdIcmRKb3ZJWWlsUm00Q1BNbk5iLW9BRkxXTDl5UnJheWszOGg4YWpmWWhTWEFpb0dlZWl6cWdXcUN6VUNua2JuRDRsdkFMNVdBU1NwcnI0bGl4OW02cmlibDFFV3R5elpEMmZBVnE2bGN4Y29wckw4aXZyWjhPVXBEZ1Zaalc3UDRYU2c?oc=5",
-   "date": "Fri, 18 Dec 2026 19:26:46 GMT",
-   "vu_le": "2026-12-18T21:10:47.297260+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks are drifting higher a day after Wall Street's euphoric rally - The Herald Journal",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNWZVa2w2ZDg0VU15Y3dldXRMdEdBb20yYlZwYU1DcnV0Y2dKRGROMkhIalZIY0JFUXdaRjM2TTdLc0ZValc5ZFFUdDQzZTBFejBESnQtLUxDMDZ6ZVJmbkZtUUh2ZUF5c1dmOTV5MlJJSFZwYkFPNWQxZkJ2TzJHMmRidS1nUTQ5VTJiVFlQbmhtRXM3MEUxOTVNS0FYNWQ0QzN4aGZzb1VYTHNPbWFfeU44MTFTT0d3blNScU5WaUNOM1RPS2xfSnIyQ1YxYllVY1E?oc=5",
-   "date": "Fri, 18 Dec 2026 15:25:19 GMT",
-   "vu_le": "2026-12-18T21:10:47.297260+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks are drifting higher a day after Wall Street's euphoric rally - Cherokee Tribune",
-   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPS0FRNDNoNlZXMS1kdnZlM2ZUU1ZiLThqTFJheGJsWHN6Tk8wdTJvekt2WVFTSUJCWXQyZ1JNWVNzakZVNVo4b3dibXJsU0xpTDdQcVhRelNWVDM0ek51aUlPME5KLTJPcWNuLURBTmJ2WXA2dnNNdU0zZnRDYUxoZFMzX2w4NlEyU20zZlpSNkhSeVVrcEZIUWtmV2NqZGNiZGU3bnpGRHB0aWlHUkhhSGtldzhTQXZhWG1DdzZMdVpidGJlTFd1UC1YbEx1TFBXUHhNWFFUbWtEczY2MXlCUUdVb0VweUFRWHRpZFQ4cXNOZjBtX0RrSWdQZ01pZw?oc=5",
-   "date": "Fri, 18 Dec 2026 15:25:19 GMT",
-   "vu_le": "2026-12-18T21:10:47.297260+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump - https://www.indiagazette.com/",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbjQ4dWU5RTN4ZTVGbnRSV3F1WG5VUmlNMmJVeUZiS0hqTmtJZjg5cVlMZUlDQVA5RlkyTktPQ2xHMEM5T3I0ZEc0dFlxTWNrZkdPc2NQODZIeHFMRTNaRjNVdG8tc3ZLTzE0VVFEU0M0WE5wUWEyNktEeUJrdWlPMnhuR0dPeFhYN2dmODFxeEJJVmJidWJFXzJRNllKVkFjVnhKSFJRejVZSm91RmNxOHdaR2VDb1hONjhCVFlWRzV6REFxaDBmZTVhR0l0TVNwVzUtaGxIY3hWLVJJVEE?oc=5",
-   "date": "Fri, 18 Dec 2026 14:29:00 GMT",
-   "vu_le": "2026-12-18T21:10:47.297260+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 25, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV0xMT1hfb1A5UERQNzdMQnBqamh4SXZFT1FyTWIzb3pWYWdqZHJHQjRYUlBfWVhubGhRVU1wWExzNERjX3NPWldSQ0t2S1JNeVI3Wlp5ZUZJZF9Yczl0bnhfamJ6WDR5QXRJXzliWERnOFBuNEZWLVNMc1lOUW9udThaSmNYUUVoRkZad3REWUNqYnJpWkNLbVllQzVMc0M1d29nUXdCOWpUQ2lEVEM2czNSYzU?oc=5",
-   "date": "Fri, 18 Dec 2026 21:04:18 GMT",
-   "vu_le": "2026-12-18T21:10:47.297260+00:00"
   }
  ],
  "erreurs": []

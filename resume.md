@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44286.75 EUR, jour 3.37 %, mois -22.88 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44325.68 EUR, jour 3.46 %, mois -22.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,13 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] L'Europe entame décembre avec optimisme - Bourse Direct
+- [Banques centrales et taux] BCE : les taux immobiliers pourraient encore grimper - Meilleurtaux
+- [Résultats d'entreprises] Why BlackBerry Stock Is Soaring—And Why Analysts Say Upside May Be Limited? - NewsBreak: Local News & Alerts
+- [Petites valeurs en croissance] 3 AI Stocks Leading the Market Rebound (META, APP, ANET) - TradingView
+- [Petites valeurs en croissance] International Seaways (INSW) Stock Looks Reasonable Based On Earnings - Simply Wall St
+- [Défense, énergie, matières premières] 3 French Defense Stocks with Export Backlogs Worth Watching - JournalArta
+- [Crypto] Crypto market shows signs of recovery as Ethereum and Solana outpace Bitcoin - Latest news from Azerbaijan
 - [Anthropic] Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - Nasdaq
 - [Anthropic (FR)] Wall Street progresse pour la troisième journée consécutive avant l'intégration d'Anthropic au Nasdaq 100 - 재경일보
 - [Anthropic (FR)] Le cours de l'action d'Anthropic bondit de 12 %… la capitalisation boursière dépasse les 2 000 milliards de dollars pour la première fois - 재경일보
@@ -452,10 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] My 3 Favorite AI Semiconductor Stocks for 2027 - Yahoo Finance
 - [Petites valeurs en croissance] First Hawaiian (FHB) Stock May Be Below Fair Value Despite Its $2 Billion Acquisition - Simply Wall St
 - [Petites valeurs en croissance] How Share Buybacks Will Impact Columbia Bank Stock (COLB) - Simply Wall St
-- [Crypto] Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy? - Yahoo Finance
-- [Anthropic (FR)] IA: Anthropic franchit les 2.000 milliards de dollars de capitalisation boursière - La Tribune
-- [Chine et Asie] Global markets advance amid sustained AI, tech optimism amid central bank rate hikes - Anadolu Ajansı
-- [Intelligence artificielle] Taiwan’s Foxconn aiding with probe into chip theft - Northwest Arkansas Democrat-Gazette
-- [Rachats et fusions] UnitedHealth prepared to increase offer for Surgery Partners - filing - TradingView
-- [Crypto] XRP price at Dec 19, 2026 at 5am EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] China stocks lose their lustre as AI euphoria gives way to hard reality, Money News - AsiaOn
+- [Crypto] Mich
