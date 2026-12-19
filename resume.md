@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44296.09 EUR, jour 3.39 %, mois -22.86 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44300.09 EUR, jour 3.4 %, mois -22.85 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,12 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Les responsables de la BCE ont exprimé des avis divergents sur les prévisions d'inflation- sources - Boursier.com
+- [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK
+- [Résultats d'entreprises] Micron Beat Its 86.25% Margin Guide and Guided 87% Again. Its Margin Has Stopped Climbing - TIKR.com
+- [Défense, énergie, matières premières] 4 Defence Stocks to Watch in India's Electronic Warfare and Radar Systems Space - Equitymaster
+- [Crypto] This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million - Nasdaq
+- [Crypto] HYPE price on Dec 19, 2026 at 6am EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Les plus grandes IPO de 2026 : où en sont Anthropic, SpaceX et les autres au 18 décembre ? - Admirals
 - [Chine et Asie] Micron slides over 10% as sales outlook raises concerns over AI demand - The Economic Times
 - [Résultats d'entreprises] Micron Beat Its 86.25% Margin Guide and Guided 87% Again. Its Margin Has Stopped Climbing - TIKR.com
@@ -451,12 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times
 - [Crypto] Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
 - [Chine et Asie] Hong Kong Stocks Rise as US Tech Rally Lifts Sentiment; Rayson HI-TECH Shines on Debut - marketscreener.com
-- [Pays émergents] 221 companies in IPO pipeline: Nuvama's Shiv Sehgal on Dalal Street's next big liquidity test - The Economic Times
-- [Pays émergents] Emerging market stocks rise, boosting hopes for year-end rally - The Star
-- [Crypto] HYPE price on Dec 19, 2026 at 2am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin trades above $47k as custody risks reshape crypto market - Investing.com
-- [Anthropic] Anthropic Stock Puts AI Infrastructure Leaders Back In Focus - Webull
-- [Intelligence artificielle] ‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal - Yahoo Finance
-- [Petites valeurs en croissance] Empowering Investor Success - Morningstar
-- [Anthropic] Anthropic Stock Jumps 12%, Breaks $2 Trillion Valuation Ahead of Nasdaq-100 Debut - BigGo Finance
-- [Ra
+- [Pays émergents] 221 companies in IPO pipeline: Nuvama's Shiv Sehgal on Dalal Street's next big liquidity test - T

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T11:30:39.803450+00:00",
+ "mis_a_jour": "2026-12-19T11:40:39.597559+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44296.09,
+   "prix": 44300.09,
    "devise": "EUR",
-   "jour_pct": 3.39,
-   "mois_pct": -22.86,
-   "volume": 48.13607548,
-   "volume_relatif": 0.19,
+   "jour_pct": 3.4,
+   "mois_pct": -22.85,
+   "volume": 49.88477872,
+   "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les responsables de la BCE ont exprimé des avis divergents sur les prévisions d'inflation- sources - Boursier.com",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNTEwYjlIOHRKc3B4dDhRUGpGUGNwUkRUVVFoVnEtd0lwVDkyTWxuTVhELVZ3akpnR2M3eUFzZUtPZ1BhcFFPczRPTjVtRWlvTVMwbFdsdmVSY0Zlc0dCTlBadXlFUTBFR2lNelFVTXdJalpKcVhiUE0yOHVra3FmUjlsc2R0VTNQZU5PbDUzS0JMd1EzNmFNWm9ReVBMOHNNOG40a2Q2d3N3elJsa190LUd6YnNVSnRGZU4tZjBib29OY2pEZXNsQldvSGFTSFVhLWR4bDB4S2cxcHMwNDRJblJyZ19iOEFy?oc=5",
+   "date": "Fri, 18 Dec 2026 15:38:33 GMT",
+   "vu_le": "2026-12-19T11:40:39.597559+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
+   "date": "Fri, 18 Dec 2026 15:03:22 GMT",
+   "vu_le": "2026-12-19T11:40:39.597559+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Micron Beat Its 86.25% Margin Guide and Guided 87% Again. Its Margin Has Stopped Climbing - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUpXN3dRNFpPOW9hRU5VengtblQ0VHkydmhrR3g5QUNNVGNEMzhxc3B4N0RrelRjSDRQV19RNm5Iak00cXRsS0pTLV9LVUxIc2R3MTFRXzRRSFV2bkQwcVdKSXNUWUUyekxQdzdZWGhSS3JsZjR1SjZMVUhOa093Ykh2OHB3Mmw0QjJqVzFOTW5hR3hRTXozanY2ZlR3d3lJMERubG5mb2gtcV9HV3RhZWVsdDNsdw?oc=5",
+   "date": "Fri, 18 Dec 2026 14:01:33 GMT",
+   "vu_le": "2026-12-19T11:40:39.597559+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "4 Defence Stocks to Watch in India's Electronic Warfare and Radar Systems Space - Equitymaster",
+   "lien": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOb241TW5aYUt0ZlM3d2lXMTJmdzZDeXB5TElLRV9xaUFlYmNLVDZlZFBuSUZuakxCMl94THMtTHBaN0F5aXRHZ254dEtuS1RuOWQ5amJPdHNuRzZaTlRVbFhaSXkyZnZmQXRfdnRtUjVlN3R6TkVRMnBpSW1WbmJNY0ROTmM0WFVPYS1LUno3dWtDbWVPVHpNdFlUS3hhYVNtVEtaM2ZxWHE0X24tQVNkaUEtemVlRmdrMmI2MjdsWFJpRlY0NWZ6NVBkeDdDMm5Bc190djhPUlRWSXdMc2dIMVppQ2ZNLWNrb3NpMWhIcFkzMWVNeXBzWTRlU05BSktoX05DRUFBQ2V1WGMzZTNRN19MNjlhUXVvVkZZZWY4czdTTkJ3RGVqR3B2RkMySUdfSEJFUnBTM1JtM25rOThfRGVWMkZFeHI3cllXU2sxSkg1NkxvaXJr?oc=5",
+   "date": "Sat, 19 Dec 2026 09:04:42 GMT",
+   "vu_le": "2026-12-19T11:40:39.597559+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUxmMDVmeUNkalNndFZoZDNIaldWaUJiZWxoZ3hNNllMcDBHQ1Y3d0xmU01wdHhnUlhUZVlYVEl6SGROTHJIeW0tWVdCcGVxVU4wdnhvY0htX0FrVUYzdS1iZWVDUGsta3dEU1ZZV2tSdGtXRDBvWFE2X3drbks0Smo0ZzE?oc=5",
+   "date": "Sat, 19 Dec 2026 11:20:00 GMT",
+   "vu_le": "2026-12-19T11:40:39.597559+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 19, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVpHTDlZWlFSSnhVRHZ5Y2cxOEpOY25wTTVyOGtvYzhhd2ExUlBEUHdSMEpUdm9pWkFzcENzYW03SkVQWkRkMmp4ZlZmZzYxQ0pCYVNKT1ZMWTB3SWhCN2pwMVBVWl80Sjl1Q2hWVk5WMTJWUm9KWkF4YlBzaUJFeF9oU2toOEhJMndDeEZvbEstcmZGQUlMdmNyeTJTelJZWl9ZQ2JHNXg0QlV3S2xz?oc=5",
+   "date": "Sat, 19 Dec 2026 10:09:47 GMT",
+   "vu_le": "2026-12-19T11:40:39.597559+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Les plus grandes IPO de 2026 : où en sont Anthropic, SpaceX et les autres au 18 décembre ? - Admirals",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLUM0UHEybk95UlBTa3BZeGZObjlXejFrbzJSZzdaRnJfWHpLS25HdGh3azV5dVlvWkgwZTZhTWdmTVNYckljY0ZpaHVUazY3ME8xS2dURDdiYTVSdENEZU1rbHNmcmcwY3M5OTRJQ2l2dGMyNVZPd2hpYkdFaV9sS05TSG1SdmoyN2FSNVlMbDlGVm9UT05BSXVlajlWRDFlSkRVbDZ5UXVscXFxSm8wQ1diOUhxMDUxc0ZVSg?oc=5",
    "date": "Fri, 18 Dec 2026 18:21:33 GMT",
    "vu_le": "2026-12-18T18:30:39.265571+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Rs 4,033 cr order book. One stock won a BrahMos order. The other sells parts for chipmaking - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSmVxcE5ldzlYTVJXdmllaXpvNmVnOE1JOEgwcXRfVmFjdzJlSVI4NU9wcTEtekNGLU8tWF8zSkRmTEZ3RTVZaTdNOVpNWFBTMFpOdzFWQW8wUGRjQXZIbHU1ZnBTZEhIV21xanJ4U25VWDkzcE5wbFVFVGFUQXdTajYxRndlOEZEb2FSSlo2ZnY0V05Deklrbi1BZ18xenpoRVBhazc5TFgtRDJISzdZcWMzUDU2bHFhLU1VOGRBOWlndVExdmd4cVUwYXRqOU1MZTl3SDgweWR3TnBZLXJrcUdVZE5NLTDSAe4BQVVfeXFMUF9FUVNoS0JQSGQxa2JmSDZrSzFTQ2NnOUdjcTJEaXI5RHhLRnc5alhYd3RoWDZoaThSRVh1bExRRWkxMENpVUREWWlhNUc3YU5tUkNSbVpwYjhLWW10VHUxaGxiajdTMmZoN0R1eTM4Rk4wX09KWnJtbXc2TS1MZTF4ei0zTFZKNGtFWDlfcnVUUjBkN0pONDFKbUlHY0Vsbm5KYlNLRUhkZlhacnhjbWNGQnh4V2lDX3ZhTlFsQzRXek5SUDh5OUxXa3c2LTBZYXhXbkprMjgzbUNIcUFFcXRTZ1JqcV9JX1pHT0lqQQ?oc=5",
-   "date": "Thu, 17 Dec 2026 23:45:00 GMT",
-   "vu_le": "2026-12-18T18:30:39.265571+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Top Liberty Defense (DETX) Competitors 2026 - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdXF6ZnIwWFotZUc2bzN6RmlPMWp3UXVOZnM0T1BLRmlZTzVrZk10MUo5bXJmOGMtSklId1FIX1VibzR2NUpWRzJ0Mko1WHY0cUJaZFFndFpBSl9fVllxTEF1ZVRUQ2FId2FaX0pZWnJWYjVtZTBXNWRhUGlyeHA3SA?oc=5",
-   "date": "Fri, 18 Dec 2026 05:30:41 GMT",
-   "vu_le": "2026-12-18T18:30:39.265571+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Hits Record High As $17B Chip Financing Talks Boost Optimism - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWWhuT1dOaEplLURMYXg5QktMeTVxY2tGc1VxLWRWQlI2LXBDc2xieTV3aWg0YW1tM2Q0eloxNllTZ3QwcXpRV0ZyaWFWRFl6cHl3dThWd05OS2pXR1BrMDk0cy10MkdrbWZXSUlwajlMSHJGVHpRdzF2QlNkcFctdWQ4bkM0YTd5bWlkaHpWaTQzQXFKTE9uTzRDdlFobTZCVFNhR25lNU5KUjZWbmdwdzJYQ2VZa1lDeXFEUG1FNVc4S0NTVE94RVoya2h0MzdyY2c?oc=5",
-   "date": "Fri, 18 Dec 2026 18:08:54 GMT",
-   "vu_le": "2026-12-18T18:20:55.503921+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wall St rises as megacaps, financials offset Micron warning impact - Tacoma News Tribune",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NMEg0Zm5wbTNMNTB4Rmo4aGdSY2puUS1NS3ZOZXByLW16RU1LU0RmaDJKelhROU1WWHVTOFJDQUJDYzduaXJ3QTY1NWRQeS1ZcTY0TXdqUEp1ZGZVWi1zTWtSbEpyaXQ0R241UW5kVGFBOXRT?oc=5",
-   "date": "Fri, 18 Dec 2026 10:54:00 GMT",
-   "vu_le": "2026-12-18T18:20:55.503921+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "S&P 500 Sector Outlook 2027: Stay Defensive In Staples And Healthcare, Sell Energy - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlBTQWtCdmMzcXZEMEFXeW0xQjYybHpPQWpUcUE5Y0RTYU1ZQXNRY0VubTZENjhrcDUwYUc1M2Y5dXdWYzMybzhfMFBKNVM0X2E2djhmYjJLNV8yN3Nha2liX1QtU3AxeXhSOU9mVjRsNlRhYTk0ZjNpMXZFcDI4dzJ1dmxjV3J5MUVrM29Lc0pRZXFTV1dXaHRJNWU1UkJGOWtNbTFobWR4akhYM3NHaDdxZw?oc=5",
-   "date": "Fri, 18 Dec 2026 13:45:02 GMT",
-   "vu_le": "2026-12-18T18:20:55.503921+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Trump admin uses Defense Production Act to expand Delek refinery in Texas - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONzRLSnpsdUZqa3hHYlBJa3NnUW9RcXMwTzN0clZDMnMtUHdYNmJZd09lSHhtb1Y5SHBBa1ZHUU93RmJHVFB5RlFCVUZETzVHenlFVEVMaEtnaWhuOHVuUzNldEdYU2NLV19WRnBDbmw5MEQ1TWRoT2pSanRsbTdzbG4zbGZlM3VaUU1JaWxnRFY4Si1aZ3NBVEhKUEFYYmRqWmJsdzZJcll2WnQ3c2NuMFg0SVJxbmpNRzZHVG5UMDFRZw?oc=5",
-   "date": "Fri, 18 Dec 2026 00:07:32 GMT",
-   "vu_le": "2026-12-18T18:20:55.503921+00:00"
   }
  ],
  "erreurs": []
