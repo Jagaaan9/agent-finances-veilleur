@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T20:50:39.262321+00:00",
+ "mis_a_jour": "2026-12-19T21:00:45.708380+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44089.48,
+   "prix": 44032.96,
    "devise": "EUR",
-   "jour_pct": 2.91,
-   "mois_pct": -23.22,
-   "volume": 85.16099862,
+   "jour_pct": 2.78,
+   "mois_pct": -23.32,
+   "volume": 85.93751187,
    "volume_relatif": 0.34,
    "capitalisation": null,
    "per": null,
@@ -3769,6 +3769,27 @@
  "actualites": [
   {
    "sujet": "Anthropic",
+   "titre": "Anthropic tops $2tn as Micron shares slide after record sales - Antigua News",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZWJUU0xJa2U4TklTeWlhUndQelQxZ09KY0xYV2paMTFHX25SdWE0S3ZTb0tUVjQyRUdOYWtNX0stWG40dFFNQ2daOEoyRmtVSklOU2lBUEpOeEh6THBYcWFhcU1IRlpNYVg3cFBlUHhvcTMxcF94SEVBX3hXWVdYdVlCN1lJS2xvWXhKS2J6OTZISFpj?oc=5",
+   "date": "Sat, 19 Dec 2026 14:00:00 GMT",
+   "vu_le": "2026-12-19T21:00:45.708380+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX196MjRqdVJsckhFaFVldDdiS2hPR1ZDNFVLM3lWNHhfdnhWeHlCQm9iRkc5ejdDV2sybU9aVFo2YkxwYjB6QnYtT053ZlVsOGQ5QmZHWTRwUk1PZmdXcGF6eXZpUElTX3FEcEVOeFRxVGhtWlJ4UGJoS090cmFkQ3hlTVE3NjZHd0hzS3VDeGtYT3dPSFBDUHAxcW92ZlFzUTZKcDFsZGlDaXZkY0F1eGRWWW9fckxNTk92UENmX2ljel8xSnJYemU0d01lcjNveWJkT2s0M01GN3I4Ty1RR3gwRHFReGM?oc=5",
+   "date": "Fri, 18 Dec 2026 21:06:11 GMT",
+   "vu_le": "2026-12-19T21:00:45.708380+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 19, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNUtoMXZvNjVLQXZZaWJOcDVfSEVsYkZUWHdtLXd5aGsybU5xdnh6WTRGM3BicjkxQVdRZXpxMTZVOFpEbTR5SzJENmhMd1VZYnZyU180RUhiQ2dZZDRaMG54UGxnX2lEQzBQcHNKbV9xYnBubTFEVHQ4bVp4Y0JNU0w5TXdPQ05BQW9SXy1xUVNUS1F1OEY1enlqOG5pa2FCQWJuQTlWdlVkX2pPRkRCVFNYSW0?oc=5",
+   "date": "Sat, 19 Dec 2026 18:13:31 GMT",
+   "vu_le": "2026-12-19T21:00:45.708380+00:00"
+  },
+  {
+   "sujet": "Anthropic",
    "titre": "CNA938 Rewind - Market Brief (27/10): Anthropic IPO – Can the AI funding race deliver returns to investors? - CNA",
    "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWhPeEJQNy15dGR3TEZIMW5lclZHNS1TNFEzX0NtT0N2Yi1zVnVZbDRKX0J3cEEweVE0N2NSVFlFLUhOb09ySjVMMFhuY00xMWtZLVNnTXYtUlhnWU94RW5wQ0pTSVpIV2VzaGx2VE11RjZOTkNuWFlTNmFuQ19FQ3U1cmo2TEtldGJwNWV1TFdieUFQWXFkNVM1QVhsRmdid1Y0eXBFWlI5VlUtaXJCdGItSGgtaDhNTFVyYWFXdDhUVXZVUW1kV3ktYVV0ZnFJZVFfbEFqV2Jnc2JkZmo4RUVVMEFrbjVTNklxaUtDYjJIUy1NdVdYdnVEbGVTc1pZ?oc=5",
    "date": "Sat, 19 Dec 2026 16:31:31 GMT",
@@ -6544,27 +6565,6 @@
    "titre": "META_TITLE_QUOTE - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
    "date": "Fri, 18 Dec 2026 21:56:34 GMT",
-   "vu_le": "2026-12-19T08:00:46.595660+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Taiwan’s Foxconn aiding with probe into chip theft - The Arkansas Democrat-Gazette",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1JGRVkwemFGRG1aSTMydTFrM05VYkFocjFjM3ZGd1FUSlZHb2hqalU5eFd5RmJuRG92R0daMHFpQjZvVmg5XzJ3blNIaDNDc1V2M2g2YURLdkFJMkhLSXUzM2ltd3U2YjZraE5JT0tLZ2R0V3hiN3R0YlN1M29ROWdfMmx6VmRrWjh6M3IzWGRoTWtNSXdMQjFDdS1BVVE?oc=5",
-   "date": "Sat, 19 Dec 2026 07:54:00 GMT",
-   "vu_le": "2026-12-19T08:00:46.595660+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nearly 100 Nvidia AI chips worth over $600,000 stolen from Foxconn’s Taiwan facility, sold to China and HK: Report - The Statesman",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGcydHR0TExxQ2ZRdjNWOUVjZ3hOajFjYk9nQWNpckp4RXJpb1VXTHQtNHpDLUJrU0hWZVhWYkd5MnJQQWJ2SHZHbEJKMjJlS0FFWG9nd2c1eEpQeFFPMkladmNDemRYRmFSWF84c2t5TkZLUDk3QXh1bzRxNnY2c0tMWXZqcHFIMDlKcEw1ZTJOU0k2WFJwUGc1Yk9CNWJpUld0VlBZTVZWakgwX3MzQ0pLV0hRdGUzeHdaWFNuaVJGallfWXB1VEVzZEV6OFJ6OUVXRdIB2gFBVV95cUxPV0d4ajV2bWdRVmo1UG1PdXl5eDUtOGFzUFRWcTloR25USzhxU1lhUmY2dVkyYjVKR19nVXg1YmdaTGJtdG92cDIxakU1cW53aUxmYnRmcDlGRHBRb1RIMGdXNmR5TlZoZXZCeG5aeF9VZVFWSHI1bEJFRVRwbjBCdEdOamlkVURJT0htX1FmR0J6Z0hqMUx0cEd4SXpKRHcxczU1WC0zWnlZVVNKWXJoZWVROWZUUW85YkJVdktaR2dPZTVLN3NqempaMTVjWnRSWVM5Z19KcWVrUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 07:41:00 GMT",
-   "vu_le": "2026-12-19T08:00:46.595660+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Fabrinet (FN) Joins Russell Indexes, Is The AI Driven Upside Already Priced In? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNmRIa3Y3ZG1DelBYNF9uTUdpNkpFOTEyTmgyZTNuR3A4em1PT1UzZmExRm5aRG1fNm9Ba0o0cHJZTkFzTHVtN1pla3ZqVWNMM1NlaVlMVXlfQU0wc2JiNUxGbHo0SDVCeEJwd0J6WG15VjRadzk2WEVsNER3TXVsQjk2V3phQnVIYU81elRsYl8tdnV6bk5JYWVNeXZRazVlU2VFTVFaLWlnQVNmVF9nQjhTUWVfNFViTzNn0gHAAUFVX3lxTE1SQU56d2VNWFVSTUNQWkJJT09RbXd0Z2RoQVB4Qnlld04wejNMLURwVXFWTFN1SkR4Ym9ObjVjVExseG5pY19oMXduSHhXNTh5cWpOOXM1YjlrZmRTWnZuWEtkaHMwVFBEbEk4S3F1c0tmWm42N2txN2RGNXd2aUhfbG1lRVdZc2g3MnpoUG1DcDY2Vld0eE1FOW11U0RHdWtWaEVGcXlmR3E2SjQ3YllSNmZLYmxNMTFPTUZhcDZCdw?oc=5",
-   "date": "Sat, 19 Dec 2026 01:11:46 GMT",
    "vu_le": "2026-12-19T08:00:46.595660+00:00"
   }
  ],

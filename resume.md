@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44089.48 EUR, jour 2.91 %, mois -23.22 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44032.96 EUR, jour 2.78 %, mois -23.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic tops $2tn as Micron shares slide after record sales - Antigua News
+- [Résultats d'entreprises] Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint - Investing.com India
+- [Crypto] Dogecoin price on Dec 19, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] CNA938 Rewind - Market Brief (27/10): Anthropic IPO – Can the AI funding race deliver returns to investors? - CNA
 - [Banques centrales et taux] [Chronique des marchés 2026] Mars, volet international | Le pétrole flambe de 50 %… malgré le statu quo de la Fed, Wall Street recule de plus de 5 % - www.theconnectmoney.com
 - [Rachats et fusions] Skyworks Solutions, Inc. files Form 8-K/A to present financial statements and pro forma financial information for the completed acquisition of Qorvo, Inc. - Nasdaq
@@ -454,6 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Thailand Business News
 - [Pays émergents] Polestar appoints Arek Nowinski to board of directors - scanx.trade
 - [Défense, énergie, matières premières] Amprius Technologies Stock Opens Fremont Battery Line And Locks In US Defense Supply - Simply Wall St
-- [Banques centrales et taux] La Fed de New York, par la voix de John Williams, juge que les taux doivent monter « un peu plus », tandis que la hausse des actions se poursuit - CEO Economy
-- [Chine et Asie] Exclusive | Jensen Huang’s Chinese 'spy' lover back to business in Shanghai, where she’s become a minor celeb - New York Post
-- [Intelligence artificielle] Palantir Billionaire Peter Thiel Has 62% of His Portfolio 
+- [Banques centrales et taux] La Fed de New York, par la voix de John Williams, juge que les tau
