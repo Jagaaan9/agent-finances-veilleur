@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T23:30:40.187387+00:00",
+ "mis_a_jour": "2026-12-19T23:40:38.775121+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44142.4,
+   "prix": 44132.38,
    "devise": "EUR",
-   "jour_pct": 3.03,
-   "mois_pct": -23.13,
-   "volume": 93.92388699,
+   "jour_pct": 3.01,
+   "mois_pct": -23.14,
+   "volume": 94.05834318,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,83 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's rally makes its seven founders worth nearly $260 billion on paper - CTech",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13Z0tHR2hHdHBwZFE5R3NTeWw0N2tQQzFRN0FsNHp5Si00eUo2Nk9UckRzaTI4V1NJVGhvTkFiaGFicWU5UE1aRnY4RkxTMVZZNzFkOFRUSUFhWHZ3OWtDdEFrZlF1UnlX?oc=5",
+   "date": "Sat, 19 Dec 2026 18:48:00 GMT",
+   "vu_le": "2026-12-19T23:40:38.775121+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Better AI Stock for 2027: Nvidia vs. Anthropic - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZGFmNF95MnZiQll4WDJaeFJEQkxKVUg0VmVxTTh1cDZvVWNQUkZjdFdpeEZnUjFTdWdMUkxXczM4T2dMUlo4cnFHRlhQYU10ZHNkMllBNmQ5b1VycVN0NEpwTktPUWxTc21kOWpGMVlZUXRsZFU0UmRwdHJqY1hjY2h1U1Njb2RRVzhrb1l1bklJc3gxNTlF?oc=5",
+   "date": "Sat, 19 Dec 2026 23:05:01 GMT",
+   "vu_le": "2026-12-19T23:40:38.775121+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOelpDRXpyMEdSaHZsOVZCcjYyNHMwdUZKbjhnYkZ1cVJEOHJzbGNZSkVLZzBiUjBJRE9pMmtmQ3RmQnNIMTd3RktFN0ZvT0w4TEZzMkJnaWRMVWg4RHBXTFB1ZUt0N2ZoWURWY04yUnBnNkI4dTJhM0pYTXBqc3JzaVpVdk83cWU0WUdsSUZrWkZYQmE3ZVRJeUhrZlM1aFVOOEwwMEVSWkJUZ3Qz?oc=5",
+   "date": "Sat, 19 Dec 2026 18:45:02 GMT",
+   "vu_le": "2026-12-19T23:40:38.775121+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ1lFUF9kQ2h2b1hQUHJQZTA3SWRjUklSbklCemo0aGQ3M0QwOW1TZWpaQkhsZ2JPNWJaWHY2Z2h0bkpsSFJkQnJReHprX0poUmprNExOcHM1TkFidHpQaDNOVkt2MWZ1UWV1VnR5dkcwU2E4TEN5LVJYZW92a1dqMjFIYmViZ3AzN0J6TQ?oc=5",
+   "date": "Sat, 19 Dec 2026 00:52:00 GMT",
+   "vu_le": "2026-12-19T23:40:38.775121+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTFFVQkhQdzc5aDdnczhuNEF0V1piYVdwMkZYNFBfMXFlUUxoSzlvaW5BbU1OX18tdENZQU9NYk9uU091akJPNjRMZllDWk1VYm5MdDhKbkszMm11QWtzWGhIMzVCQnVfem51MUw0c041Q21IUlotN0hEY3BXblRid0dZdU42S0txci1PY1hzM2l2RXUwZV9wQ2hFZFV2TmF0SWZxSjBXSVp5RTNQODlKc2praHdCRGxBdEwxdFJPY0tKVWE2SnR6aUVYX29Fd2RGSEZhdlV6TWtCem1CcG5JVW9VQ1AwakJheGZXbVQ3dU5rblNLRS1aSm14NF9icWpJRDJ1dmtJaUY?oc=5",
+   "date": "Fri, 18 Dec 2026 23:43:59 GMT",
+   "vu_le": "2026-12-19T23:40:38.775121+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeTJQZTZhU0Q2UmVVNm9VRk0tMmhKNzNxN21ob0RZclhXQlhDWmJlX0ZXTnVhcFJJQmZHMDdiaDYxSVN0R09qQUs5ZDVtSE45SGRVWDJJRlBCUVlyUjhDaWM5N0RjekJuYkJLWWpMdzBZVnI2UXFPLVM3WUtzWDZKdzVudUhGLV92SEhDODZRbWtaaGsyWktvc25pQ0Rra0loNV9SLQ?oc=5",
+   "date": "Sat, 19 Dec 2026 19:05:02 GMT",
+   "vu_le": "2026-12-19T23:40:38.775121+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Tops $2 Trillion Ahead Of Nasdaq-100 Inclusion - Forbes Middle East",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVN1ejA1ZExCUzVxVzd4dUFBbkl4UDBybl9FYjUwSGU3MTFRM3pPd3VRVWt1TUlmalM1MzB5WmsxTzdqZEtPYzZPZUZlX0RBZFBvNmVlbWRXYmZzSDgwOWpxVDRFVW00SWNqVUlFSWtxYm5rU09ZNzhWbl80YUJPMlFuZjdDS21RakRqTlVmd1Z3MkN0cDg5MmVRdDRTRHNwZGNRLWMxc0F0RFBR?oc=5",
+   "date": "Sat, 19 Dec 2026 09:21:14 GMT",
+   "vu_le": "2026-12-19T23:40:38.775121+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Aakash Singh Rathore’s Will AI Murder Us All?: When Machine Goal Pursuit Meets Human Institutions - Frontline Magazine",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeVNSTzJwQ3NaOWp0bVltNHZMUk5TbFhKZzc0U3BhZGFRNnE3b0pwZFh0azVsX1VxS2tOX3RfOG9CWWpwQUJXS1oxb3hHai1fQk1ST1pPOFZpYkc0UThPcnZSaUllRmJRblNUR0tucHNncXRPZXhlNnFjTC1EUjJvQk5EdkdvRlhtVmNicmVCcTFxUlgyRzA0WnJ4Y3FaYmtteldtdElPVWR6Sk5xTUo4RE5lX2RucXJxbmdrUDJkT0hSZnB4ZGFr0gHOAUFVX3lxTE9QT1pBT2lFZmx6RWlCOThaT1BWVU52MjRQTnk3cTZsUHdTdFc2OENxQUVFTmR0X1BJNFV0WVc5YnVHeGxZanJGSmVhZXMtbVlJRXhESVZhSU9yczlKSS1qZXZ6WXJJMzZTcTdnbUc5SWpXcEZDamd6NzBpVFc4eG44ZUJRVkQ4Sm5jVnpBX0RuU1hiVExlSWJIUjRwRzluSnNTazAwSXVfa015VUhzRkNBT0NPa2dfRU9aQ1VFNXVwYkVWVXIzZ2Nva3M2cEZB?oc=5",
+   "date": "Sat, 19 Dec 2026 11:02:48 GMT",
+   "vu_le": "2026-12-19T23:40:38.775121+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Slate Medicines Completes Fulcrum Merger and Begins SLTE Trading - TipRanks",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUVCbXpjSl9GM2wzQlhSb2NwT0M1aWpLRmlnWmg3eU9pTzl3QXhsR2UyYUVBdUc3LUwxWUpiUGl5TEVTendjTHRCVUx3YzRXS21YNl9hNk5qRS1vZXQ0VDd0VERxY1lNNjlBemtsaV9HeGtDS0FwcHpBWHJiUDk0TGk3YkQwclNic3ZDcHBXVFhiaHlEdkxXS1BpN2czdklBcVFieW40VjUydkJpc1l5Y2tzQ2lNT3M?oc=5",
+   "date": "Sat, 19 Dec 2026 08:00:56 GMT",
+   "vu_le": "2026-12-19T23:40:38.775121+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOajVtbDEzeFpHeHlSekZibW9ZUkFpeThOTXFqc2haTlVudW5VdGdYQlZjNUF4aVdtWmNTSlZtTGtzWGNuSlZLdGRDVFRwdWdZSnpFVFlnQ0ZscHZ0OWV5Vmp0OFJ1UzliWHNWLWpFZmFpaDJMbDFTTHU3a05DYndyTkgwaERJWVZiVnpCd25Wd0tGQVNYZ0xPdTgwRHVqWVhjMklHMHJIMGoxcGxoZk5SbnlCSmtDS3lEZzhHMTZWYnFJX1dVSDlaSFl6WlhFUXFmcUNJZXpYMDdDLVczcm5SYkgwTVUwaWh0LWdUWERNY2R6b2ls?oc=5",
+   "date": "Sat, 19 Dec 2026 23:30:01 GMT",
+   "vu_le": "2026-12-19T23:40:38.775121+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "MTU Aero Engines Weighs Melrose Bid as Shares Slide 7.7% - AD HOC NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb2tTUWRMdzlxU1RCWVVxLUtrd2JWZUFqdm5ybG5pd2xsYjNvQzJsTS1KOGZCLWpQRXY5YW1jdWRrUDNnTDE5cGNIaFVrZWIxUlVPWUw5MXRGMldVMEZ1VjhhdXlyaWRRVlIwRFAzeTRzWHZ5dEMydVE3NnUtUnJDZUthZ1o2b2RWd2VOc2VGOWxmUDdmLXEwN3VLcUZHRmFMS2VuZHpPb09yR0xlclgxN3picFRDdmNoWEVYNkQyLVgtQmdhX0FKUjRsRnBKbGg0?oc=5",
+   "date": "Sat, 19 Dec 2026 07:43:03 GMT",
+   "vu_le": "2026-12-19T23:40:38.775121+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "DZ Bank salue la résilience des marges d'Inditex et rehausse sa cible - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNzZwSnR5MmdjM3RtMncyZGg2aXZDeFRWRHE5cld3RU10bmRwUjFMczgydUdJSy0zTV9TeXVJcTFKNC1nS1hSVjBDUGdSUkRZMDUxc2UzNzRIa3hNcWxlWDFDUzdkMzdRSzFxZXVKNmpNS2FMejZMaE5wbjg2OW9xU1FFVjNldkc5LXBvd2lXMHRTVWNzcDlWbkJ2aV9hRmpMcnpnOURKTnkwMDVtODZHQW8ydWFoTXdkSkFLRVB1d185VkVPZFZ3TC15d3dfajlCbGFwVC1pcXg2dFczSTNkdWlUclpKa0pWQlQwNzlIX24wT1FRQmkwQnM2cDRhU012OFNUbkU5R1U5Zi1vbEdQVg?oc=5",
@@ -6489,84 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTm5LVENJRXB2MHp6THhMdFRIdTU1X3JkRDVPUkg1TC14aE1tQWpFM1pjY3owZi02M1d4X3gtbkNqUnFSLVJ4anN2NVplWkUzZ21xMHNDMmZaU0xfMnFpcFJwZWxrZE8taFQwSW5VYlFCVm9USDhEWUhkelNuSWV2SkQxOFlmZW9pbFFiY1JEeURvMWZpNEhYQWtMOVkyWno5VVhRQg?oc=5",
    "date": "Sat, 19 Dec 2026 08:32:09 GMT",
    "vu_le": "2026-12-19T11:50:39.016178+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why is the world fighting over AI chips? - Al Jazeera",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5",
-   "date": "Sat, 19 Dec 2026 11:37:30 GMT",
-   "vu_le": "2026-12-19T11:50:39.016178+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wall St rises as megacaps, financials offset Micron warning impact - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFU2TlM4NnFzZHVFQTlJM0dGNGRxSVhldzYyODVVQWJGQWYweXhvNTRBdk44NjVmaUNPcWhNdWNhaloyRlNqT1RsaFZCNzRpUjktMVl0X2ZwX0NoM1lHYnN4eTlZck5IcU4xU1dCbllaUHdYbS1zc3ZoYUJWWENQNkYzRWlYaThoQzdLRGZibm1lNkNUVEVHd0VoZ21fbnpYWEpvLXRCX2ZJQ0U4UDF3YkVkOWxscnJ20gG-AUFVX3lxTE9PbklhS01oTHBSNy1oN3pCYVRWWEE2RUljR3ZhaVZfcHpZM19XQlNGVGV3UHFGVHlzX0hLMDhJV05rSFhFSGoxbFdseE9ZdGNreHhJM25pZ1Z0U3RjZzh0S1Z0S1FLWnJpVGtyNGlXNnE5VmNCQjVtTWV5YVh3TkRnS3JjNGRTaW9HS19SUFNVOTZSV1RNZk9XZ0NVNVcyY2RtWFh2T3hzU2NYVEI5R2ZRakJKSTB0eTZBM3o0LXc?oc=5",
-   "date": "Fri, 18 Dec 2026 19:30:50 GMT",
-   "vu_le": "2026-12-19T11:50:39.016178+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "4 Defence Stocks to Watch in India's Electronic Warfare and Radar Systems Space - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbXd4MWVUVFAxelFBYm5UVlpmVXY4b2ZjZUhjRXRjT2VjR3k2UU1GMlI5WjliMlVYOVkzdXlkdXhMQ1E4WnFQdFV4SmlrOWVvV2NaTHdleTl4SUM5NlNGR1plRlVNZ3VaNEF3dE5NLUZSUHFhaWVLNzYxTWljMXFqOENyVURxeG5jU1ZDYXZ1bm9GcUpIOC13cHNPX0JQaGo4MFpHWFdhaXQyY2x4eGkzRkdzTjRZS2xqQ2VrN0pmd2hSaUhBSEEwWkpTMzRWTDlnaTRqY2UzTGFiMUFjT0R2TWl3?oc=5",
-   "date": "Sat, 19 Dec 2026 09:04:42 GMT",
-   "vu_le": "2026-12-19T11:50:39.016178+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les responsables de la BCE ont exprimé des avis divergents sur les prévisions d'inflation- sources - Boursier.com",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNTEwYjlIOHRKc3B4dDhRUGpGUGNwUkRUVVFoVnEtd0lwVDkyTWxuTVhELVZ3akpnR2M3eUFzZUtPZ1BhcFFPczRPTjVtRWlvTVMwbFdsdmVSY0Zlc0dCTlBadXlFUTBFR2lNelFVTXdJalpKcVhiUE0yOHVra3FmUjlsc2R0VTNQZU5PbDUzS0JMd1EzNmFNWm9ReVBMOHNNOG40a2Q2d3N3elJsa190LUd6YnNVSnRGZU4tZjBib29OY2pEZXNsQldvSGFTSFVhLWR4bDB4S2cxcHMwNDRJblJyZ19iOEFy?oc=5",
-   "date": "Fri, 18 Dec 2026 15:38:33 GMT",
-   "vu_le": "2026-12-19T11:40:39.597559+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE81OEFKQTktenlhclpBTlVtWEJqNVpKOVNWNlRaNlRDRnR0dHRielpfZXdtR0pXcUcyNDN1WTlzOWVrWXZTNVhTbEVIOUxEaklxVWc?oc=5",
-   "date": "Fri, 18 Dec 2026 15:03:22 GMT",
-   "vu_le": "2026-12-19T11:40:39.597559+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Micron Beat Its 86.25% Margin Guide and Guided 87% Again. Its Margin Has Stopped Climbing - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUpXN3dRNFpPOW9hRU5VengtblQ0VHkydmhrR3g5QUNNVGNEMzhxc3B4N0RrelRjSDRQV19RNm5Iak00cXRsS0pTLV9LVUxIc2R3MTFRXzRRSFV2bkQwcVdKSXNUWUUyekxQdzdZWGhSS3JsZjR1SjZMVUhOa093Ykh2OHB3Mmw0QjJqVzFOTW5hR3hRTXozanY2ZlR3d3lJMERubG5mb2gtcV9HV3RhZWVsdDNsdw?oc=5",
-   "date": "Fri, 18 Dec 2026 14:01:33 GMT",
-   "vu_le": "2026-12-19T11:40:39.597559+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "4 Defence Stocks to Watch in India's Electronic Warfare and Radar Systems Space - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOb241TW5aYUt0ZlM3d2lXMTJmdzZDeXB5TElLRV9xaUFlYmNLVDZlZFBuSUZuakxCMl94THMtTHBaN0F5aXRHZ254dEtuS1RuOWQ5amJPdHNuRzZaTlRVbFhaSXkyZnZmQXRfdnRtUjVlN3R6TkVRMnBpSW1WbmJNY0ROTmM0WFVPYS1LUno3dWtDbWVPVHpNdFlUS3hhYVNtVEtaM2ZxWHE0X24tQVNkaUEtemVlRmdrMmI2MjdsWFJpRlY0NWZ6NVBkeDdDMm5Bc190djhPUlRWSXdMc2dIMVppQ2ZNLWNrb3NpMWhIcFkzMWVNeXBzWTRlU05BSktoX05DRUFBQ2V1WGMzZTNRN19MNjlhUXVvVkZZZWY4czdTTkJ3RGVqR3B2RkMySUdfSEJFUnBTM1JtM25rOThfRGVWMkZFeHI3cllXU2sxSkg1NkxvaXJr?oc=5",
-   "date": "Sat, 19 Dec 2026 09:04:42 GMT",
-   "vu_le": "2026-12-19T11:40:39.597559+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSUxmMDVmeUNkalNndFZoZDNIaldWaUJiZWxoZ3hNNllMcDBHQ1Y3d0xmU01wdHhnUlhUZVlYVEl6SGROTHJIeW0tWVdCcGVxVU4wdnhvY0htX0FrVUYzdS1iZWVDUGsta3dEU1ZZV2tSdGtXRDBvWFE2X3drbks0Smo0ZzE?oc=5",
-   "date": "Sat, 19 Dec 2026 11:20:00 GMT",
-   "vu_le": "2026-12-19T11:40:39.597559+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 19, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeVpHTDlZWlFSSnhVRHZ5Y2cxOEpOY25wTTVyOGtvYzhhd2ExUlBEUHdSMEpUdm9pWkFzcENzYW03SkVQWkRkMmp4ZlZmZzYxQ0pCYVNKT1ZMWTB3SWhCN2pwMVBVWl80Sjl1Q2hWVk5WMTJWUm9KWkF4YlBzaUJFeF9oU2toOEhJMndDeEZvbEstcmZGQUlMdmNyeTJTelJZWl9ZQ2JHNXg0QlV3S2xz?oc=5",
-   "date": "Sat, 19 Dec 2026 10:09:47 GMT",
-   "vu_le": "2026-12-19T11:40:39.597559+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les plus grandes IPO de 2026 : où en sont Anthropic, SpaceX et les autres au 18 décembre ? - Admirals",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNTJ2enp5ZkNxLS02M0txdkRNcEpmR1o0N09BbTdraFhMWkxLdC1PeVd0SklKd1MxR2FwQmxuUXRJR3lPR2haQkxUQ2hCT1B2RG9HRzZpbzZrb0xMY3ZScWhfejBMXy1kZUpLdnlMWUFZSWM3elFIY01DRHJDNEFhcEVDNVVNeUxMY2o2Z3JHMEY4dlpuc0pjV0VBbw?oc=5",
-   "date": "Sat, 19 Dec 2026 10:27:30 GMT",
-   "vu_le": "2026-12-19T11:20:52.551828+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Micron slides over 10% as sales outlook raises concerns over AI demand - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQd0JSNEFoczZxRDd3LTVYamhZU09YUjB3RmYwRlZIck01bEVwa05iM19TUnhkWDBObHd3c1lkN3pfNkQ5dDRGako2Y2huV0dCV2ExM1hvX3hIYWRCV3E1SDJMODc1MllvUFZaSUlEaHpKWkl6Zk5Ha0tzY3B1MnpjWXNEWV9BTHVhVUc3LWhhUVdDOHRWRng5a1I1RHZMS2FydE1CQllINkJvNGhZdHJJcDJ2bnloY2d5Z2hsbFRtTjdsT2h5RFhZY21NRGxmNFh3UW5oamYxSm5aMmIzVXFQS1lmTG15d3VfWndWV3JiaElpRXJ0VXBn0gH8AUFVX3lxTE43dFgwLTBCaU1pbVdaOTFEVENkSmFmWTlTaEl3SjlJeUJCQXUwUk9ZNEtYRXN4Vjc4RDF6UEJsUFBVazYwMmpfR1ZIMHRSSVVsUzkxNURRUWw0WG5vNU5lM2diaHUwUmV2dzF3V3FubmJTbHdvMUFtYXQ4cDFUa3lVTnAwUFF6VkxkM0paWkhsNmgxRFhpTVdLODVwQWpIeGM1aGY4ZDFEdl93SzV5bFVvakQxMUxaRXk2WHZPUWNxdXU2c1lUelp3OFpJWDFnVUN1MHZKRWRDSG42YVMwOHFwOVhzdklYbFZHeUhibkxFWlZVWWtxYkw3MVNKNA?oc=5",
-   "date": "Fri, 18 Dec 2026 18:19:17 GMT",
-   "vu_le": "2026-12-19T11:20:52.551828+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests"
+ ]
 }

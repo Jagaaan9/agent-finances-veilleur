@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44142.4 EUR, jour 3.03 %, mois -23.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44132.38 EUR, jour 3.01 %, mois -23.14 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,17 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic's rally makes its seven founders worth nearly $260 billion on paper - CTech
+- [Anthropic] Better AI Stock for 2027: Nvidia vs. Anthropic - Yahoo Finance
+- [Anthropic] Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool
+- [Anthropic] Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - Nasdaq
+- [Anthropic] Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts - The Globe and Mail
+- [Anthropic] Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 - Yahoo Finance
+- [Anthropic] Anthropic Tops $2 Trillion Ahead Of Nasdaq-100 Inclusion - Forbes Middle East
+- [Anthropic] Aakash Singh Rathore’s Will AI Murder Us All?: When Machine Goal Pursuit Meets Human Institutions - Frontline Magazine
+- [Chine et Asie] Slate Medicines Completes Fulcrum Merger and Begins SLTE Trading - TipRanks
+- [Intelligence artificielle] Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts. - The Motley Fool
+- [Rachats et fusions] MTU Aero Engines Weighs Melrose Bid as Shares Slide 7.7% - AD HOC NEWS
 - [Bourse de Paris et Europe] DZ Bank salue la résilience des marges d'Inditex et rehausse sa cible - Bourse Direct
 - [Bourse de Paris et Europe] La "Silicon Valley" promue par Macron ne masque pas une recherche française fragilisée - Bourse Direct
 - [Bourse de Paris et Europe] Paris : les tarifs de stationnement en surface vont exploser pour les visiteurs - Bourse Direct
@@ -455,13 +466,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Anthropic veut ralentir concernant l’IA, mais Wall Street parie sur une accélération - Fredzone
 - [Défense, énergie, matières premières] Space Stocks To Keep An Eye On - December 19th - MarketBeat
 - [Crypto] SOL price on Dec 19, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Stock Surges Ahead of Nasdaq 100 Inclusion, but History Urges Caution - Benzinga
-- [Marchés mondiaux] The Stock Market’s Holiday Rally May Already Be Over - Mott Capital Management
-- [Rachats et fusions] Rocket Lab Seals Iridium Purchase Early as Space Force Contract Delivers on All Counts - AD HOC NEWS
-- [Résultats d'entreprises] Accenture Stock Slides After Earnings, But Cash Flow Remains a Bright Spot - MarketBeat
-- [Résultats d'entreprises] Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com
-- [Défense, énergie, matières premières] CATL Sues U.S. Department of Defense Over Inclusion on Chinese Military Companies List, Says Several U.S. Firms Ended Cooperation - BigGo Finance
-- [Défense, énergie, matières premières] Lockheed Martin (LMT) Won $34 Million Guam Defense System Prototype Contract - Simply Wall St
-- [Banques centrales et taux] [Calendrier des marchés mondiaux — 4e semaine de décembre] Les prix, facteur clé du rallye de Noël… Les indicateurs économiques américains se concentrent juste avant les fêtes - www.theconnectmoney.com
-- [Chine et Asie] What Moved Markets This Week - Seeking Alpha
-- [Défense, énergie, matières premières] Swarmer Inc (Z4B.DU) Stock 
+- [Ant
