@@ -1,4 +1,4 @@
-PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 155.07 USD, jour 12.78 %, mois 39.08 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44075.7 EUR, jour 2.88 %, mois -23.24 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44060.58 EUR, jour 2.84 %, mois -23.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Micron warning halts AI rally, S&P 500 and Nasdaq open flat - China Labour Bulletin
+- [Pays émergents] Brazil expects slower soybean area growth of 24% in the next 10 years - marketscreener.com
+- [Pays émergents] IIF's Conditional Tender Offer - Seeking Alpha
+- [Crypto] HYPE price on Dec 18, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Anthropic mobilise 100 M$ pour faire tester ses découvertes scientifiques par des chercheurs - Hespress Français - Actualités du Maroc
 - [Marchés mondiaux] Micron warning stalls chip rally as Wall Street opens flat - qz.com
 - [Pays émergents] ETMarkets Smart Talk| NRIs can tap India's corporate bonds for 8-9% yields, but currency risk remains key: - The Economic Times
@@ -471,6 +475,3 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Bourse de Paris et Europe] Cac 40 : Fin de semaine positive pour le CAC 40 qui repasse au-dessus des 8.100 points - BFM Bourse
 - [Intelligence artificielle] Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet - CNBC
 - [Intelligence artificielle] Jim Cramer: AI Suppliers From Chips to Gas Turbines “More Than Quadrupled Their Earnings.” The Selloff Ignores That - Yahoo Finance
-- [Rachats et fusions] Melrose Attracts MTU Acquisition Interest Amid Advent and Bain Bid - Global Banking & Finance Review
-- [Crypto] What Bitcoin's Recent Price Swings Show About How the Market Is Built - San Angelo Standard Times
-- [Crypto] SOL price on Dec 18, 2026 at 7pm EST Crypto Prediction Market - Robi

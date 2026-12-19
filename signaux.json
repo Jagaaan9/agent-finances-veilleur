@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T06:50:39.474978+00:00",
+ "mis_a_jour": "2026-12-19T07:00:40.939764+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44075.7,
+   "prix": 44060.58,
    "devise": "EUR",
-   "jour_pct": 2.88,
-   "mois_pct": -23.24,
-   "volume": 34.87683201,
+   "jour_pct": 2.84,
+   "mois_pct": -23.27,
+   "volume": 35.40514962,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,34 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Micron warning halts AI rally, S&P 500 and Nasdaq open flat - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1Zab2lkMzNxaEp6MjRwdDBDTGFDbkRmTTV4ZjdpT2tEY2RnUVBDQmtSVjM1Mi10SFl0S2pQOVVWRnB3Sks0a1A1Z1Rwa19kbFhWanBxTEtVY1BpRk5VYk9tRXdCWjliQ2xiX2lUc0hMUjNCU0xFdlVOSlVsVUp0WmVFQU5VLXFkRmlKOWdvREc5T3RjSDVMY0F5Q0U?oc=5",
+   "date": "Fri, 18 Dec 2026 14:38:19 GMT",
+   "vu_le": "2026-12-19T07:00:40.939764+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Brazil expects slower soybean area growth of 24% in the next 10 years - marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcXJZdXpWdjNzQzF4RjJlNmF1VGJ3cmZUN0R1Y0VvdHVGcG02ZU4tYUpHVXhaSkVDVEktbDZtcDlYSVFIUl84U0Q0M0c4bFZRd1RJc1pjUl9sRUxFUzRST2gtMFRkR19aYTViZnk2aV9nR0FTLUs1Q3FJT1d5S1NYOHRmSy1WMVVhQ0w2bjc5QVVla3A3OTFhdzBPcnFaRFVPN0JJYmt4QUpoYzEtM0FHQVUwemRyMU00X1dzV09R?oc=5",
+   "date": "Fri, 18 Dec 2026 20:07:15 GMT",
+   "vu_le": "2026-12-19T07:00:40.939764+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "IIF's Conditional Tender Offer - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IVTJ0c2dYOUxfa1lrYWpyblF3SGdMY001aXhOSjAxTENGSEpVU2FMdllYYkdBWV94QjJWcnRUYTRkYnFyeGRXdHJ0SnNvUjg5VG80OFI2azg2YVJvWHBqOU1WcVg4OGhyTFlvOVBqU3Zhd2cxUGVkaVlR?oc=5",
+   "date": "Sat, 19 Dec 2026 02:21:43 GMT",
+   "vu_le": "2026-12-19T07:00:40.939764+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 18, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmpreXdRTUd2NVhRUkdNM0JkcC11Q1VCa1EyRDdnNWhlYkFxUWxJdWZCNXo1ZTRHZm02Vld6YzZkdVZMZmFaVmlPd3NTR1RqUExxS3U0NENoNTh5STBtWi01M0tyNHlCUXNjTkpsT2VCZkZTZVBiTDF2Tm9TUng2Vk5tVTVNSUtuUzA0Z1k4azBfT2xyTXpXTEVTalc0a3d5alktZnJSTmxIN1Ixa29heg?oc=5",
+   "date": "Sat, 19 Dec 2026 02:07:01 GMT",
+   "vu_le": "2026-12-19T07:00:40.939764+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic mobilise 100 M$ pour faire tester ses découvertes scientifiques par des chercheurs - Hespress Français - Actualités du Maroc",
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ2FHNDcwQkdhOWc5d2NNMlhyR0l2UHJ6VnVMSjcteWFJNDFLeUZNRFkwalhFcVFmbENybEJpeTJFMTNxU2M2Ymd5UUJISTc2Zi1KQXZsenhfUHRWeDQ2Zk9BeUJhMm4tMWNRaGhHTDlmMjZHQjdDSGhuYVJzcmR6YlJ2RTZjLXY3cWFGYmt0Rl9fcXFLWGk2bFp1SFpVOUdLM2RyQW04enRkbTgtbjRyekxEWXBwTEVLX3pyd1k4TzJxZ1h6bmc?oc=5",
@@ -6537,34 +6565,6 @@
    "titre": "Intercontinental Exchange Completes $5.9 Billion All-Cash Acquisition of MarketAxess - MLQ.ai",
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0VvczNQMHJQVGJvSV95NWh3WkhuWEQ3d25DWTVHdTFEMlNOVnVIWldJN2tDdktocjZ0RUxjX3BRUTlsT19tNndhbzNLd3ptYlBfUy1VLU9kdVJ2dXpNaXhnZkNaYUVvVk5TUjNtelhGMDNFNmF1MWdrbFNQRDJaSTR3TjV4Ym1WcmNSSFh1ODZfci1MRFlyNUhBVUMydFhVSnp6LVln?oc=5",
    "date": "Fri, 18 Dec 2026 14:31:03 GMT",
-   "vu_le": "2026-12-18T15:50:41.996984+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wall St rises as megacaps, financials offset Micron warning impact - StreetInsider",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOazR4Q3YyWW92aEpLblRfRE1wamZUbFZSejhzY1hmYmpFZDJwRDl6em14VU41Wk5RVktXbl8zd2FJQ2ktQ2kzZEZmQlFaOFc2V1Vvdll1STdyUXhSTnFsUGRvNnJ4SmVkX2tFazhnNUxkZkdPSUlSRXJsNVJoazIyVkZldVlfbGl4ampjSkNyUGl0N2twZERzaEVJdGR5Rkx3bEVpdmN2MElXd3JrT0NlN3FfU29naFlKUWxNZktaTC03cEE?oc=5",
-   "date": "Fri, 18 Dec 2026 13:56:34 GMT",
-   "vu_le": "2026-12-18T15:50:41.996984+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Quantinuum extends recent gains, surges another 13% (QNT) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNLWGZvMWhVQTJpQ0xvTHdfUUlXZHVhZGgwMXgwbkFUSzBKbHBmcXZybnV4VXFuUDBTNTU2dVlIdTVLSGtMQlF5eWZ0NWtjSnh4RjhCTE11RlFKdW1zb1dnZTRPY1N1eHB5aGVJQ0RVQWRieFZ3TTNsUWIyTmVyT2NJZUtnRFhJYVlmN3lab3A?oc=5",
-   "date": "Fri, 18 Dec 2026 15:16:38 GMT",
-   "vu_le": "2026-12-18T15:50:41.996984+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Open Interest Hits Record High Near 800,000 BTC as Derivatives Market Expands - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2t5OHozWXFCWTZDcGJzZ1I3cTdRVlhDVXh1alZBOEx3QnlNQmROV0ljLW1oQ191VVl1T0tCTFNteG9lUXlQb09Bc09sdDJxSjJJX3pDNEdUbjFjV056UVI5ZWd3dGxuelNOU1FFLURleVhPekZfRDlWMHBnR1FPTlExMHRqdzRjZUhtWHFJdVVpVXFDZzdpaWpJcUQ2Ujg?oc=5",
-   "date": "Fri, 18 Dec 2026 15:17:16 GMT",
-   "vu_le": "2026-12-18T15:50:41.996984+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Tom Lee Predicted $250,000 Bitcoin in 2026 But BTC Trades Below $50,000. Claude Examines What Went Wrong - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTlhzLXR3TlA5d1hJcUtaTW5vT1V3WmFob3lqVUg5X2RoNGZBVnU4SnhGWW8yNmtlZ195LTZsM3g1SktKbGN2dlU1UnAzMWhLc0F6VDcwSHhKQVdtLXd5ZVRWUkh1UEoxaFBRNzhZbXdXa2VYNV9GUG1BQV9Gd1E2S0FMNTY3aUxfMTNUZ0pZT2d6WlFm?oc=5",
-   "date": "Fri, 18 Dec 2026 15:39:15 GMT",
    "vu_le": "2026-12-18T15:50:41.996984+00:00"
   }
  ],
