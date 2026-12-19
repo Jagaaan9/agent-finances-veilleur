@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T10:20:38.632552+00:00",
+ "mis_a_jour": "2026-12-19T10:30:48.373091+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44066.36,
+   "prix": 43994.97,
    "devise": "EUR",
-   "jour_pct": 2.85,
-   "mois_pct": -23.26,
-   "volume": 46.64446311,
-   "volume_relatif": 0.18,
+   "jour_pct": 2.69,
+   "mois_pct": -23.38,
+   "volume": 47.14128804,
+   "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Taiwan opens probe of firms the US blacklisted over AI chip diversion - Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzRJMXgwQnhQMDZ2bFptVUd0M2hOUHBOdDF0dUNjUXhKUXN4dnpoSTBVRzY0cU1rQTRXUU02ckdjeGtUTEJFa2pYMnJmNFpRRlRfbkt1T3F6SjVUbW94Mnd0ZnpGMnU5clY3U2VRY3FaX2FYbmtFN19CaEJNZXRzbEQxbjV2cDc1TFVPQmtUOEh2R3R5czdhcVRIaUN3Zw?oc=5",
+   "date": "Sat, 19 Dec 2026 10:18:32 GMT",
+   "vu_le": "2026-12-19T10:30:48.373091+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "AIFU Announces Proposed Acquisition of TY Management, Expanding into the Mobile Charging Robot Business - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcFhkRWlub2hPM3VueUZERk01TjJUMjBjbDBXUEc0d2lmUlVHeWFwQnZhV25RTW1LVUVCRUFPSVU5WEdEYlZfaklEYU1qX210T3lHNmxPaU9oNVlNd2Z4YmtTVVJHVkpZRXRHVFV0WlpYZlV4VlY1VGxNWXVYUGlFME1YRWR5TGJrRTN2Y3FsWmROUm0wMjdiNUJyOHhYYzlaaGxwLXFoRTBDWUREcGJyNHF0anI?oc=5",
+   "date": "Sat, 19 Dec 2026 10:26:07 GMT",
+   "vu_le": "2026-12-19T10:30:48.373091+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Hausse des taux de la BCE : ce que le nouveau calcul officiel va changer pour votre Livret A et votre épargne dès le 1er février - Bourse Inside",
@@ -6552,23 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUE96aEEtTWkwaWdtTC14NlF5SEY0ZGU2cVpNV3QwbUZGUHE0RkFmX3I3S3liM29LRFYxNmNfWXJobERnaVBDZGlUX19nQjhVMFppQmdSX1ZuT19zN1kzQzdqaU0wYUpfangySzh4RU02MFZKT1dsSm44bFJjZU1vZjg1dld1Sl9ndGpVMms2ZjMtM0xQOGVWdjV0cmR0cGJSRXBTTjVJbTdZaHUyWUdYUm1IX0pUa1NDQVJ1WlB0RUk5dG8?oc=5",
    "date": "Fri, 18 Dec 2026 17:33:00 GMT",
    "vu_le": "2026-12-18T17:40:38.954788+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Micron Beat Its 86.25% Margin Guide and Guided 87% Again. Its Margin Has Stopped Climbing - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPalh4RDBSV1A0dGdZelNxWS1Ncy1SdlNkM2F2ZHJsS0o0SzJmVU5GRUtqOFA5eC1yaU1EcWhZZ0VtV0hLbDVHdjgzVW9HaktadWdlVzJodEJObXB1Tk85N09UbnFSdWI2Vm1ULXBxOWZkclYyU09veWtFZWRjbHBUZURyUllMNzEwLVB0bE5GTTN0NTV1eGkzeEYzQ2U1MTNFWVNwQUJyWWcyT01rZWNCdm5R?oc=5",
-   "date": "Fri, 18 Dec 2026 13:18:45 GMT",
-   "vu_le": "2026-12-18T17:40:38.954788+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le Nikkei finit en hausse de 1,2% - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcXFvQWtQVXlQaWNxRTNDUW1oOFFDdnJ1TFlRWnRxY1Mwbl9fZldmOFE0RUZfTEotRi1jZXB6Z1RWdldVN18wVFktdHUzM2QzOXVjZy02Wm5PTDJra29mWUtpTTlsLWswWExzUkUwYUpkbS11alNuVkVLVVJaTmZYMXlxb1o2QUU3ZTE1UFU1cFlUZUtfT3Y4dWhyQURzZFVYbVRoRw?oc=5",
-   "date": "Fri, 18 Dec 2026 06:45:18 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
   }
  ],
  "erreurs": [
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
+  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
  ]
 }
