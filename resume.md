@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44258.38 EUR, jour 3.3 %, mois -22.93 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44243.23 EUR, jour 3.27 %, mois -22.95 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Why is Anthropic stock surging today? By Investing.com - Investing.com Australia
+- [Marchés mondiaux] Wall Street Extends Rally for Third Day as Micron Slides; Nvidia and Anthropic Gain - TradingView
+- [Bourse de Paris et Europe] TP ICAP Midcap juge Derichebourg trop prudent et relève ses prévisions - Bourse Direct
+- [Banques centrales et taux] BCE : taux de dépôt à 2,75 %, retour de l’inflation à 2 % repoussé à 2029 - Revue économique de France
+- [Pays émergents] India vs China Stock Returns: Dubious Data, Dubious Pride - Moneylife
 - [Marchés mondiaux] Wall Street continues to see rally - The Arkansas Democrat-Gazette
 - [Marchés mondiaux] Wall Street Rally Extends Despite Micron Slump; Nasdaq Gains 5.5% for Week - bloomingbit
 - [Bourse de Paris et Europe] Wall Street : le retour en grâce, mais pas là où on l’attendait - Le Revenu
@@ -453,9 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Procter & Gamble CFO Says “You Win From the Top” After Years of Chasing Low-Income Shoppers. A $15 Billion Opportunity Awaits - 24/7 Wall St.
 - [Marchés mondiaux] U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ
 - [Marchés mondiaux] Wall Street Playbooks Unravel in Year of Reversals, Rotations - Bloomberg
-- [Résultats d'entreprises] Earnings Beat At General Mills Stock Has Changed Its Investment Story - Yahoo Finance
-- [Bourse de Paris et Europe] La Bourse de Paris dans le vert, profite du regain d'optimisme - Bourse Direct
-- [Chine et Asie] Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - The Manila Times
-- [Chine et Asie] How China ETF Partnership At iFAST (SGX:AIY) Has Changed Its Investment Story - Simply Wall St
-- [Intelligence artificielle] 3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending - Yahoo Finance
-- [Rachats et fusions] Polish Mining Group to acquire Węglokoks Kraj in stat
+- [Résultats d'entreprises] Earnings Beat At General Mills Stock Has Changed Its Investment Story -

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T21:20:38.224606+00:00",
+ "mis_a_jour": "2026-12-19T21:30:39.025532+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44258.38,
+   "prix": 44243.23,
    "devise": "EUR",
-   "jour_pct": 3.3,
-   "mois_pct": -22.93,
-   "volume": 88.13463792,
+   "jour_pct": 3.27,
+   "mois_pct": -22.95,
+   "volume": 88.26765783,
    "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Why is Anthropic stock surging today? By Investing.com - Investing.com Australia",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3pUWTNRMWtkdms0MllqcW1LN3ZieEx6Wmp0dHMwNWdXRkN2YlhJUEZ1b253ckxieWh6Q1p3d0hobjRqcDEwdW54bnRwakRTMi16WnVEdlZ3T0lsRDRPV3A0eG1xc3d3aGstazBwSlRkYWQweklvRjZIZFFDUm5zSFZyMTZHcEdienFid3NZMFB3bk8tYWMyMWx4aU9zQQ?oc=5",
+   "date": "Fri, 18 Dec 2026 21:56:18 GMT",
+   "vu_le": "2026-12-19T21:30:39.025532+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Extends Rally for Third Day as Micron Slides; Nvidia and Anthropic Gain - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUGMwdWt6dm5reHJ5VTZTdDRGSXB4SFhKaE5RQjViZXRFcERSSGF4Q1dSVnVaakl0T28wcnZSaDdVYUo0c1ZxZmNhRnlWWXY4OF9nVmcydFNXam9uN2d4OWRuMVJYSzVpWjVDQ3JEYXBmUnNSRUhzSEtrV2JsOHltaHYtM0xMa1FIX0JvblJnVzFPQmRkMGpWeGtQd1ZITVJqOHR5a1NHaS1RSkQyRWpNV2FVMzNpUFdJcTRIdXlOZTBSc1JxNmdQOWtOcWQ0M1dzbUJINkpQXzdwWTRxaVE?oc=5",
+   "date": "Sat, 19 Dec 2026 02:34:00 GMT",
+   "vu_le": "2026-12-19T21:30:39.025532+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "TP ICAP Midcap juge Derichebourg trop prudent et relève ses prévisions - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPdnhDbGV4dzVHTnFfWkxDZm1GcnpoSUM5ckxoTTUwR3ozS05DR3JPM1EtR2tUUHdqTU50bDlRMHFDT2V1T0Jqa1lkT0tfYUlJT0RRR0FzejhwUUxZVzk3OXpKZXVoRWZxM09yVGxqS25HZkN1U3NubEI4QjJQZEdiRDVmdllaNm11UXAtc29YZWZKLWI1XzNmYnFuaXhVZC1QWmJPd1AyekxlRWNvTmhGRC0ycFBDOFNPdGVsWDdVTlN0RElEYloyQVlVUDNtYV9Qd08zSHlZWEo0eTlNaU9mdzhqWmEyX2VTaHBmemZkeDhxV2g5UUctOHJZaGNrbkRaczRjdVFUTWpOd2VEd2JGUEtWZUdfd1dKMWdJdWl6blF5S3d1RGNmbWhpWERaT2I0cWhQM19aS3ZzSWlJOGxmTVhpNHk5SmZINzU3SA?oc=5",
+   "date": "Sat, 19 Dec 2026 16:53:00 GMT",
+   "vu_le": "2026-12-19T21:30:39.025532+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "BCE : taux de dépôt à 2,75 %, retour de l’inflation à 2 % repoussé à 2029 - Revue économique de France",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTEwSy1xUzRFRmJrNTBvNG01VHA3WjhXSUV2ZVhfQ21FZFQ4NTVfc2pveUs0ODlOSzVVSWFTallKMUhZdkZza1l5ck5rUjFTamV1cjFYS21tYW1CVE5DbmhXREtDTTZ3Y2NnREhxRlBucG80X1pORUtabDZvTXMweUZfVzJ2bGtVWjZGU1d3?oc=5",
+   "date": "Sat, 19 Dec 2026 21:18:11 GMT",
+   "vu_le": "2026-12-19T21:30:39.025532+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "India vs China Stock Returns: Dubious Data, Dubious Pride - Moneylife",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSkZCNVBhNDMzSkt5RUgyZ0loUVNLYXd6Z1g5aXlfTlhLLTZBSHBFY3ZZWVpSRG5wcVpDTGZLRHpMeE9LWEppLUl0WG4ycElfVGlkNUFNbGFRUkpBZk5hVFZBamZMTnVmRWRISVRveDY1WUFTZFR1blM5SXBiMzlvbEo3V0lxV0YzazhPd1RBcy1RTXRQbjBTQlV2ZUVLSEFn?oc=5",
+   "date": "Fri, 18 Dec 2026 23:11:40 GMT",
+   "vu_le": "2026-12-19T21:30:39.025532+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street continues to see rally - The Arkansas Democrat-Gazette",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNem1LakQ1MTh6cnEwSnNnOVl3cFdfVHhpM28wSHVYUDdPU1gtSVpBTVdlalFCY0RNT2tsVTRTR215NFFnMjFkUVhmX1NVc0I1TGlPUFY1cUdKZGlLS3VFZTlWU2oyM3M0RDI3LXJsLS00Zy1kaFhIOHN2am53MXdzNHVRaFBpdkU4d25lWVBEb1dvSHhUaDg0eHlaODJVdFVfdWtENDFJS0xuRmFpY2c?oc=5",
    "date": "Sat, 19 Dec 2026 00:00:00 GMT",
    "vu_le": "2026-12-19T08:40:40.828605+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "What Is CGI (TSX:GIB.A) Really Getting From Its $1.5 Billion European Deal? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUV93SUd0UGVxa1VaMndRd1FFWXJFOWgwSzBfajhwbDRMQk1wZEZtd1Exd0ZoRVY4eVFzcFQ4NC02eFk0ajNhMkFkZGFDX0lnelNoZTZ3WDMtSjN6RnpFVF9pQzZvRjlUZnZId3Z2OEZtYjZVMkhzU0kyY3A4ZHc5eDFoME1UbHFhanlxeEd0ODFoekZNcG1LOU1QbHpQa3oyZnQtMWdnbkk2UC1INUZxUGdhZU5GUFQydVdZQzFXMUE4M0NINVHSAcsBQVVfeXFMTTh5azl2bTRpTkFzaVdfZU82WlFnR01jeU50MkE3OUktOVFGa2gtdXVtQnI4OWpYNUNhR3IyNU5nRnBWMjQ1ZlRKQVZDZWFkNU45emhwanhwUmNGQUhENk43b3FFQ0pBajJGWEhSdlZZNHFMQk50Q3JqamVmVjZHcUkwMDZ6QkdLb0trYW9OOUp1RnAxTGpBb1ZGcDIydVdYbXJKZ1NjdHpMbVFudkx6UHdIWkNfdlF2RHJfZTBfMTBOdkxUYXBzOV9LSDA?oc=5",
-   "date": "Sat, 19 Dec 2026 08:10:00 GMT",
-   "vu_le": "2026-12-19T08:30:55.911617+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZHhLcXZ2WDJBcTljWDJ4OHhMRm96OUM0YzdVTHRfQ19rZkpvcko1NWYySkdVQS1RZ0ptZGNtTC1mQUpONS1lWHVFbHdjMXh2SEhtLW9WZTVvcjZITjY4QWhBUnBzQnhta1BtbExWdF9PR2dNVWNFUU5PMnVZYWk0azliVEtkS3RnaVlZalJvZU9LdDMyVWgwZW5OZ0stQXNNWWVQZy1SdkF2OWgwWWZVc0xUaG1laHdkZ2JqTWl6QnBZTlpGVnMxX0NYNnFzM3FoSm0xRHFvVmt6NGh1VHBmV3psWXFoOGVIdFdrUVNZc1MxdjMtNExNSnNsR2xFQjQ?oc=5",
-   "date": "Sat, 19 Dec 2026 07:51:00 GMT",
-   "vu_le": "2026-12-19T08:20:51.296968+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Key facts: JUNS buys Vibes; agrees to about $80 million share deal; returns PharmAla rights - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSHlsMUlZcTlmZEJUUV82RlRTZUtJOU16Zi1hcHppWHczYmFhdW9pdW0yLS10TFpmWGVJM3c4dTdQWWxaSlZ6ZkwwSWhJd1pGd21KWFQ2ZHpXNzVFQXkxa1k3STVmNTMxQnhGa2F6UkVpU0RTb1BSVExVcHZVMVdnYlVxVnVNdXowOF8teWt6V1lTZFR1VFZzNXBHbEc2bmNvekd3QkVwZ1FyUGRjMDkyMy1ISERiajdVbTFCSnhPZUZtNExnZUJGYjAtS1A4OWR6dS1pY0lua2JQN1RkQ0FFd1RZQQ?oc=5",
-   "date": "Sat, 19 Dec 2026 08:00:00 GMT",
-   "vu_le": "2026-12-19T08:20:51.296968+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "ITG (Nasdaq:ITG) - Stock Analysis - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBUTNDLU9LS2lkZW9TSlplX09fUjYyd2t4VmI2bEhVSGxYVFRRbnduNDNMSFJhZUZ2eUJ3Unh4bkx4YzQtQm5fN3dJaTJyallrbXhRMy1IdEZVSVhLdVdkSE1GbTFTbU10eU5saw?oc=5",
-   "date": "Sat, 19 Dec 2026 07:25:04 GMT",
-   "vu_le": "2026-12-19T08:20:51.296968+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Why Did Computacenter (LSE:CCC) Shares Jump After Its Latest Update? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTNZSVVDZFIwM3JqR3hUZmhCWHlCd3ZoSk92N3JSclQyYWFCY0NMd2dYVHk5V1k1a0lZUDVFdEhSZDZrUlVudXhTNUctNlk0b2I0UnpkRzZNQXVyZnNLVkRfa0s2ZkhyV0JGMFp6YU5hdm95NWZkRENaYm9IQTNpRUlnODZiTm9CSzd5Uk9kOHItWncyQXI0MmJyblUtYXlzRHo1RVhCU1NnNkpuTXlLM2Y4NjJoNzVGS2NPa3d0UGN6cWNMNWE2MG56Mno3N3RN?oc=5",
-   "date": "Sat, 19 Dec 2026 08:10:13 GMT",
-   "vu_le": "2026-12-19T08:20:51.296968+00:00"
   }
  ],
  "erreurs": []
