@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44310.93 EUR, jour 3.42 %, mois -22.83 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44250.85 EUR, jour 3.28 %, mois -22.94 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,17 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Motley Fool
+- [Anthropic] Anthropic Stock: AI’s Likely Big Winner (NASDAQ:ANT) - Seeking Alpha
+- [Marchés mondiaux] Opinion: Why this bond-market indicator suggests the stock market’s selloff has further to go - MarketWatch
+- [Chine et Asie] Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China - New York Daily News
+- [Intelligence artificielle] Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw - MarketWatch
+- [Rachats et fusions] Bumble Signs Merger Deal at $6.05 per Class A Share | BMBL SEC Filing - Form DEFM14C - StockTitan
+- [Résultats d'entreprises] TD Cowen’s $1,200 Target Says Micron’s Selloff Went Too Far - TIKR.com
+- [Résultats d'entreprises] “Three Earnings Seasons of Amazing Earnings” Went Unrewarded, per Mike Santoli. Micron’s Beat Tonight May Not Be Enough - TIKR.com
+- [Petites valeurs en croissance] IES Holdings (IESC) Stock Could Be A Bargain Based On Cash Flow - Simply Wall St
+- [Défense, énergie, matières premières] Retirees Who Want Dividends Backed by Federal Contracts Should Look at These Stocks for 2027 - Yahoo Finance
+- [Crypto] Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You. - Yahoo Finance
 - [Intelligence artificielle] Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling - Yahoo Finance
 - [Résultats d'entreprises] Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com
 - [Petites valeurs en croissance] Caterpillar (CAT) Holds Dividend As A 13% Undervalued View Comes Into Focus - Simply Wall St
@@ -450,15 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Global Markets Today, Dec 19: Nasdaq Surges 5.51% This Week, Oil Near $90; What It Means for Nifty - NiftyTrader
 - [Défense, énergie, matières premières] Can LMT's PAC-3 Edge Development Boost Its Missile Defense Business? - Nasdaq
 - [Défense, énergie, matières premières] Goldman Sachs Scrutiny Puts L3Harris Stock And Other Defense Names In Focus - Simply Wall St
-- [Crypto] XRP price at Dec 18, 2026 at 7pm EST Crypto Prediction Market - Robinhood
-- [Petites valeurs en croissance] What Is CGI (TSX:GIB.A) Really Getting From Its $1.5 Billion European Deal? - Simply Wall St
-- [Chine et Asie] MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test - TradingView
-- [Rachats et fusions] Key facts: JUNS buys Vibes; agrees to about $80 million share deal; returns PharmAla rights - TradingView
-- [Petites valeurs en croissance] ITG (Nasdaq:ITG) - Stock Analysis - Simply Wall St
-- [Petites valeurs en croissance] Why Did Computacenter (LSE:CCC) Shares Jump After Its Latest Update? - Simply Wall St
-- [Crypto] SOL price on Dec 19, 2026 at 4am EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Anthropic publie des pistes de découvertes en biologie, offre 100 millions de dollars pour les tester - Bourse Direct
-- [Banques centrales et taux] La Fed hausse ses taux d’intérêt - Finance et Investissement
-- [Chine et Asie] ETF Daily Report (Dec 18) | NVIDIA royalty pricing combined with easing hearing concerns; U.S. tech-themed ETFs lead gains, innovative drug sector remains active - Moomoo
-- [Chine et Asie] Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Chine et Asie] China likely to keep benchmark lending rates unchanged for 19th 
+- [Crypto] XRP price at Dec 18, 20

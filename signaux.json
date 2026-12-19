@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T13:30:48.425481+00:00",
+ "mis_a_jour": "2026-12-19T13:40:41.409921+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44310.93,
+   "prix": 44250.85,
    "devise": "EUR",
-   "jour_pct": 3.42,
-   "mois_pct": -22.83,
-   "volume": 57.16198386,
+   "jour_pct": 3.28,
+   "mois_pct": -22.94,
+   "volume": 57.36484359,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeVpFUGJuaGZjSDBtTVgybmhBVElmaGRud3o3c2QxdWQ4b3luNXJDRGhNdVB0ajJ0alpYcm1XSE5MTzcyQTZuZTJsQm01WVVVMHFQbnkzcXg2Z2hmNmFHOUJPdlBNWUpBUmNNMkFtUHVPSkV0QVpVQ3RDSmVhdHpIY2xBZ0x3UDA3ekVYNVhVdTdHLTZTbTFzVngwd2xuTVp4bDFSeDRXQVdMWWU3bHpSajlzT1JOdw?oc=5",
+   "date": "Sat, 19 Dec 2026 13:30:01 GMT",
+   "vu_le": "2026-12-19T13:40:41.409921+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock: AI’s Likely Big Winner (NASDAQ:ANT) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yYXg5aXBudnoxSlFLUFdwTnlLaGRkU0VJYlJiMlY5dE9RWWw3NHZsc1ZkM29QS1NYVEtrS1hpS3dncnJ3R0dIQ2VmY2d2NHR0Z2pMN0hpNlI4a1NrN0FFRElwdmRHM29oblMwcUx0eEJRSXdMb0ZRbUQ4Yw?oc=5",
+   "date": "Sat, 19 Dec 2026 13:31:26 GMT",
+   "vu_le": "2026-12-19T13:40:41.409921+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Opinion: Why this bond-market indicator suggests the stock market’s selloff has further to go - MarketWatch",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVjYxanJUb25GRnk5U0pxRHprNk5CNm1keXRwWnlPcXgyeEpSdjlnWFpSZ2xKTjBKbUVoZU1laG9nUEItekFKRlZRWldpUzJQeldYRmFJS0FDcWJqTjFSSzJhWldDNUs1eVNaVGdPbk12ZzcwOGVGN0h5SW83S2JwNUFGTWpKVUlPSFdEcDdsVHVnMHRsM3RlYnd6RHlWT3BDSWVCTXhORWkwMFQwRkdjM2dJbHE1eVFmZmRxbnlpQlpIRFJr?oc=5",
+   "date": "Sat, 19 Dec 2026 13:31:00 GMT",
+   "vu_le": "2026-12-19T13:40:41.409921+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China - New York Daily News",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sSHRVV3hKd1FaVTNmSDNjVmZDcmpYSWk3eDFxbmhNMGpGeU9jR1BJdE9HOC1PRm9OSFU5NzUxTTlRY1NBcGIybVhTa3ZCN0J0Q283ZkI2T0xMa3EyYk9ValFTT1ptaFM0SGFvSTBQWFNIemQ1T0RidFZoSm0?oc=5",
+   "date": "Fri, 18 Dec 2026 22:00:53 GMT",
+   "vu_le": "2026-12-19T13:40:41.409921+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw - MarketWatch",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRVRrQWdKRUs2RHJLblJuMThSUFpOTm5acl9uNXZuN3V6eWIzU2lHTDF1RTJDdEdTU3RmRWRheW9VNkFkVjk0LXhpbFJpbFptaXNKY0Z3RC1aWERLdURobXE3b0ZKb0xpbWZwbXJIVzVxOUYzUDFmTzlBb1F1dWxNa1FUWXNhUjl1S3NqVWM4aVJsT2tfeWFCeHJiWG80dzd5NmozYlpzM3o5eWtFVkttaWx6WGdoRkF3YUlyOFV5X0FWZUFq?oc=5",
+   "date": "Sat, 19 Dec 2026 13:20:00 GMT",
+   "vu_le": "2026-12-19T13:40:41.409921+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Bumble Signs Merger Deal at $6.05 per Class A Share | BMBL SEC Filing - Form DEFM14C - StockTitan",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZG5LM2w1VGRzME1KN2RxMDc5Zm9pSWo3ZkxyZ3NkeGpHTzZVZ2N2eDJPVGI3TVlXZ0VjZG1MLTRBclVxdTJpT1VsNURhT2JCZm9pVllXTXNFUVhPeTJzRUViTks4NDhTeFlpZzIzbHFub1FlZDBwbFRLZHEwb081NklqS0dXRDkyWVFTN2VheklZZERXSk9KajJTaUhtVUktR2tkUHpoZ0pEbXE4UUE?oc=5",
+   "date": "Fri, 18 Dec 2026 15:37:43 GMT",
+   "vu_le": "2026-12-19T13:40:41.409921+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "TD Cowen’s $1,200 Target Says Micron’s Selloff Went Too Far - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGJTTDFBeXpGUHNyeHVfS0I3N3FFNWR4N1FGRTJvWlVzVmlTbHRrUHd1MVRTS3Y1RUV6VmpocTBfdWp2STVpV0JyNWVKZzlMTGpiWXZYeVUxdnZNdVRabEFSeWRmVG5uRmFrTkRmNDk2UzRWbXB5ZUI4Yy1WazFVb3h3YU00SUgtT1E?oc=5",
+   "date": "Sat, 19 Dec 2026 09:31:42 GMT",
+   "vu_le": "2026-12-19T13:40:41.409921+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "“Three Earnings Seasons of Amazing Earnings” Went Unrewarded, per Mike Santoli. Micron’s Beat Tonight May Not Be Enough - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOVNaM3hDaGtKd0lZSmR2RFJRXzh4RU1YUThYSWdqS2xUSHpITHNCSTlEdjNaN09ESFJUYUFZSUI1clRTYjNkVGx2d1lOcmRYT0VSZkxXczZSZkFXdTVLd1BvVTV2bWE2NlZSTWVGUkVPT2dfQkUyWGFJMm5Xd3BhT3ZiSklrNXJMdmdPUDg2RFRRaUJjRFVRMkRYbTFoSHJ5bkZMdnV0czNPNGY0OWc0SFQ4TXcxQm1IX3FNSHB2UE9iQzRTcVJBTDVKcTV4Z2JLRWhuX0xEUjNTczdC?oc=5",
+   "date": "Fri, 18 Dec 2026 15:06:02 GMT",
+   "vu_le": "2026-12-19T13:40:41.409921+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "IES Holdings (IESC) Stock Could Be A Bargain Based On Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFI1dUV0WDZYOFRzeGFMZzczVXZGbnJXWHZzcnFQRVN1dHNIN0JsSFFOQk1GSHJPLVB6ZDd4VXRUY0JtNy1hdFZHMXZlc1hDamNOeFJ0RUJzZ3JWbUdSUG9zWkVOZF9BbVpTZFRyaFZ3aE8zNTNjUXlsUnJVZVJtYi1EWXVfcVFZRjhnTTdQVXRTR1E1VkFCeHR1allrVkhrbWd4Tmtpbkd4U0pMVzJNZ0pLeXR1QVFOSXpBd2NBZ1JXSF9NcENJdlRWWUJqVDJFdFHSAdcBQVVfeXFMUHZRb0NyTVpuVDBqSnBBcUFJOHlQbE9oY1VEcmlhWkY1RmtlTTZpUGxLeE8tRmtJWWl2WldjN0ttU0d1LVYwLU9jU29OX1psMV9oWWczSzJJbmNvbF8wdnZrOVZWYWM2SkNoQWhjNHBoNEVTQXhJZ0Y3REh2Mm10bDcwN1NneHRCMkZBTDZGSkE1YVBBRDNJZFoyUlhrRTROLTUwVWdRZWhwM1U5WlJpSnluMGlZTmMyUDV6V1RkMm1JZ243RTh1OEpYUDZ1TUNHZEd3cTN1RTA?oc=5",
+   "date": "Sat, 19 Dec 2026 13:09:40 GMT",
+   "vu_le": "2026-12-19T13:40:41.409921+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Retirees Who Want Dividends Backed by Federal Contracts Should Look at These Stocks for 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY25BeGdqVWtKZXFaSEl0WVZNdC1LdzU0SGdsanhTbWRsYVBKUmt5ZV9CRUdTUjlNZmlXTl9jaDFqcFVNcGQ3Vy1qeVYzcXdmRXhFUk5BZ1VHbVdwQ0dBSTdmaGV0WlVBVzR4eWtha2tkUWdZSy1YeVBiQTNPZjhsaTJMNElxQThsU3N4elZvdkdwR1Qya1U5RGwteE1pTGMxUjhDd3d3?oc=5",
+   "date": "Sat, 19 Dec 2026 13:07:49 GMT",
+   "vu_le": "2026-12-19T13:40:41.409921+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSm1sQjRVc0NUdUN6SHFKaW5ub1l0Zm0tSlAwZVZRTEItSzh0c2VER2NXekoxWGtyeFBmMUFsb2FvZXlMd1FKeGZBd2lQWHBxaWRIYWVIVkR5TEwtZVN4Sk8wcVR6ZVNlZkdvX1FEcTM2UjlUZUkxeXZ0Sk1oWlB5MG5KMjFhYkVPVFFOZEZ1RnpnZkc0eUE?oc=5",
+   "date": "Sat, 19 Dec 2026 13:20:02 GMT",
+   "vu_le": "2026-12-19T13:40:41.409921+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling - Yahoo Finance",
@@ -6489,99 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOExWOFFnUm9rX0hydG16M1pJSTVuUUhYRDFkR2R1cGZyNFVmVzN3azBHNFN0Z0h6ODlsbjcwTExQTElud0ctbFo3dzNNRVdGZ0RxOWNlSTNkcHRFVTNWYUs2WmJDd0ZnRHR4VTAtYnpObkQzZnpoV1JrRUFhdXN0bU5rREFWb2s3Sy12bm1sdHNiTEh2V0ptMzFFMFpkZFcyRXpYRFYtSldxdnd1Zzdn?oc=5",
    "date": "Fri, 18 Dec 2026 06:00:00 GMT",
    "vu_le": "2026-12-18T20:20:40.277119+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "SK hynix Stock Gains 14.8% in a Month: Can the Rally Continue Now? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY3ZOczR4bV9hNzIyOG4wVzBCajluT3N5QzA3MXloYWF0TS1td0NkcEhxbkI0UFpGYVdyNVRaSGRoOV85QTloenMyaS1TX3FGQ29fN3lyQmJ4MmhjdUpBbWx3MDlTQUQ2QWU3VmJyYVoxTXA2MzZrV2JRYlBxQXNsRGJhYUVMV0w2LXVUZm5MdUNNSEJzaGhaeERzT0pBc3V3dVUycUhZUDNZNmRXZXF3b3ZJc3ZZU0ZtN2Fv?oc=5",
-   "date": "Fri, 18 Dec 2026 14:53:00 GMT",
-   "vu_le": "2026-12-18T20:20:40.277119+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Anthropic Stock Is Up Again - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9OMG9HQTlCWUdHZ3EzeW5ydWV1b0JKaUN3VEtYU1llUnRheHg4TWhvTHE3bWZfQ1A5NVRsUE10UjBTWnFneTd5UWhleEpLUlRfeG5LR1ZENFdiYXFiaEZucmp3NFV1ZEIxdmpJ?oc=5",
-   "date": "Fri, 18 Dec 2026 19:37:00 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Anthropic Stock Is Up Again - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNREtyZEpLSERaT1NCc3hRQjRZU0d4Sloxb0RNNVlGVkc0Ykw2LVF1bklxUXRNeXlMUWxDbmozeFo0bndrSElTSnFRaU5faUotSTBEc1R1QXQ4eFl3SEtjM3VmbFdoekd0eC1vUzFTWWxSMnpGWFpON2pXd2lxUm9ZVmNxSDVxbFNxRkE1Y2o0RnoyVlRH?oc=5",
-   "date": "Fri, 18 Dec 2026 19:37:02 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine en petite hausse - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EMVFCNktSclJvT2dhZ0cyTnBjOW5UZGxGUi1hdUJaYWg1TnJZdklqOEhDVHAxdi1tVXlOTlh2M2dPclZlekdCV0hkblJ1TTBYVnR0R2FmSmJwbVpHOTl2eDdB?oc=5",
-   "date": "Fri, 18 Dec 2026 17:49:06 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le CAC 40 file vers les 8 160 points, porté par le rebond mondial des valeurs technologiques - Idéal Investisseur",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQUU5S3A3M1pNVzRZRFk4ZHNBd1F6eVpwd0pmQ1d6TndldVB5akZXdXhEVWNBZWt2Q3NTU3JGR3E4X3ZwUGIyTDNVeThsbXJ1Xy02OXNFUjRubzZIUHdSeVJtMVhLcDBNVm9USUpwb0RxdkR4T2NuVnEtdWMyalRLS2JNUWVKUkgtUjJvcDVEd3ZsQ2ZMZTJiNk9UTWFMUDAzYV9TMlFGTjNDZzJqRUpQNWxDcTA0U1RuMVNFRVRrN1RpRHE2Sy03NS01S2dJc2VSa1drVkhSWkJuVzVSUnNBVnE4elFCUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 16:24:00 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes ouvrent prudemment - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObDYxY0Z4S29mTnNxS2VleFFwenh6WUdVVXIzZEVVVjRScE5RZDQ5M2xpbnZlZHZkYmg4SG96YVdHLVJJdEQ1b0xJWkVDRWYzRWg1WGloeWQtdE40UVR5ZXBIc0tyZThRSElmNEZfRzJGTWwtNnJTdVo5WF9TekxiN3BtQnVMUW1WWmU2SGhSUEdFUVRra0wtNDNtT3dTNU1LMGMyNjFKQjI3OTVCZjFuRHJ4WTUwRWxTMTRPTNIBwgFBVV95cUxPd0E2dzBaRTlRU2lGaWFsRDlLaWhnV0g5QkduZjdHZkJzb25xVlA0MVVQQk1VWC15bXUwbDJORE1BeUUyUGRZcXhHMk43dDFMMmtTeFQzNkhHb1ZYYUY3NjU2VENxTWNncGQxcGhUa3ZQMDR0bmVoQVZDUVU1SFl0SUJUR3FnU3NsaGtqYnBKM2tsLWtqTlVHOUJoMGRuX0UtY2lHX19kZEdIQWFUTzRCQzdCR2RyT3FHNjlvcGFZUkJLUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 08:08:35 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : La Bourse de Paris limite ses pertes hebdomadaires - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmw1bnZmR3c5OTN4a0VrQ3IwNExWVVZwRDRvY3FFc0k0N2ZXNjJjOGhZMjk2dS12YWpFZi1pU0VxUGlJUmoteVhJSkhEeFEtZk5oampBNGdSTG8zOWdEVExtTENSYTBqVjQtbWZFTUlHTnB6YXZnTkJqVC1JTDhEcHFqdmRrcmRpTmxPang4Z3dFcEZybjhLcE95RUVqN3pTYllEQ0l5NmtlUDdhTWh3aFRXSjFMYlZn?oc=5",
-   "date": "Fri, 18 Dec 2026 16:48:34 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Perspectives 2027 : les analystes optimistes pour l'Europe en Bourse, mais attention à l'IA, à la géopolitique et aux élections en France - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPbFNST2dDN21VcDlnX0Z0MURURzB0aU00azQ1WVdrQW5TWXZsWlJNcEUwMGVFY1VtUWw5elEtNWNkNVEySFMxUlVDZWxDS3FiTWpDNDl3dDdYWkRmeF95RWZmeklOaGNFdkhQVlRwQkRsY2xRZ1JjdkxmTl8ya0RhRzN6NEpZYTFBWlpxcTNMa0RLQV9DM2NDbjhsd2ltQ3BKSnhjNHdVcDV6b25KVlNfZG1ESHdZczJVVjdzLWpjNV93QkUtbGkyTm4yOXZFOG5uU2RyaDgyTnk4UHJCOFM4eTl5bXJWdjlYN0tKNkpCYldnMUx0N0N0d0kwWUF0bFAtSFRVOEhsbFo3eERxdzQ5TVQ0Qm9IMnRvT2pLN3VxZ2FKYTdNX1NWSjNn?oc=5",
-   "date": "Fri, 18 Dec 2026 09:47:01 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "MKTX: MarketAxess Holdings Inc. filed SEC Form 8-K: Termination of... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFNtMHBzdHJOaUhPZlNKcmZ1Z1ZpZy1IWDU0ZU9aTGRuekI5YjlwdkUxNkxJNm5HZThJdGdaLWxGbi1NeHpGOFNGNFBiYlJFV0hFX1NtMnhfRjlrOFpfVnpWV2swNjV5YkRQdC1vUHRJYm0yQnBBUTZoQ2ppVHlpeURFWEVva1RIbXI5YldFUGVWV3JrbFNXNGRZU1N1MGFLX0xlNGZB?oc=5",
-   "date": "Fri, 18 Dec 2026 13:55:38 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Earnings Report Card: Santa Doesn’t Read Earnings Reports… Analysts Do - Money & Markets",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNDlzSlo4Z1Q1Z0JrRUc1Qm5zaXVJbTNRMy1NVnFSTmZEUGctU2F0NXdXamotZWh5SGtPN2VleWVORkp5NGNMY3llVmRNVzZReWRhYmVHTzRMeUZfQXg3dUJPNl8xRUR4dEEydngzdERDcG9vYml5d0ZnU2dvN3BWd2dFaVJmUjNKM2JCaXROUEZEYjJIZ0UyQjdFSWvSAaIBQVVfeXFMUHRUODRZWDNjd0JpWWpKeHRDNWxUTmRzcHFqa3VsdmR6Y1Fnc05kVGpuM2h4eWIwVnNCc0N2cTdSWjhiYThtOEtVd1M0dmRUWGtTby01U3BFc2VRSHdEMkx2YTRWQ0NLYWpCRFJkcnc5Z3RrazRTNUdhdHBXMWtJbGUzeVh4Wjd4TjF0bGF2RHFRY2JtNTI0amg3N3RNdmlRVV9B?oc=5",
-   "date": "Fri, 18 Dec 2026 16:45:48 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 18, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUdqY2RmRlAxd3RSZktmeWhlZ0FzYkZKWlNUdXR1eUp6cE1LeF9aLVYxVHRVMmpGUk54d0stRDNhdXJCX2dsa1A4cjNzT0tZbTljLVB2WUlnLURya0lsZ01CNjNLY2xkOGZYZ3RZWGd4MTRuTTZDbkV4VURFbU1pQnMzMkg0UUZhQmdYRlNhSEtrMTNHQ2oxOGdYeU1vcGp1dWxsVlpMYlVLSGZ0LXc?oc=5",
-   "date": "Fri, 18 Dec 2026 20:08:11 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
