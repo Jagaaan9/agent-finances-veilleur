@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T17:10:39.980275+00:00",
+ "mis_a_jour": "2026-12-19T17:20:40.260797+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44041.8,
+   "prix": 44032.91,
    "devise": "EUR",
-   "jour_pct": 2.8,
-   "mois_pct": -23.3,
-   "volume": 73.25302087,
+   "jour_pct": 2.78,
+   "mois_pct": -23.32,
+   "volume": 73.90848929,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,69 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Wall Street termine en hausse pour la troisième séance consécutive - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa05NR2pNLXQxcVhEZkM3R1d4OEdqMkR0YlloQzhyVlU1MFJmVjV0MGRzXzEyeE5Jd0RBU1lsekNtT3ZlS3VSRV9tS0lXSVFuZVhBcmtmRmltalhYU0k0azdraWZ1ajJqTHN0YXIwb1paNzhTbFk3bVdtNzhLMlNtV3NIX21nQjR6b2pqM1V4cS1NQ0dFLXVXSXJRZ1pVbkh5T2RqcnU1el9aWFNsRkE1NFBoLTVsM2YyWHJLMmtFTHBwZGR4OW9ScnpoaXRfVUhKTUZr?oc=5",
+   "date": "Fri, 18 Dec 2026 21:46:39 GMT",
+   "vu_le": "2026-12-19T17:20:40.260797+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les Bourses européennes terminent dans le vert - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdkJzenF1NDZhYURPR0xNS3prSDdiR1I2M3VwX1ZDRk10UXFjRy10WmFwRFNMR29JaVhyM2VlNkJJLUZUNXVydlptR2t6WUV5NWpkTm1BU2dRLXd5N0pESXdyMmlRdlJpU0RwOG1kcGY2RUNObmhXLThhRDItMEhQUEVsT1hBWmhWeEtXcWREWWpDcF9CaWduQ3RjRVJfQ1RwOElIVzk3LTJOd0IwcWNmd3FLcVVLTkNuRloyTGR6dUtMWUZ0b3dWRmd6enBWd2V4MXZTUnBhUmtBRUtReDFqM3pyTVRzckk?oc=5",
+   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
+   "vu_le": "2026-12-19T17:20:40.260797+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris prudente après Micron - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdDRqS0RUckFwbVhDN2RNZjRwNnpBem0yUHBKUkJBd1N6YzdrZFptRDVJcHU1cXFScXFNdkM0U0h3LUxqc0lUdzQ0S29xTDBBUWkxcEZoY0VPd29TeEJlekJvNGhJdjNvZUd2UmNURFVlWFg0dXdrSEcyVG5sT0hocXpPa2VxTFl4alc1QWh5Zl9RazJaNm84WEJlYmNxX3A0bElWN1RpeER5STBzSXExSWFXMWphcUxzMVZuMmhYcTlZNldNZ212Qm1BdVZjbVdmYjNOdmhhdTVyZU1INTJF?oc=5",
+   "date": "Fri, 18 Dec 2026 21:33:00 GMT",
+   "vu_le": "2026-12-19T17:20:40.260797+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L'Europe se contracte, la défense échappe à la grisaille - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQdEtyRGkzZnRjX2ZxdnI4RkxiUGpJdXJUbkFzeHB5Q0w2Zk1GaWV1TUFRdFNBdkxRTzR3VW1JR0NhdThnZU9nTkt4Z0gxNEdId1hiTTBzTHl3VEVNN1dqeU85R1FESzJMR2w5aHhxWmlqcFpIcGFXSE9QVk01ZUZmTFRhVXdXdnpQaENrX0hYUzM5aFlrTHZyQnVpeTZ5RTRoZmRoVEpfSzNmMnBUR2cwZ045eE1zZXpCblI0UFhNWXpvQzFyMGI1YTY5akpFVk9hVlM5bnVpdXJGZ2U4V3VDczdUNWh0NGtjSlB5UDZRN0FwRjZwbzVzNUZBX2NpSmQxQ1UtYnkzZzJRWEdJUkVFYTRRc3FSU2s?oc=5",
+   "date": "Fri, 18 Dec 2026 18:13:00 GMT",
+   "vu_le": "2026-12-19T17:20:40.260797+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "DOJ Sought to Question Senior Commerce Official Over NVIDIA Chip-Smuggling Probe - Security Boulevard",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGRiZUIwSUIwdFlFcThTYmJWNzlZUG1STUpjSWtUNHNQcEVWS2hzTHlELW5GMTRmQmJjZkoyWDVFb3hzUnBKRFhVQ1NRMTEyTHEwMmVWWTFSd09KLXFUX09zd2FjWFJWTTlUUUM2UTRER2NjcmZKclEtN2lsMjJqbkY4bkdnQ3Z3aWZlR0hMaDZ4b2pRb3FJeHFlWXVqWEUycjlaLW54N3VIdmpZZGhFSjd4TUNiUkZDdGVz?oc=5",
+   "date": "Sat, 19 Dec 2026 17:09:16 GMT",
+   "vu_le": "2026-12-19T17:20:40.260797+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Kratos Defense & Security Solutions (NASDAQ:KTOS) Stock Price Up 2.8% - Here's Why - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX1lwWkxuUXVia0JJLXNMVXg1VmdfMnRuZXFSTkFGbThxQW5PNUEyb3ZnNU9GWENPQnhrVGRKd1M0bWZiOTU3N25mbVNUa2NLamsyRGRsX1RZU2dhczRqdmhqMHppcjl3WGlpVzBfbmlPRDN1bzJpMW90ZWZfOHNLX2tMOHdzaGVSUWFJU2dBemt6LTdmZ1lkYjNTQjNGV1JOekE2WkpPY2diLU8tblE3QWJtNndhRG0xRXpuZlZMZzQzdGI4MC1BYWxJYjVqdw?oc=5",
+   "date": "Fri, 18 Dec 2026 22:43:36 GMT",
+   "vu_le": "2026-12-19T17:20:40.260797+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "7% Undervalued? Kongsberg Gruppen (OB:KOG) After Its Denmark Missile Contract - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT2VvZF9ScWFmMlAxY3N1YWs0RXBreVJ2VnFuTGVmRUlDTjJyQVZJZVpFekV6cHIxenl6aUFQcW1TNjZ2emtkazlMM05zUVpkSThON3lWS01xci1qRldoSVN1Vjc1dFk0SXpGUXo3X0JabWVPWXJPMWY5RzBEelZsRWZtNHhOOWMzVUJmUjVlaE5sQUl6emplN0NGRXZYRmdnOXJYWS03SWl1djJqbldtT1FlcVJLNWdzaEpTNldWSEswU2I3akx2Rm9DenY1TzVQMEdLOWVHX2FncFnSAeABQVVfeXFMTUd4aEhzYWRIRkZhZTVDTS1hZGk0NVAyeXNpeHB3RkFYS0Q3WjlwY3hKVTRPTFY1WHl1MkNPdWFBWXBjaEc3X0cwZjBfSmIzU1FuMnB0LVpLRjdRbUFEbDI5bVpuT1FiZUdkVDhJUUY5VXViU2ZFZURKeW53eUp2QXZvdG9yRmNpM3RMdkYxY1dnZG1veEpNOWxnWDBKSDROUl9MUnFfb3RpU2hwVVJKRW9na1Q5Qkg0OUIyUHBDQzBXMFQ3R2V6bG9hZVhRNFBOVDBEM3hSLUhVMWh5Z0RKU1o?oc=5",
+   "date": "Sat, 19 Dec 2026 02:11:38 GMT",
+   "vu_le": "2026-12-19T17:20:40.260797+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Opinion: Democrats will soon take control of Congress. Here are 3 stocks that could benefit. - MarketWatch",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1F0QklxdWMwVnJ1S0JhV3NFd29LNXJBUGJvUGhBOGxPdVRUVWxXQ0FzbFZLOUlzX0F1eHhWNEgyOThJTTVEME1MbFo5WXlNVnBHTUpPT1BGRzF0WU9qRFdQbUIzdlVVc3ptY0dzSmlxQXpHbkpJdlJpR3NfbzFSN2o0cFVPNlBWZHFhVndIQUxvMTRzaTgxd19YTWhRVGljUWpzYjA2MTVwQWFqeE8zd2lnOWRFczAyV3ZMc1RKZVo2QQ?oc=5",
+   "date": "Sat, 19 Dec 2026 12:30:00 GMT",
+   "vu_le": "2026-12-19T17:20:40.260797+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 19, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHNiSU5WbDB0NHUwRWJISzhiTTRBc3RrY1dQTTNzeW91Q2JsLTFlTEtCaVA3OEMyVEZBYnJfSlZWYS1wMXFIckRfS281VmpwSnBnQnpnbnFrSkI5RzNrQ09pVGNQZTBUM3oxckVjdDRaT0tPbWdtMVRuM0lPSy1qX2pXQlY4X1E2QVZjb1JwSnY5R3A5dmwxRHNhenRKcmVGcTAyQlI0d2RLQjlfcnc?oc=5",
+   "date": "Sat, 19 Dec 2026 17:11:25 GMT",
+   "vu_le": "2026-12-19T17:20:40.260797+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic Shares Rise 12%, Close Above $2 Trillion Market Cap for First Time - TradingView",
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWF0V0E5VFV2RzJsVzF2LWZXTms1R1kwU256VTlxZ0k5R1RLY2ljOXpwajFuSk5obkJsTnFQSDlDZWh0MUMtVnduRk81MGJETkcyY3FSSGtqNGg2VEVyZmJBYU1XVlEwczJtSktOZ0dNeElzc25hb0J6aDQzYUZPMHNYMEJfd21UbC1NbUxGYkROVjc4bDdhUVlNanR0RW5ScUdxdE5GalFVTTN4bzhwOXkydHh2Sm5sQmxuN2trdzlqMVZ5c0gza2x2MnJjM19V?oc=5",
@@ -6503,69 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORElENWVKbFVDYUU3ZU5VMm8yczE2enQ4UGhmV1lub3laZEFhdUdjbmVqYWdYVHM1T3Z3ejQ1V2N5ZS1rTHJpOWhFWlMxc1NQOUhqOUxBT1pSckUzc0RObGZhUUpuS0xnRDU4VVBYeWJmV0ptTE9fdGFhaHhxc1h5VUJR?oc=5",
    "date": "Sat, 19 Dec 2026 01:32:23 GMT",
    "vu_le": "2026-12-19T01:40:54.658249+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Security group Verisure in talks with CVC over takeover approach - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcF9MLTZRUThHclViNjJHeHNBTnczdjBleFhBRnNueElyUjJOa2JjdVcybml4aFpPcEE3NW9fVVFuX3NyUmR3Q2RxXzV1cmM3T0QzaUgxMzQ2a01EZktDTlBFc1pVXzluMTZLbTNkOWF0VHBXVDkzSVNUcE52RmthQm5FV1ZPRXYxRDNoX20tR0VHRTF4SDJKWDFnb2x3d2o2cUVCdHNXWTdtc1I3UjJj?oc=5",
-   "date": "Fri, 18 Dec 2026 19:11:10 GMT",
-   "vu_le": "2026-12-19T01:40:54.658249+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Merger Termination Clauses, Conditions Precedent, And Breakup Fees In The Collapsed Sony And Zee Deal - Legal 500",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZWtPZUU1aFhZby1PbjBkRFBwM1gxdDJZbmlmalROeTlYLUQycW1QcGNhbVlyOFk3QTljcTgxVjNyQkhkMVdxZzI4MlhEMGpSWjI1cXJPcDZCckR6cHBkNjUwYXZsb0xVa2dQUG5JRzVpZVlqR3BwXzhodmtLdVg5MW5tSGJEWHFIbmVNdjRpRUNWeDYxdTFTTnRGdkhKX21HRVNpa1hBYVpqbm9IQzV6eW1Bd1l5SXFFVVZJUzRtRTRYUUxqTGQtQTFzVHBMOTRMeDl2MnFvWHk2ZzVES0N0dU1obzVXT0xlVWMxbExTd0xxNXJiRTdwSEdFamY?oc=5",
-   "date": "Fri, 18 Dec 2026 16:31:14 GMT",
-   "vu_le": "2026-12-19T01:40:54.658249+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Texas Heritage National Bank to Acquire First Capital Bank in Community Banking Deal - FF News",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWGI2dmJSQ2pfSGh0OXpqT3JaTnNUQkxweFJRZHRDb3R1a0lNb0VZZmJPclhRX3VZN2dITDBPNTR6X0RHZDg1U2dnY0hkMXpGeWxCYWE3YnlQUXZ2TVpFVTFtWkZjZXU3RFE3NUhDVFBxRzBQYUt4ZWVwUHF2M1pRMHMwckg2UXk2UVhjU1lIdXF6UlhTb1BJck5vNzE2RnlXT3I5Y3hkSkl5N2VaVHBfZjdlSQ?oc=5",
-   "date": "Fri, 18 Dec 2026 15:46:45 GMT",
-   "vu_le": "2026-12-19T01:40:54.658249+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Power Upp Holdings Announces All-Cash Acquisition of West Texas Site to Power AI Data Centers - www.marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY2oyQ2xoanQ3Q1N0ZHUyb2hSZWJtcnhxS3djaGEtUEFwT21NaGZsUmlXMUNrUXU0dmZNNGZMMGk1UFZHY1JTSlJhcHh3SlFJQ2dyMU12MVhNcG1LNUlkb2NNQVdyc19OQS1nNy1DTE5rWm9Na1VwSno4RjRkUUpIelpfbkNtZGJWaU5SeEtlRWZtSU5IVUIwN1ZtVmE4S3BBRUVxa0Jtc1dNMGQ1dW5ERmxNaXVHSkl6dm84QkFJSHNEZW1HTk9yLWpBVFozV25DME5NVXZzQ1NVdXZwY3FJ?oc=5",
-   "date": "Fri, 18 Dec 2026 12:31:04 GMT",
-   "vu_le": "2026-12-19T01:40:54.658249+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "D. Boral Acquisition I Strikes $550 Million SPAC Deal to Take Advanced Materials Company 6K Public - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWWs2bG12RXJqc3VtZ0VuRFdEZkpIalNoMlgzUmQ3S1VVSWI3V2JudlpkdnFjclg4c1VtWllXU1p5R25tVlY0YlNyeWFoOGpZTGthU1NOWWpBQzEtejZGS2hQWDg4SG5TVkozZGNvVEN2ZkpIOWNVY3JTM0ZYaTZER183S04tR0FuUThRS2tDUTJJSHZaeHg0SFZYMHVGS1VudlZYNkRBQVlZcHZ1WXl3dHZBQW1fai1jaHpaVTl0RXB6ZTBBSjdYeFJhZmN0NnMwWmJTa2E0U2I1bDN6dXVfRTlZSQ?oc=5",
-   "date": "Fri, 18 Dec 2026 09:37:32 GMT",
-   "vu_le": "2026-12-19T01:40:54.658249+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Craft Emerging Market Fund acquires 3.55% stake in Pashupati Cotspin - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQzhwSHVpNFdvdXN6enAxc3ZtUWJsYWstcDk1NUpaUnRIZEM4REVRR1NVc3lIOXVQSkJfUG1VakpIXzUydENWZUhpWFR2ZFpuS0RzS0tiNVc2MVUzZ1JLQzBpLUF4T1hrenpuYlp1Tl9ObEs4T0E5S2xRQ0JjWFh6YjNEUFJQRjFWUUU0QWx5NkZvZy1RTU0yR3RaWF9iQXRLdXBjWmJiRmJIV0l4SlVlVkc0SVVxZDhO?oc=5",
-   "date": "Fri, 18 Dec 2026 02:31:00 GMT",
-   "vu_le": "2026-12-19T01:40:54.658249+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Large-Cap Segment Edges Higher as Defensive and Cyclical Stocks Diverge - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ2VTZVppdkhHMnRYRGtuZlZURnZtT2hwTkZjYVZ3cU1rWFNiTnhWSndaYktHX0IzbjFBUkZKRkREdWRLS29VdWRXTXZhNmo0RnRGRkMtRmI0c1l5cmpxeE9fZjAtOTU0X1Z1Yk9JT2JQY2Yyb19JRWQ3UWdRb2N4VS11NjNXWWtXcjFJM3lZYmFnS3BNdlZ3S0poZG5LOGVzY2lxRUJJZ0pyblVaNnROSkF3NWgyVXVlSFlRTDBVLWRaeWZJVDgwLXVB?oc=5",
-   "date": "Fri, 18 Dec 2026 08:30:07 GMT",
-   "vu_le": "2026-12-19T01:40:54.658249+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "US AI chip restrictions cloud SE Asian optical cable outlook - CRU Group",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdjNEaWNwdF9xTlNIRExfdDVjRnlqVTlOSkJleFRPcFNRUUlXM1RSb2NBVUktb1FGT0trNUM4RXRDVndFNU9RVXY5Sl8yLTBGTkZXLXh6Z1pkUENmLVJTMHpydnZhUDRmZnF3Q0RmQnhMZWIyM0cyM09KQlMzTDlaSk56R1pXQVpteExLTDRYbV9JRjBrN0lQOGJ2WkdHSC1ZMzItY1JISlJ4YTFQc1VablpYRzhWSW9BTkdSaGozazZWZC1zU1Z2QVpTeEcwUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 19:25:55 GMT",
-   "vu_le": "2026-12-19T01:30:40.891862+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEpxTWVfMTFfUFpmY2tKeDZxcjFNeHRtU08wT0FXSkZaQ3VJVWppdF9oWmJSZEdaSEo0bzBBZjEwUU9raW9wN3Q5blQ5RVZ2a3QxUHZfYnNGbENQRzJET3VtMjRTNmVZRHJIME0xMU5VY1FGMFE3aXhmbmp3SVNqVkZCaVpncFFYdjlxMTJrNy1waWtVX3ltOVpBcG5fX2tl?oc=5",
-   "date": "Sat, 19 Dec 2026 00:03:09 GMT",
-   "vu_le": "2026-12-19T01:30:40.891862+00:00"
   }
  ],
  "erreurs": []

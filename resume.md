@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44041.8 EUR, jour 2.8 %, mois -23.3 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44032.91 EUR, jour 2.78 %, mois -23.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,15 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Wall Street termine en hausse pour la troisième séance consécutive - Les Echos
+- [Bourse de Paris et Europe] Les Bourses européennes terminent dans le vert - Bourse Direct
+- [Bourse de Paris et Europe] La Bourse de Paris prudente après Micron - Bourse Direct
+- [Bourse de Paris et Europe] L'Europe se contracte, la défense échappe à la grisaille - Bourse Direct
+- [Intelligence artificielle] DOJ Sought to Question Senior Commerce Official Over NVIDIA Chip-Smuggling Probe - Security Boulevard
+- [Défense, énergie, matières premières] Kratos Defense & Security Solutions (NASDAQ:KTOS) Stock Price Up 2.8% - Here's Why - MarketBeat
+- [Défense, énergie, matières premières] 7% Undervalued? Kongsberg Gruppen (OB:KOG) After Its Denmark Missile Contract - Simply Wall St
+- [Défense, énergie, matières premières] Opinion: Democrats will soon take control of Congress. Here are 3 stocks that could benefit. - MarketWatch
+- [Crypto] SOL price on Dec 19, 2026 at 1pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Anthropic Shares Rise 12%, Close Above $2 Trillion Market Cap for First Time - TradingView
 - [Intelligence artificielle] Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling By Investing.com - Investing.com
 - [Rachats et fusions] SFR, a 20.35 billion deal for the sale and trials of telecoms services in Europe - Il Sole 24 ORE
@@ -446,12 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] 3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40% - Yahoo Finance
 - [Défense, énergie, matières premières] Raytheon Expands Tomahawk Supply Chain With GM Defense Award - Securities.io
 - [Défense, énergie, matières premières] General Dynamics Just Suffered a Double Downgrade While Lockheed Martin Extends Its 24-Year Dividend Growth Streak - 24/7 Wall St.
-- [Anthropic] Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Motley Fool
-- [Anthropic] Anthropic Stock: AI’s Likely Big Winner (NASDAQ:ANT) - Seeking Alpha
-- [Marchés mondiaux] Opinion: Why this bond-market indicator suggests the stock market’s selloff has further to go - MarketWatch
-- [Chine et Asie] Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China - New York Daily News
-- [Intelligence artificielle] Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw - MarketWatch
-- [Rachats et fusions] Bumble Signs Merger Deal at $6.05 per Class A Share | BMBL SEC Filing - Form DEFM14C - StockTitan
-- [Résultats d'entreprises] TD Cowen’s $1,200 Target Says Micron’s Selloff Went Too Far - TIKR.com
-- [Résultats d'entreprises] “Three Earnings Seasons of Amazing Earnings” Went Unrewarded, per Mike Santoli. Micron’s Beat Tonight May Not Be Enough - TIKR.com
-- [Petites valeurs en croissance] IES Holdings (IESC) Stock Could Be A Bargain Based On Cash Flow - Sim
+- [Anthropic] Here's What a $6,500 Investment in Anthropic Stock 
