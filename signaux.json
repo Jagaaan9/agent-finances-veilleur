@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T05:10:40.266494+00:00",
+ "mis_a_jour": "2026-12-19T05:20:39.816915+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43936.5,
+   "prix": 43948.7,
    "devise": "EUR",
-   "jour_pct": 2.55,
-   "mois_pct": -23.49,
-   "volume": 30.83219018,
+   "jour_pct": 2.58,
+   "mois_pct": -23.46,
+   "volume": 30.87728111,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - WTOP News",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaUQ1dUdXLTVlU0Y1S1hoVEQwcDNrZ3NmR0FEdUVpUVpJeXRUczJBenFjdGZ0YjhTSG5kczZBM29KbHN2TmxGOG92TC13Z05vc29wNTUzM045YmhoLWdTUzk3TTYzMWxsWnlHSG9aSlJvck1iSHVmODRNWEtaSVZxV1FlNnRZZi1Wa0dXYWt6ZXhaVFYwSnc1c1Qwb3llVGRTYmJydzBHLVRLRXhwUkV1b3A2c3Z5dFR2Mm9lZg?oc=5",
+   "date": "Sat, 19 Dec 2026 05:01:36 GMT",
+   "vu_le": "2026-12-19T05:20:39.816915+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "La Fed prévoit de nouvelles hausses progressives des taux d’intérêt - Finance et Investissement",
@@ -6559,14 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdS1qaDB3QkVKUHUzMjhTUzJsbEF1TFJTVEdKSWFOdTVLWGRmNDBWWkpVeVlHbjk2X2IwNlNEdy02aVNkWVk3QzNnN0Q1SEExd1A5RnRET0dwT1hkNzhIODR3d245MWZkZDAyTlNqLV9laHZyZ1oxSzdhVFgxU0g1ZF8xdTF2WnpfOTk5QkhOV1FteXFZTUs0YU4tSFZaX05HWHkzUW5yZ3hUd0pJcE8zTHgycG5KZw?oc=5",
    "date": "Fri, 18 Dec 2026 10:31:35 GMT",
    "vu_le": "2026-12-18T15:20:41.525373+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Cruise stocks gain as Carnival beats profit outlook, sees strong booking trends in 2027 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOckZpSGNLdS1wYW0wSGZJUnVmLV9ESGh5MmloTEhnalk4dEkwN01qMHNtQlF1d0I3U2w4Q3V5MTBXVlpDOVdJd2R1LWVlOHVDaGc4dkpQZ2FjWjhBWmdjMHRLTjIxLWFzN2tNR1ZILXU4R0tQNXlzZ3J4OXVITnJfd2thS2JtSmk5SUJZRzVrZlpoNklmbkFaM25kS0RLRFZaRkxzeTNzWFhLM2hWbnlIQ2pNSm9Lc19vYm4xUThiU3lVc1J3RnIwc0E2Q2xIaXZWam9zZE5GRHVMZU03ZkVHVURYSQ?oc=5",
-   "date": "Fri, 18 Dec 2026 14:59:42 GMT",
-   "vu_le": "2026-12-18T15:20:41.525373+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
