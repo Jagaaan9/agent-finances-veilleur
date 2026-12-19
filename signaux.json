@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T23:40:38.775121+00:00",
+ "mis_a_jour": "2026-12-19T23:50:39.482558+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44132.38,
+   "prix": 44129.94,
    "devise": "EUR",
-   "jour_pct": 3.01,
-   "mois_pct": -23.14,
-   "volume": 94.05834318,
-   "volume_relatif": 0.37,
+   "jour_pct": 3.0,
+   "mois_pct": -23.15,
+   "volume": 95.22714251,
+   "volume_relatif": 0.38,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOTVh1eEpWT29DMlJ5N1l6NFUyZHRkQUJhTV9GRUNiaWN5UUJFZW9rT3dFSm1OUmpEU1d0bFJpbHQwUGQ5T25VYjZjczNBUzdvZm5lMWpqSmFPMDM2VkwyZUFKWmEyMFVHQXBKWVU0MW5NYVJuZVRxTEJ5OVpSWHZYVEdMcTZwd1lyV1VfVDdLT3h5S2VaWWlRN1Q1Uk9PYjhBWEpIelhIUjN5bjFsTlRwc0ZOTzZCemEwLXpSYjQybFpPV2gydlRTcl9lNmxHMWNtRmUybjBHekY4TWh4cEVFVUtBNVVqZjJYaThwQUVHVE90bnE0TWctYW9aS2RoTFJZV05XQzl4QTAwYXVE?oc=5",
+   "date": "Fri, 18 Dec 2026 23:54:38 GMT",
+   "vu_le": "2026-12-19T23:50:39.482558+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Former employees say OpenAI and Anthropic prioritized winning over safety - KNKX",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbk1PcEdaeE9mNVhxUDZ2czhhWl9OOVN6SUR5NmphaEZMcWhXaEh6VmRjZ1BQWmJMdU9wVjdOVDAzNzR5akFLYUZ1MkpEMmdERTRrUjk3RW1xLVlXbmRPbkFHaDZtdy1fa2dMQkZfQlJxRGZtZWFfX3VtUGM4MFRiejlDQ1BLRzRmWXRlcl9pbHQ2MEUzTzEzRUlXbTdFeWpIeGMxRXY4T2c?oc=5",
+   "date": "Sat, 19 Dec 2026 10:00:00 GMT",
+   "vu_le": "2026-12-19T23:50:39.482558+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks rise for third day but Micron stalls chip rally - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2ZmbU1kbWV0RXZzMHJLd01PM0VmcUZ3Y25zcTVLMDNsZVRNMXpPSUpobWtpSTFmS0dJLXBIUTFSYXhfZWZKQmhWYmhlTFNNNTBUcHVvTE5QSmczM0pWTDJBLXB6NE80T0NySTJIX0ZmMnQ3OEZ6UXJSSXVBR2lIdWl2Vl95Q1owRTloQXZxaDllSDlrMnV2RTJIXzhUWm9wQnZGTXc3bm1tZFdrQ1BHTnk2Mzk2SHZEd25J0gHAAUFVX3lxTE1PU044cjV6TmFjbnhSbXlqMF9jTHVxM2xvamhKb2t1NFFQelFhcEZjVm9qZ3owdzlkU2lsQTlSSG9qeXBfV2U1OGYyUlNrSmtQZC12MjBsbmlud2ZmZjl6YmhuVF9JaC1zdzlHQlpFQmJEa2ZiMGVxdG5zY2d6OFBtbEx4bXhRczV5T0poRTBzVi02eFdZb1FiTi1sbEpvVm1zWVNEYS1aQWcxcEowSUdZUXdGa1kxd19sYlZMbkVkaw?oc=5",
+   "date": "Sat, 19 Dec 2026 04:28:51 GMT",
+   "vu_le": "2026-12-19T23:50:39.482558+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street rebound lifts Santa rally hopes as VIX halves in six sessi… - Rich Picks Daily",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3NfTGV0WUd4ZG0yY0otdndnRnlVUjdaWTNKb1ZjTE5QUHBFV0VPOGpIcVBib05pS19WMHFLZzFqbDg3VmJGVTRVR25aT3dwQzU1anV4U0RYTVVnS0txclFPVWo3Z2lOeU0za0NTMDJ3elh3NlZXVEVjNnpmdU1lRG5KeHJOVzZGdDJIcS1HWFljVTZpemo0Tzk2dkI?oc=5",
+   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
+   "vu_le": "2026-12-19T23:50:39.482558+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China’s ZTE to Raise USD337 Million From CXMT to Fund Computing Power R&D - Yicai Global",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPejBhUlQxQmVqQXFmY0k5S0NDN2Utc2FSUXBsMEhSbEttVmRKMkR1ZVgtUEJZcDBDbWNmaXRORmgwN28ycjlwNE44bVAwNExJc0FScGJtQjJzTkNyRmNVajMxbUE5cVViWGZKelgzVlhPdFAwellWdHVpLTFpcFhXczMwcGNmVE1vLXNKMFVqSGZsa1UxUlNCVl9yQTI1WEhOVUlPa20tLXZsV0MxUU1OakJkQllET2Zranc?oc=5",
+   "date": "Sat, 19 Dec 2026 17:01:29 GMT",
+   "vu_le": "2026-12-19T23:50:39.482558+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Archer Aviation and Joby Aviation stocks slide on widening losses - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2NsaXo4bWtDWG5rWF9zZjR6Q2pBQ0pRelVvLWpuWVZsaWFIdUwyMTdyRmRpYzlZXzdwWjRqeG9YVUJKdk1aMk41UEd3N2ZVMzlleDFwcUNMWS1Yd0ZkSDJpY0FPZE5xd0dQdFdhZFNDeEJEV0xCMjJGeGFOZ0xCZ0N2SnQ2YURXeEJQcG5fUE5IWWMwanhjR1VqWEFxUnJic3d0dUFmZnJrQ0lLUVoweGt6bGdsZw?oc=5",
+   "date": "Sat, 19 Dec 2026 23:42:58 GMT",
+   "vu_le": "2026-12-19T23:50:39.482558+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic's rally makes its seven founders worth nearly $260 billion on paper - CTech",
@@ -6524,51 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVmNOejJycWNmeWNWVmJQUi1kZXZOUjBkNS04LU5rWFo2Vl9xSWl4b1NtdmNGYndFbDBMOVUwdmFseG1PME0xTUEyNzlya3dQYzUzMW9vMW9naXFyNnlaMWlrNUgyc3NuUjlBWi1naE9RTGV3SDhWRW14S1VDYndXM2kwZmVkVm9oRmRsSU40MFFNemI2MjVTekJMSVlnTjlvdmItdTJ2QkdNcFl4X3JmUEpsUlZKVlJxU1RHRWw3SGpQX1NyOGFUeEtZVHEtaHl3YmNVLXBYWVJuQXVad2c?oc=5",
    "date": "Sat, 19 Dec 2026 10:57:00 GMT",
    "vu_le": "2026-12-19T12:10:52.440273+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Taiwan's Foxconn helping with a probe into theft of computer chips sold in China - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOYVJBRktmWnN2eWl2RVJBeGNLSWFScXBELTVwLU81d2h4czNkOXU2Z3psYmFwQ1pYUGQ1WFdnUXRzZnU3RlJqS1RZSVlucjhlNE91c0JFOVVMQ3Q1d1lxVHFENm9JNjV2NUdLTDRWNXpJbUdNc2JROW52OFd0Q0hTUTVOcnFOSV81SmcwSHBDY09RNV91cEVEVG44OFp3QUg3bUxITDlkUXNuSS1RODc2dURQZHJBVXowdkk1c2tfVWlaQ19RbFg5WHM2NU5nS0lFRmp3cG81UlVjRXBPb0YzNFRJQmEyZk9RZzBOdTljYS1OOGlhRmloZw?oc=5",
-   "date": "Fri, 18 Dec 2026 15:12:29 GMT",
-   "vu_le": "2026-12-19T12:10:52.440273+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Flutterwave Launches in Hong Kong, to Connect Chinese Businesses to Africa - THISDAYLIVE",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPem54by13TE1CN0ZjT1QxTi1yZmZVTGlHUDdaVWg5M2VOVWhXbURNc21JMVViSG9jcDhYLUMwVUMweFVsY3NzeFl6bUZ1Y2h5UDRESUVRU050TTJCSGRrNU9SODhKLWxzQkVaRmFhRWFlUXFzOFJ1dW5vbk8xVVZfYmVBenlOMnVNdkhrajBqcTdCNVJwVFQteGdnT3pIVkMtQk81TkFIc3NOZmJ3SHUzcXc5dw?oc=5",
-   "date": "Sat, 19 Dec 2026 03:16:39 GMT",
-   "vu_le": "2026-12-19T12:10:52.440273+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesia, Japan, Philippines paying price for hawkish Fed turn - Asia Times",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPal95UFVJU1lIanJWWHFrYnJRUnZSczk5cmRSYmcwajB3S1RoSHpqaHNTcks4enRWWE9pWUZaWldrS2NYWlg1TnBNZVZ4ajhaQURBWDJ2UjZqNnAyOHBaUEJBc0VkNmF3QXcwQUZvOF9Wc0ZQUExqMkRvbVpnNWlPNnBTWC1DZG5wZV9HQVFUQnNjWVRWOW1ISElsUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 15:20:19 GMT",
-   "vu_le": "2026-12-19T12:10:52.440273+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYUFVM2RZOVVpN09SVEc1SXZhd1JUUWdYU3ZTbUpaU1BpZVdMU2Y4MlVObEhOVkc4TjJGN3Yza2dPaFVaRVlpYlpCUWgtMFV4b1duSWlKS0RSSkVCM08xaEVSTm43UTJVcTVfdE1KWjFhU0MzUzBoTl9IWTFhZHJOU2NJSS1qcExoMTgwSEVfeldBU1hmOXRzNGlvSUllZkRMdmlla3RfTjg3VTR6bUM3RlVjQ1VMdjFkc3JQQ1FFU29lZDdIOVlVU2VfOUFfNmpaeWg2QV91T05tODczdXhWVjhOcXJJNjlIcmI1UmJGTllYUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 12:00:00 GMT",
-   "vu_le": "2026-12-19T12:10:52.440273+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Hausse des taux de la BCE : ce que le nouveau calcul officiel va changer pour votre Livret A et votre épargne dès le 1er février - Bourse Inside",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOX3M3ZjVJQUcxVUlwRU52SVRRZHVuN1VUMVFBWW9XR1R4elNfSjNHeTJ2UWRmMTJ5RTg1ekQzMFZTZ0hKRDJhZ3U0dEgzQUswWWxHNk5Mb092aDVKUXhRb29fcjdNbGJtLTFKVkt3WXFmSmVqeV9oSlRIT0JxUnBtTE9IVUNSOW5wUnZ5SzJVOGM4ZF8zcVAtSURBQ0lkZHpOMlFFcnFrWllhUnJoNzd4WGEwWl83QjdHbHZFS3VaRExDZENfcUR4ZWtvNk1Xak1YdW9BYUhjOVJ5anRTeU91R09Rc05qS2tuV2VGXzhhTQ?oc=5",
-   "date": "Sat, 19 Dec 2026 09:09:17 GMT",
-   "vu_le": "2026-12-19T12:00:49.908760+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy, World News - AsiaOne.com",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTm5LVENJRXB2MHp6THhMdFRIdTU1X3JkRDVPUkg1TC14aE1tQWpFM1pjY3owZi02M1d4X3gtbkNqUnFSLVJ4anN2NVplWkUzZ21xMHNDMmZaU0xfMnFpcFJwZWxrZE8taFQwSW5VYlFCVm9USDhEWUhkelNuSWV2SkQxOFlmZW9pbFFiY1JEeURvMWZpNEhYQWtMOVkyWno5VVhRQg?oc=5",
-   "date": "Sat, 19 Dec 2026 08:32:09 GMT",
-   "vu_le": "2026-12-19T11:50:39.016178+00:00"
   }
  ],
- "erreurs": [
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
