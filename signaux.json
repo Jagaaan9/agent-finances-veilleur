@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T17:50:41.092972+00:00",
+ "mis_a_jour": "2026-12-19T18:00:40.143063+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43908.48,
+   "prix": 43854.86,
    "devise": "EUR",
-   "jour_pct": 2.49,
-   "mois_pct": -23.53,
-   "volume": 76.64084455,
-   "volume_relatif": 0.3,
+   "jour_pct": 2.36,
+   "mois_pct": -23.63,
+   "volume": 77.6395068,
+   "volume_relatif": 0.31,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3769,6 +3769,62 @@
  "actualites": [
   {
    "sujet": "Bourse de Paris et Europe",
+   "titre": "DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QTTV1b2RQZVFaMVMxdW5rSnNuZm14Vm94TDJyRktmbm03SkFTZDRWbmM2MXBXV0loN19nUmdzaUFLc25FaE5nOWFlWHZNOUY3QlE?oc=5",
+   "date": "Sat, 19 Dec 2026 10:51:49 GMT",
+   "vu_le": "2026-12-19T18:00:40.143063+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Compte rémunéré d’une néobanque : taux, garantie, impôt - Andlil",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEMjdITElDV0N4dmNiMXd1bXNGeHUyVlRINTBldXVNelM4Wm9feTRPVzZWMUQ3czY2c3RkeFBDb3piSGdROVg4c3IwRWdvOEhRNVRfSGtXNFBpRGV4MXVYa0w5eWRkY1pWUWpTQg?oc=5",
+   "date": "Fri, 18 Dec 2026 20:41:19 GMT",
+   "vu_le": "2026-12-19T18:00:40.143063+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - WDIO News",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYndBRUhDb0wwdlhQenlLTmJ6c0h0bElxaWxhcnQzMXQ5UF9pb0hFMmVac3g2a3JDanVVSTNsdTQwclI1ZC1lNlI4X1pQOUxydmM3TTliX0p5ZTlTOTZ2dXRSQ1dfcnRWY3RxbEJGY1RlcE5zMHJranhYb0pDRDhFYVRVU3hFaU1tcGpWV0E4QnVBZloydlVyMkUwaV8tSlNRdG80aWNjelZpeUhxZmFTWE5oRWFPemtsSHVSZlRwZWY1cy1RbTUwMVY3RFZTZ0dvT1JOamtab3o2MkxCUWwzb1ZySmptV29HWGV2RA?oc=5",
+   "date": "Sat, 19 Dec 2026 15:44:41 GMT",
+   "vu_le": "2026-12-19T18:00:40.143063+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays - Tom's Hardware",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
+   "date": "Sat, 19 Dec 2026 15:50:00 GMT",
+   "vu_le": "2026-12-19T18:00:40.143063+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXJaMlVNUU9vWmxMaUVOTDdaUGl2NnN5dHhIRnVwejE2STV1SUMwRGhkaDZ4aUR3WnU2Z21xSFJCM0EydHdDYWM4SnNEMnpIdVVzUkQzVEtqSi0xTjhjNXpsbi1uSFZpUGFCbHQ0bDZ5S0FIOExzUDFqc0lSTGgybl94TGtXMzdaWE1JSDdqNl9kSjhheElHNndfV0JfLVlKaTJ4VWMtbFFsTHFNUmRmQThpWnI3ZDNKM2gzU3dR?oc=5",
+   "date": "Sat, 19 Dec 2026 10:17:00 GMT",
+   "vu_le": "2026-12-19T18:00:40.143063+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQXy01OXAza0FVeW52X2pzMm5pTXBHa3lEbjl1aGZmd3dveW5FRGh6T0FIV1hpQ1hFZElvN0k4RS03LTY2cFFFNHd1WFJUNjgtTlZWcWNaTnZNOFp5R2RuWXo0NmctREhsZGlydlJpczFJMHRpWUNwelZ2Y2s1UFdaZ3p0cVpPUU1rSFB6UEJUZS15Vl9oc1lBRkF1UHF5UnVVb2tqNWhUN1RDNzRNVzNKS2YybUxqdFFZdTNsV1FrSGt0SkNZSXdZYkZKbHFCNkVBNFFXLXFFTGY3NklnME5jNjdSUnpXaElrOGlPeDZZS3k2Q25uMHhNZFVVUmlKQUlfVWVLTklyTQ?oc=5",
+   "date": "Sat, 19 Dec 2026 15:53:50 GMT",
+   "vu_le": "2026-12-19T18:00:40.143063+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "TotalEnergies, GIP partner on $1.8B African oil and gas infrastructure deal - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWd4M0EteElrd1I5V0wxeFZoYnBnVUY0a1pqLWdsSmhWVnd3dDFKc2l1WEthTURITjdpaGVvTXBPTzAwbHI5aFpXMFp1TTFTdThFTHhpcHBwTi0wa3dVdEFsSVp3TDAwb0Utd0M4a3FTZVJRbk8tX0xpTEtYczJKMlAwUHNzWWZsVFllVnJkX3AyZVJ0eDhsZFJVdnBMOWpyVlJ6LXBKdVFjWTBqbF9IU1FJVFhTbGpqdERWNW5UbzY?oc=5",
+   "date": "Sat, 19 Dec 2026 00:53:11 GMT",
+   "vu_le": "2026-12-19T18:00:40.143063+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObnhtdVVkb1NkdmpQSTQ5Q3lyQVJvd2VuTFZzLVl2MjFqNFZHa1NWeFdrZ1RDZF9IcUI1amV5NDJFdWtKdWNRRU92Q0E4SkVLT3lEUlZpM0dSMFJ1T1ljTjBfXzQxRFlCYW5TNWNyOG1LWFREWEw1WWhnWl9DQW9fZjFnVlo2cHJQWXNjX3dRVk92QzllVUNnR0JvVFY5WWpnYWpNVUxQTmlKZ1RVNmtLRA?oc=5",
+   "date": "Sat, 19 Dec 2026 16:45:46 GMT",
+   "vu_le": "2026-12-19T18:00:40.143063+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
    "titre": "Paris engagée sur la bonne voie - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUWNiRlA2ZUlCS2tVMFhud0pNdVRtbE1SMkpQRm1RZl83ZDh4eWU2MjQ4R1gzZFltM2VMOG9WUFRCQjBrYnRZeHNmY0NVOEJPUUFyTFNUYWo1aDJQN3JjZFdoVW1WNlpaVklna3JZaVJQNllWRERfZ2g5SlRLT2wtR1NsMi1ZcTVoNDRJeVJTR0h1cHRwVzRyWXExUC1kVzVGM0VtUXIxNFd3d2Q4RmJtUXEtVFNqYmZHLVo5Tmluc05NMTYzMmJCNWhDN1ctV3RlT0lxTGpoY3h0MHlSdkFVcQ?oc=5",
    "date": "Fri, 18 Dec 2026 23:53:00 GMT",
@@ -6510,62 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFRJdDk0RW0yOXNySzRHWEpmWTQ5SXNWc1Eza09Pc0dEY0lSTEJCS3ZuZ3F2WldrZFhBdlBPNHVqSlNqVlBRTlBhOUI3bHQzU0VPY0Q0bVByWUQtN3hTVEZiTlk4VzEzWWtuTmRkUnNYNXAyZUw1NkpMTDNadW1wSzZnQ0k5bUJBRVVrMXhWN2J4SVg0R2JB?oc=5",
    "date": "Fri, 18 Dec 2026 16:10:33 GMT",
    "vu_le": "2026-12-19T02:40:40.223376+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM01EY29vd1k4VFBvQ0pidVBYc2hCc0xaZG9TVWx5blQtSDFBUkFaeUpXOFh2eE5sNUpPQnowRF9MSGtVc0dJWFJ2bHQzRWpOQnBQTkt2NjF6dldaN3VyRW5TYUJ5UDE0dHRKRzVZQWZCQXE3ZFlpbGdBc3ZMSHkxdVRLMFhTY0g0ZUtHM1dHaDh1aEJkZndmN0lELXJ2bEp5MENta05UQkJscTg2TVl2VE05NHJndnA0a0duREtOVlNRX0ZRMi1HR29GV2pGb3RkSGJZOFM1cXBqVGNoRHpoTw?oc=5",
-   "date": "Sat, 19 Dec 2026 00:56:19 GMT",
-   "vu_le": "2026-12-19T02:30:39.427350+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic clôture pour la première fois au-dessus des 2.000 milliards de dollars de capitalisation boursière - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54Y2ljS1YtdjNfY0YxaWZ5NXFadThMQVhkRVZWSXluZjF1a3E2UlFzWWxuLTVUaFRkM1hmUHZXbFBJM2FrR3pzcnVjLUJacDZsYXNfb1U3VV9XMHJ4U1pQY2xpZw?oc=5",
-   "date": "Sat, 19 Dec 2026 00:23:00 GMT",
-   "vu_le": "2026-12-19T02:30:39.427350+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "KERING Cours Action KER, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jYmZZTEczYXY5cmdWUWNidkszQzI5MnJlOGlGcnBPQUtvb24yVkxJY1dMNFFZd1dxX2hPYTVKVkZKREgwLVZ1QUVkUzdub3RKbEE?oc=5",
-   "date": "Sat, 19 Dec 2026 01:03:47 GMT",
-   "vu_le": "2026-12-19T02:30:39.427350+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese University And Regional Leaders Launch Quantum Technology Cooperation Plan - Quantum Zeitgeist",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVZKQzBod1lpbUFSdVpEQUNuV19QTkhRRlN5bU1jd05lTzZtbUltYkpQTTdpQ2ZxYVdOelFhWXVmVXRrYVhDVG1IaDJnS1NaOGhqZDdKVXpKc0thNlFaZG5RWWZ5cHpJeHhSdkVKY1BxZ3prc3J0a1NqT2dOSV85TkF6OGpPeEFZaEpZQjB3?oc=5",
-   "date": "Fri, 18 Dec 2026 09:42:21 GMT",
-   "vu_le": "2026-12-19T02:30:39.427350+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "What Does Rio Tinto Group (LSE:RIO) Gain From This India Aluminium Smelter Deal? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYVZVQmNZaXFfM0c3aXhiU0J3dTQ2S0NocERPcnZQUWVSNG9IeWw3LWxEdUJITDhuT05TZFU5LWcxeUduZ1dRQnJzSFFvajJ5Y3hVVTBVWWN6bnZ3WGtvNjZjSUpEdWxXZ2V6WGpPWm5uNmdFQTMzbU5fTDk1QUViZTVBSnFob3pwT294aXMtdlFEWFhFd2c2czdyY3c3UzI2SGRmVUd6bmJSUEVaWlItRU55UlVGNXNGdlpfWFlBeDZxVUd6cnF5TG13bU9xWUxrYjRPWNIB2gFBVV95cUxNanZudjB4blJiQjIzeHVCSVdhOUItZVU5UTRJX05JVGJhM3RCS1hGdGIwTEdtOGk3RmlJVlJNMF9EOW9BT2xnNmt1ZlpuYlFqbFV2RFJPb3Z0WXlpSko4ckljS0RpS0QwWG0xaHhnNXBEaVdrWEJrUTBUVURQb2VVTGVBVDI3RnBXTlRwYVVCTDZra0YyRUp2dXFOdm02NkdWSERTV293SzBBOS03MXRaRFZqcHhUQ2hiVHFHWkVOS0RoQ2huVVFWaVJyOGpGNl85OWlVTnZ2VlIxUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 02:13:09 GMT",
-   "vu_le": "2026-12-19T02:30:39.427350+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmUVY0S0FENXN2M1hjRW9UT3VENmYxZkp1a01xRk45NHBkbTBiUnlHa3FIaUhHR01rYThBNzQ3YnZUeTh1d1lHVE5MclBIZ3FTSWc?oc=5",
-   "date": "Sat, 19 Dec 2026 00:51:45 GMT",
-   "vu_le": "2026-12-19T02:20:47.940387+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic renforce les garde-fous de Claude et bloquera les recherches sur le pré-entraînement - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZmc4VS0zWHRaWXBkczl6aWtieFZWaGtuVkVEaWdKRml1Qm8wdjJuSGJVa0xLeVprSjZTd0dsdXZYNmpodF9lODUxeUdEcmstV3d3V2NNSUxJbVRBRm5RbzBMNGVCb3EwRUoxbmJDMldNc1VIVWFyZWwtZGYtbERTX1FhdlRsUEFSVEtFYUZsM1JoTXJaeVVpeU1Vb0ZwZmpVNG1QaDZ2VnBEWUlJanNuMW1hUktZRUJmZkpkZTZiN2FyQVY0TnY1OGh4bmtXRUlIczFfY2wyb0UwcVM1RDZDazh1Qk1jbmlfQWc?oc=5",
-   "date": "Sat, 19 Dec 2026 01:59:36 GMT",
-   "vu_le": "2026-12-19T02:10:39.010789+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 18, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUE0OXBNWVI1dE5Da2s0R2hrTTFZOVh2VGFPS2JWQmV4S3NUMS1paVFUdGVVQUdGd3lMTG5jbkJpWS1HOVd2SU5oZ3R0UkhsRl9QV1FmV1FSZDJhWldKa0ZFd2VlZ1VCWnQwejBUVF9LbVRkazNFYVgzcDE2V3otQ01COHJfY3RwcC1SbE41YVl3Ty1GeVpmZEluR0xqdlZKVFRaTXc1SEQyb2dGUTNZ?oc=5",
-   "date": "Sat, 19 Dec 2026 02:07:01 GMT",
-   "vu_le": "2026-12-19T02:10:39.010789+00:00"
   }
  ],
  "erreurs": []

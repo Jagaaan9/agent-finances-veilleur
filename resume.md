@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43908.48 EUR, jour 2.49 %, mois -23.53 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43854.86 EUR, jour 2.36 %, mois -23.63 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,14 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] Compte rémunéré d’une néobanque : taux, garantie, impôt - Andlil
+- [Intelligence artificielle] Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - WDIO News
+- [Intelligence artificielle] Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays - Tom's Hardware
+- [Intelligence artificielle] Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund - Nasdaq
+- [Intelligence artificielle] Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst - The Globe and Mail
+- [Pays émergents] TotalEnergies, GIP partner on $1.8B African oil and gas infrastructure deal - scanx.trade
+- [Crypto] Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com
 - [Bourse de Paris et Europe] Paris engagée sur la bonne voie - Bourse Direct
 - [Banques centrales et taux] Les pressions énergétiques influencent une série de décisions relatives aux taux d'intérêt en fin d'année. - Vietnam.vn
 - [Chine et Asie] Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships - South China Morning Post
@@ -447,12 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] International Seaways (INSW) Stock Looks Reasonable Based On Earnings - Simply Wall St
 - [Défense, énergie, matières premières] 3 French Defense Stocks with Export Backlogs Worth Watching - JournalArta
 - [Crypto] Crypto market shows signs of recovery as Ethereum and Solana outpace Bitcoin - Latest news from Azerbaijan
-- [Anthropic] Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - Nasdaq
-- [Anthropic (FR)] Wall Street progresse pour la troisième journée consécutive avant l'intégration d'Anthropic au Nasdaq 100 - 재경일보
-- [Anthropic (FR)] Le cours de l'action d'Anthropic bondit de 12 %… la capitalisation boursière dépasse les 2 000 milliards de dollars pour la première fois - 재경일보
-- [Intelligence artificielle] Taiwan launches probe into local firms blacklisted by US over AI chip diversion - The News International
-- [Résultats d'entreprises] Micron Beat Its 86.25% Margin Guide and Guided 87% Again. Its Margin Has Stopped Climbing - TIKR.com
-- [Défense, énergie, matières premières] Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week - Yahoo Finance
-- [Crypto] SOL price on Dec 19, 2026 at 10am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin Tops $47,000 in 6% Jump as Crypto Rally Wipes Out $313M in BTC, ETH Shorts - Moomoo
-- [Banques centrales et taux] La Fed envisage de nouvelles hausses
+- [Anthropic] Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next
