@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T09:50:40.377027+00:00",
+ "mis_a_jour": "2026-12-19T10:00:38.880985+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44030.39,
+   "prix": 44128.92,
    "devise": "EUR",
-   "jour_pct": 2.77,
-   "mois_pct": -23.32,
-   "volume": 45.37373673,
+   "jour_pct": 3.0,
+   "mois_pct": -23.15,
+   "volume": 45.61100759,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3519,20 +3533,6 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les actions européennes progressent, les investisseurs digérant la décision de la BCE sur les taux - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeS1BT3NmejgtZ0VITUZDV2Mxc0U4LTJxWlZsVUNIUzJFME5wcC1JX09IMjd1TnFzbm41d3Zydko1bERkVzI5cjNnOTVMOVRoa2FZVW8yUF9RWTVLNUJTWWRnNDRhWVdVci1aUUk1b081YldCWXdBclRXeWdJaFFkS2M0WlItZ3N0M1YtZ2pta2VqX0hseTNZSFpZWDU4SXp1cXE3V3BLZW5hMjJmS2hpVDN0Z2pzeWlaU0M1THBxc0xFeGVrU19XLVNmOFNCQlJ4OFpGQ2dBQlhGRlNqY2RYOTA1UXVhWlNmU0tyUm93?oc=5",
+   "date": "Fri, 18 Dec 2026 17:51:16 GMT",
+   "vu_le": "2026-12-19T10:00:38.880985+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "HKEX CEO: Chinese assets becoming a must-have for global investors - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzYm84VmVYTnpLLW5qaXJrOUI0ZDZQODBHdmlwSDhWUnBjNS05eFo2NEJXMWQ3SmphRlpPTFdWNWc3SW9TbjhpMkxBSWhlcXZzckZMcTE5aTA?oc=5",
+   "date": "Sat, 19 Dec 2026 09:56:15 GMT",
+   "vu_le": "2026-12-19T10:00:38.880985+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2pLbUwzaHMySTJRS1BZZm9HOEtfby16VWxqVDBVYmFiWXBvTzZ1aGRHeVltT19oU0hwc0dxNnIxaTE0cHJoUmltU0hGMTZLanV2alRTM1FNdlpxYmhGTGlJOUVDSDhrdGVCN0l5ZWxOSXVmQ2VBdGxWcURid3NNempTd0ZhejA3NmViNXNVYkxaclI4bWR5NjJaMWFOLVdhb0pNaEg2U21YVnFn0gGsAUFVX3lxTE1KbVZVRWR2c3I0aGJTbVBaVE05N0hLZzNaU1FkcGZCMC01ek9rWFFUWEloc3MxSXVQRjJ6NjFBNjN0QmxJWk96aGFWN3dPTmtOeElQcjktcTBsSHkzZFU5bEJrZTF6MkVNNFJIN2xaM2pVTjVfS1JFWXc0MjZ1U0Y1amdxVDJFemZtM0tmT3ZMdDNPWmNYb05nUEtUTk5xVzB3SVZWS0hWQ1YyOFQ?oc=5",
+   "date": "Sat, 19 Dec 2026 03:00:13 GMT",
+   "vu_le": "2026-12-19T10:00:38.880985+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Werewolf (HOWL) Sets 1-For-16 Reverse Stock Split Ahead Of Proposed Ambros Merger - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUG0td01EOFlOazdqbGRTQTFTc1kxdVUyS2lIbDFqWXdmY2xfeUl1bXhwWWc1WkE4VXJhblpDaWszNkNhUEZtdU1WaW04TUgwSTk4T2xwUFpQT2V6MThmYkg4Vld3SVZac1lsWDdBTEVYeTRWOGZyX3BlazdrU3lldHo2ajlZN0hDNGRFd2VMNFRTYTR1SUN3X2x4ZXVqcWd5cHBCbnJYTQ?oc=5",
+   "date": "Fri, 18 Dec 2026 15:15:00 GMT",
+   "vu_le": "2026-12-19T10:00:38.880985+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "US Stocks Extend Gains but Chip Rally Stalls as Micron's Demand Warning Weighs; Dow Jumps 600 Points - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KN1VDanpmcm4wejJLZUd3TnA1R1EtaGFXekx2VUZPUURYTVI2N2hucXdpU1dKRVA2d2stQVhqdFB5MUNfMmlRTlBsSXpZMlpHRHFvOGJLZDVvcVRXa1FNS0VUdTZDNHgzYXMzNlJ3V3JkWE1SSEE?oc=5",
+   "date": "Fri, 18 Dec 2026 15:55:00 GMT",
+   "vu_le": "2026-12-19T10:00:38.880985+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "'Massive Breakthrough'—Shock Leak Reveals A ‘Devastating’ Attack About To Hit Crypto As ‘Extreme Fear’ Fuels Bitcoin Price Panic - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcjJzSFBvNGZKb012NHkzRGhNY2xlUXB5aGo4SHR3R05BNnJIZGVRMWlfcmJFZjljeUV4bTRXWk9nMm9GeUpIVGFyYTdpeXRERGs5UjJYMWs4c0hhOU5zbHRtNkVEYUYwdkVyZkt2R3FFU3U5VU9JXzRFbWlDd2dZOHk1dXVUdjdFMHh6c1lhYnZ6YjlTUThJMHBDV0NpUXNUSDByMEFULXMwMXdkenVNcTBxVkRaYkYtX0RiMXVSc1E0WUxoMEhVX0pmcC05a2M?oc=5",
+   "date": "Sat, 19 Dec 2026 09:55:20 GMT",
+   "vu_le": "2026-12-19T10:00:38.880985+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China - Orlando Sentinel",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
    "date": "Fri, 18 Dec 2026 16:16:59 GMT",
    "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Fell Below $50K; Why Are Tokenized Stocks Up Fivefold? - ETF Database",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPN0JMYTRzUWJxYXh3X2o5a3BLbm1GR1ZpLXpMX3dSMU9FTFRfZDlNbm5VLTAwWm40WmVpWW1kdFhPYW8yMUtPNTVJdXU5QVZNUFRGQ1BPa01VeWw2S2hndVdpM3ZZZ0RySml2SkZsZ2RTazFrSkFueUVOQUNVYWpiWGVZTHNJekV3QUgzLUFrUHFSMm1sWV9mSWlaa1BjWW9qVlRybkpxQ3BpMjVlXzRNTnJ2VjVCbTFfZVp3?oc=5",
-   "date": "Fri, 18 Dec 2026 16:44:05 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 18, 2026 at 11am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDQ2b1lkdFo1VjJuZ3BrZDlzVEV6dFZoMUF4bFY1VjdQcTVSZXFRMkY0aFZaTl9ZT2xzem1LMTJJWHdZdlc0emZNUDFobkhuYU93amtSSmR6V2RzRmlMTjVSakNMNVFvNGJYNnlxR1h2dVZqcFJwbmxVUzZRM2R4RXliQ1BfQ2dsN0JsYUJpSnh3Y0JrYmcxV0FSTVZVcHRGV0xDcUwwNFVkM0lYMmtrYQ?oc=5",
-   "date": "Fri, 18 Dec 2026 15:07:29 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks are drifting higher a day after Wall Street's euphoric rally - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc2RwdXZ4X2tGdkJvVDNINXFvaDlKTkxTSndaalpZMG45bGJEUWxITlB4NmptbXdTLWZmRlZUZUlxc2lwQkJZcWtkUFdjR21mX3BvN1poaGN4eEhOMnB1UUpMR3RHYzFIVVcwVldyaEJqM0Z1Z1ZEQ3N3SEtaRDJ2aFZwZWNxZHRUSXJibVpIWFF3aGpBVUhpajREeTh3Rld1LUQzNHliOWV1bE5ybHFPM1hRU1JVOXhHLTFqOFBCV2JILXhmM2txRHR6TVpXWE96?oc=5",
-   "date": "Fri, 18 Dec 2026 15:25:29 GMT",
-   "vu_le": "2026-12-18T17:20:46.675480+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Is the stock market rally a trap for investors? Is the Nike turnaround an illusion? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaG1DNWxHNWFmV1VQbmxrNmlsTkU5UHJUUGxXYTVYdWRSb1ROODhHWkcweE9INjRZNUVORlRtMHpIVU54a1QtVmhybGJQbzlBY0xKRndSai0zMjB3SUg2czVac2J5V25CUngxTzk0Y0U4dVc2VXdyVHFQQnd2QzRkYzBhTEl0QUdkQ0JsQ1ZYcVhBYVZzYWpsMG03Q0FkLXJvcktLTEhEZE1ySzAxbWlpY1FaT0tzSVpWdHpwNFJESGVOTWNsc1F3?oc=5",
-   "date": "Fri, 18 Dec 2026 15:08:40 GMT",
-   "vu_le": "2026-12-18T17:20:46.675480+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le CAC 40 ouvre dans le vert porté par le rebond des valeurs technologiques à Wall Street - Idéal Investisseur",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNV1E1NHZUN20tN0FFTVFTX2M5MFJ0NklQSzRPbTJWb01ITGNCdlFVOVMtakVXVWhnRzFQNmhtOGhKb2xQVUxZOUdSMlY2ZGliZndQb0lfaVlhU1BPaEtjczZmbDdhWlROcDdQVFF1OEdCNDVqcmo3N2JDWWpOMUZjOXpjU1hZdHUxLTR0TWY0N0JON0VKS0FRal9BV21KMnBrcEZQRWtWY3dmMzRpcHd4ZGtkeGF3X1lTYUt4M2ZzTjdpcHZzMHY5Y1phVmswenE0eEJ3cVh6bUNRN29LUlNuZ3V0cw?oc=5",
-   "date": "Fri, 18 Dec 2026 09:16:00 GMT",
-   "vu_le": "2026-12-18T17:20:46.675480+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes toujours dans le vert au lendemain de la réunion de la BCE... - Fortuneo",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa3hGTGVnMGFmTEJjTU9ubzZpRXFtVlFaeUdVUTZ2S0VVdTRFOERnVFpZM0NEdlA1bEVzN19WVzZGU2k2MnlmZnkzNVZJeU5NZU1VdXJNRnhTR05laURRM0hLUnJsZm9oQzNtMHpSck83YmtPZGxQZ2x6NDdvVUREU0pUS3AyYzlzVVB6a3htU2xkRVg2cXRNQXdveHloRVhhMW96NHJLUlRmc29ydEVPcDVISXJKNTdVaXJfUlV6QUkzN2Z6RE9B0gHMAUFVX3lxTE4wcVBBVVM3N1k3eWx3WmFOcGkxS0dpNVcxTzJUaTRzZEpvS05fanVOd2Q3NFB2UHRXa01LVEJqbENWdGdZR3k0Y091ZjYycW5qbi1SUGEzTF9HSlVDeGR1X3RwcnRJa1hwSDNIdEhBc2NrLWMtUDN1Slo4OEFzaWcwZnptemFXQ19GYXZpTFUxaENscEF6bzFxSDFrRGVKdkpZNUtyd0VGdHZLcWVEZlRydzdveXJmYWUzSHhWRGV2b2ZVYlozSlpndThzdg?oc=5",
-   "date": "Fri, 18 Dec 2026 09:19:00 GMT",
-   "vu_le": "2026-12-18T17:20:46.675480+00:00"
   }
  ],
  "erreurs": []
