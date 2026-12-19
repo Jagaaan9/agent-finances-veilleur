@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T07:20:39.129913+00:00",
+ "mis_a_jour": "2026-12-19T07:30:40.612087+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44177.23,
+   "prix": 44156.95,
    "devise": "EUR",
-   "jour_pct": 3.11,
-   "mois_pct": -23.07,
-   "volume": 35.81759151,
+   "jour_pct": 3.07,
+   "mois_pct": -23.1,
+   "volume": 36.35093075,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,27 @@
  },
  "actualites": [
   {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Lattice Semiconductor (LSCC) Stock Looks Overvalued On Current Sales - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONlFUZjduMFVjSDZYc2VRZldxVFZ2T0tLN3F6NHFsa1lRd2c3amc0aERkbzJTaE45NlVwQWt3V3ljLUlBNDdsSWdCU29HX0MyU1RTTHA3Q2F3T09xVS1iY1Ezd2lvOVdsSkh1UGU5a3VQa00zaTJjLXRHMzNoN0g5OFlTT0I4cmY4UTRKbjhoMkRfQ0gwRmpLZzVpTFV4TEdsMmNVbVRoTUs1NUUtSE1oazhDRk9iaGo3WHJFWEc0cXo2ZHh5MUlzOTN3OGFzX3JTRFd3MzBHVnZud3VBb0V30gHkAUFVX3lxTE5DT1VIbmZ5Y09sTXZiVW1oRDFGOV9QQ1lTQlFXWVAwRkx5TDBuR1BNTVdVN21lX2tjbnRXaFpjWDBVN01vQzJrNDZ6STJXemZkVl9vYnMxNldlN2tYR1pfNVV1S1ZnMktKNGhhY2prZmJfMUVmeExRenMyYzM1SkNSbTE1X0t0aFBnSGJFalFNTHZMTXdnUmZ1REJBdnRhZkpZakpCaTBiOTNBZU1XY05SRVM4TG1zaklOTkJxVVlYWE5jUkdYaVFoWWZkRXpQTkNxMGY5SF96Z0NESDJ5MzJSTm1oMw?oc=5",
+   "date": "Sat, 19 Dec 2026 05:11:13 GMT",
+   "vu_le": "2026-12-19T07:30:40.612087+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "ETMarkets Smart Talk| NRIs can tap India's corporate bonds for 8-9% yields, but currency risk remains key: - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVlQ5eEQza0dNWVIwVjVoYUlkZEpnNU4ycDlEMGswcGxSeUVRTFBJVVZEakZ5eGpZa2QwbEN3bTdZM2FkVE5Oc0JiaUE2YUdZYWtoNTdZdkNESFRjV0pCNFFHUDhNRmhyaDJoOFItSzAxb0dvdkp5VFNWTWV3a1NjQXB4eGo0SkxTSWttVTJ0UmFiMm9XV09mczFMWlMzRkdUUUlrZlV4UTIwUGNzY0hRSEl4Y1JEeDcyZ2hDMUdBYzNmUlRaSENWaWZ0V1dyR3NZR2ZZVUV2Mll3cGhPNW5MT09PeDdBeG1yb3JycVp3d0F6c09GcmJ6cVhEQnZmUF9NRW1TUjFNZ2gyYUZZNGs3Nm5R0gGfAkFVX3lxTFB4cTZvUXVScS1ucUJNRDlzeHdmbExrQVNVZ19ic0FfTzNGcmpsR1JFa2RSc2ZNNEdpMENZOGdscGJKTkI4RHQ0N2c3UTVwUHgyWm9vem5KQ1RFWURXNDNiNlg3MmtRQnNyTWVmQ0xxYzNwdzR5d3VaR21TWGFNRXRtSDBOQ2hZbFdGMnFjd1c3RDR1a204VGJIWi1JTGREY2dPYTUySU81a1RpQ3NUTFZxX293NDdPYmdoUkJwaVFZbHlWUWVLb2dKWkt5T01oY2JjVEhXaV9zZk05SlNPbmI1bkVPVmRra0VNVjVLUDVuOWpVR2dUYlpnNFdod2N3RGFPclJqTUQyeTdIVzRCSUtOaVBORXVYTFlHN0t1U3Ew?oc=5",
+   "date": "Sat, 19 Dec 2026 06:37:37 GMT",
+   "vu_le": "2026-12-19T07:30:40.612087+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "No More New Wars (Except With Cuba) (CAC:IND) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40RlN0YVh4dTVBNWtKeHoyYjZ4ZmxZODNlQjZsYVYwUXB0U3NFWjc1RWJUU3NKWkJqdTBqNzJ2QXdZS2NpeXF4MndzQXRTTE1oSzdPWjdsMGotcjN5RUNJUzM2RDNIcGR1emFsZ1NkTjlZaHhYd3oyS281a1BnT00?oc=5",
+   "date": "Fri, 18 Dec 2026 19:39:52 GMT",
+   "vu_le": "2026-12-19T07:30:40.612087+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "XRP price at Dec 19, 2026 at 3am EST Crypto Prediction Market - Robinhood",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU3FyS3JTV3gzWUhrODRhNlhPdlZfQzVRa1diUEhKVG9LMERERjNLZzVlZm0wX2E3Q25YQ3JNS3dJS2FkUktXUHhjY3Rha3NCc2pXTjVpLWR6MDNoTzFlbFNMeVpFcDlTeFpqU1NhNGkwdWlPMjdsRFJ6ZVMxOVFiWHhTZHNQR1pBTno2ZlZvRXJsYm9iWGt6RU9HS3hiWWZCbGhGNk5VQlRpcng0b0E?oc=5",
@@ -6544,27 +6565,6 @@
    "titre": "US stocks are drifting higher a day after Wall Street's euphoric rally - The Joplin Globe",
    "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdGdveEFLQVZHSlJoU2tweEZVSW5tRkdvcmlma0c1Tkh5dFg5VjZUZE05LU00QXJfdUNzVklCd2hGVXpndjRJLU84WmRBeW9CT3liX3hlRnZ5SlFiZ1BqUUhlZXROb2hES2tLX1VnVmdwcUJyRVp6dnVhTGhoUDRwMTNfLVVaYkdJZ2R5cjI0c2l2N3cxUGZVbDFhd1NOelUtNXRPQnVnV1NMV0hhNmgtZlJEMVF5aENEX2dTNTFraG5Xb3FKRWhhR093aGpmalJRMDVLZm90TmE3RHFrd0NZM2dpZGtqS3EzZmpKQ01GdWpob2JueHlPeVJob2oyUV9OS3c?oc=5",
    "date": "Fri, 18 Dec 2026 15:25:19 GMT",
-   "vu_le": "2026-12-18T15:50:41.996984+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks are drifting higher a day after Wall Street's euphoric rally - WaltonTribune.com",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcFo1dHRJemFWbWJydHNZeGdyV0Z0U1lLeXNRVGdCXzJpMUtZODFBdVItRWVyZlp6djZkOUJDZ1psSTVLd01sQ09GUWxQNFFzMXFQYUszRTA5bGVSc1VuR0JlVUMwZkYtbTZtak1KdWluUm1taDhla1owdVo2ckM2WHFKdS15NHlTaFl0WUZoU0cwM3VZMWpvbGVIalpOa0JiVG42Q3ZYb05TbEFka0RaN3Voc2Jva3ROemgxMk9UczM4clgyNEpTbHp0VXZsYml4MmcwZy1fdGdHaHIzQzZUdjRVMThHSGsxZjBGWjAyWFNneEtFcGc?oc=5",
-   "date": "Fri, 18 Dec 2026 15:25:19 GMT",
-   "vu_le": "2026-12-18T15:50:41.996984+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Futures Fall as Micron Earnings Trip Up Tech Rally - Schaeffer's Investment Research",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObnhGalNQc2N3SFNSTWpOaTJwcjdfODNGdEVPdHFmMzVjOVpNdGk0RkRwYTMwalFtMFhxdFNGemF5U2ZfV2p1eHB3M0ZqOFl2NDFpQlNmVkhRcXl6V3FoWm5faVRRN01PWmJrcnpFOTA4VHNHMmF5bUxHNUV6N04tT0k0YTRDbTBxMVpXbEJJdDlaeVU3WC05SFVoX2lIRUpLRVczSWlhQUFyRlprUWM0aXRfNWd1SWhq?oc=5",
-   "date": "Fri, 18 Dec 2026 14:11:35 GMT",
-   "vu_le": "2026-12-18T15:50:41.996984+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris a retrouvé des couleurs, mais la Banque centrale européenne a relève ses taux d'intérêt - Radio Monaco",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYW15OXNyZm44RVBvTGxqT3NHOFh4Zm9wc0VvdzJYQUdNdVZoTnl6ZUlxRXVZU0R4ektfQ2ZfVUFRV3BNMVFxTmsxb2tyN3JRSHRUU0poTkNqMVRSV1dud2pNYjBRdVJEVGdoejh4cTVqUmJNQ3FBZzRNUnVYd2VCMjlDSnVheVYzNVI4T20tMFZjZGlhNXNiZ3hobi1aYm5GckpLbk1JZHJqM3dzRWUyaXUxdFVMQzhWSUlEb2h6amt2RTZtX0ZOMWtWQjRWYXVRalI5Mw?oc=5",
-   "date": "Fri, 18 Dec 2026 06:10:47 GMT",
    "vu_le": "2026-12-18T15:50:41.996984+00:00"
   }
  ],

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44177.23 EUR, jour 3.11 %, mois -23.07 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44156.95 EUR, jour 3.07 %, mois -23.1 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Petites valeurs en croissance] Lattice Semiconductor (LSCC) Stock Looks Overvalued On Current Sales - Simply Wall St
+- [Pays émergents] ETMarkets Smart Talk| NRIs can tap India's corporate bonds for 8-9% yields, but currency risk remains key: - The Economic Times
+- [Défense, énergie, matières premières] No More New Wars (Except With Cuba) (CAC:IND) - Seeking Alpha
 - [Crypto] XRP price at Dec 19, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 19, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Micron warning halts AI rally, S&P 500 and Nasdaq open flat - China Labour Bulletin
@@ -472,7 +475,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Intelligence artificielle] Nvidia is making AI cloud providers police their customers’ customers, documents show - CNBC
 - [Rachats et fusions] Brink’s to sell UK unit ahead of NCR Atleos deal - grafa.com
 - [Crypto] Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline. - Nasdaq
-- [Crypto] Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett - The Motley Fool
-- [Crypto] SOL price on Dec 18, 2026 at 6pm EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] Cac 40 : Fin de semaine positive pour le CAC 40 qui repasse au-dessus des 8.100 points - BFM Bourse
-- [Intelligence artificielle] Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet
+- [Crypto] Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett - The Motl
