@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T20:40:56.441879+00:00",
+ "mis_a_jour": "2026-12-19T20:50:39.262321+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44044.36,
+   "prix": 44089.48,
    "devise": "EUR",
-   "jour_pct": 2.8,
-   "mois_pct": -23.3,
-   "volume": 85.14257638,
+   "jour_pct": 2.91,
+   "mois_pct": -23.22,
+   "volume": 85.16099862,
    "volume_relatif": 0.34,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,97 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Brief (27/10): Anthropic IPO – Can the AI funding race deliver returns to investors? - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWhPeEJQNy15dGR3TEZIMW5lclZHNS1TNFEzX0NtT0N2Yi1zVnVZbDRKX0J3cEEweVE0N2NSVFlFLUhOb09ySjVMMFhuY00xMWtZLVNnTXYtUlhnWU94RW5wQ0pTSVpIV2VzaGx2VE11RjZOTkNuWFlTNmFuQ19FQ3U1cmo2TEtldGJwNWV1TFdieUFQWXFkNVM1QVhsRmdid1Y0eXBFWlI5VlUtaXJCdGItSGgtaDhNTFVyYWFXdDhUVXZVUW1kV3ktYVV0ZnFJZVFfbEFqV2Jnc2JkZmo4RUVVMEFrbjVTNklxaUtDYjJIUy1NdVdYdnVEbGVTc1pZ?oc=5",
+   "date": "Sat, 19 Dec 2026 16:31:31 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "[Chronique des marchés 2026] Mars, volet international | Le pétrole flambe de 50 %… malgré le statu quo de la Fed, Wall Street recule de plus de 5 % - www.theconnectmoney.com",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HMkV3NDJXM1pNbS1DaXRIZ2l3SkpBMlRzOVJzN1NoX0pocTdfYm42Vmw4MVcxUUFnSjI2WkdxTU9NZFZIOU5yZkNfVkVzV2dubEtFVFhFMDRNY2t0SnZlOA?oc=5",
+   "date": "Fri, 18 Dec 2026 23:15:00 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Skyworks Solutions, Inc. files Form 8-K/A to present financial statements and pro forma financial information for the completed acquisition of Qorvo, Inc. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRDZ5Uk0zaGktbFhHU1NFREgzcEtPWk9mQTVKZGNubEhsZlVWdHMxWklESGdLbEhIdVR0NXdwRUcwOGVHWVh6UnhzcU1ORjk4VGI0UkJSMWtVQUo3LWxiRXR0NmVBV0h3RGYzbkFaX2lyRGt1ZzlaLUZJcjFWRVczMnRFTkZsR0pNd2hXa1k3U0pERmtmbDE1aHZyazNCVlNHc21XRTdFUmRmdlFWQWhfV0d4WU5HR2E3alNsNmJqVQ?oc=5",
+   "date": "Fri, 18 Dec 2026 23:19:00 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Bondada Raghavendra Rao bids $313K for OTCO's public float at ₹20 a share - Dealroom",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWkduM3pITFIydDB6bTFjSHZRdEU0QlI2U0pFLU9HV3Nkd29tdC1KM2JaTnVIUHM5WV9vcGxZc0NxYnRLaGlyUGhUSXZycUVkZDkzV3MwaF9PQ3o5OVFBWDJFb2YzZFluRUpINHF3dFpyQnJqOGRFYkpzRmlrSUQ0bnpGam9tSVNGRkhva0dEa1dNb3FxVU9FMEVCTzBsZ2plaUJWNGJWdnY?oc=5",
+   "date": "Sat, 19 Dec 2026 06:13:58 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "French telco trio sign binding deal to acquire SFR - Telco Titans",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQajV1TWthWC1qa2F6OF9Pc2I4ekJqZDBMWE15T0kzcUJxNlVsV2ZoWWtJSUd0Rl9zQ1F0YzI0UGxITm1HQ2lodXVuU0ZYSTRZdC1EQUdCU2pGTEthX3g4RGgzcFprRkoyYlR6MVRVNG9KWXZRZUJQbl9TSENsdUNXZDBBbm9IcG5oRDdJUDltd2tYNW9QVWJKdFNpcWVZT1hpcnQ3SkpVVQ?oc=5",
+   "date": "Sat, 19 Dec 2026 12:47:26 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Bondada Raghavendra Rao Launches Open Offer for OTCO International at ₹20 Per Share | EquityBulls - Howl.link",
+   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzM3NjdWNGR2RhU2JMMmN6QVJiU2R5QjFQNTl5RnNMdUItUWVWUmVtNGRtM3BHLTRRQXZR?oc=5",
+   "date": "Sat, 19 Dec 2026 07:03:55 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Motherson to Acquire IMI and Akebono - Machine Maker",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MemZzZEdWdlVKNXI5OHNsdXpZeGV1Zm9qTXp2YzVBOURiUXIzNHVRV084NFhtZHQ3REI5U2JHVXY0UFpNemljRk9tV2tnX1NNS2w2OVdlQTRvNHA2cEVfSmFQRUdreEJzeTRDZ0NZYnJweDhwbGFYWEtB?oc=5",
+   "date": "Sat, 19 Dec 2026 06:59:47 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Niks Technology Discloses SAST Deal for 25.73 Lakh Shares - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmlJLTBEOFlKckRqRFRnUWVpUk5reFN4MUVHcVp5ZE5xYW0zS0s1dE12bUllVV9OU0Zpc1RpQW1DYW9DdlI4U2NFMGdkLXduc2wzNmxDcUhSMV9POEEzUjRaOEVubXVFZFZkOW1oMHZTTVN4cVZtbjFzM3JqS0d3cTdibkpQSW1IektBQ3N0SnREZGZP?oc=5",
+   "date": "Sat, 19 Dec 2026 09:42:56 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Sysco Holdings (WBAG:SYY) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3dsclNodTlSRGtuSmhBaEVjcHRtSS1IYlpEZjhPbWswcUZiOXVuTjhmWUZkR3BZTHhSN0hJM01ncmxNM1R2Z194ZW5JSGdkZ1dpTGV3SHZELVkyZ1pDSXJ1RGVJS045aU1oVVhubDh1ZUQ0WnRCVEVhWl9SS25SQ1RpN29rOEE?oc=5",
+   "date": "Sat, 19 Dec 2026 10:02:16 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Bondada Raghavendra Rao to acquire 74.22% of OTCO International - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNzhBWlY0UXBwUEhzVVNLVzVkanEyQmhLMjRpQVpjbkRTVjJTUnJtZlo2cWdVdnh1NW5YbW5xN3Nua2NBTGY1SjhQd3ZzV0Q2WEV4NjB2bHNLcEtiS01VLWZHRGtTQkZzR1RlLUZFRU1Zc3pkYklvZUFYZUJpUEpmQ0NRMU91OF8yR00wald1Ul85by1VSDdjbDVjVzM?oc=5",
+   "date": "Sat, 19 Dec 2026 05:36:47 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "OTCO 74.22% control sale triggers Rs 1.34 crore open offer - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2lrVm1JNUlDZk41bVhmQVVMd1NQOHRkZW9rU3hESnp1bUJRQk1JVzNTT01zcU1nWUEyY3VKTF9kdnZlSTUwWmdGZDBTLWdYZGlLbENFdUhzdjZGVG5tZTZZZ19hZXVacnVHVGd4c0VKVG0wd1psWndPRHRpandDX19iYTdVUkZSRkdRZll5d1hLUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 05:45:59 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "OTCO International Limited open offer prices entire public float at Rs 20 - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWHAxTjNlblRvRGNjTW55eDBHXzR0NEtsdDdUeGFKWVR0Z0xSb0g4aDF6bVVsVlNYN1NYWGx4QjRYbE9PcWozZ25YQUxvamhvVjVySklWVHBHQnBhaV9nOS1uWWVSUmZFaUJ3WXZQTWhPU2E0dFdjTnlybEpjVHZvQ2M0RUZNY2F5ZG12Z2VDaHJWcHA4Mk1VRks0YVVrdw?oc=5",
+   "date": "Sat, 19 Dec 2026 05:36:54 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONVZ0U1pJMjhmNWdTY0xDVzRsSU5SQUpMTGNyMVZMVXZBUlRMbGhobWlCbTVLYS1YUDJqWEhOVXF3MW9UM3lNZjE3bkpoVC1XTWVMZFZXaGRiZTJSbGt6b1g3V29QUXFwSUdUUHBWRkRxS2o4RFlidXJWRVFzRkFXdkQtYzE4VkU1dnl6N29GM2dXT3R3eHlIcjZIY2dycmVNUEs5WW9fc3JkWEplZTk3QkEtTFFmN2tBb0NiZGNUZi14WmNOZmxHYlYzYlZkRjJIQ3I5Tm5JNnVDQi1rSkJaVEk0cnlsX3hGLXFBRnRja2JHTjdvbnFGOGFNNlNOZENnekFOUXdmS3FIZjNLTmfSAZMCQVVfeXFMT0ZwWTFGVUI5Z2FlZU9ab3R2QmxSM2kzb0lJQzFsQVVoeWV1LTFwY0RPU1NLRGNmN2NCdTdlNjE0UE4weURGNWVtVThaUEdRNnVmaUVLTV9IY0Q1NWMxQzZleVpFLXVSOUU0UWNKNHVwNW05MmxPMU9ReFF2R1hkQ1M5MmRDT3dHV3FGX0F3MGpmcG1pLW82NDNfaWE0VFNETUFrYjB0TmVJR3BMcG5jMldRbWR4NG82SWVGaW1oWHlOSnVtRGlCd25xb19iSnBoQ20zWVVtWGV1M1M1dFd0RGctYVVDUkplNm45LXVJeE1xTVF0ZUJEcXpIeUxFamR3LXV1ckJDWkZWMXhQcjVOVlhmX0k?oc=5",
+   "date": "Sat, 19 Dec 2026 03:42:49 GMT",
+   "vu_le": "2026-12-19T20:50:39.262321+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Sanofi, une source d'inspiration pour Novo Nordisk ? - Bourse Direct",
@@ -6475,101 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNmRIa3Y3ZG1DelBYNF9uTUdpNkpFOTEyTmgyZTNuR3A4em1PT1UzZmExRm5aRG1fNm9Ba0o0cHJZTkFzTHVtN1pla3ZqVWNMM1NlaVlMVXlfQU0wc2JiNUxGbHo0SDVCeEJwd0J6WG15VjRadzk2WEVsNER3TXVsQjk2V3phQnVIYU81elRsYl8tdnV6bk5JYWVNeXZRazVlU2VFTVFaLWlnQVNmVF9nQjhTUWVfNFViTzNn0gHAAUFVX3lxTE1SQU56d2VNWFVSTUNQWkJJT09RbXd0Z2RoQVB4Qnlld04wejNMLURwVXFWTFN1SkR4Ym9ObjVjVExseG5pY19oMXduSHhXNTh5cWpOOXM1YjlrZmRTWnZuWEtkaHMwVFBEbEk4S3F1c0tmWm42N2txN2RGNXd2aUhfbG1lRVdZc2g3MnpoUG1DcDY2Vld0eE1FOW11U0RHdWtWaEVGcXlmR3E2SjQ3YllSNmZLYmxNMTFPTUZhcDZCdw?oc=5",
    "date": "Sat, 19 Dec 2026 01:11:46 GMT",
    "vu_le": "2026-12-19T08:00:46.595660+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "PGIM India Emerging Markets Equity Fund of Fund - Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPOTRpV3pvQUJXcmxBQUUwVjBCWk12MmFHelZoRXhvT0E1RXh4UnRLYTd0ejBJWWJDLVNVTmQydV9UUS0xTHZJZXNKRzRPYUxsLWRLMzZxcXRCSzllX1czZzlGbVdFcDI1VXBZR1BPSG56UHdpcFdna2lzTVlOVWdUQ3Fra0xXS1dzdDJVRU12bEtZd0lQQjlTRmxFX19PazAzb2xsa1k3OXMwRWVKWUpUSExkdzFvLUlNYkdHeTM5eEg0ZXNjbUdHNWZGN3VhMXVzMVRaSVpBU0duQ21Xd0RXV0RRZHZGbVl2MnZyNy03Ti1GZXZkd0VvR045Y0VlaDM4c3ZaZGxwbWZhV2NWZGY4Q2p3OGxBTU1oRlpqOFJ1M1hTT3R6ZVFBWm90eTF3UU1YcnFBNTh1b00taE8yQVdQUEZ3UDE4MGU0aUkwRGMwUTVPdWp2VkJzRjdB?oc=5",
-   "date": "Sat, 19 Dec 2026 06:33:28 GMT",
-   "vu_le": "2026-12-19T08:00:46.595660+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase Could Become First-Ever Public U.S. Crypto Exchange - Legal 500",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWdNZGt1Q3cxbTh3M3p6YW1MLWNrRVpYeENyeExVN09iTGZNU3NpLVZwRkJfejhNZWZTdGhid3ZZU3k1emdrbmE0UElkN2psbzZoRjlIYThsclF4UHNXV3V6MW9OcVlHN0hPX3FESXdUSDZNUXhqNXo2UWdhNm1BbEFiZENUa01pdmpIbHEzQ3dOdHBDdHJKRkRMN0tFNjcxSDE0VUZDNlpkYnBKYjJzOEZrdEt1MVg5UHBkRWdB?oc=5",
-   "date": "Sat, 19 Dec 2026 00:30:41 GMT",
-   "vu_le": "2026-12-19T08:00:46.595660+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "IRS Eases Tax Burden On Foreign Crypto Stakers, Offers Relief From 30% Withholding Rule - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZlNqalE4V3FDc2txbzhBS0hfN0FPUDM0dDBpTk51V1JFQ0NMUVdKNlAzdUFXZ0hIbm5wYUJlX2dzTjBfQWEtWGVGVFN2d1RObVBONFUxdjlmVFU1WXJwbTZHOHhkZFBYR1gzV2hPNmlrVEhjRjBCeVVMdzk1YXh6TVJod0NSSFRaeW4tbUl3VmxqMXNGSG1oUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 06:58:00 GMT",
-   "vu_le": "2026-12-19T08:00:46.595660+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : une année pour rien - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2gzMmZ4elBleV9HMnFjQndpYXc1a2RaN0NsRmhITEVUMmx3RFBMVVE4NkpJeDNxN0FndS1vZG1KUWljTnpBZjBfeVh3R0Izb1JoSV91bjNLNG9lR05XQlRjaFJpVGNmX3FoN0NPV0lKdlFHaDk3VEdnbTlQSk5fVnpLWnlTdw?oc=5",
-   "date": "Sat, 19 Dec 2026 07:19:00 GMT",
-   "vu_le": "2026-12-19T07:40:40.976328+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stock Brokerage Ratings for Year-End Released: China Securities Backs HSBC Holdings, Target Prices Issued Across the Board - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TSF81bFFmYkhCUmFHZjhnTmx2OHgxS2QySFlMREx1c0VHSmVkV2U4b3BSYmJ0eVVGdV80SlM0OUpEX2VzaXZkSGpoSjdac0ppZnd2QkYzeDFvMW5JdlhVMVh6Q3N4YXpVaHlEZHNMWm9IbXFjeXc?oc=5",
-   "date": "Fri, 18 Dec 2026 07:55:00 GMT",
-   "vu_le": "2026-12-19T07:40:40.976328+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Invesco India - Invesco Global Consumer Trends Fund of Fund - Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOOGdyelc3RWdXeXNyNmlobnh5VXV0VUJsdjJnaUFybF9sa3JIZG5IUlJwV1lOUGZscnJuYUswVlcxX2Z2VzI4MHltNW1HUjlwSzlZOGJOZi1TTmx5YzJLcndoOTZ1ZXJwa1lKbGlibWFGdkhZYml3OEx3b2ZkRjNTYWgtN0pEU0VCenRpMEpOMER0WlpDT3lRMUFRa2xUV1Z4M2RONkdCMGJDUzBVWnFGWTlsT3l5TFRGM2NWTmxQMU9FVHk1ZHppRGJtQW5lMk12czdCTWVTSEx4d1pNVGJVdFdWUVE2N0NOdHBxVVlhUzZ1cFQ3VUM0bEh2MGg2VEtxcFpvb2dZZXRFRTVKcHNnaG1SR3UzZnBQRkRsZ0FZNTRyX3VqNE1GdkhTcDZZR2ljcWphQ1kyVkFOMHdfRlZuaUVJN1VMYjI5bzA2NUZfc19vM09xVFJlT0NEY1ZtZWhqV01oT1FrWQ?oc=5",
-   "date": "Sat, 19 Dec 2026 06:33:28 GMT",
-   "vu_le": "2026-12-19T07:40:40.976328+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Peter Thiel's AI Bet Signals Shift for Software Stocks - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSTc4Rk05eVdRZlgyQUN3Z25XUkQ0UUFzQWNOanpsVXFnSU1pLUJES0QzOFd2VUpGNm5pNndaRkktTF9lb0wzTUVZQUV6Ni1sTTVueHB4VkVxcENkY1M3V2l5bHRRcnJFUEFwOGdRZjlGNWNCYkZsZHN5UTBqMWM5bEloYXpDRHlqVFZHRkQ5UjdwSDZJblhiRy1YZnNnZnlBeTNwT1FCZGFScUhUa1JEbGNVVVY?oc=5",
-   "date": "Fri, 18 Dec 2026 13:22:11 GMT",
-   "vu_le": "2026-12-19T07:40:40.976328+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Lattice Semiconductor (LSCC) Stock Looks Overvalued On Current Sales - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONlFUZjduMFVjSDZYc2VRZldxVFZ2T0tLN3F6NHFsa1lRd2c3amc0aERkbzJTaE45NlVwQWt3V3ljLUlBNDdsSWdCU29HX0MyU1RTTHA3Q2F3T09xVS1iY1Ezd2lvOVdsSkh1UGU5a3VQa00zaTJjLXRHMzNoN0g5OFlTT0I4cmY4UTRKbjhoMkRfQ0gwRmpLZzVpTFV4TEdsMmNVbVRoTUs1NUUtSE1oazhDRk9iaGo3WHJFWEc0cXo2ZHh5MUlzOTN3OGFzX3JTRFd3MzBHVnZud3VBb0V30gHkAUFVX3lxTE5DT1VIbmZ5Y09sTXZiVW1oRDFGOV9QQ1lTQlFXWVAwRkx5TDBuR1BNTVdVN21lX2tjbnRXaFpjWDBVN01vQzJrNDZ6STJXemZkVl9vYnMxNldlN2tYR1pfNVV1S1ZnMktKNGhhY2prZmJfMUVmeExRenMyYzM1SkNSbTE1X0t0aFBnSGJFalFNTHZMTXdnUmZ1REJBdnRhZkpZakpCaTBiOTNBZU1XY05SRVM4TG1zaklOTkJxVVlYWE5jUkdYaVFoWWZkRXpQTkNxMGY5SF96Z0NESDJ5MzJSTm1oMw?oc=5",
-   "date": "Sat, 19 Dec 2026 05:11:13 GMT",
-   "vu_le": "2026-12-19T07:30:40.612087+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "ETMarkets Smart Talk| NRIs can tap India's corporate bonds for 8-9% yields, but currency risk remains key: - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVlQ5eEQza0dNWVIwVjVoYUlkZEpnNU4ycDlEMGswcGxSeUVRTFBJVVZEakZ5eGpZa2QwbEN3bTdZM2FkVE5Oc0JiaUE2YUdZYWtoNTdZdkNESFRjV0pCNFFHUDhNRmhyaDJoOFItSzAxb0dvdkp5VFNWTWV3a1NjQXB4eGo0SkxTSWttVTJ0UmFiMm9XV09mczFMWlMzRkdUUUlrZlV4UTIwUGNzY0hRSEl4Y1JEeDcyZ2hDMUdBYzNmUlRaSENWaWZ0V1dyR3NZR2ZZVUV2Mll3cGhPNW5MT09PeDdBeG1yb3JycVp3d0F6c09GcmJ6cVhEQnZmUF9NRW1TUjFNZ2gyYUZZNGs3Nm5R0gGfAkFVX3lxTFB4cTZvUXVScS1ucUJNRDlzeHdmbExrQVNVZ19ic0FfTzNGcmpsR1JFa2RSc2ZNNEdpMENZOGdscGJKTkI4RHQ0N2c3UTVwUHgyWm9vem5KQ1RFWURXNDNiNlg3MmtRQnNyTWVmQ0xxYzNwdzR5d3VaR21TWGFNRXRtSDBOQ2hZbFdGMnFjd1c3RDR1a204VGJIWi1JTGREY2dPYTUySU81a1RpQ3NUTFZxX293NDdPYmdoUkJwaVFZbHlWUWVLb2dKWkt5T01oY2JjVEhXaV9zZk05SlNPbmI1bkVPVmRra0VNVjVLUDVuOWpVR2dUYlpnNFdod2N3RGFPclJqTUQyeTdIVzRCSUtOaVBORXVYTFlHN0t1U3Ew?oc=5",
-   "date": "Sat, 19 Dec 2026 06:37:37 GMT",
-   "vu_le": "2026-12-19T07:30:40.612087+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "No More New Wars (Except With Cuba) (CAC:IND) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40RlN0YVh4dTVBNWtKeHoyYjZ4ZmxZODNlQjZsYVYwUXB0U3NFWjc1RWJUU3NKWkJqdTBqNzJ2QXdZS2NpeXF4MndzQXRTTE1oSzdPWjdsMGotcjN5RUNJUzM2RDNIcGR1emFsZ1NkTjlZaHhYd3oyS281a1BnT00?oc=5",
-   "date": "Fri, 18 Dec 2026 19:39:52 GMT",
-   "vu_le": "2026-12-19T07:30:40.612087+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU3FyS3JTV3gzWUhrODRhNlhPdlZfQzVRa1diUEhKVG9LMERERjNLZzVlZm0wX2E3Q25YQ3JNS3dJS2FkUktXUHhjY3Rha3NCc2pXTjVpLWR6MDNoTzFlbFNMeVpFcDlTeFpqU1NhNGkwdWlPMjdsRFJ6ZVMxOVFiWHhTZHNQR1pBTno2ZlZvRXJsYm9iWGt6RU9HS3hiWWZCbGhGNk5VQlRpcng0b0E?oc=5",
-   "date": "Sat, 19 Dec 2026 07:04:29 GMT",
-   "vu_le": "2026-12-19T07:10:40.451553+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 19, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcXR0eDc2WC1fTk5xM0ZVZEhnYU44bUY3ckVUbG9XZ24yQUNBZjl6U0FXdUk5bGlUMm03VnN3SjItc1hCdzZfUDBUSlY4T0dWdk9xcXVObFRCalFrck9GUzViT1YxWXF6eHZTZ3dqczRtMUh3OWRGZ0x6cUJ5V1ZmLTVqcVZqVDhnSXYyOXVtMnFIdkpnbUVrSlBLd19MVG1vVFpKVWF6SmYyYXRocnc?oc=5",
-   "date": "Sat, 19 Dec 2026 07:04:29 GMT",
-   "vu_le": "2026-12-19T07:10:40.451553+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Micron warning halts AI rally, S&P 500 and Nasdaq open flat - China Labour Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1Zab2lkMzNxaEp6MjRwdDBDTGFDbkRmTTV4ZjdpT2tEY2RnUVBDQmtSVjM1Mi10SFl0S2pQOVVWRnB3Sks0a1A1Z1Rwa19kbFhWanBxTEtVY1BpRk5VYk9tRXdCWjliQ2xiX2lUc0hMUjNCU0xFdlVOSlVsVUp0WmVFQU5VLXFkRmlKOWdvREc5T3RjSDVMY0F5Q0U?oc=5",
-   "date": "Fri, 18 Dec 2026 14:38:19 GMT",
-   "vu_le": "2026-12-19T07:00:40.939764+00:00"
   }
  ],
- "erreurs": [
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
