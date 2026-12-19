@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T18:50:40.555378+00:00",
+ "mis_a_jour": "2026-12-19T19:00:49.363017+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43924,
+   "prix": 43910.46,
    "devise": "EUR",
-   "jour_pct": 2.52,
-   "mois_pct": -23.51,
-   "volume": 79.98822864,
+   "jour_pct": 2.49,
+   "mois_pct": -23.53,
+   "volume": 81.40185056,
    "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Valorisation d’Anthropic après son entrée en Bourse - NeoTeo",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXA1YnFTbmhrRVNoVkJNcTh2OTRMUjBVN2Q1ZjkzMVk4WXFRc29GMlVHZVpndW11aEg5dWpBd3ZtUDZoXzFtbk1sckdvLWd2YnZ3bmpuR1VGeGZxSzI3eFRpdFc3ZWtaNml0bTRFbXcxXy1JUlR6aUVpdkpBOEYtbU5YalFKdTBBZU1tVENDWmFQVjg2VUMwaFF5WGQ1aVQzR3ZLY3dYX3ZDa21GRlFlVmpNQzZ4TzRH?oc=5",
+   "date": "Sat, 19 Dec 2026 18:40:26 GMT",
+   "vu_le": "2026-12-19T19:00:49.363017+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Deal Dispatch: AstraZeneca Acquires Rhythm for $10.1B, Cellebrite Buys Vetric for $60M, Optimum Bankruptcy - NewsBreak: Local News & Alerts",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWFJZbFctRVhtVFh3YzdzZUlVN2FLWlFpalY3bUdVVFo5alhHVTBGRF94TnpCTDV1T1I3eVBJQ0NlNlZyT3RpcVhHTVhJVjBCVFBOU2dTcXdLYk15cV8tdTNzNnJzQkpQQ1loODgtSVhIS1pBZjZlRVRaNVkyamNBekVwV1VzWlRxZF9QTlUxZHA0WFR4dGZyTm81YzVHZTAtU2NsRjNfeHAtNnJDSldWY2lybnY3VXB4SkNuNVZfT1p4alhhLVptZkZHaHhHendMOTFWcVNrc2lFNlBsZ3dxZm1mR1p5NE92MkFOQlBR?oc=5",
+   "date": "Fri, 18 Dec 2026 19:01:49 GMT",
+   "vu_le": "2026-12-19T19:00:49.363017+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin and Altcoins Stage Uneasy Recovery as China Expert Claims Encryption Breakthrough - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbTVnZUYwVGFxS0pMc25ycFdsMVFIUVFpWnItQzc4alM3YkJyMzktdWZrZGRxa2ZhUnF2b3NzVlFUcDJrUW5CcmNRU3ZPUTFZMi13RlpLNFNfME5kdDQ2bER6QzUyLWd0Zl9zS0FSTjd1U1U4eF9CRVRXeFh6S25LWGthYVVYdFF5Y00zVk5pcmQwMGhoR18wOWVTTVBTTEJYaEtuTjNCQlNaMHlVWUJQc0FEWXZvcXh2ZGRnNG5QMnRYUTNEcTZmRndvcmRyZ1oxT0E?oc=5",
+   "date": "Sat, 19 Dec 2026 18:30:05 GMT",
+   "vu_le": "2026-12-19T19:00:49.363017+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "La Bourse de Paris termine en petite hausse - Bourse Direct",
@@ -6545,30 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PVk82cW1aeTBZa1BYR2ExanZRVk9iNWpnOF94MzVJazNCeVRfclUwa1dKYWg5bllUOU0xM2tYVExKVFlTM1NtdW10aFhBNzBJd0tLcUptQXM?oc=5",
    "date": "Sat, 19 Dec 2026 04:32:51 GMT",
    "vu_le": "2026-12-19T04:40:41.273888+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 18, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUEtblBRNkk0Zi0ySElTZThXVDR6MlhGQkhpRXdxV1pLVDR6Y0FlR1BpTVlXRm9BYXBIY1FaRFpLZVpua1UtVHN4NnBJN1lIaFBtSHpTUzdjOENIRXJFcVFzSGlGYXcyUGRxaGQxbnVURkF5MVZva0RyU3R6VXA5WDE5ZHlHMWp6c3laaVRRVUlQanVrZG5FeGdYdG5lZUxyM0p3Y05WRS11eE1kOWhkZzZCOVc?oc=5",
-   "date": "Fri, 18 Dec 2026 23:04:36 GMT",
-   "vu_le": "2026-12-19T04:40:41.273888+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher - Bay to Bay News",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObXdTZ19uRXBERzBZQ1hfb2xieXFXT201Zm5oOXF5RDI4dWxyRHBOLUM4Q2NDdUlCS3FVSnVlOVJTYnBOMTVFU2tLbTZwVURGbnFMZjZTRGZfU3V6V2c2S01oMjFrbE4ydlMxMmlLUTlGTUxfcmN2NUw0RmJBUVl5OUZuZUNMTDFaek9DSGRHRXJUN1RBdmd2bGlqbVdkVVoyTklOUUh4VTQ5X2ZuZHBxTGgzc01IdVU?oc=5",
-   "date": "Fri, 18 Dec 2026 21:17:31 GMT",
-   "vu_le": "2026-12-19T04:30:39.055422+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic gagne 12 %, sa valeur dépasse 2 000 milliards de dollars - Brief IA",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclJ2WUJkd0dDYnRGU1lWV1JoSEtEQ0xHZFdIZ3VKeFVORzV2R0F3ME1JT2FKU3poOFF5ZnFNZFFWNVBOdFU3OXZ1T0F4S0tXUmFHRFRrQUJFa3BhdGNJc2h2MFl0bVR3blZ1bXRxTS1QWG9nUTloMC1mVEdlVDhRS3hnSHNuQVdmb3VVbzU4eW1haFB0NG5ndVlR?oc=5",
-   "date": "Fri, 18 Dec 2026 22:07:59 GMT",
-   "vu_le": "2026-12-19T04:20:40.195414+00:00"
   }
  ],
  "erreurs": [
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
  ]
 }
