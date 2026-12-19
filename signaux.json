@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T05:30:39.988502+00:00",
+ "mis_a_jour": "2026-12-19T05:40:39.841511+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43999.02,
+   "prix": 44004.15,
    "devise": "EUR",
-   "jour_pct": 2.7,
-   "mois_pct": -23.38,
-   "volume": 31.43489538,
+   "jour_pct": 2.71,
+   "mois_pct": -23.37,
+   "volume": 31.59463109,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Jumps 12%, Breaks $2 Trillion Valuation Ahead of Nasdaq-100 Debut - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQXpnN05zdmJvYVdEMXZDNmlMaVpJVVNJOUt6MWVhVW1SVk80b2duN0taOUxfeVBMQWxqWm50RnVDdDdVN19scm1lVE83anVGOUxXWVdMSVIyM2pBSVdmXzZaMklSTXpXcWNrWkFRQ1JXNlkzdUE?oc=5",
+   "date": "Sat, 19 Dec 2026 05:25:00 GMT",
+   "vu_le": "2026-12-19T05:40:39.841511+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "NVIDIA/Run:ai—General Court Confirms Call-In Route for EU Merger Referrals but Finds Italy's Request Too Late - The National Law Review",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkctV2VKaEVTc21reDQ4U01sUm5MUXluUGVZMmNCVTZZWjJLR2x3Q2xxNEctenFhUFRjb1NFVG5WT0ZPV1d3SG9qU3g4M2JQQ1BlZERhZEl0MnhGc0EwWDVsbTJVM2o2Uk02M0VYRjNyZjQ1SGliSmVpZWJpcWs2MHVkS1Jnd0RsTVZrd3htNlI5N09XRjNLS1NGczlEUUxKZHB2cFR6V1V1VzE5MVhicFRn0gG3AUFVX3lxTE5WTlA3U2VxY2cyek8tYm5rYTFjTlJweHVwMU05eTFtNHBLcUx2MzF4YWdsT250c2VaUDNOOFhMSGtUbTVXVU43T09OZkpZV0dZaElqd241OXJoZWtmWDNzMnVTTjdVOGotdWJPajh5V1k2eG95M1Utdm5XQm02NGxtbm9xVG5rbXNEckxRVDJhWHFXSlpmX3gwTW9wWmlrdjFSMVI1ak5URlNnaGRqNDlVUnhEblRBaw?oc=5",
+   "date": "Sat, 19 Dec 2026 00:46:56 GMT",
+   "vu_le": "2026-12-19T05:40:39.841511+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "CONSUMER ADVOCATE GROUPS ASKING STATE OFFICIALS TO STOP MERGER OF GIANT EAGLE, KROGER - WCCS AM1160 & 101.1FM",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSTFRYml6S1B4cWFxY2xQdjV6SENpNTNsM1VGb3poQ1lZc1VNMjB1cHM0T0p1bWlNdHFuanExM1QyWUIzZ2lhTXdtZHYxVWlBcUZLa1hyZVhyNVdXd0Z4XzE5SXRWTzVPTnNENEVJMDVURTJvdENjQXE3TGw2QVU1em95WngxTzhPNno1R1prbkRqNy0wZ0tKSXRkT3hrMy1Gc2lhaw?oc=5",
+   "date": "Fri, 18 Dec 2026 11:40:05 GMT",
+   "vu_le": "2026-12-19T05:40:39.841511+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "China Stocks Close Mixed as Relative Calm Engulfs Markets After Period of Volatility - www.citynewsservice.cn",
    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ1FYckVmYkdoc1NLdEhCOW54SjN4U2pNOE9wdnlIcFFEb3JVamYxX214MXVQcTRGbDFiUU1CaFdqS1ZGQmg2R2xZdDdoNmktQnBFRHd3OVdLUjNQbnJfSFprUmdxZUYxWlQ5RldIdDlPOWIzZ3RGZkZra0xReDBjeFpWTjROT09rajB0Y2FjZ0JMQjVmQ2duanFNMG9ES2d5S0hiTXNvd3d1SzREWlVWNzdqalc5T2pvQ0NmdGRHcGJIU1VPV3FncVFsTWNfRUNlWFFrSUVTa3BRRWZoa0t5ZElHaDN4RkljU0E?oc=5",
@@ -6545,30 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQXFaeUNDMzhnMUE1Y1pWOFdoOTJXWlpLdEZiX1ZMckZtMDc5TjlVMFV4T2V3V1RlSW1LdFpfZk1ueDFmTDZ5eXVDVDBJTVB6VDFEQVpvUG8zVS1QUmZyMGtPa3dzeFNQakxYbVV4NGltdndGZjhjT293Sl9zMV9iYWpEVFE4aURDcU91S3NUSS1lSVZSQkdpTzlUUkhxM0NiN1c3OGI5TGY0REFjR1pocVd5VXpvaVFaZWkwMEw2V3BzOHU5TTZCQ3E1am01djJHaDhGRA?oc=5",
    "date": "Fri, 18 Dec 2026 14:14:30 GMT",
    "vu_le": "2026-12-18T15:20:41.525373+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Daniela Amodei Net Worth: Anthropic IPO boosts co-founder’s wealth to $32 billion - The News International",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNm9pcXVTbmh2SURnaXF5cjdMaWk2NUVsazRhWk82NklJSE9BaDJSb3pJanJ0bEd3eThOaFNzZVBNWDhGeWVfS0RCV1FkUjB4dUUzRldiT0FjYlVfN3J2d1l0TXZSTDhnUVBhcFNzQW1KcERwSS1Pb2FfMEEyTEFmdFE4RjRnck9aa0tVb1J3UGQ3YkVDS2J5aWdtSmdqemI3WmZqUDZ2Mk5WVmQzWTZjbEt1RF9jT0FzVTNUa9IBuAFBVV95cUxOdzhkYWREYzNpakdwTDAwZmZSckZqRnZUZ1ZLWXVMam4xQWVORFJnRFQ2UTJ4R0oyb25CMHAzXzRxUmJOZGFXbmYzZElmMmswU0hmYk1uUEl6SEQ2WFRqMWlVV3B0WVhYRW96bEsxM0V4emhYN0xyLXFlMFZxcldwX0pNdEpCNU5ZbHROZEgxbVNaUFNFZDJnR2dzcXotU2JNNVZTZTBuNzJfdWo1QTVOaTRwSnZ2WkJO?oc=5",
-   "date": "Fri, 18 Dec 2026 11:59:00 GMT",
-   "vu_le": "2026-12-18T15:20:41.525373+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Market rundown: Coke pays Berkshire, Anthropic stock leaps, and Micron disappoints - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlBYQUNQYmNJc3Rpa3RSNkVaSGkxVlRhVG1UUmVVRDl1TU5IMzJ2YThSd0xfY3AwMGRVN3hvc1ZwSkxManRsSUVscmN2aW1jMVNvLTBIQUJBUTZwTjlpVkhRNzlaTFEyMjRyd0QxOEoxR1g4RlFkbThJS0pvWWlKb3JCcFBtQlk1NVBEUUQ0VUxyU0ZUekxIR0FicUY3RDNRdk0zUkhtdlE5VXVZeG01SkRMTkdVTk14OHRqeW1EZnlSdVl6?oc=5",
-   "date": "Fri, 18 Dec 2026 14:59:14 GMT",
-   "vu_le": "2026-12-18T15:20:41.525373+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "OpenAI vise une entrée en Bourse au printemps 2027 - Brief IA",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa05KZU44Y1QxSk1YeWZsUlZ5U3paVlJ5R1c1a1lQZGNsLW5pS01DMDJ4ZkFpQllueHV4bFk4ZzktOXUwLW5WNWFaeUFzVzVFUmlUckI4am02VXVSZnd3Vl96bmtDbXdXZkN2UVpkdUFVVmo4TEtLdHdIR0lHQ0gwSXpGT1JublJ5?oc=5",
-   "date": "Fri, 18 Dec 2026 09:09:18 GMT",
-   "vu_le": "2026-12-18T15:20:41.525373+00:00"
   }
  ],
- "erreurs": [
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
