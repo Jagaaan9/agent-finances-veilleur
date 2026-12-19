@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T13:40:41.409921+00:00",
+ "mis_a_jour": "2026-12-19T13:50:40.101544+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44250.85,
+   "prix": 44306.54,
    "devise": "EUR",
-   "jour_pct": 3.28,
-   "mois_pct": -22.94,
-   "volume": 57.36484359,
+   "jour_pct": 3.41,
+   "mois_pct": -22.84,
+   "volume": 58.64243242,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock - Investor's Business Daily",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dEWE5YVk9paTRDUmJkRXhuU19jcVM2X2U3a0FtRzY2MVZwbDZrVk1jbjJhMlRwNGNVMDBOMGpMdkJGNW5rbWZZMjJWOEJwUEVBTGNLOWRRUTlaU011dWg1NmxsbWtjbG9lNW15TU9RMmJSVm9OSTBZc0Z3UUlSYkw4TW9pVmxiM2pPN1Nn?oc=5",
+   "date": "Sat, 19 Dec 2026 13:39:00 GMT",
+   "vu_le": "2026-12-19T13:50:40.101544+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40% - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDlXVkVjSjVZUWQzYW5BazdwZ0piemEwbUxsRjIyaUhKcTRDMm1YVnJpRnNvczUxbEM0bjdrSGhRMy03MkJldmJLQVlGVWZET3NmajFKLWlhWEhrQTVjQXF1QUFOZHBNVE5SUnJ4TFNxQ3A3UjNkTm96TzNRRnFONFBRRG1QTWlzZjRTTnVDNTNfdG9FaFJWVXFCSV83QU55VEE?oc=5",
+   "date": "Sat, 19 Dec 2026 11:11:07 GMT",
+   "vu_le": "2026-12-19T13:50:40.101544+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Raytheon Expands Tomahawk Supply Chain With GM Defense Award - Securities.io",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOXJkVDV4RWdxTkJCTVNvX1FWZ2FRMWJIWF9QLVpJWWJNaHdIOXctdUFOODVVM1FwdHBfSWdLel9sOTBIamxVM3dIb0MxZUNDeHlBN0EzRUxGTzhwc21LOWxaSklhaW1XZUItbHhmZk9Zcjc3TmdFbVNKQ3JiRGttdVp4OHl3MFdteDBwRjNkQ2c?oc=5",
+   "date": "Fri, 18 Dec 2026 15:37:16 GMT",
+   "vu_le": "2026-12-19T13:50:40.101544+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "General Dynamics Just Suffered a Double Downgrade While Lockheed Martin Extends Its 24-Year Dividend Growth Streak - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ25RaG9ocDRHN2hfcm8tbDN6UWhaU0tqc0lnSUpGSUNSb3lXREZ5YWl4aVlrMUlrWFpWLU84NU90dkJUVFhZMlo4WUJ3c05HX3BMaTZNNnZCQ2lwbVpRWEtSTUlzcDZhYjYxR2lMR2diT2xvQk53ME1fMkRHNW41dlhycUo3THlNYnRJWTcwc2RySkExbFlSYlFneGllOXI1S2RaY1VHZnZpUmVETFVRazltSl84SnpjWVVCb1VTeUFEeFFsYnVGOWpnNHhCY0xOb3MteU1reS1WRC1May1mNnJNeEJYS2ZyeW1wVTl6NA?oc=5",
+   "date": "Fri, 18 Dec 2026 18:17:00 GMT",
+   "vu_le": "2026-12-19T13:50:40.101544+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Motley Fool",
@@ -6537,34 +6565,6 @@
    "titre": "Les Bourses européennes ouvrent prudemment - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOejlGWG9JNnkwRURRRk5qbHRxQ24xOHdkaVExWU1BTTZES29KTHZNNTN5UWF4R3FXM2lWNWJEWnlxRkNCSUxQa0lTV3UtVHFoWEF5M2RLZzVzZTBTczBvNTZHdUZWalh5bWxiZ0ZXbHgtVGJYWDJ4b1BDdTY4cThOajFhdXI1UEl4UlJrRkM1Q3p6SDlLRW1TSkNTc0xGa1VsQVJWdl80Z3pub2tibTA4MmhyeHdlNnJvV05OVTFqejZuRVg5aEcyOS1nYUxhUTFWZVlUaXgwZWM?oc=5",
    "date": "Fri, 18 Dec 2026 13:01:00 GMT",
-   "vu_le": "2026-12-18T20:20:40.277119+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Semaine des banques centrales : l'Europe boursière tient bon - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOdHVtSzFDZFpOVmpvYWR4UjhJUmZ2dGJrdGdUeVpELXNmam9FT3d5M3pXbmE5eVN1Wnd4X3NtZ0FPVk15Z2dfaWtHZzdEVGV5U2ctVDlleERGbUI1al9QNzlGZVBTLXpwb2g2RDhEa04wVXNLNEJNUmdrYTdQYWk0YzktUF96S2VVSVFFWG5wWnVHeE95M2hnRDE2OUpna2VkZHc2WlZFdEZpMTF0TUJaUWJwNTF1blk1UnNaaEd4bVpDNGtRX2FFUmZYb2dzUzgtMGNCanZDZEZHTko2Vi1oYWp4QzRWUy1ibVBSRGpkTGdWNHVmMk53UXRZci1CYUlxWEhCd3JxTndUZ0VxNjJxOXE1UFBCNk5CTERNWmU0TTFWSnNo?oc=5",
-   "date": "Fri, 18 Dec 2026 16:57:00 GMT",
-   "vu_le": "2026-12-18T20:20:40.277119+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Franklin Small Cap Growth Fund Q3 2026 Commentary (FSSAX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUGdxXzNid3Y1cEs3N3hjbG10WnkyTlZkWmZVSndCbjcya2hnMFhhdXVSekZ1cE1lQmE4b3BPYVNLeFlreFA0bkd3VmJBZXQ2UVlYSFNZRHlrV09URzVfQnM3Z19ycjlqUXhWNXJ3clV1SjlWSDI3clV3T09sRjBGdUFhZ1YtM1BXT3p4OTJwTU9EUEFhUXlKYXBseF9ZcHJWSXk0MktoY0F0SE5DRzBFb3BPWlNhdw?oc=5",
-   "date": "Fri, 18 Dec 2026 14:05:00 GMT",
-   "vu_le": "2026-12-18T20:20:40.277119+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX) - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeEI5dTgxSUtvbFJRMXNNaDZPZXhab2ZCcHFwdFZwZ2gzMkZJeHdUT20tZkpzNlUtSFV2VFdxT3laT3duVkNwaWhsN0M4amc1OF9SMU5aelpMZW85RFptbzBTNTUyTU5YTWpHWGwwME9QTnQ5d2dhemJ0QjBGdkZUR3VzcFlQazVvYS0ybi1ZZEFPYzZsWE01Zg?oc=5",
-   "date": "Fri, 18 Dec 2026 14:06:02 GMT",
-   "vu_le": "2026-12-18T20:20:40.277119+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Janus Henderson U.S. SMID Cap Growth Managed Account Q3 2026 Commentary - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOExWOFFnUm9rX0hydG16M1pJSTVuUUhYRDFkR2R1cGZyNFVmVzN3azBHNFN0Z0h6ODlsbjcwTExQTElud0ctbFo3dzNNRVdGZ0RxOWNlSTNkcHRFVTNWYUs2WmJDd0ZnRHR4VTAtYnpObkQzZnpoV1JrRUFhdXN0bU5rREFWb2s3Sy12bm1sdHNiTEh2V0ptMzFFMFpkZFcyRXpYRFYtSldxdnd1Zzdn?oc=5",
-   "date": "Fri, 18 Dec 2026 06:00:00 GMT",
    "vu_le": "2026-12-18T20:20:40.277119+00:00"
   }
  ],
