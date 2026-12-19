@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T01:40:54.658249+00:00",
+ "mis_a_jour": "2026-12-19T01:44:06.016972+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -52,7 +52,7 @@
    "devise": "",
    "jour_pct": 1.92,
    "mois_pct": 1.64,
-   "volume": 12824790219,
+   "volume": 12824792531,
    "volume_relatif": 1.55,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44174.67,
+   "prix": 44209.55,
    "devise": "EUR",
-   "jour_pct": 3.11,
-   "mois_pct": -23.07,
-   "volume": 23.20649416,
+   "jour_pct": 3.19,
+   "mois_pct": -23.01,
+   "volume": 23.22600774,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,20 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "VINCI Cours Action DG, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oX1NuMnp3Q1Ezd2xRVlIzdFlYNm1xSS1JYVB4YWhHSlBKSUpGZ0stcTF3MEhfWnpVTW52TjhLSlpfYWsxRVdIUzFZSlFIa2Jz?oc=5",
+   "date": "Sat, 19 Dec 2026 00:37:42 GMT",
+   "vu_le": "2026-12-19T01:44:06.016972+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: Could Bitcoin Ever Deliver Another 10-Fold Gain? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeG5fTjNndmlxOThCNGtHRXhsYzZkNmxHRXNqbVUxMk40N2xxT0FlV0Y1emUwRjNXT2thamtaODNNNnY3VU9LWHk3ampGcnNmSkdsNjJ2S3JmSFRCMHd5QUpkcEh4bV9xMGJRRWZ5bHZSNE5Yc0E5N2oxWlVGeWV2R1Ewc0FGREhvMktxdUlJaEtIX2EybVEyeTQ3NzA5UVJqWUIzQWhYUl9MdDN5T0ZMR0pyd09BOGNz?oc=5",
+   "date": "Sat, 19 Dec 2026 01:29:00 GMT",
+   "vu_le": "2026-12-19T01:44:06.016972+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Can the S&P 500 rally while most stocks fall? The math behind a chip-led surge - CEO Economy",
    "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORElENWVKbFVDYUU3ZU5VMm8yczE2enQ4UGhmV1lub3laZEFhdUdjbmVqYWdYVHM1T3Z3ejQ1V2N5ZS1rTHJpOWhFWlMxc1NQOUhqOUxBT1pSckUzc0RObGZhUUpuS0xnRDU4VVBYeWJmV0ptTE9fdGFhaHhxc1h5VUJR?oc=5",
@@ -6552,25 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTGp5NVNQcWpmeXBKY05LQlhVeFVNNDNhaXVETmQ2cWRzZ3BGRGRVY2Q3SDY3UFd1eDJJNEprRnJrUWk2VzJ3QWttY3JCRTdWUVNWeldaSWxCQ1FGQXRscUpubmZseVZjbzVSdUlsa3ZSUTUtUkF0b2V0cVVaMEg1SXRuSWpxa2YtcXppQzhKMUVocEZrM0ZrelhZZC1kMzA5QVQ1X1JJVDhDcURIOXBTdmlOWXBTNVREX1piU3RVOTJMVndpR0E0MWQ3Q0ljdHVJU1E?oc=5",
    "date": "Fri, 18 Dec 2026 12:35:00 GMT",
    "vu_le": "2026-12-18T14:10:40.063124+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQTBnaTlzVWhONm9GaC1aZXJmVTkwenBwdlRDT0ZaYUxrWjRyNGRES01iSWI4aDY0MXhVeEhhenJLLTE2WnJlczFlSzdBWU9oWnMzZnI1UkFkN0NiWk16NHNTenFsVndrQ1ItVWFpclAxQ2RNRHhHd1ZVeFpoeTRBQ2RiVDRhSndlemYzWFA2SVRSaGxvM19OYjFONXlHaTN2NEpvdXRWQ2VJbU14?oc=5",
-   "date": "Fri, 18 Dec 2026 13:14:39 GMT",
-   "vu_le": "2026-12-18T14:10:40.063124+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 Small-Cap Blend Funds to Boost Your Portfolio - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3lXMGJLVTJMWGhBb05ubHV0ZEdoRUh3b1VHM2I2VGk5dkZTNzVNemxSYno5UW1PV2hRWE9BUEFObmFLbUdJeDZqQWhNS1NFZm9HNjNlR2xXaFk5bkJVM0pydEM4eVhjZVE1M1NubFdaSF9VUWJqcWxxRTJ1SXVDS3VSbEpsa1BJRzBJVHJfWko4VFZqSmNqSi1Ublgza1FnVDdGX3Fn?oc=5",
-   "date": "Fri, 18 Dec 2026 11:30:00 GMT",
-   "vu_le": "2026-12-18T14:10:40.063124+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

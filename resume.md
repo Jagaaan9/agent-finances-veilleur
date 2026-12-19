@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44174.67 EUR, jour 3.11 %, mois -23.07 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44209.55 EUR, jour 3.19 %, mois -23.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,8 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] VINCI Cours Action DG, Cotation Bourse Euronext Paris - Boursorama
+- [Crypto] Prediction: Could Bitcoin Ever Deliver Another 10-Fold Gain? - 24/7 Wall St.
 - [Marchés mondiaux] Can the S&P 500 rally while most stocks fall? The math behind a chip-led surge - CEO Economy
 - [Rachats et fusions] Security group Verisure in talks with CVC over takeover approach - Reuters
 - [Rachats et fusions] Merger Termination Clauses, Conditions Precedent, And Breakup Fees In The Collapsed Sony And Zee Deal - Legal 500
@@ -456,6 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Franklin Small Cap Growth Fund Q3 2026 Commentary (FSSAX) - Seeking Alpha
 - [Petites valeurs en croissance] Rising Crude Oil Prices and Geopolitical Uncertainty Fuel Rally in Chevron Corp. (CVX) - Yahoo Finance
 - [Petites valeurs en croissance] Janus Henderson U.S. SMID Cap Growth Managed Account Q3 2026 Commentary - Seeking Alpha
-- [Petites valeurs en croissance] SK hynix Stock Gains 14.8% in a Month: Can the Rally Continue Now? - TradingView
-- [Anthropic] Why Anthropic Stock Is Up Again - Nasdaq
-- [Anthropic] Why Anthropic Stock Is Up Agai
+- [Petites valeurs en croissa
