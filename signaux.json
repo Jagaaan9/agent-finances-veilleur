@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T07:02:04.276221+00:00",
+ "mis_a_jour": "2026-12-19T07:10:40.451553+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44057.75,
+   "prix": 44102.19,
    "devise": "EUR",
-   "jour_pct": 2.83,
-   "mois_pct": -23.27,
-   "volume": 35.40897755,
+   "jour_pct": 2.94,
+   "mois_pct": -23.2,
+   "volume": 35.57123452,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,20 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 19, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU3FyS3JTV3gzWUhrODRhNlhPdlZfQzVRa1diUEhKVG9LMERERjNLZzVlZm0wX2E3Q25YQ3JNS3dJS2FkUktXUHhjY3Rha3NCc2pXTjVpLWR6MDNoTzFlbFNMeVpFcDlTeFpqU1NhNGkwdWlPMjdsRFJ6ZVMxOVFiWHhTZHNQR1pBTno2ZlZvRXJsYm9iWGt6RU9HS3hiWWZCbGhGNk5VQlRpcng0b0E?oc=5",
+   "date": "Sat, 19 Dec 2026 07:04:29 GMT",
+   "vu_le": "2026-12-19T07:10:40.451553+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 19, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcXR0eDc2WC1fTk5xM0ZVZEhnYU44bUY3ckVUbG9XZ24yQUNBZjl6U0FXdUk5bGlUMm03VnN3SjItc1hCdzZfUDBUSlY4T0dWdk9xcXVObFRCalFrck9GUzViT1YxWXF6eHZTZ3dqczRtMUh3OWRGZ0x6cUJ5V1ZmLTVqcVZqVDhnSXYyOXVtMnFIdkpnbUVrSlBLd19MVG1vVFpKVWF6SmYyYXRocnc?oc=5",
+   "date": "Sat, 19 Dec 2026 07:04:29 GMT",
+   "vu_le": "2026-12-19T07:10:40.451553+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Micron warning halts AI rally, S&P 500 and Nasdaq open flat - China Labour Bulletin",
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM1Zab2lkMzNxaEp6MjRwdDBDTGFDbkRmTTV4ZjdpT2tEY2RnUVBDQmtSVjM1Mi10SFl0S2pQOVVWRnB3Sks0a1A1Z1Rwa19kbFhWanBxTEtVY1BpRk5VYk9tRXdCWjliQ2xiX2lUc0hMUjNCU0xFdlVOSlVsVUp0WmVFQU5VLXFkRmlKOWdvREc5T3RjSDVMY0F5Q0U?oc=5",
@@ -6551,20 +6565,6 @@
    "titre": "La Bourse de Paris a retrouvé des couleurs, mais la Banque centrale européenne a relève ses taux d'intérêt - Radio Monaco",
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYW15OXNyZm44RVBvTGxqT3NHOFh4Zm9wc0VvdzJYQUdNdVZoTnl6ZUlxRXVZU0R4ektfQ2ZfVUFRV3BNMVFxTmsxb2tyN3JRSHRUU0poTkNqMVRSV1dud2pNYjBRdVJEVGdoejh4cTVqUmJNQ3FBZzRNUnVYd2VCMjlDSnVheVYzNVI4T20tMFZjZGlhNXNiZ3hobi1aYm5GckpLbk1JZHJqM3dzRWUyaXUxdFVMQzhWSUlEb2h6amt2RTZtX0ZOMWtWQjRWYXVRalI5Mw?oc=5",
    "date": "Fri, 18 Dec 2026 06:10:47 GMT",
-   "vu_le": "2026-12-18T15:50:41.996984+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2JTYjMyd2hTQ1c5SkdfNkc0ZS14RlQxeEZZeU9mUk80dE4wOVhCUFRPQTcyMEdZalVlZHNHNzhnSjl5RjI3S1B4YjlzNDI5c1RLYlZ5bnR5b09OOWtpVE8xeWdGSmpzTFB5aVR4WGw3T01HWkZOc0NSYjg0aEZpRExnMWJWSTE0ZS1ZVC1vTlZGWXN5dWl3bGkteHBWUzk3VEN6d0U0dGdhYUFtUnFRaWpXYzY0ZzJsRlE?oc=5",
-   "date": "Fri, 18 Dec 2026 13:55:18 GMT",
-   "vu_le": "2026-12-18T15:50:41.996984+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Intercontinental Exchange Completes $5.9 Billion All-Cash Acquisition of MarketAxess - MLQ.ai",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY0VvczNQMHJQVGJvSV95NWh3WkhuWEQ3d25DWTVHdTFEMlNOVnVIWldJN2tDdktocjZ0RUxjX3BRUTlsT19tNndhbzNLd3ptYlBfUy1VLU9kdVJ2dXpNaXhnZkNaYUVvVk5TUjNtelhGMDNFNmF1MWdrbFNQRDJaSTR3TjV4Ym1WcmNSSFh1ODZfci1MRFlyNUhBVUMydFhVSnp6LVln?oc=5",
-   "date": "Fri, 18 Dec 2026 14:31:03 GMT",
    "vu_le": "2026-12-18T15:50:41.996984+00:00"
   }
  ],

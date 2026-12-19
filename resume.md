@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44057.75 EUR, jour 2.83 %, mois -23.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44102.19 EUR, jour 2.94 %, mois -23.2 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,8 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] XRP price at Dec 19, 2026 at 3am EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 19, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Micron warning halts AI rally, S&P 500 and Nasdaq open flat - China Labour Bulletin
 - [Pays émergents] Brazil expects slower soybean area growth of 24% in the next 10 years - marketscreener.com
 - [Pays émergents] IIF's Conditional Tender Offer - Seeking Alpha
@@ -473,5 +475,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Crypto] Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett - The Motley Fool
 - [Crypto] SOL price on Dec 18, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] Cac 40 : Fin de semaine positive pour le CAC 40 qui repasse au-dessus des 8.100 points - BFM Bourse
-- [Intelligence artificielle] Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet - CNBC
-- [Intelligence artificielle] Jim Cramer: AI Suppliers From Chips to Gas Turbines “More Than Quadrupled Their Earnings.” The Selloff Ignores That - Yahoo Finance
+- [Intelligence artificielle] Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet 
