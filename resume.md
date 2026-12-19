@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43998.56 EUR, jour 2.7 %, mois -23.38 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43843.14 EUR, jour 2.33 %, mois -23.65 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -44,6 +44,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : volumes anormaux :
 - Market Technology Acquisition Corporation Units Cons of 1 Sh -A- + 1/2 Red Wt (NASDAQ:MTAKU, secteur Finance) jour 0.3 %, mois 0.4 %, prix 9.99 USD, capi 278635369, PER None, volume x491.22 la normale
 - Standard Life plc (OTC:PNXGF, secteur Finance) jour 1.17 %, mois -15.19 %, prix 10.89 USD, capi 10980612737.370481, PER None, volume x252.37 la normale
+- Apex Treasury Corporation Units Cons of 1 Shs -A- + 1/2 Red W (NASDAQ:APXTU, secteur Finance) jour -0.1 %, mois 0.49 %, prix 10.32 USD, capi 471090013, PER 59.0, volume x190.16 la normale
 - 3i Group plc (OTC:TGOPF, secteur Miscellaneous) jour 2.56 %, mois -2.79 %, prix 33.4 USD, capi 33696538658.962963, PER 7.0, volume x164.03 la normale
 - New Hope Corporation Limited (OTC:NHPEF, secteur Energy Minerals) jour 0 %, mois 15.99 %, prix 3.7 USD, capi 3123486619.6947937, PER 28.3, volume x87.51 la normale
 - RELX PLC (OTC:RLXXF, secteur Commercial Services) jour -0.48 %, mois 7.11 %, prix 41.1 USD, capi 71198828783.0252, PER 24.8, volume x59.96 la normale
@@ -51,7 +52,6 @@ POSITIONS ET INDICES :
 - Disciplined Growth Acquisition Corporation Units Cons of 1 Shs -A- + 1 Rt (NYSE:DGAC.U, secteur Finance) jour -0.68 %, mois 1.19 %, prix 10.19 USD, capi 235638180, PER None, volume x52.82 la normale
 - Freddie Mac 5.57 % Non-Cum Perp Pfd (OTC:FMCKM, secteur Finance) jour 11.65 %, mois 0.35 %, prix 5.75 USD, capi 2229704370, PER 563.7, volume x40.88 la normale
 - Jumbo S.A. Unsponsored ADR (OTC:JUMSY, secteur Retail Trade) jour 10.45 %, mois 4.67 %, prix 30.23 USD, capi 3889947749.11808, PER 10.8, volume x35.89 la normale
-- Anadolu Efes Biracilik ve Malt Sanayii A.S. Sponsored ADR (OTC:AEBZY, secteur Consumer Non-Durables) jour -13.79 %, mois -19.35 %, prix 0.25 USD, capi 1718100008.2659698, PER 7.9, volume x35.3 la normale
 
 ÉCRAN France : plus fortes hausses :
 - VusionGroup S.A. (EURONEXT:VU, secteur Electronic Technology) jour 8.47 %, mois 4.78 %, prix 166.5 EUR, capi 2584453134, PER 10.1, volume x3.22 la normale
@@ -318,6 +318,7 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail
 - [Anthropic (FR)] Anthropic renforce les garde-fous de Claude pour bloquer la recherche sur le pré-entraînement - Boursorama
 - [Marchés mondiaux] Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - Yahoo Finance
 - [Résultats d'entreprises] City Union Bank Raises Net Interest Margin Guidance For FY27 And FY28 - Sahi
@@ -457,5 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Les bourses en direct | Wall Street reprend de la hauteur, Micron chute après ses résultats - L'Echo
 - [Marchés mondiaux] US stocks are drifting higher a day after Wall Street's euphoric rally - The Herald Journal
 - [Marchés mondiaux] US stocks are drifting higher a day after Wall Street's euphoric rally - Cherokee Tribune
-- [Pays émergents] US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump - https://www.indiagazette.com/
-- [Crypto] Dogecoin price on Dec 25, 2026 at 5pm EST Crypto Prediction Market - Robi
+- [Pays émergents] US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump - https://www.indiagazette.

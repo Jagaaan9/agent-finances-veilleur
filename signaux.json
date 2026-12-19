@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T02:40:40.223376+00:00",
+ "mis_a_jour": "2026-12-19T02:50:41.250756+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43998.56,
+   "prix": 43843.14,
    "devise": "EUR",
-   "jour_pct": 2.7,
-   "mois_pct": -23.38,
-   "volume": 26.23875125,
+   "jour_pct": 2.33,
+   "mois_pct": -23.65,
+   "volume": 26.30477209,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -529,6 +529,20 @@
     "secteur": "Finance"
    },
    {
+    "symbole": "NASDAQ:APXTU",
+    "nom": "Apex Treasury Corporation Units Cons of 1 Shs -A- + 1/2 Red W",
+    "prix": 10.32,
+    "devise": "USD",
+    "jour_pct": -0.1,
+    "mois_pct": 0.49,
+    "volume": 150000,
+    "volume_relatif": 190.16,
+    "capitalisation": 471090013,
+    "per": 59.0,
+    "bourse": "NASDAQ",
+    "secteur": "Finance"
+   },
+   {
     "symbole": "OTC:TGOPF",
     "nom": "3i Group plc",
     "prix": 33.4,
@@ -625,20 +639,6 @@
     "per": 10.8,
     "bourse": "OTC",
     "secteur": "Retail Trade"
-   },
-   {
-    "symbole": "OTC:AEBZY",
-    "nom": "Anadolu Efes Biracilik ve Malt Sanayii A.S. Sponsored ADR",
-    "prix": 0.25,
-    "devise": "USD",
-    "jour_pct": -13.79,
-    "mois_pct": -19.35,
-    "volume": 302100,
-    "volume_relatif": 35.3,
-    "capitalisation": 1718100008.2659698,
-    "per": 7.9,
-    "bourse": "OTC",
-    "secteur": "Consumer Non-Durables"
    }
   ],
   "France : plus fortes hausses": [
@@ -3768,6 +3768,13 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTVJwWk4yOUd1N0QzMFNMRTk5QUdQS1h0NjViUDNncXl3QldWLTVLUnlneWFGUTNsdkVtTTNyZDY1c1pzQmJlQ2xreGRYSjVUMXA2eHhhZm1Fd3NNQTBVSVVQZDhhOUIweDExbkVZeXdENG0xNGVERm5OREhYMU9xSkVvZWlGMzVEaVBQRmY0Mno3bnVsNHo1OGZYVHdfaTRBaThGd3daMmVTV3l6cnRrUXFfb3Y5el91UEl0bHBTeTN4YXYwcHFpa0ZGQ28yRVdKWWcyM1VhcnpwXzlpeTlYWVhSUVV4UQ?oc=5",
+   "date": "Sat, 19 Dec 2026 01:01:12 GMT",
+   "vu_le": "2026-12-19T02:50:41.250756+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic renforce les garde-fous de Claude pour bloquer la recherche sur le pré-entraînement - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYmg1eUFMdTVWeEN5c2hkQmRDOWNTQk1UN1IwR2FVQXNjQWZhNlNyZVlZajB3Q3V1ZEpOWFZsOHZsTUpUV3l2NEZWQ1BUTVJhZHBBbDJxMVlzWWVyWDNiYVhjUUNPb3ktQkxUQ1Mxcl9VaGFtcE10bWpDYmR2bFFRUU1qVWJSd3duREF5MTNfdVpNbUs5YXF5QktqWkxhYktvY1BVZlg5Yk95OTZGZkVDaFhDSVdLTVoyU1ZuX1FsSDZWQnROUXlPbVZWYzNTNk1hZ285Q1ZxNEJUQ05TdUhORFo5ZEFlNDhReWc3bzR2aldCRzhKQzF2WHd2ci1lamhq0gGGAkFVX3lxTE1GdzRwazc5d0docERyNk44RlV3VHRxSHU5clBuWTZnMFp5RUxvVTlzX09tRlY2VTdXMUIyTmRZWnhJLXBYRDJTbGp1VF9HSk5aMk5fOG00WDU0VVY1QnNsSmVoU3dzeGhiek5UbjE0OUVrTE90RTNyUHpMWG1QbzVRZlEySnUxQjJXUE9Bcm96MVNfLXU2QVlRNno3N195ZEpXNTZRNk5HOGVfUngxNERTZDJuYTdVcUlxajUtR3QyRS1JYzJCNnZuUC1OSDB6c1JJUjRyUmNVX0RqZ1dCT3BiXzdUaFFtekZUV3ZLdDdkOGZiSTJNMXdmYjZQZG9vbUpUaHpNYVE?oc=5",
@@ -6558,13 +6565,6 @@
    "titre": "DBCA Signs Definitive Merger Agreement With 6K - GuruFocus",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYmdCOU1kRFB6blpTcUF6a3E2TVlQUlgwSFJ2ZmRtWk82alNlNEthcFRMTVRnTFE4ZEN0ay1rRW5NZG1VZWpfOWFybXdNcVVTYlhWajVRWWp0U0NlVkNGS2YzN0RNenJldVVLalIwak1sQnAyYk9neTNnM2M4QTFvT1EwUnNVT0V2bDNKQXFR?oc=5",
    "date": "Fri, 18 Dec 2026 00:11:18 GMT",
-   "vu_le": "2026-12-18T14:40:40.416585+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "CVS Health (CVS) Names Omnicare Interim Chief, Is The Stock Still A Bargain? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZkpJRGFyQWVuVjRaeFRIMDkyZ21ib0ZUUmNsTTFLNlhNbVFZYjF6ZjRibjl5UlVCdUxZeTBSWVZqaGstQUFfR3dOSlp1blY4ekd2RTU1NWx3R3g3SnNLdF9wUE85QktPTG1iSkg2TFpOWXhxc0lmQmtIYklpcjBHam5hSGptblFGdlFSNzBKNWQ0UjFJYWNndGFxN1lMU3JTYUVlaGdVak9zTmtFRDlacWtfTldqUEZIdUZ6TlFOQ3l3RnNsY1I40gHMAUFVX3lxTFBDQzdka3RJUWZwRlVUTWNzdkllTzhkTENERUxoT3JZUER4WU1wWDIweDd2a2RqMm94RTQ0d0JpXzF4ZkM3ODlIcG0zQzlxTXdrYXlCSW1BSU5lTGNLb2NiaUw4TnoxZlBIallaMWU1OHZscGdyVVpTbHBUUUtVMWhJWHJVNTJfN3ZvMGY4dXNURVlPaDVCckpHYXFYc256bV9uaXV2OHphNlJRa3U5aUJ5TVVCdFlUWjctWndUNThVN2haVE5rdGx2QVAtbw?oc=5",
-   "date": "Fri, 18 Dec 2026 14:12:31 GMT",
    "vu_le": "2026-12-18T14:40:40.416585+00:00"
   }
  ],
