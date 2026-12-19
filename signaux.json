@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T01:30:40.891862+00:00",
+ "mis_a_jour": "2026-12-19T01:40:54.658249+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43823.02,
+   "prix": 44174.67,
    "devise": "EUR",
-   "jour_pct": 2.29,
-   "mois_pct": -23.68,
-   "volume": 21.31665868,
-   "volume_relatif": 0.08,
+   "jour_pct": 3.11,
+   "mois_pct": -23.07,
+   "volume": 23.20649416,
+   "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Can the S&P 500 rally while most stocks fall? The math behind a chip-led surge - CEO Economy",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORElENWVKbFVDYUU3ZU5VMm8yczE2enQ4UGhmV1lub3laZEFhdUdjbmVqYWdYVHM1T3Z3ejQ1V2N5ZS1rTHJpOWhFWlMxc1NQOUhqOUxBT1pSckUzc0RObGZhUUpuS0xnRDU4VVBYeWJmV0ptTE9fdGFhaHhxc1h5VUJR?oc=5",
+   "date": "Sat, 19 Dec 2026 01:32:23 GMT",
+   "vu_le": "2026-12-19T01:40:54.658249+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Security group Verisure in talks with CVC over takeover approach - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcF9MLTZRUThHclViNjJHeHNBTnczdjBleFhBRnNueElyUjJOa2JjdVcybml4aFpPcEE3NW9fVVFuX3NyUmR3Q2RxXzV1cmM3T0QzaUgxMzQ2a01EZktDTlBFc1pVXzluMTZLbTNkOWF0VHBXVDkzSVNUcE52RmthQm5FV1ZPRXYxRDNoX20tR0VHRTF4SDJKWDFnb2x3d2o2cUVCdHNXWTdtc1I3UjJj?oc=5",
+   "date": "Fri, 18 Dec 2026 19:11:10 GMT",
+   "vu_le": "2026-12-19T01:40:54.658249+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Merger Termination Clauses, Conditions Precedent, And Breakup Fees In The Collapsed Sony And Zee Deal - Legal 500",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZWtPZUU1aFhZby1PbjBkRFBwM1gxdDJZbmlmalROeTlYLUQycW1QcGNhbVlyOFk3QTljcTgxVjNyQkhkMVdxZzI4MlhEMGpSWjI1cXJPcDZCckR6cHBkNjUwYXZsb0xVa2dQUG5JRzVpZVlqR3BwXzhodmtLdVg5MW5tSGJEWHFIbmVNdjRpRUNWeDYxdTFTTnRGdkhKX21HRVNpa1hBYVpqbm9IQzV6eW1Bd1l5SXFFVVZJUzRtRTRYUUxqTGQtQTFzVHBMOTRMeDl2MnFvWHk2ZzVES0N0dU1obzVXT0xlVWMxbExTd0xxNXJiRTdwSEdFamY?oc=5",
+   "date": "Fri, 18 Dec 2026 16:31:14 GMT",
+   "vu_le": "2026-12-19T01:40:54.658249+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Texas Heritage National Bank to Acquire First Capital Bank in Community Banking Deal - FF News",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWGI2dmJSQ2pfSGh0OXpqT3JaTnNUQkxweFJRZHRDb3R1a0lNb0VZZmJPclhRX3VZN2dITDBPNTR6X0RHZDg1U2dnY0hkMXpGeWxCYWE3YnlQUXZ2TVpFVTFtWkZjZXU3RFE3NUhDVFBxRzBQYUt4ZWVwUHF2M1pRMHMwckg2UXk2UVhjU1lIdXF6UlhTb1BJck5vNzE2RnlXT3I5Y3hkSkl5N2VaVHBfZjdlSQ?oc=5",
+   "date": "Fri, 18 Dec 2026 15:46:45 GMT",
+   "vu_le": "2026-12-19T01:40:54.658249+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Power Upp Holdings Announces All-Cash Acquisition of West Texas Site to Power AI Data Centers - www.marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY2oyQ2xoanQ3Q1N0ZHUyb2hSZWJtcnhxS3djaGEtUEFwT21NaGZsUmlXMUNrUXU0dmZNNGZMMGk1UFZHY1JTSlJhcHh3SlFJQ2dyMU12MVhNcG1LNUlkb2NNQVdyc19OQS1nNy1DTE5rWm9Na1VwSno4RjRkUUpIelpfbkNtZGJWaU5SeEtlRWZtSU5IVUIwN1ZtVmE4S3BBRUVxa0Jtc1dNMGQ1dW5ERmxNaXVHSkl6dm84QkFJSHNEZW1HTk9yLWpBVFozV25DME5NVXZzQ1NVdXZwY3FJ?oc=5",
+   "date": "Fri, 18 Dec 2026 12:31:04 GMT",
+   "vu_le": "2026-12-19T01:40:54.658249+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "D. Boral Acquisition I Strikes $550 Million SPAC Deal to Take Advanced Materials Company 6K Public - marketscreener.com",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWWs2bG12RXJqc3VtZ0VuRFdEZkpIalNoMlgzUmQ3S1VVSWI3V2JudlpkdnFjclg4c1VtWllXU1p5R25tVlY0YlNyeWFoOGpZTGthU1NOWWpBQzEtejZGS2hQWDg4SG5TVkozZGNvVEN2ZkpIOWNVY3JTM0ZYaTZER183S04tR0FuUThRS2tDUTJJSHZaeHg0SFZYMHVGS1VudlZYNkRBQVlZcHZ1WXl3dHZBQW1fai1jaHpaVTl0RXB6ZTBBSjdYeFJhZmN0NnMwWmJTa2E0U2I1bDN6dXVfRTlZSQ?oc=5",
+   "date": "Fri, 18 Dec 2026 09:37:32 GMT",
+   "vu_le": "2026-12-19T01:40:54.658249+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Craft Emerging Market Fund acquires 3.55% stake in Pashupati Cotspin - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQzhwSHVpNFdvdXN6enAxc3ZtUWJsYWstcDk1NUpaUnRIZEM4REVRR1NVc3lIOXVQSkJfUG1VakpIXzUydENWZUhpWFR2ZFpuS0RzS0tiNVc2MVUzZ1JLQzBpLUF4T1hrenpuYlp1Tl9ObEs4T0E5S2xRQ0JjWFh6YjNEUFJQRjFWUUU0QWx5NkZvZy1RTU0yR3RaWF9iQXRLdXBjWmJiRmJIV0l4SlVlVkc0SVVxZDhO?oc=5",
+   "date": "Fri, 18 Dec 2026 02:31:00 GMT",
+   "vu_le": "2026-12-19T01:40:54.658249+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Large-Cap Segment Edges Higher as Defensive and Cyclical Stocks Diverge - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQ2VTZVppdkhHMnRYRGtuZlZURnZtT2hwTkZjYVZ3cU1rWFNiTnhWSndaYktHX0IzbjFBUkZKRkREdWRLS29VdWRXTXZhNmo0RnRGRkMtRmI0c1l5cmpxeE9fZjAtOTU0X1Z1Yk9JT2JQY2Yyb19JRWQ3UWdRb2N4VS11NjNXWWtXcjFJM3lZYmFnS3BNdlZ3S0poZG5LOGVzY2lxRUJJZ0pyblVaNnROSkF3NWgyVXVlSFlRTDBVLWRaeWZJVDgwLXVB?oc=5",
+   "date": "Fri, 18 Dec 2026 08:30:07 GMT",
+   "vu_le": "2026-12-19T01:40:54.658249+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "US AI chip restrictions cloud SE Asian optical cable outlook - CRU Group",
@@ -6510,63 +6566,11 @@
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY3lXMGJLVTJMWGhBb05ubHV0ZEdoRUh3b1VHM2I2VGk5dkZTNzVNemxSYno5UW1PV2hRWE9BUEFObmFLbUdJeDZqQWhNS1NFZm9HNjNlR2xXaFk5bkJVM0pydEM4eVhjZVE1M1NubFdaSF9VUWJqcWxxRTJ1SXVDS3VSbEpsa1BJRzBJVHJfWko4VFZqSmNqSi1Ublgza1FnVDdGX3Fn?oc=5",
    "date": "Fri, 18 Dec 2026 11:30:00 GMT",
    "vu_le": "2026-12-18T14:10:40.063124+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Micron Q1 revenue surges 366%, while margins strengthen - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQktDR0ZKYnZxd29wSlMyWElfaUhJRWk3UDYtb3JrVHpVNTZnZWtZODRyVnM4Y1ZsSWhoR190YmxRRHJyM1QxaFZfaWlYdm1zZmhmUFpVMS01U2gtOHRKOEQ0dXVLUlk0UGN1blJFTUJSbm44a2xWU1l5OUhJZ18yT0ZLMXVFZlVjOVIwWHlXdThCRklYT2c?oc=5",
-   "date": "Thu, 17 Dec 2026 21:37:26 GMT",
-   "vu_le": "2026-12-18T14:10:40.063124+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "S&P 500 Sector Outlook 2027: Stay Defensive In Staples And Health Care, Sell Energy - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOREdxX2FZOG8td00wZHEwaDdHbGRZRlN2bnFManNHVGppQkZFb3laLWJYNFRQeTRleVdrbkswRE92LUlVOVZlM1lxbVVheVJrSWtMc001ZlZBekg0ejVOWnZNaTNFSzNpQnlFWkRPX3VtUHAxRllYUzl5T201bmdGbThqWllwRXRYc2JrczRyMkQwUnliM2lidXYtN3ZSelc1QTI5S054OXJNbkRQamctS3RSbGJpQXp6X3dv?oc=5",
-   "date": "Fri, 18 Dec 2026 13:45:02 GMT",
-   "vu_le": "2026-12-18T14:10:40.063124+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 18, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVZ6X3hIQlBaQUxodDhieEtvQV80MVYtUjl6LU9DVUUya1JPTWhsZ0RjcjlraUJmUUFzUk9mOHo4bWhObU1SUDhCQnNHcGRtcnNWdlI3czhPOTBIek1FOUhiZUF5NWxEWm53Y05OaVBabGJaS0JwbENRbjVSYlhqbVRJZEt6U2V1LWFPRXVKNlZ3WUNjMkt2TU9lY2VXdGtwdWZ5Y2dObERuSGF1cmtn?oc=5",
-   "date": "Fri, 18 Dec 2026 14:03:14 GMT",
-   "vu_le": "2026-12-18T14:10:40.063124+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic, Colruyt et BCE… Ce qu’il ne fallait pas rater cette semaine sur les marchés - L'Echo",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQzdaMFo0YTkzQTNERVFhdE1NbnBsNXpqVXhzbU1UN244MmU0d3A1dHBLalZBQkR0RnVVbnNYTXN4U0xRNXpSRDIzbklEcVNBbXM5clMyVDBqX0UxUVQ4NXlFX2VBSmg1RmJCU2RlSkVlbEFldVF3NzlPaTVVNEpRMjAyQmRsa3FxYjlyYlRRMlRMV2s5UW1UdEliV1VwMWR5bmZpY0JUdG5oNkpNdmVFR1p0bklRQWtTUkJFNmdYcGVEdGd6RnJNSnlWWWlwY0tBbjlBY1ZyUmg5amR0?oc=5",
-   "date": "Fri, 18 Dec 2026 12:34:25 GMT",
-   "vu_le": "2026-12-18T14:00:57.392892+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Biologie moléculaire : Anthropic offre jusqu’à 100 millions de dollars pour passer ses conjectures d’IA à la paillasse - Enerzine",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0tSWtncmNWSkJ2bDRoSXA2d0IzZmpFUmFXa1RlbVlVR05aUDBOc2VtYmt2Wlo5aHZ0emRXdmt5MFRVY1hhNXdCUWNrTDBBYXpfNlMwVnZYLWxNck04WXFHRk1vMWJHQlRIUE92aUdFWUlpN3ViT1JKWVFKenhQZw?oc=5",
-   "date": "Fri, 18 Dec 2026 13:50:00 GMT",
-   "vu_le": "2026-12-18T14:00:57.392892+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE relève ses taux et prévoit une inflation de 3,1 % en 2027 - Experts du Patrimoine",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTdLaVJzQmJETlhlMHZkczAxN0tvSFNCMGV6blIyRFlQZ0VKQkVHWlJRVERWYWhEWTc3a0dEb1J5Zk1SWTEyZ0luUDFzYVQ3RzFDV2tDMmdKMHJ6Nlh1TEliVHdHb0JIU3drTS1hX3RrdFp0TjgyM0F6eC01OEgxbzk0eEFXLXN6QldxSnBlNzhZQUFyTEZoN2ZCSWRqODdi?oc=5",
-   "date": "Fri, 18 Dec 2026 13:57:28 GMT",
-   "vu_le": "2026-12-18T14:00:57.392892+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Not Nvidia. Not Alphabet. This Is the AI Stock I'd Buy With $5,000 Before 2027. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQVI1b015Q1hRdXNvVC1ad2VRSE83dWJfVlJNQzdXZC1qUWhZbDdDd2wzbUFEZmtuN3FWUEIwcTMtRmtRelVxeTFTTS1IRDZfdU1xRXlBR09RSm9EZG0tWW92cG1SaU41TlAzQjdrd1FuYUF0MGpfMmE3b3ZiRkhSUl9CbGxOLUZWQy00b0JlWlFRSEdVSWc?oc=5",
-   "date": "Fri, 18 Dec 2026 09:26:01 GMT",
-   "vu_le": "2026-12-18T14:00:57.392892+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "USD1 Supply Falls 50% in Two Months as Justin Sun Issues Grim Warning to Holders - CoinCodex",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNDNLN3pPYWxlbUFvWEpVU2p4cnFwb1pya1F6RFRfYkVEUEdKWWZnUTUteXN3dk5jb2NrLVVGUy1PSm1GTmVwWXVuUzNNYlhoUjFoM2NjMnJORVFvNlhEd2lRWWw3aEtJTHIzbXBsekdkZGRMdER1ZHJFQ0JDNEd1cVVLd0tPMi0xVEhkTmJycmQ2ZUpkYnZBLVZ3ck1VNFpCTzNOcjY1a3RteG1YbFkxeWk1V2UwVUE?oc=5",
-   "date": "Fri, 18 Dec 2026 11:41:00 GMT",
-   "vu_le": "2026-12-18T14:00:57.392892+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
