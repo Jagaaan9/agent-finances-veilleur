@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T23:20:40.373101+00:00",
+ "mis_a_jour": "2026-12-19T23:29:41.803823+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44104.11,
+   "prix": 44140.56,
    "devise": "EUR",
-   "jour_pct": 2.94,
-   "mois_pct": -23.19,
-   "volume": 93.22945541,
+   "jour_pct": 3.03,
+   "mois_pct": -23.13,
+   "volume": 93.91256841,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Cigna (CI) Stock Looks Undervalued Despite Pressure On Earnings - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUQwMmhnT1p3ci0xOHd6V0NEYWhBUDBfM21ueHBnNjNCVjF5OWVjS19SZmQ4MlVfdDlEUXc1TFozMlhvdUtKVHh1Y3JDeVRKLW8wWHlFdVBEclBVWU9kTDc3c3pwYmVaeGNRRjEwRFk0dk1LWjhWaGV4cWJFRF9RaF9EMUFmM2xhOUpQd3pMY1NpcS1UbEc5YU9OZVE4MHlLTUZKbHBUM2VtMXFnNU1vblEzWEVfWnFEY1VRQ2R2RVc0cGJ2TkNR0gHMAUFVX3lxTE1oUGpUNFdWMDhram01czNpRlpPWW5nWC01WklrU1R0MHBDZDFOZGFodFZLRGxlTWEzbmpybDNNSG1qZGJac0sxQjJfeUJfbEZjT1U3TGpCdzM4d2FjWDNZZ2RnN2JVZUJPS2hKMHRueURKMkhXX3Z1Ui1lWnBNRVpJZmNEZVR0c2lkUnQwZlVESXZVMEcxeEV2bW5pNnM3ZmNlakJGUTl5dTdJWGV3endaZDhmaVByUlIyTXV2aFdSTmtLdWFMTUpDVHVHdQ?oc=5",
+   "date": "Sat, 19 Dec 2026 23:08:41 GMT",
+   "vu_le": "2026-12-19T23:29:41.803823+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Moderna stock jumps 670% in 2026: What drove the rally and what lies ahead in 2027? - Invezz",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXhaQllJWUktcnFJNG5HeFRtc1hGMmNLSElhcm9OakdmQkhjR3hONFF4bEhXVzZuUWVyaFdua0kwS0xGcUJJSWtYOVRIbTFxVlQ5cVpaNk1GUW1OYWZMX1NyVE0xZDZ3MHctYm5OZmVSTjR3V0duTE9oVnZZM3V4cGgzLU16YmVDbmlFRXQwVm1BUUxGeVZWYXpfSWIzN1hyUE1DWWl5RGk3LWdVWUhvOXVvbFdVSFUxQnEzY1E3VHh5NHJF?oc=5",
+   "date": "Sat, 19 Dec 2026 11:44:52 GMT",
+   "vu_le": "2026-12-19T23:29:41.803823+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYVBUaGtiVmxWcGdzRGlaMkRGLW5uWjYxcEY5RmhKZHQxQ1EtMnVoSUdzeW1IZnNwMVl0Ym96MVpVcXBNbkpzdUhmTEpRT2pJZHJmbnBFQk1rc3dGeV82cmVXbXI1UHdTLWhVZ19hcUdDczlPNW1rNEVPeWY1cHZJVF9tckppemJrVE93ZnFJT3lLdm9NLU5fclF0ejdEbzVHRHE4S2dnbUxqWUVDNUFDZ0ZKaUtQcjB0ZVZJRzVBTkY4VEpQOE9FdkFVdVhjZDFMc1laU05R?oc=5",
+   "date": "Sat, 19 Dec 2026 23:19:00 GMT",
+   "vu_le": "2026-12-19T23:29:41.803823+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "CNBC: Anthropic shares rise 12.8%, market capitalization surpasses $2.07 trillion before entering the Nasdaq-100. - Vietnam.vn",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUWdkN1hjNlVocFE1TV9yLWRPSDNkSXY3ekFOZkkyM3dCdEtGNktUcnBvazdpTDQwc0g2eEpMOWt5aHZBbXZ3TVVrNVo0Zk9kV3gtMUx6NE01QjI1TlhlNXBkcTVLeWJjOUl4TXV1R1c0NWhPR1ZKRDctNFFiMHYyQmw4RWpWeFV2S1pLbEJURkMtYllaS0tUZl9EZ3VoOU55dWNyYW81U1R6RzA?oc=5",
    "date": "Fri, 18 Dec 2026 13:53:55 GMT",
    "vu_le": "2026-12-19T11:10:39.003809+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "US Rocket Launch Shortfall May Reach 47 in 2027; Morgan Stanley Bullish on Four Space Tech Stocks Including SpaceX and Rocket Lab - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ09KR096eTBsWC1uR2VCM3dhakVzVk50WEw5NFkyWEtneHVBYkRVZ2IzN1dSUm5XbGFqVUFEdFR6ZXBJTTU2ZzV4SG5KdDRiNlFuQkxQc1ZMOWVlRjlvRUdtQVdmNnVacFNjXzU3Qk9DQV9hMDdqOE5pS1dWMFBBcWxTZE5rdWhxMURkcnN6MlR6TF9UU0dOX0QwUUNOUm5vQkJFMzkyLVJrc0JqcXdsa1dvNEQyVzdOUU9samV3?oc=5",
-   "date": "Fri, 18 Dec 2026 14:06:38 GMT",
-   "vu_le": "2026-12-19T11:10:39.003809+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMUNmcDI0eVU4WU5od2FhaHVjVzJZSVhodGRwUWhraEsydnR1S0lrbTI5bThqaVRzZHEycmZ5NXAwR05tZ2t4TFZQQURCT1lMZGNrVzROWWRrYlJMNndHVmlWVTBua3ZRQkIxTmotRFZqQVJLcW1JZU04ci1TamRYTS1uQ0RuTDZWNmNUWWR0OURnSFNPaS1rSU5XcmFNQ3h6M3Bhd2tZbDROdDJyRFE?oc=5",
-   "date": "Sat, 19 Dec 2026 11:00:02 GMT",
-   "vu_le": "2026-12-19T11:10:39.003809+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Micron has been caught between Washington and Beijing since 2018 - qz.com",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEtjak9BY3p2YzRVUnltRE03dDFibi1hX0V2cDV0TTlaSG1DUGhpeC0weUh5R0hsRVNUZkdjaWdMZ0VlWXhyMDVFOXVXdEdNbkFtMjNoNzZaS3dYQUU4d0d6aXZEWFU4R3dRTmJVVjZFUVRSSGxaNmMzY0JsZmgzaXZrOXJXOXRlb3c?oc=5",
-   "date": "Fri, 18 Dec 2026 16:36:40 GMT",
-   "vu_le": "2026-12-19T11:00:40.698809+00:00"
   }
  ],
  "erreurs": []
