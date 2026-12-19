@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43987.67 EUR, jour 2.67 %, mois -23.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44059.16 EUR, jour 2.84 %, mois -23.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -211,7 +211,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN Japon : plus fortes baisses :
 - Symbio Pharmaceuticals Limited (TSE:4582, secteur Health Technology) jour -35.21 %, mois 26.03 %, prix 92 JPY, capi 18198434509, PER None, volume x0.78 la normale
-- GNI Group Ltd. (TSE:2160, secteur Health Technology) jour -18.57 %, mois -4.91 %, prix 2188 JPY, capi 176977896248, PER None, volume x3.29 la normale
+- GNI Group Ltd. (TSE:2160, secteur Health Technology) jour -18.57 %, mois -4.91 %, prix 2188 JPY, capi 177009938034, PER None, volume x3.29 la normale
 - Skymark Airlines Inc. (TSE:9204, secteur Transportation) jour -15.19 %, mois 1.2 %, prix 508 JPY, capi 35310689426, PER 10.9, volume x3.99 la normale
 - D.Western Therapeutics Institute, Inc. (TSE:4576, secteur Health Technology) jour -13.56 %, mois 8.51 %, prix 51 JPY, capi 4129416626, PER None, volume x3.92 la normale
 - Delta-Fly Pharma, Inc. (TSE:4598, secteur Health Technology) jour -11.76 %, mois 84.21 %, prix 105 JPY, capi 2719721567, PER None, volume x0.55 la normale
@@ -259,7 +259,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN Inde : volumes anormaux :
 - Krsnaa Diagnostics Limited (NSE:KRSNAA, secteur Health Services) jour 15.39 %, mois 16.5 %, prix 584.85 INR, capi 16417211648, PER 19.5, volume x298.54 la normale
-- Amagi Media Labs Limited (BSE:AMAGI, secteur Technology Services) jour -1.35 %, mois -4.79 %, prix 535.15 INR, capi 120788300476, PER 65.9, volume x227.14 la normale
+- Amagi Media Labs Limited (BSE:AMAGI, secteur Technology Services) jour -1.35 %, mois -4.79 %, prix 535.15 INR, capi 120874771347, PER 65.9, volume x227.14 la normale
 - Jaro Institute of Technology Management and Research Limited (NSE:JARO, secteur Technology Services) jour 10.0 %, mois 9.06 %, prix 420.9 INR, capi 8518861949, PER 15.9, volume x224.88 la normale
 - Five-Star Business Finance Limited (BSE:FIVESTAR, secteur Finance) jour -2.96 %, mois -20.61 %, prix 344.35 INR, capi 104758191144, PER 9.1, volume x149.66 la normale
 - Rallis India Limited (BSE:RALLIS, secteur Process Industries) jour -0.14 %, mois -6.83 %, prix 177.95 INR, capi 34654355129, PER 17.6, volume x148.52 la normale
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3436826538995.5156, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3427050451536.7915, PER 14.7, volume x1.79 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1799082422579, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 1032907009662.7184, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916098043.3633, PER 12.8, volume x1.52 la normale
@@ -472,4 +472,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Crypto] What Bitcoin's Recent Price Swings Show About How the Market Is Built - San Angelo Standard Times
 - [Crypto] SOL price on Dec 18, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] US stocks are drifting higher a day after Wall Street's euphoric rally - The Sun Chronicle
-- [Chine et Asie] Year-End Review | Hong Kong Stocks' Top 10 Gainers Revealed! New Issues Dominate the List, with Sugon Technology Soaring Nearly 13-Fold to Become the Strongest "King of Speculation"; AI-Era Earnings Stocks Attract Capital, Lenovo and GenScript Dou - 富途
+- [Chine et Asie] Year-End Review | Hong Kong Stocks' Top 10 Gainers Revealed! New Issues Dominate the List, with Sugon Technology Soaring Nearly 13-Fold to Become the Strongest "King of Speculation"; AI-Era Earnings Stocks Attract Capital, Lenovo and GenScript Dou - 富

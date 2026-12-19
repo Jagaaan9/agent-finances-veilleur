@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T06:30:40.979224+00:00",
+ "mis_a_jour": "2026-12-19T06:40:38.975359+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43987.67,
+   "prix": 44059.16,
    "devise": "EUR",
-   "jour_pct": 2.67,
-   "mois_pct": -23.4,
-   "volume": 34.55445416,
+   "jour_pct": 2.84,
+   "mois_pct": -23.27,
+   "volume": 34.70125077,
    "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
@@ -2511,7 +2511,7 @@
     "mois_pct": -4.91,
     "volume": 20197700,
     "volume_relatif": 3.29,
-    "capitalisation": 176977896248,
+    "capitalisation": 177009938034,
     "per": null,
     "bourse": "TSE",
     "secteur": "Health Technology"
@@ -3079,7 +3079,7 @@
     "mois_pct": -4.79,
     "volume": 2173226,
     "volume_relatif": 227.14,
-    "capitalisation": 120788300476,
+    "capitalisation": 120874771347,
     "per": 65.9,
     "bourse": "BSE",
     "secteur": "Technology Services"
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
