@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T16:50:41.517183+00:00",
+ "mis_a_jour": "2026-12-19T17:00:41.446190+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44252.42,
+   "prix": 44219.49,
    "devise": "EUR",
-   "jour_pct": 3.29,
-   "mois_pct": -22.94,
-   "volume": 72.82104834,
+   "jour_pct": 3.21,
+   "mois_pct": -22.99,
+   "volume": 73.05465826,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Les actions d’Anthropic bondissent de 12 %, portant sa capitalisation boursière au-dessus de 2 000 milliards de dollars. - news.lavx.hu",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQVd3VVlPLUNoVXNfWlM4SmgzTEJVLThhV2VvWE9fUUZnRG5oLWVyakdtTHRDeW80UDFMcTBIcS1HVkNjZkIxU2ExdWlBbUdCbEw1UDR4Q1FIMWQyTlloQUhjbkhLTGd5ZlZfczA4TnRvV1ZqZ2JQeHdOLVdUbUlDaFN3dThTb0RONHJnbURJYm9ReEFCUS1iT3pzNXpON05ITi1kdlFRQU1ZZnhIcXAwb0VsVE05TThzRDNkelFic0ExbUZkNE1hVDZURWxmYnl1dlM4enRDaHMybkpYTkZ5VGRn?oc=5",
+   "date": "Fri, 18 Dec 2026 22:15:40 GMT",
+   "vu_le": "2026-12-19T17:00:41.446190+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6clZHLUlSclJYak9MUW5vVUNROVg4WmN1Z3BOaTJMY0ZXX2xsUWRKMVhwUjJ5d1FPWGtCNVNCaWVsQXlKRFJiaTBUUzhwd2RBZlkwYg?oc=5",
+   "date": "Sat, 19 Dec 2026 11:48:26 GMT",
+   "vu_le": "2026-12-19T17:00:41.446190+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC40 : De mieux en mieux - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUE8weFFfSkRRS2l1c01zTUQ3UVRTdGNNZEg4cFR4c3dOYlVaVkVxYkRkNGdXNnUzQTBTOFNJQW5TeDFFMUxvMjgySzRkWmlBSFEwdkg5bkNIamJZQWtsS0F4NHZDRUp1MWRMMUY1emJLTy1YcWJlNkdYcDlIZkxUc3hHTUF4enZicTRVMk9hWnh6MVFhYm85OUFCc3psTU1HZ012cHRKUXZjM1F3Q2xMRmRNeS1ON09WeTRYZDZQT0l0N1hOVk1OTg?oc=5",
+   "date": "Sat, 19 Dec 2026 03:28:39 GMT",
+   "vu_le": "2026-12-19T17:00:41.446190+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "CAC 40, Orange, Air France-KLM, Dassault Aviation… les actions en Bourse au programme de Momentum - Capital.fr",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ3lhR2NEUkJoQnoxWVRRakNUbjdvSUM3WGRfUlE4aEE3YWZlMHdqUnBkM0RkZXlYb291MGpZdUkxU2I2UExpY3d6OGxoYXZPNWFHMDhLOE96M1lZeU56cFJKY2N3cHRqUE5rc2JhSFp2dklBSUctMEJud1NEWEZCakdvTVJYbXpOU0dSTXZfc05nWXd5Y0NSbFZKVkZHcGxOWWR5RzZBRjVJN2l5MUZ2WHJEZW5jWTNRTl9NY3hGeW1VcUxRNV9oUzlhOGJyYW9iUlpINzlLdF8wNEhw?oc=5",
+   "date": "Sat, 19 Dec 2026 07:30:00 GMT",
+   "vu_le": "2026-12-19T17:00:41.446190+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "LVMH Moët Hennessy Louis Vuitton Société Européenne (ENXTPA:MC) Faces Arnault Control Reshuffle - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPb3kyWVR2VkJnSHFlVDh2YkpCSkk1Vi1SVjZDcTROb0ZIRUtFYU5CVzRPd19yS0R3bVlydlBpWWFvMTNGMGZqMEFnanhySkhRcnlEcnNxVUtET0ZYdWIyMkduUS1YeTkxWS1DX0JXS3V2Z1NjamVvcmJCeG4ybzFRTFEyS3VubmRia0lKbF9jSTJjb0xnMTNXQnhwOER5eVJVY2hUOUVyNUxVa1E5ZTAtdTBycU4xN0ZqY2VvMkJUeW41em4tRE1LLUpkdGpIaWdYTHdjRUxvb2hqV0dqTHJiX3g1dmtVM2FGSUZpWDNkaEIyWk5DZkFiVDNYeTVtc1p1Y0FIWmNUVVlHMThrT2VkTtIBlgJBVV95cUxQSV9hM21pcUlOMGlfOTJpM3dSdDBvMG11eUdSNXo2SERuQ08xYkg4UVdoaU5Uc1RrLTRXdEpKNWZHUFpBVmd2U3dld2dpZ1BJcDk1MnBtU2piSlZFODFOSzEycHh3QnZvVkxXZHlRMlRmWURsRFV2QVQ5OGljT21ZSXJFb3NCQUx4ZUFwLTlKNnVPRHptVHNoV0RuUWtRLXVlM0stdzQwY1ZrNG9yeXVlMUdUd1U1V3poSnhINUNkZVFmTmtXWU5GeWFEMEFoejRjWFk3UC1sZS1rWUtfQU82cHVCR2lTOUNoNHFrNWM2TGI1VHo4SHdXcHB4NUFBc290UGY4cXJjR29FejB0aFhlM2JtQjYtZw?oc=5",
+   "date": "Sat, 19 Dec 2026 16:11:52 GMT",
+   "vu_le": "2026-12-19T17:00:41.446190+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Procter & Gamble CFO Says “You Win From the Top” After Years of Chasing Low-Income Shoppers. A $15 Billion Opportunity Awaits - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZnRsQlRtQ2h5Z3FKTEc1VlJTVE9YWF80T25HNUYzOVlFNVZMNGFHSWJTdHlZbzJORGhtYkJ4d1dRdWpQcUFZOWFhNUh2S0JWUjlPdVJ3amZFYm8xdlNTNWNaTWlGU1JXNE9JN3hZUk91VjFrWldXcmJ2TlF0TVg5VFd1alAxYXdrQXBMRHVfanBRSHN6UGR6cUlQMjNLOVlzQ3FqNE8xYkQydld2cEZ1TEFYUllCLURVbEgyWEI4UjRfZlNCOHdHZjB3Yl9ieFJrSEtFNWxzdEgyOTdZMGdXbmE1dDNMN1JSN3BxcDhqWldGSUM5YVE?oc=5",
+   "date": "Sat, 19 Dec 2026 16:50:00 GMT",
+   "vu_le": "2026-12-19T17:00:41.446190+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeWZvdHpaSno5M1lXNEVERHAwdFZWSjl3eERQNEpiMy1lWkNWX0tOaVhBa0dYRzRya2hkdDNPVXhyT25xazNYMkxteElBV0Njb1hsb3R2YjNfR3R4UWoxMXRIZUxueVlDVTdqU2lzbS1rNWFCN2FVZUJMZ2N0QkZqS3QtZ0hZODY2blMxZnZVblI1VEloeHNXUE9zRDAtdXhEZ2ZTSU9ockF0S0U4dWViNFlFTmxvVU1nYk5iS2JfMGxrTWg4d19sdnV0aW8zNnNnVlpYZVFNcE13MGtoTllaX1BMeG9NN2c?oc=5",
    "date": "Sat, 19 Dec 2026 00:56:46 GMT",
    "vu_le": "2026-12-19T01:10:40.935214+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 18, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb19HUjgyaXdSVENkWVAyMmk2enRiaUQwQi1sQ2laM3ZleFRtYTF6T0c5czBEX3pjbXNTOU5JcjQ1anZ4U2NKOFRoQU9FOVRyZXVMNDd5VV9QSXR4VXpLN1pSc0ZHRGZwMjZoN1NaWENhVXRFLW5jTkw4c21HYXBONEsxUExyWXdwVWFUWUZJRVJzR1VaaUxYc0xpa2NFc3J2aFlpMUxJYWlBYWhXN1E?oc=5",
-   "date": "Sat, 19 Dec 2026 01:08:54 GMT",
-   "vu_le": "2026-12-19T01:10:40.935214+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's stock soared 13% in a single day. Its market capitalization exceeded $2 trillion for the first time. - Oninvest",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUVUzQ01ZOUlGQ0hYNmdldm5Wdk5DS2ZybEpwOUEzaklsSlE1elZCSVBZZXpNeGZCaFJGekRGcWFoTVVaQ29xMVAwRzM1cEFULXlMbGZJYnRVajNlamJEWk9iY0k5azB3WFludWprUFE1djRVbXVVcmh2LS1RLVNEdXdQWF9rWmVxeVBCTFRmd0trcmhJUF8tei1UYzQ3T0NROHV1TlI2M0J6eW1KS2VhdUo1NTU0MndQeVJDNnU5LWludEdiS0U2cGxNbERFZi1fVWZ4ak4yMA?oc=5",
-   "date": "Fri, 18 Dec 2026 23:10:33 GMT",
-   "vu_le": "2026-12-19T01:00:40.442980+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yelBQSjVyWUQ4akcwX05xdmJGM2RBWlMySTEzRGsxWlQzSEJuOFdRNm5MMDlhZE5GVGZuYWU4OEFGS2Ixa0FCeEJJU2owRTduVlE?oc=5",
-   "date": "Fri, 18 Dec 2026 23:55:31 GMT",
-   "vu_le": "2026-12-19T01:00:40.442980+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "STMICROELECTRONICS Cours Action STMPA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50aEdVR1RKdDMyaW5mbzVJUlVoSWhzU0d2VUZCZHZkRjdjVlVzQkptT0FVdkp4MVFwUzNwSXFMRS1SNThZSXFkTkxtVDRISkV0Tkh3Ng?oc=5",
-   "date": "Fri, 18 Dec 2026 23:37:41 GMT",
-   "vu_le": "2026-12-19T01:00:40.442980+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic franchit pour la première fois la barre des 2000 milliards de dollars de capitalisation boursière - Le Figaro",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdlJjZEpselllMHNmTlN2QUVoM0V4Tmc1TjZoM1ZVQXZWeEp4NlNnZDdEMGlQY1pkYnE4aTJiRkQtclgxTERoc3B1ei1TSUhoUDQxMW5JZUpUMHY2TFJPSjhOZlhnODdsRHdTQWUyQmdXUGlqVzUxMGQ4eFFnZHJLbDRHeS1SVC1aSDRMRjJxRGNZc09oWUhGYzlqV1lYMWd0a2RZTUV4bGJaNFUyclNNWktXb3F5R0hkandJYVFST1ZVdUVFNFBfUkVOdU9kVTBnaGRiVzhlT1hBeDdoRjZvbEdfS1ZDQ0cyZlF2SkVZUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 00:48:00 GMT",
-   "vu_le": "2026-12-19T00:50:38.854452+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic clôture pour la première fois au-dessus des 2.000 milliards de dollars de capitalisation boursière - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XbGpwYVAxc1ZiUkYyZ0J1bVJVN3JqQ1duOTlpZl83a1dlZXc1Zk90Ulo4OUplZ2pFNzJITFBLRVpwaHJlU1VMSnNTNWxIVndIWEhwMTJqOFY0a3k2QXRMenBB?oc=5",
-   "date": "Fri, 18 Dec 2026 16:23:00 GMT",
-   "vu_le": "2026-12-19T00:50:38.854452+00:00"
   }
  ],
  "erreurs": []
