@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T15:10:40.204837+00:00",
+ "mis_a_jour": "2026-12-19T15:20:39.054351+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44343.32,
+   "prix": 44315.99,
    "devise": "EUR",
-   "jour_pct": 3.5,
-   "mois_pct": -22.78,
-   "volume": 65.93558203,
-   "volume_relatif": 0.26,
+   "jour_pct": 3.44,
+   "mois_pct": -22.83,
+   "volume": 69.89980346,
+   "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE renonce à faire du reporting de durabilité un critère d’éligibilité de certaines garanties - Économie Matin",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZERwMFdYYnF3Q3VaRFRILVVEejY5Sl92Si1sN25DYThYWlBwbExHRFJ2aWhPQUhiNTBtYVlEbTAzOXlHeU52cWV6RnViSzU3cTlGZFgzN2hjZ3JFNExsNGNHelpMZFZCbUg3ODVRYUI2ZnRmNzlyTGdFMjBwVWFyMWRFQTFobDVieXdhTnpIRWZDVm9uRnc?oc=5",
+   "date": "Sat, 19 Dec 2026 05:52:41 GMT",
+   "vu_le": "2026-12-19T15:20:39.054351+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "John Williams de la Fed de New York déclare que la demande d'IA est susceptible de faire monter les taux. - Quartz en Français",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKY19pM3k2RHpXcU1zSnBYU0RQbUgyVHJGYzRvVng2RlNvVm9pU0hYMlF5XzVHTFEyTWlsQXRqTFhTU3owR1dMUllxT2VUWDRjdi05RlZaVHhDaFlnVk1CRDZZUXVxcnhTOUFUWFZOaGw?oc=5",
+   "date": "Fri, 18 Dec 2026 18:21:37 GMT",
+   "vu_le": "2026-12-19T15:20:39.054351+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Coal India, DLF and AIA Engineering: Inside Parag Parikh Mutual Fund's Rs 1,500 crore bet on 3 stocks - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOR0ZGcTdlaVlETWxVVFI3R2E0SzJLdWI2anc0amRnX0F0MTFWMThGdnpmTHZHMnRHbUFPOFZHRGF5emk3aWY3WGxYSEdFME5fVUtlMGFLOWRCOWVQbEEtT00wYkZ6NF9HVmMxVUJnU2VCeWZiTWNrSzJjUXRYQy1lR2hTa1FKU29YTnh2enJLMEFrRGZidE5neTZyZk45TUNvTU9Xd21JalhUc2Z5S2UzS3VTdTNyd0tGMnYyYXhqWk9PUm1zeU5JNnVYVGw0ZnoyWFJDSjBDWUxxdW45M3plYjhkRmFLUGgwT09oN1R1ZEtUMEJpcTRkSUV3bXNJVEJ40gGGAkFVX3lxTE9UU2JDOGhHZ1BSMXluZlo5ZkxJVXlwTWdFeVJrVHFsUS0xd2hCdWdmNXZkdGVlM2haVllhVUhfanA4OWdnMkJpRzIzaXZBYV90VV94QWNQQjVfNkpMc3FMcEV0M3ZpWXRLUTF4dTVVcmRrQmdXbS16Z1YxQnNJbXRXS2Vlam01WV82bWlCY0NhWGtYOWZLY25ucFdqREtHc0JKZm9pQVFZeDV1Mkw5NG9GWXhleXhFcWdyaF9fM2JRcWhGUHZDRmc4bTBuSlBZNkY5aHdndXQ3clhiSnY1RHJSRUhySVYtU29hZVJ3cWluWUo5aFN1LTlrNERwNTZ6NTVleUdrX2c?oc=5",
+   "date": "Sat, 19 Dec 2026 06:10:00 GMT",
+   "vu_le": "2026-12-19T15:20:39.054351+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5",
+   "date": "Sat, 19 Dec 2026 15:00:00 GMT",
+   "vu_le": "2026-12-19T15:20:39.054351+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin tops $47,000 as rally wipes out $313 million in bitcoin and ether shorts - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc1lLdC16VXhkT3FzZjJvRXVqd082QTJvYm5fdHJzNWlLRW12ODdXY1lzRE1iZ3JPNlNhcTJNVGJUemdyRDRkdUpzUmVuakdIWXhlYXd3dDE1LXdJWDQ5ZFpNT1RFVEVZR3V6WWF4aHF0dFUtZ1o5NG9HZ1JCVFVud29wdDJLSkZkLTVBSm9LZXJKMnVHUlRmUmZjb2FmQ1RSZEJkOG9kSQ?oc=5",
+   "date": "Sat, 19 Dec 2026 13:01:44 GMT",
+   "vu_le": "2026-12-19T15:20:39.054351+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Femmes et Bourse : pourquoi elles investissent moins que les hommes - Capital.fr",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX0E4cUg2ZXRQT1lLaUJ2NTBnS1dnYkZjNjhVUUdRTXZfS3NaTXFINk1WMXVPREo1MTFGb2ZrU1Y0Z21JVUJwRUJwZF9RcDRGVmNvR2M1cVB6bTlFVl9nclBRN3lVZDVRNVRVb1RtOGhXWXFqbVFteDFTSDA2NDhaQ040MUo4dw?oc=5",
    "date": "Fri, 18 Dec 2026 15:41:04 GMT",
    "vu_le": "2026-12-18T22:30:41.972962+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Intercontinental Exchange Completes Acquisition of MarketAxess, Creating a Premier Fixed Income Marketplace - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNllNV3ViQnNpSnMzc0NDdU5RMl9tOUo3OVVQb0dCMV9SdW5uaFdxcXZGdjNBRE1DT1p2QTRiTk5QejhjRW9RUDA5SnBqLV9ac0tsZEJMRVh0am9PdldOX0lnZU9LeFpIUFpmRjVBb0c3SG9ZdlNmb0hhdWhYQTdqLTFNZi0zYjFQS2pvVUh5R3lGMGp2am01OTZLaVRZbVpuWEozbDFUVlg3WEFMQzJMQ0c4UjBtaEtXRTFOc2dhTXpSX25pM3UxOGF3?oc=5",
-   "date": "Fri, 18 Dec 2026 13:55:38 GMT",
-   "vu_le": "2026-12-18T22:30:41.972962+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SMHI: SEACOR Marine Holdings Inc. filed SEC Form 8-K: Entry into a... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2YwUXE2Q1B4cVpBMnhuNE5BRWlzU0NjRVZnTWZtb2F1OG5XdmdZYjZOZnBVTW5zRjM1ZmtrcVhJQnVYUXBVRU9qVlBlSkdXWW8ybUxIUUdmdzRmc0xuajlxbkM4dXFfYVM1OUtNaXJuZUoycFd6cUtydHo5TkdKUzFuUGVQSVlxeHF6cnQ2NS1jcHVpcC1PdlJaTUVBTGNI?oc=5",
-   "date": "Fri, 18 Dec 2026 11:09:40 GMT",
-   "vu_le": "2026-12-18T22:30:41.972962+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "If a Bear Market Comes, These Defense Dividend Stocks Are the Safe Place to Be - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcE9IYzhtSHVXTDVsaVhydGZ4cFBOb1dGeU5paXU0eHhncVlQSmMzc29kVTYzWTJmRlhOcFFjWDM0aW9iTHJuaFZnVHRUR1hTV3dPb2ZvQTlZcnFYRnVPTks5dTlfTWE5VlN3YWpEVXd1a2l3T1UtdlBURHVXLXY4eGk3UEFzVVN3Mldpa21CR1JiRG4yc1lJcDFnZnJfbVRJ?oc=5",
-   "date": "Fri, 18 Dec 2026 22:00:53 GMT",
-   "vu_le": "2026-12-18T22:30:41.972962+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 25, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVlNeXo0UEhoSDJjNG0yNlRmM2hBRTJSTXF4cWRJaVVpS2pGUjU4ZWNTZGwyY0FkajFsZDhYT3FjajFLbWc5cEVfcjRUV1FpME5kVG1CYkVQSHA3dG9weVdRS3hZNl93b0V5V2gydElPY0Q1N216am4tSlRpb29WNGU3LVFiMmtWVm5Bb21wcldmUG5fTDc2NUctUG9RU2dLc0NIUUV5bTdUN1BqMWQ4?oc=5",
-   "date": "Fri, 18 Dec 2026 21:04:21 GMT",
-   "vu_le": "2026-12-18T22:30:41.972962+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock soars as the company closes above a $2 trillion market cap for the first time - Quartz",
-   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wTU1DUHJVUjBUQWt6SUhVSGVpbGlkYW9lajAySEtlWXA1ekdfVm80WFpaOFhrT0prcVRuZEdMUzNzbG1pQ1RObm9RTURQQXU4bXhJSFJpeFlWWTFDLTVIMGpXTE1QX3RfSERj?oc=5",
-   "date": "Fri, 18 Dec 2026 22:11:47 GMT",
-   "vu_le": "2026-12-18T22:20:40.614298+00:00"
   }
  ],
  "erreurs": []
