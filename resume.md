@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44037.02 EUR, jour 2.79 %, mois -23.31 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44044.58 EUR, jour 2.8 %, mois -23.3 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic renforce les garde-fous de Claude et bloquera les recherches sur le pré-entraînement - Zonebourse Suisse
+- [Crypto] XRP price at Dec 18, 2026 at 10pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 18, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail
 - [Rachats et fusions] AUB to sell Tysers Live to Jencap for up to £74m - Insurance Business
 - [Rachats et fusions] Power Upp Holdings Announces All-Cash Acquisition of West Texas Site to Power AI Data Centers - www.marketscreener.com
@@ -456,6 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Dogecoin price on Dec 18, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Pays émergents] India's trade agreements with Canada, US, EU to open new markets for traders: CAIT - Moneycontrol.com
 - [Marchés mondiaux] Anthropic’s Furious Stock Rally Is Outrunning Wall Street’s Bulls - Barron's
-- [Marchés mondiaux] US stocks rally toward the finish of their best 3-day stretch since two Aprils ago - Durango Herald
-- [Rachats et fusions] South Florida bank plans first acquisition in 26-year history, with job cuts expected - The Business Journals
-- [Petites valeurs en croissance] Stronger Operating Results and AI/Foundry Optimism 
+- [Marchés mondiaux] US stocks rall

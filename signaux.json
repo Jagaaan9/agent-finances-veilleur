@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T02:00:38.937502+00:00",
+ "mis_a_jour": "2026-12-19T02:10:39.010789+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44037.02,
+   "prix": 44044.58,
    "devise": "EUR",
-   "jour_pct": 2.79,
-   "mois_pct": -23.31,
-   "volume": 25.27710595,
+   "jour_pct": 2.8,
+   "mois_pct": -23.3,
+   "volume": 25.32731115,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic renforce les garde-fous de Claude et bloquera les recherches sur le pré-entraînement - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZmc4VS0zWHRaWXBkczl6aWtieFZWaGtuVkVEaWdKRml1Qm8wdjJuSGJVa0xLeVprSjZTd0dsdXZYNmpodF9lODUxeUdEcmstV3d3V2NNSUxJbVRBRm5RbzBMNGVCb3EwRUoxbmJDMldNc1VIVWFyZWwtZGYtbERTX1FhdlRsUEFSVEtFYUZsM1JoTXJaeVVpeU1Vb0ZwZmpVNG1QaDZ2VnBEWUlJanNuMW1hUktZRUJmZkpkZTZiN2FyQVY0TnY1OGh4bmtXRUlIczFfY2wyb0UwcVM1RDZDazh1Qk1jbmlfQWc?oc=5",
+   "date": "Sat, 19 Dec 2026 01:59:36 GMT",
+   "vu_le": "2026-12-19T02:10:39.010789+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 18, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUE0OXBNWVI1dE5Da2s0R2hrTTFZOVh2VGFPS2JWQmV4S3NUMS1paVFUdGVVQUdGd3lMTG5jbkJpWS1HOVd2SU5oZ3R0UkhsRl9QV1FmV1FSZDJhWldKa0ZFd2VlZ1VCWnQwejBUVF9LbVRkazNFYVgzcDE2V3otQ01COHJfY3RwcC1SbE41YVl3Ty1GeVpmZEluR0xqdlZKVFRaTXc1SEQyb2dGUTNZ?oc=5",
+   "date": "Sat, 19 Dec 2026 02:07:01 GMT",
+   "vu_le": "2026-12-19T02:10:39.010789+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 18, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlNLNHhYLW5Sb08yVGp1Qnp4U2gzVkoyUWFlQ2pNX2txdGk4c1drRF9QZFRvTWdlZnJ5UGFaWktPOUdfNlpXNVYwRm5UZnJmSmdqOFJKZ1pudGlXX2tHQkRZRE1yZkJKWFZtOUJWY3lCcWpua2ZhTEVuZnZyXzlHYlpwVmk2WXZsMVRrNEczdDY1R3VXSHBSZVZWbXJHSlZjc0ZqWWU3bHA0UnhNWk1N?oc=5",
+   "date": "Sat, 19 Dec 2026 02:09:03 GMT",
+   "vu_le": "2026-12-19T02:10:39.010789+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbmdRSmg3UjVzcTBJUEs4bWREMjdaWGxVal9qdTVFRXNRN2ZKcXJqeUFnTkdYS0hHdk1ZRU1BTmNpWVhlcExwRzc2dDVIMnltSVBaM0c3ZHRTZk4xbGdBTnMzSFV1MGVVa2tGZGw5blpQQjJicEk5RVgyMERPbzRXS1ZnU0VNNF9qclQ2WUpCWXJYbzBjTjFaM29VNUxwRG9PWHpPWERWYW1BY1NKRnpKc3plYzJrblQ4aFp5Y0xTNy1QQkxTTFJrTjRFdWJhWDU2TVZ2UWJNd0pfMzRTUFBrWU1R?oc=5",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13UjFBckJ0cnVvLTNEZEF4aFd5ckxZYk00dkNrVXJHeTFVaW1ndE1WZVR6bW52Tnh4dFl3aFhHU0xubFJPc241TUJZc2VYNm84SjhSUnkyN3BPeTVhdnc?oc=5",
    "date": "Fri, 18 Dec 2026 14:14:54 GMT",
    "vu_le": "2026-12-18T14:20:41.951286+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "JPMorgan Warns Bitcoin Sentiment Looks ‘Extremely Bearish’ - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQelZaTHNyWlJwQnhXVzFQTnhSNGxOOGtCZ2xoT0JqNmthMXM2b2YyaGdxTk1oNTBZa0M2Zzh2MlVNNHNCUmVpV1B4UENaTUU0dFBvSGdmazZvWlZwV2V1Q2lHSzZWVmJfakg1YjF2cU5JYWQyWDJUU2ZfaF9WYy00QlhpbjJJUkZaRjUyaEdqdF9JSXlMQTZRTjJpQXRWNGFMNWJiUG93?oc=5",
-   "date": "Fri, 18 Dec 2026 14:00:00 GMT",
-   "vu_le": "2026-12-18T14:20:41.951286+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - Barchart.com",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQWU1cmR3U0xKOV9YSjE2OUF4R1MzYVQ0Rzc3SlhIXzlFV18tWjdycF9FTFlCSkxiUS15SXdqM2hsdlRKdFRhWUlnWlMyd0t5bzJVY1BVOGlKRk9SM0I0emlZbDNtOW5uQWh3V19Ed2R1SnNvaEJwQmQ2akJ6bGhMbHJLc2ppekU2VzdYYnBZSm1ZXzEwY0tOTQ?oc=5",
-   "date": "Fri, 18 Dec 2026 09:20:01 GMT",
-   "vu_le": "2026-12-18T14:14:25.373548+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Learn Why The Bull Case For DRS Stock Could Change Following Guam Defense System Role - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRWI3YXlLVmdVWkE3T05BdzB0aUotWGt4VU9IMUFUODRtSUd5YlJsZy04TWJPS1kyWHZZc0w3ZXhJamp4Vk9Xd2g1Yklnd09KMzg2bXZ6SFM1V0NiMGhlRW9FbzJmUFNlQWZTZjBLRXRiNXpVQnNCNHFLM05YUkVaWkJMVkhCV2JpTUZiYU9GdnN5QQ?oc=5",
-   "date": "Fri, 18 Dec 2026 11:09:53 GMT",
-   "vu_le": "2026-12-18T14:14:25.373548+00:00"
   }
  ],
  "erreurs": []
