@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T21:50:40.273617+00:00",
+ "mis_a_jour": "2026-12-19T22:00:47.537841+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44318.46,
+   "prix": 44218.71,
    "devise": "EUR",
-   "jour_pct": 3.44,
-   "mois_pct": -22.82,
-   "volume": 88.96927135,
+   "jour_pct": 3.21,
+   "mois_pct": -22.99,
+   "volume": 89.12032491,
    "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic IPO underwriters set $140-$185 price targets after the quiet period ended. - Pluang",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdjRzalBZY2ZFdk42QnpJUVNaaTFNdVBXWE96VW5tYkZtaFJEVVk0YXc1bDBLU2NFREZGY01qZGZSYWJZLURDYnJ4dm1rbDdZQThuSlJkckdqZXpKOGZ6MTl4YmxjR2h5c0VYdE84bUQtN1FGSHpYOWVvaldnV3FkdXRPVHFKM1k?oc=5",
+   "date": "Fri, 18 Dec 2026 23:34:48 GMT",
+   "vu_le": "2026-12-19T22:00:47.537841+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Wall Street en hausse pour la troisième journée consécutive : le Nasdaq grimpe de 2 % et Anthropic s'envole - 재경일보",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01T3lkVnBqXzRGZjZwRGtnZDk1eS1ueFpvRTQydTVLZW45Q2d5VkdqYUdPSk5pYnhoekcwSVMxZHUwY2pDWHFuMU9PU0dvWllzcFlmMVN5bVNITkp1VHNPTw?oc=5",
+   "date": "Sat, 19 Dec 2026 11:15:14 GMT",
+   "vu_le": "2026-12-19T22:00:47.537841+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls, China News - AsiaOne.com",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ3BVeFpuR0JuS05ORGhEMl95aEhiTHUtWndKUzNCMWJBYjd5azA3MG1BVWVPSllyNlY2WWNfVVdJSnNfbW4xdFZfWkhENEgwdUpKUmxwVWRPQW5JeDR5dXlFWG45bS1BYkR6OV9DNEQtOEgwRDZXT2JtWnFBUHhuRHZLNW9iY1NlcE4xT0ZuTjFiczU2ZWV1Tk9IcDA3WmpXRDcyYw?oc=5",
+   "date": "Sat, 19 Dec 2026 05:57:44 GMT",
+   "vu_le": "2026-12-19T22:00:47.537841+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQm1XRTNLUFZ4MTZBOXc5aG5vcm84bW5fenZZcmpNVlpLM0hCMDM0endaV25UVlM5QVM0NVFidDFKaG9uTGJJbTZGM0ptaWJvWklzTW8zcGVwR0JtU01VMlBiVGx6Mlo1OHlfUWc0M0EzVWVqOEMtRmQ0QXlLSWI3Y3V1bDdnN21OQi03REVUNXFFZmpHQU83SHln?oc=5",
+   "date": "Sat, 19 Dec 2026 21:08:12 GMT",
+   "vu_le": "2026-12-19T22:00:47.537841+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "If a Bear Market Comes, These Defense Dividend Stocks Are the Safe Place to Be - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQN0g5UWU5eWR1V0VtbnlGclJENkExVC1qYTFZdm9uOU5nN1htWXdvOHFSeVkxdWwyRGtLa29GTmUwazBZcjFNcG1JN3NzaExTNXFIcUc5azFYajEtTXFhSEItMHFXVWVteWFvSndNcGVWSFE0U2p2S092VmZZbXVsQVQzSHFEbmlYNzJNZE43UE1HenNOc29ubkVmMTFYWmhIM01QWVh1eGtLaTJxLVdlb2lESDVnUFdEMjZRc3FMTncxSXFlTkp3bE1BV1c3TUJERlQ2NnU1NEJJbkctX3hKSnNpOENQbHFZbU9yUlhqaGlfdw?oc=5",
+   "date": "Sat, 19 Dec 2026 03:56:15 GMT",
+   "vu_le": "2026-12-19T22:00:47.537841+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Stocks rise for third day but Micron stalls chip rally - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84OWpaYjVLVkI5RjRKZHFUTFdVOTRYblZ0a2RuZldFWjY5RVZ1cjJfRmVJZzhKa1lFS3Qwc3cyUHVhUG1WN2VJa2E2d0xNR1k1aVRaREpXa1A4TVhTNVZiTEpOTDBCV1BmSUdWeFhpenZwOWVtS3ZOODBn?oc=5",
+   "date": "Fri, 18 Dec 2026 23:32:41 GMT",
+   "vu_le": "2026-12-19T22:00:47.537841+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Nasdaq Surges 5.5% in a Week as Wall Street Stages Historic Recovery - Coinpaper",
@@ -6524,49 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPckoyYkQ0Z29LTFFzdXVTTUZMU0hzcTJaWUsxNGhoOF81NGItSDNxcDdxUEVDRk56cjdrTjZYdkFIbUhkMXhFUVZJQlB2NDBmaks4OTVzcjhUb3ZMNUxzZHhFWVRFRy05YUxKd0xTYjZkb0otX090QVBUbnVWSmhDYnJVd05SSHZMRTl2T2haUF94aGZzTDdLeWZHOU9tS2Z0M2pvNnNQZkNZRDBXRGd0MVU4VTJJbU5ETFdhQmtBVXFUblJOUFFkazQzemkyM2lON19kVGduUk5EeXJJczNIcklPN1hBejhFWnVWVNIB8gFBVV95cUxOWmlOS0pZdG1QUGZ4N19nMWNaN1BsYlBoZnhNTW54NWZ3NktTVkNfalhuUU9VSFVOaXFjUXgxcjlDNjYzVFNLTDhySlNmLWVOYkcxaVdwVDZWMFNPOGJobmxhRTBDY1VxTkVGOEgyT2VRWGJpS3pMTnV1alZqSG5XSk1yS2xwQnlTNmNKWmhick1wYXpJTy1yWjQ5T2pnU2pDQThENzV4ajU2VlFYVlQ3VVhHVllpckMyX0J0NUZ3WmdvLUZpVW9SOVZ2WTJjYzhsU2lyaEdIVUhxLUZqNkVxSFB2VmNwUVBlV3R5T3ZCcWZkQQ?oc=5",
    "date": "Sat, 19 Dec 2026 04:48:43 GMT",
    "vu_le": "2026-12-19T09:00:40.038288+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Micron Forecast Weighs on Nasdaq 100 Futures After Rally - Limapagi",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80cjVDQ0ltODltcTN4ZEVhaVA5ajRWT3cxV2FnMWNlaWptOWdQQXk1bFo5S052aVhyWkVmak16X0RRN0Q2dHNIcm16em5STjBja0RYTzRSWC0wZVVKTGk2dzFtZklzVmxI?oc=5",
-   "date": "Fri, 18 Dec 2026 09:18:40 GMT",
-   "vu_le": "2026-12-19T09:00:40.038288+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Judge Allows Sachem Capital, IRG Merger To Proceed - Bisnow",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTFRZ0hWYUdMRVctVkI2U0pJVjJyOHN3QzhEMHRqVjVISDM0NDlBS2N3SWJTXzRKdTVXbW5USHF1NXZtWGN0V1VuenQxZzZhS3MycG1SdDVvN01idVh5NFVtZk9POGZmRk9HcXZKMXp5UU9fekJ1anR0RkpQYlo3eFlaYWJlOGlCR3dJSG1ielJKaXhrQWZ0aUlvUVhXdzdhcmViTkRuV0gtQ2JuVkl3ZUxR?oc=5",
-   "date": "Fri, 18 Dec 2026 18:58:37 GMT",
-   "vu_le": "2026-12-19T09:00:40.038288+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRWpYc2pMUEhwcHVpc2o0NG9QQVdlT0NVa2xnallkeHF3cVdyaFJROTljX2hzMUxjZVpHcWNLa1FudkxOSExiRG9qdGlQWVJhX2ZrUGhFU09iSFIxa3UwQ1Jua00xVkM0Tjg0RmpxZTQ0T2M5MkMyeXN6NWdYWEhuRVN2WHJXbFlSeTUtUlBQbENmbHdGLVB1by1EM0JxZkFHNURxX3A2S3QyY2JSQlZxMVJNY0hjWlhBZ1puUFVRakZHMUoycExseXJoak4wNUl3cnpTQU5OUFp2al9hMUFIR3pMbFhDVTluUFNJLVlHQlF6cUlEMDNCWDNCV3Q?oc=5",
-   "date": "Sat, 19 Dec 2026 08:41:02 GMT",
-   "vu_le": "2026-12-19T09:00:40.038288+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNEoySUV2V0pqUk5vSlItR3UyaDhxM1huUUVlT2h6UXJ0SV9uTU41ejJMdFFrRUFET1dOMkxzN21abTY0bW5faEJGSDhxbk1FSEtKMUU0WElQNy1lUHZOYWtXREVIeEtvUk9xcklONzRRZHlzX2w3U2pIcFZ1NE04VGdmdzl2UzZGUGZYa3p1X052Zm50cFhXUkF3THdkM04yNzdySGVvcU5kcExhNFE?oc=5",
-   "date": "Sat, 19 Dec 2026 06:06:22 GMT",
-   "vu_le": "2026-12-19T09:00:40.038288+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPWk8zWEp4REhnQ3VtbVRxXzNaelBrU0FrSi11OWdfTlhhRlc5blRIVlg0Uzh2bHU2LUlpbHl0anlpQktxa0o5bnVKUENjc0Q2TnoweHUySnZsckdZa2dJSktzam04b3Q1d0s3UHZjRS1DUTUyN25IM1hxX2EtNUxuZUJzdWNTckE1bmtXWWVxQzdNYWlLS1Y4V1M4TENkTE05WHhFMEJzUTVJUmVYaTk0UmhGUDNRV1QxZk9DenhkX3cyWXQ4NXEtVXRONkdYc1pFOFYybndjNTRYcWhJLTZBdmlLTVFCMDNQUl9oaGV6U2hnZnhIYlJORE1oZ2Y0RUhVbUgwRmZ4R1cyWGdZZTlCR3l3TnhQZ0tEZmk4dW1YbFJZQWRZc20tYTBnX2hncldmc1FqbFRoR3FwTXBkcWVNNg?oc=5",
-   "date": "Sat, 19 Dec 2026 06:33:29 GMT",
-   "vu_le": "2026-12-19T08:50:40.619546+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L’action Anthropic bondit de 12,78 % avant son entrée au Nasdaq-100 - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZU5ZbkJYNkNHNW9NYTJVdWYyQ1NSaUVJaExKSnpuUDBzLVBTd2NUSHIwZUtwTG1pNkw1dWNzaW9WR0QxUkRMV0VQaHdOdU4xWnJjUGt0ejl4dUNFY0Rhb3J6THdsT3JvblI4TUxTZFJFbFZCelNrX0lRcTQyVmtNazJ0S29qSm0wV3RIOTgzcFpNT08yY0c4eDRqb2dxRU5POGlKRnZBU1Y3QQ?oc=5",
-   "date": "Sat, 19 Dec 2026 07:40:54 GMT",
-   "vu_le": "2026-12-19T08:40:40.828605+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+ ]
 }

@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 155.07 USD, jour 12.78 %, mois 39.08 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44318.46 EUR, jour 3.44 %, mois -22.82 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44218.71 EUR, jour 3.21 %, mois -22.99 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,12 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO underwriters set $140-$185 price targets after the quiet period ended. - Pluang
+- [Anthropic (FR)] Wall Street en hausse pour la troisième journée consécutive : le Nasdaq grimpe de 2 % et Anthropic s'envole - 재경일보
+- [Chine et Asie] Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls, China News - AsiaOne.com
+- [Intelligence artificielle] Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure - Yahoo Finance
+- [Défense, énergie, matières premières] If a Bear Market Comes, These Defense Dividend Stocks Are the Safe Place to Be - The Globe and Mail
+- [Défense, énergie, matières premières] Stocks rise for third day but Micron stalls chip rally - Reuters
 - [Marchés mondiaux] Nasdaq Surges 5.5% in a Week as Wall Street Stages Historic Recovery - Coinpaper
 - [Marchés mondiaux] US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed? - Livemint
 - [Bourse de Paris et Europe] Wall Street poursuit sa hausse et accélère - Bourse Direct
@@ -452,11 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] DOJ Sought to Question Senior Commerce Official Over NVIDIA Chip-Smuggling Probe - Security Boulevard
 - [Défense, énergie, matières premières] Kratos Defense & Security Solutions (NASDAQ:KTOS) Stock Price Up 2.8% - Here's Why - MarketBeat
 - [Défense, énergie, matières premières] 7% Undervalued? Kongsberg Gruppen (OB:KOG) After Its Denmark Missile Contract - Simply Wall St
-- [Défense, énergie, matières premières] Opinion: Democrats will soon take control of Congress. Here are 3 stocks that could benefit. - MarketWatch
-- [Crypto] SOL price on Dec 19, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Anthropic Shares Rise 12%, Close Above $2 Trillion Market Cap for First Time - TradingView
-- [Intelligence artificielle] Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling By Investing.com - Investing.com
-- [Rachats et fusions] SFR, a 20.35 billion deal for the sale and trials of telecoms services in Europe - Il Sole 24 ORE
-- [Crypto] Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com
-- [Anthropic (FR)] Les actions d’Anthropic bondissent de 12 %, portant sa capitalisation boursière au-dessus de 2 000 milliards de dollars. - news.lavx.hu
-- [Bourse de Paris et Europe] FORVIA Cours Action
+- [Défense, énergie, matières premières] Opinion: Democrats will soon take control of Congress. Here are 3 stocks
