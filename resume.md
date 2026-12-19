@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43944.63 EUR, jour 2.57 %, mois -23.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43949.24 EUR, jour 2.58 %, mois -23.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
+- [Bourse de Paris et Europe] EssilorLuxottica reste sous pression, les craintes sur le 4ème trimestre éclipsent Armani - Bourse Direct
+- [Intelligence artificielle] Nvidia Stock Search Surges As US Chip Policy Shifts Attention To AI Infrastructure - Simply Wall St
 - [Petites valeurs en croissance] Is UnitedHealth Group (UNH) Undervalued As Its PBM Overhaul And AI Cost Cuts Take Hold? - Simply Wall St
 - [Crypto] XRP price at Dec 19, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It - TIKR.com
@@ -452,7 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Could Cardano (ADA) or Dogecoin (DOGE) Ever Be a Top-10 Cryptocurrency Again? - 24/7 Wall St.
 - [Crypto] Crypto stocks hit multiyear lows as Bitcoin loses post-election gains - Crypto Briefing
 - [Marchés mondiaux] Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead - CNBC
-- [Banques centrales et taux] Les responsables de la BCE ont exprimé des avis divergents sur les prévisions d'inflation- sources - ECONOMIE - - Journal Chrétien
-- [Chine et Asie] “22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder - TIKR.com
-- [Intelligence artificielle] Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - Nasdaq
-- [Crypto] Solana Jumped 9% While XRP Rose 5%. Can Their Rall
+- [Banques centrales et taux] Les responsables de la BCE ont exprimé des avis divergents sur les prévisions d'inflation- sources - ECONOMIE - - Journal C

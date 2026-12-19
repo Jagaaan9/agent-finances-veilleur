@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T20:00:39.338283+00:00",
+ "mis_a_jour": "2026-12-19T20:10:38.769159+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43944.63,
+   "prix": 43949.24,
    "devise": "EUR",
-   "jour_pct": 2.57,
-   "mois_pct": -23.47,
-   "volume": 83.1183648,
+   "jour_pct": 2.58,
+   "mois_pct": -23.46,
+   "volume": 83.33106604,
    "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,27 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Agenda du jour - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQWxuZEN5b2tFdnBZWUViVDdyNFJ6TWRodjEyMjRhMU52Z2VPQk40RXNjUVlWTml5emw3cEhQZFN1dlpsdWdfbmhmMVdsVGJlLWItdV9GbG1rd2hGMl9aM1kxU2d4SmtWYVZEV3JvcHpSUmRvOGJVZmYxSXcwZlRiU0pzTXBlUC10NFhtTUdvYnRybFQybDktTm5fOWhma29aM2JxMkZlM0UzZzBUcW5TOWl6M1BZbDN6VzB5Qw?oc=5",
+   "date": "Sat, 19 Dec 2026 09:57:32 GMT",
+   "vu_le": "2026-12-19T20:10:38.769159+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "EssilorLuxottica reste sous pression, les craintes sur le 4ème trimestre éclipsent Armani - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQLWVJeTdQeExqTE1YSDBUXzhISW5qZmo2T2l0TWlfelZfaGZpR0otVDVpYU95TnBwU1BxZlhpdWhraDlmaDAwT255bEdfVVNPV0NNQVlJZ2REX1BsYldmQ2JJZ3puREx0UU9yTWF5SEY3bDdBUzFXaDhUbHRMc0JGUGxjQ2o5ZjVOWFg1V1NncHFKbmk3eDlPV3hzeHRjbUVXSzJ2V3BHd3k1RklPWmtHUjRTZ08zQ1U3Ql9sT3p5TUQ2bVl5czgtc243SkZsUUdaeGxMV3dfZ2R1V0UwWXFJTFZ3T1ZfR0N6TnBmc29PMk5JU2hWXzlDYzVOb2tZRDNfdUgwaDJQbjBEYklwSDYtcWVJdTduV2hFODFQYVp3VHRWbTlvWFo2STB0LXBnQ2I2b1NWYm9QRUFQTk9jTWlWOW9qdVFnME5RcWZDYUVka3ZWQmhXZVhpcDBOV2pIQ1BrZVhrWg?oc=5",
+   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
+   "vu_le": "2026-12-19T20:10:38.769159+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia Stock Search Surges As US Chip Policy Shifts Attention To AI Infrastructure - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmd5VEZCVnpRbnRKb2JQOGRsYl9FeUhYTmFQUzRqbkktS1JGRjNhYTM4RUZKczBOM1AzNF9NTDdJZEVOQ0pscloxTVJHM1VnbVRmandNV2RXN2luMkRuQkdJbUlpa0lIc0tTcXYxWjczRnJOOFcyUFlHNnozRldyeXRFQTczeXlka3FxNDVWWTEwNmlJWUJhdDc1bmwtQ1hjWm43VFJ6MFhNeHk1SFNZdHMxZms3TmtKM0ZPOW1tR0g5eTd5bVQ3alZlR0ZLLTY0ZWQ3Z3QtSzZpcTTSAeABQVVfeXFMTkJpTUJNZ21zSnI3Q2tVazdqbTBPd2k5RjBGWmlLYVM3eXZXUEpYNnJUTU9oYjFjZksxRVNmQUlRdmhlNDY3UTRiMEE3TGROZnhnOFIwWGd6RllCT2M0YzFMYkc5RE52eldlZHZmVXJINUxsX2hBcFVMaVpUdHFqTGZjMG5FU0dXUTRpV29qRnRZNTZrNHpxZDFPQjRVQm5LX3lMT3gyc0I0MVRIdlFRQWdieDNaY2ZES1V2WlBZM2lKZVV3aVljaVUta1ZlTWZjMmVtWGQ3RzhrSUJJOHB0S0I?oc=5",
+   "date": "Sat, 19 Dec 2026 19:12:59 GMT",
+   "vu_le": "2026-12-19T20:10:38.769159+00:00"
+  },
+  {
    "sujet": "Petites valeurs en croissance",
    "titre": "Is UnitedHealth Group (UNH) Undervalued As Its PBM Overhaul And AI Cost Cuts Take Hold? - Simply Wall St",
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNalhIcWVpLV9pQkIyUS1QTE5wcmQ0dU5kV2lYblBxMnFYa2Q0U3RqVUJZcnpqVV9JSnczYlNRWHA4R0g2U3ZGNVhzODY3NDd1UUU0R0VPMFFncU1LN251UXJQTnE0RVNXaDdGNWphSlZONk9rN2FodzI0MkFFYzVUN2ktUDVpSXRvMHZWd0k3M2xsY0tXeFlEby13RURnQm83VVFPLU9ZcGgzM1I5cll3X0F3clpjb243blg1ckEyVFpJNlFPWWYwNmNqcENnYjM5eUHSAdcBQVVfeXFMTzF5SjE4UVpDT3U2b19KRW5Ldk1JOFpaMmtrcjNtTy1tVkpWZW1tbzBkVkdqMnZHNjFYVzdVMC16cEN2dlVmVWFMUnRBTWpEUkpPTjJJMkh4Q3FRaTFLQkxjLW9LSEpzY0JWUmY4ajFFczJreVVfMEdPODFIRDBlSG5fdnh4VUtNcjV5elZtSE44WUthS1N2VVNLOXNKMmtndE1KRzlyNURZSi1iSWFGY3pLeEtXN0VnakEwYTQ3VXNhUTdha0ZBUTRCc3otdi1FVkJ6Ri15cHc?oc=5",
@@ -6544,27 +6565,6 @@
    "titre": "Why is Anthropic stock up today? Shares jumped 12% to a record, topping $2 trillion - Nacionale",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmhvdnV0R1NISjFoWVI4V3Z2dFBFVS0zdFFEMzhvUDZwVzB5MWJLcy1nRzRWMWVsQVF5Y19PdjNVWXQ1aC1pb0wtYllPMzQwVEE1emNuTGdlSUI4dkZSR1VnT290Z0xpcW5TMHpZNGFHdEt6YmVKbFRpOFZocDlsaDBWelVTS1JwOUNhRHJZUDloQjNyRW9xUG5pZHZsYk5weVBhbmxPemRRS0QtSGZvY3F4bC0?oc=5",
    "date": "Sat, 19 Dec 2026 01:50:00 GMT",
-   "vu_le": "2026-12-19T06:20:41.437898+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
-   "date": "Sat, 19 Dec 2026 05:33:19 GMT",
-   "vu_le": "2026-12-19T06:20:41.437898+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaFZ3R3pGZnEtS1JtamxzbVVGTmdKRlQtRGZxWlJQXzVUN0dZZmlfY21lSGtfN1QwMXNrcGxZU1NmVVdOMWlNMHF6SDJyYnJsNi1SbmV4MGdIUTRhTUJGYW1RVHpYeDZDYWExd1JmRG04Zjl1bnhTbTFxSG5wU2dQUlBGNjQyRm5mN3BwZGdFVnYzdUw40gGaAUFVX3lxTFA3Unp3ZDlYaHV2eHJQV0ZhNkcwYjlkbHFCSmNLcmQ0WERVWFl3Q3g1ZHFhTFF4N3dTRG1jXzluVUVlUjhjQ0xCWmFFQ1N0ZXpVWWVhRDFXNFlUNUN3RlkycjdJVk43aDFlaGFRNlozV1ZJZjZJQm1sZU1MU0VmYUFad2k0aHpITDMyVHNGekc2Q191LVRuQ21uX2c?oc=5",
-   "date": "Sat, 19 Dec 2026 05:49:21 GMT",
-   "vu_le": "2026-12-19T06:20:41.437898+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Clover Health (CLOV) Stock May Be Overvalued After Its 317% Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRHRZNzJsM1FZM2NlOXNHa2pHcmRYenpncDhsRUJGakdWQTI0Vmt1SU9aZUFBOUt2QkJVbjg1WDdZWGVYek5oNjNOVjV1MGdTUDZUYUZQclBWMEJnbHUxZjFhQkNqb0pHQ3BGUVVYN05NMEZMV1g4VVRLYXFQQmNzMDBjSi1BaVdPaUxoTTV6QWlKTU12TlZ4Q1NTRko3MXhINS04a1J4NHVLRXYxaUYxTVdTSW0zbmRJSXpTWDZUM1JWNHhqakd2V1NjZlU5cHVHd0RraDVYRU1fd0YxMTBR0gHkAUFVX3lxTE9GZ1dWYlI4eGhVZEFKRi1iM2VJSWZMaF9TZTgtM2ZOM09XXy1kNW95cVNMWW8wTVFNUXFNTW9UdDFvZk83SkxSNkUteTZIdjAzVmtub1ZBSVhEWFZWQzVEQ3RGVVpzQ2RfVkE3Z2hMdUFTT0tGajNFZmtsWDRYMlktVGFrRnk3RF9kdTk4SzFVM2F0aHJTcER3VWxic3h6MDVTOFFiNC1QUWJOdVoxM1VIejkwUFVqa0VibVdxbURTaGExOGZsenBIZ25KUmVsZDc0SmtETHVoNUctT1NmYUFkWjRvLQ?oc=5",
-   "date": "Sat, 19 Dec 2026 06:11:46 GMT",
    "vu_le": "2026-12-19T06:20:41.437898+00:00"
   }
  ],
