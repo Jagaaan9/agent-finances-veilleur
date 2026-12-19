@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T15:20:39.054351+00:00",
+ "mis_a_jour": "2026-12-19T15:30:40.306933+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44315.99,
+   "prix": 44429.11,
    "devise": "EUR",
-   "jour_pct": 3.44,
-   "mois_pct": -22.83,
-   "volume": 69.89980346,
+   "jour_pct": 3.7,
+   "mois_pct": -22.63,
+   "volume": 70.17176792,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les bourses retiennent leur souffle avant une nuit de dépouillement aux USA - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQQXNYdUtpemdVUkVtaUFydF9fbGw1RDZTZ3ZxWlViME5xZThvWThZTlhmSlRVOWNENVowdHpaU21nMnh6VDBHTHhyNElsVl9VVjlFd1FRUmplX29nZVZHZ0xaNWFIRDlOWGtIb28xQlhPQ0JoOVpFUEJobkNGRGxyNWlJWE5oUTA5b2ZOdnY0MWd3TEtySGk2OEJGenM2Sm9WMkNLaVpFTEZ5QzB3VEt3anBhbVkta2sxdDMtUlVFbFVSWXVZd2xha21DNTNCTGROSmk1c052dl9kOWRMT1U3OG1CdXVGZFp2dl9kc2p2TGxlQ0t5dk5nczA4empxUTJ0ek9Zam9uRjhNenFscnlWVmhyRnd2c2Ztbk1EX0Znd2tFQlE1LXVGUmxwNzVKRl9zVnc?oc=5",
+   "date": "Sat, 19 Dec 2026 08:30:00 GMT",
+   "vu_le": "2026-12-19T15:30:40.306933+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Orange, Bouygues Telecom and Free Sign €20.35 Billion SFR Acquisition Deal, Reshaping French Telecom Market - TelecomLead",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGpTUVlqNExoRGdndDd2emwtNGdLcWw1TGhLUHd2bU92LUI4R1pqZHZ6eU1rQUxwS1EyQ3prY2NWSjFhVUhDSkNNLXp1OUpFb0g5SnRHbVhweEFRd2xDUURrSjJLSk85ekxBb0J6bXpsTVlLOUFJWEwwX2lEc2VLT1ZOWF93N09iSGgwZ1lMVlg0WUpnUy13NTEwMNIBowFBVV95cUxQMlZxRklaREE4QW1KdDNFY2EwSEZNWlp5RmdQQ1lQUTV3V1ItS1FZaHBiQXpnMFl6MTJsTFZTUVdqN09TSWxGN0lOLTZiWU5qTXVKUjhpQmdueWM5YV91Vkk2ODlDNmdpUDhSTnNza0tMTG10TndrMHdWYjdyNDF3T2Jrcm91N2EwYUhuMkNwZlRyeWFOdFJEdDJZV0ZYazlBOS1r?oc=5",
+   "date": "Sat, 19 Dec 2026 09:30:23 GMT",
+   "vu_le": "2026-12-19T15:30:40.306933+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Clearway Energy (CWEN) Stock Still Looks Reasonable After A 41% Gain - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMlJSbWFpdl9rNHBhSFE1d2s2Q1VHZ19WWHp3WkR2YUI3MkoxSWRRM1ptQzBlN3hSbjlLUkFIMVo5N0FlS211X3pXb09lRmt3Z1VDTUxIUWk1NjR6TDhWdzM4aUtLUVNCeTZVaVRfX1JkdmlqalFaM3VTSWJuV3R4TWZsU0t4TUI1YkdTdEFLMnNJeGZtVlgzTG9nQmtvZVppNHRZOUh5WEFKOFFpWUtTZm5jNlFaSU9vcWNGbklYRTAtSWpsOHFQWVh1T1NjUdIB0wFBVV95cUxQVGdqclpieW5tbndISlhZRXFQWnpEc1d3U29SWVo1RFhNdUx3Z3RKdXZrSWRCd01rMzRCVEtjQUJLSXAzX1FSYlJnRnRuLXY4UzVQVHZIVC1xYjJjeHB2MUtLRnd0NGduV2EwampTdHlkUzQ2c1B1dnVEV3hYVy1URmlLcE55VXRONUZNVE40cGlTRXlQS3EtTWJEUmw2Q2RiSjY5Y2Jkdll0dzFtclZCLW4xeFhPd2NrSl9kM1FWV09vTmpKa0t3NHFrMDctaUxHRGRv?oc=5",
+   "date": "Sat, 19 Dec 2026 15:08:38 GMT",
+   "vu_le": "2026-12-19T15:30:40.306933+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Celsius Holdings (CELH) Beat Estimates And Drew Upgrades, Is It Still Below Fair Value? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS2ctRHVOeFpSMlFETm1IMFNNY3pYeXFfaXZHWGd6Ri1uSGlvajVpYi1yZEtLdkNaTDRVRG1zdGFBOGphWUlfRHpHdDNmME9CeHhudkN6X0xZaEk0eVU5enJsRU5zY08yY1VUWW5FNXBJX2R2RWVoVEZpdnZCZ3BrV1ZpMXZobThob01NeE5sX2ZORmczWHhsMkZHWUpPVmVfeTJMMnp2eXE2Mld4R0RCNWlkajB6SkVRVEVOVVotSUE1dUZZZmFWa3U2ZEh3VFpyb1Vvenhwb1lJZUdVWWxZYmRn0gHnAUFVX3lxTFB1cmZ4d1FLc3d1T194RHlZd0RiaTRBTEpRQnVPM0U2UEoyRXcyVkJmOU0zbllzdWRTUXlaa09iWWN2RFpfTEx1QUpPMXZNUUJVNUZWRFpGNGRtNnNXbFhYcVdYTXpsdUdHNHAyN0VmRlJjT2EyOU8ybU0tVE5XUHhGQjZmWDJlcVYxYlpaR01EaGhISzQ2WUh2Mjd0dS1RMHVPVkM2UkpydWVVT3EtdEEtZHcxalk3U3lYZ09FT1B1eF9FQ0NEbDhzQ0JKSG83ei1reXU1NEJ0ZS1sSWI0aElzYWItdVpZNA?oc=5",
+   "date": "Sat, 19 Dec 2026 01:12:47 GMT",
+   "vu_le": "2026-12-19T15:30:40.306933+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "La BCE renonce à faire du reporting de durabilité un critère d’éligibilité de certaines garanties - Économie Matin",
@@ -6537,34 +6565,6 @@
    "titre": "L'action d'Anthropic s'envole, clôturant au-dessus d'une capitalisation boursière de 2 000 milliards de dollars. - fr.qz.com",
    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rNHFJbzNoYklkUFEzeUd6ZHFPTzNmOFlBcy1qY1prUUVpcXN5X0h4SG9oMXhib2UwUTFrQzktQ2pIZkJoUXEtUmc2UXg1MDRlcFZpU2J1dEZ2YUVwMWRmSXlMS0dlT3lTZEVvQ2pZZw?oc=5",
    "date": "Fri, 18 Dec 2026 22:21:57 GMT",
-   "vu_le": "2026-12-18T22:30:41.972962+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Jupiter Neurosciences Completes Vibes Therapeutics Acquisition - StockTitan",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNczdISTZNNGVIMGo1aXZwbTZYUk1jeWQ1c2U5WkR2U01tV2Q1ckN6czRXalotbmFKOWdrZHpwRkdzX2N1c2NRVU03WlJCZU5jMGp2NjhBUlRpb0ljVFc3aE12azhfMklFMFc1Nl9QeEZpdUlkNHZrVlFKcEROZjFHeDFvdTR2d003c2Uyd01GQWN5a1JnTG5zSF9hMnk1ZlRHUUdIZk5wMldaYTNSRG1pcVFmWnA?oc=5",
-   "date": "Fri, 18 Dec 2026 21:59:39 GMT",
-   "vu_le": "2026-12-18T22:30:41.972962+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Imperial Tobacco rebuffs three takeover bids from Altria & Japan Tobacco - CCentral",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGpOWFgwdUFoODZnN2MtS0hXSzhKRTN4aW4wQnA5QlBCazVJMHFGS05aaDBmeWNwX1YwZEFHeHM3aDFEU19rQlpzRVllSl9CWEFjSTlTdGFCdXVlOWhCWHU2MkZ1QlVWMGlzWUNKTkZXb3p3NTlQbGlPLUR2VGc3WjJ0TmxJRzZiRE5SaFB3?oc=5",
-   "date": "Fri, 18 Dec 2026 14:23:42 GMT",
-   "vu_le": "2026-12-18T22:30:41.972962+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "MTN, IHS extend acquisistion deadline - Africa Business Communities",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWTdGTnUwQzA3a1phN21Keko3T1pxVktxTzIyMHZPam96Uzh4Q3NVdUM5bUtKQnQ5eC1nbjN5Q1ZXcFJObElIdGRZaU14WEtEbVJSTk1IaTFmOFNCRDVMVnZsSE9CdW9xOGFlUFh2V0VtTXZoMW4zUmNQbmZlN1FmamhmcHltNk9UelRsSlRn?oc=5",
-   "date": "Fri, 18 Dec 2026 12:07:51 GMT",
-   "vu_le": "2026-12-18T22:30:41.972962+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "BMBL: Bumble agrees to be taken private by Ithaca Holdco - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX0E4cUg2ZXRQT1lLaUJ2NTBnS1dnYkZjNjhVUUdRTXZfS3NaTXFINk1WMXVPREo1MTFGb2ZrU1Y0Z21JVUJwRUJwZF9RcDRGVmNvR2M1cVB6bTlFVl9nclBRN3lVZDVRNVRVb1RtOGhXWXFqbVFteDFTSDA2NDhaQ040MUo4dw?oc=5",
-   "date": "Fri, 18 Dec 2026 15:41:04 GMT",
    "vu_le": "2026-12-18T22:30:41.972962+00:00"
   }
  ],
