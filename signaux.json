@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T05:00:38.596991+00:00",
+ "mis_a_jour": "2026-12-19T05:10:40.266494+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43917.88,
+   "prix": 43936.5,
    "devise": "EUR",
-   "jour_pct": 2.51,
-   "mois_pct": -23.52,
-   "volume": 30.77973995,
+   "jour_pct": 2.55,
+   "mois_pct": -23.49,
+   "volume": 30.83219018,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed prévoit de nouvelles hausses progressives des taux d’intérêt - Finance et Investissement",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbjhCblNIVW03b0JuQUNUWVdOemhYaHh2dHo2b2w3Q3VvUE93RG9qT2JpejZvVzFMbThzVGYzQWQzWWV5YXoxTHRoYWFYcE1rMmlGYlFfQ1ZhM2Y1RjgweE1KUXBCSExnSU91SWVOUWxvSnF5LVR3WENmMFVwd1Q5UTFyd0pJNG5vc01VaVJZQ0U3TU5WY2ZyWWVSYlQyVm1GaUdMeUlzZDZmWjk4R0xuSnRDUEIyQnJm?oc=5",
+   "date": "Fri, 18 Dec 2026 13:11:25 GMT",
+   "vu_le": "2026-12-19T05:10:40.266494+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "US stocks extend gains after one-day surge - Financial Times",
@@ -6559,16 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOckZpSGNLdS1wYW0wSGZJUnVmLV9ESGh5MmloTEhnalk4dEkwN01qMHNtQlF1d0I3U2w4Q3V5MTBXVlpDOVdJd2R1LWVlOHVDaGc4dkpQZ2FjWjhBWmdjMHRLTjIxLWFzN2tNR1ZILXU4R0tQNXlzZ3J4OXVITnJfd2thS2JtSmk5SUJZRzVrZlpoNklmbkFaM25kS0RLRFZaRkxzeTNzWFhLM2hWbnlIQ2pNSm9Lc19vYm4xUThiU3lVc1J3RnIwc0E2Q2xIaXZWam9zZE5GRHVMZU03ZkVHVURYSQ?oc=5",
    "date": "Fri, 18 Dec 2026 14:59:42 GMT",
    "vu_le": "2026-12-18T15:20:41.525373+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "When Criticism Becomes Disloyalty: Prabowo’s Politics of National Grievance - 9DashLine",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZE4xSnlzUWtrLVlEdGVrenB4NFR1RmhEb2lTM3VaTE1rSk1mWUNzQm83alZDWjNpTldrZm1kUUl2akRWc25vRTM1d2ctMk9CNTJBd25IbjMwQmJ0a3U5ZW55SUFCUUlmTFRJRDJnMXlWdWY3VmVkLVZKcHpKczRodHpfNFVqcXVZRDdZd0tHTDZ1cDNOeW5GZkh4X3pZTWtNdkVHMnNLdEIwVk0?oc=5",
-   "date": "Fri, 18 Dec 2026 15:16:48 GMT",
-   "vu_le": "2026-12-18T15:20:41.525373+00:00"
   }
  ],
- "erreurs": [
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
