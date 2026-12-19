@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T06:10:38.600181+00:00",
+ "mis_a_jour": "2026-12-19T06:20:41.437898+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44163.6,
+   "prix": 44008.28,
    "devise": "EUR",
-   "jour_pct": 3.08,
-   "mois_pct": -23.01,
-   "volume": 32.0329384,
+   "jour_pct": 2.72,
+   "mois_pct": -23.36,
+   "volume": 34.12787628,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Surge Adds $7.4 Billion to Amodeis’ Holdings on Paper - CEOWORLD magazine",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUlRaNmVtbVV1akh4YWcyRU5oSWI1RlNRSGlHRTVuMEk1Sk1CU0tTeTdIcEllU3RGdGlRZ1V4Nktvb0NFWEJDWGZWdE4wWi1OWWJkX29mMVFsYjA0NFpQcGFxaXMyTmUwNWNjM1oxa1UwVk1Mc1B4QW8xYzlTaVJpRVRPS0pDOEh0UEhUc0dMZXhXR1RyMEFLNkxpdFdDbmROTHc?oc=5",
+   "date": "Sat, 19 Dec 2026 06:04:40 GMT",
+   "vu_le": "2026-12-19T06:20:41.437898+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Why is Anthropic stock up today? Shares jumped 12% to a record, topping $2 trillion - Nacionale",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmhvdnV0R1NISjFoWVI4V3Z2dFBFVS0zdFFEMzhvUDZwVzB5MWJLcy1nRzRWMWVsQVF5Y19PdjNVWXQ1aC1pb0wtYllPMzQwVEE1emNuTGdlSUI4dkZSR1VnT290Z0xpcW5TMHpZNGFHdEt6YmVKbFRpOFZocDlsaDBWelVTS1JwOUNhRHJZUDloQjNyRW9xUG5pZHZsYk5weVBhbmxPemRRS0QtSGZvY3F4bC0?oc=5",
+   "date": "Sat, 19 Dec 2026 01:50:00 GMT",
+   "vu_le": "2026-12-19T06:20:41.437898+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
+   "date": "Sat, 19 Dec 2026 05:33:19 GMT",
+   "vu_le": "2026-12-19T06:20:41.437898+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaFZ3R3pGZnEtS1JtamxzbVVGTmdKRlQtRGZxWlJQXzVUN0dZZmlfY21lSGtfN1QwMXNrcGxZU1NmVVdOMWlNMHF6SDJyYnJsNi1SbmV4MGdIUTRhTUJGYW1RVHpYeDZDYWExd1JmRG04Zjl1bnhTbTFxSG5wU2dQUlBGNjQyRm5mN3BwZGdFVnYzdUw40gGaAUFVX3lxTFA3Unp3ZDlYaHV2eHJQV0ZhNkcwYjlkbHFCSmNLcmQ0WERVWFl3Q3g1ZHFhTFF4N3dTRG1jXzluVUVlUjhjQ0xCWmFFQ1N0ZXpVWWVhRDFXNFlUNUN3RlkycjdJVk43aDFlaGFRNlozV1ZJZjZJQm1sZU1MU0VmYUFad2k0aHpITDMyVHNGekc2Q191LVRuQ21uX2c?oc=5",
+   "date": "Sat, 19 Dec 2026 05:49:21 GMT",
+   "vu_le": "2026-12-19T06:20:41.437898+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Clover Health (CLOV) Stock May Be Overvalued After Its 317% Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRHRZNzJsM1FZM2NlOXNHa2pHcmRYenpncDhsRUJGakdWQTI0Vmt1SU9aZUFBOUt2QkJVbjg1WDdZWGVYek5oNjNOVjV1MGdTUDZUYUZQclBWMEJnbHUxZjFhQkNqb0pHQ3BGUVVYN05NMEZMV1g4VVRLYXFQQmNzMDBjSi1BaVdPaUxoTTV6QWlKTU12TlZ4Q1NTRko3MXhINS04a1J4NHVLRXYxaUYxTVdTSW0zbmRJSXpTWDZUM1JWNHhqakd2V1NjZlU5cHVHd0RraDVYRU1fd0YxMTBR0gHkAUFVX3lxTE9GZ1dWYlI4eGhVZEFKRi1iM2VJSWZMaF9TZTgtM2ZOM09XXy1kNW95cVNMWW8wTVFNUXFNTW9UdDFvZk83SkxSNkUteTZIdjAzVmtub1ZBSVhEWFZWQzVEQ3RGVVpzQ2RfVkE3Z2hMdUFTT0tGajNFZmtsWDRYMlktVGFrRnk3RF9kdTk4SzFVM2F0aHJTcER3VWxic3h6MDVTOFFiNC1QUWJOdVoxM1VIejkwUFVqa0VibVdxbURTaGExOGZsenBIZ25KUmVsZDc0SmtETHVoNUctT1NmYUFkWjRvLQ?oc=5",
+   "date": "Sat, 19 Dec 2026 06:11:46 GMT",
+   "vu_le": "2026-12-19T06:20:41.437898+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNa1RsOG5kNDNCb1N6bWRYbDF4TFoycGoxdXY1a3JSV1llcmxrTHAtb0RZRHc5amlNZnZrdkJvT3lXVW9KRVg3S21Bcjh0ZGZPRGxVRDRqMXJFUV9tVTRnZHBHWmpTNjNSaTcxYzQ3WV94clZLRTlpOEFtTXcxTjVjUTltczR3WnFUTDJ3YkpRQTZyQi0wWUtzY0NzMkVFd2xSbnBSSGZrY2Zvbjl1a2xyanpmQUs1UVFPT1dvVU83MERZUU92Z2hUckc2YmNLTGZjcXpleFp3djVkTlJXU1RYaVlXOHlGOUU4MDBMeWNtZ08yU0E2UnRZOV95UTJURXl0NmRqRVYwWVBRM2ZYSEthUWk4TnJDREx6QkE?oc=5",
+   "date": "Sat, 19 Dec 2026 06:15:29 GMT",
+   "vu_le": "2026-12-19T06:20:41.437898+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjE2RXhBT3Mxb0dZdjJEZ0U2MlhlRm9MUVFWc3htZGdYZG04c3d3MkZRaFhoUE1fQjI4VmhWY1gyV0kzSEQxVWM0Smk5Z2tKSmVjbTNoM3BlSmp1NUJ1UGZNRklEaVhGUVFYNjhtYXB6TEV6WmRRTnVGVFFfTTQ2dQ?oc=5",
+   "date": "Sat, 19 Dec 2026 06:13:58 GMT",
+   "vu_le": "2026-12-19T06:20:41.437898+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Hong Kong Stocks Rise as US Tech Rally Lifts Sentiment; Rayson HI-TECH Shines on Debut - marketscreener.com",
@@ -6517,58 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RHaVlkU2QyTmlIY3lsWFl2QzRwc3FfMUxmTURhcVQzUTRfeEhEOVZOclRxTzBCczk0T0ZhSU9iZGFodlV4cDhaM0oyRUhOUHhDb2FrRDQ3MmM4bE0wQk5FOWVlYkJDdlRMRXNsY2dmSkJnRDI3WW5MTGFGa01HODlqdVJTc29GUW1EWUlzMW1tMWctamlPNA?oc=5",
    "date": "Fri, 18 Dec 2026 15:09:03 GMT",
    "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks are drifting higher a day after Wall Street's euphoric rally - Athens Daily Review",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcFpHNG5Id2FwWkxldjhIQS1mMzNlZVlvT3hwX2JiMUdBOHdscGpwZ1YwaXRMempsS0JOYmcwbDNsMm9lbzIzc19KaW1LeG1BRW02djFlZUp6WkdQMVdOdHFhdGJMVTl5UWw4OTFNOHdvcG41dTMyeXUxZGlFWEVJVzMyTHQxRml1NzNjNm1MZEt3NXRzc1NLRWZsMnk5TTc4d0h5Sk9HUHlkRU5tRHJKREk0NEE1bVRNUmxGSm9vb0ZZczQ3NzNnMHEwaWN5V1E5NnpfUHRnTy01UUR0enNzbUpHVVU3U1M5LURQMGZB?oc=5",
-   "date": "Fri, 18 Dec 2026 15:25:19 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks are drifting higher a day after Wall Street’s euphoric rally - Howl.link",
-   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5MUm5DX2hYZ0ZWZ2xYVnczZmIyZ1UxbVlZbWgwYXZiTkY3S01pb0FXbC1MRVFHNmE3aFJN?oc=5",
-   "date": "Fri, 18 Dec 2026 15:36:45 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules - The New York Times",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdmF3TG1mcDUwN1h5YW5lRU5Eejc2bnNZT0MwM25Ga09rYl94NEM3eElZUWpTcGZUS2JpVWc2UmY5X3VpLVJCd0U5d1dYeFhwWlVBSm1HRkFidl8wNUZCd3drUXlTMzEySWRRMTV6Zm0tWmtmeURSZUlDUDl0ZXc5VG45Szd5MG5kek1TNk1rTFY?oc=5",
-   "date": "Thu, 17 Dec 2026 16:02:21 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia GPUs vs. Server CPUs: The AI Chip Story of 2027 - I/O Fund",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HTXRFNm1xbTJROUdmTDk3NzY2OUhFSGNEaTdKYjE1bWZhVEQtNno2SHpqc0t2UGItTmFQdEkyV2k5Y19NT0VTMS1iWkZVS0g3dVJ6b1NMMFdNdUEyOVpvY3R5bVpfVHNFTG9tRXFR?oc=5",
-   "date": "Fri, 18 Dec 2026 14:09:06 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Data Storage Corporation Signs Definitive Agreement to Acquire Nodeware®, An AI-Driven Cybersecurity Company - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWktBZzlQVmM4d09mLVNHVzd4Y2ZmTkZNUkkyTDl6c2tGczlObHp1aXRvd1VYYWN6VEpmRGhDSkh6cmF5NmRYZlo3MW14dXg5RFRBNHoxMkJVSUtJUUZiN0Z6WTlFTzNEYnVaNDBic1ppa200YVVESmNNYWN1Ykw4U1E3WDRhRTVTZXk2R1hKQ05kVE5ORlgyNkxTQ2g1S1RBY3NJNHlneTcwdlBTdzM4azlBd1h4a19K?oc=5",
-   "date": "Fri, 18 Dec 2026 13:50:38 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "BlackBerry (NYSE:BB) Stock Jumps 14.5% Following Earnings Beat - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkRwaUkyU3V5Y0U1MzBhVUktZm0yRFprVkpNSGR1QU9UNndoZW5zdzNtVzBJc3ZDZXI4RGVPQkoxemxORWFmR1ZaVkQtb1lFeXpVbTFWWXllZHROTUQzTnpOWEp4cWpaQldyby0yYlhwMGhHRFlwUWtZTjlKc2NkM3FSY0M4V01nbnJXVERSUjBrbk9TMFlUOTVKSUtTSC1wYW1sV1k2eS1Gc1RVYXd0TkxSbjRrclNtMlE?oc=5",
-   "date": "Fri, 18 Dec 2026 15:30:28 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Sectors Bracing for a Pivot as US Midterm Elections Loom - EnergyNow.com",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGtxSXRQbE1BelNfSklVT2lPeWRHY1Atb2hvbktEZWI4MjQwSmNxUHVmRjYyYVJzQWx6M0ZNYzFmMHpxM0hjR3R4WTQ2dFNadzItQzhJTGY5NTBlQ0M4YU5zTXlkdFVyWFlzZHpMckpUa1ZmTEtkb0w5akF5YWhtc1RGbGZXN1M0T0FTYURzcHQ?oc=5",
-   "date": "Fri, 18 Dec 2026 11:51:12 GMT",
-   "vu_le": "2026-12-18T15:40:43.217282+00:00"
   }
  ],
- "erreurs": [
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
