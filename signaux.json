@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T02:20:47.940387+00:00",
+ "mis_a_jour": "2026-12-19T02:30:39.427350+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44023.36,
+   "prix": 44009.18,
    "devise": "EUR",
-   "jour_pct": 2.75,
-   "mois_pct": -23.33,
-   "volume": 25.99284022,
+   "jour_pct": 2.72,
+   "mois_pct": -23.36,
+   "volume": 26.11614116,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM01EY29vd1k4VFBvQ0pidVBYc2hCc0xaZG9TVWx5blQtSDFBUkFaeUpXOFh2eE5sNUpPQnowRF9MSGtVc0dJWFJ2bHQzRWpOQnBQTkt2NjF6dldaN3VyRW5TYUJ5UDE0dHRKRzVZQWZCQXE3ZFlpbGdBc3ZMSHkxdVRLMFhTY0g0ZUtHM1dHaDh1aEJkZndmN0lELXJ2bEp5MENta05UQkJscTg2TVl2VE05NHJndnA0a0duREtOVlNRX0ZRMi1HR29GV2pGb3RkSGJZOFM1cXBqVGNoRHpoTw?oc=5",
+   "date": "Sat, 19 Dec 2026 00:56:19 GMT",
+   "vu_le": "2026-12-19T02:30:39.427350+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic clôture pour la première fois au-dessus des 2.000 milliards de dollars de capitalisation boursière - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54Y2ljS1YtdjNfY0YxaWZ5NXFadThMQVhkRVZWSXluZjF1a3E2UlFzWWxuLTVUaFRkM1hmUHZXbFBJM2FrR3pzcnVjLUJacDZsYXNfb1U3VV9XMHJ4U1pQY2xpZw?oc=5",
+   "date": "Sat, 19 Dec 2026 00:23:00 GMT",
+   "vu_le": "2026-12-19T02:30:39.427350+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "KERING Cours Action KER, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jYmZZTEczYXY5cmdWUWNidkszQzI5MnJlOGlGcnBPQUtvb24yVkxJY1dMNFFZd1dxX2hPYTVKVkZKREgwLVZ1QUVkUzdub3RKbEE?oc=5",
+   "date": "Sat, 19 Dec 2026 01:03:47 GMT",
+   "vu_le": "2026-12-19T02:30:39.427350+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese University And Regional Leaders Launch Quantum Technology Cooperation Plan - Quantum Zeitgeist",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVZKQzBod1lpbUFSdVpEQUNuV19QTkhRRlN5bU1jd05lTzZtbUltYkpQTTdpQ2ZxYVdOelFhWXVmVXRrYVhDVG1IaDJnS1NaOGhqZDdKVXpKc0thNlFaZG5RWWZ5cHpJeHhSdkVKY1BxZ3prc3J0a1NqT2dOSV85TkF6OGpPeEFZaEpZQjB3?oc=5",
+   "date": "Fri, 18 Dec 2026 09:42:21 GMT",
+   "vu_le": "2026-12-19T02:30:39.427350+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "What Does Rio Tinto Group (LSE:RIO) Gain From This India Aluminium Smelter Deal? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYVZVQmNZaXFfM0c3aXhiU0J3dTQ2S0NocERPcnZQUWVSNG9IeWw3LWxEdUJITDhuT05TZFU5LWcxeUduZ1dRQnJzSFFvajJ5Y3hVVTBVWWN6bnZ3WGtvNjZjSUpEdWxXZ2V6WGpPWm5uNmdFQTMzbU5fTDk1QUViZTVBSnFob3pwT294aXMtdlFEWFhFd2c2czdyY3c3UzI2SGRmVUd6bmJSUEVaWlItRU55UlVGNXNGdlpfWFlBeDZxVUd6cnF5TG13bU9xWUxrYjRPWNIB2gFBVV95cUxNanZudjB4blJiQjIzeHVCSVdhOUItZVU5UTRJX05JVGJhM3RCS1hGdGIwTEdtOGk3RmlJVlJNMF9EOW9BT2xnNmt1ZlpuYlFqbFV2RFJPb3Z0WXlpSko4ckljS0RpS0QwWG0xaHhnNXBEaVdrWEJrUTBUVURQb2VVTGVBVDI3RnBXTlRwYVVCTDZra0YyRUp2dXFOdm02NkdWSERTV293SzBBOS03MXRaRFZqcHhUQ2hiVHFHWkVOS0RoQ2huVVFWaVJyOGpGNl85OWlVTnZ2VlIxUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 02:13:09 GMT",
+   "vu_le": "2026-12-19T02:30:39.427350+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "CREDIT AGRICOLE SA Cours Action ACA, Cotation Bourse Euronext Paris - Boursorama",
@@ -6531,44 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
    "date": "Fri, 18 Dec 2026 10:02:41 GMT",
    "vu_le": "2026-12-18T14:30:43.820617+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stocks Midday Update | The Hang Seng Index rises 0.83%, while the Tech Index's gains narrow to 0.02%; pharmaceutical stocks advance, with GenScript Biotech up over 7%; Crystal Storage Technology surges more than 50% on its trading debut. - 富途牛牛",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZklVQ19MaVpOU0JKR0MwU25GM2UyZDFJellzZHVEdWlyQm1OSU1iRHZsRlhEUEJvVjFxY0xNc3JLeHZYcmd0ZzdndVE3enFkOHB1bFQtV3JYRjVCX1V5Y1RmeThlOXNPblJmR3FCNEF0QTJDdEVBTFBWTlFtREpxbndrUDBNNDJINUJzNDJZNkJCNHcwdmdxU3dBTTRNVVl2?oc=5",
-   "date": "Fri, 18 Dec 2026 04:10:41 GMT",
-   "vu_le": "2026-12-18T14:30:43.820617+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Custom AI Chips Could Give Marvell a Bigger Role in the Data Center Market - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNHNjS3FBOEF3VXY4clMwc0FwNW16VVNYd1pHOGR2c0xmVXhVcjlVVGUwZzBRUkRmN2xtVkdtbkhJa0E5MVdsNGQyaHFURl85VktUcWFVUW5SZVM2M3U2djE1ZmxMUmFNcFNQaDF6M2Y4VG1XcmFWQ1JkSjdqM2JlczkwTndHcmVlZ2pzZ0FTMG9iVmg0Y1NKWUlmb080SXZreVMwNm1HRF96U1VKa2l3OWRaV25vMDlxUGc?oc=5",
-   "date": "Fri, 18 Dec 2026 14:17:00 GMT",
-   "vu_le": "2026-12-18T14:30:43.820617+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Wary of Anthropic Stock? Invest in These 4 ETFs Instead - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUFNoQzQzSkNtUjhzRTF0UmVfVi1UMGQ1aXBDZHViRW9NcVIwR3J2MTJHZWd2djBZN3cxVzVPblljcFNqakxOSkRybkpEMS1NdFktbVFpWVdrR0hjTU9XMV8tY0NlZFA4QmhaRXhpbEhxNWMxZGlzcFRUT0JhbDNzYlZPUVBqY2NNS3Bub19QdmRyeGxkMjdPVFFDWTRJXzg4SlZBdGxYYThtcS1nVmpj?oc=5",
-   "date": "Fri, 18 Dec 2026 12:01:00 GMT",
-   "vu_le": "2026-12-18T14:20:41.951286+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE devra probablement relever davantage ses taux directeurs pour ramener l'inflation à 2 % - Boursier.com",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOM3VscGNGSGZHbkVBQks0OTc4cDBPc3l0bWRINW9XVjVyQ2FQZC03eUJNNkt5UmRwdWJTdkxJWXF0bG0wY2NQcVMtUjIxVVBSdzZpUDhNX0hRNUEwVjBYb3NEbUpNZWMyNlNrUVA3OW5FREc2TGE4MnlmdXVtbkxJWjRFRDkwb2VudWNtTlNNN0xJQmN4Z3FLSDlZV2RGbVhoaGtWMGdhaW1FcHpSZG1fVzNtR0puZzAweHlCZGpkVEhnbk4wcnVKSjJ5bUxESENOUFNkbXlkRk5XQmZOTmNYN0dRTW1DSF82RElv?oc=5",
-   "date": "Fri, 18 Dec 2026 14:14:00 GMT",
-   "vu_le": "2026-12-18T14:20:41.951286+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Low Trading Volume: Hong Kong-Listed SMEs Facing Capital Neglect and Market Invisibility - 36Kr",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OMGJFZGVSdHRETDJ2M1VRQTRHbnV2QU9jZWFNeGtuR29SeVdQLWM4eU5fNW5yQ2dwc2ZPM0pBOXZHMVpWYjgtcFNvRGczVHlnVEdR?oc=5",
-   "date": "Fri, 18 Dec 2026 08:13:33 GMT",
-   "vu_le": "2026-12-18T14:20:41.951286+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
