@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T07:50:50.549548+00:00",
+ "mis_a_jour": "2026-12-19T08:00:46.595660+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44201.53,
+   "prix": 44321.27,
    "devise": "EUR",
-   "jour_pct": 3.17,
-   "mois_pct": -23.02,
-   "volume": 38.58147186,
-   "volume_relatif": 0.15,
+   "jour_pct": 3.45,
+   "mois_pct": -22.82,
+   "volume": 39.41902663,
+   "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic clôture pour la première fois au-dessus des 2.000 milliards de dollars de capitalisation boursière - La Libre.be",
+   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPT0NlNm16N05aeVRfdXBKemxFNXUyY1p3dlhselpoeFE0dHlLZ2R5NGs5Tm1EaTU2SFJUZjVab0UxWFh6cURLM2IxMWxkTTZjazZiUmJ1aGVZUjJQa1Yzd0V3Yk9ZT3NqZ3l1REhtOEU0VmZyMW1DQjg5UDVwOGdBTzNwbEdnSVY2OWsyTXlaVXJNSFpqMmhJX0ZPRDFyeDFnM01rbmgwNjhBNGFzbUFNbmJhYmEtLVo4bDRXbnA5b0hPcXBGV0JWR1VXSHFFVEZQclJ1VnBXWWd5WWNiakxCZ1ZEN2pOQy1NWFhQY0ZRT1p6Uy1EUXdFNk9zMTVlTHdYZjR2ZlA4MGJqOUJVbW44VGsyZFBNTWYtcFVPQmdxWHJ6bzdV?oc=5",
+   "date": "Sat, 19 Dec 2026 06:24:00 GMT",
+   "vu_le": "2026-12-19T08:00:46.595660+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic clôture pour la première fois au-dessus des 2.000 milliards de dollars de capitalisation boursière - Le Soir",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWQ2QldQTVhrRW1yRnV6cXJHNmktZk82cVRaZE82bkpOcG9BZ3ZzN3dLOFpXbTRPQXJWSEhndnNFUTFweXZSdXA2ZG9DQjRaQ0p1TS1EeERkZmlnVkNkRVFWb0F1T3ZEaUZkR25PMTF6dEQ2aWlSaXJibU5ITnd2TExLWkFnOVlIX0NTR2IxQ2l0blZwYV9YcHZ4ZE5YZFBrdXg5M1dmOGlidlFHRUhkM2xleWx0RGJSTFhmNUpkYWd0U3Jxd3c?oc=5",
+   "date": "Sat, 19 Dec 2026 07:49:17 GMT",
+   "vu_le": "2026-12-19T08:00:46.595660+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "META_TITLE_QUOTE - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
+   "date": "Fri, 18 Dec 2026 21:56:34 GMT",
+   "vu_le": "2026-12-19T08:00:46.595660+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Taiwan’s Foxconn aiding with probe into chip theft - The Arkansas Democrat-Gazette",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1JGRVkwemFGRG1aSTMydTFrM05VYkFocjFjM3ZGd1FUSlZHb2hqalU5eFd5RmJuRG92R0daMHFpQjZvVmg5XzJ3blNIaDNDc1V2M2g2YURLdkFJMkhLSXUzM2ltd3U2YjZraE5JT0tLZ2R0V3hiN3R0YlN1M29ROWdfMmx6VmRrWjh6M3IzWGRoTWtNSXdMQjFDdS1BVVE?oc=5",
+   "date": "Sat, 19 Dec 2026 07:54:00 GMT",
+   "vu_le": "2026-12-19T08:00:46.595660+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nearly 100 Nvidia AI chips worth over $600,000 stolen from Foxconn’s Taiwan facility, sold to China and HK: Report - The Statesman",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMGcydHR0TExxQ2ZRdjNWOUVjZ3hOajFjYk9nQWNpckp4RXJpb1VXTHQtNHpDLUJrU0hWZVhWYkd5MnJQQWJ2SHZHbEJKMjJlS0FFWG9nd2c1eEpQeFFPMkladmNDemRYRmFSWF84c2t5TkZLUDk3QXh1bzRxNnY2c0tMWXZqcHFIMDlKcEw1ZTJOU0k2WFJwUGc1Yk9CNWJpUld0VlBZTVZWakgwX3MzQ0pLV0hRdGUzeHdaWFNuaVJGallfWXB1VEVzZEV6OFJ6OUVXRdIB2gFBVV95cUxPV0d4ajV2bWdRVmo1UG1PdXl5eDUtOGFzUFRWcTloR25USzhxU1lhUmY2dVkyYjVKR19nVXg1YmdaTGJtdG92cDIxakU1cW53aUxmYnRmcDlGRHBRb1RIMGdXNmR5TlZoZXZCeG5aeF9VZVFWSHI1bEJFRVRwbjBCdEdOamlkVURJT0htX1FmR0J6Z0hqMUx0cEd4SXpKRHcxczU1WC0zWnlZVVNKWXJoZWVROWZUUW85YkJVdktaR2dPZTVLN3NqempaMTVjWnRSWVM5Z19KcWVrUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 07:41:00 GMT",
+   "vu_le": "2026-12-19T08:00:46.595660+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Fabrinet (FN) Joins Russell Indexes, Is The AI Driven Upside Already Priced In? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNmRIa3Y3ZG1DelBYNF9uTUdpNkpFOTEyTmgyZTNuR3A4em1PT1UzZmExRm5aRG1fNm9Ba0o0cHJZTkFzTHVtN1pla3ZqVWNMM1NlaVlMVXlfQU0wc2JiNUxGbHo0SDVCeEJwd0J6WG15VjRadzk2WEVsNER3TXVsQjk2V3phQnVIYU81elRsYl8tdnV6bk5JYWVNeXZRazVlU2VFTVFaLWlnQVNmVF9nQjhTUWVfNFViTzNn0gHAAUFVX3lxTE1SQU56d2VNWFVSTUNQWkJJT09RbXd0Z2RoQVB4Qnlld04wejNMLURwVXFWTFN1SkR4Ym9ObjVjVExseG5pY19oMXduSHhXNTh5cWpOOXM1YjlrZmRTWnZuWEtkaHMwVFBEbEk4S3F1c0tmWm42N2txN2RGNXd2aUhfbG1lRVdZc2g3MnpoUG1DcDY2Vld0eE1FOW11U0RHdWtWaEVGcXlmR3E2SjQ3YllSNmZLYmxNMTFPTUZhcDZCdw?oc=5",
+   "date": "Sat, 19 Dec 2026 01:11:46 GMT",
+   "vu_le": "2026-12-19T08:00:46.595660+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PGIM India Emerging Markets Equity Fund of Fund - Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxPOTRpV3pvQUJXcmxBQUUwVjBCWk12MmFHelZoRXhvT0E1RXh4UnRLYTd0ejBJWWJDLVNVTmQydV9UUS0xTHZJZXNKRzRPYUxsLWRLMzZxcXRCSzllX1czZzlGbVdFcDI1VXBZR1BPSG56UHdpcFdna2lzTVlOVWdUQ3Fra0xXS1dzdDJVRU12bEtZd0lQQjlTRmxFX19PazAzb2xsa1k3OXMwRWVKWUpUSExkdzFvLUlNYkdHeTM5eEg0ZXNjbUdHNWZGN3VhMXVzMVRaSVpBU0duQ21Xd0RXV0RRZHZGbVl2MnZyNy03Ti1GZXZkd0VvR045Y0VlaDM4c3ZaZGxwbWZhV2NWZGY4Q2p3OGxBTU1oRlpqOFJ1M1hTT3R6ZVFBWm90eTF3UU1YcnFBNTh1b00taE8yQVdQUEZ3UDE4MGU0aUkwRGMwUTVPdWp2VkJzRjdB?oc=5",
+   "date": "Sat, 19 Dec 2026 06:33:28 GMT",
+   "vu_le": "2026-12-19T08:00:46.595660+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Coinbase Could Become First-Ever Public U.S. Crypto Exchange - Legal 500",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVWdNZGt1Q3cxbTh3M3p6YW1MLWNrRVpYeENyeExVN09iTGZNU3NpLVZwRkJfejhNZWZTdGhid3ZZU3k1emdrbmE0UElkN2psbzZoRjlIYThsclF4UHNXV3V6MW9OcVlHN0hPX3FESXdUSDZNUXhqNXo2UWdhNm1BbEFiZENUa01pdmpIbHEzQ3dOdHBDdHJKRkRMN0tFNjcxSDE0VUZDNlpkYnBKYjJzOEZrdEt1MVg5UHBkRWdB?oc=5",
+   "date": "Sat, 19 Dec 2026 00:30:41 GMT",
+   "vu_le": "2026-12-19T08:00:46.595660+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "IRS Eases Tax Burden On Foreign Crypto Stakers, Offers Relief From 30% Withholding Rule - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZlNqalE4V3FDc2txbzhBS0hfN0FPUDM0dDBpTk51V1JFQ0NMUVdKNlAzdUFXZ0hIbm5wYUJlX2dzTjBfQWEtWGVGVFN2d1RObVBONFUxdjlmVFU1WXJwbTZHOHhkZFBYR1gzV2hPNmlrVEhjRjBCeVVMdzk1YXh6TVJod0NSSFRaeW4tbUl3VmxqMXNGSG1oUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 06:58:00 GMT",
+   "vu_le": "2026-12-19T08:00:46.595660+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "CAC 40 : une année pour rien - Le Revenu",
@@ -6503,85 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2tOSnZONW1TSUxtajd6clBKc3ZTMVhFTjlMR3NFVzZSS1ZuSi0zeGNKY1FWU0xzWF9tNmFKSlVFY09VQzE1V3F5YXZyOXFBMUZJcUdyanlLdkUyV2hTRHpDUTRHMWhhYW51cWtCYU43TTNtQUlkeTBGRnJobGJiVVhiaEdRZnJ2MW1DdXYxUkZ4cHhCRG5EQ1J3SWVPeVdzejJHSFFCSlV4b3BJd1BJ?oc=5",
    "date": "Fri, 18 Dec 2026 16:09:36 GMT",
    "vu_le": "2026-12-18T16:10:41.263946+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 18, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRjM5a29pdW0xOEtwZkYxNW9WS0F5U0ZhenpEZU5vS1E2R3hueXZFaUJ3QjhWWnNlN1BvNXhUb1hSc3BMN3pWTHlvekZyTkJHSXVQT00yZEJ6Tnc1b01tOC1kS3lKRWotUU8za2tPb1c5TG54Ri1EMjMteHRrWFZ4Y1cxZzFaWU5NSHduZ0J3SDRHaVZqODFkVkxmcGNwcDZhSGE5dUZ3dmxja2tRWTlz?oc=5",
-   "date": "Fri, 18 Dec 2026 16:05:39 GMT",
-   "vu_le": "2026-12-18T16:10:41.263946+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase's Stock Perps Launch Expands Reach Beyond Crypto Markets - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOHY0TEdKUVZTWDZ3eHZaTmVnbXJwNzR6bnJpbmVTaE9abFc3bGo0dmxzbV82VWo0dTN5cnpRT2c1Mm9DWklRZ2JIeE9PQXZsdDFULWdjZUIxX2EyN3RUcFRkN0d1OU5DN2phYkFQNWcydWRIWi0yeWtzUVNCekktV014ZFpzSXN1X2J6a3BB?oc=5",
-   "date": "Fri, 18 Dec 2026 14:56:00 GMT",
-   "vu_le": "2026-12-18T16:10:41.263946+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "MU Shares Slip 7% Despite Earnings Beat, Upbeat Guidance - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMi1kVlE4MGV1ZXRMNTFWakJGNkZxY1JjaFU0WHhleFdaZUdMZnAwaFBXNnpodG9oNml1QTg5LXFMUUJhaEdWWHRpVFg0ZW9vQmdhRzJQNmVVRV9KNjZzU1lSSmh2ZnBWZzBhc3BIazRrY0o3Y0VEVFF1M2ZCWEFIZHMwYVJLVUVhTU9hQzFCMkdGNlp6MGI0dg?oc=5",
-   "date": "Fri, 18 Dec 2026 14:52:26 GMT",
-   "vu_le": "2026-12-18T16:00:41.963440+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Chip Stocks SanDisk, Western Digital, Nvidia, and AMD Are Falling in Premarket Trading. Here’s Why - TipRanks",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmlXanBRTlJ1MTh4TjB0QTh1VnVHc3VQdHV1WlVqcF9MVWxYcG1uekJUUmVpRndzb2prMjhuOWFpcHZXS29vQUFsSGpZeG1EXzQ5a09SOEtrZENVZVZpMnVYTk1GN0hacDJQN3BOcTlEZXVtUUxNY29JcE1GU0lZeHM3UE1LcWM2ZVNtNGZwdlNLbDllbnhsdC1HSnZZR3lnMEp4LXR2RnM0ajdtTVhCTk1nNjJOd3RW?oc=5",
-   "date": "Fri, 18 Dec 2026 10:53:45 GMT",
-   "vu_le": "2026-12-18T16:00:41.963440+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzFJLUxZTnBheUFmQTRZc0VSbHFNa1pfVEVGQklIb2JnSW8xZk9DcFZyS0EtZDU3WGNKX2EydFhUdHpIOFUzM2lTVWxhd0VIYVBtakRUVnp6ZF91dG02Nng4cEF6eHh2QkxMNXZQOV9aaFJVMU9Uamc1UGw2MXRDQ1VFSWZpdlktYm5WV2dhV3V5VE0?oc=5",
-   "date": "Fri, 18 Dec 2026 01:47:00 GMT",
-   "vu_le": "2026-12-18T16:00:41.963440+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "What Mission Produce (AVO) Said on Its Q4 Earnings Call - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1F1aUZMTzFaaXhFR3JRS1NsdUpSclBhaTBHRVJQVmduNllRQ0twNEdYdFZJUUd3Mk9zZnY0YllFSVh1V3NNMVhwRk16RDJkV2tOcDFXN0RFV0tBcXkxWmtqdm9ibTlXYmNobFMxU2EwX2puWnlhblhOLWpzbllaQjV2RDJFdEJ1c3AxUmVOdXNzSE9lZ0xNOUVsWWZNUEh0STdkX0F4cl9YaUZaZUVEV21kN3k?oc=5",
-   "date": "Fri, 18 Dec 2026 02:06:23 GMT",
-   "vu_le": "2026-12-18T16:00:41.963440+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wall St rises as megacaps, financials offset Micron warning impact By Reuters - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnFta0ZNYlMwVVBDbkR4eF9vMzVEM2QxV2ZWdFY1WVhjVG5LUnRYeDRLVXh2d2dfU0JFX2kzWXRKV3RUd3cwWFpRYkE5dVl3RjNUajRTRHU4aXBRbGh3STI0NDBKZ0VuajM3WkdrVEsxbS1BZXlxMW1Cb3dnTzUxQnhkUThjTTlBa2FoUXdab0VNVUw3VTFjN1lUN2tRRFo1NWIzdDFYNFZySVZJcnZCN203c01tbnlPcXU1bThmbUpiUms?oc=5",
-   "date": "Fri, 18 Dec 2026 15:56:15 GMT",
-   "vu_le": "2026-12-18T16:00:41.963440+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Why Is BlackBerry Stock Trading Lower Friday? - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONlFyQUpvOGdncUczLV9rYjc2THVfbTBDQW5PU0NrZmx0dzJuYllhdW5KbzNOT3Nsc0VqcF90dS11SVdkZ0xEdTZBMnFCbEY5cFZxVU15blEzU05mbkpPdmNnekR4OFFXck1qQWRCakJmNnE4SGJYZ2xZU0xncHd2OEExTElpWHlqaWRtVlpZZ01jc0tGTTVkZ2loVGsyamNEbVY4?oc=5",
-   "date": "Fri, 18 Dec 2026 10:12:56 GMT",
-   "vu_le": "2026-12-18T16:00:41.963440+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Scholastic (NASDAQ:SCHL) Posts Stronger EPS and Reaffirms Fiscal 2027 Guidance - ChartMill",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNako0Y2gxR203ZUpSOUJobzlrMGhicFRJcU1DRXR0X0hJRXdXaWNXTGdENDVBTTREU3NCTk9NTGRSenQ4RWhSa0c5X05nTmo0cFNZdEFUM09NUUVVMmxVdEpZOTZQMGFwVVI5N3Q3dWZyaGxoOTBIbzZGVk1PTzBBc0tYdGwydl80eHQyazNibUVGRG5jZnVBODFOak1HYWJVMGVuYlg1VU5iQjVNLURUM0JCNFh0Z3FuQlRsX0FrLTdqeFlvZVE?oc=5",
-   "date": "Thu, 17 Dec 2026 23:02:02 GMT",
-   "vu_le": "2026-12-18T16:00:41.963440+00:00"
   }
  ],
  "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
  ]
 }
