@@ -14,13 +14,13 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43236.71 EUR, jour 0.92 %, mois -24.7 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43252.4 EUR, jour 0.95 %, mois -24.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374539863.3142857, PER 0.1, volume x6.29 la normale
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 400 %, mois -25.04 %, prix 0.008 USD, capi 2970683250, PER 15.2, volume x3.69 la normale
-- Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 61.36 %, mois -11.47 %, prix 3.55 USD, capi 1086391828.8181818, PER None, volume x5.02 la normale
+- Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 61.36 %, mois -11.47 %, prix 3.55 USD, capi 1086391828.8181818, PER None, volume x5.03 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 54.82 %, mois 115.08 %, prix 13.98 USD, capi 1045863466.4385382, PER None, volume xNone la normale
 - York Space Systems, Inc. (NYSE:YSS, secteur Electronic Technology) jour 36.88 %, mois -2.37 %, prix 4.12 USD, capi 558545914.3122923, PER None, volume x4.43 la normale
 - trivago N.V. Sponsored ADR Class A (NASDAQ:TRVG, secteur Technology Services) jour 34.75 %, mois 21.53 %, prix 5.08 USD, capi 267049174, PER 45.1, volume x4.23 la normale
@@ -30,7 +30,7 @@ POSITIONS ET INDICES :
 - Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 25.55 %, mois 65.34 %, prix 21.18 USD, capi 368583073.05275637, PER None, volume x2.87 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour -83.4 %, mois -53.97 %, prix 0.58 USD, capi 426949759, PER None, volume x7.89 la normale
+- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour -83.4 %, mois -53.97 %, prix 0.58 USD, capi 426949759, PER None, volume x7.9 la normale
 - Nanobiotix SA Sponsored ADR (NASDAQ:NBTX, secteur Health Technology) jour -39.12 %, mois -28.34 %, prix 19.7 USD, capi 1595294544.36872, PER None, volume x8.16 la normale
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour -38.39 %, mois -35.38 %, prix 2.52 USD, capi 1501914186.8388002, PER None, volume x9.19 la normale
 - Chaince Digital Holdings Inc. (NASDAQ:CD, secteur Technology Services) jour -24.63 %, mois 0.85 %, prix 3.58 USD, capi 393813601.7389474, PER None, volume x1.19 la normale
@@ -278,7 +278,7 @@ POSITIONS ET INDICES :
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -1.05 %, mois 173.08 %, prix 2.84 USD, capi 419561152.989547, PER 13.3, volume x0.81 la normale
 - TRex Bio, Inc. (NASDAQ:TRXB, secteur Health Technology) jour 4.59 %, mois 134.37 %, prix 23.46 USD, capi 675381839.3446277, PER None, volume x3.17 la normale
 - Pasqal Holding SA (NASDAQ:PSQL, secteur Electronic Technology) jour 5.86 %, mois 129.41 %, prix 7.41 USD, capi 1573096212.2014287, PER None, volume x8.06 la normale
-- Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour 0 %, mois 128.91 %, prix 23.44 USD, capi 18746466619, PER None, volume x1.12 la normale
+- Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour 0 %, mois 128.91 %, prix 23.44 USD, capi 18746466619, PER None, volume x1.13 la normale
 - IQM Quantum Computers Oyj Sponsored ADR (NASDAQ:IQMX, secteur Electronic Technology) jour 7.15 %, mois 115.42 %, prix 14.39 USD, capi 3542758914, PER None, volume x8.4 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic franchit pour la première fois la barre des 2000 milliards de dollars de capitalisation boursière - Le Figaro
+- [Anthropic (FR)] Anthropic clôture pour la première fois au-dessus des 2.000 milliards de dollars de capitalisation boursière - TradingView
+- [Chine et Asie] Hang Seng higher Friday, tech index flat on mixed tech stocks: analyst - 巴士的報
+- [Crypto] HYPE price on Dec 18, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts - Yahoo Finance
 - [Intelligence artificielle] Shutting the Back Door to Beijing: How Weak Export Enforcement Let America’s Most Advanced AI Chips Reach China - The Heritage Foundation
 - [Résultats d'entreprises] General Mills Stock Yields 7.9%. Is the Dividend Safe? - 24/7 Wall St.
@@ -455,8 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Wall St rises as megacaps, financials offset Micron warning impact - Merced Sun-Star
 - [Résultats d'entreprises] Wall Street Rose, But Micron’s Warning Hit Chip Stocks - Finimize
 - [Petites valeurs en croissance] Coherent (COHR) Stock Could Be Pricey On Fresh AI Data Center Deal News - Simply Wall St
-- [Défense, énergie, matières premières] Japan Is Spending Way More on Defense. What That Means for Lockheed Stock. - Barron's
-- [Défense, énergie, matières premières] RTX Stock Quote Price and Forecast - CNN
-- [Défense, énergie, matières premières] A Congressman Who Oversees the Military Dumped All His SpaceX Stock - 24/7 Wall St.
-- [Défense, énergie, matières premières] RTX, GM Shares Edge Higher As Raytheon Taps GM Defense To Manufacture Tomahawk Missile Components - Stocktwits
-- [Défense, énergie, matière
+- [Défense, énergie, matières premières] Japan Is Sp
