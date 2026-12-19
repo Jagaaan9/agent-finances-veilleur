@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T22:30:39.279285+00:00",
+ "mis_a_jour": "2026-12-19T22:40:44.608032+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44152.91,
+   "prix": 44151.51,
    "devise": "EUR",
-   "jour_pct": 3.06,
+   "jour_pct": 3.05,
    "mois_pct": -23.11,
-   "volume": 89.56506777,
-   "volume_relatif": 0.35,
+   "volume": 90.92991387,
+   "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Trump administration blacklists Megaspeed unit, World News - AsiaOne.com",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHotd2lzMnhoSFpkQ1cwRXNWYjY2cTBYQ2EyTFNFRmFFR0dqWjVocU5iVkVPYnRhcWd3cHp3b1dOcEdyLXlxb3RuWjhYUmpZTHBBYWJpejlOZTNCeXMzTngtaDJjaHJjRWFVdjVtcUhqeFYyZ0IwaEtsR2NvUktPSTNn?oc=5",
+   "date": "Sat, 19 Dec 2026 02:33:58 GMT",
+   "vu_le": "2026-12-19T22:40:44.608032+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist - CBS News",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMFVLdmR5R2VENmVSejZhSEo2MTRrTU1qa2RncmJ1MjhucnRBcTNFMzB5Y3VmOFNQZUI4MGZmVVhNYmhBY0dVenBpb1BnYWk3NHR1SE1JMnNpR01uTmdDN0hWbGVDS21PZHRvc05tSG10MjZIclI4UW8temllbVRkUGVkYU42dDlTallySF9USF95VUIzRS1fUGVR?oc=5",
+   "date": "Sat, 19 Dec 2026 21:52:31 GMT",
+   "vu_le": "2026-12-19T22:40:44.608032+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Franklin Equity Income SMA Composite Q3 2026 Commentary (FREIX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPXy1EUERCZGhSV0E2UUU0Q2ZjVmg2QzVKMWlZd0E4eUQwNExHUElBeXVWaFFYNE1Kd2tEcXcwaFcyZnc0QlBwRHFNTWNVVVVXUFEyVDQ4c2ZGcUF6Y1p2ekR4WnRGVlotZnZSUW43NW9ubDkwTVhOTU8xLUNtVXhBMXdEbXd5SkhSTDV3ZWp2LVd5M3lfWlFzbXZ3VGxENlpONDkxbXRnQ2FBQ1hFOENicVkzd3BZQXdQOGNsenBB?oc=5",
+   "date": "Sat, 19 Dec 2026 04:25:00 GMT",
+   "vu_le": "2026-12-19T22:40:44.608032+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Does Nordic Bottling Transfer Change The Bull Case For Coca Cola (KO)? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZWh5Y2pXMnd0Z0llTlkxeFVUUnFpOWtRdlhvb2hIYzNQVFJXUkk2Wlh0S2ItSnNkUVpCN1dIQVBXdWc4ank3ZWE0ZEpkNTJoaHJvX2RiV2lvNUx3LWtWanp4OUpyNC1KR2ZiNnR1UEtqenlxTWxpa2tsR0hrVjdWbllDbFdoeUp3QV83WlVNZWF5elY2QU5hNzAxLUhHQkJubmIxUjZzNkNqckozVEtqZ2FIa0F2cjBoUTMwVzR1R1NXNlh2eFd5czNrUnJvamxweFE?oc=5",
+   "date": "Sat, 19 Dec 2026 08:11:10 GMT",
+   "vu_le": "2026-12-19T22:40:44.608032+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lumentum CEO defends $115 billion Marvell deal amid stock selloff - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRUpXTU93UFRqYVlvazNqZVFyS09TNmNtRHRmakk3OHVxeEhoNmN0TmZ0UjZXd1NRbmFkbkNrUFhMb0ZHS1pvc0xIT3Ywc2FEUm5VZlpGSVV2STlDU3NjQVhUVUFocV9GOE1LMERWOFV4N3F2U3plc0NWOEpvX0Jrc3c2bmdvb2NzX0t2YURHcTJ0Y1FyckVrdzZTV1hsTXA4RXJNOXVRZ05QamZOb3ZVag?oc=5",
+   "date": "Sat, 19 Dec 2026 08:04:17 GMT",
+   "vu_le": "2026-12-19T22:40:44.608032+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Surpasses $2 Trillion Valuation After Six-Day Rally - cwibc.co.id",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2pLbUwzaHMySTJRS1BZZm9HOEtfby16VWxqVDBVYmFiWXBvTzZ1aGRHeVltT19oU0hwc0dxNnIxaTE0cHJoUmltU0hGMTZLanV2alRTM1FNdlpxYmhGTGlJOUVDSDhrdGVCN0l5ZWxOSXVmQ2VBdGxWcURid3NNempTd0ZhejA3NmViNXNVYkxaclI4bWR5NjJaMWFOLVdhb0pNaEg2U21YVnFn0gGsAUFVX3lxTE1KbVZVRWR2c3I0aGJTbVBaVE05N0hLZzNaU1FkcGZCMC01ek9rWFFUWEloc3MxSXVQRjJ6NjFBNjN0QmxJWk96aGFWN3dPTmtOeElQcjktcTBsSHkzZFU5bEJrZTF6MkVNNFJIN2xaM2pVTjVfS1JFWXc0MjZ1U0Y1amdxVDJFemZtM0tmT3ZMdDNPWmNYb05nUEtUTk5xVzB3SVZWS0hWQ1YyOFQ?oc=5",
    "date": "Sat, 19 Dec 2026 03:00:13 GMT",
    "vu_le": "2026-12-19T10:00:38.880985+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Werewolf (HOWL) Sets 1-For-16 Reverse Stock Split Ahead Of Proposed Ambros Merger - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUG0td01EOFlOazdqbGRTQTFTc1kxdVUyS2lIbDFqWXdmY2xfeUl1bXhwWWc1WkE4VXJhblpDaWszNkNhUEZtdU1WaW04TUgwSTk4T2xwUFpQT2V6MThmYkg4Vld3SVZac1lsWDdBTEVYeTRWOGZyX3BlazdrU3lldHo2ajlZN0hDNGRFd2VMNFRTYTR1SUN3X2x4ZXVqcWd5cHBCbnJYTQ?oc=5",
-   "date": "Fri, 18 Dec 2026 15:15:00 GMT",
-   "vu_le": "2026-12-19T10:00:38.880985+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "US Stocks Extend Gains but Chip Rally Stalls as Micron's Demand Warning Weighs; Dow Jumps 600 Points - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KN1VDanpmcm4wejJLZUd3TnA1R1EtaGFXekx2VUZPUURYTVI2N2hucXdpU1dKRVA2d2stQVhqdFB5MUNfMmlRTlBsSXpZMlpHRHFvOGJLZDVvcVRXa1FNS0VUdTZDNHgzYXMzNlJ3V3JkWE1SSEE?oc=5",
-   "date": "Fri, 18 Dec 2026 15:55:00 GMT",
-   "vu_le": "2026-12-19T10:00:38.880985+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "'Massive Breakthrough'—Shock Leak Reveals A ‘Devastating’ Attack About To Hit Crypto As ‘Extreme Fear’ Fuels Bitcoin Price Panic - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcjJzSFBvNGZKb012NHkzRGhNY2xlUXB5aGo4SHR3R05BNnJIZGVRMWlfcmJFZjljeUV4bTRXWk9nMm9GeUpIVGFyYTdpeXRERGs5UjJYMWs4c0hhOU5zbHRtNkVEYUYwdkVyZkt2R3FFU3U5VU9JXzRFbWlDd2dZOHk1dXVUdjdFMHh6c1lhYnZ6YjlTUThJMHBDV0NpUXNUSDByMEFULXMwMXdkenVNcTBxVkRaYkYtX0RiMXVSc1E0WUxoMEhVX0pmcC05a2M?oc=5",
-   "date": "Sat, 19 Dec 2026 09:55:20 GMT",
-   "vu_le": "2026-12-19T10:00:38.880985+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China - Orlando Sentinel",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTVB5cFNMbWFlNGRLSGdmVmxDemlQREJQZ2J6djRzUUN1Sy1KNVd1ZzNJZjRNb015QndBcVRhdHhiWVpiU3YzWGk0UmthN0N2VXpJRFFiY0diSU15UDVwREh0X3llQ0xhb1l5R1Frekc3Y3RpVV9ZYUdKb2UwX1RKUGJn?oc=5",
-   "date": "Fri, 18 Dec 2026 22:06:17 GMT",
-   "vu_le": "2026-12-19T09:50:40.377027+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Masonglory Limited Ordinary Shares (FFTT) Stock Price and Data - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jUF9aTzRtWnhVMnpFZnVZeVdTaGJ6Rm9PUEkzdHZlVDEyUldVT1pBTWtiOFBBZzJzcmtLdk9oUVVSX25ZaHhmaW5wbXl4eFRtZ281aWRkbzFMRk9vYWJmX2kzWGlxNWpV?oc=5",
-   "date": "Fri, 18 Dec 2026 13:29:54 GMT",
-   "vu_le": "2026-12-19T09:50:40.377027+00:00"
   }
  ],
  "erreurs": []
