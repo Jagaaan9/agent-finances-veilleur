@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T11:10:39.003809+00:00",
+ "mis_a_jour": "2026-12-19T11:20:52.551828+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44174.64,
+   "prix": 44227.63,
    "devise": "EUR",
-   "jour_pct": 3.11,
-   "mois_pct": -23.07,
-   "volume": 47.88513493,
+   "jour_pct": 3.23,
+   "mois_pct": -22.98,
+   "volume": 47.91500922,
    "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Les plus grandes IPO de 2026 : où en sont Anthropic, SpaceX et les autres au 18 décembre ? - Admirals",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNTJ2enp5ZkNxLS02M0txdkRNcEpmR1o0N09BbTdraFhMWkxLdC1PeVd0SklKd1MxR2FwQmxuUXRJR3lPR2haQkxUQ2hCT1B2RG9HRzZpbzZrb0xMY3ZScWhfejBMXy1kZUpLdnlMWUFZSWM3elFIY01DRHJDNEFhcEVDNVVNeUxMY2o2Z3JHMEY4dlpuc0pjV0VBbw?oc=5",
+   "date": "Sat, 19 Dec 2026 10:27:30 GMT",
+   "vu_le": "2026-12-19T11:20:52.551828+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Micron slides over 10% as sales outlook raises concerns over AI demand - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQd0JSNEFoczZxRDd3LTVYamhZU09YUjB3RmYwRlZIck01bEVwa05iM19TUnhkWDBObHd3c1lkN3pfNkQ5dDRGako2Y2huV0dCV2ExM1hvX3hIYWRCV3E1SDJMODc1MllvUFZaSUlEaHpKWkl6Zk5Ha0tzY3B1MnpjWXNEWV9BTHVhVUc3LWhhUVdDOHRWRng5a1I1RHZMS2FydE1CQllINkJvNGhZdHJJcDJ2bnloY2d5Z2hsbFRtTjdsT2h5RFhZY21NRGxmNFh3UW5oamYxSm5aMmIzVXFQS1lmTG15d3VfWndWV3JiaElpRXJ0VXBn0gH8AUFVX3lxTE43dFgwLTBCaU1pbVdaOTFEVENkSmFmWTlTaEl3SjlJeUJCQXUwUk9ZNEtYRXN4Vjc4RDF6UEJsUFBVazYwMmpfR1ZIMHRSSVVsUzkxNURRUWw0WG5vNU5lM2diaHUwUmV2dzF3V3FubmJTbHdvMUFtYXQ4cDFUa3lVTnAwUFF6VkxkM0paWkhsNmgxRFhpTVdLODVwQWpIeGM1aGY4ZDFEdl93SzV5bFVvakQxMUxaRXk2WHZPUWNxdXU2c1lUelp3OFpJWDFnVUN1MHZKRWRDSG42YVMwOHFwOVhzdklYbFZHeUhibkxFWlZVWWtxYkw3MVNKNA?oc=5",
+   "date": "Fri, 18 Dec 2026 18:19:17 GMT",
+   "vu_le": "2026-12-19T11:20:52.551828+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Micron Beat Its 86.25% Margin Guide and Guided 87% Again. Its Margin Has Stopped Climbing - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQThiUWZ1LTg4WWltekYwd3kybDRvY1JPMDU5cy1nTGd0ZzNTSlMzeXNMTklnT3ZfTUZmb3Eyd1JYMlVGckxrRG51b1dfWF9qWXY5Tjh4QW5ZMDlvUXNFYmFaX0xvR2ljRmZqTFRVVVRZMzAwTHpleDVwQkptUENDak95dU1HaTl6NWFzdUdaSFdLUWoyZFJlSlJXQU1zbkVPbFBiOXJPUEJsaXNXTzB5ZC1KYU43UQ?oc=5",
+   "date": "Fri, 18 Dec 2026 16:29:26 GMT",
+   "vu_le": "2026-12-19T11:20:52.551828+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "'I Want To Buy This New India': Foreign Funds Are Ditching IT And FMCG For These Stocks - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd0QwWmZ3WW5XclFmeWNKTFl5QjZKSDloaklxVGpReF9NVHlsSTl1Vm9DNF84T243TFljc2swSy1fbmNSMzRINmthb1pHM1hpYWh2VDk0OGQzT1BHUUN5Y3dPMXhZejBZcmd4R3M4bmJMNGFOb2JzWUlHZ290X2lRSFBTTU1jTG1XbkJVcEtGRVJzOW44ZDd4aDRQYXktYnhVWC1CQTlrRmdubnBkMm5nUWp0VW9zOFVaYWFwakJKekNxVEl0NG5aStIB0AFBVV95cUxPQW91b2JPWHlHbUFkZnNiNzV2SzFodFRla1cxTmNtb3hTZUtWMWVrVXJ3QkJaczdfVE5aR1hVR3ktNkRuVzliSU9FZ0NxTWlfd1dLQUdKRjA2WEg4SVdOQ29GNEp0YUxQT1c4NXNwNkJrYzRsMmtDZmxDaXdmUjZfdU82UF9tQ09fR3QybjN6RmxvNGdMRWxIQThKQ2FKZUFmZ0UwWlpYVlZaLWs4NUZxbENXdHM0M01sOUdkSXd1cE1GLS1fVXluMzBVT3ZDd3pl?oc=5",
+   "date": "Sat, 19 Dec 2026 10:07:25 GMT",
+   "vu_le": "2026-12-19T11:20:52.551828+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Soars on Nasdaq-100 Eve -- WSJ - Moomoo",
@@ -6538,35 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONzRLSnpsdUZqa3hHYlBJa3NnUW9RcXMwTzN0clZDMnMtUHdYNmJZd09lSHhtb1Y5SHBBa1ZHUU93RmJHVFB5RlFCVUZETzVHenlFVEVMaEtnaWhuOHVuUzNldEdYU2NLV19WRnBDbmw5MEQ1TWRoT2pSanRsbTdzbG4zbGZlM3VaUU1JaWxnRFY4Si1aZ3NBVEhKUEFYYmRqWmJsdzZJcll2WnQ3c2NuMFg0SVJxbmpNRzZHVG5UMDFRZw?oc=5",
    "date": "Fri, 18 Dec 2026 00:07:32 GMT",
    "vu_le": "2026-12-18T18:20:55.503921+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "IA : Le Financial Times nomme les frères et sœurs Dario et Daniela Amodei Personnalité de l’année. - Agenzia Nova",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMHBVTmZXNGVHYVVUdVphTUI1Z0U4b0ZfdDdUV1RoLUpUVV9pZVFuSGVIT25BeHE4d0xNVU0yTF92ZjZYYzVnZHFwNVRYb09Bazl0Y0FrSW1DaVNsU2Z5ODU5eGMwQ1UwajBFVDZManhWNnRhb1BIVExWdEp2Q1NJNEJrY25BamZrM2NNcWpQNV8yMFZ3MTZIei01SXg5U1NwTTRZRG1RNE8xN0NYazR6NGM3T09mYkI3ZWN5RUdkbWtBOWo4UHptZ3FrY0ZldG54VU5vOHFZZjhLVU1adC1GVmI0bE5SYlg0?oc=5",
-   "date": "Fri, 18 Dec 2026 13:27:35 GMT",
-   "vu_le": "2026-12-18T18:10:41.185319+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic AI Lab Ecosystem ETF - USD - Graphique Cours en différé | ETF | ANTW | US41151J4976 - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTDdBZ0RySEZUOElvenJuNXJGX0RmWGVKcUNuZ2hoRDNFc3JqSk1FTkVkbmo4MkdPQjU0MGE5WmJ4SVllU3lZaVBFaEVCRVZBVS11V2txVkRQZlYtUTFKVEtYbThtR1J3QlNyWU9qeHUzN2t6ZFJHT1hwc2RTUUFHZ3ZOUFZhandjTjRkTkdZczJURjRJ?oc=5",
-   "date": "Thu, 17 Dec 2026 21:00:00 GMT",
-   "vu_le": "2026-12-18T18:10:41.185319+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Daniela Amodei engrange 43 000 milliards de wons avec l'introduction en bourse d'Anthropic... et rejoint le rang des femmes les plus riches des États-Unis - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vQXZCYTA4V0dveWRneVhSbmZBTEdCcXlqSUhlcDF1eWZ2RU5XN3BWMWdxc2lvOWRZeWNTZ0QtVHAtMFZQbGdRdXJzV3Vxc3R4NG1IOGc3ZnZDZXQyVmtmRA?oc=5",
-   "date": "Fri, 18 Dec 2026 00:20:15 GMT",
-   "vu_le": "2026-12-18T18:10:41.185319+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14% - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGVRMVR6QjBtQ09YdVhmUGRCZjJRTmVTUXlLUC1lQ1dMY29UUW42RVk4V0RxTzhSbHI3MnA3VTV5UUhoN2E4REFuRXE1TlZjb1phTkoyUzlBSDVoZUt4UU9xbDZmUVpFSk0zZHc1UEVkem8yWW4wQTdGX1g5MFV3VWtEUE9ablM3eEs3OXNMN0VSX19jN0NlMTN2UEFPOUhSWjNjNmxlT2ZQV3lyNUE2ZnNOREt2ZWkxeWhJVTJKYw?oc=5",
-   "date": "Fri, 18 Dec 2026 17:51:00 GMT",
-   "vu_le": "2026-12-18T18:10:41.185319+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
