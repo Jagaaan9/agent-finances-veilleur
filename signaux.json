@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T04:40:41.273888+00:00",
+ "mis_a_jour": "2026-12-19T04:50:41.248234+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43984.33,
+   "prix": 43953.96,
    "devise": "EUR",
-   "jour_pct": 2.66,
-   "mois_pct": -23.4,
-   "volume": 29.82152351,
+   "jour_pct": 2.59,
+   "mois_pct": -23.46,
+   "volume": 29.970749,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "«AI Will Change the World, but That Does Not Make It a Good Investment» - The Market – Analysen und Hintergründe aus der Wirtschaft",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdS05a3JGaFlfd1BNRFFEbVhDczV1Q1RhMnY0ZUp2Yy03RGlHOGdIVVhzU29jU2UwRFAtWXE5VElXa2hYU252Vjg5Q2tNVl93d0ZDazVQZlZGSDhfUWtoQjdMS3phbEZiRlViTE9LdTFjV0YxeFYyMXFjdkNGV2FKMVgtWmpnUTFjNVpXcjkwVHBQMWo0M1hlRnFqQ2JrQlF1V0ZXZnktQmM2V2V4by1ZanRIWjZjeDdwazRxOQ?oc=5",
+   "date": "Fri, 18 Dec 2026 10:54:08 GMT",
+   "vu_le": "2026-12-19T04:50:41.248234+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Taiwan's Foxconn helping with a probe into theft of computer chips sold in China - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVWhHc19RakNnN18tNlBDZi1iTjlVcFFueUtYa3lnanJOSlZtU0VXZEE1NjFCdEVtVWIwSTg0OFQwYlpQMG9iMlhIb0d6UUZCTTlFWTRmaWlqMlNBMU1nT0RDRzVFWFFyclNINFlKS1JIa3B0dUZyVGpBQWo3NWdDX1FMUUZtVXB5SW1sM1RQYnhRaVFTUmoyLW1PNk1kc0tIMHVNTmJvdl9tZVNMY0xxZWlnT2ZzQzdnUnhibk9nSmlLWnZVTDB3V2szREFpVnd6dUFCR2xHblBmc1RvWmxLZjkxbzdzNGY2eV9yVzBWOS0wTy1yVnloM0Fn?oc=5",
+   "date": "Fri, 18 Dec 2026 13:47:17 GMT",
+   "vu_le": "2026-12-19T04:50:41.248234+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Stocks: Southbound Funds Post HK$11.4 Billion Weekly Net Inflow; Tencent, China Construction Bank Draw Buying While BeiGene Sees HK$457 Million Net Selloff - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92YkhGcVBrdHFVRXRhdVg2RTI1dUhEQUl2cFNIRmI5d0NIalJtZFE2MDhrTE5GQXZnN3k3bThpbklXUkJzWmJSLWVUel85cFl5NDllY0ZvUGJtMWpUX0V6Qk9zLXR3RFBsWHdsZkpfRjBnSWpGeFE?oc=5",
+   "date": "Fri, 18 Dec 2026 13:25:00 GMT",
+   "vu_le": "2026-12-19T04:50:41.248234+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Intraday trading rollout stalls as DSE awaits gazette notification - The Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMTQ5Xy1WeUxRSUp4QXRMaWUwMEhXc3VCRHFpbWlUeDlGZTNjN2c3VzhPUFBsYjhYX2tSdEp3djVZNnVSMTE5ZnUwNUFPTVlObzVGSGd4SU9FVVlNdTdtU0ZkZXFLeW9fOVFWYUk3QzlHdVVYMlpsSEZ3dFA2LW14dU9ib05QdmpwM0RoSTRISC1BODAydHVFVUNSMWhBRS1BMDczR3RrYXBrQU16OTQ4?oc=5",
+   "date": "Fri, 18 Dec 2026 21:43:47 GMT",
+   "vu_le": "2026-12-19T04:50:41.248234+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "OpenAI seeks retail investor relations lead ahead of expected 2027 IPO - Beinsure",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3Jjck0tYnpJYV82aXUxWVl3ZVdTeTViblNfam9GcjFhS2kzX1V2NHU2WXJEdnNRcVc0UjlaVFEzaVBFQXVOdDByTFpGZEVQbVNFNUNZaHF2M0hmNVU4bHBKbkYyc3B1M1lZVkVhWXBkbTZlVjg4Vk9aLXo4ZzdpYlZNVmQyVE9NMXU2LUxUSFBWYWlwOUN0TV95UldIZw?oc=5",
+   "date": "Fri, 18 Dec 2026 23:29:38 GMT",
+   "vu_le": "2026-12-19T04:50:41.248234+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Charter Hall’s Bargain-Hunting REIT Lists on ASX After Missing IPO Target by 29% - Mingtiandi",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEJpU1hkM1NWQzRGWTA1dVZKZEtmSkRFTzhNM2VabTVHSlE4Nmthd0pCRW5tMFFnejMyZzkzM0FZTElxX1FMbUFZYUtYaTBpWEsxZ0VsX0VBcXpOMm5jTWE1Zng5Q1RPZngxcmdhaUtQMzFGc01FOXpxam9VQnpRb0d6V0VNUnZsOFh0XzJiZE1zZ2pOY196THNjMnk2NTAtQ0VobUVybldEeHQ0cVprTkRmSHFGem9TaEd4bnZlNEl3ajNF?oc=5",
+   "date": "Fri, 18 Dec 2026 11:21:19 GMT",
+   "vu_le": "2026-12-19T04:50:41.248234+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Oyo parent Prism closes 13% higher on stock market debut - PRESS Insider",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0Z4bTR2c1JTcWFvdklFX0paSE9rZURRZUZrVkhTelRzbzNXUmNVQVBQTndGSWR0OENBQXZKZGQ2a2cyd0VmMHphcFdUcUlEdmo0Y3QwWGctNHhDR0JYb3lGSVlfNkJENXhqNVp0bEdIakplSndiaDdnWl9RZFRzeG1WV1FzRFJCZURseXI4Z1FMNkJk?oc=5",
+   "date": "Fri, 18 Dec 2026 15:30:00 GMT",
+   "vu_le": "2026-12-19T04:50:41.248234+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic renforce les garde-fous de Claude et bloque la recherche sur le pré-entraînement - Zonebourse",
@@ -6517,55 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMWN6LTQ4V3V4THowbXNWM01ZelBMdlNCNy03dVFrTHA3MS1rY1ZOYkh4RU13N0pZcEZZVE1WbXkydF94dGExTXR4SHVGd2tYclhWNGVUWXh0S1Z1UjllNGwwNUJLcVgwVjFMenNTNnRjd2g2US02Ti1la1U5akp1U2dfaVdzb2hONVl0SG1fT2xXLVgtYW1ZYmNFbXFib0NSb2JPRnVHTTA2VWlTTU53?oc=5",
    "date": "Fri, 18 Dec 2026 14:03:15 GMT",
    "vu_le": "2026-12-18T15:20:41.525373+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "FFBW, Inc., First Federal Bank of Wisconsin and TruStone Financial... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ0dfTy1KN051WTJjQnhIRTNTZVBsc0VHTDg4RGhHUkhQbGFhUC1VZXRyUXFvN2xHSEFqY0hiUzhNOWt4OG8wT3drY25OdDk3ZkFaNllwaHRzQjBTNF9pa0QyY3NkdXVoTTJsYUNRQXIyYnVsTGFSZVlWRVBPVE1rNV9WNDQybVR3bEl6Sk5xLTVoZGhvX0tVdHJRYkRXN01EdGI3NmQ1WDNGdw?oc=5",
-   "date": "Fri, 18 Dec 2026 15:05:40 GMT",
-   "vu_le": "2026-12-18T15:10:56.282973+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Buy 2 Loomis Sayles Mutual Funds to Watch in 2027 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOWZ6OWVsYU1KR3dERzk1S1RkSFhWQ0lWYW5ITUhxMDVwWTc0dUxyMWdZeTFIU0NFdmlxbk5LSjlyWGtvbWp6TEx2MjI3WXB3cVk2T05wT19oMDhRU0JDa1hEeUhQRndkREl3eHhyYWx4Wi1jcDRWNjAwbHhILWFyNjFYYU9rckdmRDFWN3ZEUWFPX0xxWmFLSlRBS0oydUx0LXN3UnQ5ZDQ?oc=5",
-   "date": "Fri, 18 Dec 2026 12:40:00 GMT",
-   "vu_le": "2026-12-18T15:10:56.282973+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "DLocal surges 71% after InvestingPro’s Fair Value alert at $8.38 By Investing.com - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORWJfcng1LXhVdWdfbGNPWnUwZGRicVRza3NfMTJTeFQ0VThLUHNHbldoZHRXYWdMa1pEQ0lLZXhqaTNxd0VxNjZ4Vk9OOF8xOGlsX3REU0MwYkpUdUc1QVVLdFE3RGNpS3hJY0VQUXdiSHVSbGN0UDBmRFYzenl0cmt0ekJGYjBYWUhZbXY5NGloa3lma2U3SjFyalY2VmRLV2JXeW1wRTRFMnA1blJVWmlBUm1hUzNGaDRsQ1pB?oc=5",
-   "date": "Fri, 18 Dec 2026 11:30:09 GMT",
-   "vu_le": "2026-12-18T15:10:56.282973+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Results analysis: BlackRock Frontiers - Dec 2026 | Investor - trustintelligence.co.uk",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGJXaTk2WVIyMTVxaVFHbXdybkNvWHJ2djFGcG5zaHg5T3JPY3ZUNDJpN1JxQTRadkM2MjhhX2R3WHE0T2F6XzlLbVVmZC1GVl9uM1dBVU53REZvR0poOEd0ZVRxMlprczFscGh2UVNIMFdwTnJBUE4zWW1EUmRxd09qMWdxX1B2Tmlpd0R0T2hpcVdObVJ2LVRaSjhmTkVGMm1PaVpOVVdULWwzM1EzRFhNZUZ1ZzZtNUF0OA?oc=5",
-   "date": "Fri, 18 Dec 2026 11:28:50 GMT",
-   "vu_le": "2026-12-18T15:10:56.282973+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Shake Shack: Accelerated International Expansion Adds Another Growth Engine (NYSE:SHAK) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa2VqZURTQWRhNi02SldCczJPaXVsSWQ0LU52Y0QyMzFBb2JDSUpKM3ZZVG92cTVhREhGeEZaQms2UnhZaE0xZDdjUU1TYlZtdzZ2MUh6YUs4TW9nTmJQUUZsckdmX3VfWWJreEs0SWJIVmVQV2d5ZU5uMjdSTTBaTW1WWkl3Q0RMLWFJWFpjVDdpWnZtMnM0M0dtd29pMHpUaHFHOHFUM0JrS2ItNlR2WDBUQlN0Zw?oc=5",
-   "date": "Fri, 18 Dec 2026 14:26:54 GMT",
-   "vu_le": "2026-12-18T15:10:56.282973+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 18, 2026 at 11am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUNWajQ5QlVnTGhabURYOW1PX2VwRW14bTc0b3ozUlBjYlZUY18yUUlkLWIxQy1hY2d3VDI0R2c4QUZRR2QwZHM3bTVUaG9UaFUwQ1phYUpuaERVUWtCaHRicFBIdmZvZmtDZ2JtU0FkcXRFRVphSWVQQkg3Q3M0RDJFRFljLXFoQ3Z4R0MtcjFGSlptc3NzWGVYUUNiZXhDaUZ0MzZSVFdWTFRPdkQ0?oc=5",
-   "date": "Fri, 18 Dec 2026 15:07:29 GMT",
-   "vu_le": "2026-12-18T15:10:56.282973+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Current price of Bitcoin for Dec. 18, 2026 - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JaGhlZklySFdKQWRONC04RWJyOTdCekdSSndRMlF6dzRDTXRLTnlidG8xcXNvQUdWclN3STFGd2xxYlB0TGNfNkNnUllTclBOTHRuX3RuR0hzNnFCcnp6UTVPbnd0eTg?oc=5",
-   "date": "Fri, 18 Dec 2026 12:03:12 GMT",
-   "vu_le": "2026-12-18T15:10:56.282973+00:00"
   }
  ],
  "erreurs": []
