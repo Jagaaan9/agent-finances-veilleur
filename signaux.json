@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T04:30:39.055422+00:00",
+ "mis_a_jour": "2026-12-19T04:40:41.273888+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44004.88,
+   "prix": 43984.33,
    "devise": "EUR",
-   "jour_pct": 2.71,
-   "mois_pct": -23.37,
-   "volume": 29.58097,
+   "jour_pct": 2.66,
+   "mois_pct": -23.4,
+   "volume": 29.82152351,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic renforce les garde-fous de Claude et bloque la recherche sur le pré-entraînement - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNLWxPWjYwUjNocllPQkdZSEgyWVItaXNUM0dyUHlGNWVZZEkxbGZVS3p3VzlpQ0NBVnU0YkxKODlLcUsxVjE4X3NnQ3QzZUExYTZNa3daTW5naXNZZ0p4NnJiWlZMV2FyR1RISmlXY1Z2dDhadmlKUFBBQmZZbjlRYktralN4ZnJ0X2ZBb3FwcDl5RnlJVGpWRXVNRHo4STZXSVhLd2NxMFJSTnc0NWFmNU1aa3ZjY1JTOGhtbzY0Umt0TzZHNExfeEo3ekRuMWtpU2Y3YmpQaWlSdUFTMDcyRmI3dThka0tDUEQ4?oc=5",
+   "date": "Sat, 19 Dec 2026 01:59:36 GMT",
+   "vu_le": "2026-12-19T04:40:41.273888+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Price Breaks Above $47,000 as Crypto Market Recovers - Cryptonews.net",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PVk82cW1aeTBZa1BYR2ExanZRVk9iNWpnOF94MzVJazNCeVRfclUwa1dKYWg5bllUOU0xM2tYVExKVFlTM1NtdW10aFhBNzBJd0tLcUptQXM?oc=5",
+   "date": "Sat, 19 Dec 2026 04:32:51 GMT",
+   "vu_le": "2026-12-19T04:40:41.273888+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 18, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSUEtblBRNkk0Zi0ySElTZThXVDR6MlhGQkhpRXdxV1pLVDR6Y0FlR1BpTVlXRm9BYXBIY1FaRFpLZVpua1UtVHN4NnBJN1lIaFBtSHpTUzdjOENIRXJFcVFzSGlGYXcyUGRxaGQxbnVURkF5MVZva0RyU3R6VXA5WDE5ZHlHMWp6c3laaVRRVUlQanVrZG5FeGdYdG5lZUxyM0p3Y05WRS11eE1kOWhkZzZCOVc?oc=5",
+   "date": "Fri, 18 Dec 2026 23:04:36 GMT",
+   "vu_le": "2026-12-19T04:40:41.273888+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher - Bay to Bay News",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JaGhlZklySFdKQWRONC04RWJyOTdCekdSSndRMlF6dzRDTXRLTnlidG8xcXNvQUdWclN3STFGd2xxYlB0TGNfNkNnUllTclBOTHRuX3RuR0hzNnFCcnp6UTVPbnd0eTg?oc=5",
    "date": "Fri, 18 Dec 2026 12:03:12 GMT",
    "vu_le": "2026-12-18T15:10:56.282973+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Key Crypto Class Action Trends and Rulings 2026 - Law.com",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc091RGtXRVZLUmVuSHFTNVRTc0FrTjFJLUswZjl4VUdVblRJTVJDa1dpR1R2dFBLZG5FTjNYS094czd3emw4elpILUdSeFVaTmlJZVFvdURmMFd1UzZPUHFRQkptN3ZNUWhPSzE2cHdFN2dhQlluZWFJbE9oLWJTLWp4TmE1eFZQZjFJLXVyVTZyMXdQaWItd1U4MHFfbE9xSU9J?oc=5",
-   "date": "Fri, 18 Dec 2026 15:01:00 GMT",
-   "vu_le": "2026-12-18T15:10:56.282973+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto stocks slide as bitcoin falls back below $45,000 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWZ1Rl9lblE4RnRxb1kwZmRndnRZbDFGRzZBamxkNnRZdVQyeEhlYUFLZ3JDSGFUNmJkOWE5Z2JFMGRVUTZJMTNXQTMwR0RqdXdwMmVQNmpmLTFSU1JvTXcyNWlPSW1QT0NpZ2dGbzgyVUQ2eEFCdkNMRjN3UzFqQjdFLUFpVGo0dW5jTWFJT3VqbDhnSmpvbm5walVCU0h4MU1mei15QVJHcTZCTTRNdmx2VUVOeW54?oc=5",
-   "date": "Fri, 18 Dec 2026 14:59:58 GMT",
-   "vu_le": "2026-12-18T15:10:56.282973+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic’s IPO pop goes into reverse as shares fall below $83 - Digg",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBscmxLV0ZiUlZvUG0zaXZnMXlKT3NqYjFPWXVPYmk3aGdoYzlob3NURktCRjl0SlF5OHNXaUFzbkVGdm5jTi1raFhHTFlnX2V6RUE?oc=5",
-   "date": "Fri, 18 Dec 2026 07:02:16 GMT",
-   "vu_le": "2026-12-18T15:00:45.458519+00:00"
   }
  ],
  "erreurs": []
