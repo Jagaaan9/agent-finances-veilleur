@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T17:00:41.446190+00:00",
+ "mis_a_jour": "2026-12-19T17:10:39.980275+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44219.49,
+   "prix": 44041.8,
    "devise": "EUR",
-   "jour_pct": 3.21,
-   "mois_pct": -22.99,
-   "volume": 73.05465826,
+   "jour_pct": 2.8,
+   "mois_pct": -23.3,
+   "volume": 73.25302087,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic Shares Rise 12%, Close Above $2 Trillion Market Cap for First Time - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWF0V0E5VFV2RzJsVzF2LWZXTms1R1kwU256VTlxZ0k5R1RLY2ljOXpwajFuSk5obkJsTnFQSDlDZWh0MUMtVnduRk81MGJETkcyY3FSSGtqNGg2VEVyZmJBYU1XVlEwczJtSktOZ0dNeElzc25hb0J6aDQzYUZPMHNYMEJfd21UbC1NbUxGYkROVjc4bDdhUVlNanR0RW5ScUdxdE5GalFVTTN4bzhwOXkydHh2Sm5sQmxuN2trdzlqMVZ5c0gza2x2MnJjM19V?oc=5",
+   "date": "Fri, 18 Dec 2026 21:46:54 GMT",
+   "vu_le": "2026-12-19T17:10:39.980275+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling By Investing.com - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVG1jQVBnZGRmVnlYQUlWNHN6cEJ6cUpRNHd1SlpiTmFyVXJta1JVYVhoMW9GNldvNktaRFFDdG4wVC1DSmJ6YzJ2WlZteDZMTE9TYTlmOXE2YU01VlJBME1UVmdYVnBuZmRVdk5XRjBxdVdsQkxnRFJtUTZPb0EzMjZLUUJyOGpLYVROc0laQmhPaFRRYmdpX01EU3I1OEFiNWdLamV0NWNMNG02YUR6VlhTcUZRN2hOU2ZWQWVudHJiQQ?oc=5",
+   "date": "Sat, 19 Dec 2026 11:06:34 GMT",
+   "vu_le": "2026-12-19T17:10:39.980275+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SFR, a 20.35 billion deal for the sale and trials of telecoms services in Europe - Il Sole 24 ORE",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWo1RFhNWk1vd051dFB6Yk5uZ1VYTkNWYzl4anpwcV9qck9KTjNjZkRMaHpyMnU0TnZuMHFnUEx5YXlxWGZhWWRGdXRhRFJ5TVFFQzA1ZTlRWEJyU0NjYzhLaTRBNUtJRVFWZms1RUFaQlpHOGtvUk5WaGhoVUg0TkZvWndtWk96T2xNaHcwZUpEc0hFSFpOSUw0eHBBUTl3QVJKWEVFY2ZyYWRQ?oc=5",
+   "date": "Sat, 19 Dec 2026 09:37:05 GMT",
+   "vu_le": "2026-12-19T17:10:39.980275+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzdHc3l4WElYY01fZTgzenlPV2puTnlmX2lESWtkRTJrSWszVUZDQjBDcUh3RzgzYTJGdzVBYW84LXNWOE9PUzBWUm1RUzN0aVJnc1A2enVlV1dLY2Zqb0tBWHN5UDg0NnNJWFgteEpvbDJSdHlRaUdNN18xMjJxNkNjYmd0Ty1LWWZ2ZVhWYVgzZUktcWRuYjU0REMtVGd2Q0tlNUIzQ3BQLS1ENW9HOU15aTU?oc=5",
+   "date": "Sat, 19 Dec 2026 15:28:01 GMT",
+   "vu_le": "2026-12-19T17:10:39.980275+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Les actions d’Anthropic bondissent de 12 %, portant sa capitalisation boursière au-dessus de 2 000 milliards de dollars. - news.lavx.hu",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEpxTWVfMTFfUFpmY2tKeDZxcjFNeHRtU08wT0FXSkZaQ3VJVWppdF9oWmJSZEdaSEo0bzBBZjEwUU9raW9wN3Q5blQ5RVZ2a3QxUHZfYnNGbENQRzJET3VtMjRTNmVZRHJIME0xMU5VY1FGMFE3aXhmbmp3SVNqVkZCaVpncFFYdjlxMTJrNy1waWtVX3ltOVpBcG5fX2tl?oc=5",
    "date": "Sat, 19 Dec 2026 00:03:09 GMT",
    "vu_le": "2026-12-19T01:30:40.891862+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Empowering Investor Success - Morningstar",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhd2E5ZWd4eWNDeHJORTYyNlYxcl82Tk9KTE9kQWlPTUk5TDJ2TFp3Um1LQ3ZuUTVjbDBDT0ppVzlsQzQ3eXhDM3FzUzIxYVVRdXJvMVhxdVdpM2h4WDNaUUdmbGpSX1J0bmJ1NTkwaFg?oc=5",
-   "date": "Fri, 18 Dec 2026 20:15:00 GMT",
-   "vu_le": "2026-12-19T01:30:40.891862+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "USA Rare Earth (USAR) Files A $300 Million Share Sale, Is The Stock Still Undervalued? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY0VRVHFBRW5hSmt5SkZsQkVpV29ENUxFdE9YZHJsQktUbTJLM09MYmVIYmwyMHh0cFRERHlHRmRtOHBfZ042MTBTNUVGLWVHNTRBajhNT0tlbjB1S2hFbTVrSnV5UDFzR3pHQzF6YjZqcGVVWTdkNHlHWWNPa0plekZyZVBuM2IwaG5KLVFWUWJQZmVOd2pqZHZlWDd5S081RXdHcm9PTHppa0JmNWdFNW9uYU1MVDhHZm9CelNjcjZnbXB0RXk2RkNUaUFBZ03SAdQBQVVfeXFMTTVfRHFuSUV4ZmhVSkpSLVY2STVJVnQxZ2pCQjhWMk1KZWFZeVduVEp1RGhqZDY2WktQWnEtWWkyV2J3T0FqMkJscWZTd0RBV0ozaFFkSWtJSTRIbzJLS3NxRDM3bWthUDBMTXpPOVBmcVBDS1MzVkNkQTdlQXdkMUdoVVFnbjBPcFR4eHZUeDVTWm03N3VQODhNUi0wZkdxZVEyakFiZXpnb2xlWjJZVDVHNFl6N1lVbEdYYmd1Zk5LQmNTLXBrakNKS0ZKN0VydUtmVGQ?oc=5",
-   "date": "Sat, 19 Dec 2026 01:12:33 GMT",
-   "vu_le": "2026-12-19T01:30:40.891862+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase's Stock Perps Launch Expands Reach Beyond Crypto Markets - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY3dmVlhVWFphMzF0M0s0V1RhQ3A0UzMtREVuZk9peFowdUNuajZWbFRvWE1ibFpRYUZXLUZmcmY5TVhKeEVPMmpZTF85c082NG1URXRpRnQ1cjlMQ3JYc0RpOVZjWlRSWm9McmNqUUhaazVSSHJCM1hiT0JhSEpWRzZSVkdIMHAxME8xVTdrdkJ5QTg4T0ZMNU5idUk?oc=5",
-   "date": "Fri, 18 Dec 2026 14:56:00 GMT",
-   "vu_le": "2026-12-19T01:30:40.891862+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeWZvdHpaSno5M1lXNEVERHAwdFZWSjl3eERQNEpiMy1lWkNWX0tOaVhBa0dYRzRya2hkdDNPVXhyT25xazNYMkxteElBV0Njb1hsb3R2YjNfR3R4UWoxMXRIZUxueVlDVTdqU2lzbS1rNWFCN2FVZUJMZ2N0QkZqS3QtZ0hZODY2blMxZnZVblI1VEloeHNXUE9zRDAtdXhEZ2ZTSU9ockF0S0U4dWViNFlFTmxvVU1nYk5iS2JfMGxrTWg4d19sdnV0aW8zNnNnVlpYZVFNcE13MGtoTllaX1BMeG9NN2c?oc=5",
-   "date": "Sat, 19 Dec 2026 00:56:46 GMT",
-   "vu_le": "2026-12-19T01:10:40.935214+00:00"
   }
  ],
  "erreurs": []
