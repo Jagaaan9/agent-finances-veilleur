@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T04:50:41.248234+00:00",
+ "mis_a_jour": "2026-12-19T05:00:38.596991+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43953.96,
+   "prix": 43917.88,
    "devise": "EUR",
-   "jour_pct": 2.59,
-   "mois_pct": -23.46,
-   "volume": 29.970749,
+   "jour_pct": 2.51,
+   "mois_pct": -23.52,
+   "volume": 30.77973995,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US stocks extend gains after one-day surge - Financial Times",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd21NWHB2bXA2dk9XZzFESlY4QnNVMy1yTkdhTkR0aXItWkktUFVqS3Jha1VSN21Lc0JiSU1WS2FIakZ4QmxNbFROVVQ4aHN5T1pSMGVVMWtTUDE5N3l3T3hLSW9zMDltc1lVU05qU3NBdUhlYUFpU1U2U0xEV3ZsRjBlc2w?oc=5",
+   "date": "Fri, 18 Dec 2026 21:06:15 GMT",
+   "vu_le": "2026-12-19T05:00:38.596991+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Could This Forgotten Cryptocurrency Ever Reach $1,000 Again? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZXlDZV9CbnRIdEZpS2xHYWNlSW5wRnlKdFBRSEt6ZlRtbC1qTlI5dFhVSU5lNC04cjNJQnNHZVRuOG9pNjc3WjNXTlJydnM5aThacHloaTBDeGFETFBvRFlUMlZ5SmRvbjFha0VQMjFjTGp3Z2NhQklpc1B0cHFGQUNuWklfTU5aOVQ0dGNMVm5PVnVMRDFjVjZUS0ZxOTZteXMxWGhZOXJTSGZHN3RqMTJtNkFRUTA?oc=5",
+   "date": "Sat, 19 Dec 2026 04:13:00 GMT",
+   "vu_le": "2026-12-19T05:00:38.596991+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "«AI Will Change the World, but That Does Not Make It a Good Investment» - The Market – Analysen und Hintergründe aus der Wirtschaft",
@@ -6552,21 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZE4xSnlzUWtrLVlEdGVrenB4NFR1RmhEb2lTM3VaTE1rSk1mWUNzQm83alZDWjNpTldrZm1kUUl2akRWc25vRTM1d2ctMk9CNTJBd25IbjMwQmJ0a3U5ZW55SUFCUUlmTFRJRDJnMXlWdWY3VmVkLVZKcHpKczRodHpfNFVqcXVZRDdZd0tHTDZ1cDNOeW5GZkh4X3pZTWtNdkVHMnNLdEIwVk0?oc=5",
    "date": "Fri, 18 Dec 2026 15:16:48 GMT",
    "vu_le": "2026-12-18T15:20:41.525373+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Orchid Pharma expands Arcera licensing deal to 6 new markets with $31 million revenue opportunity - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU0hoMWhqRTJKRHo0aHpwRFdDSTd6YW5JcE1xTG1HVTRtekNaOFYwTVFFa2hQa25Da1BsbHVEWkZpNHJjMHI3aWIwY2pEWm1KaW1BOXdWN1laYTNqVXJLbnE1OUhLckRMeTMwS1JWd3BfbXdHcmJObjVXT1ZZSlZXQXFCeW1aZHBrT3huaVVCOEEwUUlaRGNEVzhVaGNBeWk0a09wSFJpWVo0Y2M2eGV0RFlNUVlxaTVtWW9nVXlqMENkY2c?oc=5",
-   "date": "Fri, 18 Dec 2026 15:05:29 GMT",
-   "vu_le": "2026-12-18T15:20:41.525373+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 18, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMWN6LTQ4V3V4THowbXNWM01ZelBMdlNCNy03dVFrTHA3MS1rY1ZOYkh4RU13N0pZcEZZVE1WbXkydF94dGExTXR4SHVGd2tYclhWNGVUWXh0S1Z1UjllNGwwNUJLcVgwVjFMenNTNnRjd2g2US02Ti1la1U5akp1U2dfaVdzb2hONVl0SG1fT2xXLVgtYW1ZYmNFbXFib0NSb2JPRnVHTTA2VWlTTU53?oc=5",
-   "date": "Fri, 18 Dec 2026 14:03:15 GMT",
-   "vu_le": "2026-12-18T15:20:41.525373+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
+ ]
 }

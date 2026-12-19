@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43953.96 EUR, jour 2.59 %, mois -23.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43917.88 EUR, jour 2.51 %, mois -23.52 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3436826538995.5156, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3427050451536.7915, PER 14.7, volume x1.79 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1799082422579, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 1032907009662.7184, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916098043.3633, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,8 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] US stocks extend gains after one-day surge - Financial Times
+- [Crypto] Could This Forgotten Cryptocurrency Ever Reach $1,000 Again? - 24/7 Wall St.
 - [Chine et Asie] «AI Will Change the World, but That Does Not Make It a Good Investment» - The Market – Analysen und Hintergründe aus der Wirtschaft
 - [Chine et Asie] Taiwan's Foxconn helping with a probe into theft of computer chips sold in China - The Globe and Mail
 - [Chine et Asie] Hong Kong Stocks: Southbound Funds Post HK$11.4 Billion Weekly Net Inflow; Tencent, China Construction Bank Draw Buying While BeiGene Sees HK$457 Million Net Selloff - BigGo Finance
@@ -470,6 +472,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Rachats et fusions] Zoned Properties to Merge With Rellaire in Stock Deal Giving Rellaire Holders 85.3% Stake - TradingView
 - [Crypto] Bitcoin Paper Losses Top $400 Billion After Painful Rout - Yahoo Finance
 - [Anthropic (FR)] S&P 500 - Les actions à suivre vendredi : Micron, Anthropic, Qualcomm, Nvidia, Sandisk, Novo Nordisk, Nike - Zonebourse
-- [Marchés mondiaux] US stocks are drifting higher a day after Wall Street's euphoric rally - Spectrum News NY1
-- [Marchés mondiaux] Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - News-Press NOW
-- [Bourse 
+- [Marchés mondiaux] US stocks are drifting higher a day after Wall 
