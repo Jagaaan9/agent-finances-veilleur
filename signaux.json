@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T08:10:40.813359+00:00",
+ "mis_a_jour": "2026-12-19T08:20:51.296968+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44384.73,
+   "prix": 44370,
    "devise": "EUR",
-   "jour_pct": 3.6,
-   "mois_pct": -22.68,
-   "volume": 39.607468,
+   "jour_pct": 3.56,
+   "mois_pct": -22.73,
+   "volume": 40.39659372,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZHhLcXZ2WDJBcTljWDJ4OHhMRm96OUM0YzdVTHRfQ19rZkpvcko1NWYySkdVQS1RZ0ptZGNtTC1mQUpONS1lWHVFbHdjMXh2SEhtLW9WZTVvcjZITjY4QWhBUnBzQnhta1BtbExWdF9PR2dNVWNFUU5PMnVZYWk0azliVEtkS3RnaVlZalJvZU9LdDMyVWgwZW5OZ0stQXNNWWVQZy1SdkF2OWgwWWZVc0xUaG1laHdkZ2JqTWl6QnBZTlpGVnMxX0NYNnFzM3FoSm0xRHFvVmt6NGh1VHBmV3psWXFoOGVIdFdrUVNZc1MxdjMtNExNSnNsR2xFQjQ?oc=5",
+   "date": "Sat, 19 Dec 2026 07:51:00 GMT",
+   "vu_le": "2026-12-19T08:20:51.296968+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Key facts: JUNS buys Vibes; agrees to about $80 million share deal; returns PharmAla rights - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSHlsMUlZcTlmZEJUUV82RlRTZUtJOU16Zi1hcHppWHczYmFhdW9pdW0yLS10TFpmWGVJM3c4dTdQWWxaSlZ6ZkwwSWhJd1pGd21KWFQ2ZHpXNzVFQXkxa1k3STVmNTMxQnhGa2F6UkVpU0RTb1BSVExVcHZVMVdnYlVxVnVNdXowOF8teWt6V1lTZFR1VFZzNXBHbEc2bmNvekd3QkVwZ1FyUGRjMDkyMy1ISERiajdVbTFCSnhPZUZtNExnZUJGYjAtS1A4OWR6dS1pY0lua2JQN1RkQ0FFd1RZQQ?oc=5",
+   "date": "Sat, 19 Dec 2026 08:00:00 GMT",
+   "vu_le": "2026-12-19T08:20:51.296968+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ITG (Nasdaq:ITG) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBUTNDLU9LS2lkZW9TSlplX09fUjYyd2t4VmI2bEhVSGxYVFRRbnduNDNMSFJhZUZ2eUJ3Unh4bkx4YzQtQm5fN3dJaTJyallrbXhRMy1IdEZVSVhLdVdkSE1GbTFTbU10eU5saw?oc=5",
+   "date": "Sat, 19 Dec 2026 07:25:04 GMT",
+   "vu_le": "2026-12-19T08:20:51.296968+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Why Did Computacenter (LSE:CCC) Shares Jump After Its Latest Update? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTNZSVVDZFIwM3JqR3hUZmhCWHlCd3ZoSk92N3JSclQyYWFCY0NMd2dYVHk5V1k1a0lZUDVFdEhSZDZrUlVudXhTNUctNlk0b2I0UnpkRzZNQXVyZnNLVkRfa0s2ZkhyV0JGMFp6YU5hdm95NWZkRENaYm9IQTNpRUlnODZiTm9CSzd5Uk9kOHItWncyQXI0MmJyblUtYXlzRHo1RVhCU1NnNkpuTXlLM2Y4NjJoNzVGS2NPa3d0UGN6cWNMNWE2MG56Mno3N3RN?oc=5",
+   "date": "Sat, 19 Dec 2026 08:10:13 GMT",
+   "vu_le": "2026-12-19T08:20:51.296968+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 19, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0owdVVDSEVHVVFZWXhTLXhKZE1hVXFqbWtMZ29iQ2UwQzVKMEIyR0ZlQnI5SFZxOU9TeThBYXlGRl9haDUxNndnWW90QnNscG5Ja0I0dkFQcHI1MTkxMHNrRDlLM2JpOEVVaUk0T2NqVjFyTjBiS3h4cnBWY0QzSFoycXJxaVR1Y2xNWkhLUEhRMzdmclpjS1ZZSDhUbGFZWk5EVlEtSk5vMlFyN0E?oc=5",
+   "date": "Sat, 19 Dec 2026 08:14:35 GMT",
+   "vu_le": "2026-12-19T08:20:51.296968+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic publie des pistes de découvertes en biologie, offre 100 millions de dollars pour les tester - Bourse Direct",
@@ -6531,42 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTzExbXNWUXdXMEFnM2loZWVPZnVCek5GaXlEcmtVZm5HR0hfcUFWRUw4bXRTVGlLLUVGVDkxYXhEZ2tHcmc3RjROZW8zUmVTVXg4aS05eUdJRzhtU1RCaUdGRFpzNUJBWkY1ejA1UzliaHpRRmVSM1JKVWVoSTZQb1BRMV9QVi1rbEU5QlMtOW50Yk5hWllwYmV6cXcwajdFbnJKbVl5LXdOWldOODBxUFlvM1JXdVVHRFZMdW9KUlRabm9Gak1VUGlLWm9HMGJYR2dPR0t4cTRuTlVka3ppYmdEYlo3djVqWWV3MmMyb3Z6T2RmdGozVw?oc=5",
    "date": "Fri, 18 Dec 2026 15:25:19 GMT",
    "vu_le": "2026-12-18T16:30:43.321060+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourses européennes : rebond fragile, hausse des taux, les investisseurs sur leurs gardes - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZ2R2dmF1OVZBVnlKdlZITUhncEt4QkRVMjRCWEtqOWNJdlZZZmNYejBTOWVxbGJQMHlmblhkLW84a1N2cGJxMFo4emtHRW5MZjBmVW5Qanl2UkJJby00ZlpKejVrOXFGYW14SGdBUHlJRUdEcUxkNHRQMVNFX01SNFhlZ3FmdVM4WVlWaXFESFZ4OG5QNW0yRExjV3NQSC1mWFM4WERiRzlSNFgzVHVkYmxUd2VSZVRBWGxzTTh1Sl84d0hFOHN0VFg0MVBJR0UyYnZMUXJIa2M?oc=5",
-   "date": "Fri, 18 Dec 2026 08:58:00 GMT",
-   "vu_le": "2026-12-18T16:30:43.321060+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Saab secures $2.1B order from Brazil for 16 more Gripen fighter jets worth $2.1B (SAABF:OTCMKTS) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON0t5RDVRMzdvVGx0RVVNcXl4NGlSWDJNcmNKaURlaFZNLW45RUVEcU5oaXZCSWZiTk5FMUZPSXUxTWliWmRPNUxteWtETVVsdjYzeWpPTWlrYlJmVzRPQTNKcFVMaFVHTk9ObVl5eUwxYWUyc3puREZ2aGFXZXEtZ1RxTzN3QTYtYzk1MkRKTkNOUFNVMHJucmttSlJPUVN6ZDhSVWEzSDNIX3pXYjJtejdONVQ?oc=5",
-   "date": "Fri, 18 Dec 2026 16:05:23 GMT",
-   "vu_le": "2026-12-18T16:30:43.321060+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesias domestic capital market investors rise 70 percent - ANTARA News",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdG5qMGNQd0t5bF9abVJCU3k2cjQyNENDX211Yjd6YUJqSWpDLUVGXzJrYXFhMWZFcWFoLU1RM1h5c2tXLWcydGxGWFpoeFV0YXFfbERwS1R1YU9jNmpNRXp0eTFFVERUdExiVXdqVzFULW1wS0E1R2hnV2M4OHJ5U1JiZ0JpcENwcFljaGdfZENxWlNyMWZ6N1FoTk9jc0nSAaQBQVVfeXFMTmY0MVBqeTYxSVVsaTJFbXdfTHl6MDJncG9LZWdXbGVmbWhJOTNjREd0VmowNjhQb2JJc2ZPY1g5SW8tU2hha0oySTh5dHRmcWhsOEkwMmxiREVXeXVaN3JBVzdrRFNLSHhabnVyaWtiVS1NQmY3enhuMHEzVzFPM1NHVFpNN3Zqak9KWlhRM1BDT1RONVhuMV92UEJQOGVqa2dDVTI?oc=5",
-   "date": "Fri, 18 Dec 2026 11:45:19 GMT",
-   "vu_le": "2026-12-18T16:30:43.321060+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le Cac 40 monte mais pas assez pour sauver une semaine qui s'annonce à nouveau négative - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeHVJMDhqUzE3cXhZQjE1Nkd3UW8yS3p5RWJJU2VaVmtaaDlNU2JJV2RncWpXZXc5QVYxb3luRk5nMkNDY3NaR2Q5eUtzakJrX051VjJ3RUZCb3luVHB0Mnh3UnlFM0tnOEZmLUZ2enJfWVZncHZLTHBsQmp1THRKZ3JZdlgzMkVOdmFsalU5cmt2UlNuTk9VOVdQQXNNeXJZMXdwdklUWnpLTzBFaktoOTlUUGJxZVVJS0VPTHd5WlJGbFpCLWpNZUZqWS1rczZTREdCeVBwRk5OTmNwSTdOTmhGN0d5Qy1YQlFuVER3?oc=5",
-   "date": "Fri, 18 Dec 2026 13:37:25 GMT",
-   "vu_le": "2026-12-18T16:20:42.906737+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "A Kill Switch for AI Chips Is a Security Nightmare - WIRED",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbmI2dVF3eDc0YzFaTzE5VkhOUlBRSUxZNGZ1YURvNnhFUDY5Y1BmRVBZWktlU3M4ODd0VEp2QzdnZnpwWDBQck14dGdkVmdteGpoWGF6OGJ2UnJpTHIyQXR4ZngzQVAxcXpwcXJiWGMxc3lER2o4ck9ydXNiNnpreXNtaEFvQQ?oc=5",
-   "date": "Fri, 18 Dec 2026 16:00:00 GMT",
-   "vu_le": "2026-12-18T16:20:42.906737+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
