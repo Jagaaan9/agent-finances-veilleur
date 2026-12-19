@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T16:20:37.775383+00:00",
+ "mis_a_jour": "2026-12-19T16:30:39.220896+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44216.31,
+   "prix": 44243.96,
    "devise": "EUR",
-   "jour_pct": 3.2,
-   "mois_pct": -23.0,
-   "volume": 72.40492678,
+   "jour_pct": 3.27,
+   "mois_pct": -22.95,
+   "volume": 72.50036985,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NRXZVMTVwOTVTU2FzcmRtWFVHLXdNc050V29CQTNPVTJKbkp2c2Y0NUN2OHJZLWhQeXJzNWFBSzVTaFNTalJHQlQyRjJmWEtIRVE?oc=5",
+   "date": "Sat, 19 Dec 2026 10:42:06 GMT",
+   "vu_le": "2026-12-19T16:30:39.220896+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Allemagne : la Bundesbank prévoit une nouvelle accélération de l'inflation en 2027 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdmtsVGwwb0g4ckxnMVlnM3o5Y0pIRE9pWnZucUdKRmRrUTlwWV9selpiTDRmM1h1WVVWWTFxSkJoTWhWVTJqUFBwLXZxTnRUeGg4b2J1SkdMTG11ZGh1VVhlcUktd1pTVm55cjdRZmdCdkhJOGh5eHR5NUVwdGhwXzgxcTkxNVBZS0NObDltalRSOHpac2xQcTdYRy16WkkzZlBfeURoTFpSTGFjSWFyaUExa0tqMmswRkxrem8xN0hobzJMMy1uUERzaXdsMXFxcGFDZ3NWMXJLcWtl?oc=5",
+   "date": "Fri, 18 Dec 2026 17:26:00 GMT",
+   "vu_le": "2026-12-19T16:30:39.220896+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is Ouster (OUST) A Bargain After Strong Revenue Growth And Q4 Guidance? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmJwS2RKSFlGbk5BQmhwazc3VHUzSGdvRkdybmQ0S1hWalAwTDZBWDdrQThvUWZEa3c4NjdoTUliLWlWcWFYUkI0RTUwbnNtTUZHa1BkMmhnWXUyd1EwWXBXSXFaMFpwM2dxNGJKdmhJS00zRFJrRTJzZUtPYnJZb0RBRHhEZ3NfR0R0TkJPVzdpNlVuZlAwR2R6SmpXbTRxYlktckF0dUg2Y2FPOGJycUtfT0ZEWHRydXVDStIBwgFBVV95cUxNY2VXNVJYelJrLVJIWmlGaVl4WEdyMUdLZDZaQTM1Z2dpamY4LXNYOVJMUGtxajQyRUpHVlFiWGVwMjkzbWlvc3lvaEJPal9YRHhRZVdaV2RKU2hPWkVJLUc0d2U1TWJhTTdIUmc0VUNVVlBERWVFb2c3d1ByVWgtRTFWRmQyUTg1TWlXbVFLdFdRbVhMMnJiY2swS3FaTDlGWk81UDY3aEVOVmU2bFVvWjFsUmw4dzRHQ0ZGbDd0TXc5QQ?oc=5",
+   "date": "Sat, 19 Dec 2026 16:11:58 GMT",
+   "vu_le": "2026-12-19T16:30:39.220896+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defensive Stocks With Cash Rich Balance Sheets As Rates Stay Higher - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbFRGdFVoUG5lNFVKVzJVZ2llc1RySkpNRTl3amxCOERuY0c1b3BGNjZ1NGJSS1hLRTNNb3Y5bHhQN0RQcHU1c1NJZzRQTF9LSWduOHV4R3k0RU8zMUFJaktaM3FwN3ZJaUxHYmtpVTNKZkw1UndYWVlUTGdFazM1QlA5VGs4UWVDZEJ0Nk9TSE1FeS02LWhkYXdfR3JQSVFUM2VjWEhMNHhIVGFPZHNJeFFQVW5uOXM2YXZyNC1HNEswTnE2dUt5bE9BandlbHBHOWlpWNIB2gFBVV95cUxOSnJMVVEzSnUtU1RFMU9jVjktZEJETkNFS1Z1ZnExVjhwM1BZWjlENWZzOEJpUkhfS2xON0F1d2V5aE1ZYkZBbDZCWEpiaS1rSlFnRmFxa3p2YmMwN1R1bmlGWldWVEUyek4tM1J4X0ZMaVFQWmF3QzM3TEZjaTgyT2QwYUFqYnE0cWFQNVV2TGRUQ1NVNGp0ZWVhVjdLUm13aXBpME0wclVOczU2aVQtMjc2cnBDNmN1bmZTVXItcDh2LTBzMU0xbjRhbEpOQW5ud2RualBjNF9QZw?oc=5",
+   "date": "Sat, 19 Dec 2026 16:12:47 GMT",
+   "vu_le": "2026-12-19T16:30:39.220896+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Thailand Business News",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ieFVPRVM5TGxmaUg5SUJrRVdIdlFhaFNXaVZZaHJraHI4ZWNqaDlJV3JPODFXUk4yUzR6bjBJZ3JIQzRPNVJqMnJPTjUtVkRXSGc?oc=5",
    "date": "Fri, 18 Dec 2026 23:11:16 GMT",
    "vu_le": "2026-12-19T00:20:39.333488+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Contemporary Amperex Technology (SZSE:300750) Below Fair Value On Earnings? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPT0c5bXFxVUtROC1VdzhCcURjQ002TWQ5V0VsMFBDYnEzeGFqcm1vX3AzbGlNZU5xSXZueHFCX1RzVVYzWF8ySWk3Uk01RmJwMjlEQ1MwVThPcGI0MHA3amhXMTdQTlNFNklXWHJPTC1FN1lVcDNXSjF5Qm1sTjFtbUI0RkZpUG5XM2UxRjdWY1hZem9qZl9vR1dsRTFvenBFTEM2aU5iOVlRdTEzNDJZeWYtZDlwNWoxb1lza1dyVE00dTUwckJRUThiM3JDV2hwcG1nTlo1Y2syaXNNLU5oWnpSN3FRZjJXRG1HTmNmdU11ZWlC0gH6AUFVX3lxTFB3anpsMXJfQ0h4MWpnRFdOQWJqSk9JQ3NqSXMtRDNfal9Ec21sVW5pUHhfcXV0RHpXU3VvS2k1cFctTnFsVWdvU1JiZGFsdWU3NHBCTWw0M1pPQ3o1M1BNRXBQb2kybGdWVENXR3lpZjFsUmxTZUpEWmQ5Sy1CQ2ZhZ3BoZUtFMTlUeXV1Tksxa01UQ0JkWEo2Z3VMZlFjWXgtWmZnWndBdXNKX01rcjF2YnR1STBCeWl6VHYtaFZfM1JISUFHNnZDdzVTR09pRVkxZVhfdVl0UTBfcFpyN2g1alc3VWVIa01MUWpRUXJMbDVhMVQ5WnJLekE?oc=5",
-   "date": "Fri, 18 Dec 2026 22:12:03 GMT",
-   "vu_le": "2026-12-19T00:20:39.333488+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Watch Wall Street Rally Broadens as Consumer & Energy Stocks Lead - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUmxiR1R0eV82bzh4cHpSNkxPWWNuOUMtY002VE0tOGZTTl9ibWtJR09oY2tBNFd0MUY4TDJFUE5zZFIwWjlxa3B2S183QXlzbTVZbHZDZmNEaFQ2cFJjNXRDVVpEZ19aNVJyNUExUDBZNU0zZTl5UDYwWWpVZmhJQQ?oc=5",
-   "date": "Fri, 18 Dec 2026 23:49:19 GMT",
-   "vu_le": "2026-12-19T00:00:43.014320+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Does Earnings Beat Change The Bull Case For General Mills Stock (GIS)? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZ2w2dnVOdEh6NEhLcXBXNXhHc3B4N2tEN1dsaXdOR19iOXZCSHZCbnQyall0ZGhoZktUa1NwX3lqTFdUNUExUzhESFE2aEF6VEZTbE5ySE5nWTB0T3hJWFN0Xzh3eVBIVnF3UWR0VE9jR2JPRlVHei0wQWRkZXQwdjludmw5ZVRXWnlTQkx2NjlNUjlqazNKUTQxT1RDRHNBS1gxelRsT2VnbUZZOHJEX2tXTGxvTnM3eXVVZVZ5OS1zQW5uLTRRay0wcEh1eWRzdEM2RS0tLS11d9IB3wFBVV95cUxPckRXRjJLQmRiaTVJODV6SWNGTGJBY3NpYjE5VDY3SkNpdm1zTzVPNmpmaEpiVDNzM3Z4dXBKOUhpWnhWend0TXRCNjlDZVpVcE1ud2RYaktKZXY1S0pMRE9XVEZabjFtMC1sdlV4djk1UHE3d0pmZEVva1hLa0ZKeHZ0R0pTcXJ1QlpQZmhmYzVpaWtKUVFpdDN5VTVxWVRacllBRTlmQkhBYmNBbGZEeWNaUEdvWFJFT3pXRmMzYjUyVy0yUG9Kdno1UXJkYjlMMWQ5dDhoTTZQNHA1bVFv?oc=5",
-   "date": "Fri, 18 Dec 2026 22:12:09 GMT",
-   "vu_le": "2026-12-19T00:00:43.014320+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5",
-   "date": "Fri, 18 Dec 2026 21:49:00 GMT",
-   "vu_le": "2026-12-18T23:50:39.749239+00:00"
   }
  ],
  "erreurs": []
