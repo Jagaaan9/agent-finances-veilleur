@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T04:10:39.392293+00:00",
+ "mis_a_jour": "2026-12-19T04:20:40.195414+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43974.7,
+   "prix": 44057.74,
    "devise": "EUR",
-   "jour_pct": 2.64,
-   "mois_pct": -23.42,
-   "volume": 29.13884108,
+   "jour_pct": 2.83,
+   "mois_pct": -23.27,
+   "volume": 29.33394272,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,13 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic gagne 12 %, sa valeur dépasse 2 000 milliards de dollars - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPclJ2WUJkd0dDYnRGU1lWV1JoSEtEQ0xHZFdIZ3VKeFVORzV2R0F3ME1JT2FKU3poOFF5ZnFNZFFWNVBOdFU3OXZ1T0F4S0tXUmFHRFRrQUJFa3BhdGNJc2h2MFl0bVR3blZ1bXRxTS1QWG9nUTloMC1mVEdlVDhRS3hnSHNuQVdmb3VVbzU4eW1haFB0NG5ndVlR?oc=5",
+   "date": "Fri, 18 Dec 2026 22:07:59 GMT",
+   "vu_le": "2026-12-19T04:20:40.195414+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Wall Street ends higher, Nasdaq jumps 1.9%; Micron drops over 6% - China Labour Bulletin",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcml6RTFrMExnNXUwbmlQakFhNFBWeFg0TVdzUXdVT1VxWHFuUy1yY00xY2EwdkRqbVY0STNIYmllek1ZMlpQOUM0ZHpHQUx3cHd5Ukt2RzYxMVJlMDllakJVZXdKQXo3cTB5UmpTalVKWlVKbXUxbTJoRjFVakpQck1PX2t6Sl9WZFJtcGdGOFZ5b19GZkI3NHNMY0NUOE0?oc=5",
@@ -6558,13 +6565,6 @@
    "titre": "Immobilier : comment la hausse des taux de la BCE menace-t-elle la capacité d’emprunt des futurs acheteurs - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOWlJOEUyRklqdDU4YVVWazU4LTAwclF4S3B6cldRMFdLSGNWZEx4OGtRN1luYUZLVHJCRHZfZmZOcnNsOTVGYTktczY2X0ktVThZZi1EeU1SSUN1MGZ5NldsNk5XTjFDUGlVQnVBR0tEYmpRamRnUzZGSGRySUdyOFFtLUlTUklGY0VHbU1iQ2JpYkZzSXd4WlVydE8xTHBmbm5VdGxOVWVubjNZcTRfUDdLZ2RZWU1FR0F3eE5qVERNRDFmM1UxTDRDMU1SZ094VzExYmI4RnBtb0dHaFBiek1jQVRlTFhySkRHV2lSV2p4elNIWWtlMEpZN2FKYU1WMHNtcWtkemZwUGpabTRlS3hVMGk?oc=5",
    "date": "Fri, 18 Dec 2026 14:50:23 GMT",
-   "vu_le": "2026-12-18T15:00:45.458519+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Summary of Hong Kong Stock Ratings: China Securities Maintains Buy Rating on HSBC Holdings - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnNXV1d1RF9MbzlvbmlmRUwwenA2WW8yUEhEbWd4YmItYWJwaXVzOFhxSzJVZDdidFhEZ2p6aVphNlpZWU1SekJ2Nk8tcWZiQ2JKVVhSaU5IRFRJSEY3dmJPN2ZmVXNvbUgxd0dpYUp0cWhkTWs0YXdvWGo0eWRRMFB5UENKTEFYUTlRYmc1QlAyUlVNMWxWQlRwcmpPYTNwZ3NZRVpTdzROcWliOWc?oc=5",
-   "date": "Fri, 18 Dec 2026 07:05:16 GMT",
    "vu_le": "2026-12-18T15:00:45.458519+00:00"
   }
  ],

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43974.7 EUR, jour 2.64 %, mois -23.42 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44057.74 EUR, jour 2.83 %, mois -23.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,7 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic gagne 12 %, sa valeur dépasse 2 000 milliards de dollars - Brief IA
 - [Chine et Asie] Wall Street ends higher, Nasdaq jumps 1.9%; Micron drops over 6% - China Labour Bulletin
 - [Résultats d'entreprises] CarMax Stock Gains Attention After Earnings Beat - Yahoo Finance
 - [Crypto] SOL price on Dec 19, 2026 at 12am EST Crypto Prediction Market - Robinhood
@@ -472,5 +473,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Intelligence artificielle] How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards - MarketWatch
 - [Introductions en bourse] OYO parent PRISM closes up 7% from listing price in its market debut - MLQ.ai
 - [Introductions en bourse] IIT Bombay startup Atomberg makes stock market debut at 31% premium over IPO price | Business News - Hindustan Times
-- [Introductions en bourse] Atomberg shares list at 31% premium to IPO price - Entrackr
-- [Introductions en bours
+- [Introduction
