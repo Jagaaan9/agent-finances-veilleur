@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44009.18 EUR, jour 2.72 %, mois -23.36 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43998.56 EUR, jour 2.7 %, mois -23.38 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic renforce les garde-fous de Claude pour bloquer la recherche sur le pré-entraînement - Boursorama
+- [Marchés mondiaux] Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - Yahoo Finance
+- [Résultats d'entreprises] City Union Bank Raises Net Interest Margin Guidance For FY27 And FY28 - Sahi
+- [Défense, énergie, matières premières] 3 ETFs For Elbit Systems That Change The Bet In Different Ways - Yahoo Finance
 - [Anthropic] Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail
 - [Anthropic (FR)] Anthropic clôture pour la première fois au-dessus des 2.000 milliards de dollars de capitalisation boursière - TradingView
 - [Bourse de Paris et Europe] KERING Cours Action KER, Cotation Bourse Euronext Paris - Boursorama
@@ -454,9 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] US stocks are drifting higher a day after Wall Street's euphoric rally - The Herald Journal
 - [Marchés mondiaux] US stocks are drifting higher a day after Wall Street's euphoric rally - Cherokee Tribune
 - [Pays émergents] US markets trade higher, Dow Jones surges over 470 points; Nasdaq, S&P 500 gain despite chip stocks slump - https://www.indiagazette.com/
-- [Crypto] Dogecoin price on Dec 25, 2026 at 5pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic IPO prices at $83; UnitedHealth falls 10% on breakup calls - scanx.trade
-- [Anthropic] Anthropic Stock Price Prediction 2027: Can ANT Reach $200? - Coinpaper
-- [Bourse de Paris et Europe] Wall Street vue prudente face à la "tech", l'Europe affermit ses gains - Boursorama
-- [Bourse de Paris et Europe] Les fonds de pension se détournent des Etats-Unis au profit de l'Europe - Bourse Direct
-- [Défense, énergie, matières premières] Defense Sector Profit-Tak
+- [Crypto] Dogecoin price on Dec 25, 2026 at 5pm EST Crypto Prediction Market - Robi

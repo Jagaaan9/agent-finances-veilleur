@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T02:30:39.427350+00:00",
+ "mis_a_jour": "2026-12-19T02:40:40.223376+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44009.18,
+   "prix": 43998.56,
    "devise": "EUR",
-   "jour_pct": 2.72,
-   "mois_pct": -23.36,
-   "volume": 26.11614116,
+   "jour_pct": 2.7,
+   "mois_pct": -23.38,
+   "volume": 26.23875125,
    "volume_relatif": 0.1,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic renforce les garde-fous de Claude pour bloquer la recherche sur le pré-entraînement - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYmg1eUFMdTVWeEN5c2hkQmRDOWNTQk1UN1IwR2FVQXNjQWZhNlNyZVlZajB3Q3V1ZEpOWFZsOHZsTUpUV3l2NEZWQ1BUTVJhZHBBbDJxMVlzWWVyWDNiYVhjUUNPb3ktQkxUQ1Mxcl9VaGFtcE10bWpDYmR2bFFRUU1qVWJSd3duREF5MTNfdVpNbUs5YXF5QktqWkxhYktvY1BVZlg5Yk95OTZGZkVDaFhDSVdLTVoyU1ZuX1FsSDZWQnROUXlPbVZWYzNTNk1hZ285Q1ZxNEJUQ05TdUhORFo5ZEFlNDhReWc3bzR2aldCRzhKQzF2WHd2ci1lamhq0gGGAkFVX3lxTE1GdzRwazc5d0docERyNk44RlV3VHRxSHU5clBuWTZnMFp5RUxvVTlzX09tRlY2VTdXMUIyTmRZWnhJLXBYRDJTbGp1VF9HSk5aMk5fOG00WDU0VVY1QnNsSmVoU3dzeGhiek5UbjE0OUVrTE90RTNyUHpMWG1QbzVRZlEySnUxQjJXUE9Bcm96MVNfLXU2QVlRNno3N195ZEpXNTZRNk5HOGVfUngxNERTZDJuYTdVcUlxajUtR3QyRS1JYzJCNnZuUC1OSDB6c1JJUjRyUmNVX0RqZ1dCT3BiXzdUaFFtekZUV3ZLdDdkOGZiSTJNMXdmYjZQZG9vbUpUaHpNYVE?oc=5",
+   "date": "Sat, 19 Dec 2026 02:27:26 GMT",
+   "vu_le": "2026-12-19T02:40:40.223376+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdjc3ZqOTVwSDBIR3JadHRjdVR5RXBUcWFhNHFPT2VHb3dObWprT2ZnM2t4bm14dGU3Z244LTRXMzc0ZVJzR1BxS3k0azU0X3M1b2dkaE5Cajkyb2xkTTlVRlNtWXV1Tmh6dW1zT1FDajVFTjRiaVJZcVlvdFpyajNpMTNESVA3OS1fWVd1cndVd0ZX?oc=5",
+   "date": "Fri, 18 Dec 2026 22:33:01 GMT",
+   "vu_le": "2026-12-19T02:40:40.223376+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "City Union Bank Raises Net Interest Margin Guidance For FY27 And FY28 - Sahi",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHE0U1l3cnBPYWdzY1RtVW43Sl83T0V4VE85RmZRZ1ZZVWxkQzAtd3I1QllFb0lCcXFZRkR3cThwN1B0ZVhZOFY4LVhWRWlaTW5LaFlYYWtCOHE1NDhzcy0xeUstRFViM0lFb2s4U2I3RjVxY1VBM05DRVRGTVdnR2MxMWpDWUN2MUE4eElValhHV0diZXBsZnRMMA?oc=5",
+   "date": "Fri, 18 Dec 2026 08:14:54 GMT",
+   "vu_le": "2026-12-19T02:40:40.223376+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 ETFs For Elbit Systems That Change The Bet In Different Ways - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFRJdDk0RW0yOXNySzRHWEpmWTQ5SXNWc1Eza09Pc0dEY0lSTEJCS3ZuZ3F2WldrZFhBdlBPNHVqSlNqVlBRTlBhOUI3bHQzU0VPY0Q0bVByWUQtN3hTVEZiTlk4VzEzWWtuTmRkUnNYNXAyZUw1NkpMTDNadW1wSzZnQ0k5bUJBRVVrMXhWN2J4SVg0R2JB?oc=5",
+   "date": "Fri, 18 Dec 2026 16:10:33 GMT",
+   "vu_le": "2026-12-19T02:40:40.223376+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM01EY29vd1k4VFBvQ0pidVBYc2hCc0xaZG9TVWx5blQtSDFBUkFaeUpXOFh2eE5sNUpPQnowRF9MSGtVc0dJWFJ2bHQzRWpOQnBQTkt2NjF6dldaN3VyRW5TYUJ5UDE0dHRKRzVZQWZCQXE3ZFlpbGdBc3ZMSHkxdVRLMFhTY0g0ZUtHM1dHaDh1aEJkZndmN0lELXJ2bEp5MENta05UQkJscTg2TVl2VE05NHJndnA0a0duREtOVlNRX0ZRMi1HR29GV2pGb3RkSGJZOFM1cXBqVGNoRHpoTw?oc=5",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZkpJRGFyQWVuVjRaeFRIMDkyZ21ib0ZUUmNsTTFLNlhNbVFZYjF6ZjRibjl5UlVCdUxZeTBSWVZqaGstQUFfR3dOSlp1blY4ekd2RTU1NWx3R3g3SnNLdF9wUE85QktPTG1iSkg2TFpOWXhxc0lmQmtIYklpcjBHam5hSGptblFGdlFSNzBKNWQ0UjFJYWNndGFxN1lMU3JTYUVlaGdVak9zTmtFRDlacWtfTldqUEZIdUZ6TlFOQ3l3RnNsY1I40gHMAUFVX3lxTFBDQzdka3RJUWZwRlVUTWNzdkllTzhkTENERUxoT3JZUER4WU1wWDIweDd2a2RqMm94RTQ0d0JpXzF4ZkM3ODlIcG0zQzlxTXdrYXlCSW1BSU5lTGNLb2NiaUw4TnoxZlBIallaMWU1OHZscGdyVVpTbHBUUUtVMWhJWHJVNTJfN3ZvMGY4dXNURVlPaDVCckpHYXFYc256bV9uaXV2OHphNlJRa3U5aUJ5TVVCdFlUWjctWndUNThVN2haVE5rdGx2QVAtbw?oc=5",
    "date": "Fri, 18 Dec 2026 14:12:31 GMT",
    "vu_le": "2026-12-18T14:40:40.416585+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Savitar raises $45 million, eyes India workforce expansion to up to 1,000 - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTDFwYkR0VlVfNG5wc0dYMkR1X3JGS0V4NVNkdUtuRHYwN3JZMXVuOUNTOGlWTGxNbGxLUE9LZjdEMXdqTElSZV9yQTJCYW9LekEzcGhaSVFDdUZVeDloZU1ObzNtQWpPTllzdmN0VHFKR0tsVHd2emlNUjMwRERZeVhBcW5feVRTdDVoNjhzbFVJY2Q3Skh2M3BKazh2YnY4V1lZalE4UUlNMlZfTzdnREIzV2NEMDluRVFSbG44clY1TW5CcXUtdW5sYlo3cGFnckZsVll6S1I2eDlTUlFBSmc0d9IB4wFBVV95cUxOTDFwYkR0VlVfNG5wc0dYMkR1X3JGS0V4NVNkdUtuRHYwN3JZMXVuOUNTOGlWTGxNbGxLUE9LZjdEMXdqTElSZV9yQTJCYW9LekEzcGhaSVFDdUZVeDloZU1ObzNtQWpPTllzdmN0VHFKR0tsVHd2emlNUjMwRERZeVhBcW5feVRTdDVoNjhzbFVJY2Q3Skh2M3BKazh2YnY4V1lZalE4UUlNMlZfTzdnREIzV2NEMDluRVFSbG44clY1TW5CcXUtdW5sYlo3cGFnckZsVll6S1I2eDlTUlFBSmc0dw?oc=5",
-   "date": "Fri, 18 Dec 2026 14:29:42 GMT",
-   "vu_le": "2026-12-18T14:40:40.416585+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 18, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQno5Q1hxU2QwRVJSODBoX0MyUFFpU2IwS2NIRXJuNHJteFdPbG9mRExUallxbE1zbElvbUJkdjJkN3BlZzZnTzJVYl9Ma21PQll5dlpxT3dLSEF3bXk3N3k5OVRoRmtFU1VsNUwxZ19ZeHdTMEo1NlAxRTNqYnhmQ3VJQnotTFI1QWgwSDZvYWV5MVB0dnBaUTFPcUlzXzNUMlRsMkd6cnRSV09hc0E?oc=5",
-   "date": "Fri, 18 Dec 2026 12:02:54 GMT",
-   "vu_le": "2026-12-18T14:40:40.416585+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "3 AI Infrastructure Stocks Beyond NVIDIA Stock After Anthropic IPO - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLWRNMDU1R2tQdUVMZGlBRklCMk13SG10dXRSUGNZbEEyOUh6RjlLdGJpdF9xcVdWUDlIVnJQYlNwWW1oQUxXdnZkQ3BDMml6cTlsZFkyX2QyNU1vZzBGazJ5WWo1cmdVTVY3akttM0Zuc3RRTEpPX3V6RnFRMmc3dWYtS0IxcDkteWs0OUFUZTgwZjllVHA1bDBxWk5ncktzLUtQUGJaWGZ3dU9aYzJmVVdZSXJoT251d0tPRnJjOHgxbVRsNjJoNnVwSdIB0AFBVV95cUxPRGF5R2ctUllSN2dYa1VQbjVDajRoOExqQWE2aVQ5OG5hQU9QcEdSanBXVEJ5aW9YM3B3RC1BNTllLWFEaWJuZmlGU0xNMVlXb3ZmbVNEUjVVb3J3T0FqbDcwR0puWlZNTGtMLTJwcVhsY3JrN1JIV1hBVlBEV0FmWE5HZHJ2b3ljVThFQlZFZzB5U2FINEJrc04waF9DTFh5dENKeXJhTDFtVFI3OXhTUGg5d1hURGFGNWQweEZDX2RsWDRKemp3bXZsRmRaTXF0?oc=5",
-   "date": "Fri, 18 Dec 2026 14:14:35 GMT",
-   "vu_le": "2026-12-18T14:30:43.820617+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The Tug of War Between A.I. and Interest Rates - The New York Times",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
-   "date": "Fri, 18 Dec 2026 10:02:41 GMT",
-   "vu_le": "2026-12-18T14:30:43.820617+00:00"
   }
  ],
  "erreurs": []
