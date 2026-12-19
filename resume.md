@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44218.71 EUR, jour 3.21 %, mois -22.99 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44077.8 EUR, jour 2.88 %, mois -23.24 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,15 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Bank of America rethinks Anthropic stock ahead of 2027 - TheStreet
+- [Anthropic] Anthropic Shares Gain 73% as Analysts Set Bullish Targets - cwibc.co.id
+- [Anthropic] Anthropic (ANT) stock jumps 12.8% as market cap tops $2 tn ahead of Nasdaq-100 debut - Beinsure
+- [Marchés mondiaux] Wall Street surges as yields creep towards 5 per cent - Daily Voice Of Asia
+- [Chine et Asie] Support for Eileen Gu sours in China over response to Jacky Liang’s killing - CNN
+- [Pays émergents] Markets snap two-week winning streak; IT, financial stocks drag - Moneycontrol.com
+- [Crypto] XRP price at Dec 19, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 19, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 19, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic IPO underwriters set $140-$185 price targets after the quiet period ended. - Pluang
 - [Anthropic (FR)] Wall Street en hausse pour la troisième journée consécutive : le Nasdaq grimpe de 2 % et Anthropic s'envole - 재경일보
 - [Chine et Asie] Once shunned, Chinese brands become prized tenants at Shanghai's luxury malls, China News - AsiaOne.com
@@ -451,11 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now? - Yahoo Finance
 - [Intelligence artificielle] Amazon Stock and Nvidia's 364-Day Payment Terms: What the FT Report Says About AI Chip Buying - FinanceFeeds
 - [Défense, énergie, matières premières] Top Defense Stocks To Watch Today - December 19th - MarketBeat
-- [Bourse de Paris et Europe] Wall Street termine en hausse pour la troisième séance consécutive - Les Echos
-- [Bourse de Paris et Europe] Les Bourses européennes terminent dans le vert - Bourse Direct
-- [Bourse de Paris et Europe] La Bourse de Paris prudente après Micron - Bourse Direct
-- [Bourse de Paris et Europe] L'Europe se contracte, la défense échappe à la grisaille - Bourse Direct
-- [Intelligence artificielle] DOJ Sought to Question Senior Commerce Official Over NVIDIA Chip-Smuggling Probe - Security Boulevard
-- [Défense, énergie, matières premières] Kratos Defense & Security Solutions (NASDAQ:KTOS) Stock Price Up 2.8% - Here's Why - MarketBeat
-- [Défense, énergie, matières premières] 7% Undervalued? Kongsberg Gruppen (OB:KOG) After Its Denmark Missile Contract - Simply Wall St
-- [Défense, énergie, matières premières] Opinion: Democrats will soon take control of Congress. Here are 3 stocks
+- [Bourse de Paris et Europe] Wall Street termine en hausse pour la troisi
