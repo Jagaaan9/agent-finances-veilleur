@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T10:40:39.531794+00:00",
+ "mis_a_jour": "2026-12-19T10:50:39.930354+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44069.97,
+   "prix": 44050.15,
    "devise": "EUR",
-   "jour_pct": 2.86,
-   "mois_pct": -23.25,
-   "volume": 47.5124931,
+   "jour_pct": 2.82,
+   "mois_pct": -23.29,
+   "volume": 47.63695433,
    "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,13 @@
  },
  "actualites": [
   {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 19, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcGdLaHhGQ1d5MTF3M21xc3lmVVI3VlNEaEwwVm1ldUdKaEZHejZQQ0JMdUhnTlNwNHB3WUtaaXRVZV9LdDJiTHdmcUFZam05WDJSXzU3SDk5Nk1YT3hCb2JwVW1mZm9Tb1BYampKUHVjejh5bk50cFp5M2EwZWh6U0RDQktteUdtcklkZ0JWSnRVYTdmQjFvRzhBdVpWNllmaUlISXVRTVRvQzkzQ1E?oc=5",
+   "date": "Sat, 19 Dec 2026 10:07:47 GMT",
+   "vu_le": "2026-12-19T10:50:39.930354+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Un crédit conso coûte 6 % par an en France : c'est le taux le plus bas des grands pays de la zone euro - JeChange",
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSVVuVWJUei1GQ1NMekJ3VHlPMzAySTZfSDlsbmloOWRtX0thaW9zaUd6Mm1nb3Jmdzc1cXM0OGVXT3FNeDV1X0RHcTZOYWpaNHVtQ2N5UkJGeUNvaG51NjZNdFNCUGJTcUlZNlVBYzkxdW0xdU10T2NFNzZhSmk2S3lIcExsUFg2OTZrZGJvQ2VRMkJ5MmdUY2xYZUw5eWtTMFJUbg?oc=5",
@@ -6559,14 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPM3pGenRvTVo2UXdlRkVhU0tSdjFKTW5XQVBfR3JQdkNENlpDY1JLcUFObGNuY1lNNlhrbER4ZGtib3c5TXVCbDhsOU5kVVAyTmFtT2w5eFlMNUpiMGxGWUc0RjRJRE43YU9NZG9LNDJaNkxsanFfQVhnN1FOT3N2XzRVdl9WVDlHZWpJ?oc=5",
    "date": "Fri, 18 Dec 2026 14:13:04 GMT",
    "vu_le": "2026-12-18T17:40:38.954788+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14% - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHo1bEFHLWpTNkg1WnVxR053bk1McDgySzhlTjRYZ1ByVmptVVAxSDZmam1KQ290WERveGRTcjRQM2pBNlZmcVQtTFJUNWF0TVRQZ0hLNzlGSzRnaGt2aXBLTjQ4azQ5SktKN0VTRlZvZDlUcFFwUDVyRWQ4U0wtcTlSUHFFSjZuZVdxU2dhdlB3TDFGVlpJMmZyMTVBODZNWmxJWUpwTDZGS0t2T0tVQnlzWWgwVE95SDJsTFI4YUVsX0NzdXo4Smk4bWtERjNxUWYycS1pbHh6dGE0SmhBanBrNTlNUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 17:35:46 GMT",
-   "vu_le": "2026-12-18T17:40:38.954788+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
