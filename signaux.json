@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T11:00:40.698809+00:00",
+ "mis_a_jour": "2026-12-19T11:10:39.003809+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44196.43,
+   "prix": 44174.64,
    "devise": "EUR",
-   "jour_pct": 3.16,
-   "mois_pct": -23.03,
-   "volume": 47.66282567,
+   "jour_pct": 3.11,
+   "mois_pct": -23.07,
+   "volume": 47.88513493,
    "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Soars on Nasdaq-100 Eve -- WSJ - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZzhiNkV4NTdQT3RUOWRER2ZkNE9TQzFtNnVJU3dYMUJxX29mQ2Y1Y3ExRndmSFZHTTVzMkZac1NLSFpjX3A1NUJVYkpDMjNiOXp4dFhBWGxHNFpuNW00MDdvNVBMTUJnLWRkU2lOejBKTDU3LXBOS1pfdHJYVkN4NlhjVzJZRlptTF80enUxcU4?oc=5",
+   "date": "Fri, 18 Dec 2026 21:15:00 GMT",
+   "vu_le": "2026-12-19T11:10:39.003809+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Malgré les introductions en Bourse record de SpaceX et d'Anthropic, pourquoi l'année 2026 est moins exceptionnelle qu'elle n'y paraît et que faut-il attendre de 2027? - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQU1VXYjVGRl9scGJtU01GWXJXaGM0WTNpcmhUcV9XU1pzLUtpV18zbHRJRHpjVGw2M0ROMWtVYW84RFlZbVZxRFd1eUdlQ1VzVHRKSG5HaVpwOWh5WUtQTElzWmxDcW5veU00MVBCN1Y2TlFvUkUxYkFXczNOSmNVNVVBMHF0OFg4UWQ3Y0hrMFVma01ubGJpR0IzaVZKeDduNV9ETTFTR1lxWWRaa3FaRUliWkViRE1MQjJNQXRDT1NvLTFlZGl0cWZOTlRJZFZxRkZBTzZnd2FRX2V0SnJfVlhCSzE3cXNzVjVHTnBKb2Q4SlQyVXFBUGtyaU5IdU5SV3l4bHotdldMcF9wQ1d2blotc3BQLTM5M2tmdld6VVJmTmpZQkJXZXVWZlJHcThFa2JXTG1iZWJ2dlZuUDlIWTJwSlJiRWdqTXVUcGlrYktrdzZPcXhZag?oc=5",
+   "date": "Sat, 19 Dec 2026 11:00:00 GMT",
+   "vu_le": "2026-12-19T11:10:39.003809+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
+   "date": "Sat, 19 Dec 2026 09:27:48 GMT",
+   "vu_le": "2026-12-19T11:10:39.003809+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Wells Fargo Sends Stark Warning on Micron Stock - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUWdkN1hjNlVocFE1TV9yLWRPSDNkSXY3ekFOZkkyM3dCdEtGNktUcnBvazdpTDQwc0g2eEpMOWt5aHZBbXZ3TVVrNVo0Zk9kV3gtMUx6NE01QjI1TlhlNXBkcTVLeWJjOUl4TXV1R1c0NWhPR1ZKRDctNFFiMHYyQmw4RWpWeFV2S1pLbEJURkMtYllaS0tUZl9EZ3VoOU55dWNyYW81U1R6RzA?oc=5",
+   "date": "Fri, 18 Dec 2026 13:53:55 GMT",
+   "vu_le": "2026-12-19T11:10:39.003809+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "US Rocket Launch Shortfall May Reach 47 in 2027; Morgan Stanley Bullish on Four Space Tech Stocks Including SpaceX and Rocket Lab - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ09KR096eTBsWC1uR2VCM3dhakVzVk50WEw5NFkyWEtneHVBYkRVZ2IzN1dSUm5XbGFqVUFEdFR6ZXBJTTU2ZzV4SG5KdDRiNlFuQkxQc1ZMOWVlRjlvRUdtQVdmNnVacFNjXzU3Qk9DQV9hMDdqOE5pS1dWMFBBcWxTZE5rdWhxMURkcnN6MlR6TF9UU0dOX0QwUUNOUm5vQkJFMzkyLVJrc0JqcXdsa1dvNEQyVzdOUU9samV3?oc=5",
+   "date": "Fri, 18 Dec 2026 14:06:38 GMT",
+   "vu_le": "2026-12-19T11:10:39.003809+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMUNmcDI0eVU4WU5od2FhaHVjVzJZSVhodGRwUWhraEsydnR1S0lrbTI5bThqaVRzZHEycmZ5NXAwR05tZ2t4TFZQQURCT1lMZGNrVzROWWRrYlJMNndHVmlWVTBua3ZRQkIxTmotRFZqQVJLcW1JZU04ci1TamRYTS1uQ0RuTDZWNmNUWWR0OURnSFNPaS1rSU5XcmFNQ3h6M3Bhd2tZbDROdDJyRFE?oc=5",
+   "date": "Sat, 19 Dec 2026 11:00:02 GMT",
+   "vu_le": "2026-12-19T11:10:39.003809+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Micron has been caught between Washington and Beijing since 2018 - qz.com",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGVRMVR6QjBtQ09YdVhmUGRCZjJRTmVTUXlLUC1lQ1dMY29UUW42RVk4V0RxTzhSbHI3MnA3VTV5UUhoN2E4REFuRXE1TlZjb1phTkoyUzlBSDVoZUt4UU9xbDZmUVpFSk0zZHc1UEVkem8yWW4wQTdGX1g5MFV3VWtEUE9ablM3eEs3OXNMN0VSX19jN0NlMTN2UEFPOUhSWjNjNmxlT2ZQV3lyNUE2ZnNOREt2ZWkxeWhJVTJKYw?oc=5",
    "date": "Fri, 18 Dec 2026 17:51:00 GMT",
    "vu_le": "2026-12-18T18:10:41.185319+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes terminent dans le vert - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNTlyeFYxOUR0a0ZVdFp1S29WWkh6bld0VGxVSmp1RzI5X2Z4N2JRUGUxR0pmdTh1Sl9tZktVUzJEd09yMTA4R2dkWVR1NWIxaTI4RWZfV2xxcGpMVnRVOExLLUNraHliZHZqTkJfSV9BTWgwWlQ0MGVvM2VYd3g1NHB1aTV6Q0xCRDFYUzRfV3BfcUE4b1VpSGx2NUpUb1BxYzFQMlpCcmxwYTVMUEliaURDZ0RqeDNoMlN5cWNxbnc2MjhZR0RzN29kelprQld3Qld1Y0pmMmEtTE9iQXc?oc=5",
-   "date": "Fri, 18 Dec 2026 16:27:00 GMT",
-   "vu_le": "2026-12-18T18:10:41.185319+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wall St rises as megacaps, financials offset Micron warning impact - Mahoning Matters",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNjJXQlEyZzFpWUlsVER5d2pxOHVEVEpxa1ZpdGpCa0lqSEVMUFpWS3A5aHNCLVo0WV9tdEc1aDlWRE9zYXpxNGJYSEJMdHpNQWdtSEhnZDJlN0tGZG9WTUg3RlNjMVVTeXpydkVZX2lJQjdZMXJqZkFGbU5aSm9DQm1wUzYwLXM?oc=5",
-   "date": "Fri, 18 Dec 2026 11:45:05 GMT",
-   "vu_le": "2026-12-18T18:10:41.185319+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 18, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOVVnc21nbmxBbkhaV3ZsYlp4eVZwR2JNSWVYN3psamp3OW82QzFKUTh2MDBuQW0zV05rV0RkUTZmMDUtdDRGRy1VdmtmUTN3NVJ6Umt5R0x4VlBya2NNdkZGMkpvSVg4TFl6cnJpSXlOWEpqdUphbmxNUGxxVnVjWWkweVFnRmtTSy1BYldMRmhRTlBzTW1SWVJMTTc4cnZMTXRsVkhZb01SX2toT3c?oc=5",
-   "date": "Fri, 18 Dec 2026 18:03:57 GMT",
-   "vu_le": "2026-12-18T18:10:41.185319+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Hits All-Time High as Wall Street Sinks, Hours Before $18.7 Billion Index Buy - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DeWhGX2lmVUFJZ3E2OFBwYjhQM1ZXSlZ4VEVOaV84eE5tWk1rUE14bGpfdGw3enVGRm9qb0ZPYms5REtwc1F0Mmt3OTdxUUNob1pIVm1OTmNiUGtaZWd0aHA4TWt0Z29neEE5VnE3QQ?oc=5",
-   "date": "Fri, 18 Dec 2026 14:28:59 GMT",
-   "vu_le": "2026-12-18T18:00:43.193232+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine en petite hausse - France 24",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3FILWIwUkZCeDZGQW84QjNnZFlKT001SkRqV1BqUzYyQmFkaXQ5V0xRUk5VMzh5dURnWGdWalZQdDlST080aGg3TmNmVlpzb1BVQ29Gb1JIcWI2dk85b2pBcVQ1Y1JtVzRZTUxud3hnVWNUSUxSeHBIaWNKang4Wng5UHFkczVXNUxPWXJRUGhaRW5SRVRNN09jUDQ?oc=5",
-   "date": "Fri, 18 Dec 2026 17:51:44 GMT",
-   "vu_le": "2026-12-18T18:00:43.193232+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Paris fait face à la hausse des taux de la BCE - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMi1hZ3lPcnlOYWJUV19xLWFBRXY0T2dBc00wQmU2WDE5VTZjTWZKZXVjcUFibUtvZHZBOUlmelZXbGwzY3VvdXZJNjNDSXFJQW1JSUVIZzRXSXZGNmM4WGcxWXhyU1pFMkowbUNEck90SEMxUEYyMTNWVjJGbW9LSjJQN1BPc2k4UzJ3UDFKb2VOTGpKTk94MW96TTBtMFJJbFU4UHE2U1V0U2duU2JZY0JESm1EcW5fN2V4OEVLaWZjRDI4ZHppMzNIT0dKbXJVdWc2ckd3SmQzQmhMT2t1cnNSYlhJTHk0RGU1cHd4R1NkNjJF?oc=5",
-   "date": "Fri, 18 Dec 2026 07:26:12 GMT",
-   "vu_le": "2026-12-18T18:00:43.193232+00:00"
   }
  ],
  "erreurs": []
