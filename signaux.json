@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T10:00:38.880985+00:00",
+ "mis_a_jour": "2026-12-19T10:10:39.468074+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44128.92,
+   "prix": 44052.74,
    "devise": "EUR",
-   "jour_pct": 3.0,
-   "mois_pct": -23.15,
-   "volume": 45.61100759,
+   "jour_pct": 2.82,
+   "mois_pct": -23.28,
+   "volume": 46.62114421,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+   "date": "Sat, 19 Dec 2026 02:21:46 GMT",
+   "vu_le": "2026-12-19T10:10:39.468074+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "NSE investor base crosses 14 crore, adds 1 crore in 8 months; registered accounts top 28 crore - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObU4yMHc1bXB6OXdEMmR2RFpNSzhVMGVpdnFPSjBKV0VGbXU0eFhkWGlHN0lGMlpBYk9Jc3B1NkNOM08tNml3NTJrd2xpNURxNnI0UzNPX085NFQ5Z0tpNk8wMzdsdDIzWjMzQTZwRWdVbjBnbVh1ZU5BTGNOSUhZUEFMREdjZHBqUTRtTl95SGtGMjVON2YzLVh6OEtxc2ZQemhlbnFmcnZlWGVYLS1CazZFeEF2RE5qNVVnM0VMVUFfUlhleHQxa3FuV3EtYkpaSTA2QXRPSG5POHI0R09TRTBjRjBzZVN2MkpVSUxVMDZEYmRMR25nZE1B0gH_AUFVX3lxTE91YTR6Nk5XTE1QLTRQSHBnT3Nza21USEVadlZfUVlMU3RsYkMwMjU3WXk3aTV0VjZZa2NOb0dXVUxpc1loZUxwNkM1bFVOZVU0aGt1VV9MNzROYzh5Uk9OLVZGQ0pGU2c3MUdid3NYRWNndnhmakx5b18xX09xSERrM0FmdzBYNVc0dkkxNVBlTjUzejBBZkM0eEpnWnNQUmktSk1aOGxnQi1JZGFfVmFRSkhVdjR5Qkh5bEZ4V1dOcWJQSlJPSWl3M3dOV2hQSjI3WkF3QnJGZlpOMXJUa0pXWU9KdU00djI3TWhLY0ZXSXpEb1FPcTJPVW5yZXd1cw?oc=5",
+   "date": "Sat, 19 Dec 2026 08:52:14 GMT",
+   "vu_le": "2026-12-19T10:10:39.468074+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 19, 2026 at 6am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQekxqWlJKODQ3Uzg0ckkwcnRoVk1FZWJvZ3VTYTZWRVRtLWhnbU9BeHB6OU5vWHc4YUxMQkpqVW1RNUJkYmUxV0xXaUE1SGowV3Jpd09MNWUwZDB0cXlzNzQ5THFKWVdaVEF1R0FDOWtpWjJqbWZuLUYycTRCTXliRzBrMDJMdUpWek9NRDBlb1p4ZzlvZEViZldfZDFJTHVId1k4eEtaT1JwNWRwRXc?oc=5",
+   "date": "Sat, 19 Dec 2026 10:07:47 GMT",
+   "vu_le": "2026-12-19T10:10:39.468074+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDlNeDlOVFQ0aERPME8tbk41NTJXRFZmRmtWbVFGY3h5S2xTZEJnaVZnVTNMTUg1V2R1QjdTWFNhcjNiTU5hN01IbUJWd1F6V28tdWtucWItekxJN3VIN1NNTjhEU05BdXZwVlctWTR1YjVoYUs3ZmlMYXlPSzFHVGdMVFNWbklvUW5TSEN1MUc5QTNtZWZRWEJ5R2Ffelhwd2cxVXJXTmhnUDR6?oc=5",
+   "date": "Sat, 19 Dec 2026 10:00:02 GMT",
+   "vu_le": "2026-12-19T10:10:39.468074+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Will Crypto Go Back Up? Bitcoin Rises 5.5% - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGd6a1RWSFVQQUVGZVEycEJSNW1TU2xNMDJGcUsteU9tUUMzTkx2MHdHOU5lYmh3QUExM3A2RFROelNlLXMtcDVUVzl1UGY0ZDQ1czl6WUlvR3ZWNTBoSGVtR0FzQkJNZHU4bjdheDVzLXMxT2dWQzI2OHpTV1RQMTJDRmEtWEdTYmlxUmVvRWRZWk92QUk0YzE4MURaM29aakJoUmdIYy1TclU5Y2ZVT0RwVlpDN0U?oc=5",
+   "date": "Sat, 19 Dec 2026 10:03:11 GMT",
+   "vu_le": "2026-12-19T10:10:39.468074+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Les actions européennes progressent, les investisseurs digérant la décision de la BCE sur les taux - Zonebourse Suisse",
@@ -6531,42 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOd1VMeFRpdkFidEF2Q1lPSklNQ2xpazZTZ3k4UG1PR1MzRC0wUTNwZ2xySGdVc1Q0QVRCbTlUS3VnVExlMmZWWFlQNU9KaWczZ0hocGNYcThmU1pQdnNNWGJqUElxOVBxYTJaekN4Z1h0c3FSUWtqb3RGYkVJNFNoMkphSFJDQWQzelZSYkkycnk3OGZZRnI4QXAyUXRlWndiRUtmUlREYVF2akNTcW5yc3VQc3djNTQ4amFaZDdSXzRvSTEybnVNYm1HNks4UmY1cU5sdkFNWnNVTHZFem5xc0RaMlk5Qm9kcnFUek1SMTBnSW1YanFFLXlKOUYzRDdvcVowV29mYUZJQjlzU0dLbVU1dmc?oc=5",
    "date": "Fri, 18 Dec 2026 08:17:37 GMT",
    "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : La Bourse de Paris ouvre en baisse en attendant les \"quatre sorcières\" à Wall Street - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQckFkXzBvOExNOHBWczdCWWZaOWhTS0tXa21KYV9vajctWTB6emRudDdpQTRUMkc1bkxsRV9QaWxQbVdxRXZCaldtRGF2NXJsX2hhRHJmQWIwQ3dPaC1oUzFhZUpUeGtyYnA4YTAwNVU2QlVDOUVqaUtRQW9NM3VhVkR3QmJ6aE40Q0F1S2JJTHBmNFkzZVVhbzdaOFgtZTRhaUsyQ2hrd003SVZSZHpOR2Y2Wnk5eTJ0Q21hR1ZzRklOYm9uZlN0S1c0eER0emJnNUtTYnoxckx6Q1padmtjTkpJYw?oc=5",
-   "date": "Fri, 18 Dec 2026 08:28:18 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bernstein vire de bord sur le luxe et dégrade LVMH, Hermès et Kering - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNNThQaTAwM3dWdkxGQ0swU05jcmxxMlFiLUI0bmNxWkRIVlktSi1mdkUxZEhmanBhR3M0VW5PdE5NaWZSTzJtUnd5XzBsRmxqanpWOWNRUzc1Y1VsRXRMSHlwVXEwcEZ0ZlQzU2lVUzdpZ0wtMmxnZGlqTm5LV2dEdXJ6azIyd21CcWIxVUVhbWx6YjZzNXpUMWpjNkptX2U0UG04aEZPTWlJYmpJWUNxbjNtTmZHbEZqUU4wZ2drTnRTT0dXQmpPMTBMX3lGMi1RaDZDSW0tYmEzV2FxN24wNmtaMWJDSjh0VV9SbElaTE1lVWFXNmZVVm5tWERFT2pSNFpoYU5PaEVVbkpQUzVpLS1IcnhMTWRtc0NEbjVIeVFBWjVJVG9nNmdtSHpCRDIyMEk5SmVDanJ2UzRKQnlTLUlTeVlSMDdp?oc=5",
-   "date": "Fri, 18 Dec 2026 07:35:00 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "En Europe, la crainte d'une inflation persistante malgré la baisse des cours du pétrole - France 24",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFhJWmUzdkNRWWdSQjVUSFUxZFRTSndkOGdjWVZUV29RTXRoWVE1VnJIWHM0ZGdwNTYwZUt1SWhMMkR1R0NJa0RNamxsMWF4bk5QaUNTQ1NwOFYwQ2pIWTBzTG1XakJ3N2Y1bExia0gxYUhPMnZmc0ZTVTVQaTV6SXJDclFjT2h0MzBCa3lQaTExUHF4OTJFVzlGbFNxTDFIUENvbWRiR2VuVnJaWmJYWGpYQnpUQU5mWmxDdGhIb0x0WmdVUF82Z3ZSbk1hZFVvM1UzUk9jZHR3QXk4b3ZnTg?oc=5",
-   "date": "Fri, 18 Dec 2026 17:22:12 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Micron stock slumps as Wall Street says some guidance was 'underwhelming' - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUtkWnRsQVRESUdLWG5ma2R0NVhZTWtKU1YxYTZnVEJ6Nzk5ZUxFbUczVU5nSDBnc3hENGdYT3oxdExadndmTUdJN2RSZnd0RVZhalBCT3lsVzVMS05xUl9jQXJRNEhfTzBJbk5VbjJfT0VuOXk4eUh4RHBZRm5hSlhhRm5TV29DWFhUT2NxeG80eVh1WGtwaXlZVXdDMXIwRnJMUElBcXJObV81dDBjTlNOay1FVWFZMXZVa2s4ZFF3SktyOGVfSmJ2SlctdFdQ?oc=5",
-   "date": "Fri, 18 Dec 2026 17:15:36 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin likely to remain subdued next year after a painful 2026 - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdmVtd1pVZkR0RlkwNnItcXZZVTdhemJaVF92YUY4Y2FpMFdIVHQ5dTR6WUowQnVMcFBnNHEyUDBsa1ZRdnpBdDRBSUhlWUhCZF9EZlZUQmhpSDBoeWU2VlhPMWo1V2ZpbkxtRDdJTVhScDg3VXdNd3FSQV84QmlvX2p4b2ZqX0R0eTlIbjlfU2RtQmxNNHR5YllFNzlzbHE4a0tCNlZR?oc=5",
-   "date": "Fri, 18 Dec 2026 16:16:59 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+ ]
 }

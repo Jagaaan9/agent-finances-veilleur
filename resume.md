@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44128.92 EUR, jour 3.0 %, mois -23.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44052.74 EUR, jour 2.82 %, mois -23.28 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters
+- [Pays émergents] NSE investor base crosses 14 crore, adds 1 crore in 8 months; registered accounts top 28 crore - The Economic Times
+- [Crypto] SOL price on Dec 19, 2026 at 6am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin Would Need an 89% Gain in 2027 Just to Erase Its 2026 Loss - The Motley Fool
+- [Crypto] Will Crypto Go Back Up? Bitcoin Rises 5.5% - Bitcoin Foundation
 - [Banques centrales et taux] Les actions européennes progressent, les investisseurs digérant la décision de la BCE sur les taux - Zonebourse Suisse
 - [Chine et Asie] HKEX CEO: Chinese assets becoming a must-have for global investors - chinadailyhk
 - [Chine et Asie] From Evergrande to Agile, PAG digs deep for gold in distressed property sector - South China Morning Post
@@ -453,23 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] La société d'intelligence artificielle Anthropic dépasse pour la première fois les 2 000 milliards de dollars de capitalisation boursière. - Vietnam.vn
 - [Chine et Asie] Stocks close higher for third day but Micron weighs on chip rally - The Standard (HK)
 - [Pays émergents] Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook - Livemint
-- [Intelligence artificielle] Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - The Globe and Mail
-- [Petites valeurs en croissance] Fervo Energy (FRVO) Stock May Be Overvalued Following Its DOE Loan Win - Simply Wall St
-- [Pays émergents] Zee Business. . STOCK OF THE DAY 
-
-Buy BSE Futures:
-SL 3925 Tgt 4025, 4075, 4150
-
-Buy Shriram Fin Futures: 
-SL 865 Tgt 883, 890, 900
-
-Buy Hind Copper (Cash):
-SL 378 Tgt 387, 391, 395
-
-Buy Vedanta Aluminium (Cash):
-SL 360 Tgt 370, 375, 380
-
-Sell Indigo Futures:
-Strict SL 5800 Tgt 5690, 5540, 5500
-
-#StockOfTheDay #BSE #ShriramFinance #HindustanCopper #Vedanta #IndiGo #AnilSi
+- [Intelligence artificielle] Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - The Globe 
