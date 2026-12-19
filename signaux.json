@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T04:20:40.195414+00:00",
+ "mis_a_jour": "2026-12-19T04:30:39.055422+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44057.74,
+   "prix": 44004.88,
    "devise": "EUR",
-   "jour_pct": 2.83,
-   "mois_pct": -23.27,
-   "volume": 29.33394272,
+   "jour_pct": 2.71,
+   "mois_pct": -23.37,
+   "volume": 29.58097,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher - Bay to Bay News",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObXdTZ19uRXBERzBZQ1hfb2xieXFXT201Zm5oOXF5RDI4dWxyRHBOLUM4Q2NDdUlCS3FVSnVlOVJTYnBOMTVFU2tLbTZwVURGbnFMZjZTRGZfU3V6V2c2S01oMjFrbE4ydlMxMmlLUTlGTUxfcmN2NUw0RmJBUVl5OUZuZUNMTDFaek9DSGRHRXJUN1RBdmd2bGlqbVdkVVoyTklOUUh4VTQ5X2ZuZHBxTGgzc01IdVU?oc=5",
+   "date": "Fri, 18 Dec 2026 21:17:31 GMT",
+   "vu_le": "2026-12-19T04:30:39.055422+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic gagne 12 %, sa valeur dépasse 2 000 milliards de dollars - Brief IA",
@@ -6558,13 +6565,6 @@
    "titre": "Anthropic’s IPO pop goes into reverse as shares fall below $83 - Digg",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBscmxLV0ZiUlZvUG0zaXZnMXlKT3NqYjFPWXVPYmk3aGdoYzlob3NURktCRjl0SlF5OHNXaUFzbkVGdm5jTi1raFhHTFlnX2V6RUE?oc=5",
    "date": "Fri, 18 Dec 2026 07:02:16 GMT",
-   "vu_le": "2026-12-18T15:00:45.458519+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Immobilier : comment la hausse des taux de la BCE menace-t-elle la capacité d’emprunt des futurs acheteurs - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQOWlJOEUyRklqdDU4YVVWazU4LTAwclF4S3B6cldRMFdLSGNWZEx4OGtRN1luYUZLVHJCRHZfZmZOcnNsOTVGYTktczY2X0ktVThZZi1EeU1SSUN1MGZ5NldsNk5XTjFDUGlVQnVBR0tEYmpRamRnUzZGSGRySUdyOFFtLUlTUklGY0VHbU1iQ2JpYkZzSXd4WlVydE8xTHBmbm5VdGxOVWVubjNZcTRfUDdLZ2RZWU1FR0F3eE5qVERNRDFmM1UxTDRDMU1SZ094VzExYmI4RnBtb0dHaFBiek1jQVRlTFhySkRHV2lSV2p4elNIWWtlMEpZN2FKYU1WMHNtcWtkemZwUGpabTRlS3hVMGk?oc=5",
-   "date": "Fri, 18 Dec 2026 14:50:23 GMT",
    "vu_le": "2026-12-18T15:00:45.458519+00:00"
   }
  ],
