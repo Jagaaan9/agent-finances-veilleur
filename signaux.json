@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T11:20:52.551828+00:00",
+ "mis_a_jour": "2026-12-19T11:30:39.803450+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44227.63,
+   "prix": 44296.09,
    "devise": "EUR",
-   "jour_pct": 3.23,
-   "mois_pct": -22.98,
-   "volume": 47.91500922,
+   "jour_pct": 3.39,
+   "mois_pct": -22.86,
+   "volume": 48.13607548,
    "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -6568,8 +6568,5 @@
    "vu_le": "2026-12-18T18:20:55.503921+00:00"
   }
  ],
- "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
