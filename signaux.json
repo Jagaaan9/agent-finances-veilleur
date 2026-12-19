@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T19:30:38.807293+00:00",
+ "mis_a_jour": "2026-12-19T19:40:39.994303+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44027.93,
+   "prix": 44119.35,
    "devise": "EUR",
-   "jour_pct": 2.76,
-   "mois_pct": -23.26,
-   "volume": 82.04084153,
+   "jour_pct": 2.98,
+   "mois_pct": -23.17,
+   "volume": 82.17486219,
    "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Surges Ahead of Nasdaq 100 Inclusion, but History Urges Caution - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbklsejZIbE9nNmlCcm84aTFLUFhia0JlS1FxVGZ0SG5oclF0a2xWbkQwV2ZoUkMxZHh6Rkt2TW1MQWJOQXZ6QkFnZk81aVk4OWtKT0pTR0RJMFBpWnExWmN2b1VmOFFuemhHLVVYa3RkdDBDVW5BOHlwQjA2UktrYnh2UlJqMWY3UXFBMVlBYkJYMWYtcmNiLTZwcmloNF9KUlJmMUtYblpCZzJiRUV5WFVDQzBzWng3a25iT1BCZHFiOU5uZk14bGI1aWNCeldH?oc=5",
+   "date": "Sat, 19 Dec 2026 19:30:09 GMT",
+   "vu_le": "2026-12-19T19:40:39.994303+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "The Stock Market’s Holiday Rally May Already Be Over - Mott Capital Management",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdmRIbzJBamZ1WDQtVU9TakV6Zk9ITW04MGt0b201ZEhnNEh1c3hJZTctV0Yyakc0a0QxQXN1ZGdSVm1waDdCMEpBeHh5QlJfTWtGcWJDdVdpNEF0WW9BLWRnaTVzbDg1SkxxTm92R0lvUEJidzUzRUc3Q25Qcm9SWFZkOVRqM1BRRTYxNkZTWQ?oc=5",
+   "date": "Sat, 19 Dec 2026 16:41:03 GMT",
+   "vu_le": "2026-12-19T19:40:39.994303+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Rocket Lab Seals Iridium Purchase Early as Space Force Contract Delivers on All Counts - AD HOC NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRUMzQlp1eWJVQWlnNzdsaFJPUXJMcDJqaUtjTnQ0bXJqc3hDYTNTcG93eHFoMW9mZ0tJZUs1V2lyeENaNC1sOE9ndGdFRjZyeUNnSkhxaDMzVHlmdlBLcFB6b0tkbkxXNEFHTDNneC1xY0RUVnp4Tzk1ak1TVzkzNVBhOWZZa1owdEVtUlhGbzNSUk5yM0trb0JkTUYwLVhFMWJwaEhWQlJhNWxINEQ1cHUzTE5nVE5ydDRCSkF2MWFSLUVmOVNnV2Itcl83dVdwMlFvR0ZFbVJqd0dFN0VrbWNUY1BQS0ZWR1ZYSFMzYw?oc=5",
+   "date": "Sat, 19 Dec 2026 13:12:38 GMT",
+   "vu_le": "2026-12-19T19:40:39.994303+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Accenture Stock Slides After Earnings, But Cash Flow Remains a Bright Spot - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWZQeTI3Y3VyMnVPaHdQVTlJMmcxQUsyaE12RFZUOWxqcy1BVVRtTk1xRWw5WHZ6aDEtR1ZWRF9rRkdZbTkxRzN6RUdFbWJuOFFWZXpFT2x3UEZIRlpyb0I5dkEwaEZTQ0E2eHdBNTFYbXBUcVRPcFQ1VFVKc3dXVktZeGMwV0FwdTBhYW1WY05LamVPVG0yeURqSENTQlJfMm1fekJvZExObDIwcmxV?oc=5",
+   "date": "Sat, 19 Dec 2026 13:39:27 GMT",
+   "vu_le": "2026-12-19T19:40:39.994303+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTlBRjJxc2FUWDBmMzN2YUxwLTVhYk84NFllV2FlU0hlVVlwUGxIU2NubW1NX0wxX2hIdUFmek82NElsX3RoVjdFNlJjMEZYbmtQMWs1Y1BhS1N6a21FWG9HT0NobmdzbHpUUkFQOHBza2wzMzVaR29haE53Zy1Ic0x0dy11WjcwUkYwOTNSendzZHFkaVNSODB5b0ZRRVdLWUNmQ1VMUF9JM00?oc=5",
+   "date": "Fri, 18 Dec 2026 21:11:15 GMT",
+   "vu_le": "2026-12-19T19:40:39.994303+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "CATL Sues U.S. Department of Defense Over Inclusion on Chinese Military Companies List, Says Several U.S. Firms Ended Cooperation - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xSzlvZDMxQko1bHBQbWEtQ0FSUWg5MXRXNE9Ed1NvNkYtMW03czZ2VUVrUnY2VTdpZDkwUUszdEJEY3JzNjZtbUpYM0VvNDc0SUczaE5ldkZfWHZaRzR0WDk2Mk53ekVqbllucmw4WmlyaXF2OUE?oc=5",
+   "date": "Sat, 19 Dec 2026 08:35:00 GMT",
+   "vu_le": "2026-12-19T19:40:39.994303+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin (LMT) Won $34 Million Guam Defense System Prototype Contract - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnlMbDlKR2VrenhheW9LcVY1MjZaUEtJMzRFTnp4cEZFZE14M3JhS1JXRER0RmZsX2lwY3p5b2EyR3VVVkl2SXVhay1NYllwU3ZyTzRSVDkxNkZJN0lRUGZaWGV3THJhQjJXWUhBcVBLcFdjMWdxU3ktY0lMMUZDSXVTSXpFcFpVeWp6UnM4QW8yUGVQcGZ0b09VbWt1eTNORUJ0alo2WEx6V1dDa2JVRjRQcUlyeFQ0Q1NZWVEwZ2x3QmpZTDVHcXRTbUU4dVoyQXfSAdcBQVVfeXFMTl9mOWZ4NnJjZTM5RmJWTVNSMUxWQ1NDaHFicjRjRGpHdWJCdWN0MUVSdTd4U3FmSnZrNHJCc2Q4TElFbWtCaVV5VlFFcGk0R2Rncm1hdTJNQ1hzelhzR1RrTEN5NFFFVktid3YxdUViN0xwWUFKQlZfcXJHWk5ud21lMVc4d3VDY0dETGZIZTAxMkdObUN6azBHYWVSVXg4cFZsRkQ4OUxrb0xxYWRRNW9OMEF4dlRnOVhvRWJ1YWVvdUx2YXpBeS12TTFMU2FBcWVUcUR4ZWM?oc=5",
+   "date": "Sat, 19 Dec 2026 08:11:04 GMT",
+   "vu_le": "2026-12-19T19:40:39.994303+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "[Calendrier des marchés mondiaux — 4e semaine de décembre] Les prix, facteur clé du rallye de Noël… Les indicateurs économiques américains se concentrent juste avant les fêtes - www.theconnectmoney.com",
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wOURPejhyZVJiQjgxanoySHVzZkhYMzBmc0g5UjBObnJwOVozLWVXYXJCQVdablpYZlktSE4tREZtSW85QUZlZEZBNWNFSjNVMEw3UFptNlBrd3kyMndwRw?oc=5",
@@ -6517,55 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNanROZnNXMFRYdjE4S0RDaHJya1BEcFZDVE1iYUpzMXBjMmRlX1FFdGZPV3dpN2ZoNUtYWktoOEZRNGFSRHZmamRxT3ItQmNCNWRIeDcxUjZkWDlQdEdSb29tR3AzeHlsUVVSdTd6LWppX1c1czJ2MjJHRENCbXJsenByZXNrX01VMjUxeGZyc1BCZw?oc=5",
    "date": "Sat, 19 Dec 2026 04:30:00 GMT",
    "vu_le": "2026-12-19T05:50:53.452946+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Empowering Investor Success - Morningstar",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeVpJOUhHZV9UV2gyTGRxUVV3QVFxTzdPcWVqTV9FOS1NSW9qRzdHaXZPMVQ3Y1hibnk4U294T1BJUkg5dThmUFZaNUpQSjlvcHlzd3BwU2NjZWNiN1JCeWZkSF9NR0FUc0YtaGdEeW91YkY5ZEtwc1Z5QlJiSFlFTDhSWGNKMjdjTXFYQjM0bzZqcjZWVnB4cmFhQ0NVeGZZZmdpbGZ2eDVtSVBTU201REMwT3VUakN2R1NLX1BLY0NjTGxEcTdhcG1xRVNodm13aGJ6LV9OalBXNHJ1dGJBczl4eUZrQzk2VGVHR1QyVQ?oc=5",
-   "date": "Fri, 18 Dec 2026 22:15:01 GMT",
-   "vu_le": "2026-12-19T05:50:53.452946+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Jumps 12%, Breaks $2 Trillion Valuation Ahead of Nasdaq-100 Debut - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQXpnN05zdmJvYVdEMXZDNmlMaVpJVVNJOUt6MWVhVW1SVk80b2duN0taOUxfeVBMQWxqWm50RnVDdDdVN19scm1lVE83anVGOUxXWVdMSVIyM2pBSVdmXzZaMklSTXpXcWNrWkFRQ1JXNlkzdUE?oc=5",
-   "date": "Sat, 19 Dec 2026 05:25:00 GMT",
-   "vu_le": "2026-12-19T05:40:39.841511+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "NVIDIA/Run:ai—General Court Confirms Call-In Route for EU Merger Referrals but Finds Italy's Request Too Late - The National Law Review",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZkctV2VKaEVTc21reDQ4U01sUm5MUXluUGVZMmNCVTZZWjJLR2x3Q2xxNEctenFhUFRjb1NFVG5WT0ZPV1d3SG9qU3g4M2JQQ1BlZERhZEl0MnhGc0EwWDVsbTJVM2o2Uk02M0VYRjNyZjQ1SGliSmVpZWJpcWs2MHVkS1Jnd0RsTVZrd3htNlI5N09XRjNLS1NGczlEUUxKZHB2cFR6V1V1VzE5MVhicFRn0gG3AUFVX3lxTE5WTlA3U2VxY2cyek8tYm5rYTFjTlJweHVwMU05eTFtNHBLcUx2MzF4YWdsT250c2VaUDNOOFhMSGtUbTVXVU43T09OZkpZV0dZaElqd241OXJoZWtmWDNzMnVTTjdVOGotdWJPajh5V1k2eG95M1Utdm5XQm02NGxtbm9xVG5rbXNEckxRVDJhWHFXSlpmX3gwTW9wWmlrdjFSMVI1ak5URlNnaGRqNDlVUnhEblRBaw?oc=5",
-   "date": "Sat, 19 Dec 2026 00:46:56 GMT",
-   "vu_le": "2026-12-19T05:40:39.841511+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "CONSUMER ADVOCATE GROUPS ASKING STATE OFFICIALS TO STOP MERGER OF GIANT EAGLE, KROGER - WCCS AM1160 & 101.1FM",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSTFRYml6S1B4cWFxY2xQdjV6SENpNTNsM1VGb3poQ1lZc1VNMjB1cHM0T0p1bWlNdHFuanExM1QyWUIzZ2lhTXdtZHYxVWlBcUZLa1hyZVhyNVdXd0Z4XzE5SXRWTzVPTnNENEVJMDVURTJvdENjQXE3TGw2QVU1em95WngxTzhPNno1R1prbkRqNy0wZ0tKSXRkT3hrMy1Gc2lhaw?oc=5",
-   "date": "Fri, 18 Dec 2026 11:40:05 GMT",
-   "vu_le": "2026-12-19T05:40:39.841511+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Stocks Close Mixed as Relative Calm Engulfs Markets After Period of Volatility - www.citynewsservice.cn",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ1FYckVmYkdoc1NLdEhCOW54SjN4U2pNOE9wdnlIcFFEb3JVamYxX214MXVQcTRGbDFiUU1CaFdqS1ZGQmg2R2xZdDdoNmktQnBFRHd3OVdLUjNQbnJfSFprUmdxZUYxWlQ5RldIdDlPOWIzZ3RGZkZra0xReDBjeFpWTjROT09rajB0Y2FjZ0JMQjVmQ2duanFNMG9ES2d5S0hiTXNvd3d1SzREWlVWNzdqalc5T2pvQ0NmdGRHcGJIU1VPV3FncVFsTWNfRUNlWFFrSUVTa3BRRWZoa0t5ZElHaDN4RkljU0E?oc=5",
-   "date": "Sat, 19 Dec 2026 04:25:07 GMT",
-   "vu_le": "2026-12-19T05:30:39.988502+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Mapping the Market: Bitcoin on the verge of bigger losses - Hiiraan Online",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFQ0Z1FWWFNrZmprdjhuVk5PZTZhcldlcWxFeWczMXpScjhzT3EtZ2lmYjdNZEVWeTFlUzctMjBWVkRCUzdJTEFwa3pZZlhQcE5SWlRONFRiTEk2Z2NhSDNxUWZXX1JWempRbXZYV3FvR3RVLUw4R2xRWC0zWVN6N3VuajNFY2NPbVFPUDRrTHZyQ3Q0bHhvSGVva1NqeUFzMDBnaDBoT0JBY2M?oc=5",
-   "date": "Sat, 19 Dec 2026 04:28:54 GMT",
-   "vu_le": "2026-12-19T05:30:39.988502+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX0YteDFzSEpnMmVsTXBjTlV1YUZXend5NVdpN3l1VnFCbmhmT3VnLWYzQm9venVOTG52eTB5LWxERVN1cGp5cUl2c3dMaS1hODA0M2c0d092anZzNFlBbHI1XzVJYVJyMlNOUmh0S3RaM2paUm9qamhJQmFTbEhpMkg4TEt6NlV6aDUxd1FpeTVRT2pCYUl1VUVoMWU4Y25NTW5sRkp3dmpqRmxvYUI0?oc=5",
-   "date": "Sat, 19 Dec 2026 04:05:12 GMT",
-   "vu_le": "2026-12-19T05:30:39.988502+00:00"
   }
  ],
  "erreurs": []

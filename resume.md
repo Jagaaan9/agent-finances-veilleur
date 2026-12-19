@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44027.93 EUR, jour 2.76 %, mois -23.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44119.35 EUR, jour 2.98 %, mois -23.17 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,13 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Surges Ahead of Nasdaq 100 Inclusion, but History Urges Caution - Benzinga
+- [Marchés mondiaux] The Stock Market’s Holiday Rally May Already Be Over - Mott Capital Management
+- [Rachats et fusions] Rocket Lab Seals Iridium Purchase Early as Space Force Contract Delivers on All Counts - AD HOC NEWS
+- [Résultats d'entreprises] Accenture Stock Slides After Earnings, But Cash Flow Remains a Bright Spot - MarketBeat
+- [Résultats d'entreprises] Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com
+- [Défense, énergie, matières premières] CATL Sues U.S. Department of Defense Over Inclusion on Chinese Military Companies List, Says Several U.S. Firms Ended Cooperation - BigGo Finance
+- [Défense, énergie, matières premières] Lockheed Martin (LMT) Won $34 Million Guam Defense System Prototype Contract - Simply Wall St
 - [Banques centrales et taux] [Calendrier des marchés mondiaux — 4e semaine de décembre] Les prix, facteur clé du rallye de Noël… Les indicateurs économiques américains se concentrent juste avant les fêtes - www.theconnectmoney.com
 - [Chine et Asie] What Moved Markets This Week - Seeking Alpha
 - [Défense, énergie, matières premières] Swarmer Inc (Z4B.DU) Stock Price, News, Quote & History - Yahoo! Finance Canada
@@ -447,11 +454,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] La BCE renonce à faire du reporting de durabilité un critère d’éligibilité de certaines garanties - Économie Matin
 - [Banques centrales et taux] John Williams de la Fed de New York déclare que la demande d'IA est susceptible de faire monter les taux. - Quartz en Français
 - [Pays émergents] Coal India, DLF and AIA Engineering: Inside Parag Parikh Mutual Fund's Rs 1,500 crore bet on 3 stocks - The Economic Times
-- [Crypto] Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg
-- [Crypto] Bitcoin tops $47,000 as rally wipes out $313 million in bitcoin and ether shorts - PrimeXBT
-- [Bourse de Paris et Europe] Femmes et Bourse : pourquoi elles investissent moins que les hommes - Capital.fr
-- [Banques centrales et taux] La Fed repousse son objectif d'inflation de 2 % à 2029, sous la pression croissante du développement de l'intelligence artificielle pour relever les taux d'intérêt. - Vietnam.vn
-- [Chine et Asie] Nvidia's $30 Billion China Opportunity: Can NVDA Return to the Chinese Market? - Coinpaper
-- [Rachats et fusions] Amparo Law Firm probes BILL Holdings $6 billion buyout - scanx.trade
-- [Résultats d'entreprises] “Three Earnings Seasons of Amazing Earnings” Went Unrewarded, per Mike Santoli. Micron’s Beat Tonight May Not Be Enough - TIKR.com
-- [Résultats d'entreprises] Micron Beat I
+- [Crypto] Crypto St
