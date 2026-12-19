@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T09:00:40.038288+00:00",
+ "mis_a_jour": "2026-12-19T09:10:40.204824+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44082.77,
+   "prix": 44066.33,
    "devise": "EUR",
-   "jour_pct": 2.89,
-   "mois_pct": -23.23,
-   "volume": 42.16212004,
+   "jour_pct": 2.85,
+   "mois_pct": -23.26,
+   "volume": 44.00968728,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "L'anthropique dépasse les 2 000 milliards de dollars, ont salué les frères Amodei. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRlZFS2trbG1qa09MTzRKVzhpMmJtaTduWlA2d1ljRVQ4LWZOeDJtZHRId0FzVWF4cWZQZ2NlYklEY3c5dy13Q0NuQ25sbUl6NUhiRW9xd0hfVlM4S0hDdy1lb3R2eFJ4cXllQ2JfQWJ3NWQzUjE4M2RxU0FJUUpITVZGRC1zTG1XSkNsbkxxQ1hfbThW?oc=5",
+   "date": "Sat, 19 Dec 2026 08:56:07 GMT",
+   "vu_le": "2026-12-19T09:10:40.204824+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street continues to see rally - Northwest Arkansas Democrat-Gazette",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM1l1RlYtMkJLbEY1R21zTzRyR3pmYnlzTU5wVE9LbE9hRVdZTWRRcWZrZ1RPUlNyekxTRE9UMUNfME9Ud3R0emZDeTU5Mm5JUTVTb09VUzFnYXZhM2FqYUd6ME5naHd0eThuelBicHZxMUFfbUM3aENMNzNqTkV5dnNmcUg?oc=5",
+   "date": "Sat, 19 Dec 2026 07:56:00 GMT",
+   "vu_le": "2026-12-19T09:10:40.204824+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Kunlun New Materials unlocks the next phase of industry growth, from liquid electrolytes to a full spectrum of solid-sta… - Longbridge",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFSWtOY3FOdUlqdldOa0JJX3ZBcTl2Q1QwWGIyY0RmMjdtWVc3S1BXLTBiaDYtMlJwNkxaSXJhTzBZMDhwMXNHenVpRW1mQ0xFWmVz?oc=5",
+   "date": "Fri, 18 Dec 2026 09:47:34 GMT",
+   "vu_le": "2026-12-19T09:10:40.204824+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy - NBC Bay Area",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVEQ1S0ozQzRPejlDYXVRUWtuTGJkV19RdEpzZmpEVDJuZjlDeEFNTHRkS0tWREp5a2hwNG1qbERsQjhEZ2gwUkJrUXh5Tk9FUjhiVnJRSXNMS1ZZSGNlT0h2ZVFpQWdRM290RXp5eXdoS0xyT0ZZcXdTTlNjRG5YUWFNb0RsTUJ50gGQAUFVX3lxTE9LcTFrUEFnUnZ2Y3o3cHpJREdpNVc1bExZN2dBQmw0RWV0MlVaa28tTFV2MnloMm9meGl1SklOVXEtMlZnbWt4WVlZUmRhWi1iVjFuSzlkUzRPaUtJTHh0LVNkUVBtMG5VbXhvZG04ZFpqUThiTHAyZEotOGVpU1VyS05LcFNKME1fdlJNV09uZg?oc=5",
+   "date": "Sat, 19 Dec 2026 06:05:40 GMT",
+   "vu_le": "2026-12-19T09:10:40.204824+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "My 3 Favorite AI Semiconductor Stocks for 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX0hJTGtuTGE2VUh5aWozTkR1S1pFQzlCMld1ZnlENm5jNVVUamJveHRRSEMwVlM0Z0hBVnRzdmItQWR5bEJRdWVoWTFybm10XzBzZVBwa0I5TUs0dmE5em9oQ3BXRGVVZkU1VDB4V25McG93akhiOXBtcWtvXy1PdGRac0U4OXc1QVpCV0VwSktnQ00?oc=5",
+   "date": "Sat, 19 Dec 2026 09:06:02 GMT",
+   "vu_le": "2026-12-19T09:10:40.204824+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Chinese tech company DJI's India arm announces price revision for select products: Here's why - Livemint",
@@ -6531,42 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMmpDMTk5R0lIcU9YQkpGbkxiaDN3QTFqME9RYVBGUFZSYnRobS1yT191bUpvbHVBNFo5eXJyeVM2eVNVdk8zb2ZSS0pjUnhwaG1ZcDVjNXR1OHdXVHk4LW56cm83cnFRME5LVTNES3VHMHZTWmJTQUJJMGJCLW1La1hkN09UZnJXdHZOZnA4ekFEcjR0UWd4MUVXWlV5c3QyT09qX2REdkJGZzZlQlVYU2NMMW9tc1FoZmZ5YUlZRXM0YldfZUctNVZzMWJJZno1WWE5NFFVUTdxSXpUa1VaT2NralNFbzlVVGJEajIzalFZbDd4b192TGk0Z9IBgAJBVV95cUxNdWp0M0VQN1pnaUtUZmJDU2FNLVR4NnBPd2VOV0pxSUdtZExGbXZXNnZQUnplTFllU3BoOTItUHphUTNaU3NVVU5KVS1IYjhSX2FtcFFyMU5CcXZua0pURTBIWGtYX1hoVUZxY1Z0YVNvZUdXcmFNYTExLVRuVktBR0VVdUQ5b0VnT3BVc0VkV1VmeUk1SHlnMTNqVkpOT2QtT2VUMnZQNU9SWThsTnB0cjczdXpPenBoZmlWQnJsS2dtVzAzaWxYWGR2Rm16VDdUNllwd2VTdkFWRnloUll3amJjOFl6UjdmN2lPSG5MaWwwbjR6OWxJckdURHZnaGIz?oc=5",
    "date": "Fri, 18 Dec 2026 10:08:37 GMT",
    "vu_le": "2026-12-18T17:00:41.094147+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin's Post-Quantum Upgrade Continues to Move Forward. But Is It a Case of Too Little, Too Late? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaTdvbWpDS2xvT2Zwd1ZtWmpVQ3ROWXhLaGpsWVA5TE9NNFhHUmh0djBleUN4MVZYUHJSN1p2eS1GcTdzbXVicTdBd1ZaRUwxY3VjNHpNazlNUnZla2VuNHBOMnVwMnZPR0xma3N1Mk90dnFaLWJnSkIwbkhqajhKQkF0d0VxWTMzT05IV3ZfUDVyUHJDNTVhc3VPcnBtaTUzdUNSNnRPYw?oc=5",
-   "date": "Fri, 18 Dec 2026 16:35:01 GMT",
-   "vu_le": "2026-12-18T17:00:41.094147+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Thursday’s rally was not a follow-through day as volume was lower in the exchanges – analyst - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTVF6OGpkcFdoOEFfTWxrMkROWV9NZENVSG8taF9qeENBS1Jnd09aeHFfaWtqQTZQUlNQZk5xZnFnZUcwaERfRkhUdmptalNwZ1h0N1lja29RdXVyanlGNC1RQlN2c1NQX3dKX1hieGM4eklTanBDc2hJLUxjWmNJMEtPNExNZEdSOW1CLWo1dXBTNlpVMS1xOThlZjc1aTRFaUV0VXVUUjNjMWRUUHV4ZnVydmFvcll2WVBVUERUQXBUVnp0TGVr?oc=5",
-   "date": "Fri, 18 Dec 2026 15:58:11 GMT",
-   "vu_le": "2026-12-18T16:50:41.500891+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Jusqu'à 6 828 € de capacité d'emprunt en moins après la 3e hausse des taux de la BCE ? - Club Patrimoine",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xTmRENDBJejZ5bHE2ZWZrRDdTT282ZHc1UFJYSkxWSzVtRnpyQ0lYcUZUS0F5WFNja2xjcmpJWHNBVlpDVEx3OTFiSXNYZ3dUeHpWb09HRWM0Nm5oSkp5LTJuazlybXpXOHNfbVhmQ2VrWmI5dXBB?oc=5",
-   "date": "Fri, 18 Dec 2026 15:54:05 GMT",
-   "vu_le": "2026-12-18T16:50:41.500891+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise. - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOLU0xNVpOTmoxNmFMX3pXcUNsS3QzdEN3TXVFM09kdnZaemZqekNTUEhaamRqSVhYVkFLYmx3NFBuY3ZGY1F0ME5teWJtbDYtVV9seFY3QUlZQ0ZNTlN5OTUwNGx0ak9JV1NtZ0hqRXhZT0YyYWc2ZUlHOV9SVWhCT0dfWEhJU1lFdFhyUEtOWjBnWkJRM05ma0kzdHRVUG9zV0FXbjFrM29YSncwQTdDcVBobGgwT3dob0xnaTRXTFgzNG14QWJkQmtiYkltS3hZdUFsT1k2X2F6ejNSTXZ1Z25qbWtaUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 16:37:00 GMT",
-   "vu_le": "2026-12-18T16:50:41.500891+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGlUWWxwQnNXckdELXhHNHZHWUFSaFVvZUIxYUp5bS1nZUNNYjBYSnNWT0s4MFFfSTJjTFRDb1ozN0tzMnZhdzZNRjlZS2R2OFNSSEY2VWgybWs2cGtFR1hvVHNneThfTFFCNlJTMGJLNmlFTHBLSFNNdU5RT2YxZUR1V0N1ODQwdzUtMlBZckNYRW1yMDZWbXpra3JVZUVjWUEyNmRkdTV2Zkk0d3VmbzVwcmFqeDNqckNBUzNn?oc=5",
-   "date": "Fri, 18 Dec 2026 15:00:02 GMT",
-   "vu_le": "2026-12-18T16:50:41.500891+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
+ ]
 }
