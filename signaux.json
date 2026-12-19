@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T23:10:38.305359+00:00",
+ "mis_a_jour": "2026-12-19T23:20:40.373101+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44197.55,
+   "prix": 44104.11,
    "devise": "EUR",
-   "jour_pct": 3.16,
-   "mois_pct": -23.03,
-   "volume": 93.09394772,
+   "jour_pct": 2.94,
+   "mois_pct": -23.19,
+   "volume": 93.22945541,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "CNBC: Anthropic shares rise 12.8%, market capitalization surpasses $2.07 trillion before entering the Nasdaq-100. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbTBsSEYtLVYzVjlscENfTXBLb3BHWEJGV3UxTUJOanQ5dVNLaUdVRjRPZFNac0xzOVg2MWFwazFCU0NnNG9Gcy1yY0NsYVpfV2Q0TEpjZlpRaEYxWWZjZm5qaGhVSGY3YzE1MlRiQmtlaWtuY0NLN21pbUpaZnczWWpzRGlNTU5zMUNlazA5d1R1QmJVSTBMbXdWRGRYR2RlTmJnT2NTYjFNZC1kRFRZ?oc=5",
+   "date": "Sat, 19 Dec 2026 15:48:34 GMT",
+   "vu_le": "2026-12-19T23:20:40.373101+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic market cap tops $2 trillion as stock hits record high - India News Network",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSGtPY2l2aHRtNmI0ZzYyMG1FbjJJN0F1ZTdyN2dsS3JEWW4zNHdGMEtyQTduQUhRVXJkM05PSUhuTnBUcFpNTVIzaWRyX3JMTXVKdFhlN25vZkhHbGVfMGtkZHFVTUpCNlJFOUctdVlLZy1jYWRsUm01SzZpMTZBU1l1RnlabnNabFlKTzU3NUVlOFBCNWJQMUowOUR3d1g4YWNWUDVERQ?oc=5",
+   "date": "Sat, 19 Dec 2026 08:31:13 GMT",
+   "vu_le": "2026-12-19T23:20:40.373101+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Applied Aerospace & Defense (NYSE:AADX) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHNvOC1feVB0SG9fejJNNEZLa1BodjZ5RkdZN1g2QkxuWERkaUJpTGtXQjlKNDYzemNJV3FlcGVXV1J4UlN0S2ppYVNQdWdjUDYzT3RYVU0xaGtQS2VKMjZiRm1fdFR3bTVGNHphem9TYks5S3RPcWNLOUhzUVhMdWtLdzRPUFhV?oc=5",
+   "date": "Sat, 19 Dec 2026 22:29:22 GMT",
+   "vu_le": "2026-12-19T23:20:40.373101+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: Could Stellar (XLM) Reach $10 Before XRP (Ripple)? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOEhodnlXV3FWOEtrTUIxSGl3SE1GWFFpdTZSOHB4V3FKUjNyZEFtc21mQzAyQUFEaTM5VUhhd0ZpTDVydjRGeXhiZzllY2l5dHFRSE5UdDJJZkNwMnpIN0NPSXNJczJyOUJGNVY4ZUxsTl8wMG9rajlReGJGOElEQmFDSHYwblc2UHJwZzZUcTVoS0xBdzRuMFFKUUVQTENUUm0tUlZfeVJzQlhSS051R0toSWo?oc=5",
+   "date": "Sat, 19 Dec 2026 21:57:00 GMT",
+   "vu_le": "2026-12-19T23:20:40.373101+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 19, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVF0NDVKeHVhRXpTUFV4aDZaaUZhcV9BcTNPZ3ljR2hITWxEaUIwWjdhRFhIaWpadmhsbjFDN1JfUEUzYW5qRWF4a052NFdoTVVaTV9nZmNqdlFrN25QX093Z2xrUXMxTEhQb3hXU0hiR29vdmk0cVNHd29telZ2cFY4NGlUUUhvaF96d2dKSVRMLXZGeWQ3QllIZTBFbHh5Z0Z3MjhDVzJpUmhsaHNXYmE5aGk2UQ?oc=5",
+   "date": "Sat, 19 Dec 2026 14:03:14 GMT",
+   "vu_le": "2026-12-19T23:20:40.373101+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Soaring Anthropic Closes in on SpaceX Just a Month After IPO - news.sbs.co.kr",
@@ -6530,41 +6565,6 @@
    "titre": "Micron has been caught between Washington and Beijing since 2018 - qz.com",
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEtjak9BY3p2YzRVUnltRE03dDFibi1hX0V2cDV0TTlaSG1DUGhpeC0weUh5R0hsRVNUZkdjaWdMZ0VlWXhyMDVFOXVXdEdNbkFtMjNoNzZaS3dYQUU4d0d6aXZEWFU4R3dRTmJVVjZFUVRSSGxaNmMzY0JsZmgzaXZrOXJXOXRlb3c?oc=5",
    "date": "Fri, 18 Dec 2026 16:36:40 GMT",
-   "vu_le": "2026-12-19T11:00:40.698809+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China’s C919 jet expands network outside mainland China with Macau flights - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeXBjVXJCdXdrTzNxaXRQSHdselpCeDQ1OW96N2hTbFhiNlhNXzFkUDhHR3Y2empmNWNtM3JpQW92U0ljWXpJaDFTNW0zdFJ0YmVNMU1IWHlsYXlEZG5LMDAxXzIzUk1FU0ZPS3NIYmFsaHdZRC1qalk0VWR2MEVWYTNwMHc0VUZ5WU1yTnRHV3pOU3ZxMTlrWWJ0dzV5aGJYTVl3NUdNcndLNkV2OU4yZnl3cXZwaTFxRURSTlJWZi0zVFZJN2fSAcYBQVVfeXFMUHlwY1VyQnV3a08zcWl0UEh3bHpaQng0NTlvejdoU2xYYjZYTV8xZFA4R0d2NnpqZjVjbTNyaUFvdlNJY1l6SWgxUzVtM3RSdGJlTTFNSFh5bGF5RGRuSzAwMV8yM1JNRVNGT0tzSGJhbGh3WUQtampZNFVkdjBFVmEzcDB3NFVGeVlNck50R1d6TlN2cTE5a1lidHc1eWhiWE1ZdzVHTXJ3SzZFdjlOMmZ5d3F2cGkxcUVEUk5SVmYtM1RWSTdn?oc=5",
-   "date": "Sat, 19 Dec 2026 00:00:25 GMT",
-   "vu_le": "2026-12-19T11:00:40.698809+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Tells Neoclouds to Report Export Violations - CASRAI",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1RjcnhIbU53R0ZWUFNnLTlPUmJKS2JpeEZpQU5KWEVlMzJLQXNHS0V2cFdWQ19iQTVKU1ZpTG8wQWFQcXFhZW9LTmdQYUMzUnhQWkxsYVYwY00zZXlJZXVVZ1d5bW5RNmNKVVFlUVB4eDJuaGtINW1Ia3o0TUZndWllZzZLeXdtNEFFbklyZTdzZWdD?oc=5",
-   "date": "Sat, 19 Dec 2026 09:25:49 GMT",
-   "vu_le": "2026-12-19T11:00:40.698809+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Does Earnings Beat Change The Bull Case For Oracle Stock (ORCL)? - Webull",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1TGxxYWJteUFwRlQtVkgySkNCUFNWMlFqZVFZdlhIeTdHMTlvNGtjZjNNcmh0Qnd5RGhodkVNZ0ZWb2RmMTNkR0lpa3gwUmVscVRmd2JVd04?oc=5",
-   "date": "Fri, 18 Dec 2026 11:48:02 GMT",
-   "vu_le": "2026-12-19T11:00:40.698809+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "General Mills (GIS) Misses Sales Forecasts And Warns Costs Could Squeeze Profits - Webull",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zVnNCSWhCQnRLc2NPdnNfUjJ3a3RGNEFCaUROOWNTTGFUUTZXcXBqUDZGWWJBZC1TNjdBdVliWDkyOURtdHo4OThOQWFDeHg4MDZHbE9mbjA?oc=5",
-   "date": "Fri, 18 Dec 2026 11:27:33 GMT",
-   "vu_le": "2026-12-19T11:00:40.698809+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWkVNWVp4YWR5b3RURGtKaEEtSWhCeG9CT09tWFZZanV4MGN3LWpfeFQyenNpWHZzU3V5NEdtWS02NVlVZ1V5QWZFTHNoRHVkMEp6YmVYYXhzd0xJRWdHMEhCNGdOcnNDNE1fOWNvcGJBVHM4UENqU3lVZ0hqdXJWV19ESUUtbDJPZV9LX25hcThGcUhGSkkwQkhCa01aVW16MG1LNnMzZFVxRU1sT19mb2NmS1A4MDRKbm9LTVBCUTBfM1lMc3NtVDR1SlQtMDhVQnIwNFhSaFFNeE8weXZrREV1MjNnYmNS?oc=5",
-   "date": "Fri, 18 Dec 2026 20:56:27 GMT",
    "vu_le": "2026-12-19T11:00:40.698809+00:00"
   }
  ],
