@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43372.94 EUR, jour 1.24 %, mois -24.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43823.02 EUR, jour 2.29 %, mois -23.68 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] US AI chip restrictions cloud SE Asian optical cable outlook - CRU Group
+- [Intelligence artificielle] Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling - Bloomberg
+- [Petites valeurs en croissance] Empowering Investor Success - Morningstar
+- [Petites valeurs en croissance] USA Rare Earth (USAR) Files A $300 Million Share Sale, Is The Stock Still Undervalued? - Simply Wall St
+- [Crypto] Coinbase's Stock Perps Launch Expands Reach Beyond Crypto Markets - Nasdaq
 - [Anthropic] Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail
 - [Crypto] XRP price at Dec 18, 2026 at 9pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic's stock soared 13% in a single day. Its market capitalization exceeded $2 trillion for the first time. - Oninvest
@@ -454,9 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] MKTX: MarketAxess Holdings Inc. filed SEC Form 8-K: Termination of... - Quantisnow
 - [Résultats d'entreprises] Earnings Report Card: Santa Doesn’t Read Earnings Reports… Analysts Do - Money & Markets
 - [Crypto] XRP price at Dec 18, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Crypto] SOL price on Dec 18, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Crypto] 🎥 Summary: This Week in Crypto, W3 Dec 26’ - Sanbase
-- [Anthropic] Why Anthropic Stock Is Up Again - AOL.com
-- [Marchés mondiaux] Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14% - Yahoo Finance
-- [Marchés mondiaux] Stock Market Insights: Wall Street has a case of the Scrooges — can a late Santa Claus rally save December? - TelegraphHerald.com
-- [Banques centrales et taux] Pablo Hernandez de Cos officiellement nommé à la
+- [Crypto] SOL price on Dec 18, 2026 at 4pm EST

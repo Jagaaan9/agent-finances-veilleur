@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T01:20:47.877798+00:00",
+ "mis_a_jour": "2026-12-19T01:30:40.891862+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43372.94,
+   "prix": 43823.02,
    "devise": "EUR",
-   "jour_pct": 1.24,
-   "mois_pct": -24.47,
-   "volume": 3.90702262,
-   "volume_relatif": 0.02,
+   "jour_pct": 2.29,
+   "mois_pct": -23.68,
+   "volume": 21.31665868,
+   "volume_relatif": 0.08,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3768,6 +3768,41 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "US AI chip restrictions cloud SE Asian optical cable outlook - CRU Group",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdjNEaWNwdF9xTlNIRExfdDVjRnlqVTlOSkJleFRPcFNRUUlXM1RSb2NBVUktb1FGT0trNUM4RXRDVndFNU9RVXY5Sl8yLTBGTkZXLXh6Z1pkUENmLVJTMHpydnZhUDRmZnF3Q0RmQnhMZWIyM0cyM09KQlMzTDlaSk56R1pXQVpteExLTDRYbV9JRjBrN0lQOGJ2WkdHSC1ZMzItY1JISlJ4YTFQc1VablpYRzhWSW9BTkdSaGozazZWZC1zU1Z2QVpTeEcwUQ?oc=5",
+   "date": "Fri, 18 Dec 2026 19:25:55 GMT",
+   "vu_le": "2026-12-19T01:30:40.891862+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcEpxTWVfMTFfUFpmY2tKeDZxcjFNeHRtU08wT0FXSkZaQ3VJVWppdF9oWmJSZEdaSEo0bzBBZjEwUU9raW9wN3Q5blQ5RVZ2a3QxUHZfYnNGbENQRzJET3VtMjRTNmVZRHJIME0xMU5VY1FGMFE3aXhmbmp3SVNqVkZCaVpncFFYdjlxMTJrNy1waWtVX3ltOVpBcG5fX2tl?oc=5",
+   "date": "Sat, 19 Dec 2026 00:03:09 GMT",
+   "vu_le": "2026-12-19T01:30:40.891862+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Empowering Investor Success - Morningstar",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhd2E5ZWd4eWNDeHJORTYyNlYxcl82Tk9KTE9kQWlPTUk5TDJ2TFp3Um1LQ3ZuUTVjbDBDT0ppVzlsQzQ3eXhDM3FzUzIxYVVRdXJvMVhxdVdpM2h4WDNaUUdmbGpSX1J0bmJ1NTkwaFg?oc=5",
+   "date": "Fri, 18 Dec 2026 20:15:00 GMT",
+   "vu_le": "2026-12-19T01:30:40.891862+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "USA Rare Earth (USAR) Files A $300 Million Share Sale, Is The Stock Still Undervalued? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY0VRVHFBRW5hSmt5SkZsQkVpV29ENUxFdE9YZHJsQktUbTJLM09MYmVIYmwyMHh0cFRERHlHRmRtOHBfZ042MTBTNUVGLWVHNTRBajhNT0tlbjB1S2hFbTVrSnV5UDFzR3pHQzF6YjZqcGVVWTdkNHlHWWNPa0plekZyZVBuM2IwaG5KLVFWUWJQZmVOd2pqZHZlWDd5S081RXdHcm9PTHppa0JmNWdFNW9uYU1MVDhHZm9CelNjcjZnbXB0RXk2RkNUaUFBZ03SAdQBQVVfeXFMTTVfRHFuSUV4ZmhVSkpSLVY2STVJVnQxZ2pCQjhWMk1KZWFZeVduVEp1RGhqZDY2WktQWnEtWWkyV2J3T0FqMkJscWZTd0RBV0ozaFFkSWtJSTRIbzJLS3NxRDM3bWthUDBMTXpPOVBmcVBDS1MzVkNkQTdlQXdkMUdoVVFnbjBPcFR4eHZUeDVTWm03N3VQODhNUi0wZkdxZVEyakFiZXpnb2xlWjJZVDVHNFl6N1lVbEdYYmd1Zk5LQmNTLXBrakNKS0ZKN0VydUtmVGQ?oc=5",
+   "date": "Sat, 19 Dec 2026 01:12:33 GMT",
+   "vu_le": "2026-12-19T01:30:40.891862+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Coinbase's Stock Perps Launch Expands Reach Beyond Crypto Markets - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY3dmVlhVWFphMzF0M0s0V1RhQ3A0UzMtREVuZk9peFowdUNuajZWbFRvWE1ibFpRYUZXLUZmcmY5TVhKeEVPMmpZTF85c082NG1URXRpRnQ1cjlMQ3JYc0RpOVZjWlRSWm9McmNqUUhaazVSSHJCM1hiT0JhSEpWRzZSVkdIMHAxME8xVTdrdkJ5QTg4T0ZMNU5idUk?oc=5",
+   "date": "Fri, 18 Dec 2026 14:56:00 GMT",
+   "vu_le": "2026-12-19T01:30:40.891862+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOeWZvdHpaSno5M1lXNEVERHAwdFZWSjl3eERQNEpiMy1lWkNWX0tOaVhBa0dYRzRya2hkdDNPVXhyT25xazNYMkxteElBV0Njb1hsb3R2YjNfR3R4UWoxMXRIZUxueVlDVTdqU2lzbS1rNWFCN2FVZUJMZ2N0QkZqS3QtZ0hZODY2blMxZnZVblI1VEloeHNXUE9zRDAtdXhEZ2ZTSU9ockF0S0U4dWViNFlFTmxvVU1nYk5iS2JfMGxrTWg4d19sdnV0aW8zNnNnVlpYZVFNcE13MGtoTllaX1BMeG9NN2c?oc=5",
@@ -6531,57 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNDNLN3pPYWxlbUFvWEpVU2p4cnFwb1pya1F6RFRfYkVEUEdKWWZnUTUteXN3dk5jb2NrLVVGUy1PSm1GTmVwWXVuUzNNYlhoUjFoM2NjMnJORVFvNlhEd2lRWWw3aEtJTHIzbXBsekdkZGRMdER1ZHJFQ0JDNEd1cVVLd0tPMi0xVEhkTmJycmQ2ZUpkYnZBLVZ3ck1VNFpCTzNOcjY1a3RteG1YbFkxeWk1V2UwVUE?oc=5",
    "date": "Fri, 18 Dec 2026 11:41:00 GMT",
    "vu_le": "2026-12-18T14:00:57.392892+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "EU-FTA opens new markets for farmers, fishermen, service suppliers while safeguarding agriculture: PMO - www.indiagazette.com",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQejI0dE1SS3cyMG5HR3ZwYzB0VjZ1YkROMnJ6U1NNTnRGX1VpdFdKYmw3cl90eGJ1VHRvZDM5VzBHRmZKSXpFNUNWV3N2REhSbmx6cEhDVFpkQm9DRE5lb2QtRW1CbHQ4cVNPNnhyMUNaV3NkSUc1dFRjUEhuUU41Qm9lUEFIVDZUemVUeEU3QWVoODN6X2hKbmFCaUx3YmJJR1o4R1NzMTF5dklCQk14QXlqOWFhLTVNU3d3cFp6UVhnZnJTcFBZaUczcnN6QjBYTnRnQVkwbDlMRFk?oc=5",
-   "date": "Fri, 18 Dec 2026 05:11:00 GMT",
-   "vu_le": "2026-12-18T14:00:57.392892+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 18, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVJ1LW1kR3NOUkt5THVwdVp2MGg5Y0pGUWpiWS1nWXE5c05BTEdoeHRyakQxWVlQMmM5ZUxHNERDejI2eVJMV2dTN2t6aFlGclJEVmJnMEstenV5VjRfcUh3N0FFZWxuc2EtNWoxT2NMemxZbWREaVZRN2hjQ0Vkdmp2YXdXQXpfbGZXYlVFRXI2c1VucE4yRGlZMzRHdmJVa3NwTXluYldpVnNsOFE?oc=5",
-   "date": "Fri, 18 Dec 2026 12:04:51 GMT",
-   "vu_le": "2026-12-18T14:00:57.392892+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSG04SmlhbzZPbGliR1RKSXhNek01NVBSV0xFNnozR3B5MlYtM0pQTjRxbWF3QUxFbFE0ejBTX1d5eUNIWmhqckhCTkwyakF6RFJRU1Y3dVJOdXNQb3U1c2hMMWI4dEJvc2l5U25QT1NrRnIwdVlRWUh4UjdOOVo0aDc0QnQ2U0RzTHc?oc=5",
-   "date": "Fri, 18 Dec 2026 10:00:00 GMT",
-   "vu_le": "2026-12-18T14:00:57.392892+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic, PBC : DZ Bank maintient son opinion neutre - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaVRqVUVDLTR3ZVd4Sm5tYjZFak5BWEZLakZtVUNobDVXaDlLTkk2T3MwTVFRSkh4ZEQwbVJzSzJvczJpUmg0UnFqUlBJLXhpV2NmbWJUWkhWUGpJWWdkM2txeDJreVljSjAzVDhsVnpxV2FlVjJPaHV3ZGx2ZlZsTDE0RklBQkd3cTFYeVpqOTdZOUFzdWpHeEN2eHpzREpTM0JUaW5XUkRkOHUzekc0dA?oc=5",
-   "date": "Fri, 18 Dec 2026 13:43:30 GMT",
-   "vu_le": "2026-12-18T13:50:41.149898+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "5 Best Dividend Stocks Of 2026 - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uT01UX0JOXzF1dld3Um5YbGZDVDNXT09IM0hmcWJFZzJTRFgwTy1tU01kckRXWm9rNENOT284VWcwWGhVRXdxZG5mS01MVlo4QlVodGhLeFViT3k2N3EySTV2dWJGdHNLcFJPOE5wbw?oc=5",
-   "date": "Thu, 17 Dec 2026 13:51:00 GMT",
-   "vu_le": "2026-12-18T13:50:41.149898+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
