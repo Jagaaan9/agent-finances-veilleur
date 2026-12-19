@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44152.48 EUR, jour 3.06 %, mois -23.11 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44260.69 EUR, jour 3.31 %, mois -22.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] SUPER HI INTERNATIONAL HOLDING LTD. American Depositary Shares (HDL) Stock Price and Data - Business Insider
+- [Chine et Asie] China turns to AI to fight fraud, deep fakes as scammers exploit same tech - Longbridge
+- [Crypto] Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - CoinDesk
 - [Anthropic] Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos
 - [Crypto] Will Bitcoin Crash in 2027? What the Data Says. - Nasdaq
 - [Rachats et fusions] California AG says no settlement talks scheduled with Paramount Skydance - scanx.trade
@@ -456,6 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Coinbase Could Become First-Ever Public U.S. Crypto Exchange - Legal 500
 - [Crypto] IRS Eases Tax Burden On Foreign Crypto Stakers, Offers Relief From 30% Withholding Rule - Yahoo Finance
 - [Bourse de Paris et Europe] CAC 40 : une année pour rien - Le Revenu
-- [Chine et Asie] Hong Kong Stock Brokerage Ratings for Year-End Released: China Securities Backs HSBC Holdings, Target Prices Issued Across the Board - BigGo Finance
-- [Pays émergents] Invesco India - Invesco Global Consumer Trends Fund of Fund - Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times
-- [Défense, énergie, matières premières] Peter Thiel's AI Bet S
+- [Chine et Asie] Hong Kong Stock Brokerage Ratings for Year-End Released: China Securities Backs HSBC Holdings, Target Pri

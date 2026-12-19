@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T12:40:39.493102+00:00",
+ "mis_a_jour": "2026-12-19T12:50:38.904471+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44152.48,
+   "prix": 44260.69,
    "devise": "EUR",
-   "jour_pct": 3.06,
-   "mois_pct": -23.11,
-   "volume": 52.72881651,
+   "jour_pct": 3.31,
+   "mois_pct": -22.92,
+   "volume": 53.3285488,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "SUPER HI INTERNATIONAL HOLDING LTD. American Depositary Shares (HDL) Stock Price and Data - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JbkgwdnM3VkF5T3Y5cDFoQVZDLWdtTlA0Y2ZkSTZrckVzMmJidXhMMF80S2NzR0dRYXdGMHVNTURHczVNejlaUWZfTjZ2MTlMeENUdTFPQi1PLUtBbHpVS1FFMm8wb3c?oc=5",
+   "date": "Fri, 18 Dec 2026 21:15:01 GMT",
+   "vu_le": "2026-12-19T12:50:38.904471+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech - Longbridge",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ed3hKc3hSUzBMSGlwOUpyM2RWcDAxYk45VjJ4Ry1scUtsM25KVGUyMkpGelZrRHhCS3g3cnNrMkliLVFIVTVaZ3VONFp6MnRka3c?oc=5",
+   "date": "Fri, 18 Dec 2026 16:01:51 GMT",
+   "vu_le": "2026-12-19T12:50:38.904471+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5",
+   "date": "Sat, 19 Dec 2026 12:39:00 GMT",
+   "vu_le": "2026-12-19T12:50:38.904471+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos",
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
@@ -6544,27 +6565,6 @@
    "titre": "Anthropic publie des pistes de découvertes en biologie, offre 100 millions de dollars pour les tester - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPdE5OcEFIZHFYVU1CV2tuTXJ2LWluVDdfMXlwZjBIVjY5cUk0anIyRE9GQjZkbEhmMW42Y0NOc28xd3VWNjhXU1JTeF9vbHlGSFpXbTlZSlNBYkNuQWdjOXJfc1dPczBzOFZVTi16akJnZ05WSUpEY0RxMzE0VzJmNjRwUmotbFVNUGczYTREX3RYaURjSEZGQ2wtUG8wcDdrODZpREM3S3JzS0IzSlhzcDRhLUtScnkzT2JDaFFUSkZwYmZvZzg4aENHcGFXcGtjQVlXcjhkeXNJMklaRXNJZWdVTy1Fb1ZORC1mOHB1MXlWcG5WNFp5QXhxakxwTlRZd1UtWXpHT0o3dFVqRFpqcTZjblZfSUpuallzM2dMZUlZUnBhMHFRRENHblJobnE2aUo3T3FB?oc=5",
    "date": "Fri, 18 Dec 2026 11:10:00 GMT",
-   "vu_le": "2026-12-18T19:30:38.932657+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 18, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT2Jza3BjMUJRSmRoQUU4VUxMcGx2bDYtWWFZZUYxd3RPY3VveEswQy1Hd0FrdzlCNGpKeURDYmx1YTlvZEt4TEs1U3ExcXpGX0tsWEFGLV9XQ1NYN0xoUnBsR1RESE9Tb0M4aXVQUElNNmNfZjlMWENKdmhqTkQtNDRKY3NjRWYzdmRqLVVrckJNVXp4Q3BPOWxEX19RVmdKWXVFQ09LdmkzaHphQkE?oc=5",
-   "date": "Fri, 18 Dec 2026 18:05:58 GMT",
-   "vu_le": "2026-12-18T19:30:38.932657+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRFQ1SnM2cnQ1WVlxNkVPSTJRS3BrZm5GQmZxUzhQU05kRTc3QThoVkxiNWtzdGtVNDNZRTZtZ0VMeFFmYkhSdHV4aFZRbEdyM3Z0M0FsbTlLeGFNSGZ2UFBuWTVKQXpOV1JubEVkUkVDX1luSHBsZ0dKdjhrNEZPUWVpQlR6MGRLeGVHUEFDbVgxNTltTzNXWmpMcVk0MnhES1VxeUxyX1lEWHN2X1NkNE4tN0FZOEhLSDRTMk9OdGNocEYxcFg5a1pQV19raklJ?oc=5",
-   "date": "Fri, 18 Dec 2026 19:02:37 GMT",
-   "vu_le": "2026-12-18T19:30:38.932657+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027 - PYMNTS.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEs1Mm50NU5jUmdfVEo0YjBtYUFSVVRJR2Q4bS1ma214QjEwekhhalRwWklxOHBLemxNdDN3MlVVaEx3bUpYM2djck5Dd0hfVXN2NEtUbElneUdscFpsSEJFSjRuejY1Xy1vTjJyN1V5bkJWSkxlRU5XWFdOY29QYTVfNDNKYlZueC1pVHYyeDg3ME93Z3BPaHluSkdfcDVObk9pbXA0NFE?oc=5",
-   "date": "Fri, 18 Dec 2026 19:26:10 GMT",
    "vu_le": "2026-12-18T19:30:38.932657+00:00"
   }
  ],
