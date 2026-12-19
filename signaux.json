@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T17:20:40.260797+00:00",
+ "mis_a_jour": "2026-12-19T17:30:39.582682+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44032.91,
+   "prix": 43766,
    "devise": "EUR",
-   "jour_pct": 2.78,
-   "mois_pct": -23.32,
-   "volume": 73.90848929,
-   "volume_relatif": 0.29,
+   "jour_pct": 2.15,
+   "mois_pct": -23.78,
+   "volume": 74.87046107,
+   "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Amazon Stock and Nvidia's 364-Day Payment Terms: What the FT Report Says About AI Chip Buying - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzltc2NyMFN1cE96YU45c3FuQzBHZVBHclVQRkdkOV8wUWszM1VXS1JwVEhlcjNvMVNTWUNkbGxYY3FtQTZJMWw3VmJDNk9QWUtldGdpY0RkT292SWZKZ2JFam1ZcVBZci1UZXllcEhUVlg1LS1ZZXdJaXFEaktuX055ZE9uLW1oVVFfdVdxY2h6T3NPQW5NeDhhQVpBVHg2UnVNVXZ3SUhpMUNrU3JNYXRCb0MtZ1Ni?oc=5",
+   "date": "Sat, 19 Dec 2026 17:08:42 GMT",
+   "vu_le": "2026-12-19T17:30:39.582682+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Top Defense Stocks To Watch Today - December 19th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc29QSDY0UWlzSXpNUHpfTHo0WVQwYXBROXZaVDVzSlJ6ejB3NE5hcWh3OTFtX3F0OUJobV91TUxwYUdIUEF6WERCRHFhLXNGelRhN0IzR1NUUW5YSzhjTU5oc3owTmozVmRQQkYyR2lqX09lWXNkNWhWN19hUDJrYUtSUWZLZ2VTSTduR1FVcm1RanJYaDZMR0pnczVYOVVwRWJES1NsRmxPUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 17:25:41 GMT",
+   "vu_le": "2026-12-19T17:30:39.582682+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Wall Street termine en hausse pour la troisième séance consécutive - Les Echos",
@@ -6552,20 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oX1NuMnp3Q1Ezd2xRVlIzdFlYNm1xSS1JYVB4YWhHSlBKSUpGZ0stcTF3MEhfWnpVTW52TjhLSlpfYWsxRVdIUzFZSlFIa2Jz?oc=5",
    "date": "Sat, 19 Dec 2026 00:37:42 GMT",
    "vu_le": "2026-12-19T01:44:06.016972+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: Could Bitcoin Ever Deliver Another 10-Fold Gain? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeG5fTjNndmlxOThCNGtHRXhsYzZkNmxHRXNqbVUxMk40N2xxT0FlV0Y1emUwRjNXT2thamtaODNNNnY3VU9LWHk3ampGcnNmSkdsNjJ2S3JmSFRCMHd5QUpkcEh4bV9xMGJRRWZ5bHZSNE5Yc0E5N2oxWlVGeWV2R1Ewc0FGREhvMktxdUlJaEtIX2EybVEyeTQ3NzA5UVJqWUIzQWhYUl9MdDN5T0ZMR0pyd09BOGNz?oc=5",
-   "date": "Sat, 19 Dec 2026 01:29:00 GMT",
-   "vu_le": "2026-12-19T01:44:06.016972+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Can the S&P 500 rally while most stocks fall? The math behind a chip-led surge - CEO Economy",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORElENWVKbFVDYUU3ZU5VMm8yczE2enQ4UGhmV1lub3laZEFhdUdjbmVqYWdYVHM1T3Z3ejQ1V2N5ZS1rTHJpOWhFWlMxc1NQOUhqOUxBT1pSckUzc0RObGZhUUpuS0xnRDU4VVBYeWJmV0ptTE9fdGFhaHhxc1h5VUJR?oc=5",
-   "date": "Sat, 19 Dec 2026 01:32:23 GMT",
-   "vu_le": "2026-12-19T01:40:54.658249+00:00"
   }
  ],
  "erreurs": []
