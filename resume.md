@@ -1,4 +1,4 @@
-PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 155.07 USD, jour 12.78 %, mois 39.08 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44402.68 EUR, jour 3.64 %, mois -22.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44327.25 EUR, jour 3.46 %, mois -22.81 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,12 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell - Yahoo Finance
+- [Chine et Asie] Joshua Wong: The letters from a jailed young Hong Kong activist to his friends - BBC
+- [Chine et Asie] Alset Inc. Common Stock (TX) (AEI) Stock Price and Data - Business Insider
+- [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia
+- [Intelligence artificielle] Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.
+- [Crypto] Traders Are Shorting 51 Million Shares of BlackRock's Bitcoin ETF. What's Driving the Selling? - 24/7 Wall St.
 - [Anthropic (FR)] S&P 500 - Les actions à suivre vendredi: Micron, Anthropic, Qualcomm, Nvidia, Sandisk, Novo Nordisk, Nike - ABC Bourse
 - [Bourse de Paris et Europe] CAC40 : Stellantis décroche, Aubay bondit de 41 % sur la semaine - Le Revenu
 - [Bourse de Paris et Europe] Bourse : elles sont toutes dans le vert, sauf… Paris - Le Revenu
@@ -454,8 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] AIFU Announces Proposed Acquisition of TY Management, Expanding into the Mobile Charging Robot Business - Quantisnow
 - [Banques centrales et taux] Hausse des taux de la BCE : ce que le nouveau calcul officiel va changer pour votre Livret A et votre épargne dès le 1er février - Bourse Inside
 - [Chine et Asie] Analysis-China stocks lose their lustre as AI euphoria gives way to hard reality - 1470 & 100.3 WMBD
-- [Intelligence artificielle] Nearly 100 Nvidia AI Chips Worth $604,833 Allegedly Stolen From Foxconn’s Taiwan Plant, Sold to China - Gujarat Samachar
-- [Crypto] Total crypto market cap climbs back above $1.8 trillion, CoinGecko data shows - Crypto Briefing
-- [Marchés mondiaux] Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters
-- [Pays émergents] NSE investor base crosses 14 crore, adds 1 crore in 8 months; registered accounts top 28 crore - The Economic Times
-- [Crypto] SOL price on Dec 19, 2026 at 6am EST Crypto Prediction Market - Robi

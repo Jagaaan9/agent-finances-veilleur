@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T14:50:41.613937+00:00",
+ "mis_a_jour": "2026-12-19T15:00:41.296811+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44402.68,
+   "prix": 44327.25,
    "devise": "EUR",
-   "jour_pct": 3.64,
-   "mois_pct": -22.67,
-   "volume": 64.26217146,
+   "jour_pct": 3.46,
+   "mois_pct": -22.81,
+   "volume": 64.42928023,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,48 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU21CaHMxNlgyZG96WnZJVWhzMVJXX080Q3B5LXJoWFpuUTRsampGUkxqM3c5VFZtZ2FCb040Yld2N2xFbTRRZDMyMFVSa1UtbG5UaHlNN0s4OXp6Tkprc3lremF2aVBzWGJpazc0YzRkUUlwMG5qcFA5MHVzWTFQcThGY1M?oc=5",
+   "date": "Fri, 18 Dec 2026 21:46:43 GMT",
+   "vu_le": "2026-12-19T15:00:41.296811+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Joshua Wong: The letters from a jailed young Hong Kong activist to his friends - BBC",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03cU9XY1RHeG81TEd1SlF4Qk9USHlwOEdXSzM4YmZvZ0ZFTEtnZ2VHQTBZUVgtaXd5QzRMT1pDV19mTzdzTkQ1cXEzSzNFT2ZKN3VvNURQNGh1dkE?oc=5",
+   "date": "Fri, 18 Dec 2026 23:01:59 GMT",
+   "vu_le": "2026-12-19T15:00:41.296811+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Alset Inc. Common Stock (TX) (AEI) Stock Price and Data - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pQXI1UjRHZkhVQXJZT0NvdEE1RThDUFZuZmFmMmtoY3lmUkp2alB3ZVN5RDlEeHlyVlcwRGhGcHJxVjhxOFQxeVo3TEdhWU1VTVBFV3MxQTI1bG9pemFmUmhtRGs0ZWc?oc=5",
+   "date": "Fri, 18 Dec 2026 21:15:01 GMT",
+   "vu_le": "2026-12-19T15:00:41.296811+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
+   "date": "Fri, 18 Dec 2026 18:02:17 GMT",
+   "vu_le": "2026-12-19T15:00:41.296811+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
+   "date": "Sat, 19 Dec 2026 14:52:00 GMT",
+   "vu_le": "2026-12-19T15:00:41.296811+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Traders Are Shorting 51 Million Shares of BlackRock's Bitcoin ETF. What's Driving the Selling? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMEh2M3FHUlJqWUtseTllY09SVkxlSDNKa0RQY2xCalZoV2U2NkpNaEhPendQbmdtaEljQnlGYXNrcFdtWkxqdTZYVm1CdElnd0FtbVRoUDRrdDJCdzlIOHpUckx5U0tBNzV1Vzk2MHNQMU9JY1plMFlVYzJEcnZad2M5bThZd01iODJiemMwMXRSdFdoVFowSUZDUmh4Q1NCUlQwVnJJSXB1MmpUd3g1ZS0zTFZaZUNvUXpZWThha0EzLVdfbW5ZWTAzRG1Kb1BZSE1Cekd1RW9DRWhiQllQVGpmbw?oc=5",
+   "date": "Sat, 19 Dec 2026 14:33:00 GMT",
+   "vu_le": "2026-12-19T15:00:41.296811+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "S&P 500 - Les actions à suivre vendredi: Micron, Anthropic, Qualcomm, Nvidia, Sandisk, Novo Nordisk, Nike - ABC Bourse",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa3JjOGs4dmdvellwVTQzVllDSHpJUW0xRGY1Z0xPd1NBekptX012R19rYzBDNFpQYkFfc3F0NmRETWdRZ21wOE1UTTY1VGh0Y2xqVGZDc3ZnRk5weVRMQjFWbmUyRUJ0RUxyRXpCYVFkVmhoVzA4M2ZIWnY4VDl4RTNQQ094QmhETTZhTUJDMUVJY0RtbHpQZUFxWURWN3QxR1A4ZEpTRFZPVy1PZjdPRlVEckw?oc=5",
@@ -6523,48 +6565,6 @@
    "titre": "S&P 500 - Les actions à suivre vendredi : Micron, Anthropic, Qualcomm, Nvidia, Sandisk, Novo Nordisk, Nike - Zonebourse",
    "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUUx3MTN5czBINlNFT2x2blV3MHdzSFMwUmw4cU1zUDhxVDl6emZ3UU1lQnV3bno4TUJyY2w3RkM3VnlvejA0SjQxbHQ4ZG1tR2lLT1J3QnFfSGx6dXEyRktOaFd2OURKLWtwRzdUWHEwRkZWaThXdWwzSHNYV2F2ZmFCMDRIdENHTXFWcm1IcDVSaWZjMThJb1JyVzdIVlRaNjJVbWowMEI1OTJMX0xRWWVSTHNicnEzeXpLempHMmFrcHk4ZGI2WGRudTkyaUNkZnZYM0ktSGowMUNKNzg2QlJYTGpiQVU?oc=5",
    "date": "Fri, 18 Dec 2026 22:00:15 GMT",
-   "vu_le": "2026-12-18T22:10:41.584111+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks are drifting higher a day after Wall Street's euphoric rally - Spectrum News NY1",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbXd6S3NucUhGYTE5anZZakJyc0c0NUtjQWhBZlY3QmhaZlo3R1ZWX3B0LWtOdk96RW9DOEgyQ18teFdVZk9PaHgydldrYUE4UXRyU1p1c2Y3cnY5dGZCRFZqVE4xQ1Vudkhsb1I1UUdnY09wM05aWlJjVTNuaEJ2Qm5PdzE3WEFhbU9rVVFGTy1YdThPNFo4OTlKcnZCVFAxODA0TU1fcnhGMkt6SG50TUN2WEpQRVlSdXg0T1U3eXNfRkR4ZWxESg?oc=5",
-   "date": "Fri, 18 Dec 2026 15:25:00 GMT",
-   "vu_le": "2026-12-18T22:10:41.584111+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - News-Press NOW",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRkpwR1p5VlAwOUpTVWkxSE01Q0FiYUxycEpIN2JJM2hMRzFMbFR5TG4yTVhOc1JmMUR5cG1nNkg1U2YybmVYbmFqSXRnRWVqTmMtQTFfOFJUTGZHdHlhNHYyY2tyeXozaFdhV2VVRzg1QTBfaWI2cHdnTmF5bVJadjk5ajBFMjBtWDR2T0RmY0xvb0pxQTFKMWtHalQ4X3RKUVA3YnRxVWUtb3FZMTdoeEFxWXNCekFERTZyUXFJU2JENTFWWUlZTElUcFl3VDdoR3Z0enZnVXhMZ3B2dm1EUDA3MHBxOEFEcmtnNzBPakpTbmQ0SFFDZ1U3a21SelhCb1E?oc=5",
-   "date": "Fri, 18 Dec 2026 09:20:01 GMT",
-   "vu_le": "2026-12-18T22:10:41.584111+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine en petite hausse - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV1BMQUx2ckx3LTNaQTYta2prM1d3OS1FZURXbm50UGFabGx6UXNkeE8zdTJPc01XN1NhaU1ySE5qX3B1QlZzU2lYSTRucWFhNkRvSHItMUpCckI0ZFJvdVVwWFIycHQxS0dtOERFa0dzZ3ZWSG9vWUVtbHNtWGdKcmdpNWx5NnMwYUdZZnlxVWphMjZyVEFLbENmMXBXZ0paZ0dzWS1IeldybFhHME44TGk4TDR2OTRRU2d6bERnYm1pWi1zUzVDYi1ibFZwb05QUmNSOWdXWVNzdw?oc=5",
-   "date": "Fri, 18 Dec 2026 18:43:00 GMT",
-   "vu_le": "2026-12-18T22:10:41.584111+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris prudente après Micron - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSWNKX29rOE5XRDkyT09GS2otNGU2QWNwalFOalRmQ1BMTUU1bmU4Qk0zdzZTODROa3h4ck92OTNCV0lkMTZ0ME45RmNrNnZtOWFIa2pxV3c0WFBTdDhyTEJybndqWHNQbU5WcUxwRFBFUjZ3R3B2ZnJsZTNSRUh6ODVFN2N4UHM4M2xCUkt1dTZyTGxCbkUxRFJXNHNXT0pncnNhXzd2dDZYXy1Qem1pV25fbm9RQmQwR3o4SFlwdXVyNVpBTGZNMkFZbm14bFk3d044dEh3?oc=5",
-   "date": "Fri, 18 Dec 2026 10:22:00 GMT",
-   "vu_le": "2026-12-18T22:10:41.584111+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "US adds 47 entities to Entity List, mostly over AI chip diversion - CASRAI",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdmRTcDZDV3NhZFJpOVB0d0JsN0RGNmhjWGxXaE8zYjVFRE4zY3hWbGZMNUJ6TGRaUWZwMWhMT1dGX0U1NVNCMzhCN0hLc2RmOTBWeHd0OU9YZEk3OGtaSFY3RDhndTBSaV9UeEhPX0RLd1l0aHgxM0pXSnBmQmZWWTZ0bFE?oc=5",
-   "date": "Fri, 18 Dec 2026 21:55:00 GMT",
-   "vu_le": "2026-12-18T22:10:41.584111+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "If a Bear Market Comes, These Defense Dividend Stocks Are the Safe Place to Be - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjJaQ01Kd3JPVHhIQlBZLUpvbVZXdnFqbU13eHZOb1JlRjIzbjNJWG0zZnRXdE5LZW5XU0pOSUthdXpORDF1bEVidW9VYTRlVnJpZ0oxR0YxLWFpMkk5eDhmeTJYS1Y3OG9uY2Y5dTg0NTQ5S3pLbzBfbDJBMVdHM25SZ0VId1BWNTNRcFJuOWNTMUs1NXNrZy0zR2FHZnVNT1VZekE4VnJITlA2b2FYS2RqektQSVNSVngtSUpn?oc=5",
-   "date": "Fri, 18 Dec 2026 22:00:00 GMT",
    "vu_le": "2026-12-18T22:10:41.584111+00:00"
   }
  ],
