@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43898.54 EUR, jour 2.46 %, mois -23.55 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43925.63 EUR, jour 2.53 %, mois -23.5 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3436826538995.5156, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3427050451536.7915, PER 14.7, volume x1.79 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1799082422579, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 1032907009662.7184, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916098043.3633, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,27 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - The Globe and Mail
+- [Petites valeurs en croissance] Fervo Energy (FRVO) Stock May Be Overvalued Following Its DOE Loan Win - Simply Wall St
+- [Pays émergents] Zee Business. . STOCK OF THE DAY 
+
+Buy BSE Futures:
+SL 3925 Tgt 4025, 4075, 4150
+
+Buy Shriram Fin Futures: 
+SL 865 Tgt 883, 890, 900
+
+Buy Hind Copper (Cash):
+SL 378 Tgt 387, 391, 395
+
+Buy Vedanta Aluminium (Cash):
+SL 360 Tgt 370, 375, 380
+
+Sell Indigo Futures:
+Strict SL 5800 Tgt 5690, 5540, 5500
+
+#StockOfTheDay #BSE #ShriramFinance #HindustanCopper #Vedanta #IndiGo #AnilSinghvi - Facebook
+- [Crypto] Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today - Yahoo Finance
 - [Anthropic (FR)] Anthropic étend les mesures de protection de Claude à la recherche en IA - Boursorama
 - [Introductions en bourse] Atomberg Technologies IPO Listing at 31% Premium; Shares Rally - alivenews.co.in
 - [Crypto] The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know. - The Motley Fool
@@ -452,11 +473,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Opinion | China isn’t losing the investment race – it’s running a different one - South China Morning Post
 - [Intelligence artificielle] Why Securing AI Chips Requires Knowing the End User - The National Interest
 - [Intelligence artificielle] Stocks Settle Sharply Higher as Chipmakers Soar on AI Optimism - Nasdaq
-- [Intelligence artificielle] US Blacklists Megaspeed’s Indonesia Affiliate to Widen Crackdown - Bloomberg.com
-- [Petites valeurs en croissance] ImmunityBio Stock Faces Share Count Expansion As Founder Pushes Blockchain Trading - Simply Wall St
-- [Anthropic] Anthropic, PBC (ANT) stock price, news, quote and history - Yahoo Finance UK
-- [Anthropic] Wary of Anthropic Stock? Invest in These 4 ETFs Instead - Nasdaq
-- [Anthropic (FR)] Wall Street clôture en hausse malgré le repli de Micron - Le Figaro
-- [Intelligence artificielle] Commerce Secretary Lutnick Shifts Blame Over Nvidia AI Chip Sales in Combative Senate Hearing - Chapelboro.com
-- [Petites valeurs en croissance] CrowdStrike (NASDAQ:CRWD) Stock Surges Nearly 6% as Wells Fargo Names It a Top Cybersecurity Pick for 2027 - Stocks Down Under
-- [Crypto] Has Bitcoin's Bottoming Process Begun? ‘$4
+- [Intelligence artificielle] US Bla

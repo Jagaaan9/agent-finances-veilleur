@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T03:40:39.287188+00:00",
+ "mis_a_jour": "2026-12-19T03:50:41.097019+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43898.54,
+   "prix": 43925.63,
    "devise": "EUR",
-   "jour_pct": 2.46,
-   "mois_pct": -23.55,
-   "volume": 27.62782803,
+   "jour_pct": 2.53,
+   "mois_pct": -23.5,
+   "volume": 28.36574888,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUE11WGRsc29nenp5LUlreHlqb0JsWUw5bXhwQndxX2Y5OHJsaVEya0pjM0NKRm1OeFhjZ0dhTkl1bExaRS1fVFVuUGxLeVN3UGFCckhKZTFza3B4ci1faFJyM2pfblFrZnE1bDZXY01WbVByeTVUclMtYThtZHBwOFpMV3V1OGlyUlVELW1TejVfbGhNY3dTTDhHU1B2a3k4MkxTdnNZc3VhUGtvWVM4ZWNQbmVJbzBJaG5hNTNGd2JtY2NXaDVSN1J0M0RBZkliSExoQ3M4R1BXV1J5Qmc5QlFJTXJfcnRfSElmd2FVckFpTXhBNjNtLWt5OA?oc=5",
+   "date": "Sat, 19 Dec 2026 02:15:05 GMT",
+   "vu_le": "2026-12-19T03:50:41.097019+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Fervo Energy (FRVO) Stock May Be Overvalued Following Its DOE Loan Win - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQVIwZGJrNDBNbHR2R1JrMjZsanRkZG5xeV94ZG1EcHczc1Y1a3RQWmFKQUFpNmhDQ0RCbVI3dnVzeUFjQ2hOdG9WcllDVWNzbnVYSFdtYklsTGpqRkNieTY4aWo5VEtURGs1TW9ZQ3F2ZWpFbGFUb1BiWmVfcVNiaVhOUGVDZ29vNC1RRUVpSzk4Z3hXM0t3MEN2MDFPcGxKNVp6TkY4M3A0NUVVOU9QNkxPck1TcG02SkIzN1Q3dS1nNk9JeXg5a05GTdIB0AFBVV95cUxPTFFHRnpsa3FIaFdieEVJMGYzajUwbUdhdFZDQ2RVMVFNdW5BRUh4bzVvUG1maUNkQi1JV3VaUG5kdVB1M3lYTXJMcUFtQUg2OUlaMlBkNmNPNS1YbUs2TGF1VHRWWlFQQTlwTVk4THV6UTY3el96M2pLaE1pcDNrOVJOZmJ3MHhlc0loRjNrZ1kxczFWLXRvVS05SFVMVHRzUG1yQzhZLXpZdUdyVTg5STBnSjFBQ253VFdzMklKV1p1ZzFZN3dvX3k0UVB5NTNO?oc=5",
+   "date": "Sat, 19 Dec 2026 03:18:27 GMT",
+   "vu_le": "2026-12-19T03:50:41.097019+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Zee Business. . STOCK OF THE DAY \n\nBuy BSE Futures:\nSL 3925 Tgt 4025, 4075, 4150\n\nBuy Shriram Fin Futures: \nSL 865 Tgt 883, 890, 900\n\nBuy Hind Copper (Cash):\nSL 378 Tgt 387, 391, 395\n\nBuy Vedanta Aluminium (Cash):\nSL 360 Tgt 370, 375, 380\n\nSell Indigo Futures:\nStrict SL 5800 Tgt 5690, 5540, 5500\n\n#StockOfTheDay #BSE #ShriramFinance #HindustanCopper #Vedanta #IndiGo #AnilSinghvi - Facebook",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMzNhNGFEV3hMZ19iZEZLVEJhMDlwSVpEUGJqSDc1cDU4T0JCbFRjbXRQQ20zQ0hEbWZTZ0V2aWFVa0Rxc2lha0M1Q3BJcHJGNHVBWVlJaDFOQTlaR0dOb0IwejA2Yl9JdjdVOEExVlppZ1I1Y0c3R3h4UkV0a0JPdlBrdnV5dGRITlc5RTBXMEdIbnQ1eHRYNnRSSkYtdjBfS2FLbGtZbU9MTzZJWkFFODRDdnRod2l6LVpOVnA2VG1VOGJkVm9FYy1uTDlXYl9VNlItSHQzZEJveTJTcGl1VFJR?oc=5",
+   "date": "Fri, 18 Dec 2026 04:07:18 GMT",
+   "vu_le": "2026-12-19T03:50:41.097019+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dave Portnoy Dumped His Bitcoin at a Loss Just Before the 2020-21 Bull Run — Had He Held On, It Would Be Worth $8 Million Today - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZWlHSnZaejZ1bzBhTzBrSl90SmFUUnM0TE5ySFhHVUtieVJuVEJuVllnelVEM1E5Q2dtemZtTGRsUm1uNEltOW0xUGphVEpJSDF5OWdycWVGOU5xd3RXRkIxd2R0cTJmcWtNRjdiMzlaZ2FZV2VUMUZNNVlYRExuRHB3bHQ1c0FyWTdVY1N1RlE2NVdnMi1JLWZQdEQ4UQ?oc=5",
+   "date": "Sat, 19 Dec 2026 02:30:00 GMT",
+   "vu_le": "2026-12-19T03:50:41.097019+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic étend les mesures de protection de Claude à la recherche en IA - Boursorama",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTi1Md3p3cnRBV0NueEJNcnZ5MUNhZnl4YTREYTBrellwRi14bGYwcXZBNWVvVFFZeFNpNU0yM1RZZVVCQnc5eE5QOUpyb2c3TFkzdzNpQ1FJOF9iOXA5UlJmTXAwVXBIZ01NblJuUTc2VkxtUk8wSnNhUW9RM3F0OGR5REU5UkNsX3FEY0h3X0cyOHc?oc=5",
    "date": "Fri, 18 Dec 2026 02:31:00 GMT",
    "vu_le": "2026-12-18T15:00:45.458519+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Could $1,000 in Bitcoin Be Worth by 2030? Three Scenarios to Consider - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdmJWNzZxV3JKaFJ4Q045Wk1ZTGJzM3hHWkxNNW8zcFc3ZzV6VER3d05XTXdjNnJldnVIb01WT20zUHFGMnJ1QmxHRlFuZm8zeWxjZE9zRUdBR0lfcTYwY285MURYVk9xNWJ5dVh0Si0yaVZyQ0ZQMjUwSXlKTG0yY21Cem1EeU9OYkNnc0pBSFpGbmo4?oc=5",
-   "date": "Fri, 18 Dec 2026 13:30:08 GMT",
-   "vu_le": "2026-12-18T15:00:45.458519+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Could See $18.7 Billion in Inflows After Nasdaq-100 Inclusion - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFlYcDVDTWFMaWNHakFHUVQyNGEwNUJfdjU1VkFGMHB0U2NMSkRHb3ZKX21EbXdyV0x5Yk1oSVRwUE1zUTJHQ2J6YVZISnhUdXlYY0d1RGZ5d3A2VGtjeVlJbl9uaEtjUkFhMXpNLWZOQ3NVbEEyMHdfS1M2MVFtRk5KWXpseElLUFdkRzYtQkpMaW9RTjVVaDJzYm16bW8zeGowVnpBSQ?oc=5",
-   "date": "Fri, 18 Dec 2026 14:43:34 GMT",
-   "vu_le": "2026-12-18T14:50:41.511223+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Accenture stock just got a wake-up call: is ACN a buy now? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVBxYWppVHVCQ3JBSkNQWWxnWlExQ3FrSlFMUkljck1zeDFVcUNDMHZ3ZDlaWGpEdUtzc0ZaX3M1NEpSWURZS2E2a0VVMndxMjVKTm45dmlDWkdtc05PSFhVZjY2NnZMR0djQ1g3ZjBRSGMzY2hqbUdmTkhIR201UVNGazNQT21vZnFYaFYwRjh5a21pTGJXSHBRTQ?oc=5",
-   "date": "Thu, 17 Dec 2026 15:13:32 GMT",
-   "vu_le": "2026-12-18T14:50:41.511223+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Morgan Stanley Thinks Anthropic Stock Can Gain 27% from Here - Barchart.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHBpWDRZXzNMUzYtblVFWTFGbVBqaGFuTkNiS25LRVM5eDdNakFqTnBYSG45bWsyMURyQTNPc2ZnT1hsTTlqR2dVMzllMThHcjMzMEhaUzZPWEF5MjFWNTB5RXZHMXl2eGNiQ3FHdGRrNGtOZFF5WDFPUkpkYkM5OTN1SXg0RXBxbUh1VkNzTkRVd2ZOMENqT0hSN2dHQ2lYTkhQcGR6YURybHM?oc=5",
-   "date": "Fri, 18 Dec 2026 14:30:03 GMT",
-   "vu_le": "2026-12-18T14:40:40.416585+00:00"
   }
  ],
  "erreurs": []
