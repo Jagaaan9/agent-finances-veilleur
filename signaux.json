@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T08:40:40.828605+00:00",
+ "mis_a_jour": "2026-12-19T08:50:40.619546+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44206.96,
+   "prix": 44187.06,
    "devise": "EUR",
-   "jour_pct": 3.18,
-   "mois_pct": -23.01,
-   "volume": 41.74628386,
-   "volume_relatif": 0.16,
+   "jour_pct": 3.14,
+   "mois_pct": -23.05,
+   "volume": 41.86325358,
+   "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPWk8zWEp4REhnQ3VtbVRxXzNaelBrU0FrSi11OWdfTlhhRlc5blRIVlg0Uzh2bHU2LUlpbHl0anlpQktxa0o5bnVKUENjc0Q2TnoweHUySnZsckdZa2dJSktzam04b3Q1d0s3UHZjRS1DUTUyN25IM1hxX2EtNUxuZUJzdWNTckE1bmtXWWVxQzdNYWlLS1Y4V1M4TENkTE05WHhFMEJzUTVJUmVYaTk0UmhGUDNRV1QxZk9DenhkX3cyWXQ4NXEtVXRONkdYc1pFOFYybndjNTRYcWhJLTZBdmlLTVFCMDNQUl9oaGV6U2hnZnhIYlJORE1oZ2Y0RUhVbUgwRmZ4R1cyWGdZZTlCR3l3TnhQZ0tEZmk4dW1YbFJZQWRZc20tYTBnX2hncldmc1FqbFRoR3FwTXBkcWVNNg?oc=5",
+   "date": "Sat, 19 Dec 2026 06:33:29 GMT",
+   "vu_le": "2026-12-19T08:50:40.619546+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "L’action Anthropic bondit de 12,78 % avant son entrée au Nasdaq-100 - Mediaterranee",
@@ -6559,13 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVlVMmRsc29TVWd0T0g3SlFxS0NFR3NVOUdkS2o5NkRIODYxdFpyUlpiQWpIWU1iSnFaMFlET25peTR0S05ZeEFXbzBVVmc4Zy1GVTcyTk1mcG8wU0VoU0VENUszX2NLSVJ5V0RyTHZXYjZ1czd6d2tTX3djUkF1MWZiWHIzczkzblFMMmt0M3d4aTJCTnNObTZ2TWR0VVZBZF9UR1JhUEw4ci02NjZhOE5R?oc=5",
    "date": "Fri, 18 Dec 2026 16:35:00 GMT",
    "vu_le": "2026-12-18T16:50:41.500891+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "John Williams, de la Fed, estime que l'inflation tirée par la demande nécessite un resserrement de la politique monétaire - CNBC - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ES2RNM3JORUNLTWZZd0kycVBKZkZ1TGI2dEFmaFYzcXRrT0duSm9hMlZ5dmktQWdZVVoxX1JZOEV2Y0xDUGxhVzBTT0lPQVlFdXM1YWRONGlzTkVMUzFJNm5yM2RnU21KRVhob0hWN1ZCcnVsU3NF?oc=5",
-   "date": "Fri, 18 Dec 2026 15:16:11 GMT",
-   "vu_le": "2026-12-18T16:40:38.990005+00:00"
   }
  ],
  "erreurs": []
