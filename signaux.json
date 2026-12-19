@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T16:10:39.370512+00:00",
+ "mis_a_jour": "2026-12-19T16:20:37.775383+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44215.13,
+   "prix": 44216.31,
    "devise": "EUR",
    "jour_pct": 3.2,
    "mois_pct": -23.0,
-   "volume": 72.25257053,
+   "volume": 72.40492678,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Thailand Business News",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTjB5ZWtWQzRlemdQcFhuc2drSklPa3VxQk9RUzQwR19sb1dKQmFpbTlRczhsV1lLSHB5NDNKeUdHSWRYUExISHJPV0NxWktDSGFTLWFPd2c1bVJqSFZ3MUxTcGhtMmxqRmVHWnczamJabm9ubW14cFpZb2QwSjF4djFqczN5SVhOSkM1czJ6Wjhtd3FwVTgzVVhRZVhhbXkxaGtueGhxVG5udEhBemd5T3kxU0hmMGN2RzVSQXM4ME9MN0tsRFNCRk9tMWpUb1lRT3paYw?oc=5",
+   "date": "Sat, 19 Dec 2026 15:55:00 GMT",
+   "vu_le": "2026-12-19T16:20:37.775383+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Polestar appoints Arek Nowinski to board of directors - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM3VwZzZBcEFwVlNZZnROVWZlMFU5R2NQYzhyejhwU21IN1ZCaTRQYmFTaHVfa29xUUVZNUcyUzdMcUJkV0kweTZrRGd3dWNwbk9KMFdmeW5Ib3kxRDk4cWg5bE90NU42NGMwV2lnTVVodUdnR280Q2VNVmlhYWs4cG9jNHY5Q0lvUVNRWUNZSlV2QVBoZjZzcHI0ODJhWWJLdG5sVERZOA?oc=5",
+   "date": "Fri, 18 Dec 2026 22:29:15 GMT",
+   "vu_le": "2026-12-19T16:20:37.775383+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Amprius Technologies Stock Opens Fremont Battery Line And Locks In US Defense Supply - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMW1URzdUYUJ6VTVyV0NkRzE3cHJWbjZyMzVNZ0pudlk1R2VrcVhIa25BX1ZzTVJLM01ZUF92WmFxZXRQaEl2TDNsdHpzVEwzVjRKNGVmMC1mb0RoU21qdDRpLUpNNWlDR3hEdnlBTkVjSXBUU3kwcmpHSGR3VjlELWgwNlEwQTZRVThoOUE2U1J4c21qWkJ5RmIxNk1wWmRETHBXdHlHM2R5LUs0V0RZOHN6UDdLYWNIODMxR0tYUnNWQzU5SldObzZpdm1zNkpSQm5pcnBhbjh4d9IB3wFBVV95cUxORjE3UzJ6TGlVOENtd2Rnd0dWcVNWUENOY1dBdjdXeTluVFpsQnhRWWQzNUxKLVdDT3VIZ19FeTZVaHlnd0VGQUQwVm82bFpzVGdWcnoxMjc5aVUzNnNXR0dPQmFSd1FXYlNBYUpEOEMyempRZ3BaZlVCSmxNSFVER1lLYkVyeERRUnFzVWxla3ZuUVctNkFYS1JjNl9Uc2l0SC1yWEVQOGlJd0w3LWpWZUg5Y1JHUG1SWGdfbWZaejF5dFRSMUNtZGx0Vi02RklkU3JiUFJLZVczcmEyS0N3?oc=5",
+   "date": "Sat, 19 Dec 2026 13:10:28 GMT",
+   "vu_le": "2026-12-19T16:20:37.775383+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "La Fed de New York, par la voix de John Williams, juge que les taux doivent monter « un peu plus », tandis que la hausse des actions se poursuit - CEO Economy",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5",
    "date": "Fri, 18 Dec 2026 21:49:00 GMT",
    "vu_le": "2026-12-18T23:50:39.749239+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Amtech Systems Sees AI Chip Demand Fueling Growth, but 2028 Outlook Is Less Clear - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaVlXTlNFTkE2UFhKcXpIbGFQTXFoY0dvT3hhM2ZsTWRSczZ2MElWZGJ5T0ZwMHY0R08zbWt3QjZVNlpyZGxDM2lTdC1oTTMxRTY3Mk9DRjVXcjdRVG01enJzbE1nemxJUW5TT2FxLTlNRVVadkNkWXFSRXhqWm8yTWZLY25qdkw2a2M3WjctY2E3QUtZQVE?oc=5",
-   "date": "Fri, 18 Dec 2026 23:12:05 GMT",
-   "vu_le": "2026-12-18T23:50:39.749239+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 18, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTThyeDNTV2RJcUZGNy1TNHl2RnI3YWpHaVhGUWZSS05LT0lCd0pTX3A3UUtTWDk1S1R4bHcwYzVGV1dVdUNPMUZPa01HamhobWpNYWNjQVlNQ3EwTG5hUk03dF8teXNXUnc4dnlLbUp6VW9obkNYVm1xQ3AtM3RwTGZKQW0tbmFIcXpYbFVNNFJUdnVpb3ZBU1phbWlGZXJ6Qk14OEU4cldvdWRpVWw1OGpFWW0?oc=5",
-   "date": "Fri, 18 Dec 2026 18:05:57 GMT",
-   "vu_le": "2026-12-18T23:50:39.749239+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Wall Street clôture en hausse malgré le repli de Micron - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQX0J2RVAtTXhhallld2FqRWpZRUQtdVFaRVFBb0E2SGlvZGhyV1dlaktfVmRVUjVYWEFHdjViSTgtSmtqSVVZQ1hOT3NkTExMZ0FKcHFaemlFSWhkeTJobVdlMTJpeXVuVm5NZE9VdWZiRHZuWDJ5WGxjQWQ2Sndsc2QyNzdzMFhQQm1LeTFUSWdsUnNGSW95NkpnS1dNUERQUjRmbnBkbzZZTGZNa1lJaUJ1eGM1ZlMxeDNaRjR4aDlObmNHaHIzZFVadEhGS1J4dFg1TW1IYVN1UEtuQ3BIZkVDaUY5TWxsa3c?oc=5",
-   "date": "Fri, 18 Dec 2026 21:08:00 GMT",
-   "vu_le": "2026-12-18T23:40:58.906247+00:00"
   }
  ],
  "erreurs": []
