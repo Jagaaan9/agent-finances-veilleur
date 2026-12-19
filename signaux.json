@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T15:30:40.306933+00:00",
+ "mis_a_jour": "2026-12-19T15:40:40.172716+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44429.11,
+   "prix": 44436.07,
    "devise": "EUR",
-   "jour_pct": 3.7,
-   "mois_pct": -22.63,
-   "volume": 70.17176792,
+   "jour_pct": 3.72,
+   "mois_pct": -22.62,
+   "volume": 70.50996119,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead - CNBC",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmtSeVNKSmpBOVZ4bHNnRHZQU1I5WFhMUTVCRHNYYmhxNHVYblF5Z1FxNVJzeE9PUmx3Y005YVlPVmJCWk1IUmhCTVZFcU9XZzBURjFmWkVLV0ZULTJtdlNKWFhhaV93Mm1wNS10WTlsdHE4M1lsaE8tUnJlMDhrWkJYYnEyMkFSX1VEeThOOUE1M3pWanducw?oc=5",
+   "date": "Fri, 18 Dec 2026 19:03:54 GMT",
+   "vu_le": "2026-12-19T15:40:40.172716+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les responsables de la BCE ont exprimé des avis divergents sur les prévisions d'inflation- sources - ECONOMIE - - Journal Chrétien",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN3ExdW9wNmdFdDNXVmpBMG12dmpMaGNqVVprQ3hzcnlGOXluaEx1eGlIVXBXaUFDWjB0VTdYem13OUNIRkZHeDNna19zLUhjM3h2TkYxQ1ZKSE5wZDlRSnllUVZybnBEbkdBaFAwSDZTZ29GbGFlOWNFWTRFN19ySWNn?oc=5",
+   "date": "Fri, 18 Dec 2026 16:46:14 GMT",
+   "vu_le": "2026-12-19T15:40:40.172716+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjRWVFppOUNQNnlkTzFNTloxWFVzTFRXTFZ5Z1p5OUxzZU5valNhRE9ETUJKSXU2a1ZEWUh3RXVJU0hWSkVpNF90MVQtejRkck55N29tdENWZFp5a0k1OGItMzM2MDJjUWgza0hQNzc0ZVpxeWNTdmxtUll2Mll5akJiRHRSQ0FjRFlFX1V1MWNwNUl0dXhxY1R5ZGxJWlNibDR1ckFqTDAzRjlNTmFONTdMZVBUb2lnUFB1MVMwd0daNjA?oc=5",
+   "date": "Fri, 18 Dec 2026 21:22:30 GMT",
+   "vu_le": "2026-12-19T15:40:40.172716+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVVxRFhBUWgzYlFZZjZwYlBmOXZxeWR6UGx5U0lTSTV6RkdXUmdOSzc5b1NrZFF5YmI3eXBxVHB5OVBaMXRTVjVhVVZvcTVFVDl5cFVwZFA4cFNOR1R0ZWw2b1o5d3BHaTNSMllOZV9oSmRCUWYtVWtQRkM0LXJxUkdsUEFnUEJtUDNzTDFTdDVpdjVmZ1ZKZWdZUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 02:06:00 GMT",
+   "vu_le": "2026-12-19T15:40:40.172716+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Solana Jumped 9% While XRP Rose 5%. Can Their Rallies Last? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdHFPTzNCVVFNMlR4TW9hR0lBU09GcWhIOGlHR0hwQWR6RlpPcEpoMUJOYTJKdmpQUVF4cFljcWpsR09kZ2VEcXZkXzMzMnBNSlFwZnZnWnBLLUhLNU85NWdfdHJvYUtqVm1KaVg0enZsUjJSSGtkQzZZMTZ6UHM0WkZsb3B3bTg0UHVOaXI1Tm01bWVLWUV5cHlXZTcwUjc4SUpBZXBOQTQ3dXY2bG9lYVBKZGc?oc=5",
+   "date": "Sat, 19 Dec 2026 14:17:00 GMT",
+   "vu_le": "2026-12-19T15:40:40.172716+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Les bourses retiennent leur souffle avant une nuit de dépouillement aux USA - Bourse Direct",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoYTBPMUdYc05adUlsWGM0VjdoS2gwZFlLUnR4RzVwZ3VuMnQ1amFsQWhaZ1IwV21PMFA3alVVcHlIajNZSlJ3LWhRQld2bGxUaVJSMGxB?oc=5",
    "date": "Fri, 18 Dec 2026 08:24:35 GMT",
    "vu_le": "2026-12-18T22:43:09.550699+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic bondit de 13 % à un niveau record, tandis que Wall Street prolonge son rallye de trois jours | Clôture - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQS3BZU1NXSEhDcGUwVjdwekwzdTdlS2dxMTljNHMwd0lrMVp0cGIwUUhPa0VSODZjcDVMMm5LYVZ1ZnpaMmRFVzl6QWIzQTV4ckhEZFlNUkk2NGtldVJ5dnhiMjdtNDBEWUNNOFNHX0c1bU9zQy1vTGtKVTlDd1h0VGY0ZjdITEZlcnFmYUJuclh4aWZaeDZBZHJqYzdleXFhVjFmS0d3bG5GY2x0V0VpWUNfYnFMY1JLZEhPT1M2bkM2LWxwN01ucjFRenNoTnUtNkFWLXl2aEFlUGRxVUxTamJmQnZvb0ZkdWNVaXRn?oc=5",
-   "date": "Fri, 18 Dec 2026 22:37:03 GMT",
-   "vu_le": "2026-12-18T22:40:40.850146+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Howard Lutnick wants Nvidia to install the equivalent of GPS in its AI chips and shut them down if they reach China - Fortune",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmNZNy1UNDBMWlh3a0ZJSzdXT2RKVTV1S2xpM21FTk9zUUFPX05mY0hTQnl5UnVpX3gwdlU1VTZzTUFWLU1PdF9PaDl6bWs4NzNEUUJ1V0M2REx1UkR0aXY4TWdGOHFHb240UE5YMHlrY2ZCeHhEdzdjdThFNUdVa2VFM214SC1uNklwVTRHMV9DU2lkdEY0MEk3cFJZSDVudkk4MHdwV1dRRW9ybl9KYlNUaXRpVjd2cHhocWtqVQ?oc=5",
-   "date": "Fri, 18 Dec 2026 22:33:00 GMT",
-   "vu_le": "2026-12-18T22:40:40.850146+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Endeavour Silver (TSX:EDR) Agrees To Merger That Creates A Silver Giant - Webull",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKTGI5eWVwQmNYYjNjVEVsY2k0TmFnNUlldnZDRnNvaXRaRGMtbnBLWHo5ODZaMTlKOHhyR0h2MkR1Z0R0cks1SC0yU2MwSDI2MXVBUlNkOEg?oc=5",
-   "date": "Fri, 18 Dec 2026 08:34:38 GMT",
-   "vu_le": "2026-12-18T22:40:40.850146+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "'Defense and dividends' the 2027 stock strategy for this market expert - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1iWVQtaTBMcUpGSlo2MmdWcnZodk9MRHRYdkRyUDJwN3VtaGp5eUwtZVNsYUhmektpRk9rNUQ3N19PaXpPVFNGa19XZ21qWWRjR3d3M3ZGbmhmSW1JYnNJVFh5dWYzMnc?oc=5",
-   "date": "Fri, 18 Dec 2026 21:30:28 GMT",
-   "vu_le": "2026-12-18T22:40:40.850146+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L'action d'Anthropic s'envole, clôturant au-dessus d'une capitalisation boursière de 2 000 milliards de dollars. - fr.qz.com",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rNHFJbzNoYklkUFEzeUd6ZHFPTzNmOFlBcy1qY1prUUVpcXN5X0h4SG9oMXhib2UwUTFrQzktQ2pIZkJoUXEtUmc2UXg1MDRlcFZpU2J1dEZ2YUVwMWRmSXlMS0dlT3lTZEVvQ2pZZw?oc=5",
-   "date": "Fri, 18 Dec 2026 22:21:57 GMT",
-   "vu_le": "2026-12-18T22:30:41.972962+00:00"
   }
  ],
  "erreurs": []
