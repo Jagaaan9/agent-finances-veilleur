@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T21:10:56.922076+00:00",
+ "mis_a_jour": "2026-12-19T21:20:38.224606+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44261.23,
+   "prix": 44258.38,
    "devise": "EUR",
-   "jour_pct": 3.31,
-   "mois_pct": -22.92,
-   "volume": 87.82943395,
+   "jour_pct": 3.3,
+   "mois_pct": -22.93,
+   "volume": 88.13463792,
    "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street continues to see rally - The Arkansas Democrat-Gazette",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYUpoSjdhaDQ0dTRscWNMMmw1ejdtUndIZTJDMDV4QlJSY2FlbW9HSExUVFo3RGkxbVY1MmtSaGJ2c1FBNHBtMWpqMXNZRnhxc2U3ckl2RVRZQzh6QmF3LXlfdGhvNjJQMTB5c2NIdWJBdGdKSG1WUFdfSXMzNGduVGhpOXFfR0RhUlFv?oc=5",
+   "date": "Sat, 19 Dec 2026 07:56:00 GMT",
+   "vu_le": "2026-12-19T21:20:38.224606+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Rally Extends Despite Micron Slump; Nasdaq Gains 5.5% for Week - bloomingbit",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4walZJb1MyTFVwaXVTN1lVOGJSRGpRdXV1YUF0UlJIc2s0NS1kS0JUS05zYWNqcjRCYlhfUWZ3Ymc3b2Jja3VRYzREQ2hxS1VZMWlSYg?oc=5",
+   "date": "Fri, 18 Dec 2026 22:55:07 GMT",
+   "vu_le": "2026-12-19T21:20:38.224606+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Wall Street : le retour en grâce, mais pas là où on l’attendait - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGZEcEpEVTRjMkZvbXZ1ZlNwbWF4LUp2TVMtRXJ5THJIWU80M1gxTXRoVGlQeWVGdW0yZkRQNl9oWWlyLUpKcGZ2QUZlT3lJZzZLVlBubWNRR3BNQXQ5MVB1MGZ1ekJCQlhPZmNhNVJwVkpEWGxyTDYxalJYbzhJYXZTWktwNG9pa21OVXM5d2FtdDRiRFZUcUtER1JobFN1clp3?oc=5",
+   "date": "Sat, 19 Dec 2026 07:15:00 GMT",
+   "vu_le": "2026-12-19T21:20:38.224606+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bonne résistance de l'industrie britannique en octobre (PMI) - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOVzIxNTdhbDFodnEtNHNhUHFLTDljcXB3NWF3REJYUVNsTWZzd2haTGgyNjFsaDVzQmJma0pSbEx3TVp1VUphdTZ2cTdQN29pZjh0QXc3Q3NXbmJ5TnVzb3pxWUFTNE5ucUZkbUV2YU4zeHVSNUlaYm50djJSOVBpN29oVS0yXzl1VnZfNmpLaUVEekEzdVRfZngwX0w3VklQVk1vUnp4bFo4UDBwRzdvTlBiVEkyWEcwUElnSkcxVTVVZ2pBUThlNWl3T05EeDJlaWdaemFaM19tM2tsN09sWjBYdFlWZmVRcjlhQ1d4ZVU3MXQ3V0k5Z05FTXpjcWFTdzAzQU83bGUxOXFwbkZVSFNfTUlFVEJpUUpJ?oc=5",
+   "date": "Sat, 19 Dec 2026 09:56:00 GMT",
+   "vu_le": "2026-12-19T21:20:38.224606+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Cyberattaque contre les supermarchés Aldi en Australie - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSnoxYWktZWV2VnVaUllDOUpaV0pWNWNyUzhnZU93d0lkOEZhSHR0c1YxaE9fY1Zwa2ZrNFJtMEZVMjFfcHB5dnp0YjF0VXBzQ2ZJQkNGV0p3aVdjVUhFYk1zNGFVT0UyX0F5aWYwVzZIdnZWWUVPVUplS1FIb0VXcmNsWC1OaFRPb0Rpb2YwM2VVVmF0VXAtZGRMSWNFbkNvaENrUnczbXlQSWVrVVRsMEplQ3dCVGdoQUZ5ZTVjaTZRZEQtdHVxOHQ1V040ZDNoZF82bFhUb1pqZjQyX0hTYVliZDBsckdH?oc=5",
+   "date": "Sat, 19 Dec 2026 11:08:00 GMT",
+   "vu_le": "2026-12-19T21:20:38.224606+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "AlphaValue initie le suivi d'Exosens, le titre grimpe - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZHhpYTgxU2V5a3ZpUkM5Yng2bmppaUl5emY3Z0pmVnJ5YS10NnZwaFY4bEpMRmdGSThrLVVDZ1FEbi1kTzFyWElmeUlTdFQwNU9DWXlwX1lMOEpHZGpuMDNzdnZPU3EyenlfR19SXzFjNEg3RUFTdmRPUXdPMHZnaklmcDVGTmZjc0JsSXNsVjUwbHlIaUJUNmxaVGhjSTFDY3BQTW9Qa1JLdGZfVVZKQ2pFbU5oZENwZHl2dFgzX1MzUjVRbEpLdW1aLVByYTRObmJEM001cllnUmFNc3ZTdC1tY1ROcTh3NmhfVHNwUnNfblIyVXVyWExWSUdnc3A0UXZsZGRfSnE0ZE9OcEg0Z3RtMTNoYzFwQVFGRmUyQ1BNQ3V1RldwVW9vR0ZWS2h2Q2pWTA?oc=5",
+   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
+   "vu_le": "2026-12-19T21:20:38.224606+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMG5FNDFfNHZvNFJLR2RWWGl5UWp3bklLN1dBUDJmb1M0NUk4UFNBNmo2TlFFcWNTR3ZUMFhQaHZyR2RYTHZYQXI3TDJmeldCOW4yZzFhc1RYWG44LTJ5MEZhZnpIY1hhanY2VG93UGRWUWpicW9TeEFTbTB2QURwdmFCTDdqRFRTZjVoNU9Pdk1Na0NpZTUwWlFKRWg?oc=5",
+   "date": "Sat, 19 Dec 2026 14:52:40 GMT",
+   "vu_le": "2026-12-19T21:20:38.224606+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "BFA Law probes Personalis $16.25 merger with Tempus AI - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT0pPOUFxc0VNQnhJcEQ2X19tRVBLSXhuTk03OUxnTDB4X3hLNlVYcEJNMnI5Z1g3dF9UNFNoMnhBYTNuUHpadUo5bWpTLVZkTEtGYWxOTU85R1QwSV9pM3RkQm8tZnBXVlNSLWM2VFFTRDhIMG1udEFWQkpJV2x5V1dFUXNCWUI0dm5fSGJfTXVvRlFLZW9qRElQYVJiY2NPWWJsZkFjYm1IM1VKS3RHNktYWVVFSkVBUlJWWA?oc=5",
+   "date": "Sat, 19 Dec 2026 10:39:57 GMT",
+   "vu_le": "2026-12-19T21:20:38.224606+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcUhsMzQwbkF2RDFqYThSQURMR2tLWWt2VDQxaXluUG5SMzVzd3ZoX0wwLWVvdUJyeTI0WmttbmIyVjlJLUdHZ1lBLTNab2I2WU1aQzBKRUhfUEhpZl9JRWdNUUhhVXFrV3ZNYmhRQTJBM1NXaHpHUDFaUjgxWlhiZ2Q4YjNPVXlZcmdVUFpoMjJYa0pfNGVaVnMzaWM3Ulo4LTVzT2ZRV1VzaUNONWl1Mk9qQVFpZWhSOWNkMFZNVEI1bFN5ajFEdHNFdnJ4M1A0Y2dtbXhtYmNaRExzS2UyZA?oc=5",
+   "date": "Sat, 19 Dec 2026 20:49:00 GMT",
+   "vu_le": "2026-12-19T21:20:38.224606+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Macau Business",
@@ -6503,74 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTNZSVVDZFIwM3JqR3hUZmhCWHlCd3ZoSk92N3JSclQyYWFCY0NMd2dYVHk5V1k1a0lZUDVFdEhSZDZrUlVudXhTNUctNlk0b2I0UnpkRzZNQXVyZnNLVkRfa0s2ZkhyV0JGMFp6YU5hdm95NWZkRENaYm9IQTNpRUlnODZiTm9CSzd5Uk9kOHItWncyQXI0MmJyblUtYXlzRHo1RVhCU1NnNkpuTXlLM2Y4NjJoNzVGS2NPa3d0UGN6cWNMNWE2MG56Mno3N3RN?oc=5",
    "date": "Sat, 19 Dec 2026 08:10:13 GMT",
    "vu_le": "2026-12-19T08:20:51.296968+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 19, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0owdVVDSEVHVVFZWXhTLXhKZE1hVXFqbWtMZ29iQ2UwQzVKMEIyR0ZlQnI5SFZxOU9TeThBYXlGRl9haDUxNndnWW90QnNscG5Ja0I0dkFQcHI1MTkxMHNrRDlLM2JpOEVVaUk0T2NqVjFyTjBiS3h4cnBWY0QzSFoycXJxaVR1Y2xNWkhLUEhRMzdmclpjS1ZZSDhUbGFZWk5EVlEtSk5vMlFyN0E?oc=5",
-   "date": "Sat, 19 Dec 2026 08:14:35 GMT",
-   "vu_le": "2026-12-19T08:20:51.296968+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic publie des pistes de découvertes en biologie, offre 100 millions de dollars pour les tester - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNbnZHT2RENEZ6RGpaWl9sbW9CaW1hZHZfSEtHNE9MaWI2UXZpNWZZTUdJcXFoWVVmbWp0c0FmQjVjbG11YzlTLTVwZGtfLTdOcjJFRUFqM215NEhlbGJvRF8zNWpuUTVSNmdZQ2xoVmhWU2lJUUgyRTlKSEQzcVgwNks3WTR1MExnaUpLTkZIaE5iQXJGSnZLaFZuMzNzUEZaUmh2NU9MNnhsT2xlWlhLcS1uVnNxdjZKdVRKTkNOYWJjY0ZlVFI3ZEctd1BlNXNJWXlJLTJjVTRqQ0pRU3FvNzA5dkJNWEtpdXBaUXE5NWJrR3VjX3JSbzRlTHVYazktN3M5TkFPOUdBSkpJejNTY1pERXVxWXQ2TnoxVFFvRGp6UVRER3UzWEFVYlprQ0UzV25PRTRIXy1ILWRialBR?oc=5",
-   "date": "Fri, 18 Dec 2026 19:39:00 GMT",
-   "vu_le": "2026-12-19T08:10:40.813359+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed hausse ses taux d’intérêt - Finance et Investissement",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUHNva21FX3lmbzFJVGZuX2FxRS1OSlVFUlBiUnFBcG5FLUVaMnEyRXV5WXN2TDBKdkZNNV9HaVZCNUd3Y3ZydWhZQkExVFdNdUJ1Yng0TFBmeGVQSkE5M3lzYkZUdzl6OVB0M1NVcmE0M3BQYVZYX3FqbjlLYlBtaVVTUWRkZ2dUMWc?oc=5",
-   "date": "Fri, 18 Dec 2026 13:11:25 GMT",
-   "vu_le": "2026-12-19T08:10:40.813359+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "ETF Daily Report (Dec 18) | NVIDIA royalty pricing combined with easing hearing concerns; U.S. tech-themed ETFs lead gains, innovative drug sector remains active - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQk5yWUV5VUg4OUFwM0pqckxBTWd0V0ozb1R0XzdveW9UVUdiQlJrYXNnSnBVamdNSUZjVnJEcFU2dmozeHIxMWRHSGtuaGpsY0w4WWwtU2k0SE5HY01ObGtsLVFSb1pEdUpldU1CWk9IcTVrTnl6SThFb2pNQUk4bnF6S3ZZaU9PaC1LWV96ZHB1cU90a1Q5OEdHcWcwUDdsS2pHTXkyUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 08:26:25 GMT",
-   "vu_le": "2026-12-19T08:10:40.813359+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Geely Automobile Holdings Limited (0175.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94emluMjJkSFktU253UDhMcjdOWFFCX3dSX3BBcUFESU0tOWJmVG9wMEZ2bXB5LTJ6eHh6eHNtcXBRdmFhZW5ScS02LWlFMFpDTXNUZVNn?oc=5",
-   "date": "Fri, 18 Dec 2026 12:31:50 GMT",
-   "vu_le": "2026-12-19T08:10:40.813359+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China likely to keep benchmark lending rates unchanged for 19th straight month - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaGg3Uml4UGI3UVI0Rk5STmY3YUlqVnNNNlV4SzZTS3ZIQmFRZjJhODl1ck1PbmtSQWlpTWVSb2VaRnN6WWZVTjJkMVYwWldLODhESE42ZUI1c19sWUZpR3pqZFQ5Wmdsdnp6YTVTRmFPT0hRX1dqRWdvamJCZ1NTRmt2VEN4cVVfNTRaOGZqTDNFdm01aGtNV0JocXhUVVE4Tll1N0NFYWQyaEZfaFI5Ym91eDVSSmhrYmYxMFZtc1lGbFQxY0ZYdkw5Tlk2bHdYb2RrVVNzd1Q0UkpsZm9JT1pGeWNMME1sUU1pRVdVRE1lME9EcXRna0dMMXPSAYICQVVfeXFMUDhnYXF2cm5Dc2EzOVNBZE9PVmRYb09xRnVnOTZPMjZYTVZvSlZEaVVHQzZBRUNCbVN3b0ZVMzZhcm1iSmFxa3pjQzJKNXNTSDZoVXJTMUdlTVNTRExPV0pNSUZiR0N0YTFhZ0l6NTZmX2VlRTdiQWVyclZvSHNfYmlYY2NwWmJwUENQUHVEeGFsUWxjLV9FYVVkQ1RIWk53dnhtdGdFN0xsVFJKbVRod0w5TU40bElJMllCR1Rkb0NwemFRME9xc2YwQWRNUkNvTlp1U3FHQXdLNkVHYU9SQlBYNllBd1Z1R0dqUERialNCZTNlUXlrMGtzbGNfVWlUMWZB?oc=5",
-   "date": "Fri, 18 Dec 2026 08:44:24 GMT",
-   "vu_le": "2026-12-19T08:10:40.813359+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Taiwan's Foxconn helping with a probe into theft of computer chips sold in China - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcEhZbWI3Nm4wNEJkbm5sZ21jZVJ2cGJqRmpLSmFKRFZHMTNFYXhkeWZQUzhGRVlZdWJsa0hHdzhLZXNrWkhfdldaLTBuTk0tUGMyVDhOZ05mMWN3emJNN2Y4NUxtcHhEWHJOY0hGaDFOWU9rSmNxTFhPSEFrUnk1WEVvdWoyd1llWVZTQ0VOZ2JXclNjaEU3TEtzb3UxOW1ycE05M0xCdjFqQTFybTY1UDd3Wk94MmwtUzZrSWF4bnhtWWFpbU9vOGpsLTZLUVhWSTk1OGJJRHpjTFNKUEkzRFJIZ9IB6AFBVV95cUxQcTJJN0Nsd05mX0lTaGdLeTJjQ2ZZV0x0d3dXMWd5eEZtdGdvdnRRRmVuV1VVdGx2dmdQbC1IWmlPeldUZG5ETmF2VWhfSXpJZ3Q4Y1J0THhrM2JycVhfcnhDS0lRbWRyMzVBRDdYTks4WlFLd0pzWW9uMlBibUg0cGQ2bkxwOGtTaGpIcW5IRHNyNTlLVzJXYXN2QU1yTHQzd0g1d1RLMGxNTkNCczVOMHkxVUFzVUU0NHA2cjEyaHotMjk5NFZJWjlnUlVkMWxReTFTdEhwNGRiczZLc2RkX0FiMF95a01T?oc=5",
-   "date": "Fri, 18 Dec 2026 08:54:15 GMT",
-   "vu_le": "2026-12-19T08:10:40.813359+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Technological vulnerabilities from two incidents in Hong Kong, China - Lessons for education in Asia. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaTZtQkEtbnZVY2J0Z3o5bVRWc3dHMERlc2pUQzc3NFBWMUt4MkZ0bG1WWEhxQlZ6blZqU1d0aVJQSGxyaUNhYnJkc29iYURURjdNLTY4MGF2RXlGTFpBcHlVZXVXZGRlUEFXeklnYW9KSHZVeTh0emFzbXVPN3A4a3c4bjNabEdkaS1mYWFGZ2lCLXkxTjdiMGJUNG1GTURWNlJhcHA1M0lSVHN0Ny1R?oc=5",
-   "date": "Sat, 19 Dec 2026 07:01:12 GMT",
-   "vu_le": "2026-12-19T08:10:40.813359+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "CICC hosts second China-LatAm finance conference in São Paulo - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSm5SSDJpeTdwZGZjR3FUel96VFZ4MU94Y3NKODNpUUlXZW56b1pwbUNNX2R1aFFYRDF0dkpvSXN6YWdFQ2hEVzN3dVliOF9QUTVCZ21CWVFjNG02d0RHWU9pMklsTTlVUHVkLTJXbkZYSVVZQ2RQeFh6Rll0LUlIN0NCQXVheGJjTnFGVS01VVhOYzNOdVBScmZIZUdEOEpXcFR3YzBfZ1RzaXdVTENESEhB?oc=5",
-   "date": "Fri, 18 Dec 2026 17:04:09 GMT",
-   "vu_le": "2026-12-19T08:10:40.813359+00:00"
   }
  ],
- "erreurs": [
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44261.23 EUR, jour 3.31 %, mois -22.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44258.38 EUR, jour 3.3 %, mois -22.93 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,15 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street continues to see rally - The Arkansas Democrat-Gazette
+- [Marchés mondiaux] Wall Street Rally Extends Despite Micron Slump; Nasdaq Gains 5.5% for Week - bloomingbit
+- [Bourse de Paris et Europe] Wall Street : le retour en grâce, mais pas là où on l’attendait - Le Revenu
+- [Bourse de Paris et Europe] Bonne résistance de l'industrie britannique en octobre (PMI) - Bourse Direct
+- [Bourse de Paris et Europe] Cyberattaque contre les supermarchés Aldi en Australie - Bourse Direct
+- [Bourse de Paris et Europe] AlphaValue initie le suivi d'Exosens, le titre grimpe - Bourse Direct
+- [Intelligence artificielle] Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - Yahoo Finance
+- [Rachats et fusions] BFA Law probes Personalis $16.25 merger with Tempus AI - scanx.trade
+- [Crypto] Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different? - 24/7 Wall St.
 - [Chine et Asie] Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Macau Business
 - [Introductions en bourse] Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era - Nikkei Asia
 - [Rachats et fusions] Bawag stock: Scotchstone seeks backers for possible PTSB bid - AD HOC NEWS
@@ -449,13 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - The Manila Times
 - [Chine et Asie] How China ETF Partnership At iFAST (SGX:AIY) Has Changed Its Investment Story - Simply Wall St
 - [Intelligence artificielle] 3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending - Yahoo Finance
-- [Rachats et fusions] Polish Mining Group to acquire Węglokoks Kraj in state-owned coal sector consolidation - CEO Magazyn
-- [Résultats d'entreprises] Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com
-- [Pays émergents] Sensex, Nifty tumble as PSU banks and IT stocks drag markets lower - DD India
-- [Pays émergents] Plastiblends India Ltd Falls 3.36%: Bearish Signals and Weak Growth Weigh on Stock - MarketsMojo
-- [Pays émergents] Top 4 Gaming Stocks to Buy in India for 2025 - Samco
-- [Crypto] This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million - Yahoo Finance
-- [Bourse de Paris et Europe] SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Allemagne : la Bundesbank prévoit une nouvelle accélération de l'inflation en 2027 - Le Revenu
-- [Petites valeurs en croissance] Is Ouster (OUST) A Bargain After Strong Revenue Growth And Q4 Guidance? - Simply Wall St
-- [Défense, énergie, matières 
+- [Rachats et fusions] Polish Mining Group to acquire Węglokoks Kraj in stat
