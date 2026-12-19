@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44260.69 EUR, jour 3.31 %, mois -22.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44230.64 EUR, jour 3.24 %, mois -22.97 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,14 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Update: Wall Street Notches Weekly Gains as Rally Extends to Third Day - Moomoo
+- [Banques centrales et taux] La BCE puis la Banque du Japon relèvent leurs taux face à l’inflation - lnt.ma
+- [Chine et Asie] Lyu Yixiong Net Worth: $1.2 billion (December 2026) - CEOWORLD magazine
+- [Chine et Asie] Asian Markets Trade Mixed on Wall Street Cues; Nikkei Surges, Hang Seng Declines - Hindusthan Samachar English
+- [Intelligence artificielle] Axelera Adds KSE3 to Titania AI Chiplets, H2 2027 - shattered.io
+- [Intelligence artificielle] Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - Nasdaq
+- [Rachats et fusions] AUB to sell Tysers Live to Jencap for up to £74m - Insurance Business
+- [Crypto] PIEVERSE Moves -14.08% Against Bitcoin's Daily Direction in CMC Data - CoinMarketCap
 - [Chine et Asie] SUPER HI INTERNATIONAL HOLDING LTD. American Depositary Shares (HDL) Stock Price and Data - Business Insider
 - [Chine et Asie] China turns to AI to fight fraud, deep fakes as scammers exploit same tech - Longbridge
 - [Crypto] Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - CoinDesk
@@ -453,10 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Anthropic clôture pour la première fois au-dessus des 2.000 milliards de dollars de capitalisation boursière - Le Soir
 - [Chine et Asie] META_TITLE_QUOTE - Yahoo Finance
 - [Intelligence artificielle] Taiwan’s Foxconn aiding with probe into chip theft - The Arkansas Democrat-Gazette
-- [Intelligence artificielle] Nearly 100 Nvidia AI chips worth over $600,000 stolen from Foxconn’s Taiwan facility, sold to China and HK: Report - The Statesman
-- [Petites valeurs en croissance] Fabrinet (FN) Joins Russell Indexes, Is The AI Driven Upside Already Priced In? - Simply Wall St
-- [Pays émergents] PGIM India Emerging Markets Equity Fund of Fund - Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times
-- [Crypto] Coinbase Could Become First-Ever Public U.S. Crypto Exchange - Legal 500
-- [Crypto] IRS Eases Tax Burden On Foreign Crypto Stakers, Offers Relief From 30% Withholding Rule - Yahoo Finance
-- [Bourse de Paris et Europe] CAC 40 : une année pour rien - Le Revenu
-- [Chine et Asie] Hong Kong Stock Brokerage Ratings for Year-End Released: China Securities Backs HSBC Holdings, Target Pri
+- [Intelligence artificielle] Nearly 100 Nvidia AI chi

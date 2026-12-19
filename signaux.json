@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T12:50:38.904471+00:00",
+ "mis_a_jour": "2026-12-19T13:00:39.956534+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44260.69,
+   "prix": 44230.64,
    "devise": "EUR",
-   "jour_pct": 3.31,
-   "mois_pct": -22.92,
-   "volume": 53.3285488,
+   "jour_pct": 3.24,
+   "mois_pct": -22.97,
+   "volume": 54.0209692,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Update: Wall Street Notches Weekly Gains as Rally Extends to Third Day - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM0JKSFRCdnJsXzh6U2JWUF9ES05GWlhnNTB2RkRWUkd1OTNUdU9WRW9sSG1kd0g4QTRTUmFwSklsOVFRbmNJRVdqUUR6WFJKV0tKdGprMldvcFlCbmZQbkh1OFQwOW5CZG9MRkFnRHZiTWFxMEYxWWdWaGpBQjBrVU1zRUwyaklKX00zRS1icnBXRzYzQmpwYUFPaG9BRDgxUXItbVJR?oc=5",
+   "date": "Fri, 18 Dec 2026 23:22:20 GMT",
+   "vu_le": "2026-12-19T13:00:39.956534+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE puis la Banque du Japon relèvent leurs taux face à l’inflation - lnt.ma",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3dNd0ZBclRGUWlYQ0hzOE1wWkxYLXRKeC1zdjZQWmIyalBCTmFpT3pGMlVJOTZYcG9YbEplRU94dnEwX0h4bnlIRFJaa3Vha2tjVUZ3TXA0R1BxNVg4WjVCWm5HQzRRMm9rZWlqcy1GQmFNT0Y2NXlxU1FseUJfTHhTeXV2ck4zLUZmRA?oc=5",
+   "date": "Sat, 19 Dec 2026 12:55:39 GMT",
+   "vu_le": "2026-12-19T13:00:39.956534+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Lyu Yixiong Net Worth: $1.2 billion (December 2026) - CEOWORLD magazine",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PQkdYVzkycVJHN3FWb1R3dFRFd0FwTF9FOGNVd09IN3RSMHdleW0zNnRJR0hwM1EyWFRSMUVPQVhhSmxTX3g1WHZTUGh1elM5RnRqaC1HR0J0andmdGc?oc=5",
+   "date": "Sat, 19 Dec 2026 09:21:00 GMT",
+   "vu_le": "2026-12-19T13:00:39.956534+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian Markets Trade Mixed on Wall Street Cues; Nikkei Surges, Hang Seng Declines - Hindusthan Samachar English",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0lvZGE0SzQyMkh5RjIyenBEOEZyXy1UbnhHN081cFhKbjZQUFBubmVZZjRNdlp4NXlsdzNXX3RPNWVCR08tQkRlTVBaNl9NcTRjRnZzc2cwOVBuODNKYklxa3JSaGFva3FacXoxcDZKemtrd2hwVzlJSW5TcGlPa3V2N3p6c0xRbVFKQjF3?oc=5",
+   "date": "Sat, 19 Dec 2026 05:44:01 GMT",
+   "vu_le": "2026-12-19T13:00:39.956534+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Axelera Adds KSE3 to Titania AI Chiplets, H2 2027 - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORUpyUWZLbEZFUGZid2tpZnpRM3Jjc0NnNFpZaUZSZ0NDZkxIYkxlR1R0VUM5WHhubGdqLXZwYV9ZOWZMV3huMjMtQ1BSYm9vbmFma3VydEViREdSeHc4RGJseTdjcnFwTE1zczI5dU5FWjlaX1Q1WE8tVnlzRFFZeWZaUjNrOC1HZU9UcWdnbllGOU41dkE?oc=5",
+   "date": "Sat, 19 Dec 2026 12:48:13 GMT",
+   "vu_le": "2026-12-19T13:00:39.956534+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQclQwcmQ2NUdOalZ6aktxNWdFeERLMkFRanFBWHFrR1lXbVhKdU1ZQmVKUXFhOG5XYVNMVGJha3p2MFlYMzhINEpkdmdHclBuT3o3U3AzcktZZGd5M2MwOGlqV19nTDMxXzJoMENIOGtmV3ZpS3VLb21DT2oyRXBjRjYzcHh1aDNRejdCVU5fc1gyUmZsTGlXdTdVR3FpSGE1WjU3YVJIVkx6QjBBS21qQVBHZTY?oc=5",
+   "date": "Fri, 18 Dec 2026 19:25:00 GMT",
+   "vu_le": "2026-12-19T13:00:39.956534+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "AUB to sell Tysers Live to Jencap for up to £74m - Insurance Business",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaU5BQ3c5VWg3RWVxWGJVeWVfTTNJUnl6NkNYdnBndTE3QUF3cE5yM19wbTFpdXdkUE51Tmt3RFdYN085Rk81RllkWU9Xa1Bma3FuOUZ4aVFYeDNndzA2N0M4OVRLWDFoblowVWlXNHQxd01yY2NjNXhsVkZud050MGpqbl9ueU9nNUQzZm1zT0ZwWTRmclZkUUVUMlNWT0RCblNoSWl3VWoyMEJGT0ZNZHlfLWh2cGRWYmlaZjhOa2VScVU?oc=5",
+   "date": "Fri, 18 Dec 2026 15:23:20 GMT",
+   "vu_le": "2026-12-19T13:00:39.956534+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "PIEVERSE Moves -14.08% Against Bitcoin's Daily Direction in CMC Data - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjRUxuOUdHWm1yMlNZLWx1YWJib2xpQmROeXhXUmdUbnlGR0pwbmVrLTlnSnVWcllGS1g1Zy1QclVMVjhCVU1aT3E5Z016OG4za3ZvbE1zal9lUjhUN25JNzFscFR6bHpQaDJHSjB6aDM?oc=5",
+   "date": "Sat, 19 Dec 2026 12:03:00 GMT",
+   "vu_le": "2026-12-19T13:00:39.956534+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "SUPER HI INTERNATIONAL HOLDING LTD. American Depositary Shares (HDL) Stock Price and Data - Business Insider",
@@ -6510,62 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdzBYc1RYcndNQURDeDJPaHFKV1RoYnRIamNzMnAwSms5cWRQTngtbE5uanRzYW5GRHBZR3lfZG45cU96U1UwVWZfUGo4QVotUThPMFdTYVRmVHlmLXBMOUs5T0tyYk9JdUJrZ09hTUxtT1RwdUMyd3RyRDRLT2lsMEwwOHloQnNuVXVTalROdHUyQTZnTk9BT0p2YThkMW04OVE0b0NBOHJFWkRoeEEtSTNoOV9CVUJiTndjatIBwgFBVV95cUxPZ3plckpIRDFLR0ZNNzhWWlNLTzFvOWxyajh0N2tHVUF2MWwzemZDb0VfcEtWbDY2UVNTdmc0Sy1sZmtESzFjVy1Da3RlVHY1eklZam5TNF9RZDVQU1NRdUJtemM2NlI3Sy0zOUpnMkpBNjRydlFmcTdCbWFvR2ZvNkppdTdVT2hIR29rXzhrWFJQLXJlOHhTTEMxLXMxN0QyTzd3a0Q0X3ZFclVxemRXb0Z4OXA4a1BCRTlNSFZGc3hxUQ?oc=5",
    "date": "Fri, 18 Dec 2026 19:14:31 GMT",
    "vu_le": "2026-12-18T19:40:42.859630+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Japan Is Spending Way More on Defense. What That Means for Lockheed Stock. - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSmlodC1odVAzMnRoRVVfanQ2djRZS2F0cGZoWDVzS0ZmUExORlZuZUlnb0pUQ2xaX2w2MnBFWG9pSVdEVkw0Z2drN1NsQjhpTzZqbTBUR0d3SDNOTEp5T3Bzcl9KQUJreVFLZXdXS0hwemFXYjc3b2hWWDRWNVV6TnFqZ3ZfUHQ5emVvRHM0NA?oc=5",
-   "date": "Fri, 18 Dec 2026 15:05:00 GMT",
-   "vu_le": "2026-12-18T19:40:42.859630+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "RTX Stock Quote Price and Forecast - CNN",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qYy10Nng1S2UtUjRaNm1tRUpidHBYZG1JMGZ5ckxwdHZudGVVb0JFaGVTSGRHbzgzQTE0WG9uTEV0S1FwTDZTalhCVVd1bDA?oc=5",
-   "date": "Fri, 18 Dec 2026 11:23:31 GMT",
-   "vu_le": "2026-12-18T19:40:42.859630+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "A Congressman Who Oversees the Military Dumped All His SpaceX Stock - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSkktd01KeFdlVmY4SU9CLWlTWU91UFAyYm1IY3VIeFFOUWZDVFNkMVFwYTM2RWRyWGMzUlJscG9hcnZPZFJpS2xwb1lVd1dPbGJld2pjLWZ0T2ZIRkNpMFEwZEpQbHVCOU9admNWRm9zcm05bXVlcFk4WGpLSUlGdE5KY3BIejdsWG1HM3VrWmlVQWV5Njg2UmtlcmRBSDA2RUhrd29IQUVXLWM2YmJsdg?oc=5",
-   "date": "Fri, 18 Dec 2026 14:52:00 GMT",
-   "vu_le": "2026-12-18T19:40:42.859630+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "RTX, GM Shares Edge Higher As Raytheon Taps GM Defense To Manufacture Tomahawk Missile Components - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeWhOYUZyVy1uS3RmeEViT0NVWEpiUFVxd1dFRHhWdnEzZGFNN0VmS1Y4R1ptLU5SdUQxS2hlS1JYTXl3Njk5OC1fejlSd0toQnlOSm5oQ3dOeHA3MW1yVVZGTmE5Wk5qWC0tWmFuNVNUNXREbTVfM3BRQlJyOHNNU2xQZHdtZkUzbTV1bnV2bUxaSFZMbUI2TE01QkM3Z2Z4MXUwSDc4eG9jRENqc2dJbUg0MzlPY0E0NWdBSThpcVl0WlFWTVB5MGFKOUpiNE1rbWVmeHFhZTNuMzhpZDcxTktlbW5oem9IRmY3X2N5MFphQQ?oc=5",
-   "date": "Fri, 18 Dec 2026 16:00:33 GMT",
-   "vu_le": "2026-12-18T19:40:42.859630+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2R3dF94X0h0QzZaSmlHRnRJUC1BN0ExOUZVc3R4Q29ISG1XakJWLS03TERfRm9GekFYWFBEX2pvc1YyQXFnY21DLXg1aHB2RWl4ZlBvVWhBMjh0cnd2UWJMRGstdzQzdWRrQkNtMGkwVDc1Nk1peWcwZW0xWmRmbzFaaEZ5aUluYnNIMVg5ajZzNXfSAZgBQVVfeXFMTV9DOElTRTlfRFBYSFVhc1FSMW9wenpmeUNtZEM4TUlEX0FYNTMtZi1UZTBGT21TRVhIbmJmSFdRbzN4UHVLQjN3N25MNXc0THh6SzJ2SDZfU3VqRE5HOVZOQWtqdW9iQlNrc1A0ejdfdVVaYk5iRDRXazJ2UmVTNnpVREVDZE9oSG1FaFZiQzBWWlRvZXVDSkU?oc=5",
-   "date": "Thu, 17 Dec 2026 21:40:31 GMT",
-   "vu_le": "2026-12-18T19:40:42.859630+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "After Anthropic’s IPO, Co-Founder Tom Brown and Michelle Valentine Pledge Shares to Nearly 20 Million Children - Observer",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcS02OE5wb2Z5R0xlWmFvbm9LQ3J6dHRGU3I4aFV1bVlZUmhPaU9lcERHMjJQOXlKbi1OM0RoSk9GeVBnRGxFejRXUTA4enYtNi1Pcnd0WDVjVHBDS0RDcXBSc2xwc2JoRG9BMzVLM214TWtzbmNHVDhHQ1MxNl9GOElHc1g5U3pCYzRXekcwdlhUZjd0M3l2c0h2dGhxdjBFRnYxQnQ0b3JvRW5MTVZDeFQ5QWc4RzVKNzBkT3NQLUgxNzVMU2hBWEJ6MERkVS1BU3VCYg?oc=5",
-   "date": "Fri, 18 Dec 2026 18:49:43 GMT",
-   "vu_le": "2026-12-18T19:30:38.932657+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Anthropic Stock Is Up Again - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81VnZqbWwwYjg4SFQ3TThkYkRIbDhLZlg4Q2YyeHB5bzFlZGU2bmFPaFc0UEdrWTRqNDVtdjFFdGNXRVo5Yjg1X0VueDFnWnh3Y2ctdjVPS1pQcHFTSzFpNTJxOHNZSlpsQUxhTWNrUzM5dXBqQzZIeW9QM0RWU2s?oc=5",
-   "date": "Fri, 18 Dec 2026 19:17:02 GMT",
-   "vu_le": "2026-12-18T19:30:38.932657+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic publie des pistes de découvertes en biologie, offre 100 millions de dollars pour les tester - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPdE5OcEFIZHFYVU1CV2tuTXJ2LWluVDdfMXlwZjBIVjY5cUk0anIyRE9GQjZkbEhmMW42Y0NOc28xd3VWNjhXU1JTeF9vbHlGSFpXbTlZSlNBYkNuQWdjOXJfc1dPczBzOFZVTi16akJnZ05WSUpEY0RxMzE0VzJmNjRwUmotbFVNUGczYTREX3RYaURjSEZGQ2wtUG8wcDdrODZpREM3S3JzS0IzSlhzcDRhLUtScnkzT2JDaFFUSkZwYmZvZzg4aENHcGFXcGtjQVlXcjhkeXNJMklaRXNJZWdVTy1Fb1ZORC1mOHB1MXlWcG5WNFp5QXhxakxwTlRZd1UtWXpHT0o3dFVqRFpqcTZjblZfSUpuallzM2dMZUlZUnBhMHFRRENHblJobnE2aUo3T3FB?oc=5",
-   "date": "Fri, 18 Dec 2026 11:10:00 GMT",
-   "vu_le": "2026-12-18T19:30:38.932657+00:00"
   }
  ],
  "erreurs": []
