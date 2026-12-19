@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43910.46 EUR, jour 2.49 %, mois -23.53 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43933.03 EUR, jour 2.54 %, mois -23.54 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC
+- [Intelligence artificielle] The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI - WSJ
+- [Crypto] HYPE price on Dec 19, 2026 at 3pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 19, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Valorisation d’Anthropic après son entrée en Bourse - NeoTeo
 - [Rachats et fusions] Deal Dispatch: AstraZeneca Acquires Rhythm for $10.1B, Cellebrite Buys Vetric for $60M, Optimum Bankruptcy - NewsBreak: Local News & Alerts
 - [Crypto] Bitcoin and Altcoins Stage Uneasy Recovery as China Expert Claims Encryption Breakthrough - Benzinga
@@ -450,8 +454,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia
 - [Intelligence artificielle] Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.
 - [Crypto] Traders Are Shorting 51 Million Shares of BlackRock's Bitcoin ETF. What's Driving the Selling? - 24/7 Wall St.
-- [Anthropic (FR)] S&P 500 - Les actions à suivre vendredi: Micron, Anthropic, Qualcomm, Nvidia, Sandisk, Novo Nordisk, Nike - ABC Bourse
-- [Bourse de Paris et Europe] CAC40 : Stellantis décroche, Aubay bondit de 41 % sur la semaine - Le Revenu
-- [Bourse de Paris et Europe] Bourse : elles sont toutes dans le vert, sauf… Paris - Le Revenu
-- [Banques centrales et taux] La Fed de New York signale des taux plus élevés, l’IA alimentant l’inflation - Investing.com France
-- [Rachats et fusions] Shalimar 
+- [Anthropic (FR)] S&P 500 - Les actions à suivre vendredi: Micron, Anthropic, Qualcomm, Nvidia, Sandisk, Novo

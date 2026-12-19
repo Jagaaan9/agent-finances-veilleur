@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T19:00:49.363017+00:00",
+ "mis_a_jour": "2026-12-19T19:10:41.143601+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43910.46,
+   "prix": 43933.03,
    "devise": "EUR",
-   "jour_pct": 2.49,
-   "mois_pct": -23.53,
-   "volume": 81.40185056,
+   "jour_pct": 2.54,
+   "mois_pct": -23.54,
+   "volume": 81.53327222,
    "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,34 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5",
+   "date": "Sat, 19 Dec 2026 18:19:58 GMT",
+   "vu_le": "2026-12-19T19:10:41.143601+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSUN5NHlKdlFhT3RaeDFhbFp0MXpBOXo4ZEF6ZUh6NjVTYzUybkt3ZTY5aDljc085eUE0M2d1em8yUnlqWTgyYjFFSWYyQW96MHNHZlVlQ1RsUWc2cHZHcFFOeHVFbzhMTXVrcDZmNE9VZ3RZLUU0cnJ0elRTWjVEN0ZwZWd4UTdxWHhTS1RTa1RSNnlIQlZzdjl1ZXJpVHp2R0xGNUN3S2tYSW5wbTRHN2h4MUxBbjZseXZhNGlmLXJxUTB1OGhzNkFn?oc=5",
+   "date": "Sat, 19 Dec 2026 17:24:06 GMT",
+   "vu_le": "2026-12-19T19:10:41.143601+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 19, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXNXdFlSODBJNHBPVlQ3SE1aQ0FZUTA4andaU19NUmdQYldnbzVxS0dMMFdWUmdyZGdYZUdvZl84Rmhlb2xaN3pFVmtOTWFuVFU0RXk5bm5VSXlLeXYxQjkwdGVqYWxBMVFKanZ2NENNbFotQjZ2Tk9UWVdVaXo0WFJJVktmaks1VEZzQnloejJTQ28zWFJ4RGJLWVdoQlVvMWNhcWMwdzVTM3ZYam1j?oc=5",
+   "date": "Sat, 19 Dec 2026 19:07:38 GMT",
+   "vu_le": "2026-12-19T19:10:41.143601+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 19, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDVlRllUMUtkS0xpUTNKMGExdTlpMWRqak84aFR4ajJiWlI1SWcxcUczOWR2bndqVmE2R0N1WDZSeDM2T0h0ejVPeVQ2bVV1Zmk1Ty16VUFDcnBtdTJwLXU1Vm5SWW9CdTNPRUVRaVR0bHJPeENyaG5adFVTdWlCMUhUMXdsc3plU3RyZlZGWWdYcGtXTFdYX0huWjlyODBUNUhhaFJPMDJJcHYxWXc?oc=5",
+   "date": "Sat, 19 Dec 2026 18:03:31 GMT",
+   "vu_le": "2026-12-19T19:10:41.143601+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Valorisation d’Anthropic après son entrée en Bourse - NeoTeo",
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXA1YnFTbmhrRVNoVkJNcTh2OTRMUjBVN2Q1ZjkzMVk4WXFRc29GMlVHZVpndW11aEg5dWpBd3ZtUDZoXzFtbk1sckdvLWd2YnZ3bmpuR1VGeGZxSzI3eFRpdFc3ZWtaNml0bTRFbXcxXy1JUlR6aUVpdkpBOEYtbU5YalFKdTBBZU1tVENDWmFQVjg2VUMwaFF5WGQ1aVQzR3ZLY3dYX3ZDa21GRlFlVmpNQzZ4TzRH?oc=5",
@@ -6538,38 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3Jjck0tYnpJYV82aXUxWVl3ZVdTeTViblNfam9GcjFhS2kzX1V2NHU2WXJEdnNRcVc0UjlaVFEzaVBFQXVOdDByTFpGZEVQbVNFNUNZaHF2M0hmNVU4bHBKbkYyc3B1M1lZVkVhWXBkbTZlVjg4Vk9aLXo4ZzdpYlZNVmQyVE9NMXU2LUxUSFBWYWlwOUN0TV95UldIZw?oc=5",
    "date": "Fri, 18 Dec 2026 23:29:38 GMT",
    "vu_le": "2026-12-19T04:50:41.248234+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Charter Hall’s Bargain-Hunting REIT Lists on ASX After Missing IPO Target by 29% - Mingtiandi",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbEJpU1hkM1NWQzRGWTA1dVZKZEtmSkRFTzhNM2VabTVHSlE4Nmthd0pCRW5tMFFnejMyZzkzM0FZTElxX1FMbUFZYUtYaTBpWEsxZ0VsX0VBcXpOMm5jTWE1Zng5Q1RPZngxcmdhaUtQMzFGc01FOXpxam9VQnpRb0d6V0VNUnZsOFh0XzJiZE1zZ2pOY196THNjMnk2NTAtQ0VobUVybldEeHQ0cVprTkRmSHFGem9TaEd4bnZlNEl3ajNF?oc=5",
-   "date": "Fri, 18 Dec 2026 11:21:19 GMT",
-   "vu_le": "2026-12-19T04:50:41.248234+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Oyo parent Prism closes 13% higher on stock market debut - PRESS Insider",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0Z4bTR2c1JTcWFvdklFX0paSE9rZURRZUZrVkhTelRzbzNXUmNVQVBQTndGSWR0OENBQXZKZGQ2a2cyd0VmMHphcFdUcUlEdmo0Y3QwWGctNHhDR0JYb3lGSVlfNkJENXhqNVp0bEdIakplSndiaDdnWl9RZFRzeG1WV1FzRFJCZURseXI4Z1FMNkJk?oc=5",
-   "date": "Fri, 18 Dec 2026 15:30:00 GMT",
-   "vu_le": "2026-12-19T04:50:41.248234+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic renforce les garde-fous de Claude et bloque la recherche sur le pré-entraînement - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNLWxPWjYwUjNocllPQkdZSEgyWVItaXNUM0dyUHlGNWVZZEkxbGZVS3p3VzlpQ0NBVnU0YkxKODlLcUsxVjE4X3NnQ3QzZUExYTZNa3daTW5naXNZZ0p4NnJiWlZMV2FyR1RISmlXY1Z2dDhadmlKUFBBQmZZbjlRYktralN4ZnJ0X2ZBb3FwcDl5RnlJVGpWRXVNRHo4STZXSVhLd2NxMFJSTnc0NWFmNU1aa3ZjY1JTOGhtbzY0Umt0TzZHNExfeEo3ekRuMWtpU2Y3YmpQaWlSdUFTMDcyRmI3dThka0tDUEQ4?oc=5",
-   "date": "Sat, 19 Dec 2026 01:59:36 GMT",
-   "vu_le": "2026-12-19T04:40:41.273888+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Price Breaks Above $47,000 as Crypto Market Recovers - Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PVk82cW1aeTBZa1BYR2ExanZRVk9iNWpnOF94MzVJazNCeVRfclUwa1dKYWg5bllUOU0xM2tYVExKVFlTM1NtdW10aFhBNzBJd0tLcUptQXM?oc=5",
-   "date": "Sat, 19 Dec 2026 04:32:51 GMT",
-   "vu_le": "2026-12-19T04:40:41.273888+00:00"
   }
  ],
- "erreurs": [
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
