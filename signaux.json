@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T13:50:40.101544+00:00",
+ "mis_a_jour": "2026-12-19T14:00:38.644334+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44306.54,
+   "prix": 44327.39,
    "devise": "EUR",
-   "jour_pct": 3.41,
-   "mois_pct": -22.84,
-   "volume": 58.64243242,
-   "volume_relatif": 0.23,
+   "jour_pct": 3.46,
+   "mois_pct": -22.81,
+   "volume": 60.83025422,
+   "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3519,6 +3505,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed envisage de nouvelles hausses de taux en 2027 contre l'inflation - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcC1tbldHLUkxMGdvVDNHb2FHZ19YTzN0bTNfR0JWT1ozczdQZUxkUjdVSXJXQVlHb2RRQ1JCMnFWX0RKc3dRWFc2U3FtRHQ1cC1zUllLNEpfZU9xU3ptcDI0blNlLXMzVGlZZlNsUUdVYl9na25IU2gzTTV2NnZUNHRpcHlMcUpDc3VZUmxVY1JxbERXNkRaTENKOXBZNGZheHR1V2lGNncxRDQ?oc=5",
+   "date": "Fri, 18 Dec 2026 23:56:26 GMT",
+   "vu_le": "2026-12-19T14:00:38.644334+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Hausse des taux de la BCE : votre prêt à taux fixe est protégé, mais ces 2 formules risquent de gonfler vos mensualités - Bourse Inside",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNenRrVVpscjRBVjVzWlc2LU8xeGl4NHFCLVhzX2NBSlVSTlVnY2l6RjBHdWs2cXdtS25wNHVwRnJPdi1qbGhGUFlfM2V3MGRsTmtLb3lYWDJEcTdIVkw5bTlLa1drcy1wSHpBaE1wNE9KUlJ5NkdRUHZCSVNJcVhvV2V2b214Y0xDdkFPaXJDSEpQNndseHQxbng1Vl9hVDNmNWhoODNHOTROdnFjT0Zjdm1sWVNsbGt3T3RQc21tZmhXQlpJQWN5TDl4TGdmU1YxNC1hUHZVWG5PRTRQakFLZ040R2U?oc=5",
+   "date": "Fri, 18 Dec 2026 20:09:48 GMT",
+   "vu_le": "2026-12-19T14:00:38.644334+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Dubai Islamic Bank shareholders approve proposed acquisition of Emirates Islamic Bank - Gulf News",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaXRXQ2lKdG9NZktTeTMyalpKNnQ1QVVUTDdVZGZodEJHSzkwMU1QUmwya29LLURmc2tSM3NUSFBWY2RNOWZSeVJlM3pYSERlXzJsU0NQY2ZvSkJSMU5MNEMyZGJ0UTFSTlRjT3NuUkRLMlF5Y01HdDJ6eDB4RjZJRzMydU1vVVFFd3VnelVlbmplVnpVc0llQjFibkFDeEVYMUl2c0ZTT0QyTE9OXzUybndDbHlndmpYVDJFTmVGMzhWME9fYlFWbDNxdVVWRUIz0gHjAUFVX3lxTFBkaXhjNG5zbHVjdERSdFRLWEx6NFVwQjUwTFFNcFNkMVFqMm9jbjRTOXBuOUpyUUNwMlRhRVlKaEpmMGNQdHk1UXhhU2RFb3N4ZXlnZE5FTDdMU2ZwUnNsZHRRMzY0UzVQWFdRUGRESEVIQ3VscjljTW5vSHVkNmZRTFp1RnRpZmNhRm40aElsZDZfT2VRYlF5ZFNnTFZQTmxNU3N6T2hQdTd0WTliTl9LYk1FV0pUZUhXNHlRbjk5c3pyeWZSc0UzOG13R2Y2ZDZDc0lmUnNiM1hudmpDb2gzdUJj?oc=5",
+   "date": "Sat, 19 Dec 2026 13:34:27 GMT",
+   "vu_le": "2026-12-19T14:00:38.644334+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Jim Cramer says SpaceX shareholders dodged bullet in Tesla merger end - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHJOVDRQbFFzVjVmR2VWMkZ2OVdMUzVCMm5WUmlGcUN3c2t5a1QyQ3RVNEs5OWZibXZHVzlSVWFiVzhoSnFKMHlfWVpZTDRBNWl1OFFma08wNXAtVFBVRjluN1JIT1NQLUdmQmFaVGFCTXdUQnBCYmc0emRxWXFSSXp3bDZIX2RCdXVOMjdDR2NiNWk4bzJXVTJ4YTc5S3ZLVG8yQ0twTEt5OHZKS0h6ZEd6dGZSeVN1ckJF?oc=5",
+   "date": "Sat, 19 Dec 2026 01:05:45 GMT",
+   "vu_le": "2026-12-19T14:00:38.644334+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Opinion: “CapEx Comes In Right Now” From a $1.4 Trillion Forecast, per Dan Nathan. Micron Owners Should Hope He’s Wrong - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTThUZlgwczlHZldaMk5nTXBjX2hpa3dJTGhYSUJhZlFPMTUxbmVGLWdpeGlNWmptc2JyaVdEbnhmTkFFbUdZYWF0dEVJRnZZZExlcEZEZlF2bUxoUGVuaTFWa0t4akI5RmVhS0EwbnhPS09MQ0NqVi03ekgwTHFtX2RCbU8ybUI0VnNxUFgwbVdzZ3N2OFhVeE5MeGVTZEUtRmVtV1FuUW5IYVRKYkFJb3p0Sm1TLU9PcjZGdTFiRXJ0UUpnM0lQckx1S2xQOGVuUU96SXJ3VEs?oc=5",
+   "date": "Fri, 18 Dec 2026 15:02:01 GMT",
+   "vu_le": "2026-12-19T14:00:38.644334+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Why Ethereum price is rebounding despite extreme fear in the crypto market - Cryptonews.net",
+   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OWXR5QTVVT2w1bk5PblgwcGQwNHpuYkR4REV4ajBFRzI0RXJ4MFpyOGk1dzhMVG9RUnJ2N2p3V3I2WWZfUWI4bDZMbXFHdVl2Vm9QWjkzemNPZw?oc=5",
+   "date": "Sat, 19 Dec 2026 12:43:25 GMT",
+   "vu_le": "2026-12-19T14:00:38.644334+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock - Investor's Business Daily",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbXhMS1dLVTAwXzEzWlVsMHRZYmZNTHBodGFsbzB6ejRaWVdVSFhiZVQ3Z0NvbDVyVk1iQzMwMXFub09lOHJkWnZ4andLNS1MVmNJVVRidmk0bzhQTDR1eUlhYnJVdzg2TlJTRFhLMkM5R1NCZGFGTzlJN0cwMng3MENxaXRIVTZrTHNNLTF0OW1fZld1VHE4a3cwRktPTEI3T0VBQ2FtY1V5SUpYWjlkSUxwdGtjZw?oc=5",
    "date": "Fri, 18 Dec 2026 16:09:36 GMT",
    "vu_le": "2026-12-18T20:50:39.452269+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India's trade agreements with Canada, US, EU to open new markets for traders: CAIT - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQnlQTWJSSUlMNFJHcDEtSk1qci1RYkQ0ZVZyc0FTbEFBeGstQzNuUlFzaTJrLUZQc243SkdOZUhrQzVRcm5RS2JLRWZzSUhEaWhWMFdGTnM2TEo4Ym5EUnNzVXlEQ0JjeWNEYVRVSWdjTWdVQW5tTDR2X090ZHJzRXdTMlZETVlhTEFHRUZUczM3MDBuUmhuRnB0aFVQWjRMempnT3UyTWJhczFfdjNjV0s3blA1V0o1aG9Ua2w1ZXJSMWxDaVpyLTQtQXBQVlU5UC13SDJHa9IB1wFBVV95cUxOQnlQTWJSSUlMNFJHcDEtSk1qci1RYkQ0ZVZyc0FTbEFBeGstQzNuUlFzaTJrLUZQc243SkdOZUhrQzVRcm5RS2JLRWZzSUhEaWhWMFdGTnM2TEo4Ym5EUnNzVXlEQ0JjeWNEYVRVSWdjTWdVQW5tTDR2X090ZHJzRXdTMlZETVlhTEFHRUZUczM3MDBuUmhuRnB0aFVQWjRMempnT3UyTWJhczFfdjNjV0s3blA1V0o1aG9Ua2w1ZXJSMWxDaVpyLTQtQXBQVlU5UC13SDJHaw?oc=5",
-   "date": "Fri, 18 Dec 2026 20:30:43 GMT",
-   "vu_le": "2026-12-18T20:40:40.379500+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Anthropic’s Furious Stock Rally Is Outrunning Wall Street’s Bulls - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BN25pbmxfSjVPU1otVVZzUUlJbWV5QkVmVlRsbFVJZUpueUs1b0NBODdMSm82TFJ2bVBiX19zbUNXUl9WTWRuVlA0ZUpGVXY4Y25TMnZOUF9VREZQN29NWkQwSXRQcEUtNGZUN3Y1VVliZjZQM01QdHhabGlTZw?oc=5",
-   "date": "Fri, 18 Dec 2026 20:21:32 GMT",
-   "vu_le": "2026-12-18T20:30:50.497095+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks rally toward the finish of their best 3-day stretch since two Aprils ago - Durango Herald",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZE5udzdEeWtXbVRKLXphTDhudTRPWFhPTE9yQ3BFRWxYaUE1QkFTNDRfV2tEV1lpdERLSTZLbkhjTk5wSHN4dENOQWFCSFZCZDI0b20yMmJPdTdfMmJ4Zy1haVd6blBjdkNfdjNDVHU3YXhHVUJmUnlWcFFaT09WbTlUNmkyRkp3Z3MyZnlKRWtZdjB6ZDFQTTZ4dEFXRTFmNS1UYUEtaWhpZw?oc=5",
-   "date": "Fri, 18 Dec 2026 20:17:00 GMT",
-   "vu_le": "2026-12-18T20:30:50.497095+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "South Florida bank plans first acquisition in 26-year history, with job cuts expected - The Business Journals",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZ3NqaVYtcEN3eHZMR1R4bFl1NjZZWDdBVVpxektHclppYXdaWng1VGhwYmJVVTY3dnZ1bENGQnc2OTZhY3IwM0hLbmdGVGZPRkRXRFczb1ZtU3dyXzdHQndnMXpYOGZENGhTY2tzbWFFdnRJM05XZS1uaXRodXZPRXpWRWw5OUNLMXhMaktVRWJnSmctNFlBNlFqVXA3bUwzOGtDRHhMR2I4SUZ2a2pR?oc=5",
-   "date": "Fri, 18 Dec 2026 18:08:00 GMT",
-   "vu_le": "2026-12-18T20:30:50.497095+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Stronger Operating Results and AI/Foundry Optimism Spark Intel (INTC) Share Rebound - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDVmOVFyazlsQTVPMVJZYzZxejhtWm5jd1o0NzMtNTZTb1kzR0tySnhXRUUtSDluRkV2bjRhR1pDcHJpZmhqNThkc2lucGgyRUJfZDdrWDk4U2dEWmpHa1RFWll0X3JOSmJUN0VKVmxSWWRNMnVuOGhRYmZBc0FLWkZ5aGswNTRKcENONGJxNA?oc=5",
-   "date": "Fri, 18 Dec 2026 14:08:38 GMT",
-   "vu_le": "2026-12-18T20:30:50.497095+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes ouvrent prudemment - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOejlGWG9JNnkwRURRRk5qbHRxQ24xOHdkaVExWU1BTTZES29KTHZNNTN5UWF4R3FXM2lWNWJEWnlxRkNCSUxQa0lTV3UtVHFoWEF5M2RLZzVzZTBTczBvNTZHdUZWalh5bWxiZ0ZXbHgtVGJYWDJ4b1BDdTY4cThOajFhdXI1UEl4UlJrRkM1Q3p6SDlLRW1TSkNTc0xGa1VsQVJWdl80Z3pub2tibTA4MmhyeHdlNnJvV05OVTFqejZuRVg5aEcyOS1nYUxhUTFWZVlUaXgwZWM?oc=5",
-   "date": "Fri, 18 Dec 2026 13:01:00 GMT",
-   "vu_le": "2026-12-18T20:20:40.277119+00:00"
   }
  ],
  "erreurs": []
