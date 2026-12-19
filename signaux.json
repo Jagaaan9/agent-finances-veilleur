@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T01:44:06.016972+00:00",
+ "mis_a_jour": "2026-12-19T01:50:45.189993+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44209.55,
+   "prix": 43997.75,
    "devise": "EUR",
-   "jour_pct": 3.19,
-   "mois_pct": -23.01,
-   "volume": 23.22600774,
+   "jour_pct": 2.69,
+   "mois_pct": -23.38,
+   "volume": 23.61919134,
    "volume_relatif": 0.09,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,20 @@
  },
  "actualites": [
   {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Empowering Investor Success - Morningstar",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVljcEtfSnFNZmJlNkZBdlF5NXIzOWdmRzc2WHZNalA1VlJENDFoVXR4UzRiX1JYSjlkMmk4d2ZXeHlQNnI3eWl6QjhaU05paWExUEEyNTEzaTM2bXJ3ZmtvZTZGdm1TYXZodkNaNjNaUFRCUEZEVGZjc21jZFRSU0dpekNualR2bDVKUHQzcU1KdmJwUTQ2aXN3c0c?oc=5",
+   "date": "Fri, 18 Dec 2026 21:09:01 GMT",
+   "vu_le": "2026-12-19T01:50:45.189993+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Red Cat Holdings, Inc. (RCAT) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52eGFtMXlNWWZjcTN1ckQyTUNGT3JZNVdWTE1JdXFwVkpHMTd2T3FNZ19RZFRiZTI0Y1pEd1gzWHd2RFF3Z0JZamdSdzdpYnRtMFM5R0dpbHRvN2NONnl2bDBn?oc=5",
+   "date": "Fri, 18 Dec 2026 03:19:14 GMT",
+   "vu_le": "2026-12-19T01:50:45.189993+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "VINCI Cours Action DG, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oX1NuMnp3Q1Ezd2xRVlIzdFlYNm1xSS1JYVB4YWhHSlBKSUpGZ0stcTF3MEhfWnpVTW52TjhLSlpfYWsxRVdIUzFZSlFIa2Jz?oc=5",
@@ -6551,20 +6565,6 @@
    "titre": "Rocket Lab Iridium Acquisition Closes Early: Shareholders Get Package 10% Below $54 Offer Price - Tech Times",
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQN0p1dGludHFfdG1IUUItY0FFT1FQUC1IQ0tHb1ZMbWxOYkt5ckYzY182WF9BckhGUnJDblhBZ2RmTGdrRmRxYy1mZ2hLeHNlendDTndQU0tmWmdrNk5XY3F4eGs2S1RrdXAwaVpWbWlaYU9BZlJYSEwwQ3FHSmxBSXVwX1REYWRBODJSSHlGdlM4ZWVOMzd4RFUwNmJSSjU1SGtvSmlwdHIyOWoxaVhVcERJQ0pqa1ZsVVZVaHptcEVLTVlpeXZmcDRqTXl6VTRtb3lLZGV3OVJ2c2ttV1gxNA?oc=5",
    "date": "Fri, 18 Dec 2026 13:53:39 GMT",
-   "vu_le": "2026-12-18T14:10:40.063124+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "TCG Labs Soleil Enters Agreement for GSK to Acquire Clement Therapeutics - PharmExec.com",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2dUd0pObHZOV1ptaGlDem0wQzlSc1ptTVFURDNndlVyVDkzenVieWNvajJNdGpybVVpWTl3SkNXMXBuTXEtRWlNYVRoSG5GWUJXWFNXNkcxT2k4cEFfSFMzZXBwMkZzM2xxd0tSZEhvdjlxT2tLcVozSjJaZy1GSkxnSFlRQ0ppbTB4X2w3YjNNSnc?oc=5",
-   "date": "Thu, 17 Dec 2026 14:37:32 GMT",
-   "vu_le": "2026-12-18T14:10:40.063124+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "AppLovin's $1.5 Billion Bet on Criteo Could Reshape Its Advertising Business - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTGp5NVNQcWpmeXBKY05LQlhVeFVNNDNhaXVETmQ2cWRzZ3BGRGRVY2Q3SDY3UFd1eDJJNEprRnJrUWk2VzJ3QWttY3JCRTdWUVNWeldaSWxCQ1FGQXRscUpubmZseVZjbzVSdUlsa3ZSUTUtUkF0b2V0cVVaMEg1SXRuSWpxa2YtcXppQzhKMUVocEZrM0ZrelhZZC1kMzA5QVQ1X1JJVDhDcURIOXBTdmlOWXBTNVREX1piU3RVOTJMVndpR0E0MWQ3Q0ljdHVJU1E?oc=5",
-   "date": "Fri, 18 Dec 2026 12:35:00 GMT",
    "vu_le": "2026-12-18T14:10:40.063124+00:00"
   }
  ],
