@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T20:20:38.923977+00:00",
+ "mis_a_jour": "2026-12-19T20:30:38.442632+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43959.66,
+   "prix": 44024.91,
    "devise": "EUR",
-   "jour_pct": 2.61,
-   "mois_pct": -23.45,
-   "volume": 83.79074129,
+   "jour_pct": 2.76,
+   "mois_pct": -23.33,
+   "volume": 83.84974177,
    "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3519,20 +3533,6 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "How much is Dario Amodei worth now? About $36.8 billion after Anthropic's record close - Nacionale",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZzQzdWt5cXlkcy05MU1Pa1U5T2F5N0VFRmwzUWN6bTk2WFRvek91X01tSmdSZ3pnNDZiYUxDRzZzY1ZQQ1EyZXRkcG1JSGRKWC16d0pMbDZ3U3ltUWkwbHBBZUJKRkJod3NwN0JCYy0ta3pWb3J5NHg2QzRtU3h4R21hYmxGZFJmUC1vMENqWnRfblVFT3NSWUhLVzhjT29Oc01HQmJkSEJLUms5bmZiOVljMXA?oc=5",
+   "date": "Sat, 19 Dec 2026 02:52:00 GMT",
+   "vu_le": "2026-12-19T20:30:38.442632+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Ce que 25 ans chez Euronext lui ont appris sur l'investissement : le Cash Story d'Anne Gaignard - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPblhQaXZNazhDaFhaZEpndHVndVZPYk92cEJiN2dqSURUOFdGVkNxMVZ2UnREZzJQQ2F3TGdVRnpiMUE0ZUVscWVlLXdvZjlGY01mLUFoaFBkMWY4NjdMbEFEaXlQZXpvOVhSenVqV3ZsWHBSVDdxd0xXR3A4Vl9WQURLVlNoRk5oMmdNVk5pTHplV1pFd0xfcFhCZXFWVFp4NFdfUzlNVEdRdmtmQnBTeGhRdGNFdi1RTUd2aU03OHZWd1FLUXYtUXZ6RFVmR2lpaDVPT2F2MlRvRFJoYU8zb25hclhtdEpCLWUweS1keE5DWXdzR29HT3NyRm8yb0JaVVRrdmRNck1udElLWGJoRThoSkNUOHdrWHRmUFJnYU5vVXBhT1ZhZDh4c0Q?oc=5",
+   "date": "Sat, 19 Dec 2026 11:08:00 GMT",
+   "vu_le": "2026-12-19T20:30:38.442632+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Cette semaine à Wall Street : le Nasdaq bondit de 5,5%, Nvidia et les valeurs de l'IA rebondissent - Le Revenu",
@@ -6551,20 +6565,6 @@
    "titre": "Anthropic mobilise 100 M$ pour faire tester ses découvertes scientifiques par des chercheurs - Hespress Français - Actualités du Maroc",
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZ2FHNDcwQkdhOWc5d2NNMlhyR0l2UHJ6VnVMSjcteWFJNDFLeUZNRFkwalhFcVFmbENybEJpeTJFMTNxU2M2Ymd5UUJISTc2Zi1KQXZsenhfUHRWeDQ2Zk9BeUJhMm4tMWNRaGhHTDlmMjZHQjdDSGhuYVJzcmR6YlJ2RTZjLXY3cWFGYmt0Rl9fcXFLWGk2bFp1SFpVOUdLM2RyQW04enRkbTgtbjRyekxEWXBwTEVLX3pyd1k4TzJxZ1h6bmc?oc=5",
    "date": "Sat, 19 Dec 2026 03:22:00 GMT",
-   "vu_le": "2026-12-19T06:50:39.474978+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Micron warning stalls chip rally as Wall Street opens flat - qz.com",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ0JJQTBsakZoWDRQRG5Ebzd0MHV1Z2ZRRXlseHY1cDQtUVNxUWhXVkdKWWdvYTBqWmhjY1plOEtDdzdzaXI1S3pIeV9ldWRfV1dwWW1HbDQ1N1lfdGVBRFdWVFBSNVVBZTJXbGZqQUxzeTNaNFlhZlczSThNVW1UaTJYa3ZCT2prTERBMkFoYzJKZUhUV2IzcTZzcmpWUDVOMlU0X0FYRnQxWkthRmV5VnFISDNQcGxHOUlaeUVEOUp6dE9kRDdFcFVkcw?oc=5",
-   "date": "Sat, 19 Dec 2026 06:43:40 GMT",
-   "vu_le": "2026-12-19T06:50:39.474978+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "ETMarkets Smart Talk| NRIs can tap India's corporate bonds for 8-9% yields, but currency risk remains key: - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTkgxQm0zUjZBU2V1YUhGNzFiY2NfV0VnQ2x3WTJQVkdiTk5nMEpxUEV5SUNudjBMdWt0VnhaNEpncjlMNTNpX0xYcHRkMkdVdUVHYVJROTZOQUtOakdadXllMGZNYkdGR3ZmWDgxZXBpc2R4RFFTZUlOdGpmZG92YWtYNGk3Y083ZURnSTNXNmdmaVM0Vlp3eHJtWGpQSDFuOHBobURUYmQ3LUpZRkpJNWRDOGd1XzA5S2RuWThvUGt6XzZFbGNsa0xJYU9NZWlLWTJMTmJKMHA5alVfRU81STZubzE4dWk5dkRXWU1PSnZkU3Ruckx4bXhQZzRuV2lsLWo1TmFUejZXRktmTnJvbGZGai1ldnhtNkHSAZ8CQVVfeXFMUHhxNm9RdVJxLW5xQk1EOXN4d2ZsTGtBU1VnX2JzQV9PM0ZyamxHUkVrZFJzZk00R2kwQ1k4Z2xwYkpOQjhEdDQ3ZzdRNXBQeDJab296bkpDVEVZRFc0M2I2WDcya1FCc3JNZWZDTHFjM3B3NHl3dVpHbVNYYU1FdG1IME5DaFlsV0YycWN3VzdENHVrbThUYkhaLUlMZERjZ09hNTJJTzVrVGlDc1RMVnFfb3c0N09iZ2hSQnBpUVlseVZRZUtvZ0paS3lPTWhjYmNUSFdpX3NmTTlKU09uYjVuRU9WZGtrRU1WNUtQNW45alVHZ1RiWmc0V2h3Y3dEYU9yUmpNRDJ5N0hXNEJJS05pUE5FdVhMWUc3S3VTcTA?oc=5",
-   "date": "Sat, 19 Dec 2026 06:37:37 GMT",
    "vu_le": "2026-12-19T06:50:39.474978+00:00"
   }
  ],
