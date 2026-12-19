@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44187.06 EUR, jour 3.14 %, mois -23.05 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44082.77 EUR, jour 2.89 %, mois -23.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Chinese tech company DJI's India arm announces price revision for select products: Here's why - Livemint
+- [Chine et Asie] Micron Forecast Weighs on Nasdaq 100 Futures After Rally - Limapagi
+- [Rachats et fusions] Judge Allows Sachem Capital, IRG Merger To Proceed - Bisnow
+- [Crypto] Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy? - TradingView
+- [Crypto] XRP price at Dec 19, 2026 at 2am EST Crypto Prediction Market - Robinhood
 - [Pays émergents] Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times
 - [Anthropic (FR)] L’action Anthropic bondit de 12,78 % avant son entrée au Nasdaq-100 - Mediaterranee
 - [Chine et Asie] China stocks lose their lustre as AI euphoria gives way to hard reality - Bangkok Post
@@ -467,8 +472,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Rachats et fusions] Security group Verisure in talks with CVC over takeover approach - Reuters
 - [Rachats et fusions] Merger Termination Clauses, Conditions Precedent, And Breakup Fees In The Collapsed Sony And Zee Deal - Legal 500
 - [Rachats et fusions] Texas Heritage National Bank to Acquire First Capital Bank in Community Banking Deal - FF News
-- [Rachats et fusions] Power Upp Holdings Announces All-Cash Acquisition of West Texas Site to Power AI Data Centers - www.marketscreener.com
-- [Rachats et fusions] D. Boral Acquisition I Strikes $550 Million SPAC Deal to Take Advanced Materials Company 6K Public - marketscreener.com
-- [Pays émergents] Craft Emerging Market Fund acquires 3.55% stake in Pashupati Cotspin - scanx.trade
-- [Défense, énergie, matières premières] Large-Cap Segment Edges Higher as Defensive and Cyclical Stocks Diverge - MarketsMojo
-- [Intelligence
+- [Rachats et 

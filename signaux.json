@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T08:50:40.619546+00:00",
+ "mis_a_jour": "2026-12-19T09:00:40.038288+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44187.06,
+   "prix": 44082.77,
    "devise": "EUR",
-   "jour_pct": 3.14,
-   "mois_pct": -23.05,
-   "volume": 41.86325358,
+   "jour_pct": 2.89,
+   "mois_pct": -23.23,
+   "volume": 42.16212004,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,41 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese tech company DJI's India arm announces price revision for select products: Here's why - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPckoyYkQ0Z29LTFFzdXVTTUZMU0hzcTJaWUsxNGhoOF81NGItSDNxcDdxUEVDRk56cjdrTjZYdkFIbUhkMXhFUVZJQlB2NDBmaks4OTVzcjhUb3ZMNUxzZHhFWVRFRy05YUxKd0xTYjZkb0otX090QVBUbnVWSmhDYnJVd05SSHZMRTl2T2haUF94aGZzTDdLeWZHOU9tS2Z0M2pvNnNQZkNZRDBXRGd0MVU4VTJJbU5ETFdhQmtBVXFUblJOUFFkazQzemkyM2lON19kVGduUk5EeXJJczNIcklPN1hBejhFWnVWVNIB8gFBVV95cUxOWmlOS0pZdG1QUGZ4N19nMWNaN1BsYlBoZnhNTW54NWZ3NktTVkNfalhuUU9VSFVOaXFjUXgxcjlDNjYzVFNLTDhySlNmLWVOYkcxaVdwVDZWMFNPOGJobmxhRTBDY1VxTkVGOEgyT2VRWGJpS3pMTnV1alZqSG5XSk1yS2xwQnlTNmNKWmhick1wYXpJTy1yWjQ5T2pnU2pDQThENzV4ajU2VlFYVlQ3VVhHVllpckMyX0J0NUZ3WmdvLUZpVW9SOVZ2WTJjYzhsU2lyaEdIVUhxLUZqNkVxSFB2VmNwUVBlV3R5T3ZCcWZkQQ?oc=5",
+   "date": "Sat, 19 Dec 2026 04:48:43 GMT",
+   "vu_le": "2026-12-19T09:00:40.038288+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Micron Forecast Weighs on Nasdaq 100 Futures After Rally - Limapagi",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80cjVDQ0ltODltcTN4ZEVhaVA5ajRWT3cxV2FnMWNlaWptOWdQQXk1bFo5S052aVhyWkVmak16X0RRN0Q2dHNIcm16em5STjBja0RYTzRSWC0wZVVKTGk2dzFtZklzVmxI?oc=5",
+   "date": "Fri, 18 Dec 2026 09:18:40 GMT",
+   "vu_le": "2026-12-19T09:00:40.038288+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Judge Allows Sachem Capital, IRG Merger To Proceed - Bisnow",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTFRZ0hWYUdMRVctVkI2U0pJVjJyOHN3QzhEMHRqVjVISDM0NDlBS2N3SWJTXzRKdTVXbW5USHF1NXZtWGN0V1VuenQxZzZhS3MycG1SdDVvN01idVh5NFVtZk9POGZmRk9HcXZKMXp5UU9fekJ1anR0RkpQYlo3eFlaYWJlOGlCR3dJSG1ielJKaXhrQWZ0aUlvUVhXdzdhcmViTkRuV0gtQ2JuVkl3ZUxR?oc=5",
+   "date": "Fri, 18 Dec 2026 18:58:37 GMT",
+   "vu_le": "2026-12-19T09:00:40.038288+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy? - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRWpYc2pMUEhwcHVpc2o0NG9QQVdlT0NVa2xnallkeHF3cVdyaFJROTljX2hzMUxjZVpHcWNLa1FudkxOSExiRG9qdGlQWVJhX2ZrUGhFU09iSFIxa3UwQ1Jua00xVkM0Tjg0RmpxZTQ0T2M5MkMyeXN6NWdYWEhuRVN2WHJXbFlSeTUtUlBQbENmbHdGLVB1by1EM0JxZkFHNURxX3A2S3QyY2JSQlZxMVJNY0hjWlhBZ1puUFVRakZHMUoycExseXJoak4wNUl3cnpTQU5OUFp2al9hMUFIR3pMbFhDVTluUFNJLVlHQlF6cUlEMDNCWDNCV3Q?oc=5",
+   "date": "Sat, 19 Dec 2026 08:41:02 GMT",
+   "vu_le": "2026-12-19T09:00:40.038288+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 19, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNEoySUV2V0pqUk5vSlItR3UyaDhxM1huUUVlT2h6UXJ0SV9uTU41ejJMdFFrRUFET1dOMkxzN21abTY0bW5faEJGSDhxbk1FSEtKMUU0WElQNy1lUHZOYWtXREVIeEtvUk9xcklONzRRZHlzX2w3U2pIcFZ1NE04VGdmdzl2UzZGUGZYa3p1X052Zm50cFhXUkF3THdkM04yNzdySGVvcU5kcExhNFE?oc=5",
+   "date": "Sat, 19 Dec 2026 06:06:22 GMT",
+   "vu_le": "2026-12-19T09:00:40.038288+00:00"
+  },
+  {
    "sujet": "Pays émergents",
    "titre": "Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPWk8zWEp4REhnQ3VtbVRxXzNaelBrU0FrSi11OWdfTlhhRlc5blRIVlg0Uzh2bHU2LUlpbHl0anlpQktxa0o5bnVKUENjc0Q2TnoweHUySnZsckdZa2dJSktzam04b3Q1d0s3UHZjRS1DUTUyN25IM1hxX2EtNUxuZUJzdWNTckE1bmtXWWVxQzdNYWlLS1Y4V1M4TENkTE05WHhFMEJzUTVJUmVYaTk0UmhGUDNRV1QxZk9DenhkX3cyWXQ4NXEtVXRONkdYc1pFOFYybndjNTRYcWhJLTZBdmlLTVFCMDNQUl9oaGV6U2hnZnhIYlJORE1oZ2Y0RUhVbUgwRmZ4R1cyWGdZZTlCR3l3TnhQZ0tEZmk4dW1YbFJZQWRZc20tYTBnX2hncldmc1FqbFRoR3FwTXBkcWVNNg?oc=5",
@@ -6530,41 +6565,6 @@
    "titre": "TSMC’s November Revenue Surged Once Again. Is This a Signal to Buy Nvidia Stock? - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGlUWWxwQnNXckdELXhHNHZHWUFSaFVvZUIxYUp5bS1nZUNNYjBYSnNWT0s4MFFfSTJjTFRDb1ozN0tzMnZhdzZNRjlZS2R2OFNSSEY2VWgybWs2cGtFR1hvVHNneThfTFFCNlJTMGJLNmlFTHBLSFNNdU5RT2YxZUR1V0N1ODQwdzUtMlBZckNYRW1yMDZWbXpra3JVZUVjWUEyNmRkdTV2Zkk0d3VmbzVwcmFqeDNqckNBUzNn?oc=5",
    "date": "Fri, 18 Dec 2026 15:00:02 GMT",
-   "vu_le": "2026-12-18T16:50:41.500891+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "This Little-Known AI Chip Company Could Be Sitting on a Gold Mine - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2VSWmoyNURNOHhLVHZsNHphXzhRMDhrM194SV9fRWRhNXIzWnJ2bzVTQllZZVl1NkxTd1NLSzE2TGNtQ0ZUWjJuZkZxaVMwWmxqaTM3VE5scnhnQ2g2aTZ0bDBCcmRBTkVIV19XWkk3UTE1dkV3bWFPOXlsamJLS01qSFlfUUxaMF9zSFlnZ1ZjYjVEcGlqTXJ2SmUzWnNnMXFLdHozbjhNakd4TVE?oc=5",
-   "date": "Fri, 18 Dec 2026 16:17:00 GMT",
-   "vu_le": "2026-12-18T16:50:41.500891+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Rallies 12%, but Huawei Targets 2M China AI Chips - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNanpOX1JyWlkzMklFYjZBakhld0ZCWDl4TGw0QUVXOUViX1NXSmZuVDNXY2FTdUlDel9jWUlUNU1KV2w0VnNtMlMzZEU0UjQ2LWpSbkxBeGJwZ1hrNFlHZkVYOS1laEd5WlpVbTJpU0JJN2xrbXBJYnI3bjRoSmtZb2ZlT0lLeVgyN0FwUzRQeEdYZGtDeENLYVl2REI?oc=5",
-   "date": "Fri, 18 Dec 2026 14:17:19 GMT",
-   "vu_le": "2026-12-18T16:50:41.500891+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Why did BlackBerry stock fall in after-hours trading despite earnings beat? - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPVFZkOEVTYTZDX09fcHd6VVgxS3RGZk8zREFaQnEwOWpYWnliblJxWHZnSnVVbHlYNDBnSF9ZUU11TFA1dHlNZ3JJV3A0dkpMRVZvYlBKUEFRU084MWR6V0xwREJra3VzS2g4MTRTMG9LUUN4Y3RkOXhyeWtFQ2FVblgyS19TLW01d0tod1lwMGNtbnl5WU55dXJXTGl0bXBoN3hfNFQ3NGhTbGJqX0cySm84LUZ2S1R3eldyNnZWQlRXbWlxYjlsTE9pMHZjc0xLeXlmeGMwR29lWU1vSVJZLThac19lMkxaZVY3S21JOEtjRTFsVHZvRzBQbDJDbTJUMENhcnpiLXFMdWtuLUtmY1JDRUN6R0JNVUd1enk4YUhEd193?oc=5",
-   "date": "Fri, 18 Dec 2026 05:20:55 GMT",
-   "vu_le": "2026-12-18T16:50:41.500891+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Brief - Lowenstein Crypto Newsletter - December 17, 2026 - JD Supra",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HcFMyYWg4UHpJelFzYnZxYjRKcjJfcV8tU0FEcnhiVDJEMjJYMDdiMFRwclNlS1pNZUNDRUdXUWoteExJX2tKR1ZGV1ByaFlhbEpDX2xPdmFRbURUY011RmZxN21WQjZVVWFIck15TVhQRVpSYzFtbXRHWFhCdw?oc=5",
-   "date": "Fri, 18 Dec 2026 16:33:19 GMT",
-   "vu_le": "2026-12-18T16:50:41.500891+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin's Post-Quantum Upgrade Continues to Move Forward. But Is It a Case of Too Little, Too Late? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVlVMmRsc29TVWd0T0g3SlFxS0NFR3NVOUdkS2o5NkRIODYxdFpyUlpiQWpIWU1iSnFaMFlET25peTR0S05ZeEFXbzBVVmc4Zy1GVTcyTk1mcG8wU0VoU0VENUszX2NLSVJ5V0RyTHZXYjZ1czd6d2tTX3djUkF1MWZiWHIzczkzblFMMmt0M3d4aTJCTnNObTZ2TWR0VVZBZF9UR1JhUEw4ci02NjZhOE5R?oc=5",
-   "date": "Fri, 18 Dec 2026 16:35:00 GMT",
    "vu_le": "2026-12-18T16:50:41.500891+00:00"
   }
  ],
