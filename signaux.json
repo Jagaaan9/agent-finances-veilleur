@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T22:40:44.608032+00:00",
+ "mis_a_jour": "2026-12-19T22:50:39.241335+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44151.51,
+   "prix": 44201.86,
    "devise": "EUR",
-   "jour_pct": 3.05,
-   "mois_pct": -23.11,
-   "volume": 90.92991387,
+   "jour_pct": 3.17,
+   "mois_pct": -23.02,
+   "volume": 91.33363284,
    "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3519,6 +3505,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic surpasses $2 trillion, the Amodei brothers honored. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmhXOFZ6Vk8yRk90ZmtCX3JSb0lvS0JWcDNPU2o0ejdzZ1hJZ0tHQ0ZpQmE0dHg1c1NqMjNETDE4aUpUOFZjaTNtUHlwMWhHVE55NEVfZk5HZ2VoRldtRWg3a2lUSmxuOXdocFZjRWUtakpTcWFiY1JOamVLMktWVXJvNExvX0Y0b3cxOVNKMm9fNVBE?oc=5",
+   "date": "Sat, 19 Dec 2026 08:51:05 GMT",
+   "vu_le": "2026-12-19T22:50:39.241335+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500 Rebounds as Valuation Risks Cloud Wall Street Outlook - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3Y2otQU94TE1Bdk9lZXVuR1ptZXhVeTB0aXJsbGd0SS12b2VaTkhlaEZBYm9naGc2NkJON3duam5XbkRfYVNVS0EyeTAxNkthNnQxYUpYZnNIcURXcXNCR1JXRnhlMm85NjdXendWSjJTdFU?oc=5",
+   "date": "Sat, 19 Dec 2026 18:37:00 GMT",
+   "vu_le": "2026-12-19T22:50:39.241335+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le Flash Small & Mid du jour par Eric Lewin ! - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUnpDRlIwMWhFemFVU1BWQ3oxcHdzN2p4eW5sRHNOT3BYNEFxOURGZEpLdjh2TWdLUUJNdlY0Q1JuUzBuNkRlX3BkSXFQUFh4MWFqS1g5YUNPZXZpTEZyU3FWM01mVF9UMXRxUFpHbU1sQ2N3M1JkMjZjM3JraE5xSmpDSFpoc2JWZWhlWlEwaU05aWFjRkpaTFl0TDE2MV9vSDhuWDhhMHV3NndINE9QVWNqaHU1SzlhUkZtbHNFU2gyQlZVY3FxcE5xS19tVE1lVm50eFkzVi00ZUJkQlpGYlBpU24?oc=5",
+   "date": "Sat, 19 Dec 2026 20:04:00 GMT",
+   "vu_le": "2026-12-19T22:50:39.241335+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Tech's AI roller coaster rides into 2027 with chip curbs and credit risks - news.lavx.hu",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWWtzOXo5MUpDSUJPQzViRFNIb1BWOUdXOWRSQTV3U3dUZDBXMExfeFhHN3czWFdfUmV1UUl2Si00eURKNGxuSEJMMUFibWVzb2tEVzJpZ01OcDBxYjBIWUU4Y0F5bmt2RnJiVjJjczdTZmRxOEpzb09mSmRDYmYzSXBSQjZ5eWFwaUxsWUFlWjJhNWVSRktUbjVKRkY3amRESGhNdQ?oc=5",
+   "date": "Sat, 19 Dec 2026 22:15:48 GMT",
+   "vu_le": "2026-12-19T22:50:39.241335+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Trump administration blacklists Megaspeed unit, World News - AsiaOne.com",
@@ -6538,35 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdDlNeDlOVFQ0aERPME8tbk41NTJXRFZmRmtWbVFGY3h5S2xTZEJnaVZnVTNMTUg1V2R1QjdTWFNhcjNiTU5hN01IbUJWd1F6V28tdWtucWItekxJN3VIN1NNTjhEU05BdXZwVlctWTR1YjVoYUs3ZmlMYXlPSzFHVGdMVFNWbklvUW5TSEN1MUc5QTNtZWZRWEJ5R2Ffelhwd2cxVXJXTmhnUDR6?oc=5",
    "date": "Sat, 19 Dec 2026 10:00:02 GMT",
    "vu_le": "2026-12-19T10:10:39.468074+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Will Crypto Go Back Up? Bitcoin Rises 5.5% - Bitcoin Foundation",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGd6a1RWSFVQQUVGZVEycEJSNW1TU2xNMDJGcUsteU9tUUMzTkx2MHdHOU5lYmh3QUExM3A2RFROelNlLXMtcDVUVzl1UGY0ZDQ1czl6WUlvR3ZWNTBoSGVtR0FzQkJNZHU4bjdheDVzLXMxT2dWQzI2OHpTV1RQMTJDRmEtWEdTYmlxUmVvRWRZWk92QUk0YzE4MURaM29aakJoUmdIYy1TclU5Y2ZVT0RwVlpDN0U?oc=5",
-   "date": "Sat, 19 Dec 2026 10:03:11 GMT",
-   "vu_le": "2026-12-19T10:10:39.468074+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les actions européennes progressent, les investisseurs digérant la décision de la BCE sur les taux - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeS1BT3NmejgtZ0VITUZDV2Mxc0U4LTJxWlZsVUNIUzJFME5wcC1JX09IMjd1TnFzbm41d3Zydko1bERkVzI5cjNnOTVMOVRoa2FZVW8yUF9RWTVLNUJTWWRnNDRhWVdVci1aUUk1b081YldCWXdBclRXeWdJaFFkS2M0WlItZ3N0M1YtZ2pta2VqX0hseTNZSFpZWDU4SXp1cXE3V3BLZW5hMjJmS2hpVDN0Z2pzeWlaU0M1THBxc0xFeGVrU19XLVNmOFNCQlJ4OFpGQ2dBQlhGRlNqY2RYOTA1UXVhWlNmU0tyUm93?oc=5",
-   "date": "Fri, 18 Dec 2026 17:51:16 GMT",
-   "vu_le": "2026-12-19T10:00:38.880985+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "HKEX CEO: Chinese assets becoming a must-have for global investors - chinadailyhk",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzYm84VmVYTnpLLW5qaXJrOUI0ZDZQODBHdmlwSDhWUnBjNS05eFo2NEJXMWQ3SmphRlpPTFdWNWc3SW9TbjhpMkxBSWhlcXZzckZMcTE5aTA?oc=5",
-   "date": "Sat, 19 Dec 2026 09:56:15 GMT",
-   "vu_le": "2026-12-19T10:00:38.880985+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2pLbUwzaHMySTJRS1BZZm9HOEtfby16VWxqVDBVYmFiWXBvTzZ1aGRHeVltT19oU0hwc0dxNnIxaTE0cHJoUmltU0hGMTZLanV2alRTM1FNdlpxYmhGTGlJOUVDSDhrdGVCN0l5ZWxOSXVmQ2VBdGxWcURid3NNempTd0ZhejA3NmViNXNVYkxaclI4bWR5NjJaMWFOLVdhb0pNaEg2U21YVnFn0gGsAUFVX3lxTE1KbVZVRWR2c3I0aGJTbVBaVE05N0hLZzNaU1FkcGZCMC01ek9rWFFUWEloc3MxSXVQRjJ6NjFBNjN0QmxJWk96aGFWN3dPTmtOeElQcjktcTBsSHkzZFU5bEJrZTF6MkVNNFJIN2xaM2pVTjVfS1JFWXc0MjZ1U0Y1amdxVDJFemZtM0tmT3ZMdDNPWmNYb05nUEtUTk5xVzB3SVZWS0hWQ1YyOFQ?oc=5",
-   "date": "Sat, 19 Dec 2026 03:00:13 GMT",
-   "vu_le": "2026-12-19T10:00:38.880985+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
