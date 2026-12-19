@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43959.98 EUR, jour 2.61 %, mois -23.45 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43974.7 EUR, jour 2.64 %, mois -23.42 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3436826538995.5156, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3427050451536.7915, PER 14.7, volume x1.79 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3395872287140, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3395872287140, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1799082422579, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 1032907009662.7184, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916098043.3633, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Wall Street ends higher, Nasdaq jumps 1.9%; Micron drops over 6% - China Labour Bulletin
+- [Résultats d'entreprises] CarMax Stock Gains Attention After Earnings Beat - Yahoo Finance
+- [Crypto] SOL price on Dec 19, 2026 at 12am EST Crypto Prediction Market - Robinhood
+- [Crypto] Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook - Yahoo Finance
 - [Anthropic (FR)] La société d'intelligence artificielle Anthropic dépasse pour la première fois les 2 000 milliards de dollars de capitalisation boursière. - Vietnam.vn
 - [Chine et Asie] Stocks close higher for third day but Micron weighs on chip rally - The Standard (HK)
 - [Pays émergents] Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook - Livemint
@@ -469,7 +473,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Introductions en bourse] OYO parent PRISM closes up 7% from listing price in its market debut - MLQ.ai
 - [Introductions en bourse] IIT Bombay startup Atomberg makes stock market debut at 31% premium over IPO price | Business News - Hindustan Times
 - [Introductions en bourse] Atomberg shares list at 31% premium to IPO price - Entrackr
-- [Introductions en bourse] Sillverton Industries and Svantantra Microfin IPOs Day 3: Check subscription status, allotment date and ot - The Economic Times
-- [Résultats d'entreprises] Wall Street rises as megacaps, financials offset Micron warning impact - The Detroit News
-- [Défense, énergie, matières premières] Defense And Aerospace Stocks To Watch And Industry News - Investor's Business Daily
-- [Marchés mondiaux] Wall Street Rally: Dow
+- [Introductions en bours

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T04:00:42.416909+00:00",
+ "mis_a_jour": "2026-12-19T04:10:39.392293+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43959.98,
+   "prix": 43974.7,
    "devise": "EUR",
-   "jour_pct": 2.61,
-   "mois_pct": -23.45,
-   "volume": 28.46874006,
-   "volume_relatif": 0.11,
+   "jour_pct": 2.64,
+   "mois_pct": -23.42,
+   "volume": 29.13884108,
+   "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Wall Street ends higher, Nasdaq jumps 1.9%; Micron drops over 6% - China Labour Bulletin",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcml6RTFrMExnNXUwbmlQakFhNFBWeFg0TVdzUXdVT1VxWHFuUy1yY00xY2EwdkRqbVY0STNIYmllek1ZMlpQOUM0ZHpHQUx3cHd5Ukt2RzYxMVJlMDllakJVZXdKQXo3cTB5UmpTalVKWlVKbXUxbTJoRjFVakpQck1PX2t6Sl9WZFJtcGdGOFZ5b19GZkI3NHNMY0NUOE0?oc=5",
+   "date": "Fri, 18 Dec 2026 22:16:29 GMT",
+   "vu_le": "2026-12-19T04:10:39.392293+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "CarMax Stock Gains Attention After Earnings Beat - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXBVNzYzODVXa0hFRHY1MlFoVlNHVmx3SjlaNmtoMGRWQVVfTXZ3V0cyeU90SjVNa0NxZG1jUklvYWJObXFFR0pROVM3cWdWbHFNOVIycVlqNmFGOG93QkY0YmZITG9teDVyX3lhT3VZeHNWdlc4ZGV4dFJnVTNjRTZhQkQ2MmpvbWZ2NlBYSHlmU1U0cTNzOGtQd0txS0VaTmpzUg?oc=5",
+   "date": "Sat, 19 Dec 2026 02:11:00 GMT",
+   "vu_le": "2026-12-19T04:10:39.392293+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 19, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUklhTXNNWUtpeUVMczlwbWVPREpZVUxVVG1QYXdRNUM4V0F1ak9JanlVQWhxZzE1SjZDemNaX1A0OVBiLVNFTHV1dHU3SWJ3SDBXX3RfQVVXeWtjc2RzTHYxLXU4WU9zMlZmQU5zeHBTZEYtMEIwWDJYUVRhSlhCWXJ4QmRtb1FQbjB0R1dSVlN4WFhrdDU1MFR6cGxDMTQxWGRJa2xObWpWUlF4THdr?oc=5",
+   "date": "Sat, 19 Dec 2026 04:05:11 GMT",
+   "vu_le": "2026-12-19T04:10:39.392293+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQempUaU5ONFJMRm1YbzNLSUtGQ3lieG82dTFHbU9CVW51czFPU3ZtOUV1dUZoc0RGcWg4MV9CdkdkLW94R1JKWU1pQnZ4UndHaklsUmZhNmdBSWYzLXlzZDZHV2ptM0s2R1RtRkNGdHFmVDFNX3VsR1paVXFhZ2FqRk5RelVEZDc5LS1yMU4wdHNaYmZrZnlxS21fY3VvOFBZ?oc=5",
+   "date": "Sat, 19 Dec 2026 03:52:00 GMT",
+   "vu_le": "2026-12-19T04:10:39.392293+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "La société d'intelligence artificielle Anthropic dépasse pour la première fois les 2 000 milliards de dollars de capitalisation boursière. - Vietnam.vn",
@@ -6537,34 +6565,6 @@
    "titre": "Summary of Hong Kong Stock Ratings: China Securities Maintains Buy Rating on HSBC Holdings - Moomoo",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnNXV1d1RF9MbzlvbmlmRUwwenA2WW8yUEhEbWd4YmItYWJwaXVzOFhxSzJVZDdidFhEZ2p6aVphNlpZWU1SekJ2Nk8tcWZiQ2JKVVhSaU5IRFRJSEY3dmJPN2ZmVXNvbUgxd0dpYUp0cWhkTWs0YXdvWGo0eWRRMFB5UENKTEFYUTlRYmc1QlAyUlVNMWxWQlRwcmpPYTNwZ3NZRVpTdzROcWliOWc?oc=5",
    "date": "Fri, 18 Dec 2026 07:05:16 GMT",
-   "vu_le": "2026-12-18T15:00:45.458519+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Prediction: Broadcom Will Become a $5 Trillion Company by 2029. Here’s the Math. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLXJMczNkVmc5WV82U0JKazU5Q3JvS3NnR3JVamd3Ym1zNUhtZDVoOTVUN19SQy1sR1MzOFg2VkgtYzV0b2gwMmxBcDZnUnowMEhDQVpZQ3RqX096d1JSS1ZpMzR1bl9hcmRKWEJKeERwaEl4b082dUNSU0F2dFoxbGpwN1RqZl9uaTkzaS02Y1dXbmFUNHpuWWxaZ29vems?oc=5",
-   "date": "Fri, 18 Dec 2026 13:20:00 GMT",
-   "vu_le": "2026-12-18T15:00:45.458519+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Custom AI Chips Could Give Marvell a Bigger Role in the Data Center Market - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVGV0TEVabkQxc3JQSnZoNTIzaEUxNzBlUG9NaThST0tkMFdYSEdzcnpTdGFoMGc5NjRwcHBNVUQzd2V6SFBZNHZFR2tERXlCbEJOeTBZWmQtaExjbTR3eThna2hPUkdNNWNoOTBwN0hfOUVTN1FsZnRQUmtBUFk2TTllRWlTUW9kQmFMN0pQcVAyMDM5MGFsSQ?oc=5",
-   "date": "Fri, 18 Dec 2026 14:17:43 GMT",
-   "vu_le": "2026-12-18T15:00:45.458519+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Korean Air Asiana Integration: Bound for More Livery Marks Launch - MiGFlug",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRkxHUG1LOVJOOXllbGx5OTJwcWVGc21PSTNUWVd1QnJGc2xLUlFibFoydjdSQXR4UXJDLUxFaEMxSkhMQmNjU2o5SDUtY1hPOVpWdVpDam1LNl9zU2hVUl9BNWloaXVQSTFKTTRPcVkwaUk5VXhlangtb3RtalB5S2o2d2NCZk1yR19acnB2Qm5TcUE?oc=5",
-   "date": "Fri, 18 Dec 2026 08:08:48 GMT",
-   "vu_le": "2026-12-18T15:00:45.458519+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Carnival (NYSE:CCL) Issues FY 2027 Earnings Guidance - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnZrNm1OZDIzYWdiYUZSYWtGNnR5RkZRdy00U2Z5bjZ6X2p4TTA2REtJZXRrcmxTQ1R6aTlrWF9GLXg4aWdTYU5WdDI1a0V2NTI0Q3FmWlJHNnBoSzFhTE9sWkRoVmN0SGZxMzYxSnBTYmlia29lOUFnQVRjMWNubWoxNGN5QmEybmRSYXAzdFgyTUVBR2NrMzdOd2wxVUt0YndFM0JCTV9oa1RpZzR6ZE9DQQ?oc=5",
-   "date": "Fri, 18 Dec 2026 14:54:28 GMT",
    "vu_le": "2026-12-18T15:00:45.458519+00:00"
   }
  ],
