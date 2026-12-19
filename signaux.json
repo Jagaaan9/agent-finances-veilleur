@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T13:20:39.624370+00:00",
+ "mis_a_jour": "2026-12-19T13:30:48.425481+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44299.04,
+   "prix": 44310.93,
    "devise": "EUR",
-   "jour_pct": 3.4,
-   "mois_pct": -22.85,
-   "volume": 56.44993283,
-   "volume_relatif": 0.22,
+   "jour_pct": 3.42,
+   "mois_pct": -22.83,
+   "volume": 57.16198386,
+   "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -6569,6 +6569,19 @@
   }
  ],
  "erreurs": [
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests"
+  "actu Anthropic: HTTP Error 503: Service Unavailable",
+  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
+  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
+  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
+  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
+  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
+  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
+  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
+  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
+  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
+  "actu Pays émergents: HTTP Error 503: Service Unavailable",
+  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
+  "actu Crypto: HTTP Error 503: Service Unavailable"
  ]
 }
