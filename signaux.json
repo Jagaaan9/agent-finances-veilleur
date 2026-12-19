@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T21:30:39.025532+00:00",
+ "mis_a_jour": "2026-12-19T21:40:43.596902+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44243.23,
+   "prix": 44251.36,
    "devise": "EUR",
-   "jour_pct": 3.27,
-   "mois_pct": -22.95,
-   "volume": 88.26765783,
+   "jour_pct": 3.29,
+   "mois_pct": -22.94,
+   "volume": 88.86651711,
    "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic market cap tops $2 trillion as stock soars to record high - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nT0F1Zk9rVHlBdmkwcEUzV1VDZGtHVU9VVHpTOG5jcGNjZ2l2OF9OY2tlTlVyRmJtcEFJdTFuQnJzTFNDSlpuQ0gzSDF1VGNGbVVNbmN2ZWxVajdLaTN5N0x4TzVFWFRHVW5jYUJHLXY3czBmd21vMXdPdw?oc=5",
+   "date": "Fri, 18 Dec 2026 22:10:09 GMT",
+   "vu_le": "2026-12-19T21:40:43.596902+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Why Charles Schwab (SCHW) Is Getting Attention Today - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcEVaWFlvR01kejZ4MUJjOWx5V0pWMnZ4VHIxR3RVWFdVS283ZGE0TjN3ODJSZVkwT00zbXk0aHJESFJRa19RcmRKdHduS2lwcjJZUmN5a000OFpCLXpZcHM3eG5saVA0cjRrOS1uZDZKdUR3dDBwUExNbVZIbzBtbzhEelRZbVp6UUt2Vk1uUk85WEZPUXo5cnBfdXd5anpvTnBOOEQtWmx1UkFJV1hoaFNyU0k3cmFjaTBOdUFkbkFwZ0tjN0JJYlFUWW1xNjNL0gHWAUFVX3lxTE1TbHd5SzlzazBBd2ZsbUVRUDhSZmlydkJpbGRVdVM2bHNXb2tHM0dEVHNtYXNXc29ISGRqMFZMekVvUmVKVW1ZWUdmMnlrZlVBMnBNM3BNejIwdVA4eHI4anQ2dWlHakl5cVRzWVRTeUI4MDhaMjhqMFRuWkNKYzRKMTJBbkwzY0VsVmppSHlqemJFVGhNRG1WaTJERVV1RUljNGY3c0Q1Ym1NMXVqU3NJQnNBQ3ViOUFVMllhOHEzSC14bWdpWjhScnZOVklIU0ZleTRwLWc?oc=5",
+   "date": "Sat, 19 Dec 2026 21:10:26 GMT",
+   "vu_le": "2026-12-19T21:40:43.596902+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Why is Anthropic stock surging today? By Investing.com - Investing.com Australia",
@@ -6551,20 +6565,6 @@
    "titre": "Can LMT's PAC-3 Edge Development Boost Its Missile Defense Business? - Nasdaq",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUZaVkczT2M1dGNUekJ2M3N5N1NZeEFGb1VIaWR4TTNUODlCR181RFBtWkluZlgyaFJnY3BiOG5CQ1lrSGw1OUJuUjA4T19rRzRzY201bVl2Z2pDYk1ieUJtVktBVDdLTFlxOWxYUzVDWjQ4dFJLNG4zdGl5T0tnR0pncFM3TkE4QVV0UU01VE13cDREMjE4QU5VM1ZjSHc?oc=5",
    "date": "Fri, 18 Dec 2026 11:59:00 GMT",
-   "vu_le": "2026-12-19T08:40:40.828605+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Goldman Sachs Scrutiny Puts L3Harris Stock And Other Defense Names In Focus - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZ0VCQVJkczdTQkVJbjZVQlZfaDN4REJSOUsweUE4NG5JQzVvMXJCVVIyZlloWlM4ZjNScDVFYTVjNEYxREhSRGZ3T0M2X1UwbTdoaEQ5bHVUYUo5bDZFV1M0X2FibEtITGdkcER0UzU1QV9QMVpaWGhfcGhLOEpXYUJZSi1UNE5GWlRFc2xqc2pwRm1UWEtxMDJUN3NTQjNLbWdYVjI1cUNNbTNXYWxHclUweVVXV055SWVqZGFhOUZfNTd2d2V1amdWMlJqMFRZVU1yNU5BVS1QZ9IB3wFBVV95cUxQUGQxUzNnTTVyRHBleThfTW1sQV9qQlFDOWFmcFd6TUkyaTJ1MWRlUUw4X3h1TDFhVmRvS3M3TEgwT0FFZzR2WjZJa243MVFWWFJodU1kcVFXRG5BTWJYdmRLZ1l1Q0djdk9YUERpVENIUU81WGpuTEcwWHlRa252dUwyVTR3aWlTWnpmVnBXMm5BN09TaHk2QVcweUtGU2ZvZTdBUjlRN3M2RVY5MFR6WVJKT2RfMXZVUGItTlU0cElFVlgwSFNFRjc3N29SalZac3Z2WWpOcTR4cTV1Zkww?oc=5",
-   "date": "Sat, 19 Dec 2026 00:14:27 GMT",
-   "vu_le": "2026-12-19T08:40:40.828605+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 18, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNem1LakQ1MTh6cnEwSnNnOVl3cFdfVHhpM28wSHVYUDdPU1gtSVpBTVdlalFCY0RNT2tsVTRTR215NFFnMjFkUVhmX1NVc0I1TGlPUFY1cUdKZGlLS3VFZTlWU2oyM3M0RDI3LXJsLS00Zy1kaFhIOHN2am53MXdzNHVRaFBpdkU4d25lWVBEb1dvSHhUaDg0eHlaODJVdFVfdWtENDFJS0xuRmFpY2c?oc=5",
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
    "vu_le": "2026-12-19T08:40:40.828605+00:00"
   }
  ],
