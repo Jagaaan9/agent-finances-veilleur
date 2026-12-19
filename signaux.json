@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T05:20:39.816915+00:00",
+ "mis_a_jour": "2026-12-19T05:30:39.988502+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43948.7,
+   "prix": 43999.02,
    "devise": "EUR",
-   "jour_pct": 2.58,
-   "mois_pct": -23.46,
-   "volume": 30.87728111,
+   "jour_pct": 2.7,
+   "mois_pct": -23.38,
+   "volume": 31.43489538,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,27 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "China Stocks Close Mixed as Relative Calm Engulfs Markets After Period of Volatility - www.citynewsservice.cn",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ1FYckVmYkdoc1NLdEhCOW54SjN4U2pNOE9wdnlIcFFEb3JVamYxX214MXVQcTRGbDFiUU1CaFdqS1ZGQmg2R2xZdDdoNmktQnBFRHd3OVdLUjNQbnJfSFprUmdxZUYxWlQ5RldIdDlPOWIzZ3RGZkZra0xReDBjeFpWTjROT09rajB0Y2FjZ0JMQjVmQ2duanFNMG9ES2d5S0hiTXNvd3d1SzREWlVWNzdqalc5T2pvQ0NmdGRHcGJIU1VPV3FncVFsTWNfRUNlWFFrSUVTa3BRRWZoa0t5ZElHaDN4RkljU0E?oc=5",
+   "date": "Sat, 19 Dec 2026 04:25:07 GMT",
+   "vu_le": "2026-12-19T05:30:39.988502+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Mapping the Market: Bitcoin on the verge of bigger losses - Hiiraan Online",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFQ0Z1FWWFNrZmprdjhuVk5PZTZhcldlcWxFeWczMXpScjhzT3EtZ2lmYjdNZEVWeTFlUzctMjBWVkRCUzdJTEFwa3pZZlhQcE5SWlRONFRiTEk2Z2NhSDNxUWZXX1JWempRbXZYV3FvR3RVLUw4R2xRWC0zWVN6N3VuajNFY2NPbVFPUDRrTHZyQ3Q0bHhvSGVva1NqeUFzMDBnaDBoT0JBY2M?oc=5",
+   "date": "Sat, 19 Dec 2026 04:28:54 GMT",
+   "vu_le": "2026-12-19T05:30:39.988502+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 19, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX0YteDFzSEpnMmVsTXBjTlV1YUZXend5NVdpN3l1VnFCbmhmT3VnLWYzQm9venVOTG52eTB5LWxERVN1cGp5cUl2c3dMaS1hODA0M2c0d092anZzNFlBbHI1XzVJYVJyMlNOUmh0S3RaM2paUm9qamhJQmFTbEhpMkg4TEt6NlV6aDUxd1FpeTVRT2pCYUl1VUVoMWU4Y25NTW5sRkp3dmpqRmxvYUI0?oc=5",
+   "date": "Sat, 19 Dec 2026 04:05:12 GMT",
+   "vu_le": "2026-12-19T05:30:39.988502+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - WTOP News",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaUQ1dUdXLTVlU0Y1S1hoVEQwcDNrZ3NmR0FEdUVpUVpJeXRUczJBenFjdGZ0YjhTSG5kczZBM29KbHN2TmxGOG92TC13Z05vc29wNTUzM045YmhoLWdTUzk3TTYzMWxsWnlHSG9aSlJvck1iSHVmODRNWEtaSVZxV1FlNnRZZi1Wa0dXYWt6ZXhaVFYwSnc1c1Qwb3llVGRTYmJydzBHLVRLRXhwUkV1b3A2c3Z5dFR2Mm9lZg?oc=5",
@@ -6545,30 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQa05KZU44Y1QxSk1YeWZsUlZ5U3paVlJ5R1c1a1lQZGNsLW5pS01DMDJ4ZkFpQllueHV4bFk4ZzktOXUwLW5WNWFaeUFzVzVFUmlUckI4am02VXVSZnd3Vl96bmtDbXdXZkN2UVpkdUFVVmo4TEtLdHdIR0lHQ0gwSXpGT1JublJ5?oc=5",
    "date": "Fri, 18 Dec 2026 09:09:18 GMT",
    "vu_le": "2026-12-18T15:20:41.525373+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher - WKMG",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSTBWRDZ5NVkxU29RcUF0N19PVmtwV0lVNXhVOEh3UTY5eWpYT21LMzktY3V5TkJmdWlVaTc2Q0NHQXNCb29MejV2eTllN1lFeUg4MVVXUkVhdDBZaHRpTVI3UW9zUkhfdnFqV0FiUTFrekk0TkFHT3d0OW03THZxd19aU1Y3dUFQam1TT2NTXzNqd2dBWXpMWXJMMGlvS0ZqWFdPVnhJYzdSbHJBS3cxYUZIVkhJcmxCVWR1dGpYdE8xSjgy?oc=5",
-   "date": "Fri, 18 Dec 2026 09:43:49 GMT",
-   "vu_le": "2026-12-18T15:20:41.525373+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Should You Buy AMD Stock After China Said the U.S. Is Willing to Export More Chips? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWTRPdGJETDd0MENPNmwwVnFQN0ZtQXNleTJhX1JUNkJnLTR4SkZwWTN2eTdFeVRjYVZvSm5RNXpKOUlvbzBjSmxmNDR1aGQ2UUxwQVVYTzBTT05PdGROZ1M4YlR5YUpIcVJmUGJxcDZUbjd2ckg2bzY3QTd1eWFjX2RXU1p5UHgtMkM4aWtsOVcxWUVGaEZXMm1ZWWstUUR5aHFaQw?oc=5",
-   "date": "Fri, 18 Dec 2026 14:53:00 GMT",
-   "vu_le": "2026-12-18T15:20:41.525373+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Saudi E-Commerce Firm Eyes IPO Despite War and Regulatory Shifts - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdS1qaDB3QkVKUHUzMjhTUzJsbEF1TFJTVEdKSWFOdTVLWGRmNDBWWkpVeVlHbjk2X2IwNlNEdy02aVNkWVk3QzNnN0Q1SEExd1A5RnRET0dwT1hkNzhIODR3d245MWZkZDAyTlNqLV9laHZyZ1oxSzdhVFgxU0g1ZF8xdTF2WnpfOTk5QkhOV1FteXFZTUs0YU4tSFZaX05HWHkzUW5yZ3hUd0pJcE8zTHgycG5KZw?oc=5",
-   "date": "Fri, 18 Dec 2026 10:31:35 GMT",
-   "vu_le": "2026-12-18T15:20:41.525373+00:00"
   }
  ],
  "erreurs": [
-  "actu Crypto: HTTP Error 429: Too Many Requests"
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
  ]
 }

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43948.7 EUR, jour 2.58 %, mois -23.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43999.02 EUR, jour 2.7 %, mois -23.38 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] China Stocks Close Mixed as Relative Calm Engulfs Markets After Period of Volatility - www.citynewsservice.cn
+- [Crypto] Mapping the Market: Bitcoin on the verge of bigger losses - Hiiraan Online
+- [Crypto] XRP price at Dec 19, 2026 at 12am EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - WTOP News
 - [Banques centrales et taux] La Fed prévoit de nouvelles hausses progressives des taux d’intérêt - Finance et Investissement
 - [Marchés mondiaux] US stocks extend gains after one-day surge - Financial Times
@@ -469,7 +472,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Marchés mondiaux] US stocks are drifting higher a day after Wall Street's euphoric rally - Clinton Herald
 - [Marchés mondiaux] Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool
 - [Marchés mondiaux] High-Growth AI Stock MU Poised for an Early Santa Claus Rally - Yahoo Finance
-- [Bourse de Paris et Europe] Semaine nulle pour le CAC 40, Société Générale s'envole : le journal de la Bourse du vendredi 18 décembre - MoneyVox
-- [Intelligence artificielle] Stellantis to Raise US Prices With AI Driving Chip Costs Higher - Bloomberg.com
-- [Rachats et fusions] Zoned Properties to Merge With Rellaire in Stock Deal Giving Rellaire Holders 85.3% Stake - TradingView
-- [Crypto] Bitcoin Paper Losses Top
+- [Bourse de Paris et Europe] Semaine nulle pour le CAC 40, Société Générale s'envole : le journal de la Bourse du vend
