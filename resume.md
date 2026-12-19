@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44307.42 EUR, jour 3.42 %, mois -22.84 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44206.96 EUR, jour 3.18 %, mois -23.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,15 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] L’action Anthropic bondit de 12,78 % avant son entrée au Nasdaq-100 - Mediaterranee
+- [Chine et Asie] China stocks lose their lustre as AI euphoria gives way to hard reality - Bangkok Post
+- [Rachats et fusions] Trinseo pivots from seller to buyer in Americas Styrenics deal - Plastics News
+- [Rachats et fusions] SWKS: Amendment: Skyworks Solutions Inc. filed SEC Form 8-K: Financial Statements and Exhibits - Quantisnow
+- [Petites valeurs en croissance] Marsh McLennan (MRSH) Stock May Be 28% Undervalued As AI Growth Outlook Improves - Yahoo Finance
+- [Pays émergents] Global Markets Today, Dec 19: Nasdaq Surges 5.51% This Week, Oil Near $90; What It Means for Nifty - NiftyTrader
+- [Défense, énergie, matières premières] Can LMT's PAC-3 Edge Development Boost Its Missile Defense Business? - Nasdaq
+- [Défense, énergie, matières premières] Goldman Sachs Scrutiny Puts L3Harris Stock And Other Defense Names In Focus - Simply Wall St
+- [Crypto] XRP price at Dec 18, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Petites valeurs en croissance] What Is CGI (TSX:GIB.A) Really Getting From Its $1.5 Billion European Deal? - Simply Wall St
 - [Chine et Asie] MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test - TradingView
 - [Rachats et fusions] Key facts: JUNS buys Vibes; agrees to about $80 million share deal; returns PharmAla rights - TradingView
@@ -462,14 +471,4 @@ Strict SL 5800 Tgt 5690, 5540, 5500
 - [Pays émergents] Craft Emerging Market Fund acquires 3.55% stake in Pashupati Cotspin - scanx.trade
 - [Défense, énergie, matières premières] Large-Cap Segment Edges Higher as Defensive and Cyclical Stocks Diverge - MarketsMojo
 - [Intelligence artificielle] US AI chip restrictions cloud SE Asian optical cable outlook - CRU Group
-- [Intelligence artificielle] Lutnick Points Fingers, Intensifies Pressure on Nvidia Over Chip Smuggling - Bloomberg
-- [Petites valeurs en croissance] Empowering Investor Success - Morningstar
-- [Petites valeurs en croissance] USA Rare Earth (USAR) Files A $300 Million Share Sale, Is The Stock Still Undervalued? - Simply Wall St
-- [Crypto] Coinbase's Stock Perps Launch Expands Reach Beyond Crypto Markets - Nasdaq
-- [Anthropic] Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - The Globe and Mail
-- [Crypto] XRP price at Dec 18, 2026 at 9pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic's stock soared 13% in a single day. Its market capitalization exceeded $2 trillion for the first time. - Oninvest
-- [Bourse de Paris et Europe] SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] STMICROELECTRONICS Cours Action STMPA, Cotation Bourse Euronext Paris - Boursorama
-- [Anthropic (FR)] Anthropic franchit pour la première fois la barre des 2000 milliards de dollars de capitalisation boursière - Le Figaro
-- [Anthropic (FR)] Ant
+- [Intelligence artificielle] Lutnick Points Fingers, Intensifies Pressure on Nvi
