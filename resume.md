@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44138.9 EUR, jour 3.02 %, mois -23.13 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44152.91 EUR, jour 3.06 %, mois -23.11 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,17 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Surpasses $2 Trillion Valuation After Six-Day Rally - cwibc.co.id
+- [Marchés mondiaux] Wall Street stocks rally rolls on - The Daily Ittefaq
+- [Marchés mondiaux] Stock markets: how the Christmas rally is beating the ‘three witches’ - Il Sole 24 ORE
+- [Banques centrales et taux] Pablo Hernandez de Cos officiellement nommé à la présidence de la BCE - Bourse Direct
+- [Banques centrales et taux] Volkswagen : la dynastie Porsche-Piëch est sous pression - Le Revenu
+- [Banques centrales et taux] Intelligence artificielle : même les records ne suffisent plus à Wall Street - Le Revenu
+- [Banques centrales et taux] Faux Picasso : la justice belge saisit jusqu’à 6 500 œuvres d’art - Le Revenu
+- [Rachats et fusions] MTU Weighs Takeover Bid for UK Aerospace Group Melrose - Demokratis.co.id
+- [Rachats et fusions] AppLovin stock: Binding USD 1.5 billion Criteo bid targets EU growth - AD HOC NEWS
+- [Petites valeurs en croissance] Patriot Contract Wins Might Change RTX Stock Narrative - Simply Wall St
+- [Défense, énergie, matières premières] Rocket Lab Stock And Other Defense Names Tied To Huntsville Space Command - Simply Wall St
 - [Marchés mondiaux] Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market - WSJ
 - [Marchés mondiaux] Stocks have risen in Christmas week about two out of three times since 1953. Why that history is not a rea - The Economic Times
 - [Marchés mondiaux] Nasdaq ASPA Construction and Ma (^NQASPA5010T) latest stock news and headlines - Yahoo Finance UK
@@ -452,14 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Compte rémunéré d’une néobanque : taux, garantie, impôt - Andlil
 - [Intelligence artificielle] Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - WDIO News
-- [Intelligence artificielle] Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays - Tom's Hardware
-- [Intelligence artificielle] Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund - Nasdaq
-- [Intelligence artificielle] Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst - The Globe and Mail
-- [Pays émergents] TotalEnergies, GIP partner on $1.8B African oil and gas infrastructure deal - scanx.trade
-- [Crypto] Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com
-- [Bourse de Paris et Europe] Paris engagée sur la bonne voie - Bourse Direct
-- [Banques centrales et taux] Les pressions énergétiques influencent une série de décisions relatives aux taux d'intérêt en fin d'année. - Vietnam.vn
-- [Chine et Asie] Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships - South China Morning Post
-- [Défense, énergie, matières premières] 3 Defensive Dividend Stocks Retail Investors Are Adding For Higher Rates - Yahoo Finance
-- [Bourse de Paris et Europe] SPIE Cours Action SPIE, Cotation Bourse Euronext Paris - Boursorama
-- [B
+- [Intelligence artificielle] Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move tar

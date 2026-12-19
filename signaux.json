@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T22:20:41.657999+00:00",
+ "mis_a_jour": "2026-12-19T22:30:39.279285+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44138.9,
+   "prix": 44152.91,
    "devise": "EUR",
-   "jour_pct": 3.02,
-   "mois_pct": -23.13,
-   "volume": 89.5281109,
+   "jour_pct": 3.06,
+   "mois_pct": -23.11,
+   "volume": 89.56506777,
    "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Surpasses $2 Trillion Valuation After Six-Day Rally - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KV1p4RjlHaGU1Vi0xazFaY0lacEszRTdKQTV5S1hWdmJIRkV4WXdHaXBnUXh5YnFrYmlybVlVaUZ5ZG1HSzR0V1lEY3NFeFBUbVFxZzVTM0sxY3JMYlRreTY3SWw4UHc?oc=5",
+   "date": "Fri, 18 Dec 2026 23:58:00 GMT",
+   "vu_le": "2026-12-19T22:30:39.279285+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street stocks rally rolls on - The Daily Ittefaq",
+   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9uZFREWS10NHZ0LTJTVEVTX1hIOFVPMDBUbkR0bnl1UjdaNE15M0t0T0dOX1VsM2ZodGw1TlZrU0x3cG1ZTUptNGM5cVItZlZmTlE3YTVrNERMQU5PZnlJV0FnbTc5R25SZzNFTDhHb05vOVnSAXhBVV95cUxQRWZfSmFUa3FDRkI3R09HdHZXMGpYdEFhQlBFemRoUnRDam5ibk9WMUhKb0c2TkNJbFlhWTlkX0JHbEJ6eUpuTmIwbUdiQVJNZlkzSUNCQXpiOFJJbi03SGJtRFJCQkQzTlQ3Q1gzU1ZLZ01sOTZZOHA?oc=5",
+   "date": "Sat, 19 Dec 2026 04:53:08 GMT",
+   "vu_le": "2026-12-19T22:30:39.279285+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock markets: how the Christmas rally is beating the ‘three witches’ - Il Sole 24 ORE",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFpDMHZsdFV4X3JTUFAyOFRHZkpVdDlkbXNmMndzeFktSXJqanBNd3RnNnB2Zk9TLTNsTFdqdkN0SGZpSUUwQkxpR3FMaUxJb1BEeXZSRGRoTjlObmEwYklkOEc5RDQ0bHhCY1pRdjRJQXp2YUQ5T3pDMU84cTlTTmltalhsOE9DNVBuS3ZZQzNPOEd3dGNVRF90SllHelUxVkRycVdLOA?oc=5",
+   "date": "Sat, 19 Dec 2026 06:46:37 GMT",
+   "vu_le": "2026-12-19T22:30:39.279285+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Pablo Hernandez de Cos officiellement nommé à la présidence de la BCE - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNWXdObXhHNVVIeUR1SlU2ZGJ2U1NMMHBSZW54dzZkV3c2NXpDWW9DOTFJZS1fZGJkaXhMOHVOWU5VYXo4bnVtS00yUlJHbkRsUlRnYjNsUHBPYTZJMlk2aVVaSmM0Rm1uakpUYV9xRExKNEViQnRIeTN5ZTdLdHEtUjhQbzFrU21sMkFITGxLZU1lMTk4ZHptYjYySlNyWWU2VGRjOTZ5RVcxZnpCT0NwdG5seWVpblNRQ0lVdDNZbW1BQjVUTUd3QWlPN1JTeWZSOURoS25kSFNTanZZUEk1V2N3NjBnQnE4YUhwaUpjRFJhRHBGWVJSRlJPVnJ2TnZjZU45WFRJOUZjZl9lbk5PU2xPM0c3LTBXTElTcFY5RXdYMklLSUJGM0EzWDg1ZjNPMk1J?oc=5",
+   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
+   "vu_le": "2026-12-19T22:30:39.279285+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Volkswagen : la dynastie Porsche-Piëch est sous pression - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNGMwWV92cEhCVEdWM1RJTjQ3ZTBtSnRfWUFyOE83MmZGWUVjODVnNFhESGZ1ZDVaWlVHaTdfbm1sbTBoQkdsZ0E2TTdDZXNKVnQ4RnVYVDM0b1h1U2VLemU5endGa19mdFJULWFta3dQcWVRZUlXdTJWV09lMU1nUHFldjBCTFo3bHFjdF9uUE52NUdUdDRQZW10MEVvczltc2czZWlydUU5WjZtcGZtZ1JkTQ?oc=5",
+   "date": "Sat, 19 Dec 2026 10:45:00 GMT",
+   "vu_le": "2026-12-19T22:30:39.279285+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Intelligence artificielle : même les records ne suffisent plus à Wall Street - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPclhpSFIzdFM3OGhUNlNSalNralprT2Voa3l5dE8zSldaZXpTR05PVVVuaU95cURnUEFScWtXVlItMm5DWS1Sek9lZVYxbllYWEZBcDJsdVJoSDIxeTJUV2xmQlhqcWROczdLYkwtM3lXcnFKeE91aUtCS29NWlZ0aGhVbTB6NmEtNEZsTl82Z1p0Rlp3U0ktZWVOOC1SS1ZJSnVOdmQ5cWxfUTdicldvamFuMUd6b2Z6N0pJdUhLWjE?oc=5",
+   "date": "Sat, 19 Dec 2026 09:07:00 GMT",
+   "vu_le": "2026-12-19T22:30:39.279285+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Faux Picasso : la justice belge saisit jusqu’à 6 500 œuvres d’art - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS25lUW9yNngxSjFxMXZ2Z1VTcF9TUm9LTXRfY3pCR1oyM05mclhzY0NZOURYblBkZWpBbWxiMEszZ2pqdDk1ZnlGSVY3eHk2NmJoWWo5TFg4SVZSZmJiMDMyUm9iTG9ib05laS1zdEhPLWhKdDN3dUs4MjR4b0JBM1N0RWF0RW05UG5UdFZkT1h6b2tJa3JGcWhuR05iMnc5aGhSVVdEcDl2OHRlTkFBV2tHWlptTk8wemJKTTZCWWh0RmIyVmd3cnJ4QUQ0Zw?oc=5",
+   "date": "Sat, 19 Dec 2026 08:49:00 GMT",
+   "vu_le": "2026-12-19T22:30:39.279285+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "MTU Weighs Takeover Bid for UK Aerospace Group Melrose - Demokratis.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ea21nTTZxMmx6VjdpcG1lbUpZbnU1d19JdmJVUjFEczh2MEZ0ZFlFNUZDSGpFX0xLZVQtX2tRWl9scTAxVy1RNDNCOFhHQmt5bER5VXFVRDhIUlc1cTMyR01n?oc=5",
+   "date": "Sat, 19 Dec 2026 22:24:00 GMT",
+   "vu_le": "2026-12-19T22:30:39.279285+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "AppLovin stock: Binding USD 1.5 billion Criteo bid targets EU growth - AD HOC NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRWFBNjNYbmtua2NKVkRNMGFRSDEwRU10aWVPNUtUMHdSdlBPdzNjWmxNUzdPQk1CbVpWSlNOdjRUck9RQzJJeF9RS1VYU0FiY0NpZG1tQlRzZjBZMl9EVktTTlhfR3JTNWwxV1lDTDBReWlXWk5OSWNncjVBOWZka3NiQXNZRG5WblBQc1EwbUFkVlpVR3llYy1KUUl5M2poR3c3R2t1dG1VVnExcHhDekpBYkRGSEhxWlA4bnNrTzJaei1ONDZtQkRn?oc=5",
+   "date": "Sat, 19 Dec 2026 09:53:10 GMT",
+   "vu_le": "2026-12-19T22:30:39.279285+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Patriot Contract Wins Might Change RTX Stock Narrative - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0FGZXNwbVZmc2xqSGwwa04tNDFOcC1zUHlyblNFcHBYTWpYOXEwY1FCRTlrY1Bsd3pTckt6bkpRN09PeXN5TkJnTzg0MlM1aENXR1UtRk5HbWVsdmR6SDdjLWJYNlRTbHMtRmQ4RUwwZUljczZ4bWdnUzFTaHRTX3dJemdfRDJvT2x6OHpzWFItRGRGMTVsenF3SmZaNDEyemRtV2VnM0xZamZVeG95RHhjdnRkZHZ1OEHSAb8BQVVfeXFMUEhWcmdTWFNPbTNPSGV2eGRob0JlLU9fWUNFVFVEYjZSZXg2dllhZFl5S1BidjMwQ2wtWGRKZHFueTI2Z2pBOWdRLTNWbkQxNVhJS3EtWUcxdGpDOTlRZml0SVgwbFFaaWJQY0s4LWE4TnlMRW56LS1GMzU3aUYzRElOcmVEZGdjUTEtM1RmaDJsTkdreTdLQUVMVWU1R0FYVU9VWHl2QXdZeE1HU2RVamxRVzdsa1VPazVDbktqc0E?oc=5",
+   "date": "Sat, 19 Dec 2026 18:10:14 GMT",
+   "vu_le": "2026-12-19T22:30:39.279285+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Rocket Lab Stock And Other Defense Names Tied To Huntsville Space Command - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOc1pWU0YzdmN1MVRFVjE3NzFUekdvTFcyRXM3Z0lGVkVRNk5qQ19BekZCTEwxZUdQQ04xbzdZMHlPSnlHMlN1WlB3enJKd0txaWZOTWFGR3oyMDdLMkFzUUtydjAtWHRQYVBEemttQ2xXRnE0THdzWVdSRzhkdWw1RlhOS3ZVa0Jrc25FX1o1N05wZnQzYjFvekZwakZrSmpfb0xkTVVyZEpuU2xvUFdBMUJJZW1WYmY2aDdpbjhMc0plLThoVm9sYzJQUzZmRm1LQUVsdTZkM1A0eDUzYTVR0gHkAUFVX3lxTE5VLW9vWTZoWXFoOXVvZjhSZU12dXNKdzZqSG1aRkV6bEw2UjZmdHlrdDdIaWtqbVlVTWJvUDl2S0x1My0xVll3aUt6eTZsVW5Zbl9qYWJza1JZakFlZk45NnhtcVl2TUlGeDZfOHl6dlVPbHFyU2dXN1hGR3RGME9Db1lLcUFOYm5kNnFuYWJ2cEp6SVlIWXY0bWJCSEdOTktZMzBLMWo0ZEQ2VVdhMllGaFlkT1BmcXJGbzYtUVpTTmJGM1ZIT2VDY050YmRjOEsxMlVqMmYtdmZ3RVlhT0FiNEZsdg?oc=5",
+   "date": "Sat, 19 Dec 2026 22:10:17 GMT",
+   "vu_le": "2026-12-19T22:30:39.279285+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market - WSJ",
@@ -6489,83 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jUF9aTzRtWnhVMnpFZnVZeVdTaGJ6Rm9PUEkzdHZlVDEyUldVT1pBTWtiOFBBZzJzcmtLdk9oUVVSX25ZaHhmaW5wbXl4eFRtZ281aWRkbzFMRk9vYWJmX2kzWGlxNWpV?oc=5",
    "date": "Fri, 18 Dec 2026 13:29:54 GMT",
    "vu_le": "2026-12-19T09:50:40.377027+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Should You Buy AMD Stock After China Said the U.S. Is Willing to Export More Chips? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHBqNlBqNldnS2RXXzEtQV9TanZZa3hCVU5QX290Zk5fZ1BjNnc4NDZBRDVkcXZ3WkJ3Wlh2SXREWGhKQjVUVXUwM2hDUTJhbFdPc25QOXZfY2xFb2Jpc3hBR3hhNHZGbFU0MEZhQkhQcEZrQXR0N2c3dWF6MUNMN0RaQWJPMzVRYjRPZmRYcFNOcXM?oc=5",
-   "date": "Fri, 18 Dec 2026 14:53:01 GMT",
-   "vu_le": "2026-12-19T09:50:40.377027+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "From Evergrande to Agile, PAG digs deep for gold in distressed property sector - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSm1WVUVkdnNyNGhiU21QWlRNOTdIS2czWlNRZHBmQjAtNXpPa1hRVFhJaHNzMUl1UEYyejYxQTYzdEJsSVpPemhhVjd3T05rTnhJUHI5LXEwbEh5M2RVOWxCa2UxejJFTTRSSDdsWjNqVU41X0tSRVl3NDI2dVNGNWpncVQyRXpmbTNLZk92THQzT1pjWG9OZ1BLVE5OcVcwd0lWVktIVkNWMjhU0gGsAUFVX3lxTE1KbVZVRWR2c3I0aGJTbVBaVE05N0hLZzNaU1FkcGZCMC01ek9rWFFUWEloc3MxSXVQRjJ6NjFBNjN0QmxJWk96aGFWN3dPTmtOeElQcjktcTBsSHkzZFU5bEJrZTF6MkVNNFJIN2xaM2pVTjVfS1JFWXc0MjZ1U0Y1amdxVDJFemZtM0tmT3ZMdDNPWmNYb05nUEtUTk5xVzB3SVZWS0hWQ1YyOFQ?oc=5",
-   "date": "Sat, 19 Dec 2026 03:00:13 GMT",
-   "vu_le": "2026-12-19T09:50:40.377027+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "My 3 Favorite AI Semiconductor Stocks for 2027 - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTkF6c2dUdUVnbmhZTWNETjV5YVJMRWVIVnNyVkw5VDFkODU3YmVFTGdfeDNnTWhocjFuQjJmVG56Z3VfVGxGZDNTeTMxZnlVdTB4Qmx5aFJwVDBhWERPZVJyS3RtaTdRbFRlQTJDOHVKdU5aTDYyaVpKN0lMQ1J4a3k0enk?oc=5",
-   "date": "Sat, 19 Dec 2026 09:26:02 GMT",
-   "vu_le": "2026-12-19T09:50:40.377027+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd05rVnBHcXo3QUdIV25KclV1VzJLOFdVbDNwU1RLdDl5QzVFUXNnWDVpc1dQX2V2Uno3QmdMVFJUd0NGd1AtQmJnRHB0amVhNFBXX20tbnpwZ0QyNmJRRTVDb0lNa1BOZDE0TGtoMG9uZ0MtRlJ4QzRrY21ZM1o0dVVVOTBxUWtVLTluTTJUTHpuVUg5T2g1V0E4Qzd2bDB4LV9fOUF3WUU0U2FxNEFwMkNkcENRdw?oc=5",
-   "date": "Sat, 19 Dec 2026 08:44:06 GMT",
-   "vu_le": "2026-12-19T09:50:40.377027+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Micron's $63.6 Billion Earnings Beat Fails to Stop Brutal Selloff - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZjZOVFdJOFRHRDB2Z3RqVjgxeUY0a29BR0czOEd5UHpoV1pFQUNLbXFSV3VJSnlVSHJpTGNZRktaSWxOSkJsNjMwcjI0SmZnN0d5WDhXLU80cmdsXzh3OTl1VnA5TUNYUU1RRVF2WXQza3IwbkFJQ283RUdaVkVQUThuU0RCTGlsZDVFalNJcGpkZEpYMTZzeTh3?oc=5",
-   "date": "Fri, 18 Dec 2026 13:05:10 GMT",
-   "vu_le": "2026-12-19T09:50:40.377027+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "No More New Wars (Except With Cuba) (CAC:IND) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS1JDTlVkX0JrTTc0UHZHU3pwanFnak9tZjd5YXlGeVNoUVhfY0tQZkxfdlRjNFRTRjdITm9kUWhkVGg0NXhFR01IZGRHRXN4bVRxS3htNzVBY1duMVZHYmJJMk1tM2xLTVQtWjNkcWFBZjVuN0dyTlA1X0RKdTBzdThVc3UyVlJWa1ZYME1PeTdKUlJCdGp6eG12a0pVR1oy?oc=5",
-   "date": "Fri, 18 Dec 2026 19:39:52 GMT",
-   "vu_le": "2026-12-19T09:50:40.377027+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Retakes $47,000 as Record 14-Day Fear Streak Ends - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbUI3LUdlUEI5QWtCR01SZWtta2ZFSWM2S1Q0OTlnTngwOG9yVFZmb25saUdJbm1nOUIxZHNlQzZ6QXhBUUk1eGVlSDBfQkEtNlhYb2xqZExHTVV5NkpDLWEyZHVuZVhTZUtCWDJ4Um9XUUFZS1REcV9FWE9DeTR1Vkc0LU9jMVc0SXc?oc=5",
-   "date": "Sat, 19 Dec 2026 08:01:49 GMT",
-   "vu_le": "2026-12-19T09:50:40.377027+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Micron warning stalls chip rally as Wall Street opens flat - qz.com",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RS1lmMjBNNzM2TTBaOHJuekNBcWYzZ3BadGlTc2FDV19wRVp6bm9HN0p3VHhPOE9faVBQZTRFTDE3UEJIaU9VWG1CcDFXMk1QS1lDczFLV2hFT3RZOGtoVlc4NnBOUlBmZlF0ejNMMlVXNUlIQjN4aWtB?oc=5",
-   "date": "Sat, 19 Dec 2026 08:03:45 GMT",
-   "vu_le": "2026-12-19T09:40:41.198795+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Taiwan’s Foxconn helping with a probe into theft of computer chips sold in China - myMotherLode.com",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQUlkeFBwbE5RbEY3VUMyNk5xazFyeFpnbFEzNGRpSHNVWC1WQkFjUFFDdjZwaDZhQ3BLeG12LVZkUVpCOXEzektoQzhpUk9jOVRMdjZpWDkxb0lFTlpYWDBLcGNMUi14Z0FuVEo3Y1lzZ3VDTzVFOUx4U0Jyd3d1ZV9FTENrcTdnWjJCQm81UFJBUGhNdG85a0ZxZkZZX2g0Smw3NjFIbHNGM3hFQjB0cTNUMEpvVE9Eb0QwZHV0eVlTUGxXNUln0gHMAUFVX3lxTE01bTc1N1FhQmFqMHVRZFVmejhlRVNVQ0dkUEZFLUZUa1RnUUhKWmJTbElTMHVtMGxGLUV6aGxBWXNRcndnMng4SFNmaEZtQV9xWEtGTmNKZGlWbGtMT2pfMG50dHFLLWwwWGJmVGE2ZXBmT3o2TU1uWHhKenA0d0tHM0JjNWprSkpDQnFZUWpEZ0pCQWZtOVNQNElON2pTRjdaSmczenpwLU1oTFJobHl3X2tBOUdQUzczS0Fqcm5uNFlDYmVwUGNJNUdXUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 12:09:40 GMT",
-   "vu_le": "2026-12-19T09:40:41.198795+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia's $30 Billion China Opportunity: Can NVDA Return to the Chinese Market? - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcjBjdnRmZm4xQzZ1SFk3alMySXMyUEZWMXRvSGJyOG1oTHdDTXhjMG5kTTZMVFdJMktXY1l5SHl4a3JHNDYtVE50RlYtUDRGYno1UUdmWE4xaHBacW5adDBkVzc4OU1JSU9wXzh2RERrVUpEa3JCTGh0S2JtSEJzU1lKM0ljalFEa1Z2ZGZqRnBROU9wVE94RmN6dG95eFV0WEtTdXFneUVEUXpabHF2MTVUZw?oc=5",
-   "date": "Sat, 19 Dec 2026 03:32:40 GMT",
-   "vu_le": "2026-12-19T09:40:41.198795+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "My 3 Favorite AI Semiconductor Stocks for 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEhOVmx6ZkdwMHhyNHFFTU1hZXJyZ3NNWEFpYjhvSzFwbXY5LUlfQW50SVVrazZSN3RWMjVFMnBrcFJJME16bWNXZms2OXc5eE5oTGpTUTk3ajd2bEdnOXVkZWU5Z3lzbFAwNy1GMVNSWDNRcTZ0N0xFcUhvR1l6OENMdlQ5WVRFWXlyNG5iTmJfR0I3SUlRMV9ETGlHYnM?oc=5",
-   "date": "Sat, 19 Dec 2026 09:26:02 GMT",
-   "vu_le": "2026-12-19T09:40:41.198795+00:00"
   }
  ],
  "erreurs": []
