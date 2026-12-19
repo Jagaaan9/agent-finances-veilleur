@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T21:40:43.596902+00:00",
+ "mis_a_jour": "2026-12-19T21:50:40.273617+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44251.36,
+   "prix": 44318.46,
    "devise": "EUR",
-   "jour_pct": 3.29,
-   "mois_pct": -22.94,
-   "volume": 88.86651711,
+   "jour_pct": 3.44,
+   "mois_pct": -22.82,
+   "volume": 88.96927135,
    "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nasdaq Surges 5.5% in a Week as Wall Street Stages Historic Recovery - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0paT1VDUEY2SVp5NmJyYTBUdEVOZ2pNTmtoQjVtaUItS2xZMDdXanBkWFVwbUdJMjBCSTlYQ2dHNGJVeWI4LTJRNnE5eEZqakNTVUxueEh2VlVVcXFGQWRYa3J2UmplOVA2M2pqdlVsUlZidUtaQ0ktSTJ4Z0lYaktSVDVqV08yMWF0X1F5dzhVWi1IMlFtOUlZVQ?oc=5",
+   "date": "Sat, 19 Dec 2026 01:58:59 GMT",
+   "vu_le": "2026-12-19T21:50:40.273617+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed? - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQQ?oc=5",
+   "date": "Sat, 19 Dec 2026 09:14:39 GMT",
+   "vu_le": "2026-12-19T21:50:40.273617+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Wall Street poursuit sa hausse et accélère - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSGRfQjRjbjZuVVVONXZtSHBDcnIyNUo3X0E1ZUVaV3FpTHpoRG5vam84SmhFeWwyZkRaMmRjSVZBNlBocHhXOHZBZ0dPOEFnY2JtSW9oRlRMNkxrQ0pmNWJlTHlpb29wVFN3UV9CNEotaEczUF85WHc4akVULW1wVkRXcU5SVmlXQmc3RXZSRjhSNEZyTWZoR1hndVFLMUpPSURWR2FGOWNia2NnUjIzMkFwbzhJdDMxZE8tYVh4cGt2LWlJUzhmOUpuMHlNX3g1OTFabzdxOUd1cWRZdFk3RGtlTVlUVG9UY1Rjb0xXN3hXd0FDc1gzT3FfZkhtZFBvdVkzTFdn?oc=5",
+   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
+   "vu_le": "2026-12-19T21:50:40.273617+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "NPU Games: Six AI Chips Give a Humanoid Its Eyes in a Dodge - Hackster.io",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQklscFBuVnc5MTRydFBOTnR4TUVXblJ3U0V5S24zNEZtNklmOXNodnhWZDVmVmtoRS1hdWlaZWUzRTdDS0F5d01leTFDWDJxSENWelNWTlVKbUpidy11NlNSWlBlSzQtR1VLbHlrLUhJRHNpOUowaXBfUFFvSEZNUnU4ZlN5M29vTDBBdnR6VFctVkV4aVRWLWJUZmI?oc=5",
+   "date": "Sat, 19 Dec 2026 21:46:58 GMT",
+   "vu_le": "2026-12-19T21:50:40.273617+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Brazil stocks lower at close of trade; Bovespa down 0.02% - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGUwOW82MU1razVIVHdhZ0FYMmRPQURkR0EzcjBOTHY0TkIycExiNVp1SW1tQTZxLV8tZFF5b3hueFJzUEVwV0l2bFkwa1U4SGpZQkRzN1czM2VUTnE3WGlYbnprRXBnOWZkR2F4dUJoa3U1X2lxVHlUYVFMTGVPemkyRHROaVJWTzZpRkFrdGxST3ZCYk01ZTlaM3NIMGRuc0JQb29UREdiX1RHcFozMA?oc=5",
+   "date": "Fri, 18 Dec 2026 23:11:45 GMT",
+   "vu_le": "2026-12-19T21:50:40.273617+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdS1YNUhZOGhzVmlnYWlqT1BKZ1ptaXZDb1ZNdnFJdXZCTk5NaVkwNUdQLVlfWFJ6Tzc5eWhyMExLS1pVbVZsVkxKcE1HSnR3NDNoOFVvRDNVSEZ6cHAteTJXMXVabjRQbEZNQVVOY2dCYjJ0MlNZOEhGQWJKRi04emR3UEw5ZDFuajZIbVhpcWd2cmUxbFE?oc=5",
+   "date": "Sat, 19 Dec 2026 20:49:36 GMT",
+   "vu_le": "2026-12-19T21:50:40.273617+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic market cap tops $2 trillion as stock soars to record high - AOL.com",
@@ -6523,48 +6565,6 @@
    "titre": "L’action Anthropic bondit de 12,78 % avant son entrée au Nasdaq-100 - Mediaterranee",
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZU5ZbkJYNkNHNW9NYTJVdWYyQ1NSaUVJaExKSnpuUDBzLVBTd2NUSHIwZUtwTG1pNkw1dWNzaW9WR0QxUkRMV0VQaHdOdU4xWnJjUGt0ejl4dUNFY0Rhb3J6THdsT3JvblI4TUxTZFJFbFZCelNrX0lRcTQyVmtNazJ0S29qSm0wV3RIOTgzcFpNT08yY0c4eDRqb2dxRU5POGlKRnZBU1Y3QQ?oc=5",
    "date": "Sat, 19 Dec 2026 07:40:54 GMT",
-   "vu_le": "2026-12-19T08:40:40.828605+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China stocks lose their lustre as AI euphoria gives way to hard reality - Bangkok Post",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTmlJNDlKbW5PZmRVM2pOWVA5aWx5M2ZhX3Q3TzB3U0JXVTZucE0wcDNDZUQwWnFFRk9QYkNrUkF4Xzl2LXFlUDVOZ1F6M05Tc3NrTEhiVVVoVzdONVBTLXA2RmFYMjlpR1ZGdkJKMGRCX29WRkUyNWRuRHNuRFhjNkh4SzgtdXp6VGdEN2JrTW9wZEtrdENLbWFuNWw2enJJVjhiY0NDbFh0VjVHY0d6RmNEQ3hyOHhRZHA3VFNreldZQQ?oc=5",
-   "date": "Fri, 18 Dec 2026 09:12:00 GMT",
-   "vu_le": "2026-12-19T08:40:40.828605+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Trinseo pivots from seller to buyer in Americas Styrenics deal - Plastics News",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zOHFFSWhPaVhDUFAwQTBJNHZqTnZmVEJQRTJ3S0RkVnJ0d3RIbjM2bXFoM1FjemxDby1sUU1rRHR1dGl2UDhFc3dmcVV2RzctcWlPMERyWE1kT01SYXNkNjh6STR6amllTkhiOGpwOVg3U0locGc?oc=5",
-   "date": "Fri, 18 Dec 2026 19:06:00 GMT",
-   "vu_le": "2026-12-19T08:40:40.828605+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SWKS: Amendment: Skyworks Solutions Inc. filed SEC Form 8-K: Financial Statements and Exhibits - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbjF0ZC1iNGs2VDE4eG1xRGxFRm9aS3dYRHh6NS01NzJUejFTRVd4d0FPYmR0aTRHbTAtcGp0ZUktQlA0dnJLTWpMOHNlaUtSV0d3a1JBcU5hN3JZbWZFWEl6SExGSEVadVIyWWU1emlicUd6aTRmRjJQajFqRjAxRllYcUtxbVBPZ3Rid29zV0tmNnM2RHBscDFQY2JxaXYxYWtRN3BCcUNYS0FaVlNodnFodTU2Zw?oc=5",
-   "date": "Fri, 18 Dec 2026 22:59:35 GMT",
-   "vu_le": "2026-12-19T08:40:40.828605+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Marsh McLennan (MRSH) Stock May Be 28% Undervalued As AI Growth Outlook Improves - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMWVESlEyak1lVGJSdlFQdnYzVXh4ckY5N3FWN0czdHRENkU0UnZGbGVNVFJrQnp5aHVYZHl1T0o3LWRkQkFzV3JnZEIzY3RmZWZaWjZ3NTR6bnhtMVNSd0J6RmhPczlHWmlwX0hnek5wRlNxcTF0a2JYM2NmV3RPUk4tWlBiTE42OF9zaGxRdTZiVzdNMEdFdWVR?oc=5",
-   "date": "Sat, 19 Dec 2026 08:09:04 GMT",
-   "vu_le": "2026-12-19T08:40:40.828605+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Global Markets Today, Dec 19: Nasdaq Surges 5.51% This Week, Oil Near $90; What It Means for Nifty - NiftyTrader",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGJNZzFocVB0cHpkLXRSRzN3VUl0bmkzLUE3dG1wbEdqajY1S2xTcXlndmZuTHRsd1pJUXM5alM5d3BBS0t1VFBFZGN6OEw2VVBLTXpJdUl5NTJ2MWt5X09wWlIydVRHRFJmUWdpQ0hfZ3M1VXpWZ1FEZ1FXcjJuREVB?oc=5",
-   "date": "Sat, 19 Dec 2026 07:38:50 GMT",
-   "vu_le": "2026-12-19T08:40:40.828605+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Can LMT's PAC-3 Edge Development Boost Its Missile Defense Business? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNLUZaVkczT2M1dGNUekJ2M3N5N1NZeEFGb1VIaWR4TTNUODlCR181RFBtWkluZlgyaFJnY3BiOG5CQ1lrSGw1OUJuUjA4T19rRzRzY201bVl2Z2pDYk1ieUJtVktBVDdLTFlxOWxYUzVDWjQ4dFJLNG4zdGl5T0tnR0pncFM3TkE4QVV0UU01VE13cDREMjE4QU5VM1ZjSHc?oc=5",
-   "date": "Fri, 18 Dec 2026 11:59:00 GMT",
    "vu_le": "2026-12-19T08:40:40.828605+00:00"
   }
  ],
