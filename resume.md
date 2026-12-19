@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44300.09 EUR, jour 3.4 %, mois -22.85 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44287.35 EUR, jour 3.37 %, mois -22.87 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy, World News - AsiaOne.com
+- [Intelligence artificielle] Why is the world fighting over AI chips? - Al Jazeera
+- [Résultats d'entreprises] Wall St rises as megacaps, financials offset Micron warning impact - Livemint
+- [Défense, énergie, matières premières] 4 Defence Stocks to Watch in India's Electronic Warfare and Radar Systems Space - Equitymaster
 - [Banques centrales et taux] Les responsables de la BCE ont exprimé des avis divergents sur les prévisions d'inflation- sources - Boursier.com
 - [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance UK
 - [Résultats d'entreprises] Micron Beat Its 86.25% Margin Guide and Guided 87% Again. Its Margin Has Stopped Climbing - TIKR.com
@@ -454,7 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama
 - [Intelligence artificielle] Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy - ABC News - Breaking News, Latest News and Videos
 - [Petites valeurs en croissance] Clover Health (CLOV) Stock May Be Overvalued After Its 317% Run - Simply Wall St
-- [Pays émergents] Mahindra Manulife Asia Pacific REIT FoF ranks among 5 bottom-performing international funds in 5 years. Is it in your portfolio? - The Economic Times
-- [Crypto] Bitcoin tops $47,000 and Ethereum gains over 3% amid market bounce - UkrMedia News
-- [Chine et Asie] Hong Kong Stocks Rise as US Tech Rally Lifts Sentiment; Rayson HI-TECH Shines on Debut - marketscreener.com
-- [Pays émergents] 221 companies in IPO pipeline: Nuvama's Shiv Sehgal on Dalal Street's next big liquidity test - T
+- [Pays émergents] Mahindra Manulife Asia Pac

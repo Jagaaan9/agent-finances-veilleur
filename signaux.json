@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T11:40:39.597559+00:00",
+ "mis_a_jour": "2026-12-19T11:50:39.016178+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44300.09,
+   "prix": 44287.35,
    "devise": "EUR",
-   "jour_pct": 3.4,
-   "mois_pct": -22.85,
-   "volume": 49.88477872,
+   "jour_pct": 3.37,
+   "mois_pct": -22.87,
+   "volume": 50.23458803,
    "volume_relatif": 0.2,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,34 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy, World News - AsiaOne.com",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTm5LVENJRXB2MHp6THhMdFRIdTU1X3JkRDVPUkg1TC14aE1tQWpFM1pjY3owZi02M1d4X3gtbkNqUnFSLVJ4anN2NVplWkUzZ21xMHNDMmZaU0xfMnFpcFJwZWxrZE8taFQwSW5VYlFCVm9USDhEWUhkelNuSWV2SkQxOFlmZW9pbFFiY1JEeURvMWZpNEhYQWtMOVkyWno5VVhRQg?oc=5",
+   "date": "Sat, 19 Dec 2026 08:32:09 GMT",
+   "vu_le": "2026-12-19T11:50:39.016178+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why is the world fighting over AI chips? - Al Jazeera",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5",
+   "date": "Sat, 19 Dec 2026 11:37:30 GMT",
+   "vu_le": "2026-12-19T11:50:39.016178+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Wall St rises as megacaps, financials offset Micron warning impact - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFU2TlM4NnFzZHVFQTlJM0dGNGRxSVhldzYyODVVQWJGQWYweXhvNTRBdk44NjVmaUNPcWhNdWNhaloyRlNqT1RsaFZCNzRpUjktMVl0X2ZwX0NoM1lHYnN4eTlZck5IcU4xU1dCbllaUHdYbS1zc3ZoYUJWWENQNkYzRWlYaThoQzdLRGZibm1lNkNUVEVHd0VoZ21fbnpYWEpvLXRCX2ZJQ0U4UDF3YkVkOWxscnJ20gG-AUFVX3lxTE9PbklhS01oTHBSNy1oN3pCYVRWWEE2RUljR3ZhaVZfcHpZM19XQlNGVGV3UHFGVHlzX0hLMDhJV05rSFhFSGoxbFdseE9ZdGNreHhJM25pZ1Z0U3RjZzh0S1Z0S1FLWnJpVGtyNGlXNnE5VmNCQjVtTWV5YVh3TkRnS3JjNGRTaW9HS19SUFNVOTZSV1RNZk9XZ0NVNVcyY2RtWFh2T3hzU2NYVEI5R2ZRakJKSTB0eTZBM3o0LXc?oc=5",
+   "date": "Fri, 18 Dec 2026 19:30:50 GMT",
+   "vu_le": "2026-12-19T11:50:39.016178+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "4 Defence Stocks to Watch in India's Electronic Warfare and Radar Systems Space - Equitymaster",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbXd4MWVUVFAxelFBYm5UVlpmVXY4b2ZjZUhjRXRjT2VjR3k2UU1GMlI5WjliMlVYOVkzdXlkdXhMQ1E4WnFQdFV4SmlrOWVvV2NaTHdleTl4SUM5NlNGR1plRlVNZ3VaNEF3dE5NLUZSUHFhaWVLNzYxTWljMXFqOENyVURxeG5jU1ZDYXZ1bm9GcUpIOC13cHNPX0JQaGo4MFpHWFdhaXQyY2x4eGkzRkdzTjRZS2xqQ2VrN0pmd2hSaUhBSEEwWkpTMzRWTDlnaTRqY2UzTGFiMUFjT0R2TWl3?oc=5",
+   "date": "Sat, 19 Dec 2026 09:04:42 GMT",
+   "vu_le": "2026-12-19T11:50:39.016178+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Les responsables de la BCE ont exprimé des avis divergents sur les prévisions d'inflation- sources - Boursier.com",
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNTEwYjlIOHRKc3B4dDhRUGpGUGNwUkRUVVFoVnEtd0lwVDkyTWxuTVhELVZ3akpnR2M3eUFzZUtPZ1BhcFFPczRPTjVtRWlvTVMwbFdsdmVSY0Zlc0dCTlBadXlFUTBFR2lNelFVTXdJalpKcVhiUE0yOHVra3FmUjlsc2R0VTNQZU5PbDUzS0JMd1EzNmFNWm9ReVBMOHNNOG40a2Q2d3N3elJsa190LUd6YnNVSnRGZU4tZjBib29OY2pEZXNsQldvSGFTSFVhLWR4bDB4S2cxcHMwNDRJblJyZ19iOEFy?oc=5",
@@ -6537,34 +6565,6 @@
    "titre": "Amoéba : AMM d’AXPERA obtenue dans 5 nouveaux pays européens - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOVWlubE5Ja0JKTVdvbVppbEZ1bm8wY3YtaUE4cHdFOENWZVhfTDdfbmFGRDZySFV2anVnUDIxVlBtbmMzbXFMalA4bmd1Vlo1THNVMUFKNEs4YzhUdmZuX1FRRS1RYWtkMkJzWmJtbVh3a0oxOXdYdEJqZ3VrNnhNNVMxTmZNY1RaVGg4MmE0Z3ZtcE1tRGRBVGNNQmN5U0h1VlBPckV5YVpxbFRYbXI4ZEY2cFN2YjE2Y3pKM3BuV1piSkFWOW1aU3Q4Y0xDVlJiSmFYY2pZU3k1UGt4SEVXOXlReDBiand1UUxta01lVHFmQ2doMEJwdlJhRHJFODVnOXJGWE9OVzR2ZjZGZlE?oc=5",
    "date": "Fri, 18 Dec 2026 12:35:00 GMT",
-   "vu_le": "2026-12-18T18:30:39.265571+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval - Webull",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52dTUzOEdjcXVrb0hwV1YzbnlEYzVSaXZBM0FNeng3YWlOUEZjN3I1eklxTUwyUkxCNTRZOW5xdWtxTHZuYXFVSzNPMlY2YXFlUmlING1BbXg?oc=5",
-   "date": "Fri, 18 Dec 2026 11:22:14 GMT",
-   "vu_le": "2026-12-18T18:30:39.265571+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Wall St rises as megacaps, financials offset Micron warning impact - Fresno Bee",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KSGEyWHFjTzhJcHBQQ200ZHdIelZuZXlDN3RZbl8wZjhiVVVtNThQbUpVNlVaX1dqekFkdTBQdi1uTXhEQlRVbmNGa200aTFPMktkNmxpRmxES3M5bjZmeXhjeFpiUTdLVTNJNUNn?oc=5",
-   "date": "Fri, 18 Dec 2026 10:54:00 GMT",
-   "vu_le": "2026-12-18T18:30:39.265571+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Darden Restaurants (NYSE:DRI) Releases FY 2027 Earnings Guidance - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHhsRS1TUHlwekVvdkk2aE1tRVFJQjQ1d3VNOXF1eC14RU5JUVJkWk5lOGhLTkNEOUg5UmxuMjQyUUdSRElqR2owZmxDYzAxcWtYWkctQk5BSDNLT2dhdmtNNUZ4ZGxTdEYwLW9wdEwyRjRhWXNZUXVuem1tR2syWWxzRmdBUEEySzh0eUhsWlZoZkV2bHBsclp0d3lTNHBuRldBeVNsMzV5NWVNaWw5MDl2NjNfTkdIT3RJLUw4QVluQ00?oc=5",
-   "date": "Fri, 18 Dec 2026 12:32:12 GMT",
-   "vu_le": "2026-12-18T18:30:39.265571+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Commerce Department adds 47 new names to Entity List, including Megaspeed Indonesia - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLUM0UHEybk95UlBTa3BZeGZObjlXejFrbzJSZzdaRnJfWHpLS25HdGh3azV5dVlvWkgwZTZhTWdmTVNYckljY0ZpaHVUazY3ME8xS2dURDdiYTVSdENEZU1rbHNmcmcwY3M5OTRJQ2l2dGMyNVZPd2hpYkdFaV9sS05TSG1SdmoyN2FSNVlMbDlGVm9UT05BSXVlajlWRDFlSkRVbDZ5UXVscXFxSm8wQ1diOUhxMDUxc0ZVSg?oc=5",
-   "date": "Fri, 18 Dec 2026 18:21:33 GMT",
    "vu_le": "2026-12-18T18:30:39.265571+00:00"
   }
  ],
