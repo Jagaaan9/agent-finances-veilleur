@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T19:10:41.143601+00:00",
+ "mis_a_jour": "2026-12-19T19:20:40.566901+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43933.03,
+   "prix": 44027.57,
    "devise": "EUR",
-   "jour_pct": 2.54,
-   "mois_pct": -23.54,
-   "volume": 81.53327222,
+   "jour_pct": 2.76,
+   "mois_pct": -23.33,
+   "volume": 81.75695419,
    "volume_relatif": 0.32,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream - Scripps News",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcXFkUU4xakk5VEk0cThRNWlVNlI2aDREcTZrVlVPdHFVSmRKZG9ZNG1WbURyR0xyc0lyZ01oaVUyS2tjZ2JZS0JpRVVvRkpaTjlIVmJ2Vjl5ckhFVWVKaUZZTTJNa004YmdJR2lVMzB4d0pUZklSU2ZWNXRmUkNtSDN5MzhVVUk3b3hKcXRCRXBkRW51cEFtaHptZUVMcmpDWjhGVGVxVmpQclZHMUs3cTRjZXlZMTJqRFRtN2diVGxPMVo5Q3c?oc=5",
+   "date": "Fri, 18 Dec 2026 20:33:42 GMT",
+   "vu_le": "2026-12-19T19:20:40.566901+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why Is Nvidia (NVDA) Reworking AI Chip Sales As China Scrutiny Grows? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZWVBMFBSXzIzN3lscDMwWko3SzU3elA3UUNVN1I4S1E4OVM1UHF2Y2d3ZTBKMkFudkc3TkViQnp4X2RLbmNxUnNLWjZmb1plRHBhbDFIaC04WTlmb21WbkdoalIxaEVhb3EwY0ZoWkYyNkdyMmNaVmlqbi1YYWJiel9qNDVCdEdRWGFpejNZY3RqbjVhV1VaT2xtYlZhSnU3YTJsUkh0Wk5SYXhFc2NKWE54TzROS2hTZVAxU3ZiRlNBRnNZWmdwdEtGRdIB0AFBVV95cUxQSFlpN3lncjFSUnktN2ZoSGJsUlpJeElmV2N1N2VaTUppeEh1WU5zMjZHYXZJempwSi1UbDhNOFFKZFZIbkJ1bjNTaUZWcTdJZmZHTnl3UzhnZnFaOHJSeFZsYjlDWWJVYVY2LUdNNjViY0FjOXI5WU5wOUVSYzRuQ1VfVjZnQ3lyYnNteGV3OG91M0xQbEJKSEZPbkR4QlZjd1lLRHV3REUya2hNb3ViRXJnRHFoZnB1R0pqRXYyczJrdzd2VDRvN0g3Y2NXakZY?oc=5",
+   "date": "Sat, 19 Dec 2026 19:12:12 GMT",
+   "vu_le": "2026-12-19T19:20:40.566901+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "DoorDash stockholders approve Instacart share issuance - AD HOC NEWS",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVTdlYlU0dkdYbENRR2dGMmdCZkw1MUU4SE5hRGNWeFNpX3RNenZweHpWdVBDMVJEQjJnQ19JLXd2X1E1XzFseUVQRmQ4cnRQT0U4bDhFZldDYnVleWZ1VFN3aTNKc0lST280NU4ybFRBVzBrQ2dPR3hzSUhFU0Zlekp0T1lPZUxvOENIMVo2TDFabVRSVE56VllOV1FoWTcydHFLOVlCQ1c1S1lDaEF3RXRpcHlid29h?oc=5",
+   "date": "Sat, 19 Dec 2026 10:10:52 GMT",
+   "vu_le": "2026-12-19T19:20:40.566901+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Citigroup (C) Could Be 25% Undervalued As Leadership Changes Raise Fresh Questions - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYl9VOVlvWEhTcW16Q0VGdGIwcTFmV0U4QUFjb2kxM09hM2Uwc2YzUk9ET1NTcjhOeU5scmJzMnlNSzdKR0NCaXpWWUx2U2MzVThJQUZaN3Zkdl82NGRfQl9xVV96OUhQNW5pWkNWam5Hdlp2dW9JYWlsUld1dXI4cUY1dnFxTW1ZalMySXZKLS1FVVN0dFFNWmhUdkJTQmlMUVJxb1k3NFh0LXM2a0lDeVZmTDlNTUdKOHVaNtIBwgFBVV95cUxONzA4Zm9ELTBFc2VGQXo0bWdLN2FpbmkybFFaaUtUbURSVWY3MlZFT00tMFJvS05yUjZraUVpbl9Ubk9CSnlGY0xPa0txbEItY0pzdkh3LXFuWkRHYjloS2Q5WnVJeW1Pd3JKQl80VGtCblBsdDVibkNtQjBkQ0xrOFFGcW44SWtPUzFoRG9lbXlRc1hsQ1JmYXYtRjFnMEZvMUhnR0c4VHprcWl2aHVSTWozU2pYVTFmd1otZGV5SU1Xdw?oc=5",
+   "date": "Sat, 19 Dec 2026 17:12:13 GMT",
+   "vu_le": "2026-12-19T19:20:40.566901+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "World August Oil Production Drops - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EVnFtdXJvNGxFeVRmTGt5dVNFeWdYdmJjRUdxcURxakNCWmdSamFodEJuSWl0TXhWY0VQdVhCZFlBZ2l2ZjRWa1BZQ0ZTeGd1SWxsTnY0V2JqdjFILXlBVkNPQ1htT1NGVnR5VzBCNVFiVEZtc1NDd2lUbnZjclE?oc=5",
+   "date": "Sat, 19 Dec 2026 05:35:00 GMT",
+   "vu_le": "2026-12-19T19:20:40.566901+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZXlDZV9CbnRIdEZpS2xHYWNlSW5wRnlKdFBRSEt6ZlRtbC1qTlI5dFhVSU5lNC04cjNJQnNHZVRuOG9pNjc3WjNXTlJydnM5aThacHloaTBDeGFETFBvRFlUMlZ5SmRvbjFha0VQMjFjTGp3Z2NhQklpc1B0cHFGQUNuWklfTU5aOVQ0dGNMVm5PVnVMRDFjVjZUS0ZxOTZteXMxWGhZOXJTSGZHN3RqMTJtNkFRUTA?oc=5",
    "date": "Sat, 19 Dec 2026 04:13:00 GMT",
    "vu_le": "2026-12-19T05:00:38.596991+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "«AI Will Change the World, but That Does Not Make It a Good Investment» - The Market – Analysen und Hintergründe aus der Wirtschaft",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdS05a3JGaFlfd1BNRFFEbVhDczV1Q1RhMnY0ZUp2Yy03RGlHOGdIVVhzU29jU2UwRFAtWXE5VElXa2hYU252Vjg5Q2tNVl93d0ZDazVQZlZGSDhfUWtoQjdMS3phbEZiRlViTE9LdTFjV0YxeFYyMXFjdkNGV2FKMVgtWmpnUTFjNVpXcjkwVHBQMWo0M1hlRnFqQ2JrQlF1V0ZXZnktQmM2V2V4by1ZanRIWjZjeDdwazRxOQ?oc=5",
-   "date": "Fri, 18 Dec 2026 10:54:08 GMT",
-   "vu_le": "2026-12-19T04:50:41.248234+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Taiwan's Foxconn helping with a probe into theft of computer chips sold in China - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVWhHc19RakNnN18tNlBDZi1iTjlVcFFueUtYa3lnanJOSlZtU0VXZEE1NjFCdEVtVWIwSTg0OFQwYlpQMG9iMlhIb0d6UUZCTTlFWTRmaWlqMlNBMU1nT0RDRzVFWFFyclNINFlKS1JIa3B0dUZyVGpBQWo3NWdDX1FMUUZtVXB5SW1sM1RQYnhRaVFTUmoyLW1PNk1kc0tIMHVNTmJvdl9tZVNMY0xxZWlnT2ZzQzdnUnhibk9nSmlLWnZVTDB3V2szREFpVnd6dUFCR2xHblBmc1RvWmxLZjkxbzdzNGY2eV9yVzBWOS0wTy1yVnloM0Fn?oc=5",
-   "date": "Fri, 18 Dec 2026 13:47:17 GMT",
-   "vu_le": "2026-12-19T04:50:41.248234+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stocks: Southbound Funds Post HK$11.4 Billion Weekly Net Inflow; Tencent, China Construction Bank Draw Buying While BeiGene Sees HK$457 Million Net Selloff - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92YkhGcVBrdHFVRXRhdVg2RTI1dUhEQUl2cFNIRmI5d0NIalJtZFE2MDhrTE5GQXZnN3k3bThpbklXUkJzWmJSLWVUel85cFl5NDllY0ZvUGJtMWpUX0V6Qk9zLXR3RFBsWHdsZkpfRjBnSWpGeFE?oc=5",
-   "date": "Fri, 18 Dec 2026 13:25:00 GMT",
-   "vu_le": "2026-12-19T04:50:41.248234+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Intraday trading rollout stalls as DSE awaits gazette notification - The Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMTQ5Xy1WeUxRSUp4QXRMaWUwMEhXc3VCRHFpbWlUeDlGZTNjN2c3VzhPUFBsYjhYX2tSdEp3djVZNnVSMTE5ZnUwNUFPTVlObzVGSGd4SU9FVVlNdTdtU0ZkZXFLeW9fOVFWYUk3QzlHdVVYMlpsSEZ3dFA2LW14dU9ib05QdmpwM0RoSTRISC1BODAydHVFVUNSMWhBRS1BMDczR3RrYXBrQU16OTQ4?oc=5",
-   "date": "Fri, 18 Dec 2026 21:43:47 GMT",
-   "vu_le": "2026-12-19T04:50:41.248234+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "OpenAI seeks retail investor relations lead ahead of expected 2027 IPO - Beinsure",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3Jjck0tYnpJYV82aXUxWVl3ZVdTeTViblNfam9GcjFhS2kzX1V2NHU2WXJEdnNRcVc0UjlaVFEzaVBFQXVOdDByTFpGZEVQbVNFNUNZaHF2M0hmNVU4bHBKbkYyc3B1M1lZVkVhWXBkbTZlVjg4Vk9aLXo4ZzdpYlZNVmQyVE9NMXU2LUxUSFBWYWlwOUN0TV95UldIZw?oc=5",
-   "date": "Fri, 18 Dec 2026 23:29:38 GMT",
-   "vu_le": "2026-12-19T04:50:41.248234+00:00"
   }
  ],
  "erreurs": []
