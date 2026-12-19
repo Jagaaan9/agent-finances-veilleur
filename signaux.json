@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T22:10:38.668037+00:00",
+ "mis_a_jour": "2026-12-19T22:20:41.657999+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44077.8,
+   "prix": 44138.9,
    "devise": "EUR",
-   "jour_pct": 2.88,
-   "mois_pct": -23.24,
-   "volume": 89.42952082,
+   "jour_pct": 3.02,
+   "mois_pct": -23.13,
+   "volume": 89.5281109,
    "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Lennar Fourth-Quarter Profit, Revenue Fall on Weak Housing Market - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGxtLXFKOHBRNmxTUTRiMmoyNDE1d1ZoYkc0MWIzZDY0SWl1Y0xNU0pscENUU1Y4aHlkNHQ3Y3UyS1djdktTV2pIUnRMZWNLbWY1bm16U1FORWhwVUx2V2c4WHExSTlwZVJmdHg5VVJwbDA5S3dLdTRrV203YnVZSmhBMXdod3VjUE1TSk9RWXA0NDRMUjVLbWtIdTk3T2tLS0YwRzZndy1GUEwtOVluWQ?oc=5",
+   "date": "Sat, 19 Dec 2026 19:40:04 GMT",
+   "vu_le": "2026-12-19T22:20:41.657999+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocks have risen in Christmas week about two out of three times since 1953. Why that history is not a rea - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORDh5UVB0ZWVWSC1wM2hxVXlVTDR5TWNzTjhOalhiN0dHS05aODh6Mm1wMlFBUXhuT2llR2hjanhVcFRHWjA4dUR6bGJ4TWFXVnlnTzhuY2tMdWtIaGZqWFFiN21WR20tYVZqT0I5WHJLSlRfUWVJZWdfLU5KanpfcTRnemFrZnJuS2xfUndoZVZONjcyNk1NNmNmTjJZczVJb1VKMDVCOHhWYXZJelNHSkJDR3lIRVBNMkl4Z0I5emJNVmhDb2lxWGkzT3RhbW1aa3h1SWJBclFCeFVwbXY4ZGFodW9TQnQ3T25NUmt3TlplSmJUZldMbkpuT0VBV2xsTUJVcWcxUDhwMV85bWs2VEoxRHFYSGPSAZwCQVVfeXFMT2VaRzFxMDdfQkFKV0R4VE40Q1FEQWNubzRvRktMTFdaRFdZQjV1VjdMeGZPUE8xZHhGc1BMRzdWd24xRVdqTTRjeXRvS2dxa0FUSGxFYTVSSWJTWTdJcnQwOHAyX3JKQkg3eE9HZl9aX2daWHhsOUZEaENPUHdaMk9LSVQyUXNpTERoMXdQclYxa3N6c1kta0NVdmVXVjh3N0JCaUM3LXAwLTZkazhxSjNzbFFFSWp3T0xmT1dTR29HYXJxd1ZwLWJHUm5HT2FqY2IyRzlUNHlKNy14SFNjc3RGVEpUYktYV1phMF9uOU4zME9NbHJFeXFEZ2NkNmo4bThpOGJndXF1dzRwSmNHLXBkSkZpTzVsa1RSbjY?oc=5",
+   "date": "Sat, 19 Dec 2026 17:17:38 GMT",
+   "vu_le": "2026-12-19T22:20:41.657999+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nasdaq ASPA Construction and Ma (^NQASPA5010T) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mSDhUYnBRaWRtNlJwVFpFWkd5UG1BcWJZenAyU1dJbXB4ZnI5bVNtem1nczlraFhuTGw4UnNJNXRIT093Wm5JX0NnVU5TUE94aHVEbERvVFlzcktBU2Y0VFR4MTdpUQ?oc=5",
+   "date": "Fri, 18 Dec 2026 23:13:52 GMT",
+   "vu_le": "2026-12-19T22:20:41.657999+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Wu Xinru assesses ten years of RMB internationalisation - The East is Read",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zM3NFYXhESUhUNlQzMXlLUFcxeXRsYVQ4RjRxakwyUXQtaUhvcS1tVl9uVV9saV84eTZIRnJoNDE3cXB5R2ZORjJsTmRGZXg0RUxjQ2RGbjB3MTJsLU9OdnpSNi00XzRVaW4yU0xDcm8?oc=5",
+   "date": "Sat, 19 Dec 2026 17:01:32 GMT",
+   "vu_le": "2026-12-19T22:20:41.657999+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE9waXhFRzhuUEdNemUxR1c4NGFBczZvRjQ1Y2tLV240cVRzS2EyVWJHbE9OY0FjZEJsWk5pLXRJX1Rqb0otYUlvY2JBb0NSanpsYWl3NXlJV0VnMGlHZU9wWk1wOF9ySW9qU3ZXNFFycl9EcWI1RGRKc1RvcmJjMnpsOTg2U3F5elpYUjJWdml4M1JhOEVZaEZweVF0bDgyZWtGZVEwc1JMYzdEUmRxV3J6MA?oc=5",
+   "date": "Sat, 19 Dec 2026 01:01:48 GMT",
+   "vu_le": "2026-12-19T22:20:41.657999+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "FormFactor (FORM) Stock Could Be 11% Undervalued On Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSG0ybTg4bnJaMFRYTEJxbDlwaFJEMlhSTzE5WFdLeGMtX0NPTV9PSkw2MEVyX0gzRW9jSWtDZWlCX0g5bVdSWXRBUkNBaHBCUlp3ZUdBeXczRVZ3UURiLTRNWDVfdENPTlVPelpONldhT01GQWFPVXM2TXZaQ05RZ010UmFFbWZPNmpwREhkQ2ZXRUxYdzlEd2lDcXg4aDk5SEJUXy1uSGtaUmdPb2oteG5naW1tektIYTZ1VE56TWdiZHBvdFBMSUFxbGVPZ9IB0wFBVV95cUxQU2xNZ1NOREphQVhEYkhYZkFJZFhPVnVubG83UGZ0MDBJMDUwZ0Q2c2pFNXF6VnVrQkVmeEFWRElNaWtEaXd3Zlh3QVZJTkxteE9IRDUzNWJRaUZhTTJUZzNJM0RkQXJwRHlOQk5ybTJGTndTWjc2eVJWUDlVenJwcERwX24weDdGZUdKenM4WXJQamJWYnktTGZ5NnMyaFNKa2RuejdvNThMSzRBYlNzZ3dsMG9BRzFUTlVFMWNsb3V5S2RJeExxTDBySnZEUkJkcTJB?oc=5",
+   "date": "Sat, 19 Dec 2026 22:08:38 GMT",
+   "vu_le": "2026-12-19T22:20:41.657999+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Safran SA (SAF.PA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HQkxoQWpjR05xTVdoalVIZU1HZ2dHV0Y4T1djRHRDZFFtSnhoUEF4ckxrZWNuSW9LSXJYbEozNTktdFIwNkJYc0phR1NETWgwUXVIcA?oc=5",
+   "date": "Sat, 19 Dec 2026 14:43:49 GMT",
+   "vu_le": "2026-12-19T22:20:41.657999+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Bank of America rethinks Anthropic stock ahead of 2027 - TheStreet",
@@ -6517,59 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbEhOVmx6ZkdwMHhyNHFFTU1hZXJyZ3NNWEFpYjhvSzFwbXY5LUlfQW50SVVrazZSN3RWMjVFMnBrcFJJME16bWNXZms2OXc5eE5oTGpTUTk3ajd2bEdnOXVkZWU5Z3lzbFAwNy1GMVNSWDNRcTZ0N0xFcUhvR1l6OENMdlQ5WVRFWXlyNG5iTmJfR0I3SUlRMV9ETGlHYnM?oc=5",
    "date": "Sat, 19 Dec 2026 09:26:02 GMT",
    "vu_le": "2026-12-19T09:40:41.198795+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "First Hawaiian (FHB) Stock May Be Below Fair Value Despite Its $2 Billion Acquisition - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVjUyZENYMlFqM2d0aTBxNUdGTlUyekw0aEQ3bW5sZ0J1amYyOUxoVmdPQWNEY1QxMTIzY2kyb3RLYy1Lb3pQZU9RQXNGOFZTaWgxMXU0RTJIX1NTT2M0amdSM2RnaHJqUFlkSGVhdXVIbzFxQmYzdWdmT0hsQm9KS0pDZmc0WE40dlVBY2hqWk1HZGNGQTlnUW1iMUpsbkUyVmt1WFpxRk5XN2I0X0hPQk5yQTVxSVd3MHNXY1JjdVlpbW1DWTB6ctIBzgFBVV95cUxOdENRQXdKMzV1Q2ZhUE5qeU5MZWpqc1ZZeF9xRmZZWjlOYUpROW83MXNYUG5pMFFYY2tGWHhLNjNUR2FjT1Jjd3RnaEg0ckptd2VLUVhmN0pRZ2tzWW81bGRDdlRuSkNNRFg2N1dYcG5FeTduRGFURmJxRWM0OHBOMXRVdmFPUk9wZ1hsc1d2UW9UV3BKaVNPOWstSE1kN2RGZzBLcHVNTVhQLTlUZEEwRlhnSGV0Z1dFU2VxTC02SUN2aGJWZmY3bE9iRlVCZw?oc=5",
-   "date": "Sat, 19 Dec 2026 09:09:45 GMT",
-   "vu_le": "2026-12-19T09:40:41.198795+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "How Share Buybacks Will Impact Columbia Bank Stock (COLB) - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQURFVFdOdzRiMWxRcWlZWG9BWkk2dUowdHdVUk9peW5JNnhkeDdDaHM5cGpWVmZsZjJCU3NYV09tV3hJLVp0ZURmSHRqNG5LYzd2TGhhN1NoTXlyVTljRDhCeWpoSV9Fb3FRSTlSQmp2T19nX3RrM1hMV1JUakFvSi02OFZOVlNEMU9GUC1ldDMyVmVZNDBXU1M4bjBHekw5VnVTVFRHVVRyVmpNVDNVc2V2UmVkVGx4WDEtNF9fSnd5VUhSY1lxcmt4NC1JZnfSAdQBQVVfeXFMTnJXc1VaSGdnUGp5QjkzUG5Kd1Y5cGMtU3BEeHFDVjhneklzZk5NeE9Rd1MzSzMxblFwVlVJVG8xbm9ycUthTFRNS2pUZVhRTm9uNnU2SVAwd05IVFpxZi1mS3dhREFEaUFxS2pFeGZhdG5FY0trR2x2N0xNWUtrS2Vaa2pvdWZFQkZPZktld3dsdXFPWjYxTGRqbDZyT1NSQ0RZeW8ySnJBd3JuYXRIR19QVUMwUHFaaFJhenJza3NxSnNBRFJFU3JJVjd4aThmR1lzSjE?oc=5",
-   "date": "Sat, 19 Dec 2026 09:10:26 GMT",
-   "vu_le": "2026-12-19T09:40:41.198795+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Michael Saylor Said ‘Bitcoin’s Days Are Numbered’ 13 Years Ago — Did That Prediction Come Back To Bite Strategy? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc2ptUWEtQnZ5NDcyOGxidDY2VG1WWnpWUDZObXZBalc4SFRReVBrODRZUUxsVkhha1YwRkJ1c21iM0U4djhKMFF3MWIzTUlDQWd0S3BrcTZoc2JydnF4dm4wMkVUQmJZNHRkckwzZS1TbU0yRmNESnVMaHQyRnNWVTVmMFI4ZXd2cGpuWGxyR1k5N0w5NWFzWVRORTA2QQ?oc=5",
-   "date": "Sat, 19 Dec 2026 08:41:02 GMT",
-   "vu_le": "2026-12-19T09:40:41.198795+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "IA: Anthropic franchit les 2.000 milliards de dollars de capitalisation boursière - La Tribune",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZWFoQWJUTUc3aDBsZTdLQkNIdDg3bzZSa1BjU21VandjdUVHTzZuZVcySkdIMVpGY3VLNkloejhPWVFxanJ6SWkxN2tDUHgteTVlR2N6cnF6YVFZVDUxTGJFbnN2YmdBRWtNdWVzTnkydVZPU0FTbXZoVWxUM1g1U05PTHRnUFdmYktOMzZldUZEUVBlazFZU3MydWZkTDJ3dW9aWGUydXBVOTc4d0Y0eGlmS3VySGF0RXR1VjI3VXRZNXR3MEdOWlByMzYwZw?oc=5",
-   "date": "Sat, 19 Dec 2026 09:26:32 GMT",
-   "vu_le": "2026-12-19T09:30:40.555867+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Global markets advance amid sustained AI, tech optimism amid central bank rate hikes - Anadolu Ajansı",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOE1iTzdMLXJORkNXY3NfenFJaUhVYVREanNTOWVZR01iVlNPTFhWOGxRZWtHNUR1cFVuUTl3MG1MZGowQ2ZNTVIyNmJvSUsyNk01QnhKVzA5TlgyR3ZzNEJCTnd0MlJEVmFzeHJfcDl1eHY5ZDlLNDJ4LWF0U3I2YUs1Q0hYckR6U0ZmdFRILXpQWm9WTlM5UG5pSG9lbkp5Q1R2R3Y5U3ZydlJrenVMNVpHcGdZaWRlNXRpbg?oc=5",
-   "date": "Fri, 18 Dec 2026 09:36:25 GMT",
-   "vu_le": "2026-12-19T09:30:40.555867+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Taiwan’s Foxconn aiding with probe into chip theft - Northwest Arkansas Democrat-Gazette",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpod3F4UjhXOHBWVTF4bmpxc256aWNiQ3k1MkRnNHBXSVRjS3BRNnh3czk1eG5UVzZxcWpVV1N6WWtVVGhxZ2NYa1pYczAxdGhyNEt0dHBNbkZldWJzUFRnRVVVbGd5RE9TR19CcEdacE1kTWdCb2ozSk45Szk0YW5oeVdRY1NZbXRFMi1MT1g1TWowVDdUdQ?oc=5",
-   "date": "Sat, 19 Dec 2026 07:54:00 GMT",
-   "vu_le": "2026-12-19T09:30:40.555867+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "UnitedHealth prepared to increase offer for Surgery Partners - filing - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeV81RkVYdlJ0YlpMWEdxalJpZDM2YVFfVDVObjJ3Q1Ria25KM3lSM3gwSTRPRXA4MTFFSFpBdGJxVGl2RUNEOHVnV1AtNXd3NGZUMHhPSEVhMXZNa3hmOHFCWkt4MHAxMGFPelp2Zzg3RHlnaGJGQ2tlMWpyQWs5eW1sbHJ2dVF0NnRhdGhYSDNBUVBkdVlhU05kMW9saHBfbXlMdEJGVk9OSEpGckE1WkRtdHNOWmNGRXBFZEx6emIzZ1ZNLWVqTW93?oc=5",
-   "date": "Fri, 18 Dec 2026 19:04:41 GMT",
-   "vu_le": "2026-12-19T09:30:40.555867+00:00"
   }
  ],
- "erreurs": [
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
