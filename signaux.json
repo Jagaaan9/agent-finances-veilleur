@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T12:20:41.765569+00:00",
+ "mis_a_jour": "2026-12-19T12:30:41.142339+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44227.21,
+   "prix": 44156.18,
    "devise": "EUR",
-   "jour_pct": 3.23,
-   "mois_pct": -22.98,
-   "volume": 52.40143738,
+   "jour_pct": 3.06,
+   "mois_pct": -23.1,
+   "volume": 52.61287324,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "California AG says no settlement talks scheduled with Paramount Skydance - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnU4amoyMUZNeDBOT2hXSDhMTTh2ajJTVmU3NXpvZTdreUFzVWlUSWdJNXZkRnFhdmdhby12blhVN3Znc3BNNTZ5blRXUzl0TjZTUS1VZWU2dnQ2TExTUTVPdDM1V2k3cDBjYlYzdDVla2FIeVY4UXd1Q0ZwX3RKcnZfRXdnODMzUmtBM2lUYmZhUWstZmVtUTFKcWpjckJfQmN3cmk5d2VDajRQ?oc=5",
+   "date": "Fri, 18 Dec 2026 23:50:18 GMT",
+   "vu_le": "2026-12-19T12:30:41.142339+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Obook Holdings' US$65m Market Cap Fall Books Insider Losses - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMFZBQ3FxUE1TRWVELWl4ZzRDNndNV0NZT1J5T2s1T2k4eVdSQ3BYblM2ZGFseFlIS3FqYzZrVm4zTS1nYnV4RlA5QzFYSFE3QnRnVkszd1RxMEsyNm52Ql9HcEhHS1NSTVRlTjlIbklEZUM4ZTZEYS1rRTdHTWNxWUVfX01FUU5lVE9IaU4xNk9zRnQ5NG9Mc2xmcGVwdmZ5VUpldjJOM3ZfZ1Q5dHdPRzlIYloxZUxTYVdMa0hKRUkxYkU3RTMtb0F4Smh4SDMxU0ltOVliM1l3T3Vf0gHiAUFVX3lxTE55Q0NFcnF5UzF4LWItQ0RfcHFFV0FuMHRtUlQ2ODFVNldoRjM0LWxUVGxiVVY0UFR3NVprMHhXWC1MSGxUQ3Ewb3hsOVBFZmREZWVHOEpKMWxNOERzTjdJckdtOUc0NnIwSU1maldpeEpHTlFpQktFT3pfbVZTSEZWazZCcWxCbWRTRGx0RlFwdHBYYUF3WWFxS0xzQlM3QTVSNVdjZTQ5YVBSR3otdXI3bEc1TVJtNElNZWRYVGNrTWpCWkFIaVc0V3FSSWRKV1RJTldqamtrcGt6OWw4TUg4Q2c?oc=5",
+   "date": "Sat, 19 Dec 2026 12:04:34 GMT",
+   "vu_le": "2026-12-19T12:30:41.142339+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "What Is Behind the 12% Jump in Arqit Quantum (NASDAQ:ARQQ) Shares Today? Full-Year Results and Defense Tenders in Focus - kalkine.ca",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNODVVRU9rM3ZqMlNkM2ZEXzhxWkpMUEY1bHZXVm5uR09HWF9OODJUTjNQR1FlVDJiS0NsSnVPM21TVVpOYnVBTG9HSVJYUnVGMWQ5SkFHOUNJNkdHRlNlRHJoR0ZROW0wVnpPVXNLMlRmbkN4OGxaUlpZdzRmXzBkODRXUll5cHQ1eDhfLTg1UUxRenJmNTFkb1dSRHNkYmo2REFHSEltbnVqaHpOVHRWWVlmVHZ4OVo2eFlka1g2NzdDSU51N3ZJclZ4YTFkYUJEYkxVRVJUR1NBSGVFeWlmc1lHSQ?oc=5",
+   "date": "Fri, 18 Dec 2026 17:33:00 GMT",
+   "vu_le": "2026-12-19T12:30:41.142339+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 19, 2026 at 7am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaXYxU2k0Z3JpS20zMTEyLXMzSGQzRFBUaGpLZTZjRXhNdkVtMVlqcVNzSVYwWW9ncmtWODcwZkRNak5ZUllRcTlJOUJKRDMybHpyZ1YxVlEzQVdpa0VkMDlMSmVIWGF0M1NHUDlBQXBESkV0MlRUUFQ2RDdVeEVlRlNLRjdzMlc1dGRWbGlBWDBrQTlEVmFFOFhHWGZOUXU2dmpleS1TNFRaQ3VYTVVv?oc=5",
+   "date": "Sat, 19 Dec 2026 11:07:56 GMT",
+   "vu_le": "2026-12-19T12:30:41.142339+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Export Controls Aren’t Keeping AI Chips From China - The Atlantic",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT0tyREJiaEFtSG16UHBqMlNNb2VTTjRESUFCLW1MdFQzQXU5SWtrTEdlSDVsNjk2Nk5xN2VYUk5qanZFNS15OTFBOXhEazNBcElaTkxzWU10RGlBTUdhXzRFdUxOSkdOR3VWTHQtVWo5bGdLQWRGNVNvZkVYa2NwWE5UOUpiOEY5T2xBZU1EbUFWN0ttNWJDYg?oc=5",
    "date": "Fri, 18 Dec 2026 18:55:50 GMT",
    "vu_le": "2026-12-18T19:20:39.794578+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Power Upp closes 320-acre Bravo site for 200 MW - grafa.com",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ0RycGE0eHlHUi1qTUljTGppMVNkUlJBU1BjdDR0clRqWGVxaFlrZmswWEprd2E3VnVsaEdFTUtsaS1WaHA3R25INHg5LVR3WUFXOTJNS3hvYzdYZjZCYkJkWDcwcVVBYkh3YW5HX1hKMXk4QWFKTmY4YjBONGh4azNGWWZYdVJqQWJTbldlQQ?oc=5",
-   "date": "Fri, 18 Dec 2026 18:01:00 GMT",
-   "vu_le": "2026-12-18T19:20:39.794578+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Burtech Acquisition Corp II Reports Power Upp's Bravo Deal | BRKH SEC Filing - Form 425 - StockTitan",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb1ZrbmFlNmVWUEdGX0ZYRTBPcWpEQjdiTWlJVEVFVlhkeHNGaXZsdE0xTTlsNjN0WnFHSEdhWC0zcmozNkNoSkJrcUxwMVBhdXZ0YTBoN2xhNXNaTmxXWUZBWkZZdHRDdGlRdHFSWWRZRHlpLWFZMVVpSmRST3lBQ2w5cW80RkdOaENvYXVSQkJDSENwN0l3NWNJalVCYnBlYmQwRktPVkxQQTdjcDVicE4xcThFY2V6QWJ6RVdiTU1iTmlVZHRF?oc=5",
-   "date": "Fri, 18 Dec 2026 13:30:42 GMT",
-   "vu_le": "2026-12-18T19:20:39.794578+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 18, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLTVjcC1LNHIwM3RjY01KYzFfbmtQVFVMNjkzTGc1aEJWaVM4Q255Nmo0Z1lzV2dwc2RlSmowZnE1ZjBsYXduLU5Ha1FOTlUxb2VEaVowM1RtWTg3UjVvbHhFbVpBV2ViM3ppMmdWOXVJNFFhSkxFRDRKWUV1UkZuYXVOVlpHQzdHNXVxUHYxWG5ncTJKa2VoeVZudVJOSFdvLVhiWUxxdFU5Tm1TNVZV?oc=5",
-   "date": "Fri, 18 Dec 2026 19:04:04 GMT",
-   "vu_le": "2026-12-18T19:10:58.950481+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWlNzZDUxNW5rTXlvUDZMbkVkNFotSGdZRWU3OUNKa1lZdGhpZVBqWFE2VjNlWWl1ZjQ1UlNlS0dmMV9DT3hCeHJDZVVMUlRQcU9FVno2MW9BNEVQc0RIdVBBd1RfVGRta3NBRjR3TmJSa1R6OTFEX05sRGMzZlJSTUJiRktlS1lxajJGdENvVG5UaW1iV2N5MVY5bGpudw?oc=5",
-   "date": "Fri, 18 Dec 2026 13:03:00 GMT",
-   "vu_le": "2026-12-18T19:00:22.248320+00:00"
   }
  ],
  "erreurs": []
