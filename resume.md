@@ -14,13 +14,13 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42843.56 EUR, jour 2.8 %, mois -25.39 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42905.27 EUR, jour 0.14 %, mois -25.28 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374539863.3142857, PER 0.1, volume x6.29 la normale
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 400 %, mois -25.04 %, prix 0.008 USD, capi 2970683250, PER 15.2, volume x3.69 la normale
-- Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 61.36 %, mois -11.47 %, prix 3.55 USD, capi 1086391828.8181818, PER None, volume x4.96 la normale
+- Newcleo plc (NASDAQ:NWCL, secteur Producer Manufacturing) jour 61.36 %, mois -11.47 %, prix 3.55 USD, capi 1086391828.8181818, PER None, volume x5.0 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 54.82 %, mois 115.08 %, prix 13.98 USD, capi 1045863466.4385382, PER None, volume xNone la normale
 - York Space Systems, Inc. (NYSE:YSS, secteur Electronic Technology) jour 36.88 %, mois -2.37 %, prix 4.12 USD, capi 558545914.3122923, PER None, volume x4.42 la normale
 - trivago N.V. Sponsored ADR Class A (NASDAQ:TRVG, secteur Technology Services) jour 34.75 %, mois 21.53 %, prix 5.08 USD, capi 267049174, PER 45.1, volume x4.23 la normale
@@ -30,8 +30,8 @@ POSITIONS ET INDICES :
 - Arqit Quantum Inc. (NASDAQ:ARQQ, secteur Technology Services) jour 25.55 %, mois 65.34 %, prix 21.18 USD, capi 368583073.05275637, PER None, volume x2.87 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour -83.4 %, mois -53.97 %, prix 0.58 USD, capi 426949759, PER None, volume x7.84 la normale
-- Nanobiotix SA Sponsored ADR (NASDAQ:NBTX, secteur Health Technology) jour -39.12 %, mois -28.34 %, prix 19.7 USD, capi 1595294544.36872, PER None, volume x8.15 la normale
+- TROOPS, Inc. (NASDAQ:TROO, secteur Finance) jour -83.4 %, mois -53.97 %, prix 0.58 USD, capi 426949759, PER None, volume x7.87 la normale
+- Nanobiotix SA Sponsored ADR (NASDAQ:NBTX, secteur Health Technology) jour -39.12 %, mois -28.34 %, prix 19.7 USD, capi 1595294544.36872, PER None, volume x8.16 la normale
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour -38.39 %, mois -35.38 %, prix 2.52 USD, capi 1501914186.8388002, PER None, volume x9.19 la normale
 - Chaince Digital Holdings Inc. (NASDAQ:CD, secteur Technology Services) jour -24.63 %, mois 0.85 %, prix 3.58 USD, capi 393813601.7389474, PER None, volume x1.19 la normale
 - Indaptus Therapeutics, Inc. (NASDAQ:INDP, secteur Health Technology) jour -24.59 %, mois 26.22 %, prix 4.14 USD, capi 635914675.0163934, PER None, volume x2.2 la normale
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44430112944, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts - Nasdaq
+- [Bourse de Paris et Europe] STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris - Boursorama
+- [Petites valeurs en croissance] Is Contemporary Amperex Technology (SZSE:300750) Below Fair Value On Earnings? - Simply Wall St
 - [Marchés mondiaux] Watch Wall Street Rally Broadens as Consumer & Energy Stocks Lead - Bloomberg
 - [Résultats d'entreprises] Does Earnings Beat Change The Bull Case For General Mills Stock (GIS)? - Simply Wall St
 - [Marchés mondiaux] U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ
@@ -455,8 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization - CoinDesk
 - [Crypto] Citigroup Expects Crypto ETFs to See Zero Net Inflows in 2027 - PYMNTS.com
 - [Bourse de Paris et Europe] Le rally de fin d'année se fait toujours désirer à Paris - Les Echos
-- [Intelligence artificielle] Strategists Say the AI Sell-Off Has Gone Too Far. These Are the Stocks They Favor Now - Yahoo Finance
-- [Rachats et fusions] Power Upp closes 320-acre Bravo site for 200 MW - grafa.com
-- [Rachats et fusions] Burtech Acquisition Corp II Reports Power Upp's Bravo Deal | BRKH SEC Filing - Form 425 - StockTitan
-- [Crypto] HYPE price on Dec 18, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] Stocks mixed as AI concerns persist; ECB, BoJ briefly lift euro, yen - Yaho
+- [Intelligence artificielle] Strategists Say the AI Sell-Off Has 
