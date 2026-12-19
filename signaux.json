@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T05:50:53.452946+00:00",
+ "mis_a_jour": "2026-12-19T06:00:42.212413+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44179.76,
+   "prix": 44071.25,
    "devise": "EUR",
-   "jour_pct": 3.12,
-   "mois_pct": -23.06,
-   "volume": 31.90620018,
+   "jour_pct": 2.87,
+   "mois_pct": -23.25,
+   "volume": 32.01064175,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,13 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock Puts AI Infrastructure Leaders Back In Focus - Webull",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12bERFNHZ0RURqSUpqMVNmRHRwTW5DNms1bEp3RWRYbzlGV3k2LWJIZi1NMTg2dmRMbXQ4Vm1sN1MwVzlKZWpaLWNtVU92SWRKYzJ1QmlocWY?oc=5",
+   "date": "Fri, 18 Dec 2026 20:29:37 GMT",
+   "vu_le": "2026-12-19T06:00:42.212413+00:00"
+  },
+  {
    "sujet": "Intelligence artificielle",
    "titre": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNanROZnNXMFRYdjE4S0RDaHJya1BEcFZDVE1iYUpzMXBjMmRlX1FFdGZPV3dpN2ZoNUtYWktoOEZRNGFSRHZmamRxT3ItQmNCNWRIeDcxUjZkWDlQdEdSb29tR3AzeHlsUVVSdTd6LWppX1c1czJ2MjJHRENCbXJsenByZXNrX01VMjUxeGZyc1BCZw?oc=5",
@@ -6559,18 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNX2hRbjJIUGVDTGd5WVhNWE1wWU5nZlNKVFFXbDh5c3BiWDcxZkM0SE1MVXhFLXlDWVVLYWdiaGFqWVZjc0xjUV9meUZOd1R5SWhiMlVhZTBGWmZGZTBzRFZycVlUVmxzMks4Sk9ZNnU0V3VqbEZoYXJDS2JlTW5YbkE2TF9leGc4VExITkoxazdkVGZ0aGs0Z2JnbGdKdGJJX2Exa2dKX25jQTA4UU8tb1JVNEEtU3p1WTFtbWdNTU9TcGZ4U3RRbUNtM3VWV3A3RjMxTl80U1Exa2J5S0dBU0VVZ0FxMkZYNkh3ZjlWUG9Mb21TZUh6ZnZScDdIWGtVUmc?oc=5",
    "date": "Fri, 18 Dec 2026 15:04:13 GMT",
    "vu_le": "2026-12-18T15:30:42.473690+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "John Williams, de la Fed, estime que l'inflation tirée par la demande nécessite un resserrement de la politiqu - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMivAJBVV95cUxObzI0Q0ZoaG1mQXJPdXQzUlpnOFBweTJfSDV5Uml5V1ZzeUppRnFRbzhvYlFGQUlGbWg4LUZkQUtndzFGcWM0bFI3NktMZjlrTUc1NVBPMENTSnpvM0MwYmZuUm5oQTZJeTE1WVhKaFRvWDlncE1FMFZXVVd1QV8wYWdBVGxIRzhDQ3Vhb1FKYmtxMmUyZlJ6OG1aQ3VwRzQzbDU1SXFjdDhSc0FZZUNoRTlqQmJaTnRHNFFJNWZuQnN6Y3U2M2dxNFhHNFhLOVF6eGFCWGcyVlVYMHNrR0lwR0ZkOVI0Y2oweFFEdUpfRUw0NHRKS1g3QkNmMkN0bHBMMk5UMFhUblhka2c5bnNIdmNGaDFDV0s2YTZvbFp4Y2Zld0Z0UGVFUDBLSURfMXVHd0RUZ1REOHRLMXN50gHCAkFVX3lxTE4yNU0wT3l0dEx6MXNxa2xDVVMzNE92bEw2clVRSFlramhIUU14UVR4Qmt2em4yaWhPS085NDQ3clM4dGlRaFB6dkNwZkJaWkpHWVFiVzBVTTJzak5QdDZ3NTExeFpQMjZ1ZTJRUFNNN0NRMTNXSno3WFRtZGpWVnEtaU9yaTVTdzN6WGpUZjhIZ3dKSHBnNGRUUmhIVDVpeU9WNDU1cFpIcnk2cEVGVXhxWk53aC1TUFY4UkJmaHZYa2VIWk9sYklya3JhajRLM2YzWF9fbkkxMUd1UlpJWnJsdGphV3R4NWJ0MUdiVEIyRkc0TnVxY2dabFQ2YkpNMHlGLUNLS014TXlWSjlFZndCTDQ1WENEWmFmR1FkNEtOVmtId0Y5aGp2bFVyNDAxRWR4b0NkYzVkU3AxZWs5X1BCVmc?oc=5",
-   "date": "Fri, 18 Dec 2026 15:16:11 GMT",
-   "vu_le": "2026-12-18T15:30:42.473690+00:00"
   }
  ],
  "erreurs": [
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
  ]
 }
