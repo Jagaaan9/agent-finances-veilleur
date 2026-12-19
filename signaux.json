@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T14:40:40.015771+00:00",
+ "mis_a_jour": "2026-12-19T14:50:41.613937+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44338.18,
+   "prix": 44402.68,
    "devise": "EUR",
-   "jour_pct": 3.49,
-   "mois_pct": -22.79,
-   "volume": 62.81708953,
+   "jour_pct": 3.64,
+   "mois_pct": -22.67,
+   "volume": 64.26217146,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3519,6 +3505,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "S&P 500 - Les actions à suivre vendredi: Micron, Anthropic, Qualcomm, Nvidia, Sandisk, Novo Nordisk, Nike - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa3JjOGs4dmdvellwVTQzVllDSHpJUW0xRGY1Z0xPd1NBekptX012R19rYzBDNFpQYkFfc3F0NmRETWdRZ21wOE1UTTY1VGh0Y2xqVGZDc3ZnRk5weVRMQjFWbmUyRUJ0RUxyRXpCYVFkVmhoVzA4M2ZIWnY4VDl4RTNQQ094QmhETTZhTUJDMUVJY0RtbHpQZUFxWURWN3QxR1A4ZEpTRFZPVy1PZjdPRlVEckw?oc=5",
+   "date": "Fri, 18 Dec 2026 21:59:05 GMT",
+   "vu_le": "2026-12-19T14:50:41.613937+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC40 : Stellantis décroche, Aubay bondit de 41 % sur la semaine - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNUd0WDVrQ1V5RndDZ01NQmlqLWVuVHNmdWd2eGxSeHRpUTltSWU4QlVldzkwWkZnUW4tdVIycEYxczJqSmc0dkZTc3VPdG5XUzZwYXZfYWFpSmVEaFZKUXA2clpFem5XOXpDUjdxa0lVNjJ6N19jNnZXSWo3RGpBWDlJakF3eVZGZFV6U1I3NnVoRnRiT21UMHJ3ZkRxMFZqdmItQlhIV0U4c1RhVDN0QV9JOG5ZRTQ?oc=5",
+   "date": "Sat, 19 Dec 2026 08:35:00 GMT",
+   "vu_le": "2026-12-19T14:50:41.613937+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse : elles sont toutes dans le vert, sauf… Paris - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONEx5akNaZlFQcmRnaUJ1em04VXNibVhSclRmemJyUVluVFI3NlpDZXduREJtVjZTUGN1bUViay1iZ2dxc1dSV2ozMkR1WFZJUllCbmk3T1VPamtya0xnM1pGMlk4RUFpMEVlRWJaaFJNeFVrdkVTN1NnNFA5OVNjNnE2U2JBdnBwVzFZNUhpd3Nra2s?oc=5",
+   "date": "Sat, 19 Dec 2026 07:23:00 GMT",
+   "vu_le": "2026-12-19T14:50:41.613937+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Fed de New York signale des taux plus élevés, l’IA alimentant l’inflation - Investing.com France",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDZnNTZKZUgycURGSFRGdzBLX2s3OHAwbG5fWTAxUlVIb3IyX3hvQlMzVDU5ZGg1UlUxZzNmTjlCZ0VnXzBxdTNWdW5xUjR6VTI2NkJ3Tno1cFJfTFJXbDM0dFlLSVVqWFdWUExYUVpFb1V2RDFWOGlubWc0S1ByajMzT0VzT18xbU5KNW9WYUh5WWNCT180UE85TzhFZ2ZKYXFIN1Q3VVBabUlVU3RGMF9IN0Voak00RXAzdC1EV2xOQQ?oc=5",
+   "date": "Fri, 18 Dec 2026 16:07:00 GMT",
+   "vu_le": "2026-12-19T14:50:41.613937+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Shalimar Paints acquires control of Infra.Market through a Rs 4,054-cr share swap - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNeUxBRlg5YmY2aFFKeGpaeEdoZmNTSEtCMGNhSmM1VUFZZ2JVWVdHQ2Ntb0c2QTBuRUdHLWlWaEJWYmlSN1RWWjJPM3hrcUNKd3g2RHBjOEpJV2M2QjhudmNSdE4tTklqTjFiRExaNks2OGgyODJDbmd6Qnh3dXlYNUJzQVNrT2F5S1J3SHRiTHBVVmlab0FOZlpxblJ0UXZERU94RHVBOXd3aUxVblF6NVVqYVF6QUYyQ2VKNzZkQW4tQXJfMkk5a0hpVjVoMlM4bG5ZNW04ZjVoVGE3WUdMMDV2U2RaWUFfZ2VsVTBoU09hb216NjZ30gH8AUFVX3lxTE1VUDR1WE9RMkhsbXloaXpKX3czSWVqWnJicTNHN1FPRmJBUEF1ZURpUkh2MkNMMDZGbTVKMjRBMzNSMS1ndVZsTFVCSGFRRm9hUDNpRWRXNEhpOTZFaFNjd3VkZWEyVjFFN1pXVVRIa25EUk1OWTFQVlhWUXRERmdNVmVYWTV4cG1UNU1pamNoRXpzVzh0eVY5cEVfVEdoVXVOXzJfb21HQjB1RVNWZFVQY1BIRV9tVWt5Wk1ZSFNFRGxYYnNHcVJWc0JKa3RpMXFjSHVJOFNfcVJlNnpCOTdjRTlKRjN0Z1FpUjdZSm5memlvSFVkNGhTM2t4QQ?oc=5",
+   "date": "Sat, 19 Dec 2026 14:43:32 GMT",
+   "vu_le": "2026-12-19T14:50:41.613937+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Moneycontrol Pro Weekender | The red queen's market - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbXlOWG5CdmdabmZ6X2Y3UmZsU3ZyX3lFM3JKb3A2ZE1qMjlXVWZTRXByQndBeFlLT1dRSl9FTDJXZzlVbGJzX1I1Ym1nVkgyUmlsUGxnejZqbzFBNzZBVkpVMWFRZGV0cktoeXpGQWp0cmNndHo3aGtKLXczNzk1NDhFaEZBbDVzeWZQSTR5NDdGQVI3WXJXQTFVaXFmMDF4bTZ0ZFluS241LXhDRUt6ZmtQUETSAboBQVVfeXFMTkxvYkZhT05zVUo5MXp5MDc2VTV6b1g4LU94TjdQNUM5Z2lHc1J1V01SVTJvLTg0X1BJTE1hSEpVN00xVUZUeV9PNUtrWE9RVE9zaTZUTjNkVVJyOFdGTjRnVWgxcC1sdXhnX3NZdjdYWHdRam8waE9WVDdsdGtFeEpVVVZLMlhHbWM1aE5Pemg0ckN2aHFuX1RoVE5qR2NsNFliN0loRTVSVmsxQXUtQmh4WENiTFVSb0pB?oc=5",
+   "date": "Sat, 19 Dec 2026 03:17:06 GMT",
+   "vu_le": "2026-12-19T14:50:41.613937+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Frequency Electronics Stock Gets $19 Million Space Contract What Changes Now - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVEl6ODhPU2FJUVdndEY5QVhnX0VMMnhib043VUNpMWsyTzFFRlhyTzd2LUZkZ3Nsc0dIYTdTT1VkamJzTkVaTVZ3U1pYNVd0RGRvZ2ZJSWJORVJtckZnczRvNXlIYlNiazVGLUw4TWtKd2RCNUJyaG5vc1BUcndrOUNELWxpMU5XQmd3d3B6MzhNQzMxd1h2Smc0d2o5cUpuZkE?oc=5",
+   "date": "Sat, 19 Dec 2026 04:23:00 GMT",
+   "vu_le": "2026-12-19T14:50:41.613937+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin Cofounder Reacts to Crypto Market Surge, DOGE Rises 10% - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0Z4V2ljNnNzOGFreWdDajMxNFhnR2pjWkRKcGlQUGZJNDZqMVI3d2pIeENEYkV3UGMtT2FwYk0xNGprcEZnZks1dHl3RFptX3M1N3h6eVpMZ2gyNVVLTmpxYWFrT2dyb2JZMnRpc3JySUJnb3dwR1R0RlpKNWtiajE1ek9GV2lwOVUtc1M0cnZyUUdUM2dmb1NVSFdVTmpoTlRNdm1hN1FGM3U4NU1POFp6X1dKOHg3UDFEeQ?oc=5",
+   "date": "Sat, 19 Dec 2026 11:15:32 GMT",
+   "vu_le": "2026-12-19T14:50:41.613937+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "La BCE relève ses taux face à un choc énergétique plus durable qu'anticipé - Bourse Direct",
@@ -6510,62 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjJaQ01Kd3JPVHhIQlBZLUpvbVZXdnFqbU13eHZOb1JlRjIzbjNJWG0zZnRXdE5LZW5XU0pOSUthdXpORDF1bEVidW9VYTRlVnJpZ0oxR0YxLWFpMkk5eDhmeTJYS1Y3OG9uY2Y5dTg0NTQ5S3pLbzBfbDJBMVdHM25SZ0VId1BWNTNRcFJuOWNTMUs1NXNrZy0zR2FHZnVNT1VZekE4VnJITlA2b2FYS2RqektQSVNSVngtSUpn?oc=5",
    "date": "Fri, 18 Dec 2026 22:00:00 GMT",
    "vu_le": "2026-12-18T22:10:41.584111+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 25, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTi1sS3MtWkVHTmJTbGo1U3Nfay13T3VRSVNPcFlva2hFTXJFTUw3SkJhVlRqZEJWTGRRMHdFNFFVN0s0UGVRS01lNmlqZjB6bHljVXlsanZUNTAyXy1GYXZtTE9VZDNlbUVHOHZZMVZCTVhBc3pNUWV6UC1aWUllNFUybm5kQ3pJNlpDWG1TNG9vZEpQYXVMMG9fM0lZcDFtXzA2QzFVVE1MWFdMWlE?oc=5",
-   "date": "Fri, 18 Dec 2026 21:08:18 GMT",
-   "vu_le": "2026-12-18T22:10:41.584111+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Micron's monster quarter came with a nasty surprise for AI investors - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZXFXS0Y2MENPYkNYUmZta2dHSUZYMTZOYndIX2NjVkQwbWM3dzNMRWU4LWY3U0VrVjdGNlJzZTI0UmFMS3RkM1VkRXlrTDlDdHZNNTMyRnhwZGcxMVRHNHptWHFGUVljVy1wSzlqR3dJbWdDZUpMbGQ0ZHd1bkZkeUcyOTUxTVdfNmF0Y2JyV3FETEN6dFU0TENnYzJkUVVCSWNSNGxmVkIybmV1eXBsODJFVTBPaWJHcWREQkNnZmpTRTU4aDdaWmhiWQ?oc=5",
-   "date": "Fri, 18 Dec 2026 17:45:22 GMT",
-   "vu_le": "2026-12-18T22:00:44.617953+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Notches Weekly Gains as Rally Extends to Third Day - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN0M5N21sbV9OaFRnN2xYRFBteTlNQ3kxWlQ0RVpwU1pQQlRZbUwzZFktel9TMGgya0hXNHVnUzAyYWZHTHZ4MnRhVGQ2UXBJeExadTI1M0dxWmJkOVVOYURQSW8wRUZ6a2xHNFJfcmdYOU9EVmpDajZyS3hJd2NWUWlnMUZPbHFfME13RkJDelJfME1KRHprWE9fSWVTY3F4NDZKa2I5TkVnZm1Kak5yU0ppS1M0UQ?oc=5",
-   "date": "Fri, 18 Dec 2026 21:49:12 GMT",
-   "vu_le": "2026-12-18T22:00:44.617953+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Opinion | China isn’t losing the investment race – it’s running a different one - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUFjeks3M2NXVjRiU2R6VlNSalFqaXZxTVJRRXo5UFdvX1ZCcUxkUDQzd0hDX21xWE83X3pPU1ZfTUh1TXRLaEd5TW41TmVPMGxyRVBkT1VwbXc0Z0tzRTNnWWZMRGNaYVJwdzFpTFdUYnBoWkdaNTUyOEJSYVlDTkV4aUZVYkx3LWdMUmNwMmVYOFlpN0FhODF1YzVDa3RlUlNnNWNEc2JvNkMzdnpwaDNGcHB4ZDFLdmfSAboBQVVfeXFMUEplaUJQbHh1VjE3Y0dDX0ZsMlVrOVVhdk4yejBwU0hfYmN2Y0RtZi02YjU3VzhhYlZQQlpPdFpBclpuMWtfTTVrcFFCLW9seTF6ZXlHSnNOVlY1cW5hdHZDVnp6dUZqNHRpbng5aElEXzBzalo2M3I1TGtXOWtZaXpOWDJ4eHZJSVJmb2dIdno2Xy1hWncxSWdJU0FWNkctV0NNRi1JSWN2Mno4emoyYkdmdGFIQlE2MklB?oc=5",
-   "date": "Fri, 18 Dec 2026 21:30:08 GMT",
-   "vu_le": "2026-12-18T22:00:44.617953+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks are drifting higher a day after Wall Street's euphoric rally - Herald Bulletin",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcjJjVVQ3RzJ2TlduejlnUzh6R25peHg4NzkzR3M2eVpzZ1Q5WkNpXzZwXzhWQ085MnRXRk96cWZsakxranA0WmMtQXVad3l6bEdPVk9vZXNfRmJOVGw3TUh1LTdueU40N2dhNjdQS0RSeThtQmhBVmRNVkJxeXVWQ0dlTUo0c19LR2I3Y1dVMUFqUldQdjFGRGh4QXN4WGlRMTdRTjVDdTBhVFNsb19NNkJfQTFIcUstaEQ4M0FDN1dmNUlCT1lkME5qc0h6OV96bTVHcWtIek1LakNuTm5SdDVuWnhrNzI5MklIU1FHUFoxR2IzaFFXYzlhSkg?oc=5",
-   "date": "Fri, 18 Dec 2026 15:25:19 GMT",
-   "vu_le": "2026-12-18T21:50:41.171092+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards - MarketWatch",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY3ZWbXgya0VaV0hkOTRCYVNpMGxmZFdwdno4c1kxM2xxMG5HSHNtbF9QU0ZqTktCa1pwUlZ0MWw1NU1vN2g5alY5VGdONnhNUVBob3hkM1F5aWhZOEowLTNsWGt3QUctdjVtZWJMcFJkVWZXMlNRSG1CYjNRaHVvVEFvdk1hMEdiWlhYWTNwN1FQdGxxa3JpS3g2cmxReFhkTEhHeS1nbENvTDJESnF1M0lybVNsbF80QTFJVENmTTJIRGV2dGZZNTNNVQ?oc=5",
-   "date": "Fri, 18 Dec 2026 21:47:00 GMT",
-   "vu_le": "2026-12-18T21:50:41.171092+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "OYO parent PRISM closes up 7% from listing price in its market debut - MLQ.ai",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSjZUYnhPQlBXU3hoc2t4eFk0S2VWSTYxcWEtLVRzcFJRQlp6dW4zRU5tZkRQOFhhVE1tVi1jNDJadTFQeE1PV1NIdHhtTjgzQ2NQWE5CYlBKNjJFM0hNZktoTDBGeGF2ZkNPM0lTUHY3OGJtU1hCMzVOVURhaXFHakplTXYwU0tXS2J5MVZrSkExZw?oc=5",
-   "date": "Fri, 18 Dec 2026 10:36:03 GMT",
-   "vu_le": "2026-12-18T21:50:41.171092+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "IIT Bombay startup Atomberg makes stock market debut at 31% premium over IPO price | Business News - Hindustan Times",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeW5jbkhyTWVCdE9IY1NCWklseHpkQTJmZkFFMW5EQ3BBaWhkd0RTdC1zREhIbVFrVUsxYTZVTHlRRkJ6YkhIWl9PNE9jNTYwelowbE1pTGEzM2NSV2p3eTVGbF84NkY0cVQ5MFcwSmFKU09VWjZDS1JvNGd5clVkV1ItYW5yN0k3SnR2VnI2QlV2S3RMYm03UnR5UTFtTDA1WTFaT0JXenNGNWw3bHlQY1hxZ2dENTRFM0s4emF0cW9neXJqWVJQQVZJZUZkQ3hjeXpBSnFLZ202cUxy0gHiAUFVX3lxTFBmaE9yemNWX2F5Q2JDb1JtUURmaGRFQ2wtU1ZXbTFUb3QxVFdSYzFrWW12N01udlNIdC1NYWZYNTJWM09NaEVCS0dfb3dlN0xHejVoeUtwdXFCSnlzdU5iSG5fTE9feVJrYXU4V19qcXBvQ1V2U1NKeVB1dnhuMnlPc0ROU0RDRzlTYnZyVVdqclF0NVBpMGxMOUlrU2k0Yl9JM3NCX05lSHd6LXgwa3NkbVRQMm56RzByRkttY3lvdkN4R2FZZWphN3RSbTE3MUFMRXRGdmZ4R1A1T1lrbE0zUmc?oc=5",
-   "date": "Fri, 18 Dec 2026 09:10:25 GMT",
-   "vu_le": "2026-12-18T21:50:41.171092+00:00"
   }
  ],
  "erreurs": []
