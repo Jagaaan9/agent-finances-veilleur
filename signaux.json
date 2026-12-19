@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T03:30:41.285526+00:00",
+ "mis_a_jour": "2026-12-19T03:40:39.287188+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43914.82,
+   "prix": 43898.54,
    "devise": "EUR",
-   "jour_pct": 2.5,
-   "mois_pct": -23.52,
-   "volume": 27.51711002,
+   "jour_pct": 2.46,
+   "mois_pct": -23.55,
+   "volume": 27.62782803,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3395872287140,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3395872287140,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3395872287140,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic étend les mesures de protection de Claude à la recherche en IA - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWkl2Zzk4UklKemFfSzBFRVl3bE10WTIyNDBUTHRNUnNzWFc2dHJpQ2hJTnVBQm84djBRR0k2OE5Qdno4WjJrZ0I4anYzSEVTbmR2aFgwbXVkcnVyS0l1Vzc5SUszY3E1bGxsTVp0NDVZZms2SlZac01sblFhdmUyTXd6akMxYm1CWElGaFlwaDVYbzY3QXJZUWlBeWlFS1pYMEYtUkRpc2VWaUduMVNFVktqRlJTWklBbHJkalNZdUoyTVVHRWZaZDM0Q3NDU0M5SjdwbjB5Y2RKUXNGWFR5NDd4bXXSAeoBQVVfeXFMTUpXYWFUSEd6aFFZcHR3Mi1tVlg3VVZFdko3YmhaNlpVbzJ2cDk1VHVaeVJkS2JhX25fRW1GcFRHNXNSRTgwTkpPb2duS3B2MkVKU2dYbGxaQ0NxbkVSMkxqbkNZcWlMSW5JQjU0bEZmUVJJUFBWUUVIcVZkVkRnVmY1S0djQUpBT1VXbVJWbkJVUG5INDJOU2g1QjZDalI0dUhlRXFYYTZWU2JQOWNURVNjNEFpd3lNQ2hFcWNtTXJadlY5UThaWUxQVVNqVWlrY3VCNHd2b0ZFSDZ1WTRFX2xJNC1neHhJSFp3?oc=5",
+   "date": "Sat, 19 Dec 2026 03:27:37 GMT",
+   "vu_le": "2026-12-19T03:40:39.287188+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Atomberg Technologies IPO Listing at 31% Premium; Shares Rally - alivenews.co.in",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNEhCdjBqVndYeHJtbU42TGtEVm9lTkxXQUhSMnRMVHBVRzczU3NFMnBib29UX3pUNXhXdnhqWE13NGVobEtaNzFhdTFDSnh0czhPSHdSRTZPa3Q1SzY0T182dnQ4cXZRUG92SWYycEptWGU3OHFZa1JXSXRhUFJtNm1n?oc=5",
+   "date": "Fri, 18 Dec 2026 13:12:10 GMT",
+   "vu_le": "2026-12-19T03:40:39.287188+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSjlILUtWVEdsUklvNS1WeVhUcGdoMmhhcFVOUTIxdUxVVGVTUnBqSGozbmxMYXYzN2hUcE9jdnJyN1BucmpQMjE2cEctU3RGTDg5QkhqQ09RM3Q2ZUFLNWNaaGRyeC14UE5vamVabGFCM2xQM3FydkNPQTRoTnBxZ20yVWFfbTVCOEJkWG44NVlUdmwxejVTRGRBN29nMmQ0TktYQmR1SmE2WVQtbC1IeUxZRTk2Q2wwWF9rYnBKcVl3TUJiaDFpcGpLV3ltUmM5RS1FVnR5VHpRQTU5MTZ0bGt0alZPUUc4LW9IcGVtdWY?oc=5",
+   "date": "Sat, 19 Dec 2026 03:30:00 GMT",
+   "vu_le": "2026-12-19T03:40:39.287188+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 19, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOFFkdlpxOXdIX2x6S1VNT2hlRlV0LUpxN0d1MG5jdTlkWFZyVTJoWVhpOG54THg1ckx1ZHAtaTE1a0NOT0ZQYnJJZXR1Q1lKeGxaa0hKNG5YYWRQX3J2X1Naa3dzOE0zVWNfNWFrSlAxRUNEZFUwUmhXTWxrazNHZjVqdzVTWUV0SGpYZUZpeVJBR2NDVW9pVmJjWkVjdU9obGV3VDV1X1pMWmR5UWZETDNKQlM?oc=5",
+   "date": "Fri, 18 Dec 2026 21:08:20 GMT",
+   "vu_le": "2026-12-19T03:40:39.287188+00:00"
+  },
   {
    "sujet": "Crypto",
    "titre": "XRP price at Dec 18, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
@@ -6537,34 +6565,6 @@
    "titre": "Why Morgan Stanley Thinks Anthropic Stock Can Gain 27% from Here - Barchart.com",
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeHBpWDRZXzNMUzYtblVFWTFGbVBqaGFuTkNiS25LRVM5eDdNakFqTnBYSG45bWsyMURyQTNPc2ZnT1hsTTlqR2dVMzllMThHcjMzMEhaUzZPWEF5MjFWNTB5RXZHMXl2eGNiQ3FHdGRrNGtOZFF5WDFPUkpkYkM5OTN1SXg0RXBxbUh1VkNzTkRVd2ZOMENqT0hSN2dHQ2lYTkhQcGR6YURybHM?oc=5",
    "date": "Fri, 18 Dec 2026 14:30:03 GMT",
-   "vu_le": "2026-12-18T14:40:40.416585+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "3 AI Infrastructure Stocks Retail Investors Are Watching After Anthropic’s IPO - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN1R6NEVCUDEyUi1QcEk3bGE3WHgzR0h3bk1TcDFYNkdaaUdBYklVMU13U1Y0U0RMbGU5N0NOSUtFRjRoUkQtSXh3Y1YwQ2xrWkMzRGwtOGpLelE5N3RFdG1UM2RoODJzS1B3eHdRYzV6RFF3QnhlSmNzSXZLN09hR1FfRWh5QkZ5Uk5IRHZBUUdiWjgzUmZzMzAwcjdIdw?oc=5",
-   "date": "Fri, 18 Dec 2026 14:08:18 GMT",
-   "vu_le": "2026-12-18T14:40:40.416585+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes ouvrent prudemment - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU216MU9YLWFVOEd4bEdnTEFhRTZsX09wSmExRnFLMDczekp4WFZTNG5HQXNsUUIweVAzRWRNekRIOXdwTjMtUG9TLXVIOEs1cVBiQl9OWGNqWlVUazBscm5WUU91SThBSHFmWGhVczdDZ1ZqcE0tTXhiU21HYmgzczJ5b1pERUdORGVsdGlBREtXTm92NEZwZTRTOTJveDBlc1pYaHVmZHhramJYS0xPM09STHU2QS1PXzZBZkhIRFlyeEpEUzN1LXd3OGdXcFNMVWo4YXJVaE9ucHhpSXZSWFN3?oc=5",
-   "date": "Fri, 18 Dec 2026 13:48:00 GMT",
-   "vu_le": "2026-12-18T14:40:40.416585+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux en hausse et inflation en embuscade, la BCE joue les équilibristes - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYUE4dEp5dFJIQWdLdzZZcUhTaVBnLWhTZ3BNbVVFSkJUT1R5Zmg1cXFpN1JnaXc3Zzlia3U2cjZjX05MdTM3NE9iVFBYZWZmcDhxZzV4UTJaci1XSjItc1V4akRPd1NOdkVFLVE0T3Z2NVVYbUtCWGswQ1BHOUVlV1VON2RnU3I3bktXd2hpYkFpODVuS05tbTdmUXN2WHJqMXluNzZ4RVpYOHRFakY2VXM4XzVTQjhZd1k3RXFkYWJLNkRnYlBtMXhTTU54bWhPVzdjaU9pWVhoZw?oc=5",
-   "date": "Fri, 18 Dec 2026 13:51:43 GMT",
-   "vu_le": "2026-12-18T14:40:40.416585+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "MiniMax stock has rebounded nearly 150%: is China's AI trade back? - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcVhwMF9OV2FjUHdwa3h5NFEyRERrYUg1bW01MXpMSVpUbVBUSlBma2JjaXIwelI1ci1HT0JLSk4tQjhrYTFvSXZVTUd6YW1relRZT0VKd29UM0g3ZVU2M2VhYWhGdnlMZjctV19MVlFUZk1BbEs3NTFqM25sdTJNOHVURmxfdHZRYVY0NGk1VkxtQVJ1c1ZaUDJDT01mNkJVR1RhV1hqQUI0X0FINVM5RE94cGE1ZG5OaHpLdw?oc=5",
-   "date": "Fri, 18 Dec 2026 08:16:27 GMT",
    "vu_le": "2026-12-18T14:40:40.416585+00:00"
   }
  ],
