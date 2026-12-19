@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T15:40:40.172716+00:00",
+ "mis_a_jour": "2026-12-19T15:50:38.251835+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44436.07,
+   "prix": 44408.36,
    "devise": "EUR",
-   "jour_pct": 3.72,
-   "mois_pct": -22.62,
-   "volume": 70.50996119,
+   "jour_pct": 3.65,
+   "mois_pct": -22.66,
+   "volume": 70.92341878,
    "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Oracle founder Larry Ellison told lawmakers that the company inherited flawed project for modernizing the - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMipARBVV95cUxQS3hqR0xNYzFUWWtSck9iWnFQS0N0R1Q2T3pZTkZVaUVpWEdzbGk2QkpoNmI1aE1uNFdQbTM1WE1aZVU4VFpROXRhNmZlN2h3VGZZdnJiYWdZZ28ybWM2SjVaOWlkM3I1ZDRuMkVvWWxwTlF0N2Uwcl9ZYndJWnZOcGQ1YzJlMDFBd0lSV0hXbmVIeFBxZG8wcEd0NGxERHpmUTVya2poUTNIOGloM0RlLVZZRmw1WEVPNmo1SXYyLU5EekZDMEZlMkdpajRzX3JfNkplZjVheVhaM0FKNVBDcmxNUlJHNzZ4d0NvV1dNTnE4al9laDgxTktTLWNyemtwMkp5X201TUxYRW9yckR3Z3ZiRWF0TElmY1pHQktWLWZTZ252RTdFcmxPUy12d0l0NVd3V0Zudl84SmpNOWFHZWtDeWttWnRrZ3VFam1NbWZtSlNnbC04eFBFUnNSUGNTYXhTSEcxdWJZclY4SjNKYUVxa1drVi1ya2h1TWZlaVhXZ1duT2FMbG1BbUxHazFvWDJERkZ2UzBNMFBQQWlrMWgzVDhYWGdpdE5iRmJlcXo3cUhfb01pSWpjMl9MY0xPc0V6cXBCNFhKUWhwUG5JZzlBM1NqQ3owT3NMQ1A2V0NrbzY2QlgtQjNPdU9Ya2k0dXNqb2s5QS0wZzF4dUJXbVJYYVZPLXZWTGtIRGJ5bVM2OHl4Y1F2WEk3YlFkNjlEeGlHMdIBqgRBVV95cUxOLXZDQVFQT1lZa0FqT1ZkODBDM1dHNy1ORW13Q2laZ25MVkdTMHFDa0dJS2FnT3dyUm9peUJoZG5wNDdfdHp2UTVoUm9pdk82elJ3RjRvSTVZa0VhbW1Yc3M1LVF6NndpMDFENHdSVExWQ3o4Q1VycEdLQ2h4bk9nTzhLWEp4eGpaaThxTmgxdDZIeDB1MmtDcFV4SW9MWFRGeE9SMm43dUZDd2R6bWVCS0h3T3ZicWdRWHllUWg1bjF3b1JsTV81UVgySGVweXNkZDZ0VjF2MEFYc0J0R04tZUE4TWdEUll6T2xEdmhiYXktd1FuV2diQWUtcFJPd1BIRkIxSGRHcHZiaXlBSWFUMlItTEpYME4xb0RZbE01THRhWk5MZ2RWYXRUdGZuc0RRRzZBOV9HS0x5ZWpJRGpaSXFDekxqRllxUExGSElmNFRKLUV3cE5FOHFnYmVyUWFPNUZRWWR5V0wzaDJac3c4NVRYWGVqbUZpZE1zTzAyTHYwa0IyLURQUDlJaG0xOUtuZGN0RXdDRGhiRUJmZmxRNFk3VVJGd3l3dEg2Mkl6eFBuYmVqN3JsZmwzaDJDdXVEXzVpSlBkdTd6RThPenRfLXBiT1RwZTBScnBmUzZ1U2gtVHR0UjlXVF8wbE5NS28yajQ2YXpSM29nV09MVTd1c1ptc29aN3lEWGV2Yzhnc3BIQkFLRnBrSWc2TnBEak5HUHN4U2U2czczUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 10:45:00 GMT",
+   "vu_le": "2026-12-19T15:50:38.251835+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Could Cardano (ADA) or Dogecoin (DOGE) Ever Be a Top-10 Cryptocurrency Again? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmQ3Q2xHZlpiVDZJYmNPd2FvQWpXX1lpVXg5MkZISU1fNE9ncXM2NDdfeExMSl9sVU9vUU1jRXBydFNBSEIzZzRnMW5pZVdtNnBGOVIyM09pNUN3b0tDWWIyLU5vc2Y5VHJTUjBfeldoYVhQZW5ic1ZLd3JjNFRLZDZ0YWhSUHg4QmJXZUdUZllQdi1IclBuTHN0V0lodEU4dTZuY01zZ1kwaUhEYlJVZVRiMG1yaDl0ZjV1MURGa1ZIcHlKek1hbVFjNA?oc=5",
+   "date": "Sat, 19 Dec 2026 15:41:00 GMT",
+   "vu_le": "2026-12-19T15:50:38.251835+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto stocks hit multiyear lows as Bitcoin loses post-election gains - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFE4ZjFuOEhDTk52bmU0UjZYcUdIQjBLeUtNbzlrUUp6UEdITVhZQnpvRGFHdXJsMmFHV1dRNGhOZDhpNnl1S01SU3E5WXpXN0lXaGVYM1h0Z25PSFpoTjNuR09RZ25pcGhxSmxETXllS0M1eWc5ZjU3TWZZUnhKaE1DU3pYWDFGQXpaeTB2Q1h6NWVKdjJ4c0JFRXdRQQ?oc=5",
+   "date": "Sat, 19 Dec 2026 15:33:10 GMT",
+   "vu_le": "2026-12-19T15:50:38.251835+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead - CNBC",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY2o2ZnZQSVAtcjR4YWlkNTg0SVJ6Q0p2Mkg4S3E4LS1DNlBGLVViTEZlZ1Z2bGhtM3J5aTBKcS1rVUk0OFI4YjIyckxvd2tBXzRlU0h2ZTZoaTlfVEMxN0ZCRkJ2QWVHWGpJMFlnR0Fiblg1QTZBaG1OWXV1TTVwcEMwbTBCbEYzRV9LalNpTzJJdExxd2M0cHFKM3NOSVZobFZHUUlaZUJxR3VxOGc?oc=5",
    "date": "Fri, 18 Dec 2026 23:04:36 GMT",
    "vu_le": "2026-12-18T23:10:40.163379+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks are drifting higher a day after Wall Street's euphoric rally - The Sun Chronicle",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPS29SSlh6YUMyb0NRbUFaamUybzBBa0FCX3pBbGJlTm9IUlFETmVTZUc0a3haUVdYdXpzQlQ0elQyRm01cTJTR3BJUlhTYUlpbkpGRlNnNzEzZDV6c2YzWE9XN2NCdHAtYVR3b0tNcDNqZ09mTWhvNmdnT3FZNFNBOFYyWUtMZEVTcktSSWJtX3JOb2M4WExTMWdDcjJNNC14Q0pBV3MwNVpyX1p3M2c0UTFjY0dHTVFha0I2TGFSSVY5RzdDXzF4T1JJa2dNUHdKOHJNNFpGSVZ5SF9iSDh4Rzh5SHpiSjZmTGRMYXlxMnMzZw?oc=5",
-   "date": "Fri, 18 Dec 2026 15:25:19 GMT",
-   "vu_le": "2026-12-18T22:50:38.327590+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Year-End Review | Hong Kong Stocks' Top 10 Gainers Revealed! New Issues Dominate the List, with Sugon Technology Soaring Nearly 13-Fold to Become the Strongest \"King of Speculation\"; AI-Era Earnings Stocks Attract Capital, Lenovo and GenScript Dou - 富途牛牛",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSkJOWlJOLUtObks4V2NtUkdpREdHQjkzN2U5YUdLM2pUWldGeHhVZWZPZ0ttdlg1QzNGM0luNzRpdDZ1WXhJVGhzQVFoMXFqS1hKOU0tcWlEMG04eTVxZ2dzWk9IejYxVkl0SlVEVEpJUURWNk9NOFJ2X3ZaWTRjWkNmbDVpZGFDRlVnSkdQT3F2akFWenhjekN6U2RCSGdw?oc=5",
-   "date": "Fri, 18 Dec 2026 03:24:32 GMT",
-   "vu_le": "2026-12-18T22:43:09.550699+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Geely Automobile Holdings Limited (0175.HK) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoYTBPMUdYc05adUlsWGM0VjdoS2gwZFlLUnR4RzVwZ3VuMnQ1amFsQWhaZ1IwV21PMFA3alVVcHlIajNZSlJ3LWhRQld2bGxUaVJSMGxB?oc=5",
-   "date": "Fri, 18 Dec 2026 08:24:35 GMT",
-   "vu_le": "2026-12-18T22:43:09.550699+00:00"
   }
  ],
  "erreurs": []
