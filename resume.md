@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44119.35 EUR, jour 2.98 %, mois -23.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44048.21 EUR, jour 2.81 %, mois -23.29 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,13 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It - TIKR.com
+- [Anthropic (FR)] Sécurité ou monopole ? Anthropic bloque l’usage de Claude Opus pour la recherche en IA et déclenche un tollé - Frandroid
+- [Anthropic (FR)] Anthropic publie des pistes de découvertes en biologie, offre 100 millions de dollars pour les tester - SNRTnews
+- [Anthropic (FR)] Google dégaine Gemini Helium pour la programmation - Bourse Direct
+- [Anthropic (FR)] Anthropic veut ralentir concernant l’IA, mais Wall Street parie sur une accélération - Fredzone
+- [Défense, énergie, matières premières] Space Stocks To Keep An Eye On - December 19th - MarketBeat
+- [Crypto] SOL price on Dec 19, 2026 at 8am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Stock Surges Ahead of Nasdaq 100 Inclusion, but History Urges Caution - Benzinga
 - [Marchés mondiaux] The Stock Market’s Holiday Rally May Already Be Over - Mott Capital Management
 - [Rachats et fusions] Rocket Lab Seals Iridium Purchase Early as Space Force Contract Delivers on All Counts - AD HOC NEWS
@@ -448,10 +455,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - Nasdaq
 - [Crypto] Solana Jumped 9% While XRP Rose 5%. Can Their Rallies Last? - 24/7 Wall St.
 - [Bourse de Paris et Europe] Les bourses retiennent leur souffle avant une nuit de dépouillement aux USA - Bourse Direct
-- [Rachats et fusions] Orange, Bouygues Telecom and Free Sign €20.35 Billion SFR Acquisition Deal, Reshaping French Telecom Market - TelecomLead
-- [Petites valeurs en croissance] Clearway Energy (CWEN) Stock Still Looks Reasonable After A 41% Gain - Simply Wall St
-- [Petites valeurs en croissance] Celsius Holdings (CELH) Beat Estimates And Drew Upgrades, Is It Still Below Fair Value? - Simply Wall St
-- [Banques centrales et taux] La BCE renonce à faire du reporting de durabilité un critère d’éligibilité de certaines garanties - Économie Matin
-- [Banques centrales et taux] John Williams de la Fed de New York déclare que la demande d'IA est susceptible de faire monter les taux. - Quartz en Français
-- [Pays émergents] Coal India, DLF and AIA Engineering: Inside Parag Parikh Mutual Fund's Rs 1,500 crore bet on 3 stocks - The Economic Times
-- [Crypto] Crypto St
+- [Rachats et fusions] Orange, Bouygues Telecom and Free Sign €20.35 Billion

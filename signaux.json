@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T19:40:39.994303+00:00",
+ "mis_a_jour": "2026-12-19T19:50:40.886357+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44119.35,
+   "prix": 44048.21,
    "devise": "EUR",
-   "jour_pct": 2.98,
-   "mois_pct": -23.17,
-   "volume": 82.17486219,
-   "volume_relatif": 0.32,
+   "jour_pct": 2.81,
+   "mois_pct": -23.29,
+   "volume": 82.71939757,
+   "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3768,6 +3768,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZkVLaFEwdzdmRTRpcWxiQ21UdTU0X3Q1VjZjOXNXYktRaUJVZGQ2Mzk4R2lIVWdSb0YwRThiMVB0Z2RKUENacl9wcTNVbVhLMWdBYVQ2NDZXR05DSlN3RGc2ZGZfMzh2aHZtWUUzR05VS2gtTDBuRzh3dDlQV3ZrYnM0T2hYZ00?oc=5",
+   "date": "Sat, 19 Dec 2026 19:41:15 GMT",
+   "vu_le": "2026-12-19T19:50:40.886357+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Sécurité ou monopole ? Anthropic bloque l’usage de Claude Opus pour la recherche en IA et déclenche un tollé - Frandroid",
+   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNVG1lZkJYcjQxaHZDajB1Wm9fWUI5eE1qN0E4ZmpKZGg4MHlQT1dTMVYwcHdqLXRYZ0trNjh1dENyTWNUZkNiRVM0WkE1dy1kdWZXaE91M1ZBWnhDOGRUeDB0bXdIb3dUUWFyNTVHR3RRVlkxVFRWeDBOQl9ZWS1Da2h5M1BOUDBna2R3a0w1QnR2ZmkwanlFUzhmY2JEeTRJU2VHSHRhajlzaFF3R2Y2Y2p2R0oxbG4wdTh0S2dtelo1bW0xSTN2Wi1IWlBTSjE0a1g5ZlF4QVR5UWlhdkZ2Zm92WVRfNm1MMnprcEpaNDFLenMzY29qSXo2U3ZaWmxhNGhWMXNWS2RyVFFacU5UTUtadkFOQ2ZUR0FzWGJwTllwRlB3?oc=5",
+   "date": "Sat, 19 Dec 2026 15:55:12 GMT",
+   "vu_le": "2026-12-19T19:50:40.886357+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic publie des pistes de découvertes en biologie, offre 100 millions de dollars pour les tester - SNRTnews",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVW9pZUdaT3hJMUt3ZDlKQVZHZHhYVEFJaTVMNDBmcXd1aHpDWmkwZEtJUFhudUtEXzZPcXE1ck42ODZqYWVLTm96cFBrRjZodnRaUXBXZDFTOVltcDdDYkJQcTdGaWR2WGtveWxLNWJjRE90QVJMN2hyZmdDQTZ5SjZaY24xUW8tVlhURk5GeldlYVR3THVoMlFpOUZzTldXdlJ2QzdCaXJyVmNMdFBuNFB6V0xET1Fsa3hqMHp3?oc=5",
+   "date": "Sat, 19 Dec 2026 08:31:00 GMT",
+   "vu_le": "2026-12-19T19:50:40.886357+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Google dégaine Gemini Helium pour la programmation - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZ0s5eW5kVzRuQWRqQzBsOE5IdHQwVjA0R2R4LXhvVEtFLWlpWEpDUWxscmxOR2dSY1BYc2pHV3JtanhHOHowRVNpQWs1WWlQSGZ2Y19TRHZXTXhtcHA2ckRfdE9fTk1DMFRXTEJaNmhDWkpsRHZEYUhpN1pNaFBwamRrMGEzbDZZWFg5TjJiZ3NzS0xRMjFlNzZoX0RfVnF0clkyYTZhNmpyZm0yRmR5blBYdGtuMG95OHMwOVQ0MlpuWHo5NGRHMFN6RDBHbWs3YWQ0Z1d2T0RMOWFkRHRlcGNkeS1yV2t6Mk1sbFFJVnlNam5EaFBtYjZBYWdYVmVaQmhoSDhrcmhhZw?oc=5",
+   "date": "Sat, 19 Dec 2026 08:49:00 GMT",
+   "vu_le": "2026-12-19T19:50:40.886357+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic veut ralentir concernant l’IA, mais Wall Street parie sur une accélération - Fredzone",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVRhdG5ZWUV3cEZFV3U0WVdNWWxEaC04LTNyaXltaUVLVnJ6Q1F1NUNYQkJDLWQzRllFNVVUSW5wOFNsNVhzZjBWWmZuVGdSUDJNSUlocFdQUVdIN3lXdFY0dVdvNnRJNXlBazFhMU1USkNxNUlEcjJXZkp2ZkpyeUNsYTVPMGtYZ3Z4azRKVHY1LUhHODlxdFhGMTZwU0FCVGtuUVhDWU1CVDBh?oc=5",
+   "date": "Sat, 19 Dec 2026 10:00:00 GMT",
+   "vu_le": "2026-12-19T19:50:40.886357+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Space Stocks To Keep An Eye On - December 19th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQVJ3X2FHRV9aZG1taVVWc1pDOTFGUkVtOV9BM2Y5VXMxbGFYbU1valFzaDhSMm1acmwzOVI4QTA2WWdoS0JiWUlrLUxiZnlzOFFSVVhacGRqZ1NlWEpyMjgxRzNUSkVDLTZuQm5vY0RlS0NjVHZEQXRZelFKTi1XUGZIUG9EUlo0YjFuMTVJQ3I4RUpWd3dBWnphTW5mcDZrRHZSRFJR?oc=5",
+   "date": "Sat, 19 Dec 2026 19:22:07 GMT",
+   "vu_le": "2026-12-19T19:50:40.886357+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 19, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUFB2TmlibHVKS1dQQUJSUGFHUnk2OElOOU9NS1dZSHF0bEptUmhUdDFObVNTRzhza2tiMGZhNERTSm93V2FZOEhsUGUwcktoc2tyZUFIdExuRjlzN0R0MVV1MVVmZHY3eDJ5YXo1Q2ZGUHZqNVRkM21vNDY2N0Z0eE95LTFqNlM3RVh4MUxmaktyWXhlU0Q3elhwQnFZSEtKM0VPUFlmUmlfMlJxbVE?oc=5",
+   "date": "Sat, 19 Dec 2026 12:06:05 GMT",
+   "vu_le": "2026-12-19T19:50:40.886357+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Surges Ahead of Nasdaq 100 Inclusion, but History Urges Caution - Benzinga",
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbklsejZIbE9nNmlCcm84aTFLUFhia0JlS1FxVGZ0SG5oclF0a2xWbkQwV2ZoUkMxZHh6Rkt2TW1MQWJOQXZ6QkFnZk81aVk4OWtKT0pTR0RJMFBpWnExWmN2b1VmOFFuemhHLVVYa3RkdDBDVW5BOHlwQjA2UktrYnh2UlJqMWY3UXFBMVlBYkJYMWYtcmNiLTZwcmloNF9KUlJmMUtYblpCZzJiRUV5WFVDQzBzWng3a25iT1BCZHFiOU5uZk14bGI1aWNCeldH?oc=5",
@@ -6517,55 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjE2RXhBT3Mxb0dZdjJEZ0U2MlhlRm9MUVFWc3htZGdYZG04c3d3MkZRaFhoUE1fQjI4VmhWY1gyV0kzSEQxVWM0Smk5Z2tKSmVjbTNoM3BlSmp1NUJ1UGZNRklEaVhGUVFYNjhtYXB6TEV6WmRRTnVGVFFfTTQ2dQ?oc=5",
    "date": "Sat, 19 Dec 2026 06:13:58 GMT",
    "vu_le": "2026-12-19T06:20:41.437898+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stocks Rise as US Tech Rally Lifts Sentiment; Rayson HI-TECH Shines on Debut - marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOaENKSzFrYWw2TUc5UUxmWG11bW1RRG84aG9OX0YwTmVNN3o3M0Z6ZFNLRndBNHlkbE13NUpwbGM4WWlCNzdWSHNxbm5URFZyMnBRT2FGR3V5cWdZQXBCZWtVU3h6c1lkMktyTmpDNmlBdzNqS29RX0tsUDNRSE56eDlybDA4VlRCcGc4YVd2dTdvMVprZFRGSzExZWgxNm9Fd0tSdEJRYlRYdS1aZ0dmQTlYV2VaVURNOGFmVWZpOVFkV01yaElTWTEwS3Y5Vm05TlNOQw?oc=5",
-   "date": "Fri, 18 Dec 2026 08:30:20 GMT",
-   "vu_le": "2026-12-19T06:10:38.600181+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "221 companies in IPO pipeline: Nuvama's Shiv Sehgal on Dalal Street's next big liquidity test - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNckhLZ3E5UjFDVUF5Z242eVIzakdQa2pIc2MzUEw5cjAzcUpJY216M1dDbUlWbUxtdzR3bklPaWhOdUNxdHZPSi1mVnVZYmZqYWRiYmtqNEdBT242UG56Vld1RXJnU3huS0NjV044LW9hemlCd2ZGRHdTUTlKdFlnUTU5d1o3b2Z6SlQ3QkJYSVE3NkIzeE83MzI1VFI3TmJIQm5tckJuYTdJSXFGdDk0MEtKNTItRnl0MEYyaXFoYktmdlNCQzRqMkZPSldEWGNZcEgtRzJwVkZERXY5R09YZHdVNmxwS2VWRXZEYnMyRzk4MTRsV2gw0gH8AUFVX3lxTE1EZ1JUeXRWQW9mdGp0d3dBY2JmMkhhMDZ5TVVoZWROdEN2VEM0R1luZnJMVnRkMmhZektWZ1RQRmh1NmlvXzNDUXZaRmVWWUhqN2VrelRRb2p5dktKRmx6V0lHN1dZeDlDdTVfMVcxYnhqUTlHY1hzYnJRNHJmSC1uZXl6ZXd6U3V4NG5OQXY2LUU4WGF0bHRqZGJTMG5RRThLai1fcm4wcVkxQ3UydFRIX3BsN2hWS3QyZEYzYTNieXJzQVc5VXV1VmdkcHNFYXg5bURCeDRESS1fRDNBS2RUcnd2N19fenByZkRrYl9XMlY0TnlqdU0zY3V4aA?oc=5",
-   "date": "Sat, 19 Dec 2026 05:54:01 GMT",
-   "vu_le": "2026-12-19T06:10:38.600181+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Emerging market stocks rise, boosting hopes for year-end rally - The Star",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRTRoeGNYZ0gxZkdyZXFQZkRCdnNhamtXbVJjSWtmMjVPMTY1WFBpNzFvLVlhcTB0cTRTLUZ1ak1oQ09qUFNTRE5ETlVKbjl4aEZxUm10R0VTeFNwdlNscHI1VTNPVElEU3dEUUF3d3hVTTJoeE9YQ0xjdG11dS1uYlI0ei12ekRpcmlvcVk1ZlVHLVhLYmo3RWRib094YjRoR1VHeXIwaUFuVGczakNFMHJ5dmo2clJQQ1lvaWdTTnRpZw?oc=5",
-   "date": "Fri, 18 Dec 2026 14:24:00 GMT",
-   "vu_le": "2026-12-19T06:10:38.600181+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 19, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZVJuZXFXamZlOC1ORmc1RkwwZnRPdnJadThaY0k1R1FXeTdVVnBuRHlLUGE1b1VTV3BQSWhtX2MxTXpTdmdhZnNqS0VTUFVPYnhXZjU0eHhqc0M5QUNNUTNkOHgzcE5wT09OU3YweUZrRDJxdVl2WFdabm12ZW5vNnd5ZnNXM3VubXVwSWd2QlgtTlNYS1ltWlZpVXFRX3dENnBYTlRPazFZdmVlYmVn?oc=5",
-   "date": "Sat, 19 Dec 2026 06:06:22 GMT",
-   "vu_le": "2026-12-19T06:10:38.600181+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin trades above $47k as custody risks reshape crypto market - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcU9jQXNEY3paNVRZcXhaNkl1b3U2RC0xWW84MUtjUGx1QUc5Z0p6clJuNVN2NXhQbkx3cEF6LVo1aXNiZDh4OWFiaFY5Z2I3TE42Q2gza0g2LW9FWHA3bUJaQ2xXZ0tsaFdqOV91RHBVaGg4LU45bWR3WHlYVExGd0R3bGRUN0t3VDdEdTF6bVVTSHFLQlRfc0Q1UUhRZlBsTHVkWGcxbVlzRVFVdDBaTnEycEJiOGZpZWlDUEpDUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 06:01:57 GMT",
-   "vu_le": "2026-12-19T06:10:38.600181+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Puts AI Infrastructure Leaders Back In Focus - Webull",
-   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12bERFNHZ0RURqSUpqMVNmRHRwTW5DNms1bEp3RWRYbzlGV3k2LWJIZi1NMTg2dmRMbXQ4Vm1sN1MwVzlKZWpaLWNtVU92SWRKYzJ1QmlocWY?oc=5",
-   "date": "Fri, 18 Dec 2026 20:29:37 GMT",
-   "vu_le": "2026-12-19T06:00:42.212413+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNanROZnNXMFRYdjE4S0RDaHJya1BEcFZDVE1iYUpzMXBjMmRlX1FFdGZPV3dpN2ZoNUtYWktoOEZRNGFSRHZmamRxT3ItQmNCNWRIeDcxUjZkWDlQdEdSb29tR3AzeHlsUVVSdTd6LWppX1c1czJ2MjJHRENCbXJsenByZXNrX01VMjUxeGZyc1BCZw?oc=5",
-   "date": "Sat, 19 Dec 2026 04:30:00 GMT",
-   "vu_le": "2026-12-19T05:50:53.452946+00:00"
   }
  ],
  "erreurs": []
