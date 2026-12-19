@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T12:30:41.142339+00:00",
+ "mis_a_jour": "2026-12-19T12:40:39.493102+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44156.18,
+   "prix": 44152.48,
    "devise": "EUR",
    "jour_pct": 3.06,
-   "mois_pct": -23.1,
-   "volume": 52.61287324,
+   "mois_pct": -23.11,
+   "volume": 52.72881651,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3519,20 +3533,6 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
+   "date": "Sat, 19 Dec 2026 10:46:56 GMT",
+   "vu_le": "2026-12-19T12:40:39.493102+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Will Bitcoin Crash in 2027? What the Data Says. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VHdqdUk0SW83ZUkyMlN6YWtTbDRpUEQ5a0FEakMxQmNQVWgzWmplTFdXTUxyY3V4aWVzZFJPdldTM2FXNXRocmNnV1pBNERGQ0xVLS12WllZdk9xTFdyV2Vhejdja0loYTNZSWZ2eHhYdzI3by1EdWx3?oc=5",
+   "date": "Sat, 19 Dec 2026 12:20:00 GMT",
+   "vu_le": "2026-12-19T12:40:39.493102+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "California AG says no settlement talks scheduled with Paramount Skydance - scanx.trade",
@@ -6552,20 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUEs1Mm50NU5jUmdfVEo0YjBtYUFSVVRJR2Q4bS1ma214QjEwekhhalRwWklxOHBLemxNdDN3MlVVaEx3bUpYM2djck5Dd0hfVXN2NEtUbElneUdscFpsSEJFSjRuejY1Xy1vTjJyN1V5bkJWSkxlRU5XWFdOY29QYTVfNDNKYlZueC1pVHYyeDg3ME93Z3BPaHluSkdfcDVObk9pbXA0NFE?oc=5",
    "date": "Fri, 18 Dec 2026 19:26:10 GMT",
    "vu_le": "2026-12-18T19:30:38.932657+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le rally de fin d'année se fait toujours désirer à Paris - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbVEtYWxJS1FYTGpWTEJxR3pGeTQ3WUZFT3BRaFNGb01DbHRqUGVLV3dCcXFGZlJranNDQXJPV3U1NFM4Z0hBRjlrSFJ1TjhlZ0wzTl9BbDhrRDBtaFFFVERDdGtNV2RXWXhZd0xwQWwyZE5iYnp5QzM5M1lZQS1jcDA4YWdwZndDN21BbGpMZmo2MWtfR0tuU2VPQ256d2tSbHhjZ2lZWU9JelVfY0RJTXY0cGxYdTliLVVsU21GdXNtUUZX?oc=5",
-   "date": "Fri, 18 Dec 2026 17:35:09 GMT",
-   "vu_le": "2026-12-18T19:20:39.794578+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Strategists Say the AI Sell-Off Has Gone Too Far. These Are the Stocks They Favor Now - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQT0tyREJiaEFtSG16UHBqMlNNb2VTTjRESUFCLW1MdFQzQXU5SWtrTEdlSDVsNjk2Nk5xN2VYUk5qanZFNS15OTFBOXhEazNBcElaTkxzWU10RGlBTUdhXzRFdUxOSkdOR3VWTHQtVWo5bGdLQWRGNVNvZkVYa2NwWE5UOUpiOEY5T2xBZU1EbUFWN0ttNWJDYg?oc=5",
-   "date": "Fri, 18 Dec 2026 18:55:50 GMT",
-   "vu_le": "2026-12-18T19:20:39.794578+00:00"
   }
  ],
  "erreurs": []
