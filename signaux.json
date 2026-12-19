@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T17:40:54.538483+00:00",
+ "mis_a_jour": "2026-12-19T17:41:34.323630+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43745.71,
+   "prix": 43734.81,
    "devise": "EUR",
-   "jour_pct": 2.11,
-   "mois_pct": -23.82,
-   "volume": 75.44290693,
+   "jour_pct": 2.08,
+   "mois_pct": -23.84,
+   "volume": 75.46399992,
    "volume_relatif": 0.3,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3519,6 +3505,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defensive Dividend Stocks Retail Investors Are Adding For Higher Rates - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjNMUkp4Z3c0MnlSR2VuUzg1aTFOMnVhdnctSFRkNUN0cC1ia0NkX0phRUFUSFlfUWtmZVpMaVRfa0tYY2pGYzROQVlNWGtORmVnWm1XeTNlQktoU3FUYTVvV3NvVzk3dkJRQXRVcHlLc1Jad2JpS1pBajlCV3dvOXlia0Y4WFEybk93aVFQdjdjVjlrRlBCemktenFkNjZC?oc=5",
+   "date": "Sat, 19 Dec 2026 13:06:25 GMT",
+   "vu_le": "2026-12-19T17:41:34.323630+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris - Boursorama",
@@ -6558,13 +6565,6 @@
    "titre": "AUB to sell Tysers Live to Jencap for up to £74m - Insurance Business",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWDFtT1ljcXd3dUYtVGNmNkFiUF8wVXBlWjliWlJyYThhcVFSb1lFT2R6RDVWckREeHhGbGQycWpXeEtYSnZMTWdlWS0zaERkY0tyY0Z3cWxqYlFGclVabzlydUktR1lNNzhVV1JodHRpVHRuTktvbF85VFA2RnEwNVJfaUtrX1VhLUd6UVhIT25GRGxaNkNnMV84Wng0VXJKb2VvS3FRZjh3alhqUVdSMWdfaER0UnVtT09KZEhiOHZoMVk?oc=5",
    "date": "Fri, 18 Dec 2026 14:50:03 GMT",
-   "vu_le": "2026-12-19T02:00:38.937502+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Power Upp Holdings Announces All-Cash Acquisition of West Texas Site to Power AI Data Centers - www.marketscreener.com",
-   "lien": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQRmdYMWM2SzJNY196MFBhb2lDQXdrZ1hfV3dnNFVfWDR4RVFONFZPZUZYN1VEOWt0RHZCM3NKajB4Ti10WkVudnVyU00tZkZ3djhEV21GcUNqLTZ4VFl5cVJ4cFVONHNKQm9TOFVOWDU3WmhxNVNGbTFCTjl3cVhCcW04Y2hNRGc2N25CZEowWDl3LVIyMnhtNFY2eVg0UGJfMWpaenJIRGpEM01wbTE5OXJuSnV3S2ctQ3lNazIwMHIyVF9uRldEd3lxYmxVMEhpQ0NlY2ZzT2hVREZ1aC1reE9wWE5YQUVtbWdsT29zRHZVb3JKYUdKTTFYMXFrdDZtUWwwN1UtTDc0bjhHdkgtdmNObjJmNm44UzRmcEFUQTAzYVJWSHZhZGhmMHdsVm5MNEdnblFHSk9rSWVNdTh1UU05ZDdPM1RrOTk4c3NUeDVhSkprQm1nTjF1RGxkRDRraldB?oc=5",
-   "date": "Fri, 18 Dec 2026 12:31:04 GMT",
    "vu_le": "2026-12-19T02:00:38.937502+00:00"
   }
  ],
