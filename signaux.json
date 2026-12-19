@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T10:10:39.468074+00:00",
+ "mis_a_jour": "2026-12-19T10:20:38.632552+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44052.74,
+   "prix": 44066.36,
    "devise": "EUR",
-   "jour_pct": 2.82,
-   "mois_pct": -23.28,
-   "volume": 46.62114421,
+   "jour_pct": 2.85,
+   "mois_pct": -23.26,
+   "volume": 46.64446311,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,34 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Hausse des taux de la BCE : ce que le nouveau calcul officiel va changer pour votre Livret A et votre épargne dès le 1er février - Bourse Inside",
+   "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPX2J0ZkFlV0JraDcxVG9hZmU5dHJlYjF0cFNkdWNOb1Nsb0VxcnNKbXhwQTBOemtJYjh3RG9ZLWV0Wm1JTHVad1NUbXVZOUJBNXN2ckRnRW12SkQ3T3BDSHM2bHJYZFp6R2hRNEwtWkZVRmRpSHBFcGdSZXZzZEhGdmw1VDFERXdPMDlxdWhJZEdGcmdGMWVRRjdpdUZjczdnaWdLUV8xRlJfNG9hX1pEWGZFREZoZnpUdXNyRy1MX1dOU1lqTUhSbzZDaDQ5N0lnTUhWTHhILXlzQms2NngtN2JhekJWel9FdGZ4Wnp1S0o4WWdVQnRabXUtejloeHJiekF1MEdiVzBzWm9mOVNkYU0zWC1QeHJ2TXZldVdPVDFsNllYUlFxOWRaWkVXN21tbUp4N0ttRlhEVnc?oc=5",
+   "date": "Sat, 19 Dec 2026 09:09:17 GMT",
+   "vu_le": "2026-12-19T10:20:38.632552+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Analysis-China stocks lose their lustre as AI euphoria gives way to hard reality - 1470 & 100.3 WMBD",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0RkTFRyUDJ1Ty1iNldlNm4tbGxRNU5VaEdTYlFGQ3docFZUNTdycGJGV0hjZHFFM2xTVVFOdzlIUHdNVjRGN3VScWMwNnowc0VRcGc2bXdfNW1YTVpFT3EwaFY5Nm0yT0FzdnhERnk0QlR5VGtYY3JOUVVCX2dCcXVNNHltTElPS2s5VU11c1pRazZrX1VkSWZ2TlpWRzljdDViZTEtNFdjVlZGN1d2OF9rZUc?oc=5",
+   "date": "Fri, 18 Dec 2026 10:57:39 GMT",
+   "vu_le": "2026-12-19T10:20:38.632552+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nearly 100 Nvidia AI Chips Worth $604,833 Allegedly Stolen From Foxconn’s Taiwan Plant, Sold to China - Gujarat Samachar",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTVpsblpLTHVCWlEyX1FNVERhYnlWMjl1a2V0clhIdS1EM1NJVFZBNjh1anhJc0hDd1BlVWszSkpITDQtdjBJMm51ckFzTDVsakw1NTVRbHZFSWFHczljamtaMmFkTzhESVdJYTJJRGp6VE5ZeXgya1o1NWhsS1hYT1IzRzByd3JGVkhraF9yYmFQbFRTcDlJekIxR3VNcmJaSlEtMWRobXF3NFJxWnA3QXNqNnhKNi14SERXclV1ZndJS1BYN1pmYjlIcEdiUmQ1bU9LM25sMHpuOUhFZm5yZjB4RFRyUHpNWnZRZGhkZ2NlYUo4Qzc1RjBvcHFTLTQ?oc=5",
+   "date": "Sat, 19 Dec 2026 10:16:56 GMT",
+   "vu_le": "2026-12-19T10:20:38.632552+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Total crypto market cap climbs back above $1.8 trillion, CoinGecko data shows - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRajVhMk5sZ1RxZEdGZG95UXoyMFJBQXBNbGdWMk1nRlNMMV9TT3hFZW1iblNFN0FrelhjNWx2SFZCVHpVUWpsWEpDQV9FWTB6Tk5MMF9ZMXYyby0wWUF6TG9PRmF6ZlF0SWQ4UXpFVzgzZw?oc=5",
+   "date": "Sat, 19 Dec 2026 10:17:20 GMT",
+   "vu_le": "2026-12-19T10:20:38.632552+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
@@ -6538,37 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcXFvQWtQVXlQaWNxRTNDUW1oOFFDdnJ1TFlRWnRxY1Mwbl9fZldmOFE0RUZfTEotRi1jZXB6Z1RWdldVN18wVFktdHUzM2QzOXVjZy02Wm5PTDJra29mWUtpTTlsLWswWExzUkUwYUpkbS11alNuVkVLVVJaTmZYMXlxb1o2QUU3ZTE1UFU1cFlUZUtfT3Y4dWhyQURzZFVYbVRoRw?oc=5",
    "date": "Fri, 18 Dec 2026 06:45:18 GMT",
    "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street stocks rally rolls on - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNy1NY2xjTUxxVVNnUmZKSVpFMi1DcUgzbDNSWF9WcEc5NHJzQ21NZ0p0MXQxSFZBU0dRWkU0aWo2cjNBcExGaUM2b2Y5aEV6UnhfOEhsT2xobTZUMzJPalJ3NUVmX1BfOGlMVVhKaFgxYi1Wa0pKaDNLS1N0RnB1RXBCS1VCcWJT?oc=5",
-   "date": "Fri, 18 Dec 2026 17:08:32 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe finit en hausse, assimilant les dernières données de l'année - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUGpiQ2ppY21PWmxxZ3pNOXdTS05vWVJlWlZvVjJHOWEyVWR0UDlMMVF1Zlg3bmo3Z1Y4bHZvZzJWQURJa1hFcXozeDZucklkUGZOalVyR053QkVyUUtOVFlnVEtDbGxwRExyTDg1U3FTcGUyVVptNEpaS2V6ZjdNMDRvU0FJcFYyYndGT2ZKQ0F5dTdyaU1JUmdwUEY4ejVVTUpRSGt6RDZSWWkzc0NZVDNXV2RoaG5vd1JUV0RSbTVibWxMYVZN?oc=5",
-   "date": "Fri, 18 Dec 2026 17:26:25 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le Cac 40 avance et la tech américaine s'apprête à consolider, Micron tempère l'enthousiasme après deux séances de rebond, Stellantis encore et toujours dans le rouge - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQSG01aE9YNGlqN182TlNPVXBVc2s3dGs1OG9hbEFQQ3AzeWFZWVoyOGFNeHViQjFnN3E1T29wc3R0blFCaXNZajd2Wjd6blpwQ0RCUUctMU9zNlUzN0ZfYlVpS0E2TTBvbWo1YXlpa3BGZVRpR1RLMW9MZ201MlIxWXdmdk05WFZocVYxaTJjQk1XNThodUJnSk9QQjR2eWpvYmgtaFdhOWdXZTF2UU1vSndIeVMwQllJb1hlQnZYVmdPVnJncXRDZ3lpQnl2UkdqNmRfdnZfNkV6dEpRbzJsY3U2MUNxbWV0eWhHMWItSkw4TFJjVmFfeEVoQ1l4cG9CQS15RjdHSE9TaDdhSWVYc1R3YTk4TVZHNUI2OTlEd3dGQzBkYXc1VTc4SzJPM21ReG9ydVRvc19SZV9CWjFCWHU1MVI2eW5YaHFUdmxKT2J0LTg?oc=5",
-   "date": "Fri, 18 Dec 2026 11:46:37 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le Cac 40 temporise, la tech américaine ne prolongera pas son rebond, Micron ne satisfait pas pleinement les attentes - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOd1VMeFRpdkFidEF2Q1lPSklNQ2xpazZTZ3k4UG1PR1MzRC0wUTNwZ2xySGdVc1Q0QVRCbTlUS3VnVExlMmZWWFlQNU9KaWczZ0hocGNYcThmU1pQdnNNWGJqUElxOVBxYTJaekN4Z1h0c3FSUWtqb3RGYkVJNFNoMkphSFJDQWQzelZSYkkycnk3OGZZRnI4QXAyUXRlWndiRUtmUlREYVF2akNTcW5yc3VQc3djNTQ4amFaZDdSXzRvSTEybnVNYm1HNks4UmY1cU5sdkFNWnNVTHZFem5xc0RaMlk5Qm9kcnFUek1SMTBnSW1YanFFLXlKOUYzRDdvcVowV29mYUZJQjlzU0dLbVU1dmc?oc=5",
-   "date": "Fri, 18 Dec 2026 08:17:37 GMT",
-   "vu_le": "2026-12-18T17:30:39.983894+00:00"
   }
  ],
  "erreurs": [
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
  ]
 }

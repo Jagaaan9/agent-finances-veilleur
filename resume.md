@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44052.74 EUR, jour 2.82 %, mois -23.28 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44066.36 EUR, jour 2.85 %, mois -23.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Hausse des taux de la BCE : ce que le nouveau calcul officiel va changer pour votre Livret A et votre épargne dès le 1er février - Bourse Inside
+- [Chine et Asie] Analysis-China stocks lose their lustre as AI euphoria gives way to hard reality - 1470 & 100.3 WMBD
+- [Intelligence artificielle] Nearly 100 Nvidia AI Chips Worth $604,833 Allegedly Stolen From Foxconn’s Taiwan Plant, Sold to China - Gujarat Samachar
+- [Crypto] Total crypto market cap climbs back above $1.8 trillion, CoinGecko data shows - Crypto Briefing
 - [Marchés mondiaux] Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters
 - [Pays émergents] NSE investor base crosses 14 crore, adds 1 crore in 8 months; registered accounts top 28 crore - The Economic Times
 - [Crypto] SOL price on Dec 19, 2026 at 6am EST Crypto Prediction Market - Robinhood
@@ -454,8 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Wall Street ends higher, Nasdaq jumps 1.9%; Micron drops over 6% - China Labour Bulletin
 - [Résultats d'entreprises] CarMax Stock Gains Attention After Earnings Beat - Yahoo Finance
 - [Crypto] SOL price on Dec 19, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Crypto] Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook - Yahoo Finance
-- [Anthropic (FR)] La société d'intelligence artificielle Anthropic dépasse pour la première fois les 2 000 milliards de dollars de capitalisation boursière. - Vietnam.vn
-- [Chine et Asie] Stocks close higher for third day but Micron weighs on chip rally - The Standard (HK)
-- [Pays émergents] Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook - Livemint
-- [Intelligence artificielle] Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - The Globe 
+- [Crypto] Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook - Yahoo 
