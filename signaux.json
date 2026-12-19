@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T20:10:38.769159+00:00",
+ "mis_a_jour": "2026-12-19T20:20:38.923977+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43949.24,
+   "prix": 43959.66,
    "devise": "EUR",
-   "jour_pct": 2.58,
-   "mois_pct": -23.46,
-   "volume": 83.33106604,
+   "jour_pct": 2.61,
+   "mois_pct": -23.45,
+   "volume": 83.79074129,
    "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Cette semaine à Wall Street : le Nasdaq bondit de 5,5%, Nvidia et les valeurs de l'IA rebondissent - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMHhWZUFMNjczVU1UMHZEX3dadXVLM1ZGMmowNlV1ZWd2T2p5SlltZ3ItVE5mQy0yblpUSE5OLTVjZTNBYm5LQTk4UEJPM0MyMkRzYjRrWElhMkxJY3hiaHBYcjdFdHEwcE03cDU0dkJ5b3lLdU9vX2haWVdfYWFlc3VtU0NwbUhkUjB0S0hYaWkzSDk1ZU5lc3J0dHMtVkIweWt3d3dCYlExNVJNTU84?oc=5",
+   "date": "Sat, 19 Dec 2026 08:36:00 GMT",
+   "vu_le": "2026-12-19T20:20:38.923977+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Retail Stocks That Could Benefit From Higher For Longer Rates - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVZmZDd0Sl9HYmhBOE84MEtKZmhpV1BxT3p3RzRHUUlVcUplejRQLVpJU3hYTVNFdERldl9JRi01UkxsVFFHUFl6UG01T0ZybDQ3aEx4aENjd0dzVzM1eVBaV1RnR3ZQYWxjeVV1a295dW1QUzB0d2plX0hqdjg1dEotU1FpLWJXVjVvdThxLXNDOFV5cGZ1bGR3?oc=5",
+   "date": "Sat, 19 Dec 2026 19:08:22 GMT",
+   "vu_le": "2026-12-19T20:20:38.923977+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 19, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWGthSmNKb0JQOGV1QjZhRElvSGtHYTlfTk1EeDJhOVp1czhzSEhSSDdtYVFCTkhYYWNzTnBTUURLaU9mbFhZSUlQaWxSaXRqcFgxa3FpclhlTjRxUG96Ql9aQnVCSXk1TzVqSEY0Y3RaMk9PWkhJQ25JRmoxZ3pqVlVNbGRJdjNXT2U0bFItcHAtRHdCRTVqaWxlYkhsaGdPajdic2x3MDY1eE80T2c?oc=5",
+   "date": "Sat, 19 Dec 2026 20:09:42 GMT",
+   "vu_le": "2026-12-19T20:20:38.923977+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Agenda du jour - Bourse Direct",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOTkgxQm0zUjZBU2V1YUhGNzFiY2NfV0VnQ2x3WTJQVkdiTk5nMEpxUEV5SUNudjBMdWt0VnhaNEpncjlMNTNpX0xYcHRkMkdVdUVHYVJROTZOQUtOakdadXllMGZNYkdGR3ZmWDgxZXBpc2R4RFFTZUlOdGpmZG92YWtYNGk3Y083ZURnSTNXNmdmaVM0Vlp3eHJtWGpQSDFuOHBobURUYmQ3LUpZRkpJNWRDOGd1XzA5S2RuWThvUGt6XzZFbGNsa0xJYU9NZWlLWTJMTmJKMHA5alVfRU81STZubzE4dWk5dkRXWU1PSnZkU3Ruckx4bXhQZzRuV2lsLWo1TmFUejZXRktmTnJvbGZGai1ldnhtNkHSAZ8CQVVfeXFMUHhxNm9RdVJxLW5xQk1EOXN4d2ZsTGtBU1VnX2JzQV9PM0ZyamxHUkVrZFJzZk00R2kwQ1k4Z2xwYkpOQjhEdDQ3ZzdRNXBQeDJab296bkpDVEVZRFc0M2I2WDcya1FCc3JNZWZDTHFjM3B3NHl3dVpHbVNYYU1FdG1IME5DaFlsV0YycWN3VzdENHVrbThUYkhaLUlMZERjZ09hNTJJTzVrVGlDc1RMVnFfb3c0N09iZ2hSQnBpUVlseVZRZUtvZ0paS3lPTWhjYmNUSFdpX3NmTTlKU09uYjVuRU9WZGtrRU1WNUtQNW45alVHZ1RiWmc0V2h3Y3dEYU9yUmpNRDJ5N0hXNEJJS05pUE5FdVhMWUc3S3VTcTA?oc=5",
    "date": "Sat, 19 Dec 2026 06:37:37 GMT",
    "vu_le": "2026-12-19T06:50:39.474978+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI: Nvidia in DC, OpenAI’s To-Dos, Token Meters & More. AI-RTZ #1305 - AI: Reset to Zero",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WM3Jaa0haem51d0JqR1FNVjNmYlRkUDY0cDZ5dkFQZzg1Z3J6NjFMU3JBZWVFTVV6QlFCd05yam04RW11cU03NjVhOVpQN0NfNmEwQl9LV1BVMUVjS3lUOGFYM1RHWVdjVDdONXh4aGNFUkdNZVgzLVU0VVk3Zw?oc=5",
-   "date": "Sat, 19 Dec 2026 06:02:30 GMT",
-   "vu_le": "2026-12-19T06:30:40.979224+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Surge Adds $7.4 Billion to Amodeis’ Holdings on Paper - CEOWORLD magazine",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUlRaNmVtbVV1akh4YWcyRU5oSWI1RlNRSGlHRTVuMEk1Sk1CU0tTeTdIcEllU3RGdGlRZ1V4Nktvb0NFWEJDWGZWdE4wWi1OWWJkX29mMVFsYjA0NFpQcGFxaXMyTmUwNWNjM1oxa1UwVk1Mc1B4QW8xYzlTaVJpRVRPS0pDOEh0UEhUc0dMZXhXR1RyMEFLNkxpdFdDbmROTHc?oc=5",
-   "date": "Sat, 19 Dec 2026 06:04:40 GMT",
-   "vu_le": "2026-12-19T06:20:41.437898+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why is Anthropic stock up today? Shares jumped 12% to a record, topping $2 trillion - Nacionale",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmhvdnV0R1NISjFoWVI4V3Z2dFBFVS0zdFFEMzhvUDZwVzB5MWJLcy1nRzRWMWVsQVF5Y19PdjNVWXQ1aC1pb0wtYllPMzQwVEE1emNuTGdlSUI4dkZSR1VnT290Z0xpcW5TMHpZNGFHdEt6YmVKbFRpOFZocDlsaDBWelVTS1JwOUNhRHJZUDloQjNyRW9xUG5pZHZsYk5weVBhbmxPemRRS0QtSGZvY3F4bC0?oc=5",
-   "date": "Sat, 19 Dec 2026 01:50:00 GMT",
-   "vu_le": "2026-12-19T06:20:41.437898+00:00"
   }
  ],
  "erreurs": []
