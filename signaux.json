@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-19T13:10:38.819073+00:00",
+ "mis_a_jour": "2026-12-19T13:20:39.624370+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44313.76,
+   "prix": 44299.04,
    "devise": "EUR",
-   "jour_pct": 3.43,
-   "mois_pct": -22.83,
-   "volume": 55.10762536,
+   "jour_pct": 3.4,
+   "mois_pct": -22.85,
+   "volume": 56.44993283,
    "volume_relatif": 0.22,
    "capitalisation": null,
    "per": null,
@@ -3497,14 +3497,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3525,14 +3525,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjZXZ0Zpb0RUQmNzaW15Ni1VNW5pY3dlWFdQYVo4VU9sNVZka2pQWXdoQmFZZ1R1eFFNS2h5bWFQZElIdWdjVjNjYTJ2ZEE2bmdXakpiUFBtQkMwMGlrYjQwaXo5aEotelBXWFBwMFVrZ2RjQ1NialJremYzX3drMlE3dnE5UGVMdHYzVUphbE1lNzN2Z1VKdV95Y1NzOVNpekRUaw?oc=5",
+   "date": "Sat, 19 Dec 2026 11:29:33 GMT",
+   "vu_le": "2026-12-19T13:20:39.624370+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3JoVHg2aWNBTmE3NnFqYWZiTlVHS1dBLWtra3AtV1lfWDdxRzNUSUtCbGtDVWxxdktIS0MzcXhqcUE2WUhCR04xWW5lQ1loQVZObzhDMk1TWjYzXzl3dUIxYTVER0NrZENEVU1pZjZXWVFONUVlT3piem05MTBpbkFoSmZQMnZHbVFBOFFIa2dTYWdZVlJUQ0ZwalJtTm9ZemdnMEt6d0VnZ2c?oc=5",
+   "date": "Fri, 18 Dec 2026 15:00:54 GMT",
+   "vu_le": "2026-12-19T13:20:39.624370+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Caterpillar (CAT) Holds Dividend As A 13% Undervalued View Comes Into Focus - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQWRNNnZWTG95d0syN0RXZmZXbHZFUklfWEEwVWxCaktQWUg4cnNwUlMxOWNUSnJOR0NMNWE4aTcwZ1RWOXRjdzI0LXpTYk5nR2FfRVE3RzE0eTZGWGZiM2pReXZzaHcxd3Q5Y0ZheXRaM2J1MDcyV05xbFhvUEVwXzRNTUoyR1BjbDBSSHFnUDdXZkhVSW44bklqcE9oWnpmTHZqRExYLUlyMktMRG1fUHhTUHJiSlZiUnNxM0JlN3Rmd3lyZkhqX2FlTDg?oc=5",
+   "date": "Sat, 19 Dec 2026 13:09:13 GMT",
+   "vu_le": "2026-12-19T13:20:39.624370+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Intercontinental Exchange (ICE) Stock Looks Overvalued After Its 45% Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOS3AxNlZIMVNiZExmUmFWUk4yV1VpQ2VLMDBCQjQ3WFd0RWVxaGhIeTFJUDAxemlSTHhqazF0cDJTcGI4VDFOYWZ4MVpqaUVXZ3h2TjB6SExKM3FGNk5OaWNOMGFKaFpwYnU2UkxWS3NKcVVVTGRHMlpjQmltRExlSDlZdzNGWXBIYV9IMUJ2TW1wTGM2MVBmODRHbWtWMWJIZEpBS05XQXB1dWhlcGFHVDdMY3JKcWNJU0JzMk9pSXM0b21qNmJlazdZLTBkTWlJMmxVX0VoMzBFY2ZHdjY0Q0p5NnJYOS1kUGVr0gHwAUFVX3lxTE5NLWpMQ1Atc3ROTjQxX3htdWlRUVJOcm1oTmR5aVd4d2Z5SktYM0h4cmpYSFVmYV9qa1FWa3JyM0IwZkozSm00bktrUnFyaUE4bWpiTkFRaG1PQU1uaVBJWUtRcFZoa0JWTWp4RGJEd1ZJbWRQeG9RM0Z0Y1B6c2NOM2dpOUtsLXYwV052eWFOSEZjbkpwVGNrMmwxdW5WN2V6RmZZQUhVX01mbHk1TWc0cFdBSkgyTDBZNndHYTZ1NGJudG9ST3NhcEFzb21DZ2ZhRUxTZm9UUExGYVpvRHd4a0k1OEZyTnRUcG1Ubzd1UA?oc=5",
+   "date": "Sat, 19 Dec 2026 13:08:42 GMT",
+   "vu_le": "2026-12-19T13:20:39.624370+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 19, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcFZxSDRkaUJ3czlTZ3QxSkJ0NWg4aC1UbmRUSk9UT2pNWG1QNXdYbmFmU0kwSjZwQzJ0SXBpZTJQSkwtcnppdWhZZE1lOVMxQm1DMlZRcjVuX2FkZXRYQjRkaXZIX09CR3hzMV9KbVpPVDRrWGdRTjZkZHg0MVZWZnJWZW96T2ZaMjhXNk1UVUF2QnpvSGNsajVPNTk3UDlYblVDWnZ0R2E2WUl5WV9V?oc=5",
+   "date": "Sat, 19 Dec 2026 13:07:07 GMT",
+   "vu_le": "2026-12-19T13:20:39.624370+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Tether's $6 billion loss on gold, bitcoin bets renew USDT reserve concerns - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWI5VlJXVHFSN01Bb25Pcmw3dF9hd25CQ2Q3WFotQUpIT08xUjBQdWdLZi1MZEc2YjJMREF2b2JGQzZ0RHpvc3lyUDZvMFJkNEdKQ29ILTVGaFN3ejVqa09jVDVmbjlkWTFpVmp6ODhYeUhIYURMZ29uQlZIV0FZNmVLSnp2OGJuV3dVOHVtY2tsZnFCSEtUWVJXd05xbkJ4T21FenlzM2VFVjd0c3o1VWdxYWZieW9mbUxRQ3N0bmdXTHUzUi1qRW1Pd3JFZU9LTWc?oc=5",
+   "date": "Sat, 19 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-19T13:20:39.624370+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOE92WkduWTBQSDJJRHRYWGZXVHRVSlNENFp3UXhwT1IwUnRBelUxZUp3SzJxWV80eDZGeURqWkJyS3ByQlhza2JaWTYzZFFfcU92aUNXOWZRaHdqRzZfemQ4dWJ1bzRoR0s2VE1vUU9VTHRmQTJlVndjSC0yamlvaGxtRnVaRUxON3hHSHZ3eHRYX3R4aGtEMmtNMkVEM0RTblc0Z3lMaWhhZw?oc=5",
+   "date": "Sat, 19 Dec 2026 13:00:02 GMT",
+   "vu_le": "2026-12-19T13:20:39.624370+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "Glenmark Q2FY27 Results: Transcript uploaded after audio release - scanx.trade",
@@ -6517,58 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaUdqY2RmRlAxd3RSZktmeWhlZ0FzYkZKWlNUdXR1eUp6cE1LeF9aLVYxVHRVMmpGUk54d0stRDNhdXJCX2dsa1A4cjNzT0tZbTljLVB2WUlnLURya0lsZ01CNjNLY2xkOGZYZ3RZWGd4MTRuTTZDbkV4VURFbU1pQnMzMkg0UUZhQmdYRlNhSEtrMTNHQ2oxOGdYeU1vcGp1dWxsVlpMYlVLSGZ0LXc?oc=5",
    "date": "Fri, 18 Dec 2026 20:08:11 GMT",
    "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 18, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNldZQzhYNUZScmlXNTBhel9lWG41VW93MHdYWmRJZ2Y1akRGakNwLWROUktNc3JmdkkwWVpVYjhHZTRjRWY2Sndwb3VWTHJ6QXNIYmhmZHNRclNvR3kzdXJHNG5DcGdHSHFOZzQ1amJrQkhwdExDVFRKQ0l4aWY1NVFLbi1UcGdVd3J6d096X2FFOWhJcHRpdVJtM0JCLVlqSmxDdUR5LUx1eWJvZXc?oc=5",
-   "date": "Fri, 18 Dec 2026 20:08:11 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "🎥 Summary: This Week in Crypto, W3 Dec 26’ - Sanbase",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmZpRHhjYWtkalcwSzRMdnRiZXZmdmJXeDdFT1pvUEE5eXIxckpBQVNTRDczQVdzX2V2ZUprX3U4Tk9oamNnMTRKZzVEcVlkMlR4aVMzSnZkMWNZXzM3TzJuVmNmY01aOTlSVXE4dnJQWTgwaERYLXRtcDNsN18yd1dsTnBqUk1HM2RB?oc=5",
-   "date": "Fri, 18 Dec 2026 19:59:35 GMT",
-   "vu_le": "2026-12-18T20:10:40.643402+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why Anthropic Stock Is Up Again - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrX1FNdFFzNTVoZHFvcXVvNVAyaEJBNWNuQUFpSlJfQW1DaVRWYWtuYjlmLWZaY09Ba0dZWDBGTEV1R0V4bEluNzE4ZkdNcURqbUNYd3JPQ252UEE3RzdqWFlyQUpsWmdDZ0luaEZuUFVFZWN1LV9weQ?oc=5",
-   "date": "Fri, 18 Dec 2026 19:37:02 GMT",
-   "vu_le": "2026-12-18T19:50:45.749715+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14% - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXUycXFSdTdqR1BPM0N2dEppTlN6OTR3WExoOHRkVGxVemNLZDMxU0dRbU41aWNJbVZPUmF4VlMtMXdXcGE2RVFMYUxhNTVvV1ZiUXdtQWJCeGhycklLV2JCOWNNOU9SaGRVTkJXVGpQdGhfWnVJMnFaZjhuUTlaUDZOeTJHeEV5NTB1Q3J3WEIxNk5xTlE?oc=5",
-   "date": "Fri, 18 Dec 2026 17:51:16 GMT",
-   "vu_le": "2026-12-18T19:50:45.749715+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Insights: Wall Street has a case of the Scrooges — can a late Santa Claus rally save December? - TelegraphHerald.com",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEJBc0QxejQ3Q2FKenJSRVdyTERSQU5lRFVzNHduRGU1LVcwNU5tMFhKZTlSV2J6ajBYT0hzMG15UmR6SjB6eWs0bklNaWdGNzA5TVJoM1llbk9paUlPMXZIMVR2TUJuV3Q3WXdRUW5wdDltajhkdzdKSUlfek9aY2dYUzhTYUMxWUl0NFUxYkwyRmc5S1NGMTVJVGxDTFRHWVU2TlRQSjhsaE5WUFdrWUhXX2NBX3c?oc=5",
-   "date": "Fri, 18 Dec 2026 18:30:00 GMT",
-   "vu_le": "2026-12-18T19:50:45.749715+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Pablo Hernandez de Cos officiellement nommé à la présidence de la BCE - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQY3pDZVVZNVdXSXRpanJrcUlyRm9wOVFYOUFCLUhIMktzT3QtZm5iZDV2aG1JdUxSX0h2Z283MFdXczNjdXVXck1veUFpQVZrNXVwMldGcFFqZDBqYUptMjJyTTlWaGFtNmJSakY5R0JTQ0FaYU1ZRkE2ZmNhR00zRUFGNHlxbXRXSWkwQmNLcG9zVEFfT2JKOURSQTRHLXNHX1FJUnVsUXNCUnR4dVRzYUFGeEc5ZjdaWUV5dk13NG1lOGdlbjMtcTVnZXdwcERrOG8xOE9yTnhIenJjV0ZMdlM3aVpsMXMxa1M5VVRfWWw1RkhmbTVJSkxyRGlZVzFfUkhwM1IwNU5GNnVBT0RTNVUzRC1rUzNtREJUNEpLc19naUJyQzBOTmhn?oc=5",
-   "date": "Fri, 18 Dec 2026 17:45:00 GMT",
-   "vu_le": "2026-12-18T19:50:45.749715+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique interactif du cours des capital-actions Inspiration Mining Corp (UZ90.HA) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93R294eTlMNnN0akVmX1pBQnViandRNHdPUzhvZ2hBdXR4T0ZRa2FaRjNMRV93anVXcTR3TTV3VGU5OTNaNG1RanFfd1kyUVBVTUlyeldCN3NOU295MlE?oc=5",
-   "date": "Thu, 17 Dec 2026 21:28:08 GMT",
-   "vu_le": "2026-12-18T19:40:42.859630+00:00"
   }
  ],
  "erreurs": [
-  "actu Crypto: HTTP Error 429: Too Many Requests"
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests"
  ]
 }
