@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T10:30:41.323038+00:00",
+ "mis_a_jour": "2026-12-20T10:40:40.053564+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43444.91,
+   "prix": 43444.4,
    "devise": "EUR",
    "jour_pct": -1.56,
    "mois_pct": -23.1,
-   "volume": 38.17819244,
+   "volume": 38.26328242,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "China Stocks Fall as Wall Street Banks Misjudge 2026 Rally - BeritaJejaring.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05VGducVJCTWpJdjJHQ3V1NDE3UUVGd2RaUlE0ckt3UWgzOGZMSVZlVzgya3pHUXd0VHlTS19GRm5WNUE3SEx4bm1Zd0FPVHBWZTVJNzlXR0dPWDF4ZlpBTHhma2drczIzeXlmUTIwSjM?oc=5",
+   "date": "Sun, 20 Dec 2026 07:39:50 GMT",
+   "vu_le": "2026-12-20T10:40:40.053564+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwR3dOYjE3WFNiWHJyVlFBM0NSRklETno5Mjh3YjFQbEhXVDNuU2FQWURiX2pPWjhXUjhkLURpSWE2X0hNZFVSb1RyNUxoX09HZ3c?oc=5",
+   "date": "Sun, 20 Dec 2026 09:02:32 GMT",
+   "vu_le": "2026-12-20T10:40:40.053564+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "GoldRock Fintech Group (SEHK:8279) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSndRRUVfNHhCSEJ5czVYaTBocTRRV2tSOFp3bTZmVDlQM0FQdDh4OGVjQ3hibkg2Y3gwM2xaR0tsQ3dMRmZoNmhCeEg1ZHh4c0gxbjAzVmI5ZC1PQUF0MTI5SUVpUGVFakFPRkp1Zm1zX0E1SHNlaG5iZHlIWTNZUEg5cExpOHVIR1B2NUtDWWh0dWtTeVctRw?oc=5",
+   "date": "Sun, 20 Dec 2026 02:21:08 GMT",
+   "vu_le": "2026-12-20T10:40:40.053564+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "HUTCHMED (China) Limited (0013.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQWdvUjJXdVFiQVp3QzlQcHUwLTZlZzFVTGtLc01Nb29paFAtSU1TZzVxRnREMmQwNnBNbGdsLS1Jd3VLZ2FmNkRQaUlsRkI2dHJzWF93?oc=5",
+   "date": "Sat, 19 Dec 2026 19:32:35 GMT",
+   "vu_le": "2026-12-20T10:40:40.053564+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Wall Street's 2026 China Stock Calls Miss by a Mile as MSCI China Sinks 23% - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oc1hjNjV1S0Z5Y29NWC1xSEp2anRCVldveXRaeEd3MVRtY2ZZQWxiV01IUHE2ZThjMzF6SmFqX0dpWXVCQkxNYmw3X2VpSkd1Qk9CbXllWW5qRTZIcXJSYlVPSjBoZzRGZlo0OGtfb1BfT2ZSZHc?oc=5",
+   "date": "Sun, 20 Dec 2026 05:35:00 GMT",
+   "vu_le": "2026-12-20T10:40:40.053564+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Contemporary Amperex Technology Co., Limited (300750.SZ) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOOHFoSU1sdUlhNlJXNGc3aVhIbjVlbk9nc0pCSlUydE9VNHY0dzFvaU9oaV9YSW1UM1pycUNHS1JEOGJPbDU3U3Nld2FBYzZTQlJIQUtVbW8?oc=5",
+   "date": "Sat, 19 Dec 2026 19:40:06 GMT",
+   "vu_le": "2026-12-20T10:40:40.053564+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal By Investing.com - Investing.com Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXJ6YlVGZ29nQU5wMHJNaW1CdW5lNUtkUGI2d2JGMjRRckoxVU5YSG11M0QtQ2VnbFFodU56LW1abGZlQnZQTUpsQVZsUXU3cnFnel9XZGxZQzA0NkxjbkhSTHAzUy1fSzhRQTZ6dUdIcmdWa2dONi1kOVlhdzNLUHBRekR3ai1DT2ZqUjZBNFRydWpxQTVVNzl3Sk53NnZYZXBVdGN3MDZjSjk1Rm5WOGJSU1BSNFdnSU1NMENKWG0?oc=5",
+   "date": "Sun, 20 Dec 2026 10:36:04 GMT",
+   "vu_le": "2026-12-20T10:40:40.053564+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMlE4SlBhZTRlS3pnYlhjWlhRLWNSZ1Rudm9DaXptNkN1ajJfYkRUN1ZEX0tINEFMS2g4SHhHQnFYek8zWndkN29WR19TRmNIUFJ3RHhibVZaYjhJNkM2YzJmWmNyenlNRVg4RXNPQ1gwMVFjMFZaVTFUeTFCQmNnNHdwSEdvOU90VnpEVXlYbm54X2J2ZGRkU0NZTVV0cndXZDlCU3NPZi1iUnJwRzJTMGs2V2t5Tmk2Y2Vid2tkNTh0bklJVTRGSFhXX2NFSnBpcVBLODhkSVY?oc=5",
+   "date": "Sun, 20 Dec 2026 10:20:32 GMT",
+   "vu_le": "2026-12-20T10:40:40.053564+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "1 moonshot stock to consider buying in 2027 - Yahoo Finance UK",
@@ -6510,63 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSGRfQjRjbjZuVVVONXZtSHBDcnIyNUo3X0E1ZUVaV3FpTHpoRG5vam84SmhFeWwyZkRaMmRjSVZBNlBocHhXOHZBZ0dPOEFnY2JtSW9oRlRMNkxrQ0pmNWJlTHlpb29wVFN3UV9CNEotaEczUF85WHc4akVULW1wVkRXcU5SVmlXQmc3RXZSRjhSNEZyTWZoR1hndVFLMUpPSURWR2FGOWNia2NnUjIzMkFwbzhJdDMxZE8tYVh4cGt2LWlJUzhmOUpuMHlNX3g1OTFabzdxOUd1cWRZdFk3RGtlTVlUVG9UY1Rjb0xXN3hXd0FDc1gzT3FfZkhtZFBvdVkzTFdn?oc=5",
    "date": "Fri, 18 Dec 2026 23:53:00 GMT",
    "vu_le": "2026-12-19T21:50:40.273617+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "NPU Games: Six AI Chips Give a Humanoid Its Eyes in a Dodge - Hackster.io",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQklscFBuVnc5MTRydFBOTnR4TUVXblJ3U0V5S24zNEZtNklmOXNodnhWZDVmVmtoRS1hdWlaZWUzRTdDS0F5d01leTFDWDJxSENWelNWTlVKbUpidy11NlNSWlBlSzQtR1VLbHlrLUhJRHNpOUowaXBfUFFvSEZNUnU4ZlN5M29vTDBBdnR6VFctVkV4aVRWLWJUZmI?oc=5",
-   "date": "Sat, 19 Dec 2026 21:46:58 GMT",
-   "vu_le": "2026-12-19T21:50:40.273617+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazil stocks lower at close of trade; Bovespa down 0.02% - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeGUwOW82MU1razVIVHdhZ0FYMmRPQURkR0EzcjBOTHY0TkIycExiNVp1SW1tQTZxLV8tZFF5b3hueFJzUEVwV0l2bFkwa1U4SGpZQkRzN1czM2VUTnE3WGlYbnprRXBnOWZkR2F4dUJoa3U1X2lxVHlUYVFMTGVPemkyRHROaVJWTzZpRkFrdGxST3ZCYk01ZTlaM3NIMGRuc0JQb29UREdiX1RHcFozMA?oc=5",
-   "date": "Fri, 18 Dec 2026 23:11:45 GMT",
-   "vu_le": "2026-12-19T21:50:40.273617+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdS1YNUhZOGhzVmlnYWlqT1BKZ1ptaXZDb1ZNdnFJdXZCTk5NaVkwNUdQLVlfWFJ6Tzc5eWhyMExLS1pVbVZsVkxKcE1HSnR3NDNoOFVvRDNVSEZ6cHAteTJXMXVabjRQbEZNQVVOY2dCYjJ0MlNZOEhGQWJKRi04emR3UEw5ZDFuajZIbVhpcWd2cmUxbFE?oc=5",
-   "date": "Sat, 19 Dec 2026 20:49:36 GMT",
-   "vu_le": "2026-12-19T21:50:40.273617+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic market cap tops $2 trillion as stock soars to record high - AOL.com",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nT0F1Zk9rVHlBdmkwcEUzV1VDZGtHVU9VVHpTOG5jcGNjZ2l2OF9OY2tlTlVyRmJtcEFJdTFuQnJzTFNDSlpuQ0gzSDF1VGNGbVVNbmN2ZWxVajdLaTN5N0x4TzVFWFRHVW5jYUJHLXY3czBmd21vMXdPdw?oc=5",
-   "date": "Fri, 18 Dec 2026 22:10:09 GMT",
-   "vu_le": "2026-12-19T21:40:43.596902+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Why Charles Schwab (SCHW) Is Getting Attention Today - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcEVaWFlvR01kejZ4MUJjOWx5V0pWMnZ4VHIxR3RVWFdVS283ZGE0TjN3ODJSZVkwT00zbXk0aHJESFJRa19RcmRKdHduS2lwcjJZUmN5a000OFpCLXpZcHM3eG5saVA0cjRrOS1uZDZKdUR3dDBwUExNbVZIbzBtbzhEelRZbVp6UUt2Vk1uUk85WEZPUXo5cnBfdXd5anpvTnBOOEQtWmx1UkFJV1hoaFNyU0k3cmFjaTBOdUFkbkFwZ0tjN0JJYlFUWW1xNjNL0gHWAUFVX3lxTE1TbHd5SzlzazBBd2ZsbUVRUDhSZmlydkJpbGRVdVM2bHNXb2tHM0dEVHNtYXNXc29ISGRqMFZMekVvUmVKVW1ZWUdmMnlrZlVBMnBNM3BNejIwdVA4eHI4anQ2dWlHakl5cVRzWVRTeUI4MDhaMjhqMFRuWkNKYzRKMTJBbkwzY0VsVmppSHlqemJFVGhNRG1WaTJERVV1RUljNGY3c0Q1Ym1NMXVqU3NJQnNBQ3ViOUFVMllhOHEzSC14bWdpWjhScnZOVklIU0ZleTRwLWc?oc=5",
-   "date": "Sat, 19 Dec 2026 21:10:26 GMT",
-   "vu_le": "2026-12-19T21:40:43.596902+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Why is Anthropic stock surging today? By Investing.com - Investing.com Australia",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3pUWTNRMWtkdms0MllqcW1LN3ZieEx6Wmp0dHMwNWdXRkN2YlhJUEZ1b253ckxieWh6Q1p3d0hobjRqcDEwdW54bnRwakRTMi16WnVEdlZ3T0lsRDRPV3A0eG1xc3d3aGstazBwSlRkYWQweklvRjZIZFFDUm5zSFZyMTZHcEdienFid3NZMFB3bk8tYWMyMWx4aU9zQQ?oc=5",
-   "date": "Fri, 18 Dec 2026 21:56:18 GMT",
-   "vu_le": "2026-12-19T21:30:39.025532+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Extends Rally for Third Day as Micron Slides; Nvidia and Anthropic Gain - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUGMwdWt6dm5reHJ5VTZTdDRGSXB4SFhKaE5RQjViZXRFcERSSGF4Q1dSVnVaakl0T28wcnZSaDdVYUo0c1ZxZmNhRnlWWXY4OF9nVmcydFNXam9uN2d4OWRuMVJYSzVpWjVDQ3JEYXBmUnNSRUhzSEtrV2JsOHltaHYtM0xMa1FIX0JvblJnVzFPQmRkMGpWeGtQd1ZITVJqOHR5a1NHaS1RSkQyRWpNV2FVMzNpUFdJcTRIdXlOZTBSc1JxNmdQOWtOcWQ0M1dzbUJINkpQXzdwWTRxaVE?oc=5",
-   "date": "Sat, 19 Dec 2026 02:34:00 GMT",
-   "vu_le": "2026-12-19T21:30:39.025532+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "TP ICAP Midcap juge Derichebourg trop prudent et relève ses prévisions - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPdnhDbGV4dzVHTnFfWkxDZm1GcnpoSUM5ckxoTTUwR3ozS05DR3JPM1EtR2tUUHdqTU50bDlRMHFDT2V1T0Jqa1lkT0tfYUlJT0RRR0FzejhwUUxZVzk3OXpKZXVoRWZxM09yVGxqS25HZkN1U3NubEI4QjJQZEdiRDVmdllaNm11UXAtc29YZWZKLWI1XzNmYnFuaXhVZC1QWmJPd1AyekxlRWNvTmhGRC0ycFBDOFNPdGVsWDdVTlN0RElEYloyQVlVUDNtYV9Qd08zSHlZWEo0eTlNaU9mdzhqWmEyX2VTaHBmemZkeDhxV2g5UUctOHJZaGNrbkRaczRjdVFUTWpOd2VEd2JGUEtWZUdfd1dKMWdJdWl6blF5S3d1RGNmbWhpWERaT2I0cWhQM19aS3ZzSWlJOGxmTVhpNHk5SmZINzU3SA?oc=5",
-   "date": "Sat, 19 Dec 2026 16:53:00 GMT",
-   "vu_le": "2026-12-19T21:30:39.025532+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests"
+ ]
 }
