@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 155.07 USD, jour 12.78 %, mois 39.08 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22006.65 HKD, jour 0.61 %, mois -6.07 %
 - SSE Composite Index (SSE:000001) : 3619.74 , jour 0.1 %, mois 0.64 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.4 USD, jour -14.58 %, mois -28.16 %
-- Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06688 USD, jour 0.04 %, mois -2.72 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43010.92 EUR, jour -2.54 %, mois -23.86 %
+- Gold (TVC:GOLD) : 3657.545 USD, jour -0.0 %, mois 0.89 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 90.53 USD, jour -0.07 %, mois -1.86 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06694 USD, jour 0.04 %, mois -2.71 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43101.42 EUR, jour -2.33 %, mois -23.7 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Jeremy Siegel Sees A Year-End Rally As Wall Street's Worst Fears Begin To Fade - The Wealth Advisor
+- [Intelligence artificielle] Senate unanimously passes AI chip control laws amid Nvidia scandal - upi
+- [Crypto] Crypto Analysis: Will Selling Pressure Persist Into Year-End? - Forex.com
 - [Intelligence artificielle] Senate passes AI chip export control package after hearings on Nvidia chip smuggling - SiliconANGLE
 - [Intelligence artificielle] Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com
 - [Marchés mondiaux] Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus - Yahoo Finance
@@ -463,6 +466,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic surpasses $2 trillion in market capitalization one month after listing on Nasdaq. - Vietnam.vn
 - [Bourse de Paris et Europe] Défense, actions de semi-conducteurs, Royaume-Uni… 3 investissements en Bourse à potentiel selon BNP Paribas AM - Capital.fr
 - [Crypto] Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days - PrimeXBT
-- [Crypto] Trump Family’s Crypto Holdings Lose Nearly $4 Billion in 2026 as WLFI Hits Record Low - PrimeXBT
-- [Marchés mondiaux] Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia? - TIKR.com
-- [Intelligence 
+- [Crypto] Trump Fa

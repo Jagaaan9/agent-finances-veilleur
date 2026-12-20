@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T22:50:39.280798+00:00",
+ "mis_a_jour": "2026-12-20T23:00:39.085311+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3657.6,
+   "prix": 3657.545,
    "devise": "USD",
-   "jour_pct": -0.98,
-   "mois_pct": -4.97,
+   "jour_pct": -0.0,
+   "mois_pct": 0.89,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 90.59,
+   "prix": 90.53,
    "devise": "USD",
-   "jour_pct": 1.25,
-   "mois_pct": -2.97,
+   "jour_pct": -0.07,
+   "mois_pct": -1.86,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06688,
+   "prix": 1.06694,
    "devise": "USD",
    "jour_pct": 0.04,
-   "mois_pct": -2.72,
-   "volume": 483,
+   "mois_pct": -2.71,
+   "volume": 761,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43010.92,
+   "prix": 43101.42,
    "devise": "EUR",
-   "jour_pct": -2.54,
-   "mois_pct": -23.86,
-   "volume": 137.0099155,
+   "jour_pct": -2.33,
+   "mois_pct": -23.7,
+   "volume": 137.51313749,
    "volume_relatif": 0.65,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Jeremy Siegel Sees A Year-End Rally As Wall Street's Worst Fears Begin To Fade - The Wealth Advisor",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmZaaXlVU3VJdTI5c0VRLXBOWkxqbk4td0hzaVk4d21oRUJwWHB0VjgxLWdVTmE2WUs1b1RkQzVhNjc3dHREdlZxWXY4Mk1pQUoyN0RGYjRsSTFZUVFVN0RlNVFvX1MzQUtQYWVBUGtxOXY5ejZZMTl5MVZWZTBzLVNLTDBXQlhndnZRSWhsczRxdHItXzZQanJSRG1YUVh6MEtFaHNidS1ya3BaMXc4?oc=5",
+   "date": "Sun, 20 Dec 2026 21:15:29 GMT",
+   "vu_le": "2026-12-20T23:00:39.085311+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate unanimously passes AI chip control laws amid Nvidia scandal - upi",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSXV1RTNwU1YxeFl4enJ3d1ZwMXU5aVM4cFNOaWJUZlVFZ3hNX2J6RHlURHM2eGctYnR6NU1jRWFLU29rWFVTZmZJZkVwQ2lEckxXVmNGejF3MG03em1NOGNTbllZZDhTeTZrdjYxWWdwMUxPSjMwMXNvOVByRmVpVVVQUW52QnlHcWl1X01XOFMxUFdwc2NhUDlFTDlyc25iSHRONUFqOGdXSzVNQ05rQlVaYmhUR3ZmVGVGdjVpWWtVQdIBxwFBVV95cUxQblYwTTNacWtoUDRzRHBfWEhYZWpZWjBxb3BWY0s4QWtjMmh6Z3ZwVWo2VVFmSmZEVnZiTmxsbEtLRFVXV0ktajdBeHhUdlhSVTZQeU9rOVFXM19SS3diVUJBZFVPbHUxUklTOVhnaTVQNzlJVnhuYW9XX2dkZDVPWVVFWFBlY25Uc1pOeWpfeDl0VFhCWXpwQy1qWTVZU3c4WndGazBscEY2VFl5QXlKYzNINDhYM1FOSzlHMkp4SFJNc1RUNDNz?oc=5",
+   "date": "Sun, 20 Dec 2026 22:49:52 GMT",
+   "vu_le": "2026-12-20T23:00:39.085311+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Analysis: Will Selling Pressure Persist Into Year-End? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZFF3T095UmI0TFV1WWNMNlBNaDB4d3BPWnhzUWxzWENHQ0NCQTFtckk3Z2ZJa0FvdWdwcnZCX2NDWEF3WXVLV2NjV3Vkb083YzJ1S2RMSHhuZ01MbWlnU0E2d1p2WWFHN1pfX3ExZUk5cFZDWnNTc3lCLUZpeVNIMmhPVWl4aU55TEEyQ0dCZF82c2RJc3loZ1ltQmQzYVI5b0hnbE13?oc=5",
+   "date": "Sun, 20 Dec 2026 22:55:02 GMT",
+   "vu_le": "2026-12-20T23:00:39.085311+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling - SiliconANGLE",
@@ -6545,30 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczlHRWRxbDg1ODV2QWJIUHZuNnBPSENsd2NPWkM0SGdGcUVldDhjYkNuVnBoUEhfMERqeDVIREd4b0ttNEdxdHZNVkhaTmhYeFQ3dkRCaGd1RGo2ZVhKOHBoQ3AwU2Y4a1QxMkg2QU9PWHgtU3hIdDltcXJIY2pJc1J4RFVFWF96a2thY09mRU90WTkyaGl3a2ZrSXpicHc3eHc?oc=5",
    "date": "Sun, 20 Dec 2026 10:00:02 GMT",
    "vu_le": "2026-12-20T10:10:40.228126+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSVE2TmNuU0pldHBTZHJQT1RFa2NwU1FGZndVV1BtSTZ2dEN4TzBaaXRpRDRBdkdRTzFUZU9lX2tLN2FMVjV2SERQZlZrN29GbmNtY2pZZFplM2FkdVRWSV9wSUYzZEJseC1OeUhjT244WjdVWHNyRUtseldHMGk2aXFqUmc1Sl9zcGpwMHhUMjhRZnBWZXVicWlBUVF1cnJYSGlJMEZQTm8?oc=5",
-   "date": "Sun, 20 Dec 2026 09:50:01 GMT",
-   "vu_le": "2026-12-20T10:10:40.228126+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 20, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaWY0dDJrQWc1YVlrQU8xX3ZsZUlxNzdjQ0NaQ2J4VThYdmhJX180eENjLV9sMWsxaE1JNkJlUWt2VlpxZ0s3UElfX0hDRjhyZHRCWkJBZjgtSHZVb3ZHdGtCeW5sVjM1VXNLRHRRUDRTUWRqOUhnX3E5YlFTN05CVTQyWG1pX2QxMEtGR3RUSlRHMkJaWDFLYk5pTXRTODBPaWtyYTFOdWVkMmVhdWc?oc=5",
-   "date": "Sun, 20 Dec 2026 10:06:09 GMT",
-   "vu_le": "2026-12-20T10:10:40.228126+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGhOTkhWcGNSQ0JYSC04eHZNQXM2cDdlTjZBQm1GVnBmaWNZY2RvOEFkeFQ1VVpsZXBmc3NsUVJrQUhuTnpIcjR3d25Ub1B3WnlhY0pEWkZ6bTdJZnhrdWZoYVpYazhqVDRHeDZGbEk0c2lzRHViZGtjREctUW5BTjh6ZThGT2ZLZ21NU3l1YnNWeUdhZVlaTEJR?oc=5",
-   "date": "Sun, 20 Dec 2026 10:02:09 GMT",
-   "vu_le": "2026-12-20T10:10:40.228126+00:00"
   }
  ],
- "erreurs": [
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
