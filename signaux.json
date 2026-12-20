@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T22:20:39.087682+00:00",
+ "mis_a_jour": "2026-12-20T22:40:38.972618+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0669,
+   "prix": 1.06684,
    "devise": "USD",
-   "jour_pct": 0.04,
-   "mois_pct": -2.71,
-   "volume": 183,
+   "jour_pct": 0.03,
+   "mois_pct": -2.72,
+   "volume": 317,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43475.39,
+   "prix": 43167.66,
    "devise": "EUR",
-   "jour_pct": -1.49,
-   "mois_pct": -23.04,
-   "volume": 127.82966412,
+   "jour_pct": -2.18,
+   "mois_pct": -23.59,
+   "volume": 128.71315177,
    "volume_relatif": 0.61,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,62 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUC1xdUpQelBJQWR3MnREakY5RmpDZGpFakh1eTloR1VOY0s5U28tVElCbzJ4dWJQamlnSWdmQ195djBYMktPcGJkQlRLck1GTlFqQ3pCcVpDei1CN2JONFBaNlZVN2RIRzdmeldSRi1oZTZDaTh4ZVR6Y0RDLVB3YlRtQWVkSmJSSTVCQUd3NENja05BcHAwOWZCWnRYVnc?oc=5",
+   "date": "Sun, 20 Dec 2026 21:08:01 GMT",
+   "vu_le": "2026-12-20T22:40:38.972618+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Bitcoin : pourquoi ce sommet du dollar américain depuis 21 mois menace votre portefeuille avant un basculement historique - Bourse Inside",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLXFxaXQxVU9XcnlCWlRlWFFVQnJzcWVvRVRzTlhTdC16ODEwWE1hdXFWRVNHY3JvV3ZneG9uNVdYSURBUVRPODVvT29fZFJzNW1vVDdMZk1GXzFfS2p4Z0FFcDV5OENybE00UGRjamFBN0k1TTc3ZHZRTlRuZ25pb3VVLVJWUnQ2ZzdabjFGWnJGZC1ydFBHN3hlNTRSY3BoaVdIMFFONnllVHF1RXItMGJzVEcwV2JjRnpMM2poTEY1M0dha2s3UTBrdHVPNjU2czZYeXFqd3NoZ3A5eFh3VVFyUXNrZw?oc=5",
+   "date": "Sun, 20 Dec 2026 02:28:10 GMT",
+   "vu_le": "2026-12-20T22:40:38.972618+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le cours de l'or, ce 21 décembre 2026, reste dans une zone de consolidation, des facteurs « freinant » le précieux métal et laissant le marché sans direction claire. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMDVWQUtnV3VMazZENUpUZVg0bURYTGprSkZJS1RGckV1bXUwa2ZXSlVpcWM4SmVsNE1DWmRhSnVZaWg1SnV3bzFoZXZob0xwelBKZG9GWG1RMkdwRG9xTF9sd2VfSjdiV3F0alk5VGQtRklfb3ZVcllITDhmZmJ5LWZTS29kNU15cmJ3dGY2cUI0Z1ppcmZ2akhsZVFXd0FQbnA3aU9DempWMXdtTzl1UnYyVFhkNjJsUEFSTTFpMWhMNi1VQ1p0b2w5blhZal9KS1NkbHFn?oc=5",
+   "date": "Sun, 20 Dec 2026 16:01:36 GMT",
+   "vu_le": "2026-12-20T22:40:38.972618+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US Senate passes new chip export controls - TechCrunch",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOGcyZFI3ZWJRUHNmd2ctU3JWM3RmN1ZYcEdVN09xRWdIUDhrN0lGM2x3LWlxQ3VJeXhaVHNNMVZTZGVSV2xwblpCVm9wQVVQR3ZZbjhOdHlLS29rVHZNNFpWcnlrT3pxajlEc3FoYk51VHZjTnJXNTRMb3VRa2ZKZ3l3?oc=5",
+   "date": "Sun, 20 Dec 2026 21:05:06 GMT",
+   "vu_le": "2026-12-20T22:40:38.972618+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 U.S. Defense Contractor Stocks Worth Watching After The NDAA Surprise - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSFNoY3MwTENyakVuckRrNzVSRlBaQVRPSUVNMWNaSmtqYlFfNWZwTEc5cEc1WENOMURJelVnUHFOUzBEcVdqeU5BbHpSYU96UHRiLVppVU82Wko3SjlCTjR0Z1hXMW1HNzJQdlRhOWJBLWdncjU4NzlFNXB2M0t6NTJjdFhEX0JIRU44ZEhSRVZralNLRUIxaVhlc1ZaZVY1Qm5KZHMwVElqX2dWS040QlZWZEdGcGNabk1oSmR2WldQUdIBxwFBVV95cUxQM3paVi1wbHZEQUpMMUNDb2I2NzZxZEVZandfMy1lLUZhX053d2drVUxEWFBTazkzUTZEamE1RzVWV014WVM0NEJ1ZldfUW9jRkJ1Um9NekNSU3FUYVJPTFFGRm82NFEtbGg4eDJrT25JbURzNVVsY1NXTDN3Uk0xQ3dNcWU4R3BzdExWTVNlM2lhLVVHSDhuVDF0NWRHRXFBNTUtWGlXRnJ2aGRURUk5VU9TeDViSHJVcmR4TExnc2laUkhFQ0xJ?oc=5",
+   "date": "Sun, 20 Dec 2026 22:10:10 GMT",
+   "vu_le": "2026-12-20T22:40:38.972618+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules - CoinDesk",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXMwSEptMkNZWWJKaEl6SzVfX3RGLUNwbFhDSXl5MkREdUZKTHN2QWhOZk5wVmxidmdZdkdmdkJlbm5GY1FidFI1TkRrV2R0VW95TTd2VlBSdnJEWk5SVnJqR0d4bkc4N1A3RVJoTXNId3lBZUNiazZNMTZ5VVBjOXJTMGJRMkc5VUdPQ2tjanZWQ3kwcHpCVHZVd3czYVpOM05nNklUeklFSkFJVzhrSkRsdjNhaTQ?oc=5",
+   "date": "Sun, 20 Dec 2026 22:21:27 GMT",
+   "vu_le": "2026-12-20T22:40:38.972618+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTjhxUkluRFVEWEE0XzlNLWJLdWFnZ1FjQTROMi1lSWJ0ZHkwUm9FM253cEJtZGZqTEJKU1BnLWhRbkkxSzZ3VmdMZmJiM1R5bGpyUkdUWVdCdGJWenk4eFlobS1ySmZmdXJENVhrNGx1WHBFdVUtdEktZ1Z2N3FmWEFvTVZJRzMxSzZ0M3YzOWV1OWwyV0ZCZUd0MlV0WU9UUnNF?oc=5",
+   "date": "Sun, 20 Dec 2026 22:09:08 GMT",
+   "vu_le": "2026-12-20T22:40:38.972618+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX0xwc1ZabEY2ckpucHdmRzNxYXJLeHVCaXhUa3Z3SDlMRWJZelQzQ18zQ2prenR5ZzJiRk02Wk1PSGVrUGFNSmxmZDllQkUyYXdORVRpMC1zRjVpQmJkTnBQR09YQndJbHBTWW9LbzJBNjdLQUladjVqQW05WXRHVnVFYXRhVy1QbGlzUkMwSTdKU24wVTVCaW5vbTZ3d051VkZpTmpqY1FmSE5wUE0yV1ZUeDJEUWZ1bWpFZWJIRmwwTEhuVlhKQTQ0eDNaZw?oc=5",
+   "date": "Sun, 20 Dec 2026 22:26:00 GMT",
+   "vu_le": "2026-12-20T22:40:38.972618+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Vente-unique présente ses ambitions européennes - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcVVHeVY2RVlSWURSQ1d0V0wyX2hSTkJpeXNNRG01cmNSdEtmR2hrVHFjLXFSRlRyWGVkZEw5azlvYnNBLUFUMExScGlGMmhTNjBBR1B6R3NkSjdyZU9WbmdGZkVtTC1VS2oxbHNiX0JEbzc5b2Z6ZjRsV1RLeUdKSVp6emloMDRnTFRWcTM1R0w4TkljQVlmTUNJcG85OVk3TGgxLWV4T1g0NUhUazZSYl9UU0dHUHRDbk9sTVJHd1NiQWQtd3gzeUlUWUlES3BKX2k1THFKUUZERGkzdzZXb3J2OW10U2xzbDFFNE1POFhOcndfemRDYVNZbHQ?oc=5",
@@ -6510,62 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS1JHTnhTcl9jZFFselJPeFNDNnotdG9PU0NkMXZpUGR2Z1c4WVp3ODNuTmtKSUN1OGxKUXh3bFhFdm1XdGtuVzlRZVFFa1FMTjNzbkhKdERwWElPRUNkT1VHd2tVUEZobVpOLThTMFZ1LWlCVjdRTS1BOVltZDdlRUEtQUFsdFdjQ181TEUyNUVydXpienpkT3RnTV9kbW95dnZ5S29qeXV6blAyZTN2blNqY0RQYkJUM0NVaktrZHhCU1VudGl3Y0tHcFV2b21RTWQw0gHYAUFVX3lxTE5xbXNuOXpJZ2k5Ti1LLUxvN1IxT2ZGRTFjMUhuRk4xVmp0UDIzMFhQZHI4RFdHUk5oeEtvWnYtSVdnbHVxbUwyQU1KVW1NbGNmQWw5TlRDcWRtRWdjS2FaVndpeHJIbWd2Wll3VDVlZXBpMTh3NjBOeVo5Um5GNmNDZERUTGRZMGN0SWlwMWRsMHJBSmhaV191SWk2eUJmZzNXTjdTR2trWkhVLWlRNk9KeVl0Q09fZGZZcFJteHExbk1pa1NmSW5feVZsTC1zUHM1blpsVG9wVg?oc=5",
    "date": "Sun, 20 Dec 2026 09:43:43 GMT",
    "vu_le": "2026-12-20T10:00:40.565692+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Stocks slide as huge Anthropic IPO unable to calm AI fears - AFP.com",
-   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCR2FiTDBFUWRFT2stU3BxWGJVaFUxYzQtVEllc2VsaVdzSC1kZEFPZ1NpSzdSVjdVMHB4OUtBZWM2T0ozdXhVVFAwOA?oc=5",
-   "date": "Sun, 20 Dec 2026 06:27:48 GMT",
-   "vu_le": "2026-12-20T09:50:56.531350+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Top AI stocks of 2026: Up to 111% returns; Micron to Intel - 5 chip stocks that outperformed in 2026 | List - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMTkxVGM3bE8yVWtEbFV0ODJmSnpoMWs3S2MwTmZuNEowcS00aV96cHNSU0FpLVNZSjlkaDVjZTZHMUd6S2lyWnNHb0hqcXNLTTRwclphMWU2N2IxeUs0bnR1bzR3aGw1X1dhMWIwcEg2UU5EbUpPTE5qTnJOVzFSSlNHLTk1Z0luVW90QlVVOGlSVkJZa0VnNzZPNlhPRUMxUFlYc2xzV2pzRkEydGliVU9JTkRMY2lzdkl4bkhScG5EUXVPcjFiWnVRTDNXNGtucERHLTByRlVIVkRZNXRCMUJzTzZQb3lZZmtJQjN4a3hJYVNXRGwwTDIxcWo5bHMzUGxPdlNycDRoaW1FQTY40gGUAkFVX3lxTE5SNTNsUUlycFBHdzZXQUVnM0R2bUthWkJfbFVFZGVjNnNXUTNaMmFCdzN2TGl1TG1LVEVJRVJfOThhQzZ1X2ZDNWI0cWQ2RWZ3b2xLMXMxZ2d1VDNGdkNFU3N6eUNSbnh3LXdTMWIzemU1T1ZydXhwcmtFS3ZGMWtjZV9IbjVGVzhpd0JvSC1qTmVpaHpQNGltZlFsQ1U2cDgyMm1tTEFjM200THVHWDZZRExNblRtNlU2eUg4SUFfZ29SYlJDWmJZODZFX1JjRjJnSE9ZQ1kybV9LNjA3N0RWbVMyMFNfNU5jSEMwcDdORFdaeEJyLV9vanRrdmtrcnp3aFlDSURDajY5ODhNTUNZVGpOVA?oc=5",
-   "date": "Sun, 20 Dec 2026 09:30:52 GMT",
-   "vu_le": "2026-12-20T09:50:56.531350+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocktwits - Stock Market Live Quotes, Social Community Discussions, News, Stock Rankings & Earnings - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CbWhDSkpSUGlnTUNHUHlsQmt4YkQ5TDVCRFNEX0t3dThqQzNOdEw4aVA4SE5mb01lXzZN?oc=5",
-   "date": "Sat, 19 Dec 2026 22:08:52 GMT",
-   "vu_le": "2026-12-20T09:40:42.085221+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Dividend Stocks With Government Backed Cash Flow Investors May Want Now - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDc4UzR6a244a0NQZnNMUjlPRllzNkM5ZTB4ZVQ0N1FnMUM3WGpITzZEOXB6S3VWejlIT0x4MXNSa2VhWXBsZExObW94aGF3YmYtYXdCVGtVMTkwdjQyWmNPcm9PZVVaRlJlazJZbzRTcUI4S2Z1VDdlQnZHWE1qT3U4NWVBUk0tTzd4a2Fld19pMXMwdWt4QnJOdVZFc192TVE?oc=5",
-   "date": "Sun, 20 Dec 2026 09:08:37 GMT",
-   "vu_le": "2026-12-20T09:40:42.085221+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdXpFRkE2MXd1R01UT2FwSVVYSERGTl9fUFc2UFl3elZ2UEpuUFR1aVpJYzVrbkc1MzNKTG90MmpjS3lDeTVFeGNrWXZBYV93X3ozV3Z4ZHdiaWpiT1NPcFJ6blNBYmduUE1UeXRSTzdMbVlISUtCZnpKaUdSQmpQdUw4ckc3NF95cV84M0pzYkE3b3hjaXhZWllQYlFVc1BIV29OWlVHVFBGVHdyb19z?oc=5",
-   "date": "Sun, 20 Dec 2026 09:30:01 GMT",
-   "vu_le": "2026-12-20T09:40:42.085221+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic's seven co-founders now hold about $37 billion each on paper - MLQ.ai",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORV8taHE4Q3dHLTRCU2d2S1BlcW5QRWhRMWhDczV2YWRaTF9kUmJaU2o4c2tEdGxGX3Y5MWpRUTQyQjBZWW9ZRkhkdl9lbWJWR2Zmb1huZXdEREpHQVp0ZVRmWmpUTmNkNXFvUzVmd0gyYzExQi1GUThTYVpZeFl3Q3NxMWlfMlJVWUk0SXFTOHZFWUE?oc=5",
-   "date": "Sat, 19 Dec 2026 19:23:46 GMT",
-   "vu_le": "2026-12-20T09:30:40.872005+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Is the Stock Market Open on Christmas Eve 2026? NYSE and Nasdaq Holiday Hours - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd29aTUN6MGw4aGJWUzlrRFV3NzFBRE1SZ0V0ZDFTZkZVVDZpSHFSZUhhQmhaMHBxVmhCdE81WWN6RkJsTjgwaWNodEoyem1pNTlfSk8wZHAzb282ZDR6T21fc2NNSTBIR204N0daTGlIZ1hqdGc5NHhjZ0wzVWsyMzBrTTl1S1ZHbnFicUdsa2N2QnNLRUxaTjlXMHhmWnA3dlRQcEZ2UUlJUVdFbWxUM0JMQlc?oc=5",
-   "date": "Sun, 20 Dec 2026 02:58:30 GMT",
-   "vu_le": "2026-12-20T09:30:40.872005+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Hochtief dépasse les attentes, Jefferies pointe des objectifs timides - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNSFpFRjV1QVlLOHhoYjhGNE1iLTZWUU0xWHpQaGNNWjNPYkk3RndHZGs3U3JxdHA0eHcwOFR4TkZUclpRdHlxdlUzZ0o4VEJCWjBQRDVpczZhQUlDeGhPaXFmMWxCNE1neUdGc2Y4SjJfc0FBT08wQUoxZ01CT0pFVGlPNEM4NkRKWXcxazFlX2xnX2FNSE1oeTVFMEc4ZVhYV1BVN0ZVb0duT3lTUzhqWk10TVVDMVBiQzBPd1hpMDJoeGM4RTJmMTJQNEIybldtUWRIbnVzTkxEdmRGalVhQlIxaDFYNFJHM2VqVXdHcXliaFh1TDdwbkxWRnlDV0J3aGVIbkFsNGlVZVZPQklSMWJUQ0lUeG5tMFZBUU45dWdfcThKOUtwYU8wQUhfSGhHdWlwNXA3TktvVWNycktKV25OODc0RWE1bkE?oc=5",
-   "date": "Sun, 20 Dec 2026 01:02:00 GMT",
-   "vu_le": "2026-12-20T09:30:40.872005+00:00"
   }
  ],
  "erreurs": []

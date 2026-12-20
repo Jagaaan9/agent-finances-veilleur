@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 17.4 USD, jour -14.58 %, mois -28.16 %
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0669 USD, jour 0.04 %, mois -2.71 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43475.39 EUR, jour -1.49 %, mois -23.04 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06684 USD, jour 0.03 %, mois -2.72 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43167.66 EUR, jour -2.18 %, mois -23.59 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,14 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus - Yahoo Finance
+- [Banques centrales et taux] Bitcoin : pourquoi ce sommet du dollar américain depuis 21 mois menace votre portefeuille avant un basculement historique - Bourse Inside
+- [Banques centrales et taux] Le cours de l'or, ce 21 décembre 2026, reste dans une zone de consolidation, des facteurs « freinant » le précieux métal et laissant le marché sans direction claire. - Vietnam.vn
+- [Intelligence artificielle] US Senate passes new chip export controls - TechCrunch
+- [Défense, énergie, matières premières] 3 U.S. Defense Contractor Stocks Worth Watching After The NDAA Surprise - Simply Wall St
+- [Crypto] U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules - CoinDesk
+- [Crypto] We Decoded Robert Kiyosaki’s Cryptic Post After His Crypto Exit - Yahoo Finance
+- [Crypto] What Happens to Your Bitcoin and XRP Holdings if an Exchange Goes Bankrupt? - 24/7 Wall St.
 - [Bourse de Paris et Europe] Vente-unique présente ses ambitions européennes - Bourse Direct
 - [Bourse de Paris et Europe] Euro de hand : les Bleues couvertes d'or - Bourse Direct
 - [Intelligence artificielle] US Senate passes export-control legislation amid Nvidia concerns - Reuters
@@ -456,13 +464,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Trump Family’s Crypto Holdings Lose Nearly $4 Billion in 2026 as WLFI Hits Record Low - PrimeXBT
 - [Marchés mondiaux] Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia? - TIKR.com
 - [Intelligence artificielle] How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain - The Business Standard
-- [Défense, énergie, matières premières] Paras Defence unit signs MoU for ₹6,200 Cr semiconductor facility - scanx.trade
-- [Crypto] Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io
-- [Intelligence artificielle] Senate approves chip export control bills amid Nvidia scandal, sends to House - CNBC
-- [Intelligence artificielle] Senate passes chip export control legislation, sends package to House - Yahoo Finance
-- [Rachats et fusions] Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal - WSJ
-- [Intelligence artificielle] Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - The Motley Fool
-- [Intelligence artificielle] Senate unanimously passes chip bills amid Nvidia fallout - The Hill
-- [Crypto] Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk? - 24/7 Wall St.
-- [Intelligence artificielle] Kennedy on export control changes: ‘This is pancreatic cancer serious’ - The Hill
-- [Intelligence artificielle] Senate passes AI
+- [Défense, énergie, matières premières] Paras Defence unit signs MoU for ₹6,200 Cr semiconductor facility - scanx.tra
