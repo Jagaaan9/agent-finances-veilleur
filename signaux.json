@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T10:50:48.607899+00:00",
+ "mis_a_jour": "2026-12-20T11:00:39.857232+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43482.34,
+   "prix": 43476.49,
    "devise": "EUR",
-   "jour_pct": -1.47,
-   "mois_pct": -23.03,
-   "volume": 38.40573711,
-   "volume_relatif": 0.18,
+   "jour_pct": -1.48,
+   "mois_pct": -23.04,
+   "volume": 40.59781298,
+   "volume_relatif": 0.19,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Agenda du jour - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX0h6U2JIelpPV1BSR3pkTGI3TzBjeG43THZ1NzFfbW9zbXlGb24xSEVaUFBHN0x5aWFmUndmaWxvWnRsNGJuVE9GMkZVNXJLY0ZjRTNuTFlWOUpFYWJydWtpTklTb3Z5R3lZdDJxaUlLOVF0Yy1QbDR0S1RreVBoYTdnOTRTSEFuUWFTUXlpYkd5c1hyVzBnUmVkZXptSGlMQUlmMGNwSjgwdU1yVTBDR0VqZUo4ck9fZ0ZqVw?oc=5",
+   "date": "Sun, 20 Dec 2026 09:39:00 GMT",
+   "vu_le": "2026-12-20T11:00:39.857232+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Ahead of Market: 10 things that will decide stock market action on Monday - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY2ZrRm10dXoxWV9HWTVFbkFudnJyNHRyaTVLMERldFJfTmtoVnBhREw4bVU2VzJVcWJSVjZqLVVwcm9OUG1rMU1yYWw2VW53S0I1b2laOXpaQk5HUTYzeXBYZndQc0VBdzNhRTk2MzB5M21NN3ZKRmFOTzZSdWpMTkhBaTVJQUMwMDlPc0Ffc0lRQUhiNXNvVUxEbFVnVzdBUjR4OFU0bkJ5MjZNc3AwLVZQNEZ0NEpKbW1yekdsQl9lNkpNQ3VIVW4zQkN6UFlhd1NEZkZHY0JnNXEwUkRn0gHkAUFVX3lxTE05ekkyZUJSRE1SRHBROXRBSDQySFYyNXFjZF9jUl93TVQ5ZFlBSUtHRXBsRkp1ekwwQUpaalMyd0p3NjBqZ0hoejNndFNaaWN3RXNTU1NJZnRZUEJGbW5LN3JuMl9uOUc3aDdLREdiaS1BNkUzZ2U2TXFtZjlkd3BYVkVGeWFkV1lVMEVRQ2NhdkhQWE4zbGlnbFlHZmlnMElhMUNEeHpxMndnQ3JFVmNpUjVvV2FpVG9pOXdxMG1GV2lpMnVKV1NheXRBdkhtenVzY1Zvc0hCQWlLcmN1V1FlNGxKdQ?oc=5",
+   "date": "Sun, 20 Dec 2026 10:48:55 GMT",
+   "vu_le": "2026-12-20T11:00:39.857232+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "A TV-star-turned-crypto skeptic is waging a new battle against prediction markets - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzhha3dnaE9lZXg5Rk5KdjdNSmhsQ3RIa3R1bVpSY19SXzVnaGZhcy1xNndfX1RRTWRLLWY4bGhYTmZCWm1OMXpBWVoxVUFZX1FxWXQxc3pyT05FWWtrYVl0cDlpYVlLaHczaGpzTUNpcU5aTU1pXzJ1cnZKNG5iZjFOcVpZWnJyMEQ5cGdvQ2lkcEItQzlLOGQ2X0xMV28wa3o0MQ?oc=5",
+   "date": "Sun, 20 Dec 2026 10:50:00 GMT",
+   "vu_le": "2026-12-20T11:00:39.857232+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "BTC Price Prediction: 61% Underwater Echoes 2018 Rally - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTVJ6VzZ4RmVMalI1cmFGNHRmZ0dsNjVZSjZCQ0pVR3RLaFJVWkJxblBQbDZ2OHE2cUlLTUpGV3RZUUNXY1hFZzBrNzhzTm90X29Hd2VWejEySy1YOVZkZGlROHpsd1NZSlp1N3ktMFljd3FHWjhaYTJ3UDZlZE9xNmlpczBRNFZwUnNQcEFHS2VHbGFtRmJhSHI5ZzNFUWVOSWhiNEdqY25mRTlnaFk3Rm9FREhJd0FVNzZELXN3?oc=5",
+   "date": "Sun, 20 Dec 2026 10:52:02 GMT",
+   "vu_le": "2026-12-20T11:00:39.857232+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWS1ValV6c2RyYldkRzhwOVgzZ3ZJLTRRYzNXUnFQMzhPRlBFc3g2SW5iTXhaLU8yWXJ1Tnh2M1RmdGl5S3A2TFRqc1hUd1RFYVBMYzRyMVg0NFJ3eW5EOXlBMVYzY1ZQZ1A4bk0tc2d3SGZUSnBULUFiSFMwRzhobHZEa19PWHRWVXBLUUlRdTRMUzRXRzZraV9JcjJvamx0bW9SdFQwQ2R2SjU0Wk5PVHdKblRDWFZtMFViVi0wWEtlUjEtdFlaeWdac1V1bmhrZFZPZXptN3Y?oc=5",
+   "date": "Sun, 20 Dec 2026 10:26:36 GMT",
+   "vu_le": "2026-12-20T11:00:39.857232+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "NBC Crypto: Base Token Price and Uniswap Pair - Bitcoin Foundation",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQm90LXRpa0pTa3pNSVQ2Um9nbmw1NTdsSW9QNHRFV0p0MGt5RklUVmtCSmhYMUo3bWlhTUhKQ3FDS1MzRzZaWDR1ZWpta1NLVFk4Mlg3ekk1SG42UTZNY2JyT2lncjJyNjlLV2R6WElfTmdmU0RaS2JyMGljcTFLS3hpR2JoemVSRTlSbXpDSHZ1QVVuakJMUTFtUXdfQWRmaTdmV0xZaWtLZw?oc=5",
+   "date": "Sun, 20 Dec 2026 10:52:00 GMT",
+   "vu_le": "2026-12-20T11:00:39.857232+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "China Stocks Fall as Wall Street Banks Misjudge 2026 Rally - BeritaJejaring.co.id",
@@ -6524,64 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ3BVeFpuR0JuS05ORGhEMl95aEhiTHUtWndKUzNCMWJBYjd5azA3MG1BVWVPSllyNlY2WWNfVVdJSnNfbW4xdFZfWkhENEgwdUpKUmxwVWRPQW5JeDR5dXlFWG45bS1BYkR6OV9DNEQtOEgwRDZXT2JtWnFBUHhuRHZLNW9iY1NlcE4xT0ZuTjFiczU2ZWV1Tk9IcDA3WmpXRDcyYw?oc=5",
    "date": "Sat, 19 Dec 2026 05:57:44 GMT",
    "vu_le": "2026-12-19T22:00:47.537841+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQm1XRTNLUFZ4MTZBOXc5aG5vcm84bW5fenZZcmpNVlpLM0hCMDM0endaV25UVlM5QVM0NVFidDFKaG9uTGJJbTZGM0ptaWJvWklzTW8zcGVwR0JtU01VMlBiVGx6Mlo1OHlfUWc0M0EzVWVqOEMtRmQ0QXlLSWI3Y3V1bDdnN21OQi03REVUNXFFZmpHQU83SHln?oc=5",
-   "date": "Sat, 19 Dec 2026 21:08:12 GMT",
-   "vu_le": "2026-12-19T22:00:47.537841+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "If a Bear Market Comes, These Defense Dividend Stocks Are the Safe Place to Be - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQN0g5UWU5eWR1V0VtbnlGclJENkExVC1qYTFZdm9uOU5nN1htWXdvOHFSeVkxdWwyRGtLa29GTmUwazBZcjFNcG1JN3NzaExTNXFIcUc5azFYajEtTXFhSEItMHFXVWVteWFvSndNcGVWSFE0U2p2S092VmZZbXVsQVQzSHFEbmlYNzJNZE43UE1HenNOc29ubkVmMTFYWmhIM01QWVh1eGtLaTJxLVdlb2lESDVnUFdEMjZRc3FMTncxSXFlTkp3bE1BV1c3TUJERlQ2NnU1NEJJbkctX3hKSnNpOENQbHFZbU9yUlhqaGlfdw?oc=5",
-   "date": "Sat, 19 Dec 2026 03:56:15 GMT",
-   "vu_le": "2026-12-19T22:00:47.537841+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Stocks rise for third day but Micron stalls chip rally - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84OWpaYjVLVkI5RjRKZHFUTFdVOTRYblZ0a2RuZldFWjY5RVZ1cjJfRmVJZzhKa1lFS3Qwc3cyUHVhUG1WN2VJa2E2d0xNR1k1aVRaREpXa1A4TVhTNVZiTEpOTDBCV1BmSUdWeFhpenZwOWVtS3ZOODBn?oc=5",
-   "date": "Fri, 18 Dec 2026 23:32:41 GMT",
-   "vu_le": "2026-12-19T22:00:47.537841+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nasdaq Surges 5.5% in a Week as Wall Street Stages Historic Recovery - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0paT1VDUEY2SVp5NmJyYTBUdEVOZ2pNTmtoQjVtaUItS2xZMDdXanBkWFVwbUdJMjBCSTlYQ2dHNGJVeWI4LTJRNnE5eEZqakNTVUxueEh2VlVVcXFGQWRYa3J2UmplOVA2M2pqdlVsUlZidUtaQ0ktSTJ4Z0lYaktSVDVqV08yMWF0X1F5dzhVWi1IMlFtOUlZVQ?oc=5",
-   "date": "Sat, 19 Dec 2026 01:58:59 GMT",
-   "vu_le": "2026-12-19T21:50:40.273617+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed? - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQQ?oc=5",
-   "date": "Sat, 19 Dec 2026 09:14:39 GMT",
-   "vu_le": "2026-12-19T21:50:40.273617+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Wall Street poursuit sa hausse et accélère - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSGRfQjRjbjZuVVVONXZtSHBDcnIyNUo3X0E1ZUVaV3FpTHpoRG5vam84SmhFeWwyZkRaMmRjSVZBNlBocHhXOHZBZ0dPOEFnY2JtSW9oRlRMNkxrQ0pmNWJlTHlpb29wVFN3UV9CNEotaEczUF85WHc4akVULW1wVkRXcU5SVmlXQmc3RXZSRjhSNEZyTWZoR1hndVFLMUpPSURWR2FGOWNia2NnUjIzMkFwbzhJdDMxZE8tYVh4cGt2LWlJUzhmOUpuMHlNX3g1OTFabzdxOUd1cWRZdFk3RGtlTVlUVG9UY1Rjb0xXN3hXd0FDc1gzT3FfZkhtZFBvdVkzTFdn?oc=5",
-   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
-   "vu_le": "2026-12-19T21:50:40.273617+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
- ]
+ "erreurs": []
 }
