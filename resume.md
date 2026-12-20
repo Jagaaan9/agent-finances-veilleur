@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43491.87 EUR, jour -1.45 %, mois -23.01 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43512.05 EUR, jour -1.4 %, mois -22.98 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,14 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch
+- [Anthropic] A four-week hunger strike in San Francisco, over AI safety standards, comes to an end - The Guardian
+- [Marchés mondiaux] Wall Street eyes US inflation data, hopes for a year-end Santa rally - Business Standard
+- [Intelligence artificielle] U.S. Sanctions Korean Semiconductor Distributors Over AI Chip Circumvention - 조선일보
+- [Intelligence artificielle] ‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape - Yahoo Finance
+- [Petites valeurs en croissance] Unilever (LSE:ULVR) Reshapes Itself With $44.8 Billion Food Exit And Gen Z Beauty Push - Simply Wall St
+- [Défense, énergie, matières premières] The Boring 7%+ Yields That Could Fund Your Retirement - Seeking Alpha
+- [Crypto] HYPE price on Dec 19, 2026 at 11pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] US stocks close higher for third day but Micron weighs on chip rally - Business Standard
 - [Chine et Asie] Beijing Cracks Down on Cross-Border Gambling - Substack
 - [Pays émergents] Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week - The Economic Times
@@ -455,12 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic's rally makes its seven founders worth nearly $260 billion on paper - CTech
 - [Anthropic] Better AI Stock for 2027: Nvidia vs. Anthropic - Yahoo Finance
 - [Anthropic] Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool
-- [Anthropic] Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - Nasdaq
-- [Anthropic] Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts - The Globe and Mail
-- [Anthropic] Prediction: A $10,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 - Yahoo Finance
-- [Anthropic] Anthropic Tops $2 Trillion Ahead Of Nasdaq-100 Inclusion - Forbes Middle East
-- [Anthropic] Aakash Singh Rathore’s Will AI Murder Us All?: When Machine Goal Pursuit Meets Human Institutions - Frontline Magazine
-- [Chine et Asie] Slate Medicines Completes Fulcrum Merger and Begins SLTE Trading - TipRanks
-- [Intelligence artificielle] Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts. - The Motley Fool
-- [Rachats et fusions] MTU Aero Engines Weighs Melrose Bid as Shares Slide 7.7% - AD HOC NEWS
-- [Bourse de Paris et Europe] DZ Bank
+- [Anthropic] An
