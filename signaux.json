@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T18:40:53.301295+00:00",
+ "mis_a_jour": "2026-12-20T18:50:38.915172+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43816.17,
+   "prix": 43927.88,
    "devise": "EUR",
-   "jour_pct": -0.71,
-   "mois_pct": -22.44,
-   "volume": 108.07821669,
-   "volume_relatif": 0.51,
+   "jour_pct": -0.46,
+   "mois_pct": -22.24,
+   "volume": 108.41203028,
+   "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate Passes AI Chip Export Controls Aimed at China - Emergent",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zTnlaS1E4d3V5RllFMWVtWVAtR3FRcFM3Q3AwUmx0TzV3LUVDUXVNUktIaVNoZDBqcDFpVVNMQUp4RU9jXzZFc1hOY1NxVUVUakRBa21iTXp3Qk5YYWJtdzJMc2lvT0RUTDJuOVZ5NEdwcDhfQjBr?oc=5",
+   "date": "Sun, 20 Dec 2026 18:27:58 GMT",
+   "vu_le": "2026-12-20T18:50:38.915172+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Micron CEO drops a bombshell after Micron’s huge earnings beat - TheStreet",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNjg4LU9FMmJ0aDEwX1BiMjVDVkU0Rlp4U2dFN0ZUNU1UamdWSjMwUDdocGFCT3V3THFWUGZBZGp2WmpOU2JTUXdKbllHOGdIdk04aXlTQVRnRTVjdDUzSFdVZDBUeElndnRoZGpWaEFERk8yc20tUXl0OUFwZEJRUm50cm1EVWgtTnBMSHR2dHZXaERieHJkRzJ2Sjh0UUJJU2lGNmtWVXQyMHI2dFVIMFdpcktFYUxFdlA3SmI5NGRPcE5oUlRsUUhNcVFRUENT?oc=5",
+   "date": "Sun, 20 Dec 2026 18:40:56 GMT",
+   "vu_le": "2026-12-20T18:50:38.915172+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Weekly Chart Looks Like 2022 Again. What Happened to BTC Afterwards? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUXBHcDg4Q3J6emtDYTgwZFNqSzZILW9NSlpKbjd3VUQ4SnlEcF9vZGxyekZURmliU0lWN3dhRWIydzRCLTZZQzBaOGVreV80VldxRjhDU1NuaEE4TGpkTG9kdmNmTmxfeEdsbi1QVWtqdkcwTzFpbTYzSHNUYjlzem5Od0RqMXliT2pvcmItVG1WTm4zT2dEQ3VCbS04Q3R5M3JFdVFKTl9TbmhpVnM2UFhRNHZjSG40djlWMUV3V096VGp2UHdPQVo3WDhpeUk?oc=5",
+   "date": "Sun, 20 Dec 2026 18:38:00 GMT",
+   "vu_le": "2026-12-20T18:50:38.915172+00:00"
+  },
   {
    "sujet": "Crypto",
    "titre": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points - Yahoo Finance",
@@ -6545,33 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUNGSUt3YVBnOVV4S3FKa2dkS0kwcVlrU3d0Z3d1Rl9GMUotc0Z3UTdraGg2YnUtWWg3cF9qLW04REI2MWRlYjRBZVg0NzljcGU3dlpzTjNjMVRYUFNLZnhvcjVTRnhES05oelkxWXFnMUYwLVNoRWR6MS1RWlF0WjZIVTNrbHM5c3haN3pfQTlfZw?oc=5",
    "date": "Sat, 19 Dec 2026 11:58:47 GMT",
    "vu_le": "2026-12-20T05:10:38.299727+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 20, 2026 at 1am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOandYbm4tMklYeE5PRVVsU0dLM19oSkpyekVlT1c4RmFhWkRZN2VPak1lZEF0aGdtclpYRDJPSDJGcy1HV3l1TXRRbTJyV2NDZ1ZzSmNwRVhEOTVhLVNaQk1ZUXAtRndhUmN1dHNrNXFabEJlUzc1QjQ2MFVpcVAtQlliWkFlT3d6Q1p2UlBjS20ycnVvRzRTU1F0LTY0SzJKZ19uRi04NFBDZmlzdVE?oc=5",
-   "date": "Sun, 20 Dec 2026 05:03:03 GMT",
-   "vu_le": "2026-12-20T05:10:38.299727+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "A federal AI department that pre-approves every model would be dystopian, and a winner-take-all superintelligence monopoly would warrant government action, says David Sacks - Dealroom",
-   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWFpUX0tiMXNvaFpFdjBLcTZUZGxHUElfV0dER3lqRjgtN2NJemoxay1zQTBQVVRnY1NhUWpPMlk3dFlpbV9Fcnpqb1o2RXVLbldxWkoyazBpX3otRFBsSlQ3RmNRdUt4ZXoyMFBkS0pidlpuTDFtUk14NlQwbDRKQnBPR1dpNG5La1dBXzVLaFU5WFIza1prOVFmRUxfUURHTXV0YWMtcmhwckt1NWloZ0hPNVQ2SGZ5N1pLOGlRRDhadGhoUW4tb1dmaF9kY1BfNXVIMFNwQ3FpOG1PLWVsRHZXalEydTM2ODNiX2VQazdMV3lOSU5tZjFrMTdhMk9lbGtPT3JLekgzZk1Na0l1VlpqM0RxdUplZXRGYVNuV2poS1dJaEtFMmMxNy0?oc=5",
-   "date": "Sun, 20 Dec 2026 04:12:41 GMT",
-   "vu_le": "2026-12-20T05:00:38.576767+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed? - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQdIBjwJBVV95cUxQZFBXTl9oUllsVXNWeUJLZnhMLVkyanJ1QzFYWGUycHhRbGp6dFhmb24yZ2xvbXdjMFpqWG1naWtGanBlWFlOdmhQbnR5alpIa0l4TERJcDhFYmVkd0JFa0pyQWgxMXlqdDg2WlVjZUNHWmVTdWhnZ2xtU2lPMXp4QXIyVGpfYWg5RUlHd0N2Y2xZNFJTdnV3bFEyR3I2anFmdjBNc0tTeWZnZ2JhMmx4dklsMndqUDVTTGYzSUtYbGxzcS1VbHQ2TUEwSzNzbFFNWTFjaklFb3pUVDU3N1pISTdWbE1zNDhjbHZUTHdNSC1fQzEybHNnSmxVdzJzRURmV2gxbzB1YmgwbDNWQTJZ?oc=5",
-   "date": "Sat, 19 Dec 2026 09:14:39 GMT",
-   "vu_le": "2026-12-20T05:00:38.576767+00:00"
   }
  ],
- "erreurs": [
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
