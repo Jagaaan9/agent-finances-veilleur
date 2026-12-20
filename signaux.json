@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T23:10:39.594148+00:00",
+ "mis_a_jour": "2026-12-20T23:20:40.051915+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3667.68,
+   "prix": 3667.27,
    "devise": "USD",
-   "jour_pct": 0.28,
-   "mois_pct": 1.16,
+   "jour_pct": 0.26,
+   "mois_pct": 1.15,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 90.39,
+   "prix": 90.47,
    "devise": "USD",
-   "jour_pct": -0.22,
-   "mois_pct": -2.2,
+   "jour_pct": -0.13,
+   "mois_pct": -2.07,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06719,
+   "prix": 1.06696,
    "devise": "USD",
-   "jour_pct": 0.07,
-   "mois_pct": -2.69,
-   "volume": 1500,
+   "jour_pct": 0.05,
+   "mois_pct": -2.71,
+   "volume": 1967,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43272.43,
+   "prix": 43390.08,
    "devise": "EUR",
-   "jour_pct": -1.95,
-   "mois_pct": -23.4,
-   "volume": 138.59741125,
+   "jour_pct": -1.68,
+   "mois_pct": -23.19,
+   "volume": 139.37113825,
    "volume_relatif": 0.66,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "[Good Morning Stock Market] KOSPI's Santa Rally Faces a Test... Will Foreign Investors Return After 11 Days of Net Selling? - 아시아경제",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WMXpzRTZ4Tm5kbDlSNkNtVGh0eGgzZDI2RWt3Z2Zyc3ZvUzlXY0dQOHBtSEg3dkI0ZnUwOWI0bjNoOFh0d2dLRW5oSTZKZXhLQ0gtaGNFWFNnT21IdlJFcWFRaVZqVG80MkxuUjdMUGdXU3JVVGJ5RGdn?oc=5",
+   "date": "Sun, 20 Dec 2026 23:11:44 GMT",
+   "vu_le": "2026-12-20T23:20:40.051915+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "US Senate passes export-control legislation amid Nvidia concerns, World News - AsiaOne.com",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVkJEc1NobXB6TVFiLWl4aWd6Um5JU2FRbzJWSlplM1EyUkRwUDYwYWxnZF84elMtSmJ1ZERrSHBweGtOR0djbUNWMjdVVFBoQ0tMQXpXYnVNV1Z0ZVhHdFhOUzNNZGR6N1hJb3lsbzRmMXRBR1hZbE1QbEFWamw5NFZwVlNKUHZyVHlHSFhLTTBxUHdiZGkwNmp3?oc=5",
+   "date": "Sun, 20 Dec 2026 23:02:28 GMT",
+   "vu_le": "2026-12-20T23:20:40.051915+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Freeport-McMoRan (FCX) Dividend Reset Keeps Undervalued Narrative In Focus - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZkRKeTBBYmIyR09JcFVrYjh4cklxUXQ1TWNsZG1sX1VEcnphUU1ZbkZtLTJRY1BibXo5U29PN1BXSHlseHV5VXdqX21NY0FBV0tWU2dCWE1RanAxZ29pVWx3cGhweGR6N3FqRmxzTGRxOTB2WDRHeEZQSTFJS2FKakhxa3hTRUEzbEQtbXVuUkZkRTJfZDlyZWZWWk94bDAtTGZScTlYZmg1ZzFsMDBnSzVWZkJrT0wxdVdITnVtY1I4a0hETS11d1VycjJldw?oc=5",
+   "date": "Sun, 20 Dec 2026 23:12:06 GMT",
+   "vu_le": "2026-12-20T23:20:40.051915+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ERock (NYSE:EROC) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UQzZCZE92SWdoRU81WUlrc0pTT2ZjM05kT0VUVEhteDJzT1dsOTJlNkxLU2RnaEVnendRWldTY2N1TXE1M05UMlFsNUM0ZXJITk9GSEplY2NhZllKUDZVMEVaX2hOdDFTQW5wbUFR?oc=5",
+   "date": "Sun, 20 Dec 2026 15:29:04 GMT",
+   "vu_le": "2026-12-20T23:20:40.051915+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Will the KOSPI Rebound After Hitting Bottom? Which Sectors to Watch in a Rally? [1-Minute Brief] - 아시아경제",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EejdwanNJZU5POWtnVkt0LXNubEtNcHpPWWh4Yi16Y3hWUW5aRUlQZk85Sy1Ia0JPeU1JYWJnSjBreS1KZWdpR0lzbGlRX1NSLVNTVDJvRXFaWTlRT2JLb2VZNlJORGE2Z3pNdFpnNUNadFptYXNkdVVEYw?oc=5",
+   "date": "Sun, 20 Dec 2026 23:00:00 GMT",
+   "vu_le": "2026-12-20T23:20:40.051915+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Santa Rally in Jeopardy: S&P 500 on Brink of First Four-Month Year-End Losing Streak in 85 Years - BigGo Finance",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3dqWWI3dG53X1JNRmxsN0p5R0RyRmRwTHFReGd3X09lLVVHM2FKbGFSQ0V4NDN3Umd5cU90QXRrOTZOSEZSMlZWZTRIbVlzM09LZTVrNU83X2xiNW5BNWV1aE92eTRDX19JQ0lWR212RmlTX1c3TE54cnZYV1BhY3VMVE9XN3dYN2g1bmZ4UExUUmNOYkZ6aWlzUXF4NW5QTmRfNVZQNFN2S1lSbXpmUjZtWHJRRmlGYUhOWnQtNU1DZG8?oc=5",
    "date": "Sun, 20 Dec 2026 09:17:55 GMT",
    "vu_le": "2026-12-20T10:30:41.323038+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Taux entre 4 % et 4,50 % en 2027 : info ou intox - Pretto",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb3FLRVBsN0xwN29kWmVDa0ZDemNSM2lKc2FudXFwakZXRlJHaWR1Y3NoVnlLM0w0U2dqY0dfVFQ5aVVPX2VIeXFKbGhoNFZMeXNMcFozRUQ1MEQ3R2VEeU9uTzZ3Wkp1LWNYN09uY3EtRkZRdVJkaF9SZ1F4ZkQ0Tk9SU2tUR0ZL?oc=5",
-   "date": "Sat, 19 Dec 2026 22:11:42 GMT",
-   "vu_le": "2026-12-20T10:20:39.305236+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "ByteDance Is Saving Its Best AI Chips for Language Models. Seedance Doesn't Need Them. - Vocal",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV1o5VlV6WEgtdXAzRHhYWjBYRXpJY2lvR3VERWZwUjFQZTN4WU8wYkNmU0o3R0RkemtlSVZxQy1MR1NUNnpEdFdTVjBxcl9SSkdYa2I4MDJ0Y3VYdzRwcmdKbXNsVTRieWs4ekhzVmdEQUhLZHJKeV9UR1hVWS1RUWpQS2tJckVnUXpnNDVWQXQtS2l1Y2Z1MFJQekVOaHpvOW1BX0pSUGRLUQ?oc=5",
-   "date": "Sun, 20 Dec 2026 09:58:42 GMT",
-   "vu_le": "2026-12-20T10:20:39.305236+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Reservoir Media to Go Private in $1.2 Billion Deal - TechnoSports Media Group",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KVUtiT0xRRldGTmZkMkVvZjRxc2N3eFpOVVNQMDVMNUJmVVZERW5kb2FMNXNVNUp3ZkdKdk52VlZSb0pwQ2NLQlYxQ0oyZHNhUnJNZU1QcF9tMkxUYVhCc3VpYkhGSkI2SkEyZjhwSnp1c1hGMk0w?oc=5",
-   "date": "Sun, 20 Dec 2026 09:53:04 GMT",
-   "vu_le": "2026-12-20T10:20:39.305236+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "UnitedHealth Beats Q1 2026 and Raises Guidance - Is UNH Stock a Buy After Jumping 8%? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVh0WFN6TXVzUmhmdTNvWGdpOXJxdmFLUml1V09vZi1zSHZTMDduOUhZUXdWc2h1d3U5QnJUZDl4aHJqZXplcndqZnlIYmlvb0x0eVdSaHFEN1FrcENkV0s3N3BYM0g2NndDUmtJeVZnZnlOcDh6NXJXLVB0ZE1UVjZYLXBXRUt1WXAxQ1FMY1YwbmVpMWhkaV8wb2swaGs2VFVKekkySHVyT2hKYzNrcnJ2X3UwZEE?oc=5",
-   "date": "Sat, 19 Dec 2026 13:47:05 GMT",
-   "vu_le": "2026-12-20T10:20:39.305236+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "UPS (UPS) Stock Could Be 47% Undervalued Despite Freighter Order - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORTFQR1BOdzJpZGZwQ3dsRFRtVU9FTTRMNmJJbllPRzZ2NHU5SXVtWHd3c0FtZno2cENZODBURGNoRGFVYWNFRi12eUNmT1lOakhnZmZ4VTVENWpVdHVFcWpoN1EzUkx6VHhtSXV3NjI4MldLUWNfR3JaN1FsRjRLT0Y2VFlIRy1lVGkzVUJzOU9zX1JhQm1KNWR2SU1FQkR0c1ZxamVsXzlRYXNaUkFDeTZNWTA3LXQyNG12RjlZRjdGd25WUVNOekdYcWtqYUotNEk3NEhsZmloUGM?oc=5",
-   "date": "Sun, 20 Dec 2026 10:09:35 GMT",
-   "vu_le": "2026-12-20T10:20:39.305236+00:00"
   }
  ],
  "erreurs": []

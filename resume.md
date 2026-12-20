@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22006.65 HKD, jour 0.61 %, mois -6.07 %
 - SSE Composite Index (SSE:000001) : 3619.74 , jour 0.1 %, mois 0.64 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.4 USD, jour -14.58 %, mois -28.16 %
-- Gold (TVC:GOLD) : 3667.68 USD, jour 0.28 %, mois 1.16 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 90.39 USD, jour -0.22 %, mois -2.2 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06719 USD, jour 0.07 %, mois -2.69 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43272.43 EUR, jour -1.95 %, mois -23.4 %
+- Gold (TVC:GOLD) : 3667.27 USD, jour 0.26 %, mois 1.15 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 90.47 USD, jour -0.13 %, mois -2.07 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06696 USD, jour 0.05 %, mois -2.71 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43390.08 EUR, jour -1.68 %, mois -23.19 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] [Good Morning Stock Market] KOSPI's Santa Rally Faces a Test... Will Foreign Investors Return After 11 Days of Net Selling? - 아시아경제
+- [Chine et Asie] US Senate passes export-control legislation amid Nvidia concerns, World News - AsiaOne.com
+- [Petites valeurs en croissance] Freeport-McMoRan (FCX) Dividend Reset Keeps Undervalued Narrative In Focus - Simply Wall St
+- [Petites valeurs en croissance] ERock (NYSE:EROC) - Stock Analysis - Simply Wall St
+- [Défense, énergie, matières premières] Will the KOSPI Rebound After Hitting Bottom? Which Sectors to Watch in a Rally? [1-Minute Brief] - 아시아경제
 - [Marchés mondiaux] Santa Rally in Jeopardy: S&P 500 on Brink of First Four-Month Year-End Losing Streak in 85 Years - BigGo Finance
 - [Marchés mondiaux] ASX 200 Eyes Firm Open as Wall Street Rallies 1.46% - JournalArta
 - [Marchés mondiaux] AI Trade Shows Cracks: S&P 500 Sheds Over $4.5 Trillion in Market Value as Wall Street Debates Pause or Crash - BigGo Finance
@@ -459,11 +464,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Introductions en bourse] SK Hynix Stock Falls Nearly 10% After U.S. IPO - Baystreet.ca
 - [Introductions en bourse] Hong Kong’s IPO momentum slows as 600 listings await their debut - FlipItMoney
 - [Introductions en bourse] Chinese assets becoming a must-have for global investors, says HKEX CEO - www.malaysiasun.com
-- [Introductions en bourse] OYO Parent PRISM Closes 13.2% Up on Debut, Announces 2027 Stadium Meet - Trak.in
-- [Crypto] SOL price on Dec 20, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Intelligence artificielle] Senate Passes AI Chip Export Controls Aimed at China - Emergent
-- [Résultats d'entreprises] Micron CEO drops a bombshell after Micron’s huge earnings beat - TheStreet
-- [Crypto] Bitcoin’s Weekly Chart Looks Like 2022 Again. What Happened to BTC Afterwards? - 24/7 Wall St.
-- [Crypto] BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points - Yahoo Finance
-- [Crypto] XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - 24/7 Wall St.
-- [Anth
+- [Introductions en bourse] OYO Parent PRISM Closes 13.2% Up on Debut, Announces 2027 Stadium Meet - T
