@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43441.44 EUR, jour -1.56 %, mois -23.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43375.43 EUR, jour -1.71 %, mois -23.22 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,14 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Daniela Amodei’s Anthropic stake hits $37 billion before Dec. 21 - TheStreet
+- [Anthropic] Missed Anthropic? Here’s How To Get OpenAI Exposure Ahead Of Its 2027 IPO - Forbes
+- [Anthropic (FR)] La dirigeante anthropologue est la femme la plus riche d'Amérique malgré l'absence de formation technologique. - Vietnam.vn
+- [Chine et Asie] Top 10 HK Stock Losers (12.18) - Longbridge
+- [Intelligence artificielle] Senate passes tougher AI chip export controls, raising risks for Nvidia (NVDA) - Seeking Alpha
+- [Intelligence artificielle] OpenAI faces tougher lending terms as creditors scrutinize AI spending plans: FT - TradingView
+- [Pays émergents] iShares MSCI Emerging Markets Asia ETF (NASDAQ: EEMA) Stock Price, News & Analysis - kalkine.ca
+- [Crypto] When Will Bitcoin Price Recover? Four Previous Bear Markets Offer Clues - Coinpaper
 - [Marchés mondiaux] US Dollar Wavers, Wall Street Bounces - Risk-On Rally Incoming? - Forex.com
 - [Marchés mondiaux] This December Rally Has One Major Problem (NASDAQ:SOXX) - Seeking Alpha
 - [Banques centrales et taux] «L'inflation, c'est comme le cholestérol !» : l'alerte de Marc Touati après la nouvelle hausse des taux - Capital.fr
@@ -454,13 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - Nasdaq
 - [Anthropic (FR)] « Winter is coming » : après la folie low cost, les modèles d'IA chinois commencent à se refermer - Les Echos
 - [Bourse de Paris et Europe] Les actionnaires d'easyJet approuvent son rachat par Apollo pour 5,7 milliards de livres - Bourse Direct
-- [Banques centrales et taux] Donation 2026 : jusqu’à 300 000 euros exonérés avant le 31 décembre - Le Revenu
-- [Banques centrales et taux] Elon Musk promet de nouvelles actions SpaceX aux enfants américains - Le Revenu
-- [Chine et Asie] The grandmother and grandson whose bonding over food made them viral stars - South China Morning Post
-- [Crypto] Dogecoin price on Dec 20, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP price at Dec 20, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Crypto] Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - The Motley Fool
-- [Crypto] Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - Yahoo Finance
-- [Crypto] SOL price on Dec 20, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - PrimeXBT
-- [Chi
+- [Banques centrales et tau

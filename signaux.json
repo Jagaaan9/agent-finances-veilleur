@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T14:30:53.435288+00:00",
+ "mis_a_jour": "2026-12-20T14:44:30.857597+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43441.44,
+   "prix": 43375.43,
    "devise": "EUR",
-   "jour_pct": -1.56,
-   "mois_pct": -23.1,
-   "volume": 86.94106936,
-   "volume_relatif": 0.41,
+   "jour_pct": -1.71,
+   "mois_pct": -23.22,
+   "volume": 88.06526028,
+   "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3768,6 +3768,62 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Daniela Amodei’s Anthropic stake hits $37 billion before Dec. 21 - TheStreet",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMjRtOWllSlZRZGVvM1lKa29HcnVPdmxUT082ak5ZMU83dV9iVElaYTltcnd1TENRMmJBYWowbE8tbG1OUkhZZE9MSVl4TlkwRlU2eUhfY2hVU0R3Tk5uUVNaS05mTFU4NFlvQ3M5V3BnM2x1cUlaTFJ1ekdjLUNtdUZMYUdoeEtZRTdyWUNsN3lYMEMyXzVDbW5EbVhPQQ?oc=5",
+   "date": "Sun, 20 Dec 2026 14:33:00 GMT",
+   "vu_le": "2026-12-20T14:44:30.857597+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Missed Anthropic? Here’s How To Get OpenAI Exposure Ahead Of Its 2027 IPO - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRmJsMGhoR3FnOGxrSk43N2U1R2pSUTRqenhFWFlRLXRoT1RxOWt5cnB1UDhjdW5zNFdaUnBRNzNMM0hhWFdFc0gtOWJGa05VMHUteWtyOTFFYUVJcVFHNXJKdlExRjhGYktHZHg5UnA0NTBRemY3czNkRXF5Zjg2bHFoMWtERzI1UF9BTXk4TzFFQUs4QThhdkJIbFBZSTJfVmNodUdDQXJZM0tmUUQzME5sZU1lMzY1d2JTVF84VHZHdE10bVNrWVVVZzkzc21qU09rYXd1d3p1dWNYYTBzblBB?oc=5",
+   "date": "Sun, 20 Dec 2026 14:06:55 GMT",
+   "vu_le": "2026-12-20T14:44:30.857597+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La dirigeante anthropologue est la femme la plus riche d'Amérique malgré l'absence de formation technologique. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemVmNExyakplRzF3ancyamw3blpidmZsU2VsdGM2MEpGMnk3Tjl1SUdkSmIwSmdBdjVEeUxLQXhCc1hXRUxqa1RkSTBWWlg4RXVJbXowTGlCUDZGVzhUdFNjR0h1TURNOHF6RXB6R2k2SzFuczE5cklJTmJKOERpVzZkYlllNjA2NklGS3dMb0Q5UQ?oc=5",
+   "date": "Sun, 20 Dec 2026 14:43:33 GMT",
+   "vu_le": "2026-12-20T14:44:30.857597+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Top 10 HK Stock Losers (12.18) - Longbridge",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IZWI4eTkwV1JJUkl2SzN3UHBSUHQwdF95ZmJfZTJtSjh3ZFA1bVd4Uzd4bmVET3BCbFZxcmxfcC05WUV3bjJQeTE3S1RXb2Q5M3c?oc=5",
+   "date": "Sun, 20 Dec 2026 08:30:42 GMT",
+   "vu_le": "2026-12-20T14:44:30.857597+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate passes tougher AI chip export controls, raising risks for Nvidia (NVDA) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0dJSkZOMnlpR1VxdTRvbHUxbnFiY3ZPZkdwN1RYR3Q0b09xRTJoZWFfM0YzbUVORXJfV1NFdm5PZ0hTOTdHTHU3QWt5SlBxYlY0aVdTbVU1bExCN2ZlbDBKR0VFU2NkMWQ4SU9NWWxMNDNmMGRnZ1VoUE1raUpOVkZ5eGxRWUlyM3RkelhUQWZtMUE4WG1haEhyLTFveVhqWXAyOUxwZGk4Vmdx?oc=5",
+   "date": "Sun, 20 Dec 2026 14:33:56 GMT",
+   "vu_le": "2026-12-20T14:44:30.857597+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "OpenAI faces tougher lending terms as creditors scrutinize AI spending plans: FT - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONTlaZkZKeXFtR2VrWmV0aHprdmVqRmlvRmdUSElIWWg2QjB3aUcySWZMLUVRVnUxOE5JYnlfVzI0N0djWjVyaWxtSDJtYzBEUUZIc2lnMVBPOHdmQVpleGtDT09yODMxY2VkSHBTM1Nib0Y1RHFHbjEtLUs3dEhpMXNUYk9jdXBacDRhRm5TT3puR1pzczhyYVRRa0pMcW5OMjY4aFo4Z0NOZmd3VXFPcjY1RXpOSVozZFAzVEs5U0NRcUttWENOdmc1Rzl0UXpIeVozZjZVb2Z3UQ?oc=5",
+   "date": "Sun, 20 Dec 2026 14:09:48 GMT",
+   "vu_le": "2026-12-20T14:44:30.857597+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "iShares MSCI Emerging Markets Asia ETF (NASDAQ: EEMA) Stock Price, News & Analysis - kalkine.ca",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BcV9XbTFhRjNkZlRBY3hrN2lNRlozZnlsbnBjb3F2UFRfTUpIVElaWmV5aTRUUXcwVmltOHg5c3RiLWI4Vm1obXZ6MlBENlZj?oc=5",
+   "date": "Sun, 20 Dec 2026 13:24:33 GMT",
+   "vu_le": "2026-12-20T14:44:30.857597+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "When Will Bitcoin Price Recover? Four Previous Bear Markets Offer Clues - Coinpaper",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORVFOU2VGc3oyWWFodTVITV9aSmhfcmxLM2p0VXBoaHQtbHdKSXhMSTFIOGx6MXJfQWVvSzNtdklycmdZS3U5YmZrTjhKU2I2cWMwcE1kLUNyYTNQc0JGdGVpd3hZcUVXazd4VDlhNXNEVjFBcENMSktOZEp1SjBoN2V3d1BueHJXT3lpVzlSVWtMMUlaSG54V0U5Z1B3ek0?oc=5",
+   "date": "Sun, 20 Dec 2026 14:15:36 GMT",
+   "vu_le": "2026-12-20T14:44:30.857597+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "US Dollar Wavers, Wall Street Bounces - Risk-On Rally Incoming? - Forex.com",
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlpQZTdVZzlMamN4dzJsT3ZVZ0F0QWF3ZWxQcl9NUm5Gbmd5VXpjcHl5WEhCTl9Eby1ObXk0ZERpdXkyZ3Y3N1MxTm5PdC02bHl5d0FfX3BPMVRmLW9tSnFsWVhJOU1yb0FGdFhXOFZqYmtoZmNEY1B4amhJdGs0Q2lSRXFtRjF0YjVXdjY1WjZvSG1VRWtEc0lLWHdzUExtbUN4dWhn?oc=5",
@@ -6510,67 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LdGRCQTFtNUtReUdpZkpvYy1Ed1NWdTlIUDd5aXBWT2s3NGR1ZlNYekEtbnpRLWlXSWU0czZ5UnBLaUVZcGc0dV9JdFV2eEZpRDRybHdpZTd3RHhBTHc?oc=5",
    "date": "Sat, 19 Dec 2026 06:25:05 GMT",
    "vu_le": "2026-12-20T00:30:37.626281+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
-   "date": "Sun, 20 Dec 2026 00:00:00 GMT",
-   "vu_le": "2026-12-20T00:30:37.626281+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Centrus Energy Stock Has The Bull Case Changed After Oak Ridge Expansion And DOE Award - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX2xsZGJYSmxZem5ua0YyTWxPMmwwZDJGei16dzlfSUQ3YlJhNmotWkhCVlcxV3FUVlUwNWtOaWxBSFZPckY2T3RrQno5bzFpR2dZT3ZCbGRqTm9SUjljN29JSVZfUUVlcnlncWthUko1anVESm5zOWUyRFZRdnlZX2IwXzhBZ2lHd1owem11SnZueGxZbTJ4YVFMWF9zcGpFVFRZTXJTM0lSdVpXbXpfanh2YjAzSGFneUpyRjJuSGtYYXJRSkZv0gHMAUFVX3lxTE94dEpVTnZGTDRaU0c5R3VRand5OG5XQWUxSDlucE13YWtEY3VIeGtrc0lmbWNFS0toTERRVTZDYzE5OEFrbXc5S1N5S3pyWFVMWEhKVndJVjhVQi02aEFHcU1ZVDhzVms2aUthb1A4Nm1zcmZLSDVlbEphQm0tWERfQzhzS3RPSVZyaFlET2pfbzZuN0F6OHV6cXI5UWNIUm1wUXlEVFhIODREblpjdER6ZGpMcFE2dXlyam8ydHZIbjVQX0R6aUd6RmpEbw?oc=5",
-   "date": "Sun, 20 Dec 2026 00:11:21 GMT",
-   "vu_le": "2026-12-20T00:30:37.626281+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic just turned up the volume on its OpenAI rivalry - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3BCOWRpbno3ckdKcTdVQTZtWTlLYU5SQnpDRHE5T0x0aW9rQkVNUU9OMTNENEVWc3M1Q1NYZEgyWWwtRFRwcTVtX29tajdqOENmQ1htR0kzYjdpa2RZU3pOeE9hUlpCRTdTT1Y5Q0xUTHpBVzFnYUU0NTVRSE9LOHlOOUxKQk5Dd1VBeTZuSy1vYkJaMEl2cjdKNGpNTFUz?oc=5",
-   "date": "Sat, 19 Dec 2026 19:33:00 GMT",
-   "vu_le": "2026-12-20T00:20:41.884569+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Vente de SFR : les parties signent un \"accord engageant\" en vue de la cession, toujours soumise à autorisation - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWmV0U3BoYlF5YnJFWXRCcTA2SGtPc0xQVTctMGY0T3RrdE9BR3VlR2U5Yk4wNWNIbTJqZ0RBWDlua0IxRXdmamlCcjQ0VEc2VUVnYUdCd1A1RzNaRzlOWFhneXFFY3BGRjR6WWNxMTJuSWstOGJTS2tybWhja25MOTA4QW16Skl4bUpnTXU0V1dWV0RDYUZldFNRb1dkZjR2Q1p0MTZCTlhhNzZFQnpoUlg5M0k1alhuLUg3b3hGblA5Z0lXSjVZUnBWWkN3dk1Ta2xsYzUxc3ZUOTUtTzhNbU52SWJwMm9Oc0ZQUEJKOThPU3V6bWZ1WEtPRkN4amxoODdCYk9KbGdwaFh2R2dnU1VGRU9YMGlfWjhkb1NzQ2EySWt4LXd6TlRXRlE?oc=5",
-   "date": "Sat, 19 Dec 2026 12:06:00 GMT",
-   "vu_le": "2026-12-20T00:20:41.884569+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Lufthansa tente d'amadouer ses pilotes, DZ Bank salue un signal constructif - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPQ3Z1SVNzV0VXaEJWNjhOemotZW1OQXJKaERNVVFtc0hyYjZka1hQcV9jNDBrQjBTSVJBVC1sMjJremV1amJ6TC1JNGVEdHFhb3BqandxRTAwam9vYUlMbkt2QW1YUHk1VWMtdXBCN0lVaU0tTVFxLVFMcG5xNURxWWNKWEFsOElKcDFMX1RoeTdTMUdhWGNkNmFhNS13SUdNTkpTWFlBaGhsVGZjZXMwaDB1blVfc1FKOXJlY0JlY3JXeVBja3VXcEJDQ3hORVZzcFEybEZxeEZ0cXJfaUtZMWNXQmpaMC1RNXdhWlVNNm5Dc253dWprWE5yOU1JYS15M0lOc1VKZU9sVmNfck14SnBKWkZlM1p5ZnR6aE1HUEpJN2lmMk14Zks5ZGdMd0FrZUxvOTMyT1VRbkFlZTIybHN3SHhjcUFEb2JtekpOYW5nQQ?oc=5",
-   "date": "Sat, 19 Dec 2026 07:35:00 GMT",
-   "vu_le": "2026-12-20T00:20:41.884569+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le chanteur Gims jugé en mai à Paris pour corruption de policiers - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSy1iQmVVeEtfVXZ6UG1IdmJWbk9jZEJBS0VOOUdhNzZyTGR3VGd6ajdOeVE4dklReXZ5YkZiRzhnMnJjaG1UNXJpT1IzMmFNaDEtZDU5eHVUMEJqMVcxQjlQeERNWmxnUmRRTzNfaE1DTzdDZXpUS3diY2FrcWJoaWJjSlBuamZVclR4OWhabEV5Mm1ta1RrUUhiS2ZINjlvRjFVLUFIc0tadkRNM2lvX3ZFZTlXaVgzYU40Y2p1SndVaGZjNU9DR0tvejd5eDQ2a2k1ZXpFQzRmb0hwWEFESWkwZUgtT0FqRno3dGd1X2JMT2VK?oc=5",
-   "date": "Sat, 19 Dec 2026 22:19:00 GMT",
-   "vu_le": "2026-12-20T00:20:41.884569+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Prix de l’or aujourd’hui 3 657 $ : PCE à venir après une deuxième perte hebdomadaire - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZjFsMWlVTlBfay0zVWxJZ08wQU5SaFpDTU1nRUdJbTNMWl8wb21KSVRPTmdYYzNqa3dtNUpQN1FYbTNqT0xrX2VyZEVNZFhEYzZ4elVOcW12YlFHZWIxc3hHNUFFX1JKZHNONC16d3hxUDlfa0FMZjBBaXNqZ25MM3VrYkNpUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 09:10:06 GMT",
-   "vu_le": "2026-12-20T00:20:41.884569+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Stocks Plunge Amid AI and Quantum Fears - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmZpZy1ZZHE3M0h5QzB3Sm1xYlR0ejYwN2FfUHdKNEtPdmQzVWREYVlENEwwXzVHa3ozQXprUnZPenpNdWNKLThxSHJNUWY2MXNhLXFnN1NzbnJtT1RnaXpRUGhpMTV6Qk0yaVdQMjdjNUV2blNuTWZPYlRCX1pYUWdpN3N0dXVGMm9BY2lUZTdBdw?oc=5",
-   "date": "Sat, 19 Dec 2026 21:10:00 GMT",
-   "vu_le": "2026-12-20T00:20:41.884569+00:00"
   }
  ],
- "erreurs": [
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
