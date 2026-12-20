@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T22:10:39.879280+00:00",
+ "mis_a_jour": "2026-12-20T22:20:39.087682+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06686,
+   "prix": 1.0669,
    "devise": "USD",
    "jour_pct": 0.04,
-   "mois_pct": -2.72,
-   "volume": 40,
+   "mois_pct": -2.71,
+   "volume": 183,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43463.73,
+   "prix": 43475.39,
    "devise": "EUR",
-   "jour_pct": -1.51,
-   "mois_pct": -23.06,
-   "volume": 127.81665194,
+   "jour_pct": -1.49,
+   "mois_pct": -23.04,
+   "volume": 127.82966412,
    "volume_relatif": 0.61,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Vente-unique présente ses ambitions européennes - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcVVHeVY2RVlSWURSQ1d0V0wyX2hSTkJpeXNNRG01cmNSdEtmR2hrVHFjLXFSRlRyWGVkZEw5azlvYnNBLUFUMExScGlGMmhTNjBBR1B6R3NkSjdyZU9WbmdGZkVtTC1VS2oxbHNiX0JEbzc5b2Z6ZjRsV1RLeUdKSVp6emloMDRnTFRWcTM1R0w4TkljQVlmTUNJcG85OVk3TGgxLWV4T1g0NUhUazZSYl9UU0dHUHRDbk9sTVJHd1NiQWQtd3gzeUlUWUlES3BKX2k1THFKUUZERGkzdzZXb3J2OW10U2xzbDFFNE1POFhOcndfemRDYVNZbHQ?oc=5",
+   "date": "Sun, 20 Dec 2026 19:57:00 GMT",
+   "vu_le": "2026-12-20T22:20:39.087682+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Euro de hand : les Bleues couvertes d'or - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM1RnSXhZeEhjN3JkUUFRUDFDOHZzWEJwdjByRndMLXM3bXNUUFBmTlNqbFJVZGdhQ09qTlZUbGt6UmFxSmFVWDBGRHpFcFRTTjRTMTVCTGUtMjg1aHdoWGFreUxvS2xaSnVrUXY5TjhSOUxweWV0Q3k1anpxMENhWmhIdUVLb2ZNVWNMRlFTR3BjbVowejNNd0xocmJWMHl5OVdDeVkyaXVzNE4yMTEyd2trWjZZV0FEQ01Ub2JpbVFra0RyQVl3SndwNURGb0hGeHdB?oc=5",
+   "date": "Sun, 20 Dec 2026 19:09:00 GMT",
+   "vu_le": "2026-12-20T22:20:39.087682+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+   "date": "Sun, 20 Dec 2026 19:57:59 GMT",
+   "vu_le": "2026-12-20T22:20:39.087682+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "COMMENTARY: The Asian equity investor's New Year's resolution? Cut concentration risk - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSm91aEVKM2swUm1LazdEbGZoNFk1cUItRUU1MEZtMXB5TDhxcEU1eC1uN2l2SjNoREEtWTF2VHRjUVpOUEVmeFByOUFVYmd0SWRnRVBpeWJFVVFaWVd0YlNhMFJfRkZ3R1c0N2NEMndiUWNMdnJ3TTlKbWxpYkRiWU56cWtURUtzRVBHUERYWV9VRWNzSU1na1dCWkRua3dlYUI1QVBIZGpOa2p0R3R2QUlER1g0Y1c2M1ZJbjZBVUtqY0VjeUFjN3d3MVBHbkVtVUNSWi1OV3VtTmM?oc=5",
+   "date": "Sun, 20 Dec 2026 22:02:22 GMT",
+   "vu_le": "2026-12-20T22:20:39.087682+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Volvo and MAN failed, Volkswagen succeeded – the story of Scania’s acquisition - Magyarbusz [Info]",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNSFpFRjV1QVlLOHhoYjhGNE1iLTZWUU0xWHpQaGNNWjNPYkk3RndHZGs3U3JxdHA0eHcwOFR4TkZUclpRdHlxdlUzZ0o4VEJCWjBQRDVpczZhQUlDeGhPaXFmMWxCNE1neUdGc2Y4SjJfc0FBT08wQUoxZ01CT0pFVGlPNEM4NkRKWXcxazFlX2xnX2FNSE1oeTVFMEc4ZVhYV1BVN0ZVb0duT3lTUzhqWk10TVVDMVBiQzBPd1hpMDJoeGM4RTJmMTJQNEIybldtUWRIbnVzTkxEdmRGalVhQlIxaDFYNFJHM2VqVXdHcXliaFh1TDdwbkxWRnlDV0J3aGVIbkFsNGlVZVZPQklSMWJUQ0lUeG5tMFZBUU45dWdfcThKOUtwYU8wQUhfSGhHdWlwNXA3TktvVWNycktKV25OODc0RWE1bkE?oc=5",
    "date": "Sun, 20 Dec 2026 01:02:00 GMT",
    "vu_le": "2026-12-20T09:30:40.872005+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Investing.com Australia",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU3hZNEdqOHFseVhFNjN5UWVwV1hsME1SV1VLYkN0Mm5tckhvV09qY29BV0lHQXBSR1NBV2I1ZGNINURtYzI1MHNfalJJa0RtMG1sSjR1d0NjbDR4WEF2ZVEyalJQQ2haZW1GUkc1TjlrYlNJYmFCbV9mQV9fT2pCX21RVzQtcGU3OVVwRWNzc0xrR094OVdMY25SOXRMWTRVZ0tFcEVUT2NoeUtPYVExOC1FUXI1VFdxeFYwMTRqVWtTNjJkaXZkWWtfb1hrdw?oc=5",
-   "date": "Sun, 20 Dec 2026 01:52:07 GMT",
-   "vu_le": "2026-12-20T09:20:39.503626+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - New Haven Register",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdHVKR194ZTlObEp1bjVVNHZqek5DaXY5b2E2VlVHbWZrc2h3UGZ1SWRZdUdCRFVoS3BlSV92VS1acGFiZmtUeFozbVotenVILU1BU2RrVWFOWnVkdVhrdG1OOTgxUHJxMjloaHdlLVM2SFJRT3FNeFhBYllCNDZWbTRuQmczdUFqTEhsYnpSY0lkVzQ4SnI0QXNFRnltcV8xNWh4bEd3bzM?oc=5",
-   "date": "Sat, 19 Dec 2026 09:22:55 GMT",
-   "vu_le": "2026-12-20T09:20:39.503626+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wall Street’s China stock bets go awry after 20% market rout - The Business Times",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVkdXNU1ZdFdpeWItc0FDRTMwakZyOS12TUMyc2NfWG1XWjVJdWEyV0lvdm1WeUgwcGxMcGxfcHQtQ3VkaG9RM0l4UUVuZWJXS3NtMXFpVmV2WUF5dFNkd1lIQzRKaEZqTHJQUHFnQW9VR1FsXzV3d3dNMXNHanVzQ0MycUoySk1hd2cyWnQyelh0TE85T3IxOXNQdDJ4VGFHSlhvMktqT1NnZXNWbV9BUk1xZ3JHY090MlZSSmR1bEJ1VHJlUkNzN2lJcXE5cTB3QlE?oc=5",
-   "date": "Sun, 20 Dec 2026 05:12:00 GMT",
-   "vu_le": "2026-12-20T09:20:39.503626+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjgwVFpQOGZULV9EdERJU1FNaVNUOWx1dExBTHdIWm0zcGVDcHdaU2R3dEpRWXUwSHlrSWdoOTRvTkE3SXp5SVhPb0U5NFNKRXRPWFZsaUdzdkdXWDJVb20ySTVGZUtxcGFtYzgzMnpZN3Vxa3NHRDh5b1JjZjZHMUs4dHNMaDNPQkx0SFpjMi1EaHNB?oc=5",
-   "date": "Sun, 20 Dec 2026 08:16:03 GMT",
-   "vu_le": "2026-12-20T09:20:39.503626+00:00"
   }
  ],
  "erreurs": []
