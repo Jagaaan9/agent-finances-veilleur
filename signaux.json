@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T05:00:38.576767+00:00",
+ "mis_a_jour": "2026-12-20T05:10:38.299727+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43456.23,
+   "prix": 43498.52,
    "devise": "EUR",
-   "jour_pct": -1.53,
-   "mois_pct": -23.08,
-   "volume": 27.30006838,
-   "volume_relatif": 0.13,
+   "jour_pct": -1.43,
+   "mois_pct": -23.0,
+   "volume": 28.54369157,
+   "volume_relatif": 0.14,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3519,20 +3533,6 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWl9HbVNkLUV1Ym9CVkhLREVjWUVCanNTNWhlNnhLTFVTaGsyODRhWGM4NXRveTVVTDBDaDN5aVhrRE1xdlVmV2lUc3B1S0ZqdWdrNV9qVFVyY0FtdlU2VHc3NXROeDVpOHlMQU44dXlaOG9pS3hFbnRGSlNybk92aUprMHZwaExGeno4LUk3Y3V2TWtoYTlGRkhYNG5xdXRJcXc?oc=5",
+   "date": "Sat, 19 Dec 2026 16:47:54 GMT",
+   "vu_le": "2026-12-20T05:10:38.299727+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Agenda du jour - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2piQ3B4TllnTjkxdHJranlKQTBEbXAzd3pmVmM5MFFUWWhYZ2xLNUI0V00wS2puTHRFb1pacmROYzIybjd0Q25GSmw2ODZUMzhVcks5UVVHNjl0R3FzaWJMOHFNVExsMncyR1B6bzFoMTBhdzJvSVI1a2E1T0VfMklyVEFuUGhLVDJRYml1Smxlc0UzUnFFZTEwdUJSUXIyNVlZN2RIbnQ1dUVqdTFITDdRMzZxOEZadm12ZA?oc=5",
+   "date": "Sat, 19 Dec 2026 20:04:00 GMT",
+   "vu_le": "2026-12-20T05:10:38.299727+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Brain-computer interfaces gain ground in Chinese hospitals - China.org.cn",
+   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNZXJxX284d2p5OEJxUlg3Nk9SME1MMWZ5ZW04aUlxQmpBQ2J4WnBnTlBtVFJMLTROR2tDaHdGdkF3bXYxUWlNWGhuOGhMeXFHRjhxRTZqQlJqQ3dJRUxMc3dKSlJTaEpMeWc?oc=5",
+   "date": "Sun, 20 Dec 2026 03:34:48 GMT",
+   "vu_le": "2026-12-20T05:10:38.299727+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "TCW Flexible Income ETF Q3 2026 Commentary - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0tuNmQwZmM3Z242UUFMbG10MTJUdVplMEg0M1hab0NYOHdoUTZEbUh6dzMxM2pjMTNfZTBCNlY4U3JSSU1zZF9xWTVKcnRWeXRsaExsVTlzV3VYc1J1N2Y2RlpOYk92ODlPbmxMT2FfNUFLdE8yQVoxMHBYRkc3a1FKdE0xS2pNR1J5UFJKcEpZeDU2LVkwbUJIMG0zam5NaVM5eGFyZk5fRlZa?oc=5",
+   "date": "Sat, 19 Dec 2026 07:05:00 GMT",
+   "vu_le": "2026-12-20T05:10:38.299727+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZlZmdXZVQUhHMnlOb01ucnhscEpNRHFXekZ3MFJpVXpVbFI5MTE0MnlackdPRkgtaGI5ZWh3cmJ6STdfdm8wSmdVTFg4TzM2ZDV1YmFiY053ZFRzQnkzbVU3MVFSX1JxOWk3WVpRMzNTWDFla3NtLXNESEtodW9LYW9aMlUwOHhGYlIwMVZZdk1IeWhUTTM3am02VXladHMzTWxrclFxN1dKMUhkSklNaGtLSjVqSXhpaHFzdDJrbFROMHEtWm81ZmRtLTdzeUZjbDA0akFzMnRtM2FuLV9Kdzd6VkxDVFBsYXB5VGFBdjFPSEtiUVZfWXE3STA2YmRFeFdTNA?oc=5",
+   "date": "Sat, 19 Dec 2026 16:00:45 GMT",
+   "vu_le": "2026-12-20T05:10:38.299727+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Q&A: Rep. Bill Huizenga on his legacy and the fight over chip tech - The Detroit News",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUEpHWHNOTU1BWm43VUJTLW53T1BadVFhVVdDYS00bm5ONlVhNDI0QlhVTG1HdjRDUFpCUzhNN3NyaEl0QkYweldWdDViaVBPeElFSXdYR2RvcmlmTXg1VmUySF9DeEJkYVB5dTlXVHpQWXBZbWo2bXZxRkZrZ2FqUWdfU0pCNXZlMUkwWjJmSEIxZm5XeXpMZlM2bmhMMHMwUnFjNzAxdEVQWXZIZHlVanBCMXRxTnlBNU9ua1VfWDhLbnNEZFE?oc=5",
+   "date": "Sun, 20 Dec 2026 05:03:00 GMT",
+   "vu_le": "2026-12-20T05:10:38.299727+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Great American Outdoors Group to acquire Sportsman’s Warehouse for USD3.05 per share - PropNewsTime",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVTRXaHlMeHQzdlhRbTZKNDQ4SXR6cUNXZTd6d1ZvZFhSRTVReV9tMDR2Z1RqWV83ZlFMVXJxWjQ3RzlWb1VvUW4ydW8yUm93cW1ZdkdTbHRESmtNSXEtV3hGdlBUWURqaHBsSUdGcVRiYUNRSVlFa1VKQWFkYUYxRS1jMzlTeEZhM2laYm94X1dHRTM0SW42ZWZTWHV3YkV6S0ljTjczbVBYX1JCUTlRSXlIZDlsZmNUb2pyVVBiNlZETFhfdUFqOW1LNzZnYVhaYXc?oc=5",
+   "date": "Sun, 20 Dec 2026 05:00:00 GMT",
+   "vu_le": "2026-12-20T05:10:38.299727+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Folio raises $250K public sale for tokenized US stocks in Vietnam - Dealroom",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLU0yb0xoZUJSME9PTVA1eXVRN3F5clhCMUxIZU91U1RzVnRWN08yUmtPd3JJV0xYT0hjSUM1TXBkSjhzdzlnT3lKNklaeXdLNFE3VGFCdnpiTzFVcEI5R1B1WU9PUnFfUElWem1yQTlMcXBVTm5NalJRNjRobHlXOE01S0ZrMFhXY3NacnJvNGh4ajQyVGk4OTVPSXFQaW8?oc=5",
+   "date": "Sat, 19 Dec 2026 14:23:21 GMT",
+   "vu_le": "2026-12-20T05:10:38.299727+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Goldman Sachs GQG Ptnrs Intl Opps Instl (GSIMX) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBSTlkZHNLS0JPOUI4RjZSZTkwY2RxeTZmQjU3U1VLZ19kX1ZheUVmUzV1dFBlM3d6TDNSeEtZXzlMdkI4ZHlkVnlPMU1kR3BiSFpB?oc=5",
+   "date": "Sat, 19 Dec 2026 12:37:58 GMT",
+   "vu_le": "2026-12-20T05:10:38.299727+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Earnings Calendar for: - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUNGSUt3YVBnOVV4S3FKa2dkS0kwcVlrU3d0Z3d1Rl9GMUotc0Z3UTdraGg2YnUtWWg3cF9qLW04REI2MWRlYjRBZVg0NzljcGU3dlpzTjNjMVRYUFNLZnhvcjVTRnhES05oelkxWXFnMUYwLVNoRWR6MS1RWlF0WjZIVTNrbHM5c3haN3pfQTlfZw?oc=5",
+   "date": "Sat, 19 Dec 2026 11:58:47 GMT",
+   "vu_le": "2026-12-20T05:10:38.299727+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 20, 2026 at 1am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOandYbm4tMklYeE5PRVVsU0dLM19oSkpyekVlT1c4RmFhWkRZN2VPak1lZEF0aGdtclpYRDJPSDJGcy1HV3l1TXRRbTJyV2NDZ1ZzSmNwRVhEOTVhLVNaQk1ZUXAtRndhUmN1dHNrNXFabEJlUzc1QjQ2MFVpcVAtQlliWkFlT3d6Q1p2UlBjS20ycnVvRzRTU1F0LTY0SzJKZ19uRi04NFBDZmlzdVE?oc=5",
+   "date": "Sun, 20 Dec 2026 05:03:03 GMT",
+   "vu_le": "2026-12-20T05:10:38.299727+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "A federal AI department that pre-approves every model would be dystopian, and a winner-take-all superintelligence monopoly would warrant government action, says David Sacks - Dealroom",
@@ -6489,83 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kRWRxaHRjbmwwbWY1UGE2MTFNQ1N5TWFaV0MxazBlaDVyVHo2M1B2Nnc1WjFPcEZBdHlQV2tEZDNMLWwtcVpPaG0xQ1J0d1dVdjZZbDUyaHFGRjV4MDVmRnNnZXdBc05EN0pNS2FOdjlRTEpp?oc=5",
    "date": "Fri, 18 Dec 2026 19:38:01 GMT",
    "vu_le": "2026-12-19T16:40:40.498023+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUDdmbmExRlJLZmxGcWJHay1XMExkS0N3MVQyNVA3QXg5ZTlJcUlxUEI4eHZpTjZjVXZQcjlTaU1RdnFuUTJZM1VIUms4NnVUY3g5R25aNkJNYzFCTmZISXNPMUZQcHoydzhiWHhYLWh2YVdpcHBHcDdXbmdQYmdhMU8wRjJEaW1QMFFSaEp6SWViM2l2SGUwQlNWQ1dQZGdtTE44enpDOGJOYmM?oc=5",
-   "date": "Fri, 18 Dec 2026 23:26:15 GMT",
-   "vu_le": "2026-12-19T16:40:40.498023+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sensex, Nifty tumble as PSU banks and IT stocks drag markets lower - DD India",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbDFqN1FPQUxvbWpTNXRqMDdqa212S2Q1NTlJQXRvdGxtMmxtdUY2Ympad0J4a1R4SlQ3OW94VDRObk5nYTlScklOQWQzSWxaRlZqcW1zY2hRSnVGcmVNQWxfX2xOZ3p1UndkZkQwc2ZlRGRpakVsMXMzenlEb3RmWC05Vk5FU2VoQ1ktaGR1bGRtM3BNclUyc2R2eGk?oc=5",
-   "date": "Sat, 19 Dec 2026 08:24:57 GMT",
-   "vu_le": "2026-12-19T16:40:40.498023+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Plastiblends India Ltd Falls 3.36%: Bearish Signals and Weak Growth Weigh on Stock - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMmNRSzZrUV90aVl1YUFJamZNWXljVDg0OWFoRGt0VTdkSGV4NmVvSFd2WHREY3FOSWRxQmpUak1NaEY5VEVMNHcyWWlTQ0c3M3QwcU5PQThLcjdJRjI0dXVMNDB3emdvUzdfUjROdHFhQzQ5Y0hpTDVvQWRvajFkay1PY0RRWWp6RF82a0l2eHo2UG50M1ZDOGZhTG1oS3BCYzM5SGNPWHZBMVN5Rk5OaVhpVGxfRW1CQWk1VmMxTGh4T2tCLVBaWjlIUF9ycFhfdkln?oc=5",
-   "date": "Sat, 19 Dec 2026 11:42:07 GMT",
-   "vu_le": "2026-12-19T16:40:40.498023+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top 4 Gaming Stocks to Buy in India for 2025 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fV3RWMlktSy1CYXhrNllianc3TDI4b2FMZWpzNk91OXpiRXNFQVRFMUpCUm1SUU9qQXFkYjdPakVhVkJZNmt4NFAzQXdTOHhURzVkRTlzNTBNWXBFZXVVMU9Td1h2aFd2LUt2WDhB?oc=5",
-   "date": "Sat, 19 Dec 2026 06:51:54 GMT",
-   "vu_le": "2026-12-19T16:40:40.498023+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "This Cryptocurrency Is the Most Likely to Turn $1,000 Into $1 Million - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaWxMRFFwV2swcThOWUR4TlgtNGgzZkJxVTEtYzhSVDk1ajIwNW9YQTI0akk2UlV0bncyaWhNZ3Q5V083azFPT0l5cHd6SWZMOEdyQTdGRnpNVG92M19ZbjNsaVp3Y0YtZkhkUGR6aV9qODJrUkJiOHdKYkZJM1M5c2w3R3pxVlAwNFZmVTFrM25SM0NRRHF5ZF9BWXJFYkU?oc=5",
-   "date": "Sat, 19 Dec 2026 11:20:02 GMT",
-   "vu_le": "2026-12-19T16:40:40.498023+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NRXZVMTVwOTVTU2FzcmRtWFVHLXdNc050V29CQTNPVTJKbkp2c2Y0NUN2OHJZLWhQeXJzNWFBSzVTaFNTalJHQlQyRjJmWEtIRVE?oc=5",
-   "date": "Sat, 19 Dec 2026 10:42:06 GMT",
-   "vu_le": "2026-12-19T16:30:39.220896+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Allemagne : la Bundesbank prévoit une nouvelle accélération de l'inflation en 2027 - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdmtsVGwwb0g4ckxnMVlnM3o5Y0pIRE9pWnZucUdKRmRrUTlwWV9selpiTDRmM1h1WVVWWTFxSkJoTWhWVTJqUFBwLXZxTnRUeGg4b2J1SkdMTG11ZGh1VVhlcUktd1pTVm55cjdRZmdCdkhJOGh5eHR5NUVwdGhwXzgxcTkxNVBZS0NObDltalRSOHpac2xQcTdYRy16WkkzZlBfeURoTFpSTGFjSWFyaUExa0tqMmswRkxrem8xN0hobzJMMy1uUERzaXdsMXFxcGFDZ3NWMXJLcWtl?oc=5",
-   "date": "Fri, 18 Dec 2026 17:26:00 GMT",
-   "vu_le": "2026-12-19T16:30:39.220896+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is Ouster (OUST) A Bargain After Strong Revenue Growth And Q4 Guidance? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMmJwS2RKSFlGbk5BQmhwazc3VHUzSGdvRkdybmQ0S1hWalAwTDZBWDdrQThvUWZEa3c4NjdoTUliLWlWcWFYUkI0RTUwbnNtTUZHa1BkMmhnWXUyd1EwWXBXSXFaMFpwM2dxNGJKdmhJS00zRFJrRTJzZUtPYnJZb0RBRHhEZ3NfR0R0TkJPVzdpNlVuZlAwR2R6SmpXbTRxYlktckF0dUg2Y2FPOGJycUtfT0ZEWHRydXVDStIBwgFBVV95cUxNY2VXNVJYelJrLVJIWmlGaVl4WEdyMUdLZDZaQTM1Z2dpamY4LXNYOVJMUGtxajQyRUpHVlFiWGVwMjkzbWlvc3lvaEJPal9YRHhRZVdaV2RKU2hPWkVJLUc0d2U1TWJhTTdIUmc0VUNVVlBERWVFb2c3d1ByVWgtRTFWRmQyUTg1TWlXbVFLdFdRbVhMMnJiY2swS3FaTDlGWk81UDY3aEVOVmU2bFVvWjFsUmw4dzRHQ0ZGbDd0TXc5QQ?oc=5",
-   "date": "Sat, 19 Dec 2026 16:11:58 GMT",
-   "vu_le": "2026-12-19T16:30:39.220896+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Defensive Stocks With Cash Rich Balance Sheets As Rates Stay Higher - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbFRGdFVoUG5lNFVKVzJVZ2llc1RySkpNRTl3amxCOERuY0c1b3BGNjZ1NGJSS1hLRTNNb3Y5bHhQN0RQcHU1c1NJZzRQTF9LSWduOHV4R3k0RU8zMUFJaktaM3FwN3ZJaUxHYmtpVTNKZkw1UndYWVlUTGdFazM1QlA5VGs4UWVDZEJ0Nk9TSE1FeS02LWhkYXdfR3JQSVFUM2VjWEhMNHhIVGFPZHNJeFFQVW5uOXM2YXZyNC1HNEswTnE2dUt5bE9BandlbHBHOWlpWNIB2gFBVV95cUxOSnJMVVEzSnUtU1RFMU9jVjktZEJETkNFS1Z1ZnExVjhwM1BZWjlENWZzOEJpUkhfS2xON0F1d2V5aE1ZYkZBbDZCWEpiaS1rSlFnRmFxa3p2YmMwN1R1bmlGWldWVEUyek4tM1J4X0ZMaVFQWmF3QzM3TEZjaTgyT2QwYUFqYnE0cWFQNVV2TGRUQ1NVNGp0ZWVhVjdLUm13aXBpME0wclVOczU2aVQtMjc2cnBDNmN1bmZTVXItcDh2LTBzMU0xbjRhbEpOQW5ud2RualBjNF9QZw?oc=5",
-   "date": "Sat, 19 Dec 2026 16:12:47 GMT",
-   "vu_le": "2026-12-19T16:30:39.220896+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Thailand Business News",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTjB5ZWtWQzRlemdQcFhuc2drSklPa3VxQk9RUzQwR19sb1dKQmFpbTlRczhsV1lLSHB5NDNKeUdHSWRYUExISHJPV0NxWktDSGFTLWFPd2c1bVJqSFZ3MUxTcGhtMmxqRmVHWnczamJabm9ubW14cFpZb2QwSjF4djFqczN5SVhOSkM1czJ6Wjhtd3FwVTgzVVhRZVhhbXkxaGtueGhxVG5udEhBemd5T3kxU0hmMGN2RzVSQXM4ME9MN0tsRFNCRk9tMWpUb1lRT3paYw?oc=5",
-   "date": "Sat, 19 Dec 2026 15:55:00 GMT",
-   "vu_le": "2026-12-19T16:20:37.775383+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Polestar appoints Arek Nowinski to board of directors - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM3VwZzZBcEFwVlNZZnROVWZlMFU5R2NQYzhyejhwU21IN1ZCaTRQYmFTaHVfa29xUUVZNUcyUzdMcUJkV0kweTZrRGd3dWNwbk9KMFdmeW5Ib3kxRDk4cWg5bE90NU42NGMwV2lnTVVodUdnR280Q2VNVmlhYWs4cG9jNHY5Q0lvUVNRWUNZSlV2QVBoZjZzcHI0ODJhWWJLdG5sVERZOA?oc=5",
-   "date": "Fri, 18 Dec 2026 22:29:15 GMT",
-   "vu_le": "2026-12-19T16:20:37.775383+00:00"
   }
  ],
  "erreurs": []
