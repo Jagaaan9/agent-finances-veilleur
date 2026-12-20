@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44129.94 EUR, jour 3.0 %, mois -23.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44108.89 EUR, jour -0.05 %, mois -21.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,17 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] S&P 500 Faces Valuation Risks as Investors Eye Year End Rally - BeritaJejaring.co.id
+- [Bourse de Paris et Europe] L’Europe finit en hausse, assimilant les dernières données de l’année - Journal Chrétien
+- [Bourse de Paris et Europe] La justice américaine valide l'accord collectif de Bayer sur le Round'up - Bourse Direct
+- [Bourse de Paris et Europe] Lecornu, deux budgets et après ? - Bourse Direct
+- [Bourse de Paris et Europe] Bourse 2026 : les gagnants, les déceptions et les leçons pour 2027 - Actualité Financiere.fr
+- [Banques centrales et taux] Est-ce le bon moment pour acheter du Bitcoin ? Matt Cole, PDG de Strive, répond oui - CoinMarketCap
+- [Banques centrales et taux] Les cours mondiaux de l'or ont baissé pour la deuxième semaine consécutive. - Vietnam.vn
+- [Banques centrales et taux] Dans quel état se trouveront les banques centrales à l'aube de 2027 ? - Vietnam.vn
+- [Chine et Asie] MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test - Yahoo Finance
+- [Pays émergents] Foreign investors shift focus to 'new India' in search of growth beyond AI - Business Standard
+- [Défense, énergie, matières premières] Dassault Aviation société anonyme (AM.PA) stock price, news, quote and history - Yahoo Finance UK
 - [Anthropic] Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts - The Globe and Mail
 - [Anthropic] Former employees say OpenAI and Anthropic prioritized winning over safety - KNKX
 - [Marchés mondiaux] Stocks rise for third day but Micron stalls chip rally - Moneycontrol.com
@@ -454,16 +465,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Sanofi, une source d'inspiration pour Novo Nordisk ? - Bourse Direct
 - [Bourse de Paris et Europe] Moody's abaisse à négative la perspective d'Alstom - Bourse Direct
 - [Intelligence artificielle] A surprisingly simple way to stop the AI race - Vox
-- [Petites valeurs en croissance] Is Cleveland Cliffs (CLF) Undervalued After A 43% Fall? - Simply Wall St
-- [Anthropic] How much is Dario Amodei worth now? About $36.8 billion after Anthropic's record close - Nacionale
-- [Bourse de Paris et Europe] Ce que 25 ans chez Euronext lui ont appris sur l'investissement : le Cash Story d'Anne Gaignard - Bourse Direct
-- [Bourse de Paris et Europe] Cette semaine à Wall Street : le Nasdaq bondit de 5,5%, Nvidia et les valeurs de l'IA rebondissent - Le Revenu
-- [Défense, énergie, matières premières] 3 Retail Stocks That Could Benefit From Higher For Longer Rates - Yahoo Finance
-- [Crypto] XRP price at Dec 19, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
-- [Bourse de Paris et Europe] EssilorLuxottica reste sous pression, les craintes sur le 4ème trimestre éclipsent Armani - Bourse Direct
-- [Intelligence artificielle] Nvidia Stock Search Surges As US Chip Policy Shifts Attention To AI Infrastructure - Simply Wall St
-- [Petites valeurs en croissance] Is UnitedHealth Group (UNH) Undervalued As Its PBM Overhaul And AI Cost Cuts Take Hold? - Simply Wall St
-- [Crypto] XRP price at Dec 19, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It - TIKR.com
-- [
+- [Petites valeurs en croissance] Is Cleveland Cliffs (CLF) Undervalued After A 43% 
