@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T09:50:56.531350+00:00",
+ "mis_a_jour": "2026-12-20T10:00:40.565692+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43596.2,
+   "prix": 43565.84,
    "devise": "EUR",
-   "jour_pct": -1.21,
-   "mois_pct": -22.83,
-   "volume": 36.79943179,
-   "volume_relatif": 0.17,
+   "jour_pct": -1.28,
+   "mois_pct": -22.88,
+   "volume": 36.85275322,
+   "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3519,6 +3505,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong businesses warned of AI automation risks as data leaks hit 7.5 million - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ydC1FNWZNV3JCcHZuRk5QeWJKM1BaTDRTeXB3ZUl6ZlpjcTV2NVpSeThtTUFRTFBhbmR5X1NGcnZBTk5ZMjJOdVFVOUU5T1ZkVkpEcE5WRjVNeVNFRzMxRFM4U0ZDVnphT01uTm9MZw?oc=5",
+   "date": "Sun, 20 Dec 2026 09:17:01 GMT",
+   "vu_le": "2026-12-20T10:00:40.565692+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Ownership concerns remains major hurdle for faster EV adoption: Honda - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS1JHTnhTcl9jZFFselJPeFNDNnotdG9PU0NkMXZpUGR2Z1c4WVp3ODNuTmtKSUN1OGxKUXh3bFhFdm1XdGtuVzlRZVFFa1FMTjNzbkhKdERwWElPRUNkT1VHd2tVUEZobVpOLThTMFZ1LWlCVjdRTS1BOVltZDdlRUEtQUFsdFdjQ181TEUyNUVydXpienpkT3RnTV9kbW95dnZ5S29qeXV6blAyZTN2blNqY0RQYkJUM0NVaktrZHhCU1VudGl3Y0tHcFV2b21RTWQw0gHYAUFVX3lxTE5xbXNuOXpJZ2k5Ti1LLUxvN1IxT2ZGRTFjMUhuRk4xVmp0UDIzMFhQZHI4RFdHUk5oeEtvWnYtSVdnbHVxbUwyQU1KVW1NbGNmQWw5TlRDcWRtRWdjS2FaVndpeHJIbWd2Wll3VDVlZXBpMTh3NjBOeVo5Um5GNmNDZERUTGRZMGN0SWlwMWRsMHJBSmhaV191SWk2eUJmZzNXTjdTR2trWkhVLWlRNk9KeVl0Q09fZGZZcFJteHExbk1pa1NmSW5feVZsTC1zUHM1blpsVG9wVg?oc=5",
+   "date": "Sun, 20 Dec 2026 09:43:43 GMT",
+   "vu_le": "2026-12-20T10:00:40.565692+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Stocks slide as huge Anthropic IPO unable to calm AI fears - AFP.com",
@@ -6551,20 +6565,6 @@
    "titre": "French telco trio sign binding deal to acquire SFR - Telco Titans",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQajV1TWthWC1qa2F6OF9Pc2I4ekJqZDBMWE15T0kzcUJxNlVsV2ZoWWtJSUd0Rl9zQ1F0YzI0UGxITm1HQ2lodXVuU0ZYSTRZdC1EQUdCU2pGTEthX3g4RGgzcFprRkoyYlR6MVRVNG9KWXZRZUJQbl9TSENsdUNXZDBBbm9IcG5oRDdJUDltd2tYNW9QVWJKdFNpcWVZT1hpcnQ3SkpVVQ?oc=5",
    "date": "Sat, 19 Dec 2026 12:47:26 GMT",
-   "vu_le": "2026-12-19T20:50:39.262321+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Bondada Raghavendra Rao Launches Open Offer for OTCO International at ₹20 Per Share | EquityBulls - Howl.link",
-   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzM3NjdWNGR2RhU2JMMmN6QVJiU2R5QjFQNTl5RnNMdUItUWVWUmVtNGRtM3BHLTRRQXZR?oc=5",
-   "date": "Sat, 19 Dec 2026 07:03:55 GMT",
-   "vu_le": "2026-12-19T20:50:39.262321+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Motherson to Acquire IMI and Akebono - Machine Maker",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MemZzZEdWdlVKNXI5OHNsdXpZeGV1Zm9qTXp2YzVBOURiUXIzNHVRV084NFhtZHQ3REI5U2JHVXY0UFpNemljRk9tV2tnX1NNS2w2OVdlQTRvNHA2cEVfSmFQRUdreEJzeTRDZ0NZYnJweDhwbGFYWEtB?oc=5",
-   "date": "Sat, 19 Dec 2026 06:59:47 GMT",
    "vu_le": "2026-12-19T20:50:39.262321+00:00"
   }
  ],
