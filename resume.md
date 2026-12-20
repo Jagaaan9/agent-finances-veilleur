@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43680.82 EUR, jour -1.02 %, mois -22.68 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43596.2 EUR, jour -1.21 %, mois -22.83 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,8 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Stocks slide as huge Anthropic IPO unable to calm AI fears - AFP.com
+- [Intelligence artificielle] Top AI stocks of 2026: Up to 111% returns; Micron to Intel - 5 chip stocks that outperformed in 2026 | List - Livemint
 - [Marchés mondiaux] Stocktwits - Stock Market Live Quotes, Social Community Discussions, News, Stock Rankings & Earnings - Stocktwits
 - [Défense, énergie, matières premières] 3 Dividend Stocks With Government Backed Cash Flow Investors May Want Now - Yahoo Finance
 - [Crypto] Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Motley Fool
@@ -455,6 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Buffett’s ‘be greedy’ advice resonates as markets correct - InvestorDaily
 - [Anthropic] Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch
 - [Anthropic] A four-week hunger strike in San Francisco, over AI safety standards, comes to an end - The Guardian
-- [Marchés mondiaux] Wall Street eyes US inflation data, hopes for a year-end Santa rally - Business Standard
-- [Intelligence artificielle] U.S. Sanctions Korean Semiconductor Distributors Over AI Chip Circumvention - 조선일보
-- [Intelligence artificielle] ‘We’re Super Bullish’: Elon Musk’s S
+- [Marchés mondiaux] Wall Street eyes US inflation data, h

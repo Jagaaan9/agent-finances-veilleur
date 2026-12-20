@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T09:40:42.085221+00:00",
+ "mis_a_jour": "2026-12-20T09:50:56.531350+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43680.82,
+   "prix": 43596.2,
    "devise": "EUR",
-   "jour_pct": -1.02,
-   "mois_pct": -22.68,
-   "volume": 36.54357935,
+   "jour_pct": -1.21,
+   "mois_pct": -22.83,
+   "volume": 36.79943179,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,20 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Stocks slide as huge Anthropic IPO unable to calm AI fears - AFP.com",
+   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCR2FiTDBFUWRFT2stU3BxWGJVaFUxYzQtVEllc2VsaVdzSC1kZEFPZ1NpSzdSVjdVMHB4OUtBZWM2T0ozdXhVVFAwOA?oc=5",
+   "date": "Sun, 20 Dec 2026 06:27:48 GMT",
+   "vu_le": "2026-12-20T09:50:56.531350+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Top AI stocks of 2026: Up to 111% returns; Micron to Intel - 5 chip stocks that outperformed in 2026 | List - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQMTkxVGM3bE8yVWtEbFV0ODJmSnpoMWs3S2MwTmZuNEowcS00aV96cHNSU0FpLVNZSjlkaDVjZTZHMUd6S2lyWnNHb0hqcXNLTTRwclphMWU2N2IxeUs0bnR1bzR3aGw1X1dhMWIwcEg2UU5EbUpPTE5qTnJOVzFSSlNHLTk1Z0luVW90QlVVOGlSVkJZa0VnNzZPNlhPRUMxUFlYc2xzV2pzRkEydGliVU9JTkRMY2lzdkl4bkhScG5EUXVPcjFiWnVRTDNXNGtucERHLTByRlVIVkRZNXRCMUJzTzZQb3lZZmtJQjN4a3hJYVNXRGwwTDIxcWo5bHMzUGxPdlNycDRoaW1FQTY40gGUAkFVX3lxTE5SNTNsUUlycFBHdzZXQUVnM0R2bUthWkJfbFVFZGVjNnNXUTNaMmFCdzN2TGl1TG1LVEVJRVJfOThhQzZ1X2ZDNWI0cWQ2RWZ3b2xLMXMxZ2d1VDNGdkNFU3N6eUNSbnh3LXdTMWIzemU1T1ZydXhwcmtFS3ZGMWtjZV9IbjVGVzhpd0JvSC1qTmVpaHpQNGltZlFsQ1U2cDgyMm1tTEFjM200THVHWDZZRExNblRtNlU2eUg4SUFfZ29SYlJDWmJZODZFX1JjRjJnSE9ZQ1kybV9LNjA3N0RWbVMyMFNfNU5jSEMwcDdORFdaeEJyLV9vanRrdmtrcnp3aFlDSURDajY5ODhNTUNZVGpOVA?oc=5",
+   "date": "Sun, 20 Dec 2026 09:30:52 GMT",
+   "vu_le": "2026-12-20T09:50:56.531350+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Stocktwits - Stock Market Live Quotes, Social Community Discussions, News, Stock Rankings & Earnings - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CbWhDSkpSUGlnTUNHUHlsQmt4YkQ5TDVCRFNEX0t3dThqQzNOdEw4aVA4SE5mb01lXzZN?oc=5",
@@ -6551,20 +6565,6 @@
    "titre": "Motherson to Acquire IMI and Akebono - Machine Maker",
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MemZzZEdWdlVKNXI5OHNsdXpZeGV1Zm9qTXp2YzVBOURiUXIzNHVRV084NFhtZHQ3REI5U2JHVXY0UFpNemljRk9tV2tnX1NNS2w2OVdlQTRvNHA2cEVfSmFQRUdreEJzeTRDZ0NZYnJweDhwbGFYWEtB?oc=5",
    "date": "Sat, 19 Dec 2026 06:59:47 GMT",
-   "vu_le": "2026-12-19T20:50:39.262321+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Niks Technology Discloses SAST Deal for 25.73 Lakh Shares - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVmlJLTBEOFlKckRqRFRnUWVpUk5reFN4MUVHcVp5ZE5xYW0zS0s1dE12bUllVV9OU0Zpc1RpQW1DYW9DdlI4U2NFMGdkLXduc2wzNmxDcUhSMV9POEEzUjRaOEVubXVFZFZkOW1oMHZTTVN4cVZtbjFzM3JqS0d3cTdibkpQSW1IektBQ3N0SnREZGZP?oc=5",
-   "date": "Sat, 19 Dec 2026 09:42:56 GMT",
-   "vu_le": "2026-12-19T20:50:39.262321+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Sysco Holdings (WBAG:SYY) - Stock Analysis - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3dsclNodTlSRGtuSmhBaEVjcHRtSS1IYlpEZjhPbWswcUZiOXVuTjhmWUZkR3BZTHhSN0hJM01ncmxNM1R2Z194ZW5JSGdkZ1dpTGV3SHZELVkyZ1pDSXJ1RGVJS045aU1oVVhubDh1ZUQ0WnRCVEVhWl9SS25SQ1RpN29rOEE?oc=5",
-   "date": "Sat, 19 Dec 2026 10:02:16 GMT",
    "vu_le": "2026-12-19T20:50:39.262321+00:00"
   }
  ],
