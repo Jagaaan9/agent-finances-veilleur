@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43272.05 EUR, jour -1.95 %, mois -23.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43300.22 EUR, jour -1.88 %, mois -23.35 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,13 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] This Week’s Stock Market Rally May Not Last For Very Long - Seeking Alpha
+- [Marchés mondiaux] Wall Street stocks rally rolls on - New Age BD
+- [Banques centrales et taux] Lagarde presse les législateurs d’adopter le texte sur l’euro numérique, alors que la BCE prépare un pilote pour 2027 - CoinMarketCap
+- [Banques centrales et taux] « Une guerre multidimensionnelle » : Cuba s'enfonce dans la crise sous la pression américaine - Les Echos
+- [Crypto] XRP price at Dec 20, 2026 at 11am EST Crypto Prediction Market - Robinhood
+- [Crypto] Saylor Hints at Another Strategy Bitcoin Buy Before Christmas After Two 500 BTC Purchases - PrimeXBT
+- [Crypto] SOL price on Dec 20, 2026 at 11am EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Senate Passes Bill to Tighten AI Chip Exports to China - The Defiant
 - [Pays émergents] Matin Spinning shares surge 224% in 58 days, company denies undisclosed information - The Business Standard
 - [Crypto] Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms - The Block
@@ -456,11 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] 1 moonshot stock to consider buying in 2027 - Yahoo Finance UK
 - [Banques centrales et taux] Royal Unibrew résiste à l'inflation et convainc le marché - Bourse Direct
 - [Défense, énergie, matières premières] U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal - Investing.com
-- [Crypto] Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - Nasdaq
-- [Crypto] Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - TradingView
-- [Banques centrales et taux] Taux entre 4 % et 4,50 % en 2027 : info ou intox - Pretto
-- [Intelligence artificielle] ByteDance Is Saving Its Best AI Chips for Language Models. Seedance Doesn't Need Them. - Vocal
-- [Rachats et fusions] Reservoir Media to Go Private in $1.2 Billion Deal - TechnoSports Media Group
-- [Résultats d'entreprises] UnitedHealth Beats Q1 2026 and Raises Guidance - Is UNH Stock a Buy After Jumping 8%? - TradingKey
-- [Petites valeurs en croissance] UPS (UPS) Stock Could Be 47% Undervalued Despite Freighter Order - Simply Wall St
-- [Petites valeurs en croissance] Coi
+- [Crypto] Got $50

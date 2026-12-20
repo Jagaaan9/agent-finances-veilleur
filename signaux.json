@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T15:00:40.423733+00:00",
+ "mis_a_jour": "2026-12-20T15:10:45.636717+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43272.05,
+   "prix": 43300.22,
    "devise": "EUR",
-   "jour_pct": -1.95,
-   "mois_pct": -23.4,
-   "volume": 90.02869135,
+   "jour_pct": -1.88,
+   "mois_pct": -23.35,
+   "volume": 90.73051737,
    "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3519,6 +3505,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "This Week’s Stock Market Rally May Not Last For Very Long - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTjY4YWpzalFIRHhLaUxYVXhJNkJDTWtWQi1taVhMd19qcVhoVEFlNnh4aVQ1MF9rb0hHYVNiQjdNQWtmSU5vb0F3TS1CMHhsQVZPWWVKVDgya05FQWxVY0RUVUdKTDVLeWtSVUNXUUE5aThhX2lpX2ZBWGhnQnRIcEhNc1QwcHV5cEd1b2llUENoWUoxZXUxWm9CUFI?oc=5",
+   "date": "Sun, 20 Dec 2026 15:00:00 GMT",
+   "vu_le": "2026-12-20T15:10:45.636717+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street stocks rally rolls on - New Age BD",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHZCOC0xMjM0NlBtNDI1LUxCQVRBTlNoTnFsMnZ3YU5lMl9GeGNtVmxYV3A4WjgxbDNTcDdEb2pvMzl1LWc3NDBHbXpwcXlnZ3dDZkZ3cVozZG1wVkJBbS0yUThwMjM4WkRQa2g4SktyUnhWc1FSRmZiVlVGb3lvUUx1aw?oc=5",
+   "date": "Sat, 19 Dec 2026 18:00:00 GMT",
+   "vu_le": "2026-12-20T15:10:45.636717+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Lagarde presse les législateurs d’adopter le texte sur l’euro numérique, alors que la BCE prépare un pilote pour 2027 - CoinMarketCap",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZW9zWEhJV2VzTUpoTUthMzBOZzRfY3FhMWdPeGxDeGI0ZkRsWjRndjNNOGNIVFk1YUFBV2l6ODFobjVOYjRxbVlwVjJNTE11dVFIbUJJZmpBNFl3ZlBRNHNXVllIbFdXbVI4RUw2MEoxREZNZWE4VElPMVV2YmlHbGZoa0Z0Y0xPNnpFYlhR?oc=5",
+   "date": "Sun, 20 Dec 2026 15:00:00 GMT",
+   "vu_le": "2026-12-20T15:10:45.636717+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "« Une guerre multidimensionnelle » : Cuba s'enfonce dans la crise sous la pression américaine - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcG5IVU5KQVhRaGhDcFc3M01SNW1KN0J2RWNiYXdyaHgwQ0N4U0VxY1Y0dFEtRm9qOHU0dS11NDB0bjR3Mk96T0ZJSE54TGVzWndTLVdOMzZzNDZkOV9QZVZaRVRpSVJUSHV2OFpLb1B1cTh0d1FRZ1BpWGd6STMyR1BHSnlqdjRKOG1jTGxCNGY1cEw4UFhGcDZCYXhOS1Q5ZkIxR1N1bmZWSFZuaWhpZmtfYjJtd3d5NXphVThRdnFGYUVTZ1cxLS11WWxTVHc?oc=5",
+   "date": "Sun, 20 Dec 2026 14:57:43 GMT",
+   "vu_le": "2026-12-20T15:10:45.636717+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 20, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVHNveWNtM3hDcEQ3RWJqTzRzRUx3N0dQT2IxRnZtdjlzQ2Vpa01Pb3BtYThUdHlwMjhwUFRHbXU2Mkg1aDVfd2pCZ255aTRMdjVhRThZNld1NzNDOElGMndQa3hDOUVlUHl1SWNlN05WSWxVckF6SDJRcEgzVUlxd3FIMk5vRDhGWjVDMkk4aTdoWlRubEZDRG85RExDSFkxMmJvWEc1X2I4WXdzci1B?oc=5",
+   "date": "Sun, 20 Dec 2026 15:07:38 GMT",
+   "vu_le": "2026-12-20T15:10:45.636717+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Saylor Hints at Another Strategy Bitcoin Buy Before Christmas After Two 500 BTC Purchases - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlllNGxCTnFlTWFQbzRzNWxUdm9pemQ3T3J6NGgxVVdLSFp4VVNoTE1NT0FYQ3FTZzVwYmJrSTFmQ0hUck5uRWMzVXNiSFJlWXBwM1BSSEd2eFFzdlo3UVJqemQ2Y2tia0xrVTBYZFQzaFFhaDJsbzVfMnkzbFZpeU1wOFVaRVJOOEpySEc1cE5BdHYyZ3VnUWxyVlRoN25mcHV6MjNqU3hldw?oc=5",
+   "date": "Sun, 20 Dec 2026 15:01:50 GMT",
+   "vu_le": "2026-12-20T15:10:45.636717+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 20, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEw2T2dvb0pNWjJPZ3U5ZGxjNndRSFQtOC1jUDVNT2pNSXJsbi1yMXZ3MFo2NnpOX3MxeEQyVnJ5QTBrbGxBbW43RjVibDNTWjBPbUprTUc5UHFYNWNNRnd4eHhvbkM4aFlMM0Q4dUljblpZRlpraGs4NXBfUG9MZ3BBMDRMemZKZDdjUlBoTkd0Z0xOUVcxRU51eDRKQzliYXhhb21UM3ZLRnNTbnhF?oc=5",
+   "date": "Sun, 20 Dec 2026 15:07:37 GMT",
+   "vu_le": "2026-12-20T15:10:45.636717+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Senate Passes Bill to Tighten AI Chip Exports to China - The Defiant",
@@ -6517,56 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JWXgwQm1pNUZlZVNRYjdJVEl6ckZiVEtnaWtpZmo4bUt6X1VhRUlWOWk4SWpDeGZBWlY1U0ZpSmtQa1hUYTFENGdVV3hNUjBJY3dkaUdCTDltQWpjU0M1QXJvM1pBdFE?oc=5",
    "date": "Sat, 19 Dec 2026 20:32:57 GMT",
    "vu_le": "2026-12-20T01:10:38.330562+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Bitcoin : Le dollar est au plus haut depuis 21 mois, le BTC en paie le prix - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XdWFzNmE2Rm9mOUJzRWxwYktKelQyQnE2X3pOcDZ2d3lENlNHQm5uczlGZDlfMEc2NVpMSDBNRkY0cUF4eWRqUTNfOF8tRDJid2hHQWd1Y21aLXgzaFNnbnJMSU9WcmJMTS1nOQ?oc=5",
-   "date": "Sat, 19 Dec 2026 15:00:00 GMT",
-   "vu_le": "2026-12-20T01:10:38.330562+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Immobilier 2027 : les notaires très pessimistes - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQbFVWV083dE5TSUZremJSLXRfM0hXd3NKRVBnLUhmQ3p2ZTd0aWZ6RmdCZkwtSlB4QU53UjlZaTduR05IQUR6OVduMDN1MjB3Z0pTeGt0c01jbkY3bGlPTDZoaVFwVEQtN1ctSkY0OUl1aUxPdDNSMUhURWVxaF9faTRuTExHaW5XSHE1MHJ4M2NEM2NTSUJrWGlsQkFwMmd1ZXNrOWVVZHRHMThNRlYya1E5VEU3WmlfMXQ3YjFBaXkwY21hemIxVU1lOTZXcGNtRWRIaGYwVUtxdlU?oc=5",
-   "date": "Sat, 19 Dec 2026 08:00:00 GMT",
-   "vu_le": "2026-12-20T01:10:38.330562+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVjFiUUM5YXhnaEt6NG1oOGV3UVkwamlXQ2hqRWpNYW5URl9MaHRWZk9TR1JVZXVlWFlRVDdTRFZnZVFfUHZoLUgtbk9OT29yODc1SzZ5TG1mZjg4eEV1SUJvS05wNEV3SnFWWjBrZm9qUXBkRHpqbE14UjBkNkhTUVI1VGlGMzNtajQyUXY1djIxVk11QnIxbE9fdw?oc=5",
-   "date": "Sat, 19 Dec 2026 19:30:05 GMT",
-   "vu_le": "2026-12-20T01:10:38.330562+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Oil Prices Get Headlines - Oilfield Services Get Spending - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMVVYVl9aQXhSUEF1MGRGRFZzRDRSZGVJMzFmV1ZVaGhXZEtCUTJCZU45bzlkbUtIeWdpUG5YTW8wV1dKRmF4a2JyVjVSLU43VTEzT1hfdlB2RGlac0Y5ekpzb0czdG9fQnlrVjNLMl84M09wbGRWSDUyRUtrNVg5SXZpeUtCRjJHZWNmNVh6Z2R2Y0FDaGVqRE5jQTQ?oc=5",
-   "date": "Sat, 19 Dec 2026 11:15:00 GMT",
-   "vu_le": "2026-12-20T01:10:38.330562+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "MoS Jitin Prasada holds discussions with Morocco on expanding trade, fintech ties and FIFA World Cup 2030 projects - www.indiagazette.com",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZ1NOTmFOYU5VcjdoN3VmNjU0YXpFYnBrdlZXOG04U3U1cmo1aEF6c3JueXFoMldLNVBHSVlEVjUtVWh1NmZsZXFDOWg3UFVFVVh5MnVlWnZQM2s2UnRiY3h1YUxWbTBrV3R4Ty1XN3pncU9ZYmo0SHUyUGV1dHVaamw3SFlWbERpc2txT2V1MXBCQW5XTlRzM1hEM3V5SWFrSU5vU1RscWxreGdaU0M5WG94ODYtRlh2OW00WUJscVNQVUV6c2s1QnZmZzgydnB6LVBrazRCWjlqUjNtcUNDRjlFV2U0TUFVcG54ZTlB?oc=5",
-   "date": "Sat, 19 Dec 2026 07:11:00 GMT",
-   "vu_le": "2026-12-20T01:10:38.330562+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMDNOSVZEbFUtRzJJYm5iYk9sRXk2TVpSaGpYVkZvLVFBMWpLc01aaWREZ1o5ajRtcVJRWUdnZExkQnkwZkp2ZlM0RjQ0LVVoNm9qVWNfclRPdzRWS3k5U1ZRd2pqUUJRS0tSTTdLMEZWbzFZRmt2MU1GWnJtc2xhdzd5alNLRW5UbDhoM2t4aVpPcEhBVE1uX0U1dGJGR0QtWGFya05WNXF2OFd5OVE?oc=5",
-   "date": "Sun, 20 Dec 2026 01:04:42 GMT",
-   "vu_le": "2026-12-20T01:10:38.330562+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 19, 2026 at 9pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZEdnRFhETndldk44RDh4NURFYkxlNE1xdUJkUmUyNzQtZ1Z2V1ZSeGJqN3g4MXMwTXpmNU9TMklUQmJsdU5mNFpKeThQdk9ZUHRSRklmcmptSHVtTTl5dVdzSE5NaVdFQncyOTNFcnJDUF9QWHBxQ1NHTUExclhBSmdRUG5qSElBZG5QSnlpb19HQ2tRQkxXMThGUEVGTV9pZ1FGRGw4ODljcWl4OFFF?oc=5",
-   "date": "Sun, 20 Dec 2026 01:04:41 GMT",
-   "vu_le": "2026-12-20T01:10:38.330562+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
+ ]
 }
