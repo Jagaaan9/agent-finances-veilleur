@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43576.44 EUR, jour -1.26 %, mois -22.86 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43543.37 EUR, jour -1.33 %, mois -22.92 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,15 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally - 24/7 Wall St.
+- [Marchés mondiaux] NVDA Stock Slides To Fresh 7-Month Low: Microsoft Briefly Overtakes Nvidia’s Market Value - Stocktwits
+- [Chine et Asie] Anthony Neoh Warns: AI "Black Box" Hard to Control, 2027 Could Be Key Watershed for Financial Regulation - BigGo Finance
+- [Petites valeurs en croissance] Forgent Power Solutions (FPS) Stock Could Be Pricey On Earnings Support - Simply Wall St
+- [Pays émergents] Mutual Fund Growth Nearly Halves To 11%, Gold Funds Draw Rs 58,500 Crore: How India Invested In 2026 - NDTV Profit
+- [Pays émergents] Emerging markets fuel demand for flexible private aviation services - Businessamlive
+- [Défense, énergie, matières premières] Planet Labs Stock What The Record Defense Contract Means - Simply Wall St
+- [Défense, énergie, matières premières] Kratos Is Down 75% From Its January High. Is It Time to Sell, or Load Up? - Yahoo Finance
+- [Crypto] Prediction: What Will Bitcoin Be Worth in 2027 After Wall Street’s Target Cuts? - 24/7 Wall St.
 - [Banques centrales et taux] Zone euro : La BCE relève encore ses taux face à l’inflation, au risque de freiner la croissance - lecourrier-dalgerie.com
 - [Intelligence artificielle] Second Google engineer resigns over AI safety - Taipei Times
 - [Intelligence artificielle] Key tech staff face China travel curbs - Taipei Times
@@ -453,14 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Portzamparc reste à l'achat sur NRJ Group malgré un trimestre décevant - Bourse Direct
 - [Banques centrales et taux] Elon Musk promet de nouvelles actions SpaceX aux enfants américains - Le Revenu
 - [Chine et Asie] Gemstones losing lustre in China as investment assets, but gold still shines - South China Morning Post
-- [Intelligence artificielle] Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy - The Motley Fool
-- [Pays émergents] Meta's AI Business Is Taking Shape. I'm Still Waiting For A Better Price - Seeking Alpha
-- [Défense, énergie, matières premières] Top defense stock to buy: 120% up in 2026! MOFSL sees further upside in this aerospace share | Check target, rationale - Livemint
-- [Défense, énergie, matières premières] META_TITLE_QUOTE - Yahoo Finance
-- [Crypto] XRP price at Dec 20, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Dec 20, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin Slips Below $47,000 as OpenAI Research Renews Security Concerns and ETFs See Outflows - PrimeXBT
-- [Bourse de Paris et Europe] Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans "renverser la table" - Bourse Direct
-- [Chine et Asie] China extends national anthem 'disrespect' law to Hong Kong - Yeni Safak English
-- [Résultats d'entreprises] Take-Two Stock Prediction: Can GTA 6 Push TTWO Above $250 Again? - TradingKey
-- [Intelligence artificielle] Micron's AI trip down memory lane sees its chips sell out for 20
+- [Intelligence artificielle] Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy - The Motle
