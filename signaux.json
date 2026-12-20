@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T23:30:41.934329+00:00",
+ "mis_a_jour": "2026-12-20T23:40:39.573619+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3668.655,
+   "prix": 3668,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 1.18,
+   "jour_pct": 0.28,
+   "mois_pct": 1.17,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 90.6,
+   "prix": 90.57,
    "devise": "USD",
-   "jour_pct": 0.01,
-   "mois_pct": -1.93,
+   "jour_pct": -0.02,
+   "mois_pct": -1.96,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06738,
+   "prix": 1.06758,
    "devise": "USD",
-   "jour_pct": 0.08,
-   "mois_pct": -2.67,
-   "volume": 2405,
+   "jour_pct": 0.1,
+   "mois_pct": -2.65,
+   "volume": 2836,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43417.34,
+   "prix": 43322.72,
    "devise": "EUR",
-   "jour_pct": -1.62,
-   "mois_pct": -23.14,
-   "volume": 139.56593537,
-   "volume_relatif": 0.66,
+   "jour_pct": -1.83,
+   "mois_pct": -23.31,
+   "volume": 139.91128902,
+   "volume_relatif": 0.67,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,14 +3497,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3525,14 +3525,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic limitera Claude pour le préentraînement d'IA - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaTVWaHlCZktTTm5VSmVRdHJteGpSVmJMa1FFWFRFU1RjUURXYlFmSS1vYm5Uem8xeVJwZWpBUnBkU2tsZFlaNGZZNC0zSjRsNGhKdXpEZ3N5cmprbDRVNnRJSUZ3V1NZZFZJdFV1cUk5Nnpwd2YwdTczOUQ3Z01LTUM5NzIwQ3lrQXNpQ1d3?oc=5",
+   "date": "Sun, 20 Dec 2026 19:09:18 GMT",
+   "vu_le": "2026-12-20T23:40:39.573619+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock Futures Rise After Wall Street Records Weekly Gains - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQeHJiaWd2dHIxcmFIdUZOSWlvaFl3RldVSFliWGdUdlY0NWJnOGViWGRhUkFuVFdDSjgwRXpwN1FDSGh4ZWlxS2NvbnFZUnNtdTlzeVpjU2g3Mk5yZ3NWMGFsMF9jbWowSG5pa3dn?oc=5",
+   "date": "Sun, 20 Dec 2026 23:29:00 GMT",
+   "vu_le": "2026-12-20T23:40:39.573619+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Australian Dollar edges higher above 0.6450 despite Fed hawkish rhetoric, RBA minutes looms - tmgm.com",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTTJHeDVwN1pQbEN5OVB1M0ZKUVJpY3p4Z05NQ2czbnBvMnNvTm0wS0d1b1RfbjJJVHBnaVV0NndpUF82YXFiVlFZS0RzUHI0UHIxaE1FX3VqaVBiWFVzNlZWT0toaC0zaW84UzhrYW1TUmxzUG9MeEdydTRQVS1RTWZnRnRJRFUwMmlYMW1UQUtXRUJ5OVZCZ19tbWJpNU9tUk5lSkM3aVdCU1c3eFN0TFRaek9QdXR2R1FwWUgycmR4UU1VQllZa2lKRXZaOFJJazZYTFRVX1pJd2NhSkJHQmpydVE5MDFxYnBN?oc=5",
+   "date": "Sun, 20 Dec 2026 23:30:39 GMT",
+   "vu_le": "2026-12-20T23:40:39.573619+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "[Good Morning Stock Market] KOSPI's Santa Rally Faces a Test... Will Foreign Investors Return After 11 Days of Net Selling? - 아시아경제",
@@ -6545,30 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXJ6YlVGZ29nQU5wMHJNaW1CdW5lNUtkUGI2d2JGMjRRckoxVU5YSG11M0QtQ2VnbFFodU56LW1abGZlQnZQTUpsQVZsUXU3cnFnel9XZGxZQzA0NkxjbkhSTHAzUy1fSzhRQTZ6dUdIcmdWa2dONi1kOVlhdzNLUHBRekR3ai1DT2ZqUjZBNFRydWpxQTVVNzl3Sk53NnZYZXBVdGN3MDZjSjk1Rm5WOGJSU1BSNFdnSU1NMENKWG0?oc=5",
    "date": "Sun, 20 Dec 2026 10:36:04 GMT",
    "vu_le": "2026-12-20T10:40:40.053564+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMlE4SlBhZTRlS3pnYlhjWlhRLWNSZ1Rudm9DaXptNkN1ajJfYkRUN1ZEX0tINEFMS2g4SHhHQnFYek8zWndkN29WR19TRmNIUFJ3RHhibVZaYjhJNkM2YzJmWmNyenlNRVg4RXNPQ1gwMVFjMFZaVTFUeTFCQmNnNHdwSEdvOU90VnpEVXlYbm54X2J2ZGRkU0NZTVV0cndXZDlCU3NPZi1iUnJwRzJTMGs2V2t5Tmk2Y2Vid2tkNTh0bklJVTRGSFhXX2NFSnBpcVBLODhkSVY?oc=5",
-   "date": "Sun, 20 Dec 2026 10:20:32 GMT",
-   "vu_le": "2026-12-20T10:40:40.053564+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "1 moonshot stock to consider buying in 2027 - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdENjcmF1QUJSU0xkQ3VDdHlKVXlMSDJqYjJhTjlLQ2hLUldKcVBlVU9mME9Pa3JTclRfdENpOUd0UUhURWwydm14X1dlNHB2LUtzYnpXSmdNUHNEM0dqZklLS1hsUmtCV0xHenVuWm5ZbURhOWR3NFAxcE1sTkJ5THA0ck1YZWw1?oc=5",
-   "date": "Sun, 20 Dec 2026 10:01:42 GMT",
-   "vu_le": "2026-12-20T10:30:41.323038+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Royal Unibrew résiste à l'inflation et convainc le marché - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSkxDeTh1WGtFMWZFVGowaTRveDVSemF5N0JoVlQ2Tm5KQXZyMTdBN1NqRURzcVh0dXNXUmt1MFBJaU5HRlNKRzJUblJVcmFIWllaelNBQXVWazNneVpVWEJoZTh0WGI5dWJRdHB5NmFrZUtDSFN0NnZEXzJzSEFYeWxoSGZXXzQ5QTlKeGsxNlJ4UW1CcklVZUpQZl9yRWxaZjJfNXdmYWZ2eS1WNUxCY0tCQW4wQ2FGaHE4eXVSVzV2SWx2dmM1MzJ3Sl9tRUFlcHM5cURGdTczdE5DRm8yajFaU25FcXQ2RXFfTmV5OF9qX1FNNUI0OFNFeVBBT0xicFpxeTNTT2Z0cEozZnNsM2MtR29hRWgwR2JEcmJGNW9JaUlXbC0yMjNacFVDSmpjbkI4MktVQTc3b00?oc=5",
-   "date": "Sun, 20 Dec 2026 09:22:00 GMT",
-   "vu_le": "2026-12-20T10:30:41.323038+00:00"
   }
  ],
- "erreurs": [
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
