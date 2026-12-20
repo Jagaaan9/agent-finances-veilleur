@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T11:50:39.793020+00:00",
+ "mis_a_jour": "2026-12-20T12:00:46.768772+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43622.42,
+   "prix": 43616.45,
    "devise": "EUR",
-   "jour_pct": -1.15,
-   "mois_pct": -22.78,
-   "volume": 47.0066138,
-   "volume_relatif": 0.22,
+   "jour_pct": -1.17,
+   "mois_pct": -22.79,
+   "volume": 47.37956539,
+   "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans \"renverser la table\" - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOYy1KRm13RzFILWlqb1VRWUlZTi1PWkFKbkpqMnlOMi1mcFNyeS1qQjE0N3NzVVhrcXRIa0plal9VZjMyNWl3UmVZSHluRGRBSV9fR3c0eDY3ckxQRDZnR3oxdXRtMGsyM0ZneVZ0RUp6MmpYdjZ6dmZiVG40U3ZqWWVBUGQza2laT2FIbm5ONVN0aW14WEo3Tk43RVB3MHhwYUpNZWhiMDdyemdYTERJM1JsZEhGWWlDQS05RFlldE5YaUVuejBjN29JZS1BVXRwNjFHXzhjLVBqcmxpMEtZeVNaV2lZN2xWVks4Zm5MN29lYnU2R1JIUTNBX0pJV3pwUHEyek9WUnlsZ2VsZy1kczJqWm9JVEk?oc=5",
+   "date": "Sat, 19 Dec 2026 20:04:00 GMT",
+   "vu_le": "2026-12-20T12:00:46.768772+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China extends national anthem 'disrespect' law to Hong Kong - Yeni Safak English",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUpZU2dsYjZvTExVc1NyNjdQRDB0bHU5czNwelRXTjhUZUxyY2NlNzVNbHVrd2llNTlBcTcxSk45U1kxYjhUWEQ1elZpaUU5WFFNQjUwTDdNMnBfRnppVmw1a1IxX1A1OEluVlcxOUdKdjVYUmtVMDdZQXdyYWxPUzQwb3BrRDR4U0ltcWdIVUlieklvQzFSWE9lelY?oc=5",
+   "date": "Sun, 20 Dec 2026 02:56:54 GMT",
+   "vu_le": "2026-12-20T12:00:46.768772+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Take-Two Stock Prediction: Can GTA 6 Push TTWO Above $250 Again? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMjdQQVlhSDFpeHlCdjJvUXhYaklxeW5ISVhVbGdtZ1drZnJUcEJFQ3RHWWt6bkd1V25GMnY3T1FYNDBPMTlleVJac0FvTHd1TTNaeENkeVZ1elhDbzBwa2gwRWMwRUxJUnVDZFBtYTNuYkNBT0tuck1SQlVBc0RpT292TEpicUF6dDJmOWp2azRNaHlvaFFYR1h5VXhYdkd0WHhoLWllMTJTRkpYUGk1aWZ2UEU5SUhXcGR5aWFHc0diRE1WTndtQjM0NWttSWoyUmdhVkF4eDJxbkNIQnlQSWRzcGtfSmxRSnlqbW9GYTNJOUVibTVqOVJmMDdvaE90ai01anpobEdFZw?oc=5",
+   "date": "Sat, 19 Dec 2026 23:48:12 GMT",
+   "vu_le": "2026-12-20T12:00:46.768772+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Micron's AI trip down memory lane sees its chips sell out for 2027 | Sunday Express - newspaper - Magzter",
@@ -6545,43 +6566,13 @@
    "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbGxtLXFKOHBRNmxTUTRiMmoyNDE1d1ZoYkc0MWIzZDY0SWl1Y0xNU0pscENUU1Y4aHlkNHQ3Y3UyS1djdktTV2pIUnRMZWNLbWY1bm16U1FORWhwVUx2V2c4WHExSTlwZVJmdHg5VVJwbDA5S3dLdTRrV203YnVZSmhBMXdod3VjUE1TSk9RWXA0NDRMUjVLbWtIdTk3T2tLS0YwRzZndy1GUEwtOVluWQ?oc=5",
    "date": "Sat, 19 Dec 2026 19:40:04 GMT",
    "vu_le": "2026-12-19T22:20:41.657999+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks have risen in Christmas week about two out of three times since 1953. Why that history is not a rea - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORDh5UVB0ZWVWSC1wM2hxVXlVTDR5TWNzTjhOalhiN0dHS05aODh6Mm1wMlFBUXhuT2llR2hjanhVcFRHWjA4dUR6bGJ4TWFXVnlnTzhuY2tMdWtIaGZqWFFiN21WR20tYVZqT0I5WHJLSlRfUWVJZWdfLU5KanpfcTRnemFrZnJuS2xfUndoZVZONjcyNk1NNmNmTjJZczVJb1VKMDVCOHhWYXZJelNHSkJDR3lIRVBNMkl4Z0I5emJNVmhDb2lxWGkzT3RhbW1aa3h1SWJBclFCeFVwbXY4ZGFodW9TQnQ3T25NUmt3TlplSmJUZldMbkpuT0VBV2xsTUJVcWcxUDhwMV85bWs2VEoxRHFYSGPSAZwCQVVfeXFMT2VaRzFxMDdfQkFKV0R4VE40Q1FEQWNubzRvRktMTFdaRFdZQjV1VjdMeGZPUE8xZHhGc1BMRzdWd24xRVdqTTRjeXRvS2dxa0FUSGxFYTVSSWJTWTdJcnQwOHAyX3JKQkg3eE9HZl9aX2daWHhsOUZEaENPUHdaMk9LSVQyUXNpTERoMXdQclYxa3N6c1kta0NVdmVXVjh3N0JCaUM3LXAwLTZkazhxSjNzbFFFSWp3T0xmT1dTR29HYXJxd1ZwLWJHUm5HT2FqY2IyRzlUNHlKNy14SFNjc3RGVEpUYktYV1phMF9uOU4zME9NbHJFeXFEZ2NkNmo4bThpOGJndXF1dzRwSmNHLXBkSkZpTzVsa1RSbjY?oc=5",
-   "date": "Sat, 19 Dec 2026 17:17:38 GMT",
-   "vu_le": "2026-12-19T22:20:41.657999+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Nasdaq ASPA Construction and Ma (^NQASPA5010T) latest stock news and headlines - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9mSDhUYnBRaWRtNlJwVFpFWkd5UG1BcWJZenAyU1dJbXB4ZnI5bVNtem1nczlraFhuTGw4UnNJNXRIT093Wm5JX0NnVU5TUE94aHVEbERvVFlzcktBU2Y0VFR4MTdpUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 23:13:52 GMT",
-   "vu_le": "2026-12-19T22:20:41.657999+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wu Xinru assesses ten years of RMB internationalisation - The East is Read",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zM3NFYXhESUhUNlQzMXlLUFcxeXRsYVQ4RjRxakwyUXQtaUhvcS1tVl9uVV9saV84eTZIRnJoNDE3cXB5R2ZORjJsTmRGZXg0RUxjQ2RGbjB3MTJsLU9OdnpSNi00XzRVaW4yU0xDcm8?oc=5",
-   "date": "Sat, 19 Dec 2026 17:01:32 GMT",
-   "vu_le": "2026-12-19T22:20:41.657999+00:00"
   }
  ],
  "erreurs": [
-  "actu Anthropic: HTTP Error 503: Service Unavailable",
-  "actu Anthropic (FR): HTTP Error 503: Service Unavailable",
-  "actu Marchés mondiaux: HTTP Error 503: Service Unavailable",
-  "actu Bourse de Paris et Europe: HTTP Error 503: Service Unavailable",
-  "actu Banques centrales et taux: HTTP Error 503: Service Unavailable",
-  "actu Chine et Asie: HTTP Error 503: Service Unavailable",
-  "actu Intelligence artificielle: HTTP Error 503: Service Unavailable",
-  "actu Introductions en bourse: HTTP Error 503: Service Unavailable",
-  "actu Rachats et fusions: HTTP Error 503: Service Unavailable",
-  "actu Résultats d'entreprises: HTTP Error 503: Service Unavailable",
-  "actu Petites valeurs en croissance: HTTP Error 503: Service Unavailable",
-  "actu Pays émergents: HTTP Error 503: Service Unavailable",
-  "actu Défense, énergie, matières premières: HTTP Error 503: Service Unavailable",
-  "actu Crypto: HTTP Error 503: Service Unavailable"
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
  ]
 }
