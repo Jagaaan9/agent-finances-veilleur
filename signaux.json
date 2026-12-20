@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T16:20:39.809248+00:00",
+ "mis_a_jour": "2026-12-20T16:30:40.829770+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43543.37,
+   "prix": 43573.51,
    "devise": "EUR",
-   "jour_pct": -1.33,
-   "mois_pct": -22.92,
-   "volume": 98.71281493,
+   "jour_pct": -1.26,
+   "mois_pct": -22.87,
+   "volume": 98.77719843,
    "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
@@ -3769,6 +3769,34 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "US Stock Market This Week: Will the Dow Jones and Nasdaq Extend Their Rally Ahead of Christmas? - Stocks Down Under",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ya1lKQ0JIYmNsTXVBWFBweldiZEZhM281bXc2b1NWUnk0WGxFdlIzM3M1VXdrVTRCR0wzS0JUM3V2enEyVWYydFF1NG1oQlVsbmM1ek9vZ3E1TWRPME4ydVlUY1JUWC1ERmNIWXJkX2VZaWk5SHFOYjFQZHY?oc=5",
+   "date": "Sun, 20 Dec 2026 16:14:48 GMT",
+   "vu_le": "2026-12-20T16:30:40.829770+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La lutte contre l'inflation menée par le président de la Fed, Warsh, annonce des temps difficiles pour Wall Street - Business AM",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUzdLdm5PQ1p4Y1B1bHdhTUhqM25CSWRqdlhmUkZzZmw3QVdNVFZmZDM0aWpndlUzU2lIdkMyeUs5S0tiVGNBTzd1SkdQNE56VGQydlg1a2h3RU5ZdnNzWnplSzdCZXRWRE5kZ3dQcTEzelFiRkVSeEU1UzktaVJiTTVtNVdUcHk4blhvcHF1bGJhYlJoemhJRkM2Wk5vSFE1eklHUkt0ckFaNGxLeUVQTkZaRUdySXZNM1VUYkF4WURKMjBIYVlMVXFzZEVreUZqcEM4?oc=5",
+   "date": "Sun, 20 Dec 2026 16:16:00 GMT",
+   "vu_le": "2026-12-20T16:30:40.829770+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Export controls are the new hottest issue in AI: What to watch this week - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdGZlQ2ZvTmwyMmZZamtFUG9BWEYwa3JpRVFKZVpTdHJRUUg3VDk1RHFJNGtvMkE3YTR6OExuNl9yanJhUUU2Ni1uckFjQVRUVllkNTZjUEtDN0lsaHdCQmg5VmxWWEUzX0R4YWJVOWpmODkxV3BPRUtrOXhHdmZWc3lVLXVmRFJXUTRGVzZEVnBYWFBra0dsQmFGWmhWSklqcTlqTTVwYWRZd0kwTk5KZ1k3ajhIcHNyMmw2NlFGU2hmbll6WEpr?oc=5",
+   "date": "Sun, 20 Dec 2026 11:00:00 GMT",
+   "vu_le": "2026-12-20T16:30:40.829770+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending (PPA) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLXRndTJ6YjlMTDRmQkJOQWpPUmhVajFiV0xfc01uQ3JQc1R4ZlI3RmNyemhBUW5DX1Rsa0RHclZISTh2cTE4bTdTZ3VNTF8tUVk2TFpkWkVIS2doMjlpbk1MaFNETFJ6aTZfVVQ2dG5mQ1VpdU84T1c1ekZ2c0N2LTkyNEh3QkliSUhSUzI1MzdDZTN2dnd0ZW80Z0lXNzFFS192UXJ6Z2hoV19pc1FlQzZSX0c2WVg4T3Z2cmo2OHhUcElkajloV1ZYMFMxNkJP?oc=5",
+   "date": "Sun, 20 Dec 2026 16:20:31 GMT",
+   "vu_le": "2026-12-20T16:30:40.829770+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGw3aVpNQ0JrdHVpNVQwT2d2M0kyRjNBTng1NXNQb3pZVDlUS0t6V3ozRUpydUE3MDNqNjhGUTVjZkdmRm1RVDBoblk1OWVJVnNqN0EyZU9RdW51WXBDelZLRXlzTGxzUzczZlpHWG5HZ3g0TWp6VUxOME0xRFdmOWFrUFpPLUhUdEl1dXJxdnNySHlRam44ZGcxampHV18xVUU4aHVrYWVOLUpRUFJrV1AtTFc?oc=5",
    "date": "Sun, 20 Dec 2026 16:12:00 GMT",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamtSc2RtSzZ2TkJrZ3pjQmJ5RUcwbUxOcThTMEpDazZTaVRXX21TX3hyTVdLQkV6cEZYRGFfbWs4c3JyNV8xVW9VRmZyQl95LXNwQ2dwaFBZNlZiNlVwbDdTc2Qzd2UyTHY1bUZ4RzVBRmNGMmhpZWNPQ3JFUlliQmI2ejNubUNDYmFnMHdpMHdJemdzbWpxTEZwaVRPVFY4M2pKaWgtUkphYS1falZ0Tkx5cU1LOVBlalZoZHR0RFJIQkRr?oc=5",
    "date": "Sun, 20 Dec 2026 02:00:07 GMT",
    "vu_le": "2026-12-20T02:50:39.032604+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "General Mills Stock Yields 7.9%. Is the Dividend Safe? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjZiSDhnbXpGeXowWkJ4aUlFV3N5dFplT1VmZnZ2MjB1TWlqUnBEWjBsT1RCcjI1czZyYllQd1FEU3VrNnNlRlpfQXF4anVUOVpkOXpzU053WEI3d0tuQnNhMXB2RzBKU19yZjdFUHZCbU1STDhHbUgxbDZ5V18wWllMbTh3dV9xLWZBby03c2FtMEg5VTV4UzRBNWRSb0tGRmpvRGtBMEVQd0F6dm1IUGZ6S2ZFam1QTWtLYjU0d0dBNzEyWFhldjJiYkJuMm8?oc=5",
-   "date": "Sat, 19 Dec 2026 10:30:38 GMT",
-   "vu_le": "2026-12-20T02:50:39.032604+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100 - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTRQZEVBYzJNekhNS2NEYThtTnBoNEJCcWRZTS1SSFVXYnVfNjdpNndfd2xrWklfM2JvakdWTUdQNjdWaVFDaHl3bEo5WnpwUWZZQWlwdUpfUTZqbUR4R1hHdDhhLVowZU5IYnllc3ZkVTBHcDhGbzg0SERudlh6TVlNc3JPb2FjdkNjNFo1SmkzMFZHcmk0d1A5OERwMlFFeVhrQ1RuSVJVMmd1U3E1Z0toZWN6RWE2c1NkeU9ZejM5cGhJV0pxSg?oc=5",
-   "date": "Sat, 19 Dec 2026 14:13:52 GMT",
-   "vu_le": "2026-12-20T02:50:39.032604+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHpjbmNHUFZnTVBiSjBWYi1hVThOQ0xDMEp4SWN1T1hyLXBpNFZUZ1Z6dEtJNk9RbEFzTVF1cnFzbTJheGJsTXVMM1ZtTUx5XzlDRThBY1pXTUg2WXR1QTNJZDFWWDJRSFRvNHl5WXpzUXdSR2wtWk9tSkdTQlp6RGJiREVPN3JCT094VThLcmYwWnlIQmFpWldTUkoyLXBFQUVLVEd3?oc=5",
-   "date": "Sat, 19 Dec 2026 12:17:00 GMT",
-   "vu_le": "2026-12-20T02:40:41.314970+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong’s IPO boom loses steam with 600 deals in waiting - The Business Times",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZm1XQWlzQWFjU05SbmRCWEtXLXprOXgxMDRVRjZhQjBuT3U2UDYyaXZ4ems2eWYxUi15N1NCWTIyM1hFdXlqMUxiREY2ZXlQLXZDajZrTTBsQXNVVVVoODZqdEJjcWZZSV9Ed0xRMU1Ebjk4bER2blljMEMxTWRGeFNySE1UaHE4WldiT0FVNk92Ujc4Z3E1eDB3RzkyUDZScmRUaXd4dVo4TG9hMXVkX1VRbTNZVDhPZm9mRXRDbjE1bmFUd2c?oc=5",
-   "date": "Sun, 20 Dec 2026 02:29:00 GMT",
-   "vu_le": "2026-12-20T02:40:41.314970+00:00"
   }
  ],
  "erreurs": []

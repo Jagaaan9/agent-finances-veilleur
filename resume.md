@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43543.37 EUR, jour -1.33 %, mois -22.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43573.51 EUR, jour -1.26 %, mois -22.87 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] US Stock Market This Week: Will the Dow Jones and Nasdaq Extend Their Rally Ahead of Christmas? - Stocks Down Under
+- [Banques centrales et taux] La lutte contre l'inflation menée par le président de la Fed, Warsh, annonce des temps difficiles pour Wall Street - Business AM
+- [Intelligence artificielle] Export controls are the new hottest issue in AI: What to watch this week - Yahoo Finance
+- [Défense, énergie, matières premières] Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending (PPA) - Seeking Alpha
 - [Marchés mondiaux] A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally - 24/7 Wall St.
 - [Marchés mondiaux] NVDA Stock Slides To Fresh 7-Month Low: Microsoft Briefly Overtakes Nvidia’s Market Value - Stocktwits
 - [Chine et Asie] Anthony Neoh Warns: AI "Black Box" Hard to Control, 2027 Could Be Key Watershed for Financial Regulation - BigGo Finance
@@ -458,8 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead - www.stonex.com
 - [Marchés mondiaux] Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Yahoo Finance
 - [Marchés mondiaux] Global stocks rise ahead of central bank meetings - The Business Standard
-- [Marchés mondiaux] China Stocks Fall as Wall Street Forecasts Fail - cwibc.co.id
-- [Bourse de Paris et Europe] Portzamparc reste à l'achat sur NRJ Group malgré un trimestre décevant - Bourse Direct
-- [Banques centrales et taux] Elon Musk promet de nouvelles actions SpaceX aux enfants américains - Le Revenu
-- [Chine et Asie] Gemstones losing lustre in China as investment assets, but gold still shines - South China Morning Post
-- [Intelligence artificielle] Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy - The Motle
+- [Marchés mond
