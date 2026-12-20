@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T06:40:39.201487+00:00",
+ "mis_a_jour": "2026-12-20T06:50:41.500603+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43707.83,
+   "prix": 43697.4,
    "devise": "EUR",
-   "jour_pct": -0.96,
-   "mois_pct": -22.63,
-   "volume": 32.98184612,
+   "jour_pct": -0.98,
+   "mois_pct": -22.65,
+   "volume": 33.06584963,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81dFRQMXV6RUpQQmtqcGVSTFhJa2dsVVlfdElHcXlkOXZraS12QlFTYmY5NkVqYVBuTFRtLW0wbU1jbUdOOF9TY1FFSm0xTjJp?oc=5",
+   "date": "Sun, 20 Dec 2026 06:24:36 GMT",
+   "vu_le": "2026-12-20T06:50:41.500603+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "The push is on for AI regulations and oversight. Who will it protect and who will it benefit? - reflector.com",
@@ -6558,13 +6565,6 @@
    "titre": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - WDIO News",
    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYndBRUhDb0wwdlhQenlLTmJ6c0h0bElxaWxhcnQzMXQ5UF9pb0hFMmVac3g2a3JDanVVSTNsdTQwclI1ZC1lNlI4X1pQOUxydmM3TTliX0p5ZTlTOTZ2dXRSQ1dfcnRWY3RxbEJGY1RlcE5zMHJranhYb0pDRDhFYVRVU3hFaU1tcGpWV0E4QnVBZloydlVyMkUwaV8tSlNRdG80aWNjelZpeUhxZmFTWE5oRWFPemtsSHVSZlRwZWY1cy1RbTUwMVY3RFZTZ0dvT1JOamtab3o2MkxCUWwzb1ZySmptV29HWGV2RA?oc=5",
    "date": "Sat, 19 Dec 2026 15:44:41 GMT",
-   "vu_le": "2026-12-19T18:00:40.143063+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays - Tom's Hardware",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
-   "date": "Sat, 19 Dec 2026 15:50:00 GMT",
    "vu_le": "2026-12-19T18:00:40.143063+00:00"
   }
  ],
