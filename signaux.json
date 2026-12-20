@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T04:10:40.798411+00:00",
+ "mis_a_jour": "2026-12-20T04:20:39.990464+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43521.3,
+   "prix": 43489.84,
    "devise": "EUR",
-   "jour_pct": -1.38,
-   "mois_pct": -22.96,
-   "volume": 26.33467365,
+   "jour_pct": -1.45,
+   "mois_pct": -23.02,
+   "volume": 26.43324248,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbWViVFVrNmpWdGFCeXRjT2RBMjRQbjUzRHoxcEhlUm9LVk1hSXFLM1BsMWxfUWU2ODZ2T19mVGhwRUhFcVNvVkFZUFFESXBrZ2JKTHoxVWJxeGxZLXUtZnFUeTU3LUloTmM5VTg5TFh4TnNweHF6VHVKdHE4ZHhLYUJWczU0MlZTNVBNQ1h4SE16cERzY3NxZnZiQkloLWNndmFhQ2NYa0NZaVNseHVEZGF3MmZ0dGs4Ulp5TXEwcFlhalJ4UmFQQ2RzSVBzVEhPSXlZTnV3S1IyTkozSGljcEh2eEpSeVZHNkZOMktmS1ZydmJXUFHSAfsBQVVfeXFMUFYyUlktczVWZGNCY1BRU1VpWTgtTXVRNkhNTlFESm5XM3hjSWNyNk51SHQxVWNwVlNRbUNWeGRqOXF6UVFIemQ0cGNuMktvOU55eDVpaHBjbm9HMGVlTkpBOS1ucG5ZRkgzakFLUHdFM3RmeUMwRGxqSjJwWmFzZm1kSEtZazhSN0YyVjU1YjhtemxseTNXeEdfU05mbFlqbGtGM2gydEdIVUdhZVlBeW4yX0JmRFdiSHhwSlFUYW1fRy1wTVkxSmJiaUNDSmpmbVdPZV81Z2xBckZnX04yYnZqNDRqU05Fb0pvaTZGOXFNMHMybHV2eWUtbEE?oc=5",
+   "date": "Sun, 20 Dec 2026 04:14:40 GMT",
+   "vu_le": "2026-12-20T04:20:39.990464+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "ELD ETF Holdings List — BIVA:ELD - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84NU1UOEdXdE9jRkoySElVdVZnUHhrZHNRaXN0REpVTklIN1pTYlgyZzROS3RIaTFQa1hZOVFQUGNHRFg3S2xwS3Qyai1TUF9wc3hwcDAtOFRhTzNsSDNZSXp4Skc?oc=5",
+   "date": "Sat, 19 Dec 2026 08:57:14 GMT",
+   "vu_le": "2026-12-20T04:20:39.990464+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stocks on worst run in over 3-years as U.S.-China trade woes deepen - Yeni Safak English",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWlBUNWQtRDVwaWFsbTBiU1dSMDZyQWRvMDdmeWRrNEoxWG5MMWNpQ25aM0dkZ0g5Zm03UmhsSThmLXQ1cW1GME96RFJlZWNQNVJNd0ZqQ1o3cGV1UXowXzRJSDBOVjJjT2o3NDljcFJ4TjVHUDZQN2RwNHFfdUhSLWstcFJCZUNYYkJ6UjRHd2tVNUhHY2UyTXVnREFLSHlHZUM4NFdFdw?oc=5",
+   "date": "Sat, 19 Dec 2026 12:51:01 GMT",
+   "vu_le": "2026-12-20T04:20:39.990464+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0NPRE5rQzcwTW1lV3UzdUN1SENVdHYyMDFDc05Edzd6eXBkNlhiajVvS3VJU0E0YWZQRTNFdlhVaGNJNHU5V3lTRXNyQzZsR1Y5VENOZzFFbDQ0S0R4VXlsSjVBaF9QMEhZUEJ6RmsxTmJBVnVRRnd4OUJ2aUwzRDZaZDNBOVhOQU44bDdQQjlpUDd5S2FsSHpvQUphaHhXS2p0LUlrLXlBMVZDVWVQSm5FakYtUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 13:00:29 GMT",
+   "vu_le": "2026-12-20T04:20:39.990464+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5",
+   "date": "Sun, 20 Dec 2026 02:40:11 GMT",
+   "vu_le": "2026-12-20T04:20:39.990464+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "If you own a Nasdaq-100 fund, you'll gain exposure to Anthropic (ANT) on Monday whether you choose it or n - The Economic Times",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1EtXzlTaXYyZ0JsWlpQYlpKejBvS3lrSXY3QTVoN3NoZHlxSjhsaEp2NG9abE00WHRSSHl1OXhCaTdsTFNMUTlnY0g5b1lrQUpueUFpT3h4cm83eTBwV0xYVkNyMUZleG42VFlMVkdQTkFtd2J0ZllhMUFrelphbmlselRqYk9VR1Vfalo4LVM2YXdnd0Zub1dqM042NlhKOFZYaXU4VHJ2Xzdj?oc=5",
    "date": "Fri, 18 Dec 2026 16:32:18 GMT",
    "vu_le": "2026-12-19T16:00:39.804757+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Will Seeker Test Win Change Lockheed Martin Stock Narrative - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeFBJT2pzOXZCMnNBQlB0LW00TFpEVGFrby1yMFpDOFdKNy1CdVBMQmNoWVZmSEJiaFV6czU0N1JkZnZLdFNJNENTQWpuVnNGNFItSGd2VnBXNWtyZVVma0l3NkN0SFZGZnU3eEJka2pEbk13Mzdua2dUVXdONl9SOVBibzUzZHlYSjFrM0YxNHlPdFhKOThPWWdidWo?oc=5",
-   "date": "Sat, 19 Dec 2026 15:09:14 GMT",
-   "vu_le": "2026-12-19T16:00:39.804757+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Oracle founder Larry Ellison told lawmakers that the company inherited flawed project for modernizing the - The Times of India",
-   "lien": "https://news.google.com/rss/articles/CBMipARBVV95cUxQS3hqR0xNYzFUWWtSck9iWnFQS0N0R1Q2T3pZTkZVaUVpWEdzbGk2QkpoNmI1aE1uNFdQbTM1WE1aZVU4VFpROXRhNmZlN2h3VGZZdnJiYWdZZ28ybWM2SjVaOWlkM3I1ZDRuMkVvWWxwTlF0N2Uwcl9ZYndJWnZOcGQ1YzJlMDFBd0lSV0hXbmVIeFBxZG8wcEd0NGxERHpmUTVya2poUTNIOGloM0RlLVZZRmw1WEVPNmo1SXYyLU5EekZDMEZlMkdpajRzX3JfNkplZjVheVhaM0FKNVBDcmxNUlJHNzZ4d0NvV1dNTnE4al9laDgxTktTLWNyemtwMkp5X201TUxYRW9yckR3Z3ZiRWF0TElmY1pHQktWLWZTZ252RTdFcmxPUy12d0l0NVd3V0Zudl84SmpNOWFHZWtDeWttWnRrZ3VFam1NbWZtSlNnbC04eFBFUnNSUGNTYXhTSEcxdWJZclY4SjNKYUVxa1drVi1ya2h1TWZlaVhXZ1duT2FMbG1BbUxHazFvWDJERkZ2UzBNMFBQQWlrMWgzVDhYWGdpdE5iRmJlcXo3cUhfb01pSWpjMl9MY0xPc0V6cXBCNFhKUWhwUG5JZzlBM1NqQ3owT3NMQ1A2V0NrbzY2QlgtQjNPdU9Ya2k0dXNqb2s5QS0wZzF4dUJXbVJYYVZPLXZWTGtIRGJ5bVM2OHl4Y1F2WEk3YlFkNjlEeGlHMdIBqgRBVV95cUxOLXZDQVFQT1lZa0FqT1ZkODBDM1dHNy1ORW13Q2laZ25MVkdTMHFDa0dJS2FnT3dyUm9peUJoZG5wNDdfdHp2UTVoUm9pdk82elJ3RjRvSTVZa0VhbW1Yc3M1LVF6NndpMDFENHdSVExWQ3o4Q1VycEdLQ2h4bk9nTzhLWEp4eGpaaThxTmgxdDZIeDB1MmtDcFV4SW9MWFRGeE9SMm43dUZDd2R6bWVCS0h3T3ZicWdRWHllUWg1bjF3b1JsTV81UVgySGVweXNkZDZ0VjF2MEFYc0J0R04tZUE4TWdEUll6T2xEdmhiYXktd1FuV2diQWUtcFJPd1BIRkIxSGRHcHZiaXlBSWFUMlItTEpYME4xb0RZbE01THRhWk5MZ2RWYXRUdGZuc0RRRzZBOV9HS0x5ZWpJRGpaSXFDekxqRllxUExGSElmNFRKLUV3cE5FOHFnYmVyUWFPNUZRWWR5V0wzaDJac3c4NVRYWGVqbUZpZE1zTzAyTHYwa0IyLURQUDlJaG0xOUtuZGN0RXdDRGhiRUJmZmxRNFk3VVJGd3l3dEg2Mkl6eFBuYmVqN3JsZmwzaDJDdXVEXzVpSlBkdTd6RThPenRfLXBiT1RwZTBScnBmUzZ1U2gtVHR0UjlXVF8wbE5NS28yajQ2YXpSM29nV09MVTd1c1ptc29aN3lEWGV2Yzhnc3BIQkFLRnBrSWc2TnBEak5HUHN4U2U2czczUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 10:45:00 GMT",
-   "vu_le": "2026-12-19T15:50:38.251835+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Could Cardano (ADA) or Dogecoin (DOGE) Ever Be a Top-10 Cryptocurrency Again? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYmQ3Q2xHZlpiVDZJYmNPd2FvQWpXX1lpVXg5MkZISU1fNE9ncXM2NDdfeExMSl9sVU9vUU1jRXBydFNBSEIzZzRnMW5pZVdtNnBGOVIyM09pNUN3b0tDWWIyLU5vc2Y5VHJTUjBfeldoYVhQZW5ic1ZLd3JjNFRLZDZ0YWhSUHg4QmJXZUdUZllQdi1IclBuTHN0V0lodEU4dTZuY01zZ1kwaUhEYlJVZVRiMG1yaDl0ZjV1MURGa1ZIcHlKek1hbVFjNA?oc=5",
-   "date": "Sat, 19 Dec 2026 15:41:00 GMT",
-   "vu_le": "2026-12-19T15:50:38.251835+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto stocks hit multiyear lows as Bitcoin loses post-election gains - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFE4ZjFuOEhDTk52bmU0UjZYcUdIQjBLeUtNbzlrUUp6UEdITVhZQnpvRGFHdXJsMmFHV1dRNGhOZDhpNnl1S01SU3E5WXpXN0lXaGVYM1h0Z25PSFpoTjNuR09RZ25pcGhxSmxETXllS0M1eWc5ZjU3TWZZUnhKaE1DU3pYWDFGQXpaeTB2Q1h6NWVKdjJ4c0JFRXdRQQ?oc=5",
-   "date": "Sat, 19 Dec 2026 15:33:10 GMT",
-   "vu_le": "2026-12-19T15:50:38.251835+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmtSeVNKSmpBOVZ4bHNnRHZQU1I5WFhMUTVCRHNYYmhxNHVYblF5Z1FxNVJzeE9PUmx3Y005YVlPVmJCWk1IUmhCTVZFcU9XZzBURjFmWkVLV0ZULTJtdlNKWFhhaV93Mm1wNS10WTlsdHE4M1lsaE8tUnJlMDhrWkJYYnEyMkFSX1VEeThOOUE1M3pWanducw?oc=5",
-   "date": "Fri, 18 Dec 2026 19:03:54 GMT",
-   "vu_le": "2026-12-19T15:40:40.172716+00:00"
   }
  ],
  "erreurs": []
