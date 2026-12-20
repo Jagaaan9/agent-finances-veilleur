@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 17.4 USD, jour -14.58 %, mois -28.16 %
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43473.42 EUR, jour -1.49 %, mois -23.04 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06685 USD, jour 0.03 %, mois -2.72 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43463.73 EUR, jour -1.51 %, mois -23.06 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,13 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish - Fortune
+- [Intelligence artificielle] Chip Export Controls Aimed at China Pass US Senate - Bloomberg
+- [Rachats et fusions] Early Warning Report Issued Pursuant to National Instrument 62‐103... - Quantisnow
+- [Défense, énergie, matières premières] 3 US Defensive Stocks for Investors Worried About Inflation and Higher Rates - Yahoo Finance
+- [Crypto] XRP price at Dec 20, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 20, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] What Could XRP, Ethereum and Solana Be Worth if Bitcoin Doubles in 2027? - 24/7 Wall St.
 - [Anthropic] Why Piper Sandler Just Joined the Ranks of Anthropic Stock Bulls - Barchart.com
 - [Marchés mondiaux] Ten Wall Street Banks Weigh In on 2027 U.S. Stocks, With the Most Bullish Calling for the S&P 500 to Hit 9,000 - BigGo Finance
 - [Marchés mondiaux] ASX set to rise 0.5% as Wall Street extends rally - Sharecafe
@@ -457,11 +464,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] La BCE serre la vis, l'IA relance les marchés - Le Revenu
 - [Intelligence artificielle] Suppliers face delays amid US scrutiny - Taipei Times
 - [Petites valeurs en croissance] Does Restored ACA Subsidies Change The Bull Case For Oscar Health Stock (OSCR)? - Simply Wall St
-- [Petites valeurs en croissance] Will Connected Device Growth Change ResMed (RMD) Stock Narrative - Simply Wall St
-- [Pays émergents] ScanX - Stock Screener & Market Research Platform Built for India - scanx.trade
-- [Défense, énergie, matières premières] Promising Defense Stocks To Follow Now - December 20th - MarketBeat
-- [Rachats et fusions] Perion Announces Next Steps in Merger with Affle - Business Wire
-- [Crypto] XRP price at Dec 20, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Marchés mondiaux] A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally - The Globe and Mail
-- [Bourse de Paris et Europe] Nuit calme après la journée de mobilisation samedi en France - Bourse Direct
-- [Intelligence artificielle] Senate passes chip 
+- [Petites valeurs en croissance] Will Con
