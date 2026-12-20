@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T07:20:38.814666+00:00",
+ "mis_a_jour": "2026-12-20T07:30:46.455502+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43552.62,
+   "prix": 43551.45,
    "devise": "EUR",
    "jour_pct": -1.31,
-   "mois_pct": -22.9,
-   "volume": 33.66293283,
+   "mois_pct": -22.91,
+   "volume": 33.81085235,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3519,6 +3505,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Immobilier à Paris : les Libanais deviennent les deuxièmes acheteurs étrangers non-résidents - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWVdQa005VlhNVDVISURZWlJhWVpEM2phSlg1MC1Yb1pRblhhZC1ST3VfRnZsbGx2WlQ4dGIwS0NITGJCcm43QW4zLXFjZldlYlBBV21zUGxaSFFMcnNRYllhOUVoVnl0VVF2Z01wQ1k1Z1FpczM1OW96bkpHaEw0TVNDaU9kRDVXT2V4UDZYUzVaLVN3cnNzSEhQSFZCeE04TjFVQzBjRzFfSWQxLTZIVUxVb3I1Sk5OS1ctd3ZHQmxfUHBCa01ZWndUUnlxWjRreEhVYVVTV3BNRm9WNl8zWUVmVUV2ZHJTTEE?oc=5",
+   "date": "Sun, 20 Dec 2026 07:15:00 GMT",
+   "vu_le": "2026-12-20T07:30:46.455502+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOWgycWIzMXpJOU1OaWNtTm1HRll3eGFEcllxZ0htNzgyRVFyWWJ3VHl1NGJSQnBqbUd6RU1tcXVwVVNtM0pEUWhxcmwxa3k0NF9qU1N2dnJIY0NsV2I0ZWZoTzlWamNLVHJxdjhNeEVkYmMwUEl5dUlLRVU3eHI0MDB6Y1NBLXMtRGctcDhzV3NuQ3FFa1dFbTFJNXVJemsxU2FSaDhZQXRWNVpMS3pLWVV2WGVLVTRkT0E?oc=5",
+   "date": "Sat, 19 Dec 2026 19:20:52 GMT",
+   "vu_le": "2026-12-20T07:30:46.455502+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "China pulls Dune 3 screenings amid row over actor’s robe ‘inspired’ by Dalai Lama - Hong Kong Free Press HKFP",
@@ -6551,20 +6565,6 @@
    "titre": "L’euro ne conserve qu’une seule journée les gains liés à la hausse des taux de la BCE - www.tmgm.com",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaUw0dGs0MkhMckZGaVpFRkZSUFBmNzVad2ZrN0tlZjVKWWJ3bEJISXNPNjEwNlIxdWVJNEZUdWd4bzRvb2NQQWJHUDlUQkEwYy1HUzd1QWhrejZzX1hzT2V5UEFCR2lCVUVralpDRDhGbFlqdUJpaHMxTlNoQm10cXlhcEs5MlMxWTVteXBqZFVndHRkMEl3WGNfc0xOb1lna2lLTmM2SS1ZN0tnYVVodmlHZjNzemh6UWNxOFN5YlBES2M?oc=5",
    "date": "Fri, 18 Dec 2026 22:31:32 GMT",
-   "vu_le": "2026-12-19T18:20:41.390445+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Britoil to Buy SEACOR Marine for $9.50/Share - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVnphT2FHTEdSVlN1dmlSdmN3bnFEdVZVOG51aTU1bHlhaXgzVjJuOThMSUdFYXY0dXY3cWNoQlJJZ1gyRmhJTVp2cUxQTmYzZF9yck54c1htU0xUUXBNZngwdWkwSEZkVGtJR2czRUw1Y3BYR1F4MkpZOHNWYVI0OEh0VTd1UHZ5YkVhblZOOWY?oc=5",
-   "date": "Sat, 19 Dec 2026 18:15:00 GMT",
-   "vu_le": "2026-12-19T18:20:41.390445+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Infleqtion (INFQ) Drops From Russell Indexes, Is The Stock Now Too Expensive? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1Q5Yl94ZkJfWjhVcml5ZGV1b2N6MUt3c0RDTk81ZTZOQmRFa05sREdRSDJoUXY0OWJ1ZEpreExXSUVkLVFXMzJVWldaLUJJYmhKa21hTENseGZiVjZ6MU9pM1pDNHA3TlFIYXVZUzdOYmgxUmtNTXNlN0FjZmV4SndMRzFsZzVsME84MWF3LS1WWkw1RjVJRmxhQVdwQ2RRa2F3WlZEVGdyd3RUaHpwbEVJUTlkVXp5QXRyaTRTa9IBxAFBVV95cUxPRlpvZEpsc2dvUVhqNXZqT1FuVTM2Q0h4aE9jeDVtUmo5RUNqZEhHMXUxdjFEY1VNcXduVEUyaXYzby1FRHJsY19OTEhiYXdYVXJYT0d2and0Y2ZaRWJnZm9rUWltYllCaXpwcklFajlVYnRfY3BQTzhWRmRudmVGV05IdWIxdFdfSEpHRXZYdEZlVDR5RnZFTTFYdWIyRW9UQ01UTXpvQ0h0dGQ3VkFGcjAzdWNBQU11MTQtTkZmTTM5eGRO?oc=5",
-   "date": "Sat, 19 Dec 2026 18:10:08 GMT",
    "vu_le": "2026-12-19T18:20:41.390445+00:00"
   }
  ],
