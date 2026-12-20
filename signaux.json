@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T22:40:38.972618+00:00",
+ "mis_a_jour": "2026-12-20T22:50:39.280798+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06684,
+   "prix": 1.06688,
    "devise": "USD",
-   "jour_pct": 0.03,
+   "jour_pct": 0.04,
    "mois_pct": -2.72,
-   "volume": 317,
+   "volume": 483,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43167.66,
+   "prix": 43010.92,
    "devise": "EUR",
-   "jour_pct": -2.18,
-   "mois_pct": -23.59,
-   "volume": 128.71315177,
-   "volume_relatif": 0.61,
+   "jour_pct": -2.54,
+   "mois_pct": -23.86,
+   "volume": 137.0099155,
+   "volume_relatif": 0.65,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate passes AI chip export control package after hearings on Nvidia chip smuggling - SiliconANGLE",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZnFTT3otUGFOWlYwdWtjQUcwSVJfZVJRcWtlVzF4Yl94ZDZoSlpvUlBETW53RG1JS2Q2aEI2dXVDZTJNOHA2RU9jRUloMVdDTWl3NVhEajc1WEhrN1dSbWQ5QmpGYnUySEtFeGl1Y3FSSEFVR1VIaUFIZjdOY0pUVXJ0RnFGd0t2VjRLRDJjM1NkQXl3RVRNOVQtVEt0dl8xV2E1V3dVSE5zcFctdzNHYlIzWmxaSjVHc3hQOGhB?oc=5",
+   "date": "Sun, 20 Dec 2026 22:31:00 GMT",
+   "vu_le": "2026-12-20T22:50:39.280798+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
+   "date": "Sun, 20 Dec 2026 22:04:44 GMT",
+   "vu_le": "2026-12-20T22:50:39.280798+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus - Yahoo Finance",
@@ -6552,21 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGhOTkhWcGNSQ0JYSC04eHZNQXM2cDdlTjZBQm1GVnBmaWNZY2RvOEFkeFQ1VVpsZXBmc3NsUVJrQUhuTnpIcjR3d25Ub1B3WnlhY0pEWkZ6bTdJZnhrdWZoYVpYazhqVDRHeDZGbEk0c2lzRHViZGtjREctUW5BTjh6ZThGT2ZLZ21NU3l1YnNWeUdhZVlaTEJR?oc=5",
    "date": "Sun, 20 Dec 2026 10:02:09 GMT",
    "vu_le": "2026-12-20T10:10:40.228126+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong businesses warned of AI automation risks as data leaks hit 7.5 million - Crypto Briefing",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ydC1FNWZNV3JCcHZuRk5QeWJKM1BaTDRTeXB3ZUl6ZlpjcTV2NVpSeThtTUFRTFBhbmR5X1NGcnZBTk5ZMjJOdVFVOUU5T1ZkVkpEcE5WRjVNeVNFRzMxRFM4U0ZDVnphT01uTm9MZw?oc=5",
-   "date": "Sun, 20 Dec 2026 09:17:01 GMT",
-   "vu_le": "2026-12-20T10:00:40.565692+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Ownership concerns remains major hurdle for faster EV adoption: Honda - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS1JHTnhTcl9jZFFselJPeFNDNnotdG9PU0NkMXZpUGR2Z1c4WVp3ODNuTmtKSUN1OGxKUXh3bFhFdm1XdGtuVzlRZVFFa1FMTjNzbkhKdERwWElPRUNkT1VHd2tVUEZobVpOLThTMFZ1LWlCVjdRTS1BOVltZDdlRUEtQUFsdFdjQ181TEUyNUVydXpienpkT3RnTV9kbW95dnZ5S29qeXV6blAyZTN2blNqY0RQYkJUM0NVaktrZHhCU1VudGl3Y0tHcFV2b21RTWQw0gHYAUFVX3lxTE5xbXNuOXpJZ2k5Ti1LLUxvN1IxT2ZGRTFjMUhuRk4xVmp0UDIzMFhQZHI4RFdHUk5oeEtvWnYtSVdnbHVxbUwyQU1KVW1NbGNmQWw5TlRDcWRtRWdjS2FaVndpeHJIbWd2Wll3VDVlZXBpMTh3NjBOeVo5Um5GNmNDZERUTGRZMGN0SWlwMWRsMHJBSmhaV191SWk2eUJmZzNXTjdTR2trWkhVLWlRNk9KeVl0Q09fZGZZcFJteHExbk1pa1NmSW5feVZsTC1zUHM1blpsVG9wVg?oc=5",
-   "date": "Sun, 20 Dec 2026 09:43:43 GMT",
-   "vu_le": "2026-12-20T10:00:40.565692+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
+ ]
 }
