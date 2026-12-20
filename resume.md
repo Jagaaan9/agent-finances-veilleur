@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43753.32 EUR, jour -0.86 %, mois -22.55 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43707.83 EUR, jour -0.96 %, mois -22.63 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,14 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] The push is on for AI regulations and oversight. Who will it protect and who will it benefit? - reflector.com
+- [Anthropic (FR)] 2026 - L'année de l'IA : un moteur de croissance durable - Vietnam.vn
+- [Intelligence artificielle] Huawei Targets 2M AI Chips in 2027, But HBM Is the Limit - shattered.io
+- [Petites valeurs en croissance] Invinity Energy Systems (AIM:IES) Stock Could Be Overvalued After California Factory Opening - Simply Wall St
+- [Pays émergents] Janus Henderson Developed World Bond Fund Q3 2026 Commentary (HFAAX) - Seeking Alpha
+- [Pays émergents] The 1-Minute Market Report, December 19, 2026 (NYSEARCA:SPY) - Seeking Alpha
+- [Pays émergents] AI is not the only threat to IT stocks; GCCs are eating into market share, says DSP CIO Anish Tawakley - Fortune India
+- [Crypto] Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance
 - [Anthropic (FR)] Graphique interactif du cours des capital-actions Houyou Inc. (562A.T) - Yahoo Finance France
 - [Intelligence artificielle] Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says. - The Motley Fool
 - [Pays émergents] William Grant & Sons sees India among fastest-growing markets globally - Business Standard
@@ -451,13 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Investing.com
 - [Banques centrales et taux] Ciclade : comment retrouver de l'argent oublié - Le Revenu
 - [Banques centrales et taux] Datacenters : le coup d’arrêt de Barcelone - Le Revenu
-- [Résultats d'entreprises] “There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped Contracts Mean Fewer Blowouts Ahead - Yahoo Finance
-- [Défense, énergie, matières premières] Down 81%, Is Archer Aviation Stock a Buy for 2027? - Nasdaq
-- [Anthropic] rANT Price | Anthropic Tokenized Stock (Reality) Live Chart - Bitget
-- [Bourse de Paris et Europe] HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] Feu vert de la FDA pour le Glemway de Novo, les analystes partagés - Bourse Direct
-- [Banques centrales et taux] Immobilier en Île-de-France : combien coûte un logement près d’un bon collège ? - Le Revenu
-- [Pays émergents] Wall Street’s value trade faces shakeup in best year since 2000 - The Economic Times
-- [Anthropic (FR)] Anthropic franchit la barre des 2000 milliards de dollars de capitalisation - 20 Minutes
-- [Marchés mondiaux] ASX set to rise as Wall Street revives hopes of a Santa rally - AFR
-- [Bourse de Paris et Europe] NVIDIA Cours Action NVDA, Cotation Bour
+- [Résultats d'entreprises] “There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped Contracts Mean Fewer Blowouts Ahead - Yahoo Fin

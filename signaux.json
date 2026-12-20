@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T06:30:40.368455+00:00",
+ "mis_a_jour": "2026-12-20T06:40:39.201487+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43753.32,
+   "prix": 43707.83,
    "devise": "EUR",
-   "jour_pct": -0.86,
-   "mois_pct": -22.55,
-   "volume": 32.85611109,
+   "jour_pct": -0.96,
+   "mois_pct": -22.63,
+   "volume": 32.98184612,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3519,6 +3505,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "The push is on for AI regulations and oversight. Who will it protect and who will it benefit? - reflector.com",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUVR5VWFzRGJRV05ZRXJ6UnJyaEZJaGhMelFCRUtHOXY2bDF6RGVMYVRXSmRYeDRnSnc3WG5SNDluS2lpcTB2dXRVTDktSXRtZ2ZrTkFZaUpKX1o0ZFNFbDctQTRjQUxYYWJsNEQyQ1UwU29Pc1hRcVptLWo5bWNUME92c1Yxdm1Yb1hSZHFZUkIybktQd1FScE5Nd3ZGZHhUU2hsVTd4SWpCRGZVRGUteC0zbGY5MmRscUhqbU83ZVh5bTJZZzJiMmx4RFpfTW5VeHI4SjI2d01QNlFzUFEyaXRLYzJkR0F0OTFoOXViQkpwbDY0SG1maA?oc=5",
+   "date": "Sun, 20 Dec 2026 06:19:00 GMT",
+   "vu_le": "2026-12-20T06:40:39.201487+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "2026 - L'année de l'IA : un moteur de croissance durable - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HMF93YUZQOHppRENIbGxUUDBCT0szVzAwOHVFRkphY2dTSlY4Z3F3ZjdwVldUYkJwMkhUWjNoaEE2eDlGTGJCNWRhZnpxeWkzYW1VcmlDSlVweXVDbTJFZHJLRmY5MWF6ZE5JQjdzX0NHLTJ2Q09UdWN6NA?oc=5",
+   "date": "Sun, 20 Dec 2026 05:20:21 GMT",
+   "vu_le": "2026-12-20T06:40:39.201487+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Huawei Targets 2M AI Chips in 2027, But HBM Is the Limit - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUHhlS01sS0YzUHljN1NvNzIybWJSeF9hbmtrcHhnTE9wUUQ2M0VQTXhLak1QVVduVlo0TDFWUzJBNTRmWVl6ME9yWDVLZmpIQlZtRElIQXJUYW9EejhYNWtRdjluTk92WnpicUJ0VEpoUlFHalZnTm9aU21hT09xUC1UOTd4ejk4aWx0WEFDbFZOb0FlLVZSRWRB?oc=5",
+   "date": "Sun, 20 Dec 2026 06:33:00 GMT",
+   "vu_le": "2026-12-20T06:40:39.201487+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Invinity Energy Systems (AIM:IES) Stock Could Be Overvalued After California Factory Opening - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORnJ3eFg3eWI0dXVfblpuS3J2bFV0V2V6U3hCWDYzN1huMFFaVmdXVzFkVVU2ZWdoSjZQQXJ5Wm5fMGJWMHpubEZHRXF2QnlkNDJkVzhLTkhpLXdIYzJlaUJfMV82aG02clFXQnNXcTk3bDJtQmVDUEVoeFRLOENXb1ZiZ29qU2hHYlpoOFZMVXNPQTFZOEl3a2tXNGNRLUJ3UXUwb2xjTXFMdzhBNjlYUE5sa1JzaHlKU19lSFIwYTVIVU9ucEplbVdsbE1WTDRib3c1ZFU4Ty1pbFFNYmRtbTlrNW3SAeoBQVVfeXFMTWdtZmJYcDU5YnlnUEh0Wm1PUU9xdjNrY0NKZl85THBFTUplelVVbllxTW1HYzlXTHQyODdxTFpuanYyTEs2Yjg1RzZvMGZCYUFlUjFRdGV3TVlQX2Z1QzZybUJnMXM3MHozZm43LVRUVlgxT3gzdEloWGNWaS03anp0VV9vS29aY3JOSEZKNzJFeW9JQkN2YV9mUnhNVTVKYmh2a3ZpcXhTSVBLRDJkQlNEeXdNeDdVX012UzJ5SEItVF9kZ3RRNkJwaTJiX25QNEdWOFBjZVcwVVgtc25XTmk1Xzc4V01aLWRR?oc=5",
+   "date": "Sun, 20 Dec 2026 05:15:27 GMT",
+   "vu_le": "2026-12-20T06:40:39.201487+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Janus Henderson Developed World Bond Fund Q3 2026 Commentary (HFAAX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZkZZMlBXT1NsMDV2bUFYQXY0cmZKem1ScFFFM3dfdHpYdXF0cmRBYl9oSHJ4OUExam42RlQ3ekxmVVdTaVRiSWxTOHBsSFM1SjBjUWw5WWt2RHlPWm9GU0hTTkhidVdhM2VUR3EwODdMb0JxcnYzQmFWLVFlSlcwaF85a2dneUJlVUNMUGsyb3N0R3ZjT3N4ZmRfNWpUV2N5LVZ1dnZNNnNqdUhwc0N1NFAxOGswTjBLWEJ3Ug?oc=5",
+   "date": "Sun, 20 Dec 2026 01:10:00 GMT",
+   "vu_le": "2026-12-20T06:40:39.201487+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "The 1-Minute Market Report, December 19, 2026 (NYSEARCA:SPY) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMjk1c0x6NHNidXVMOHNaV2Jvck15ZUlDVTJaM05maU90SHBUN3AtNnpaV0xZYWt4eUZ2alJBZTdTYnM0RFhIdTIzbDNXemphTFY4cDVfRlhDa2N4YVh1Tl9RdER2MFJMTjdLSUpTSDhHMmt1c1FMaGNTR3ExWTVuM0wxUEpKV19ETHhuNg?oc=5",
+   "date": "Sat, 19 Dec 2026 15:45:28 GMT",
+   "vu_le": "2026-12-20T06:40:39.201487+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "AI is not the only threat to IT stocks; GCCs are eating into market share, says DSP CIO Anish Tawakley - Fortune India",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeEM2ZnhEdVBzVXU1cGxrQzJoV0pySDFNT19taTA2eUpIek9IUEY3QzA5MFVzOXRNTkFtaVJGSFYzYW9vWVR6dmVDRWlVekJ6eFQ0ZHpjYWxsTERLa205ZWNjYmlwSVN4UjZ4S3lzOUFyRnFVVjlHaHdRcWMwdmpMcWNEYXNEVEY4M2FqY1NUWWNRMXh1c2JUNVk4U1hJQ3JOVUxuanlFa3BlTWcxTGVDNkxxOWRVbEpkbVlKOHdOWWZfRXBqTE1wMThrck16U25ZaDdidjVwZmxxTEE5dkVDeFc2X0jSAfIBQVVfeXFMTWM1OG5mSjdXSnkyMHg3bVJSSTVNTmRTVFNOYXhWalhCTERLV1RuOWZHWWo3N1NNV3RVOVU0cC1rTWw3ZVJmdVU4bzNxS0Fkcm5GdmJIdTdPU0tlb1d4WVpVUzI3MWRPRGJTSV9VTUxBVGgtWnBMdUxjSHVHOHFyQW1Gcm9DRDkyX0ZkZ2pBY01OZGNKUzQwOG5tTTFKX2N0QWlnYmJGVlozZE9VR1Z3TGVUSHJjZTRoczBhcGVwMmhhUkE3d1c5c01MeExCTlJSSzc3anNvemExa0xSUG4yV21JQS1xMDhFVWF3dERWaG5hX2c?oc=5",
+   "date": "Sun, 20 Dec 2026 04:57:38 GMT",
+   "vu_le": "2026-12-20T06:40:39.201487+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTk5qYWV3RlZXNzNUYTl1aDRrLTVxXy1SMXk5SFFScGJKWXVnOHZhSnQtOVBaUGxRTHVfMlQzdl8zeF9MWl90UEprWEVUeXdOeGxMZ09KQ1E4dkQ1OVRtdXpJOEcxTF9BR1RrdkxTVzgyMzYzX2daTHFUbkxmZmZVOXZpcFJyOUZEUnIyQ0UyZkFBSUxhQUtB?oc=5",
+   "date": "Sun, 20 Dec 2026 06:18:00 GMT",
+   "vu_le": "2026-12-20T06:40:39.201487+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Graphique interactif du cours des capital-actions Houyou Inc. (562A.T) - Yahoo Finance France",
@@ -6510,62 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQcEZLN2hYdFYwLXFpZkRwdGtoV3VhUVhrT2VaXzlvSXVySFNYV2dkZFVsRUI3SmR5ek5Kd0NnVzdzd1FyUUJWZndfYzEyV1djSU1NR296cjdYSWgwWS0wenZ2dUJyZkl4MU16Tk1uakhzc2RiVGJTWUllZTRZMktPUFNmR2I2dXJBd1l0UXYyRWthdXZiTkxBRlhOamJteHp5U1VGWmplQ2h1bm4yOWNLQy16eDgxT0ZlNVlhMWNTTC0tUUM4UkFUX2RfekxuX3BYRVMwbHZaLUFzU19USzhlaXh5WGxxSWRwYlQ3Z01YeDBKOE1BR2pVRnIwZ0k5OTVFOTRJdEx4ZHNkMExzcmFKNDR0ZGp4UTU2a0I1aERtX2hBTDA?oc=5",
    "date": "Sat, 19 Dec 2026 15:50:00 GMT",
    "vu_le": "2026-12-19T18:00:40.143063+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSXJaMlVNUU9vWmxMaUVOTDdaUGl2NnN5dHhIRnVwejE2STV1SUMwRGhkaDZ4aUR3WnU2Z21xSFJCM0EydHdDYWM4SnNEMnpIdVVzUkQzVEtqSi0xTjhjNXpsbi1uSFZpUGFCbHQ0bDZ5S0FIOExzUDFqc0lSTGgybl94TGtXMzdaWE1JSDdqNl9kSjhheElHNndfV0JfLVlKaTJ4VWMtbFFsTHFNUmRmQThpWnI3ZDNKM2gzU3dR?oc=5",
-   "date": "Sat, 19 Dec 2026 10:17:00 GMT",
-   "vu_le": "2026-12-19T18:00:40.143063+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQXy01OXAza0FVeW52X2pzMm5pTXBHa3lEbjl1aGZmd3dveW5FRGh6T0FIV1hpQ1hFZElvN0k4RS03LTY2cFFFNHd1WFJUNjgtTlZWcWNaTnZNOFp5R2RuWXo0NmctREhsZGlydlJpczFJMHRpWUNwelZ2Y2s1UFdaZ3p0cVpPUU1rSFB6UEJUZS15Vl9oc1lBRkF1UHF5UnVVb2tqNWhUN1RDNzRNVzNKS2YybUxqdFFZdTNsV1FrSGt0SkNZSXdZYkZKbHFCNkVBNFFXLXFFTGY3NklnME5jNjdSUnpXaElrOGlPeDZZS3k2Q25uMHhNZFVVUmlKQUlfVWVLTklyTQ?oc=5",
-   "date": "Sat, 19 Dec 2026 15:53:50 GMT",
-   "vu_le": "2026-12-19T18:00:40.143063+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "TotalEnergies, GIP partner on $1.8B African oil and gas infrastructure deal - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcWd4M0EteElrd1I5V0wxeFZoYnBnVUY0a1pqLWdsSmhWVnd3dDFKc2l1WEthTURITjdpaGVvTXBPTzAwbHI5aFpXMFp1TTFTdThFTHhpcHBwTi0wa3dVdEFsSVp3TDAwb0Utd0M4a3FTZVJRbk8tX0xpTEtYczJKMlAwUHNzWWZsVFllVnJkX3AyZVJ0eDhsZFJVdnBMOWpyVlJ6LXBKdVFjWTBqbF9IU1FJVFhTbGpqdERWNW5UbzY?oc=5",
-   "date": "Sat, 19 Dec 2026 00:53:11 GMT",
-   "vu_le": "2026-12-19T18:00:40.143063+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObnhtdVVkb1NkdmpQSTQ5Q3lyQVJvd2VuTFZzLVl2MjFqNFZHa1NWeFdrZ1RDZF9IcUI1amV5NDJFdWtKdWNRRU92Q0E4SkVLT3lEUlZpM0dSMFJ1T1ljTjBfXzQxRFlCYW5TNWNyOG1LWFREWEw1WWhnWl9DQW9fZjFnVlo2cHJQWXNjX3dRVk92QzllVUNnR0JvVFY5WWpnYWpNVUxQTmlKZ1RVNmtLRA?oc=5",
-   "date": "Sat, 19 Dec 2026 16:45:46 GMT",
-   "vu_le": "2026-12-19T18:00:40.143063+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Paris engagée sur la bonne voie - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUWNiRlA2ZUlCS2tVMFhud0pNdVRtbE1SMkpQRm1RZl83ZDh4eWU2MjQ4R1gzZFltM2VMOG9WUFRCQjBrYnRZeHNmY0NVOEJPUUFyTFNUYWo1aDJQN3JjZFdoVW1WNlpaVklna3JZaVJQNllWRERfZ2g5SlRLT2wtR1NsMi1ZcTVoNDRJeVJTR0h1cHRwVzRyWXExUC1kVzVGM0VtUXIxNFd3d2Q4RmJtUXEtVFNqYmZHLVo5Tmluc05NMTYzMmJCNWhDN1ctV3RlT0lxTGpoY3h0MHlSdkFVcQ?oc=5",
-   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
-   "vu_le": "2026-12-19T17:50:41.092972+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les pressions énergétiques influencent une série de décisions relatives aux taux d'intérêt en fin d'année. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMDlsbEo2QUlhSC05RXhFZ0FuckRTZTVDVDlxMXdGeHg0QW5CcC1vSGNyVnZEOTRwMWxqZ0dWOXBNWmpJeFhpZ2VEdnI4MVI1U204WTRfM2lzLUR5dXFSdWU3aGI5cHItNHVWQmJjLVlMM3VOVEJIVXo4QTBJWEh5SW9iOWlSSG82RDl3LTE1dw?oc=5",
-   "date": "Sat, 19 Dec 2026 02:49:35 GMT",
-   "vu_le": "2026-12-19T17:50:41.092972+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Exclusive | UCL rules out Hong Kong campus, eyes Northern Metropolis partnerships - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRWxNWkZHT0dScGFtQUUzY1JURjg5UUlxV1JDdWw1bjRXRmRBVWpwamJTcENJeUFETks0a1FSc0lvLU02MGNRT2w3c0lEV0dpYmZxZWVHdjN3alpuVHN0QU1yUFhjdHUtZHlTcVFpUFI1Q2xQWm0wcHhRQjBhRUtYSnl5M3VIaHlxSEJOZ0JwdjJURW1xTlZoelc0RHJzN09BQTl6bHFnNDRrb0M1WDBEZEMzQld6QVJYSU5oYXk3UnhTdEg2NjF1S2JR0gHKAUFVX3lxTE9FbE1aRkdPR1JwYW1BRTNjUlRGODlRSXFXUkN1bDVuNFdGZEFVanBqYlNwQ0l5QUROSzRrUVJzSW8tTTYwY1FPbDdzSURXR2liZnFlZUd2M3dqWm5Uc3RBTXJQWGN0dS1keVNxUWlQUjVDbFBabTBweFFCMGFFS1hKeXkzdUhoeXFIQk5nQnB2MlRFbXFOVmh6VzREcnM3T0FBOXpscWc0NGtvQzVYMERkQzNCV3pBUlhJTmhheTdSeFN0SDY2MXVLYlE?oc=5",
-   "date": "Sat, 19 Dec 2026 04:18:57 GMT",
-   "vu_le": "2026-12-19T17:50:41.092972+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Defensive Dividend Stocks Retail Investors Are Adding For Higher Rates - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjNMUkp4Z3c0MnlSR2VuUzg1aTFOMnVhdnctSFRkNUN0cC1ia0NkX0phRUFUSFlfUWtmZVpMaVRfa0tYY2pGYzROQVlNWGtORmVnWm1XeTNlQktoU3FUYTVvV3NvVzk3dkJRQXRVcHlLc1Jad2JpS1pBajlCV3dvOXlia0Y4WFEybk93aVFQdjdjVjlrRlBCemktenFkNjZC?oc=5",
-   "date": "Sat, 19 Dec 2026 13:06:25 GMT",
-   "vu_le": "2026-12-19T17:41:34.323630+00:00"
   }
  ],
  "erreurs": []
