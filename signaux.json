@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T20:50:38.540420+00:00",
+ "mis_a_jour": "2026-12-20T21:00:43.207821+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43779.73,
+   "prix": 43676.33,
    "devise": "EUR",
-   "jour_pct": -0.8,
-   "mois_pct": -22.5,
-   "volume": 110.4188646,
-   "volume_relatif": 0.52,
+   "jour_pct": -1.03,
+   "mois_pct": -22.69,
+   "volume": 110.97575213,
+   "volume_relatif": 0.53,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic PBC (ANT) Unveils $100 Million Biology Grants And Broader Enterprise AI Push - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONndERDhNMmVTMzdPSlY2TEtqeWdsajQxNWZ1aEpHRmx2c2pJeFNEYUIyQk9WV1pPcGdWeGc1b2dZZ1VjdFQ3QkFrSlZuaDBNamI0bS1tM1hySi1JQm1ZeENneWh5M0EyV0NoTTJwcHB0dnM4WE01dk9XWW1lVU50bzk5SUhaOERFbVRsYVhyNV9mVmo2RGVqXw?oc=5",
+   "date": "Sun, 20 Dec 2026 09:07:17 GMT",
+   "vu_le": "2026-12-20T21:00:43.207821+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Graphique interactif du cours des capital-actions Masivo Silver Corp. (R74.F) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KbG9BczkxVTFuR3Yzd2J4UmpPLUZ0SThiYldBdUh1RVExXy1BLXZwVWFEZ0tyNkRpQU9jLVVRdXJldU4xeENtcUlqTGg2SWNIV0NMTGZFdGR2T1k?oc=5",
+   "date": "Sun, 20 Dec 2026 17:53:28 GMT",
+   "vu_le": "2026-12-20T21:00:43.207821+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dow Jones and S&P 500 Weekly Outlook: Will the Santa Claus Rally Continue? - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRDhiTE1WMXkyMFVId05sV01aaDNtY2Rsc1o4Zm5KN0xzZGh2VlZLQ3ctUW53eEhiLUgzamR3TXhRSENPaUJBODVrbGdFQWwtNGhkMk03SjRiUFIwdUZvR2FMR3haZTRqOTd0S3dsQ21nMlR5RHlpMThPdTVfREtDZUpfaVJCT0ZCczlzQ2xIQ3lSTjk3NDRSc1dIN1pOcWxjZ2JmX1daOXNVSXE4RXVpdUlDMWVjY0Y1cENVRTY3V1ZnYUpkajlZ?oc=5",
+   "date": "Sun, 20 Dec 2026 20:50:04 GMT",
+   "vu_le": "2026-12-20T21:00:43.207821+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "U.S. Commerce Export Blacklists Reach 3,765 Entities With China Holding 71% of Tech and AI Designations - MLQ.ai",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZmRSTVdNSmdrMVhJSUJBWUhWTWVQeHBVSmZTTnNWa1J0LU85MW5OWDNOWlVCNDE5Z1VqWmtYQWFWMVhqZUdCVnhUNmNwblBVQ2xxVHBPcFhaX2RHWi1kSnJJcHBvZmlTRGd6MlktbmtOa2IxcHg2QlREQzNPSTJtVURXN0dJWG41WVN2NU5FSW1lZ3lnajdZMXphWFBKNkxtX1pzbmtoRDlQS2EzdEF6ODZDSGRHSjhOdjhRWQ?oc=5",
+   "date": "Sun, 20 Dec 2026 20:51:15 GMT",
+   "vu_le": "2026-12-20T21:00:43.207821+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "How Warren Buffett viewed a changing Miami - The Business Journals",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObTlkYXN6QktiaDZpdFhQOFUzeUlqOWtId19xN1oxcFpkX3o3TldFeV9zdDEwVTFaS2pHYWNkQ1hWNGl5a1cwR3NOb0ZPOXVvVzkwZU8wNHdXQUZZVmU5cmRLSHVLYlc3OUE2aUV6anRMTFdXS185Z2xCTjZlTzRVV0I3cWVsVko5SWhad0hxR2JGZEM4ZXdTYjBJTEZCU0k?oc=5",
+   "date": "Sun, 20 Dec 2026 18:25:00 GMT",
+   "vu_le": "2026-12-20T21:00:43.207821+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Broadcom CEO sends a strong warning to Nvidia investors - TheStreet",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUXhJVjA3WmdzLVh0OVhZeWEyMEpyUVgtdlNXMFZnRUlEX0djdkZKUncxdGZnM1d4LVhpZkhIMGJ1RVU3VlJKTUVVNUN1OHpDN0o4dUp0SWZyWTJneFQ4d19iZjAtU2ItNDdQWm54SFBrYnhycUpVWkctanZkMlRjc0pLZHpjRFh6WGVqTk1aS1VwVlV6OUVwNnNCLW0wSUU?oc=5",
+   "date": "Sun, 20 Dec 2026 02:01:00 GMT",
+   "vu_le": "2026-12-20T21:00:43.207821+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Blocks Claude From AI Model Training Use - The Tech Buzz",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYTMzMnBWU2NjNGxObndmY1VncWlwek5QTkV6UUZzXzhXSjR0NEVKenBVNEJrMHU4UHlTZUJETUFLZEdPdG5jaVhVY0hwcXZlRjVqYlJSRldrWFJLY29nUURYdjJZQlZDVjlFeDRLd2EwUVlOU2I0ekp4ZXktYXlJb0ZfVC1oS1Z2WDdBV1drbkZYTkpvdDFfZDZqMXdLT3BqY3JmSlZteTZFTUNtZzhpbE0wU3hvakptODF4Y0Z5NmwyX21xa3kwQl9pSjRtSnpQNE5QaUNjNERBNzMxTU5pdUhaN1BlTThDQ1J4V01R0gHzAUFVX3lxTFBKMTZGeW9UcjFaNmJHSnNrdXkxNTFtZXh0V0lwZnZ1OWQ0azBBZExKUVMteWtzcV9jZGpTMDJocHNvWFNPeFd0R1RZamJjVjdKQkZsdU9UNmJESWcxdTRMRUxzOTg5U19kQjdTQ2dzcHRxWXo0ZEVwanhSV0FZdWtta1JiN2tHVVVETFFiX0xQc1BueEdYNTZMeU9USnJUbDlabVJyQ0luTzVCZVVidERpa2Q4SG1hZmVKaXgzMUllS0FMVzU3c1hQT1BCQVBmMDN3T0p0SndsSGViSEZtcWRjY2ZTbjVjWWR2U0RJRVNjdFlIRQ?oc=5",
    "date": "Sun, 20 Dec 2026 07:48:45 GMT",
    "vu_le": "2026-12-20T08:00:37.847672+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Binance Bitcoin Futures Signal a Continued Decline in Market Momentum - CryptoQuant",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTW4zT3hCa2FJWUEyWDFDZ3FScm04QUhVUkx0a3BxcmNUbDZMUHk3NFdPTGdYbVFRMlMxR01EcG0wa3lQMjhORVl3eUF3cnpyS000OVBFWEtYLVBhV3hlRmNEN29XTnNEUU5HM2Y1bHo5NmhvRUFmbHRrTVdkUjBGeDFHNWhHOXZpTy1oTlBlUE1uYmJhT0xvc2M3eGlqWGZBQmQ3Z2tPWmZNUERNdXozWU11aVEyQk5lZjhwVk8xT2pTSzQ5d2dV?oc=5",
-   "date": "Sun, 20 Dec 2026 06:49:55 GMT",
-   "vu_le": "2026-12-20T08:00:37.847672+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "BoJ relève son taux à 1,50 % | 19 déc. 2026 - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TZGxFRXJmbXJDd2E4VUVMZXF0bWFRZ3RQaVhxeXhBYnBBaXRTNUcxeHk4ZVgtZlRoUUlLYV9RS1JMN0swM1lzZXBQWnhMa25KYmZfQjBiQ0twZTlPUmQ1amxKY0FYMl9FQjJWSUlsTUlSTnBpelNpUkJZVlU?oc=5",
-   "date": "Sun, 20 Dec 2026 07:42:35 GMT",
-   "vu_le": "2026-12-20T07:50:40.739396+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTlEySm1HYjNfSV95VG9CWWRNQ255bFktcFZnZTd3ajRkNk0zNzdaSW9ZUXNiZmsycTF4NU5ZTkt2a2NhOGVIaVd4RkhpWUF5RU5YYTk4TXRuei1BMDJJYzRhT1Nka1kwMEgta204SDhQYVMzaE1EazJOYklhRjVLRzZDWkVJSkRDYXB2WEoyZTBqZXloa2JZNzBBNDBVTUM1M2otWFVOTFNDenhxNXBMQmV0Z3hzSjl1YnpxZElKN3JBRjEwWEU0?oc=5",
-   "date": "Sun, 20 Dec 2026 03:56:15 GMT",
-   "vu_le": "2026-12-20T07:50:40.739396+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours de l'or la semaine prochaine : les investisseurs restent prudents, les perspectives de reprise s'affaiblissent. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUN1UzJEdEVDQ1VyNktmVURyZnk3T3gtNXdKb2tyV0VycFBFYWY0NHd4STZyRElidnFxLVJUY3FLbjg4ZDRWZ1FGa3dQR2l3SXF0Rmc5NDByQUN1OUlqOXV3UjY1UUlwOVAxczZjTVNiVTJVWWxQbjJ5Rmd2Q0xyQ1ZKc0lIbWJFaThnXzJfTlVjRVh2RlE?oc=5",
-   "date": "Sun, 20 Dec 2026 04:42:15 GMT",
-   "vu_le": "2026-12-20T07:50:40.739396+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Who’s next as China widens science corruption net to civilian researchers? - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0ZsSnI2YTR1eUcyRWNBRmc4YkIxRmM1TXg3WjAtZWs1MkM4MVFqamV6WXVrczFzYk9DaWtjNTBxTW4tNUlZaWJDWkE4OTNDREU4V3cwZ1JmZUZXaWdSTVNvaXktOEJVQnJPbGxoeGxpYkI3ZDY0NjQ2dkp5cmEzNmRYdHYwNHExRlBEUE5SdmZlcC1ndlN0TkFVQmJFdTVGSE1EY1NnaGxaZEpOWmt5NTJiWWdCYVoxQVlWeVM0MXh1aEXSAcMBQVVfeXFMTVdGbEpyNmE0dXlHMkVjQUZnOGJCMUZjNU14N1owLWVrNTJDODFRamplell1a3Mxc2JPQ2lrYzUwcU1uLTVJWWliQ1pBODkzQ0RFOFd3MGdSZmVGV2lnUk1Tb2l5LThCVUJyT2xsaHhsaWJCN2Q2NDY0NnZKeXJhMzZkWHR2MDRxMUZQRFBOUnZmZXAtZ3ZTdE5BVUJiRXU1RkhNRGNTZ2hsWmRKTlpreTUyYllnQmFaMUFZVnlTNDF4dWhF?oc=5",
-   "date": "Sun, 20 Dec 2026 06:00:10 GMT",
-   "vu_le": "2026-12-20T07:50:40.739396+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "ICE Closes MarketAxess Deal With $5.9 Billion in Cash Consideration - CEOWORLD magazine",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmVVNk44ckNaX1RESDJQcl9iWGtsWUVabWFEejFYUEZyalZTVmRuQ3RaUmUwbGkxMlJNS1FjV0NoSjk4eTA1YUxSM1BwUjdIRnlYQ05RZDV1Z1ozay1XUUxlY285MXBCd3lDSVR3UkNLVG1xNXpCaUxGR3FjWFpsY2IzSW0wOUR3QUM5ZnVXZUM4T0tTYzNxSHhYU3U4Xy1I?oc=5",
-   "date": "Sun, 20 Dec 2026 07:03:51 GMT",
-   "vu_le": "2026-12-20T07:50:40.739396+00:00"
   }
  ],
  "erreurs": []
