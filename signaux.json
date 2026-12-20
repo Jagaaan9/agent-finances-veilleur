@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T13:45:38.272336+00:00",
+ "mis_a_jour": "2026-12-20T13:50:40.061347+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44190.29,
+   "prix": 44241.22,
    "devise": "EUR",
-   "jour_pct": 0.13,
-   "mois_pct": -21.78,
-   "volume": 60.52895823,
+   "jour_pct": 0.25,
+   "mois_pct": -21.69,
+   "volume": 60.70991214,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3497,14 +3497,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3525,14 +3525,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSmdxUm95S2FyUmR2QmpFVVJ0TWVWZGk5UXhMaDVndl81WmdCMVhPUkJEYXB0QnJEZGxnXy1wR1pwQnJTdmdrdXVOWkphWHFUd0k4M1NRYy1QbUFuSmg3X3NsME1qdGsyZk9FQk4xS09JVXBnNVliTFl0aEVnX3Fjc3JQdV9zV2N0NUdmUkZ4b3E2VkIxbHMzX0RIUV9MTkl5N1BiVWNYdmlWVUQzNno0WjdyZ2pzSUNvM1dWTVNlWGU2b3RxUUx5clVDRkRaWU5WNjlYVjBKdnY0aHV2V0N1OFhVN21BWjF4UVg1bF90akxlV3Y0c0dYU3UxQ2pDMjRlOFhCbG53YS13THFKMGN3S3FMU1pucTZZbDN1eDcxWmFMZw?oc=5",
+   "date": "Sat, 19 Dec 2026 13:54:07 GMT",
+   "vu_le": "2026-12-20T13:50:40.061347+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Graphique interactif du cours des capital-actions Petra Diamonds Ltd (FPO.HA) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yWlVxR2g0a2Zkc0ZBdElYekNfX2xUaC1VZ25WdTJGa3ZoaFZhYkxBZm0teEk1UzBvRmJWSnIteDdYV29IazlsN2I1b0hocXdBY1hkdFhubWJnN3dn?oc=5",
+   "date": "Sun, 20 Dec 2026 04:32:14 GMT",
+   "vu_le": "2026-12-20T13:50:40.061347+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Is Now Raising Car Prices: Stellantis Plans U.S. Hikes in January - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOGNJM3dSc2xJMVloN0RoTUhUcFQ5VzJOd0w4NHBYSkwyUU1rZXQ4d1FLS3RwWTZVbmt6QzcxYTY2Y01Oeks3RDRyNmwyTHd6NWZvZ1lncXROT09jczVSZDFMWWRGSUJzUnQ1Y1RjNl9jbHp3N29tTlNub0Z2S3RxNTdEQjBWQkpCNkp4cU9ydHNHWWNab0NDZjBDTmYwWlc4d0xKSWRqTWpySkczQVBGU3ZLUXU5S09VY243MkFBMEo2X0YzQlhDRVgxYXhtTTEzWTJKWThGUmlmWWlmbXc?oc=5",
+   "date": "Sun, 20 Dec 2026 13:03:00 GMT",
+   "vu_le": "2026-12-20T13:50:40.061347+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Palantir Calls Q2 \"Otherworldly\" and Raises Guidance — Will Jackson Hole Derail the AI Sovereignty Momentum? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRUtic2RJVE1XTVltRXBkMHU0dUF1WkhhNkNoMS15Y2xlWXhReDFsU0dSRTZ4cmp3N3BGazBKSzc5ZkJ0Uy1qZ1lULUF6RVdyWms5R05LRHR2TE1tNFNqc2lPd3h0dk1BNVV4UjB5WFRpXzlYSEdzeDRReDR2UWxkVTQwaEJCdWZobUhsMk5mblhteUV3dVZhMUNsaW9UNGlpNmxKRDRFSng0NnNkVmloS3g4NzVMbEt5ME9WM3l4SEJYRVk3WjFfLXZtT1ROODkxN2JvNTIwaGxnZ19LeWVHVEFQU0czNDBkZ3FjS2doOVY0cEs5S2Q2TTFSRW9NUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 19:55:42 GMT",
+   "vu_le": "2026-12-20T13:50:40.061347+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Qualcomm Falls 7% After Q4 EPS Guidance Misses by 12% — Automotive Hit a Record $1.6B - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUlJMN05wR2dhMUcyWFBPbUpIQ3hoQTBJdHFzRUdDRUc4LVVzWm1lb3JpV2FRY3cxY0hPOGpkMlF2NDFMZVg5MTl6eDhQSlBlUmRkTVVOaU9ZZmNFMmhCYnFSbzRyNGgxOTVfLUdXeW13aXloUXFNemRMN1diY2VJV1hUSG0zTmsxTW9WRzFkcUloZmdTU1dYZjk5eEN6OWd4MlVDX25rblpGVlVmd2xDUjFwUDRtd0ljb3Zsb2dNaWpuaVBWTVR6ZmRtVE8?oc=5",
+   "date": "Sat, 19 Dec 2026 14:18:01 GMT",
+   "vu_le": "2026-12-20T13:50:40.061347+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "iShares MSCI Emerging Markets Asia ETF (NASDAQ: EEMA) Stock Price, News & Analysis - Kalkine",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93d0M4eDlQLW05WGNBZWdUTnZ4MnFmZXpmcXRicXJwUlduSHdBemdKVW9SVUoxdC1BMDc5alJRclBHZmhKXzhtaEh4N0gyWV91MmdLc2JB?oc=5",
+   "date": "Sun, 20 Dec 2026 12:47:09 GMT",
+   "vu_le": "2026-12-20T13:50:40.061347+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "3 India Export Stocks Investors May Watch After New Trade Deals - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUWl5eGpBMlRnX192b1JaNWNSNGpyOVJjZnNGYXc5Y2phUXdmV1pKNU82WTIyYjF5b0g2MmFxUm93Z1dmYTlCYUxLR0Y1QWlnT0VIbS1mM3hQdkJlUnN4TUljQnpaUFQyeEF6cVQ2NHlSTzByRDNNbEtFTVMtMDBZcERBeFkwQ19naFNuejIxaENSZnY1UHJxaUFHY0JuX2hHellXSWVDSllyaXF3UG9pQndTYkVLTnIwUnlONnZURFpoaUh1dHRxdi1uOE5UekJRMHlzanZFUkI2SXlLa0RPTW5wTGZzUTRK0gHuAUFVX3lxTE1SR2tPYW8ybVVncFdlWjNWZEhrSnFLOVNnTUZUeXV2YVRhMHNrLVcycDBvZ1NCY3RuZHRRbHJ6ZGRDdjROUGNyTzkydm5BZ3lMQmhSRGFNa2JINkZjdXlUS1YzVEFfTjJrSEs5QVBrTlZZUUNHNjI1bkZNRzRZOXRJblNRbkZEckFXM2ViNHZuV2FrTUVWVXFqWHdjZ0ZwaWlMb2NCaUI3NE1WM2E0UElGc1JFcHJ3MzZzazhlV0RSYi02WG01c1duZGoxMVY1S2hYYVc3REI0bnM1N193WGZEQXpLZmpGVzcwVUw5UlE?oc=5",
+   "date": "Sun, 20 Dec 2026 11:09:49 GMT",
+   "vu_le": "2026-12-20T13:50:40.061347+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Cryptoquant CEO Warns Bitcoin Awaits S&P 500 Macro Bottom - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTUZ4UkpabzhGUmd1a3lWdzVOZE1zSGl3WW5ZWVlnTHZSMTc0MWxwNEVDMFMzYVlSUTFiMV9nVkhKcVMtSVNUM01pMVctVFd1VmJNQ0Vma3VwNG10UjJsaTRHTldSVWpnVHF3Qy1jcldnRjBGM0FQVlFWbXJtcy12U054WDFQMFZfODBBMFdZcVlBRDJMMmkycldLalpIZWc0T3FV?oc=5",
+   "date": "Sun, 20 Dec 2026 12:35:40 GMT",
+   "vu_le": "2026-12-20T13:50:40.061347+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Dump Claude Campaign: 7 Claims Checked (Dec 2026) - explainx.ai",
@@ -6510,63 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LZzVPb3Z0SjBPcTZiRUdJSk5yZG5VTkZCNWVVWWl1N0V1Wk1RUm1IVDJxdzV1c0pVMWpSeFpqdWR2N1hVUzBtNnBwSFVuSE9LUFBKaElrQWlncUpWejVjYmpvVUZYd29OTV9adTNfVmZSUk40QW1yRTQtbw?oc=5",
    "date": "Sat, 19 Dec 2026 05:08:04 GMT",
    "vu_le": "2026-12-20T00:00:39.555470+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Dans quel état se trouveront les banques centrales à l'aube de 2027 ? - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObjUwZnZKbENVYXhEQU14RWExN1BLSFVMdnhXdTVYNkMxSnlzMVpRYnItSWFYYXRwZFVCOEtkMmlsd0VDS2ZZZnoxaEw0TVdSaUZMWkNrM29QY2h5bmhsLU1BRFo4MVFmOU12WmFEQ2NNeXFfUkxDNVZoZmR5X1IxUVl0UUp0TmUxZUZ6WXBENjM?oc=5",
-   "date": "Sat, 19 Dec 2026 02:23:11 GMT",
-   "vu_le": "2026-12-20T00:00:39.555470+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPODkxUGpuQUNobDJfdEd5X2dVdmJBUHZhRHotcURNclI2d2FoMGxSWUU3bUsxbFNSNFFtSG5ZNlBzYk1aVDZZT2gybUg0M2NySHVBMTk4V3hUWEVSQm9YY3dNVUVJVjlzSWh1ekdQdFR4czljbUt6X0hvQS0zc3ktUEdaeHBlZVE1U2JwTXdDSndoNzBYemVZ?oc=5",
-   "date": "Sat, 19 Dec 2026 07:51:00 GMT",
-   "vu_le": "2026-12-20T00:00:39.555470+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Foreign investors shift focus to 'new India' in search of growth beyond AI - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSzUyZUE5UzNvR3lIaDBpUVJtRHI4OEZ5cmk1NWEyVW5adUpCSEZTV0tXZThOSURGQ3ZUT3lpQmlvMWd5VDVxSG1zUUtKT1dZczVyMVg3WXItWnFCRjc5ajltenkwc252UjVnSFJ2ZHE5bVl6Q3BxcktIYnZ1cm5IU2tjMXRzN2tWUXk0X3RNYkIxVnZrNVczcVhkUEZLbEFWX2ZwanJxUVJjandVREFuc3cwb2IwdzlScXVWYzdtS0w2emZSOThmZGNfVGJTU0xWYjFCU0N30gHbAUFVX3lxTE45ZVVqOTEtbnpoM1ZpdjRZdVQzajRPck8xNW4zQnRqMm5vY1RESEFzd0NZajlqS3VieWlxU3RNa1RBOGVZWXAtNmhGd2NlY0UxR2dRdUpadS1nQkl2MnE1bmRQR0N3cGY2cjN2T3N4NUFsZEF5dHBlRlkzMG00N1U0RXZuZnAwZnZNZHVJTXpvUmlKVk1GSnZQdW5hQnV4SkRfbHhTU3RIVUd4ZmZYT2lHb0RJTjZjUDBKdnJNSFlXMVFsWDByUjg5YnJpZXFDQ3NTelJYd2dhZEhRYw?oc=5",
-   "date": "Sat, 19 Dec 2026 03:36:54 GMT",
-   "vu_le": "2026-12-20T00:00:39.555470+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Dassault Aviation société anonyme (AM.PA) stock price, news, quote and history - Yahoo Finance UK",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9zLTFnYnF1RjdFNVc0WTlKVlZsLWhCcDdLMU9kdm1WVUZTRWlHeWpZWlRzaVhPbENfYWlDU0c0c3FzZjJNQjZINE9JOTVNcUVUZ3U0?oc=5",
-   "date": "Sat, 19 Dec 2026 10:44:54 GMT",
-   "vu_le": "2026-12-20T00:00:39.555470+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOTVh1eEpWT29DMlJ5N1l6NFUyZHRkQUJhTV9GRUNiaWN5UUJFZW9rT3dFSm1OUmpEU1d0bFJpbHQwUGQ5T25VYjZjczNBUzdvZm5lMWpqSmFPMDM2VkwyZUFKWmEyMFVHQXBKWVU0MW5NYVJuZVRxTEJ5OVpSWHZYVEdMcTZwd1lyV1VfVDdLT3h5S2VaWWlRN1Q1Uk9PYjhBWEpIelhIUjN5bjFsTlRwc0ZOTzZCemEwLXpSYjQybFpPV2gydlRTcl9lNmxHMWNtRmUybjBHekY4TWh4cEVFVUtBNVVqZjJYaThwQUVHVE90bnE0TWctYW9aS2RoTFJZV05XQzl4QTAwYXVE?oc=5",
-   "date": "Fri, 18 Dec 2026 23:54:38 GMT",
-   "vu_le": "2026-12-19T23:50:39.482558+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Former employees say OpenAI and Anthropic prioritized winning over safety - KNKX",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbk1PcEdaeE9mNVhxUDZ2czhhWl9OOVN6SUR5NmphaEZMcWhXaEh6VmRjZ1BQWmJMdU9wVjdOVDAzNzR5akFLYUZ1MkpEMmdERTRrUjk3RW1xLVlXbmRPbkFHaDZtdy1fa2dMQkZfQlJxRGZtZWFfX3VtUGM4MFRiejlDQ1BLRzRmWXRlcl9pbHQ2MEUzTzEzRUlXbTdFeWpIeGMxRXY4T2c?oc=5",
-   "date": "Sat, 19 Dec 2026 10:00:00 GMT",
-   "vu_le": "2026-12-19T23:50:39.482558+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks rise for third day but Micron stalls chip rally - Moneycontrol.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV2ZmbU1kbWV0RXZzMHJLd01PM0VmcUZ3Y25zcTVLMDNsZVRNMXpPSUpobWtpSTFmS0dJLXBIUTFSYXhfZWZKQmhWYmhlTFNNNTBUcHVvTE5QSmczM0pWTDJBLXB6NE80T0NySTJIX0ZmMnQ3OEZ6UXJSSXVBR2lIdWl2Vl95Q1owRTloQXZxaDllSDlrMnV2RTJIXzhUWm9wQnZGTXc3bm1tZFdrQ1BHTnk2Mzk2SHZEd25J0gHAAUFVX3lxTE1PU044cjV6TmFjbnhSbXlqMF9jTHVxM2xvamhKb2t1NFFQelFhcEZjVm9qZ3owdzlkU2lsQTlSSG9qeXBfV2U1OGYyUlNrSmtQZC12MjBsbmlud2ZmZjl6YmhuVF9JaC1zdzlHQlpFQmJEa2ZiMGVxdG5zY2d6OFBtbEx4bXhRczV5T0poRTBzVi02eFdZb1FiTi1sbEpvVm1zWVNEYS1aQWcxcEowSUdZUXdGa1kxd19sYlZMbkVkaw?oc=5",
-   "date": "Sat, 19 Dec 2026 04:28:51 GMT",
-   "vu_le": "2026-12-19T23:50:39.482558+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street rebound lifts Santa rally hopes as VIX halves in six sessi… - Rich Picks Daily",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa3NfTGV0WUd4ZG0yY0otdndnRnlVUjdaWTNKb1ZjTE5QUHBFV0VPOGpIcVBib05pS19WMHFLZzFqbDg3VmJGVTRVR25aT3dwQzU1anV4U0RYTVVnS0txclFPVWo3Z2lOeU0za0NTMDJ3elh3NlZXVEVjNnpmdU1lRG5KeHJOVzZGdDJIcS1HWFljVTZpemo0Tzk2dkI?oc=5",
-   "date": "Sat, 19 Dec 2026 00:00:00 GMT",
-   "vu_le": "2026-12-19T23:50:39.482558+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
