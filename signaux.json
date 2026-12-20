@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T18:20:40.364299+00:00",
+ "mis_a_jour": "2026-12-20T18:30:40.756435+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43824.26,
+   "prix": 43823.92,
    "devise": "EUR",
    "jour_pct": -0.7,
    "mois_pct": -22.42,
-   "volume": 108.00261345,
+   "volume": 108.04521488,
    "volume_relatif": 0.51,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Crypto",
+   "titre": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZVA3cFA2cFVqMWlobUNqbElpeUFGRmRWN1BLLWRNWmlkS3E3Q09LeW9pd0NtM2R6WHFMSElCaktWemcwbGlBZ1p6TkNFVXJCZ29NMmdzdHlsS21iemtQSUxyVU5GS2x6QXJmZklGVF9HMlhYNGFKS3pZZ1V4NHRRUHVHYVF0MTNOdnRiSFdJVi0xN1BJNktwZXY1ekdZcGc5ZWV6aktma285LTBfbzVsdVN5MWRJdW5hLV9YY3JPYmZpSzVHbERiX1p0ODBxZzRpcG1UWEZlZVdNMTZsQUlabkxuY01ScjdweFE?oc=5",
+   "date": "Sun, 20 Dec 2026 18:23:00 GMT",
+   "vu_le": "2026-12-20T18:30:40.756435+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon - TIKR.com",
@@ -6558,13 +6565,6 @@
    "titre": "Hong Kong Ballet’s Nutcracker makes the case for artistic innovation - South China Morning Post",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWpia1ZQbjNNX2V1VlRzQy00bFRKQW5pcFJJQWN0SWIzdkdKRUJYMHVlR2NnUUIwaDhwMDI0N1o1WW9jX0lRUldtS213bVpMUXJ0TE5GQ0RVUnNsakk0a2E5cTBEWjZsTFRFWUd2RVVkdVowVUhZbmxwRFNRREFwSzZjV2xGVHd0VGpmemFidkE5WGlLOG1VVWZNOUp1dlJCRlJSalgxQWVJcG5VbElwdE9n0gGyAUFVX3lxTE41amJrVlBuM01fZXVWVHNDLTRsVEpBbmlwUklBY3RJYjN2R0pFQlgwdWVHY2dRQjBoOHAwMjQ3WjVZb2NfSVFSV21LbXdtWkxRcnRMTkZDRFVSc2xqSTRrYTlxMERaNmxMVEVZR3ZFVWR1WjBVSFlubHBEU1FEQXBLNmNXbEZUd3RUamZ6YWJ2QTlYaUs4bVVVZk05SnV2UkJGUlJqWDFBZUlwblVsSXB0T2c?oc=5",
    "date": "Sun, 20 Dec 2026 03:30:05 GMT",
-   "vu_le": "2026-12-20T05:00:38.576767+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Nvidia Stock Price Forecast: Seven-Day Drop Ahead of Earnings, Can $200 Support Hold? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOenhfM1gwc2toSmhETE9vbHZUMVpUQnZnVWxzTDl5SWdDSm1IalRVSF9OZmJ6eXZuRThyU0VVYXNwZVg5NUxiUnNuX09qUlZ6cVBBTUdtWlZ6cjN5cEtNQUQ0MW1EQ2lIU1BPVDNfVmtlUkZJckhFbmFhdk9kc3NxcGtRMGtpdDQzbkQwUWlyYThjbkVjOU5yU0tOSEotNTA4V2dfNTJzaGx1NnpBTmR6Z1hn?oc=5",
-   "date": "Sat, 19 Dec 2026 16:34:29 GMT",
    "vu_le": "2026-12-20T05:00:38.576767+00:00"
   }
  ],
