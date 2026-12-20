@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T19:00:45.267451+00:00",
+ "mis_a_jour": "2026-12-20T19:10:39.749863+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43922,
+   "prix": 43899.18,
    "devise": "EUR",
-   "jour_pct": -0.47,
-   "mois_pct": -22.25,
-   "volume": 108.47623956,
+   "jour_pct": -0.53,
+   "mois_pct": -22.29,
+   "volume": 108.80885796,
    "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Deloitte Forecasts Hong Kong IPO Fundraising of HK$420 Billion in 2026, Up 47% Year-on-Year and Ranking Second Globally - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfZm9PVXhBYjJBaFZ4VVUwZGtSNGtsLWx1QlJEdEpQV3pab0tFRndTZjd3X29fTjZUZlJyTUROdzRfYU1LNjNQYXJCemVmZERuM1Z1UFpDTnM4VVRaa2ZyWF9CMkoxWWhxTGkwQmhoQXpoaThDUEE?oc=5",
+   "date": "Sat, 19 Dec 2026 23:20:21 GMT",
+   "vu_le": "2026-12-20T19:10:39.749863+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Palantir Beat Revenue at 93% Growth — But the Stock Just Pulled Back to $171 to Test Support - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWVFqaVpDQ3ZILTNHNWRDeVdpNEJXeThsVnh6TUNvQVpDZ3prTU9pMFpIVV9QMEgwS3JUaG1ESUoteGFNZ1ZIWm82UmtsTlJZd0JEVEFwa3JZMUx0X1JIVlNjSnppZWVtak5OVmUyOE5sWndWNF9uMElPVEJLSnVwcm1HaDNBbzFUY3BJSU1TSjlvN3oxZGo4aEtNMl9JSXg0VGxLTk9GSWx4M1NTZHFBakhQdklXTXR4bE9HT3JVV1lqS3N2TGJqc3o2SnlFbzZfNzdNb2VYbklXcy1ZN2Vqa2gxRQ?oc=5",
+   "date": "Sun, 20 Dec 2026 01:50:17 GMT",
+   "vu_le": "2026-12-20T19:10:39.749863+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 20, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOXzNsaVY5RkQxVTVwTmdqdjBVTmtzUllITzdIQUlVVHlDVUNqcEFFLWNCT1BEQ05WaVpnTTJ4UG5LTDB5RUp3NE5zNUNyYTBqd2hVT2JLWjZaTXM0NGU3bEk5aVUwcExhbzJtMC1KdU96YzIyb2kxUW9jRC1nZHRPbFlqNWNpY0NKU0NuQUhwajdxby1Pd05BbzFzbVhEWF9wdG5sUkFPM3FCMWdRX1E?oc=5",
+   "date": "Sun, 20 Dec 2026 19:04:11 GMT",
+   "vu_le": "2026-12-20T19:10:39.749863+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Bitcoin News",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNDNmSHhYMDVHX0lWdFhYYW9SdE9HX2xlMFAxc1daZHFnY2s0c0hub3BBOWg3M21qNl9xb2lqcmtVMXZvX21YNkh5WnM1YVNnS1dESk5McEVuTVhTcTZEdnlxeW9IR2owcWgzc2NJZzRuUlFVVTN0SDR2NVNka3E4R0VZd1RqU21DdV9SU0h4dXdvRHF3czREOWRZZWE?oc=5",
+   "date": "Sun, 20 Dec 2026 19:09:32 GMT",
+   "vu_le": "2026-12-20T19:10:39.749863+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 20, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLWFxREEyTmhuTmFvXzFpbVFrbHB2aTlrVFNCU3dFUEg3Q0c4TWhLVmFjbHZFT3pxX3FNY2xVUzY0bjRJa3RkLXFxM0FDRjBvcFFVMlB4ZnJrd3RGel9uUUxpZGswMHVmSWdRSUtxaFJrTnczbUFPTTIxSFYxSHNhUGgwRldwZU04TU5jd0ZVcFIycTdHRmFqZ01CWS1NQ01vZGt4N0lkM2hpd2pkclE?oc=5",
+   "date": "Sun, 20 Dec 2026 19:04:10 GMT",
+   "vu_le": "2026-12-20T19:10:39.749863+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 20, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2FOZHZNTndKdE1PUGRueWJuZW55QTlJckdTQ0lhTFJ2b2RQNkRIZFR5NGo2X0dtblBtM2NoT0xVQ3pHTjNJejNVUEVIaUItQ3drNmlkMGdmNkVMc3hBMm5iNkFDanJxamotZmVSNjRCYV9Gb3dJaVVZTWdGdG1PcXdMbVVRNjVteTFvVVFxWFBmTVEyYnpRYm00UGJjQlpGOEZEZXQ5d0k3eXA5N0pZcnMya0M?oc=5",
+   "date": "Sun, 20 Dec 2026 19:04:10 GMT",
+   "vu_le": "2026-12-20T19:10:39.749863+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Livret A : un taux proche de 2,5 % envisagé pour février 2027 - Zoom Invest",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
    "date": "Sun, 20 Dec 2026 04:18:04 GMT",
    "vu_le": "2026-12-20T05:30:38.382150+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Quantum computing fears deepen concerns over Korea's crypto market - The Korea Times",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSmJ3TDA3T2UtMGkxd1Fab2VnTWFPcUJwWmlwbmF3eUNuTFNuckUzZmZUQXRMSjhWSzJVcHlqaXdDRUlULXAxZGYxeEFaYmFUTmVEU3dQYWlGSGZ4Z04talNKdDNYNjJPTFhQaVdlblZHZ0dQTDhHUmRZckdUVFlpcHFpN3ZNdmc1aW1GWXV2UTQzTW1BdnJDMDYxMzBhZTYxMTFVRlQwc09xVFprcTZGQmM4cDUzVFFoY0R0VW5PS0MtOVhr0gHKAUFVX3lxTE43cE5kcjVid2JXdnBLcF8zbkhNS2tmU0FVV1EwazU0bmV2di0zNWFQVXJiaFE1RHp4UjE4cjFlODlvUEdaYXNISG56UVo3Q0Y4MkdBTmkxZU5ZaGlMSi15LTBXVkhMbTAtNnIySVJyaFN3c1ZldFBwV19nVGR3LUFvY01VSFR0eUxxcWZhbjZMSW1jUVg0WGg3NUFWUVFKcUwyYTdUX19qdDlYdWNJTWRJR0g1d3V2MzV4UVRHckpMRDB1Q3NWNmlxd2c?oc=5",
-   "date": "Sun, 20 Dec 2026 05:23:03 GMT",
-   "vu_le": "2026-12-20T05:30:38.382150+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin vs. Nasdaq: Can BTC Catch Up With the Stock Market? - CryptoRank",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPamZRMnFLRGpyekc5MnFyYmRtdUtzal9ZbnRBMlZ1MDlocmp0T0VqMHVYRzRMNlBDYmRxc1FyM3RDVkh0X3B1eThDWDA0ejd5NW1kTExORDMtLUc4RGo4Tk85RTlnN0tZSW1xMEFwWVM0VXYwUDN1clBIenN6alhvOEhQTnJJLW5DcUVONGJSQlVHMkQ0c3gxM05n?oc=5",
-   "date": "Sun, 20 Dec 2026 04:04:12 GMT",
-   "vu_le": "2026-12-20T05:30:38.382150+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "4 State AGs Cite Ex-Staff on OpenAI, Anthropic Safety - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzZzbVlVMXdXU05MMDFOdDd1MjQtVkdKMnp3TjhKWHFPbFBTRTl1V25vNjlzWWJVVHlFNzdkTmlCQ2ZZaW1zTWcwcFRrenpOSHo3amlWXzY2R19CUWh5Yk0wRHM1eWZVLTVsYjBfZkhhbVdmdHZuOXFqS1NVUDdrcTlza1dZZ21BMG1GdlRyQUZQR2EzaERJ?oc=5",
-   "date": "Sun, 20 Dec 2026 05:13:17 GMT",
-   "vu_le": "2026-12-20T05:20:40.109102+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic dépasse les 2 000 milliards de dollars de capitalisation boursière un mois après son introduction au Nasdaq. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVVXWUQ3UmJtUXBtVmhESFFHTVdUZC1qWUJiOG5KT0dPTnRWQ3ZoR0p6N01oZlBEajhHSFNDVmRZWEdzbWdSZjBGejRqaEZrM0I4dlk5NGJ6ckNfVG04RXhBWDRYMzQyeEk4NU83cTVtSHFHU2xFYUw2Q1FVUXNCaTFHbU1XSVNTZDRWcWJ3OEU3cTVY?oc=5",
-   "date": "Sun, 20 Dec 2026 05:18:21 GMT",
-   "vu_le": "2026-12-20T05:20:40.109102+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWl9HbVNkLUV1Ym9CVkhLREVjWUVCanNTNWhlNnhLTFVTaGsyODRhWGM4NXRveTVVTDBDaDN5aVhrRE1xdlVmV2lUc3B1S0ZqdWdrNV9qVFVyY0FtdlU2VHc3NXROeDVpOHlMQU44dXlaOG9pS3hFbnRGSlNybk92aUprMHZwaExGeno4LUk3Y3V2TWtoYTlGRkhYNG5xdXRJcXc?oc=5",
-   "date": "Sat, 19 Dec 2026 16:47:54 GMT",
-   "vu_le": "2026-12-20T05:10:38.299727+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Agenda du jour - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2piQ3B4TllnTjkxdHJranlKQTBEbXAzd3pmVmM5MFFUWWhYZ2xLNUI0V00wS2puTHRFb1pacmROYzIybjd0Q25GSmw2ODZUMzhVcks5UVVHNjl0R3FzaWJMOHFNVExsMncyR1B6bzFoMTBhdzJvSVI1a2E1T0VfMklyVEFuUGhLVDJRYml1Smxlc0UzUnFFZTEwdUJSUXIyNVlZN2RIbnQ1dUVqdTFITDdRMzZxOEZadm12ZA?oc=5",
-   "date": "Sat, 19 Dec 2026 20:04:00 GMT",
-   "vu_le": "2026-12-20T05:10:38.299727+00:00"
   }
  ],
  "erreurs": []
