@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T06:20:38.608932+00:00",
+ "mis_a_jour": "2026-12-20T06:30:40.368455+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43670.48,
+   "prix": 43753.32,
    "devise": "EUR",
-   "jour_pct": -1.04,
-   "mois_pct": -22.7,
-   "volume": 32.85151681,
+   "jour_pct": -0.86,
+   "mois_pct": -22.55,
+   "volume": 32.85611109,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Graphique interactif du cours des capital-actions Houyou Inc. (562A.T) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFZF80WXdXTnhiU3J6b1U1WmlEc3V1UEpIOHBTYk9lbnBHVzRpa1Rqa3ZSdml3d1NfanRGVFlKTlZ6Z0hKVmMwWURQM2dNd1dKQkNFVVJhcV96Zzho?oc=5",
+   "date": "Sun, 20 Dec 2026 04:28:07 GMT",
+   "vu_le": "2026-12-20T06:30:40.368455+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ2hFOVRwTkpuUlVkb3UzbFlwN3ZiY044dW5nX0dkYS1ua3dNYjZiNFgwVXhqTHpNalJnWEZMZ2F3SW1EVFR1djZqSmd4TDJPNC1kc1h2UEVlQ3hiRG9nVG50NEh1TnBReDgteGdHa2tETVh6ZVdxR0lCY3Q4MjZOY0tpRlJUTE9YZUh0eDhNYktOWWNHRFdKTldNRERQUzFuSld6djg1SmRQQmJQT0ZrOFBWWnFBb3d5Tk9j?oc=5",
+   "date": "Sat, 19 Dec 2026 17:33:01 GMT",
+   "vu_le": "2026-12-20T06:30:40.368455+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "William Grant & Sons sees India among fastest-growing markets globally - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVEFVTV93OWdGeU5BUzZjc3lfMDV4X3FaS01xZXAyY2JybHNwU0gwV0k1WG1FSmhnaEdiU3RDSVY3Y0FUT0NON1MwQmdDN1J3bFZzbDhpQ2tOZTVwMnowSnZtdEgydXNYUWtDRzc5QmdrZHRoYnhPRXgza0pOV3Bhc0gtRHhZMnJSdl9QZ2Nxb2lybmtYU2ZEWDVVQ3dTVUgzYnk5OWhINnpCQWxEbEpreElTbG1UbnNKMDVvOTNiSTNac0s4bG5TMU54MDZ4Z0kydnU3QnlxdFFTa0xnSEFjbjA0ZGVkTmfSAewBQVVfeXFMTzY0bWVRN1ZnYndON2xxQnYzbWhwUXllaW1fOVVLT0owSnA5UUZTSFVFd2N2R3dGcEJYYnNsTERRaGFqQ3cyanFmdURDNVU4dk5GN3JuRzlRSkVCYWh5Y0NiSTl0bkZSTVRQc2lISmZnbHBSWjdCOU1CM3hTSVp6SEg0LWpCVHU0OGhZYVo0SkhyRV82Q2hqQ2xBRjduMFI4SE94cjRiUEFEQUJyQWFCWnVGNUFpaVBKV2NZNVdncTk2elV1c3VnX0tGQ0h6S1owaVRobktFTWxvUEszWkNPYmllTlU1QXdDbkJEQmI?oc=5",
+   "date": "Sun, 20 Dec 2026 05:59:27 GMT",
+   "vu_le": "2026-12-20T06:30:40.368455+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "BrandywineGLOBAL - Global Income Opportunities Fund Inc. Q3 2026 Commentary (BWG) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa3ZTZklLYkVuOEZibnN2czh3cmZlTEJUYUlWRDJ4eWtrdk5qT0s1T3NOUzE3NlZRVTNiVG5admFCVUJtWkxUbUdIdFRZMm03NkhTbGRuY25VR19FZm40TDEwMVdwQzlMSkhQUGU5eTRHS1J0cGVvcGpUUFIwRmwtaGp4RGlFQVoxSzFueVFZUlYwX3dsX1ZwenViT2lGNzdZdzFfdjA4eWNFQV8wTlZFUGk1bw?oc=5",
+   "date": "Sun, 20 Dec 2026 03:40:00 GMT",
+   "vu_le": "2026-12-20T06:30:40.368455+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Alphabet stock to rally 82% in 2027? How Google's AI chips can unlock new revenue stream beyond Search, Cloud and Gemini - Livemint",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjNMUkp4Z3c0MnlSR2VuUzg1aTFOMnVhdnctSFRkNUN0cC1ia0NkX0phRUFUSFlfUWtmZVpMaVRfa0tYY2pGYzROQVlNWGtORmVnWm1XeTNlQktoU3FUYTVvV3NvVzk3dkJRQXRVcHlLc1Jad2JpS1pBajlCV3dvOXlia0Y4WFEybk93aVFQdjdjVjlrRlBCemktenFkNjZC?oc=5",
    "date": "Sat, 19 Dec 2026 13:06:25 GMT",
    "vu_le": "2026-12-19T17:41:34.323630+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SPIE Cours Action SPIE, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50ZFV1eTg5ZHI2TEllWU5KY3d4ZVBQUnF6aG5iaGxSQkdmUXU2azBRUVQ0MFFreVhYR1VSbkhCX3B6a2lka3NLcWlIX1E5LVRmOFlv?oc=5",
-   "date": "Sat, 19 Dec 2026 10:28:04 GMT",
-   "vu_le": "2026-12-19T17:40:54.538483+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar américain s'apprécie pour la huitième semaine consécutive, le yen reste faible malgré la hausse des taux d'intérêt de la Banque du Japon. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMzl4c3N1T2NHYk1Kclo3UVV5Q0hPMGJlaG9UdE9OZ3NlTFFhaHIwcEY4d1dxcUpzdlRNcWVEeWNMRUxGSjRNXzRSTGh3V0Yyb1BXcTNMdnhldVE0d3N1bEF5RTFkV2pYRDZ5NWJZbDV4dzBqRmczS0N2dWx3ZVI3TTN0bVFGRFVZUURVbnNXalhrNUxXY1E?oc=5",
-   "date": "Sat, 19 Dec 2026 07:02:48 GMT",
-   "vu_le": "2026-12-19T17:40:54.538483+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia investment returns by 2027: Can Jensen Huang-led AI behemoth still deliver? - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa215aThDYjVLNDZsTW1zTUxTeWxlb0R1X1Rka2c1Zmsxd2dUclphNXFyOHkyaUt2RjdiMERwcjlWOHRlLXFtQVFwc3d3ZzVTV01mRWU3dS01Q1VBWlB4WEpFVFVCbmxqc1d2SkJyTEkycFBkb2p6akFPZ0ktVW9NdFhQWFM5VnlYWHhqQ2VFOEE5ODRKbVR0VzlFcEtGbnhzaFd3dG04TzJLaFVZTUdtcnRFVEtBbGJMczhFZ3M3Njlqc0IxY2toaDhoeTRiV25COXVNTE11a1NrMW95a0Z0MGdzd9IB6AFBVV95cUxQT1lWR01RbG1rT0VIV3FncU9jVEEtV1J1TlAwZWd4SnJMRnhJaFE0eFdFZl81Z0xYNlBkbU95RXlQRlBGY3ZGZGJETHBYcTRJUTdFUTNQa3A0Qmc5MnRZOWNWNU9FODY5d28ybkdGTjJvZGcweEUzR3phZWx2b1VRejhSTjhqNnZ0aGw4eWk1TjVuLU9MUzdIRmRZMnJ3QUl4aDYxODlLZXVjNlk0Qk9XeEdYT2gyMlBuZW9ST2RJbkRiWXFEdTdDZFd6R19tWE9DZTdIUWJQY3lyRnAzUlBBYkpoU251TzBT?oc=5",
-   "date": "Sat, 19 Dec 2026 16:29:55 GMT",
-   "vu_le": "2026-12-19T17:40:54.538483+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Grant Cardone says he'll sell Bitcoin if it hits $1 million. His own forecast doesn't get it halfway there. So what now? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG8yOHltWXpEN0l5cUs0Y2dPWEFfRWtFaTBFQUNGbTJXWlB0TTB2N0ZVYlBSMW1BLXlYczNxc1lzdXBrakVFeEk3MnhJTVB6VlBVSU9qRlJ3enRZSk5NanB2RjJCWUJqTExBYW1yN2FHR0FZejlwaUFKcEdfZW1QdFhNajFKT0VtN0hzVDhLc3lEeVJOcmN4Mg?oc=5",
-   "date": "Sat, 19 Dec 2026 17:30:00 GMT",
-   "vu_le": "2026-12-19T17:40:54.538483+00:00"
   }
  ],
  "erreurs": []

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43670.48 EUR, jour -1.04 %, mois -22.7 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43753.32 EUR, jour -0.86 %, mois -22.55 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Graphique interactif du cours des capital-actions Houyou Inc. (562A.T) - Yahoo Finance France
+- [Intelligence artificielle] Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says. - The Motley Fool
+- [Pays émergents] William Grant & Sons sees India among fastest-growing markets globally - Business Standard
+- [Pays émergents] BrandywineGLOBAL - Global Income Opportunities Fund Inc. Q3 2026 Commentary (BWG) - Seeking Alpha
 - [Marchés mondiaux] Alphabet stock to rally 82% in 2027? How Google's AI chips can unlock new revenue stream beyond Search, Cloud and Gemini - Livemint
 - [Bourse de Paris et Europe] EUTELSAT Cours Action ETL, Cotation Bourse Euronext Paris - Boursorama
 - [Chine et Asie] US stocks rebound as Singapore stocks lag: Weekly Market Recap - Beansprout
@@ -456,8 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Wall Street’s value trade faces shakeup in best year since 2000 - The Economic Times
 - [Anthropic (FR)] Anthropic franchit la barre des 2000 milliards de dollars de capitalisation - 20 Minutes
 - [Marchés mondiaux] ASX set to rise as Wall Street revives hopes of a Santa rally - AFR
-- [Bourse de Paris et Europe] NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama
-- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (20 décembre) : Le dollar américain enregistre sa huitième semaine consécutive de hausse. - Vietnam.vn
-- [Petites valeurs en croissance] Why CareTrust REIT (CTRE) Is Back In The Spotlight - Simply Wall St
-- [Anthropic] Anthropic just turned up the volume on its OpenAI rivalry - TheStreet
-- [Anthropic] Anthropic Joins Nasdaq 100; Micron Pulls Back - Briefs Finance
+- [Bourse de Paris et Europe] NVIDIA Cours Action NVDA, Cotation Bour
