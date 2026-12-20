@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T17:40:44.728158+00:00",
+ "mis_a_jour": "2026-12-20T17:50:44.952447+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43840.46,
+   "prix": 43754.26,
    "devise": "EUR",
-   "jour_pct": -0.66,
-   "mois_pct": -22.4,
-   "volume": 105.53819772,
-   "volume_relatif": 0.5,
+   "jour_pct": -0.85,
+   "mois_pct": -22.55,
+   "volume": 106.35917788,
+   "volume_relatif": 0.51,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3769,6 +3769,27 @@
  "actualites": [
   {
    "sujet": "Intelligence artificielle",
+   "titre": "Senate approves chip export control bills amid Nvidia scandal, sends to House - CNBC",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSlBMeVdRTERMd1AtVnJTMEFlSHJ3Z0JwOFo2bGhMby11V0xtUWtzSzZ3UGxiT0pBVVlfc045d19sakEtaVZXb2RKNDIwcmFIVVpZZE9XRjFuVXo0QzJzaDZPUzRnMzdQaThyeHAwUFRncUZNNWkycjJXT0x6dkxhQ21QYVU1ZFlPaTR5ckFvRWlWNkkydEt1a01HRmphZ9IBowFBVV95cUxORGNHUkhkZXl1aWZzYW9WNFlIdlF0bGwtMFQwT1Q2OUp5R3RLQjk1WUtxck9fcG85enA1UFpPRUJYM2pSOW9fSzdpbDhYWU5tQ0lQc08xVzEwOEF6eDZLTHQzekJoZXE4a0RhOFZSZWNHTEN1RGFQVXNYUXphQzJxRHFRbmx2eGZHTFhybE84YmhadHlPWGZkSEZJemVPUDFxRjVn?oc=5",
+   "date": "Sun, 20 Dec 2026 17:39:54 GMT",
+   "vu_le": "2026-12-20T17:50:44.952447+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate passes chip export control legislation, sends package to House - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5",
+   "date": "Sun, 20 Dec 2026 16:22:20 GMT",
+   "vu_le": "2026-12-20T17:50:44.952447+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal - WSJ",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLTBVbEZIZWYza0FOajZIOXQ4SWdrZG80d1ZMdURmUE9BZVBDem9MdTNwaDYxUVNFT2pSYUpQam5Sc0VURkFMRGRldVBWd296WmxjZWZzNVROVWFQd3dVbGtpVFFickZJTEdtWDUwMWRZNElIUnJoWFlDWk8wZm9PYjBnTzlTNDdQWnVPeDRPZ3FlRG1ua2RlOWRGaW5OSkpqMWREUTYzUDlKYUVGeDlrTVQybm50REYySWpYSk16d2gzNHRTa0JZ?oc=5",
+   "date": "Sun, 20 Dec 2026 16:10:13 GMT",
+   "vu_le": "2026-12-20T17:50:44.952447+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
    "titre": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - The Motley Fool",
    "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTGJyV1UwV3RlYzZlZUpidFZ0b2NULTlFMUQxWlVjOTEwQUhMZHJ2eVRWUGtsM1pUWkViMGdpcHhMNk5OOTZQb09vWHNkb3RiMzJaVHRhbGowT2VFOXpDLXh6cFNTaWRFb3R0V1B4LWRVRDNBakxGVkRUWHlUMkNKbWZGSVZqaV9TVEVXWXB3ZVlJMXlKZFVBT3F4S0FpZC11enMtYVFKbjhXT3lLRmJUenFiWkM2OWtUYk5wV3ZYUGdyb3VRSElhNQ?oc=5",
    "date": "Sun, 20 Dec 2026 17:30:01 GMT",
@@ -6544,27 +6565,6 @@
    "titre": "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbWViVFVrNmpWdGFCeXRjT2RBMjRQbjUzRHoxcEhlUm9LVk1hSXFLM1BsMWxfUWU2ODZ2T19mVGhwRUhFcVNvVkFZUFFESXBrZ2JKTHoxVWJxeGxZLXUtZnFUeTU3LUloTmM5VTg5TFh4TnNweHF6VHVKdHE4ZHhLYUJWczU0MlZTNVBNQ1h4SE16cERzY3NxZnZiQkloLWNndmFhQ2NYa0NZaVNseHVEZGF3MmZ0dGs4Ulp5TXEwcFlhalJ4UmFQQ2RzSVBzVEhPSXlZTnV3S1IyTkozSGljcEh2eEpSeVZHNkZOMktmS1ZydmJXUFHSAfsBQVVfeXFMUFYyUlktczVWZGNCY1BRU1VpWTgtTXVRNkhNTlFESm5XM3hjSWNyNk51SHQxVWNwVlNRbUNWeGRqOXF6UVFIemQ0cGNuMktvOU55eDVpaHBjbm9HMGVlTkpBOS1ucG5ZRkgzakFLUHdFM3RmeUMwRGxqSjJwWmFzZm1kSEtZazhSN0YyVjU1YjhtemxseTNXeEdfU05mbFlqbGtGM2gydEdIVUdhZVlBeW4yX0JmRFdiSHhwSlFUYW1fRy1wTVkxSmJiaUNDSmpmbVdPZV81Z2xBckZnX04yYnZqNDRqU05Fb0pvaTZGOXFNMHMybHV2eWUtbEE?oc=5",
    "date": "Sun, 20 Dec 2026 04:14:40 GMT",
-   "vu_le": "2026-12-20T04:20:39.990464+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "ELD ETF Holdings List — BIVA:ELD - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84NU1UOEdXdE9jRkoySElVdVZnUHhrZHNRaXN0REpVTklIN1pTYlgyZzROS3RIaTFQa1hZOVFQUGNHRFg3S2xwS3Qyai1TUF9wc3hwcDAtOFRhTzNsSDNZSXp4Skc?oc=5",
-   "date": "Sat, 19 Dec 2026 08:57:14 GMT",
-   "vu_le": "2026-12-20T04:20:39.990464+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Stocks on worst run in over 3-years as U.S.-China trade woes deepen - Yeni Safak English",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWlBUNWQtRDVwaWFsbTBiU1dSMDZyQWRvMDdmeWRrNEoxWG5MMWNpQ25aM0dkZ0g5Zm03UmhsSThmLXQ1cW1GME96RFJlZWNQNVJNd0ZqQ1o3cGV1UXowXzRJSDBOVjJjT2o3NDljcFJ4TjVHUDZQN2RwNHFfdUhSLWstcFJCZUNYYkJ6UjRHd2tVNUhHY2UyTXVnREFLSHlHZUM4NFdFdw?oc=5",
-   "date": "Sat, 19 Dec 2026 12:51:01 GMT",
-   "vu_le": "2026-12-20T04:20:39.990464+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0NPRE5rQzcwTW1lV3UzdUN1SENVdHYyMDFDc05Edzd6eXBkNlhiajVvS3VJU0E0YWZQRTNFdlhVaGNJNHU5V3lTRXNyQzZsR1Y5VENOZzFFbDQ0S0R4VXlsSjVBaF9QMEhZUEJ6RmsxTmJBVnVRRnd4OUJ2aUwzRDZaZDNBOVhOQU44bDdQQjlpUDd5S2FsSHpvQUphaHhXS2p0LUlrLXlBMVZDVWVQSm5FakYtUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 13:00:29 GMT",
    "vu_le": "2026-12-20T04:20:39.990464+00:00"
   }
  ],

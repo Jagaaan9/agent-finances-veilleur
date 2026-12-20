@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43840.46 EUR, jour -0.66 %, mois -22.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43754.26 EUR, jour -0.85 %, mois -22.55 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Senate approves chip export control bills amid Nvidia scandal, sends to House - CNBC
+- [Intelligence artificielle] Senate passes chip export control legislation, sends package to House - Yahoo Finance
+- [Rachats et fusions] Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal - WSJ
 - [Intelligence artificielle] Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - The Motley Fool
 - [Intelligence artificielle] Senate unanimously passes chip bills amid Nvidia fallout - The Hill
 - [Crypto] Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk? - 24/7 Wall St.
@@ -460,8 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - TradingView
 - [Anthropic] [IT Times Weekly] From Chat to Action: AI Agents Take Over Screens, Transit, and Grids - IT타임스
 - [Intelligence artificielle] AI Is Now Raising Car Prices: Stellantis Plans U.S. Hikes in January - 24/7 Wall St.
-- [Intelligence artificielle] XPeng is reportedly spinning off its Turing AI chip unit for outside funding - ArenaEV - ArenaEV
-- [Pays émergents] Rockwell Automation: Robots Are The Upcoming Demand Boost But Shares Are Slightly High - Seeking Alpha
-- [Crypto] Dogecoin price on Dec 20, 2026 at 9am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Stock $155.07: Nasdaq-100 Entry Monday at a Record - FinanceFeeds
-- 
+- [Intelligence artificielle] XPeng is reportedly spinning off its Turing AI chip unit fo
