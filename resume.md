@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43855.55 EUR, jour -0.62 %, mois -22.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43551.52 EUR, jour -1.31 %, mois -22.91 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic face à un paradoxe, la Bourse veut plus d’IA, plus vite - Begeek
+- [Chine et Asie] New World Sells $28 Million Penthouses in Hong Kong Luxury Boom - Bloomberg
+- [Intelligence artificielle] OpenAI shows the AI self-optimization potential Anthropic warned about - The Decoder
+- [Pays émergents] From Pimco to BlackRock, the Top Emerging-Market Trades for 2027 - Bloomberg
+- [Crypto] SOL price on Dec 20, 2026 at 9am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Globe and Mail
 - [Anthropic] 5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy - Yahoo Finance
 - [Banques centrales et taux] Noël, trêve en Ukraine, série Harry Potter… Les rendez-vous de la semaine du 21 décembre - Les Echos
@@ -457,8 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Top AI stocks of 2026: Up to 111% returns; Micron to Intel - 5 chip stocks that outperformed in 2026 | List - Livemint
 - [Marchés mondiaux] Stocktwits - Stock Market Live Quotes, Social Community Discussions, News, Stock Rankings & Earnings - Stocktwits
 - [Défense, énergie, matières premières] 3 Dividend Stocks With Government Backed Cash Flow Investors May Want Now - Yahoo Finance
-- [Crypto] Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Motley Fool
-- [Anthropic] Anthropic's seven co-founders now hold about $37 billion each on paper - MLQ.ai
-- [Marchés mondiaux] Is the Stock Market Open on Christmas Eve 2026? NYSE and Nasdaq Holiday Hours - CryptoRank
-- [Banques centrales et taux] Hochtief dépasse les attentes, Jefferies pointe des objectifs timides - Bourse Direct
-- [Marchés mondiaux] Wall Street bets on Chinese stock market recov
+- [C

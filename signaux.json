@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T14:00:40.048622+00:00",
+ "mis_a_jour": "2026-12-20T14:10:40.022026+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43855.55,
+   "prix": 43551.52,
    "devise": "EUR",
-   "jour_pct": -0.62,
-   "mois_pct": -22.37,
-   "volume": 61.83155336,
-   "volume_relatif": 0.29,
+   "jour_pct": -1.31,
+   "mois_pct": -22.91,
+   "volume": 83.45059914,
+   "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic face à un paradoxe, la Bourse veut plus d’IA, plus vite - Begeek",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOejJkejhwMkJwaHhMS092QlZzMGlveDNWREtqTF8xbnhsSTJNSkJtbVZTSVczM09pbENTNGprcnNHaFFXNnB4SVdSUU03Q25SV2hzOGl0b0RIMGp6RUM0UmdBNkJiQkRTYTZ1VjdYRnJ3cm1pQ3lldi1uNEotaTN2RzJVczBEZ21UNGFNLTYxZXZyb19CelE?oc=5",
+   "date": "Sun, 20 Dec 2026 14:00:33 GMT",
+   "vu_le": "2026-12-20T14:10:40.022026+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "New World Sells $28 Million Penthouses in Hong Kong Luxury Boom - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY3c0cjBmdlcyN3ZrNHY3UHBIOVA2dnlJbkhEY1d0eUxuLUEySmpVVjZvTHBzODJYby1IRmp1TTliYzNwZlNzQTR5SmNNaFI2S2NNYno0NmhNaWtDT2dZd3Q0RWFqTFdrWWNEaGNWbW55QWVINVh2alF4NXJjSHhKQkZqVEt5cFM1VTJaSUs4U2k5dS1uQnB2QXVvQnpGYXhQMmZ0cGV5Q0NQZklWRjR2SWg2MA?oc=5",
+   "date": "Sun, 20 Dec 2026 11:58:12 GMT",
+   "vu_le": "2026-12-20T14:10:40.022026+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "OpenAI shows the AI self-optimization potential Anthropic warned about - The Decoder",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSi0zUnFYV2VOakJzM3FLOEZpNFdDY0ZEeFIyYm1JMWpTUHZhd2lYUkE4cDg1UVRPLUFRUjJzaFNMa29WcVVkd0pGSzkxZmNmOGcwSkVrekhXVW5nbnc4RFd6elh6TDU1U2w4VlhtZ3ZmOC1jVHpFRTRROGpNZzFQdU9jYTNURm5wOFpLLWZiTkVfSDd4MDkycmUtUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 13:58:05 GMT",
+   "vu_le": "2026-12-20T14:10:40.022026+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "From Pimco to BlackRock, the Top Emerging-Market Trades for 2027 - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2RrSUR2R25VZEVNTEN6Y3JNSExUMkdJNXduMWZFZzJvNE1DOV9Wd05QUDUzUUp6VnlvSzNQUlk3WDRIVzNQb0JuTDAyakp6OFRRMWcxSHVPMlJrZEs0MmJxdHdUWnREaTk3VFVFTHctRzlLSVc0T2g3VFN4QmJLc2VTWjVXZDZPeFVEeUZyNmsySDlVZmtkREdmQlNTbDhhRi1iM1RycFVGclI5OHJqcU9jYmk?oc=5",
+   "date": "Sun, 20 Dec 2026 13:30:00 GMT",
+   "vu_le": "2026-12-20T14:10:40.022026+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 20, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcFpYQkNrVFpXbEtNcGpQUGtPU0xUVndfbHFzUmpmVF9qMVVlM1h6SThpcjZ4SkVNNHQ1Z2lYQW9TYS1GNkNIWVBqZEdlNTVQY0pRZnZrQWk1QjJqdTJNZXNRS1Q0bEdjeUhpWU1saWhmMno3NmxJMnN1MUZtNk43dURlcnQzNVZRelpnZXRSM3RzWmw1RjhEejA2M0QxSmpZUGRNaGtZbDRNZnZvaGc?oc=5",
+   "date": "Sun, 20 Dec 2026 13:03:31 GMT",
+   "vu_le": "2026-12-20T14:10:40.022026+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Globe and Mail",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEJ3VHg1ZXdZZHFyRE9ZNU0tY1BLd2FIWGlMOEt1SHlhcmo2clpHdFBoQjVEcXp2dW9QVmZyejUxbzh6a3NPTUx2d2RjV1UyVG9lRGVBZGhQT3l6T1RyQTRZbmtQV0s4ai1qVzBueG9XZDZKejBWS3BFUlRyWnRtdjBFYXBXN0FSY0twcUdmaVItTnZvMEQ2dV9PbUoxUTNscWJDeE1JcFlrcjA1MmRoOEo1WG85T0xoaEl5VDdncmhPUEVPWm1fcXVnZkcxdkFLN0l1UQ?oc=5",
    "date": "Sat, 19 Dec 2026 02:42:00 GMT",
    "vu_le": "2026-12-20T00:10:49.865328+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkNLT0F6WDU0VUh5THB4RjNlWXQwNGE0YzhPaF9FVloxWVJJZE91TmdLTTJUTFR2aWV2TTBTM1FpLTBUcGhBVEdyb3QxNTJ5ZGpyZHh5ZExmd29hMGZ5dFljbDJaN2Q2UTk0TXVMdmZ6eGFvQ3QybWgySk1EVUZyZXgydmhLSkItYkdyd01ydlRXcDl2ZktYRC1WVFFCUURKbFhzTGU3S0JpaGcyQWc?oc=5",
-   "date": "Sun, 20 Dec 2026 00:06:41 GMT",
-   "vu_le": "2026-12-20T00:10:49.865328+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 19, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeW9sbWM2NWR3R3ZtYVgxRWZwamI4dVQ1Q1E3ZFJMTklrUDVwRUZkTEZRdDBIUFlYc2xHdlUwMnBISjQxdVpnbjF5M0F3MUVQZWE5WUVWYlNEci1EdDRWd3dTbEJRNl94Z0lTYVotLVB2Ty1DZVpDOGpNY2o2ZkxEYjFTR1EzUXFjYzhjek10Ym9vV051UUQ0RkVTd0ZfcnI4NGg3UXh4a1JLT0d0NUs0WTJqRHQ?oc=5",
-   "date": "Sun, 20 Dec 2026 00:04:34 GMT",
-   "vu_le": "2026-12-20T00:10:49.865328+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "S&P 500 Faces Valuation Risks as Investors Eye Year End Rally - BeritaJejaring.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE02bmxVUy0welFlVFJ6c3N3VFFxZUpPX0pSN0pTazRQcWZQWjN0RWprWnNYZ2RDWXljVUVvLXJWS3NoekFoUTYtVHdxSjh3b1pwSVBybVQ3RS1HX0ZTT2R4ZlFmSjZZbmVYTm5vZWR2bXNXZw?oc=5",
-   "date": "Sat, 19 Dec 2026 18:30:00 GMT",
-   "vu_le": "2026-12-20T00:00:39.555470+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L’Europe finit en hausse, assimilant les dernières données de l’année - Journal Chrétien",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGxvV1BDaU5OcmVYcmctb1ZkU3cwRE1GRHd1MEtLV2Q5eHBIZnV4eWpqUlp3Smo0V0hJUXpBNGR1VHVuMXM4RzNDbEhEbjJUSENUcEdUWi1vNUx4cl9qNHl6VmZDOEdNVV9iRGRTX1dtQVJPdi01eWhBN2xGRm1HM0dlZw?oc=5",
-   "date": "Sat, 19 Dec 2026 05:15:00 GMT",
-   "vu_le": "2026-12-20T00:00:39.555470+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La justice américaine valide l'accord collectif de Bayer sur le Round'up - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQVGlDd2Z5R25BQzQ5NlNLUjFkOVV2Q0RST1o3VVdrQUNqNHZTNlJ2elJEbktMbGhfaTJYQ2E2bWpGbnB1Smh5YmN1ZnUtOFBVZl9ydHlWc0pmNUlOSllROXV2TlZjcE40QjFsVHl6UkdicDUyRUhvZWJHQWw5YTZIOG00N2Y5WFJYcmhiMmNOT0pwb3VEWnhTbjFIYmNNYVR3c29tUGJwU3lJMUo0eEpTanBpTG9fdUZzWkF5aFpreXo5bGswVWpBTzRyR3pOWUdxb0ltOUJkb3pOVlJyUW9hUUJoT0FiYWZPOEcwM01fbTNVVXViMk5XTHRGYWVDczNzY2JIV2tfT2YzYnFVS1ZocF9weFhlOGo0UDZFa3VGRlR2UndJZ0hwSHJkTmJHXzdOb0FkcjNvNWxPT3RCNTNFZ0JpMER4a1E3SS1nWmFmQQ?oc=5",
-   "date": "Sat, 19 Dec 2026 14:19:00 GMT",
-   "vu_le": "2026-12-20T00:00:39.555470+00:00"
   }
  ],
  "erreurs": []
