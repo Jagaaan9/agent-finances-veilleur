@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T16:50:47.103527+00:00",
+ "mis_a_jour": "2026-12-20T17:00:39.928591+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43640.92,
+   "prix": 43833.8,
    "devise": "EUR",
-   "jour_pct": -1.11,
-   "mois_pct": -22.75,
-   "volume": 99.09021093,
-   "volume_relatif": 0.47,
+   "jour_pct": -0.67,
+   "mois_pct": -22.41,
+   "volume": 101.5471258,
+   "volume_relatif": 0.48,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQTYyNFZiX3NnUm9Vb2EtbUVJdkFlRmItenRYbVlEN3RCem14anlYb21kbGh5MldVVHVKMUxsOGJjWnZ1dE5PWkw3ekduQzB1azMyVXlFSWlVTGZaRGpDUG5rWmVzVVVzT05TdXp5cHk5QVNoUDVZZzlGRzNTMUUtRGRaajVvMEhTRlBIX3lIX2I1dnpOWkxRVDIzak5ENXBYTkJWUGRxeFRmMzVHUDVxaDEwTW8ydXNIUzcwYWdjbHRVUFBtRXVMSDVDQ290anJmMFE3cnE0TWpKNHVySUNkMVZKY2pyYm83NWZN?oc=5",
+   "date": "Sun, 20 Dec 2026 16:16:41 GMT",
+   "vu_le": "2026-12-20T17:00:39.928591+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Nuit calme après la journée de mobilisation samedi en France - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc2VFZVVwa1FPUFJxdGlDSmstMTFxWWZ6S1pRWW1PaUQ5bVNldEt3TzNXalNjTUg4RDZuQnduczZWTUpWTkhpeGFUdGhvY2VWcm0tVVpVMXVLTm1JbURFM1NKbmFIOVcweDVCcWRGLXpJZ3h6b1RuTTUwQjhNeWtnbjE2YnZOMmhBaEEzc0hkek5jeUxFMGlncm9vWWNRZ2RnazBROGFoaGh5Mk1PMm0wSlBUTnpHMmVGYkxPaDVGTnVXd1NGbkFFdHhHb3FGUjd0cU9nQ3JZNEtROE95LWdibUpiOFlHb0I3aGJSUUpQNzdfUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 09:39:00 GMT",
+   "vu_le": "2026-12-20T17:00:39.928591+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate passes chip curbs targeting Nvidia at 11th hour - Politico",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0JwRFlHekFiV1ZBVjMxbnlrV1FhbmFhenN1YUN4LTFBTl8xSVk2ekRWVm9ZOVVid2tFdWFBSnVEOGhJNmVBS05YT2pPalVnSzlkeU1iMVNtanJfdnk3MnNsYjVwY1VTQThXN3NsYlA4b0R1dVdVZkR6MzZ0NDBjUmFOUmk0c1NLQ2pUVnc5VDFxaHhiVklGZDBtUHVZeGQzeGl0Zk05Zw?oc=5",
+   "date": "Sun, 20 Dec 2026 16:42:00 GMT",
+   "vu_le": "2026-12-20T17:00:39.928591+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate passes bipartisan AI chip export controls targeting China, sends package to House - Fox Business",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVTIzU1Ytb3FqRXF4Nk5IYndJZGVva3k2eUFiZ0NhdUY1OGotUEJfd0JkUDN0YjJyeFlqelR3dHgxU0lfY0VEaThSajk4ZVhsWXd0OXY3Y2duM1MxdnpqNkJwdEdPUllxZ2tCazZzSG0zbml1d1YzRk54U0ZZclFDNUN3TUVDOERVV3RLNldpVzFGRTVpdXcwOWlYSkRjbDdZblR2OXRZT3pTaEVWVjFKMFd3RTE0SVNucXhXUEZ30gHDAUFVX3lxTE9mN2tDLV9IWklackZibHZnWGxEZG9EemxHOWNBZHc3WVE3aHA0REM2U01JSUV2aS1YTm5ScGlhTGFkdlpmeV9zNHhiOGV5U1NsZVFLZFlaREdQZllheEZ5MEdicEk2TnZKZl9RVmY4OGdnRzRHT2JIVk4yOFZXNWVnakNRcFNHRmVvZ3Nha05RYklMaFBobERINlFiUGRnSDUya1c5N2p3S2RMWXY4OEVBT1lUU2V5Z0Y3UUpVcGJNZTZRcw?oc=5",
+   "date": "Sun, 20 Dec 2026 16:49:00 GMT",
+   "vu_le": "2026-12-20T17:00:39.928591+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Micron shares fall 6.2% after earnings beat, but The Motley Fool argues profits can outlast the memory cycle - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aanM3eGZsYnlRWmlOZGY4SS1EazQyb293ay0tT3g0Z1NWVlIxMEJNeElOb0VTejF2Y2Q5d3IzdnRBdThNek9XYWhha3FnRHZQV01fUWFTWmUzOGZuYmRoWmJvRm9zaHZlT21HZmFDQ0I0bllLbkE?oc=5",
+   "date": "Sun, 20 Dec 2026 16:11:06 GMT",
+   "vu_le": "2026-12-20T17:00:39.928591+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "INDO-MIM (NSEI:INDOMIM) - Stock Analysis - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1Y3RKTkNfSXNTTGVWVzFjeWFiTXpiMWo1SjNITmh4MkFoXzdvdjJEam5iN3JZSkdiR0w0Zko4V1RKVzZLcXdzNDZXWE5IcUNjazNvYVZZamVQN2hBRGdfQ0ZCS2V6cWxkbGJzY24wYmp1ZFFhZGM2M19ILU0zUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 10:49:56 GMT",
+   "vu_le": "2026-12-20T17:00:39.928591+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Amazon and Google Now Own About $575 Billion of Anthropic Stock - Yahoo Finance",
@@ -6524,52 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
    "date": "Sun, 20 Dec 2026 02:30:03 GMT",
    "vu_le": "2026-12-20T03:40:39.443003+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Immobilier : les prix baissent, mais acheter coûte plus cher en 2026 - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbGpMN2M3ZWprbFVadkxPN1ZkelQ0Snc1SnZfTVNiS1NEcXhWbEV1ZHJhOTFDN1lPc1cwR0tacXVTLW8yZWdCcGFBMVk3aDFlZE5OYUc5UUtnazNSOXJVNnlndU5kVm83eDNCTFMxeFRTTkRjcHJsdHhWS3dwbUNMY1VEbGtpZjRrenk2ZEJzQXFFV1pLZ2s3eDlpY1VPVG5EbkxfQXJxT254MzhjOV9rZ0dBUktscnE0ZDY4bXpRRVVCRUNfQnNaR2FWNHVkelFTeUR6VXpTVmxtemd4QzJibzZR?oc=5",
-   "date": "Sat, 19 Dec 2026 10:00:00 GMT",
-   "vu_le": "2026-12-20T03:40:39.443003+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "In age of AI maths, Hong Kong scholar ponders purpose of human minds - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTGdtU295NXc3NWdwc25fV1ZHNFpWc1kwRklXRmVlVmFEYWxITldKUjZKOXI0dU1yTVdlLWlnbEtMZVk0d3Y0MllydE1JOEh4cUtCQ0pfcjV0ZWExdHZSWWRJTDhNYmZyNEttRWtjc0pKUUJQQ083bUpxaGQxcWxFblNNajlXaDdKM0pRNmRLa1Y5dkJ6VEtBOXJEVzl4WTNKOGtpWmt1cmgyYWI5ZkIxVnktREloMUhEOThZYUxaUGdTTnV00gHEAUFVX3lxTE5MZ21Tb3k1dzc1Z3Bzbl9XVkc0WlZzWTBGSVdGZWVWYURhbEhOV0pSNko5cjR1TXJNV2UtaWdsS0xlWTR3djQyWXJ0TUk4SHhxS0JDSl9yNXRlYTF0dlJZZElMOE1iZnI0S21Fa2NzSkpRQlBDTzdtSnFoZDFxbEVuU01qOVdoN0ozSlE2ZEtrVjl2QnpUS0E5ckRXOXhZM0o4a2laa3VyaDJhYjlmQjFWeS1ESWgxSEQ5OFlhTFpQZ1NOdXQ?oc=5",
-   "date": "Sun, 20 Dec 2026 03:00:05 GMT",
-   "vu_le": "2026-12-20T03:40:39.443003+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "KKR Stock Outlook: $9B UGI Bid, Integer Deal and Record Q2 Earnings - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdzIzZjM3Z19DbEhxYnJycFZFM3paWnNxLTZzUUVLdG0ya1hGaWpyLXZYd0hxNEx1cUwtVjlPZTNxSmxXUlExY0E5VUM2STJwbGRUcFJYVXZLejhmazlKNEdzUEJhdDVGYXA2akhTcmtTeG9XVTlnQkFtdjFwR0doNFlDVnNUc1FPb1NKMFoxblJIUFR3UzVwNVFNcnBlMEdYZkwtTmQ0Ujl5emM0RGhjaXc3dEt5VEpGOTNkU2JwRkRvUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 12:21:44 GMT",
-   "vu_le": "2026-12-20T03:40:39.443003+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Foreign investors ditch old favourites for a very different 'new India' bet - bfsi.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRTNaTTdYS2JBSVVFQ091RGdBNVdMS2k3bzRBa0ZKUWRrTGZvN3pPbk9lUGlNTUhNclF6czNld3N4cWVKYjlkSFpjd0sxRDlFVlhsVmNuRWNOQlZyaG8xX1dVeWlkZlozSFB2cHM0dlRyUElITlR2VDdpTDQzdDh3dm81UklGTDk3bnFPVEM0bm9QM0tvQWY1V2NzS29XT3BETzRaRndtdWZUdXY1OFpDTWVDUTRndk00alZ6TkkyVUpqWUx3TERkQ1gyTmtEQUnSAdQBQVVfeXFMT0VFSHBTSmVNX0RpR2tLT0NwZzUyejJLWFlSTkpxb2VUaXMxS29YVTlaZlNuZ2FfTEtFNTJMenFXbHZFS0gyeFpyNVR0b2VWeHlEcGFiZDFGeXEyQUtKQnZJcWtlc0J1a1RCaDFwZy1tRTF5X2YwVXNBOUZpREpORnJvWmVlb1NYTTh0azE4bmYzZlNRVFZ4WnJNeVBJZTdwZ1pzQ1ZJQmdhSE90T041ZWZxT2dWYUlKOWVBUi0xbkQ0OGVoZWRuX3dXZU4xU1hheE00Yk0?oc=5",
-   "date": "Sat, 19 Dec 2026 18:51:26 GMT",
-   "vu_le": "2026-12-20T03:40:39.443003+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic négocierait un prêt pour des puces Nvidia - NeoTeo",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGtwWVd6bEh3dzRpRnM4c3J3RE15OEVkTzVQV2RmeWZsakNlODFvRGFaZGRqbVJCVjJVNC1XZmk3QnFnakVzQUVBUzR1eGhHSTYzbFlPT08xSEVRMzI4Zi15cDRmdlUtMlVHRGQtSUJZZjBzaFB1QTFiWDhfbXZUUllBSXlfSUVGcDcwWE1INWlMUl9jd05RTA?oc=5",
-   "date": "Sun, 20 Dec 2026 00:58:35 GMT",
-   "vu_le": "2026-12-20T03:30:52.902325+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUWdYb2FNMEg5YTJZVHhuOVhZN096Wmk0YlhUTGdTakZGWDBlVDZQTUxkMHZESXZYU09DX0xKZjJSSGxQamYta0lVTFhUUmdtelZaQjZTVzhRNjZDelRkaHdGMU4yb0I5UVcwaHhkTlk3Nkpvd0tOMldDQnFUdEdXRElfakg2Q0lxX19QVkx3bE5wSWkybDFZNHdVeXVVcFZwUHYxeTZrQXIydUowRThzMFprUUljQktRaHZGT0paUnRTTk9IQkxqdjR2QVNMWTZFdmM4Yw?oc=5",
-   "date": "Sun, 20 Dec 2026 03:00:00 GMT",
-   "vu_le": "2026-12-20T03:30:52.902325+00:00"
   }
  ],
- "erreurs": [
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
