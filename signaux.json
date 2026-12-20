@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T04:20:39.990464+00:00",
+ "mis_a_jour": "2026-12-20T04:30:39.286822+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43489.84,
+   "prix": 43491.87,
    "devise": "EUR",
    "jour_pct": -1.45,
-   "mois_pct": -23.02,
-   "volume": 26.43324248,
+   "mois_pct": -23.01,
+   "volume": 26.48309049,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3497,14 +3497,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3525,14 +3525,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US stocks close higher for third day but Micron weighs on chip rally - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1DQlhUVjV0NXY0MFBUbzZTZGp4NElZck1FOHN6M1laVFV1SDVsdS1IUWhxTW9DMnQ2NnBjVnRuXzlNRjQzNExqN1k1bVRrbkoxei1hZHZzcTBPdFBsN1NEZmxyN21LT3NjSTB0TW1Lak5rNHVDNVJKcWRxSjQzVFBrTjNLbzl5NGNrckM0TkllMldMOTZ4QjVCMzY4TGd0QTJsbk5VTXZiV0JFNXJvVE1kTWY4VU9PbTc4R0QybDhHMHJsSVRhcVE5UVN4QdIB0wFBVV95cUxQbC00cHNhQTA4WmdveUdsX2FmSzFITkdsRzBnQXhpLXRkRGVzUzdrUVpNamhBYWg4VVQwdzRKRUZrWTY4SldVWHJvTmtWZWEwdUtMaTUyWEFmZ2dvalA4SWN5SjgtcERBWWxJZVV5cmo5REVWLXRkaUVVSFJxaE83VjlObTBsTmFvNUlmQUk0NVMtdk9oWTRoLVJBdHNmV1MyR0xVQm1odTI1Nkh0REpQZ0lMUEtGd0o3NW9aaHNoaEQ0dFhWbDZZaUJ4R2pjSWd5Y0t3?oc=5",
+   "date": "Sun, 20 Dec 2026 03:58:13 GMT",
+   "vu_le": "2026-12-20T04:30:39.286822+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Beijing Cracks Down on Cross-Border Gambling - Substack",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xY3VaaHp1UF9adUFicHNSR05OMEtyYUlYZ09lV1RvSWlkTzN6cmZUMVNUYklHa1ZYZGNxTC0zQ0FIcFFLS0ZXVjg2WXZNZjdZSnhUNVVIY1U4S253aXBoVGJWQ2FWdHRxOVNxLWdFTVd0YVJGQVkw?oc=5",
+   "date": "Sat, 19 Dec 2026 13:30:58 GMT",
+   "vu_le": "2026-12-20T04:30:39.286822+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week - The Economic Times",
@@ -6551,20 +6565,6 @@
    "titre": "Sprott–Yellow Cake Deal Could Create $10 Billion Uranium Fund - News and Statistics - IndexBox",
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVF0cmtxLWFObkJ4SnZubXl6aTZidW52bzhBYjZmUndaaGNBd2xxSFFqajhZZFV4SlVmbUVvd2NRR2llR19BdGtvcUpHTzJway12SnpxN0RGOTNST05DSkFlSEk2bHF4SkE0NzdjYTFGNFZNNWg0bmpHdlY5Um1SNlQ4aHk4cXAzNzNUeFhUNHhBOGs0NVVsZ2VhV2lsVENUbDBmVGIzdVV6UF9pN2c?oc=5",
    "date": "Fri, 18 Dec 2026 18:52:14 GMT",
-   "vu_le": "2026-12-19T16:00:39.804757+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Air Industries Group names Michael Taglich as Chairman ahead of 2026 meeting - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPa1RySHZEc2N0U0ZlLUZQcnB4RHpoMEdUQ2FPNmhoS2dWNDNJMDlHOWJsSWhBaXBHaHNEX21RM3p5X1U4V0U5NGtScGFNX3hKQjlUWkJ2MW9uV083bEkzbW42YXdFeFdXTmdSZkNtMGRqVHg1cGh1UDBMUGRZaWNMNDVIUUc1SmtCakd5WklqWXZBNTBIeWZJNkRDbXFNNWktWEFmZ0FWZmlRNG1oajNNNmpFMUFOdUZJZVJJejlfLS1TNVk1UkE?oc=5",
-   "date": "Sat, 19 Dec 2026 00:55:05 GMT",
-   "vu_le": "2026-12-19T16:00:39.804757+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1EtXzlTaXYyZ0JsWlpQYlpKejBvS3lrSXY3QTVoN3NoZHlxSjhsaEp2NG9abE00WHRSSHl1OXhCaTdsTFNMUTlnY0g5b1lrQUpueUFpT3h4cm83eTBwV0xYVkNyMUZleG42VFlMVkdQTkFtd2J0ZllhMUFrelphbmlselRqYk9VR1Vfalo4LVM2YXdnd0Zub1dqM042NlhKOFZYaXU4VHJ2Xzdj?oc=5",
-   "date": "Fri, 18 Dec 2026 16:32:18 GMT",
    "vu_le": "2026-12-19T16:00:39.804757+00:00"
   }
  ],
