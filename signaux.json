@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T13:10:40.918586+00:00",
+ "mis_a_jour": "2026-12-20T13:20:41.677887+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44139.39,
+   "prix": 44136.5,
    "devise": "EUR",
-   "jour_pct": 0.02,
+   "jour_pct": 0.01,
    "mois_pct": -21.87,
-   "volume": 54.34086443,
-   "volume_relatif": 0.26,
+   "volume": 58.42400847,
+   "volume_relatif": 0.28,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura - The Star",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM3ZxLUZraTRLWExxMjMxai1IY0h2T1pPTnhNX2tyQjVaWUpTQVNGaUpSamxCNmVrSk9IaUNoZWdPY051RDMtMmhhejViR0V1UFJoQTZ4c080Qm5ncXVtN1NBYVNMb1gyOXdONWs4VU9vLWNFSmJpR2h6eDdSbmR5S25Fa3BIUzF5ajAwTGE4a0tkOTVjaDBKSW1PWnFvaEE0TmluamRSOXNkTXRaS2JmejNFd1lVNWw2MnhjdFRwUU1vSDlxNTZhZmhHS2d1UzUxOW5aT3hXa3dXNmJva1R3NGlmS01qTDRD?oc=5",
+   "date": "Sun, 20 Dec 2026 13:00:00 GMT",
+   "vu_le": "2026-12-20T13:20:41.677887+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "LG Electronics Wins Meta Instagram-Dedicated AI Chip Order, Beating Broadcom as Partner - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xNWhoSUo4WHBZd01LbURTRG4xbVFwbWpReTk5TlhIOFMwSGk4QzFLY3FpUmhEWmdTYjVEdVJVMUp0aFAxdDM3bDhEaGVJYWRXRVU0SGZmQXo2VjVJdloxOFpndURRNkVycXRzMU52YUxDdmVCalE?oc=5",
+   "date": "Sun, 20 Dec 2026 09:25:00 GMT",
+   "vu_le": "2026-12-20T13:20:41.677887+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "FMC (FMC) Stock May Still Look Cheap On Its Sales Base - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRzNvUVZQeFdBYVlRbFhjNi1XYWJGUWRnRTk0VjFkcjB5Qmg1Z1BGS3ZjZGc0bG5wVEpWLWJEX1huRnNHWjlIVGZhV1M1dTkyV2RFbURDZmZkMW0yc0dINTBWbTBnS3VONnBzeE1xelBWSksyOVU3T0l2UkZjeU53SlU3cjdvTlZvcVV2VmhheFFnUkg1LXE4Vm10V2ZidmUwTkR4bkdyRFdNckJBSkYxeUN30gG3AUFVX3lxTE4yVkRxWm96NHJ5OV8taWZIdWxHTW16ZnlfTF9nQnd6MmFRLVJ1Q1FyS2hGZ2puMFh6YU1DOHpsSGlnaGRuZi1Nd29NUnVMdG1HeDFwQjZMTkxsXy1hSDd4dG51Njc3dlVmVWtHTGNmNmFSeC13TkVpYVFwU2V3VTN5ZDdHamllUzFERDkxcVdyVU52Q1FiUHVZRmk5TzQ4WUh5UC1kbGgwOUpFSkVIWC0tQUpXMi1mUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 13:08:52 GMT",
+   "vu_le": "2026-12-20T13:20:41.677887+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Ciena (CIEN) Stock May Be Undervalued After Its Huge Three Year Run - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ1hBS0dvZE9fT20xQjJ3N1dBdFY5R0ZyNzJDTEtSNVJCbnAyeGtOT2Z1Z1pJQ1dHbzFkb0c0Ml8xalZmdzBBanNPRUU0d1U5R3VBbkxzTHE4Wlc3czcxTEJlOWFaTGY4VXpzVDlwZ1ZHWF9rVVIyWHlrTnExRzFsX01RVDdoREszQmtudkdkY08zRUt5cXhIbmk4MndQTGdudDgyckgzcHBHMmd4WFMtSmw1VWVDOVZ4U1HSAb8BQVVfeXFMTkQzVjc5VFdtaXZzaEZmV2RYeHFQdWNxekJ0LVZvQk5abzhsejFHcl80eGxzVW9iQ0RtOWx3MlAyVjN2UHZOOFEzb2dBXzFYSVdFT1h4bEtSVDR0N1ktSUNKVzlkLVcyMDJfU3F4SWlVRWhob05UZzIwVmNMTkN1aTRUV0lzVzY0eHNpVzR3WEhfblExMGxBcjVQX0k0NWZKVFhxOV9jOUtDaUxnbDJCd2hXODlQX2t5U0JScS1mcmM?oc=5",
+   "date": "Sun, 20 Dec 2026 13:08:49 GMT",
+   "vu_le": "2026-12-20T13:20:41.677887+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 20, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORnp6UmRCc1ZRMjRDakUxRmpCQVQ4QUxLdkZvcXBKcUtSWjFGT2V3SWx1R2ViQWpsRXF6QmI2a1hqbE9fMEEtTzVMdExJb3NkSTFiN2JRWUpBeGY1ajdHOXBjZXhQU2txXzlicHlUcWhGcEFINjZZb1VSbVlaUnRvc21TTkxUc25COXhXV0tLWkxhXzJjMWJ6d245UENRLTZROXBrN2Z1Tk1qZnlyeUE?oc=5",
+   "date": "Sun, 20 Dec 2026 13:11:32 GMT",
+   "vu_le": "2026-12-20T13:20:41.677887+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaTRQSnJfY1ZpQ1E3UmJVT0R6VjV4Z1JJdWpmU3l5VWprYm56Wl9EUmJoUzAtMEM4SFhjWHlrdUhlejM4MVhhSXFVQzkxTXA0OWk4R29WSnRqVHYtSE5jLWJCLVRtZzBieTRoZU95RVludXhXYXVoN1NwNTNiYTBNQTdieTJWRTV3cTlZaUVUdW1fcVlSZzNVeVlIdVJfWkFFLVJpd05FRzVNY1RsbXVRWDVJRC1fTV9UbjNqcW4xRDA3QQ?oc=5",
+   "date": "Sun, 20 Dec 2026 09:17:55 GMT",
+   "vu_le": "2026-12-20T13:20:41.677887+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "[IT Times Weekly] From Chat to Action: AI Agents Take Over Screens, Transit, and Grids - IT타임스",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeTJQZTZhU0Q2UmVVNm9VRk0tMmhKNzNxN21ob0RZclhXQlhDWmJlX0ZXTnVhcFJJQmZHMDdiaDYxSVN0R09qQUs5ZDVtSE45SGRVWDJJRlBCUVlyUjhDaWM5N0RjekJuYkJLWWpMdzBZVnI2UXFPLVM3WUtzWDZKdzVudUhGLV92SEhDODZRbWtaaGsyWktvc25pQ0Rra0loNV9SLQ?oc=5",
    "date": "Sat, 19 Dec 2026 19:05:02 GMT",
    "vu_le": "2026-12-19T23:40:38.775121+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Tops $2 Trillion Ahead Of Nasdaq-100 Inclusion - Forbes Middle East",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVN1ejA1ZExCUzVxVzd4dUFBbkl4UDBybl9FYjUwSGU3MTFRM3pPd3VRVWt1TUlmalM1MzB5WmsxTzdqZEtPYzZPZUZlX0RBZFBvNmVlbWRXYmZzSDgwOWpxVDRFVW00SWNqVUlFSWtxYm5rU09ZNzhWbl80YUJPMlFuZjdDS21RakRqTlVmd1Z3MkN0cDg5MmVRdDRTRHNwZGNRLWMxc0F0RFBR?oc=5",
-   "date": "Sat, 19 Dec 2026 09:21:14 GMT",
-   "vu_le": "2026-12-19T23:40:38.775121+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Aakash Singh Rathore’s Will AI Murder Us All?: When Machine Goal Pursuit Meets Human Institutions - Frontline Magazine",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeVNSTzJwQ3NaOWp0bVltNHZMUk5TbFhKZzc0U3BhZGFRNnE3b0pwZFh0azVsX1VxS2tOX3RfOG9CWWpwQUJXS1oxb3hHai1fQk1ST1pPOFZpYkc0UThPcnZSaUllRmJRblNUR0tucHNncXRPZXhlNnFjTC1EUjJvQk5EdkdvRlhtVmNicmVCcTFxUlgyRzA0WnJ4Y3FaYmtteldtdElPVWR6Sk5xTUo4RE5lX2RucXJxbmdrUDJkT0hSZnB4ZGFr0gHOAUFVX3lxTE9QT1pBT2lFZmx6RWlCOThaT1BWVU52MjRQTnk3cTZsUHdTdFc2OENxQUVFTmR0X1BJNFV0WVc5YnVHeGxZanJGSmVhZXMtbVlJRXhESVZhSU9yczlKSS1qZXZ6WXJJMzZTcTdnbUc5SWpXcEZDamd6NzBpVFc4eG44ZUJRVkQ4Sm5jVnpBX0RuU1hiVExlSWJIUjRwRzluSnNTazAwSXVfa015VUhzRkNBT0NPa2dfRU9aQ1VFNXVwYkVWVXIzZ2Nva3M2cEZB?oc=5",
-   "date": "Sat, 19 Dec 2026 11:02:48 GMT",
-   "vu_le": "2026-12-19T23:40:38.775121+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Slate Medicines Completes Fulcrum Merger and Begins SLTE Trading - TipRanks",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUVCbXpjSl9GM2wzQlhSb2NwT0M1aWpLRmlnWmg3eU9pTzl3QXhsR2UyYUVBdUc3LUwxWUpiUGl5TEVTendjTHRCVUx3YzRXS21YNl9hNk5qRS1vZXQ0VDd0VERxY1lNNjlBemtsaV9HeGtDS0FwcHpBWHJiUDk0TGk3YkQwclNic3ZDcHBXVFhiaHlEdkxXS1BpN2czdklBcVFieW40VjUydkJpc1l5Y2tzQ2lNT3M?oc=5",
-   "date": "Sat, 19 Dec 2026 08:00:56 GMT",
-   "vu_le": "2026-12-19T23:40:38.775121+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOajVtbDEzeFpHeHlSekZibW9ZUkFpeThOTXFqc2haTlVudW5VdGdYQlZjNUF4aVdtWmNTSlZtTGtzWGNuSlZLdGRDVFRwdWdZSnpFVFlnQ0ZscHZ0OWV5Vmp0OFJ1UzliWHNWLWpFZmFpaDJMbDFTTHU3a05DYndyTkgwaERJWVZiVnpCd25Wd0tGQVNYZ0xPdTgwRHVqWVhjMklHMHJIMGoxcGxoZk5SbnlCSmtDS3lEZzhHMTZWYnFJX1dVSDlaSFl6WlhFUXFmcUNJZXpYMDdDLVczcm5SYkgwTVUwaWh0LWdUWERNY2R6b2ls?oc=5",
-   "date": "Sat, 19 Dec 2026 23:30:01 GMT",
-   "vu_le": "2026-12-19T23:40:38.775121+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "MTU Aero Engines Weighs Melrose Bid as Shares Slide 7.7% - AD HOC NEWS",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb2tTUWRMdzlxU1RCWVVxLUtrd2JWZUFqdm5ybG5pd2xsYjNvQzJsTS1KOGZCLWpQRXY5YW1jdWRrUDNnTDE5cGNIaFVrZWIxUlVPWUw5MXRGMldVMEZ1VjhhdXlyaWRRVlIwRFAzeTRzWHZ5dEMydVE3NnUtUnJDZUthZ1o2b2RWd2VOc2VGOWxmUDdmLXEwN3VLcUZHRmFMS2VuZHpPb09yR0xlclgxN3picFRDdmNoWEVYNkQyLVgtQmdhX0FKUjRsRnBKbGg0?oc=5",
-   "date": "Sat, 19 Dec 2026 07:43:03 GMT",
-   "vu_le": "2026-12-19T23:40:38.775121+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "DZ Bank salue la résilience des marges d'Inditex et rehausse sa cible - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNzZwSnR5MmdjM3RtMncyZGg2aXZDeFRWRHE5cld3RU10bmRwUjFMczgydUdJSy0zTV9TeXVJcTFKNC1nS1hSVjBDUGdSUkRZMDUxc2UzNzRIa3hNcWxlWDFDUzdkMzdRSzFxZXVKNmpNS2FMejZMaE5wbjg2OW9xU1FFVjNldkc5LXBvd2lXMHRTVWNzcDlWbkJ2aV9hRmpMcnpnOURKTnkwMDVtODZHQW8ydWFoTXdkSkFLRVB1d185VkVPZFZ3TC15d3dfajlCbGFwVC1pcXg2dFczSTNkdWlUclpKa0pWQlQwNzlIX24wT1FRQmkwQnM2cDRhU012OFNUbkU5R1U5Zi1vbEdQVg?oc=5",
-   "date": "Sat, 19 Dec 2026 18:39:00 GMT",
-   "vu_le": "2026-12-19T23:30:40.187387+00:00"
   }
  ],
  "erreurs": []
