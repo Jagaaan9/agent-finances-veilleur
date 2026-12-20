@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T18:00:39.005621+00:00",
+ "mis_a_jour": "2026-12-20T18:10:43.430136+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43783.65,
+   "prix": 43810.22,
    "devise": "EUR",
-   "jour_pct": -0.79,
-   "mois_pct": -22.5,
-   "volume": 107.2185362,
+   "jour_pct": -0.73,
+   "mois_pct": -22.45,
+   "volume": 107.99194419,
    "volume_relatif": 0.51,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Anthropic surpasses $2 trillion in market capitalization one month after listing on Nasdaq. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazRqV0Y5RjMtWTdITUdiX3BOelFOWGJPWXpabmFHN3B3ZU9QVmNmN3NwaUZaWVp0WE5ZUWJyLVBYR2I1aVFwd2ltbE03Ym9vdHZnejdaX3FTQ0JSSV9CMmM2VjRkS21WS0NWeHZlSFZTQVJzX1ZkdUhVTzZLVVBfblBwS0hjVkE2Tk9fdl9kRmQtVjJo?oc=5",
+   "date": "Sun, 20 Dec 2026 04:32:17 GMT",
+   "vu_le": "2026-12-20T18:10:43.430136+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Défense, actions de semi-conducteurs, Royaume-Uni… 3 investissements en Bourse à potentiel selon BNP Paribas AM - Capital.fr",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcTRoNE1ub1YzdFBCOFEwVHJOZHVVLVpORi1SbkxvQUs5U1NUdFlRWXI4amhCZDlJVzNvWTVsa09XLUNxYnBLaXY1aWhraU9IXzQ2cGFnUmplbXlrLWJkbzM5YzdmeWtrbkE0ZEMzQ0luWTBzN0NqMmU2S0Fib1N6X3RhSGlRMHlSeU84Y1BKbUxPUUlXNkt2TTdVckstd2NBdkNvaUJvTndWMzlfaFF0eE4wbE03TTBndEN6Rk1XVDdMUkszcWRsN1l2d256OTE0ZjI1SW4yTjZZa25kcFo5TzJZVGFMS3pCOE15dVZwcjI?oc=5",
+   "date": "Sun, 20 Dec 2026 18:00:00 GMT",
+   "vu_le": "2026-12-20T18:10:43.430136+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVXBIQ21vcHZaRUlneWZlZUVNQzdlRkJZVzlvd3I1RlR5eFppTWluV1VwWkJEVFhRZFRKOXR4bl9Kd2lBRFhXMVpVZUlEYUpSS1paSzNUXzFwMi16RndQZHotVUxHV2oxems1d2gxRXFjYTJZVFA0Q1Q5aV92UGhhUVNJRGZJQXQyUmFtRG9mNV9Gb3lsODE4TnBTQQ?oc=5",
+   "date": "Sun, 20 Dec 2026 18:02:03 GMT",
+   "vu_le": "2026-12-20T18:10:43.430136+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Trump Family’s Crypto Holdings Lose Nearly $4 Billion in 2026 as WLFI Hits Record Low - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTDRmTnZCLThrWjQwMVh2ZXZaX3o2YUwxblRYZEpSWXRreTZqd2d4Um5JeUNyTEZPNGtTWDJXZ1lSYUlqbkhfaVU0d0Y1ZWV1d2JSOXB0UVhxNERQbjBaNVlOWFJfRGdYdV9tYko1TmRxQ3VXcHB1em5zdWdGRHA1SnhHZWxZeHpNR08tTkJHcmw1bTM2Y3AyeURDVWJMSHVtZWJQSjRZYVdMUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 18:02:04 GMT",
+   "vu_le": "2026-12-20T18:10:43.430136+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia? - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTGxBaXZYUUNlbjNwZUFTYWtQVW5Jei1rOHc1T0R4N3o1eUVhUF9QNEV2V0JiQmszWlV2dllocWNzUnloVDlfOXkzdklydHVjZ3BqU1o0Nng2bnJWcy1Kc2NNMUpldHJ1M3VPSzhocFJDc1o4T19RY2FLS2kzNnVQUGprSWVoTEJoanhLWFl0VWFHSTdvNjkzMGNUTUdFWHczWVl5cmg0V1F6OGFvY2VlSkltbGUtR0JpLXN0aXVaVFBDalhaLXQyRnVSNmlJQQ?oc=5",
@@ -6537,34 +6565,6 @@
    "titre": "Wall Street eyes US inflation data, hopes for a year-end Santa rally - Business Standard",
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQN0I5czMtaUNwalpUcVhNa0JINjFOWDEwU20xWWl2cnBZa1ljdlM1WVBHOERUeGpmRWlJOWRsY1daWF9XaVljU0NpWHZMek1PSWVQWmVZeGZEZE5XcU5aR0dHWjU4NUdzMHc2TTVJXzVuUHlneWtJQzdFQVNTbFUybWR1OWgyS0lRWlRMMU9pcW5fNWo2NkItWFJnUVBQN1NnMnh2SUhPOGR5bVZCRHhVcXR1SkdTUDF2NWRmN3psTENCNmpvM3lXWnRRYXbSAdIBQVVfeXFMUE1oRVNlb29pa0YtcmNIS3pNZFdJUlRBNUNFeDl2bjZVRDZSY3c5MGdXZWhFUWl0U0ItTkVCVk1RajZTX3R5MEhoSmNEM1ItYlUyNmxhVXRzaVMxVGVCZ3p5NDRsTW4tdUNXVGxyb2w3V1lGelgzYk80N2JleFM3RkprZzRIeVFoVHh0WWFxRVVOTERSWG0zVElKMU1od1d1M1V3UFV5ZHU3N2NHNExqNlF4Mk5YUENWMEtmMVgxQlBrLWtFSFh0clBHUGlpM0h5dW5R?oc=5",
    "date": "Sun, 20 Dec 2026 04:29:41 GMT",
-   "vu_le": "2026-12-20T04:40:40.281295+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "U.S. Sanctions Korean Semiconductor Distributors Over AI Chip Circumvention - 조선일보",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXkyZmJWWmRvN1lYQ04xYVFKZFBZRG1WLWNoc3NBNjF6RjVyMUJuQkFxc3lpZW5vWHZpYzRianJtbnFFM2JTMWxLdFQtUmVRWW1fcm9aT0QwOC12MjVGT3VOaGpKOW1HTzlldDg3cEJOUzFsMVBWQ1ZzejlmdFVWLWVSNjZURzB4?oc=5",
-   "date": "Sun, 20 Dec 2026 04:32:00 GMT",
-   "vu_le": "2026-12-20T04:40:40.281295+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Financing Deal Takes Shape - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMFk1dmV6Xzc5bkJtczJWZ3RTTDVzbmEyMHpTTzJZNkdidkluNHkyaWhrNy1YajhCWlZLVGkxbGpaZlZIVkUxanF0Ql9sYWw4Vk5CcEZ4WGVjYjBFVUtzV3U2RDl1Rl9JbFUzVWdRdWVxREtLWjdmc2ExNXBVbUxyT1dORFdHQjdRRDh4WW9wWG9kdTV2QlMyekpB?oc=5",
-   "date": "Sat, 19 Dec 2026 21:30:04 GMT",
-   "vu_le": "2026-12-20T04:40:40.281295+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Unilever (LSE:ULVR) Reshapes Itself With $44.8 Billion Food Exit And Gen Z Beauty Push - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaHhhYncteUlpSjhHckQxY3gySzJHWTVvNDV0bmJITkVXd1lvTGNMdkFGcGRzOGFOdTcyQUQ3VXpvcXJ5a3VoaVlHbDdKbTVLWkdQUXJZd0c3R3BJcnFkV2FHWXpXajBEZFRVYU1pWGV3QWd4YkE1eVBOODAwOXloVmhydENUWWRnbGttUWFfRDVGOUh0MkMyQkYyOGVPblZPVVFSTTRnT3I5OFl3TzhvaXFWTE4wQVZCYVBqZmNyUVhHME5nMWkwUmh4b9IB0AFBVV95cUxONmtNTUU4SS1TRURYbmo3ckZBT3RJOGFBelg5TS12cGFXdnRkWV8xMjdlUGE2aWM2by1EQkt3dFNRX0Y3bXVjQldTUWx1Q2ZfajUwRjdzam5FZUQxdUJENDVra3owUHhCSlgyal94UDhTV1dTMnhnUU5mWjYzeGFlUjJiZkV4ZmpiZldocm1qaFBMcnJPalhja1l3MTZEaUIydWxwTUJnM1YzRnFDWjQ0OGRUS1FOOWVzbmRkQzdWcWR4YndfSHdVU2JmSHlBTERf?oc=5",
-   "date": "Sun, 20 Dec 2026 00:11:18 GMT",
-   "vu_le": "2026-12-20T04:40:40.281295+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "The Boring 7%+ Yields That Could Fund Your Retirement - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaTVPbHBYVGlUSW43VnA1akNSZk5jeXN5ZlUwbGM2RmhpdkJObTZrNzd1aVdCYzNxNGRCbzVaX18zOTdBUTRwWEJHUi1faW13SUZkUVV5am5pQW9jX0M2QkQzTkJVRTktYTFjY0lEcXZOeW5kS2kybW9FOTlXd0hCU3h4MlZWYjhvbHpIdG0tQ1IzdGJzdURiaXlIYXVaY21HcEkyUXhxUDZFeHJJUkRfT0FDTWI5NTNQSEdVZ3ZhNGRVZDdiaDViQUh3?oc=5",
-   "date": "Sat, 19 Dec 2026 14:15:00 GMT",
    "vu_le": "2026-12-20T04:40:40.281295+00:00"
   }
  ],

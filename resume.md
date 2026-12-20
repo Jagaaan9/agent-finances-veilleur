@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43783.65 EUR, jour -0.79 %, mois -22.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43810.22 EUR, jour -0.73 %, mois -22.45 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic surpasses $2 trillion in market capitalization one month after listing on Nasdaq. - Vietnam.vn
+- [Bourse de Paris et Europe] Défense, actions de semi-conducteurs, Royaume-Uni… 3 investissements en Bourse à potentiel selon BNP Paribas AM - Capital.fr
+- [Crypto] Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days - PrimeXBT
+- [Crypto] Trump Family’s Crypto Holdings Lose Nearly $4 Billion in 2026 as WLFI Hits Record Low - PrimeXBT
 - [Marchés mondiaux] Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia? - TIKR.com
 - [Intelligence artificielle] How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain - The Business Standard
 - [Défense, énergie, matières premières] Paras Defence unit signs MoU for ₹6,200 Cr semiconductor facility - scanx.trade
@@ -458,8 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] META_TITLE_SECTORS - Yahoo Finance
 - [Pays émergents] Form 4 MANAGER DIRECTED PORTFOLIOS For: 20 December By Investing.com - Investing.com India
 - [Rachats et fusions] 5 Reasons Why GameStop Is Trying To Buy eBay: Ryan Cohen's $56 Billion Gamble, Explained As Share Sale Looms - International Business Times Australia
-- [Crypto] Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch - Crypto News
-- [Chine et Asie] Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura - The Star
-- [Intelligence artificielle] LG Electronics Wins Meta Instagram-Dedicated AI Chip Order, Beating Broadcom as Partner - BigGo Finance
-- [Petites valeurs en croissance] FMC (FMC) Stock May Still Look Cheap On Its Sales Base - Simply Wall St
-- [Petites valeurs en croissance] Ciena (CIEN) Stock May Be Undervalued After Its Huge
+- [Crypto] Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: 
