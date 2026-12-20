@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43943.43 EUR, jour -0.43 %, mois -22.21 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43924.34 EUR, jour -0.47 %, mois -22.25 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] The Week Ahead: U.S. Inflation, Anthropic’s Nasdaq-100 Debut And Santa Claus Rally In Focus - TalkMarkets - Howl.link
+- [Chine et Asie] Hong Kong cyberattacks show how AI has lowered the bar for hackers - The Business Times
+- [Intelligence artificielle] Senate Passes Sweeping AI Chip Export Controls, House Vote Next - Newsweek
+- [Résultats d'entreprises] Chipotle Q2 2026: Sales Beat and Raised Guidance, but a Salmonella Scare Hits the Stock - TradingKey
+- [Défense, énergie, matières premières] Top Largest Companies In The Aerospace & Defense Industry List | Screener - Yahoo Finance - Yahoo! Finance Canada
 - [Anthropic] Timothée Chalamet closes SNL with a plea for AI guardrails - TechCrunch
 - [Anthropic (FR)] Anthropic franchit 2 000 milliards de dollars en Bourse - Brief IA
 - [Anthropic (FR)] Satya Nadella propose de combiner les modèles d'IA pour la défense - Brief IA
@@ -457,9 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Affle 3i updates on acquisition of Perion Network - Business Upturn
 - [Crypto] Weekly Summary: EU Sanctions Target Kyrgyzstan’s Crypto Market, Russia Revises Taxes - ForkLog
 - [Anthropic] Daniela Amodei’s Anthropic stake hits $37 billion before Dec. 21 - TheStreet
-- [Anthropic] Missed Anthropic? Here’s How To Get OpenAI Exposure Ahead Of Its 2027 IPO - Forbes
-- [Anthropic (FR)] La dirigeante anthropologue est la femme la plus riche d'Amérique malgré l'absence de formation technologique. - Vietnam.vn
-- [Chine et Asie] Top 10 HK Stock Losers (12.18) - Longbridge
-- [Intelligence artificielle] Senate passes tougher AI chip export controls, raising risks for Nvidia (NVDA) - Seeking Alpha
-- [Intelligence artificielle] OpenAI faces tougher lending terms as creditors scrutinize AI spending plans: FT - TradingView
-- [Pays émergents] iShares MSCI Emerging Markets Asia ETF (NASDAQ: EEMA) Stock Price, News & 
+- [Anthropi

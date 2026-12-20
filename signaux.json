@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T19:20:42.363015+00:00",
+ "mis_a_jour": "2026-12-20T19:30:42.070576+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43943.43,
+   "prix": 43924.34,
    "devise": "EUR",
-   "jour_pct": -0.43,
-   "mois_pct": -22.21,
-   "volume": 108.92661266,
+   "jour_pct": -0.47,
+   "mois_pct": -22.25,
+   "volume": 109.2382457,
    "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,41 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "The Week Ahead: U.S. Inflation, Anthropic’s Nasdaq-100 Debut And Santa Claus Rally In Focus - TalkMarkets - Howl.link",
+   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3Q3FDTnJjelQ4bXMzSmpBZUJfNVo1MGcyOUdyZWduMm1uVkhhd18yM2ZnaGxEa0tmSFdV?oc=5",
+   "date": "Sun, 20 Dec 2026 18:19:00 GMT",
+   "vu_le": "2026-12-20T19:30:42.070576+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong cyberattacks show how AI has lowered the bar for hackers - The Business Times",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTENOODhKSGMtTFVrdm9fWDZGUk9qQlhfQWhfRzFTZTA1bjNZT2hPUzRJby13b3ZsS1JKemZ4cG14SEJVdF9razItaFlJMmpycldPUk12TnBZeGZFVngzTllGU2tNX0cxalBQNGNULWxrU3A1dUpYbUR2WjBKNUNZZEZtMm5CTDFiZko4OXdqYlI4SHFPbFVZN24yUklYZUpHaVoyZEFtQnNnd1JnakdUOEl6Sm45T3c?oc=5",
+   "date": "Sun, 20 Dec 2026 01:35:00 GMT",
+   "vu_le": "2026-12-20T19:30:42.070576+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate Passes Sweeping AI Chip Export Controls, House Vote Next - Newsweek",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZHVk5nUktVUWZ0QWpyWV82cFphUEJZbldKM3lXUTVjakl4RFJKSnhiRHBVaHRvZ1llQVhZTzVPelhGWTlPSGRqbkdGTXdFRjdvdFJ3ZU92NHlFcWNETy1pcnZvd05LSGh3NVc0azUwSFB6QkxDVnpKek5QVTI0dEhGZlRJbjRz?oc=5",
+   "date": "Sun, 20 Dec 2026 19:03:00 GMT",
+   "vu_le": "2026-12-20T19:30:42.070576+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Chipotle Q2 2026: Sales Beat and Raised Guidance, but a Salmonella Scare Hits the Stock - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMTFCbXZ0MzlKVHhmLWpNNFgtOEppYVRfOENkd3BDaWhiMmp6U1kyYjM0LWVRbllaRTVHWjYxNERWN0dObXFiNC1QSG1WME1iZDZzRmpFdW5Db25MQ00yU2NwOXhXWWhKSFBmMGw4UFFQcmNVVi1KMFM3dFJra2FWTzA1MDZjUW1NTFFaQm05OXV3SnRyb0J4YmJwX2hld29GeDE2Ry1ZU0k5M3FkWnl4OFhyMUtwQV9JbHF3OF9YdnU?oc=5",
+   "date": "Sun, 20 Dec 2026 00:51:05 GMT",
+   "vu_le": "2026-12-20T19:30:42.070576+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Top Largest Companies In The Aerospace & Defense Industry List | Screener - Yahoo Finance - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR0cxT19GeE9tcGZPQ1NQQThWRVJHMTRfZEdCcHBOUXI1SnJOV2czMkVaUnRQck5hYnZiVzBHeF9XSE1mMGdra0RPaEpkMnNjVURlcGhzM0I1OEdzdVYyX3I0TlM2NlduU0hHMWdqaWFyb3BtWTRMUFBFNXFqeTZqVmdLYjQwRjZTeEtwNTZtcUJRX2IwdHJaLXREOFVUNkE?oc=5",
+   "date": "Sun, 20 Dec 2026 09:06:25 GMT",
+   "vu_le": "2026-12-20T19:30:42.070576+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Timothée Chalamet closes SNL with a plea for AI guardrails - TechCrunch",
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTJHNkRJdjh5UzBDWDZNd2RON3k1UGFnYXhjdTNXbVVFT2NCT21KQWNQZkxIcVYyLTBJYnhmaGx5bF9zbFppYjlsbVBmWEJwZkkwSnpQTkNyT1htX3NYamZLQUpUT3JFZEdtdzF1aUxmckhFNC03T3J4TXJFMWpSZUdwT1l6YnlkaXBwQjVoaUZpUWxMTkh1YQ?oc=5",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTW9IWW41ZU9MMUJmMk42aWNoc2JoR3duSmpITTlQNVVRalRnSERYbjFoZEE1M1pfMnIyYzdSNnFXUnhkWmJacldQNUI3Nm1jN25qdHZFeHUwYXJ5UEh2UWo4MkcyOVNzUEpTa081ZUx4ZVFhanJXRGZMcElqbFJUZE1aMmpIS3E4eUYwRDdJdTN6VXI0ZDFOdXZNcEpEbzlFVHA3UHVXSmUzNzZaUWRZ?oc=5",
    "date": "Sun, 20 Dec 2026 06:03:09 GMT",
    "vu_le": "2026-12-20T06:10:46.691739+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "[Chronique des marchés 2026] Édition d’avril — International | Le Nasdaq en hausse pendant 13 séances consécutives… Wall Street sur de nouveaux sommets après avoir surmonté le choc de la guerre - www.theconnectmoney.com",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTenQ1djF0WEMxdkRTY3ViTXUyNGY1dFoyOWVGRG5JZ1pnRVR6eDdnWEQyMVhSNUN6NlNKME1LLTlNU3ZNc29SV1U1ak1kdF9CdERWWVFMR1RWWlQ0RGNSUg?oc=5",
-   "date": "Sun, 20 Dec 2026 05:15:00 GMT",
-   "vu_le": "2026-12-20T06:00:39.179817+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
-   "date": "Sun, 20 Dec 2026 04:58:00 GMT",
-   "vu_le": "2026-12-20T05:50:39.488714+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE relève encore ses taux : pourquoi l'euro n'en profite pas, et ce que cela change pour les entreprises - Breizh-info.com",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV2VrdFJEVS1ieGZ2MzVya0dYSUVENlVYNjk5VDA0SG5yMUhaOFptLWMxMjVzVXc4OWlzUm96UEp0THVCTUxVdDVObFZiVFZkZHFZS1VjZk5fblg0Rkw0YkRqZGJyblo0RmxwckZTNWRVN0NSaHdDWTRSQlYtN0R0aGFoalJUR01GTmhsczlON2FocklkWjlJbTJ1T3MtTjFYSUExVHYwa1d3OW1GWkN2ZXZDZy1KX0dZUS1FUDNCeG94eFlrVkZNb1g0RG11cTB5UUk1NGxQOGx3cmY1SjZsdS1mOUs?oc=5",
-   "date": "Sun, 20 Dec 2026 05:34:00 GMT",
-   "vu_le": "2026-12-20T05:50:39.488714+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaWlyaE1DckF2S1hVYkVqcFZ6SE1sTXFUR042Nlp3RVU2cGF3UmxOeEFaNXhwV3ZpQ0VpR1JhX3dhOFFrZjI1VjR5RlNuNjFSRnRKdHhoR3FTQnh3N3h4NGVWQmRqdEthblBoRzZMRFhUcnpiYndVOW5RVUpxbWNiVGZOeXhWekRRSV9ZRFRIaTRYT09od1FoaVdOX3Rnek1lSERRM1U5UENEVjljMEpsZFpjWVQzRFVZcHBnN2thNGZCMm1Yd1diMGZxYV9qZlpBMGlhdVhoQUc?oc=5",
-   "date": "Sun, 20 Dec 2026 03:46:10 GMT",
-   "vu_le": "2026-12-20T05:50:39.488714+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Tencent shifts YG stake to music arm, fueling Korea's hopes for China push - The Korea Herald",
-   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sek9saEhiUTRkczVNaXlPeXc4RkswRTVrUUtISkE2YmVqWWR4MFp5UkVOOG1oWF9WZzJBVXpnc3JMb09oNkc2SzhzdDhHME5iLS04amR4bw?oc=5",
-   "date": "Sun, 20 Dec 2026 05:35:34 GMT",
-   "vu_le": "2026-12-20T05:50:39.488714+00:00"
   }
  ],
  "erreurs": []
