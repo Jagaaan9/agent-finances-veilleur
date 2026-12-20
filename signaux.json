@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T19:40:39.591105+00:00",
+ "mis_a_jour": "2026-12-20T19:50:40.991263+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43894.36,
+   "prix": 43945,
    "devise": "EUR",
-   "jour_pct": -0.54,
-   "mois_pct": -22.3,
-   "volume": 109.34231846,
+   "jour_pct": -0.42,
+   "mois_pct": -22.21,
+   "volume": 109.38963311,
    "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic CEO warns AI could become difficult to control as early as 2027 | Hindustan Times - Hindustan Times",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZTdwNmg3U3FyTldfMkFEY3BoSjRjU3pFY2pvR05ONm95cTdXaHJ1UWxYdVZYNEFjd0xNdEVweXRUQ2tSaHZYUkg4U1NnNVhYcVNaanprckxHQno1NlctS1Z6MDVNY3FqVnVEZGhuUXFIRUllMXRnRHoyS05ZMm4xOWdRT1NQUGxhcTNVWnF4NGJzTTU2YkpWQVVOY09KNDBORWVOcXV3WEoyU0psS2RNd0xYSFFfeGpxZGhlWkxhWXJOQmtMemhndV9nakxlNUwyXzh4TTJja01Wb05K0gHiAUFVX3lxTFAxXzdscWhjTUtfdm1GelhEOHVKUnRmemYyT3dLRU5Rd0ZpTVIxRHBUU3kxRDBwWUNFMUpHcENKWXFHUjJJdThHcDR0aDNwdDlqNTQ3Y3FMbEpmemlyMS12aXZxenpIek9RNmJzZDFfTHNHZHVjNlRKRWpaZjJrZjlOTmFkazdJNklYQUQtblhaWXhraWE4Z1hrMDB6YkU0a3VzYl9vemlfTEtZWkY1djJWSTVZLUtHeDV6SEVVRzhNSVEwMFpaTlA5ODZlaXZYRWF5d2c0bExmckhfZnMzd082Rnc?oc=5",
+   "date": "Sun, 20 Dec 2026 19:29:16 GMT",
+   "vu_le": "2026-12-20T19:50:40.991263+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdjNHR2pZMmZTUVBYQkpSc1lLTEJ1LUNfb0ZLb21WQVd4Z3VvekEtX2FfM01xOE1CV21CazQ0RDFudzNPUDg1ZXJaUklteEpQRnhrQzZtc01DSmdSd1VuNjAxekRfc3ZmdXlIdG1BYW5KQmRrSkl3aTladng5U0tPWDFCS19DX0dYTnQ5Wkt2cmNrTEExSDl2aEQzeV9rWE1DSHRvUEZXUE5McktvTDZYUDJmTmNPNFdVRXIzcHpZOVRzdlJNbTl4MDNxVnlScjJaTnlyVzRfZy0?oc=5",
+   "date": "Sun, 20 Dec 2026 07:07:26 GMT",
+   "vu_le": "2026-12-20T19:50:40.991263+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Brazil’s Raizen taps Moelis, Citi for potential $9B fuel business sale: Reuters (XLE) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdnlMU2RZWFJuSVFVVWRGNDdEYW9uNUlIMFBTb05ibUhobWw0MWZvUWxLNUNyTnNVYXAxclR0QXExR2pQQzJjNHdMSlhtT29pdTdBWUNYVlJfOF9kcDZudTQtOHYyZXU5M000WFBuTmlEcnRIenN3QlFzZElNRmR4TXM4SE41bFU4ZHAzZ3k5aElONU0yc05Oa3ZaZkt1LVMxUUo3anhSekR6bnBGSUhVSmU5UG4?oc=5",
+   "date": "Sun, 20 Dec 2026 19:34:05 GMT",
+   "vu_le": "2026-12-20T19:50:40.991263+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Black Sea attacks threaten India’s sunflower oil, pulse supplies: Will prices rise? - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMEYxbUhMQ19GQU9uTE5GeFVkeUJ2ZmZvZy1DcElPQ2J4bzB0WV9ZRV9pS3NzRkg2bmF4RnBOSFNjQWlEcGhWOFI3TlhlemtUYTN3NGMxcHdIejRaSTRoQmVZZklnZXhFaHNUZjV3SDRfZnljUkkwVkdkZ1c3Y2RVMUdyQlQ0SllzZkVFbmxVeGZSUi1lUGctd3VyVHNaeERpWG43bHA3cTRCTGxWRDZGaDJlamloT2IxeUltanZSQnFUSjBfd29pUTVpbFh1SFdhNXfSAdgBQVVfeXFMUDdHWmt5aHhWdC1jeTJFRWpsVlF4SFhmWFdsdDFGbGlnX3VfeHhLYkRqVjY1VXdHX2xSTEhEQm9GRm03aTJKUlBEczdQTzJWSmRBc3U2dFM3X0FZQjBTVjg1X2NEbjNxdFhrR3l3d1c0WFpVUmg3YmROT1RvS1ppYlMwaGtBLUlfb3MySDBxM3IwbHlLS2Q0MnNKRHdhcXpOeGplNHR5ZE5ucjRBV1lGVGFvckhEaExvR3lDbTVWN2d5UUN0QXA4REJ0d096ZzBaUkRBaXFJZ3E0?oc=5",
+   "date": "Sun, 20 Dec 2026 17:12:48 GMT",
+   "vu_le": "2026-12-20T19:50:40.991263+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRkVyQ2FyLTJyWnZSU3JHeUd6N1N5aHowemo0aVJIOEdNRWhhRGFBc2xGWE9CeEZLTXpkRlE5U0lVZXhldXdZRUczaVFsZWh4czlfeUM0RkU0bGZyMmFYWTN0ZEItcllJNmJBWHFXb0NNYVFOUDBHRmVjOE16ZnhzRXJQNVlCenhMLTdjUEdIRU9tbllweWE5eDlB?oc=5",
+   "date": "Sun, 20 Dec 2026 17:29:03 GMT",
+   "vu_le": "2026-12-20T19:50:40.991263+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street sets up Santa rally as cybersecurity finds favour - National Business Review",
@@ -6530,41 +6565,6 @@
    "titre": "US stocks rebound as Singapore stocks lag: Weekly Market Recap - Beansprout",
    "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vNUdoU2JTM0R6eEVyRlA4RkNYV3ltMnRqd0FUQzdSZmRfemhjU2tWRHR6SnpzVFd5bFh1Q0lpRUZhZnhIcmd6M2o1Nk5maktIQ0R0QXZKd1VLV09WbGQ2NWpn?oc=5",
    "date": "Sun, 20 Dec 2026 03:30:06 GMT",
-   "vu_le": "2026-12-20T06:20:38.608932+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock? - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcEp0a2dneTQ3T2wySUpsWU5KQ3hDVzVLMGlVNlU0QThHUzBuNDBQWTJLbDZoMC1OdXBoZjFPX3IzZTFfSk1Fc2U0WTdxa01wYTBRaUhlRDUybmFiWDRSXzEyYTFhUWRnNXhoUU94SEhGel8wblctVVJ5WExqeHpINldZRnYwN1A0WFd4SzJtalBBU1h2X0dwb1REdTJVN1BVejdqVGhseEdMcnRfRFBMWWNpWHZHb0NmeHQtZWNmNDNGdVVJVlZueDNZaGRnUEp5ZFdaRUhQNmpvVXQ1Y2Qybk02TmZnRnVNczdEUHdmeWNFZ25jdnhfaDYtNTFSaGw5SnZNRlE5dGgzUXA0aW5PWmlR0gGXAkFVX3lxTE44aTBJRG5DaGRiYXBnTkVBV3lNOEQwUUtfQ3puTVVJX1RrRXhmSFdYaE9FTF9mOHFLWm9FRmI0cXRyTGtoblI3Q0lXLWN5ckIyeVYtTkpoVWFzYnp0ZURiMUVhV0VUXzBuVVhjQk1sWmxkQzB6a1Z0RzExdzk5dzVoanJOVGdramo5SmtwM3UxendQYXM4dWxLYWZWbzFfd3ZFYW5Qb21LOFpwTlhQX0VDdzIyR3RtWDJ6VC1zUGNCaTNpbVlvQURObWJ1Q0xlNmgwTWo4X0UteHBjMGdOTjdYNi1Ba1RoQWtXeDVWT0dqTURLWllVWHZ0dGlSOXNXT2NZTUNQWG81RlVmY2JvYWNhOXpZdXpwcw?oc=5",
-   "date": "Sun, 20 Dec 2026 05:52:28 GMT",
-   "vu_le": "2026-12-20T06:20:38.608932+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Charter Stock Faces $2b Cost Cuts As It Shifts Focus To Internet - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOURzVEhBYk5ROFpLMkQyWUdPWUx4SVlKWXBOLVRFcFlHRUZJdGc0bEJhQU1PWWJGbjJrUTdiSjFYNDZtVnF1cWlsWi1MMkN4QmVJRzZHWk1wbGdyazlDNzVDUThxTTdaYlkyYmQxODhXbkJCcDBEZlhsUTRMYm56MDVpUi1pZ3dMdC1BNTdvRGNaWjZRdTJkaExBbnFJSzVKT0xEX2R4bUZTZnVjT2VIVV9ob1RxVjB5YWpUdEgxWFlmZzRzaG03R2FGcldYTXdTVWlNQdIB2gFBVV95cUxPbnZfcWZoLXVQaTlHelBBTkZreTF6R0pNT3hyQlhaT2hJb3lIYVNZem91ZGtXSFVmbDk4ZHpEeF9fWGJpdktSZDNucHk0VmJzaEhtcnZLTkYtLUI2dlFDQjdxaVl3R1NXVC1feWExUlNTY1RXVVNDRVZRZjBscFZmaTFtVEwxZVVKVXE1Z1lIV19JYWQyRHVxNmk0RUZtX3dVOVhFZmQ1a2R2dVV1M0pJZlVCdDM4RnVnTTQxNnpqcXZtR0NNRXhKYk53MEluOVJ6ZC1tMWUzaFBidw?oc=5",
-   "date": "Sun, 20 Dec 2026 05:15:44 GMT",
-   "vu_le": "2026-12-20T06:20:38.608932+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Brazil’s Raizen to tap Moelis, Citigroup to run sale of fuel distribution unit, sources say - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTHZrVlM4V1pBaDEwc0NSbzFJbUg5RzR0RzhMT05yT0xlcm5PbURIMjNLQ05mclJoQzJ1bl9ZNDVZRE5IOUlyODZpTzY1ZDZKa1JRU0pfaWFNU1NBMk5xaFhhTmFzQ054ZDFLMERfbFdJMEg3Wlc5MWhZSkpqdlBfdEJpX2RRSGxKZWxXWE4xb0NvVzgwRDRiWEhTNUQ0ZXVIZmNYbUlEeFhUTzVFRlFDYkh5YzNCeFRHYzVfaEp0aGo2OGVybnFSN0NXcw?oc=5",
-   "date": "Sat, 19 Dec 2026 20:46:47 GMT",
-   "vu_le": "2026-12-20T06:20:38.608932+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Symbol Lookup from Yahoo Finance - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiUUtkcEtZZEt2ZkQzeGFlQV9kd0lBLW9TeEdrWDlJcDJKVEZyc3ZRYldYSE9PcE05WF9qZjJ3TGl5bExJUnBjYmxXRnJBZkNK?oc=5",
-   "date": "Sun, 20 Dec 2026 03:13:15 GMT",
-   "vu_le": "2026-12-20T06:20:38.608932+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 20, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa0VHR3piV1RVbGc2MzYtZFloQ2NvMlZNb0g1dHBPcEhzd293NVpLUG9GenlsZl9HVDFkUWFlZGd4amZLM1Y3UE9LVnNlLUZyM05QZkNTZ2FNYVFaY0NQdm9UVElBWUlIVFRzb1VWUy1JSjRpeUJqbGRCaTBsZzllVEJGNUM1bjRReDBHRlQxT3VzZXg2ZllORmxmWVRTNWZKQk9QVFlwb1R4a3B6NEE?oc=5",
-   "date": "Sun, 20 Dec 2026 06:03:08 GMT",
    "vu_le": "2026-12-20T06:20:38.608932+00:00"
   }
  ],
