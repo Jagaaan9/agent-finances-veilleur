@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T05:30:38.382150+00:00",
+ "mis_a_jour": "2026-12-20T05:40:48.877083+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43434.06,
+   "prix": 43433.68,
    "devise": "EUR",
    "jour_pct": -1.58,
-   "mois_pct": -23.11,
-   "volume": 31.40850642,
+   "mois_pct": -23.12,
+   "volume": 31.86514926,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhQnhpaFNXNzBFZzZLUHNkdjRKUnJHaTZBQVFOeDhaQTBMd1pFWllJVUgzQkVlNTZXTlNPV2ludU94Z1ZzdVc2Z3oyTEVsNVdMelE?oc=5",
+   "date": "Sun, 20 Dec 2026 04:32:36 GMT",
+   "vu_le": "2026-12-20T05:40:48.877083+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "LexinFintech (LX) Stock May Be Undervalued Even After A 99% Jump - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYURUWkRtQWxBZW16VldrWDJwZmR6S3NWdjNRWkpVNFpaZVY2VUEzMmlnRXdianhiLXJHbXBNeVJpcDM2VXBWdDNpOS0xMWIyYmdGWFIzek11VFIwRWkxb2xkUXpBVE9jUEpOTkF1Rzd2NGQ5UmVXOVFlMHZzdTJheUQ1amxCNExzNk5qbm90RUdfWThKWFNLRlhyR0Zxdl9PT0h4Nll6cDRnYW5DOExiUDktRDVmUF9UanBIdWFEZ0t3Rk8ySnAyNE9YY3psLUVRclUwM3FTeEFDR09tLTZWUWZLVVZKb3PSAewBQVVfeXFMTllNMXlaYlV5dzVMYkVtdlBWbWVjOGJLVW42T2xoRHIyQzI1TVVLOERwMGVqVDB4RGszNnlINUcxQUdhY1RJdndtTzM1bHFreHlqS3c4Yi1PZ3dBeGlNOEkyRFp6dGVLcTkwSWhBQWlQMUEyM1Q0eVVhWFhGRU9VUzlVaG5GRGFSQWhKbFhnUVJERlM0LXBWTngzdFgtN3V2dlpmMUEtcEJPcGRReWdjZE1UdGFUOEVGNy15Y2VCaDNEWjZCZ3RkVVdEN0JBVklQMUtfQS1RSGZPYURLWXRUbHl6RE5HMXNyNVY1Ulc?oc=5",
+   "date": "Sun, 20 Dec 2026 05:14:13 GMT",
+   "vu_le": "2026-12-20T05:40:48.877083+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama",
@@ -6552,23 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPb3kyWVR2VkJnSHFlVDh2YkpCSkk1Vi1SVjZDcTROb0ZIRUtFYU5CVzRPd19yS0R3bVlydlBpWWFvMTNGMGZqMEFnanhySkhRcnlEcnNxVUtET0ZYdWIyMkduUS1YeTkxWS1DX0JXS3V2Z1NjamVvcmJCeG4ybzFRTFEyS3VubmRia0lKbF9jSTJjb0xnMTNXQnhwOER5eVJVY2hUOUVyNUxVa1E5ZTAtdTBycU4xN0ZqY2VvMkJUeW41em4tRE1LLUpkdGpIaWdYTHdjRUxvb2hqV0dqTHJiX3g1dmtVM2FGSUZpWDNkaEIyWk5DZkFiVDNYeTVtc1p1Y0FIWmNUVVlHMThrT2VkTtIBlgJBVV95cUxQSV9hM21pcUlOMGlfOTJpM3dSdDBvMG11eUdSNXo2SERuQ08xYkg4UVdoaU5Uc1RrLTRXdEpKNWZHUFpBVmd2U3dld2dpZ1BJcDk1MnBtU2piSlZFODFOSzEycHh3QnZvVkxXZHlRMlRmWURsRFV2QVQ5OGljT21ZSXJFb3NCQUx4ZUFwLTlKNnVPRHptVHNoV0RuUWtRLXVlM0stdzQwY1ZrNG9yeXVlMUdUd1U1V3poSnhINUNkZVFmTmtXWU5GeWFEMEFoejRjWFk3UC1sZS1rWUtfQU82cHVCR2lTOUNoNHFrNWM2TGI1VHo4SHdXcHB4NUFBc290UGY4cXJjR29FejB0aFhlM2JtQjYtZw?oc=5",
    "date": "Sat, 19 Dec 2026 16:11:52 GMT",
    "vu_le": "2026-12-19T17:00:41.446190+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Procter & Gamble CFO Says “You Win From the Top” After Years of Chasing Low-Income Shoppers. A $15 Billion Opportunity Awaits - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZnRsQlRtQ2h5Z3FKTEc1VlJTVE9YWF80T25HNUYzOVlFNVZMNGFHSWJTdHlZbzJORGhtYkJ4d1dRdWpQcUFZOWFhNUh2S0JWUjlPdVJ3amZFYm8xdlNTNWNaTWlGU1JXNE9JN3hZUk91VjFrWldXcmJ2TlF0TVg5VFd1alAxYXdrQXBMRHVfanBRSHN6UGR6cUlQMjNLOVlzQ3FqNE8xYkQydld2cEZ1TEFYUllCLURVbEgyWEI4UjRfZlNCOHdHZjB3Yl9ieFJrSEtFNWxzdEgyOTdZMGdXbmE1dDNMN1JSN3BxcDhqWldGSUM5YVE?oc=5",
-   "date": "Sat, 19 Dec 2026 16:50:00 GMT",
-   "vu_le": "2026-12-19T17:00:41.446190+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
-   "date": "Sat, 19 Dec 2026 08:53:28 GMT",
-   "vu_le": "2026-12-19T16:50:41.517183+00:00"
   }
  ],
  "erreurs": [
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
  ]
 }
