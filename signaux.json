@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T07:30:46.455502+00:00",
+ "mis_a_jour": "2026-12-20T07:40:40.743166+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43551.45,
+   "prix": 43536.99,
    "devise": "EUR",
-   "jour_pct": -1.31,
-   "mois_pct": -22.91,
-   "volume": 33.81085235,
+   "jour_pct": -1.35,
+   "mois_pct": -22.93,
+   "volume": 33.8901894,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3769,6 +3769,27 @@
  "actualites": [
   {
    "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or : fin de semaine près de 3 658 $ malgré la Fed - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DUVEwNGxIa2FDOVFmNWZxUWlzUzZrUGdnSVlCNEhTcl9BdlNYMjBHREd3QS1lSDM1WWFJblI1ZVNDV2VURG82Rm1sZVc2bjVCWUFrLUc1OHJFbFYydXVvLVE2bEZFbHA3c2JfcjVxblB1MVhGOUZxb3otQ20?oc=5",
+   "date": "Sat, 19 Dec 2026 22:00:06 GMT",
+   "vu_le": "2026-12-20T07:40:40.743166+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdjg2MUZSeVEyRDllREljOW1VVS1UZlpoVFZPUkNURWFCRWZWMGVCZTVZNHJJWDVNbDNqV1VRamdOZnlSTGhIMHNJZ2FWb3dsVnBPWjFXbFZLLUZma3c5ZnRKWlZITEZXWk05U092UU1vbGVVdFRwSWY1ZHF1TGtNZEZrLXVsNWlzZWRaSFg1TVQ1RVlhOWhiS0pNQlVnQlZBd2U5VTZTSHlmSExqYW1ibndyRkxrMERxcVh6X09rMHBfc0Nkd0NRbzZJVWxYOE5PVlZPV1lySQ?oc=5",
+   "date": "Sun, 20 Dec 2026 05:20:21 GMT",
+   "vu_le": "2026-12-20T07:40:40.743166+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Abrdn Global Dynamic Dividend Fund Q3 2026 Commentary (AGD) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN3R4VFBtQW45S3pFTEdvTllDWXJwVkZhUDFPWXBpZk9STjRLSDB0MVNxY3dvbk5adWRjbU1PcVhQdnR1ZkNkdjNIaHA5M1JoNjd1aTdsN3hpZ1pTRGdwUTJPY1R5d3NGQTU5SWRXY1BQcjhMNHN0WTRqZndXalpSWm41d04ySjUwa0c4M25pcWJsVWFmYnpjRHJ3?oc=5",
+   "date": "Sun, 20 Dec 2026 03:05:00 GMT",
+   "vu_le": "2026-12-20T07:40:40.743166+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
    "titre": "Immobilier à Paris : les Libanais deviennent les deuxièmes acheteurs étrangers non-résidents - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWVdQa005VlhNVDVISURZWlJhWVpEM2phSlg1MC1Yb1pRblhhZC1ST3VfRnZsbGx2WlQ4dGIwS0NITGJCcm43QW4zLXFjZldlYlBBV21zUGxaSFFMcnNRYllhOUVoVnl0VVF2Z01wQ1k1Z1FpczM1OW96bkpHaEw0TVNDaU9kRDVXT2V4UDZYUzVaLVN3cnNzSEhQSFZCeE04TjFVQzBjRzFfSWQxLTZIVUxVb3I1Sk5OS1ctd3ZHQmxfUHBCa01ZWndUUnlxWjRreEhVYVVTV3BNRm9WNl8zWUVmVUV2ZHJTTEE?oc=5",
    "date": "Sun, 20 Dec 2026 07:15:00 GMT",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzd5VHNwTzQzMTRrQjVTNUo5Y3dyTW1VaF8ySDJCM2tCVVBTckU1eTdJaFIySTVoWVF4MzVJblNZSlloNFc3Q3dPR0d0MU9xbWN6cHpQMUxzOFI3UlY3aURjUXVHYzdXN2RwMzEtVG1qbDhTWnViNUxHYU9TUGY4VFJLQThTd0Z0aVl3MkFQVHNNOUYxci1qamJ5VmYybVZENmcwbXVmMDlkNVA1ME1KSkNWVEM3NHBuOElTRTdya1BZWENsaTJHRzNqTGludmYxR3c?oc=5",
    "date": "Sat, 19 Dec 2026 18:19:00 GMT",
    "vu_le": "2026-12-19T18:30:40.558158+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic’s IPO Turned Its Safety Story Into a Villain Narrative, The Verge’s Hayden Field Says - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5idnNibnlrYXZaNnpyaHhoZThVWUNhWGNrSmlTMUxfcUVRenlTUXhrQzVMbnFyM1RsZkZtUHV6V0FVQ0tBRVFhdFRZb2dqdmoyYzBaOVBuekdRX0E?oc=5",
-   "date": "Sat, 19 Dec 2026 15:08:00 GMT",
-   "vu_le": "2026-12-19T18:20:41.390445+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Scénario actuel pour les cours de l'or pendant la semaine de Noël. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQczFtRmppay1KREZOWWoyaHVNVV91R09TTFlqaVN6MmNRZDhCT24zSU10b0VHbU5nRTQ0b0dNaEpld2hwNTNyLUtWSmtBcjhaMm42SmpLaUVUSllTTTJ2dEp2aWFXTl9iYmtMSkRPcG9HSUtIdWNTQ3dkQTR1X2FRYVRkRQ?oc=5",
-   "date": "Sat, 19 Dec 2026 13:34:42 GMT",
-   "vu_le": "2026-12-19T18:20:41.390445+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L’euro ne conserve qu’une seule journée les gains liés à la hausse des taux de la BCE - www.tmgm.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaUw0dGs0MkhMckZGaVpFRkZSUFBmNzVad2ZrN0tlZjVKWWJ3bEJISXNPNjEwNlIxdWVJNEZUdWd4bzRvb2NQQWJHUDlUQkEwYy1HUzd1QWhrejZzX1hzT2V5UEFCR2lCVUVralpDRDhGbFlqdUJpaHMxTlNoQm10cXlhcEs5MlMxWTVteXBqZFVndHRkMEl3WGNfc0xOb1lna2lLTmM2SS1ZN0tnYVVodmlHZjNzemh6UWNxOFN5YlBES2M?oc=5",
-   "date": "Fri, 18 Dec 2026 22:31:32 GMT",
-   "vu_le": "2026-12-19T18:20:41.390445+00:00"
   }
  ],
  "erreurs": []
