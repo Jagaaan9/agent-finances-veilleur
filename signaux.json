@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T11:30:40.677900+00:00",
+ "mis_a_jour": "2026-12-20T11:40:39.529229+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43583.22,
+   "prix": 43620.85,
    "devise": "EUR",
-   "jour_pct": -1.24,
-   "mois_pct": -22.85,
-   "volume": 43.1517958,
+   "jour_pct": -1.16,
+   "mois_pct": -22.78,
+   "volume": 44.38111085,
    "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
@@ -3497,14 +3497,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3525,14 +3525,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Micron's AI trip down memory lane sees its chips sell out for 2027 | Sunday Express - newspaper - Magzter",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcThBVjRDTXE0TmhXVUkwU0M4N3ZNRXRTUFpmOXRRNEVwMk5hYW9tQzFQZ092TDV2ZVlsdVRZdEthc3loTVRJbjhiOHZfbk1RZTJIT19JUnRxWDhxQzNYRTVidFFabUFJQjdmLXJYTVJlU3FTSlJQWUtWX2RSOHZIeWx4U20tbnN1VVhYMDVZTEVTbkxxTWZRSUJDVG5wdTY0Um9JS3N1VWhVRlZHVmZwWWJQMjBJRFVZZlRRQ0Jybw?oc=5",
+   "date": "Sun, 20 Dec 2026 06:40:34 GMT",
+   "vu_le": "2026-12-20T11:40:39.529229+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PGIM Jennison Energy Infrastructure Fund Q3 2026 Commentary (PRPZX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZTRBeTdtTjhqdTZYRjg3OXlWV2NFY21ibFhyWTJEakJHNTdtMlVWcVNGbWF1S0xqTEp0TEF5ZWM5S2NsQnFFSW9OX0hPWHhoMk81eU1iRnpoWlZEUUFfUDhRRkJPR2RTUkhxSG9LZ2UyOUp0ME0ydzBybkFQVkpwRGtNRU1yMGhVVVAxSGNmZ2JOd01GazFVaHNlZWszWVVnWGc?oc=5",
+   "date": "Sun, 20 Dec 2026 01:50:00 GMT",
+   "vu_le": "2026-12-20T11:40:39.529229+00:00"
+  },
   {
    "sujet": "Résultats d'entreprises",
    "titre": "Jabil (JBL) Following Earnings And Guidance Lift Still Looks Undervalued - Simply Wall St",
@@ -6552,23 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zM3NFYXhESUhUNlQzMXlLUFcxeXRsYVQ4RjRxakwyUXQtaUhvcS1tVl9uVV9saV84eTZIRnJoNDE3cXB5R2ZORjJsTmRGZXg0RUxjQ2RGbjB3MTJsLU9OdnpSNi00XzRVaW4yU0xDcm8?oc=5",
    "date": "Sat, 19 Dec 2026 17:01:32 GMT",
    "vu_le": "2026-12-19T22:20:41.657999+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE9waXhFRzhuUEdNemUxR1c4NGFBczZvRjQ1Y2tLV240cVRzS2EyVWJHbE9OY0FjZEJsWk5pLXRJX1Rqb0otYUlvY2JBb0NSanpsYWl3NXlJV0VnMGlHZU9wWk1wOF9ySW9qU3ZXNFFycl9EcWI1RGRKc1RvcmJjMnpsOTg2U3F5elpYUjJWdml4M1JhOEVZaEZweVF0bDgyZWtGZVEwc1JMYzdEUmRxV3J6MA?oc=5",
-   "date": "Sat, 19 Dec 2026 01:01:48 GMT",
-   "vu_le": "2026-12-19T22:20:41.657999+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "FormFactor (FORM) Stock Could Be 11% Undervalued On Cash Flow - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSG0ybTg4bnJaMFRYTEJxbDlwaFJEMlhSTzE5WFdLeGMtX0NPTV9PSkw2MEVyX0gzRW9jSWtDZWlCX0g5bVdSWXRBUkNBaHBCUlp3ZUdBeXczRVZ3UURiLTRNWDVfdENPTlVPelpONldhT01GQWFPVXM2TXZaQ05RZ010UmFFbWZPNmpwREhkQ2ZXRUxYdzlEd2lDcXg4aDk5SEJUXy1uSGtaUmdPb2oteG5naW1tektIYTZ1VE56TWdiZHBvdFBMSUFxbGVPZ9IB0wFBVV95cUxQU2xNZ1NOREphQVhEYkhYZkFJZFhPVnVubG83UGZ0MDBJMDUwZ0Q2c2pFNXF6VnVrQkVmeEFWRElNaWtEaXd3Zlh3QVZJTkxteE9IRDUzNWJRaUZhTTJUZzNJM0RkQXJwRHlOQk5ybTJGTndTWjc2eVJWUDlVenJwcERwX24weDdGZUdKenM4WXJQamJWYnktTGZ5NnMyaFNKa2RuejdvNThMSzRBYlNzZ3dsMG9BRzFUTlVFMWNsb3V5S2RJeExxTDBySnZEUkJkcTJB?oc=5",
-   "date": "Sat, 19 Dec 2026 22:08:38 GMT",
-   "vu_le": "2026-12-19T22:20:41.657999+00:00"
   }
  ],
- "erreurs": [
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
