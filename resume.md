@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44005.67 EUR, jour -0.28 %, mois -22.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44040.8 EUR, jour -0.21 %, mois -22.04 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Bourse : des entreprises victimes de l’IA ? Les survivants de la « SaaSpocalypse » - Valeurs actuelles
+- [Bourse de Paris et Europe] SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans "renverser la table" - Bourse Direct
+- [Banques centrales et taux] Zone euro : La BCE relève encore ses taux face à l’inflation, au risque de freiner la croissance - lecourrier-dalgerie.com
 - [Anthropic (FR)] Graphique interactif du cours des capital-actions Getchell Gold Corp (GGA1.DU) - Yahoo Finance France
 - [Marchés mondiaux] Wall Street’s China Stock Bets Go Awry After 20% Market Rout - Bloomberg
 - [Petites valeurs en croissance] Centrus Energy Stock Has The Bull Case Changed After Oak Ridge Expansion And DOE Award - Simply Wall St
@@ -461,8 +465,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different? - 24/7 Wall St.
 - [Chine et Asie] Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Macau Business
 - [Introductions en bourse] Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era - Nikkei Asia
-- [Rachats et fusions] Bawag stock: Scotchstone seeks backers for possible PTSB bid - AD HOC NEWS
-- [Défense, énergie, matières premières] 5 Defensive US Stocks Worth Buying in 2027 - TradingKey
-- [Défense, énergie, matières premières] What Trump Accounts Can Teach Investors About Surviving the AI Selloff - USFunds
-- [Anthropic] Anthropic tops $2tn as Micron shares slide after record sales - Antigua News
-- [Résultats d'entreprises] Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disap
