@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T07:40:40.743166+00:00",
+ "mis_a_jour": "2026-12-20T07:50:40.739396+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43536.99,
+   "prix": 43693.99,
    "devise": "EUR",
-   "jour_pct": -1.35,
-   "mois_pct": -22.93,
-   "volume": 33.8901894,
+   "jour_pct": -0.99,
+   "mois_pct": -22.65,
+   "volume": 33.99062419,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3769,6 +3769,55 @@
  "actualites": [
   {
    "sujet": "Banques centrales et taux",
+   "titre": "BoJ relève son taux à 1,50 % | 19 déc. 2026 - www.tmgm.com",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TZGxFRXJmbXJDd2E4VUVMZXF0bWFRZ3RQaVhxeXhBYnBBaXRTNUcxeHk4ZVgtZlRoUUlLYV9RS1JMN0swM1lzZXBQWnhMa25KYmZfQjBiQ0twZTlPUmQ1amxKY0FYMl9FQjJWSUlsTUlSTnBpelNpUkJZVlU?oc=5",
+   "date": "Sun, 20 Dec 2026 07:42:35 GMT",
+   "vu_le": "2026-12-20T07:50:40.739396+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTlEySm1HYjNfSV95VG9CWWRNQ255bFktcFZnZTd3ajRkNk0zNzdaSW9ZUXNiZmsycTF4NU5ZTkt2a2NhOGVIaVd4RkhpWUF5RU5YYTk4TXRuei1BMDJJYzRhT1Nka1kwMEgta204SDhQYVMzaE1EazJOYklhRjVLRzZDWkVJSkRDYXB2WEoyZTBqZXloa2JZNzBBNDBVTUM1M2otWFVOTFNDenhxNXBMQmV0Z3hzSjl1YnpxZElKN3JBRjEwWEU0?oc=5",
+   "date": "Sun, 20 Dec 2026 03:56:15 GMT",
+   "vu_le": "2026-12-20T07:50:40.739396+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Cours de l'or la semaine prochaine : les investisseurs restent prudents, les perspectives de reprise s'affaiblissent. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOUN1UzJEdEVDQ1VyNktmVURyZnk3T3gtNXdKb2tyV0VycFBFYWY0NHd4STZyRElidnFxLVJUY3FLbjg4ZDRWZ1FGa3dQR2l3SXF0Rmc5NDByQUN1OUlqOXV3UjY1UUlwOVAxczZjTVNiVTJVWWxQbjJ5Rmd2Q0xyQ1ZKc0lIbWJFaThnXzJfTlVjRVh2RlE?oc=5",
+   "date": "Sun, 20 Dec 2026 04:42:15 GMT",
+   "vu_le": "2026-12-20T07:50:40.739396+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Who’s next as China widens science corruption net to civilian researchers? - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV0ZsSnI2YTR1eUcyRWNBRmc4YkIxRmM1TXg3WjAtZWs1MkM4MVFqamV6WXVrczFzYk9DaWtjNTBxTW4tNUlZaWJDWkE4OTNDREU4V3cwZ1JmZUZXaWdSTVNvaXktOEJVQnJPbGxoeGxpYkI3ZDY0NjQ2dkp5cmEzNmRYdHYwNHExRlBEUE5SdmZlcC1ndlN0TkFVQmJFdTVGSE1EY1NnaGxaZEpOWmt5NTJiWWdCYVoxQVlWeVM0MXh1aEXSAcMBQVVfeXFMTVdGbEpyNmE0dXlHMkVjQUZnOGJCMUZjNU14N1owLWVrNTJDODFRamplell1a3Mxc2JPQ2lrYzUwcU1uLTVJWWliQ1pBODkzQ0RFOFd3MGdSZmVGV2lnUk1Tb2l5LThCVUJyT2xsaHhsaWJCN2Q2NDY0NnZKeXJhMzZkWHR2MDRxMUZQRFBOUnZmZXAtZ3ZTdE5BVUJiRXU1RkhNRGNTZ2hsWmRKTlpreTUyYllnQmFaMUFZVnlTNDF4dWhF?oc=5",
+   "date": "Sun, 20 Dec 2026 06:00:10 GMT",
+   "vu_le": "2026-12-20T07:50:40.739396+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "ICE Closes MarketAxess Deal With $5.9 Billion in Cash Consideration - CEOWORLD magazine",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmVVNk44ckNaX1RESDJQcl9iWGtsWUVabWFEejFYUEZyalZTVmRuQ3RaUmUwbGkxMlJNS1FjV0NoSjk4eTA1YUxSM1BwUjdIRnlYQ05RZDV1Z1ozay1XUUxlY285MXBCd3lDSVR3UkNLVG1xNXpCaUxGR3FjWFpsY2IzSW0wOUR3QUM5ZnVXZUM4T0tTYzNxSHhYU3U4Xy1I?oc=5",
+   "date": "Sun, 20 Dec 2026 07:03:51 GMT",
+   "vu_le": "2026-12-20T07:50:40.739396+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "ETMarkets Smart Talk | 2027 could reward earnings-focused investors; why largecaps may lead the next rally - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPM1FlQTZQY3pEUVBOQXFRVzR2ejlVMjVtOXBoMUNGLUhlOW5lczI3ZndJWWpQNHZWQ25jYk4yLTNjTk1tMUtmZ0dlMXVkd0U3Z2FsU245LWd1SFl0YkxGWGNiRG9nQVY5anNLWTZoTWswa3ltc2cxVDRNNU1IbTFUd2Nnb1Vfek1qZThmRlE2Z0JYLWVsWmlJSDVpTlg3OW1jRkhXVE1BdWlqSTFObGlVUXhDamRLZEdxbWZ5aE9PNDJnZ1hQMHlldXdXQ2g2ZjRyaW4zTGF1UUw3UTQtWV90b1J5dkRtR3ZZaW8xdXFXbUVfSXZMamlyZFh0R3IzdWxTajhtM09JTzNpUnFndDhJQ0wwRVc2MEFaVU5N0gGgAkFVX3lxTE4tcTdkRm5xajFtYlRPazh6ektXM0dTcVRvZTRwSTFJR3NER1FGdUJNU0JlZEt2UjBKLWduZC1xQnFUYXdyNWhLSzZFS3FZcGVnM3BSamZJemFDWGw4ajFQeGh2Z3lKTUhoa1ZxU1FFRWxGRFdMR1k4dkJGWjlQNmx6bXlGWW5LcWk1ZGlnaW5NUzlEOE43UTVDM01WWjhoWTlyNWY3RlF6ZDRTQkE3ajlqaFFiYnlCb1NNdGxUVmRCSWFnbE5TX0cyM2pvbmdRS0dXdXd0ZWJpX2t5YkEtcmhXWTBsWGdDVXF5RV94clJsc2kwb2NtVURNYnZmVEUzUlM1cmYzcmZ1OHpjWWt4dU1uYUZRS3ZhNnZUZWFlZUhGRg?oc=5",
+   "date": "Sun, 20 Dec 2026 07:38:17 GMT",
+   "vu_le": "2026-12-20T07:50:40.739396+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Rocket Lab (RKLB): Q1 $200M Revenue +63%, $2.2B Backlog, $663M Defense Wins, Stock Tests $83 Breakout - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcVBxbVJ6bmgzY1g2Qzh0Z1B4VTFDZVlBczJPSkVvWHVKMXZhUWNkMGZjXzVLTHRBUXlZUzhnVUh6SHQ4ZTlfVE05dXVPbFRFaTVFQkV6SHVqc3ZWbldYVFZ3Yi1WUlhfLW00c2U4Tkh6RDZmVEZqZWs2cnVVbkZzRHRYVWxxaE02bnRVQU5IdFF5dDdlRllweWhoQ2pNUFZ1ajJLLWl4d3duU01qcHpZVEwzYXVzaUJkWEhFSzczc0t0VTlmdTR4NXo0SUJSSE01dWd6UVZOeVlod0xxQThYaklRM1M?oc=5",
+   "date": "Sat, 19 Dec 2026 19:24:04 GMT",
+   "vu_le": "2026-12-20T07:50:40.739396+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
    "titre": "Cours de l'or : fin de semaine près de 3 658 $ malgré la Fed - FinanceFeeds",
    "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DUVEwNGxIa2FDOVFmNWZxUWlzUzZrUGdnSVlCNEhTcl9BdlNYMjBHREd3QS1lSDM1WWFJblI1ZVNDV2VURG82Rm1sZVc2bjVCWUFrLUc1OHJFbFYydXVvLVE2bEZFbHA3c2JfcjVxblB1MVhGOUZxb3otQ20?oc=5",
    "date": "Sat, 19 Dec 2026 22:00:06 GMT",
@@ -6517,55 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUFF6enZpNk5EMjBWaUw4cm40cTRyOEFCVENzQTZhUldoX2lneHhrMlQ0eXZOUldVUEgwQW5RYlp0YTUzdFQ4TWdsRk1yS2dlTWI3R01scnhiMWprY0x6UmNzMmVUQXZhSVF3b3FTcmJnNGRwWkpfblBINXJUSTZyQ1dubjJ0S3AxTTl6b0ZnSzFZVHM3b0dTRlZrU2t2VUhwbFg5azZZSnVtb2hYWjRTZDdoV1hqd2x1UmNTVUt1eUpyTkluTDFaTk5Mdzd1UXlIZzRSazNRRXBycVFJanBKMFp3?oc=5",
    "date": "Fri, 18 Dec 2026 22:25:57 GMT",
    "vu_le": "2026-12-19T18:50:40.555378+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "ChatGPT Predicts Dogecoin, Cardano and Stellar Prices if Bitcoin Hits $58,000 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWDFOVnFtdjlGekdvQ3dvdFZrMFRQcUR2ZUxTMWYtT3Blb003SUswRjFlRzYyUmEzNmdmdmpPdGJQMm80SksyTXQ1c05zZmlNc0FJQXR3d2tMN2RrRXc3eHhlNzhaNF9MU3c4NDAtM2EtTXlqdmM5dXJsRjZvaGFJWW1qZzdTXzVhTS1iVVpVTHJTOVJEdkJKTDB0SmF0U2xaODJEV0lwMjl4dXNwR1VqcjJsTURjNGxUT0VFcUprZ18wNEZKR29DOHJzZFB2QQ?oc=5",
-   "date": "Sat, 19 Dec 2026 18:01:00 GMT",
-   "vu_le": "2026-12-19T18:50:40.555378+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Livret A : le taux pourrait être revalorisé à environ 2,5 %, selon la Banque de France - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQeUN5ckU1VTVUV1J2Qk9SUGgzZWFMZGx5cXFYemJWOExuX3NTTjRsZUp5UllEODNPUGZ3dTAwY2pIM3QxZGxoQjZWTHd6OUxGWkpseWkxaXZESVNGb3NTc2c0ZlFUeFZyV3gxcm1EQko0a0xuMWEyZzdMUWlCbTJOakM5OW9Iczc1TXMyYkFsdzU4NHhVQncyNHREUUl5NzNMemFTV096Tm4tQWRYVGZQWlpOQTNwRWk1M1pHRGYxYW9OQnpHcVUzZEJoRXNCRzl3ZGtzNG5ORnl5cVNuLWVidUxQbDJ3aG5uM2lGbGhZV0E2c2RXTnY0ZXlBYWp3aW0xZmRLM0lIZHFiUUlY?oc=5",
-   "date": "Fri, 18 Dec 2026 18:58:00 GMT",
-   "vu_le": "2026-12-19T18:40:39.707477+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L'avenir du Bitcoin : une épreuve face au dollar américain, à la Fed et à la révolution technologique. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTTNTX0V4NnJuSWR5U1p0SEZnOC0wZFdrN1Nva3Qzcm1xS0ppaWtlams5UmRqR3Jta25RQjJKSnlSa1FKU0x1d1RJTWtFYklGY1FmMzV3T2NsU2FBRVVCOFV5V0J0Qm93MEhxNDc2NGtPQnllY0djem9henVGVVhSYWNpSW1WWW5xajVYNHUzbGNmTU9xUU9ibjZZRjc?oc=5",
-   "date": "Sat, 19 Dec 2026 06:27:43 GMT",
-   "vu_le": "2026-12-19T18:40:39.707477+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "News: Paramount-WBD, FIFA World Cup, NFL and more - Sports Media Watch",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS1Q1VUVhOWVXbmpRaWFDOWg0U1dtNkozcjJ5WkJObUIwSDgzMDFWSTdrMk5oZHlwVkJ2Z0NHdzJFOTQwbUNvNWVGVGRrUTE3SkpoMTktSDZzXzA0MVVMZFlrZHBSOG43MlRyMmpjYzFFMy1IcjdnMFNESTAtbWhBTkFTOUNzVFRpUGdXNHB6V1lBdFk1R3VnVVlwdWlEbEF1clcxNjRoTQ?oc=5",
-   "date": "Sat, 19 Dec 2026 08:04:15 GMT",
-   "vu_le": "2026-12-19T18:30:40.558158+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Voyager Technologies (VOYG) Stock Soars 15.2% Today - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdmJXQUZzQ0xWWkFYNHRYV3R3dldBZ3NXMWlIMmsyQmFGaFFZX2RLWXVVcnhrT1NBQ2tOX1ZicVdpeUhFSkNvMGNsbVFENGpfU25uOUVhUnZmblIyYWEyNWtBUFVBelhDTlBCQ0cxb0ZPbm5YN3RXQnRWRFdLTklrZ0pYR1ZfdjE5SDJMdGItQQ?oc=5",
-   "date": "Fri, 18 Dec 2026 21:08:09 GMT",
-   "vu_le": "2026-12-19T18:30:40.558158+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "What Is AEVEX (AVEX) Gaining From Its Government Backed Composite Manufacturing Deal? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWRvN0t6VnJyWEJPVzBNTHJiRUxoZVZ0M3RMVEdRZ3VHQVRoNnlGeDJ6NVdMcUNnV2lEN0poM1FSbUNOTkVkQVhzSFhnRkdKRFBPZFBZeFJXWURscVdFRk1Ec21KX202N1F3T0hZVV9HdURSOU1Ba2R5R0xOLVJlMUgtNjlXOVFGS05vc0JRTWQ5bDk5REloOUw5X1FZQUdZVlM0Q2Qtd3pxS2pNZ1F0VG51LTVUVzZBMmdNSmlzS0FCRFNnY1HSAcsBQVVfeXFMUFZQb1ZCQU5QZ0pxZVo4c3pQV1VBYmExdXM3Q3ZYQk9DdUdxNWJMSjc5LTllSUdfc0NIYXNpeUVRWWZYdzZZN0VLMHZ0c0FDeEJWdkRqYUFlYW92NHR2TUt0M2twakZ1ZGVocWNfQnZCVDJ6WU80NWRqZm90R1lfSFlTTTRoT3FBZUFPWWMwYi1LN3puQldodUktTGpaa3ZiRFEtenhGWnlPMldibmt2WFBiRExQVE14S0ZwR1VuMzdreXlSNjFHejd6S1U?oc=5",
-   "date": "Fri, 18 Dec 2026 21:10:58 GMT",
-   "vu_le": "2026-12-19T18:30:40.558158+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Is Recovering, but These 5 Cryptocurrencies Have Rebounded Even Higher - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzd5VHNwTzQzMTRrQjVTNUo5Y3dyTW1VaF8ySDJCM2tCVVBTckU1eTdJaFIySTVoWVF4MzVJblNZSlloNFc3Q3dPR0d0MU9xbWN6cHpQMUxzOFI3UlY3aURjUXVHYzdXN2RwMzEtVG1qbDhTWnViNUxHYU9TUGY4VFJLQThTd0Z0aVl3MkFQVHNNOUYxci1qamJ5VmYybVZENmcwbXVmMDlkNVA1ME1KSkNWVEM3NHBuOElTRTdya1BZWENsaTJHRzNqTGludmYxR3c?oc=5",
-   "date": "Sat, 19 Dec 2026 18:19:00 GMT",
-   "vu_le": "2026-12-19T18:30:40.558158+00:00"
   }
  ],
  "erreurs": []

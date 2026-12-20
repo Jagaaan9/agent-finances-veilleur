@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43536.99 EUR, jour -1.35 %, mois -22.93 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43693.99 EUR, jour -0.99 %, mois -22.65 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,13 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] BoJ relève son taux à 1,50 % | 19 déc. 2026 - www.tmgm.com
+- [Banques centrales et taux] The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames - TIKR.com
+- [Banques centrales et taux] Cours de l'or la semaine prochaine : les investisseurs restent prudents, les perspectives de reprise s'affaiblissent. - Vietnam.vn
+- [Chine et Asie] Who’s next as China widens science corruption net to civilian researchers? - South China Morning Post
+- [Rachats et fusions] ICE Closes MarketAxess Deal With $5.9 Billion in Cash Consideration - CEOWORLD magazine
+- [Pays émergents] ETMarkets Smart Talk | 2027 could reward earnings-focused investors; why largecaps may lead the next rally - The Economic Times
+- [Défense, énergie, matières premières] Rocket Lab (RKLB): Q1 $200M Revenue +63%, $2.2B Backlog, $663M Defense Wins, Stock Tests $83 Breakout - TradingKey
 - [Banques centrales et taux] Cours de l'or : fin de semaine près de 3 658 $ malgré la Fed - FinanceFeeds
 - [Intelligence artificielle] The 5 Biggest Risks Nvidia Faces Over the Next 5 Years - The Globe and Mail
 - [Pays émergents] Abrdn Global Dynamic Dividend Fund Q3 2026 Commentary (AGD) - Seeking Alpha
@@ -453,12 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] La brésilienne Raizen fera appel à Moelis et Citigroup pour piloter la vente de son activité de distribution de carburants, selon des sources - Zonebourse
 - [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
 - [Petites valeurs en croissance] Flex (FLEX) Stock May Be 44% Undervalued As Axiom Spin Off Nears - Simply Wall St
-- [Petites valeurs en croissance] Oklo (OKLO) Expands Lightbridge Pact, Is The Stock Undervalued? - Simply Wall St
-- [Bourse de Paris et Europe] FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] CAC40 : Semaine sans faute - Bourse Direct
-- [Intelligence artificielle] NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Stocktwits
-- [Pays émergents] Global fixed income rallies - The Globe and Mail
-- [Défense, énergie, matières premières] The Voya GPMM ETF Series Q3 2026 Commentary - Seeking Alpha
-- [Rachats et fusions] SpaceX’s Tesla Merger Math Could Send SPCX Shares Below $100, Says Gary Black — And JPMorgan Sees A Potential Reward - Stocktwits
-- [Défense, énergie, matières premières] What Does Lockheed Martin (LMT) Guam Defense Contract Mean For Investors? - Yahoo Finance
-- [Anthropic] Anthropic Blocks Efforts to Curb Chinese AI Catc
+- [Petites valeurs 
