@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44028.83 EUR, jour -0.23 %, mois -22.06 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44055.78 EUR, jour -0.17 %, mois -22.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -108,7 +108,7 @@ POSITIONS ET INDICES :
 - Sandisk Corporation (XETR:BW9, secteur Electronic Technology) jour -7.82 %, mois -9.54 %, prix 82.5 EUR, capi 98009050001.86525, PER 6.0, volume x1.13 la normale
 - Golden Agri-Resources Ltd (GETTEX:4G3A, secteur Process Industries) jour -6.94 %, mois -14.81 %, prix 0.161 EUR, capi 2090882506.185182, PER 5.8, volume x177.12 la normale
 - NIKE, Inc. Class B (TRADEGATE:NKE, secteur Consumer Non-Durables) jour -6.31 %, mois -7.89 %, prix 29.76 EUR, capi 43981345037.4916, PER 16.9, volume x4.02 la normale
-- Micron Technology, Inc. (TRADEGATE:MTE, secteur Electronic Technology) jour -5.8 %, mois 13.49 %, prix 755.6 EUR, capi 850300668588.1891, PER 7.4, volume x1.76 la normale
+- Micron Technology, Inc. (TRADEGATE:MTE, secteur Electronic Technology) jour -5.8 %, mois 14.23 %, prix 755.6 EUR, capi 850300668588.1891, PER 7.4, volume x1.76 la normale
 - T1 Energy Inc. (TRADEGATE:T2T, secteur Producer Manufacturing) jour -5.48 %, mois -42.98 %, prix 0.69 EUR, capi 206168743.0052973, PER None, volume x5.74 la normale
 - A2A S.p.A. (LSX:915445, secteur Utilities) jour -4.83 %, mois -5.42 %, prix 2.128 EUR, capi 6648024925, PER 10.3, volume x4.58 la normale
 - ElringKlinger AG (XETR:ZIL2, secteur Producer Manufacturing) jour -4.29 %, mois -8.36 %, prix 6.03 EUR, capi 382060771, PER 11.0, volume x1.73 la normale
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,16 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic just turned up the volume on its OpenAI rivalry - TheStreet
+- [Anthropic] Anthropic Joins Nasdaq 100; Micron Pulls Back - Briefs Finance
+- [Anthropic (FR)] Forum NVIDIA (NVDA) | Commentaires et discussions sur l'action Nvidia - Investing.com France
+- [Banques centrales et taux] Bitcoin : Le dollar est au plus haut depuis 21 mois, le BTC en paie le prix - TradingView
+- [Banques centrales et taux] Immobilier 2027 : les notaires très pessimistes - Le Revenu
+- [Intelligence artificielle] ‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move - Yahoo Finance
+- [Pays émergents] Oil Prices Get Headlines - Oilfield Services Get Spending - Seeking Alpha
+- [Pays émergents] MoS Jitin Prasada holds discussions with Morocco on expanding trade, fintech ties and FIFA World Cup 2030 projects - www.indiagazette.com
+- [Crypto] XRP price at Dec 19, 2026 at 9pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 19, 2026 at 9pm EST Crypto Prediction Market - Robinhood
 - [Défense, énergie, matières premières] Down 81%, Is Archer Aviation Stock a Buy for 2027? - The Globe and Mail
 - [Anthropic (FR)] Bourse : des entreprises victimes de l’IA ? Les survivants de la « SaaSpocalypse » - Valeurs actuelles
 - [Bourse de Paris et Europe] SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris - Boursorama
@@ -454,14 +464,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Wall Street Extends Rally for Third Day as Micron Slides; Nvidia and Anthropic Gain - TradingView
 - [Bourse de Paris et Europe] TP ICAP Midcap juge Derichebourg trop prudent et relève ses prévisions - Bourse Direct
 - [Banques centrales et taux] BCE : taux de dépôt à 2,75 %, retour de l’inflation à 2 % repoussé à 2029 - Revue économique de France
-- [Pays émergents] India vs China Stock Returns: Dubious Data, Dubious Pride - Moneylife
-- [Marchés mondiaux] Wall Street continues to see rally - The Arkansas Democrat-Gazette
-- [Marchés mondiaux] Wall Street Rally Extends Despite Micron Slump; Nasdaq Gains 5.5% for Week - bloomingbit
-- [Bourse de Paris et Europe] Wall Street : le retour en grâce, mais pas là où on l’attendait - Le Revenu
-- [Bourse de Paris et Europe] Bonne résistance de l'industrie britannique en octobre (PMI) - Bourse Direct
-- [Bourse de Paris et Europe] Cyberattaque contre les supermarchés Aldi en Australie - Bourse Direct
-- [Bourse de Paris et Europe] AlphaValue initie le suivi d'Exosens, le titre grimpe - Bourse Direct
-- [Intelligence artificielle] Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - Yahoo Finance
-- [Rachats et fusions] BFA Law probes Personalis $16.25 merger with Tempus AI - scanx.trade
-- [Crypto] Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different? - 24/7 Wall St.
-- [Chine et Asie] Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Macau Business
+- [Pays émergents] India vs China Stock Returns: Dubio
