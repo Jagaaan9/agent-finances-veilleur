@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43616.45 EUR, jour -1.17 %, mois -22.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43615.09 EUR, jour -1.17 %, mois -22.79 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,21 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com
+- [Marchés mondiaux] S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead - www.stonex.com
+- [Marchés mondiaux] Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Yahoo Finance
+- [Marchés mondiaux] Global stocks rise ahead of central bank meetings - The Business Standard
+- [Marchés mondiaux] China Stocks Fall as Wall Street Forecasts Fail - cwibc.co.id
+- [Bourse de Paris et Europe] Portzamparc reste à l'achat sur NRJ Group malgré un trimestre décevant - Bourse Direct
+- [Banques centrales et taux] Elon Musk promet de nouvelles actions SpaceX aux enfants américains - Le Revenu
+- [Chine et Asie] Gemstones losing lustre in China as investment assets, but gold still shines - South China Morning Post
+- [Intelligence artificielle] Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy - The Motley Fool
+- [Pays émergents] Meta's AI Business Is Taking Shape. I'm Still Waiting For A Better Price - Seeking Alpha
+- [Défense, énergie, matières premières] Top defense stock to buy: 120% up in 2026! MOFSL sees further upside in this aerospace share | Check target, rationale - Livemint
+- [Défense, énergie, matières premières] META_TITLE_QUOTE - Yahoo Finance
+- [Crypto] XRP price at Dec 20, 2026 at 8am EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 20, 2026 at 8am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin Slips Below $47,000 as OpenAI Research Renews Security Concerns and ETFs See Outflows - PrimeXBT
 - [Bourse de Paris et Europe] Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans "renverser la table" - Bourse Direct
 - [Chine et Asie] China extends national anthem 'disrespect' law to Hong Kong - Yeni Safak English
 - [Résultats d'entreprises] Take-Two Stock Prediction: Can GTA 6 Push TTWO Above $250 Again? - TradingKey
@@ -446,20 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Nvidia Leasing AI Chips: Vera Rubin Rentals Explained - shattered.io
 - [Pays émergents] Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com
 - [Pays émergents] NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News
-- [Défense, énergie, matières premières] 3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch - Yahoo Finance
-- [Crypto] XRP price at Dec 20, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally - Yahoo Finance
-- [Crypto] Ten transfers account for 63,288 BTC of Bitcoin’s 105,730 BTC exchange outflows - PrimeXBT
-- [Crypto] SOL price on Dec 20, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Bourse de Paris et Europe] VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama
-- [Anthropic] The push is on for AI regulations and oversight. Who will it protect and who will it benefit? - reflector.com
-- [Anthropic (FR)] 2026 - L'année de l'IA : un moteur de croissance durable - Vietnam.vn
-- [Intelligence artificielle] Huawei Targets 2M AI Chips in 2027, But HBM Is the Limit - shattered.io
-- [Petites valeurs en croissance] Invinity Energy Systems (AIM:IES) Stock Could Be Overvalued After California Factory Opening - Simply Wall St
-- [Pays émergents] Janus Henderson Developed World Bond Fund Q3 2026 Commentary (HFAAX) - Seeking Alpha
-- [Pays émergents] The 1-Minute Market Report, December 19, 2026 (NYSEARCA:SPY) - Seeking Alpha
-- [Pays émergents] AI is not the only threat to IT stocks; GCCs are eating into market share, says DSP CIO Anish Tawakley - Fortune India
-- [Crypto] Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh - Yahoo Finance
-- [Anthropic (FR)] Graphique interactif du cours des capital-actions Houyou Inc. (562A.T) - Yahoo Finance France
-- [Intelligence artificielle] Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says. - The Motley Fool
-- [Pays émergents] Wil
+- [Défense, énergie, matières premières] 3 Bank Stocks Facing Rising
