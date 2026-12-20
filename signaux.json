@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T00:50:51.915617+00:00",
+ "mis_a_jour": "2026-12-20T01:00:56.385461+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44040.8,
+   "prix": 44028.83,
    "devise": "EUR",
-   "jour_pct": -0.21,
-   "mois_pct": -22.04,
-   "volume": 1.90884363,
+   "jour_pct": -0.23,
+   "mois_pct": -22.06,
+   "volume": 1.92307849,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3497,14 +3497,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3525,14 +3525,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Down 81%, Is Archer Aviation Stock a Buy for 2027? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON09mcHM3RzdWUU45UVhfLTVmUHFfNnAxNnBOaVdxcTFxQ2hDRExFZE5iRDBoZWhEVnNudFlpQnhoWE5LbXRsZ2FSangzM0t0eW5Vck5QaEwzbDkxeVphbEdCVjVsSXR4R1hONTluZlNVTUlsT3lPZWNyOTROeDIxMFd2MTgwektBVjRqb2lKU0xKNnd1bWNEeTJONlViZnNVTUJoTmxIbG1jcnFzdDNrV0xJNUM1cDhzZjZsNnVqaEtzb2JmMTZ0Q1R0NlM?oc=5",
+   "date": "Sun, 20 Dec 2026 00:46:54 GMT",
+   "vu_le": "2026-12-20T01:00:56.385461+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Bourse : des entreprises victimes de l’IA ? Les survivants de la « SaaSpocalypse » - Valeurs actuelles",
@@ -6559,14 +6566,13 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjZXZ0Zpb0RUQmNzaW15Ni1VNW5pY3dlWFdQYVo4VU9sNVZka2pQWXdoQmFZZ1R1eFFNS2h5bWFQZElIdWdjVjNjYTJ2ZEE2bmdXakpiUFBtQkMwMGlrYjQwaXo5aEotelBXWFBwMFVrZ2RjQ1NialJremYzX3drMlE3dnE5UGVMdHYzVUphbE1lNzN2Z1VKdV95Y1NzOVNpekRUaw?oc=5",
    "date": "Sat, 19 Dec 2026 11:29:33 GMT",
    "vu_le": "2026-12-19T13:20:39.624370+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ3JoVHg2aWNBTmE3NnFqYWZiTlVHS1dBLWtra3AtV1lfWDdxRzNUSUtCbGtDVWxxdktIS0MzcXhqcUE2WUhCR04xWW5lQ1loQVZObzhDMk1TWjYzXzl3dUIxYTVER0NrZENEVU1pZjZXWVFONUVlT3piem05MTBpbkFoSmZQMnZHbVFBOFFIa2dTYWdZVlJUQ0ZwalJtTm9ZemdnMEt6d0VnZ2c?oc=5",
-   "date": "Fri, 18 Dec 2026 15:00:54 GMT",
-   "vu_le": "2026-12-19T13:20:39.624370+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
