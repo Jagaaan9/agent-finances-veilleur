@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T08:50:41.998222+00:00",
+ "mis_a_jour": "2026-12-20T09:00:40.618506+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43671.74,
+   "prix": 43654.7,
    "devise": "EUR",
-   "jour_pct": -1.04,
-   "mois_pct": -22.69,
-   "volume": 35.18335122,
+   "jour_pct": -1.08,
+   "mois_pct": -22.72,
+   "volume": 35.42914416,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "CNA938 Rewind - Market Brief (27/10): Anthropic IPO – Can the AI funding race deliver returns to investors? - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUkNMVWhSTUFmNEdWRG5JbWhUbFNkZGxPU1J4X0s3VWtqYm95YXNzUlBuM2U5dV81dTNTOTlmSlV5WXpXY3EwQmJHbkRBbmZHaFhQMUQ5YmRPUTZzQWpLZEdGNmJTZnlRak5lbWk2bFdrX3NZcElORDdCcEs0aGVkenRuZERJV2N4NS1sb2UtVTZRYktZVEpOM3hEQmNVNjVPRERyYzhoMjhHS00xamdPRmNRRDVKV05YSHFIWDNMcEpEQjVnSlF0aGxnMHNTek10OEhPVkxMSE9KY3M3aGhj?oc=5",
+   "date": "Sun, 20 Dec 2026 05:02:44 GMT",
+   "vu_le": "2026-12-20T09:00:40.618506+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le soutien financier de Tencent fait bondir Ubisoft - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOVGtfRXZUZWRZZm1vOHA1RktTTmdlOV81VndnS05zUEt2MTZjWUVrelF6Y3hjSi01Rll4amxobUtJS2VTUkpDN1hFY2JBOW9Wdy02UkVsN3ZHV2lCX2RLX3FUa0dIdVV6cmhqMGZldUc1ZmZSSjVjdHNUZUdiWVZRVk41ZktVYnlRMkQ5NjFRaXpXUVNDNWxfOUsxc3czdVU1WHFCdlNVNzFLcGZpbVUycFRFeUdwQm1oWm4yZW5JQWlyWXlMdlV6YzBPZGhacU43aU80OENueFBYN0hyMjZlN0gtdXRyNHB4WC1qY3BFZDV3dml4NzlndFBXTHRJeEpJdm1SZmZmNW1SQ0dkeE4zQjlWZkxkNU9PSkVpQWlfNDJwa2ozb1N1VGg1cGwzYm1HbzZN?oc=5",
+   "date": "Sun, 20 Dec 2026 04:24:00 GMT",
+   "vu_le": "2026-12-20T09:00:40.618506+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Armement: l'Allemagne signe l'acquisition de 50% de KNDS - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU0k3bzZ5NVVXRExhOXBYUDJ6SUducm1HWWlWRnZ1Vk52aWZPWGxMcnBHc1B5YWNnWEVUXzJhSGNPU29qMUNQRjFKX1lMNWpMUTRSelZZN0doMlBCYWdxQzRlWnhSZlpDalRqVjZQaU5FTWJVRUhuNC1FMkRxcl8tNXFSeTdSZ2FMRnRERUUwR3JhZGFmbTNMa25nT1hOT1JqdjVjbVI2QUo2V2otUjlTVzV0MkxNWEtXVHdtSXViSWxaOFJrWFpRSXZ4dUZuWVpWdzBsSVZCSEVGOVk1U1Q4NDk5TmVYUGFz?oc=5",
+   "date": "Sat, 19 Dec 2026 12:44:00 GMT",
+   "vu_le": "2026-12-20T09:00:40.618506+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Janus Henderson Developed World Bond Fund Q3 2026 Commentary (HFAAX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOFlRVzJnazVfeTZMdGY5QnF6Q3BLdW5nb1g3R2dsMkt1VnJfTzZuQzk0bG0zM2RDZTU0THVub0hSbkdKUWh5aC1LSUR4aWFrS1Z0Sk82QmJSYkVEcElyaGhEaExua2w5ZFE4bXZ5OE1tbTBrZEpmUUdFa20yeDU2bEp4MU1qV0ZubVNZSlpGYTBnZHZ0MHJkSV9rZEgtem1tVkJR?oc=5",
+   "date": "Sun, 20 Dec 2026 01:10:00 GMT",
+   "vu_le": "2026-12-20T09:00:40.618506+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "Le Livret A devrait grimper vers 2,50% en février, et d'ici là un compte à terme ne fait pas mieux - Capital.fr",
    "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRnl5T1UzbzF0S2JsaG4zZVhFM05zTHVBT3M0d0xsekxwZGo2T19sdE0tZm10X0pnTU1BRVJkOWo3NFZzOWlvMFhuOHpJUmNqSlgyMk5mdzRodUNjMTRZVWpHcDlYWGZNY0NEekNidnVReTdvWFJ6Qk5GcnptdjhVM21CeHBIenF4NmZKTjF5NlRZcFpxMjhORDZLSEdXSTdabC16T2xsR25rT0dfUUktamRBSGxlemNTLV81Z2RaMVhjX2tkaEpyS2hpdF9qcjgtVWVjQTFMWkpIdw?oc=5",
@@ -6537,34 +6565,6 @@
    "titre": "Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZkVLaFEwdzdmRTRpcWxiQ21UdTU0X3Q1VjZjOXNXYktRaUJVZGQ2Mzk4R2lIVWdSb0YwRThiMVB0Z2RKUENacl9wcTNVbVhLMWdBYVQ2NDZXR05DSlN3RGc2ZGZfMzh2aHZtWUUzR05VS2gtTDBuRzh3dDlQV3ZrYnM0T2hYZ00?oc=5",
    "date": "Sat, 19 Dec 2026 19:41:15 GMT",
-   "vu_le": "2026-12-19T19:50:40.886357+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Sécurité ou monopole ? Anthropic bloque l’usage de Claude Opus pour la recherche en IA et déclenche un tollé - Frandroid",
-   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNVG1lZkJYcjQxaHZDajB1Wm9fWUI5eE1qN0E4ZmpKZGg4MHlQT1dTMVYwcHdqLXRYZ0trNjh1dENyTWNUZkNiRVM0WkE1dy1kdWZXaE91M1ZBWnhDOGRUeDB0bXdIb3dUUWFyNTVHR3RRVlkxVFRWeDBOQl9ZWS1Da2h5M1BOUDBna2R3a0w1QnR2ZmkwanlFUzhmY2JEeTRJU2VHSHRhajlzaFF3R2Y2Y2p2R0oxbG4wdTh0S2dtelo1bW0xSTN2Wi1IWlBTSjE0a1g5ZlF4QVR5UWlhdkZ2Zm92WVRfNm1MMnprcEpaNDFLenMzY29qSXo2U3ZaWmxhNGhWMXNWS2RyVFFacU5UTUtadkFOQ2ZUR0FzWGJwTllwRlB3?oc=5",
-   "date": "Sat, 19 Dec 2026 15:55:12 GMT",
-   "vu_le": "2026-12-19T19:50:40.886357+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic publie des pistes de découvertes en biologie, offre 100 millions de dollars pour les tester - SNRTnews",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVW9pZUdaT3hJMUt3ZDlKQVZHZHhYVEFJaTVMNDBmcXd1aHpDWmkwZEtJUFhudUtEXzZPcXE1ck42ODZqYWVLTm96cFBrRjZodnRaUXBXZDFTOVltcDdDYkJQcTdGaWR2WGtveWxLNWJjRE90QVJMN2hyZmdDQTZ5SjZaY24xUW8tVlhURk5GeldlYVR3THVoMlFpOUZzTldXdlJ2QzdCaXJyVmNMdFBuNFB6V0xET1Fsa3hqMHp3?oc=5",
-   "date": "Sat, 19 Dec 2026 08:31:00 GMT",
-   "vu_le": "2026-12-19T19:50:40.886357+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Google dégaine Gemini Helium pour la programmation - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNZ0s5eW5kVzRuQWRqQzBsOE5IdHQwVjA0R2R4LXhvVEtFLWlpWEpDUWxscmxOR2dSY1BYc2pHV3JtanhHOHowRVNpQWs1WWlQSGZ2Y19TRHZXTXhtcHA2ckRfdE9fTk1DMFRXTEJaNmhDWkpsRHZEYUhpN1pNaFBwamRrMGEzbDZZWFg5TjJiZ3NzS0xRMjFlNzZoX0RfVnF0clkyYTZhNmpyZm0yRmR5blBYdGtuMG95OHMwOVQ0MlpuWHo5NGRHMFN6RDBHbWs3YWQ0Z1d2T0RMOWFkRHRlcGNkeS1yV2t6Mk1sbFFJVnlNam5EaFBtYjZBYWdYVmVaQmhoSDhrcmhhZw?oc=5",
-   "date": "Sat, 19 Dec 2026 08:49:00 GMT",
-   "vu_le": "2026-12-19T19:50:40.886357+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic veut ralentir concernant l’IA, mais Wall Street parie sur une accélération - Fredzone",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVRhdG5ZWUV3cEZFV3U0WVdNWWxEaC04LTNyaXltaUVLVnJ6Q1F1NUNYQkJDLWQzRllFNVVUSW5wOFNsNVhzZjBWWmZuVGdSUDJNSUlocFdQUVdIN3lXdFY0dVdvNnRJNXlBazFhMU1USkNxNUlEcjJXZkp2ZkpyeUNsYTVPMGtYZ3Z4azRKVHY1LUhHODlxdFhGMTZwU0FCVGtuUVhDWU1CVDBh?oc=5",
-   "date": "Sat, 19 Dec 2026 10:00:00 GMT",
    "vu_le": "2026-12-19T19:50:40.886357+00:00"
   }
  ],

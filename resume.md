@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43671.74 EUR, jour -1.04 %, mois -22.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43654.7 EUR, jour -1.08 %, mois -22.72 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] CNA938 Rewind - Market Brief (27/10): Anthropic IPO – Can the AI funding race deliver returns to investors? - CNA
+- [Bourse de Paris et Europe] Le soutien financier de Tencent fait bondir Ubisoft - Bourse Direct
+- [Bourse de Paris et Europe] Armement: l'Allemagne signe l'acquisition de 50% de KNDS - Bourse Direct
+- [Pays émergents] Janus Henderson Developed World Bond Fund Q3 2026 Commentary (HFAAX) - Seeking Alpha
 - [Banques centrales et taux] Le Livret A devrait grimper vers 2,50% en février, et d'ici là un compte à terme ne fait pas mieux - Capital.fr
 - [Banques centrales et taux] Nouveautés ticket-resto, double hausse de taux pour le Livret A ? Les 5 infos argent de la semaine - MoneyVox
 - [Chine et Asie] MSCI China falls over 20% this year, defying banks' bullish 2026 calls - MLQ.ai
@@ -453,8 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] La cofondatrice d'Anthropic, Daniela Amodei, nommée la femme autodidacte la plus riche des États-Unis - Issues.fr
 - [Pays émergents] Procter & Gamble CFO Says “You Win From the Top” After Years of Chasing Low-Income Shoppers. A $15 Billion Opportunity Awaits - Yahoo Finance
 - [Pays émergents] Stocks to buy under ₹100: Central Bank of India, Bajaj Housing Finance, GMR Airports by Sumeet Bagadia | Target price - Livemint
-- [Défense, énergie, matières premières] The Voya GPMM ETF Series Q3 2026 Commentary - Seeking Alpha
-- [Crypto] USD Coin Price (USDC - USD) price chart - Business Insider
-- [Crypto] Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - TradingView
-- [Anthropic (FR)] Graphique action NVIDIA en temps réel - Investing.com France
-- [Bourse de Paris et Europe] Petite pause pour Sanofi après cinq hausses à la suite - 
+- [Défense, énergie, matières premières]
