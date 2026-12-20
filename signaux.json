@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T05:40:48.877083+00:00",
+ "mis_a_jour": "2026-12-20T05:50:39.488714+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43433.68,
+   "prix": 43498.87,
    "devise": "EUR",
-   "jour_pct": -1.58,
-   "mois_pct": -23.12,
-   "volume": 31.86514926,
+   "jour_pct": -1.43,
+   "mois_pct": -23.0,
+   "volume": 32.11044003,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
+   "date": "Sun, 20 Dec 2026 04:58:00 GMT",
+   "vu_le": "2026-12-20T05:50:39.488714+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE relève encore ses taux : pourquoi l'euro n'en profite pas, et ce que cela change pour les entreprises - Breizh-info.com",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV2VrdFJEVS1ieGZ2MzVya0dYSUVENlVYNjk5VDA0SG5yMUhaOFptLWMxMjVzVXc4OWlzUm96UEp0THVCTUxVdDVObFZiVFZkZHFZS1VjZk5fblg0Rkw0YkRqZGJyblo0RmxwckZTNWRVN0NSaHdDWTRSQlYtN0R0aGFoalJUR01GTmhsczlON2FocklkWjlJbTJ1T3MtTjFYSUExVHYwa1d3OW1GWkN2ZXZDZy1KX0dZUS1FUDNCeG94eFlrVkZNb1g0RG11cTB5UUk1NGxQOGx3cmY1SjZsdS1mOUs?oc=5",
+   "date": "Sun, 20 Dec 2026 05:34:00 GMT",
+   "vu_le": "2026-12-20T05:50:39.488714+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaWlyaE1DckF2S1hVYkVqcFZ6SE1sTXFUR042Nlp3RVU2cGF3UmxOeEFaNXhwV3ZpQ0VpR1JhX3dhOFFrZjI1VjR5RlNuNjFSRnRKdHhoR3FTQnh3N3h4NGVWQmRqdEthblBoRzZMRFhUcnpiYndVOW5RVUpxbWNiVGZOeXhWekRRSV9ZRFRIaTRYT09od1FoaVdOX3Rnek1lSERRM1U5UENEVjljMEpsZFpjWVQzRFVZcHBnN2thNGZCMm1Yd1diMGZxYV9qZlpBMGlhdVhoQUc?oc=5",
+   "date": "Sun, 20 Dec 2026 03:46:10 GMT",
+   "vu_le": "2026-12-20T05:50:39.488714+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Tencent shifts YG stake to music arm, fueling Korea's hopes for China push - The Korea Herald",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sek9saEhiUTRkczVNaXlPeXc4RkswRTVrUUtISkE2YmVqWWR4MFp5UkVOOG1oWF9WZzJBVXpnc3JMb09oNkc2SzhzdDhHME5iLS04amR4bw?oc=5",
+   "date": "Sun, 20 Dec 2026 05:35:34 GMT",
+   "vu_le": "2026-12-20T05:50:39.488714+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2xQX3NmUXlDcjR6SDh4NzFBX1NQQldmV0hHQ2k3Y25GSDVlcmUzalZMQmpPQ0RPU2FyUHJhclBuLWFqa1ZQWndxdFZKc29YaG42WlV2c0F3ZjVVTkV6MENRazI2dE1FcEFpeXRkdWV1Vk1vNUl5LTJVbjZrbHR4eUhjLVNqWElBQ3pNcW95SDM4NWF1VXBtUFZQYTZsRDA?oc=5",
+   "date": "Sun, 20 Dec 2026 05:22:00 GMT",
+   "vu_le": "2026-12-20T05:50:39.488714+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris - Boursorama",
@@ -6531,45 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzdHc3l4WElYY01fZTgzenlPV2puTnlmX2lESWtkRTJrSWszVUZDQjBDcUh3RzgzYTJGdzVBYW84LXNWOE9PUzBWUm1RUzN0aVJnc1A2enVlV1dLY2Zqb0tBWHN5UDg0NnNJWFgteEpvbDJSdHlRaUdNN18xMjJxNkNjYmd0Ty1LWWZ2ZVhWYVgzZUktcWRuYjU0REMtVGd2Q0tlNUIzQ3BQLS1ENW9HOU15aTU?oc=5",
    "date": "Sat, 19 Dec 2026 15:28:01 GMT",
    "vu_le": "2026-12-19T17:10:39.980275+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les actions d’Anthropic bondissent de 12 %, portant sa capitalisation boursière au-dessus de 2 000 milliards de dollars. - news.lavx.hu",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQVd3VVlPLUNoVXNfWlM4SmgzTEJVLThhV2VvWE9fUUZnRG5oLWVyakdtTHRDeW80UDFMcTBIcS1HVkNjZkIxU2ExdWlBbUdCbEw1UDR4Q1FIMWQyTlloQUhjbkhLTGd5ZlZfczA4TnRvV1ZqZ2JQeHdOLVdUbUlDaFN3dThTb0RONHJnbURJYm9ReEFCUS1iT3pzNXpON05ITi1kdlFRQU1ZZnhIcXAwb0VsVE05TThzRDNkelFic0ExbUZkNE1hVDZURWxmYnl1dlM4enRDaHMybkpYTkZ5VGRn?oc=5",
-   "date": "Fri, 18 Dec 2026 22:15:40 GMT",
-   "vu_le": "2026-12-19T17:00:41.446190+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "FORVIA Cours Action FRVIA, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6clZHLUlSclJYak9MUW5vVUNROVg4WmN1Z3BOaTJMY0ZXX2xsUWRKMVhwUjJ5d1FPWGtCNVNCaWVsQXlKRFJiaTBUUzhwd2RBZlkwYg?oc=5",
-   "date": "Sat, 19 Dec 2026 11:48:26 GMT",
-   "vu_le": "2026-12-19T17:00:41.446190+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC40 : De mieux en mieux - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUE8weFFfSkRRS2l1c01zTUQ3UVRTdGNNZEg4cFR4c3dOYlVaVkVxYkRkNGdXNnUzQTBTOFNJQW5TeDFFMUxvMjgySzRkWmlBSFEwdkg5bkNIamJZQWtsS0F4NHZDRUp1MWRMMUY1emJLTy1YcWJlNkdYcDlIZkxUc3hHTUF4enZicTRVMk9hWnh6MVFhYm85OUFCc3psTU1HZ012cHRKUXZjM1F3Q2xMRmRNeS1ON09WeTRYZDZQT0l0N1hOVk1OTg?oc=5",
-   "date": "Sat, 19 Dec 2026 03:28:39 GMT",
-   "vu_le": "2026-12-19T17:00:41.446190+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "CAC 40, Orange, Air France-KLM, Dassault Aviation… les actions en Bourse au programme de Momentum - Capital.fr",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ3lhR2NEUkJoQnoxWVRRakNUbjdvSUM3WGRfUlE4aEE3YWZlMHdqUnBkM0RkZXlYb291MGpZdUkxU2I2UExpY3d6OGxoYXZPNWFHMDhLOE96M1lZeU56cFJKY2N3cHRqUE5rc2JhSFp2dklBSUctMEJud1NEWEZCakdvTVJYbXpOU0dSTXZfc05nWXd5Y0NSbFZKVkZHcGxOWWR5RzZBRjVJN2l5MUZ2WHJEZW5jWTNRTl9NY3hGeW1VcUxRNV9oUzlhOGJyYW9iUlpINzlLdF8wNEhw?oc=5",
-   "date": "Sat, 19 Dec 2026 07:30:00 GMT",
-   "vu_le": "2026-12-19T17:00:41.446190+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "LVMH Moët Hennessy Louis Vuitton Société Européenne (ENXTPA:MC) Faces Arnault Control Reshuffle - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPb3kyWVR2VkJnSHFlVDh2YkpCSkk1Vi1SVjZDcTROb0ZIRUtFYU5CVzRPd19yS0R3bVlydlBpWWFvMTNGMGZqMEFnanhySkhRcnlEcnNxVUtET0ZYdWIyMkduUS1YeTkxWS1DX0JXS3V2Z1NjamVvcmJCeG4ybzFRTFEyS3VubmRia0lKbF9jSTJjb0xnMTNXQnhwOER5eVJVY2hUOUVyNUxVa1E5ZTAtdTBycU4xN0ZqY2VvMkJUeW41em4tRE1LLUpkdGpIaWdYTHdjRUxvb2hqV0dqTHJiX3g1dmtVM2FGSUZpWDNkaEIyWk5DZkFiVDNYeTVtc1p1Y0FIWmNUVVlHMThrT2VkTtIBlgJBVV95cUxQSV9hM21pcUlOMGlfOTJpM3dSdDBvMG11eUdSNXo2SERuQ08xYkg4UVdoaU5Uc1RrLTRXdEpKNWZHUFpBVmd2U3dld2dpZ1BJcDk1MnBtU2piSlZFODFOSzEycHh3QnZvVkxXZHlRMlRmWURsRFV2QVQ5OGljT21ZSXJFb3NCQUx4ZUFwLTlKNnVPRHptVHNoV0RuUWtRLXVlM0stdzQwY1ZrNG9yeXVlMUdUd1U1V3poSnhINUNkZVFmTmtXWU5GeWFEMEFoejRjWFk3UC1sZS1rWUtfQU82cHVCR2lTOUNoNHFrNWM2TGI1VHo4SHdXcHB4NUFBc290UGY4cXJjR29FejB0aFhlM2JtQjYtZw?oc=5",
-   "date": "Sat, 19 Dec 2026 16:11:52 GMT",
-   "vu_le": "2026-12-19T17:00:41.446190+00:00"
   }
  ],
  "erreurs": [
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
  ]
 }
