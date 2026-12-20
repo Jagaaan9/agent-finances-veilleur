@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43676.33 EUR, jour -1.03 %, mois -22.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43734.79 EUR, jour -0.9 %, mois -22.58 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Weekly column: Santa Claus rally lifts global equities despite restrictive Fed rhetoric - FXStreet
+- [Intelligence artificielle] Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - ABC News - Breaking News, Latest News and Videos
+- [Crypto] Dogecoin price on Dec 21, 2026 at 5pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic PBC (ANT) Unveils $100 Million Biology Grants And Broader Enterprise AI Push - Yahoo Finance
 - [Anthropic (FR)] Graphique interactif du cours des capital-actions Masivo Silver Corp. (R74.F) - Yahoo Finance France
 - [Marchés mondiaux] Dow Jones and S&P 500 Weekly Outlook: Will the Santa Claus Rally Continue? - Benzinga
@@ -458,7 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Export controls are the new hottest issue in AI: What to watch this week - Yahoo Finance
 - [Défense, énergie, matières premières] Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending (PPA) - Seeking Alpha
 - [Marchés mondiaux] A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally - 24/7 Wall St.
-- [Marchés mondiaux] NVDA Stock Slides To Fresh 7-Month Low: Microsoft Briefly Overtakes Nvidia’s Market Value - Stocktwits
-- [Chine et Asie] Anthony Neoh Warns: AI "Black Box" Hard to Control, 2027 Could Be Key Watershed for Financial Regulation - BigGo Finance
-- [Petites valeurs en croissance] Forgent Power Solutions (FPS) Stock Could Be Pricey On Earnings Support - Simply Wall St
-- [Pays émergents] Mutual Fund Gro
+- [Marchés mondiaux] NVDA Stock Slides To Fres

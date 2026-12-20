@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T21:00:43.207821+00:00",
+ "mis_a_jour": "2026-12-20T21:10:39.193798+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43676.33,
+   "prix": 43734.79,
    "devise": "EUR",
-   "jour_pct": -1.03,
-   "mois_pct": -22.69,
-   "volume": 110.97575213,
+   "jour_pct": -0.9,
+   "mois_pct": -22.58,
+   "volume": 111.71803474,
    "volume_relatif": 0.53,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Weekly column: Santa Claus rally lifts global equities despite restrictive Fed rhetoric - FXStreet",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT2dtUjdGbG5GX3lrTHltWlhRaFdFZWFHa0RONnVkX3hpcmFnNlFUUU9aTnlWNHJodlkyWUFEX0NiZmpNY3pTeklEMy1vM01JeVlOUmp5UG44VUJKUUhBYzNzaUM5RXZtTTFIQ2F1aF80clZaUmt3Ul9JczU3OVRnei05WGtLTjZWQnNRbTNxdF9MdVVxcERXd0tVUVQyYkVwdk5UbmZFZGpkN29vSk1XVVVJS0tsdzFmcnRaZy1SZUlxN2dIVTN4bGd5emFJdw?oc=5",
+   "date": "Sun, 20 Dec 2026 18:32:50 GMT",
+   "vu_le": "2026-12-20T21:10:39.193798+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPX0RWbG1USlpBZnV4d29GMG52WDJtaVp6OTA1ajBOdmt3bFhEZmszeXZMcVJBamM0ZldvTF9ZMnRxOGZBSGpTLWc5MXhud3pvbHR4WDBGRENiQVNoaFZIb3lfS3hGclZtT0k5dzkwWkFoRTg5UmlVcXdzVUpsa3RIckxESnZQQUNkTl9kNm42OWtCbXpTX1Y2dEVqbXRjNWFnSWR4bUVENndTZVRHZ3pN0gG0AUFVX3lxTE5mSzVhM0hES0I4YzBGYVhubnJkRzJLbVNjY2djbWtFSGpHQmlma2JWS05VNEc4THNONzk4bnBmYXh2clNVVURNVzQzNmx5cVpZWjN4dnNlNldHbTJmXzFyaV9UczE2OUtKLTY3TnpjVDQtazU3bVluZDVEWnlBSnRlcXFIeXVNRkJKNzJsRVpmeG1QdWVsQ2lEdXpyeGZYVXVpMGpUNmcyTlZ3VUNHcklCcE03bw?oc=5",
+   "date": "Sun, 20 Dec 2026 20:24:28 GMT",
+   "vu_le": "2026-12-20T21:10:39.193798+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 21, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVNrT2RGUkpBOFdGd3JGeFc1YWhnVHF5bVR6X2M5Y1FKOUprakVUQ1ROa0pMdmZleDBWZ0g0emZ4ZEFfRHlpMzhlQktSQ29zeHNCVm8xOGdndjNfLWZ4bVMtcDdtUlo3bWZBSDl4QlVYNXowRGtpLXRWMy1IZTBGemJxSXhHVXNyYVZCQW9vNnhMemZSMWtCQjhNeGl6aFU2WW53VC02QThXT3NVWFctdnlwclk?oc=5",
+   "date": "Sun, 20 Dec 2026 21:06:39 GMT",
+   "vu_le": "2026-12-20T21:10:39.193798+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic PBC (ANT) Unveils $100 Million Biology Grants And Broader Enterprise AI Push - Yahoo Finance",
@@ -6544,27 +6565,6 @@
    "titre": "Hong Kong Arbitration Week 2026: Anatomy of Africa-Asia Business and Disputes Trends - Wolters Kluwer",
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbG0tTmlxQW1RbEFCYmFFRTJ1aTVYQUZ6WHltdUFMUkxoRjRNZXBDcW1SSzhfeGZUb09EalVXcFhiRE81UzVHOWllUEQyN3U2NENQTVdGYUxyMnZnRnJWWExVdDlpRXVmYkNJZ0hHS2pSbGJwN2JISGVrMUxKdjdXUHRHWHNDektFNVNqbUV3S1M0d2lPVlA3Vi11a19XMkxfUEJrczM5RS1TNWJDZkdySGtDWGJLdDViTnIwcW93TXFVUVBJdGl6ckxxUkZyc0k3X0dSdQ?oc=5",
    "date": "Sat, 19 Dec 2026 09:34:45 GMT",
-   "vu_le": "2026-12-20T08:00:37.847672+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "IPO News | Fute Technology (301607.SZ) Files for HKEX Listing, Secures 104 Designated Supplier Nominations from 13 OEMs - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ25KLUp3RXdUbnJtejV4LVp1THJ6MmR6X2FhdVJTMWhmQ2l3Mmp5QzlXSU5JeUdxVlpOMzFqSEg3cW5MSnRjYnZzWTJ0anUyZTFGaW9aSUV0TVVBc253a3dWeDNFVVJKNzNzUWtuUm9lakNtQy1lYzlBR1hnSFVuc080aEM3OW1lYmd1U2ZmRDc5VVpXTmFSNmtoNEZ0LWU2b1JF?oc=5",
-   "date": "Sat, 19 Dec 2026 08:11:55 GMT",
-   "vu_le": "2026-12-20T08:00:37.847672+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Intel Stock Price Prediction: Can INTC Hold $94 Before Q2 Earnings? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeU5CSjJkdHc5OV8zbHA1Z25mVzZTNjE3R25SWHp4ajU5anZ5OTdVVEVOaGx3NXBybHVNREtGZUxabmFKbUExc1MxdkhLUmlLOEgtck13QkFfdlpMRzRUeHFsTnpMc1A3RWU3OFVJRk5nSnktRmlLVFVFcWRLSEQ1bF9kdXh6MGxRdHFoLWptQi1XdXVoeXFKbF9jbS14U3cxVzY0bmdnWFNoRTExWVdlTS1POHVtTzFyOEFOZjZFNnJXYjdQSV9zd1kxYnNXeWpDMEFkYkYzNng?oc=5",
-   "date": "Sat, 19 Dec 2026 15:56:35 GMT",
-   "vu_le": "2026-12-20T08:00:37.847672+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "PM Modi taps into Avengers: Doomsday buzz; invokes Marvel superheroes to highlight India’s growth story - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYTMzMnBWU2NjNGxObndmY1VncWlwek5QTkV6UUZzXzhXSjR0NEVKenBVNEJrMHU4UHlTZUJETUFLZEdPdG5jaVhVY0hwcXZlRjVqYlJSRldrWFJLY29nUURYdjJZQlZDVjlFeDRLd2EwUVlOU2I0ekp4ZXktYXlJb0ZfVC1oS1Z2WDdBV1drbkZYTkpvdDFfZDZqMXdLT3BqY3JmSlZteTZFTUNtZzhpbE0wU3hvakptODF4Y0Z5NmwyX21xa3kwQl9pSjRtSnpQNE5QaUNjNERBNzMxTU5pdUhaN1BlTThDQ1J4V01R0gHzAUFVX3lxTFBKMTZGeW9UcjFaNmJHSnNrdXkxNTFtZXh0V0lwZnZ1OWQ0azBBZExKUVMteWtzcV9jZGpTMDJocHNvWFNPeFd0R1RZamJjVjdKQkZsdU9UNmJESWcxdTRMRUxzOTg5U19kQjdTQ2dzcHRxWXo0ZEVwanhSV0FZdWtta1JiN2tHVVVETFFiX0xQc1BueEdYNTZMeU9USnJUbDlabVJyQ0luTzVCZVVidERpa2Q4SG1hZmVKaXgzMUllS0FMVzU3c1hQT1BCQVBmMDN3T0p0SndsSGViSEZtcWRjY2ZTbjVjWWR2U0RJRVNjdFlIRQ?oc=5",
-   "date": "Sun, 20 Dec 2026 07:48:45 GMT",
    "vu_le": "2026-12-20T08:00:37.847672+00:00"
   }
  ],
