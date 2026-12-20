@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T02:16:47.940126+00:00",
+ "mis_a_jour": "2026-12-20T02:20:40.275118+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43821.65,
+   "prix": 43798.87,
    "devise": "EUR",
-   "jour_pct": -0.7,
-   "mois_pct": -22.43,
-   "volume": 3.7163048,
+   "jour_pct": -0.75,
+   "mois_pct": -22.47,
+   "volume": 3.71988457,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,41 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vcmRTeE9nVWlNRVMtRTlucjdHZnVSZF9jbGllNUE4NlllQVJhaW53VW8wZURSWjJ1VU00WFJPc1phdEphdEpuQksxaVZGTlZOeVZr?oc=5",
+   "date": "Sun, 20 Dec 2026 00:32:08 GMT",
+   "vu_le": "2026-12-20T02:20:40.275118+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC40 : Semaine sans faute - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1JSSXpiY1NVTUFZQkNWeDFwRFh3aFRqcjRuT2Fvb1VHeW5UdkxYYkxLS1o5X19rZEFrOXRRdXJpUGVTV0ZqaEdVVXVqZGlveFdhYVJSa2ZOalV2Q3N2cHJqTjBZTURLUkFUQkJTeEtUWnhhb3UxRWFoNW5DUWxTQUNWUGxmNXotYzBBNm5fYTJwTVQxWlNuSmU2MGViak5QblI5V2xiVVU5bG1xMFlORG1xQno4dGVPWEExc1h4d1JSMGF4ZDJHMVhB?oc=5",
+   "date": "Sat, 19 Dec 2026 21:05:57 GMT",
+   "vu_le": "2026-12-20T02:20:40.275118+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVEl2VUY3WF8ycFY5aFktUW5HUlBtejItT1N3N0swdGNRLUVSUGJoX0REMXp2dDlHNXJFQTBqaFNxUkx1VU5ydk05X1d2cmctRzZTazh2ZC15VHNFaWFvdGdaOEJCN0hfSVJrSUlEcXEwVWpFVTRqdmRsSjBKaHJ3SjJkd3pYOThWWkdPdlc5dURBUURDc3B3QUxnUGNFYlJkSndqZFJPU3IzV1IzbXg2Y1RmaHJ2SDd3dDl4Vzk2R0Vwbk1VWWN2NA?oc=5",
+   "date": "Sat, 19 Dec 2026 14:04:35 GMT",
+   "vu_le": "2026-12-20T02:20:40.275118+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Global fixed income rallies - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVnpMRFZHT004N1NxMzFHZDhlQnF0MlZCTjJFVlBJbUFDWHlIZXc1Q09XbzJPY3ZweG05MXFGdmNfUktOLWN2b1JzNDdWUEV3VEdDU1VhSEJOVHluNFRYUFRFWXZYYnVhemY4Xy1wNW8tSnJ0dEZQWS1rR0c2LVFSSExoT0d0NzdUTDI1T1hwb2JHSXBKYVBXZ0hidDB6V3ZZUkV5T1JlREhkejFKb25RY3VySTJLcVE?oc=5",
+   "date": "Sat, 19 Dec 2026 02:36:38 GMT",
+   "vu_le": "2026-12-20T02:20:40.275118+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "The Voya GPMM ETF Series Q3 2026 Commentary - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRkJYZkxhUldNV0l2OHdhbnpualJ5aHJUWTNGMnhBbEN1SDFKMlg0ZVhTNmoxVE9iNFNyRk5ZVUFyZXlxMmttNmdUdVBQMTZka1FSSzg0U0c4UmdyWjJ6Y3llMlBNcnhZXzhvSk1sRXdyMDBxdmVGb01PN3ZwT3BFekxFM0U5cVFFYjEtQkw3bHo5aWVQaV9qTzV2OVFDOFlsVnNsVThPNlVrdDJQdFc3ay1YYXJjNmUtV1FfOFNGb1B1ZGpL?oc=5",
+   "date": "Sun, 20 Dec 2026 02:00:00 GMT",
+   "vu_le": "2026-12-20T02:20:40.275118+00:00"
+  },
+  {
    "sujet": "Rachats et fusions",
    "titre": "SpaceX’s Tesla Merger Math Could Send SPCX Shares Below $100, Says Gary Black — And JPMorgan Sees A Potential Reward - Stocktwits",
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWVxbHFCZ1hEOXJtSDl0SVMzSllrNDNDU0hQOGk2bEtGenhYWnc4VmVVWFRteXlGdU1YOFFJYkVtV3IzMWZyZEwtX3RORlJPeVEtTHNZd0lMWUpEYU1HQjVpMlBvcE9jQksydHdTdDRpZS1ZaW1IRnhpVHVXVE9yLUh0MnZzMXhmWG5kRndOa2JmTTlocnk5V2ROU0RJd1o0d29MajJmcEZraGdYY3VweGNvTnRZd0V1YnE1bTJ3?oc=5",
@@ -6530,41 +6565,6 @@
    "titre": "S&P 500 prediction: 1941 ghost haunts US Stock Market benchmark index as Wall Street investors hope for Ch - The Economic Times",
    "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOd0s5aHA5N1VhcXR4UGhtUlVWX2NYcEFScF83SnEzd29GejJQc0JPN25sWE1idklEUW5mNk9JeUg1a3BjVnhIdGpNZG1JOURjRG9sQUF4aW9BeHVucnVfTHJwVnpTbWJRWkxyQ1ZOUUY1cU5xZzhNTnJIS0xzNzRVTDROZ2p4X3ZRY0YyRWkyUlVzMWZCV3JVT0ZiQjRSbE5EeTZSMDBPQ21XMi1YVEtTVmF1REtYdW1TcHhGWEwzOWpxTHVjNlc0THVPTWdtR2ZPZVNZR25STFFSZ3FUeDBkalQ4VzA2djVVcTdWQjZXLWRadlZ0dlZGQVZFMXpINzV4azZFcG1iaHBCMUpoV2dkQXVlZHM5WTlZX2t2eHVzSDR0d3VOZmprd2ZMOHNqdHI10gG2AkFVX3lxTFBoTHdWeUpDUklWQ2JtbXp4S1dUdXg2a0VIZmVKelpiNDhvWVhCVFYyTFVCUEx0T21qNTl5WS01SUtiZEthRHpzeEJ2cjQ0X0tzMzF3TFhOeEw0SXozQ0h0cmVUb0EzVFFzZmgtR3RnSWFhVTRLWWNpNk5TcnNxQjRUVmFkbEdvaHFmX3hvb2Q3WjhNU2xZMGhXVnpkOExoLTFYSnQ2V3lGZXF4WVFhYUpyVHpVZEpBSzA3SHZiY25SRTkxeGVSLUJWVzZlTjRzMmRsVWlIUUpZNnlTM2hTWTFjUEQ0YnY1V2dmU3JhT0pBdVV6TFZLaEhrU3ZsVzFKYUlNTThqN1RDOUFTcFpNRDNrUE1Udm1oelgtNFhQYXZPbHU2aHlpQnR3YWxBU1NhVGwxWkUtdFE?oc=5",
    "date": "Sat, 19 Dec 2026 14:13:15 GMT",
-   "vu_le": "2026-12-19T14:30:40.986878+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "An FAA Whistleblower, AI Chips Smuggled to China, Amazon in NYC - NPR",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT3NxdExOTHl5WmVreFQ5cVJPRzVMN0tqMEhMVEhLaTZJWU1MR0hOTktEWUxIUTlMM0tvck03Z21IYktpbUFyNWVYMVZBZVZkUk51YXNJZk1OZnl3QjE5enFLdFk4THAwbkVGeXBWU1VRVlpDazhqQlc4RWhBdVhRTjFXZ2NXbEdIdlNWM1A2T2VxdkdBLUpsM25VSE40RnprWHk1TVhyRUZndw?oc=5",
-   "date": "Sat, 19 Dec 2026 13:50:10 GMT",
-   "vu_le": "2026-12-19T14:30:40.986878+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "TD Cowen’s $1,200 Target Says Micron’s Selloff Went Too Far - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQS1hQ0NuN1BFNmxpVExDWUtfY08wNFl2Y3FTcnRuZUVyZ1lYY3c5TFVVNy1xWDJmZnhmMzhwZGRzMXh2cjFkaXhTS2R6bjlCWFdtV2EtNDlybjFkRmxKZFAzcmxGQWdvZTBEcjJ2X0c5VGNzYkVBa2t3RXVKNW9nZUlkXy1jdmg3?oc=5",
-   "date": "Sat, 19 Dec 2026 12:00:00 GMT",
-   "vu_le": "2026-12-19T14:30:40.986878+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top 20 Shares For Long-Term Investment In India For December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19lTDRSSlBMY0kzOUhFc2JXTGxaaE9FWld6VlNwMVZ6N3BENjZRa1FZdFFJbjdDQ1MwMHZ5eHFheS1abWJBZGRJMFJZM3h5OVNxYW04eE1WUjhLN0VBT0ktMDA1c21NMUc2TkJIb3ZpTUFXOFdYWUlWWDd5QlJtalRacl91WlVDOGgzUkxtUXNzUEd6WVB1NVZsZEtJZnpxZjBKbjBHN1F1ajZ1Sk9EZlpEX0JYYWNi?oc=5",
-   "date": "Sat, 19 Dec 2026 06:51:35 GMT",
-   "vu_le": "2026-12-19T14:30:40.986878+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "If the Market Has Bottomed... Which Stocks Should You Buy? [Weekend Money] - 아시아경제",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vb0pLbF9kN19RYnV5LXBxeFR5dEFqWHgwV2xYRDZ2X1ZRMzVpYmVYaW9ocVcxelNDakkyUnNVaXZEblhSbFhyUWRxaXRoUko5Tm1FdGVicWVGRlluNlZYR0Q1V3Jnd3E1MDR0Z0NnX1JUMkZVcWd5aWtRWQ?oc=5",
-   "date": "Fri, 18 Dec 2026 22:25:00 GMT",
-   "vu_le": "2026-12-19T14:30:40.986878+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzdaVGhWTzdySUcwWHNQV0xKdEViV3ZfYTdfeDYzaTJqRnpWOGl4N0c3LWdSN0xXeWh2TGZrdG8wRkt2WWpabDVUX0VWMl95cHdfdG9YMHAwWVlCUnZEMW1IX3dhSnNubVNHYnBuUklPRHI5ODdDSGxQRDJXYlY3aXlTR3Q4RFNiV0cxTnBUYUs2U0hjUjAzRHNSVlVWSEQz?oc=5",
-   "date": "Sat, 19 Dec 2026 13:20:00 GMT",
    "vu_le": "2026-12-19T14:30:40.986878+00:00"
   }
  ],
