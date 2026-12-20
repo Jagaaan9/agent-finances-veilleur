@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T15:50:48.576069+00:00",
+ "mis_a_jour": "2026-12-20T16:00:53.063884+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43507.55,
+   "prix": 43434.78,
    "devise": "EUR",
-   "jour_pct": -1.41,
-   "mois_pct": -22.98,
-   "volume": 94.52793121,
+   "jour_pct": -1.58,
+   "mois_pct": -23.1,
+   "volume": 95.65321144,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - DagangNews",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN3F4ZXdCVjhSVTctQjNoTDlnaWVHM0pZX3I5d2hiaFUtM1pLNV9CeUcwSHRpMUQ0QVh0TXQ4T2twZ0ZEbFhyOER2aHp1azVxYm5PY0lJVkZIYUxGVzZ3LS1qTXJ5SENCMldreHJ5VzlsZHZna3dwWDBEWFc4QWRsUVplTHpHeFk0S29TLVBTYVdYeWw3dnJ1Q2dlX1R6WHdsM1NYR3JUOHVxOGJjR0VoVEMtSnZ3Wk41TXR0dHpMNHNsV0doS3g0a2xYdFoxYUNlMHpMcGhDUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 16:02:29 GMT",
+   "vu_le": "2026-12-20T16:00:53.063884+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong sharpens its IP tools for the innovation era - chinadailyhk",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BV1FmQ0V2ZWVXWW9zWF9qVkhENUotekE4c0tEckpmb1RBNy1rYnQ5ZTA2RHlEQW85MGNNV2xUX290THBzb2FZTGt1TUdDaklsZ3NNQmpSVjc?oc=5",
+   "date": "Sun, 20 Dec 2026 15:54:41 GMT",
+   "vu_le": "2026-12-20T16:00:53.063884+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMW1UUndUSF9BSUVJS3VfMzV4M25INjZYUTc1UTZSRDRSMW50T0Z2dU84MlVVTG16T2JYLUhNZ1RBSFFHSXNDVlpGRmRkUm0xWTFfRi1mWVdPOVZyZDRvNEFYMjc5MHhIdkNXSkNDUGg4MHJnTXNPbnpWNE9VYW1ndGhMT0w?oc=5",
+   "date": "Sun, 20 Dec 2026 05:20:00 GMT",
+   "vu_le": "2026-12-20T16:00:53.063884+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "India stays plugged into US AI chip trust network - Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVk05WTRHU0dvdTZnQzdQa0JtUnk0cHBZWTdHUUlmdmxVM0M4UElqMXd5TFA5RmstdjNGZGVTaGZ1UjFjUFlJQjJ1LWpZZjJ2VDg5Qnhfb0VIQXRvM2EwR1BRaG5lcGRrUjBZMWdQUzhFb3Z1SW40R09nWlROZThUaW5CSnc0SkgwQnFRajNNVXdlaWZKTDdYTXBTRm93LXlIWHktZmNwMW5fSDg0ZklFNmx3bmwySmvSAbwBQVVfeXFMTzFLTTQ3emcyNzk4UHFIOV9FbGI5TzFBMGlCbVhSTWN6SE1Ca08wUUxKdURkX1BPNGs1SmFwM3NoemFWQWJIMGh2VWtTb29fUUhyZE9TVXRRTE8wbkZCX0lwaWFDLW5TVFZUX05tUTZ5TjdBeVFmeDRrdFNPX05PZlRBMnlXa3pkaEdfVEQwcXNqc2F6bEhPU3dPV1hKMmFncVhIS1VsMjZlQU0ybnhpTXV5bk8ydDVwQ3lETU8?oc=5",
+   "date": "Sun, 20 Dec 2026 15:51:33 GMT",
+   "vu_le": "2026-12-20T16:00:53.063884+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOUl2SjJwcHh2UHhjTjFvSmYxa0tUM3dJbGZrSGlHMF9meGp0MXgwcnotczB5RkgyVTdVcHVURVlhZFBMaXppLW0xXzUwU1ZyaVdhUFZJaE5RckE3WGZ1Z0dsZnBtWm5XbXRkelZ6QjVIal9uZWQ0NnRnN2JGUW1kaGk5TTZjb2pTaHdIaHhNZ250enRwZExmZ3NxQ2xtZldrMnBYb2h6N24yWGJS?oc=5",
+   "date": "Sat, 19 Dec 2026 23:50:01 GMT",
+   "vu_le": "2026-12-20T16:00:53.063884+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027 - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOFlZdUltdHMxNGJfOW56dl9tYThSRFdvclluNC12VHd6ZGE3aS14OGJBa2tQNWFreHJUV1F2ajBuS3psNFhWaUFfelBpYXNXc3JvWmQ2ME9OQnRZQXpKSHlCaFlHSzRXeGJmbThaUFdaLWxmU0JtbXVva2U4MTZOWEhkWDJaRVUwZ296T0V1Nk1ZNTI4dG9SNFA2WWU4TVlTTlB3RWtnMktBZFM3SjJLWEo5RElxYnFkLTNLNEk3T3BmdjdZMkdOQWF5UWQ?oc=5",
+   "date": "Sun, 20 Dec 2026 13:08:00 GMT",
+   "vu_le": "2026-12-20T16:00:53.063884+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Faces Two Major Options Expiries Over Christmas. Could Volatility Return? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWkZ0Tk9JOG5qRVNURnZVb3NZWjJLTm9aUEZpMUV2aXBHdTZjeU5vUndNU0VQTk5aNTZPWjlweHJfWng3UUxCTHpZLUo3U0YxRHF0UjZPcDA5YjFXelg2NzBFQXk3RjlhNzZMcV9oVmZzb3RqUnBTblhiQi1BTmI4MnJkMWg2czJtb3dxMWx5RTdVd0hvc2k1bVZiU2dqaEFiYkNhRzZXTV9PWlFQYm1XY185d293N1AyWV81WjJZSl96ZUhfb09UVERrUFNqWkVzbk9HVg?oc=5",
+   "date": "Sun, 20 Dec 2026 15:48:00 GMT",
+   "vu_le": "2026-12-20T16:00:53.063884+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Amazon and Google Now Own About $575 Billion of Anthropic Stock - 24/7 Wall St.",
@@ -6517,59 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjFtcUlNdkhpNHU5U0tfMEFqcFI3NXBqWVJEUExGemwzNnc1M2o4R2dHa1BTWGtDRUd4YzhzMVQzcW5RQmhkQy14VUxXVHlCUk1pMUstV2l6LS1oV00yc0dkakp0OXVVWHRYMjJKSlFtUHhqejlldW81RmJoMUFyWlhSd21aV1h2dFdYVzd3SER4V0E5RFRXc2JtcE9lMDVzN2I4R1poR25jbHlxa0xr?oc=5",
    "date": "Sun, 20 Dec 2026 02:08:46 GMT",
    "vu_le": "2026-12-20T02:10:39.991814+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 19, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSTQxLW1CQlBYY3lvWGduUnh6OV8yYXQ4d2dqTlduX21RWEh4dC0tYmYyRzNjbV9fc0lPQWozWnRiRTduX0k0T0cyVk5KQThPbTJsR2lOS04wVkhwQWtWeWMtSE9XZjI0b2w1ZVhpUllHOWlubzNCYkJMaDE3dU50ZzhtNFRSMGdra0huaWEyaUNDNlE2enM0TndOV1daZHBQTEpBT0Uwa2JTUkpXNDhuMDFQb1RhUQ?oc=5",
-   "date": "Sun, 20 Dec 2026 02:06:51 GMT",
-   "vu_le": "2026-12-20T02:10:39.991814+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSF9vTWRJSWRXVFRHZFlQRXUtbXY3dFRBNVFrMjFPOVIza09fNmxpVFp4WUE1YXNpYVY1UVRNNnNnajNrUGhEcm9iLWZoUzNyd1cxSllYa3RoMlB6ZFU5dzlqSG94TEZLeVY1MDB4bzROSndXWnNoMzFPcVdQU09ZejBEbEZ4SE5wV0xwU2FjMDJVYjVJU01XeUlkbFdNX0RLQVJiNjc2VFdfRFBxN20w?oc=5",
-   "date": "Sun, 20 Dec 2026 02:04:45 GMT",
-   "vu_le": "2026-12-20T02:10:39.991814+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Selon des sources, la brésilienne Raízen va mandater Moelis et Citigroup pour piloter la cession de son activité de distribution de carburants - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWGUxMGttY0xDMnVpSFdXV05TV1RTYWRWSkh0NEQyX0VEb3Q0TTZ4ZFFaZWhZdEJKdXY2akhXc0prN0pON0xiZUUzNEd3THNrd3F6Uld0RFk4b2VQZF8walp2SnZWWEh2WUJiU09LUjdORlJFS1J6dVNrMHRGaVVFWnFXcW9yMm1CdnlDaXFncUZFRkRqMkxvaGpWeXUwZ1ZRdHBxRW5nVG8wN3RuQWRjaThzU1VXOWZUVDdRX3FaVHA0RXBxYnhMUW1NR2NIN09KVURtZmc0LXhJQzU5emo0dDBtVHU5NHZSZjZJYkFvYw?oc=5",
-   "date": "Sat, 19 Dec 2026 20:18:14 GMT",
-   "vu_le": "2026-12-20T02:00:40.209088+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wall Street’s China stock bets go awry after 20% market rout - The Edge Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVjhuVlRqUlhSRVdzdTg4T2ZWenBoX2kwRldBb3NER2MycFB3bkpYckVlSlM2dTZMa01uTzB4eVpleHhpbWo5UzVIRHF4VDVLR2oxQTRoZGkzaEFzUmY3Zk8tUnN4d0lxdmhEdm9TM0VsU01GRnNyZWc3VXR2S2JvUmkzRExtV3VrMjFCZXFqbnJJeFcwOEhpYkVDWTMzQjZpZHJ0Wg?oc=5",
-   "date": "Sun, 20 Dec 2026 01:51:14 GMT",
-   "vu_le": "2026-12-20T02:00:40.209088+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "A $26 million shell changed hands in one 8-K, and every box on the cover page is ticked - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2tHWFJYVHkzMnlhLXBkdzNUOFYtRGp2S0ZfLUFsXzFZU2tmM1JyMlQtM2RLNEFTY0J0Z0YySzEtWHFWYU1VNHgyd05LT0tBOFkzaWtQRVJUb29waURGdlNSNXBDQlNyaVk5cmpHS3dzSjlIU0hmWUtpSk5MT194MTFUeDFJODhXQnpDUHZJeTF3RmNvd19mSTFVSVFRSHplWk1rT3VYRQ?oc=5",
-   "date": "Sat, 19 Dec 2026 15:34:04 GMT",
-   "vu_le": "2026-12-20T02:00:40.209088+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Top Tokenized ETFs by Market Cap - Coingecko",
-   "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
-   "date": "Sat, 19 Dec 2026 13:02:36 GMT",
-   "vu_le": "2026-12-20T02:00:40.209088+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’ - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWUlKTUdjdVNuY0JDcjhyVjB2U3JqZm1CekN3NlJJcXNmcHFBZFF5OXExWTJKZS1ybklPZWlheEdkbjEyR1dqd0NEelA2dXZBODZ1bnRESkdhLWhIclRYQU9HR09YbmRZRjcyWVdMajdrZVd4M1V4SVhtY0E4ZUlyNmgtalZDb0lFM2hPZWI4TnYzWlZ4ZFcxVA?oc=5",
-   "date": "Sun, 20 Dec 2026 00:30:00 GMT",
-   "vu_le": "2026-12-20T02:00:40.209088+00:00"
   }
  ],
  "erreurs": [
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
  ]
 }
