@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T04:50:48.647313+00:00",
+ "mis_a_jour": "2026-12-20T05:00:38.576767+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43544.37,
+   "prix": 43456.23,
    "devise": "EUR",
-   "jour_pct": -1.33,
-   "mois_pct": -22.92,
-   "volume": 26.51832297,
+   "jour_pct": -1.53,
+   "mois_pct": -23.08,
+   "volume": 27.30006838,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "A federal AI department that pre-approves every model would be dystopian, and a winner-take-all superintelligence monopoly would warrant government action, says David Sacks - Dealroom",
+   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWFpUX0tiMXNvaFpFdjBLcTZUZGxHUElfV0dER3lqRjgtN2NJemoxay1zQTBQVVRnY1NhUWpPMlk3dFlpbV9Fcnpqb1o2RXVLbldxWkoyazBpX3otRFBsSlQ3RmNRdUt4ZXoyMFBkS0pidlpuTDFtUk14NlQwbDRKQnBPR1dpNG5La1dBXzVLaFU5WFIza1prOVFmRUxfUURHTXV0YWMtcmhwckt1NWloZ0hPNVQ2SGZ5N1pLOGlRRDhadGhoUW4tb1dmaF9kY1BfNXVIMFNwQ3FpOG1PLWVsRHZXalEydTM2ODNiX2VQazdMV3lOSU5tZjFrMTdhMk9lbGtPT3JLekgzZk1Na0l1VlpqM0RxdUplZXRGYVNuV2poS1dJaEtFMmMxNy0?oc=5",
+   "date": "Sun, 20 Dec 2026 04:12:41 GMT",
+   "vu_le": "2026-12-20T05:00:38.576767+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Market Today: Micron shares crash 6% post Q1 results but Wall St rally extends to 3rd day: How Nvidia, AMD performed? - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQdIBjwJBVV95cUxQZFBXTl9oUllsVXNWeUJLZnhMLVkyanJ1QzFYWGUycHhRbGp6dFhmb24yZ2xvbXdjMFpqWG1naWtGanBlWFlOdmhQbnR5alpIa0l4TERJcDhFYmVkd0JFa0pyQWgxMXlqdDg2WlVjZUNHWmVTdWhnZ2xtU2lPMXp4QXIyVGpfYWg5RUlHd0N2Y2xZNFJTdnV3bFEyR3I2anFmdjBNc0tTeWZnZ2JhMmx4dklsMndqUDVTTGYzSUtYbGxzcS1VbHQ2TUEwSzNzbFFNWTFjaklFb3pUVDU3N1pISTdWbE1zNDhjbHZUTHdNSC1fQzEybHNnSmxVdzJzRURmV2gxbzB1YmgwbDNWQTJZ?oc=5",
+   "date": "Sat, 19 Dec 2026 09:14:39 GMT",
+   "vu_le": "2026-12-20T05:00:38.576767+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Ballet’s Nutcracker makes the case for artistic innovation - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWpia1ZQbjNNX2V1VlRzQy00bFRKQW5pcFJJQWN0SWIzdkdKRUJYMHVlR2NnUUIwaDhwMDI0N1o1WW9jX0lRUldtS213bVpMUXJ0TE5GQ0RVUnNsakk0a2E5cTBEWjZsTFRFWUd2RVVkdVowVUhZbmxwRFNRREFwSzZjV2xGVHd0VGpmemFidkE5WGlLOG1VVWZNOUp1dlJCRlJSalgxQWVJcG5VbElwdE9n0gGyAUFVX3lxTE41amJrVlBuM01fZXVWVHNDLTRsVEpBbmlwUklBY3RJYjN2R0pFQlgwdWVHY2dRQjBoOHAwMjQ3WjVZb2NfSVFSV21LbXdtWkxRcnRMTkZDRFVSc2xqSTRrYTlxMERaNmxMVEVZR3ZFVWR1WjBVSFlubHBEU1FEQXBLNmNXbEZUd3RUamZ6YWJ2QTlYaUs4bVVVZk05SnV2UkJGUlJqWDFBZUlwblVsSXB0T2c?oc=5",
+   "date": "Sun, 20 Dec 2026 03:30:05 GMT",
+   "vu_le": "2026-12-20T05:00:38.576767+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Nvidia Stock Price Forecast: Seven-Day Drop Ahead of Earnings, Can $200 Support Hold? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOenhfM1gwc2toSmhETE9vbHZUMVpUQnZnVWxzTDl5SWdDSm1IalRVSF9OZmJ6eXZuRThyU0VVYXNwZVg5NUxiUnNuX09qUlZ6cVBBTUdtWlZ6cjN5cEtNQUQ0MW1EQ2lIU1BPVDNfVmtlUkZJckhFbmFhdk9kc3NxcGtRMGtpdDQzbkQwUWlyYThjbkVjOU5yU0tOSEotNTA4V2dfNTJzaGx1NnpBTmR6Z1hn?oc=5",
+   "date": "Sat, 19 Dec 2026 16:34:29 GMT",
+   "vu_le": "2026-12-20T05:00:38.576767+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Arm Q1 FY2027 Earnings: Record Revenue and a Guidance Beat, but the Stock Sold Off - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc0VHdW9ZVVg1MmFPaWlyX1lxdUpCN2VuZlVwUzJldE5HNHUwVXU1QjB5UU50cVJTSFl5MTJqYWhxWVRmQklVcWE4US1IZFdfMVhqNGpFN2w5MFU5cFMyVzBYdVdjTUpTRXBMRURPT3UxSHRuQnlOWjNWNWNOMVd0MGNaby1Cdzhzd1ZKSnZkQjBJRF9wVW5QejdEZE1VNkRkTTU0QTk1Q2xicnZLR2NjRHY3SUhNeWRaSW9r?oc=5",
+   "date": "Sat, 19 Dec 2026 13:15:22 GMT",
+   "vu_le": "2026-12-20T05:00:38.576767+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 20, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa2ZISUlNR1VrUllQRXVtLW9fYkQ3RFVmUU9uMnV0VDAxOUxTaWpVOURLLUMzclljR2s4MEF5LXhVckZSbEphYUE0WXBJdjhiblhzclZ0VWxvcGw3eGVIVWdyemRobElNRWZvQTRRWFRpaEstcE5PMUI1RWN4NTdfNnlpdlV4NnRJNXlmODUydU1reXZmbzk5eE9yR2E3ejdpVmtWb3FWUlYzUWs1M1Nv?oc=5",
+   "date": "Sun, 20 Dec 2026 04:02:59 GMT",
+   "vu_le": "2026-12-20T05:00:38.576767+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Alphabet stock to rally 82% in 2027? How Google's AI chips can unlock new revenue stream beyond Search, Cloud and Gemini - Livemint",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM3VwZzZBcEFwVlNZZnROVWZlMFU5R2NQYzhyejhwU21IN1ZCaTRQYmFTaHVfa29xUUVZNUcyUzdMcUJkV0kweTZrRGd3dWNwbk9KMFdmeW5Ib3kxRDk4cWg5bE90NU42NGMwV2lnTVVodUdnR280Q2VNVmlhYWs4cG9jNHY5Q0lvUVNRWUNZSlV2QVBoZjZzcHI0ODJhWWJLdG5sVERZOA?oc=5",
    "date": "Fri, 18 Dec 2026 22:29:15 GMT",
    "vu_le": "2026-12-19T16:20:37.775383+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Amprius Technologies Stock Opens Fremont Battery Line And Locks In US Defense Supply - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMW1URzdUYUJ6VTVyV0NkRzE3cHJWbjZyMzVNZ0pudlk1R2VrcVhIa25BX1ZzTVJLM01ZUF92WmFxZXRQaEl2TDNsdHpzVEwzVjRKNGVmMC1mb0RoU21qdDRpLUpNNWlDR3hEdnlBTkVjSXBUU3kwcmpHSGR3VjlELWgwNlEwQTZRVThoOUE2U1J4c21qWkJ5RmIxNk1wWmRETHBXdHlHM2R5LUs0V0RZOHN6UDdLYWNIODMxR0tYUnNWQzU5SldObzZpdm1zNkpSQm5pcnBhbjh4d9IB3wFBVV95cUxORjE3UzJ6TGlVOENtd2Rnd0dWcVNWUENOY1dBdjdXeTluVFpsQnhRWWQzNUxKLVdDT3VIZ19FeTZVaHlnd0VGQUQwVm82bFpzVGdWcnoxMjc5aVUzNnNXR0dPQmFSd1FXYlNBYUpEOEMyempRZ3BaZlVCSmxNSFVER1lLYkVyeERRUnFzVWxla3ZuUVctNkFYS1JjNl9Uc2l0SC1yWEVQOGlJd0w3LWpWZUg5Y1JHUG1SWGdfbWZaejF5dFRSMUNtZGx0Vi02RklkU3JiUFJLZVczcmEyS0N3?oc=5",
-   "date": "Sat, 19 Dec 2026 13:10:28 GMT",
-   "vu_le": "2026-12-19T16:20:37.775383+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed de New York, par la voix de John Williams, juge que les taux doivent monter « un peu plus », tandis que la hausse des actions se poursuit - CEO Economy",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZkQ4akpCdWVmMnRBVnJlYUpVVE1XOWtJV3VZV3BhZlVKem1nejNZUkRWTGY1cUJPSmpyWEx4Z3JOUzRVWjd4OHhiRFIyVXYwWW5MQ2JzR1NwZzV6WVRsZlhzc2N3LUIxMXNRM1lIeWxONzBIMlJJMEZnRm1UTXdMbWF6eHQ2UGg3LV9feVlKTFZSSThTbE4zUG5mX0pGYUcxa19vdGkwQQ?oc=5",
-   "date": "Fri, 18 Dec 2026 20:24:55 GMT",
-   "vu_le": "2026-12-19T16:10:39.370512+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Exclusive | Jensen Huang’s Chinese 'spy' lover back to business in Shanghai, where she’s become a minor celeb - New York Post",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYk5PcGJQbXpTYUQ1V3EwdVRmVnpEblJQQnRGbnVlRGlFTVFqTk9hZlBxbHowRWZXMU1mM2FMdGhTU21hSUNrRlA1eXp4SFJ5RFFTaEVvR0NTalZwTHZHcXJsX1BaNFNhUDBlcUdEd21TM0tzV215bmVGLWhsdkxNNE5tRTdXNG5tRC1DVXRuR0pxU2picDBCYWZUbDNVaGVhSFBhV2tFdHM1RU94aVdxOHBnRzczWm9sVWdwbW9ETG9udXFNUENj?oc=5",
-   "date": "Fri, 18 Dec 2026 22:17:00 GMT",
-   "vu_le": "2026-12-19T16:10:39.370512+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Palantir Billionaire Peter Thiel Has 62% of His Portfolio Split Between a Mega-Cap AI Stock and an AI Index Fund - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGFoSFdLSXF5N3B1MDNadFhRWXhmVWRYYU9IckdXV1c4c3FBSDFaTGRIem9UeUt4QWg5RTZyOHlWYmJGbEZzbHMtTzdRTndnRWlUQXI2a0VDX3ZkVzZjNmhPQnl6V0Q0WTdnMDRRdEVoc0tCOFhOWHV5ckw3XzV0X3JUSURjNlJqcklFSmtkVEVoQWpERDJJb2RlVHFqRnVD?oc=5",
-   "date": "Sat, 19 Dec 2026 09:57:01 GMT",
-   "vu_le": "2026-12-19T16:10:39.370512+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "What's Going On With Cintas Stock Friday? - Cintas (NASDAQ:CTAS) - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN0o0blNoaWxyb0lWbWRIYTFzT2EtOWVQSHFxSlh1Z2VaT2ptZXFtZUpiZUF2QWVXYjhVVWlBUEM3Y3BMQVlJQVkzLUhSdkNVLW05ZzhVT0E0eHU4V2xiWWZtZHVFZE94dnlyQkI1eU8wZ1h1WE1PNjFodW5IN0pOdV9USDUzamVXeExQRTdMZWZGR1B1cTNadzFBNXFjdmg4WHdydUc0RmFtTC1VRFJoT0t2ZUZYU0VJSDFSeC1vbTNlMzQyVFJ5cXVfd3llVU45alp5d1dRNWI?oc=5",
-   "date": "Fri, 18 Dec 2026 18:33:46 GMT",
-   "vu_le": "2026-12-19T16:10:39.370512+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Why Micron Stock Is Down Today - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNXV0QUxpc2VSYS12RmdTZWRhWjFmZU00eHlSYzJ6Rm1wMDhVNlNxREFpYk5LVzltY1hidWNaZ0FFSFpVSWN1ZmRXMkJ0UHZQVWhEeHMwajZjWGpzTnQ3RlVRblJoNGZhT1NuV0dyRjRKYndGSVd4Wlo0S0RhOW1EcWhyRFhoUnc5bzl3X0dXOWM4M1p5SGRfTjRWQk4ybWhHaGlycmJuV1hmUHk3dVRpTnNjOA?oc=5",
-   "date": "Fri, 18 Dec 2026 18:21:20 GMT",
-   "vu_le": "2026-12-19T16:10:39.370512+00:00"
   }
  ],
  "erreurs": []
