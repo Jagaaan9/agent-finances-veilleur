@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T18:30:40.756435+00:00",
+ "mis_a_jour": "2026-12-20T18:40:53.301295+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43823.92,
+   "prix": 43816.17,
    "devise": "EUR",
-   "jour_pct": -0.7,
-   "mois_pct": -22.42,
-   "volume": 108.04521488,
+   "jour_pct": -0.71,
+   "mois_pct": -22.44,
+   "volume": 108.07821669,
    "volume_relatif": 0.51,
    "capitalisation": null,
    "per": null,
@@ -3769,6 +3769,13 @@
  "actualites": [
   {
    "sujet": "Crypto",
+   "titre": "BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNRV0RQdy1BcDZKRERjSHgxdkloR2pmT01QejhqRjJ3RGs1M2pFeGExT1lIeVJSUGFvQTIxZ1pzOFlvdV9xRldvT1ZyUmVXTm1kSDNJWXRJTUpiX0lDQldEZUlIMy1hS3pjYzRMZEphdkI4YTdCZFdFSnRIS3RDVGNSOFFyMjE5V3dKMUFzWVZNUUJnblpyS0lXRDFrWWJOZmZhelhB?oc=5",
+   "date": "Sun, 20 Dec 2026 18:26:00 GMT",
+   "vu_le": "2026-12-20T18:40:53.301295+00:00"
+  },
+  {
+   "sujet": "Crypto",
    "titre": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZVA3cFA2cFVqMWlobUNqbElpeUFGRmRWN1BLLWRNWmlkS3E3Q09LeW9pd0NtM2R6WHFMSElCaktWemcwbGlBZ1p6TkNFVXJCZ29NMmdzdHlsS21iemtQSUxyVU5GS2x6QXJmZklGVF9HMlhYNGFKS3pZZ1V4NHRRUHVHYVF0MTNOdnRiSFdJVi0xN1BJNktwZXY1ekdZcGc5ZWV6aktma285LTBfbzVsdVN5MWRJdW5hLV9YY3JPYmZpSzVHbERiX1p0ODBxZzRpcG1UWEZlZVdNMTZsQUlabkxuY01ScjdweFE?oc=5",
    "date": "Sun, 20 Dec 2026 18:23:00 GMT",
@@ -6559,14 +6566,12 @@
    "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ1pvUjdfLWotdGFUODh6U2dDSW5yLTRWT0VMckNPX2tKVmlIQno0QVI4UWVvZkxmNXpiVzhMenU1ZVg3d0RkMnR2RXp4ZEgyUGRqVExmQm9yLUo2OUc2R185a0VrTW8wbDFoTzd1YldBcHFMQWlLUXh3TFJYN191eUxkcmtsbjNRRmVZZ2xkNWZmNVVnWDlmVUp1ckpjcmhXS2h4Y0lRX0xYQzRqMXJkZmpCSmFFUFhiejl4Zml6eGtXUDNacVZ5SXZad2IxTm8yNEFlNlBtb1hkWEc5SFN2bm9QT3pzRkhmM3VBVmR1UnVmUlV1U3Q0MzB3cE1nVndiQ1NkWThTMTExQdIBjwJBVV95cUxQZFBXTl9oUllsVXNWeUJLZnhMLVkyanJ1QzFYWGUycHhRbGp6dFhmb24yZ2xvbXdjMFpqWG1naWtGanBlWFlOdmhQbnR5alpIa0l4TERJcDhFYmVkd0JFa0pyQWgxMXlqdDg2WlVjZUNHWmVTdWhnZ2xtU2lPMXp4QXIyVGpfYWg5RUlHd0N2Y2xZNFJTdnV3bFEyR3I2anFmdjBNc0tTeWZnZ2JhMmx4dklsMndqUDVTTGYzSUtYbGxzcS1VbHQ2TUEwSzNzbFFNWTFjaklFb3pUVDU3N1pISTdWbE1zNDhjbHZUTHdNSC1fQzEybHNnSmxVdzJzRURmV2gxbzB1YmgwbDNWQTJZ?oc=5",
    "date": "Sat, 19 Dec 2026 09:14:39 GMT",
    "vu_le": "2026-12-20T05:00:38.576767+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Ballet’s Nutcracker makes the case for artistic innovation - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONWpia1ZQbjNNX2V1VlRzQy00bFRKQW5pcFJJQWN0SWIzdkdKRUJYMHVlR2NnUUIwaDhwMDI0N1o1WW9jX0lRUldtS213bVpMUXJ0TE5GQ0RVUnNsakk0a2E5cTBEWjZsTFRFWUd2RVVkdVowVUhZbmxwRFNRREFwSzZjV2xGVHd0VGpmemFidkE5WGlLOG1VVWZNOUp1dlJCRlJSalgxQWVJcG5VbElwdE9n0gGyAUFVX3lxTE41amJrVlBuM01fZXVWVHNDLTRsVEpBbmlwUklBY3RJYjN2R0pFQlgwdWVHY2dRQjBoOHAwMjQ3WjVZb2NfSVFSV21LbXdtWkxRcnRMTkZDRFVSc2xqSTRrYTlxMERaNmxMVEVZR3ZFVWR1WjBVSFlubHBEU1FEQXBLNmNXbEZUd3RUamZ6YWJ2QTlYaUs4bVVVZk05SnV2UkJGUlJqWDFBZUlwblVsSXB0T2c?oc=5",
-   "date": "Sun, 20 Dec 2026 03:30:05 GMT",
-   "vu_le": "2026-12-20T05:00:38.576767+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }

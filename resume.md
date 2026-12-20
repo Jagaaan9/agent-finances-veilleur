@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43823.92 EUR, jour -0.7 %, mois -22.42 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43816.17 EUR, jour -0.71 %, mois -22.44 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,7 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points - Yahoo Finance
 - [Crypto] XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - 24/7 Wall St.
 - [Anthropic (FR)] 63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon - TIKR.com
 - [Anthropic (FR)] Goldman Sachs Is Down 10% in 2026 Despite Leading the IPO Boom. January 19 Has to Show the Fees - TIKR.com
@@ -461,5 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] AI Is Now Raising Car Prices: Stellantis Plans U.S. Hikes in January - 24/7 Wall St.
 - [Résultats d'entreprises] Palantir Calls Q2 "Otherworldly" and Raises Guidance — Will Jackson Hole Derail the AI Sovereignty Momentum? - TradingKey
 - [Résultats d'entreprises] Qualcomm Falls 7% After Q4 EPS Guidance Misses by 12% — Automotive Hit a Record $1.6B - TradingKey
-- [Pays émergents] iShares MSCI Emerging Markets Asia ETF (NASDAQ: EEMA) Stock Price, News & Analysis - Kalkine
-- [Pays émerge
+- [Pays émergents] iShares MSCI
