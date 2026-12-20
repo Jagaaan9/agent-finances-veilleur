@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T00:00:39.555470+00:00",
+ "mis_a_jour": "2026-12-20T00:10:49.865328+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44108.89,
+   "prix": 43973.44,
    "devise": "EUR",
-   "jour_pct": -0.05,
-   "mois_pct": -21.92,
-   "volume": 0.0067,
-   "volume_relatif": 0.0,
+   "jour_pct": -0.36,
+   "mois_pct": -22.16,
+   "volume": 1.16984897,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic at $74: Mahncke and O'Malley See a $30-to-$122 Valuation Gap and Won't Buy - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qbTZSOENsMVMyREhLMXp4ZEIwbTdvR3RDNzdRWHd1dkl5TnIyclNOQ21QU09xT2pVb2FBTmhHdmhNTXJnTkFWRkFhOUxrejdCQ18waEpGZFRLYzg?oc=5",
+   "date": "Sat, 19 Dec 2026 23:00:39 GMT",
+   "vu_le": "2026-12-20T00:10:49.865328+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "The Week in Markets — Nasdaq gains 5.5% as Brent crude tops $90 - Antigua News",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3Q0RVNlSzJGWmdCU29fZll4MUNUQVI4dEpieDgxMktic2xyOEJjTVhkdkdxNklQUGd5cXVLQjFtT1lObDlqV2tBMkQzQUt6bm0zODVwa2ZCdWpoanZidUJSWGVoc2dqNm04TTF2bmxZajE2a01KV09kTV9odFRMZ0dpVEJ2UGhXZTRRbmRIRndHbUFyRkRsMVR3?oc=5",
+   "date": "Sat, 19 Dec 2026 13:42:20 GMT",
+   "vu_le": "2026-12-20T00:10:49.865328+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Strategists Adjust Forecasts Amid 2026 Market Swings - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUbXItRlYxa2pRak91SzhtTUVVMWZETEFQcjVwclJBTVBxU0lkenZaT3ZyaWpNaXpMV1F6a3dQdFF2NUJOcHNJUFA0a0NWSjMxQ05iM2M4QlRKSXZBcGdOMkRQS09NWmsySjhoNg?oc=5",
+   "date": "Sat, 19 Dec 2026 01:59:22 GMT",
+   "vu_le": "2026-12-20T00:10:49.865328+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Sujets brûlants de la semaine passée : le G20 recherche un consensus ; la BCE relève ses taux d’intérêt. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeFIxU1BZTHhGRmNjbXdnWHFMSGdDQ3RScXFadkQ3bmZYOS1UcFpvUlVZUTJnV01DNFVsRE90TjJPUEdhU05pV216VnJtM3o1ZEU3alc4RENEWnJIQU4tTG5GdTM3MDZUUjBhT01FV1Rqc3RkVGNrNkhWeW50WmE2VEQ4MlNKbjNk?oc=5",
+   "date": "Sat, 19 Dec 2026 23:16:20 GMT",
+   "vu_le": "2026-12-20T00:10:49.865328+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "3 Jewellery stocks behind Titan & Kalyan. One doubled H1 sales yet trades at 8.9x earnings - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTkY2cEVaR2JXLUk1aG84S1ItSkx1bmQzUTJfM09JOW1tbmwxSThUQVVyR1BqblJ0cWl2SHJYbkxCQldKbHFsOWJBUXFlQUUzUmxIVFZaQ0hOQ3dyNkFUN2FPTkNSRnVlUFV5NDZfM1IyS2hObEJCUkpsUGZxRk9yWXlnekplMlppUUlvOFZsTDlpeFpFUURyV0phRlNRNzZGRXpNVjRjeUtyQlFOVm5uVFFvWldDaWtOUWpWWlRqM3NkWmpsWjN0SEVQLXpiTTBPRlRSbnpHcmxVbThHMzAwMzJ6RWlQWXBHSEHSAfABQVVfeXFMTWREREc3VTJLTUUxM2ltdm5tX0F1enY3eFRGMkNTajd6NUJOLWdnejR5Q3NvbEJKQ3ZtNE9GUFdhZVZSNFdUWjA5R1pQczNiYWlpQXZrNnJyU0V0YlprY0dLR01MY1VIZEE5ZU5CYWR3SlllQVNUeVdRTkkzcUVVR0pONEdodkQ5RlRVd1NFTnktMXowUlQtaXd3bzluWG9uMzR1WldSNmI2UXFFS2dzQlA2WWdBdVdZYXlwc0hyN0dVOWdYZzdfX0lpRDgyNzFXcDR6RE5PUEd6TmdHWDlxU2VUQ19Fd1Y3Y191RHkxY2pn?oc=5",
+   "date": "Sat, 19 Dec 2026 23:45:00 GMT",
+   "vu_le": "2026-12-20T00:10:49.865328+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Xinhua Commentary: In walling off competition, Washington walls off its own manufacturing future - https://www.indiagazette.com/",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEJ3VHg1ZXdZZHFyRE9ZNU0tY1BLd2FIWGlMOEt1SHlhcmo2clpHdFBoQjVEcXp2dW9QVmZyejUxbzh6a3NPTUx2d2RjV1UyVG9lRGVBZGhQT3l6T1RyQTRZbmtQV0s4ai1qVzBueG9XZDZKejBWS3BFUlRyWnRtdjBFYXBXN0FSY0twcUdmaVItTnZvMEQ2dV9PbUoxUTNscWJDeE1JcFlrcjA1MmRoOEo1WG85T0xoaEl5VDdncmhPUEVPWm1fcXVnZkcxdkFLN0l1UQ?oc=5",
+   "date": "Sat, 19 Dec 2026 02:42:00 GMT",
+   "vu_le": "2026-12-20T00:10:49.865328+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 19, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkNLT0F6WDU0VUh5THB4RjNlWXQwNGE0YzhPaF9FVloxWVJJZE91TmdLTTJUTFR2aWV2TTBTM1FpLTBUcGhBVEdyb3QxNTJ5ZGpyZHh5ZExmd29hMGZ5dFljbDJaN2Q2UTk0TXVMdmZ6eGFvQ3QybWgySk1EVUZyZXgydmhLSkItYkdyd01ydlRXcDl2ZktYRC1WVFFCUURKbFhzTGU3S0JpaGcyQWc?oc=5",
+   "date": "Sun, 20 Dec 2026 00:06:41 GMT",
+   "vu_le": "2026-12-20T00:10:49.865328+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 19, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeW9sbWM2NWR3R3ZtYVgxRWZwamI4dVQ1Q1E3ZFJMTklrUDVwRUZkTEZRdDBIUFlYc2xHdlUwMnBISjQxdVpnbjF5M0F3MUVQZWE5WUVWYlNEci1EdDRWd3dTbEJRNl94Z0lTYVotLVB2Ty1DZVpDOGpNY2o2ZkxEYjFTR1EzUXFjYzhjek10Ym9vV051UUQ0RkVTd0ZfcnI4NGg3UXh4a1JLT0d0NUs0WTJqRHQ?oc=5",
+   "date": "Sun, 20 Dec 2026 00:04:34 GMT",
+   "vu_le": "2026-12-20T00:10:49.865328+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "S&P 500 Faces Valuation Risks as Investors Eye Year End Rally - BeritaJejaring.co.id",
@@ -6510,63 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQclQwcmQ2NUdOalZ6aktxNWdFeERLMkFRanFBWHFrR1lXbVhKdU1ZQmVKUXFhOG5XYVNMVGJha3p2MFlYMzhINEpkdmdHclBuT3o3U3AzcktZZGd5M2MwOGlqV19nTDMxXzJoMENIOGtmV3ZpS3VLb21DT2oyRXBjRjYzcHh1aDNRejdCVU5fc1gyUmZsTGlXdTdVR3FpSGE1WjU3YVJIVkx6QjBBS21qQVBHZTY?oc=5",
    "date": "Fri, 18 Dec 2026 19:25:00 GMT",
    "vu_le": "2026-12-19T13:00:39.956534+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "AUB to sell Tysers Live to Jencap for up to £74m - Insurance Business",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaU5BQ3c5VWg3RWVxWGJVeWVfTTNJUnl6NkNYdnBndTE3QUF3cE5yM19wbTFpdXdkUE51Tmt3RFdYN085Rk81RllkWU9Xa1Bma3FuOUZ4aVFYeDNndzA2N0M4OVRLWDFoblowVWlXNHQxd01yY2NjNXhsVkZud050MGpqbl9ueU9nNUQzZm1zT0ZwWTRmclZkUUVUMlNWT0RCblNoSWl3VWoyMEJGT0ZNZHlfLWh2cGRWYmlaZjhOa2VScVU?oc=5",
-   "date": "Fri, 18 Dec 2026 15:23:20 GMT",
-   "vu_le": "2026-12-19T13:00:39.956534+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "PIEVERSE Moves -14.08% Against Bitcoin's Daily Direction in CMC Data - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjRUxuOUdHWm1yMlNZLWx1YWJib2xpQmROeXhXUmdUbnlGR0pwbmVrLTlnSnVWcllGS1g1Zy1QclVMVjhCVU1aT3E5Z016OG4za3ZvbE1zal9lUjhUN25JNzFscFR6bHpQaDJHSjB6aDM?oc=5",
-   "date": "Sat, 19 Dec 2026 12:03:00 GMT",
-   "vu_le": "2026-12-19T13:00:39.956534+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "SUPER HI INTERNATIONAL HOLDING LTD. American Depositary Shares (HDL) Stock Price and Data - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JbkgwdnM3VkF5T3Y5cDFoQVZDLWdtTlA0Y2ZkSTZrckVzMmJidXhMMF80S2NzR0dRYXdGMHVNTURHczVNejlaUWZfTjZ2MTlMeENUdTFPQi1PLUtBbHpVS1FFMm8wb3c?oc=5",
-   "date": "Fri, 18 Dec 2026 21:15:01 GMT",
-   "vu_le": "2026-12-19T12:50:38.904471+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China turns to AI to fight fraud, deep fakes as scammers exploit same tech - Longbridge",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Ed3hKc3hSUzBMSGlwOUpyM2RWcDAxYk45VjJ4Ry1scUtsM25KVGUyMkpGelZrRHhCS3g3cnNrMkliLVFIVTVaZ3VONFp6MnRka3c?oc=5",
-   "date": "Fri, 18 Dec 2026 16:01:51 GMT",
-   "vu_le": "2026-12-19T12:50:38.904471+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts - CoinDesk",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5",
-   "date": "Sat, 19 Dec 2026 12:39:00 GMT",
-   "vu_le": "2026-12-19T12:50:38.904471+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
-   "date": "Sat, 19 Dec 2026 10:46:56 GMT",
-   "vu_le": "2026-12-19T12:40:39.493102+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Will Bitcoin Crash in 2027? What the Data Says. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5VHdqdUk0SW83ZUkyMlN6YWtTbDRpUEQ5a0FEakMxQmNQVWgzWmplTFdXTUxyY3V4aWVzZFJPdldTM2FXNXRocmNnV1pBNERGQ0xVLS12WllZdk9xTFdyV2Vhejdja0loYTNZSWZ2eHhYdzI3by1EdWx3?oc=5",
-   "date": "Sat, 19 Dec 2026 12:20:00 GMT",
-   "vu_le": "2026-12-19T12:40:39.493102+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "California AG says no settlement talks scheduled with Paramount Skydance - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTnU4amoyMUZNeDBOT2hXSDhMTTh2ajJTVmU3NXpvZTdreUFzVWlUSWdJNXZkRnFhdmdhby12blhVN3Znc3BNNTZ5blRXUzl0TjZTUS1VZWU2dnQ2TExTUTVPdDM1V2k3cDBjYlYzdDVla2FIeVY4UXd1Q0ZwX3RKcnZfRXdnODMzUmtBM2lUYmZhUWstZmVtUTFKcWpjckJfQmN3cmk5d2VDajRQ?oc=5",
-   "date": "Fri, 18 Dec 2026 23:50:18 GMT",
-   "vu_le": "2026-12-19T12:30:41.142339+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
+ ]
 }
