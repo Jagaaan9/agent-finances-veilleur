@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T12:30:40.132482+00:00",
+ "mis_a_jour": "2026-12-20T12:40:48.124042+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43652.98,
+   "prix": 43601.61,
    "devise": "EUR",
-   "jour_pct": -1.08,
-   "mois_pct": -22.73,
-   "volume": 48.55199207,
+   "jour_pct": -1.2,
+   "mois_pct": -22.82,
+   "volume": 48.79321749,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anna's Archive says it's shutting down after alleged copyright theft — so why don't the same rules apply to Anthropic and Meta? - TechRadar",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV1FRVFRwUkI2ZVJjUnJUaElZbnUtZ0J2aW5XR0c0Qi0yWFMybk4tWHpNQ1hGc25kaDF1NkxPemdxMDBKWFJ4aU9kR0xwUWtJcUhzSl9mejJZd0VuaDUyc2kzb3VTYnV0SThZUTM1WFRHYXRBN1R3YUtQVVhNVUY4RTBRUTdkUlBKYXZkRHVzNEtlcmxfNVVHa3lHYlpENmJHQVE2SVh1bkhuNlhmWDE2bmpSMkZfNUphOVpFaG1OeTdOci1QOXF4MUlHWkpRWExaSm0xamxtSDNfcUJwa0lKSXNMdjc3dw?oc=5",
+   "date": "Sat, 19 Dec 2026 16:00:00 GMT",
+   "vu_le": "2026-12-20T12:40:48.124042+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic dépasse les 2000 milliards de dollars en Bourse après un mois - 20 Minuten",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaURweXF1U09OX0U4WGpDX3piMWVtVWRRWUpIQjVOMTFRX29iN1Z1MGgxQzdTcmlDYmhxbERxWG9vbmV6VnVGWGxPWG5UNkp4Nk1zS25Pa0VhUFBNYTJQLVJEREZpZTl2c291b2JjYkx1bnNlSHNGdlVRY0tOUHhoOXpzdnBvR0Y2WjZ5cURPS2FtR0JjYVMxa0p5dWhCWHFSdjktdWNRNjI5R0Q0djR6R1lHcDNFVzBWODBIcGVqYjN4ZzIz?oc=5",
+   "date": "Sat, 19 Dec 2026 15:08:29 GMT",
+   "vu_le": "2026-12-20T12:40:48.124042+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Du nouveau pour le principal actionnaire d'EssilorLuxottica - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxONjJvVjNMYXdPdU1LZm9Tc21kYUQ3TGJqc1JPSWE5b3MyaTkwQ2g1a1NJam5mLW5MWThqTldabHFRblVKOHlvZ1JGTGxUYW02elNud2Q1c0Y0LXpnRkxIQWFvVDBXMV9OTmllaVdnbzdxZC0yLWlhZWJYb1hFSWpXQjE2MmY0YlpybFZHNHFlSHVrR21QUnB3Wjd5Q0dfemFPb2MyV3l0TnhmMDlNVkhZcGsyOUtCYUVwX0RocWxENEM3RnhlcmVWMHVDY2MwRkVIUW5ranBLTVNRTHl2NTh2cXNrTlJEeUZHa1JtNmM1bHFRbXB3djVrTGNHanMxVmx1WkwtMHRMbU5MZ3llZEJsQnRRdlVTLTJKNkJFX0V3d0RobGdpQ2p1UVFQY3RjZEJIRkJJSDQ1MXdoTWpsTVE?oc=5",
+   "date": "Sun, 20 Dec 2026 06:53:00 GMT",
+   "vu_le": "2026-12-20T12:40:48.124042+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "\"S'évader\" : en Iran, GTA VI offre un répit face à la guerre - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaVRmWDhjN294UlFYX0hlMzl0Y2Jzb1dIaTNhc3g3OXQ2OVhXTFRYNHo1VXRTNUlkU3V0b0Y1UnBLbndHMFFObU1NMjZHTjFwc0N5dGhyQVNQRU82Unp4Y1pQWTQ3aUs5cHlXbGxXNHIxYVJobTFhVE5kTWh4bXN3NkVCX1o2ZkxnSEdUamhKMFpDX2FDRGZjM3JQZndhRzBHSnJFMHJGcFpwRFo4ZDEwQk5kVU9fSzZEQTRzT1FxUk1MSDFDTWxXajBJTmJfV1U2eHhhbkpaMWVwMURMVll1RHI4M3c4MkRadF9tVnFkSWhTdl9KT0JXXzFn?oc=5",
+   "date": "Sun, 20 Dec 2026 06:53:00 GMT",
+   "vu_le": "2026-12-20T12:40:48.124042+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ING relève son objectif de cours sur Euronext - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVnNmM2hNU1Q3dENEVkVMM0h0eEJOSEtBeVFENXlQTGpVd2lxZkJ3bHdWZE9BVElNbmM3UWlyQ3Nva0s3MHV1M1JPQXMwQmk0RDhHeXJGQzFVTnFoNVNuWUpwMFY5V3AzeFJVT2ZWNVhETlI4c0hFNUYyY1lkZ0dDYXNhcmNJbVBSRi1PeXhvWElsVnBHSzEzNml3WktQMktMTmlwQkR0dG5wNHB2ckV0Tk9JNDhKelRJR2xySDVDQWN5a2EzWndIdXFMX0ozRjZIc2h6MTRoOWV1Z2hyRmFhUUpldWlMR25vdWVJV0cwbng?oc=5",
+   "date": "Sun, 20 Dec 2026 09:39:00 GMT",
+   "vu_le": "2026-12-20T12:40:48.124042+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Lockheed Martin Stock and 2 Defense Contractors with Long Term Revenue Visibility: LMT Jumps 3.18% - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ1FkQm9lMTNuRnBkTi1VTW5tdF9ER3NMWkhXa3VoYzZIS1FRQ1pDdHdmeG9od3BmS2t0alptZzlOWGFvbVM2S0J2cnB4Sm1nRTB6TjJ1Y2lxWFU0T3RpVHZ0TW5YSURuMllvSTJQR0RfRjRYMF96V0ZUUzk5bEU4cEp3clNmMlJrQkJ3QzJoclFmQUJuU2tlWFI2Z0NFQnVwa2prajBNbzVxVTdDYWpLTXBrc0RDUEJBa2FPdjF5WEhJRGgtcU5xQm93TzQ2WjBU?oc=5",
+   "date": "Sun, 20 Dec 2026 09:00:03 GMT",
+   "vu_le": "2026-12-20T12:40:48.124042+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30% - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLU9mSVhoRW1CR29tejMtNVJPUGl3UTVPaUlZX1d4SUZxdFBFSmRRcnFHc1pxdXBpYlpZYk1vLXp5ajhnbzVYZVhrRVRxMUxRN3JyXzVHYzhFZUg1bnlDbm1WM2ZoU2szY00wNjdkQVQ4WWl2ZnJsak9La3FjTG1iMjBtUDA1RDFSYUplZVJab3gwN3J4QUs1Q2czVVZRTVZDeDVsSXpLYi1IZw?oc=5",
+   "date": "Sun, 20 Dec 2026 10:16:14 GMT",
+   "vu_le": "2026-12-20T12:40:48.124042+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic franchit la barre des 2.000 milliards de dollars de capitalisation boursière - Yahoo Actualités",
@@ -6517,55 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUVF0NDVKeHVhRXpTUFV4aDZaaUZhcV9BcTNPZ3ljR2hITWxEaUIwWjdhRFhIaWpadmhsbjFDN1JfUEUzYW5qRWF4a052NFdoTVVaTV9nZmNqdlFrN25QX093Z2xrUXMxTEhQb3hXU0hiR29vdmk0cVNHd29telZ2cFY4NGlUUUhvaF96d2dKSVRMLXZGeWQ3QllIZTBFbHh5Z0Z3MjhDVzJpUmhsaHNXYmE5aGk2UQ?oc=5",
    "date": "Sat, 19 Dec 2026 14:03:14 GMT",
    "vu_le": "2026-12-19T23:20:40.373101+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Soaring Anthropic Closes in on SpaceX Just a Month After IPO - news.sbs.co.kr",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96YUFVejJORVdIU0lldmNGbXZja3JWSi1HX0NNRFJjUmduRGpDNVkydFphT0JsR1ZialE2dnBuRGlLSUt0TVRHZ2xwVlo0MGVaajd3dGdrOHl4WEd5eFBLTXc4UWZyRFVCVFhkc193?oc=5",
-   "date": "Sat, 19 Dec 2026 02:05:45 GMT",
-   "vu_le": "2026-12-19T23:10:38.305359+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic stock jumps 12.78%; RSI is overbought across three timeframes - The Cryptonomist",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNGthbTd4UlpnbzFqS1E3VF9nYkRqSE9rVXA5VlBTd1B3WEM1cUxzUnpLbFd1MlZPejNoeXk1T0hZbFJuR2dIQTl5bHhtOGZPYU9GZ2RHNFZ4bE80dkpMdmpOMnFlbXU1OVF3b0U2Y0Y4ck14ZVBVQUdoNkJWRy1LT05hd0pEdw?oc=5",
-   "date": "Sat, 19 Dec 2026 14:41:05 GMT",
-   "vu_le": "2026-12-19T23:10:38.305359+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin Stock And 2 Defense Contractors With Long Term Revenue Visibility - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbWY3WHJXOXJLX2pPN0dTcXZWOU9VWlVzWS02LVBHbHZwWWJSZlhkdkdqYUNvUU1kS0ZRTXJaQnhUS2VEZWtqc2hFTDFicFdJVHNsRGpvaWFESXdScjY2OGZJSDhXQ0dDQ18yTHdFNGRqU1RtV0ZzeEtZYV94STlGdjJTdlhtYmM?oc=5",
-   "date": "Sat, 19 Dec 2026 22:09:46 GMT",
-   "vu_le": "2026-12-19T23:10:38.305359+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 19, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYl8xLXotSTlLcm93dmZ1cExoTHYxVkVQTTM1NUZFdDlwNjVTaTFOTVhmZHlBOE1PLXZDa2p2SlROMUxucUgwZVlNWDVPRlFmcktiYkYtYi1OMEhnQWVKM19mTnFYeHI0bV9qRk5zSTdHaFhvanhLMDdQdEZzZ0FxWUt3Xy0xODNGNGMweDlvQ1FsQUhlNEdLdkFMTFRjbFBDdEJ6NExCMk5odWc1M1Vv?oc=5",
-   "date": "Sat, 19 Dec 2026 23:04:25 GMT",
-   "vu_le": "2026-12-19T23:10:38.305359+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbFctZ0hGQ0FsRFF5Y2MzT1NGXzloc0xITTRwcFQ2QVFLNzR0ZFBHNGpaQTJQNkdMSFk1WC1rcXhhUU1wT1R5RXZLTFlhdjBhR0dFUmtXYlVyZFVDcndrM296UXF0bVlGXzYxOC11Tm5udWUtWlA4MTZMbzNjdzRoRW5OeXJROHY5OFRUdEwxSTRSWlpkdUdQTGRiNEZFOGc1d1JiSnRoYVhoNTZ1d3c?oc=5",
-   "date": "Sat, 19 Dec 2026 23:04:25 GMT",
-   "vu_le": "2026-12-19T23:10:38.305359+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Faces 2027 With Rate Hikes and Fund Outflows Against Fixed Supply and Corporate Buying - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnotbGFvbVktUjVvV2k3bHFFbVYtQ0UydC1MNzFveGcxSjhlZEVTMjJiN01wUE96NUd5TXNFMjU0dGdhMi1jVmNPUTc3WDRzV3VkaTJPaHN1cUlFZlRqOWctR3hDcm5MQUlTcFRmckRiU0c2dlprZXZRM0JabXFWb2FzUUJCb1lOMWozdnl1bnJPT2NiZF9rM2ZKYUVzS05DQUlWbWJaRmx5MXc?oc=5",
-   "date": "Sat, 19 Dec 2026 23:01:48 GMT",
-   "vu_le": "2026-12-19T23:10:38.305359+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "San Francisco native Daniela Amodei is now America’s richest self-made woman - San Francisco Chronicle",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWkk0QVBjMDB0cEtCLV9pQ3U4T1l6VWtidFlwQzJrd1hZQWt3aFl6bGRLY0F2enRWcGxRLXU4QU05VnBMX1VrOGJCeWlNanA0ZVVUdzNHNktRMGdQRFZZSVpaU3QtTDh3WmlKT0dmazhPQjdRdHhObk1wcF8xSDhkWWVYZnBOcVNXdGc?oc=5",
-   "date": "Fri, 18 Dec 2026 23:10:08 GMT",
-   "vu_le": "2026-12-19T23:00:39.925732+00:00"
   }
  ],
  "erreurs": []
