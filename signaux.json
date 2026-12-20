@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T14:51:05.768052+00:00",
+ "mis_a_jour": "2026-12-20T15:00:40.423733+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43284.83,
+   "prix": 43272.05,
    "devise": "EUR",
-   "jour_pct": -1.92,
-   "mois_pct": -23.38,
-   "volume": 88.1674095,
-   "volume_relatif": 0.42,
+   "jour_pct": -1.95,
+   "mois_pct": -23.4,
+   "volume": 90.02869135,
+   "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate Passes Bill to Tighten AI Chip Exports to China - The Defiant",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOR1A5YnVfUXNJNmhIbnQ5bWZLX2FKRS1Zd1hCX1YzaTB4eW84VjUyUFNQSEl4WVNtQU5xVXdrVG9UYTZjX01CZ1U4MVZnZG0tVlhZQUVnX3dkaTZKeXVvUzdTd0RhX2F1SE1teFRVU2M5S3d1Tlp1UlZ0QlQ2VEdIT1FkUGY2ZlVWMm5MS3VscnkxSU55TTZjX0tfSnk?oc=5",
+   "date": "Sun, 20 Dec 2026 14:58:29 GMT",
+   "vu_le": "2026-12-20T15:00:40.423733+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Matin Spinning shares surge 224% in 58 days, company denies undisclosed information - The Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbzhlNTk2c0hOY0VwUzVvM3QyRW9MeklobVRUdk9PY0E1c194aWs4ajNoeXlKU2VIaUhBSW9uajM1d3dDbmlsdmdwX092WUxxcThLX2wyX1lMbGtyX29GVjBqcFMwRjVvTHV6Tk1qeEItSW1HaEtTSU1pdGVKWVlUYXR4ejlPNjZLZDlMaXdRMkd3NkpHMmlBZ1FoclpIc1ROSUcxQUN0Z3RuXzBocWpKaTREMS1OaG5u?oc=5",
+   "date": "Sun, 20 Dec 2026 09:11:16 GMT",
+   "vu_le": "2026-12-20T15:00:40.423733+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms - The Block",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbUsxajBFd0pTdnFrTU1ETnRNTFFjRWk0OTFsNjBYQ3ZwQkpWa2I2b0RYRFBOenBnMzhScV93LXlqU0FRY1ZMV1BVTWczc2tDSjJvNEFIdkxxQ21pUzdtYTV6aDN5a3pHb1JWVmZtSTVPQldBeGNPc184R3dFdmptZlByczVIY0s5Z19waEUtNXFwbnJlTEkxUDRTZkVjT0xyUzhZaWZ5VlJwemRRN3E5RnFPUFhSbkJ6el9vaTB4OGZjV3RFaUV5MWhUcjNVVHNCUllHNQ?oc=5",
+   "date": "Sun, 20 Dec 2026 14:53:00 GMT",
+   "vu_le": "2026-12-20T15:00:40.423733+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "OpenAI faces tighter terms from lenders on AI chip financing deals - The News International",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZEdnRFhETndldk44RDh4NURFYkxlNE1xdUJkUmUyNzQtZ1Z2V1ZSeGJqN3g4MXMwTXpmNU9TMklUQmJsdU5mNFpKeThQdk9ZUHRSRklmcmptSHVtTTl5dVdzSE5NaVdFQncyOTNFcnJDUF9QWHBxQ1NHTUExclhBSmdRUG5qSElBZG5QSnlpb19HQ2tRQkxXMThGUEVGTV9pZ1FGRGw4ODljcWl4OFFF?oc=5",
    "date": "Sun, 20 Dec 2026 01:04:41 GMT",
    "vu_le": "2026-12-20T01:10:38.330562+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Down 81%, Is Archer Aviation Stock a Buy for 2027? - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON09mcHM3RzdWUU45UVhfLTVmUHFfNnAxNnBOaVdxcTFxQ2hDRExFZE5iRDBoZWhEVnNudFlpQnhoWE5LbXRsZ2FSangzM0t0eW5Vck5QaEwzbDkxeVphbEdCVjVsSXR4R1hONTluZlNVTUlsT3lPZWNyOTROeDIxMFd2MTgwektBVjRqb2lKU0xKNnd1bWNEeTJONlViZnNVTUJoTmxIbG1jcnFzdDNrV0xJNUM1cDhzZjZsNnVqaEtzb2JmMTZ0Q1R0NlM?oc=5",
-   "date": "Sun, 20 Dec 2026 00:46:54 GMT",
-   "vu_le": "2026-12-20T01:00:56.385461+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Bourse : des entreprises victimes de l’IA ? Les survivants de la « SaaSpocalypse » - Valeurs actuelles",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamwwZ0hUQjExcUNhbkRfZkk2enJueEtCUHExa2tQWUd1UE9jOEhJQW1EOWkwRjBHX3ZkOWwyNTI3c3JtV05tQlYxV1ZDaFpPdk9lMDM2TzE2WVBKNWJDbzI3SUxmTUtrbmdtWndkVm5JZkZhY1dKWXotd1lQbU9NNHZsNDRUdFlZeTVzZGRmNGg3WlNBVlBoaEZ5M09LZ2pKZmpFeXhoWl9zbnEtc1E2c0p5dFhDZEl5X3l3ZE9hQmQwems?oc=5",
-   "date": "Sat, 19 Dec 2026 15:00:00 GMT",
-   "vu_le": "2026-12-20T00:50:51.915617+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-   "date": "Sat, 19 Dec 2026 23:58:02 GMT",
-   "vu_le": "2026-12-20T00:50:51.915617+00:00"
   }
  ],
  "erreurs": []
