@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T01:10:38.330562+00:00",
+ "mis_a_jour": "2026-12-20T01:20:41.980367+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44055.78,
+   "prix": 44011.57,
    "devise": "EUR",
-   "jour_pct": -0.17,
-   "mois_pct": -22.01,
-   "volume": 2.03452019,
+   "jour_pct": -0.27,
+   "mois_pct": -22.09,
+   "volume": 2.04901693,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "ASX set to rise as Wall Street revives hopes of a Santa rally - AFR",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWGJXQ1ZEQ3UtaTFhbUo3MFN2Mmp1enJycUM2RmNsQVY2MEFFbUpJOXlBMk5SLTEzMWpPLVdPTjh3VWV1anVGZ21vYnRjejhDLXBvcDQ0ZmdPamRTUlJiS2gwMGZicGdhRVhoSWlwbWhuSk95S1dHX2ZobGFvUksyQ3Y2QXlnRE5XSms5bEZyd2FWRVdXM0N3YUVNN0FTMFRnQzV0RjFfMi1pVm5rTUZjX0NFWFpTcWlkU3c?oc=5",
+   "date": "Sun, 20 Dec 2026 01:00:00 GMT",
+   "vu_le": "2026-12-20T01:20:41.980367+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
+   "date": "Sun, 20 Dec 2026 00:32:08 GMT",
+   "vu_le": "2026-12-20T01:20:41.980367+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui (20 décembre) : Le dollar américain enregistre sa huitième semaine consécutive de hausse. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbTN1elJ1N2k4cGNFSERKNEE2cElwbktpUE04enNGOEQ0TkVpWGdBeXNwZ19QV3pZZnJ5WFlQVlpkeFMzT2lEM3I3amhySTFFZ1NBdndjNUVyMEtBVC1pWE9GdDdqdWhCQ05XOEZuWUQzX2ZqSDZUWTR5LWsyWTJ2S1B0T3R6YlNYUWZrVlNDbDJRbmthdzFSUEdLYjdDbEoyZFE?oc=5",
+   "date": "Sun, 20 Dec 2026 00:25:28 GMT",
+   "vu_le": "2026-12-20T01:20:41.980367+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Why CareTrust REIT (CTRE) Is Back In The Spotlight - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOE8wWWFqWGhaNHR3WWZKbVZ3ODVGbHVrQXdtQmtZVGdrUkt4SE1OQnhyU1NxaDl3QU4tcTdUUzRUSWx0ZVJlNFlBT1JPcThMTWZzeTBfcmQyeGx6UXFmOFNmWjV1eXpXdkg0T0M3dXd5Y1kwU0ZkY3c3MEZxZ2NWYjQzd2NGU2k1bkJ3T1Z5aVFIMUV5Z1B6M1VoQUVyXzdmSzZXV2JVaGY5XzJlNmV2NnMxOW1CVlNPU0xPd3ItSdIBxAFBVV95cUxPOU55NmNXQ2ZNSDg2VEwtcHZVbXBNX1lrS0Q0RDY4OUZ0RlBXRDZJeEJncUhDeVdHc3JwMkJDaHpVX3RMclZweUdQMUEwXzd4RzV3ejVYMDk3ZVM2TVNhOGYybHRhZ0tJU2tyVEY3RU0xempPczB5YjFZbFI2Wi1ocnh2b1FCNjRTQ0E1Um0zaUhyeXBLaDB5ZG1xZHJBVGNmcU1mZTFwaVRfbUpWNUc4SV85QnpEcUItOXVTSTc4d3ZTbFRk?oc=5",
+   "date": "Sat, 19 Dec 2026 17:12:00 GMT",
+   "vu_le": "2026-12-20T01:20:41.980367+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic just turned up the volume on its OpenAI rivalry - TheStreet",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDlXVkVjSjVZUWQzYW5BazdwZ0piemEwbUxsRjIyaUhKcTRDMm1YVnJpRnNvczUxbEM0bjdrSGhRMy03MkJldmJLQVlGVWZET3NmajFKLWlhWEhrQTVjQXF1QUFOZHBNVE5SUnJ4TFNxQ3A3UjNkTm96TzNRRnFONFBRRG1QTWlzZjRTTnVDNTNfdG9FaFJWVXFCSV83QU55VEE?oc=5",
    "date": "Sat, 19 Dec 2026 11:11:07 GMT",
    "vu_le": "2026-12-19T13:50:40.101544+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Raytheon Expands Tomahawk Supply Chain With GM Defense Award - Securities.io",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOXJkVDV4RWdxTkJCTVNvX1FWZ2FRMWJIWF9QLVpJWWJNaHdIOXctdUFOODVVM1FwdHBfSWdLel9sOTBIamxVM3dIb0MxZUNDeHlBN0EzRUxGTzhwc21LOWxaSklhaW1XZUItbHhmZk9Zcjc3TmdFbVNKQ3JiRGttdVp4OHl3MFdteDBwRjNkQ2c?oc=5",
-   "date": "Fri, 18 Dec 2026 15:37:16 GMT",
-   "vu_le": "2026-12-19T13:50:40.101544+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "General Dynamics Just Suffered a Double Downgrade While Lockheed Martin Extends Its 24-Year Dividend Growth Streak - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ25RaG9ocDRHN2hfcm8tbDN6UWhaU0tqc0lnSUpGSUNSb3lXREZ5YWl4aVlrMUlrWFpWLU84NU90dkJUVFhZMlo4WUJ3c05HX3BMaTZNNnZCQ2lwbVpRWEtSTUlzcDZhYjYxR2lMR2diT2xvQk53ME1fMkRHNW41dlhycUo3THlNYnRJWTcwc2RySkExbFlSYlFneGllOXI1S2RaY1VHZnZpUmVETFVRazltSl84SnpjWVVCb1VTeUFEeFFsYnVGOWpnNHhCY0xOb3MteU1reS1WRC1May1mNnJNeEJYS2ZyeW1wVTl6NA?oc=5",
-   "date": "Fri, 18 Dec 2026 18:17:00 GMT",
-   "vu_le": "2026-12-19T13:50:40.101544+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeVpFUGJuaGZjSDBtTVgybmhBVElmaGRud3o3c2QxdWQ4b3luNXJDRGhNdVB0ajJ0alpYcm1XSE5MTzcyQTZuZTJsQm01WVVVMHFQbnkzcXg2Z2hmNmFHOUJPdlBNWUpBUmNNMkFtUHVPSkV0QVpVQ3RDSmVhdHpIY2xBZ0x3UDA3ekVYNVhVdTdHLTZTbTFzVngwd2xuTVp4bDFSeDRXQVdMWWU3bHpSajlzT1JOdw?oc=5",
-   "date": "Sat, 19 Dec 2026 13:30:01 GMT",
-   "vu_le": "2026-12-19T13:40:41.409921+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock: AI’s Likely Big Winner (NASDAQ:ANT) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yYXg5aXBudnoxSlFLUFdwTnlLaGRkU0VJYlJiMlY5dE9RWWw3NHZsc1ZkM29QS1NYVEtrS1hpS3dncnJ3R0dIQ2VmY2d2NHR0Z2pMN0hpNlI4a1NrN0FFRElwdmRHM29oblMwcUx0eEJRSXdMb0ZRbUQ4Yw?oc=5",
-   "date": "Sat, 19 Dec 2026 13:31:26 GMT",
-   "vu_le": "2026-12-19T13:40:41.409921+00:00"
   }
  ],
  "erreurs": []
