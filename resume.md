@@ -4,7 +4,7 @@ POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 155.07 USD, jour 12.78 %, mois 39.08 %
 - iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 130.15 EUR, jour 1.9 %, mois 1.49 %
 - S&P 500 (SP:SPX) : 7301.33 , jour 1.46 %, mois -0.74 %
-- NASDAQ Composite Index (NASDAQ:IXIC) : 24888.1794 , jour 1.92 %, mois 1.64 %
+- NASDAQ Composite Index (NASDAQ:IXIC) : 24888.1794 , jour 1.92 %, mois 0.32 %
 - CAC 40 Index (EURONEXT:PX1) : 8154.31 , jour 0.99 %, mois -0.75 %
 - STOXX 50 (TVC:SX5E) : 6120.6 EUR, jour 1.15 %, mois -1.65 %
 - Japan 225 Index (TVC:NI225) : 60482.13 JPY, jour 1.2 %, mois 2.5 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43561.37 EUR, jour -1.29 %, mois -22.89 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43653.72 EUR, jour -1.08 %, mois -22.73 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,12 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Week Ahead: Santa’s Rally Meets the Fed’s Inflation Grinch - The Dark Side Of The Boom
+- [Banques centrales et taux] BCE: un nouveau resserrement monétaire sous conditions - Paperjam News
+- [Banques centrales et taux] Les politiques monétaires mondiales divergent à l'approche de 2027. - Vietnam.vn
+- [Intelligence artificielle] Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy - Japan Today
+- [Pays émergents] J.P. Morgan Exchange-Traded Fund Trust - JPMorgan ActiveBuilders Emerging Markets Equity ETF Stock Price - Simply Wall St
+- [Crypto] HYPE price on Dec 20, 2026 at 2am EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] [Chronique des marchés 2026] Édition d’avril — International | Le Nasdaq en hausse pendant 13 séances consécutives… Wall Street sur de nouveaux sommets après avoir surmonté le choc de la guerre - www.theconnectmoney.com
 - [Bourse de Paris et Europe] SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] La BCE relève encore ses taux : pourquoi l'euro n'en profite pas, et ce que cela change pour les entreprises - Breizh-info.com
@@ -454,10 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Oil Prices Get Headlines - Oilfield Services Get Spending - Seeking Alpha
 - [Pays émergents] MoS Jitin Prasada holds discussions with Morocco on expanding trade, fintech ties and FIFA World Cup 2030 projects - www.indiagazette.com
 - [Crypto] XRP price at Dec 19, 2026 at 9pm EST Crypto Prediction Market - Robinhood
-- [Crypto] HYPE price on Dec 19, 2026 at 9pm EST Crypto Prediction Market - Robinhood
-- [Défense, énergie, matières premières] Down 81%, Is Archer Aviation Stock a Buy for 2027? - The Globe and Mail
-- [Anthropic (FR)] Bourse : des entreprises victimes de l’IA ? Les survivants de la « SaaSpocalypse » - Valeurs actuelles
-- [Bourse de Paris et Europe] SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans "renverser la table" - Bourse Direct
-- [Banques centrales et taux] Zone euro : La BCE relève encore ses taux face à l’inflation, au risque de freiner la croissance - lecourrier-dalgerie.com
-- [Anthropic (FR)] Graphique interactif du cou
+- [Crypto] HYPE price on Dec 19, 2026 at 9pm EST Crypto Prediction Market - 

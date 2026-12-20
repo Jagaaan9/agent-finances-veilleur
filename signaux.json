@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T06:00:39.179817+00:00",
+ "mis_a_jour": "2026-12-20T06:10:46.691739+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -51,7 +51,7 @@
    "prix": 24888.1794,
    "devise": "",
    "jour_pct": 1.92,
-   "mois_pct": 1.64,
+   "mois_pct": 0.32,
    "volume": 12824792531,
    "volume_relatif": 1.55,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43561.37,
+   "prix": 43653.72,
    "devise": "EUR",
-   "jour_pct": -1.29,
-   "mois_pct": -22.89,
-   "volume": 32.11742782,
+   "jour_pct": -1.08,
+   "mois_pct": -22.73,
+   "volume": 32.46517391,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3519,20 +3533,6 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Week Ahead: Santa’s Rally Meets the Fed’s Inflation Grinch - The Dark Side Of The Boom",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUXJBd0JFbllpVXZQZm9CMko1dF9RdXItY0tJTF92XzdwTWRlcl9HV19lOWFxRTk3MExNcWxHMnQwdTZlaE45bG0xZ2xONnJJcGEwUkxGYUJONUNQeXlnUllBNVA5NDBDNndGZGxjX204c0tuTHFVaWw4STQ4UDBwT3UtV0ozZw?oc=5",
+   "date": "Sun, 20 Dec 2026 05:00:43 GMT",
+   "vu_le": "2026-12-20T06:10:46.691739+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "BCE: un nouveau resserrement monétaire sous conditions - Paperjam News",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmhfb3dGVm55Y05uTkFOdF9lTzMxd3ZKQUhQOE1HOWJIYkQ2bkJ1d3VxMUpXOWJlUktQWjNwNzBMSGhPTFcwYVpORWpWYWJXVXFOMHZjblo3c2pOVWRRMXBiUDdmUkMtLWJqTXFuckZnZ3lwYmE5WUVWNkJCQXZrOW9sc3k1NU9W?oc=5",
+   "date": "Sun, 20 Dec 2026 06:00:32 GMT",
+   "vu_le": "2026-12-20T06:10:46.691739+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les politiques monétaires mondiales divergent à l'approche de 2027. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0hHMnZRczdhNEVMUGlNVVJpRFBhaExJS1o2UmNzcm9zMElBVXNrZnRnY2R2QkZ2V0V5QkxlWDR5MXNUUWdWclVKQy1oeXhxZllab04tYTBManFxUTZwNXRyVFY3Yi1KbXV6dklIekR2cGhlQWJPc0s1aVZBT2JhWnlqMHBFcm85YWc?oc=5",
+   "date": "Sun, 20 Dec 2026 01:23:07 GMT",
+   "vu_le": "2026-12-20T06:10:46.691739+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy - Japan Today",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSEttQVRjZ1dhQVZqYXFxbVV6c2xRNXI4UWs3X2syamI0dGpadXh1dnNwZHdnckVQOEYwMXlqMGpycmNzTHhwWHlDeE51Yko3YndWVUZ4Zkxja0FzeFNxMmpfOHRDaWVRM0VqUDJXTEFXNGw1Q3VPUWpuVDNVLXlOZ3RtblFJR2MyeHBmYm1ZV1RkNlZMb2tNWDhTbV8zT0JUSGp5WEdpdXVpRGR5bWZOTmo5YS1nV1ZNNUFvMkxQckJoT1Mya0E?oc=5",
+   "date": "Sat, 19 Dec 2026 20:25:00 GMT",
+   "vu_le": "2026-12-20T06:10:46.691739+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "J.P. Morgan Exchange-Traded Fund Trust - JPMorgan ActiveBuilders Emerging Markets Equity ETF Stock Price - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qRUxXYzBsZFFZTXNiYWtKZ3ZzQUsyWUtRNnhwVEFtQXpIQXlFR296dm5EQTBjUkh0M1VKdjBvN2I3S01rTDdmdnJ6SXBaS05s?oc=5",
+   "date": "Sun, 20 Dec 2026 03:47:18 GMT",
+   "vu_le": "2026-12-20T06:10:46.691739+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 20, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTW9IWW41ZU9MMUJmMk42aWNoc2JoR3duSmpITTlQNVVRalRnSERYbjFoZEE1M1pfMnIyYzdSNnFXUnhkWmJacldQNUI3Nm1jN25qdHZFeHUwYXJ5UEh2UWo4MkcyOVNzUEpTa081ZUx4ZVFhanJXRGZMcElqbFJUZE1aMmpIS3E4eUYwRDdJdTN6VXI0ZDFOdXZNcEpEbzlFVHA3UHVXSmUzNzZaUWRZ?oc=5",
+   "date": "Sun, 20 Dec 2026 06:03:09 GMT",
+   "vu_le": "2026-12-20T06:10:46.691739+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "[Chronique des marchés 2026] Édition d’avril — International | Le Nasdaq en hausse pendant 13 séances consécutives… Wall Street sur de nouveaux sommets après avoir surmonté le choc de la guerre - www.theconnectmoney.com",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX1lwWkxuUXVia0JJLXNMVXg1VmdfMnRuZXFSTkFGbThxQW5PNUEyb3ZnNU9GWENPQnhrVGRKd1M0bWZiOTU3N25mbVNUa2NLamsyRGRsX1RZU2dhczRqdmhqMHppcjl3WGlpVzBfbmlPRDN1bzJpMW90ZWZfOHNLX2tMOHdzaGVSUWFJU2dBemt6LTdmZ1lkYjNTQjNGV1JOekE2WkpPY2diLU8tblE3QWJtNndhRG0xRXpuZlZMZzQzdGI4MC1BYWxJYjVqdw?oc=5",
    "date": "Fri, 18 Dec 2026 22:43:36 GMT",
    "vu_le": "2026-12-19T17:20:40.260797+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "7% Undervalued? Kongsberg Gruppen (OB:KOG) After Its Denmark Missile Contract - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPT2VvZF9ScWFmMlAxY3N1YWs0RXBreVJ2VnFuTGVmRUlDTjJyQVZJZVpFekV6cHIxenl6aUFQcW1TNjZ2emtkazlMM05zUVpkSThON3lWS01xci1qRldoSVN1Vjc1dFk0SXpGUXo3X0JabWVPWXJPMWY5RzBEelZsRWZtNHhOOWMzVUJmUjVlaE5sQUl6emplN0NGRXZYRmdnOXJYWS03SWl1djJqbldtT1FlcVJLNWdzaEpTNldWSEswU2I3akx2Rm9DenY1TzVQMEdLOWVHX2FncFnSAeABQVVfeXFMTUd4aEhzYWRIRkZhZTVDTS1hZGk0NVAyeXNpeHB3RkFYS0Q3WjlwY3hKVTRPTFY1WHl1MkNPdWFBWXBjaEc3X0cwZjBfSmIzU1FuMnB0LVpLRjdRbUFEbDI5bVpuT1FiZUdkVDhJUUY5VXViU2ZFZURKeW53eUp2QXZvdG9yRmNpM3RMdkYxY1dnZG1veEpNOWxnWDBKSDROUl9MUnFfb3RpU2hwVVJKRW9na1Q5Qkg0OUIyUHBDQzBXMFQ3R2V6bG9hZVhRNFBOVDBEM3hSLUhVMWh5Z0RKU1o?oc=5",
-   "date": "Sat, 19 Dec 2026 02:11:38 GMT",
-   "vu_le": "2026-12-19T17:20:40.260797+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Opinion: Democrats will soon take control of Congress. Here are 3 stocks that could benefit. - MarketWatch",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb1F0QklxdWMwVnJ1S0JhV3NFd29LNXJBUGJvUGhBOGxPdVRUVWxXQ0FzbFZLOUlzX0F1eHhWNEgyOThJTTVEME1MbFo5WXlNVnBHTUpPT1BGRzF0WU9qRFdQbUIzdlVVc3ptY0dzSmlxQXpHbkpJdlJpR3NfbzFSN2o0cFVPNlBWZHFhVndIQUxvMTRzaTgxd19YTWhRVGljUWpzYjA2MTVwQWFqeE8zd2lnOWRFczAyV3ZMc1RKZVo2QQ?oc=5",
-   "date": "Sat, 19 Dec 2026 12:30:00 GMT",
-   "vu_le": "2026-12-19T17:20:40.260797+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 19, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHNiSU5WbDB0NHUwRWJISzhiTTRBc3RrY1dQTTNzeW91Q2JsLTFlTEtCaVA3OEMyVEZBYnJfSlZWYS1wMXFIckRfS281VmpwSnBnQnpnbnFrSkI5RzNrQ09pVGNQZTBUM3oxckVjdDRaT0tPbWdtMVRuM0lPSy1qX2pXQlY4X1E2QVZjb1JwSnY5R3A5dmwxRHNhenRKcmVGcTAyQlI0d2RLQjlfcnc?oc=5",
-   "date": "Sat, 19 Dec 2026 17:11:25 GMT",
-   "vu_le": "2026-12-19T17:20:40.260797+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic Shares Rise 12%, Close Above $2 Trillion Market Cap for First Time - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeWF0V0E5VFV2RzJsVzF2LWZXTms1R1kwU256VTlxZ0k5R1RLY2ljOXpwajFuSk5obkJsTnFQSDlDZWh0MUMtVnduRk81MGJETkcyY3FSSGtqNGg2VEVyZmJBYU1XVlEwczJtSktOZ0dNeElzc25hb0J6aDQzYUZPMHNYMEJfd21UbC1NbUxGYkROVjc4bDdhUVlNanR0RW5ScUdxdE5GalFVTTN4bzhwOXkydHh2Sm5sQmxuN2trdzlqMVZ5c0gza2x2MnJjM19V?oc=5",
-   "date": "Fri, 18 Dec 2026 21:46:54 GMT",
-   "vu_le": "2026-12-19T17:10:39.980275+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling By Investing.com - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVG1jQVBnZGRmVnlYQUlWNHN6cEJ6cUpRNHd1SlpiTmFyVXJta1JVYVhoMW9GNldvNktaRFFDdG4wVC1DSmJ6YzJ2WlZteDZMTE9TYTlmOXE2YU01VlJBME1UVmdYVnBuZmRVdk5XRjBxdVdsQkxnRFJtUTZPb0EzMjZLUUJyOGpLYVROc0laQmhPaFRRYmdpX01EU3I1OEFiNWdLamV0NWNMNG02YUR6VlhTcUZRN2hOU2ZWQWVudHJiQQ?oc=5",
-   "date": "Sat, 19 Dec 2026 11:06:34 GMT",
-   "vu_le": "2026-12-19T17:10:39.980275+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "SFR, a 20.35 billion deal for the sale and trials of telecoms services in Europe - Il Sole 24 ORE",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWo1RFhNWk1vd051dFB6Yk5uZ1VYTkNWYzl4anpwcV9qck9KTjNjZkRMaHpyMnU0TnZuMHFnUEx5YXlxWGZhWWRGdXRhRFJ5TVFFQzA1ZTlRWEJyU0NjYzhLaTRBNUtJRVFWZms1RUFaQlpHOGtvUk5WaGhoVUg0TkZvWndtWk96T2xNaHcwZUpEc0hFSFpOSUw0eHBBUTl3QVJKWEVFY2ZyYWRQ?oc=5",
-   "date": "Sat, 19 Dec 2026 09:37:05 GMT",
-   "vu_le": "2026-12-19T17:10:39.980275+00:00"
   }
  ],
  "erreurs": []
