@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T09:30:40.872005+00:00",
+ "mis_a_jour": "2026-12-20T09:40:42.085221+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43597.51,
+   "prix": 43680.82,
    "devise": "EUR",
-   "jour_pct": -1.21,
-   "mois_pct": -22.83,
-   "volume": 36.3938581,
+   "jour_pct": -1.02,
+   "mois_pct": -22.68,
+   "volume": 36.54357935,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stocktwits - Stock Market Live Quotes, Social Community Discussions, News, Stock Rankings & Earnings - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5CbWhDSkpSUGlnTUNHUHlsQmt4YkQ5TDVCRFNEX0t3dThqQzNOdEw4aVA4SE5mb01lXzZN?oc=5",
+   "date": "Sat, 19 Dec 2026 22:08:52 GMT",
+   "vu_le": "2026-12-20T09:40:42.085221+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Dividend Stocks With Government Backed Cash Flow Investors May Want Now - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDc4UzR6a244a0NQZnNMUjlPRllzNkM5ZTB4ZVQ0N1FnMUM3WGpITzZEOXB6S3VWejlIT0x4MXNSa2VhWXBsZExObW94aGF3YmYtYXdCVGtVMTkwdjQyWmNPcm9PZVVaRlJlazJZbzRTcUI4S2Z1VDdlQnZHWE1qT3U4NWVBUk0tTzd4a2Fld19pMXMwdWt4QnJOdVZFc192TVE?oc=5",
+   "date": "Sun, 20 Dec 2026 09:08:37 GMT",
+   "vu_le": "2026-12-20T09:40:42.085221+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdXpFRkE2MXd1R01UT2FwSVVYSERGTl9fUFc2UFl3elZ2UEpuUFR1aVpJYzVrbkc1MzNKTG90MmpjS3lDeTVFeGNrWXZBYV93X3ozV3Z4ZHdiaWpiT1NPcFJ6blNBYmduUE1UeXRSTzdMbVlISUtCZnpKaUdSQmpQdUw4ckc3NF95cV84M0pzYkE3b3hjaXhZWllQYlFVc1BIV29OWlVHVFBGVHdyb19z?oc=5",
+   "date": "Sun, 20 Dec 2026 09:30:01 GMT",
+   "vu_le": "2026-12-20T09:40:42.085221+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic's seven co-founders now hold about $37 billion each on paper - MLQ.ai",
@@ -6545,30 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3dsclNodTlSRGtuSmhBaEVjcHRtSS1IYlpEZjhPbWswcUZiOXVuTjhmWUZkR3BZTHhSN0hJM01ncmxNM1R2Z194ZW5JSGdkZ1dpTGV3SHZELVkyZ1pDSXJ1RGVJS045aU1oVVhubDh1ZUQ0WnRCVEVhWl9SS25SQ1RpN29rOEE?oc=5",
    "date": "Sat, 19 Dec 2026 10:02:16 GMT",
    "vu_le": "2026-12-19T20:50:39.262321+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Bondada Raghavendra Rao to acquire 74.22% of OTCO International - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNzhBWlY0UXBwUEhzVVNLVzVkanEyQmhLMjRpQVpjbkRTVjJTUnJtZlo2cWdVdnh1NW5YbW5xN3Nua2NBTGY1SjhQd3ZzV0Q2WEV4NjB2bHNLcEtiS01VLWZHRGtTQkZzR1RlLUZFRU1Zc3pkYklvZUFYZUJpUEpmQ0NRMU91OF8yR00wald1Ul85by1VSDdjbDVjVzM?oc=5",
-   "date": "Sat, 19 Dec 2026 05:36:47 GMT",
-   "vu_le": "2026-12-19T20:50:39.262321+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "OTCO 74.22% control sale triggers Rs 1.34 crore open offer - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2lrVm1JNUlDZk41bVhmQVVMd1NQOHRkZW9rU3hESnp1bUJRQk1JVzNTT01zcU1nWUEyY3VKTF9kdnZlSTUwWmdGZDBTLWdYZGlLbENFdUhzdjZGVG5tZTZZZ19hZXVacnVHVGd4c0VKVG0wd1psWndPRHRpandDX19iYTdVUkZSRkdRZll5d1hLUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 05:45:59 GMT",
-   "vu_le": "2026-12-19T20:50:39.262321+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "OTCO International Limited open offer prices entire public float at Rs 20 - Multibagg AI",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWHAxTjNlblRvRGNjTW55eDBHXzR0NEtsdDdUeGFKWVR0Z0xSb0g4aDF6bVVsVlNYN1NYWGx4QjRYbE9PcWozZ25YQUxvamhvVjVySklWVHBHQnBhaV9nOS1uWWVSUmZFaUJ3WXZQTWhPU2E0dFdjTnlybEpjVHZvQ2M0RUZNY2F5ZG12Z2VDaHJWcHA4Mk1VRks0YVVrdw?oc=5",
-   "date": "Sat, 19 Dec 2026 05:36:54 GMT",
-   "vu_le": "2026-12-19T20:50:39.262321+00:00"
   }
  ],
- "erreurs": [
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
