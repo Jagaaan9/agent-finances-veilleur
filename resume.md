@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43899.18 EUR, jour -0.53 %, mois -22.29 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43943.43 EUR, jour -0.43 %, mois -22.21 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,12 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Timothée Chalamet closes SNL with a plea for AI guardrails - TechCrunch
+- [Anthropic (FR)] Anthropic franchit 2 000 milliards de dollars en Bourse - Brief IA
+- [Anthropic (FR)] Satya Nadella propose de combiner les modèles d'IA pour la défense - Brief IA
+- [Bourse de Paris et Europe] La BCE serre la vis, l'IA relance les marchés - Le Revenu
+- [Banques centrales et taux] BCE : quels effets sur le Livret A et les comptes à terme ? - Meilleurtaux Placement
+- [Petites valeurs en croissance] Reddit Stock What The Google Data Deal Extension Means For AI Revenue - Simply Wall St
 - [Chine et Asie] Deloitte Forecasts Hong Kong IPO Fundraising of HK$420 Billion in 2026, Up 47% Year-on-Year and Ranking Second Globally - BigGo Finance
 - [Résultats d'entreprises] Palantir Beat Revenue at 93% Growth — But the Stock Just Pulled Back to $171 to Test Support - TradingKey
 - [Crypto] XRP price at Dec 20, 2026 at 3pm EST Crypto Prediction Market - Robinhood
@@ -456,10 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Top 10 HK Stock Losers (12.18) - Longbridge
 - [Intelligence artificielle] Senate passes tougher AI chip export controls, raising risks for Nvidia (NVDA) - Seeking Alpha
 - [Intelligence artificielle] OpenAI faces tougher lending terms as creditors scrutinize AI spending plans: FT - TradingView
-- [Pays émergents] iShares MSCI Emerging Markets Asia ETF (NASDAQ: EEMA) Stock Price, News & Analysis - kalkine.ca
-- [Crypto] When Will Bitcoin Price Recover? Four Previous Bear Markets Offer Clues - Coinpaper
-- [Marchés mondiaux] US Dollar Wavers, Wall Street Bounces - Risk-On Rally Incoming? - Forex.com
-- [Marchés mondiaux] This December Rally Has One Major Problem (NASDAQ:SOXX) - Seeking Alpha
-- [Banques centrales et taux] «L'inflation, c'est comme le cholestérol !» : l'alerte de Marc Touati après la nouvelle hausse des taux - Capital.fr
-- [Petites valeurs en croissance] Century Aluminum (CENX) Stock May Be A Bargain On Leadership Transition - Simply Wall St
-- [Crypto] SOL p
+- [Pays émergents] iShares MSCI Emerging Markets Asia ETF (NASDAQ: EEMA) Stock Price, News & 

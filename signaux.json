@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T19:10:39.749863+00:00",
+ "mis_a_jour": "2026-12-20T19:20:42.363015+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43899.18,
+   "prix": 43943.43,
    "devise": "EUR",
-   "jour_pct": -0.53,
-   "mois_pct": -22.29,
-   "volume": 108.80885796,
+   "jour_pct": -0.43,
+   "mois_pct": -22.21,
+   "volume": 108.92661266,
    "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,48 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "Timothée Chalamet closes SNL with a plea for AI guardrails - TechCrunch",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTJHNkRJdjh5UzBDWDZNd2RON3k1UGFnYXhjdTNXbVVFT2NCT21KQWNQZkxIcVYyLTBJYnhmaGx5bF9zbFppYjlsbVBmWEJwZkkwSnpQTkNyT1htX3NYamZLQUpUT3JFZEdtdzF1aUxmckhFNC03T3J4TXJFMWpSZUdwT1l6YnlkaXBwQjVoaUZpUWxMTkh1YQ?oc=5",
+   "date": "Sun, 20 Dec 2026 17:26:34 GMT",
+   "vu_le": "2026-12-20T19:20:42.363015+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic franchit 2 000 milliards de dollars en Bourse - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHpHOHZlYjFneU1tUjJoRnZPR2M1ZEdIUmprSHZzdnpJZmZCYVl2Z3FROHdzU2ZKdl8wQk5nQTIzRnN2c29CT3JUak94bjd5UDJlVktGYmsyZEdhRlNBMEhNNlhjYlNvalpITFVfYkJ4c1otOGxfczI2NGdhczJENzVadUpkcWZydzVSMEpPRQ?oc=5",
+   "date": "Sun, 20 Dec 2026 19:04:59 GMT",
+   "vu_le": "2026-12-20T19:20:42.363015+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Satya Nadella propose de combiner les modèles d'IA pour la défense - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGswR3FtdWJsTnduQnJoQjN4QTRNOHdHdzh2aEQzR2FObG9qY2VIVWdjd2RQOV81bE1zQ1JQRVEzdDMxRVcxUUNfQUNYUkk2ekRNMVBYX3FRSGNqSVR6OWV5LWZfSTdQRThWSzd3R2RLWG1HQUFPWTRCNUo4d2N5blNMTjdLOGVUVDFwTEJWYXR6NDYxSW9ubTYzbzFVZw?oc=5",
+   "date": "Sun, 20 Dec 2026 19:06:55 GMT",
+   "vu_le": "2026-12-20T19:20:42.363015+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La BCE serre la vis, l'IA relance les marchés - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjlFcnM0YkNjWEN1ZmV1TjNGT0dHc3QyV3BjVjhxc2JwX1B4SS1MR2JWX2VtY0d6RFE5RC1VbVo0Y2ZZN3h4ZTlJbFRxcUNUdGJQOWJTWTU1Y2hrMXkxa3dKYS0xeGp2MDU0eXczd0lwY2ZmV0x1U0hfUVgyWTVxU2lVT2ZfMzVoOE5pdnh1U2lWUnNWYjQtWFkxRWVuTUU0dXc?oc=5",
+   "date": "Sun, 20 Dec 2026 17:11:00 GMT",
+   "vu_le": "2026-12-20T19:20:42.363015+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "BCE : quels effets sur le Livret A et les comptes à terme ? - Meilleurtaux Placement",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOFRfTFluaUVZSmVDQ2w4SHZndTBpZ1JCWkhqYzhjblk4VFkyZWlRYzFsakR3LXdKWFZoUlFucm5BLVpTbHN5S1VNaWxMTHY3RVJBbFYyUXhqWDNZZThmWjJTQVlKZ2xqOFRteUJLYXhQQXloSGdOcUhJa2p6SkpMZjJ5aXdxVXBod21INFdVdmxtUlhkU01UNGNiNEFHVXlndnZUeFJITXZoZ0xMNFlSbjhZM0JaU0dGdFplTThfTmY0MmlBVGNtSXFhbU42Y2JK?oc=5",
+   "date": "Sun, 20 Dec 2026 05:59:53 GMT",
+   "vu_le": "2026-12-20T19:20:42.363015+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Reddit Stock What The Google Data Deal Extension Means For AI Revenue - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPc2JsZ2MxUFpBcDFVS09wSUQ5YWhrOFZ2NUpLSlVmTTRrUU5uSHJLYjY4WnptSFItTmxldzRlOXg4WDdzYW8xWURfOUktNWRQd2Z0WGxCZ2JMcGd1c3QzQzZmQUJwQTlNcXJGdTk2dHV1bUF3NVFDaWk4S0toTWZmUWktbnZLQzNMMUx0T1FNbzFNSnNNMXd1VkxscnB0UGRVaHBYOUVnWWFSSW1SLWxZV2VrV1lSeEQ5TDB2ZdIBwgFBVV95cUxNOU5lMWZZU2R3U1dvaFgzWm84TkRuVHJSdTJkdHFvcmVtelYtUUNIdF9SbXRabkcxSU0tVFpBWWRnMTZHOUhBaVFCNDRwXzE1SXY4OVBNTVF0SElfUzZVN0VnUXFVZ2JMdGg1OXpjWV96eWNvYk8xUzlQWEdsQ1d6d19zVVNpYVNtQmd4QjZ2M2ZzUzJqTTBuMzg5dC14NjktQTRuRGgzRlE3TWp3NHNCcWNNeE4zZTl0M3dua2g1S19kdw?oc=5",
+   "date": "Sun, 20 Dec 2026 04:14:07 GMT",
+   "vu_le": "2026-12-20T19:20:42.363015+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "Deloitte Forecasts Hong Kong IPO Fundraising of HK$420 Billion in 2026, Up 47% Year-on-Year and Ranking Second Globally - BigGo Finance",
    "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfZm9PVXhBYjJBaFZ4VVUwZGtSNGtsLWx1QlJEdEpQV3pab0tFRndTZjd3X29fTjZUZlJyTUROdzRfYU1LNjNQYXJCemVmZERuM1Z1UFpDTnM4VVRaa2ZyWF9CMkoxWWhxTGkwQmhoQXpoaThDUEE?oc=5",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sek9saEhiUTRkczVNaXlPeXc4RkswRTVrUUtISkE2YmVqWWR4MFp5UkVOOG1oWF9WZzJBVXpnc3JMb09oNkc2SzhzdDhHME5iLS04amR4bw?oc=5",
    "date": "Sun, 20 Dec 2026 05:35:34 GMT",
    "vu_le": "2026-12-20T05:50:39.488714+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV2xQX3NmUXlDcjR6SDh4NzFBX1NQQldmV0hHQ2k3Y25GSDVlcmUzalZMQmpPQ0RPU2FyUHJhclBuLWFqa1ZQWndxdFZKc29YaG42WlV2c0F3ZjVVTkV6MENRazI2dE1FcEFpeXRkdWV1Vk1vNUl5LTJVbjZrbHR4eUhjLVNqWElBQ3pNcW95SDM4NWF1VXBtUFZQYTZsRDA?oc=5",
-   "date": "Sun, 20 Dec 2026 05:22:00 GMT",
-   "vu_le": "2026-12-20T05:50:39.488714+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "RENAULT Cours Action RNO, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhQnhpaFNXNzBFZzZLUHNkdjRKUnJHaTZBQVFOeDhaQTBMd1pFWllJVUgzQkVlNTZXTlNPV2ludU94Z1ZzdVc2Z3oyTEVsNVdMelE?oc=5",
-   "date": "Sun, 20 Dec 2026 04:32:36 GMT",
-   "vu_le": "2026-12-20T05:40:48.877083+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "LexinFintech (LX) Stock May Be Undervalued Even After A 99% Jump - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYURUWkRtQWxBZW16VldrWDJwZmR6S3NWdjNRWkpVNFpaZVY2VUEzMmlnRXdianhiLXJHbXBNeVJpcDM2VXBWdDNpOS0xMWIyYmdGWFIzek11VFIwRWkxb2xkUXpBVE9jUEpOTkF1Rzd2NGQ5UmVXOVFlMHZzdTJheUQ1amxCNExzNk5qbm90RUdfWThKWFNLRlhyR0Zxdl9PT0h4Nll6cDRnYW5DOExiUDktRDVmUF9UanBIdWFEZ0t3Rk8ySnAyNE9YY3psLUVRclUwM3FTeEFDR09tLTZWUWZLVVZKb3PSAewBQVVfeXFMTllNMXlaYlV5dzVMYkVtdlBWbWVjOGJLVW42T2xoRHIyQzI1TVVLOERwMGVqVDB4RGszNnlINUcxQUdhY1RJdndtTzM1bHFreHlqS3c4Yi1PZ3dBeGlNOEkyRFp6dGVLcTkwSWhBQWlQMUEyM1Q0eVVhWFhGRU9VUzlVaG5GRGFSQWhKbFhnUVJERlM0LXBWTngzdFgtN3V2dlpmMUEtcEJPcGRReWdjZE1UdGFUOEVGNy15Y2VCaDNEWjZCZ3RkVVdEN0JBVklQMUtfQS1RSGZPYURLWXRUbHl6RE5HMXNyNVY1Ulc?oc=5",
-   "date": "Sun, 20 Dec 2026 05:14:13 GMT",
-   "vu_le": "2026-12-20T05:40:48.877083+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
-   "date": "Sun, 20 Dec 2026 04:19:44 GMT",
-   "vu_le": "2026-12-20T05:30:38.382150+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "DANONE Cours Action BN, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oMFc5d0lZMmZIRGlUcE12WENWbi1WQkpSZlZIWVlYR3VKc0hxQmpDWS1fanlJamFPcEhmcFpvRFJUZXdlUHYtYVBQV0JRckdx?oc=5",
-   "date": "Sun, 20 Dec 2026 04:16:14 GMT",
-   "vu_le": "2026-12-20T05:30:38.382150+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
-   "date": "Sun, 20 Dec 2026 04:18:04 GMT",
-   "vu_le": "2026-12-20T05:30:38.382150+00:00"
   }
  ],
  "erreurs": []
