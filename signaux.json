@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T15:20:48.843886+00:00",
+ "mis_a_jour": "2026-12-20T15:30:56.781753+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43489.38,
+   "prix": 43464.21,
    "devise": "EUR",
-   "jour_pct": -1.45,
-   "mois_pct": -23.02,
-   "volume": 92.22408973,
-   "volume_relatif": 0.44,
+   "jour_pct": -1.51,
+   "mois_pct": -23.06,
+   "volume": 93.62608732,
+   "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3768,6 +3768,20 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHV4bTJ3dm9mZ0oyYnV1a19jRUVRaTJMcTE0VGVILTJWcnJsYjlfb0RZbGg5TndIVDFRSFhpNHg3SnR5MnJ2a2VJLUM1cUo5MlF0aXJIeVdCV3ZoNHROdFozVnZqWmFwMFRuS3hCem1HbGJHbWFKNUEycUx1Q3ZZZENIX24yOHNMVlFNRnhhZlZ4R0kza055QmxRU3hiaEwyRkhUdDU2MTVpNno2Z3MxbQ?oc=5",
+   "date": "Sun, 20 Dec 2026 14:43:08 GMT",
+   "vu_le": "2026-12-20T15:30:56.781753+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months - Decrypt",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZE9aMll2NHBOb1dSWWFCNG8wMzg2QU5tN2F3alNPeFc1bXNyblZPVGM2LV9BSWttUzJVX2V3UnZuQ3lWQnJGQ3ZIUUdaRmI2Sm1FZDJoakpDVXhMQjREdC1MMjZfYzRRV3I0ZEFVVE5lN3lrai1RMkZUQVF5UnVJZHlKXzEtZ3RRVG5RbldZRmhudw?oc=5",
+   "date": "Sun, 20 Dec 2026 15:01:04 GMT",
+   "vu_le": "2026-12-20T15:30:56.781753+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "CrowdStrike leads a stock rally few saw coming - TheStreet",
    "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1hRMnNFOEpyOFhRVk1UaG1XcExqc1hJOEtvVTB3Q214Unl0VUpaUlIxRk1ENk9CVmtXaWtzdFIxTzd2ZngtUlJMRkE3T2dFNmVYQUNEcGFmNkFiNzJCOFhhcHBWVDBNQkdyUzVEVDdCVU5kMUo3a0tPb20xZHZMcXhnYXlid3BKWngxdmZmeDVwaTg?oc=5",
@@ -6552,23 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVWI4TGFCRHhzSGRwSGRlQzVsd196XzNOMVVoZ3Bsbm5ocERfT1Zld3l1QUFqazRfaXRjS1I1N3NGY1hnbGtXVEd3VTlvdnlCVHk3V2h5VGpCZWNvNFJPMzltZnVtSzFzMVQwZk1KbDZ2bUgyM3BFUnVDLVZZd2hJNXh5eW9PVlZJSC1pV3ZWVDdfMjFETEYzckRFQVAxYzJuT0VBSGxpSTdGTDNJM2JkWm84a3kzWW11N1ZSNENIWFd2QkpoWENpRExGaXRfTjlNLUlraDR0WDJpTXo5MVhQZzdHYU0?oc=5",
    "date": "Sat, 19 Dec 2026 08:15:00 GMT",
    "vu_le": "2026-12-20T01:40:38.233419+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Wall Street’s value trade faces shakeup in best year since 2000 - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUjVQdm5CNFBOUGliVkthNU50UHgtNlVyc0RFWVdiLXlCQy02aGlyZy1xWUhUbFZOSkhJdHphcTcyazQtdkhMS1lWRjJyZUVRY0l5WW9PTUlZTkZIekRsX3RuVXhBdlFUZmNCWEpLNVQxQzJ3eEJUUzFiX3NtcXp6X2hWVUd1Zm9KWDdrTzhvMEdwbDFoMEl4dlFmTGE3VUJxTnFzWWpzTkVxTjFCMjdQSURUUGc2VTFFeDA5OTA0RkU1MktsQkZEdExfUThIMG1aQkxWMFhR0gHbAUFVX3lxTE4xX29TOTJZd2tEMGF5Ynk0cG5CT1RyanR2M2dSd0t0WUx2R0V4bUN4dUxoOHJya3V1NGVSMENqdnVJOXFvS3FncktCUUN5TjU2c2planV0a0Q4VFlCR0V2T05sQnhySVRjaTJvQ1M0Ynk4WjhVY2NlcHRCUGx4NmRaYjFISS02N3ZSaUJPaW9hcWpBRy15Y1B2WmF6dmQ5U0R5ckVzSWQydl9leWtxaTRYcDBDSDB1WUxUTGVDTkxWcjlKcFdIWGJ3cmV3UzBBTzRfQ0R4eFZGRjNjNA?oc=5",
-   "date": "Sat, 19 Dec 2026 09:00:05 GMT",
-   "vu_le": "2026-12-20T01:40:38.233419+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic franchit la barre des 2000 milliards de dollars de capitalisation - 20 Minutes",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGRUWXd1WjZ0bS1uNDA0UXBEOV9TZDdZTjJoTmZWUFpHNWZwRW93MXVHVHRsRXU3d3RueUJaNTZnS1FoT24wc2hIbWpRQmk1RUVpVHlUZTJyY3BoNy1PYnp2bXdfWVJmRHUwOUM5QkthRlpkQ25NX2w4SzJaYThYX3ZNcnoxYmRjclM4WXFVdm14RzJHQVBBZmRkc0x0NmhMQm4wSENHVHA0NHd3NDAzRjc3UUdQa083bFA1a09iTUxnaFE?oc=5",
-   "date": "Sat, 19 Dec 2026 12:30:00 GMT",
-   "vu_le": "2026-12-20T01:30:38.797585+00:00"
   }
  ],
  "erreurs": [
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests"
  ]
 }

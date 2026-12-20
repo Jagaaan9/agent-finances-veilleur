@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43489.38 EUR, jour -1.45 %, mois -23.02 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43464.21 EUR, jour -1.51 %, mois -23.06 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,8 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg
+- [Crypto] North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months - Decrypt
 - [Marchés mondiaux] CrowdStrike leads a stock rally few saw coming - TheStreet
 - [Chine et Asie] IGRO: Best Of Its Group For International Dividend Growth (Rating Upgrade) - Seeking Alpha
 - [Intelligence artificielle] Binance Market Update | U.S. House Votes Monday on AI Chip Export Controls, PCE Data Due Wednesday - TradingView
@@ -461,6 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] NBC Crypto: Base Token Price and Uniswap Pair - Bitcoin Foundation
 - [Marchés mondiaux] China Stocks Fall as Wall Street Banks Misjudge 2026 Rally - BeritaJejaring.co.id
 - [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore
-- [Chine et Asie] GoldRock Fintech Group (SEHK:8279) - Stock Analysis - Simply Wall St
-- [Chine et Asie] HUTCHMED (China) Limited (0013.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Chine et Asie] Wall Street's 2026 China Stock Calls M
+- [Chine et Asie] GoldRock Fintech Group (SEHK:827
