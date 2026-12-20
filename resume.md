@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43375.43 EUR, jour -1.71 %, mois -23.22 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43284.83 EUR, jour -1.92 %, mois -23.38 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] OpenAI faces tighter terms from lenders on AI chip financing deals - The News International
+- [Rachats et fusions] Affle 3i updates on acquisition of Perion Network - Business Upturn
+- [Crypto] Weekly Summary: EU Sanctions Target Kyrgyzstan’s Crypto Market, Russia Revises Taxes - ForkLog
 - [Anthropic] Daniela Amodei’s Anthropic stake hits $37 billion before Dec. 21 - TheStreet
 - [Anthropic] Missed Anthropic? Here’s How To Get OpenAI Exposure Ahead Of Its 2027 IPO - Forbes
 - [Anthropic (FR)] La dirigeante anthropologue est la femme la plus riche d'Amérique malgré l'absence de formation technologique. - Vietnam.vn
@@ -459,7 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] UPS (UPS) Stock Could Be 47% Undervalued Despite Freighter Order - Simply Wall St
 - [Petites valeurs en croissance] Coinbase Global (COIN) Is Rolling Out Tokenized Stocks And Perpetual Futures - Simply Wall St
 - [Défense, énergie, matières premières] These 3 Stocks Led Wall Street’s Biggest Gains On Tuesday – Here’s Why - Stocktwits
-- [Crypto] Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - Nasdaq
-- [Anthropic (FR)] « Winter is coming » : après la folie low cost, les modèles d'IA chinois commencent à se refermer - Les Echos
-- [Bourse de Paris et Europe] Les actionnaires d'easyJet approuvent son rachat par Apollo pour 5,7 milliards de livres - Bourse Direct
-- [Banques centrales et tau
+- [Crypto] Billionaires and Long-Time Bitcoin Investors Are Se

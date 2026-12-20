@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T14:44:30.857597+00:00",
+ "mis_a_jour": "2026-12-20T14:51:05.768052+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43375.43,
+   "prix": 43284.83,
    "devise": "EUR",
-   "jour_pct": -1.71,
-   "mois_pct": -23.22,
-   "volume": 88.06526028,
+   "jour_pct": -1.92,
+   "mois_pct": -23.38,
+   "volume": 88.1674095,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "OpenAI faces tighter terms from lenders on AI chip financing deals - The News International",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkppb0Zidk5MOUJUcXRXZGtXNktwNjd5eWh2am9tTWcxNWhteWtPS0xVSFJsaFVlSy1ydHFKUThaSkl2NEE4MWF1SFVNUnRUQVB0M2RqNmc5Y0JNQ0FvNlJTM1lVSHFfYUVSOG55TnFrd1hZeWZ5b1hLUHY4MzJFQWRXZUhOYzgyZUF1TXRmQmo4YVQwUDJHZnZXenV1NGJNZXREeHdzMnFZSG440gGoAUFVX3lxTE8xQ01xUnowQ3pJcTRsbklwbjBtaElYWGxtUGZCNHYyeVZZVHd6dWhSZXFMWXFaRFBkQ29BcTRYVmx1eWF3WTYzdUV3dkx4VG1GOEl2UVQybHpUb0pORFhjWEFBTDFJVzNsaFpFcDQzdlB1a2lEUUNUSHZUQ2g5amxVYkRUbVdtaExJZk1uU210ZllKT0hkTjgwQ19GdTBiQjhHNWVQakktZQ?oc=5",
+   "date": "Sun, 20 Dec 2026 13:10:00 GMT",
+   "vu_le": "2026-12-20T14:51:05.768052+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Affle 3i updates on acquisition of Perion Network - Business Upturn",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaTh5ZmJGZWZFOG9KcDA4RVlfWF9mTnRYMWRXd2JjX0prUU5OYmdySnFOTkQ1R2YzVFNxbmVadlB4VVlsTWdzZGdoX0tLSzlHeHdrWkJQVHpQeF9yZjRBLWxUZUIwSThWWFpSSmlsYS1wczNIb3VWMUNVX0dKRURxUDctZGw0dFlYYndSdjIxVQ?oc=5",
+   "date": "Sun, 20 Dec 2026 14:44:31 GMT",
+   "vu_le": "2026-12-20T14:51:05.768052+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Weekly Summary: EU Sanctions Target Kyrgyzstan’s Crypto Market, Russia Revises Taxes - ForkLog",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQak1mbmluRzQyUWVrSlE5WDhGcnFOaTh5U00wWjlEdWMyMW96VmY2dzR5b2F4eHhGaE90U1hPcTR3T3hrSUlFV0dIT2IyalBhbGYyQXNUaEhFZTNCbTdHZ3JZYnB6dmJ6S1NzdE51ekNnR3FIdDZ4cGtUT3Y2ZlZ2dUYzVDBGaUh4eUFEbm4xNG9jNUliRzg4X0VXbFBDajNnd1Judk9wT3o?oc=5",
+   "date": "Sun, 20 Dec 2026 14:32:52 GMT",
+   "vu_le": "2026-12-20T14:51:05.768052+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Daniela Amodei’s Anthropic stake hits $37 billion before Dec. 21 - TheStreet",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
    "date": "Sat, 19 Dec 2026 23:58:02 GMT",
    "vu_le": "2026-12-20T00:50:51.915617+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans \"renverser la table\" - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNejRuWl9vbFhieUFqY1l0bjlVd2htUFdYUXlSNHQyZXFNc19fVmlrNnBkcHI3WFpHTV9Ec2FFWEdzUG51akJvcW41V0NtOVhfQzRvRXdwNmtOSUs3eVpsQ2JWWXN3SGhTVlV1SlNqVmU0emlGQjJJTVg2TUJzN3FGUmxPLWRMbGdCMTRYWE5lNm1QTzFLcGY4WktwRUhPeXJsZ09kMVRKNWg5bkptZFNRQW1WY2s5X0JFQUdaZ0JOdVRzeEpMRGhGZlAxWHc2M2pTR0JGbGZTV2dENFV2YlpTbVBiUjBxMk84d3ZTYTBpQUlQWUtURmFGLUhNbkxvQ1lvTi1XaHJZckR3WkFoRDhRbDk1ZTJzaXlIUW84dUFqLXM?oc=5",
-   "date": "Sat, 19 Dec 2026 20:04:00 GMT",
-   "vu_le": "2026-12-20T00:50:51.915617+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Zone euro : La BCE relève encore ses taux face à l’inflation, au risque de freiner la croissance - lecourrier-dalgerie.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeV94NXBPOWU5eGRlZzhDWWswRFB0bGpObVFOcFkxRTZ4SExuY0E1dklqc09iWGVEUFRZbnNQSThCdkZ1U05wbXVvcjd3MElFc0dqMUsxN3pFUUFYVjdLWmZ3Tnl1V1lkeHpjZF9FRVkweFlQLUdmTUJJcHJvOHpwTlZhQkNhTy1XTWhLa0YyRHFMWkN5R1JFdkp6QnBWZm5vdHcyTXFyQXVaQllWQWlvMFQxSXo4R1M5Z21HUl9qMjByeXc?oc=5",
-   "date": "Sat, 19 Dec 2026 23:22:00 GMT",
-   "vu_le": "2026-12-20T00:50:51.915617+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique interactif du cours des capital-actions Getchell Gold Corp (GGA1.DU) - Yahoo Finance France",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LdGRCQTFtNUtReUdpZkpvYy1Ed1NWdTlIUDd5aXBWT2s3NGR1ZlNYekEtbnpRLWlXSWU0czZ5UnBLaUVZcGc0dV9JdFV2eEZpRDRybHdpZTd3RHhBTHc?oc=5",
-   "date": "Sat, 19 Dec 2026 06:25:05 GMT",
-   "vu_le": "2026-12-20T00:30:37.626281+00:00"
   }
  ],
  "erreurs": []
