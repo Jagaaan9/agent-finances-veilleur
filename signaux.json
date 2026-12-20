@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T08:25:41.623939+00:00",
+ "mis_a_jour": "2026-12-20T08:30:39.788294+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43573.62,
+   "prix": 43685.18,
    "devise": "EUR",
-   "jour_pct": -1.26,
-   "mois_pct": -22.87,
-   "volume": 34.83353351,
+   "jour_pct": -1.01,
+   "mois_pct": -22.67,
+   "volume": 34.90153155,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYml1aERUQ2stQ2taak1mSzdDWXpNU0ZoODlCMW9OUHB2Q1p6MW45LVVBLVYyMHY1dFVDTGZpblYwcTNYV1Q5MElFMl9rX19XZkNMMzlVeDlrYkNScVV3VVNIZG11bzg2T0FuSkRHUVdLWnhUMXZqMzRDR0dQWjRIR3V3SE1NLWdocGQ5em51X09OTDdJZm5iMEdFV3hVa3BncGxwa2QxZmI3SllTS3k0UGhQUFJPQ1E4LXk4?oc=5",
+   "date": "Sat, 19 Dec 2026 19:44:41 GMT",
+   "vu_le": "2026-12-20T08:30:39.788294+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Outlook Therapeutics (OTLK) Stock Looks Above Fair Value As Shares Fell 98% - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQkFueklSZ216cWprTW5RNmhkdFo2NzNNZW95UUhEQWhqMXVvbzhZWlFqVmFqVF9MdlRTSV9kcC1uZFNLdDhmQVE2czZ3SENaV3djbC1kX01qLUE3VXkxMHpra0tFbmVud0RaTUhLbGZHMUs5VUpDd21EbWJMS3Y0bm1hVG1mSTBaaEJJcnY4Zl8yQVVsX3BpTndkeXZ3U01yMVMxVlBFanN6bHpaM2w2bUEyZFNQYU45dVFsQjZ5bmNZNXZ3RXdFWW5Ba3pUTnNOOVJ4MVJTdldOVjBkYlFYRVFBblNQUU1pRmfSAe8BQVVfeXFMTUtSb0huWVBJc1hud3NFb0xVM1FUMHN3SzhCdzNlaEdpWUhEQ09FRzZTTVRXV3ZMLWg4QXQ5SmpKa0o1cXl4QUlhcnFWUVB1WmFSMXcyMGJOUzN4NU8tbFBaTURmNWJaMDZ6azNiMWJSQ3NyRlRSSDBLRHpaWkNvTExBSm5jOWkyZzNmU3Vram9DOVZFZURuaW5wQmNYNTRMZHFMd0ItTkJLeHA0LVpGMkctaFQzMHBHMExLMGJkWjNuaE5pRFk0YUVreUFmRmRlTHJiUWc0RkVpSnlVcjJOU1ZNb2xpeWhzTFBDcWNTQUk?oc=5",
+   "date": "Sun, 20 Dec 2026 08:07:54 GMT",
+   "vu_le": "2026-12-20T08:30:39.788294+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "What Does L3Harris Technologies (LHX) $1 Billion Virginia Expansion Mean? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3QzemZQTVVzbFl0ejVwTml2M0dQLUYydnI4emVvX0VhQzlIZmUzdFJGWGswV3hQX0xPVTJkUVpPLW5yOFFLZEJfb1pCUVNKVm1PTzhIUEFaNzdFc1diZWNRZy1vMlA4Sy1lbC0xbGRSYlBNdHp4LUVkS080cDYzM09CUnM5ZEl0NDhVS0FteUd3Zm41N0FyeXl5Y3lTYTNyYlRYbWZ5UjVyQnpab1YyZWVld2E3RExLNjI0N2x1c2lfbjl1alhyV09jVElWd0swLW1JYVVxTk5sQdIB3wFBVV95cUxOX2tEdl9udVlEb3N3YThSdTlvQ25JdGlmNXFpRGZJMG5oSEhCeWQyRDFVR2QwMUdQblFCTEhEMTNvMWJKV3RzMFk4U1B4NXNrdWRvOElUZ0N1WmJockxZejZFTUVscXROdWM3T2gza2Etc0dPNFRUTGx2NlVNTUxvNXYzcHVfejVPRmZLdEZRNWVsRndGNEdrN3c2YzVGOE05TWF4REtvRFUzbVJSVlNscnpja2JBMWxzUUhubGd1TjdrZWo1NmFlYUtqNmtlLXZWdER2aVBhRUtudzUwTDlr?oc=5",
+   "date": "Sun, 20 Dec 2026 08:08:51 GMT",
+   "vu_le": "2026-12-20T08:30:39.788294+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Aave Turned Crypto Market Chaos Into A Near-Record Month, But Its Lending Business Took A Hit - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVDJkR1R4YkpCWDdHblhHakJRQ0tDeF9WRDRfNTVNejlFV2FLczU0TkFMaS1UZUFZWkthWkQ1NHVFek5MaDZuTjJWQjU0dWdUYU1UQlQzZkhqV3V3VFpmcDJTM2RXR3B5UnJ1cVpWWEd2MGdBX244V0hHcXJQcFhMUExuNDJjcUYyN1FsdGp2cmlua1o5VktBSTNMM2w?oc=5",
+   "date": "Sun, 20 Dec 2026 07:58:00 GMT",
+   "vu_le": "2026-12-20T08:30:39.788294+00:00"
+  },
+  {
    "sujet": "Chine et Asie",
    "titre": "China Stocks Lose Ground as AI Optimism Fades - Limapagi",
    "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GTVRIcGw1cVFoYkRWYmxValNJM01NdTVhTVVwaWlVc1NrcUx6Vk9yd0FPRUxldU9odGpuY2ZJYUdJWWlrYjBvdkxsM1ZGLXMzc2RNTUpDdTJoLU9OWWlYcG5sclp3Z0xt?oc=5",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTlBRjJxc2FUWDBmMzN2YUxwLTVhYk84NFllV2FlU0hlVVlwUGxIU2NubW1NX0wxX2hIdUFmek82NElsX3RoVjdFNlJjMEZYbmtQMWs1Y1BhS1N6a21FWG9HT0NobmdzbHpUUkFQOHBza2wzMzVaR29haE53Zy1Ic0x0dy11WjcwUkYwOTNSendzZHFkaVNSODB5b0ZRRVdLWUNmQ1VMUF9JM00?oc=5",
    "date": "Fri, 18 Dec 2026 21:11:15 GMT",
    "vu_le": "2026-12-19T19:40:39.994303+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "CATL Sues U.S. Department of Defense Over Inclusion on Chinese Military Companies List, Says Several U.S. Firms Ended Cooperation - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xSzlvZDMxQko1bHBQbWEtQ0FSUWg5MXRXNE9Ed1NvNkYtMW03czZ2VUVrUnY2VTdpZDkwUUszdEJEY3JzNjZtbUpYM0VvNDc0SUczaE5ldkZfWHZaRzR0WDk2Mk53ekVqbllucmw4WmlyaXF2OUE?oc=5",
-   "date": "Sat, 19 Dec 2026 08:35:00 GMT",
-   "vu_le": "2026-12-19T19:40:39.994303+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin (LMT) Won $34 Million Guam Defense System Prototype Contract - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORnlMbDlKR2VrenhheW9LcVY1MjZaUEtJMzRFTnp4cEZFZE14M3JhS1JXRER0RmZsX2lwY3p5b2EyR3VVVkl2SXVhay1NYllwU3ZyTzRSVDkxNkZJN0lRUGZaWGV3THJhQjJXWUhBcVBLcFdjMWdxU3ktY0lMMUZDSXVTSXpFcFpVeWp6UnM4QW8yUGVQcGZ0b09VbWt1eTNORUJ0alo2WEx6V1dDa2JVRjRQcUlyeFQ0Q1NZWVEwZ2x3QmpZTDVHcXRTbUU4dVoyQXfSAdcBQVVfeXFMTl9mOWZ4NnJjZTM5RmJWTVNSMUxWQ1NDaHFicjRjRGpHdWJCdWN0MUVSdTd4U3FmSnZrNHJCc2Q4TElFbWtCaVV5VlFFcGk0R2Rncm1hdTJNQ1hzelhzR1RrTEN5NFFFVktid3YxdUViN0xwWUFKQlZfcXJHWk5ud21lMVc4d3VDY0dETGZIZTAxMkdObUN6azBHYWVSVXg4cFZsRkQ4OUxrb0xxYWRRNW9OMEF4dlRnOVhvRWJ1YWVvdUx2YXpBeS12TTFMU2FBcWVUcUR4ZWM?oc=5",
-   "date": "Sat, 19 Dec 2026 08:11:04 GMT",
-   "vu_le": "2026-12-19T19:40:39.994303+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "[Calendrier des marchés mondiaux — 4e semaine de décembre] Les prix, facteur clé du rallye de Noël… Les indicateurs économiques américains se concentrent juste avant les fêtes - www.theconnectmoney.com",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wOURPejhyZVJiQjgxanoySHVzZkhYMzBmc0g5UjBObnJwOVozLWVXYXJCQVdablpYZlktSE4tREZtSW85QUZlZEZBNWNFSjNVMEw3UFptNlBrd3kyMndwRw?oc=5",
-   "date": "Sat, 19 Dec 2026 03:25:00 GMT",
-   "vu_le": "2026-12-19T19:30:38.807293+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "What Moved Markets This Week - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82U1kydDdoNVpIbFBsTER6OHVPTUZpdjA1d1BwaDExb1M2OHlBc2dtb3JSaEJXMXh5WjJDWmU3UGhFdnRkWWZOS1k2V05NVy1OSGNZZ3ZiQW41dS1fbG5zck9yRnlwc1l4cUZMM2tQLUlmakUyZG45QQ?oc=5",
-   "date": "Sat, 19 Dec 2026 19:00:28 GMT",
-   "vu_le": "2026-12-19T19:30:38.807293+00:00"
   }
  ],
  "erreurs": []

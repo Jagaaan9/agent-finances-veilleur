@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43573.62 EUR, jour -1.26 %, mois -22.87 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43685.18 EUR, jour -1.01 %, mois -22.67 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace - TIKR.com
+- [Petites valeurs en croissance] Outlook Therapeutics (OTLK) Stock Looks Above Fair Value As Shares Fell 98% - Simply Wall St
+- [Petites valeurs en croissance] What Does L3Harris Technologies (LHX) $1 Billion Virginia Expansion Mean? - Simply Wall St
+- [Crypto] Aave Turned Crypto Market Chaos Into A Near-Record Month, But Its Lending Business Took A Hit - Yahoo Finance
 - [Chine et Asie] China Stocks Lose Ground as AI Optimism Fades - Limapagi
 - [Intelligence artificielle] Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - Stocktwits
 - [Défense, énergie, matières premières] 3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch - Yahoo Finance Singapore
@@ -455,8 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Anthropic négocierait un prêt pour des puces Nvidia - NeoTeo
 - [Marchés mondiaux] Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com
 - [Pays émergents] iShares MSCI Emerging Markets ex China (NASDAQ: EMXC) Stock Price, News & Analysis - kalkine.ca
-- [Chine et Asie] How Hong Kong’s building cost crunch is forcing a rethink of industrial projects - South China Morning Post
-- [Résultats d'entreprises] AI Chernobyl warning! Google DeepMind researcher exit raises concern over AI-related safety risks - ET Now
-- [Petites valeurs en croissance] Is First National Bank Alaska (OTCPK:FBAK) Undervalued On Its Capital Returns? - Simply Wall St
-- [Crypto] XRP price at Dec 19, 2026 at 11pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic
+- 
