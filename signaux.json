@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T17:00:39.928591+00:00",
+ "mis_a_jour": "2026-12-20T17:10:41.093751+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43833.8,
+   "prix": 43867.66,
    "devise": "EUR",
-   "jour_pct": -0.67,
-   "mois_pct": -22.41,
-   "volume": 101.5471258,
+   "jour_pct": -0.6,
+   "mois_pct": -22.35,
+   "volume": 101.95867394,
    "volume_relatif": 0.48,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Perion Announces Next Steps in Merger with Affle - Business Wire",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU25jVkE3cktmUThtWVJRcGZtOXNZYXU3bmRCLXdmR054Sm1aYUZhbXMwa21PMzRqcHpHX0ZlTjU1ZFpPYUk5NWR2VS1GeE5SLTVfYkdNVGpGd0k3NGpObnM2MlcwdG56UVZPeDlPZ0h3RVJVOXltTVEwZEZZQVJwN01SWmdGZFd0eFgtXzVxcmtab0hHdU1ic3BwRkw3R2NSRjBUMmxUd1Q?oc=5",
+   "date": "Sun, 20 Dec 2026 11:00:00 GMT",
+   "vu_le": "2026-12-20T17:10:41.093751+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 20, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ0M0SVBiN1JhU2NvelhFUUc1VW10WlNuX0ZOc2s3eUdjSUlOREdOdWh1VlFqbDdUQnNGMHdFY1czZ0ozUUxTalRYWjVHeDZGaDJsbTJjaGxWbmxkdVRCd0NXazM5SDczcXdDVzloQkJNNHI1R2daQ0tYbmFaVENZQnR5NFNuWGNkdDMwVHlEeTE3QXJHMXh1dVUxVkdXdHo5XzFVT0NnYUhpRkpoRnc?oc=5",
+   "date": "Sun, 20 Dec 2026 17:07:51 GMT",
+   "vu_le": "2026-12-20T17:10:41.093751+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally - The Globe and Mail",
@@ -6551,20 +6565,6 @@
    "titre": "Graphique action NVIDIA en temps réel - Investing.com France",
    "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84Mkt2bTdrc0ZZS25TU3VEbnFxd0FKOVhJSElVLWJoZmNSN2hBMTRTZVpBNzh4cTRzRTFydGdxZ2FEWUZyNFNnY2VXVU5acm9UbkdubWUzek5ZbWtUZEoxMQ?oc=5",
    "date": "Sun, 20 Dec 2026 00:42:55 GMT",
-   "vu_le": "2026-12-20T03:40:39.443003+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Petite pause pour Sanofi après cinq hausses à la suite - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOREhHeFZwM0tuajFFRnNmRUh6eDFRWjVOYURMdmEtSlAzbnhiOXdEaXcwbjFwV2RWNUx0SUIwS0J4bDlxNnhuaHNMNVlDV2FqNlJHV2M2V2xYUnRPZVdCS1ZlQ2N2UlpOTjNMdU5BVUlSMFNYVjV1ZndFczRDWUtTY21zaE5MMVNrTGRkclpRWXZYVmJSODF6YzhEUkJ0d3dZQS1LX1VwNE8wNEVrYm1UaWNsLVRaQVRFcUp2TnlXWnZZUXVFZzJwejRQLXkwZlV1eHh4aEl1SmdqanFINlBrNDkyd0JWWkxZS1BLUjFFZC1QdHJhMnVTczA4Mi04N2k1R19SM3V6VjEweG9FalB3Wk1xWEl5bC1oYzRZQ3Jwclp2NXBSWGFkLXFfRWhFS05FeHFyZUQ4RQ?oc=5",
-   "date": "Sun, 20 Dec 2026 02:15:00 GMT",
-   "vu_le": "2026-12-20T03:40:39.443003+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
-   "date": "Sun, 20 Dec 2026 02:30:03 GMT",
    "vu_le": "2026-12-20T03:40:39.443003+00:00"
   }
  ],
