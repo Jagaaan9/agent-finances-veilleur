@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T04:40:40.281295+00:00",
+ "mis_a_jour": "2026-12-20T04:50:48.647313+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43512.05,
+   "prix": 43544.37,
    "devise": "EUR",
-   "jour_pct": -1.4,
-   "mois_pct": -22.98,
-   "volume": 26.48722171,
+   "jour_pct": -1.33,
+   "mois_pct": -22.92,
+   "volume": 26.51832297,
    "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Alphabet stock to rally 82% in 2027? How Google's AI chips can unlock new revenue stream beyond Search, Cloud and Gemini - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZHFSLXV1TU5YakdfVGFrZlRTbWM0alRwNmRHWEhIa1Vxbk1SclhXSHVnQ1pvOXk1VVVpWWFVNmwtSElCcnAzZ0lXSnVnTmRuMHFXclVNYURHZjdleWFfaE56Z3VUN1g5UTNPejRXaTd3YVlFUFVhQWpLbFJMM2pEWFpqY2N5eHJpVXV6X0NPR1o2eUt3dDl2NFBUZUxIXzI1SWJrU3Q3cVlKelctQ09aS1Y5bVNHX0trcEx4REtjYURxbFlpRGRZa0lTbzZud0dCVkp4Q3NtVFB6aG5PUjRKZXFlMXd4SzNwX3NQdERsR3JfUVRMX0tCMnFaWXdaYjdrS29GOFFCOTRteTIwVkpLc2h1ZWg?oc=5",
+   "date": "Sun, 20 Dec 2026 04:44:09 GMT",
+   "vu_le": "2026-12-20T04:50:48.647313+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "[La lettre hebdomadaire de l’investissement] Les actions rebondissent, l’immobilier recule, les taux montent… Où est passé mon argent ? - www.theconnectmoney.com",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mY0VILWxqTzhRVTlzdFhOcUhyRjRvMjlnd21hR2ZzNGRmZkdoSHp0R1k2ZFAzeFpvLUo5bDdRR08yMm1PQm5qZzZWQm53Q005SmlvNGk0QUU2eC1aZ3B5Wg?oc=5",
+   "date": "Sat, 19 Dec 2026 23:57:00 GMT",
+   "vu_le": "2026-12-20T04:50:48.647313+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Buffett’s ‘be greedy’ advice resonates as markets correct - InvestorDaily",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUVlhd19DNnUybXFQVXJkZUNuTTE2SDQ5TUpTSm1vTWExbE5XS1BRelMzOFhXalRtaElBOW9jQWhrQU13R0ktc3VTdFUzTTNWeDZrUTkyRG9aWUhza0FHQjhKRzg1SUREenRUUXlSX0F6RkpqVFhyd2N3b0F4eHRyTC1Nc0FXcmQtUmdoNjV6Ykowdw?oc=5",
+   "date": "Sun, 20 Dec 2026 04:04:22 GMT",
+   "vu_le": "2026-12-20T04:50:48.647313+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors? - TechCrunch",
@@ -6544,27 +6565,6 @@
    "titre": "Why Micron Stock Is Down Today - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNXV0QUxpc2VSYS12RmdTZWRhWjFmZU00eHlSYzJ6Rm1wMDhVNlNxREFpYk5LVzltY1hidWNaZ0FFSFpVSWN1ZmRXMkJ0UHZQVWhEeHMwajZjWGpzTnQ3RlVRblJoNGZhT1NuV0dyRjRKYndGSVd4Wlo0S0RhOW1EcWhyRFhoUnc5bzl3X0dXOWM4M1p5SGRfTjRWQk4ybWhHaGlycmJuV1hmUHk3dVRpTnNjOA?oc=5",
    "date": "Fri, 18 Dec 2026 18:21:20 GMT",
-   "vu_le": "2026-12-19T16:10:39.370512+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "“Three Earnings Seasons of Amazing Earnings” Went Unrewarded, per Mike Santoli. Micron’s Beat Tonight May Not Be Enough - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdV9SMndxbkhTV0F1bk96ZmNDckRwN05KV1c1WnVxZmZjRzlHdjh4TW5maE1lenRWYlNtdXpqTHNYZTFFTFh3OVNyUk0wb3owVmdLS19oY2hIVW5RZ0IzX1duQW1tS2NSbHdpNHRfdEx1cjFvZ0ZWUHA1VU5WaGtmblFLNllnWWQ4V3lFMFZxaGFUVUhJeTgyeE1BUXNPZmM3aDVTZ1ZyUlNVbzY5V3V3VlVLOXpNX2JRS2VUVU9Kbmc1RllNT2pkejcyVEpCTndjMUpEZnJWTTFBYmc?oc=5",
-   "date": "Sat, 19 Dec 2026 04:30:00 GMT",
-   "vu_le": "2026-12-19T16:10:39.370512+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "BlackBerry Rallies on QNX Beat, But Future Growth Already Priced In - NAI500",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdjZvSGJNRUhTRWFRVDBKWmFDRXI5WnVpZlVQekpJb21iako2cjU1ZDFMTXNnekdtNWs1amUyMk52cTUxYXY3NnVubWhmMlNRNzlmclg5aXVuaElmTE0yZHRfaXFyZEJBNVdGWkhnWlI0LUdGOEMwVzV5bVBHaGhLRWpSRDZXMUgxeHktM0dhRlpjNHlTS0tibUNsTC1uUFVM?oc=5",
-   "date": "Sat, 19 Dec 2026 01:03:53 GMT",
-   "vu_le": "2026-12-19T16:10:39.370512+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Goldman's Donovan Advised on $200 Billion in Pentagon Deals After Feinberg Pressure, Bloomberg Reports - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BMWlvb1lzbDBwYlN6aElTQVRFWHliTmFkMGRsS3dPdEkwaVR6QVlmSW90Yld4ZkRaQ3NYRmxudEZwWWU3UnZ3Um9hdmZXd1BtVUFydS1WUkZLQlU?oc=5",
-   "date": "Sat, 19 Dec 2026 00:08:00 GMT",
    "vu_le": "2026-12-19T16:10:39.370512+00:00"
   }
  ],
