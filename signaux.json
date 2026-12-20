@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T05:10:38.299727+00:00",
+ "mis_a_jour": "2026-12-20T05:20:40.109102+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43498.52,
+   "prix": 43496.7,
    "devise": "EUR",
-   "jour_pct": -1.43,
+   "jour_pct": -1.44,
    "mois_pct": -23.0,
-   "volume": 28.54369157,
-   "volume_relatif": 0.14,
+   "volume": 30.64129962,
+   "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "4 State AGs Cite Ex-Staff on OpenAI, Anthropic Safety - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzZzbVlVMXdXU05MMDFOdDd1MjQtVkdKMnp3TjhKWHFPbFBTRTl1V25vNjlzWWJVVHlFNzdkTmlCQ2ZZaW1zTWcwcFRrenpOSHo3amlWXzY2R19CUWh5Yk0wRHM1eWZVLTVsYjBfZkhhbVdmdHZuOXFqS1NVUDdrcTlza1dZZ21BMG1GdlRyQUZQR2EzaERJ?oc=5",
+   "date": "Sun, 20 Dec 2026 05:13:17 GMT",
+   "vu_le": "2026-12-20T05:20:40.109102+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic dépasse les 2 000 milliards de dollars de capitalisation boursière un mois après son introduction au Nasdaq. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaVVXWUQ3UmJtUXBtVmhESFFHTVdUZC1qWUJiOG5KT0dPTnRWQ3ZoR0p6N01oZlBEajhHSFNDVmRZWEdzbWdSZjBGejRqaEZrM0I4dlk5NGJ6ckNfVG04RXhBWDRYMzQyeEk4NU83cTVtSHFHU2xFYUw2Q1FVUXNCaTFHbU1XSVNTZDRWcWJ3OEU3cTVY?oc=5",
+   "date": "Sun, 20 Dec 2026 05:18:21 GMT",
+   "vu_le": "2026-12-20T05:20:40.109102+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge - Yahoo Finance",
@@ -6551,20 +6565,6 @@
    "titre": "How China ETF Partnership At iFAST (SGX:AIY) Has Changed Its Investment Story - Simply Wall St",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcEx4WnJhQ0hicXpmVEhMVjEyN0tmaTBuNjg3R0JfanRSNmJlNm5vV2RxeFV1WnRiMHAwTVQ0U2J6TGNacnlKVmZZcjc2R2NxRW1QUzhPYWNMOFdmbmlHb1BOcWs0dGFVdWVIQlYydWxYZ1hMMFdRSjh3QU9DMXpFN0x5UExFZDdBUlR5RWhGcHZJVmNDRjNLV0h4Y0FOc202eGhxSW5nWHpFeWhtZFlEV3BWMDlEVC01Y0Z0OFoteEZLS1JTVlNFY0JyMndPeFdOYjU1US1OcWHSAd4BQVVfeXFMTWJ4bVdmWDRuYnpIaTJ6QVRvYXJYRGNlZHd5R1U0TUhQQ0xhLU1HR29HbmZOaFQ2TXJsR3ZtOWUyZUJxckhmdDRSLTlzLUlucFlzYjJ5QXpYem1BTWoyaVQxU0VLTnI2NkhwU0wtX1JNQW91UElPSG5pT0ZFa2dBZzFlM0w4Q2hWQV9BeVl2V0xvYkZuSTR1Zm9vQll3bVZ5VGpPdTVuX3dSLTBEQmp1T1BJMURtWmpKblRSYTRZNHUtbzN3akhibmJEbjQ3Y3lZU3J3aGZwUjlWeUJ3NERB?oc=5",
    "date": "Sat, 19 Dec 2026 16:10:58 GMT",
-   "vu_le": "2026-12-19T16:40:40.498023+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 AI Chip Equipment Stocks To Watch As Big Tech Keeps Spending - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWJIY1JmcTNtSUxBdF90WHZwZ3FfNzByT3hwa3JEMktmNEhLbEN3MjB2ZzVlRUlIdHEtamMxUlAwTDl6WjVVeFQ0NEVnT0ZqR1BFUWVfdlNaVU1fbm5LemozRWNMcVlLUlJOSUYxYlF6YWE0ZDVDZmdYYnBubTBoUXlhS3plUS1JX3VLMnVpclBmclRi?oc=5",
-   "date": "Sat, 19 Dec 2026 16:09:52 GMT",
-   "vu_le": "2026-12-19T16:40:40.498023+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Polish Mining Group to acquire Węglokoks Kraj in state-owned coal sector consolidation - CEO Magazyn",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9kRWRxaHRjbmwwbWY1UGE2MTFNQ1N5TWFaV0MxazBlaDVyVHo2M1B2Nnc1WjFPcEZBdHlQV2tEZDNMLWwtcVpPaG0xQ1J0d1dVdjZZbDUyaHFGRjV4MDVmRnNnZXdBc05EN0pNS2FOdjlRTEpp?oc=5",
-   "date": "Fri, 18 Dec 2026 19:38:01 GMT",
    "vu_le": "2026-12-19T16:40:40.498023+00:00"
   }
  ],
