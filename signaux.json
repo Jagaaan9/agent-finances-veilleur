@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T12:10:40.529156+00:00",
+ "mis_a_jour": "2026-12-20T12:20:55.775991+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43615.09,
+   "prix": 43617.33,
    "devise": "EUR",
-   "jour_pct": -1.17,
+   "jour_pct": -1.16,
    "mois_pct": -22.79,
-   "volume": 47.80291706,
+   "volume": 48.27122594,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "OpenAI : la fuite en avant d’un colosse non rentable - L'Essentiel de l'Éco",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVG11WGpTVnRTSC1QWHh6aGxSVTJDTVRhdmRkQ3pOX3lfTThaVTkzQy1PYTNlNjdsOGtzS284azc4dmhxVTlHWWV0Ujdmd0E2T2s3TFpjQTB2c3pZanAzNXcyeXlKcU84NEVDN1h0bE5VYU14bGJRNDAxM09mTE1pMVUyaDBIVGFWYlZR?oc=5",
+   "date": "Sun, 20 Dec 2026 12:16:00 GMT",
+   "vu_le": "2026-12-20T12:20:55.775991+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Agenda du jour - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0FSWGNFY0U2NlJiRmhCMkdXaVRIazhpeTg2MUR3LS1fVWZfaEctc2RlVHE5d1cyZmUxbXctXzdOT0s1SGxSY1h2UDhRQ00yb19XZi1UQXpKZ3ZlVXRnSnU5TnBPeUF5NUdiOEdRTzhRUEJjcnh3WFd1WW02eGpZRFJFa29PZG04MzJNalRDbmhpbTJ0SXc4c2txWVlJbjRmcE1JT0RYLVQ3MmNWeHRDdXhIeDRMZmR0WGFmQw?oc=5",
+   "date": "Sun, 20 Dec 2026 09:39:00 GMT",
+   "vu_le": "2026-12-20T12:20:55.775991+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Gemstones losing lustre in China as investment assets, but gold still shines - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM25TWEdzMTg5T3NtOGZ5dnB2Y0VnOEc2Ymp4Q1VjSXk1N3Y2MEgwNlhuU01SbGVqbjVOdXg2RHdPazRMSlctVWl1dDVpSFI1amFkQTdycTNQRG9VbUZ0Uk1weXF0VHlQb2xmTFNFb091NHZjOXEyamc5UDRHcTZWdDdKdjBDNGZLRlNxdnM1S21XWUFHLWFtMUZjVEY5ZU5Xd0lieDZyNUtSWHliVE1Fa2FmUlR4UEF3cUJLTFdaNk9xT3BqcWhKTUlSMkF5QdIBzgFBVV95cUxNUExITlp6Mmc4OGlCTjNnNFE3QlA0Wjg2SGpTMWRfY1RLZmtZeWwxUUNNTEx1MnR3MVFSaVJZbzVjOHFKMmtiaVJFWjVHVDlOYVg2c3J6ZHhTUmtnRDFoZE1XbUlmTi1NazkzLU1WYV9Fam1fOXJoNV92SnFGNGtydlppbG9JZGRJLS11U3RGeVg1eWQtTzhEdzQ5a0JWbDZ6YlNFMGhXYUpkYjBGeWcwcUZTdUh2Q3hXRzdwRUtyTXF2S01WSE5YcVBfajcwZw?oc=5",
+   "date": "Sun, 20 Dec 2026 12:00:07 GMT",
+   "vu_le": "2026-12-20T12:20:55.775991+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "XPeng is reportedly spinning off its Turing AI chip unit for outside funding - ArenaEV - ArenaEV",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMUhuVXZNdjQwU3VHQjh4LTNHdnYycVo5akdvZl93ODE5ZkRhQmZvWFg5RFBzUm5uRHlaZDZ2SzVnOXF4MUlUdC02YVJWaWpWeE1fM3RObURIZUVoa3l0WXZIeW1IU2dlaUd3RXpoOVluZXhZYmpOQ2ctUFlvMENWN0tDcldfLVBEa3NzcGpZUFV0Q1pxZDBqSVAtMW9KZ3B6TlBWbV81UGhfS1VCLU1LUnlLSjjSAbABQVVfeXFMT2s0WWhWZ0x0OWtmNWY2UWx3RXNYTkJmODRzY2ZnV1gxSmZrUlR5UE9MdXJjWVZ1UjYwclJySXZ1MnZYa2o2MlRSMDdsSEFQQ2FCc0dDV3REaVNjdDE4ZjJhbHpOU3daMjRRSmF5Vm95T0xuRFhQYnBFYmpqNXRhbzBrUi1QRTlhX2dBdTZUTzBWSFVoZ2hKcGNDUHV4a3A5SEllSVhibW5BVG5KX0otSVg?oc=5",
+   "date": "Sun, 20 Dec 2026 11:29:02 GMT",
+   "vu_le": "2026-12-20T12:20:55.775991+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Royal Bank Of Canada (TSX:RY) Stock May Be Undervalued On Yarra Deal - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQUpPSTA1V2NyX2NZRDBBV0tBNndzTUw0dTE3N1Z3U3hrbEpaLXZVQVVpcnZWS0VORVJmZl9TR1RMNXpJOTBqbm4xWVR2UUVUdG01YnF4elBKWmh0Tnh6bXFieFYydXB6WlE3TjVXTkI0bzJDLXk1b3pBU3VkWkZseDZmOHJtalMxZ3JXdGVVUmt2UUp0N0U0M21QUGFpTndGMVFjOGp6SHIxTlY5UnFsNDN2Wmh3RWRUNmZrWU9JbTlCQU1ZU3VYVHBJWUdyY1g5djFRSw?oc=5",
+   "date": "Sun, 20 Dec 2026 12:08:09 GMT",
+   "vu_le": "2026-12-20T12:20:55.775991+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com",
@@ -6531,42 +6566,11 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmhXOFZ6Vk8yRk90ZmtCX3JSb0lvS0JWcDNPU2o0ejdzZ1hJZ0tHQ0ZpQmE0dHg1c1NqMjNETDE4aUpUOFZjaTNtUHlwMWhHVE55NEVfZk5HZ2VoRldtRWg3a2lUSmxuOXdocFZjRWUtakpTcWFiY1JOamVLMktWVXJvNExvX0Y0b3cxOVNKMm9fNVBE?oc=5",
    "date": "Sat, 19 Dec 2026 08:51:05 GMT",
    "vu_le": "2026-12-19T22:50:39.241335+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "S&P 500 Rebounds as Valuation Risks Cloud Wall Street Outlook - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3Y2otQU94TE1Bdk9lZXVuR1ptZXhVeTB0aXJsbGd0SS12b2VaTkhlaEZBYm9naGc2NkJON3duam5XbkRfYVNVS0EyeTAxNkthNnQxYUpYZnNIcURXcXNCR1JXRnhlMm85NjdXendWSjJTdFU?oc=5",
-   "date": "Sat, 19 Dec 2026 18:37:00 GMT",
-   "vu_le": "2026-12-19T22:50:39.241335+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le Flash Small & Mid du jour par Eric Lewin ! - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUnpDRlIwMWhFemFVU1BWQ3oxcHdzN2p4eW5sRHNOT3BYNEFxOURGZEpLdjh2TWdLUUJNdlY0Q1JuUzBuNkRlX3BkSXFQUFh4MWFqS1g5YUNPZXZpTEZyU3FWM01mVF9UMXRxUFpHbU1sQ2N3M1JkMjZjM3JraE5xSmpDSFpoc2JWZWhlWlEwaU05aWFjRkpaTFl0TDE2MV9vSDhuWDhhMHV3NndINE9QVWNqaHU1SzlhUkZtbHNFU2gyQlZVY3FxcE5xS19tVE1lVm50eFkzVi00ZUJkQlpGYlBpU24?oc=5",
-   "date": "Sat, 19 Dec 2026 20:04:00 GMT",
-   "vu_le": "2026-12-19T22:50:39.241335+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Tech's AI roller coaster rides into 2027 with chip curbs and credit risks - news.lavx.hu",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWWtzOXo5MUpDSUJPQzViRFNIb1BWOUdXOWRSQTV3U3dUZDBXMExfeFhHN3czWFdfUmV1UUl2Si00eURKNGxuSEJMMUFibWVzb2tEVzJpZ01OcDBxYjBIWUU4Y0F5bmt2RnJiVjJjczdTZmRxOEpzb09mSmRDYmYzSXBSQjZ5eWFwaUxsWUFlWjJhNWVSRktUbjVKRkY3amRESGhNdQ?oc=5",
-   "date": "Sat, 19 Dec 2026 22:15:48 GMT",
-   "vu_le": "2026-12-19T22:50:39.241335+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Trump administration blacklists Megaspeed unit, World News - AsiaOne.com",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUHotd2lzMnhoSFpkQ1cwRXNWYjY2cTBYQ2EyTFNFRmFFR0dqWjVocU5iVkVPYnRhcWd3cHp3b1dOcEdyLXlxb3RuWjhYUmpZTHBBYWJpejlOZTNCeXMzTngtaDJjaHJjRWFVdjVtcUhqeFYyZ0IwaEtsR2NvUktPSTNn?oc=5",
-   "date": "Sat, 19 Dec 2026 02:33:58 GMT",
-   "vu_le": "2026-12-19T22:40:44.608032+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist - CBS News",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMFVLdmR5R2VENmVSejZhSEo2MTRrTU1qa2RncmJ1MjhucnRBcTNFMzB5Y3VmOFNQZUI4MGZmVVhNYmhBY0dVenBpb1BnYWk3NHR1SE1JMnNpR01uTmdDN0hWbGVDS21PZHRvc05tSG10MjZIclI4UW8temllbVRkUGVkYU42dDlTallySF9USF95VUIzRS1fUGVR?oc=5",
-   "date": "Sat, 19 Dec 2026 21:52:31 GMT",
-   "vu_le": "2026-12-19T22:40:44.608032+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43615.09 EUR, jour -1.17 %, mois -22.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43617.33 EUR, jour -1.16 %, mois -22.79 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] OpenAI : la fuite en avant d’un colosse non rentable - L'Essentiel de l'Éco
+- [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
+- [Chine et Asie] Gemstones losing lustre in China as investment assets, but gold still shines - South China Morning Post
+- [Intelligence artificielle] XPeng is reportedly spinning off its Turing AI chip unit for outside funding - ArenaEV - ArenaEV
+- [Petites valeurs en croissance] Royal Bank Of Canada (TSX:RY) Stock May Be Undervalued On Yarra Deal - Simply Wall St
 - [Marchés mondiaux] Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com
 - [Marchés mondiaux] S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead - www.stonex.com
 - [Marchés mondiaux] Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Yahoo Finance
@@ -456,9 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Abrdn Global Dynamic Dividend Fund Q3 2026 Commentary (AGD) - Seeking Alpha
 - [Banques centrales et taux] Immobilier à Paris : les Libanais deviennent les deuxièmes acheteurs étrangers non-résidents - Le Revenu
 - [Résultats d'entreprises] AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey
-- [Chine et Asie] China pulls Dune 3 screenings amid row over actor’s robe ‘inspired’ by Dalai Lama - Hong Kong Free Press HKFP
-- [Anthropic] Anthropic Stock $155: 12 of 35 Nasdaq-100 Adds Rose Day One - FinanceFeeds
-- [Intelligence artificielle] Nvidia Leasing AI Chips: Vera Rubin Rentals Explained - shattered.io
-- [Pays émergents] Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com
-- [Pays émergents] NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News
-- [Défense, énergie, matières premières] 3 Bank Stocks Facing Rising
+- [Chine et Asie] China pulls Dune 3 screenings amid row over actor’s robe ‘inspired’ by Dalai Lama - Hong Kong Free Pre
