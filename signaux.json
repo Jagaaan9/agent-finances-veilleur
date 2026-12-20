@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T14:20:39.867749+00:00",
+ "mis_a_jour": "2026-12-20T14:30:53.435288+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43596.73,
+   "prix": 43441.44,
    "devise": "EUR",
-   "jour_pct": -1.21,
-   "mois_pct": -22.83,
-   "volume": 86.0034312,
+   "jour_pct": -1.56,
+   "mois_pct": -23.1,
+   "volume": 86.94106936,
    "volume_relatif": 0.41,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Dollar Wavers, Wall Street Bounces - Risk-On Rally Incoming? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlpQZTdVZzlMamN4dzJsT3ZVZ0F0QWF3ZWxQcl9NUm5Gbmd5VXpjcHl5WEhCTl9Eby1ObXk0ZERpdXkyZ3Y3N1MxTm5PdC02bHl5d0FfX3BPMVRmLW9tSnFsWVhJOU1yb0FGdFhXOFZqYmtoZmNEY1B4amhJdGs0Q2lSRXFtRjF0YjVXdjY1WjZvSG1VRWtEc0lLWHdzUExtbUN4dWhn?oc=5",
+   "date": "Sat, 19 Dec 2026 17:00:00 GMT",
+   "vu_le": "2026-12-20T14:30:53.435288+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "This December Rally Has One Major Problem (NASDAQ:SOXX) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZkFMRTB2bUxVNDRUUTdCZ0d6YTdTZjVuVDlubkVWTzd6R0VOWmU4eXppLUZFekhtX0ExUHRFTGdoekRDLUNFaU9WRndkYUZTWVZ1NTI4Y0E2MEdBOEQ0elJ4OFJKVkN2a19ReHpyUzd3SWFUa3gtV2FPR2ZUR19NWVdpOXJWWnFFcmc?oc=5",
+   "date": "Sun, 20 Dec 2026 14:19:40 GMT",
+   "vu_le": "2026-12-20T14:30:53.435288+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "«L'inflation, c'est comme le cholestérol !» : l'alerte de Marc Touati après la nouvelle hausse des taux - Capital.fr",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT3MwY21EX25lQ3FGalBxV2NyRUhIZ2ZDQ2ZfSzJNUUFqdkJrQ1doSDVaNUY5bDBDV1RZRGt6RjNPNVBPcS15eUNHWUhLY0VRWXlla09TRG04RFNKT05Ga3Z1eFRYOE95T002c0dLdVdleEMxcENLM1gtTWV2R1U2S3lzZWJDRjA2WjZmMXRkdzRHWllteVd3S1ZfZXVKWlpTeVFFQzBTREljLTV4RElLaVVubGMtZF9nNFU3b2FNc0phRGNrWGhjbnRfVFlHakw3U2FUZVFkZUVKc1NnVzdn?oc=5",
+   "date": "Sun, 20 Dec 2026 14:17:52 GMT",
+   "vu_le": "2026-12-20T14:30:53.435288+00:00"
+  },
   {
    "sujet": "Petites valeurs en croissance",
    "titre": "Century Aluminum (CENX) Stock May Be A Bargain On Leadership Transition - Simply Wall St",
@@ -6545,28 +6566,11 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmZpZy1ZZHE3M0h5QzB3Sm1xYlR0ejYwN2FfUHdKNEtPdmQzVWREYVlENEwwXzVHa3ozQXprUnZPenpNdWNKLThxSHJNUWY2MXNhLXFnN1NzbnJtT1RnaXpRUGhpMTV6Qk0yaVdQMjdjNUV2blNuTWZPYlRCX1pYUWdpN3N0dXVGMm9BY2lUZTdBdw?oc=5",
    "date": "Sat, 19 Dec 2026 21:10:00 GMT",
    "vu_le": "2026-12-20T00:20:41.884569+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 19, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNkVHOVVEMXBuMWJPODR0ZFNkZ2haX1lmeXA4TV9MaU1kTTFBV0VfQTR2TElmRTd4eWN4MFhmNVUtWXlvejBEcV9VNmhKZDR2bExBMmRyZEpaeHd5NkcyOWRxa1pkQ1JFZWpCVW9Ibm9vYy1QdURTa1o0ejhjUEJ4M3F0ZFMwWGZMNUxfNm44S2xkMFN3VG1hUkxMUENFMjhiVGxsa2pPaVppSXBtbHJj?oc=5",
-   "date": "Sat, 19 Dec 2026 20:09:42 GMT",
-   "vu_le": "2026-12-20T00:20:41.884569+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic at $74: Mahncke and O'Malley See a $30-to-$122 Valuation Gap and Won't Buy - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qbTZSOENsMVMyREhLMXp4ZEIwbTdvR3RDNzdRWHd1dkl5TnIyclNOQ21QU09xT2pVb2FBTmhHdmhNTXJnTkFWRkFhOUxrejdCQ18waEpGZFRLYzg?oc=5",
-   "date": "Sat, 19 Dec 2026 23:00:39 GMT",
-   "vu_le": "2026-12-20T00:10:49.865328+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The Week in Markets — Nasdaq gains 5.5% as Brent crude tops $90 - Antigua News",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3Q0RVNlSzJGWmdCU29fZll4MUNUQVI4dEpieDgxMktic2xyOEJjTVhkdkdxNklQUGd5cXVLQjFtT1lObDlqV2tBMkQzQUt6bm0zODVwa2ZCdWpoanZidUJSWGVoc2dqNm04TTF2bmxZajE2a01KV09kTV9odFRMZ0dpVEJ2UGhXZTRRbmRIRndHbUFyRkRsMVR3?oc=5",
-   "date": "Sat, 19 Dec 2026 13:42:20 GMT",
-   "vu_le": "2026-12-20T00:10:49.865328+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+ ]
 }
