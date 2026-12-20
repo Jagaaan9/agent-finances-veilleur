@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T03:50:40.376344+00:00",
+ "mis_a_jour": "2026-12-20T04:00:40.826963+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43511.08,
+   "prix": 43561.76,
    "devise": "EUR",
-   "jour_pct": -1.41,
-   "mois_pct": -22.98,
-   "volume": 25.08700611,
+   "jour_pct": -1.29,
+   "mois_pct": -22.89,
+   "volume": 25.21930697,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ2FnZWxxdzVVTVZHanJkM2c5LUZibzVuQU5pZ05rZTl6LVdhYzc2b1RqVHZBQ0RwQmIzU0VQV29NRXNfX3VKdVhxZGRMZzJxZ1FFVXFVbkd5VUF6QmM0UHI4MGtfVHotS2syRDJrbi1rMHJOZTZxS0R3R3RfUUYxNnBtSFI5MFBUZ0hSMGlMRkJNakJFWHNOSWRkeEN1STA?oc=5",
+   "date": "Sun, 20 Dec 2026 03:20:00 GMT",
+   "vu_le": "2026-12-20T04:00:40.826963+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Prediction: Could 10,000 Dogecoin Ever Be Worth as Much as 1,000 XRP? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGtGdzFxSkw5aU14czRpbEZFbTNRM095cXRXN2w4MEt2YVByQjdnTW41ZVBsRk1QU0IxYXIzYktacWg3NGhlblZiUVQxS3VnNnVQQVZ0dUNzUmRRZThsbjBtZkx6Wl82ZGx4clNaazRWV294WHAyM0tjQWRGMlkyNWxYdVlRellyOWJzUzNDdWhWVzBXd2NrTGRtZGxKUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 21:13:25 GMT",
+   "vu_le": "2026-12-20T04:00:40.826963+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "La cofondatrice d'Anthropic, Daniela Amodei, nommée la femme autodidacte la plus riche des États-Unis - Issues.fr",
@@ -6552,20 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVVxRFhBUWgzYlFZZjZwYlBmOXZxeWR6UGx5U0lTSTV6RkdXUmdOSzc5b1NrZFF5YmI3eXBxVHB5OVBaMXRTVjVhVVZvcTVFVDl5cFVwZFA4cFNOR1R0ZWw2b1o5d3BHaTNSMllOZV9oSmRCUWYtVWtQRkM0LXJxUkdsUEFnUEJtUDNzTDFTdDVpdjVmZ1ZKZWdZUQ?oc=5",
    "date": "Sat, 19 Dec 2026 02:06:00 GMT",
    "vu_le": "2026-12-19T15:40:40.172716+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Solana Jumped 9% While XRP Rose 5%. Can Their Rallies Last? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdHFPTzNCVVFNMlR4TW9hR0lBU09GcWhIOGlHR0hwQWR6RlpPcEpoMUJOYTJKdmpQUVF4cFljcWpsR09kZ2VEcXZkXzMzMnBNSlFwZnZnWnBLLUhLNU85NWdfdHJvYUtqVm1KaVg0enZsUjJSSGtkQzZZMTZ6UHM0WkZsb3B3bTg0UHVOaXI1Tm01bWVLWUV5cHlXZTcwUjc4SUpBZXBOQTQ3dXY2bG9lYVBKZGc?oc=5",
-   "date": "Sat, 19 Dec 2026 14:17:00 GMT",
-   "vu_le": "2026-12-19T15:40:40.172716+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les bourses retiennent leur souffle avant une nuit de dépouillement aux USA - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQQXNYdUtpemdVUkVtaUFydF9fbGw1RDZTZ3ZxWlViME5xZThvWThZTlhmSlRVOWNENVowdHpaU21nMnh6VDBHTHhyNElsVl9VVjlFd1FRUmplX29nZVZHZ0xaNWFIRDlOWGtIb28xQlhPQ0JoOVpFUEJobkNGRGxyNWlJWE5oUTA5b2ZOdnY0MWd3TEtySGk2OEJGenM2Sm9WMkNLaVpFTEZ5QzB3VEt3anBhbVkta2sxdDMtUlVFbFVSWXVZd2xha21DNTNCTGROSmk1c052dl9kOWRMT1U3OG1CdXVGZFp2dl9kc2p2TGxlQ0t5dk5nczA4empxUTJ0ek9Zam9uRjhNenFscnlWVmhyRnd2c2Ztbk1EX0Znd2tFQlE1LXVGUmxwNzVKRl9zVnc?oc=5",
-   "date": "Sat, 19 Dec 2026 08:30:00 GMT",
-   "vu_le": "2026-12-19T15:30:40.306933+00:00"
   }
  ],
  "erreurs": []
