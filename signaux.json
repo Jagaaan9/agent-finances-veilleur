@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T13:50:40.061347+00:00",
+ "mis_a_jour": "2026-12-20T14:00:40.048622+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44241.22,
+   "prix": 43855.55,
    "devise": "EUR",
-   "jour_pct": 0.25,
-   "mois_pct": -21.69,
-   "volume": 60.70991214,
+   "jour_pct": -0.62,
+   "mois_pct": -22.37,
+   "volume": 61.83155336,
    "volume_relatif": 0.29,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNdFdfLVNxRTdFV0g4S1NVZ1h6UEMzelNKdzg4RVZpRVBoSlozcWhlNTA1ZGF1d01WV2IxbkRpNjhQRU9UanNVbzEtdy1vaTdRbHp1YzI3Slo2SkRXZEJuWXotUld2UjdCakRtYnVaeUtTazlDRkIzeTk2RDBsY1REOWtsUEJIdlViSnU2TUdtZ2dtb2FvVmphSlVOem8yR19fWlFkSHpNbThKNEgyem5oSDhtREJCRlVTMS1pVmVxZ2ZSNjlhdW5DSW9IVEtrMnU2NUFwUEw2eXhKRE4wWW91REwyMHlNdmR2WDRDNVB6blVHcGV3Ymw0eU5POXd3cTZ2a2d0cEsxVTk0a2xlLTlQX0JYZmYySDBZUlY0bQ?oc=5",
+   "date": "Sat, 19 Dec 2026 14:03:35 GMT",
+   "vu_le": "2026-12-20T14:00:40.048622+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb0owa0FOWDhSdno3Yy1jaWdQU0tNbVF5NzZVdTliVDZDLVNFVU9kQ0pNS3luemhKbVI4ZHFuXzBITjRLYnpGNGVXUVpHTERDTWxFV2h3VXpfNHV2SUtpMWZWekozeW1zQm1qanp6STA5bXN2QmlNaVJkR0lGU2tfUXpnVlFZMlVXU0RELXEtOA?oc=5",
+   "date": "Sun, 20 Dec 2026 09:30:10 GMT",
+   "vu_le": "2026-12-20T14:00:40.048622+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Noël, trêve en Ukraine, série Harry Potter… Les rendez-vous de la semaine du 21 décembre - Les Echos",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQclVPWkoyV3VCS2FPSWl3aW92NlozLVFoVm1wc1ZxemticFZ0VUFQY09wR0oySEFsbEJTUFQ3ZmstRWxjcmdJejhyVFMxN01lQ01JTmdmYWhTNDlzM3BOa3llSWFpTEZGZDFITGdnMm5FTl9WNGMzcW90VWhfSzF5VE9rZUdaaUU1VVlXOUh0eUQ5WXVCZDh0SG9aMC1UQVNGQTdZRzB6TnFGb1lwX0Mtbk41bjRqS1owTmcxam16Mk1DU1BUeFh1XzZ0b0UtUEtxa3dJdE95U2NzN3NSWG1yWVhTUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 13:48:41 GMT",
+   "vu_le": "2026-12-20T14:00:40.048622+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "META_TITLE_SECTORS - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9EY3hOU1JCejYtdHZkeEN4aXBzbERlSnpMZS1mSzMxcmE3bV9fcVo2T2FlN3k0MjMtdTN5djNtdnQzTVZIcjFubGtTZkFBanRmdFBYZ2dVcENvTjVBNmYwaDZ2aDRCZncySjFpTThkclk3X2NWNFZ2SzdhVQ?oc=5",
+   "date": "Sun, 20 Dec 2026 11:26:02 GMT",
+   "vu_le": "2026-12-20T14:00:40.048622+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Globe and Mail",
@@ -6538,37 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQVGlDd2Z5R25BQzQ5NlNLUjFkOVV2Q0RST1o3VVdrQUNqNHZTNlJ2elJEbktMbGhfaTJYQ2E2bWpGbnB1Smh5YmN1ZnUtOFBVZl9ydHlWc0pmNUlOSllROXV2TlZjcE40QjFsVHl6UkdicDUyRUhvZWJHQWw5YTZIOG00N2Y5WFJYcmhiMmNOT0pwb3VEWnhTbjFIYmNNYVR3c29tUGJwU3lJMUo0eEpTanBpTG9fdUZzWkF5aFpreXo5bGswVWpBTzRyR3pOWUdxb0ltOUJkb3pOVlJyUW9hUUJoT0FiYWZPOEcwM01fbTNVVXViMk5XTHRGYWVDczNzY2JIV2tfT2YzYnFVS1ZocF9weFhlOGo0UDZFa3VGRlR2UndJZ0hwSHJkTmJHXzdOb0FkcjNvNWxPT3RCNTNFZ0JpMER4a1E3SS1nWmFmQQ?oc=5",
    "date": "Sat, 19 Dec 2026 14:19:00 GMT",
    "vu_le": "2026-12-20T00:00:39.555470+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Lecornu, deux budgets et après ? - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdzFrY2pNOThRUnBHTEdyeWNWZUxFTWh2Mkc0LWVPYjQ5MDdNU0FoRzV1eHBEdHlyRWJuczR6aFd2am5kYzFaRmZ5Mm16Z1EzQWxFY1FuUG1CTk5scC14WGdvZzNUVkdlQ1FfSjNvbDc2bHI1SzRORWVFWk1wVXJJeDBKV3VvSHRGbElITHl6XzEwSklDZFFDRzl5YkFtRFAwZlN4c0Q0ZlRIM25pdnc2ZXZsdVFRMmlEWk9RSVl5dlBBaGhqcmNsRg?oc=5",
-   "date": "Sat, 19 Dec 2026 09:18:00 GMT",
-   "vu_le": "2026-12-20T00:00:39.555470+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bourse 2026 : les gagnants, les déceptions et les leçons pour 2027 - Actualité Financiere.fr",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRUJDM0dac3dtMU52Y1BEYWlldEdPLXdWT0hieGw2MzZhcFJLQ2N5Y1I5ZjR2dzdHZTBKOE9ZMEtnVmdZdTVPWUpibzBnNWM4SUVxUlpTaHZ5V0ZoMmxXR0YxVFdEQWxfLW5SQU52X09yQ1VjRlZwRWI0QzNFSG8yUTVNYVN3bWZBWmc?oc=5",
-   "date": "Sat, 19 Dec 2026 07:00:46 GMT",
-   "vu_le": "2026-12-20T00:00:39.555470+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Est-ce le bon moment pour acheter du Bitcoin ? Matt Cole, PDG de Strive, répond oui - CoinMarketCap",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYmt6ekJKSGYtTU5FNHI4TjI4SV8wU19ZdDZXR3VCNnQ4Q0dHQ3NaVzkzb2FkVFMtUTlJSlc3eGtnTWRWdTZvVjR4RTVlVzJDYkpNQUNxYmVLYjRiNThmZ2pMVmlyTmF4QTljektrMUxmRzlpYmE2cTU0NG5aSEMzWVRKRzFBU3hwOEJMdzZYaw?oc=5",
-   "date": "Sat, 19 Dec 2026 19:00:00 GMT",
-   "vu_le": "2026-12-20T00:00:39.555470+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les cours mondiaux de l'or ont baissé pour la deuxième semaine consécutive. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LZzVPb3Z0SjBPcTZiRUdJSk5yZG5VTkZCNWVVWWl1N0V1Wk1RUm1IVDJxdzV1c0pVMWpSeFpqdWR2N1hVUzBtNnBwSFVuSE9LUFBKaElrQWlncUpWejVjYmpvVUZYd29OTV9adTNfVmZSUk40QW1yRTQtbw?oc=5",
-   "date": "Sat, 19 Dec 2026 05:08:04 GMT",
-   "vu_le": "2026-12-20T00:00:39.555470+00:00"
   }
  ],
- "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
