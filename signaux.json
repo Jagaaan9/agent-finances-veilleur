@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T16:40:40.215890+00:00",
+ "mis_a_jour": "2026-12-20T16:50:47.103527+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43643.37,
+   "prix": 43640.92,
    "devise": "EUR",
    "jour_pct": -1.11,
-   "mois_pct": -22.74,
-   "volume": 98.83979331,
+   "mois_pct": -22.75,
+   "volume": 99.09021093,
    "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Amazon and Google Now Own About $575 Billion of Anthropic Stock - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbndSS1hlcGc2a3hxQzc3cy1HQzRiQzFQODhJanltNkJRVlJnYjAtT3dDVkFnT0NfdWtVQ2tZZm1yZER6aFMySnV2dWtPOVNpRXlJemJzbjYzTHpiamhfRG5vdDdHQnBoRU5rRk9jT0dfQjR6d2FCNk1pSEIwNXdKVGpIS3hIZjVzM1d5MXZYMFYwaEd3?oc=5",
+   "date": "Sun, 20 Dec 2026 15:38:30 GMT",
+   "vu_le": "2026-12-20T16:50:47.103527+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself - Axios",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IS2E3LWp5aDJzMFJMOUhlZm9FMHJVRGpmS3NmYTNtQUcybDB2QVZ2LURabnJSMlVrT1RlczFJODVFQ3Y0WDJhTnBTZ0R0Z2p5OUxVczBSRUw4eENCMnhYR0lhNEFPM2NjV29XRjRPaTdUalQ2OW9pMko3Mk1PZw?oc=5",
+   "date": "Sun, 20 Dec 2026 15:39:22 GMT",
+   "vu_le": "2026-12-20T16:50:47.103527+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGIwWDZTNDVNR1dlWXdHTkVPVEhocVI4dTBfNWwwYVEzVWNvVXZ0LTdIWGJaYjZoekRyX0ZHYzA0aGlFY3Nqa3lWWHNRblc2RHk1MUl3dnd0bER3c21MNEt4Q2Fod19VdmVKYkc0NnhyWENHVnBPZE5vdl9yVjlyOXNHaUxENXZMZTJwQzM1aERQellGdTFj?oc=5",
+   "date": "Sun, 20 Dec 2026 16:03:01 GMT",
+   "vu_le": "2026-12-20T16:50:47.103527+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Wall Street toujours sous le coup des propos de Kevin Warsh - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOZVdBdE5LUU44T0ZyT3NRRWxud0luWGxJWHNPcVlmc25vbFJ1V3J1NDVpSThRZUZ2ZFdEajJaSFZ3TUNYcFJQQVFIV3I2cE8xNGJ4Z0FNM2c3VkFtVVZBQnVOZnVaR3YwRWJVT2R3MlktdjFEOHJCb3RYS2NHQUFOZERKTUg3Nk9oZXo3R2xIQkhmYXM0T2t2ajJXbGRQUzNHRXdkWFNiYTZsSTlGSFJIWEdZakI0TEJUbUlQeXhWSXhPR0oybExfTG9ORmRqZEFFMDdRSGZPZVExRWZSbTlEWXBtSDBnUS1TUnFyTlE3SkVlNlNzQUFEdV9mYlJjQWozaFNFVF81T25XbXZlT0dNSFFTaWhiR0NXVl9PNQ?oc=5",
+   "date": "Sun, 20 Dec 2026 15:40:00 GMT",
+   "vu_le": "2026-12-20T16:50:47.103527+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Procter & Gamble CFO Says “You Win From the Top” After Years of Chasing Low-Income Shoppers. A $15 Billion Opportunity Awaits - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeFFnRE5PdjNVRGVWSm5GYlppdWoyMktjX0tJUTBSTnlVNG5hSWl6ZTBQRXFXLWh1cmVWTXJRTVZPQ0hfSklzVTNTMDBzOEVMbjhORGRGdmlyb2lHSEs3dEc1NW51clNVLXptVTN0VTVwSFpqbkxoY2MtQWg1WnJZUHpWV0p0SnpkQ0lKWVVpQlZod3JSVGFTcnBFREx4LWR4S0NwQlVhVkxlWXd4VDBueTZWaXV2TzhCcGZqOVl0eXh3Z3p4LXJQMVRoU2pQVFRSb3piVVdmZ0ViNUNPQkVmeklxRUY4d1lYUjdTanhvR2ZLTjNDNks5TWhFQ1hLS05QTHp6dEl1QXBlWXdaWHNQSEsta21zbVNZRTA0VjFfLTdlazhFbEZIWGtR?oc=5",
+   "date": "Sat, 19 Dec 2026 17:13:07 GMT",
+   "vu_le": "2026-12-20T16:50:47.103527+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally - Yahoo Finance",
@@ -6531,42 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUWdYb2FNMEg5YTJZVHhuOVhZN096Wmk0YlhUTGdTakZGWDBlVDZQTUxkMHZESXZYU09DX0xKZjJSSGxQamYta0lVTFhUUmdtelZaQjZTVzhRNjZDelRkaHdGMU4yb0I5UVcwaHhkTlk3Nkpvd0tOMldDQnFUdEdXRElfakg2Q0lxX19QVkx3bE5wSWkybDFZNHdVeXVVcFZwUHYxeTZrQXIydUowRThzMFprUUljQktRaHZGT0paUnRTTk9IQkxqdjR2QVNMWTZFdmM4Yw?oc=5",
    "date": "Sun, 20 Dec 2026 03:00:00 GMT",
    "vu_le": "2026-12-20T03:30:52.902325+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "iShares MSCI Emerging Markets ex China (NASDAQ: EMXC) Stock Price, News & Analysis - kalkine.ca",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rM2Q5NmtXTDVhNkFWeGRhWGcwU2pRbTVYR0Q3ZnVhVGhRVnF3VUNZbUV6b2dFVlNBSWdTZnlfQVFxbXBYalF2MFdfbGV2T1h4?oc=5",
-   "date": "Sun, 20 Dec 2026 02:21:17 GMT",
-   "vu_le": "2026-12-20T03:30:52.902325+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "How Hong Kong’s building cost crunch is forcing a rethink of industrial projects - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamtSc2RtSzZ2TkJrZ3pjQmJ5RUcwbUxOcThTMEpDazZTaVRXX21TX3hyTVdLQkV6cEZYRGFfbWs4c3JyNV8xVW9VRmZyQl95LXNwQ2dwaFBZNlZiNlVwbDdTc2Qzd2UyTHY1bUZ4RzVBRmNGMmhpZWNPQ3JFUlliQmI2ejNubUNDYmFnMHdpMHdJemdzbWpxTEZwaVRPVFY4M2pKaWgtUkphYS1falZ0Tkx5cU1LOVBlalZoZHR0RFJIQkRr0gHEAUFVX3lxTE91MWxqSDRiVUxYcFlpODB6RkVUUkc2dUhjaDhpVWVfS2RjOU9vem1DMzZvSTA0M0FWdTRHMHBVZGVQMHg5NkR2dDU2ek53a25EUUIya2ZmY3h4cmladTQtUzh3UHh5MGRabmQ0c0tYTTFJUlhTbTkyVHZPWHVBU25lbnRIU2lmVEFhWHVSNlZnOE9rbXl3UGpwVE9NcXctbkppU25kcTZINklRS1lxYjhBTkthLXdjd0MyTEZuLVhGcmo5VFg?oc=5",
-   "date": "Sun, 20 Dec 2026 02:00:07 GMT",
-   "vu_le": "2026-12-20T03:20:38.870734+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "AI Chernobyl warning! Google DeepMind researcher exit raises concern over AI-related safety risks - ET Now",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMF9IcE00WksxOHNLdjNZNHQzWmZSRE1RVVZSaDRlWTNNYkxNcHV6TExYNEtVS0NiSWp0MFFLS3VJbTRNZUhGUVh5WlF4bU1Rci1HblJrWWluOVVtU0VpUndIQXdqWS1lSl90aTNFYUVYUFRhNnBkZm44UGdyN1FrYm5uTjBKYjVRNUhkMGZZZHZrSGwzaGxZM0VpS0x2eUN3UFg5dU9RRDVVUWRKYzhwd1JEMzlLbXczN0ExdGhHRGNZMzg5cm8yVjhvZTJXa1lfNkJfSUZYY0pZaHJtYnFMS0ljU285d9IB6wFBVV95cUxQd2lMQS1uQVgwLW5Ld3JPZXJmVkdpLXM1am5KaURxTjIxa1NuX1RmYkJiQjJMVktSdXMxamdBZVNCLWltNFRtUklCX25qcWhpa3FWWEEzbTRyWmZmTEdrU3VJR052b2tfZXBzM1h6amxPaXZWSDdiUUtFSTdGM29ZbFdRMlU0STlMNWNlbExHbThzV2VSaHU1WGxRb0wzcGdnOGxaSXRjTFJnWDMtOFFERkpWNjdGd2pFVGNXWjdnS3IxQ3pWM2tEb2VTM2lIMlBkeGxYTmZSRjgtSVJ3SDdMUU9YbUV6VGVDNGZr?oc=5",
-   "date": "Sat, 19 Dec 2026 10:09:03 GMT",
-   "vu_le": "2026-12-20T03:20:38.870734+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Is First National Bank Alaska (OTCPK:FBAK) Undervalued On Its Capital Returns? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcXZwdnNpUnBha3BxQmZvenRTNUYtV1JpMmhtb2Jhb3l2OUs5R1M2TDhfak5aTDVKbm9KNzBod1c2UjhUbE1ZeXdhZE9XLUxjOWp4ckZWdkNQT3JJbXBhWVBudUFzQ1ZxcUc4NjlSWm51eWx4UjVDbUJ4dTRITmUyUnNXMnFfLUtYSDBSNngtY1ExUXY0R3NuZjBQczRveFRuWWNJMFk0SGJFRkhRbmIxYXRIOFNxVzFmTjl4UzN6SzNLa0I0dy1wNk11ZHhsdVdYVzJQN0JB0gHbAUFVX3lxTE1oNW1JdER2ZGlPa2w2WTZNX2JQU0dXeWZXNE9Td2QxeWJfNnZjX0FaVHYzYWRMUWhEY0gzcmNzaE9NdFEtby1zdTNCZ0oxSS1jbzZBUHZ4QmxCWm5KcUkxSDJvZ1dLeGhWWVhxeThpN3RqR1R1N1pwUWQ3ZzNkM1dMZTM1RjkyWlNFRUJIZ29UaUdHZm96c3dXMUJVZTJLU0NvT3huY1M2bDkzQUhGbzliMk8yUWRrRVFrc01Hc3Voa0U0M1k3U1hueGZNOHJMZTFlOEpuM2VZcVBCdw?oc=5",
-   "date": "Sun, 20 Dec 2026 03:13:25 GMT",
-   "vu_le": "2026-12-20T03:20:38.870734+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR3d2VFFlUU1Ed05pUDFIa3hGaXRhRW1PeVdVVHRVSGlEWEh2ZEJCNmFaajJBTlJHbUZuRnRmcGhhMF9jajlPWmQ0NFJPeFZVZGMtcWltTV82aG43YUZLNkR5TUpRV0pveExRcEFzdlk2eG1keDdKNXFqM0N5aUQ3ckxtSFlkR0k3YnRsc0RJaW9qelhCWFl1aDFHaWljZlkxc196aktnaldnZzQwRTVv?oc=5",
-   "date": "Sun, 20 Dec 2026 03:04:51 GMT",
-   "vu_le": "2026-12-20T03:20:38.870734+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
