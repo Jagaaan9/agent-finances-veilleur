@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T15:30:56.781753+00:00",
+ "mis_a_jour": "2026-12-20T15:40:39.153190+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43464.21,
+   "prix": 43508.26,
    "devise": "EUR",
-   "jour_pct": -1.51,
-   "mois_pct": -23.06,
-   "volume": 93.62608732,
+   "jour_pct": -1.41,
+   "mois_pct": -22.98,
+   "volume": 94.23051716,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV1JsZnM0Slk3SjZnMUJRZ0dBSERocjBaTHNBLWE3aXBGVWgyWjVEZGF1WWFpdmkyNGxiU0V0M2tYYnlxZnNlcXFSSi1xaXRtaE5IazRBeVJIVWJ1dVg4YklzRk44TUI3TEs4eFE2Wm9TX2FiSEpxWkhjQUs0bW1nei05b0RGTmhBSkVzM1lIdzhxV0E1VWRsdUd0eHFBOTg3T3pORjdrdmVkcTNCMy1sUGxWbHIzU0lBVVBaenZlaE4yWnZna3BfbHBwUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 15:23:00 GMT",
+   "vu_le": "2026-12-20T15:40:39.153190+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic stock may rise 41% in 2027 as analysts set price targets up to $185 amid valuation concerns | World News - Hindustan Times",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYzF1Qm1tLXY3Q281NmM3LTVybWlLSFBGUXh2VmRkX3Z5M2lWMEtyTmpOU2tQLUtyblFfbi1UZ3VxSDZWSGwxbGZDZGx2OG9WRldYR1NJWlBJMEtBM1IxNEFpekQ5bGlhUlFsQk01VW9VTFBtSEljbG9LZFAyVjNVa05JSjVrLW15RVFwaGhQZzJSMUNvRUNwMkozWkNIXzRzUTVoV0YzRHNJQTJZMEZrUzNZSmtnb2NiN29xem5JZWRXWXZQSDNkU215MDgyNnVydGV3dzBGOHRBNEFYMjFseTF1VXBQUlFiWi1DRDBXWjU1QWc20gH6AUFVX3lxTFA4WWlwa1dJRDI5X2dhbDVPOXdib1FaU3NLa3pGZXJxYjkzY0FKOGdiazJ2WExETmxNRGJPbzlYX3Z2cy1vdXRaZlRlU2xIdXpXNGlCU3RUQ09GbVA3RXFzQzlyY3BacU9sWWdKd2FqMTBPbzVYRUhFMjZ3aGEtdDRhUlZMazlFcHpFTWd3cmQzQXJoLXg5WEVJMXctbklPb0JQY1RKT3ZDMDE0M2tSZG10R2stUC1uWmxIQnVUMVduNEZaYUN4VEJFdzcxSmZEN1hQWHVjdG1ORU12Z1hiMHd3Vnl4cjhEY2dGY2FnQ2V2ejVZdldYWXJTT2c?oc=5",
+   "date": "Sun, 20 Dec 2026 15:27:54 GMT",
+   "vu_le": "2026-12-20T15:40:39.153190+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Tech, IA et géopolitique : le tournant de 2026 - l'Institut français des relations internationales (IFRI)",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTURZVnd0T1lCU0theko0VWJqU1dlLWRpQnV0WS03WnhtenNuMS1WNFI5d0J1bmJ6cm5uWS1ETm9sclh3MFZsUlF1ZGtxVFJ2VDZMay1yMTVNclNMSnp2OFI4TTFZcXRGWTQ1QzlsYVZBbFN2Vl9yMmJiVHFKeUhBRi1YQlBJa29TUWYwTUVEenJEYl91VFN4SlNB?oc=5",
+   "date": "Sun, 20 Dec 2026 15:31:33 GMT",
+   "vu_le": "2026-12-20T15:40:39.153190+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Tennis : Wawrinka, un dernier revers et puis s'en va - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa3B0Ym9EUm5MbENEdmVvdzYybWNuY0FoUUV6TkZVd19pY2Z6bm80enhzV0lRUHJvUV9aU0xKWHBJUXlQX3htZ0tEU21Qc3FFZmU5emg2aTZfUlplOFRWQUZOT1ZrLTZLMnhKelAtQkNrbm0tZjRESnBDNnFDeWdWVmUwd0tJcjc2eGZ1dnUtbDlIb1pXZUNwY3NBMHk4Y3BBb1h5OWh3TVBIM3lUdGpxQWVhbFRYak1fWVdxa2N6WmZaWjZCOU43SHE1cWtlSzUwTjZIZVZ5cjlOZmN2T0Nj?oc=5",
+   "date": "Sat, 19 Dec 2026 22:57:00 GMT",
+   "vu_le": "2026-12-20T15:40:39.153190+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Affle 3i: Perion Competing Proposal Withdrawn Before Vote - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0cktIVkwxT0dvY25HMDlEYmR0cWFJWjZBUHBKUlU1MFNxcmdMY0FsM1h5b0lRMF9HZUM0eXRKQk1WT25PRS13QzdkVGNtVnIxZUxpX1ZPNThoZTlnejVBLWpBSEdQUjk5S2VEaWc5QXprVm9aNVNBVGJUZlJwd1k?oc=5",
+   "date": "Sun, 20 Dec 2026 14:13:14 GMT",
+   "vu_le": "2026-12-20T15:40:39.153190+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 20, 2026 at 8am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWNUaXg4RFZaREJodFV4dlZXTjZURTJ3NlhyY0hEWS01N0RTWlp4RkQ5RXVJT2hENDRxaUZWTlVfM2dla1Y4aUdlOEZyY3JZT1Z0T2UtbkpxSmZtcHNES0JncGNzcVI1UkF3MTJNb255UXRiYUVJLWhEZVFyN1RpTDZPaDRLclBWR2FHTlllQURDMHNCeHd6Q1FjV194eEcwWmVvVERoRE9uMG1YS3NnNmZERU4?oc=5",
+   "date": "Sun, 20 Dec 2026 12:05:24 GMT",
+   "vu_le": "2026-12-20T15:40:39.153190+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg",
@@ -6524,52 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHFlSFhQYi1hUmhlc2s0NDZ3ZWhxNDlHbzN3T1pCZ2FyMFZ0VFZMMjFWbllzckpxeUFaa0prTTlqMFBYZzRUWHBIRDg4c1lxRGhqVkxYcW1LY0doMDljTWZaYzkxV0VCYWFyN2RfNEtVZU9zWmZyc3luS2VTcXdDZmZFWmdFcFc5a3Y3TktfRGV6ZHFJeUdLaw?oc=5",
    "date": "Sat, 19 Dec 2026 10:00:00 GMT",
    "vu_le": "2026-12-20T01:50:40.403224+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "“There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped Contracts Mean Fewer Blowouts Ahead - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWxrM01hVEpnRTlYd1c1U1ZsNlBfd0hlbWNfZlo5dWJkVUxPbmE3b0xMLXY1S19aUTE2N2FTM2oyRy00UDlGSEdZQ3hHT3Z4OWhzT0txRFA5NFlVM1NmUTBtYVNpcUZ3QjAtNTFHd3NfZ0NxNndrTzFQX0J5R21raHU0N2hPUmJ4OVh6MjdyZw?oc=5",
-   "date": "Sat, 19 Dec 2026 23:21:03 GMT",
-   "vu_le": "2026-12-20T01:50:40.403224+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Down 81%, Is Archer Aviation Stock a Buy for 2027? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zM0c5ZUJrX2ZpZUNzZ3V2VkhZaHVOby16UVZhVWZXZlZPZnlmQjR1Ml9vTlg3dGZ0cXJFYXNWeWg0QUVnd2Y0SVh4N0pIbFRxZW12R0NuSnBZTmVscWdQSURlYnk5b3E3ODFrS19pX2NoTFJyMWJqUnhB?oc=5",
-   "date": "Sun, 20 Dec 2026 00:39:00 GMT",
-   "vu_le": "2026-12-20T01:50:40.403224+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "rANT Price | Anthropic Tokenized Stock (Reality) Live Chart - Bitget",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04OXVhVHljcFB1Q0Q1V240ZGE5V1cxaEVPdU0zM0c2SEdfMUlWMm5ad3dOaTExYlRNdlpPNTRIUnQzQ0xsM3MzQnRZcUxyUjY4MHpwRklJM1dlc29fd3FqaUVTaXJRa3BVMjNCTmlNVQ?oc=5",
-   "date": "Sat, 19 Dec 2026 16:47:23 GMT",
-   "vu_le": "2026-12-20T01:40:38.233419+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
-   "date": "Sun, 20 Dec 2026 00:28:25 GMT",
-   "vu_le": "2026-12-20T01:40:38.233419+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Feu vert de la FDA pour le Glemway de Novo, les analystes partagés - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQdk03R0l1aUpwVlBubHczQlpTUUI0YnZWTHFSdjF4N3NjeGpWZmZKRW5GQ2RKbVNDVHBNc21EN2wxcVRjbTFjZi05MDAxVTBQWGdLSUxBZEsyUzdid3lpdjhONXRyNXFDVHR2S1hadkdOdlpmQmJkQkdRVTQ1Mkw0QjJoWlJmMmdydG5aOHZaNXV3LVRDMGR1a0xuVWtzODhvUkNjbnFfLWVTZXpOOU9HRkZkUDFET25uT2l5VGZRcWpzZjM1TEkxX0YwbHFtOGNyci04bWN4bEVYT2FJZ1lMOWpSWTdOS0NiTm9aZDZtWkVTdEhXeGtjWFlxVC1VWWFwRnNISWhkRUdJM1lmQ1g2aWxtaUstQXJISGtIRHJPWWJKQV9FajFWRmMzX1M?oc=5",
-   "date": "Sat, 19 Dec 2026 22:36:00 GMT",
-   "vu_le": "2026-12-20T01:40:38.233419+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Immobilier en Île-de-France : combien coûte un logement près d’un bon collège ? - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVWI4TGFCRHhzSGRwSGRlQzVsd196XzNOMVVoZ3Bsbm5ocERfT1Zld3l1QUFqazRfaXRjS1I1N3NGY1hnbGtXVEd3VTlvdnlCVHk3V2h5VGpCZWNvNFJPMzltZnVtSzFzMVQwZk1KbDZ2bUgyM3BFUnVDLVZZd2hJNXh5eW9PVlZJSC1pV3ZWVDdfMjFETEYzckRFQVAxYzJuT0VBSGxpSTdGTDNJM2JkWm84a3kzWW11N1ZSNENIWFd2QkpoWENpRExGaXRfTjlNLUlraDR0WDJpTXo5MVhQZzdHYU0?oc=5",
-   "date": "Sat, 19 Dec 2026 08:15:00 GMT",
-   "vu_le": "2026-12-20T01:40:38.233419+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Marchés mondiaux: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
