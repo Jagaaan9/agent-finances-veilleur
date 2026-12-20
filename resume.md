@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43526.25 EUR, jour -1.37 %, mois -22.95 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43557.86 EUR, jour -1.3 %, mois -22.9 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,15 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock $155: 12 of 35 Nasdaq-100 Adds Rose Day One - FinanceFeeds
+- [Intelligence artificielle] Nvidia Leasing AI Chips: Vera Rubin Rentals Explained - shattered.io
+- [Pays émergents] Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com
+- [Pays émergents] NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News
+- [Défense, énergie, matières premières] 3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch - Yahoo Finance
+- [Crypto] XRP price at Dec 20, 2026 at 3am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally - Yahoo Finance
+- [Crypto] Ten transfers account for 63,288 BTC of Bitcoin’s 105,730 BTC exchange outflows - PrimeXBT
+- [Crypto] SOL price on Dec 20, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Bourse de Paris et Europe] VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama
 - [Anthropic] The push is on for AI regulations and oversight. Who will it protect and who will it benefit? - reflector.com
 - [Anthropic (FR)] 2026 - L'année de l'IA : un moteur de croissance durable - Vietnam.vn
@@ -452,12 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] SOL price on Dec 19, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Dec 19, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Crypto] XRP price at Dec 19, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Selon des sources, la brésilienne Raízen va mandater Moelis et Citigroup pour piloter la cession de son activité de distribution de carburants - Zonebourse Suisse
-- [Chine et Asie] Wall Street’s China stock bets go awry after 20% market rout - The Edge Singapore
-- [Rachats et fusions] A $26 million shell changed hands in one 8-K, and every box on the cover page is ticked - Quantisnow
-- [Pays émergents] Top Tokenized ETFs by Market Cap - Coingecko
-- [Crypto] Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’ - Yahoo Finance
-- [Marchés mondiaux] Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Investing.com
-- [Banques centrales et taux] Ciclade : comment retrouver de l'argent oublié - Le Revenu
-- [Banques centrales et taux] Datacenters : le coup d’arrêt de Barcelone - Le Revenu
-- [Résultats d'entreprises] “There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped 
+- [Anthropic (FR)] Selon des sources, la brésilienne Raí

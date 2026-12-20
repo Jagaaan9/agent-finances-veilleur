@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T07:00:55.855764+00:00",
+ "mis_a_jour": "2026-12-20T07:10:48.419765+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43526.25,
+   "prix": 43557.86,
    "devise": "EUR",
-   "jour_pct": -1.37,
-   "mois_pct": -22.95,
-   "volume": 33.51745117,
+   "jour_pct": -1.3,
+   "mois_pct": -22.9,
+   "volume": 33.53338893,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3497,14 +3497,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3525,14 +3525,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock $155: 12 of 35 Nasdaq-100 Adds Rose Day One - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHlwSDc0dllIWkZ1N1ZtU2lKdkxvampRa1NCeVFjY19OVnBheGFaLWNqeG5vcmlVcDNWODNrUG1UZGY5NmJsUWhUYWZuSXpHYlJPbGt5cHRya1V0Y0o3YUhfWU9NRk9OWDZmZG1idkRQMmdiQ3NXRDg0Q3oyVW1XU2MyNTZCdThtV093WUxQekZVc1BoVmVCd1ZXXzQ3RlNFOUs4NldFUnBFZ2FSWGQ0LUN6QVdUeWpG?oc=5",
+   "date": "Sun, 20 Dec 2026 06:53:12 GMT",
+   "vu_le": "2026-12-20T07:10:48.419765+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia Leasing AI Chips: Vera Rubin Rentals Explained - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM3pSY3NjcE1oU25mSWFjSktIb0dmbG5rZXBXV0J6b1Rfd0NlbEhvaDJBQnA5a04xb3BFdEtiajFZV2hidkNxc3dyQ2p3MTl3dURtaGltaWo1b1pBM0J4M08wblZ6SEh3eFMwZU16RF9zbk9wX2RBRUw1azF3TUR3WHhjTWFxam5TRkdSMlloaWlod1gtdGZyb1RkaS10QQ?oc=5",
+   "date": "Sun, 20 Dec 2026 07:03:17 GMT",
+   "vu_le": "2026-12-20T07:10:48.419765+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb29CSEdxT2gwTHhDUmJ2UDFoelJFajZpSWZtUXMyeFlkR0RjLXVhcW43dHNuZUU5bDZoQ0tpNm5QRkFIRS1vTl90SmFqUnJ5WVAzRng5TzR3ZUkyU2hWTy1oMU95UUlBS2R5ajdLaUNYWExhN25LYjlQSENocmczWVU4TzdpT2tpbTVCTkVKT0RLU0pnUlozeTdXTUtwQXZPUl9HZF83bzRBVlNIWHZRQTBOX0h3d2ZYN2JDVXZvOE9kQVdUZmFJZ0ctQThMb0pHSzRQWlMweUNWWU4w0gHiAUFVX3lxTE5rVVVibnJ5WWFrd184VFN2Mk1WVjNfOEdUbnF0LVlNTTF0Q2l1QW1TR19Tb0ZUV0p4aEVkVWQ1OUE1clcyRm1RNE1WalppMjdobDZZdWhMR0VCczJLLU5nMGxTdVM2V0xrWGxtWFF3UWRRRlhmYzJ4cjVDTnpLdldaM0FVSzBLZVBmaUJyYlRaeEs4aDBjOUtTLXJwUi0tOGlRbThqakdZWTRsMnRlblYyMENVckM3Wk4zZ09qWGZJM3gtVzdUR2FMby1QdU0ybWg0eXlvYmQwaEVVVGh3Ykw3dGc?oc=5",
+   "date": "Sun, 20 Dec 2026 07:09:22 GMT",
+   "vu_le": "2026-12-20T07:10:48.419765+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5",
+   "date": "Sun, 20 Dec 2026 04:12:48 GMT",
+   "vu_le": "2026-12-20T07:10:48.419765+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2V6Rm9lVnI1eGxPekozcXJHeF91d215MlB3ampyVUN1MGhQRDZPaG5pYnN1TlZkMV9sNGdQSnp5X2ZrcEZCTFVDS1VCR0NoNko0ZW45S1hsMWljUTdUeTN6RlRhT3gyWHNwODRwcjR1cXJtR2V6S1I3WmE1WXhtd2FjaVpZUGxNakRRNW1CLXBia1FmbF9z?oc=5",
+   "date": "Sun, 20 Dec 2026 06:13:00 GMT",
+   "vu_le": "2026-12-20T07:10:48.419765+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 20, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkd5WHZrVGptMDdnY1E3RUNGVXB2aUlEMjlEazJfU21scUFuWlB2a0xoY1ZfVERHa2w2NTJ1SGgxeC1oUUlJS3dKQTRqaXdTYXB6Wm1ndnFWM3VVa2lYcUF6MzV0TC1Ba1d2d0VXcV8zQ3FWb0M3cDBhbElDQmRzVWJtbzZBcWpsd1k2VmlSOUVGRG5RdWotM04xMVZxSUtsWGxKalRpd2ExUlFKZXc?oc=5",
+   "date": "Sun, 20 Dec 2026 07:03:35 GMT",
+   "vu_le": "2026-12-20T07:10:48.419765+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdFBHVE1MUGpjTXVfZGUwdU1FbDZ2cFVUc09PNVhXOUNqYVhQQWljcURURGtDNUgxOXpzY3dVTmJhckFtclc2QVFQcmx5Zmx3R3lMLWk2R0k1aU5zN2UxVzBlS3QxSXpBNk1uNUpRbXBHMGNkeDNMbm9tNUpiQUlOWDZFTUp0dGRTMXFVdVh2amkxWFBPX0RhME9oQVYxbm1FY1RZQw?oc=5",
+   "date": "Sun, 20 Dec 2026 06:30:00 GMT",
+   "vu_le": "2026-12-20T07:10:48.419765+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Ten transfers account for 63,288 BTC of Bitcoin’s 105,730 BTC exchange outflows - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZGc5QlAtWFBrSTdvWkhoY2lUdlkyQmFfY3BQTXdHazBTTmc0VV9wenV5dHpHQW9YS1Fpc183dS1ZWnFzbnRCRjVETGZYWnpUa2tWcDJiRzlxazRScklhZUNrZ0FCR3NNSVRlZEJEX1VHZm1HM3BCUFhfZ05vN1JjLWJvdS1SMUZDTXc5ekMwZTlSamZIbUtkOGExZVBVTmN4RmlvNUpB?oc=5",
+   "date": "Sun, 20 Dec 2026 07:02:14 GMT",
+   "vu_le": "2026-12-20T07:10:48.419765+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 20, 2026 at 3am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU2F3YmljUC1IYW9XMXBDbGp3NTFUVDNwazdiOVNfYXRDVjFnbzFvZ3NXOVpPd2VuWHRNOWtpbkxkMjJmLVNncG01TTJKbUJmb181dzFCMzRxdEZkdDJNaTdySHljbDlJVUVnVGJiUzNCaTByZmZrcUlRS1BWT0J0R2VxOGNZdUYtRElsVlg3NXNHZlhFeDhLb2ZlaFpkeFBWVXJfWlNseExZc1gxeEE?oc=5",
+   "date": "Sun, 20 Dec 2026 07:03:36 GMT",
+   "vu_le": "2026-12-20T07:10:48.419765+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "VALLOUREC Cours Action VK, Cotation Bourse Euronext Paris - Boursorama",
@@ -6503,79 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMklnaHpCZVJIZENFTEoyTWdqaFVPeVJXS2Q5eldGbGZqbEh5V2lPVE5iQ1c4UWZVX0FaV19qeTJBX1RqakFvdjdvUGs3Y1hVcmpJbDg3UUhJMUpOWURXeU1YdmZXLTdQTFVzdWlXdDNJdlZDYk14N0V0azNVTHcxc1BiODA2WFNWbmgySlFtNGNYT2lsTFpHRzlSUkhINjFRMFY5eFlhVjVnaC03ZE93d0Z2R2x0VDTSAbwBQVVfeXFMTzdPampwRkRTdWN3QVo2M01tR2xHY0xtMTUtbmdsSU5yRzBWY2dFYm1IYi1fbWU1VUd4cl9NcUZLMmxYWEZ2VmxaVDJzN0F4aDlBM3N2UktTOTZyNGRhaWVJLTB6ZFp6UklhY0hHd3o5eGNxU0NYemhMRWVuMnFvSXBkeUNtUzdvbUM1QkExQ1lxRjFZY09XQm5hMUI2LXN1TUpVX0tsZzN5a3ZnQjFjak5ianVVN1MxOUtJSUk?oc=5",
    "date": "Sat, 19 Dec 2026 18:10:43 GMT",
    "vu_le": "2026-12-19T18:20:41.390445+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Hits $2 Trillion: What Would It Take to Reach $3 Trillion? - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXROQ3ZQbTJuVVV1R1dpamRCeWt2SW5IVWpURGFtZDdUQmk5M1h2T3U1OWRudkhoRXVxOHV6QlhKXzZ3ZTIybkxYVzhZNnJHTmVtU0dYdFI0VHVDLXR1TlNWaXF6ZVF1SHJQNDE0V0JodXNFNzNVNG9hYWRabjZvSHZBNHI4RnlRNjFrUTcxdjhiYmFMQ1JCYjgtSnhScEU?oc=5",
-   "date": "Sat, 19 Dec 2026 18:05:02 GMT",
-   "vu_le": "2026-12-19T18:10:38.731533+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Is Amazon’s Anthropic Stake Now Worth About $505 Billion? Amazon’s Near-Decade-Low P/E Doesn’t Show It - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMDRXQ1otTXlkaWE5VEt3X0VjUHBJLWsxN0tLRTM3X3RnRjc2ZWw0eTJWamp0bjhhQUMzbmE0Z0ljS1lrdVZBb1QybE1DT1psdWx4emlrLVphckVqa2hTNGpFMW1kNndrMjB5Rmc3eHUwc3JXMjJON3BwYWpSZHN6QnJpQjZVSzJm?oc=5",
-   "date": "Sat, 19 Dec 2026 17:29:54 GMT",
-   "vu_le": "2026-12-19T18:10:38.731533+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - SME & Entrepreneurship Magazine",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTng2SUtZQ3JuYTVtT2h2VVBjd0F5bl9pTHQ2QXFWZVZNamRnZ3ctZnJwQ2lIRWc0Z2hucGFaVllaWDFyZ1dVMVRxSmNlZlZMSV90bk5XZEFjZnFlQzdTdEkzQ1lWVUJ1NXpRbXBvNzhCQncxQmJ6ZzVGZ293aG5nTXI5cE9yZFFPcUV2aHVzQTd4LVdrb1pZdlFPXzE3UzhuZlA1U0gtZHBidEFxdEE?oc=5",
-   "date": "Sat, 19 Dec 2026 15:55:00 GMT",
-   "vu_le": "2026-12-19T18:10:38.731533+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Empowering Investor Success - Morningstar",
-   "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPVVRsY1BrWDVUVkxHYmkwSm9vUUxFMlBGdDJwWWU4Q3d4ZnpWenlOa0ZwdUE5TzZlMFo3OXc2djhJYndJQ1dKajdoM2dDRk81ZHltWU0wcXRSTzFOMkNja1Y0M2ZiU2lVd0x4VWdrdGcyZkdoY0VQcUMwbkNwcGgwVXRfc3JLYlhGY3JsakRuZWdRNWNvai1sUmZVRWpPdmdBTnUxbUNZMl9qdmtUbGFEczZVQ1FqNG9MdHh0MGFrb3VIcW8wMjNTekFzMmhkRDU0aXRLZ0NKV1BLekJrVWVhTjJEZ2dRZkVMTkZCNGRGTFlQczdpWTVmN1dBZTBWZkFDam5mZmxhRGRFUXF4X2hwVm9FS1gzUFBMSUU5Z2dyTUl3emxHNDFqYmdVVUdPc1hGeWYxd0lFdi01endMbkpZb3ZsaURIa0lqV05KVg?oc=5",
-   "date": "Fri, 18 Dec 2026 23:16:01 GMT",
-   "vu_le": "2026-12-19T18:10:38.731533+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "African Electric Vehicle (EV) platform Spiro raises $215M in equity to scale electric mobility and energy infrastructure across Africa - Africa.com",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdzlhRzhHTmxueS14TUQ2NFVocHJBY19LbTVwZ0xkVXZxZkxrZVhZc0xXUE9nWkw4aDlpMHczTmdLbFprT1Z1aWZORGxpWW1XQlV5NTFybHZIYnI5LWJlWFJWejcwNlY0ZENkYUZoQmt4YXV1N0ZrYmhIUnZsVnAxMUktUDdmall4bW50c3B3NWRyWWpmeGpPbkpBYnZDcHV5N1EwVUxjZ2hFa1hIWkpXbVl6QWgxN0pUeXZWM0szM2ZIY1NCeWFQbjEyQ2xITnFPOHkwZlRyVVJDSU1BajF4QjAxRVNRMy1jdEE?oc=5",
-   "date": "Sat, 19 Dec 2026 03:22:30 GMT",
-   "vu_le": "2026-12-19T18:10:38.731533+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Below $40,000 in 2026? Manifold Odds Fall to 21% After BTC Came Within $782 of the Trigger - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9iTnMzWkFWZmo2QWw2bWdMeGcxdy1RRXhBbzNMTWhuNTV5Z3NWZUl2VERTWEE5OUNFeGtFaVhoRkY3b05GSEdBaU9WbC1tZ0VLQVJhMkVzWHNjMlAzLUVKaDJncnFyODhOUTI4RHVvOHpnOWg4VGNF?oc=5",
-   "date": "Sat, 19 Dec 2026 15:23:14 GMT",
-   "vu_le": "2026-12-19T18:10:38.731533+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "DERICHEBOURG Cours Action DBG, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QTTV1b2RQZVFaMVMxdW5rSnNuZm14Vm94TDJyRktmbm03SkFTZDRWbmM2MXBXV0loN19nUmdzaUFLc25FaE5nOWFlWHZNOUY3QlE?oc=5",
-   "date": "Sat, 19 Dec 2026 10:51:49 GMT",
-   "vu_le": "2026-12-19T18:00:40.143063+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Compte rémunéré d’une néobanque : taux, garantie, impôt - Andlil",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEMjdITElDV0N4dmNiMXd1bXNGeHUyVlRINTBldXVNelM4Wm9feTRPVzZWMUQ3czY2c3RkeFBDb3piSGdROVg4c3IwRWdvOEhRNVRfSGtXNFBpRGV4MXVYa0w5eWRkY1pWUWpTQg?oc=5",
-   "date": "Fri, 18 Dec 2026 20:41:19 GMT",
-   "vu_le": "2026-12-19T18:00:40.143063+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why does Nvidia matter? It’s a pillar of the AI industry, Wall Street and the US economy - WDIO News",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYndBRUhDb0wwdlhQenlLTmJ6c0h0bElxaWxhcnQzMXQ5UF9pb0hFMmVac3g2a3JDanVVSTNsdTQwclI1ZC1lNlI4X1pQOUxydmM3TTliX0p5ZTlTOTZ2dXRSQ1dfcnRWY3RxbEJGY1RlcE5zMHJranhYb0pDRDhFYVRVU3hFaU1tcGpWV0E4QnVBZloydlVyMkUwaV8tSlNRdG80aWNjelZpeUhxZmFTWE5oRWFPemtsSHVSZlRwZWY1cy1RbTUwMVY3RFZTZ0dvT1JOamtab3o2MkxCUWwzb1ZySmptV29HWGV2RA?oc=5",
-   "date": "Sat, 19 Dec 2026 15:44:41 GMT",
-   "vu_le": "2026-12-19T18:00:40.143063+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests",
-  "actu Crypto: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
