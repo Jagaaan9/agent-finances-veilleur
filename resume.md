@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43654.7 EUR, jour -1.08 %, mois -22.72 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43565.36 EUR, jour -1.28 %, mois -22.88 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,14 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk's SpaceX. Here's Which Stock Has the Edge - 24/7 Wall St.
+- [Anthropic (FR)] Anthropic dépasse les 2 000 milliards de dollars en Bourse - Dosya Haber
+- [Anthropic (FR)] César Mavacala introuvable après un mandat d'arrêt en France - Dosya Haber
+- [Banques centrales et taux] Le souffle haussier faiblit, pas la tendance - Bourse Direct
+- [Résultats d'entreprises] Marvell Beat Earnings but Fell After Hours - Is MRVL Still a Buy Above $226? - TradingKey
+- [Crypto] XRP price at Dec 20, 2026 at 5am EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 20, 2026 at 5am EST Crypto Prediction Market - Robinhood
+- [Crypto] Coinbase to withhold 24% of Bitcoin sales from US customers with unresolved tax issues from 2027 - PrimeXBT
 - [Anthropic] CNA938 Rewind - Market Brief (27/10): Anthropic IPO – Can the AI funding race deliver returns to investors? - CNA
 - [Bourse de Paris et Europe] Le soutien financier de Tencent fait bondir Ubisoft - Bourse Direct
 - [Bourse de Paris et Europe] Armement: l'Allemagne signe l'acquisition de 50% de KNDS - Bourse Direct
@@ -450,11 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM - Seeking Alpha
 - [Crypto] Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment - WSJ
 - [Anthropic] If you own a Nasdaq-100 fund, you'll gain exposure to Anthropic (ANT) on Monday whether you choose it or n - The Economic Times
-- [Crypto] SOL price on Dec 20, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 20, 2026 at 12am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - Yahoo Finance
-- [Crypto] Prediction: Could 10,000 Dogecoin Ever Be Worth as Much as 1,000 XRP? - Yahoo Finance
-- [Anthropic (FR)] La cofondatrice d'Anthropic, Daniela Amodei, nommée la femme autodidacte la plus riche des États-Unis - Issues.fr
-- [Pays émergents] Procter & Gamble CFO Says “You Win From the Top” After Years of Chasing Low-Income Shoppers. A $15 Billion Opportunity Awaits - Yahoo Finance
-- [Pays émergents] Stocks to buy under ₹100: Central Bank of India, Bajaj Housing Finance, GMR Airports by Sumeet Bagadia | Target price - Livemint
-- [Défense, énergie, matières premières]
+- [Crypto] SOL price on Dec 20, 
