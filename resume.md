@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44366.71 EUR, jour 0.53 %, mois -21.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44190.29 EUR, jour 0.13 %, mois -21.78 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,12 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Dump Claude Campaign: 7 Claims Checked (Dec 2026) - explainx.ai
+- [Anthropic] LEXUGE publishes firewall rules to block Anthropic source networks - news.lavx.hu
+- [Marchés mondiaux] Philadelphia Semiconductor Index Returns to Technical Bull Market as U.S. Stocks Stage Strongest Three-Day Rally of the Year - BigGo Finance
+- [Pays émergents] 2 Beaten-Down ETFs That Could Make a Comeback in 2027 - Yahoo Finance
+- [Pays émergents] META_TITLE_SECTORS - Yahoo Finance
+- [Pays émergents] Form 4 MANAGER DIRECTED PORTFOLIOS For: 20 December By Investing.com - Investing.com India
 - [Rachats et fusions] 5 Reasons Why GameStop Is Trying To Buy eBay: Ryan Cohen's $56 Billion Gamble, Explained As Share Sale Looms - International Business Times Australia
 - [Crypto] Bitcoin price slides alongside Ethereum and XRP amid renewed AI security fears: Market watch - Crypto News
 - [Chine et Asie] Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura - The Star
@@ -456,9 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 20, 2026 at 5am EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 20, 2026 at 5am EST Crypto Prediction Market - Robinhood
 - [Crypto] Coinbase to withhold 24% of Bitcoin sales from US customers with unresolved tax issues from 2027 - PrimeXBT
-- [Anthropic] CNA938 Rewind - Market Brief (27/10): Anthropic IPO – Can the AI funding race deliver returns to investors? - CNA
-- [Bourse de Paris et Europe] Le soutien financier de Tencent fait bondir Ubisoft - Bourse Direct
-- [Bourse de Paris et Europe] Armement: l'Allemagne signe l'acquisition de 50% de KNDS - Bourse Direct
-- [Pays émergents] Janus Henderson Developed World Bond Fund Q3 2026 Commentary (HFAAX) - Seeking Alpha
-- [Banques centrales et taux] Le Livret A devrait grimper vers 2,50% en février, et d'ici là un compte à terme ne fait pas mieux - Capital.fr
-- [Banques centrales et taux] Nouveautés ticket-resto, double hausse de taux p
+- [Anthropic] CNA938 Rewind - Market Brief (27/10): Anthropic IP
