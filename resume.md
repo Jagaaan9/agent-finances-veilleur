@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43997.15 EUR, jour -0.3 %, mois -22.12 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43947.87 EUR, jour -0.42 %, mois -22.21 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Small Caps : 3 valeurs en pleine accélération et une OPA à ne pas rater - Bourse Direct
+- [Intelligence artificielle] Senate passes AI OVERWATCH, Chip Security and MATCH Acts before Monday House vote - Startup Fortune
+- [Rachats et fusions] SpaceX, Tesla End Merger Talks Over Valuation - TechnoSports Media Group
+- [Petites valeurs en croissance] Texas Instruments Stock and Other US Chip Plays Facing New Export Controls - Simply Wall St
 - [Anthropic] 63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon - TIKR.com
 - [Intelligence artificielle] Senate Passes Export‑Control Bill to Curb China Chip Access Amid Nvidia Scandal - Forth.News
 - [Rachats et fusions] Perion Announces Next Steps in Merger with Affle - Yahoo Finance Singapore
@@ -457,8 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] The 5 Biggest Risks Nvidia Faces Over the Next 5 Years - Nasdaq
 - [Intelligence artificielle] India stays plugged into US AI chip trust network - Business Standard
 - [Intelligence artificielle] Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts. - Yahoo Finance
-- [Défense, énergie, matières premières] Retirees Are Collecting Big Checks From These High-Yield Energy Stocks Heading Into 2027 - 24/7 Wall St.
-- [Crypto] Bitcoin Faces Two Major Options Expiries Over Christmas. Could Volatility Return? - 24/7 Wall St.
-- [Anthropic] Amazon and Google Now Own About $575 Billion of Anthropic Stock - 24/7 Wall St.
-- [Chine et Asie] Chinese assets becoming a must-have for global investors, says HKEX CEO - Xinhua
-- [Crypto] Pepe Is Closing In on Shiba Inu. Could SHI
+- [Défense, énergie, matières 

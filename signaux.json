@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T20:10:41.798559+00:00",
+ "mis_a_jour": "2026-12-20T20:20:49.962553+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43997.15,
+   "prix": 43947.87,
    "devise": "EUR",
-   "jour_pct": -0.3,
-   "mois_pct": -22.12,
-   "volume": 109.74519471,
+   "jour_pct": -0.42,
+   "mois_pct": -22.21,
+   "volume": 109.84312043,
    "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Small Caps : 3 valeurs en pleine accélération et une OPA à ne pas rater - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNUZXZGZoMEpvYlV5bGxySmc4VXRvXzM5YzhoRlNiMHItWEFvSVlQeEhkNnMwZFhoTER0UVhrMDUwY1JKVkpGeG40WWpHSXlPUjYyZ2VQZ09ma3VhRGNFYUhYUDBld1RFXzJhOTBUbWFiVy1qb2RfYUFSZmZEUnRYbTFvcVhuV0oxMUt2QzlMYTNEQnBGS1RZLXlmYWZBUTBXU2tES3pEMFJBQ0dVLWpLeGxRSDRFVm4tM3hMWUx2OG9lU2ZyTHlLa3d0TmZoT1pnaGlBaE9jWlhiM1lnVnQ1UnZDZUhOck8yVXlOOUZVQXN2dDBQTERabzFDVFU2dGZ0YmFHS0JsVWl1aDg2ZHB4MTg2bkVIYVNpLUpVelR3?oc=5",
+   "date": "Sun, 20 Dec 2026 10:56:00 GMT",
+   "vu_le": "2026-12-20T20:20:49.962553+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate passes AI OVERWATCH, Chip Security and MATCH Acts before Monday House vote - Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPckFFdDZuUGIxSE9tQksyMzB0dWhJN28wZ014MGE2RUtTdEZzYnhRZUpvTnBQUkZxc3c1V3hnMkhYanpZa1piRHI3clRRYWNZckhabWhPeTNvQmVIYkxTcDRpMFlYaVlxYjZLZ2lMbkFsWm1pUmJlSmFyeV9tRFktWGx1UHZCYnlJVVIwOEk3Wm93dUVBaDFRbzJPMEo0QW9EVUZyV2VZaGYtcG1Z?oc=5",
+   "date": "Sun, 20 Dec 2026 19:58:36 GMT",
+   "vu_le": "2026-12-20T20:20:49.962553+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "SpaceX, Tesla End Merger Talks Over Valuation - TechnoSports Media Group",
+   "lien": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NRTJ5MFFlRTRZa3p0MktFQ2ppTnVqUC1GU1FORjczTW1tblpZb2dfV3ZFSVZqc2NtVk9BZ1R0eGJUX0N5dmtCQ2VIUXFKOVVDSFhwR2FtS3JQTnRjeVlsa2w2UHBJNzZyX1U0?oc=5",
+   "date": "Sun, 20 Dec 2026 19:47:29 GMT",
+   "vu_le": "2026-12-20T20:20:49.962553+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Texas Instruments Stock and Other US Chip Plays Facing New Export Controls - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUHNObzZNNmZmXzN6WkxJYl93RHJZMDlZS3RieV9rQzdiLVVkZUJuSldWMUF5dG1oU3VOUThQdk5wX0F6Z3hiS3JzYWxzc3NYUkgyR1phVE13SC03X3ZxTFB2NmVud05sNDVBenI5a29aLXFrcWNZQVlhNjdDX1NZNHMtNFVEUks0Rk12Qmg0NHFQNkRQcGhhRlp3VUZaMUszbTNrNDRWRzBDWGlJRDZkcmNNN0ZCd3oxY2lOSjlBd2NtUFFlWjhIVUExVFQ5T1dHZVhCTEUyR2fSAd4BQVVfeXFMTkR4a190VkVKbGdsNnB1MU44NU5MRVNwSkZET2lvVEZkaGtLaVp0QnpDQWZJTW5VZlpYRU9QanZUay1XdW00WmpjSGRySC1aUnljX2NaT2pkN3ZZeUlrOGgwTXlQcGx3Rm5HRXZ2NnNRbm82SURNWmUyMGUxUGx6Y210WHY1TU9yN2p0WTRyQ1BZVjBleXhLUTlrVkJabjBtdkJKV3M5VlhPZG5mb0FTM3JCQ2ZDdTQ0a0xQaUVqVk4zVTFIRTJleDY4TENQSDIxdFVCeGY0TkVrWjRPWkRB?oc=5",
+   "date": "Sun, 20 Dec 2026 20:08:40 GMT",
+   "vu_le": "2026-12-20T20:20:49.962553+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon - TIKR.com",
@@ -6538,35 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb29CSEdxT2gwTHhDUmJ2UDFoelJFajZpSWZtUXMyeFlkR0RjLXVhcW43dHNuZUU5bDZoQ0tpNm5QRkFIRS1vTl90SmFqUnJ5WVAzRng5TzR3ZUkyU2hWTy1oMU95UUlBS2R5ajdLaUNYWExhN25LYjlQSENocmczWVU4TzdpT2tpbTVCTkVKT0RLU0pnUlozeTdXTUtwQXZPUl9HZF83bzRBVlNIWHZRQTBOX0h3d2ZYN2JDVXZvOE9kQVdUZmFJZ0ctQThMb0pHSzRQWlMweUNWWU4w0gHiAUFVX3lxTE5rVVVibnJ5WWFrd184VFN2Mk1WVjNfOEdUbnF0LVlNTTF0Q2l1QW1TR19Tb0ZUV0p4aEVkVWQ1OUE1clcyRm1RNE1WalppMjdobDZZdWhMR0VCczJLLU5nMGxTdVM2V0xrWGxtWFF3UWRRRlhmYzJ4cjVDTnpLdldaM0FVSzBLZVBmaUJyYlRaeEs4aDBjOUtTLXJwUi0tOGlRbThqakdZWTRsMnRlblYyMENVckM3Wk4zZ09qWGZJM3gtVzdUR2FMby1QdU0ybWg0eXlvYmQwaEVVVGh3Ykw3dGc?oc=5",
    "date": "Sun, 20 Dec 2026 07:09:22 GMT",
    "vu_le": "2026-12-20T07:10:48.419765+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5",
-   "date": "Sun, 20 Dec 2026 04:12:48 GMT",
-   "vu_le": "2026-12-20T07:10:48.419765+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2V6Rm9lVnI1eGxPekozcXJHeF91d215MlB3ampyVUN1MGhQRDZPaG5pYnN1TlZkMV9sNGdQSnp5X2ZrcEZCTFVDS1VCR0NoNko0ZW45S1hsMWljUTdUeTN6RlRhT3gyWHNwODRwcjR1cXJtR2V6S1I3WmE1WXhtd2FjaVpZUGxNakRRNW1CLXBia1FmbF9z?oc=5",
-   "date": "Sun, 20 Dec 2026 06:13:00 GMT",
-   "vu_le": "2026-12-20T07:10:48.419765+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 20, 2026 at 3am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSkd5WHZrVGptMDdnY1E3RUNGVXB2aUlEMjlEazJfU21scUFuWlB2a0xoY1ZfVERHa2w2NTJ1SGgxeC1oUUlJS3dKQTRqaXdTYXB6Wm1ndnFWM3VVa2lYcUF6MzV0TC1Ba1d2d0VXcV8zQ3FWb0M3cDBhbElDQmRzVWJtbzZBcWpsd1k2VmlSOUVGRG5RdWotM04xMVZxSUtsWGxKalRpd2ExUlFKZXc?oc=5",
-   "date": "Sun, 20 Dec 2026 07:03:35 GMT",
-   "vu_le": "2026-12-20T07:10:48.419765+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdFBHVE1MUGpjTXVfZGUwdU1FbDZ2cFVUc09PNVhXOUNqYVhQQWljcURURGtDNUgxOXpzY3dVTmJhckFtclc2QVFQcmx5Zmx3R3lMLWk2R0k1aU5zN2UxVzBlS3QxSXpBNk1uNUpRbXBHMGNkeDNMbm9tNUpiQUlOWDZFTUp0dGRTMXFVdVh2amkxWFBPX0RhME9oQVYxbm1FY1RZQw?oc=5",
-   "date": "Sun, 20 Dec 2026 06:30:00 GMT",
-   "vu_le": "2026-12-20T07:10:48.419765+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
