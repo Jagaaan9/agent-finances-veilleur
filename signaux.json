@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T02:30:38.819654+00:00",
+ "mis_a_jour": "2026-12-20T02:40:41.314970+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43758.3,
+   "prix": 43792.61,
    "devise": "EUR",
-   "jour_pct": -0.85,
-   "mois_pct": -22.54,
-   "volume": 5.89972084,
-   "volume_relatif": 0.03,
+   "jour_pct": -0.77,
+   "mois_pct": -22.48,
+   "volume": 8.33940823,
+   "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZHpjbmNHUFZnTVBiSjBWYi1hVThOQ0xDMEp4SWN1T1hyLXBpNFZUZ1Z6dEtJNk9RbEFzTVF1cnFzbTJheGJsTXVMM1ZtTUx5XzlDRThBY1pXTUg2WXR1QTNJZDFWWDJRSFRvNHl5WXpzUXdSR2wtWk9tSkdTQlp6RGJiREVPN3JCT094VThLcmYwWnlIQmFpWldTUkoyLXBFQUVLVEd3?oc=5",
+   "date": "Sat, 19 Dec 2026 12:17:00 GMT",
+   "vu_le": "2026-12-20T02:40:41.314970+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong’s IPO boom loses steam with 600 deals in waiting - The Business Times",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZm1XQWlzQWFjU05SbmRCWEtXLXprOXgxMDRVRjZhQjBuT3U2UDYyaXZ4ems2eWYxUi15N1NCWTIyM1hFdXlqMUxiREY2ZXlQLXZDajZrTTBsQXNVVVVoODZqdEJjcWZZSV9Ed0xRMU1Ebjk4bER2blljMEMxTWRGeFNySE1UaHE4WldiT0FVNk92Ujc4Z3E1eDB3RzkyUDZScmRUaXd4dVo4TG9hMXVkX1VRbTNZVDhPZm9mRXRDbjE1bmFUd2c?oc=5",
+   "date": "Sun, 20 Dec 2026 02:29:00 GMT",
+   "vu_le": "2026-12-20T02:40:41.314970+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "NVIDIA Q1 FY2027: Revenue $81.6B Beat, Data Center +92%, but August 26 Guidance Test Will Prove Sustainability - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOSmppUFVTbFJ6dEtndmF2WUUxekw4NWQxMG1NU09JSFV3bVpvVEs1VnZaU1ZucDlSSHJScHA5clJwM1RUcEUta24xVW5tZHNSN0dScTItRkViakl5UTk3NlgzRlFvM0JPTU1DRG5ybVdPdjI3VDZEeVVMN1Zjc2dCTVM2Z055UHcxZTliZ3J0aVRPeGFycG15MTFRam5BazM3aVpVeGpDRXlPSjBYUXhlRENpd1BscVF1SWViM01FYW9vdXg0ZjB5OUNIU2pOSXV2VnBfS1puSzE0aEhhZlk0N2xMRDB4eDJEV2o2UmZtangyWWVNa05vbU5ld3ctUGQ2cG9UYnlDdWxlWGhUa3J5c3Rvd1pKZHp3Ym80?oc=5",
+   "date": "Sat, 19 Dec 2026 13:47:00 GMT",
+   "vu_le": "2026-12-20T02:40:41.314970+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "La brésilienne Raizen fera appel à Moelis et Citigroup pour piloter la vente de son activité de distribution de carburants, selon des sources - Zonebourse",
@@ -6544,27 +6565,6 @@
    "titre": "Beyond Meat founder Ethan Brown steps down as CEO - The Globe and Mail",
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGhMRmRFeW1lSUY5bExNSVZMbFAyMXlNMmpaTDBCaTZsdUlyRExwbEVfSjZPWnNEdjBOZ3VQZEhQNm13VGQwNEItRnZsU3FWWUxURW4tN1pCemlTYTFHU0ZtSVd5MU9NSmRNNEQ0R3F4ODBobDE5TzNCSnJ3MWZBUldJajBqU21DS0huOHRxbDZYT2hIVTJWdUROcWdFR1p5?oc=5",
    "date": "Fri, 18 Dec 2026 16:17:21 GMT",
-   "vu_le": "2026-12-19T14:40:40.015771+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "European shares gain as investors digest ECB rate decision - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVWZhREVXaGtKZ3FGMllIZ1ZGMzloLWphM1Brc000LVJheFROUjdFTG9RUzBBVnRmdnhiLU95clUwZ0QtR01BTmNVZDdGVjVIRlEyWG10QnFpczRyZWtyMkE0MUlGcDEyMnFPZU9MUENqWjd6RG9zYlJmZjZuU3hnRmxsaWlZVlRPNzJjZ1NLLTRpNmZHeWViOXh6TVRhMG1mVWIyeVRaYUlLR2V5TGVsQlYyR0hOVkw2UzIxc1NOeHJPVG8ya2JIY2taR0tWM1VT0gHWAUFVX3lxTE5QVG9ZWUM5M3BGMW5rUm1NMTR4U1ZGSndZNVpuRlFFRDU0Q1B0Wk1MdktJRW5TemV4RlBiZzBFZHJpOWZPVklTbGswNVVlZG5NdTZ5TUhIdVR2ZDdtdFhmZm92TDcyZjhNWVFjOGd3RF84U3JuaGl0M1pGV3lCM0VNNDVkM0gwaDgwUEtPSnNIRVZRYjExREVFR1F6b1lrU0JrTXpqekNUc0NNbVMwNUFubTdJVHp4WEJuWWQ2NjNVcUNtM21JSk9DVk1xckNtUnRFVDNacWc?oc=5",
-   "date": "Sat, 19 Dec 2026 04:18:43 GMT",
-   "vu_le": "2026-12-19T14:40:40.015771+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVkJ2VEtVdUEtSGdDbVlGZUxGRzh6WDdYSzQyVmk3OEc2ekxQRV9aMkJnUjFZM1A1NUxLZXFMYjlpLVpfaHNOb1U5cFpiNHQ1R3VTTEtTajhzdkVKUWVrWjIzU0NvSnJuZXBzM0hNUGdlTFVzd1IzZFZ3NGZ4UmN4QTFqUVdZaElfOFBJT203S3hiakJobWdCdnBlQUlSZ21JWTF1MEt4WFJwY1p5U3dSZm5LeWpIRy1wUk1XMjVfYUoyUG15TVhnV0Z6YlZ3aWpzRENQZ2VB0gHbAUFVX3lxTE1iNm1PUk1KQVpmRExXVFdzaGUxNmh0Z3pzdGFQd0NRZ1ZaQURHbGV1eEVjV3p6NjNHOHBvRDEzX3R6cGd3RUpBRm1qb2hwLW96UFY5SGRxSnNGbE9WRVVuMnpMU3FOM0ZDUm1ral9SNmktMHNkSmtoQWt0Y1R1M0c3U2dXUjc4MkN1RHV0c0JSSTd5bEd1NmV4SGtoYWdWMVhHT25FRnRBbm0xVTl5OUkyTzZYRGI4ZWlIYl9lS2FJaUg2WmljWW5lcEJzVWphR093LXZkaC1Wa01WSQ?oc=5",
-   "date": "Sat, 19 Dec 2026 04:13:14 GMT",
-   "vu_le": "2026-12-19T14:40:40.015771+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Foreign Investors Shift India Bets to Factories, Hospitals and Quick Commerce - Industry Odisha",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbk8xeVRxc2lIRWxRMlBVVDJpS0w3UkpselBsMGJ6ejR0LW9vV0lGU21ubktGZWgzRDFEMFpHcDh0bThWVnFrVmZ1eFdHYi1VSjZWeW9mcmxDck05Z0NJQThrd0RfOEtYOVV3LURWZ0MzR1JEZVNsZW5xTGV3ZDRGWTI4cU5uZDJCMGpEVXJpcWJQZlY0blpKT3VmeGhiR0Y0aUQ4R1dwWXRQajRPYnVWLWpZaW1RVVU?oc=5",
-   "date": "Sat, 19 Dec 2026 14:00:05 GMT",
    "vu_le": "2026-12-19T14:40:40.015771+00:00"
   }
  ],
