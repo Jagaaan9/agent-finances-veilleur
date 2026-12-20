@@ -1,4 +1,4 @@
-PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 155.07 USD, jour 12.78 %, mois 39.08 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43697.4 EUR, jour -0.98 %, mois -22.65 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43526.25 EUR, jour -1.37 %, mois -22.95 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -460,4 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Investing.com
 - [Banques centrales et taux] Ciclade : comment retrouver de l'argent oublié - Le Revenu
 - [Banques centrales et taux] Datacenters : le coup d’arrêt de Barcelone - Le Revenu
-- [Résultats d'entreprises] “There Wasn
+- [Résultats d'entreprises] “There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped 

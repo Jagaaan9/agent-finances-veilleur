@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T06:50:41.500603+00:00",
+ "mis_a_jour": "2026-12-20T07:00:55.855764+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43697.4,
+   "prix": 43526.25,
    "devise": "EUR",
-   "jour_pct": -0.98,
-   "mois_pct": -22.65,
-   "volume": 33.06584963,
+   "jour_pct": -1.37,
+   "mois_pct": -22.95,
+   "volume": 33.51745117,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -6568,5 +6568,14 @@
    "vu_le": "2026-12-19T18:00:40.143063+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }
