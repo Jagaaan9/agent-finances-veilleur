@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43521.59 EUR, jour -1.38 %, mois -22.96 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43583.22 EUR, jour -1.24 %, mois -22.85 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Résultats d'entreprises] Jabil (JBL) Following Earnings And Guidance Lift Still Looks Undervalued - Simply Wall St
+- [Défense, énergie, matières premières] Tom Lee Spots A Bullish Signal After Brutal Stock Rout, Asks ‘You Sure It Makes Sense To Be Bearish?’ - TradingView
+- [Défense, énergie, matières premières] Steve Eisman Warns AI Slowdown Could Trigger Credit Crunch, Recession And Consumer Crisis — ‘It Won’t Be Pretty’ - TradingView
 - [Anthropic] Better AI Stock for 2027: Nvidia vs. Anthropic - The Motley Fool
 - [Anthropic (FR)] Anthropic Joins the Nasdaq-100 Monday After “So Much Front-Running.” Tesla’s 2020 Index Debut Is the Warning - TIKR.com
 - [Marchés mondiaux] Ahead of Market: 10 things that will decide stock market action on Monday - The Economic Times
@@ -459,7 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Alphabet stock to rally 82% in 2027? How Google's AI chips can unlock new revenue stream beyond Search, Cloud and Gemini - Livemint
 - [Bourse de Paris et Europe] EUTELSAT Cours Action ETL, Cotation Bourse Euronext Paris - Boursorama
 - [Chine et Asie] US stocks rebound as Singapore stocks lag: Weekly Market Recap - Beansprout
-- [Intelligence artificielle] US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock? - Livemint
-- [Petites valeurs en croissance] Charter Stock Faces $2b Cost Cuts As It Shifts Focus To Internet - Simply Wall St
-- [Pays émergents] Brazil’s Raizen to tap Moelis, Citigroup to run sale of fuel distribution unit, sources say - Reuters
-- [Défense, énergie, matières premières] Symbol Lookup from Yahoo Finance -
+- [Intelligence artificielle] U

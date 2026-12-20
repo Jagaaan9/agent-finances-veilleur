@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T11:20:37.858243+00:00",
+ "mis_a_jour": "2026-12-20T11:30:40.677900+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43521.59,
+   "prix": 43583.22,
    "devise": "EUR",
-   "jour_pct": -1.38,
-   "mois_pct": -22.96,
-   "volume": 41.59897657,
-   "volume_relatif": 0.2,
+   "jour_pct": -1.24,
+   "mois_pct": -22.85,
+   "volume": 43.1517958,
+   "volume_relatif": 0.21,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3519,20 +3533,6 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Jabil (JBL) Following Earnings And Guidance Lift Still Looks Undervalued - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbTJ1VVlzdHJVbHVpcVVRSkNiZkZyZ2l0MVZYMWEzcUFUS2RJZXB6cXhpbTVvV2RrdFgwNlB5R05Odi04YWpBa1d3eUpHV0FuTFJEX1RmWWNadS1NMXhZNlI4MDJ1enJuRjNXUGwtNUdGV0o4ZVVjYnl1MVFrSG5rLVRNb1VhNE11SlVZMjlwbktpTWYtSFNLQkJ3d2xhUWgwTGhlWUVBcjFLRDJlNExGWHEwcEJBRlpr0gG-AUFVX3lxTE13SktjLWctWmNrUzZiRGYwUVAwSEE0MU5xUTg2TWFUZTlJTHFNQ0l6MHA4RGhLc1ZjaE1qaXN5ZjdHRHV6cUdWdzkwNkxlODA3VzlLekVySnMydzJFcTQtUFBKOEEzNERqMWNEVHlCeHlib2piYkxJUW5pWnphNVNqdU1zck42dVgzcXZib1Z2anJEdFFvMGU5T0Rfc0Y0RE0za3BxWWpISXNsSjRCR1FpQ1JBd3VSb3RZUEd5aEE?oc=5",
+   "date": "Sun, 20 Dec 2026 11:09:07 GMT",
+   "vu_le": "2026-12-20T11:30:40.677900+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Tom Lee Spots A Bullish Signal After Brutal Stock Rout, Asks ‘You Sure It Makes Sense To Be Bearish?’ - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZThjQjVDT2lPaXJFNlpfUElIUy02aUhFcVZNUXotb1YtY1BLdW9IVng5R3ROQTZwMXo0SDJQeGpKc1dBVzRnSjVfNTRYZGdlSFZrXzExVzVtb2RWTTlUbkI1cU80dmhRQ1NoNVB3YjNhMXQ2dlQ2WXg3M2VQdUhtaU15QmQzcnVfX21qREZDOHUyQjltUmJHOUVHN205blhaLWswSG1MU1dndXBHd2pJYkRoalV1VnFQM0c2UTE4Tl8zNFdGRXBHU2QzR09WUXNVbEhXXzNCSk9HbndCMTQ2VFBody1yVGhpdldxemZBWQ?oc=5",
+   "date": "Sun, 20 Dec 2026 08:50:48 GMT",
+   "vu_le": "2026-12-20T11:30:40.677900+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Steve Eisman Warns AI Slowdown Could Trigger Credit Crunch, Recession And Consumer Crisis — ‘It Won’t Be Pretty’ - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaFF3RHl1dzB4TUtQZno1QTVvVFJrV2RPSmVTS1c4UDdmTWxTZHNrVnVMcFBod0h6elUtYmpxSU5zSkJJZ0p6Z1JhLW5Ba20xSDhiSGNIQkRwLW9XOHNIdzZkRGt3VFJzdmZsVHNLX1k3MXhtakw5MjdjQTUyM2dZMVZMaTVtaHBBd1loVXNGc1luTUxwOU1NODk4S09QLVF5MFdkU29DWXlTN0NmWlpGd1NibFlNWk5ZTm9qcFppRzY1Sm1BOUV0WEhCQzNjcTNhRFZjbllsQlZZaTRKc0NxdlhKZ29lQ1NQMWs3YUNjQzg4NC1BaHpjRi1MRGg?oc=5",
+   "date": "Sun, 20 Dec 2026 10:19:25 GMT",
+   "vu_le": "2026-12-20T11:30:40.677900+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Better AI Stock for 2027: Nvidia vs. Anthropic - The Motley Fool",
@@ -6545,30 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSG0ybTg4bnJaMFRYTEJxbDlwaFJEMlhSTzE5WFdLeGMtX0NPTV9PSkw2MEVyX0gzRW9jSWtDZWlCX0g5bVdSWXRBUkNBaHBCUlp3ZUdBeXczRVZ3UURiLTRNWDVfdENPTlVPelpONldhT01GQWFPVXM2TXZaQ05RZ010UmFFbWZPNmpwREhkQ2ZXRUxYdzlEd2lDcXg4aDk5SEJUXy1uSGtaUmdPb2oteG5naW1tektIYTZ1VE56TWdiZHBvdFBMSUFxbGVPZ9IB0wFBVV95cUxQU2xNZ1NOREphQVhEYkhYZkFJZFhPVnVubG83UGZ0MDBJMDUwZ0Q2c2pFNXF6VnVrQkVmeEFWRElNaWtEaXd3Zlh3QVZJTkxteE9IRDUzNWJRaUZhTTJUZzNJM0RkQXJwRHlOQk5ybTJGTndTWjc2eVJWUDlVenJwcERwX24weDdGZUdKenM4WXJQamJWYnktTGZ5NnMyaFNKa2RuejdvNThMSzRBYlNzZ3dsMG9BRzFUTlVFMWNsb3V5S2RJeExxTDBySnZEUkJkcTJB?oc=5",
    "date": "Sat, 19 Dec 2026 22:08:38 GMT",
    "vu_le": "2026-12-19T22:20:41.657999+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Safran SA (SAF.PA) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1HQkxoQWpjR05xTVdoalVIZU1HZ2dHV0Y4T1djRHRDZFFtSnhoUEF4ckxrZWNuSW9LSXJYbEozNTktdFIwNkJYc0phR1NETWgwUXVIcA?oc=5",
-   "date": "Sat, 19 Dec 2026 14:43:49 GMT",
-   "vu_le": "2026-12-19T22:20:41.657999+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Bank of America rethinks Anthropic stock ahead of 2027 - TheStreet",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWlpGN1pvbW91aEFXbl9xNGNuSWk0Y2NTQ0wwSHBpaVpUSVczZEZmTFNxN21CZ09zdzlPMGk1dDZtaFk3TU1CY1BwQmd4S25hVHRQNW1yNEU1TXFGSzBXbDhGOUJnNmtzNlVjY21JZmpXcDFqYmhEcHBTV0pBYnYtWlFILWpBaVV0T1lSdWZTRDFKNGExUkJuVjBVU21qdw?oc=5",
-   "date": "Sat, 19 Dec 2026 22:03:00 GMT",
-   "vu_le": "2026-12-19T22:10:38.668037+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Shares Gain 73% as Analysts Set Bullish Targets - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IZzNWLU95RTN2b29PZi15RUw5U3hFNFZGYVhSRnM5VVpKeHpSb1JmWmQ5VmpEX3pvWEN1Y3FON2EtcksxVUZscXU1SEZGanVZbWlNYzhpTlJ0ck1tWEpPVUlvTW54UWZkZnowWnRR?oc=5",
-   "date": "Fri, 18 Dec 2026 22:23:00 GMT",
-   "vu_le": "2026-12-19T22:10:38.668037+00:00"
   }
  ],
  "erreurs": [
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests"
  ]
 }
