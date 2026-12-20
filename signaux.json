@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T06:10:46.691739+00:00",
+ "mis_a_jour": "2026-12-20T06:20:38.608932+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43653.72,
+   "prix": 43670.48,
    "devise": "EUR",
-   "jour_pct": -1.08,
-   "mois_pct": -22.73,
-   "volume": 32.46517391,
-   "volume_relatif": 0.15,
+   "jour_pct": -1.04,
+   "mois_pct": -22.7,
+   "volume": 32.85151681,
+   "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Alphabet stock to rally 82% in 2027? How Google's AI chips can unlock new revenue stream beyond Search, Cloud and Gemini - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZHFSLXV1TU5YakdfVGFrZlRTbWM0alRwNmRHWEhIa1Vxbk1SclhXSHVnQ1pvOXk1VVVpWWFVNmwtSElCcnAzZ0lXSnVnTmRuMHFXclVNYURHZjdleWFfaE56Z3VUN1g5UTNPejRXaTd3YVlFUFVhQWpLbFJMM2pEWFpqY2N5eHJpVXV6X0NPR1o2eUt3dDl2NFBUZUxIXzI1SWJrU3Q3cVlKelctQ09aS1Y5bVNHX0trcEx4REtjYURxbFlpRGRZa0lTbzZud0dCVkp4Q3NtVFB6aG5PUjRKZXFlMXd4SzNwX3NQdERsR3JfUVRMX0tCMnFaWXdaYjdrS29GOFFCOTRteTIwVkpLc2h1ZWjSAZoCQVVfeXFMTjY1TUstbzhZcFZsWnBTdXQ3WVlRb2JaRHlNYUEtbWtjb09zaExnQzVLdFlwX1I0RFVZS2UtSlYyOUxRTzhGREF5dlVBdzVYLVVhejJLeUVmN3RvdFQ2M0J1b1Zkb3RNT00ySWxzTFh4aTNsb29GQUplb09YV1B5OVRWcmZ4RGFwa3JDTzlGQlpLNS1hYzg2RXRiYUNFV0JyYi1pWVFEckZMbGdZT0VXNmdvUXdxTVdnbVVVaE9wWHdOd1VhU2pJM3Q0TFhOLW1QQXFJcGNidlNfa2MxYjNkc0RpRGFQWU9menBYNFBhUjNhQi1uckFwVWxTclZrOUxlcjQ1OWNLRXg1Zm5iOWtLOGdfbEp0bkpZczF3?oc=5",
+   "date": "Sun, 20 Dec 2026 04:44:09 GMT",
+   "vu_le": "2026-12-20T06:20:38.608932+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "EUTELSAT Cours Action ETL, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WRU5JRXJEOGFQWk94cFB5TVlIM2xYMG1ZX2NmRGV6dVpnTDZOc0tKWVlFcEVLWG91SjVHZ2RqZEgwNFhpZFNsQ2NlNXprbEc5Tnc?oc=5",
+   "date": "Sun, 20 Dec 2026 05:15:25 GMT",
+   "vu_le": "2026-12-20T06:20:38.608932+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "US stocks rebound as Singapore stocks lag: Weekly Market Recap - Beansprout",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vNUdoU2JTM0R6eEVyRlA4RkNYV3ltMnRqd0FUQzdSZmRfemhjU2tWRHR6SnpzVFd5bFh1Q0lpRUZhZnhIcmd6M2o1Nk5maktIQ0R0QXZKd1VLV09WbGQ2NWpn?oc=5",
+   "date": "Sun, 20 Dec 2026 03:30:06 GMT",
+   "vu_le": "2026-12-20T06:20:38.608932+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US markets news: Micron posts stellar earnings - yet shares fall post results - Why are investors dumping AI chip stock? - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcEp0a2dneTQ3T2wySUpsWU5KQ3hDVzVLMGlVNlU0QThHUzBuNDBQWTJLbDZoMC1OdXBoZjFPX3IzZTFfSk1Fc2U0WTdxa01wYTBRaUhlRDUybmFiWDRSXzEyYTFhUWRnNXhoUU94SEhGel8wblctVVJ5WExqeHpINldZRnYwN1A0WFd4SzJtalBBU1h2X0dwb1REdTJVN1BVejdqVGhseEdMcnRfRFBMWWNpWHZHb0NmeHQtZWNmNDNGdVVJVlZueDNZaGRnUEp5ZFdaRUhQNmpvVXQ1Y2Qybk02TmZnRnVNczdEUHdmeWNFZ25jdnhfaDYtNTFSaGw5SnZNRlE5dGgzUXA0aW5PWmlR0gGXAkFVX3lxTE44aTBJRG5DaGRiYXBnTkVBV3lNOEQwUUtfQ3puTVVJX1RrRXhmSFdYaE9FTF9mOHFLWm9FRmI0cXRyTGtoblI3Q0lXLWN5ckIyeVYtTkpoVWFzYnp0ZURiMUVhV0VUXzBuVVhjQk1sWmxkQzB6a1Z0RzExdzk5dzVoanJOVGdramo5SmtwM3UxendQYXM4dWxLYWZWbzFfd3ZFYW5Qb21LOFpwTlhQX0VDdzIyR3RtWDJ6VC1zUGNCaTNpbVlvQURObWJ1Q0xlNmgwTWo4X0UteHBjMGdOTjdYNi1Ba1RoQWtXeDVWT0dqTURLWllVWHZ0dGlSOXNXT2NZTUNQWG81RlVmY2JvYWNhOXpZdXpwcw?oc=5",
+   "date": "Sun, 20 Dec 2026 05:52:28 GMT",
+   "vu_le": "2026-12-20T06:20:38.608932+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Charter Stock Faces $2b Cost Cuts As It Shifts Focus To Internet - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOURzVEhBYk5ROFpLMkQyWUdPWUx4SVlKWXBOLVRFcFlHRUZJdGc0bEJhQU1PWWJGbjJrUTdiSjFYNDZtVnF1cWlsWi1MMkN4QmVJRzZHWk1wbGdyazlDNzVDUThxTTdaYlkyYmQxODhXbkJCcDBEZlhsUTRMYm56MDVpUi1pZ3dMdC1BNTdvRGNaWjZRdTJkaExBbnFJSzVKT0xEX2R4bUZTZnVjT2VIVV9ob1RxVjB5YWpUdEgxWFlmZzRzaG03R2FGcldYTXdTVWlNQdIB2gFBVV95cUxPbnZfcWZoLXVQaTlHelBBTkZreTF6R0pNT3hyQlhaT2hJb3lIYVNZem91ZGtXSFVmbDk4ZHpEeF9fWGJpdktSZDNucHk0VmJzaEhtcnZLTkYtLUI2dlFDQjdxaVl3R1NXVC1feWExUlNTY1RXVVNDRVZRZjBscFZmaTFtVEwxZVVKVXE1Z1lIV19JYWQyRHVxNmk0RUZtX3dVOVhFZmQ1a2R2dVV1M0pJZlVCdDM4RnVnTTQxNnpqcXZtR0NNRXhKYk53MEluOVJ6ZC1tMWUzaFBidw?oc=5",
+   "date": "Sun, 20 Dec 2026 05:15:44 GMT",
+   "vu_le": "2026-12-20T06:20:38.608932+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Brazil’s Raizen to tap Moelis, Citigroup to run sale of fuel distribution unit, sources say - Reuters",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTHZrVlM4V1pBaDEwc0NSbzFJbUg5RzR0RzhMT05yT0xlcm5PbURIMjNLQ05mclJoQzJ1bl9ZNDVZRE5IOUlyODZpTzY1ZDZKa1JRU0pfaWFNU1NBMk5xaFhhTmFzQ054ZDFLMERfbFdJMEg3Wlc5MWhZSkpqdlBfdEJpX2RRSGxKZWxXWE4xb0NvVzgwRDRiWEhTNUQ0ZXVIZmNYbUlEeFhUTzVFRlFDYkh5YzNCeFRHYzVfaEp0aGo2OGVybnFSN0NXcw?oc=5",
+   "date": "Sat, 19 Dec 2026 20:46:47 GMT",
+   "vu_le": "2026-12-20T06:20:38.608932+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Symbol Lookup from Yahoo Finance - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBiUUtkcEtZZEt2ZkQzeGFlQV9kd0lBLW9TeEdrWDlJcDJKVEZyc3ZRYldYSE9PcE05WF9qZjJ3TGl5bExJUnBjYmxXRnJBZkNK?oc=5",
+   "date": "Sun, 20 Dec 2026 03:13:15 GMT",
+   "vu_le": "2026-12-20T06:20:38.608932+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 20, 2026 at 2am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa0VHR3piV1RVbGc2MzYtZFloQ2NvMlZNb0g1dHBPcEhzd293NVpLUG9GenlsZl9HVDFkUWFlZGd4amZLM1Y3UE9LVnNlLUZyM05QZkNTZ2FNYVFaY0NQdm9UVElBWUlIVFRzb1VWUy1JSjRpeUJqbGRCaTBsZzllVEJGNUM1bjRReDBHRlQxT3VzZXg2ZllORmxmWVRTNWZKQk9QVFlwb1R4a3B6NEE?oc=5",
+   "date": "Sun, 20 Dec 2026 06:03:08 GMT",
+   "vu_le": "2026-12-20T06:20:38.608932+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street Week Ahead: Santa’s Rally Meets the Fed’s Inflation Grinch - The Dark Side Of The Boom",
@@ -6510,62 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG8yOHltWXpEN0l5cUs0Y2dPWEFfRWtFaTBFQUNGbTJXWlB0TTB2N0ZVYlBSMW1BLXlYczNxc1lzdXBrakVFeEk3MnhJTVB6VlBVSU9qRlJ3enRZSk5NanB2RjJCWUJqTExBYW1yN2FHR0FZejlwaUFKcEdfZW1QdFhNajFKT0VtN0hzVDhLc3lEeVJOcmN4Mg?oc=5",
    "date": "Sat, 19 Dec 2026 17:30:00 GMT",
    "vu_le": "2026-12-19T17:40:54.538483+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Amazon Stock and Nvidia's 364-Day Payment Terms: What the FT Report Says About AI Chip Buying - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzltc2NyMFN1cE96YU45c3FuQzBHZVBHclVQRkdkOV8wUWszM1VXS1JwVEhlcjNvMVNTWUNkbGxYY3FtQTZJMWw3VmJDNk9QWUtldGdpY0RkT292SWZKZ2JFam1ZcVBZci1UZXllcEhUVlg1LS1ZZXdJaXFEaktuX055ZE9uLW1oVVFfdVdxY2h6T3NPQW5NeDhhQVpBVHg2UnVNVXZ3SUhpMUNrU3JNYXRCb0MtZ1Ni?oc=5",
-   "date": "Sat, 19 Dec 2026 17:08:42 GMT",
-   "vu_le": "2026-12-19T17:30:39.582682+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Top Defense Stocks To Watch Today - December 19th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc29QSDY0UWlzSXpNUHpfTHo0WVQwYXBROXZaVDVzSlJ6ejB3NE5hcWh3OTFtX3F0OUJobV91TUxwYUdIUEF6WERCRHFhLXNGelRhN0IzR1NUUW5YSzhjTU5oc3owTmozVmRQQkYyR2lqX09lWXNkNWhWN19hUDJrYUtSUWZLZ2VTSTduR1FVcm1RanJYaDZMR0pnczVYOVVwRWJES1NsRmxPUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 17:25:41 GMT",
-   "vu_le": "2026-12-19T17:30:39.582682+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Wall Street termine en hausse pour la troisième séance consécutive - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa05NR2pNLXQxcVhEZkM3R1d4OEdqMkR0YlloQzhyVlU1MFJmVjV0MGRzXzEyeE5Jd0RBU1lsekNtT3ZlS3VSRV9tS0lXSVFuZVhBcmtmRmltalhYU0k0azdraWZ1ajJqTHN0YXIwb1paNzhTbFk3bVdtNzhLMlNtV3NIX21nQjR6b2pqM1V4cS1NQ0dFLXVXSXJRZ1pVbkh5T2RqcnU1el9aWFNsRkE1NFBoLTVsM2YyWHJLMmtFTHBwZGR4OW9ScnpoaXRfVUhKTUZr?oc=5",
-   "date": "Fri, 18 Dec 2026 21:46:39 GMT",
-   "vu_le": "2026-12-19T17:20:40.260797+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les Bourses européennes terminent dans le vert - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdkJzenF1NDZhYURPR0xNS3prSDdiR1I2M3VwX1ZDRk10UXFjRy10WmFwRFNMR29JaVhyM2VlNkJJLUZUNXVydlptR2t6WUV5NWpkTm1BU2dRLXd5N0pESXdyMmlRdlJpU0RwOG1kcGY2RUNObmhXLThhRDItMEhQUEVsT1hBWmhWeEtXcWREWWpDcF9CaWduQ3RjRVJfQ1RwOElIVzk3LTJOd0IwcWNmd3FLcVVLTkNuRloyTGR6dUtMWUZ0b3dWRmd6enBWd2V4MXZTUnBhUmtBRUtReDFqM3pyTVRzckk?oc=5",
-   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
-   "vu_le": "2026-12-19T17:20:40.260797+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris prudente après Micron - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdDRqS0RUckFwbVhDN2RNZjRwNnpBem0yUHBKUkJBd1N6YzdrZFptRDVJcHU1cXFScXFNdkM0U0h3LUxqc0lUdzQ0S29xTDBBUWkxcEZoY0VPd29TeEJlekJvNGhJdjNvZUd2UmNURFVlWFg0dXdrSEcyVG5sT0hocXpPa2VxTFl4alc1QWh5Zl9RazJaNm84WEJlYmNxX3A0bElWN1RpeER5STBzSXExSWFXMWphcUxzMVZuMmhYcTlZNldNZ212Qm1BdVZjbVdmYjNOdmhhdTVyZU1INTJF?oc=5",
-   "date": "Fri, 18 Dec 2026 21:33:00 GMT",
-   "vu_le": "2026-12-19T17:20:40.260797+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe se contracte, la défense échappe à la grisaille - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQdEtyRGkzZnRjX2ZxdnI4RkxiUGpJdXJUbkFzeHB5Q0w2Zk1GaWV1TUFRdFNBdkxRTzR3VW1JR0NhdThnZU9nTkt4Z0gxNEdId1hiTTBzTHl3VEVNN1dqeU85R1FESzJMR2w5aHhxWmlqcFpIcGFXSE9QVk01ZUZmTFRhVXdXdnpQaENrX0hYUzM5aFlrTHZyQnVpeTZ5RTRoZmRoVEpfSzNmMnBUR2cwZ045eE1zZXpCblI0UFhNWXpvQzFyMGI1YTY5akpFVk9hVlM5bnVpdXJGZ2U4V3VDczdUNWh0NGtjSlB5UDZRN0FwRjZwbzVzNUZBX2NpSmQxQ1UtYnkzZzJRWEdJUkVFYTRRc3FSU2s?oc=5",
-   "date": "Fri, 18 Dec 2026 18:13:00 GMT",
-   "vu_le": "2026-12-19T17:20:40.260797+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "DOJ Sought to Question Senior Commerce Official Over NVIDIA Chip-Smuggling Probe - Security Boulevard",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSGRiZUIwSUIwdFlFcThTYmJWNzlZUG1STUpjSWtUNHNQcEVWS2hzTHlELW5GMTRmQmJjZkoyWDVFb3hzUnBKRFhVQ1NRMTEyTHEwMmVWWTFSd09KLXFUX09zd2FjWFJWTTlUUUM2UTRER2NjcmZKclEtN2lsMjJqbkY4bkdnQ3Z3aWZlR0hMaDZ4b2pRb3FJeHFlWXVqWEUycjlaLW54N3VIdmpZZGhFSjd4TUNiUkZDdGVz?oc=5",
-   "date": "Sat, 19 Dec 2026 17:09:16 GMT",
-   "vu_le": "2026-12-19T17:20:40.260797+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Kratos Defense & Security Solutions (NASDAQ:KTOS) Stock Price Up 2.8% - Here's Why - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX1lwWkxuUXVia0JJLXNMVXg1VmdfMnRuZXFSTkFGbThxQW5PNUEyb3ZnNU9GWENPQnhrVGRKd1M0bWZiOTU3N25mbVNUa2NLamsyRGRsX1RZU2dhczRqdmhqMHppcjl3WGlpVzBfbmlPRDN1bzJpMW90ZWZfOHNLX2tMOHdzaGVSUWFJU2dBemt6LTdmZ1lkYjNTQjNGV1JOekE2WkpPY2diLU8tblE3QWJtNndhRG0xRXpuZlZMZzQzdGI4MC1BYWxJYjVqdw?oc=5",
-   "date": "Fri, 18 Dec 2026 22:43:36 GMT",
-   "vu_le": "2026-12-19T17:20:40.260797+00:00"
   }
  ],
  "erreurs": []
