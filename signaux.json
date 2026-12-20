@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T23:00:39.085311+00:00",
+ "mis_a_jour": "2026-12-20T23:10:39.594148+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3657.545,
+   "prix": 3667.68,
    "devise": "USD",
-   "jour_pct": -0.0,
-   "mois_pct": 0.89,
+   "jour_pct": 0.28,
+   "mois_pct": 1.16,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 90.53,
+   "prix": 90.39,
    "devise": "USD",
-   "jour_pct": -0.07,
-   "mois_pct": -1.86,
+   "jour_pct": -0.22,
+   "mois_pct": -2.2,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06694,
+   "prix": 1.06719,
    "devise": "USD",
-   "jour_pct": 0.04,
-   "mois_pct": -2.71,
-   "volume": 761,
-   "volume_relatif": 0.0,
+   "jour_pct": 0.07,
+   "mois_pct": -2.69,
+   "volume": 1500,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43101.42,
+   "prix": 43272.43,
    "devise": "EUR",
-   "jour_pct": -2.33,
-   "mois_pct": -23.7,
-   "volume": 137.51313749,
-   "volume_relatif": 0.65,
+   "jour_pct": -1.95,
+   "mois_pct": -23.4,
+   "volume": 138.59741125,
+   "volume_relatif": 0.66,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3769,6 +3769,83 @@
  "actualites": [
   {
    "sujet": "Marchés mondiaux",
+   "titre": "Santa Rally in Jeopardy: S&P 500 on Brink of First Four-Month Year-End Losing Streak in 85 Years - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zOVJQRXhrb2NNOFBZdnlCZ3V0X29vMktlRWtKWU9zQVR4alQxMW5UcnRfUk9VbGowUFpnVEY5dGY4RE9zWUJhdm5kSGFON2hVeDFZS2dtT1I5RE12bzJwdURDMFVIdjNPTGQtd1RHZTZLeURzT2c?oc=5",
+   "date": "Sun, 20 Dec 2026 22:55:00 GMT",
+   "vu_le": "2026-12-20T23:10:39.594148+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "ASX 200 Eyes Firm Open as Wall Street Rallies 1.46% - JournalArta",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV0tWQVJNczFOQ0NvUlBiLWJNOUF5Q0lSSEd5RFhwUFVqSUFsd0djUEktT3ViTE1pWGJYTDFmZ0dTQkxTelZjX0hHa0lNbFpKNVdESk5TOG9JMUR6UFR1MEoyM19yZXdpTzN6T1ZadmsyZzk1VHpCeERlMm5VZFZackJrSFhQQjlvOEVqekRxbHF5S2pKMUdCTUxCa3hGZFF1cjhQWnFHdFk3TUhGUVRQMHJTT3dvRWxf?oc=5",
+   "date": "Sun, 20 Dec 2026 22:18:50 GMT",
+   "vu_le": "2026-12-20T23:10:39.594148+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "AI Trade Shows Cracks: S&P 500 Sheds Over $4.5 Trillion in Market Value as Wall Street Debates Pause or Crash - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxM3dsTHBuc2JGY3FnOG1DTkVlWHppRnBSOHg5dWxTMExxQXRhMjNTeTBodVZJMDlYdTVuS2llWW40TllERTJ3azUzRE1kbmRkY3gxcTktSGxEcEVxVmJOU0lZbmx5eG94UFBOaXptOFlBY054N1E?oc=5",
+   "date": "Sun, 20 Dec 2026 19:00:22 GMT",
+   "vu_le": "2026-12-20T23:10:39.594148+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Bloom Energy’s 1,000% Surge Draws Nvidia Comparisons, but a $218 Price Target Signals Caution - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aYVhsd2N6bzM1dnMwQjFrM1pHRjRPclhpSjNjSXd1Z05JZHh1d0VhZWp3M1VFQldtQUg0UlE2aXF4Y0VMVlpUMXpFUU8zVEdvVE4tbHcyaEsweloyZ2xiVmR6YzVwMnM0enpiNV93U0o4dlFFdVE?oc=5",
+   "date": "Sun, 20 Dec 2026 14:57:27 GMT",
+   "vu_le": "2026-12-20T23:10:39.594148+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong’s IPO boom loses steam with 600 deals in waiting - Howl.link",
+   "lien": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5GaUdRdm1sR0k1R2VKU2lGdnU4SG5LT1JEUWpQaVpEcmQ5SUgwSUxVbV9yQ2p6cGlDYnNr?oc=5",
+   "date": "Sun, 20 Dec 2026 02:52:00 GMT",
+   "vu_le": "2026-12-20T23:10:39.594148+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Principals’ Forum unites school leaders to strengthen youth wellbeing in the AI-driven era - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVzNBU2FPLUVOQjEtZXg0ZVBzdWhJcEVEMkRUcHp2UWtWV3E3dmY5dm1yTDd0UXFOaWhrZWhHUU1hRGlZUVREbWlLaW9oZ2xtRmNLSU0waDNOSi1aWll0UjZNZXVYelNZWERpM1E5UWhhTlRVVUNCYXlQcExyWGFYVGRuU2xFaTNmWVhoN2I1eFNkZDJTTjNYQkhSblc1QlVfbVJhZW1EZmpaM3BnejJhOWh4YjNwSWhLT0FoNUg4amlhZW5HQzhGdDY2NXlGTmpiTjNmR1lwRjIweTQ1OS03MVBqVFJueElXOVBXcm1WWGpsSGhjQU1mUg?oc=5",
+   "date": "Sun, 20 Dec 2026 23:00:11 GMT",
+   "vu_le": "2026-12-20T23:10:39.594148+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTW1sY0lHaEtGN2ZIaGVNbkloQ1UtdUJBY0NCUy1aS0lIYml1cnpDeHJPRWRBbDI1UTZsM2Z3eVJqc3RpMkNCOHBVLXhQeTNyWlhrUURnQlhhRUJ1QTFwbjcxZmVMOWt4enRMaG9iTEdYWTdpZW1Sc0E1SDFSeGlHVXQ3cGdFTUd3WTFweGY0XzVacXRNNkVNSG9Bdw?oc=5",
+   "date": "Sun, 20 Dec 2026 17:50:01 GMT",
+   "vu_le": "2026-12-20T23:10:39.594148+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "ON Semiconductor (ON) Stock May Trade At A Discount As Ferric Deal Closes - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSE1ZNS0wWUJIblJiUU1ma1daMUtiTUNwQVc2cDM4azczNG1LeU5VU0UxUWZJWVFuZzMxNlNUU2VFYU5uOVRISVBQekhURVU0Zzk0Y3AydTZOVkl2b2lHYnVFaUNxWUVHcERtSUdmLWRQSmZ2R0VhbjNjbHI3OVNYOXlTaWl3UldmdGxXakl3Nk8xM2w1NWkzcHpNT000aDRYc0xyR1ZJdHBQcnRnbFNwcFlMX2RqVmNVX2xCZ3VCb3dFM01fWEpJckxHc0d1VHZfZUJYNNIB2gFBVV95cUxOc2JibTNzYldRWHRwOG9teXY1ZTJhOGhZR1FMTXhkMjIwWEk5UF9keXNIN3I0WXNITmgyZEl5M19WX21qNEV2RFR6Mlg4cE5vdDBiS1hYWVkzckx1T0xwQ0tVV2dlS2RyWGR2LXNNRXhTU212RjZhMW1sNzhjYzFzTFd2ZUp4Um5PNllTUjRDSFVPT19DOENzb2JrWXhsT3lqc0hxYzdSOXZBeDRLc1FmSDVtQ3ZHSFNCSGlpMWRVTzJLVTJZSl9PY1RyQUNzQURfcWNpV1EyNGktZw?oc=5",
+   "date": "Sun, 20 Dec 2026 21:10:27 GMT",
+   "vu_le": "2026-12-20T23:10:39.594148+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 20, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUk3TUwtaXY0X1ZxWWlLYWwwV1NkM0otQVYzRXBmcjBrUmdmWV9QbEFyNTFMQVhCd2JNSHVqZjJDOU01ZWFjY080U1FaeFRWaTZPVU9MbHdzcHprT05BN3VuVzlqXzBkWmxIQUM0OHYySm5nSV9ud2JWTVdrVzFCRkh2bzhucGd1VzNaM09SMFp5aDRUWl9NUHFPOUdCeW5pNExNdnYyZkZmYklIQXc?oc=5",
+   "date": "Sun, 20 Dec 2026 23:05:03 GMT",
+   "vu_le": "2026-12-20T23:10:39.594148+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Coinbase CEO Says Exchange Is No Longer Just a Crypto Company, Bets on AI Agents - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGNla2lhV0xPUGEybWVmZGhBczZHV3AwbWhWd2QxNTB3Qkd1VTdaeEg3TkNGcURHb1pqeTY4ZVpiSXhKaTBjd3h1aUM0VGlhczc2Rzk3b3hpanRVdlNzQmNFY1hteXVMaGprNTZyV0h1MjJuTm1Qb0Y3TXZwRkh2WU1VM2x4R3F2aTFBUlhvanVMMFRtZ29haUdSdDVVVHNyNFdDZ09rMm9xdw?oc=5",
+   "date": "Sun, 20 Dec 2026 23:01:44 GMT",
+   "vu_le": "2026-12-20T23:10:39.594148+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 20, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUkRmZ2FfNE1sTlVsRjVUbVhiMEY0eXZzNEdrakl1TmJHSW5lMnhpdl9Qb2thalFQTFNtWnB5NGMtZnRiS08wSVh5NDcxNEhrOVhHcVBZRmJkSFZ6LVBENUtHSVNqZERIYVNVMEF1UGtNbml5LUZfQTdBNXJweFlpSVAyamdBaGNXUnlDZHZMVUNPSWIzZ3U2Mk4yMkFhbXNaUHBWblZ0cGlwTzA4dmJ4XzdzQXg?oc=5",
+   "date": "Sun, 20 Dec 2026 23:03:05 GMT",
+   "vu_le": "2026-12-20T23:10:39.594148+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
    "titre": "Jeremy Siegel Sees A Year-End Rally As Wall Street's Worst Fears Begin To Fade - The Wealth Advisor",
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmZaaXlVU3VJdTI5c0VRLXBOWkxqbk4td0hzaVk4d21oRUJwWHB0VjgxLWdVTmE2WUs1b1RkQzVhNjc3dHREdlZxWXY4Mk1pQUoyN0RGYjRsSTFZUVFVN0RlNVFvX1MzQUtQYWVBUGtxOXY5ejZZMTl5MVZWZTBzLVNLTDBXQlhndnZRSWhsczRxdHItXzZQanJSRG1YUVh6MEtFaHNidS1ya3BaMXc4?oc=5",
    "date": "Sun, 20 Dec 2026 21:15:29 GMT",
@@ -6489,83 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORTFQR1BOdzJpZGZwQ3dsRFRtVU9FTTRMNmJJbllPRzZ2NHU5SXVtWHd3c0FtZno2cENZODBURGNoRGFVYWNFRi12eUNmT1lOakhnZmZ4VTVENWpVdHVFcWpoN1EzUkx6VHhtSXV3NjI4MldLUWNfR3JaN1FsRjRLT0Y2VFlIRy1lVGkzVUJzOU9zX1JhQm1KNWR2SU1FQkR0c1ZxamVsXzlRYXNaUkFDeTZNWTA3LXQyNG12RjlZRjdGd25WUVNOekdYcWtqYUotNEk3NEhsZmloUGM?oc=5",
    "date": "Sun, 20 Dec 2026 10:09:35 GMT",
    "vu_le": "2026-12-20T10:20:39.305236+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Coinbase Global (COIN) Is Rolling Out Tokenized Stocks And Perpetual Futures - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONU5VX19Kc3U1RkxlRGlhaEhlaVRYZXBGdmxseGJ2T3pkRjVmc29DQmR2MV9WbzR3c0M3WFB0M182eXFESWxBcGFXU2hQRmNYMmNKUnBtVXBxaC1CR1NURmQ1bjFtSHJqenctSC14ekJHbHFGN25VNmFvek1nd3RBbGs1Rlh3ak5rbDFLZ2UxNTl5YXNJcnBMdDZvMHFOaFNwdXhlUkY4bVE1RFR0QkJlVGdzN2ppamoxZnB0V0FMV2JpMkp5allkVmQwOVlSWklMRG90R1AxNmxQRDN5OFRaUVRR0gHnAUFVX3lxTE92RVFsZlc1ekZVQU1ZcVJ2VEdDaGN2T0JTLXVVUnJuWkw1UzRXWDdGUzlWUjVGYUFMTVk0dWxud2lsRnZwVmdBX056bE54ck0tNnlLa29ybkJPSjFlSXlybWw1a3BRVE1zb29TOUF3bWlXWDUxdVhtSXBHRUdKQ25TNlBlYkVwZzVUdHlFZ2k0dkU5ckEyaENjWmlUSC00VVJDUGhyYmVyZzF5Mkw5LVl0djdob04zWG55Y0hIV1A5dkVkQ1BpdnNrVGxYME1BYVYwdm1BMDBZdFZkVzlXcGV4LWtiTnE5WQ?oc=5",
-   "date": "Sun, 20 Dec 2026 10:08:25 GMT",
-   "vu_le": "2026-12-20T10:20:39.305236+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "These 3 Stocks Led Wall Street’s Biggest Gains On Tuesday – Here’s Why - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ25CNFdXRjVrRVM3TDhUdk5qU2dtS3I4dEhBMm9CcWZJTWdoYXZlQWp3TjI5WDM5a01XdUZ4T20wUkZVbUdScmxfRDhsVGNXekdGMWNVQ0dSWkVrSzBIbi1XMFlRX05nX2FmNnMxd3ZreWFwWWZPdUl4am5hdzZYRHFGOHNJakhBOVFDQjVfS3FFMkFnRmRKaFZZbzg5aHJ5d0lTbkFWbFpTTnNKRWl2eVhpXzZmenI0YkhjREU4WnQ?oc=5",
-   "date": "Sat, 19 Dec 2026 13:23:33 GMT",
-   "vu_le": "2026-12-20T10:20:39.305236+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeEdQMFM1V1JpMGw1UlZQbGFLR0wyNkVhejJHNmVJNjZjS0g5cDNUeXptbXFmQmlXSlBua29TRU1RMFNGbUJmZDJKRVlWYWxXWUgtNzJpLXpUS09LVDkyVWtJQkFJbXFpeW11Y241YjExYWNJNlVmb2VwdUdQNHZ1dV9VSjN6dzc3UlVtb3lvVVg3cFUyZlVKT3RNY0ZLdjlB?oc=5",
-   "date": "Sun, 20 Dec 2026 09:50:00 GMT",
-   "vu_le": "2026-12-20T10:20:39.305236+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "« Winter is coming » : après la folie low cost, les modèles d'IA chinois commencent à se refermer - Les Echos",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbjlZczFSSVp5a2g5ZHJRTktpT05rSjJVOFJjQV92dTBTMEZfbVNYR0hwcWtIcHRDbkljZnFtOTVQNDhjY1czcGRIdkkzRDUza1puTTN6QmRnalBNaUZ5WklLQlp5WmlWbFN2MDJENWVMc2VocmFnZkhvQnlhZEQxZGZHd09UN1BaSDJLamdrYVpFcVBqMmY3Mk5zNDVkaE0wMDdRSE5MMktoMVZDQWJtQUdzQ2xCb3pWLUctYldtdDFuWWRwVldLR25XMHRQbmhYYTlOdmpESTY4UF9lclBjaGhQSjNxaXN0OXJlUm84VFY?oc=5",
-   "date": "Sun, 20 Dec 2026 10:00:09 GMT",
-   "vu_le": "2026-12-20T10:10:40.228126+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Les actionnaires d'easyJet approuvent son rachat par Apollo pour 5,7 milliards de livres - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPdkt0SVJjY0Q0M0cwMkhZN3daNGNXR0JaQmJGYVlNWmtsSVJXY18tT2tNcUVIM3FRS29HYmdZWDdoVWpaYksydVVmN01id3Q4T3g5UjE1Y0FHVVMyUTlnNzZYcTRZeUJjTEJOOEh3MHJRZk44MnBnX2hvTnNLSDZrTzVnUmw2QzVFb21UVzNwdkpUMlRCRHZnQjNoZWU1bEY0ZUhlQWlWRGJpUkZKSm1TNjJIdDcyQjhXcVJsN0JnODZ2VG41SW1KNm5CY0l1aDBsUXR3TGo3QVFvTlU4TUY3cjVpN012cExkWXZrcUYxVmlvVi15WlBUOG5ha29OcjFJN1d3VmNTaHpLdDhzUDY3V2lBcGxtUFdkTjg0VXdFZTQ1ajRKMWxfaThTNkJHbzVmTjBJ?oc=5",
-   "date": "Sun, 20 Dec 2026 06:53:00 GMT",
-   "vu_le": "2026-12-20T10:10:40.228126+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Donation 2026 : jusqu’à 300 000 euros exonérés avant le 31 décembre - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcFBxNGF6bFIzR09hZi10dXNxUzZGTUhkZUp0RVQ2aGF0ZldNa1d0TTN1ZmgzdG96TGRsOVZER1BtWk91OU5TUUQ3NV9mU1QxNlpwQlZIMnRQS19jN05KUnUwZ3pQYXBkenlPWkM3Vl9GM2RFZjdJMFg4bjY3ZzdZUkdsUFA2RHhZajg3QUxQcWZPYjVSLTFVNk5qZ0V1cHJXbXg1WnRYUWZ2YkJ1ejVkNnh4NE1NYktHTWFCUkRXUDdtQ1ZpWGxVeGNnU2h5SjFiMG5ZN09SMzRtQjJKSTJsZElPNjcxRzVXb3J4bi1LMA?oc=5",
-   "date": "Sun, 20 Dec 2026 10:00:00 GMT",
-   "vu_le": "2026-12-20T10:10:40.228126+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Elon Musk promet de nouvelles actions SpaceX aux enfants américains - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNzBCSU1DVzBBQWU1RW41NFd3R3dCTTJoV2x4VlVCam1vS0dzUnhUUUNTTExNZjV1T2FlSThqanYwNjJhLW5CYzh4MXNaRWRTQlNNaVQ5UXBhY3A3NG9PV2c0Q3c4c2tFMTk0UFEtVjktMHJsRVIzVmRGbS05TnhIMWxPOXFZaDdhclNMZW1hSUJId0FIWmdTRThnd21VWVk0dGFnZDY1QXZGMC11Tzhzb2E4Q1lYdnVHZzFOaA?oc=5",
-   "date": "Sun, 20 Dec 2026 10:00:00 GMT",
-   "vu_le": "2026-12-20T10:10:40.228126+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "The grandmother and grandson whose bonding over food made them viral stars - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRmpQZ3FRaEdhSWRyaTVhN3o0UEtzVUwwbXQ5U1BTQTFabTg1Vm13NERub0ptak1Kcl83MW5EUzFsNC1LWHZ1dkt0Z3pEeGRrbm9TZ0ZhRkVzU3Fta3pRVzk3NE0tcExkOTdnME5TaXRkYzJjNXFSaVFrdEFxQWUwSC1VR0xzajltUzZGdW1leVIyRUpiMHVsYW1WNlNOS3NoYVAwOUtoZzJ1ZjQ5cUhqS3dzbGljNTZ4N3l4VDhIT2N6UUY0dUNnRUt0aGJpTGs1Q19oYlk0RS3SAdgBQVVfeXFMTlhoM3RjY1ZtcUZhNGJZVFJ2UDI1SE1TWTRVQmRyMHNsZEZ0VUtCZGZzazhZV1g1UWxXZkhFUEh4S3pBeDNGa3NhQjJ2eVVQanFCV09VZVdHZzJHb01XeVRGcmZVSWdnajVTQnFGVGwzOTlfRTlqODNneENEb09aTmxVbFE3ODBpTEtrYU1TdUlnME5yWHYtUFp4bGV0b01HaWVBdERLZ25BYjJDcTdNRmowS1I3SXItX3Q3SllQZzV2b2VtVnRHQ2hWMVdfOURCa3V0bEpCX0Mx?oc=5",
-   "date": "Sun, 20 Dec 2026 04:15:06 GMT",
-   "vu_le": "2026-12-20T10:10:40.228126+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 20, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTG9WZ1lEZTh0dkMxMmw0LWNfMDNPSFJiNDRNb2p0Ml9Cczg5Wk5PYmZ4bFBDMUpLcW51SDV0X3I0OWY3blJCMXpnNVVfZzl0bjU0MS11Q0w1MHFuOWt0UHVJaUtkUWVMcF9mOUFuZFVxUXFCUjhBQXA0YTluYnk3bkxMcVFicVA2YTRYb0xFc2p6RjYxLWtOaFBpQUNLSDItSDdaQU1YQVlPeTZ4blh4alM4Vi0?oc=5",
-   "date": "Sun, 20 Dec 2026 10:04:12 GMT",
-   "vu_le": "2026-12-20T10:10:40.228126+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 20, 2026 at 6am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOal9jNXI2UmhidnBVd2xESERMOElERkRZUTlwZ0hVUEgyWDFZTHpPeVlXWnlYQ25NUFhma0NnQnVaUE9RRk9oX3RxMm1haWRBZ0IyM3lUcklXa3Y5bXhST1lHSHppUEVFOVFpTVFMZFIzSnlZc0JpdHY4TWxnQ0huUFZJbHdEdmFKamV6cDNNTThCR1hKN1ZBN01SX3N0TUxlRXhGc1ZUanJCQWgxUnc?oc=5",
-   "date": "Sun, 20 Dec 2026 10:04:09 GMT",
-   "vu_le": "2026-12-20T10:10:40.228126+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPczlHRWRxbDg1ODV2QWJIUHZuNnBPSENsd2NPWkM0SGdGcUVldDhjYkNuVnBoUEhfMERqeDVIREd4b0ttNEdxdHZNVkhaTmhYeFQ3dkRCaGd1RGo2ZVhKOHBoQ3AwU2Y4a1QxMkg2QU9PWHgtU3hIdDltcXJIY2pJc1J4RFVFWF96a2thY09mRU90WTkyaGl3a2ZrSXpicHc3eHc?oc=5",
-   "date": "Sun, 20 Dec 2026 10:00:02 GMT",
-   "vu_le": "2026-12-20T10:10:40.228126+00:00"
   }
  ],
  "erreurs": []

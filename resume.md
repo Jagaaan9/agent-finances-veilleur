@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22006.65 HKD, jour 0.61 %, mois -6.07 %
 - SSE Composite Index (SSE:000001) : 3619.74 , jour 0.1 %, mois 0.64 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.4 USD, jour -14.58 %, mois -28.16 %
-- Gold (TVC:GOLD) : 3657.545 USD, jour -0.0 %, mois 0.89 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 90.53 USD, jour -0.07 %, mois -1.86 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06694 USD, jour 0.04 %, mois -2.71 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43101.42 EUR, jour -2.33 %, mois -23.7 %
+- Gold (TVC:GOLD) : 3667.68 USD, jour 0.28 %, mois 1.16 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 90.39 USD, jour -0.22 %, mois -2.2 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06719 USD, jour 0.07 %, mois -2.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43272.43 EUR, jour -1.95 %, mois -23.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,17 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Santa Rally in Jeopardy: S&P 500 on Brink of First Four-Month Year-End Losing Streak in 85 Years - BigGo Finance
+- [Marchés mondiaux] ASX 200 Eyes Firm Open as Wall Street Rallies 1.46% - JournalArta
+- [Marchés mondiaux] AI Trade Shows Cracks: S&P 500 Sheds Over $4.5 Trillion in Market Value as Wall Street Debates Pause or Crash - BigGo Finance
+- [Marchés mondiaux] Bloom Energy’s 1,000% Surge Draws Nvidia Comparisons, but a $218 Price Target Signals Caution - BigGo Finance
+- [Chine et Asie] Hong Kong’s IPO boom loses steam with 600 deals in waiting - Howl.link
+- [Chine et Asie] Principals’ Forum unites school leaders to strengthen youth wellbeing in the AI-driven era - South China Morning Post
+- [Intelligence artificielle] Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - Yahoo Finance
+- [Petites valeurs en croissance] ON Semiconductor (ON) Stock May Trade At A Discount As Ferric Deal Closes - Simply Wall St
+- [Crypto] XRP price at Dec 20, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Coinbase CEO Says Exchange Is No Longer Just a Crypto Company, Bets on AI Agents - PrimeXBT
+- [Crypto] Dogecoin price on Dec 20, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Jeremy Siegel Sees A Year-End Rally As Wall Street's Worst Fears Begin To Fade - The Wealth Advisor
 - [Intelligence artificielle] Senate unanimously passes AI chip control laws amid Nvidia scandal - upi
 - [Crypto] Crypto Analysis: Will Selling Pressure Persist Into Year-End? - Forex.com
@@ -455,15 +466,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin’s Weekly Chart Looks Like 2022 Again. What Happened to BTC Afterwards? - 24/7 Wall St.
 - [Crypto] BitGo Beats Coinbase, Keeper of BlackRock's Bitcoin, by 0.8 Points - Yahoo Finance
 - [Crypto] XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027? - 24/7 Wall St.
-- [Anthropic (FR)] 63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon - TIKR.com
-- [Anthropic (FR)] Goldman Sachs Is Down 10% in 2026 Despite Leading the IPO Boom. January 19 Has to Show the Fees - TIKR.com
-- [Intelligence artificielle] Senate Passes AI Chip Export-Control Package, Sending It to House - Unite.AI
-- [Pays émergents] 2 Beaten-Down ETFs That Could Make a Comeback in 2027 - Nasdaq
-- [Défense, énergie, matières premières] U.S. Secures Billions in Arms Deals to Strengthen Israel's Military Stocks - وردنا
-- [Défense, énergie, matières premières] Should You Invest $1,000 in BWX Technologies Right Now? - The Motley Fool
-- [Crypto] SOL price on Dec 20, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin's $126K to $40K Collapse: The Forces Behind the Crash ? for KUCOIN:BTCUSDT by Amit-Rajan - TradingView
-- [Anthropic] Anthropic surpasses $2 trillion in market capitalization one month after listing on Nasdaq. - Vietnam.vn
-- [Bourse de Paris et Europe] Défense, actions de semi-conducteurs, Royaume-Uni… 3 investissements en Bourse à potentiel selon BNP Paribas AM - Capital.fr
-- [Crypto] Bitcoin Holders Realize More Than $15 Billion in Losses in Three Days - PrimeXBT
-- [Crypto] Trump Fa
+- [Anth
