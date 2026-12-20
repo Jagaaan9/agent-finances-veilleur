@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU MATIN (avant l'ouverture de Trade Republic à 7h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 155.07 USD, jour 12.78 %, mois 39.08 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43498.87 EUR, jour -1.43 %, mois -23.0 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43561.37 EUR, jour -1.29 %, mois -22.89 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,7 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] [Chronique des marchés 2026] Édition d’avril — International | Le Nasdaq en hausse pendant 13 séances consécutives… Wall Street sur de nouveaux sommets après avoir surmonté le choc de la guerre - www.theconnectmoney.com
 - [Bourse de Paris et Europe] SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] La BCE relève encore ses taux : pourquoi l'euro n'en profite pas, et ce que cela change pour les entreprises - Breizh-info.com
 - [Chine et Asie] Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com
@@ -459,6 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris - Boursorama
 - [Bourse de Paris et Europe] Présidentielle : dans le Nord, Édouard Philippe déroule sa campagne sans "renverser la table" - Bourse Direct
 - [Banques centrales et taux] Zone euro : La BCE relève encore ses taux face à l’inflation, au risque de freiner la croissance - lecourrier-dalgerie.com
-- [Anthropic (FR)] Graphique interactif du cours des capital-actions Getchell Gold Corp (GGA1.DU) - Yahoo Finance France
-- [Marchés mondiaux] Wall Street’s China Stock Bets Go Awry After 20% Market Rout - Bloomberg
-- [Petites valeurs en croissance] Centrus Energy Stock Has The Bull Case Changed After Oak Ridge Expansion And DOE Award - Simply Wall S
+- [Anthropic (FR)] Graphique interactif du cou

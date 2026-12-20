@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T05:50:39.488714+00:00",
+ "mis_a_jour": "2026-12-20T06:00:39.179817+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43498.87,
+   "prix": 43561.37,
    "devise": "EUR",
-   "jour_pct": -1.43,
-   "mois_pct": -23.0,
-   "volume": 32.11044003,
+   "jour_pct": -1.29,
+   "mois_pct": -22.89,
+   "volume": 32.11742782,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,13 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "[Chronique des marchés 2026] Édition d’avril — International | Le Nasdaq en hausse pendant 13 séances consécutives… Wall Street sur de nouveaux sommets après avoir surmonté le choc de la guerre - www.theconnectmoney.com",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTenQ1djF0WEMxdkRTY3ViTXUyNGY1dFoyOWVGRG5JZ1pnRVR6eDdnWEQyMVhSNUN6NlNKME1LLTlNU3ZNc29SV1U1ak1kdF9CdERWWVFMR1RWWlQ0RGNSUg?oc=5",
+   "date": "Sun, 20 Dec 2026 05:15:00 GMT",
+   "vu_le": "2026-12-20T06:00:39.179817+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "SOPRA STERIA Cours Action SOP, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaVmRvLXo3eUxhY1lXOXBmNlNUaTJNX2xDemVHQXBmY05sbk1wQ3BtaXlMQURSMDNvSUo3N3pJY1N5WFh6bnRlai0ydG9UdjZ6ZUE?oc=5",
@@ -6559,16 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTWo1RFhNWk1vd051dFB6Yk5uZ1VYTkNWYzl4anpwcV9qck9KTjNjZkRMaHpyMnU0TnZuMHFnUEx5YXlxWGZhWWRGdXRhRFJ5TVFFQzA1ZTlRWEJyU0NjYzhLaTRBNUtJRVFWZms1RUFaQlpHOGtvUk5WaGhoVUg0TkZvWndtWk96T2xNaHcwZUpEc0hFSFpOSUw0eHBBUTl3QVJKWEVFY2ZyYWRQ?oc=5",
    "date": "Sat, 19 Dec 2026 09:37:05 GMT",
    "vu_le": "2026-12-19T17:10:39.980275+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Outlook: Is a Lack of Confidence Still Weighing on the Market? - Forex.com",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzdHc3l4WElYY01fZTgzenlPV2puTnlmX2lESWtkRTJrSWszVUZDQjBDcUh3RzgzYTJGdzVBYW84LXNWOE9PUzBWUm1RUzN0aVJnc1A2enVlV1dLY2Zqb0tBWHN5UDg0NnNJWFgteEpvbDJSdHlRaUdNN18xMjJxNkNjYmd0Ty1LWWZ2ZVhWYVgzZUktcWRuYjU0REMtVGd2Q0tlNUIzQ3BQLS1ENW9HOU15aTU?oc=5",
-   "date": "Sat, 19 Dec 2026 15:28:01 GMT",
-   "vu_le": "2026-12-19T17:10:39.980275+00:00"
   }
  ],
- "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
