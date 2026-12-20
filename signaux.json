@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T18:54:47.300203+00:00",
+ "mis_a_jour": "2026-12-20T19:00:45.267451+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43958.1,
+   "prix": 43922,
    "devise": "EUR",
-   "jour_pct": -0.39,
-   "mois_pct": -22.19,
-   "volume": 108.43289941,
+   "jour_pct": -0.47,
+   "mois_pct": -22.25,
+   "volume": 108.47623956,
    "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Livret A : un taux proche de 2,5 % envisagé pour février 2027 - Zoom Invest",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaEJOVTBPdU9odkJQaDQtekRULUFlMHUxMHdBekZkNjRqVzlPYzNIX0lmaW9YV0R5VUVsZ0NRT2RHdVI2VGZ0ZVdkRWVOYUxUY1NFLUtqUGNqRi1lMXphRlpjVlBGNGhxdmltOWVGTjFQbUVuUF9YcFhhbFlvRFd6NHV4T3YyU0dYc3RaZjZqc1JZbERZa1l3VWxyS1VJeEUxR29JS2ZRWExPaVRaQkVzWkVCUXYxZw?oc=5",
+   "date": "Sun, 20 Dec 2026 17:57:00 GMT",
+   "vu_le": "2026-12-20T19:00:45.267451+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US Senate passes 3 bills to tighten AI chip exports to China, putting Nvidia and chip sales in focus | Hindustan Times - Hindustan Times",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNR2lxUEpXWXViV3dvX0MzN2JyVFZMaGFJbnMybXBDOE5IX1M3TlVQSDZKU2p3MXNPdV9hQ3ZMb2NCSFRUdTRxMzZfZlNxT29sNWFPYXptZkU3OE1Sekx0a1d6RkpLcHEzWWdzVVpocDBDVExQNDRXbERQdTh1c3dJUzhQY0F2RnRQR1pYd1dUeWdQc1VMZ3R2REJ0WDJ4NkVfZ3dQRUhNQ3BwZXFqUzFuc1VtUlpNSXhJeWJBV0plSmlKWkdUYk5oNWo4Z1VnWWFYb29zTmtfaDRfX3R4NExCRW9ldUY5a2hYY3VxUjBTSWIwdTRaaWV0S2h2MmVBeU3SAYQCQVVfeXFMTXIxUzNURmY1TzB1OTFYQTZyOW1jbTB3R0cwSGt3WndDSURVZGc0Y0lXTjhiYTgwSndvbVRDTzBEX0xSMlRGNVpPRjNWYzIzT3JZdVMtWnNma0Vobm9sb3pYMXdkRlJFQmNCVHVQSlR0ek53S0c5RFdLVXFUZXBQUk45NmNKRFdkSjVpM0JCdy1rbDV0TVJha21YOUxPdjFHU2cxdjRjWHRubE82SDl3eTJUWWR2ekpHZk03OWZYMnI2bEV1c1ZKR2xMVlI1TWx1S3g1MDZ3dVFCSkdzcFZWYzNWc2VOR1VVZVdaMTZaUEZxZDdrVVVYUmVrZmh6aW93QUhEN2k?oc=5",
+   "date": "Sun, 20 Dec 2026 18:45:17 GMT",
+   "vu_le": "2026-12-20T19:00:45.267451+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "OpenAI Awaits Spring, Kazakhstan and Uzbekistan Head to London: Key Takeaways on the IPO by December 20 - Oninvest",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOV3h3c1c0QnpwVC1nbHU4Q0k3cGtKT3lXb0lJdVpUYXd1bm42aXFkeTZNQUtwSmdhUzVVeWQzb1JCMU5Hc1hIV2xiVkxmWmpMXzZVZmdSaXAxR1pISW1ETF9EOVZzanFhYjQyVnd5OEx4ejRYdDBGYWxJODVhRVo0ajZQcGRQLVhTRUNFd0w5SHFDei1OMHBwNjVJMXU5S3BfcVp2UXR0NnhVdC1haV9PQ0VjeW9aQmZiN19pblNLdkN3NFBLYTFhSE1pZElPZw?oc=5",
+   "date": "Sun, 20 Dec 2026 17:01:00 GMT",
+   "vu_le": "2026-12-20T19:00:45.267451+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "SK Hynix Stock Falls Nearly 10% After U.S. IPO - Baystreet.ca",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWU1lrTkFjejlVN01GdWhnWlljMGNBcEhhTlJ3NUR5dmw4c3pBY2VVejZpQVJkc2dTU1M4NU80SzFScWI1Y1dubmUzTkJQNkxWWHVIYUlyUFk5TldZWHZUNy1tZ0ZxOHZzYURJbGU5aXlWblBuMHfSAXZBVV95cUxQVlNZa05BY3o5VTdNRnVoZ1pZYzBjQXBIYU5SdzVEeXZsOHN6QWNlVXo2aUFSZHNnU1NTODVPNEsxUnFiNWNXbm5lM05CUDZMVlh1SGFJclBZOU5XWVh2VDctbWdGcTh2c2FESWxlOWl5Vm5QbjB3?oc=5",
+   "date": "Sun, 20 Dec 2026 07:46:25 GMT",
+   "vu_le": "2026-12-20T19:00:45.267451+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Hong Kong’s IPO momentum slows as 600 listings await their debut - FlipItMoney",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcWN4ZW1yaVg1OUE4S09RbUx1X1JQNThBSUZTZ0tjN0pjU1JhbEVZWEdCYzRLVjctUUhhVGJjc3pyc0hxN2JpNnQ4Q3VHVUJrV0poaFB4Q2hrSTY5MW0zWkZOWTBPN1BJWXB5YVdqSFYzTnlGM0JUWHlkbVAyYUJqeGNwcG9DcjNzSC15VnVTN2gwZnRf?oc=5",
+   "date": "Sun, 20 Dec 2026 10:45:49 GMT",
+   "vu_le": "2026-12-20T19:00:45.267451+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Chinese assets becoming a must-have for global investors, says HKEX CEO - www.malaysiasun.com",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWk5DZ3k2NFFUQ1E4bjdhZ1RCMzdsMWlQbXlJbFdESHBLX1l2eTJyY2hROTA3cjBzQ3Ixa3BlR292NWhhWlZrVHBaVENMY21vX2liQlNBNzJBX0FKX2dJRW90MzN6RDNObzlISXZtcWk1cGJ0YjlEUVV3dG9oTGhUdVFpc3hoZHFncjVOLUtJeWFJMDAxWWJFemRPOE9HMER4T2ZPakFNZVVFVEtZRlluV2R3?oc=5",
+   "date": "Sun, 20 Dec 2026 10:24:00 GMT",
+   "vu_le": "2026-12-20T19:00:45.267451+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "OYO Parent PRISM Closes 13.2% Up on Debut, Announces 2027 Stadium Meet - Trak.in",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRnhlT1lQVi1lc1YtYXdOVkpHMEhudHMxRERjcFRnaWtxNXBYWWRVUHJWdDRlSC1fc3Q2X0I0dHRXeGkzNVVJaWs0SXJtMFlPS09US09BdXpjdnB6NWFMQkE2VGVwOEdMR1h5NWsydzk3ZUdWYzVva29VbS13NUlDSnBfaDBYX2FJTUs4?oc=5",
+   "date": "Sun, 20 Dec 2026 01:27:51 GMT",
+   "vu_le": "2026-12-20T19:00:45.267451+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 20, 2026 at 1pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDQySTdiMnI1VUVHTTVKN3BCd3R4ZUhDekdzN2g1MHRrdVNwYzFoYmdMSWZ0MUk2ckZ5S291bVNEaGE5ZG5HU0hyRW1EZ1RjSTRvbXhDb3FBdHJMdDNRUU9XTE1OdEwwTkNqcTRIbmtLbTBLNXNGVWFYekpDcEJ2emlNZ3l1MTFzcE9fS3BrY1ZyVTItNXFRdlFfTFkxdHJSeEFsSktvS3hlcVFMa1E?oc=5",
+   "date": "Sun, 20 Dec 2026 17:07:51 GMT",
+   "vu_le": "2026-12-20T19:00:45.267451+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Senate Passes AI Chip Export Controls Aimed at China - Emergent",
@@ -6509,62 +6565,6 @@
    "titre": "Agenda du jour - Bourse Direct",
    "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT2piQ3B4TllnTjkxdHJranlKQTBEbXAzd3pmVmM5MFFUWWhYZ2xLNUI0V00wS2puTHRFb1pacmROYzIybjd0Q25GSmw2ODZUMzhVcks5UVVHNjl0R3FzaWJMOHFNVExsMncyR1B6bzFoMTBhdzJvSVI1a2E1T0VfMklyVEFuUGhLVDJRYml1Smxlc0UzUnFFZTEwdUJSUXIyNVlZN2RIbnQ1dUVqdTFITDdRMzZxOEZadm12ZA?oc=5",
    "date": "Sat, 19 Dec 2026 20:04:00 GMT",
-   "vu_le": "2026-12-20T05:10:38.299727+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Brain-computer interfaces gain ground in Chinese hospitals - China.org.cn",
-   "lien": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNZXJxX284d2p5OEJxUlg3Nk9SME1MMWZ5ZW04aUlxQmpBQ2J4WnBnTlBtVFJMLTROR2tDaHdGdkF3bXYxUWlNWGhuOGhMeXFHRjhxRTZqQlJqQ3dJRUxMc3dKSlJTaEpMeWc?oc=5",
-   "date": "Sun, 20 Dec 2026 03:34:48 GMT",
-   "vu_le": "2026-12-20T05:10:38.299727+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "TCW Flexible Income ETF Q3 2026 Commentary - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0tuNmQwZmM3Z242UUFMbG10MTJUdVplMEg0M1hab0NYOHdoUTZEbUh6dzMxM2pjMTNfZTBCNlY4U3JSSU1zZF9xWTVKcnRWeXRsaExsVTlzV3VYc1J1N2Y2RlpOYk92ODlPbmxMT2FfNUFLdE8yQVoxMHBYRkc3a1FKdE0xS2pNR1J5UFJKcEpZeDU2LVkwbUJIMG0zam5NaVM5eGFyZk5fRlZa?oc=5",
-   "date": "Sat, 19 Dec 2026 07:05:00 GMT",
-   "vu_le": "2026-12-20T05:10:38.299727+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZlZmdXZVQUhHMnlOb01ucnhscEpNRHFXekZ3MFJpVXpVbFI5MTE0MnlackdPRkgtaGI5ZWh3cmJ6STdfdm8wSmdVTFg4TzM2ZDV1YmFiY053ZFRzQnkzbVU3MVFSX1JxOWk3WVpRMzNTWDFla3NtLXNESEtodW9LYW9aMlUwOHhGYlIwMVZZdk1IeWhUTTM3am02VXladHMzTWxrclFxN1dKMUhkSklNaGtLSjVqSXhpaHFzdDJrbFROMHEtWm81ZmRtLTdzeUZjbDA0akFzMnRtM2FuLV9Kdzd6VkxDVFBsYXB5VGFBdjFPSEtiUVZfWXE3STA2YmRFeFdTNA?oc=5",
-   "date": "Sat, 19 Dec 2026 16:00:45 GMT",
-   "vu_le": "2026-12-20T05:10:38.299727+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Q&A: Rep. Bill Huizenga on his legacy and the fight over chip tech - The Detroit News",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUEpHWHNOTU1BWm43VUJTLW53T1BadVFhVVdDYS00bm5ONlVhNDI0QlhVTG1HdjRDUFpCUzhNN3NyaEl0QkYweldWdDViaVBPeElFSXdYR2RvcmlmTXg1VmUySF9DeEJkYVB5dTlXVHpQWXBZbWo2bXZxRkZrZ2FqUWdfU0pCNXZlMUkwWjJmSEIxZm5XeXpMZlM2bmhMMHMwUnFjNzAxdEVQWXZIZHlVanBCMXRxTnlBNU9ua1VfWDhLbnNEZFE?oc=5",
-   "date": "Sun, 20 Dec 2026 05:03:00 GMT",
-   "vu_le": "2026-12-20T05:10:38.299727+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Great American Outdoors Group to acquire Sportsman’s Warehouse for USD3.05 per share - PropNewsTime",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVTRXaHlMeHQzdlhRbTZKNDQ4SXR6cUNXZTd6d1ZvZFhSRTVReV9tMDR2Z1RqWV83ZlFMVXJxWjQ3RzlWb1VvUW4ydW8yUm93cW1ZdkdTbHRESmtNSXEtV3hGdlBUWURqaHBsSUdGcVRiYUNRSVlFa1VKQWFkYUYxRS1jMzlTeEZhM2laYm94X1dHRTM0SW42ZWZTWHV3YkV6S0ljTjczbVBYX1JCUTlRSXlIZDlsZmNUb2pyVVBiNlZETFhfdUFqOW1LNzZnYVhaYXc?oc=5",
-   "date": "Sun, 20 Dec 2026 05:00:00 GMT",
-   "vu_le": "2026-12-20T05:10:38.299727+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Folio raises $250K public sale for tokenized US stocks in Vietnam - Dealroom",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLU0yb0xoZUJSME9PTVA1eXVRN3F5clhCMUxIZU91U1RzVnRWN08yUmtPd3JJV0xYT0hjSUM1TXBkSjhzdzlnT3lKNklaeXdLNFE3VGFCdnpiTzFVcEI5R1B1WU9PUnFfUElWem1yQTlMcXBVTm5NalJRNjRobHlXOE01S0ZrMFhXY3NacnJvNGh4ajQyVGk4OTVPSXFQaW8?oc=5",
-   "date": "Sat, 19 Dec 2026 14:23:21 GMT",
-   "vu_le": "2026-12-20T05:10:38.299727+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Goldman Sachs GQG Ptnrs Intl Opps Instl (GSIMX) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBSTlkZHNLS0JPOUI4RjZSZTkwY2RxeTZmQjU3U1VLZ19kX1ZheUVmUzV1dFBlM3d6TDNSeEtZXzlMdkI4ZHlkVnlPMU1kR3BiSFpB?oc=5",
-   "date": "Sat, 19 Dec 2026 12:37:58 GMT",
-   "vu_le": "2026-12-20T05:10:38.299727+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Earnings Calendar for: - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLUNGSUt3YVBnOVV4S3FKa2dkS0kwcVlrU3d0Z3d1Rl9GMUotc0Z3UTdraGg2YnUtWWg3cF9qLW04REI2MWRlYjRBZVg0NzljcGU3dlpzTjNjMVRYUFNLZnhvcjVTRnhES05oelkxWXFnMUYwLVNoRWR6MS1RWlF0WjZIVTNrbHM5c3haN3pfQTlfZw?oc=5",
-   "date": "Sat, 19 Dec 2026 11:58:47 GMT",
    "vu_le": "2026-12-20T05:10:38.299727+00:00"
   }
  ],

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43958.1 EUR, jour -0.39 %, mois -22.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43922 EUR, jour -0.47 %, mois -22.25 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,14 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Livret A : un taux proche de 2,5 % envisagé pour février 2027 - Zoom Invest
+- [Intelligence artificielle] US Senate passes 3 bills to tighten AI chip exports to China, putting Nvidia and chip sales in focus | Hindustan Times - Hindustan Times
+- [Introductions en bourse] OpenAI Awaits Spring, Kazakhstan and Uzbekistan Head to London: Key Takeaways on the IPO by December 20 - Oninvest
+- [Introductions en bourse] SK Hynix Stock Falls Nearly 10% After U.S. IPO - Baystreet.ca
+- [Introductions en bourse] Hong Kong’s IPO momentum slows as 600 listings await their debut - FlipItMoney
+- [Introductions en bourse] Chinese assets becoming a must-have for global investors, says HKEX CEO - www.malaysiasun.com
+- [Introductions en bourse] OYO Parent PRISM Closes 13.2% Up on Debut, Announces 2027 Stadium Meet - Trak.in
+- [Crypto] SOL price on Dec 20, 2026 at 1pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Senate Passes AI Chip Export Controls Aimed at China - Emergent
 - [Résultats d'entreprises] Micron CEO drops a bombshell after Micron’s huge earnings beat - TheStreet
 - [Crypto] Bitcoin’s Weekly Chart Looks Like 2022 Again. What Happened to BTC Afterwards? - 24/7 Wall St.
@@ -454,13 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Anthropic face à un paradoxe, la Bourse veut plus d’IA, plus vite - Begeek
 - [Chine et Asie] New World Sells $28 Million Penthouses in Hong Kong Luxury Boom - Bloomberg
 - [Intelligence artificielle] OpenAI shows the AI self-optimization potential Anthropic warned about - The Decoder
-- [Pays émergents] From Pimco to BlackRock, the Top Emerging-Market Trades for 2027 - Bloomberg
-- [Crypto] SOL price on Dec 20, 2026 at 9am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Globe and Mail
-- [Anthropic] 5 big analyst AI moves: Anthropic named top pick, Microsoft seen as a dip buy - Yahoo Finance
-- [Banques centrales et taux] Noël, trêve en Ukraine, série Harry Potter… Les rendez-vous de la semaine du 21 décembre - Les Echos
-- [Pays émergents] META_TITLE_SECTORS - Yahoo Finance
-- [Anthropic] Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - The Globe and Mail
-- [Anthropic (FR)] Graphique interactif du cours des capital-actions Petra Diamonds Ltd (FPO.HA) - Yahoo Finance France
-- [Intelligence artificielle] AI Is Now Raising Car Prices: Stellantis Plans U.S. Hikes in January - 24/7 Wall St.
-- [Rés
+- [Pays émergents] From Pimco to BlackRock, the Top Emerging-Market Trades for 2027 - Bloo
