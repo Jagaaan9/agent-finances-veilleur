@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T03:40:39.443003+00:00",
+ "mis_a_jour": "2026-12-20T03:50:40.376344+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43497.06,
+   "prix": 43511.08,
    "devise": "EUR",
-   "jour_pct": -1.44,
-   "mois_pct": -23.0,
-   "volume": 25.06431122,
+   "jour_pct": -1.41,
+   "mois_pct": -22.98,
+   "volume": 25.08700611,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La cofondatrice d'Anthropic, Daniela Amodei, nommée la femme autodidacte la plus riche des États-Unis - Issues.fr",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlVkZF94YjJySlJkMFhvS09NbGpiZFkwTFhjd3I1YkxBX3ZoT0d3UG5PTTNVeHBhS2d5aDgtZmhHTlBVRnlmMUw2TW9nNEpMSUFqM0Ntb21WTURIZmg4Q09OYmY1T2gyZElqM1c3em12a1NxYTZoSDJFSFYybmNyYWNYcUFqSWx2bEtwYi1pTmNfRHc4ZzN0S2Zmd2tYNXVPR3dIZ0JSS2JuZmU2ZHlmS3lYTzVSYVlH?oc=5",
+   "date": "Sun, 20 Dec 2026 03:44:10 GMT",
+   "vu_le": "2026-12-20T03:50:40.376344+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Procter & Gamble CFO Says “You Win From the Top” After Years of Chasing Low-Income Shoppers. A $15 Billion Opportunity Awaits - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMUp5UHRvZ09SZnlQSm8zWVNrTDZkZ2t3b202bXVyNWpRNzU3azFFU1luUFAyRDNwcmY0OUtnWVlFaVZlWEJYTUljbkhxOTE1VWxnYmYxbW02eUIyemV4Z1ZkZVpsMndpcWY3OWJnQVZmOUpLbTlac0xTUVEtZkoyTDByTGhmYUNxa0hDU21mVVZuRVJjWEQw?oc=5",
+   "date": "Sat, 19 Dec 2026 16:50:12 GMT",
+   "vu_le": "2026-12-20T03:50:40.376344+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Stocks to buy under ₹100: Central Bank of India, Bajaj Housing Finance, GMR Airports by Sumeet Bagadia | Target price - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNd3NRTGlQOVRqS29wNzZaYzdKMGlfMXZ4T2MtazBrLVFvaEgxMjJheVh2MVNyVnBHazdpcldqQ3h1V3JSUFBLMU1DRjYtWmJSbHhUaVdRaHFRZXBBMmpBa0NTczl2RlFvemZJQUpOcWpNSUVqZXQ3TUlFdEtQQWdpdzdaVGdpRHppUnppV3FOOWRSNUw4WTZsVmZmYnlzcUxBY1l1TFE4dnNuTjVmRkJJMXBEQ2xvaWItZnRsUEZQWWJhbTBZSm1waVFEYzdlUm11WmpYd0ZjTVZrMENNZTJnaUhEVjZ0T1Bfd0I4UUVSQ2xyV1NLZTNKR0pJMEJ2ZWxTZVJTa19nQmVFTjk5aXdoNXlB0gGXAkFVX3lxTE9GM2FoWjFHSU1pNkJwbTRhcC1BN0RNYlNOM2V5amRPb0pxc2xSVVFOcE1ObTNzbGl5c0hoSDFYVlpHenU4X3g3SVNLTUZzR3ROT2p6MkozV0ZtRmJLX2dUZTNkVGV2OVpwQ19teGtxaG9ELTJDRjI0TWhLMkZURmxhM1dkTUthaXgtaGdQNlZZT2c5WFJxM1R0Z1p1NWJIbEotTlZJcWN0TWRoNUJhdG5HeGt0VjlZeWd1dG9qUlJpTktiUDB1YTlOREQxcGFkdlZnUHBNNnVjYmwyNWpjb3MzTW1WTDlTMTE5cnkzbEUzTTd2Y3NCT2FUdERQSTJCcWlQX01wV2dUXzhUM0NSa0VpWDdISGFfRQ?oc=5",
+   "date": "Sun, 20 Dec 2026 01:00:25 GMT",
+   "vu_le": "2026-12-20T03:50:40.376344+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "The Voya GPMM ETF Series Q3 2026 Commentary - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDRmdS1hSjl2U3VRbWY1RkZnQmJmS21fSld6Wkg4eVlvMDhFMVB2Q1JJTUpXQi00eHRIbTJ3dnp4bUxmaUw3aWJqYUlNUnU3bkJlTF9BWllwTkkwS2dQUTVGaWdNbzRFWmJ1cFd5eGMzNHVGUnNoNzJoTzRvNXR0Uk1kNFVnUFlZbmp1bw?oc=5",
+   "date": "Sun, 20 Dec 2026 02:00:00 GMT",
+   "vu_le": "2026-12-20T03:50:40.376344+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "USD Coin Price (USDC - USD) price chart - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FWk05VDg5QW1NY3VsQmNucE1OVUZPMDJlc1dHRERqVzk1VFhqNkNXOEhaWWdUNk1VcTA2QmpnOUM2ejJmZF9XcWNnLTVoZU83X2ptcGJUTkdvWDFUdWdqS1EzZmphZw?oc=5",
+   "date": "Sun, 20 Dec 2026 02:40:38 GMT",
+   "vu_le": "2026-12-20T03:50:40.376344+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMHllRTBDNWJVSFlSLUNjTTcyMDNqYm9fSE1CTjE4S0YzT1IxbEMxT0hOQ3E1aUJLSld5VXlwN3VRYXNkZzRvWk9Ed25tTXl2ZkZyUjRKYzRaZjdRc2JjZHdGR2NsV0szb2lkaHIzNVIwLWZuNlhtaXJSSjludkxkMDNEaDg3bGlmMklZOFRTWmVOZ0pEcm8yVWN2Ri1abUdtZ0N4by1CMm54X0NuTGN3cFI2X18tYXFIcEVvZ3JvZVNiQkRENnd5N3VVTDhSOTF4cGdKODlaYnRjSTFTaFN4SEszMEwydUUxQ1lQSUVuZmtzQ2VPclVCSDEweEE?oc=5",
+   "date": "Sun, 20 Dec 2026 03:20:00 GMT",
+   "vu_le": "2026-12-20T03:50:40.376344+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Graphique action NVIDIA en temps réel - Investing.com France",
@@ -6524,51 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQQXNYdUtpemdVUkVtaUFydF9fbGw1RDZTZ3ZxWlViME5xZThvWThZTlhmSlRVOWNENVowdHpaU21nMnh6VDBHTHhyNElsVl9VVjlFd1FRUmplX29nZVZHZ0xaNWFIRDlOWGtIb28xQlhPQ0JoOVpFUEJobkNGRGxyNWlJWE5oUTA5b2ZOdnY0MWd3TEtySGk2OEJGenM2Sm9WMkNLaVpFTEZ5QzB3VEt3anBhbVkta2sxdDMtUlVFbFVSWXVZd2xha21DNTNCTGROSmk1c052dl9kOWRMT1U3OG1CdXVGZFp2dl9kc2p2TGxlQ0t5dk5nczA4empxUTJ0ek9Zam9uRjhNenFscnlWVmhyRnd2c2Ztbk1EX0Znd2tFQlE1LXVGUmxwNzVKRl9zVnc?oc=5",
    "date": "Sat, 19 Dec 2026 08:30:00 GMT",
    "vu_le": "2026-12-19T15:30:40.306933+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Orange, Bouygues Telecom and Free Sign €20.35 Billion SFR Acquisition Deal, Reshaping French Telecom Market - TelecomLead",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUGpTUVlqNExoRGdndDd2emwtNGdLcWw1TGhLUHd2bU92LUI4R1pqZHZ6eU1rQUxwS1EyQ3prY2NWSjFhVUhDSkNNLXp1OUpFb0g5SnRHbVhweEFRd2xDUURrSjJLSk85ekxBb0J6bXpsTVlLOUFJWEwwX2lEc2VLT1ZOWF93N09iSGgwZ1lMVlg0WUpnUy13NTEwMNIBowFBVV95cUxQMlZxRklaREE4QW1KdDNFY2EwSEZNWlp5RmdQQ1lQUTV3V1ItS1FZaHBiQXpnMFl6MTJsTFZTUVdqN09TSWxGN0lOLTZiWU5qTXVKUjhpQmdueWM5YV91Vkk2ODlDNmdpUDhSTnNza0tMTG10TndrMHdWYjdyNDF3T2Jrcm91N2EwYUhuMkNwZlRyeWFOdFJEdDJZV0ZYazlBOS1r?oc=5",
-   "date": "Sat, 19 Dec 2026 09:30:23 GMT",
-   "vu_le": "2026-12-19T15:30:40.306933+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Clearway Energy (CWEN) Stock Still Looks Reasonable After A 41% Gain - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMlJSbWFpdl9rNHBhSFE1d2s2Q1VHZ19WWHp3WkR2YUI3MkoxSWRRM1ptQzBlN3hSbjlLUkFIMVo5N0FlS211X3pXb09lRmt3Z1VDTUxIUWk1NjR6TDhWdzM4aUtLUVNCeTZVaVRfX1JkdmlqalFaM3VTSWJuV3R4TWZsU0t4TUI1YkdTdEFLMnNJeGZtVlgzTG9nQmtvZVppNHRZOUh5WEFKOFFpWUtTZm5jNlFaSU9vcWNGbklYRTAtSWpsOHFQWVh1T1NjUdIB0wFBVV95cUxQVGdqclpieW5tbndISlhZRXFQWnpEc1d3U29SWVo1RFhNdUx3Z3RKdXZrSWRCd01rMzRCVEtjQUJLSXAzX1FSYlJnRnRuLXY4UzVQVHZIVC1xYjJjeHB2MUtLRnd0NGduV2EwampTdHlkUzQ2c1B1dnVEV3hYVy1URmlLcE55VXRONUZNVE40cGlTRXlQS3EtTWJEUmw2Q2RiSjY5Y2Jkdll0dzFtclZCLW4xeFhPd2NrSl9kM1FWV09vTmpKa0t3NHFrMDctaUxHRGRv?oc=5",
-   "date": "Sat, 19 Dec 2026 15:08:38 GMT",
-   "vu_le": "2026-12-19T15:30:40.306933+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Celsius Holdings (CELH) Beat Estimates And Drew Upgrades, Is It Still Below Fair Value? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS2ctRHVOeFpSMlFETm1IMFNNY3pYeXFfaXZHWGd6Ri1uSGlvajVpYi1yZEtLdkNaTDRVRG1zdGFBOGphWUlfRHpHdDNmME9CeHhudkN6X0xZaEk0eVU5enJsRU5zY08yY1VUWW5FNXBJX2R2RWVoVEZpdnZCZ3BrV1ZpMXZobThob01NeE5sX2ZORmczWHhsMkZHWUpPVmVfeTJMMnp2eXE2Mld4R0RCNWlkajB6SkVRVEVOVVotSUE1dUZZZmFWa3U2ZEh3VFpyb1Vvenhwb1lJZUdVWWxZYmRn0gHnAUFVX3lxTFB1cmZ4d1FLc3d1T194RHlZd0RiaTRBTEpRQnVPM0U2UEoyRXcyVkJmOU0zbllzdWRTUXlaa09iWWN2RFpfTEx1QUpPMXZNUUJVNUZWRFpGNGRtNnNXbFhYcVdYTXpsdUdHNHAyN0VmRlJjT2EyOU8ybU0tVE5XUHhGQjZmWDJlcVYxYlpaR01EaGhISzQ2WUh2Mjd0dS1RMHVPVkM2UkpydWVVT3EtdEEtZHcxalk3U3lYZ09FT1B1eF9FQ0NEbDhzQ0JKSG83ei1reXU1NEJ0ZS1sSWI0aElzYWItdVpZNA?oc=5",
-   "date": "Sat, 19 Dec 2026 01:12:47 GMT",
-   "vu_le": "2026-12-19T15:30:40.306933+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE renonce à faire du reporting de durabilité un critère d’éligibilité de certaines garanties - Économie Matin",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZERwMFdYYnF3Q3VaRFRILVVEejY5Sl92Si1sN25DYThYWlBwbExHRFJ2aWhPQUhiNTBtYVlEbTAzOXlHeU52cWV6RnViSzU3cTlGZFgzN2hjZ3JFNExsNGNHelpMZFZCbUg3ODVRYUI2ZnRmNzlyTGdFMjBwVWFyMWRFQTFobDVieXdhTnpIRWZDVm9uRnc?oc=5",
-   "date": "Sat, 19 Dec 2026 05:52:41 GMT",
-   "vu_le": "2026-12-19T15:20:39.054351+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "John Williams de la Fed de New York déclare que la demande d'IA est susceptible de faire monter les taux. - Quartz en Français",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKY19pM3k2RHpXcU1zSnBYU0RQbUgyVHJGYzRvVng2RlNvVm9pU0hYMlF5XzVHTFEyTWlsQXRqTFhTU3owR1dMUllxT2VUWDRjdi05RlZaVHhDaFlnVk1CRDZZUXVxcnhTOUFUWFZOaGw?oc=5",
-   "date": "Fri, 18 Dec 2026 18:21:37 GMT",
-   "vu_le": "2026-12-19T15:20:39.054351+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Coal India, DLF and AIA Engineering: Inside Parag Parikh Mutual Fund's Rs 1,500 crore bet on 3 stocks - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOR0ZGcTdlaVlETWxVVFI3R2E0SzJLdWI2anc0amRnX0F0MTFWMThGdnpmTHZHMnRHbUFPOFZHRGF5emk3aWY3WGxYSEdFME5fVUtlMGFLOWRCOWVQbEEtT00wYkZ6NF9HVmMxVUJnU2VCeWZiTWNrSzJjUXRYQy1lR2hTa1FKU29YTnh2enJLMEFrRGZidE5neTZyZk45TUNvTU9Xd21JalhUc2Z5S2UzS3VTdTNyd0tGMnYyYXhqWk9PUm1zeU5JNnVYVGw0ZnoyWFJDSjBDWUxxdW45M3plYjhkRmFLUGgwT09oN1R1ZEtUMEJpcTRkSUV3bXNJVEJ40gGGAkFVX3lxTE9UU2JDOGhHZ1BSMXluZlo5ZkxJVXlwTWdFeVJrVHFsUS0xd2hCdWdmNXZkdGVlM2haVllhVUhfanA4OWdnMkJpRzIzaXZBYV90VV94QWNQQjVfNkpMc3FMcEV0M3ZpWXRLUTF4dTVVcmRrQmdXbS16Z1YxQnNJbXRXS2Vlam01WV82bWlCY0NhWGtYOWZLY25ucFdqREtHc0JKZm9pQVFZeDV1Mkw5NG9GWXhleXhFcWdyaF9fM2JRcWhGUHZDRmc4bTBuSlBZNkY5aHdndXQ3clhiSnY1RHJSRUhySVYtU29hZVJ3cWluWUo5aFN1LTlrNERwNTZ6NTVleUdrX2c?oc=5",
-   "date": "Sat, 19 Dec 2026 06:10:00 GMT",
-   "vu_le": "2026-12-19T15:20:39.054351+00:00"
   }
  ],
- "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
