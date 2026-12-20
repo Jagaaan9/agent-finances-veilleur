@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T17:50:44.952447+00:00",
+ "mis_a_jour": "2026-12-20T18:00:39.005621+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43754.26,
+   "prix": 43783.65,
    "devise": "EUR",
-   "jour_pct": -0.85,
-   "mois_pct": -22.55,
-   "volume": 106.35917788,
+   "jour_pct": -0.79,
+   "mois_pct": -22.5,
+   "volume": 107.2185362,
    "volume_relatif": 0.51,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3519,6 +3505,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTGxBaXZYUUNlbjNwZUFTYWtQVW5Jei1rOHc1T0R4N3o1eUVhUF9QNEV2V0JiQmszWlV2dllocWNzUnloVDlfOXkzdklydHVjZ3BqU1o0Nng2bnJWcy1Kc2NNMUpldHJ1M3VPSzhocFJDc1o4T19RY2FLS2kzNnVQUGprSWVoTEJoanhLWFl0VWFHSTdvNjkzMGNUTUdFWHczWVl5cmg0V1F6OGFvY2VlSkltbGUtR0JpLXN0aXVaVFBDalhaLXQyRnVSNmlJQQ?oc=5",
+   "date": "Sun, 20 Dec 2026 15:19:59 GMT",
+   "vu_le": "2026-12-20T18:00:39.005621+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain - The Business Standard",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1RUb2hJWVllaHZ5Z0tHdDN5YmRnRlZqbjc4UHE1aGFUeVpEZS13RlVTZDNfekZWREVULXlEc2FWaDhUM0k0WkVQODhlUlZsdU5VQnB6UWVlbmFWem56YmNUSmx5Y2NZX2VNbTRrd3B2YmpkZUVvMmFlR0tZeUI5N0psN0plVU1Ba2g2bU9NWDdrMjJ3ZG5ud1JsTDlaMUN5Q3RvM09PVjM1TnYySnIwS3pPc3Q4UENn?oc=5",
+   "date": "Sun, 20 Dec 2026 17:59:27 GMT",
+   "vu_le": "2026-12-20T18:00:39.005621+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Paras Defence unit signs MoU for ₹6,200 Cr semiconductor facility - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb1FjSWRGakpaTThUVUJ4OVZRcUNUdTJkaTlPZXE5cjJHZ0swQ1VfSG1DMkRfem5mQXZweXZjQlhOdlgxNWtsdjZ5M25WZkhZT2xGdEE3ZTlHUXJ1bHBZSWEzcV9Sb0p1SldLaGV6UU00VU92OVZ3SE9paXBmOHM1VzdfZWsySW91T0M1aVhOMFhwY1NYRE95VVZBWFdLaTQ0OGdwaW1SUGxGS256MFlkdjZuSDc?oc=5",
+   "date": "Sun, 20 Dec 2026 11:27:24 GMT",
+   "vu_le": "2026-12-20T18:00:39.005621+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85NVNiQm1kY0tBbUdtUWNjSVR2TEplSGFiNXdtNjVqQWhQbEx2SWFSWTdCYmZ3RUF3THpwQ0oxb1FOYVZDUkxVdVhlZjNpcG9mRHpBMFVCbG5VSmQzZU5XbWlab0oyRllHYWZqc05SZkJ0ZXA3UmYtelVEb3Y3UQ?oc=5",
+   "date": "Sun, 20 Dec 2026 15:26:17 GMT",
+   "vu_le": "2026-12-20T18:00:39.005621+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Senate approves chip export control bills amid Nvidia scandal, sends to House - CNBC",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaTVPbHBYVGlUSW43VnA1akNSZk5jeXN5ZlUwbGM2RmhpdkJObTZrNzd1aVdCYzNxNGRCbzVaX18zOTdBUTRwWEJHUi1faW13SUZkUVV5am5pQW9jX0M2QkQzTkJVRTktYTFjY0lEcXZOeW5kS2kybW9FOTlXd0hCU3h4MlZWYjhvbHpIdG0tQ1IzdGJzdURiaXlIYXVaY21HcEkyUXhxUDZFeHJJUkRfT0FDTWI5NTNQSEdVZ3ZhNGRVZDdiaDViQUh3?oc=5",
    "date": "Sat, 19 Dec 2026 14:15:00 GMT",
    "vu_le": "2026-12-20T04:40:40.281295+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 19, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaE9EUFY3N096WmhRelFZTkhlUU4zRFdMdElRUnBHTi1KWFY4U3M0blgxc0w2V0JsTlNsNjRTam9fWTc3RFI5STlGWG4ybWx4bmZVZzlWM0lINWVkMFNlM3VjZndTMmpEZkdmcVlDdm8tM1YzUGRGYTl2WlBWSGg3bnpsZnh6bzh1ZG1QQjE3T2F6MjN3ZFlnT2E1MkxZSEktX0pWRHAwbG5PbjQzT3FsOQ?oc=5",
-   "date": "Sun, 20 Dec 2026 03:04:52 GMT",
-   "vu_le": "2026-12-20T04:40:40.281295+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "US stocks close higher for third day but Micron weighs on chip rally - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1DQlhUVjV0NXY0MFBUbzZTZGp4NElZck1FOHN6M1laVFV1SDVsdS1IUWhxTW9DMnQ2NnBjVnRuXzlNRjQzNExqN1k1bVRrbkoxei1hZHZzcTBPdFBsN1NEZmxyN21LT3NjSTB0TW1Lak5rNHVDNVJKcWRxSjQzVFBrTjNLbzl5NGNrckM0TkllMldMOTZ4QjVCMzY4TGd0QTJsbk5VTXZiV0JFNXJvVE1kTWY4VU9PbTc4R0QybDhHMHJsSVRhcVE5UVN4QdIB0wFBVV95cUxQbC00cHNhQTA4WmdveUdsX2FmSzFITkdsRzBnQXhpLXRkRGVzUzdrUVpNamhBYWg4VVQwdzRKRUZrWTY4SldVWHJvTmtWZWEwdUtMaTUyWEFmZ2dvalA4SWN5SjgtcERBWWxJZVV5cmo5REVWLXRkaUVVSFJxaE83VjlObTBsTmFvNUlmQUk0NVMtdk9oWTRoLVJBdHNmV1MyR0xVQm1odTI1Nkh0REpQZ0lMUEtGd0o3NW9aaHNoaEQ0dFhWbDZZaUJ4R2pjSWd5Y0t3?oc=5",
-   "date": "Sun, 20 Dec 2026 03:58:13 GMT",
-   "vu_le": "2026-12-20T04:30:39.286822+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Beijing Cracks Down on Cross-Border Gambling - Substack",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xY3VaaHp1UF9adUFicHNSR05OMEtyYUlYZ09lV1RvSWlkTzN6cmZUMVNUYklHa1ZYZGNxTC0zQ0FIcFFLS0ZXVjg2WXZNZjdZSnhUNVVIY1U4S253aXBoVGJWQ2FWdHRxOVNxLWdFTVd0YVJGQVkw?oc=5",
-   "date": "Sat, 19 Dec 2026 13:30:58 GMT",
-   "vu_le": "2026-12-20T04:30:39.286822+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Will Nifty bulls deliver a Santa Claus rally? 5 factors to decide D-Street's fate this week - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbWViVFVrNmpWdGFCeXRjT2RBMjRQbjUzRHoxcEhlUm9LVk1hSXFLM1BsMWxfUWU2ODZ2T19mVGhwRUhFcVNvVkFZUFFESXBrZ2JKTHoxVWJxeGxZLXUtZnFUeTU3LUloTmM5VTg5TFh4TnNweHF6VHVKdHE4ZHhLYUJWczU0MlZTNVBNQ1h4SE16cERzY3NxZnZiQkloLWNndmFhQ2NYa0NZaVNseHVEZGF3MmZ0dGs4Ulp5TXEwcFlhalJ4UmFQQ2RzSVBzVEhPSXlZTnV3S1IyTkozSGljcEh2eEpSeVZHNkZOMktmS1ZydmJXUFHSAfsBQVVfeXFMUFYyUlktczVWZGNCY1BRU1VpWTgtTXVRNkhNTlFESm5XM3hjSWNyNk51SHQxVWNwVlNRbUNWeGRqOXF6UVFIemQ0cGNuMktvOU55eDVpaHBjbm9HMGVlTkpBOS1ucG5ZRkgzakFLUHdFM3RmeUMwRGxqSjJwWmFzZm1kSEtZazhSN0YyVjU1YjhtemxseTNXeEdfU05mbFlqbGtGM2gydEdIVUdhZVlBeW4yX0JmRFdiSHhwSlFUYW1fRy1wTVkxSmJiaUNDSmpmbVdPZV81Z2xBckZnX04yYnZqNDRqU05Fb0pvaTZGOXFNMHMybHV2eWUtbEE?oc=5",
-   "date": "Sun, 20 Dec 2026 04:14:40 GMT",
-   "vu_le": "2026-12-20T04:20:39.990464+00:00"
   }
  ],
  "erreurs": []

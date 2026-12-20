@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43754.26 EUR, jour -0.85 %, mois -22.55 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43783.65 EUR, jour -0.79 %, mois -22.5 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia? - TIKR.com
+- [Intelligence artificielle] How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain - The Business Standard
+- [Défense, énergie, matières premières] Paras Defence unit signs MoU for ₹6,200 Cr semiconductor facility - scanx.trade
+- [Crypto] Bitcoin at $47,500 in December? Polymarket Odds Jump 17 Points to 79% After $313M Short Squeeze - shattered.io
 - [Intelligence artificielle] Senate approves chip export control bills amid Nvidia scandal, sends to House - CNBC
 - [Intelligence artificielle] Senate passes chip export control legislation, sends package to House - Yahoo Finance
 - [Rachats et fusions] Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal - WSJ
@@ -458,9 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Huawei’s surge in Ascend AI chips to fuel long-term shift towards domestic suppliers: Nomura - The Star
 - [Intelligence artificielle] LG Electronics Wins Meta Instagram-Dedicated AI Chip Order, Beating Broadcom as Partner - BigGo Finance
 - [Petites valeurs en croissance] FMC (FMC) Stock May Still Look Cheap On Its Sales Base - Simply Wall St
-- [Petites valeurs en croissance] Ciena (CIEN) Stock May Be Undervalued After Its Huge Three Year Run - Simply Wall St
-- [Crypto] XRP price at Dec 20, 2026 at 9am EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - TradingView
-- [Anthropic] [IT Times Weekly] From Chat to Action: AI Agents Take Over Screens, Transit, and Grids - IT타임스
-- [Intelligence artificielle] AI Is Now Raising Car Prices: Stellantis Plans U.S. Hikes in January - 24/7 Wall St.
-- [Intelligence artificielle] XPeng is reportedly spinning off its Turing AI chip unit fo
+- [Petites valeurs en croissance] Ciena (CIEN) Stock May Be Undervalued After Its Huge
