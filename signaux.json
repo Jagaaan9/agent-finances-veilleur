@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T22:09:31.042267+00:00",
+ "mis_a_jour": "2026-12-20T22:10:39.879280+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06685,
+   "prix": 1.06686,
    "devise": "USD",
-   "jour_pct": 0.03,
+   "jour_pct": 0.04,
    "mois_pct": -2.72,
-   "volume": 34,
+   "volume": 40,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Volvo and MAN failed, Volkswagen succeeded – the story of Scania’s acquisition - Magyarbusz [Info]",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHVxOUVJbWFwSEJ0MHFHd1Z5S0FqY0Y4Ym9Rdmd1a2NJZGlUc3NPelZNd1pONG5QU29UcVFQVWVvNWRQaVJpSlcxajdaZU95QldhU1dlWlV0TGtnU2FXMENhU210LVBFc05XWFE0cVg4RnppX005QjNqTVh5WHZoRFFHTTE4ZjM2TmZDRDBERjAtZzAzbjYwWWptM05RNzB1dWNxYWo4SzY0YlBMdzNqWTBNeFk?oc=5",
+   "date": "Sun, 20 Dec 2026 13:38:27 GMT",
+   "vu_le": "2026-12-20T22:10:39.879280+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Earnings Calendar for: - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY2tLTFRfT1AtQ2p6TDF6N25GeGtLYjZaZHpKenl3cDFDVnpycWxCQzJzY1hiUHlXTWYxOWpWTWFwOHduc3FiRFNLOWJVdFNfeGFJMFd5c2tsTFlPTHdxMC15bzlHVUxjaG9QQW5EbkI5bnBiZVJWYjhzQlVVcXVCMWh5c0doZGF4X19Fc2JuUkstdw?oc=5",
+   "date": "Sun, 20 Dec 2026 18:45:56 GMT",
+   "vu_le": "2026-12-20T22:10:39.879280+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 21, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmRqTkI5b2tMSERycTlOSklCTFROSFJaQkNBSnlSSlEyRDlCM2dKc093cG16Mk1SMVYxdVhxeUxHRGthUWhGUEFseXlZTVZzbU1KYkNNSmxnMnZNZVZCWV9WUk10cnRyMFd5VGthcEZfNEVOVGVsTTNzSExLSHpNVTBsQkFMeHhDbGtHZUZiTWRTTzQyWTFFczJuZkJJM2pwd29McmpQQm0wS29BU0E?oc=5",
+   "date": "Sun, 20 Dec 2026 21:06:37 GMT",
+   "vu_le": "2026-12-20T22:10:39.879280+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish - Fortune",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjgwVFpQOGZULV9EdERJU1FNaVNUOWx1dExBTHdIWm0zcGVDcHdaU2R3dEpRWXUwSHlrSWdoOTRvTkE3SXp5SVhPb0U5NFNKRXRPWFZsaUdzdkdXWDJVb20ySTVGZUtxcGFtYzgzMnpZN3Vxa3NHRDh5b1JjZjZHMUs4dHNMaDNPQkx0SFpjMi1EaHNB?oc=5",
    "date": "Sun, 20 Dec 2026 08:16:03 GMT",
    "vu_le": "2026-12-20T09:20:39.503626+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Binance Bitcoin Futures Signal a Continued Decline in Market Momentum - CryptoQuant",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVJGMG9oczREYzNXZk81VEdCaVN1YnV5WXhBOVVjTFhFbkVfOVIxNEtoWXJTWE9PNHNBQTY2cGxXYlZSSWwwLUtUb0d6Z0dDUDd3X2otNUVVVFJRNDdxX2ZMUWF4emFweDFMQWZ4amtMeFZHVGN1d25za0hMeUJubnRPTG1GNGNZZzRHZGRGcDI2Q0ZJUmJtWGdvRGk5YVNzdFVCbW5xa3U3MjJqMDl0dkN4em13SUNSRV9iT1VxbXcwUjViV1Z2X081bzJKY0JKWkw4?oc=5",
-   "date": "Sun, 20 Dec 2026 08:08:56 GMT",
-   "vu_le": "2026-12-20T09:20:39.503626+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk's SpaceX. Here's Which Stock Has the Edge - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNaFB3OUdCRlpzeXAxMUVCbWUwLV9DVktsYTFBNFBrY0dONVBScE85eldDbWl2LVBRSTdkNVlWUFl5THZpSXZaYUxubTNIVEtSbUpYRG1hZlFxUTRKN1RUeFB0Q2tvb3lvaVlnMTZEd3poX2xXaHRiZHU3NHhUREpLNGdKOV9BdjgwbU9aejl2WVhyYWdWbUhnbjRSWTExb1dta0s1UDFrd1FUWXp0emxJenlvMlNrZHN0a09LcTBnNFdxRlItUDNNeWNIYmVZejV0c1VvS1RFUm5FWTFQRm1oMlZlR1pULWhnekhmanlrT3pVVzE0clV3T3JDc1RWZHN3RUg1VElKTlVlVmp2NkI0cQ?oc=5",
-   "date": "Sat, 19 Dec 2026 16:47:00 GMT",
-   "vu_le": "2026-12-20T09:10:40.464233+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic dépasse les 2 000 milliards de dollars en Bourse - Dosya Haber",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGVOdk5sN0xON0JPUnVGTmtzZkpmZXhTNkZ2RndOVjZQT3BzRUZYLVhvdHlyN2VZbThoUHhWby15RUp5SXI1ZVRiVU15S011Zk5weTFadGlpelZUeURKTnVJLUNWUkNrMzFVWkI2YkEtaUVySk9kOUpqRk5lOTBmWXFpTnpOTmJxbXdvSXYxSk9hTFh5X2xtOHlSNDdvN3dLSWVr?oc=5",
-   "date": "Sat, 19 Dec 2026 16:18:00 GMT",
-   "vu_le": "2026-12-20T09:10:40.464233+00:00"
   }
  ],
  "erreurs": []
