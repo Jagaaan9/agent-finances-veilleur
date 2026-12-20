@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T08:10:41.254124+00:00",
+ "mis_a_jour": "2026-12-20T08:20:39.590208+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43655.56,
+   "prix": 43648.95,
    "devise": "EUR",
-   "jour_pct": -1.08,
-   "mois_pct": -22.72,
-   "volume": 34.15349487,
+   "jour_pct": -1.09,
+   "mois_pct": -22.73,
+   "volume": 34.49804111,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Stocks Lose Ground as AI Optimism Fades - Limapagi",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GTVRIcGw1cVFoYkRWYmxValNJM01NdTVhTVVwaWlVc1NrcUx6Vk9yd0FPRUxldU9odGpuY2ZJYUdJWWlrYjBvdkxsM1ZGLXMzc2RNTUpDdTJoLU9OWWlYcG5sclp3Z0xt?oc=5",
+   "date": "Sun, 20 Dec 2026 07:52:28 GMT",
+   "vu_le": "2026-12-20T08:20:39.590208+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV1F1T2ktZUktVFpKZElxQ1VGWjRzZWt6UExhdEtlUGdZNTNMOVFsRUNzZTJCVW9VbTZ5cFhCWXFQWHJwN01DMVlwVjRaa0d2eUtTOGhBeTNhWG1ZVkFIc1B1RzdJZDU1eWlzczRFWXFhdlZzMzlYVXVtVUp1dFA2NzVuOG84YkpvZkd1dU5WcGVoaGRRTG9EcjJyckVhRnNVTlBqSG1CQmJVbklocnhBaFVzVDliYkVmd3J1WDh0dlg1R1RySUU5TVNLSWVZbHc?oc=5",
+   "date": "Sun, 20 Dec 2026 08:16:00 GMT",
+   "vu_le": "2026-12-20T08:20:39.590208+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWXg2eUNqYS1yRkJoVDlHdEJHTGZUY09pcFFwcjVyenlXaTZfTWNuRkllOVc2R2dodVZuYVlwNDZsQ3FsSVhYaWpjWC0tQXNYWWhhOXpnOUdTRkNOMF9pX3o5c1FBelpsNnNiMWd5WnhhY3M4eWFhNDhwcHcwbmVCdzRR?oc=5",
+   "date": "Sun, 20 Dec 2026 06:13:00 GMT",
+   "vu_le": "2026-12-20T08:20:39.590208+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains » - Le Monde.fr",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82U1kydDdoNVpIbFBsTER6OHVPTUZpdjA1d1BwaDExb1M2OHlBc2dtb3JSaEJXMXh5WjJDWmU3UGhFdnRkWWZOS1k2V05NVy1OSGNZZ3ZiQW41dS1fbG5zck9yRnlwc1l4cUZMM2tQLUlmakUyZG45QQ?oc=5",
    "date": "Sat, 19 Dec 2026 19:00:28 GMT",
    "vu_le": "2026-12-19T19:30:38.807293+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Swarmer Inc (Z4B.DU) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9raV9lRHZOQzA4elRXcEt2cUxRQ2dIREJjNnJHRlhjUmg2S3VZT0hnXzBmVUJyT3JZME5DX2dkMmgxa3d1VFFQaTN4YnBYS0h6SHVtWXJQajJqbnpUTjRldGZqN2N1dnZy?oc=5",
-   "date": "Sat, 19 Dec 2026 14:51:37 GMT",
-   "vu_le": "2026-12-19T19:30:38.807293+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000 - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9wZ2NvWnRhOTVrbGEtQnVuLVNNcTNveHpKNTBnYVJJSlg2RXFlVDNNeXh6WW5vMldSYU81TXM3Ykw1eExSazExWVlnbGdPRlI2NWlERUIwLUdFa09pY3R4cW94bExOWTQ5WjctOEk5LVozM2VpVU5B?oc=5",
-   "date": "Sat, 19 Dec 2026 15:17:07 GMT",
-   "vu_le": "2026-12-19T19:30:38.807293+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Chinese chef who was fatally beaten in NYC subway mourned as family man striving for American dream - Scripps News",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcXFkUU4xakk5VEk0cThRNWlVNlI2aDREcTZrVlVPdHFVSmRKZG9ZNG1WbURyR0xyc0lyZ01oaVUyS2tjZ2JZS0JpRVVvRkpaTjlIVmJ2Vjl5ckhFVWVKaUZZTTJNa004YmdJR2lVMzB4d0pUZklSU2ZWNXRmUkNtSDN5MzhVVUk3b3hKcXRCRXBkRW51cEFtaHptZUVMcmpDWjhGVGVxVmpQclZHMUs3cTRjZXlZMTJqRFRtN2diVGxPMVo5Q3c?oc=5",
-   "date": "Fri, 18 Dec 2026 20:33:42 GMT",
-   "vu_le": "2026-12-19T19:20:40.566901+00:00"
   }
  ],
  "erreurs": []
