@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T17:30:56.409422+00:00",
+ "mis_a_jour": "2026-12-20T17:40:44.728158+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43862.76,
+   "prix": 43840.46,
    "devise": "EUR",
-   "jour_pct": -0.61,
-   "mois_pct": -22.36,
-   "volume": 103.27874747,
-   "volume_relatif": 0.49,
+   "jour_pct": -0.66,
+   "mois_pct": -22.4,
+   "volume": 105.53819772,
+   "volume_relatif": 0.5,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3769,6 +3769,27 @@
  "actualites": [
   {
    "sujet": "Intelligence artificielle",
+   "titre": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy? - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTGJyV1UwV3RlYzZlZUpidFZ0b2NULTlFMUQxWlVjOTEwQUhMZHJ2eVRWUGtsM1pUWkViMGdpcHhMNk5OOTZQb09vWHNkb3RiMzJaVHRhbGowT2VFOXpDLXh6cFNTaWRFb3R0V1B4LWRVRDNBakxGVkRUWHlUMkNKbWZGSVZqaV9TVEVXWXB3ZVlJMXlKZFVBT3F4S0FpZC11enMtYVFKbjhXT3lLRmJUenFiWkM2OWtUYk5wV3ZYUGdyb3VRSElhNQ?oc=5",
+   "date": "Sun, 20 Dec 2026 17:30:01 GMT",
+   "vu_le": "2026-12-20T17:40:44.728158+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate unanimously passes chip bills amid Nvidia fallout - The Hill",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYU5uQTlRYjRJQTJxSFFTQzd6NEcwV2RiZnNERnh4MkIwVW9HQkh6LWszaU84bmdFakJ6LXZuMEFHdlViQ01nUHhESEJ5RzNsZWtRVWdvMTF5MUJuZDB6Z3pQV1lXQS1la3RhWVJlTjdldW52aWlmMnhyVXVwM1FYc0lBRUxneFNKVkRYaNIBkgFBVV95cUxPMzU1SS1RTG9LZWRqS3c0b0swSHVrbFQ3Z29EdU5ZMUtJcHYyd2RkTkkxd2NOZV9VMEtPNFZqdmhUXzJvR2dTejZlaXRMckRueEhvZGV3UUk0NWdORWlFOHdFc1ZXVE9uVmhCYzZWVzl4Y2dOU0plM2dESDE3V1pSV3c3Njlqbm9nWmVFQUNkY01jdw?oc=5",
+   "date": "Sun, 20 Dec 2026 17:02:00 GMT",
+   "vu_le": "2026-12-20T17:40:44.728158+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Strategy Admits It Sold Too Much Preferred Stock to Buy Bitcoin. Does That Put Its Bitcoin Treasury at Risk? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTEZpTDBZQ2hpVTR3a2VnRmU3b2p6QVNPS3dUMUhncThMT3JZemFzWENya09ZaEhOWEZyQldUUFdmOWMyRkVrOWVnZGNibVZFM1ZyZUdzdFJSTWZic0ZOcHNyWTZwUDI5N1d1MXRKZ0hXcXVNRUdkblRRMEQ3Nm9rckcxM1htX09OQ0hacHNCZG1YNUl5WlAtMWpmbVBqQ3lmUnZyR2U5SWRCUzREVG1aRlRjRUdyRDZybXBSb3NOVTZrTEc5czlFdFY4dDhobE5taG9BUFQyLVpzOWptYU84cFJvUURhOVNRTkFjVkZtTFFtWHhXTm4yRg?oc=5",
+   "date": "Sun, 20 Dec 2026 17:29:00 GMT",
+   "vu_le": "2026-12-20T17:40:44.728158+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
    "titre": "Kennedy on export control changes: ‘This is pancreatic cancer serious’ - The Hill",
    "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFVGSWprT3M2ekNsSThKZVZjT196VFdDTlJ4UW1tbUxYa1pJZzdnTmJxaExXWGY0c3FoTExRRUU2UGp2NG03SjMyRVFTMlFRQ3pRdnhteUE1MWVTMkJIb1JlUUo3UkpUc29XNzRwa2cwRzhoVV9DZXJUU1RmZ2pKem1ZWGHSAYoBQVVfeXFMTlladXBVREU1ZURReFROVnNDU2U3a2VCZXExSTdMSzdramtmbHBhdmdWYVN3YkJUSVd0SHBLR0MxXy10eTM4bkZQeGZIQ21mTTdyWUozRGFzSUN2UmphNXhzTWpoY3JSd0pYNkZLSWdJQWNfMlBOWVJNbVZ6NERNR3U4dWJmcmVld3hn?oc=5",
    "date": "Sun, 20 Dec 2026 17:17:00 GMT",
@@ -6545,32 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ0NPRE5rQzcwTW1lV3UzdUN1SENVdHYyMDFDc05Edzd6eXBkNlhiajVvS3VJU0E0YWZQRTNFdlhVaGNJNHU5V3lTRXNyQzZsR1Y5VENOZzFFbDQ0S0R4VXlsSjVBaF9QMEhZUEJ6RmsxTmJBVnVRRnd4OUJ2aUwzRDZaZDNBOVhOQU44bDdQQjlpUDd5S2FsSHpvQUphaHhXS2p0LUlrLXlBMVZDVWVQSm5FakYtUQ?oc=5",
    "date": "Sat, 19 Dec 2026 13:00:29 GMT",
    "vu_le": "2026-12-20T04:20:39.990464+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5",
-   "date": "Sun, 20 Dec 2026 02:40:11 GMT",
-   "vu_le": "2026-12-20T04:20:39.990464+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "If you own a Nasdaq-100 fund, you'll gain exposure to Anthropic (ANT) on Monday whether you choose it or n - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPcnI1VXJFR2FidWlQcV95OURIQnBsbHU0cllpYWtfRU5WS09ITkRPTno4bDQzT0JMOWE3aVBGODNoaERuZ3YtakdkWFZubUVVQXRwMDk4dllUb3I4NDloclhvM0tabUNzeXBackNSSVpBXzE0WWp5bFhMQnREOElWOFZpMTJNbUp2TmhhdkJZZEh5N3BlV2VKY2NEOHItX2NIWHBlZUFxLWEtMTlUZFZpM3pDMkdvWUdkZVEtVVFiNW1DSUZxanlaTUtjZ3ZOM0Y3ellrTXFmWjd4dVZfR09UUXJuczcya2R5ekhFWlRJUkZJT3d0N3FER2FvX0lINV9yRnpBTWxvMlFPbU10akZWZHB1MGI3d2JrQ0h5amF2eUd0QVpPQzhPU0RWUHItQ2tZRFF1VzEtLVpfUdIBugJBVV95cUxPcnI1VXJFR2FidWlQcV95OURIQnBsbHU0cllpYWtfRU5WS09ITkRPTno4bDQzT0JMOWE3aVBGODNoaERuZ3YtakdkWFZubUVVQXRwMDk4dllUb3I4NDloclhvM0tabUNzeXBackNSSVpBXzE0WWp5bFhMQnREOElWOFZpMTJNbUp2TmhhdkJZZEh5N3BlV2VKY2NEOHItX2NIWHBlZUFxLWEtMTlUZFZpM3pDMkdvWUdkZVEtVVFiNW1DSUZxanlaTUtjZ3ZOM0Y3ellrTXFmWjd4dVZfR09UUXJuczcya2R5ekhFWlRJUkZJT3d0N3FER2FvX0lINV9yRnpBTWxvMlFPbU10akZWZHB1MGI3d2JrQ0h5amF2eUd0QVpPQzhPU0RWUHItQ2tZRFF1VzEtLVpfUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 12:40:00 GMT",
-   "vu_le": "2026-12-20T04:10:40.798411+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 20, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFZKWDZlbTRTSnc0U21nbTJnbXljM2ViWXVCVmhmS1VzcHhuQ18wa29tMy1pYzd1MVBOVnZLTUdab2R0Y0p5dUdyLUxhWUF6Vl9aRTZUTnFQdC1kLUlLeTJZV3I2LWF0NkpKTXpMTlFvQ3F5MHZicFYwcDNhSEZqTDBQd2M3djJNWkVaa0VvbWUyUWpTX2RNRWtOQU90TFZKcktBV1NRdzlncWM2bkxN?oc=5",
-   "date": "Sun, 20 Dec 2026 04:07:01 GMT",
-   "vu_le": "2026-12-20T04:10:40.798411+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
