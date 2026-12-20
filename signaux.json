@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T00:20:41.884569+00:00",
+ "mis_a_jour": "2026-12-20T00:30:37.626281+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43913.05,
+   "prix": 43949.8,
    "devise": "EUR",
-   "jour_pct": -0.49,
-   "mois_pct": -22.27,
-   "volume": 1.30538818,
+   "jour_pct": -0.41,
+   "mois_pct": -22.2,
+   "volume": 1.61319408,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3497,14 +3497,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3525,14 +3525,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Graphique interactif du cours des capital-actions Getchell Gold Corp (GGA1.DU) - Yahoo Finance France",
+   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LdGRCQTFtNUtReUdpZkpvYy1Ed1NWdTlIUDd5aXBWT2s3NGR1ZlNYekEtbnpRLWlXSWU0czZ5UnBLaUVZcGc0dV9JdFV2eEZpRDRybHdpZTd3RHhBTHc?oc=5",
+   "date": "Sat, 19 Dec 2026 06:25:05 GMT",
+   "vu_le": "2026-12-20T00:30:37.626281+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street’s China Stock Bets Go Awry After 20% Market Rout - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaERFY0hHeTdpVWUxczRBYW9CUklnTVJGOF9jYV9qYVE5T0xSZVVmemV1emRQb1pFbUc4RlRlRWEwRmc2ZFc1ZURjeXVwZURCU1ZiZjU5Rl92MHk4ZE9GazN5YWczSzZCeFU5MHdNazdibUdCcHEyaXdkUTFkMzJhUG1PZkNycExXLVR4cXByaktGSmR0N21kdHNvdzY2LXowbUZlUkxsWThGMkhsYUdJ?oc=5",
+   "date": "Sun, 20 Dec 2026 00:00:00 GMT",
+   "vu_le": "2026-12-20T00:30:37.626281+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Centrus Energy Stock Has The Bull Case Changed After Oak Ridge Expansion And DOE Award - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOX2xsZGJYSmxZem5ua0YyTWxPMmwwZDJGei16dzlfSUQ3YlJhNmotWkhCVlcxV3FUVlUwNWtOaWxBSFZPckY2T3RrQno5bzFpR2dZT3ZCbGRqTm9SUjljN29JSVZfUUVlcnlncWthUko1anVESm5zOWUyRFZRdnlZX2IwXzhBZ2lHd1owem11SnZueGxZbTJ4YVFMWF9zcGpFVFRZTXJTM0lSdVpXbXpfanh2YjAzSGFneUpyRjJuSGtYYXJRSkZv0gHMAUFVX3lxTE94dEpVTnZGTDRaU0c5R3VRand5OG5XQWUxSDlucE13YWtEY3VIeGtrc0lmbWNFS0toTERRVTZDYzE5OEFrbXc5S1N5S3pyWFVMWEhKVndJVjhVQi02aEFHcU1ZVDhzVms2aUthb1A4Nm1zcmZLSDVlbEphQm0tWERfQzhzS3RPSVZyaFlET2pfbzZuN0F6OHV6cXI5UWNIUm1wUXlEVFhIODREblpjdER6ZGpMcFE2dXlyam8ydHZIbjVQX0R6aUd6RmpEbw?oc=5",
+   "date": "Sun, 20 Dec 2026 00:11:21 GMT",
+   "vu_le": "2026-12-20T00:30:37.626281+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic just turned up the volume on its OpenAI rivalry - Yahoo Finance",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWWI5VlJXVHFSN01Bb25Pcmw3dF9hd25CQ2Q3WFotQUpIT08xUjBQdWdLZi1MZEc2YjJMREF2b2JGQzZ0RHpvc3lyUDZvMFJkNEdKQ29ILTVGaFN3ejVqa09jVDVmbjlkWTFpVmp6ODhYeUhIYURMZ29uQlZIV0FZNmVLSnp2OGJuV3dVOHVtY2tsZnFCSEtUWVJXd05xbkJ4T21FenlzM2VFVjd0c3o1VWdxYWZieW9mbUxRQ3N0bmdXTHUzUi1qRW1Pd3JFZU9LTWc?oc=5",
    "date": "Sat, 19 Dec 2026 13:00:00 GMT",
    "vu_le": "2026-12-19T13:20:39.624370+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Should You Buy Bitcoin While It's Under $50,000? The Answer Might Shock You. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOE92WkduWTBQSDJJRHRYWGZXVHRVSlNENFp3UXhwT1IwUnRBelUxZUp3SzJxWV80eDZGeURqWkJyS3ByQlhza2JaWTYzZFFfcU92aUNXOWZRaHdqRzZfemQ4dWJ1bzRoR0s2VE1vUU9VTHRmQTJlVndjSC0yamlvaGxtRnVaRUxON3hHSHZ3eHRYX3R4aGtEMmtNMkVEM0RTblc0Z3lMaWhhZw?oc=5",
-   "date": "Sat, 19 Dec 2026 13:00:02 GMT",
-   "vu_le": "2026-12-19T13:20:39.624370+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Glenmark Q2FY27 Results: Transcript uploaded after audio release - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeUlybzNiVHlybUhhclN4WGluVDhQdXoyNE1XRU5lb0p4a1c5STJ3bHFtS040dnhhc3ZYdzlqLUhRcEhYSElNSGdvdnlMbGIyYVQ0YWphSUJCQ2s1ZW52MHdTQjBqX1ozRFdLTDJUaWhqNEwzX0hNN0VnYkZZOWZuX2E1d0lpamwzNHpxNld1MkZVS1FSWkZ2RnlVbFZNU19teG5SV0czakJSSlczeEZGRldmeE0?oc=5",
-   "date": "Fri, 18 Dec 2026 18:37:31 GMT",
-   "vu_le": "2026-12-19T13:10:38.819073+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "47 Best Hotel Stocks To Watch In India For December 2026 - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ic3FzeFQyaEpjMXNXdENnNzR3SU5YdE8xTDR5RjZMVXJHTEhidkpKUGZ2NXhVNWplVVFuZDFZN0tZLWw0MzZGY05QQ1ByYzFDTFlMQTZWeUcxd2tmeURFeWdtc2hYbXZIVW9CWA?oc=5",
-   "date": "Sat, 19 Dec 2026 06:51:39 GMT",
-   "vu_le": "2026-12-19T13:10:38.819073+00:00"
   }
  ],
  "erreurs": []
