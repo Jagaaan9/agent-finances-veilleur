@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T08:40:49.906738+00:00",
+ "mis_a_jour": "2026-12-20T08:50:41.998222+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43695.25,
+   "prix": 43671.74,
    "devise": "EUR",
-   "jour_pct": -0.99,
-   "mois_pct": -22.65,
-   "volume": 35.12244881,
+   "jour_pct": -1.04,
+   "mois_pct": -22.69,
+   "volume": 35.18335122,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3519,20 +3533,6 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le Livret A devrait grimper vers 2,50% en février, et d'ici là un compte à terme ne fait pas mieux - Capital.fr",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRnl5T1UzbzF0S2JsaG4zZVhFM05zTHVBT3M0d0xsekxwZGo2T19sdE0tZm10X0pnTU1BRVJkOWo3NFZzOWlvMFhuOHpJUmNqSlgyMk5mdzRodUNjMTRZVWpHcDlYWGZNY0NEekNidnVReTdvWFJ6Qk5GcnptdjhVM21CeHBIenF4NmZKTjF5NlRZcFpxMjhORDZLSEdXSTdabC16T2xsR25rT0dfUUktamRBSGxlemNTLV81Z2RaMVhjX2tkaEpyS2hpdF9qcjgtVWVjQTFMWkpIdw?oc=5",
+   "date": "Sun, 20 Dec 2026 08:00:00 GMT",
+   "vu_le": "2026-12-20T08:50:41.998222+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Nouveautés ticket-resto, double hausse de taux pour le Livret A ? Les 5 infos argent de la semaine - MoneyVox",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS25wYjI5dWdUclJOeGxxZm1VN0hMR3hod3ZzMnNRQXh3aDgteVFyb0VoYmd5SkJjRzdRUDRIRWNnTHZFWGNpRkx6WURYOHFkTjRVRDJWT0JMdGRYZ2JGajVleFRGMWNtRXViNEJKazJsTGQ2a0w4cGdEaGJTQmE0S2ZyZ1M1QlpZTDZCeC1xNk4xQnNGNlZSY0t1Q0dLOTI3bE1OcDI1UFNrMWF6bkJ2aHRoSVUwWXdJYWd5aUN2X2tjV1lia2NZN20wTjVXSW9OdEVmV0tYZUhtNEk4ODJneEw3SkM?oc=5",
+   "date": "Sun, 20 Dec 2026 08:01:00 GMT",
+   "vu_le": "2026-12-20T08:50:41.998222+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "MSCI China falls over 20% this year, defying banks' bullish 2026 calls - MLQ.ai",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGF5UEZKN2xKWU1Wc0Q1aGhPZUN0ZUV1SFhySmNSUUZyemx4S3ZybFFOQWhqSTYwY0R1VlpaS0puS0NYWE92d1JadHQ3b2VkMEJoVmQtdExoLUV5T0JsS1k5Skl3bzh1Z1lla0RqdDdLa2w2SjhQSU9vT3pBcE1fdlA1OWlTd1pnSHFQOWlMQlNDZw?oc=5",
+   "date": "Sun, 20 Dec 2026 08:45:59 GMT",
+   "vu_le": "2026-12-20T08:50:41.998222+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Snap (SNAP) Stock Jumps 10% After Q2 Beat - EBITDA Surged 6x and Specs Launches September 16 - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORmJqbEVlSUh3clpZQldSMzdNa2RpRXIwM1RCakdReThMUEZ1VU5lTGp5MTlld1B1SlZRdWxYTHF4MFhnYlRJelg5b1AxaTNwVFBlVFJtWG5YQ0ZkWk43a0RRQUpTX1VWcFU3SUpwX3N0YUZ1ZE5BazJnVG1WVF9rckdyWnVoM2hGSG40ODlPcWJQSjhncU5XRWN0cUpXSUwtblF1TjhqSy1JOGdETDVoeWl3anVoQlFqQ0k3czRwSHNveFlUY3pMY1drUUZWa0FiSmhmSjV0SF8xMjQ?oc=5",
+   "date": "Sat, 19 Dec 2026 19:21:10 GMT",
+   "vu_le": "2026-12-20T08:50:41.998222+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Tecsys va quitter la Bourse dans le cadre d’un accord de 897 millions de dollars avec Haveli - news.lavx.hu",
@@ -6538,39 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVRhdG5ZWUV3cEZFV3U0WVdNWWxEaC04LTNyaXltaUVLVnJ6Q1F1NUNYQkJDLWQzRllFNVVUSW5wOFNsNVhzZjBWWmZuVGdSUDJNSUlocFdQUVdIN3lXdFY0dVdvNnRJNXlBazFhMU1USkNxNUlEcjJXZkp2ZkpyeUNsYTVPMGtYZ3Z4azRKVHY1LUhHODlxdFhGMTZwU0FCVGtuUVhDWU1CVDBh?oc=5",
    "date": "Sat, 19 Dec 2026 10:00:00 GMT",
    "vu_le": "2026-12-19T19:50:40.886357+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Space Stocks To Keep An Eye On - December 19th - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQVJ3X2FHRV9aZG1taVVWc1pDOTFGUkVtOV9BM2Y5VXMxbGFYbU1valFzaDhSMm1acmwzOVI4QTA2WWdoS0JiWUlrLUxiZnlzOFFSVVhacGRqZ1NlWEpyMjgxRzNUSkVDLTZuQm5vY0RlS0NjVHZEQXRZelFKTi1XUGZIUG9EUlo0YjFuMTVJQ3I4RUpWd3dBWnphTW5mcDZrRHZSRFJR?oc=5",
-   "date": "Sat, 19 Dec 2026 19:22:07 GMT",
-   "vu_le": "2026-12-19T19:50:40.886357+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 19, 2026 at 8am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUFB2TmlibHVKS1dQQUJSUGFHUnk2OElOOU9NS1dZSHF0bEptUmhUdDFObVNTRzhza2tiMGZhNERTSm93V2FZOEhsUGUwcktoc2tyZUFIdExuRjlzN0R0MVV1MVVmZHY3eDJ5YXo1Q2ZGUHZqNVRkM21vNDY2N0Z0eE95LTFqNlM3RVh4MUxmaktyWXhlU0Q3elhwQnFZSEtKM0VPUFlmUmlfMlJxbVE?oc=5",
-   "date": "Sat, 19 Dec 2026 12:06:05 GMT",
-   "vu_le": "2026-12-19T19:50:40.886357+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Surges Ahead of Nasdaq 100 Inclusion, but History Urges Caution - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbklsejZIbE9nNmlCcm84aTFLUFhia0JlS1FxVGZ0SG5oclF0a2xWbkQwV2ZoUkMxZHh6Rkt2TW1MQWJOQXZ6QkFnZk81aVk4OWtKT0pTR0RJMFBpWnExWmN2b1VmOFFuemhHLVVYa3RkdDBDVW5BOHlwQjA2UktrYnh2UlJqMWY3UXFBMVlBYkJYMWYtcmNiLTZwcmloNF9KUlJmMUtYblpCZzJiRUV5WFVDQzBzWng3a25iT1BCZHFiOU5uZk14bGI1aWNCeldH?oc=5",
-   "date": "Sat, 19 Dec 2026 19:30:09 GMT",
-   "vu_le": "2026-12-19T19:40:39.994303+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The Stock Market’s Holiday Rally May Already Be Over - Mott Capital Management",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdmRIbzJBamZ1WDQtVU9TakV6Zk9ITW04MGt0b201ZEhnNEh1c3hJZTctV0Yyakc0a0QxQXN1ZGdSVm1waDdCMEpBeHh5QlJfTWtGcWJDdVdpNEF0WW9BLWRnaTVzbDg1SkxxTm92R0lvUEJidzUzRUc3Q25Qcm9SWFZkOVRqM1BRRTYxNkZTWQ?oc=5",
-   "date": "Sat, 19 Dec 2026 16:41:03 GMT",
-   "vu_le": "2026-12-19T19:40:39.994303+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

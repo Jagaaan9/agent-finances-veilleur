@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43695.25 EUR, jour -0.99 %, mois -22.65 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43671.74 EUR, jour -1.04 %, mois -22.69 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Le Livret A devrait grimper vers 2,50% en février, et d'ici là un compte à terme ne fait pas mieux - Capital.fr
+- [Banques centrales et taux] Nouveautés ticket-resto, double hausse de taux pour le Livret A ? Les 5 infos argent de la semaine - MoneyVox
+- [Chine et Asie] MSCI China falls over 20% this year, defying banks' bullish 2026 calls - MLQ.ai
+- [Résultats d'entreprises] Snap (SNAP) Stock Jumps 10% After Q2 Beat - EBITDA Surged 6x and Specs Launches September 16 - TradingKey
 - [Anthropic (FR)] Tecsys va quitter la Bourse dans le cadre d’un accord de 897 millions de dollars avec Haveli - news.lavx.hu
 - [Intelligence artificielle] Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - TradingView
 - [Intelligence artificielle] Intel CEO reveals nearly $2.2 billion order for its AI GPU - CTech
@@ -453,9 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] USD Coin Price (USDC - USD) price chart - Business Insider
 - [Crypto] Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - TradingView
 - [Anthropic (FR)] Graphique action NVIDIA en temps réel - Investing.com France
-- [Bourse de Paris et Europe] Petite pause pour Sanofi après cinq hausses à la suite - Bourse Direct
-- [Bourse de Paris et Europe] UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Immobilier : les prix baissent, mais acheter coûte plus cher en 2026 - Le Revenu
-- [Chine et Asie] In age of AI maths, Hong Kong scholar ponders purpose of human minds - South China Morning Post
-- [Rachats et fusions] KKR Stock Outlook: $9B UGI Bid, Integer Deal and Record Q2 Earnings - TradingKey
-- [Pays émergents] Foreign investors ditch old favourites for a very di
+- [Bourse de Paris et Europe] Petite pause pour Sanofi après cinq hausses à la suite - 
