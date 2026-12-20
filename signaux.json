@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T07:10:48.419765+00:00",
+ "mis_a_jour": "2026-12-20T07:20:38.814666+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43557.86,
+   "prix": 43552.62,
    "devise": "EUR",
-   "jour_pct": -1.3,
+   "jour_pct": -1.31,
    "mois_pct": -22.9,
-   "volume": 33.53338893,
+   "volume": 33.66293283,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China pulls Dune 3 screenings amid row over actor’s robe ‘inspired’ by Dalai Lama - Hong Kong Free Press HKFP",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzJ0NzJKXy15SFNRVDVKcmJGcG5Cb2ZUYklrRXM0N3RjUWo3WmkteGlxMmNZcmV3MDZSNTU2SVJCOHVaZy1wcFR0LUcyMnl6LXRaaHB0aUt2MFZ4Z1d2WEJhYm9WYVh1V0N1a002ZDhnbWhpcktzUTJVZkd0VlJ0UXB4bFpodThwUUZubGdWTXZCSC14YkZaZ256V1RGQlR0Nk5kdzJWb04zLVA5dTNPWG5UQQ?oc=5",
+   "date": "Sun, 20 Dec 2026 03:40:01 GMT",
+   "vu_le": "2026-12-20T07:20:38.814666+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock $155: 12 of 35 Nasdaq-100 Adds Rose Day One - FinanceFeeds",
@@ -6558,13 +6565,6 @@
    "titre": "Infleqtion (INFQ) Drops From Russell Indexes, Is The Stock Now Too Expensive? - Simply Wall St",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb1Q5Yl94ZkJfWjhVcml5ZGV1b2N6MUt3c0RDTk81ZTZOQmRFa05sREdRSDJoUXY0OWJ1ZEpreExXSUVkLVFXMzJVWldaLUJJYmhKa21hTENseGZiVjZ6MU9pM1pDNHA3TlFIYXVZUzdOYmgxUmtNTXNlN0FjZmV4SndMRzFsZzVsME84MWF3LS1WWkw1RjVJRmxhQVdwQ2RRa2F3WlZEVGdyd3RUaHpwbEVJUTlkVXp5QXRyaTRTa9IBxAFBVV95cUxPRlpvZEpsc2dvUVhqNXZqT1FuVTM2Q0h4aE9jeDVtUmo5RUNqZEhHMXUxdjFEY1VNcXduVEUyaXYzby1FRHJsY19OTEhiYXdYVXJYT0d2and0Y2ZaRWJnZm9rUWltYllCaXpwcklFajlVYnRfY3BQTzhWRmRudmVGV05IdWIxdFdfSEpHRXZYdEZlVDR5RnZFTTFYdWIyRW9UQ01UTXpvQ0h0dGQ3VkFGcjAzdWNBQU11MTQtTkZmTTM5eGRO?oc=5",
    "date": "Sat, 19 Dec 2026 18:10:08 GMT",
-   "vu_le": "2026-12-19T18:20:41.390445+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Sat Out FedEx (FDX)'s Rally? Here Is What Holders Saw - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMklnaHpCZVJIZENFTEoyTWdqaFVPeVJXS2Q5eldGbGZqbEh5V2lPVE5iQ1c4UWZVX0FaV19qeTJBX1RqakFvdjdvUGs3Y1hVcmpJbDg3UUhJMUpOWURXeU1YdmZXLTdQTFVzdWlXdDNJdlZDYk14N0V0azNVTHcxc1BiODA2WFNWbmgySlFtNGNYT2lsTFpHRzlSUkhINjFRMFY5eFlhVjVnaC03ZE93d0Z2R2x0VDTSAbwBQVVfeXFMTzdPampwRkRTdWN3QVo2M01tR2xHY0xtMTUtbmdsSU5yRzBWY2dFYm1IYi1fbWU1VUd4cl9NcUZLMmxYWEZ2VmxaVDJzN0F4aDlBM3N2UktTOTZyNGRhaWVJLTB6ZFp6UklhY0hHd3o5eGNxU0NYemhMRWVuMnFvSXBkeUNtUzdvbUM1QkExQ1lxRjFZY09XQm5hMUI2LXN1TUpVX0tsZzN5a3ZnQjFjak5ianVVN1MxOUtJSUk?oc=5",
-   "date": "Sat, 19 Dec 2026 18:10:43 GMT",
    "vu_le": "2026-12-19T18:20:41.390445+00:00"
   }
  ],
