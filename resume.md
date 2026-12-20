@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43706.38 EUR, jour -0.96 %, mois -22.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43707.15 EUR, jour -0.96 %, mois -22.63 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,14 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] NVDA: Anthropic IPO Signals New Leader in AI Trade - GuruFocus
+- [Anthropic] Anthropic (NASDAQ:ANT) to Join Nasdaq-100 as CoreWeave Exits: What It Means for AI Stocks - Stocks Down Under
+- [Marchés mondiaux] Wall Street's Three-Day Rally: Why Stocks Jumped and What It Means for the ASX - Around Prague
+- [Bourse de Paris et Europe] Les marchés financiers ont terminé la semaine sous pression - Radio Monaco
+- [Bourse de Paris et Europe] Les Thaïlandais se pressent devant le crématorium doré dédié à la reine mère - Bourse Direct
+- [Intelligence artificielle] Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs - Yahoo Finance
+- [Intelligence artificielle] US lawmakers move to stop China getting advanced AI chips after Nvidia scandal - The Independent
+- [Pays émergents] Sensex, Nifty Hit New Record; Rupee at 5-Week High - NDTV Profit
 - [Marchés mondiaux] Nvidia Surges 10% as Chip Stocks Drive Second Straight Wall Street Rally - BigGo Finance
 - [Marchés mondiaux] Australian Shares Set to Rise Following Wall Street Rally - Sharecafe
 - [Bourse de Paris et Europe] ODDO BHF acquiert Rautenberg & Company - Bourse Direct
@@ -455,11 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Perion Announces Next Steps in Merger with Affle - Business Wire
 - [Rachats et fusions] Key facts: Rocket Lab completes Iridium deal; launches first Space Force mission - TradingView
 - [Défense, énergie, matières premières] GM Stock: Its Defense Arm Will Build Tomahawk Missile Parts - 24/7 Wall St.
-- [Défense, énergie, matières premières] TOPW: Stable Stocks, 1.2x Leverage - A Counterintuitive Buy Case Takes Shape - Seeking Alpha
-- [Défense, énergie, matières premières] GM Stock: Its Defense Arm Will Build Tomahawk Missile Parts - Yahoo Finance
-- [Défense, énergie, matières premières] Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending (PPA) - Seeking Alpha
-- [Crypto] Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - Yahoo Finance
-- [Marchés mondiaux] US Stock Market This Week: Will the Dow Jones and Nasdaq Extend Their Rally Ahead of Christmas? - Stocks Down Under
-- [Banques centrales et taux] La lutte contre l'inflation menée par le président de la Fed, Warsh, annonce des temps difficiles pour Wall Street - Business AM
-- [Intelligence artificielle] Export controls are the new hottest issue in AI: What to watch this week - Yahoo Finance
-- [Défense, 
+- [Défense, énergie, matières

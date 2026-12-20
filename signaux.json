@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T21:20:39.911132+00:00",
+ "mis_a_jour": "2026-12-20T21:30:39.804028+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43706.38,
+   "prix": 43707.15,
    "devise": "EUR",
    "jour_pct": -0.96,
    "mois_pct": -22.63,
-   "volume": 113.16863207,
+   "volume": 113.2769448,
    "volume_relatif": 0.54,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "NVDA: Anthropic IPO Signals New Leader in AI Trade - GuruFocus",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOUhqcHNQV1JsTkZnUThyQW82MWEyRUk5QVM2ZGtZUW9YVlJmelZRekUzbHJZMk96eVlLakEycjQ0dm5KbDdFSXNGbzFOSFNHUnJKOXNqRUxkV3l1Ym1penpibGRuVUR0bzBzb250MVFtSkgyc1lMcDNHbEszRUdHMkZVMUVwUXhjdmtfTmdIRlNVdw?oc=5",
+   "date": "Sun, 20 Dec 2026 21:25:08 GMT",
+   "vu_le": "2026-12-20T21:30:39.804028+00:00"
+  },
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic (NASDAQ:ANT) to Join Nasdaq-100 as CoreWeave Exits: What It Means for AI Stocks - Stocks Down Under",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FWEd6VUt1UEZMczZubGt2Z3R2ZjlvVzZScld0Y0wxYjdtUlVaQWpYLUZLVVFuWFl1SDV0Z3gxYUxOMDFPOV9EMERXelBBZ0tDaEJKZm8ydktjOFVxanpTcXB4UVNwVnBZNmhuMDBaT296ejFrTTZObHgzMGowYTQ?oc=5",
+   "date": "Sun, 20 Dec 2026 17:20:19 GMT",
+   "vu_le": "2026-12-20T21:30:39.804028+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street's Three-Day Rally: Why Stocks Jumped and What It Means for the ASX - Around Prague",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSlVVS0djMG8yOG9Yd1BfMVJYWFRCaGx5M0NPMzRScTFJYWlkY1FtUUNkMV9EZWxseUExaUtaOXN0UXBkSzQyZURhTXZSQkhfSzNCLWN5dHZDNzd6SXJFeU5RT3lPVjRhci1HMHpUZl9YSXFZN1M0QjNTakNtQTN5bDJGYjFYWmt5dlJuM3BDYWFMM0FXZGFaU2N2VjlIUjF1N1BBWEtLNkR4S0Zjd1ZzMUh3?oc=5",
+   "date": "Sun, 20 Dec 2026 21:18:21 GMT",
+   "vu_le": "2026-12-20T21:30:39.804028+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les marchés financiers ont terminé la semaine sous pression - Radio Monaco",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkR5MXBtaUlVTUlNekFsTDVOY0pXc1BJQTdqd2x2SFJPOTQwNVVocFdOTXVtbVE3emUzZWtIUkNuc0hhTDlmNGV1RFE4eVc3NVZnY3F0MDAtZjVlZXNwcmNvdXdhX0NGcnpHSzQ0bFNXWXhfOXRfYkVoQThtMGVZYmcxclF0UVNhSDA3bml0Nk0tUFdIVkxsSw?oc=5",
+   "date": "Sun, 20 Dec 2026 05:01:28 GMT",
+   "vu_le": "2026-12-20T21:30:39.804028+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les Thaïlandais se pressent devant le crématorium doré dédié à la reine mère - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPeExRVndCMlc5X0NUajk4bUFMNmVGQ2g5SGZvVTVjZnhTNWl3NW9UTVdoZ011ODkwSXdNNGtTVm9pVTN5Q284TFU3bXEtQ0JVWEc0c0VFQ19wLXR1N3dyWHBhcWhZbjdCeW8weDI3VXN1QkJ5T21Bcm9Cc1V6bXdNSE9VNTRNcXBDUjVjeVY0RHlxUG5YZFJ2cUdDb1JXWnRIYXk3a0tXUVhXeVZqcTBXaVhyZ2h2MW8tc1FGMUtZbzNNcHJ5TXlpcXBRLXJ2ZXhYbEsxVklRRGVXaS1nQTBhQkZYeEQ3NFhXNmVlYVVfVUx5RVp4WWd6UUdtb2dMb3UtclhfbHpn?oc=5",
+   "date": "Sun, 20 Dec 2026 17:01:00 GMT",
+   "vu_le": "2026-12-20T21:30:39.804028+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV29pd1JSUmxXUHhtUThoTWVqVnZVMXJpSEdMRDRKTFlvSnY3cGtjSkp1V3NreTMxYy1iekRlb3lxcVJYaWlMMTNIVndkb21tbWpUblRTMkI5VGp2dWUxOFV0VjJ0azN2TFg5b2RpSWtEZlR2Z3NNWEpVN0liamNsUkxaTm9MRXRJWnZiOUhPWVhFVkU4THc?oc=5",
+   "date": "Sun, 20 Dec 2026 21:07:03 GMT",
+   "vu_le": "2026-12-20T21:30:39.804028+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US lawmakers move to stop China getting advanced AI chips after Nvidia scandal - The Independent",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZ25pYlFjQnZoZ0M2bmNxakpTUVk3OUdqamdGbEUtOE5xUUdlQlU5UExmX0R4MHVrOGc1NGxCVF9ibTZqMi01LTF1N3VVTWxoell2MEFPaF9BMDdUYlVMbUt1cUZDOUZTX3JUWWJsMk96OTgyblNPUkU5ZEpYalZfZmQ1UFFpdVVsajZLYmJTWGRqaldnaDY1OXIyRXUtdzVtMk5pR2JGU2hrbk1iRE1zbW9RRHROWFlWd1F1Vw?oc=5",
+   "date": "Sun, 20 Dec 2026 20:27:00 GMT",
+   "vu_le": "2026-12-20T21:30:39.804028+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Sensex, Nifty Hit New Record; Rupee at 5-Week High - NDTV Profit",
+   "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOMFowdjFESFh2YTlFU3JkWGFxVVFlaGp4R0djU0N1cmFWdmF1UWtMeHRKNmlLWmR0RVp1clNra01kak5rUl8zMXRocTcwaTNIdVRMcXJ0UXJ0VVY1N2dTRkZSVlg4emtMU2c4NzJfZUZsa3VsajMwUWNRZGlMS2NrSHJSRF9DUG96Mm9uR1oxM05xMFlQaG43ZEdXeFhWQkYwZTliT3JvQWo4enlJZDY3Q216S3YtbGpsUFZIM25pUmExZF96Znc3YjZ1N0tNVGFXTWFkaTZCbzNqMFlHd3hmNlVDdjRFZlVZUWktVnRBeUE4VDdITFBvVURxMHUybTlsZnI0aTIzdXBJNHBELVZQMHRKZm5NY0JuM1VCMl9VaDRnbjFEYzhqVjNOZlVEYmRYNkRuYmtB?oc=5",
+   "date": "Sun, 20 Dec 2026 20:17:04 GMT",
+   "vu_le": "2026-12-20T21:30:39.804028+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Nvidia Surges 10% as Chip Stocks Drive Second Straight Wall Street Rally - BigGo Finance",
@@ -6510,62 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV1F1T2ktZUktVFpKZElxQ1VGWjRzZWt6UExhdEtlUGdZNTNMOVFsRUNzZTJCVW9VbTZ5cFhCWXFQWHJwN01DMVlwVjRaa0d2eUtTOGhBeTNhWG1ZVkFIc1B1RzdJZDU1eWlzczRFWXFhdlZzMzlYVXVtVUp1dFA2NzVuOG84YkpvZkd1dU5WcGVoaGRRTG9EcjJyckVhRnNVTlBqSG1CQmJVbklocnhBaFVzVDliYkVmd3J1WDh0dlg1R1RySUU5TVNLSWVZbHc?oc=5",
    "date": "Sun, 20 Dec 2026 08:16:00 GMT",
    "vu_le": "2026-12-20T08:20:39.590208+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch - Yahoo Finance Singapore",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWXg2eUNqYS1yRkJoVDlHdEJHTGZUY09pcFFwcjVyenlXaTZfTWNuRkllOVc2R2dodVZuYVlwNDZsQ3FsSVhYaWpjWC0tQXNYWWhhOXpnOUdTRkNOMF9pX3o5c1FBelpsNnNiMWd5WnhhY3M4eWFhNDhwcHcwbmVCdzRR?oc=5",
-   "date": "Sun, 20 Dec 2026 06:13:00 GMT",
-   "vu_le": "2026-12-20T08:20:39.590208+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains » - Le Monde.fr",
-   "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOYnVIWnloS1dubWFkUm1pU0g1dTlVWkZvd1RSS1JfQklqVUpzVU1LU2prWUVid1I5djkzaU94NldvV3U2Rm1GZDZpR1ZUN1cyRk9BUmZVc19NdC10dVdFTmVVZlhTdDlQeUNUT2NuRHd0eG1GRm14UVQ2R25Kd3IyUmpoRkxnaVE1Q1luZEtzZEJjQ2ZZQXJOR3F6aEFXaHZ1MGxNQTRHcWNmWi1zVGcwVWN1WUpDOHA1TFlWN190YTZQQ2NoREhEZEdYUHVhemdrSmdza2JSellkNW5FbjdwT2JxNHVMTWNQTHRuWmVLNzR3cnFqU2VDZ2E2bG9ENzNiWUNVel92M2ZyNUdVSXJjUG9VNzllOGwtOGJ1U0ZmUDRyVzAyVkVsZUItUnBGZw?oc=5",
-   "date": "Sun, 20 Dec 2026 08:00:07 GMT",
-   "vu_le": "2026-12-20T08:10:41.254124+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Ballet’s Nutcracker makes the case for artistic innovation - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWxVamVyeXRxdXRnc3hSQV9JeVI2SGVFVVRhRDR1RXFiVGRSODZCdWhBTVhlX3VGSUFIWWprSXZ3ektkS0dIYTM1LVhOWnRQa3lINm9PamV1MXB2R1dkS3pMNTU1TE9hNmNmbnRkQ0VleXRkMEpPWWVVZUpfcy0tSlFBN2hHdFRha29PbjF3N2tXZVg2dUNCYUdVLTY1OHVQX0xIalRpU01sZW91ZWNyUGxB0gGyAUFVX3lxTE41amJrVlBuM01fZXVWVHNDLTRsVEpBbmlwUklBY3RJYjN2R0pFQlgwdWVHY2dRQjBoOHAwMjQ3WjVZb2NfSVFSV21LbXdtWkxRcnRMTkZDRFVSc2xqSTRrYTlxMERaNmxMVEVZR3ZFVWR1WjBVSFlubHBEU1FEQXBLNmNXbEZUd3RUamZ6YWJ2QTlYaUs4bVVVZk05SnV2UkJGUlJqWDFBZUlwblVsSXB0T2c?oc=5",
-   "date": "Sun, 20 Dec 2026 03:30:05 GMT",
-   "vu_le": "2026-12-20T08:10:41.254124+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "MSCI India index vs MSCI EM index: Can Indian equities outperform emerging markets in 2027? Experts weigh in - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOV3hLMkVfcENqZHZ3R1B5cmFPRW4tc3RFWXNTckN2eVRuVG52RDJKSUo1MUpLenY2aERjQUJ3MHJlVi1IWGhpaEstOEN0M05qb0VNT1U4LUlNaFJwN2c5VW1nN1VCbWE3NnhoSkNqQjNmeHlKZUJvMTlXUmx5bHhtd1hLeXQ4ZFdzN3c4R3E1ald5eVlJWF9PZzM4bWpDRFRJZU5ocmhjdUlid2dlSkYtTnVBazV2VDgxbDhmUjVDN0ZXV2ZSdExtdlYzZjYxcnlWZmNJT3hzYmtKcXg3NDhPU2NWSzN2MGZUcFFzeUd1aGRXZUF5UjFIQk1Wc2k0UUkwckxwZEVsZ9IBjAJBVV95cUxOR1hSWWVPd01PWkxucHBOMk9sWmJWRV9sREdwTVVScGtzQVBRUVpEMWFxMmVGSVViLU5ucnNoT2tZQUlnbGZGZnpudTFqcFpmMFVtdWV4a2dJUFpGaVdWem9pS2ZFbnVzSFp2Z242WmtCSUVZRl8yTThuelRFOHlva2o2bUk5YWhISS1kNGEzNWJyUGhKZEd6cU9HZW5lY1ZkYjlORVQyTGNkUzZSY3dsaUxmbjd4TjVDZkdwamhHb24xTEcxVFNXYVVWcWJhWmt6MHdoM3dqS3Fsclk4WVNTX000bWpYYlpxRGtsd25jcFYzeEQ5X3UyVWFET3doSFhfa2Q0ejVtYkY2aE5z?oc=5",
-   "date": "Sun, 20 Dec 2026 08:01:51 GMT",
-   "vu_le": "2026-12-20T08:10:41.254124+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "PM Modi taps into Avengers: Doomsday buzz; invokes Marvel superheroes to highlight India’s growth story - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYTMzMnBWU2NjNGxObndmY1VncWlwek5QTkV6UUZzXzhXSjR0NEVKenBVNEJrMHU4UHlTZUJETUFLZEdPdG5jaVhVY0hwcXZlRjVqYlJSRldrWFJLY29nUURYdjJZQlZDVjlFeDRLd2EwUVlOU2I0ekp4ZXktYXlJb0ZfVC1oS1Z2WDdBV1drbkZYTkpvdDFfZDZqMXdLT3BqY3JmSlZteTZFTUNtZzhpbE0wU3hvakptODF4Y0Z5NmwyX21xa3kwQl9pSjRtSnpQNE5QaUNjNERBNzMxTU5pdUhaN1BlTThDQ1J4V01R?oc=5",
-   "date": "Sun, 20 Dec 2026 07:48:45 GMT",
-   "vu_le": "2026-12-20T08:10:41.254124+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Fri: Indices edge higher - Globes - Israel Business News",
-   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OWXRIZzctdlhXTHJkbVRxazBFWlBXeTZCaEx6X3hlQkM5RDVJb3YwdWZCSUdvcTBYQWRyR2V4aF9HNnV6VFUtcUhVU1NKU2FMWnU0UFJCazNNOWl2QVd4bjZCREZKcWRUY0ZOVlh2SFQ3cEc2bmdZQg?oc=5",
-   "date": "Sun, 20 Dec 2026 08:04:47 GMT",
-   "vu_le": "2026-12-20T08:10:41.254124+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 20, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEEya0JDeVdqblpFaUhoSV83aVFtck5HZVBxYTBRdWNsQ3hsMUtEN18xaEZFVGFwNjAwQUV0WjF0YTNldHhYVG45cjdRb1VpbWlXLWlWZU1jbUFfTFFqMEdkVFJCWlBXZy0tYi1oWlpHdzZjSkZxQ0dEYUx4eTBnZElVeDNLWnU1UkRFS014ZnBmQVd2Zzg3enIwMnJRUkRQSXV4QzhTMFNaSUFVbWc?oc=5",
-   "date": "Sun, 20 Dec 2026 08:03:50 GMT",
-   "vu_le": "2026-12-20T08:10:41.254124+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Aave Turned Crypto Market Chaos Into A Near-Record Month, But Its Lending Business Took A Hit - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeVpMN3puSmd3VnRycFRtUUhFQUpqY21lRDV1SnFBNElER3JXOTY3WWtzdEFUVlN3T2pDcWFKNGNBSVRzQnV2Zm92b2IwODVWdml2d21sakZOVXY0S2YydEFWMmlGQUpFdDBDR0RuVy1feVFndUEyd25hdjc4dnd0YTJUVVdvN0w1SmcxMnFHbkNvb3J4aG5KS2xTaHlGcklaeUlpdlNWeGltNC1tdUZjOHdIZ3VkZ2Jzdm5RZUFPSWFHbUpBekk0dlhROEM0SU1Sa1h4dmIxZEdnZi1qU1NYdW42OXNLS2ZEd3ZrMHJRQkhGQW4wMTFn?oc=5",
-   "date": "Sun, 20 Dec 2026 07:58:00 GMT",
-   "vu_le": "2026-12-20T08:10:41.254124+00:00"
   }
  ],
  "erreurs": []
