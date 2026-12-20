@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T03:10:39.949642+00:00",
+ "mis_a_jour": "2026-12-20T03:20:38.870734+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43391.77,
+   "prix": 43400.04,
    "devise": "EUR",
-   "jour_pct": -1.68,
-   "mois_pct": -23.19,
-   "volume": 23.74073851,
+   "jour_pct": -1.66,
+   "mois_pct": -23.17,
+   "volume": 23.78237256,
    "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "How Hong Kong’s building cost crunch is forcing a rethink of industrial projects - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamtSc2RtSzZ2TkJrZ3pjQmJ5RUcwbUxOcThTMEpDazZTaVRXX21TX3hyTVdLQkV6cEZYRGFfbWs4c3JyNV8xVW9VRmZyQl95LXNwQ2dwaFBZNlZiNlVwbDdTc2Qzd2UyTHY1bUZ4RzVBRmNGMmhpZWNPQ3JFUlliQmI2ejNubUNDYmFnMHdpMHdJemdzbWpxTEZwaVRPVFY4M2pKaWgtUkphYS1falZ0Tkx5cU1LOVBlalZoZHR0RFJIQkRr0gHEAUFVX3lxTE91MWxqSDRiVUxYcFlpODB6RkVUUkc2dUhjaDhpVWVfS2RjOU9vem1DMzZvSTA0M0FWdTRHMHBVZGVQMHg5NkR2dDU2ek53a25EUUIya2ZmY3h4cmladTQtUzh3UHh5MGRabmQ0c0tYTTFJUlhTbTkyVHZPWHVBU25lbnRIU2lmVEFhWHVSNlZnOE9rbXl3UGpwVE9NcXctbkppU25kcTZINklRS1lxYjhBTkthLXdjd0MyTEZuLVhGcmo5VFg?oc=5",
+   "date": "Sun, 20 Dec 2026 02:00:07 GMT",
+   "vu_le": "2026-12-20T03:20:38.870734+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "AI Chernobyl warning! Google DeepMind researcher exit raises concern over AI-related safety risks - ET Now",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMF9IcE00WksxOHNLdjNZNHQzWmZSRE1RVVZSaDRlWTNNYkxNcHV6TExYNEtVS0NiSWp0MFFLS3VJbTRNZUhGUVh5WlF4bU1Rci1HblJrWWluOVVtU0VpUndIQXdqWS1lSl90aTNFYUVYUFRhNnBkZm44UGdyN1FrYm5uTjBKYjVRNUhkMGZZZHZrSGwzaGxZM0VpS0x2eUN3UFg5dU9RRDVVUWRKYzhwd1JEMzlLbXczN0ExdGhHRGNZMzg5cm8yVjhvZTJXa1lfNkJfSUZYY0pZaHJtYnFMS0ljU285d9IB6wFBVV95cUxQd2lMQS1uQVgwLW5Ld3JPZXJmVkdpLXM1am5KaURxTjIxa1NuX1RmYkJiQjJMVktSdXMxamdBZVNCLWltNFRtUklCX25qcWhpa3FWWEEzbTRyWmZmTEdrU3VJR052b2tfZXBzM1h6amxPaXZWSDdiUUtFSTdGM29ZbFdRMlU0STlMNWNlbExHbThzV2VSaHU1WGxRb0wzcGdnOGxaSXRjTFJnWDMtOFFERkpWNjdGd2pFVGNXWjdnS3IxQ3pWM2tEb2VTM2lIMlBkeGxYTmZSRjgtSVJ3SDdMUU9YbUV6VGVDNGZr?oc=5",
+   "date": "Sat, 19 Dec 2026 10:09:03 GMT",
+   "vu_le": "2026-12-20T03:20:38.870734+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is First National Bank Alaska (OTCPK:FBAK) Undervalued On Its Capital Returns? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcXZwdnNpUnBha3BxQmZvenRTNUYtV1JpMmhtb2Jhb3l2OUs5R1M2TDhfak5aTDVKbm9KNzBod1c2UjhUbE1ZeXdhZE9XLUxjOWp4ckZWdkNQT3JJbXBhWVBudUFzQ1ZxcUc4NjlSWm51eWx4UjVDbUJ4dTRITmUyUnNXMnFfLUtYSDBSNngtY1ExUXY0R3NuZjBQczRveFRuWWNJMFk0SGJFRkhRbmIxYXRIOFNxVzFmTjl4UzN6SzNLa0I0dy1wNk11ZHhsdVdYVzJQN0JB0gHbAUFVX3lxTE1oNW1JdER2ZGlPa2w2WTZNX2JQU0dXeWZXNE9Td2QxeWJfNnZjX0FaVHYzYWRMUWhEY0gzcmNzaE9NdFEtby1zdTNCZ0oxSS1jbzZBUHZ4QmxCWm5KcUkxSDJvZ1dLeGhWWVhxeThpN3RqR1R1N1pwUWQ3ZzNkM1dMZTM1RjkyWlNFRUJIZ29UaUdHZm96c3dXMUJVZTJLU0NvT3huY1M2bDkzQUhGbzliMk8yUWRrRVFrc01Hc3Voa0U0M1k3U1hueGZNOHJMZTFlOEpuM2VZcVBCdw?oc=5",
+   "date": "Sun, 20 Dec 2026 03:13:25 GMT",
+   "vu_le": "2026-12-20T03:20:38.870734+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 19, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR3d2VFFlUU1Ed05pUDFIa3hGaXRhRW1PeVdVVHRVSGlEWEh2ZEJCNmFaajJBTlJHbUZuRnRmcGhhMF9jajlPWmQ0NFJPeFZVZGMtcWltTV82aG43YUZLNkR5TUpRV0pveExRcEFzdlk2eG1keDdKNXFqM0N5aUQ3ckxtSFlkR0k3YnRsc0RJaW9qelhCWFl1aDFHaWljZlkxc196aktnaldnZzQwRTVv?oc=5",
+   "date": "Sun, 20 Dec 2026 03:04:51 GMT",
+   "vu_le": "2026-12-20T03:20:38.870734+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic, PBC (ANT) Stock Price, Quote, News & History - Benzinga",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcUdNbjlDT1YxOC1La0JyaU15M2FfcjhCblVMTks5NVA3a0htV3p3MmJib3RqRmZ0aTRac3VHZXltU2pMWGVjVDFNMjZRekRrUW50MlVxM1BCRkpvOTNlZmZSSnpSN1YxaHRURFcwRE1ZZzhhVW9NLVQ2c1FwaHpmQVdQVFI3bVhCc2ZEdUdjWWVkT2hjU0VvV3haNjJnaWRuSUx3c1ZSMmljaFktU3BGelJWbHBPUQ?oc=5",
    "date": "Sat, 19 Dec 2026 15:03:17 GMT",
    "vu_le": "2026-12-19T15:10:40.204837+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Anthropic Surges 13% to Record High as Wall Street Extends Three-Day Rally | Closing Bell - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU21CaHMxNlgyZG96WnZJVWhzMVJXX080Q3B5LXJoWFpuUTRsampGUkxqM3c5VFZtZ2FCb040Yld2N2xFbTRRZDMyMFVSa1UtbG5UaHlNN0s4OXp6Tkprc3lremF2aVBzWGJpazc0YzRkUUlwMG5qcFA5MHVzWTFQcThGY1M?oc=5",
-   "date": "Fri, 18 Dec 2026 21:46:43 GMT",
-   "vu_le": "2026-12-19T15:00:41.296811+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Joshua Wong: The letters from a jailed young Hong Kong activist to his friends - BBC",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03cU9XY1RHeG81TEd1SlF4Qk9USHlwOEdXSzM4YmZvZ0ZFTEtnZ2VHQTBZUVgtaXd5QzRMT1pDV19mTzdzTkQ1cXEzSzNFT2ZKN3VvNURQNGh1dkE?oc=5",
-   "date": "Fri, 18 Dec 2026 23:01:59 GMT",
-   "vu_le": "2026-12-19T15:00:41.296811+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Alset Inc. Common Stock (TX) (AEI) Stock Price and Data - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pQXI1UjRHZkhVQXJZT0NvdEE1RThDUFZuZmFmMmtoY3lmUkp2alB3ZVN5RDlEeHlyVlcwRGhGcHJxVjhxOFQxeVo3TEdhWU1VTVBFV3MxQTI1bG9pemFmUmhtRGs0ZWc?oc=5",
-   "date": "Fri, 18 Dec 2026 21:15:01 GMT",
-   "vu_le": "2026-12-19T15:00:41.296811+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
-   "date": "Fri, 18 Dec 2026 18:02:17 GMT",
-   "vu_le": "2026-12-19T15:00:41.296811+00:00"
   }
  ],
  "erreurs": []
