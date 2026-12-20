@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43629.81 EUR, jour -1.14 %, mois -22.77 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43655.56 EUR, jour -1.08 %, mois -22.72 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,15 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] « En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains » - Le Monde.fr
+- [Chine et Asie] Hong Kong Ballet’s Nutcracker makes the case for artistic innovation - South China Morning Post
+- [Pays émergents] MSCI India index vs MSCI EM index: Can Indian equities outperform emerging markets in 2027? Experts weigh in - Livemint
+- [Pays émergents] PM Modi taps into Avengers: Doomsday buzz; invokes Marvel superheroes to highlight India’s growth story - Livemint
+- [Défense, énergie, matières premières] Fri: Indices edge higher - Globes - Israel Business News
+- [Crypto] XRP price at Dec 20, 2026 at 4am EST Crypto Prediction Market - Robinhood
+- [Crypto] Aave Turned Crypto Market Chaos Into A Near-Record Month, But Its Lending Business Took A Hit - Stocktwits
+- [Crypto] SOL price on Dec 20, 2026 at 4am EST Crypto Prediction Market - Robinhood
+- [Crypto] Citi questions whether Bitcoin’s four-year halving cycle can predict its next move - PrimeXBT
 - [Chine et Asie] Hong Kong Arbitration Week 2026: Anatomy of Africa-Asia Business and Disputes Trends - Wolters Kluwer
 - [Chine et Asie] IPO News | Fute Technology (301607.SZ) Files for HKEX Listing, Secures 104 Designated Supplier Nominations from 13 OEMs - Moomoo
 - [Résultats d'entreprises] Intel Stock Price Prediction: Can INTC Hold $94 Before Q2 Earnings? - TradingKey
@@ -450,14 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic, PBC (ANT) Stock Price, Quote, News & History - Benzinga
 - [Chine et Asie] Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting - Bloomberg
 - [Chine et Asie] Wall Street’s China stock bets go awry after 20% market rout - The Edge Malaysia
-- [Banques centrales et taux] Les données économiques pourraient avoir un impact important sur le prix de l'or la semaine prochaine - Laodong.vn
-- [Chine et Asie] Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale - Stocktwits
-- [Résultats d'entreprises] “There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped Contracts Mean Fewer Blowouts Ahead - TIKR.com
-- [Pays émergents] India’s Growth Engine Is Set to Lose Steam in 2027, Say Economists - Bloomberg.com
-- [Pays émergents] Page 73 - U.S. ETFs - Simply Wall St
-- [Crypto] SOL price on Dec 20, 2026 at 5pm EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] How Hong Kong’s building cost crunch is forcing a rethink of industrial projects - South China Morning Post
-- [Résultats d'entreprises] General Mills Stock Yields 7.9%. Is the Dividend Safe? - The Globe and Mail
-- [Résultats d'entreprises] Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100 - TradingKey
-- [Marchés mondiaux] The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak - 24/7 Wall St.
-- [Chine et Asie] Hong Kong’s IPO boom loses steam with 600 deals in wait
+- [Banques centrales et taux] Les données économiques pourraient avoir un impact important sur le prix de l'or la semaine prochain

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T08:00:37.847672+00:00",
+ "mis_a_jour": "2026-12-20T08:10:41.254124+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43629.81,
+   "prix": 43655.56,
    "devise": "EUR",
-   "jour_pct": -1.14,
-   "mois_pct": -22.77,
-   "volume": 34.06532264,
+   "jour_pct": -1.08,
+   "mois_pct": -22.72,
+   "volume": 34.15349487,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "« En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains » - Le Monde.fr",
+   "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOYnVIWnloS1dubWFkUm1pU0g1dTlVWkZvd1RSS1JfQklqVUpzVU1LU2prWUVid1I5djkzaU94NldvV3U2Rm1GZDZpR1ZUN1cyRk9BUmZVc19NdC10dVdFTmVVZlhTdDlQeUNUT2NuRHd0eG1GRm14UVQ2R25Kd3IyUmpoRkxnaVE1Q1luZEtzZEJjQ2ZZQXJOR3F6aEFXaHZ1MGxNQTRHcWNmWi1zVGcwVWN1WUpDOHA1TFlWN190YTZQQ2NoREhEZEdYUHVhemdrSmdza2JSellkNW5FbjdwT2JxNHVMTWNQTHRuWmVLNzR3cnFqU2VDZ2E2bG9ENzNiWUNVel92M2ZyNUdVSXJjUG9VNzllOGwtOGJ1U0ZmUDRyVzAyVkVsZUItUnBGZw?oc=5",
+   "date": "Sun, 20 Dec 2026 08:00:07 GMT",
+   "vu_le": "2026-12-20T08:10:41.254124+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Ballet’s Nutcracker makes the case for artistic innovation - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNWxVamVyeXRxdXRnc3hSQV9JeVI2SGVFVVRhRDR1RXFiVGRSODZCdWhBTVhlX3VGSUFIWWprSXZ3ektkS0dIYTM1LVhOWnRQa3lINm9PamV1MXB2R1dkS3pMNTU1TE9hNmNmbnRkQ0VleXRkMEpPWWVVZUpfcy0tSlFBN2hHdFRha29PbjF3N2tXZVg2dUNCYUdVLTY1OHVQX0xIalRpU01sZW91ZWNyUGxB0gGyAUFVX3lxTE41amJrVlBuM01fZXVWVHNDLTRsVEpBbmlwUklBY3RJYjN2R0pFQlgwdWVHY2dRQjBoOHAwMjQ3WjVZb2NfSVFSV21LbXdtWkxRcnRMTkZDRFVSc2xqSTRrYTlxMERaNmxMVEVZR3ZFVWR1WjBVSFlubHBEU1FEQXBLNmNXbEZUd3RUamZ6YWJ2QTlYaUs4bVVVZk05SnV2UkJGUlJqWDFBZUlwblVsSXB0T2c?oc=5",
+   "date": "Sun, 20 Dec 2026 03:30:05 GMT",
+   "vu_le": "2026-12-20T08:10:41.254124+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "MSCI India index vs MSCI EM index: Can Indian equities outperform emerging markets in 2027? Experts weigh in - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOV3hLMkVfcENqZHZ3R1B5cmFPRW4tc3RFWXNTckN2eVRuVG52RDJKSUo1MUpLenY2aERjQUJ3MHJlVi1IWGhpaEstOEN0M05qb0VNT1U4LUlNaFJwN2c5VW1nN1VCbWE3NnhoSkNqQjNmeHlKZUJvMTlXUmx5bHhtd1hLeXQ4ZFdzN3c4R3E1ald5eVlJWF9PZzM4bWpDRFRJZU5ocmhjdUlid2dlSkYtTnVBazV2VDgxbDhmUjVDN0ZXV2ZSdExtdlYzZjYxcnlWZmNJT3hzYmtKcXg3NDhPU2NWSzN2MGZUcFFzeUd1aGRXZUF5UjFIQk1Wc2k0UUkwckxwZEVsZ9IBjAJBVV95cUxOR1hSWWVPd01PWkxucHBOMk9sWmJWRV9sREdwTVVScGtzQVBRUVpEMWFxMmVGSVViLU5ucnNoT2tZQUlnbGZGZnpudTFqcFpmMFVtdWV4a2dJUFpGaVdWem9pS2ZFbnVzSFp2Z242WmtCSUVZRl8yTThuelRFOHlva2o2bUk5YWhISS1kNGEzNWJyUGhKZEd6cU9HZW5lY1ZkYjlORVQyTGNkUzZSY3dsaUxmbjd4TjVDZkdwamhHb24xTEcxVFNXYVVWcWJhWmt6MHdoM3dqS3Fsclk4WVNTX000bWpYYlpxRGtsd25jcFYzeEQ5X3UyVWFET3doSFhfa2Q0ejVtYkY2aE5z?oc=5",
+   "date": "Sun, 20 Dec 2026 08:01:51 GMT",
+   "vu_le": "2026-12-20T08:10:41.254124+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PM Modi taps into Avengers: Doomsday buzz; invokes Marvel superheroes to highlight India’s growth story - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYTMzMnBWU2NjNGxObndmY1VncWlwek5QTkV6UUZzXzhXSjR0NEVKenBVNEJrMHU4UHlTZUJETUFLZEdPdG5jaVhVY0hwcXZlRjVqYlJSRldrWFJLY29nUURYdjJZQlZDVjlFeDRLd2EwUVlOU2I0ekp4ZXktYXlJb0ZfVC1oS1Z2WDdBV1drbkZYTkpvdDFfZDZqMXdLT3BqY3JmSlZteTZFTUNtZzhpbE0wU3hvakptODF4Y0Z5NmwyX21xa3kwQl9pSjRtSnpQNE5QaUNjNERBNzMxTU5pdUhaN1BlTThDQ1J4V01R?oc=5",
+   "date": "Sun, 20 Dec 2026 07:48:45 GMT",
+   "vu_le": "2026-12-20T08:10:41.254124+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Fri: Indices edge higher - Globes - Israel Business News",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OWXRIZzctdlhXTHJkbVRxazBFWlBXeTZCaEx6X3hlQkM5RDVJb3YwdWZCSUdvcTBYQWRyR2V4aF9HNnV6VFUtcUhVU1NKU2FMWnU0UFJCazNNOWl2QVd4bjZCREZKcWRUY0ZOVlh2SFQ3cEc2bmdZQg?oc=5",
+   "date": "Sun, 20 Dec 2026 08:04:47 GMT",
+   "vu_le": "2026-12-20T08:10:41.254124+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 20, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTEEya0JDeVdqblpFaUhoSV83aVFtck5HZVBxYTBRdWNsQ3hsMUtEN18xaEZFVGFwNjAwQUV0WjF0YTNldHhYVG45cjdRb1VpbWlXLWlWZU1jbUFfTFFqMEdkVFJCWlBXZy0tYi1oWlpHdzZjSkZxQ0dEYUx4eTBnZElVeDNLWnU1UkRFS014ZnBmQVd2Zzg3enIwMnJRUkRQSXV4QzhTMFNaSUFVbWc?oc=5",
+   "date": "Sun, 20 Dec 2026 08:03:50 GMT",
+   "vu_le": "2026-12-20T08:10:41.254124+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Aave Turned Crypto Market Chaos Into A Near-Record Month, But Its Lending Business Took A Hit - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeVpMN3puSmd3VnRycFRtUUhFQUpqY21lRDV1SnFBNElER3JXOTY3WWtzdEFUVlN3T2pDcWFKNGNBSVRzQnV2Zm92b2IwODVWdml2d21sakZOVXY0S2YydEFWMmlGQUpFdDBDR0RuVy1feVFndUEyd25hdjc4dnd0YTJUVVdvN0w1SmcxMnFHbkNvb3J4aG5KS2xTaHlGcklaeUlpdlNWeGltNC1tdUZjOHdIZ3VkZ2Jzdm5RZUFPSWFHbUpBekk0dlhROEM0SU1Sa1h4dmIxZEdnZi1qU1NYdW42OXNLS2ZEd3ZrMHJRQkhGQW4wMTFn?oc=5",
+   "date": "Sun, 20 Dec 2026 07:58:00 GMT",
+   "vu_le": "2026-12-20T08:10:41.254124+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 20, 2026 at 4am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSkZSeDRwa0ZpQlBfQTBBNWVUdUp5RjJBVkhjcWVnWmlLWVBodHZIcEhNVlpPZURhVGVhVzYweDVsX2pJUC1URk9VcnJDNVdqa1ZUTS02ZWxuOHNkVmNkRzVIeEYwTnEzX0dRUVpoOUEweXJYQ1UwQXpGclRPWjBubDZQOVoyWUZTVjctOXZLUVFqa0drQkhIcG40dHgyTlIzcFpZbDJMbjExZHRBTmc?oc=5",
+   "date": "Sun, 20 Dec 2026 08:03:51 GMT",
+   "vu_le": "2026-12-20T08:10:41.254124+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Citi questions whether Bitcoin’s four-year halving cycle can predict its next move - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3BTNS1QZ2J2OUc2ZnAtYVg5T2hfaER2N3JfVFc4X2ZwbnR5bldDYkd2NUdOQ3pWVVBkcjA0bmVlMHd6Z0dpUWplSjlBa2I2YzBpZS1qbTVzbUljT1VfQnVRRFlrSVV2ZDdBOGN3M2s5eld4enltUUV2RWVGUGpSV0JKRlhkeDU2dkpTcVZOVFhEZy1nQldtUUJJVlgzbjZmRm5IYjY1cWJUTWs?oc=5",
+   "date": "Sun, 20 Dec 2026 08:01:50 GMT",
+   "vu_le": "2026-12-20T08:10:41.254124+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Hong Kong Arbitration Week 2026: Anatomy of Africa-Asia Business and Disputes Trends - Wolters Kluwer",
@@ -6503,69 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcXFkUU4xakk5VEk0cThRNWlVNlI2aDREcTZrVlVPdHFVSmRKZG9ZNG1WbURyR0xyc0lyZ01oaVUyS2tjZ2JZS0JpRVVvRkpaTjlIVmJ2Vjl5ckhFVWVKaUZZTTJNa004YmdJR2lVMzB4d0pUZklSU2ZWNXRmUkNtSDN5MzhVVUk3b3hKcXRCRXBkRW51cEFtaHptZUVMcmpDWjhGVGVxVmpQclZHMUs3cTRjZXlZMTJqRFRtN2diVGxPMVo5Q3c?oc=5",
    "date": "Fri, 18 Dec 2026 20:33:42 GMT",
    "vu_le": "2026-12-19T19:20:40.566901+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why Is Nvidia (NVDA) Reworking AI Chip Sales As China Scrutiny Grows? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZWVBMFBSXzIzN3lscDMwWko3SzU3elA3UUNVN1I4S1E4OVM1UHF2Y2d3ZTBKMkFudkc3TkViQnp4X2RLbmNxUnNLWjZmb1plRHBhbDFIaC04WTlmb21WbkdoalIxaEVhb3EwY0ZoWkYyNkdyMmNaVmlqbi1YYWJiel9qNDVCdEdRWGFpejNZY3RqbjVhV1VaT2xtYlZhSnU3YTJsUkh0Wk5SYXhFc2NKWE54TzROS2hTZVAxU3ZiRlNBRnNZWmdwdEtGRdIB0AFBVV95cUxQSFlpN3lncjFSUnktN2ZoSGJsUlpJeElmV2N1N2VaTUppeEh1WU5zMjZHYXZJempwSi1UbDhNOFFKZFZIbkJ1bjNTaUZWcTdJZmZHTnl3UzhnZnFaOHJSeFZsYjlDWWJVYVY2LUdNNjViY0FjOXI5WU5wOUVSYzRuQ1VfVjZnQ3lyYnNteGV3OG91M0xQbEJKSEZPbkR4QlZjd1lLRHV3REUya2hNb3ViRXJnRHFoZnB1R0pqRXYyczJrdzd2VDRvN0g3Y2NXakZY?oc=5",
-   "date": "Sat, 19 Dec 2026 19:12:12 GMT",
-   "vu_le": "2026-12-19T19:20:40.566901+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "DoorDash stockholders approve Instacart share issuance - AD HOC NEWS",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVTdlYlU0dkdYbENRR2dGMmdCZkw1MUU4SE5hRGNWeFNpX3RNenZweHpWdVBDMVJEQjJnQ19JLXd2X1E1XzFseUVQRmQ4cnRQT0U4bDhFZldDYnVleWZ1VFN3aTNKc0lST280NU4ybFRBVzBrQ2dPR3hzSUhFU0Zlekp0T1lPZUxvOENIMVo2TDFabVRSVE56VllOV1FoWTcydHFLOVlCQ1c1S1lDaEF3RXRpcHlid29h?oc=5",
-   "date": "Sat, 19 Dec 2026 10:10:52 GMT",
-   "vu_le": "2026-12-19T19:20:40.566901+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Citigroup (C) Could Be 25% Undervalued As Leadership Changes Raise Fresh Questions - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYl9VOVlvWEhTcW16Q0VGdGIwcTFmV0U4QUFjb2kxM09hM2Uwc2YzUk9ET1NTcjhOeU5scmJzMnlNSzdKR0NCaXpWWUx2U2MzVThJQUZaN3Zkdl82NGRfQl9xVV96OUhQNW5pWkNWam5Hdlp2dW9JYWlsUld1dXI4cUY1dnFxTW1ZalMySXZKLS1FVVN0dFFNWmhUdkJTQmlMUVJxb1k3NFh0LXM2a0lDeVZmTDlNTUdKOHVaNtIBwgFBVV95cUxONzA4Zm9ELTBFc2VGQXo0bWdLN2FpbmkybFFaaUtUbURSVWY3MlZFT00tMFJvS05yUjZraUVpbl9Ubk9CSnlGY0xPa0txbEItY0pzdkh3LXFuWkRHYjloS2Q5WnVJeW1Pd3JKQl80VGtCblBsdDVibkNtQjBkQ0xrOFFGcW44SWtPUzFoRG9lbXlRc1hsQ1JmYXYtRjFnMEZvMUhnR0c4VHprcWl2aHVSTWozU2pYVTFmd1otZGV5SU1Xdw?oc=5",
-   "date": "Sat, 19 Dec 2026 17:12:13 GMT",
-   "vu_le": "2026-12-19T19:20:40.566901+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "World August Oil Production Drops - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EVnFtdXJvNGxFeVRmTGt5dVNFeWdYdmJjRUdxcURxakNCWmdSamFodEJuSWl0TXhWY0VQdVhCZFlBZ2l2ZjRWa1BZQ0ZTeGd1SWxsTnY0V2JqdjFILXlBVkNPQ1htT1NGVnR5VzBCNVFiVEZtc1NDd2lUbnZjclE?oc=5",
-   "date": "Sat, 19 Dec 2026 05:35:00 GMT",
-   "vu_le": "2026-12-19T19:20:40.566901+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "From market rout to rally: How we navigated Wall Street's wild week in stocks - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5",
-   "date": "Sat, 19 Dec 2026 18:19:58 GMT",
-   "vu_le": "2026-12-19T19:10:41.143601+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSUN5NHlKdlFhT3RaeDFhbFp0MXpBOXo4ZEF6ZUh6NjVTYzUybkt3ZTY5aDljc085eUE0M2d1em8yUnlqWTgyYjFFSWYyQW96MHNHZlVlQ1RsUWc2cHZHcFFOeHVFbzhMTXVrcDZmNE9VZ3RZLUU0cnJ0elRTWjVEN0ZwZWd4UTdxWHhTS1RTa1RSNnlIQlZzdjl1ZXJpVHp2R0xGNUN3S2tYSW5wbTRHN2h4MUxBbjZseXZhNGlmLXJxUTB1OGhzNkFn?oc=5",
-   "date": "Sat, 19 Dec 2026 17:24:06 GMT",
-   "vu_le": "2026-12-19T19:10:41.143601+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 19, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXNXdFlSODBJNHBPVlQ3SE1aQ0FZUTA4andaU19NUmdQYldnbzVxS0dMMFdWUmdyZGdYZUdvZl84Rmhlb2xaN3pFVmtOTWFuVFU0RXk5bm5VSXlLeXYxQjkwdGVqYWxBMVFKanZ2NENNbFotQjZ2Tk9UWVdVaXo0WFJJVktmaks1VEZzQnloejJTQ28zWFJ4RGJLWVdoQlVvMWNhcWMwdzVTM3ZYam1j?oc=5",
-   "date": "Sat, 19 Dec 2026 19:07:38 GMT",
-   "vu_le": "2026-12-19T19:10:41.143601+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 19, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDVlRllUMUtkS0xpUTNKMGExdTlpMWRqak84aFR4ajJiWlI1SWcxcUczOWR2bndqVmE2R0N1WDZSeDM2T0h0ejVPeVQ2bVV1Zmk1Ty16VUFDcnBtdTJwLXU1Vm5SWW9CdTNPRUVRaVR0bHJPeENyaG5adFVTdWlCMUhUMXdsc3plU3RyZlZGWWdYcGtXTFdYX0huWjlyODBUNUhhaFJPMDJJcHYxWXc?oc=5",
-   "date": "Sat, 19 Dec 2026 18:03:31 GMT",
-   "vu_le": "2026-12-19T19:10:41.143601+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Valorisation d’Anthropic après son entrée en Bourse - NeoTeo",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXA1YnFTbmhrRVNoVkJNcTh2OTRMUjBVN2Q1ZjkzMVk4WXFRc29GMlVHZVpndW11aEg5dWpBd3ZtUDZoXzFtbk1sckdvLWd2YnZ3bmpuR1VGeGZxSzI3eFRpdFc3ZWtaNml0bTRFbXcxXy1JUlR6aUVpdkpBOEYtbU5YalFKdTBBZU1tVENDWmFQVjg2VUMwaFF5WGQ1aVQzR3ZLY3dYX3ZDa21GRlFlVmpNQzZ4TzRH?oc=5",
-   "date": "Sat, 19 Dec 2026 18:40:26 GMT",
-   "vu_le": "2026-12-19T19:00:49.363017+00:00"
   }
  ],
  "erreurs": []
