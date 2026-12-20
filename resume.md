@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43578.31 EUR, jour -1.25 %, mois -22.86 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43627.29 EUR, jour -1.14 %, mois -22.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock $155.07: Nasdaq-100 Entry Monday at a Record - FinanceFeeds
+- [Banques centrales et taux] Les cours de l'or ont baissé pour la deuxième semaine consécutive, s'éloignant encore davantage de la barre des 3 700 dollars l'once. - Vietnam.vn
+- [Intelligence artificielle] Broadcom agrees to backstop most funding for OpenAI’s custom AI chip rollout - Crypto Briefing
 - [Marchés mondiaux] Wall Street awaits 'Santa Claus' after a turbulent year. - Vietnam.vn
 - [Bourse de Paris et Europe] Vusion déploie sa plateforme de magasin connecté chez Marks & Spencer, Stifel et Citi restent à l'achat - Bourse Direct
 - [Banques centrales et taux] La Banque du Japon poursuit son tour de vis monétaire face à une inflation qui accélère - Bourse Direct
@@ -457,7 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Aave Turned Crypto Market Chaos Into A Near-Record Month, But Its Lending Business Took A Hit - Yahoo Finance
 - [Chine et Asie] China Stocks Lose Ground as AI Optimism Fades - Limapagi
 - [Intelligence artificielle] Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - Stocktwits
-- [Défense, énergie, matières premières] 3 Bank Stocks Facing Rising Cybersecurity Costs Investors Should Watch - Yahoo Finance Singapore
-- [Banques centrales et taux] « En instrumentalisant la peur d’une crise de la dette, les rentiers réclament, et obtiennent, un rendement plus élevé sur les titres souverains » - Le Monde.fr
-- [Chine et Asie] Hong Kong Ballet’s Nutcracker makes the case for artistic innovation - South China Morning Post
-- [Pays émergents] MSCI India index vs MSCI 
+- [Défense, énergie, matières premières] 3 Bank Stocks Facing Rising Cybersecurity Costs Invest

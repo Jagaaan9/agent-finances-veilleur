@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T12:50:40.297936+00:00",
+ "mis_a_jour": "2026-12-20T13:00:41.745500+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43578.31,
+   "prix": 43627.29,
    "devise": "EUR",
-   "jour_pct": -1.25,
-   "mois_pct": -22.86,
-   "volume": 49.47379761,
+   "jour_pct": -1.14,
+   "mois_pct": -22.77,
+   "volume": 49.67640249,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Stock $155.07: Nasdaq-100 Entry Monday at a Record - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVmZtRko2WHB0ME83ZDZkTVFlcUxsUEtYU2RpMDFDbU13T1p4MU5iaVNJX1AtZkotbWdzUlRZS2kzR0RadlZ5WG9jaXhhdU9JOWtfM2NfSzNaSUxrQnk0eldUOU0zLWc2VVFzQlo1R1JEeGxoUTl1Yi1qNmZydW8xcDJWVWRzMXFhWmNtMmRFaURnM1RBLWhNaV9fUXJuY2NWSGZXNEl4N1o5cVI3cEtTSg?oc=5",
+   "date": "Sun, 20 Dec 2026 06:53:12 GMT",
+   "vu_le": "2026-12-20T13:00:41.745500+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les cours de l'or ont baissé pour la deuxième semaine consécutive, s'éloignant encore davantage de la barre des 3 700 dollars l'once. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWGdoTmdTMExZU1JlcERaVnR6S3dCT3lQQTI0eGVPZmpDRE96M3lFMEdWbmdQX1RWc01oWlZCOHhsT3FnT3ByRGJLZG9yWVR3eGVRZF9QZmxQc3YtU2pUSWNDV1NwV3QzeTdFS2o0bEpyaENJSnVZeXczOUpBT0hEeFRTNDZpbEtTZXJlaWpxNnB4Sk1L?oc=5",
+   "date": "Sun, 20 Dec 2026 12:54:19 GMT",
+   "vu_le": "2026-12-20T13:00:41.745500+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Broadcom agrees to backstop most funding for OpenAI’s custom AI chip rollout - Crypto Briefing",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS2hhV1ZUNTBpYVpHMDh1WVowazY1NWFuaTF5eWhZdHp4Tkd3aFdiVnBhYXI4VGUwWWtSRVBpT1ZxeVpseVRycmdlMDdTR1ViLS0teHZULXZNVVBNRTF5aENCVzd0VDJZbFFUVTZSRlJTSkc0bnFvUXlaNjhUTWhjbw?oc=5",
+   "date": "Sun, 20 Dec 2026 12:56:59 GMT",
+   "vu_le": "2026-12-20T13:00:41.745500+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street awaits 'Santa Claus' after a turbulent year. - Vietnam.vn",
@@ -6545,28 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYlE4Z0p1RTFPNmdoU3VvcUFpZVJzY0tnTHJ6eUpmMHpOZ2FZZHo3MWxSaGZPR2JzTm5PSUxxcFhBd1dSZ3Jkckp5Q29acDRyZXNSZXIxaEF1MGdzY2FKOUI0bERFR0ZmRUVrNzlZYVF5Y2w4d2U5d04tMDZkM1dFWmVuY0Z1YUtLTHpIQ0tPV0NJV3hqSktqa0Yyb0o?oc=5",
    "date": "Sat, 19 Dec 2026 22:09:46 GMT",
    "vu_le": "2026-12-19T23:30:40.187387+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Cigna (CI) Stock Looks Undervalued Despite Pressure On Earnings - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZUQwMmhnT1p3ci0xOHd6V0NEYWhBUDBfM21ueHBnNjNCVjF5OWVjS19SZmQ4MlVfdDlEUXc1TFozMlhvdUtKVHh1Y3JDeVRKLW8wWHlFdVBEclBVWU9kTDc3c3pwYmVaeGNRRjEwRFk0dk1LWjhWaGV4cWJFRF9RaF9EMUFmM2xhOUpQd3pMY1NpcS1UbEc5YU9OZVE4MHlLTUZKbHBUM2VtMXFnNU1vblEzWEVfWnFEY1VRQ2R2RVc0cGJ2TkNR0gHMAUFVX3lxTE1oUGpUNFdWMDhram01czNpRlpPWW5nWC01WklrU1R0MHBDZDFOZGFodFZLRGxlTWEzbmpybDNNSG1qZGJac0sxQjJfeUJfbEZjT1U3TGpCdzM4d2FjWDNZZ2RnN2JVZUJPS2hKMHRueURKMkhXX3Z1Ui1lWnBNRVpJZmNEZVR0c2lkUnQwZlVESXZVMEcxeEV2bW5pNnM3ZmNlakJGUTl5dTdJWGV3endaZDhmaVByUlIyTXV2aFdSTmtLdWFMTUpDVHVHdQ?oc=5",
-   "date": "Sat, 19 Dec 2026 23:08:41 GMT",
-   "vu_le": "2026-12-19T23:29:41.803823+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Moderna stock jumps 670% in 2026: What drove the rally and what lies ahead in 2027? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXhaQllJWUktcnFJNG5HeFRtc1hGMmNLSElhcm9OakdmQkhjR3hONFF4bEhXVzZuUWVyaFdua0kwS0xGcUJJSWtYOVRIbTFxVlQ5cVpaNk1GUW1OYWZMX1NyVE0xZDZ3MHctYm5OZmVSTjR3V0duTE9oVnZZM3V4cGgzLU16YmVDbmlFRXQwVm1BUUxGeVZWYXpfSWIzN1hyUE1DWWl5RGk3LWdVWUhvOXVvbFdVSFUxQnEzY1E3VHh5NHJF?oc=5",
-   "date": "Sat, 19 Dec 2026 11:44:52 GMT",
-   "vu_le": "2026-12-19T23:29:41.803823+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "How Long Have Bitcoin, Ethereum, XRP, and Solana Taken to Recover From Past Crashes? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNYVBUaGtiVmxWcGdzRGlaMkRGLW5uWjYxcEY5RmhKZHQxQ1EtMnVoSUdzeW1IZnNwMVl0Ym96MVpVcXBNbkpzdUhmTEpRT2pJZHJmbnBFQk1rc3dGeV82cmVXbXI1UHdTLWhVZ19hcUdDczlPNW1rNEVPeWY1cHZJVF9tckppemJrVE93ZnFJT3lLdm9NLU5fclF0ejdEbzVHRHE4S2dnbUxqWUVDNUFDZ0ZKaUtQcjB0ZVZJRzVBTkY4VEpQOE9FdkFVdVhjZDFMc1laU05R?oc=5",
-   "date": "Sat, 19 Dec 2026 23:19:00 GMT",
-   "vu_le": "2026-12-19T23:29:41.803823+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
