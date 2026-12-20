@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T02:40:41.314970+00:00",
+ "mis_a_jour": "2026-12-20T02:50:39.032604+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43792.61,
+   "prix": 43682.08,
    "devise": "EUR",
-   "jour_pct": -0.77,
-   "mois_pct": -22.48,
-   "volume": 8.33940823,
+   "jour_pct": -1.02,
+   "mois_pct": -22.68,
+   "volume": 8.95404618,
    "volume_relatif": 0.04,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "How Hong Kong’s building cost crunch is forcing a rethink of industrial projects - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamtSc2RtSzZ2TkJrZ3pjQmJ5RUcwbUxOcThTMEpDazZTaVRXX21TX3hyTVdLQkV6cEZYRGFfbWs4c3JyNV8xVW9VRmZyQl95LXNwQ2dwaFBZNlZiNlVwbDdTc2Qzd2UyTHY1bUZ4RzVBRmNGMmhpZWNPQ3JFUlliQmI2ejNubUNDYmFnMHdpMHdJemdzbWpxTEZwaVRPVFY4M2pKaWgtUkphYS1falZ0Tkx5cU1LOVBlalZoZHR0RFJIQkRr?oc=5",
+   "date": "Sun, 20 Dec 2026 02:00:07 GMT",
+   "vu_le": "2026-12-20T02:50:39.032604+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "General Mills Stock Yields 7.9%. Is the Dividend Safe? - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYjZiSDhnbXpGeXowWkJ4aUlFV3N5dFplT1VmZnZ2MjB1TWlqUnBEWjBsT1RCcjI1czZyYllQd1FEU3VrNnNlRlpfQXF4anVUOVpkOXpzU053WEI3d0tuQnNhMXB2RzBKU19yZjdFUHZCbU1STDhHbUgxbDZ5V18wWllMbTh3dV9xLWZBby03c2FtMEg5VTV4UzRBNWRSb0tGRmpvRGtBMEVQd0F6dm1IUGZ6S2ZFam1QTWtLYjU0d0dBNzEyWFhldjJiYkJuMm8?oc=5",
+   "date": "Sat, 19 Dec 2026 10:30:38 GMT",
+   "vu_le": "2026-12-20T02:50:39.032604+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Intel Q2 2026: Revenue Up 25%, Data Center +59%, Stock Surges Then Retreats to $100 - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSTRQZEVBYzJNekhNS2NEYThtTnBoNEJCcWRZTS1SSFVXYnVfNjdpNndfd2xrWklfM2JvakdWTUdQNjdWaVFDaHl3bEo5WnpwUWZZQWlwdUpfUTZqbUR4R1hHdDhhLVowZU5IYnllc3ZkVTBHcDhGbzg0SERudlh6TVlNc3JPb2FjdkNjNFo1SmkzMFZHcmk0d1A5OERwMlFFeVhrQ1RuSVJVMmd1U3E1Z0toZWN6RWE2c1NkeU9ZejM5cGhJV0pxSg?oc=5",
+   "date": "Sat, 19 Dec 2026 14:13:52 GMT",
+   "vu_le": "2026-12-20T02:50:39.032604+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "The S&P 500 Is 43 Points From Ending a 3-Month Losing Streak - 24/7 Wall St.",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVEl6ODhPU2FJUVdndEY5QVhnX0VMMnhib043VUNpMWsyTzFFRlhyTzd2LUZkZ3Nsc0dIYTdTT1VkamJzTkVaTVZ3U1pYNVd0RGRvZ2ZJSWJORVJtckZnczRvNXlIYlNiazVGLUw4TWtKd2RCNUJyaG5vc1BUcndrOUNELWxpMU5XQmd3d3B6MzhNQzMxd1h2Smc0d2o5cUpuZkE?oc=5",
    "date": "Sat, 19 Dec 2026 04:23:00 GMT",
    "vu_le": "2026-12-19T14:50:41.613937+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin Cofounder Reacts to Crypto Market Surge, DOGE Rises 10% - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0Z4V2ljNnNzOGFreWdDajMxNFhnR2pjWkRKcGlQUGZJNDZqMVI3d2pIeENEYkV3UGMtT2FwYk0xNGprcEZnZks1dHl3RFptX3M1N3h6eVpMZ2gyNVVLTmpxYWFrT2dyb2JZMnRpc3JySUJnb3dwR1R0RlpKNWtiajE1ek9GV2lwOVUtc1M0cnZyUUdUM2dmb1NVSFdVTmpoTlRNdm1hN1FGM3U4NU1POFp6X1dKOHg3UDFEeQ?oc=5",
-   "date": "Sat, 19 Dec 2026 11:15:32 GMT",
-   "vu_le": "2026-12-19T14:50:41.613937+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE relève ses taux face à un choc énergétique plus durable qu'anticipé - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOX2g0VEJhOW9YS0ZxdUt0N1EyaEVnX1VMZ2hvUU1hSUJfc1JHeHFaQzYwYm16cE1JLU04MTJyUHpzc2VRdDRNZWFYNkNRYkp6RXkwS2hHV3pJMFd5bTFwZkloZXE2QVlZcVBLMDJXRm1rQ2Q4bFNCS3FZS1RlOUdLcThZanZOSGVXcUFxeEN2RWFheTVraWpFczNzcFlKeG5SX3ByWjdhc3drTk1NMHU1cjZMcmFUUGc0RFZfaENyZWVqT2d3a195elpCYU1TZ09wNi1qOG0xdVN0cGRlWTRDZmcwbVZjc3ViMEhoQ05zRy1oMWZuaFB2VzAyMFhybzhPTmFuckZR?oc=5",
-   "date": "Fri, 18 Dec 2026 18:43:00 GMT",
-   "vu_le": "2026-12-19T14:40:40.015771+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Beyond Meat founder Ethan Brown steps down as CEO - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZGhMRmRFeW1lSUY5bExNSVZMbFAyMXlNMmpaTDBCaTZsdUlyRExwbEVfSjZPWnNEdjBOZ3VQZEhQNm13VGQwNEItRnZsU3FWWUxURW4tN1pCemlTYTFHU0ZtSVd5MU9NSmRNNEQ0R3F4ODBobDE5TzNCSnJ3MWZBUldJajBqU21DS0huOHRxbDZYT2hIVTJWdUROcWdFR1p5?oc=5",
-   "date": "Fri, 18 Dec 2026 16:17:21 GMT",
-   "vu_le": "2026-12-19T14:40:40.015771+00:00"
   }
  ],
  "erreurs": []
