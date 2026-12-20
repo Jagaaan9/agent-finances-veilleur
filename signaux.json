@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T07:50:40.739396+00:00",
+ "mis_a_jour": "2026-12-20T08:00:37.847672+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43693.99,
+   "prix": 43629.81,
    "devise": "EUR",
-   "jour_pct": -0.99,
-   "mois_pct": -22.65,
-   "volume": 33.99062419,
+   "jour_pct": -1.14,
+   "mois_pct": -22.77,
+   "volume": 34.06532264,
    "volume_relatif": 0.16,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Arbitration Week 2026: Anatomy of Africa-Asia Business and Disputes Trends - Wolters Kluwer",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbG0tTmlxQW1RbEFCYmFFRTJ1aTVYQUZ6WHltdUFMUkxoRjRNZXBDcW1SSzhfeGZUb09EalVXcFhiRE81UzVHOWllUEQyN3U2NENQTVdGYUxyMnZnRnJWWExVdDlpRXVmYkNJZ0hHS2pSbGJwN2JISGVrMUxKdjdXUHRHWHNDektFNVNqbUV3S1M0d2lPVlA3Vi11a19XMkxfUEJrczM5RS1TNWJDZkdySGtDWGJLdDViTnIwcW93TXFVUVBJdGl6ckxxUkZyc0k3X0dSdQ?oc=5",
+   "date": "Sat, 19 Dec 2026 09:34:45 GMT",
+   "vu_le": "2026-12-20T08:00:37.847672+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "IPO News | Fute Technology (301607.SZ) Files for HKEX Listing, Secures 104 Designated Supplier Nominations from 13 OEMs - Moomoo",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQ25KLUp3RXdUbnJtejV4LVp1THJ6MmR6X2FhdVJTMWhmQ2l3Mmp5QzlXSU5JeUdxVlpOMzFqSEg3cW5MSnRjYnZzWTJ0anUyZTFGaW9aSUV0TVVBc253a3dWeDNFVVJKNzNzUWtuUm9lakNtQy1lYzlBR1hnSFVuc080aEM3OW1lYmd1U2ZmRDc5VVpXTmFSNmtoNEZ0LWU2b1JF?oc=5",
+   "date": "Sat, 19 Dec 2026 08:11:55 GMT",
+   "vu_le": "2026-12-20T08:00:37.847672+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Intel Stock Price Prediction: Can INTC Hold $94 Before Q2 Earnings? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeU5CSjJkdHc5OV8zbHA1Z25mVzZTNjE3R25SWHp4ajU5anZ5OTdVVEVOaGx3NXBybHVNREtGZUxabmFKbUExc1MxdkhLUmlLOEgtck13QkFfdlpMRzRUeHFsTnpMc1A3RWU3OFVJRk5nSnktRmlLVFVFcWRLSEQ1bF9kdXh6MGxRdHFoLWptQi1XdXVoeXFKbF9jbS14U3cxVzY0bmdnWFNoRTExWVdlTS1POHVtTzFyOEFOZjZFNnJXYjdQSV9zd1kxYnNXeWpDMEFkYkYzNng?oc=5",
+   "date": "Sat, 19 Dec 2026 15:56:35 GMT",
+   "vu_le": "2026-12-20T08:00:37.847672+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "PM Modi taps into Avengers: Doomsday buzz; invokes Marvel superheroes to highlight India’s growth story - Livemint",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYTMzMnBWU2NjNGxObndmY1VncWlwek5QTkV6UUZzXzhXSjR0NEVKenBVNEJrMHU4UHlTZUJETUFLZEdPdG5jaVhVY0hwcXZlRjVqYlJSRldrWFJLY29nUURYdjJZQlZDVjlFeDRLd2EwUVlOU2I0ekp4ZXktYXlJb0ZfVC1oS1Z2WDdBV1drbkZYTkpvdDFfZDZqMXdLT3BqY3JmSlZteTZFTUNtZzhpbE0wU3hvakptODF4Y0Z5NmwyX21xa3kwQl9pSjRtSnpQNE5QaUNjNERBNzMxTU5pdUhaN1BlTThDQ1J4V01R0gHzAUFVX3lxTFBKMTZGeW9UcjFaNmJHSnNrdXkxNTFtZXh0V0lwZnZ1OWQ0azBBZExKUVMteWtzcV9jZGpTMDJocHNvWFNPeFd0R1RZamJjVjdKQkZsdU9UNmJESWcxdTRMRUxzOTg5U19kQjdTQ2dzcHRxWXo0ZEVwanhSV0FZdWtta1JiN2tHVVVETFFiX0xQc1BueEdYNTZMeU9USnJUbDlabVJyQ0luTzVCZVVidERpa2Q4SG1hZmVKaXgzMUllS0FMVzU3c1hQT1BCQVBmMDN3T0p0SndsSGViSEZtcWRjY2ZTbjVjWWR2U0RJRVNjdFlIRQ?oc=5",
+   "date": "Sun, 20 Dec 2026 07:48:45 GMT",
+   "vu_le": "2026-12-20T08:00:37.847672+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Binance Bitcoin Futures Signal a Continued Decline in Market Momentum - CryptoQuant",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTW4zT3hCa2FJWUEyWDFDZ3FScm04QUhVUkx0a3BxcmNUbDZMUHk3NFdPTGdYbVFRMlMxR01EcG0wa3lQMjhORVl3eUF3cnpyS000OVBFWEtYLVBhV3hlRmNEN29XTnNEUU5HM2Y1bHo5NmhvRUFmbHRrTVdkUjBGeDFHNWhHOXZpTy1oTlBlUE1uYmJhT0xvc2M3eGlqWGZBQmQ3Z2tPWmZNUERNdXozWU11aVEyQk5lZjhwVk8xT2pTSzQ5d2dV?oc=5",
+   "date": "Sun, 20 Dec 2026 06:49:55 GMT",
+   "vu_le": "2026-12-20T08:00:37.847672+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "BoJ relève son taux à 1,50 % | 19 déc. 2026 - www.tmgm.com",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSXA1YnFTbmhrRVNoVkJNcTh2OTRMUjBVN2Q1ZjkzMVk4WXFRc29GMlVHZVpndW11aEg5dWpBd3ZtUDZoXzFtbk1sckdvLWd2YnZ3bmpuR1VGeGZxSzI3eFRpdFc3ZWtaNml0bTRFbXcxXy1JUlR6aUVpdkpBOEYtbU5YalFKdTBBZU1tVENDWmFQVjg2VUMwaFF5WGQ1aVQzR3ZLY3dYX3ZDa21GRlFlVmpNQzZ4TzRH?oc=5",
    "date": "Sat, 19 Dec 2026 18:40:26 GMT",
    "vu_le": "2026-12-19T19:00:49.363017+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Deal Dispatch: AstraZeneca Acquires Rhythm for $10.1B, Cellebrite Buys Vetric for $60M, Optimum Bankruptcy - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOWFJZbFctRVhtVFh3YzdzZUlVN2FLWlFpalY3bUdVVFo5alhHVTBGRF94TnpCTDV1T1I3eVBJQ0NlNlZyT3RpcVhHTVhJVjBCVFBOU2dTcXdLYk15cV8tdTNzNnJzQkpQQ1loODgtSVhIS1pBZjZlRVRaNVkyamNBekVwV1VzWlRxZF9QTlUxZHA0WFR4dGZyTm81YzVHZTAtU2NsRjNfeHAtNnJDSldWY2lybnY3VXB4SkNuNVZfT1p4alhhLVptZkZHaHhHendMOTFWcVNrc2lFNlBsZ3dxZm1mR1p5NE92MkFOQlBR?oc=5",
-   "date": "Fri, 18 Dec 2026 19:01:49 GMT",
-   "vu_le": "2026-12-19T19:00:49.363017+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin and Altcoins Stage Uneasy Recovery as China Expert Claims Encryption Breakthrough - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbTVnZUYwVGFxS0pMc25ycFdsMVFIUVFpWnItQzc4alM3YkJyMzktdWZrZGRxa2ZhUnF2b3NzVlFUcDJrUW5CcmNRU3ZPUTFZMi13RlpLNFNfME5kdDQ2bER6QzUyLWd0Zl9zS0FSTjd1U1U4eF9CRVRXeFh6S25LWGthYVVYdFF5Y00zVk5pcmQwMGhoR18wOWVTTVBTTEJYaEtuTjNCQlNaMHlVWUJQc0FEWXZvcXh2ZGRnNG5QMnRYUTNEcTZmRndvcmRyZ1oxT0E?oc=5",
-   "date": "Sat, 19 Dec 2026 18:30:05 GMT",
-   "vu_le": "2026-12-19T19:00:49.363017+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris termine en petite hausse - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFJ3eUdQR05sQUZMTUpkV2VLN0RxVUNLOFJsQkhKcG1ueFZTOWhnYmlZMWFsNmJTLVVaOTJZVU9Bc3pzSFlLanVwdGhnODBodnkzdmZWSGJLY2lxLUpfTVVubGNoVkRDOEFiWEIwWUpKeGVxSzZDRXU5azZ3WWNrMmtrZWxZYUVGaGZVMGM0a0l6eHRjTFJkMG5JS293LTBNMjN4dnBOQmdfU3NlRF85SW44YlUwOWxCR2Nlay1mVzJJYlM1OFZsalRWaE1OYmlaSldmVk9VSTZIcW12bnZUQzRGVQ?oc=5",
-   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
-   "vu_le": "2026-12-19T18:50:40.555378+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Christine Lagarde peut-elle surprendre en 2027? - Les Affaires",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOU0tOUJ3NlJPS1dGaDJNRVViQ1B6NnNDMkhuZkFyc1JXTHlTc1JIV3NDTFRaVkVsZkQyZHo2VFVRRHd1RzNkU0tIbm1WV1dJa09XR0Rya0p4a1RQQnJSQ0dBOUdDOHcyYlh2eUFhTnMwMmhiclE5cEtrajd5MXVPRWF3WEFMelZzaWlIXw?oc=5",
-   "date": "Fri, 18 Dec 2026 21:59:34 GMT",
-   "vu_le": "2026-12-19T18:50:40.555378+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "HeartSciences Finalizes Debt Exchange Deal for Partitioned Note Ahead of Merger with Fortitude Mining - Kalkine Media",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUFF6enZpNk5EMjBWaUw4cm40cTRyOEFCVENzQTZhUldoX2lneHhrMlQ0eXZOUldVUEgwQW5RYlp0YTUzdFQ4TWdsRk1yS2dlTWI3R01scnhiMWprY0x6UmNzMmVUQXZhSVF3b3FTcmJnNGRwWkpfblBINXJUSTZyQ1dubjJ0S3AxTTl6b0ZnSzFZVHM3b0dTRlZrU2t2VUhwbFg5azZZSnVtb2hYWjRTZDdoV1hqd2x1UmNTVUt1eUpyTkluTDFaTk5Mdzd1UXlIZzRSazNRRXBycVFJanBKMFp3?oc=5",
-   "date": "Fri, 18 Dec 2026 22:25:57 GMT",
-   "vu_le": "2026-12-19T18:50:40.555378+00:00"
   }
  ],
  "erreurs": []
