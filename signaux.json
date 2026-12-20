@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T01:20:41.980367+00:00",
+ "mis_a_jour": "2026-12-20T01:30:38.797585+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44011.57,
+   "prix": 43992.16,
    "devise": "EUR",
-   "jour_pct": -0.27,
-   "mois_pct": -22.09,
-   "volume": 2.04901693,
+   "jour_pct": -0.32,
+   "mois_pct": -22.13,
+   "volume": 2.40221779,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic franchit la barre des 2000 milliards de dollars de capitalisation - 20 Minutes",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNGRUWXd1WjZ0bS1uNDA0UXBEOV9TZDdZTjJoTmZWUFpHNWZwRW93MXVHVHRsRXU3d3RueUJaNTZnS1FoT24wc2hIbWpRQmk1RUVpVHlUZTJyY3BoNy1PYnp2bXdfWVJmRHUwOUM5QkthRlpkQ25NX2w4SzJaYThYX3ZNcnoxYmRjclM4WXFVdm14RzJHQVBBZmRkc0x0NmhMQm4wSENHVHA0NHd3NDAzRjc3UUdQa083bFA1a09iTUxnaFE?oc=5",
+   "date": "Sat, 19 Dec 2026 12:30:00 GMT",
+   "vu_le": "2026-12-20T01:30:38.797585+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "ASX set to rise as Wall Street revives hopes of a Santa rally - AFR",
@@ -6558,13 +6565,6 @@
    "titre": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock - Investor's Business Daily",
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dEWE5YVk9paTRDUmJkRXhuU19jcVM2X2U3a0FtRzY2MVZwbDZrVk1jbjJhMlRwNGNVMDBOMGpMdkJGNW5rbWZZMjJWOEJwUEVBTGNLOWRRUTlaU011dWg1NmxsbWtjbG9lNW15TU9RMmJSVm9OSTBZc0Z3UUlSYkw4TW9pVmxiM2pPN1Nn?oc=5",
    "date": "Sat, 19 Dec 2026 13:39:00 GMT",
-   "vu_le": "2026-12-19T13:50:40.101544+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40% - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDlXVkVjSjVZUWQzYW5BazdwZ0piemEwbUxsRjIyaUhKcTRDMm1YVnJpRnNvczUxbEM0bjdrSGhRMy03MkJldmJLQVlGVWZET3NmajFKLWlhWEhrQTVjQXF1QUFOZHBNVE5SUnJ4TFNxQ3A3UjNkTm96TzNRRnFONFBRRG1QTWlzZjRTTnVDNTNfdG9FaFJWVXFCSV83QU55VEE?oc=5",
-   "date": "Sat, 19 Dec 2026 11:11:07 GMT",
    "vu_le": "2026-12-19T13:50:40.101544+00:00"
   }
  ],
