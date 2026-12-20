@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T01:50:40.403224+00:00",
+ "mis_a_jour": "2026-12-20T02:00:40.209088+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44015.81,
+   "prix": 44036.39,
    "devise": "EUR",
-   "jour_pct": -0.26,
-   "mois_pct": -22.08,
-   "volume": 2.77808378,
+   "jour_pct": -0.21,
+   "mois_pct": -22.05,
+   "volume": 3.06205923,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Selon des sources, la brésilienne Raízen va mandater Moelis et Citigroup pour piloter la cession de son activité de distribution de carburants - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWGUxMGttY0xDMnVpSFdXV05TV1RTYWRWSkh0NEQyX0VEb3Q0TTZ4ZFFaZWhZdEJKdXY2akhXc0prN0pON0xiZUUzNEd3THNrd3F6Uld0RFk4b2VQZF8walp2SnZWWEh2WUJiU09LUjdORlJFS1J6dVNrMHRGaVVFWnFXcW9yMm1CdnlDaXFncUZFRkRqMkxvaGpWeXUwZ1ZRdHBxRW5nVG8wN3RuQWRjaThzU1VXOWZUVDdRX3FaVHA0RXBxYnhMUW1NR2NIN09KVURtZmc0LXhJQzU5emo0dDBtVHU5NHZSZjZJYkFvYw?oc=5",
+   "date": "Sat, 19 Dec 2026 20:18:14 GMT",
+   "vu_le": "2026-12-20T02:00:40.209088+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Wall Street’s China stock bets go awry after 20% market rout - The Edge Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVjhuVlRqUlhSRVdzdTg4T2ZWenBoX2kwRldBb3NER2MycFB3bkpYckVlSlM2dTZMa01uTzB4eVpleHhpbWo5UzVIRHF4VDVLR2oxQTRoZGkzaEFzUmY3Zk8tUnN4d0lxdmhEdm9TM0VsU01GRnNyZWc3VXR2S2JvUmkzRExtV3VrMjFCZXFqbnJJeFcwOEhpYkVDWTMzQjZpZHJ0Wg?oc=5",
+   "date": "Sun, 20 Dec 2026 01:51:14 GMT",
+   "vu_le": "2026-12-20T02:00:40.209088+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "A $26 million shell changed hands in one 8-K, and every box on the cover page is ticked - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ2tHWFJYVHkzMnlhLXBkdzNUOFYtRGp2S0ZfLUFsXzFZU2tmM1JyMlQtM2RLNEFTY0J0Z0YySzEtWHFWYU1VNHgyd05LT0tBOFkzaWtQRVJUb29waURGdlNSNXBDQlNyaVk5cmpHS3dzSjlIU0hmWUtpSk5MT194MTFUeDFJODhXQnpDUHZJeTF3RmNvd19mSTFVSVFRSHplWk1rT3VYRQ?oc=5",
+   "date": "Sat, 19 Dec 2026 15:34:04 GMT",
+   "vu_le": "2026-12-20T02:00:40.209088+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top Tokenized ETFs by Market Cap - Coingecko",
+   "lien": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
+   "date": "Sat, 19 Dec 2026 13:02:36 GMT",
+   "vu_le": "2026-12-20T02:00:40.209088+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Jake Paul Reveals Why He Dumped All His Bitcoin at $82,000 Before the Crypto Crash: ‘Rumors Are More True Than the Truth’ - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWUlKTUdjdVNuY0JDcjhyVjB2U3JqZm1CekN3NlJJcXNmcHFBZFF5OXExWTJKZS1ybklPZWlheEdkbjEyR1dqd0NEelA2dXZBODZ1bnRESkdhLWhIclRYQU9HR09YbmRZRjcyWVdMajdrZVd4M1V4SVhtY0E4ZUlyNmgtalZDb0lFM2hPZWI4TnYzWlZ4ZFcxVA?oc=5",
+   "date": "Sun, 20 Dec 2026 00:30:00 GMT",
+   "vu_le": "2026-12-20T02:00:40.209088+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Investing.com",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTS1KNjNONFV2R25aenVSVTE1UTQyb29WdDZobWtUREk2bmZuUGY3dkpmODN4dlBBcUxzSmhtTTVQRndBSmVhVGszYndjTW9VMGV5LVFUeXRXT1dTOE9kakJNUE90VHJxd19tMWpzX0FLUnhOM1BfVEFTUE5EYVRFamk5blVGVFRKdmVOYUtZU1FiaFo5aGRMaG5UUktjUQ?oc=5",
    "date": "Sat, 19 Dec 2026 14:14:11 GMT",
    "vu_le": "2026-12-19T14:20:38.802956+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Here's What a $6,500 Investment in Anthropic Stock Could Be Worth Over the Next 18 Months, According to Wall Street - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX2hCQ255RjJPQWNUaTR1VkdUSUZ4U2o4bUN4S2NmVlhSa3ZUSHliNHdoOXpfS21lMFp0SjVRQmYzVFY3Wl9VNFVianRkaHl0RmQ0Ui16Sm9RbTZFWkU5cTJhWFBIdi1YdGNVOGlWazhIWWV6VzZRRnVCeEs5czBNUW4xMGl1ZzdLWkNtS29rYVdzYlQyVVd6VHloU3pGWmcyZEdIOEl4T1pWQjItRnptQXJhakE1NVRBQ2xr?oc=5",
-   "date": "Sat, 19 Dec 2026 13:50:00 GMT",
-   "vu_le": "2026-12-19T14:10:39.721757+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street progresse pour la troisième journée consécutive avant l'intégration d'Anthropic au Nasdaq 100 - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BaDJVWkQ1NXY4QW5jc2ZEVU1sN3dUWmNIajBDWFdoa0NhTEZ1WVZSa2JOeHg1Y3dKTkpLQ2F4YXk5QmRCYk5SQTNNSlZOcWx0Q25rbW5mLXprdktqbzhhWA?oc=5",
-   "date": "Sat, 19 Dec 2026 07:40:15 GMT",
-   "vu_le": "2026-12-19T14:10:39.721757+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le cours de l'action d'Anthropic bondit de 12 %… la capitalisation boursière dépasse les 2 000 milliards de dollars pour la première fois - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GeEpyVHhJcXI1Y3oxZnlrNVRKN2U0b3BNckxBVm82cXljZzdlaWM4UjVQQjhid3pnYnhsQlBoZTVNbl9vNUdPT1g5U2toQVdfZzFNT0QxU3lxMjZjazdSbA?oc=5",
-   "date": "Sat, 19 Dec 2026 05:00:13 GMT",
-   "vu_le": "2026-12-19T14:10:39.721757+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Taiwan launches probe into local firms blacklisted by US over AI chip diversion - The News International",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWpBRE50OEZZN2dqZU1WOEU2TW1ZSWtYVHoyMk9CVU1FOGItRGZaOUFYYXRORjdXNmdpUmlLbmphX1hZckFBb1pzTXpSVFIyM3FZT2pzTGZFRVZsVHQ0bmFYTzE5Q016LTNXeU5xMEdBOFFsV0NxTnNiSl9qWWtwNTU0dERHcEVSRXRDNVFxYXBQTmZ4UlkySzJYYUM2SFp2UjNPb0djX1NQTWktZC13eEoxNDhSdDdLNkRSSnFR0gG6AUFVX3lxTE5USGllWEZoVWlLQm0tTy1WdDZTbzFLMTdoNjNhcVN6SUdmSEhfQjltV1lTQlAxUk9td1N0d3YxdjVjUWUxMW5mcDhST3lZc01jRTVIQXd1OXl5Rms5U0NFUlFqSGVyYW9fT0NoeWdoWGczUGprVTRqWk85NDk2TXhRMElfaGtxS2cxeUFzSGVNWkNOSEZDX2RvcXRrSEN3T3p4VkVNWFp3N3N3OGI2Q0ViT3Z6SjB2TGRaQQ?oc=5",
-   "date": "Sat, 19 Dec 2026 11:37:00 GMT",
-   "vu_le": "2026-12-19T14:10:39.721757+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Micron Beat Its 86.25% Margin Guide and Guided 87% Again. Its Margin Has Stopped Climbing - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdEF1MEh3aW9FcmJJQ2NTb1pRblNXMWhDWDRncEIyVy1SVkNEWjRHNlJROW11RUtxWVJreXpzcE96OHFxOG9heUpsTk15YXFYTk14LTFkY0lQWkFQS1RtM3VtZjlOTzlnNWptN0hyOXFabE9mb0pReDFzUXFRZ3ZmTHJ2Yy1qLURqMzNfNDdIZ09TbFhiNzlDX21tMWJMSzA3Z0ZScmxGd3AwUkZnV1VOOGVOM3N6ZUE?oc=5",
-   "date": "Fri, 18 Dec 2026 15:06:02 GMT",
-   "vu_le": "2026-12-19T14:10:39.721757+00:00"
   }
  ],
  "erreurs": []
