@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T14:10:40.022026+00:00",
+ "mis_a_jour": "2026-12-20T14:20:39.867749+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43551.52,
+   "prix": 43596.73,
    "devise": "EUR",
-   "jour_pct": -1.31,
-   "mois_pct": -22.91,
-   "volume": 83.45059914,
-   "volume_relatif": 0.4,
+   "jour_pct": -1.21,
+   "mois_pct": -22.83,
+   "volume": 86.0034312,
+   "volume_relatif": 0.41,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3768,6 +3768,34 @@
  },
  "actualites": [
   {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Century Aluminum (CENX) Stock May Be A Bargain On Leadership Transition - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQkFmZ0lVczJsV0stYUwyUGd4eTk3ZnBQZnNXZjhNOUJrQTRNSDJoc2NUb041QkkydHFlSzhTQ0pORkNQd3NOdDN2U09HeUs1dlp5UFE0UXJ0c1VfTTNmd1FhYXV1cV9WdFNEWFRJRlRUU1E1blR0WG1YajBEeVVVN2VPM0JSRllUbHlFbnNQYVpZeHprc0JKSFVrZFdQdDhMcXZVYVJiNFlxcFdMQm4zLVZ0dHpab3p4RmJ6SWIyNTV6QklSVUlOaEpLYkVjblBZMHc?oc=5",
+   "date": "Sun, 20 Dec 2026 14:08:51 GMT",
+   "vu_le": "2026-12-20T14:20:39.867749+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 20, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYmNsbm1xdXN3ZXp0UF9fMkF1dUtBUUkzdEF5UGQyS2pyZUp1cnZIM1FwZzJzZ1VtVWtuV0Z1WWpsQ053VkRSdmx3OVBxSnRqak50c0JyQTJKQUJlRzFTLXRRcFdNTjFoOXFJVmw1clN6ZjdVeWNoZldWVVd6NDRJbTgxMnozTjBBTWhlVi16ZDVaTlBuUmFBRkx3R29nem9MNWd2cmRtV1dzWHhJdFZn?oc=5",
+   "date": "Sun, 20 Dec 2026 14:19:28 GMT",
+   "vu_le": "2026-12-20T14:20:39.867749+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 20, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHdXSnpialpMR09HUDFaTnBfMkg5RnFmNV9kdjFwa0ZvRnpRMTdZeWpnNFpNbXNNZWZ2bmJadDJ1OC1adWZBcDJZT3MyRmtBLVYtOFoxVWMya3ZUcEJueTdrRjBZSGl3dllqYlBaOE4ySy1Fb2ZUZ3ZJeTU2dnI4WGZpMEVPZXNheWxfbDJjUHNpbFN0ejR1SU1zVEZTSUhmaHhJYjI3bXRMQ01NMnM3ZC12M1Z2dw?oc=5",
+   "date": "Sun, 20 Dec 2026 14:19:27 GMT",
+   "vu_le": "2026-12-20T14:20:39.867749+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 20, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUlBwV0VJSm1pbHFHamtpZ1hKU2RseFE4X1hxMDdDYi1XTVdDdGlXNTQ4Q21RcHhyU213bmczcUlWTDROcTVoSWN4c09NS2lSa0xOeUV3MkpGaWtCLXpoWDN6SmQzSXRsTkg4WVYzd0NjVHZKYXU3OTE3dDdBX0xZT196aVFVZ0N1M3dkaDJSU3JyNWxuSU1RT0xMTlluYllHdG9nekR6WkNNTG82VTYw?oc=5",
+   "date": "Sun, 20 Dec 2026 14:13:24 GMT",
+   "vu_le": "2026-12-20T14:20:39.867749+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic face à un paradoxe, la Bourse veut plus d’IA, plus vite - Begeek",
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOejJkejhwMkJwaHhMS092QlZzMGlveDNWREtqTF8xbnhsSTJNSkJtbVZTSVczM09pbENTNGprcnNHaFFXNnB4SVdSUU03Q25SV2hzOGl0b0RIMGp6RUM0UmdBNkJiQkRTYTZ1VjdYRnJ3cm1pQ3lldi1uNEotaTN2RzJVczBEZ21UNGFNLTYxZXZyb19CelE?oc=5",
@@ -6537,34 +6565,6 @@
    "titre": "The Week in Markets — Nasdaq gains 5.5% as Brent crude tops $90 - Antigua News",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU3Q0RVNlSzJGWmdCU29fZll4MUNUQVI4dEpieDgxMktic2xyOEJjTVhkdkdxNklQUGd5cXVLQjFtT1lObDlqV2tBMkQzQUt6bm0zODVwa2ZCdWpoanZidUJSWGVoc2dqNm04TTF2bmxZajE2a01KV09kTV9odFRMZ0dpVEJ2UGhXZTRRbmRIRndHbUFyRkRsMVR3?oc=5",
    "date": "Sat, 19 Dec 2026 13:42:20 GMT",
-   "vu_le": "2026-12-20T00:10:49.865328+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Strategists Adjust Forecasts Amid 2026 Market Swings - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUbXItRlYxa2pRak91SzhtTUVVMWZETEFQcjVwclJBTVBxU0lkenZaT3ZyaWpNaXpMV1F6a3dQdFF2NUJOcHNJUFA0a0NWSjMxQ05iM2M4QlRKSXZBcGdOMkRQS09NWmsySjhoNg?oc=5",
-   "date": "Sat, 19 Dec 2026 01:59:22 GMT",
-   "vu_le": "2026-12-20T00:10:49.865328+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Sujets brûlants de la semaine passée : le G20 recherche un consensus ; la BCE relève ses taux d’intérêt. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeFIxU1BZTHhGRmNjbXdnWHFMSGdDQ3RScXFadkQ3bmZYOS1UcFpvUlVZUTJnV01DNFVsRE90TjJPUEdhU05pV216VnJtM3o1ZEU3alc4RENEWnJIQU4tTG5GdTM3MDZUUjBhT01FV1Rqc3RkVGNrNkhWeW50WmE2VEQ4MlNKbjNk?oc=5",
-   "date": "Sat, 19 Dec 2026 23:16:20 GMT",
-   "vu_le": "2026-12-20T00:10:49.865328+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "3 Jewellery stocks behind Titan & Kalyan. One doubled H1 sales yet trades at 8.9x earnings - The Financial Express",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTkY2cEVaR2JXLUk1aG84S1ItSkx1bmQzUTJfM09JOW1tbmwxSThUQVVyR1BqblJ0cWl2SHJYbkxCQldKbHFsOWJBUXFlQUUzUmxIVFZaQ0hOQ3dyNkFUN2FPTkNSRnVlUFV5NDZfM1IyS2hObEJCUkpsUGZxRk9yWXlnekplMlppUUlvOFZsTDlpeFpFUURyV0phRlNRNzZGRXpNVjRjeUtyQlFOVm5uVFFvWldDaWtOUWpWWlRqM3NkWmpsWjN0SEVQLXpiTTBPRlRSbnpHcmxVbThHMzAwMzJ6RWlQWXBHSEHSAfABQVVfeXFMTWREREc3VTJLTUUxM2ltdm5tX0F1enY3eFRGMkNTajd6NUJOLWdnejR5Q3NvbEJKQ3ZtNE9GUFdhZVZSNFdUWjA5R1pQczNiYWlpQXZrNnJyU0V0YlprY0dLR01MY1VIZEE5ZU5CYWR3SlllQVNUeVdRTkkzcUVVR0pONEdodkQ5RlRVd1NFTnktMXowUlQtaXd3bzluWG9uMzR1WldSNmI2UXFFS2dzQlA2WWdBdVdZYXlwc0hyN0dVOWdYZzdfX0lpRDgyNzFXcDR6RE5PUEd6TmdHWDlxU2VUQ19Fd1Y3Y191RHkxY2pn?oc=5",
-   "date": "Sat, 19 Dec 2026 23:45:00 GMT",
-   "vu_le": "2026-12-20T00:10:49.865328+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Xinhua Commentary: In walling off competition, Washington walls off its own manufacturing future - https://www.indiagazette.com/",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEJ3VHg1ZXdZZHFyRE9ZNU0tY1BLd2FIWGlMOEt1SHlhcmo2clpHdFBoQjVEcXp2dW9QVmZyejUxbzh6a3NPTUx2d2RjV1UyVG9lRGVBZGhQT3l6T1RyQTRZbmtQV0s4ai1qVzBueG9XZDZKejBWS3BFUlRyWnRtdjBFYXBXN0FSY0twcUdmaVItTnZvMEQ2dV9PbUoxUTNscWJDeE1JcFlrcjA1MmRoOEo1WG85T0xoaEl5VDdncmhPUEVPWm1fcXVnZkcxdkFLN0l1UQ?oc=5",
-   "date": "Sat, 19 Dec 2026 02:42:00 GMT",
    "vu_le": "2026-12-20T00:10:49.865328+00:00"
   }
  ],

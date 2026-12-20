@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43551.52 EUR, jour -1.31 %, mois -22.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43596.73 EUR, jour -1.21 %, mois -22.83 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Petites valeurs en croissance] Century Aluminum (CENX) Stock May Be A Bargain On Leadership Transition - Simply Wall St
+- [Crypto] SOL price on Dec 20, 2026 at 10am EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 20, 2026 at 10am EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 20, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Anthropic face à un paradoxe, la Bourse veut plus d’IA, plus vite - Begeek
 - [Chine et Asie] New World Sells $28 Million Penthouses in Hong Kong Luxury Boom - Bloomberg
 - [Intelligence artificielle] OpenAI shows the AI self-optimization potential Anthropic warned about - The Decoder
@@ -459,7 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Hong Kong businesses warned of AI automation risks as data leaks hit 7.5 million - Crypto Briefing
 - [Pays émergents] Ownership concerns remains major hurdle for faster EV adoption: Honda - Business Standard
 - [Anthropic] Stocks slide as huge Anthropic IPO unable to calm AI fears - AFP.com
-- [Intelligence artificielle] Top AI stocks of 2026: Up to 111% returns; Micron to Intel - 5 chip stocks that outperformed in 2026 | List - Livemint
-- [Marchés mondiaux] Stocktwits - Stock Market Live Quotes, Social Community Discussions, News, Stock Rankings & Earnings - Stocktwits
-- [Défense, énergie, matières premières] 3 Dividend Stocks With Government Backed Cash Flow Investors May Want Now - Yahoo Finance
-- [C
+- [Intelligence artificielle] Top
