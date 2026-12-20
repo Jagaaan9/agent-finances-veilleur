@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T03:00:39.792295+00:00",
+ "mis_a_jour": "2026-12-20T03:10:39.949642+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43710.4,
+   "prix": 43391.77,
    "devise": "EUR",
-   "jour_pct": -0.95,
-   "mois_pct": -22.63,
-   "volume": 9.33058653,
-   "volume_relatif": 0.04,
+   "jour_pct": -1.68,
+   "mois_pct": -23.19,
+   "volume": 23.74073851,
+   "volume_relatif": 0.11,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3533,6 +3519,20 @@
     "mois_pct": 2.17,
     "volume": 3452694,
     "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic, PBC (ANT) Stock Price, Quote, News & History - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11OUxjYmdSbHNVTU5lUUZ0MDlkejlQcmlDejFjWkNxNklWSWNyWVVmSDk0YmpaY3gwMnQzd1VhTWM5QzJCOFJ6SHNB?oc=5",
+   "date": "Sat, 19 Dec 2026 19:53:46 GMT",
+   "vu_le": "2026-12-20T03:10:39.949642+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting - Bloomberg",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3NxT0NCNDgzc21ER0JWaGx5OWhfampEZGNrOVhkMjdNcEZLdWdNNENUNThhSUZQMm5mTS1qdWNUUTlXRU9aWVNMVkV1ZjNBbF8wbV9EbjVxWjB1M1QwY0FMOUFjYk9pVXBocUxqZmJ1ZUMtNnVLdUlXLXh4Z0JoSjVoWm12YWdEMHJxRmdCZG1qV3FCT1pWTmh1bXFYZzBWQmN6QllTSUVjOW81VFE?oc=5",
+   "date": "Sun, 20 Dec 2026 01:00:00 GMT",
+   "vu_le": "2026-12-20T03:10:39.949642+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Wall Street’s China stock bets go awry after 20% market rout - The Edge Malaysia",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ubUdPNG1qSWhLZS1ONFRMZXozLU5KWE05c2RQc3FEVktuN29JalM5VzhtTW55bktkR0F2Zm92dG1CM3NSTW84NmJGQnppM044?oc=5",
+   "date": "Sun, 20 Dec 2026 01:49:08 GMT",
+   "vu_le": "2026-12-20T03:10:39.949642+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Les données économiques pourraient avoir un impact important sur le prix de l'or la semaine prochaine - Laodong.vn",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Nb3Qya2dEajFPaUk5dEVveFlBb0lMSjVhTXBHYldhYUI1TlAwUXYxZjFoZHhmRURWd3BRTjRZVDk1REF1NXNOUzRXWFhkT2d4b1E?oc=5",
    "date": "Fri, 18 Dec 2026 18:02:17 GMT",
    "vu_le": "2026-12-19T15:00:41.296811+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
-   "date": "Sat, 19 Dec 2026 14:52:00 GMT",
-   "vu_le": "2026-12-19T15:00:41.296811+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Traders Are Shorting 51 Million Shares of BlackRock's Bitcoin ETF. What's Driving the Selling? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMEh2M3FHUlJqWUtseTllY09SVkxlSDNKa0RQY2xCalZoV2U2NkpNaEhPendQbmdtaEljQnlGYXNrcFdtWkxqdTZYVm1CdElnd0FtbVRoUDRrdDJCdzlIOHpUckx5U0tBNzV1Vzk2MHNQMU9JY1plMFlVYzJEcnZad2M5bThZd01iODJiemMwMXRSdFdoVFowSUZDUmh4Q1NCUlQwVnJJSXB1MmpUd3g1ZS0zTFZaZUNvUXpZWThha0EzLVdfbW5ZWTAzRG1Kb1BZSE1Cekd1RW9DRWhiQllQVGpmbw?oc=5",
-   "date": "Sat, 19 Dec 2026 14:33:00 GMT",
-   "vu_le": "2026-12-19T15:00:41.296811+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "S&P 500 - Les actions à suivre vendredi: Micron, Anthropic, Qualcomm, Nvidia, Sandisk, Novo Nordisk, Nike - ABC Bourse",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa3JjOGs4dmdvellwVTQzVllDSHpJUW0xRGY1Z0xPd1NBekptX012R19rYzBDNFpQYkFfc3F0NmRETWdRZ21wOE1UTTY1VGh0Y2xqVGZDc3ZnRk5weVRMQjFWbmUyRUJ0RUxyRXpCYVFkVmhoVzA4M2ZIWnY4VDl4RTNQQ094QmhETTZhTUJDMUVJY0RtbHpQZUFxWURWN3QxR1A4ZEpTRFZPVy1PZjdPRlVEckw?oc=5",
-   "date": "Fri, 18 Dec 2026 21:59:05 GMT",
-   "vu_le": "2026-12-19T14:50:41.613937+00:00"
   }
  ],
  "erreurs": []
