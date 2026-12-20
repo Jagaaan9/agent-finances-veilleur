@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43561.76 EUR, jour -1.29 %, mois -22.89 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43521.3 EUR, jour -1.38 %, mois -22.96 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] If you own a Nasdaq-100 fund, you'll gain exposure to Anthropic (ANT) on Monday whether you choose it or n - The Economic Times
+- [Crypto] SOL price on Dec 20, 2026 at 12am EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 20, 2026 at 12am EST Crypto Prediction Market - Robinhood
 - [Crypto] Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - Yahoo Finance
 - [Crypto] Prediction: Could 10,000 Dogecoin Ever Be Worth as Much as 1,000 XRP? - Yahoo Finance
 - [Anthropic (FR)] La cofondatrice d'Anthropic, Daniela Amodei, nommée la femme autodidacte la plus riche des États-Unis - Issues.fr
@@ -458,7 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Paris : les tarifs de stationnement en surface vont exploser pour les visiteurs - Bourse Direct
 - [Banques centrales et taux] Cours de l'or le 19 décembre : les cours mondiaux de l'or baissent de 2 %, les cours nationaux se stabilisent. - Vietnam.vn
 - [Pays émergents] Invesco Exchange-Traded Fund Trust II - Invesco RAFI Emerging Markets ETF (ARCA:PXH) Stock Price - Simply Wall St
-- [Défense, énergie, matières premières] Lockheed Martin Stock And 2 Defense Contractors With Long Term Revenue Visibility - Yahoo Finance
-- [Petites valeurs en croissance] Cigna (CI) Stock Looks Undervalued Despite Pressure On Earnings - Simply Wall St
-- [Pays émergents] Moderna stock jumps 670% in 2026: What drove the rally and what lies ahead in 2027? - Invezz
-- [
+- [Défense, énergie, matières premières] Lockheed M

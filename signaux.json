@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T04:00:40.826963+00:00",
+ "mis_a_jour": "2026-12-20T04:10:40.798411+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43561.76,
+   "prix": 43521.3,
    "devise": "EUR",
-   "jour_pct": -1.29,
-   "mois_pct": -22.89,
-   "volume": 25.21930697,
-   "volume_relatif": 0.12,
+   "jour_pct": -1.38,
+   "mois_pct": -22.96,
+   "volume": 26.33467365,
+   "volume_relatif": 0.13,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3768,6 +3768,27 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic",
+   "titre": "If you own a Nasdaq-100 fund, you'll gain exposure to Anthropic (ANT) on Monday whether you choose it or n - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPcnI1VXJFR2FidWlQcV95OURIQnBsbHU0cllpYWtfRU5WS09ITkRPTno4bDQzT0JMOWE3aVBGODNoaERuZ3YtakdkWFZubUVVQXRwMDk4dllUb3I4NDloclhvM0tabUNzeXBackNSSVpBXzE0WWp5bFhMQnREOElWOFZpMTJNbUp2TmhhdkJZZEh5N3BlV2VKY2NEOHItX2NIWHBlZUFxLWEtMTlUZFZpM3pDMkdvWUdkZVEtVVFiNW1DSUZxanlaTUtjZ3ZOM0Y3ellrTXFmWjd4dVZfR09UUXJuczcya2R5ekhFWlRJUkZJT3d0N3FER2FvX0lINV9yRnpBTWxvMlFPbU10akZWZHB1MGI3d2JrQ0h5amF2eUd0QVpPQzhPU0RWUHItQ2tZRFF1VzEtLVpfUdIBugJBVV95cUxPcnI1VXJFR2FidWlQcV95OURIQnBsbHU0cllpYWtfRU5WS09ITkRPTno4bDQzT0JMOWE3aVBGODNoaERuZ3YtakdkWFZubUVVQXRwMDk4dllUb3I4NDloclhvM0tabUNzeXBackNSSVpBXzE0WWp5bFhMQnREOElWOFZpMTJNbUp2TmhhdkJZZEh5N3BlV2VKY2NEOHItX2NIWHBlZUFxLWEtMTlUZFZpM3pDMkdvWUdkZVEtVVFiNW1DSUZxanlaTUtjZ3ZOM0Y3ellrTXFmWjd4dVZfR09UUXJuczcya2R5ekhFWlRJUkZJT3d0N3FER2FvX0lINV9yRnpBTWxvMlFPbU10akZWZHB1MGI3d2JrQ0h5amF2eUd0QVpPQzhPU0RWUHItQ2tZRFF1VzEtLVpfUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 12:40:00 GMT",
+   "vu_le": "2026-12-20T04:10:40.798411+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 20, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFZKWDZlbTRTSnc0U21nbTJnbXljM2ViWXVCVmhmS1VzcHhuQ18wa29tMy1pYzd1MVBOVnZLTUdab2R0Y0p5dUdyLUxhWUF6Vl9aRTZUTnFQdC1kLUlLeTJZV3I2LWF0NkpKTXpMTlFvQ3F5MHZicFYwcDNhSEZqTDBQd2M3djJNWkVaa0VvbWUyUWpTX2RNRWtOQU90TFZKcktBV1NRdzlncWM2bkxN?oc=5",
+   "date": "Sun, 20 Dec 2026 04:07:01 GMT",
+   "vu_le": "2026-12-20T04:10:40.798411+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 20, 2026 at 12am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemtWbk1Hcnp2ZEt4SFc3ZUlPZGhCMzNEQ2VaTXBFRWVMemJ5YnJyVFdOZWJ4blNVemJHWHlMOE5OUDh3UmZJWXhXSkpmMnh0MlRGUThhR25VMGtDR0dtZVlOblozaDNmaXl4VjNyNm9xa3ljQ05ldzVmS0FzS1dNNUpKSlQ2NzF6clRtQW9BX3pQNXN0d2wyN2lia2tRUzhqemNXRVRqR1U2SUdTNGRZa2daOGxMdw?oc=5",
+   "date": "Sun, 20 Dec 2026 04:02:58 GMT",
+   "vu_le": "2026-12-20T04:10:40.798411+00:00"
+  },
+  {
    "sujet": "Crypto",
    "titre": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - Yahoo Finance",
    "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ2FnZWxxdzVVTVZHanJkM2c5LUZibzVuQU5pZ05rZTl6LVdhYzc2b1RqVHZBQ0RwQmIzU0VQV29NRXNfX3VKdVhxZGRMZzJxZ1FFVXFVbkd5VUF6QmM0UHI4MGtfVHotS2syRDJrbi1rMHJOZTZxS0R3R3RfUUYxNnBtSFI5MFBUZ0hSMGlMRkJNakJFWHNOSWRkeEN1STA?oc=5",
@@ -6544,27 +6565,6 @@
    "titre": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead - CNBC",
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmtSeVNKSmpBOVZ4bHNnRHZQU1I5WFhMUTVCRHNYYmhxNHVYblF5Z1FxNVJzeE9PUmx3Y005YVlPVmJCWk1IUmhCTVZFcU9XZzBURjFmWkVLV0ZULTJtdlNKWFhhaV93Mm1wNS10WTlsdHE4M1lsaE8tUnJlMDhrWkJYYnEyMkFSX1VEeThOOUE1M3pWanducw?oc=5",
    "date": "Fri, 18 Dec 2026 19:03:54 GMT",
-   "vu_le": "2026-12-19T15:40:40.172716+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les responsables de la BCE ont exprimé des avis divergents sur les prévisions d'inflation- sources - ECONOMIE - - Journal Chrétien",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN3ExdW9wNmdFdDNXVmpBMG12dmpMaGNqVVprQ3hzcnlGOXluaEx1eGlIVXBXaUFDWjB0VTdYem13OUNIRkZHeDNna19zLUhjM3h2TkYxQ1ZKSE5wZDlRSnllUVZybnBEbkdBaFAwSDZTZ29GbGFlOWNFWTRFN19ySWNn?oc=5",
-   "date": "Fri, 18 Dec 2026 16:46:14 GMT",
-   "vu_le": "2026-12-19T15:40:40.172716+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjRWVFppOUNQNnlkTzFNTloxWFVzTFRXTFZ5Z1p5OUxzZU5valNhRE9ETUJKSXU2a1ZEWUh3RXVJU0hWSkVpNF90MVQtejRkck55N29tdENWZFp5a0k1OGItMzM2MDJjUWgza0hQNzc0ZVpxeWNTdmxtUll2Mll5akJiRHRSQ0FjRFlFX1V1MWNwNUl0dXhxY1R5ZGxJWlNibDR1ckFqTDAzRjlNTmFONTdMZVBUb2lnUFB1MVMwd0daNjA?oc=5",
-   "date": "Fri, 18 Dec 2026 21:22:30 GMT",
-   "vu_le": "2026-12-19T15:40:40.172716+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Prediction: This Is What a $1,000 Investment in Nvidia Stock Will Be Worth by 2030 - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaVVxRFhBUWgzYlFZZjZwYlBmOXZxeWR6UGx5U0lTSTV6RkdXUmdOSzc5b1NrZFF5YmI3eXBxVHB5OVBaMXRTVjVhVVZvcTVFVDl5cFVwZFA4cFNOR1R0ZWw2b1o5d3BHaTNSMllOZV9oSmRCUWYtVWtQRkM0LXJxUkdsUEFnUEJtUDNzTDFTdDVpdjVmZ1ZKZWdZUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 02:06:00 GMT",
    "vu_le": "2026-12-19T15:40:40.172716+00:00"
   }
  ],
