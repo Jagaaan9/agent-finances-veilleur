@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T19:30:42.070576+00:00",
+ "mis_a_jour": "2026-12-20T19:40:39.591105+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43924.34,
+   "prix": 43894.36,
    "devise": "EUR",
-   "jour_pct": -0.47,
-   "mois_pct": -22.25,
-   "volume": 109.2382457,
+   "jour_pct": -0.54,
+   "mois_pct": -22.3,
+   "volume": 109.34231846,
    "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street sets up Santa rally as cybersecurity finds favour - National Business Review",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOWlhMGRKa3pwamtsaGxReGNJZnRjM0psMG9kVkJVYXoyYkhMdkFtYmtWYzZ6TzdJMy1WN3VrMlU3bWc3cF9FTkxhT256LVpTVWlJTmFKN1hydks5SnZaN2ZtS3R1VkhmYWpiUzZUeXU5eUFrVlh3aFVIdGdweUJ1bVlOTnRCTUF4UDI3V1JZMHdoWFBCMGhsbEhUMzBmUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 19:33:58 GMT",
+   "vu_le": "2026-12-20T19:40:39.591105+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ETF de la semaine : émergents et monde entier à 0,15% de frais dans le PEA - Capital.fr",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObXNYS2l5QlhxWHNWZGF5UmRhR1NLcmtmellqMEFfYnJwZkJTVFJDZ21NR1V5enZHMGdHbkFxZzFoaW84MVdLRmpvTmtPLTlDRDdRY0plYThvNnRYcE1qemNoVUNuTnlCYnZnWndBaTlDRk9pbmwyZ0pQYUNHTXJnbDNzYVpRRjBnaVJrcy1iYTNNd25oR19OQ3Q0SF9Rd0lETl9WVWpzT0NvcEpOV2lWN0plUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 15:00:00 GMT",
+   "vu_le": "2026-12-20T19:40:39.591105+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Unity (U) Stock Looks Fairly Valued After Fresh AI Ad Growth News - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSE5GM3hsbzBia3pORnlQcno1UlE5Y2VvRU5QS0N2U0J1eEZKTGRkUjBiNkNuSXFxdy1yRkc0Q1M1UHk2bERULWdDMzduSTdIY0JtN1cxdXpxb0dWYnhXQnJEckVyTGc3clJLSDh5cVF5Y3NwZjFmSmNNUTJJQlprcXlHanlpQnZXOFVOZkRLRk9rZjlmMDV2U1RySUFHVGFiWkdDdmR6YVliTTc0OGduYlNGcUhYbjZqTlc0WVppVmhYNk5rUDNn0gHMAUFVX3lxTE9PZTV3U3d0d1FFT2p1LVQwZ29sdW5NTHhralNYb0psMjBNcEFlTFc1cldVc3k3WVYxSW9TSU9TM1VVNFNXN3dOMkNlQkpSREFMTm9ZNjNyUWVIaEsxUU5XcW5QNzFrcmFVLTFRMHhhN0JJTDZ5UERWczlCazFoU1p0X1o2Z0FRZXB4VVExdUg4NXZqTHBMOEpFc0R3VThwc254WlRjdENDcGp3aW9pbVhzd29tTWdQTF9OdXBiejRrMFlROHF5c2dGWDFBRA?oc=5",
+   "date": "Sun, 20 Dec 2026 19:10:54 GMT",
+   "vu_le": "2026-12-20T19:40:39.591105+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "XPeng (XPEV) Jumped, What Is Behind The Latest Attention? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZkg2RWlSblZ6OC1qMnh2Tk50X3F0TTFUeVVqOGRIaGVtdl8tUUFuS0hZM3ZvSWNHU2VzWkFxaDlNUkQ2elotenhobEN4RVNudmVMa0ZQMDlUVnRCeTg4bTN1YWJtU29XZFRvMmdodW9uX0w2TDlSX0xvMkFpSXVQbmwxUkgxTmFEYVFDeXg1X3JTdmJtcFphQjNGWlRJQm5Md3RtQmJQeEs1dXNXeWtybFZjTmlHVXMtYmfSAb8BQVVfeXFMTXdHei1od1o4V2htczU5X052VzhsVHdXVHRPb0hKNHBzVHN1eEh0Y2Nsd0FCZ2RaX2JqbnJ5NG5ocW40XzZTbjJsWThySXBra1ZIQ0JNWWVUUWlwZXZpTV9OQ2RZMHVjRmVjUTZISHhlZDN2R3d3elFjbHVpUG9HQXZxS01uM29yaklqcndSV2ljckU0dFVWX0hZSzlWS3d0bnd3NFJyTFhaX0NfaWR5N2ZVWFZwUG9zcVk1eDNLOWc?oc=5",
+   "date": "Sun, 20 Dec 2026 19:10:38 GMT",
+   "vu_le": "2026-12-20T19:40:39.591105+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "CSP Inc Q4 Results: Sales rise 2.32% YoY to $14.800 million - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT25wS1pRcGYzQ3c5bnBLLUZCWFdsN3NOOVEtajNLeFlEX3ZRdnRLQ3FyNkhKMlZZZmhzTHJnWTNWaWNXMVA1VTJlV2t0amtFX0FpSlhpNk5xVjNGR1BTVjZPUUFoTjlFLTlDNWdieU44UDlVVXJiMms1dEllWFpzN29Ob3pGbVN5ZUE0eXFfN09mQk9obmhwb3V5a2FLMzNBT0pLYWUwc2JFdU0yTFdz?oc=5",
+   "date": "Sun, 20 Dec 2026 18:17:39 GMT",
+   "vu_le": "2026-12-20T19:40:39.591105+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "I Looked at the Top Holdings of 4 Popular ETFs. These Consumer Stocks Kept Showing Up. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQmNBdnhEdk1XSlFlRlAzVTRNMlZ4MlVCX0pNdnkxUkRzLUdrZHctUmljUkt0TWl5X2NhVHZWaEoxUFZiRVd6MUJVSEZmRWROeF9ZMDJNVEx3YUNJTHBQb3lzR3A1UjVvTTlwcXlLdzlLanRUR3MzUGZfaWlCM3RwNmJVbzRZYnRweTlDVW0wQjZZTTVoYzN3bkhB?oc=5",
+   "date": "Sun, 20 Dec 2026 19:20:02 GMT",
+   "vu_le": "2026-12-20T19:40:39.591105+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "The Week Ahead: U.S. Inflation, Anthropic’s Nasdaq-100 Debut And Santa Claus Rally In Focus - TalkMarkets - Howl.link",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa0VHR3piV1RVbGc2MzYtZFloQ2NvMlZNb0g1dHBPcEhzd293NVpLUG9GenlsZl9HVDFkUWFlZGd4amZLM1Y3UE9LVnNlLUZyM05QZkNTZ2FNYVFaY0NQdm9UVElBWUlIVFRzb1VWUy1JSjRpeUJqbGRCaTBsZzllVEJGNUM1bjRReDBHRlQxT3VzZXg2ZllORmxmWVRTNWZKQk9QVFlwb1R4a3B6NEE?oc=5",
    "date": "Sun, 20 Dec 2026 06:03:08 GMT",
    "vu_le": "2026-12-20T06:20:38.608932+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Week Ahead: Santa’s Rally Meets the Fed’s Inflation Grinch - The Dark Side Of The Boom",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUXJBd0JFbllpVXZQZm9CMko1dF9RdXItY0tJTF92XzdwTWRlcl9HV19lOWFxRTk3MExNcWxHMnQwdTZlaE45bG0xZ2xONnJJcGEwUkxGYUJONUNQeXlnUllBNVA5NDBDNndGZGxjX204c0tuTHFVaWw4STQ4UDBwT3UtV0ozZw?oc=5",
-   "date": "Sun, 20 Dec 2026 05:00:43 GMT",
-   "vu_le": "2026-12-20T06:10:46.691739+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "BCE: un nouveau resserrement monétaire sous conditions - Paperjam News",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWmhfb3dGVm55Y05uTkFOdF9lTzMxd3ZKQUhQOE1HOWJIYkQ2bkJ1d3VxMUpXOWJlUktQWjNwNzBMSGhPTFcwYVpORWpWYWJXVXFOMHZjblo3c2pOVWRRMXBiUDdmUkMtLWJqTXFuckZnZ3lwYmE5WUVWNkJCQXZrOW9sc3k1NU9W?oc=5",
-   "date": "Sun, 20 Dec 2026 06:00:32 GMT",
-   "vu_le": "2026-12-20T06:10:46.691739+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les politiques monétaires mondiales divergent à l'approche de 2027. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY0hHMnZRczdhNEVMUGlNVVJpRFBhaExJS1o2UmNzcm9zMElBVXNrZnRnY2R2QkZ2V0V5QkxlWDR5MXNUUWdWclVKQy1oeXhxZllab04tYTBManFxUTZwNXRyVFY3Yi1KbXV6dklIekR2cGhlQWJPc0s1aVZBT2JhWnlqMHBFcm85YWc?oc=5",
-   "date": "Sun, 20 Dec 2026 01:23:07 GMT",
-   "vu_le": "2026-12-20T06:10:46.691739+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the U.S. economy - Japan Today",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSEttQVRjZ1dhQVZqYXFxbVV6c2xRNXI4UWs3X2syamI0dGpadXh1dnNwZHdnckVQOEYwMXlqMGpycmNzTHhwWHlDeE51Yko3YndWVUZ4Zkxja0FzeFNxMmpfOHRDaWVRM0VqUDJXTEFXNGw1Q3VPUWpuVDNVLXlOZ3RtblFJR2MyeHBmYm1ZV1RkNlZMb2tNWDhTbV8zT0JUSGp5WEdpdXVpRGR5bWZOTmo5YS1nV1ZNNUFvMkxQckJoT1Mya0E?oc=5",
-   "date": "Sat, 19 Dec 2026 20:25:00 GMT",
-   "vu_le": "2026-12-20T06:10:46.691739+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "J.P. Morgan Exchange-Traded Fund Trust - JPMorgan ActiveBuilders Emerging Markets Equity ETF Stock Price - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qRUxXYzBsZFFZTXNiYWtKZ3ZzQUsyWUtRNnhwVEFtQXpIQXlFR296dm5EQTBjUkh0M1VKdjBvN2I3S01rTDdmdnJ6SXBaS05s?oc=5",
-   "date": "Sun, 20 Dec 2026 03:47:18 GMT",
-   "vu_le": "2026-12-20T06:10:46.691739+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 20, 2026 at 2am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTW9IWW41ZU9MMUJmMk42aWNoc2JoR3duSmpITTlQNVVRalRnSERYbjFoZEE1M1pfMnIyYzdSNnFXUnhkWmJacldQNUI3Nm1jN25qdHZFeHUwYXJ5UEh2UWo4MkcyOVNzUEpTa081ZUx4ZVFhanJXRGZMcElqbFJUZE1aMmpIS3E4eUYwRDdJdTN6VXI0ZDFOdXZNcEpEbzlFVHA3UHVXSmUzNzZaUWRZ?oc=5",
-   "date": "Sun, 20 Dec 2026 06:03:09 GMT",
-   "vu_le": "2026-12-20T06:10:46.691739+00:00"
   }
  ],
  "erreurs": []
