@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T15:40:39.153190+00:00",
+ "mis_a_jour": "2026-12-20T15:50:48.576069+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43508.26,
+   "prix": 43507.55,
    "devise": "EUR",
    "jour_pct": -1.41,
    "mois_pct": -22.98,
-   "volume": 94.23051716,
+   "volume": 94.52793121,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Amazon and Google Now Own About $575 Billion of Anthropic Stock - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0RrUWsybGpiYzFyLTcyUXdBX1NBVG9iR0g1RkNHYkpYZmpfOEFGMy14UDZ6YlFiQTlLRWJBQWJKeTZjaU9CR1Yzenc2S0I3NmxDU19tNVdydXR4c2xtMzdwSmJ5am5RMTRuN1lKZDFQMnpaNjgtakJUY216UWRQQ3BQcU5MNGpXSjZURVloU1pSR2VOaEtINWdTRW9EUXl4Wm1jTWtnNDdVZw?oc=5",
+   "date": "Sun, 20 Dec 2026 15:38:00 GMT",
+   "vu_le": "2026-12-20T15:50:48.576069+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese assets becoming a must-have for global investors, says HKEX CEO - Xinhua",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rU2xNR0RUZ05ENWczWDBLQ3ZlVlZIN2RQQ1NtQkl3dWduZ1RsNDlpUzJPSGYwTzEyQUxQNU5QUnFGM3F2ZDgtSjVwdlFuanN4TGgtV1czWFB3LVpraFFfb1FMSGhEYm9wc3NfcTQ0WWxsY0paRl9HTzNEbjk?oc=5",
+   "date": "Sun, 20 Dec 2026 14:51:30 GMT",
+   "vu_le": "2026-12-20T15:50:48.576069+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Pepe Is Closing In on Shiba Inu. Could SHIB Lose Its No. 2 Meme Coin Spot? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVHV0SUp0Y3c0Z1JpV1I5X2VPNHE5bUphUDJUS2JEc01kb1R1SjRMbmlrWkJnNzRYZzdoa1hDcXdfcC1Pek9VaFpOMUlzVXY1UTBRSktqT3NoN01vVFZHRE9PX0RUbFhaZ0hGcnNqb2o3NXV1TlZnY0VHNXF4RFF1dG5uU2hFX3BFcHdhdDg3QnhuRXp0NG5jczljcjJYcTNxdTJNV3FNVmdDRHJfSG00N3VFQV9pM3JGOWd6YzBOaHBhd1JwTzVMTU9n?oc=5",
+   "date": "Sun, 20 Dec 2026 15:41:00 GMT",
+   "vu_le": "2026-12-20T15:50:48.576069+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday - 24/7 Wall St.",
@@ -6545,28 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWUlKTUdjdVNuY0JDcjhyVjB2U3JqZm1CekN3NlJJcXNmcHFBZFF5OXExWTJKZS1ybklPZWlheEdkbjEyR1dqd0NEelA2dXZBODZ1bnRESkdhLWhIclRYQU9HR09YbmRZRjcyWVdMajdrZVd4M1V4SVhtY0E4ZUlyNmgtalZDb0lFM2hPZWI4TnYzWlZ4ZFcxVA?oc=5",
    "date": "Sun, 20 Dec 2026 00:30:00 GMT",
    "vu_le": "2026-12-20T02:00:40.209088+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUhNUWJGcmZJVjRrZm1ZaFZPN3MwNUNabU8wX3c2OExyQjVuMEQtdE0zLTU5VF9qT0FCMnE3eWRIUlBiUUprTUZ5QXE2R0JScExmV3ctRnQ2OEdtWnhMdkwyVERlQUJlY0ZjUXpnSlFFYWpsNDZoZUozbmdVYi1MNklBNGY4QloyRkI1dFVCZWdzamo1NjRNZGVqUjlkSlEwcGFvd1ZzNGJQZ2NqcnNydkZsQkhJNnZCZi1xZnRpR0RmeWZPSDZ5TTBtUEJRVDg?oc=5",
-   "date": "Sun, 20 Dec 2026 01:49:22 GMT",
-   "vu_le": "2026-12-20T01:50:40.403224+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Ciclade : comment retrouver de l'argent oublié - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRDNmUkF0eWNpakZmdUp6MmlDbERfMlFEelpFRjVYQWdiSDllWG1FeEZUNGhEVDhuN2w4b3VCU0tnV2k4ODdxVzBtcFVQeFZaalpwdkREU18zQXQ0LWpIbzREcDJDeWUxd0NLbmt2MDd2a25kdXhFOUk0ZkhLdmtMT2xBRzgzXzF3YTZYS0NQVUZ6eFJrTXVWbnBZWFVuTmNDSlc2TjJSSlo0RTZWUlprd2JtV3ZYQURUM2JwZm1hOVg1d1ZKb2JyZ3lxbGhHeEx1LU44SEJ5RzA3UQ?oc=5",
-   "date": "Sat, 19 Dec 2026 10:01:00 GMT",
-   "vu_le": "2026-12-20T01:50:40.403224+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Datacenters : le coup d’arrêt de Barcelone - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHFlSFhQYi1hUmhlc2s0NDZ3ZWhxNDlHbzN3T1pCZ2FyMFZ0VFZMMjFWbllzckpxeUFaa0prTTlqMFBYZzRUWHBIRDg4c1lxRGhqVkxYcW1LY0doMDljTWZaYzkxV0VCYWFyN2RfNEtVZU9zWmZyc3luS2VTcXdDZmZFWmdFcFc5a3Y3TktfRGV6ZHFJeUdLaw?oc=5",
-   "date": "Sat, 19 Dec 2026 10:00:00 GMT",
-   "vu_le": "2026-12-20T01:50:40.403224+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }
