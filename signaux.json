@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T09:20:39.503626+00:00",
+ "mis_a_jour": "2026-12-20T09:30:40.872005+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43546.6,
+   "prix": 43597.51,
    "devise": "EUR",
-   "jour_pct": -1.32,
-   "mois_pct": -22.92,
-   "volume": 35.6428804,
+   "jour_pct": -1.21,
+   "mois_pct": -22.83,
+   "volume": 36.3938581,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3497,14 +3497,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3525,14 +3525,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's seven co-founders now hold about $37 billion each on paper - MLQ.ai",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORV8taHE4Q3dHLTRCU2d2S1BlcW5QRWhRMWhDczV2YWRaTF9kUmJaU2o4c2tEdGxGX3Y5MWpRUTQyQjBZWW9ZRkhkdl9lbWJWR2Zmb1huZXdEREpHQVp0ZVRmWmpUTmNkNXFvUzVmd0gyYzExQi1GUThTYVpZeFl3Q3NxMWlfMlJVWUk0SXFTOHZFWUE?oc=5",
+   "date": "Sat, 19 Dec 2026 19:23:46 GMT",
+   "vu_le": "2026-12-20T09:30:40.872005+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Is the Stock Market Open on Christmas Eve 2026? NYSE and Nasdaq Holiday Hours - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd29aTUN6MGw4aGJWUzlrRFV3NzFBRE1SZ0V0ZDFTZkZVVDZpSHFSZUhhQmhaMHBxVmhCdE81WWN6RkJsTjgwaWNodEoyem1pNTlfSk8wZHAzb282ZDR6T21fc2NNSTBIR204N0daTGlIZ1hqdGc5NHhjZ0wzVWsyMzBrTTl1S1ZHbnFicUdsa2N2QnNLRUxaTjlXMHhmWnA3dlRQcEZ2UUlJUVdFbWxUM0JMQlc?oc=5",
+   "date": "Sun, 20 Dec 2026 02:58:30 GMT",
+   "vu_le": "2026-12-20T09:30:40.872005+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Hochtief dépasse les attentes, Jefferies pointe des objectifs timides - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNSFpFRjV1QVlLOHhoYjhGNE1iLTZWUU0xWHpQaGNNWjNPYkk3RndHZGs3U3JxdHA0eHcwOFR4TkZUclpRdHlxdlUzZ0o4VEJCWjBQRDVpczZhQUlDeGhPaXFmMWxCNE1neUdGc2Y4SjJfc0FBT08wQUoxZ01CT0pFVGlPNEM4NkRKWXcxazFlX2xnX2FNSE1oeTVFMEc4ZVhYV1BVN0ZVb0duT3lTUzhqWk10TVVDMVBiQzBPd1hpMDJoeGM4RTJmMTJQNEIybldtUWRIbnVzTkxEdmRGalVhQlIxaDFYNFJHM2VqVXdHcXliaFh1TDdwbkxWRnlDV0J3aGVIbkFsNGlVZVZPQklSMWJUQ0lUeG5tMFZBUU45dWdfcThKOUtwYU8wQUhfSGhHdWlwNXA3TktvVWNycktKV25OODc0RWE1bkE?oc=5",
+   "date": "Sun, 20 Dec 2026 01:02:00 GMT",
+   "vu_le": "2026-12-20T09:30:40.872005+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Investing.com Australia",
@@ -6545,28 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWHAxTjNlblRvRGNjTW55eDBHXzR0NEtsdDdUeGFKWVR0Z0xSb0g4aDF6bVVsVlNYN1NYWGx4QjRYbE9PcWozZ25YQUxvamhvVjVySklWVHBHQnBhaV9nOS1uWWVSUmZFaUJ3WXZQTWhPU2E0dFdjTnlybEpjVHZvQ2M0RUZNY2F5ZG12Z2VDaHJWcHA4Mk1VRks0YVVrdw?oc=5",
    "date": "Sat, 19 Dec 2026 05:36:54 GMT",
    "vu_le": "2026-12-19T20:50:39.262321+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Wall Street Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONVZ0U1pJMjhmNWdTY0xDVzRsSU5SQUpMTGNyMVZMVXZBUlRMbGhobWlCbTVLYS1YUDJqWEhOVXF3MW9UM3lNZjE3bkpoVC1XTWVMZFZXaGRiZTJSbGt6b1g3V29QUXFwSUdUUHBWRkRxS2o4RFlidXJWRVFzRkFXdkQtYzE4VkU1dnl6N29GM2dXT3R3eHlIcjZIY2dycmVNUEs5WW9fc3JkWEplZTk3QkEtTFFmN2tBb0NiZGNUZi14WmNOZmxHYlYzYlZkRjJIQ3I5Tm5JNnVDQi1rSkJaVEk0cnlsX3hGLXFBRnRja2JHTjdvbnFGOGFNNlNOZENnekFOUXdmS3FIZjNLTmfSAZMCQVVfeXFMT0ZwWTFGVUI5Z2FlZU9ab3R2QmxSM2kzb0lJQzFsQVVoeWV1LTFwY0RPU1NLRGNmN2NCdTdlNjE0UE4weURGNWVtVThaUEdRNnVmaUVLTV9IY0Q1NWMxQzZleVpFLXVSOUU0UWNKNHVwNW05MmxPMU9ReFF2R1hkQ1M5MmRDT3dHV3FGX0F3MGpmcG1pLW82NDNfaWE0VFNETUFrYjB0TmVJR3BMcG5jMldRbWR4NG82SWVGaW1oWHlOSnVtRGlCd25xb19iSnBoQ20zWVVtWGV1M1M1dFd0RGctYVVDUkplNm45LXVJeE1xTVF0ZUJEcXpIeUxFamR3LXV1ckJDWkZWMXhQcjVOVlhmX0k?oc=5",
-   "date": "Sat, 19 Dec 2026 03:42:49 GMT",
-   "vu_le": "2026-12-19T20:50:39.262321+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Sanofi, une source d'inspiration pour Novo Nordisk ? - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNVU05SnRmV3RFbF9ycXZnS1VVRHFfSjV3TkxVZ3JXVV9BcUpDeE9fMmxURTVsejRiRnJhYVRIT1E1QUk1UnZkRXdia3o1R1dHZ01OZ2NjSlN5clhvY2hGNkU4djRMQUswWE40MHlEdG1mWERaNzNLdGp3bW03MkNhNDlmbkpBVmI5NjRYQ3hBcnc0SF9yRFNvbjRQNElzYXVOZ3JaV09TWlM4ZFZ6WktBcU93dUFoVk9IdHo0Tl9iLXlQMXdpODNQYVljNVZGUVlFem5qd0p6cVpoODRLYk05R1h2QjhuYXJfSndjbHoydU4xdGpxbjRUYU5PZVFZTHR3NDg0MEt6NzJyMk1MS3VFdG9qMGtUUjV1VWFyc3RaRWFlWVBackVmdXREMWlWZ0ZZ?oc=5",
-   "date": "Sat, 19 Dec 2026 14:19:00 GMT",
-   "vu_le": "2026-12-19T20:40:56.441879+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Moody's abaisse à négative la perspective d'Alstom - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNTUZxU0oxeDBLVHFFU0NqZ05semloelE5elZyV21VQlRxeTJFYWM4Vkl0eUY2eVRNRHVKejRuYmNxREZUREE0VWJoUlBqRWtLUUhrbFNyUmJYNHpZMkRGUGxfQnBGTXl4TTN3YlNJTlpackt0QWh3QUszQklUQ0liUmE4anBSTEdXdkVlcFJiMEY3SHpoU3ZMdEJjVnAzdnJrcV82Wm5DRnE1ckpXSVFVOFkwbzZISFR3WnVHM21rUDFTU1lBOGZEa3JNcmpMSDJ6Q1RsNXpvcVFxRG5ac21RcFJ0bnVXNzNPeGJsMWE2UmJtUm1qM2RDaTdKZU1MeHpvaW5iVXpZLVFxZnZXNGtBdTgtQXJLLTB3SHNyWU9qY1F0NFE1VXBRNFNBcUlDRTdnS0E?oc=5",
-   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
-   "vu_le": "2026-12-19T20:40:56.441879+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+ ]
 }
