@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T01:30:38.797585+00:00",
+ "mis_a_jour": "2026-12-20T01:40:38.233419+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43992.16,
+   "prix": 44100.55,
    "devise": "EUR",
-   "jour_pct": -0.32,
-   "mois_pct": -22.13,
-   "volume": 2.40221779,
+   "jour_pct": -0.07,
+   "mois_pct": -21.93,
+   "volume": 2.73625759,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,20 +3535,6 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "rANT Price | Anthropic Tokenized Stock (Reality) Live Chart - Bitget",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04OXVhVHljcFB1Q0Q1V240ZGE5V1cxaEVPdU0zM0c2SEdfMUlWMm5ad3dOaTExYlRNdlpPNTRIUnQzQ0xsM3MzQnRZcUxyUjY4MHpwRklJM1dlc29fd3FqaUVTaXJRa3BVMjNCTmlNVQ?oc=5",
+   "date": "Sat, 19 Dec 2026 16:47:23 GMT",
+   "vu_le": "2026-12-20T01:40:38.233419+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "HERMES INTL Cours Action RMS, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IUk5rZ0h4RXBVdzUxNU9kME9md3hMa1MtV3lJbXVpOXlBazZnRWxRY2wxck10cjhEWUMxMnl1VloxYlpjbklCcUZhWlA3RVA1eEE?oc=5",
+   "date": "Sun, 20 Dec 2026 00:28:25 GMT",
+   "vu_le": "2026-12-20T01:40:38.233419+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Feu vert de la FDA pour le Glemway de Novo, les analystes partagés - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQdk03R0l1aUpwVlBubHczQlpTUUI0YnZWTHFSdjF4N3NjeGpWZmZKRW5GQ2RKbVNDVHBNc21EN2wxcVRjbTFjZi05MDAxVTBQWGdLSUxBZEsyUzdid3lpdjhONXRyNXFDVHR2S1hadkdOdlpmQmJkQkdRVTQ1Mkw0QjJoWlJmMmdydG5aOHZaNXV3LVRDMGR1a0xuVWtzODhvUkNjbnFfLWVTZXpOOU9HRkZkUDFET25uT2l5VGZRcWpzZjM1TEkxX0YwbHFtOGNyci04bWN4bEVYT2FJZ1lMOWpSWTdOS0NiTm9aZDZtWkVTdEhXeGtjWFlxVC1VWWFwRnNISWhkRUdJM1lmQ1g2aWxtaUstQXJISGtIRHJPWWJKQV9FajFWRmMzX1M?oc=5",
+   "date": "Sat, 19 Dec 2026 22:36:00 GMT",
+   "vu_le": "2026-12-20T01:40:38.233419+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Immobilier en Île-de-France : combien coûte un logement près d’un bon collège ? - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVWI4TGFCRHhzSGRwSGRlQzVsd196XzNOMVVoZ3Bsbm5ocERfT1Zld3l1QUFqazRfaXRjS1I1N3NGY1hnbGtXVEd3VTlvdnlCVHk3V2h5VGpCZWNvNFJPMzltZnVtSzFzMVQwZk1KbDZ2bUgyM3BFUnVDLVZZd2hJNXh5eW9PVlZJSC1pV3ZWVDdfMjFETEYzckRFQVAxYzJuT0VBSGxpSTdGTDNJM2JkWm84a3kzWW11N1ZSNENIWFd2QkpoWENpRExGaXRfTjlNLUlraDR0WDJpTXo5MVhQZzdHYU0?oc=5",
+   "date": "Sat, 19 Dec 2026 08:15:00 GMT",
+   "vu_le": "2026-12-20T01:40:38.233419+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Wall Street’s value trade faces shakeup in best year since 2000 - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUjVQdm5CNFBOUGliVkthNU50UHgtNlVyc0RFWVdiLXlCQy02aGlyZy1xWUhUbFZOSkhJdHphcTcyazQtdkhMS1lWRjJyZUVRY0l5WW9PTUlZTkZIekRsX3RuVXhBdlFUZmNCWEpLNVQxQzJ3eEJUUzFiX3NtcXp6X2hWVUd1Zm9KWDdrTzhvMEdwbDFoMEl4dlFmTGE3VUJxTnFzWWpzTkVxTjFCMjdQSURUUGc2VTFFeDA5OTA0RkU1MktsQkZEdExfUThIMG1aQkxWMFhR0gHbAUFVX3lxTE4xX29TOTJZd2tEMGF5Ynk0cG5CT1RyanR2M2dSd0t0WUx2R0V4bUN4dUxoOHJya3V1NGVSMENqdnVJOXFvS3FncktCUUN5TjU2c2planV0a0Q4VFlCR0V2T05sQnhySVRjaTJvQ1M0Ynk4WjhVY2NlcHRCUGx4NmRaYjFISS02N3ZSaUJPaW9hcWpBRy15Y1B2WmF6dmQ5U0R5ckVzSWQydl9leWtxaTRYcDBDSDB1WUxUTGVDTkxWcjlKcFdIWGJ3cmV3UzBBTzRfQ0R4eFZGRjNjNA?oc=5",
+   "date": "Sat, 19 Dec 2026 09:00:05 GMT",
+   "vu_le": "2026-12-20T01:40:38.233419+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic franchit la barre des 2000 milliards de dollars de capitalisation - 20 Minutes",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNenRrVVpscjRBVjVzWlc2LU8xeGl4NHFCLVhzX2NBSlVSTlVnY2l6RjBHdWs2cXdtS25wNHVwRnJPdi1qbGhGUFlfM2V3MGRsTmtLb3lYWDJEcTdIVkw5bTlLa1drcy1wSHpBaE1wNE9KUlJ5NkdRUHZCSVNJcVhvV2V2b214Y0xDdkFPaXJDSEpQNndseHQxbng1Vl9hVDNmNWhoODNHOTROdnFjT0Zjdm1sWVNsbGt3T3RQc21tZmhXQlpJQWN5TDl4TGdmU1YxNC1hUHZVWG5PRTRQakFLZ040R2U?oc=5",
    "date": "Fri, 18 Dec 2026 20:09:48 GMT",
    "vu_le": "2026-12-19T14:00:38.644334+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Dubai Islamic Bank shareholders approve proposed acquisition of Emirates Islamic Bank - Gulf News",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaXRXQ2lKdG9NZktTeTMyalpKNnQ1QVVUTDdVZGZodEJHSzkwMU1QUmwya29LLURmc2tSM3NUSFBWY2RNOWZSeVJlM3pYSERlXzJsU0NQY2ZvSkJSMU5MNEMyZGJ0UTFSTlRjT3NuUkRLMlF5Y01HdDJ6eDB4RjZJRzMydU1vVVFFd3VnelVlbmplVnpVc0llQjFibkFDeEVYMUl2c0ZTT0QyTE9OXzUybndDbHlndmpYVDJFTmVGMzhWME9fYlFWbDNxdVVWRUIz0gHjAUFVX3lxTFBkaXhjNG5zbHVjdERSdFRLWEx6NFVwQjUwTFFNcFNkMVFqMm9jbjRTOXBuOUpyUUNwMlRhRVlKaEpmMGNQdHk1UXhhU2RFb3N4ZXlnZE5FTDdMU2ZwUnNsZHRRMzY0UzVQWFdRUGRESEVIQ3VscjljTW5vSHVkNmZRTFp1RnRpZmNhRm40aElsZDZfT2VRYlF5ZFNnTFZQTmxNU3N6T2hQdTd0WTliTl9LYk1FV0pUZUhXNHlRbjk5c3pyeWZSc0UzOG13R2Y2ZDZDc0lmUnNiM1hudmpDb2gzdUJj?oc=5",
-   "date": "Sat, 19 Dec 2026 13:34:27 GMT",
-   "vu_le": "2026-12-19T14:00:38.644334+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Jim Cramer says SpaceX shareholders dodged bullet in Tesla merger end - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTHJOVDRQbFFzVjVmR2VWMkZ2OVdMUzVCMm5WUmlGcUN3c2t5a1QyQ3RVNEs5OWZibXZHVzlSVWFiVzhoSnFKMHlfWVpZTDRBNWl1OFFma08wNXAtVFBVRjluN1JIT1NQLUdmQmFaVGFCTXdUQnBCYmc0emRxWXFSSXp3bDZIX2RCdXVOMjdDR2NiNWk4bzJXVTJ4YTc5S3ZLVG8yQ0twTEt5OHZKS0h6ZEd6dGZSeVN1ckJF?oc=5",
-   "date": "Sat, 19 Dec 2026 01:05:45 GMT",
-   "vu_le": "2026-12-19T14:00:38.644334+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Opinion: “CapEx Comes In Right Now” From a $1.4 Trillion Forecast, per Dan Nathan. Micron Owners Should Hope He’s Wrong - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTThUZlgwczlHZldaMk5nTXBjX2hpa3dJTGhYSUJhZlFPMTUxbmVGLWdpeGlNWmptc2JyaVdEbnhmTkFFbUdZYWF0dEVJRnZZZExlcEZEZlF2bUxoUGVuaTFWa0t4akI5RmVhS0EwbnhPS09MQ0NqVi03ekgwTHFtX2RCbU8ybUI0VnNxUFgwbVdzZ3N2OFhVeE5MeGVTZEUtRmVtV1FuUW5IYVRKYkFJb3p0Sm1TLU9PcjZGdTFiRXJ0UUpnM0lQckx1S2xQOGVuUU96SXJ3VEs?oc=5",
-   "date": "Fri, 18 Dec 2026 15:02:01 GMT",
-   "vu_le": "2026-12-19T14:00:38.644334+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Why Ethereum price is rebounding despite extreme fear in the crypto market - Cryptonews.net",
-   "lien": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OWXR5QTVVT2w1bk5PblgwcGQwNHpuYkR4REV4ajBFRzI0RXJ4MFpyOGk1dzhMVG9RUnJ2N2p3V3I2WWZfUWI4bDZMbXFHdVl2Vm9QWjkzemNPZw?oc=5",
-   "date": "Sat, 19 Dec 2026 12:43:25 GMT",
-   "vu_le": "2026-12-19T14:00:38.644334+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock: Why Nasdaq 100 Boost Could Fade As More Shares Unlock - Investor's Business Daily",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT3dEWE5YVk9paTRDUmJkRXhuU19jcVM2X2U3a0FtRzY2MVZwbDZrVk1jbjJhMlRwNGNVMDBOMGpMdkJGNW5rbWZZMjJWOEJwUEVBTGNLOWRRUTlaU011dWg1NmxsbWtjbG9lNW15TU9RMmJSVm9OSTBZc0Z3UUlSYkw4TW9pVmxiM2pPN1Nn?oc=5",
-   "date": "Sat, 19 Dec 2026 13:39:00 GMT",
-   "vu_le": "2026-12-19T13:50:40.101544+00:00"
   }
  ],
  "erreurs": []
