@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T23:40:39.573619+00:00",
+ "mis_a_jour": "2026-12-20T23:50:40.713550+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3668,
+   "prix": 3672.48,
    "devise": "USD",
-   "jour_pct": 0.28,
-   "mois_pct": 1.17,
+   "jour_pct": 0.41,
+   "mois_pct": 1.3,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 90.57,
+   "prix": 90.6,
    "devise": "USD",
-   "jour_pct": -0.02,
-   "mois_pct": -1.96,
+   "jour_pct": 0.01,
+   "mois_pct": -1.93,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06758,
+   "prix": 1.06802,
    "devise": "USD",
-   "jour_pct": 0.1,
-   "mois_pct": -2.65,
-   "volume": 2836,
-   "volume_relatif": 0.01,
+   "jour_pct": 0.14,
+   "mois_pct": -2.61,
+   "volume": 3436,
+   "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43322.72,
+   "prix": 43395.75,
    "devise": "EUR",
-   "jour_pct": -1.83,
-   "mois_pct": -23.31,
-   "volume": 139.91128902,
-   "volume_relatif": 0.67,
+   "jour_pct": -1.67,
+   "mois_pct": -23.18,
+   "volume": 161.29271567,
+   "volume_relatif": 0.77,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le Spigol, colorant de paella né à Alger, veut rester une icône culinaire - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVEVnX1lHN0x2dTZ2U3RrODB5aFBqcEJ1ZTdDbTNiOTVQdWVQci1ZYWZrRFd2TjRUdWE0YzdaUy1ULXpFWlc3clJWMGY2UnRCZjFweE51VFNlM2Y3cTNQbTFadTY2WkFBbTgyZHdXM0dmR2R6cEFlQm5faVBuVVRMZGg4NnRjVXUzbVNWMHBucU44cFNjME1qTUR1QmV1aTZlMjZoZlU3VTM3UmNzaDNadTZUS0tKVnlLaVRQUGMwVGRUbnF6ZUZTOU0yM1JkazFoaFlVOHBDY2VQalc4a2luM3lyU1NLejNsazItLXBCY3VKWkFQTWM2V2VQOFY3bnc?oc=5",
+   "date": "Sun, 20 Dec 2026 10:56:00 GMT",
+   "vu_le": "2026-12-20T23:50:40.713550+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic limitera Claude pour le préentraînement d'IA - Brief IA",
@@ -6558,13 +6565,6 @@
    "titre": "Contemporary Amperex Technology Co., Limited (300750.SZ) stock price, news, quote and history - Yahoo Finance Australia",
    "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOOHFoSU1sdUlhNlJXNGc3aVhIbjVlbk9nc0pCSlUydE9VNHY0dzFvaU9oaV9YSW1UM1pycUNHS1JEOGJPbDU3U3Nld2FBYzZTQlJIQUtVbW8?oc=5",
    "date": "Sat, 19 Dec 2026 19:40:06 GMT",
-   "vu_le": "2026-12-20T10:40:40.053564+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal By Investing.com - Investing.com Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQXJ6YlVGZ29nQU5wMHJNaW1CdW5lNUtkUGI2d2JGMjRRckoxVU5YSG11M0QtQ2VnbFFodU56LW1abGZlQnZQTUpsQVZsUXU3cnFnel9XZGxZQzA0NkxjbkhSTHAzUy1fSzhRQTZ6dUdIcmdWa2dONi1kOVlhdzNLUHBRekR3ai1DT2ZqUjZBNFRydWpxQTVVNzl3Sk53NnZYZXBVdGN3MDZjSjk1Rm5WOGJSU1BSNFdnSU1NMENKWG0?oc=5",
-   "date": "Sun, 20 Dec 2026 10:36:04 GMT",
    "vu_le": "2026-12-20T10:40:40.053564+00:00"
   }
  ],
