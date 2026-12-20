@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T20:20:49.962553+00:00",
+ "mis_a_jour": "2026-12-20T20:30:41.083561+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43947.87,
+   "prix": 43888.88,
    "devise": "EUR",
-   "jour_pct": -0.42,
-   "mois_pct": -22.21,
-   "volume": 109.84312043,
+   "jour_pct": -0.55,
+   "mois_pct": -22.31,
+   "volume": 109.90772671,
    "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Pays émergents",
+   "titre": "Trade deals to boost manufacturing, protect farmers, UPA’s Asean pact hurt MSMEs: Goyal - The Times of India",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOQnlJVXNRSzBIcDRhRHRHQlFtMHlBQkRtOEdjZnlBcTBScFFnMWJpc1hLdHIybllCdlNRcWR3blhCYnVEZG5iWE1RbnN3U3RtVkRhRmVnYVRsNjUxQjk1RmhraHdzSVkzc0RxdE1aSldZOXg0ZzFCY0plYmxWcHl5bkNTdzVMX21VZDdJSkd6VU9yVUpkdElrY2g2dmZfdk81Q05VbEs0WXo4MjROazdocXVyQWdXVG1Lc0V4YndvUVV3ZlB6a1N4NkxCdW5vaGZORWpWaHBaczhUZTZOY18xVkdURTBkQ3JNMlZ0cHdJcWl2WHAwVkctMzk1Nmg2d9IBgwJBVV95cUxPRUlwY0x5TlhOU1hDdHh2a2dZNnNVS1NocDRqTzRBcVljVVBKc1JOU0NDUXBnQzJMSENkeTRTMkVJQUZLc2dvNnZSNlBJQUxhVzh2dVFkSWpRTzNDTEt1d21Vbmpvam9wQ2FIV2F0TEVmeUwxME96MFB3LUJpWGJyekxDWWVkUklIekFXdUdiMVVQYkcteXlBTWh3S2JjZHNvTFNWaUtjQ2s5a0VYQlJTZjFjLTlGNXExSFE0R291Z2taaF93UG9TeE5jb1VVN0M3aXNaQUdYTXlpUVRIUmlveEdXNnc5QVg2QXotY0s2d1Z6M0ZhLUtzV3NCOHhLWkt0YmN3?oc=5",
+   "date": "Sun, 20 Dec 2026 15:02:00 GMT",
+   "vu_le": "2026-12-20T20:30:41.083561+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "There's nothing Lupin won't do..India best is yet to come: Nilesh Gupta, MD - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxONVlWVHJiZ3d0NXZZR1lFdFNoLWI3VGVsdHRtTHVzQWFYeDhHWTlWd2dSX0MtNFJSY1VQaGlsYzU0NENGNHdTalNRUXF0MGhkRnIyZl9pQ2sybWRIRV95YXpHbnJqdUo5aXJEb0pLMVAzMXo0VnB0LWdxdlYwSldvd0R2ZDRMclI0eU9OMzJWWVZEcDQyaTBTaWZRRlNpM0hDYUE5SV9oN3ppQkR0NW9vSmFlY3BEY1p6Uk9QTTE1aFhUNmpHVmV2RFlveHBRbEtnN19EcGk2X0hFSUZGeHdGM2kxQkRNSlhDc1pncC1IbTRMS1dCVTdDbDQtU0zSAYICQVVfeXFMUFV2SUh0N0VKZzE2MHdfbTc4Nm1jUlpkczEwSEFyajNPd0VRbXloRXIwaE5ieWZTV3Y4eFRkTDJ3Q2NmbElNdE0xSWdCbTg2SWtjMWF4ZXpPZ1Z5eHdKUVRsZl9uengydFRBZ2R6OGZyY2RMdHpvSkpsX3g2YWhTUnkyMTZRclJsMHRyVk9PQ24tb0FrVEVhT1RRRTJYSXNMdEowb3pYazNWTzVLWnhxRF84WlBRS3lMUXRGSk81OUs4RXNVRl83MlVXbEZSSlpKX0haZlhIbHhnWDJhejY0TExIT2hCUEJ6YVBYdHg3QkJKZ2RsUUpDN3JEOWFSazRtS1dB?oc=5",
+   "date": "Sun, 20 Dec 2026 18:51:53 GMT",
+   "vu_le": "2026-12-20T20:30:41.083561+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Small Caps : 3 valeurs en pleine accélération et une OPA à ne pas rater - Bourse Direct",
@@ -6552,24 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHlwSDc0dllIWkZ1N1ZtU2lKdkxvampRa1NCeVFjY19OVnBheGFaLWNqeG5vcmlVcDNWODNrUG1UZGY5NmJsUWhUYWZuSXpHYlJPbGt5cHRya1V0Y0o3YUhfWU9NRk9OWDZmZG1idkRQMmdiQ3NXRDg0Q3oyVW1XU2MyNTZCdThtV093WUxQekZVc1BoVmVCd1ZXXzQ3RlNFOUs4NldFUnBFZ2FSWGQ0LUN6QVdUeWpG?oc=5",
    "date": "Sun, 20 Dec 2026 06:53:12 GMT",
    "vu_le": "2026-12-20T07:10:48.419765+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia Leasing AI Chips: Vera Rubin Rentals Explained - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM3pSY3NjcE1oU25mSWFjSktIb0dmbG5rZXBXV0J6b1Rfd0NlbEhvaDJBQnA5a04xb3BFdEtiajFZV2hidkNxc3dyQ2p3MTl3dURtaGltaWo1b1pBM0J4M08wblZ6SEh3eFMwZU16RF9zbk9wX2RBRUw1azF3TUR3WHhjTWFxam5TRkdSMlloaWlod1gtdGZyb1RkaS10QQ?oc=5",
-   "date": "Sun, 20 Dec 2026 07:03:17 GMT",
-   "vu_le": "2026-12-20T07:10:48.419765+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb29CSEdxT2gwTHhDUmJ2UDFoelJFajZpSWZtUXMyeFlkR0RjLXVhcW43dHNuZUU5bDZoQ0tpNm5QRkFIRS1vTl90SmFqUnJ5WVAzRng5TzR3ZUkyU2hWTy1oMU95UUlBS2R5ajdLaUNYWExhN25LYjlQSENocmczWVU4TzdpT2tpbTVCTkVKT0RLU0pnUlozeTdXTUtwQXZPUl9HZF83bzRBVlNIWHZRQTBOX0h3d2ZYN2JDVXZvOE9kQVdUZmFJZ0ctQThMb0pHSzRQWlMweUNWWU4w0gHiAUFVX3lxTE5rVVVibnJ5WWFrd184VFN2Mk1WVjNfOEdUbnF0LVlNTTF0Q2l1QW1TR19Tb0ZUV0p4aEVkVWQ1OUE1clcyRm1RNE1WalppMjdobDZZdWhMR0VCczJLLU5nMGxTdVM2V0xrWGxtWFF3UWRRRlhmYzJ4cjVDTnpLdldaM0FVSzBLZVBmaUJyYlRaeEs4aDBjOUtTLXJwUi0tOGlRbThqakdZWTRsMnRlblYyMENVckM3Wk4zZ09qWGZJM3gtVzdUR2FMby1QdU0ybWg0eXlvYmQwaEVVVGh3Ykw3dGc?oc=5",
-   "date": "Sun, 20 Dec 2026 07:09:22 GMT",
-   "vu_le": "2026-12-20T07:10:48.419765+00:00"
   }
  ],
- "erreurs": [
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
