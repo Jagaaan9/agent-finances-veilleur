@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T13:00:41.745500+00:00",
+ "mis_a_jour": "2026-12-20T13:10:40.918586+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43627.29,
+   "prix": 44139.39,
    "devise": "EUR",
-   "jour_pct": -1.14,
-   "mois_pct": -22.77,
-   "volume": 49.67640249,
-   "volume_relatif": 0.24,
+   "jour_pct": 0.02,
+   "mois_pct": -21.87,
+   "volume": 54.34086443,
+   "volume_relatif": 0.26,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "[IT Times Weekly] From Chat to Action: AI Agents Take Over Screens, Transit, and Grids - IT타임스",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xSDcybUJJODlZbmNyQk44M0hhdWw1QkhuR01KNFlibnhQMzkyR2lKTS1BbkRsRS12NHdZZDdpOU11LTdNaGk0eFdXdFl6VFI3YWM3ODlOMDVmV193VjVBM283bWNWUVo4?oc=5",
+   "date": "Sun, 20 Dec 2026 05:34:12 GMT",
+   "vu_le": "2026-12-20T13:10:40.918586+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Is Now Raising Car Prices: Stellantis Plans U.S. Hikes in January - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeFFCTVhTMmtUY3dCd3MybHc1ckVXaXJMQUF5Rk5ON2lFSDZ0a19CS09uTVM2YTdRLVI0eVR5Y1JOU0FJQlZQNVluRmlUVFE3NGRyRlF5eUFNUG55b1NHbFZNYTczdWtDWWVtSUdxZTRRX0JDdXRqempSOWppcWZIZk1LUmstOGhVVnZUZXdtM1R0Y2F0dXEweGxRRGtlZEc5eHB3TC1YLUtZVTJCdFEw?oc=5",
+   "date": "Sun, 20 Dec 2026 13:03:00 GMT",
+   "vu_le": "2026-12-20T13:10:40.918586+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "XPeng is reportedly spinning off its Turing AI chip unit for outside funding - ArenaEV - ArenaEV",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPazRZaFZnTHQ5a2Y1ZjZRbHdFc1hOQmY4NHNjZmdXWDFKZmtSVHlQT0x1cmNZVnVSNjByUnJJdnUydlhrajYyVFIwN2xIQVBDYUJzR0NXdERpU2N0MThmMmFsek5Td1oyNFFKYXlWb3lPTG5EWFBicEViamo1dGFvMGtSLVBFOWFfZ0F1NlRPMFZIVWhnaEpwY0NQdXhrcDlISWVJWGJtbkFUbkpfSi1JWNIBsAFBVV95cUxPazRZaFZnTHQ5a2Y1ZjZRbHdFc1hOQmY4NHNjZmdXWDFKZmtSVHlQT0x1cmNZVnVSNjByUnJJdnUydlhrajYyVFIwN2xIQVBDYUJzR0NXdERpU2N0MThmMmFsek5Td1oyNFFKYXlWb3lPTG5EWFBicEViamo1dGFvMGtSLVBFOWFfZ0F1NlRPMFZIVWhnaEpwY0NQdXhrcDlISWVJWGJtbkFUbkpfSi1JWA?oc=5",
+   "date": "Sun, 20 Dec 2026 11:29:02 GMT",
+   "vu_le": "2026-12-20T13:10:40.918586+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Rockwell Automation: Robots Are The Upcoming Demand Boost But Shares Are Slightly High - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVzRpUnZZajJpRXlFMmgxOEd2alA5YnJ2VTJhSS1rWDd4VjBnZ1dYT2ZnOFBIRC0zWV96bF81dzRhUEozOXpuRkxaU1l6Nld2NkZPbnc3REVvZlVXUFpYTXpKelQ0bVRCYXNzelRoQl9UWWNsTUYwbDRwVm5KNnBPcEU2RGZEdzR1UU5uXzBxNTVjVnNqRm1ZZHVDRmNsazhSUmFKS1lSVC1ZUDZaeVk1US1wQlBpSnNqSjUxWnJQaFNGendt?oc=5",
+   "date": "Sun, 20 Dec 2026 06:17:59 GMT",
+   "vu_le": "2026-12-20T13:10:40.918586+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 20, 2026 at 9am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTDgyZjZLbkpqWjNkUzg5R0NmWGFQTzQ1dW1TSTVKel9VQ0RlMXZYR0JPSUlNeVZmMnFmRHZXbE5td3lFUVB0S2ozZElZSHBnTkhKWmU1M0dlQzkxR3NrZFV4azQwYXpGajlJUy1YdGZQV1RwSGV6c21wbnBPbFRWZG05SzMwVjduaExhTGZTOXRaWTMwNlFZT3dPNzd4SG0yNUpiSDNhN1BTRjQwTk9BckJyeDQ?oc=5",
+   "date": "Sun, 20 Dec 2026 13:03:31 GMT",
+   "vu_le": "2026-12-20T13:10:40.918586+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock $155.07: Nasdaq-100 Entry Monday at a Record - FinanceFeeds",
@@ -6531,44 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNNzZwSnR5MmdjM3RtMncyZGg2aXZDeFRWRHE5cld3RU10bmRwUjFMczgydUdJSy0zTV9TeXVJcTFKNC1nS1hSVjBDUGdSUkRZMDUxc2UzNzRIa3hNcWxlWDFDUzdkMzdRSzFxZXVKNmpNS2FMejZMaE5wbjg2OW9xU1FFVjNldkc5LXBvd2lXMHRTVWNzcDlWbkJ2aV9hRmpMcnpnOURKTnkwMDVtODZHQW8ydWFoTXdkSkFLRVB1d185VkVPZFZ3TC15d3dfajlCbGFwVC1pcXg2dFczSTNkdWlUclpKa0pWQlQwNzlIX24wT1FRQmkwQnM2cDRhU012OFNUbkU5R1U5Zi1vbEdQVg?oc=5",
    "date": "Sat, 19 Dec 2026 18:39:00 GMT",
    "vu_le": "2026-12-19T23:30:40.187387+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La \"Silicon Valley\" promue par Macron ne masque pas une recherche française fragilisée - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPOXZFV0JxZlZ3RG4xM0RUMlhJaHNlZ1E5RjFKSk82dWNSQzVIcFdvY1ptNUxnUHRXLWJZWHhwZjlXUFBPZDA2bmNnamtNajFhQ3duNW9POFotUElqUm9wa24xSUdTTGRZLTdzN3RpZ2RjUWpMRktjWGRGNVZqUGhyc01HcW5SUjd2dXJUVWxUUEhYYnVZbXlLMUxrNVA5bTF1aFBUMTF3YjdpamhLOUZDQnBOWU92RVNreEFpakJrMWpSeF90OWN1Qy1qUTRUZzFIZHk4emJzWVIwY3piaC1hSHA3bk5hbW5iZGxCdzZ5bVFJaWE1eDNOUGhfdktGdWZzVVdXU2puVTBUUFFvRzhFMQ?oc=5",
-   "date": "Sat, 19 Dec 2026 09:18:00 GMT",
-   "vu_le": "2026-12-19T23:30:40.187387+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Paris : les tarifs de stationnement en surface vont exploser pour les visiteurs - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRmVZckZFX1VvYzZ5YlhYU1llVUFQbjNMX3ZZeVNVVnppcHRUVjRxeE1POHZXbTlydkNsbDZDR3VHcTA0VUs4akhYN2ExVDJHY2RIcmdHc3diSkMwQWxBSFp0bEVISWh5MnpPLU91LXRsSW5XZEU4VDJUWVZyY25Sbko2M3VUaThCbkRIb2Racl9EWi1ERnM4b0V1VVZXYl9TNWpuUzZKcmNsYW5XUDJEekt4NjR5TDhKcDB1ZVVvd2J0d3V0YXRNUUhXMWtBX0M3dUhGOWFOOXFZb0U2RloyUG03N1VmdXRPQVY0VVQ5czd0aW9QeXF4NlZmc3YySk1BVXAxN2ZVLUc?oc=5",
-   "date": "Sat, 19 Dec 2026 18:39:00 GMT",
-   "vu_le": "2026-12-19T23:30:40.187387+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours de l'or le 19 décembre : les cours mondiaux de l'or baissent de 2 %, les cours nationaux se stabilisent. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObVN4aW9xSW9wZ1k2UTF5VTVNamx4VFEyUlRuWGtkVUNOWEotQUlOdkctMk1XVWZ0ZTNvM1RzV2Z3N01FTFhud3FnX2t0dWZ3V0xPWkQ3M1VuMTNJRmtncWZJQXl6UEdFS29xRi1LclhWTC1FTE5GN2NfZzFFUk9WSWpWLWxqWWNxRFo5dTJOVXpvZWo4RGc?oc=5",
-   "date": "Sat, 19 Dec 2026 10:36:34 GMT",
-   "vu_le": "2026-12-19T23:30:40.187387+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Invesco Exchange-Traded Fund Trust II - Invesco RAFI Emerging Markets ETF (ARCA:PXH) Stock Price - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE96dmxRS0RuS1ZRTS16LXB3OHJxN0d3Q1pwbmRMRDA2N2J4dGhHdG4yaEhaSnh5M29wSzE1eGkwc0ZUSW8zSGxtTEh3?oc=5",
-   "date": "Sat, 19 Dec 2026 02:58:17 GMT",
-   "vu_le": "2026-12-19T23:30:40.187387+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Lockheed Martin Stock And 2 Defense Contractors With Long Term Revenue Visibility - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYlE4Z0p1RTFPNmdoU3VvcUFpZVJzY0tnTHJ6eUpmMHpOZ2FZZHo3MWxSaGZPR2JzTm5PSUxxcFhBd1dSZ3Jkckp5Q29acDRyZXNSZXIxaEF1MGdzY2FKOUI0bERFR0ZmRUVrNzlZYVF5Y2w4d2U5d04tMDZkM1dFWmVuY0Z1YUtLTHpIQ0tPV0NJV3hqSktqa0Yyb0o?oc=5",
-   "date": "Sat, 19 Dec 2026 22:09:46 GMT",
-   "vu_le": "2026-12-19T23:30:40.187387+00:00"
   }
  ],
- "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
