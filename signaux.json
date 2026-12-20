@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T02:20:40.275118+00:00",
+ "mis_a_jour": "2026-12-20T02:30:38.819654+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43798.87,
+   "prix": 43758.3,
    "devise": "EUR",
-   "jour_pct": -0.75,
-   "mois_pct": -22.47,
-   "volume": 3.71988457,
-   "volume_relatif": 0.02,
+   "jour_pct": -0.85,
+   "mois_pct": -22.54,
+   "volume": 5.89972084,
+   "volume_relatif": 0.03,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La brésilienne Raizen fera appel à Moelis et Citigroup pour piloter la vente de son activité de distribution de carburants, selon des sources - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPV3ltbmpQSGx4YWdiWmlyY2NLUlplclMyTEJjTTBFZUhsUTBxQl9GNmdBaFZWWFpFclhiLTZDSE0zVDU1dTY5N2REdVVNY0c4eTlTaVJuQzI0VHNWcmdqZ1JSMjFrc2ZYcVp6OVdrMGNteXhSSVJBN1YwUUtrZFFzNkVlZEZDRGhDdDFjVWkxN0tKRGEyTGRfRXlvWk5fQUNMemF3RldLd0dQRnNWQTZ1TE1LRFNkMEwyVm5LdHBNYzRYZGpGZ1dDZjMzRGdNVm92NFZqMGJYZGRYaE1oSFZXd0hGRkZVNE5PMFpYRVdzVE8?oc=5",
+   "date": "Sat, 19 Dec 2026 20:18:14 GMT",
+   "vu_le": "2026-12-20T02:30:38.819654+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
+   "date": "Sun, 20 Dec 2026 01:18:04 GMT",
+   "vu_le": "2026-12-20T02:30:38.819654+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Flex (FLEX) Stock May Be 44% Undervalued As Axiom Spin Off Nears - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSXVQLUMyLXpDeGNfaGNoUWxEa3pLdW4yZWEtQXRGbmJoT2R4TkR4VFNKeUl4b283RGNjZG95c2VwUmg2bU11X3RJc2tWZzZVaUE4N3VqQTdxSHNteGc1ajZ1YzlVdTlreXo0THN4S3BwTFNVMWJMNE51MU5TOHA2c1dUZXFaM3RnNV9fbzc0a0QtcXNBZmxXZ01uZi1BUkx1SUtPRVFha2JFbGZDSGZqVHVKY3V0ai1GMHU40gHAAUFVX3lxTFAya3BlaXNtQVdiYy11U2ZBRDU1UDlTM1Q3dG9XQV96czlJdkZ3V1lEVE9pV2xoYWFwaHpIdmZ5anRIMWNua2ZYN25EUG9vcVJ5RHRSSWZCaEUtSW9WMkVManBjQ3hwc1M0NkRPOVRtaVh1N3paS3hJTklNUGV0VVI4WkV2QkFpa2w1dzBkckk0S1VkRExMMGJCWmFXOENmZElLVU84aGlwdkIxMDVnNkVhUWlWREdtQXVQanpwYVhuTQ?oc=5",
+   "date": "Sun, 20 Dec 2026 02:09:34 GMT",
+   "vu_le": "2026-12-20T02:30:38.819654+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Oklo (OKLO) Expands Lightbridge Pact, Is The Stock Undervalued? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjR0M2xfQTBKQUlCZGplUW1qNExERHRETHduSTIxb3BQa09JNnBhN0xxdnhZV05sR0cySWtpa2VIcHZ6LTV3S3RDWlJvZkc3bzZ1N19UR0QzZnhXTmVRcnB4VFRKN0lUWDE0VUt5Nmc4NmJiMnU3SHdLNk1McW9Za0UyRHN1YUliU0YxelFLVjdyX1JSTFUtU3lKZE5OLTliNExEaUtyNnpkbkJ6RG9OdjlyTDFDejMxWFpOdE9R0gHDAUFVX3lxTE9ZOFNjNWFlQzF2YVQ3Z0dXWFlDYlQyX2lXUXNNY1JZUGFMM2dnSEJsVEw3ODR3T1pTU1BodXpQTTRsZUJJZ3VCckZWT2pxRk11Tjk1VXB1U2phU3FuVGZIZ0JyUUFncml6d09Nb2JCNnFxamZCUUxnSEtWRDV3Z3VTZzFSZDE1U0JkSHNSOWN5bTcwalJQWHpVUWpyLUJwRTNLSXRCa3VNdFNsRlBWR1FjdmpWS3RXU2UyLUhacWZjNjRDSQ?oc=5",
+   "date": "Sun, 20 Dec 2026 02:09:58 GMT",
+   "vu_le": "2026-12-20T02:30:38.819654+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbk8xeVRxc2lIRWxRMlBVVDJpS0w3UkpselBsMGJ6ejR0LW9vV0lGU21ubktGZWgzRDFEMFpHcDh0bThWVnFrVmZ1eFdHYi1VSjZWeW9mcmxDck05Z0NJQThrd0RfOEtYOVV3LURWZ0MzR1JEZVNsZW5xTGV3ZDRGWTI4cU5uZDJCMGpEVXJpcWJQZlY0blpKT3VmeGhiR0Y0aUQ4R1dwWXRQajRPYnVWLWpZaW1RVVU?oc=5",
    "date": "Sat, 19 Dec 2026 14:00:05 GMT",
    "vu_le": "2026-12-19T14:40:40.015771+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMGxRWVMzWVlLcTVtREU3bkJTcXQzQWZqTS1pTVc5dDBkR0FUUTBRVkxUa3pENlRkQld1WU1wNVpLVEFBdllmUWdDbGo5R0tZS0x0R3dIeEdBTWpQdi1zLVc1VmFReTc3dE03VW8zYldUem45OW1JMkIyRHFDenZTMVFZRDI1X0hwSmEyOU1OLXJQTno4bGxNT0sxYjNJc01hVWx2MUwwaWpWaUVNQm9MQmVuT2hLVFBnZGNabVZkcXRiVWxNR0E5SG81MUMzY3RtTlp4WWs0d0o5THJxWEdDWi1qLXQ0cENpbkZEaU8tLXljZllEeWtqZWtCbVNnXzlIc2pYY0tPd2o2cnRvd3g0YzZrNjQtVnfSAZwCQVVfeXFMT2ZiUmxWX2wxbl9pUmxWa2dvTXlPYkI2SUZlWVY0OWUzVHBJRkxRQkdBd0FVd0hnSFFyc3lvWkIwRVo5eHhPRi1ZV0NmbTNPb1d4SWR0UHpPV2tjRWtkZDhFOUhBUy1TbTlXQlBEZjNvbURfOWVYeVBMN0g2bHI0V211UW9MdVBIbklLUGc2ZjJwMUFpYmFvYmV1Mm1fWkNMMjg1dkFpM3k3eEZIdUI4eHdqVXpjWkRRVVJKY04zb2s4aWh3M2c1MFY3TGxNRjFzRDF6ZUFzNENvc2VoYU15YTM0Umhpak1ad0dtVVNuc1UydjFqMDhpc0RPdUo5QVB1ZndoVDR5Zy1taWYzSWtwVmNSUWNSZ3dkNzk4QVE?oc=5",
-   "date": "Sat, 19 Dec 2026 11:23:14 GMT",
-   "vu_le": "2026-12-19T14:40:40.015771+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "General Dynamics Corporation (GD) Stock Price and Data - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvcnV6Mjhqa3dzU2pPNmpXV3NzTXdJcEZQXy0tdHEzaGlSTmVDcnVYSS1sdmNuUTNQMlpScUVESU9Ja2MzYlBYYVNZREJCVmx5Q3JCNWlIeEtqRmVYdXFIYTE4ejdrQQ?oc=5",
-   "date": "Sat, 19 Dec 2026 01:13:53 GMT",
-   "vu_le": "2026-12-19T14:40:40.015771+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Will Bitcoin Crash in 2027? What the Data Says. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX05abEtVNThqaHlzM2xLdE0tdnp4Qks4X2FrekFRNmxiSm5nUmhWUkllUHM5d3I3RjFqY0NYUl91bVJLSFlDNE1MQmw1TVVkU3h4cXAwQzdBZGV6YWFYYkZydUpDSVVic2FZdGppWGRJRlNoVHRDMjk1Ym1KRDdKaTJNTXdkUEE4UTdKWDFxRlJ0MnhvWkFWUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 12:20:02 GMT",
-   "vu_le": "2026-12-19T14:40:40.015771+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "S&P 500 prediction: 1941 ghost haunts US Stock Market benchmark index as Wall Street investors hope for Ch - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOd0s5aHA5N1VhcXR4UGhtUlVWX2NYcEFScF83SnEzd29GejJQc0JPN25sWE1idklEUW5mNk9JeUg1a3BjVnhIdGpNZG1JOURjRG9sQUF4aW9BeHVucnVfTHJwVnpTbWJRWkxyQ1ZOUUY1cU5xZzhNTnJIS0xzNzRVTDROZ2p4X3ZRY0YyRWkyUlVzMWZCV3JVT0ZiQjRSbE5EeTZSMDBPQ21XMi1YVEtTVmF1REtYdW1TcHhGWEwzOWpxTHVjNlc0THVPTWdtR2ZPZVNZR25STFFSZ3FUeDBkalQ4VzA2djVVcTdWQjZXLWRadlZ0dlZGQVZFMXpINzV4azZFcG1iaHBCMUpoV2dkQXVlZHM5WTlZX2t2eHVzSDR0d3VOZmprd2ZMOHNqdHI10gG2AkFVX3lxTFBoTHdWeUpDUklWQ2JtbXp4S1dUdXg2a0VIZmVKelpiNDhvWVhCVFYyTFVCUEx0T21qNTl5WS01SUtiZEthRHpzeEJ2cjQ0X0tzMzF3TFhOeEw0SXozQ0h0cmVUb0EzVFFzZmgtR3RnSWFhVTRLWWNpNk5TcnNxQjRUVmFkbEdvaHFmX3hvb2Q3WjhNU2xZMGhXVnpkOExoLTFYSnQ2V3lGZXF4WVFhYUpyVHpVZEpBSzA3SHZiY25SRTkxeGVSLUJWVzZlTjRzMmRsVWlIUUpZNnlTM2hTWTFjUEQ0YnY1V2dmU3JhT0pBdVV6TFZLaEhrU3ZsVzFKYUlNTThqN1RDOUFTcFpNRDNrUE1Udm1oelgtNFhQYXZPbHU2aHlpQnR3YWxBU1NhVGwxWkUtdFE?oc=5",
-   "date": "Sat, 19 Dec 2026 14:13:15 GMT",
-   "vu_le": "2026-12-19T14:30:40.986878+00:00"
   }
  ],
  "erreurs": []

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43798.87 EUR, jour -0.75 %, mois -22.47 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43758.3 EUR, jour -0.85 %, mois -22.54 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,10 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] La brésilienne Raizen fera appel à Moelis et Citigroup pour piloter la vente de son activité de distribution de carburants, selon des sources - Zonebourse
+- [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
+- [Petites valeurs en croissance] Flex (FLEX) Stock May Be 44% Undervalued As Axiom Spin Off Nears - Simply Wall St
+- [Petites valeurs en croissance] Oklo (OKLO) Expands Lightbridge Pact, Is The Stock Undervalued? - Simply Wall St
 - [Bourse de Paris et Europe] FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama
 - [Bourse de Paris et Europe] CAC40 : Semaine sans faute - Bourse Direct
 - [Intelligence artificielle] NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks - Stocktwits
@@ -458,9 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Pablo Hernandez de Cos officiellement nommé à la présidence de la BCE - Bourse Direct
 - [Banques centrales et taux] Volkswagen : la dynastie Porsche-Piëch est sous pression - Le Revenu
 - [Banques centrales et taux] Intelligence artificielle : même les records ne suffisent plus à Wall Street - Le Revenu
-- [Banques centrales et taux] Faux Picasso : la justice belge saisit jusqu’à 6 500 œuvres d’art - Le Revenu
-- [Rachats et fusions] MTU Weighs Takeover Bid for UK Aerospace Group Melrose - Demokratis.co.id
-- [Rachats et fusions] AppLovin stock: Binding USD 1.5 billion Criteo bid targets EU growth - AD HOC NEWS
-- [Petites valeurs en croissance] Patriot Contract Wins Might Change RTX Stock Narrative - Simply Wall St
-- [Défense, énergie, matières premières] Rocket Lab Stock And Other Defense Names Tied To Huntsville Space Command - Simply Wall St
-- [Marchés mo
+- [Banques centrales et taux] Faux Pica
