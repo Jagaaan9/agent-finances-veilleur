@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43617.33 EUR, jour -1.16 %, mois -22.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43652.98 EUR, jour -1.08 %, mois -22.73 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,17 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic franchit la barre des 2.000 milliards de dollars de capitalisation boursière - Yahoo Actualités
+- [Marchés mondiaux] ‘Completely shattered’: Tom Lee sees a rally as stocks near a losing streak not seen since 1941. Buy now or wait? - Yahoo Finance
+- [Marchés mondiaux] [2026 Stock Market Chronicle] April: South Korea | KOSPI rebounds 30% in a month… Samsung Electronics at the heart of a ‘57 trillion won’ rally - www.theconnectmoney.com
+- [Marchés mondiaux] Roblox Stock Receives Wall Street Upgrade as Growth Expectations Improve - CryptoRank
+- [Marchés mondiaux] S&P 500 Is Trading Below Its 10-Year Average Valuation After the AI Selloff - CryptoRank
+- [Bourse de Paris et Europe] MaaT Pharma rééchelonne sa dette et étend son horizon de trésorerie jusqu'en mars 2027 - Bourse Direct
+- [Petites valeurs en croissance] Does Kinsale Capital Group (KNSL) Still Look Undervalued On Equity Returns? - Yahoo Finance
+- [Petites valeurs en croissance] Interactive Brokers Group (IBKR) Launches 24 7 Trading For 13,000 US Stocks And ETFs - Simply Wall St
+- [Pays émergents] Resetting expectations for diversification | 2027 Global Market Outlook - T. Rowe Price
+- [Défense, énergie, matières premières] 3 Defense Stocks for Investors Watching US National Security Spending - Yahoo Finance
+- [Défense, énergie, matières premières] Retirees With $400,000 in These Industrial Giants Collect a Paycheck Every Quarter. Here’s How Much - Yahoo Finance
 - [Anthropic (FR)] OpenAI : la fuite en avant d’un colosse non rentable - L'Essentiel de l'Éco
 - [Bourse de Paris et Europe] Agenda du jour - Bourse Direct
 - [Chine et Asie] Gemstones losing lustre in China as investment assets, but gold still shines - South China Morning Post
@@ -450,15 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] PM Modi taps into Avengers: Doomsday buzz; invokes Marvel superheroes to highlight India’s growth story - Livemint
 - [Crypto] Binance Bitcoin Futures Signal a Continued Decline in Market Momentum - CryptoQuant
 - [Banques centrales et taux] BoJ relève son taux à 1,50 % | 19 déc. 2026 - www.tmgm.com
-- [Banques centrales et taux] The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames - TIKR.com
-- [Banques centrales et taux] Cours de l'or la semaine prochaine : les investisseurs restent prudents, les perspectives de reprise s'affaiblissent. - Vietnam.vn
-- [Chine et Asie] Who’s next as China widens science corruption net to civilian researchers? - South China Morning Post
-- [Rachats et fusions] ICE Closes MarketAxess Deal With $5.9 Billion in Cash Consideration - CEOWORLD magazine
-- [Pays émergents] ETMarkets Smart Talk | 2027 could reward earnings-focused investors; why largecaps may lead the next rally - The Economic Times
-- [Défense, énergie, matières premières] Rocket Lab (RKLB): Q1 $200M Revenue +63%, $2.2B Backlog, $663M Defense Wins, Stock Tests $83 Breakout - TradingKey
-- [Banques centrales et taux] Cours de l'or : fin de semaine près de 3 658 $ malgré la Fed - FinanceFeeds
-- [Intelligence artificielle] The 5 Biggest Risks Nvidia Faces Over the Next 5 Years - The Globe and Mail
-- [Pays émergents] Abrdn Global Dynamic Dividend Fund Q3 2026 Commentary (AGD) - Seeking Alpha
-- [Banques centrales et taux] Immobilier à Paris : les Libanais deviennent les deuxièmes acheteurs étrangers non-résidents - Le Revenu
-- [Résultats d'entreprises] AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey
-- [Chine et Asie] China pulls Dune 3 screenings amid row over actor’s robe ‘inspired’ by Dalai Lama - Hong Kong Free Pre
+- [Banques centrales et taux] The Fed Is “Play

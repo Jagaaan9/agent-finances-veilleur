@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T12:20:55.775991+00:00",
+ "mis_a_jour": "2026-12-20T12:30:40.132482+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43617.33,
+   "prix": 43652.98,
    "devise": "EUR",
-   "jour_pct": -1.16,
-   "mois_pct": -22.79,
-   "volume": 48.27122594,
+   "jour_pct": -1.08,
+   "mois_pct": -22.73,
+   "volume": 48.55199207,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 41.9,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic franchit la barre des 2.000 milliards de dollars de capitalisation boursière - Yahoo Actualités",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5raUNma0d1a0VlZ1pEZG5aeUFJLUFReVlWR2xyMEhQN1JqV2o0cTJPLTVXT3ZWUjBIbHc3WWJfMU5DVWlfSk44dlRNV1RNeTNieVFNZHpFaTJxTHprcnl6OHR6dTV4dmlfanFBQVYxUEg0RnJhQXE4UUhDdw?oc=5",
+   "date": "Sat, 19 Dec 2026 12:30:48 GMT",
+   "vu_le": "2026-12-20T12:30:40.132482+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "‘Completely shattered’: Tom Lee sees a rally as stocks near a losing streak not seen since 1941. Buy now or wait? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVnNoZmRFUDBDT0d6Mm40b0ltcmxDZE9QNHFJSGFqV0NudlhURkhVQzFEcTJPMlNpU2VGdlE1VWpBS09UQ043YkxSSzBhN0tmcTNNcHlGQmI1akJ4dnpTMXY3bVpYdnRoVmhLcXhRRV9RVVEwUkk2TFlUaldoUGYtd01fSlZKaWlHeWs0UGpqRXRvb3FkeFk3VS0xeUktREU?oc=5",
+   "date": "Sun, 20 Dec 2026 12:15:00 GMT",
+   "vu_le": "2026-12-20T12:30:40.132482+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "[2026 Stock Market Chronicle] April: South Korea | KOSPI rebounds 30% in a month… Samsung Electronics at the heart of a ‘57 trillion won’ rally - www.theconnectmoney.com",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwX0ZKR3czUlExMmIwYlNwbkgxZnVDaGxqVzVUSWRmY1VWdzJFMzhrWWpGU0g0NG9RNS1rRkdOaHFyOW1KMm9IMTZPSTJnVlpaYUFIOVVQMGRkb29HSzZ6bg?oc=5",
+   "date": "Sat, 19 Dec 2026 23:15:00 GMT",
+   "vu_le": "2026-12-20T12:30:40.132482+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Roblox Stock Receives Wall Street Upgrade as Growth Expectations Improve - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmVIUXhjdDUzYnc0bHpqcS1DUFFEX2dobGY3RzJXLXBWMjM4SlFUVC1adkN1THRHcElPU2IzS1JnTDN0ZTNkME5ab0haNFVrdVlzUDE3RUg3QnZsZm1aTE9reEhrbXFzekdVY0k1bGVPUGx1RlNpQnQ0eUdEcF9SMVU4bjZneHRYSm5USllCV2FFNUdDbEVVeWptOGRMNTkyekZXOUxBWnBxZXNBU1A0?oc=5",
+   "date": "Sun, 20 Dec 2026 02:58:29 GMT",
+   "vu_le": "2026-12-20T12:30:40.132482+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "S&P 500 Is Trading Below Its 10-Year Average Valuation After the AI Selloff - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdnh2WUo3UjJNcDJubGFIeWJZNHJPa09aWGtzMFJ4Q1U0bS05Tzg5S3U1eTItSjlORGR6SXFGNWs4amVnSHhsQ1d5UXpPWVd5Sk9nR2Q5bk9qekJObk5NWXJpZUxNTllEdW44bHdtdlZpUUJrdWpWZzNvVmJFX1h4SjNudkczeVlZMl9VNldVX1FpeHZuazlsdEIwb1dGQjd4ZEpJYm82M1RfMTRpendMQjZOQUItRUVp?oc=5",
+   "date": "Sun, 20 Dec 2026 03:58:08 GMT",
+   "vu_le": "2026-12-20T12:30:40.132482+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "MaaT Pharma rééchelonne sa dette et étend son horizon de trésorerie jusqu'en mars 2027 - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQ2MwOUR3ZFdDbTF5MFZUSHJDM1VNbGFVZWRET3gtMjdFdGFMQXZUWUc0eGNORnFmMVFYdWxPTVRUNy00TWxjOU9hazVpZXZ1ZVZFMGN6RWxhd3lqMVhHQXhXeW9LcTFZSXJrVHZDVTRzVGd5T29JWmF3NjJ1YVJyX0ZvVlpnTFBKQ2EzRWFrTlV2QWJSMGxfend3dUhzUFU2WFRZbktSVzhaT2U4VWU4VFZtZlFSQnZkYzhZUWFjMGRROHo5R1dKRjFZUnFyYWdoVTRUTTdGR1pheDdqeXZBaVRjLTNnZWtvTTE1T0E2cmN1dW1BUV9mMTdLSWkwd3AxM2gzSVN5c1FwODJRWHd3bFJIOXhOVEkxUzRocE43Wk1iRzBfVFktOGhFR3VMTGU0?oc=5",
+   "date": "Sun, 20 Dec 2026 10:56:00 GMT",
+   "vu_le": "2026-12-20T12:30:40.132482+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Does Kinsale Capital Group (KNSL) Still Look Undervalued On Equity Returns? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZnRoNEVYaDNRalp0ZktPSTBCcUZSVExUb3lJd1BzS0dhTXR6N3B0VkFjeWRIVlFwb1VNQWlQNWU3cFUzOHVXMU11eWp1aDl6dWFiVFZJRTl0Vk5CUDhrMTh1QXI5WlJialMwbFB3NTVPZXhEYXUwQVFPeEYxejJnTGl2aHhsd0x1U3JKeW9xUlk1UVFZb24zd00tbFM?oc=5",
+   "date": "Sun, 20 Dec 2026 12:06:29 GMT",
+   "vu_le": "2026-12-20T12:30:40.132482+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Interactive Brokers Group (IBKR) Launches 24 7 Trading For 13,000 US Stocks And ETFs - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaDdydjBNSFQ5aTZQbUE5bGRoNE1iVXp1WXlqeVd1NHQxai1sVk53dG5pd1lRa0xVdnZOZC1YUEVDb3o4eVgyZ0NGU2s3VmZpa0hHZWNwZXhiWWZlZkg1elNGbWZGOTlHcnpYTWU0N25HOGl5M1RqYlhPUXB6c1JtRTg3UFhoZ0Q3RlVQakJJWndFY3IyVGQ5NHF5RnpxY0tmZTN1QUNHOVphd20tcHQzZEZDWmc0TlFDZ0pTVE95enlBOFRMVHRGdDd1bjk4YlNZUU96QndIbmR6b2lobWZmdXVVZHlEc0ZvNzZfZnprb9IB9AFBVV95cUxNWXhQcnBqOEZ2QWRLVW5laF93ZVI1SVhQcnNrSjFFYkR0OUVWSjM3b25LYkJ0R0FYSWJYTG1JT0VNaFNSWnRCR2JFa1p1S3owX3VveXBqd2h3S09GcU5nakl1cm5rNzY3Ukphbkdxc0E2NnNvclpVYzBEVDRrZnFUVUl3WEJqTUpJdnRUeWhKSXh0V1Y5MURvX1ZnZEZ6b29DWVA3VUl0cXpBNWZyN1Y2RXh5NFBxSXpBV3VIbUdLZjdRWGlnZDhaUzNkeFNkZ2JwdVRfVEZvSmstRVE1ckI2ZkNKVDA1dGExMEVQbUJDaHZZenR1?oc=5",
+   "date": "Sun, 20 Dec 2026 12:07:12 GMT",
+   "vu_le": "2026-12-20T12:30:40.132482+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Resetting expectations for diversification | 2027 Global Market Outlook - T. Rowe Price",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSVd0aHI2OTl3NWs4akpLSnQ0emZBb2s5Y1ExaWRSVWlQZ0IwdWh5S1VLdUM5eURXR1FQSW5jTHdpcGdpR3JmZFUzaDJ0RGtNTEZHTlJqRWtpYW42dzAyOVM1WU5aSUt3MmV3SFE5NGpQTXBNX1RaLUhJT3RCNkUwMzJXZmo2M1NqYlJpZXhVSHJkaTBZWV90NXZPdk9IdXpWa0xKZmdNMVp1bkJMNFhWOVNLdGxxY1BTWjlpLVY2OW91X0ZV?oc=5",
+   "date": "Sun, 20 Dec 2026 11:37:25 GMT",
+   "vu_le": "2026-12-20T12:30:40.132482+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defense Stocks for Investors Watching US National Security Spending - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOGJIcU1VOUg0b2VKeUVDaWxsODVpMWxOTzAzanQzRDZ0NEpsVW4ybWFGSWhWVlFYYi1UTmt2YlQ4OUxhZmRZTUZfUEpOV2UxTG1hSlVSTjhkM2RfaGZ5b2xEdm4tSUlnWWZONEFuMDV6bTF0LVRRaWxkZ2YxdXhxZVl6ZUtrYXpnRllVbWlrU1MxaEJHOGZvV2F5Yy1ma2xCcWc?oc=5",
+   "date": "Sun, 20 Dec 2026 12:07:34 GMT",
+   "vu_le": "2026-12-20T12:30:40.132482+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Retirees With $400,000 in These Industrial Giants Collect a Paycheck Every Quarter. Here’s How Much - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNblJVNVdOWUtkS0M5cEs0T3liOEt5Q3VaN3l3M0Z2YkwwRUUzWnRKU1VmNEQ2bUNOZ2FHX21JVjRJc0RyLVV4dTV4RXYyVDRYQ1g5MW1uYl9vYWwxR2ZCLXJTOXFhdV9MVjNrQWRMVXlJRXFqWlBpM3MxeVk4QVVBYmpwMUFBNm9XdmdDU1lPb1VGNzlDRGo3MVBXUF9jdlk5?oc=5",
+   "date": "Sun, 20 Dec 2026 12:07:44 GMT",
+   "vu_le": "2026-12-20T12:30:40.132482+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "OpenAI : la fuite en avant d’un colosse non rentable - L'Essentiel de l'Éco",
@@ -6489,88 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWkk0QVBjMDB0cEtCLV9pQ3U4T1l6VWtidFlwQzJrd1hZQWt3aFl6bGRLY0F2enRWcGxRLXU4QU05VnBMX1VrOGJCeWlNanA0ZVVUdzNHNktRMGdQRFZZSVpaU3QtTDh3WmlKT0dmazhPQjdRdHhObk1wcF8xSDhkWWVYZnBOcVNXdGc?oc=5",
    "date": "Fri, 18 Dec 2026 23:10:08 GMT",
    "vu_le": "2026-12-19T23:00:39.925732+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Télécoms: à quoi ressemblerait un marché à trois opérateurs ? - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOUQtaG5oNkdIVU1ieGJSeU12NFJPX2o3NFlIc3VhblhOdGN5MGRDVmt0ZjNEYkQyR1lmZnUxeXJSdG55WXFJMGNHNVhwM01hX1RxWHpDU0ZvTmtGVHVuRmc3S3I0eThVMjUzcGFhdko5Vk42ZHpLdDZ2ZXNvZGhTcllVeEZmSTJwcGNGVVZWcVVTZWszdXJwLTRuZUpoa1hfN0xNa214dU4tb016ZlJPWE5VdFRFeG5NSEIwTUxHQ1B5SGFhb0FRdjhzVFlIWmVtOFV4QjZSbEZ3SWNQYTBpZ0tRVGMtTUpNZjZDLW1n?oc=5",
-   "date": "Sat, 19 Dec 2026 10:08:00 GMT",
-   "vu_le": "2026-12-19T23:00:39.925732+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "XPeng Inc. (9868.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wVk1saTNuX3JtcXM4NHRHLUc4STlMRnN6Vlc3TWxNZzdKZ3lndHpEemdVNldnWmlpTGZUT095SElyLVRWX0gtcmt6bFpvMUJ4aXJuT2t3?oc=5",
-   "date": "Sat, 19 Dec 2026 16:52:28 GMT",
-   "vu_le": "2026-12-19T23:00:39.925732+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "FORNNAX CEO Jignesh Kundaria Recognized as 'Impactful CEO of India - Emerging Business' by ET Edge, The Times Group - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNDh1VDhjWEhjTlB3YmltQWJ4T2toRkw2NGtTQVR1c3p3azNNT0s2bVBGaXpWT2RraVUwc3kzQWZJc3hfTUo3RENkZTVNSUlGQXJjN0NMck0yTWdCYThfMXVMU3UwN2NrNFlidlV3VjJwQWZWVzNsUC1mU2hUMG5POVhBeHVERmZwVTE2alZQdi05S1EtR25PT1M4a2NHMWwwbFV5NVVvNA?oc=5",
-   "date": "Sat, 19 Dec 2026 11:30:00 GMT",
-   "vu_le": "2026-12-19T23:00:39.925732+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Moderna stock jumps 670% in 2026: What drove the rally and what lies ahead in 2027? - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2JDTzNKMHM2VjNxbWtJZGMxN0lkcjQ2RTM4NVpvcGFsQXlJblVXZzViNmZJWUFHSHZlN0xrNXBqSmxIdloyS0JkWVNaOGlQMmpHUVNVeF83eTVVVDhTWm52NS1yeEl0ekNZdS1fdFpTaml3U0FRLVpWcDRmOXdNQTBhQk1lMjhGYnNmQnNvdEc3UHUwOG5KalZNaS1fVFBCRmt2RnZIbnVXQTBTMXdUd0xVRXJ5VWdHMWdoSkJtUDlDaWFm?oc=5",
-   "date": "Sat, 19 Dec 2026 11:52:55 GMT",
-   "vu_le": "2026-12-19T23:00:39.925732+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Dhaka stocks surge 11.3% in Q2 rally, though global rebound outpaces local gains - The Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORkdVWE5SWjN5V1ZIVVhZZjJhUHoxbkRGYTVpNmNDenRzZXFrNUFGNGx0OEY0ZEs2VzZLLXY3WC1pZmgxUkRtYVhtWVN6NDN3RXozajlYQm1SbFRjaDhfNGxGc0txLW9zVWY1Ti1WSkk2REw2UzR2RmpuY2xwdGUtSDBfUjIxOVJJWUtNbE9BYXBSeVNic3A4MG8xRUdYNWdqTkdKejF0UHJTS0U3X1B6alEwZ0xtSm8wek1HWG5R?oc=5",
-   "date": "Sat, 19 Dec 2026 07:44:14 GMT",
-   "vu_le": "2026-12-19T23:00:39.925732+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "J.P. Morgan Exchange-Traded Fund Trust - JPMorgan Diversified Return Emerging Markets Equity ETF Stock Price - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44UlhSVjdkVmdmck5xd1FUSkNqU3BQNkUxNDh0Z3RQX1lVTC1uV3hCV2tWVHRTajN1X3oyN01ONEhnSnVORllwSUFTZw?oc=5",
-   "date": "Sat, 19 Dec 2026 00:41:06 GMT",
-   "vu_le": "2026-12-19T23:00:39.925732+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "TrueShares Patriot Defense ETF (FLDZ) ETF Price and Holdings - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMjR0LWtENGhTZ3ZOTjRpd2NicGphdWU4UWtHMGpleGJ6SU93QzFGTHdqZEFvSlpsMVJlSUttOU94OFVVTFVYanozbzhiNmJlWHBtLW9NOHZfNVViOUhiUlNRNlh1S1c5OGV2ejJDRXl1eUdiaEtWUlJXWlZSd2xPQUN4NlhJWkpDb1h5QzV2OU9WQQ?oc=5",
-   "date": "Sat, 19 Dec 2026 01:15:03 GMT",
-   "vu_le": "2026-12-19T23:00:39.925732+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin and XRP Have Fallen About 50% in a Year. How Has This Cryptocurrency Nearly Tripled? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQnJqYzJ1U1dKeVhKM2RvTkF4TFFPU0U5ZzZicklqUVFxdGxTWDlYZXpHVmx0NkdOdzFrNlFEa3VmMWc3MTRVZFQtUF94NjEyTWRFNWlGR3NGOHFhLUQ0cjl6TktoNUJqa3VmbG9jN2xOUkhkYnU0TzhqQk81clJNNUdqa1QwUHBlZkxqb1M5N1NlZ2pacTJQaEZVN0J1R1hwMGotOGZjbFdPYi1VUlRSLU53Rzl1RGE1MElvZ1RRUkppSnA4OVU1MGpuclVPbVlzS3hSUUVJNFRGQmpLV016enh3?oc=5",
-   "date": "Sat, 19 Dec 2026 22:39:00 GMT",
-   "vu_le": "2026-12-19T23:00:39.925732+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "What Would XRP Be Worth at Bitcoin's Market Cap? - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVktwcVh6S080ZTFFczZURkliVVdJOEpjbWFpQ2lwUlZ1NHZzbmNrdFhEMXFTckszRzQ4cENlOUtIa3A5N2lkS3JOcXR1ejdwalY0RFFReThsN3BNeG1uRU9xdHZEQU5VdG05am5UcHVpaUVsdXhaRGdxeWVIUWZRSQ?oc=5",
-   "date": "Sat, 19 Dec 2026 22:25:18 GMT",
-   "vu_le": "2026-12-19T23:00:39.925732+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Could Shiba Inu Ever Become One of the 20 Biggest Cryptocurrencies Again? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaE42RVFfV05STjRNY3hGNlltd0RYQmVBS0h1U194V3MwU3FtamtyWkVWaUt0T2QyU0ZyNXVneXA0UE9DZHkxOVptTmRRWG8zVUR4Ykg5U1F4UmhkbVp0U1IwTzFGZGR6NUM1VHM4VzFUUUVWWWh5SWZEdUhlbE5vTGJTY195Y0VSNkhiQ08yeWZGbkQ0ejVraTFtd3NVdG9tLUJ2SnVkOHNyQ3p2REFpMVFWZmw3VC1JZUttVVJKbGZEVDhFMFNPMTM0bw?oc=5",
-   "date": "Sat, 19 Dec 2026 22:53:00 GMT",
-   "vu_le": "2026-12-19T23:00:39.925732+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic surpasses $2 trillion, the Amodei brothers honored. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYmhXOFZ6Vk8yRk90ZmtCX3JSb0lvS0JWcDNPU2o0ejdzZ1hJZ0tHQ0ZpQmE0dHg1c1NqMjNETDE4aUpUOFZjaTNtUHlwMWhHVE55NEVfZk5HZ2VoRldtRWg3a2lUSmxuOXdocFZjRWUtakpTcWFiY1JOamVLMktWVXJvNExvX0Y0b3cxOVNKMm9fNVBE?oc=5",
-   "date": "Sat, 19 Dec 2026 08:51:05 GMT",
-   "vu_le": "2026-12-19T22:50:39.241335+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests",
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
