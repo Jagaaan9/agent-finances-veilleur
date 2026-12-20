@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43509.09 EUR, jour -1.41 %, mois -22.98 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43412.27 EUR, jour -1.63 %, mois -23.15 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,14 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Taux entre 4 % et 4,50 % en 2027 : info ou intox - Pretto
+- [Intelligence artificielle] ByteDance Is Saving Its Best AI Chips for Language Models. Seedance Doesn't Need Them. - Vocal
+- [Rachats et fusions] Reservoir Media to Go Private in $1.2 Billion Deal - TechnoSports Media Group
+- [Résultats d'entreprises] UnitedHealth Beats Q1 2026 and Raises Guidance - Is UNH Stock a Buy After Jumping 8%? - TradingKey
+- [Petites valeurs en croissance] UPS (UPS) Stock Could Be 47% Undervalued Despite Freighter Order - Simply Wall St
+- [Petites valeurs en croissance] Coinbase Global (COIN) Is Rolling Out Tokenized Stocks And Perpetual Futures - Simply Wall St
+- [Défense, énergie, matières premières] These 3 Stocks Led Wall Street’s Biggest Gains On Tuesday – Here’s Why - Stocktwits
+- [Crypto] Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - Nasdaq
 - [Anthropic (FR)] « Winter is coming » : après la folie low cost, les modèles d'IA chinois commencent à se refermer - Les Echos
 - [Bourse de Paris et Europe] Les actionnaires d'easyJet approuvent son rachat par Apollo pour 5,7 milliards de livres - Bourse Direct
 - [Banques centrales et taux] Donation 2026 : jusqu’à 300 000 euros exonérés avant le 31 décembre - Le Revenu
@@ -452,11 +460,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Agenda du jour - Bourse Direct
 - [Chine et Asie] Brain-computer interfaces gain ground in Chinese hospitals - China.org.cn
 - [Chine et Asie] TCW Flexible Income ETF Q3 2026 Commentary - Seeking Alpha
-- [Chine et Asie] Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus - Stocktwits
-- [Intelligence artificielle] Q&A: Rep. Bill Huizenga on his legacy and the fight over chip tech - The Detroit News
-- [Rachats et fusions] Great American Outdoors Group to acquire Sportsman’s Warehouse for USD3.05 per share - PropNewsTime
-- [Pays émergents] Folio raises $250K public sale for tokenized US stocks in Vietnam - Dealroom
-- [Pays émergents] Goldman Sachs GQG Ptnrs Intl Opps Instl (GSIMX) stock price, news, quote and history - Yahoo Finance Australia
-- [Défense, énergie, matières premières] Earnings Calendar for: - Yahoo Finance
-- [Crypto] XRP price at Dec 20, 2026 at 1am EST Crypto Prediction Market - Robinhood
-- [Anthropic] A federal AI department that pre-approves every model would be dystopian, and a winner-take-all superintelligence monopoly would warrant govern
+- [Chine et Asie] Dow, S&P 500, 

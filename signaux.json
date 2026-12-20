@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T10:10:40.228126+00:00",
+ "mis_a_jour": "2026-12-20T10:20:39.305236+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43509.09,
+   "prix": 43412.27,
    "devise": "EUR",
-   "jour_pct": -1.41,
-   "mois_pct": -22.98,
-   "volume": 37.24816791,
+   "jour_pct": -1.63,
+   "mois_pct": -23.15,
+   "volume": 38.1089394,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux entre 4 % et 4,50 % en 2027 : info ou intox - Pretto",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb3FLRVBsN0xwN29kWmVDa0ZDemNSM2lKc2FudXFwakZXRlJHaWR1Y3NoVnlLM0w0U2dqY0dfVFQ5aVVPX2VIeXFKbGhoNFZMeXNMcFozRUQ1MEQ3R2VEeU9uTzZ3Wkp1LWNYN09uY3EtRkZRdVJkaF9SZ1F4ZkQ0Tk9SU2tUR0ZL?oc=5",
+   "date": "Sat, 19 Dec 2026 22:11:42 GMT",
+   "vu_le": "2026-12-20T10:20:39.305236+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "ByteDance Is Saving Its Best AI Chips for Language Models. Seedance Doesn't Need Them. - Vocal",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV1o5VlV6WEgtdXAzRHhYWjBYRXpJY2lvR3VERWZwUjFQZTN4WU8wYkNmU0o3R0RkemtlSVZxQy1MR1NUNnpEdFdTVjBxcl9SSkdYa2I4MDJ0Y3VYdzRwcmdKbXNsVTRieWs4ekhzVmdEQUhLZHJKeV9UR1hVWS1RUWpQS2tJckVnUXpnNDVWQXQtS2l1Y2Z1MFJQekVOaHpvOW1BX0pSUGRLUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 09:58:42 GMT",
+   "vu_le": "2026-12-20T10:20:39.305236+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Reservoir Media to Go Private in $1.2 Billion Deal - TechnoSports Media Group",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KVUtiT0xRRldGTmZkMkVvZjRxc2N3eFpOVVNQMDVMNUJmVVZERW5kb2FMNXNVNUp3ZkdKdk52VlZSb0pwQ2NLQlYxQ0oyZHNhUnJNZU1QcF9tMkxUYVhCc3VpYkhGSkI2SkEyZjhwSnp1c1hGMk0w?oc=5",
+   "date": "Sun, 20 Dec 2026 09:53:04 GMT",
+   "vu_le": "2026-12-20T10:20:39.305236+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "UnitedHealth Beats Q1 2026 and Raises Guidance - Is UNH Stock a Buy After Jumping 8%? - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeVh0WFN6TXVzUmhmdTNvWGdpOXJxdmFLUml1V09vZi1zSHZTMDduOUhZUXdWc2h1d3U5QnJUZDl4aHJqZXplcndqZnlIYmlvb0x0eVdSaHFEN1FrcENkV0s3N3BYM0g2NndDUmtJeVZnZnlOcDh6NXJXLVB0ZE1UVjZYLXBXRUt1WXAxQ1FMY1YwbmVpMWhkaV8wb2swaGs2VFVKekkySHVyT2hKYzNrcnJ2X3UwZEE?oc=5",
+   "date": "Sat, 19 Dec 2026 13:47:05 GMT",
+   "vu_le": "2026-12-20T10:20:39.305236+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "UPS (UPS) Stock Could Be 47% Undervalued Despite Freighter Order - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORTFQR1BOdzJpZGZwQ3dsRFRtVU9FTTRMNmJJbllPRzZ2NHU5SXVtWHd3c0FtZno2cENZODBURGNoRGFVYWNFRi12eUNmT1lOakhnZmZ4VTVENWpVdHVFcWpoN1EzUkx6VHhtSXV3NjI4MldLUWNfR3JaN1FsRjRLT0Y2VFlIRy1lVGkzVUJzOU9zX1JhQm1KNWR2SU1FQkR0c1ZxamVsXzlRYXNaUkFDeTZNWTA3LXQyNG12RjlZRjdGd25WUVNOekdYcWtqYUotNEk3NEhsZmloUGM?oc=5",
+   "date": "Sun, 20 Dec 2026 10:09:35 GMT",
+   "vu_le": "2026-12-20T10:20:39.305236+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Coinbase Global (COIN) Is Rolling Out Tokenized Stocks And Perpetual Futures - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONU5VX19Kc3U1RkxlRGlhaEhlaVRYZXBGdmxseGJ2T3pkRjVmc29DQmR2MV9WbzR3c0M3WFB0M182eXFESWxBcGFXU2hQRmNYMmNKUnBtVXBxaC1CR1NURmQ1bjFtSHJqenctSC14ekJHbHFGN25VNmFvek1nd3RBbGs1Rlh3ak5rbDFLZ2UxNTl5YXNJcnBMdDZvMHFOaFNwdXhlUkY4bVE1RFR0QkJlVGdzN2ppamoxZnB0V0FMV2JpMkp5allkVmQwOVlSWklMRG90R1AxNmxQRDN5OFRaUVRR0gHnAUFVX3lxTE92RVFsZlc1ekZVQU1ZcVJ2VEdDaGN2T0JTLXVVUnJuWkw1UzRXWDdGUzlWUjVGYUFMTVk0dWxud2lsRnZwVmdBX056bE54ck0tNnlLa29ybkJPSjFlSXlybWw1a3BRVE1zb29TOUF3bWlXWDUxdVhtSXBHRUdKQ25TNlBlYkVwZzVUdHlFZ2k0dkU5ckEyaENjWmlUSC00VVJDUGhyYmVyZzF5Mkw5LVl0djdob04zWG55Y0hIV1A5dkVkQ1BpdnNrVGxYME1BYVYwdm1BMDBZdFZkVzlXcGV4LWtiTnE5WQ?oc=5",
+   "date": "Sun, 20 Dec 2026 10:08:25 GMT",
+   "vu_le": "2026-12-20T10:20:39.305236+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "These 3 Stocks Led Wall Street’s Biggest Gains On Tuesday – Here’s Why - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ25CNFdXRjVrRVM3TDhUdk5qU2dtS3I4dEhBMm9CcWZJTWdoYXZlQWp3TjI5WDM5a01XdUZ4T20wUkZVbUdScmxfRDhsVGNXekdGMWNVQ0dSWkVrSzBIbi1XMFlRX05nX2FmNnMxd3ZreWFwWWZPdUl4am5hdzZYRHFGOHNJakhBOVFDQjVfS3FFMkFnRmRKaFZZbzg5aHJ5d0lTbkFWbFpTTnNKRWl2eVhpXzZmenI0YkhjREU4WnQ?oc=5",
+   "date": "Sat, 19 Dec 2026 13:23:33 GMT",
+   "vu_le": "2026-12-20T10:20:39.305236+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Billionaires and Long-Time Bitcoin Investors Are Selling. Should You? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeEdQMFM1V1JpMGw1UlZQbGFLR0wyNkVhejJHNmVJNjZjS0g5cDNUeXptbXFmQmlXSlBua29TRU1RMFNGbUJmZDJKRVlWYWxXWUgtNzJpLXpUS09LVDkyVWtJQkFJbXFpeW11Y241YjExYWNJNlVmb2VwdUdQNHZ1dV9VSjN6dzc3UlVtb3lvVVg3cFUyZlVKT3RNY0ZLdjlB?oc=5",
+   "date": "Sun, 20 Dec 2026 09:50:00 GMT",
+   "vu_le": "2026-12-20T10:20:39.305236+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "« Winter is coming » : après la folie low cost, les modèles d'IA chinois commencent à se refermer - Les Echos",
@@ -6510,62 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGZEcEpEVTRjMkZvbXZ1ZlNwbWF4LUp2TVMtRXJ5THJIWU80M1gxTXRoVGlQeWVGdW0yZkRQNl9oWWlyLUpKcGZ2QUZlT3lJZzZLVlBubWNRR3BNQXQ5MVB1MGZ1ekJCQlhPZmNhNVJwVkpEWGxyTDYxalJYbzhJYXZTWktwNG9pa21OVXM5d2FtdDRiRFZUcUtER1JobFN1clp3?oc=5",
    "date": "Sat, 19 Dec 2026 07:15:00 GMT",
    "vu_le": "2026-12-19T21:20:38.224606+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Bonne résistance de l'industrie britannique en octobre (PMI) - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOVzIxNTdhbDFodnEtNHNhUHFLTDljcXB3NWF3REJYUVNsTWZzd2haTGgyNjFsaDVzQmJma0pSbEx3TVp1VUphdTZ2cTdQN29pZjh0QXc3Q3NXbmJ5TnVzb3pxWUFTNE5ucUZkbUV2YU4zeHVSNUlaYm50djJSOVBpN29oVS0yXzl1VnZfNmpLaUVEekEzdVRfZngwX0w3VklQVk1vUnp4bFo4UDBwRzdvTlBiVEkyWEcwUElnSkcxVTVVZ2pBUThlNWl3T05EeDJlaWdaemFaM19tM2tsN09sWjBYdFlWZmVRcjlhQ1d4ZVU3MXQ3V0k5Z05FTXpjcWFTdzAzQU83bGUxOXFwbkZVSFNfTUlFVEJpUUpJ?oc=5",
-   "date": "Sat, 19 Dec 2026 09:56:00 GMT",
-   "vu_le": "2026-12-19T21:20:38.224606+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Cyberattaque contre les supermarchés Aldi en Australie - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSnoxYWktZWV2VnVaUllDOUpaV0pWNWNyUzhnZU93d0lkOEZhSHR0c1YxaE9fY1Zwa2ZrNFJtMEZVMjFfcHB5dnp0YjF0VXBzQ2ZJQkNGV0p3aVdjVUhFYk1zNGFVT0UyX0F5aWYwVzZIdnZWWUVPVUplS1FIb0VXcmNsWC1OaFRPb0Rpb2YwM2VVVmF0VXAtZGRMSWNFbkNvaENrUnczbXlQSWVrVVRsMEplQ3dCVGdoQUZ5ZTVjaTZRZEQtdHVxOHQ1V040ZDNoZF82bFhUb1pqZjQyX0hTYVliZDBsckdH?oc=5",
-   "date": "Sat, 19 Dec 2026 11:08:00 GMT",
-   "vu_le": "2026-12-19T21:20:38.224606+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "AlphaValue initie le suivi d'Exosens, le titre grimpe - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZHhpYTgxU2V5a3ZpUkM5Yng2bmppaUl5emY3Z0pmVnJ5YS10NnZwaFY4bEpMRmdGSThrLVVDZ1FEbi1kTzFyWElmeUlTdFQwNU9DWXlwX1lMOEpHZGpuMDNzdnZPU3EyenlfR19SXzFjNEg3RUFTdmRPUXdPMHZnaklmcDVGTmZjc0JsSXNsVjUwbHlIaUJUNmxaVGhjSTFDY3BQTW9Qa1JLdGZfVVZKQ2pFbU5oZENwZHl2dFgzX1MzUjVRbEpLdW1aLVByYTRObmJEM001cllnUmFNc3ZTdC1tY1ROcTh3NmhfVHNwUnNfblIyVXVyWExWSUdnc3A0UXZsZGRfSnE0ZE9OcEg0Z3RtMTNoYzFwQVFGRmUyQ1BNQ3V1RldwVW9vR0ZWS2h2Q2pWTA?oc=5",
-   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
-   "vu_le": "2026-12-19T21:20:38.224606+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMG5FNDFfNHZvNFJLR2RWWGl5UWp3bklLN1dBUDJmb1M0NUk4UFNBNmo2TlFFcWNTR3ZUMFhQaHZyR2RYTHZYQXI3TDJmeldCOW4yZzFhc1RYWG44LTJ5MEZhZnpIY1hhanY2VG93UGRWUWpicW9TeEFTbTB2QURwdmFCTDdqRFRTZjVoNU9Pdk1Na0NpZTUwWlFKRWg?oc=5",
-   "date": "Sat, 19 Dec 2026 14:52:40 GMT",
-   "vu_le": "2026-12-19T21:20:38.224606+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "BFA Law probes Personalis $16.25 merger with Tempus AI - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT0pPOUFxc0VNQnhJcEQ2X19tRVBLSXhuTk03OUxnTDB4X3hLNlVYcEJNMnI5Z1g3dF9UNFNoMnhBYTNuUHpadUo5bWpTLVZkTEtGYWxOTU85R1QwSV9pM3RkQm8tZnBXVlNSLWM2VFFTRDhIMG1udEFWQkpJV2x5V1dFUXNCWUI0dm5fSGJfTXVvRlFLZW9qRElQYVJiY2NPWWJsZkFjYm1IM1VKS3RHNktYWVVFSkVBUlJWWA?oc=5",
-   "date": "Sat, 19 Dec 2026 10:39:57 GMT",
-   "vu_le": "2026-12-19T21:20:38.224606+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Has Fallen in the Last Week of the Year 5 Years in a Row. Could 2026 Be Different? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcUhsMzQwbkF2RDFqYThSQURMR2tLWWt2VDQxaXluUG5SMzVzd3ZoX0wwLWVvdUJyeTI0WmttbmIyVjlJLUdHZ1lBLTNab2I2WU1aQzBKRUhfUEhpZl9JRWdNUUhhVXFrV3ZNYmhRQTJBM1NXaHpHUDFaUjgxWlhiZ2Q4YjNPVXlZcmdVUFpoMjJYa0pfNGVaVnMzaWM3Ulo4LTVzT2ZRV1VzaUNONWl1Mk9qQVFpZWhSOWNkMFZNVEI1bFN5ajFEdHNFdnJ4M1A0Y2dtbXhtYmNaRExzS2UyZA?oc=5",
-   "date": "Sat, 19 Dec 2026 20:49:00 GMT",
-   "vu_le": "2026-12-19T21:20:38.224606+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - Macau Business",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSU5LbkgzSWZ2amtxNUNoRWtlSkxDQ1FiRnYxNmE3d3gydjF6OE5IOEJPaVB5d0NBMEFaM20tU0RHZnZJeTRvVTd5NU9UYTkzM0ttM0lJYVloQkQ5NmdTa2kwMzJUSmZtWmdwUnMyTnNUZTE3UmZJMlJrUkJfSWlud2dxdlZsY0FMcHladUZ1NXd5MXE3WnpWTkVOejVFaExCaThsYnl3WlB3T0FVTU16UWl5cENubDNKRlE?oc=5",
-   "date": "Sat, 19 Dec 2026 16:16:55 GMT",
-   "vu_le": "2026-12-19T21:10:56.922076+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era - Nikkei Asia",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2pmSmxRN2FpYkVGaUVnOFZOWlloQ2FrdjVrZXFqSzBjUU8yMUZ1T2tlQWhJZ1c3cXcwUjdTQUQxZC1qRXEzeklUeE1jMGdYUzBBdWFUSk9KMUd4ZG8tUUNqTFNlVGlFN2JqQm5FYndtS1E4UURqRlNzc3dUWUxhMzFEWnl3SDNkUzhhUWY5LTRacmNYZW8wbjFuYU83MDYwdEN5dkJxRFNmZzYyRXJra0JZUWc4THRK?oc=5",
-   "date": "Sat, 19 Dec 2026 21:01:00 GMT",
-   "vu_le": "2026-12-19T21:10:56.922076+00:00"
   }
  ],
  "erreurs": []
