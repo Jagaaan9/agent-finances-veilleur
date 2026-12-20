@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T17:20:38.684302+00:00",
+ "mis_a_jour": "2026-12-20T17:30:56.409422+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43881.19,
+   "prix": 43862.76,
    "devise": "EUR",
-   "jour_pct": -0.57,
-   "mois_pct": -22.32,
-   "volume": 102.06146286,
+   "jour_pct": -0.61,
+   "mois_pct": -22.36,
+   "volume": 103.27874747,
    "volume_relatif": 0.49,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Kennedy on export control changes: ‘This is pancreatic cancer serious’ - The Hill",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFVGSWprT3M2ekNsSThKZVZjT196VFdDTlJ4UW1tbUxYa1pJZzdnTmJxaExXWGY0c3FoTExRRUU2UGp2NG03SjMyRVFTMlFRQ3pRdnhteUE1MWVTMkJIb1JlUUo3UkpUc29XNzRwa2cwRzhoVV9DZXJUU1RmZ2pKem1ZWGHSAYoBQVVfeXFMTlladXBVREU1ZURReFROVnNDU2U3a2VCZXExSTdMSzdramtmbHBhdmdWYVN3YkJUSVd0SHBLR0MxXy10eTM4bkZQeGZIQ21mTTdyWUozRGFzSUN2UmphNXhzTWpoY3JSd0pYNkZLSWdJQWNfMlBOWVJNbVZ6NERNR3U4dWJmcmVld3hn?oc=5",
+   "date": "Sun, 20 Dec 2026 17:17:00 GMT",
+   "vu_le": "2026-12-20T17:30:56.409422+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate passes AI chip export controls package and sends it to the House - CASRAI",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWW8ybU5IRmhYN0ktZk9vbHN2MDY5a2ExYVFpUzZyZ0tCSHZaUHRUVlJhNWhWcVJwZ0RiVGNtbUtiVFN1a2ZrQUJHdnpmeUZPMklhNlc3OHpWc2xWaWNHRjBWTnpqSThUVmdJekMwUEdJTncwMW5aT2ZVNi1lcUF5MGRTSTg5Wm8?oc=5",
+   "date": "Sun, 20 Dec 2026 17:30:03 GMT",
+   "vu_le": "2026-12-20T17:30:56.409422+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Two Trades for Today: A top defence player for a 4.25% upmove, a mid-cap NBFC stock for an almost 7% gain - The Economic Times",
+   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdFJCdWUxNDA5ZE5yMkNoNGd4OGp4MVJxczlET0p6UTYxeXowZDFKRjNEY2p3ZDdidTJ4SUhNc1JZZFEyTVZTSjZld3NFMUhJbksya0Y1ZlctZWJ6czZpSFFxYlF6aHdlN1g4eEppT2ZNMlN0c25DeWZRSGF1a2RNZzJRSFVOYVFMeGZGbTV6dmhQWEFXWHhnYTFfNFU4WGFNVGt5ZGg4WjFCbVU3dVg0aFByTHJzVXp0TFpKRHRaUk5xSnlKZWVDSWpYRzF1VDEtb0RnYndWc3pPbXkwVElFeE0zQkp1VVJjQ0VaWkU5NnBXdG84R1hfZjJVY19OcHVLbjVlMmlB0gGLAkFVX3lxTE9xMl9JNDI2Y0U5UFpVYWpzb2xYMkJFSE4zX0pkTkdYSGQxMHY2aERHQ0YxQ1o3ZUpQSElYNzB5M1kzX1k2RG1TNnZrb1hra2tFUUk5NmNFS3VvOEFxY1VOekVfd0ZRd0RUVWx4TUdjeWtuM1Q0TTFEQklGTF9kUnlERlNDdUFUbUpmT0VjUDBYampOUzJjVlUyZVh2SDRCSk5qSXR1RkdnYTdHeU9FZENISWxZVjI5cy0yWHBUY3ktQ1J3YWhubUlSSTlsWmlFSkxLV0s5SENJaTg4bU1UR2pPZEhtSldMQXU2bnowa2tHZ3pkNnU2azgyckVjbWpreFh2WHhWMldDd2lXYw?oc=5",
+   "date": "Sun, 20 Dec 2026 15:46:49 GMT",
+   "vu_le": "2026-12-20T17:30:56.409422+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Faces Two Major Options Expiries Over Christmas. Could Volatility Return? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTBmdVBFODF4UExhZ3lJbzR3OFpxUHpheWRLNmxoejFaLWpqYi13ZkMwZkZFZzVyQkRGM3p5WFNYamstRDllUTBOc1BKc1BnUnBJSFVOUzk5OU9LazRPcGV6NmhRVlFyeV9GQ2lsbUhiSmVWOVFhSkxYTTVodzAxMzg2ZG83Y2x6S2lyYTBiNGowSVFuTkhnVGk1Y0Y?oc=5",
+   "date": "Sun, 20 Dec 2026 15:48:25 GMT",
+   "vu_le": "2026-12-20T17:30:56.409422+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "La BCE serre la vis, l'IA relance les marchés - Le Revenu",
@@ -6538,35 +6566,11 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFZKWDZlbTRTSnc0U21nbTJnbXljM2ViWXVCVmhmS1VzcHhuQ18wa29tMy1pYzd1MVBOVnZLTUdab2R0Y0p5dUdyLUxhWUF6Vl9aRTZUTnFQdC1kLUlLeTJZV3I2LWF0NkpKTXpMTlFvQ3F5MHZicFYwcDNhSEZqTDBQd2M3djJNWkVaa0VvbWUyUWpTX2RNRWtOQU90TFZKcktBV1NRdzlncWM2bkxN?oc=5",
    "date": "Sun, 20 Dec 2026 04:07:01 GMT",
    "vu_le": "2026-12-20T04:10:40.798411+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 20, 2026 at 12am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemtWbk1Hcnp2ZEt4SFc3ZUlPZGhCMzNEQ2VaTXBFRWVMemJ5YnJyVFdOZWJ4blNVemJHWHlMOE5OUDh3UmZJWXhXSkpmMnh0MlRGUThhR25VMGtDR0dtZVlOblozaDNmaXl4VjNyNm9xa3ljQ05ldzVmS0FzS1dNNUpKSlQ2NzF6clRtQW9BX3pQNXN0d2wyN2lia2tRUzhqemNXRVRqR1U2SUdTNGRZa2daOGxMdw?oc=5",
-   "date": "Sun, 20 Dec 2026 04:02:58 GMT",
-   "vu_le": "2026-12-20T04:10:40.798411+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ2FnZWxxdzVVTVZHanJkM2c5LUZibzVuQU5pZ05rZTl6LVdhYzc2b1RqVHZBQ0RwQmIzU0VQV29NRXNfX3VKdVhxZGRMZzJxZ1FFVXFVbkd5VUF6QmM0UHI4MGtfVHotS2syRDJrbi1rMHJOZTZxS0R3R3RfUUYxNnBtSFI5MFBUZ0hSMGlMRkJNakJFWHNOSWRkeEN1STA?oc=5",
-   "date": "Sun, 20 Dec 2026 03:20:00 GMT",
-   "vu_le": "2026-12-20T04:00:40.826963+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: Could 10,000 Dogecoin Ever Be Worth as Much as 1,000 XRP? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRGtGdzFxSkw5aU14czRpbEZFbTNRM095cXRXN2w4MEt2YVByQjdnTW41ZVBsRk1QU0IxYXIzYktacWg3NGhlblZiUVQxS3VnNnVQQVZ0dUNzUmRRZThsbjBtZkx6Wl82ZGx4clNaazRWV294WHAyM0tjQWRGMlkyNWxYdVlRellyOWJzUzNDdWhWVzBXd2NrTGRtZGxKUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 21:13:25 GMT",
-   "vu_le": "2026-12-20T04:00:40.826963+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "La cofondatrice d'Anthropic, Daniela Amodei, nommée la femme autodidacte la plus riche des États-Unis - Issues.fr",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlVkZF94YjJySlJkMFhvS09NbGpiZFkwTFhjd3I1YkxBX3ZoT0d3UG5PTTNVeHBhS2d5aDgtZmhHTlBVRnlmMUw2TW9nNEpMSUFqM0Ntb21WTURIZmg4Q09OYmY1T2gyZElqM1c3em12a1NxYTZoSDJFSFYybmNyYWNYcUFqSWx2bEtwYi1pTmNfRHc4ZzN0S2Zmd2tYNXVPR3dIZ0JSS2JuZmU2ZHlmS3lYTzVSYVlH?oc=5",
-   "date": "Sun, 20 Dec 2026 03:44:10 GMT",
-   "vu_le": "2026-12-20T03:50:40.376344+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+ ]
 }
