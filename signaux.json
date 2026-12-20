@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T01:40:38.233419+00:00",
+ "mis_a_jour": "2026-12-20T01:50:40.403224+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44100.55,
+   "prix": 44015.81,
    "devise": "EUR",
-   "jour_pct": -0.07,
-   "mois_pct": -21.93,
-   "volume": 2.73625759,
+   "jour_pct": -0.26,
+   "mois_pct": -22.08,
+   "volume": 2.77808378,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street bets on Chinese stock market recovery after bruising 2026 selloff - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOUhNUWJGcmZJVjRrZm1ZaFZPN3MwNUNabU8wX3c2OExyQjVuMEQtdE0zLTU5VF9qT0FCMnE3eWRIUlBiUUprTUZ5QXE2R0JScExmV3ctRnQ2OEdtWnhMdkwyVERlQUJlY0ZjUXpnSlFFYWpsNDZoZUozbmdVYi1MNklBNGY4QloyRkI1dFVCZWdzamo1NjRNZGVqUjlkSlEwcGFvd1ZzNGJQZ2NqcnNydkZsQkhJNnZCZi1xZnRpR0RmeWZPSDZ5TTBtUEJRVDg?oc=5",
+   "date": "Sun, 20 Dec 2026 01:49:22 GMT",
+   "vu_le": "2026-12-20T01:50:40.403224+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Ciclade : comment retrouver de l'argent oublié - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRDNmUkF0eWNpakZmdUp6MmlDbERfMlFEelpFRjVYQWdiSDllWG1FeEZUNGhEVDhuN2w4b3VCU0tnV2k4ODdxVzBtcFVQeFZaalpwdkREU18zQXQ0LWpIbzREcDJDeWUxd0NLbmt2MDd2a25kdXhFOUk0ZkhLdmtMT2xBRzgzXzF3YTZYS0NQVUZ6eFJrTXVWbnBZWFVuTmNDSlc2TjJSSlo0RTZWUlprd2JtV3ZYQURUM2JwZm1hOVg1d1ZKb2JyZ3lxbGhHeEx1LU44SEJ5RzA3UQ?oc=5",
+   "date": "Sat, 19 Dec 2026 10:01:00 GMT",
+   "vu_le": "2026-12-20T01:50:40.403224+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Datacenters : le coup d’arrêt de Barcelone - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHFlSFhQYi1hUmhlc2s0NDZ3ZWhxNDlHbzN3T1pCZ2FyMFZ0VFZMMjFWbllzckpxeUFaa0prTTlqMFBYZzRUWHBIRDg4c1lxRGhqVkxYcW1LY0doMDljTWZaYzkxV0VCYWFyN2RfNEtVZU9zWmZyc3luS2VTcXdDZmZFWmdFcFc5a3Y3TktfRGV6ZHFJeUdLaw?oc=5",
+   "date": "Sat, 19 Dec 2026 10:00:00 GMT",
+   "vu_le": "2026-12-20T01:50:40.403224+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "“There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped Contracts Mean Fewer Blowouts Ahead - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNWxrM01hVEpnRTlYd1c1U1ZsNlBfd0hlbWNfZlo5dWJkVUxPbmE3b0xMLXY1S19aUTE2N2FTM2oyRy00UDlGSEdZQ3hHT3Z4OWhzT0txRFA5NFlVM1NmUTBtYVNpcUZ3QjAtNTFHd3NfZ0NxNndrTzFQX0J5R21raHU0N2hPUmJ4OVh6MjdyZw?oc=5",
+   "date": "Sat, 19 Dec 2026 23:21:03 GMT",
+   "vu_le": "2026-12-20T01:50:40.403224+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Down 81%, Is Archer Aviation Stock a Buy for 2027? - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zM0c5ZUJrX2ZpZUNzZ3V2VkhZaHVOby16UVZhVWZXZlZPZnlmQjR1Ml9vTlg3dGZ0cXJFYXNWeWg0QUVnd2Y0SVh4N0pIbFRxZW12R0NuSnBZTmVscWdQSURlYnk5b3E3ODFrS19pX2NoTFJyMWJqUnhB?oc=5",
+   "date": "Sun, 20 Dec 2026 00:39:00 GMT",
+   "vu_le": "2026-12-20T01:50:40.403224+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "rANT Price | Anthropic Tokenized Stock (Reality) Live Chart - Bitget",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdEF1MEh3aW9FcmJJQ2NTb1pRblNXMWhDWDRncEIyVy1SVkNEWjRHNlJROW11RUtxWVJreXpzcE96OHFxOG9heUpsTk15YXFYTk14LTFkY0lQWkFQS1RtM3VtZjlOTzlnNWptN0hyOXFabE9mb0pReDFzUXFRZ3ZmTHJ2Yy1qLURqMzNfNDdIZ09TbFhiNzlDX21tMWJMSzA3Z0ZScmxGd3AwUkZnV1VOOGVOM3N6ZUE?oc=5",
    "date": "Fri, 18 Dec 2026 15:06:02 GMT",
    "vu_le": "2026-12-19T14:10:39.721757+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Ondas Lands $500M Deal, RTX Bags NATO Contract But Defense Stocks Face Selling Pressure This Week - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmhMYUQ3UGdsdTNXZ3cta1ZWejNtNXZCQi1zc0hkclJIZ3J0aHZMV0tFNXdHaXZlZWFEV3ZsRmtFZ3VYdUdjdF9zdUZhZ0h5MlFTRUpqQmhlQW50WG5UWlFveFV4WUg4NTMyUC1pME52RURTUXVzd2xjQmItNTI1UDg2RjBzcXJiVFFWRk9tNkpjU2Nj?oc=5",
-   "date": "Sat, 19 Dec 2026 12:00:00 GMT",
-   "vu_le": "2026-12-19T14:10:39.721757+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 19, 2026 at 10am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa2JzR25fMDd1VDM2TTVQWG1CdnZla0ZOc29PbUhZUjJWNENpb25WUjJZenN6Vkh0Z0VLQ2tOaVk0TDlackk1U1lSV2NxOFVGMFZmT3JXSkZTbmZQZGhMdHBXWmx0bWFnOTVJb3lDazF0WTV2SG51U3ZjM3Bhb2ZiT3RyMFFJX2VHVTRQdzFFaU9HcmRoakR0RWNvTTNDdHl1RllWMTdjdEpfQ0drNkZN?oc=5",
-   "date": "Sat, 19 Dec 2026 14:03:12 GMT",
-   "vu_le": "2026-12-19T14:10:39.721757+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Tops $47,000 in 6% Jump as Crypto Rally Wipes Out $313M in BTC, ETH Shorts - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLUZXdTN4eHFpUUduZURRVEhaYVlDeHFXVkJxU1pzM0YzZmxsVXFhV094SlF5Q0dnSmhlUTN4VjFJZnNPNkE3eEFFaUdoUk9VRS1aLU5Eenp3enZaYXEyWXRzSnJsVl9vOGRqa2Q4OVRQb0VkQzZKRVA4UW1sQjNJeFhiekFqdzR6OWphOS10aWpxX2k3aTQ4REl3?oc=5",
-   "date": "Sat, 19 Dec 2026 12:57:32 GMT",
-   "vu_le": "2026-12-19T14:10:39.721757+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed envisage de nouvelles hausses de taux en 2027 contre l'inflation - Bitcoin News",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcC1tbldHLUkxMGdvVDNHb2FHZ19YTzN0bTNfR0JWT1ozczdQZUxkUjdVSXJXQVlHb2RRQ1JCMnFWX0RKc3dRWFc2U3FtRHQ1cC1zUllLNEpfZU9xU3ptcDI0blNlLXMzVGlZZlNsUUdVYl9na25IU2gzTTV2NnZUNHRpcHlMcUpDc3VZUmxVY1JxbERXNkRaTENKOXBZNGZheHR1V2lGNncxRDQ?oc=5",
-   "date": "Fri, 18 Dec 2026 23:56:26 GMT",
-   "vu_le": "2026-12-19T14:00:38.644334+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Hausse des taux de la BCE : votre prêt à taux fixe est protégé, mais ces 2 formules risquent de gonfler vos mensualités - Bourse Inside",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNenRrVVpscjRBVjVzWlc2LU8xeGl4NHFCLVhzX2NBSlVSTlVnY2l6RjBHdWs2cXdtS25wNHVwRnJPdi1qbGhGUFlfM2V3MGRsTmtLb3lYWDJEcTdIVkw5bTlLa1drcy1wSHpBaE1wNE9KUlJ5NkdRUHZCSVNJcVhvV2V2b214Y0xDdkFPaXJDSEpQNndseHQxbng1Vl9hVDNmNWhoODNHOTROdnFjT0Zjdm1sWVNsbGt3T3RQc21tZmhXQlpJQWN5TDl4TGdmU1YxNC1hUHZVWG5PRTRQakFLZ040R2U?oc=5",
-   "date": "Fri, 18 Dec 2026 20:09:48 GMT",
-   "vu_le": "2026-12-19T14:00:38.644334+00:00"
   }
  ],
  "erreurs": []
