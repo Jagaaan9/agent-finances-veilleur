@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T17:10:41.093751+00:00",
+ "mis_a_jour": "2026-12-20T17:20:38.684302+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43867.66,
+   "prix": 43881.19,
    "devise": "EUR",
-   "jour_pct": -0.6,
-   "mois_pct": -22.35,
-   "volume": 101.95867394,
-   "volume_relatif": 0.48,
+   "jour_pct": -0.57,
+   "mois_pct": -22.32,
+   "volume": 102.06146286,
+   "volume_relatif": 0.49,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La BCE serre la vis, l'IA relance les marchés - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMG9rSWR1S3FBSzRUQjdMRjlERnc0aTBTNG9MMUhVOGVpdGlPcU1ldlJTRnptV2tDN2dlM2lsYUtfSHJ0QWZVSFdpclZidXpEWVd5X01BMlQxLWh5RThVQVBLNXhLS2hFVVNwb1FKaFlydWZ3YWpXTXFaTG0xb291VmhneGVLSDVYMVVoY3ZLRE5KTGlSdkhEWk5zaVJuQk5L?oc=5",
+   "date": "Sun, 20 Dec 2026 17:11:00 GMT",
+   "vu_le": "2026-12-20T17:20:38.684302+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Suppliers face delays amid US scrutiny - Taipei Times",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FQUVTQnQtMUZSa3VDMGxVdlZ5STNhUGJQTk5BVnhLcEdSVFdoZHBlOHY3ZmdoMXlyRHRRUmg4b1lfVnZocldoaDVCSmZySS1HMDVLWjNBTUhKYm5CTjJ5THRWOENWSEhQVjFBYmhNMXZnN1h6TXc?oc=5",
+   "date": "Sun, 20 Dec 2026 16:00:00 GMT",
+   "vu_le": "2026-12-20T17:20:38.684302+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Does Restored ACA Subsidies Change The Bull Case For Oscar Health Stock (OSCR)? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVVpNaFc0Wk4tQ3JwcWxMVk5tXzlrdDFhd3hVNUs5ZEh6al82ZU9kZThZS0U0YlRGWWJtOVJRc2lDYWJnUWlzRmRhUDQ2R1NmdkZpdHNDSldiams4Znp6SWtYLVQ1OTl4a0JsOUNnMnB2SjVZZ0h6VGxwTVdrZHI0ekozSGR0cUZwaHAtWVJqQjVOaURISnpJLTlTZnBST000Tmk1ZnAzR3JsU28yc0ZNb0YzNEJLWUM4ME5mZGpkYUtWOEpyTXllejFB0gHPAUFVX3lxTFBzOW9WSG5Kd0VNOHdrSk5yM0h2SHdvX0NCN0ZWY3FhdHBBNUQ2XzZXdE1Idkk3MHB4cjhyTS1QSG1BRzJ3Vk5WN0dLa0VrQTFSV0JUeWhmcGdJcEY2LTlTWTNiejRmZDF5RkxNQlBRUHQtMEdxU2t1WHJISnBVNW02bk5KMU1JbHpTUW5hRE9JUWY2dmVYUG1KR0ctMXBhYzJ3aUdRdWdvYjZCMHRMQnNNaVFyeEwtc0RSOEdIdWNmT0d1U1ZuaUl2S20yRXR6Yw?oc=5",
+   "date": "Sun, 20 Dec 2026 17:09:02 GMT",
+   "vu_le": "2026-12-20T17:20:38.684302+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Will Connected Device Growth Change ResMed (RMD) Stock Narrative - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcDJkZjN3bEJXR2xTTU9FdnQwVWZYUkJxUFBNVzlGZENYM1MwN1N6R01Uak84cl9CZVQxaUhsVWZVTVlUMTZ1VEFyWjlqbHBHeHBsWXExbk5kaFRzOHZ4Z0VKV2RGQ19iempNcmtrNHdfQ1JCbmNUcnlaQXJCX0tVTzlkVVd4aDJKUzhScHlxQ2FoZkhjcFRsYW01RXFJZGU1SVNVQmNZdXhSYzlEdXpHNXdYQW9FUER0bmp5QVMwZlV5QdIBxwFBVV95cUxNX3dCNHF5UWJneS1iZndLSGFyUDRJN09CZVQ4c2NNaDVySEhreVdEZ01WWm5nUEVoUG13SWJoSDd2SExPbTdCNEFXMS01YlZqR0Vma1E3OElMOGg4R1IxV0t5VmZQVjE0U2gtdU9jOF9QejRnRGtzbmhqTDlpTGhzWEN2WjZCdDIzT2diUmVHM0RIX2Y4dzloeEhvR1pKS0VaUWhYQnBGbW56bTVDYWlRSUVUXzV6ZG1PM0RXTkRBenlaRXZ2LW0w?oc=5",
+   "date": "Sun, 20 Dec 2026 17:09:33 GMT",
+   "vu_le": "2026-12-20T17:20:38.684302+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "ScanX - Stock Screener & Market Research Platform Built for India - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE1Ma2JqczJwN00yaEpoM2hGdzN6VjJkdmEzcWxxVTlQTWZjWUVDUjhrZGxvaDFUaEk?oc=5",
+   "date": "Sun, 20 Dec 2026 01:45:57 GMT",
+   "vu_le": "2026-12-20T17:20:38.684302+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Promising Defense Stocks To Follow Now - December 20th - MarketBeat",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVVVEaTU4T0x3S3B6STJicWVSMnNSOF90aF9WdGVFV2NMS1BkZTNVTHBZT1pkaEZ4Y21HcjFWQzlraTU0TzJ0V1d5RVFYMDUxVVRDeUNuV0hoM1phYTFjT3ZIVTJsSEFCbC01T19UTjhPLXFNcndkX05Wc2JZMzctSXhUNEJWRm5FRG83cS1Vb1VtZ0xhZy1DOEVHVjdxdDA3QjAxTl9aMVpUZEd4SUtwWQ?oc=5",
+   "date": "Sun, 20 Dec 2026 17:14:13 GMT",
+   "vu_le": "2026-12-20T17:20:38.684302+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Perion Announces Next Steps in Merger with Affle - Business Wire",
@@ -6524,48 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTlVkZF94YjJySlJkMFhvS09NbGpiZFkwTFhjd3I1YkxBX3ZoT0d3UG5PTTNVeHBhS2d5aDgtZmhHTlBVRnlmMUw2TW9nNEpMSUFqM0Ntb21WTURIZmg4Q09OYmY1T2gyZElqM1c3em12a1NxYTZoSDJFSFYybmNyYWNYcUFqSWx2bEtwYi1pTmNfRHc4ZzN0S2Zmd2tYNXVPR3dIZ0JSS2JuZmU2ZHlmS3lYTzVSYVlH?oc=5",
    "date": "Sun, 20 Dec 2026 03:44:10 GMT",
    "vu_le": "2026-12-20T03:50:40.376344+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Procter & Gamble CFO Says “You Win From the Top” After Years of Chasing Low-Income Shoppers. A $15 Billion Opportunity Awaits - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMUp5UHRvZ09SZnlQSm8zWVNrTDZkZ2t3b202bXVyNWpRNzU3azFFU1luUFAyRDNwcmY0OUtnWVlFaVZlWEJYTUljbkhxOTE1VWxnYmYxbW02eUIyemV4Z1ZkZVpsMndpcWY3OWJnQVZmOUpLbTlac0xTUVEtZkoyTDByTGhmYUNxa0hDU21mVVZuRVJjWEQw?oc=5",
-   "date": "Sat, 19 Dec 2026 16:50:12 GMT",
-   "vu_le": "2026-12-20T03:50:40.376344+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Stocks to buy under ₹100: Central Bank of India, Bajaj Housing Finance, GMR Airports by Sumeet Bagadia | Target price - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNd3NRTGlQOVRqS29wNzZaYzdKMGlfMXZ4T2MtazBrLVFvaEgxMjJheVh2MVNyVnBHazdpcldqQ3h1V3JSUFBLMU1DRjYtWmJSbHhUaVdRaHFRZXBBMmpBa0NTczl2RlFvemZJQUpOcWpNSUVqZXQ3TUlFdEtQQWdpdzdaVGdpRHppUnppV3FOOWRSNUw4WTZsVmZmYnlzcUxBY1l1TFE4dnNuTjVmRkJJMXBEQ2xvaWItZnRsUEZQWWJhbTBZSm1waVFEYzdlUm11WmpYd0ZjTVZrMENNZTJnaUhEVjZ0T1Bfd0I4UUVSQ2xyV1NLZTNKR0pJMEJ2ZWxTZVJTa19nQmVFTjk5aXdoNXlB0gGXAkFVX3lxTE9GM2FoWjFHSU1pNkJwbTRhcC1BN0RNYlNOM2V5amRPb0pxc2xSVVFOcE1ObTNzbGl5c0hoSDFYVlpHenU4X3g3SVNLTUZzR3ROT2p6MkozV0ZtRmJLX2dUZTNkVGV2OVpwQ19teGtxaG9ELTJDRjI0TWhLMkZURmxhM1dkTUthaXgtaGdQNlZZT2c5WFJxM1R0Z1p1NWJIbEotTlZJcWN0TWRoNUJhdG5HeGt0VjlZeWd1dG9qUlJpTktiUDB1YTlOREQxcGFkdlZnUHBNNnVjYmwyNWpjb3MzTW1WTDlTMTE5cnkzbEUzTTd2Y3NCT2FUdERQSTJCcWlQX01wV2dUXzhUM0NSa0VpWDdISGFfRQ?oc=5",
-   "date": "Sun, 20 Dec 2026 01:00:25 GMT",
-   "vu_le": "2026-12-20T03:50:40.376344+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "The Voya GPMM ETF Series Q3 2026 Commentary - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDRmdS1hSjl2U3VRbWY1RkZnQmJmS21fSld6Wkg4eVlvMDhFMVB2Q1JJTUpXQi00eHRIbTJ3dnp4bUxmaUw3aWJqYUlNUnU3bkJlTF9BWllwTkkwS2dQUTVGaWdNbzRFWmJ1cFd5eGMzNHVGUnNoNzJoTzRvNXR0Uk1kNFVnUFlZbmp1bw?oc=5",
-   "date": "Sun, 20 Dec 2026 02:00:00 GMT",
-   "vu_le": "2026-12-20T03:50:40.376344+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "USD Coin Price (USDC - USD) price chart - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FWk05VDg5QW1NY3VsQmNucE1OVUZPMDJlc1dHRERqVzk1VFhqNkNXOEhaWWdUNk1VcTA2QmpnOUM2ejJmZF9XcWNnLTVoZU83X2ptcGJUTkdvWDFUdWdqS1EzZmphZw?oc=5",
-   "date": "Sun, 20 Dec 2026 02:40:38 GMT",
-   "vu_le": "2026-12-20T03:50:40.376344+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMHllRTBDNWJVSFlSLUNjTTcyMDNqYm9fSE1CTjE4S0YzT1IxbEMxT0hOQ3E1aUJLSld5VXlwN3VRYXNkZzRvWk9Ed25tTXl2ZkZyUjRKYzRaZjdRc2JjZHdGR2NsV0szb2lkaHIzNVIwLWZuNlhtaXJSSjludkxkMDNEaDg3bGlmMklZOFRTWmVOZ0pEcm8yVWN2Ri1abUdtZ0N4by1CMm54X0NuTGN3cFI2X18tYXFIcEVvZ3JvZVNiQkRENnd5N3VVTDhSOTF4cGdKODlaYnRjSTFTaFN4SEszMEwydUUxQ1lQSUVuZmtzQ2VPclVCSDEweEE?oc=5",
-   "date": "Sun, 20 Dec 2026 03:20:00 GMT",
-   "vu_le": "2026-12-20T03:50:40.376344+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Graphique action NVIDIA en temps réel - Investing.com France",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84Mkt2bTdrc0ZZS25TU3VEbnFxd0FKOVhJSElVLWJoZmNSN2hBMTRTZVpBNzh4cTRzRTFydGdxZ2FEWUZyNFNnY2VXVU5acm9UbkdubWUzek5ZbWtUZEoxMQ?oc=5",
-   "date": "Sun, 20 Dec 2026 00:42:55 GMT",
-   "vu_le": "2026-12-20T03:40:39.443003+00:00"
   }
  ],
  "erreurs": []
