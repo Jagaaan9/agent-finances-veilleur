@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43973.44 EUR, jour -0.36 %, mois -22.16 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43913.05 EUR, jour -0.49 %, mois -22.27 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,13 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic just turned up the volume on its OpenAI rivalry - Yahoo Finance
+- [Bourse de Paris et Europe] Vente de SFR : les parties signent un "accord engageant" en vue de la cession, toujours soumise à autorisation - Bourse Direct
+- [Bourse de Paris et Europe] Lufthansa tente d'amadouer ses pilotes, DZ Bank salue un signal constructif - Bourse Direct
+- [Bourse de Paris et Europe] Le chanteur Gims jugé en mai à Paris pour corruption de policiers - Bourse Direct
+- [Banques centrales et taux] Prix de l’or aujourd’hui 3 657 $ : PCE à venir après une deuxième perte hebdomadaire - FinanceFeeds
+- [Crypto] Crypto Stocks Plunge Amid AI and Quantum Fears - Briefs Finance
+- [Crypto] HYPE price on Dec 19, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic at $74: Mahncke and O'Malley See a $30-to-$122 Valuation Gap and Won't Buy - BigGo Finance
 - [Marchés mondiaux] The Week in Markets — Nasdaq gains 5.5% as Brent crude tops $90 - Antigua News
 - [Marchés mondiaux] Wall Street Strategists Adjust Forecasts Amid 2026 Market Swings - cwibc.co.id
@@ -458,10 +465,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Weekly earnings results: Jabil surges on guidance while Micron, Nike and Accenture disappoint - Investing.com India
 - [Crypto] Dogecoin price on Dec 19, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] CNA938 Rewind - Market Brief (27/10): Anthropic IPO – Can the AI funding race deliver returns to investors? - CNA
-- [Banques centrales et taux] [Chronique des marchés 2026] Mars, volet international | Le pétrole flambe de 50 %… malgré le statu quo de la Fed, Wall Street recule de plus de 5 % - www.theconnectmoney.com
-- [Rachats et fusions] Skyworks Solutions, Inc. files Form 8-K/A to present financial statements and pro forma financial information for the completed acquisition of Qorvo, Inc. - Nasdaq
-- [Rachats et fusions] Bondada Raghavendra Rao bids $313K for OTCO's public float at ₹20 a share - Dealroom
-- [Rachats et fusions] French telco trio sign binding deal to acquire SFR - Telco Titans
-- [Rachats et fusions] Bondada Raghavendra Rao Launches Open Offer for OTCO International at ₹20 Per Share | EquityBulls - Howl.link
-- [Rachats et fusions] Motherson to Acquire IMI and Akebono - Machine Maker
-- [Rachats et fusions] Niks Technology Discloses SAST Deal for 25.73 Lakh Shar
+- [Banques centrales et taux] [Chronique des marchés 2026] Mars, volet international | Le pétrole flambe d

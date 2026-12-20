@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T00:10:49.865328+00:00",
+ "mis_a_jour": "2026-12-20T00:20:41.884569+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43973.44,
+   "prix": 43913.05,
    "devise": "EUR",
-   "jour_pct": -0.36,
-   "mois_pct": -22.16,
-   "volume": 1.16984897,
+   "jour_pct": -0.49,
+   "mois_pct": -22.27,
+   "volume": 1.30538818,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic just turned up the volume on its OpenAI rivalry - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa3BCOWRpbno3ckdKcTdVQTZtWTlLYU5SQnpDRHE5T0x0aW9rQkVNUU9OMTNENEVWc3M1Q1NYZEgyWWwtRFRwcTVtX29tajdqOENmQ1htR0kzYjdpa2RZU3pOeE9hUlpCRTdTT1Y5Q0xUTHpBVzFnYUU0NTVRSE9LOHlOOUxKQk5Dd1VBeTZuSy1vYkJaMEl2cjdKNGpNTFUz?oc=5",
+   "date": "Sat, 19 Dec 2026 19:33:00 GMT",
+   "vu_le": "2026-12-20T00:20:41.884569+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Vente de SFR : les parties signent un \"accord engageant\" en vue de la cession, toujours soumise à autorisation - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNWmV0U3BoYlF5YnJFWXRCcTA2SGtPc0xQVTctMGY0T3RrdE9BR3VlR2U5Yk4wNWNIbTJqZ0RBWDlua0IxRXdmamlCcjQ0VEc2VUVnYUdCd1A1RzNaRzlOWFhneXFFY3BGRjR6WWNxMTJuSWstOGJTS2tybWhja25MOTA4QW16Skl4bUpnTXU0V1dWV0RDYUZldFNRb1dkZjR2Q1p0MTZCTlhhNzZFQnpoUlg5M0k1alhuLUg3b3hGblA5Z0lXSjVZUnBWWkN3dk1Ta2xsYzUxc3ZUOTUtTzhNbU52SWJwMm9Oc0ZQUEJKOThPU3V6bWZ1WEtPRkN4amxoODdCYk9KbGdwaFh2R2dnU1VGRU9YMGlfWjhkb1NzQ2EySWt4LXd6TlRXRlE?oc=5",
+   "date": "Sat, 19 Dec 2026 12:06:00 GMT",
+   "vu_le": "2026-12-20T00:20:41.884569+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Lufthansa tente d'amadouer ses pilotes, DZ Bank salue un signal constructif - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPQ3Z1SVNzV0VXaEJWNjhOemotZW1OQXJKaERNVVFtc0hyYjZka1hQcV9jNDBrQjBTSVJBVC1sMjJremV1amJ6TC1JNGVEdHFhb3BqandxRTAwam9vYUlMbkt2QW1YUHk1VWMtdXBCN0lVaU0tTVFxLVFMcG5xNURxWWNKWEFsOElKcDFMX1RoeTdTMUdhWGNkNmFhNS13SUdNTkpTWFlBaGhsVGZjZXMwaDB1blVfc1FKOXJlY0JlY3JXeVBja3VXcEJDQ3hORVZzcFEybEZxeEZ0cXJfaUtZMWNXQmpaMC1RNXdhWlVNNm5Dc253dWprWE5yOU1JYS15M0lOc1VKZU9sVmNfck14SnBKWkZlM1p5ZnR6aE1HUEpJN2lmMk14Zks5ZGdMd0FrZUxvOTMyT1VRbkFlZTIybHN3SHhjcUFEb2JtekpOYW5nQQ?oc=5",
+   "date": "Sat, 19 Dec 2026 07:35:00 GMT",
+   "vu_le": "2026-12-20T00:20:41.884569+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Le chanteur Gims jugé en mai à Paris pour corruption de policiers - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSy1iQmVVeEtfVXZ6UG1IdmJWbk9jZEJBS0VOOUdhNzZyTGR3VGd6ajdOeVE4dklReXZ5YkZiRzhnMnJjaG1UNXJpT1IzMmFNaDEtZDU5eHVUMEJqMVcxQjlQeERNWmxnUmRRTzNfaE1DTzdDZXpUS3diY2FrcWJoaWJjSlBuamZVclR4OWhabEV5Mm1ta1RrUUhiS2ZINjlvRjFVLUFIc0tadkRNM2lvX3ZFZTlXaVgzYU40Y2p1SndVaGZjNU9DR0tvejd5eDQ2a2k1ZXpFQzRmb0hwWEFESWkwZUgtT0FqRno3dGd1X2JMT2VK?oc=5",
+   "date": "Sat, 19 Dec 2026 22:19:00 GMT",
+   "vu_le": "2026-12-20T00:20:41.884569+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Prix de l’or aujourd’hui 3 657 $ : PCE à venir après une deuxième perte hebdomadaire - FinanceFeeds",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZjFsMWlVTlBfay0zVWxJZ08wQU5SaFpDTU1nRUdJbTNMWl8wb21KSVRPTmdYYzNqa3dtNUpQN1FYbTNqT0xrX2VyZEVNZFhEYzZ4elVOcW12YlFHZWIxc3hHNUFFX1JKZHNONC16d3hxUDlfa0FMZjBBaXNqZ25MM3VrYkNpUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 09:10:06 GMT",
+   "vu_le": "2026-12-20T00:20:41.884569+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Stocks Plunge Amid AI and Quantum Fears - Briefs Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmZpZy1ZZHE3M0h5QzB3Sm1xYlR0ejYwN2FfUHdKNEtPdmQzVWREYVlENEwwXzVHa3ozQXprUnZPenpNdWNKLThxSHJNUWY2MXNhLXFnN1NzbnJtT1RnaXpRUGhpMTV6Qk0yaVdQMjdjNUV2blNuTWZPYlRCX1pYUWdpN3N0dXVGMm9BY2lUZTdBdw?oc=5",
+   "date": "Sat, 19 Dec 2026 21:10:00 GMT",
+   "vu_le": "2026-12-20T00:20:41.884569+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 19, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNkVHOVVEMXBuMWJPODR0ZFNkZ2haX1lmeXA4TV9MaU1kTTFBV0VfQTR2TElmRTd4eWN4MFhmNVUtWXlvejBEcV9VNmhKZDR2bExBMmRyZEpaeHd5NkcyOWRxa1pkQ1JFZWpCVW9Ibm9vYy1QdURTa1o0ejhjUEJ4M3F0ZFMwWGZMNUxfNm44S2xkMFN3VG1hUkxMUENFMjhiVGxsa2pPaVppSXBtbHJj?oc=5",
+   "date": "Sat, 19 Dec 2026 20:09:42 GMT",
+   "vu_le": "2026-12-20T00:20:41.884569+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic at $74: Mahncke and O'Malley See a $30-to-$122 Valuation Gap and Won't Buy - BigGo Finance",
@@ -6517,59 +6566,7 @@
    "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ic3FzeFQyaEpjMXNXdENnNzR3SU5YdE8xTDR5RjZMVXJHTEhidkpKUGZ2NXhVNWplVVFuZDFZN0tZLWw0MzZGY05QQ1ByYzFDTFlMQTZWeUcxd2tmeURFeWdtc2hYbXZIVW9CWA?oc=5",
    "date": "Sat, 19 Dec 2026 06:51:39 GMT",
    "vu_le": "2026-12-19T13:10:38.819073+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Retirees Who Want Dividends Backed by Federal Contracts Should Look at These Stocks for 2027 - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZTRNVXJDQVlKcTRuenhQeHRBT1RZZnN3TU5lSEtidUNIVlZrOWFXQmF6d0RhT0plUlJVRkFDSFJRUVlNZGY5WlNUZW9NNEdsN1N1S1NNYnFreDEtUklCVTFoSkxlLVZLTWdaMk02akQ5cDFPWS02VXE1NldoS04yeE9KQWxjUWVzWVpkSEs1ZFhFU2NfX3JJTjg2VE4tYTRibEFMT2RsSlZLQTRlVzhCdHJZXzA3WFBPNUowSDY0OTRwZGxDdzVYTHNBUVRHbDgwRmc?oc=5",
-   "date": "Sat, 19 Dec 2026 13:07:00 GMT",
-   "vu_le": "2026-12-19T13:10:38.819073+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Update: Wall Street Notches Weekly Gains as Rally Extends to Third Day - Moomoo",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM0JKSFRCdnJsXzh6U2JWUF9ES05GWlhnNTB2RkRWUkd1OTNUdU9WRW9sSG1kd0g4QTRTUmFwSklsOVFRbmNJRVdqUUR6WFJKV0tKdGprMldvcFlCbmZQbkh1OFQwOW5CZG9MRkFnRHZiTWFxMEYxWWdWaGpBQjBrVU1zRUwyaklKX00zRS1icnBXRzYzQmpwYUFPaG9BRDgxUXItbVJR?oc=5",
-   "date": "Fri, 18 Dec 2026 23:22:20 GMT",
-   "vu_le": "2026-12-19T13:00:39.956534+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE puis la Banque du Japon relèvent leurs taux face à l’inflation - lnt.ma",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3dNd0ZBclRGUWlYQ0hzOE1wWkxYLXRKeC1zdjZQWmIyalBCTmFpT3pGMlVJOTZYcG9YbEplRU94dnEwX0h4bnlIRFJaa3Vha2tjVUZ3TXA0R1BxNVg4WjVCWm5HQzRRMm9rZWlqcy1GQmFNT0Y2NXlxU1FseUJfTHhTeXV2ck4zLUZmRA?oc=5",
-   "date": "Sat, 19 Dec 2026 12:55:39 GMT",
-   "vu_le": "2026-12-19T13:00:39.956534+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Lyu Yixiong Net Worth: $1.2 billion (December 2026) - CEOWORLD magazine",
-   "lien": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PQkdYVzkycVJHN3FWb1R3dFRFd0FwTF9FOGNVd09IN3RSMHdleW0zNnRJR0hwM1EyWFRSMUVPQVhhSmxTX3g1WHZTUGh1elM5RnRqaC1HR0J0andmdGc?oc=5",
-   "date": "Sat, 19 Dec 2026 09:21:00 GMT",
-   "vu_le": "2026-12-19T13:00:39.956534+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian Markets Trade Mixed on Wall Street Cues; Nikkei Surges, Hang Seng Declines - Hindusthan Samachar English",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0lvZGE0SzQyMkh5RjIyenBEOEZyXy1UbnhHN081cFhKbjZQUFBubmVZZjRNdlp4NXlsdzNXX3RPNWVCR08tQkRlTVBaNl9NcTRjRnZzc2cwOVBuODNKYklxa3JSaGFva3FacXoxcDZKemtrd2hwVzlJSW5TcGlPa3V2N3p6c0xRbVFKQjF3?oc=5",
-   "date": "Sat, 19 Dec 2026 05:44:01 GMT",
-   "vu_le": "2026-12-19T13:00:39.956534+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Axelera Adds KSE3 to Titania AI Chiplets, H2 2027 - shattered.io",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORUpyUWZLbEZFUGZid2tpZnpRM3Jjc0NnNFpZaUZSZ0NDZkxIYkxlR1R0VUM5WHhubGdqLXZwYV9ZOWZMV3huMjMtQ1BSYm9vbmFma3VydEViREdSeHc4RGJseTdjcnFwTE1zczI5dU5FWjlaX1Q1WE8tVnlzRFFZeWZaUjNrOC1HZU9UcWdnbllGOU41dkE?oc=5",
-   "date": "Sat, 19 Dec 2026 12:48:13 GMT",
-   "vu_le": "2026-12-19T13:00:39.956534+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Here's How Much Nvidia Stock Could Be Worth by the End of 2027, According to Wall Street Analysts - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQclQwcmQ2NUdOalZ6aktxNWdFeERLMkFRanFBWHFrR1lXbVhKdU1ZQmVKUXFhOG5XYVNMVGJha3p2MFlYMzhINEpkdmdHclBuT3o3U3AzcktZZGd5M2MwOGlqV19nTDMxXzJoMENIOGtmV3ZpS3VLb21DT2oyRXBjRjYzcHh1aDNRejdCVU5fc1gyUmZsTGlXdTdVR3FpSGE1WjU3YVJIVkx6QjBBS21qQVBHZTY?oc=5",
-   "date": "Fri, 18 Dec 2026 19:25:00 GMT",
-   "vu_le": "2026-12-19T13:00:39.956534+00:00"
   }
  ],
- "erreurs": [
-  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
