@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43707.15 EUR, jour -0.96 %, mois -22.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43445.95 EUR, jour -1.55 %, mois -23.09 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,17 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Who Is Daniela Amodei? Age, Husband, Kids, Net Worth - Fello AI
+- [Marchés mondiaux] 'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness - Yahoo Finance
+- [Marchés mondiaux] Australian Stock Market Today: ASX Futures Climb On Wall Street Tech Rally Optimism - Simply Wall St
+- [Marchés mondiaux] Australian Shares Set to Rise Following Wall Street Rally - Finance News Network
+- [Bourse de Paris et Europe] États-Unis : JD Vance interrompu et hué lors d'un discours en Arizona - Bourse Direct
+- [Chine et Asie] Asian Stocks Rally on Renewed AI Investment; Taiwan Jumps 3.8%, Japan 2.99% - BigGo Finance
+- [Intelligence artificielle] Senate passes AI chip export controls amid Nvidia scandal - Quartz
+- [Intelligence artificielle] US Senate passes AI chip export controls amid Nvidia scrutiny, heads to House - The News International
+- [Petites valeurs en croissance] What Capital One Financial Holders Got Wrong Before The Slide - Simply Wall St
+- [Crypto] Bitcoin Has Had One of Its Worst Years Since 2022. Why Have These 2 Cryptos Held Up? - 24/7 Wall St.
+- [Crypto] Bitcoin Had a Brutal Year: 2027 Price Targets From Citi, Standard Chartered, Cowen and Bernstein - Benzinga
 - [Anthropic] NVDA: Anthropic IPO Signals New Leader in AI Trade - GuruFocus
 - [Anthropic] Anthropic (NASDAQ:ANT) to Join Nasdaq-100 as CoreWeave Exits: What It Means for AI Stocks - Stocks Down Under
 - [Marchés mondiaux] Wall Street's Three-Day Rally: Why Stocks Jumped and What It Means for the ASX - Around Prague
@@ -453,14 +464,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Résultats d'entreprises] Micron shares fall 6.2% after earnings beat, but The Motley Fool argues profits can outlast the memory cycle - Crypto Briefing
 - [Pays émergents] INDO-MIM (NSEI:INDOMIM) - Stock Analysis - Simply Wall St
 - [Anthropic] Amazon and Google Now Own About $575 Billion of Anthropic Stock - Yahoo Finance
-- [Anthropic] Anthropic's critics say it's trying to keep the next AI breakthrough for itself - Axios
-- [Anthropic] Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers. - Yahoo Finance
-- [Bourse de Paris et Europe] Wall Street toujours sous le coup des propos de Kevin Warsh - Bourse Direct
-- [Pays émergents] Procter & Gamble CFO Says “You Win From the Top” After Years of Chasing Low-Income Shoppers. A $15 Billion Opportunity Awaits - The Globe and Mail
-- [Marchés mondiaux] A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally - Yahoo Finance
-- [Chine et Asie] iQIYI’s Path to Higher Profitability Could Be More Important Than Subscriber Growth - 24/7 Wall St.
-- [Intelligence artificielle] US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling - Tom's Hardware
-- [Rachats et fusions] Perion Announces Next Steps in Merger with Affle - Business Wire
-- [Rachats et fusions] Key facts: Rocket Lab completes Iridium deal; launches first Space Force mission - TradingView
-- [Défense, énergie, matières premières] GM Stock: Its Defense Arm Will Build Tomahawk Missile Parts - 24/7 Wall St.
-- [Défense, énergie, matières
+- [Anthropic] Anthropic's critics say it's trying to keep the next AI breakthrou

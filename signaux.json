@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T21:30:39.804028+00:00",
+ "mis_a_jour": "2026-12-20T21:40:39.483098+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43707.15,
+   "prix": 43445.95,
    "devise": "EUR",
-   "jour_pct": -0.96,
-   "mois_pct": -22.63,
-   "volume": 113.2769448,
-   "volume_relatif": 0.54,
+   "jour_pct": -1.55,
+   "mois_pct": -23.09,
+   "volume": 121.68636344,
+   "volume_relatif": 0.58,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Who Is Daniela Amodei? Age, Husband, Kids, Net Worth - Fello AI",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VZjVTc01fNHhOOExKLUVGbWhoYnBrOW5LVmxhampMV0wta0s5ajF1dGprY1BIMWU2V2M3cHlCWWR6SF94NVAta1FPeXRmRnI0VVRNTA?oc=5",
+   "date": "Sun, 20 Dec 2026 20:47:07 GMT",
+   "vu_le": "2026-12-20T21:40:39.483098+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQOEhtR0ZSNFVla1Y1RlB6Zkk5cXJVMHBzUDNMNUVfUGhDUTdPZm40YjVicXA0OC12a0xiVzlLRk1VVXZGQkNXRXM2bTNlUVkxdjhkcmlWT2hLQ0tlV3dTNzNhS0pCRFdpZkFjRGRQUW9WTVFRNER0Wi1DUDUxckY3TlRnbHI1ZWtkal9rN0J6TmZnZm0tUlVoU1lhbF94Y2ZBU1AxaXpFeUNfSV9fdS1tVjg0aC1RWC1tRVBxczU3VFlTYU9mRDNKTDdvSXhvTG1hTDlhV3NDQjV1QTNtM0NudFdnOFVnWnJycGJv?oc=5",
+   "date": "Sun, 20 Dec 2026 18:29:42 GMT",
+   "vu_le": "2026-12-20T21:40:39.483098+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Australian Stock Market Today: ASX Futures Climb On Wall Street Tech Rally Optimism - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNG1NYnlUUFlZc1FlRGE0TlFJckE0aWNaMkRrUXY0clcyNEhPTlFZZUxiVHVjZ2ZUdUFNOG84VElwWExGbGtmY0JYc2JUcVE4WnNGeEpVUGgxZmx6eHNZbTNWdk1seW9Zemhjb0llRFltbldpanctdUVoTFpINkNhVWo0SVJFNFJlbXJPNEo2U2lmLVZHbmZWMFNhVEtxRVR1QnlEd1pZQ0NWemtCZVAxV3RSVHZ4aFN1cVZFRGZPd1RQbjFCR1Q0Z25rUENjU3Bj0gHWAUFVX3lxTE5DaWFVZ2RYTWpTLWRuZm5TOWNsQzlzaWxtdmhmNmxydWhyTEF1VVUxQUo1enlBUnF6STlzemEwRHBkaVhQbTNEZ2ZWcS04X0pRNTJnbGw5V2tVOHBUMWJ6MGNCeDMxdXN5MktGOFphc3NjOFB5LVVKTGp2UEo0WEVIMVdSRGVuUmRZanpFa3ZLanZ1Tk0yUXFIS0hXR3RUN05KVGNvREdiZWtPMjlsQUdaZUxPOVJOSkVsWXczdXR0RTlXLXFqYTJYU29od1M3QXU1aVdxS3c?oc=5",
+   "date": "Sun, 20 Dec 2026 21:09:53 GMT",
+   "vu_le": "2026-12-20T21:40:39.483098+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Australian Shares Set to Rise Following Wall Street Rally - Finance News Network",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLW1MRWlFYnJZSlBJYTg0ZW1RT2ZZQU5COF9kakVfWUotNkZVcEwyeVFFdnBYX0hpY3pGajh3N2R0LXhzRzNUdVBUYXZDanRZT1NHVXBhQ2lmVlBYWUVfaFJ6VXNJT1V1Q1RBbHp2Rm9PYTA4eTRTWnFDS1pkaGlRNA?oc=5",
+   "date": "Sun, 20 Dec 2026 21:23:53 GMT",
+   "vu_le": "2026-12-20T21:40:39.483098+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "États-Unis : JD Vance interrompu et hué lors d'un discours en Arizona - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZ1lnS09zeVVtRUZjZE5jNVpvUEk3S2lyRDVJT0NXUml5cHFyQnFTcUdrR0xqRzVLV1FUTU9tWE84ckhtV3FnZ0xTa3dfX2JNUGZaSVdQaWczb09sREswd1dWZXpZUHp3Skg0c19JZi0tRk40bmxzQmZtajY3SXp5QnVSVjE1SlMyaEF2ZW12UGNucmpyd2s1XzQ1NnRlYndxaUh5Wk9aX20wNmRWRXFFUG53c1Z0ZFdxWWFQYVNoQTJMY25TM3doclk1Q1Qyb3hwOXQ0ZjhfYkE3bVRRbkJFMjdqbWdwWGs2RU1yR0ZBSVhPOHFZWVRRUnd4aw?oc=5",
+   "date": "Sun, 20 Dec 2026 09:39:00 GMT",
+   "vu_le": "2026-12-20T21:40:39.483098+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Asian Stocks Rally on Renewed AI Investment; Taiwan Jumps 3.8%, Japan 2.99% - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40QmxiV2otdjd3MFpQUXh1RG5yaDI4a2hMYjl1Tmxyd0tOOFFCcmIzOEZnb2pRVXRMeVkzNDhVdnkzbHJ4SjlyaFp1Y2dyNC1WNFdtVUtSQ2FuQU1MbDIxSUc0clpjQ1pqcXJyUTB0RjV6OVdtcUE?oc=5",
+   "date": "Sun, 20 Dec 2026 15:24:42 GMT",
+   "vu_le": "2026-12-20T21:40:39.483098+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Senate passes AI chip export controls amid Nvidia scandal - Quartz",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDdOZG5PWWVaQmN2amtQVG5hajhoZGF0bmZfRUUtX3JIb1FxZTZBRXBFNXNNaDVNOEFfUzBRY29PR005RGlzV1RfR0ozSi1ILWZLcFMzZVE0anpPSUtyem40ZzRURUJ3cjhuRGhwbWV3QjU5UkFHc0NPYWZaLThRWg?oc=5",
+   "date": "Sun, 20 Dec 2026 21:32:18 GMT",
+   "vu_le": "2026-12-20T21:40:39.483098+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US Senate passes AI chip export controls amid Nvidia scrutiny, heads to House - The News International",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONS0xaTFPbEJ4eVZudFpmVUZyMHRlZ0lhazRTYk96X25leWo0dTlTcDRCNmFuY2p2RVVyZFJhRk5SOGVJcUNVc1JSMlNtUkdaajYtMXBSQV91R2xxYlVmU3FMYUloYVRiWGtiZnVFbmVYN1JCSmI0QXI3cEpTRDlsbjBDcHNOVkFSazFhS0xlSkpnNmdHZjFKRUtlUHdTVDFZeHVwQk1SSkYxUy1DbEp3WnVPMzNrU2FPUnfSAbYBQVVfeXFMTXVSUkF1aERZdnZ0V0o1cFlMWkh2SWNIQkVSOW1sRHQ3d3RaeE1GdHNzSW14T0x6ZWVoZTJ4QVRLVmsxOVByQ29fYWlBTlBzZlBYM1VLUkQ2S0VhV0ZTSlFEZzVpNUZ6a29ybjdraV9yX3FrWkVJaWoyMzZ2TFJQcjlDS3ZBdlF6VFBFbWR4aGNlcEhUalRxVk5EdkpLSk1GTVZ2TUtRZHZ5S1BablhtTk91UW9IS0E?oc=5",
+   "date": "Sun, 20 Dec 2026 21:03:00 GMT",
+   "vu_le": "2026-12-20T21:40:39.483098+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "What Capital One Financial Holders Got Wrong Before The Slide - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSWZ3d01rY1VoRnQzaUo2RE5qN3J5Q1ZCZzlVVlZWNXJGSUkyaWl3VHV0czN3b2RMeWlpX3E3VFNna0VoeVBGSzJtZTVrMFpyYWpPVUlMeVhidlRlZXE2VWZyeGhELThxcGQzMUNOOXloTHBGSkVDRWhaUnlTOC00eGJMSnEyM0l4d2FyenhjZDdOamxvdVpxWm52VnV4WVJKV1hrNWxxOEd2QlpNOTZLR1JBYVhQX1F5QzhFX2dBU0J4MHl0M0pMcDAxcjF4SVBuWUhseWdqVHFLR2hWVU1WbVlvU0hIUdIB6wFBVV95cUxOVlZPeG11blIyZmg5SWNhYUxBUjlsdDlTV1l2ZUExdzhvNzZ0bWxjZlA5M0NOVFNrTVNvUGF0MkVhUzM3VFM4empsLVRQY01KMGRDb3M1WGtuckpyZTFvNUtuQWU1dXFQc2JCcDd0OEpKZ25zdXFsNHJMSkxJQl9fb2tfYnJLU2wxNHB2QVpmWXJvMWNCSUxYVnhaZXRZTGZudDQzUEl0Rm5aM2RYb0pEbnFtREJWdEpXU29CMHVaYW5DY2ZxaFd4VWpXd0VnQTNxdG1kRnQtUGxveHhLR0JuRzhQdC14cHQ2ZVJR?oc=5",
+   "date": "Sun, 20 Dec 2026 21:10:24 GMT",
+   "vu_le": "2026-12-20T21:40:39.483098+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Has Had One of Its Worst Years Since 2022. Why Have These 2 Cryptos Held Up? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRG91Z2wxSlZ0aFlOSmpkZGZrU183c0VheG5Jb2xMc0tUdk5ORzlGUFBCYVozM1VkTjZNSW1UckVEc3hUVkdhZEwxRFVpX2pSVG92Q3NfbXA4X3R1d1BmUTN5VUY3ZjRIMWdJZ0FBb2tFdFp5dENrNFJjLVdkR0N2QVdWX05fSm1iV1Q0dk1STFI4X3BXc185VE03WnV4d2JqelVwTkM5UFJiYUFva0s1NTFQREJrRE1DU1BReGJPUUhtNTk2WjIxUzhlWTY1RUlXN1RnSmlEaVk?oc=5",
+   "date": "Sun, 20 Dec 2026 21:32:00 GMT",
+   "vu_le": "2026-12-20T21:40:39.483098+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Had a Brutal Year: 2027 Price Targets From Citi, Standard Chartered, Cowen and Bernstein - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPd3lkTWRfdE1wSjNNbkl3b2pIT2J0UXB4YUhvV3VsSU1TR0xfZUNqc2MzTzNNLXhTWTlHZzJGTVdoQWlrTVpnbGwzTUZsYzRwUjVJa1lOdm5wSUE2d0F0ZEhZTHo4YTZjMzVkZklRejFZb1FsOVhCWC0ySnd0SjFvNm9JMWltNEsxNGVWbTN2TUkzajg4VHIzQUtJYzZMd1p1TzU0NHRtUkpqdEs0d3Q1dU1XOE5RSXN2M0xLX2ZTMzU2ZXJIVWVzUldXNTBWWnEzbE9HdGVqYw?oc=5",
+   "date": "Sun, 20 Dec 2026 21:10:05 GMT",
+   "vu_le": "2026-12-20T21:40:39.483098+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "NVDA: Anthropic IPO Signals New Leader in AI Trade - GuruFocus",
@@ -6489,83 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS25wYjI5dWdUclJOeGxxZm1VN0hMR3hod3ZzMnNRQXh3aDgteVFyb0VoYmd5SkJjRzdRUDRIRWNnTHZFWGNpRkx6WURYOHFkTjRVRDJWT0JMdGRYZ2JGajVleFRGMWNtRXViNEJKazJsTGQ2a0w4cGdEaGJTQmE0S2ZyZ1M1QlpZTDZCeC1xNk4xQnNGNlZSY0t1Q0dLOTI3bE1OcDI1UFNrMWF6bkJ2aHRoSVUwWXdJYWd5aUN2X2tjV1lia2NZN20wTjVXSW9OdEVmV0tYZUhtNEk4ODJneEw3SkM?oc=5",
    "date": "Sun, 20 Dec 2026 08:01:00 GMT",
    "vu_le": "2026-12-20T08:50:41.998222+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "MSCI China falls over 20% this year, defying banks' bullish 2026 calls - MLQ.ai",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGF5UEZKN2xKWU1Wc0Q1aGhPZUN0ZUV1SFhySmNSUUZyemx4S3ZybFFOQWhqSTYwY0R1VlpaS0puS0NYWE92d1JadHQ3b2VkMEJoVmQtdExoLUV5T0JsS1k5Skl3bzh1Z1lla0RqdDdLa2w2SjhQSU9vT3pBcE1fdlA1OWlTd1pnSHFQOWlMQlNDZw?oc=5",
-   "date": "Sun, 20 Dec 2026 08:45:59 GMT",
-   "vu_le": "2026-12-20T08:50:41.998222+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Snap (SNAP) Stock Jumps 10% After Q2 Beat - EBITDA Surged 6x and Specs Launches September 16 - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORmJqbEVlSUh3clpZQldSMzdNa2RpRXIwM1RCakdReThMUEZ1VU5lTGp5MTlld1B1SlZRdWxYTHF4MFhnYlRJelg5b1AxaTNwVFBlVFJtWG5YQ0ZkWk43a0RRQUpTX1VWcFU3SUpwX3N0YUZ1ZE5BazJnVG1WVF9rckdyWnVoM2hGSG40ODlPcWJQSjhncU5XRWN0cUpXSUwtblF1TjhqSy1JOGdETDVoeWl3anVoQlFqQ0k3czRwSHNveFlUY3pMY1drUUZWa0FiSmhmSjV0SF8xMjQ?oc=5",
-   "date": "Sat, 19 Dec 2026 19:21:10 GMT",
-   "vu_le": "2026-12-20T08:50:41.998222+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Tecsys va quitter la Bourse dans le cadre d’un accord de 897 millions de dollars avec Haveli - news.lavx.hu",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSkZlVEozLVJQSHpmVFFUWXl2MXZMc2tDNzJMbFZnTG1zRGtqRkhYenREOUdTT0NNd2lYTjZzZUJFVGRVMDdGemRGMkJ2TmRuX2VlbUdqcVFDTDRwQUtFMWNLQVBQTWZfdUc1bmVReGR3b2RmYjRXa3VZZHNtdEhaRmFwU0J3TTVoazVSanc1eUx3ZlZudGxvaGVsR1FLeTh6ZUZ3MGRZbHQzeUFUSmR6czBJWDJtdWRzQ2F6bmliRlJaZw?oc=5",
-   "date": "Sat, 19 Dec 2026 09:01:24 GMT",
-   "vu_le": "2026-12-20T08:40:49.906738+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUGRzRmZnWFQtekZEMm5fT0YtaHE1NUNlRkttb2RlcG1yd2NsSTZzY0pkaGR3SzBZRl81WWlxclRuNkZSV2ZBNFRLeTYzVldnblhMVjE3WFZNLU9EOWw5MnAyMXFOT1dKY1hZNEMwTnMtX1lsNjEyU0tldE9jV0h2X1N0cU9heEQyWi1odkVvdGRYYmtSMTYxamU3aTFQWElzX0FDaFUzZTVOOUkwQjJJMXpPMm9SRnFjcjdGUDA5SVVRUWVwSmlGZjJhX2RfaFBEUXk3bFVRWTQtUFBjTEZSUXlnTWhRRFVFWGZQZ2xNaHhVd3Y4SFZWMGdwcS1MUnNFcllR?oc=5",
-   "date": "Sun, 20 Dec 2026 08:16:03 GMT",
-   "vu_le": "2026-12-20T08:40:49.906738+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Intel CEO reveals nearly $2.2 billion order for its AI GPU - CTech",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWF9tVjFFc2pPQmFtV1Fra2JGNG1rczlENFdDSlpxRDhHdHQ5SldONEswTUFUWVJKVWU4OUczOG9Pa1QxckNoMmRyUTczdVRzTVJHU3lYYzlDeUpyXzBaMG1fWmRsc1k?oc=5",
-   "date": "Sun, 20 Dec 2026 08:10:00 GMT",
-   "vu_le": "2026-12-20T08:40:49.906738+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYml1aERUQ2stQ2taak1mSzdDWXpNU0ZoODlCMW9OUHB2Q1p6MW45LVVBLVYyMHY1dFVDTGZpblYwcTNYV1Q5MElFMl9rX19XZkNMMzlVeDlrYkNScVV3VVNIZG11bzg2T0FuSkRHUVdLWnhUMXZqMzRDR0dQWjRIR3V3SE1NLWdocGQ5em51X09OTDdJZm5iMEdFV3hVa3BncGxwa2QxZmI3SllTS3k0UGhQUFJPQ1E4LXk4?oc=5",
-   "date": "Sat, 19 Dec 2026 19:44:41 GMT",
-   "vu_le": "2026-12-20T08:30:39.788294+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Outlook Therapeutics (OTLK) Stock Looks Above Fair Value As Shares Fell 98% - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQkFueklSZ216cWprTW5RNmhkdFo2NzNNZW95UUhEQWhqMXVvbzhZWlFqVmFqVF9MdlRTSV9kcC1uZFNLdDhmQVE2czZ3SENaV3djbC1kX01qLUE3VXkxMHpra0tFbmVud0RaTUhLbGZHMUs5VUpDd21EbWJMS3Y0bm1hVG1mSTBaaEJJcnY4Zl8yQVVsX3BpTndkeXZ3U01yMVMxVlBFanN6bHpaM2w2bUEyZFNQYU45dVFsQjZ5bmNZNXZ3RXdFWW5Ba3pUTnNOOVJ4MVJTdldOVjBkYlFYRVFBblNQUU1pRmfSAe8BQVVfeXFMTUtSb0huWVBJc1hud3NFb0xVM1FUMHN3SzhCdzNlaEdpWUhEQ09FRzZTTVRXV3ZMLWg4QXQ5SmpKa0o1cXl4QUlhcnFWUVB1WmFSMXcyMGJOUzN4NU8tbFBaTURmNWJaMDZ6azNiMWJSQ3NyRlRSSDBLRHpaWkNvTExBSm5jOWkyZzNmU3Vram9DOVZFZURuaW5wQmNYNTRMZHFMd0ItTkJLeHA0LVpGMkctaFQzMHBHMExLMGJkWjNuaE5pRFk0YUVreUFmRmRlTHJiUWc0RkVpSnlVcjJOU1ZNb2xpeWhzTFBDcWNTQUk?oc=5",
-   "date": "Sun, 20 Dec 2026 08:07:54 GMT",
-   "vu_le": "2026-12-20T08:30:39.788294+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "What Does L3Harris Technologies (LHX) $1 Billion Virginia Expansion Mean? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT3QzemZQTVVzbFl0ejVwTml2M0dQLUYydnI4emVvX0VhQzlIZmUzdFJGWGswV3hQX0xPVTJkUVpPLW5yOFFLZEJfb1pCUVNKVm1PTzhIUEFaNzdFc1diZWNRZy1vMlA4Sy1lbC0xbGRSYlBNdHp4LUVkS080cDYzM09CUnM5ZEl0NDhVS0FteUd3Zm41N0FyeXl5Y3lTYTNyYlRYbWZ5UjVyQnpab1YyZWVld2E3RExLNjI0N2x1c2lfbjl1alhyV09jVElWd0swLW1JYVVxTk5sQdIB3wFBVV95cUxOX2tEdl9udVlEb3N3YThSdTlvQ25JdGlmNXFpRGZJMG5oSEhCeWQyRDFVR2QwMUdQblFCTEhEMTNvMWJKV3RzMFk4U1B4NXNrdWRvOElUZ0N1WmJockxZejZFTUVscXROdWM3T2gza2Etc0dPNFRUTGx2NlVNTUxvNXYzcHVfejVPRmZLdEZRNWVsRndGNEdrN3c2YzVGOE05TWF4REtvRFUzbVJSVlNscnpja2JBMWxzUUhubGd1TjdrZWo1NmFlYUtqNmtlLXZWdER2aVBhRUtudzUwTDlr?oc=5",
-   "date": "Sun, 20 Dec 2026 08:08:51 GMT",
-   "vu_le": "2026-12-20T08:30:39.788294+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Aave Turned Crypto Market Chaos Into A Near-Record Month, But Its Lending Business Took A Hit - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVDJkR1R4YkpCWDdHblhHakJRQ0tDeF9WRDRfNTVNejlFV2FLczU0TkFMaS1UZUFZWkthWkQ1NHVFek5MaDZuTjJWQjU0dWdUYU1UQlQzZkhqV3V3VFpmcDJTM2RXR3B5UnJ1cVpWWEd2MGdBX244V0hHcXJQcFhMUExuNDJjcUYyN1FsdGp2cmlua1o5VktBSTNMM2w?oc=5",
-   "date": "Sun, 20 Dec 2026 07:58:00 GMT",
-   "vu_le": "2026-12-20T08:30:39.788294+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China Stocks Lose Ground as AI Optimism Fades - Limapagi",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GTVRIcGw1cVFoYkRWYmxValNJM01NdTVhTVVwaWlVc1NrcUx6Vk9yd0FPRUxldU9odGpuY2ZJYUdJWWlrYjBvdkxsM1ZGLXMzc2RNTUpDdTJoLU9OWWlYcG5sclp3Z0xt?oc=5",
-   "date": "Sun, 20 Dec 2026 07:52:28 GMT",
-   "vu_le": "2026-12-20T08:20:39.590208+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOV1F1T2ktZUktVFpKZElxQ1VGWjRzZWt6UExhdEtlUGdZNTNMOVFsRUNzZTJCVW9VbTZ5cFhCWXFQWHJwN01DMVlwVjRaa0d2eUtTOGhBeTNhWG1ZVkFIc1B1RzdJZDU1eWlzczRFWXFhdlZzMzlYVXVtVUp1dFA2NzVuOG84YkpvZkd1dU5WcGVoaGRRTG9EcjJyckVhRnNVTlBqSG1CQmJVbklocnhBaFVzVDliYkVmd3J1WDh0dlg1R1RySUU5TVNLSWVZbHc?oc=5",
-   "date": "Sun, 20 Dec 2026 08:16:00 GMT",
-   "vu_le": "2026-12-20T08:20:39.590208+00:00"
   }
  ],
  "erreurs": []
