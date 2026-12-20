@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43300.22 EUR, jour -1.88 %, mois -23.35 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43489.38 EUR, jour -1.45 %, mois -23.02 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,13 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] CrowdStrike leads a stock rally few saw coming - TheStreet
+- [Chine et Asie] IGRO: Best Of Its Group For International Dividend Growth (Rating Upgrade) - Seeking Alpha
+- [Intelligence artificielle] Binance Market Update | U.S. House Votes Monday on AI Chip Export Controls, PCE Data Due Wednesday - TradingView
+- [Petites valeurs en croissance] OppFi (OPFI) Stock Could Be A Bargain Based On Earnings Power - Simply Wall St
+- [Défense, énergie, matières premières] Defense Contract Wins Could Be A Big Moment For Leidos Holdings (LDOS) - Simply Wall St
+- [Crypto] Dogecoin price on Dec 20, 2026 at 11am EST Crypto Prediction Market - Robinhood
+- [Crypto] North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months - Yahoo Finance
 - [Marchés mondiaux] This Week’s Stock Market Rally May Not Last For Very Long - Seeking Alpha
 - [Marchés mondiaux] Wall Street stocks rally rolls on - New Age BD
 - [Banques centrales et taux] Lagarde presse les législateurs d’adopter le texte sur l’euro numérique, alors que la BCE prépare un pilote pour 2027 - CoinMarketCap
@@ -456,11 +463,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] NVIDIA Corporation (NVDA) stock price, news, quote and history - Yahoo Finance Singapore
 - [Chine et Asie] GoldRock Fintech Group (SEHK:8279) - Stock Analysis - Simply Wall St
 - [Chine et Asie] HUTCHMED (China) Limited (0013.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Chine et Asie] Wall Street's 2026 China Stock Calls Miss by a Mile as MSCI China Sinks 23% - BigGo Finance
-- [Chine et Asie] Contemporary Amperex Technology Co., Limited (300750.SZ) stock price, news, quote and history - Yahoo Finance Australia
-- [Défense, énergie, matières premières] U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal By Investing.com - Investing.com Canada
-- [Crypto] Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - The Globe and Mail
-- [Anthropic] 1 moonshot stock to consider buying in 2027 - Yahoo Finance UK
-- [Banques centrales et taux] Royal Unibrew résiste à l'inflation et convainc le marché - Bourse Direct
-- [Défense, énergie, matières premières] U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal - Investing.com
-- [Crypto] Got $50
+- [Chine et Asie] Wall Street's 2026 China Stock Calls M
