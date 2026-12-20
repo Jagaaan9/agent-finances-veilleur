@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43862.34 EUR, jour -0.61 %, mois -22.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43821.65 EUR, jour -0.7 %, mois -22.43 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,8 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] SpaceX’s Tesla Merger Math Could Send SPCX Shares Below $100, Says Gary Black — And JPMorgan Sees A Potential Reward - Stocktwits
+- [Défense, énergie, matières premières] What Does Lockheed Martin (LMT) Guam Defense Contract Mean For Investors? - Yahoo Finance
 - [Anthropic] Anthropic Blocks Efforts to Curb Chinese AI Catch-Up... Industry Critics Call It "Medieval Obscurantism" - news.sbs.co.kr
 - [Marchés mondiaux] Weekly Review: US Markets Rebound on Tech Stock Rally, European and Commodity Markets Remain Under Pressure - Hindusthan Samachar English
 - [Pays émergents] The big wolves off Dalal Street: Why some of India's biggest companies are in no hurry to list - The Economic Times
@@ -460,6 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Stocks have risen in Christmas week about two out of three times since 1953. Why that history is not a rea - The Economic Times
 - [Marchés mondiaux] Nasdaq ASPA Construction and Ma (^NQASPA5010T) latest stock news and headlines - Yahoo Finance UK
 - [Chine et Asie] Wu Xinru assesses ten years of RMB internationalisation - The East is Read
-- [Rachats et fusions] German Aircraft-Engine Supplier MTU Aero Weighs Bid for U.K.’s Melrose - WSJ
-- [Petites valeurs en croissance] FormFactor (FORM) Stock Could Be 11% Undervalued On Cash Flow - Simply Wall St
-- [Défense, énergie, matières premières] Safran SA (SAF.PA) Stock Price, News, Quote & History - Yahoo! Finance Cana
+- [Rachats et fusions] German Aircraft-Engine 

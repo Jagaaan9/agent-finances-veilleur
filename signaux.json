@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T02:10:39.991814+00:00",
+ "mis_a_jour": "2026-12-20T02:16:47.940126+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43862.34,
+   "prix": 43821.65,
    "devise": "EUR",
-   "jour_pct": -0.61,
-   "mois_pct": -22.37,
-   "volume": 3.69571504,
+   "jour_pct": -0.7,
+   "mois_pct": -22.43,
+   "volume": 3.7163048,
    "volume_relatif": 0.02,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,20 @@
  },
  "actualites": [
   {
+   "sujet": "Rachats et fusions",
+   "titre": "SpaceX’s Tesla Merger Math Could Send SPCX Shares Below $100, Says Gary Black — And JPMorgan Sees A Potential Reward - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTWVxbHFCZ1hEOXJtSDl0SVMzSllrNDNDU0hQOGk2bEtGenhYWnc4VmVVWFRteXlGdU1YOFFJYkVtV3IzMWZyZEwtX3RORlJPeVEtTHNZd0lMWUpEYU1HQjVpMlBvcE9jQksydHdTdDRpZS1ZaW1IRnhpVHVXVE9yLUh0MnZzMXhmWG5kRndOa2JmTTlocnk5V2ROU0RJd1o0d29MajJmcEZraGdYY3VweGNvTnRZd0V1YnE1bTJ3?oc=5",
+   "date": "Sat, 19 Dec 2026 14:18:51 GMT",
+   "vu_le": "2026-12-20T02:16:47.940126+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "What Does Lockheed Martin (LMT) Guam Defense Contract Mean For Investors? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeXcxOHh4NTVpU0VWZUFlXzVFZHItNWNvMENsRmktMmtITExpUHE2OGlCNnBlZkxfUHR4R19UZ3FRVy1yOWM0RDBOQ2xuZnNaUFMtQkFkTG1SaS0xZ2lUZEk2WFRqU01ENGxCbHBzOWN3aGUwSTUteTMzVlNCak0xZC1pUWs3V08zRnlmTDQ3R2ZQTnl3YjExakt3?oc=5",
+   "date": "Sat, 19 Dec 2026 16:11:16 GMT",
+   "vu_le": "2026-12-20T02:16:47.940126+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "Anthropic Blocks Efforts to Curb Chinese AI Catch-Up... Industry Critics Call It \"Medieval Obscurantism\" - news.sbs.co.kr",
    "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZYmYyczgwSFZmUTI2eXZ4VHBfOE9oclZ1SXJyVE1uNFZsZ1lwLVQ4eE16UzdIUmo5T051SjZHbzNzOXRqMkdZa3FaNXVQQWk0a0p2a2c1NDZ0VkRwTTFydzB6cjZqZzRiQjhQXzBB?oc=5",
@@ -6552,20 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzdaVGhWTzdySUcwWHNQV0xKdEViV3ZfYTdfeDYzaTJqRnpWOGl4N0c3LWdSN0xXeWh2TGZrdG8wRkt2WWpabDVUX0VWMl95cHdfdG9YMHAwWVlCUnZEMW1IX3dhSnNubVNHYnBuUklPRHI5ODdDSGxQRDJXYlY3aXlTR3Q4RFNiV0cxTnBUYUs2U0hjUjAzRHNSVlVWSEQz?oc=5",
    "date": "Sat, 19 Dec 2026 13:20:00 GMT",
    "vu_le": "2026-12-19T14:30:40.986878+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity's Jurrien Timmer - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRjVEdDJhY1dHOXVwN3dFWTZxZEVmMENMNmNJUmNVV0dFdGl6MU5VTnNoNlNiZ2g3N3FqaF9NY2RaekZldWIydTZaTE82U3ZIbU9uaTBtb1FxRC1jbm5KSVMxZm1YU1d3Z2w2QXVBeXVlT2xLM2lDdWFwWlZVcW81dUZwQUowQ1EyWEFHUmNNMVJwSm10YXNuTnhoZUNHeVI2TXRYb1dkdS0wT29FTXBLd0RLZEdtTVVTdVlQNVZIaFhSSkdfdXhjRVJ0VFFucnZWOGxXQ0xDUlJFZVNFckRDWVkxYk9oZw?oc=5",
-   "date": "Sat, 19 Dec 2026 14:01:00 GMT",
-   "vu_le": "2026-12-19T14:30:40.986878+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "L'Europe entame décembre avec optimisme - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSHk0ZTJlTHpoLUFReTNMZkdHbEV4YUx1NnFqOF9SX25Xc0YySlZSOWhsbjkzOHdYcTdvejdMVUliUk5IME1yRlpDWlhaZlctV1p0a0NZVUdWZlNRd0lCMnRLTmFFODFUamhzdkE3aVJVaWFGY0tOOC16SS01c1d0M1RnLWRGOTE0Wnh3bXF0VEdIWGQtVTl1Rl84dmlqY2FIcTBmTUQzelU0SDFYaDJ1RXNZeGJRbFMtc3ZKdmZramxNdjF1VGE5M0kxU1hnWWhVUDNmNTlsYnotQ0lNcVlNWm5BdVJwNzd5UHJEV05zTnlOVkJyX3JPaWo0TGRhVE0tRmc?oc=5",
-   "date": "Sat, 19 Dec 2026 08:49:00 GMT",
-   "vu_le": "2026-12-19T14:20:38.802956+00:00"
   }
  ],
  "erreurs": []
