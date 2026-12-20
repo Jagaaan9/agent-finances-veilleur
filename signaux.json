@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T03:30:52.902325+00:00",
+ "mis_a_jour": "2026-12-20T03:40:39.443003+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43542.33,
+   "prix": 43497.06,
    "devise": "EUR",
-   "jour_pct": -1.33,
-   "mois_pct": -22.92,
-   "volume": 25.0141847,
+   "jour_pct": -1.44,
+   "mois_pct": -23.0,
+   "volume": 25.06431122,
    "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3521,6 +3507,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Graphique action NVIDIA en temps réel - Investing.com France",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84Mkt2bTdrc0ZZS25TU3VEbnFxd0FKOVhJSElVLWJoZmNSN2hBMTRTZVpBNzh4cTRzRTFydGdxZ2FEWUZyNFNnY2VXVU5acm9UbkdubWUzek5ZbWtUZEoxMQ?oc=5",
+   "date": "Sun, 20 Dec 2026 00:42:55 GMT",
+   "vu_le": "2026-12-20T03:40:39.443003+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Petite pause pour Sanofi après cinq hausses à la suite - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOREhHeFZwM0tuajFFRnNmRUh6eDFRWjVOYURMdmEtSlAzbnhiOXdEaXcwbjFwV2RWNUx0SUIwS0J4bDlxNnhuaHNMNVlDV2FqNlJHV2M2V2xYUnRPZVdCS1ZlQ2N2UlpOTjNMdU5BVUlSMFNYVjV1ZndFczRDWUtTY21zaE5MMVNrTGRkclpRWXZYVmJSODF6YzhEUkJ0d3dZQS1LX1VwNE8wNEVrYm1UaWNsLVRaQVRFcUp2TnlXWnZZUXVFZzJwejRQLXkwZlV1eHh4aEl1SmdqanFINlBrNDkyd0JWWkxZS1BLUjFFZC1QdHJhMnVTczA4Mi04N2k1R19SM3V6VjEweG9FalB3Wk1xWEl5bC1oYzRZQ3Jwclp2NXBSWGFkLXFfRWhFS05FeHFyZUQ4RQ?oc=5",
+   "date": "Sun, 20 Dec 2026 02:15:00 GMT",
+   "vu_le": "2026-12-20T03:40:39.443003+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzYVl2bkJhY2piTnlTanhRbW1HdWRCdUlVWEx0QTlZbGdqM2M0dVVkZG5hZUVYdEhWRDRMUGJIdjk1cHdJTUdpd2VTNDBqRkNHV2c?oc=5",
+   "date": "Sun, 20 Dec 2026 02:30:03 GMT",
+   "vu_le": "2026-12-20T03:40:39.443003+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Immobilier : les prix baissent, mais acheter coûte plus cher en 2026 - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbGpMN2M3ZWprbFVadkxPN1ZkelQ0Snc1SnZfTVNiS1NEcXhWbEV1ZHJhOTFDN1lPc1cwR0tacXVTLW8yZWdCcGFBMVk3aDFlZE5OYUc5UUtnazNSOXJVNnlndU5kVm83eDNCTFMxeFRTTkRjcHJsdHhWS3dwbUNMY1VEbGtpZjRrenk2ZEJzQXFFV1pLZ2s3eDlpY1VPVG5EbkxfQXJxT254MzhjOV9rZ0dBUktscnE0ZDY4bXpRRVVCRUNfQnNaR2FWNHVkelFTeUR6VXpTVmxtemd4QzJibzZR?oc=5",
+   "date": "Sat, 19 Dec 2026 10:00:00 GMT",
+   "vu_le": "2026-12-20T03:40:39.443003+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "In age of AI maths, Hong Kong scholar ponders purpose of human minds - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTGdtU295NXc3NWdwc25fV1ZHNFpWc1kwRklXRmVlVmFEYWxITldKUjZKOXI0dU1yTVdlLWlnbEtMZVk0d3Y0MllydE1JOEh4cUtCQ0pfcjV0ZWExdHZSWWRJTDhNYmZyNEttRWtjc0pKUUJQQ083bUpxaGQxcWxFblNNajlXaDdKM0pRNmRLa1Y5dkJ6VEtBOXJEVzl4WTNKOGtpWmt1cmgyYWI5ZkIxVnktREloMUhEOThZYUxaUGdTTnV00gHEAUFVX3lxTE5MZ21Tb3k1dzc1Z3Bzbl9XVkc0WlZzWTBGSVdGZWVWYURhbEhOV0pSNko5cjR1TXJNV2UtaWdsS0xlWTR3djQyWXJ0TUk4SHhxS0JDSl9yNXRlYTF0dlJZZElMOE1iZnI0S21Fa2NzSkpRQlBDTzdtSnFoZDFxbEVuU01qOVdoN0ozSlE2ZEtrVjl2QnpUS0E5ckRXOXhZM0o4a2laa3VyaDJhYjlmQjFWeS1ESWgxSEQ5OFlhTFpQZ1NOdXQ?oc=5",
+   "date": "Sun, 20 Dec 2026 03:00:05 GMT",
+   "vu_le": "2026-12-20T03:40:39.443003+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "KKR Stock Outlook: $9B UGI Bid, Integer Deal and Record Q2 Earnings - TradingKey",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdzIzZjM3Z19DbEhxYnJycFZFM3paWnNxLTZzUUVLdG0ya1hGaWpyLXZYd0hxNEx1cUwtVjlPZTNxSmxXUlExY0E5VUM2STJwbGRUcFJYVXZLejhmazlKNEdzUEJhdDVGYXA2akhTcmtTeG9XVTlnQkFtdjFwR0doNFlDVnNUc1FPb1NKMFoxblJIUFR3UzVwNVFNcnBlMEdYZkwtTmQ0Ujl5emM0RGhjaXc3dEt5VEpGOTNkU2JwRkRvUQ?oc=5",
+   "date": "Sat, 19 Dec 2026 12:21:44 GMT",
+   "vu_le": "2026-12-20T03:40:39.443003+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Foreign investors ditch old favourites for a very different 'new India' bet - bfsi.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRTNaTTdYS2JBSVVFQ091RGdBNVdMS2k3bzRBa0ZKUWRrTGZvN3pPbk9lUGlNTUhNclF6czNld3N4cWVKYjlkSFpjd0sxRDlFVlhsVmNuRWNOQlZyaG8xX1dVeWlkZlozSFB2cHM0dlRyUElITlR2VDdpTDQzdDh3dm81UklGTDk3bnFPVEM0bm9QM0tvQWY1V2NzS29XT3BETzRaRndtdWZUdXY1OFpDTWVDUTRndk00alZ6TkkyVUpqWUx3TERkQ1gyTmtEQUnSAdQBQVVfeXFMT0VFSHBTSmVNX0RpR2tLT0NwZzUyejJLWFlSTkpxb2VUaXMxS29YVTlaZlNuZ2FfTEtFNTJMenFXbHZFS0gyeFpyNVR0b2VWeHlEcGFiZDFGeXEyQUtKQnZJcWtlc0J1a1RCaDFwZy1tRTF5X2YwVXNBOUZpREpORnJvWmVlb1NYTTh0azE4bmYzZlNRVFZ4WnJNeVBJZTdwZ1pzQ1ZJQmdhSE90T041ZWZxT2dWYUlKOWVBUi0xbkQ0OGVoZWRuX3dXZU4xU1hheE00Yk0?oc=5",
+   "date": "Sat, 19 Dec 2026 18:51:26 GMT",
+   "vu_le": "2026-12-20T03:40:39.443003+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic négocierait un prêt pour des puces Nvidia - NeoTeo",
@@ -6517,59 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOR0ZGcTdlaVlETWxVVFI3R2E0SzJLdWI2anc0amRnX0F0MTFWMThGdnpmTHZHMnRHbUFPOFZHRGF5emk3aWY3WGxYSEdFME5fVUtlMGFLOWRCOWVQbEEtT00wYkZ6NF9HVmMxVUJnU2VCeWZiTWNrSzJjUXRYQy1lR2hTa1FKU29YTnh2enJLMEFrRGZidE5neTZyZk45TUNvTU9Xd21JalhUc2Z5S2UzS3VTdTNyd0tGMnYyYXhqWk9PUm1zeU5JNnVYVGw0ZnoyWFJDSjBDWUxxdW45M3plYjhkRmFLUGgwT09oN1R1ZEtUMEJpcTRkSUV3bXNJVEJ40gGGAkFVX3lxTE9UU2JDOGhHZ1BSMXluZlo5ZkxJVXlwTWdFeVJrVHFsUS0xd2hCdWdmNXZkdGVlM2haVllhVUhfanA4OWdnMkJpRzIzaXZBYV90VV94QWNQQjVfNkpMc3FMcEV0M3ZpWXRLUTF4dTVVcmRrQmdXbS16Z1YxQnNJbXRXS2Vlam01WV82bWlCY0NhWGtYOWZLY25ucFdqREtHc0JKZm9pQVFZeDV1Mkw5NG9GWXhleXhFcWdyaF9fM2JRcWhGUHZDRmc4bTBuSlBZNkY5aHdndXQ3clhiSnY1RHJSRUhySVYtU29hZVJ3cWluWUo5aFN1LTlrNERwNTZ6NTVleUdrX2c?oc=5",
    "date": "Sat, 19 Dec 2026 06:10:00 GMT",
    "vu_le": "2026-12-19T15:20:39.054351+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWtWWXlhRGNLNUkzWDREbnpoYWtnQVZBX3dod1BoZ01ZNExWbVk3RERRU01nMnUtMmNkV2M2NktTcFBKZWF1cFh4OHczZ3YwdkFyY1BrbnIxNmIzMEl5NWs2dkFwWVZkMkNYVTJPeHRBV0lwV0FCY013a2FxSVdSYS10TTg0SU1QWGRKN1pxeTM3dUJJa2wyUzJqbkpjUFZuZkNpVjJFVk12MVVoV3J3aA?oc=5",
-   "date": "Sat, 19 Dec 2026 15:00:00 GMT",
-   "vu_le": "2026-12-19T15:20:39.054351+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin tops $47,000 as rally wipes out $313 million in bitcoin and ether shorts - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc1lLdC16VXhkT3FzZjJvRXVqd082QTJvYm5fdHJzNWlLRW12ODdXY1lzRE1iZ3JPNlNhcTJNVGJUemdyRDRkdUpzUmVuakdIWXhlYXd3dDE1LXdJWDQ5ZFpNT1RFVEVZR3V6WWF4aHF0dFUtZ1o5NG9HZ1JCVFVud29wdDJLSkZkLTVBSm9LZXJKMnVHUlRmUmZjb2FmQ1RSZEJkOG9kSQ?oc=5",
-   "date": "Sat, 19 Dec 2026 13:01:44 GMT",
-   "vu_le": "2026-12-19T15:20:39.054351+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Femmes et Bourse : pourquoi elles investissent moins que les hommes - Capital.fr",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONWNkREp2aW0ybUVRN3R1N2NySWFQU3NIVjk2ZjRtVnUtYUVjRGRJUTVtWmFEM1VIbjNSRTZPcHZPZjlQSkJxMk5maVZEeVBhLS1ZOVloNzQwbkIxeDlzdGRUZ3JiMkMxZ2xIRy1DTU54UDRXcWl0eVNRb20yU3pqQU01T3RWVmhTWWxoZGlxM1NveGQtcWl6dkVURlFPY0tCQjhZNG8wbzhrUm5mdWc?oc=5",
-   "date": "Sat, 19 Dec 2026 15:00:00 GMT",
-   "vu_le": "2026-12-19T15:10:40.204837+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La Fed repousse son objectif d'inflation de 2 % à 2029, sous la pression croissante du développement de l'intelligence artificielle pour relever les taux d'intérêt. - Vietnam.vn",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTnI5UTNySjhrOTM3R0Q3ZURWUExMMmIyT1Z5WG9JZXFvMnozM0VyMFhHT1hLV1BSWWZZMVNsdUgtbmU5aGFLTGJDZ0VOdHBILThXeHJTeDc3am5hMkRXUktQYUF5TVdMbFE3NG9iYU4tOGRBMjJ2ZEtsSjkxaXo0bmcwdUdNWk1MSmFQaEx1ZnRHNmtMa1BCM2laNTNqWGM?oc=5",
-   "date": "Sat, 19 Dec 2026 04:36:54 GMT",
-   "vu_le": "2026-12-19T15:10:40.204837+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia's $30 Billion China Opportunity: Can NVDA Return to the Chinese Market? - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmxhT2Zsa29RODZheU44M1k1cHRsb0Z1ZVF6ajFvQzg1bW0yYlhLcjMtcm92Nm80T3BLSTF4WVdVd0MwLTJuMlFFTE5maTE2ekozcUhmdlBONkxQY0ZjQS1Tdy1Yb1RvenBNOEhZMnh4SjN3ZUZkQjBDUHFpQTFlZ1d5WHNZeGF2YURYVkpTc1NIa1pwVi1uSHB6WjhKSlhIZGVEV1lB?oc=5",
-   "date": "Fri, 18 Dec 2026 22:33:51 GMT",
-   "vu_le": "2026-12-19T15:10:40.204837+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Amparo Law Firm probes BILL Holdings $6 billion buyout - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYW5OQjdkMy1aTV9kdXNmM0JUTmF3c21tYmhjSlRiUHRDaDdUaGI0QXd5S0QtN2lob2ZReFhINW5XQXlrN1Z6a0Y2cDRjMnBndGVUbm5NbnlnUk5PR1ZKdTZkMklJZnRCeF9RZDJrbVVlUU9oLWdkN1VJVjFPYlNjZ2xLMmRDdGVjQ05jYV9iMzU5MURPdkl0X2xzSFlyczhzMmJ4U1ZnSkxIb0JHckwtd1BmMzRTUQ?oc=5",
-   "date": "Fri, 18 Dec 2026 16:02:33 GMT",
-   "vu_le": "2026-12-19T15:10:40.204837+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "“Three Earnings Seasons of Amazing Earnings” Went Unrewarded, per Mike Santoli. Micron’s Beat Tonight May Not Be Enough - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeEpXYXh5SHRzOXhHejZjU1VtcXpkUFRucmJrMkNsMmN6VTE4OVhzQ0VBaHJacDI2WnBQTWg5eFptZkhjd2hLTlQ0ZmE2UTJEVjRPU0Q0T0JpaXpyRU1laUdtYmtZRXFodmljd0J2VWRoY3FxYy1GTW9qMW5vVWtrMmFNZGdrb1hydmV1akxIOTVRSVRJTkdYOWktR3hJVUVHMV82SnRTU2NibXB4ek1wLXZ6S1J0elhpQnpQUFZpME90LU9IQkU2VG52TF9GTWUteHk1TmZqNU1BUWgx?oc=5",
-   "date": "Fri, 18 Dec 2026 21:45:00 GMT",
-   "vu_le": "2026-12-19T15:10:40.204837+00:00"
   }
  ],
  "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
  ]
 }

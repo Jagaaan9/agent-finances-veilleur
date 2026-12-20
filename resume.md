@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43542.33 EUR, jour -1.33 %, mois -22.92 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43497.06 EUR, jour -1.44 %, mois -23.0 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,8 +295,8 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
@@ -318,6 +318,13 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Graphique action NVIDIA en temps réel - Investing.com France
+- [Bourse de Paris et Europe] Petite pause pour Sanofi après cinq hausses à la suite - Bourse Direct
+- [Bourse de Paris et Europe] UBISOFT Cours Action UBI, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] Immobilier : les prix baissent, mais acheter coûte plus cher en 2026 - Le Revenu
+- [Chine et Asie] In age of AI maths, Hong Kong scholar ponders purpose of human minds - South China Morning Post
+- [Rachats et fusions] KKR Stock Outlook: $9B UGI Bid, Integer Deal and Record Q2 Earnings - TradingKey
+- [Pays émergents] Foreign investors ditch old favourites for a very different 'new India' bet - bfsi.economictimes.indiatimes.com
 - [Anthropic (FR)] Anthropic négocierait un prêt pour des puces Nvidia - NeoTeo
 - [Marchés mondiaux] Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com
 - [Pays émergents] iShares MSCI Emerging Markets ex China (NASDAQ: EMXC) Stock Price, News & Analysis - kalkine.ca
@@ -454,11 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Dogecoin price on Dec 19, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Soaring Anthropic Closes in on SpaceX Just a Month After IPO - news.sbs.co.kr
 - [Anthropic] Anthropic stock jumps 12.78%; RSI is overbought across three timeframes - The Cryptonomist
-- [Défense, énergie, matières premières] Lockheed Martin Stock And 2 Defense Contractors With Long Term Revenue Visibility - Yahoo! Finance Canada
-- [Crypto] HYPE price on Dec 19, 2026 at 7pm EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP price at Dec 19, 2026 at 7pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin Faces 2027 With Rate Hikes and Fund Outflows Against Fixed Supply and Corporate Buying - PrimeXBT
-- [Anthropic] San Francisco native Daniela Amodei is now America’s richest self-made woman - San Francisco Chronicle
-- [Bourse de Paris et Europe] Télécoms: à quoi ressemblerait un marché à trois opérateurs ? - Bourse Direct
-- [Chine et Asie] XPeng Inc. (9868.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Pays émergents] FORNNAX CEO Jignesh Kundaria Recognized as 'Impactful CEO of India - Emerging Business' by ET Edge, Th
+- [Défense, énergie, matières premières] Lockheed Martin Stock And 2 Defense Contractors With Long Term Revenue Visibility - Yahoo! Finance
