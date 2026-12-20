@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T16:30:40.829770+00:00",
+ "mis_a_jour": "2026-12-20T16:40:40.215890+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43573.51,
+   "prix": 43643.37,
    "devise": "EUR",
-   "jour_pct": -1.26,
-   "mois_pct": -22.87,
-   "volume": 98.77719843,
+   "jour_pct": -1.11,
+   "mois_pct": -22.74,
+   "volume": 98.83979331,
    "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
@@ -3497,16 +3497,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
-    "per": 14.7,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3525,16 +3525,16 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
-    "per": 2.2,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,76 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmJuNU1hU1hhc0lpTng0ZUFJNXdxWTJrNFdtZndSOEQ2VDRNRlFsaGZWNHhsbkJLQnZRQS1hQkJIOUYxdmxuVHZVTkpXaU44cG9uUnRpb184OHF3U3FsRXRqMnVzN1pfdnRZdngxRVJETFVjSFhDTVNxbnE5U21pZjZBeHhlTmphZlpHZ2pRcDFNRTl3OWFZZGZteDQ0QVhrRGlFTUN3?oc=5",
+   "date": "Sun, 20 Dec 2026 16:12:08 GMT",
+   "vu_le": "2026-12-20T16:40:40.215890+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "iQIYI’s Path to Higher Profitability Could Be More Important Than Subscriber Growth - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPamsxYTdGTFgzLTI4RlVCdHBZc3ZVRTFhdVNFZjctalFfcDhQZElFT19MSW1qV2RNWGU2Ni1yT1I4Mk9fcWF2Z3RJdUxwcnJEZkI1QU9yMHZJOWRBdk15TXdMWjFIMnNwVDNTSS1TMkVuaENla1I0dVduWHBJb1NWM3BNa1VjVWplMmNpUWkwNmxueWg0OFp3SUp3RWZPV0E2WU44WEx2bkRPUzJXZHlMbmFlSWczM1E0RldPdUNPTzl2a1l5NFFBZXl6STRlYzQyeUw4RktycC1ITEZzeUJKN1k3TmN2cHYtSUIyY2YzWXZrNUk?oc=5",
+   "date": "Sun, 20 Dec 2026 15:33:00 GMT",
+   "vu_le": "2026-12-20T16:40:40.215890+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for chip smuggling - Tom's Hardware",
+   "lien": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxORUFNMHRaaGZQeXM3YmFfY3ZJQWJ5U2F0ZWJDUUQ4dGJLVHIxUFhISF9KS191YXJXUGF6Tm4tdjJkZUlBOEh2eldsXzhtdlRYM09QT1Z6Y0FLWEtpSlhJT19uVERPRkZrb0Exci1sckM5Ukl5ZDUxTTZ3VUpvZVhzaG1DdXdWMk1PWHg4V3VOOVR5U2pMT2U0MXJ0WDhFSHVaUjIwSGJLU0lpNVktcVVXT2piYzRJb3VOUnhqNHFPSklXdmxEQUhGSm8xdU9PZmhuelUyY0QtWWZfXzYtTmNzZzJxcXJhaVpOUGhDalYxQnIyR1FOdEdvXzluemU5TDhlcDBKcVpwbmZpcUJJeWUxVlA0QmY1ZjNGYnNaNjRjdUJkVVlKcFN1dGQyWW5fMFhrQlNsdHlnSzh5MTgyMV9pYURB?oc=5",
+   "date": "Sun, 20 Dec 2026 16:31:45 GMT",
+   "vu_le": "2026-12-20T16:40:40.215890+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Perion Announces Next Steps in Merger with Affle - Business Wire",
+   "lien": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQUVoxOUxweHRzdks5WDRQRkh1dlNDcV9XdlZuSjhhVVFrOW9Jdjg2S0xNQXplN0sxSVBUNWYwVzZ5ZGxWbXdDZEdvMEphbGxWNW9FRmNrdl9DTE1lMWJlRHB2Q2FCSVRQVmZ3NWo0cjd0MWVlMmVQejRMM053V3UtU29VTDZSYlhmRWVJQWFtMXBqRzRCczh0QVhTdU9PeHcxLXRDLVQyaEdnN2tjUmJHR0VKWnpRcVVjUFRSTkJvbHFDVXdub2VlLUloVG1URVQwbUU2RlJWZTBVRTZuRlcwQjdZcDM3aGxYcXJiak1nME1Sc1hNemtfWWY0SWwta0gwMEF0M2VGY0Q1RWJ1eV9DcG9XaGRpNE9sQWVVYUE1ODZHUG1aSFphVG9Jb1VLdWZuRGl6d2lFSVhTanA5RU1tVW1QQVJKVTJTLVVEWjREYXpTZldieFAtQVZlTmNoSmM?oc=5",
+   "date": "Sun, 20 Dec 2026 11:00:00 GMT",
+   "vu_le": "2026-12-20T16:40:40.215890+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Key facts: Rocket Lab completes Iridium deal; launches first Space Force mission - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQY1dLSWtHNHFNU0xmZ1ZlLVFqWUI1emVFSmxVWGpkRjVOYWo1RzdXRGVSSzc2WExBcDlCNjZZRVAxSW5DSEN1TVBzTHdGNloxVkpHTG02bVR1WW5NSmQ0RnlwOUJNWVpPeVgxWjdwVVE0RlU1TWxuc3kzODJaZjUtSEg3WkNXMTVqWGNWZDlkVjhyXzJRNldUQXVXal9fcy1XNDVqdTBHbm9qbm0zQ3RjWGp0azN3RmxpQjgyVDVoakdBOC05Wmd3M3UzT01YbEVRaU9hUks0UQ?oc=5",
+   "date": "Sun, 20 Dec 2026 08:00:00 GMT",
+   "vu_le": "2026-12-20T16:40:40.215890+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "GM Stock: Its Defense Arm Will Build Tomahawk Missile Parts - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclpZSGdrVlpaNWlGczJydlAzU3FYSDg0a29pTWt0NnZTdGFOSG1RU3FCUUkyQS1EcF9FUVBkRS1QelBTR3dkLVA3bVgxaV9uaXZNcjV5VmZUbWZuZENSLW14TzhuVWh1NEZEVjBlUmdjOXgxRlNlMDNveUc0S0NrVWptclpmQ0xOcGY2N0hISnNkWmlCQUhSWGI2eV9OVHBzSkRiUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 16:27:00 GMT",
+   "vu_le": "2026-12-20T16:40:40.215890+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "TOPW: Stable Stocks, 1.2x Leverage - A Counterintuitive Buy Case Takes Shape - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0Fwd015RlV5eFBiT2o4UnlRdERZT0FGTnJXUklLb0NtRGJGV0QtTEMweWJ3Nkt4c2RUeURtWHdhUUU4bW1zZ0RrckczSGNlWkhuUXgyZnEyN1FYYjQ2V1Q2Vk9TMXJaT2htZWlVWngtSXU3NS1Ua2ZsbHB0dTVDUGVQd3dQZFd0ZGpPbTRDZDVkSVJtYUlwZEtkdVB0OTNRbFRjN2VzemNfUnVqOVdRNHRSMA?oc=5",
+   "date": "Sun, 20 Dec 2026 16:28:51 GMT",
+   "vu_le": "2026-12-20T16:40:40.215890+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "GM Stock: Its Defense Arm Will Build Tomahawk Missile Parts - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEJFRFpReVh0T3RzQWh6bHE5SUwtaUI4bkI1dkk2aGVYZmRSd2N3enVncjVKN2g3aW5wcFRqMlR6S1JEbzVRbUd0RndUaUFzUjVZdlhnamZrMXBTSW9RejdUUE55UVkwa2NUdWNXVDNtXy1zQzRheHpJQUM1NVNtVWlRYWJEanl4TjRLSXFZa0dNRUhaU1E?oc=5",
+   "date": "Sun, 20 Dec 2026 16:27:05 GMT",
+   "vu_le": "2026-12-20T16:40:40.215890+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending (PPA) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbVpLbDdGcTRfd3lJdEplVkpHazRrVV9vZlBWNHdDUS1CZnlKejhjSGwxUFBqcW5JMzY0SzVVUXJUdFlnRC1IbDZsUU1nXzd2YUxHWlBXSmNzN2ZkNE1BWkg4VW9Nb1YzRm1vLUZMUHpmcTdraEZ2c2xFa0Z5dzYxNEs4SVBUMVRiOGdaZ2hKZm55MXhfOGFmY0RUaU1OUzk5aXNyNTNXdEs4ZF8tVldiWWxEb2lJdGM?oc=5",
+   "date": "Sun, 20 Dec 2026 16:20:31 GMT",
+   "vu_le": "2026-12-20T16:40:40.215890+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONGZEZy0wNk40eW9pLTNrZjVWTERQYmhYa2tNcGlOdi16X2tVTG9VM2dnQkNSOE0yUlk0WDQzRzVDeTlKQ1YtamRtZDZ4T0hNVXBqR3ZIOEF2U0dqZlJMV2JfdmNQZjN5VUpUNEhmSDV0OVg2T3VmU21UT0pKTnZiZl91RERtVzZ2ZjN1M1E4NlllYi1ONXZncg?oc=5",
+   "date": "Sun, 20 Dec 2026 10:20:02 GMT",
+   "vu_le": "2026-12-20T16:40:40.215890+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "US Stock Market This Week: Will the Dow Jones and Nasdaq Extend Their Rally Ahead of Christmas? - Stocks Down Under",
@@ -6496,76 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR3d2VFFlUU1Ed05pUDFIa3hGaXRhRW1PeVdVVHRVSGlEWEh2ZEJCNmFaajJBTlJHbUZuRnRmcGhhMF9jajlPWmQ0NFJPeFZVZGMtcWltTV82aG43YUZLNkR5TUpRV0pveExRcEFzdlk2eG1keDdKNXFqM0N5aUQ3ckxtSFlkR0k3YnRsc0RJaW9qelhCWFl1aDFHaWljZlkxc196aktnaldnZzQwRTVv?oc=5",
    "date": "Sun, 20 Dec 2026 03:04:51 GMT",
    "vu_le": "2026-12-20T03:20:38.870734+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic, PBC (ANT) Stock Price, Quote, News & History - Benzinga",
-   "lien": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11OUxjYmdSbHNVTU5lUUZ0MDlkejlQcmlDejFjWkNxNklWSWNyWVVmSDk0YmpaY3gwMnQzd1VhTWM5QzJCOFJ6SHNB?oc=5",
-   "date": "Sat, 19 Dec 2026 19:53:46 GMT",
-   "vu_le": "2026-12-20T03:10:39.949642+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON3NxT0NCNDgzc21ER0JWaGx5OWhfampEZGNrOVhkMjdNcEZLdWdNNENUNThhSUZQMm5mTS1qdWNUUTlXRU9aWVNMVkV1ZjNBbF8wbV9EbjVxWjB1M1QwY0FMOUFjYk9pVXBocUxqZmJ1ZUMtNnVLdUlXLXh4Z0JoSjVoWm12YWdEMHJxRmdCZG1qV3FCT1pWTmh1bXFYZzBWQmN6QllTSUVjOW81VFE?oc=5",
-   "date": "Sun, 20 Dec 2026 01:00:00 GMT",
-   "vu_le": "2026-12-20T03:10:39.949642+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wall Street’s China stock bets go awry after 20% market rout - The Edge Malaysia",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ubUdPNG1qSWhLZS1ONFRMZXozLU5KWE05c2RQc3FEVktuN29JalM5VzhtTW55bktkR0F2Zm92dG1CM3NSTW84NmJGQnppM044?oc=5",
-   "date": "Sun, 20 Dec 2026 01:49:08 GMT",
-   "vu_le": "2026-12-20T03:10:39.949642+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Les données économiques pourraient avoir un impact important sur le prix de l'or la semaine prochaine - Laodong.vn",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYklYNW5PejJLNzlFREVsd2NzcmVxOXBzdkd4bS1LT2RpRkd3R2hJaGxFRURCSnlnUklXd3E2TjE3azYwbF9kT0VWbEpXUmtoS05JTkxsdG9kV01mMzRHUFlzZDg2Nnd3bjFxd2xIRUtHZ1F2ZTlsX3BmOEJGSGtlZXNSQ1BnSzVXbjFGQXdQX1JmNmFMdEg1bHZUMU0zZDZaam5OUWtKTHJrc3Q3RFlpbVlRaw?oc=5",
-   "date": "Sun, 20 Dec 2026 01:39:16 GMT",
-   "vu_le": "2026-12-20T03:00:39.792295+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Michael Burry Calls PLTR A ‘Bubble Stock With A Cult Following’ — Eyes The ‘Other Side’ Of Cathie Wood’s NVDA Sale - Stocktwits",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYkZFb2g3aDhueDdjemdkb19heW8yWHAxT0JtRnNDOVVyMmFsWEItS2lGTjQySWxURFVRb1FjejVFRGplQVJHMWRnVS1IaXlJNU50V3FRVjcyOUtLVENpR3BfWFhhWXBoX2UtbEFla3kzbE9OcklWSm5KZkZwTGtja0p0T2kzdDNYVy04dC1Icmd6cGxZQUlleklBdDVGMV9RTkxWYXhsQmpZc0FlM3Y2ZE0tY3BkVTR6dUhUWktSTjNZRjdDdXc0XzR4c3p2R243S2hUQ1JDU204SFE?oc=5",
-   "date": "Sat, 19 Dec 2026 14:26:35 GMT",
-   "vu_le": "2026-12-20T03:00:39.792295+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "“There Wasn’t a Big Beat and Raise” at Micron. Its Price-Capped Contracts Mean Fewer Blowouts Ahead - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa3QybjFSOTQyQVFKTDJkTDRjSkF0dzVoQlRyckpOSWp4UlM2OEtCTVdmLXlqb3g3YnlOS1NVamFGU0RScVV1bHdrNTJHeWRzVzNNcHRMbDJFb3lIcWNZcmdyMDdLdUNaQ2JDa0doNG1MLXhlbnVvbzB3TWZOSEptMmhtQzNXZjV3LXFWbUFITGZHNEVETXg5QU85VGQ2REQyWEZ6Q2doLW92YUtYTlUtT0VqU0FkcFJUSVJfS3ZR?oc=5",
-   "date": "Sun, 20 Dec 2026 01:41:15 GMT",
-   "vu_le": "2026-12-20T03:00:39.792295+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India’s Growth Engine Is Set to Lose Steam in 2027, Say Economists - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHJXOXMtRk44LWRyMnVxNEtyNWRHcnVpRnQ2QW1pd0ZEOFZHdzAtbGdfZWhCSWFMblZTdkVZcUxEcEpxYngtdUpXSEFvVHQzbFhLWVRNeUdkTUUxbHJ1aUFzUzZ0VjM4N2RCT29hbFBkS2dOS0RuaWpSMXgwV01oZFpJQ2w1eEYycUh1RmtEcWZJMk82RkIydmg1N3BycGlpSktUYXh6Q2UtNlJEdHMwU1ZXTHZoRmlaTkFV?oc=5",
-   "date": "Sat, 19 Dec 2026 11:39:51 GMT",
-   "vu_le": "2026-12-20T03:00:39.792295+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Page 73 - U.S. ETFs - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtZ2VPdlR5OXlQWWZGSjkxQmtMU3ZCdjRhNENkUFdjaUNqYi1QcTYwQml5b0FMNDZ6QnZUeVpOWUVhY1h5Q0p3Y2g3by0wUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 14:02:42 GMT",
-   "vu_le": "2026-12-20T03:00:39.792295+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 20, 2026 at 5pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTG1KTWQ1bVNtMXRJN09Hb0hnM1lza0dKZUgxQkVMRFhKYUp6SXRTdnJuV0RHaFVESVVCSTFlU290TmhiRG5faWczS182Vk03RkhYRDVwaUxVSXZJbVBsaEFkdFlRNXZrZG5mcThXQlFEYmdmZjBqNm8zS3BhYzFqUEp4YkxqX3QtRGRQQXNvaXNOczlLVFQyUzFYdFZpcjdCeDRrRGZ5aWw3VWR2a3c?oc=5",
-   "date": "Sat, 19 Dec 2026 21:08:12 GMT",
-   "vu_le": "2026-12-20T03:00:39.792295+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "How Hong Kong’s building cost crunch is forcing a rethink of industrial projects - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQamtSc2RtSzZ2TkJrZ3pjQmJ5RUcwbUxOcThTMEpDazZTaVRXX21TX3hyTVdLQkV6cEZYRGFfbWs4c3JyNV8xVW9VRmZyQl95LXNwQ2dwaFBZNlZiNlVwbDdTc2Qzd2UyTHY1bUZ4RzVBRmNGMmhpZWNPQ3JFUlliQmI2ejNubUNDYmFnMHdpMHdJemdzbWpxTEZwaVRPVFY4M2pKaWgtUkphYS1falZ0Tkx5cU1LOVBlalZoZHR0RFJIQkRr?oc=5",
-   "date": "Sun, 20 Dec 2026 02:00:07 GMT",
-   "vu_le": "2026-12-20T02:50:39.032604+00:00"
   }
  ],
  "erreurs": []
