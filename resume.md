@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43685.18 EUR, jour -1.01 %, mois -22.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43695.25 EUR, jour -0.99 %, mois -22.65 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,9 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Tecsys va quitter la Bourse dans le cadre d’un accord de 897 millions de dollars avec Haveli - news.lavx.hu
+- [Intelligence artificielle] Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - TradingView
+- [Intelligence artificielle] Intel CEO reveals nearly $2.2 billion order for its AI GPU - CTech
 - [Anthropic (FR)] Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace - TIKR.com
 - [Petites valeurs en croissance] Outlook Therapeutics (OTLK) Stock Looks Above Fair Value As Shares Fell 98% - Simply Wall St
 - [Petites valeurs en croissance] What Does L3Harris Technologies (LHX) $1 Billion Virginia Expansion Mean? - Simply Wall St
@@ -455,8 +458,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Immobilier : les prix baissent, mais acheter coûte plus cher en 2026 - Le Revenu
 - [Chine et Asie] In age of AI maths, Hong Kong scholar ponders purpose of human minds - South China Morning Post
 - [Rachats et fusions] KKR Stock Outlook: $9B UGI Bid, Integer Deal and Record Q2 Earnings - TradingKey
-- [Pays émergents] Foreign investors ditch old favourites for a very different 'new India' bet - bfsi.economictimes.indiatimes.com
-- [Anthropic (FR)] Anthropic négocierait un prêt pour des puces Nvidia - NeoTeo
-- [Marchés mondiaux] Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com
-- [Pays émergents] iShares MSCI Emerging Markets ex China (NASDAQ: EMXC) Stock Price, News & Analysis - kalkine.ca
-- 
+- [Pays émergents] Foreign investors ditch old favourites for a very di

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T08:30:39.788294+00:00",
+ "mis_a_jour": "2026-12-20T08:40:49.906738+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43685.18,
+   "prix": 43695.25,
    "devise": "EUR",
-   "jour_pct": -1.01,
-   "mois_pct": -22.67,
-   "volume": 34.90153155,
+   "jour_pct": -0.99,
+   "mois_pct": -22.65,
+   "volume": 35.12244881,
    "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
@@ -3769,6 +3769,27 @@
  "actualites": [
   {
    "sujet": "Anthropic (FR)",
+   "titre": "Tecsys va quitter la Bourse dans le cadre d’un accord de 897 millions de dollars avec Haveli - news.lavx.hu",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSkZlVEozLVJQSHpmVFFUWXl2MXZMc2tDNzJMbFZnTG1zRGtqRkhYenREOUdTT0NNd2lYTjZzZUJFVGRVMDdGemRGMkJ2TmRuX2VlbUdqcVFDTDRwQUtFMWNLQVBQTWZfdUc1bmVReGR3b2RmYjRXa3VZZHNtdEhaRmFwU0J3TTVoazVSanc1eUx3ZlZudGxvaGVsR1FLeTh6ZUZ3MGRZbHQzeUFUSmR6czBJWDJtdWRzQ2F6bmliRlJaZw?oc=5",
+   "date": "Sat, 19 Dec 2026 09:01:24 GMT",
+   "vu_le": "2026-12-20T08:40:49.906738+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’ - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUGRzRmZnWFQtekZEMm5fT0YtaHE1NUNlRkttb2RlcG1yd2NsSTZzY0pkaGR3SzBZRl81WWlxclRuNkZSV2ZBNFRLeTYzVldnblhMVjE3WFZNLU9EOWw5MnAyMXFOT1dKY1hZNEMwTnMtX1lsNjEyU0tldE9jV0h2X1N0cU9heEQyWi1odkVvdGRYYmtSMTYxamU3aTFQWElzX0FDaFUzZTVOOUkwQjJJMXpPMm9SRnFjcjdGUDA5SVVRUWVwSmlGZjJhX2RfaFBEUXk3bFVRWTQtUFBjTEZSUXlnTWhRRFVFWGZQZ2xNaHhVd3Y4SFZWMGdwcS1MUnNFcllR?oc=5",
+   "date": "Sun, 20 Dec 2026 08:16:03 GMT",
+   "vu_le": "2026-12-20T08:40:49.906738+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Intel CEO reveals nearly $2.2 billion order for its AI GPU - CTech",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UWF9tVjFFc2pPQmFtV1Fra2JGNG1rczlENFdDSlpxRDhHdHQ5SldONEswTUFUWVJKVWU4OUczOG9Pa1QxckNoMmRyUTczdVRzTVJHU3lYYzlDeUpyXzBaMG1fWmRsc1k?oc=5",
+   "date": "Sun, 20 Dec 2026 08:10:00 GMT",
+   "vu_le": "2026-12-20T08:40:49.906738+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
    "titre": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYml1aERUQ2stQ2taak1mSzdDWXpNU0ZoODlCMW9OUHB2Q1p6MW45LVVBLVYyMHY1dFVDTGZpblYwcTNYV1Q5MElFMl9rX19XZkNMMzlVeDlrYkNScVV3VVNIZG11bzg2T0FuSkRHUVdLWnhUMXZqMzRDR0dQWjRIR3V3SE1NLWdocGQ5em51X09OTDdJZm5iMEdFV3hVa3BncGxwa2QxZmI3SllTS3k0UGhQUFJPQ1E4LXk4?oc=5",
    "date": "Sat, 19 Dec 2026 19:44:41 GMT",
@@ -6545,28 +6566,11 @@
    "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdmRIbzJBamZ1WDQtVU9TakV6Zk9ITW04MGt0b201ZEhnNEh1c3hJZTctV0Yyakc0a0QxQXN1ZGdSVm1waDdCMEpBeHh5QlJfTWtGcWJDdVdpNEF0WW9BLWRnaTVzbDg1SkxxTm92R0lvUEJidzUzRUc3Q25Qcm9SWFZkOVRqM1BRRTYxNkZTWQ?oc=5",
    "date": "Sat, 19 Dec 2026 16:41:03 GMT",
    "vu_le": "2026-12-19T19:40:39.994303+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Rocket Lab Seals Iridium Purchase Early as Space Force Contract Delivers on All Counts - AD HOC NEWS",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRUMzQlp1eWJVQWlnNzdsaFJPUXJMcDJqaUtjTnQ0bXJqc3hDYTNTcG93eHFoMW9mZ0tJZUs1V2lyeENaNC1sOE9ndGdFRjZyeUNnSkhxaDMzVHlmdlBLcFB6b0tkbkxXNEFHTDNneC1xY0RUVnp4Tzk1ak1TVzkzNVBhOWZZa1owdEVtUlhGbzNSUk5yM0trb0JkTUYwLVhFMWJwaEhWQlJhNWxINEQ1cHUzTE5nVE5ydDRCSkF2MWFSLUVmOVNnV2Itcl83dVdwMlFvR0ZFbVJqd0dFN0VrbWNUY1BQS0ZWR1ZYSFMzYw?oc=5",
-   "date": "Sat, 19 Dec 2026 13:12:38 GMT",
-   "vu_le": "2026-12-19T19:40:39.994303+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Accenture Stock Slides After Earnings, But Cash Flow Remains a Bright Spot - MarketBeat",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOWZQeTI3Y3VyMnVPaHdQVTlJMmcxQUsyaE12RFZUOWxqcy1BVVRtTk1xRWw5WHZ6aDEtR1ZWRF9rRkdZbTkxRzN6RUdFbWJuOFFWZXpFT2x3UEZIRlpyb0I5dkEwaEZTQ0E2eHdBNTFYbXBUcVRPcFQ1VFVKc3dXVktZeGMwV0FwdTBhYW1WY05LamVPVG0yeURqSENTQlJfMm1fekJvZExObDIwcmxV?oc=5",
-   "date": "Sat, 19 Dec 2026 13:39:27 GMT",
-   "vu_le": "2026-12-19T19:40:39.994303+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTlBRjJxc2FUWDBmMzN2YUxwLTVhYk84NFllV2FlU0hlVVlwUGxIU2NubW1NX0wxX2hIdUFmek82NElsX3RoVjdFNlJjMEZYbmtQMWs1Y1BhS1N6a21FWG9HT0NobmdzbHpUUkFQOHBza2wzMzVaR29haE53Zy1Ic0x0dy11WjcwUkYwOTNSendzZHFkaVNSODB5b0ZRRVdLWUNmQ1VMUF9JM00?oc=5",
-   "date": "Fri, 18 Dec 2026 21:11:15 GMT",
-   "vu_le": "2026-12-19T19:40:39.994303+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests",
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ]
 }
