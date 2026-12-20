@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T03:20:38.870734+00:00",
+ "mis_a_jour": "2026-12-20T03:30:52.902325+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43400.04,
+   "prix": 43542.33,
    "devise": "EUR",
-   "jour_pct": -1.66,
-   "mois_pct": -23.17,
-   "volume": 23.78237256,
-   "volume_relatif": 0.11,
+   "jour_pct": -1.33,
+   "mois_pct": -22.92,
+   "volume": 25.0141847,
+   "volume_relatif": 0.12,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
-    "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGN",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 41.9,
+    "devise": "USD",
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic négocierait un prêt pour des puces Nvidia - NeoTeo",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORGtwWVd6bEh3dzRpRnM4c3J3RE15OEVkTzVQV2RmeWZsakNlODFvRGFaZGRqbVJCVjJVNC1XZmk3QnFnakVzQUVBUzR1eGhHSTYzbFlPT08xSEVRMzI4Zi15cDRmdlUtMlVHRGQtSUJZZjBzaFB1QTFiWDhfbXZUUllBSXlfSUVGcDcwWE1INWlMUl9jd05RTA?oc=5",
+   "date": "Sun, 20 Dec 2026 00:58:35 GMT",
+   "vu_le": "2026-12-20T03:30:52.902325+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUWdYb2FNMEg5YTJZVHhuOVhZN096Wmk0YlhUTGdTakZGWDBlVDZQTUxkMHZESXZYU09DX0xKZjJSSGxQamYta0lVTFhUUmdtelZaQjZTVzhRNjZDelRkaHdGMU4yb0I5UVcwaHhkTlk3Nkpvd0tOMldDQnFUdEdXRElfakg2Q0lxX19QVkx3bE5wSWkybDFZNHdVeXVVcFZwUHYxeTZrQXIydUowRThzMFprUUljQktRaHZGT0paUnRTTk9IQkxqdjR2QVNMWTZFdmM4Yw?oc=5",
+   "date": "Sun, 20 Dec 2026 03:00:00 GMT",
+   "vu_le": "2026-12-20T03:30:52.902325+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "iShares MSCI Emerging Markets ex China (NASDAQ: EMXC) Stock Price, News & Analysis - kalkine.ca",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rM2Q5NmtXTDVhNkFWeGRhWGcwU2pRbTVYR0Q3ZnVhVGhRVnF3VUNZbUV6b2dFVlNBSWdTZnlfQVFxbXBYalF2MFdfbGV2T1h4?oc=5",
+   "date": "Sun, 20 Dec 2026 02:21:17 GMT",
+   "vu_le": "2026-12-20T03:30:52.902325+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "How Hong Kong’s building cost crunch is forcing a rethink of industrial projects - South China Morning Post",
@@ -6545,28 +6566,10 @@
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeEpXYXh5SHRzOXhHejZjU1VtcXpkUFRucmJrMkNsMmN6VTE4OVhzQ0VBaHJacDI2WnBQTWg5eFptZkhjd2hLTlQ0ZmE2UTJEVjRPU0Q0T0JpaXpyRU1laUdtYmtZRXFodmljd0J2VWRoY3FxYy1GTW9qMW5vVWtrMmFNZGdrb1hydmV1akxIOTVRSVRJTkdYOWktR3hJVUVHMV82SnRTU2NibXB4ek1wLXZ6S1J0elhpQnpQUFZpME90LU9IQkU2VG52TF9GTWUteHk1TmZqNU1BUWgx?oc=5",
    "date": "Fri, 18 Dec 2026 21:45:00 GMT",
    "vu_le": "2026-12-19T15:10:40.204837+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Micron Beat Its 86.25% Margin Guide and Guided 87% Again. Its Margin Has Stopped Climbing - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMjJTMGUtVXBzVDRkc3pVOEc5aXQxRDB1Ml9Ua2sxbnZaRTFzTm1aZkFCTHhDLTVOWTZldm9xdHNWbmVDdVZSeXJZSUh1b1pEY282S01rakhsZWZKNDc1cVRTVlVLT091WXpZQVlZaG9KaWxUUXByNjBtUzNleHN2RWRMMWRRajdEYld6b0xDV3haSFZUUG15ZlhsdXdaZXA3TmhuU2NNZjNRSWxTR2tnX2E2ZFh5dw?oc=5",
-   "date": "Sat, 19 Dec 2026 04:30:00 GMT",
-   "vu_le": "2026-12-19T15:10:40.204837+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Nike Has Earned $0.84 a Share So Far. Its Guide Leaves at Most $0.51 for the Rest - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa21uZWlCYUhKV2ttS0wzYVZib0lxOWszc0EzZjdmdGdvc3FjcF9sWGZXVFRBSThOd20zS1RyQnp0RVNsN1FNZDBoaHhzWFl6OWNCT05kcmVnZzJCTHZHVGQtSUxwN0w0cExpdnpyMVNubzYtUmVfRzJrcnV4ZV9nQllfTWxhLVE2NjBUbU5RNkFNZk41MlVJY0h0WHlJU185czdxWXJOUE00RVU?oc=5",
-   "date": "Fri, 18 Dec 2026 15:56:15 GMT",
-   "vu_le": "2026-12-19T15:10:40.204837+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 19, 2026 at 11am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcUdNbjlDT1YxOC1La0JyaU15M2FfcjhCblVMTks5NVA3a0htV3p3MmJib3RqRmZ0aTRac3VHZXltU2pMWGVjVDFNMjZRekRrUW50MlVxM1BCRkpvOTNlZmZSSnpSN1YxaHRURFcwRE1ZZzhhVW9NLVQ2c1FwaHpmQVdQVFI3bVhCc2ZEdUdjWWVkT2hjU0VvV3haNjJnaWRuSUx3c1ZSMmljaFktU3BGelJWbHBPUQ?oc=5",
-   "date": "Sat, 19 Dec 2026 15:03:17 GMT",
-   "vu_le": "2026-12-19T15:10:40.204837+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests"
+ ]
 }
