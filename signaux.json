@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T20:30:41.083561+00:00",
+ "mis_a_jour": "2026-12-20T20:40:43.355487+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43888.88,
+   "prix": 43847.29,
    "devise": "EUR",
-   "jour_pct": -0.55,
-   "mois_pct": -22.31,
-   "volume": 109.90772671,
+   "jour_pct": -0.64,
+   "mois_pct": -22.38,
+   "volume": 110.18613783,
    "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 1.79,
     "capitalisation": 3431430363647,
     "per": 14.7,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Nasdaq-100 : Anthropic entre le 21 décembre, CoreWeave sort, ce que cela change pour les ETF - https://www.leconseilpatrimoine.fr/",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDMyRldDY3hkNWZ4UTFtSTJkeDkwMFVoSmEyb245aGI5QTZXY2xBX1FNODJwdDdhR2MyRGt1cWJ3YmxpSllYa2ZRNHlNcDdjc1doc3RNUGhHbkZFRWY3S2QyNnFIV05YSERwQjYteHNwMnBHUEZRclBUY2d6OFRiQ3VLSWpsUF8xd3hCLTllbDVGTkQ0MFNQblFsaUliZUNkQzJFYjhkVQ?oc=5",
+   "date": "Sun, 20 Dec 2026 19:56:21 GMT",
+   "vu_le": "2026-12-20T20:40:43.355487+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Entech séduit les analystes grâce à ses contrats de batteries - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOZGlpTEJ0X1J4MkktQ0RhSmVtWnBDWEFJcU5KVGJIRzl1bDNCX20yNmd3TEN3d1JuVE02Y1gyN254ajVZSGFkQTM2Vk9WNk5SZWV2NHdFbENSQVl1eUNCeFpQT25zUWtlaXlENFh5RDhuOXYzZTZXZzZZQjdJSmxHUjRVandpSEVpSXhpZGlRdS1zRjZPM2c2YUhDVFEwckp3eXRET01vU1AwdmJwN2NHekszQTA4OXczdVIzTk9ZcGRJYTMycFQ2Mlk5VlhIQndleFJGZE1URHZ5bnI0OXdVOXc4NkJtZkVjZE1mWnNkekxqNF9rZVJKSjVrMTVxRy1Pa0ZiRnZ6anR2T3NVTFR6QXVJYTlOQ2toc3dNR05qbEtZbnJMaXhaM2NneUpTaXFaN1BiWE1KWnUyd3dHUDF1Tg?oc=5",
+   "date": "Sun, 20 Dec 2026 19:09:00 GMT",
+   "vu_le": "2026-12-20T20:40:43.355487+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "US lawmakers move to stop China getting advanced AI chips after Nvidia scandal - Yahoo News New Zealand",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2M1A4bmdwdHFJLWRGRGZyNU4zN3c2dHVkTDZ4c0Rla0xjQ19samh0bTJqdmZnMkFQZkVZeGZDejNWUXlMOWJfSlpib2xxVnI2WkFrdTF5QWYwWHpjWlI0M0t0WnpBZC04VHowRTJ6UjA5d3JFMklPSw?oc=5",
+   "date": "Sun, 20 Dec 2026 20:27:28 GMT",
+   "vu_le": "2026-12-20T20:40:43.355487+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Contra investing: When the market looks away, look closer - The Financial Express",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaUhXbTJrTTQ5ZndCM2JGTHVnanJPZklOV2NCUlNwSXZ0WGc2VmpPTnM2blozU3BpLTFSYVk2bHNqR2Z3S0I2QTlCbDFvYmk1djNORVplNEpZVGcwUngzR0JkU1hLM01uLUVPdUZGZjZ2cDk2Q3B3eXhmZ0ZKNVBtdVBPd1REUjVvdFNrZHR4M1Ixd3Zvd0NHam9IRTJ5SE0xQ2ItcjB4dzFkdWFCMXBxSGZoa25KUWfSAb4BQVVfeXFMT2hHM1ZWYVpwN2N5TjRyTUZPY2JkUFdoT2FGV0R6dXFKSjBUUXRPRHl0d1RmNFhoT1JDMlVyMXJHVE5uQ1p2Uy1VbHR5cFlnUnVYOHdHM3FuMTJjNjdlRlZ4SGRpaDNWUVliUDdoN0RfZjVpaGVmQ0REczJRU3ZadVM4dk4xMWRNbl9CNkFwOXZlT0FLbjYydTNUN1gtN3NNM0FlajZVbnExZElzem9LNE9Bd0tUUWJTS3dIYkxHUQ?oc=5",
+   "date": "Sun, 20 Dec 2026 20:23:55 GMT",
+   "vu_le": "2026-12-20T20:40:43.355487+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 20, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQWoweWdqUzZ2ejRjMXppbGN3TjE0QVduckU4ZkdPZG1zckh2TURieF9HRDFMa1htUVFFZlNjMVVqYXFRcVFaQnYwTDIyZ2FEWHJfSHFwQ1ZmRXh4NnhvZ3Ewb3JWSk9YWDNQT0w0VjhsSjhqaExjTkJZTmJiV1ZqelhpZ0ptTWl5WjI3SmwwM0pQa0VYV3JTc1A5dm9pTXh3Zk9nTVJ3NEY4MVZBd3FN?oc=5",
+   "date": "Sun, 20 Dec 2026 20:02:27 GMT",
+   "vu_le": "2026-12-20T20:40:43.355487+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "Trade deals to boost manufacturing, protect farmers, UPA’s Asean pact hurt MSMEs: Goyal - The Times of India",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdjg2MUZSeVEyRDllREljOW1VVS1UZlpoVFZPUkNURWFCRWZWMGVCZTVZNHJJWDVNbDNqV1VRamdOZnlSTGhIMHNJZ2FWb3dsVnBPWjFXbFZLLUZma3c5ZnRKWlZITEZXWk05U092UU1vbGVVdFRwSWY1ZHF1TGtNZEZrLXVsNWlzZWRaSFg1TVQ1RVlhOWhiS0pNQlVnQlZBd2U5VTZTSHlmSExqYW1ibndyRkxrMERxcVh6X09rMHBfc0Nkd0NRbzZJVWxYOE5PVlZPV1lySQ?oc=5",
    "date": "Sun, 20 Dec 2026 05:20:21 GMT",
    "vu_le": "2026-12-20T07:40:40.743166+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Abrdn Global Dynamic Dividend Fund Q3 2026 Commentary (AGD) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN3R4VFBtQW45S3pFTEdvTllDWXJwVkZhUDFPWXBpZk9STjRLSDB0MVNxY3dvbk5adWRjbU1PcVhQdnR1ZkNkdjNIaHA5M1JoNjd1aTdsN3hpZ1pTRGdwUTJPY1R5d3NGQTU5SWRXY1BQcjhMNHN0WTRqZndXalpSWm41d04ySjUwa0c4M25pcWJsVWFmYnpjRHJ3?oc=5",
-   "date": "Sun, 20 Dec 2026 03:05:00 GMT",
-   "vu_le": "2026-12-20T07:40:40.743166+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Immobilier à Paris : les Libanais deviennent les deuxièmes acheteurs étrangers non-résidents - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWVdQa005VlhNVDVISURZWlJhWVpEM2phSlg1MC1Yb1pRblhhZC1ST3VfRnZsbGx2WlQ4dGIwS0NITGJCcm43QW4zLXFjZldlYlBBV21zUGxaSFFMcnNRYllhOUVoVnl0VVF2Z01wQ1k1Z1FpczM1OW96bkpHaEw0TVNDaU9kRDVXT2V4UDZYUzVaLVN3cnNzSEhQSFZCeE04TjFVQzBjRzFfSWQxLTZIVUxVb3I1Sk5OS1ctd3ZHQmxfUHBCa01ZWndUUnlxWjRreEhVYVVTV3BNRm9WNl8zWUVmVUV2ZHJTTEE?oc=5",
-   "date": "Sun, 20 Dec 2026 07:15:00 GMT",
-   "vu_le": "2026-12-20T07:30:46.455502+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "AMD Beat on Revenue, Profit, and Guidance — So Why Did the Stock Drop 7%? - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOWgycWIzMXpJOU1OaWNtTm1HRll3eGFEcllxZ0htNzgyRVFyWWJ3VHl1NGJSQnBqbUd6RU1tcXVwVVNtM0pEUWhxcmwxa3k0NF9qU1N2dnJIY0NsV2I0ZWZoTzlWamNLVHJxdjhNeEVkYmMwUEl5dUlLRVU3eHI0MDB6Y1NBLXMtRGctcDhzV3NuQ3FFa1dFbTFJNXVJemsxU2FSaDhZQXRWNVpMS3pLWVV2WGVLVTRkT0E?oc=5",
-   "date": "Sat, 19 Dec 2026 19:20:52 GMT",
-   "vu_le": "2026-12-20T07:30:46.455502+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "China pulls Dune 3 screenings amid row over actor’s robe ‘inspired’ by Dalai Lama - Hong Kong Free Press HKFP",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOXzJ0NzJKXy15SFNRVDVKcmJGcG5Cb2ZUYklrRXM0N3RjUWo3WmkteGlxMmNZcmV3MDZSNTU2SVJCOHVaZy1wcFR0LUcyMnl6LXRaaHB0aUt2MFZ4Z1d2WEJhYm9WYVh1V0N1a002ZDhnbWhpcktzUTJVZkd0VlJ0UXB4bFpodThwUUZubGdWTXZCSC14YkZaZ256V1RGQlR0Nk5kdzJWb04zLVA5dTNPWG5UQQ?oc=5",
-   "date": "Sun, 20 Dec 2026 03:40:01 GMT",
-   "vu_le": "2026-12-20T07:20:38.814666+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock $155: 12 of 35 Nasdaq-100 Adds Rose Day One - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHlwSDc0dllIWkZ1N1ZtU2lKdkxvampRa1NCeVFjY19OVnBheGFaLWNqeG5vcmlVcDNWODNrUG1UZGY5NmJsUWhUYWZuSXpHYlJPbGt5cHRya1V0Y0o3YUhfWU9NRk9OWDZmZG1idkRQMmdiQ3NXRDg0Q3oyVW1XU2MyNTZCdThtV093WUxQekZVc1BoVmVCd1ZXXzQ3RlNFOUs4NldFUnBFZ2FSWGQ0LUN6QVdUeWpG?oc=5",
-   "date": "Sun, 20 Dec 2026 06:53:12 GMT",
-   "vu_le": "2026-12-20T07:10:48.419765+00:00"
   }
  ],
  "erreurs": []
