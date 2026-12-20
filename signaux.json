@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T10:20:39.305236+00:00",
+ "mis_a_jour": "2026-12-20T10:30:41.323038+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43412.27,
+   "prix": 43444.91,
    "devise": "EUR",
-   "jour_pct": -1.63,
-   "mois_pct": -23.15,
-   "volume": 38.1089394,
+   "jour_pct": -1.56,
+   "mois_pct": -23.1,
+   "volume": 38.17819244,
    "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
@@ -3497,14 +3497,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
+    "symbole": "NASDAQ:GOOGN",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
+    "prix": 41.9,
     "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
+    "jour_pct": 0.96,
+    "mois_pct": 1.09,
+    "volume": 3180327,
+    "volume_relatif": 1.45,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3525,14 +3525,14 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGN",
+    "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 41.9,
+    "prix": 42.42,
     "devise": "USD",
-    "jour_pct": 0.96,
-    "mois_pct": 1.09,
-    "volume": 3180327,
-    "volume_relatif": 1.45,
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "1 moonshot stock to consider buying in 2027 - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdENjcmF1QUJSU0xkQ3VDdHlKVXlMSDJqYjJhTjlLQ2hLUldKcVBlVU9mME9Pa3JTclRfdENpOUd0UUhURWwydm14X1dlNHB2LUtzYnpXSmdNUHNEM0dqZklLS1hsUmtCV0xHenVuWm5ZbURhOWR3NFAxcE1sTkJ5THA0ck1YZWw1?oc=5",
+   "date": "Sun, 20 Dec 2026 10:01:42 GMT",
+   "vu_le": "2026-12-20T10:30:41.323038+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Royal Unibrew résiste à l'inflation et convainc le marché - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSkxDeTh1WGtFMWZFVGowaTRveDVSemF5N0JoVlQ2Tm5KQXZyMTdBN1NqRURzcVh0dXNXUmt1MFBJaU5HRlNKRzJUblJVcmFIWllaelNBQXVWazNneVpVWEJoZTh0WGI5dWJRdHB5NmFrZUtDSFN0NnZEXzJzSEFYeWxoSGZXXzQ5QTlKeGsxNlJ4UW1CcklVZUpQZl9yRWxaZjJfNXdmYWZ2eS1WNUxCY0tCQW4wQ2FGaHE4eXVSVzV2SWx2dmM1MzJ3Sl9tRUFlcHM5cURGdTczdE5DRm8yajFaU25FcXQ2RXFfTmV5OF9qX1FNNUI0OFNFeVBBT0xicFpxeTNTT2Z0cEozZnNsM2MtR29hRWgwR2JEcmJGNW9JaUlXbC0yMjNacFVDSmpjbkI4MktVQTc3b00?oc=5",
+   "date": "Sun, 20 Dec 2026 09:22:00 GMT",
+   "vu_le": "2026-12-20T10:30:41.323038+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ0hlSWplZWlRWG9IbVU4d1hNU0c1TUZKMkdhWTlfSkVOQVFkSFNvbFZJTVZVTExtZThzTjY1V08wbVdGMGtiMlJwanN1cTZzWDBWNldmMWJwT1d5WHRWcnE5YUctTk1YSEpmRGVTbUZmSFNRZ1U4dkhCQXNxSWxXOFRUVnk0Z2hiOXRkYncxMk5CYXVYQUF4Uk5KUG1BMzdXXzN6U1hEbFdWcnV6RFZ1VE5LaDdUdHE4TEdqMko0elhIdw?oc=5",
+   "date": "Sun, 20 Dec 2026 10:26:36 GMT",
+   "vu_le": "2026-12-20T10:30:41.323038+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZE1tNWFRZHJFelBCS3Mwb1hQNjNoZTJtejZHSG54SlFjSlJnZjVWekcxZXJpSmduNjl5QkFvSDBKcWpNMnNPOFczUEV1eGk5ZjJRdUNPZFhjelhEZXBQUHNoZEJqSG9uVGpXdUstUXNRZWg1OXh4TFZiR2hNcVFIdFc2WkljUGFLNlE?oc=5",
+   "date": "Sun, 20 Dec 2026 10:20:00 GMT",
+   "vu_le": "2026-12-20T10:30:41.323038+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3dqWWI3dG53X1JNRmxsN0p5R0RyRmRwTHFReGd3X09lLVVHM2FKbGFSQ0V4NDN3Umd5cU90QXRrOTZOSEZSMlZWZTRIbVlzM09LZTVrNU83X2xiNW5BNWV1aE92eTRDX19JQ0lWR212RmlTX1c3TE54cnZYV1BhY3VMVE9XN3dYN2g1bmZ4UExUUmNOYkZ6aWlzUXF4NW5QTmRfNVZQNFN2S1lSbXpmUjZtWHJRRmlGYUhOWnQtNU1DZG8?oc=5",
+   "date": "Sun, 20 Dec 2026 09:17:55 GMT",
+   "vu_le": "2026-12-20T10:30:41.323038+00:00"
+  },
   {
    "sujet": "Banques centrales et taux",
    "titre": "Taux entre 4 % et 4,50 % en 2027 : info ou intox - Pretto",
@@ -6531,41 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPdnhDbGV4dzVHTnFfWkxDZm1GcnpoSUM5ckxoTTUwR3ozS05DR3JPM1EtR2tUUHdqTU50bDlRMHFDT2V1T0Jqa1lkT0tfYUlJT0RRR0FzejhwUUxZVzk3OXpKZXVoRWZxM09yVGxqS25HZkN1U3NubEI4QjJQZEdiRDVmdllaNm11UXAtc29YZWZKLWI1XzNmYnFuaXhVZC1QWmJPd1AyekxlRWNvTmhGRC0ycFBDOFNPdGVsWDdVTlN0RElEYloyQVlVUDNtYV9Qd08zSHlZWEo0eTlNaU9mdzhqWmEyX2VTaHBmemZkeDhxV2g5UUctOHJZaGNrbkRaczRjdVFUTWpOd2VEd2JGUEtWZUdfd1dKMWdJdWl6blF5S3d1RGNmbWhpWERaT2I0cWhQM19aS3ZzSWlJOGxmTVhpNHk5SmZINzU3SA?oc=5",
    "date": "Sat, 19 Dec 2026 16:53:00 GMT",
    "vu_le": "2026-12-19T21:30:39.025532+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "BCE : taux de dépôt à 2,75 %, retour de l’inflation à 2 % repoussé à 2029 - Revue économique de France",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTEwSy1xUzRFRmJrNTBvNG01VHA3WjhXSUV2ZVhfQ21FZFQ4NTVfc2pveUs0ODlOSzVVSWFTallKMUhZdkZza1l5ck5rUjFTamV1cjFYS21tYW1CVE5DbmhXREtDTTZ3Y2NnREhxRlBucG80X1pORUtabDZvTXMweUZfVzJ2bGtVWjZGU1d3?oc=5",
-   "date": "Sat, 19 Dec 2026 21:18:11 GMT",
-   "vu_le": "2026-12-19T21:30:39.025532+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India vs China Stock Returns: Dubious Data, Dubious Pride - Moneylife",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSkZCNVBhNDMzSkt5RUgyZ0loUVNLYXd6Z1g5aXlfTlhLLTZBSHBFY3ZZWVpSRG5wcVpDTGZLRHpMeE9LWEppLUl0WG4ycElfVGlkNUFNbGFRUkpBZk5hVFZBamZMTnVmRWRISVRveDY1WUFTZFR1blM5SXBiMzlvbEo3V0lxV0YzazhPd1RBcy1RTXRQbjBTQlV2ZUVLSEFn?oc=5",
-   "date": "Fri, 18 Dec 2026 23:11:40 GMT",
-   "vu_le": "2026-12-19T21:30:39.025532+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street continues to see rally - The Arkansas Democrat-Gazette",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYUpoSjdhaDQ0dTRscWNMMmw1ejdtUndIZTJDMDV4QlJSY2FlbW9HSExUVFo3RGkxbVY1MmtSaGJ2c1FBNHBtMWpqMXNZRnhxc2U3ckl2RVRZQzh6QmF3LXlfdGhvNjJQMTB5c2NIdWJBdGdKSG1WUFdfSXMzNGduVGhpOXFfR0RhUlFv?oc=5",
-   "date": "Sat, 19 Dec 2026 07:56:00 GMT",
-   "vu_le": "2026-12-19T21:20:38.224606+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Rally Extends Despite Micron Slump; Nasdaq Gains 5.5% for Week - bloomingbit",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4walZJb1MyTFVwaXVTN1lVOGJSRGpRdXV1YUF0UlJIc2s0NS1kS0JUS05zYWNqcjRCYlhfUWZ3Ymc3b2Jja3VRYzREQ2hxS1VZMWlSYg?oc=5",
-   "date": "Fri, 18 Dec 2026 22:55:07 GMT",
-   "vu_le": "2026-12-19T21:20:38.224606+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Wall Street : le retour en grâce, mais pas là où on l’attendait - Le Revenu",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONGZEcEpEVTRjMkZvbXZ1ZlNwbWF4LUp2TVMtRXJ5THJIWU80M1gxTXRoVGlQeWVGdW0yZkRQNl9oWWlyLUpKcGZ2QUZlT3lJZzZLVlBubWNRR3BNQXQ5MVB1MGZ1ekJCQlhPZmNhNVJwVkpEWGxyTDYxalJYbzhJYXZTWktwNG9pa21OVXM5d2FtdDRiRFZUcUtER1JobFN1clp3?oc=5",
-   "date": "Sat, 19 Dec 2026 07:15:00 GMT",
-   "vu_le": "2026-12-19T21:20:38.224606+00:00"
   }
  ],
  "erreurs": []
