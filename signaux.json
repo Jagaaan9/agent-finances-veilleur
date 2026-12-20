@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T05:20:40.109102+00:00",
+ "mis_a_jour": "2026-12-20T05:30:38.382150+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43496.7,
+   "prix": 43434.06,
    "devise": "EUR",
-   "jour_pct": -1.44,
-   "mois_pct": -23.0,
-   "volume": 30.64129962,
+   "jour_pct": -1.58,
+   "mois_pct": -23.11,
+   "volume": 31.40850642,
    "volume_relatif": 0.15,
    "capitalisation": null,
    "per": null,
@@ -3768,6 +3768,41 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
+   "date": "Sun, 20 Dec 2026 04:19:44 GMT",
+   "vu_le": "2026-12-20T05:30:38.382150+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "DANONE Cours Action BN, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oMFc5d0lZMmZIRGlUcE12WENWbi1WQkpSZlZIWVlYR3VKc0hxQmpDWS1fanlJamFPcEhmcFpvRFJUZXdlUHYtYVBQV0JRckdx?oc=5",
+   "date": "Sun, 20 Dec 2026 04:16:14 GMT",
+   "vu_le": "2026-12-20T05:30:38.382150+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hemZlLUdBX19oU3ZtTzZiM0tta2dkdXNsRmpNZmRmMFF6QlQ5SExTM2UzUENzbVBNbzEzbGhqaTRDanRkWVBia0VqM09SbmtuV1EtbA?oc=5",
+   "date": "Sun, 20 Dec 2026 04:18:04 GMT",
+   "vu_le": "2026-12-20T05:30:38.382150+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Quantum computing fears deepen concerns over Korea's crypto market - The Korea Times",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSmJ3TDA3T2UtMGkxd1Fab2VnTWFPcUJwWmlwbmF3eUNuTFNuckUzZmZUQXRMSjhWSzJVcHlqaXdDRUlULXAxZGYxeEFaYmFUTmVEU3dQYWlGSGZ4Z04talNKdDNYNjJPTFhQaVdlblZHZ0dQTDhHUmRZckdUVFlpcHFpN3ZNdmc1aW1GWXV2UTQzTW1BdnJDMDYxMzBhZTYxMTFVRlQwc09xVFprcTZGQmM4cDUzVFFoY0R0VW5PS0MtOVhr0gHKAUFVX3lxTE43cE5kcjVid2JXdnBLcF8zbkhNS2tmU0FVV1EwazU0bmV2di0zNWFQVXJiaFE1RHp4UjE4cjFlODlvUEdaYXNISG56UVo3Q0Y4MkdBTmkxZU5ZaGlMSi15LTBXVkhMbTAtNnIySVJyaFN3c1ZldFBwV19nVGR3LUFvY01VSFR0eUxxcWZhbjZMSW1jUVg0WGg3NUFWUVFKcUwyYTdUX19qdDlYdWNJTWRJR0g1d3V2MzV4UVRHckpMRDB1Q3NWNmlxd2c?oc=5",
+   "date": "Sun, 20 Dec 2026 05:23:03 GMT",
+   "vu_le": "2026-12-20T05:30:38.382150+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin vs. Nasdaq: Can BTC Catch Up With the Stock Market? - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPamZRMnFLRGpyekc5MnFyYmRtdUtzal9ZbnRBMlZ1MDlocmp0T0VqMHVYRzRMNlBDYmRxc1FyM3RDVkh0X3B1eThDWDA0ejd5NW1kTExORDMtLUc4RGo4Tk85RTlnN0tZSW1xMEFwWVM0VXYwUDN1clBIenN6alhvOEhQTnJJLW5DcUVONGJSQlVHMkQ0c3gxM05n?oc=5",
+   "date": "Sun, 20 Dec 2026 04:04:12 GMT",
+   "vu_le": "2026-12-20T05:30:38.382150+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "4 State AGs Cite Ex-Staff on OpenAI, Anthropic Safety - shattered.io",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzZzbVlVMXdXU05MMDFOdDd1MjQtVkdKMnp3TjhKWHFPbFBTRTl1V25vNjlzWWJVVHlFNzdkTmlCQ2ZZaW1zTWcwcFRrenpOSHo3amlWXzY2R19CUWh5Yk0wRHM1eWZVLTVsYjBfZkhhbVdmdHZuOXFqS1NVUDdrcTlza1dZZ21BMG1GdlRyQUZQR2EzaERJ?oc=5",
@@ -6531,42 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
    "date": "Sat, 19 Dec 2026 08:53:28 GMT",
    "vu_le": "2026-12-19T16:50:41.517183+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Playbooks Unravel in Year of Reversals, Rotations - Bloomberg",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFRDcUgwU28yZkVtOHp3V21nQXJ0Nl8yc0dYSDJwV3g0NUxvT2phZXMydWNfWXQ3SU05TWFTRVBBQ3RFajJLOWF3dnBmWVJOWlZkOHBFYk9UYzlYeDZFTHozWF85RFVfN0UtSDh1U1VVbEhxVzFqV211b3czN3pCbXNEV0F6VGdNdG1pa3ZhUk5BcWpHRWZscUZ0Z1NjdGp0R1U5OEhuTFFKUkdFRTRTRg?oc=5",
-   "date": "Fri, 18 Dec 2026 21:23:53 GMT",
-   "vu_le": "2026-12-19T16:50:41.517183+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Earnings Beat At General Mills Stock Has Changed Its Investment Story - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1lLQ01ZS3Q4a3VyM1BqR2xuaTdXWUFpWXVJTGk4RGZoajlxYVA2aGw5VHAydXE3dGVzc01UVi12SVF1ZS1vYTBnZmYwc0xwOUlRZVpiOVh5MnZTUEVjTWJIR21kUDRsRG82RWE3ZmcyeU9qa1hqOHFHV2NSTWwyUUVlSTJUcXpoMWZRNWVGMjdUV1E2NEhaanAteHlOSlk?oc=5",
-   "date": "Sat, 19 Dec 2026 13:06:09 GMT",
-   "vu_le": "2026-12-19T16:50:41.517183+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris dans le vert, profite du regain d'optimisme - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZzNUcDdjXzFhbzcwaXdBMEU3MVpVcXEwS1VhcDM3Z1JTbm55R1BLVmpLM2VZSGJoT2N5RW44X0JQV1NmdU9PV1FPTnMyeGY3Z3JoX3RzV3VCM1dSc1hWZEUtcTRnQkdCSk1TSnJZMmtmVG1SQmlrOGZEeENZNWw1Z3A5UHFGbTZfTUNaaFpmeThTSTFoMmtSVWZMUEp3eHMzLUJHNUlCNnJ1NTJEWTk2eXlMRDY0VnRqZEI0Yks5X3VFcTZyRVBjU2IxTzB5dkNHMWJXUTAyR05YWjBVell6V2pOWGhqNWlvZ01HenZKMGh0aFFLSElHb3NVSQ?oc=5",
-   "date": "Fri, 18 Dec 2026 23:53:00 GMT",
-   "vu_le": "2026-12-19T16:40:40.498023+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong’s Largest Gerontechnology Expo: A Decade of Gerontech, A Lifetime of Thoughtful Care - The Manila Times",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNVUR0LV80d2NFckFkaGs5Y2QwVDJzRmxsdk5kbU5TZXR1ZXd6Mm9zUGs1Q1lqQXR6TFQwenlNMUlLeXQxbVREYkJGWktTVU5MMkdaWENsQ3VVbjEwbml6TFhWM2V3ZUp2UEVka0w2M1NKT2FqZGpjYlVCZTU3ZlVtUkxmMjNndExFU2ZlQkFGOTRoSmloM3A1OERyc1JCRWpRbXNEWm5TNEp6RFkzSkxwelVxbFJod3luRUhpVzN4bGFvaU9SSHZCUlVpcnF4OXpGRk5MNjAySE9sMnY2RFVlNUlQUk5qZ0VvR1E5LWxFSDZULWo0SUs2czloRjEzUnU1YXdVY3VB0gGLAkFVX3lxTE5HSVZ0RUlRTjNDMS02U0MweHN1a2dyQmpWTWQwSkRnT1JJV3ZsWEFMTGlGZmJQay1ZVlg5QjljRG1FZWRCclBEMF9fT1BBSG1fQmlyZjR6a1pjUXlsZTRmaWNJRWgxMHRPZWtqQkpleXdWX2J6aTM0U1g1NjBqeVZGcWxnYWxYZ3JHT1hlVGRydTB2M0tQeVkyYkxLTWRLNjdXMDlKZ2hLZ0N5eE1tbjg1Uy05ekRQR0pJRkZNUGtxOEc1TUVnLWFKOUlKQ1VHY3I1Y1ZSM0RTVXNHbnc3T3V3YTZwY0pfbXJiNHVvVFpFVnhFc0ZWd0ZnTG8xWThTSFFrLTY1T2o0WlM1WQ?oc=5",
-   "date": "Sat, 19 Dec 2026 16:00:05 GMT",
-   "vu_le": "2026-12-19T16:40:40.498023+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "How China ETF Partnership At iFAST (SGX:AIY) Has Changed Its Investment Story - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcEx4WnJhQ0hicXpmVEhMVjEyN0tmaTBuNjg3R0JfanRSNmJlNm5vV2RxeFV1WnRiMHAwTVQ0U2J6TGNacnlKVmZZcjc2R2NxRW1QUzhPYWNMOFdmbmlHb1BOcWs0dGFVdWVIQlYydWxYZ1hMMFdRSjh3QU9DMXpFN0x5UExFZDdBUlR5RWhGcHZJVmNDRjNLV0h4Y0FOc202eGhxSW5nWHpFeWhtZFlEV3BWMDlEVC01Y0Z0OFoteEZLS1JTVlNFY0JyMndPeFdOYjU1US1OcWHSAd4BQVVfeXFMTWJ4bVdmWDRuYnpIaTJ6QVRvYXJYRGNlZHd5R1U0TUhQQ0xhLU1HR29HbmZOaFQ2TXJsR3ZtOWUyZUJxckhmdDRSLTlzLUlucFlzYjJ5QXpYem1BTWoyaVQxU0VLTnI2NkhwU0wtX1JNQW91UElPSG5pT0ZFa2dBZzFlM0w4Q2hWQV9BeVl2V0xvYkZuSTR1Zm9vQll3bVZ5VGpPdTVuX3dSLTBEQmp1T1BJMURtWmpKblRSYTRZNHUtbzN3akhibmJEbjQ3Y3lZU3J3aGZwUjlWeUJ3NERB?oc=5",
-   "date": "Sat, 19 Dec 2026 16:10:58 GMT",
-   "vu_le": "2026-12-19T16:40:40.498023+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+ ]
 }

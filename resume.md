@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43496.7 EUR, jour -1.44 %, mois -23.0 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43434.06 EUR, jour -1.58 %, mois -23.11 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] DANONE Cours Action BN, Cotation Bourse Euronext Paris - Boursorama
+- [Bourse de Paris et Europe] CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama
+- [Crypto] Quantum computing fears deepen concerns over Korea's crypto market - The Korea Times
+- [Crypto] Bitcoin vs. Nasdaq: Can BTC Catch Up With the Stock Market? - CryptoRank
 - [Anthropic] 4 State AGs Cite Ex-Staff on OpenAI, Anthropic Safety - shattered.io
 - [Anthropic (FR)] Anthropic dépasse les 2 000 milliards de dollars de capitalisation boursière un mois après son introduction au Nasdaq. - Vietnam.vn
 - [Anthropic] Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk’s SpaceX. Here’s Which Stock Has the Edge - Yahoo Finance
@@ -457,8 +462,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Prix de l’or aujourd’hui 3 657 $ : PCE à venir après une deuxième perte hebdomadaire - FinanceFeeds
 - [Crypto] Crypto Stocks Plunge Amid AI and Quantum Fears - Briefs Finance
 - [Crypto] HYPE price on Dec 19, 2026 at 4pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic at $74: Mahncke and O'Malley See a $30-to-$122 Valuation Gap and Won't Buy - BigGo Finance
-- [Marchés mondiaux] The Week in Markets — Nasdaq gains 5.5% as Brent crude tops $90 - Antigua News
-- [Marchés mondiaux] Wall Street Strategists Adjust Forecasts Amid 2026 Market Swings - cwibc.co.id
-- [Banques centrales et taux] Sujets brûlants de la semaine passée : le G20 recherche un consensus ; la BCE relève ses taux d’intérêt. - Vietnam.vn
-- [Pays émergents] 3 Jewellery stocks behind Titan & Kalyan. One doubled H1 sales yet trades at 8.9x
+- [Anthropic] Anthropic at $74: Mahncke and O'Malley See a $30-to-$122 Valu
