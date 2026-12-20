@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 155.07 USD, jour 12.78 %, mois 39.08 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43445.95 EUR, jour -1.55 %, mois -23.09 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43473.42 EUR, jour -1.49 %, mois -23.04 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Why Piper Sandler Just Joined the Ranks of Anthropic Stock Bulls - Barchart.com
+- [Marchés mondiaux] Ten Wall Street Banks Weigh In on 2027 U.S. Stocks, With the Most Bullish Calling for the S&P 500 to Hit 9,000 - BigGo Finance
+- [Marchés mondiaux] ASX set to rise 0.5% as Wall Street extends rally - Sharecafe
+- [Intelligence artificielle] U.S. Congress Tightens AI Chip Export Controls After NVIDIA Scandal - 조선일보
+- [Intelligence artificielle] Commerce blocks exports to 47 firms over AI chip diversion - PPC Land
 - [Anthropic] Who Is Daniela Amodei? Age, Husband, Kids, Net Worth - Fello AI
 - [Marchés mondiaux] 'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness - Yahoo Finance
 - [Marchés mondiaux] Australian Stock Market Today: ASX Futures Climb On Wall Street Tech Rally Optimism - Simply Wall St
@@ -459,9 +464,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 20, 2026 at 1pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] A Congressman’s Family Bought Akamai Stock Weeks Before the Cyber Rally - The Globe and Mail
 - [Bourse de Paris et Europe] Nuit calme après la journée de mobilisation samedi en France - Bourse Direct
-- [Intelligence artificielle] Senate passes chip curbs targeting Nvidia at 11th hour - Politico
-- [Intelligence artificielle] Senate passes bipartisan AI chip export controls targeting China, sends package to House - Fox Business
-- [Résultats d'entreprises] Micron shares fall 6.2% after earnings beat, but The Motley Fool argues profits can outlast the memory cycle - Crypto Briefing
-- [Pays émergents] INDO-MIM (NSEI:INDOMIM) - Stock Analysis - Simply Wall St
-- [Anthropic] Amazon and Google Now Own About $575 Billion of Anthropic Stock - Yahoo Finance
-- [Anthropic] Anthropic's critics say it's trying to keep the next AI breakthrou
+- [Intelligence artificielle] Senate passes chip 

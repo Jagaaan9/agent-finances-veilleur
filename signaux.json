@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T21:40:39.483098+00:00",
+ "mis_a_jour": "2026-12-20T22:00:42.078253+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43445.95,
+   "prix": 43473.42,
    "devise": "EUR",
-   "jour_pct": -1.55,
-   "mois_pct": -23.09,
-   "volume": 121.68636344,
+   "jour_pct": -1.49,
+   "mois_pct": -23.04,
+   "volume": 122.47979432,
    "volume_relatif": 0.58,
    "capitalisation": null,
    "per": null,
@@ -3497,6 +3497,20 @@
     "secteur": "Technology Services"
    },
    {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3519,20 +3533,6 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Why Piper Sandler Just Joined the Ranks of Anthropic Stock Bulls - Barchart.com",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcWFkSnpTeDRfWVotMGludzB4S3ZENWpQcGNqRHhWM3dVZllXVmpIZTAyYS1NRUptNVVUNFdWNFlPaUltOXMwSmEwY2pHd2FDOTdaZ2w5ZXJpRmVKMmtQdXc1dWFxcnNkTmxrSnc1X1hJT3FKRGota1hQMU1MSUlreERubm8yOFpsRUwtLUlfai1Ecm05bUViYmZPRTdJMFV2QjBnM1M4eS1xQnZV?oc=5",
+   "date": "Sun, 20 Dec 2026 20:47:44 GMT",
+   "vu_le": "2026-12-20T22:00:42.078253+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Ten Wall Street Banks Weigh In on 2027 U.S. Stocks, With the Most Bullish Calling for the S&P 500 to Hit 9,000 - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15dTF3dURLV003MVBoWGVvQ2RqOTB1UmpYeGhVZVROU2xrRXhtNTh2NFR0NHo2VVRqa1hXVUFnaUprcjM3TXV0NC1ZQzdZYUhHcUhaNEdNR1ZVSVVyQzU2T0NwTUJ0bU0tSVdib0R4NVphZjlTbkE?oc=5",
+   "date": "Sun, 20 Dec 2026 18:42:32 GMT",
+   "vu_le": "2026-12-20T22:00:42.078253+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "ASX set to rise 0.5% as Wall Street extends rally - Sharecafe",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcHF1dkI3MlB1cEM5cENfYUctblpFaU5FOGtySE83cVpZUUFuMlcwaTdWR2ZiZmEzYUxVXzlYZDRvVTV5Z0xvdUNRN3B0dlBld0FSMzlBcV91NDBhMGZMVU5lYUt3bFJJRGpHM3I4MkRlekMwV2NCZlg5OC1ZT2JCeWJKRDdKSDZvWnJMYVdUUVhCWFk?oc=5",
+   "date": "Sun, 20 Dec 2026 21:43:05 GMT",
+   "vu_le": "2026-12-20T22:00:42.078253+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "U.S. Congress Tightens AI Chip Export Controls After NVIDIA Scandal - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYm9ZQm55TG02TzJtZzE0ZWgxX2xJdmd2YVNoZElydW9GUVVvUzdrUGloQWFUc1hTd1E2UFBPdTU1eEZnQlhVdjdyN293eUV4QV9JMEtaY0ZXRmdoeE1KNjIwMDNzNGxKRFpCSklVcXRlRVpVc1BhSmtubnA2NXg1LUU5NDI?oc=5",
+   "date": "Sun, 20 Dec 2026 21:58:05 GMT",
+   "vu_le": "2026-12-20T22:00:42.078253+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Commerce blocks exports to 47 firms over AI chip diversion - PPC Land",
+   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFRsUmJRbG8yUDl6M1NVSXpxLWpWOEg5ZEs3YXhYd1Y4LWJnS1JRRFNmV3ZfbDB5aFpwWXY0a3JucExBSm9keERyTGtDMHcyRTRXWktUemlrMndSUkoxZi1yZXpqVUNjcWhKbGo1b285SER5Vk5nbVVuU0I1WlU5VEp3?oc=5",
+   "date": "Sun, 20 Dec 2026 21:42:05 GMT",
+   "vu_le": "2026-12-20T22:00:42.078253+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Who Is Daniela Amodei? Age, Husband, Kids, Net Worth - Fello AI",
@@ -6531,42 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUkNMVWhSTUFmNEdWRG5JbWhUbFNkZGxPU1J4X0s3VWtqYm95YXNzUlBuM2U5dV81dTNTOTlmSlV5WXpXY3EwQmJHbkRBbmZHaFhQMUQ5YmRPUTZzQWpLZEdGNmJTZnlRak5lbWk2bFdrX3NZcElORDdCcEs0aGVkenRuZERJV2N4NS1sb2UtVTZRYktZVEpOM3hEQmNVNjVPRERyYzhoMjhHS00xamdPRmNRRDVKV05YSHFIWDNMcEpEQjVnSlF0aGxnMHNTek10OEhPVkxMSE9KY3M3aGhj?oc=5",
    "date": "Sun, 20 Dec 2026 05:02:44 GMT",
    "vu_le": "2026-12-20T09:00:40.618506+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Le soutien financier de Tencent fait bondir Ubisoft - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOVGtfRXZUZWRZZm1vOHA1RktTTmdlOV81VndnS05zUEt2MTZjWUVrelF6Y3hjSi01Rll4amxobUtJS2VTUkpDN1hFY2JBOW9Wdy02UkVsN3ZHV2lCX2RLX3FUa0dIdVV6cmhqMGZldUc1ZmZSSjVjdHNUZUdiWVZRVk41ZktVYnlRMkQ5NjFRaXpXUVNDNWxfOUsxc3czdVU1WHFCdlNVNzFLcGZpbVUycFRFeUdwQm1oWm4yZW5JQWlyWXlMdlV6YzBPZGhacU43aU80OENueFBYN0hyMjZlN0gtdXRyNHB4WC1qY3BFZDV3dml4NzlndFBXTHRJeEpJdm1SZmZmNW1SQ0dkeE4zQjlWZkxkNU9PSkVpQWlfNDJwa2ozb1N1VGg1cGwzYm1HbzZN?oc=5",
-   "date": "Sun, 20 Dec 2026 04:24:00 GMT",
-   "vu_le": "2026-12-20T09:00:40.618506+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Armement: l'Allemagne signe l'acquisition de 50% de KNDS - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOU0k3bzZ5NVVXRExhOXBYUDJ6SUducm1HWWlWRnZ1Vk52aWZPWGxMcnBHc1B5YWNnWEVUXzJhSGNPU29qMUNQRjFKX1lMNWpMUTRSelZZN0doMlBCYWdxQzRlWnhSZlpDalRqVjZQaU5FTWJVRUhuNC1FMkRxcl8tNXFSeTdSZ2FMRnRERUUwR3JhZGFmbTNMa25nT1hOT1JqdjVjbVI2QUo2V2otUjlTVzV0MkxNWEtXVHdtSXViSWxaOFJrWFpRSXZ4dUZuWVpWdzBsSVZCSEVGOVk1U1Q4NDk5TmVYUGFz?oc=5",
-   "date": "Sat, 19 Dec 2026 12:44:00 GMT",
-   "vu_le": "2026-12-20T09:00:40.618506+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Janus Henderson Developed World Bond Fund Q3 2026 Commentary (HFAAX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOFlRVzJnazVfeTZMdGY5QnF6Q3BLdW5nb1g3R2dsMkt1VnJfTzZuQzk0bG0zM2RDZTU0THVub0hSbkdKUWh5aC1LSUR4aWFrS1Z0Sk82QmJSYkVEcElyaGhEaExua2w5ZFE4bXZ5OE1tbTBrZEpmUUdFa20yeDU2bEp4MU1qV0ZubVNZSlpGYTBnZHZ0MHJkSV9rZEgtem1tVkJR?oc=5",
-   "date": "Sun, 20 Dec 2026 01:10:00 GMT",
-   "vu_le": "2026-12-20T09:00:40.618506+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le Livret A devrait grimper vers 2,50% en février, et d'ici là un compte à terme ne fait pas mieux - Capital.fr",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRnl5T1UzbzF0S2JsaG4zZVhFM05zTHVBT3M0d0xsekxwZGo2T19sdE0tZm10X0pnTU1BRVJkOWo3NFZzOWlvMFhuOHpJUmNqSlgyMk5mdzRodUNjMTRZVWpHcDlYWGZNY0NEekNidnVReTdvWFJ6Qk5GcnptdjhVM21CeHBIenF4NmZKTjF5NlRZcFpxMjhORDZLSEdXSTdabC16T2xsR25rT0dfUUktamRBSGxlemNTLV81Z2RaMVhjX2tkaEpyS2hpdF9qcjgtVWVjQTFMWkpIdw?oc=5",
-   "date": "Sun, 20 Dec 2026 08:00:00 GMT",
-   "vu_le": "2026-12-20T08:50:41.998222+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Nouveautés ticket-resto, double hausse de taux pour le Livret A ? Les 5 infos argent de la semaine - MoneyVox",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOS25wYjI5dWdUclJOeGxxZm1VN0hMR3hod3ZzMnNRQXh3aDgteVFyb0VoYmd5SkJjRzdRUDRIRWNnTHZFWGNpRkx6WURYOHFkTjRVRDJWT0JMdGRYZ2JGajVleFRGMWNtRXViNEJKazJsTGQ2a0w4cGdEaGJTQmE0S2ZyZ1M1QlpZTDZCeC1xNk4xQnNGNlZSY0t1Q0dLOTI3bE1OcDI1UFNrMWF6bkJ2aHRoSVUwWXdJYWd5aUN2X2tjV1lia2NZN20wTjVXSW9OdEVmV0tYZUhtNEk4ODJneEw3SkM?oc=5",
-   "date": "Sun, 20 Dec 2026 08:01:00 GMT",
-   "vu_le": "2026-12-20T08:50:41.998222+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+ ]
 }
