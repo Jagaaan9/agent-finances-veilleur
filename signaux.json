@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T21:10:39.193798+00:00",
+ "mis_a_jour": "2026-12-20T21:20:39.911132+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43734.79,
+   "prix": 43706.38,
    "devise": "EUR",
-   "jour_pct": -0.9,
-   "mois_pct": -22.58,
-   "volume": 111.71803474,
-   "volume_relatif": 0.53,
+   "jour_pct": -0.96,
+   "mois_pct": -22.63,
+   "volume": 113.16863207,
+   "volume_relatif": 0.54,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3497,20 +3497,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGM",
-    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
-    "prix": 42.42,
-    "devise": "USD",
-    "jour_pct": 0.81,
-    "mois_pct": 2.17,
-    "volume": 3452694,
-    "volume_relatif": 2.22,
-    "capitalisation": 3431430363647,
-    "per": 2.2,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGL",
     "nom": "Alphabet Inc. Class A",
     "prix": 282.49,
@@ -3533,6 +3519,20 @@
     "mois_pct": 1.09,
     "volume": 3180327,
     "volume_relatif": 1.45,
+    "capitalisation": 3431430363647,
+    "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGM",
+    "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
+    "prix": 42.42,
+    "devise": "USD",
+    "jour_pct": 0.81,
+    "mois_pct": 2.17,
+    "volume": 3452694,
+    "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
     "bourse": "NASDAQ",
@@ -3767,6 +3767,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Nvidia Surges 10% as Chip Stocks Drive Second Straight Wall Street Rally - BigGo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tRG1BblFNc0dYejNsNW1lNjdWZ2xIN1VLOFA4Tzd3dHN4M2trMnNIMDJucEpCR01GaXNKaTVLb0ZsUU15TnRkUEhkVWZCUWhXRTBSSF9kTFlHWXcxWEtKTkpPblhqMXpnRVBLY29yRmVzUUNLMHc?oc=5",
+   "date": "Sun, 20 Dec 2026 15:15:27 GMT",
+   "vu_le": "2026-12-20T21:20:39.911132+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Australian Shares Set to Rise Following Wall Street Rally - Sharecafe",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekFfclNVUWR6X2UyMUhWSWUxOFJtQ3FnQlEzbVlDN0Q2MnkwRV94RDU2X3NWSDM2MDBEbGtGZ0Fma1dFcEFER3BZbFF0bUFvcjRNd2NNYnRMeVp1X1loNXVtbmZSV1lxbUE3dDFHS2xnX0dvR1o3OU1EWUZHRVJuQmVFR0UxVDF1M01uTDBQb3B2SnhhbXdsdHEyeHRPcVU?oc=5",
+   "date": "Sun, 20 Dec 2026 21:18:28 GMT",
+   "vu_le": "2026-12-20T21:20:39.911132+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "ODDO BHF acquiert Rautenberg & Company - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMUlnX19iekJvQmVhT0p6azNkOFluSnBiX29ZcXZScjVvZG1Yay14UG04UDJ0NlBwYVVYMGNmUGpHQ1EtclJ0M0ROdUxuX2d0ZFNJdmdWY1ZYRHM4N0JZOXpuT3ZqVVlJT2s2Qm9wQXNVWDdLa09VYzQxbzVQN3lQbDJrX1l4aFVHZ1ZYTVBSNDk1UEh5TWhsUDZHYUFFRndlaS1KOHNNRkRkTk1JczFVT3hoa1prV016YVJrZTBHQzZGdVFvN3NFQ3dxVVI2UjNDMW1PQTl4X1N3NnRvRTNjeXUzNnNQc2s4Wnd5STJ3?oc=5",
+   "date": "Sun, 20 Dec 2026 10:56:00 GMT",
+   "vu_le": "2026-12-20T21:20:39.911132+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Weekly column: Santa Claus rally lifts global equities despite restrictive Fed rhetoric - FXStreet",
@@ -6545,27 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOeVpMN3puSmd3VnRycFRtUUhFQUpqY21lRDV1SnFBNElER3JXOTY3WWtzdEFUVlN3T2pDcWFKNGNBSVRzQnV2Zm92b2IwODVWdml2d21sakZOVXY0S2YydEFWMmlGQUpFdDBDR0RuVy1feVFndUEyd25hdjc4dnd0YTJUVVdvN0w1SmcxMnFHbkNvb3J4aG5KS2xTaHlGcklaeUlpdlNWeGltNC1tdUZjOHdIZ3VkZ2Jzdm5RZUFPSWFHbUpBekk0dlhROEM0SU1Sa1h4dmIxZEdnZi1qU1NYdW42OXNLS2ZEd3ZrMHJRQkhGQW4wMTFn?oc=5",
    "date": "Sun, 20 Dec 2026 07:58:00 GMT",
    "vu_le": "2026-12-20T08:10:41.254124+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 20, 2026 at 4am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSkZSeDRwa0ZpQlBfQTBBNWVUdUp5RjJBVkhjcWVnWmlLWVBodHZIcEhNVlpPZURhVGVhVzYweDVsX2pJUC1URk9VcnJDNVdqa1ZUTS02ZWxuOHNkVmNkRzVIeEYwTnEzX0dRUVpoOUEweXJYQ1UwQXpGclRPWjBubDZQOVoyWUZTVjctOXZLUVFqa0drQkhIcG40dHgyTlIzcFpZbDJMbjExZHRBTmc?oc=5",
-   "date": "Sun, 20 Dec 2026 08:03:51 GMT",
-   "vu_le": "2026-12-20T08:10:41.254124+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Citi questions whether Bitcoin’s four-year halving cycle can predict its next move - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3BTNS1QZ2J2OUc2ZnAtYVg5T2hfaER2N3JfVFc4X2ZwbnR5bldDYkd2NUdOQ3pWVVBkcjA0bmVlMHd6Z0dpUWplSjlBa2I2YzBpZS1qbTVzbUljT1VfQnVRRFlrSVV2ZDdBOGN3M2s5eld4enltUUV2RWVGUGpSV0JKRlhkeDU2dkpTcVZOVFhEZy1nQldtUUJJVlgzbjZmRm5IYjY1cWJUTWs?oc=5",
-   "date": "Sun, 20 Dec 2026 08:01:50 GMT",
-   "vu_le": "2026-12-20T08:10:41.254124+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Arbitration Week 2026: Anatomy of Africa-Asia Business and Disputes Trends - Wolters Kluwer",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbG0tTmlxQW1RbEFCYmFFRTJ1aTVYQUZ6WHltdUFMUkxoRjRNZXBDcW1SSzhfeGZUb09EalVXcFhiRE81UzVHOWllUEQyN3U2NENQTVdGYUxyMnZnRnJWWExVdDlpRXVmYkNJZ0hHS2pSbGJwN2JISGVrMUxKdjdXUHRHWHNDektFNVNqbUV3S1M0d2lPVlA3Vi11a19XMkxfUEJrczM5RS1TNWJDZkdySGtDWGJLdDViTnIwcW93TXFVUVBJdGl6ckxxUkZyc0k3X0dSdQ?oc=5",
-   "date": "Sat, 19 Dec 2026 09:34:45 GMT",
-   "vu_le": "2026-12-20T08:00:37.847672+00:00"
   }
  ],
  "erreurs": []
