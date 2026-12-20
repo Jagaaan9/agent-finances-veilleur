@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T20:40:43.355487+00:00",
+ "mis_a_jour": "2026-12-20T20:50:38.540420+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43847.29,
+   "prix": 43779.73,
    "devise": "EUR",
-   "jour_pct": -0.64,
-   "mois_pct": -22.38,
-   "volume": 110.18613783,
+   "jour_pct": -0.8,
+   "mois_pct": -22.5,
+   "volume": 110.4188646,
    "volume_relatif": 0.52,
    "capitalisation": null,
    "per": null,
@@ -3511,20 +3511,6 @@
     "secteur": "Technology Services"
    },
    {
-    "symbole": "NASDAQ:GOOGL",
-    "nom": "Alphabet Inc. Class A",
-    "prix": 282.49,
-    "devise": "USD",
-    "jour_pct": 0.92,
-    "mois_pct": -0.09,
-    "volume": 59693110,
-    "volume_relatif": 1.79,
-    "capitalisation": 3431430363647,
-    "per": 14.7,
-    "bourse": "NASDAQ",
-    "secteur": "Technology Services"
-   },
-   {
     "symbole": "NASDAQ:GOOGM",
     "nom": "Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs",
     "prix": 42.42,
@@ -3535,6 +3521,20 @@
     "volume_relatif": 2.22,
     "capitalisation": 3431430363647,
     "per": 2.2,
+    "bourse": "NASDAQ",
+    "secteur": "Technology Services"
+   },
+   {
+    "symbole": "NASDAQ:GOOGL",
+    "nom": "Alphabet Inc. Class A",
+    "prix": 282.49,
+    "devise": "USD",
+    "jour_pct": 0.92,
+    "mois_pct": -0.09,
+    "volume": 59693110,
+    "volume_relatif": 1.79,
+    "capitalisation": 3431430363647,
+    "per": 14.7,
     "bourse": "NASDAQ",
     "secteur": "Technology Services"
    },
@@ -3767,6 +3767,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Blocks Claude From AI Model Training Use - The Tech Buzz",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOemtmWGJ2dmtvbWhKbXhnZGpyWmxuVTZpYjR2YkRUVE1ybUk1ZnZBSHk5dWU3ZVJnSnZheFo5SFlfTWxKel8yZkNLZTZSYWdaaG5MME1SdEVhMzlxcTVWY19mR3o5aUhPX2V2bHNfeVpfMmJ1cXdYXzlrcGJwMU53ZWdFbW5QLXJjcGNj?oc=5",
+   "date": "Sun, 20 Dec 2026 20:11:13 GMT",
+   "vu_le": "2026-12-20T20:50:38.540420+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les commerçants lourdement pénalisés par les manifestations avant Noël - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNalY1S3hBVXFmRGJpZEVVMEFwLV9LVXRhb2JuQVptN0VOTjdBSDRyZGVqYmNqazI3ME9QcERPZ2diUnVTcEthUlVMMXI4ZERzblhib0FoakhtRGV3aDc2Nl91c2w0bFh1SE04eVNJQ1FpZElQUDV1SzQwMlRicTBuQUs3VGRsY0hBdTdQQmJLRVE0dXBvQWxOcU53R0wxaUFySzN6d3kzei1Xa1R0SHNILWRrU01zTm4xOFhhU1dweHBydXhQWnlmMkg0dHI4MUZOTE03ZF9GVzFoc1BDT2lmZzlrLVY4VC1xYUlRaXFkQ19LUllqeEZ6S0UzeXVYQQ?oc=5",
+   "date": "Sun, 20 Dec 2026 12:32:00 GMT",
+   "vu_le": "2026-12-20T20:50:38.540420+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "FORTE BAISSE DE LA TECH !! - 100 % Marchés - 05/11/26 - S - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbmI3NWRTdmIxQ3F0ejgzQ0xLQWUyaDVGUEdXT21Xbmw1SG44QlZQekRfb1F1YVBuengtcHRCZnZrLUtQN3NvZ1pUNldqRHhhVmF3ZHlJZUtNTmxrMFhNMWQ3ekJoQlhhbjl4cF80VE4ySzc3cUMycVB2YnZfeDFpRk85UERYeEU1VlUyWnVpcV8wcmFRam50dTg2bEpCR3dBOFYyYWRxNGlpbGh2RzJqUU5Pc1dvTE1UcGFvakJ5NFJvTlQ5Vnd5Tk93UHlWdjRxZ2pOQ0NFbXB0M19BYVg2d0R0X3Q3UlphNk1JTw?oc=5",
+   "date": "Sun, 20 Dec 2026 10:56:00 GMT",
+   "vu_le": "2026-12-20T20:50:38.540420+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 20, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWF9uRzZuUERLd0h2UWYtdzB5a3ZUcmMxbU10WThXY25LZkR5eTlMaXRNTmpGWFZqTjJxbG1FSnB2Ykh0UDhwT3VKTVRyYjZGeHMzZ0QwcEYxRkxVMGJPYnlPUnRtMzZsOTdZR0dCTHQxMlIxSEpjUU0xazZRY19VSGVTQ1hGTHZCbDBKRmE0SjV4OFVtSUc4NzZrbTdvV1FPZFRkNm5YdkM3UURlMEtN?oc=5",
+   "date": "Sun, 20 Dec 2026 19:04:12 GMT",
+   "vu_le": "2026-12-20T20:50:38.540420+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Nasdaq-100 : Anthropic entre le 21 décembre, CoreWeave sort, ce que cela change pour les ETF - https://www.leconseilpatrimoine.fr/",
@@ -6538,34 +6566,6 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYmVVNk44ckNaX1RESDJQcl9iWGtsWUVabWFEejFYUEZyalZTVmRuQ3RaUmUwbGkxMlJNS1FjV0NoSjk4eTA1YUxSM1BwUjdIRnlYQ05RZDV1Z1ozay1XUUxlY285MXBCd3lDSVR3UkNLVG1xNXpCaUxGR3FjWFpsY2IzSW0wOUR3QUM5ZnVXZUM4T0tTYzNxSHhYU3U4Xy1I?oc=5",
    "date": "Sun, 20 Dec 2026 07:03:51 GMT",
    "vu_le": "2026-12-20T07:50:40.739396+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "ETMarkets Smart Talk | 2027 could reward earnings-focused investors; why largecaps may lead the next rally - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPM1FlQTZQY3pEUVBOQXFRVzR2ejlVMjVtOXBoMUNGLUhlOW5lczI3ZndJWWpQNHZWQ25jYk4yLTNjTk1tMUtmZ0dlMXVkd0U3Z2FsU245LWd1SFl0YkxGWGNiRG9nQVY5anNLWTZoTWswa3ltc2cxVDRNNU1IbTFUd2Nnb1Vfek1qZThmRlE2Z0JYLWVsWmlJSDVpTlg3OW1jRkhXVE1BdWlqSTFObGlVUXhDamRLZEdxbWZ5aE9PNDJnZ1hQMHlldXdXQ2g2ZjRyaW4zTGF1UUw3UTQtWV90b1J5dkRtR3ZZaW8xdXFXbUVfSXZMamlyZFh0R3IzdWxTajhtM09JTzNpUnFndDhJQ0wwRVc2MEFaVU5N0gGgAkFVX3lxTE4tcTdkRm5xajFtYlRPazh6ektXM0dTcVRvZTRwSTFJR3NER1FGdUJNU0JlZEt2UjBKLWduZC1xQnFUYXdyNWhLSzZFS3FZcGVnM3BSamZJemFDWGw4ajFQeGh2Z3lKTUhoa1ZxU1FFRWxGRFdMR1k4dkJGWjlQNmx6bXlGWW5LcWk1ZGlnaW5NUzlEOE43UTVDM01WWjhoWTlyNWY3RlF6ZDRTQkE3ajlqaFFiYnlCb1NNdGxUVmRCSWFnbE5TX0cyM2pvbmdRS0dXdXd0ZWJpX2t5YkEtcmhXWTBsWGdDVXF5RV94clJsc2kwb2NtVURNYnZmVEUzUlM1cmYzcmZ1OHpjWWt4dU1uYUZRS3ZhNnZUZWFlZUhGRg?oc=5",
-   "date": "Sun, 20 Dec 2026 07:38:17 GMT",
-   "vu_le": "2026-12-20T07:50:40.739396+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Rocket Lab (RKLB): Q1 $200M Revenue +63%, $2.2B Backlog, $663M Defense Wins, Stock Tests $83 Breakout - TradingKey",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcVBxbVJ6bmgzY1g2Qzh0Z1B4VTFDZVlBczJPSkVvWHVKMXZhUWNkMGZjXzVLTHRBUXlZUzhnVUh6SHQ4ZTlfVE05dXVPbFRFaTVFQkV6SHVqc3ZWbldYVFZ3Yi1WUlhfLW00c2U4Tkh6RDZmVEZqZWs2cnVVbkZzRHRYVWxxaE02bnRVQU5IdFF5dDdlRllweWhoQ2pNUFZ1ajJLLWl4d3duU01qcHpZVEwzYXVzaUJkWEhFSzczc0t0VTlmdTR4NXo0SUJSSE01dWd6UVZOeVlod0xxQThYaklRM1M?oc=5",
-   "date": "Sat, 19 Dec 2026 19:24:04 GMT",
-   "vu_le": "2026-12-20T07:50:40.739396+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Cours de l'or : fin de semaine près de 3 658 $ malgré la Fed - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DUVEwNGxIa2FDOVFmNWZxUWlzUzZrUGdnSVlCNEhTcl9BdlNYMjBHREd3QS1lSDM1WWFJblI1ZVNDV2VURG82Rm1sZVc2bjVCWUFrLUc1OHJFbFYydXVvLVE2bEZFbHA3c2JfcjVxblB1MVhGOUZxb3otQ20?oc=5",
-   "date": "Sat, 19 Dec 2026 22:00:06 GMT",
-   "vu_le": "2026-12-20T07:40:40.743166+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The 5 Biggest Risks Nvidia Faces Over the Next 5 Years - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdjg2MUZSeVEyRDllREljOW1VVS1UZlpoVFZPUkNURWFCRWZWMGVCZTVZNHJJWDVNbDNqV1VRamdOZnlSTGhIMHNJZ2FWb3dsVnBPWjFXbFZLLUZma3c5ZnRKWlZITEZXWk05U092UU1vbGVVdFRwSWY1ZHF1TGtNZEZrLXVsNWlzZWRaSFg1TVQ1RVlhOWhiS0pNQlVnQlZBd2U5VTZTSHlmSExqYW1ibndyRkxrMERxcVh6X09rMHBfc0Nkd0NRbzZJVWxYOE5PVlZPV1lySQ?oc=5",
-   "date": "Sun, 20 Dec 2026 05:20:21 GMT",
-   "vu_le": "2026-12-20T07:40:40.743166+00:00"
   }
  ],
  "erreurs": []
