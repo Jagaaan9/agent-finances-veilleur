@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-20T23:20:40.051915+00:00",
+ "mis_a_jour": "2026-12-20T23:30:41.934329+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3667.27,
+   "prix": 3668.655,
    "devise": "USD",
-   "jour_pct": 0.26,
-   "mois_pct": 1.15,
+   "jour_pct": 0.3,
+   "mois_pct": 1.18,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 90.47,
+   "prix": 90.6,
    "devise": "USD",
-   "jour_pct": -0.13,
-   "mois_pct": -2.07,
+   "jour_pct": 0.01,
+   "mois_pct": -1.93,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06696,
+   "prix": 1.06738,
    "devise": "USD",
-   "jour_pct": 0.05,
-   "mois_pct": -2.71,
-   "volume": 1967,
+   "jour_pct": 0.08,
+   "mois_pct": -2.67,
+   "volume": 2405,
    "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 43390.08,
+   "prix": 43417.34,
    "devise": "EUR",
-   "jour_pct": -1.68,
-   "mois_pct": -23.19,
-   "volume": 139.37113825,
+   "jour_pct": -1.62,
+   "mois_pct": -23.14,
+   "volume": 139.56593537,
    "volume_relatif": 0.66,
    "capitalisation": null,
    "per": null,
@@ -3770,6 +3770,27 @@
   {
    "sujet": "Marchés mondiaux",
    "titre": "[Good Morning Stock Market] KOSPI's Santa Rally Faces a Test... Will Foreign Investors Return After 11 Days of Net Selling? - 아시아경제",
+   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VenczeDNxMFBPYTJ0eUJQWFhZT1hRckJNQ3kyQ0dnTWVYSUFVa2swUTFlRXI1RTk3eDRDdVFnYU1fajdxSGw2WElzUFZJQmlRVnp2eTUzM2p4aHgwOGVqbmljVTc?oc=5",
+   "date": "Sun, 20 Dec 2026 23:11:44 GMT",
+   "vu_le": "2026-12-20T23:30:41.934329+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "How Accurate Were Our 2026 AI Predictions? - Forbes",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObXo3NVBnWFYxVHBfYlhuTDBPWXctUnQ5bXFlOW5OLUlSVDZ3WmMxNkxJUFU5Nlp2QTF0WE9GT3pzNDl5OHVBMm5xdTZ0U3Q0NG1QYjVfX3RFMHB3d0N6VXZ5ZWdPYUFwTlNTZHJ3Sm9EckpLdHJ6YU9QMnhPdWNyNmdIdnFQWXhUc2k2X0dyRUVZYTI2Umc?oc=5",
+   "date": "Sun, 20 Dec 2026 23:00:49 GMT",
+   "vu_le": "2026-12-20T23:30:41.934329+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "AML3D (ASX:AL3) Deepens US Defence Ties With New Naval Supplier - Stocks Down Under",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdzYwRm9FS1QyeVM4Qy1nbmZpeFJZNDhSNld2U0xvMEQ5YkFGOTA4R0NIYnR3NU1YcDVuT0xmcHpMdUwtQVFHbVFuOVhGd2NqblZrVGstNjh1ZjdPaEJlVzdlSjJCNFVFaU5hWEVNNW44U0dBOEtQaW1qUElCUE5lUWxFMXJhZndfRUNaR2h6Zw?oc=5",
+   "date": "Sun, 20 Dec 2026 23:18:32 GMT",
+   "vu_le": "2026-12-20T23:30:41.934329+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "[Good Morning Stock Market] KOSPI's Santa Rally Faces a Test... Will Foreign Investors Return After 11 Days of Net Selling? - 아시아경제",
    "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WMXpzRTZ4Tm5kbDlSNkNtVGh0eGgzZDI2RWt3Z2Zyc3ZvUzlXY0dQOHBtSEg3dkI0ZnUwOWI0bjNoOFh0d2dLRW5oSTZKZXhLQ0gtaGNFWFNnT21IdlJFcWFRaVZqVG80MkxuUjdMUGdXU3JVVGJ5RGdn?oc=5",
    "date": "Sun, 20 Dec 2026 23:11:44 GMT",
    "vu_le": "2026-12-20T23:20:40.051915+00:00"
@@ -6545,28 +6566,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPSkxDeTh1WGtFMWZFVGowaTRveDVSemF5N0JoVlQ2Tm5KQXZyMTdBN1NqRURzcVh0dXNXUmt1MFBJaU5HRlNKRzJUblJVcmFIWllaelNBQXVWazNneVpVWEJoZTh0WGI5dWJRdHB5NmFrZUtDSFN0NnZEXzJzSEFYeWxoSGZXXzQ5QTlKeGsxNlJ4UW1CcklVZUpQZl9yRWxaZjJfNXdmYWZ2eS1WNUxCY0tCQW4wQ2FGaHE4eXVSVzV2SWx2dmM1MzJ3Sl9tRUFlcHM5cURGdTczdE5DRm8yajFaU25FcXQ2RXFfTmV5OF9qX1FNNUI0OFNFeVBBT0xicFpxeTNTT2Z0cEozZnNsM2MtR29hRWgwR2JEcmJGNW9JaUlXbC0yMjNacFVDSmpjbkI4MktVQTc3b00?oc=5",
    "date": "Sun, 20 Dec 2026 09:22:00 GMT",
    "vu_le": "2026-12-20T10:30:41.323038+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQ0hlSWplZWlRWG9IbVU4d1hNU0c1TUZKMkdhWTlfSkVOQVFkSFNvbFZJTVZVTExtZThzTjY1V08wbVdGMGtiMlJwanN1cTZzWDBWNldmMWJwT1d5WHRWcnE5YUctTk1YSEpmRGVTbUZmSFNRZ1U4dkhCQXNxSWxXOFRUVnk0Z2hiOXRkYncxMk5CYXVYQUF4Uk5KUG1BMzdXXzN6U1hEbFdWcnV6RFZ1VE5LaDdUdHE4TEdqMko0elhIdw?oc=5",
-   "date": "Sun, 20 Dec 2026 10:26:36 GMT",
-   "vu_le": "2026-12-20T10:30:41.323038+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Got $500? 1 Cryptocurrency to Buy Hand Over Fist in 2027. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZE1tNWFRZHJFelBCS3Mwb1hQNjNoZTJtejZHSG54SlFjSlJnZjVWekcxZXJpSmduNjl5QkFvSDBKcWpNMnNPOFczUEV1eGk5ZjJRdUNPZFhjelhEZXBQUHNoZEJqSG9uVGpXdUstUXNRZWg1OXh4TFZiR2hNcVFIdFc2WkljUGFLNlE?oc=5",
-   "date": "Sun, 20 Dec 2026 10:20:00 GMT",
-   "vu_le": "2026-12-20T10:30:41.323038+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Long Term Holders Move 1.84 Million BTC, the Most Since 2020 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOa3dqWWI3dG53X1JNRmxsN0p5R0RyRmRwTHFReGd3X09lLVVHM2FKbGFSQ0V4NDN3Umd5cU90QXRrOTZOSEZSMlZWZTRIbVlzM09LZTVrNU83X2xiNW5BNWV1aE92eTRDX19JQ0lWR212RmlTX1c3TE54cnZYV1BhY3VMVE9XN3dYN2g1bmZ4UExUUmNOYkZ6aWlzUXF4NW5QTmRfNVZQNFN2S1lSbXpmUjZtWHJRRmlGYUhOWnQtNU1DZG8?oc=5",
-   "date": "Sun, 20 Dec 2026 09:17:55 GMT",
-   "vu_le": "2026-12-20T10:30:41.323038+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests"
+ ]
 }

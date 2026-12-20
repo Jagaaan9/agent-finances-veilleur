@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22006.65 HKD, jour 0.61 %, mois -6.07 %
 - SSE Composite Index (SSE:000001) : 3619.74 , jour 0.1 %, mois 0.64 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.4 USD, jour -14.58 %, mois -28.16 %
-- Gold (TVC:GOLD) : 3667.27 USD, jour 0.26 %, mois 1.15 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 90.47 USD, jour -0.13 %, mois -2.07 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06696 USD, jour 0.05 %, mois -2.71 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43390.08 EUR, jour -1.68 %, mois -23.19 %
+- Gold (TVC:GOLD) : 3668.655 USD, jour 0.3 %, mois 1.18 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 90.6 USD, jour 0.01 %, mois -1.93 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06738 USD, jour 0.08 %, mois -2.67 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43417.34 EUR, jour -1.62 %, mois -23.14 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -319,6 +319,9 @@ POSITIONS ET INDICES :
 
 ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] [Good Morning Stock Market] KOSPI's Santa Rally Faces a Test... Will Foreign Investors Return After 11 Days of Net Selling? - 아시아경제
+- [Intelligence artificielle] How Accurate Were Our 2026 AI Predictions? - Forbes
+- [Défense, énergie, matières premières] AML3D (ASX:AL3) Deepens US Defence Ties With New Naval Supplier - Stocks Down Under
+- [Marchés mondiaux] [Good Morning Stock Market] KOSPI's Santa Rally Faces a Test... Will Foreign Investors Return After 11 Days of Net Selling? - 아시아경제
 - [Chine et Asie] US Senate passes export-control legislation amid Nvidia concerns, World News - AsiaOne.com
 - [Petites valeurs en croissance] Freeport-McMoRan (FCX) Dividend Reset Keeps Undervalued Narrative In Focus - Simply Wall St
 - [Petites valeurs en croissance] ERock (NYSE:EROC) - Stock Analysis - Simply Wall St
@@ -461,7 +464,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Livret A : un taux proche de 2,5 % envisagé pour février 2027 - Zoom Invest
 - [Intelligence artificielle] US Senate passes 3 bills to tighten AI chip exports to China, putting Nvidia and chip sales in focus | Hindustan Times - Hindustan Times
 - [Introductions en bourse] OpenAI Awaits Spring, Kazakhstan and Uzbekistan Head to London: Key Takeaways on the IPO by December 20 - Oninvest
-- [Introductions en bourse] SK Hynix Stock Falls Nearly 10% After U.S. IPO - Baystreet.ca
-- [Introductions en bourse] Hong Kong’s IPO momentum slows as 600 listings await their debut - FlipItMoney
-- [Introductions en bourse] Chinese assets becoming a must-have for global investors, says HKEX CEO - www.malaysiasun.com
-- [Introductions en bourse] OYO Parent PRISM Closes 13.2% Up on Debut, Announces 2027 Stadium Meet - T
+- [Introductions en bourse] SK Hynix Stock Falls Nearly 10% Aft
