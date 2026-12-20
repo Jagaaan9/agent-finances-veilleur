@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3657.6 USD, jour -0.98 %, mois -4.97 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.59 USD, jour 1.25 %, mois -2.97 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06648 USD, jour -0.56 %, mois -2.81 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43920.63 EUR, jour -0.48 %, mois -22.25 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43997.15 EUR, jour -0.3 %, mois -22.12 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,24 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] 63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon - TIKR.com
+- [Intelligence artificielle] Senate Passes Export‑Control Bill to Curb China Chip Access Amid Nvidia Scandal - Forth.News
+- [Rachats et fusions] Perion Announces Next Steps in Merger with Affle - Yahoo Finance Singapore
+- [Rachats et fusions] Perion Network Ltd. (PERI) Competing Bid Withdrawn; $11.70 Cash Merger Proceeds - TradingView
+- [Rachats et fusions] Destination XL (NASDAQ: DXLG) Shareholders to Be Offered $0.85 Per... - Quantisnow
+- [Rachats et fusions] The week in pharma: action reaction and insight – week to December 18 2026 - The Pharma Letter
+- [Rachats et fusions] Weed Wars: Securities Commissions Weigh In On Aurora/CanniMed Hostile Bid - Legal 500
+- [Rachats et fusions] China’s coal imports from Australia and Russia fall in November from recent highs - Mining.com
+- [Rachats et fusions] Motherson to acquire 2 global companies in Philippines, Japan - Motown India
+- [Rachats et fusions] TAT Technologies Strikes $264 Million TurbineAero Deal to Expand in Asia-Pacific - TradingView
+- [Rachats et fusions] U.S. Authorities to Scrutinize Big Tech "Reverse Acquihires" Under Antitrust Law - 아시아경제
+- [Rachats et fusions] GRT Jewellers publishes TBZ open offer DPS, sets Oct 26 tender start - scanx.trade
+- [Rachats et fusions] Key deals this week: Endeavour Silver, CGI, AstraZeneca, GSK, and more - TradingView
+- [Pays émergents] Indonesia Prepares for a Dangerous Year - Bloomberg
+- [Crypto] XRP price at Dec 20, 2026 at 4pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 20, 2026 at 4pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 20, 2026 at 1pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 20, 2026 at 8am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic CEO warns AI could become difficult to control as early as 2027 | Hindustan Times - Hindustan Times
 - [Marchés mondiaux] Stock market week ahead: Wall Street’s recovery gathers momentum, but can the bulls keep control? - Forex.com
 - [Pays émergents] Brazil’s Raizen taps Moelis, Citi for potential $9B fuel business sale: Reuters (XLE) - Seeking Alpha
@@ -443,22 +461,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Faces Two Major Options Expiries Over Christmas. Could Volatility Return? - 24/7 Wall St.
 - [Anthropic] Amazon and Google Now Own About $575 Billion of Anthropic Stock - 24/7 Wall St.
 - [Chine et Asie] Chinese assets becoming a must-have for global investors, says HKEX CEO - Xinhua
-- [Crypto] Pepe Is Closing In on Shiba Inu. Could SHIB Lose Its No. 2 Meme Coin Spot? - 24/7 Wall St.
-- [Anthropic] JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday - 24/7 Wall St.
-- [Anthropic] Anthropic stock may rise 41% in 2027 as analysts set price targets up to $185 amid valuation concerns | World News - Hindustan Times
-- [Anthropic (FR)] Tech, IA et géopolitique : le tournant de 2026 - l'Institut français des relations internationales (IFRI)
-- [Bourse de Paris et Europe] Tennis : Wawrinka, un dernier revers et puis s'en va - Bourse Direct
-- [Rachats et fusions] Affle 3i: Perion Competing Proposal Withdrawn Before Vote - Multibagg AI
-- [Crypto] Dogecoin price on Dec 20, 2026 at 8am EST Crypto Prediction Market - Robinhood
-- [Intelligence artificielle] Chips Export Controls Pass Senate, Head to House for Votes - Bloomberg
-- [Crypto] North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months - Decrypt
-- [Marchés mondiaux] CrowdStrike leads a stock rally few saw coming - TheStreet
-- [Chine et Asie] IGRO: Best Of Its Group For International Dividend Growth (Rating Upgrade) - Seeking Alpha
-- [Intelligence artificielle] Binance Market Update | U.S. House Votes Monday on AI Chip Export Controls, PCE Data Due Wednesday - TradingView
-- [Petites valeurs en croissance] OppFi (OPFI) Stock Could Be A Bargain Based On Earnings Power - Simply Wall St
-- [Défense, énergie, matières premières] Defense Contract Wins Could Be A Big Moment For Leidos Holdings (LDOS) - Simply Wall St
-- [Crypto] Dogecoin price on Dec 20, 2026 at 11am EST Crypto Prediction Market - Robinhood
-- [Crypto] North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months - Yahoo Finance
-- [Marchés mondiaux] This Week’s Stock Market Rally May Not Last For Very Long - Seeking Alpha
-- [Marchés mondiaux] Wall Street stocks rally rolls on - New Age BD
-- [Banques ce
+- [Crypto] Pepe Is Closing In on Shiba Inu. Could SHI
