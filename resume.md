@@ -7,14 +7,14 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24888.1794 , jour 1.92 %, mois 0.32 %
 - CAC 40 Index (EURONEXT:PX1) : 8154.31 , jour 0.99 %, mois -0.75 %
 - STOXX 50 (TVC:SX5E) : 6120.6 EUR, jour 1.15 %, mois -1.65 %
-- Japan 225 Index (TVC:NI225) : 60482.13 JPY, jour 1.2 %, mois 2.5 %
+- Japan 225 Index (TVC:NI225) : 61125.69 JPY, jour 1.06 %, mois 4.4 %
 - Hang Seng Index (TVC:HSI) : 22006.65 HKD, jour 0.61 %, mois -6.07 %
 - SSE Composite Index (SSE:000001) : 3619.74 , jour 0.1 %, mois 0.64 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.4 USD, jour -14.58 %, mois -28.16 %
-- Gold (TVC:GOLD) : 3672.48 USD, jour 0.41 %, mois 1.3 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 90.6 USD, jour 0.01 %, mois -1.93 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06802 USD, jour 0.14 %, mois -2.61 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43395.75 EUR, jour -1.67 %, mois -23.18 %
+- Gold (TVC:GOLD) : 3672.5 USD, jour 0.41 %, mois 1.3 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 90.61 USD, jour 0.02 %, mois -1.92 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06782 USD, jour 0.13 %, mois -2.63 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43474.49 EUR, jour 0.04 %, mois -19.04 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -213,7 +213,7 @@ POSITIONS ET INDICES :
 - Symbio Pharmaceuticals Limited (TSE:4582, secteur Health Technology) jour -35.21 %, mois 26.03 %, prix 92 JPY, capi 11790535034, PER None, volume x0.78 la normale
 - GNI Group Ltd. (TSE:2160, secteur Health Technology) jour -18.57 %, mois -4.91 %, prix 2188 JPY, capi 144137604919, PER None, volume x3.29 la normale
 - Skymark Airlines Inc. (TSE:9204, secteur Transportation) jour -15.19 %, mois 1.2 %, prix 508 JPY, capi 29946294205, PER 10.9, volume x3.99 la normale
-- D.Western Therapeutics Institute, Inc. (TSE:4576, secteur Health Technology) jour -13.56 %, mois 8.51 %, prix 51 JPY, capi 3569495728, PER None, volume x3.92 la normale
+- D.WESTERN THERAPEUTICS INST INC (TSE:4576, secteur Health Technology) jour -13.56 %, mois 8.51 %, prix 51 JPY, capi 3569495728, PER None, volume x3.92 la normale
 - Delta-Fly Pharma, Inc. (TSE:4598, secteur Health Technology) jour -11.76 %, mois 84.21 %, prix 105 JPY, capi 2399754324, PER None, volume x0.55 la normale
 - Kaihan Co., Ltd. (TSE:3133, secteur Consumer Services) jour -10.81 %, mois 32 %, prix 33 JPY, capi 4516128754, PER None, volume x0.96 la normale
 - RaQualia Pharma Inc. (TSE:4579, secteur Health Technology) jour -10.58 %, mois 3.12 %, prix 761 JPY, capi 19809768187, PER 49.8, volume x1.59 la normale
@@ -295,9 +295,9 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
 - Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,8 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street Stretches Its Rally to Three Days as Washington Tightens the Screws on AI Chips - ChartMill
+- [Intelligence artificielle] Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC
 - [Bourse de Paris et Europe] Le Spigol, colorant de paella né à Alger, veut rester une icône culinaire - Bourse Direct
 - [Anthropic (FR)] Anthropic limitera Claude pour le préentraînement d'IA - Brief IA
 - [Marchés mondiaux] Stock Futures Rise After Wall Street Records Weekly Gains - cwibc.co.id
@@ -462,7 +464,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Deloitte Forecasts Hong Kong IPO Fundraising of HK$420 Billion in 2026, Up 47% Year-on-Year and Ranking Second Globally - BigGo Finance
 - [Résultats d'entreprises] Palantir Beat Revenue at 93% Growth — But the Stock Just Pulled Back to $171 to Test Support - TradingKey
 - [Crypto] XRP price at Dec 20, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Crypto] The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - Bitcoin News
-- [Crypto] SOL price on Dec 20, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 20, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Banques centrales et taux] Livret A : un taux 
+- [Crypto] The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - B
