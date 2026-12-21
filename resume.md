@@ -7,15 +7,15 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24888.1794 , jour 1.92 %, mois 0.32 %
 - CAC 40 Index (EURONEXT:PX1) : 8154.31 , jour 0.99 %, mois -0.75 %
 - STOXX 50 (TVC:SX5E) : 6120.6 EUR, jour 1.15 %, mois -1.65 %
-- Japan 225 Index (TVC:NI225) : 61125.69 JPY, jour 1.06 %, mois 4.4 %
+- Japan 225 Index (TVC:NI225) : 61169.31 JPY, jour 1.14 %, mois 4.47 %
 - Hang Seng Index (TVC:HSI) : 22006.65 HKD, jour 0.61 %, mois -6.07 %
 - SSE Composite Index (SSE:000001) : 3619.74 , jour 0.1 %, mois 0.64 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.4 USD, jour -14.58 %, mois -28.16 %
-- Gold (TVC:GOLD) : 3672.5 USD, jour 0.41 %, mois 1.3 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 90.61 USD, jour 0.02 %, mois -1.92 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06782 USD, jour 0.13 %, mois -2.63 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43474.49 EUR, jour 0.04 %, mois -19.04 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.985 , jour -0.08 %, mois -2.66 %
+- Gold (TVC:GOLD) : 3672.88 USD, jour 0.42 %, mois 1.31 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 90.72 USD, jour 0.14 %, mois -1.8 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0681 USD, jour 0.15 %, mois -2.61 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43447.42 EUR, jour -0.02 %, mois -19.09 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 4.979 , jour -0.12 %, mois -1.29 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374539888.0792079, PER 0.1, volume x6.29 la normale
@@ -296,8 +296,8 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 1.21 %, mois -0.65 %, prix 278.61 USD, capi 3431430363647.0005, PER 14.5, volume x2.33 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.96 %, mois 1.09 %, prix 41.9 USD, capi 3431430363647, PER 2.2, volume x1.45 la normale
-- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.81 %, mois 2.17 %, prix 42.42 USD, capi 3431430363647, PER 2.2, volume x2.22 la normale
+- Alphabet Inc. Class A (NASDAQ:GOOGL, secteur Technology Services) jour 0.92 %, mois -0.09 %, prix 282.49 USD, capi 3431430363647, PER 14.7, volume x1.79 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.23 %, mois 12.46 %, prix 56.14 USD, capi 1821219557478, PER 1.9, volume x0.74 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -6.22 %, mois 12.23 %, prix 806.37 USD, capi 911726388887, PER 7.3, volume x1.7 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 1.11 %, mois -7.11 %, prix 304.23 USD, capi 807916143607, PER 12.8, volume x1.52 la normale
@@ -318,6 +318,11 @@ POSITIONS ET INDICES :
 - Orange SA (EURONEXT:ORA, secteur Communications) jour 1.02 %, mois 9.65 %, prix 16.88 EUR, capi 44882125093, PER 11.2, volume x3.64 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Open-Source Community Fights Back Against Anthropic: Viral "MIT + No Claude" License Adopted by Over 800 Repositories - eu.36kr.com
+- [Intelligence artificielle] Senate approves AI chip export control laws amid Nvidia scandal - FXStreet
+- [Crypto] SOL price on Dec 20, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 20, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 20, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Wall Street Stretches Its Rally to Three Days as Washington Tightens the Screws on AI Chips - ChartMill
 - [Intelligence artificielle] Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC
 - [Bourse de Paris et Europe] Le Spigol, colorant de paella né à Alger, veut rester une icône culinaire - Bourse Direct
@@ -460,8 +465,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Satya Nadella propose de combiner les modèles d'IA pour la défense - Brief IA
 - [Bourse de Paris et Europe] La BCE serre la vis, l'IA relance les marchés - Le Revenu
 - [Banques centrales et taux] BCE : quels effets sur le Livret A et les comptes à terme ? - Meilleurtaux Placement
-- [Petites valeurs en croissance] Reddit Stock What The Google Data Deal Extension Means For AI Revenue - Simply Wall St
-- [Chine et Asie] Deloitte Forecasts Hong Kong IPO Fundraising of HK$420 Billion in 2026, Up 47% Year-on-Year and Ranking Second Globally - BigGo Finance
-- [Résultats d'entreprises] Palantir Beat Revenue at 93% Growth — But the Stock Just Pulled Back to $171 to Test Support - TradingKey
-- [Crypto] XRP price at Dec 20, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Crypto] The Anatomy of Bitcoin’s 2026 Bear Market and the Road to 2027 - B
+- [Petites valeurs en croissance] Reddit Stock What The Go
