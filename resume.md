@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22214.81 HKD, jour 0.95 %, mois -1.19 %
 - SSE Composite Index (SSE:000001) : 3624.2613 , jour 0.12 %, mois 2.75 %
 - VOLATILITY S&P 500 (TVC:VIX) : 16.99 USD, jour -2.36 %, mois -40.66 %
-- Gold (TVC:GOLD) : 3623.076 USD, jour 0.14 %, mois -0.07 %
+- Gold (TVC:GOLD) : 3627.29 USD, jour 0.26 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.79 USD, jour 0.22 %, mois -1.72 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07019 USD, jour 0.03 %, mois -2.41 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42035.07 EUR, jour -3.27 %, mois -21.72 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0703 USD, jour 0.04 %, mois -2.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42061.08 EUR, jour -3.21 %, mois -21.67 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour 0.62 %, mois -0.56 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -30,7 +30,7 @@ POSITIONS ET INDICES :
 - Navient Holdings, Inc. (NASDAQ:NAVI, secteur Finance) jour 18.13 %, mois 8.22 %, prix 6.45 USD, capi 599095522.4725275, PER 11.8, volume x1.21 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- D-MARKET Elektronik Hizmetler ve Ticaret AS Sponsored ADR (NASDAQ:HEPS, secteur Technology Services) jour -31.54 %, mois -36.54 %, prix 1.65 USD, capi 860912763, PER None, volume x90.61 la normale
+- D-MARKET Elektronik Hizmetler ve Ticaret AS Sponsored ADR (NASDAQ:HEPS, secteur Technology Services) jour -31.54 %, mois -36.54 %, prix 1.65 USD, capi 860912763, PER None, volume x90.62 la normale
 - Viking Therapeutics, Inc. (NASDAQ:VKTX, secteur Health Technology) jour -27.72 %, mois 9.41 %, prix 28.03 USD, capi 3574446768.7168646, PER None, volume x2.82 la normale
 - Gesher Acquisition Corp. II Class A (NASDAQ:GSHR, secteur Finance) jour -27.2 %, mois 2.44 %, prix 10.92 USD, capi 223358862.27199998, PER 57.5, volume x6.35 la normale
 - Soren Acquisition Corp. Class A (NASDAQ:SORN, secteur Finance) jour -21.94 %, mois 0.7 %, prix 10.1401 USD, capi 352199456.1599538, PER 60.3, volume x1.54 la normale
@@ -43,7 +43,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : volumes anormaux :
 - Shimadzu Corporation Unsponsored ADR (OTC:SHMXY, secteur Health Technology) jour 10.25 %, mois 16.31 %, prix 16.4 USD, capi 9057806202.53524, PER 22.9, volume x265.75 la normale
-- D-MARKET Elektronik Hizmetler ve Ticaret AS Sponsored ADR (NASDAQ:HEPS, secteur Technology Services) jour -31.54 %, mois -36.54 %, prix 1.65 USD, capi 860912763, PER None, volume x90.61 la normale
+- D-MARKET Elektronik Hizmetler ve Ticaret AS Sponsored ADR (NASDAQ:HEPS, secteur Technology Services) jour -31.54 %, mois -36.54 %, prix 1.65 USD, capi 860912763, PER None, volume x90.62 la normale
 - Lionheart Holdings Class A (NASDAQ:CUB, secteur Finance) jour -0.09 %, mois 0.27 %, prix 11.01 USD, capi 288052784.67604357, PER 106.1, volume x61.46 la normale
 - Iperionx Ltd. (OTC:TAOFF, secteur Non-Energy Minerals) jour -3.86 %, mois -25.06 %, prix 1.12 USD, capi 405779942.5251397, PER None, volume x59.16 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 223514000, PER None, volume x47.71 la normale
@@ -160,9 +160,9 @@ POSITIONS ET INDICES :
 - Asiainfo Intelligent Technologies Group Co Ltd Class A (SSE:688225, secteur Technology Services) jour 20.03 %, mois 51.23 %, prix 17.86 CNY, capi 5952148991, PER None, volume x1.86 la normale
 - DBAPPSecurity Co. Ltd. Class A (SSE:688023, secteur Technology Services) jour 20.01 %, mois 57.05 %, prix 55.66 CNY, capi 4729048884, PER None, volume x1.02 la normale
 - TRS Information Technology Co., Ltd. Class A (SZSE:300229, secteur Technology Services) jour 20.0 %, mois 31.77 %, prix 14.64 CNY, capi 10665381471, PER None, volume x4.18 la normale
-- Sansec Technology Co. Ltd. Class A (SSE:688489, secteur Technology Services) jour 20.0 %, mois 165.71 %, prix 55.8 CNY, capi 7774825940, PER 7971.4, volume x0.51 la normale
 - Shanghai Haoyuan Chemexpress Co. Ltd. Class A (SSE:688131, secteur Process Industries) jour 20.0 %, mois 23.37 %, prix 108.6 CNY, capi 19297687462, PER 74.1, volume x4.26 la normale
 - Suzhou Novoprotein Scientific Co., Ltd. Class A (SSE:688137, secteur Commercial Services) jour 20.0 %, mois 26.23 %, prix 126.24 CNY, capi 7355315521, PER None, volume x2.39 la normale
+- Sansec Technology Co. Ltd. Class A (SSE:688489, secteur Technology Services) jour 20.0 %, mois 165.71 %, prix 55.8 CNY, capi 7774825940, PER 7971.4, volume x0.51 la normale
 - Sino Biological Inc. Class A (SZSE:301047, secteur Health Technology) jour 20.0 %, mois 24.8 %, prix 103.57 CNY, capi 10675930672, PER 70.4, volume x2.43 la normale
 - Fuxin Dare Automotive Parts Co Ltd Class A (SZSE:300473, secteur Producer Manufacturing) jour 20.0 %, mois 34.71 %, prix 59.89 CNY, capi 8617579561, PER 47.7, volume x1.29 la normale
 
@@ -267,7 +267,7 @@ POSITIONS ET INDICES :
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 9.0 %, mois 242.42 %, prix 3.39 USD, capi 887781359.9807075, PER None, volume x0.94 la normale
 - Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour -9.26 %, mois 192.38 %, prix 13.04 USD, capi 318810161.42519134, PER 75.8, volume x0.06 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour 10.96 %, mois 189.29 %, prix 3.24 USD, capi 504903605.7945206, PER None, volume x0.91 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -9.51 %, mois 171.89 %, prix 2.95 USD, capi 684576426.2883435, PER None, volume x0.7 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -9.51 %, mois 171.89 %, prix 2.95 USD, capi 684576426.2883435, PER None, volume x0.71 la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 19.87 %, mois 156.67 %, prix 16.17 USD, capi 3914593199.937732, PER None, volume x1.66 la normale
 - Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour -1.03 %, mois 147.14 %, prix 67 USD, capi 17809674849.231907, PER None, volume x1.11 la normale
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -3.97 %, mois 118.97 %, prix 22.51 USD, capi 18002686160.140358, PER None, volume x0.69 la normale
@@ -287,9 +287,9 @@ POSITIONS ET INDICES :
 - Saipem S.p.A. (LSIN:0RPI, secteur Industrial Services) jour 2.67 %, mois 28.71 %, prix 5.308 EUR, capi 8519935142.329884, PER 40.6, volume x1.23 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 2.61 %, mois 4.93 %, prix 285.87 USD, capi 3520846337373.992, PER 14.9, volume x0.94 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 2.29 %, mois 7.08 %, prix 43.39 USD, capi 3431430363647, PER 2.3, volume x1.16 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 2.61 %, mois 4.93 %, prix 285.87 USD, capi 3520846337373.992, PER 14.9, volume x0.95 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 1.96 %, mois 4.72 %, prix 42.72 USD, capi 3431430363647, PER 2.2, volume x0.83 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 2.29 %, mois 7.08 %, prix 43.39 USD, capi 3431430363647, PER 2.3, volume x1.16 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.12 %, mois 18.91 %, prix 56.77 USD, capi 1821219557478, PER 1.9, volume x1.89 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -0.79 %, mois 20.22 %, prix 800 USD, capi 904524115616.4043, PER 7.2, volume x0.64 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.56 %, mois -4.36 %, prix 305.93 USD, capi 812430680122.5702, PER 12.8, volume x0.88 la normale
@@ -311,6 +311,12 @@ POSITIONS ET INDICES :
 - Capgemini SE (EURONEXT:CAP, secteur Technology Services) jour -0.2 %, mois 11.48 %, prix 127.65 EUR, capi 21682643153, PER 16.2, volume x0.61 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] GM Stock Surges, Anthropic Falls After Nasdaq-100 Inclusion - Barron's
+- [Anthropic (FR)] Anthropic révise la Constitution de Claude pour limiter les abus des agents d’intelligence artificielle - Zonebourse Suisse
+- [Marchés mondiaux] Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com
+- [Marchés mondiaux] Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism - The Motley Fool
+- [Crypto] Understanding Bitcoin Flux: How to Better Read Market Data - Times Herald
+- [Crypto] 5 Cryptocurrencies That Could Outperform Bitcoin in 2027 - 24/7 Wall St.
 - [Anthropic] Anthropic stock sinks 4% on its first day in the Nasdaq-100 - Yahoo Finance Singapore
 - [Marchés mondiaux] Opinion: Wall Street has a case of the Scrooges. Can a late Santa Claus rally save December? - Springfield Business Journal
 - [Marchés mondiaux] Morning Business Report: Wall Street anticipates Santa Claus rally as Congress advances AI chip restrictions - 41NBC News
@@ -455,9 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Tom Gardner Thinks Anthropic Stock Can Top $250 Within 5 Years - The Globe and Mail
 - [Banques centrales et taux] Gold falls on hawkish Fed rate outlook ahead of US inflation data - TradingView
 - [Banques centrales et taux] Trump: The Fed Has “the Inflation Yips.” Bank of America’s Slide Shows Who’s Paying - TIKR.com
-- [Intelligence artificielle] Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - Nasdaq
-- [Intelligence artificielle] US Senate passes bill to tighten AI chip exports to China - VOA - Voice of America English News
-- [Intelligence artificielle] Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - Yahoo Finance
-- [Pays émergents] US markets trade higher as Alphabet, Meta gain; semiconductor stocks under pressure - The Tribune
-- [Anthropic] Alphabet Vs Anthropic Stock: Why A Top Analyst Favours Google - TalkMarkets - Howl.link
-- [Anthropic (FR)] Anthropic révise la Constitution de Claude pour limiter les abus des agents d’intelligence artificielle (IA) - Zonebourse
