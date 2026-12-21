@@ -11,26 +11,26 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22214.81 HKD, jour 0.95 %, mois -1.19 %
 - SSE Composite Index (SSE:000001) : 3624.2613 , jour 0.12 %, mois 2.75 %
 - VOLATILITY S&P 500 (TVC:VIX) : 16.99 USD, jour -2.36 %, mois -40.66 %
-- Gold (TVC:GOLD) : 3627.29 USD, jour 0.26 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3626.181 USD, jour 0.23 %, mois 0.02 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.79 USD, jour 0.22 %, mois -1.72 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0703 USD, jour 0.04 %, mois -2.4 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42061.08 EUR, jour -3.21 %, mois -21.67 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0703799999999999 USD, jour 0.05 %, mois -2.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41902.08 EUR, jour -3.57 %, mois -21.96 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour 0.62 %, mois -0.56 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374539888.0792079, PER 0.1, volume x6.29 la normale
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 400 %, mois -25.04 %, prix 0.008 USD, capi 2970683250, PER 15.2, volume x3.69 la normale
-- BUUU Group Limited Class A (NASDAQ:BUUU, secteur Commercial Services) jour 32.43 %, mois -9.74 %, prix 3.43 USD, capi 681815373.5135137, PER None, volume x4.41 la normale
+- BUUU Group Limited Class A (NASDAQ:BUUU, secteur Commercial Services) jour 32.43 %, mois -9.74 %, prix 3.43 USD, capi 681815373.5135137, PER None, volume x4.42 la normale
 - Cars.com Inc. (NYSE:CARS, secteur Technology Services) jour 31.96 %, mois 35.87 %, prix 16.93 USD, capi 881645774.7794232, PER 22.6, volume x16.19 la normale
-- Sana Biotechnology, Inc. (NASDAQ:SANA, secteur Health Technology) jour 31.86 %, mois 75.29 %, prix 2.98 USD, capi 892912143.0884956, PER None, volume x3.77 la normale
+- Sana Biotechnology, Inc. (NASDAQ:SANA, secteur Health Technology) jour 31.86 %, mois 75.29 %, prix 2.98 USD, capi 892912143.0884956, PER None, volume x3.78 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3441746804.767037, PER 13.5, volume x2.58 la normale
-- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 19.87 %, mois 156.67 %, prix 16.17 USD, capi 3914593199.937732, PER None, volume x1.66 la normale
-- AlTi Global, Inc. Class A (NASDAQ:ALTI, secteur Finance) jour 18.75 %, mois 52.0 %, prix 2.28 USD, capi 355551011.37499994, PER None, volume x5.6 la normale
+- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 19.87 %, mois 156.67 %, prix 16.17 USD, capi 3914593199.937732, PER None, volume x1.67 la normale
+- AlTi Global, Inc. Class A (NASDAQ:ALTI, secteur Finance) jour 18.75 %, mois 52.0 %, prix 2.28 USD, capi 355551011.37499994, PER None, volume x5.61 la normale
 - KNOT Offshore Partners LP (NYSE:KNOP, secteur Transportation) jour 18.6 %, mois 48.25 %, prix 11.86 USD, capi 409798890.73199993, PER 101.5, volume x4.68 la normale
 - Navient Holdings, Inc. (NASDAQ:NAVI, secteur Finance) jour 18.13 %, mois 8.22 %, prix 6.45 USD, capi 599095522.4725275, PER 11.8, volume x1.21 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- D-MARKET Elektronik Hizmetler ve Ticaret AS Sponsored ADR (NASDAQ:HEPS, secteur Technology Services) jour -31.54 %, mois -36.54 %, prix 1.65 USD, capi 860912763, PER None, volume x90.62 la normale
+- D-MARKET Elektronik Hizmetler ve Ticaret AS Sponsored ADR (NASDAQ:HEPS, secteur Technology Services) jour -31.54 %, mois -36.54 %, prix 1.65 USD, capi 860912763, PER None, volume x90.66 la normale
 - Viking Therapeutics, Inc. (NASDAQ:VKTX, secteur Health Technology) jour -27.72 %, mois 9.41 %, prix 28.03 USD, capi 3574446768.7168646, PER None, volume x2.82 la normale
 - Gesher Acquisition Corp. II Class A (NASDAQ:GSHR, secteur Finance) jour -27.2 %, mois 2.44 %, prix 10.92 USD, capi 223358862.27199998, PER 57.5, volume x6.35 la normale
 - Soren Acquisition Corp. Class A (NASDAQ:SORN, secteur Finance) jour -21.94 %, mois 0.7 %, prix 10.1401 USD, capi 352199456.1599538, PER 60.3, volume x1.54 la normale
@@ -43,7 +43,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : volumes anormaux :
 - Shimadzu Corporation Unsponsored ADR (OTC:SHMXY, secteur Health Technology) jour 10.25 %, mois 16.31 %, prix 16.4 USD, capi 9057806202.53524, PER 22.9, volume x265.75 la normale
-- D-MARKET Elektronik Hizmetler ve Ticaret AS Sponsored ADR (NASDAQ:HEPS, secteur Technology Services) jour -31.54 %, mois -36.54 %, prix 1.65 USD, capi 860912763, PER None, volume x90.62 la normale
+- D-MARKET Elektronik Hizmetler ve Ticaret AS Sponsored ADR (NASDAQ:HEPS, secteur Technology Services) jour -31.54 %, mois -36.54 %, prix 1.65 USD, capi 860912763, PER None, volume x90.66 la normale
 - Lionheart Holdings Class A (NASDAQ:CUB, secteur Finance) jour -0.09 %, mois 0.27 %, prix 11.01 USD, capi 288052784.67604357, PER 106.1, volume x61.46 la normale
 - Iperionx Ltd. (OTC:TAOFF, secteur Non-Energy Minerals) jour -3.86 %, mois -25.06 %, prix 1.12 USD, capi 405779942.5251397, PER None, volume x59.16 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 223514000, PER None, volume x47.71 la normale
@@ -268,7 +268,7 @@ POSITIONS ET INDICES :
 - Julong Holding Limited Class A (NASDAQ:JLHL, secteur Commercial Services) jour -9.26 %, mois 192.38 %, prix 13.04 USD, capi 318810161.42519134, PER 75.8, volume x0.06 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour 10.96 %, mois 189.29 %, prix 3.24 USD, capi 504903605.7945206, PER None, volume x0.91 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -9.51 %, mois 171.89 %, prix 2.95 USD, capi 684576426.2883435, PER None, volume x0.71 la normale
-- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 19.87 %, mois 156.67 %, prix 16.17 USD, capi 3914593199.937732, PER None, volume x1.66 la normale
+- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 19.87 %, mois 156.67 %, prix 16.17 USD, capi 3914593199.937732, PER None, volume x1.67 la normale
 - Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour -1.03 %, mois 147.14 %, prix 67 USD, capi 17809674849.231907, PER None, volume x1.11 la normale
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -3.97 %, mois 118.97 %, prix 22.51 USD, capi 18002686160.140358, PER None, volume x0.69 la normale
 - TRex Bio, Inc. (NASDAQ:TRXB, secteur Health Technology) jour -9.16 %, mois 116.79 %, prix 21.31 USD, capi 613486199.6265984, PER None, volume x0.56 la normale
@@ -311,6 +311,10 @@ POSITIONS ET INDICES :
 - Capgemini SE (EURONEXT:CAP, secteur Technology Services) jour -0.2 %, mois 11.48 %, prix 127.65 EUR, capi 21682643153, PER 16.2, volume x0.61 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Un parfum de rallye de Noël sur les marchés européens - Bourse Direct
+- [Banques centrales et taux] Trois événements économiques américains pouvant faire bouger le cours de Bitcoin avant Noël - Yahoo Finance France
+- [Petites valeurs en croissance] Should New EV Platform Require Action From Lucid Stock Investors? - Simply Wall St
+- [Crypto] 5 Cryptocurrencies That Could Outperform Bitcoin in 2027 - 24/7 Wall St.
 - [Anthropic] GM Stock Surges, Anthropic Falls After Nasdaq-100 Inclusion - Barron's
 - [Anthropic (FR)] Anthropic révise la Constitution de Claude pour limiter les abus des agents d’intelligence artificielle - Zonebourse Suisse
 - [Marchés mondiaux] Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com
@@ -457,7 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] US stocks tick higher as Wall Street heads for a 4th straight gain - KWKT - FOX 44
 - [Marchés mondiaux] Stock Market Today: Futures Rise After 3 Days of Big Gains for Major Indexes - Yahoo Finance
 - [Rachats et fusions] NTWO: SPAC Newbury Street II to merge with Fort Robotics, vote set Jan 11 - Quantisnow
-- [Résultats d'entreprises] Cantor Fitzgerald's Brett Knoblauch Just Downgraded Nebius, Warning Its 2027 Revenue Target Could Be Hard to Hit. The Stock Is Down 5% Today - 24/7 Wall St.
-- [Anthropic] Tom Gardner Thinks Anthropic Stock Can Top $250 Within 5 Years - The Globe and Mail
-- [Banques centrales et taux] Gold falls on hawkish Fed rate outlook ahead of US inflation data - TradingView
-- [Banques centrales et taux] Trump: The Fed Has “the Inflation Yips.” Bank of America’s Slide Shows Who’s Paying - TIKR.com
