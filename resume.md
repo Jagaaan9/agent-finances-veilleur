@@ -11,17 +11,17 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22214.81 HKD, jour 0.95 %, mois -1.19 %
 - SSE Composite Index (SSE:000001) : 3624.2613 , jour 0.12 %, mois 2.75 %
 - VOLATILITY S&P 500 (TVC:VIX) : 16.99 USD, jour -2.36 %, mois -40.66 %
-- Gold (TVC:GOLD) : 3623.08 USD, jour 0.14 %, mois -0.07 %
+- Gold (TVC:GOLD) : 3625.965 USD, jour 0.22 %, mois 0.01 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.79 USD, jour 0.22 %, mois -1.72 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0704 USD, jour 0.05 %, mois -2.4 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 41990.16 EUR, jour -3.37 %, mois -21.8 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07034 USD, jour 0.04 %, mois -2.4 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42050.8 EUR, jour -3.23 %, mois -21.69 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour 0.62 %, mois -0.56 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374539888.0792079, PER 0.1, volume x6.29 la normale
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 400 %, mois -25.04 %, prix 0.008 USD, capi 2970683250, PER 15.2, volume x3.69 la normale
 - BUUU Group Limited Class A (NASDAQ:BUUU, secteur Commercial Services) jour 32.43 %, mois -9.74 %, prix 3.43 USD, capi 681815373.5135137, PER None, volume x4.42 la normale
-- Cars.com Inc. (NYSE:CARS, secteur Technology Services) jour 31.96 %, mois 35.87 %, prix 16.93 USD, capi 881645774.7794232, PER 22.6, volume x16.19 la normale
+- Cars.com Inc. (NYSE:CARS, secteur Technology Services) jour 31.96 %, mois 35.87 %, prix 16.93 USD, capi 881645774.7794232, PER 22.6, volume x16.2 la normale
 - Sana Biotechnology, Inc. (NASDAQ:SANA, secteur Health Technology) jour 31.86 %, mois 75.29 %, prix 2.98 USD, capi 892912143.0884956, PER None, volume x3.78 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3441746804.767037, PER 13.5, volume x2.58 la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 19.87 %, mois 156.67 %, prix 16.17 USD, capi 3914593199.937732, PER None, volume x1.67 la normale
@@ -288,10 +288,10 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 2.61 %, mois 4.93 %, prix 285.87 USD, capi 3520846337373.992, PER 14.9, volume x0.95 la normale
-- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 1.96 %, mois 4.72 %, prix 42.72 USD, capi 3431430363647, PER 2.2, volume x0.83 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 2.29 %, mois 7.08 %, prix 43.39 USD, capi 3431430363647, PER 2.3, volume x1.16 la normale
+- Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 1.96 %, mois 4.72 %, prix 42.72 USD, capi 3431430363647, PER 2.2, volume x0.83 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.12 %, mois 18.91 %, prix 56.77 USD, capi 1821219557478, PER 1.9, volume x1.89 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -0.79 %, mois 20.22 %, prix 800 USD, capi 904524115616.4043, PER 7.2, volume x0.64 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -0.79 %, mois 20.22 %, prix 800 USD, capi 904524115616.4043, PER 7.2, volume x0.67 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.56 %, mois -4.36 %, prix 305.93 USD, capi 812430680122.5702, PER 12.8, volume x0.88 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -0.67 %, mois 11.68 %, prix 131.37 USD, capi 639238636657.7145, PER 7.3, volume x0.76 la normale
 - Chevron Corporation (NYSE:CVX, secteur Energy Minerals) jour 1.85 %, mois -1.04 %, prix 204.29 USD, capi 401515999630.7929, PER 14.9, volume x0.7 la normale
@@ -311,6 +311,9 @@ POSITIONS ET INDICES :
 - Capgemini SE (EURONEXT:CAP, secteur Technology Services) jour -0.2 %, mois 11.48 %, prix 127.65 EUR, capi 21682643153, PER 16.2, volume x0.61 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] ANTHROPIC ENTRE AU NASDASQ !! - 100% Marchés - 21/12/2026 - S - Bourse Direct
+- [Intelligence artificielle] Congress passes AI chip export controls package - Nextgov/FCW
+- [Crypto] HYPE price on Dec 21, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] U.S. stocks roll to another gain and Wall Street’s longest winning streak since October - Los Angeles Times
 - [Bourse de Paris et Europe] Un parfum de rallye de Noël sur les marchés européens - Bourse Direct
 - [Banques centrales et taux] Trois événements économiques américains pouvant faire bouger le cours de Bitcoin avant Noël - Yahoo Finance France
@@ -458,6 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 21, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Dec 21, 2026 at 3pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Why Anthropic Stock Is Down Today - The Globe and Mail
-- [Anthropic] Tom Gardner Thinks Anthropic Stock Can Top $250 Within 5 Years - The Globe and Mail
-- [Marchés mondiaux] US stocks tick higher as Wall Street heads for a 4th straight gain - KWKT - FOX 44
-- [Marchés mondiaux] Stock Market Today: Futures Rise After 3 Days of Big Gains for Major Indexes - Yahoo Finance
