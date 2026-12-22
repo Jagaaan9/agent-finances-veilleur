@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22230.69 HKD, jour 0.07 %, mois -1.12 %
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
-- Gold (TVC:GOLD) : 3604.99 USD, jour 0.17 %, mois 2.07 %
+- Gold (TVC:GOLD) : 3604.81 USD, jour 0.16 %, mois 2.07 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 93.81 USD, jour 3.3 %, mois 1.75 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07006 USD, jour 0.01 %, mois -2.5 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45372.04 EUR, jour 7.91 %, mois -17.34 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07027 USD, jour 0.03 %, mois -2.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45237.87 EUR, jour 7.59 %, mois -17.59 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -25,7 +25,7 @@ POSITIONS ET INDICES :
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3625398436.0607996, PER 13.5, volume x2.58 la normale
 - Ucore Rare Metals Inc. (OTC:UURAF, secteur Non-Energy Minerals) jour 17.37 %, mois 27.2 %, prix 1.59 USD, capi 209327469.2497, PER None, volume x2.05 la normale
 - NioCorp Developments Ltd. (NASDAQ:NB, secteur Non-Energy Minerals) jour 17.05 %, mois 7.63 %, prix 2.54 USD, capi 317845940, PER None, volume x2.78 la normale
-- Flowers Foods, Inc. (NYSE:FLO, secteur Consumer Non-Durables) jour 16.89 %, mois 5.54 %, prix 5.33 USD, capi 967091337, PER 38.3, volume x2.45 la normale
+- Flowers Foods, Inc. (NYSE:FLO, secteur Consumer Non-Durables) jour 16.89 %, mois 5.54 %, prix 5.33 USD, capi 967091337, PER 38.3, volume x2.46 la normale
 - Kosmos Energy Ltd. (NYSE:KOS, secteur Energy Minerals) jour 15.54 %, mois 2.4 %, prix 1.71 USD, capi 881416071, PER None, volume x1.9 la normale
 - REalloys Inc. (NASDAQ:ALOY, secteur Non-Energy Minerals) jour 15.16 %, mois -5.84 %, prix 3.95 USD, capi 238956689, PER None, volume x1.77 la normale
 
@@ -293,7 +293,7 @@ POSITIONS ET INDICES :
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.2 %, mois 20.34 %, prix 57.45 USD, capi 1846858574119, PER 2.0, volume x1.67 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -3.26 %, mois 16.3 %, prix 773.915 USD, capi 904524121094, PER 7.0, volume x0.65 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.51 %, mois -3.87 %, prix 307.5 USD, capi 812430631333, PER 12.9, volume x1.0 la normale
-- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -4.59 %, mois 6.55 %, prix 125.34 USD, capi 655994939453.3691, PER 7.0, volume x0.78 la normale
+- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -4.59 %, mois 6.55 %, prix 125.34 USD, capi 655994939453.3691, PER 7.0, volume x0.79 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.63 %, mois 1.58 %, prix 44.3 USD, capi 401851308875.0764, PER 11.9, volume x0.96 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -1.75 %, mois 7.92 %, prix 38.85 USD, capi 379810311198, PER 6.6, volume x0.13 la normale
 
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.65 %, mois 12.32 %, prix 12.4 EUR, capi 1555637109, PER 15.6, volume x0.51 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Bought by Congressman on IPO Day, Joins SpaceX as First Purchases in Two Years - TradingView
+- [Chine et Asie] US stocks fall as chip export controls, Nvidia downgrade hit tech sector - China Labour Bulletin
+- [Petites valeurs en croissance] Uber (UBER) Stock Looks About Right After Driverless Ride Launch - Simply Wall St
+- [Crypto] Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - Nasdaq
 - [Intelligence artificielle] Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions - The Motley Fool
 - [Intelligence artificielle] Stocks Weighed Down by US Crackdown on China Access to AI Chips - Bloomberg.com
 - [Résultats d'entreprises] Paychex Q2 FY2027 slides: PEO surge drives beat, guidance raised By Investing.com - Investing.com Nigeria
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] SIFCO (NYSE American: SIF) Soars 46% on $230 Million Arcline Buyout at $32.34 a Share - Investorideas.com
 - [Anthropic (FR)] Rachats d’actions ou dividendes: qui sont les vrais gagnants? - PME Magazine
 - [Anthropic (FR)] S&P 500 - Les actions en vue lundi : Cars.com, Anthropic, CoreWeave, Iren, Nebius, Oracle, Palo Alto, Nvidia - Zonebourse
-- [Bourse de Paris et Europe] La Bourse de Paris finit en hausse - Bourse Direct
-- [Bourse de Paris et Europe] Les Bourses européennes terminent dans le vert - Bourse Direct
-- [Bourse de Paris et Europe] Clôture Paris : 4e séance de hausse... - Fortuneo
-- [Bourse de Paris et Europe] L'envolée d'Alten en Bourse pousse AlphaValue à lever le pied - Bourse Direct
