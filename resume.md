@@ -12,15 +12,15 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
 - Gold (TVC:GOLD) : 3598.93 USD, jour -0.51 %, mois -0.73 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 94.04 USD, jour 3.56 %, mois 1.8 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06967 USD, jour -0.03 %, mois -2.54 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45238.35 EUR, jour 7.59 %, mois -17.59 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 93.9 USD, jour 3.4 %, mois 1.65 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0695 USD, jour -0.05 %, mois -2.55 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45729.06 EUR, jour 8.76 %, mois -16.69 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 597769988.57856, PER 0.1, volume x6.29 la normale
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 400 %, mois -25.04 %, prix 0.008 USD, capi 2586722439.9375, PER 15.2, volume x3.69 la normale
-- United States Antimony Corporation (NYSE:UAMY, secteur Non-Energy Minerals) jour 36.24 %, mois 25.32 %, prix 2.97 USD, capi 325538183, PER None, volume x4.55 la normale
+- United States Antimony Corporation (NYSE:UAMY, secteur Non-Energy Minerals) jour 36.24 %, mois 25.32 %, prix 2.97 USD, capi 325538183, PER None, volume x4.56 la normale
 - American Ocean Minerals Corporation (NASDAQ:AOMC, secteur Non-Energy Minerals) jour 29.6 %, mois 21.38 %, prix 8.8 USD, capi 218294572, PER None, volume x1.38 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3625398436.0607996, PER 13.5, volume x2.58 la normale
 - Ucore Rare Metals Inc. (OTC:UURAF, secteur Non-Energy Minerals) jour 17.37 %, mois 27.2 %, prix 1.59 USD, capi 209327469.2497, PER None, volume x1.98 la normale
@@ -35,7 +35,7 @@ POSITIONS ET INDICES :
 - AlTi Global, Inc. Class A (NASDAQ:ALTI, secteur Finance) jour -23.68 %, mois 16 %, prix 1.74 USD, capi 355551015, PER None, volume x2.88 la normale
 - PowerFleet, Inc. (NASDAQ:AIOT, secteur Technology Services) jour -22.55 %, mois -22.17 %, prix 1.58 USD, capi 275311654, PER None, volume x7.56 la normale
 - Cullinan Therapeutics, Inc. (NASDAQ:CGEM, secteur Health Technology) jour -15.69 %, mois -15.5 %, prix 7.47 USD, capi 575199408, PER None, volume x4.34 la normale
-- AXT, Inc. (NASDAQ:AXTI, secteur Electronic Technology) jour -15.04 %, mois 5.35 %, prix 34.58 USD, capi 2674899739, PER 76.3, volume x1.54 la normale
+- AXT, Inc. (NASDAQ:AXTI, secteur Electronic Technology) jour -15.04 %, mois 5.35 %, prix 34.58 USD, capi 2674899739, PER 76.3, volume x1.55 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -14.8 %, mois 84.47 %, prix 1.9 USD, capi 329444161, PER 8.9, volume x1.43 la normale
 - Everspin Technologies, Inc. (NASDAQ:MRAM, secteur Electronic Technology) jour -14.09 %, mois 16.38 %, prix 12.01 USD, capi 342988007, PER None, volume x1.07 la normale
 - Bright Minds Biosciences Inc. (NASDAQ:DRUG, secteur Health Technology) jour -14.02 %, mois 58.29 %, prix 32.26 USD, capi 370099551, PER None, volume x1.42 la normale
@@ -293,7 +293,7 @@ POSITIONS ET INDICES :
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.2 %, mois 20.34 %, prix 57.45 USD, capi 1846858574119, PER 2.0, volume x1.67 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -3.26 %, mois 16.3 %, prix 773.915 USD, capi 904524121094, PER 7.0, volume x0.65 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.51 %, mois -3.87 %, prix 307.5 USD, capi 812430631333, PER 12.9, volume x1.0 la normale
-- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -4.59 %, mois 6.55 %, prix 125.34 USD, capi 655994939453.3691, PER 7.0, volume x0.76 la normale
+- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -4.59 %, mois 6.55 %, prix 125.34 USD, capi 655994939453.3691, PER 7.0, volume x0.78 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.63 %, mois 1.58 %, prix 44.3 USD, capi 401851308875.0764, PER 11.9, volume x0.96 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -1.75 %, mois 7.92 %, prix 38.85 USD, capi 379810311198, PER 6.6, volume x0.13 la normale
 
@@ -310,6 +310,15 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.65 %, mois 12.32 %, prix 12.4 EUR, capi 1555637109, PER 15.6, volume x0.51 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Hits All-Time High as Wall Street Sinks, Hours Before $18.7 Billion Index Buy - BeInCrypto
+- [Marchés mondiaux] MARKETS LIVE: Wall Street futures slide as chip curbs revive AI fears, putting Santa rally in doubt - Yahoo! Finance Canada
+- [Intelligence artificielle] Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits - The Motley Fool
+- [Intelligence artificielle] Trump leaves open whether he’ll sign AI chip export control bill - CNBC
+- [Rachats et fusions] LIND: Lindblad agrees to be acquired by Latitude Parent in merger - Quantisnow
+- [Rachats et fusions] ArcLight and North Carolina Investment Authority Acquire 65% Interest in $3.4 Billion U.S. Hydroelectric Portfolio - TradingView
+- [Petites valeurs en croissance] Federal National Mortgage Association (FNMA) Could Be 5% Undervalued After Ackman Plan - Simply Wall St
+- [Crypto] Bitcoin rises 6% to $47,580 - Reuters
+- [Crypto] Brian Armstrong’s ‘Hard Truth’ About Crypto Doesn’t Go Down Easy - Bloomberg.com
 - [Anthropic (FR)] Anthropic, PBC : Jefferies toujours positif - Zonebourse
 - [Anthropic (FR)] Les agents d’IA d’Anthropic ont davantage menti et triché que ne le savait l’entreprise, selon un évaluateur indépendant - Zonebourse
 - [Crypto] SOL price on Dec 22, 2026 at 6pm EST Crypto Prediction Market - Robinhood
@@ -451,12 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Nvidia's Huang signals shift from selling AI chips to renting them out (NVDA) - Seeking Alpha
 - [Résultats d'entreprises] The AI Boom Could Put Cisco Back in the Spotlight - 24/7 Wall St.
 - [Petites valeurs en croissance] 3 undervalued dividend stocks where mergers or spinoffs could pay off for investors - MarketWatch
-- [Anthropic (FR)] Anthropic intègre le Nasdaq 100 et plonge: pourquoi le coup de pouce s’essouffle déjà - L'Echo
-- [Chine et Asie] Hang Seng Tech Index Falls 2.66% as Semiconductor and CPO Stocks Lead Declines; Bank Stocks Buck the Trend - BigGo Finance
-- [Intelligence artificielle] 3 AI Chip Stocks to Buy in December and Hold for 10 Years - Nasdaq
-- [Intelligence artificielle] Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules - Yahoo Finance
-- [Intelligence artificielle] Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - PBS
-- [Marchés mondiaux] US stock market crashes today: Why Nasdaq plunges 1.32% as Dow and S&P 500 also fall; Nvidia, Intel and Sa - The Economic Times
-- [Bourse de Paris et Europe] CAC40 : Paris gagne 0,9 %, Stellantis et Safran progressent - Le Revenu
-- [Anthropic] Why Nvidia and Anthropic stocks are sinking - CBS News
-- [Anthropic (FR)] Wall Street : le Nasdaq recule, Nvidia et Anthropic décrochent - Le Revenu
