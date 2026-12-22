@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22230.69 HKD, jour 0.07 %, mois -1.12 %
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
-- Gold (TVC:GOLD) : 3604.81 USD, jour 0.16 %, mois 2.07 %
+- Gold (TVC:GOLD) : 3607.42 USD, jour 0.24 %, mois 2.14 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 93.81 USD, jour 3.3 %, mois 1.75 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07027 USD, jour 0.03 %, mois -2.48 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45237.87 EUR, jour 7.59 %, mois -17.59 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07032 USD, jour 0.03 %, mois -2.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45141.8 EUR, jour 7.36 %, mois -17.76 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -310,6 +310,7 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.65 %, mois 12.32 %, prix 12.4 EUR, capi 1555637109, PER 15.6, volume x0.51 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - The Motley Fool
 - [Anthropic] Anthropic Stock Bought by Congressman on IPO Day, Joins SpaceX as First Purchases in Two Years - TradingView
 - [Chine et Asie] US stocks fall as chip export controls, Nvidia downgrade hit tech sector - China Labour Bulletin
 - [Petites valeurs en croissance] Uber (UBER) Stock Looks About Right After Driverless Ride Launch - Simply Wall St
@@ -459,4 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Reckitt (LSE:RKT) Stock Could Be 35% Undervalued As China Sales Slip - Simply Wall St
 - [Défense, énergie, matières premières] SIFCO (NYSE American: SIF) Soars 46% on $230 Million Arcline Buyout at $32.34 a Share - Investorideas.com
 - [Anthropic (FR)] Rachats d’actions ou dividendes: qui sont les vrais gagnants? - PME Magazine
-- [Anthropic (FR)] S&P 500 - Les actions en vue lundi : Cars.com, Anthropic, CoreWeave, Iren, Nebius, Oracle, Palo Alto, Nvidia - Zonebourse
