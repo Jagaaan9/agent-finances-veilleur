@@ -12,9 +12,9 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
 - Gold (TVC:GOLD) : 3598.93 USD, jour -0.51 %, mois -0.73 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 93.9 USD, jour 3.4 %, mois 1.65 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0695 USD, jour -0.05 %, mois -2.55 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45729.06 EUR, jour 8.76 %, mois -16.69 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 93.87 USD, jour 3.37 %, mois 1.61 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06955 USD, jour -0.04 %, mois -2.55 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45632.17 EUR, jour 8.53 %, mois -16.87 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -23,7 +23,7 @@ POSITIONS ET INDICES :
 - United States Antimony Corporation (NYSE:UAMY, secteur Non-Energy Minerals) jour 36.24 %, mois 25.32 %, prix 2.97 USD, capi 325538183, PER None, volume x4.56 la normale
 - American Ocean Minerals Corporation (NASDAQ:AOMC, secteur Non-Energy Minerals) jour 29.6 %, mois 21.38 %, prix 8.8 USD, capi 218294572, PER None, volume x1.38 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3625398436.0607996, PER 13.5, volume x2.58 la normale
-- Ucore Rare Metals Inc. (OTC:UURAF, secteur Non-Energy Minerals) jour 17.37 %, mois 27.2 %, prix 1.59 USD, capi 209327469.2497, PER None, volume x1.98 la normale
+- Ucore Rare Metals Inc. (OTC:UURAF, secteur Non-Energy Minerals) jour 17.37 %, mois 27.2 %, prix 1.59 USD, capi 209327469.2497, PER None, volume x2.05 la normale
 - NioCorp Developments Ltd. (NASDAQ:NB, secteur Non-Energy Minerals) jour 17.05 %, mois 7.63 %, prix 2.54 USD, capi 317845940, PER None, volume x2.78 la normale
 - Flowers Foods, Inc. (NYSE:FLO, secteur Consumer Non-Durables) jour 16.89 %, mois 5.54 %, prix 5.33 USD, capi 967091337, PER 38.3, volume x2.45 la normale
 - Kosmos Energy Ltd. (NYSE:KOS, secteur Energy Minerals) jour 15.54 %, mois 2.4 %, prix 1.71 USD, capi 881416071, PER None, volume x1.9 la normale
@@ -34,7 +34,7 @@ POSITIONS ET INDICES :
 - BioAge Labs, Inc. (NASDAQ:BIOA, secteur Health Technology) jour -26.6 %, mois 7.39 %, prix 4.94 USD, capi 309300757, PER None, volume x3.51 la normale
 - AlTi Global, Inc. Class A (NASDAQ:ALTI, secteur Finance) jour -23.68 %, mois 16 %, prix 1.74 USD, capi 355551015, PER None, volume x2.88 la normale
 - PowerFleet, Inc. (NASDAQ:AIOT, secteur Technology Services) jour -22.55 %, mois -22.17 %, prix 1.58 USD, capi 275311654, PER None, volume x7.56 la normale
-- Cullinan Therapeutics, Inc. (NASDAQ:CGEM, secteur Health Technology) jour -15.69 %, mois -15.5 %, prix 7.47 USD, capi 575199408, PER None, volume x4.34 la normale
+- Cullinan Therapeutics, Inc. (NASDAQ:CGEM, secteur Health Technology) jour -15.69 %, mois -15.5 %, prix 7.47 USD, capi 575199408, PER None, volume x4.35 la normale
 - AXT, Inc. (NASDAQ:AXTI, secteur Electronic Technology) jour -15.04 %, mois 5.35 %, prix 34.58 USD, capi 2674899739, PER 76.3, volume x1.55 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -14.8 %, mois 84.47 %, prix 1.9 USD, capi 329444161, PER 8.9, volume x1.43 la normale
 - Everspin Technologies, Inc. (NASDAQ:MRAM, secteur Electronic Technology) jour -14.09 %, mois 16.38 %, prix 12.01 USD, capi 342988007, PER None, volume x1.07 la normale
@@ -310,6 +310,7 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.65 %, mois 12.32 %, prix 12.4 EUR, capi 1555637109, PER 15.6, volume x0.51 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic, PBC : Jefferies toujours positif - Zonebourse Suisse
 - [Anthropic] Anthropic Hits All-Time High as Wall Street Sinks, Hours Before $18.7 Billion Index Buy - BeInCrypto
 - [Marchés mondiaux] MARKETS LIVE: Wall Street futures slide as chip curbs revive AI fears, putting Santa rally in doubt - Yahoo! Finance Canada
 - [Intelligence artificielle] Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits - The Motley Fool
@@ -459,4 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] ‘The Next Big Wave of AI Chips,’ Says Morningstar’s Dave Sekera About Broadcom. The Stock Just Fell 4% as China Chip Curbs Hit Semiconductors - Yahoo Finance
 - [Intelligence artificielle] Nvidia's Huang signals shift from selling AI chips to renting them out (NVDA) - Seeking Alpha
 - [Résultats d'entreprises] The AI Boom Could Put Cisco Back in the Spotlight - 24/7 Wall St.
-- [Petites valeurs en croissance] 3 undervalued dividend stocks where mergers or spinoffs could pay off for investors - MarketWatch
