@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22230.69 HKD, jour 0.07 %, mois -1.12 %
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
-- Gold (TVC:GOLD) : 3604.61 USD, jour 0.16 %, mois 2.06 %
+- Gold (TVC:GOLD) : 3603.145 USD, jour 0.12 %, mois 2.02 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 93.81 USD, jour 3.3 %, mois 1.75 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07027 USD, jour 0.03 %, mois -2.48 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44792.48 EUR, jour 6.53 %, mois -18.4 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07016 USD, jour 0.01 %, mois -2.49 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44758.57 EUR, jour 6.45 %, mois -18.46 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
 
 ÉCRAN États-Unis : plus fortes hausses :
