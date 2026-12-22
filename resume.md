@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 137.85 USD, jour -7.17 %, mois 53.41 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22230.69 HKD, jour 0.07 %, mois -1.12 %
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
-- Gold (TVC:GOLD) : 3598.93 USD, jour -0.51 %, mois -0.73 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 93.79 USD, jour 3.28 %, mois 1.53 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0699 USD, jour -0.01 %, mois -2.52 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45462.3 EUR, jour 8.12 %, mois -17.18 %
+- Gold (TVC:GOLD) : 3604.23 USD, jour 0.15 %, mois 2.05 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 93.81 USD, jour 3.3 %, mois 1.75 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07008 USD, jour 0.01 %, mois -2.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45522.98 EUR, jour 8.27 %, mois -17.07 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -310,6 +310,8 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.65 %, mois 12.32 %, prix 12.4 EUR, capi 1555637109, PER 15.6, volume x0.51 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Introductions en bourse] The World’s Best-Selling Whisky Could Be at the Center of a $1 Billion IPO - The Whiskey Wash
+- [Crypto] 2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - Forex.com
 - [Bourse de Paris et Europe] Le CAC 40 et l'Europe rêvent d'un rallye de Noël - Zonebourse
 - [Intelligence artificielle] Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - Nasdaq
 - [Intelligence artificielle] China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips - Bloomberg.com
@@ -458,5 +460,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Hong Kong Stock Market Mid-Review: The Hang Seng Index fell… - Longbridge
 - [Intelligence artificielle] This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom) - Nasdaq
 - [Rachats et fusions] SVAQ: SEC Form 425 filed by Silicon Valley Acquisition Corp. - Quantisnow
-- [Rachats et fusions] Sony Abandons Bid to Acquire Tamron After Months of Negotiations - Imaging Resource
-- [Défense, énergie, matières premières] AI Chip Control Bill Heads to Trump for Signature as Taiwan Stocks Plunge 853 Points, 39,000 Level Proves Fleeting - BigGo Finance
+
+Sources indisponibles ce passage : 1 (exemple : actu Intelligence artificielle: HTTP Error 429: Too Many Requests)
