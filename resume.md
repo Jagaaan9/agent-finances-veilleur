@@ -7,15 +7,15 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25017.2838 , jour 0.52 %, mois 6.04 %
 - CAC 40 Index (EURONEXT:PX1) : 8221.56 , jour 0.82 %, mois 2.51 %
 - STOXX 50 (TVC:SX5E) : 6160.27 EUR, jour 0.65 %, mois 1.57 %
-- Japan 225 Index (TVC:NI225) : 61397.15 JPY, jour -0.07 %, mois 4.86 %
+- Japan 225 Index (TVC:NI225) : 61291.63 JPY, jour -0.24 %, mois 4.68 %
 - Hang Seng Index (TVC:HSI) : 22214.81 HKD, jour 0.95 %, mois -1.19 %
 - SSE Composite Index (SSE:000001) : 3624.2613 , jour 0.12 %, mois 2.75 %
 - VOLATILITY S&P 500 (TVC:VIX) : 16.99 USD, jour -2.36 %, mois -40.66 %
-- Gold (TVC:GOLD) : 3623.64 USD, jour 0.16 %, mois -0.05 %
+- Gold (TVC:GOLD) : 3625.83 USD, jour 0.22 %, mois 0.01 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 90.79 USD, jour 0.22 %, mois -1.72 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07043 USD, jour 0.05 %, mois -2.39 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42047.25 EUR, jour -3.24 %, mois -23.42 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour 0.62 %, mois -0.56 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07009 USD, jour 0.02 %, mois -2.42 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 42004.59 EUR, jour -0.1 %, mois -23.48 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 374539888.0792079, PER 0.1, volume x6.29 la normale
@@ -34,7 +34,7 @@ POSITIONS ET INDICES :
 - Viking Therapeutics, Inc. (NASDAQ:VKTX, secteur Health Technology) jour -27.72 %, mois 9.41 %, prix 28.03 USD, capi 3574446768.7168646, PER None, volume x2.82 la normale
 - Gesher Acquisition Corp. II Class A (NASDAQ:GSHR, secteur Finance) jour -27.2 %, mois 2.44 %, prix 10.92 USD, capi 223358862.27199998, PER 57.5, volume x6.35 la normale
 - Soren Acquisition Corp. Class A (NASDAQ:SORN, secteur Finance) jour -21.94 %, mois 0.7 %, prix 10.1401 USD, capi 352199456.1599538, PER 60.3, volume x1.54 la normale
-- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -21.48 %, mois 116.5 %, prix 2.23 USD, capi 329444147.9260563, PER 10.4, volume x6.12 la normale
+- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -21.48 %, mois 116.5 %, prix 2.23 USD, capi 329444147.9260563, PER 10.4, volume x6.13 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour -21.32 %, mois 69.23 %, prix 11 USD, capi 822925472.3891273, PER None, volume xNone la normale
 - Verano Holdings Corp Class A (OTC:VRNO, secteur Process Industries) jour -20.63 %, mois -43.5 %, prix 2 USD, capi 1503216236.4156, PER None, volume x6.64 la normale
 - WH Group Ltd. (HK) (OTC:WHGRF, secteur Consumer Non-Durables) jour -18.97 %, mois -18.91 %, prix 0.7725 USD, capi 9911344564.16628, PER 6.4, volume x1.04 la normale
@@ -160,9 +160,9 @@ POSITIONS ET INDICES :
 - Asiainfo Intelligent Technologies Group Co Ltd Class A (SSE:688225, secteur Technology Services) jour 20.03 %, mois 51.23 %, prix 17.86 CNY, capi 5952148991, PER None, volume x1.86 la normale
 - DBAPPSecurity Co. Ltd. Class A (SSE:688023, secteur Technology Services) jour 20.01 %, mois 57.05 %, prix 55.66 CNY, capi 4729048884, PER None, volume x1.02 la normale
 - TRS Information Technology Co., Ltd. Class A (SZSE:300229, secteur Technology Services) jour 20.0 %, mois 31.77 %, prix 14.64 CNY, capi 10665381471, PER None, volume x4.18 la normale
-- Shanghai Haoyuan Chemexpress Co. Ltd. Class A (SSE:688131, secteur Process Industries) jour 20.0 %, mois 23.37 %, prix 108.6 CNY, capi 19297687462, PER 74.1, volume x4.26 la normale
-- Sansec Technology Co. Ltd. Class A (SSE:688489, secteur Technology Services) jour 20.0 %, mois 165.71 %, prix 55.8 CNY, capi 7774825940, PER 7971.4, volume x0.51 la normale
 - Suzhou Novoprotein Scientific Co., Ltd. Class A (SSE:688137, secteur Commercial Services) jour 20.0 %, mois 26.23 %, prix 126.24 CNY, capi 7355315521, PER None, volume x2.39 la normale
+- Sansec Technology Co. Ltd. Class A (SSE:688489, secteur Technology Services) jour 20.0 %, mois 165.71 %, prix 55.8 CNY, capi 7774825940, PER 7971.4, volume x0.51 la normale
+- Shanghai Haoyuan Chemexpress Co. Ltd. Class A (SSE:688131, secteur Process Industries) jour 20.0 %, mois 23.37 %, prix 108.6 CNY, capi 19297687462, PER 74.1, volume x4.26 la normale
 - Sino Biological Inc. Class A (SZSE:301047, secteur Health Technology) jour 20.0 %, mois 24.8 %, prix 103.57 CNY, capi 10675930672, PER 70.4, volume x2.43 la normale
 - Fuxin Dare Automotive Parts Co Ltd Class A (SZSE:300473, secteur Producer Manufacturing) jour 20.0 %, mois 34.71 %, prix 59.89 CNY, capi 8617579561, PER 47.7, volume x1.29 la normale
 
@@ -272,7 +272,7 @@ POSITIONS ET INDICES :
 - Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour -1.03 %, mois 147.14 %, prix 67 USD, capi 17809674849.231907, PER None, volume x1.11 la normale
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -3.97 %, mois 118.97 %, prix 22.51 USD, capi 18002686160.140358, PER None, volume x0.69 la normale
 - TRex Bio, Inc. (NASDAQ:TRXB, secteur Health Technology) jour -9.16 %, mois 116.79 %, prix 21.31 USD, capi 613486199.6265984, PER None, volume x0.56 la normale
-- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -21.48 %, mois 116.5 %, prix 2.23 USD, capi 329444147.9260563, PER 10.4, volume x6.12 la normale
+- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -21.48 %, mois 116.5 %, prix 2.23 USD, capi 329444147.9260563, PER 10.4, volume x6.13 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
 - Clavister AB (LSE:0G6X, secteur Electronic Technology) jour 1.52 %, mois 76.9 %, prix 7.68 SEK, capi 208685898.01237497, PER 67.7, volume x0.7 la normale
@@ -311,6 +311,11 @@ POSITIONS ET INDICES :
 - Capgemini SE (EURONEXT:CAP, secteur Technology Services) jour -0.2 %, mois 11.48 %, prix 127.65 EUR, capi 21682643153, PER 16.2, volume x0.61 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Rapid tech advances, growing existential dread: Unpacking this year in AI - WBUR
+- [Crypto] XRP price at Dec 21, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 21, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 21, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 21, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] ANTHROPIC ENTRE AU NASDASQ !! - 100% Marchés - 21/12/2026 - S - Bourse Direct
 - [Intelligence artificielle] Congress passes AI chip export controls package - Nextgov/FCW
 - [Crypto] HYPE price on Dec 21, 2026 at 3pm EST Crypto Prediction Market - Robinhood
@@ -456,10 +461,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Clôture à Paris : nouvelle séance de hausse... - Fortuneo
 - [Intelligence artificielle] Senate passes sweeping expansion of AI chip export controls - TechTarget
 - [Intelligence artificielle] Nvidia’s AI Customers Are Becoming Its Biggest Competitors: Here’s Why Investors Should Care - Benzinga
-- [Pays émergents] The $15 Trillion Opportunity in Emerging Markets Is Hiding in Their Payment Flows - observer.com
-- [Pays émergents] Coke Is Crushing Pepsi in 2026. Which Stock Should You Own in 2027? - The Globe and Mail
-- [Crypto] XRP price at Dec 21, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 21, 2026 at 3pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Why Anthropic Stock Is Down Today - The Globe and Mail
-
-Sources indisponibles ce passage : 1 (exemple : actu Introductions en bourse: HTTP Error 429: Too Many Requests)
