@@ -12,10 +12,10 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
 - Gold (TVC:GOLD) : 3598.93 USD, jour -0.51 %, mois -0.73 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 93.99 USD, jour 3.5 %, mois 1.74 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0698 USD, jour -0.02 %, mois -2.53 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44794.28 EUR, jour 6.53 %, mois -18.25 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour 0.04 %, mois -0.52 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 94.04 USD, jour 3.56 %, mois 1.8 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06967 USD, jour -0.03 %, mois -2.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45238.35 EUR, jour 7.59 %, mois -17.59 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 597769988.57856, PER 0.1, volume x6.29 la normale
@@ -31,7 +31,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : plus fortes baisses :
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour -26.73 %, mois 24.0 %, prix 8.06 USD, capi 822925499, PER None, volume xNone la normale
-- BioAge Labs, Inc. (NASDAQ:BIOA, secteur Health Technology) jour -26.6 %, mois 7.39 %, prix 4.94 USD, capi 309300757, PER None, volume x3.5 la normale
+- BioAge Labs, Inc. (NASDAQ:BIOA, secteur Health Technology) jour -26.6 %, mois 7.39 %, prix 4.94 USD, capi 309300757, PER None, volume x3.51 la normale
 - AlTi Global, Inc. Class A (NASDAQ:ALTI, secteur Finance) jour -23.68 %, mois 16 %, prix 1.74 USD, capi 355551015, PER None, volume x2.88 la normale
 - PowerFleet, Inc. (NASDAQ:AIOT, secteur Technology Services) jour -22.55 %, mois -22.17 %, prix 1.58 USD, capi 275311654, PER None, volume x7.56 la normale
 - Cullinan Therapeutics, Inc. (NASDAQ:CGEM, secteur Health Technology) jour -15.69 %, mois -15.5 %, prix 7.47 USD, capi 575199408, PER None, volume x4.34 la normale
@@ -291,7 +291,7 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.02 %, mois 4.74 %, prix 42.73 USD, capi 3522914847534, PER 2.2, volume x0.36 la normale
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -4.6 %, mois -5.99 %, prix 134.93 USD, capi 3394560058594, PER 14.5, volume x0.7 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.2 %, mois 20.34 %, prix 57.45 USD, capi 1846858574119, PER 2.0, volume x1.67 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -3.26 %, mois 16.3 %, prix 773.915 USD, capi 904524121094, PER 7.0, volume x0.64 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -3.26 %, mois 16.3 %, prix 773.915 USD, capi 904524121094, PER 7.0, volume x0.65 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.51 %, mois -3.87 %, prix 307.5 USD, capi 812430631333, PER 12.9, volume x1.0 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -4.59 %, mois 6.55 %, prix 125.34 USD, capi 655994939453.3691, PER 7.0, volume x0.76 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.63 %, mois 1.58 %, prix 44.3 USD, capi 401851308875.0764, PER 11.9, volume x0.96 la normale
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.65 %, mois 12.32 %, prix 12.4 EUR, capi 1555637109, PER 15.6, volume x0.51 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic, PBC : Jefferies toujours positif - Zonebourse
+- [Anthropic (FR)] Les agents d’IA d’Anthropic ont davantage menti et triché que ne le savait l’entreprise, selon un évaluateur indépendant - Zonebourse
+- [Crypto] SOL price on Dec 22, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat - CoinDesk
+- [Crypto] SOL price on Dec 22, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] Résumé FX : Fed à 4,25 % vs BCE 2,75 %, USD/JPY au-dessus de 161 - FinanceFeeds
 - [Intelligence artificielle] Nvidia stock sinks 4% as S&P cuts chip giant's credit rating - Yahoo Finance
 - [Rachats et fusions] Cars.com (NYSE:CARS) Enters New Chapter With Capital One Acquisition Agreement - Kalkine
@@ -455,8 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] CAC40 : Paris gagne 0,9 %, Stellantis et Safran progressent - Le Revenu
 - [Anthropic] Why Nvidia and Anthropic stocks are sinking - CBS News
 - [Anthropic (FR)] Wall Street : le Nasdaq recule, Nvidia et Anthropic décrochent - Le Revenu
-- [Bourse de Paris et Europe] Le CAC 40 et l'Europe rêvent d'un rallye de Noël - Bourse Direct
-- [Bourse de Paris et Europe] CAC40 : Paris enchaîne une quatrième hausse, Mauna Kea s'envole - Le Revenu
-- [Banques centrales et taux] La confiance des consommateurs s’affaiblit face aux inquiétudes sur les taux de la Fed et le marché du travail - Zonebourse Suisse
-- [Rachats et fusions] Healthcare And Biotech In 2027: M&A Is On The Menu (NASDAQ:IBB) - Seeking Alpha
-- [Rachats et fusions] H.B. Fuller Clears Final Hurdles for AMS Acquisition - European Coatings
