@@ -11,16 +11,16 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22230.69 HKD, jour 0.07 %, mois -1.12 %
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
-- Gold (TVC:GOLD) : 3604.23 USD, jour 0.15 %, mois 2.05 %
+- Gold (TVC:GOLD) : 3604.99 USD, jour 0.17 %, mois 2.07 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 93.81 USD, jour 3.3 %, mois 1.75 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07008 USD, jour 0.01 %, mois -2.5 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45522.98 EUR, jour 8.27 %, mois -17.07 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07006 USD, jour 0.01 %, mois -2.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45372.04 EUR, jour 7.91 %, mois -17.34 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 597769988.57856, PER 0.1, volume x6.29 la normale
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 400 %, mois -25.04 %, prix 0.008 USD, capi 2586722439.9375, PER 15.2, volume x3.69 la normale
-- United States Antimony Corporation (NYSE:UAMY, secteur Non-Energy Minerals) jour 36.24 %, mois 25.32 %, prix 2.97 USD, capi 325538183, PER None, volume x4.56 la normale
+- United States Antimony Corporation (NYSE:UAMY, secteur Non-Energy Minerals) jour 36.24 %, mois 25.32 %, prix 2.97 USD, capi 325538183, PER None, volume x4.57 la normale
 - American Ocean Minerals Corporation (NASDAQ:AOMC, secteur Non-Energy Minerals) jour 29.6 %, mois 21.38 %, prix 8.8 USD, capi 218294572, PER None, volume x1.39 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3625398436.0607996, PER 13.5, volume x2.58 la normale
 - Ucore Rare Metals Inc. (OTC:UURAF, secteur Non-Energy Minerals) jour 17.37 %, mois 27.2 %, prix 1.59 USD, capi 209327469.2497, PER None, volume x2.05 la normale
@@ -268,7 +268,7 @@ POSITIONS ET INDICES :
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour -2.16 %, mois 151.11 %, prix 15.82 USD, capi 3914593285, PER None, volume x1.47 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -11.19 %, mois 141.47 %, prix 2.62 USD, capi 684576440, PER None, volume x0.62 la normale
 - Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour -6.03 %, mois 132.24 %, prix 62.96 USD, capi 17809675652, PER None, volume x0.96 la normale
-- Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour 1.29 %, mois 121.79 %, prix 22.8 USD, capi 18002685933, PER None, volume x0.65 la normale
+- Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour 1.29 %, mois 121.79 %, prix 22.8 USD, capi 18002685933, PER None, volume x0.66 la normale
 - IQM Quantum Computers Oyj Sponsored ADR (NASDAQ:IQMX, secteur Electronic Technology) jour 5.91 %, mois 107.68 %, prix 14.33 USD, capi 3569138203, PER None, volume x0.47 la normale
 - Silicom Ltd. (NASDAQ:SILC, secteur Electronic Technology) jour -2.97 %, mois 104.74 %, prix 49.63 USD, capi 293990314, PER None, volume x0.49 la normale
 - Beta Bionics, Inc. (NASDAQ:BBNX, secteur Health Technology) jour -2.57 %, mois 94.79 %, prix 25.42 USD, capi 1418436745, PER None, volume x0.49 la normale
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.65 %, mois 12.32 %, prix 12.4 EUR, capi 1555637109, PER 15.6, volume x0.51 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions - The Motley Fool
+- [Intelligence artificielle] Stocks Weighed Down by US Crackdown on China Access to AI Chips - Bloomberg.com
+- [Résultats d'entreprises] Paychex Q2 FY2027 slides: PEO surge drives beat, guidance raised By Investing.com - Investing.com Nigeria
+- [Crypto] SOL price on Dec 22, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 22, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Introductions en bourse] The World’s Best-Selling Whisky Could Be at the Center of a $1 Billion IPO - The Whiskey Wash
 - [Crypto] 2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1? - Forex.com
 - [Bourse de Paris et Europe] Le CAC 40 et l'Europe rêvent d'un rallye de Noël - Zonebourse
@@ -455,10 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Les Bourses européennes terminent dans le vert - Bourse Direct
 - [Bourse de Paris et Europe] Clôture Paris : 4e séance de hausse... - Fortuneo
 - [Bourse de Paris et Europe] L'envolée d'Alten en Bourse pousse AlphaValue à lever le pied - Bourse Direct
-- [Bourse de Paris et Europe] Les marchés croient encore au rallye de Noël - Bourse Direct
-- [Chine et Asie] Yum China (09987.HK) cancelled 1,565,050 H-shares repurchased on the Hong Kong stock market on December 21. - Moomoo
-- [Chine et Asie] Hong Kong Stock Market Mid-Review: The Hang Seng Index fell… - Longbridge
-- [Intelligence artificielle] This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom) - Nasdaq
-- [Rachats et fusions] SVAQ: SEC Form 425 filed by Silicon Valley Acquisition Corp. - Quantisnow
-
-Sources indisponibles ce passage : 1 (exemple : actu Intelligence artificielle: HTTP Error 429: Too Many Requests)
