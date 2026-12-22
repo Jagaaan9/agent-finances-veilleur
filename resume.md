@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22230.69 HKD, jour 0.07 %, mois -1.12 %
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
-- Gold (TVC:GOLD) : 3605.9 USD, jour 0.19 %, mois 2.1 %
+- Gold (TVC:GOLD) : 3604.61 USD, jour 0.16 %, mois 2.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 93.81 USD, jour 3.3 %, mois 1.75 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07033 USD, jour 0.03 %, mois -2.48 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45006.82 EUR, jour 7.04 %, mois -18.01 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07027 USD, jour 0.03 %, mois -2.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44792.48 EUR, jour 6.53 %, mois -18.4 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -310,6 +310,9 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.65 %, mois 12.32 %, prix 12.4 EUR, capi 1555637109, PER 15.6, volume x0.51 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Les Bourses européennes ouvrent en hausse - Bourse Direct
+- [Résultats d'entreprises] BKW cuts 2026 profit outlook to CHF 490-550 million; shares drop 10% - MLQ.ai
+- [Crypto] Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - Yahoo Finance
 - [Intelligence artificielle] Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions - Nasdaq
 - [Défense, énergie, matières premières] Citi turns defensive on semiconductors as cycle enters late innings - Seeking Alpha
 - [Crypto] Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - The Motley Fool
@@ -457,6 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Introductions en bourse] Assam-linked Atomberg Technologies lists with 30.7% premium on NSE - The News Mill
 - [Introductions en bourse] BT IN 3 DEC 22, 2026 [WATCH] - KLSE Screener
 - [Introductions en bourse] What Did ‘Authority’ Mean in 2026? - ArtReview
-- [Introductions en bourse] BK Holding Group Lists Shares on the London Stock Exchange, with TBC Capital Acting as Joint Broker - Georgia Today
-- [Introductions en bourse] Cheniere Energy Shares Gain Nearly 3% in S&P 500 Debut: NYSE Content Update - Quantisnow
-- [Petites valeurs en croissance] Reckitt (LSE:RKT) Stock Could Be 35% Undervalued As China Sales Slip - Simply Wall St
