@@ -11,16 +11,16 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22230.69 HKD, jour 0.07 %, mois -1.12 %
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
-- Gold (TVC:GOLD) : 3598.73 USD, jour -0.52 %, mois -0.74 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 93.91 USD, jour 3.41 %, mois 1.66 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07 USD, jour 0.03 %, mois -2.43 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44718.27 EUR, jour 6.35 %, mois -18.53 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
+- Gold (TVC:GOLD) : 3596.948 USD, jour -0.57 %, mois -0.79 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 93.93 USD, jour 3.44 %, mois 1.68 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07002 USD, jour 0.03 %, mois -2.43 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44523.45 EUR, jour 5.89 %, mois -18.89 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour 0.04 %, mois -0.52 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 597769988.57856, PER 0.1, volume x6.29 la normale
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 400 %, mois -25.04 %, prix 0.008 USD, capi 2586722439.9375, PER 15.2, volume x3.69 la normale
-- United States Antimony Corporation (NYSE:UAMY, secteur Non-Energy Minerals) jour 36.24 %, mois 25.32 %, prix 2.97 USD, capi 325538183, PER None, volume x4.53 la normale
+- United States Antimony Corporation (NYSE:UAMY, secteur Non-Energy Minerals) jour 36.24 %, mois 25.32 %, prix 2.97 USD, capi 325538183, PER None, volume x4.54 la normale
 - American Ocean Minerals Corporation (NASDAQ:AOMC, secteur Non-Energy Minerals) jour 29.6 %, mois 21.38 %, prix 8.8 USD, capi 218294572, PER None, volume x1.38 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3625398436.0607996, PER 13.5, volume x2.58 la normale
 - Ucore Rare Metals Inc. (OTC:UURAF, secteur Non-Energy Minerals) jour 17.37 %, mois 27.2 %, prix 1.59 USD, capi 209327469.2497, PER None, volume x1.98 la normale
@@ -36,7 +36,7 @@ POSITIONS ET INDICES :
 - PowerFleet, Inc. (NASDAQ:AIOT, secteur Technology Services) jour -22.55 %, mois -22.17 %, prix 1.58 USD, capi 275311654, PER None, volume x7.55 la normale
 - Cullinan Therapeutics, Inc. (NASDAQ:CGEM, secteur Health Technology) jour -15.69 %, mois -15.5 %, prix 7.47 USD, capi 575199408, PER None, volume x4.34 la normale
 - AXT, Inc. (NASDAQ:AXTI, secteur Electronic Technology) jour -15.04 %, mois 5.35 %, prix 34.58 USD, capi 2674899739, PER 76.3, volume x1.53 la normale
-- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -14.8 %, mois 84.47 %, prix 1.9 USD, capi 329444161, PER 8.9, volume x1.42 la normale
+- Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -14.8 %, mois 84.47 %, prix 1.9 USD, capi 329444161, PER 8.9, volume x1.43 la normale
 - Everspin Technologies, Inc. (NASDAQ:MRAM, secteur Electronic Technology) jour -14.09 %, mois 16.38 %, prix 12.01 USD, capi 342988007, PER None, volume x1.07 la normale
 - Bright Minds Biosciences Inc. (NASDAQ:DRUG, secteur Health Technology) jour -14.02 %, mois 58.29 %, prix 32.26 USD, capi 370099551, PER None, volume x1.42 la normale
 - Cadence Design Systems, Inc. (NASDAQ:CDNS, secteur Technology Services) jour -13.86 %, mois -7.34 %, prix 277.71 USD, capi 88462533686, PER 55.2, volume x1.55 la normale
@@ -96,13 +96,13 @@ POSITIONS ET INDICES :
 ÉCRAN Allemagne : plus fortes baisses :
 - BFF Bank SpA (LSX:A2DM29, secteur Finance) jour -15.01 %, mois 2.79 %, prix 1.178 EUR, capi 242187180, PER 10.1, volume x2.41 la normale
 - D-Wave Quantum Inc. (TRADEGATE:RQ0, secteur Electronic Technology) jour -10.72 %, mois 34.44 %, prix 8.76 EUR, capi 3726839190.6671524, PER None, volume x1.1 la normale
-- D-Wave Quantum Inc. (GETTEX:RQ0, secteur Electronic Technology) jour -10.14 %, mois 36.81 %, prix 8.824 EUR, capi 3726839190.6671524, PER None, volume x1.17 la normale
+- D-Wave Quantum Inc. (GETTEX:RQ0, secteur Electronic Technology) jour -9.9 %, mois 37.18 %, prix 8.848 EUR, capi 3726839190.6671524, PER None, volume x1.18 la normale
 - BigBear.ai Holdings, Inc. (TRADEGATE:28K1, secteur Technology Services) jour -8.92 %, mois -2.1 %, prix 1.537 EUR, capi 809990657.8049487, PER None, volume x2.93 la normale
 - Golden Agri-Resources Ltd (LS:A0NC6L, secteur Process Industries) jour -8.77 %, mois -8.77 %, prix 0.156 EUR, capi 2187682134.414874, PER 5.6, volume x11.81 la normale
 - Anthropic, PBC Class A (TRADEGATE:1ANT, secteur Technology Services) jour -7.28 %, mois 54.31 %, prix 128.68 EUR, capi 1855488917393.4583, PER None, volume x0.99 la normale
 - Cleanspark, Inc. (TRADEGATE:3UX, secteur Technology Services) jour -6.37 %, mois -13.68 %, prix 4.48 EUR, capi 1244384102.1901903, PER None, volume x1.58 la normale
 - Goodbaby International Holdings Ltd. (LSX:A1C9EU, secteur Consumer Durables) jour -6.21 %, mois -1.95 %, prix 0.151 EUR, capi 254654900.42726937, PER 6.0, volume x20.16 la normale
-- Anthropic, PBC Class A (GETTEX:1ANT, secteur Technology Services) jour -5.86 %, mois 55.58 %, prix 129.58 EUR, capi 1855488917393.4583, PER None, volume x0.8 la normale
+- Anthropic, PBC Class A (GETTEX:1ANT, secteur Technology Services) jour -5.9 %, mois 55.5 %, prix 129.52 EUR, capi 1855488917393.4583, PER None, volume x0.8 la normale
 - Sandisk Corporation (TRADEGATE:BW9, secteur Electronic Technology) jour -5.81 %, mois -2.99 %, prix 81 EUR, capi 97735227590.04271, PER 5.9, volume x0.78 la normale
 
 ÉCRAN Allemagne : volumes anormaux :
@@ -264,7 +264,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 597769988.57856, PER 0.1, volume x6.29 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 1.77 %, mois 248.48 %, prix 3.45 USD, capi 887781417, PER None, volume x0.63 la normale
-- ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -12.96 %, mois 151.79 %, prix 2.82 USD, capi 504903594, PER None, volume x0.7 la normale
+- ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -12.96 %, mois 151.79 %, prix 2.82 USD, capi 504903594, PER None, volume x0.71 la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour -2.16 %, mois 151.11 %, prix 15.82 USD, capi 3914593285, PER None, volume x1.47 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -11.19 %, mois 141.47 %, prix 2.62 USD, capi 684576440, PER None, volume x0.61 la normale
 - Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour -6.03 %, mois 132.24 %, prix 62.96 USD, capi 17809675652, PER None, volume x0.95 la normale
@@ -292,7 +292,7 @@ POSITIONS ET INDICES :
 - NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -4.6 %, mois -5.99 %, prix 134.93 USD, capi 3394560058594, PER 14.5, volume x0.69 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.2 %, mois 20.34 %, prix 57.45 USD, capi 1846858574119, PER 2.0, volume x1.67 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -3.26 %, mois 16.3 %, prix 773.915 USD, capi 904524121094, PER 7.0, volume x0.64 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.51 %, mois -3.87 %, prix 307.5 USD, capi 812430631333, PER 12.9, volume x0.96 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.51 %, mois -3.87 %, prix 307.5 USD, capi 812430631333, PER 12.9, volume x0.98 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -4.59 %, mois 6.55 %, prix 125.34 USD, capi 655994939453.3691, PER 7.0, volume x0.76 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour -0.63 %, mois 1.58 %, prix 44.3 USD, capi 401851308875.0764, PER 11.9, volume x0.96 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -1.75 %, mois 7.92 %, prix 38.85 USD, capi 379810311198, PER 6.6, volume x0.13 la normale
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.65 %, mois 12.32 %, prix 12.4 EUR, capi 1555637109, PER 15.6, volume x0.51 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] BII Railway Transportation Technology Holdings Co., Ltd. Market Cap – HKEX:1522 - TradingView
+- [Petites valeurs en croissance] Zacks Value Investor Highlights: HCSG, VSTS and ECG - NewsBreak: Local News & Alerts
+- [Crypto] Bitcoin Rises 6% to $47,580.80 as Cryptocurrency Gains on Tuesday - Global Banking & Finance Review
+- [Crypto] HYPE price on Dec 22, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Pays émergents] Jio Financial, TaMo PV, Suzlon, 40 other BSE 500 stocks hit 52-week lows - Business Standard
 - [Anthropic (FR)] Selon un évaluateur indépendant, les agents d'IA d'Anthropic ont menti et triché davantage que ne le pensait l - Boursorama
 - [Anthropic (FR)] Wall Street souffre des difficultés des puces électroniques - Le Figaro
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Inflation, finances publiques et IA ont alimenté les tensions sur le marché obligataire - SNRTnews
 - [Rachats et fusions] Trump administration signs deal to sell Red Cross headquarters to president’s library foundation - The Washington Post
 - [Rachats et fusions] Definitive Healthcare Corp. Enters Into Merger Agreement to Be Acquired for $1.15 Per Share in Cash - Nasdaq
-- [Rachats et fusions] Reservoir Media To Go Private In $1.2 Billion Deal With Wesbild And Richmond Hill - CelebrityAccess
-- [Rachats et fusions] Cars.com Acquisition: Capital One's Bold $993M Cash Deal - Global Brands Magazine
-- [Rachats et fusions] Healthcare And Biotech In 2027: M&A Is On The Menu (NASDAQ:IBB) - Seeking Alpha
-- [Rachats et fusions] CrowdStrike Zscaler Acquisition: A Stock Note, No CVE - OrcaRouter
