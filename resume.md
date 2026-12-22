@@ -12,9 +12,9 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
 - Gold (TVC:GOLD) : 3598.93 USD, jour -0.51 %, mois -0.73 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 93.83 USD, jour 3.33 %, mois 1.57 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06975 USD, jour -0.02 %, mois -2.53 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45260.8 EUR, jour 7.64 %, mois -17.55 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 93.79 USD, jour 3.28 %, mois 1.53 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0699 USD, jour -0.01 %, mois -2.52 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45462.3 EUR, jour 8.12 %, mois -17.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -33,7 +33,7 @@ POSITIONS ET INDICES :
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour -26.73 %, mois 24.0 %, prix 8.06 USD, capi 822925499, PER None, volume xNone la normale
 - BioAge Labs, Inc. (NASDAQ:BIOA, secteur Health Technology) jour -26.6 %, mois 7.39 %, prix 4.94 USD, capi 309300757, PER None, volume x3.51 la normale
 - AlTi Global, Inc. Class A (NASDAQ:ALTI, secteur Finance) jour -23.68 %, mois 16 %, prix 1.74 USD, capi 355551015, PER None, volume x2.88 la normale
-- PowerFleet, Inc. (NASDAQ:AIOT, secteur Technology Services) jour -22.55 %, mois -22.17 %, prix 1.58 USD, capi 275311654, PER None, volume x7.56 la normale
+- PowerFleet, Inc. (NASDAQ:AIOT, secteur Technology Services) jour -22.55 %, mois -22.17 %, prix 1.58 USD, capi 275311654, PER None, volume x7.57 la normale
 - Cullinan Therapeutics, Inc. (NASDAQ:CGEM, secteur Health Technology) jour -15.69 %, mois -15.5 %, prix 7.47 USD, capi 575199408, PER None, volume x4.35 la normale
 - AXT, Inc. (NASDAQ:AXTI, secteur Electronic Technology) jour -15.04 %, mois 5.35 %, prix 34.58 USD, capi 2674899739, PER 76.3, volume x1.56 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -14.8 %, mois 84.47 %, prix 1.9 USD, capi 329444161, PER 8.9, volume x1.43 la normale
@@ -266,7 +266,7 @@ POSITIONS ET INDICES :
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour 1.77 %, mois 248.48 %, prix 3.45 USD, capi 887781417, PER None, volume x0.63 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -12.96 %, mois 151.79 %, prix 2.82 USD, capi 504903594, PER None, volume x0.71 la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour -2.16 %, mois 151.11 %, prix 15.82 USD, capi 3914593285, PER None, volume x1.47 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -11.19 %, mois 141.47 %, prix 2.62 USD, capi 684576440, PER None, volume x0.61 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -11.19 %, mois 141.47 %, prix 2.62 USD, capi 684576440, PER None, volume x0.62 la normale
 - Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour -6.03 %, mois 132.24 %, prix 62.96 USD, capi 17809675652, PER None, volume x0.96 la normale
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour 1.29 %, mois 121.79 %, prix 22.8 USD, capi 18002685933, PER None, volume x0.65 la normale
 - IQM Quantum Computers Oyj Sponsored ADR (NASDAQ:IQMX, secteur Electronic Technology) jour 5.91 %, mois 107.68 %, prix 14.33 USD, capi 3569138203, PER None, volume x0.47 la normale
@@ -289,7 +289,7 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour 0.05 %, mois 4.98 %, prix 286.02 USD, capi 3522914847534, PER 14.9, volume x0.52 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 0.02 %, mois 7.11 %, prix 43.4 USD, capi 3522914847534, PER 2.3, volume x0.31 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.02 %, mois 4.74 %, prix 42.73 USD, capi 3522914847534, PER 2.2, volume x0.36 la normale
-- NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -4.6 %, mois -5.99 %, prix 134.93 USD, capi 3394560058594, PER 14.5, volume x0.7 la normale
+- NVIDIA Corporation (NASDAQ:NVDA, secteur Electronic Technology) jour -4.6 %, mois -5.99 %, prix 134.93 USD, capi 3394560058594, PER 14.5, volume x0.71 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 1.2 %, mois 20.34 %, prix 57.45 USD, capi 1846858574119, PER 2.0, volume x1.67 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -3.26 %, mois 16.3 %, prix 773.915 USD, capi 904524121094, PER 7.0, volume x0.65 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.51 %, mois -3.87 %, prix 307.5 USD, capi 812430631333, PER 12.9, volume x1.0 la normale
@@ -310,6 +310,8 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.65 %, mois 12.32 %, prix 12.4 EUR, capi 1555637109, PER 15.6, volume x0.51 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Le CAC 40 et l'Europe rêvent d'un rallye de Noël - Zonebourse
+- [Intelligence artificielle] Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - Nasdaq
 - [Intelligence artificielle] China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips - Bloomberg.com
 - [Résultats d'entreprises] lululemon athletica (NASDAQ:LULU) Given Sell Rating at Truist Financial - MarketBeat
 - [Crypto] Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash - Forbes
@@ -458,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] SVAQ: SEC Form 425 filed by Silicon Valley Acquisition Corp. - Quantisnow
 - [Rachats et fusions] Sony Abandons Bid to Acquire Tamron After Months of Negotiations - Imaging Resource
 - [Défense, énergie, matières premières] AI Chip Control Bill Heads to Trump for Signature as Taiwan Stocks Plunge 853 Points, 39,000 Level Proves Fleeting - BigGo Finance
-- [Marchés mondiaux] US consumer confidence falls in December as midterm elections euphoria fizzles - Reuters
-- [Banques centrales et taux] Inflation, taux d'intérêt, Bourse : les quatre scénarios économiques de CORUM Butler pour 2027 - FranceTransactions.com
-
-Sources indisponibles ce passage : 2 (exemple : actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests)
