@@ -12,16 +12,16 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
 - Gold (TVC:GOLD) : 3625.22 USD, jour 0.73 %, mois 2.65 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 88.34 USD, jour -5.83 %, mois -4.19 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06735 USD, jour -0.02 %, mois -2.1 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44195.15 EUR, jour -1.43 %, mois -20.82 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 88.36 USD, jour -5.81 %, mois -4.16 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0673 USD, jour -0.03 %, mois -2.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44092.92 EUR, jour -1.66 %, mois -21.0 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 585493394.38933, PER 0.1, volume x6.29 la normale
 - PT Bumi Resources Tbk Class A (OTC:PBMRF, secteur Energy Minerals) jour 400 %, mois -25.04 %, prix 0.008 USD, capi 2586722439.9375, PER 15.2, volume x3.69 la normale
 - Dateline Resources Limited (OTC:DTREF, secteur Non-Energy Minerals) jour 23.28 %, mois 39.65 %, prix 0.0715 USD, capi 234824181.6418, PER None, volume x5.55 la normale
-- American Ocean Minerals Corporation (NASDAQ:AOMC, secteur Non-Energy Minerals) jour 22.84 %, mois 61.1 %, prix 10.81 USD, capi 282914917, PER None, volume x2.9 la normale
+- American Ocean Minerals Corporation (NASDAQ:AOMC, secteur Non-Energy Minerals) jour 22.84 %, mois 61.1 %, prix 10.81 USD, capi 282914917, PER None, volume x2.91 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3686979515.62563, PER 13.5, volume x2.58 la normale
 - Rare Element Resources Ltd. (OTC:REEMF, secteur Non-Energy Minerals) jour 20.64 %, mois 19.89 %, prix 0.9953 USD, capi 532428879.00000006, PER None, volume x8.18 la normale
 - MiMedx Group, Inc. (NASDAQ:MDXG, secteur Health Technology) jour 19.86 %, mois 12.9 %, prix 3.5 USD, capi 426102758, PER None, volume x2.41 la normale
@@ -265,7 +265,7 @@ POSITIONS ET INDICES :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 585493394.38933, PER 0.1, volume x6.29 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -2.61 %, mois 208.26 %, prix 3.36 USD, capi 903494347, PER None, volume x0.39 la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour -8.09 %, mois 129.34 %, prix 14.54 USD, capi 3829861737, PER None, volume x1.47 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -7.25 %, mois 125.0 %, prix 2.43 USD, capi 607996666, PER None, volume x0.61 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -7.25 %, mois 125.0 %, prix 2.43 USD, capi 607996666, PER None, volume x0.62 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -1.6 %, mois 120.24 %, prix 2.775 USD, capi 439453116, PER None, volume x0.58 la normale
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -0.31 %, mois 113.83 %, prix 22.73 USD, capi 18234616675, PER None, volume x0.57 la normale
 - Silicom Ltd. (NASDAQ:SILC, secteur Electronic Technology) jour 1.53 %, mois 101.24 %, prix 50.39 USD, capi 285253942, PER None, volume x0.45 la normale
@@ -310,6 +310,14 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Why Anthropic Stock Surged Today - AOL.com
+- [Intelligence artificielle] Is the Juice Worth the Squeeze With Export Controls? - Foreign Policy
+- [Intelligence artificielle] Trump undecided on AI chip export control bill passed by Congress - Santa Clarita Valley Signal
+- [Rachats et fusions] HOST: Host Digital amends S-3 registration after $7.5M loan and Merger - Quantisnow
+- [Rachats et fusions] Commerce.com to Be Acquired by Haveli-Backed Buyer for $4.15 Per Share - TradingView
+- [Rachats et fusions] Sixth Street completes Monument Re acquisition - Royal Gazette | Bermuda
+- [Résultats d'entreprises] AutoZone, Inc. (AZO) Latest Stock News & Headlines - Yahoo Finance
+- [Crypto] Bitcoin Rallied Over 40% Twice During the 2022 Bear Market for CRYPTO:BTCUSD by Have_Your_Signal - TradingView
 - [Rachats et fusions] Haveli Investments to acquire Commerce.com in $380M deal By Investing.com - Investing.com UK
 - [Rachats et fusions] Asian Energy absorbs Oilmax, picks up 55.53% of Anirit Ventures - Dealroom
 - [Anthropic] Why Anthropic Stock Surged Today - The Motley Fool
@@ -452,11 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Does KLA (KLAC) Have the Potential to Rally 49.88% as Wall Street Analysts Expect? - Zacks Investment Research
 - [Chine et Asie] Asia report: Shares mixed as US chip export curbs hammer technology stocks - London South East
 - [Intelligence artificielle] Explainer-After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - WTVB
-- [Intelligence artificielle] After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - Reuters
-- [Crypto] Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand - CNBC
-- [Crypto] Bitcoin’s Attention Vacuum - The Block
-- [Marchés mondiaux] S&P 500 (^GSPC) Charts, Data & News - Yahoo Finance - Yahoo! Finance Canada
-- [Petites valeurs en croissance] Project Approvals Might Change The Case For Ramelius Resources Stock - Simply Wall St
-- [Défense, énergie, matières premières] BWX Technologies vs. Rocket Lab: Which Defense Stock Is a Better Buy for 2027? - The Motley Fool
-- [Anthropic] Yorkville Ives reiterates Anthropic stock Outperform on product and funding progress - Investing.com UK
-- [Intelligence artificielle] Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ
