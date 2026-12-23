@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22593.5 HKD, jour 1.63 %, mois 1.92 %
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
-- Gold (TVC:GOLD) : 3624.58 USD, jour -0.02 %, mois -0.27 %
+- Gold (TVC:GOLD) : 3627.17 USD, jour 0.05 %, mois -0.2 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.25 USD, jour -5.93 %, mois -4.28 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06734 USD, jour -0.03 %, mois -2.1 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44062.89 EUR, jour -1.72 %, mois -21.05 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06747 USD, jour -0.01 %, mois -2.09 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44092 EUR, jour -1.66 %, mois -21.0 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC
+- [Rachats et fusions] Capital One Agrees to Acquire Cars.com for $993 Million in Major Automotive Industry Deal - NewsBreak: Local News & Alerts
+- [Rachats et fusions] MDA SPACE ANNOUNCES ADOPTION OF SHAREHOLDER RIGHTS PLAN - Investing News Network
+- [Crypto] Did Tesla Really Sell 75% of Its Bitcoin? - Yahoo Finance
 - [Anthropic] Why Anthropic Stock Surged Today - Nasdaq
 - [Marchés mondiaux] US Stock Market today: Wall Street indexes S&P 500, Dow Jones, Nasdaq to enjoy early 'Santa Claus rally' o - The Economic Times
 - [Bourse de Paris et Europe] Le CAC 40 reçu 5 sur 5 - Bourse Direct
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Rare Earth Stocks To Screen As China Export Limits Put Supply Chains In Focus - Simply Wall St
 - [Défense, énergie, matières premières] Want Nearly $5,000 a Year In Passive Income? Invest $100,000 In Each of These 3 Defense Giants - 24/7 Wall St.
 - [Crypto] Bitcoin’s rally has a buyer problem - Curzio Research
-- [Anthropic] Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027 - MarketWatch
-- [Anthropic (FR)] S&P 500 - Les actions à suivre mercredi : Anthropic, Nvidia, KB Home - Zonebourse Suisse
-- [Anthropic (FR)] PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel - Le Monde.fr
-- [Chine et Asie] NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada
