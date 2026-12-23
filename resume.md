@@ -12,9 +12,9 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
 - Gold (TVC:GOLD) : 3625.22 USD, jour 0.73 %, mois 2.65 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 88.36 USD, jour -5.81 %, mois -4.16 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06733 USD, jour -0.03 %, mois -2.1 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44229.13 EUR, jour -1.35 %, mois -20.75 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 88.34 USD, jour -5.83 %, mois -4.19 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06735 USD, jour -0.02 %, mois -2.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44195.15 EUR, jour -1.43 %, mois -20.82 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -26,7 +26,7 @@ POSITIONS ET INDICES :
 - Rare Element Resources Ltd. (OTC:REEMF, secteur Non-Energy Minerals) jour 20.64 %, mois 19.89 %, prix 0.9953 USD, capi 532428879.00000006, PER None, volume x8.18 la normale
 - MiMedx Group, Inc. (NASDAQ:MDXG, secteur Health Technology) jour 19.86 %, mois 12.9 %, prix 3.5 USD, capi 426102758, PER None, volume x2.41 la normale
 - Fermi Inc. (NASDAQ:FRMI, secteur Finance) jour 19.79 %, mois -6.28 %, prix 2.24 USD, capi 1209802918, PER None, volume x1.59 la normale
-- Aclara Resources, Inc. (OTC:ARAAF, secteur Non-Energy Minerals) jour 18.95 %, mois 29.08 %, prix 1.82 USD, capi 378623071.143, PER None, volume x6.16 la normale
+- Aclara Resources, Inc. (OTC:ARAAF, secteur Non-Energy Minerals) jour 18.95 %, mois 29.08 %, prix 1.82 USD, capi 378623071.143, PER None, volume x6.21 la normale
 - EVgo, Inc. Class A (NASDAQ:EVGO, secteur Retail Trade) jour 18.55 %, mois -3.29 %, prix 1.47 USD, capi 390514836, PER None, volume x1.33 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
@@ -45,13 +45,13 @@ POSITIONS ET INDICES :
 - NEC Corporation (OTC:NIPNF, secteur Technology Services) jour 0.49 %, mois 36.42 %, prix 35.755 USD, capi 48133329816.9521, PER 23.8, volume x910.31 la normale
 - Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9510587711.823597, PER 22.7, volume x885.43 la normale
 - Seatrium Limited (OTC:SMBMF, secteur Producer Manufacturing) jour 7.26 %, mois -8.4 %, prix 1.09 USD, capi 3512529739.3212, PER 8.8, volume x96.42 la normale
+- DRI Healthcare Trust (OTC:DHTRF, secteur Miscellaneous) jour 6.75 %, mois 8.62 %, prix 14.39 USD, capi 767387200.5036, PER 13.4, volume x73.46 la normale
+- Surge Energy Inc. (OTC:SGYEF, secteur Energy Minerals) jour -0.14 %, mois 2.79 %, prix 7 USD, capi 698546245.3686, PER 25.2, volume x67.2 la normale
+- Crombie Real Estate Investment Trust (OTC:CROMF, secteur Finance) jour -0.43 %, mois -0.17 %, prix 11.45 USD, capi 2230743933.4248, PER None, volume x60.6 la normale
+- Doman Building Materials Group Ltd (OTC:CWXZF, secteur Distribution Services) jour -0.7 %, mois 2.75 %, prix 6.8 USD, capi 595738536.4584, PER 9.9, volume x59.57 la normale
 - Iperionx Ltd. (OTC:TAOFF, secteur Non-Energy Minerals) jour -3.86 %, mois -25.06 %, prix 1.12 USD, capi 426223856.4754, PER None, volume x59.16 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279533750, PER None, volume x47.71 la normale
 - APT Satellite Holdings Limited (OTC:ASEJF, secteur Communications) jour -10.37 %, mois -10.37 %, prix 0.2078 USD, capi 200849250.94262, PER 11.3, volume x46.3 la normale
-- Freddie Mac Non-Cum Perp Variable Rate Pfd (OTC:FMCCS, secteur Finance) jour -3.12 %, mois 7.34 %, prix 7.75 USD, capi 2405220441, PER 759.8, volume x44.18 la normale
-- Pacific Basin Shipping Limited (OTC:PCFBF, secteur Transportation) jour 9.83 %, mois 9.83 %, prix 0.43 USD, capi 2323978821.34208, PER 16.1, volume x36.37 la normale
-- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 459903403.6172, PER None, volume x28.89 la normale
-- Electrolux AB Sponsored ADR Class B (OTC:ELUXY, secteur Consumer Durables) jour 3.07 %, mois -9.48 %, prix 5.44 USD, capi 2128266763.0579004, PER None, volume x27.14 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 6.49 %, mois -69.1 %, prix 2.46 EUR, capi 254935455, PER None, volume x1.13 la normale
@@ -310,6 +310,7 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Haveli Investments to acquire Commerce.com in $380M deal By Investing.com - Investing.com UK
 - [Rachats et fusions] Asian Energy absorbs Oilmax, picks up 55.53% of Anirit Ventures - Dealroom
 - [Anthropic] Why Anthropic Stock Surged Today - The Motley Fool
 - [Banques centrales et taux] La BCE est-elle en train de répéter son erreur de 2008 ? - La Chronique Agora
@@ -459,4 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] BWX Technologies vs. Rocket Lab: Which Defense Stock Is a Better Buy for 2027? - The Motley Fool
 - [Anthropic] Yorkville Ives reiterates Anthropic stock Outperform on product and funding progress - Investing.com UK
 - [Intelligence artificielle] Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ
-- [Anthropic (FR)] Les bourses en direct | L’Europe termine dans le vert, le Bel 20 prend plus de 1%, Wall Street sans entrain après l’inflation PCE - L'Echo
