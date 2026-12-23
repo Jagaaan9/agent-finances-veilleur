@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
 - Gold (TVC:GOLD) : 3625.22 USD, jour 0.73 %, mois 2.65 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.29 USD, jour -5.88 %, mois -4.24 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06712 USD, jour -0.05 %, mois -2.12 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44164.12 EUR, jour -1.5 %, mois -20.87 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06734 USD, jour -0.03 %, mois -2.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44205.22 EUR, jour -1.4 %, mois -20.8 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -37,7 +37,7 @@ POSITIONS ET INDICES :
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour -15.65 %, mois 49.3 %, prix 6.36 USD, capi 730507216, PER None, volume x0.34 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 342562196.1713, PER 4.0, volume x22.53 la normale
 - Templeton Emerging Markets Fund (NYSE:EMF, secteur Miscellaneous) jour -12.86 %, mois -9.8 %, prix 17.21 USD, capi 295221025, PER 1.8, volume x2.2 la normale
-- Trump Media & Technology Group Corp. (NASDAQ:DJT, secteur Commercial Services) jour -12.4 %, mois -47.91 %, prix 2.12 USD, capi 1420164283, PER None, volume x3.27 la normale
+- Trump Media & Technology Group Corp. (NASDAQ:DJT, secteur Commercial Services) jour -12.4 %, mois -47.91 %, prix 2.12 USD, capi 1420164283, PER None, volume x3.28 la normale
 - Hub Group, Inc. Class A (NASDAQ:HUBG, secteur Transportation) jour -11.59 %, mois -22.99 %, prix 18.16 USD, capi 1256093124, PER None, volume x5.18 la normale
 - Agenus Inc. (NASDAQ:AGEN, secteur Health Technology) jour -10.94 %, mois -5.4 %, prix 5.78 USD, capi 293649861, PER 8.0, volume x1.86 la normale
 
@@ -118,7 +118,7 @@ POSITIONS ET INDICES :
 - Imperial Brands PLC (XETR:ITB, secteur Consumer Non-Durables) jour 6.39 %, mois 32.54 %, prix 43.62 EUR, capi 30553342273.242054, PER 15.4, volume x4.47 la normale
 
 ÉCRAN Hong Kong / Chine : plus fortes hausses :
-- Qunabox Group Limited (HKEX:917, secteur Commercial Services) jour 62.3 %, mois 47.62 %, prix 6.2 HKD, capi 1046999520.0000001, PER 5.0, volume x41.11 la normale
+- Qunabox Group Limited (HKEX:917, secteur Technology Services) jour 62.3 %, mois 47.62 %, prix 6.2 HKD, capi 1046999520.0000001, PER 5.0, volume x41.11 la normale
 - Shenzhen Creality 3D Technology Co., Ltd. Class H (HKEX:3388, secteur Producer Manufacturing) jour 31.25 %, mois 29.61 %, prix 9.87 HKD, capi 3593463248, PER None, volume x8.24 la normale
 - CF PharmTech, Inc. Class H (HKEX:2652, secteur Health Technology) jour 27.56 %, mois -7.89 %, prix 3.795 HKD, capi 1290335058, PER None, volume x53.43 la normale
 - SSI New Material (Zhenjiang) Co., Ltd. Class H (HKEX:3707, secteur Electronic Technology) jour 22.0 %, mois 0.63 %, prix 5.6 HKD, capi 1837960021, PER None, volume x1.07 la normale
@@ -147,7 +147,7 @@ POSITIONS ET INDICES :
 - MicroTech Medical (Hangzhou) Co., Ltd. Class H (HKEX:2235, secteur Electronic Technology) jour 0.83 %, mois 2.62 %, prix 6.67 HKD, capi 4439762820, PER 29.5, volume x117.32 la normale
 - Canggang Railway Limited (HKEX:2169, secteur Transportation) jour -3.26 %, mois -11.88 %, prix 0.445 HKD, capi 1840000033, PER 24.5, volume x87.02 la normale
 - CF PharmTech, Inc. Class H (HKEX:2652, secteur Health Technology) jour 27.56 %, mois -7.89 %, prix 3.795 HKD, capi 1290335058, PER None, volume x53.43 la normale
-- Qunabox Group Limited (HKEX:917, secteur Commercial Services) jour 62.3 %, mois 47.62 %, prix 6.2 HKD, capi 1046999520.0000001, PER 5.0, volume x41.11 la normale
+- Qunabox Group Limited (HKEX:917, secteur Technology Services) jour 62.3 %, mois 47.62 %, prix 6.2 HKD, capi 1046999520.0000001, PER 5.0, volume x41.11 la normale
 - Zhongzheng International Company Limited (HKEX:943, secteur Distribution Services) jour 6.18 %, mois 8.62 %, prix 0.189 HKD, capi 383271854, PER None, volume x20.03 la normale
 - Persistence Gold Group Ltd (HKEX:2489, secteur Non-Energy Minerals) jour -6.38 %, mois 10.0 %, prix 0.66 HKD, capi 1691999960, PER 8.9, volume x17.1 la normale
 - Miricor Enterprises Holdings Ltd (HKEX:1827, secteur Health Services) jour 11.11 %, mois 12.5 %, prix 0.9 HKD, capi 359999990, PER 24.6, volume x15.78 la normale
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Why Anthropic Stock Surged Today - The Motley Fool
+- [Banques centrales et taux] La BCE est-elle en train de répéter son erreur de 2008 ? - La Chronique Agora
+- [Banques centrales et taux] PCE Inflation Comes In Hotter Than Expected For November — Economist Warns Fed Could ‘Slow The Economy Unnecessarily’ - TradingView
+- [Petites valeurs en croissance] Credo Technology Group Holding (CRDO) Stock Looks Reasonable Against Future Cash Flow - Simply Wall St
+- [Petites valeurs en croissance] Corteva (CTVA) Stock May Be Undervalued Based On Its Earnings - Simply Wall St
 - [Anthropic] Cathie Wood's ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck's Matthew Sigel Ties It to a $5.2 Billion Data Center Lease - 24/7 Wall St.
 - [Intelligence artificielle] Trump signals growing willingness to veto AI chip export controls to China - Los Angeles Times
 - [Rachats et fusions] Drugs Made in America Acquisition Confirms PAGC Standalone Deal at $1.71B Valuation - TradingView
@@ -455,8 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down - WSJ
 - [Anthropic (FR)] Les bourses en direct | L’Europe termine dans le vert, le Bel 20 prend plus de 1%, Wall Street sans entrain après l’inflation PCE - L'Echo
 - [Anthropic (FR)] La note d’Anthropic réitérée par StoneX grâce à ses avancées en IA - Investing.com France
-- [Marchés mondiaux] What Is a Santa Claus Rally in the Stock Market? - Schaeffer's Investment Research
-- [Bourse de Paris et Europe] Le CAC 40 reçu 5 sur 5 - Zonebourse
-- [Intelligence artificielle] SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access - Forbes
-- [Crypto] Coinbase Warns Fed Rate Hikes, Quantum Fears Could Weigh on Crypto in 2027 - Yahoo Finance
-- [Anthropic] Anthropic stock erases prior day’s losses, adds about $90B within an hour of open - Crypto Briefing

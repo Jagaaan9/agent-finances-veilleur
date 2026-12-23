@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-23T22:10:41.940198+00:00",
+ "mis_a_jour": "2026-12-23T22:17:44.112544+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -8,7 +8,7 @@
    "devise": "USD",
    "jour_pct": 10.92,
    "mois_pct": 63.29,
-   "volume": 151371721,
+   "volume": 151449293,
    "volume_relatif": 0.81,
    "capitalisation": 1842591720420,
    "per": null,
@@ -52,7 +52,7 @@
    "devise": "",
    "jour_pct": 1.14,
    "mois_pct": 3.13,
-   "volume": 6539447827,
+   "volume": 6559120682,
    "volume_relatif": 0.75,
    "capitalisation": null,
    "per": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06712,
+   "prix": 1.06734,
    "devise": "USD",
-   "jour_pct": -0.05,
-   "mois_pct": -2.12,
-   "volume": 78,
+   "jour_pct": -0.03,
+   "mois_pct": -2.1,
+   "volume": 188,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 44164.12,
+   "prix": 44205.22,
    "devise": "EUR",
-   "jour_pct": -1.5,
-   "mois_pct": -20.87,
-   "volume": 94.27783831,
+   "jour_pct": -1.4,
+   "mois_pct": -20.8,
+   "volume": 94.61613722,
    "volume_relatif": 0.44,
    "capitalisation": null,
    "per": null,
@@ -307,7 +307,7 @@
     "devise": "USD",
     "jour_pct": 19.86,
     "mois_pct": 12.9,
-    "volume": 4914544,
+    "volume": 4914574,
     "volume_relatif": 2.41,
     "capitalisation": 426102758,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 19.79,
     "mois_pct": -6.28,
-    "volume": 37183709,
+    "volume": 37187757,
     "volume_relatif": 1.59,
     "capitalisation": 1209802918,
     "per": null,
@@ -349,7 +349,7 @@
     "devise": "USD",
     "jour_pct": 18.55,
     "mois_pct": -3.29,
-    "volume": 5320459,
+    "volume": 5322460,
     "volume_relatif": 1.33,
     "capitalisation": 390514836,
     "per": null,
@@ -407,7 +407,7 @@
     "devise": "USD",
     "jour_pct": -15.97,
     "mois_pct": 12.68,
-    "volume": 435831,
+    "volume": 435844,
     "volume_relatif": 0.71,
     "capitalisation": 1366611374,
     "per": null,
@@ -463,8 +463,8 @@
     "devise": "USD",
     "jour_pct": -12.4,
     "mois_pct": -47.91,
-    "volume": 36073828,
-    "volume_relatif": 3.27,
+    "volume": 36096737,
+    "volume_relatif": 3.28,
     "capitalisation": 1420164283,
     "per": null,
     "bourse": "NASDAQ",
@@ -1394,7 +1394,7 @@
     "capitalisation": 1046999520.0000001,
     "per": 5.0,
     "bourse": "HKEX",
-    "secteur": "Commercial Services"
+    "secteur": "Technology Services"
    },
    {
     "symbole": "HKEX:3388",
@@ -1748,7 +1748,7 @@
     "capitalisation": 1046999520.0000001,
     "per": 5.0,
     "bourse": "HKEX",
-    "secteur": "Commercial Services"
+    "secteur": "Technology Services"
    },
    {
     "symbole": "HKEX:943",
@@ -3121,7 +3121,7 @@
     "devise": "USD",
     "jour_pct": -8.09,
     "mois_pct": 129.34,
-    "volume": 9805394,
+    "volume": 9808652,
     "volume_relatif": 1.47,
     "capitalisation": 3829861737,
     "per": null,
@@ -3135,7 +3135,7 @@
     "devise": "USD",
     "jour_pct": -7.25,
     "mois_pct": 125.0,
-    "volume": 36374362,
+    "volume": 36385342,
     "volume_relatif": 0.61,
     "capitalisation": 607996666,
     "per": null,
@@ -3177,7 +3177,7 @@
     "devise": "USD",
     "jour_pct": 1.53,
     "mois_pct": 101.24,
-    "volume": 200058,
+    "volume": 200059,
     "volume_relatif": 0.45,
     "capitalisation": 285253942,
     "per": null,
@@ -3191,7 +3191,7 @@
     "devise": "USD",
     "jour_pct": -0.59,
     "mois_pct": 100.67,
-    "volume": 1860206,
+    "volume": 1860245,
     "volume_relatif": 0.52,
     "capitalisation": 16735778548.999998,
     "per": null,
@@ -3205,7 +3205,7 @@
     "devise": "USD",
     "jour_pct": -4.95,
     "mois_pct": 97.11,
-    "volume": 914113,
+    "volume": 914119,
     "volume_relatif": 0.4,
     "capitalisation": 3780173776,
     "per": null,
@@ -3377,7 +3377,7 @@
     "devise": "USD",
     "jour_pct": -0.18,
     "mois_pct": 1.07,
-    "volume": 10657392,
+    "volume": 10660747,
     "volume_relatif": 0.42,
     "capitalisation": 3522136889191,
     "per": 14.9,
@@ -3405,7 +3405,7 @@
     "devise": "USD",
     "jour_pct": -0.02,
     "mois_pct": 2.25,
-    "volume": 292641,
+    "volume": 292643,
     "volume_relatif": 0.11,
     "capitalisation": 3522136889191,
     "per": 2.2,
@@ -3433,7 +3433,7 @@
     "devise": "USD",
     "jour_pct": -0.37,
     "mois_pct": 11.63,
-    "volume": 23245768,
+    "volume": 23261189,
     "volume_relatif": 0.52,
     "capitalisation": 875030956627,
     "per": 7.0,
@@ -3447,7 +3447,7 @@
     "devise": "USD",
     "jour_pct": 0.48,
     "mois_pct": -3.2,
-    "volume": 6699491,
+    "volume": 6699558,
     "volume_relatif": 0.62,
     "capitalisation": 816599957886,
     "per": 13.0,
@@ -3461,7 +3461,7 @@
     "devise": "USD",
     "jour_pct": 1.72,
     "mois_pct": 0.3,
-    "volume": 8572505,
+    "volume": 8582441,
     "volume_relatif": 0.5,
     "capitalisation": 620134110298.828,
     "per": 7.1,
@@ -3655,6 +3655,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Why Anthropic Stock Surged Today - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQjJLTE9URHVHLWJ6M0FRbEFCcThsNFRiWF9DODY5a013QUEzN2E3RVpkdHpSSlFhTEZxUEpvMHh4ZURyMzlMTWFHOEJPcTd3Q3F0UFNRbHZwSS1LV3lSNWtDR2xWMDhZT3ZxX1dIZmdSRHhZb2FuZndPWEtMRTlSSA?oc=5",
+   "date": "Wed, 23 Dec 2026 22:12:01 GMT",
+   "vu_le": "2026-12-23T22:17:44.112544+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE est-elle en train de répéter son erreur de 2008 ? - La Chronique Agora",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zN1RBcWZobnN0TUxYV2tCLUgtZHNkdnJ5SWduQjRZN3ZMRS04ZkhaWTFBbEtpd1c5QmRSMmJiV3EwNnRLOWtnQWRnbjVXWlVSSlE0X0twOTRKdWxRbDNBTjI3eGJJU1VyMGFyOEhR?oc=5",
+   "date": "Wed, 23 Dec 2026 11:16:17 GMT",
+   "vu_le": "2026-12-23T22:17:44.112544+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "PCE Inflation Comes In Hotter Than Expected For November — Economist Warns Fed Could ‘Slow The Economy Unnecessarily’ - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbzJkQkJHdHpVVWQ3ZUhEZVFjdWVKZDgzWGFsNWd6Q2NpcXpXUk91UTR6OHhGcy1oQURPbHBpOENjcFItTHNiUFVVY2tWVTY0TzBtMTNzYzZQaU8yTk90QnhNc0U4X1d4ang4YzM5Rm1kZDF6ek11czRFcFVzbnpzRUZISDFOV0tWZGQycDFnX29qV2ZiWlhfcTBKek5vMzUtUnM2dzM2dXV6RllROUZXQkZWTjB2WS1Qby1sRWxjU09LOUR0X0RES0todXh2X3dhcFFmaTFSOVFmb25UNVUwVVZJaTVCMUttejFPZWU3bUViY0tyTlVja05IYkRwRzVKNEZr?oc=5",
+   "date": "Wed, 23 Dec 2026 14:33:30 GMT",
+   "vu_le": "2026-12-23T22:17:44.112544+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Credo Technology Group Holding (CRDO) Stock Looks Reasonable Against Future Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNX29wWGxHd3Rfc3FaU3J0eGIxZ2hmOW5BU2ZKMUtZYzlqb05tOEFrNXVaU1Y0TndCZFJNZERiM3c5LUNaUWVtMWVHSHpsenhjNmNlTHF4YllMSTh1ZEdNdjV1Y0NJS2szeTBCdEJsZEFTbVBjTkM0MjM1anpYZURnclY2eGRiLTg0UHg3VnRsMEVUSDVKcWRqOUZtdDhVdW5VQy1ZazNLLWE3aTJoV2diR2ZlSGpDaTNvWGVldU1HRXB0LXJ1LUlrajlKMy1iN0ZoX2lNeEUtNi0yQzZpV3F6MEd5WHJ4WmRNVmg40gHwAUFVX3lxTE9wa3JmazdQcXFZcmpkUnF2Wmo5SVppRXFhTm9Jb0xMdFlhY213OFg5N2VCdkFwWElBUkhDazZ3aEhHQnZ2dW9tajRnODhydDVFUHQ0LU5ZWnNPLVgyRzdKZi14MzhISkVXY2dRcDcyYmpZN0dsTEpEdGRtMDZXNldTMGhxS3lxVzlNNTBSVWMtcExkVTE5Q09DanFFNUE1bExGX0FXZzJOLXhsSDQtSEw4eDRVVkZUZEFGNjA1S3NhNWVXVWxyT2ZWemtBNGhmbHMtc29ZelR5U0Y1Yi1vYkFNYW9uRFBNWm1sb1FKcTVZZA?oc=5",
+   "date": "Wed, 23 Dec 2026 22:10:38 GMT",
+   "vu_le": "2026-12-23T22:17:44.112544+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Corteva (CTVA) Stock May Be Undervalued Based On Its Earnings - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUjdYTTZTZ0hRakYxWmFEWTRKUjFweVBFR09weG01Qnl0TWZsR1liYjdTOU9VdFNEOTZVNUEzN0dOWHdqTHhZWFZPamp6Q2NiOG1ZS0FsbzZWY3RxdDVSN0hWYmpiZ1FDUVhQa1NhR0FyRGpTdWo3cGJHeG9kQ2htbkphWXp5a3RvTklMYXNjUkpDTXBUTzZSS0lGSmtjRUZoUGh0c1Y3Q0RaTlh4S1hrd2pxakVyVDJGMnpfbFFCRjAwZ9IBxwFBVV95cUxNQVdqa3Q3N195WmNDaE5qci0wSGRVVkdoNzhoUWd2VE1ZenprRGJkLWhsZ0dJYlF3d3ZhMDNUU0JqZXNCTUs0b2xsOVotbldXVE9Ea2xCYzlPWkJFOHRUUlVweERVUE5ZeUdXOE5fZE1BNXpwdTFncVlOaTJTd3BBMjZINENwX2k2MTBQZEFqdk9jemJCSlpjU0JCeVNWTzFoc1VabXRyUm94WGxTenl4M2JXd3B1T3VaeHBhYUJrMnpxX20zYS1j?oc=5",
+   "date": "Wed, 23 Dec 2026 22:09:42 GMT",
+   "vu_le": "2026-12-23T22:17:44.112544+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Cathie Wood's ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck's Matthew Sigel Ties It to a $5.2 Billion Data Center Lease - 24/7 Wall St.",
@@ -6419,41 +6454,6 @@
    "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFdEUVBDT0VEanFXWE9BNTEzSXREU1RNLWlaa255V21XOTJkSFFUcHg4dzlwRWlvZW8wZFZJVmRpaUlnZlZpQVg4Z0lGa3N2RXAtWm55VkJHZXRyWkdHMzV2MF9aZ1F5VFNkZmFnaV96cmRUVE16RzJDNlV2S3YwZWxrNEZtbk5GTUpTM2xKc1VycEVjR09pa2lGZw?oc=5",
    "date": "Wed, 23 Dec 2026 11:05:00 GMT",
    "vu_le": "2026-12-23T11:50:39.166544+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI chip curbs await Trump’s call as China reportedly weighs retaliation - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjJPLU51d3JfTFRWa1J3STRhNFVDelFwdENJcXBSbjljVHAzRXRXV2F2UEFoR2NmU1ZIeVd5bkNFWEVpcUw4blZFdTA4TWlWVGthQkJNMm81RlAySjNKdmhTVUE0enVPZ0tmRHR4cm1jT1lRbmN4ck0tMmNGMnlGdGxXT1U3eDQ?oc=5",
-   "date": "Wed, 23 Dec 2026 11:12:49 GMT",
-   "vu_le": "2026-12-23T11:50:39.166544+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "INFQ Drops 10% On Announcing First Acquisition Since Trading Debut - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUU1OeGlwRkg5dlhyakdySXdXemVDUlZGVVNzVXVIVzhIRTRzOFNpWHQweFBnV0ROT2FJNVdNRE1ycmRIYnlrdXNPdW5Pd1ByTjV4anZwNGNVQTBUYmkyX29vcGNybzJKbXpIenpLMFR0dldDdjZOVjJka1U0ZDRWN0VPeXkzOWxCN2d5S0hLTEtpWi1SbjlxX0tZc2xsTnlqNEVPNFdIS2QyN2NlcXdVcVdsMWpOLXFhTFRWTlpRbVlSSG1L?oc=5",
-   "date": "Tue, 22 Dec 2026 21:52:12 GMT",
-   "vu_le": "2026-12-23T11:50:39.166544+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Emkay sees 15% upside in Nifty by December 2027, sets target at 29,500 - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNX0VQa0tZazg2UEltdGkzbWlpMmJzTDItTjE2ejVLdE9IX2R2UTZMbF92MjJKaVItV1Via2JqTFA0M0RpUFlrNUt6SlFiYksxdTh0M051bjBUS0Zlc3NpVUNzY2otRlBpZVRCdEJEdEdXZkdrWGtnemt3VkdZZlI0MjhKNl9MZG5IWTZnYk1pcXByZjBOQVZmQ1pfaFpXN2d4YnlEZG5LVXhJam5WLUJxSnRDM1M0QjJiSTJXVDBfaF9TMHM0Qzh0YzRsN2pJaDl10gHWAUFVX3lxTE9sU2JnemlxYVZPaDZFMEFCTjZJcnlIaXlzeFgydEQtc1VqZmt4N2JQWDJOc0dHeXpEZHJKZEpzVzJBTXUwLTNIRjBwdGJZWGZxSW5sU25PSExiUkNGTVk1elhLYWdrVm5LYXhDN1BZaXhnWE9BNTREelo0VFc3Y3B5RGQ2Y25vamtHRnUxMDZ4aGE2UzUtenduanJ2d29DclN3SUlfdDZlYVUwU3BORjlGVWlTZHNnbFFPRmVhWVBXNzhVNFJELWgtRnQ5Z3gyNzRLNXhaMXc?oc=5",
-   "date": "Wed, 23 Dec 2026 07:23:19 GMT",
-   "vu_le": "2026-12-23T11:50:39.166544+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Religare's 10 stock picks for 2027: M&M, HAL, PNB among stocks with up to 31% upside. Right time to invest? - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVS1uVWRxY1NDY3Z2S1c2Z25YWE1tcTIxVUxFREoxZ1plQ2M4N255ckwxcmpEc1NqNWg1dDlZanJSTU84Z0VienpISnY4ak9XV3k5NHVHaXVRYVVfU0tkRmEySEFDcU94VEhSZVY5ZWhscmtRTjAwT1RiNW9TYzlwcEN3ZHp0dkhSZWIzVGowOW1rN2tUbTFWUXRYYVBmVFBzeUV0Mk5Mbld4eXpHOTR6cW5xc1V3OEZIblpXdmpmWGdaZG9fS1MydG1Tb242NUV0bGQ3SlN6TmpEVjVMNWV1SkJmdGJLWGxUUHBMTjNVV3pqWGVYU0VHYnZRS3ZDaWvSAYQCQVVfeXFMTkpjRHcwOFZwSUdtSmd5b0pQMS1iNWtBeGpMRjkza1pUODNmRDBMSHNvSldxV0JWYUdMelF3U0hUSXNpbWNZZVZOckR6YjZsMFg5REZBS19BdUpaZ3p6WTBIYTJUSFctamlZdU8walBZMHFUdTB4MXMwODEtdnZrSTQ4czl5VkNaRV81M2JudjVEd3lmbURTb2VLLV91QktSSVA1WlQwZEJ0a0MycGFNWDdqTU9icVFQTlE0UDJLbVZIOThlWGRfbVpkRFBFME03QUdhR2k4bzQ0eUQ2N3Y0WW50WjZBcURoaW9mUjlDV09SdUdzd1d2OE5xMmxaNl9rM1BIQlc?oc=5",
-   "date": "Tue, 22 Dec 2026 14:54:14 GMT",
-   "vu_le": "2026-12-23T11:50:39.166544+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Jefferies salue le lancement d'Opus 5.6 et de Sonnet 5.6 par Anthropic - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNdTVrSkt6ZlJtT3JCYU1oaHJzT2RGaUVRT082VlJnOWZhUmN5MFlHb3I1TlJ3VElYZ1ZwVW9jOHFIQmdXdzFrSU12cTZHMzEtaTByNmlqVUlLVVJQRU44OWtYM3A1LUhuaUtobjV0OVpmclQ1eWYwN3pCZDZlNldvZ1RnbG5wX1MzUjdPcGthRnV5RzdTZFZyNTZVd2FSbTVaUTlraGtscEg3TE9aa3hEVzdvWkNBVnpkb215bzFBUXVEeGRGMDdMcDRkV19YeEg0WE9yVTd2Nld3eVZGNFhBMk5ITF9GQmR0QWtEN3hJXzhEbWVGMVZHdkM3bkhvNVNMbEVteXZQVkw2aUc5d1Vram93?oc=5",
-   "date": "Wed, 23 Dec 2026 08:41:00 GMT",
-   "vu_le": "2026-12-23T11:40:39.142389+00:00"
   }
  ],
  "erreurs": []
