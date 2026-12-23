@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 152.91 USD, jour 10.92 %, mois 63.29 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22593.5 HKD, jour 1.63 %, mois 1.92 %
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
-- Gold (TVC:GOLD) : 3625.22 USD, jour 0.73 %, mois 2.65 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 88.36 USD, jour -5.81 %, mois -4.16 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06744 USD, jour -0.02 %, mois -2.09 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43978.92 EUR, jour -1.91 %, mois -21.2 %
+- Gold (TVC:GOLD) : 3623.51 USD, jour -0.05 %, mois -0.3 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 88.25 USD, jour -5.93 %, mois -4.28 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06759 USD, jour -0.0 %, mois -2.07 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44000.8 EUR, jour -1.86 %, mois -21.16 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -37,7 +37,7 @@ POSITIONS ET INDICES :
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour -15.65 %, mois 49.3 %, prix 6.36 USD, capi 730507216, PER None, volume x0.34 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 342562196.1713, PER 4.0, volume x22.53 la normale
 - Templeton Emerging Markets Fund (NYSE:EMF, secteur Miscellaneous) jour -12.86 %, mois -9.8 %, prix 17.21 USD, capi 295221025, PER 1.8, volume x2.2 la normale
-- Trump Media & Technology Group Corp. (NASDAQ:DJT, secteur Commercial Services) jour -12.4 %, mois -47.91 %, prix 2.12 USD, capi 1420164283, PER None, volume x3.29 la normale
+- Trump Media & Technology Group Corp. (NASDAQ:DJT, secteur Commercial Services) jour -12.4 %, mois -47.91 %, prix 2.12 USD, capi 1420164283, PER None, volume x3.3 la normale
 - Hub Group, Inc. Class A (NASDAQ:HUBG, secteur Transportation) jour -11.59 %, mois -22.99 %, prix 18.16 USD, capi 1256093124, PER None, volume x5.18 la normale
 - Agenus Inc. (NASDAQ:AGEN, secteur Health Technology) jour -10.94 %, mois -5.4 %, prix 5.78 USD, capi 293649861, PER 8.0, volume x1.86 la normale
 
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Mission impossible, petits papiers et grand sommet : 2026 en images - Partie 2 - Zonebourse Suisse
+- [Bourse de Paris et Europe] Le CAC 40 reçu 5 sur 5 - Zonebourse Suisse
+- [Chine et Asie] Threat of renewed US-China chip war hits stocks - Bangladesh Sangbad Sangstha (BSS)
+- [Intelligence artificielle] SK Hynix says it will invest $10 billion in AI, semiconductors - Yahoo Finance
+- [Intelligence artificielle] The AI Chip Winner Hiding in Plain Sight Isn't AMD or NVIDIA - Nasdaq
 - [Anthropic] Why Anthropic Stock Surged Today - Yahoo Finance
 - [Bourse de Paris et Europe] L'Europe finit en nette hausse, semaine raccourcie pour Noël - Boursorama
 - [Résultats d'entreprises] Which of the Top 4 Earnings Reports Delivered the Best Quality of Results: Paychex (NASDAQ:PAYX), KB Home (NYSE:KBH), SRx Global (NYSEAMERICAN:SRXH) or Freight Technologies (NASDAQ:FRGT)? - kalkine.com
@@ -455,8 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Wall St seesaws as megacaps decline but defensive stocks gain; rate-hike bets intact - WTVB
 - [Banques centrales et taux] Le dollar avance à pas menus avant l'inflation américaine - Ici Beyrouth
 - [Chine et Asie] Italy Seeks Unpaid VAT From Spotify Technology S.A. Ordinary Shares (SPOT.US), TikTok and Google - AASTOCKS.com
-- [Chine et Asie] Global stocks stumble as sweeping US chip curbs revive AI doubts - Business Day
-- [Intelligence artificielle] Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027? - 24/7 Wall St.
-- [Intelligence artificielle] Trump hesitates to sign AI chip export bill: 'We'll see.' - Mashable
-- [Pays émergents] Coca-Cola Stock Prediction: A New All-Time High Is Within Reach - 24/7 Wall St.
-- [Crypto] SOL price on Dec 23, 2026 at 2pm EST Crypto Prediction Market - Robinhood
