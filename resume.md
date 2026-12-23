@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22593.5 HKD, jour 1.63 %, mois 1.92 %
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
-- Gold (TVC:GOLD) : 3622.999 USD, jour 0.67 %, mois 2.58 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 88.27 USD, jour -5.91 %, mois -4.26 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06765 USD, jour -0.22 %, mois -2.72 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43917.99 EUR, jour -2.05 %, mois -21.31 %
+- Gold (TVC:GOLD) : 3623.03 USD, jour 0.67 %, mois 2.58 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 88.32 USD, jour -5.85 %, mois -4.21 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06757 USD, jour -0.23 %, mois -2.73 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43901.84 EUR, jour -2.05 %, mois -21.34 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -0.08 %, mois 1.37 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -48,7 +48,7 @@ POSITIONS ET INDICES :
 - Iperionx Ltd. (OTC:TAOFF, secteur Non-Energy Minerals) jour -3.86 %, mois -25.06 %, prix 1.12 USD, capi 426223856.4754, PER None, volume x59.16 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279533750, PER None, volume x47.71 la normale
 - APT Satellite Holdings Limited (OTC:ASEJF, secteur Communications) jour -10.37 %, mois -10.37 %, prix 0.2078 USD, capi 200849250.94262, PER 11.3, volume x46.3 la normale
-- Freddie Mac Non-Cum Perp Variable Rate Pfd (OTC:FMCCS, secteur Finance) jour -3.12 %, mois 7.34 %, prix 7.75 USD, capi 2405220441, PER 759.8, volume x44.18 la normale
+- Freddie Mac Non-Cum Perp Variable Rate Pfd (OTC:FMCCS, secteur Finance) jour -3.12 %, mois 7.34 %, prix 7.75 USD, capi 2405220441, PER 759.8, volume x43.4 la normale
 - Pacific Basin Shipping Limited (OTC:PCFBF, secteur Transportation) jour 9.83 %, mois 9.83 %, prix 0.43 USD, capi 2323978821.34208, PER 16.1, volume x36.37 la normale
 - Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 459903403.6172, PER None, volume x28.89 la normale
 - Electrolux AB Sponsored ADR Class B (OTC:ELUXY, secteur Consumer Durables) jour 3.07 %, mois -9.48 %, prix 5.44 USD, capi 2128266763.0579004, PER None, volume x27.14 la normale
@@ -87,8 +87,8 @@ POSITIONS ET INDICES :
 - Almonty Industries Inc. (SWB:ALI1, secteur Non-Energy Minerals) jour 11.5 %, mois 42.97 %, prix 8.704 EUR, capi 2224529229.848737, PER 36.2, volume x3.58 la normale
 - Vulcan Energy Resources Ltd. (TRADEGATE:VUL, secteur Non-Energy Minerals) jour 11.45 %, mois 61.62 %, prix 0.939 EUR, capi 401372638.9950452, PER None, volume x4.14 la normale
 - Vulcan Energy Resources Ltd. (SWB:VUL, secteur Non-Energy Minerals) jour 11.36 %, mois 55.43 %, prix 0.931 EUR, capi 401372638.9950452, PER None, volume x3.25 la normale
+- Anthropic, PBC Class A (GETTEX:1ANT, secteur Technology Services) jour 11.35 %, mois 73.5 %, prix 144.56 EUR, capi 1722595703700.2412, PER None, volume x1.34 la normale
 - Anthropic, PBC Class A (TRADEGATE:1ANT, secteur Technology Services) jour 11.33 %, mois 72.08 %, prix 143.26 EUR, capi 1722595703700.2412, PER None, volume x1.2 la normale
-- Anthropic, PBC Class A (GETTEX:1ANT, secteur Technology Services) jour 11.31 %, mois 73.43 %, prix 144.5 EUR, capi 1722595703700.2412, PER None, volume x1.34 la normale
 - Vulcan Energy Resources Ltd. (XETR:VUL, secteur Non-Energy Minerals) jour 10.77 %, mois 55.21 %, prix 0.9305 EUR, capi 401372638.9950452, PER None, volume x1.26 la normale
 - Vulcan Energy Resources Ltd. (GETTEX:VUL, secteur Non-Energy Minerals) jour 10.71 %, mois 54.9 %, prix 0.941 EUR, capi 401372638.9950452, PER None, volume x4.5 la normale
 - Almonty Industries Inc. (TRADEGATE:ALI1, secteur Non-Energy Minerals) jour 10.64 %, mois 43.04 %, prix 8.628 EUR, capi 2224529229.848737, PER 35.8, volume x3.34 la normale
@@ -97,8 +97,8 @@ POSITIONS ET INDICES :
 - Golden Agri-Resources Ltd (LS:A0NC6L, secteur Process Industries) jour -8.77 %, mois -8.77 %, prix 0.156 EUR, capi 2142325751.952209, PER 5.6, volume x11.81 la normale
 - Plug Power Inc. (XETR:PLUN, secteur Electronic Technology) jour -7.92 %, mois 9.42 %, prix 0.9912 EUR, capi 1425471960.249051, PER None, volume x1.04 la normale
 - Goodbaby International Holdings Ltd. (LSX:A1C9EU, secteur Consumer Durables) jour -6.21 %, mois -1.95 %, prix 0.151 EUR, capi 261528866.5608698, PER 6.0, volume x20.16 la normale
-- D-Wave Quantum Inc. (GETTEX:RQ0, secteur Electronic Technology) jour -4.38 %, mois 34.95 %, prix 8.464 EUR, capi 3332826284.0528765, PER None, volume x1.02 la normale
 - D-Wave Quantum Inc. (TRADEGATE:RQ0, secteur Electronic Technology) jour -4.13 %, mois 32.96 %, prix 8.398 EUR, capi 3332826284.0528765, PER None, volume x1.59 la normale
+- D-Wave Quantum Inc. (GETTEX:RQ0, secteur Electronic Technology) jour -3.93 %, mois 35.59 %, prix 8.504 EUR, capi 3332826284.0528765, PER None, volume x1.04 la normale
 - Concord New Energy Group Limited (LS:A14QFY, secteur Utilities) jour -3.23 %, mois -3.23 %, prix 0.03 EUR, capi 267649050.67886057, PER None, volume xNone la normale
 - PATRIZIA SE (XETR:PAT, secteur Finance) jour -2.5 %, mois -8.52 %, prix 7.41 EUR, capi 652417652, PER None, volume x1.82 la normale
 - Sivers Semiconductors AB (TRADEGATE:2DG, secteur Electronic Technology) jour -1.72 %, mois 12.16 %, prix 1.199 EUR, capi 377642063.686966, PER None, volume x0.41 la normale
@@ -110,7 +110,7 @@ POSITIONS ET INDICES :
 - Goodbaby International Holdings Ltd. (LSX:A1C9EU, secteur Consumer Durables) jour -6.21 %, mois -1.95 %, prix 0.151 EUR, capi 261528866.5608698, PER 6.0, volume x20.16 la normale
 - Vodafone Group Public Limited Company (LSX:A1XA83, secteur Communications) jour 0.07 %, mois 20.06 %, prix 1.52 EUR, capi 34864441169.07812, PER None, volume x18.82 la normale
 - Golden Agri-Resources Ltd (LS:A0NC6L, secteur Process Industries) jour -8.77 %, mois -8.77 %, prix 0.156 EUR, capi 2142325751.952209, PER 5.6, volume x11.81 la normale
-- Critical Metals Corp. (GETTEX:9O2, secteur Non-Energy Minerals) jour 6.03 %, mois -11.15 %, prix 2.55 EUR, capi 567360536.0581868, PER None, volume x8.2 la normale
+- Critical Metals Corp. (GETTEX:9O2, secteur Non-Energy Minerals) jour 7.9 %, mois -9.58 %, prix 2.595 EUR, capi 567360536.0581868, PER None, volume x8.24 la normale
 - Sinopec Shanghai Petrochemical Co. Ltd. Class H (LSX:A0M4Y5, secteur Energy Minerals) jour 0.9 %, mois 0.75 %, prix 0.135 EUR, capi 3308268535.8927975, PER None, volume x6.57 la normale
 - Imperial Brands PLC (TRADEGATE:ITB, secteur Consumer Non-Durables) jour 5.68 %, mois 29.33 %, prix 43.17 EUR, capi 30553342273.242054, PER 15.3, volume x4.7 la normale
 - DroneShield Limited (LS:A2DMAA, secteur Electronic Technology) jour 0.8 %, mois 46.55 %, prix 0.9312 EUR, capi 883797971.4715705, PER None, volume x4.52 la normale
@@ -264,7 +264,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 585493394.38933, PER 0.1, volume x6.29 la normale
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -2.61 %, mois 208.26 %, prix 3.36 USD, capi 903494347, PER None, volume x0.39 la normale
-- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour -8.09 %, mois 129.34 %, prix 14.54 USD, capi 3829861737, PER None, volume x1.46 la normale
+- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour -8.09 %, mois 129.34 %, prix 14.54 USD, capi 3829861737, PER None, volume x1.47 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -7.25 %, mois 125.0 %, prix 2.43 USD, capi 607996666, PER None, volume x0.61 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -1.6 %, mois 120.24 %, prix 2.775 USD, capi 439453116, PER None, volume x0.58 la normale
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -0.31 %, mois 113.83 %, prix 22.73 USD, capi 18234616675, PER None, volume x0.57 la normale
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation - Yahoo Finance Singapore
+- [Marchés mondiaux] Dell Technologies (DELL) is Crushing Wall Street With a 186% YTD Rally - Yahoo Finance
+- [Marchés mondiaux] US-China Trade Truce Extension Fuels Nvidia Rally, Dow Reclaims 50,000 - 조선일보
+- [Bourse de Paris et Europe] La Bourse de Paris termine en nette hausse - France 24
+- [Crypto] Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear? - 24/7 Wall St.
 - [Anthropic (FR)] Wall Street clôture en nette hausse après l'inflation américaine - Le Figaro
 - [Marchés mondiaux] US stocks end higher on Nvidia but trade choppy as inflation data spurs caution - The Economic Times
 - [Intelligence artificielle] Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - Nasdaq
@@ -455,8 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Semiconductors need to rally for markets to sustain 2026 gains – Evercore’s Julian Emanuel (SP500) - Seeking Alpha
 - [Marchés mondiaux] Wall Street Is on the Brink of a 1941 First. Can Santa Save the Market? - Streetwise Reports
 - [Bourse de Paris et Europe] La chute du pétrole nourrit la confiance en Europe - Zonebourse
-- [Bourse de Paris et Europe] Préouverture Paris : le CAC 40 toujours bien disposé! Les 8.300 points en vue?... - Fortuneo
-- [Bourse de Paris et Europe] Les Bourses européennes terminent en nette hausse - Bourse Direct
-- [Rachats et fusions] Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer - Reuters
-- [Résultats d'entreprises] Puma profit warning raises risk of more cuts - Sports Business Journal
-- [Défense, énergie, matières premières] Imperial Brands jumps 6.7% as STOXX 600 gains 1% before Christmas - MLQ.ai
