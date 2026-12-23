@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22593.5 HKD, jour 1.63 %, mois 1.92 %
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
-- Gold (TVC:GOLD) : 3625.29 USD, jour 0.0 %, mois -0.25 %
+- Gold (TVC:GOLD) : 3624.18 USD, jour -0.03 %, mois -0.28 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.25 USD, jour -5.93 %, mois -4.28 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06747 USD, jour -0.01 %, mois -2.09 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44058.96 EUR, jour -1.73 %, mois -21.06 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0674299999999999 USD, jour -0.02 %, mois -2.09 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44047.89 EUR, jour -1.76 %, mois -21.08 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -27,7 +27,7 @@ POSITIONS ET INDICES :
 - MiMedx Group, Inc. (NASDAQ:MDXG, secteur Health Technology) jour 19.86 %, mois 12.9 %, prix 3.5 USD, capi 426102758, PER None, volume x2.41 la normale
 - Fermi Inc. (NASDAQ:FRMI, secteur Finance) jour 19.79 %, mois -6.28 %, prix 2.24 USD, capi 1209802918, PER None, volume x1.59 la normale
 - Aclara Resources, Inc. (OTC:ARAAF, secteur Non-Energy Minerals) jour 18.95 %, mois 29.08 %, prix 1.82 USD, capi 378623071.143, PER None, volume x6.21 la normale
-- EVgo, Inc. Class A (NASDAQ:EVGO, secteur Retail Trade) jour 18.55 %, mois -3.29 %, prix 1.47 USD, capi 390514836, PER None, volume x1.33 la normale
+- EVgo, Inc. Class A (NASDAQ:EVGO, secteur Retail Trade) jour 18.55 %, mois -3.29 %, prix 1.47 USD, capi 390514836, PER None, volume x1.34 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
 - Columbia Seligman Premium Technology Growth Func Inc (NYSE:STK, secteur Miscellaneous) jour -23.83 %, mois -16.94 %, prix 39.09 USD, capi 906578064, PER 1.3, volume x3.22 la normale
@@ -310,6 +310,8 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Résultats d'entreprises] American Express Cost Last December's Buyers Nearly $200 on Every $1,000, While 2016 Buyers Have More Than Quadrupled Their Money - 24/7 Wall St.
+- [Crypto] From CZ to Crypto Mom: 10 standout interviews from The Block in 2026 - The Block
 - [Anthropic] Anthropic Stock $141: Jefferies Backs It After 11% Slide - FinanceFeeds
 - [Anthropic] Anthropic (NASDAQ:ANT) Stock Surges Nearly 11% as AI Giant Rebounds From Two-Day Sell-Off - Stocks Down Under
 - [Banques centrales et taux] Dollar gains as inflation, growth data back Fed hike bets - TradingView
@@ -458,5 +460,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] China's pursuit of $500 million in Nvidia chips hid in plain sight, corporate filings reveal - CBS News
 - [Intelligence artificielle] Explainer-After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - The Mighty 790 KFGO
 - [Petites valeurs en croissance] George Soros Adds EVgo (EVGO) Stake; Stock 59% Undervalued - GuruFocus
-- [Crypto] Payments, fintech, and crypto 2026 roundup and what to watch for in 2027 - White & Case LLP
-- [Bourse de Paris et Europe] L'Europe attendue dans le vert avant les chiffres de l'inflation PCE aux Etats-Unis - ABC Bourse
+
+Sources indisponibles ce passage : 1 (exemple : actu Pays émergents: HTTP Error 429: Too Many Requests)
