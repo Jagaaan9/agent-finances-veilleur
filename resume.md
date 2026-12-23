@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22593.5 HKD, jour 1.63 %, mois 1.92 %
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
-- Gold (TVC:GOLD) : 3627.17 USD, jour 0.05 %, mois -0.2 %
+- Gold (TVC:GOLD) : 3625.29 USD, jour 0.0 %, mois -0.25 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.25 USD, jour -5.93 %, mois -4.28 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.06747 USD, jour -0.01 %, mois -2.09 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44092 EUR, jour -1.66 %, mois -21.0 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44058.96 EUR, jour -1.73 %, mois -21.06 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock $141: Jefferies Backs It After 11% Slide - FinanceFeeds
+- [Anthropic] Anthropic (NASDAQ:ANT) Stock Surges Nearly 11% as AI Giant Rebounds From Two-Day Sell-Off - Stocks Down Under
+- [Banques centrales et taux] Dollar gains as inflation, growth data back Fed hike bets - TradingView
+- [Rachats et fusions] Commerce.com to Be Acquired by Haveli Investments in $380 Million All-Cash Deal - Quiver Quantitative
+- [Défense, énergie, matières premières] European shares extend winning run as defence sector leads broad-based gains - Fort Worth Star-Telegram
 - [Marchés mondiaux] Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC
 - [Rachats et fusions] Capital One Agrees to Acquire Cars.com for $993 Million in Major Automotive Industry Deal - NewsBreak: Local News & Alerts
 - [Rachats et fusions] MDA SPACE ANNOUNCES ADOPTION OF SHAREHOLDER RIGHTS PLAN - Investing News Network
@@ -455,8 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] George Soros Adds EVgo (EVGO) Stake; Stock 59% Undervalued - GuruFocus
 - [Crypto] Payments, fintech, and crypto 2026 roundup and what to watch for in 2027 - White & Case LLP
 - [Bourse de Paris et Europe] L'Europe attendue dans le vert avant les chiffres de l'inflation PCE aux Etats-Unis - ABC Bourse
-- [Banques centrales et taux] US ATLANTA FED DISTRICT BUSINESS 1-YEAR INFLATION EXPECTATIONS 2.49% IN DEC. VS. 2.51% IN NOV., 2.24% IN DEC. 2025 - TradingView
-- [Résultats d'entreprises] Solar Stocks Are Surging Again. The Last Clean Energy Mania Offers a Lesson. - 24/7 Wall St.
-- [Petites valeurs en croissance] Rare Earth Stocks To Screen As China Export Limits Put Supply Chains In Focus - Simply Wall St
-- [Défense, énergie, matières premières] Want Nearly $5,000 a Year In Passive Income? Invest $100,000 In Each of These 3 Defense Giants - 24/7 Wall St.
-- [Crypto] Bitcoin’s rally has a buyer problem - Curzio Research
