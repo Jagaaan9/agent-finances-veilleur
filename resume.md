@@ -7,15 +7,15 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 24745.9796 , jour -1.08 %, mois 4.89 %
 - CAC 40 Index (EURONEXT:PX1) : 8267.09 , jour 0.55 %, mois 3.08 %
 - STOXX 50 (TVC:SX5E) : 6173.04 EUR, jour 0.21 %, mois 1.79 %
-- Japan 225 Index (TVC:NI225) : 60797.58 JPY, jour -0.35 %, mois 3.84 %
+- Japan 225 Index (TVC:NI225) : 60701.45 JPY, jour -0.51 %, mois 3.67 %
 - Hang Seng Index (TVC:HSI) : 22230.69 HKD, jour 0.07 %, mois -1.12 %
 - SSE Composite Index (SSE:000001) : 3603.0574 , jour -0.59 %, mois 2.15 %
 - VOLATILITY S&P 500 (TVC:VIX) : 17.34 USD, jour 2.06 %, mois -39.43 %
-- Gold (TVC:GOLD) : 3605.02 USD, jour 0.17 %, mois 2.07 %
+- Gold (TVC:GOLD) : 3604.67 USD, jour 0.16 %, mois 2.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 93.81 USD, jour 3.3 %, mois 1.75 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07017 USD, jour 0.02 %, mois -2.49 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44835.1 EUR, jour 6.63 %, mois -19.67 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.02 , jour 0.08 %, mois -0.48 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07007 USD, jour 0.01 %, mois -2.5 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44605.86 EUR, jour -0.51 %, mois -20.08 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.024 , jour 0.08 %, mois 1.54 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 597769988.57856, PER 0.1, volume x6.29 la normale
@@ -37,7 +37,7 @@ POSITIONS ET INDICES :
 - Cullinan Therapeutics, Inc. (NASDAQ:CGEM, secteur Health Technology) jour -15.69 %, mois -15.5 %, prix 7.47 USD, capi 575199408, PER None, volume x4.35 la normale
 - AXT, Inc. (NASDAQ:AXTI, secteur Electronic Technology) jour -15.04 %, mois 5.35 %, prix 34.58 USD, capi 2674899739, PER 76.3, volume x1.56 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour -14.8 %, mois 84.47 %, prix 1.9 USD, capi 329444161, PER 8.9, volume x1.43 la normale
-- Everspin Technologies, Inc. (NASDAQ:MRAM, secteur Electronic Technology) jour -14.09 %, mois 16.38 %, prix 12.01 USD, capi 342988007, PER None, volume x1.08 la normale
+- Everspin Technologies, Inc. (NASDAQ:MRAM, secteur Electronic Technology) jour -14.09 %, mois 16.38 %, prix 12.01 USD, capi 342988007, PER None, volume x1.09 la normale
 - Bright Minds Biosciences Inc. (NASDAQ:DRUG, secteur Health Technology) jour -14.02 %, mois 58.29 %, prix 32.26 USD, capi 370099551, PER None, volume x1.42 la normale
 - Cadence Design Systems, Inc. (NASDAQ:CDNS, secteur Technology Services) jour -13.86 %, mois -7.34 %, prix 277.71 USD, capi 88462533686, PER 55.2, volume x1.55 la normale
 
@@ -310,6 +310,11 @@ POSITIONS ET INDICES :
 - Metropole Television SA (EURONEXT:MMT, secteur Consumer Services) jour 0.65 %, mois 12.32 %, prix 12.4 EUR, capi 1555637109, PER 15.6, volume x0.51 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Nasdaq tanks, Nvidia slides as new China chip export rules spook investors - New York Post
+- [Marchés mondiaux] Wall Street Snaps 4-Day Rally Amid Looming Chip Export Curbs - www.marketscreener.com
+- [Chine et Asie] Contemporary Amperex Technology Co., Limited (3750.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Intelligence artificielle] Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits - Nasdaq
+- [Crypto] XRP price at Dec 22, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Does HUTCHMED (HCM) Have the Potential to Rally 50.29% as Wall Street Analysts Expect? - Nasdaq
 - [Intelligence artificielle] What a new bill to restrict AI chip exports means for the U.S. and China - PBS
 - [Résultats d'entreprises] Paychex Raises Profit Outlook As HR Outsourcing Business Booms - NewsBreak: Local News & Alerts
@@ -455,8 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Introductions en bourse] PRISM to announce first quarterly financial results in January 2027, following successful IPO - The Economic Times
 - [Introductions en bourse] Unioleo debuts at 17.5 sen, 12.5% below 20 sen IPO price - The Malaysian Reserve
 - [Introductions en bourse] Zerodha makes investment banking debut with Acko IPO - YourStory.com
-- [Introductions en bourse] Acko IPO: Digital Insurer Files Draft Papers for ₹1,250 Crore Fresh Issue as Amazon and Lightspeed Prepare to Sell Shares - Kotak Neo
-- [Introductions en bourse] Acko files IPO papers, plans to raise Rs 1,250 crore through fresh issue - Storyboard18
-- [Introductions en bourse] Tyre recycler Unioleo ends below IPO price in first trading day on ACE Market - The Edge Malaysia
-- [Introductions en bourse] Svatantra Microfin Limited IPO: ₹1 GMP before Dec 23 listing - Multibagg AI
-- [Introductions en bourse] Financial services firms fail to deliver on bourses since listing - Moneycontrol.com
