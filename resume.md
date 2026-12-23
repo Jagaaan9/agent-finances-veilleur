@@ -12,10 +12,10 @@ POSITIONS ET INDICES :
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
 - Gold (TVC:GOLD) : 3625.22 USD, jour 0.73 %, mois 2.65 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 88.25 USD, jour -5.93 %, mois -4.28 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06703 USD, jour -0.05 %, mois -2.13 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43989.17 EUR, jour -1.89 %, mois -21.18 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.016 , jour -0.08 %, mois 1.37 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 88.29 USD, jour -5.88 %, mois -4.24 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06712 USD, jour -0.05 %, mois -2.12 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44164.12 EUR, jour -1.5 %, mois -20.87 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 585493394.38933, PER 0.1, volume x6.29 la normale
@@ -48,7 +48,7 @@ POSITIONS ET INDICES :
 - Iperionx Ltd. (OTC:TAOFF, secteur Non-Energy Minerals) jour -3.86 %, mois -25.06 %, prix 1.12 USD, capi 426223856.4754, PER None, volume x59.16 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279533750, PER None, volume x47.71 la normale
 - APT Satellite Holdings Limited (OTC:ASEJF, secteur Communications) jour -10.37 %, mois -10.37 %, prix 0.2078 USD, capi 200849250.94262, PER 11.3, volume x46.3 la normale
-- Freddie Mac Non-Cum Perp Variable Rate Pfd (OTC:FMCCS, secteur Finance) jour -3.12 %, mois 7.34 %, prix 7.75 USD, capi 2405220441, PER 759.8, volume x44.18 la normale
+- Freddie Mac Non-Cum Perp Variable Rate Pfd (OTC:FMCCS, secteur Finance) jour -3.12 %, mois 7.34 %, prix 7.75 USD, capi 2405220441, PER 759.8, volume x43.4 la normale
 - Pacific Basin Shipping Limited (OTC:PCFBF, secteur Transportation) jour 9.83 %, mois 9.83 %, prix 0.43 USD, capi 2323978821.34208, PER 16.1, volume x36.37 la normale
 - Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 459903403.6172, PER None, volume x28.89 la normale
 - Electrolux AB Sponsored ADR Class B (OTC:ELUXY, secteur Consumer Durables) jour 3.07 %, mois -9.48 %, prix 5.44 USD, capi 2128266763.0579004, PER None, volume x27.14 la normale
@@ -233,8 +233,8 @@ POSITIONS ET INDICES :
 - Trualt Bioenergy Limited (NSE:TRUALT, secteur Process Industries) jour 19.99 %, mois -11.05 %, prix 293.55 INR, capi 20885044529, PER 11.4, volume x5.4 la normale
 - CL Educate Ltd. (NSE:CLEDUCATE, secteur Commercial Services) jour 19.98 %, mois -11.88 %, prix 45.39 INR, capi 2074533412.0000002, PER None, volume x8.08 la normale
 - Kaiser Corporation Limited (BSE:KACL, secteur Commercial Services) jour 19.72 %, mois 20.7 %, prix 5.89 INR, capi 258895428.99999997, PER None, volume x45.2 la normale
-- BOSCH LTD (NSE:BOSCHLTD, secteur Producer Manufacturing) jour 19.48 %, mois 31.8 %, prix 3270 INR, capi 1645882380000, PER 3.6, volume x5.03 la normale
-- BOSCH LTD. (BSE:BOSCHLTD, secteur Producer Manufacturing) jour 17.03 %, mois 32.59 %, prix 3265 INR, capi 1645882380000, PER 3.6, volume x23.51 la normale
+- BOSCH LTD (NSE:BOSCHLTD, secteur Producer Manufacturing) jour 19.48 %, mois 31.8 %, prix 3270 INR, capi 1645882380000, PER 72.8, volume x5.03 la normale
+- BOSCH LTD. (BSE:BOSCHLTD, secteur Producer Manufacturing) jour 17.03 %, mois 32.59 %, prix 3265 INR, capi 1645882380000, PER 72.7, volume x23.51 la normale
 - Atul Auto Ltd (NSE:ATULAUTO, secteur Consumer Durables) jour 16.49 %, mois 2.51 %, prix 408 INR, capi 9733761401, PER 25.3, volume x203.16 la normale
 
 ÉCRAN Inde : plus fortes baisses :
@@ -291,7 +291,7 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.02 %, mois 2.25 %, prix 42.72 USD, capi 3522136889191, PER 2.2, volume x0.11 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.31 %, mois 18.5 %, prix 57.27 USD, capi 1871270644980, PER 2.0, volume x0.52 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -0.37 %, mois 11.63 %, prix 771.03 USD, capi 875030956627, PER 7.0, volume x0.52 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.48 %, mois -3.2 %, prix 308.99 USD, capi 816599957886, PER 13.0, volume x0.61 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.48 %, mois -3.2 %, prix 308.99 USD, capi 816599957886, PER 13.0, volume x0.62 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 1.72 %, mois 0.3 %, prix 127.49 USD, capi 620134110298.828, PER 7.1, volume x0.5 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.32 %, mois 2.28 %, prix 45.77 USD, capi 396113468725.32825, PER 12.3, volume x0.96 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -0.39 %, mois 0.7 %, prix 38.7 USD, capi 370643107692, PER 6.6, volume x0.17 la normale
@@ -310,6 +310,13 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Cathie Wood's ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck's Matthew Sigel Ties It to a $5.2 Billion Data Center Lease - 24/7 Wall St.
+- [Intelligence artificielle] Trump signals growing willingness to veto AI chip export controls to China - Los Angeles Times
+- [Rachats et fusions] Drugs Made in America Acquisition Confirms PAGC Standalone Deal at $1.71B Valuation - TradingView
+- [Rachats et fusions] Irenic Acquisition Signs Merger Deal Valuing Atticor at ~$2.6B | IACQ SEC Filing - Form 425 - StockTitan
+- [Rachats et fusions] International Battery Company to go public in $600M SPAC deal - TradingView
+- [Crypto] HYPE price on Dec 23, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 23, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] US Inflation Jumps 3.8%, Yet New York Stocks Rally… Nasdaq Reclaims 25,000 Level - BigGo Finance
 - [Banques centrales et taux] Les valeurs technologiques tirent Wall Street vers le haut alors que les anticipations de hausse des taux de la Fed restent stables - TradingView
 - [Intelligence artificielle] Trump: Tighter AI chip export controls on China will cause ‘trade war’ or ‘worse’ - MS NOW
@@ -453,12 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access - Forbes
 - [Crypto] Coinbase Warns Fed Rate Hikes, Quantum Fears Could Weigh on Crypto in 2027 - Yahoo Finance
 - [Anthropic] Anthropic stock erases prior day’s losses, adds about $90B within an hour of open - Crypto Briefing
-- [Bourse de Paris et Europe] L'Europe poursuit sur sa bonne lancée après l'inflation aux Etats-Unis - ABC Bourse
-- [Intelligence artificielle] Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027. - Yahoo Finance
-- [Résultats d'entreprises] Memory Bears Think the Party’s Over. I Can’t Stop Buying SanDisk Anyway - 24/7 Wall St.
-- [Défense, énergie, matières premières] Best Defense Stocks To Keep An Eye On - December 23rd - MarketBeat
-- [Crypto] Crypto Regulation: How Political Uncertainty Creates Volatility and Risk - Yahoo Finance
-- [Anthropic] Nvidia buys $10B of Anthropic stock after IPO - Dealroom
-- [Anthropic] Two lawmakers — one Republican and one Democrat — disclose purchases of Anthropic stock - Yahoo Finance
-
-Sources indisponibles ce passage : 2 (exemple : actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests)
