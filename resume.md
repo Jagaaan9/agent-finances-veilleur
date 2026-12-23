@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22593.5 HKD, jour 1.63 %, mois 1.92 %
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
-- Gold (TVC:GOLD) : 3623.51 USD, jour -0.05 %, mois -0.3 %
+- Gold (TVC:GOLD) : 3624.58 USD, jour -0.02 %, mois -0.27 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.25 USD, jour -5.93 %, mois -4.28 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06759 USD, jour -0.0 %, mois -2.07 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44000.8 EUR, jour -1.86 %, mois -21.16 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06734 USD, jour -0.03 %, mois -2.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44062.89 EUR, jour -1.72 %, mois -21.05 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -310,6 +310,14 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Why Anthropic Stock Surged Today - Nasdaq
+- [Marchés mondiaux] US Stock Market today: Wall Street indexes S&P 500, Dow Jones, Nasdaq to enjoy early 'Santa Claus rally' o - The Economic Times
+- [Bourse de Paris et Europe] Le CAC 40 reçu 5 sur 5 - Bourse Direct
+- [Bourse de Paris et Europe] Les Bourses européennes ouvrent en hausse - Bourse Direct
+- [Intelligence artificielle] Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - The Motley Fool
+- [Défense, énergie, matières premières] Wall St seesaws as megacaps decline but defensive stocks gain; rate-hike bets intact - TradingView
+- [Crypto] XRP price at Dec 23, 2026 at 7pm EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 23, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Mission impossible, petits papiers et grand sommet : 2026 en images - Partie 2 - Zonebourse Suisse
 - [Bourse de Paris et Europe] Le CAC 40 reçu 5 sur 5 - Zonebourse Suisse
 - [Chine et Asie] Threat of renewed US-China chip war hits stocks - Bangladesh Sangbad Sangstha (BSS)
@@ -452,11 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] S&P 500 - Les actions à suivre mercredi : Anthropic, Nvidia, KB Home - Zonebourse Suisse
 - [Anthropic (FR)] PEA : ce qu’il faut savoir avant de confier la gestion de son portefeuille à un professionnel - Le Monde.fr
 - [Chine et Asie] NVIDIA Corporation (NVDA) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Intelligence artificielle] Intel's $22 Billion China AI Chip Opportunity - Intel (NASDAQ:INTC), NVIDIA (NASDAQ:NVDA) - Benzinga
-- [Rachats et fusions] BitGo Stock ($BTGO) Surges Following $100M Delaware Court Victory Against Galaxy Digital Over Abandoned Merger - Crowdfund Insider
-- [Petites valeurs en croissance] Does FedEx (FDX) Stock Leave Room For Its Cash Flow Upside? - Simply Wall St
-- [Défense, énergie, matières premières] BWX Technologies vs. Rocket Lab: Which Defense Stock Is a Better Buy for 2027? - Nasdaq
-- [Défense, énergie, matières premières] Want Nearly $5,000 a Year In Passive Income? Invest $100,000 In Each of These 3 Defense Giants - 24/7 Wall St.
-- [Défense, énergie, matières premières] Wall St seesaws as megacaps decline but defensive stocks gain; rate-hike bets intact - WTVB
-- [Banques centrales et taux] Le dollar avance à pas menus avant l'inflation américaine - Ici Beyrouth
-- [Chine et Asie] Italy Seeks Unpaid VAT From Spotify Technology S.A. Ordinary Shares (SPOT.US), TikTok and Google - AASTOCKS.com
