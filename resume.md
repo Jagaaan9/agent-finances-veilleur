@@ -13,8 +13,8 @@ POSITIONS ET INDICES :
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
 - Gold (TVC:GOLD) : 3625.22 USD, jour 0.73 %, mois 2.65 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.36 USD, jour -5.81 %, mois -4.16 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0673 USD, jour -0.03 %, mois -2.1 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44092.92 EUR, jour -1.66 %, mois -21.0 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06744 USD, jour -0.02 %, mois -2.09 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43978.92 EUR, jour -1.91 %, mois -21.2 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -37,7 +37,7 @@ POSITIONS ET INDICES :
 - Falcon's Beyond Global, Inc. Class A (NASDAQ:FBYD, secteur Industrial Services) jour -15.65 %, mois 49.3 %, prix 6.36 USD, capi 730507216, PER None, volume x0.34 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 342562196.1713, PER 4.0, volume x22.53 la normale
 - Templeton Emerging Markets Fund (NYSE:EMF, secteur Miscellaneous) jour -12.86 %, mois -9.8 %, prix 17.21 USD, capi 295221025, PER 1.8, volume x2.2 la normale
-- Trump Media & Technology Group Corp. (NASDAQ:DJT, secteur Commercial Services) jour -12.4 %, mois -47.91 %, prix 2.12 USD, capi 1420164283, PER None, volume x3.28 la normale
+- Trump Media & Technology Group Corp. (NASDAQ:DJT, secteur Commercial Services) jour -12.4 %, mois -47.91 %, prix 2.12 USD, capi 1420164283, PER None, volume x3.29 la normale
 - Hub Group, Inc. Class A (NASDAQ:HUBG, secteur Transportation) jour -11.59 %, mois -22.99 %, prix 18.16 USD, capi 1256093124, PER None, volume x5.18 la normale
 - Agenus Inc. (NASDAQ:AGEN, secteur Health Technology) jour -10.94 %, mois -5.4 %, prix 5.78 USD, capi 293649861, PER 8.0, volume x1.86 la normale
 
@@ -286,12 +286,12 @@ POSITIONS ET INDICES :
 - Eurowag Group plc (LSE:EWG, secteur Commercial Services) jour 2.54 %, mois 27.1 %, prix 121 GBX, capi 821265210, PER None, volume x0.24 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
-- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -0.18 %, mois 1.07 %, prix 285.5 USD, capi 3522136889191, PER 14.9, volume x0.42 la normale
+- Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -0.18 %, mois 1.07 %, prix 285.5 USD, capi 3522136889191, PER 14.9, volume x0.48 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour -0.25 %, mois 3.66 %, prix 43.29 USD, capi 3522136889191, PER 2.3, volume x0.13 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour -0.02 %, mois 2.25 %, prix 42.72 USD, capi 3522136889191, PER 2.2, volume x0.11 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.31 %, mois 18.5 %, prix 57.27 USD, capi 1871270644980, PER 2.0, volume x0.52 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -0.37 %, mois 11.63 %, prix 771.03 USD, capi 875030956627, PER 7.0, volume x0.52 la normale
-- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.48 %, mois -3.2 %, prix 308.99 USD, capi 816599957886, PER 13.0, volume x0.62 la normale
+- JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.48 %, mois -3.2 %, prix 308.99 USD, capi 816599957886, PER 13.0, volume x0.67 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 1.72 %, mois 0.3 %, prix 127.49 USD, capi 620134110298.828, PER 7.1, volume x0.5 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.32 %, mois 2.28 %, prix 45.77 USD, capi 396113468725.32825, PER 12.3, volume x0.96 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -0.39 %, mois 0.7 %, prix 38.7 USD, capi 370643107692, PER 6.6, volume x0.17 la normale
@@ -310,6 +310,13 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Why Anthropic Stock Surged Today - Yahoo Finance
+- [Bourse de Paris et Europe] L'Europe finit en nette hausse, semaine raccourcie pour Noël - Boursorama
+- [Résultats d'entreprises] Which of the Top 4 Earnings Reports Delivered the Best Quality of Results: Paychex (NASDAQ:PAYX), KB Home (NYSE:KBH), SRx Global (NYSEAMERICAN:SRXH) or Freight Technologies (NASDAQ:FRGT)? - kalkine.com
+- [Petites valeurs en croissance] ASX Undervalued Stocks - Stocks Down Under
+- [Pays émergents] IonQ files prospectus for resale of 3,450,179 shares - scanx.trade
+- [Crypto] Did Tesla Really Sell 75% of Its Bitcoin? - 24/7 Wall St.
+- [Crypto] Bitcoin is set to record its first-ever two consecutive annual declines! Is the traditional "four-year cycle" facing a validity test? Can it return to a bull market in 2027? - Moomoo
 - [Anthropic] Why Anthropic Stock Surged Today - AOL.com
 - [Intelligence artificielle] Is the Juice Worth the Squeeze With Export Controls? - Foreign Policy
 - [Intelligence artificielle] Trump undecided on AI chip export control bill passed by Congress - Santa Clarita Valley Signal
@@ -453,10 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Trump hesitates to sign AI chip export bill: 'We'll see.' - Mashable
 - [Pays émergents] Coca-Cola Stock Prediction: A New All-Time High Is Within Reach - 24/7 Wall St.
 - [Crypto] SOL price on Dec 23, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Republican, Democrat Lawmakers Disclose Anthropic Stock Buys After AI IPO - finance.biggo.com
-- [Anthropic (FR)] La Bourse de Paris termine en nette hausse - Le Figaro
-- [Anthropic (FR)] Nscale, un temps acteur phare parmi les néoclouds, désormais déchu après un projet avec Anthropic suspendu - L'Usine Digitale
-- [Anthropic (FR)] Bernstein juge "solide" le projet de rapprochement entre MTU et Melrose - Bourse Direct
-- [Marchés mondiaux] Does KLA (KLAC) Have the Potential to Rally 49.88% as Wall Street Analysts Expect? - Zacks Investment Research
-- [Chine et Asie] Asia report: Shares mixed as US chip export curbs hammer technology stocks - London South East
-- [Intelligence artificielle] Explainer-After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - WTVB
