@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22593.5 HKD, jour 1.63 %, mois 1.92 %
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
-- Gold (TVC:GOLD) : 3624.18 USD, jour -0.03 %, mois -0.28 %
+- Gold (TVC:GOLD) : 3619.84 USD, jour -0.15 %, mois -0.4 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.25 USD, jour -5.93 %, mois -4.28 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0674299999999999 USD, jour -0.02 %, mois -2.09 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44047.89 EUR, jour -1.76 %, mois -21.08 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06732 USD, jour -0.03 %, mois -2.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44045.7 EUR, jour -1.76 %, mois -21.08 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -24,7 +24,7 @@ POSITIONS ET INDICES :
 - American Ocean Minerals Corporation (NASDAQ:AOMC, secteur Non-Energy Minerals) jour 22.84 %, mois 61.1 %, prix 10.81 USD, capi 282914917, PER None, volume x2.91 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3686979515.62563, PER 13.5, volume x2.58 la normale
 - Rare Element Resources Ltd. (OTC:REEMF, secteur Non-Energy Minerals) jour 20.64 %, mois 19.89 %, prix 0.9953 USD, capi 532428879.00000006, PER None, volume x8.18 la normale
-- MiMedx Group, Inc. (NASDAQ:MDXG, secteur Health Technology) jour 19.86 %, mois 12.9 %, prix 3.5 USD, capi 426102758, PER None, volume x2.41 la normale
+- MiMedx Group, Inc. (NASDAQ:MDXG, secteur Health Technology) jour 19.86 %, mois 12.9 %, prix 3.5 USD, capi 426102758, PER None, volume x2.42 la normale
 - Fermi Inc. (NASDAQ:FRMI, secteur Finance) jour 19.79 %, mois -6.28 %, prix 2.24 USD, capi 1209802918, PER None, volume x1.59 la normale
 - Aclara Resources, Inc. (OTC:ARAAF, secteur Non-Energy Minerals) jour 18.95 %, mois 29.08 %, prix 1.82 USD, capi 378623071.143, PER None, volume x6.21 la normale
 - EVgo, Inc. Class A (NASDAQ:EVGO, secteur Retail Trade) jour 18.55 %, mois -3.29 %, prix 1.47 USD, capi 390514836, PER None, volume x1.34 la normale
@@ -269,7 +269,7 @@ POSITIONS ET INDICES :
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -1.6 %, mois 120.24 %, prix 2.775 USD, capi 439453116, PER None, volume x0.58 la normale
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -0.31 %, mois 113.83 %, prix 22.73 USD, capi 18234616675, PER None, volume x0.57 la normale
 - Silicom Ltd. (NASDAQ:SILC, secteur Electronic Technology) jour 1.53 %, mois 101.24 %, prix 50.39 USD, capi 285253942, PER None, volume x0.45 la normale
-- Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour -0.59 %, mois 100.67 %, prix 62.59 USD, capi 16735778548.999998, PER None, volume x0.52 la normale
+- Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour -0.59 %, mois 100.67 %, prix 62.59 USD, capi 16735778548.999998, PER None, volume x0.53 la normale
 - IQM Quantum Computers Oyj Sponsored ADR (NASDAQ:IQMX, secteur Electronic Technology) jour -4.95 %, mois 97.11 %, prix 13.62 USD, capi 3780173776, PER None, volume x0.4 la normale
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour 8.42 %, mois 96.19 %, prix 2.06 USD, capi 280692329, PER 9.6, volume x0.9 la normale
 
@@ -310,6 +310,8 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] The Morning Catch-Up: ASX eyes 9,000 as Wall Street rally delivers Christmas cheer - Yahoo Finance Australia
+- [Petites valeurs en croissance] 10 Best Growth Stocks for 2026 and How to Invest - The Motley Fool
 - [Résultats d'entreprises] American Express Cost Last December's Buyers Nearly $200 on Every $1,000, While 2016 Buyers Have More Than Quadrupled Their Money - 24/7 Wall St.
 - [Crypto] From CZ to Crypto Mom: 10 standout interviews from The Block in 2026 - The Block
 - [Anthropic] Anthropic Stock $141: Jefferies Backs It After 11% Slide - FinanceFeeds
@@ -458,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] January Fed hike odds inch up after hot inflation data - TradingView
 - [Intelligence artificielle] Why Jensen Huang Lets Developers Run Nvidia’s New A.I. Model on Older Chips - Observer
 - [Intelligence artificielle] China's pursuit of $500 million in Nvidia chips hid in plain sight, corporate filings reveal - CBS News
-- [Intelligence artificielle] Explainer-After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions - The Mighty 790 KFGO
-- [Petites valeurs en croissance] George Soros Adds EVgo (EVGO) Stake; Stock 59% Undervalued - GuruFocus
-
-Sources indisponibles ce passage : 1 (exemple : actu Pays émergents: HTTP Error 429: Too Many Requests)
