@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45259.54 EUR, jour 2.83 %, mois -19.32 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45263.34 EUR, jour 2.84 %, mois -19.31 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -32,7 +32,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : plus fortes baisses :
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -31.85 %, mois 86.18 %, prix 2.29 USD, capi 879924890, PER None, volume x0.91 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 342508507.2447, PER 4.0, volume x22.53 la normale
-- AMTD Digital, Inc. Sponsored ADR (NYSE:HKD, secteur Technology Services) jour -14.41 %, mois -46.55 %, prix 0.5505 USD, capi 202144469, PER 3.4, volume x3.59 la normale
+- AMTD Digital, Inc. Sponsored ADR (NYSE:HKD, secteur Technology Services) jour -14.41 %, mois -46.55 %, prix 0.5505 USD, capi 202144469, PER 3.4, volume x3.6 la normale
 - TOP Financial Group Limited Class A (NASDAQ:TOP, secteur Finance) jour -12.11 %, mois -55.18 %, prix 7.62 USD, capi 1072535406, PER None, volume x0.41 la normale
 - WhiteFiber, Inc. (NASDAQ:WYFI, secteur Technology Services) jour -11.23 %, mois 13.85 %, prix 8.14 USD, capi 415288673, PER None, volume x1.91 la normale
 - APT Satellite Holdings Limited (OTC:ASEJF, secteur Communications) jour -10.37 %, mois -10.37 %, prix 0.2078 USD, capi 206149226.89584002, PER 11.3, volume x46.3 la normale
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Is the stock market open on Christmas? Will the post office deliver mail? - MarketWatch
+- [Intelligence artificielle] Trump says he will sign AI chip export control bill into law - upi
+- [Crypto] XRP price at Dec 24, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] U.S. stock markets up on 'Santa Claus rally' in shortened week - NewsBreak: Local News & Alerts
 - [Rachats et fusions] Imperial Brands is inclined to back a £30.2 billion takeover by Altria and Japan Tobacco - Quartz
 - [Crypto] 5 Cryptocurrencies That Could Explode in the Next Bull Run - 24/7 Wall St.
@@ -455,6 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand - Yahoo Finance
 - [Crypto] SOL price on Dec 24, 2026 at 12pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Was there even a bitcoin supercycle after crypto hit 2026 bear market? - Yahoo Finance
-- [Crypto] A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry? - The Motley Fool
-- [Anthropic (FR)] Anthropic critiqué après avoir annoncé que son prochain modèle Claude Opus bloquera les travaux liés au pré-entraînement des LLM, y compris données, tokeniseurs, architectures et mise à l'échelle - Developpez.com
-- [Marchés mondiaux] Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - New York Post
+
+Sources indisponibles ce passage : 4 (exemple : actu Anthropic (FR): HTTP Error 429: Too Many Requests)
