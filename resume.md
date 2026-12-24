@@ -1,7 +1,7 @@
 PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
-- Anthropic, PBC Class A (NASDAQ:ANT) : 157.077 USD, jour 2.73 %, mois 88.34 %
+- Anthropic, PBC Class A (NASDAQ:ANT) : 157.077 USD, jour 2.73 %, mois 88.31 %
 - iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 132.06 EUR, jour 0.6 %, mois 4.26 %
 - S&P 500 (SP:SPX) : 7430.93 , jour 0.71 %, mois 3.61 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25187.1508 , jour 0.63 %, mois 6.07 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3634.16 USD, jour 0.24 %, mois -0.01 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.73 USD, jour -0.59 %, mois 0.98 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07114 USD, jour 0.33 %, mois -1.75 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45716.79 EUR, jour 3.87 %, mois -18.5 %
+- Gold (TVC:GOLD) : 3637.911 USD, jour 0.34 %, mois 0.09 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 88.04 USD, jour -0.24 %, mois 1.34 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07094 USD, jour 0.31 %, mois -1.77 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45584.72 EUR, jour 3.57 %, mois -18.74 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Santa Claus Is Finally Giving Wall Street Something to Cheer About - Yahoo Finance
+- [Intelligence artificielle] Trump to Sign New Export Controls Legislation Soon, NBC Reports - Bloomberg.com
+- [Rachats et fusions] Haveli Investments To Acquire Commerce For $4.15 Per Share In Cash In $380 Million Deal - Pulse 2.0
+- [Pays émergents] India retains top rank among EM peers as rupee, equities recover in November - Livemint
+- [Défense, énergie, matières premières] Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com Canada
 - [Anthropic] Jefferies Doubles Down on Anthropic Stock After Breakthrough - TradingView
 - [Anthropic] Anthropic Stock Smashes Record as Wall Street Support Grows - TradingView
 - [Marchés mondiaux] Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Santa Rally: S&P 500 Has Never Missed Four in a Row - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga
 - [Marchés mondiaux] US Stock Market Today: Nasdaq Up 0.6%, Dow Jumps 160 Points At Open As Investors Bet On Santa Rally - NDTV Profit
 - [Banques centrales et taux] Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike - TradingView
-- [Banques centrales et taux] Résumé FX mondial : PCE à 3,8 % maintient la Fed hawkish, WTI à 81 $ - FinanceFeeds
-- [Rachats et fusions] Chancellor McCormick Finds Galaxy Breached BitGo Merger, Awarding $100 Million After Six-Day Trial - OneBullEx
-- [Pays émergents] AI boom props up global growth but raises debt, funding and market risks, warns RBI - Moneycontrol.com
-- [Défense, énergie, matières premières] Wall St seesaws as megacaps decline but defensive stocks gain; rate-hike bets intact - Khaleej Times
-- [Marchés mondiaux] Asian stocks track Wall Street higher as tech enjoys bounce - Yahoo Finance
