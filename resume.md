@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45246.16 EUR, jour 2.8 %, mois -19.34 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45229.38 EUR, jour 2.76 %, mois -19.37 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Motley Fool
 - [Anthropic (FR)] Nvidia prévoit d'investir au moins 70 milliards de dollars dans les entreprises spécialisées dans l'IA d'ici 2026. - Vietnam.vn
 - [Anthropic (FR)] Les tarifs abordables de DeepSeek poussent Anthropic à intensifier son lobbying pour une réglementation stricte des modèles d'IA à poids ouverts, afin de consolider sa position et protéger ses revenus - Developpez.com
 - [Anthropic (FR)] La SEC fait pression sur Anthropic pour utiliser le terme « superintelligence » au lieu de « IA » - 재경일보
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Will bitcoin make the Christmas push back to $50K? - CoinDesk
 - [Anthropic] Why is Anthropic stock climbing to a 52-week high today? - Investing.com South Africa
 - [Rachats et fusions] XPLR to Buy Ares - TradingView
-- [Anthropic (FR)] Les bourses en direct | Le Bel 20 et l’Europe en réussite pour le premier jour du rallye de Noël, Wall Street en hausse - L'Echo
