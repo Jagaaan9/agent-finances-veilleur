@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45229.38 EUR, jour 2.76 %, mois -19.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45301.91 EUR, jour 2.93 %, mois -19.24 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] S&P 500 - Les actions à suivre jeudi : Altria, MP Materials, USA Rare Earth, Anthropic - Zonebourse Suisse
+- [Intelligence artificielle] Trump says he'll sign chips export bill after announcing extension of trade truce with China - PBS
+- [Résultats d'entreprises] Is Paychex's Profit Beat a Read on Main Street's Health? 3 Takeaways From Its Report. - Nasdaq
+- [Résultats d'entreprises] Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028 - AOL.co.uk
 - [Marchés mondiaux] Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - The Motley Fool
 - [Anthropic (FR)] Nvidia prévoit d'investir au moins 70 milliards de dollars dans les entreprises spécialisées dans l'IA d'ici 2026. - Vietnam.vn
 - [Anthropic (FR)] Les tarifs abordables de DeepSeek poussent Anthropic à intensifier son lobbying pour une réglementation stricte des modèles d'IA à poids ouverts, afin de consolider sa position et protéger ses revenus - Developpez.com
@@ -454,7 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Anthropic stock soars past $2 trillion as its AI agents put each other to work - Investing.com
 - [Intelligence artificielle] 2 AI Chip Stocks That Could Help Make You a Fortune in 2027 - The Globe and Mail
 - [Défense, énergie, matières premières] Is Karman Stock Overvalued? - Yahoo Finance
-- [Crypto] Michael Saylor's Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week - 24/7 Wall St.
-- [Crypto] Will bitcoin make the Christmas push back to $50K? - CoinDesk
-- [Anthropic] Why is Anthropic stock climbing to a 52-week high today? - Investing.com South Africa
-- [Rachats et fusions] XPLR to Buy Ares - TradingView
+
+Sources indisponibles ce passage : 1 (exemple : actu Crypto: HTTP Error 429: Too Many Requests)
