@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T23:10:39.817514+00:00",
+ "mis_a_jour": "2026-12-24T23:20:38.335460+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45902.39,
+   "prix": 45870.22,
    "devise": "EUR",
-   "jour_pct": 4.29,
-   "mois_pct": -18.17,
-   "volume": 169.41521941,
+   "jour_pct": 4.22,
+   "mois_pct": -18.23,
+   "volume": 169.82038888,
    "volume_relatif": 0.8,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3626,6 +3626,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ29kSHVRazNMVlpsR1FITnZqS1N5VHQtalFfaVd6bC1uQkdiRjVwM04ydVpkaWxVcG5EamxDV3FIbTUwYjNrYThkU25lNUNDMkswcVdsdzg0d0czZGNMYXZSdXhacXhoWk9EYjlfOWh3aWxlbnc0dHp6TEdOQ3ZTbzdpWkdMSjU1Q2ttV1RCLWQ2eklY?oc=5",
+   "date": "Thu, 24 Dec 2026 16:04:24 GMT",
+   "vu_le": "2026-12-24T23:20:38.335460+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shares advance on US-China trade truce extension and oil prices fall - Audacy",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNi1hLTUxZ3JQWlRxRmZZbGh5Sk16U1ZyU1BsWmhBWHdkRFFEa3phdVdXeE9iYWlRY0djMENIbGQ2ZWJ5M3BDSmhIQnV6WWlodmNmNkFGZ2xVN05jMDh5a0VrVVJrQ2lwY2FQWUxxaTdWOGJZTHhyMDVWM3RzNU52X3lLcWhyQXN0OFFmMlJwMVZyeFptREdsOV9SMGxkWjhVM25maU1hQWluaHBjMkxyaWpLNEFTbEU?oc=5",
+   "date": "Thu, 24 Dec 2026 05:03:00 GMT",
+   "vu_le": "2026-12-24T23:20:38.335460+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "IonQ (IONQ) Stock Looks Stretched As Revenue Guidance Gets Raised - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUTdSNEtoN3U2ejlPWUtMa3EyZl9RbHdNemFoWE1XWWlaN3lNeV9RR1NoeDVzUVRjWHJDQkJBaklnYXV5Z0VjMDQwZUFuZFRXV0g3SXVqZ3BWUVM2WjNSXzZzZWZtMUdaeUxIYVFYU2ZZUnVtbDM3Wi1zR2NwTVRJME5qOW9zN3V5WUxnQlJJNk5YZXYzTUpLNC0zT2ZiNm0yUDBEZUtWSmhUMUdqVmZHSGIxakg5VTk2WTVTNDZ0WnRkRDBCY0HSAcsBQVVfeXFMUEhINFJwMkFPcnZnQ2xMaFBibmtRYmNnc29lSUhXeHJ5T1NWYzBkSklrRzU0dW1hYXFHakxUaGxDQjh0djN5QnFMWVRfdmlMZVprNlJyVDdZSS0tSHY3Mlh0d3Rla0pmejlhcGpTeVpGOXJuNjRlVnFBWkk2Y193bEVjNGpENk5wTXkxRFI0bjFvTXp5S1VHaF9zb3hyQUthSnZzVUkwQ29VVi1zeWlOM2I5UE41OWxZSllWOVk3dlNwOXFiRHd2M0swZXc?oc=5",
+   "date": "Thu, 24 Dec 2026 23:12:11 GMT",
+   "vu_le": "2026-12-24T23:20:38.335460+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Firefly Aerospace (FLY) Stock May Be Overvalued Despite Lunar Camera News - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM3Zlc2R1WG9yWXZ2Q0oxTmY3Y1NKT2V3YVBxeWVHWUFZSmpnSThJM1ZtVXU5RFhfUFlCS3dQd19kU2xtYjhyMWNSREpuU2NlZk1DUzFnM3IxR294SzJRY2haUHk1bnN6eUhjX2hSbGpjU0YwWUhKcHJQenNGblhoMmt3Y0ZWUDJyeVR5SEFEeDZqeVJ3UUxqUHhFSVVEbEQtVnpTRFVxWmlOSFFGMGNRTGpiUVphWTd6Sk4zWWdnQTMtbnFCWlhTUWMwUUdrZ3Npc1VIeWln0gHbAUFVX3lxTFBwVVNhSW5EaG9MTEdsQjc4aE1YQ1JPMUd2VU9pc1lPcFdiRDdKM1BtSjVNWWxNWmMxVmNZTmJQbW9iSlFSZm9hZS1XV3pGRTV5Z195U1ZQZmtjRkc5VjJMSU9KTVQ4VGttN1JDbVQ0N21KUGRVM1pud3lkVVdpLUVLWEZqZ2JGRjJFRUpVOEtBQUtMc0pHNE55TVNMRUFBOGFEUjFUNHdGdUJROTNOVjRtVk0wT3dKWnBhWWV5RGZxd3BVQk5XVHdER3VhcWdNRnNyVjI1NzZpMFJtdw?oc=5",
+   "date": "Thu, 24 Dec 2026 23:12:21 GMT",
+   "vu_le": "2026-12-24T23:20:38.335460+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "What Is Drawing Fresh Attention To Cisco Systems (CSCO)? - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXBSNGt5ZE84NVVNVDZmS2hJWmNMOFhkdkZfNmJsSmtwN0JaeWFMTHdBdUxpX0phaHkxZ1JNa2FpQnpyUS1KcjhjSGVvMGxvNnZBSDBNeUc4LWRMaHRoZEpQbTlhMUJ1eTl4TVZtZ2xLVzBtZVpkcDJEY2JYREQzUWFwV082TWdfSEoyZlpFYlM0ME1ocmZTUi1zQU41UDFXeUtUUGRpdGdGQ2tDM2ozSk1LNEZpdy0tMGlLYU930gHDAUFVX3lxTE4tZUNESWtaTDY5dFZQdEdpMk1qMTV4c1MzUjZFWHhwbHh2bnEtcGIwcF96QTJKWHMxc0p3blBoN1lWWUoyUV84WjFFZEVOSXBKLUxlcmlscXNPbV9PSjhXN3pTWjdxVWxtT1BITU14Y0pjQWZtSFVsUHZZNkFLNVNJUjZsYUd2SXVWUlVyRGFCWUYzUUVEVDlvMG9DWlBMeHhWUmZ5OUlGeGpkYnFSQ0dzR3UwSFotUVdxZ21YendTS0pZOA?oc=5",
+   "date": "Thu, 24 Dec 2026 23:12:26 GMT",
+   "vu_le": "2026-12-24T23:20:38.335460+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Leonardo DRS, Inc. (DRS) latest stock news and headlines - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LR1l0ZXdyRnlQekdRRUhaOFJSZndTejZlYm96Z2pSdXNSUlkzbnRhZVNlWG9kUlRLMEpwZERxWE90cUJDVVJicURPeVZ4RVVyNUY2dmtIRQ?oc=5",
+   "date": "Thu, 24 Dec 2026 16:21:36 GMT",
+   "vu_le": "2026-12-24T23:20:38.335460+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSHJlY3RrdmpWajFrZG0tS1FMQVFsTmVabDNxS1RCTGNiWGh4Vktzb1VjLUtpQnMtN0t3cGc0VGwwclhJTWJMMjFxNlZZb1NuSkhDSWRvWi1JV1NKQUNLNWxKTFo3ZmtvbVVqRjNxUmQ3NEtvYXAwc29wWWE3RGpRRUhZMm4zR2RjbUo5dGVYOGFUeVllSkZwRGV3NzFhZWhSLUZzbjB0VThPa2FkOWpMajV1YUY?oc=5",
+   "date": "Thu, 24 Dec 2026 23:14:58 GMT",
+   "vu_le": "2026-12-24T23:20:38.335460+00:00"
+  },
   {
    "sujet": "Crypto",
    "titre": "SOL price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2EzbnRQVmJCSzZETXBTTE9JYXdWZnkxQ2N5N1Mxb1lwbHB6SHlYMElTaWRZb0RQOGRiV2ZTdnlYU0szaGJucmVfMXY2ZGhtYjBfWXBOVzVtelRzSW5LTjVIT05Qay1lMEp0UmdXNmlwQml5bUZJM0x4M0NfLXNOb0piSmlSaThCcUFvQ0xpU1U5Z3FjUll2a0VmOEZuZHQtc0pGeVNwOWVqZklp?oc=5",
    "date": "Wed, 23 Dec 2026 13:45:26 GMT",
    "vu_le": "2026-12-24T11:30:40.544148+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic, PBC: Prévisions et Estimations des Analystes | 1AN | Zonebourse Suisse - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PX0RDR3VPalBWcWd1X2M2dFVCbVR3UWgySWU2UEh1Ri1WSFdsWDhBNUE0VXNqN2JmelN5MGwyNERYckp1bkQzeEpKQzd1ZWItR1VCbVNfaWRVay1vbktrOTV2SkZUeG9senBvS3FLLVVSSVpUUWZNZHZrVVc?oc=5",
-   "date": "Wed, 23 Dec 2026 14:25:02 GMT",
-   "vu_le": "2026-12-24T11:20:40.866621+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Stournaras, de la BCE, juge « très probable » une pause sur les taux lors de la prochaine réunion - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbHNReXU3c1Z1bjJMLW9jeFcxVWktVktjdmJzamFNcmdFZUVKbUhZeHBzNmZITk9FemNhYm1weS1YbjlpR3otNTNlVDlkLXZYTVlIQjlMeVBwMUZFY1YwMm9xUkRmMlJ6b0FBaHJJNDZtNWp1bE85eVg0NDRaOVFDdG5RQUNQVVRsVGtnUTEwMkh6VnBzMnV0VWMzdER3VjZCZE9STjctOHMzS0FHdWVfS0R3NU9hNXNndDVwazYzZnpUbnltM0drQmV2MVZmWmV3UXBfeHo3cW5ZdUxBazhGTjVsZ3VxQQ?oc=5",
-   "date": "Thu, 24 Dec 2026 10:49:11 GMT",
-   "vu_le": "2026-12-24T11:20:40.866621+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Shares advance on US-China trade truce extension and oil prices fall - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaEtvT3lBS0NfLVpyUnViQUppb0lnc1hWVkE5SnNQUTN6eVdOZi1IVklrRXd2aE9BYnRtb1ZHeE51b21DckhPY3QtNVFNZGhiOEk3bXZob3ZFazd6eWJQbEhtZkdsSWRMQVRIelc3dHRMdlozUkRXQVd5cnFlLUU0aF9vSEd3ZzUzcWNvNXNmU1c3WkJ2WFo5S0pQNFFUcENDY3c?oc=5",
-   "date": "Thu, 24 Dec 2026 09:28:26 GMT",
-   "vu_le": "2026-12-24T11:20:40.866621+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Andrada Mining jumps 47% after confirming $322 million cash bid talks - Proactive financial news",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRmFoa3kzMVlqSkVZT2VnNzJndm5haDRVQVM0NHU2MHBhSHE3RjNfVUtzV1FKX3NHMHBxdElHbll0dFp5U2pWUDE4MmY0c1hiQVJkdkEwOE9nX1M0RURqd1hnVVpBbDJzWWc4dDN2MDNXMllYdmtIS3RGY1pKU3BJdTNSdXNlTTd0ZXVtRVg4NERXNFpnWWNMSXQwTF9UUEM1UzllVDFpYnFGODg0U1RIVXg0Y1Itd2lLS08xbzJMQkl0d0VnNWNjdURXMGt6TUVYSEVlRQ?oc=5",
-   "date": "Thu, 24 Dec 2026 09:30:00 GMT",
-   "vu_le": "2026-12-24T11:20:40.866621+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "BitGo scores $100M off Galaxy following failed merger plans - CoinGeek",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYUtDQ01xWEYxMHo1WHBIWUgyUjZ2ekd2THF2OEhEa21sM0NQTUhxaTRTdFZUaWJFclNIQTVuemI2UkxLdTZyb2E1NkVoZTAyWko4Uml6by14VWtYVEJYeWxyNnR1SWR1ajhZQVl6cWFSM3k4TTE1NUs4YUdlcDNNSVdXbmp0eE0?oc=5",
-   "date": "Thu, 24 Dec 2026 10:00:00 GMT",
-   "vu_le": "2026-12-24T11:20:40.866621+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Markets tank on selling in IT, FMCG stocks; Sensex slumps 786 pts - The New Indian Express",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVE03bHJaYjVfeC1qNjY2UlltaTAzT29xOUV6a3VDeEV2Wl91V290eER4eEZ6YVlPbVpZT0dCMHI4ZVVzMHk0dzVWX0hhVDB3Mzd2YnN4M0xLTEl5U2pkLVJaUjZNS2pmZG91TEdXU29pV1VuaXRaMjFOT3ZXQkRoWjMwRGdueWxMWDE5QVNsMFJnR2g4R0o3UndqcFNNMTM3SWplSTUtWEhrbWszU2o5by1lZl9adTVDc2c40gHIAUFVX3lxTE0yT2xUOWNkdm9pMnhGTFBUVkxvOHZQZ05CMElhWDZCaTdCcG1aN3BnVzFQOEFYazRqMWxxRHhIakNHTjlfQUtMeGpxX1QzU1RvYlc2WjRfRmhRbTFDWXpGaUQ4ZXE1dm1qSEJ2WGQ0dFVLckVzMWV1dEhJMVpTdmxUU0xoVEJhcm15TzRoRUdDQ1IyZ2tVeFFWd1FxcjRqTnNEY0p2VlVZcWpyaVM4X0p5RUg5NS1zUm5zLXNUNWJlRXhra2tEVmp1?oc=5",
-   "date": "Thu, 24 Dec 2026 11:14:05 GMT",
-   "vu_le": "2026-12-24T11:20:40.866621+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase, Circle, Robinhood And Strategy All Sank In 2026 — Who Lost The Most? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREdQU0JybnFaTThnSDNRclhFTlBtakY4OTllZkFiRUFFNTA4bE1rN3lDUFRZYmdST0V2TG5uNzVoVGJ1NEdjMkd2eWRjb19jNnp2d0ptLVVlWG42ekV6VjVuNmZkMTNJNHdfZ2diaE1aRTA5VHVGZWo3X2tOMHpzYV9CbGdmbnhPanJhUEdCOGZtTWFyNk9tamlwUVNIQmQyMTViMTlUWQ?oc=5",
-   "date": "Thu, 24 Dec 2026 11:00:11 GMT",
-   "vu_le": "2026-12-24T11:20:40.866621+00:00"
   }
  ],
  "erreurs": []

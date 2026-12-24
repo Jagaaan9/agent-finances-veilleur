@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45902.39 EUR, jour 4.29 %, mois -18.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45870.22 EUR, jour 4.22 %, mois -18.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - Yahoo Finance
+- [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - Audacy
+- [Résultats d'entreprises] IonQ (IONQ) Stock Looks Stretched As Revenue Guidance Gets Raised - Simply Wall St
+- [Petites valeurs en croissance] Firefly Aerospace (FLY) Stock May Be Overvalued Despite Lunar Camera News - Simply Wall St
+- [Petites valeurs en croissance] What Is Drawing Fresh Attention To Cisco Systems (CSCO)? - Simply Wall St
+- [Défense, énergie, matières premières] Leonardo DRS, Inc. (DRS) latest stock news and headlines - Yahoo Finance UK
+- [Crypto] Dogecoin price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Crypto] SOL price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - Yahoo Finance
 - [Rachats et fusions] China’s Huayou eyes $322M Andrada takeover - The Northern Miner
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Can RTX's GM Defense Deal Accelerate Tomahawk Production? - Nasdaq
 - [Défense, énergie, matières premières] My Top Dividend Stocks to Buy for 2027 - Nasdaq
 - [Anthropic] Anthropic Stock Hits New High: What's Happening? - Benzinga
-- [Anthropic] Anthropic stock has more than doubled since its Nov. 25 low, and briefly passed SpaceX. If you own a Nasda - The Economic Times
-- [Marchés mondiaux] SA analyst: Santa rally gains momentum as Wall Street heads into 2027 - Seeking Alpha
-- [Intelligence artificielle] SpaceX (SPCX) Plans $250 Billion 2027 Chip Order As Its Biggest AI Bet Yet - Yahoo Finance
-- [Rachats et fusions] Alpha Modus Holdings, Inc. Proposes Acquisition of 51% Controlling... - Quantisnow
-- [Petites valeurs en croissance] AllianceBernstein: Undervalued On The Earnings It Already Has - Buy (NYSE:AB) - Seeking Alpha
-- [Petites valeurs en croissance] Analyst Upgrades Might Change The Case For Investing In Unity Stock (U) - Simply Wall St
-- [Petites valeurs en croissance] 3 Manufacturing Stocks to Watch as Near Shoring Shifts Supply Chains - Simply Wall St
