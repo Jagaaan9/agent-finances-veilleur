@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45374.33 EUR, jour 3.09 %, mois -19.11 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45487.92 EUR, jour 3.35 %, mois -18.91 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -32,9 +32,9 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : plus fortes baisses :
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -31.85 %, mois 86.18 %, prix 2.29 USD, capi 879924890, PER None, volume x0.92 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 342508507.2447, PER 4.0, volume x22.53 la normale
-- AMTD Digital, Inc. Sponsored ADR (NYSE:HKD, secteur Technology Services) jour -14.41 %, mois -46.55 %, prix 0.5505 USD, capi 202144469, PER 3.4, volume x3.6 la normale
+- AMTD Digital, Inc. Sponsored ADR (NYSE:HKD, secteur Technology Services) jour -14.41 %, mois -46.55 %, prix 0.5505 USD, capi 202144469, PER 3.4, volume x3.61 la normale
 - TOP Financial Group Limited Class A (NASDAQ:TOP, secteur Finance) jour -12.11 %, mois -55.18 %, prix 7.62 USD, capi 1072535406, PER None, volume x0.41 la normale
-- WhiteFiber, Inc. (NASDAQ:WYFI, secteur Technology Services) jour -11.23 %, mois 13.85 %, prix 8.14 USD, capi 415288673, PER None, volume x1.91 la normale
+- WhiteFiber, Inc. (NASDAQ:WYFI, secteur Technology Services) jour -11.23 %, mois 13.85 %, prix 8.14 USD, capi 415288673, PER None, volume x1.92 la normale
 - APT Satellite Holdings Limited (OTC:ASEJF, secteur Communications) jour -10.37 %, mois -10.37 %, prix 0.2078 USD, capi 206149226.89584002, PER 11.3, volume x46.3 la normale
 - Taylor Wimpey plc (OTC:TWODF, secteur Consumer Durables) jour -9.98 %, mois -9.98 %, prix 0.87 USD, capi 3131282113.1074996, PER 9.3, volume x8.88 la normale
 - Elmet Group Co. (NASDAQ:ELMT, secteur Producer Manufacturing) jour -8.07 %, mois 26.64 %, prix 22.77 USD, capi 759471549, PER None, volume x0.56 la normale
@@ -268,7 +268,7 @@ POSITIONS ET INDICES :
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -0.53 %, mois 119.09 %, prix 22.61 USD, capi 18178633445, PER None, volume x0.2 la normale
 - Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour 2.28 %, mois 117.46 %, prix 64.02 USD, capi 16637426892, PER None, volume x0.42 la normale
 - IQM Quantum Computers Oyj Sponsored ADR (NASDAQ:IQMX, secteur Electronic Technology) jour -1.17 %, mois 108.04 %, prix 13.46 USD, capi 3592879740, PER None, volume x0.14 la normale
-- Silicom Ltd. (NASDAQ:SILC, secteur Electronic Technology) jour -0.95 %, mois 104.8 %, prix 49.91 USD, capi 289622117, PER None, volume x0.27 la normale
+- Silicom Ltd. (NASDAQ:SILC, secteur Electronic Technology) jour -0.95 %, mois 104.8 %, prix 49.91 USD, capi 289622117, PER None, volume x0.28 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 11.15 %, mois 97.95 %, prix 2.89 USD, capi 681953997, PER None, volume x0.49 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
@@ -308,6 +308,23 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Closes at Record $157.05 as Valuation Tops $2 Trillion - PrimeXBT
+- [Bourse de Paris et Europe] CAC 40 : une sixième séance dans le vert avant Noël - Bourse Direct
+- [Bourse de Paris et Europe] Paris : le marché est désert, la voie est libre pour le secteur auto - Bourse Direct
+- [Intelligence artificielle] Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News
+- [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Motley Fool
+- [Rachats et fusions] Hyperscale Data Announces Intent to Launch a Cash Tender Offer to... - Quantisnow
+- [Rachats et fusions] NSSK lines up holders for a Kobayashi Pharmaceutical bid it has not yet decided on - Tokyo Brief
+- [Rachats et fusions] XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - PR Newswire
+- [Rachats et fusions] XIFR Stock Nearly Doubles In Value On Ares’ Acquisition Deal — Retail Calls Offer A ‘Steal’ - TradingView
+- [Rachats et fusions] Haveli Investments to acquire Commerce.com in $380M deal By Investing.com - Investing.com
+- [Rachats et fusions] XPLR Infrastructure agrees to $11 cash buyout - grafa.com
+- [Rachats et fusions] Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder - Quantisnow
+- [Rachats et fusions] Kobayashi Pharmaceutical: NSSK Weighs Tender Offer, Teaming With Founding Family to Take Japanese Drugmaker Private - BigGo Finance
+- [Crypto] XRP price at Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Can XRP and Dogecoin Rally While Bitcoin’s Dominance Remains High? - 24/7 Wall St.
+- [Crypto] SOL price on Dec 24, 2026 at 4pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus - The Motley Fool
 - [Anthropic (FR)] The “Hellish Scenario” Is a Bad Earnings Report From Anthropic, per the FT’s Robert Armstrong - TIKR.com
 - [Anthropic (FR)] Rick Heitzmann privilégie la cybersécurité pour 2027 - Brief IA
@@ -441,22 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Meet the BeInCrypto Traders' Choice Awards 2026 Winners - Yahoo Finance
 - [Marchés mondiaux] Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - Benzinga
 - [Banques centrales et taux] La BCE doit marquer une pause dans ses hausses de taux - Stournaras - TradingView
-- [Petites valeurs en croissance] Citigroup: No Longer A Turnaround, But Still Priced Like One - Seeking Alpha
-- [Petites valeurs en croissance] Uber Technologies (UBER) Expands Berlin Robotaxis, Is The Stock Cheap? - Simply Wall St
-- [Petites valeurs en croissance] Lumen Technologies (LUMN) Draws Fresh Valuation Attention As Modernization Frees Up Cash - Simply Wall St
-- [Crypto] Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Nasdaq
-- [Crypto] Zcash Is Up 39% in 2026 While Bitcoin Is Down 46%. Why Has ZEC Outperformed BTC in 2026? - 24/7 Wall St.
-- [Anthropic (FR)] Un nouvel acteur de Wall Street concurrence les altcoins pour 2027 - Yahoo Finance France
-- [Petites valeurs en croissance] DISV: International Small Caps With A Value Edge (Rating Upgrade) (BATS:DISV) - Seeking Alpha
-- [Petites valeurs en croissance] Should iShares Morningstar Mid-Cap Value ETF (IMCV) Be on Your Investing Radar? - Yahoo Finance
-- [Petites valeurs en croissance] The Best Low-Cost ETFs to Buy in 2027 and Hold for the Next Decade - The Motley Fool
-- [Petites valeurs en croissance] Holiday retail stocks: Revolve, Buckle, and small-cap value picks screened - Investing.com
-- [Petites valeurs en croissance] Value investing still works, but stock selection is key: Fund managers - Business Standard
-- [Petites valeurs en croissance] Why Jubilant Ingrevia Share Price is Rising - Equitymaster
-- [Petites valeurs en croissance] AMG GW&K Small Cap Core Fund Q3 2026 Commentary (GWETX) - Seeking Alpha
-- [Petites valeurs en croissance] ASX Growth Stocks - Stocks Down Under
-- [Petites valeurs en croissance] ITC shares down 25% YTD: Will market share gains lift stock in 2027? Target price - Business Today
-- [Petites valeurs en croissance] Innio (Nasdaq:INIO) - Stock Analysis - Simply Wall St
-- [Petites valeurs en croissance] Franklin Growth Opportunities Fund Q3 2026 Commentary (FRAAX) - Seeking Alpha
-
-Sources indisponibles ce passage : 1 (exemple : actu Crypto: HTTP Error 429: Too Many Requests)
