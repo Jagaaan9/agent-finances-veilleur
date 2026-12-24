@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T23:30:38.990261+00:00",
+ "mis_a_jour": "2026-12-24T23:40:39.650473+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45876.56,
+   "prix": 46036.82,
    "devise": "EUR",
-   "jour_pct": 4.23,
-   "mois_pct": -18.22,
-   "volume": 169.93133132,
-   "volume_relatif": 0.8,
+   "jour_pct": 4.59,
+   "mois_pct": -17.93,
+   "volume": 173.61347106,
+   "volume_relatif": 0.82,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shares advance on US-China trade truce extension and a rally by US stocks - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb25BbHNqMm1kOTdGcm9yWEZNYmo1aFJEa1BSclVTVnBmanhJZWtKNzh3UGUwcVNJd01mMEJjLWk5VEZKYVVpbWtiNk1RaFlmbW5TZ1dsSTZaRFh2WG9EV1h6MnZmS0o0bk12dnlmT3NNSWJKOVVRRjhrZ3VvZ2ZKejJMWVE5dUE2c1Z4Y2xzS09vZnczdnp5N1N6WDdKeDBzRVhmRmlFdDF2cDE0MTVUUE9nTThhWUVyMFNQYm1wZ2JCeVZ0dVNseGdjeDhRWHJrNE1BUzhOa3hKUjhsYjFSMmhZclZQNXpLZF9VVGR4bkFETU5xMVNPU3lScFhSRWc?oc=5",
+   "date": "Thu, 24 Dec 2026 08:24:59 GMT",
+   "vu_le": "2026-12-24T23:40:39.650473+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVDVCZEM5X29XbFhwbEZJQkVuVlMtRVF2SGx4NV9ENTVCMktxRi1qSXBOVGNoRG5RZ2Y2SnhtYkxIYzhvblhGZm00VXpaeE5DMGhHTUtIN0R6Q3ZtZlNYVjVpV2E1Q0Y1S2QxWmFqSjBmYUppRWpLR3FHTXRPdkhSbkowekN5NTJvMlJDRVl6ZEZidG5iM0R6Y2FtNlZDMmdFQ0hVZUpEdi12WnlmekR5QzhPOWNFZDVQT1hlTk1LMnlBLWF5WlZCdE91MTFiM2VLb0pLYXBvWXVvRDdyXzZrWDNIRWdhUDljZHFhR3VNNFE?oc=5",
+   "date": "Thu, 24 Dec 2026 11:50:43 GMT",
+   "vu_le": "2026-12-24T23:40:39.650473+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Organigram and Aurora shareholders approve $400 million merger with 94–95% majorities - MMJDaily",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOE9GSHZ0WGtsZUFsU2VibE1QSEpnallkRExvMmVqc1VQbmNVSzNhT0NwMlR4UzB4YnFXR2tLZXNrOGdDWFJ6Q2JROTM1Z1E5c2x5cHY5bXhndjJxM3pESWkxRnpMNHhkeFlxdmk4Rzd0clpvck04Sk1sUWZFZnNoNmt2MEhkb19tZ1pVTFdWZUdPVnpnaTRmbTZwQVFtQjFRcEsxMFFDbng4Q1ZCVXB4OE9ZcXpTNGJ1aDdpelJZWjZoZWs?oc=5",
+   "date": "Thu, 24 Dec 2026 14:03:12 GMT",
+   "vu_le": "2026-12-24T23:40:39.650473+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
@@ -6403,27 +6424,6 @@
    "titre": "What OpenAI’s New Cry for Help Means for Anthropic Stock - Barron's",
    "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZC02Ny1LNmN6dGtvRS1pcy1xNFFYTmwzd21VdFFJaXdQbnVMUVhWcFZRS0h3dDAxOVVxekdQSHFZUXJ1MFduT2ExUktVc1U1cGxkOU82R1M1QnR5WkxSVHl3ZE04T3dvRzZOWTQ3aVh2UHduZnJLRm5PTG9LYXJwU3dzQTJUV1FyV0ZWa1lNVG82eDJINTU4cnBYeTI3QQ?oc=5",
    "date": "Thu, 24 Dec 2026 11:28:00 GMT",
-   "vu_le": "2026-12-24T11:30:40.544148+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "What the Stock Market's Santa Claus Rally Period Could Tell Investors - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVzBYLVo2am94NXNkUGs2MEVNdjV5NkVYZXZsUG5fd04tcG5JOUJrRExpZS1BQjRqZ2xQWVRYODc3cXVOYmFERnczTGJXSmpGVm04LVltbldUYWhnQ2Zwai16OWNPcTJZZ1pKUGFmOEMycTlaM2M2dXI5am9IY3dSWGJFcHJDbml4X055dktsTWNNUDNSWmxQVTZBSU1Md1hi?oc=5",
-   "date": "Thu, 24 Dec 2026 11:01:00 GMT",
-   "vu_le": "2026-12-24T11:30:40.544148+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La chute du pétrole nourrit la confiance en Europe - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZEpKUy0tMWI4RGhUNjc2amQ4cG56OXM3LV9zU05XVE14cE1JRWR1SEx2V0RRVFU3MEZzalpCRGtKbHFNanpodmRMNFZleTBrclN5OGp0YzNEc3lfbndGQUNlZEVKbE02a0RBeWw3aWdoWTBaLVdDVURNcEdjOS1BczFtSnVfMGgyRURMSHdOT0VKeHlBTW1ISjM0NEZldDZEZnpqSEJaYjRVemFaaktVUElwWE5VNG5WQzc3aUh4V3NyZGxpS2ltVktmVGtwMTRHeDBub2JqMGlYN3JNcGtxanB2ZGdEejN1Z2VHNFdIMV9zaDlwYi1SQkI5WWs3aVdKSms3Ny1ucDdIc3QyR0xMZGUyR1ZueFd2RkE?oc=5",
-   "date": "Thu, 24 Dec 2026 08:53:00 GMT",
-   "vu_le": "2026-12-24T11:30:40.544148+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "DANONE Cours Action BN, Cotation Bourse Euronext Paris - Boursorama",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oMFc5d0lZMmZIRGlUcE12WENWbi1WQkpSZlZIWVlYR3VKc0hxQmpDWS1fanlJamFPcEhmcFpvRFJUZXdlUHYtYVBQV0JRckdx?oc=5",
-   "date": "Thu, 24 Dec 2026 06:54:14 GMT",
    "vu_le": "2026-12-24T11:30:40.544148+00:00"
   }
  ],
