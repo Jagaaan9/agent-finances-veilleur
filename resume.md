@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45131.52 EUR, jour 2.54 %, mois -19.54 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45138.87 EUR, jour 2.55 %, mois -19.53 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -24,7 +24,7 @@ POSITIONS ET INDICES :
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 25.16 %, mois 51.15 %, prix 9.825 USD, capi 587269553, PER None, volume xNone la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.75 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3674845557.5655603, PER 13.5, volume x2.58 la normale
-- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 18.94 %, mois 153.92 %, prix 24.3 USD, capi 9034562477, PER None, volume x1.88 la normale
+- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 18.94 %, mois 153.92 %, prix 24.3 USD, capi 9034562477, PER None, volume x1.89 la normale
 - Eos Energy Enterprises, Inc. Class A (NASDAQ:EOSE, secteur Producer Manufacturing) jour 17.01 %, mois 37.6 %, prix 1.72 USD, capi 538555111, PER None, volume x1.35 la normale
 - Enovix Corporation (NASDAQ:ENVX, secteur Producer Manufacturing) jour 16.81 %, mois 25.79 %, prix 1.39 USD, capi 252525580, PER None, volume x1.05 la normale
 - Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9393108734.202723, PER 22.7, volume x885.43 la normale
@@ -261,7 +261,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.75 la normale
-- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 18.94 %, mois 153.92 %, prix 24.3 USD, capi 9034562477, PER None, volume x1.88 la normale
+- Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 18.94 %, mois 153.92 %, prix 24.3 USD, capi 9034562477, PER None, volume x1.89 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -2.88 %, mois 139.67 %, prix 2.36 USD, capi 563905345, PER None, volume x0.33 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.95 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -4.86 %, mois 129.57 %, prix 2.64 USD, capi 432440592, PER None, volume x0.48 la normale
@@ -287,7 +287,7 @@ POSITIONS ET INDICES :
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGM, secteur Technology Services) jour 1.04 %, mois 5.4 %, prix 43.74 USD, capi 3515914909912, PER 2.3, volume x0.18 la normale
 - Alphabet Inc. Depository Shs Repr 1/20th Conv Pfd Registered Shs (NASDAQ:GOOGN, secteur Technology Services) jour 0.82 %, mois 3.93 %, prix 43.07 USD, capi 3515914909912, PER 2.2, volume x0.08 la normale
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour 0.79 %, mois 19.45 %, prix 57.72 USD, capi 1866618267539, PER 2.0, volume x0.28 la normale
-- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -1.41 %, mois 13.56 %, prix 760.19 USD, capi 871769074483, PER 6.9, volume x0.36 la normale
+- Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -1.41 %, mois 13.56 %, prix 760.19 USD, capi 871769074483, PER 6.9, volume x0.37 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.81 %, mois -1.04 %, prix 311.5 USD, capi 820556790285, PER 13.1, volume x0.2 la normale
 - SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour -2.4 %, mois 4.59 %, prix 124.43 USD, capi 617510869561.5231, PER 6.9, volume x0.43 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 0.13 %, mois 5.14 %, prix 45.83 USD, capi 414440307551.6583, PER 12.3, volume x0.43 la normale
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Trump Says He’ll Sign AI Chip Export Control Bill—But Warns It ‘Can Cause Lots Of Problems’ - Forbes
 - [Intelligence artificielle] Trump says he will sign law restricting China’s AI chip access despite doubts - The Independent
 - [Anthropic] Anthropic Stock Smashes Record as Wall Street Support Grows - GuruFocus
 - [Marchés mondiaux] Wall Street continues Santa rally, even with some coal in the stocking - Courthouse News
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Dow Jones Top Financial Services Headlines at 4 PM ET: European Defense Stocks Regain Momentum as Russia Threats Escalate | Private ... - Moomoo
 - [Banques centrales et taux] L'inflation aux États-Unis reste élevée, les rendements obligataires dépassent les 5 % dans un contexte de perspectives de hausse des taux d'intérêt de la Fed. - Vietnam.vn
 - [Marchés mondiaux] Santa Rally remains on track as China trade truce boosts stocks globally - Yahoo Finance Australia
-- [Marchés mondiaux] Chasing the Santa Claus Rally: Wall Street, Tech Leaders, and Asia Amid Sticky Inflation and Truce - Moomoo
