@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T22:40:39.221248+00:00",
+ "mis_a_jour": "2026-12-24T22:50:40.800584+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45850.8,
+   "prix": 45817.69,
    "devise": "EUR",
-   "jour_pct": 4.17,
-   "mois_pct": -18.26,
-   "volume": 165.34987985,
-   "volume_relatif": 0.78,
+   "jour_pct": 4.1,
+   "mois_pct": -18.32,
+   "volume": 167.6347143,
+   "volume_relatif": 0.79,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic atteint un sommet historique après son introduction en bourse et talonne la capitalisation boursière de SpaceX - 재경일보",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4ZWU5NC1sMlc5X2UtdmszS0dvZUIzUmcyUzlsVjVRNWl5YWRlckxRYzhHRENXR3FGWkhFV3JuTXZic0gzc0Jmc0I0UFlJcGotaXhwbDBVaEZjYnlQUVctUw?oc=5",
+   "date": "Thu, 24 Dec 2026 22:46:00 GMT",
+   "vu_le": "2026-12-24T22:50:40.800584+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa1lJOEZYdVY2d3AwY21LR2xTdGdqM294ZHItWTBsdXFmMk5qUzhaM1ktbVFfdnVpQ1BZLWd6VzJxUDA4LW5ISlZ5ZlN5ZkE4WE9ua2pCUWhKLVJ0cnhxLUowZnVtNGtlNDlNOVloUmN6LTY1TmQ2ZE56eUlqeGVYWTJDVnFiNUt6SGNPUGJqaEZzcWxSODFjdG9abWxTS2pPRTZmNzZLdGY5eGhuMUVfdHZia29xbTlSVUtUc0NLS0oteTI4SnhxNE13REZwcktfRjFjVzNBZTc?oc=5",
+   "date": "Thu, 24 Dec 2026 21:57:00 GMT",
+   "vu_le": "2026-12-24T22:50:40.800584+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMingJBVV95cUxQcFY4MWhvQ1RDU2Z0ZXhDXzhnRmZldGVLWWc2blBSdVBaOFBEbW5rQi1LNGY5UkoxTmp4QzJZemt3cnFPVDZENDlKdF9sU01hbXJiaGR1WTdpLUZzNmJoa0c4QTNoOHNQY2dSV004T3gtV0twTWR5WGdzTHo5WV8tSF9uQlM5ZTVFX2psNjlCUkcyT2lYMVlhNGExeTZFX1VnWnF5R1B5U0lnZE1EWEtqSEdrUHdNbUpKb1F2a2c5RDZQdDcxTHAyU0kzUUIxbFVIZDRWY3U3ay1OMkhSSXFhd1pGMHFlbEdXdjlRODc4YnFCeFJOMmtDa0p4Y3pQU3I1N1JDdDBOYms3aGZqNTJzNnR6RHhiQWY5VmVGWkhB?oc=5",
+   "date": "Thu, 24 Dec 2026 22:42:03 GMT",
+   "vu_le": "2026-12-24T22:50:40.800584+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - Quantisnow",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNTFZQjBqcmFycDUycVhYWEZaOFRGcW1GRV9JdHltYnNhSURteXhHMFktS0F4NzdVb1ZrSG1DUllYYmcxRFltT1RPQ0RORXpiRDYzNnd5bDlXaHI3RmV4c092ZWVIWlNvZXhLUFRveWVaMVpHYlVHdGItLUpWZ2J0Ml9qdjlDQndMOTRlNVBUbVV2QzVJaHFCcW1sVWVwaVE?oc=5",
+   "date": "Thu, 24 Dec 2026 12:39:01 GMT",
+   "vu_le": "2026-12-24T22:50:40.800584+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Generac Stock Surges 6.4% on US Grid Rule and AI Demand - Stocks Down Under",
+   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PcVczdFp1RUItVVVZanQ0SndlMDNXZVpRZnh0X2p0TkljNmRiSlBfcWJFVlJOdHRjb0dMV2JOOVo3RUNNUjNxbG1pWUFXNnVsUDZEay02ZEtmeWxEcEVkYlc5NFRTR2JMM0dkMVZZU2QzSkZUMHJEcnFUUXN6dw?oc=5",
+   "date": "Thu, 24 Dec 2026 20:30:00 GMT",
+   "vu_le": "2026-12-24T22:50:40.800584+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Will Bitcoin Outperform Altcoins in 2026? Manifold Traders Split at 49% - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UTTNmb0Ixd3VhVXpRVDhhdTZOdl9NY29kUWFCZ0tTZHVQRng4RDE1QmRlbUJ0d1ZPNkxrWlg5SWRHUFF1SElFRUM3VlV5Q0VCaG5HMF9vZE5yclpyQmJTMnF6elRhbWI4a1Q4LS1hVXNnc3A5aFNr?oc=5",
+   "date": "Thu, 24 Dec 2026 18:18:31 GMT",
+   "vu_le": "2026-12-24T22:50:40.800584+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "L’action Anthropic dépasse les 2.000 milliards $ portée par ses agents IA - Investing.com France",
@@ -6382,48 +6424,6 @@
    "titre": "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points - The Tribune",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVGxiaVhoSWx0THVzcTRBRTJ3WFF6MTdoeDBGUTFxRmlKR1gyMDlZb1hoVVpwM3dYcWxLMXlJQU5GejB6bll5SjBWbExWTWxab3dSdm1hdm9zcGZCVGFEa2F3ZF9zQlBlT0lOYVJRNDFudldLd1lQR2hhWDl3bks1dmhBNE5HNE16eEFHZzZKdldVZXlSZ0JaYzgzUXFvRXhXd0NONmE1RmpFOTNQeEpiWjhiWjlDWk1PX05MQ2JfWdIBwwFBVV95cUxNR1RfYnVjTzFyVG50MVJfSUxZSVZsajJzSlBhYkFzeUJhcW9YcGNjWjZreDNJLVNYclBLdlVFbS02akx4bGY2WEc4cjVxaS0zWFRLaUpBS2lxamFhN2h3XzROc2RRUW45cG1vcENWSlpvb09pRWNIMlY0YlJGa3pybEZVWmhRanpmWFkwNnFjUmRVMC1DdWtQekdCYjNyeUFwajExVWRFZFZ5d0pWd3lEQ1IzN0JOTmJoZFRDbkNLb055YXc?oc=5",
    "date": "Thu, 24 Dec 2026 10:32:36 GMT",
-   "vu_le": "2026-12-24T11:10:40.968838+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Carlsberg India set for debut as liquor makers prepare to tap IPO market - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWjN0aXpQdURuX0I0cHdTbkh5cjNxN3Vzc0lsVnRSTXJWZ0c5dnhaMUVhMHpIYl8wb2hULWliMnFPWTIxTmNYaUl5NDlxcVNvaXhxUGJ4T2gtXzBObTJ3TkhGVlJpQW90Z1hsS2ZjRHRuaVVKYXpUVDRlLXlqS1gxWFBfcVl0cE9lWVZYUk5Td29FWXZZYmtWUWZ1a2UwVXdJRWtKNEx2bTdvMk54UTNjM29rUkVfOFdiMHcyQkxkMXh1X0xERk15NHRubEJnSVFTNlhRatIB2gFBVV95cUxPaUpHbURqY3FQN0J3c3p3RkZIMHh6c3EyamJjZ0FGYmVaN041MWNIOGYwd3d0SEt3X1Fvc1F0a1JFSmF5RF9XS2hOUzVaTUNOeXpycncyU0dlanFRSGhYSnRZTDFKcUxuc2dIbE13Z2VpQWxvUnBEMnhqRVUwYVNfaVNLSjh6dWVNSzhnNXhnODdQQmM5UlVOZ2tHUm5YeWZsVXRKZjJ5QWtLV1pUNTN3cjFSX1RzOE5qQTJ1ZDNKNU1tS0xOVWFzNTVVcTRxLWY5dTNoWEo5ZDc0Zw?oc=5",
-   "date": "Thu, 24 Dec 2026 03:20:20 GMT",
-   "vu_le": "2026-12-24T11:10:40.968838+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "What Should You Know About the Aircraft and Defence Stocks in the iShares U.S. Aerospace & Defense ETF (CBOE:ITA)? - Kalkine",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOS21pYXdZUUtvYW9nY3AwV0FneXhPSEpmQzlBdTB2c08wcUJUY1BrZWRaaHZ6TmZlQnEzUV9ZVmxabHZ0WmlDblhFNnNKUURSUDNLWVBEWnBQMGJrWXlRVmpfNUhCTGFDeEw4T3A4TGlMTHJ2RWVSQzR5RnRkM09DZlBGZVF1Sl9rd3JGS2lFVS14b3ZFYWN3UE95Y2tlVVRuMEpnOWJsaWdjZjJ5STVmbDVLZ1JKZGdSajBPSTFRYzVOUWg3QTNwUUE1dEp4TFNiSUFwcnNad0NFQkhUdXJRMWdOdnhMU3M?oc=5",
-   "date": "Thu, 24 Dec 2026 09:57:00 GMT",
-   "vu_le": "2026-12-24T11:10:40.968838+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 24, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcmxTTE54TGVlWllyQUp1UzRtNjZoV3ROLXMzaGlGcE9aNE5EX2hna0NmaWhHODgweFd1UE5sN2l6NXVoS0tOdHBTVWtWZUZRdzlBN0pjcUlVRnV2aFlGbTJ4d0tfU2d3bTVpckdXa21RdjBuZXY1OXBpd0E3TGduNTdiajc1SVdTcVdrTkVGXzlhQ21tc3N4RlhERzN5NDQtRmp4THVxUW1WeVp2b0E?oc=5",
-   "date": "Thu, 24 Dec 2026 11:08:16 GMT",
-   "vu_le": "2026-12-24T11:10:40.968838+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZElPOHpaRUlXYjFxVjdQYk9UWE1Rc09taFZDd1Uta0VuLURKdHlmaktFb0JmV2p6dUktTjFjVzUwd0N4SG56c296RnNTNGFYZkxlRTk5dTMxRFRueTR4Q0tEaVNoQ1VvdjVxMktvWS1VcktVckduQjdLaTQwQzBhbVYwMUJZUFdnLUJmQUNwYWQ2bXJjT2tBcm5DZmd6TV9WSGI2YVE1OVVOZ0d3SkNJdl9kR2xmRUo5bXk0?oc=5",
-   "date": "Thu, 24 Dec 2026 11:04:03 GMT",
-   "vu_le": "2026-12-24T11:10:40.968838+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 24, 2026 at 7am EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVWM1VUlINlBESXFnSnBjWGFnSk5XZ2h1Y1ZDa3F5VkxUZ3g1dHRpdGJIVmxGa2hEMUQydlU2Vk9Mcl9EcS00X2NsdEZSdE1RMVdvek5vd2J2c1NYMU5XNzdxZHhXQklmNjJOZ00yZEhaMjJXcDd6WGVEZ0NseEZGeUJ0V1EzOXNBd25tUktBem1Ndm9rRFcyVGJReVVqXzUzNFB6TW1VUVNvOTVjQ3c?oc=5",
-   "date": "Thu, 24 Dec 2026 11:04:16 GMT",
-   "vu_le": "2026-12-24T11:10:40.968838+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Structure and Systemic Risk: How Interconnected Lending, Staking, and Derivatives Create Financial Contagion - TheXboxHub",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTGo5WTN6eHRoUjFxTS1rR3VGSmZVbm5BYTdtUjl2T1BRUE9TdEZsdmpfdkVlOVdNSkVqMktPYXVzRHg4bldqT1Y1Z2EzdWk0dm1Rc1JhdUhhSUI2SDVqMWp6Xy1aUXRXb2dDRjVNeUczQk1HVVFNWFR0eDhDU3lnUXNYVldaU2pGU3M5YmROVkZaTTkyQ2lGcU5MOEEybDdyNVZObEx3di1ueWJxTDMtNEpQOFA5bmdDVGtsVU1laWZnZXROQkhIRXZMYUxwVV9Qb0tmbUZGZUdPdDdEN3NFeQ?oc=5",
-   "date": "Thu, 24 Dec 2026 10:17:38 GMT",
    "vu_le": "2026-12-24T11:10:40.968838+00:00"
   }
  ],

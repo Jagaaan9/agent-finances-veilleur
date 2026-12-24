@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45850.8 EUR, jour 4.17 %, mois -18.26 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45817.69 EUR, jour 4.1 %, mois -18.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic atteint un sommet historique après son introduction en bourse et talonne la capitalisation boursière de SpaceX - 재경일보
+- [Intelligence artificielle] Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News
+- [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail
+- [Rachats et fusions] XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - Quantisnow
+- [Petites valeurs en croissance] Generac Stock Surges 6.4% on US Grid Rule and AI Demand - Stocks Down Under
+- [Crypto] Will Bitcoin Outperform Altcoins in 2026? Manifold Traders Split at 49% - shattered.io
 - [Anthropic (FR)] L’action Anthropic dépasse les 2.000 milliards $ portée par ses agents IA - Investing.com France
 - [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Index Rises 0.46% to 22,697.41 as Trade Truce Lifts Banks and Robotics Stocks - BBN Times
 - [Rachats et fusions] Wendy’s to take over 163 Meritage locations in court-approved deal - AL.com
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] 5 Factors Warming Wall Street's Christmas: ETFs in Focus - TradingView
 - [Crypto] XRP price at Dec 24, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Stock Soars To New All-Time High - Forbes
-- [Intelligence artificielle] 2 AI Chip Stocks That Could Help Make You a Fortune in 2027 - The Globe and Mail
-- [Défense, énergie, matières premières] Why AI debt could drag U.S. stocks and boost the TSX - BNN Bloomberg
-- [Défense, énergie, matières premières] ATI vs. HWM: Which Aerospace & Defense Stock Holds the Edge? - The Globe and Mail
-- [Crypto] Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks - Yahoo Finance
-- [Marchés mondiaux] S&P 500 Extends Winning Streak as Tech Stocks Fuel Year-End Rally - Yahoo Finance
-- [Banques centrales et taux] Sensex, Nifty Fall In Early Trade As US Inflation Data Strengthens Fed Rate Hike Bets - TradingView
