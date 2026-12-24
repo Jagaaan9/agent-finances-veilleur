@@ -14,11 +14,11 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45188.35 EUR, jour 2.67 %, mois -19.44 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45195.7 EUR, jour 2.68 %, mois -19.43 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.03 , jour 0.24 %, mois 1.74 %
 
 ÉCRAN États-Unis : plus fortes hausses :
-- XPLR Infrastructure, LP (NYSE:XIFR, secteur Utilities) jour 95.64 %, mois 69.5 %, prix 10.78 USD, capi 1063731041.9999999, PER 6.7, volume x8.85 la normale
+- XPLR Infrastructure, LP (NYSE:XIFR, secteur Utilities) jour 95.64 %, mois 69.5 %, prix 10.78 USD, capi 1063731041.9999999, PER 6.7, volume x8.92 la normale
 - Commerce.com, Inc. (NASDAQ:CMRC, secteur Technology Services) jour 28.0 %, mois 21.28 %, prix 4.16 USD, capi 270896173, PER None, volume x41.14 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.95 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 25.16 %, mois 51.15 %, prix 9.825 USD, capi 587269553, PER None, volume xNone la normale
@@ -32,7 +32,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : plus fortes baisses :
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -31.85 %, mois 86.18 %, prix 2.29 USD, capi 879924890, PER None, volume x0.89 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 342508507.2447, PER 4.0, volume x22.53 la normale
-- AMTD Digital, Inc. Sponsored ADR (NYSE:HKD, secteur Technology Services) jour -14.41 %, mois -46.55 %, prix 0.5505 USD, capi 202144469, PER 3.4, volume x3.5 la normale
+- AMTD Digital, Inc. Sponsored ADR (NYSE:HKD, secteur Technology Services) jour -14.41 %, mois -46.55 %, prix 0.5505 USD, capi 202144469, PER 3.4, volume x3.57 la normale
 - TOP Financial Group Limited Class A (NASDAQ:TOP, secteur Finance) jour -12.11 %, mois -55.18 %, prix 7.62 USD, capi 1072535406, PER None, volume x0.41 la normale
 - WhiteFiber, Inc. (NASDAQ:WYFI, secteur Technology Services) jour -11.23 %, mois 13.85 %, prix 8.14 USD, capi 415288673, PER None, volume x1.9 la normale
 - APT Satellite Holdings Limited (OTC:ASEJF, secteur Communications) jour -10.37 %, mois -10.37 %, prix 0.2078 USD, capi 206149226.89584002, PER 11.3, volume x46.3 la normale
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Les bourses en direct | Wall Street portée par l’optimisme commercial, les marchés mondiaux en réussite pour le premier jour du rallye de Noël - L'Echo
+- [Intelligence artificielle] Trump to sign bill restricting AI chip exports to China - Anadolu Ajansı
+- [Intelligence artificielle] Trump to Sign AI Chip Export Controls Bill - CASRAI
+- [Petites valeurs en croissance] What Is Drawing Fresh Attention To Linde (LIN)? - Simply Wall St
+- [Pays émergents] 5 Best Small-Cap Stocks To Buy In India December 2026 | Top Picks & Guide - Samco
+- [Crypto] Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? - Yahoo Finance
 - [Anthropic] Jefferies Doubles Down on Anthropic Stock After Breakthrough - Yahoo Finance
 - [Résultats d'entreprises] Ford raises warning over Bronco Sport, Escape exhaust leak (F) - Seeking Alpha
 - [Défense, énergie, matières premières] IPO Stock Of The Week: Defense Supplier Elmet Poised To Hit New Buy Point - Investor's Business Daily
@@ -452,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] 3 Defense Stocks for Trade War Risk in 2026 - Simply Wall St
 - [Crypto] Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - The Motley Fool
 - [Anthropic (FR)] Anthropic : bientôt 3.000 milliards de dollars ? - Boursier.com
-- [Bourse de Paris et Europe] Les marchés européens fêtent Noël avec une sixième séance consécutive dans le vert - Le Revenu
-- [Banques centrales et taux] Que pouvons-nous tirer de la décision du président de la Fed de relever les taux d'intérêt à deux reprises en sept mois ? - Vietnam.vn
-- [Banques centrales et taux] La Fed relèvera ses taux d'intérêt dès le début de 2027 en raison d'une inflation toujours élevée. - Vietnam.vn
-- [Banques centrales et taux] Le prix de l'or mondial inverse les perspectives, la Fed devient une source de grande inquiétude - Laodong.vn
-- [Rachats et fusions] Alpha Modus Holdings, Inc. Proposes Acquisition of 51% Controlling... - Quantisnow
-- [Rachats et fusions] KKR’s $250 Million DOJ Antitrust Settlement Draws Judge Scrutiny - Bloomberg.com
-
-Sources indisponibles ce passage : 2 (exemple : actu Intelligence artificielle: HTTP Error 429: Too Many Requests)
