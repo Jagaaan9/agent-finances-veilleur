@@ -11,11 +11,11 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.39 USD, jour -1.85 %, mois -41.97 %
-- Gold (TVC:GOLD) : 3635.74 USD, jour 0.28 %, mois 0.03 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.59 USD, jour -0.75 %, mois 0.82 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07072 USD, jour 0.29 %, mois -1.79 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45300.06 EUR, jour 2.92 %, mois -19.24 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.024 , jour 0.12 %, mois 1.62 %
+- Gold (TVC:GOLD) : 3635.17 USD, jour 0.27 %, mois 0.02 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.71 USD, jour -0.61 %, mois 0.96 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0707 USD, jour 0.29 %, mois -1.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45101.14 EUR, jour 2.47 %, mois -19.6 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.022 , jour 0.08 %, mois 1.58 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 567481181.1295501, PER 0.1, volume x6.29 la normale
@@ -272,7 +272,7 @@ POSITIONS ET INDICES :
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour 8.42 %, mois 96.19 %, prix 2.06 USD, capi 304329573, PER 9.6, volume x0.9 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour 2.19 %, mois 80.56 %, prix 155.32 USD, capi 1603178823331.5063, PER None, volume x0.12 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour 1.99 %, mois 80.21 %, prix 155.0155 USD, capi 1603178823331.5063, PER None, volume x0.14 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.49 %, mois 42.62 %, prix 691 GBX, capi 8568166555, PER 54.2, volume x0.12 la normale
 - Imperial Brands PLC (LSE:IMB, secteur Consumer Non-Durables) jour 4.87 %, mois 36.62 %, prix 3835 GBX, capi 27249761180, PER 15.9, volume x1.1 la normale
 - Fincantieri S.p.A. (LSIN:0QWN, secteur Producer Manufacturing) jour 1.63 %, mois 32.24 %, prix 14.335 EUR, capi 4555277564.657856, PER 26.7, volume x0.74 la normale
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Bourses européennes : Londres et Paris ouvrent en hausse - Bourse Direct
+- [Banques centrales et taux] Stournaras, de la BCE, juge « très probable » une pause sur les taux lors de la prochaine réunion - Zonebourse
+- [Rachats et fusions] Commerce.com Agrees to $4.15 Per Share Cash Tender Offer in Merger Deal - Kalkine Media
+- [Pays émergents] Fixed Income and Global Stocks Gain Weight on Santander Brazil’s Radar - Citywire
+- [Pays émergents] Petrobras, EDF to develop $212M wind farm in Brazil (PBR:NYSE) - Seeking Alpha
 - [Marchés mondiaux] Stock Market Today: A Holiday-Shortened Day Starts the ‘Santa Claus Rally’ Period - 24/7 Wall St.
 - [Marchés mondiaux] Santa Rally or Year-End Sell-Off? What Lies Ahead for US Stocks - TradingView
 - [Banques centrales et taux] La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Zonebourse Suisse
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Prediction: Bitcoin Will Hit a Price of $100,000 in 2027 - The Motley Fool
 - [Rachats et fusions] Commerce.com, Inc. Enters Into Agreement and Plan of Merger With Haveli Investments for $4.15 per Share in Cash - Nasdaq
 - [Rachats et fusions] Haveli Investments to Take BigCommerce Parent Private in $380 Million Deal - Distribution Strategy Group
-- [Rachats et fusions] CMRC: Commerce.com Inc. filed SEC Form 8-K: Entry into a Material... - Quantisnow
-- [Rachats et fusions] ACGC: Amendment: SEC Form S-4/A filed by ACP Holdings Acquisition Corp. - Quantisnow
-- [Rachats et fusions] Proofpoint’s $6.3 Billion Acquisition of Varonis Wins Shareholder Approval, Strengthening the AI Cybersecurity Landscape. - CXO Digitalpulse
-- [Rachats et fusions] GLND: Greenland Energy seeks shareholder vote on 80 Mile all-share deal - Quantisnow
-- [Défense, énergie, matières premières] Which of the Top 3 Clean Energy Stocks Short Sellers Target Has the Strongest Defense Against the Bears: Fluence Energy (NASDAQ:FLNC), Canadian Solar (NASDAQ:CSIQ) or Eos Energy (NASDAQ:EOSE)? - kalkine.com
