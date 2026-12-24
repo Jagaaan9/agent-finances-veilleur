@@ -14,13 +14,13 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45138.87 EUR, jour 2.55 %, mois -19.53 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45099.41 EUR, jour 2.47 %, mois -19.6 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - XPLR Infrastructure, LP (NYSE:XIFR, secteur Utilities) jour 95.64 %, mois 69.5 %, prix 10.78 USD, capi 1063731041.9999999, PER 6.7, volume x8.94 la normale
 - Commerce.com, Inc. (NASDAQ:CMRC, secteur Technology Services) jour 28.0 %, mois 21.28 %, prix 4.16 USD, capi 270896173, PER None, volume x41.32 la normale
-- Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.95 la normale
+- Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.96 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 25.16 %, mois 51.15 %, prix 9.825 USD, capi 587269553, PER None, volume xNone la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.75 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3674845557.5655603, PER 13.5, volume x2.58 la normale
@@ -34,12 +34,12 @@ POSITIONS ET INDICES :
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 342508507.2447, PER 4.0, volume x22.53 la normale
 - AMTD Digital, Inc. Sponsored ADR (NYSE:HKD, secteur Technology Services) jour -14.41 %, mois -46.55 %, prix 0.5505 USD, capi 202144469, PER 3.4, volume x3.58 la normale
 - TOP Financial Group Limited Class A (NASDAQ:TOP, secteur Finance) jour -12.11 %, mois -55.18 %, prix 7.62 USD, capi 1072535406, PER None, volume x0.41 la normale
-- WhiteFiber, Inc. (NASDAQ:WYFI, secteur Technology Services) jour -11.23 %, mois 13.85 %, prix 8.14 USD, capi 415288673, PER None, volume x1.9 la normale
+- WhiteFiber, Inc. (NASDAQ:WYFI, secteur Technology Services) jour -11.23 %, mois 13.85 %, prix 8.14 USD, capi 415288673, PER None, volume x1.91 la normale
 - APT Satellite Holdings Limited (OTC:ASEJF, secteur Communications) jour -10.37 %, mois -10.37 %, prix 0.2078 USD, capi 206149226.89584002, PER 11.3, volume x46.3 la normale
 - Taylor Wimpey plc (OTC:TWODF, secteur Consumer Durables) jour -9.98 %, mois -9.98 %, prix 0.87 USD, capi 3131282113.1074996, PER 9.3, volume x8.88 la normale
 - Elmet Group Co. (NASDAQ:ELMT, secteur Producer Manufacturing) jour -8.07 %, mois 26.64 %, prix 22.77 USD, capi 759471549, PER None, volume x0.55 la normale
 - InSilico Medicine Cayman TopCo (OTC:ISLMF, secteur Health Technology) jour -7.99 %, mois -20.84 %, prix 3.57 USD, capi 2261069853.48, PER None, volume x0.15 la normale
-- General Fusion Group Ltd. (NASDAQ:GFUZ, secteur Producer Manufacturing) jour -7.96 %, mois 5.33 %, prix 4.74 USD, capi 420701820, PER None, volume x1.5 la normale
+- General Fusion Group Ltd. (NASDAQ:GFUZ, secteur Producer Manufacturing) jour -7.96 %, mois 5.33 %, prix 4.74 USD, capi 420701820, PER None, volume x1.52 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
 - NEC Corporation (OTC:NIPNF, secteur Technology Services) jour 0.49 %, mois 36.42 %, prix 35.755 USD, capi 47908635866.55332, PER 23.8, volume x910.31 la normale
@@ -263,7 +263,7 @@ POSITIONS ET INDICES :
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.75 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 18.94 %, mois 153.92 %, prix 24.3 USD, capi 9034562477, PER None, volume x1.89 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -2.88 %, mois 139.67 %, prix 2.36 USD, capi 563905345, PER None, volume x0.33 la normale
-- Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.95 la normale
+- Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.96 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -4.86 %, mois 129.57 %, prix 2.64 USD, capi 432440592, PER None, volume x0.48 la normale
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -0.53 %, mois 119.09 %, prix 22.61 USD, capi 18178633445, PER None, volume x0.2 la normale
 - Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour 2.28 %, mois 117.46 %, prix 64.02 USD, capi 16637426892, PER None, volume x0.42 la normale
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] The year in data: 5 charts that show how crypto changed in 2026 - The Block
+- [Crypto] HYPE price on Dec 24, 2026 at 4pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Trump Says He’ll Sign AI Chip Export Control Bill—But Warns It ‘Can Cause Lots Of Problems’ - Forbes
 - [Intelligence artificielle] Trump says he will sign law restricting China’s AI chip access despite doubts - The Independent
 - [Anthropic] Anthropic Stock Smashes Record as Wall Street Support Grows - GuruFocus
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] ERock (NYSE:EROC) - Stock Analysis - Simply Wall St
 - [Défense, énergie, matières premières] Origin Energy (ASX:ORG): ASX 50 Energy Retailer Fits a Defensive Utilities Theme - Kalkine Media
 - [Défense, énergie, matières premières] Dow Jones Top Financial Services Headlines at 4 PM ET: European Defense Stocks Regain Momentum as Russia Threats Escalate | Private ... - Moomoo
-- [Banques centrales et taux] L'inflation aux États-Unis reste élevée, les rendements obligataires dépassent les 5 % dans un contexte de perspectives de hausse des taux d'intérêt de la Fed. - Vietnam.vn
-- [Marchés mondiaux] Santa Rally remains on track as China trade truce boosts stocks globally - Yahoo Finance Australia
