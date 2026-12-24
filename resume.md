@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 152.91 USD, jour 10.92 %, mois 63.29 %
@@ -10,12 +10,12 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 60615.17 JPY, jour 0.7 %, mois 6.32 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
-- VOLATILITY S&P 500 (TVC:VIX) : 15.42 USD, jour -1.66 %, mois -41.86 %
-- Gold (TVC:GOLD) : 3642.691 USD, jour 0.47 %, mois 0.23 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.72 USD, jour -0.6 %, mois 1.0 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07001 USD, jour 0.22 %, mois -1.85 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45426.28 EUR, jour 3.21 %, mois -19.02 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
+- VOLATILITY S&P 500 (TVC:VIX) : 15.45 USD, jour -1.47 %, mois -41.74 %
+- Gold (TVC:GOLD) : 3639.48 USD, jour 0.39 %, mois 0.14 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.77 USD, jour -0.54 %, mois 1.02 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07005 USD, jour 0.23 %, mois -1.85 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45359.01 EUR, jour 3.05 %, mois -19.14 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.032 , jour 0.28 %, mois 1.78 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 567481181.1295501, PER 0.1, volume x6.29 la normale
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Wall Street ticks higher on China trade truce extension ahead of holiday weekend - Boston Herald
+- [Bourse de Paris et Europe] Les Bourses européennes terminent en hausse avant Noël - Zonebourse
 - [Anthropic (FR)] Pour ce gérant star de Wall Street, Nvidia remontera la pente en Bourse et signera la meilleure performance des « 9 magnifiques » sur la première partie de 2027 - BFM Bourse
 - [Anthropic (FR)] Les Bourses européennes terminent en hausse avant Noël - Le Figaro
 - [Marchés mondiaux] Canada stock futures edge higher on Christmas Eve on bullion rally, trade truce - Investing.com
@@ -456,5 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Indian shares subdued as US inflation data reinforces rate hike bets - Business Recorder
 - [Anthropic] Jefferies Backs Anthropic Stock at $165 as Michael Burry Weighs a Short - Yahoo Finance
 - [Anthropic (FR)] Wall Street : en ordre dispersé après une série de statistiques... - Fortuneo
-- [Bourse de Paris et Europe] La Bourse de Paris dans le vert - Bourse Direct
-- [Intelligence artificielle] Could Nvidia Stock Really Fall to $62 a Share? - Nasdaq
+
+Sources indisponibles ce passage : 1 (exemple : actu Pays émergents: HTTP Error 429: Too Many Requests)

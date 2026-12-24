@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T13:50:41.604572+00:00",
+ "mis_a_jour": "2026-12-24T14:00:39.373579+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -132,10 +132,10 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 15.42,
+   "prix": 15.45,
    "devise": "USD",
-   "jour_pct": -1.66,
-   "mois_pct": -41.86,
+   "jour_pct": -1.47,
+   "mois_pct": -41.74,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3642.691,
+   "prix": 3639.48,
    "devise": "USD",
-   "jour_pct": 0.47,
-   "mois_pct": 0.23,
+   "jour_pct": 0.39,
+   "mois_pct": 0.14,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.72,
+   "prix": 87.77,
    "devise": "USD",
-   "jour_pct": -0.6,
-   "mois_pct": 1.0,
+   "jour_pct": -0.54,
+   "mois_pct": 1.02,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.07001,
+   "prix": 1.07005,
    "devise": "USD",
-   "jour_pct": 0.22,
+   "jour_pct": 0.23,
    "mois_pct": -1.85,
-   "volume": 69586,
+   "volume": 70581,
    "volume_relatif": 0.34,
    "capitalisation": null,
    "per": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45426.28,
+   "prix": 45359.01,
    "devise": "EUR",
-   "jour_pct": 3.21,
-   "mois_pct": -19.02,
-   "volume": 51.4661007,
+   "jour_pct": 3.05,
+   "mois_pct": -19.14,
+   "volume": 52.04595118,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -202,10 +202,10 @@
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.028,
+   "prix": 5.032,
    "devise": "",
-   "jour_pct": 0.2,
-   "mois_pct": 1.7,
+   "jour_pct": 0.28,
+   "mois_pct": 1.78,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street ticks higher on China trade truce extension ahead of holiday weekend - Boston Herald",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWQlZHSTkxMUY0QmdrZ3cwdHZfVG5KQjdaaVhDZmh6ZU8waUdpU3dvMkNKZWtZNzgxQzh0YkV6aDZ4MWgyR2V4enJZYUJodGt2OU03Q3I0Wnk3WDFtbFl3a3BUR1g5Y3pfallKSURTYmtZSWtWQndqQkdB?oc=5",
+   "date": "Thu, 24 Dec 2026 13:01:01 GMT",
+   "vu_le": "2026-12-24T14:00:39.373579+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Les Bourses européennes terminent en hausse avant Noël - Zonebourse",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaURLcThIZVVuMHJ6Zlpxb01rVTRVRnoyamNVeTVvUlMtOTh5UHdVdlF1TzBncVVNblhld1V6YVJlZWNvOGNKSThxZjdfOUk0TEQ2TnRRc0gtcmZibWVNRTBhM0RaWFdsY0k0Y29LQ29VSDc0RU9fa3dOa1FkU2g0dEYydzJDTENHWExIUVpCYlpyOVNaV25jVXVRcW5xQmdQanpGV3QxOVp0U0hsVFRGQTBxUnprZw?oc=5",
+   "date": "Thu, 24 Dec 2026 13:17:10 GMT",
+   "vu_le": "2026-12-24T14:00:39.373579+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Pour ce gérant star de Wall Street, Nvidia remontera la pente en Bourse et signera la meilleure performance des « 9 magnifiques » sur la première partie de 2027 - BFM Bourse",
    "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeDk5UUNCaXdOM1g3enA3VGgxUVB4aTZkS1YxTWlhVXc3YVJRa3ZSMjNFQ1RLZU5obXNWWlI3QlA3bHR1bHNvRHRndjc1blNIY1loRTZOQnQ5X0FKdFNBVFJyRUF5TVJxZ2FCSS10U2xLNVpMLTFKNXJwRE9qQldFTGI2SEtVRWJncEpHdEdndXNpSUJrZE1ScGt3Ry1DUkVsci05V0FUVVZlQ3plYmpLa2MxQUs1aHJCallUQlh0R211LUR4YmV5cGplSGpmR2IyaXllcDBzTl9Jb1VDQW9vSlZiRTZ3NUp1TVpzVDFQWG1iZVVtcXBGcThVVFRMRFIxLU03VnpOMjNNQ3dLcUFkV3ZCTl9CSzk2aW9BMzU2MWJUSS1rVHFJeUoyamJzcDlEemswbWNvemF3elVJeHZyQ2FiX2FrcWx5UkpiWg?oc=5",
@@ -6411,21 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzF6UV94TzBFODJubzloTVNGMFR5cUx0STk5RVBBdU1yOXBEOTBCZktWZ0VCeElwV3ZMUUt6M0FmNnFVZXBiLTZSQWVUWFZZMHFvNmNlNk1YZFVKVFlFY2RtVUZyQV9fSTZUUWFabmllNUNIMUhzY2tzN0c2V1FtRTNuMnJWcHViRVAtM1VTUUV0QWFqbW9aVm9xSG9TLTh5?oc=5",
    "date": "Wed, 23 Dec 2026 23:15:20 GMT",
    "vu_le": "2026-12-24T00:20:41.095105+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 23, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVBYbVpsVzlXczRoNmc0eHVqTVZ0QnF4SmNyZFNsQ25IcE1zbUwwNVF2V0xzRWRKVmVpRk5ZM1Z6MVpzNWpzeUdYWDd3OWJRcUtkaUVRMjh3YmhtY3ZicnZwNjdFT21nZFN1azBqS3B3TGdCaXlhUzhzZzhMZ1dNUXpudkhZb2xsZkMwTHF5V3RjTHNrR0VGZW5uOUllZU9fZ2hpLTNFLVJDTG96MWc?oc=5",
-   "date": "Thu, 24 Dec 2026 00:03:29 GMT",
-   "vu_le": "2026-12-24T00:10:38.641186+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 23, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONWRGcDFxY2czOFdBMFVWTmJmY3dmTE91SExhVEZfbmJOdEtaTlM4d24temp0Sm5GbEZVVDV2U3FybUdzSEtSbmVrODJVZXBuY01uNTJyTEZ0OEN2ZXNqN09xdE5xM3hnUFV0NWVLMGZodUVtQnNwbU9tLU9KOE5yTU5XM2xNU29LZUNTalVHQ2QwU0FWeFkxZVFzWVM4UXFoX0MxT2tzazlBSVZJc0JN?oc=5",
-   "date": "Thu, 24 Dec 2026 00:03:29 GMT",
-   "vu_le": "2026-12-24T00:10:38.641186+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+ ]
 }
