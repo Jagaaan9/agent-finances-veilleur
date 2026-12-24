@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T23:20:38.335460+00:00",
+ "mis_a_jour": "2026-12-24T23:30:38.990261+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45870.22,
+   "prix": 45876.56,
    "devise": "EUR",
-   "jour_pct": 4.22,
-   "mois_pct": -18.23,
-   "volume": 169.82038888,
+   "jour_pct": 4.23,
+   "mois_pct": -18.22,
+   "volume": 169.93133132,
    "volume_relatif": 0.8,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNWQwX0RGSFlJczlCbTN6VWhnVG9qb2t3RkxGOHUwMWNiUEtkVS1IbXBlQ19waERDSzRPZEtjQ05Bd05vVFFIbjB1aGRvZ0Z0WEhVZlhfcVpSS1IyQUJkanYxZE5FQlZYdGZreTdxSkFrUkU0N3VuTmdldjVLcHZJV2ZxdWNNQUJyYjJNM2E2TkZjSlhhM2RvOW9VNGx4UXhBc3NKMEFka0lmVVhjR255ZEdRbGYxUG9PeHRTUjFvNnlBVWRsYWVwWVZOZW1jMEpfZWdwOEFDSjJXeWRhaThaTkxuOVJtcUY1bU84dWRfeklZYU03cDVTRHJ0cjBPbmFSZEZ4b3RZSldXVVRJcjdwQ1VUZG4?oc=5",
+   "date": "Thu, 24 Dec 2026 22:54:13 GMT",
+   "vu_le": "2026-12-24T23:30:38.990261+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - Yahoo Finance",
@@ -6417,13 +6424,6 @@
    "titre": "DANONE Cours Action BN, Cotation Bourse Euronext Paris - Boursorama",
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oMFc5d0lZMmZIRGlUcE12WENWbi1WQkpSZlZIWVlYR3VKc0hxQmpDWS1fanlJamFPcEhmcFpvRFJUZXdlUHYtYVBQV0JRckdx?oc=5",
    "date": "Thu, 24 Dec 2026 06:54:14 GMT",
-   "vu_le": "2026-12-24T11:30:40.544148+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Broadcom upgraded to Buy as revenue surges, margins remain stable: Erste - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY2EzbnRQVmJCSzZETXBTTE9JYXdWZnkxQ2N5N1Mxb1lwbHB6SHlYMElTaWRZb0RQOGRiV2ZTdnlYU0szaGJucmVfMXY2ZGhtYjBfWXBOVzVtelRzSW5LTjVIT05Qay1lMEp0UmdXNmlwQml5bUZJM0x4M0NfLXNOb0piSmlSaThCcUFvQ0xpU1U5Z3FjUll2a0VmOEZuZHQtc0pGeVNwOWVqZklp?oc=5",
-   "date": "Wed, 23 Dec 2026 13:45:26 GMT",
    "vu_le": "2026-12-24T11:30:40.544148+00:00"
   }
  ],

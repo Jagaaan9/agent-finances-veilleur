@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45870.22 EUR, jour 4.22 %, mois -18.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45876.56 EUR, jour 4.23 %, mois -18.22 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail
 - [Marchés mondiaux] Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - Yahoo Finance
 - [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - Audacy
 - [Résultats d'entreprises] IonQ (IONQ) Stock Looks Stretched As Revenue Guidance Gets Raised - Simply Wall St
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Tis’ the Season for Communication Services - ETF Database
 - [Défense, énergie, matières premières] Can RTX's GM Defense Deal Accelerate Tomahawk Production? - Nasdaq
 - [Défense, énergie, matières premières] My Top Dividend Stocks to Buy for 2027 - Nasdaq
-- [Anthropic] Anthropic Stock Hits New High: What's Happening? - Benzinga
