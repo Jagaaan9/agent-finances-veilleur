@@ -14,13 +14,13 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45487.92 EUR, jour 3.35 %, mois -18.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45795.06 EUR, jour 4.05 %, mois -18.36 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - XPLR Infrastructure, LP (NYSE:XIFR, secteur Utilities) jour 95.64 %, mois 69.5 %, prix 10.78 USD, capi 1063731041.9999999, PER 6.7, volume x8.95 la normale
 - Commerce.com, Inc. (NASDAQ:CMRC, secteur Technology Services) jour 28.0 %, mois 21.28 %, prix 4.16 USD, capi 270896173, PER None, volume x41.33 la normale
-- Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.99 la normale
+- Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x2.0 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 25.16 %, mois 51.15 %, prix 9.825 USD, capi 587269553, PER None, volume xNone la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.76 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3674845557.5655603, PER 13.5, volume x2.58 la normale
@@ -32,7 +32,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : plus fortes baisses :
 - Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -31.85 %, mois 86.18 %, prix 2.29 USD, capi 879924890, PER None, volume x0.92 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 342508507.2447, PER 4.0, volume x22.53 la normale
-- AMTD Digital, Inc. Sponsored ADR (NYSE:HKD, secteur Technology Services) jour -14.41 %, mois -46.55 %, prix 0.5505 USD, capi 202144469, PER 3.4, volume x3.61 la normale
+- AMTD Digital, Inc. Sponsored ADR (NYSE:HKD, secteur Technology Services) jour -14.41 %, mois -46.55 %, prix 0.5505 USD, capi 202144469, PER 3.4, volume x3.63 la normale
 - TOP Financial Group Limited Class A (NASDAQ:TOP, secteur Finance) jour -12.11 %, mois -55.18 %, prix 7.62 USD, capi 1072535406, PER None, volume x0.41 la normale
 - WhiteFiber, Inc. (NASDAQ:WYFI, secteur Technology Services) jour -11.23 %, mois 13.85 %, prix 8.14 USD, capi 415288673, PER None, volume x1.92 la normale
 - APT Satellite Holdings Limited (OTC:ASEJF, secteur Communications) jour -10.37 %, mois -10.37 %, prix 0.2078 USD, capi 206149226.89584002, PER 11.3, volume x46.3 la normale
@@ -263,7 +263,7 @@ POSITIONS ET INDICES :
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.76 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 18.94 %, mois 153.92 %, prix 24.3 USD, capi 9034562477, PER None, volume x1.9 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -2.88 %, mois 139.67 %, prix 2.36 USD, capi 563905345, PER None, volume x0.33 la normale
-- Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.99 la normale
+- Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x2.0 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -4.86 %, mois 129.57 %, prix 2.64 USD, capi 432440592, PER None, volume x0.49 la normale
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -0.53 %, mois 119.09 %, prix 22.61 USD, capi 18178633445, PER None, volume x0.2 la normale
 - Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour 2.28 %, mois 117.46 %, prix 64.02 USD, capi 16637426892, PER None, volume x0.42 la normale
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Wall Street en hausse pour Noël - Le Figaro
+- [Marchés mondiaux] Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - Nasdaq
+- [Intelligence artificielle] Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News
+- [Intelligence artificielle] Trump says he will approve crackdown on Chinese access to advanced AI chips - The Guardian
+- [Rachats et fusions] ClearOne to Merge with Cortigent; Nasdaq Ticker CRGT - Briefs Finance
+- [Crypto] SOL price on Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Anthropic Stock Closes at Record $157.05 as Valuation Tops $2 Trillion - PrimeXBT
 - [Bourse de Paris et Europe] CAC 40 : une sixième séance dans le vert avant Noël - Bourse Direct
 - [Bourse de Paris et Europe] Paris : le marché est désert, la voie est libre pour le secteur auto - Bourse Direct
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Le FTSE 100 prolonge son rallye de Noël dans un contexte d’activité de fusions-acquisitions - Zonebourse Suisse
 - [Intelligence artificielle] How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits - Yahoo Finance
 - [Intelligence artificielle] Why Is Semtech (SMTC) In Focus After The New AI Chip Export Bill? - Yahoo Finance
-- [Intelligence artificielle] SpaceX (SPCX) Plans $250 Billion 2027 Chip Order As Its Biggest AI Bet Yet - Yahoo Finance Singapore
-- [Défense, énergie, matières premières] Defense Stocks To Follow Now - December 24th - MarketBeat
-- [Crypto] XRP price at Dec 24, 2026 at 1pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Meet the BeInCrypto Traders' Choice Awards 2026 Winners - Yahoo Finance
-- [Marchés mondiaux] Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - Benzinga
-- [Banques centrales et taux] La BCE doit marquer une pause dans ses hausses de taux - Stournaras - TradingView
