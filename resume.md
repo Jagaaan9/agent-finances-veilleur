@@ -10,12 +10,12 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 60615.17 JPY, jour 0.7 %, mois 6.32 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
-- VOLATILITY S&P 500 (TVC:VIX) : 15.45 USD, jour -1.47 %, mois -41.74 %
-- Gold (TVC:GOLD) : 3639.48 USD, jour 0.39 %, mois 0.14 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.77 USD, jour -0.54 %, mois 1.02 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07005 USD, jour 0.23 %, mois -1.85 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45359.01 EUR, jour 3.05 %, mois -19.14 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.032 , jour 0.28 %, mois 1.78 %
+- VOLATILITY S&P 500 (TVC:VIX) : 15.41 USD, jour -1.72 %, mois -41.89 %
+- Gold (TVC:GOLD) : 3639.27 USD, jour 0.38 %, mois 0.13 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.62 USD, jour -0.71 %, mois 0.85 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0703 USD, jour 0.25 %, mois -1.83 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45319.67 EUR, jour 2.96 %, mois -19.21 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.026 , jour 0.16 %, mois 1.66 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 567481181.1295501, PER 0.1, volume x6.29 la normale
@@ -272,6 +272,7 @@ POSITIONS ET INDICES :
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour 8.42 %, mois 96.19 %, prix 2.06 USD, capi 304329573, PER 9.6, volume x0.9 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour 2.08 %, mois 80.32 %, prix 155.15 USD, capi 1603178823331.5063, PER None, volume x0.12 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.49 %, mois 42.62 %, prix 691 GBX, capi 8568166555, PER 54.2, volume x0.12 la normale
 - Imperial Brands PLC (LSE:IMB, secteur Consumer Non-Durables) jour 4.87 %, mois 36.62 %, prix 3835 GBX, capi 27249761180, PER 15.9, volume x1.1 la normale
 - Fincantieri S.p.A. (LSIN:0QWN, secteur Producer Manufacturing) jour 1.63 %, mois 32.24 %, prix 14.335 EUR, capi 4555277564.657856, PER 26.7, volume x0.74 la normale
@@ -281,7 +282,6 @@ POSITIONS ET INDICES :
 - Raspberry PI Holdings plc (LSE:RPI, secteur Electronic Technology) jour 0.35 %, mois 25.05 %, prix 580.5 GBX, capi 1121922847, PER 46.1, volume x0.25 la normale
 - Empire Metals Limited (LSE:EEE, secteur Non-Energy Minerals) jour 2.71 %, mois 25.04 %, prix 35.95 GBX, capi 265145952.00000003, PER None, volume x1.04 la normale
 - Greatland Resources Limited (LSE:GGP, secteur Non-Energy Minerals) jour 2.84 %, mois 25.0 %, prix 578.5 GBX, capi 3791052589, PER 9.0, volume x0.47 la normale
-- Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 0.7 %, mois 24.85 %, prix 2145 GBX, capi 4737638745, PER None, volume x0.17 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -0.18 %, mois 1.07 %, prix 285.5 USD, capi 3515914909912, PER 14.9, volume x0.48 la normale
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic adopte « super intelligence » à la demande de la SEC - Brief IA
+- [Marchés mondiaux] Wall Street Breakfast Podcast: The Santa Claus Rally Window Opens - Seeking Alpha
+- [Bourse de Paris et Europe] L'Europe profite du compromis commercial entre la Chine et les Etats-Unis - ABC Bourse
+- [Intelligence artificielle] This Chip Stock Could Benefit as AI Moves Beyond the Data Center - 24/7 Wall St.
+- [Rachats et fusions] LONDON BRIEFING: Imperial Brands warms to GBP30.2 billion takeover bid - London South East
+- [Crypto] Bitcoin’s Thursday Rise Lifts Coinbase, Strategy and Robinhood Shares - PrimeXBT
+- [Crypto] SOL price on Dec 24, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Wall Street ticks higher on China trade truce extension ahead of holiday weekend - Boston Herald
 - [Bourse de Paris et Europe] Les Bourses européennes terminent en hausse avant Noël - Zonebourse
 - [Anthropic (FR)] Pour ce gérant star de Wall Street, Nvidia remontera la pente en Bourse et signera la meilleure performance des « 9 magnifiques » sur la première partie de 2027 - BFM Bourse
@@ -451,12 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Cellectar Biosciences (CLRB) Stock Jumps 32% Pre-Market: Here's What Is Driving the Rally - Benzinga
 - [Chine et Asie] Shares Advance on US-China Trade Truce Extension and a Rally by US Stocks - U.S. News & World Report
 - [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Edwardsville Intelligencer
-- [Pays émergents] Not just DAX and S&P 500: These 3 international stock markets have especially high potential in 2027 - AktienCheck.de
-- [Pays émergents] Sensex Falls Over 600 Points as US Inflation Concerns and Crude Oil Prices Weigh on Indian Markets - Bold News
-- [Banques centrales et taux] La BCE devrait probablement suspendre ses hausses de taux lors de sa prochaine réunion, selon Stournaras - Zonebourse Suisse
-- [Banques centrales et taux] Dollar gains as inflation, growth data back Fed hike bets - TradingView
-- [Pays émergents] Indian shares subdued as US inflation data reinforces rate hike bets - Business Recorder
-- [Anthropic] Jefferies Backs Anthropic Stock at $165 as Michael Burry Weighs a Short - Yahoo Finance
-- [Anthropic (FR)] Wall Street : en ordre dispersé après une série de statistiques... - Fortuneo
-
-Sources indisponibles ce passage : 1 (exemple : actu Pays émergents: HTTP Error 429: Too Many Requests)

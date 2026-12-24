@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T14:00:39.373579+00:00",
+ "mis_a_jour": "2026-12-24T14:10:47.371457+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -132,10 +132,10 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 15.45,
+   "prix": 15.41,
    "devise": "USD",
-   "jour_pct": -1.47,
-   "mois_pct": -41.74,
+   "jour_pct": -1.72,
+   "mois_pct": -41.89,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3639.48,
+   "prix": 3639.27,
    "devise": "USD",
-   "jour_pct": 0.39,
-   "mois_pct": 0.14,
+   "jour_pct": 0.38,
+   "mois_pct": 0.13,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.77,
+   "prix": 87.62,
    "devise": "USD",
-   "jour_pct": -0.54,
-   "mois_pct": 1.02,
+   "jour_pct": -0.71,
+   "mois_pct": 0.85,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.07005,
+   "prix": 1.0703,
    "devise": "USD",
-   "jour_pct": 0.23,
-   "mois_pct": -1.85,
-   "volume": 70581,
-   "volume_relatif": 0.34,
+   "jour_pct": 0.25,
+   "mois_pct": -1.83,
+   "volume": 71953,
+   "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45359.01,
+   "prix": 45319.67,
    "devise": "EUR",
-   "jour_pct": 3.05,
-   "mois_pct": -19.14,
-   "volume": 52.04595118,
-   "volume_relatif": 0.24,
+   "jour_pct": 2.96,
+   "mois_pct": -19.21,
+   "volume": 52.89938956,
+   "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -202,10 +202,10 @@
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.032,
+   "prix": 5.026,
    "devise": "",
-   "jour_pct": 0.28,
-   "mois_pct": 1.78,
+   "jour_pct": 0.16,
+   "mois_pct": 1.66,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -3200,6 +3200,20 @@
   ],
   "Royaume-Uni : meilleures performances sur 1 mois": [
    {
+    "symbole": "LSE:0ANT",
+    "nom": "Anthropic, PBC Class A",
+    "prix": 155.15,
+    "devise": "USD",
+    "jour_pct": 2.08,
+    "mois_pct": 80.32,
+    "volume": 101044,
+    "volume_relatif": 0.12,
+    "capitalisation": 1603178823331.5063,
+    "per": null,
+    "bourse": "LSE",
+    "secteur": "Technology Services"
+   },
+   {
     "symbole": "LSE:MRO",
     "nom": "Melrose Industries PLC",
     "prix": 691,
@@ -3324,20 +3338,6 @@
     "per": 9.0,
     "bourse": "LSE",
     "secteur": "Non-Energy Minerals"
-   },
-   {
-    "symbole": "LSE:ZEG",
-    "nom": "Zegona Communications Plc",
-    "prix": 2145,
-    "devise": "GBX",
-    "jour_pct": 0.7,
-    "mois_pct": 24.85,
-    "volume": 109610,
-    "volume_relatif": 0.17,
-    "capitalisation": 4737638745,
-    "per": null,
-    "bourse": "LSE",
-    "secteur": "Finance"
    }
   ],
   "États-Unis : grosses sociétés à PER bas": [
@@ -3626,6 +3626,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic adopte « super intelligence » à la demande de la SEC - Brief IA",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFNCQ1NjUUpGZE1tZFF2ZlNiNnhXd19PNU1aeW8wVnJCUldMZDB5UDRackQ3dlBTREE0ZHZYRVdlUFJVVzNOeGZJYk9JTFpHU0c1WS1jNXp3aEJUWVFmVWtqaDNyOG1WaHVDQlpZNE54Zi1UbFRra1JFWEd0Y1dXRUFES1oyQ05vMGVkZE43R1BGYlU?oc=5",
+   "date": "Thu, 24 Dec 2026 14:05:01 GMT",
+   "vu_le": "2026-12-24T14:10:47.371457+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Breakfast Podcast: The Santa Claus Rally Window Opens - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsTzdVZXp0YTlRMmRoOG1YNy0zY2JhWFdSSGgwSWFKTDRDbzZpWDBRTHlrUnd0bVc5OExmSm9zQUMzdnZyTEdTekpkLWRLbGZqUTlwUkQwYzRMYzMxblNCdjhoenlCNW81UFFuVGdMUXpVbG9MVXFuZG5B?oc=5",
+   "date": "Thu, 24 Dec 2026 13:57:00 GMT",
+   "vu_le": "2026-12-24T14:10:47.371457+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "L'Europe profite du compromis commercial entre la Chine et les Etats-Unis - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNm44eTlFZnJ2RExwNUswQnM1YTBHdUVBM1ppUjBKaGc3UEt2QU9SeDdqNUFLNzJtZ3JmUFdQc2w3emxTVVFNODViZmpUbDBFcTJIQV9oaXIxRFpYQ1BEakF5VWh4bFFkamVNcjE4VnZkR1R1ZjZBbFE1bExuZDY0WEQ5NkRQai1PelNTLTYteUhmQ0tLRVJ5SVdaRU1CNElYbHZNOWZITTJ4cFVXNG12TS1pZ2I?oc=5",
+   "date": "Thu, 24 Dec 2026 13:56:35 GMT",
+   "vu_le": "2026-12-24T14:10:47.371457+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "This Chip Stock Could Benefit as AI Moves Beyond the Data Center - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdlJiYkhDaUJ5TVJ5M3dVYWs2aGJSSGNDRWpMYWRVXy0tbGQ4bGxCZ296ZVQ1UDEwSDJZOEtJVnpBaERnMjR0bTMxS29HY0pUVW56c1ZvQ1kzZnpFcFBVUk9zSTZ2RjRqMWxoOEh2T1phcGs0dnI0dFBrM0RNQ1BUcmJFYm9xWTl5d0pxYmlwS2tJMktPSV9fT3BOa2R1WXhnc1RrLUJoOHNWNWpO?oc=5",
+   "date": "Thu, 24 Dec 2026 14:03:00 GMT",
+   "vu_le": "2026-12-24T14:10:47.371457+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "LONDON BRIEFING: Imperial Brands warms to GBP30.2 billion takeover bid - London South East",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSlItbW4wNk5ZVlNyQnFxLWxBYmZGS0NWLThENEoyRnNlc1VtaHc4ZDlCalNiRTVsTm1XZnJyLXNyT1kwWTgwQ1BRN1FYNHhsaF9XYnB3SjIxUTR1a0Q1WXZvRnVTV2thU0J3bEtiNEY2SWFJY0l5SjllWDJqaFRxbHdGeXdEUEZoakRvRXdQelRCQmtLeTFSMl82WmNraW9abDF1YUhhVHg5dHVyaEJQczRRRmdQRU0?oc=5",
+   "date": "Thu, 24 Dec 2026 07:53:00 GMT",
+   "vu_le": "2026-12-24T14:10:47.371457+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin’s Thursday Rise Lifts Coinbase, Strategy and Robinhood Shares - PrimeXBT",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYk9feDdNUnVlSmVnZjl1WHlaOVlYNWRvYkM0cEprLVo4bnc5dmhId0cwRHViOWNTSzU5QkJST1RJQ0hBUVd0VjREQkNXSWV4emQwM25JMGFwZ3dlYk5GNTR2aUF4ODVScWJWWDE1NU1nOURYdVJvTFV5LVZZRXB3UW41QVJTZ3BPRjJHYk1tdXVoa2NtVDlVc3dR?oc=5",
+   "date": "Thu, 24 Dec 2026 14:02:21 GMT",
+   "vu_le": "2026-12-24T14:10:47.371457+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 24, 2026 at 10am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTTBZdm9ZdG5GX1dZal9sOGhOTHRDc1g0UHRhLXdRWXNmT2wwdW80eUgxWkxwem5iaHNuSFRJV1NQMGpLSWpqUXFPNy14RHZvalQxZ0ZCcEpFWGJPd3BNQ0FJeE9QcXo3UlR2cDlWbFFGbEExRy13SkhEOTczcHY4b0xOU0JmWU51VGJmSFZTRXN1OXhCQ0xGaUJYYk12RUFlZEtaTzZ3Z3g3MWdWNkt3?oc=5",
+   "date": "Thu, 24 Dec 2026 14:04:49 GMT",
+   "vu_le": "2026-12-24T14:10:47.371457+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Wall Street ticks higher on China trade truce extension ahead of holiday weekend - Boston Herald",
@@ -6376,58 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHBqUFRyR3FvdmtodndxRTFkb2VMeV9GSjNpOEhEYzU4N3B6X19lR2I5M284M1BhRkJPU0pCbmFTTVQzWkFBWGFtRkpVazNPbnB2NHNmRWdmNXdnN0NSUTFqV1NCLW1ULXBicXRxQ2F1N2NqTW9tbVU0T0Rwc1BYejFsS21fM25TejVhdDZfV3pQVlFTUjNXeTlrUGw2MkRsek43eHVkSlRmWEN1Q2t5WjRZY251Z3FaS0xST1dBNlNqczg2aXfSAcsBQVVfeXFMUHdGM1NpSVUzaGxyZkZOLWk2TnAxWkUzQS1JcVAxaTBtekw0SmJOaFpaUWI1NTF0QTVRZzJkUnZjakZ4Tk0xX0dQVWRjM1RORVVxZVdpSWp5UGx1ZnVUanZ3WGhCUVA1bDZQc2pMa1hnc20yVS16cDB2SE43MHdPRkxKZk4wUjd0WkFxbk1Wd2VFLU1hVU5GM2FuZndaa0JyVXNIaEg2cWhNREVBN3pzVnFKa1dQTVlYenlxeHhHM0Rra0VDeDlQN3NCc0U?oc=5",
    "date": "Thu, 24 Dec 2026 00:31:00 GMT",
    "vu_le": "2026-12-24T00:40:42.994740+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Altria and JT Submit Final 51 Trillion Won Takeover Bid for Imperial Brands - 재경일보",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1cVJJRVVrM2NRbjROZUpGSmY3Qk1ya0xLSWlVdkZxNmUyajE4OTkwRmhGVXFrTkdBWUM4Z0p3Qm9OclUycHBNdWFtZklqdHEzZU9MZnhkVUsxSm1aV3ZaU2x3?oc=5",
-   "date": "Thu, 24 Dec 2026 00:05:05 GMT",
-   "vu_le": "2026-12-24T00:30:39.728128+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes - The New York Times",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbGdRSVhUWUhyeEN5SEFIbm5YVWVydDlNNkR4b09NWFdvbThVVGRndS12OUVCdnUwTWlubkhYMzNmc0g0NEFlN1Z2TnNDQUtBUjBJMERZMFBWMGEtZGxWLUVNbGZrR0JUdXpSWFJkZ2ZQcDJSWE55Nl9kMU44M3VlVm51NkJxeUZHcE9nXw?oc=5",
-   "date": "Wed, 23 Dec 2026 21:07:45 GMT",
-   "vu_le": "2026-12-24T00:30:39.728128+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les bourses en direct | Wall Street termine en hausse grâce à Nvidia, les chiffres de l’inflation incitent à la prudence - L'Echo",
-   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWHY4VTUyUjJIa1dqRkkwcGxnbklQWGFNQkVMZDc5WVI5bXpFQnBRdUZJOTFWbzVJQ1l3TmF0Qk1UV1NsYTRqUzYxUDhxZ3RXXzZzbFBUVzlrbEhVaGo3ZlFjcnc1RlpvaWE2RDBIdUN2X2dCcXhjb25yN293TFJTekhZSEFBWGJuaGpGaHlKTGhmMzc1dDhlMkZQTWhWNUl0YTEtV2RPRmRNb3V2RHFFNDhOa2lUMGREdzJpSkNnM3d6MGduZzBvZlMxaVVJQnNhS1l0SjRyQzBZNVhwLWpNN1M3MkFlX1BZSmQyWnlFVlVXY2FXYm56Q000NVB6MjVsNjcweg?oc=5",
-   "date": "Wed, 23 Dec 2026 21:10:12 GMT",
-   "vu_le": "2026-12-24T00:20:41.095105+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "HK stocks rise for fourth session on tech gains - Business Recorder",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFpscDdHY2VZNlBZbmxuVnNDaExtXzZYWWVERzQ5R3QyRnc4MHM3R0JlclJsRU9rM2JGdzdSQ18xXzlua0FCa1hLRVdVSHhFNE1OdU1CUE0xdmVnd1VBVDlPR2R0S1dNVTlkTkF1amFuZEo1bV9nN01LNXJXLTRnTS1OVHhBbmJvSmEyZ2l0bFHSAVZBVV95cUxOV2xpbmZaM3ZPVFczQ2RDM2R2cWRqOC1HR2pXZjhxdGFMR2xrWkFKN2dMM1NyT0VXRjktLTB0U2J1Vl9naGJ3REYzUmV2Z09XRUtoNkJLZw?oc=5",
-   "date": "Wed, 23 Dec 2026 23:40:49 GMT",
-   "vu_le": "2026-12-24T00:20:41.095105+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report - The Hill",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUlCQXhNa2xNNE1oWUFBQ3FYUnVoeGtuVzR4UEMwZ0pNRWptR0VIYm1XUldYUldUcUJoS25EWmdwOVJlX09sTjJHSVRLVlBPNExvdXRZSXF4bVZiRzZQcldvamVOcFRNVjBBVFNkMG9uZ0k1Z0w1YmpaQTZBNDZmWUdHQWlRS1o4Y05ETjJn?oc=5",
-   "date": "Wed, 23 Dec 2026 19:56:00 GMT",
-   "vu_le": "2026-12-24T00:20:41.095105+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Abu Dhabi’s XRG Extends Australian LNG Push With Browse Deal - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmg5Wm5qRURaX2lNcFI2MkRsTm5Ma2Nfa0pMREU1ZEh5YVpvc3RnLUhpci00TVhsdVFkcnRqM05nVlBMeDVKemZ3cTZWcmhkMHdrNjlXV18zbGdfd2d0T0ZjV0lZNW02VVkwekxoSS1FWTVqaHA0VGNaNUFUMGRBcWRTY1ZmUEl2bzREQjdoaDJCRGMtbG1nMXBPVzlRTjhCaHRRNkpMNml6NGlZcjFURg?oc=5",
-   "date": "Thu, 24 Dec 2026 00:00:00 GMT",
-   "vu_le": "2026-12-24T00:20:41.095105+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Allen Helm: Bitcoin Treasury Company 2027 Outlook | MSTR, ASST, MTPLF - Bitcoin Magazine",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYzF6UV94TzBFODJubzloTVNGMFR5cUx0STk5RVBBdU1yOXBEOTBCZktWZ0VCeElwV3ZMUUt6M0FmNnFVZXBiLTZSQWVUWFZZMHFvNmNlNk1YZFVKVFlFY2RtVUZyQV9fSTZUUWFabmllNUNIMUhzY2tzN0c2V1FtRTNuMnJWcHViRVAtM1VTUUV0QWFqbW9aVm9xSG9TLTh5?oc=5",
-   "date": "Wed, 23 Dec 2026 23:15:20 GMT",
-   "vu_le": "2026-12-24T00:20:41.095105+00:00"
   }
  ],
- "erreurs": [
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
