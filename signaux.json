@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T13:30:40.883496+00:00",
+ "mis_a_jour": "2026-12-24T13:40:39.493122+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -132,10 +132,10 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 15.49,
+   "prix": 15.45,
    "devise": "USD",
-   "jour_pct": -1.21,
-   "mois_pct": -41.59,
+   "jour_pct": -1.47,
+   "mois_pct": -41.74,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3642.42,
+   "prix": 3644.1,
    "devise": "USD",
-   "jour_pct": 0.47,
-   "mois_pct": 0.22,
+   "jour_pct": 0.51,
+   "mois_pct": 0.26,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.79,
+   "prix": 87.77,
    "devise": "USD",
-   "jour_pct": -0.52,
-   "mois_pct": 1.05,
+   "jour_pct": -0.54,
+   "mois_pct": 1.02,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,11 +174,11 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0697,
+   "prix": 1.06978,
    "devise": "USD",
    "jour_pct": 0.2,
    "mois_pct": -1.88,
-   "volume": 67422,
+   "volume": 68557,
    "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45450.3,
+   "prix": 45445.02,
    "devise": "EUR",
-   "jour_pct": 3.26,
+   "jour_pct": 3.25,
    "mois_pct": -18.98,
-   "volume": 49.80382226,
-   "volume_relatif": 0.23,
+   "volume": 50.55554355,
+   "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3134,7 +3134,7 @@
     "devise": "USD",
     "jour_pct": -0.31,
     "mois_pct": 113.83,
-    "volume": 3110403,
+    "volume": 3110253,
     "volume_relatif": 0.57,
     "capitalisation": 18178633445,
     "per": null,
@@ -3626,6 +3626,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "CAC 40: La Bourse de Paris clôture en progression avant la trêve de Noël - ABC Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPanlGbU1DMGV5MkEzNDhvVGJGOF9TdmtYaUM5ZUxWU242aHMwRFR2R2pYMkZLc2JKYzNrb1lzOVlGeVpDM0J4MHdJQTQ5SlNtNTI5UnR1X01YNnNnX1NUVlI3aFQ5SV81TjktMkVGdGpGUGFkeVdnTUktWnR6bzVELWlPdzltUnlhLVU1aHZVYUg2dDlqbWdRNl9ISUdkQjNVY05FdE5BckE2R1lRTW1NYWpB?oc=5",
+   "date": "Thu, 24 Dec 2026 13:16:12 GMT",
+   "vu_le": "2026-12-24T13:40:39.493122+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Xpeng shares jump 13.23% in Hong Kong after report of Turing chip unit spin-off - CarNewsChina.com",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQmVVNXZ5ZVpGZjk5OTJoRml6QUxSZ1ZTY1NSWlBUc29XZkNuQnlYTlhWMjFuSlM1QzF2cUs0WGYxaVdOVFBPNlBqdjhnd3Fuem1mcWpKMW04N29sMld5Z1k4UUFYMnhETGdoejMxOTdRZmlZLVFvSlBOZTA3VlItTUtZT05Wc3JrdFRsRXFZbUZUanhMTlZLcFZxeTVCQWxIWXAzdndGUkdmdWhpS2lYQl9hWTdvUQ?oc=5",
+   "date": "Thu, 24 Dec 2026 13:31:00 GMT",
+   "vu_le": "2026-12-24T13:40:39.493122+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Sorry, Wall Street: Nvidia’s GPUs Are Not The Biggest AI Chip Story Of 2027 (NASDAQ:NVDA) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRGFwVzc0a241Nzd3OVBSWDQxTm5fX01xcWdSaTRoSWE2RXBlN2lMZm1nVUhINGp4U29UT1FuNmdiMWxieWFkdDBldGVTbmdRTDZsVkVZZGItWTVlcEdzMzBrSXg3Snl6cWJsMFRNbFhWTGZHVXcwYnQ5cWNJUndLVUU2U1hyWnMxdWo2M0tRZDNheEpSR3ZkLVhTWURqZTFVLU5oR2g1SlZSTzFrOExZMWxSZw?oc=5",
+   "date": "Thu, 24 Dec 2026 13:31:38 GMT",
+   "vu_le": "2026-12-24T13:40:39.493122+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaU1kWnBHNlo2TVdxMXNmWjB4c3NPMW5tazl5a3ZWYWFtbjgteS1HWjYxZG9OV0JTOXhkeUZCbVFjZTJvVTNNd2E0c0lDbGxVUTlZSVJ4SDYxeVdHOEZlVTA3Y2lzdmJ4RzhwdF9qeW1qVVVvN3FuMzFqVnhWNG1wX2JZMHpublFha25NZ0xWMmNBUm1ELThMVTBwaGJPMkk4bnJnQ2R3bzZGdTVsQjFQNEFMQm1ialBzOVA4bnd1Z2Y?oc=5",
+   "date": "Thu, 24 Dec 2026 13:29:02 GMT",
+   "vu_le": "2026-12-24T13:40:39.493122+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVh2b1hRY0UxVmVqT2F5TUU1Vm9yam1SMUF6dTBYTTJuNVl6emdhRE1NZ2ltY1pnVWdlcmZ5UDQ2Vkl5SDkwa0RIdjFrdng1OTFWd1Vtcm5JTGFud3NVY083ZURua3ByVWthc1FoMFNiVXdrV1BDQVp2REhTM3BvWnduUFB3amlmRXlIVTEwREZQVm9PYS1jbnphbUxjWXg3cmZURkV1Zw?oc=5",
+   "date": "Thu, 24 Dec 2026 11:59:00 GMT",
+   "vu_le": "2026-12-24T13:40:39.493122+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - www.stonex.com",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVdtanFQY0c3dHkybEoydERxdXE4dWItczRRdl9pcE10SVctczRfcXdjekdjRFNEMmtaUkpPa2I4bUlYa3dwR29CQU85MElTSFZzZXZ3RjJEY0VoMlNaWWZORkdseEJyakhDTUdLRzdHU0FXZkRoVHNkVVd5WEdBSnFrLURtSHBLcTBoQm40aVVHcDRvc2EtUFhLTGptSzJCRDZOSHpIQS1sZGxHU1FRTQ?oc=5",
+   "date": "Thu, 24 Dec 2026 12:31:38 GMT",
+   "vu_le": "2026-12-24T13:40:39.493122+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Current price of Bitcoin for December 24, 2026 - Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91bXVod0traUJmN2xad2U0V3hyc3lvdkxYa0t2c2QyVFpxT2RpbFh6U1dmeXdzakVkdDR2T21vdmNyOG1DTXVNLWh2UERMZ0dIYm5KckdxUTNoRVVBY2hEa01tUDB5VDg?oc=5",
+   "date": "Thu, 24 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-24T13:40:39.493122+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now - Nasdaq",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNd2pDOVFhcC1zWU1XWVR4dUhUNE4ySjJqNEVGWkdfeDh4eUsyWlI4SDNDN0pkdHFCMjVnaGNWNXhjZERWSXYybTk1eGVucGt4MnhuaC1zSjJfOUxGUGNaTEx0VGZyY1hQZWV5OHZxTmR3UlhnVkV0MDdNN2NDRkJycXNYa3Z0dXZjckdKR043cjBlOVNOc05hMERtS0VYSHhHR01PQlFabmt0am40RmFrdldkVEhZbXNTQlUxalRPTWFpZWV5Z2o4eTZwQnlBb3B1MFBfNThYUVlIYlFvdVRCd1RFZlN2UURZeGUySXllWGViX1E4bmZKa2pLcTU?oc=5",
    "date": "Wed, 23 Dec 2026 17:35:00 GMT",
    "vu_le": "2026-12-23T23:40:49.624246+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026 - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVW12V0o0VUNLenVDQzd2M3JyVXdwQ3pvQkdUeE9PaU9SV21PWDB5VWJ5bnA4Rk9yREtkaTdoUGx1VmdGemF5MGRYYTZiYjkta3pZSFVJRmNjU0w4T1BzOGpfeldWbmFySUhRY3ZlSG1Wb0w5SmhUUXFTN3RHOFZKNEFSRkk1Z216TXlxYXMxNG1SdEEzWjNHUGJoNW5KeXQwUkdGNkJCa2FLZzMzbXpCVWVOZHBwdw?oc=5",
-   "date": "Wed, 23 Dec 2026 23:31:00 GMT",
-   "vu_le": "2026-12-23T23:40:49.624246+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock $141: Jefferies Backs It After 11% Slide - FinanceFeeds",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMTI0ZzRJT0s0OFhvQ1ZIWXdkYm51Z2NQTVJLb185U1cyX2FudzBsMWxxM1JMcU9SSWNHVUQ5WDFkMWpmLUNGc2RRNmpFSnN5UEdfT3FBUE9ZM0VXRmhBdnBQX2FNYWpMUTVhXzQ3Qzl0QXc0MDNNSEJubWNpV1BnV25zSzJiVVpL?oc=5",
-   "date": "Wed, 23 Dec 2026 19:13:46 GMT",
-   "vu_le": "2026-12-23T23:30:40.781501+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic (NASDAQ:ANT) Stock Surges Nearly 11% as AI Giant Rebounds From Two-Day Sell-Off - Stocks Down Under",
-   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQl9HYk5waUg5STUtZ3NBbk1EMjJySFpTMlQzcHRNU1ZkN1p3S1JwWHZ0WGFaYXNZV3lKeU5hX1dHQ0hyZV9hSXdXUnpaX19LUmlJbVNXN0hrRDZkcEszSllMUXhvOUZscFA3S2ozckx2eHdB?oc=5",
-   "date": "Wed, 23 Dec 2026 21:22:44 GMT",
-   "vu_le": "2026-12-23T23:30:40.781501+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Dollar gains as inflation, growth data back Fed hike bets - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON2FwZUtKZG85LS1xX1hZa3VzSVVWWXZLQThhYXJZSk1WSjljWFBLMkhQVWFXZGIzR1RERnZNU2FnSHZoNWJKWHF1RWNHN09BcVQxMV9aeHRiQTVSN1RkSGRGUEZVQkRPQlV6UklUZVdGdUdULTkzc1RfcXluMTBmTTd0YjEwTnd5bVZsUDNQQnhBc2ZxNER2TGZSbzVqbjRzWk9mcy1TQk5xSjJFOGUtWllHdkRUZUg3bVA2UzIxNTFCVmc?oc=5",
-   "date": "Wed, 23 Dec 2026 15:17:52 GMT",
-   "vu_le": "2026-12-23T23:30:40.781501+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Commerce.com to Be Acquired by Haveli Investments in $380 Million All-Cash Deal - Quiver Quantitative",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLUtWX2h1TjhhWGtFOHU4Zm54c1ZYeXBpalh3QXRQNXE5eTQ4SjdYSUZoaDdPZmZ3UVItNUhubWtFSTdlTVp3Z3NsbG4yVGtiTkxoWENvdDJLNDk5R3FNTGNzSGQ4azd6bDV6RzJKZWtlUEQ2ZFAxSDdQQzBSN1c1QXFPMndwdzhaY1FaQUg4MDd0dXZ0RWhsc0lmd2QzUFVPOVVyZ2VVMGpMMGo0Rm93cGxZdFA?oc=5",
-   "date": "Wed, 23 Dec 2026 22:20:00 GMT",
-   "vu_le": "2026-12-23T23:30:40.781501+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "European shares extend winning run as defence sector leads broad-based gains - Fort Worth Star-Telegram",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMldjcGsyMlBXbFp6R2Z6TnVSR3Q1V0RNc0c2X2JoazFNc3duN3VrbklKSWx5ZklhZWpsMGRRcHZjd3c0VHh5TXpTaUx2TzViYUkxWkFQNFp4bXhWSFV3ZTZQMUVMbHdfbWJScEJqUUhkTXV1Ulp3TkRCY043RmlGU09UaEs?oc=5",
-   "date": "Wed, 23 Dec 2026 18:13:14 GMT",
-   "vu_le": "2026-12-23T23:30:40.781501+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv?oc=5",
-   "date": "Wed, 23 Dec 2026 23:03:00 GMT",
-   "vu_le": "2026-12-23T23:20:41.847601+00:00"
   }
  ],
  "erreurs": []

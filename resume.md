@@ -10,11 +10,11 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 60615.17 JPY, jour 0.7 %, mois 6.32 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
-- VOLATILITY S&P 500 (TVC:VIX) : 15.49 USD, jour -1.21 %, mois -41.59 %
-- Gold (TVC:GOLD) : 3642.42 USD, jour 0.47 %, mois 0.22 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.79 USD, jour -0.52 %, mois 1.05 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0697 USD, jour 0.2 %, mois -1.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45450.3 EUR, jour 3.26 %, mois -18.98 %
+- VOLATILITY S&P 500 (TVC:VIX) : 15.45 USD, jour -1.47 %, mois -41.74 %
+- Gold (TVC:GOLD) : 3644.1 USD, jour 0.51 %, mois 0.26 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.77 USD, jour -0.54 %, mois 1.02 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06978 USD, jour 0.2 %, mois -1.88 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45445.02 EUR, jour 3.25 %, mois -18.98 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] CAC 40: La Bourse de Paris clôture en progression avant la trêve de Noël - ABC Bourse
+- [Chine et Asie] Xpeng shares jump 13.23% in Hong Kong after report of Turing chip unit spin-off - CarNewsChina.com
+- [Intelligence artificielle] Sorry, Wall Street: Nvidia’s GPUs Are Not The Biggest AI Chip Story Of 2027 (NASDAQ:NVDA) - Seeking Alpha
+- [Intelligence artificielle] AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 - The Motley Fool
+- [Défense, énergie, matières premières] 3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending - Yahoo Finance
+- [Crypto] Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - www.stonex.com
+- [Crypto] Current price of Bitcoin for December 24, 2026 - Fortune
 - [Intelligence artificielle] Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now - Nasdaq
 - [Crypto] Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com
 - [Crypto] Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajansı
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] L'Europe progresse après la prolongation de la trêve entre la Chine et les USA - ABC Bourse
 - [Bourse de Paris et Europe] La chute du pétrole nourrit la confiance en Europe - Zonebourse Suisse
 - [Pays émergents] Coca-Cola Stock Prediction: A New All-Time High Is Within Reach - The Globe and Mail
-- [Crypto] Why Is Intercontinental Exchange (ICE) Accepting USDC As Futures Margin? - Yahoo Finance
-- [Bourse de Paris et Europe] L'Europe prolonge son rebond, le CAC 40 en tête - Bourse Direct
-- [Intelligence artificielle] AMD Stock And 2 AI Chip Names Facing Tariff And Supply Pressure - Yahoo Finance
-- [Défense, énergie, matières premières] Cybersecurity Stocks Beat AI in 2026 as Crypto Is Cut in Half - www.trendingtopics.eu
-- [Bourse de Paris et Europe] Bourses européennes : Paris et Londres ouvrent en hausse avant Noël - Le Revenu
-- [Bourse de Paris et Europe] Bourse : les valeurs à suivre à Paris et en Europe ce jeudi 24 décembre 2026 - Le Revenu
-- [Bourse de Paris et Europe] Bourse : les marchés européens attendus en hausse avant Noël 2026 - Le Revenu
