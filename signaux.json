@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T22:20:40.619314+00:00",
+ "mis_a_jour": "2026-12-24T22:30:40.332185+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45795.06,
+   "prix": 46145.55,
    "devise": "EUR",
-   "jour_pct": 4.05,
-   "mois_pct": -18.36,
-   "volume": 163.36359867,
-   "volume_relatif": 0.77,
+   "jour_pct": 4.84,
+   "mois_pct": -17.74,
+   "volume": 164.84915209,
+   "volume_relatif": 0.78,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE évalue les risques d’inflation après une hausse des taux en décembre - Traders Union",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWFNMYTcwbVB4RGladURqTjUwdERIeDVHSFdxSTZ5M2VYX1NsUTlqWjRab3NtUUdBS1pjN2xfMzlyb2RnRUZ5bm9KWndNYW5Ka3V2bUdaX2ljUlVPa29RS0hIbjUzSzl2YkJPaXMxLUhMS2JtRE9BMXBLVUw2eENZU3JYazluM1NQOXNDQjlsZllobFJvTWc?oc=5",
+   "date": "Thu, 24 Dec 2026 08:22:05 GMT",
+   "vu_le": "2026-12-24T22:30:40.332185+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Haveli Investments to acquire Commerce.com in a USD 380 million deal - The Paypers",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWWFjaXJIZEl3RFJ5UzUzQTJYeU0wX1BELWlZQThCcUM4Um1YYWRTR2JhdExNNWVud0o4cExsUWVxczVYb2dWX3FaaHZ6bk5RclFUZGdwREZ0eGJ2V05sQmgxNUJMYjFGbm0tWTIwa1laVmRfZWFjTUZ4czNPUndrZ1JYbzF3YVYtZllvTDRNbmlJVEZiN0R4SV9aT28wb2xQMEtXNGttNkZjMEpfdGhXc2lISUFfZkpBTHh0TTFTTFJvd0RPNF9GNXI4MA?oc=5",
+   "date": "Thu, 24 Dec 2026 09:39:08 GMT",
+   "vu_le": "2026-12-24T22:30:40.332185+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Quarterhill Completes Acquisition of Conduent Tolling Solutions Business - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVmFNZFhCaW0wNnIwY3FUUnhOQWIwTUYtQ3NnN0VXdDBTOFlUN0dhTHE5eVRtMWRWckJScE9KQ3pJLURFc0hEY05lcy1scGFmSVhVVEozc1JqaVZGc0RXV1BKYzJ1WFZqLXpxb3lhMi1EWUFVRXRGVkJ2ZHA1aTRtU2laRmtURktBZVk0YnhWakxrTmJpVmV3SWxKQVhaSFptaHdKOW5udG9NYXh4VUxZQXZuVk9aWXVUQW1fSGZTdVZ0bEptVzhMZ0M0WWd5UQ?oc=5",
+   "date": "Thu, 24 Dec 2026 17:13:00 GMT",
+   "vu_le": "2026-12-24T22:30:40.332185+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNYUtzQmVkZ2JURTlpMHo1NVM3aUo1UFFfelNweUVkbVNaWkdwTGpaT3pMMTdRYjF3dEo3UDBuNmtDS09kSUhEOG1mOFJOaGxjR0VqMlVxUUJoTjEtRDZtZWlIYUVtMGFHX0ZuZzg1a0lmNXU0VkNnYjQyOGFVQ2VpcVFHWnFkekdla2ZUZE1HZlNZU21nZW5UVktmdEdGNFdLWUN3RXJwNE1HTmRXR3N5NVJsbGRrZXFzTTB6dEdUajdkTmhyNkhYZC1FdFpoejBKYldfVWlvbUVybk52bGJlT2hUWjVSVjZEMXYtU1Vac1RLRXBBRUxJMlc3NXFDQVBiNW1vOA?oc=5",
+   "date": "Thu, 24 Dec 2026 22:21:22 GMT",
+   "vu_le": "2026-12-24T22:30:40.332185+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Wall Street en hausse pour Noël - Le Figaro",
@@ -6397,35 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3VHWnc1LUtFLURIRUpnLXV5d3pTemtodjNaeGFoeXhqc0w4UC1Xdm94WVRaV2pubG0tbUN4Nnk2ZkF3YmxFd1NuSlpwRjNGRER6VGh1eU9KcVo0MGNFT1oyUko5YnJuWVVOY185Uk1SZ2ZMdWVOcXZLTXZBbEVaa3c5eVBySElrYlRYRFdkal82UQ?oc=5",
    "date": "Thu, 24 Dec 2026 09:18:56 GMT",
    "vu_le": "2026-12-24T11:00:42.570613+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "EU Defense Stocks Regain Momentum | The Wall Street Journal - newspaper - Magzter",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2I1U0xZYXp4N1gxczJVamdXeGFETG8xZFl6LURKeHJ3bm1pNDd3cVFnUkRHS19FN3ZJZVdmWUx0RXZTd3dic1V4bjBMRU5uY2FMSkMzd0ZRdElmS2ZKV1M2OENDMW9ZSV9OV3JkalpCTVVMbWpVYXV2Ni1xSDRYYk5iNjBVZ29lMnhXalFvcVhNSHRmM2l3QXVtUmtBNTFr?oc=5",
-   "date": "Thu, 24 Dec 2026 10:50:55 GMT",
-   "vu_le": "2026-12-24T11:00:42.570613+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Intuitive Machines, Inc. (LUNR) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oSExWZmwzSWxZUzBuSFRlaXhISXp3N2RtZmhCNzNGUDBBNzZhNDR6dDhhTHp2WnIwTG1YS1ZETl9ZQlAtVUw2QV8xVUF3MDhvM1E?oc=5",
-   "date": "Thu, 24 Dec 2026 09:55:48 GMT",
-   "vu_le": "2026-12-24T11:00:42.570613+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic, semi-conducteurs ou spread belgo-allemand... Ce qu’il ne fallait pas rater cette semaine sur les marchés - L'Echo",
-   "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSEl1dkNXMC1idzhVc3NDTTBvSU1aTzJTR1ZCVmNKVlgxRXVMekFIT2RVSmJWSUROREV0S3lqNFVBMVVzOFluR0dpOWFlZTU5b19ta3hmd1UteDJiQ3hQSS1Jay1naVdwVHBUSThEd0JJQ0pKLUlJQWp0dzlhaXdEU3k5LWk5ME1BT1RmUlVVS083bGJNRUlnZ0RiMXZUMG9oaU5nVEpzVE0yUW9Oc1A0SHFvVEZTZ0RpZU45eFhFMHAxVFNyX1Zpdklad0pTM1I3WHotUEJDRFRURkdyam02U05FUzE4azl4UG1QWE1ZMHVOeXpjRXdjRndGcS13S1lr?oc=5",
-   "date": "Thu, 24 Dec 2026 10:45:56 GMT",
-   "vu_le": "2026-12-24T10:50:39.265423+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "[2026 Stock Market Chronicle] August: Overseas Markets | Nvidia’s revenue doubles, reviving the AI rally … but the interest-rate barrier remained high - www.theconnectmoney.com",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13aTVLV1pLX2ZfQ0RqTHM5TnhlcG54OWZRYktpc1ZZeHdkLS1RTnNHcGw0em9QREJGYWN2UE9jdExmdzZnVjUwMC1sZjEyVWxUV3RFcE9oajQ3Yk1YMnFRcA?oc=5",
-   "date": "Thu, 24 Dec 2026 05:16:00 GMT",
-   "vu_le": "2026-12-24T10:50:39.265423+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+ ]
 }

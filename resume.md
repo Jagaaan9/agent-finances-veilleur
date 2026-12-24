@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45795.06 EUR, jour 4.05 %, mois -18.36 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46145.55 EUR, jour 4.84 %, mois -17.74 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La BCE évalue les risques d’inflation après une hausse des taux en décembre - Traders Union
+- [Rachats et fusions] Haveli Investments to acquire Commerce.com in a USD 380 million deal - The Paypers
+- [Rachats et fusions] Quarterhill Completes Acquisition of Conduent Tolling Solutions Business - TradingView
+- [Crypto] Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - The Motley Fool
 - [Anthropic (FR)] Wall Street en hausse pour Noël - Le Figaro
 - [Marchés mondiaux] Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - Nasdaq
 - [Intelligence artificielle] Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News
@@ -454,7 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth - Yahoo Finance
 - [Défense, énergie, matières premières] European shares extend winning run as defence sector leads broad-based gains - Sacramento Bee
 - [Banques centrales et taux] L’or progresse tandis que le dollar recule, les inquiétudes concernant une hausse des taux de la Fed persistent - EcoActu
-- [Marchés mondiaux] Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - The Motley Fool
-- [Bourse de Paris et Europe] Le FTSE 100 prolonge son rallye de Noël dans un contexte d’activité de fusions-acquisitions - Zonebourse Suisse
-- [Intelligence artificielle] How Investors Are Reacting To Qualcomm Stock After New AI Chip Export Limits - Yahoo Finance
-- [Intelligence artificielle] Why Is Semtech (SMTC) In Focus After The New AI Chip Export Bill? - Yahoo Finance
+
+Sources indisponibles ce passage : 1 (exemple : actu Résultats d'entreprises: HTTP Error 429: Too Many Requests)
