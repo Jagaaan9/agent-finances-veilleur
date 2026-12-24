@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T22:50:40.800584+00:00",
+ "mis_a_jour": "2026-12-24T23:00:38.718338+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45817.69,
+   "prix": 45799.68,
    "devise": "EUR",
-   "jour_pct": 4.1,
-   "mois_pct": -18.32,
-   "volume": 167.6347143,
+   "jour_pct": 4.06,
+   "mois_pct": -18.35,
+   "volume": 168.19295381,
    "volume_relatif": 0.79,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmcyUW9NOHRyOXgxeS1fdGRrWGhLczhEMHhqQVVSMy1nMjgtSHVldW4tRFdBT3ozU2oxdHkyT01yRXg1MS11ZEh5YWpncms4bGhhd0lBWDBCTkRTTUVaYUlzMWFGTmJVT24tNWNMSDIwTy1oVER4SVRINjZ0UXBOeDRVaTN4bi1CTmFhTGtsNGZGZ181aklxaw?oc=5",
+   "date": "Thu, 24 Dec 2026 21:20:02 GMT",
+   "vu_le": "2026-12-24T23:00:38.718338+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "China’s Huayou eyes $322M Andrada takeover - The Northern Miner",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVG1EU2dWX3lJQTR1Q1B0ZkJ0V196WnNDQmswZkd1cm8tSmNSUnBKd2Y3enFuT2xxNGRyLXZUZ01MV2pGZnVQdjdwV2FNUHVVWUNrUFpxUjNoVnFTdGZIOHhVZUVXRDlaazBpR3Jld19IVkpFV040SzNtdW82MmNWdXlHVXBJREJqWGcteTdlTl8?oc=5",
+   "date": "Thu, 24 Dec 2026 16:19:54 GMT",
+   "vu_le": "2026-12-24T23:00:38.718338+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb1pWak52OXFBUFZvU2dYN2VtelVkVTZoNnYyVmRwczBmbktoanlPdy15N3NBMUVuYXVNakk4RDRqR21ORGpkWDVoV1ZYc3RiSktTdnV1bmtSR0xwU1BxQ1RIMHdzNXlGUk9GbkhSdzJMVmUyNzUxSTVJVENaem9BWEdvUTVVMmRpeUc3TFE4ZzkySmtLSXByZjcweEhVTkRocDFPQURwejB3dTZUSlJERFpBdUkxanVOVm5sOEgxMA?oc=5",
+   "date": "Thu, 24 Dec 2026 22:41:00 GMT",
+   "vu_le": "2026-12-24T23:00:38.718338+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic atteint un sommet historique après son introduction en bourse et talonne la capitalisation boursière de SpaceX - 재경일보",
@@ -6403,27 +6424,6 @@
    "titre": "La BCE relève ses taux directeurs : quelles conséquences pour les Français de l'étranger en 2027 ? - Lepetitjournal.com",
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcFZkSW4zRkZwN0t4XzhydFQ3UG1yYVFZSGV2cWY0YzV0TV8wOEVtbG4zMnFMQkdNMHJlOXNFN29ncjdIM2I2WGNkM0h3RXZ5dENka0ZRd0MtWl9WcEtmV243RDV2bkdFRVhkVkVSWmxQYm1BSXNvaTBOSnREZjB1X3lGbm5paUk0Z2FMemtBV08xaVV4TzRQSUozeVNaUkY0c2NEUDM0YXIxeTA?oc=5",
    "date": "Thu, 24 Dec 2026 11:02:53 GMT",
-   "vu_le": "2026-12-24T11:10:40.968838+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 AI Chip Stocks That Could Help Make You a Fortune in 2027 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTFZBWGtJZUNySTZBWGlQamdhaEFsOHRyZU9tVnlPeTFBNGllTXd2NjIxMDRHd0lySmJvYlF1NzFtUGtVU1hORXR2VE5QVXdhR0RKSngyWTlmdUZ6ODU4Q0lvekQ1bXVrZHRpNHNOUS1CSDV0UWFDWHBpblUzX1hwWlpId3dlS0lLZ1FaQVpzc3JjbTl6ZnBkU3NBUUxqcFF5S0xyYw?oc=5",
-   "date": "Thu, 24 Dec 2026 11:00:02 GMT",
-   "vu_le": "2026-12-24T11:10:40.968838+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indonesia and India’s currency defence comes at a cost - East Asia Forum",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTFJkYzZxT3k1cjU2UE4wbmNYb3BLN1NXUXM2UkY5WDdTUkY4aVJBNzhGeXl2VHVadnNwNjlVNHJfX3owWGJkaHU1RXBCb2VsVzlJWVFtZ251WXlwQmQzc3N3VDh2bDM2ZmNscFZIel8zX0lRdzZfSU5oNHl2eExrUkJpX0p1TDBEdk5QTWlmTUNpbml5ZVE?oc=5",
-   "date": "Thu, 24 Dec 2026 11:00:00 GMT",
-   "vu_le": "2026-12-24T11:10:40.968838+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points - The Tribune",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVGxiaVhoSWx0THVzcTRBRTJ3WFF6MTdoeDBGUTFxRmlKR1gyMDlZb1hoVVpwM3dYcWxLMXlJQU5GejB6bll5SjBWbExWTWxab3dSdm1hdm9zcGZCVGFEa2F3ZF9zQlBlT0lOYVJRNDFudldLd1lQR2hhWDl3bks1dmhBNE5HNE16eEFHZzZKdldVZXlSZ0JaYzgzUXFvRXhXd0NONmE1RmpFOTNQeEpiWjhiWjlDWk1PX05MQ2JfWdIBwwFBVV95cUxNR1RfYnVjTzFyVG50MVJfSUxZSVZsajJzSlBhYkFzeUJhcW9YcGNjWjZreDNJLVNYclBLdlVFbS02akx4bGY2WEc4cjVxaS0zWFRLaUpBS2lxamFhN2h3XzROc2RRUW45cG1vcENWSlpvb09pRWNIMlY0YlJGa3pybEZVWmhRanpmWFkwNnFjUmRVMC1DdWtQekdCYjNyeUFwajExVWRFZFZ5d0pWd3lEQ1IzN0JOTmJoZFRDbkNLb055YXc?oc=5",
-   "date": "Thu, 24 Dec 2026 10:32:36 GMT",
    "vu_le": "2026-12-24T11:10:40.968838+00:00"
   }
  ],

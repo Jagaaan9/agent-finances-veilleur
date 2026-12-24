@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45817.69 EUR, jour 4.1 %, mois -18.32 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45799.68 EUR, jour 4.06 %, mois -18.35 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - Yahoo Finance
+- [Rachats et fusions] China’s Huayou eyes $322M Andrada takeover - The Northern Miner
+- [Crypto] Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - Nasdaq
 - [Anthropic (FR)] Anthropic atteint un sommet historique après son introduction en bourse et talonne la capitalisation boursière de SpaceX - 재경일보
 - [Intelligence artificielle] Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News
 - [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Analyst Upgrades Might Change The Case For Investing In Unity Stock (U) - Simply Wall St
 - [Petites valeurs en croissance] 3 Manufacturing Stocks to Watch as Near Shoring Shifts Supply Chains - Simply Wall St
 - [Petites valeurs en croissance] Should Expanded Credit Facility Require Action From OceanaGold (TSX:OGC) Investors? - Simply Wall St
-- [Défense, énergie, matières premières] 5 Factors Warming Wall Street's Christmas: ETFs in Focus - TradingView
-- [Crypto] XRP price at Dec 24, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Anthropic] Anthropic Stock Soars To New All-Time High - Forbes
