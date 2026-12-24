@@ -1,7 +1,7 @@
 PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
-- Anthropic, PBC Class A (NASDAQ:ANT) : 157.077 USD, jour 2.73 %, mois 88.31 %
+- Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
 - iShares Core MSCI World UCITS ETF (EURONEXT:IWDA) : 132.06 EUR, jour 0.6 %, mois 4.26 %
 - S&P 500 (SP:SPX) : 7430.93 , jour 0.71 %, mois 3.61 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25187.1508 , jour 0.63 %, mois 6.07 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3637.911 USD, jour 0.34 %, mois 0.09 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 88.04 USD, jour -0.24 %, mois 1.34 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.07094 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45584.72 EUR, jour 3.57 %, mois -18.74 %
+- Gold (TVC:GOLD) : 3637.231 USD, jour 0.32 %, mois 0.07 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.95 USD, jour -0.34 %, mois 1.23 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07075 USD, jour 0.29 %, mois -1.78 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45431.63 EUR, jour 3.22 %, mois -19.01 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -22,10 +22,10 @@ POSITIONS ET INDICES :
 - Commerce.com, Inc. (NASDAQ:CMRC, secteur Technology Services) jour 28.0 %, mois 21.28 %, prix 4.16 USD, capi 270896173, PER None, volume x40.96 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.95 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 25.16 %, mois 51.15 %, prix 9.825 USD, capi 587269553, PER None, volume xNone la normale
-- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.74 la normale
+- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.75 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3674845557.5655603, PER 13.5, volume x2.58 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 18.94 %, mois 153.92 %, prix 24.3 USD, capi 9034562477, PER None, volume x1.88 la normale
-- Eos Energy Enterprises, Inc. Class A (NASDAQ:EOSE, secteur Producer Manufacturing) jour 17.01 %, mois 37.6 %, prix 1.72 USD, capi 538555111, PER None, volume x1.33 la normale
+- Eos Energy Enterprises, Inc. Class A (NASDAQ:EOSE, secteur Producer Manufacturing) jour 17.01 %, mois 37.6 %, prix 1.72 USD, capi 538555111, PER None, volume x1.34 la normale
 - Enovix Corporation (NASDAQ:ENVX, secteur Producer Manufacturing) jour 16.81 %, mois 25.79 %, prix 1.39 USD, capi 252525580, PER None, volume x1.05 la normale
 - Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9393108734.202723, PER 22.7, volume x885.43 la normale
 
@@ -260,13 +260,13 @@ POSITIONS ET INDICES :
 - Spandana Sphoorty Financial Limited (BSE:SPANDANA, secteur Finance) jour -0.1 %, mois -13.94 %, prix 153.15 INR, capi 13522446931, PER None, volume x70.85 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
-- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.74 la normale
+- Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.75 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 18.94 %, mois 153.92 %, prix 24.3 USD, capi 9034562477, PER None, volume x1.88 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -2.88 %, mois 139.67 %, prix 2.36 USD, capi 563905345, PER None, volume x0.32 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.95 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -4.86 %, mois 129.57 %, prix 2.64 USD, capi 432440592, PER None, volume x0.48 la normale
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -0.53 %, mois 119.09 %, prix 22.61 USD, capi 18178633445, PER None, volume x0.2 la normale
-- Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour 2.28 %, mois 117.46 %, prix 64.02 USD, capi 16637426892, PER None, volume x0.41 la normale
+- Quantinuum Inc. Class A (NASDAQ:QNT, secteur Electronic Technology) jour 2.28 %, mois 117.46 %, prix 64.02 USD, capi 16637426892, PER None, volume x0.42 la normale
 - IQM Quantum Computers Oyj Sponsored ADR (NASDAQ:IQMX, secteur Electronic Technology) jour -1.17 %, mois 108.04 %, prix 13.46 USD, capi 3592879740, PER None, volume x0.14 la normale
 - Silicom Ltd. (NASDAQ:SILC, secteur Electronic Technology) jour -0.95 %, mois 104.8 %, prix 49.91 USD, capi 289622117, PER None, volume x0.27 la normale
 - Xtend AI Robotics Inc (NYSE:XTND, secteur Producer Manufacturing) jour 11.15 %, mois 97.95 %, prix 2.89 USD, capi 681953997, PER None, volume x0.48 la normale
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Nasdaq
+- [Marchés mondiaux] U.S. stocks rose for the second week in a row for the first time since September - Oninvest
+- [Intelligence artificielle] Trump says he will sign law restricting China's access to US AI chips, NBC News reports - Reuters
+- [Intelligence artificielle] Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance
+- [Défense, énergie, matières premières] Red Cat Holdings, Inc. (RCAT) stock price, news, quote and history - Yahoo Finance UK
+- [Défense, énergie, matières premières] Up 135% and 125%, these growth share ETFs could soar again in 2027! - Yahoo Finance UK
 - [Marchés mondiaux] Santa Claus Is Finally Giving Wall Street Something to Cheer About - Yahoo Finance
 - [Intelligence artificielle] Trump to Sign New Export Controls Legislation Soon, NBC Reports - Bloomberg.com
 - [Rachats et fusions] Haveli Investments To Acquire Commerce For $4.15 Per Share In Cash In $380 Million Deal - Pulse 2.0
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] The "Santa Rally" Has Begun: U.S. Stocks Rose at the Start of the Final Trading Session Before the Break - Oninvest
 - [Crypto] SOL price on Dec 24, 2026 at 11am EST Crypto Prediction Market - Robinhood
 - [Crypto] Bitcoin ETFs lost $6.5 billion in November as Coinbase expects them to lead demand in 2027 - PrimeXBT
-- [Anthropic] Jim Cramer Called Anthropic 'One of the Top Stocks You Consider for Your Kids.' Today It's Climbing 3% and Is Up 80% in a Month - 24/7 Wall St.
-- [Anthropic (FR)] S&P 500 - Les actions à suivre jeudi : Altria, MP Materials, USA Rare Earth, Anthropic - Zonebourse
-- [Crypto] Current price of Ethereum for Dec. 24, 2026 - Fortune
-- [Marchés mondiaux] Santa Rally: S&P 500 Has Never Missed Four in a Row - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga
-- [Marchés mondiaux] US Stock Market Today: Nasdaq Up 0.6%, Dow Jumps 160 Points At Open As Investors Bet On Santa Rally - NDTV Profit
-- [Banques centrales et taux] Trump Says Fed Is America’s ‘Biggest Problem’ As Traders Bet On A January Rate Hike - TradingView
