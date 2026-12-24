@@ -10,11 +10,11 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 60615.17 JPY, jour 0.7 %, mois 6.32 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
-- VOLATILITY S&P 500 (TVC:VIX) : 15.45 USD, jour -1.47 %, mois -41.74 %
-- Gold (TVC:GOLD) : 3644.1 USD, jour 0.51 %, mois 0.26 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.77 USD, jour -0.54 %, mois 1.02 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06978 USD, jour 0.2 %, mois -1.88 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45445.02 EUR, jour 3.25 %, mois -18.98 %
+- VOLATILITY S&P 500 (TVC:VIX) : 15.42 USD, jour -1.66 %, mois -41.86 %
+- Gold (TVC:GOLD) : 3642.691 USD, jour 0.47 %, mois 0.23 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.72 USD, jour -0.6 %, mois 1.0 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07001 USD, jour 0.22 %, mois -1.85 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45426.28 EUR, jour 3.21 %, mois -19.02 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Pour ce gérant star de Wall Street, Nvidia remontera la pente en Bourse et signera la meilleure performance des « 9 magnifiques » sur la première partie de 2027 - BFM Bourse
+- [Anthropic (FR)] Les Bourses européennes terminent en hausse avant Noël - Le Figaro
+- [Marchés mondiaux] Canada stock futures edge higher on Christmas Eve on bullion rally, trade truce - Investing.com
+- [Banques centrales et taux] Taux de la BCE : une pause possible alors que l’inflation reste supérieure à l’objectif - Actualités et statistiques - IndexBox
+- [Rachats et fusions] XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit - Investing.com
+- [Rachats et fusions] Goldman Sachs to Acquire T-map Mobility Management Rights for 600 Billion Won - 조선일보
+- [Rachats et fusions] Drugs Made in America Acquisition updates merger terms with Power Analytics - Investing.com
 - [Bourse de Paris et Europe] CAC 40: La Bourse de Paris clôture en progression avant la trêve de Noël - ABC Bourse
 - [Chine et Asie] Xpeng shares jump 13.23% in Hong Kong after report of Turing chip unit spin-off - CarNewsChina.com
 - [Intelligence artificielle] Sorry, Wall Street: Nvidia’s GPUs Are Not The Biggest AI Chip Story Of 2027 (NASDAQ:NVDA) - Seeking Alpha
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Wall Street : en ordre dispersé après une série de statistiques... - Fortuneo
 - [Bourse de Paris et Europe] La Bourse de Paris dans le vert - Bourse Direct
 - [Intelligence artificielle] Could Nvidia Stock Really Fall to $62 a Share? - Nasdaq
-- [Intelligence artificielle] A Sonnet for Another Machine - OpenAI
-- [Intelligence artificielle] Here's the Broadcom Stock Price I Expect in 2 Years - Nasdaq
-- [Anthropic] Dan Ives Sees 45% Upside for Anthropic Stock in Bull Case - Yahoo Finance
-- [Marchés mondiaux] Alphabet Stock Is Back Near GF Value After a 10.5% Four-Day Rally - Yahoo Finance
-- [Bourse de Paris et Europe] L'Europe progresse après la prolongation de la trêve entre la Chine et les USA - ABC Bourse
-- [Bourse de Paris et Europe] La chute du pétrole nourrit la confiance en Europe - Zonebourse Suisse
-- [Pays émergents] Coca-Cola Stock Prediction: A New All-Time High Is Within Reach - The Globe and Mail

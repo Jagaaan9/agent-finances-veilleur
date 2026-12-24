@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T13:40:39.493122+00:00",
+ "mis_a_jour": "2026-12-24T13:50:41.604572+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -132,10 +132,10 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 15.45,
+   "prix": 15.42,
    "devise": "USD",
-   "jour_pct": -1.47,
-   "mois_pct": -41.74,
+   "jour_pct": -1.66,
+   "mois_pct": -41.86,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3644.1,
+   "prix": 3642.691,
    "devise": "USD",
-   "jour_pct": 0.51,
-   "mois_pct": 0.26,
+   "jour_pct": 0.47,
+   "mois_pct": 0.23,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.77,
+   "prix": 87.72,
    "devise": "USD",
-   "jour_pct": -0.54,
-   "mois_pct": 1.02,
+   "jour_pct": -0.6,
+   "mois_pct": 1.0,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06978,
+   "prix": 1.07001,
    "devise": "USD",
-   "jour_pct": 0.2,
-   "mois_pct": -1.88,
-   "volume": 68557,
-   "volume_relatif": 0.33,
+   "jour_pct": 0.22,
+   "mois_pct": -1.85,
+   "volume": 69586,
+   "volume_relatif": 0.34,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45445.02,
+   "prix": 45426.28,
    "devise": "EUR",
-   "jour_pct": 3.25,
-   "mois_pct": -18.98,
-   "volume": 50.55554355,
+   "jour_pct": 3.21,
+   "mois_pct": -19.02,
+   "volume": 51.4661007,
    "volume_relatif": 0.24,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "Pour ce gérant star de Wall Street, Nvidia remontera la pente en Bourse et signera la meilleure performance des « 9 magnifiques » sur la première partie de 2027 - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeDk5UUNCaXdOM1g3enA3VGgxUVB4aTZkS1YxTWlhVXc3YVJRa3ZSMjNFQ1RLZU5obXNWWlI3QlA3bHR1bHNvRHRndjc1blNIY1loRTZOQnQ5X0FKdFNBVFJyRUF5TVJxZ2FCSS10U2xLNVpMLTFKNXJwRE9qQldFTGI2SEtVRWJncEpHdEdndXNpSUJrZE1ScGt3Ry1DUkVsci05V0FUVVZlQ3plYmpLa2MxQUs1aHJCallUQlh0R211LUR4YmV5cGplSGpmR2IyaXllcDBzTl9Jb1VDQW9vSlZiRTZ3NUp1TVpzVDFQWG1iZVVtcXBGcThVVFRMRFIxLU03VnpOMjNNQ3dLcUFkV3ZCTl9CSzk2aW9BMzU2MWJUSS1rVHFJeUoyamJzcDlEemswbWNvemF3elVJeHZyQ2FiX2FrcWx5UkpiWg?oc=5",
+   "date": "Thu, 24 Dec 2026 10:35:38 GMT",
+   "vu_le": "2026-12-24T13:50:41.604572+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Les Bourses européennes terminent en hausse avant Noël - Le Figaro",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFpscFA0ZlFRbmp3TVdrRU8xaXp2STB6bllnblA4ajBXVUMtamszS0dCTXdVRzV1bE4zNE4xSWxKWGJFZW9rYVk0dW5mQlhtZVRZeERCZEoxQVA0Qy1xaGFXUkZpZS03ek5kRWhuVkVHQ25rYkdjblF5dGJ5ZWZhVWZKcXpfX01Tak10U1V5Nzdfd0JLYnJxZlpERTNJZw?oc=5",
+   "date": "Thu, 24 Dec 2026 13:20:17 GMT",
+   "vu_le": "2026-12-24T13:50:41.604572+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Canada stock futures edge higher on Christmas Eve on bullion rally, trade truce - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPME9pVXVneVY4WTJFdGlDVDRENWFoLW5aa3lfaFdrdk9UbFlfeXpZMS1NWGtETmo3Rl9rLUw1bllhVjNST3hEaFp3bmtJWEY2UVBTbFhLazBqWlpkNXYwQ1VkMG41c2pGc21fZUxiZDJVaVk1a2xlWWQ5YUpzYWw0VU9iVzVaZHYwWVhRejB4TUp2VkdySlE3R3ZFaml5UVF5LXJadEdhc0pSNWhzcS1FSVNNUzBmTi1XLVIwY1RLRUFibTVRT1hXeVBBd2hEc2Zu?oc=5",
+   "date": "Thu, 24 Dec 2026 12:41:45 GMT",
+   "vu_le": "2026-12-24T13:50:41.604572+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de la BCE : une pause possible alors que l’inflation reste supérieure à l’objectif - Actualités et statistiques - IndexBox",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaXFLYk5FQnFrZEs1SDBVNEJmR3JZTGV1bGgyX1k3eURHLVZ0d29qbFl4Zlc0TVpTWXRUT2FQdXRybG10b0lYMFdzeGpITHdCRmxXcE9iVTJTVW9ZUmhYcnJLUndmVV82dk14aVVnNjM4M3h4eUFwS1JSeXQ2OG5CZU5IeGphNnB6c3JMVGNfdExMUG5VSDM0UzFR?oc=5",
+   "date": "Thu, 24 Dec 2026 10:11:24 GMT",
+   "vu_le": "2026-12-24T13:50:41.604572+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb2tITktUNlJqQy1vTmZaZ2IzdE9ZZ1BSeXJ4b0R5ekxKWmFkMTc4WTV3NU8tVjhKM1pPVGd2M2tKRGNZWEVXcjR6SmhaZURwTkViZjl4RkhVdFdzc1U1bU9Rb2RXYThDX2ZVZ29iNF9OWVNfRGRZVnRMMS1yQkYxc3ZUVHF5ZFNXUkdlM3kxR2kxQVEzLUZGS3VQRnBHbVVocTVLMElSdUpScTgxbng4eUpZRGZwUmdyUGl4MGZURy1ZRmlnMlgw?oc=5",
+   "date": "Thu, 24 Dec 2026 13:42:11 GMT",
+   "vu_le": "2026-12-24T13:50:41.604572+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Goldman Sachs to Acquire T-map Mobility Management Rights for 600 Billion Won - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHh4ZXc0dmNOOUtBWmFaRmFjYmtEcWJLLWdVd2MySUFBMy15enhCcGthUWl2aS1EZGNjdENYRUlPQUlHMTBJaF96SDRLUlpxT2J4ejVvQ21aci14S01vSmRZUERlUDJ1d3dzSlFObTVnNDBoTG9DYVFUMktWamU5dEs0WjIzbElp?oc=5",
+   "date": "Thu, 24 Dec 2026 08:01:36 GMT",
+   "vu_le": "2026-12-24T13:50:41.604572+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Drugs Made in America Acquisition updates merger terms with Power Analytics - Investing.com",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX245Y2s3bDhBcWdHWjMzWWoxdDJ2SnpsU0d5RldCZ2JJR24yYUk3M2xrcE9BcnZYSkFweS1yRzBVLUZobnFVUmswdENocXFKQklUemUzRXNWRmhIa0FGcENVNm83TUQzQWFjRWVjaU1qRzBYekxYanVPMGQyWWIzUjZlYS1MajJHRXltdjNNSVNGNVRjaWdEdGpGZnBRQmg2QUotWHZTLW92ckRFcURYWFQ2bXV5U3JLTjR2S1FZMFhkbUVXMVNPVm54SQ?oc=5",
+   "date": "Wed, 23 Dec 2026 23:31:13 GMT",
+   "vu_le": "2026-12-24T13:50:41.604572+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "CAC 40: La Bourse de Paris clôture en progression avant la trêve de Noël - ABC Bourse",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPanlGbU1DMGV5MkEzNDhvVGJGOF9TdmtYaUM5ZUxWU242aHMwRFR2R2pYMkZLc2JKYzNrb1lzOVlGeVpDM0J4MHdJQTQ5SlNtNTI5UnR1X01YNnNnX1NUVlI3aFQ5SV81TjktMkVGdGpGUGFkeVdnTUktWnR6bzVELWlPdzltUnlhLVU1aHZVYUg2dDlqbWdRNl9ISUdkQjNVY05FdE5BckE2R1lRTW1NYWpB?oc=5",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONWRGcDFxY2czOFdBMFVWTmJmY3dmTE91SExhVEZfbmJOdEtaTlM4d24temp0Sm5GbEZVVDV2U3FybUdzSEtSbmVrODJVZXBuY01uNTJyTEZ0OEN2ZXNqN09xdE5xM3hnUFV0NWVLMGZodUVtQnNwbU9tLU9KOE5yTU5XM2xNU29LZUNTalVHQ2QwU0FWeFkxZVFzWVM4UXFoX0MxT2tzazlBSVZJc0JN?oc=5",
    "date": "Thu, 24 Dec 2026 00:03:29 GMT",
    "vu_le": "2026-12-24T00:10:38.641186+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The Morning Catch-Up: ASX eyes 9,000 as Wall Street rally delivers Christmas cheer - Proactive financial news",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQ1pJVTFyQWViUzdwQnZlV29HSmhDQnA5V3MzZlVXak82UEpsX1lvVUxxNUcybUxxOUdnRTl3cE5zOVdlOTJFZGZ5NzZnTzhyZWFUZUZ6RlUtM1M5SnJMVldueVlpMWJDdnE0NGdnN3lxWVltamk1RERxbDVfU2hXYmhQbU91YU9MN0tQN25QNTlCRmptbDNseVhoOWwyOEVxZEhsNlZTc0FQZlJPMVlsWlRyT1RXLXpqSFBWZHo0Q2N3UVJOeGVoMXdiZ0VhVjM3WWpVVlFBNnBzZXh3cUkyU29lRXRJTkU?oc=5",
-   "date": "Wed, 23 Dec 2026 22:50:00 GMT",
-   "vu_le": "2026-12-24T00:00:39.226240+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong IPO fundraising hits 16-year high, as headwinds loom in 2027 - Bamboo Works",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY0J0S0NqbFJfaGNvbFFTYVZsT09yeUIxbzNEQlJ4bFFXSlBUcTEzbmVILVlzN0I3YklUbDhaTUZhV2ZqbG5zUFRIN1hzaWtoTkc2UlJleVhhNjV2RjlwamtjTXpHSXhlWUxQbVZ2RGlaU3FrVW1QOFdCN0wyNS05NHhQUkRuV04ybDB2SnRSSFRsWTBXM1VoZ195MUFRZw?oc=5",
-   "date": "Wed, 23 Dec 2026 23:57:32 GMT",
-   "vu_le": "2026-12-24T00:00:39.226240+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "SCHD Gains 21 Percent as Value Stocks Outpace Growth in 2026 - cwibc.co.id",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lQm44ZFU3OFFKc2d5TkxWVnA2N2V0WkF2elNIdWJJbTNWRVZDNXZ4NmFnUlVkcDNreURFV2lmS2RUaUdmaV9ycFVYckFBYWtJbVA0ZFJnZTNmS290WUVnWXYyamlqSzU3?oc=5",
-   "date": "Wed, 23 Dec 2026 15:59:12 GMT",
-   "vu_le": "2026-12-24T00:00:39.226240+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Small-Cap Segment Leads Market Gains with 0.96% Rise; JBM Auto Surges 20% - MarketsMojo",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQS1QUzRTaGFqQ0lHRTh3ZUJBSzM3TFBza1dyaTRMMFNlREdNS3hkUmVvRV9vY2ozWWhtVjJWU0lRWFVWWEhEalROUlUwM1c4b2Joa2tVTUtXU2dBSkRBcldhTTdtUy1BYjJRR0tCRmZVaE5MSV9KMm1fQkRxMnR6U0VudzdlNkZJOG5MMWtyQmVxbjVPZ0lSazhMTURRR3dlcHBXZUxUWGVkQ1dKMzBWbGc5NjlWekJvcnBhVmRNNnNOY2o4ZTlv?oc=5",
-   "date": "Wed, 23 Dec 2026 10:30:06 GMT",
-   "vu_le": "2026-12-24T00:00:39.226240+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "The Morning Catch-Up: ASX eyes 9,000 as Wall Street rally delivers Christmas cheer - Yahoo Finance Australia",
-   "lien": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9idFZkLXpfZ0RzLWtsSU9YNi05YVZES3dqZy1wbndfdVBrMVB4VjFtS19HRXlTRmtlZ01qVi1pYWVwX3hkUl9RcjdkZHBTM3lqSThWTHBsQXFOQVFTVExZZ3V4al9xUHJ0YUYxTi1Rb3pUSzM5eXVRM2RyWmVvQQ?oc=5",
-   "date": "Wed, 23 Dec 2026 22:50:00 GMT",
-   "vu_le": "2026-12-23T23:50:38.815889+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "10 Best Growth Stocks for 2026 and How to Invest - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pT09kTllPOXQ1TFdJSmJqN25TV040MENyNDR6V2k3X0pNakZOaFJwWXRsRUNZcmVNSUU3c1NvZ0hJRk1ZVkFWRXREZElkM05SN2dNdGFYWmNIbWNZOXZMcXdzVzdsVEtLUW1iTF94OXU0WExleGR2TDBIUmlJY28?oc=5",
-   "date": "Wed, 23 Dec 2026 16:28:00 GMT",
-   "vu_le": "2026-12-23T23:50:38.815889+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "American Express Cost Last December's Buyers Nearly $200 on Every $1,000, While 2016 Buyers Have More Than Quadrupled Their Money - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNd2pDOVFhcC1zWU1XWVR4dUhUNE4ySjJqNEVGWkdfeDh4eUsyWlI4SDNDN0pkdHFCMjVnaGNWNXhjZERWSXYybTk1eGVucGt4MnhuaC1zSjJfOUxGUGNaTEx0VGZyY1hQZWV5OHZxTmR3UlhnVkV0MDdNN2NDRkJycXNYa3Z0dXZjckdKR043cjBlOVNOc05hMERtS0VYSHhHR01PQlFabmt0am40RmFrdldkVEhZbXNTQlUxalRPTWFpZWV5Z2o4eTZwQnlBb3B1MFBfNThYUVlIYlFvdVRCd1RFZlN2UURZeGUySXllWGViX1E4bmZKa2pLcTU?oc=5",
-   "date": "Wed, 23 Dec 2026 17:35:00 GMT",
-   "vu_le": "2026-12-23T23:40:49.624246+00:00"
   }
  ],
  "erreurs": []
