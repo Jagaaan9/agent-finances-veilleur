@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45263.34 EUR, jour 2.84 %, mois -19.31 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45246.16 EUR, jour 2.8 %, mois -19.34 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -39,7 +39,7 @@ POSITIONS ET INDICES :
 - Taylor Wimpey plc (OTC:TWODF, secteur Consumer Durables) jour -9.98 %, mois -9.98 %, prix 0.87 USD, capi 3131282113.1074996, PER 9.3, volume x8.88 la normale
 - Elmet Group Co. (NASDAQ:ELMT, secteur Producer Manufacturing) jour -8.07 %, mois 26.64 %, prix 22.77 USD, capi 759471549, PER None, volume x0.56 la normale
 - InSilico Medicine Cayman TopCo (OTC:ISLMF, secteur Health Technology) jour -7.99 %, mois -20.84 %, prix 3.57 USD, capi 2261069853.48, PER None, volume x0.15 la normale
-- General Fusion Group Ltd. (NASDAQ:GFUZ, secteur Producer Manufacturing) jour -7.96 %, mois 5.33 %, prix 4.74 USD, capi 420701820, PER None, volume x1.52 la normale
+- General Fusion Group Ltd. (NASDAQ:GFUZ, secteur Producer Manufacturing) jour -7.96 %, mois 5.33 %, prix 4.74 USD, capi 420701820, PER None, volume x1.53 la normale
 
 ÉCRAN États-Unis : volumes anormaux :
 - NEC Corporation (OTC:NIPNF, secteur Technology Services) jour 0.49 %, mois 36.42 %, prix 35.755 USD, capi 47908635866.55332, PER 23.8, volume x910.31 la normale
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Nvidia prévoit d'investir au moins 70 milliards de dollars dans les entreprises spécialisées dans l'IA d'ici 2026. - Vietnam.vn
+- [Anthropic (FR)] Les tarifs abordables de DeepSeek poussent Anthropic à intensifier son lobbying pour une réglementation stricte des modèles d'IA à poids ouverts, afin de consolider sa position et protéger ses revenus - Developpez.com
+- [Anthropic (FR)] La SEC fait pression sur Anthropic pour utiliser le terme « superintelligence » au lieu de « IA » - 재경일보
+- [Banques centrales et taux] Trump : la Fed, « plus gros problème » que la Chine sur les taux - Bitcoin News
+- [Intelligence artificielle] Trump will sign sweeping export controls bill despite reservations - NBC News
+- [Petites valeurs en croissance] Critical Metals (CRML) Stock Trades At A Discount To Book Value - Simply Wall St
+- [Crypto] Dogecoin price on Dec 24, 2026 at 9am EST Crypto Prediction Market - Robinhood
+- [Crypto] SOL price on Dec 24, 2026 at 8am EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] Is the stock market open on Christmas? Will the post office deliver mail? - MarketWatch
 - [Intelligence artificielle] Trump says he will sign AI chip export control bill into law - upi
 - [Crypto] XRP price at Dec 24, 2026 at 4pm EST Crypto Prediction Market - Robinhood
@@ -450,13 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Why is Anthropic stock climbing to a 52-week high today? - Investing.com South Africa
 - [Rachats et fusions] XPLR to Buy Ares - TradingView
 - [Anthropic (FR)] Les bourses en direct | Le Bel 20 et l’Europe en réussite pour le premier jour du rallye de Noël, Wall Street en hausse - L'Echo
-- [Bourse de Paris et Europe] Inde: les actions reculent de 0,9% - ABC Bourse
-- [Intelligence artificielle] Michael Burry is betting on this top chip stock as he sees Nvidia’s reign fading - Business Insider
-- [Intelligence artificielle] SpaceX Could Spend $250 Billion on Nvidia Chips in 2027, More Than Nvidia's Entire Revenue Last Year - 24/7 Wall St.
-- [Crypto] Robert Kiyosaki predicted $250,000 for Bitcoin in 2026 but sold 25 BTC. Why Did He Sell Despite His Bullish Prediction? - 24/7 Wall St.
-- [Marchés mondiaux] Will a ‘Santa Claus rally’ give a boost to the stock markets this year? - Global News
-- [Intelligence artificielle] Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand - Yahoo Finance
-- [Crypto] SOL price on Dec 24, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Was there even a bitcoin supercycle after crypto hit 2026 bear market? - Yahoo Finance
-
-Sources indisponibles ce passage : 4 (exemple : actu Anthropic (FR): HTTP Error 429: Too Many Requests)
