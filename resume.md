@@ -10,11 +10,11 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 60615.17 JPY, jour 0.7 %, mois 6.32 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
-- VOLATILITY S&P 500 (TVC:VIX) : 15.58 USD, jour -0.64 %, mois -41.25 %
-- Gold (TVC:GOLD) : 3639.66 USD, jour 0.4 %, mois 0.14 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.81 USD, jour -0.5 %, mois 1.07 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06952 USD, jour 0.18 %, mois -1.9 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45378.05 EUR, jour 3.1 %, mois -19.1 %
+- VOLATILITY S&P 500 (TVC:VIX) : 15.49 USD, jour -1.21 %, mois -41.59 %
+- Gold (TVC:GOLD) : 3642.42 USD, jour 0.47 %, mois 0.22 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.79 USD, jour -0.52 %, mois 1.05 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.0697 USD, jour 0.2 %, mois -1.88 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45450.3 EUR, jour 3.26 %, mois -18.98 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now - Nasdaq
+- [Crypto] Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com
+- [Crypto] Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajansı
 - [Marchés mondiaux] What is a Santa rally and why does it happen? - The Guardian
 - [Marchés mondiaux] 5 Factors Warming Wall Street's Christmas: ETFs in Focus - Yahoo Finance
 - [Marchés mondiaux] Santa Rally or Year-End Sell-Off? What Lies Ahead for US Stocks - Coinpedia
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Bourses européennes : Paris et Londres ouvrent en hausse avant Noël - Le Revenu
 - [Bourse de Paris et Europe] Bourse : les valeurs à suivre à Paris et en Europe ce jeudi 24 décembre 2026 - Le Revenu
 - [Bourse de Paris et Europe] Bourse : les marchés européens attendus en hausse avant Noël 2026 - Le Revenu
-- [Petites valeurs en croissance] Infratil (NZSE:IFT) Stock Could Be A Bargain After Its 99% Run - Simply Wall St
-- [Crypto] Arthur Hayes Says Anthropic’s Rally Proves The AI Trade Is ‘Alive And Well’ — And Here’s The Crypto Token He Is Watching - Yahoo Finance
-- [Anthropic (FR)] Jefferies salue le lancement d'Opus 5.6 et de Sonnet 5.6 par Anthropic - Bourse Direct

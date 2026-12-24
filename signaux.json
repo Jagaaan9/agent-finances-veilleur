@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T13:20:40.119429+00:00",
+ "mis_a_jour": "2026-12-24T13:30:40.883496+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -132,10 +132,10 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 15.58,
+   "prix": 15.49,
    "devise": "USD",
-   "jour_pct": -0.64,
-   "mois_pct": -41.25,
+   "jour_pct": -1.21,
+   "mois_pct": -41.59,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3639.66,
+   "prix": 3642.42,
    "devise": "USD",
-   "jour_pct": 0.4,
-   "mois_pct": 0.14,
+   "jour_pct": 0.47,
+   "mois_pct": 0.22,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.81,
+   "prix": 87.79,
    "devise": "USD",
-   "jour_pct": -0.5,
-   "mois_pct": 1.07,
+   "jour_pct": -0.52,
+   "mois_pct": 1.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.06952,
+   "prix": 1.0697,
    "devise": "USD",
-   "jour_pct": 0.18,
-   "mois_pct": -1.9,
-   "volume": 66402,
-   "volume_relatif": 0.32,
+   "jour_pct": 0.2,
+   "mois_pct": -1.88,
+   "volume": 67422,
+   "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45378.05,
+   "prix": 45450.3,
    "devise": "EUR",
-   "jour_pct": 3.1,
-   "mois_pct": -19.1,
-   "volume": 49.33602329,
+   "jour_pct": 3.26,
+   "mois_pct": -18.98,
+   "volume": 49.80382226,
    "volume_relatif": 0.23,
    "capitalisation": null,
    "per": null,
@@ -649,7 +649,7 @@
     "devise": "EUR",
     "jour_pct": 15.45,
     "mois_pct": -64.68,
-    "volume": 335692,
+    "volume": 335890,
     "volume_relatif": 0.57,
     "capitalisation": 271489716,
     "per": null,
@@ -3627,6 +3627,27 @@
  },
  "actualites": [
   {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNnNEM1RXVjdOWl9PRjA5N2dOWTdUZ0Y4QnhMQ3lEanI0S20wTm56d0VoQ1VEVEJhS0FrTkFsRUlTcVMwR1FQa0tEcEVMb0tSVmZ0Qzl3ejFadk1xb0lWWkdqV01nV3dOS2NhNEdubVoxdy1hMEhLTUlva0JfX0hrTE14ZTRfYUxZaW5fUnE1QmlDUE9wYXJvTFJDNUlxNWI5ZFdoUUl4RzNzM0E?oc=5",
+   "date": "Thu, 24 Dec 2026 09:26:00 GMT",
+   "vu_le": "2026-12-24T13:30:40.883496+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin, Ethereum Outlook: Will Year-End Lows Shift the Narrative? - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVXE4X3A1T0ZZcmFVSzJfaHJtLTZLbWtUS1gyZG1kV0dtRjN4SER0RmY2WWh2dWZQMmtYdjNHZTM3X2lMVDd3QUJiMGNQZXNkRzYwMEkzVHU2OUpJUkgwZlA1MXBHOFhmSi1LUVFmWThkTUxfN29DaVFtblpzZmdNSU9QU3V3cDdDZDBGMUJmOUV1aGRkTFJjc2p5empQWHd0d2JyLWFKbHhrOFE?oc=5",
+   "date": "Thu, 24 Dec 2026 12:29:47 GMT",
+   "vu_le": "2026-12-24T13:30:40.883496+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin tops $48,000 as oil prices fall, quantum fears ease - Anadolu Ajansı",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRDhiQ0hPV1E2ZHZPZXZhaWRuakVaNjJMZXAtbWttM2RjMEx4aWRqRzRVdFM3ZEktd0RGUE82Vk9vOEhMeFdGM0ppbU5TX3loOUh1aWJHd1lmM01Yc1luRFUzMFJPUHpEMzFralBvaWkxRFVrbjBvYTVfcEJwY0NRQ19MdG5henpKTHJsdTZDc1VZcjlMbU5WOG5R?oc=5",
+   "date": "Thu, 24 Dec 2026 13:24:46 GMT",
+   "vu_le": "2026-12-24T13:30:40.883496+00:00"
+  },
+  {
    "sujet": "Marchés mondiaux",
    "titre": "What is a Santa rally and why does it happen? - The Guardian",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaTg5NmRkTDRvenZSLXIwZDFRemZqX3FzWWlOeTh6czhpOG10bjk0VjZ6TVpER3NVM2JZU0JIZ2duQTJNTFhuekpfSkwxWDl0NGdGMFBEZ1JMcEtKSjFmdkU4eXZKdDFmX1ZVLTEzV1hDdU1aUFVZQ3dJbzdOQUs2NHhzRWoyUjFwRmJj?oc=5",
@@ -6403,27 +6424,6 @@
    "titre": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates - CNBC",
    "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv?oc=5",
    "date": "Wed, 23 Dec 2026 23:03:00 GMT",
-   "vu_le": "2026-12-23T23:20:41.847601+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Capital One Agrees to Acquire Cars.com for $993 Million in Major Automotive Industry Deal - NewsBreak: Local News & Alerts",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeEsxbGNaWXllOE1hU0dPeXJ2cFVVSHNBaWRZQV96X0RELVBZV3ZiRDNxcVh6Qkx5UllLNFNCejJlVzd1TXNVZE4zVHlVV29FZDlyM0FhUW55cTY3LW5nOGs5djVNRUZueEVWV3o5YU5ka01lVXc5OVZOc3Nrd1VEQWJVc1B0bl8wdDEyMFRjRU1OLWhXd2psNEpvU25DSGVJQkxBdmNqNG81aVctamE0YVFSQzdJNFBSd3VZU3RvbVg5VkJqb2dkaldqbTNBTXRpZVZUSWVXQWhlMVVqWTEwQUFR?oc=5",
-   "date": "Wed, 23 Dec 2026 22:04:16 GMT",
-   "vu_le": "2026-12-23T23:20:41.847601+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "MDA SPACE ANNOUNCES ADOPTION OF SHAREHOLDER RIGHTS PLAN - Investing News Network",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWjJzYlRXYllpZ1cyWldOVEFNUGZWRy1LbHBRcnhBYTFKYjdiZ0twWWpsdkd5d0lUb0M1Yl93UDRuSDIyVFRXVDhZYW1scDBGQ0pEYXI3VHRvY1NMWVlWRG9KVGJPQlhyam1FQ3FiZjV4UWctM0tSZm4wN0JQOUNvY2JjNVFTelVRaHc?oc=5",
-   "date": "Wed, 23 Dec 2026 15:12:21 GMT",
-   "vu_le": "2026-12-23T23:20:41.847601+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Did Tesla Really Sell 75% of Its Bitcoin? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQVFuVzRFZ0JwNkJRRXJ1aWR6bGswbTcyU1p2VVBiRFF3LWstMC1qcWREb0ZTZ3hWNU9Yd3NRNlFxVUI0bGxnbGtZQ2d3TWowa3NZUE56eW9VU3RzeHdjSTZxenVEWGxQSUl3Y2dQMmFUVk9iejNTd2k2dW9hZVpTUEF1cXlMZlFSTXcxQ3d1VTdzeDg?oc=5",
-   "date": "Wed, 23 Dec 2026 22:39:03 GMT",
    "vu_le": "2026-12-23T23:20:41.847601+00:00"
   }
  ],
