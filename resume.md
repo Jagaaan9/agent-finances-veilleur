@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46036.82 EUR, jour 4.59 %, mois -17.93 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46053.53 EUR, jour 4.63 %, mois -17.9 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - Yahoo Finance
+- [Rachats et fusions] TPG Mortgage Investment Trust completes Cherry Hill acquisition in cash-and-stock deal - PropNewsTime
+- [Défense, énergie, matières premières] 3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls - Yahoo Finance
+- [Défense, énergie, matières premières] AeroVironment, Inc. (AVAV) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada
 - [Chine et Asie] Shares advance on US-China trade truce extension and a rally by US stocks - The Globe and Mail
 - [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail
 - [Rachats et fusions] Organigram and Aurora shareholders approve $400 million merger with 94–95% majorities - MMJDaily
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] India retains top rank among EM peers as rupee, equities recover in November - Livemint
 - [Défense, énergie, matières premières] Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com Canada
 - [Anthropic] Jefferies Doubles Down on Anthropic Stock After Breakthrough - TradingView
-- [Anthropic] Anthropic Stock Smashes Record as Wall Street Support Grows - TradingView
-- [Marchés mondiaux] Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today - TradingView
-- [Défense, énergie, matières premières] Defence Stock: HAL's Tejas Mk1A Deliveries, Rs 40,000 Crore Mk2 Pipeline May Trigger Re-Rating, Jefferies Says - NDTV Profit
-- [Défense, énergie, matières premières] Viking Mines (ASX:VKA), an ASX 200 Stock, Joins a US Defence Industrial Group - Kalkine Media

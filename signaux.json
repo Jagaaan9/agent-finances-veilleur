@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T23:40:39.650473+00:00",
+ "mis_a_jour": "2026-12-24T23:50:39.939740+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46036.82,
+   "prix": 46053.53,
    "devise": "EUR",
-   "jour_pct": 4.59,
-   "mois_pct": -17.93,
-   "volume": 173.61347106,
+   "jour_pct": 4.63,
+   "mois_pct": -17.9,
+   "volume": 173.79033432,
    "volume_relatif": 0.82,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVRmVGpJVVV4c2tWLWlEbUtwbUtNLVg3bGRWYjlVUEtCVmlMYXNRbzFUTzZkcEF0eE53LUltS3JYeFVBTVU5OF9DaUdyamZFTld3QWM1R0I0OTNBbWNYc1ZabVZvbGs2Tlp5TnhWRUhkLTEwRUZ0cnFNZTNhcTR3alZEUmtVOGpraXV2dGNtVllnckFpYklQWg?oc=5",
+   "date": "Thu, 24 Dec 2026 12:30:00 GMT",
+   "vu_le": "2026-12-24T23:50:39.939740+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "TPG Mortgage Investment Trust completes Cherry Hill acquisition in cash-and-stock deal - PropNewsTime",
+   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSVRUZVJxZE1jeTZjcm14RmdYZmNJdjVjdUN2YTVxYWRGc0M5TTZRVDFvY3ZfWFRXSEE4dURRU2FUQVdrNlFIblBUUURJNHNHSGpQdEgwWjVnOWM4T2NYa214Smd6Yk1CeEIzOG55SXM2UWZOX0FxSWctUG9lQzNjblJGeUNuaGdRc3Y4ejlEZm50NFhYZV91X18zLTB2Zjgtd25ZYkFPaUJTSWs0WUppNEZvQmdlVzdTUV80alVqXzdDZy1oU3I0YjIwUFp0NlNNRXVIVA?oc=5",
+   "date": "Thu, 24 Dec 2026 23:45:00 GMT",
+   "vu_le": "2026-12-24T23:50:39.939740+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaWxZRXVrTk1aQnFET2x4UjZYdElDV016cEJTSTUzclN0OG5XSjB1X1lBVm9DT1dJbGY2M1phanhFWXJ5cFEwX2U1a2k4aUdzdDMtVXlFdW1FRVFBbFFmRUtTLTY3N2VERkladExNcURuTExDdjN5dGxrSG9VU3JGaENyX2dxWllJNFlSVm1tWmJiN3FzVGVacTZjT3Fpb0E?oc=5",
+   "date": "Thu, 24 Dec 2026 22:11:26 GMT",
+   "vu_le": "2026-12-24T23:50:39.939740+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "AeroVironment, Inc. (AVAV) Latest Stock News & Headlines - Yahoo Finance - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RYmFndzVPRl94bjUzRjQtZUg4R2V5MzFTWmVZTGx3UlVqN19XcDlDNFdoVkhXempKSGJSMmE3dmNCRk5xSkhTYUlfYlVLNEtEVS05bzhvQVo?oc=5",
+   "date": "Thu, 24 Dec 2026 13:21:21 GMT",
+   "vu_le": "2026-12-24T23:50:39.939740+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "Shares advance on US-China trade truce extension and a rally by US stocks - The Globe and Mail",
@@ -6397,34 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNVNUUHpmWVVtZ0FxVE8yTnpkcURHUEdrb2xOX2lpa2tUZzFhM3RMT0xQV3MzZDBqY18xUlpMNGVrNzZhV2dJcmdUWnZ2b3lZWnlhZTFEYmJWTzJXcGxMa2xNQ184V19sbzRyZkRwV2ZfZHpFNVhseWNaUl9yQXRGVm1IbnlrejQzU1ItSFRfQXYxYkZRc2Nsb0FpaUVtYmotdGZNQl9tZ0VFVmpUQmNLVHBCMWNITm9oNXMtNUJsbnI4Y3d0Z2hWWVFvbnNhR2NWeVB2NFZxX1djN2YycGVBMVVsYzLSAeoBQVVfeXFMT1VyVHpSblhkWExoWkdjczF1VVQwU2NVUEVmYVk4bFFxSkhiUmJNWDZxalQzODRVX2JpQnZrV2s5NEtBaGNrRUc3TExGSC1IdTdVLTAwcTZDRm9EQUJhdzl5NGlNb3h2NWpWWENmd2wwMEVRajNIRUNNX25SYXNOZGpaZGpON0J1YkZjUHhFVmpzWlktWGI1Qm9vdTl2ZHhxTVJpZjY5bHM0NjVRbVFOVjhLa01pUW54M0JMWVBadXBTSWVTQUFac19GUEN2Z1ZicnFLZmpfUjZibFlMQ3ZKNUJDUU55X1RPTzNB?oc=5",
    "date": "Thu, 24 Dec 2026 11:10:26 GMT",
    "vu_le": "2026-12-24T11:40:42.344908+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "US Fed likely to raise interest rates twice in early 2027, tighter policy could weigh on emerging markets: EY-Parthenon Chief Economist - ANI News",
-   "lien": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQRG9JTFNVSVdtM3VLdDdTVE1HeW4zX2ZVdVk1SVNxZzkyV2hSN3NWY3BZc0FGT2g4QnltbE9vaVZ6UFYzWllMMC1WZ3dtQVY2c2pXaTRrSUNaTEFyV1BLUkRvS09ScHJEdlIwd1V1b1dNbjAxZTRla0xwMDZic2sxejRtQ0lVdjNJUThkbmVad3JZWmdJU3hrdW04N1dnZVVtQ3Rpc09aZkFtNkt5dGJSRG1YU3Bpc2FNdHI0NFVjajdka0MwUFVOSzVjd1VZbGdHc2dsQWpzZWpXaWlOVXdmWEdXbjdZczNFZE9RYTdWRE93VnFTUlFPdzhOOXNUU2tqMm1seGQ5b05XU1hpdTJJR2NDVQ?oc=5",
-   "date": "Thu, 24 Dec 2026 10:23:00 GMT",
-   "vu_le": "2026-12-24T11:40:42.344908+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "800% rally in 7 years! Why is Motilal Oswal betting on this multibagger stock with 20% upside? Key growth triggers - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOampQai02Y0tyV0tIQW4wQVk1OHdFVDVHSVFlRUg2cW1ZbFdJaWRzaXZKOEpoZ0VUYkRBc1FndEZxRk9hWVNVbGJneXZCZmlfTm1MSDN5RUFOUFNvMDdfV29VV1ZBcVI1ZzRnZC1QMVRLVVplbWYyY3V1U3FPYk1GSDBYZkJma24tXzhSUTdnRVBCdEplcnF1UWJNbGduZGVhS1EwQS1YcGRjUlFNQ3BlaDQ4eHZONFFGUFZUdU1yVXZwUDdNbG9Kd2NrTkJTMWtYdmFHQkR6QXlwVXhyQnUyaXRsY0JFQzFERWlpb2NVZ21Fc1FHUmxpMmQtbHJFYVdpU3hWbjNHUWJyMUhP0gGSAkFVX3lxTE1RRUxfY1Q0ZHpJcV9JLWhmbHlEM28zOWxfaFVCX29UNkFXcjJlM2tlbGprU2lpczRIaGg5RENzWnhWRGk2UVc1cVpvWDN0UHBYdTlsejlZd2hzWEpqX2xRQ2ktdHp2YklDeG5lVThOR1hoeUIxWEE5TnVGYnVhbUI1VmlqZjhwLUZMdUNwdEY5WjFXWnJEaFJWcE00ZkxhV3o4SzFUVVc1VlRvVF83ZXhUd0tFRUw5MXpNWlZ2SGQ1QW1VaWxfc0w2cTRROU85VFhSODhKSnN5QUlPeFFtN3NLUHNydU85SC1sTlFFeDBfb0dFWi1EcUQwTHVzU0FpZUlub3NhbVdYWjNYMkpXaENLT2c?oc=5",
-   "date": "Thu, 24 Dec 2026 11:09:02 GMT",
-   "vu_le": "2026-12-24T11:40:42.344908+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZW1IZzRhUjBQYThMOEtyOGhKTEd2Zkk2QWw2R3ViNG9xZE9ISHJXNU9ZeXlEckFwMzc4aHNjNE1lSGtZaVhIY0hWWFN1MW8yTlJaNkRMYlBJOGFIOVlnY29qaEk1NlRLaGNXdjliQWw0SGZGMXFQR0owRDhZZURtV1JJNDNjRlAzZFlfb2ZpSlN5aFhLX1ZjQ2ZkOWRKcU1XYjBkNGVrTi1MX1QyWTJObVdYMA?oc=5",
-   "date": "Thu, 24 Dec 2026 11:13:44 GMT",
-   "vu_le": "2026-12-24T11:40:42.344908+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "What OpenAI’s New Cry for Help Means for Anthropic Stock - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZC02Ny1LNmN6dGtvRS1pcy1xNFFYTmwzd21VdFFJaXdQbnVMUVhWcFZRS0h3dDAxOVVxekdQSHFZUXJ1MFduT2ExUktVc1U1cGxkOU82R1M1QnR5WkxSVHl3ZE04T3dvRzZOWTQ3aVh2UHduZnJLRm5PTG9LYXJwU3dzQTJUV1FyV0ZWa1lNVG82eDJINTU4cnBYeTI3QQ?oc=5",
-   "date": "Thu, 24 Dec 2026 11:28:00 GMT",
-   "vu_le": "2026-12-24T11:30:40.544148+00:00"
   }
  ],
  "erreurs": []
