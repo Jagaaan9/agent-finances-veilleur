@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46145.55 EUR, jour 4.84 %, mois -17.74 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45850.8 EUR, jour 4.17 %, mois -18.26 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] L’action Anthropic dépasse les 2.000 milliards $ portée par ses agents IA - Investing.com France
+- [Chine et Asie] Hong Kong Stock Exchange: Hang Seng Index Rises 0.46% to 22,697.41 as Trade Truce Lifts Banks and Robotics Stocks - BBN Times
+- [Rachats et fusions] Wendy’s to take over 163 Meritage locations in court-approved deal - AL.com
+- [Crypto] HYPE price on Dec 24, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Banques centrales et taux] La BCE évalue les risques d’inflation après une hausse des taux en décembre - Traders Union
 - [Rachats et fusions] Haveli Investments to acquire Commerce.com in a USD 380 million deal - The Paypers
 - [Rachats et fusions] Quarterhill Completes Acquisition of Conduent Tolling Solutions Business - TradingView
@@ -454,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Strategy Soars 8% as Bitcoin Rebound Lifts Crypto Stocks - Yahoo Finance
 - [Marchés mondiaux] S&P 500 Extends Winning Streak as Tech Stocks Fuel Year-End Rally - Yahoo Finance
 - [Banques centrales et taux] Sensex, Nifty Fall In Early Trade As US Inflation Data Strengthens Fed Rate Hike Bets - TradingView
-- [Chine et Asie] Asian shares advance on US-China trade truce extension and a rally by US stocks - Audacy
-- [Intelligence artificielle] Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth - Yahoo Finance
-- [Défense, énergie, matières premières] European shares extend winning run as defence sector leads broad-based gains - Sacramento Bee
-- [Banques centrales et taux] L’or progresse tandis que le dollar recule, les inquiétudes concernant une hausse des taux de la Fed persistent - EcoActu
-
-Sources indisponibles ce passage : 1 (exemple : actu Résultats d'entreprises: HTTP Error 429: Too Many Requests)

@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T22:30:40.332185+00:00",
+ "mis_a_jour": "2026-12-24T22:40:39.221248+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46145.55,
+   "prix": 45850.8,
    "devise": "EUR",
-   "jour_pct": 4.84,
-   "mois_pct": -17.74,
-   "volume": 164.84915209,
+   "jour_pct": 4.17,
+   "mois_pct": -18.26,
+   "volume": 165.34987985,
    "volume_relatif": 0.78,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Anthropic (FR)",
+   "titre": "L’action Anthropic dépasse les 2.000 milliards $ portée par ses agents IA - Investing.com France",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3VacXpRZVl1a18xN1hPMWg0TWw5cEU3bWxqN3RDWk5SaHBVWFVxUVJIYmhmUkZPd21aWF9qT1NjQ0xsNGhHZXNrOWlDNnItdmVkS0VpemVKeV8zdHlhMGpZaV80c1VJX3hYX0xwM0pydXIyM0kyMWFEY1ZiTDNxTnVRSFlFSVhtWDZ2aFZ4VlNsZy0yb2tCelhfSDJWcjNJUHc5Z2N3Mmw5OEpuY3JpbEpoVFI4dTlva3hqUDYtdUhzSGdB?oc=5",
+   "date": "Thu, 24 Dec 2026 16:32:00 GMT",
+   "vu_le": "2026-12-24T22:40:39.221248+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Hong Kong Stock Exchange: Hang Seng Index Rises 0.46% to 22,697.41 as Trade Truce Lifts Banks and Robotics Stocks - BBN Times",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNekpLcVMxWlppRTdPYlhkc1QwQ2tpOHVmTlFnendwOGZCTHVYekRIUGZtV3R2dzJKNEh5SHp3T0VHZWVOaW4wVXhDR3JZLTVOMWhVR3FyQlVpMDE0WHR2SkNxRzh2b1pCVXZCUWFoa0RNSXY5bWQzM3BvUmV2cXNfSFVyWmtQRURWNUNsT3VSTlU3c1lGSkFUczBMQzhmaTdGRlNnNE1zbWV5X2ZGZncwSnJBSUcyazlieFhYMFpzWklNcHRTTGVkUVlKU2VrVGlxVXY2eXdCTHRCel92RFhN?oc=5",
+   "date": "Thu, 24 Dec 2026 22:36:10 GMT",
+   "vu_le": "2026-12-24T22:40:39.221248+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Wendy’s to take over 163 Meritage locations in court-approved deal - AL.com",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU52Z3poSDJiemxPczc5cWF6NWlBSEVNMVpqQmdMUGY0OFgwTHBiMkQ1TUhPM1plMW9KLTY4MVQ2TFhJNW05eklLUW14OF9nZk96em5DYUUzSVBWZUdOdEtQa0xfNVpyM0hrSTB1OXZKd1hJQk9UMkc3QVB0bG1JUk1rZF9Hb3dmcEx6NXdaSEVUTjdlYnlmTlJIYmRTalFHc1lCUdIBuAFBVV95cUxNN1pUNEd2eFBoaUNpaVk3a2J4Wi1odDVQZDJ3Q0pMeTJGcGdCbVF5QXdyVkVhUU9DX2xnckk0OE1pNmplRmliTDF5eGU5eFJGV2ZVUHp5eWdUVkczYzVUaXpOVmw0blFDTi0xWlhzMzR6ZDBWUGU2YlRGek1ScTVNM0Fja25kUkhnX2E3dW43LU8xOXZNaFR6Z21EX0VVQXBWcHhfUDV6ZjluelFIbVpJSDFkTUN6YW5k?oc=5",
+   "date": "Thu, 24 Dec 2026 11:00:00 GMT",
+   "vu_le": "2026-12-24T22:40:39.221248+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "HYPE price on Dec 24, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQWFtX2ZNZlJCMDBSMnZEVXo2emRRZTkzQWNfeFc2WnZ5S2JibGdHTDlpeWVKVUljczVKRE1vcWpEYnBLWG5TVnE0cmd2S3VsRXdlY2lvb3hzdF9uSzY0ZU9Pd0RVU3JVOS1md1VjWDFoZ1lnX0tqVWdyNldvcTFzVWw2VWU5YjY2MTVGTWlHOG03eGZ4RWR2QlZoM0ZEelVxTUpTVHhPb09IS3ZwV05j?oc=5",
+   "date": "Thu, 24 Dec 2026 18:06:47 GMT",
+   "vu_le": "2026-12-24T22:40:39.221248+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "La BCE évalue les risques d’inflation après une hausse des taux en décembre - Traders Union",
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWFNMYTcwbVB4RGladURqTjUwdERIeDVHSFdxSTZ5M2VYX1NsUTlqWjRab3NtUUdBS1pjN2xfMzlyb2RnRUZ5bm9KWndNYW5Ka3V2bUdaX2ljUlVPa29RS0hIbjUzSzl2YkJPaXMxLUhMS2JtRE9BMXBLVUw2eENZU3JYazluM1NQOXNDQjlsZllobFJvTWc?oc=5",
@@ -6397,37 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTGo5WTN6eHRoUjFxTS1rR3VGSmZVbm5BYTdtUjl2T1BRUE9TdEZsdmpfdkVlOVdNSkVqMktPYXVzRHg4bldqT1Y1Z2EzdWk0dm1Rc1JhdUhhSUI2SDVqMWp6Xy1aUXRXb2dDRjVNeUczQk1HVVFNWFR0eDhDU3lnUXNYVldaU2pGU3M5YmROVkZaTTkyQ2lGcU5MOEEybDdyNVZObEx3di1ueWJxTDMtNEpQOFA5bmdDVGtsVU1laWZnZXROQkhIRXZMYUxwVV9Qb0tmbUZGZUdPdDdEN3NFeQ?oc=5",
    "date": "Thu, 24 Dec 2026 10:17:38 GMT",
    "vu_le": "2026-12-24T11:10:40.968838+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Eyes Santa Rally As Taiwan Stocks Lag Behind South Korea, Japan And China - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM2dBLTlHUElPOW1wWXlaTnVaME11c2NUdUtSQXg1eFI1ZXdjcXJzbUJKMWw2WWhfM1BuaXVRYzRrSmVpN00yMXkzdjJZVVNXVUpSSEtlUWhvcDhyZHluME1DQkNITGh1dE9lODhqR0FqUXVsVWNObFRscW9uWEswZnBHbXJEUDRvUEJlR1ZibkIzQTVTZmxMdg?oc=5",
-   "date": "Thu, 24 Dec 2026 07:16:00 GMT",
-   "vu_le": "2026-12-24T11:00:42.570613+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "États-Unis : l’inflation sous-jacente PCE accélère à 3,4 % en novembre - L'Économiste Maghrébin",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanpGbmdfdHBHdWYzWmhnV2szX1FvZ0Z5OXQwaUhFbENzbHRyQ1JHRVdmTm1mTEdtQXliWEdSUEtuN1dTOHBueGNuVkFadkFFcGVUR2pyS0QyUkVYVzhEZGhwdG43N3lJb2xvN285LXh0Q25RWXlNSmE1SHhteHBZTE1XOGprRjRubTNSUUl5WmpYeEdwMzlJd1RHTFE2blJOeEExLURqTE5kM2FIeGlrbVNiYw?oc=5",
-   "date": "Thu, 24 Dec 2026 09:45:38 GMT",
-   "vu_le": "2026-12-24T11:00:42.570613+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Asian shares rise on US-China trade truce extension, rally by US stocks - Business Standard",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaURhZWlYVkFYa0dwWnE5c1ZzMm9FVF9qc2xxLXpzLW1OMGFuV3A2VXlnTE9QZkMzNVQ4TzZwRnpVb2lLSFlSQ0FRaGhzdXBYZ3poVTdwaHE1WW5XRFRNWEw4Tm9weWJmd3YwTDJsdmR5UzhEQWpBVkRqQXpTbVBRa0ZFVHFqLXY0TkdhUzdtSUNzLVUwM1ZqV2N3ZEV6VDRPOVlmOWFJTHFCZFJmWFdQbHFjbVRaMll1dk5Eb05PcjcyNFJvaXZ1UzlmUG9VSHJ3dXNv0gHYAUFVX3lxTE5teEZBcHEyZlJaZkN1dlhBY19Ed1FGMnZPNmV4WVhzZTVFeVYyYmhjMWhpT214dW9tckoyZmRvb3B6WTFoN29YTkE0a1I5dmtxQ25XWnBCTGM2b3VETFhhcFFDYlZnbzBiMVd3T0hjOHVqNlVVMHRHUGJkcTZPUjNfMUs2SGdrMFBDcHZvaFZwX3ZTMm5XdlFtU01pSC1NSjk0cjVDQzNtV2xNLWh2dW5iMTJ6THd6akMzRm9nYndNTFNacFcxMlg4Sm5HZlc5VHR1WHlhOEh1NQ?oc=5",
-   "date": "Thu, 24 Dec 2026 07:13:22 GMT",
-   "vu_le": "2026-12-24T11:00:42.570613+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Prologis: An Undervalued Way To Play The AI Boom (NYSE:PLD) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3VHWnc1LUtFLURIRUpnLXV5d3pTemtodjNaeGFoeXhqc0w4UC1Xdm94WVRaV2pubG0tbUN4Nnk2ZkF3YmxFd1NuSlpwRjNGRER6VGh1eU9KcVo0MGNFT1oyUko5YnJuWVVOY185Uk1SZ2ZMdWVOcXZLTXZBbEVaa3c5eVBySElrYlRYRFdkal82UQ?oc=5",
-   "date": "Thu, 24 Dec 2026 09:18:56 GMT",
-   "vu_le": "2026-12-24T11:00:42.570613+00:00"
   }
  ],
- "erreurs": [
-  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
