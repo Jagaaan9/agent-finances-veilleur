@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T14:10:47.371457+00:00",
+ "mis_a_jour": "2026-12-24T14:20:39.275587+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -132,10 +132,10 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 15.41,
+   "prix": 15.39,
    "devise": "USD",
-   "jour_pct": -1.72,
-   "mois_pct": -41.89,
+   "jour_pct": -1.85,
+   "mois_pct": -41.97,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3639.27,
+   "prix": 3635.74,
    "devise": "USD",
-   "jour_pct": 0.38,
-   "mois_pct": 0.13,
+   "jour_pct": 0.28,
+   "mois_pct": 0.03,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.62,
+   "prix": 87.59,
    "devise": "USD",
-   "jour_pct": -0.71,
-   "mois_pct": 0.85,
+   "jour_pct": -0.75,
+   "mois_pct": 0.82,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0703,
+   "prix": 1.07072,
    "devise": "USD",
-   "jour_pct": 0.25,
-   "mois_pct": -1.83,
-   "volume": 71953,
-   "volume_relatif": 0.35,
+   "jour_pct": 0.29,
+   "mois_pct": -1.79,
+   "volume": 73155,
+   "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45319.67,
+   "prix": 45300.06,
    "devise": "EUR",
-   "jour_pct": 2.96,
-   "mois_pct": -19.21,
-   "volume": 52.89938956,
+   "jour_pct": 2.92,
+   "mois_pct": -19.24,
+   "volume": 53.59525996,
    "volume_relatif": 0.25,
    "capitalisation": null,
    "per": null,
@@ -202,10 +202,10 @@
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.026,
+   "prix": 5.024,
    "devise": "",
-   "jour_pct": 0.16,
-   "mois_pct": 1.66,
+   "jour_pct": 0.12,
+   "mois_pct": 1.62,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -3202,11 +3202,11 @@
    {
     "symbole": "LSE:0ANT",
     "nom": "Anthropic, PBC Class A",
-    "prix": 155.15,
+    "prix": 155.32,
     "devise": "USD",
-    "jour_pct": 2.08,
-    "mois_pct": 80.32,
-    "volume": 101044,
+    "jour_pct": 2.19,
+    "mois_pct": 80.56,
+    "volume": 103006,
     "volume_relatif": 0.12,
     "capitalisation": 1603178823331.5063,
     "per": null,
@@ -3626,6 +3626,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock Market Today: A Holiday-Shortened Day Starts the ‘Santa Claus Rally’ Period - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzVaVUQydTIxN3VqTmlfNHB3eXpCNnFMZzRqRHVNRWFSaGhJeXJtdk80eVZIMFlNdWdoRjFkOGxhalpDYkx6UUVpTHZ3eklIcTJpQllKTUlmZzkyYU9VQzRUOGRJZGg0NVI0SlM0MWFuRkdyMDdRbTZ3V0lvWk1XWENvaDNFMVItVkF6SnZRTW80SWd1Vms0SUF5RHcxNU9meU9nal9WXzJ1X0g2cTRjT0F6TDFXS0JKbWVIaExETQ?oc=5",
+   "date": "Thu, 24 Dec 2026 14:15:00 GMT",
+   "vu_le": "2026-12-24T14:20:39.275587+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Santa Rally or Year-End Sell-Off? What Lies Ahead for US Stocks - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYU5LQzVmTkxmY05NN0xfWDJtN1RYbHJCd2RrcHRDNWg0Vm9nZGMwaVlqRWVZdTBWeGhuQS01VFVkMGpTOTRBU2NtNVR1UHpnU09OS3lOYno5N0NGR251aUxtNkNNbjdDQUV0R3RWbFN3QjRTUnhjTUZHaGV4YjNOejhrUGxXR3BiT2xXbkRvVW5IclZsZERvM2VURW5IX01SLWVBc0I5QWs1SjJhNmJ4T0hPNWtUcWE3OG0xU0s4WQ?oc=5",
+   "date": "Thu, 24 Dec 2026 12:25:03 GMT",
+   "vu_le": "2026-12-24T14:20:39.275587+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Zonebourse Suisse",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTVZsRy1IWmNFeHk5Y1BidGRwU2lkOGp6cTEyTkUtVVU3ZjZQYWhWdmd4RkhXSHlsbHoweTVZelJ0S01kblJvRnJXMzhJSXNlNWVTM0tjRlZrSlhtcVU3QkhsdkR1NEJMQlV6VHNYYkh3cFNRZV91ZVlSaGY5UHg1a3Y5M1VMQ1JsaDFlNTIxcThod084bndLRDRCdzNMUUZxRzRZX01va2poWFk1SGxfdmZ3OEdxa2ttelZQLUlSMFRKVGc?oc=5",
+   "date": "Thu, 24 Dec 2026 12:18:13 GMT",
+   "vu_le": "2026-12-24T14:20:39.275587+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shares advance on US-China trade truce extension and oil prices fall - WTOP News",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSHNncV9Ob0pDYzJRM3F4Q3RrYkNGTXo2a2NqTTVpNnJRV0tndVVsVnNUVFItNFdUX0JrbDZiTU51WVZWeG5vMVVGckVxYzg5MzM5MkRmZXZSUzE1ZVN1eTgxYTFGODBxNS1HYnJDc3pxQjdPUmpFcXFaVXhZMHlVQ3VSeVNZVV9oTm9GTU9rNDRQUW1YbldmQ3J6bXdIQTB2ZTJuX0hoM3MwTno2R3pocA?oc=5",
+   "date": "Thu, 24 Dec 2026 09:22:22 GMT",
+   "vu_le": "2026-12-24T14:20:39.275587+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVgxY0tNekltMWVBZl8xNjNLeVEyWUJNRU81U0Y2VFFYeXh1TFU2WnUwY2Q2ZmpwdUUzdWdjQWZOaDZidlVlMFBFNXJLalFhNTcxSlJfQlFzZFBYOXNfUXJiLWx5U3lOMGJtdzRkcTJzSjZSbHpSMkU5dUYzeWlMTmkxMDd1cFZsWlFCUVNUdFM4ZFUxVllB?oc=5",
+   "date": "Thu, 24 Dec 2026 13:49:02 GMT",
+   "vu_le": "2026-12-24T14:20:39.275587+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump AI Chip Export Bill: 331-0 Vote, No Signature Yet - shattered.io",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTWVYTzQ1dzBLTFRlYXcyUHc4X2xCbUxqdHBhU21OUWxBYWg0dHo2Z0phMnNTTXhZdEM4M04yT3JHdlhkbGs5WUM3Y2ZYRDZsSjZFd3lhN0tGaFFQYm9UbDhMV3dMNHMwRnBhcHBPTHBMTHVnanhySkVmMHRhUVNQWVdUTE5tYTIxeDhIcW1aTkdtcE9jV01N?oc=5",
+   "date": "Thu, 24 Dec 2026 14:13:10 GMT",
+   "vu_le": "2026-12-24T14:20:39.275587+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYzBwYzNFU01vcW5sVmFEQzlhbTN2WExTaXVqQVppTlFtbXE5TjhJRVVHZ09jZlJBNUFMV2dxOFIyaV9xSTRfcFUwR1puOG13ZUdyNUF4S2tBRmVFZTZ1dHVKcC1QRFVBSl9VZjRJZEpqNnFlMnctcnU1UjFaQ2dFU1Z4aENseklFTUNqUFpVT2VXWkIwTXpfMHJlazlIS0NtZVgwdXN2a29raXhib2I4VmUzTHU5cF9WWEE?oc=5",
+   "date": "Thu, 24 Dec 2026 13:41:43 GMT",
+   "vu_le": "2026-12-24T14:20:39.275587+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "US Fed likely to raise interest rates twice in early 2027, tighter policy could weigh on emerging markets: EY-Parthenon Chief Economist - https://www.indiagazette.com/",
+   "lien": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNQmZoZkR4bGs0RDFGckZQNXRONDlaeV9LMXdSWG1KaTFlaGVGcGhMVndXN0pXRWZteXNRTVFtZFlxN0ZDaTBnX2V3S1Z2SzJXNXZDeC1iN1Fpal9zbHVWZTN1eDB2Y192TWVITDZwejVOZ0NMOW5GVEQySXVmdTgxdThvR0FDTzZKRHo4WVNVeEM5aWduNG1yOGdTcG1NbjJCRVRLS3VrNzM2dGtDR0dyXzdnZEhuRmk4UkR6c0RkbVJabklvZWtwQkVtOXJsN1ctaDZBNnVZSE53VnNpRzRIbFZJZDVWQVhtV3FZVlpxS0pKRkVaTEU3R0RDRWhFd1FSdXlRVTFuTU8?oc=5",
+   "date": "Thu, 24 Dec 2026 07:10:00 GMT",
+   "vu_le": "2026-12-24T14:20:39.275587+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic adopte « super intelligence » à la demande de la SEC - Brief IA",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRC0zeUNWbVNmTWV1eXFiYTBDV1hsM3VacGNCYUk1ZWFRRURFcTBhU2JJNkoxa3hYWEFTZkE4Z0xzNlNOVV94RGFtUVhzLTQyYlQ1SGVqdm1MT3R2d1l1TUowRGp0aTJaWUJpeGhmNDZ4QTlMU0dZQnJDZ3liUktzdnRuYUNDYzg5emdFb0E5SGxRUQ?oc=5",
    "date": "Thu, 24 Dec 2026 01:01:00 GMT",
    "vu_le": "2026-12-24T01:10:39.505904+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Adidas (XTRA:ADS) Stock May Be 48% Undervalued On C Suite Changes - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRzZoSVllMTVBWmQwMlhXWHd3dTNnZlRXN2o1Z3lGUmNrV1FhYjRDVmNlT1Nxc093b2NGVlNBYnVHZURCN1J2cktwYVhiTVNQVlZSYWdoZ1dibHhTQWdmUTRMMk5ncUhURjNWMzFPeHNNcFJJQ25iSFMtQUFXQ1h2cDlTcEI4cnNweWk3bjV0RVNDQjlCTTdJeTEwVzJTeVV6U2ZFY0w4NVdwU2V5N0sta1pkbXVTYmJDR2lNX0NoR0doVTk3b1lMcGJaSkUzT0ZpZzZB?oc=5",
-   "date": "Thu, 24 Dec 2026 00:12:55 GMT",
-   "vu_le": "2026-12-24T01:00:41.049332+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Takeover bid for Tourism Holdings advances further - The Post NZ",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHFMRjczbTdNczFCZ1djdXZueDlMSExvVXdzQ25iSDVjTGhTdlN3dGVjNklITjhzOGJqQ1JnOVNlN3pFSnBtSE5ZN1VucThXa0c4VVJ3Q0s0dmJveWh4ZG5qbUo1Y1BwdzhDelZ1MGNrR2d3bEdGYUFrNlFFQ1J6Zm1LdEJ0LWRINTJjdFFLTXFLRUFQS1E?oc=5",
-   "date": "Thu, 24 Dec 2026 00:28:11 GMT",
-   "vu_le": "2026-12-24T00:50:42.315181+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Park Hotels & Resorts Inc. Common Stock (PK) Stock Price and Data - Business Insider",
-   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0aVI5TzNzZW1OQ3RaczdXZHNNMGtqRnpzMHVHbUl6RTJJM0dxZERaVVEtLThTREVFYVZ5U1dseEFITW40dmltbVdHQjNPNWhCLWxUYmZxMmVERFdxX21wUUxBMG9tQQ?oc=5",
-   "date": "Wed, 23 Dec 2026 17:09:25 GMT",
-   "vu_le": "2026-12-24T00:50:42.315181+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Réactivation ou invalidation, telle est la question - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZGI4RG9yZDBqV3ZpNUc0SlotQXFiVG52TVBnQWg0QWdmSWk4bk1WT0Q0RERsVDc2dkozY2M0Z3VzbVpsZEtpaEItYzUwS1VaZm1HRjFOR09WY01CLW1JZ0MyeE9KQWsyREpKM21UeGNZQ3l6Z051a1BaOWZWLUUxWEZhbDhXLXJYSkhXZFdWTGg4TXNac2FtZE9FeGdsR3JfVWNzaWxVZEFYeU1WMjZDTGVWTzJfOTlJVHFweVBrdjVhRzlEOGg0d091RlZ2cUFkZ0tSUDZqV29ER0dwWHFXd1ZVSGlUcDhzUnBDX2dJeHdrTU9uTGRydjVB?oc=5",
-   "date": "Wed, 23 Dec 2026 22:11:00 GMT",
-   "vu_le": "2026-12-24T00:40:42.994740+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street sans élan après une volée de publications économiques - Le Figaro",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOHF3b1FpYzBobDQ5TlBtTlRiR3pQb0ZIYXZFNVZyd3RnUW5Ba0oyTjlaQWhMbkl5dDl4ZkdPazh5OEZUUUg4Rzlqal9JSHR4U3lvTExDOHVTOVcwbjZNajNNcDhZVlROS05McFRCMjd3WUMxZkpNb1B2VHQ0ckt2XzY5TXg2VlF5c2FGMTZHcWhESEk4R0VmcXFVSGlIX3RuZFhSb0dUcUNBT25j?oc=5",
-   "date": "Wed, 23 Dec 2026 15:05:29 GMT",
-   "vu_le": "2026-12-24T00:40:42.994740+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "HK stocks rise for fourth session on tech gains - Business Recorder",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFpscDdHY2VZNlBZbmxuVnNDaExtXzZYWWVERzQ5R3QyRnc4MHM3R0JlclJsRU9rM2JGdzdSQ18xXzlua0FCa1hLRVdVSHhFNE1OdU1CUE0xdmVnd1VBVDlPR2R0S1dNVTlkTkF1amFuZEo1bV9nN01LNXJXLTRnTS1OVHhBbmJvSmEyZ2l0bFE?oc=5",
-   "date": "Wed, 23 Dec 2026 23:40:49 GMT",
-   "vu_le": "2026-12-24T00:40:42.994740+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Takeover bid for Tourism Holdings advances further - The Press",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVmMwSTJyZXVsU0ZURGM4ZHNhYVZlaDdOOThRWWtvZHV0OE8xRVJEOU41d0hLaEw2eWhMWUEyTm52U0ZNdVlUMjhQOVQzWmxwMkhscUZrWm1BcDZrclVRc09rSC1MUDFZeDFwRThmeGpiZHJnUW9sT0FYWWN2dXpVS3lwcGI1ajdIcGZ6bXhlalFvaXFrSFVR?oc=5",
-   "date": "Thu, 24 Dec 2026 00:28:11 GMT",
-   "vu_le": "2026-12-24T00:40:42.994740+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India retains top rank among EM peers as rupee, equities recover in November - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHBqUFRyR3FvdmtodndxRTFkb2VMeV9GSjNpOEhEYzU4N3B6X19lR2I5M284M1BhRkJPU0pCbmFTTVQzWkFBWGFtRkpVazNPbnB2NHNmRWdmNXdnN0NSUTFqV1NCLW1ULXBicXRxQ2F1N2NqTW9tbVU0T0Rwc1BYejFsS21fM25TejVhdDZfV3pQVlFTUjNXeTlrUGw2MkRsek43eHVkSlRmWEN1Q2t5WjRZY251Z3FaS0xST1dBNlNqczg2aXfSAcsBQVVfeXFMUHdGM1NpSVUzaGxyZkZOLWk2TnAxWkUzQS1JcVAxaTBtekw0SmJOaFpaUWI1NTF0QTVRZzJkUnZjakZ4Tk0xX0dQVWRjM1RORVVxZVdpSWp5UGx1ZnVUanZ3WGhCUVA1bDZQc2pMa1hnc20yVS16cDB2SE43MHdPRkxKZk4wUjd0WkFxbk1Wd2VFLU1hVU5GM2FuZndaa0JyVXNIaEg2cWhNREVBN3pzVnFKa1dQTVlYenlxeHhHM0Rra0VDeDlQN3NCc0U?oc=5",
-   "date": "Thu, 24 Dec 2026 00:31:00 GMT",
-   "vu_le": "2026-12-24T00:40:42.994740+00:00"
   }
  ],
  "erreurs": []

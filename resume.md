@@ -10,12 +10,12 @@ POSITIONS ET INDICES :
 - Japan 225 Index (TVC:NI225) : 60615.17 JPY, jour 0.7 %, mois 6.32 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
-- VOLATILITY S&P 500 (TVC:VIX) : 15.41 USD, jour -1.72 %, mois -41.89 %
-- Gold (TVC:GOLD) : 3639.27 USD, jour 0.38 %, mois 0.13 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.62 USD, jour -0.71 %, mois 0.85 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.0703 USD, jour 0.25 %, mois -1.83 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45319.67 EUR, jour 2.96 %, mois -19.21 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.026 , jour 0.16 %, mois 1.66 %
+- VOLATILITY S&P 500 (TVC:VIX) : 15.39 USD, jour -1.85 %, mois -41.97 %
+- Gold (TVC:GOLD) : 3635.74 USD, jour 0.28 %, mois 0.03 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.59 USD, jour -0.75 %, mois 0.82 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.07072 USD, jour 0.29 %, mois -1.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45300.06 EUR, jour 2.92 %, mois -19.24 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.024 , jour 0.12 %, mois 1.62 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 567481181.1295501, PER 0.1, volume x6.29 la normale
@@ -272,7 +272,7 @@ POSITIONS ET INDICES :
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour 8.42 %, mois 96.19 %, prix 2.06 USD, capi 304329573, PER 9.6, volume x0.9 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
-- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour 2.08 %, mois 80.32 %, prix 155.15 USD, capi 1603178823331.5063, PER None, volume x0.12 la normale
+- Anthropic, PBC Class A (LSE:0ANT, secteur Technology Services) jour 2.19 %, mois 80.56 %, prix 155.32 USD, capi 1603178823331.5063, PER None, volume x0.12 la normale
 - Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour 0.49 %, mois 42.62 %, prix 691 GBX, capi 8568166555, PER 54.2, volume x0.12 la normale
 - Imperial Brands PLC (LSE:IMB, secteur Consumer Non-Durables) jour 4.87 %, mois 36.62 %, prix 3835 GBX, capi 27249761180, PER 15.9, volume x1.1 la normale
 - Fincantieri S.p.A. (LSIN:0QWN, secteur Producer Manufacturing) jour 1.63 %, mois 32.24 %, prix 14.335 EUR, capi 4555277564.657856, PER 26.7, volume x0.74 la normale
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Stock Market Today: A Holiday-Shortened Day Starts the ‘Santa Claus Rally’ Period - 24/7 Wall St.
+- [Marchés mondiaux] Santa Rally or Year-End Sell-Off? What Lies Ahead for US Stocks - TradingView
+- [Banques centrales et taux] La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Zonebourse Suisse
+- [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - WTOP News
+- [Intelligence artificielle] AI Infrastructure Sell-Off: The 3 Best Chip Stocks to Buy With $15,000 for 2027 - Yahoo Finance
+- [Intelligence artificielle] Trump AI Chip Export Bill: 331-0 Vote, No Signature Yet - shattered.io
+- [Résultats d'entreprises] Nvidia Has a Stronger Profit Shield Against a Brutal Slump - TradingView
+- [Pays émergents] US Fed likely to raise interest rates twice in early 2027, tighter policy could weigh on emerging markets: EY-Parthenon Chief Economist - https://www.indiagazette.com/
 - [Anthropic (FR)] Anthropic adopte « super intelligence » à la demande de la SEC - Brief IA
 - [Marchés mondiaux] Wall Street Breakfast Podcast: The Santa Claus Rally Window Opens - Seeking Alpha
 - [Bourse de Paris et Europe] L'Europe profite du compromis commercial entre la Chine et les Etats-Unis - ABC Bourse
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] Proofpoint’s $6.3 Billion Acquisition of Varonis Wins Shareholder Approval, Strengthening the AI Cybersecurity Landscape. - CXO Digitalpulse
 - [Rachats et fusions] GLND: Greenland Energy seeks shareholder vote on 80 Mile all-share deal - Quantisnow
 - [Défense, énergie, matières premières] Which of the Top 3 Clean Energy Stocks Short Sellers Target Has the Strongest Defense Against the Bears: Fluence Energy (NASDAQ:FLNC), Canadian Solar (NASDAQ:CSIQ) or Eos Energy (NASDAQ:EOSE)? - kalkine.com
-- [Crypto] XRP price at Dec 24, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Crypto] Altcoins Have a New Rival Heading Into 2027, and It Comes From Wall Street - BeInCrypto
-- [Anthropic (FR)] IA en 2026 : l’année des agents autonomes, de la compétition mondiale et de l’augmentation des inquiétudes concernant la sécurité - Informat.ro
-- [Bourse de Paris et Europe] Bourses européennes : Londres et Paris ouvrent en hausse - Bourse Direct
-- [Défense, énergie, matières premières] What the Pentagon's January 1 Magnet Rule Means for Rare Earth and Defense Stocks - kalkine.com
-- [Marchés mondiaux] Cellectar Biosciences (CLRB) Stock Jumps 32% Pre-Market: Here's What Is Driving the Rally - Benzinga
-- [Chine et Asie] Shares Advance on US-China Trade Truce Extension and a Rally by US Stocks - U.S. News & World Report
-- [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Edwardsville Intelligencer
