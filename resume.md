@@ -14,11 +14,11 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45261.74 EUR, jour 2.83 %, mois -19.31 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45259.54 EUR, jour 2.83 %, mois -19.32 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
-- XPLR Infrastructure, LP (NYSE:XIFR, secteur Utilities) jour 95.64 %, mois 69.5 %, prix 10.78 USD, capi 1063731041.9999999, PER 6.7, volume x8.94 la normale
+- XPLR Infrastructure, LP (NYSE:XIFR, secteur Utilities) jour 95.64 %, mois 69.5 %, prix 10.78 USD, capi 1063731041.9999999, PER 6.7, volume x8.95 la normale
 - Commerce.com, Inc. (NASDAQ:CMRC, secteur Technology Services) jour 28.0 %, mois 21.28 %, prix 4.16 USD, capi 270896173, PER None, volume x41.33 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.99 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 25.16 %, mois 51.15 %, prix 9.825 USD, capi 587269553, PER None, volume xNone la normale
@@ -30,7 +30,7 @@ POSITIONS ET INDICES :
 - Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9393108734.202723, PER 22.7, volume x885.43 la normale
 
 ÉCRAN États-Unis : plus fortes baisses :
-- Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -31.85 %, mois 86.18 %, prix 2.29 USD, capi 879924890, PER None, volume x0.9 la normale
+- Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -31.85 %, mois 86.18 %, prix 2.29 USD, capi 879924890, PER None, volume x0.91 la normale
 - Value Partners Group Limited (OTC:VPGLF, secteur Finance) jour -14.97 %, mois 2.55 %, prix 0.1687 USD, capi 342508507.2447, PER 4.0, volume x22.53 la normale
 - AMTD Digital, Inc. Sponsored ADR (NYSE:HKD, secteur Technology Services) jour -14.41 %, mois -46.55 %, prix 0.5505 USD, capi 202144469, PER 3.4, volume x3.59 la normale
 - TOP Financial Group Limited Class A (NASDAQ:TOP, secteur Finance) jour -12.11 %, mois -55.18 %, prix 7.62 USD, capi 1072535406, PER None, volume x0.41 la normale
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] U.S. stock markets up on 'Santa Claus rally' in shortened week - NewsBreak: Local News & Alerts
+- [Rachats et fusions] Imperial Brands is inclined to back a £30.2 billion takeover by Altria and Japan Tobacco - Quartz
+- [Crypto] 5 Cryptocurrencies That Could Explode in the Next Bull Run - 24/7 Wall St.
 - [Anthropic (FR)] Les modèles dévorent tout : le crépuscule du matériel, l’aube de l’intelligence - WEEX
 - [Marchés mondiaux] Wall Street continues Santa rally, even with some coal in the stocking - Courthouse News
 - [Marchés mondiaux] U.S. stock markets up in ‘Santa Claus rally’ on shortened week - Yahoo! Finance Canada
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] A Bitcoin Pioneer Just Made a 5-Word Prediction About Satoshi Nakamoto's Estimated $50 Billion Fortune. Should Investors Worry? - The Motley Fool
 - [Anthropic (FR)] Anthropic critiqué après avoir annoncé que son prochain modèle Claude Opus bloquera les travaux liés au pré-entraînement des LLM, y compris données, tokeniseurs, architectures et mise à l'échelle - Developpez.com
 - [Marchés mondiaux] Dow jumps 400 points, Wall Street on track for winning week as investors bet on Santa rally - New York Post
-- [Bourse de Paris et Europe] CAC 40 : une sixième séance dans le vert avant Noël - Bourse Direct
-- [Bourse de Paris et Europe] La Bourse de Paris en hausse, pour une séance écourtée - Bourse Direct
-- [Intelligence artificielle] Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 - Yahoo Finance
