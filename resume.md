@@ -14,18 +14,18 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45195.7 EUR, jour 2.68 %, mois -19.43 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.03 , jour 0.24 %, mois 1.74 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45202.93 EUR, jour 2.7 %, mois -19.42 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
-- XPLR Infrastructure, LP (NYSE:XIFR, secteur Utilities) jour 95.64 %, mois 69.5 %, prix 10.78 USD, capi 1063731041.9999999, PER 6.7, volume x8.92 la normale
-- Commerce.com, Inc. (NASDAQ:CMRC, secteur Technology Services) jour 28.0 %, mois 21.28 %, prix 4.16 USD, capi 270896173, PER None, volume x41.14 la normale
+- XPLR Infrastructure, LP (NYSE:XIFR, secteur Utilities) jour 95.64 %, mois 69.5 %, prix 10.78 USD, capi 1063731041.9999999, PER 6.7, volume x8.94 la normale
+- Commerce.com, Inc. (NASDAQ:CMRC, secteur Technology Services) jour 28.0 %, mois 21.28 %, prix 4.16 USD, capi 270896173, PER None, volume x41.15 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.95 la normale
 - LIS Technologies Inc. (NASDAQ:LIS, secteur Producer Manufacturing) jour 25.16 %, mois 51.15 %, prix 9.825 USD, capi 587269553, PER None, volume xNone la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.75 la normale
 - China Feihe Limited (OTC:CHFLF, secteur Consumer Non-Durables) jour 22.58 %, mois 22.58 %, prix 0.38 USD, capi 3674845557.5655603, PER 13.5, volume x2.58 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 18.94 %, mois 153.92 %, prix 24.3 USD, capi 9034562477, PER None, volume x1.88 la normale
-- Eos Energy Enterprises, Inc. Class A (NASDAQ:EOSE, secteur Producer Manufacturing) jour 17.01 %, mois 37.6 %, prix 1.72 USD, capi 538555111, PER None, volume x1.34 la normale
+- Eos Energy Enterprises, Inc. Class A (NASDAQ:EOSE, secteur Producer Manufacturing) jour 17.01 %, mois 37.6 %, prix 1.72 USD, capi 538555111, PER None, volume x1.35 la normale
 - Enovix Corporation (NASDAQ:ENVX, secteur Producer Manufacturing) jour 16.81 %, mois 25.79 %, prix 1.39 USD, capi 252525580, PER None, volume x1.05 la normale
 - Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9393108734.202723, PER 22.7, volume x885.43 la normale
 
@@ -44,14 +44,14 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : volumes anormaux :
 - NEC Corporation (OTC:NIPNF, secteur Technology Services) jour 0.49 %, mois 36.42 %, prix 35.755 USD, capi 47908635866.55332, PER 23.8, volume x910.31 la normale
 - Shimadzu Corporation (OTC:SHMZF, secteur Health Technology) jour 16.4 %, mois 16.4 %, prix 32.5 USD, capi 9393108734.202723, PER 22.7, volume x885.43 la normale
+- Logan Energy Corp (OTC:LOECF, secteur Energy Minerals) jour -1.32 %, mois 1.03 %, prix 1.0608 USD, capi 721455158.4568, PER 34.6, volume x121.0 la normale
 - Seatrium Limited (OTC:SMBMF, secteur Producer Manufacturing) jour 7.26 %, mois -8.4 %, prix 1.09 USD, capi 3772226137.5548, PER 8.8, volume x96.42 la normale
 - DRI Healthcare Trust (OTC:DHTRF, secteur Miscellaneous) jour 6.75 %, mois 8.62 %, prix 14.39 USD, capi 767048832.24, PER 13.4, volume x73.46 la normale
 - Iperionx Ltd. (OTC:TAOFF, secteur Non-Energy Minerals) jour -3.86 %, mois -25.06 %, prix 1.12 USD, capi 445824688.16226, PER None, volume x59.16 la normale
 - Snow Rothschild Acquisition Corp. Class A (NASDAQ:ISNR, secteur Finance) jour 0.3 %, mois 0.71 %, prix 9.89 USD, capi 279816250, PER None, volume x47.71 la normale
 - APT Satellite Holdings Limited (OTC:ASEJF, secteur Communications) jour -10.37 %, mois -10.37 %, prix 0.2078 USD, capi 206149226.89584002, PER 11.3, volume x46.3 la normale
-- Commerce.com, Inc. (NASDAQ:CMRC, secteur Technology Services) jour 28.0 %, mois 21.28 %, prix 4.16 USD, capi 270896173, PER None, volume x41.14 la normale
+- Commerce.com, Inc. (NASDAQ:CMRC, secteur Technology Services) jour 28.0 %, mois 21.28 %, prix 4.16 USD, capi 270896173, PER None, volume x41.15 la normale
 - Pacific Basin Shipping Limited (OTC:PCFBF, secteur Transportation) jour 9.83 %, mois 9.83 %, prix 0.43 USD, capi 2349396696.59028, PER 16.1, volume x36.37 la normale
-- Nemak SAB de CV (OTC:NMAKF, secteur Producer Manufacturing) jour 1.81 %, mois -6.07 %, prix 0.1578 USD, capi 466657449.2466801, PER None, volume x28.89 la normale
 
 ÉCRAN France : plus fortes hausses :
 - Ramsay Generale de Sante SA (EURONEXT:GDS, secteur Health Services) jour 15.45 %, mois -64.68 %, prix 2.84 EUR, capi 271489716, PER None, volume x0.57 la normale
@@ -262,7 +262,7 @@ POSITIONS ET INDICES :
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour 22.83 %, mois 206.35 %, prix 17.86 USD, capi 3519986763, PER None, volume x1.75 la normale
 - Maase Inc. Class A (NASDAQ:MAAS, secteur Technology Services) jour 18.94 %, mois 153.92 %, prix 24.3 USD, capi 9034562477, PER None, volume x1.88 la normale
-- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -2.88 %, mois 139.67 %, prix 2.36 USD, capi 563905345, PER None, volume x0.32 la normale
+- SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -2.88 %, mois 139.67 %, prix 2.36 USD, capi 563905345, PER None, volume x0.33 la normale
 - Kaixin Holdings (NASDAQ:KXIN, secteur Retail Trade) jour 25.54 %, mois 138.68 %, prix 5.8 USD, capi 209186907, PER None, volume x1.95 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -4.86 %, mois 129.57 %, prix 2.64 USD, capi 432440592, PER None, volume x0.48 la normale
 - Summit Therapeutics Inc (NASDAQ:SMMT, secteur Health Technology) jour -0.53 %, mois 119.09 %, prix 22.61 USD, capi 18178633445, PER None, volume x0.2 la normale
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Les Bourses européennes terminent en hausse avant Noël - Zonebourse Suisse
+- [Petites valeurs en croissance] AI Infrastructure Stocks Retail Investors Are Watching As Chip Export Rules Tighten - Simply Wall St
 - [Anthropic (FR)] Les bourses en direct | Wall Street portée par l’optimisme commercial, les marchés mondiaux en réussite pour le premier jour du rallye de Noël - L'Echo
 - [Intelligence artificielle] Trump to sign bill restricting AI chip exports to China - Anadolu Ajansı
 - [Intelligence artificielle] Trump to Sign AI Chip Export Controls Bill - CASRAI
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Opendoor (OPEN) Stock Looks Undervalued Even With Market Caution - Simply Wall St
 - [Pays émergents] Sensex Today Tanks 786 Points | Nifty Below 25,300 | 2 Reasons Why Indian Share Markets Are Falling - Equitymaster
 - [Défense, énergie, matières premières] 3 Defense Stocks for Trade War Risk in 2026 - Simply Wall St
-- [Crypto] Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - The Motley Fool
-- [Anthropic (FR)] Anthropic : bientôt 3.000 milliards de dollars ? - Boursier.com
