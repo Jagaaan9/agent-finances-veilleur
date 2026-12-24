@@ -7,15 +7,15 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25028.9624 , jour 1.14 %, mois 3.13 %
 - CAC 40 Index (EURONEXT:PX1) : 8355.68 , jour 1.07 %, mois 4.9 %
 - STOXX 50 (TVC:SX5E) : 6241.51 EUR, jour 1.11 %, mois 4.64 %
-- Japan 225 Index (TVC:NI225) : 60716.06 JPY, jour 0.86 %, mois 6.5 %
+- Japan 225 Index (TVC:NI225) : 60873.31 JPY, jour 1.12 %, mois 6.78 %
 - Hang Seng Index (TVC:HSI) : 22593.5 HKD, jour 1.63 %, mois 1.92 %
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
-- Gold (TVC:GOLD) : 3616.73 USD, jour -0.23 %, mois -0.49 %
+- Gold (TVC:GOLD) : 3619.615 USD, jour -0.15 %, mois -0.41 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.25 USD, jour -5.93 %, mois -4.28 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06733 USD, jour -0.03 %, mois -2.1 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44014.44 EUR, jour -1.83 %, mois -21.53 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06756 USD, jour -0.0 %, mois -2.08 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 43977.13 EUR, jour -0.08 %, mois -21.6 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.015 , jour -0.06 %, mois 1.44 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 585493394.38933, PER 0.1, volume x6.29 la normale
@@ -263,7 +263,7 @@ POSITIONS ET INDICES :
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 585493394.38933, PER 0.1, volume x6.29 la normale
-- Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -2.61 %, mois 208.26 %, prix 3.36 USD, capi 903494347, PER None, volume x0.39 la normale
+- Aterian Inc (NASDAQ:ATER, secteur Retail Trade) jour -2.61 %, mois 208.26 %, prix 3.36 USD, capi 903494347, PER None, volume x0.4 la normale
 - Agility Robotics, Inc. (NASDAQ:AGLT, secteur Producer Manufacturing) jour -8.09 %, mois 129.34 %, prix 14.54 USD, capi 3829861737, PER None, volume x1.47 la normale
 - SEALSQ Corp. (NASDAQ:LAES, secteur Electronic Technology) jour -7.25 %, mois 125.0 %, prix 2.43 USD, capi 607996666, PER None, volume x0.62 la normale
 - ASP Isotopes, Inc. (NASDAQ:ASPI, secteur Industrial Services) jour -1.6 %, mois 120.24 %, prix 2.775 USD, capi 439453116, PER None, volume x0.58 la normale
@@ -310,6 +310,8 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] XRP price at Dec 23, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] HYPE price on Dec 23, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Marchés mondiaux] The Morning Catch-Up: ASX eyes 9,000 as Wall Street rally delivers Christmas cheer - Proactive financial news
 - [Chine et Asie] Hong Kong IPO fundraising hits 16-year high, as headwinds loom in 2027 - Bamboo Works
 - [Petites valeurs en croissance] SCHD Gains 21 Percent as Value Stocks Outpace Growth in 2026 - cwibc.co.id
@@ -458,5 +460,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] AI Hackers Fuel Defense Boom: Taiwan's CHT Security Hits Record NT$675 Intraday; Seven Cybersecurity Stocks Lock Limit-Up - BigGo Finance
 - [Crypto] XRP price at Dec 23, 2026 at 2pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] Does Anthropic’s debut signal revised expectations for AI? - Asia Asset Management
-- [Marchés mondiaux] Wall Street edges up as healthcare, tech offset megacap weakness; rate-hike bets intact - The Detroit News
-- [Anthropic] 2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off - Yahoo Finance
+
+Sources indisponibles ce passage : 1 (exemple : actu Résultats d'entreprises: HTTP Error 429: Too Many Requests)
