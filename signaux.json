@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T14:30:39.112885+00:00",
+ "mis_a_jour": "2026-12-24T14:40:58.023355+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -34,12 +34,12 @@
   {
    "nom": "S&P 500",
    "symbole": "SP:SPX",
-   "prix": 7378.44,
+   "prix": 7396.14,
    "devise": "",
-   "jour_pct": 0.82,
-   "mois_pct": 2.09,
-   "volume": 2125244772,
-   "volume_relatif": 0.57,
+   "jour_pct": 0.24,
+   "mois_pct": 3.12,
+   "volume": 45647730,
+   "volume_relatif": 0.01,
    "capitalisation": null,
    "per": null,
    "bourse": "SP",
@@ -132,10 +132,10 @@
   {
    "nom": "VOLATILITY S&P 500",
    "symbole": "TVC:VIX",
-   "prix": 15.39,
+   "prix": 15.24,
    "devise": "USD",
-   "jour_pct": -1.85,
-   "mois_pct": -41.97,
+   "jour_pct": -2.81,
+   "mois_pct": -42.53,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3635.17,
+   "prix": 3634.906,
    "devise": "USD",
-   "jour_pct": 0.27,
-   "mois_pct": 0.02,
+   "jour_pct": 0.26,
+   "mois_pct": 0.01,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -160,10 +160,10 @@
   {
    "nom": "BRENT CRUDE OIL",
    "symbole": "TVC:UKOIL",
-   "prix": 87.71,
+   "prix": 87.73,
    "devise": "USD",
-   "jour_pct": -0.61,
-   "mois_pct": 0.96,
+   "jour_pct": -0.59,
+   "mois_pct": 0.98,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -174,12 +174,12 @@
   {
    "nom": "Euro vs. US Dollar",
    "symbole": "FX:EURUSD",
-   "prix": 1.0707,
+   "prix": 1.07074,
    "devise": "USD",
    "jour_pct": 0.29,
    "mois_pct": -1.79,
-   "volume": 74265,
-   "volume_relatif": 0.36,
+   "volume": 75836,
+   "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
    "bourse": "FX",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45101.14,
+   "prix": 45224.09,
    "devise": "EUR",
-   "jour_pct": 2.47,
-   "mois_pct": -19.6,
-   "volume": 54.78551593,
+   "jour_pct": 2.75,
+   "mois_pct": -19.38,
+   "volume": 55.93768316,
    "volume_relatif": 0.26,
    "capitalisation": null,
    "per": null,
@@ -202,10 +202,10 @@
   {
    "nom": "United States 10 Year Government Bonds Yield",
    "symbole": "TVC:US10Y",
-   "prix": 5.022,
+   "prix": 5.028,
    "devise": "",
-   "jour_pct": 0.08,
-   "mois_pct": 1.58,
+   "jour_pct": 0.2,
+   "mois_pct": 1.7,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -216,20 +216,6 @@
  ],
  "mouvements": {
   "États-Unis : plus fortes hausses": [
-   {
-    "symbole": "OTC:CTRYQ",
-    "nom": "Country Garden Holdings Co. Ltd.",
-    "prix": 0.008,
-    "devise": "USD",
-    "jour_pct": 3900,
-    "mois_pct": 3900,
-    "volume": 350000,
-    "volume_relatif": 6.29,
-    "capitalisation": 567481181.1295501,
-    "per": 0.1,
-    "bourse": "OTC",
-    "secteur": "Finance"
-   },
    {
     "symbole": "OTC:PBMRF",
     "nom": "PT Bumi Resources Tbk Class A",
@@ -355,6 +341,20 @@
     "per": null,
     "bourse": "NASDAQ",
     "secteur": "Retail Trade"
+   },
+   {
+    "symbole": "NASDAQ:ALOY",
+    "nom": "REalloys Inc.",
+    "prix": 4.68,
+    "devise": "USD",
+    "jour_pct": 18.48,
+    "mois_pct": 8.58,
+    "volume": 6564125,
+    "volume_relatif": 3.05,
+    "capitalisation": 326040012,
+    "per": null,
+    "bourse": "NASDAQ",
+    "secteur": "Non-Energy Minerals"
    }
   ],
   "États-Unis : plus fortes baisses": [
@@ -3058,20 +3058,6 @@
   ],
   "États-Unis : meilleures performances sur 1 mois": [
    {
-    "symbole": "OTC:CTRYQ",
-    "nom": "Country Garden Holdings Co. Ltd.",
-    "prix": 0.008,
-    "devise": "USD",
-    "jour_pct": 3900,
-    "mois_pct": 3900,
-    "volume": 350000,
-    "volume_relatif": 6.29,
-    "capitalisation": 567481181.1295501,
-    "per": 0.1,
-    "bourse": "OTC",
-    "secteur": "Finance"
-   },
-   {
     "symbole": "NASDAQ:ATER",
     "nom": "Aterian Inc",
     "prix": 3.36,
@@ -3196,18 +3182,32 @@
     "per": 9.6,
     "bourse": "NASDAQ",
     "secteur": "Health Technology"
+   },
+   {
+    "symbole": "NYSE:MOD",
+    "nom": "Modexus Solutions, Inc.",
+    "prix": 253.65,
+    "devise": "USD",
+    "jour_pct": 0.12,
+    "mois_pct": 84.89,
+    "volume": 887406,
+    "volume_relatif": 0.13,
+    "capitalisation": 13494722691,
+    "per": 106.4,
+    "bourse": "NYSE",
+    "secteur": "Producer Manufacturing"
    }
   ],
   "Royaume-Uni : meilleures performances sur 1 mois": [
    {
     "symbole": "LSE:0ANT",
     "nom": "Anthropic, PBC Class A",
-    "prix": 155.0155,
+    "prix": 156.28459,
     "devise": "USD",
-    "jour_pct": 1.99,
-    "mois_pct": 80.21,
-    "volume": 118796,
-    "volume_relatif": 0.14,
+    "jour_pct": 2.83,
+    "mois_pct": 81.68,
+    "volume": 240735,
+    "volume_relatif": 0.29,
     "capitalisation": 1603178823331.5063,
     "per": null,
     "bourse": "LSE",
@@ -3240,6 +3240,20 @@
     "per": 15.9,
     "bourse": "LSE",
     "secteur": "Consumer Non-Durables"
+   },
+   {
+    "symbole": "LSE:0A6A",
+    "nom": "Digital Turbine, Inc.",
+    "prix": 8.12,
+    "devise": "USD",
+    "jour_pct": 0.12,
+    "mois_pct": 32.9,
+    "volume": 110324,
+    "volume_relatif": 12.43,
+    "capitalisation": 763936641.809375,
+    "per": null,
+    "bourse": "LSE",
+    "secteur": "Technology Services"
    },
    {
     "symbole": "LSIN:0QWN",
@@ -3322,20 +3336,6 @@
     "volume_relatif": 1.04,
     "capitalisation": 265145952.00000003,
     "per": null,
-    "bourse": "LSE",
-    "secteur": "Non-Energy Minerals"
-   },
-   {
-    "symbole": "LSE:GGP",
-    "nom": "Greatland Resources Limited",
-    "prix": 578.5,
-    "devise": "GBX",
-    "jour_pct": 2.84,
-    "mois_pct": 25.0,
-    "volume": 827702,
-    "volume_relatif": 0.47,
-    "capitalisation": 3791052589,
-    "per": 9.0,
     "bourse": "LSE",
     "secteur": "Non-Energy Minerals"
    }
@@ -3626,6 +3626,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Asian stocks track Wall Street higher as tech enjoys bounce - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmoyUndPWEVDdGxBQl9WV0hWcVF3VWYyclZvbHBvX29vMFlWYnZMcm5tbk1INkNfMTZSMlN0UVhISTN2eHhybnRzUkRWekowSVJJb2ZZX0FaWW5SU2c4eXhuZDhzY0VFTUNZZkQ4TWtQTkNlNFg4TjF1b01rb0M2clpHd0J6cHEwazlZenpSekh3ZE56S3UyRjc3YkRBWncwT1RGUw?oc=5",
+   "date": "Thu, 24 Dec 2026 07:26:00 GMT",
+   "vu_le": "2026-12-24T14:40:58.023355+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Schnabel reconnaît que la BCE a prolongé trop longtemps les mesures de soutien après la pandémie - Demócrata",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaGExT0I4V1lYeU93ajRpemZkcFQ5SUwtaHVZUndzeW84dkFpemlPWmpLOUcwTWtuWXE5TUZNU3MzMGtHbFh1RE1IeWRWcURGX3p1UXlIenphZEQ0T1JYNTBybTlVNEEyMUpjR2I3cVJhUnd6QzZTNGVPbElKc194aTBDenRUTjA3MFg2YUljcmQ3X2p4TU9GQ05pQmQwSFNfVHgzYXk3dlpBOFBVc2M1ZlRrNFp2b1h0RmRaZ3RRenBjRDdYNFhUVElUSUktSGfSAdQBQVVfeXFMUDVnOGRyaWtlRi1yQU16TG92bDRqdnJNaVpFdXowdEpWd1Y2alg5Qjd1VEY0NTExT3Ztem9kMlZWM09JOHRvTFZrWkN5Q1p6MFU4a1IxeHNnMktJSHpBQVQxN0F3SFh1ZzI3XzM4dklZenJIalJxUklsbjdIMGx5VWJOYlp5bnB1M3ZjNjY2eVc1Y1BrcXgyV3p3WEg0WnVvRGVxNjBGLThGVGI5TU9feVZNVnQ4RzZnWngzeTQ0eFNYZ0xZMGdrX09mWWotQkFSYjA0VWc?oc=5",
+   "date": "Thu, 24 Dec 2026 08:38:45 GMT",
+   "vu_le": "2026-12-24T14:40:58.023355+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "'Broadcom Is a Natural Winner as NVIDIA's Reign Fades,' Says Michael Burry. The Stock Is Up 28% in a Month. Here's What It Means for a 65-Year-Old With $150,000 in AVGO - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNcE5uUXg0a1hWTWl4N1pFMEd0U3prMUg4cVZac0g3XzVmVlRlYzNFYks3UWRmV244b0Y5R0hMZFBJaThpbXl5V1NPSTFtVXdwREJMekVxMlplT252RUdGYndSLXF4c2Npc3IzWXNYN2JUNVVNb3lzcWgxSElEMWtqam5RbjFkYWtXc1c2QUNibWhCb2ZkY1B3RksydGh3c1RMaDhOYkw4ZmEtWkdORXpnSnJUbVFCdFIzWFJ0VVFkVXVpeV9PYWY4N0J6MXN6THFvcWltVHE2UGZXOWxzTGx1c2w0WDRwQ1ppY21NUExZNUhHVExrVkEwTWJ4R0dYaWRLNmw5NWQ1bUU4ZVZTX1ZtcEZKekRVOXpMYkd1SDVlNVpqQ0ZvN1gyS3V3?oc=5",
+   "date": "Thu, 24 Dec 2026 14:08:00 GMT",
+   "vu_le": "2026-12-24T14:40:58.023355+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Dan Ives Says Google Is Turning Its AI Chips Into ‘Merchant Silicon.’ Nvidia Should Pay Attention - Benzinga",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFFFWTAtOTVjb1owRmxMOEtHbDR0SHIwMkxhakc2SHpJMzl4NS1ia2psd0Y0RlctUGRWeXA0dzVGUE5WSE53TDhjZzFGNWFpRVdjTTM5MTNubXJWMERGOFE4UzBKNzBtRE5weVA1WHk4ZERtZkV2dmk0d2VfYWRBeHNfampsWmJyblRxSmpzSi1mc0hqVG5xZ0tlbTFHdw?oc=5",
+   "date": "Thu, 24 Dec 2026 14:19:26 GMT",
+   "vu_le": "2026-12-24T14:40:58.023355+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "U.S., China extend trade truce as Trump weighs AI chip export bill - TODAY.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVpaRk1XbTJrcXdITlhESkl4WFZGSjR1bHlWTEdvck1MMFpqUjlIOUFDbXFkRm1qZEh1NkRkN19Ud1dBd3VZMzJIYnNRcnRfUkxOYmtPMzRDd2t3cHFaeW42U3c1bW52cjd1NjQ2dDVpRWFWY3NCUzhzbWFPTWpZa3dwVVVjLTFLenNfdjBhV3hyRmZEaFVWTThQWkNrOWNWTnRVS2ZxX1g?oc=5",
+   "date": "Thu, 24 Dec 2026 14:39:54 GMT",
+   "vu_le": "2026-12-24T14:40:58.023355+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "The State of Crypto Trading in 2026 – Calmer, Cheaper, and Riskier - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLW5iUlIyeElNSlBPTHg4U0FJSlV1TzR3Wl9rVzEzcTVOTWRHa1FqOGs2TG8xSUJDNEdYWU03bk1ZdGZ2Q3RDeURRZFVMcDl2d2FmOUhoQzBqX0xiODFyS1lMM2hRUm5sYkROcEVMSjI5SDlJSGdTTER3cUNzMEpxS1l3OTRYaE9VZFVoWkN3TnBwWXItajR0RWxhcG1BZw?oc=5",
+   "date": "Thu, 24 Dec 2026 14:00:49 GMT",
+   "vu_le": "2026-12-24T14:40:58.023355+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Bourses européennes : Londres et Paris ouvrent en hausse - Bourse Direct",
@@ -6383,49 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
    "date": "Thu, 24 Dec 2026 00:46:00 GMT",
    "vu_le": "2026-12-24T01:30:38.880057+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Zelensky Signs Law Regulating Ukraine’s Crypto Market and Taxing Gains - Law Commentary",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUU5XZWlka1ZzdTJZaE9Sb0E1N21DLWFNVGJYdXQwanJCaUt1WTdZbWxhU1Jad0w1eG5ySDd3dXRjOENpQ0E1eGJ0Qlh2VkRDVmNwQlNCZVpOY2VONk9iUmhlSFRZbVJma3JmUDZIV2lYWnJCT2FVY1ZPcFJZNGVUVDJFcm5SZUU5ekcycXF3N0t2RTcyVE5qSFpURQ?oc=5",
-   "date": "Thu, 24 Dec 2026 01:23:00 GMT",
-   "vu_le": "2026-12-24T01:30:38.880057+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges as Falling Oil Prices Fuel a Holiday Market Rebound - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMUNLWlVCaEdwNG02VWFaeEpxUlRyaGdTVWphS0RGeDNpMkJlUkt6NWZpSEUzTGZUSUJWVEV2cGdlYkRRWUtnejhKNHB1eEJnNHVnc2MtUy1VTkstYmZnRzdEay12MHRycWlQelB5UzdmOHhaS2lna0VZaG9KZW95RzAyX0sxSlFEY3FvUWQyUVUzZjR6?oc=5",
-   "date": "Wed, 23 Dec 2026 22:19:38 GMT",
-   "vu_le": "2026-12-24T01:20:39.922786+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street Highlights: S&P 500, Nasdaq Rally As Nvidia Rebounds, China Trade Truce Extended - NDTV Profit",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFE5UExGdV81WUtfUHlVX3liVVdGa2hHSnZCdHpwQ2oxdkFrVnBUVlZRYTRfdFVFdjdXQmVyVVZhUUp6WlN3U1dxbFJhbklkRjZBLWhhV2VsemgzSjFBNFpnaXZ4aXEtTGRCY3hIUF9VVWhVNGFlZTlUSW00MkhCTnZLeVJZM1JQdmxSU2p6VlVtM2Z0WnFKUDlDSVBrck8wZUVWQk9ZbFp0cTh4eGtIRXNyVHJDOVRXZEhZV2R3U0swLWVJRTY3UEI1VHJEZ9IB1gFBVV95cUxOamtuQVlJUGo3UExydFctb0U0VmdJbGN0Y3ljejFyQTJtWmxKWHRobDI3ZjhBcUFaNTJ4LUktZ2hOWHVfNjBCRl85aWtqeENiaGdrWm51WW9OR1ItcHJHUVFWTzI5RGI5akdpWWFOd1ZpQV9ZS1AyZVQwcWc3VDFqc25JUllEMU1aZ2NiMEF4azFzX3dpMHRvcGxXU3o0UHdMWFR2V3psTzlUYnVYbTVPOHFjY3NVdE9ScDdwOWxQM2VNOG1INmsxd3F4TVpQdXVBa3NRMTZB?oc=5",
-   "date": "Thu, 24 Dec 2026 01:03:38 GMT",
-   "vu_le": "2026-12-24T01:20:39.922786+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODRNZk0xRmpuTERpM0lHeHN3My1MeG1YX0xJeW1KVTVQMEdjOEIxZDZKdjJfMGJxenduXzdvQjJDSy1nS2ZqZ0JXMHNnNFl1N0xfcFlzS0twZGNhMXJ1LUlQdnlMM1c3LXMzRzMyTG9aNlBteG9reENaMVk5SmRfSTlHT29UWno0VkxTVGlXX0VQMFp4QllNRkpjODE?oc=5",
-   "date": "Wed, 23 Dec 2026 22:09:46 GMT",
-   "vu_le": "2026-12-24T01:20:39.922786+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic announces price of $83 per share for IPO - ABC News - Breaking News, Latest News and Videos",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
-   "date": "Wed, 23 Dec 2026 19:38:18 GMT",
-   "vu_le": "2026-12-24T01:10:39.505904+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "L'action d'Anthropic a chuté de 11 % après son inclusion dans le Nasdaq 100. - HiTech.Expert",
-   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE5odFlwYnRDZ1lxU1U1THJzaXNkaTJoSDlubTJfOVJObk5NTlhtaUpFRGJ3alM4MFJyaEF1MFBFOXVRdU5nMkF0MXBoMkt1LW04TXVSRHZNTEIySFNtRFhoM0J1Z0RJek81dU9NSENoREx5UQ?oc=5",
-   "date": "Wed, 23 Dec 2026 08:32:31 GMT",
-   "vu_le": "2026-12-24T01:10:39.505904+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Résultats d'entreprises: HTTP Error 429: Too Many Requests"
+ ]
 }
