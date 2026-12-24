@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45139.78 EUR, jour 2.56 %, mois -19.53 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45206.8 EUR, jour 2.71 %, mois -19.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Hits $160, Nearly Doubling Its IPO Price in Just Five Weeks - Coinpaper
+- [Chine et Asie] Hong Kong Market Quick Look | All three major indices rose, with the Hang Seng Index up 0.46% and the Tech Index up 0.81%; Hong Kong stocks are closed for the afternoon session; tech, banking, and physical AI stocks advanced, with Xiaomi and Agricultur - 富途牛牛
+- [Petites valeurs en croissance] Can Construction Partners (ROAD) Justify Its Price With Cash Flow? - Simply Wall St
+- [Crypto] Inside Russia’s $480 Million Dark Web Bitcoin Economy - Yahoo Finance
 - [Petites valeurs en croissance] First Majestic Silver (TSX:AG) Stock May Trade Below Fair Value Following 38% Revenue Growth - Simply Wall St
 - [Marchés mondiaux] U.S. Stocks Climb as Santa Rally Window Opens - WSJ
 - [Banques centrales et taux] Le dollar se dirige vers sa meilleure année depuis 2022, porté par les perspectives de taux de la Fed et les gains du yuan - Zonebourse
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 - The Motley Fool
 - [Intelligence artificielle] Anthropic gains, neoclouds rise and AI chip stocks remain relatively static - Seeking Alpha
 - [Rachats et fusions] Volaris-Viva Merger, TICSA MRO Deal: The Week in Aerospace - Mexico Business News
-- [Rachats et fusions] Ares To Acquire XPLR Infrastructure For $11 Per Unit - Pulse 2.0
-- [Défense, énergie, matières premières] 3 Consumer Staples Stocks for Steady Dividends as Rates Stay Higher - Yahoo Finance
-- [Crypto] Was there even a bitcoin supercycle after crypto hit 2026 bear market? - Yahoo Finance
-- [Crypto] Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Yahoo Finance
