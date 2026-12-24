@@ -6,15 +6,15 @@ POSITIONS ET INDICES :
 - S&P 500 (SP:SPX) : 7378.44 , jour 0.82 %, mois 2.09 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25028.9624 , jour 1.14 %, mois 3.13 %
 - CAC 40 Index (EURONEXT:PX1) : 8355.68 , jour 1.07 %, mois 4.9 %
-- STOXX 50 (TVC:SX5E) : 6241.51 EUR, jour 1.11 %, mois 4.64 %
+- STOXX 50 (TVC:SX5E) : 6245.59 EUR, jour 0.07 %, mois 2.78 %
 - Japan 225 Index (TVC:NI225) : 60615.17 JPY, jour 0.7 %, mois 6.32 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
-- Gold (TVC:GOLD) : 3655.44 USD, jour 0.83 %, mois 0.58 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.8 USD, jour -0.53 %, mois 1.06 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06858 USD, jour 0.09 %, mois -1.98 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44728.23 EUR, jour 1.62 %, mois -20.26 %
+- Gold (TVC:GOLD) : 3656.98 USD, jour 0.88 %, mois 0.62 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.79 USD, jour -0.52 %, mois 1.05 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06884 USD, jour 0.12 %, mois -1.97 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44719.46 EUR, jour 1.6 %, mois -20.28 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.011 , jour -0.14 %, mois 1.36 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -227,39 +227,39 @@ POSITIONS ET INDICES :
 
 ÉCRAN Inde : plus fortes hausses :
 - Om Metallogic Ltd. (BSE:OML, secteur Industrial Services) jour 20.0 %, mois 17.73 %, prix 27.36 INR, capi 363237293, PER 3.7, volume x3.58 la normale
-- Supreme Holdings & Hospitality (India) Limited (NSE:SUPREME, secteur Finance) jour 18.45 %, mois 8.3 %, prix 32.49 INR, capi 1043464966, PER 117.1, volume x53.75 la normale
-- KIOCL Ltd (BSE:KIOCL, secteur Non-Energy Minerals) jour 15.67 %, mois 8.15 %, prix 348.35 INR, capi 183267336374, PER 346.7, volume x154.69 la normale
-- KIOCL Ltd (NSE:KIOCL, secteur Non-Energy Minerals) jour 15.55 %, mois 7.76 %, prix 348.6 INR, capi 183267336374, PER 347.0, volume x346.14 la normale
-- Jubilant Ingrevia Ltd. (BSE:JUBLINGREA, secteur Process Industries) jour 15.37 %, mois 15.31 %, prix 662 INR, capi 89030196930, PER 30.0, volume x4.6 la normale
-- Jubilant Ingrevia Ltd. (NSE:JUBLINGREA, secteur Process Industries) jour 14.84 %, mois 16.88 %, prix 662.1 INR, capi 89030196930, PER 30.0, volume x84.96 la normale
-- Bajaj Steel Industries Limited (NSE:BAJAJST, secteur Process Industries) jour 14.66 %, mois -4.86 %, prix 285.8 INR, capi 5208319682, PER 38.0, volume x11.83 la normale
-- Indian Toners & Developers Ltd. (NSE:INDTONER, secteur Electronic Technology) jour 12.93 %, mois 11.02 %, prix 48.46 INR, capi 2206164661, PER 9.8, volume x19.26 la normale
-- Indian Toners & Developers Ltd. (BSE:INDTONER, secteur Electronic Technology) jour 12.08 %, mois 11.01 %, prix 48.51 INR, capi 2206164661, PER 9.8, volume x67.5 la normale
-- Mangal Compusolution Ltd. (BSE:MANGALCOMP, secteur Finance) jour 11.27 %, mois 3.95 %, prix 39.5 INR, capi 483013000, PER 10.2, volume x8.2 la normale
+- Supreme Holdings & Hospitality (India) Limited (NSE:SUPREME, secteur Finance) jour 19.98 %, mois 9.7 %, prix 32.91 INR, capi 1043464966, PER 118.6, volume x60.47 la normale
+- Jubilant Ingrevia Ltd. (BSE:JUBLINGREA, secteur Process Industries) jour 15.0 %, mois 14.94 %, prix 659.85 INR, capi 89030196930, PER 29.9, volume x4.62 la normale
+- KIOCL Ltd (BSE:KIOCL, secteur Non-Energy Minerals) jour 14.56 %, mois 7.11 %, prix 345 INR, capi 183267336374, PER 343.4, volume x154.92 la normale
+- Jubilant Ingrevia Ltd. (NSE:JUBLINGREA, secteur Process Industries) jour 14.55 %, mois 16.58 %, prix 660.45 INR, capi 89030196930, PER 29.9, volume x86.2 la normale
+- KIOCL Ltd (NSE:KIOCL, secteur Non-Energy Minerals) jour 14.35 %, mois 6.65 %, prix 345 INR, capi 183267336374, PER 343.4, volume x348.21 la normale
+- Bajaj Steel Industries Limited (NSE:BAJAJST, secteur Process Industries) jour 13.68 %, mois -5.68 %, prix 283.35 INR, capi 5208319682, PER 37.6, volume x11.87 la normale
+- Oravel Stays Limited (NSE:PRISMOYO, secteur Technology Services) jour 13.34 %, mois 26.52 %, prix 17.08 INR, capi 266654858690.00003, PER None, volume xNone la normale
+- Oravel Stays Limited (BSE:PRISMOYO, secteur Technology Services) jour 13.32 %, mois 26.67 %, prix 17.1 INR, capi 266654858690.00003, PER None, volume xNone la normale
+- Indian Toners & Developers Ltd. (NSE:INDTONER, secteur Electronic Technology) jour 12.14 %, mois 10.24 %, prix 48.12 INR, capi 2206164661, PER 9.7, volume x19.76 la normale
 
 ÉCRAN Inde : plus fortes baisses :
 - Kaiser Corporation Limited (BSE:KACL, secteur Commercial Services) jour -19.86 %, mois -3.28 %, prix 4.72 INR, capi 258895428.99999997, PER None, volume x3.24 la normale
-- Shalimar Paints Ltd (NSE:SHALPAINTS, secteur Process Industries) jour -19.47 %, mois -2.45 %, prix 104.38 INR, capi 17004885618, PER None, volume x1.67 la normale
-- Shalimar Paints Ltd (BSE:SHALPAINTS, secteur Process Industries) jour -19.41 %, mois -1.47 %, prix 104.45 INR, capi 17004885618, PER None, volume x1.72 la normale
+- Shalimar Paints Ltd (BSE:SHALPAINTS, secteur Process Industries) jour -19.48 %, mois -1.57 %, prix 104.35 INR, capi 17004885618, PER None, volume x1.72 la normale
+- Shalimar Paints Ltd (NSE:SHALPAINTS, secteur Process Industries) jour -19.45 %, mois -2.43 %, prix 104.4 INR, capi 17004885618, PER None, volume x1.67 la normale
 - Ascensive Educare Limited (BSE:ASCENSIVE, secteur Commercial Services) jour -15.25 %, mois -18.48 %, prix 15 INR, capi 871172077, PER 20.2, volume x0.76 la normale
-- Bosch Limited (NSE:BOSCHLTD, secteur Producer Manufacturing) jour -10.55 %, mois -94.11 %, prix 2925 INR, capi 82294118753, PER 65.1, volume x6.7 la normale
-- Bosch Limited (BSE:BOSCHLTD, secteur Producer Manufacturing) jour -10.32 %, mois -94.05 %, prix 2927.95 INR, capi 82294118753, PER 65.2, volume x6.18 la normale
-- Agi Infra Ltd. (BSE:AGIIL, secteur Finance) jour -10.0 %, mois -27.34 %, prix 220.05 INR, capi 41370526217, PER 24.6, volume x1.1 la normale
+- Bosch Limited (NSE:BOSCHLTD, secteur Producer Manufacturing) jour -10.86 %, mois -94.13 %, prix 2915 INR, capi 82294118753, PER 64.9, volume x6.75 la normale
+- Bosch Limited (BSE:BOSCHLTD, secteur Producer Manufacturing) jour -10.6 %, mois -94.07 %, prix 2919 INR, capi 82294118753, PER 65.0, volume x6.26 la normale
+- Agi Infra Ltd. (BSE:AGIIL, secteur Finance) jour -10.0 %, mois -27.34 %, prix 220.05 INR, capi 41370526217, PER 24.6, volume x1.12 la normale
 - Ratnaveer Precision Engineering Limited (BSE:RATNAVEER, secteur Non-Energy Minerals) jour -10.0 %, mois -23.71 %, prix 297.55 INR, capi 34682565565, PER 26.4, volume x1.62 la normale
 - Hubtown Limited (NSE:HUBTOWN, secteur Finance) jour -10.0 %, mois -6.74 %, prix 159.47 INR, capi 37446827301, PER 26.9, volume x0.06 la normale
 - Agi Infra Ltd. (NSE:AGIIL, secteur Finance) jour -9.99 %, mois -28.13 %, prix 220.65 INR, capi 41370526217, PER 24.7, volume x0.04 la normale
 
 ÉCRAN Inde : volumes anormaux :
-- KIOCL Ltd (NSE:KIOCL, secteur Non-Energy Minerals) jour 15.55 %, mois 7.76 %, prix 348.6 INR, capi 183267336374, PER 347.0, volume x346.14 la normale
-- Mukand Limited (NSE:MUKANDLTD, secteur Non-Energy Minerals) jour 6.0 %, mois 2.35 %, prix 137.36 INR, capi 18553228983, PER 3.2, volume x163.09 la normale
-- KIOCL Ltd (BSE:KIOCL, secteur Non-Energy Minerals) jour 15.67 %, mois 8.15 %, prix 348.35 INR, capi 183267336374, PER 346.7, volume x154.69 la normale
-- Jubilant Ingrevia Ltd. (NSE:JUBLINGREA, secteur Process Industries) jour 14.84 %, mois 16.88 %, prix 662.1 INR, capi 89030196930, PER 30.0, volume x84.96 la normale
-- Symbiotec Pharmalab Limited (BSE:SYMBIOTEC, secteur Health Technology) jour 7.32 %, mois 12.32 %, prix 1814 INR, capi 109367117112, PER None, volume x84.5 la normale
-- TVS Supply Chain Solutions Ltd. (NSE:TVSSCS, secteur Transportation) jour -6.23 %, mois -19.87 %, prix 107.53 INR, capi 49281608292, PER 56.1, volume x71.83 la normale
-- Spandana Sphoorty Financial Limited (BSE:SPANDANA, secteur Finance) jour 0.16 %, mois -13.71 %, prix 153.55 INR, capi 13443057982, PER None, volume x70.57 la normale
-- Indian Toners & Developers Ltd. (BSE:INDTONER, secteur Electronic Technology) jour 12.08 %, mois 11.01 %, prix 48.51 INR, capi 2206164661, PER 9.8, volume x67.5 la normale
-- Gujarat Mineral Development Corporation Limited (NSE:GMDCLTD, secteur Distribution Services) jour 9.98 %, mois 3.19 %, prix 472.7 INR, capi 135945000000, PER 22.7, volume x54.81 la normale
-- Supreme Holdings & Hospitality (India) Limited (NSE:SUPREME, secteur Finance) jour 18.45 %, mois 8.3 %, prix 32.49 INR, capi 1043464966, PER 117.1, volume x53.75 la normale
+- KIOCL Ltd (NSE:KIOCL, secteur Non-Energy Minerals) jour 14.35 %, mois 6.65 %, prix 345 INR, capi 183267336374, PER 343.4, volume x348.21 la normale
+- Mukand Limited (NSE:MUKANDLTD, secteur Non-Energy Minerals) jour 6.3 %, mois 2.65 %, prix 137.75 INR, capi 18553228983, PER 3.2, volume x165.61 la normale
+- KIOCL Ltd (BSE:KIOCL, secteur Non-Energy Minerals) jour 14.56 %, mois 7.11 %, prix 345 INR, capi 183267336374, PER 343.4, volume x154.92 la normale
+- Jubilant Ingrevia Ltd. (NSE:JUBLINGREA, secteur Process Industries) jour 14.55 %, mois 16.58 %, prix 660.45 INR, capi 89030196930, PER 29.9, volume x86.18 la normale
+- Symbiotec Pharmalab Limited (BSE:SYMBIOTEC, secteur Health Technology) jour 7.2 %, mois 12.2 %, prix 1812 INR, capi 109367117112, PER None, volume x84.76 la normale
+- TVS Supply Chain Solutions Ltd. (NSE:TVSSCS, secteur Transportation) jour -6.23 %, mois -19.87 %, prix 107.53 INR, capi 49281608292, PER 56.1, volume x72.49 la normale
+- Spandana Sphoorty Financial Limited (BSE:SPANDANA, secteur Finance) jour 0.26 %, mois -13.63 %, prix 153.7 INR, capi 13443057982, PER None, volume x70.57 la normale
+- Indian Toners & Developers Ltd. (BSE:INDTONER, secteur Electronic Technology) jour 12.08 %, mois 11.01 %, prix 48.51 INR, capi 2206164661, PER 9.8, volume x69.53 la normale
+- Supreme Holdings & Hospitality (India) Limited (NSE:SUPREME, secteur Finance) jour 19.98 %, mois 9.7 %, prix 32.91 INR, capi 1043464966, PER 118.6, volume x60.47 la normale
+- Gujarat Mineral Development Corporation Limited (NSE:GMDCLTD, secteur Distribution Services) jour 9.26 %, mois 2.51 %, prix 469.6 INR, capi 135945000000, PER 22.6, volume x56.02 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 585401631.4562701, PER 0.1, volume x6.29 la normale
@@ -274,16 +274,16 @@ POSITIONS ET INDICES :
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour 8.42 %, mois 96.19 %, prix 2.06 USD, capi 280692329, PER 9.6, volume x0.9 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
-- Melrose Industries PLC (LSE:MRO, secteur Electronic Technology) jour -0.61 %, mois 47.33 %, prix 687.6 GBX, capi 8620503017, PER 53.9, volume x0.53 la normale
-- Imperial Brands PLC (LSE:IMB, secteur Consumer Non-Durables) jour 6.68 %, mois 32.98 %, prix 3657 GBX, capi 25554529749, PER 15.2, volume x2.12 la normale
+- Imperial Brands PLC (LSE:IMB, secteur Consumer Non-Durables) jour 4.73 %, mois 36.44 %, prix 3830 GBX, capi 25554529749, PER 15.9, volume x0.04 la normale
 - Fincantieri S.p.A. (LSIN:0QWN, secteur Producer Manufacturing) jour 1.63 %, mois 32.24 %, prix 14.335 EUR, capi 4460144661.591792, PER 26.7, volume x0.74 la normale
-- Raspberry PI Holdings plc (LSE:RPI, secteur Electronic Technology) jour 2.57 %, mois 31.72 %, prix 578.5 GBX, capi 1093802052, PER 46.0, volume x0.58 la normale
-- Softcat Plc (LSE:SCT, secteur Technology Services) jour 1.79 %, mois 30.57 %, prix 2050 GBX, capi 4333861060, PER 27.2, volume x0.43 la normale
-- TT Electronics plc (LSE:TTG, secteur Electronic Technology) jour -1.9 %, mois 29.17 %, prix 232.5 GBX, capi 423621748, PER None, volume x0.34 la normale
-- Thungela Resources Limited (LSE:TGA, secteur Utilities) jour 0 %, mois 28.4 %, prix 642 GBX, capi 906338309.1721704, PER None, volume x0.5 la normale
 - Saab AB Class B (LSIN:0GWL, secteur Electronic Technology) jour 2.31 %, mois 27.24 %, prix 756.5 SEK, capi 29706571067.382687, PER 54.4, volume x1.85 la normale
-- Eurowag Group plc (LSE:EWG, secteur Commercial Services) jour 2.54 %, mois 27.1 %, prix 121 GBX, capi 821265210, PER None, volume x0.24 la normale
-- Zegona Communications Plc (LSE:ZEG, secteur Finance) jour 1.43 %, mois 26.63 %, prix 2130 GBX, capi 4670911606, PER None, volume x1.16 la normale
+- Saipem S.p.A. (LSIN:0RPI, secteur Industrial Services) jour 0.34 %, mois 25.17 %, prix 5.386 EUR, capi 8824133540.507952, PER 41.1, volume x1.19 la normale
+- Serica Energy PLC TEMP (LSE:SERN, secteur Energy Minerals) jour 3.83 %, mois 21.93 %, prix 85.35 GBX, capi 1254381140, PER None, volume xNone la normale
+- AJ Bell Plc (LSE:AJB, secteur Finance) jour 1.14 %, mois 19.27 %, prix 622 GBX, capi 2407985166, PER 18.8, volume x0.34 la normale
+- Daimler Truck Holding AG (LSE:0AB9, secteur Consumer Durables) jour 1.54 %, mois 18.12 %, prix 48.26362 EUR, capi 30368323825.219078, PER 13.1, volume x0.47 la normale
+- Kainos Group PLC (LSE:KNOS, secteur Technology Services) jour -0.5 %, mois 17.71 %, prix 1183 GBX, capi 1386512995, PER 28.4, volume x1.81 la normale
+- Avon Technologies PLC (LSE:AVON, secteur Health Technology) jour 0.2 %, mois 17.61 %, prix 2505 GBX, capi 742574692, PER 32.3, volume x2.23 la normale
+- Nokia Oyj (LSIN:0HAF, secteur Electronic Technology) jour 1.54 %, mois 17.23 %, prix 7.731 EUR, capi 36068932569.78484, PER 56.6, volume x10.29 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -0.18 %, mois 1.07 %, prix 285.5 USD, capi 3522136889191, PER 14.9, volume x0.48 la normale
@@ -310,6 +310,25 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Introductions en bourse] Hotel Polo Towers shares check into D-Street at 10% discount to IPO price - The Economic Times
+- [Introductions en bourse] Hotel Polo Towers Shares List at a Discount of Over 10% on Stock Exchanges; IPO Generated Healthy Demand From QIBs and NIIs - Kotak Neo
+- [Introductions en bourse] APPL Containers shares debut at 6% premium on BSE - Moneycontrol.com
+- [Introductions en bourse] Carlsberg India Lists At Rs 510 On BSE, Rs 509 On NSE. Three Brokerages See Up To 18% Upside, But One Target Is Just 1% Away - NDTV Profit
+- [Introductions en bourse] Carlsberg India makes strong debut; lists at 20% premium at Rs 510 on BSE - The Financial Express
+- [Introductions en bourse] APPL Containers IPO listing today: Shares to make stock market debut after 8.5x subscription - The Economic Times
+- [Introductions en bourse] Ujin Pharma Shares At ₹163.25, 6.70% Above IPO Price - HDFC Sky
+- [Introductions en bourse] Carlsberg shares clock strong 20% listing premium; how should investors trade? - Moneycontrol.com
+- [Introductions en bourse] Ujin Pharma IPO listing today: All eyes on stock market debut after nearly 10x subscription - The Economic Times
+- [Introductions en bourse] Carlsberg India shares score 20% listing pop. Should investors chase the stock? - The Economic Times
+- [Introductions en bourse] Svatantra Microfin lists at 2.3% premium; m-cap at Rs 10,432 cr - The Financial Express
+- [Introductions en bourse] Hotel Polo Towers shares make weak market debut, list at 10.5% discount to IPO price - TradingView
+- [Introductions en bourse] News by CNBC TV18 on TradingView, 2026-12-24 — cnbctv:4af90bbc9094b:0 - TradingView
+- [Introductions en bourse] Hotel Polo Towers makes a weak debut, lists at a 10% discount to IPO price - Business Standard
+- [Petites valeurs en croissance] Cabaletta Bio (CABA) Stock Looks Discounted On Its 98% Three Year Slump - Simply Wall St
+- [Pays émergents] India can outperform China as AI shifts from chips to productivity gains, says Julius Baer's Mark Matthews - CNBC TV18
+- [Défense, énergie, matières premières] META_TITLE_SECTORS - Yahoo Finance
+- [Crypto] Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand - CNBC
+- [Crypto] Bitcoin holds near $47,600 as quantum-security push expands to banks - Yahoo Finance
 - [Petites valeurs en croissance] Catalyst Metals (ASX:CYL) Shares May Be Undervalued On Earnings Today - Simply Wall St
 - [Crypto] BTC price analysis: Focus on triangular pattern - CoinDesk
 - [Anthropic (FR)] Bitcoin face à la menace quantique : cette étude d'Anthropic fait bondir le cours mais cache un vrai piège pour votre portefeuille - Bourse Inside
@@ -441,22 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Intesa Sanpaolo (BIT:ISP) Stock May Still Have Room To Run - Simply Wall St
 - [Petites valeurs en croissance] Why Is Constellation Software (TSX:CSU) Expanding In Regulated Software Markets? - Simply Wall St
 - [Petites valeurs en croissance] United Overseas Bank (SGX:U11) Stock Could Be Undervalued At Today’s Price - Simply Wall St
-- [Pays émergents] Corporate India returns to double-digit revenue growth in FY26 after two years - The Economic Times
-- [Petites valeurs en croissance] Why Is Constellation Software (TSX:CSU) Expanding In Regulated Software Markets? - Simply Wall St
-- [Intelligence artificielle] SK Hynix says it will invest $10 billion in AI, semiconductors - Reuters
-- [Crypto] SOL price on Dec 23, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Crypto] XRP price at Dec 23, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 23, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Crypto] What Could 10,000 Cardano Be Worth in the Next Bull Market? - 24/7 Wall St.
-- [Marchés mondiaux] Wall St edges up as healthcare, tech offset megacap weakness; rate-hike bets intact - The Mighty 790 KFGO
-- [Marchés mondiaux] S&P 500 Today: What Investors Need to Know as Rate Hike Fears Grow - 24/7 Wall St.
-- [Bourse de Paris et Europe] Iberdrola lève jusqu'à 310 millions d'euros auprès de la BEI pour l'électrification européenne - Bourse Direct
-- [Crypto] Bitcoin, Ethereum, XRP, Dogecoin Lose Steam: BTC’s ‘Year-End Relief Rally’ Hinges on One Crucial Signal - Benzinga
-- [Chine et Asie] Hong Kong Stocks Open Lower as China Weighs Rare-Earth Export Curbs - marketscreener.com
-- [Crypto] Prediction: Can XRP Reach $2 in 2027 if Bitcoin Stays Below $50,000? - 24/7 Wall St.
-- [Crypto] What Could 10,000 Cardano Be Worth in the Next Bull Market? - 24/7 Wall St.
-- [Banques centrales et taux] L’or se replie, l’inflation américaine alimentant les anticipations de hausses des taux de la Fed - Zonebourse
-- [Intelligence artificielle] SK Hynix says it will invest $10 billion in AI, semiconductors - CNBC
-- [Introductions en bourse] Finnomena IPO: FINNO Slips 5.45% on SET Debut - shattered.io
-- [Introductions en bourse] Xenon Doubles Offer Price on Kosdaq Debut, Last IPO of 2026 - Seoul Economic Daily
-- [Introductions en bourse] India's Svatantra Microfin valued at $1.1 billion in subdued market debut - Reuters
