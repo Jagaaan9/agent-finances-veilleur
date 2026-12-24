@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -1.77 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45369.11 EUR, jour 3.08 %, mois -19.12 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45261.74 EUR, jour 2.83 %, mois -19.31 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Les modèles dévorent tout : le crépuscule du matériel, l’aube de l’intelligence - WEEX
+- [Marchés mondiaux] Wall Street continues Santa rally, even with some coal in the stocking - Courthouse News
+- [Marchés mondiaux] U.S. stock markets up in ‘Santa Claus rally’ on shortened week - Yahoo! Finance Canada
+- [Marchés mondiaux] Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters
+- [Intelligence artificielle] Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Motley Fool
+- [Intelligence artificielle] ‘Naughty or Nice’ in AI. Washington, Nvidia & OpenAI. ARD #235 - AI: Reset to Zero
 - [Intelligence artificielle] Trump to sign China AI chip crackdown bill despite retaliation threat - WTVB
 - [Crypto] Is 0.1 Bitcoin Enough? Here’s What a Tenth of BTC Could Be Worth in 2030 - Yahoo Finance
 - [Marchés mondiaux] Trade Truce Helps Extend Stock Rally - WSJ
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] CAC 40 : une sixième séance dans le vert avant Noël - Bourse Direct
 - [Bourse de Paris et Europe] La Bourse de Paris en hausse, pour une séance écourtée - Bourse Direct
 - [Intelligence artificielle] Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 - Yahoo Finance
-- [Petites valeurs en croissance] Comfort Systems USA (FIX) Leans On AI Backlog Growth, Is It Still A Bargain? - Simply Wall St
-- [Anthropic (FR)] Anthropic : bientôt 3.000 milliards de dollars ?... - Fortuneo
-- [Bourse de Paris et Europe] Bourse de Tokyo : le Nikkei termine en hausse de 0,7 % avant Noël - Le Revenu
-- [Petites valeurs en croissance] Shell Stock And UK North Sea Shares Facing A Rosebank Policy Test - Simply Wall St
-- [Pays émergents] Markets tank on selling in IT, FMCG stocks; Sensex slumps 786 pts - Rediff.com
-- [Crypto] XRP price at Dec 24, 2026 at 12pm EST Crypto Prediction Market - Robinhood
