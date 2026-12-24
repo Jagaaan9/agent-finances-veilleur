@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T23:00:38.718338+00:00",
+ "mis_a_jour": "2026-12-24T23:10:39.817514+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45799.68,
+   "prix": 45902.39,
    "devise": "EUR",
-   "jour_pct": 4.06,
-   "mois_pct": -18.35,
-   "volume": 168.19295381,
-   "volume_relatif": 0.79,
+   "jour_pct": 4.29,
+   "mois_pct": -18.17,
+   "volume": 169.41521941,
+   "volume_relatif": 0.8,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3626,6 +3626,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Crypto",
+   "titre": "SOL price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2ZkUXhqYlZwcGUxOTN4eGQxekxJaTBBeGh0eEpfTTllVHJWOGVnb0NDdm1vSkowTE13RzU1TVpHd1NfRnFnUnEyTk5sMkxkUmtLaHJTLThsVTJmbFhIOTBrU1lCcXdYcmI3UnR1anZ4X0VGb3FveUhKZGR4ay1EY1JqNWNESHN2ckVhUTBJVng2X3hWaFIwc3VOQ0dGVnpoODVMbnVHeGo1dXBDd3c?oc=5",
+   "date": "Thu, 24 Dec 2026 23:02:48 GMT",
+   "vu_le": "2026-12-24T23:10:39.817514+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - Yahoo Finance",
@@ -6418,13 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREdQU0JybnFaTThnSDNRclhFTlBtakY4OTllZkFiRUFFNTA4bE1rN3lDUFRZYmdST0V2TG5uNzVoVGJ1NEdjMkd2eWRjb19jNnp2d0ptLVVlWG42ekV6VjVuNmZkMTNJNHdfZ2diaE1aRTA5VHVGZWo3X2tOMHpzYV9CbGdmbnhPanJhUEdCOGZtTWFyNk9tamlwUVNIQmQyMTViMTlUWQ?oc=5",
    "date": "Thu, 24 Dec 2026 11:00:11 GMT",
    "vu_le": "2026-12-24T11:20:40.866621+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE relève ses taux directeurs : quelles conséquences pour les Français de l'étranger en 2027 ? - Lepetitjournal.com",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcFZkSW4zRkZwN0t4XzhydFQ3UG1yYVFZSGV2cWY0YzV0TV8wOEVtbG4zMnFMQkdNMHJlOXNFN29ncjdIM2I2WGNkM0h3RXZ5dENka0ZRd0MtWl9WcEtmV243RDV2bkdFRVhkVkVSWmxQYm1BSXNvaTBOSnREZjB1X3lGbm5paUk0Z2FMemtBV08xaVV4TzRQSUozeVNaUkY0c2NEUDM0YXIxeTA?oc=5",
-   "date": "Thu, 24 Dec 2026 11:02:53 GMT",
-   "vu_le": "2026-12-24T11:10:40.968838+00:00"
   }
  ],
  "erreurs": []

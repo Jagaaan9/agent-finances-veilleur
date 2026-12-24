@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45799.68 EUR, jour 4.06 %, mois -18.35 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45902.39 EUR, jour 4.29 %, mois -18.17 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Crypto] SOL price on Dec 24, 2026 at 7pm EST Crypto Prediction Market - Robinhood
 - [Intelligence artificielle] Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - Yahoo Finance
 - [Rachats et fusions] China’s Huayou eyes $322M Andrada takeover - The Northern Miner
 - [Crypto] Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - Nasdaq
@@ -457,4 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] AllianceBernstein: Undervalued On The Earnings It Already Has - Buy (NYSE:AB) - Seeking Alpha
 - [Petites valeurs en croissance] Analyst Upgrades Might Change The Case For Investing In Unity Stock (U) - Simply Wall St
 - [Petites valeurs en croissance] 3 Manufacturing Stocks to Watch as Near Shoring Shifts Supply Chains - Simply Wall St
-- [Petites valeurs en croissance] Should Expanded Credit Facility Require Action From OceanaGold (TSX:OGC) Investors? - Simply Wall St
