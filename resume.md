@@ -7,14 +7,14 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25028.9624 , jour 1.14 %, mois 3.13 %
 - CAC 40 Index (EURONEXT:PX1) : 8355.68 , jour 1.07 %, mois 4.9 %
 - STOXX 50 (TVC:SX5E) : 6241.51 EUR, jour 1.11 %, mois 4.64 %
-- Japan 225 Index (TVC:NI225) : 60196.41 JPY, jour -1.34 %, mois 2.81 %
+- Japan 225 Index (TVC:NI225) : 60716.06 JPY, jour 0.86 %, mois 6.5 %
 - Hang Seng Index (TVC:HSI) : 22593.5 HKD, jour 1.63 %, mois 1.92 %
 - SSE Composite Index (SSE:000001) : 3578.6268 , jour -0.68 %, mois 2.14 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
-- Gold (TVC:GOLD) : 3619.84 USD, jour -0.15 %, mois -0.4 %
+- Gold (TVC:GOLD) : 3616.73 USD, jour -0.23 %, mois -0.49 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.25 USD, jour -5.93 %, mois -4.28 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06732 USD, jour -0.03 %, mois -2.1 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44045.7 EUR, jour -1.76 %, mois -21.08 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06733 USD, jour -0.03 %, mois -2.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44014.44 EUR, jour -1.83 %, mois -21.53 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.018 , jour -0.04 %, mois 1.41 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -292,7 +292,7 @@ POSITIONS ET INDICES :
 - Meta Platforms Inc Depositary Shs Repr 1/20th Cum Conv Red Perp Pfd Shs A (NASDAQ:METAM, secteur Technology Services) jour -0.31 %, mois 18.5 %, prix 57.27 USD, capi 1871270644980, PER 2.0, volume x0.52 la normale
 - Micron Technology, Inc. (NASDAQ:MU, secteur Electronic Technology) jour -0.37 %, mois 11.63 %, prix 771.03 USD, capi 875030956627, PER 7.0, volume x0.52 la normale
 - JPMorgan Chase & Co. (NYSE:JPM, secteur Finance) jour 0.48 %, mois -3.2 %, prix 308.99 USD, capi 816599957886, PER 13.0, volume x0.67 la normale
-- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 1.72 %, mois 0.3 %, prix 127.49 USD, capi 620134110298.828, PER 7.1, volume x0.5 la normale
+- SK hynix Inc. Sponsored ADR (NASDAQ:SKHY, secteur Electronic Technology) jour 1.72 %, mois 0.3 %, prix 127.49 USD, capi 620134110298.828, PER 7.1, volume x0.51 la normale
 - Tencent Holdings Ltd Unsponsored ADR (OTC:TCEHY, secteur Technology Services) jour 3.32 %, mois 2.28 %, prix 45.77 USD, capi 396113468725.32825, PER 12.3, volume x0.96 la normale
 - Oracle Corporation Depositary Shs Repr 1/2,000th Int 6.50% Mand Con Pfd Shs Ser -D- (NYSE:ORCL/PD, secteur Technology Services) jour -0.39 %, mois 0.7 %, prix 38.7 USD, capi 370643107692, PER 6.6, volume x0.17 la normale
 - China Construction Bank Corporation Unsponsored ADR Class H (OTC:CICHY, secteur Finance) jour 0.88 %, mois 1.31 %, prix 26.34 USD, capi 350685394993.3303, PER 6.6, volume x1.68 la normale
@@ -310,6 +310,10 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] The Morning Catch-Up: ASX eyes 9,000 as Wall Street rally delivers Christmas cheer - Proactive financial news
+- [Chine et Asie] Hong Kong IPO fundraising hits 16-year high, as headwinds loom in 2027 - Bamboo Works
+- [Petites valeurs en croissance] SCHD Gains 21 Percent as Value Stocks Outpace Growth in 2026 - cwibc.co.id
+- [Petites valeurs en croissance] Small-Cap Segment Leads Market Gains with 0.96% Rise; JBM Auto Surges 20% - MarketsMojo
 - [Marchés mondiaux] The Morning Catch-Up: ASX eyes 9,000 as Wall Street rally delivers Christmas cheer - Yahoo Finance Australia
 - [Petites valeurs en croissance] 10 Best Growth Stocks for 2026 and How to Invest - The Motley Fool
 - [Résultats d'entreprises] American Express Cost Last December's Buyers Nearly $200 on Every $1,000, While 2016 Buyers Have More Than Quadrupled Their Money - 24/7 Wall St.
@@ -456,7 +460,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic] Does Anthropic’s debut signal revised expectations for AI? - Asia Asset Management
 - [Marchés mondiaux] Wall Street edges up as healthcare, tech offset megacap weakness; rate-hike bets intact - The Detroit News
 - [Anthropic] 2 New Tailwinds Could Help Anthropic Stock After Its Nasdaq-100 Sell-Off - Yahoo Finance
-- [Marchés mondiaux] Does Wayfair (W) Have the Potential to Rally 38% as Wall Street Analysts Expect? - Zacks Investment Research
-- [Banques centrales et taux] January Fed hike odds inch up after hot inflation data - TradingView
-- [Intelligence artificielle] Why Jensen Huang Lets Developers Run Nvidia’s New A.I. Model on Older Chips - Observer
-- [Intelligence artificielle] China's pursuit of $500 million in Nvidia chips hid in plain sight, corporate filings reveal - CBS News
