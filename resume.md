@@ -6,16 +6,16 @@ POSITIONS ET INDICES :
 - S&P 500 (SP:SPX) : 7378.44 , jour 0.82 %, mois 2.09 %
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25028.9624 , jour 1.14 %, mois 3.13 %
 - CAC 40 Index (EURONEXT:PX1) : 8355.68 , jour 1.07 %, mois 4.9 %
-- STOXX 50 (TVC:SX5E) : 6245.59 EUR, jour 0.07 %, mois 2.78 %
+- STOXX 50 (TVC:SX5E) : 6255.12 EUR, jour 0.22 %, mois 2.94 %
 - Japan 225 Index (TVC:NI225) : 60615.17 JPY, jour 0.7 %, mois 6.32 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 15.68 USD, jour -9.57 %, mois -50.03 %
-- Gold (TVC:GOLD) : 3656.98 USD, jour 0.88 %, mois 0.62 %
-- BRENT CRUDE OIL (TVC:UKOIL) : 87.79 USD, jour -0.52 %, mois 1.05 %
-- Euro vs. US Dollar (FX:EURUSD) : 1.06884 USD, jour 0.12 %, mois -1.97 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44719.46 EUR, jour 1.6 %, mois -20.28 %
-- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.011 , jour -0.14 %, mois 1.36 %
+- Gold (TVC:GOLD) : 3653.17 USD, jour 0.77 %, mois 0.51 %
+- BRENT CRUDE OIL (TVC:UKOIL) : 87.83 USD, jour -0.48 %, mois 1.09 %
+- Euro vs. US Dollar (FX:EURUSD) : 1.06854 USD, jour 0.09 %, mois -1.99 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 44781.67 EUR, jour 1.74 %, mois -20.17 %
+- United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.013 , jour -0.1 %, mois 1.4 %
 
 ÉCRAN États-Unis : plus fortes hausses :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 585401631.4562701, PER 0.1, volume x6.29 la normale
@@ -227,39 +227,39 @@ POSITIONS ET INDICES :
 
 ÉCRAN Inde : plus fortes hausses :
 - Om Metallogic Ltd. (BSE:OML, secteur Industrial Services) jour 20.0 %, mois 17.73 %, prix 27.36 INR, capi 363237293, PER 3.7, volume x3.58 la normale
-- Supreme Holdings & Hospitality (India) Limited (NSE:SUPREME, secteur Finance) jour 19.98 %, mois 9.7 %, prix 32.91 INR, capi 1043464966, PER 118.6, volume x60.47 la normale
-- Jubilant Ingrevia Ltd. (BSE:JUBLINGREA, secteur Process Industries) jour 15.0 %, mois 14.94 %, prix 659.85 INR, capi 89030196930, PER 29.9, volume x4.62 la normale
-- KIOCL Ltd (BSE:KIOCL, secteur Non-Energy Minerals) jour 14.56 %, mois 7.11 %, prix 345 INR, capi 183267336374, PER 343.4, volume x154.92 la normale
-- Jubilant Ingrevia Ltd. (NSE:JUBLINGREA, secteur Process Industries) jour 14.55 %, mois 16.58 %, prix 660.45 INR, capi 89030196930, PER 29.9, volume x86.2 la normale
-- KIOCL Ltd (NSE:KIOCL, secteur Non-Energy Minerals) jour 14.35 %, mois 6.65 %, prix 345 INR, capi 183267336374, PER 343.4, volume x348.21 la normale
-- Bajaj Steel Industries Limited (NSE:BAJAJST, secteur Process Industries) jour 13.68 %, mois -5.68 %, prix 283.35 INR, capi 5208319682, PER 37.6, volume x11.87 la normale
-- Oravel Stays Limited (NSE:PRISMOYO, secteur Technology Services) jour 13.34 %, mois 26.52 %, prix 17.08 INR, capi 266654858690.00003, PER None, volume xNone la normale
-- Oravel Stays Limited (BSE:PRISMOYO, secteur Technology Services) jour 13.32 %, mois 26.67 %, prix 17.1 INR, capi 266654858690.00003, PER None, volume xNone la normale
-- Indian Toners & Developers Ltd. (NSE:INDTONER, secteur Electronic Technology) jour 12.14 %, mois 10.24 %, prix 48.12 INR, capi 2206164661, PER 9.7, volume x19.76 la normale
+- Supreme Holdings & Hospitality (India) Limited (NSE:SUPREME, secteur Finance) jour 19.98 %, mois 9.7 %, prix 32.91 INR, capi 1043464966, PER 118.6, volume x60.65 la normale
+- Jubilant Ingrevia Ltd. (BSE:JUBLINGREA, secteur Process Industries) jour 15.72 %, mois 15.84 %, prix 664 INR, capi 89030196930, PER 30.0, volume x4.63 la normale
+- Jubilant Ingrevia Ltd. (NSE:JUBLINGREA, secteur Process Industries) jour 15.1 %, mois 17.14 %, prix 663.6 INR, capi 89030196930, PER 30.0, volume x86.85 la normale
+- Bajaj Steel Industries Limited (NSE:BAJAJST, secteur Process Industries) jour 13.7 %, mois -5.66 %, prix 283.4 INR, capi 5208319682, PER 37.6, volume x11.89 la normale
+- Oravel Stays Limited (NSE:PRISMOYO, secteur Technology Services) jour 13.27 %, mois 26.44 %, prix 17.07 INR, capi 266654858690.00003, PER None, volume xNone la normale
+- KIOCL Ltd (BSE:KIOCL, secteur Non-Energy Minerals) jour 13.25 %, mois 5.88 %, prix 341.05 INR, capi 183267336374, PER 339.5, volume x155.82 la normale
+- Oravel Stays Limited (BSE:PRISMOYO, secteur Technology Services) jour 13.19 %, mois 26.52 %, prix 17.08 INR, capi 266654858690.00003, PER None, volume xNone la normale
+- KIOCL Ltd (NSE:KIOCL, secteur Non-Energy Minerals) jour 12.98 %, mois 5.36 %, prix 340.85 INR, capi 183267336374, PER 339.3, volume x352.51 la normale
+- Indian Toners & Developers Ltd. (NSE:INDTONER, secteur Electronic Technology) jour 12.21 %, mois 10.31 %, prix 48.15 INR, capi 2206164661, PER 9.7, volume x20.2 la normale
 
 ÉCRAN Inde : plus fortes baisses :
 - Kaiser Corporation Limited (BSE:KACL, secteur Commercial Services) jour -19.86 %, mois -3.28 %, prix 4.72 INR, capi 258895428.99999997, PER None, volume x3.24 la normale
-- Shalimar Paints Ltd (BSE:SHALPAINTS, secteur Process Industries) jour -19.48 %, mois -1.57 %, prix 104.35 INR, capi 17004885618, PER None, volume x1.72 la normale
-- Shalimar Paints Ltd (NSE:SHALPAINTS, secteur Process Industries) jour -19.45 %, mois -2.43 %, prix 104.4 INR, capi 17004885618, PER None, volume x1.67 la normale
+- Shalimar Paints Ltd (NSE:SHALPAINTS, secteur Process Industries) jour -19.52 %, mois -2.51 %, prix 104.31 INR, capi 17004885618, PER None, volume x1.77 la normale
+- Shalimar Paints Ltd (BSE:SHALPAINTS, secteur Process Industries) jour -19.37 %, mois -1.42 %, prix 104.5 INR, capi 17004885618, PER None, volume x1.72 la normale
 - Ascensive Educare Limited (BSE:ASCENSIVE, secteur Commercial Services) jour -15.25 %, mois -18.48 %, prix 15 INR, capi 871172077, PER 20.2, volume x0.76 la normale
-- Bosch Limited (NSE:BOSCHLTD, secteur Producer Manufacturing) jour -10.86 %, mois -94.13 %, prix 2915 INR, capi 82294118753, PER 64.9, volume x6.75 la normale
-- Bosch Limited (BSE:BOSCHLTD, secteur Producer Manufacturing) jour -10.6 %, mois -94.07 %, prix 2919 INR, capi 82294118753, PER 65.0, volume x6.26 la normale
-- Agi Infra Ltd. (BSE:AGIIL, secteur Finance) jour -10.0 %, mois -27.34 %, prix 220.05 INR, capi 41370526217, PER 24.6, volume x1.12 la normale
+- Bosch Limited (NSE:BOSCHLTD, secteur Producer Manufacturing) jour -10.4 %, mois -94.1 %, prix 2930 INR, capi 82294118753, PER 65.2, volume x6.81 la normale
+- Bosch Limited (BSE:BOSCHLTD, secteur Producer Manufacturing) jour -10.33 %, mois -94.06 %, prix 2927.65 INR, capi 82294118753, PER 65.2, volume x6.31 la normale
+- Agi Infra Ltd. (BSE:AGIIL, secteur Finance) jour -10.0 %, mois -27.34 %, prix 220.05 INR, capi 41370526217, PER 24.6, volume x1.15 la normale
 - Ratnaveer Precision Engineering Limited (BSE:RATNAVEER, secteur Non-Energy Minerals) jour -10.0 %, mois -23.71 %, prix 297.55 INR, capi 34682565565, PER 26.4, volume x1.62 la normale
 - Hubtown Limited (NSE:HUBTOWN, secteur Finance) jour -10.0 %, mois -6.74 %, prix 159.47 INR, capi 37446827301, PER 26.9, volume x0.06 la normale
 - Agi Infra Ltd. (NSE:AGIIL, secteur Finance) jour -9.99 %, mois -28.13 %, prix 220.65 INR, capi 41370526217, PER 24.7, volume x0.04 la normale
 
 ÉCRAN Inde : volumes anormaux :
-- KIOCL Ltd (NSE:KIOCL, secteur Non-Energy Minerals) jour 14.35 %, mois 6.65 %, prix 345 INR, capi 183267336374, PER 343.4, volume x348.21 la normale
-- Mukand Limited (NSE:MUKANDLTD, secteur Non-Energy Minerals) jour 6.3 %, mois 2.65 %, prix 137.75 INR, capi 18553228983, PER 3.2, volume x165.61 la normale
-- KIOCL Ltd (BSE:KIOCL, secteur Non-Energy Minerals) jour 14.56 %, mois 7.11 %, prix 345 INR, capi 183267336374, PER 343.4, volume x154.92 la normale
-- Jubilant Ingrevia Ltd. (NSE:JUBLINGREA, secteur Process Industries) jour 14.55 %, mois 16.58 %, prix 660.45 INR, capi 89030196930, PER 29.9, volume x86.18 la normale
-- Symbiotec Pharmalab Limited (BSE:SYMBIOTEC, secteur Health Technology) jour 7.2 %, mois 12.2 %, prix 1812 INR, capi 109367117112, PER None, volume x84.76 la normale
-- TVS Supply Chain Solutions Ltd. (NSE:TVSSCS, secteur Transportation) jour -6.23 %, mois -19.87 %, prix 107.53 INR, capi 49281608292, PER 56.1, volume x72.49 la normale
-- Spandana Sphoorty Financial Limited (BSE:SPANDANA, secteur Finance) jour 0.26 %, mois -13.63 %, prix 153.7 INR, capi 13443057982, PER None, volume x70.57 la normale
-- Indian Toners & Developers Ltd. (BSE:INDTONER, secteur Electronic Technology) jour 12.08 %, mois 11.01 %, prix 48.51 INR, capi 2206164661, PER 9.8, volume x69.53 la normale
-- Supreme Holdings & Hospitality (India) Limited (NSE:SUPREME, secteur Finance) jour 19.98 %, mois 9.7 %, prix 32.91 INR, capi 1043464966, PER 118.6, volume x60.47 la normale
-- Gujarat Mineral Development Corporation Limited (NSE:GMDCLTD, secteur Distribution Services) jour 9.26 %, mois 2.51 %, prix 469.6 INR, capi 135945000000, PER 22.6, volume x56.02 la normale
+- KIOCL Ltd (NSE:KIOCL, secteur Non-Energy Minerals) jour 13.18 %, mois 5.55 %, prix 341.45 INR, capi 183267336374, PER 339.9, volume x352.9 la normale
+- Mukand Limited (NSE:MUKANDLTD, secteur Non-Energy Minerals) jour 5.91 %, mois 2.27 %, prix 137.24 INR, capi 18553228983, PER 3.2, volume x166.88 la normale
+- KIOCL Ltd (BSE:KIOCL, secteur Non-Energy Minerals) jour 13.25 %, mois 5.88 %, prix 341.05 INR, capi 183267336374, PER 339.5, volume x155.82 la normale
+- Jubilant Ingrevia Ltd. (NSE:JUBLINGREA, secteur Process Industries) jour 15.1 %, mois 17.14 %, prix 663.6 INR, capi 89030196930, PER 30.0, volume x86.88 la normale
+- Symbiotec Pharmalab Limited (BSE:SYMBIOTEC, secteur Health Technology) jour 6.94 %, mois 11.93 %, prix 1807.6 INR, capi 109367117112, PER None, volume x84.88 la normale
+- TVS Supply Chain Solutions Ltd. (NSE:TVSSCS, secteur Transportation) jour -5.24 %, mois -19.03 %, prix 108.66 INR, capi 49281608292, PER 56.7, volume x73.23 la normale
+- Spandana Sphoorty Financial Limited (BSE:SPANDANA, secteur Finance) jour 0.59 %, mois -13.35 %, prix 154.2 INR, capi 13443057982, PER None, volume x70.59 la normale
+- Indian Toners & Developers Ltd. (BSE:INDTONER, secteur Electronic Technology) jour 11.97 %, mois 10.89 %, prix 48.46 INR, capi 2206164661, PER 9.8, volume x69.58 la normale
+- Supreme Holdings & Hospitality (India) Limited (NSE:SUPREME, secteur Finance) jour 19.98 %, mois 9.7 %, prix 32.91 INR, capi 1043464966, PER 118.6, volume x60.65 la normale
+- Gujarat Mineral Development Corporation Limited (NSE:GMDCLTD, secteur Distribution Services) jour 9.07 %, mois 2.34 %, prix 468.8 INR, capi 135945000000, PER 22.5, volume x57.0 la normale
 
 ÉCRAN États-Unis : meilleures performances sur 1 mois :
 - Country Garden Holdings Co. Ltd. (OTC:CTRYQ, secteur Finance) jour 3900 %, mois 3900 %, prix 0.008 USD, capi 585401631.4562701, PER 0.1, volume x6.29 la normale
@@ -274,16 +274,16 @@ POSITIONS ET INDICES :
 - Veraxa Biotech AG (NASDAQ:VRXA, secteur Health Technology) jour 8.42 %, mois 96.19 %, prix 2.06 USD, capi 280692329, PER 9.6, volume x0.9 la normale
 
 ÉCRAN Royaume-Uni : meilleures performances sur 1 mois :
-- Imperial Brands PLC (LSE:IMB, secteur Consumer Non-Durables) jour 4.73 %, mois 36.44 %, prix 3830 GBX, capi 25554529749, PER 15.9, volume x0.04 la normale
+- Imperial Brands PLC (LSE:IMB, secteur Consumer Non-Durables) jour 5.03 %, mois 36.84 %, prix 3841 GBX, capi 25554529749, PER 15.9, volume x0.14 la normale
 - Fincantieri S.p.A. (LSIN:0QWN, secteur Producer Manufacturing) jour 1.63 %, mois 32.24 %, prix 14.335 EUR, capi 4460144661.591792, PER 26.7, volume x0.74 la normale
 - Saab AB Class B (LSIN:0GWL, secteur Electronic Technology) jour 2.31 %, mois 27.24 %, prix 756.5 SEK, capi 29706571067.382687, PER 54.4, volume x1.85 la normale
 - Saipem S.p.A. (LSIN:0RPI, secteur Industrial Services) jour 0.34 %, mois 25.17 %, prix 5.386 EUR, capi 8824133540.507952, PER 41.1, volume x1.19 la normale
-- Serica Energy PLC TEMP (LSE:SERN, secteur Energy Minerals) jour 3.83 %, mois 21.93 %, prix 85.35 GBX, capi 1254381140, PER None, volume xNone la normale
-- AJ Bell Plc (LSE:AJB, secteur Finance) jour 1.14 %, mois 19.27 %, prix 622 GBX, capi 2407985166, PER 18.8, volume x0.34 la normale
+- Greatland Resources Limited (LSE:GGP, secteur Non-Energy Minerals) jour 2.9 %, mois 25.06 %, prix 578.8 GBX, capi 3767463921, PER 9.0, volume x0.09 la normale
+- Vodafone Group Public Limited Company (LSE:VOD, secteur Communications) jour 0.24 %, mois 23.24 %, prix 127 GBX, capi 29160292549, PER None, volume x0.0 la normale
+- NCC Group plc (LSE:NCC, secteur Technology Services) jour 0.23 %, mois 20 %, prix 174 GBX, capi 260452351.00000003, PER 2.8, volume x0.05 la normale
 - Daimler Truck Holding AG (LSE:0AB9, secteur Consumer Durables) jour 1.54 %, mois 18.12 %, prix 48.26362 EUR, capi 30368323825.219078, PER 13.1, volume x0.47 la normale
-- Kainos Group PLC (LSE:KNOS, secteur Technology Services) jour -0.5 %, mois 17.71 %, prix 1183 GBX, capi 1386512995, PER 28.4, volume x1.81 la normale
-- Avon Technologies PLC (LSE:AVON, secteur Health Technology) jour 0.2 %, mois 17.61 %, prix 2505 GBX, capi 742574692, PER 32.3, volume x2.23 la normale
 - Nokia Oyj (LSIN:0HAF, secteur Electronic Technology) jour 1.54 %, mois 17.23 %, prix 7.731 EUR, capi 36068932569.78484, PER 56.6, volume x10.29 la normale
+- flatexDEGIRO SE (LSIN:0W89, secteur Finance) jour 1.26 %, mois 17.02 %, prix 25.64 EUR, capi 2335000721.13768, PER 14.1, volume x1.14 la normale
 
 ÉCRAN États-Unis : grosses sociétés à PER bas :
 - Alphabet Inc. Class C (NASDAQ:GOOG, secteur Technology Services) jour -0.18 %, mois 1.07 %, prix 285.5 USD, capi 3522136889191, PER 14.9, volume x0.48 la normale
@@ -310,6 +310,13 @@ POSITIONS ET INDICES :
 - OPmobility (EURONEXT:OPM, secteur Producer Manufacturing) jour 3.19 %, mois 18.93 %, prix 10.68 EUR, capi 1473304140, PER 7.8, volume x0.55 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Rebounds After Start-of-Week Slump - Moomoo
+- [Banques centrales et taux] Et s’il ne fallait surtout pas remonter les taux de la Fed en 2027 ? - Boursorama
+- [Rachats et fusions] Key facts: Imperial board may back offer; fifth bid adds dividends; Logista sale planned - TradingView
+- [Pays émergents] Largecaps, banking and IT favour valuations in 2027, investors should be selective in smallcaps and health - The Economic Times
+- [Crypto] Coinbase Just Erased $720 Billion From Its Stablecoin Forecast. Can Bitcoin Cope? - BeInCrypto
+- [Crypto] Smarter Web Company dips into the bitcoin market - Proactive financial news
+- [Crypto] HYPE price on Dec 24, 2026 at 12am EST Crypto Prediction Market - Robinhood
 - [Introductions en bourse] Hotel Polo Towers shares check into D-Street at 10% discount to IPO price - The Economic Times
 - [Introductions en bourse] Hotel Polo Towers Shares List at a Discount of Over 10% on Stock Exchanges; IPO Generated Healthy Demand From QIBs and NIIs - Kotak Neo
 - [Introductions en bourse] APPL Containers shares debut at 6% premium on BSE - Moneycontrol.com
@@ -453,10 +460,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Asian stocks track Wall Street higher as tech enjoys bounce - Yahoo Finance Singapore
 - [Chine et Asie] Asian stocks track Wall Street higher as tech enjoys bounce - Yahoo Finance UK
 - [Pays émergents] Indian shares may open lower as US inflation data reinforces Fed rate hike bets - Reuters
-- [Crypto] How Rare Could Owning One Whole Bitcoin Eventually Become? - 24/7 Wall St.
-- [Marchés mondiaux] US Stocks Rally: Wall Street Rallies On China Deal, Nvidia Rebound. Will India Benefit? - NDTV
-- [Chine et Asie] KWEB's Prospectus Says Investors in China's VIE Structures Have "No Ownership" of the Companies Behind Them - 24/7 Wall St.
-- [Chine et Asie] Wall Street ends higher on Nvidia gains but inflation data fuels caution - China Labour Bulletin
-- [Petites valeurs en croissance] Intesa Sanpaolo (BIT:ISP) Stock May Still Have Room To Run - Simply Wall St
-- [Petites valeurs en croissance] Why Is Constellation Software (TSX:CSU) Expanding In Regulated Software Markets? - Simply Wall St
-- [Petites valeurs en croissance] United Overseas Bank (SGX:U11) Stock Could Be Undervalued At Today’s Price - Simply Wall St
+
+Sources indisponibles ce passage : 3 (exemple : actu Marchés mondiaux: HTTP Error 429: Too Many Requests)
