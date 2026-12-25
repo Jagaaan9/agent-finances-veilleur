@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T21:30:39.860397+00:00",
+ "mis_a_jour": "2026-12-25T21:40:39.988859+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46469.04,
+   "prix": 46688.53,
    "devise": "EUR",
-   "jour_pct": 0.98,
-   "mois_pct": -14.7,
-   "volume": 114.54470366,
+   "jour_pct": 1.45,
+   "mois_pct": -14.3,
+   "volume": 114.81639772,
    "volume_relatif": 0.55,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Action Anthropic : record à 157 $, +89 % depuis l'IPO - EduBourse",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hSkxvR3loSWdHUWxhOGQyNUx1VHhRWDhWRXBhb3lwZmh0clVsbHRSRlRLTXZTanExdVMxVnoyaExOTDhtQWZBZDN1MGhsSjhkYlhVclVJOWpMVl9zZEU0T2VRMUtnN1U?oc=5",
+   "date": "Fri, 25 Dec 2026 13:09:58 GMT",
+   "vu_le": "2026-12-25T21:40:39.988859+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "BYD teases a city-driving update for its cheap God's Eye C cars - Startup Fortune",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlBsVWp2ek5CZlZNaEZ5V2ZHTG1MWHM5anFCbHhzc2hBWnpsSm42elpwTVVaTWZOS1RRTUZPYzRmM1NzTXFySEE2N1NtUFpDYzMyc0lOYW1Nc1J2aUtwOVJXLTFGOU9DWHpLTE5SX1RzYzcwRUc4azVuUXZqZG96UE1uakVsVkVTMUNITktncWtmMVdP?oc=5",
+   "date": "Fri, 25 Dec 2026 21:32:50 GMT",
+   "vu_le": "2026-12-25T21:40:39.988859+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQem5QRWJKekdPbGpiVV9ZM0VtNzAxN3RXdWpBeC0wSlNFX1l2ZkE0VmRXRnpxVzNLVTVHX1JfYnNFYnZfREdpRjd6WXNWS3RvdENIMXhtN2ZPeDFoNm40SnRleVB3eFBzei0xTUdGZmJiLXpCLU5WUEZULUx1U0dwUko5R3hGLW5CZ2c2c1V3MHgwdno3anA4RGlIUFdiTU84WEQ4NXdLV2FtVk9SYmdzbnpUaE5uS3dIWUk4YTdBdE1aNGY3M0JNUFdIQmF1VWtNMUJESVBKbXQ4WUlBTFowbkdIdnNVeGxkZmtkNkJkbXJlMXh5UEk2MXVjTG9UazNZTlpFZXllUE9CUC04RVpz?oc=5",
+   "date": "Fri, 25 Dec 2026 20:33:37 GMT",
+   "vu_le": "2026-12-25T21:40:39.988859+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Judge appears skeptical of Pentagon arguments in legal fight over Anthropic 'supply chain risk' designation - ABC News - Breaking News, Latest News and Videos",
@@ -6404,31 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOaDJNc0NfbHZNbGFUNy1mUEJ2ejY4X0Z4UUJ6R0RSWFdTa1JOZVNiQjY4d3NXY0dhRzBQQXhwWW84VnozSENFZGtNSmR0MElaY3BLMUd4aHRMMWVmX0N2a2IzaEpQUm90ZGZXTkU0QWUyUjUyLW44Y1F6MmVnN21HRnZIenV2X29PQXFYbnNlUzJDY2ZMR3VSaGdZanFfRERGNXlJbUZaNHpoeTlnR1o4NmhrRC1URldMQmRvdTlHMWhUTFh0M2ZLZENUXzBISm5LLURWOC10SzJuZnkwNWhlMEVTcUpPVmplTkhPSEJxV0RJQ2pFN2F2MTVKdUh4Qm1rOTBlSWlIcGVpMnZ0TDViRmlUWnZEaVdNbEZkdHNFc3pwQQ?oc=5",
    "date": "Thu, 24 Dec 2026 10:41:00 GMT",
    "vu_le": "2026-12-25T10:30:41.101596+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "L’or se dirige vers une troisième baisse hebdomadaire consécutive, pénalisé par les anticipations de hausse des taux de la Fed - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTDFPbElZYXdKN2dyV25EMXU4NjBLUW9UUE4zU09IRmpFbGppY1lzVXk4Z2diMlF3VHBRSG9FMmtIOUY3ejdLQlNzTUJFcWI5VUJRWnJGNDN6cjZEM25tNGllN2dMVzhKZER4WTAtS2xYcWxya1RXNlFRU1hYclJVeW5FelVPckY0WVBfbFFCOXlRRHlYcjlkQ2tPSzlUSlhtRnJLX3FFbEU2bXFnQ0NPS2VPMmpkYnk2S2tob1UwTXVKdlBuTHA1WU1XdERtRHFCb3paMzZVZjFSY2pvWGkxdTQ5UUc3OFYycDgwdXF6WDE?oc=5",
-   "date": "Thu, 24 Dec 2026 13:48:12 GMT",
-   "vu_le": "2026-12-25T10:30:41.101596+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Realty Income (O) Stock Still Looks Undervalued Despite Its 21% Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc2RHeFB2LTFsZmdMbjhSdHFqV093Nnk3NXg4dDlldlZsSERwdUpqaEZxVkxJbUVPdFJIUkplX0ZMZTBJVTdkX3huLTJBSmF3Y0s0a0dtSFMwUnh6Q3dVM3VBNWwzLTFnbVJSUDBVbWJyRnBkb2RQLU94c2EtTDhKcG5mcTNIOHN1SjNkOG1CR2gyUlhrNnFOUk00eE1HeUVyeEtlWlNSQzNBaWx5Mk04cUd0VVp4bTd5VEFJdnVaRXhmLTY5X3pWSW530gHPAUFVX3lxTE5ad1lEbks3Ml9pcm10TWpyY0JSUUdGOGNHaXNoMy1fUHNTLXFyRDREdkc4Y3h6U0ltc3dWZ280MlJYc3JXOVhZbWpfUGQ3R1lFZGN4ME9TRDR6YWxWd0V4cE1FbmdvWGhDb2Zna2JEaDZmRTdaLWV4UEhheGtKUjBBUHNCZTJSOGhtT3NvYXd6NU9GQWtxZkRhRXlyRFU2UzQzZGJqZTFCcEdBYUJCUngybWV5LThnMXhpRUt1Y01pYy1KaEF2UnZ6dEdzaE96TQ?oc=5",
-   "date": "Fri, 25 Dec 2026 10:09:45 GMT",
-   "vu_le": "2026-12-25T10:30:41.101596+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Magellan Aerospace Corporation (MAL.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sTTZ3QnlHaFJHQzlLdUR4N0dxZWpFMV8xMUMxaHo4M0VTdnpVQWk2VFcwUUJBV0kybTlmZjhfa3dQUi1pMUtKMXFmbF9SNHc3eEJITQ?oc=5",
-   "date": "Fri, 25 Dec 2026 01:51:04 GMT",
-   "vu_le": "2026-12-25T10:30:41.101596+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
-  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

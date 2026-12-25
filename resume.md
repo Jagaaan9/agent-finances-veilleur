@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46469.04 EUR, jour 0.98 %, mois -14.7 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46688.53 EUR, jour 1.45 %, mois -14.3 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Action Anthropic : record à 157 $, +89 % depuis l'IPO - EduBourse
+- [Chine et Asie] BYD teases a city-driving update for its cheap God's Eye C cars - Startup Fortune
+- [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail
 - [Anthropic] Judge appears skeptical of Pentagon arguments in legal fight over Anthropic 'supply chain risk' designation - ABC News - Breaking News, Latest News and Videos
 - [Intelligence artificielle] The 3 Best Stocks to Buy Before the New Year - The Globe and Mail
 - [Chine et Asie] Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post
@@ -455,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] Trump : une loi américaine menace les appellations européennes protégées - Le Revenu
 - [Bourse de Paris et Europe] Tickets restaurant : supermarchés, nouveaux plafonds et changements en 2027 - Le Revenu
 - [Bourse de Paris et Europe] Cyberattaque : 2,7 millions de contraventions potentiellement piratées - Le Revenu
-- [Banques centrales et taux] Meilleure année depuis 2022 en vue pour le dollar, porté par la Fed et l'IA - Tustex
-- [Chine et Asie] International Business Digital Technology Limited Market Cap – HKEX:1782 - TradingView
-- [Rachats et fusions] Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace - Quantisnow
-
-Sources indisponibles ce passage : 2 (exemple : actu Anthropic (FR): HTTP Error 429: Too Many Requests)
