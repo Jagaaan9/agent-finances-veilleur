@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T08:30:39.904714+00:00",
+ "mis_a_jour": "2026-12-25T08:40:38.438784+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46575.26,
+   "prix": 46529.69,
    "devise": "EUR",
-   "jour_pct": 1.21,
-   "mois_pct": -14.51,
-   "volume": 34.31583435,
-   "volume_relatif": 0.16,
+   "jour_pct": 1.11,
+   "mois_pct": -14.59,
+   "volume": 35.78545362,
+   "volume_relatif": 0.17,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nvidia Stock Forecast: What Happens if Nvidia Permanently Loses China? - CryptoRank",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdktoYWtRQnFLQ0xqWF9CTGNIaTAxOF9iSU51UkNXakhwRUM1Z3pYanloSnhNS3c5MktLNGVvLVI0MFl5ZkIwOVZvNHNCUnBrV1h1dkxFeTVQWnhXaS1aTnRPWjF4QTFDZG1kc0FLdVBveFhUWXJBUC1qYWhiQzEzY1JnWndrb3lyWTZSVmZUOUVwV3ZiVlRjZ3hiR0xUSy0zMU0wanhWUi1hZw?oc=5",
+   "date": "Thu, 24 Dec 2026 20:55:03 GMT",
+   "vu_le": "2026-12-25T08:40:38.438784+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom. - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbjF5WXNTQ3JabGpIalVLaHpDVWtLWGh1VWVtT1UyMWpwQUZTVTR6Q1ZONnVja2xQaGFqSHNqNGQ4YUtTX1Q4dEFCNGFKbnZyekhnTHM1RWtSaGxvX3M3dWxONUN5Q0pIRi1jTVZBQ0I3aGdvR2psb09NVWh5Z1FjM0hhY19MdGROT2k3NGRnWWlzTWZuYlNZMkV5Um9ReFVocU1OZy1vRnVSZFRKdnJBTC1EODNrcnQ1ZEo4NG9fbmpmeFRUUU52SnFkWW1QdGEySnJnMHd6aw?oc=5",
+   "date": "Fri, 25 Dec 2026 06:11:02 GMT",
+   "vu_le": "2026-12-25T08:40:38.438784+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Mitshi India Completes Promoter Reclassification After Open Offer - Multibagg AI",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOGFHUFhIZG5mbGlua1N4anpKeGs5bDBrZDNyVU5hUllSdW0walhqbjZ0ejB0Wk9RNThVZ2VNeUo4aXV3LTlvMld6cmVFcnVPS0YxQUExNnFXT0FmelR1Rzc3R0xaRnNsNHgzRVlZUGtvd3RjX3FWUjlra2pneFZscVVuakdrakVaT0pYNUVzLTk1eVNZ?oc=5",
+   "date": "Fri, 25 Dec 2026 07:18:56 GMT",
+   "vu_le": "2026-12-25T08:40:38.438784+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "First Hawaiian (FHB) Gets Final Regulatory Approvals for TriCo (TCBK) All-Stock Acquisition; Merger Expected January 1, 2027 - Minichart",
+   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPUmphRUw2YmRMSTQ5RzdlYkFVb1p5THBCZ1VfeHZwbWNnemlIME95U0NRVDlMZTQyenE0YUYwSExRVzNNT2ZyVmRDekp5dFNwVzVaWXRyeXhBNU9MNVNZelZ4X2U1MktTVFVEbExRSWw4RU41a3hvVVBNMF9QMV9yYzVvSWVpNi1FTlFnSEhUU2dJTGZNck1GbklqNF9HYllnckU1MTRHX0phVzN6SHZRN0hXM0JtRVk1cmVtUlJNOGVtbzRwdG5rN285OFF2dm9hb2lpR2RiVllDWGx3emJVV3g1VVVqd210S1l1WE9HczBsajZqckMyaEhNV1hZcmdiNFhYb0R0ZHlXbkpTTGtXYndCeUttYlJIVXBIag?oc=5",
+   "date": "Thu, 24 Dec 2026 22:36:00 GMT",
+   "vu_le": "2026-12-25T08:40:38.438784+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjY3Rkt5azNhMlFHc01HTzMyWFUyYXl4Y2dNNkExc19kMFg5RVk1c3FTRkxud1MxWmFKaU55WnE5Z2w3NHVSVFBSYmdfa3FBblVCcDR6SkNqc1pWQktublliOVpISkJYaGFYT1FfQVNZYTc0NUNzQUpZWFNiZ2xSek5GVy1JTkg2cWgzRXFIQmFBcTVfSGpybw?oc=5",
+   "date": "Fri, 25 Dec 2026 07:59:00 GMT",
+   "vu_le": "2026-12-25T08:40:38.438784+00:00"
+  },
   {
    "sujet": "Chine et Asie",
    "titre": "From donations to cyberattacks: 5 figures investors are watching this week - South China Morning Post",
@@ -6389,41 +6424,6 @@
    "titre": "Anthropic gains, neoclouds rise and AI chip stocks remain relatively static - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGRKNGhHUUhrQ3daTEltZW1BNkRCOEs1UDdVMFBDcExFdGlLUGlyYmgwTlpuTjh1Y1V5bVVHb1FVMnMzWnN3QUtoY3RKdmVsanpKWnExWmhrSGpmaDVRV0xpZDJIVDZGejFGS241QXVPZFBia0JpZlpkN19mOUFHYkItT1B6R2tmVXdONVp6alVRV3VWTXA4MG40cnRIM1o2b19IRVNBdE5FUnlxZF9vb3pB?oc=5",
    "date": "Thu, 24 Dec 2026 16:00:09 GMT",
-   "vu_le": "2026-12-24T16:10:39.025156+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Volaris-Viva Merger, TICSA MRO Deal: The Week in Aerospace - Mexico Business News",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUnZNSzh5Z2FpOFM3bFROdnpHa1B4bkRuaGZpelJ3UXRBd3hKazFXZ2NpUVBwdVlhcnd2aktQc1lYMEdrNllqV0VCem5ycmliSjNMRllRd1NmS25xeWM4MGlrcFF0TkNleGZTNDByZHNoeHMwNXNkXzJ4MFJVdS1QZzNxSDg4SlVXNkc0dFFoRVk3djQ1cGo0?oc=5",
-   "date": "Thu, 24 Dec 2026 15:46:16 GMT",
-   "vu_le": "2026-12-24T16:10:39.025156+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Ares To Acquire XPLR Infrastructure For $11 Per Unit - Pulse 2.0",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nRGVqeEtZWDk1eU5VZGpvNVQ0dnQwNzhmNFNwOWJWWXp1WUQ1S1dJdGphMGpCNkRnN2sxZjg4MkF6akstZ21hYXVwTnVFY2F3b002WUlGSGx4Qjc3RF91eVRvYnQ1ODIwX20weHhodDdnOFJyWnZCT3c5bw?oc=5",
-   "date": "Thu, 24 Dec 2026 15:57:43 GMT",
-   "vu_le": "2026-12-24T16:10:39.025156+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "3 Consumer Staples Stocks for Steady Dividends as Rates Stay Higher - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMU5aakk4Y3Y4UTdrNk9NOUpGVFU4UjFLWldqWnFRLWxRN1QzTFYzZVg0X1I5bEIwSjZDanRZd0plRi1uZ3JaMW90c0pQX3p6a1FFQW1aalM4dWw4eWtOa1NNZHNmTnM5akNXMGhobTAzZy1pNmd5VFN0VDViME1BOUVSOEhHTVM0azlBSXd0d1FDdVZmZlBSZWkyOEJqUQ?oc=5",
-   "date": "Wed, 23 Dec 2026 21:12:24 GMT",
-   "vu_le": "2026-12-24T16:10:39.025156+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Was there even a bitcoin supercycle after crypto hit 2026 bear market? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUEpVZXBENERNcWNBaTdqN1JfeXFXLVNnREZQYktHcmU2eU1zODRTN2xQR1h5eWQ5bllwOVh1MkdvaE9xc3B5anhQRHA1MW9DQ2xETlh4ckNjN090czhOdmhCVC1Gek5uTm9ScWZnSWZmUkZ1UHVBYW9NSXl5YnNfVkIwRVNGTWZW?oc=5",
-   "date": "Thu, 24 Dec 2026 16:00:00 GMT",
-   "vu_le": "2026-12-24T16:10:39.025156+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Gold's 35% Slide and Bitcoin's Brutal Drawdown: The Myth of the Perfect Hedge - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTlJsVkFybnJUMWZTbEx0MGZCY0s1VW4xSldNbUxfbnJZWUFXdjJJMmp5QzN1d2k5R2U2MzJBTDNKMGlFdncxbFpSVGh2RWIzbHZYN3V6aktoMjBaTVdOc19YWVhLTjE5cTNmRHphWHpJYndqdDZrbGxDMTNtOEU4Q29jUkV5c0c3ellUb1VydTBvV2hzdmZMRDJIdWg3MDZwUmc?oc=5",
-   "date": "Thu, 24 Dec 2026 15:52:02 GMT",
    "vu_le": "2026-12-24T16:10:39.025156+00:00"
   }
  ],

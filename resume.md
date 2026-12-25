@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46575.26 EUR, jour 1.21 %, mois -14.51 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46529.69 EUR, jour 1.11 %, mois -14.59 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Nvidia Stock Forecast: What Happens if Nvidia Permanently Loses China? - CryptoRank
+- [Intelligence artificielle] Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom. - The Motley Fool
+- [Rachats et fusions] Mitshi India Completes Promoter Reclassification After Open Offer - Multibagg AI
+- [Rachats et fusions] First Hawaiian (FHB) Gets Final Regulatory Approvals for TriCo (TCBK) All-Stock Acquisition; Merger Expected January 1, 2027 - Minichart
+- [Crypto] Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? - Yahoo Finance
 - [Chine et Asie] From donations to cyberattacks: 5 figures investors are watching this week - South China Morning Post
 - [Chine et Asie] Nvidia Stock Forecast: What Happens if Nvidia Permanently Loses China? - Coinpaper
 - [Crypto] Bitcoin nears $50k as crypto extends Christmas rebound - Yahoo Finance
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] XRP price at Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood
 - [Crypto] Dogecoin price on Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] 'No Model on Our Benchmark Has Been This Accurate,' Says DualEntry Co-Founder Benedict Dohmen of Anthropic's Claude. ANT Just Gained 80% in a Month and Hit a Record High - 24/7 Wall St.
-- [Marchés mondiaux] Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Yahoo Finance
-- [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail
-- [Introductions en bourse] Anthropic Stock Rally Hits Record $160 With Claude AI Launch - The Cryptonomist
-- [Rachats et fusions] XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - Yahoo Finance
-- [Rachats et fusions] TPG Mortgage Investment Trust completes Cherry Hill acquisition in cash-and-stock deal - PropNewsTime
