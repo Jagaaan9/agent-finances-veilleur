@@ -9,12 +9,12 @@ POSITIONS ET INDICES :
 - STOXX 50 (TVC:SX5E) : 6257.2 EUR, jour 0.25 %, mois 2.98 %
 - Japan 225 Index (TVC:NI225) : 60244.82 JPY, jour -0.61 %, mois 3.19 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
-- SSE Composite Index (SSE:000001) : 3562.5754 , jour -0.59 %, mois 1.14 %
+- SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46525.36 EUR, jour 1.1 %, mois -14.6 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46505.06 EUR, jour 1.06 %, mois -14.64 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -152,40 +152,40 @@ POSITIONS ET INDICES :
 - Chongqing Iron & Steel Co., Ltd. Class H (HKEX:1053, secteur Non-Energy Minerals) jour -4.58 %, mois -11.35 %, prix 0.625 HKD, capi 10635307068, PER None, volume x15.14 la normale
 
 ÉCRAN Chine continentale : plus fortes hausses :
-- Jiangmen Kanhoo Industry Co., Ltd. Class A (SZSE:300340, secteur Process Industries) jour 20.03 %, mois 26.89 %, prix 8.21 CNY, capi 1903806600, PER None, volume x9.95 la normale
-- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 19.85 %, mois -20.71 %, prix 1.57 CNY, capi 432115423, PER None, volume x1.13 la normale
-- Sanchuan Wisdom Technology Co., Ltd. Class A (SZSE:300066, secteur Producer Manufacturing) jour 14.78 %, mois 31.64 %, prix 4.66 CNY, capi 4316137892, PER 605.2, volume x8.3 la normale
-- Motic (Xiamen) Electric Group Co., Ltd. Class A (SZSE:300341, secteur Producer Manufacturing) jour 12.12 %, mois 15.03 %, prix 12.4 CNY, capi 5709129958, PER 32.5, volume x6.03 la normale
-- Ongoal Technology Co., Ltd. Class A (SZSE:301662, secteur Producer Manufacturing) jour 10.67 %, mois 31.42 %, prix 62.03 CNY, capi 6369559989, PER 79.9, volume x1.78 la normale
+- Jiangmen Kanhoo Industry Co., Ltd. Class A (SZSE:300340, secteur Process Industries) jour 20.03 %, mois 26.89 %, prix 8.21 CNY, capi 1903806600, PER None, volume x9.99 la normale
+- Kaiyuan Education Technology Group Co., Ltd. Class A (SZSE:300338, secteur Process Industries) jour 19.85 %, mois -20.71 %, prix 1.57 CNY, capi 432115423, PER None, volume x1.15 la normale
+- Sanchuan Wisdom Technology Co., Ltd. Class A (SZSE:300066, secteur Producer Manufacturing) jour 15.02 %, mois 31.92 %, prix 4.67 CNY, capi 4316137892, PER 606.5, volume x8.56 la normale
+- Motic (Xiamen) Electric Group Co., Ltd. Class A (SZSE:300341, secteur Producer Manufacturing) jour 12.39 %, mois 15.31 %, prix 12.43 CNY, capi 5709129958, PER 32.5, volume x6.15 la normale
+- Ongoal Technology Co., Ltd. Class A (SZSE:301662, secteur Producer Manufacturing) jour 10.76 %, mois 31.53 %, prix 62.08 CNY, capi 6369559989, PER 80.0, volume x1.83 la normale
 - Shenzhen Neptunus Bioengineering Co., Ltd. Class A (SZSE:000078, secteur Distribution Services) jour 10.39 %, mois -19.81 %, prix 0.85 CNY, capi 1757989301, PER None, volume x2.49 la normale
 - Jiangsu Boamax Technologies Group Co. Ltd. Class A (SZSE:002514, secteur Producer Manufacturing) jour 10.13 %, mois -13.86 %, prix 1.74 CNY, capi 1224058244, PER None, volume x1.3 la normale
 - Shandong Ruyi Woolen Garment Group Co. Ltd. Class A (SZSE:002193, secteur Process Industries) jour 10.12 %, mois -14.76 %, prix 2.83 CNY, capi 612417864, PER None, volume x0.15 la normale
-- Qinghai Jinrui Mineral Development Co., Ltd Class A (SSE:600714, secteur Non-Energy Minerals) jour 10.04 %, mois 15.19 %, prix 13.04 CNY, capi 3417770458, PER 155.4, volume x2.82 la normale
-- Guangdong Meiyan Jixiang Hydropower Co., Ltd. Class A (SSE:600868, secteur Utilities) jour 10.04 %, mois 11.91 %, prix 2.63 CNY, capi 4764353479, PER None, volume x1.56 la normale
+- Guangdong Meiyan Jixiang Hydropower Co., Ltd. Class A (SSE:600868, secteur Utilities) jour 10.04 %, mois 11.91 %, prix 2.63 CNY, capi 4764353479, PER None, volume x1.57 la normale
+- Zhejiang Kan Specialities Material Co., Ltd. Class A (SZSE:002012, secteur Process Industries) jour 10.04 %, mois 1.24 %, prix 5.7 CNY, capi 2426976153, PER 100.2, volume x2.21 la normale
 
 ÉCRAN Chine continentale : plus fortes baisses :
-- Shenzhen Sunwin Intelligent Co., Ltd. Class A (SZSE:300044, secteur Technology Services) jour -20.83 %, mois -91.52 %, prix 0.38 CNY, capi 439714067, PER None, volume x1.09 la normale
-- Xiamen Zhongchuang Environmental Technology Co., Ltd. Class A (SZSE:300056, secteur Non-Energy Minerals) jour -20.04 %, mois -6.37 %, prix 7.5 CNY, capi 4517948153, PER None, volume x2.42 la normale
-- Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -20.0 %, mois -33.33 %, prix 2.4 CNY, capi 1737193652, PER None, volume x2.84 la normale
-- SeeYA Technology Corp. Class A (SSE:688781, secteur Electronic Technology) jour -19.44 %, mois -35.52 %, prix 32.24 CNY, capi 39430000118.29, PER None, volume x6.79 la normale
-- Piesat Information Technology Co., Ltd. Class A (SSE:688066, secteur Technology Services) jour -18.57 %, mois -82.73 %, prix 0.57 CNY, capi 245482841, PER None, volume x0.89 la normale
-- Suzhou Kematek, Inc. Class A (SZSE:301611, secteur Non-Energy Minerals) jour -18.43 %, mois 5.08 %, prix 63.97 CNY, capi 34191056930, PER 144.0, volume x1.63 la normale
-- Zhejiang Whyis Technology Co., Ltd. Class A (SZSE:301218, secteur Technology Services) jour -14.34 %, mois -40.71 %, prix 50.1 CNY, capi 6703271187, PER None, volume x1.31 la normale
-- Swancor Advanced Materials Co. Ltd. Class A (SSE:688585, secteur Process Industries) jour -13.72 %, mois -20.59 %, prix 149.99 CNY, capi 66453844170, PER None, volume x1.2 la normale
-- Kunshan TopA Intelligent Equipment Co., Ltd. Class A (SZSE:300836, secteur Distribution Services) jour -13.68 %, mois 20.26 %, prix 37.28 CNY, capi 3926162408, PER 36.1, volume x2.31 la normale
-- Jiangsu Tongling Electric Co. Ltd. Class A (SZSE:301168, secteur Producer Manufacturing) jour -13.42 %, mois -26.85 %, prix 31.17 CNY, capi 4605600128, PER None, volume x1.86 la normale
+- Shenzhen Sunwin Intelligent Co., Ltd. Class A (SZSE:300044, secteur Technology Services) jour -20.83 %, mois -91.52 %, prix 0.38 CNY, capi 439714067, PER None, volume x1.12 la normale
+- Beijing Tianyishangjia New Material Corp. Ltd. Class A (SSE:688033, secteur Producer Manufacturing) jour -20.0 %, mois -33.33 %, prix 2.4 CNY, capi 1737193652, PER None, volume x2.85 la normale
+- Piesat Information Technology Co., Ltd. Class A (SSE:688066, secteur Technology Services) jour -20.0 %, mois -83.03 %, prix 0.56 CNY, capi 245482841, PER None, volume x0.96 la normale
+- Xiamen Zhongchuang Environmental Technology Co., Ltd. Class A (SZSE:300056, secteur Non-Energy Minerals) jour -19.94 %, mois -6.24 %, prix 7.51 CNY, capi 4517948153, PER None, volume x2.47 la normale
+- Suzhou Kematek, Inc. Class A (SZSE:301611, secteur Non-Energy Minerals) jour -18.16 %, mois 5.42 %, prix 64.18 CNY, capi 34191056930, PER 144.5, volume x1.66 la normale
+- SeeYA Technology Corp. Class A (SSE:688781, secteur Electronic Technology) jour -16.92 %, mois -33.5 %, prix 33.25 CNY, capi 39430000118.29, PER None, volume x6.85 la normale
+- Zhejiang Whyis Technology Co., Ltd. Class A (SZSE:301218, secteur Technology Services) jour -13.99 %, mois -40.46 %, prix 50.31 CNY, capi 6703271187, PER None, volume x1.34 la normale
+- Kunshan TopA Intelligent Equipment Co., Ltd. Class A (SZSE:300836, secteur Distribution Services) jour -13.85 %, mois 20.03 %, prix 37.21 CNY, capi 3926162408, PER 36.0, volume x2.36 la normale
+- Jiangsu Tongling Electric Co. Ltd. Class A (SZSE:301168, secteur Producer Manufacturing) jour -13.44 %, mois -26.87 %, prix 31.16 CNY, capi 4605600128, PER None, volume x1.91 la normale
+- Suzhou SLAC Precision Equipment Co., Ltd. Class A (SZSE:300382, secteur Producer Manufacturing) jour -13.39 %, mois 14.16 %, prix 10.48 CNY, capi 7349029810, PER None, volume x1.22 la normale
 
 ÉCRAN Chine continentale : volumes anormaux :
-- Jiangmen Kanhoo Industry Co., Ltd. Class A (SZSE:300340, secteur Process Industries) jour 20.03 %, mois 26.89 %, prix 8.21 CNY, capi 1903806600, PER None, volume x9.95 la normale
-- Sanchuan Wisdom Technology Co., Ltd. Class A (SZSE:300066, secteur Producer Manufacturing) jour 14.78 %, mois 31.64 %, prix 4.66 CNY, capi 4316137892, PER 605.2, volume x8.3 la normale
-- Bonree Data Technology Co., Ltd. Class A (SSE:688229, secteur Technology Services) jour 9.27 %, mois 26.68 %, prix 60.92 CNY, capi 2455320051, PER None, volume x7.95 la normale
-- KraussMaffei Company Limited Class A (SSE:600579, secteur Producer Manufacturing) jour 9.95 %, mois 16.27 %, prix 7.29 CNY, capi 4151954629, PER None, volume x6.93 la normale
-- SeeYA Technology Corp. Class A (SSE:688781, secteur Electronic Technology) jour -19.44 %, mois -35.52 %, prix 32.24 CNY, capi 39430000118.29, PER None, volume x6.79 la normale
-- Hangzhou Zhongya Machinery Co. Ltd. Class A (SZSE:300512, secteur Producer Manufacturing) jour 3.31 %, mois 14.09 %, prix 6.56 CNY, capi 2492769205, PER 92.3, volume x6.29 la normale
-- Shandong Chenming Paper Holdings Co., Ltd. Class B (SZSE:200488, secteur Process Industries) jour -11.11 %, mois -11.11 %, prix 0.32 HKD, capi 3005754355.367656, PER None, volume x6.04 la normale
-- Motic (Xiamen) Electric Group Co., Ltd. Class A (SZSE:300341, secteur Producer Manufacturing) jour 12.12 %, mois 15.03 %, prix 12.4 CNY, capi 5709129958, PER 32.5, volume x6.03 la normale
-- Wencan Group Co., Ltd. Class A (SSE:603348, secteur Producer Manufacturing) jour -3.26 %, mois 7.38 %, prix 14.55 CNY, capi 4190910060, PER None, volume x5.98 la normale
-- Minmetals Development Co., Ltd. Class A (SSE:600058, secteur Distribution Services) jour 10.0 %, mois 12.21 %, prix 8.36 CNY, capi 8103645334, PER None, volume x5.98 la normale
+- Jiangmen Kanhoo Industry Co., Ltd. Class A (SZSE:300340, secteur Process Industries) jour 20.03 %, mois 26.89 %, prix 8.21 CNY, capi 1903806600, PER None, volume x9.99 la normale
+- Sanchuan Wisdom Technology Co., Ltd. Class A (SZSE:300066, secteur Producer Manufacturing) jour 15.02 %, mois 31.92 %, prix 4.67 CNY, capi 4316137892, PER 606.5, volume x8.56 la normale
+- Bonree Data Technology Co., Ltd. Class A (SSE:688229, secteur Technology Services) jour 9.27 %, mois 26.68 %, prix 60.92 CNY, capi 2455320051, PER None, volume x8.15 la normale
+- KraussMaffei Company Limited Class A (SSE:600579, secteur Producer Manufacturing) jour 9.95 %, mois 16.27 %, prix 7.29 CNY, capi 4151954629, PER None, volume x6.94 la normale
+- SeeYA Technology Corp. Class A (SSE:688781, secteur Electronic Technology) jour -16.92 %, mois -33.5 %, prix 33.25 CNY, capi 39430000118.29, PER None, volume x6.85 la normale
+- Hangzhou Zhongya Machinery Co. Ltd. Class A (SZSE:300512, secteur Producer Manufacturing) jour 2.83 %, mois 13.57 %, prix 6.53 CNY, capi 2492769205, PER 91.8, volume x6.48 la normale
+- Wencan Group Co., Ltd. Class A (SSE:603348, secteur Producer Manufacturing) jour -3.59 %, mois 7.01 %, prix 14.5 CNY, capi 4190910060, PER None, volume x6.18 la normale
+- Shandong Chenming Paper Holdings Co., Ltd. Class B (SZSE:200488, secteur Process Industries) jour -11.11 %, mois -11.11 %, prix 0.32 HKD, capi 3005754355.367656, PER None, volume x6.17 la normale
+- Motic (Xiamen) Electric Group Co., Ltd. Class A (SZSE:300341, secteur Producer Manufacturing) jour 12.39 %, mois 15.31 %, prix 12.43 CNY, capi 5709129958, PER 32.5, volume x6.15 la normale
+- Minmetals Development Co., Ltd. Class A (SSE:600058, secteur Distribution Services) jour 10.0 %, mois 12.21 %, prix 8.36 CNY, capi 8103645334, PER None, volume x6.02 la normale
 
 ÉCRAN Japon : plus fortes hausses :
 - Sanritsu Corporation (TSE:9366, secteur Commercial Services) jour 70.69 %, mois 202.37 %, prix 3320 JPY, capi 8711149099, PER 19.3, volume x248.49 la normale
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Intelligence artificielle] Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - Yahoo Finance
+- [Petites valeurs en croissance] FuboTV (FUBO) Stock Looks Reasonable Against Its Sales Base - Simply Wall St
+- [Pays émergents] R12.2 billion NSFAS shortfall spells trouble for thousands of students in South Africa, and Anthropic hits an all-time high - Daily Investor
 - [Intelligence artificielle] Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera
 - [Crypto] XRP price at Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Crypto] HYPE price on Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood
@@ -455,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Anthropic atteint un sommet historique après son introduction en bourse et talonne la capitalisation boursière de SpaceX - 재경일보
 - [Intelligence artificielle] Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News
 - [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail
-- [Rachats et fusions] XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - Quantisnow
-- [Petites valeurs en croissance] Generac Stock Surges 6.4% on US Grid Rule and AI Demand - Stocks Down Under
-- [Crypto] Will Bitcoin Outperform Altcoins in 2026? Manifold Traders Split at 49% - shattered.io
-
-Sources indisponibles ce passage : 2 (exemple : actu Marchés mondiaux: HTTP Error 429: Too Many Requests)
