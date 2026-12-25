@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T21:50:39.702856+00:00",
+ "mis_a_jour": "2026-12-25T22:00:40.670976+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46521.47,
+   "prix": 46542.17,
    "devise": "EUR",
-   "jour_pct": 1.09,
-   "mois_pct": -14.61,
-   "volume": 115.36221517,
-   "volume_relatif": 0.55,
+   "jour_pct": 1.14,
+   "mois_pct": -14.57,
+   "volume": 117.01604311,
+   "volume_relatif": 0.56,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,20 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Defense Stocks 2027: Rally Over or Second Wave? - AktienCheck.de",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0FBTTlYMHRucWVzUFBBc0dzNVozSmhwT1lwc0pOelFvXzVjZnh2YXprX3kzWUVwbGhmamE5UFhqaW04R1NFY29ic01qSGY1NmU1UVE1eDNFLUxnSnR4c0NDMERuUXhXSzFMUWJGa29qb3NybG8zd2psZ29QU2ttanV4THB0S1E?oc=5",
+   "date": "Fri, 25 Dec 2026 17:23:33 GMT",
+   "vu_le": "2026-12-25T22:00:40.670976+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1ZU1hUFR0US1jS1Q1MTlVM2NDRk1ncmxKNUJEZ1VLMFNlMUZ4LURqTHFJNUxQbzZ5SHdoZmhZbTduRUhWTWpXUDA5dVppcUducEllOHZ1YzdJT2kzWG9oX1d3YUZmeVRPejFKVnA4WUdaamlqc3hWMXQtQWk?oc=5",
+   "date": "Fri, 25 Dec 2026 21:56:15 GMT",
+   "vu_le": "2026-12-25T22:00:40.670976+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus - Yahoo Finance",
@@ -6410,20 +6424,6 @@
    "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
    "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
    "date": "Fri, 25 Dec 2026 09:03:58 GMT",
-   "vu_le": "2026-12-25T10:40:54.107850+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Trump affirme que les taux les plus bas au monde réduiraient rapidement la dette américaine - Cryptopolitan",
-   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zMVloS2RGR3ZVa1V1b2IwdEIzbW9hcFR6b0VMc2JheXhSeFpHYlg3NUlCM3RkQzNHZFlpekdJa0ZGRm9DTVNkQkVPYkVKOVpBem1yU3Zuc1VGYlJUUHhPQUNDejd3anNvYlgyemZ4alBzUjIyaXNFYU04cGM?oc=5",
-   "date": "Fri, 25 Dec 2026 01:51:44 GMT",
-   "vu_le": "2026-12-25T10:40:54.107850+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Ce qui attend Kevin Warsh et la Réserve fédérale en 2027 - Invezz",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUl9BdURyVjRtSnc5VTE3ZUVjWGFRbGNEcTZfRm5jVUROOVd4UWRxNjA3Q09SRC04VndGUEpDQWg0NlZ6RGFaTTFRWkNSaVJTYXB1SWZzTVlESUlwSjZ2Y3k0S2RrRWlGV3lQSWRrd3l4akJWVmVxOFhENTZaYTJzLVRmVFFhUXZSX2dpVzI0ZWlSUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 04:25:00 GMT",
    "vu_le": "2026-12-25T10:40:54.107850+00:00"
   }
  ],

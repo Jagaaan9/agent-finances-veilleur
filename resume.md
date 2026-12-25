@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46521.47 EUR, jour 1.09 %, mois -14.61 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46542.17 EUR, jour 1.14 %, mois -14.57 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Défense, énergie, matières premières] Defense Stocks 2027: Rally Over or Second Wave? - AktienCheck.de
+- [Défense, énergie, matières premières] Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto? - TIKR.com
 - [Anthropic] Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus - Yahoo Finance
 - [Chine et Asie] US stocks tick higher in their final, abbreviated day of trading for the week - ABC News - Breaking News, Latest News and Videos
 - [Intelligence artificielle] Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History - The Globe and Mail
@@ -456,5 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] AIMCo, CCMP sell BGIS to NYC-based Veritas - RENX
 - [Rachats et fusions] Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline - TradingView
 - [Rachats et fusions] With 72 deals, EY becomes India’s busiest M&A advisor - The Financial Express
-- [Crypto] Dogecoin Price Prediction: How High Could DOGE Go in 2027? - 24/7 Wall St.
-- [Défense, énergie, matières premières] Top Defense Stocks To Consider - December 25th - MarketBeat
