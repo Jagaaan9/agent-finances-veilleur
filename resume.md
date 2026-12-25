@@ -7,14 +7,14 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25187.1508 , jour 0.63 %, mois 6.07 %
 - CAC 40 Index (EURONEXT:PX1) : 8382.2 , jour 0.32 %, mois 3.97 %
 - STOXX 50 (TVC:SX5E) : 6257.2 EUR, jour 0.25 %, mois 2.98 %
-- Japan 225 Index (TVC:NI225) : 60293.49 JPY, jour -0.53 %, mois 3.27 %
+- Japan 225 Index (TVC:NI225) : 60277.17 JPY, jour -0.56 %, mois 3.24 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3568.5072 , jour -0.42 %, mois 1.3 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46109.43 EUR, jour 0.2 %, mois -15.36 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46247.72 EUR, jour 0.5 %, mois -15.11 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -188,40 +188,40 @@ POSITIONS ET INDICES :
 - Taiyuan Heavy Industry Co. Ltd. Class A (SSE:600169, secteur Producer Manufacturing) jour -8.79 %, mois -3.54 %, prix 2.18 CNY, capi 8166197083, PER 27.7, volume x4.37 la normale
 
 ÉCRAN Japon : plus fortes hausses :
-- Sanritsu Corporation (TSE:9366, secteur Commercial Services) jour 69.41 %, mois 200.09 %, prix 3295 JPY, capi 8711149099, PER 19.2, volume x218.48 la normale
+- Sanritsu Corporation (TSE:9366, secteur Commercial Services) jour 69.41 %, mois 200.09 %, prix 3295 JPY, capi 8711149099, PER 19.2, volume x221.1 la normale
 - Aplix Corp (TSE:3727, secteur Technology Services) jour 38.46 %, mois 47.54 %, prix 180 JPY, capi 5727255196, PER None, volume x26.33 la normale
 - Asaka Riken Co., Ltd. (TSE:5724, secteur Non-Energy Minerals) jour 20.11 %, mois 50.54 %, prix 2389 JPY, capi 9788875308, PER 15.0, volume x6.53 la normale
-- Bitcoin Japan Corporation (TSE:8105, secteur Process Industries) jour 17.24 %, mois 51.11 %, prix 68 JPY, capi 4569262054, PER None, volume x2.97 la normale
+- Bitcoin Japan Corporation (TSE:8105, secteur Process Industries) jour 17.24 %, mois 51.11 %, prix 68 JPY, capi 4569262054, PER None, volume x2.98 la normale
 - Accrete, Inc. (TSE:4395, secteur Communications) jour 15.59 %, mois 102.18 %, prix 1112 JPY, capi 7409249413, PER 21.8, volume x0.28 la normale
 - Asgent, Inc. (TSE:4288, secteur Technology Services) jour 14.88 %, mois 88.29 %, prix 772 JPY, capi 2403825395, PER 79.1, volume x1.55 la normale
-- Beat Holdings Ltd. (TSE:9399, secteur Technology Services) jour 14.29 %, mois 0 %, prix 8 JPY, capi 1283348892, PER None, volume x0.47 la normale
-- TRIPLEIZE CO. LTD. (TSE:5026, secteur Technology Services) jour 11.9 %, mois 5.62 %, prix 376 JPY, capi 2828878934, PER 31.6, volume x2.42 la normale
-- Cybertrust Japan Co.Ltd. (TSE:4498, secteur Technology Services) jour 11.72 %, mois 113.58 %, prix 3240 JPY, capi 43692653656, PER 45.4, volume x1.61 la normale
-- Gyet Co.Ltd. (TSE:7603, secteur Retail Trade) jour 11.11 %, mois 0 %, prix 20 JPY, capi 1831054405, PER None, volume x2.08 la normale
+- TRIPLEIZE CO. LTD. (TSE:5026, secteur Technology Services) jour 14.29 %, mois 7.87 %, prix 384 JPY, capi 2828878934, PER 32.2, volume x2.98 la normale
+- Okamoto Glass Co., Ltd. (TSE:7746, secteur Process Industries) jour 11.59 %, mois 27.45 %, prix 780 JPY, capi 20462196407, PER None, volume x16.28 la normale
+- Gyet Co.Ltd. (TSE:7603, secteur Retail Trade) jour 11.11 %, mois 0 %, prix 20 JPY, capi 1831054405, PER None, volume x2.09 la normale
+- Cybertrust Japan Co.Ltd. (TSE:4498, secteur Technology Services) jour 10.86 %, mois 111.93 %, prix 3215 JPY, capi 43692653656, PER 45.0, volume x1.67 la normale
 
 ÉCRAN Japon : plus fortes baisses :
 - Oncolys BioPharma, Inc. (TSE:4588, secteur Health Technology) jour -14.99 %, mois -23.38 %, prix 5670 JPY, capi 197891814346, PER None, volume x0.96 la normale
-- Beyont Ltd. (TSE:674A, secteur Technology Services) jour -13.72 %, mois 32.33 %, prix 2722 JPY, capi 9903276143, PER None, volume x0.82 la normale
-- TOYOKOH Inc. (TSE:341A, secteur Producer Manufacturing) jour -12.23 %, mois 54.66 %, prix 962 JPY, capi 13159463163, PER 25.3, volume x2.65 la normale
-- MediciNova, Inc. (TSE:4875, secteur Health Technology) jour -11.11 %, mois -71.2 %, prix 72 JPY, capi 4636166828.636217, PER None, volume x3.13 la normale
+- Beyont Ltd. (TSE:674A, secteur Technology Services) jour -13.95 %, mois 31.99 %, prix 2715 JPY, capi 9903276143, PER None, volume x0.83 la normale
+- TOYOKOH Inc. (TSE:341A, secteur Producer Manufacturing) jour -11.59 %, mois 55.79 %, prix 969 JPY, capi 13159463163, PER 25.5, volume x2.7 la normale
 - LAND Co., Ltd. (TSE:8918, secteur Finance) jour -11.11 %, mois 0 %, prix 8 JPY, capi 13840946411, PER 10.5, volume x0.69 la normale
-- 2nd RETAILING Co., Ltd. (TSE:2681, secteur Retail Trade) jour -10.98 %, mois -15.63 %, prix 1727 JPY, capi 76344632954, PER 6.7, volume x11.27 la normale
-- GROWTH VERSE Co.,Ltd. (TSE:710A, secteur Technology Services) jour -9.84 %, mois 2.78 %, prix 1850 JPY, capi 11301098175, PER None, volume xNone la normale
-- Harmonic Drive Systems Inc. (TSE:6324, secteur Producer Manufacturing) jour -8.43 %, mois 66.11 %, prix 6304 JPY, capi 612714629402, PER 139.5, volume x3.16 la normale
-- ZenmuTech,Inc. (TSE:338A, secteur Commercial Services) jour -8.4 %, mois 4.65 %, prix 3600 JPY, capi 12621380327, PER 78.4, volume x3.03 la normale
-- beABLE Co., Ltd. (TSE:604A, secteur Industrial Services) jour -7.95 %, mois 1.1 %, prix 1008 JPY, capi 12085256977, PER None, volume x0.47 la normale
+- 2nd RETAILING Co., Ltd. (TSE:2681, secteur Retail Trade) jour -10.36 %, mois -15.05 %, prix 1739 JPY, capi 76344632954, PER 6.7, volume x11.81 la normale
+- GROWTH VERSE Co.,Ltd. (TSE:710A, secteur Technology Services) jour -9.75 %, mois 2.89 %, prix 1852 JPY, capi 11301098175, PER None, volume xNone la normale
+- MediciNova, Inc. (TSE:4875, secteur Health Technology) jour -8.64 %, mois -70.4 %, prix 74 JPY, capi 4636166828.636217, PER None, volume x3.14 la normale
+- ZenmuTech,Inc. (TSE:338A, secteur Commercial Services) jour -8.52 %, mois 4.51 %, prix 3595 JPY, capi 12621380327, PER 78.3, volume x3.05 la normale
+- Harmonic Drive Systems Inc. (TSE:6324, secteur Producer Manufacturing) jour -8.38 %, mois 66.19 %, prix 6307 JPY, capi 612714629402, PER 139.6, volume x3.26 la normale
+- beABLE Co., Ltd. (TSE:604A, secteur Industrial Services) jour -7.67 %, mois 1.4 %, prix 1011 JPY, capi 12085256977, PER None, volume x0.48 la normale
 
 ÉCRAN Japon : volumes anormaux :
-- Sanritsu Corporation (TSE:9366, secteur Commercial Services) jour 69.41 %, mois 200.09 %, prix 3295 JPY, capi 8711149099, PER 19.2, volume x218.48 la normale
-- Sailor Pen Co., Ltd. (TSE:7992, secteur Consumer Durables) jour 9 %, mois 21.11 %, prix 109 JPY, capi 2845793701, PER None, volume x65.84 la normale
-- Schoo,inc. (TSE:264A, secteur Technology Services) jour 6.67 %, mois 6.67 %, prix 192 JPY, capi 2313967249, PER 28.0, volume x46.97 la normale
+- Sanritsu Corporation (TSE:9366, secteur Commercial Services) jour 69.41 %, mois 200.09 %, prix 3295 JPY, capi 8711149099, PER 19.2, volume x221.23 la normale
+- Sailor Pen Co., Ltd. (TSE:7992, secteur Consumer Durables) jour 10 %, mois 22.22 %, prix 110 JPY, capi 2845793701, PER None, volume x66.45 la normale
+- Schoo,inc. (TSE:264A, secteur Technology Services) jour 8.33 %, mois 8.33 %, prix 195 JPY, capi 2313967249, PER 28.4, volume x47.65 la normale
 - ASUA, Inc. (TSE:246A, secteur Commercial Services) jour 0.2 %, mois 3.55 %, prix 1022 JPY, capi 2753032272, PER 27.3, volume x32.92 la normale
 - IBOKIN Co., Ltd. (TSE:5699, secteur Distribution Services) jour 5.38 %, mois 14.07 %, prix 1411 JPY, capi 4499289138, PER 8.6, volume x30.04 la normale
 - Aplix Corp (TSE:3727, secteur Technology Services) jour 38.46 %, mois 47.54 %, prix 180 JPY, capi 5727255196, PER None, volume x26.33 la normale
-- Okamoto Glass Co., Ltd. (TSE:7746, secteur Process Industries) jour 10.87 %, mois 26.63 %, prix 775 JPY, capi 20462196407, PER None, volume x16.04 la normale
-- Nakamura Choukou Co., Ltd. (TSE:6166, secteur Producer Manufacturing) jour 8.33 %, mois 28.95 %, prix 481 JPY, capi 4816133617, PER None, volume x12.55 la normale
-- HS Holdings Co.,Ltd. (TSE:8699, secteur Finance) jour 0.09 %, mois 4.84 %, prix 1127 JPY, capi 42776041729, PER 2.5, volume x12.08 la normale
-- 2nd RETAILING Co., Ltd. (TSE:2681, secteur Retail Trade) jour -10.98 %, mois -15.63 %, prix 1727 JPY, capi 76344632954, PER 6.7, volume x11.27 la normale
+- Okamoto Glass Co., Ltd. (TSE:7746, secteur Process Industries) jour 11.59 %, mois 27.45 %, prix 780 JPY, capi 20462196407, PER None, volume x16.28 la normale
+- Nakamura Choukou Co., Ltd. (TSE:6166, secteur Producer Manufacturing) jour 8.11 %, mois 28.69 %, prix 480 JPY, capi 4816133617, PER None, volume x12.67 la normale
+- HS Holdings Co.,Ltd. (TSE:8699, secteur Finance) jour 0.71 %, mois 5.49 %, prix 1134 JPY, capi 42776041729, PER 2.5, volume x12.23 la normale
+- 2nd RETAILING Co., Ltd. (TSE:2681, secteur Retail Trade) jour -10.46 %, mois -15.05 %, prix 1737 JPY, capi 76344632954, PER 6.7, volume x11.81 la normale
 
 ÉCRAN Inde : plus fortes hausses :
 - Supreme Holdings & Hospitality (India) Limited (NSE:SUPREME, secteur Finance) jour 19.98 %, mois 9.7 %, prix 32.91 INR, capi 1043464966, PER 118.6, volume x67.27 la normale
@@ -308,6 +308,15 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Stock Smashes Record as Wall Street Support Grows - GuruFocus
+- [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Herald Journal
+- [Chine et Asie] Shares advance on US-China trade truce extension and a rally by US stocks - The Killeen Daily Herald
+- [Chine et Asie] Hong Kong stocks close higher - 巴士的報
+- [Chine et Asie] Xiaomi invests nearly US$100 million in CALB as China battery rivalry heats up - South China Morning Post
+- [Chine et Asie] Asian shares advance on U.S.-China trade truce extension and a rally by U.S. stocks - 朝日新聞
+- [Chine et Asie] China Stocks Hover Near 1-1/2-Year Low as Chip Curbs Cast Shadow Over Trade Truce Extension - BigGo Finance
+- [Chine et Asie] US$19 Billion in HK Stock Buybacks Fail to Stop Slide; Tencent Plummets Nearly 40%, A-Share Buybacks Top 180 Billion Yuan - VOCO News
+- [Crypto] What Happens to Bitcoin After a Long Dollar Index Streak Ends? - Yahoo Finance
 - [Intelligence artificielle] China accuses US of ‘weaponising’ trade as Trump to sign chip export bill - Al Jazeera
 - [Rachats et fusions] Trump, Denmark, Greenland to sign deal in bid to end Arctic standoff - DD News
 - [Pays émergents] Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters
@@ -449,12 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Rick Heitzmann privilégie la cybersécurité pour 2027 - Brief IA
 - [Bourse de Paris et Europe] CAC 40 : La Bourse de Paris clôture en progression avant la trêve de Noël - Zonebourse Suisse
 - [Bourse de Paris et Europe] La Bourse de Paris termine en hausse avant de prendre congé pour Noël - Bourse Direct
-- [Bourse de Paris et Europe] Euronext Growth Paris accueille un nouvel acteur technologique international - Le Revenu
-- [Intelligence artificielle] Trump Says He Plans to Sign AI Chip Exports Control Bill - The New York Times
-- [Intelligence artificielle] Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Globe and Mail
-- [Pays émergents] Emerging markets look strong heading into 2027 - Trustnet
-- [Pays émergents] US markets rise on hopes of Santa Claus rally, optimism over US-China trade truce extension - https://www.indiagazette.com/
-- [Anthropic (FR)] S&P 500 - Les actions à suivre jeudi : Altria, MP Materials, USA Rare Earth, Anthropic - Zonebourse Suisse
-- [Intelligence artificielle] Trump says he'll sign chips export bill after announcing extension of trade truce with China - PBS
-- [Résultats d'entreprises] Is Paychex's Profit Beat a Read on Main Street's Health? 3 Takeaways From Its Report. - Nasdaq
-- [Résultats d'entreprises] Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028 - AOL.co.uk
