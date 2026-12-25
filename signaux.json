@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T11:20:56.669978+00:00",
+ "mis_a_jour": "2026-12-25T11:30:47.783186+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47034.93,
+   "prix": 46970.7,
    "devise": "EUR",
-   "jour_pct": 2.21,
-   "mois_pct": -13.66,
-   "volume": 72.5806744,
+   "jour_pct": 2.07,
+   "mois_pct": -13.78,
+   "volume": 73.99995954,
    "volume_relatif": 0.35,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,83 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic vaut 2 100 milliards de dollars en Bourse, un record en clôture - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFc2NmxZc1FnaTB4cm4xUWoyQVJYMklRY2sySjEwLXhpeEpNV04xLVZyWHBzdW9RNGlQMWxTcjcxS21MalBnWDB6RjlxMU1Ob0NPZ2pBV2duMGFrei1wbnJBb1dtdUNkNjgxWVZkUDNlcTd1UWlDRjRLUlE1U2VKZWU4c1hWMzZxYXVpakNlcDJrVXYtQkpBck9va1FiUHQzNmpVVnFzWnM3WnpfTHJiaV95MzFWdw?oc=5",
+   "date": "Fri, 25 Dec 2026 11:19:51 GMT",
+   "vu_le": "2026-12-25T11:30:47.783186+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le CNRS débranche une vingtaine d'applications jusqu'au 4 janvier - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHpPd255Ymd4MVFUNGhvckttR0c2Z0ZGc3MyVjBpa3BVUVpQMkxqdHhFWldaMmdyaFFZN2lSMkdfVW4wSGVjZ2dPRHZoQ1VVM2ZZVmVxYUR4RDR1ZjZRa0RQbTBuNHBlb0JaZFgwd3Jfa2Z1NWp1TjBINTdNRURtdk02TmNRaFN0bWdsRnpHd3BISkRDSjg4MWMxX0l2ZWxGMXJKb3Njc1RtQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 11:19:49 GMT",
+   "vu_le": "2026-12-25T11:30:47.783186+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Le ministère de l'Intérieur coupe les mails de ses téléphones de service - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMGZoUkd6bnhvRFV1Q3lUTHVRQ3lyYVhnQ3hEYlJqb2tST0xWQTFDaDdjQmhGeGdIY2NqcGx3cTQyMmFLVzBlaW1LUm5rSW83NGNqeW1GRHczUG1JMzhaYzFaS0hQanRFem5vdldjZGlod3M4UmRUSzlEdW9uQWlzVXBzSjFKa3phOVAzQ1JCQzE0SmNsWXpBemtBaHB4LVRFaEJkakFaaTloSmJJQlFWNTZhX0E?oc=5",
+   "date": "Fri, 25 Dec 2026 11:19:48 GMT",
+   "vu_le": "2026-12-25T11:30:47.783186+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "La Bourse de Paris clôt en hausse lors d’une séance écourtée - www.prudencia.media",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmtEN3FjLS1sTHNISXZDcjZ0Z05nZVpXUlV5RElLTEd6YjRIUlgxckhzbFlFT19TaVdncXZ2X2FJSGRxbWwwQmxBMG5tdE9VNF9MVVhTOGoycTlwOW5WUXQ3bEJaWGJqaXhRTG5zU3dqWDNqREZoUmlmbzZqZVJqeVNHblU3V0FJeFFUSkcyaVZKT3pSbXhVc3EySVBSVkxCaHV5UU5Zbi1sZw?oc=5",
+   "date": "Fri, 25 Dec 2026 10:25:53 GMT",
+   "vu_le": "2026-12-25T11:30:47.783186+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "FullBeauty reaffirms 20 million dollar tender offer commitment in proposed DXL merger - FashionUnited",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVUhJRmtyWVhKRXhOUlo0RHNGbW1LbXZJT21KdExRbHVmV014QXV1eUVVTkxPbHJtVm5KeG5vZ0NHem51RzlweEtmcVowS3NJS1dpU0hvZG04SWN4eEk4OTJCTEhSR1RoSkpIY0lncENGLVBOSDE5T2hTblFrektMeC1RTU1aSmNfLUZzbUthbjlBX1V4WFNEQ2hBeXpZVFVIV29WeVFSSjFXSnkxaFY2c0JSMTJrNDhsd29zU3RLSlB2UmdKZGlEQXdCNkE4cXBESXQ0UTVB?oc=5",
+   "date": "Fri, 25 Dec 2026 05:31:59 GMT",
+   "vu_le": "2026-12-25T11:30:47.783186+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Apollo Micro Systems to acquire 41.33% stake in Premier Explosives for ₹1,550 crore - scanx.trade",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWS1xVmYyTnF3emlySmZpcll3bl8wNVduZzM2dHBfazhpd21HRVVZcVViTFJXMlpuX2dnZW1yZ2ltam5YT016Vy0wWFFtbGFnNUpXSmFFVE1ZYTBLLW1jOFFEYi1rbTNNa1FjWFFud3FJbFJleDVSeGJ6OUt3U245UW1aanBEc0ZBU2phaW1BeFBBbVdkaE4yM1g1TnlNdUg1Q3Uwa1UyQ09vdVpBTkVVVWZORDdRa2docUdiMUk2bGMtZzVMRW9IQzFxaFJKdw?oc=5",
+   "date": "Thu, 24 Dec 2026 22:52:16 GMT",
+   "vu_le": "2026-12-25T11:30:47.783186+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "XIFR Stock Nearly Doubles In Value On Ares’ Acquisition Deal — Retail Calls Offer A ‘Steal’ - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZV9xU3daSTc1NVl1dEUtUW5BOW0yTDJQajNMdndaS0FWUk1RY1ZYNmhfTlNnU3YxeGc2QzZ6blFBNE84d2Z2cFlDdXFQTFJlaENmbU16TlJqOXZmbTdGR2pTZGppdExmQ2ZKSjhTWmI5LWItX0pUd0hqZkh4ZkNEamY1a2xhRFhqQWUwbVkxZ0s3dzhDNUI4b1VmTFVmYV9VaC1Ka3NtWGtSaU85ekNlOHBXNE10TnAtNFo4NzZ3TWcwbTYwdXB2NmQ2REZfOFdnZ2p1YVcyZFJuNjhhdk0tbWJmX00?oc=5",
+   "date": "Thu, 24 Dec 2026 15:11:00 GMT",
+   "vu_le": "2026-12-25T11:30:47.783186+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Aena Stock: An Irreplaceable Asset Priced For Perfection (OTCMKTS:ANYYY) - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT1lkU2lXMUx3d2k0ekRERDdFYnlsNHVrMDRrZzRCM055dHVsOVYwZnZoOGplbjctcWswc21Eejc5Q3VtRWI3eWRoeGU5aThLbG1WZFRTMkVDb1NOLUo2X3Z1Wl9UbW1WY0ZlLU95U0VlZlhHTk54ajQzbVhiN21vR3NDMEF1V091Vk1jTUlYOHBSVXBzeU42dkZLVnF1YU1UakFLY01hM1NEamtoNmc?oc=5",
+   "date": "Fri, 25 Dec 2026 10:30:33 GMT",
+   "vu_le": "2026-12-25T11:30:47.783186+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOXhmQjI2bVZ5eWhqUDZfemd6c0NXRWdSQ1VVT001NllsRWlkU3p1SG1IVjdaVUlqbEN1YWNHNEh3ZnItLWFHVlFKbVE0MFRhaXVoUThtREZiOFd3dEo3Z0VkVElaZDVnZ1BMOEZ2dnJKMGgwWENKQVAzX0phYllXVWJUUlF1Z29tWVhFLXVxSXY5Y3JzeERreG5Zdk1SbXZZa2R6UGxmV2drQ1FiR2FDaUJtT2Q?oc=5",
+   "date": "Fri, 25 Dec 2026 04:41:20 GMT",
+   "vu_le": "2026-12-25T11:30:47.783186+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top 10 Economic Insights For 2027 - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iQ0FvU3dBQ2hJNlBSS3FsX2FrbUpZVldVX2ZsY2JXZUJvZExLcmVVZGpESjJtZ2NEYlZ1OWJGeHNQMW8zLVJVSk92SDc2UFdTVVA3el9EWEJPYkJ3V0JsUTY1X0hILTA2QU9ubGtuZl9CbE5aNWhEaTR3?oc=5",
+   "date": "Fri, 25 Dec 2026 06:20:00 GMT",
+   "vu_le": "2026-12-25T11:30:47.783186+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qMW1qUzUyem9ZMXJuMWtFeEs0V05IdVJBcU1VVTdMTGYwcTFkZnFtS1BxR2VSMlhlczlBRXlfSS1tSHlmLXFGME13UWJwYXFPWTREX1ZTWHlHek9pNHczLWVtQWVFNEFGQ194dlozOFFhQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-25T11:30:47.783186+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "US stocks rise to the finish of a second straight winning week - seMissourian",
@@ -6348,88 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW0yYy0yLUtzczhFYzUwYTFCc0RNUE1tZXZrTVNSWDA1MWlmUXg4THhoYmNQeHNBY21peVFFelNSZ2p2M2VYMDNWZVV5eVhKVFpfUzRyeWJuSVo3TTNzNmRTQ1F3RmxyVVdBVDROX1hRWmdVZFZiZ19rZy1PV2VvVlFVSFUxdFh3TExHUlE5TzNlXzVveUhfZGE2WnBRZnVMSlNHMlBMRUxfbWVVUUE?oc=5",
    "date": "Thu, 24 Dec 2026 19:05:01 GMT",
    "vu_le": "2026-12-24T19:10:53.025912+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ3FUbjhNVFV0ZVRyaFdzeGhxRDdPZGlJenFDcHF0TTRuTFA4RW1fR081UVRObzJqUEVEWWNDaXRfdVd2dXRvSFVveDJJTUZoWE9EM1BKR0RrOC1HUWZ3QkdETUlaZDBpSnpIRE1aLTdJQXJiOVBIYURmaVZ2di0wZXptTGJ5ekRmWGZYNkR5ejdZNGUza0pmSkczM3BSOHZGcVQ0TVVaN0tmVmZmTF9QZU5vYlVybEUtRU9aeWltQl9lcll0MGJEcUM0NjZfdjJqNUsw?oc=5",
-   "date": "Thu, 24 Dec 2026 19:01:00 GMT",
-   "vu_le": "2026-12-24T19:10:53.025912+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "This Crypto Executive Just Warned That New AI Stock Listings Could Prolong the Crypto Market Slump. Here's What to Buy Now. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQN0ZibjBfc25tSm45TkVxbXVLbUd5Y0RSTlZhbi1kaW8zamIwQnVZM1VEVjFXTTF0LVo5cDJMZktjcXYyTHpfdDhEcmpIWmNFN253eTlTWjlGUkdKSlRta3h5eTRFTFZOX0RIZU9TYUxScW5QaWFHaDRTRWtoR1FjUTV5NTRjRjBfMnVwRjJYdGRoanhFRkJaVl9KVmQ1R2lhN2ZMTTdqeHAyU3BYZGJucS1EQm1qWENhYkpsZFhpLU1vcWtjQWR4TVJaUktCWmRCc1FIaE5CR00yQUlfcFRCUE1BUTVzOHpONEdhMzBzc0M4RTdjWHMybjZR?oc=5",
-   "date": "Thu, 24 Dec 2026 19:00:03 GMT",
-   "vu_le": "2026-12-24T19:10:53.025912+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 24, 2026 at 3pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjhuT2pPcDF3amRicWdCdWUzaHVYMHhxYU5ONFMwRC13YTdrVUNkaEpjWndmbTVMUWtqZURfRUVVQkFLamJNVWhiWXRJRWVDeGlWZGZ0VG9vS0Q1d3R5d0YtY2FPcjg3QVJlQ2h0T0VBbzRKLU44ZTVyU0gxbmNITG9lUHBaVGJxYmllX2RtTXRqTTFTVm1BaDlJZ2d1QWhiSkxFSTNZN2xtLU5taGpUemxDWFk?oc=5",
-   "date": "Thu, 24 Dec 2026 19:05:00 GMT",
-   "vu_le": "2026-12-24T19:10:53.025912+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaE5rNGtVZ0FMRzNhYUhYVDNqY2lvTkkzV3lTOU1uSm0yWTRaTlY0WE5oNFRmVlVsS09XMWpzVFFLdTVEWmhRc0Zjbk1ObUdUXzZzU015X09hNDlwWUdxTy05N19CWHc3YVBIUklUNnpRYlJoaE9jcVVxNnVqeTBhbHpYQUdFeGlxZUJvX212M2MtMVZBY3U4S0ptVG5GcHNaVmhKTUxGWHFHUDZFaW9hVEtlOS1EeU8zR0IxUmstQzg3NmNTUHRiYnN3?oc=5",
-   "date": "Thu, 24 Dec 2026 18:45:02 GMT",
-   "vu_le": "2026-12-24T19:00:39.552586+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "NHK merges two units to unite content and events by April 2027 - Dealroom",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUWpLQ2d0bnFwYUdvNGc1Rl90NjZKZE5UcC1kamZxczdtRlppR3JOZkNPek1wcFhzYXdwSkROVkFha0t6cm5ncFBMcUJqMUp3WDExbUxPZVZTTEJXSzhvNF82S1l0V2tGRFVLWHlibkFRcUt6aEM2YjRaOU1CaFllVnpVbTVvM19OLVpJMWw5SnNmV09pcC1uQW5wZFA?oc=5",
-   "date": "Thu, 24 Dec 2026 18:55:02 GMT",
-   "vu_le": "2026-12-24T19:00:39.552586+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Midcap defense stocks: valuations and outlook for 2027 - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc3ptejFxQ0lGem9VLXpPUWVuU3FzWTk0R19rNVJuY1VNVnJnYzFrS1d0LUdBY0pURDNBVGFIUXJ6VFZGZDZTemU0QU0ycmotVUpiaDJGb2FISWlYOWFzdV9IQU8xVE9CUkdNNmJvS0V3VHBXbjZSV1pLRG1Edm0yQ29ULWRleFhteGxMOTZEOTRxOUlzaElZQ2Z4dWFTWFBkSFprN0tTRU1vZVFCT01KcXJKLVYydw?oc=5",
-   "date": "Thu, 24 Dec 2026 18:21:56 GMT",
-   "vu_le": "2026-12-24T19:00:39.552586+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "S&P 500 Year-End Rally: Why ‘Normal’ Is Good News for Stocks - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRktMWFlWOGNUMTd3RndFZkVPVmpBeGhtUHFHUlA4ZEV4YUxzd3hNUmo5UHhOcHRjLWtoSHRfQXJSektNaHhCeEx3aDAwYmFiYkE4SWZrY0JLRDFyM2VaNmpwZTVIM1lfVVExZTRuejYwVkt6U3RCangydTBqRXpveXlDdEJfNWFPOTU2eWJ4WktodUVfVWNSdg?oc=5",
-   "date": "Thu, 24 Dec 2026 18:26:00 GMT",
-   "vu_le": "2026-12-24T18:50:37.732329+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 Eurozone AI Stocks Backed By Chip Packaging Demand - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdV9IOUhZZ0ZMbTRXb181YnBXMkFMbi02SUU3WldISHdrRDRRcndDRXhRaExVd3hBNnA3QkxnR2E5Tzd2c1JXWUFaYXNKUHJPU1dCUEo5UktQc2ZQaGpWa0lvWGpQc212OHNHUS1OU3ZuN1dZRGQ5UkkxVmpzQ25LRF9KSWFwMUF4Q0xXaVF2Qk1fZmhvbWc?oc=5",
-   "date": "Thu, 24 Dec 2026 17:10:24 GMT",
-   "vu_le": "2026-12-24T18:50:37.732329+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com UK",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRFNubnBNaWcyMkc2R05NRHlZeFJDMFREcXVUQk1TdmVoaGtpaTBCMUgyZ3lrTDVFQjBjVDhmWVhQQUFmcEFfY2FSRFJWdUg1TEZlRFJHUkJUVVZvSnFzS2VHTDFBYmFQTlRNUzZoRkVncElsbjBrX2RpMWl6cWppMEFLdW9Pd0xqaHpYc3RVSXJaRWxIYjNpa0IxdjRZQ2h4d1ZFbjNtR2tmWTRuampkZ2FyUHE?oc=5",
-   "date": "Thu, 24 Dec 2026 18:22:00 GMT",
-   "vu_le": "2026-12-24T18:50:37.732329+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Coinbase, Circle and Block compared amid crypto equity rebound - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZVNRa2xuc2FjY0V3eDJQZURXUzRxZXo4dzltQWpSYzVITTc0NHc3T1ZhWUdJenhKQldHZzhXRjV2X3BEMzVfN0NJY291YTRFZXYxVlg5UmU5WHQ4TThzS0x1VnZqc29lMjBzejVRY2VXQk9uVnpvVmdxcWNhSnZVNnVEZ3hKRTZZRWliX01rb1lCbzhTQ2NlbzFrcDY3c196bkE?oc=5",
-   "date": "Thu, 24 Dec 2026 18:39:42 GMT",
-   "vu_le": "2026-12-24T18:50:37.732329+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTJWOUt0cWhYbXVxaDhod1pUZ2ViczdEQTh1d19uaDNNeGNyckc2NnVmaUtwRFp5bHFtSUVTdlItVHI2OFRnM2xsZXR0eFVYOEFKRGdWSXN0Z2huV0hqOV9ZMHBGT194MnY4NEVTRThTODdGUXE1c0JVUUw3bzFuNHlPTWg4dkozdnN3MDlYVHF0bFRhMGxTTERmVFdzZGZieVk5YnB3?oc=5",
-   "date": "Thu, 24 Dec 2026 17:40:00 GMT",
-   "vu_le": "2026-12-24T18:40:42.258986+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

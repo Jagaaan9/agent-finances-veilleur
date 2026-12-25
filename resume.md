@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47034.93 EUR, jour 2.21 %, mois -13.66 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46970.7 EUR, jour 2.07 %, mois -13.78 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,17 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic vaut 2 100 milliards de dollars en Bourse, un record en clôture - Mediaterranee
+- [Anthropic (FR)] Le CNRS débranche une vingtaine d'applications jusqu'au 4 janvier - Mediaterranee
+- [Anthropic (FR)] Le ministère de l'Intérieur coupe les mails de ses téléphones de service - Mediaterranee
+- [Bourse de Paris et Europe] La Bourse de Paris clôt en hausse lors d’une séance écourtée - www.prudencia.media
+- [Rachats et fusions] FullBeauty reaffirms 20 million dollar tender offer commitment in proposed DXL merger - FashionUnited
+- [Rachats et fusions] Apollo Micro Systems to acquire 41.33% stake in Premier Explosives for ₹1,550 crore - scanx.trade
+- [Rachats et fusions] XIFR Stock Nearly Doubles In Value On Ares’ Acquisition Deal — Retail Calls Offer A ‘Steal’ - Stocktwits
+- [Pays émergents] Aena Stock: An Irreplaceable Asset Priced For Perfection (OTCMKTS:ANYYY) - Seeking Alpha
+- [Pays émergents] NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News
+- [Pays émergents] Top 10 Economic Insights For 2027 - Seeking Alpha
+- [Crypto] Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin - BeInCrypto
 - [Marchés mondiaux] US stocks rise to the finish of a second straight winning week - seMissourian
 - [Intelligence artificielle] Qnity expands Taiwan footprint to meet AI chip demand ... - eeNews Europe
 - [Défense, énergie, matières premières] [2026 Stock Market Year in Review] September: South Korea | OpenAI Tailwinds Push Stocks Toward 7,000, Then Rate Shock Hits After Chuseok - www.theconnectmoney.com
@@ -447,16 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Did Iran use smuggled Nvidia chips on its drones to target US bases? - Al Jazeera
 - [Crypto] XRP price at Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood
 - [Crypto] HYPE price on Dec 25, 2026 at 3am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Why Is Anthropic Stock Up Today? AI Buyers Drive a Record - FinanceFeeds
-- [Pays émergents] India's GCC Market: Growth, Trends & $250 Billion Opportunity - Kotak Neo
-- [Défense, énergie, matières premières] NVIDIA Corporation (NVDA.VI) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] China’s bitcoin mining ban could reach factories supplying BTC miners worldwide - CoinDesk
-- [Crypto] Dogecoin price on Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood
-- [Banques centrales et taux] The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm - TradingView
-- [Banques centrales et taux] [Chronique des marchés 2026] Édition de septembre — International | La Fed relève ses taux pour la première fois en trois ans… le Nasdaq signe un record historique - www.theconnectmoney.com
-- [Intelligence artificielle] Is Trump’s New AI Chip Law About to Trigger Another US-China Trade War? - Modern Diplomacy
-- [Rachats et fusions] FullBeauty reaffirms 20 million dollar tender offer commitment in proposed DXL merger - FashionUnited UK
-- [Pays émergents] S&P Global's Africa Ratings Stake: Does 26.1x P/E Add Up? - JournalArta
-- [Crypto] Bitcoin nears $50,000 in holiday rebound as oil prices slip, tech fears ease - Anadolu Ajansı
-
-Sources indisponibles ce passage : 3 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)
