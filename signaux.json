@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T15:00:41.913664+00:00",
+ "mis_a_jour": "2026-12-25T15:10:49.397844+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46227.48,
+   "prix": 46136.53,
    "devise": "EUR",
-   "jour_pct": 0.45,
-   "mois_pct": -15.15,
-   "volume": 87.47423357,
+   "jour_pct": 0.25,
+   "mois_pct": -15.31,
+   "volume": 87.87665471,
    "volume_relatif": 0.42,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Chez le créateur de Claude, des IA auraient pu déjouer la surveillance - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHpxNjVaRHN1RWlkYkMtTm11SU10VFA4NVdTQm41Mm9MVzBDd3A1LXowZ3pzX3QydFFESlpVNmZveUFFUWREc3VMTmxQSkY3N1VJMVRndF9DRXhKVzczYXJyQ21oZVh4aHFuNmNBb2YxRXJrNW9OZjVMb1FGTlRXeEJwMXZYVlpBNVRzNkJFXzZTVkJaMU8tcktFR2Y3VFU5SjAzeWItVmxuLWRvcHhjbklB?oc=5",
+   "date": "Fri, 25 Dec 2026 09:00:15 GMT",
+   "vu_le": "2026-12-25T15:10:49.397844+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQVWI2UWliejQ5Q0hOVzBPY1c1S0RvMnUyVHIydjJRWXV5LWs0TlFBMk5XVS1OSW1Ka3ItSFBENnUxSzltTU9vWGtyWlowamFMZkJPckpCNHdlR0h2ZjlaeHZMWVE0UFpMRzd0OS1VWWxURHQwT1NHR3JhcHp6djVVQmxsVW9BM2ZCQVYtcWpsWkM4TEt5VjkyQUxsRWQ2aW1FS04tay1Md0MtZ2J1NVJFVzA1OFZER19ucWpicGE5M01DMmk4MTJPeGFNMk9yT3k5LTE0N0JrelFEWUUtYVNyTjhMS3JPNVBVcFkxaTJNQmJyOXUxdHhqTy1fSE1hRm1iZ2tJcHkxZDMybVV0YkhIYWRic3FfaTVSREI1NG9KUVkxTnhlUVJ3dlN2VHYzQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 14:32:49 GMT",
+   "vu_le": "2026-12-25T15:10:49.397844+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 25, 2026 at 11am EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX3VEWHB0dEw1RjBJeXhlVnB6VXZldVZhNzdDVlhTcDA5RjlnX1NxTkRzT1l3eW9QVWstZDd2WkRZQU4wWHd5MTY4T0ZQWDBucjJBNEZyNmlwVHViYlllb2x6cUh1T1lSZ1VqOG5EcnJHZE13RDhtWlRLX1ZYM20weWZVQ3JYeFdvWjF4RmROangza1ViVFo2UmRZdzhwNG9JdV94ZzltbjJPelVDMzNsNG1ob3Vkdw?oc=5",
+   "date": "Fri, 25 Dec 2026 15:03:56 GMT",
+   "vu_le": "2026-12-25T15:10:49.397844+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - 24/7 Wall St.",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRzRaUmRqblBhc3Zwb1BtOGNFcUI3RDNuSEFVaUViMjR4cVJkOTJ4eFZFTnNxdjdjVkZtXzFhdl8wV3lkRWxiR0Mzdk90YmlQSUxXWFVyamR3azdwbC1JcVhrSFhJWXBkcWFBZjAtY0Q4MVZ2eFNRRGxUdmNuY2xneHpDSnJfVms0ZTFhOHBZdzJKcE5yTHRYVC15MTBjeExNb1NSeGxaTjYtaFRjLVhCcnNPUU5EMXFSLVp0b3oyY0duVXk4aW5nOFQ2S18ydjNvb2VZdDZaM2NnSTZyaVFrMlU1cGZUVWtBSnhSUF9LNnlzQXJyZFlHM0hMbS1Ncl9Rd1gwUDE5ZWV6UUppNFg2cnBaaXk0MkpyYTEyYXdrRQ?oc=5",
    "date": "Thu, 24 Dec 2026 22:32:14 GMT",
    "vu_le": "2026-12-25T00:00:49.148326+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Anthropic Stock Rally Hits Record $160 With Claude AI Launch - The Cryptonomist",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YRjF3S3EtSjVCc0ZOYTJuVmNLZWhlSGJVZ20yYWhYTWhOUTAzRHc5NHpHMFMyc0VJak85eVppeFJESlBfOGlCTlFoeUZldWs5djFMa2xNdlppNmNhYVRjRzh2STY5aW9vTnFIRg?oc=5",
-   "date": "Thu, 24 Dec 2026 17:53:34 GMT",
-   "vu_le": "2026-12-25T00:00:49.148326+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVRmVGpJVVV4c2tWLWlEbUtwbUtNLVg3bGRWYjlVUEtCVmlMYXNRbzFUTzZkcEF0eE53LUltS3JYeFVBTVU5OF9DaUdyamZFTld3QWM1R0I0OTNBbWNYc1ZabVZvbGs2Tlp5TnhWRUhkLTEwRUZ0cnFNZTNhcTR3alZEUmtVOGpraXV2dGNtVllnckFpYklQWg?oc=5",
-   "date": "Thu, 24 Dec 2026 12:30:00 GMT",
-   "vu_le": "2026-12-24T23:50:39.939740+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "TPG Mortgage Investment Trust completes Cherry Hill acquisition in cash-and-stock deal - PropNewsTime",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSVRUZVJxZE1jeTZjcm14RmdYZmNJdjVjdUN2YTVxYWRGc0M5TTZRVDFvY3ZfWFRXSEE4dURRU2FUQVdrNlFIblBUUURJNHNHSGpQdEgwWjVnOWM4T2NYa214Smd6Yk1CeEIzOG55SXM2UWZOX0FxSWctUG9lQzNjblJGeUNuaGdRc3Y4ejlEZm50NFhYZV91X18zLTB2Zjgtd25ZYkFPaUJTSWs0WUppNEZvQmdlVzdTUV80alVqXzdDZy1oU3I0YjIwUFp0NlNNRXVIVA?oc=5",
-   "date": "Thu, 24 Dec 2026 23:45:00 GMT",
-   "vu_le": "2026-12-24T23:50:39.939740+00:00"
   }
  ],
  "erreurs": []

@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46227.48 EUR, jour 0.45 %, mois -15.15 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46136.53 EUR, jour 0.25 %, mois -15.31 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Chez le créateur de Claude, des IA auraient pu déjouer la surveillance - Mediaterranee
+- [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
+- [Crypto] Dogecoin price on Dec 25, 2026 at 11am EST Crypto Prediction Market - Robinhood
 - [Anthropic] Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - 24/7 Wall St.
 - [Bourse de Paris et Europe] CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Ouzbékistan : le président annonce des privatisations bancaires et des introductions en Bourse en 2027 - Le Revenu
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Le rebond du dollar canadien marque le pas sur fond de forte inflation américaine et de baisse des cours du pétrole - www.tmgm.com
 - [Banques centrales et taux] L'euro est confronté à sa plus forte dépréciation depuis plus d'une décennie. - Vietnam.vn
 - [Chine et Asie] Here's what's in the China chip curbs bill Trump will sign, World News - AsiaOne.com
-- [Chine et Asie] BYD's Hong Kong Shares Plunge 40% This Year as Noted Short Seller Burry Bets Against the Tide on Valuation Lows - BigGo Finance
-- [Petites valeurs en croissance] Fidelity Small Cap Growth Fund Q3 2026 Commentary (FCPGX) - Seeking Alpha
-- [Petites valeurs en croissance] Weekly Markets Wrap: Stocks Rise 1.7% as Communication Services and Tech Gains - Morningstar
