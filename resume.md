@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46261.1 EUR, jour 0.53 %, mois -15.08 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46223.15 EUR, jour 0.44 %, mois -15.15 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic stock soars past $2 trillion as its AI agents put each other to work - Investing.com India
+- [Chine et Asie] Chinese stocks face worst weekly decline in two months as Trump threatens tighter AI chip restrictions - Tekedia
+- [Intelligence artificielle] The 3 Best Stocks to Buy Before the New Year - The Globe and Mail
+- [Petites valeurs en croissance] Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News
 - [Anthropic (FR)] Forget Anthropic: Broadcom Has More Riding on the METR Audit. Here’s Stephanie Link’s $60 Billion Number - TIKR.com
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
 - [Banques centrales et taux] Prévision EUR/USD janvier 2027 : Fed, puis BCE 8 jours après - Admirals
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] SMBC eyes over 51% stake in Yes Bank, plans Rs 40,000 crore capital infusion - bfsi.economictimes.indiatimes.com
 - [Rachats et fusions] Darrois: a major French law firm targeted by hackers - FrenchBreaches
 - [Pays émergents] Harbor Emerging Markets Select ETF Q3 2026 Commentary (EMES) - Seeking Alpha
-- [Défense, énergie, matières premières] Prediction: Defense Stocks Like Lockheed Martin, RTX, and Boeing Are Set to Soar in 2027 - The Globe and Mail
-- [Défense, énergie, matières premières] Can A Santa Claus Rally Lift Wall Street’s 2026 Returns? - Forbes Middle East
-- [Défense, énergie, matières premières] NFLX,NVDA,META,GOOGL,AAPL,AVGO,SNDK,MU,ORCL,TSM,MSFT,SPCX,IBM,INTC,NOW,BRK-B,AMD,AMZN,PLTR,MRVL | Stock Prices | Quote Comparison - Yahoo Finance - Yahoo! Finance Canada
-- [Anthropic] Own Amazon For Anthropic? Its Stock Has Paid Little - Trefis

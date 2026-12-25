@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T19:10:40.437549+00:00",
+ "mis_a_jour": "2026-12-25T19:20:41.241458+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46261.1,
+   "prix": 46223.15,
    "devise": "EUR",
-   "jour_pct": 0.53,
-   "mois_pct": -15.08,
-   "volume": 97.68372818,
-   "volume_relatif": 0.46,
+   "jour_pct": 0.44,
+   "mois_pct": -15.15,
+   "volume": 98.03387752,
+   "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic stock soars past $2 trillion as its AI agents put each other to work - Investing.com India",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUnFPYVhPNjhPcEM0SWFXd2dQa2Z4WFJITHd6MjV0WVFTbFdnQlQyVFN6SE1TRGg5WEFoMEdxNHZPUlRpMTBIeVFtLUppRnQ4eVdtYnpPcHNmZmJucFBGdTlHYVRLaU9DV2pwQkc2aTNrSEZ4bE92bUJNeGJYbzBmVkp2Z0ZwZWhrUUNPQ0NDcGRQTGpOTlBYOHExWlRWUlhJS2tiT2cxRFZNY0hvdjRzT3BQalZ3TDc2d0xQVlFzcF9uTVdVOTZ6MlFjMmRSUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 04:25:58 GMT",
+   "vu_le": "2026-12-25T19:20:41.241458+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Chinese stocks face worst weekly decline in two months as Trump threatens tighter AI chip restrictions - Tekedia",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTWpIMWViRGtQTzh4Ylpkd2JxQ0tBZG5KcUR5NEVjT0d1bDBNSmZBekxKWkQwN1dETTA2bGJQc1BDb2NmajZjeXBCcG00U0NxXzNLY0F4aEluNUNZS3pzanNVd2VtbDgxTTZFRklYd3dRYmpMVXdVX3Y5WkdvcElqR21QSWE2S0ptbHRYSTVFT1B2N3A0bUhSYW5VZ3RvVHF1V3dPZUtnVXJvSmpDVTNUcWx4QmdaRXJlWTkweEkwRTlhSW5uQkE?oc=5",
+   "date": "Fri, 25 Dec 2026 14:16:35 GMT",
+   "vu_le": "2026-12-25T19:20:41.241458+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "The 3 Best Stocks to Buy Before the New Year - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTENYMnVvQ29ydmdaS0xOSDZyQ0h1UEhpRV9xMS1xTTMxXzNtV3dJSUVueDhkYVZ1X1NER1FwU0QwTlNJaWIyZTQ0MWJDdzhpVlNvMnhURURJWjZkbFpneFU5a0RIeE96blFQTmUycm5nUS10NWRSYVA2aFZNWTFyaTVTZjJCYWVBVzhxMzc1X3pySXczbko1V1Fib2pta1dJWGRYM2NEODFGRGVuQUFRcG16eE8yd1hXeXY1a0JuWHBYVk5aWVE?oc=5",
+   "date": "Fri, 25 Dec 2026 18:54:33 GMT",
+   "vu_le": "2026-12-25T19:20:41.241458+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Sensex surges 1,109 points, Nifty closes above 22,700 as IT stocks lead market recovery - DD News",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQU5lZUF0cDJFdWtHTGRiN1JDak1IMnNiMnJXVmdlaHJ0ODRSSDVWcDk2SlMydTNFTDhvWmJLOFFMZnM3Mkd2R1RvSnBxeFJzV2tjZEJfYnhHbDhwRk0yNWNMajZBcjZValVMZ2NydlRMQ3pvTDg4bXByV3RfNGhlM19Gd19NWEtsOFJaUlhZZ2FObS1qNG1uTGJwYmp4a0pROExJaF83NThLUURnTHRj?oc=5",
+   "date": "Fri, 25 Dec 2026 04:32:40 GMT",
+   "vu_le": "2026-12-25T19:20:41.241458+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Forget Anthropic: Broadcom Has More Riding on the METR Audit. Here’s Stephanie Link’s $60 Billion Number - TIKR.com",
@@ -6396,34 +6424,6 @@
    "titre": "APPL Containers shares debut at 4% premium on NSE; here's how much investors made per lot - Dailyhunt",
    "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOHlJQWZTWHVFa1NLOUNxSzhTcjNPLTl5QlJWMTdOUHlISTBqSEFvLU9XT1lWNG92MldxUWVrUWVGNGZ3OU45R2I0akc4WHc5dzl3N1hCREtyTTRNakVaZE16bXRubWlrTzdRbVYxMW1zdGFKTmJNZTF5WWh4Zk8xRkRCcDQ3UnhLRGVjbXE1QmtNQ2pFRU83RDdsTzFxVW00YVNTM1lDZFhqbV9TaDRJd01hVDN5cUhuSlgwejhyRkZrX3k5UHRhbkRESUk4OVFrbWVkbTVUZ2UtY0ZBQzZFUEI2bl9BcHZyUElfeGo1M0s3UFpldGJERWRiMA?oc=5",
    "date": "Thu, 24 Dec 2026 10:09:00 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "Carlsberg India makes stellar IPO debut with 20% premium on the BSE - Udaipur Kiran",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVVZzMDVOZW4ycEMxOHRydXREcUItSUcyWGdGRFllSEdXLTM4ckJGRk9GYUVPUUpYNVZtVzRJNHhybVpoamg0Rm92TmI5YkUyWkJOTmhNYUtWNS10SFNnTEJGOEUydmhXY0s3ZWZZUkhjUTVQSGJxZ3FRRFA0T0drUjhrVWY5eExyT3hSdUFlMjNwZ2pxYTJv?oc=5",
-   "date": "Thu, 24 Dec 2026 09:33:02 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Coca Cola HBC (LSE:CCH) Stock May Trade At A Discount Following Its 117% Run - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQUxKblM5bWdUT0otdUFnRV9weUFHcG54X0k5ME5rMloySV96d1dhOXloczNtQWx1QVpqMlBDaDkzbWM5OERuN1M5dVZ0eEVaUnJld2w0MHhMYTJ4SjdlZHM1VEZmdFhjYTF6SFIxcDZxQ252YlVkMHRvOFY5OXpHQjBxRVltc0owbmwza2lQM3ZoZkxkMy03TDZ2WUJMMlIxeDBXdkliSy1VaHpzblRQQTBDZ3hCUHJjQlJxYW0zTzhQUi1oNUZvVjhRV05ubmpxWDNWTEdWU2pPLTV6aFpKQzVB0gHnAUFVX3lxTE9KeDRkX1V3dmcwQ1ZyR2dqSmZzZHlaTmJXRHBWei1QLVNySXF4b2tfNnlkVFFZWFZlSzJzXzBOVGJWUFVHcEY5ZUpwN2hXMmZIS2VqWG1DTEt5LVdRdjRnLXhMY1Npb3VjTUhsM0JabnlaR19pS2Q1OXFvaUhSRmdGcWdidlZKWTFJTUxvVll2aDJjWFY3dUJLWlRnNmJPMV9FUVZSdEZObEc5ZklybVhFN0RRSmJOX3lLbEc0enljNklRWHZPT0c2WnN6T0hDdE41a1ZLODVPTzVlelJKRVdybGdWMTFZMA?oc=5",
-   "date": "Fri, 25 Dec 2026 09:11:37 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Joby Stock And Its $450 Million Defense Deal - Trefis",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZk9BaVRRQ05pUUx5eFRSYlZOUmtWLTBGbWR0bzI1OFdKU09mY2lWamdNNGp3MHd2OEVSOTF4LXhoVkpweWFVVldzeUpKeXZDR0JqaVBLUjFrcXJ6d2FhNUtmUHJjM0FNMHJRaFhlWlVGemtUelpVQUpaaS1vLVNDOVNROUFQcnhsMTdTUGJ4Qk0wQQ?oc=5",
-   "date": "Thu, 24 Dec 2026 17:20:14 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Ro Khanna’s Stock-Trade Defense Isn't Working - Bloomberg.com",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaS1EWjlPUURHVTM5YWY5c0hFd251X0l1OEhYZW5ZSUxGOEJwWDE2QkJYWU1oZlhIanhmdUQ0UzVydWxoTGxqUEVKeEdzekJvdjZQSzI2dUc0N0NwaWczd19qYTZkS2ZBV3p0YWp1aHg3a2N3M0VybVcxcF8wSzlZWXd5Wk9NVHc0VWJSNTluTGd4WUZZaEZDYTlCRVNxRmcz?oc=5",
-   "date": "Thu, 24 Dec 2026 11:30:16 GMT",
    "vu_le": "2026-12-25T09:20:38.384261+00:00"
   }
  ],
