@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46391.87 EUR, jour 0.81 %, mois -14.84 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46529.62 EUR, jour 1.11 %, mois -14.59 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Anthropic : des agents IA capables de contourner la surveillance humaine - Le Revenu
+- [Bourse de Paris et Europe] Wall Street ouvre en hausse avant Noël - Bourse Direct
+- [Banques centrales et taux] Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022. - Vietnam.vn
+- [Rachats et fusions] XPLR Infrastructure stock soars on Ares acquisition deal at $11 per unit - StreetInsider
+- [Rachats et fusions] A series of billion-dollar deals are shaking up Hollywood. - Vietnam.vn
+- [Pays émergents] Indian Stock Market Declines as Global Rate Fears Intensify - Multibagg AI
+- [Crypto] Dogecoin price on Dec 25, 2026 at 8am EST Crypto Prediction Market - Robinhood
+- [Crypto] Bitcoin’s Biggest Mystery: Could Satoshi Nakamoto’s $50 Billion Fortune Wake Up in 2027? Blockstream CEO Adam Back It Might - Yahoo Finance
 - [Marchés mondiaux] Wall Street Splits on 2027 Stocks: AI Rally vs. Tightening Slump - Seoul Economic Daily
 - [Bourse de Paris et Europe] Bourses asiatiques : une séance calme et contrastée pour Noël 2026 - Le Revenu
 - [Petites valeurs en croissance] Oracle (ORCL) Stock Still Looks Reasonable Despite Its 46% Five Year Run - Simply Wall St
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] China Isotope & Radiation Corp. Market Cap – HKEX:1763 - TradingView
 - [Chine et Asie] Macroscope | Why the future of Asian economies and markets in 2027 is K-shaped - South China Morning Post
 - [Chine et Asie] Global Strategic Group Limited Market Cap – HKEX:8007 - TradingView
-- [Chine et Asie] Asian markets mixed as US-China trade truce offsets chip tensions - Yahoo Finance Singapore
-- [Chine et Asie] Qiniu Limited Market Cap – HKEX:2567 - TradingView
-- [Chine et Asie] Zhitong Statistics on Abnormal Fluctuations in Hong Kong Stock Connect Holdings | December 25 - Moomoo
-- [Chine et Asie] Wall Street ticks higher on China trade truce extension ahead of holiday weekend - Daily Jefferson County Union
-- [Chine et Asie] Smart-Core Holdings Ltd. Market Cap – HKEX:2166 - TradingView
-- [Chine et Asie] Is this the end for Nvidia in China? - AFR
-- [Intelligence artificielle] 3 Winning AI Stocks to Double Up On for 2027 - The Motley Fool
-- [Petites valeurs en croissance] Celsius (CELH) Stock May Be 46% Undervalued On Cash Flow - Simply Wall St
