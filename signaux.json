@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T18:50:42.672474+00:00",
+ "mis_a_jour": "2026-12-25T19:00:57.435163+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46258.01,
+   "prix": 46274.38,
    "devise": "EUR",
-   "jour_pct": 0.52,
-   "mois_pct": -15.09,
-   "volume": 97.33849364,
+   "jour_pct": 0.55,
+   "mois_pct": -15.06,
+   "volume": 97.52694563,
    "volume_relatif": 0.46,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Ares agrees $11-a-unit XPLR acquisition and wider recapitalisation - London Daily News",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN0RYRTJPRWUxLXA1RHhQbzlsaE1FdVBZbmJROGt6cTJCYkFSUjh5YzE1X2dsLWpGUnRaUE56VVBLd09OeGRNZFJndnNaSDRPQ1I0SUt5VmtqR0lIb1F1c1dLdmFodWRWTFo5Qk1ZbjRNSnM0QWxtMDNkaU9Ec25STExLU2NkbUtmOU9PR3dTdVlEYmNKY2QyNF9zSQ?oc=5",
+   "date": "Fri, 25 Dec 2026 12:33:13 GMT",
+   "vu_le": "2026-12-25T19:00:57.435163+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Climate in 2026: Falling emissions, clean energy growth and legal victories offer hope - Moneycontrol.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTmkzSlpscXhweU1FOWh0WG05MjB5dkRTY19abmNwaDBLZEdwWWN6cWZIZlk2ZUlwRG9BNWpFcDhsVFVDMHZYcXRTcWx2MFJ2SURJcW5wY2hyRjZwOEJVcUZwR1R2VjhlckFReDNWYlFPdW92QlM4TzVlYUJLR0tiWm83aklqWFAydkdVOENJTlBQTVR2QU1VU3JyYnRYLWczZmdVZnZsWHB4NkNoYzBRSE41Z3NuOTQ5Q2o4bFBSOWNLa3B4YnpCcm14cm9ucXY3NDRuUXBGVmwyT1lkTnfSAd4BQVVfeXFMTk5pM0pabHF4cHlNRTlodFhtOTIweXZEU2NfWm5jcGgwS2RHcFljenFmSGZZNmVJcERvQTVqRXA4bFRVQzB2WHF0U3FsdjBSdklESXFucGNockY2cDhCVXFGcEdUdlY4ZXJBUXgzVmJRT3VvdkJTOE81ZWFCS0dLYlpvN2pJalhQMnZHVThDSU5QUE1UdkFNVVNycmJ0WC1nM2ZnVWZ2bFhweDZDaGMwUUhONWdzbjk0OUNqOGxQUjljS2tweGJ6QnJteHJvbnF2NzQ0blFwRlZsMk9ZZE53?oc=5",
+   "date": "Fri, 25 Dec 2026 17:44:50 GMT",
+   "vu_le": "2026-12-25T19:00:57.435163+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaU1rTlBKaDByR1d4RmtQdE1zSzQ5SnJYY29QSzNHMG9hVXJpZ3doZE5kS0NodVdGajZKN05YSV8wVFJMbEducTJIUm5jNXhvQVVaZGVvQUtHLTJjOXpPcGczU3BJYm9GdFh3OWVXb3ZLUEg4M1ZWQXgwc20xMlc1Znh2STI3eE93NWQ1Q1NyVldWNTUxcGFILUdRaWlob0NjLTJqXzJNZVJITXl5WXBreTNaQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 15:20:00 GMT",
+   "vu_le": "2026-12-25T19:00:57.435163+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Two Market Experts Look Beyond AI Winners for 2027 Stock Picks - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53bWJaaG5qV21hR1dRNm4xUDBsSFo4bkFiTzRCbG1iRWlPTktzNDRvejRwV3hScXJfT201TUJ3eWV0OXdwcnRMYTJCU1Q2TTNjN3lUQlcwdE85OVE2cHRBUg?oc=5",
+   "date": "Fri, 25 Dec 2026 16:32:57 GMT",
+   "vu_le": "2026-12-25T19:00:57.435163+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "Asian stocks mostly decline as AI shares fall following a retreat on Wall Street - 朝日新聞",
@@ -6397,35 +6425,12 @@
    "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11R2hrMjI3R3lpYjBLenJsdWFURlVRZXlJbWdUMUwtdWtwQVU5NkZGcXByc3VnMlc1enFqajdoa041NEFEMC1CelZTWVo2UEJiUW9SZ0V1U0ZaVzFYY01YMkRWNVREay1xSDg3Q09GNHJVcmc3SVFF?oc=5",
    "date": "Thu, 24 Dec 2026 14:25:38 GMT",
    "vu_le": "2026-12-25T09:00:38.811391+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "China threatens 'resolute' response as US moves to curb AI chip sales - Fox Business",
-   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ldDVFVy1EVmJ0VU5sY2VKOWFBemk3VnFvXzdaS05CaDNmdlpBUVhZaDltSktsT0NKZk1MaWtnWjVHZlA2bWhraW5ERFFaN1Rsdjl3YXRrTTMzOFE?oc=5",
-   "date": "Fri, 25 Dec 2026 07:33:18 GMT",
-   "vu_le": "2026-12-25T09:00:38.811391+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Global Investing Outlook 2027: Top Trends and Risks - Barron's",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzEzcENPMDI1ZXNmOGdoX1pyX0k3T09HQ1piRDVUdHVkOXZPczAtSjhlWXZnZ2NVYzM5ZTBxclUtVERuZ0hjYUVIb2s4aFV5M1pPWW8yNm9qQ2RKMXp6WEYyUmZwbV8xdERhb2hDeUVoeWowRUxYU1Z1YlBGOUJ3WGp3bzZFUmhJMzRkYg?oc=5",
-   "date": "Thu, 24 Dec 2026 11:55:00 GMT",
-   "vu_le": "2026-12-25T09:00:38.811391+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "DEG’s 3xG Fund secures more than €80m in commitments - Africa Private Equity News",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS09xUEkyZkVOMlktU3NJTlplUzkzWWlIQ3d0RWs1ZTBqeU9EVllTMnFXWmdGU3ZVQnFoN2NNTGk3dmZRNG8tOWpnTkRjY0NRSW5kNTA5ZVF0YWZ2NGxQcE8ybGEyd2JLRlhXZ3JjOHRhcmhFbGVPN01fNTVLbWFyQWRwTQ?oc=5",
-   "date": "Thu, 24 Dec 2026 11:04:59 GMT",
-   "vu_le": "2026-12-25T08:50:41.452381+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "International fund rankings: Why last year's No. 1 is now 50th - Value Research",
-   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ0tOeEstZDA5a24wMllkdFZLWHNRdmFUS0RDYkVKcnZ1NWx3SEpwTDdoWF9RaHB6OFdRdXZRbWh4WUx5dmJOZlNZVmtTWEk2STl2ZTlKWUxHdnNlYWJFYnYzdkppVGtvTWdiNGU5Y2NlV3djaXJXT2hlaXE0d2xqdl9JNkN3Z0RISFZlaw?oc=5",
-   "date": "Fri, 25 Dec 2026 01:00:00 GMT",
-   "vu_le": "2026-12-25T08:50:41.452381+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests",
+  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
+  "actu Introductions en bourse: HTTP Error 429: Too Many Requests",
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
+ ]
 }

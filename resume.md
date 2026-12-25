@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46258.01 EUR, jour 0.52 %, mois -15.09 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46274.38 EUR, jour 0.55 %, mois -15.06 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Rachats et fusions] Ares agrees $11-a-unit XPLR acquisition and wider recapitalisation - London Daily News
+- [Pays émergents] Climate in 2026: Falling emissions, clean energy growth and legal victories offer hope - Moneycontrol.com
+- [Pays émergents] Think Emerging Markets Is Just Asia? Think Again - Seeking Alpha
+- [Crypto] Two Market Experts Look Beyond AI Winners for 2027 Stock Picks - BeInCrypto
 - [Marchés mondiaux] Asian stocks mostly decline as AI shares fall following a retreat on Wall Street - 朝日新聞
 - [Marchés mondiaux] US markets today: USA Rare Earth to MP Materials—why rare earth stocks are rising amid Santa rally? Explained - Livemint
 - [Marchés mondiaux] Wall Street rises on Santa rally hopes; Anthropic closes at record high - 헤럴드경제
@@ -454,7 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Bourse de Paris et Europe] CAC 40 bloqué et trêve de fin d’année : Comment se positionner avant le rebond ? - Bourse Direct
 - [Bourse de Paris et Europe] La Bourse de Paris termine en hausse avant de prendre congé pour Noël - Bourse Direct
 - [Banques centrales et taux] Le prix de l'or mondial se redresse, les perspectives pour 2027 restent fortement sous pression - Laodong.vn
-- [Intelligence artificielle] I'm Buying This 1 AI Stock in 2027 - The Motley Fool
-- [Pays émergents] Global South should adapt, not blindly copy India's digital governance model: Drexel University professor - www.indiagazette.com
-- [Pays émergents] 31% ROCE, 31% off its high. This smallcap wants to make what India’s steel mills import - The Financial Express
-- [Pays émergents] PM Modi shares Piyush Goyal’s article on India-EU FTA, highlights export growth and job creation - DD News
+
+Sources indisponibles ce passage : 4 (exemple : actu Bourse de Paris et Europe: HTTP Error 429: Too Many Requests)
