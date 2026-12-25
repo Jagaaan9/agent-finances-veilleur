@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47172.67 EUR, jour 2.51 %, mois -13.41 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47138.15 EUR, jour 2.43 %, mois -13.47 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -459,4 +459,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Asian stocks rise as US-China trade truce extends to July 2027 - Azat TV
 - [Petites valeurs en croissance] Learn Why The Bull Case For ONEOK Stock Could Change Following Credit Rating Upgrades - Simply Wall St
 
-Sources indisponibles ce passage : 1 (exemple : actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests)
+Sources indisponibles ce passage : 14 (exemple : actu Anthropic: HTTP Error 503: Service Unavailable)
