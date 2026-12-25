@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-24T23:50:39.939740+00:00",
+ "mis_a_jour": "2026-12-25T00:00:49.148326+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -90,10 +90,10 @@
   {
    "nom": "Japan 225 Index",
    "symbole": "TVC:NI225",
-   "prix": 60615.17,
+   "prix": 60434.03,
    "devise": "JPY",
-   "jour_pct": 0.7,
-   "mois_pct": 6.32,
+   "jour_pct": -0.3,
+   "mois_pct": 3.51,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46053.53,
+   "prix": 45946.27,
    "devise": "EUR",
-   "jour_pct": 4.63,
-   "mois_pct": -17.9,
-   "volume": 173.79033432,
-   "volume_relatif": 0.82,
+   "jour_pct": -0.16,
+   "mois_pct": -15.66,
+   "volume": 0.00021591,
+   "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 820556790285,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 617510869561.5231,
     "per": 6.9,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "'No Model on Our Benchmark Has Been This Accurate,' Says DualEntry Co-Founder Benedict Dohmen of Anthropic's Claude. ANT Just Gained 80% in a Month and Hit a Record High - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVXNJWF9wVUNCVUZsZlVSNmVKRGtOV0VsbGlqVFRUdE9hU3EwRDQyTzZnblVjbzBKbE96S0ZlVF9uZVlWMzRGY0VCWXVHeGxiOW9GZUR1UmJvbUhQczBrLXNBVUg4bVR2b0ZudGlKZlRhS1loZGliempJQl9QTjZubnRSdnNwS05xMmVhaW9wcmxzNUtITDZKZUNyMF9ucTJzVzlzVWVZNVZIQkZkOHdaV2VhcGMtQ2JKN0dwQmtGbmdlMlpOdlZlSGhpdzQyWnQwM0huQUJ3QlFFeV9IM3A3Y2hkbG1sTUdLaVBQZzlSVkxmNXNrMFFGcURZWmN1MjlqMWFIaFMtd2hXWms1WmNFN2V4VG0yV0U?oc=5",
+   "date": "Thu, 24 Dec 2026 17:54:00 GMT",
+   "vu_le": "2026-12-25T00:00:49.148326+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcFZMT3lDUzEteGZZRGdpVzVGay1NZTdZcHQya2dXZlRmbHg1bmg1RFBwcnhKZmtnM1dqRG16T1dKV0dBSDJtMVpCMDNFUW1UcVVJYVhOVHhjUEJKUTV2VXBJN3R6V3Vla0VYck5SV1FLVHZGZ1V3MVBVOTB0aVMzUzdJZDdCd25IY3lIN2pLMWltcHNmRHc?oc=5",
+   "date": "Thu, 24 Dec 2026 17:40:05 GMT",
+   "vu_le": "2026-12-25T00:00:49.148326+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRzRaUmRqblBhc3Zwb1BtOGNFcUI3RDNuSEFVaUViMjR4cVJkOTJ4eFZFTnNxdjdjVkZtXzFhdl8wV3lkRWxiR0Mzdk90YmlQSUxXWFVyamR3azdwbC1JcVhrSFhJWXBkcWFBZjAtY0Q4MVZ2eFNRRGxUdmNuY2xneHpDSnJfVms0ZTFhOHBZdzJKcE5yTHRYVC15MTBjeExNb1NSeGxaTjYtaFRjLVhCcnNPUU5EMXFSLVp0b3oyY0duVXk4aW5nOFQ2S18ydjNvb2VZdDZaM2NnSTZyaVFrMlU1cGZUVWtBSnhSUF9LNnlzQXJyZFlHM0hMbS1Ncl9Rd1gwUDE5ZWV6UUppNFg2cnBaaXk0MkpyYTEyYXdrRQ?oc=5",
+   "date": "Thu, 24 Dec 2026 22:32:14 GMT",
+   "vu_le": "2026-12-25T00:00:49.148326+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "Anthropic Stock Rally Hits Record $160 With Claude AI Launch - The Cryptonomist",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YRjF3S3EtSjVCc0ZOYTJuVmNLZWhlSGJVZ20yYWhYTWhOUTAzRHc5NHpHMFMyc0VJak85eVppeFJESlBfOGlCTlFoeUZldWs5djFMa2xNdlppNmNhYVRjRzh2STY5aW9vTnFIRg?oc=5",
+   "date": "Thu, 24 Dec 2026 17:53:34 GMT",
+   "vu_le": "2026-12-25T00:00:49.148326+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - Yahoo Finance",
@@ -6396,34 +6424,6 @@
    "titre": "La BCE devrait probablement suspendre ses hausses de taux lors de sa prochaine réunion, selon Stournaras - Zonebourse",
    "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbXlLb1h5QVRUS3I2MmViVjdlUnFabF9xVURGM3lfSmpGODA5cjZPWTNXcWJoSVZPc05OV1IwQ2dyb3IxMk9XVzhYY096YVl1eXhDdVQ5T0U4Skp0dnYwc3RETGxfZ3F6VmdQVkl4NGJLVU5ScU9YYmtTWXVmdnhYbW9FY2tzYVdRbmZ3SE9FOS1WeUZQVm0zRWQwZWZJazh4YmJLRDlKVWpKRThSVWdRS08wWXZfTXlFaFA2ZnN6YU54ZEpGUzJsX21aR1pXU0p1TGJ6V0NKQ3NVeGJfS1VqRDdWazh2OGFleWl4M1pYWWhJZw?oc=5",
    "date": "Thu, 24 Dec 2026 09:17:20 GMT",
-   "vu_le": "2026-12-24T11:40:42.344908+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "MUFG estime que la Fed pourrait procéder à des baisses de taux agressives en 2027 - IDNFinancials",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLWR3YVo2M3NxWE9mcFhvd0pQa1pHTnR0aXpaUXJxVm5Mc0g3b1NvV1VoMXdaVE4zVzczVTNjWm5QZ1lSZktra1Z5ZzZJemJUdlNQZE94RnFyRXJ0QkdZRVlmWmh0OUw2aHVWenhnOGdySXVCbjVxV0QybUpjb094dnVpZUtsOURBbGJYTkJLdlpiRkVZYnZONEN5RjhScUtXeDBnb3VQSUN3UkhlaHV5QzFZYTV1NFpHbFRMN0JpUFFHR3VRZWpDYzd3Sk05MExj?oc=5",
-   "date": "Thu, 24 Dec 2026 11:30:00 GMT",
-   "vu_le": "2026-12-24T11:40:42.344908+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "2 AI Chip Stocks That Could Help Make You a Fortune in 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb213a0J2TkdOVlExNjNCMEJNQWNQWnhOdVpfZFpmT2dQbmFscTQ3ZzYtRkxqVUJvT1pUMEhSbHJibk8zeU9DaHcxM3NKbm80SGx5UzdHdFlmZHR0MERRaDY1QW8yVVJSWE1SczRmMUlRRjR3V0JxcGlQMEVsS21HX2R5eDBBY3lKV2ZyNUpxOA?oc=5",
-   "date": "Thu, 24 Dec 2026 11:20:02 GMT",
-   "vu_le": "2026-12-24T11:40:42.344908+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027 - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONUtfbGh1Y056ZWZNU3JfblVDUWFoekM4VDRnTHdwQ0w3SERpNm1rQlBSdEw3LU9IWmxidlByd1p4c0xQendMQl9ITUtJS1BlakI2SWItSW9vZ05KU0hnR0pLNmFsUWpSTk42LUdaWllRcnRUY2F5UFpTMTBMTzZTMVgwdDBfaVJYeTFRMHNiekpWd1pGV1g4MXpB?oc=5",
-   "date": "Wed, 23 Dec 2026 21:18:14 GMT",
-   "vu_le": "2026-12-24T11:40:42.344908+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Regal Partners (ASX:RPL) Shares Could Be Undervalued On Current Earnings - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQNVNUUHpmWVVtZ0FxVE8yTnpkcURHUEdrb2xOX2lpa2tUZzFhM3RMT0xQV3MzZDBqY18xUlpMNGVrNzZhV2dJcmdUWnZ2b3lZWnlhZTFEYmJWTzJXcGxMa2xNQ184V19sbzRyZkRwV2ZfZHpFNVhseWNaUl9yQXRGVm1IbnlrejQzU1ItSFRfQXYxYkZRc2Nsb0FpaUVtYmotdGZNQl9tZ0VFVmpUQmNLVHBCMWNITm9oNXMtNUJsbnI4Y3d0Z2hWWVFvbnNhR2NWeVB2NFZxX1djN2YycGVBMVVsYzLSAeoBQVVfeXFMT1VyVHpSblhkWExoWkdjczF1VVQwU2NVUEVmYVk4bFFxSkhiUmJNWDZxalQzODRVX2JpQnZrV2s5NEtBaGNrRUc3TExGSC1IdTdVLTAwcTZDRm9EQUJhdzl5NGlNb3h2NWpWWENmd2wwMEVRajNIRUNNX25SYXNOZGpaZGpON0J1YkZjUHhFVmpzWlktWGI1Qm9vdTl2ZHhxTVJpZjY5bHM0NjVRbVFOVjhLa01pUW54M0JMWVBadXBTSWVTQUFac19GUEN2Z1ZicnFLZmpfUjZibFlMQ3ZKNUJDUU55X1RPTzNB?oc=5",
-   "date": "Thu, 24 Dec 2026 11:10:26 GMT",
    "vu_le": "2026-12-24T11:40:42.344908+00:00"
   }
  ],

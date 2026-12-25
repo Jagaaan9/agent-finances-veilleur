@@ -7,14 +7,14 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25187.1508 , jour 0.63 %, mois 6.07 %
 - CAC 40 Index (EURONEXT:PX1) : 8382.2 , jour 0.32 %, mois 3.97 %
 - STOXX 50 (TVC:SX5E) : 6257.2 EUR, jour 0.25 %, mois 2.98 %
-- Japan 225 Index (TVC:NI225) : 60615.17 JPY, jour 0.7 %, mois 6.32 %
+- Japan 225 Index (TVC:NI225) : 60434.03 JPY, jour -0.3 %, mois 3.51 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46053.53 EUR, jour 4.63 %, mois -17.9 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45946.27 EUR, jour -0.16 %, mois -15.66 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] 'No Model on Our Benchmark Has Been This Accurate,' Says DualEntry Co-Founder Benedict Dohmen of Anthropic's Claude. ANT Just Gained 80% in a Month and Hit a Record High - 24/7 Wall St.
+- [Marchés mondiaux] Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Yahoo Finance
+- [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail
+- [Introductions en bourse] Anthropic Stock Rally Hits Record $160 With Claude AI Launch - The Cryptonomist
 - [Rachats et fusions] XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - Yahoo Finance
 - [Rachats et fusions] TPG Mortgage Investment Trust completes Cherry Hill acquisition in cash-and-stock deal - PropNewsTime
 - [Défense, énergie, matières premières] 3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls - Yahoo Finance
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Up 135% and 125%, these growth share ETFs could soar again in 2027! - Yahoo Finance UK
 - [Marchés mondiaux] Santa Claus Is Finally Giving Wall Street Something to Cheer About - Yahoo Finance
 - [Intelligence artificielle] Trump to Sign New Export Controls Legislation Soon, NBC Reports - Bloomberg.com
-- [Rachats et fusions] Haveli Investments To Acquire Commerce For $4.15 Per Share In Cash In $380 Million Deal - Pulse 2.0
-- [Pays émergents] India retains top rank among EM peers as rupee, equities recover in November - Livemint
-- [Défense, énergie, matières premières] Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com Canada
-- [Anthropic] Jefferies Doubles Down on Anthropic Stock After Breakthrough - TradingView
