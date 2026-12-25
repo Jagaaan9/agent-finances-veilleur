@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T13:50:38.615131+00:00",
+ "mis_a_jour": "2026-12-25T14:00:41.546134+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46529.62,
+   "prix": 46502.08,
    "devise": "EUR",
-   "jour_pct": 1.11,
-   "mois_pct": -14.59,
-   "volume": 85.78739911,
+   "jour_pct": 1.05,
+   "mois_pct": -14.64,
+   "volume": 86.36659311,
    "volume_relatif": 0.41,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Chine et Asie",
+   "titre": "China and U.S. Extend Trade Truce as Technology Hegemony Competition Intensifies - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUTM5NzNyV3p4MU94a0Z0TFQ1Zl9GU3AyektzeFF6NklLSTBrR3h2VF9Ndl83eDZTYm1SUXZjdFlQN3NtTVo1SVU2ZFZhZjdSeUpUWXdjM2tvUHNObG1OVUNuTTQzRUFGOUVtek0wUUlrMHVZM1NRTDJUS2RRVzBFNzJWdXA?oc=5",
+   "date": "Fri, 25 Dec 2026 00:33:25 GMT",
+   "vu_le": "2026-12-25T14:00:41.546134+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs - Tom's Hardware",
+   "lien": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNSlM4ODdORWhrWjN0X3lBcFNLVkJNQl9DNHpySDM2UEFRS1NKRHZsSGpDOWt4Q1dWUzNfTnViMmJ6VnlyclFDcXdWYVV5UGhJX1RTdWJzVVdhdUo4ODJkMmtkUUJJQ2M2bjdwblNsa1JVYTJyakNMa3FzclhENUtWeGNCODFWdGFtcnE2RDBzQ0l1NF8xQnVwRjBjeENidlpfaUpiNTJ5RmhHRXpwNGRiamkxcTF0UkZ6d0R4VzR6RktxR2ZqYjFrdUZ3bDBfbmRGUkZWR19uWDVxQnMwTC1rcjBnWEMxdDZid2t2RE42T3llZEk4U1lkSnJ5bGFReXB1cUdRVG9SMFV1OGhaTVA1bW10ampIajVORGZvTk1rUzB3UUZHRHNGYUluSHdTekptUVJrSkNmUUJNb3hkbDhmWUxnOEU5UUdyUGg4YlpoWVdaMUVfVnJlelFoaVVWdy1KaXhrMEFfRERmVWtzLTBDN0lDXy1WbDZ3eHdYSVUyMkhqQ1Y0ZHVhd2cyQUktWVlDcEE1eFMyQWdZWGs3d3haODVxSVNEYlB5NGlPNVR2c1Yyb3ppUzZqQlR2QQ?oc=5",
+   "date": "Fri, 25 Dec 2026 12:30:00 GMT",
+   "vu_le": "2026-12-25T14:00:41.546134+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Should Russell Index Removal Require Action From Porch Group (PRCH) Investors? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZzFaeUU1c0RIUlZKTjB3a0dxcDZrM0t4MVJHWGM2c0FLb1FuTC12ZWdBVmp0am1kV3BFb0ZoTGxGUE14SjZnVjNsSG5SN0RmSThaV1VlbHBkSC1LVmE5TEFlQUlXOUhlRFBNd3JpYzZMd0xLRkpnblZ3Z2QwYTlHQktfU3N1OTF4eG1DcUx4ZjlRYmhxSFBfUnNxZjNwTE9MMHRv?oc=5",
+   "date": "Fri, 25 Dec 2026 07:08:00 GMT",
+   "vu_le": "2026-12-25T14:00:41.546134+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash - Gizmodo",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTFRNGtvNGM1UGdPeUp4N09JZXlGY1htS3hlV1J0WVBkaFRsTmpnZE9uend2SXA4aXpiTjBXc1J2enRESjBmV003bi1PTG9YRkRDR19LQ042cjFsLVBGWjVXajh4RUJCV2RMMEF4MnpFei04elFCbERSX1ZGcnhmRE81Smh2QkdoZF9wMEFTNA?oc=5",
+   "date": "Fri, 25 Dec 2026 13:00:43 GMT",
+   "vu_le": "2026-12-25T14:00:41.546134+00:00"
+  },
+  {
    "sujet": "Anthropic (FR)",
    "titre": "Anthropic : des agents IA capables de contourner la surveillance humaine - Le Revenu",
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQal9OZ2ZPWnhWTF9razZtNTJKSVNKa012NTFTU1VxWEVrTzd3c3pGNkNJSllseTE3NjVJY1V3YkVNR1dXSzZlUUlrMGc4QVF6ZERLZ1UyUUVsUXhfUXVaNmVqS3lmeGROakVoWlZtU09DTjg2M0tLRlhMcnYtR3FBenQxa2FPSi1FZTRvTElUQzNWRDJ4d3VIM0xnUTlFZWJJMmhsaGJEMzdNeDR4MmE0UHBVMmEtZnJLS0tBbW9BaTc1QTBOQVEzaVZSajlDZnU0bE10eWNuMGp2R3AwMGtILWxYSXB1WU9L?oc=5",
@@ -6396,34 +6424,6 @@
    "titre": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash - PR Newswire",
    "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQzg2TXF0VDA0WkF2ZHlxT1hlVlpWSnVwXzJtS0JBdnRuQW1FWUlLQkplcTVmMjhLS0FmcXI2Umd5UkdiaWs0SjdvN0VwblhsbFVOT3dIMHVWSF9WMjk1ZUd2M1RiUmlaQUQtRmdpNlVZc0pQdzhsSTZxSlBNcF9yeXo5VVk2VUl2Q1RjM1NEM2VoMjFKcG5sRld6OG5XTnk0eEZ2RXVOeGltMWcwWHNSZjNrcFBkZWFLRG11Sm80WlI2U1hIbzh4TVQydlI?oc=5",
    "date": "Thu, 24 Dec 2026 12:30:00 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "XIFR Stock Nearly Doubles In Value On Ares’ Acquisition Deal — Retail Calls Offer A ‘Steal’ - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTnA3QU5VVGs4UUpoMG9IVzBXazV3OGI5blp4WGRLSE9MbjRZN09Mck9CQTZ4N18wVUZ3ZHhKMDVwT2cybVdmT290eVBqb2pDbmVRNk4wTzNrNlNjZFMtUjlkVjlMYzlWNFdZTXlYRFlEZnVvMmlkRWlQZFNjbU1iemQxRFBBWWJwMG11a0hXcnd5ZHpGMy1nc1hSb0ducXVVcFZjQVhKaHNmRGtuckdlZ3BqMWpNMHp6LU1SRHAzc2E2NmRJRGVtcUJISl85S2lLdzVzcFA2SXo0STlTZFIzQQ?oc=5",
-   "date": "Thu, 24 Dec 2026 15:11:03 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Haveli Investments to acquire Commerce.com in $380M deal By Investing.com - Investing.com",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWdNTE1oOGVtaE9vUGc5SWVpU3d4SWhjZXB5WjZKNk5UZUVHQ2owa0YwV0RZbXdmQ2JvZi1HZFZ6MEFYWlRHMDNSY1Q1TDlLZm45WlhibWI0RXpQanMwaW40SVJjS0hidVAzaGpOTkJ0dWVVN1NPOFo3NldsUW1aTHpEV0lfcTRBX3diczBTdmEyUUs0NG8wVW0zdnZtNjF2eTNmdWFFU2gtRVd6OHpCdA?oc=5",
-   "date": "Wed, 23 Dec 2026 22:35:22 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "XPLR Infrastructure agrees to $11 cash buyout - grafa.com",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObkhxQ296SGRDZXhNbFN2VG1Rb2dwRDY0bk9kcUZvam9aNUxNNW1laDFuRE5mSHRjSlA4Y25lWWQwclB3UWNnX0xIVEZ4YkgzMWxFemdVaG1BZHdQLW1JNWpaQi1zRGVaTjZmWDRyZkVReUVybmVpd0JRN19fSGVpZERCcjR3MTJ6TUJUZ1ZqNA?oc=5",
-   "date": "Thu, 24 Dec 2026 17:45:00 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcTBPeVFEWllyTmJoUTdNM2dhMW5ZaVNFalBoQVN2ajY1MGJRcnc3YmFlbEk5eDhBX1JSRnhqWG1sRzBGNGVNV3o3My05SUl3SEN5czJFc1dJTG01X1lMRC1Ub0lMMU1xSThVYzRnRGxOVWphNHVBa0hVc3dWTmlNWVNqU1pzTDRkNU1JQlUzUFlUbER3anlmM3lnSU9XRHRZZGVYWlYxOWFreERkdXd4UFhuQmRtY21XWGc?oc=5",
-   "date": "Thu, 24 Dec 2026 14:09:01 GMT",
    "vu_le": "2026-12-24T22:10:38.505311+00:00"
   }
  ],

@@ -1,4 +1,4 @@
-PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE DE L'APRÈS-MIDI (avant l'ouverture de Wall Street à 15h30). Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46529.62 EUR, jour 1.11 %, mois -14.59 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46502.08 EUR, jour 1.05 %, mois -14.64 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] China and U.S. Extend Trade Truce as Technology Hegemony Competition Intensifies - 조선일보
+- [Intelligence artificielle] World’s largest chip is wearing out far faster than Cerebras told investors, lawsuit alleges — short-seller pegs real lifespan at 1.5 to 2.5 years, wafer-scale system measured idling at 80% of its rated power, versus 20% for Nvidia GPUs - Tom's Hardware
+- [Résultats d'entreprises] Should Russell Index Removal Require Action From Porch Group (PRCH) Investors? - Yahoo Finance
+- [Crypto] Crypto’s Worst Year Ever: Hacks, Scandals, and Bitcoin’s Crash - Gizmodo
 - [Anthropic (FR)] Anthropic : des agents IA capables de contourner la surveillance humaine - Le Revenu
 - [Bourse de Paris et Europe] Wall Street ouvre en hausse avant Noël - Bourse Direct
 - [Banques centrales et taux] Le dollar américain est en voie de réaliser sa plus forte hausse annuelle depuis 2022. - Vietnam.vn
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Cardano asks ADA voters to update its constitution ahead of a major upgrade - CoinDesk
 - [Intelligence artificielle] Supermicro Becomes Key Channel for AI Chip Smuggling to China - 조선일보
 - [Pays émergents] Indian Auto Stocks Extend Losses as Bosch Plunges 8.72% and Global Interest Rate Concerns Hit Market Sentiment - Kotak Neo
-- [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Messenger
-- [Chine et Asie] China Isotope & Radiation Corp. Market Cap – HKEX:1763 - TradingView
-- [Chine et Asie] Macroscope | Why the future of Asian economies and markets in 2027 is K-shaped - South China Morning Post
-- [Chine et Asie] Global Strategic Group Limited Market Cap – HKEX:8007 - TradingView
