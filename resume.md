@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47068.79 EUR, jour 2.28 %, mois -13.6 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47217.11 EUR, jour 2.6 %, mois -13.33 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La BCE penche pour une pause dans son resserrement monétaire - Le Singulier
+- [Banques centrales et taux] Le dollar se dirige vers sa meilleure année depuis 2022, porté par les perspectives de taux de la Fed et les gains du yuan - Zonebourse Suisse
+- [Banques centrales et taux] Trump calme le jeu, l'inflation refroidit Wall Street avant Noël - Bourse Direct
+- [Banques centrales et taux] L’or se dirige vers une troisième baisse hebdomadaire consécutive, pénalisé par les anticipations de hausse des taux de la Fed - Zonebourse Suisse
+- [Petites valeurs en croissance] Realty Income (O) Stock Still Looks Undervalued Despite Its 21% Run - Simply Wall St
+- [Défense, énergie, matières premières] Magellan Aerospace Corporation (MAL.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Crypto] Christmas Rally Hands Bitcoin Back Its $50,000 - www.trendingtopics.eu
 - [Banques centrales et taux] L'indice des prix PCE conforte la perspective d'une hausse de taux - Bourse Direct
 - [Intelligence artificielle] Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Motley Fool
 - [Intelligence artificielle] 2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Motley Fool
@@ -451,10 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Hong Kong stocks close higher - 巴士的報
 - [Chine et Asie] Xiaomi invests nearly US$100 million in CALB as China battery rivalry heats up - South China Morning Post
 - [Chine et Asie] Asian shares advance on U.S.-China trade truce extension and a rally by U.S. stocks - 朝日新聞
-- [Chine et Asie] China Stocks Hover Near 1-1/2-Year Low as Chip Curbs Cast Shadow Over Trade Truce Extension - BigGo Finance
-- [Chine et Asie] US$19 Billion in HK Stock Buybacks Fail to Stop Slide; Tencent Plummets Nearly 40%, A-Share Buybacks Top 180 Billion Yuan - VOCO News
-- [Crypto] What Happens to Bitcoin After a Long Dollar Index Streak Ends? - Yahoo Finance
-- [Intelligence artificielle] China accuses US of ‘weaponising’ trade as Trump to sign chip export bill - Al Jazeera
-- [Rachats et fusions] Trump, Denmark, Greenland to sign deal in bid to end Arctic standoff - DD News
-- [Pays émergents] Carlsberg India shares surge on debut, boosting interest in liquor IPOs - Reuters
-- [Rachats et fusions] Christian Dior restructuring: Arnault Family announces 426-euro per share cash offer - FashionUnited
+
+Sources indisponibles ce passage : 1 (exemple : actu Pays émergents: HTTP Error 429: Too Many Requests)
