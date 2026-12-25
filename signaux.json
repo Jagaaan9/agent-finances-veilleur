@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T12:50:53.388443+00:00",
+ "mis_a_jour": "2026-12-25T13:00:40.234278+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46966.29,
+   "prix": 46994.8,
    "devise": "EUR",
-   "jour_pct": 2.06,
-   "mois_pct": -13.79,
-   "volume": 78.72897964,
-   "volume_relatif": 0.37,
+   "jour_pct": 2.12,
+   "mois_pct": -13.74,
+   "volume": 78.83550452,
+   "volume_relatif": 0.38,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Santa Claus Rally: Will Wall Street break its three-year losing streak? - WION",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR3dZWVdrdWVTTHpDak1kNVRmYXRXOTlrMFBvOGtJZHhtZXRZaU5GVEx5amZpNURYMi0wamZpR2pIQXVDTGt3bTdoYVJkcWg0TTNOR0k4dG1UeXhEaVlSUXFDRVRRSWFHd1JzMW5ZcWhJVGoybGhJUzFkdXhZaGM3dUY3T2dKelJxeHI0dVZ1Q0RDZ9IBlwFBVV95cUxOZDRTaUp0SzFQendYekFuNXRTOENFQkpzdWl1RU5sUVZFQkNRdW1RSFBFWGdVa3VZWnNJV0ZuVFB2bHNMUkIySjQ0NU5iQjB5VVg0NHV5aVF2Qy1hbXI3bk5Ba3VqN2ZvOTg5WVFaWGMzQVhsWm5ncWFjZ1hMNEp3NjZYdXpSbUxGdU9ReUhnOXE3akYyZHNj?oc=5",
+   "date": "Fri, 25 Dec 2026 09:15:00 GMT",
+   "vu_le": "2026-12-25T13:00:40.234278+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTnhZRWdBU19zX1FMM05VTHBEVWx1Yk5CV1BfWU9raUJVTmZ6cFRrU1pCcVBDNEJ4OG4tLTRjYkZ2NEVhYXdseFdpR1BsZXFydWJFUXQ4b3JkX2lzajJMaVdIOF9GR1Q5dmxiSUN3SDlfWm0tRXFLYWRTWGxiTjduOS1XXzduclZMb1daQ29zNVR6MjVTRG5hQVRaLWlNd0pWdWtSa3Z4X2Nhc3dNbGlzaFNaaXh4Qm9DMVhMUU5oaWpMcktOakdZSWpFN0lId9IBzgFBVV95cUxOTnhZRWdBU19zX1FMM05VTHBEVWx1Yk5CV1BfWU9raUJVTmZ6cFRrU1pCcVBDNEJ4OG4tLTRjYkZ2NEVhYXdseFdpR1BsZXFydWJFUXQ4b3JkX2lzajJMaVdIOF9GR1Q5dmxiSUN3SDlfWm0tRXFLYWRTWGxiTjduOS1XXzduclZMb1daQ29zNVR6MjVTRG5hQVRaLWlNd0pWdWtSa3Z4X2Nhc3dNbGlzaFNaaXh4Qm9DMVhMUU5oaWpMcktOakdZSWpFN0lIdw?oc=5",
+   "date": "Thu, 24 Dec 2026 23:00:10 GMT",
+   "vu_le": "2026-12-25T13:00:40.234278+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "U.S. Stocks May See Early Strength On Extension Of U.S.-China Trade Truce - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcFR6QXktZjRibkdCaUhPSGktOTNlZ1FUYi1CZVBtVXVYUVJvbHQ2UkxIbGtLdUwyQnk3bThtU1V2REdIVDFhdmN4ZTJGMGNIQm1PNzFQTXo2UXphR3pnQ2xEWmJyTk1FUEpndGhCdnlrcUJ6OVJyMllkZWRaTGthTU93cE1KY0lFVDJrLTVXazd0ZEtvT0JROTROTQ?oc=5",
+   "date": "Thu, 24 Dec 2026 13:57:00 GMT",
+   "vu_le": "2026-12-25T13:00:40.234278+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ - Tom's Hardware",
+   "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPbTRlaURtdlJKQTR1bkVHWWphT1pyYlhGckctb2lVVG1wWGdPZkN6MHRhSFlNU0VUdnRTSWp2cDBiN1VOVVhVMzNOSGp6dWlHM1gzdTc4bGZJRlJQYU5QT1d1NG5TekJIV0dyZjlQTE5CZW9TbzR5am5GbHhtb3VsQ0ltaW9yd3laTDNlNmgwcUxqWXgtcFRlaUVmQUdXLTRXVWc5Q3JSRVlqUmFrUk1pOVo5dm5kQnRtSTNjblRHbUFvOGNUM0JlWUtqdnZJaVl0SlNDb3E5dEV5QU9kLWhES29uWVFtcWEtcG92bFdQNC1aN1JfOGh6Ql9tZkpfamRJemtJUGJieVRYVnlGOTUwQy1leE9vdFNIWU1RQw?oc=5",
+   "date": "Fri, 25 Dec 2026 12:37:27 GMT",
+   "vu_le": "2026-12-25T13:00:40.234278+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Huayou Cobalt in $322 Million Talks to Acquire Andrada Mining, Bolstering African Critical Minerals Position - NAI500",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdGlUVTdZcElHZGdpcUduelpSRFdqaTNDQVpCa1VmUWM4VzNYOF9NYzV2ai1Fb2ZSdVV0cFlLZ0o2bVlVRno0MklBMVkwX3FtUk1vMngydnlWc0xITk52R2Q5ajhBNjJvM2lyajF1Mm5SMXdTSnVVWDFQMEIweGpqQmdVRnJPV2Z4bVpLLWVwdTJ4Wm5RWmVGNEFqY1FhRDUxdEJjUm1zR2VGb2ZQMkgwb0NQeW10MWdoZjhNWUVJVVlJUlhWaWlTMjM4V3RDRDJna3RLSk13?oc=5",
+   "date": "Fri, 25 Dec 2026 00:06:46 GMT",
+   "vu_le": "2026-12-25T13:00:40.234278+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "STI Index (^STI) charts, data and news - Yahoo Finance Singapore",
@@ -6390,46 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ0tQS2MwWG84RTRkU1AyNUJzTENOcUUtbnlzTG5TVjZmc0ZYZGpFelBaM3BwT0RqbVNveVQtUXpiQnRJazNlT19NZFBtQlhkdEVNWnM4Yjd0TkR2cU0yOThCc3pOOWZlektHZE9UZzhidW5xV29ZSHIzMlhIc3M0RjNUeDZQZzVOemVIUlN6Y1pDR2Vwa3pna0xuZ24tTXJ4UzhvbUR2Q2pvdV9RaE5uLXBPSzczN0ZG?oc=5",
    "date": "Thu, 24 Dec 2026 20:59:00 GMT",
    "vu_le": "2026-12-24T21:20:39.454773+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Les modèles dévorent tout : le crépuscule du matériel, l’aube de l’intelligence - WEEX",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNzdoRVVfWktMQUwtWTl5cEpqN0pEeXdpaVVBUElnVkdWdDItdkFrQnZGcElCLWhnaU9uSnVSVk9ZMlRoMUFoN1ZOcjRJMmI4Vks1SGkxR1RpR0trUy11cGZLd0dkRUFuZzJkRFJZZVZrdlJVODRZZnRqOXF1eEZNMlMtLTNoaGZ0T1BXdUttV1d0WTBaVTB6WGxVUEZ6Z01QeTZOcmhVMkRfTE9hczBnT0RXalBEM28tTkpR?oc=5",
-   "date": "Thu, 24 Dec 2026 04:33:00 GMT",
-   "vu_le": "2026-12-24T21:10:39.697951+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street continues Santa rally, even with some coal in the stocking - Courthouse News",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSXptSkg4WjNhMi1iUVR0TGdvTjVDQnZDb1cwOTAtWWdjRi1Ob1YtYUNEa0RGYVJfQnllVFFkSzF1V2hzclZfbVppMG5vSnlTUlV6UWpTakR5ZncxSUFrRVFlWm1kblZpOW8wc3hmWFFvZENrWE1CVWd3RjY4VHNVbzJwN2FNLVFvbmdHV1FBc2w5bXFGc1RTLV9hd0VNaV91NXc?oc=5",
-   "date": "Thu, 24 Dec 2026 18:48:49 GMT",
-   "vu_le": "2026-12-24T21:10:39.697951+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "U.S. stock markets up in ‘Santa Claus rally’ on shortened week - Yahoo! Finance Canada",
-   "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUFRPcHdYMGhoSUVmOGxETnNyTVFIY3ZsdjdMZ3l3OUlJYWRBTmhPM09KM3pybE5NZ2hHa3M1UGNxSzY5ZlVPTzRWMmRJU3FOZE9JRW11SHpJakl0a3dNUjFjZlNuOTdRMTZ6aGRVWmQwcHJkWGc3VlFQY2g5VS1ZT2t3?oc=5",
-   "date": "Thu, 24 Dec 2026 19:41:49 GMT",
-   "vu_le": "2026-12-24T21:10:39.697951+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
-   "date": "Thu, 24 Dec 2026 15:31:26 GMT",
-   "vu_le": "2026-12-24T21:10:39.697951+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRk1HMEhqZENnS2RwWks2V3Y2Tm8zNjh1dFdLS1M2ZFlkcXViTnZ0ckNjb00yYnRWS19CcERZZXI3OUpUVEJ2QjhLMGlLSU4wVTE0RTkxUXFoekhGZm1oekc2TkExbXJWeXI2cEFtM1FXWE9IUjFUNWpMUG9xZ3kzVkRtakIxaEJGSVBTQTdMOFpwbk9BWWtiOHZ6OFdwUkVidkRJTW5ZVGZiREFBWDExaGZzZEpYTFdr?oc=5",
-   "date": "Thu, 24 Dec 2026 21:00:02 GMT",
-   "vu_le": "2026-12-24T21:10:39.697951+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

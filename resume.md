@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46966.29 EUR, jour 2.06 %, mois -13.79 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46994.8 EUR, jour 2.12 %, mois -13.74 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Santa Claus Rally: Will Wall Street break its three-year losing streak? - WION
+- [Chine et Asie] Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post
+- [Chine et Asie] U.S. Stocks May See Early Strength On Extension Of U.S.-China Trade Truce - Nasdaq
+- [Intelligence artificielle] Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ - Tom's Hardware
+- [Rachats et fusions] Huayou Cobalt in $322 Million Talks to Acquire Andrada Mining, Bolstering African Critical Minerals Position - NAI500
 - [Marchés mondiaux] STI Index (^STI) charts, data and news - Yahoo Finance Singapore
 - [Chine et Asie] Stocks Rise After U.S., China Extend Trade Truce - WSJ
 - [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Motley Fool
@@ -453,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Who Is the Richest Person in Crypto? The Answer Depends on Who's Counting - Yahoo Finance
 - [Anthropic (FR)] Anthropic : les 3 000 milliards de dollars en ligne de mire ? - Le Revenu
 - [Chine et Asie] Trump Plans to Sign Bill Tightening AI Chip Controls; Chinese Stocks Fall 2.2% for Worst Week in Nearly Two Months - BigGo Finance
-- [Intelligence artificielle] Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera
-- [Défense, énergie, matières premières] NVIDIA Corporation (NVD.F) Stock Price, News, Quote & History - Yahoo! Finance Canada
-- [Crypto] ZEC Surges 15% to Lead Crypto as Santa Rally Sparks Short Squeeze; Anthropic Tops $160 to Hit Record High - NewsBreak: Local News & Alerts
-- [Chine et Asie] Beijing Saimo Technology Co., Ltd. Class H Market Cap – HKEX:2571 - TradingView
-- [Intelligence artificielle] China threatens 'resolute' response as US moves to curb AI chip sales - Fox Business
-
-Sources indisponibles ce passage : 3 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)
