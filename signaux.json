@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T10:30:41.101596+00:00",
+ "mis_a_jour": "2026-12-25T10:40:54.107850+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47217.11,
+   "prix": 47268.72,
    "devise": "EUR",
-   "jour_pct": 2.6,
-   "mois_pct": -13.33,
-   "volume": 65.35981183,
-   "volume_relatif": 0.31,
+   "jour_pct": 2.71,
+   "mois_pct": -13.23,
+   "volume": 68.5932042,
+   "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3627,6 +3627,34 @@
  },
  "actualites": [
   {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
+   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
+   "date": "Fri, 25 Dec 2026 09:03:58 GMT",
+   "vu_le": "2026-12-25T10:40:54.107850+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Trump affirme que les taux les plus bas au monde réduiraient rapidement la dette américaine - Cryptopolitan",
+   "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zMVloS2RGR3ZVa1V1b2IwdEIzbW9hcFR6b0VMc2JheXhSeFpHYlg3NUlCM3RkQzNHZFlpekdJa0ZGRm9DTVNkQkVPYkVKOVpBem1yU3Zuc1VGYlJUUHhPQUNDejd3anNvYlgyemZ4alBzUjIyaXNFYU04cGM?oc=5",
+   "date": "Fri, 25 Dec 2026 01:51:44 GMT",
+   "vu_le": "2026-12-25T10:40:54.107850+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Ce qui attend Kevin Warsh et la Réserve fédérale en 2027 - Invezz",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUl9BdURyVjRtSnc5VTE3ZUVjWGFRbGNEcTZfRm5jVUROOVd4UWRxNjA3Q09SRC04VndGUEpDQWg0NlZ6RGFaTTFRWkNSaVJTYXB1SWZzTVlESUlwSjZ2Y3k0S2RrRWlGV3lQSWRrd3l4akJWVmVxOFhENTZaYTJzLVRmVFFhUXZSX2dpVzI0ZWlSUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 04:25:00 GMT",
+   "vu_le": "2026-12-25T10:40:54.107850+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYVpXWTBmYXNmb2RFMFkxN2xTUk93U0RXb2l1TGlrb1hBLWVIUThyM0l6RmZXc2M0Z3AyZkM3Wm1vMm9DYlJzRXN4c3A4QlI4VHhqUTRtWndHdDRma21CSk1vOTh3NWVZRDhyNkJMOWNDNzcyTjY0NmRVWnMzVnpMREMwR1ZzcjB3WW83OXNSTW84ZFpSbUdmTE1VMzFJUC14YU85VUh5S1RtWmtVRkpfa2JDcUt0VGhDS0dmM296dnBLZUpxdXhVd3JGV3ZmNExoc1NvV3NYVVNvSDA5QjlZWFhuaWJrSWpyQ29wRmp5NnVPRzlhQ2FjY3pkMA?oc=5",
+   "date": "Fri, 25 Dec 2026 10:34:15 GMT",
+   "vu_le": "2026-12-25T10:40:54.107850+00:00"
+  },
+  {
    "sujet": "Banques centrales et taux",
    "titre": "La BCE penche pour une pause dans son resserrement monétaire - Le Singulier",
    "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNREljcUZNN2xGcy1mZUNaZ24tNlFGczZhT2d2WFdSYWV6aEZHa01qNm9pS0kxY3c3MlF3SGlkSlk5R3ZFNHpEZVZMRXBSVF9DMF9IUEZKLTdYLVpQWnJzeEppdnhFUk1uSXZ6OG1vTWptTWVncG1VU0Y2Wk0tZXhwdXNhc19FVUU2UjRURGFDTHhHZw?oc=5",
@@ -6397,37 +6425,10 @@
    "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDY2TGtYM0VaMTdyaU1kaC1nMGU5dDlzN2NHUk5hTTl1S1hjb0RYOThmZERtenNHaVhBSzVUbFl3X0tYbGZ3QnUzY1ItSTktQ3kwTjdNUHBFWWtLZ2dXTWNCd0wxQmI1ZVlOMmZtMDdleld4N2pMV1ZEbUtpaVNwTk1LSW84T2JDSHVTSWNqX3R4VFdlcFBNZGpsVXd3OFNnR2V1UENMWTI?oc=5",
    "date": "Thu, 24 Dec 2026 03:21:03 GMT",
    "vu_le": "2026-12-24T18:10:39.413135+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Analyst Upgrades Might Change The Case For Investing In Unity Stock (U) - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdnB2S08zMG96RXNaTHlRUkxOUmdhaGRTZ1BvcXNzNF9HaW1tM19IUlR4WERUdFBSdXZ5aXhlOHdxOUk5bGRjcGprMWNiZGowRWVSbzlEOHpocDNEamNLdW04RVhIQUtUTWQ1OW9BeTIyN2h5NjRBSzM1TXNjV0Nob2l6OU54NEtpOXJmNWhScmkwVEdWeXhjV19oTjNDWEZVS0dUa2tPalEyVlBpNXY3OTNvWmFXMDhWREhKRTY5NTNJYk91Yzkw0gHMAUFVX3lxTE5CTVVybmhZaTBaUUt4SjJnWkprNVBGV0o3WUZkcHo5OHVCX2loMnN4bmxOMkV1LWN2OU92aVhjejA4YVE5a0JvTlJqaW5sVkgzTHRzUGlwc1pINWRHdy1hbk45V1JSemt5OTJsdnY1WHpVbVltTmJxcHFxVlBvR1FReXl6cmt3RGdZa1FQTDRfdUxBbUZfWElFa2dPbVdScFQwcmFRcjVNQ09LUURMcEtFLVpteFFSU1NLMnBMYUpaZGNxWDlranh2eG8wMA?oc=5",
-   "date": "Thu, 24 Dec 2026 09:09:50 GMT",
-   "vu_le": "2026-12-24T18:10:39.413135+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "3 Manufacturing Stocks to Watch as Near Shoring Shifts Supply Chains - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeGU3RkxNU0gtQlFXSnlsSHRXYUVHZ3RhVzhTd29pMW9VaXN2eWdBRmJGRlRuenJPNUQ2Um5ucXQ5NkVEWlZuVERWa016MlBDREFuOVoyTHNPQWVLS2FMTUtxcXJIWFZDSzRJRlFwLVNScFpUUmpTSjJqY0lCSkU4aWRsekhQc0c3OXBjekdTSm95MHpBUFp2MFRkODdkYXFhMjAteWJ6N3lheXFsSTRMWVd3OEZMWTNqR1YzakpvZ9IBxAFBVV95cUxNVjVQS2hTU0ZkYmxTcU9jVEFmRnRiVDhRSEJtZmVSQTFtY3VodjNCTEVGMHNfcFpHZk1kdDRJNlVWaE4wUmxjUkJUbmsxZ3U5OGphT0VxR0FsanQ3aTJLZS1yYV82eFRvVzFDX3JfRC1DOFFPUGJ1NG55UjhHU3F2VTk0M2hVSWRLWG1TY1gzcTVwNkRuLUlSX1o2MGhleGNQRVpUTUMxSGVMd0JGc3BnUm9UWlhSeEJCeVJDbllBd3pra05H?oc=5",
-   "date": "Thu, 24 Dec 2026 08:14:05 GMT",
-   "vu_le": "2026-12-24T18:10:39.413135+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Should Expanded Credit Facility Require Action From OceanaGold (TSX:OGC) Investors? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQemJrM2M1U0pZWUVfSFBDQkFndDBVUm85ZnFhb0wwcHgzNGxTY2EtLWNvQWg4b05XaWtzbWdPR3hTTGpEbVhVVFNZdkVCeG9pM0VCRGh3RDJ1bHp4MUtqYm51b1gyYXU2RjgwWFZlMVFrb2VxTXZHNmluRElVRWEycUJ6cUVoZlZiYjFPTG0tREhzTThsRzZ2SW9TRVRlenU4OGNYVXYtS0g5am9NX3JhMVFfaGRVMmtuU0ZuWUN4dVlFekpiRkZZS3IxR0s3UdIB0wFBVV95cUxNNWN5QU9saGxsdTZOTXo0eHhndi1pam5Ndmt5LVFTS0pNU1VSNzZrNG5lQjFmSVpHLU1iWWFMbEJVQzkzTk9PNS1jS0F1OWpDbWJSSVJhb0hqMWktOUhQeUpZczZ2RG9wR2NQdGVOV2UxZ0FxbWd5QndXUGR3d1pRbEM3SjhmMGFmSWp3OWFXT2lPUG91V0dHS2ZjRHhUVmhQSFNjWTlNbHJPUnNrVkdBSDV3STZZc3hlMGo0MEZ3RHVQS2FrdW93bkZFOXBCS2tCMm1r?oc=5",
-   "date": "Thu, 24 Dec 2026 15:11:56 GMT",
-   "vu_le": "2026-12-24T18:10:39.413135+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "5 Factors Warming Wall Street's Christmas: ETFs in Focus - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTjk5UmxGNDhmNlpqdThRdUJuX0M4WGU2OVdTUzktRkRVc3hxSG1qRzJUWDlrdXl4VVlqZzFkYXhPOFk2d3VqSXU1U0VHUGRtVTVhalNzUlpsZGEwQjVsdXdVdzV0eUhDUGxPLU9fNXNUOVRhRG4zUXpGdXVDVk1ac0ttenJXZnRRU1Q0bDNFRklBMzVLaWZRVVVpakdlMEcyOFB1MzNmUFdFTzNyYTB4dQ?oc=5",
-   "date": "Thu, 24 Dec 2026 12:00:00 GMT",
-   "vu_le": "2026-12-24T18:10:39.413135+00:00"
   }
  ],
  "erreurs": [
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
+  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
  ]
 }

@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47217.11 EUR, jour 2.6 %, mois -13.33 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47268.72 EUR, jour 2.71 %, mois -13.23 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse
+- [Banques centrales et taux] Trump affirme que les taux les plus bas au monde réduiraient rapidement la dette américaine - Cryptopolitan
+- [Banques centrales et taux] Ce qui attend Kevin Warsh et la Réserve fédérale en 2027 - Invezz
+- [Intelligence artificielle] 2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Globe and Mail
 - [Banques centrales et taux] La BCE penche pour une pause dans son resserrement monétaire - Le Singulier
 - [Banques centrales et taux] Le dollar se dirige vers sa meilleure année depuis 2022, porté par les perspectives de taux de la Fed et les gains du yuan - Zonebourse Suisse
 - [Banques centrales et taux] Trump calme le jeu, l'inflation refroidit Wall Street avant Noël - Bourse Direct
@@ -454,9 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Learn Why The Bull Case For ONEOK Stock Could Change Following Credit Rating Upgrades - Simply Wall St
 - [Anthropic] Anthropic Stock Smashes Record as Wall Street Support Grows - GuruFocus
 - [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Herald Journal
-- [Chine et Asie] Shares advance on US-China trade truce extension and a rally by US stocks - The Killeen Daily Herald
-- [Chine et Asie] Hong Kong stocks close higher - 巴士的報
-- [Chine et Asie] Xiaomi invests nearly US$100 million in CALB as China battery rivalry heats up - South China Morning Post
-- [Chine et Asie] Asian shares advance on U.S.-China trade truce extension and a rally by U.S. stocks - 朝日新聞
 
-Sources indisponibles ce passage : 1 (exemple : actu Pays émergents: HTTP Error 429: Too Many Requests)
+Sources indisponibles ce passage : 2 (exemple : actu Anthropic (FR): HTTP Error 429: Too Many Requests)
