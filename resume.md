@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46272.69 EUR, jour 0.55 %, mois -15.06 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46244.25 EUR, jour 0.49 %, mois -15.11 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] What is the Santa Claus Rally and Has it Arrived? - Investing News Network
+- [Rachats et fusions] Rainbow Polikarbonat buys Penta Ambalaj in $484K related-party deal - Dealroom
+- [Pays émergents] FPIs in 2026: Heavy Selling on Exchanges, Steady Buying in New Share Issues - Kalkine India
+- [Défense, énergie, matières premières] COPT Defense Properties (NYSE:CDP) Lifts 2026 FFO Outlook to USD 2.80 as a USD 0.32 Dividend Goes Ex December 31 - Kalkine
+- [Crypto] The 10 Most-Hyped Crypto Projects of 2026 - Yahoo Finance
 - [Anthropic (FR)] Comment une IA plus puissante pourrait remodeler le marché du travail en 2027 - Invezz
 - [Anthropic (FR)] France 3 enchaîne « Meurtres à Chartres » et « Meurtres à Colmar » samedi - Mediaterranee
 - [Marchés mondiaux] MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks? - Yahoo Finance
@@ -453,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Chez le créateur de Claude, des IA auraient pu déjouer la surveillance - Mediaterranee
 - [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
 - [Crypto] Dogecoin price on Dec 25, 2026 at 11am EST Crypto Prediction Market - Robinhood
-- [Anthropic] Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In - 24/7 Wall St.
-- [Bourse de Paris et Europe] CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] Ouzbékistan : le président annonce des privatisations bancaires et des introductions en Bourse en 2027 - Le Revenu
-- [Banques centrales et taux] États-Unis : Meta, Google, OpenAI et SpaceX sous pression sur la protection des lanceurs d’alerte - Le Revenu
-- [Banques centrales et taux] Altria - Japan Tobacco : 38,5 milliards de dollars pour racheter Imperial Brands - Le Revenu
-
-Sources indisponibles ce passage : 1 (exemple : actu Introductions en bourse: HTTP Error 429: Too Many Requests)

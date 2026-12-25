@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T18:30:40.173661+00:00",
+ "mis_a_jour": "2026-12-25T18:40:40.158963+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46272.69,
+   "prix": 46244.25,
    "devise": "EUR",
-   "jour_pct": 0.55,
-   "mois_pct": -15.06,
-   "volume": 96.28264197,
+   "jour_pct": 0.49,
+   "mois_pct": -15.11,
+   "volume": 97.21888107,
    "volume_relatif": 0.46,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "What is the Santa Claus Rally and Has it Arrived? - Investing News Network",
+   "lien": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGNnByT0x6cEd4elBYOVByeV9jTmMwejVWQVVvMDBtNlEyeFZCdTNOd3NaWHhYMjk5MXg0WlBzWi1zbFBydEYydTZpNHBHSUdCOGRpaW91WQ?oc=5",
+   "date": "Thu, 24 Dec 2026 18:55:00 GMT",
+   "vu_le": "2026-12-25T18:40:40.158963+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Rainbow Polikarbonat buys Penta Ambalaj in $484K related-party deal - Dealroom",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEVtb0tOS3dKY0xhS0lPcVBzeUZKbmQ3NjVDZ2ZjWDVLNWdZR2VITDlBUnc3bF9JYVQtTlgwTVJ5bzAyc0xsQVZEcFUxMnpjN3E5VW81RWU5aUJrOGRSaWt2NFNYb19MaEdWcXFyelVqNjVuSzRndEIzc29rb0FmbHRLRE05dmI3TTRwX0NsQ0dGTVVITVVlTE4yRUQtY3hSUHc?oc=5",
+   "date": "Fri, 25 Dec 2026 16:50:54 GMT",
+   "vu_le": "2026-12-25T18:40:40.158963+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "FPIs in 2026: Heavy Selling on Exchanges, Steady Buying in New Share Issues - Kalkine India",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaG5VckY2MXVzUXI2QjMyLUJnX09IbFZJR2FDRTRXdUFiS2pTQm1teWRuTlhQMFhmZjdtbklyQ2VYOUVmQldRaWZ2Y2FxbUo4ekMwODNNNWhqLXN6M0M3NWJIVVhyREk1Rm9FaWhKNVdhcjBIWE80R0MzY0M5ZUtySkNGano5TUt5VlFZVWgwblVtbTRrVEJUNkFFQ2w5dFlKeUlMVVNTRlhQalF2a3l5MVlhUG9ZTDQ?oc=5",
+   "date": "Fri, 25 Dec 2026 17:23:00 GMT",
+   "vu_le": "2026-12-25T18:40:40.158963+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "COPT Defense Properties (NYSE:CDP) Lifts 2026 FFO Outlook to USD 2.80 as a USD 0.32 Dividend Goes Ex December 31 - Kalkine",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON29LMWVvZmV6QnNqVWtFRXFZaFAtR1ZXRFRaM3UwSzVveGxDYjEwczc2ZWY3WGZUOHZqRVVfdElBQ0xqZUJnVGRfTmg2SjIxd3JIYy12dm5jWEdFbXNycHBkMlNZRlY4UFpQSHVhV2RPYTRIdHZDcWxad3FFOHRCU3lQaGdvY3BlZjJRZGJwUkhJS0REZkhIeHE4UU5VWGYxYU5IVXQ1b0pGaktYSUNQRzRxQWR5T0NKQ25MR1RsbFJKX0FGWHg4LXJtWjdHME9SMjN6a1dQanpvOHRxLWdrZDFVVVpndw?oc=5",
+   "date": "Thu, 24 Dec 2026 20:25:00 GMT",
+   "vu_le": "2026-12-25T18:40:40.158963+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "The 10 Most-Hyped Crypto Projects of 2026 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdS1rLWFRa0JYeW5uWXBNUmlEb3ltX1BpV0ZvTzBVREc0N1pGcGFuOEM1SFY4MHZpUGpucldqc2haLVpXVzlLR2xvZjBIam1SbzViUXRKUFMyNkxzWTA2c1B3Mi1ZRm0tdmpHTlFYeV9jVlhacXJ3QndGLWFOUktfbnVqdnhSenhjWnlPZnlFUVREeThHSlN0NVB3?oc=5",
+   "date": "Fri, 25 Dec 2026 18:01:02 GMT",
+   "vu_le": "2026-12-25T18:40:40.158963+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Comment une IA plus puissante pourrait remodeler le marché du travail en 2027 - Invezz",
@@ -6390,44 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQjY3Rkt5azNhMlFHc01HTzMyWFUyYXl4Y2dNNkExc19kMFg5RVk1c3FTRkxud1MxWmFKaU55WnE5Z2w3NHVSVFBSYmdfa3FBblVCcDR6SkNqc1pWQktublliOVpISkJYaGFYT1FfQVNZYTc0NUNzQUpZWFNiZ2xSek5GVy1JTkg2cWgzRXFIQmFBcTVfSGpybw?oc=5",
    "date": "Fri, 25 Dec 2026 07:59:00 GMT",
    "vu_le": "2026-12-25T08:40:38.438784+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "From donations to cyberattacks: 5 figures investors are watching this week - South China Morning Post",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbk0wSWJYbkFfWFozZ0puUFppczFzd0ZydUloQUhPNHJtSFpFampZam85VzBzRFdYU05neU1GUm4wenF1aV9fQlQtOXZzSjNPSU5rZDI0N3d2c1oyd09udXQwSTcxSXpMU2Y2bV9tcm1yMHM4UGE0UmdrNWYtRDFzcHVCVTYyNTVhZlBJWE9mUkRzV2pKZ01CY1lVMFFRamtNQ0x3dVRiZU8xUTZ4bXoxTXhiNmRSa3FTOU9vdDNxZW5fa1R0M0xONmRFcnpoZTjSAc8BQVVfeXFMT25NMEliWG5BX1haM2dKblBaaXMxc3dGcnVJaEFITzRybUhaRWpqWWpvOVcwc0RXWFNOZ3lNRlJuMHpxdWlfX0JULTl2c0ozT0lOa2QyNDd3dnNaMndPbnV0MEk3MUl6TFNmNm1fbXJtcjBzOFBhNFJnazVmLUQxc3B1QlU2MjU1YWZQSVhPZlJEc1dqSmdNQmNZVTBRUWprTUNMd3VUYmVPMVE2eG16MU14YjZkUmtxUzlPb3QzcWVuX2tUdDNMTjZkRXJ6aGU4?oc=5",
-   "date": "Fri, 25 Dec 2026 07:00:11 GMT",
-   "vu_le": "2026-12-25T08:30:39.904714+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Nvidia Stock Forecast: What Happens if Nvidia Permanently Loses China? - Coinpaper",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMk9mZjNBWGVxUmdGM1dJRjBjZGMwTUVoMVNNT1c5U081TGEwTjdUNGZmTDZLcm0zbndCc1hsUHVPS1dndEM0QWR1c3hCQnF6SzduN3c3YUJLY1loQlowaGNaWVhxODY2S1lGd2xGZWJrQkJMX3FGd1V1cHZ6SVJmdUpWWFB5S21DSzF0WUVIa1lvMTVMa29PZjA4WlY?oc=5",
-   "date": "Thu, 24 Dec 2026 20:37:58 GMT",
-   "vu_le": "2026-12-25T08:30:39.904714+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin nears $50k as crypto extends Christmas rebound - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcUhsaVd5TDNqd3lySGpoUC1aQm45UFFqOWYzeFliUmpTUkFfNnJ3eTNFTkptUUlqMlUzamRydkJYQkV3T2t1b19BelJDYXl1MkhDZEJzRFhpZ0pJTWhRNTFtTmNmZlhCcTIzd0NvakdfVGF6c0V2bzdYSjhaRHlEbjhDTW9vczV6bEpxT281Q05kcGQ5czRfZkNrTXNCUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 08:03:18 GMT",
-   "vu_le": "2026-12-25T08:30:39.904714+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT1hPaEdEY2d0ckw4amgxOGpOU2pHa2ZqWW1hV3VYZjNPeVlRTVE1dFlBM19qTWJpbGNIcExrQjFnWGFyZVdINzZxV3RrM1FtNS1ZZF9qWnZZMElFUnM3QTQ1Rk9EOGFtQUoyYk1BMjBRTkl3TE9BbWZBU09WejB6TzBESlE0YmJlaTZ5TmZNV25yN05WRHNzaUw1X0VuNnc?oc=5",
-   "date": "Fri, 25 Dec 2026 07:07:00 GMT",
-   "vu_le": "2026-12-25T08:30:39.904714+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 24, 2026 at 10pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaWRMbkxVZFRpZ1dPSnZQNkpVRWFsWUd3eHBRSmswbjI0U1BDLXRzbGhTSWFTR0pZNThxS2V6ODg0NnhwWGppcDVLd2o1WkhwZ3daM2o0WmNfOVlodHhnTEpaZUg1amp2X010WVEtYWZIeEtHczl1R3FMRGVUdlNoSGFEeXRmU2NFMHU2Q1piT3VCLW1Ta01yeDhoTlJDbmV3dFhfTGxqZk9ycDNFRU5KQg?oc=5",
-   "date": "Fri, 25 Dec 2026 02:09:46 GMT",
-   "vu_le": "2026-12-25T08:30:39.904714+00:00"
   }
  ],
- "erreurs": [
-  "actu Introductions en bourse: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
