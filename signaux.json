@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T14:20:39.767038+00:00",
+ "mis_a_jour": "2026-12-25T14:30:41.420688+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46573.45,
+   "prix": 46404.28,
    "devise": "EUR",
-   "jour_pct": 1.2,
-   "mois_pct": -14.51,
-   "volume": 86.60659841,
+   "jour_pct": 0.84,
+   "mois_pct": -14.82,
+   "volume": 86.99530885,
    "volume_relatif": 0.41,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,90 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic IPO Filing Shows Customers Paying Over $1M A Year Has Nearly Doubled Since April - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVWtJUEtHVG16c0xUdXc2aG54ZzJCc3hMYnFxZ1F1NTNkZHYycWZVNUlIVjR5ZFo2ajJjN1ZkSDZXazJULXVjdUpIUUM3R3ZHVldLa3lJb2p3NG9uVkQ1UERHbnNtOGpHa0UzdGhyQjFrTFpvRTVFaVRKSDhUZEdoQW1HaDIyVXJyQkxJVm00aE1LX1NaNVRqMUJIVklDUV9IM3FMbEZtSWFnOGFpZzN4MUt5SnFPSXVzVm5Nb2NTby15TmczNlNIRzQwVW1WQlFzTlE?oc=5",
+   "date": "Fri, 25 Dec 2026 00:08:59 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Débrief Transatlantique : les mots de 2026 et ce qui nous attend en 2027 - Mon Carnet – de l'actualité numérique",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXNXNktBMXB6QktTYTJla2k0WEpIcmhfVjRUYk5NQjZNMWNHMUxFRXk4UExWdmVqVkpSbjRPdGZGeWVERDNtVG1oM3QxUW8zTHpFLTF6YkFkYTVZSVNiSzJKWF9waUJhcllXSDBnOVV3YUlVanh3MHk0NXYwcVF1d3NRRE52eWZkX2xpQWxncDFuWHZGbkxZUVAxT1dzbXpZeDhWYzBPbw?oc=5",
+   "date": "Fri, 25 Dec 2026 14:21:02 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Xiaomi to Invest Nearly $100 Million in CALB as China’s EV Battery Race Intensifies - International Business Times",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00NlhSYml4SFVha0luYjJHSWpHb0U4SkVRd0JKZUxxdlFEZGhUN1N4aXpJYThfRl9GbUdja0JBV3YwSDlmMDI3RFBlRTk4a1djU0xaRGJuQ2xBX05pZmpLM2dLQ09xWkdGcGFPaHhjNVlTUUhjMW9B?oc=5",
+   "date": "Fri, 25 Dec 2026 06:13:24 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPQThkUlVVTVpnS2RBY2syZmpERVY4NlJadUtOa1lYc0NRdUtMS2RPM1RVa3Y3OWFJZnpITU5uSHQyVEZwRlBtQy1XV04wcG1NQmJkeTQ5R2x6NXBfNTh0VnBoUFNOSUZxVVg2NWdfek9MR0lBc2lDakt6MXpfMnBkNzdpX2pxZmdvUjJPLXp0cVZlWW9YVFQ2aGJtWWJfb2NWcVpnMGgxT2ptbG92R2I0ZU16RVBiRDJHalN2d1preWNodHUzdF94VWdFU19ZSEZQZzFCN1dGVktZQ0RxTmRjdEwyZDNVclBwX0xDQmd4Q0VCNFBub1lKaElEN1RzOXk2cDhzb1plWm45OU9EbzVaSjRRUXk1Y0tmaE1la2d2UnZXYWVBVFEyamloTUw2NkhJVXprMVA2Yw?oc=5",
+   "date": "Fri, 25 Dec 2026 14:22:36 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "How the 5 biggest IPOs of 2026 fared: NSE up 44%, SBI Funds down 13% since debut - IndiaIPO",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQVFHOC1ZU21aNS1PNVhKbTNRc2twdkszU2pEUHBYZklmc3phOGNCSjBYYjdzTDFJZW81RnF1aWJmdjY4YWdmRDVlUmh5SEZKckkyZmZaTk1YeldfMEEtcDFpaXNWc2VLQTRib3ZUMWNJS0VtT3FLQ2MxX2VVTmF3Y2RHcFcyMUZOWF9CZnJDSEM4dDZuZEFESk5mblhaMG4wU1hYYnViUVJBT2NpbGtEZ1Z3?oc=5",
+   "date": "Fri, 25 Dec 2026 10:33:10 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
+  {
+   "sujet": "Introductions en bourse",
+   "titre": "SMEs account for over 60% of India's IPOs in April-November: SEBI chief - cfo.economictimes.indiatimes.com",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOXlMcG5RM3E5Xy1qN1MyNU1mNmVUM2ZKLTZMbWtGYWFjaXU2QXZHU24zVzVuWXdrVzBBT2VJVllueEl4TWlobWlfRU9yWEViUU4wdkxmcHZGak53SWF0T2pPLURPdGd3OEd2VTN4SW5TSy1fUTkxdDZ2Y0Y5NHZQNzdkYy1FMkhYWFRSak1QWHZuWGlKYXVpUFIwRGJwTWNsVTBNQW41eFlTb05EWVRoNzhDd2FmYWlWd3RfNno3bUxLSWdnSE1vZ1p0bzcwNk5jZThGLWNjSlBHd9IB3wFBVV95cUxQa2JpcnFUNUVCeVZVMG8wbUFOZVpoS1ByN1p1d3pfNzRZMlBKUmk5eFltcVdsY1NkYWFNV2psYk04Umg2YVQxZVBmWlE5Z2lIeEpHbFh5dEI2OEZzT0NrYWNUWGV5cUZiNTljX0RIMGxPYTFJNERmNUZlRUhnZ0JqZW5Zbl9zRzZ4MU9CMGpWOURFTHF6dmJTSU8zVGt3cmREZ3ppMWIxS2s1dXl0TWdlQVM3SnBGeUZUb1diYXNCQkpWSGxhVjNYQnZZUU01WEFpYUpBY3V4dWljN1ZMQzFj?oc=5",
+   "date": "Thu, 24 Dec 2026 15:16:29 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Key facts: STM signs AWS laser deal; completes PICadvanced buy; Citi and BofA recommend Buy - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZm9nWHQzSE1GaW40dXAtYUNZMkNVNjB0elZoMTkwNnNkZmttVlYtQXhtRTZ1UkhHcTY3TGJfX2dGTktwSUdqU2lhQlJiVjZVeWlhWENTdVlMYndmeFcyRmFfZEdvdnVZTmZvb3YwOTRyX3poeWg3bjNTTVkwNWhCTnRwbGdtS0tBQmFYVmQycGFiWXNWbFU4bG1LM1Judi0zdzR3TGdSX1dDY1paNjVYbHB6RUItNnJTTlQ1Y2JXeC1aUDBhczBFeXptOGMzNEVaUGtYWV81cjJfUGUwMWF6dUQ4NGE?oc=5",
+   "date": "Fri, 25 Dec 2026 08:00:00 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Is XP (XP) Fairly Valued Following Its Strong ROE Growth And Buyback Update? - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOWFVcmprM3Y0c0huNTBUakNNNmpQWVplVVhZbkE1VDlBX0lsWmp4V2NfeWxWSVctc0U1bnRMMXljU2J3emZBZV80QXlZYVFwN0JEa2M1Qm9OZ21FLTZreFJUck5uTUV5R1ZLcDhqUTFua21PNGYtcDlIajJwSXh2NUJiZUpqSEp5NWpyU0JIaTFMeTVDR1k1Z05B?oc=5",
+   "date": "Fri, 25 Dec 2026 12:09:09 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "5 Robotics Companies in India to Watch - Equitymaster",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMFdYczFQcXJjdG1hb1ViM1NraEhkMllGbTFLcTVoNmRyRmZheHBnWlptQUVBZ3puRWJTRXJqTmFnNkRhUkJmRWF5ekpiWTN2ZXVBd1VuWDlDSWRES0k5SEtaUWdMUlhPTW51b2s2bVByeWJnWnhGaC13LTV5ZUZzbm1VMEU0S2JvT092Mm9CTzV1bHVkSUFURnczalZfR0lWZC1yOEJucmxpRHZ1?oc=5",
+   "date": "Fri, 25 Dec 2026 05:00:00 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Dangote’s Wealth Hits $68.2bn as Refinery Shares Dip 5% on Second Trading Day - THISDAYLIVE",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYkFzeUVUbFNGbmdBNjZGbG1CU2xYeWEyQkZLcFFvSm51TTNfVW1kQWtEWFkyeU96YmxlN3p1X09GR2Izb05YdndCWktpb3IzRlI2eXM1MHdOaFRjRWNvLTZMeHd6NlUtOHNVOU0yc3QybzJ3NHFXeFMydDdINTdCM0xfTW1HcUhRc29RYkRiNnpMLVY2ZnJtSEdyNU5LY214dG11SkdtNFpKLWN3Q1g3MlN1bmE?oc=5",
+   "date": "Fri, 25 Dec 2026 05:01:01 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Position Exited in Kratos Defense (KTOS) Amid Heavy Reinvestment and Delayed Cash Flow Conversion - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQekRtNlItWVlycHRuQ0diS0dvT2ZQSm1ZRkFxZldneGVUbV9TUGVDRFZ6M1hUYUl3RGxoMmw2dVBNazVhWERPdWRWbnRLelpMTmhzYjZJXzBvaUVGaXJOSEZiU0hfWWIxTmNjMG91R21UVGotXzdzN3cwZThSVk9QaUlrRHd0MC13ZnJpT1JzQkcwR2pyci1DLWstWnh0VHRkT1E?oc=5",
+   "date": "Fri, 25 Dec 2026 14:17:29 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "What Has Bitcoin Historically Done in the 30 Days After Christmas? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcTRKZV93NG95VXdsR2xXN3pRLURIOGZiRGs4cTQ0YjF1WkRmZWp1NVc0QzBNaHpMb2U2eVdFaVZRZWs0UUF6SVY3QXprQi1ydEcyTnlIUTM5SDFwLXZzeEh6aFI1WWtqT1hFWlg3dTBEWWZIV1hGcmNNN09zN0xlb2ZwNmVTN0JRZ3poeER2dFdILVZVRWhteHpaZ3hsdUd3RjVvSS1rbXBvb3VfOVNhdS1kZHpIY1RLX0tHZF9vc2d2dw?oc=5",
+   "date": "Fri, 25 Dec 2026 14:25:00 GMT",
+   "vu_le": "2026-12-25T14:30:41.420688+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Netflix diffuse en direct deux matchs de football américain ce soir - Mediaterranee",
@@ -6341,90 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV3VacXpRZVl1a18xN1hPMWg0TWw5cEU3bWxqN3RDWk5SaHBVWFVxUVJIYmhmUkZPd21aWF9qT1NjQ0xsNGhHZXNrOWlDNnItdmVkS0VpemVKeV8zdHlhMGpZaV80c1VJX3hYX0xwM0pydXIyM0kyMWFEY1ZiTDNxTnVRSFlFSVhtWDZ2aFZ4VlNsZy0yb2tCelhfSDJWcjNJUHc5Z2N3Mmw5OEpuY3JpbEpoVFI4dTlva3hqUDYtdUhzSGdB?oc=5",
    "date": "Thu, 24 Dec 2026 16:32:00 GMT",
    "vu_le": "2026-12-24T22:40:39.221248+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Hong Kong Stock Exchange: Hang Seng Index Rises 0.46% to 22,697.41 as Trade Truce Lifts Banks and Robotics Stocks - BBN Times",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNekpLcVMxWlppRTdPYlhkc1QwQ2tpOHVmTlFnendwOGZCTHVYekRIUGZtV3R2dzJKNEh5SHp3T0VHZWVOaW4wVXhDR3JZLTVOMWhVR3FyQlVpMDE0WHR2SkNxRzh2b1pCVXZCUWFoa0RNSXY5bWQzM3BvUmV2cXNfSFVyWmtQRURWNUNsT3VSTlU3c1lGSkFUczBMQzhmaTdGRlNnNE1zbWV5X2ZGZncwSnJBSUcyazlieFhYMFpzWklNcHRTTGVkUVlKU2VrVGlxVXY2eXdCTHRCel92RFhN?oc=5",
-   "date": "Thu, 24 Dec 2026 22:36:10 GMT",
-   "vu_le": "2026-12-24T22:40:39.221248+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Wendy’s to take over 163 Meritage locations in court-approved deal - AL.com",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU52Z3poSDJiemxPczc5cWF6NWlBSEVNMVpqQmdMUGY0OFgwTHBiMkQ1TUhPM1plMW9KLTY4MVQ2TFhJNW05eklLUW14OF9nZk96em5DYUUzSVBWZUdOdEtQa0xfNVpyM0hrSTB1OXZKd1hJQk9UMkc3QVB0bG1JUk1rZF9Hb3dmcEx6NXdaSEVUTjdlYnlmTlJIYmRTalFHc1lCUdIBuAFBVV95cUxNN1pUNEd2eFBoaUNpaVk3a2J4Wi1odDVQZDJ3Q0pMeTJGcGdCbVF5QXdyVkVhUU9DX2xnckk0OE1pNmplRmliTDF5eGU5eFJGV2ZVUHp5eWdUVkczYzVUaXpOVmw0blFDTi0xWlhzMzR6ZDBWUGU2YlRGek1ScTVNM0Fja25kUkhnX2E3dW43LU8xOXZNaFR6Z21EX0VVQXBWcHhfUDV6ZjluelFIbVpJSDFkTUN6YW5k?oc=5",
-   "date": "Thu, 24 Dec 2026 11:00:00 GMT",
-   "vu_le": "2026-12-24T22:40:39.221248+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 24, 2026 at 2pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQWFtX2ZNZlJCMDBSMnZEVXo2emRRZTkzQWNfeFc2WnZ5S2JibGdHTDlpeWVKVUljczVKRE1vcWpEYnBLWG5TVnE0cmd2S3VsRXdlY2lvb3hzdF9uSzY0ZU9Pd0RVU3JVOS1md1VjWDFoZ1lnX0tqVWdyNldvcTFzVWw2VWU5YjY2MTVGTWlHOG03eGZ4RWR2QlZoM0ZEelVxTUpTVHhPb09IS3ZwV05j?oc=5",
-   "date": "Thu, 24 Dec 2026 18:06:47 GMT",
-   "vu_le": "2026-12-24T22:40:39.221248+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE évalue les risques d’inflation après une hausse des taux en décembre - Traders Union",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWFNMYTcwbVB4RGladURqTjUwdERIeDVHSFdxSTZ5M2VYX1NsUTlqWjRab3NtUUdBS1pjN2xfMzlyb2RnRUZ5bm9KWndNYW5Ka3V2bUdaX2ljUlVPa29RS0hIbjUzSzl2YkJPaXMxLUhMS2JtRE9BMXBLVUw2eENZU3JYazluM1NQOXNDQjlsZllobFJvTWc?oc=5",
-   "date": "Thu, 24 Dec 2026 08:22:05 GMT",
-   "vu_le": "2026-12-24T22:30:40.332185+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Haveli Investments to acquire Commerce.com in a USD 380 million deal - The Paypers",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWWFjaXJIZEl3RFJ5UzUzQTJYeU0wX1BELWlZQThCcUM4Um1YYWRTR2JhdExNNWVud0o4cExsUWVxczVYb2dWX3FaaHZ6bk5RclFUZGdwREZ0eGJ2V05sQmgxNUJMYjFGbm0tWTIwa1laVmRfZWFjTUZ4czNPUndrZ1JYbzF3YVYtZllvTDRNbmlJVEZiN0R4SV9aT28wb2xQMEtXNGttNkZjMEpfdGhXc2lISUFfZkpBTHh0TTFTTFJvd0RPNF9GNXI4MA?oc=5",
-   "date": "Thu, 24 Dec 2026 09:39:08 GMT",
-   "vu_le": "2026-12-24T22:30:40.332185+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Quarterhill Completes Acquisition of Conduent Tolling Solutions Business - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVmFNZFhCaW0wNnIwY3FUUnhOQWIwTUYtQ3NnN0VXdDBTOFlUN0dhTHE5eVRtMWRWckJScE9KQ3pJLURFc0hEY05lcy1scGFmSVhVVEozc1JqaVZGc0RXV1BKYzJ1WFZqLXpxb3lhMi1EWUFVRXRGVkJ2ZHA1aTRtU2laRmtURktBZVk0YnhWakxrTmJpVmV3SWxKQVhaSFptaHdKOW5udG9NYXh4VUxZQXZuVk9aWXVUQW1fSGZTdVZ0bEptVzhMZ0M0WWd5UQ?oc=5",
-   "date": "Thu, 24 Dec 2026 17:13:00 GMT",
-   "vu_le": "2026-12-24T22:30:40.332185+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNYUtzQmVkZ2JURTlpMHo1NVM3aUo1UFFfelNweUVkbVNaWkdwTGpaT3pMMTdRYjF3dEo3UDBuNmtDS09kSUhEOG1mOFJOaGxjR0VqMlVxUUJoTjEtRDZtZWlIYUVtMGFHX0ZuZzg1a0lmNXU0VkNnYjQyOGFVQ2VpcVFHWnFkekdla2ZUZE1HZlNZU21nZW5UVktmdEdGNFdLWUN3RXJwNE1HTmRXR3N5NVJsbGRrZXFzTTB6dEdUajdkTmhyNkhYZC1FdFpoejBKYldfVWlvbUVybk52bGJlT2hUWjVSVjZEMXYtU1Vac1RLRXBBRUxJMlc3NXFDQVBiNW1vOA?oc=5",
-   "date": "Thu, 24 Dec 2026 22:21:22 GMT",
-   "vu_le": "2026-12-24T22:30:40.332185+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street en hausse pour Noël - Le Figaro",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTWmlLMW1UZk9GSTlETFJHd2xwRzgwSGhHUkV2VDRMNzY3anR6M2d1MkJLVklTY1FWSldtUkY2a1Q0TEpBRllOR0pQekctUFBoYmprcnVzTG9BR2k3R1dFYXN5OXpHc3BFNjA1RlV2ZWRBNlpuWWxnSzV2SDUzNnM?oc=5",
-   "date": "Thu, 24 Dec 2026 18:28:29 GMT",
-   "vu_le": "2026-12-24T22:20:40.619314+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWhidzRWRGtxYUJtM3dHbDhaMzEzRTB6T3o3aE9OVmkwU2ZoZ19HSlQ4R2hLcVRNekloeE0wb0lFX2M4aFZvSXFaSC1la3ZSOWIwYnBQMDZIMmd6MFZFUHJCb1VRSG1PQUg4VEpnRXlGdGluOEI1TkU2NHRHTG82ZG1XWnB4UkV1QVYxTEdUcUFLVVJjc2l1ZzJ3WldwUzdOc2FsRllTS3h2T2w0eXNtVVFXcmZ0T1Ro?oc=5",
-   "date": "Thu, 24 Dec 2026 21:57:00 GMT",
-   "vu_le": "2026-12-24T22:20:40.619314+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he will sign bill curbing China’s access to U.S. AI computing chips - Spectrum News",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWl9BY2l1MXBIYmdzWjZtZ0tUNTk1dk5HUzRQTG8zN2U3dlNpMXFXaUVsT3ZpbnA4bDJnTHpzQ1lLQS1iNG5aR09CMjJaWnA3X25JWVlvc09zUU90QjRBWFNBU2VLWU9salQwRmRKQWstZHNBRHl6RGNYZm1ZYWk4YlZJUVZXc2FFZ29qWDJGTVhlUW02N1RhUGJzd1RJaXRmNUd4YzFkWVFSNC1ETDhzMmQ3a0ZxNl9hQ1JsQm82d05JMkJuc3dudVNmRDFMM0RfdFk2U0JFQ2Zzdw?oc=5",
-   "date": "Thu, 24 Dec 2026 21:57:00 GMT",
-   "vu_le": "2026-12-24T22:20:40.619314+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he will approve crackdown on Chinese access to advanced AI chips - The Guardian",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeUh4QXlUWWpwNkFrLXdpUWI5aE50TzFqRDMzbkFmNDNuT0ZYR280Y2NqNWJWalJSOUd2ZldJT1RxakVRNlNyYk9FZjJVUkE4R0ZDMERKLUhVOG5HMGtzcUNWT3RicFJ6cllwTVlHc3BzemJUT1FKdFNSaWhiNEtpUDgxclpmY2dhdFF2WVZfMTliZw?oc=5",
-   "date": "Thu, 24 Dec 2026 21:41:00 GMT",
-   "vu_le": "2026-12-24T22:20:40.619314+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "ClearOne to Merge with Cortigent; Nasdaq Ticker CRGT - Briefs Finance",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBacFExT3dmMVFCQWdBQjY1NHc2MzZjMEVydDBXVEh1NC1KZEdpc0pHS3pyU1EtMG1iVFFUM3RZV0FJWU15d2RaLTR4TVVTOG1oZ3N0WWlESy1SQUtmSDNCelNhdmNFLUVCMkZQM1BKNlRqclJxdGFMN3ZnRmFSQjQ?oc=5",
-   "date": "Thu, 24 Dec 2026 00:31:00 GMT",
-   "vu_le": "2026-12-24T22:20:40.619314+00:00"
   }
  ],
  "erreurs": []

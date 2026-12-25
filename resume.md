@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46573.45 EUR, jour 1.2 %, mois -14.51 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46404.28 EUR, jour 0.84 %, mois -14.82 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,18 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic IPO Filing Shows Customers Paying Over $1M A Year Has Nearly Doubled Since April - Stocktwits
+- [Anthropic (FR)] Débrief Transatlantique : les mots de 2026 et ce qui nous attend en 2027 - Mon Carnet – de l'actualité numérique
+- [Chine et Asie] Xiaomi to Invest Nearly $100 Million in CALB as China’s EV Battery Race Intensifies - International Business Times
+- [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
+- [Introductions en bourse] How the 5 biggest IPOs of 2026 fared: NSE up 44%, SBI Funds down 13% since debut - IndiaIPO
+- [Introductions en bourse] SMEs account for over 60% of India's IPOs in April-November: SEBI chief - cfo.economictimes.indiatimes.com
+- [Rachats et fusions] Key facts: STM signs AWS laser deal; completes PICadvanced buy; Citi and BofA recommend Buy - TradingView
+- [Petites valeurs en croissance] Is XP (XP) Fairly Valued Following Its Strong ROE Growth And Buyback Update? - Yahoo Finance
+- [Pays émergents] 5 Robotics Companies in India to Watch - Equitymaster
+- [Pays émergents] Dangote’s Wealth Hits $68.2bn as Refinery Shares Dip 5% on Second Trading Day - THISDAYLIVE
+- [Défense, énergie, matières premières] Position Exited in Kratos Defense (KTOS) Amid Heavy Reinvestment and Delayed Cash Flow Conversion - Yahoo Finance
+- [Crypto] What Has Bitcoin Historically Done in the 30 Days After Christmas? - 24/7 Wall St.
 - [Anthropic (FR)] Netflix diffuse en direct deux matchs de football américain ce soir - Mediaterranee
 - [Rachats et fusions] Basis agrees to pay ¥1.248bn for disaster-prevention firm - Tokyo Brief
 - [Petites valeurs en croissance] XP (XP) Following Strong Q2 And Buybacks Looks Undervalued But Is The Rebound Priced In - Simply Wall St
@@ -444,17 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Realty Income (O) Stock Still Looks Undervalued Despite Its 21% Run - Simply Wall St
 - [Défense, énergie, matières premières] Magellan Aerospace Corporation (MAL.TO) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Crypto] Christmas Rally Hands Bitcoin Back Its $50,000 - www.trendingtopics.eu
-- [Banques centrales et taux] L'indice des prix PCE conforte la perspective d'une hausse de taux - Bourse Direct
-- [Intelligence artificielle] Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - The Motley Fool
-- [Intelligence artificielle] 2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - The Motley Fool
-- [Intelligence artificielle] 3 Winning AI Stocks to Double Up On for 2027 - Yahoo Finance
-- [Crypto] Only 2.3% of Moved Dormant Bitcoin Reached Known Exchange Wallets - PrimeXBT
-- [Anthropic (FR)] OpenAI contre Anthropic en 2026 : la course à l’IA a changé, qui a pris l’avantage ? - Invezz
-- [Rachats et fusions] Why is XPLR Infrastructure stock surging today? - Investing.com
-- [Résultats d'entreprises] NetApp Q1FY27 Results: Revenue up 30% YoY to $2.03 billion - scanx.trade
-- [Petites valeurs en croissance] Trade Alert: President of Commercial Solutions Of IQVIA Holdings Alistair Grenfell Has Sold Stock - Simply Wall St
-- [Pays émergents] Markets slide nearly 1% as IT, FMCG stocks lead sell-off; Sensex falls 780 points | The Business Guardian - newspaper - Magzter
-- [Crypto] SOL price on Dec 25, 2026 at 6am EST Crypto Prediction Market - Robinhood
-- [Défense, énergie, matières premières] Safran Signs $570 Million Aquisition For Engine-Parts Maker - Yahoo Finance
-- [Défense, énergie, matières premières] Ondas Secures $60M European Defense Contract: Can It Accelerate Growth? - Nasdaq
-- [Anthropic] ANT: Anthropic Stock Hits All-Time High. Is That the Gift That Keeps on Giving? - TradingView
+- [Banques centrales et taux] L'indice des prix PCE conforte la perspective d'une hausse de taux -
