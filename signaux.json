@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T11:40:40.478481+00:00",
+ "mis_a_jour": "2026-12-25T11:50:40.434652+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46985.52,
+   "prix": 47047.49,
    "devise": "EUR",
-   "jour_pct": 2.1,
-   "mois_pct": -13.75,
-   "volume": 74.91828974,
+   "jour_pct": 2.23,
+   "mois_pct": -13.64,
+   "volume": 76.61819944,
    "volume_relatif": 0.36,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,34 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Shares advance on US-China trade truce extension and oil prices fall - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObHRGTno1SFFPc2JGbGYzYU4wYzVDZEhlQ2RRZWU0OTI3QkpJdDZ5TEtJOHJkVDVJTmZzOFc0VGVULWQwVWtZampWdmI3dkdjLThtc3o3UUNGRmtXdmhHZ1NheF9RTHVVRHBRUUlTWHc0U2x2N0piRXE1ZnFSRlJYNVAtRF90eko4LW5JZUprNXAyS2hQaXl1bE9UdTZ5T1Q3NXRmMVNILUtBa1lWQ0NLSEE4T051Y0lWUi1nU2xYMlRIWGtoZnhQVElpUkotQjJCNjBHRTRfWmN3al9lSFlqR3pUZmxvbjlUR2c?oc=5",
+   "date": "Thu, 24 Dec 2026 12:10:39 GMT",
+   "vu_le": "2026-12-25T11:50:40.434652+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "StarGlory Holdings Co., Ltd. Market Cap – HKEX:8213 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14ekRQbFc1SERmUGtuaFNtTXlGQnhDbENKWDJIbl81a0V5NzV5SDF2X0Nyd2QyaHVxN20yV2tDa0xWcHRGYlRkVTJ1ek9wa0NsM1k4NTZvYXRZRC1fR3VaaU9MMzdVbW9SZzV6Z0M2aTRJX0NyNEVN?oc=5",
+   "date": "Thu, 24 Dec 2026 15:42:02 GMT",
+   "vu_le": "2026-12-25T11:50:40.434652+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Year-End Review of Asian Stock Markets: South Korean and Japanese Indices Surge Over 20%, While Top Performers Experience High Volatility - 富途牛牛",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaU9rN1dvY1JTdWhpX3dzNjZ4VlFfWHZtd3dlNWZRMXo2QW1ta2R4ZXZodjZKendkVWliZWt3ZVZic2tLcU9aLW9FMV9GV0E1ekVtTzVmTXRJWGV6bVA1LXhGOUNHZHNZN0pvZFRVTlF1ZFljUEpjQmR6Yk42MlRqYV9DQ3NpLVI1ZmNpY0Q0VlJPYzRhd1FuZ25oVUwxdkk?oc=5",
+   "date": "Fri, 25 Dec 2026 04:45:38 GMT",
+   "vu_le": "2026-12-25T11:50:40.434652+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "How the US Defense Budget (NDAA) Impacts Defense Contractor Stocks - Envanter Medya",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTktaN0JBMUl2MkhRcGFIcUtVZVY4WkVSNmRxMl94M0RkblFxQjc0T0wxdnJhaE0tb211SVpLQjZZSmJoU3R5WUx3ZTZHYjRZWmhGZ1lnb3BDeDZ1TEZfNGR5OFM3c210Qk9ZRXhYNDg1RzRZVGI5V3JPVFpZZDZmVzVZNDFrOWk3LV9nUHlB?oc=5",
+   "date": "Fri, 25 Dec 2026 11:22:00 GMT",
+   "vu_le": "2026-12-25T11:50:40.434652+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Stock Smashes Record as Wall Street Support Grows - Yahoo Finance",
@@ -6396,34 +6424,6 @@
    "titre": "Trump to sign bill restricting AI chip exports to China - Anadolu Ajansı",
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2EwUGtBVUM0SlBPNHlIWGZ1aTROM2NabnRFVW5ScnR4ODVKSFhldGlrNkotQ3VEZTdVNlZmOElGVERrOHlPcndncWlOX2s2U291M1cxRFZsdld1SGxHcjhRMWhMSFlLSnpBaXd5aEd5d2hIX3gyWWxQYUJMLUVvRllMYU9qcXQ4b0FFUE51eDVFNUhMS21lejhtVU9BR21PVnloWXBsSkRVVnc?oc=5",
    "date": "Thu, 24 Dec 2026 19:00:03 GMT",
-   "vu_le": "2026-12-24T19:20:39.498227+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump to Sign AI Chip Export Controls Bill - CASRAI",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQUVnRk5jZzVfYmZlZkdjNmlVdGMtNkEzQVI0VTZZTHJHVnF4R2JWWDdXNmc0YlRpcGk3akdvWnUwT2lNZlBtYmdHenp6cktKOUllcXhIUlJLcDcyd1hZWXl4T2VObjN3ZjUxQ0gxQnNKdmdKeVd1Q0kwdFEydFZkZ2xTaXc?oc=5",
-   "date": "Thu, 24 Dec 2026 19:06:50 GMT",
-   "vu_le": "2026-12-24T19:20:39.498227+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "What Is Drawing Fresh Attention To Linde (LIN)? - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHRRVHpsQTZJVFZWTUhzT1NUR2ZNNU1mZ2gtcFg4Tmg3NzBPZHlYWkotRVNuQW1OSmxvYlR0enlkckRKYkRhWXpwd3ctX2hjVFdEbTJXUzJROUsxNnprcDZ1REpkMVk2U2UwazdZdnRDdGJDMmZTMzRzNk1majNESFEtNUlDYWFsVmpXWFJGeUdnY29LRW51UmJUOWVPNnMxdUtwMTQ4VXZ3eGlh0gGyAUFVX3lxTE1XVlRwOURMYWJPSUpla0toWUNCOFlnQzhBVnFBMWJxY1RpNGVWcHJHY2h3cDlvRkYyNW9uR1dIZXo1YWNIOTh1TUpZMEZ1UU9xY28yMk01Qmo1RkNkRkxhT1lYX2VFSHBhblFfMHFtMnQyRGdWZ2tHcXRFSWg5eGRkZVNrejQxc3Jramt5NTNrV1FrZHR3TnJLMURpVGZ0S0FRRTFkUkp1SGhKM0hVQVlWbnc?oc=5",
-   "date": "Thu, 24 Dec 2026 07:13:37 GMT",
-   "vu_le": "2026-12-24T19:20:39.498227+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "5 Best Small-Cap Stocks To Buy In India December 2026 | Top Picks & Guide - Samco",
-   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFRBTDFkTlBKeWlJUDlnSDdycmczUVhlZ3otYktuVkZSTGd0OEJKMkwzaDNzVER6SUdIRThLT28wWXdUaFNlWFRkOEsxcUZMYTZ0bjRwYS1XZ09oTEd0SFNOdWJTOURPUmIzbHkxLWtyQmZNN2wteGFHR2xkUWhhWWFMeEhwVHVQMnlTa1pKNC1wVXc?oc=5",
-   "date": "Thu, 24 Dec 2026 06:51:00 GMT",
-   "vu_le": "2026-12-24T19:20:39.498227+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Prediction: What Would Bitcoin Be Worth if It Captured 25% of Gold’s Market Value? - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUzFpbkI2RXFZWGxhdDdiUDhtTjNqd1NtY3pMMko1eTA2VjdocW9YUHlEU19kZ1ZXVUoyeHJ6eC1vbkVUUWRTdV90TWV3SVdWWmtpS25Bc2xzdWdHck90YWJBTl9KMGo0NDN2eDdvWG1aZ09wMUVQd0psUEFLNXBrX3N6WDZLdnhPUXlldXZTUTVKNW5NSWNKRkhwdllZaVNGYm5Z?oc=5",
-   "date": "Thu, 24 Dec 2026 19:01:17 GMT",
    "vu_le": "2026-12-24T19:20:39.498227+00:00"
   }
  ],
