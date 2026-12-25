@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46204.5 EUR, jour 0.4 %, mois -15.19 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46272.31 EUR, jour 0.55 %, mois -15.06 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Dow Rises 0.86% on Santa Rally Day as Trump Signals Semiconductor Export Control Bill - 조선일보
+- [Banques centrales et taux] Taux d'intérêt légal 2027 : 3,33 % et pénalités à 9,99 % - www.comptanoo.com
+- [Intelligence artificielle] Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - 24/7 Wall St.
+- [Pays émergents] Top 20 Shares For Long-Term Investment In India For December 2026 - Samco
+- [Pays émergents] Top 5 AI Stocks To Buy In India December 2026 - Samco
 - [Anthropic] Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Barchart.com
 - [Bourse de Paris et Europe] GTA 6 : la vérité sur les 5 nouveaux chapitres - Le Revenu
 - [Bourse de Paris et Europe] Cyberattaque : le ministère de l’Intérieur visé par deux piratages informatiques - Le Revenu
@@ -453,8 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] STMicroelectronics termine l’année en tête du CAC 40, + 89 % en 2026 ! - Le Revenu
 - [Banques centrales et taux] Orange et Morrison officialisent leur alliance dans les datacenters français - Le Revenu
 - [Banques centrales et taux] Palo Alto Networks renforce son arsenal contre les cyberattaques dopées à l’IA - Le Revenu
-- [Banques centrales et taux] Wall Street tente de prolonger son rallye de Noël malgré les tensions inflationnistes - Le Revenu
-- [Anthropic] Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop — Scale In Above $140, Trim Near $185 - Yahoo Finance
-- [Anthropic (FR)] Après l'Alsace, une artiste bretonne réclame ses Playmobil en costume - Mediaterranee
-- [Bourse de Paris et Europe] FDJ UNITED Cours Action FDJU, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] EURAZEO Cours Action RF, Cotation Bourse Euronext Paris - Boursorama
+
+Sources indisponibles ce passage : 2 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)

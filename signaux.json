@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T18:10:40.170258+00:00",
+ "mis_a_jour": "2026-12-25T18:20:39.279492+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46204.5,
+   "prix": 46272.31,
    "devise": "EUR",
-   "jour_pct": 0.4,
-   "mois_pct": -15.19,
-   "volume": 95.94026723,
+   "jour_pct": 0.55,
+   "mois_pct": -15.06,
+   "volume": 96.00016996,
    "volume_relatif": 0.46,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Dow Rises 0.86% on Santa Rally Day as Trump Signals Semiconductor Export Control Bill - 조선일보",
+   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQXp0eDd1aWxjU21sV3otWUM2bm9wT0xYRG54aWxEWFoyRzJzVkR4ak42Rk9NMHlETUgwZDYxT1V2Nk9vbU5ieXQyQ2ZSWkh2VVBmd0xGR3loOUlLVklwakpBQ3g3UzRCdGRjYkVOaHZabEkxeWFpQWNKZEVpZ2RHWm9OVjhxU0NGY0xZT1VR?oc=5",
+   "date": "Fri, 25 Dec 2026 00:51:52 GMT",
+   "vu_le": "2026-12-25T18:20:39.279492+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux d'intérêt légal 2027 : 3,33 % et pénalités à 9,99 % - www.comptanoo.com",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yUVJ0SFladkRHMjBPZ0c1dExKcWY1ZnQ3cGxMV1h2dFZ2SXd1aFdkS2MzdktKeFFSUHJna3dQelVVTzhZRGh0TEFMNWw2QVFWSWlFRkc1OXMwMGl0MF9nRXM5dUR3U19DMFhDUVpZYw?oc=5",
+   "date": "Fri, 25 Dec 2026 18:15:28 GMT",
+   "vu_le": "2026-12-25T18:20:39.279492+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVEhnNUdRcXFPTW5uMTZ5VTJBTzJXYW41S0Y2VWJuYzJraUFNbS0yVTdoZldJX3pxa1NORjVqYl9EY3J0ZW0wUEFMWDVmUGRXa0haS0RrNUJVUnBLZUYxLXQ1dE0taEx1WTR1YklLbTZjMmxEVVdDRl8yV1RQZ2pGSnVWLVpiRUlPNmdpU2hrRjRzUjFrSnU1clV6a3o4em5TbnFCQ184TXRNYURRWE9NcjJsdWxIVnFxaWphcTcyb00?oc=5",
+   "date": "Fri, 25 Dec 2026 18:17:00 GMT",
+   "vu_le": "2026-12-25T18:20:39.279492+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top 20 Shares For Long-Term Investment In India For December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa19lTDRSSlBMY0kzOUhFc2JXTGxaaE9FWld6VlNwMVZ6N3BENjZRa1FZdFFJbjdDQ1MwMHZ5eHFheS1abWJBZGRJMFJZM3h5OVNxYW04eE1WUjhLN0VBT0ktMDA1c21NMUc2TkJIb3ZpTUFXOFdYWUlWWDd5QlJtalRacl91WlVDOGgzUkxtUXNzUEd6WVB1NVZsZEtJZnpxZjBKbjBHN1F1ajZ1Sk9EZlpEX0JYYWNi?oc=5",
+   "date": "Fri, 25 Dec 2026 06:51:06 GMT",
+   "vu_le": "2026-12-25T18:20:39.279492+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Top 5 AI Stocks To Buy In India December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd25Nc2NpMTZTeHN1djNmQXF0d0RQN0NXazJDZ3Uxb0J0aGJYMEtMalJqOFBWbzgxdjZQWlRlVDhlbWdtRFg5QzdHbVFCM0REZW5kRzFmdUszNTBndzBhMC1Rd1JhcmxYWVhlRGV2UloyTGgtbG5VUVVkenZkMjdhSUg4di0?oc=5",
+   "date": "Fri, 25 Dec 2026 06:51:22 GMT",
+   "vu_le": "2026-12-25T18:20:39.279492+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Why 2027 Could Be a Game-Changing Year for Anthropic Stock - Barchart.com",
@@ -6390,42 +6425,10 @@
    "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhUjN6R2pPY2xQS09SdWJDOXR6bjBpWUFTR0tiYWtnNUFJbDJRNndVaVFWWFQ1YkVVb2J2TjNiTHQ4VTd3c1dZdFRrWHRkX0cyMk9qN1J3MGdjUzd2alBkZ3BUY0R1dXdCcncxVlM4LVFQc3dLeTM4cTJGVQ?oc=5",
    "date": "Thu, 24 Dec 2026 22:46:02 GMT",
    "vu_le": "2026-12-25T08:20:49.798773+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Stock Market Today: Dow and Nasdaq edge up as US-China trade truce lifts shares - JournalArta",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMFFnNldybFhMYmNlX1RTUGp0SEFjcl9FYkZVM2NZbjdXeVNDSDVIdGp2MmlkNHFDSnRSZGFfMDZ1R1JpSGY4VjNKa2RSalh1OXFfdElHQjhjTUdpcjZGd1JzMlZVdG41YXZVSDVDcG9BVnNZUEk3bEF5c3BhTnpGOHBKcmNfNU1Ld0pRWFlvZC1DNmdDdDJERnhjZmhsbFZSdC1telhPUnRoWmwzQ0hLQ0x3aDFsa3Bo?oc=5",
-   "date": "Thu, 24 Dec 2026 21:16:49 GMT",
-   "vu_le": "2026-12-25T08:20:49.798773+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "FuelCell Energy (FCEL) Stock May Be 12% Undervalued On Cash Flow Recovery Hopes - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTFdTY2o2ZEs0NC1vcW4xZEpLYW10clVSV2gwcmRvNXVCejM2TU5ZN0dadnB1Y21PdVQ1azF6Tmw3eGlSQ0F1WERDZ3c5RUhrdVZjOUt0LWt4ZkNvWmsyWjBQS3FkcDh4RzJpM1JrQ1drb245MUl5NGtxREotaUNGZjhuN2NWMlllOHk1R3JuNFJmbU5Mb2k3bHp4c1RyX1FSbWFnRHl4MXo0MkhRRGwwU1pEWDFRNG5OamFERlF2cEl6RlZnN3h0Y3V2Nk1hRFZFdlJxeFdB0gHbAUFVX3lxTE1zb0ZvV2x2MzJfTy1RcVZTTHROVDN6cnE1blIyTWRabjFzT0c1Z3pDWHVBcjFRTm1HWFZZZzZGZzdpYTZlZUE4dUx6S3FKVFR4VTVyaTBUTC1uV2ozTUxkbnhULXVmeWxRMUQwUGFPVlhwLWMzNWFpbmhTZVF1MGtzOG1Ba1FXT25HQ1F1NFJ6WVpyREtEQ0tyc25XMlY1MGNyU1dXNlBVa2EwLWlBSGNnUmZtZVM4MkgwTTROYmplTVpNLVVwNjdoRWRFdXBWdzNCT3ladDdUSFBsYw?oc=5",
-   "date": "Fri, 25 Dec 2026 08:09:13 GMT",
-   "vu_le": "2026-12-25T08:20:49.798773+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "R R Kabel (NSEI:RRKABEL) Stock Trades At A Discount On Its 15% Slide - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQem5jSGdRVVhWaHZtbGlobEpqSEw3bTdDZTdxakdnVkw3Zy1ucnhUR3djenRoSnc1VEtlTTlvYTZwTnJDbXZFVlM0MFJIajdhZWxXV3JWTjJya1d2TFVqcFBsMDBvVnE5TDBUUHdlLUhIRVV2Z3hGcGs3ajFkV3hQUDRZSWJLQWh4ZUdEbjBsOXUyOUw2MHB0TXhkUTJ1X3hiM00xR2lSRng4YXRLMVNEUS1SUmdFWEdWNFR6SEZBdmFHeFdsTzFnSWRXRUhQV3pERE5wR2JFa9IB3AFBVV95cUxPUXFBUVVwS2RmZEp0LUlKdC1NeS1tSDZIY1lLMzZ6eVdBVW9sOGVGSk5sQmFpa3EwNWNKNnVJT2ZaTFdWUnA0WWdWWjhUUW5WeEtiYmV1M3Q0emhYRFlGeVVnajN5R01tVVp1TG43alBJMUx4WlBjNDByMXkzYXN4c196NlpsZW0wQU1NVkttdDl2d0VGNkc4eVlSeVd3OHljb0FfUk5vaURvSE5iWUJKSmhnUVZuOFotTGlCblRzMjA4X0JoSVM1cUZwMEZVZk9WMVVvSGM2ZmdZdzRv?oc=5",
-   "date": "Fri, 25 Dec 2026 08:09:47 GMT",
-   "vu_le": "2026-12-25T08:20:49.798773+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "ETMarkets Smart Talk | Nifty target of 29,500: 5 factors that could drive India's next market rally, says - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNc1NWOFhIOEh4bzI0c3M0Y2RLU1R3czhNUTdPYllTVlhwZ1kzQ20tb1g0VlBqWDM5Q1pGdXQ4b3NMLUE2aUhmNXRnVF9fYWZIQnZfajBfTzdDU09ISTMxeTdoVy0zVzZkWnhGMnQ3RUszaFVTNjBJYmozb1NBSlUzOTF2aF9YZnhFRTY3Mk83UG1xMWlJRk9abEtoQlp2QzZOMDd0NFNEMnZPdUZPSGpLSm9oTzJ4Zk9FVThDcUNBVllnSS1BRTNTdW9RbmZzbkNqMHE3cW9vcEEyRWpQRW9taFJSNVQ4WnF3TVF1azhyYVlWV0YxalhiUk9BRFlYWTF0QmJnYndZWmRyU0VYc1hUQXJ5bUpFd9IBmwJBVV95cUxOU2VyM2J0SkxoME5mT3F4Ry1FRF9MQTEyNEZIYVZ3aUNpUHhKeVJnYTVBSDZLNlU3RjB0T3ZlTk01NTJKT1BFVTNySTRTdVF6eXVoSTBHZTlERFo1aWNBRFA2MjFrVTBGVG9HdXJtQ0hiZGdWUmRuM3JZenVKYjU2d0dRMF9IUW1rX1U4akVJcEM0UzRyZFhHWkhJS0J1M1kzUU9RX0V3MjdIUGI1OXBkNWxYTlctUkQ4dUNOOGtudUpoYTRaZ0dLdmc0ODZGbmhuTnhTRHMyMEM1Y1Q0Tno5Y2w2TXpjdTVXejJpSUZBRWtxUGEzOWdJRXBndlVhWVlWd2xmdGFXWXROTTB2ZDFRbFFkRW9KT2hnbVJZ?oc=5",
-   "date": "Fri, 25 Dec 2026 08:14:47 GMT",
-   "vu_le": "2026-12-25T08:20:49.798773+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - BeInCrypto",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfQUpTdko2YVk3anE2QkZiT2ROejJ4Wmg5Qzl1T3VrYWx4RmZzTXNBcDByUnNBUVpRNDlhS01mRnlRdGhLcjVMXzRTRGNKakpvQThyeUlCNkFMVzdNdkxwdi11NA?oc=5",
-   "date": "Fri, 25 Dec 2026 05:56:39 GMT",
-   "vu_le": "2026-12-25T08:10:45.990301+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic: HTTP Error 429: Too Many Requests",
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests"
+ ]
 }
