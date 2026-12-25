@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T00:00:49.148326+00:00",
+ "mis_a_jour": "2026-12-25T00:10:38.831832+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -90,10 +90,10 @@
   {
    "nom": "Japan 225 Index",
    "symbole": "TVC:NI225",
-   "prix": 60434.03,
+   "prix": 60691.91,
    "devise": "JPY",
-   "jour_pct": -0.3,
-   "mois_pct": 3.51,
+   "jour_pct": 0.13,
+   "mois_pct": 3.95,
    "volume": null,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 45946.27,
+   "prix": 45886.76,
    "devise": "EUR",
-   "jour_pct": -0.16,
-   "mois_pct": -15.66,
-   "volume": 0.00021591,
+   "jour_pct": -0.29,
+   "mois_pct": -15.77,
+   "volume": 0.52833196,
    "volume_relatif": 0.0,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -3627,6 +3627,55 @@
  },
  "actualites": [
   {
+   "sujet": "Marchés mondiaux",
+   "titre": "Will a Santa Claus rally boost your 401(k) this year? - USA Today",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0I1QW5obVA3d3ZaLVFEVWpmTWpRZng1R3lNNF8zNmxMdngtc3VULUY3V19YclBHc0VDWElvMWVSa21weElOZU4yTnp0cHRCdGwwS3VRSGNGOU1XSS1rWFFqanEtTzI2YjlGanVDMzgtU09pdTlGSUpPbUtrSnNvYkt2YWFLZWhyWWNCMmRxVVZfZFNMQjlnR2xaaHZ3a1JzQVl4bmUyUlFGaFhpeC00?oc=5",
+   "date": "Thu, 24 Dec 2026 23:03:00 GMT",
+   "vu_le": "2026-12-25T00:10:38.831832+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcVR4WFdQTFZfQ21OZkIxNWxINTE4X0xPN3B0YVRLTDlhRVFHWGNXU3h2djZiYmtDSVpWMUpkckZ5aDB6ODR6MVlERUo0M1p3RnRZa0dCSEJKb1V4VU9pSlFqSUpvQzBKSjhKYUZyZkxmWXkydmNoUW9kNEh0bWJYSkRKa053SmlqaWluT1VZVm5YVzZP?oc=5",
+   "date": "Thu, 24 Dec 2026 22:24:47 GMT",
+   "vu_le": "2026-12-25T00:10:38.831832+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump says he will sign bill cracking down on chip exports - Axios",
+   "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82a3NSZXZ0YTcybEw2dGhDRXdxeHJUTGJzOWlCVzk1TU12ZkVLMEdpWDFkYlpfVWxFMEJpZnhURU5QNi00bGlLaXJVNGtrN25PRVlPNXFnWDZwa2h4cTd6VE83WTFaaGJkZE5iZDBPVFM4djB2a2FxRnBn?oc=5",
+   "date": "Thu, 24 Dec 2026 18:57:31 GMT",
+   "vu_le": "2026-12-25T00:10:38.831832+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "China's vehicle output falls 5% in nine months as India's 19% jump narrows the gap with Japan - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU05jbFhnZklRV3V0ZDVBS202aTdYZndfdElEWXpVaVB6QnRZNmdiU184Wkw5WlU2Q2ZUd185QTFjdmFnN2J6dDlBOTFwRGFvRW1QSGpkODZxbVlIRHl5eU8wQk1zWEt0bTBIcWdkczNZTHZDWXRvRlVfLW83TmlRVVJuMWo3YzFGZ196Zm00MTc?oc=5",
+   "date": "Thu, 24 Dec 2026 08:51:24 GMT",
+   "vu_le": "2026-12-25T00:10:38.831832+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1NVa3FQWXZxcVBqRGdQTVI5V0g1MFg0M2x6Sm9TamVBYW1MUkdCdjB0NkxFQTc2Ul94RWlIYVczWkYtSlVTZU9VYnlmak91WHZydjV3a1JkdjlnZVJnZlQya2xSeTZLQTlEc2tINW5tUkFVcmgzOFlQbmZqSmNVb3ZOb2hzbTdnM0xTUGwzcFRfQ05BdnU1Z0kyRDFEVlc1elltRDlNMllBV1h4ejd6bTYzNkk?oc=5",
+   "date": "Fri, 25 Dec 2026 00:03:07 GMT",
+   "vu_le": "2026-12-25T00:10:38.831832+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "XRP price at Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVFvYW12SGxjQU5TdDN3WlpJUjdieVFTNnZBOWZ2cktBOGJhZk85WjlHV2F3LVUtMFllMjFpTEFwcExZNkZlYk81UXlXTkRVZW8zZHBmMGxvMjY0OW1lckVVLTdDbkY5N01wUzYxNkZ5S1Zmb09MRFpMbUxSRDNJUFhLRXY4ZmdJZ0pSWEtnMF9HWFI5ZEx6ZVZEVGdUWVowaDhJbS1SQzRZdkNMWHc?oc=5",
+   "date": "Fri, 25 Dec 2026 00:05:02 GMT",
+   "vu_le": "2026-12-25T00:10:38.831832+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Dogecoin price on Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3NTV0pEU1VpNVM3aldMWjU0TUM5czY2dzAyMFVMNGZQeEhtMjl4M0Q3NHBoUFZNNXN6NWFoWEgtbUdpRGVaWVg4dFRGWmdnZ2dKOFZ1UUV2cG55ZkxwMjBMTXNaWjlVOFJXTjJpekNSTlQ0R2tGM0FoMWE2aEI0M3hLblBaQ3VyQVNrUjF1ZlNVNVZ2RDRldmFHTTNZbzdLWkUxVkNvWXgtSHRhWTNncjBDa2w?oc=5",
+   "date": "Thu, 24 Dec 2026 22:16:34 GMT",
+   "vu_le": "2026-12-25T00:10:38.831832+00:00"
+  },
+  {
    "sujet": "Anthropic",
    "titre": "'No Model on Our Benchmark Has Been This Accurate,' Says DualEntry Co-Founder Benedict Dohmen of Anthropic's Claude. ANT Just Gained 80% in a Month and Hit a Record High - 24/7 Wall St.",
    "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVXNJWF9wVUNCVUZsZlVSNmVKRGtOV0VsbGlqVFRUdE9hU3EwRDQyTzZnblVjbzBKbE96S0ZlVF9uZVlWMzRGY0VCWXVHeGxiOW9GZUR1UmJvbUhQczBrLXNBVUg4bVR2b0ZudGlKZlRhS1loZGliempJQl9QTjZubnRSdnNwS05xMmVhaW9wcmxzNUtITDZKZUNyMF9ucTJzVzlzVWVZNVZIQkZkOHdaV2VhcGMtQ2JKN0dwQmtGbmdlMlpOdlZlSGhpdzQyWnQwM0huQUJ3QlFFeV9IM3A3Y2hkbG1sTUdLaVBQZzlSVkxmNXNrMFFGcURZWmN1MjlqMWFIaFMtd2hXWms1WmNFN2V4VG0yV0U?oc=5",
@@ -6376,55 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMGptQzRxY1gxZDFhVHFieU9FVUNGQlRsY0dnOFltTTgxNVJaRkNhZV91MWpxQXBMNHJPSFZTenBwRmV1eXNSM0h4SzNPUFU0SGpYRjBMQ2xUU1RKMk5SSU1xRFA0eS1oTWNaQmV6LUFvN2x4NmZmTXUyZWNCZm9rdHFpSGlvaVRj?oc=5",
    "date": "Thu, 24 Dec 2026 11:20:00 GMT",
    "vu_le": "2026-12-24T12:00:43.650046+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "ChatGPT Predicts Bitcoin’s Price Every Christmas Until 2030 — Its Bull Case May Surprise You - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXBRTXdoRjJJSzVJbFN5Q1o5NV82OVBNc2lmS3JjRERnNmFlREs1X3ZMV0ZpUXlUVDdTQjdCM1prSFJKSG9ZTEhyOE5sODNyNHViY01CeU04STh4MlpDRUdBak9PeVhJMmlPc3IyYk00RENjcjhFQU0xTnd2WlVlT0hQQzUtejNIN0Vqb1VNU0Z4ZGkzZ19CbUhoMmlBekIyOGQ0?oc=5",
-   "date": "Thu, 24 Dec 2026 11:32:16 GMT",
-   "vu_le": "2026-12-24T12:00:43.650046+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Jumps 10% as Jefferies Sticks With Its Top Pick Call - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1ZYQWRpZS13Q3EwQVhpeXJONW5Sd1VJbTVuMWxncmVGWFJEc3BiMnVxY3Rmb05JemZCRWI5RERVZUVUNlJENnVxcC1VS2R1cHllNVp5aVMxVHFTZ1RULUw0a0YwRHQyakJKSjBEQjZxajYzcnZTQk1CTmJBNGR5dEFyRG9sVjRJS2hwUk43a3JfVjZsUDduYzliWmxIb21f?oc=5",
-   "date": "Thu, 24 Dec 2026 11:38:11 GMT",
-   "vu_le": "2026-12-24T11:50:41.136225+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Wall Street hier : Anthropic et Nvidia propulsent le Nasdaq, l’Asie suit le mouvement - Coin Academy",
-   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbGE1QTNncGRZM0tTWm9vdnBQODJJU3NoYVpKYW50d1JTRVNnTmJVQVZuTEsxalFnaHpjcDNtdy1ldVBUaXpLN1NYTUdSMUJiQWpEZDRxcTRWYTJ0VlBUYXJMWS04QnpHM1hocXRxUVZXZWhLUUdQUE5VdVhYY0MtY3RFN01pTE5yZEdpUG1lcGZGQ2M3UjRB?oc=5",
-   "date": "Thu, 24 Dec 2026 09:00:00 GMT",
-   "vu_le": "2026-12-24T11:50:41.136225+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "The Export Controls Modernization Act Passes Congress: Tighter AI Chip Controls, Chip Security Requirements and More - Global Sanctions and Export Controls Blog",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZ2tRTzE1M0RjVHpRTkdsdkFJQ1UzV1RhT2tQcWd1MU9sLUIybEJfdVBHODVyVzY5WDFTb3o5alZ0V0xkZy1hN2pZLU9raVJ1UnhfQXkzSjV2LTEyODdzQWRHMmFzQ2l4LXJ1ZERVZGVmMFJQcWRoN2xzT2xNNmJ6cUROSF83aDkzY2JJLUQ0TVo0N3otbXoxTkpIMWJSNUNRNEE1UW0wb3B4YjVadmdLZllFeGp5clFsR3YtVExuQXBpeE9Qc0g5SzJQVXFfQnl5c21peHBLU25zV1dKVmYtNDcxRDVOaFl5WHpj?oc=5",
-   "date": "Thu, 24 Dec 2026 11:40:07 GMT",
-   "vu_le": "2026-12-24T11:50:41.136225+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Sensex Today Tanks 786 Points | Nifty Below 25,300 | 2 Reasons Why Indian Share Markets Are Falling - Equitymaster",
-   "lien": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQZXA1dklBd2UxNl8zV1gtNXpnRTB6NGdSYTl3eFF4NkVuNEhLb2dxT2FVcF9UUmxIZFVSTVlLU2xDVVVzdFhDMDVDWHNocmx3cURQRHNjZmd3dnczcTJnUUYwY2xFckZwajVpODRnV2VabG1mbVJsMXAxN2VGb19uOUItQWpIOGhueHRqbXFJSVZhSk41QndaOUZYQ3E5b3BxSnJSRjFELTJjRDJLRXVQY2J5Zk1xWF9SVk1kT2dkb0YtbENRNVRMWGRvUVhUbnRJRjZfTkY4aXhWQU9qRmRual9KNnR4Tnl4bVl2SjI5RnlxUU85OW02ZEM5a0NEQ3BoTl9QLUZuWmFwYjI4bHBod0tqMHZETHZ3WkJ3VXRTXzJ0LWQ0WXota0hlczhxX2V0OTEtclo0MkozZHRKbHNEa1lyTmxOM19NRkpZUlN6TzVoMU92Vzh3U1BSVzJZWDFyMkZNTEFoTW5xM28?oc=5",
-   "date": "Thu, 24 Dec 2026 11:25:27 GMT",
-   "vu_le": "2026-12-24T11:50:41.136225+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "India Equities Outlook: Domestic Demand, Infrastructure and Valuation Discipline - kalkine.co.uk",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcDJNbUR2SFBoMFJlUkx2alowdDcxQkRtV3VYc3FhZ3l2bWhYQnl0MDZ5QWlVNnNrRlMtUzdZVkU3MXBNSmhNb1kxMVNnOExyY3hxMUVDb01aM2NEYVZpT05oWlNYRmFLVlYzZmlyb1Jha3FPMXZHZ1JlQ3JldmRYRUJQU2VfNTMxRDFzRHVEeF9xMlQ5RDFEZGctdUtoUzRJX1A4ZWlQS1MxZktNRFZfWERWSzFNZHFUSlE?oc=5",
-   "date": "Thu, 24 Dec 2026 07:27:00 GMT",
-   "vu_le": "2026-12-24T11:50:41.136225+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "La BCE devrait probablement suspendre ses hausses de taux lors de sa prochaine réunion, selon Stournaras - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbXlLb1h5QVRUS3I2MmViVjdlUnFabF9xVURGM3lfSmpGODA5cjZPWTNXcWJoSVZPc05OV1IwQ2dyb3IxMk9XVzhYY096YVl1eXhDdVQ5T0U4Skp0dnYwc3RETGxfZ3F6VmdQVkl4NGJLVU5ScU9YYmtTWXVmdnhYbW9FY2tzYVdRbmZ3SE9FOS1WeUZQVm0zRWQwZWZJazh4YmJLRDlKVWpKRThSVWdRS08wWXZfTXlFaFA2ZnN6YU54ZEpGUzJsX21aR1pXU0p1TGJ6V0NKQ3NVeGJfS1VqRDdWazh2OGFleWl4M1pYWWhJZw?oc=5",
-   "date": "Thu, 24 Dec 2026 09:17:20 GMT",
-   "vu_le": "2026-12-24T11:40:42.344908+00:00"
   }
  ],
  "erreurs": []

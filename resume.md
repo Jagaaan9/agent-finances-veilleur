@@ -7,14 +7,14 @@ POSITIONS ET INDICES :
 - NASDAQ Composite Index (NASDAQ:IXIC) : 25187.1508 , jour 0.63 %, mois 6.07 %
 - CAC 40 Index (EURONEXT:PX1) : 8382.2 , jour 0.32 %, mois 3.97 %
 - STOXX 50 (TVC:SX5E) : 6257.2 EUR, jour 0.25 %, mois 2.98 %
-- Japan 225 Index (TVC:NI225) : 60434.03 JPY, jour -0.3 %, mois 3.51 %
+- Japan 225 Index (TVC:NI225) : 60691.91 JPY, jour 0.13 %, mois 3.95 %
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3583.7241 , jour 0.14 %, mois 0.45 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45946.27 EUR, jour -0.16 %, mois -15.66 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 45886.76 EUR, jour -0.29 %, mois -15.77 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] Will a Santa Claus rally boost your 401(k) this year? - USA Today
+- [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - Yahoo Finance
+- [Intelligence artificielle] Trump says he will sign bill cracking down on chip exports - Axios
+- [Pays émergents] China's vehicle output falls 5% in nine months as India's 19% jump narrows the gap with Japan - Yahoo Finance
+- [Crypto] Dogecoin price on Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] XRP price at Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood
+- [Crypto] Dogecoin price on Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood
 - [Anthropic] 'No Model on Our Benchmark Has Been This Accurate,' Says DualEntry Co-Founder Benedict Dohmen of Anthropic's Claude. ANT Just Gained 80% in a Month and Hit a Record High - 24/7 Wall St.
 - [Marchés mondiaux] Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Yahoo Finance
 - [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail
@@ -451,10 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com UK
 - [Crypto] Coinbase, Circle and Block compared amid crypto equity rebound - Yahoo Finance
 - [Marchés mondiaux] Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Nasdaq
-- [Marchés mondiaux] U.S. stocks rose for the second week in a row for the first time since September - Oninvest
-- [Intelligence artificielle] Trump says he will sign law restricting China's access to US AI chips, NBC News reports - Reuters
-- [Intelligence artificielle] Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance
-- [Défense, énergie, matières premières] Red Cat Holdings, Inc. (RCAT) stock price, news, quote and history - Yahoo Finance UK
-- [Défense, énergie, matières premières] Up 135% and 125%, these growth share ETFs could soar again in 2027! - Yahoo Finance UK
-- [Marchés mondiaux] Santa Claus Is Finally Giving Wall Street Something to Cheer About - Yahoo Finance
-- [Intelligence artificielle] Trump to Sign New Export Controls Legislation Soon, NBC Reports - Bloomberg.com
