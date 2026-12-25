@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46136.53 EUR, jour 0.25 %, mois -15.31 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46106.03 EUR, jour 0.19 %, mois -15.37 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com
+- [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
+- [Banques centrales et taux] Que se passera-t-il avec les hypothèques en 2027 : de combien votre mensualité peut varier après la hausse de la BCE - Demócrata
+- [Banques centrales et taux] Matinée du 25 décembre : Le taux de change central et les cours du dollar américain dans les banques continuent de baisser. - Vietnam.vn
+- [Résultats d'entreprises] SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027? - 24/7 Wall St.
 - [Anthropic (FR)] Chez le créateur de Claude, des IA auraient pu déjouer la surveillance - Mediaterranee
 - [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Globe and Mail
 - [Crypto] Dogecoin price on Dec 25, 2026 at 11am EST Crypto Prediction Market - Robinhood
@@ -452,9 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Qnity expands Taiwan footprint to meet AI chip demand ... - eeNews Europe
 - [Défense, énergie, matières premières] [2026 Stock Market Year in Review] September: South Korea | OpenAI Tailwinds Push Stocks Toward 7,000, Then Rate Shock Hits After Chuseok - www.theconnectmoney.com
 - [Anthropic (FR)] Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com
-- [Anthropic (FR)] Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com
-- [Banques centrales et taux] Trump Wants “the Lowest Interest Rates Anywhere in the World.” Each Point Would Cut Berkshire’s Operating Earnings About 6% - TIKR.com
-- [Banques centrales et taux] Les taux de change bancaires du dollar américain baissent depuis 5 séances consécutives, le taux de change central se stabilise. - Vietnam.vn
-- [Banques centrales et taux] Le rebond du dollar canadien marque le pas sur fond de forte inflation américaine et de baisse des cours du pétrole - www.tmgm.com
-- [Banques centrales et taux] L'euro est confronté à sa plus forte dépréciation depuis plus d'une décennie. - Vietnam.vn
-- [Chine et Asie] Here's what's in the China chip curbs bill Trump will sign, World News - AsiaOne.com
+- [Anthropic (FR)] Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,”

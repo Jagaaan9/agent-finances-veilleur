@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T15:10:49.397844+00:00",
+ "mis_a_jour": "2026-12-25T15:20:40.067194+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46136.53,
+   "prix": 46106.03,
    "devise": "EUR",
-   "jour_pct": 0.25,
-   "mois_pct": -15.31,
-   "volume": 87.87665471,
-   "volume_relatif": 0.42,
+   "jour_pct": 0.19,
+   "mois_pct": -15.37,
+   "volume": 89.82582927,
+   "volume_relatif": 0.43,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSThhVnFXU3JqSldCLU54WDJRS0RnLUVQRE1iMVVrWXNrUzgtMmNlVHA5bDJldmNNZmxyamstTlpMUXRWT0tIaGZxOExDVXM0bmpMcFJBdFJwMnRiQzU2REJBUExFdUxaMjhUcWRldGJPOVlxSUVfX0FYQlJ4TGY4dS1tcWNpNEt6dll5alNad3R2dl9CbmNweDdaQzlDQlpnRWk0Nl9pSGFiUnpvNWNEYmJUVWlKNE5iU2JWRmYxY01DUmExb0dDSEEwTTZpTWtrUW5FQUo3RVNSR3RiQ0Nn?oc=5",
+   "date": "Fri, 25 Dec 2026 15:13:55 GMT",
+   "vu_le": "2026-12-25T15:20:40.067194+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KMlhiQU9RYjJ2X0RHeE5JS3VXM252aWhLRFdJZzhPR05HSkhLUXhtV2lPRkFXSjNoRkJfOWNBSkMyTWJNZklZLVZRNkJTdWxZLVE?oc=5",
+   "date": "Fri, 25 Dec 2026 07:54:13 GMT",
+   "vu_le": "2026-12-25T15:20:40.067194+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Que se passera-t-il avec les hypothèques en 2027 : de combien votre mensualité peut varier après la hausse de la BCE - Demócrata",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT1JPSzR5N3dFREVjQUFQMEtqY3ppbXFnaVBrelJGSDhWekkwSHRZQ291OVlySFBpRTFZekNWaVNGX0NsMGl5T3NFNDB2NHdsakU4LVl6R2R1cktqdktXWFUxZXhkbmpteGN4RFhMdHV5ZVd1NTk5TUU1TUNaQ0M5aVFMLU5pWXhXWDJPZ1ZfQWdST3dHal9BdTNET3FkUzNzd28xX01FN1hGOXlQdnRlU1RSOENXUl9FbUZBRVZESkItbElJdnBWazJNNEJ4bDFSNHNuRGlVS0I2T3NGWjlyRWpVai05TXVC0gHuAUFVX3lxTE5QXzJ2eVZtam5lY1RyTDhpTVYtempXbW15RExHZFAxcktuY2RaUUtPV1ZHRmVjYjJ4U3VKOGlzelduM0I2UnhNWWY4S1FMMUZHejRsaE9Zdm8wZDd1VzNBX2dSeUx0NVVDOU9IdDA0dWExcWxSY01Mc2dDSkg5MnVBWkYtUHJrQmlka1NZeHhjbGxmaGRTRkhGeW1pMDRUUE82ZUExQWZaV19SMzd2eDNDYjZsYWZNUHRuM2VHNHZ1T05KX3MwOFNMdlBtRV9IM0lWMXh0bEFLeVdqOWU4cG94TXIxRTQ2c1I5LVJ1YkE?oc=5",
+   "date": "Fri, 25 Dec 2026 15:11:10 GMT",
+   "vu_le": "2026-12-25T15:20:40.067194+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Matinée du 25 décembre : Le taux de change central et les cours du dollar américain dans les banques continuent de baisser. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX1RzVXVIb1djLUpBcXdrX1RzMnRHMU14dXR5UUZTQmhwREFjVllvQmxGWFZhdnYxSnBNVTZBMU9LTFUwZm92eFdLNWJyNUR0cUNNaV9KOVdKb3BrRHNpYXd2bC1BMWd0NDRZcWdMb1BMbnpvYXBNM3NkVE55WDYxVnRFZmFYUVFiLWxkTUVqM1dwOHkycDI3ZklSWV8?oc=5",
+   "date": "Fri, 25 Dec 2026 04:05:25 GMT",
+   "vu_le": "2026-12-25T15:20:40.067194+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNak1MMXd6SmJIaVBjMUFGaktHcVFoQmRaS2JvN0dqblBHakVGR2EwRktEQW5ETTcwY0hFYjR0T19SZWxJcEs5N2lZczZHVWlTbVc4M0VXcWhjQkljdWZrTW41dFBrSzJXdEUzMW5FMUZpWFZZMW8tTkp4UmlkeERDdFBETTRrSFVuMC1HdVBTaFJZX0ZUdUNBNk5sWDhMNDNkUnpQYUc4akl0VFVPNHBxV3BwYWVfajFyUG9EZm9NaWtDWDZrcEo4RW9KSW13ZUk4QXpMdkkzMDg0dC1BTU41aVBYdkRCRjQ2TU15UVZ2STZNTFVsQkxVZQ?oc=5",
+   "date": "Fri, 25 Dec 2026 15:09:00 GMT",
+   "vu_le": "2026-12-25T15:20:40.067194+00:00"
+  },
   {
    "sujet": "Anthropic (FR)",
    "titre": "Chez le créateur de Claude, des IA auraient pu déjouer la surveillance - Mediaterranee",
@@ -6390,41 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOa1NVa3FQWXZxcVBqRGdQTVI5V0g1MFg0M2x6Sm9TamVBYW1MUkdCdjB0NkxFQTc2Ul94RWlIYVczWkYtSlVTZU9VYnlmak91WHZydjV3a1JkdjlnZVJnZlQya2xSeTZLQTlEc2tINW5tUkFVcmgzOFlQbmZqSmNVb3ZOb2hzbTdnM0xTUGwzcFRfQ05BdnU1Z0kyRDFEVlc1elltRDlNMllBV1h4ejd6bTYzNkk?oc=5",
    "date": "Fri, 25 Dec 2026 00:03:07 GMT",
    "vu_le": "2026-12-25T00:10:38.831832+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 24, 2026 at 8pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQVFvYW12SGxjQU5TdDN3WlpJUjdieVFTNnZBOWZ2cktBOGJhZk85WjlHV2F3LVUtMFllMjFpTEFwcExZNkZlYk81UXlXTkRVZW8zZHBmMGxvMjY0OW1lckVVLTdDbkY5N01wUzYxNkZ5S1Zmb09MRFpMbUxSRDNJUFhLRXY4ZmdJZ0pSWEtnMF9HWFI5ZEx6ZVZEVGdUWVowaDhJbS1SQzRZdkNMWHc?oc=5",
-   "date": "Fri, 25 Dec 2026 00:05:02 GMT",
-   "vu_le": "2026-12-25T00:10:38.831832+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Dogecoin price on Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQa3NTV0pEU1VpNVM3aldMWjU0TUM5czY2dzAyMFVMNGZQeEhtMjl4M0Q3NHBoUFZNNXN6NWFoWEgtbUdpRGVaWVg4dFRGWmdnZ2dKOFZ1UUV2cG55ZkxwMjBMTXNaWjlVOFJXTjJpekNSTlQ0R2tGM0FoMWE2aEI0M3hLblBaQ3VyQVNrUjF1ZlNVNVZ2RDRldmFHTTNZbzdLWkUxVkNvWXgtSHRhWTNncjBDa2w?oc=5",
-   "date": "Thu, 24 Dec 2026 22:16:34 GMT",
-   "vu_le": "2026-12-25T00:10:38.831832+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "'No Model on Our Benchmark Has Been This Accurate,' Says DualEntry Co-Founder Benedict Dohmen of Anthropic's Claude. ANT Just Gained 80% in a Month and Hit a Record High - 24/7 Wall St.",
-   "lien": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQVXNJWF9wVUNCVUZsZlVSNmVKRGtOV0VsbGlqVFRUdE9hU3EwRDQyTzZnblVjbzBKbE96S0ZlVF9uZVlWMzRGY0VCWXVHeGxiOW9GZUR1UmJvbUhQczBrLXNBVUg4bVR2b0ZudGlKZlRhS1loZGliempJQl9QTjZubnRSdnNwS05xMmVhaW9wcmxzNUtITDZKZUNyMF9ucTJzVzlzVWVZNVZIQkZkOHdaV2VhcGMtQ2JKN0dwQmtGbmdlMlpOdlZlSGhpdzQyWnQwM0huQUJ3QlFFeV9IM3A3Y2hkbG1sTUdLaVBQZzlSVkxmNXNrMFFGcURZWmN1MjlqMWFIaFMtd2hXWms1WmNFN2V4VG0yV0U?oc=5",
-   "date": "Thu, 24 Dec 2026 17:54:00 GMT",
-   "vu_le": "2026-12-25T00:00:49.148326+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcFZMT3lDUzEteGZZRGdpVzVGay1NZTdZcHQya2dXZlRmbHg1bmg1RFBwcnhKZmtnM1dqRG16T1dKV0dBSDJtMVpCMDNFUW1UcVVJYVhOVHhjUEJKUTV2VXBJN3R6V3Vla0VYck5SV1FLVHZGZ1V3MVBVOTB0aVMzUzdJZDdCd25IY3lIN2pLMWltcHNmRHc?oc=5",
-   "date": "Thu, 24 Dec 2026 17:40:05 GMT",
-   "vu_le": "2026-12-25T00:00:49.148326+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail",
-   "lien": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRzRaUmRqblBhc3Zwb1BtOGNFcUI3RDNuSEFVaUViMjR4cVJkOTJ4eFZFTnNxdjdjVkZtXzFhdl8wV3lkRWxiR0Mzdk90YmlQSUxXWFVyamR3azdwbC1JcVhrSFhJWXBkcWFBZjAtY0Q4MVZ2eFNRRGxUdmNuY2xneHpDSnJfVms0ZTFhOHBZdzJKcE5yTHRYVC15MTBjeExNb1NSeGxaTjYtaFRjLVhCcnNPUU5EMXFSLVp0b3oyY0duVXk4aW5nOFQ2S18ydjNvb2VZdDZaM2NnSTZyaVFrMlU1cGZUVWtBSnhSUF9LNnlzQXJyZFlHM0hMbS1Ncl9Rd1gwUDE5ZWV6UUppNFg2cnBaaXk0MkpyYTEyYXdrRQ?oc=5",
-   "date": "Thu, 24 Dec 2026 22:32:14 GMT",
-   "vu_le": "2026-12-25T00:00:49.148326+00:00"
   }
  ],
  "erreurs": []
