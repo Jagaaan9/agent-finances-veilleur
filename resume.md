@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46677.53 EUR, jour 1.43 %, mois -14.32 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46740.71 EUR, jour 1.57 %, mois -14.2 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,27 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Introductions en bourse] IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom? - Livemint
+- [Introductions en bourse] Carlsberg India Shares Debut 20% Above Their Offering Price - Vinetur
+- [Introductions en bourse] Scripbox IPO Came in Limelight After Wealth Management Platform Files Confidential Draft Papers With SEBI - Kotak Neo
+- [Introductions en bourse] SMEs account for over 60% of India's IPOs in April-November: SEBI chief - bfsi.economictimes.indiatimes.com
+- [Introductions en bourse] Sagar Defence Engineering IPO fully booked on final day of bidding - VCCircle
+- [Introductions en bourse] Carlsberg Share Price Live: Stock regains momentum after early dip, extends listing gains to over 22 - IndiaIPO
+- [Introductions en bourse] Jio platforms lists at Rs 1,358, commands 21% premium over IPO price - DD News
+- [Introductions en bourse] SEC Pushes Anthropic to Add Super Intelligence to IPO Filing - cwibc.co.id
+- [Introductions en bourse] OYO Shares Jumped 20% From Listing Price to Hit ₹16.20 on NSE Debut - Ahmedabad Mirror
+- [Introductions en bourse] SMEs account for over 60% of India's IPOs in April-November: SEBI chief - Big News Network.com
+- [Introductions en bourse] Emerald Resources stock: Manda closes A$26.5 million IPO - AD HOC NEWS
+- [Introductions en bourse] GSE: MTN and Ecobank lift composite index 2% on Christmas Eve - NewsGhana
+- [Introductions en bourse] APPL Containers shares debut at 4% premium on NSE; here's how much investors made per lot - Dailyhunt
+- [Introductions en bourse] Carlsberg India makes stellar IPO debut with 20% premium on the BSE - Udaipur Kiran
+- [Petites valeurs en croissance] Coca Cola HBC (LSE:CCH) Stock May Trade At A Discount Following Its 117% Run - Simply Wall St
+- [Défense, énergie, matières premières] Joby Stock And Its $450 Million Defense Deal - Trefis
+- [Défense, énergie, matières premières] Ro Khanna’s Stock-Trade Defense Isn't Working - Bloomberg.com
+- [Défense, énergie, matières premières] Is Applied Aerospace & Defense (AADX) Stock Fully Priced After Its 54% Fall? - Simply Wall St
+- [Défense, énergie, matières premières] Swan Defence shares jump 5% on securing order worth up to ₹1,500 crore from Norwegian firm Wilson ASA - Upstox
+- [Défense, énergie, matières premières] What Did Howmet Do That RTX Stock Did Not? - Yahoo Finance
+- [Crypto] Who Is the Richest Person in Crypto? The Answer Depends on Who's Counting - Yahoo Finance
 - [Anthropic (FR)] Anthropic : les 3 000 milliards de dollars en ligne de mire ? - Le Revenu
 - [Chine et Asie] Trump Plans to Sign Bill Tightening AI Chip Controls; Chinese Stocks Fall 2.2% for Worst Week in Nearly Two Months - BigGo Finance
 - [Intelligence artificielle] Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera
@@ -437,24 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Anthropic (FR)] Le montant des levées de fonds lors d'introductions en bourse aux États-Unis atteint un niveau record, malgré une baisse de 38 % du nombre d'opérations - 재경일보
 - [Pays émergents] EM stocks, currencies gain as US-China trade truce extended - Moneycontrol.com
 - [Anthropic (FR)] Le best of 2026 de Vadot - Tech et IApocalypse? - L'Echo
-- [Crypto] How Often Has Holding XRP for 3 Years Beaten Holding Bitcoin? - 24/7 Wall St.
-- [Petites valeurs en croissance] Cloudflare (NET) Stock Could Be Pricey On Fresh AI Infrastructure Deal - Simply Wall St
-- [Petites valeurs en croissance] Lam Research (LRCX) Faces New China Export Curbs, Is The Stock A Bargain? - Simply Wall St
-- [Banques centrales et taux] Cours mondiaux de l'or : Le marché reste calme pendant les fêtes de Noël, dans l'attente des signaux de la Fed. - Vietnam.vn
-- [Petites valeurs en croissance] ITV (LSE:ITV) Stock May Be 42% Undervalued On Cash Flow Prospects - Simply Wall St
-- [Crypto] Bitcoin’s Worst Nightmare: Satoshi’s Return and a $52 Billion Paradox - Yahoo Finance
-- [Bourse de Paris et Europe] SAINT-GOBAIN Cours Action SGO, Cotation Bourse Euronext Paris - Boursorama
-- [Intelligence artificielle] Trump to sign bill restricting China’s access to AI chips; Beijing warns of countermeasures - Arab News
-- [Pays émergents] Mondelez International (MDLZ) Names Haris Bajramovic To Lead Southern Africa - Yahoo Finance
-- [Crypto] SOL price on Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood
-- [Intelligence artificielle] Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation - The Japan Times
-- [Intelligence artificielle] SK Hynix will put $10B into an outside AI and chip fund next year - The Next Web
-- [Rachats et fusions] EigenQ Merger Wins Approval As SPAC Holders Redeem 21.2 Million Shares - Quantum Zeitgeist
-- [Rachats et fusions] Year in Review: Devon Energy exiting Eagle Ford in sale to Crescent was a Deal of the Week - The Business Journals
-- [Crypto] XRP price at Dec 24, 2026 at 9pm EST Crypto Prediction Market - Robinhood
-- [Anthropic (FR)] Les bourses en direct | Wall Street portée par l’optimisme commercial, les marchés mondiaux en réussite pour le premier jour du rallye de Noël - L'Echo
-- [Résultats d'entreprises] Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028 - AOL.com
-- [Pays émergents] Emerging-market stocks and currencies rose afte... - Pluang
-- [Bourse de Paris et Europe] ENGIE Cours Action ENGI, Cotation Bourse Euronext Paris - Boursorama
-- [Bourse de Paris et Europe] VINCI Cours Action DG, Cotation Bourse Euronext Paris - Boursorama
-- [Banques centrales et taux] La Banque centrale européenne pourrait ne pas relever ses taux d'intérêt en février 2027. - Vietnam.vn
