@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46170.67 EUR, jour 0.33 %, mois -15.25 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46193.91 EUR, jour 0.38 %, mois -15.21 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -458,3 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] Stock Market Today: Nifty Falls 0.96%, Sensex Drops 786 Points - Multibagg AI
 - [Anthropic] Anthropic stock rises as new Claude launch and index-related demand support shares - Quiver Quantitative
 - [Marchés mondiaux] Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance Singapore
+
+Sources indisponibles ce passage : 4 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)
