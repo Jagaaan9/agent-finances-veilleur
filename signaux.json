@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T23:10:38.255331+00:00",
+ "mis_a_jour": "2026-12-25T23:20:46.311239+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46752.19,
+   "prix": 46725.04,
    "devise": "EUR",
-   "jour_pct": 1.59,
-   "mois_pct": -14.18,
-   "volume": 146.86146449,
+   "jour_pct": 1.53,
+   "mois_pct": -14.23,
+   "volume": 147.06689331,
    "volume_relatif": 0.7,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Trump says AI leaders signed a 'constitution' to police themselves - ABC News - Breaking News, Latest News and Videos",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOanlhb3luTWNPUUpYbzhHV2tQdUF1dEVhN3d5VDJZdGwzRU1fT1Nsb2ZrNjRNeHNiem1HNTZaSzdQcU80MTVwSE44a0pvR1J3eTZIRG0yRjhnSWdVVjJuek1qTDVIOVAwTDZRRXlPR25xUU83NWkyd2swVWFsbE5ELVYyNzFCU1RETWY2S21pVlNBYVEw0gGaAUFVX3lxTE5qYlFleHFIUHFxbnkxTDVvZmx5RmI5SHRCY1Bnc0wxejY5emRkd2RsWDA4WUNndklFbG1qVzBBRkdreUtGZ0VLc3hlNWVHc3d1NHdiUzRKZkhNczhTZTBBSXdzZlZGM2ZTbndUaFlob0R4Q2pQT0t0aXlUTnhfYnJPQkRNWlVGOG80U240NHR1U3hnSVpCN0Y4QVE?oc=5",
+   "date": "Fri, 25 Dec 2026 12:05:40 GMT",
+   "vu_le": "2026-12-25T23:20:46.311239+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Stocks Rally as Tech Shares Rebound and Inflation Rises - cwibc.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3bjVRUzlwTVlIb1ZKSEFqdC0zZC1QQjdwWDR0bXJoTUh5RG5qY05KcUxFUGxrcC15UDR6bTRBRTE4VUlMYkZxUWhFd1NJLTNxY1VLS3NFNmoxbG9KR3l0WXpPMy01dw?oc=5",
+   "date": "Fri, 25 Dec 2026 22:22:00 GMT",
+   "vu_le": "2026-12-25T23:20:46.311239+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUThIMkVHRzcwUXVDY0c5QzhFbzRoRDR6endMZnBiSXY0c19rSWQ2bEkyM1l6MWp0UnFQdXhTb042VVFWMU9aWE1YM0xpUGV2VThsWDVrbDhJQU81WVNVSEd2bkRxeF82MnpzNWR2QTJVMFZTS3NBbDFUcHItdEJ0aF82NV9kYWp5VlZ6WThZcV93TG1seXZpSHBERE42RC1yRWl3YWZTYlJ5N00zUV93WERpUW43MWM?oc=5",
+   "date": "Fri, 25 Dec 2026 09:50:44 GMT",
+   "vu_le": "2026-12-25T23:20:46.311239+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
@@ -6403,27 +6424,6 @@
    "titre": "Le ministère de l'Intérieur coupe les mails de ses téléphones de service - Mediaterranee",
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMGZoUkd6bnhvRFV1Q3lUTHVRQ3lyYVhnQ3hEYlJqb2tST0xWQTFDaDdjQmhGeGdIY2NqcGx3cTQyMmFLVzBlaW1LUm5rSW83NGNqeW1GRHczUG1JMzhaYzFaS0hQanRFem5vdldjZGlod3M4UmRUSzlEdW9uQWlzVXBzSjFKa3phOVAzQ1JCQzE0SmNsWXpBemtBaHB4LVRFaEJkakFaaTloSmJJQlFWNTZhX0E?oc=5",
    "date": "Fri, 25 Dec 2026 11:19:48 GMT",
-   "vu_le": "2026-12-25T11:30:47.783186+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "La Bourse de Paris clôt en hausse lors d’une séance écourtée - www.prudencia.media",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRmtEN3FjLS1sTHNISXZDcjZ0Z05nZVpXUlV5RElLTEd6YjRIUlgxckhzbFlFT19TaVdncXZ2X2FJSGRxbWwwQmxBMG5tdE9VNF9MVVhTOGoycTlwOW5WUXQ3bEJaWGJqaXhRTG5zU3dqWDNqREZoUmlmbzZqZVJqeVNHblU3V0FJeFFUSkcyaVZKT3pSbXhVc3EySVBSVkxCaHV5UU5Zbi1sZw?oc=5",
-   "date": "Fri, 25 Dec 2026 10:25:53 GMT",
-   "vu_le": "2026-12-25T11:30:47.783186+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "FullBeauty reaffirms 20 million dollar tender offer commitment in proposed DXL merger - FashionUnited",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVUhJRmtyWVhKRXhOUlo0RHNGbW1LbXZJT21KdExRbHVmV014QXV1eUVVTkxPbHJtVm5KeG5vZ0NHem51RzlweEtmcVowS3NJS1dpU0hvZG04SWN4eEk4OTJCTEhSR1RoSkpIY0lncENGLVBOSDE5T2hTblFrektMeC1RTU1aSmNfLUZzbUthbjlBX1V4WFNEQ2hBeXpZVFVIV29WeVFSSjFXSnkxaFY2c0JSMTJrNDhsd29zU3RLSlB2UmdKZGlEQXdCNkE4cXBESXQ0UTVB?oc=5",
-   "date": "Fri, 25 Dec 2026 05:31:59 GMT",
-   "vu_le": "2026-12-25T11:30:47.783186+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Apollo Micro Systems to acquire 41.33% stake in Premier Explosives for ₹1,550 crore - scanx.trade",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWS1xVmYyTnF3emlySmZpcll3bl8wNVduZzM2dHBfazhpd21HRVVZcVViTFJXMlpuX2dnZW1yZ2ltam5YT016Vy0wWFFtbGFnNUpXSmFFVE1ZYTBLLW1jOFFEYi1rbTNNa1FjWFFud3FJbFJleDVSeGJ6OUt3U245UW1aanBEc0ZBU2phaW1BeFBBbVdkaE4yM1g1TnlNdUg1Q3Uwa1UyQ09vdVpBTkVVVWZORDdRa2docUdiMUk2bGMtZzVMRW9IQzFxaFJKdw?oc=5",
-   "date": "Thu, 24 Dec 2026 22:52:16 GMT",
    "vu_le": "2026-12-25T11:30:47.783186+00:00"
   }
  ],
