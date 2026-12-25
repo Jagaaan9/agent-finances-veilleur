@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T23:30:56.200893+00:00",
+ "mis_a_jour": "2026-12-25T23:40:39.855319+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46602.01,
+   "prix": 46640.91,
    "devise": "EUR",
-   "jour_pct": 1.27,
-   "mois_pct": -14.46,
-   "volume": 147.35751017,
+   "jour_pct": 1.35,
+   "mois_pct": -14.44,
+   "volume": 147.3765558,
    "volume_relatif": 0.7,
    "capitalisation": null,
    "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "China Petroleum & Chemical Corporation (0386.HK) stock price, news, quote and history - Yahoo Finance Australia",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYYWN5djZzUFpwS3lBWVNIMGlRbHhiVkxOa3pUalJSN1B4RjhaZVZteTV6dEdZMFoySEhKeFY2WW9NQUo2V0JJZ2JsNVlpU05wMmdlQ2xn?oc=5",
+   "date": "Fri, 25 Dec 2026 09:28:09 GMT",
+   "vu_le": "2026-12-25T23:40:39.855319+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWDV0RHBfMHpIU0ZOSE9BNG15MmtoRWE5UWduNEl4VFBuZ2g2VDBUTlF0MWFISTVLQ0lLbTJCblMtUmlscnlCR0EwZ3RNaU9wYXEtUlg3d2ZVX25YWEdCWllsTGFMSU92c0EyVzVLTV9iYmxXRkxwZzFDWDUyellRY3dtZkhxNC1rYTZ2NEpvMHpxU1A5R1I5UVNPdTBuQ3R5OXd4NWx5Z0VGQ1BFLWtjamJQM0pZUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 14:54:34 GMT",
+   "vu_le": "2026-12-25T23:40:39.855319+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Yangzhou's Largest A-Share IPO Is Approaching - 36Kr",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VUVE2WDRUVVZybDlnSnRxS0FER2lMdXpkdHgwdzAxRHdtbFc5aVM2cGVycU9oc2ZnNTZ6enJybURNLVZQdDVIZnJUdGFicmFYN0dZ?oc=5",
+   "date": "Fri, 25 Dec 2026 08:13:44 GMT",
+   "vu_le": "2026-12-25T23:40:39.855319+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Meituan (3690.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RdHpLOHVVMkFMSGtZOHRrOHB1NHRkSEF5Znk3cTFlblhfTmFPalM5YXhsSzhlc09OaVdQMExmd0toQl90OGxpRzdpOEE1WHdIeURKN1l3?oc=5",
+   "date": "Fri, 25 Dec 2026 10:21:36 GMT",
+   "vu_le": "2026-12-25T23:40:39.855319+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByOXE0LXlYa3RCb1dKZVV6TUk1OTBfblZwTG9lNDA2TnNmODNnSlVEOGo1Rjgxd0tQUUVaSHA0QlJPanhMTmpndUMtVWpaNFdkUFNicF9n?oc=5",
+   "date": "Fri, 25 Dec 2026 06:45:05 GMT",
+   "vu_le": "2026-12-25T23:40:39.855319+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Space Exploration Technologies Corp. (SPCX) stock price, news, quote and history - Yahoo Finance UK",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FdjlSV3JDNDQyZmFXMkxBdjZ5WW8yY25sa09pb3lpeXAzVGxwcHdMSWpjZzJQRkpMUjY0NmdKWVBjYjBfZU01enNaRmI3ZG5PNlE?oc=5",
+   "date": "Fri, 25 Dec 2026 13:06:00 GMT",
+   "vu_le": "2026-12-25T23:40:39.855319+00:00"
+  },
   {
    "sujet": "Rachats et fusions",
    "titre": "Japan's Kajima to Take Fudo Tetra Private in ¥62.6 Billion Tender Offer; Bid Price Roughly Double Previous Close - BigGo Finance",
@@ -6383,54 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTktaN0JBMUl2MkhRcGFIcUtVZVY4WkVSNmRxMl94M0RkblFxQjc0T0wxdnJhaE0tb211SVpLQjZZSmJoU3R5WUx3ZTZHYjRZWmhGZ1lnb3BDeDZ1TEZfNGR5OFM3c210Qk9ZRXhYNDg1RzRZVGI5V3JPVFpZZDZmVzVZNDFrOWk3LV9nUHlB?oc=5",
    "date": "Fri, 25 Dec 2026 11:22:00 GMT",
    "vu_le": "2026-12-25T11:50:40.434652+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Smashes Record as Wall Street Support Grows - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU3hrVjhCMFBldlY5RnJUWnBGM0F3eEFtaXF3dFVkRXZoaW0tQ0MyRlhua3ExWDA2QVZNRHItR09rbmZIQmF3NFRqSnFuUy1XSHQ2MW12U3g2akt0VXlfMTJfcnVpVUtuRWlDMHl1ZnhEOGpuZ2ZfMkROUGJpTmxWaENlakFvLVdlUDJ2WUNYM0hGZG5fUTZ1dTBGZE80UElkWUE?oc=5",
-   "date": "Thu, 24 Dec 2026 17:37:10 GMT",
-   "vu_le": "2026-12-25T11:40:40.478481+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "AI is changing what kind of computer is worth building - CTech",
-   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVaUZBNjBSemJzZlJuR2NDWDVDWHVmMlAtS2V1SEEzdmtJYXg4MlEzdmluNUhfRUJEQkdaWmdWNGVUbjhYVFpkTUlxNjE2U3EtLWRjbC1xMGVzRlU5V0NPTG93Zi1Rd3c?oc=5",
-   "date": "Fri, 25 Dec 2026 11:34:00 GMT",
-   "vu_le": "2026-12-25T11:40:40.478481+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Year-End Review of Japanese and South Korean Stocks: Indexes Up More Than 20%, AI High-Flyers Retreat Nearly 50% - BigGo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zTkkwSDdHVXg5WlVfNWlUUWp5aGVHYVJWSlhUdWtXRGZ1T01QODFsSHJsOTVLaUM3ME1lMS1ONndlcEVIcTBXNGhPNzg3NVh1SmV3OGFFNTlueE5RS01BUUxNRjIwUEh3bEhkeUJhLXdZNEtnUHc?oc=5",
-   "date": "Fri, 25 Dec 2026 06:05:00 GMT",
-   "vu_le": "2026-12-25T11:40:40.478481+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Dell Shares Surge Sharply During the Year, Multiple Factors Affect Subsequent Market Expectations - NAI500",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZU9yRDZCWnE5ZUMzRHNjcVY4QTllRUVCTWU0SUVEeVZZRmpaekRVdVFiUGpuX3UydXRQN1ZUZlBmS2FCemsxWUFLVHpqOEUzOWVURTdSeVVEN0pLN1BtbGgyTXRJUl9laWlsZm16d0xDa0xtcm5sSWRJS2ppNXA4TE4ycjVQSjlSSzl1U1dHcHJiNk52ZmdCSk5iamZPdkxRLXFhR3FpY0QzUnVmZER3ck1Qc1ZWSUxDWGUtdUtRYnJ5ZFpYV3RNYg?oc=5",
-   "date": "Fri, 25 Dec 2026 03:50:37 GMT",
-   "vu_le": "2026-12-25T11:40:40.478481+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic vaut 2 100 milliards de dollars en Bourse, un record en clôture - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUFc2NmxZc1FnaTB4cm4xUWoyQVJYMklRY2sySjEwLXhpeEpNV04xLVZyWHBzdW9RNGlQMWxTcjcxS21MalBnWDB6RjlxMU1Ob0NPZ2pBV2duMGFrei1wbnJBb1dtdUNkNjgxWVZkUDNlcTd1UWlDRjRLUlE1U2VKZWU4c1hWMzZxYXVpakNlcDJrVXYtQkpBck9va1FiUHQzNmpVVnFzWnM3WnpfTHJiaV95MzFWdw?oc=5",
-   "date": "Fri, 25 Dec 2026 11:19:51 GMT",
-   "vu_le": "2026-12-25T11:30:47.783186+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le CNRS débranche une vingtaine d'applications jusqu'au 4 janvier - Mediaterranee",
-   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVHpPd255Ymd4MVFUNGhvckttR0c2Z0ZGc3MyVjBpa3BVUVpQMkxqdHhFWldaMmdyaFFZN2lSMkdfVW4wSGVjZ2dPRHZoQ1VVM2ZZVmVxYUR4RDR1ZjZRa0RQbTBuNHBlb0JaZFgwd3Jfa2Z1NWp1TjBINTdNRURtdk02TmNRaFN0bWdsRnpHd3BISkRDSjg4MWMxX0l2ZWxGMXJKb3Njc1RtQQ?oc=5",
-   "date": "Fri, 25 Dec 2026 11:19:49 GMT",
-   "vu_le": "2026-12-25T11:30:47.783186+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
-  "actu Chine et Asie: HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests",
-  "actu Pays émergents: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46602.01 EUR, jour 1.27 %, mois -14.46 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46640.91 EUR, jour 1.35 %, mois -14.44 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] China Petroleum & Chemical Corporation (0386.HK) stock price, news, quote and history - Yahoo Finance Australia
+- [Chine et Asie] S&P 500 outlook: US-China chip tensions cloud the Santa Claus rally - Forex.com
+- [Chine et Asie] Yangzhou's Largest A-Share IPO Is Approaching - 36Kr
+- [Chine et Asie] Meituan (3690.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Chine et Asie] CNOOC Limited (0883.HK) Stock Price, News, Quote & History - Yahoo! Finance Canada
+- [Défense, énergie, matières premières] Space Exploration Technologies Corp. (SPCX) stock price, news, quote and history - Yahoo Finance UK
 - [Rachats et fusions] Japan's Kajima to Take Fudo Tetra Private in ¥62.6 Billion Tender Offer; Bid Price Roughly Double Previous Close - BigGo Finance
 - [Anthropic] Trump says AI leaders signed a 'constitution' to police themselves - ABC News - Breaking News, Latest News and Videos
 - [Marchés mondiaux] US Stocks Rally as Tech Shares Rebound and Inflation Rises - cwibc.co.id
@@ -452,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Introductions en bourse] Ujin Pharma Shares Soar 9% on Stock Market Debut - Rediff Money
 - [Introductions en bourse] How the 5 biggest IPOs of 2026 fared: NSE up 44%, SBI Funds down 13% since debut - The Financial Express
 - [Introductions en bourse] Transline Technologies IPO: Samsung entities among 12 anchor investors as firm raises Rs 129 crore - The Economic Times
-- [Introductions en bourse] Carlsberg India Shares End 18.54% Above IPO Price at Close - Multibagg AI
-- [Introductions en bourse] IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom? - IndiaIPO
-- [Introductions en bourse] Carlsberg India Shares Soar Over 18% on Strong Market Debut - Rediff Money
-- [Introductions en bourse] Quest Global IPO: OFS makes up 55% of Rs 10,766 cr issue—What investors should watch - The Financial Express
-- [Introductions en bourse] Carlsberg India holds 18.5% gain after volatile debut - Multibagg AI
-- [Introductions en bourse] Business News Live, Share Market News - Read Latest Finance News, IPO, Mutual Funds News - The Economic Times
-
-Sources indisponibles ce passage : 4 (exemple : actu Anthropic (FR): HTTP Error 429: Too Many Requests)
