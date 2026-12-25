@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T13:20:38.957720+00:00",
+ "mis_a_jour": "2026-12-25T13:30:42.268260+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46358.18,
+   "prix": 46354.48,
    "devise": "EUR",
-   "jour_pct": 0.74,
+   "jour_pct": 0.73,
    "mois_pct": -14.91,
-   "volume": 83.73559693,
+   "volume": 84.4311316,
    "volume_relatif": 0.4,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3628,6 +3628,48 @@
  "actualites": [
   {
    "sujet": "Anthropic (FR)",
+   "titre": "La famille Arnault veut racheter les actions Christian Dior à 426 euros - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV2pqRjZiTDZlMWM0QmNQSVEzWGk0ekZVZnpzX3dfMzcyMmVrdUZwdFRSMkJadDY0dTcxckpKWm5vSWIwcVQ4NWtTNXBsMVE2SVVsdmhXS2hpZms1akV5ZzNMMks0bU1hYkdNdmlGNXFNZW1rdWpMSmlGRVpfRTRNQW1BUlVZVUt6cHdBNDJ2dGhrdHlPVUkwdWpmbzJhRUtCR09iTDhCWDVqN3VsWkRfRG5B?oc=5",
+   "date": "Fri, 25 Dec 2026 13:22:33 GMT",
+   "vu_le": "2026-12-25T13:30:42.268260+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "La Tunisie propose l'huile d'olive à 9,800 dinars le litre, sous condition - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzlVS2FORjNNMi0xVDlWcFpTek5MeHJjZmhJOENZdGhsUFlvN1FSaUhGWTBsbE43SHNoVzJEemxVbXIwYVNJcmpJN2pVeWhmVDIzUE1fSklVUEdJZGRLM2JOM2JhbE5OdklXNFYwWUFZQUFRZnduMHRNUGgwQ3BRUWlxOUtNTzdZTlVMWWNLUUxwZUp5ODlrQkNnajVKaC01WHlHYVItTjZ2QnBHUjVteg?oc=5",
+   "date": "Fri, 25 Dec 2026 08:29:00 GMT",
+   "vu_le": "2026-12-25T13:30:42.268260+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Cédric Doumbé met Jake Paul K.-O. à Dubaï à la sixième reprise - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdGtXR2M3cHNDSFFLeG14eUhLQlFrQWRodmFXZ0lFRTM4X2VpS1NUV2lZc01aWjVyUkhtMkZUX2E0TGNKRzBpLVJPOEtQdy1KaUQxckxPTklHR1BjOGY5NUZtZGtMLVVNYm1NWXFWelFXX0Q1SzFyTHpHMFcxa0hXeVNUdm14Qld4NDV2b2hzaUQ5dHNWNEZYVU52OWVwU2tj?oc=5",
+   "date": "Fri, 25 Dec 2026 10:00:42 GMT",
+   "vu_le": "2026-12-25T13:30:42.268260+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "« The Lowdown » revient sur Disney+ avec Tommy Lee Jones ce samedi - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVmZMQmFBSGo1Y0pWYTZOcndzMWRmN05oZGNhSl8tdWpwSnBtQ1BCQmRVWlRjbkFrRkJtMHlURTM4RFdXTlk4emJsYlhPQTFtaE9iT18tZWttUExaVjZGNkNibzA2MEkyUEo5bWNsc25qdHN6TjVVTHFrWmdlR0ZJU3ZSczN1emFMNC1DMTh3NXdVZ1p0STRmV1d3M0gwZjNsNVE?oc=5",
+   "date": "Fri, 25 Dec 2026 08:55:03 GMT",
+   "vu_le": "2026-12-25T13:30:42.268260+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Macroscope | Why the future of Asian economies and markets in 2027 is K-shaped - South China Morning Post",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNi1DYjBHaUt2RW9QcXBzRmhPWVBObnNHQmxTNU9Qd3loWmF1WEQxNUQ1b2ZyenNHVkhHZU91Yzg2VC1RMVBjWldVcU5VU3VpMWY5cU9KQlNDd3FuWjdNZi1BVXdaMjVsR09nbElzTENqeVdSZzY5Nkx3ZVFnc1JleVNWQmR3Z0NfUzhxR0JldXpXVGZFN1duSWtHVmhYdm1ocDNGeFBidzR1TnQ4NXpJ?oc=5",
+   "date": "Fri, 25 Dec 2026 08:30:08 GMT",
+   "vu_le": "2026-12-25T13:30:42.268260+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Stocks rise on US-China trade truce in thin pre-Christmas trade - AFP.com",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGVwdkxGekVSaUQwSmZudVg1a01YblNib3poblVxN0VmQndPeTZ2R3BncUc1QURKMXFRTGpMOGZ1WGZMVl9aVHoyWXJPVG9WNEY0X1haWW0zdHR6VmhrdmwwWmNBSlJ3U3RNRUt0YnFjYzVGYk92VUpNY1VhOGgzM2tUYkZCN1E?oc=5",
+   "date": "Thu, 24 Dec 2026 14:17:37 GMT",
+   "vu_le": "2026-12-25T13:30:42.268260+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
    "titre": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com",
    "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNblhXbkprUUxOSzA1bWtvYU9qb1JGcjRNR3dmbGdadWVuejAxTlNka3J1ZnUzS3Nid1N5NXNRRnRCdGZlb3dBZC1ZOGtPMWpVd0VDdU1TbW5WcmctQVh1U0M5SUVTSEVXWU9saldCLUJpazQ2aXdxeEgtQU9iZTV1cXpJX0RlWkJGa1V4QkRpb0Vqam1VNDgwcTlJRFZTWjgyRjNodTlTTS0tdGRjU09LUFpGN2U0RFNyMEtnZDRFZ0R3dnNOMThjNUtB?oc=5",
    "date": "Fri, 25 Dec 2026 12:00:00 GMT",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUVNlY2xzVExlVHBFOEhCa3dHZTFiS3dPSHYyMEU2QTRCUTg1LUk0VmptNlZ2YmJhZEY2UDFJSDhTbkZSWW51c0ZRZXk5MmtIVzEyOHdCZlBxR1QyeldPSTRlanpyNmw4Wl82dGNZeU03eHF3Vk43WmdrZWxvZFNJeU9SR3FBclBYRVk1V0luZG1pdlZhbU1ITEdGS1ZXODFpQWVDbWpFdmt2c3hyMjhOSkpKQ1FzWWhUM2toekRpWWpnZGw0WkpIWnlzdmYtZ0VmUUFqRm5kSDRjZUM2Qi1lZTJnUndGdEtveEtGcE40VVhSUQ?oc=5",
    "date": "Thu, 24 Dec 2026 21:41:29 GMT",
    "vu_le": "2026-12-24T22:00:57.500751+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Emerging markets look strong heading into 2027 - Trustnet",
-   "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQ3hFZmFTZXZzeF9zRExYdkVGLXpTSE1mWFM1MFJhSVRUb3VRUkhGeTlfMnN0QndKb0pVUk1sbmJEWDZhNmU3RktwNzRxUjFoenRIeTBoektGZURYdXBDb2N6eEtmY1pWdlpBWld2VkJBU1R3eXI1RUMwb3VZUk50RjJzVmNJLTU4dkFvQkFR?oc=5",
-   "date": "Thu, 24 Dec 2026 07:01:15 GMT",
-   "vu_le": "2026-12-24T22:00:57.500751+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "US markets rise on hopes of Santa Claus rally, optimism over US-China trade truce extension - https://www.indiagazette.com/",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVVVjRlBpSTJXdW1PTkdEd2g4RERHdVNwOU5ZZElhUjZLRndjQkhlUkVxdHdjOVdYWlMtRlJVa2Nic1M3NDNwWnFVR2JfOUFxbzU3emhSVjZJMVlWNWVydU1faDgwUnFqNTRqWDF0bldOTFZwYWxMQzhHc0hQdlM2X0VTMHRwUnJ4bmd4UjloUEhLbmdkSjhuQUVSZkNCRlotQ1VIUWNzaFpSYUNENkp2NnpfWEFEUS15Y25ZYi0wOGxsc29ldjRJWkM2SThnOWs?oc=5",
-   "date": "Thu, 24 Dec 2026 13:49:00 GMT",
-   "vu_le": "2026-12-24T22:00:57.500751+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "S&P 500 - Les actions à suivre jeudi : Altria, MP Materials, USA Rare Earth, Anthropic - Zonebourse Suisse",
-   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWEg0ZnFoclhBNDg2VnB6dHV2YnFiRkNiVFUxS3Q5clJZODJuSnpBQ0tJNlMyTHJ4eHBKVnd6X1BhMXpwRy1ETVRoRXd1YzhjMTJtcGdBejJwZS03TUJvSGdCZVRFYWRXYnE0VnlMNFJKUEFJTl96eVl6UGNjcHNrRExwai1QdGowOUZVOUZwdTR0QW9aSHJRZ3ZYeThJSUtUc0NRb3c5LU1nRUd3U1VmLVZDdTRPVzdpQ3A1OHlMWHNNajlBYkFaN1dEZmFkNTJYVkJ6M29B?oc=5",
-   "date": "Thu, 24 Dec 2026 14:37:18 GMT",
-   "vu_le": "2026-12-24T21:50:38.617686+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he'll sign chips export bill after announcing extension of trade truce with China - PBS",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5",
-   "date": "Thu, 24 Dec 2026 19:51:30 GMT",
-   "vu_le": "2026-12-24T21:50:38.617686+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Is Paychex's Profit Beat a Read on Main Street's Health? 3 Takeaways From Its Report. - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0pwd3RuZlVNVVU3OHo0V3p1eUFPOTdBV0UyV3FWVW5ZbXRLdE9nZ2xjNXkzMzAySllXRzVSZFQ3NUY1RUlLUDNpN3hhMThNdGl5dmQ5OUhqcHZKVDVUTlJFN3hPNk1hU0tHN2Y3QnhDQTJvdXR0MkpfT0lyb2hCVVFOT05JbVQ1MUs4R3lZVmp4cVpLMDZHeWNrQjU2UXR4dWc?oc=5",
-   "date": "Thu, 24 Dec 2026 17:05:00 GMT",
-   "vu_le": "2026-12-24T21:50:38.617686+00:00"
-  },
-  {
-   "sujet": "Résultats d'entreprises",
-   "titre": "Billionaire Chase Coleman Bought 602,700 Shares of a Luxury Car Company Already Taking Orders Into 2028 - AOL.co.uk",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSnFZV0UxMFBCTGotNTkyNkhpLW5OU1BpX3ZQZWtvM2ZKTk8tSHlmODR5bXBPRjluaXJQUEY2RHktUG5OaEJyYm4zVTdlSHd0alV0TmxPWFVRaFVtaWd5X1hVNmtTZmFVZEV0dHhYSDRsMV9wbmI5NUoxMmd1NHhvV3piaTBqdDRseGc?oc=5",
-   "date": "Thu, 24 Dec 2026 20:36:29 GMT",
-   "vu_le": "2026-12-24T21:50:38.617686+00:00"
   }
  ],
  "erreurs": []

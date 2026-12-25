@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46358.18 EUR, jour 0.74 %, mois -14.91 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46354.48 EUR, jour 0.73 %, mois -14.91 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] La famille Arnault veut racheter les actions Christian Dior à 426 euros - Mediaterranee
+- [Anthropic (FR)] La Tunisie propose l'huile d'olive à 9,800 dinars le litre, sous condition - Mediaterranee
+- [Anthropic (FR)] Cédric Doumbé met Jake Paul K.-O. à Dubaï à la sixième reprise - Mediaterranee
+- [Anthropic (FR)] « The Lowdown » revient sur Disney+ avec Tommy Lee Jones ce samedi - Mediaterranee
+- [Chine et Asie] Macroscope | Why the future of Asian economies and markets in 2027 is K-shaped - South China Morning Post
+- [Chine et Asie] Stocks rise on US-China trade truce in thin pre-Christmas trade - AFP.com
 - [Anthropic (FR)] Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com
 - [Anthropic (FR)] Un jeune de 19 ans sera jugé pour la fuite des données de journalistes - Mediaterranee
 - [Anthropic (FR)] Un vol direct Mulhouse-Sétif sera étudié, selon le ministre algérien - Mediaterranee
@@ -452,9 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Petites valeurs en croissance] Royal Gold (RGLD) Stock May Be Near Fair Value After Royalty Deal - Simply Wall St
 - [Introductions en bourse] IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom? - Livemint
 - [Introductions en bourse] Carlsberg India Shares Debut 20% Above Their Offering Price - Vinetur
-- [Introductions en bourse] Scripbox IPO Came in Limelight After Wealth Management Platform Files Confidential Draft Papers With SEBI - Kotak Neo
-- [Introductions en bourse] SMEs account for over 60% of India's IPOs in April-November: SEBI chief - bfsi.economictimes.indiatimes.com
-- [Introductions en bourse] Sagar Defence Engineering IPO fully booked on final day of bidding - VCCircle
-- [Introductions en bourse] Carlsberg Share Price Live: Stock regains momentum after early dip, extends listing gains to over 22 - IndiaIPO
-- [Introductions en bourse] Jio platforms lists at Rs 1,358, commands 21% premium over IPO price - DD News
-- [Introductions en bourse] SEC Pushes Anthropic to Add Super Intelligence to IPO Filing - cwibc.co.id
