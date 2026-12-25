@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46587.87 EUR, jour 1.24 %, mois -14.48 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46573.45 EUR, jour 1.2 %, mois -14.51 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,10 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic (FR)] Netflix diffuse en direct deux matchs de football américain ce soir - Mediaterranee
+- [Rachats et fusions] Basis agrees to pay ¥1.248bn for disaster-prevention firm - Tokyo Brief
+- [Petites valeurs en croissance] XP (XP) Following Strong Q2 And Buybacks Looks Undervalued But Is The Rebound Priced In - Simply Wall St
+- [Défense, énergie, matières premières] Aegis Critical Energy Defence Corp. (QESS.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada
 - [Anthropic (FR)] À Bethléem, Noël retrouve des visiteurs et le patriarche pense à Gaza - Mediaterranee
 - [Intelligence artificielle] SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal. - The Motley Fool
 - [Introductions en bourse] Masayoshi Son’s $500 billion data center bet tested by unit IPO pause - The Japan Times
@@ -454,7 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Safran Signs $570 Million Aquisition For Engine-Parts Maker - Yahoo Finance
 - [Défense, énergie, matières premières] Ondas Secures $60M European Defense Contract: Can It Accelerate Growth? - Nasdaq
 - [Anthropic] ANT: Anthropic Stock Hits All-Time High. Is That the Gift That Keeps on Giving? - TradingView
-- [Banques centrales et taux] Le yen japonais recule vers 162,00, les données américaines confortant les anticipations de resserrement monétaire de la Fed - www.tmgm.com
-- [Chine et Asie] Asian shares advance on US-China trade truce extension and a rally by US stocks - Bay to Bay News
-- [Chine et Asie] Bitcoin taps $50K for first time in two weeks as Santa rally holds - TradingView
-- [Intelligence artificielle] Trump plans to sign sweeping AI chip export bill as China threatens c

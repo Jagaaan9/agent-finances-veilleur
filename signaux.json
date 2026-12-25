@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T14:10:45.394130+00:00",
+ "mis_a_jour": "2026-12-25T14:20:39.767038+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46587.87,
+   "prix": 46573.45,
    "devise": "EUR",
-   "jour_pct": 1.24,
-   "mois_pct": -14.48,
-   "volume": 86.56049707,
+   "jour_pct": 1.2,
+   "mois_pct": -14.51,
+   "volume": 86.60659841,
    "volume_relatif": 0.41,
    "capitalisation": null,
    "per": null,
@@ -3628,6 +3628,34 @@
  "actualites": [
   {
    "sujet": "Anthropic (FR)",
+   "titre": "Netflix diffuse en direct deux matchs de football américain ce soir - Mediaterranee",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdWtSR3hsSkR2NmlwUHJQWjFMUFg4SVluNkx4NjhPTUZqLUI4d3lVY2dxeHVxdXQ1TjJsVU5tOE9CUDJVZlExMF9zcG9CYzZfMkgwRHNVYlh5RDgtTjR6ckVCSzREVU9jYVZHOUZEdTZXdTlwX3IzX2loY1BUZndhZFgtT1Z5MWRLOXdGTUg4WEhZcVpLVXpuOUZNY3VnWTBCRTRqZHBfaU55R3VaaUg0?oc=5",
+   "date": "Fri, 25 Dec 2026 08:55:00 GMT",
+   "vu_le": "2026-12-25T14:20:39.767038+00:00"
+  },
+  {
+   "sujet": "Rachats et fusions",
+   "titre": "Basis agrees to pay ¥1.248bn for disaster-prevention firm - Tokyo Brief",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVDUwZ3Z4UjJNWXdNMGV6bU1fLWN5MVRnMmw4cDZndTA4ZVc3X21BMGtLVE1iaW1CVXZGWkw1R0hDbzJHZ1NTZFpFZjN0NmZlMmVhd2xIbXpPekFNaTM0SEZ4aXpfNjFnY1JCWGtQcmRqd1VnSVFSSGZ5U3c2b2JWR2hJcnZCQmNVeXRGNThwNA?oc=5",
+   "date": "Fri, 25 Dec 2026 10:56:00 GMT",
+   "vu_le": "2026-12-25T14:20:39.767038+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "XP (XP) Following Strong Q2 And Buybacks Looks Undervalued But Is The Rebound Priced In - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb3lDSTA5RDNBX0JtQ1Azcm5ZczNRazMwOC03TTIyZEpVRjhISkNqbXpLRFU2MlpFS0NMcjNWd3lZYmtwWWVYSmJpN1JhZDhyeWF2NGs3cS1yWlVKWTRxMmtIclVXLWF2UDVoSHRINGtpLVI0bjc4aW9YcVQ5bjB1QjdYM24zdE9lTnlHbnNCdHpkRWlxd1lLUUppdVlTWC01ckxkZS1tNGJvaEJfcFBqZHJOZjhUU2h1b282S1ZLTGs5MmxIcVhVOEw5MkN3d9IB0wFBVV95cUxNNlNySkVlWEl5OHJxa1ljQk5nUTU4QmxuVmNNYjJIZmZuaWtWVGxOU0dqYWJyZjk4ejRxNllCNUxIeHdSUGtWY25DRWcyMS1CME1yUXJVZTRZb2RMRnlCRE0tNXpHd1V0RmFOeUt1UVRoa2RNcHdBV0VySXgwN2YwV3JUTU02Y2Q4WFpJb0d3Q0hYMERpSmF1VlRaX2ZPYmxOdm50T3BUSzBDdmM2VTc4U3RHNW9Pb0lQUHFIRmswN01KQnYtdUphb1JpdmpxTFpIT3pN?oc=5",
+   "date": "Fri, 25 Dec 2026 14:09:03 GMT",
+   "vu_le": "2026-12-25T14:20:39.767038+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Aegis Critical Energy Defence Corp. (QESS.CN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1fNy01OXZhT2FteHhLWWlCaG44YU9NWXlYcl8zZ3hNXzNJampIYnNBWkhZWDR0OTRuMUdTcnkzQzdxcFl2Z1NFcS1odGdKSGo0Q1pmRzl3?oc=5",
+   "date": "Fri, 25 Dec 2026 04:56:20 GMT",
+   "vu_le": "2026-12-25T14:20:39.767038+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
    "titre": "À Bethléem, Noël retrouve des visiteurs et le patriarche pense à Gaza - Mediaterranee",
    "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWFZ0c192Q1FhTFVEa0d3V1pObXpLMGdFMmVLeU1NZjB5Vk9WalFHMTFIZmhfZ2gxQ2tfOERIdUVXT055ak9lODZiZWJjdW1OcjE5Yi1LQk8ycUlXY2M0WS1oU0ZKM2hEZVVSMEtWTGNnRFBwb1RkQ3lZYUVvUWlwWHNSdE9WQkNTOE92VWM0M1Q3WHlickxCVDNaeVA1RVB6bG96dG9lcXhwaXM?oc=5",
    "date": "Fri, 25 Dec 2026 08:29:56 GMT",
@@ -6397,37 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBacFExT3dmMVFCQWdBQjY1NHc2MzZjMEVydDBXVEh1NC1KZEdpc0pHS3pyU1EtMG1iVFFUM3RZV0FJWU15d2RaLTR4TVVTOG1oZ3N0WWlESy1SQUtmSDNCelNhdmNFLUVCMkZQM1BKNlRqclJxdGFMN3ZnRmFSQjQ?oc=5",
    "date": "Thu, 24 Dec 2026 00:31:00 GMT",
    "vu_le": "2026-12-24T22:20:40.619314+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "SOL price on Dec 24, 2026 at 6pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQXzBLR1oxcHNOZFEzVXZwZTRDZmp6emJLY1ctWE91NVVxaVpmVjlhV19PQ2d3NlVMSFdhbVo4eEl5UGJ6RHppbUk5MTdWZE1Nck1IVkItMUFNNHdHU0pDQVBqWVNYb2prOUtNTG9mdzhpN1g1bE5PaUtseExMckJrY1NnSWJHYzNqRWc2Tzc1THE3R3dsLXdadHhpQ01FQlA5VlNyR1gwY1pNdnRDRkE?oc=5",
-   "date": "Thu, 24 Dec 2026 22:16:35 GMT",
-   "vu_le": "2026-12-24T22:20:40.619314+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Closes at Record $157.05 as Valuation Tops $2 Trillion - PrimeXBT",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdmJ5dmRsR2ZTMmc4akV5eDlESnBldmphVzVINWtFOG5GMGtlSnlZdU9SR2FON2RNNzRmUjMwb05tSUpiLTB4WGhLM2Z4TUxpdFplYmplSXY1WU1ySTdxLW5qM2tINERSaVY4N1JlVTZUaUxFcGczd1ZvWi0zeFVLMVRfb0hGXzYzMVl3Uk94Q081Smo3ZHRkVzJzbw?oc=5",
-   "date": "Thu, 24 Dec 2026 22:02:05 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "CAC 40 : une sixième séance dans le vert avant Noël - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNRnNBWm16OTdjRXMwVzFLRlJnWFdNQ19EeVJxbFRKMnB0ZHBNeGVycDlYeDdlcWstWlc3OHFNYjd6bF83NnpXQTZSTloyQVUxTDdZRVh4dEloenVLQWd1amdIckRCd2pVdkM4dkFKbEVVendpaGROTW42UmNCOElTRWVMTG1ZSV90VjJrTXJfQ2JXbTM2OElvOFBzZzk1c3kzNjRuWV84TFI2M25UYnlYRnRYR2tkd2lhZ1FZZldSdXVWSlVwOVp3ZDNhOUFOUmZYUTkxX2J2cFFxT3Z6S2tNOTFTWG5INHpfYms1bmlMS2ctZm9sbmwzcDJvTlpDajFJYktQSm55b2NNeHQzTUNz?oc=5",
-   "date": "Thu, 24 Dec 2026 13:13:00 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
-  },
-  {
-   "sujet": "Bourse de Paris et Europe",
-   "titre": "Paris : le marché est désert, la voie est libre pour le secteur auto - Bourse Direct",
-   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPUkRCQTJ6VjFjUk1Ud0Z1QVVoNTdCSm5sNlFpQUROZUVyczAxQWVyRmRiOUNKTkpnd2M2dUhYQm9LdVhnTjcxSUVmck5TV1ZMT0Fyck01MTRpalRONkxFejNVYm9vOHZJUnV0d2l1ekZid3ZkT1J6SjR0QmpCUlZGRms0WUpxbXREcHlKNmdtS3FSZDRSRmlFeno1R2RMbmR0cmhWNHVNNEZSd2N0NTZkbklaZmpQbVNTYmdYS0kxc0k1MExsSWRnVmxHWTRBTFE5YU55cm1NUDNTejQ5aGF0SFNrT3BSTjRYUW80ODA0b1I5ZWh0aUF5M29yX2hxRkR4OFd0M3hnREtPZ2E0S2tpWHZEY2Zob09hOVJrM1lYblRhWE9W?oc=5",
-   "date": "Thu, 24 Dec 2026 09:48:00 GMT",
-   "vu_le": "2026-12-24T22:10:38.505311+00:00"
   }
  ],
- "erreurs": [
-  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
