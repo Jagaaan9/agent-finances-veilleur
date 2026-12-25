@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T19:50:40.857309+00:00",
+ "mis_a_jour": "2026-12-25T20:00:48.424264+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46266.63,
+   "prix": 46251.09,
    "devise": "EUR",
-   "jour_pct": 0.54,
-   "mois_pct": -15.07,
-   "volume": 99.19389481,
+   "jour_pct": 0.5,
+   "mois_pct": -15.1,
+   "volume": 99.35321623,
    "volume_relatif": 0.47,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,69 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVV9rSEUyR2ZYdWxWbklNbFE4MklyaGwxN09vWHBJUnd4R29FdHlKTlZaWVBqYzRzMGtOaWd6Umk1bmYxOUQyTGRkc0pncTByWW5zZmNUYVJLSlVab2U2MlJNTG9pcGx2dzV5YUpJSmNZVVhVWUdmcUpEVWpUWEszeXJpaHdCMFFXM3lYcXRwTVNiUGFfb3c?oc=5",
+   "date": "Fri, 25 Dec 2026 15:14:32 GMT",
+   "vu_le": "2026-12-25T20:00:48.424264+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzZWeHRXeVlHdmhxZ3FqTnFacUYySHpmLTJpUG1iVnM5QkhkVGt2RFFLMldmc0FoVm5hLUtKV1dWcE9fZHB1cU5RbXhzQ25GSldTR2FleXp1ZTNNQTkxUktKVUhwUjJJUThsbW1fd3pWYzl4U2EtTFJBRnlKejYwQnc1cUJVbWJ5?oc=5",
+   "date": "Fri, 25 Dec 2026 19:54:20 GMT",
+   "vu_le": "2026-12-25T20:00:48.424264+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUlVqbHZsWkQ1dS1vSkR2V1N5bWtFb2tQMmpBOXRQamt2aUx6a085S3NQMXdZb0NvSllON1Z2YUJaVGFYTnplR0RtZWxTLUFvNVJ1RldseXpyaXczMkJiR0g1UEttMHI2al9UZ1BiZG1Rc0hOVnhTaFB4alNzeFlwamw0UE5FZ3pBb0h6RzFEN3BNY0JKWmlBZ21HOTNlUGtmakN2NXVub25WamJKclVQM3lYWHdVOF9LeTF2YUdxNFBSNFVibU1oTW9mQVg0UWY0eHpVNVVlRm1pX2ZjanQ5SVJkSXRYTWZaV3lKSA?oc=5",
+   "date": "Fri, 25 Dec 2026 19:54:20 GMT",
+   "vu_le": "2026-12-25T20:00:48.424264+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQXFlekd6Qm9abEZ4N21rQ1JfNFhiV09jYzZCYTQ1WVROcXNaZG5QaFRuUGc4cFpKR3Y2ejVzWGZOTXVFT1kyTmpXcHkyOWthQi1oVkVPUjBXWWI1WnE3WW5WaVZzRTMxd0xIZjZmelFQd1Z6SHcxMDNZWFZtQ2lsY2sxN2ItYUpLclBfZmxCakQyM1NrakFtdUwyTUtEd1Y2M1BsNnI4X05CUFE1NWM4Y1JKMDh2dFA0YUNZVGF2WV9nSFJacWN2UzNac0trZFdhMTJyR2NKT2xJMUV2QWc?oc=5",
+   "date": "Fri, 25 Dec 2026 19:52:30 GMT",
+   "vu_le": "2026-12-25T20:00:48.424264+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More? - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGN2bkxtWGdjbW1Eb1FtZmdJR3N3X2FqRmtvX0JDWWg5WExCQVczS3hiYV94NU9tYmZ6ZFJaOWhzbXZKdVJvcWhfaTNBeFJMSE9kRzFlb0E4cGpJLV9BRHF2OWtfcGxDd3g0SjNKVnVtR2ZPcWFsTkRHeXgyLUliS29GRGk3RFNDcTVmcktMR0h0Zw?oc=5",
+   "date": "Fri, 25 Dec 2026 19:54:20 GMT",
+   "vu_le": "2026-12-25T20:00:48.424264+00:00"
+  },
+  {
+   "sujet": "Anthropic (FR)",
+   "titre": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR3VrellsNTEwQXkyY0w3Y292UVNrY21rZXdCNmNubXRER1hqVjlWcHBPNDJ2eENCMm1GTkFBQ09ZeUxGRXVDYnRoXzRlY0JTMzNKei1neXVyLW5TVXFSWWNqNFZSb2JPckkwNjJMQjZHb3dpNWVJTDdDWWdDdWdSRldoNjloRWFqR053ME5wMV9ZaVZuZG1iSU5LeVFBRGI2LVhDMnF1WWtic3I4clA2YXlVSDdZZ1JsWnRPSzMyWmpnTmVTaXc?oc=5",
+   "date": "Fri, 25 Dec 2026 19:52:30 GMT",
+   "vu_le": "2026-12-25T20:00:48.424264+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYk5Pc25qSGpCb1NnVHprbE9MX2Jjb0RwV1dfRWUxRnczMFdYdnhxcXNPaDFpVUM1ZHlkQlBpZndlVmFPV0xBOXBvaHUtVG9OOE1WT2R6b3E2eEVXeGRxUnFaSU5sNG1qUDYxSkpDYUh3OXU3ZTh0d2pNbWw2NHRYRVI5djFMQzRiV2lEektFaFJrbU9aLWVhbVBZSlhpSmtmRlBMTXZjbDlLcU10UV9YczQ2Zmt4SzhXbWhjTGxkTkdDekhRY3NlVF95YVJrUkpxZjZxcFRPVVVUNlk1SDRqdnpiWXpPLTFRTlJJ?oc=5",
+   "date": "Fri, 25 Dec 2026 04:42:04 GMT",
+   "vu_le": "2026-12-25T20:00:48.424264+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Ferrari N.V. (RACE) Stock Price and Data - Business Insider",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rOTIyb3BQeHBCMnJNdWxMbEZvLU5SaE1CdU9WTHBFanJmYXhMMTB4dDlaWVI5cFNfZzZGMXBaWHRWYkpDRnJZcDdhSUhTRUFfR1ptbDhtY19HQTNZdUptSUVkRWhpR0Y2?oc=5",
+   "date": "Thu, 24 Dec 2026 21:45:05 GMT",
+   "vu_le": "2026-12-25T20:00:48.424264+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com Australia",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3FyTll4dE9tOU5QZ1FpTG5wS1VQa3BWRlBhU182MnZwaHBjcFFqN3RCYVZMaXEtdG90czctYXBxQ2E0VHcyazZFMmIwdGw5UExRcXJhZm96R2MwdlRqREdKSEk0S3d6WW9jN09BR0VLZUF4MGUwVDNGWjJKRXU4X3FRMlRXdG9uQmlBcTVQQ2VaMUVRN19NTzRuZWYwRGR1VE8wMjNJZ0ZuaTk2cXhSSmdFSHU?oc=5",
+   "date": "Thu, 24 Dec 2026 20:22:36 GMT",
+   "vu_le": "2026-12-25T20:00:48.424264+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA",
@@ -6362,70 +6425,10 @@
    "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSjQxcXgxSGxmdVY2WlVnOWVneEUyejBWSXplOHRyQWJWbG1rQmdDMzFReWdPT0t5ajFuSHgwcmQ5NWE0dnhmd01UZkJnUFRtdkoxYTRERHl2d1N6anZRcVRoMFFMX3ZVUmM0NXJOS09qN29yNk02czFHQ0hHQjE1SnpxbUdjR0RNb3VBM0FBUElxbG0tYUpfc3pkX0xfTzZMMXhlZkJ2Qzl0WWRieEkzSDBVM2c?oc=5",
    "date": "Fri, 25 Dec 2026 00:36:08 GMT",
    "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Wall Street ticks higher on China trade truce extension ahead of holiday weekend - Daily Jefferson County Union",
-   "lien": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNLXhkMW9hbHZaa3NFUE5LaXlPeU5iLXRiTHBfTUMwa3IzZTlqNUFsS3dvcEo1c2FHZzdQcURlUWtHMnVtN0MxT0llVHZTOHpDZWlieXliekV3WnJOVFpaVk90ZWtXVjREaGNEbUUtUG11dnktSEFfUlVLODV1MGphb3JkSXU3NXRuY2JEa2tSZGE4NXZkSWprNmxwdi1kajJtdnU1dGJWSXJ5cWdxSHZOa2xHcDBQcXo4LWV5Mk4tRERqa0JGaFBhN0hRUGFvYTk4dmZzYkJBWmJCMG4yd0V1MUV4LWZjNnEtSk9CRHRyTFJQRzJ1T01RUWRuUERpcUpHMXQ0dnNB?oc=5",
-   "date": "Thu, 24 Dec 2026 12:48:16 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Smart-Core Holdings Ltd. Market Cap – HKEX:2166 - TradingView",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1teUlqa0x1ZmQ0ejBxcXZEdENiU1FjcU5jX3JNeVF6QWxpMWlCb0RwanNUMUd2VXJ5RlNQeTV0UEE5OHRPaVl0akFMbW04MERUUEs2TzkxOEZYWmV5cFFLTXJLVFVwd3FfMkhyWkRraUJta3JVd0xv?oc=5",
-   "date": "Thu, 24 Dec 2026 14:55:49 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Chine et Asie",
-   "titre": "Is this the end for Nvidia in China? - AFR",
-   "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQmREbUNzYWVrY0x1aXdCTnZYdTBSVGNtQWJCalhVQ0tIY3RZcFlHdjkxdGNZSjd0NXNwR2cycWRIQXZTNW1TREo1ZW10cGw3R0dURHV6MWM1UDlfMWZCNXVJb3lWMmwtcDdkcF9VQ1VzYWxKMmpsYVlMMzdtbWxBZlduZTB5R3J0Wnc?oc=5",
-   "date": "Fri, 25 Dec 2026 00:17:00 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "3 Winning AI Stocks to Double Up On for 2027 - The Motley Fool",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa21ueFJpd1cxanR2V1MzR04wekI4XzJLeXJSVVlpc05kaDVPdGxDXy02NGtRaEhqNFFvSldTeG9MV0hVOVJPOURvR0djWjZPZGRhSXV0RVJ1YUExNmRWOGx4eWRMVTFPMWNxNG1BSi1jOTFTdVZGUVpmWmpKdml3dHhnTVNPTkJGY2M3R0RWaTVQdi1Jc0Zla2xNUUlmNWdqR0p5TDZ1M3JTVWlBdVE5LXd3?oc=5",
-   "date": "Fri, 25 Dec 2026 09:23:01 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Celsius (CELH) Stock May Be 46% Undervalued On Cash Flow - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb1hHcEc2OVZKLTNMUHNtMTZWSVkyUU9CZlNxZkdoajVpWnl1bWhiUVBKT0pJMkJubUVBQTRJNUhZT3BZaG1ETUlIQi0xTkpnVXpoWGxrY0dieUQ3TW9Td3lDVDc0VTBYVlRDWkhLbk0xN3dud2Vram96OHlXaERvOWhSOUwybUIzZUFmRWJ6ZXR2RmhHeUtsSTZZUUI0Q19OMWxwS0FxR1J0R3lVS2kxQVRkeU5EbjN2dFkzNVQ0c2I4LV9XallILThTbFBmSmtuQzBuZFdfaDjSAd4BQVVfeXFMTTQxd3l5NVFmckNCOEE0X2cycmUzNDJGVmczMktzNDd2M1NnWmtuel9TUUNzMk1jMW0zUmxHR2d6MG5RS2t5MFUxZWtGS0xmVGFMbUVCT0QzbUhmNUIyc1hXVjhaaFhNVlFlYk5KWVBjNloySS0tWUJhV0k4Wmlyd3lwVzJvVnVwaFloZWE0R0VoT0NyZW5lc2phVmZid3hBcDZ0THpxSF83M2tWRU53T0NBbXBaemF5bExCME11ZlV3WG1jNjE5MEtZeWRmOXU3UEROUzlsNW9HMXBCRzJ3?oc=5",
-   "date": "Fri, 25 Dec 2026 09:12:13 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "USD Coin Margin Could Be A Game Changer For ICE Stock - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM1ZCNmIzRjJsR0RHOFl5VlhDTVk3Qnh5QzYtUUZzd2xaRGsyaWUzazdBbGZud2RvbEhRWV95TGNkUXV5VVg2QW9IdVhkUHNXbUpxU044LXdVUmNTSW5ZSThoQm5UajJUclZocVkwcmNtZWFlRGlJWnFfVlIybTJoTEpKQktEeUpZVU1NUU1vTUx2SWx1VHJNSXB6RUV0a0xURnFvd1gyX2tvZ1VSNThyZ3lsQVZFci1Zbzdud1JzaGF6c1c3Wm9XUW5DS053TVJJUDRrSnNSRTRSOTl3bHhHdTln0gHnAUFVX3lxTE5Nd19YSVJ1U0oxWnhmZmF3LVdTMzFKaG1jdzc5MnJOOGJXakdDQkozTi1UdENZSGcyTXJQQXhDTnNvZGJEY1NzUWdfUE44aXBUbGd5T29vS0RsM3oxSEFBUEFjWkNPOHlKRjBIZndtOWFBQUhGWHk0U2hHTWtUS3RuSWN2UXZ1cVRIMVVNNG8zaU5EdDdsdUhRMVQtNWY2QVJOWmpaY2M4VFlUYVV3ckhLeGxZZi1TamxZMDc4X0JHTlBVSTdJOFhOeF9mMHBWWG5leEJHcl9wb0ljaXNic215ZDB2VW1ubw?oc=5",
-   "date": "Fri, 25 Dec 2026 09:12:28 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Onto Innovation (ONTO) Could Be 47% Undervalued On TSMC Dragonfly Qualification - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZWR6cEw5dnVHN3JVNXJNaW15TUhDVzZOR016VDBJay1CeVFfVmRCQ0pHTVZ0TG1ra0Y1UHdKS0lRWElONlJGUFZCZ2dOUUNub1ZhSzBGa0FONWtHV09YMHd4UkhzUEc4LWxxeEtUR2ViRUZET0ZyWDl4OEk2SlZYY0V5TVhEQ2Q4VW9xTnZFMnBmMUVRbEQwaHBrVHY3ZlJudVl4QUtrcGNSWlpVUHkzalhmNHVqU05uOXBSNEw0NU5ITlAyWVdfS2phRE1rOWlBbmgzWNIB2gFBVV95cUxOcnZuSWVZUmwzTlVOTDNQZnFUOHZ4YTV4YTRzdUpfQ0RvQ1hJWVBYNVNlVk55dG5rd3JrU0g4MTgzd2lZRVkybXFnTVduc0Z1dW01aWh6aWZZVEo3NmVfNm9BWGlTbnU0WVBnUkJqeXYwLVJ2RTRWdkI2S3ZvU2lkWEY2Vi1DZjRzdHUzSllROWVrOFdQZWs2RmxYNkJWTURMdFc3dDl4SFR4TkRneDA3UWl5cEFjdUFrcmZmOTR2d1poWU5Rc3FJZlVyYlVEXzRTZjZBd3BCQlJRUQ?oc=5",
-   "date": "Fri, 25 Dec 2026 09:12:26 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Royal Gold (RGLD) Stock May Be Near Fair Value After Royalty Deal - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdFN5V3g2V1I1SkxuT0hfc1BKeTNBSG5DbzlPTmRtSXVkZzNyRGc4MVVUMkpBMDlFU1pfaXd2ZHgzR0RsNmI5RVQ2RzdKZm83VVVuX00yb3ZvekFDdnhDSV9uVW8tTFVVR2ZkU194dTE3R29aVjYxZjRHcUtPVEdKbF9CNUNSMUhVb0dpLUU3SVRfdTVBV2tQTTZpN2xXdDJsYmFRbFlFWGluRjN2WmFRYVNxLS1BZGxkYUhaSlVCMUdwV0h2VDRnTkVB0gHPAUFVX3lxTE5nX3JvSlR6ZGc2eHZIbXlDQzJ4YjUtR0ZiWW4zUkJON1poVlhBYl9DM3FkRXRlOEFNQlZNQjBoYU56NVRaNkQ4T25Vd2l4cjdFYXktQTNsV0dLMHZkb2lCMnJNV2cyTXJhdmFzc3VBNjkxYzNMdldDZXpJZ1dmelVuUTY5RHE0WDIxQjNWdk1UQkJJRGxiaE5aa1lGMXpSbGktVjFJNFQ2ck5fYnFMYnc4MXpSclBiQWVwQXVGSmJ4VlFIa2JlOS0tSHV5Qk9qcw?oc=5",
-   "date": "Fri, 25 Dec 2026 09:12:55 GMT",
-   "vu_le": "2026-12-25T09:30:39.086522+00:00"
-  },
-  {
-   "sujet": "Introductions en bourse",
-   "titre": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom? - Livemint",
-   "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQWC1FNWVfX2xrVXJUeTljRndFNjhhbjRNT1ltS2FFT05RekxGeGVmZVdYYUVtUjhEa0s1RlhNTjBmVGpCUnZvLVhWWGpFWDF0ZjhhekpLQzU5cEdqX21YamtGenRUYW9ZSFNucVpDZFd5dWpHSUZJNkE2S2dHbmdJZjdORVBqa2MyOGRmeHR4UkhieGhrVF9FeC1lemJsSjNJdGktNkJvRFYtazNjTWo5WE56VHZ1emRscGpQU2xFaDhFVzIzWVg5ejVFN1dlVHJkdFRNamZpbkpSU3RXa25iMExXQkkxelpoUDZzVWFaLUlHcFRIN2k1dtIB_gFBVV95cUxQNTJhMms0bWp1Y2t3bEdDNHIyMkhOTUhpejlNb0JPQXZETDVGVzFGbHBscjJjcmp5OTlxRFEzVVNtTXI4Ync5czMyeTZ6eU1YTUNmalRlY09EMG5UcVZsOHpYWmluUmlFSG5Jc2Fzdnl5azBWYVFwcWMxSGFYRXphOWVCaGFyaHFBZmRFSGZnVjJVMHlnam9LUUJ6eS0zWVN0ZDZwQ3JpNGczSGo3U21TM1luOE5hR2VhX29YLTdnSFV6dFB6TFM2eHMwa1VJMVoxMG4xUl9SVVJOUXhtRFZuUnVkWjNUUHZEOGdQWnRjVU9fU0g5MnNETEFrQlFYZw?oc=5",
-   "date": "Thu, 24 Dec 2026 17:52:05 GMT",
-   "vu_le": "2026-12-25T09:20:38.384261+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Pays émergents: HTTP Error 429: Too Many Requests",
+  "actu Crypto: HTTP Error 429: Too Many Requests"
+ ]
 }

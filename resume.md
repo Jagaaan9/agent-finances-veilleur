@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46266.63 EUR, jour 0.54 %, mois -15.07 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46251.09 EUR, jour 0.5 %, mois -15.1 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,15 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com
+- [Anthropic (FR)] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com
+- [Anthropic (FR)] Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More? - TIKR.com
+- [Anthropic (FR)] Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com
+- [Anthropic (FR)] Broadcom Just Gained 32% in a Month: Take Profits, or Buy More? - TIKR.com
+- [Anthropic (FR)] Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO - TIKR.com
+- [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
+- [Chine et Asie] Ferrari N.V. (RACE) Stock Price and Data - Business Insider
+- [Défense, énergie, matières premières] Midcap defense stocks: valuations and outlook for 2027 By Investing.com - Investing.com Australia
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
 - [Intelligence artificielle] The 3 Best Stocks to Buy Before the New Year - The Globe and Mail
 - [Rachats et fusions] New report digs into the off-screen drama of Ellison’s $111 billion Warner deal - Digg
@@ -449,12 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Cours de l'or le 25 décembre : Les cours mondiaux de l'or ont légèrement augmenté, se maintenant à un niveau proche de leur plus bas en quatre semaines ; les cours nationaux de l'or ont légèrement progressé. - Vietnam.vn
 - [Intelligence artificielle] U.S. Chip Crackdown Could Buy Time in the A.I. Race With China - The New York Times
 - [Intelligence artificielle] China vows to counter US chip curbs - Taipei Times
-- [Rachats et fusions] Clairvest Agrees to Acquire Two Casinos for $940M as MGM Springfield Deal Looms - Hoodline
-- [Pays émergents] Hartford Emerging Markets Equity Fund Q3 2026 Commentary (HERAX) - Seeking Alpha
-- [Défense, énergie, matières premières] Falcon 9 to Launch US Space Force Mission After Christmas as SpaceX Poised to Extend Gains and Challenge Previous $175 High - TradingKey
-- [Défense, énergie, matières premières] Delek US Holdings (NYSE:DK) Lands A Rare Defense Production Act Grant For Fuel - Kalkine Media
-- [Défense, énergie, matières premières] The Biggest AI Opportunity Since 2023 May Be in Healthcare: 3 Stocks to Watch Now - MarketBeat
-- [Défense, énergie, matières premières] Large-Cap Segment Sees Mixed Trends Amid Defensive and Cyclical Divergence - MarketsMojo
-- [Défense, énergie, matières premières] Large-Cap Segment Sees Mixed Performance Amid Defensive and Cyclical Shifts - MarketsMojo
-- [Crypto] SOL price on Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 25, 2026 at 12pm EST Crypto Prediction Market - Robinhood
+
+Sources indisponibles ce passage : 2 (exemple : actu Pays émergents: HTTP Error 429: Too Many Requests)
