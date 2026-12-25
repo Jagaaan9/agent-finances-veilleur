@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T10:40:54.107850+00:00",
+ "mis_a_jour": "2026-12-25T10:50:39.152482+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47268.72,
+   "prix": 47172.67,
    "devise": "EUR",
-   "jour_pct": 2.71,
-   "mois_pct": -13.23,
-   "volume": 68.5932042,
+   "jour_pct": 2.51,
+   "mois_pct": -13.41,
+   "volume": 68.92885703,
    "volume_relatif": 0.33,
    "capitalisation": null,
    "per": null,
@@ -3627,6 +3627,20 @@
  },
  "actualites": [
   {
+   "sujet": "Banques centrales et taux",
+   "titre": "Le marché américain du crédit privé aborde 2027 avec des signaux contradictoires - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnZpUi12dlQ0a2lkWDNLYlRQdnppSW1aMGs2SHlqX1RDMlMyS01id1FERmd1bzk0N1pXSFhjdm80OWJVSlVfWXBIYmktUG1TcDlSSmRNTGh6RzB2djVwVWtvaTlLSVJxc3hNSmlyYzJQNGtmR3JkNXE4OGc2NHl6OEdNaU1Ecm1jZ1lnUlVmYXVLTG9rUlhKWjBoNE03akJrVlRNdzlMb2hYRmF0emNVZUN1ZVlReldGRVFhOTNUMzhiOG5lUDFUVkM4bWlUZw?oc=5",
+   "date": "Fri, 25 Dec 2026 09:38:00 GMT",
+   "vu_le": "2026-12-25T10:50:39.152482+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Zone euro : la confiance des consommateurs progresse pour le deuxième mois consécutif - Le Revenu",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUUgtblJNSF9BckRONmFfTmZvQURGdS1ydHg4WlNzZ2h6MWRORDlad0VBQ3VPTUlLS2ZVQkttaE9GVE1oNklrOWRNZlU0T3R6akl5blVKelV0VmFlcnBoNDNpbnhtZUVUcVY5b2lFcVAzWnNwbFljRzVTRTA3TGFac1ZEcTdvTmhTQkxKR1JVMzVyd0lIZGNETlNYU2xjQkZHeFhkYVc1Z3F0OV80TWpxWFU0djZYdDF2cjhDTThZYThaOUc0WHdYQW40VVJ2Tl9yalQ5d1JxdHZnOGNXME9HZA?oc=5",
+   "date": "Thu, 24 Dec 2026 15:00:00 GMT",
+   "vu_le": "2026-12-25T10:50:39.152482+00:00"
+  },
+  {
    "sujet": "Bourse de Paris et Europe",
    "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
    "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
@@ -6411,24 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdTdRQlVfb2w4dWhXa2cxVjlLekdSWlhGMS16MVQ5Ujk3ZldTTTlHN3hJUVZSejljLUdkMm1nZ3ViTlY0Mm9yblZTZ1FPUXZxRkpCemhmVW51VVpBbEhVVlc2T3QwTkRvbWxHNXQwSENFOVZaWk9zbmd3bk9xZ2tBVDA3TG5wdVE0eXU4dlA4QlRRM3l3czFySQ?oc=5",
    "date": "Thu, 24 Dec 2026 16:07:56 GMT",
    "vu_le": "2026-12-24T18:10:39.413135+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Alpha Modus Holdings, Inc. Proposes Acquisition of 51% Controlling... - Quantisnow",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUk92TmhXWTY4NFpsaVFCV01XU2w4NnBGYzZmNmFEMF9TdTJYVE5MV0pyMzJSRTVpX0RzMmlwdF80cGdiMmh0cWxHMlIwdGw3d1lVOVZfZHdadEdDUG1NTkhQblprMW01bUNiMzZDT2xtWDJyNEdxX3c2cHJ6QnJuZTdCaGhTaFhFM1NDVTd6c2dxUk5QSzhqLWl4SWk5T29EVEJKSWNuei02QmhxZWM5YWVR?oc=5",
-   "date": "Thu, 24 Dec 2026 13:04:01 GMT",
-   "vu_le": "2026-12-24T18:10:39.413135+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "AllianceBernstein: Undervalued On The Earnings It Already Has - Buy (NYSE:AB) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONDY2TGtYM0VaMTdyaU1kaC1nMGU5dDlzN2NHUk5hTTl1S1hjb0RYOThmZERtenNHaVhBSzVUbFl3X0tYbGZ3QnUzY1ItSTktQ3kwTjdNUHBFWWtLZ2dXTWNCd0wxQmI1ZVlOMmZtMDdleld4N2pMV1ZEbUtpaVNwTk1LSW84T2JDSHVTSWNqX3R4VFdlcFBNZGpsVXd3OFNnR2V1UENMWTI?oc=5",
-   "date": "Thu, 24 Dec 2026 03:21:03 GMT",
-   "vu_le": "2026-12-24T18:10:39.413135+00:00"
   }
  ],
  "erreurs": [
-  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
-  "actu Petites valeurs en croissance: HTTP Error 429: Too Many Requests"
+  "actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests"
  ]
 }

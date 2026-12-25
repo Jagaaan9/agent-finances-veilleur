@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47268.72 EUR, jour 2.71 %, mois -13.23 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47172.67 EUR, jour 2.51 %, mois -13.41 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,8 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] Le marché américain du crédit privé aborde 2027 avec des signaux contradictoires - Le Revenu
+- [Banques centrales et taux] Zone euro : la confiance des consommateurs progresse pour le deuxième mois consécutif - Le Revenu
 - [Bourse de Paris et Europe] Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse
 - [Banques centrales et taux] Trump affirme que les taux les plus bas au monde réduiraient rapidement la dette américaine - Cryptopolitan
 - [Banques centrales et taux] Ce qui attend Kevin Warsh et la Réserve fédérale en 2027 - Invezz
@@ -456,7 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Chine et Asie] Cheer for HK, mainland markets after truce extension - 香港電台
 - [Chine et Asie] Asian stocks rise as US-China trade truce extends to July 2027 - Azat TV
 - [Petites valeurs en croissance] Learn Why The Bull Case For ONEOK Stock Could Change Following Credit Rating Upgrades - Simply Wall St
-- [Anthropic] Anthropic Stock Smashes Record as Wall Street Support Grows - GuruFocus
-- [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Herald Journal
 
-Sources indisponibles ce passage : 2 (exemple : actu Anthropic (FR): HTTP Error 429: Too Many Requests)
+Sources indisponibles ce passage : 1 (exemple : actu Défense, énergie, matières premières: HTTP Error 429: Too Many Requests)
