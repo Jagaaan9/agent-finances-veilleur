@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T12:00:40.053115+00:00",
+ "mis_a_jour": "2026-12-25T12:10:39.178012+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47056.32,
+   "prix": 47084.97,
    "devise": "EUR",
-   "jour_pct": 2.25,
-   "mois_pct": -13.62,
-   "volume": 77.44557085,
+   "jour_pct": 2.32,
+   "mois_pct": -13.57,
+   "volume": 77.88281875,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,55 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NRXZVMTVwOTVTU2FzcmRtWFVHLXdNc050V29CQTNPVTJKbkp2c2Y0NUN2OHJZLWhQeXJzNWFBSzVTaFNTalJHQlQyRjJmWEtIRVE?oc=5",
+   "date": "Fri, 25 Dec 2026 10:28:14 GMT",
+   "vu_le": "2026-12-25T12:10:39.178012+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaXF6MFRPRTJyV2hzaVdkUUxndF9CdThPSXZyR2F3SkJEbnJKWG13aXpqdHducGtwdGc0WkJUSWxRQ2piSW5udDBaaW5IY2RQVE5BY3JmcUl6NU5heExkWXpNc3pFVDBTc0k5ZklEcnUwbGpKZmpfNzR3Yl9FbEpocTNZa3pQdGxoQms5Z0I4RXpUR3dZaTZBTWhac1g0UXlGSklFbU5YYXJ1c0U3SXpIS0Ixem5qMDNHblo4?oc=5",
+   "date": "Fri, 25 Dec 2026 10:29:00 GMT",
+   "vu_le": "2026-12-25T12:10:39.178012+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump says he will sign the chip export bill and rules out a veto - The Next Web",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaDdoX3l4NUNSNGxWano1bzdMYjdXN0RRSDhOX2NHNFFMR3JJTzJPRW9BVnNSWVp1a0dzMThJY2UyOTI1elJON2FGSHk2VVBsMl9jZm1CRlFtTmd0NWp4LXdPX1I1MG43ZWZPWE83RmE4ME80WVBtU21zWWx3WDIxWnpFMA?oc=5",
+   "date": "Fri, 25 Dec 2026 12:03:19 GMT",
+   "vu_le": "2026-12-25T12:10:39.178012+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPendMTzVhVnJabE1aOXlaandSS2JIZzFKU1dqNHpaX1A1OElWVUEtSkg3NFdUdVBGNThKMUNycVN5MjFodkhTME1OaHRQY2ZhWW5MSHBBTU9YOTRQYWVoQ0NRM19yMnFGSFZteUVlVGNYVlcySDVnWHNGVjBUM0lZYzRzR191ZlBkWUZvWXdQQ04yZUpwUS1sNVc2QWpPeFdPSGhybkNVbDFRVlYtZlRJRE1qQVd1TUt5MlByTnA3Z0EyZUF1VmtiUzRpUVp0b1NFLThpQkJVdGFjc00wTHlicmtOeHg?oc=5",
+   "date": "Thu, 24 Dec 2026 14:15:03 GMT",
+   "vu_le": "2026-12-25T12:10:39.178012+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "8 Best Drone Stocks To Buy In India For December 2026 - Samco",
+   "lien": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GWkNrYml5YmhUSVJ2Y2pDNkFZYmg5dTJwOGxoYjczRGptT2dFeTFzQmczeFNXeXBLNm5OeWkxYjBaaHp6SERLVlg3cXhXS0dkYnJNTkV2M0cyNkxybVBrc283WlBMMlFUSmJlVWhvX2F0UVFu?oc=5",
+   "date": "Fri, 25 Dec 2026 06:51:08 GMT",
+   "vu_le": "2026-12-25T12:10:39.178012+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It? - BeInCrypto",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yaFZodHBOaUVyZHNvLTEzNEtXTktPYWNBRy04ekQ2U3UxSVBlb1lmTFlPOE9XeVpRUDBFMU5HdEdhR0JBMURUdE9aX2RTYkxyNlF1MFpkS0I2aFZvRmR3Q2tkdV9ueU0yTTNzQjl3?oc=5",
+   "date": "Fri, 25 Dec 2026 09:00:00 GMT",
+   "vu_le": "2026-12-25T12:10:39.178012+00:00"
+  },
+  {
+   "sujet": "Crypto",
+   "titre": "1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb2pKZUhPZ2dsNXVEUXF6c2FFbmJOYjFGREVLR0VJZWgxZ2V1X3NSaGFONWVYQlJ5Wl9MdHM3QlNUVlFic1NfS0tHVFlYZ2xfQXlPZ1p5QW5lSkNYSVlIbW1fZTVxM0VNUUJWVWZlV1IzNHJZLVE1OEk1RmZNcE55YkUwRGJnWFJGTmZkdGhxQTdZZENubDFDLW1CMHB6aHBqejJmQlIwM0lBZw?oc=5",
+   "date": "Fri, 25 Dec 2026 12:00:02 GMT",
+   "vu_le": "2026-12-25T12:10:39.178012+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Nasdaq",
@@ -6376,58 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTG5mQkJ3c1M4NWp5Q3VJRGgtdjBGTjRvdGl6N1k5T1M5WFNTZ1dhRTdwSVZsV19vVDB0UWVLM2xDdnIxeEhfaXhaVVF1VzRJbVJPSWtQNXBhbkdqTkwzZWlPQlVlT2hPeWVLYmVTM0xQTGdaTkVqaGZtdjRwZXFUZGlEcmhSd0cwTzVLLUdwQTkybDhJZGcyaUhrYzc3MkJYQW56aUJVME1CY1FSMi1V?oc=5",
    "date": "Thu, 24 Dec 2026 20:03:53 GMT",
    "vu_le": "2026-12-24T20:10:39.521038+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump Says He’ll Sign AI Chip Export Control Bill—But Warns It ‘Can Cause Lots Of Problems’ - Forbes",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVDdDbVgtNDhnZnFaTVhoUVRLbk5jX3VicHpWeURpeUotMTluNW1veHVLb1A1bGRKMEtMVE51dlVMeHhkSElUOVRQWWItbi1CZ1lwTWdUeEJhSlpwYU5qRFRRaWIxemdfQllTeWFFTUszYmtGYnUyREFOS3BmTV9ldHlheEduZUQ0MFJOckZNMk9XY3lOWWttSWlUb0tsREpjWTVONVdST0VtaW5vd1YwNG0tY1l3cnpNVFhtMmpONC1CdGZfa0xWblhNc1pPcjJWQnFNN2hUT082em1uOFJSYWlWSkJsMDR4?oc=5",
-   "date": "Thu, 24 Dec 2026 19:51:37 GMT",
-   "vu_le": "2026-12-24T20:00:41.226142+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he will sign law restricting China’s AI chip access despite doubts - The Independent",
-   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcElhcUx5SEFDY3NVcmltQkFUSm5ma09LUjQ1NjU4c2FxWU9mQ0tRR1V2SjJ0RUZETHpUanJSY2JxNWRxaHd4M1NsZFVJTEhPcnJuUC16Qmh1Zzl2S0M1TUFUTGx2MEFyYmo5S0luejM1R3JOTlRtdUtMVXVTVzdiLWhEVGs5TU1OV2VQdlNpUEF6VnNiUFp4R1lFZnBIMlpLRjRuV2lMOU5sVm0tRE5BQmRWamk?oc=5",
-   "date": "Thu, 24 Dec 2026 18:56:00 GMT",
-   "vu_le": "2026-12-24T19:50:41.741089+00:00"
-  },
-  {
-   "sujet": "Anthropic",
-   "titre": "Anthropic Stock Smashes Record as Wall Street Support Grows - GuruFocus",
-   "lien": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQRTBJUmQ0S09pYnBDeVh1cm85S2ZIU2lYaDdwZFJ3TlN0bi0zdDZBd0lLWGx0VGVqeWhYYVNWV2MtRHJtMFFTQ0VKZ1R1V1c2bDZ4OGY2bm04SkdoSW15Szl1bDdVNG9pTGZjeHF5cGxkaWswcTZoWVRGRWFZdVFpVkdyd1pWLTFlTkRZM1dKclUtbDY1RjJfNjZaZDFacktfQlYwM2IwelFjWHMyaDJnd1FhWk8tSVpac3lsTlZfRTBKZ3lEcGczNmd4SzNJMVRqUmsybWtsWlFPUTY5SGhvZXA5ZFBSY3hPRTd4ZnNXZ3NNN1kzOUUzZGdWZ1I3bm03ZWdTa09ldVZ1cUpmUWRId3NPd2Y3V09yeEtCQlRxTG1WMVQ2V1k5UE5VS24?oc=5",
-   "date": "Thu, 24 Dec 2026 17:59:26 GMT",
-   "vu_le": "2026-12-24T19:40:38.502731+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "Wall Street continues Santa rally, even with some coal in the stocking - Courthouse News",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa3dqY1l6b29FNFJPUmxaNU1QRTFDNWRDbmo5UnpRaVdrTTNGUGVEQU9FWmk0aXRZWElRSm1wdmllb2pvQ2pxTVRBbzlWMFlnOHBiN1hmaE01YjlPRFdYQnZjUmJmTlRQa2tpSEZySmZLOE5DcjVKd2xHTGZ4QU43NExReXlwWU5WdFhTdWN2MkMteTFHUTQtMEZ1QXpBb1gyeGlF?oc=5",
-   "date": "Thu, 24 Dec 2026 18:48:49 GMT",
-   "vu_le": "2026-12-24T19:40:38.502731+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Trump says he won’t veto legislation restricting AI chip exports - MS NOW",
-   "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JaW1odEljdmhZbVJDTmQtMGNiaExhOUJLekkyRTZJclFLZGhjLU9MdmI1M3NmSmEwLWs3bDBPdnRiMjU5QTdRNWxLSE5yLVpzai11Q1lTOE56TXhKanVOS0J1Vng?oc=5",
-   "date": "Thu, 24 Dec 2026 19:36:11 GMT",
-   "vu_le": "2026-12-24T19:40:38.502731+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "This Crypto Executive Just Warned That New AI Stock Listings Could Prolong the Crypto Market Slump. Here's What to Buy Now. - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDl5MmxLb1FxT1JHNENMOElTT1ptckctWXk0Y2ltTEdtbHV0VkdmSGRhSE5icEdUbEFRSmJ0TGQtampkWWFUTzk5MVI2SXJGV2dPcHFpeEIyZHVNM3FUQ1pZVXRELWVYU0VmOTh2SDFQWEhTaEwtUmNWd3ZFdXpoM0lFd0FRUDE4TlVQMk0wREY5TWJhd2ZJNFZrMHY?oc=5",
-   "date": "Thu, 24 Dec 2026 19:20:03 GMT",
-   "vu_le": "2026-12-24T19:40:38.502731+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 24, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbmhfWnNzSnhmSkJwdi1ZTmRVem9VNXBXSE5tMzZYNXJyaWhDN1QyN2k1SXI1Z1FHN0k3UWhnZG9ieS0zaS1waWlDdklTZG5BMC1LclExTkNXWjhtUXFmdWJNNGR3c3hoeTBsZ0JFUW9DdGNpT1JoVklfLS04djNXVG5za1NiWjBJUWI1d3NWOThUcEpyNV9IZnhwdkkxVlpaZmJUUlNGMWdTSC1hRExWMw?oc=5",
-   "date": "Thu, 24 Dec 2026 16:10:14 GMT",
-   "vu_le": "2026-12-24T19:40:38.502731+00:00"
   }
  ],
- "erreurs": [
-  "actu Anthropic: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }

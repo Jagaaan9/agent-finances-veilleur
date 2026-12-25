@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47056.32 EUR, jour 2.25 %, mois -13.62 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47084.97 EUR, jour 2.32 %, mois -13.57 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,13 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama
+- [Intelligence artificielle] Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - Nasdaq
+- [Intelligence artificielle] Trump says he will sign the chip export bill and rules out a veto - The Next Web
+- [Défense, énergie, matières premières] 3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending - The Globe and Mail
+- [Défense, énergie, matières premières] 8 Best Drone Stocks To Buy In India For December 2026 - Samco
+- [Crypto] Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It? - BeInCrypto
+- [Crypto] 1 Unstoppable Cryptocurrency to Buy Before It Soars Even Higher - The Motley Fool
 - [Intelligence artificielle] 2 Artificial Intelligence (AI) Stocks With Over 50% Upside, According to Wall Street - Nasdaq
 - [Intelligence artificielle] AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny - Yahoo Finance
 - [Rachats et fusions] Rocket Lab stock slides 5.3% after $1.94B ATM offering dilutes shares - scanx.trade
@@ -451,12 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] HYPE price on Dec 24, 2026 at 10pm EST Crypto Prediction Market - Robinhood
 - [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Batesville Daily Guard
 - [Chine et Asie] Basic earnings per share (basic EPS) of XTX Technology Inc. – HKEX:6678 - TradingView
-- [Chine et Asie] Asian Stocks Mostly Higher on US-China Truce Extension; Taiwan Weighed Down by Semiconductor Export Curbs - BigGo Finance
-- [Chine et Asie] US Expands Chip Export Controls: Nvidia's Official China-HK Revenue Drops to 8%, H200 Shipments Halted - VOCO News
-- [Chine et Asie] Stock Market Today: Dow and Nasdaq edge up as US-China trade truce lifts shares - JournalArta
-- [Petites valeurs en croissance] FuelCell Energy (FCEL) Stock May Be 12% Undervalued On Cash Flow Recovery Hopes - Simply Wall St
-- [Petites valeurs en croissance] R R Kabel (NSEI:RRKABEL) Stock Trades At A Discount On Its 15% Slide - Simply Wall St
-- [Pays émergents] ETMarkets Smart Talk | Nifty target of 29,500: 5 factors that could drive India's next market rally, says - The Economic Times
-- [Marchés mondiaux] S&P 500 Could Fall 15% to Its March Low, Wall Street Strategist Warns - BeInCrypto
-
-Sources indisponibles ce passage : 1 (exemple : actu Anthropic: HTTP Error 429: Too Many Requests)
