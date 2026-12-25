@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46705.87 EUR, jour 1.49 %, mois -14.27 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46771.89 EUR, jour 1.64 %, mois -14.15 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1645825355, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Beijing Saimo Technology Co., Ltd. Class H Market Cap – HKEX:2571 - TradingView
+- [Intelligence artificielle] China threatens 'resolute' response as US moves to curb AI chip sales - Fox Business
+- [Pays émergents] Global Investing Outlook 2027: Top Trends and Risks - Barron's
 - [Pays émergents] DEG’s 3xG Fund secures more than €80m in commitments - Africa Private Equity News
 - [Pays émergents] International fund rankings: Why last year's No. 1 is now 50th - Value Research
 - [Bourse de Paris et Europe] ALSTOM Cours Action ALO, Cotation Bourse Euronext Paris - Boursorama
@@ -455,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - The Globe and Mail
 - [Rachats et fusions] Review: the XPLR piece holds every number to the wire text, and its one soft spot is a retail-float guess - Quantisnow
 - [Intelligence artificielle] Donald Trump set to impose export controls on AI chips to China - Financial Times
-- [Petites valeurs en croissance] IG Group Holdings (LSE:IGG) Stock May Be Undervalued On Its Earnings Power - Simply Wall St
-- [Marchés mondiaux] Will a Santa Claus rally boost your 401(k) this year? - USA Today
-- [Intelligence artificielle] Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree - Yahoo Finance
-
-Sources indisponibles ce passage : 1 (exemple : actu Intelligence artificielle: HTTP Error 429: Too Many Requests)

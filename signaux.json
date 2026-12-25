@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T08:50:41.452381+00:00",
+ "mis_a_jour": "2026-12-25T09:00:38.811391+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46705.87,
+   "prix": 46771.89,
    "devise": "EUR",
-   "jour_pct": 1.49,
-   "mois_pct": -14.27,
-   "volume": 36.13953918,
-   "volume_relatif": 0.17,
+   "jour_pct": 1.64,
+   "mois_pct": -14.15,
+   "volume": 37.07780362,
+   "volume_relatif": 0.18,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -321,7 +321,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 538555111,
     "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 3519986763,
     "per": null,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Beijing Saimo Technology Co., Ltd. Class H Market Cap – HKEX:2571 - TradingView",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11R2hrMjI3R3lpYjBLenJsdWFURlVRZXlJbWdUMUwtdWtwQVU5NkZGcXByc3VnMlc1enFqajdoa041NEFEMC1CelZTWVo2UEJiUW9SZ0V1U0ZaVzFYY01YMkRWNVREay1xSDg3Q09GNHJVcmc3SVFF?oc=5",
+   "date": "Thu, 24 Dec 2026 14:25:38 GMT",
+   "vu_le": "2026-12-25T09:00:38.811391+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "China threatens 'resolute' response as US moves to curb AI chip sales - Fox Business",
+   "lien": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ldDVFVy1EVmJ0VU5sY2VKOWFBemk3VnFvXzdaS05CaDNmdlpBUVhZaDltSktsT0NKZk1MaWtnWjVHZlA2bWhraW5ERFFaN1Rsdjl3YXRrTTMzOFE?oc=5",
+   "date": "Fri, 25 Dec 2026 07:33:18 GMT",
+   "vu_le": "2026-12-25T09:00:38.811391+00:00"
+  },
+  {
+   "sujet": "Pays émergents",
+   "titre": "Global Investing Outlook 2027: Top Trends and Risks - Barron's",
+   "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYzEzcENPMDI1ZXNmOGdoX1pyX0k3T09HQ1piRDVUdHVkOXZPczAtSjhlWXZnZ2NVYzM5ZTBxclUtVERuZ0hjYUVIb2s4aFV5M1pPWW8yNm9qQ2RKMXp6WEYyUmZwbV8xdERhb2hDeUVoeWowRUxYU1Z1YlBGOUJ3WGp3bzZFUmhJMzRkYg?oc=5",
+   "date": "Thu, 24 Dec 2026 11:55:00 GMT",
+   "vu_le": "2026-12-25T09:00:38.811391+00:00"
+  },
   {
    "sujet": "Pays émergents",
    "titre": "DEG’s 3xG Fund secures more than €80m in commitments - Africa Private Equity News",
@@ -6404,30 +6425,7 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXk5ZEVTaG8wd0FPZTNRRG5JMlhvaXE0bnBPalZNZjdzQVoxSjVkWmw4RWU1LUFRWWVYeFZJaFJNazV1VElaWVBXOW5tcmJwNDUxY1h5MjU0UXpMbzJsM0RsQmNBeUt3SHVWcnVmTXdieG55dUVYV1NYZzNtRkk2bXdrcDJhUWdyNWdndjFWT3JWR3VELXpxeEFUZEYxd3hzSzZzWjRYQlhodw?oc=5",
    "date": "Thu, 24 Dec 2026 08:37:00 GMT",
    "vu_le": "2026-12-24T16:20:39.003860+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Shell Stock And UK North Sea Shares Facing A Rosebank Policy Test - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcnE2a2hjeDdrVkxqNzFEZHQzbHRsZERVVUlwQ0t5aXYtd0h1REYtSmx2aW1jX3EwY21FWURtNUxsdVhha3NRSkxNZHBHdlNiZDJxTXk2amdKX2FVRjkxMkRYYTZwN0xTUmNJcE1ZWk1PZ2JSeWJwaGYwNHp1UjRySHRIUzd3Q3FvQWliOFJYRFVXYU9USTUyZzFyaVpVblJHVUtrbEo3Y1dfYmNucnl4QWF5RHBNM2tIcV9DN3lxaktzQjQ1Y3JwSk4xZGVJeWVQRldactIB2gFBVV95cUxNY1B3R2FYT0c4TjV5Tk1nMDg4cENJcWdUajhpRWRXVjFsNG12OFI1cHVWMm9oeUtMOVlJX0ZqYl9Kd292c2ItSnBYZWQ3RmwxQXk0WFZuWWFEN2huVldHY3N3LXRHMHV2SkFYcTduR0NrZzZxZHZDdnN6VFVEeUpCVEtFUVN0S0RQcDlIQ19KZjZLMlZzTzBaaExEV1FkZ1dBNlU3QVc3OUREUU5hQnd4T2JReEtYdjhQMGdFQjdhV0NpQjN6b3pvRWNxVktQdGdPY3JjRkFiT3hzQQ?oc=5",
-   "date": "Thu, 24 Dec 2026 13:12:41 GMT",
-   "vu_le": "2026-12-24T16:20:39.003860+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Markets tank on selling in IT, FMCG stocks; Sensex slumps 786 pts - Rediff.com",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZWtvazlZLVV6SVAybmh5bUFiellCa0JXUlVTQzVHeUFDZGo5T1NncTBQUGltcHZFaTIxSEZKUHZxa0JGWmRCdC0tTzRmbUFyQ3JOR25SZVVFYnlWVDAxM2VwQ2JEY2lJZk5EMlgtTUM3TmpIR0QtdU1ucHZ2Nm9RbjhTaFB4ZVliYzZiZEJFYWN5c0FibXRyZlJhbV9ua1M2UUtxWlZXNDBOSlNTbHJiWtIBswFBVV95cUxNSy02OU9yQUlzVUR4U211RFRMVHU0c0dQLTQ1SDVRcFBKaVB4QktZcVVueG42Q3h6cDBrbzB1T3UtU0lWX01kajNhZ1poazkyS2V3Q3phSjBvWlVWOU9PVkdJQU1JTkRYci1tX1ZleEZaUjdQUXc2OW5Cd2tpR2xmWGF5QnhiUDR6SDJZMzNQRnFvRVVudkJrNzB5eHE2YnRpQ2RPUWRXTHFJb3dXd1lDb3l4Yw?oc=5",
-   "date": "Thu, 24 Dec 2026 04:59:52 GMT",
-   "vu_le": "2026-12-24T16:20:39.003860+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 24, 2026 at 12pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU1poTWZydDg0aGZqM3phYktabGpjYWFPZGFmTlM4c2VxRGZSV09qSWNDYXVmM3FqR01jc2dvSm5CM216RE9oWUpmX2NtUWROU2hEd2I1Q0FLWnZ2YmpBTEd2eVRSdjZJb3djaUlUNWRjb053cWxkUGk1U2w4OGZYN0toWU5qdnJ1SWo2dUVDdGtJYnJiN2o1b3UtMVo1WmItZlhxX3ZRaUZXWFB1MkM4?oc=5",
-   "date": "Thu, 24 Dec 2026 16:10:13 GMT",
-   "vu_le": "2026-12-24T16:20:39.003860+00:00"
   }
  ],
- "erreurs": [
-  "actu Intelligence artificielle: HTTP Error 429: Too Many Requests"
- ]
+ "erreurs": []
 }
