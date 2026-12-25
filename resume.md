@@ -1,4 +1,4 @@
-PASSAGE DU SOIR (après la clôture américaine) avec bilan du jour. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
+PASSAGE. Voici tout ce que le veilleur a ramassé (données brutes, à toi d'analyser et de décider).
 
 POSITIONS ET INDICES :
 - Anthropic, PBC Class A (NASDAQ:ANT) : 157.05 USD, jour 2.71 %, mois 88.31 %
@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46477.55 EUR, jour 1.0 %, mois -14.69 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46648.7 EUR, jour 1.37 %, mois -14.37 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,9 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic's 119% Stock Rebound: How QQQ, QQQM Investors Are Cashing in - Longbridge
+- [Marchés mondiaux] Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027 - Yahoo Finance
+- [Marchés mondiaux] TSX rises as precious metals rally and trade truce extension lifts holiday mood - Investing.com Nigeria
 - [Marchés mondiaux] 5 Stocks That Historically Rally After Christmas - BeInCrypto
 - [Marchés mondiaux] CNA938 Rewind - Stock take today: Wall Street continues rally on fueled Fed bets - CNA
 - [Chine et Asie] Five new challenges for the AI industry in 2027 | Takeaways from the WAIC Hong Kong Global AI Conference - China Daily
@@ -455,6 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Pays émergents] 46 Best Stocks Under 100 Rs For December 2026 | Investment Insights - Samco
 - [Défense, énergie, matières premières] Palantir secures $300M Poland defense deal as Thiel buys shares - scanx.trade
 - [Crypto] XRP price at Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - Yahoo Finance
-- [Crypto] HYPE price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood
-- [Crypto] Dogecoin price on Dec 25, 2026 at 2pm EST Crypto Prediction Market - Robinhood

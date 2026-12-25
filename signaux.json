@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T22:50:38.487328+00:00",
+ "mis_a_jour": "2026-12-25T23:00:38.004386+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46477.55,
+   "prix": 46648.7,
    "devise": "EUR",
-   "jour_pct": 1.0,
-   "mois_pct": -14.69,
-   "volume": 145.93003814,
-   "volume_relatif": 0.69,
+   "jour_pct": 1.37,
+   "mois_pct": -14.37,
+   "volume": 146.4029961,
+   "volume_relatif": 0.7,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28281302,
+    "volume": 28282607,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,27 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic's 119% Stock Rebound: How QQQ, QQQM Investors Are Cashing in - Longbridge",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfdkV1ajJiUExueUN4QVQ1czRLYWdfRzlObC1uMlNVZEZRTDVRWHcwX0RPZ3k4WERFcVNiZDEydjBsb1dnYXN3Vk1ZbkJHRTlOVFE?oc=5",
+   "date": "Fri, 25 Dec 2026 02:10:00 GMT",
+   "vu_le": "2026-12-25T23:00:38.004386+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Why Wall Street Predicts a 56% Rally For SpaceX Stock in 2027 - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHRyTFNaTGFOcnI0ZUpOOTFtZV9FM2ZPZmNpNkpBVWJ5ZjV3akVTb1VyVWlQbU9xYXFKY2M0akdJMTJEQ2NlOG9lM0hSOEZwWEJVNW9WSlFWZWFrdW1rd01YLW0tODVBN2g4b21zYUVxN0hJbzY1VlliT3NRa1pQR2w5bWJPNlVpMlR6bTZlLS1FYjdYZmo4?oc=5",
+   "date": "Fri, 25 Dec 2026 21:04:37 GMT",
+   "vu_le": "2026-12-25T23:00:38.004386+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "TSX rises as precious metals rally and trade truce extension lifts holiday mood - Investing.com Nigeria",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN2M4MEJqd1lkNTB3azRONGNMQVBVeGZCNE1qTVpHc3M0Q1pxLXY5VVZtc1hyRjVaV0RKWHh3TEoyYk5hOHdNQnBFQXdVYkF3bkw1Y2FXVlZLUzNudDUzRzNzZ09Vb3dDemp2N1RvOWhpRjNNVWo2TFpaWjY5WktSRUpMT3NXM0hkX1kxNTVxZHBVeWJBbDZDaDN5dkM4eWRieUpPVXdzWXVzck5uTXAyN2tkaGtvQnByWk53X3lrMEZMdlNsMzE4b1kzY3RYNEE?oc=5",
+   "date": "Fri, 25 Dec 2026 00:45:00 GMT",
+   "vu_le": "2026-12-25T23:00:38.004386+00:00"
+  },
   {
    "sujet": "Marchés mondiaux",
    "titre": "5 Stocks That Historically Rally After Christmas - BeInCrypto",
@@ -6404,27 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTnBXNGwzWHE0Smx1V2RKemVuVi1MTkxYSmlNU1NNaW5GSmM1empPVXNIcXJfQzRWc092XzlNdG9hVjRwOHNHOG0xTzdvMXZCcDVBWEY3NDJxa3Fpby1NSlJBV3hMZ3BubnNsVnhnSkFsdXpsUzdzeGN5VGFNNkZJelFvdUd1SElFWld4eWlzSEdzclhQMi1tU0pPUWhfdFJZelJZVC1aOFEwVlhuY0t6VF92aDBFdXZsdDR0WXdxUE8?oc=5",
    "date": "Fri, 25 Dec 2026 09:56:50 GMT",
    "vu_le": "2026-12-25T11:20:56.669978+00:00"
-  },
-  {
-   "sujet": "Intelligence artificielle",
-   "titre": "Qnity expands Taiwan footprint to meet AI chip demand ... - eeNews Europe",
-   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYy16T29HMnJiWFhaeE90b2hWcXViOEJnUFA2RkFIZFFqOUJCdktmb2tRWDBWMk41Qlk4Mk96bWlvT01yLTcyc2RFaHpRWGh0VlV3X2lzOGRhUkktdS04eFlvaXB6QWd5NEU0bF9XMHhxMkZCTnkxRWNHU3ZGRnZwVTVaZ05mMENxNFlVaFJxMA?oc=5",
-   "date": "Fri, 25 Dec 2026 09:22:15 GMT",
-   "vu_le": "2026-12-25T11:20:56.669978+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "[2026 Stock Market Year in Review] September: South Korea | OpenAI Tailwinds Push Stocks Toward 7,000, Then Rate Shock Hits After Chuseok - www.theconnectmoney.com",
-   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JRWljQ0ZPVXNwLUxHUUc0akNCNnNxaFhiU0ZVNFd2RkhNTWVrWlpycmJEcVlXS0tNRlQ5TWlRMXlOWnZvTGY1amtWSk9ac2g3b3ZOUWdRdFF2Qlc4blRFZQ?oc=5",
-   "date": "Thu, 24 Dec 2026 23:16:00 GMT",
-   "vu_le": "2026-12-25T11:20:56.669978+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com",
-   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcldQbFhpV3dqLUVacnYxTUh0Nzc0SGFnYzhxVFl2SnpWcnpPUlU3a3VLdTYzNEphRmZKWklXbm1aVE82YWxKVnY5eXM5SDRZdjFfcTZCS3FwMXV1VEY0MVNaUEFIUHMwX0kzLTc0R28zM1ZTWTZzb19ZRWpFWnV5WGRiTllNVDR3VzUzN012ZENYYi1vMllzZ3hHbU15RmVYVkpITlJDSUFTZFI0WjJyWEdxNk80WERRQW1DcHdjbmdGVnloejZMc0IyYw?oc=5",
-   "date": "Fri, 25 Dec 2026 10:50:41 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
   }
  ],
  "erreurs": []
