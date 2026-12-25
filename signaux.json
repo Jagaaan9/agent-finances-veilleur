@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T12:10:39.178012+00:00",
+ "mis_a_jour": "2026-12-25T12:20:40.826518+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 47084.97,
+   "prix": 46950.37,
    "devise": "EUR",
-   "jour_pct": 2.32,
-   "mois_pct": -13.57,
-   "volume": 77.88281875,
+   "jour_pct": 2.02,
+   "mois_pct": -13.82,
+   "volume": 78.33985016,
    "volume_relatif": 0.37,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,62 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Boursorama",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUEVNWHdZWWQxNDc2NV81Z2hlYVRja2Q0Q1RDQ0hiSWFFTUZVTndjZG90Z1h0b2ZvWnZXRXQ1M082RVlYcGZJMWNlUUI3MFhXeXdyeDJyVTlUUkc4TmdteWVqanpJMDFjTnhFVEYtWkNvalZJbmJVSHN0clF1NUE0c2VCNDNlNzBITjB3YUtPV094YjBFQU5pQ0pPU0pJWXBrX3UwUlhhWXNmZkJZR3hCQWNob2tWN00tRlpBRnVHOEFfdXN2NXhWUXl4VG0tMXlsNTZqRFZkaVlOa1NSWGhBUnhNSTZTbmhPVXNHMlF30gHzAUFVX3lxTE5MaG1pZmI3WTBiRnIwZFpZMGN3dVFfZnY3bjZuV2dTTzNINl9ldmNoVkhrMXVKcnRwMDFSVzYtRTk1bjktS0JWVHlBaGNqT2k1eHpZek84azZyOHFOV25xUHpmeXBZT1lFTXU5Wm5HWmNzWjJiemtXaGJRV3JVMExxYzJOak51dE9keXRHTzVGZG1mVVRmTEF2N2UzaFZpcFZOajhDQXdtTFhnWFJLN042RzlOMkdnY2UyU2wzMWdQMEI4dHVUOGhYQXJXMGY5OWo4X2lNa042ZjRNWnprSUEyQnVMV1FHSW94WTBOd2JtU2FQNA?oc=5",
+   "date": "Thu, 24 Dec 2026 12:35:40 GMT",
+   "vu_le": "2026-12-25T12:20:40.826518+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "La Banque centrale européenne va-t-elle faire une pause dans ses hausses de taux ? Stournaras évoque un \"atterrissage en douceur\" - 재경일보",
+   "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zVUFjeGZaeHRnTy1ZdWN3bV9fUzVOSjlzWXVQTlV2VjZ6UmNPWE1mRnhGLTNVYTdvZlJxMjJITWtod0xNRFo4T3gydTRRTzl5c1BxTU9kc2Zua0t5ZG01SQ?oc=5",
+   "date": "Fri, 25 Dec 2026 01:00:18 GMT",
+   "vu_le": "2026-12-25T12:20:40.826518+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Les cours mondiaux de l'or s'orientent vers une troisième semaine consécutive de baisse. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcnJwcDZRajV3dFRLNGRHRk9qNnJQMHczWTZRZ3VNbFVsa0s5Y05hN1VseDZtU0RPVzhmTV9rYTB6by1xaTlsMVROUGx4aks4T1hzT1lPZFYxaDh5QjFSems0aWljaXFORE1Ud1ZWb1Y5RlZxNFM5UUg0Q0dUZHBtRFZJR21nRE0?oc=5",
+   "date": "Fri, 25 Dec 2026 01:58:29 GMT",
+   "vu_le": "2026-12-25T12:20:40.826518+00:00"
+  },
+  {
+   "sujet": "Banques centrales et taux",
+   "titre": "Taux de change du dollar américain aujourd'hui (25 décembre) : Le dollar américain se replie. - Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wVU5PV1Z1Sk1NQmNjbnNZVWVXQ2xadTF4bk5ISEsyRkdHcUQ1TWh2aGE5a1hJanBUVGg1dDRGVUJ6R2RGZ2lSUVlJVTh5bExvMVF6Nm1KVFhsbnpYQWFnMlpRQVE5WjJ4bzVmLUZsU3VfdGhGa0dN?oc=5",
+   "date": "Thu, 24 Dec 2026 23:31:43 GMT",
+   "vu_le": "2026-12-25T12:20:40.826518+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips - TODAY.com",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZ0pOVTQzYzN5SGp2c3ZrdjJydUVoeHpOejNrSjUzdFJ0VzY5UHVzNEpvTWxZUzdhS2pDRlFwRDQwUktBalc3a2dUS2Vpakg1LXh2UXNtRUdXclZfejhCR3FTZFhQRE0zdTRLdEg3Z1p4UFdkaWxIY3JMQjByX2YyZUQ5c1M0LVFuOWRaUjhCekZnVWNwXzdzQXBUeFVTS09IT1NiaTIyS0IwUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 12:12:41 GMT",
+   "vu_le": "2026-12-25T12:20:40.826518+00:00"
+  },
+  {
+   "sujet": "Petites valeurs en croissance",
+   "titre": "Innio (INIO) Stock Could Be 45% Undervalued on Cash Flow - Simply Wall St",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWW05aFY1NjlFZV9TdnRzbjlvVWZkZVJRdGdwMFZkeGl5Z29WNWZhN2NpMjdFWktBU3RvY2t5My01cU01eE5jWkUxVF9iallJUy1hNmdRS21RdjVucGJkNXU1UERqc00tOU9lRnJwcV8zYVd6dmtzMEV1YS1meEF5U0toT2RCYy1vaXV3TVNCcnhObFEyZWxSN2J4ZllrNGExSnJDdmg2LU96ay14by1TazJMbmpYYlZ5R0ZZdzBBWdIBxAFBVV95cUxNUDhURzZubEtadGx5cThjalRQX3RRaEx2M2FaZVNveUVIZ183ckdhdm55MUtOZVlIMUkwUXJ2Mi1rZ2loVE9obV84NTlOakl2bHNtTlV6Z1dYaUpNMkc4ZUE4c1Q2QXY3bXFqQ2RzRnhrMmZ0c1dldlB0MFZRM2NRMFA2Rkw5Xy1laDJVMWZmUmFnVEJ2eUczOHZqOWRHYzZXV2xHdy01MmRxaVR6MFpCSUwzbnFBMnhmeTY2bDYxWnBhanhk?oc=5",
+   "date": "Fri, 25 Dec 2026 12:12:51 GMT",
+   "vu_le": "2026-12-25T12:20:40.826518+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVF9WejMyTXRjNDg5aU54REdFWFktTTlvNWlGU29YZGdSWHljZ3JITXVSMzUwbTBLQVRzLTBLdllfVUd3TzhtUko1ZUJjd2paNENWdmJIeFBqajJkazRCY25Hd29BeF9HbnYtWDZ3UE5NUFNjRk4xbEhnOGpHaGktVWlGOW81czN2Q1FBaEFxNkF4YWltYjRyanV3?oc=5",
+   "date": "Fri, 25 Dec 2026 12:00:00 GMT",
+   "vu_le": "2026-12-25T12:20:40.826518+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "3 Stocks Tied To Digital Resilience As Cyber Risks Hit Financial Systems - Yahoo Finance",
+   "lien": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOUs4RXJ6el95NUpKU1Bwemt3d0xEWUE1Z181R2VocVJEalJ5WE5OX0xhMDZFeHh1TW0wRzlsSzhYbEd5NmlkZTBNci1POWhDYVNzVWRuT0Q5SU01bS0yV20wOGdZaTNMbEhzdGQzcUE5cWljVTN6M2t6N3gwTVVmYkRUY3p1ZldxVnJ2VVNEM2JZSEUtN09Nb2JVMVNTZw?oc=5",
+   "date": "Thu, 24 Dec 2026 21:10:58 GMT",
+   "vu_le": "2026-12-25T12:20:40.826518+00:00"
+  },
   {
    "sujet": "Bourse de Paris et Europe",
    "titre": "SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama",
@@ -6369,62 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeTlfUlRkQk5Db3RPTlZTYXhDZC1ncm16ck5ZLW1VN1dXdUJRYmVpV1BZTElIdE9XUDB5bmNDcnd1MEYzd2Q2ZmRrcHd1Sk9ES3VPdm5kcG4ycWZIc3VXM3M3bEl0a29LWUVpY3YzSTBiTnFiWk1rckdBRjIxelZuNkVwTjBhNnczcE5vWUpDQ2RQcHViVWFwUmwxVzgxQmVXRzUwbDlpZEF0andEOEdMQUMzaVhUUjZwX3J2a29UNWt5WGo1ZVRQY0NweXBjdFdxa0tOcWlpZERPdXg3SWfSAeMBQVVfeXFMTm4wVndsUzFQOEZGaC1XVTdzQUJ6TDFxTmNOUzREeFJNcy04ZW84OWQtS2h6S3poOWVfOGhLMkxiOVFIU1Q4ZFU2QklOUnJySnp0UmN6SGJBd2txVlcza3lfRXV4QUM0MlJmal8xMzRUN3VJNUtnYWc2cVduMGdHdUF2MC1EZVo1dkhpSFBEN1NNMXJabmRlX2VXZDJDZFRkcXFTYVJrbmRlam1SNUV4aUJEVExHUmZaLXFMYks5Yk5UMTBwbEVKbF9oOThuTi02WlNvNGdBSUFlcVd0WGRqWnFZeFE?oc=5",
    "date": "Thu, 24 Dec 2026 20:15:19 GMT",
    "vu_le": "2026-12-24T20:40:38.750916+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "Inside Russia’s $480 Million Dark Web Bitcoin Economy - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSktqOEoyRzQtdUFWYUJlQjlNc3hTU1BkcjRtNkQwYTFJTnlQWmRmaGhmZlc5cXhKcTRReEFRRGZWcnVNUnRCanBtbG9Ub0xFYzJjTXBYOHJIQk5mcEQxRzVOa0ZmOU85S3B1cGc0NjdKNkh1VVJQakRMM0YzTFNNOEU4dGlRUlgyb1RvZlpObnFxb09zaHlJellCQQ?oc=5",
-   "date": "Thu, 24 Dec 2026 19:39:09 GMT",
-   "vu_le": "2026-12-24T20:40:38.750916+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "First Majestic Silver (TSX:AG) Stock May Trade Below Fair Value Following 38% Revenue Growth - Simply Wall St",
-   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUDJnSWQwSzBKc090VWFsSDNSM2tjcTQyWFZCa2ZaSVdGVy1BV0JkOVJxdWpMUG1JeGNucEFUeEVuTTBxOTlkeW5ocFY0b3Jpb0lScG5MakNhSVlDY0xWeVhsd19wZWpQYzBudUIwMExDRktLVXk2c0RZSnRPeG42Q25OcGxNTFkwLU5KMEUwdHJ0Yl9kWmlYbGJGYkJ5bEdMTjI1ZkhlQ2lCMzNRWE5PbnlnV0tiNTNmelZOMFhSdzFLNmxOdlJ2dWMzbVVHU1p6b0lVOTZMdVdTbknSAeABQVVfeXFMTnZPR2s5R25jV2ZHMHBEc3JuNjJiaXpBS0V5VmRiZEZQNU1BekhXQlBrWDBJTnZmcWF2VE1QbWdnMDBrM0ZlUXVpV0podjYxR24wMFFyUTkxYm04WkJ6UnJlYk0yTmJDNnBMZmVMNEhsZnVRME5SV2wxZV9fMU5Xc0VuVkpLdURkODZBbFUtdF85eWI3bjFxbGUxU0VCalNlSTRnb0FMeEFaNTJuYnFoTkRXRVFHYnoyRllQcHdESVlXZ0hCUm5JVTJNNnFaYXpteHRaX19YdVNGeE1hRElCQkY?oc=5",
-   "date": "Thu, 24 Dec 2026 20:15:53 GMT",
-   "vu_le": "2026-12-24T20:30:39.985095+00:00"
-  },
-  {
-   "sujet": "Marchés mondiaux",
-   "titre": "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV2QyUHlIaTRfdUYzNWFSWXEzRXFHZXdaM0I3eXZVMm9wNTFydVhMdWdKb3dKYU9VQjRfLWhzM2dQb3pWUGs0OC1FTGF2S2NxZTl3dFh0OGZuMlJiUzN3aldsVGtreHd5VU1aYWxMeW1vMWROZlMwQmNTSUtvblg5d0RmMWtOTXNJMVdTXzZhQURPUQ?oc=5",
-   "date": "Thu, 24 Dec 2026 18:42:00 GMT",
-   "vu_le": "2026-12-24T20:20:38.525654+00:00"
-  },
-  {
-   "sujet": "Banques centrales et taux",
-   "titre": "Le dollar se dirige vers sa meilleure année depuis 2022, porté par les perspectives de taux de la Fed et les gains du yuan - Zonebourse",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeDZZRnoyb2xKY3VGa29YRHRjWnBqTXlxd3c0ZXlBVVk5aFdqakFfemtPVE02QUlTeHNxVEVBT0t3ei1BMFJ4SHd0LXZFOVg5YTljbzlwRFNKMEw1V3V5WElCbkNaWmZPOTBCTllBZnFPRTJYclY1cGFRMWNTMlJyYkVMTE5qc0RtTkd2S0pONTBnX1E3OS03STQ5NGZ6UTVwZWY3c3JnVTZ2N2dWbDJnbGZidENMbDNHcWpXcHI4X2I3YUl6ckZMWFdqRFJ4eFpwZnZ0VDRxWThtUjRnbnp4dmFWcjR1N2k2SUdPVlBzekZqdw?oc=5",
-   "date": "Thu, 24 Dec 2026 18:56:15 GMT",
-   "vu_le": "2026-12-24T20:20:38.525654+00:00"
-  },
-  {
-   "sujet": "Rachats et fusions",
-   "titre": "Erie Hero BX plant goes to auction. Michigan firm makes winning bid - Erie Times-News",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaW94X2dwcmxrNWdtcUI4bC1nZ2tnalZUMzRpYlcwSzZLVHJYU0xaelF5UFVuZjVrQjVVWTFzWThBeTloQmpuSGN0MkczbmdQY3hFZjJaNWtDZ1J4cDVPNlVtVC1GRDE2NHhTR2VieURpZktmaE9BcE93TEk0MjFmSlVFNzV5aEZzMXlFa1hBNVplUHk1VGY4UXpBcV90ZTJsUzUxbTdfSjFPamNZTWw5Y3E1VlRIOWh6ODVZNVg2LU9YWm5HVnQ3MEFXTVZINW1IOTFhcWdWRQ?oc=5",
-   "date": "Thu, 24 Dec 2026 20:03:00 GMT",
-   "vu_le": "2026-12-24T20:20:38.525654+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "Indian Stocks Record Worst Week in Two Months as Fed Rate Concerns and Oil Volatility Weigh on Markets - Tekedia",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRDhaMjhuVnRGNDlKZHU3RWtzU3BGMDhiYmRibFlNZUhrWlR5cy0zaWZ1VDdLbnozOWdBVVU4VmlwSnZTZHZHOHc3a184MUNoU05NdnFwdjN0Tmw2UFZjOXI3MUcyWUhRcTZNVXV1OHgyQVY5Tzg5aTNRblVJYWtDVG1oVlF1UF9LVFhWRy1SUW8wT01jaGtmNEV6dzM2TG9pZHJTa2xVOTJadHA0R0F5UGF1YjZsd3lvUEJNMFhrVUVsVGNBalE?oc=5",
-   "date": "Thu, 24 Dec 2026 15:07:45 GMT",
-   "vu_le": "2026-12-24T20:20:38.525654+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "The year in data: 5 charts that show how crypto changed in 2026 - The Block",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcTNiTjY0VDRQMXR3aEFiWW81eTNzZUZMdm83MFB4elBJSWVSYzNycWlhM2hjWkhlLVdoS29WRmJiQk1OLWZfREFJak1RTkFsZmlsd3N4M2xyaEg3MEVnMEt0dURYM0lDWUpXMlRCbjRyRXhXVG9rYkUxR0pNS2RkZzhaZS1VNjN1NWFWNkFRQmhvOVA5MWNJRGJ3LXFrVDFyZjljemxTRXZEYmpCWGR1TVFEMjk4Yjlw?oc=5",
-   "date": "Thu, 24 Dec 2026 20:01:00 GMT",
-   "vu_le": "2026-12-24T20:10:39.521038+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "HYPE price on Dec 24, 2026 at 4pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTG5mQkJ3c1M4NWp5Q3VJRGgtdjBGTjRvdGl6N1k5T1M5WFNTZ1dhRTdwSVZsV19vVDB0UWVLM2xDdnIxeEhfaXhaVVF1VzRJbVJPSWtQNXBhbkdqTkwzZWlPQlVlT2hPeWVLYmVTM0xQTGdaTkVqaGZtdjRwZXFUZGlEcmhSd0cwTzVLLUdwQTkybDhJZGcyaUhrYzc3MkJYQW56aUJVME1CY1FSMi1V?oc=5",
-   "date": "Thu, 24 Dec 2026 20:03:53 GMT",
-   "vu_le": "2026-12-24T20:10:39.521038+00:00"
   }
  ],
  "erreurs": []

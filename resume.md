@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 47084.97 EUR, jour 2.32 %, mois -13.57 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46950.37 EUR, jour 2.02 %, mois -13.82 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Banques centrales et taux] La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Boursorama
+- [Banques centrales et taux] La Banque centrale européenne va-t-elle faire une pause dans ses hausses de taux ? Stournaras évoque un "atterrissage en douceur" - 재경일보
+- [Banques centrales et taux] Les cours mondiaux de l'or s'orientent vers une troisième semaine consécutive de baisse. - Vietnam.vn
+- [Banques centrales et taux] Taux de change du dollar américain aujourd'hui (25 décembre) : Le dollar américain se replie. - Vietnam.vn
+- [Intelligence artificielle] Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips - TODAY.com
+- [Petites valeurs en croissance] Innio (INIO) Stock Could Be 45% Undervalued on Cash Flow - Simply Wall St
+- [Défense, énergie, matières premières] Boeing, RTX Rake Up Multi-Million-Dollar Contracts — But Ondas Is The Standout Pick This Week - Yahoo Finance
+- [Défense, énergie, matières premières] 3 Stocks Tied To Digital Resilience As Cyber Risks Hit Financial Systems - Yahoo Finance
 - [Bourse de Paris et Europe] SOLUTIONS 30 Cours Action S30, Cotation Bourse Euronext Paris - Boursorama
 - [Intelligence artificielle] Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027. - Nasdaq
 - [Intelligence artificielle] Trump says he will sign the chip export bill and rules out a veto - The Next Web
@@ -450,11 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Intelligence artificielle] Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom. - The Motley Fool
 - [Rachats et fusions] Mitshi India Completes Promoter Reclassification After Open Offer - Multibagg AI
 - [Rachats et fusions] First Hawaiian (FHB) Gets Final Regulatory Approvals for TriCo (TCBK) All-Stock Acquisition; Merger Expected January 1, 2027 - Minichart
-- [Crypto] Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next? - Yahoo Finance
-- [Chine et Asie] From donations to cyberattacks: 5 figures investors are watching this week - South China Morning Post
-- [Chine et Asie] Nvidia Stock Forecast: What Happens if Nvidia Permanently Loses China? - Coinpaper
-- [Crypto] Bitcoin nears $50k as crypto extends Christmas rebound - Yahoo Finance
-- [Crypto] Bitcoin Is About to Do Something It Has Never Done. Can 2027 Fix It? - Yahoo Finance
-- [Crypto] HYPE price on Dec 24, 2026 at 10pm EST Crypto Prediction Market - Robinhood
-- [Chine et Asie] Shares advance on US-China trade truce extension and oil prices fall - The Batesville Daily Guard
-- [Chine et Asie] Basic earnings per share (basic EPS) of XTX Technology Inc. – HKEX:6678 - TradingView
