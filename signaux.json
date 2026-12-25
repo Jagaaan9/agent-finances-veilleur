@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T20:50:40.047775+00:00",
+ "mis_a_jour": "2026-12-25T21:00:45.096698+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46215.59,
+   "prix": 46208.49,
    "devise": "EUR",
-   "jour_pct": 0.43,
-   "mois_pct": -15.17,
-   "volume": 101.30554292,
+   "jour_pct": 0.41,
+   "mois_pct": -15.18,
+   "volume": 101.36247966,
    "volume_relatif": 0.48,
    "capitalisation": null,
    "per": null,
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -3626,6 +3626,13 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Chine et Asie",
+   "titre": "Zhitong Analysis of Stock Connect Holdings in Hong Kong | December 25 - 富途牛牛",
+   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUWNaLUlraHBZSU5SY3BGQUpzcFFQeldxS3RBcjhPUVN6X203SUZ2UlJOdFFGVFZZNnpNcWtFSjFBb1ZaMFRaUlFHZVd6Y0RfRjhrQWl4cldGZXdsWVNPOV91LTNwdDB1ajdndGlnOXdPM3BNUS05Y3ltSzBSYVFlYWdHT2hmU1R5NVk2Tl9Sa01pWjl5N2xKSkdsN29DTzF1SFZNeGREUFNlcDA?oc=5",
+   "date": "Fri, 25 Dec 2026 00:30:01 GMT",
+   "vu_le": "2026-12-25T21:00:45.096698+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "3 Winning AI Stocks to Double Up On for 2027 - The Globe and Mail",
@@ -6418,16 +6425,9 @@
    "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRi1QMm55UlRrRWF0eWlEZ2dVUnVBSUVHYzBEa1RWc2VScDh2VGxMN1JsN00zeXN5b1RqSlNoM21JUWJfeGNlYlBOUE1TZ0F1OWhsMDJwdHQ2akU0SU9meHZ4UU41WmJGR1pZTk5BMU5MNWpCSGtLVVNSUGtmY19QRnp2NFBMay1feHFCdE00M2RYbzhONm1uUllfcEpEcWstN1E?oc=5",
    "date": "Fri, 25 Dec 2026 09:40:57 GMT",
    "vu_le": "2026-12-25T10:00:42.774103+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Ondas Secures $60M European Defense Contract: Can It Accelerate Growth? - Nasdaq",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWZwZUdWRGRVaEVHNTAwc09WTU9xUE9MRGZacHN2UkZSX2tpaml1eGt0T1VscmVfUVpIS2wxYk1UMFd1cUhHYWhnUjNFQUhWTmM1OFRReWNhVFktX3QwUGFsTEQ3NklVM1NWdzR5WDdJdE1MaEp5TjhnR09rNnNrMTFPTVlKMU5HUjc3enBNSUY2WlhfU0Ezckw3cl81M3RNMHc?oc=5",
-   "date": "Thu, 24 Dec 2026 13:44:00 GMT",
-   "vu_le": "2026-12-25T10:00:42.774103+00:00"
   }
  ],
  "erreurs": [
-  "actu Banques centrales et taux: HTTP Error 429: Too Many Requests"
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
  ]
 }

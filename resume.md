@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46215.59 EUR, jour 0.43 %, mois -15.17 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46208.49 EUR, jour 0.41 %, mois -15.18 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,7 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Chine et Asie] Zhitong Analysis of Stock Connect Holdings in Hong Kong | December 25 - 富途牛牛
 - [Anthropic] 3 Winning AI Stocks to Double Up On for 2027 - The Globe and Mail
 - [Intelligence artificielle] Trump says he will sign bill curbing China's access to US AI chips - Euronews.com
 - [Intelligence artificielle] 3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report - Yahoo Finance
@@ -457,6 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Défense, énergie, matières premières] Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto? - TIKR.com
 - [Crypto] Bitcoin taps $50K, but Glassnode warns the market bottom may not be in - TradingView
 - [Crypto] Fidelity’s Jurrien Timmer Says Bitcoin Is Missing Two Tailwinds. What Are They? - 24/7 Wall St.
-- [Anthropic] Anthropic Stock (ANT) Up 89% Since Its $83 IPO; Added $990B - FourWeekMBA
 
-Sources indisponibles ce passage : 1 (exemple : actu Banques centrales et taux: HTTP Error 429: Too Many Requests)
+Sources indisponibles ce passage : 1 (exemple : actu Rachats et fusions: HTTP Error 429: Too Many Requests)
