@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T21:20:40.322566+00:00",
+ "mis_a_jour": "2026-12-25T21:30:39.860397+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46252.91,
+   "prix": 46469.04,
    "devise": "EUR",
-   "jour_pct": 0.51,
-   "mois_pct": -15.1,
-   "volume": 102.27194093,
-   "volume_relatif": 0.49,
+   "jour_pct": 0.98,
+   "mois_pct": -14.7,
+   "volume": 114.54470366,
+   "volume_relatif": 0.55,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3064,7 +3064,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12980477,
+    "volume": 12982400,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -6427,5 +6427,8 @@
    "vu_le": "2026-12-25T10:30:41.101596+00:00"
   }
  ],
- "erreurs": []
+ "erreurs": [
+  "actu Anthropic (FR): HTTP Error 429: Too Many Requests",
+  "actu Rachats et fusions: HTTP Error 429: Too Many Requests"
+ ]
 }

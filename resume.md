@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46252.91 EUR, jour 0.51 %, mois -15.1 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46469.04 EUR, jour 0.98 %, mois -14.7 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -458,3 +458,5 @@ ACTUALITÉS (dernières 48 h) :
 - [Banques centrales et taux] Meilleure année depuis 2022 en vue pour le dollar, porté par la Fed et l'IA - Tustex
 - [Chine et Asie] International Business Digital Technology Limited Market Cap – HKEX:1782 - TradingView
 - [Rachats et fusions] Independence Realty Trust Announces Anticipated Closing Date of Merger with Centerspace - Quantisnow
+
+Sources indisponibles ce passage : 2 (exemple : actu Anthropic (FR): HTTP Error 429: Too Many Requests)
