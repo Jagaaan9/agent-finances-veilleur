@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
+- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46851.52 EUR, jour 1.81 %, mois -14.0 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46567.82 EUR, jour 1.19 %, mois -14.52 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,11 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Marchés mondiaux] US Stocks Extend Rally as Investors Look to 2027 - www.suaralandak.co.id
+- [Bourse de Paris et Europe] Proche d’une réactivation haussière - Bourse Direct
+- [Résultats d'entreprises] HP Stock Is Up 7 Straight Days and 23% Above Analysts' Average Target. Time to Take Profits? - 24/7 Wall St.
+- [Résultats d'entreprises] Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - AOL.com
+- [Résultats d'entreprises] Stocktwits Zero To Sixty: Rivian Raises Delivery Guidance On R2 Demand, Tesla Expands Robotaxi Fleet, And Ford Advances Low-Cost EV Plans - Stocktwits
 - [Anthropic] Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com
 - [Anthropic] Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More? - TIKR.com
 - [Chine et Asie] JPMorgan Research: US-China Chip Rules Tighten, Trade Agreements Weaken; Short-Term Truce Expected Extended, but Supply… - 深潮TechFlow
@@ -453,8 +458,3 @@ ACTUALITÉS (dernières 48 h) :
 - [Crypto] Bitcoin Has Lost Nearly Half Its Value in 2026. What Could 2027 Look Like? - 24/7 Wall St.
 - [Crypto] Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit - Yahoo Finance
 - [Crypto] Coinbase confirms exploit - Yahoo Finance
-- [Bourse de Paris et Europe] Les Bourses européenne­s montent malgré les restrictio­ns américaine­s sur les puces chinoises - PressReader
-- [Rachats et fusions] Bangladesh signs fighter jet deal with China to acquire J-10CEs - Dawn
-- [Rachats et fusions] Jupiter Neurosciences Completes Vibes Acquisition and Signs $80 Million PIPE | JUNS 8-K - Minichart
-- [Crypto] 'Shark Tank' Star Kevin O'Leary Just Issued a Blunt Warning to the Bitcoin Bulls - The Motley Fool
-- [Anthropic (FR)] Une banque doit 8 400 euros à une retraitée piégée par de faux placements - Mediaterranee

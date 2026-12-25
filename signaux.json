@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T22:20:41.309482+00:00",
+ "mis_a_jour": "2026-12-25T22:30:39.145347+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.586,
+   "prix": 3636.506,
    "devise": "USD",
-   "jour_pct": 0.31,
-   "mois_pct": 0.06,
+   "jour_pct": 0.3,
+   "mois_pct": 0.05,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,12 +188,12 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46851.52,
+   "prix": 46567.82,
    "devise": "EUR",
-   "jour_pct": 1.81,
-   "mois_pct": -14.0,
-   "volume": 130.73672122,
-   "volume_relatif": 0.62,
+   "jour_pct": 1.19,
+   "mois_pct": -14.52,
+   "volume": 143.08551488,
+   "volume_relatif": 0.68,
    "capitalisation": null,
    "per": null,
    "bourse": "BITSTAMP",
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155963,
+    "volume": 2155915,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6930196,
+    "volume": 6929068,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,41 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "US Stocks Extend Rally as Investors Look to 2027 - www.suaralandak.co.id",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jbVIwYTVvR2RXay1oWmVKSW9RSTYzRzlONWx6N1g1NnJmMUJwNERCaFp5Q1J0bm9HY2lUNnA5c01wVWpxWmIyUlNDMG9zN0s0anUybUVnbzNqVDJFSWphLURTUVF4Ri00OHd6Wg?oc=5",
+   "date": "Fri, 25 Dec 2026 18:33:00 GMT",
+   "vu_le": "2026-12-25T22:30:39.145347+00:00"
+  },
+  {
+   "sujet": "Bourse de Paris et Europe",
+   "titre": "Proche d’une réactivation haussière - Bourse Direct",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRVVhenhLNUVyVjdJQ2M4cmlfWUZlMjJPVThGR1lEUlY1aFhkN3JTRHZQR0I4UjhwdXRvOEt1Y1N2alAyc2N4SnNLSjNiSkdRUm9wbWM0LUlMQ2wySThQcUQ3STBjUUhJaURDRWoxbE9YNzU5Y19qRDduYmFqajRxQktIQVJudW9mdG5aWnVqYWIyUVZOdzI2UVFLeXJaV3dwaXN3N2xiVXhfTzVmcnRQVmd0R1h4clhvMzRHZ2s4Y0lVck9UblhSZ0U5QTMyTTdETkxlU01zLUtSMkwwbHc0ZmZGN1k5dw?oc=5",
+   "date": "Fri, 25 Dec 2026 20:31:00 GMT",
+   "vu_le": "2026-12-25T22:30:39.145347+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "HP Stock Is Up 7 Straight Days and 23% Above Analysts' Average Target. Time to Take Profits? - 24/7 Wall St.",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDZOVGg2eG1SVW02eHpoOWhkcmRhYjVPd1N0Nko5WUJmX2pUd08wQWp6OWdDMUdkUGE1YVcxbmdZanRMXzJFOVpuQlRTdnZZUENDOFdDdjA0SUVuZkZMSE5Fc3BFSHZaNDFDSXdiLWdZSG1JS2YwUVhtcWhhbG9RX0twdnBVOEROeTY1enYwTERQb2NlU2taRjZyRkR2UE0xa0w2bmJjallTUXZVWUpaOTUwdXJ1YndpclVMM1VrRVRvd3ZhQlQzSHhRVWE?oc=5",
+   "date": "Fri, 25 Dec 2026 14:37:00 GMT",
+   "vu_le": "2026-12-25T22:30:39.145347+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Selling AI Servers Beat Owning Nvidia in 2026: HPE, Dell and Cisco Crushed Nvidia - AOL.com",
+   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40T0NSUUVMYXdud1lPMk8yOTdHVEw2MzJtNXVQN0syNnc1RVY4NkNzNkhHQ0RxQVROLVVpTFVRSGdaZVIxbURybWFzdXpzX2tBaUFVR3M3Y3p4SWxDdXVyU3RqNEdNVHQtTHRuSWM2UjJFSm5TRDBBeWRlNDJFVXc?oc=5",
+   "date": "Fri, 25 Dec 2026 18:17:22 GMT",
+   "vu_le": "2026-12-25T22:30:39.145347+00:00"
+  },
+  {
+   "sujet": "Résultats d'entreprises",
+   "titre": "Stocktwits Zero To Sixty: Rivian Raises Delivery Guidance On R2 Demand, Tesla Expands Robotaxi Fleet, And Ford Advances Low-Cost EV Plans - Stocktwits",
+   "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOV19ndld0cVZEWi1ReU5YandZc29TSFZLMDNxcFM5dC1VbjhTMThsSE9kR1BNaXczcS1MTC1HS3FQaEpVNzRRRFhaUnBZOUVEUnhGdW5xVDBFNXZRMjY4WnNNN1ZNMTM3VnA0bWt3X1NNMkJ6Qm9OWHdpWUFWc3g2anVTXzBQZXRJaTd5bnp1LW81dUVXWVBMWFBGNVpoekRwZi1rQnpuRWJhVlVrdXppcENRTzYtWGRCNE1rQjVBdWZ1QzgycElxVjFPc2syNFI3OU9jb0JIT0xtblIzQXM2NzBTQ0cxVW02NkVyY2NIRWxPY3doMGItNVRVZWZkX2FkODVHVjIwVmFMazd3bVBIajRlSmdweXJEbHdFVVVzNVN3WXRVUHFyUjNZZmgyYnA1enJrWGpfTXpmQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 00:05:08 GMT",
+   "vu_le": "2026-12-25T22:30:39.145347+00:00"
+  },
   {
    "sujet": "Anthropic",
    "titre": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It - TIKR.com",
@@ -6389,41 +6424,6 @@
    "titre": "Fidelity Small Cap Growth Fund Q3 2026 Commentary (FCPGX) - Seeking Alpha",
    "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUFlmTFdFOGJBd3RkRTI2RTMzVUhzeUdWZjNzUVRSdERVbTJnSFFwd196bVdvallyTkpzWTZXQk54eGFhLTR0Q1pvQlo2WlgyVGlsTlF0ZU56MDJSSVFxR1RYRWpWaTNWQnQ2ZnVrWWE5R29qd3M2VjBWN1RvaHZLTVBISlNJdTZadm5xc2tBYTJNcWY2?oc=5",
    "date": "Fri, 25 Dec 2026 02:55:00 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Weekly Markets Wrap: Stocks Rise 1.7% as Communication Services and Tech Gains - Morningstar",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX1dGeGdxYW1HLXlvTjJQQjRPMm5EQTFoOU1EN1NXM0pBekZ1TURkU2otbERYRURacGVDMGpVVkRoZ29GVWlBZ0l4akl0Qy1TUWlncDBFRVhVQU5TUGozSWdtU3hMcFI2eFltNU9MUzFDa0IzR1Q1SkFVZ2JpZFBrclNmVFg4VHJHT2tpSEIxb1F4bGNXbmRVUG50eVI?oc=5",
-   "date": "Thu, 24 Dec 2026 18:33:07 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "ServiceNow (NOW) Outperformed as AI Contract Value Crosses $1 Billion Threshold - Yahoo Finance",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUVVRdWM4VG8weTV5U3A0V3Vla3dmV3dOUTdXcmJsQWhCMFBuZFpMOHpid3hQVTVRMHNuc093ZFUzY0ZWS2RNTWd6WmphUy0tZHRMT3FSdFh6OUhEZV9hSnBXOFdmajZPZ2NVMXRHOW1Fem1kRHFCQ21aS3ZhazR5UWxoeTBMQVJ4dlVxVDBfTW5jUzRIeUZzejJ2c0dUUmR3a1dKaHpn?oc=5",
-   "date": "Thu, 24 Dec 2026 16:37:35 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Small-cap healthcare ETF gains over 30% in 2026, beating tech. What’s next in 2027? - Oninvest",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbzdQUXVxOERDN3liZlNHbXpnNFI0WlppQ1NuZUhPaUk2a2Fkam8zYlEtRE1GZDk1UUxQeVRvTTFmemdZSWRQVllld3ZDX19KWmtoQ3FpMUp1MHV4V1NyM1Y3RTFfZ29yTjc2Xy0tRlhfUk1pRTVodHpNOXk2aHVHSzBwUjJ2bHFVMkhaNnAtN25rc09uVEpyVDJQQmFPNHJHbU5MRmxHQlp0alhRaTlxaw?oc=5",
-   "date": "Thu, 24 Dec 2026 11:53:01 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "Jeena Sikho Lifecare: why a fast grower trades cheap - Value Research",
-   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQlBEV084TkZ5ckszTGtDb2lUYXRaWDluaG1YSmoyUFNOYndPQkc3dTN4SWxfcFJyUXRfQ2xsYW1ldXJpdlo1eUx3UXg0WWxiNVFFaEhZcGE2MVNaUW9VMUxqRDI0UXBrSFhoNXY4TDZ6eGJWSVNWcVhfNHN4YThab1g0Ymw4WlBUbUdGaGhObElHZw?oc=5",
-   "date": "Fri, 25 Dec 2026 00:45:00 GMT",
-   "vu_le": "2026-12-25T11:10:39.718708+00:00"
-  },
-  {
-   "sujet": "Petites valeurs en croissance",
-   "titre": "John Hancock Freedom 529 Portfolio 2025-2028 Q3 2026 Commentary (JEFAX) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTi02aHlobzRpS2Q5SWRKekRucDFFQjNfRkxGMkZySUMyM0hGQmR4eWV0VS0wdVJaUUJBZ3NOWjZQdGI0R1NNV3RtQjBiczJ4ZnplU0prajRUZzNYRnBacm9FRERuQTFwYm14TnpfWFUtYmZJZTlpeC1JUjVXTzFPSkUxOHNLU3NxbzdUU2FvTHd5bjFQNmxYbG1JaFgwUmcwS3pVQVUzWQ?oc=5",
-   "date": "Fri, 25 Dec 2026 04:05:00 GMT",
    "vu_le": "2026-12-25T11:10:39.718708+00:00"
   }
  ],
