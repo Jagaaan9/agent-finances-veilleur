@@ -14,7 +14,7 @@ POSITIONS ET INDICES :
 - Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46106.03 EUR, jour 0.19 %, mois -15.37 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46069.08 EUR, jour 0.11 %, mois -15.44 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,14 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Bourse de Paris et Europe] CAC 40 bloqué et trêve de fin d’année : Comment se positionner avant le rebond ? - Bourse Direct
+- [Bourse de Paris et Europe] La Bourse de Paris termine en hausse avant de prendre congé pour Noël - Bourse Direct
+- [Banques centrales et taux] Le prix de l'or mondial se redresse, les perspectives pour 2027 restent fortement sous pression - Laodong.vn
+- [Intelligence artificielle] I'm Buying This 1 AI Stock in 2027 - The Motley Fool
+- [Pays émergents] Global South should adapt, not blindly copy India's digital governance model: Drexel University professor - www.indiagazette.com
+- [Pays émergents] 31% ROCE, 31% off its high. This smallcap wants to make what India’s steel mills import - The Financial Express
+- [Pays émergents] PM Modi shares Piyush Goyal’s article on India-EU FTA, highlights export growth and job creation - DD News
+- [Crypto] HYPE price on Dec 25, 2026 at 10am EST Crypto Prediction Market - Robinhood
 - [Anthropic (FR)] Musk on Anthropic’s AI Agents: “Doesn’t Sound Like the Humans Are Fully in Control.” That’s a Regulatory Risk for Anthropic - TIKR.com
 - [Bourse de Paris et Europe] GTT (GAZTRANSPORT ET TEC.) Cours Action GTT, Cotation Bourse Euronext Paris - Boursorama
 - [Banques centrales et taux] Que se passera-t-il avec les hypothèques en 2027 : de combien votre mensualité peut varier après la hausse de la BCE - Demócrata
@@ -449,12 +457,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Rachats et fusions] FullBeauty reaffirms 20 million dollar tender offer commitment in proposed DXL merger - FashionUnited
 - [Rachats et fusions] Apollo Micro Systems to acquire 41.33% stake in Premier Explosives for ₹1,550 crore - scanx.trade
 - [Rachats et fusions] XIFR Stock Nearly Doubles In Value On Ares’ Acquisition Deal — Retail Calls Offer A ‘Steal’ - Stocktwits
-- [Pays émergents] Aena Stock: An Irreplaceable Asset Priced For Perfection (OTCMKTS:ANYYY) - Seeking Alpha
-- [Pays émergents] NSE becomes world’s fifth-largest listed exchange by market cap, overtakes Nasdaq and HKEX - DD News
-- [Pays émergents] Top 10 Economic Insights For 2027 - Seeking Alpha
-- [Crypto] Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin - BeInCrypto
-- [Marchés mondiaux] US stocks rise to the finish of a second straight winning week - seMissourian
-- [Intelligence artificielle] Qnity expands Taiwan footprint to meet AI chip demand ... - eeNews Europe
-- [Défense, énergie, matières premières] [2026 Stock Market Year in Review] September: South Korea | OpenAI Tailwinds Push Stocks Toward 7,000, Then Rate Shock Hits After Chuseok - www.theconnectmoney.com
-- [Anthropic (FR)] Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks - TIKR.com
-- [Anthropic (FR)] Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,”
+- [Pays émergents] Aena Stock: An Irreplaceable Asset Priced For Perfection (OTCMK
