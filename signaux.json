@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-25T16:20:38.556728+00:00",
+ "mis_a_jour": "2026-12-25T16:30:41.161545+00:00",
  "positions": [
   {
    "nom": "Anthropic, PBC Class A",
@@ -146,10 +146,10 @@
   {
    "nom": "Gold",
    "symbole": "TVC:GOLD",
-   "prix": 3636.506,
+   "prix": 3636.586,
    "devise": "USD",
-   "jour_pct": 0.3,
-   "mois_pct": 0.05,
+   "jour_pct": 0.31,
+   "mois_pct": 0.06,
    "volume": 0,
    "volume_relatif": null,
    "capitalisation": null,
@@ -188,11 +188,11 @@
   {
    "nom": "Bitcoin / Euro",
    "symbole": "BITSTAMP:BTCEUR",
-   "prix": 46261.61,
+   "prix": 46236.64,
    "devise": "EUR",
-   "jour_pct": 0.53,
-   "mois_pct": -15.08,
-   "volume": 93.70111949,
+   "jour_pct": 0.47,
+   "mois_pct": -15.13,
+   "volume": 93.71411159,
    "volume_relatif": 0.45,
    "capitalisation": null,
    "per": null,
@@ -279,7 +279,7 @@
     "devise": "USD",
     "jour_pct": 22.83,
     "mois_pct": 206.35,
-    "volume": 12982400,
+    "volume": 12980477,
     "volume_relatif": 1.76,
     "capitalisation": 4323725302,
     "per": null,
@@ -335,7 +335,7 @@
     "devise": "USD",
     "jour_pct": 17.01,
     "mois_pct": 37.6,
-    "volume": 28282607,
+    "volume": 28281302,
     "volume_relatif": 1.35,
     "capitalisation": 630146114,
     "per": null,
@@ -3404,7 +3404,7 @@
     "devise": "USD",
     "jour_pct": 0.81,
     "mois_pct": -1.04,
-    "volume": 2155915,
+    "volume": 2155963,
     "volume_relatif": 0.2,
     "capitalisation": 827222396362,
     "per": 13.1,
@@ -3418,7 +3418,7 @@
     "devise": "USD",
     "jour_pct": -2.4,
     "mois_pct": 4.59,
-    "volume": 6929068,
+    "volume": 6930196,
     "volume_relatif": 0.43,
     "capitalisation": 619696903509.2771,
     "per": 6.9,
@@ -3626,6 +3626,48 @@
   ]
  },
  "actualites": [
+  {
+   "sujet": "Anthropic",
+   "titre": "Anthropic stock rises as new Claude launch and index-related demand support shares - Quiver Quantitative",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYkt1Qk8ySHNkV2JqMk1OcVhWeGh1Rk9yVmJHVnNfeFdQSDcxRmRZUllwZWdMeFdYZ0dxdWtVbjlrWjd4LU4yS3JpdGJCOEpZeWZibkhHdzNlaVBVWGZQbXdaaFkxLXpBNnpKZFBhTXJSUjJ4VVZKSlIycHJlQmxpNUxDRHUxUlRzREJNNUFQMy13Y3ppTEd4bmVIQWpCN1E4OWlfWWkyblRZRVBzN01PYkRfMjFKQQ?oc=5",
+   "date": "Fri, 25 Dec 2026 16:16:00 GMT",
+   "vu_le": "2026-12-25T16:30:41.161545+00:00"
+  },
+  {
+   "sujet": "Marchés mondiaux",
+   "titre": "Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance Singapore",
+   "lien": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRjhaakxpd2JsdW9LRTI0XzA2X0VNMzRKeWtrZGNKZ3NNUWo1WllxQmIxVnRCYjNVc21SUFc3Q1UxZXZ1eUNaU1J6TTNISHFaLVNpVGtRT1RfUUgzRm9ZWlEtODBGTTdxQTJKdkZmOWlCMDFMNHZUcjZieHpkX09LUXdWbVRic2FPN0tFRktKUQ?oc=5",
+   "date": "Fri, 25 Dec 2026 13:55:02 GMT",
+   "vu_le": "2026-12-25T16:30:41.161545+00:00"
+  },
+  {
+   "sujet": "Chine et Asie",
+   "titre": "XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy - Seeking Alpha",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcDhlZEg5eDQ4ZDFtcks4N085M0JfZ0UtU1lRaUppY0cwR0QwbEZQNVozam5XT0pseFJiNl81NHhHSXFZNWpBNUJIQXM3c2VSY1hJbU1kV09nVk53ZkFTREZGQzhkeUpjMDJUM2o3RGh6SXJTSTdSRWt0VjVRRVB1T3hEaFduNlE1ZTlIVDlLSUdTSWlIeTNHTE1JT0JPQ1psX3lOc3ozUUxMaGhjRUZHc0dycUI0NUEyTjM3QWp4RjRRc2c?oc=5",
+   "date": "Fri, 25 Dec 2026 16:15:04 GMT",
+   "vu_le": "2026-12-25T16:30:41.161545+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "I'm Buying This 1 AI Stock in 2027 - Nasdaq",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91UVN5aVYwM3AyOGxTN3ZsLWFYckdkMXR4R21ENWxsZjR5V242b29uZ1o3VVRaazhEUHhYNVJWdjV0YmlDb09wUU05NE91NU1WR0JnTUw1MlU1U0M2VmY0ajhnZEtBMDZ0?oc=5",
+   "date": "Fri, 25 Dec 2026 15:33:00 GMT",
+   "vu_le": "2026-12-25T16:30:41.161545+00:00"
+  },
+  {
+   "sujet": "Intelligence artificielle",
+   "titre": "I'm Buying This 1 AI Stock in 2027 - The Globe and Mail",
+   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMG9VUTFteUNrb0wyYkE5WEw1Yjl6VzhTZHhYTFhHdUZwcFp2emc0d0dBcGw0cHdmSm84dEpDdjJfUktmQVM2czVnSVc3aUR6bExzSkxEWDNNZTdVSk44bk5za1hZMnpBeTAzRGViUm5ScV9nTkNacmJtTG1idDc2MkJkOWRYTHJoUHd4WUVjVlBadEt5cTd6WTJsRkJNNVhyVV9nUFV6MTZhcVNzdFVsS3NISllkYXhscWxFaHRn?oc=5",
+   "date": "Fri, 25 Dec 2026 15:36:59 GMT",
+   "vu_le": "2026-12-25T16:30:41.161545+00:00"
+  },
+  {
+   "sujet": "Défense, énergie, matières premières",
+   "titre": "Large-Cap Segment Faces Pressure Amid Mixed Technical Upgrades and Defensive-Cyclical Shifts - MarketsMojo",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSlI0aUxMUzFwX3ZNRGV0b01sZ1l6R1BlSnJraVI0SXRCUk85blREZmRYSVFoTVFLdWV1NE5ITlFyS3ZHVm1UNFlyZzlsWlJHWTRROWl4TEVURHZlVmNXVldLZkY2Z2lKXzBiTFBBVEU4RkRlS3FlSFFrbFpuMkJqQUw0WEFGZlZhbXlqQVFDRzRrSExFWlNycXh5TTVQVVFLOXRuM3hGS0VpeHdhWUd4T1hDZEVRdllFcDVwMURyLTBoVDNaU1ZXb1Jlc2I4eThxY3d4dTY0SFRqdEc2RklzMENsZVpMdw?oc=5",
+   "date": "Fri, 25 Dec 2026 05:30:06 GMT",
+   "vu_le": "2026-12-25T16:30:41.161545+00:00"
+  },
   {
    "sujet": "Intelligence artificielle",
    "titre": "2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Yahoo Finance",
@@ -6383,48 +6425,6 @@
    "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVRtSm5DZlAyeVNsdU9acGtFbnladDdHSVpRZG1RRVhHSXFwVEkybmkzbEVOcDZrenZ5MFFES3E1Z2FaR1hWYVBoTzRqdk9aSV9PSjZZWGdSczZHanhfVTVZYjVBRXpRMHdjSWJlQUhHbEdZb21RZWJIbUJMM210dTRyUXR6TlBOWDl1bExuYWFCaDFsV2dYTVY5MkV5bW0xUlBicWxuZzJEZw?oc=5",
    "date": "Thu, 24 Dec 2026 15:35:02 GMT",
    "vu_le": "2026-12-25T03:20:53.853821+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Ondas: The $835M Backlog Is Not Enough (NASDAQ:ONDS) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNGs0SlFvaUVnZXB0WnFWb2NweExwRVJ1eUcycVRQRFRmMXVaM3ROazdzUEQ3bmhRRmMwSmw4WFliUUpaa2Y0S3VfOGx3dF83RVlIdjlqdVIwazg4OHY4c3BkalhYT2dTbUtORzU2dWpQNl93dVgweW5NS1MzeTZ5R3NQdw?oc=5",
-   "date": "Thu, 24 Dec 2026 16:41:47 GMT",
-   "vu_le": "2026-12-25T03:20:53.853821+00:00"
-  },
-  {
-   "sujet": "Crypto",
-   "titre": "XRP price at Dec 24, 2026 at 11pm EST Crypto Prediction Market - Robinhood",
-   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUW4xSzdLcTZyVWpIcE4wVkUzdGlTbS1zOGN3TUNQOTNwYXdoWXEyMXk2elAzYVM0RmxJeVpaS0VtTlBydElmODZhQkRROTdKVGk1c3g0c0lIRFlnY0c5MUlEWFRLYnB1UzFmSUx5Z0VvbjU4cFRST1NUWVV4ckdNV18zcUFRamd5XzNWTVlObTRaZjNRQTNQRGw2TnhhR0ctR1pyQXRfaDBHRkhCSkZZ?oc=5",
-   "date": "Fri, 25 Dec 2026 03:10:01 GMT",
-   "vu_le": "2026-12-25T03:20:53.853821+00:00"
-  },
-  {
-   "sujet": "Pays émergents",
-   "titre": "FPIs have bought back over half of earlier sales in 2 months - The Economic Times",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOa3Y3dWtQeENlRERTNFBiZERYNXJOSEJCdmRyWlFCalhHcU51Q2hNeEJNSDhZS3p0cjVwTWRHRVVJaE5tYVBVU21UeDRJVWN6YS15Sm12NlFNNnBQR2VQR1pTUnRNSlFhT3NLN25nb0NDRVpGQVk0aEQ4MF8yc19qeVVxRDZ2Zlh6eTBobEYwSHphQWZZRzUzSjVSQ3ltSkhXRmJfTi0yeGM2b3NJclFHd0hfZEd3azl3d0JVNmxSWklteXNUZmNMNUVPVTZPeEnSAdQBQVVfeXFMTWdyT1ZTZDRSQVdOSWtNSnFGR05OU2NxcXY0OXE0bVJWM3BUM2FaSkotZUduOFpuUEtwdi15aWNWazFQcTg4NDA1TDVXVThvLXlNWVFrVEtiOWc5TDc2QnpkUFpSRGYzNm1aa0hQbW5oZ25pMTlPTWx2ZGlielJSV09YdzB6eUt2RVRaV1ZSeU9BQmlIaHQ3WFZYbzhYbnVjelpUdmcxbV9MVkVyVjg4X3Z6UDExdkNLeHQxYUFRMnhQQjJrRWpzSXNXNFF6S09ld3A2TUU?oc=5",
-   "date": "Fri, 25 Dec 2026 02:57:47 GMT",
-   "vu_le": "2026-12-25T03:10:40.058410+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Le S&P 500 grimpe de 0,71% à 7 430,93 points, portant à deux séances la série de hausses du Nasdaq et du Dow - CEO Economy",
-   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FWXBEcmR0bFc5WXl0Q1lXN1VRR21QZ0psdVlyMmRMQmdkdlU2eGFrR2huY1V6dTJvdXFqLVVsSjRibHA5R3RPcnlsa0JidGhjSUp6VGhEejItQnR4SjdHNWFuaWJoeXF5S1FjNEdPOA?oc=5",
-   "date": "Thu, 24 Dec 2026 22:30:00 GMT",
-   "vu_le": "2026-12-25T03:00:40.118040+00:00"
-  },
-  {
-   "sujet": "Anthropic (FR)",
-   "titre": "Anthropic va brider Claude pour les chercheurs, mais pas pour ses propres équipes - Le1.ma",
-   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT0xKZGgwSk9WWGF6bm43VFY1aFgzTzlpM3dnSUNSRGl5bGZhRDZsdHdOd3I1X0JaM0hISVpCSDFFRWFDRHl3WkdZajlRVU1nV01yeE5GYmhtOGxjUmxwWlVXLTNTbE80X01UQXFwWlctZjBhSGJoc3o0eEV5NW85SlRGTHdLU1BC?oc=5",
-   "date": "Fri, 25 Dec 2026 01:30:53 GMT",
-   "vu_le": "2026-12-25T03:00:40.118040+00:00"
-  },
-  {
-   "sujet": "Défense, énergie, matières premières",
-   "titre": "Ondas climbs 8%; recovers from recent slide (ONDS) - Seeking Alpha",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUnB6dXB4ajRmUFo5VURqSWJ3SWpsOXZBWUcxdnN4NklTQ3ZiOXBQZnNWMVpFZERfV0VqbXlIOGxGTk52TjhvSkpXZW1pYmRqZExGbEotY0U1bm5RLXN6RkRwdEZCcTg4S3p0bzd4MFlPaFVoT0pOMnJPNEd6UWlyMzY1SWZMUQ?oc=5",
-   "date": "Thu, 24 Dec 2026 17:13:27 GMT",
-   "vu_le": "2026-12-25T02:50:40.478678+00:00"
   }
  ],
  "erreurs": []

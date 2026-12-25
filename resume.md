@@ -11,10 +11,10 @@ POSITIONS ET INDICES :
 - Hang Seng Index (TVC:HSI) : 22697.41 HKD, jour 0.46 %, mois 0.31 %
 - SSE Composite Index (SSE:000001) : 3557.7365 , jour -0.73 %, mois 1.0 %
 - VOLATILITY S&P 500 (TVC:VIX) : 14.83 USD, jour -5.42 %, mois -44.08 %
-- Gold (TVC:GOLD) : 3636.506 USD, jour 0.3 %, mois 0.05 %
+- Gold (TVC:GOLD) : 3636.586 USD, jour 0.31 %, mois 0.06 %
 - BRENT CRUDE OIL (TVC:UKOIL) : 88.01 USD, jour -0.27 %, mois 1.3 %
 - Euro vs. US Dollar (FX:EURUSD) : 1.07093 USD, jour 0.31 %, mois -2.33 %
-- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46261.61 EUR, jour 0.53 %, mois -15.08 %
+- Bitcoin / Euro (BITSTAMP:BTCEUR) : 46236.64 EUR, jour 0.47 %, mois -15.13 %
 - United States 10 Year Government Bonds Yield (TVC:US10Y) : 5.028 , jour 0.2 %, mois 1.7 %
 
 ÉCRAN États-Unis : plus fortes hausses :
@@ -308,6 +308,12 @@ POSITIONS ET INDICES :
 - Vivendi SE (EURONEXT:VIV, secteur Consumer Services) jour 0.82 %, mois 11.26 %, prix 1.729 EUR, capi 1659260720, PER 97.1, volume x0.31 la normale
 
 ACTUALITÉS (dernières 48 h) :
+- [Anthropic] Anthropic stock rises as new Claude launch and index-related demand support shares - Quiver Quantitative
+- [Marchés mondiaux] Wall Street Analysts Believe Tapestry (TPR) Could Rally 26.06%: Here's is How to Trade - Yahoo Finance Singapore
+- [Chine et Asie] XPeng: Overseas EV Boom, Rich SaaS Opportunities, And Technical Bottoming - Reiterate Buy - Seeking Alpha
+- [Intelligence artificielle] I'm Buying This 1 AI Stock in 2027 - Nasdaq
+- [Intelligence artificielle] I'm Buying This 1 AI Stock in 2027 - The Globe and Mail
+- [Défense, énergie, matières premières] Large-Cap Segment Faces Pressure Amid Mixed Technical Upgrades and Defensive-Cyclical Shifts - MarketsMojo
 - [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - Yahoo Finance
 - [Intelligence artificielle] Cathie Wood: AI Faces “Chip Shortages That Could Persist,” Not the Telecom Bubble’s Glut. Micron’s Bears Should Listen - Yahoo Finance
 - [Pays émergents] Indian Stock Market Ends Lower as Nifty Falls 0.96% Dec 24 - Multibagg AI
@@ -450,10 +456,4 @@ ACTUALITÉS (dernières 48 h) :
 - [Marchés mondiaux] Santa Claus Rally: Will Wall Street break its three-year losing streak? - WION
 - [Chine et Asie] Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post
 - [Chine et Asie] U.S. Stocks May See Early Strength On Extension Of U.S.-China Trade Truce - Nasdaq
-- [Intelligence artificielle] Trump to sign sweeping AI chip and tool export bill despite economic warnings — calls it unnecessary as China threatens ‘resolute countermeasures’ - Tom's Hardware
-- [Rachats et fusions] Huayou Cobalt in $322 Million Talks to Acquire Andrada Mining, Bolstering African Critical Minerals Position - NAI500
-- [Marchés mondiaux] STI Index (^STI) charts, data and news - Yahoo Finance Singapore
-- [Chine et Asie] Stocks Rise After U.S., China Extend Trade Truce - WSJ
-- [Intelligence artificielle] 2 Bargain Artificial Intelligence (AI) Chip Stocks to Load Up on Before 2027 - The Motley Fool
-- [Crypto] We Asked AI What $1,000 in Bitcoin, Ethereum and XRP Could Be Worth Next Christmas - Yahoo Finance
-- [Banques centrales et taux] La BCE
+- [Intelligence artificielle] Trump to sign sweeping AI chip and tool export bi
